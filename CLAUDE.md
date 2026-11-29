@@ -256,8 +256,9 @@ full rule and rationale are in
 
 `scripts/ingest/README.md`, `PROGRESS.md`, and the reusable
 `pipeline/` (including its rejection registers) are versioned parts of
-the content workflow. `batches/`, `fixes/`, `explore/`, `repair/`, and
-`wip/` are local working areas and remain gitignored. Agents may update
+the content workflow. `scripts/ingest/batches/`, `scripts/ingest/fixes/`,
+`scripts/ingest/explore/`, `scripts/ingest/repair/`, and `scripts/ingest/wip/`
+are local working areas and remain gitignored. Agents may update
 the tracked workflow when a task calls for it; they must not add, edit,
 or move batch inputs or active review state unless the user explicitly
 asks for that batch work.

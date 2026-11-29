@@ -300,7 +300,7 @@ node scripts/ingest/pipeline/estado-lotes.js            # one line per batch fil
 node scripts/ingest/pipeline/estado-lotes.js --detalle   # + which words in a batch are still pending
 ```
 
-For each `batches/batch_<lang>_*.js` file, it cross-references every
+For each `scripts/ingest/batches/batch_<lang>_*.js` file, it cross-references every
 entry (by `palabra`, or by `id` when present) against
 `js/data.<lang>.js` and classifies it as:
 

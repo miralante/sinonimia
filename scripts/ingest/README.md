@@ -165,7 +165,7 @@ scripts/ingest/
 ```
 
 `pipeline/`, the top-level README, and `PROGRESS.md` are versioned.
-`explore/`, `batches/`, `fixes/`, `repair/`, and `wip/` are ignored local
+`explore/`, `scripts/ingest/batches/`, `fixes/`, `repair/`, and `wip/` are ignored local
 working areas; create them when a task needs them. Scripts that read from
 them (`ingest-batch.js`, `apply-picto-fixes.js`, etc.) do not create the
 directories themselves. Delete a one-off script from `explore/` once its

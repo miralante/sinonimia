@@ -287,7 +287,8 @@ node scripts/clean-downloads.js --apply    # borra de verdad
 
 La siguiente ejecución de `corpus-candidates.js` reconstruye la caché
 automáticamente. `scripts/ingest/` (el pipeline de ingest por lotes
-del mantenedor, los ficheros de datos de batches/fixes, y los scripts
+del mantenedor, los ficheros de datos de `scripts/ingest/batches/` y
+`scripts/ingest/fixes/`, y los scripts
 de exploración one-off) **no** se toca con este comando — límpialo a
 mano si lo necesitas, o lee [`scripts/ingest/README.md`](scripts/ingest/README.md)
 para ver qué hay dentro y cómo está organizado.

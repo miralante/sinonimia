@@ -336,7 +336,7 @@ node scripts/ingest/pipeline/estado-lotes.js            # una línea por fichero
 node scripts/ingest/pipeline/estado-lotes.js --detalle   # + qué palabras del lote siguen pendientes
 ```
 
-Para cada fichero `batches/batch_<idioma>_*.js`, cruza cada entrada
+Para cada fichero `scripts/ingest/batches/batch_<idioma>_*.js`, cruza cada entrada
 (por `palabra`, o por `id` cuando existe) contra
 `js/data.<idioma>.js` y lo clasifica como:
 
