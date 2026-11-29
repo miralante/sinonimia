@@ -119,22 +119,21 @@ decisión editorial ni duplicar contenido:
    exclusiones de fichas concretas. Si una decisión afecta a otra acepción
    del mismo lema, no la apliques automáticamente a la candidata: compara
    el `id`, la definición y el motivo.
-2. **Busca la palabra tanto como lema como en la lista de sinónimos del
-   diccionario del idioma.** Puede estar registrada solo como sinónimo, así
-   que no basta con comprobar los lemas. El informe detallado permite localizar
-   coincidencias sin abrir los grandes archivos de datos:
+2. **Busca la palabra en el diccionario del idioma.** Puede aparecer como
+   lema (palabra de entrada) o solo como sinónimo, así que no basta con
+   comprobar los lemas. El informe detallado permite localizar coincidencias
+   sin abrir los grandes archivos de datos:
 
    ```sh
    node scripts/content-status.js --detalle --lang {idioma} | rg -i --fixed-strings "{palabra}"
    ```
 
-   **Precaución:** la palabra puede figurar como lema o solo como sinónimo.
-   Comprueba en qué campo aparece antes de decidir si ya está incluida. Si es
-   un lema, revisa si la ficha cubre la misma acepción que la candidata. Si es
-   un sinónimo, revisa a qué ficha pertenece: quizá ya baste para encontrar la
-   palabra, aunque una acepción distinta puede justificar una ficha propia.
-   Una coincidencia en un ejemplo no cuenta como lema ni como sinónimo. No
-   descartes ni dupliques la candidata sin revisar el tipo de coincidencia.
+   **Precaución:** comprueba dónde aparece la palabra antes de decidir si ya
+   está incluida. Si es un lema, revisa si la ficha cubre la misma acepción que
+   la candidata. Si es un sinónimo, revisa a qué ficha pertenece: quizá ya
+   permita encontrar la palabra, aunque una acepción distinta puede justificar
+   una ficha propia. Una coincidencia en un ejemplo no cuenta como lema ni como
+   sinónimo. No descartes ni dupliques la candidata sin revisar la coincidencia.
 3. **Revisa la categoría.** Busca posibles solapamientos de concepto,
    sinónimos y escenarios de ejemplo en la categoría donde iría la nueva
    ficha:

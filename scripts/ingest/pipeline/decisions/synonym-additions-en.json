@@ -322,14 +322,6 @@
     "note": "Collins defines vendee (mainly legal) as a person to whom something is sold, i.e. a buyer, matching the purchaser sense."
   },
   {
-    "entry": "round3496-arboreal-tree-like",
-    "add": [
-      "tree-shaped"
-    ],
-    "source": "https://www.collinsdictionary.com/dictionary/english/arboreal",
-    "note": "Collins defines arboreal as of or relating to a tree and also as resembling a tree; tree-shaped matches this specific sense."
-  },
-  {
     "entry": "round2634-neat-undiluted",
     "add": [
       "full-strength"
@@ -352,5 +344,700 @@
     ],
     "source": "https://www.collinsdictionary.com/dictionary/english/deck",
     "note": "Collins defines a deck of cards as a complete set of playing cards, matching this card-set sense."
+  },
+  {
+    "entry": "digitise",
+    "add": [
+      "digitalise",
+      "digitalize"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/digitize",
+    "note": "Collins gives digitise as the British form of digitize and gives digitalize as another word for digitize, with digitalise as its British spelling. These forms match the entry's sense of converting text, images, or sound into digital data."
+  },
+  {
+    "entry": "caesarean-section",
+    "add": [
+      "cesarean section",
+      "caesarian section",
+      "cesarian section"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/caesarean-section",
+    "note": "Collins gives cesarean (section) as the American spelling and records Caesarian/Cesarian as variant spellings, all for the same surgical delivery sense."
+  },
+  {
+    "entry": "hand-axe",
+    "add": [
+      "hand ax"
+    ],
+    "source": "https://www.collinsdictionary.com/us/dictionary/english/hand-ax",
+    "note": "Collins gives hand ax or hand axe for the same Palaeolithic stone tool sense."
+  },
+  {
+    "entry": "hotspot-trouble",
+    "add": [
+      "hot spot"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/hot-spot",
+    "note": "Collins explicitly gives hot spot and hotspot as spelling variants for an area with fighting or serious political trouble, matching this entry."
+  },
+  {
+    "entry": "doze-off",
+    "add": [
+      "drop off"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english-thesaurus/doze-off",
+    "note": "Collins lists drop off as an informal synonym of doze off in the sense of falling into a light sleep."
+  },
+  {
+    "entry": "insurance-company",
+    "add": [
+      "insurance firm"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/insurance-firm",
+    "note": "Collins attests insurance firm for a business selling insurance; firm is an organization providing a paid service, matching this company sense."
+  },
+  {
+    "entry": "vegetable-garden",
+    "add": [
+      "vegetable patch"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/vegetable-patch",
+    "note": "Collins defines a vegetable patch as part of a garden used for growing vegetables, matching this household vegetable-growing plot."
+  },
+  {
+    "entry": "electroshock",
+    "add": [
+      "electroshock therapy"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/electroconvulsive-therapy",
+    "note": "Collins identifies electroshock therapy as another name for electroconvulsive therapy, matching this psychiatric treatment sense."
+  },
+  {
+    "entry": "round2588-mortality-rate",
+    "add": [
+      "mortality rate"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/mortality-rate",
+    "note": "Collins defines mortality rate as another term for death rate, matching this specific rate-of-deaths sense."
+  },
+  {
+    "entry": "round3067-trolley-streetcar",
+    "add": [
+      "streetcar",
+      "tramcar",
+      "trolley car"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/streetcar",
+    "note": "Collins gives streetcar as the US name for this electric rail vehicle and lists trolley car and tramcar as alternative names."
+  },
+  {
+    "entry": "panpipe",
+    "add": [
+      "Pandean pipe"
+    ],
+    "source": "https://ahdictionary.com/word/search.html?q=panpipe",
+    "note": "The American Heritage Dictionary lists Pandean pipe as another name for the panpipe; Collins gives the plural Pandean pipes for the same instrument."
+  },
+  {
+    "entry": "over-and-over",
+    "add": [
+      "over and over again",
+      "time and time again"
+    ],
+    "source": "https://www.collinsdictionary.com/us/dictionary/english-thesaurus/over-and-over-again",
+    "note": "Collins lists both phrases as synonyms in the repeated-action sense of over and over."
+  },
+  {
+    "entry": "scare-off",
+    "add": [
+      "scare away"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/scare-off",
+    "note": "Collins defines scare off and scare away as frightening a person or animal so that they leave."
+  },
+  {
+    "entry": "double-bass",
+    "add": [
+      "string bass"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/string-bass",
+    "note": "Collins identifies string bass as another name for the double bass instrument."
+  },
+  {
+    "entry": "round2556-minute-angle",
+    "add": [
+      "minute of arc"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/minute-of-arc",
+    "note": "Collins defines minute of arc as another name for the angular unit equal to one sixtieth of a degree."
+  },
+  {
+    "entry": "quarter",
+    "add": [
+      "one-quarter"
+    ],
+    "source": "https://dictionary.cambridge.org/dictionary/english/quarter",
+    "note": "Cambridge define quarter como una de cuatro partes iguales; Open English WordNet coloca one-quarter en el mismo synset que quarter, fourth y one-fourth."
+  },
+  {
+    "entry": "coast",
+    "add": [
+      "seacoast"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/seacoast",
+    "note": "Collins cross-references seacoast to coast and defines it as land bordering the sea, matching the coastal-land noun sense."
+  },
+  {
+    "entry": "sticking-plaster",
+    "add": [
+      "adhesive plaster"
+    ],
+    "source": "https://www.collinsdictionary.com/us/dictionary/english-thesaurus/plaster",
+    "note": "Collins lists adhesive plaster among synonyms of plaster in the bandage sense, matching this British dressing sense."
+  },
+  {
+    "entry": "salt",
+    "add": [
+      "table salt"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/salt",
+    "note": "Collins lists table salt as a synonym in the food-seasoning sense; it is added to the food-salt sense of this combined entry."
+  },
+  {
+    "entry": "mountain-range",
+    "add": [
+      "range of mountains"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places range of mountains with mountain range and mountain chain in synset oewn-09426609-n, matching this connected-mountains sense."
+  },
+  {
+    "entry": "bibliophile",
+    "add": [
+      "booklover"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-09872087-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "erect",
+    "add": [
+      "vertical"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01238732-a, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "exacerbate",
+    "add": [
+      "aggravate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-00208618-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "tract",
+    "add": [
+      "parcel of land",
+      "piece of ground"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-08691133-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "pontiff",
+    "add": [
+      "Holy Father"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-10473089-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "ubiquity",
+    "add": [
+      "ubiquitousness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-13981742-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "corpse",
+    "add": [
+      "remains",
+      "stiff"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-05225393-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "cadaver",
+    "add": [
+      "remains",
+      "stiff"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-05225393-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "usage",
+    "add": [
+      "employment"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-00948944-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "cranium",
+    "add": [
+      "brainpan"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-05548146-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "distribute",
+    "add": [
+      "pass out"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-02206426-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "thermic",
+    "add": [
+      "caloric"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-02825392-a, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "bondage",
+    "add": [
+      "thralldom",
+      "thraldom"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-14020738-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "pistol",
+    "add": [
+      "side arm"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-03954735-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "phylogenesis",
+    "add": [
+      "organic evolution"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-13498226-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "uproot",
+    "add": [
+      "extirpate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01569697-v, oewn-01666012-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "interbreed",
+    "add": [
+      "hybridise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01432586-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "upwind",
+    "add": [
+      "into the wind"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-00095443-r, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "embrace-5",
+    "add": [
+      "squeeze"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01427110-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "hug-verb-embrace",
+    "add": [
+      "squeeze"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01427110-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "compel-2",
+    "add": [
+      "obligate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-02512195-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "poison-3",
+    "add": [
+      "toxicant"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-15056943-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "vanguard-2",
+    "add": [
+      "cutting edge"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-06219154-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "double-bass",
+    "add": [
+      "bull fiddle"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-02807100-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "repeat",
+    "add": [
+      "replicate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01738383-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "copulate-2",
+    "add": [
+      "couple"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01431486-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "round2383-latency-response",
+    "add": [
+      "latent period"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-15298227-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "round2385-latinize-alphabet",
+    "add": [
+      "Latinise",
+      "Romanise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-00997570-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "round2396-leeward-noun",
+    "add": [
+      "lee"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-08609908-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "round2409-lever-action",
+    "add": [
+      "jimmy",
+      "prise",
+      "prize"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01596175-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "add": [
+      "have intercourse",
+      "sleep with"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01429048-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "round2453-lower-position",
+    "add": [
+      "get down"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01977139-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "round2918-program-show",
+    "add": [
+      "program"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-06631935-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "round3288-wound-emotional",
+    "add": [
+      "bruise",
+      "injure"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01797206-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "nasal-bone",
+    "add": [
+      "os nasale"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-05285031-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "filamentous-2",
+    "add": [
+      "filiform"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-02422647-s, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "sperm",
+    "add": [
+      "spermatozoan"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-05465045-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "satyr-man-with-strong-sexual-desires",
+    "add": [
+      "lech"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-10572408-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "pneumonic",
+    "add": [
+      "pulmonic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-02946452-a, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+  },
+  {
+    "entry": "authorization",
+    "add": [
+      "authorisation"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-05184134-n, oewn-05203850-n with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "blowgun",
+    "add": [
+      "blowtube"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-02858533-n with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "desalinate",
+    "add": [
+      "desalinise",
+      "desalinize"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-00532984-v with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "devanagari",
+    "add": [
+      "Nagari",
+      "Nagari script"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-06364189-n with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "whorehouse",
+    "add": [
+      "bordello",
+      "bawdyhouse",
+      "cathouse",
+      "house of prostitution"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-04588881-n with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "hookah",
+    "add": [
+      "chicha",
+      "hubbly-bubbly",
+      "nargileh",
+      "sheesha",
+      "kalian"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-03538194-n with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "plagiarist",
+    "add": [
+      "plagiariser"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-10457029-n with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "curler",
+    "add": [
+      "roller"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-03154898-n with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "necropsy",
+    "add": [
+      "post-mortem",
+      "post-mortem examination",
+      "postmortem",
+      "postmortem examination"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-00142216-n with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "settle-down",
+    "add": [
+      "calm",
+      "chill out",
+      "cool off",
+      "simmer down"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-01767681-v with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "misdirect",
+    "add": [
+      "lead astray",
+      "misguide"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-02004320-v with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "resound",
+    "add": [
+      "reverberate",
+      "ring"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-02188233-v with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "abide",
+    "add": [
+      "bear",
+      "endure",
+      "stomach",
+      "tolerate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-00670017-v with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "elevate-2",
+    "add": [
+      "raise",
+      "upgrade"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-02402779-v with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "split-2",
+    "add": [
+      "separate",
+      "split up",
+      "carve up"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-02473085-v with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "label-2",
+    "add": [
+      "mark"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-01591414-v with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "deluge-2",
+    "add": [
+      "torrent",
+      "soaker"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-11522520-n with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "round2833-pile-quantity",
+    "add": [
+      "good deal",
+      "great deal",
+      "heap",
+      "mass",
+      "plenty",
+      "slew",
+      "stack"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-13796604-n with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "dreadful-2",
+    "add": [
+      "awful",
+      "dire",
+      "fearful",
+      "fearsome",
+      "horrific",
+      "terrible"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-00195400-s with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "round3131-unripe-development",
+    "add": [
+      "green",
+      "unripened"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-01497045-a with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "round3209-vomit-verb",
+    "add": [
+      "barf",
+      "puke",
+      "spew",
+      "upchuck",
+      "vomit up"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-00076153-v with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
   }
 ]

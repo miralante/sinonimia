@@ -618,19 +618,18 @@ function savedSettings(page) {
     JSON.parse(localStorage.getItem('sinonimia-idioma:accessibility') || 'null'));
 }
 
-/* The static template pages (about/, config/, legal/) ship their ES/EN text
+/* The static template pages (about/, legal/) ship their ES/EN text
    as paired `[data-lang-block]` blocks instead of i18n tables, so they have
    no `App.i18n` for the shared dropdown to talk to. It announces the change
    through `window.LocalePicker.onChange`, which about.js registers. Without
    that bridge the dropdown wrote the locale to localStorage and nothing
    else: it looked alive, and the page never changed language.
-   This walks all three so a future page cannot silently ship the dead one.
+   This walks both so a future page cannot silently ship the dead one.
    The list held `legal/index.html` twice: Playwright refuses a duplicate
    test title, so the whole file failed to load and none of these tests ran
    — the suite had never been wired into CI, which is how that survived. */
 const STATIC_LANG_PAGES = [
   'about/index.html',
-  'config/index.html',
   'legal/index.html',
 ];
 
@@ -1037,11 +1036,11 @@ test('29 — opening a word unlocks an achievement shown on "About the app"', as
   page.on('pageerror', err => errors.push(err.message));
   await waitForCards(page);
 
-  // Footer: "Sobre la app" sits right before "Configuración".
+  // The footer links to About the app immediately before legal information.
   const footerLinks = await page.locator('footer.pie .pie-enlaces > a').evaluateAll(
     links => links.map(a => a.getAttribute('href')));
   expect(footerLinks.indexOf('about/')).toBeGreaterThanOrEqual(0);
-  expect(footerLinks.indexOf('about/')).toBe(footerLinks.indexOf('config/') - 1);
+  expect(footerLinks.indexOf('legal/')).toBe(footerLinks.indexOf('about/') + 1);
 
   await page.locator('#word-list .card a').first().click();
   await expect(page.locator('#detail-view')).toBeVisible({ timeout: NAV_TIMEOUT });

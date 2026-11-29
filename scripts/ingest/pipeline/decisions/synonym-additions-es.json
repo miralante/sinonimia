@@ -211,5 +211,151 @@
     ],
     "source": "https://dle.rae.es/adherir",
     "note": "El DLE da unirse como sinónimo de adherirse en el sentido de sumarse o manifestar apoyo, que la ficha incluye al hablar de apoyar una idea."
+  },
+  {
+    "entry": "notar",
+    "add": [
+      "darse cuenta"
+    ],
+    "source": "https://dle.rae.es/notar",
+    "note": "En la acepción de percibir una sensación, el DLE define notar como percibirla o darse cuenta de ella."
+  },
+  {
+    "entry": "increpar",
+    "add": [
+      "echar una reprimenda"
+    ],
+    "source": "https://dle.rae.es/increpar",
+    "note": "La ficha define increpar como reprender con dureza y severidad; echar una reprimenda expresa esa misma acción en forma fraseológica."
+  },
+  {
+    "entry": "embarazar",
+    "add": [
+      "dejar embarazada"
+    ],
+    "source": "https://dle.rae.es/embarazar",
+    "note": "El DLE define la primera acepción de embarazar como dejar embarazada a una mujer, frase que la ficha aún no incluye."
+  },
+  {
+    "entry": "round2508-espichar-die-colloquial",
+    "add": [
+      "estirar la pata"
+    ],
+    "source": "https://dle.rae.es/espichar",
+    "note": "El DLE registra estirar la pata entre los sinónimos de espichar en su acepción coloquial de morir."
+  },
+  {
+    "entry": "insalubre",
+    "add": [
+      "no saludable"
+    ],
+    "source": "https://dle.rae.es/insalubre",
+    "note": "No saludable expresa la misma cualidad que insalubre: perjudicar la salud; la ficha ya contiene poco saludable, pero no esta equivalencia directa."
+  },
+  {
+    "entry": "malsano",
+    "add": [
+      "no saludable"
+    ],
+    "source": "https://dle.rae.es/malsano",
+    "note": "La definición del DLE, que perjudica la salud, coincide con no saludable en esta acepción adjetiva."
+  },
+  {
+    "entry": "acontecer",
+    "add": [
+      "tener lugar"
+    ],
+    "source": "https://dle.rae.es/acontecer",
+    "note": "La acepción intransitiva equivale a suceder u ocurrir; tener lugar expresa el mismo hecho de producirse un acontecimiento."
+  },
+  {
+    "entry": "particion",
+    "add": [
+      "repartición"
+    ],
+    "source": "https://dle.rae.es/partición",
+    "note": "El DLE define partición como la división de bienes y enumera repartición entre sus sinónimos; coincide con la acepción de reparto de bienes o responsabilidades de la ficha."
+  },
+  {
+    "entry": "opositor",
+    "add": [
+      "antagonista"
+    ],
+    "source": "https://dle.rae.es/opositor",
+    "note": "El DLE incluye antagonista entre los sinónimos de opositor en la acepción de persona que se opone a otra, que coincide con la ficha."
+  },
+  {
+    "entry": "chufleta",
+    "add": [
+      "chanza",
+      "burla",
+      "guasa",
+      "befa"
+    ],
+    "source": "https://dle.rae.es/chufleta",
+    "note": "El DLE lista chanza, burla, guasa y befa como sinónimos de chufleta en la acepción coloquial de broma o chanza."
+  },
+  {
+    "entry": "cuchufleta",
+    "add": [
+      "chanza",
+      "burla",
+      "zumba"
+    ],
+    "source": "https://dle.rae.es/cuchufleta",
+    "note": "El DLE lista chanza, burla y zumba como sinónimos de cuchufleta en la acepción coloquial de broma o chanza."
+  },
+  {
+    "entry": "gravamen",
+    "add": [
+      "impuesto",
+      "tributo",
+      "canon"
+    ],
+    "source": "https://dle.rae.es/gravamen",
+    "note": "El DLE enumera impuesto, tributo y canon como sinónimos de gravamen en la acepción de carga tributaria ligada a una propiedad o estado."
+  },
+  {
+    "entry": "nucleo",
+    "add": [
+      "corazón"
+    ],
+    "source": "https://dle.rae.es/núcleo",
+    "note": "El DLE da corazón como sinónimo de núcleo en la acepción de parte o punto central de algo, que coincide con la ficha."
+  },
+  {
+    "entry": "presidiario",
+    "add": [
+      "prisionero"
+    ],
+    "source": "https://dle.rae.es/presidiario",
+    "note": "El DLE enumera prisionero entre los sinónimos de presidiario para la persona que cumple condena en prisión."
+  },
+  {
+    "entry": "organizacion",
+    "add": [
+      "disposición"
+    ],
+    "source": "https://dle.rae.es/organización",
+    "note": "El DLE lista disposición como sinónimo de organización en la acepción de arreglo u orden, correspondiente a la ficha de planificación de tareas o recursos."
+  },
+  {
+    "entry": "emplazamiento",
+    "add": [
+      "sitio",
+      "posición"
+    ],
+    "source": "https://dle.rae.es/emplazamiento",
+    "note": "En la acepción de lugar donde se sitúa algo, sitio y posición expresan la misma localización que recoge la ficha."
+  },
+  {
+    "entry": "contravencion",
+    "add": [
+      "desobediencia",
+      "quebrantamiento",
+      "vulneración"
+    ],
+    "source": "https://dle.rae.es/contravención",
+    "note": "El DLE enumera desobediencia, quebrantamiento y vulneración entre los sinónimos de contravención en el sentido de infringir una norma; la ficha distingue ese sentido legal."
   }
 ]

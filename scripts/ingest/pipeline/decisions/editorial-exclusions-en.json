@@ -155942,5 +155942,115 @@
     "id": "aquarian",
     "word": "Aquarian",
     "reason": "Término específico de astrología para quien nació bajo el signo de Acuario; es poco conocido fuera de ese contexto."
+  },
+  {
+    "id": "round3492-aquarian-adjective",
+    "word": "Aquarian",
+    "reason": "Sentido astrológico para algo relativo a Acuario o a la era de Acuario; es específico de la astrología y poco conocido fuera de ese contexto."
+  },
+  {
+    "id": "round3492-aquarian-aquarium",
+    "word": "Aquarian",
+    "reason": "Nombre poco frecuente para quien tiene un acuario; «aquarium keeper» o «aquarist» son las formas más habituales."
+  },
+  {
+    "id": "aquatic",
+    "word": "aquatic",
+    "reason": "This sense refers to animals or plants living or growing in water; exclude it under the natural-world scope rule."
+  },
+  {
+    "id": "aquatint",
+    "word": "aquatint",
+    "reason": "A specialized and little-known printmaking technique and the print made with it; the verb is also limited to that specialist process."
+  },
+  {
+    "id": "round3492-aquatint-print",
+    "word": "aquatint",
+    "reason": "A specialized and little-known print made with the aquatint process."
+  },
+  {
+    "id": "round3492-aquatint-verb",
+    "word": "aquatint",
+    "reason": "A specialist verb for making an aquatint; the process is too little-known for the intended audience."
+  },
+  {
+    "id": "round3493-aqueduct-anatomy",
+    "word": "aqueduct",
+    "reason": "A specialized anatomical use for a passage in the body; it is not general-purpose vocabulary."
+  },
+  {
+    "id": "round3493-aqueous-geology",
+    "word": "aqueous",
+    "reason": "A specialized geological sense for material deposited in water; it is too narrow for the intended audience."
+  },
+  {
+    "id": "aquiline",
+    "word": "aquiline",
+    "reason": "A formal and little-known adjective for a hooked nose; the word is unlikely to be recognized by the intended audience."
+  },
+  {
+    "id": "round3493-aquiline-eagle",
+    "word": "aquiline",
+    "reason": "This sense specifically describes resemblance to an eagle and falls under the natural-world scope rule."
+  },
+  {
+    "id": "round3494-arachnid-adjective",
+    "word": "arachnid",
+    "reason": "This sense describes something related to arachnids and falls under the natural-world scope rule."
+  },
+  {
+    "id": "arachnologist",
+    "word": "Arachnologist",
+    "reason": "A specialist occupation studying arachnids; both the field and the animal group are too narrow for the intended audience."
+  },
+  {
+    "id": "arachnology",
+    "word": "Arachnology",
+    "reason": "A little-known specialist science focused on arachnids; it falls outside the intended general vocabulary."
+  },
+  {
+    "id": "aragonite",
+    "word": "Aragonite",
+    "reason": "A specialized mineral name with little use outside geology and mineral collecting."
+  },
+  {
+    "id": "aramaic",
+    "word": "Aramaic",
+    "reason": "A historical language and related adjective with limited use outside specialist religious and historical contexts; little-known to the intended audience."
+  },
+  {
+    "id": "round3495-aramaic-adjective",
+    "word": "Aramaic",
+    "reason": "An adjective tied to the historical region and people of Aram; it is little-known and not general-purpose vocabulary."
+  },
+  {
+    "id": "round3495-aramaic-script",
+    "word": "Aramaic",
+    "reason": "A specialized historical writing-system sense, little-known outside language history."
+  },
+  {
+    "id": "arboreal",
+    "word": "arboreal",
+    "reason": "This sense refers to animals living in trees and falls under the natural-world scope rule."
+  },
+  {
+    "id": "round3496-arboreal-adapted",
+    "word": "arboreal",
+    "reason": "This sense describes adaptation to living and moving in trees and falls under the natural-world scope rule."
+  },
+  {
+    "id": "round3496-arboreal-tree-like",
+    "word": "arboreal",
+    "reason": "This sense describes resemblance to trees and falls under the natural-world scope rule."
+  },
+  {
+    "id": "round3496-arboreal-tree-related",
+    "word": "arboreal",
+    "reason": "This sense is specifically about trees and falls under the natural-world scope rule."
+  },
+  {
+    "id": "arboreous",
+    "word": "arboreous",
+    "reason": "A rare adjective for a place covered with trees; it is little-known and falls under the natural-world scope rule."
   }
 ]

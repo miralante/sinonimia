@@ -127,9 +127,15 @@ function manifestDataFiles() {
 
 const dictionaryFiles = manifestDataFiles();
 const dictionaryBuilder = require("./build-dictionary-data.js");
-dictionaryFiles.forEach(function (relativePath) {
-  loadAsGlobal(relativePath, "window.DICCIONARIOS", "global.DICCIONARIOS");
-});
+// Loading thousands of small shards with one eval per file is very slow on
+// Windows. They are generated assignment/IIFE fragments, so evaluate them as
+// one script while keeping a source marker between files for useful errors.
+const dictionarySource = dictionaryFiles.map(function (relativePath) {
+  return "// source: " + relativePath + "\n" + fs.readFileSync(path.join(ROOT, relativePath), "utf8")
+    .split("window.DICCIONARIOS").join("global.DICCIONARIOS");
+}).join("\n;\n");
+// eslint-disable-next-line no-eval
+eval(dictionarySource);
 
 // The service worker keeps two caches (see sw.js): the shell (FILES, tied to
 // VERSION) and a data cache for the generated dictionary files, whose list it
@@ -200,6 +206,15 @@ const VALID_TOPICS = ["tramites", "salud", "vida-diaria", "finanzas", "vivienda"
   "arte", "comida", "historia", "naturaleza", "deportes", "juegos", "sociedad"];
 const imgDir = path.join(ROOT, "img");
 const imagesOnDisk = new Set(fs.readdirSync(imgDir));
+const editorialExclusionsByLanguage = {};
+languages.forEach(function (language) {
+  const exclusionPath = path.join(ROOT, "scripts/ingest/pipeline/decisions/editorial-exclusions-" + language + ".json");
+  editorialExclusionsByLanguage[language] = new Set(
+    fs.existsSync(exclusionPath)
+      ? JSON.parse(fs.readFileSync(exclusionPath, "utf8")).map(function (entry) { return entry.id; })
+      : []
+  );
+});
 
 languages.forEach(function (language) {
   const entries = DICCIONARIOS[language];
@@ -221,20 +236,25 @@ languages.forEach(function (language) {
       fail(language + "/" + entry.id + ": img/" + entry.image.id + ".png does not exist");
     }
 
-    [
-      ["example", entry.example],
-      ["exampleSynonym", entry.exampleSynonym],
-    ].forEach(function (pair) {
-      var fieldName = pair[0], value = pair[1];
-      if (!value || !value.text || !value.word) {
-        fail(language + "/" + entry.id + ": missing text or word in " + fieldName);
-        return;
-      }
-      var idx = normalize(value.text).indexOf(normalize(value.word));
-      if (idx === -1) {
-        fail(language + "/" + entry.id + ": \"" + value.word + "\" does not appear inside " + fieldName + ".text");
-      }
-    });
+    // Editorially excluded entries are not shipped. Still validate their IDs,
+    // pictograms, and translations above, but don't block release on examples
+    // that readers will never see.
+    if (!editorialExclusionsByLanguage[language].has(entry.id)) {
+      [
+        ["example", entry.example],
+        ["exampleSynonym", entry.exampleSynonym],
+      ].forEach(function (pair) {
+        var fieldName = pair[0], value = pair[1];
+        if (!value || !value.text || !value.word) {
+          fail(language + "/" + entry.id + ": missing text or word in " + fieldName);
+          return;
+        }
+        var idx = normalize(value.text).indexOf(normalize(value.word));
+        if (idx === -1) {
+          fail(language + "/" + entry.id + ": \"" + value.word + "\" does not appear inside " + fieldName + ".text");
+        }
+      });
+    }
 
     // `translation` is an OPTIONAL field — entries that resolve to their
     // counterpart by the shared-pictogram rule don't need it. When it IS
@@ -385,8 +405,13 @@ ok("dictionary source manifest and cache-busting checked (" + dictionaryFiles.le
 // js/dictionary-data.js. They are derived from the source shards by
 // scripts/build-dictionary-data.js, so this check regenerates them in memory
 // and fails on ANY difference: a stale file, a missing file, a leftover file
-// or a hand edit. Fix: node scripts/build-dictionary-data.js
-(function () {
+// or a hand edit. Fix: node scripts/build-dictionary-data.js. Rebuilding the
+// full production dataset uses several GB of memory, so skip this independent
+// derived-file check when earlier source checks already failed; those errors
+// are the actionable cause and are reported below.
+if (errorCount > 0) {
+  console.warn("↷ Skipping generated dictionary rebuild check because earlier checks failed.");
+} else (function () {
   let built;
   let productionDictionaries;
   try {

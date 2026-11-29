@@ -3,7 +3,7 @@
 
    `verify-language-in-drawer.js` mira solo la portada de cada proyecto. Eso
    no basta: el `locale-picker-config.js` —y con el, `languageInDrawer`— lo
-   cargan también about/, config/, legal/, team/, site/, dev/ y las 404. Si
+   cargan también about/, legal/, team/, site/, dev/ y las 404. Si
    en una de esas páginas el ⚙️ no se pinta, el desplegable se queda dentro
    de un cajón que nadie puede abrir y el idioma no se puede cambiar: verde
    en la portada, muerto en la subpágina.

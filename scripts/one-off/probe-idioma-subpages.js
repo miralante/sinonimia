@@ -18,7 +18,6 @@ const ORIGIN = process.env.SMOKE_BASE || 'http://127.0.0.1:4173';
 const PAGES = [
   ['index.html', 'la portada (referencia: esta SÍ funciona)'],
   ['about/index.html', 'about/'],
-  ['config/index.html', 'config/'],
   ['team/index.html', 'team/'],
   ['legal/index.html', 'legal/ (botones antiguos)'],
   ['legal/privacidad.html', 'legal/privacidad (botones antiguos)'],

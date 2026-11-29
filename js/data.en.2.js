@@ -9450,3 +9450,4 @@ DICCIONARIOS.en.push(...[{"id":"round2357-kind-adjective","word":"kind","image":
  set('menstruation',{definition:'The process in which the uterus sheds its lining through the vagina, usually as blood and tissue.',synonyms:['period','menstrual flow'],example:{word:'Menstruation',text:'Menstruation is part of a monthly cycle.'},exampleSynonym:{word:'A period',text:'A period is part of a monthly cycle.'}});
 })();
 ;(()=>{const e=globalThis.DICCIONARIOS.en.find(x=>x.id==="hickey");if(!e)throw new Error("Missing source entry en/hickey");e.id="love-bite";e.word="love bite";e.definition="A temporary mark on the skin caused by sucking or biting during kissing.";e.synonyms=["kiss mark"];e.example={word:"love bite",text:"She covered the love bite on her neck with a scarf."};e.exampleSynonym={word:"kiss mark",text:"She covered the kiss mark on her neck with a scarf."};})();
+

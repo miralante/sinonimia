@@ -1236,8 +1236,7 @@
     "set": {
       "definition": "Ataque o acción bélica al amanecer.",
       "synonyms": [
-        "alborada",
-        "albada"
+        "alborada"
       ]
     }
   },
@@ -269118,7 +269117,19 @@
       ]
     }
   },
-  {"entry":"cubitera","remove":[],"set":{"synonyms":["recipiente con hielo"],"exampleSynonym":{"word":"recipiente con hielo","text":"Dejó el recipiente con hielo junto a las bebidas."}}},
+  {
+    "entry": "cubitera",
+    "remove": [],
+    "set": {
+      "synonyms": [
+        "recipiente con hielo"
+      ],
+      "exampleSynonym": {
+        "word": "recipiente con hielo",
+        "text": "Dejó el recipiente con hielo junto a las bebidas."
+      }
+    }
+  },
   {
     "entry": "perinola-3",
     "remove": [],
@@ -271066,6 +271077,18 @@
     }
   },
   {
+    "entry": "alborada",
+    "remove": [
+      "albada"
+    ]
+  },
+  {
+    "entry": "aletazo",
+    "remove": [
+      "alazo"
+    ]
+  },
+  {
     "entry": "alejur",
     "remove": [
       "alajú"
@@ -271075,6 +271098,12 @@
     "entry": "abarquillar",
     "remove": [
       "alabear"
+    ]
+  },
+  {
+    "entry": "alvareque",
+    "remove": [
+      "albareque"
     ]
   }
 ]

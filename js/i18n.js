@@ -76,8 +76,8 @@
        (the app's hash router rewrites the URL and repaints). Reloading there
        would undo the change: the reload reads the URL — the hash — and not
        the preference that was just saved, so the reader would come back to
-       the previous language. The pages without the hook (about/, config/,
-       legal/) have no way to repaint, so they still reload. */
+       the previous language. Static pages without a repaint hook fall back
+       to a reload. */
     if (window.LocalePicker && typeof window.LocalePicker.onChange === 'function') return;
     window.location.reload();
   }

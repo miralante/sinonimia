@@ -57486,8 +57486,7 @@
           "set": {
             "synonyms": [
               "fabricante de albardas",
-              "vendedor de albardas",
-              "Albardonero"
+              "vendedor de albardas"
             ]
           },
           "unset": []
@@ -58659,9 +58658,7 @@
         "cuchichiar": {
           "set": {
             "synonyms": [
-              "cantar",
-              "chuchear",
-              "cantar (la perdiz)"
+              "cantar"
             ]
           },
           "unset": []
@@ -90376,17 +90373,17 @@
         },
         "cuenca": {
           "set": {
-            "definition": "Cavidad del cráneo donde se encuentra el ojo.",
+            "definition": "Hueco del cráneo donde está el ojo.",
             "synonyms": [
-              "cavidad ocular"
+              "hueco del ojo"
             ],
             "example": {
               "word": "cuenca",
-              "text": "La cuenca se encuentra detrás del ojo."
+              "text": "El médico revisó la cuenca del ojo después del golpe."
             },
             "exampleSynonym": {
-              "word": "cavidad ocular",
-              "text": "La cavidad ocular se encuentra detrás del ojo."
+              "word": "hueco del ojo",
+              "text": "El médico revisó el hueco del ojo después del golpe."
             }
           },
           "unset": []
@@ -90395,15 +90392,15 @@
           "set": {
             "definition": "Que piensa con claridad y entiende lo que ocurre a su alrededor.",
             "synonyms": [
-              "mentalmente sano"
+              "en su sano juicio"
             ],
             "example": {
               "word": "cuerdo",
               "text": "El médico comprobó que el testigo estaba cuerdo."
             },
             "exampleSynonym": {
-              "word": "mentalmente sano",
-              "text": "El médico comprobó que el testigo estaba mentalmente sano."
+              "word": "en su sano juicio",
+              "text": "El médico comprobó que el testigo estaba en su sano juicio."
             }
           },
           "unset": []
@@ -107950,20 +107947,37 @@
           },
           "unset": []
         },
-        "cubitera": {"set":{"definition":"Recipiente para hacer o servir cubitos de hielo. También, recipiente con hielo para mantener frías las botellas.","synonyms":["recipiente con hielo"],"example":{"word":"cubitera","text":"Dejó la cubitera con hielo junto a las bebidas."},"exampleSynonym":{"word":"recipiente con hielo","text":"Dejó el recipiente con hielo junto a las bebidas."}},"unset":[]},
+        "cubitera": {
+          "set": {
+            "definition": "Recipiente para hacer o servir cubitos de hielo. También, recipiente con hielo para mantener frías las botellas.",
+            "synonyms": [
+              "recipiente con hielo"
+            ],
+            "example": {
+              "word": "cubitera",
+              "text": "Dejó la cubitera con hielo junto a las bebidas."
+            },
+            "exampleSynonym": {
+              "word": "recipiente con hielo",
+              "text": "Dejó el recipiente con hielo junto a las bebidas."
+            }
+          },
+          "unset": []
+        },
         "cuchilleria": {
           "set": {
-            "definition": "Oficio de fabricar o vender cuchillos y otros cubiertos.",
+            "definition": "Trabajo de hacer o vender cuchillos. También, tienda, taller o zona de tiendas de cuchillos.",
             "synonyms": [
-              "fabricación de cuchillos"
+              "fabricación de cuchillos",
+              "tienda de cuchillos"
             ],
             "example": {
               "word": "cuchillería",
-              "text": "La cuchillería de Albacete tiene mucha tradición."
+              "text": "La cuchillería tiene mucha tradición en Albacete."
             },
             "exampleSynonym": {
               "word": "fabricación de cuchillos",
-              "text": "La fabricación de cuchillos de Albacete tiene mucha tradición."
+              "text": "La fabricación de cuchillos tiene mucha tradición en Albacete."
             }
           },
           "unset": []
@@ -123134,17 +123148,17 @@
         },
         "cuelgaplatos": {
           "set": {
-            "definition": "Utensilio o soporte donde se cuelgan los platos.",
+            "definition": "Utensilio para colgar platos decorativos en la pared.",
             "synonyms": [
-              "soporte para platos"
+              "soporte de pared para platos"
             ],
             "example": {
               "word": "cuelgaplatos",
-              "text": "Instalaron un cuelgaplatos sobre el fregadero."
+              "text": "El cuelgaplatos sostiene un plato decorativo en la pared."
             },
             "exampleSynonym": {
-              "word": "soporte para platos",
-              "text": "Instalaron un soporte para platos sobre el fregadero."
+              "word": "soporte de pared para platos",
+              "text": "El soporte de pared para platos sostiene un plato decorativo."
             }
           },
           "unset": []
@@ -123153,15 +123167,15 @@
           "set": {
             "definition": "Persona que cuenta historias para entretener a otras.",
             "synonyms": [
-              "narrador de historias"
+              "persona que cuenta historias"
             ],
             "example": {
               "word": "cuentacuentos",
               "text": "El cuentacuentos reunió a los niños en la biblioteca."
             },
             "exampleSynonym": {
-              "word": "narrador de historias",
-              "text": "El narrador de historias reunió a los niños en la biblioteca."
+              "word": "persona que cuenta historias",
+              "text": "La persona que cuenta historias reunió a los niños en la biblioteca."
             }
           },
           "unset": []
@@ -141850,9 +141864,10 @@
         },
         "cudrio": {
           "set": {
-            "definition": "Dicho de algo, crudo o sin curar ni preparar.",
+            "definition": "Que no está curado ni preparado, como el cuero o la tierra.",
             "synonyms": [
-              "sin curar"
+              "sin curar",
+              "sin preparar"
             ],
             "example": {
               "word": "cudrío",
@@ -145691,17 +145706,18 @@
         },
         "cuenton": {
           "set": {
-            "definition": "Persona que suele contar chismes.",
+            "definition": "En el habla informal, persona que suele contar chismes o mentiras.",
             "synonyms": [
-              "chismoso"
+              "chismoso",
+              "mentiroso"
             ],
             "example": {
               "word": "cuentón",
-              "text": "El cuentón del barrio reveló el secreto."
+              "text": "Nadie creyó al cuentón del barrio."
             },
             "exampleSynonym": {
               "word": "chismoso",
-              "text": "El chismoso del barrio reveló el secreto."
+              "text": "Nadie creyó al chismoso del barrio."
             }
           },
           "unset": []

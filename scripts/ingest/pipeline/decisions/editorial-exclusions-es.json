@@ -203201,5 +203201,193 @@
     "id": "albar",
     "word": "Albar",
     "reason": "Adjetivo poco usado para «blanco»; aparece sobre todo en combinaciones como «espino albar». «Blanco» es la forma común."
+  },
+  {
+    "id": "albarazado",
+    "word": "Albarazado",
+    "reason": "El lema no resulta de uso general actual; además, el DLE recoge un sentido colonial y otro marcado como poco usado."
+  },
+  {
+    "id": "albardan",
+    "word": "Albardán",
+    "reason": "Voz poco conocida para un bufón o juglar; no es vocabulario actual de uso general."
+  },
+  {
+    "id": "albardaneria",
+    "word": "Albardanería",
+    "reason": "Derivado poco conocido de «albardán», voz que también se excluye por su uso limitado."
+  },
+  {
+    "id": "albardela",
+    "word": "Albardela",
+    "reason": "Nombre poco conocido de una silla para domar potros, propio de un ámbito ecuestre específico."
+  },
+  {
+    "id": "albarderia",
+    "word": "Albardería",
+    "reason": "Nombre poco conocido de un oficio y de los establecimientos relacionados con las albardas."
+  },
+  {
+    "id": "albardero",
+    "word": "Albardero",
+    "reason": "Se excluye la ficha separada para evitar duplicar el oficio, que ya tiene una ficha activa como «albardonero». Ambas palabras son sinónimas.",
+    "evidence": [
+      "https://dle.rae.es/albardero",
+      "https://dle.rae.es/albardonero"
+    ]
+  },
+  {
+    "id": "albardinar",
+    "word": "Albardinar",
+    "reason": "Nombre poco conocido de un lugar donde crece el albardín; se refiere a vegetación y no es vocabulario general."
+  },
+  {
+    "id": "albardon",
+    "word": "Albardón",
+    "reason": "Aparejo ecuestre poco conocido; uno de los sentidos de la ficha está además restringido a usos rurales andaluces."
+  },
+  {
+    "id": "albardoneria",
+    "word": "Albardonería",
+    "reason": "Nombre poco conocido de un oficio o establecimiento relacionado con la fabricación de albardas."
+  },
+  {
+    "id": "albarejo",
+    "word": "Albarejo",
+    "reason": "Variante poco conocida de «candeal», limitada a ciertos tipos de trigo y pan."
+  },
+  {
+    "id": "albarelo",
+    "word": "Albarelo",
+    "reason": "Nombre poco conocido de un recipiente cerámico de farmacia, propio de un ámbito histórico y especializado."
+  },
+  {
+    "id": "albareque",
+    "word": "Albareque",
+    "reason": "La forma no aparece como lema en el DLE; la ficha no tiene respaldo lexicográfico verificable."
+  },
+  {
+    "id": "albarino",
+    "word": "Albarino",
+    "reason": "Afeite antiguo; el DLE lo define como algo que se usaba antiguamente y no cumple el criterio de uso actual."
+  },
+  {
+    "id": "albariza",
+    "word": "Albariza",
+    "reason": "Término geológico y vitícola muy específico, asociado a zonas concretas de Andalucía; poco conocido fuera de ese ámbito."
+  },
+  {
+    "id": "albarizo",
+    "word": "Albarizo",
+    "reason": "Adjetivo poco conocido y reemplazable por «blanquecino»; el otro sentido, «laguna salobre», también es específico."
+  },
+  {
+    "id": "albarrada",
+    "word": "Albarrada",
+    "reason": "Voz poco conocida para una pared o cerca de piedra o tierra; el sentido militar está marcado como poco usado y el de vasija es especializado."
+  },
+  {
+    "id": "albardonero",
+    "word": "Albardonero",
+    "reason": "Oficio poco conocido y específico, ligado a la fabricación o venta de albardas.",
+    "evidence": [
+      "https://dle.rae.es/albardero",
+      "https://dle.rae.es/albardonero"
+    ]
+  },
+  {
+    "id": "albarran",
+    "word": "Albarrán",
+    "reason": "El DLE limita uno de sus sentidos a Salamanca y marca los otros dos como desusados."
+  },
+  {
+    "id": "albarraneo",
+    "word": "Albarráneo",
+    "reason": "El DLE marca esta voz para «forastero» o «extranjero» como desusada."
+  },
+  {
+    "id": "albarranilla",
+    "word": "Albarranilla",
+    "reason": "Nombre de una planta; queda fuera del vocabulario de conocimiento natural."
+  },
+  {
+    "id": "albarrazado",
+    "word": "Albarrazado",
+    "reason": "Variante histórica de «albarazado», incluida en usos coloniales hoy desaconsejados; no tiene uso general actual."
+  },
+  {
+    "id": "albatoza",
+    "word": "Albatoza",
+    "reason": "Nombre de una embarcación antigua, sin uso actual general."
+  },
+  {
+    "id": "albazano",
+    "word": "Albazano",
+    "reason": "Color específico del pelaje de caballos, poco conocido fuera del ámbito ecuestre."
+  },
+  {
+    "id": "albazo",
+    "word": "Albazo",
+    "reason": "La ficha da una definición bélica que el DLE no recoge; sus sentidos documentados son una variante de «alborada» y una música ecuatoriana."
+  },
+  {
+    "id": "albear",
+    "word": "Albear",
+    "reason": "El sentido transitivo está restringido a Andalucía y Canarias; los sentidos de «mostrar blancura» son poco conocidos y no bastan para una entrada de uso general."
+  },
+  {
+    "id": "albedriador",
+    "word": "Albedriador",
+    "reason": "El DLE marca este adjetivo y sustantivo para «arbitrador» como desusado."
+  },
+  {
+    "id": "albeitar",
+    "word": "Albéitar",
+    "reason": "Voz culta y poco conocida para «veterinario»; no es la forma actual de uso general."
+  },
+  {
+    "id": "albeiteria",
+    "word": "Albeitería",
+    "reason": "Voz culta y poco conocida para la veterinaria; la forma habitual es «veterinaria»."
+  },
+  {
+    "id": "albeldar",
+    "word": "Albeldar",
+    "reason": "El DLE no reconoce este lema ni verifica la variante propuesta de «beldar»."
+  },
+  {
+    "id": "albellon",
+    "word": "Albellón",
+    "reason": "El DLE lo remite a «albollón»; es una variante poco conocida para un conducto de desagüe."
+  },
+  {
+    "id": "albenda",
+    "word": "Albenda",
+    "reason": "El DLE define esta colgadura como algo usado antiguamente; no cumple el criterio de uso actual."
+  },
+  {
+    "id": "albendera",
+    "word": "Albendera",
+    "reason": "Oficio histórico poco conocido de quien tejía o hacía albendas."
+  },
+  {
+    "id": "albengala",
+    "word": "Albengala",
+    "reason": "Nombre histórico y poco conocido de un tejido usado antiguamente como adorno de turbantes."
+  },
+  {
+    "id": "albentola",
+    "word": "Albéntola",
+    "reason": "Término poco conocido y especializado para una red de pesca de peces pequeños."
+  },
+  {
+    "id": "albergadura",
+    "word": "Albergadura",
+    "reason": "La ficha nombra una cueva de animales, ámbito excluido; el otro sentido está marcado como desusado."
+  },
+  {
+    "id": "albergueria",
+    "word": "Alberguería",
+    "reason": "El DLE marca como desusados los dos sentidos: posada y casa de acogida para personas pobres."
   }
 ]

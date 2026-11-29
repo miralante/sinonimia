@@ -11,8 +11,16 @@ const ROOT = path.resolve(__dirname, '../../..');
 const args = process.argv.slice(2);
 const lang = args.find(arg => arg === 'es' || arg === 'en');
 const dryRun = args.includes('--dry-run');
+const selectedEntries = new Set();
+for (let i = 0; i < args.length; i += 1) {
+  if (args[i] !== '--entry') continue;
+  const entryId = args[i + 1];
+  if (!entryId || entryId.startsWith('--')) throw new Error('--entry requires an entry ID');
+  selectedEntries.add(entryId);
+  i += 1;
+}
 if (!lang) {
-  console.error('Usage: node scripts/ingest/pipeline/apply-reviewed-synonym-additions.js <es|en> [--dry-run]');
+  console.error('Usage: node scripts/ingest/pipeline/apply-reviewed-synonym-additions.js <es|en> [--entry <id> ...] [--dry-run]');
   process.exit(2);
 }
 
@@ -30,10 +38,17 @@ vm.runInContext(fs.readFileSync(manifestPath, 'utf8'), ctx, { filename: 'js/dict
 const shardFiles = (ctx.SINONIMIA_DICTIONARY_SHARDS[lang] || []).map(shard => shard.file);
 const decisionPath = path.join(ROOT, 'scripts/ingest/pipeline/decisions', `synonym-additions-${lang}.json`);
 const decisions = JSON.parse(fs.readFileSync(decisionPath, 'utf8'));
+const decisionsByEntry = new Map(decisions.map(decision => [decision.entry, decision]));
+for (const entryId of selectedEntries) {
+  if (!decisionsByEntry.has(entryId)) throw new Error(`${lang}: no synonym-addition decision for ${entryId}`);
+}
+const selectedDecisions = selectedEntries.size
+  ? decisions.filter(decision => selectedEntries.has(decision.entry))
+  : decisions;
 const edits = new Map();
 let additions = 0;
 
-for (const decision of decisions) {
+for (const decision of selectedDecisions) {
   if (!decision.entry || !Array.isArray(decision.add) || decision.add.length === 0) {
     throw new Error(`${lang}: invalid synonym addition decision`);
   }

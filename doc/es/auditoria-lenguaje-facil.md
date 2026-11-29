@@ -5380,7 +5380,82 @@ Se revisaron ocho fichas activas. No se añadieron exclusiones.
 
 Se revisaron ocho fichas activas. No se añadieron exclusiones. Las fuentes base de `js/data.es.js` y las capas que sobrescribían estas fichas (`js/data.es.2b.js` y `js/data.es.4.js`) quedaron actualizadas.
 
-Siguiente lote pendiente: ocho fichas activas, en orden alfabético y aún sin revisar: `cucharetear`, `cucharrena`, `cucharro`, `cuchichear`, `cuchicheo`, `cuchichi`, `cuchichiar` y `cuchillada`.
+## Lote 495
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cucharetear` | Se sustituyen la acción de hacer ruido al comer y la definición extensa por los dos sentidos coloquiales del DLE, expresados directamente. [DLE](https://dle.rae.es/cucharetear) |
+| ES | `cucharrena` | Se explica la paleta con agujeros y cómo se usa; se conserva que el uso es de Segovia y Soria. [DLE](https://dle.rae.es/cucharrena) |
+| ES | `cucharro` | Se explica con palabras comunes la pieza de tabla que se usa en un barco; se ajustan el sinónimo y el ejemplo. [DLE](https://dle.rae.es/cucharro) |
+| ES | `cuchichear` | Se acorta la definición y se quita el sinónimo menos claro; se renueva el ejemplo. [DLE](https://dle.rae.es/cuchichear) |
+| ES | `cuchicheo` | Se reemplaza la definición circular por una explicación directa; se quitan sinónimos menos claros. [DLE](https://dle.rae.es/cuchicheo) |
+| ES | `cuchichi` | Se explica directamente como el canto de la perdiz y se quita un sinónimo repetido. [DLE](https://dle.rae.es/cuchich%C3%AD) |
+| ES | `cuchichiar` | Se quita la etiqueta «dicho de» y se explica directamente el canto de la perdiz. [DLE](https://dle.rae.es/cuchichiar) |
+| ES | `cuchillada` | Se resumen el golpe, la herida y los sentidos en plural; el ejemplo ahora coincide con el significado. [DLE](https://dle.rae.es/cuchillada) |
+
+Se revisaron ocho fichas activas. No se añadieron exclusiones. Las fuentes base de `js/data.es.js` y la capa editorial `js/data.es.4.js`, que sobrescribía estas fichas, quedaron actualizadas.
+
+## Lote 496
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cuchillar` | Se quita la etiqueta gramatical y se explican sus dos sentidos con palabras directas. [DLE](https://dle.rae.es/cuchillar) |
+| ES | `cuchillazo` | Se explica el golpe y la herida en dos frases breves; se cambia el ejemplo literario por una situación concreta. [DLE](https://dle.rae.es/cuchillazo) |
+| ES | `cuchilleria` | Se explican el trabajo, la tienda y el taller; también se actualiza el rebase que sobrescribía la ficha. [DLE](https://dle.rae.es/cuchiller%C3%ADa) |
+| ES | `cuchipanda` | Se quita «jolgorio» y se explica directamente la comida compartida; se conservan sinónimos claros. [DLE](https://dle.rae.es/cuchipanda) |
+| ES | `cuchufleta` | Se cambia la definición metalingüística por una explicación directa y se conserva con palabras sencillas su uso informal. [DLE](https://dle.rae.es/cuchufleta) |
+| ES | `cudrio` | Se quita «dicho de» y se explica que algo no está curado ni preparado; se actualiza el rebase. [DLE](https://dle.rae.es/cudr%C3%ADo) |
+| ES | `cuelebre` | Se sustituye la descripción larga por una explicación breve del dragón de las leyendas de Asturias y León. [DLE](https://dle.rae.es/cu%C3%A9lebre) |
+| ES | `cuelgaplatos` | Se precisa que sirve para colgar platos decorativos en una pared; se actualiza el rebase. [DLE](https://dle.rae.es/cuelgaplatos) |
+
+Se revisaron ocho fichas activas en español. No se añadieron exclusiones. La ficha ES `cuchipanda` sigue activa; la entrada EN homógrafa está excluida por ser una palabra española, según `editorial-exclusions-en.json`.
+
+Siguiente lote pendiente: ocho fichas activas, en orden alfabético y aún sin revisar: `cuesco`, `cuesquiza`, `prejudicial`, `cuestor`, `cuestura`, `cueto`, `cuevano` y `cuevudo`.
+
+## Lote 497
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cuellicorto` | Se usa una frase directa y se quita un sinónimo que podía significar «pequeño», no necesariamente «corto». [DLE](https://dle.rae.es/cuellicorto) |
+| ES | `cuellilargo` | Se explica directamente que tiene el cuello largo y se quita un sinónimo repetido. [DLE](https://dle.rae.es/cuellilargo) |
+| ES | `cuelmo` | Se separan sus sentidos y se aclara el uso regional; se quita la etiqueta «acepción antigua», que no aparece en el DLE actual. [DLE](https://dle.rae.es/cuelmo) |
+| ES | `cuenca` | Se cambia «cavidad» por «hueco» y se corrige el sinónimo hidrográfico, que no correspondía al sentido del ojo. [DLE](https://dle.rae.es/cuenca) |
+| ES | `cuenta-bancaria-conjunta` | Se explica que pertenece a dos o más personas, sin atribuirle permisos de uso que pueden variar. [DLE](https://dle.rae.es/cuenta) |
+| ES | `cuenta-bloqueada` | Se quita la suposición de que el bloqueo dure un tiempo determinado; se conserva una explicación breve. [DLE](https://dle.rae.es/cuenta) |
+| ES | `cuenta-de-credito` | Se sustituye la frase larga por una explicación breve de cómo permite pedir dinero hasta un límite. [DLE](https://dle.rae.es/cuenta) |
+| ES | `cuenta-de-valores` | Se explica directamente para qué sirve y se elimina la palabra innecesaria «especial». [CNMV](https://www.cnmv.es/Portal/Inversor/Glosario?id=0&idlng=1&lang=es&letra=C) |
+
+Se revisaron ocho fichas activas en español. No se añadieron exclusiones en este lote. Se comprobó además que `albardero` y `albardonero` están excluidas como entradas independientes por ser nombres de un oficio muy específico: fabricar o vender albardas. El DLE confirma que son sinónimas; ambas están ausentes del runtime. Los motivos y enlaces de evidencia constan en `editorial-exclusions-es.json`.
+
+## Lote 498
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cuenta-multidivisa` | Se acorta la definición y se explica que permite tener dinero en varias monedas. [Banco de España](https://clientebancario.bde.es/pcb/es/blog/que-es-una-cuenta-multidivisa-y-para-que-sirve.html) |
+| ES | `cuenta-nomina` | Se conserva que sirve para recibir el sueldo y se quita la promesa variable de cobrar menos comisiones. [Banco de España](https://clientebancario.bde.es/pcb/es/blog/el-banco-quiere-tu-nomina-.html) |
+| ES | `cuenta-remunerada` | Se explica directamente que paga intereses por los ahorros. [Banco de España](https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/cuentasdepositos/cuentascorriente/guia-textual/remuneracion/Tipo_de_interes.html) |
+| ES | `cuenta-verificada` | Se explica qué confirma la aplicación y se expresa la marca de verificación con palabras directas. |
+| ES | `cuentacuentos` | Se conserva la definición breve de la persona que cuenta historias; se cambia el sinónimo por una frase más sencilla. [DLE](https://dle.rae.es/cuentacuentos) |
+| ES | `cuentadante` | Se cambia la explicación administrativa larga por una frase directa sobre el dinero que la persona manejó. [DLE](https://dle.rae.es/cuentadante) |
+| ES | `cuentagotas` | Se acorta la descripción del utensilio y se explica la locución «con cuentagotas» en una frase breve. [DLE](https://dle.rae.es/cuentagotas) |
+| ES | `cuentahilos` | Se sustituye «lupa de gran aumento» por una explicación directa de su uso. [DLE](https://dle.rae.es/cuentah%C3%ADlos) |
+
+Se revisaron ocho fichas activas en español. No se añadieron exclusiones.
+
+## Lote 499
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cuentakilometros` | Se define directamente como el aparato que indica los kilómetros recorridos; se conserva el sentido activo del runtime. [DLE](https://dle.rae.es/cuentakil%C3%B3metros) |
+| ES | `cuentapasos` | Se explican en frases breves el conteo de pasos y la posible estimación de la distancia. [DLE](https://dle.rae.es/cuentapasos) |
+| ES | `cuentarrevoluciones` | Se explica con palabras comunes cuántas vueltas da el motor por minuto. [DLE](https://dle.rae.es/cuentarrevoluciones) |
+| ES | `cuentero` | Se corrige el ejemplo, que correspondía a quien narra cuentos y no al sentido activo de quien cuenta chismes o mentiras. [DLE](https://dle.rae.es/cuentero) |
+| ES | `cuentistica` | Se separan el género de los cuentos y el arte de escribirlos o contarlos. [DLE](https://dle.rae.es/cuent%C3%ADstico) |
+| ES | `cuentistico` | Se cambia «perteneciente o relativo» por una explicación directa. [DLE](https://dle.rae.es/cuent%C3%ADstico) |
+| ES | `cuenton` | Se marca con palabras sencillas que es un uso informal y se ajusta el ejemplo al sentido activo. [DLE](https://dle.rae.es/cuent%C3%B3n), [cuentista](https://dle.rae.es/cuentista) |
+| ES | `cuerdo` | Se conserva la definición breve y se sustituye «mentalmente sano» por una expresión más conocida. [DLE](https://dle.rae.es/cuerdo) |
+
+Se revisaron ocho fichas activas en español. No se añadieron exclusiones. Para poder regenerar el diccionario, se retiraron dos adiciones de sinónimos ligadas a una entrada EN ya excluida editorialmente; se conserva su exclusión documentada y la ficha no aparece como activa.
 
 ## Cobertura
 
@@ -5388,4 +5463,4 @@ En el inicio de esta auditoría, el runtime contenía 32.554 entradas ES y 27.25
 
 El barrido de definiciones que contienen «coloquial» encuentra 162 entradas ES activas. Son candidatas, no errores confirmados: la marca de registro puede ayudar a entender el uso. La ausencia de una ficha en el runtime no demuestra que esté excluida; solo se registra como exclusión cuando hay una decisión editorial documentada con su motivo y evidencia. La locución incompleta `round2497-a-esparragar-idiom` consta como excluida en la nota del lote 1 y no forma parte de las entradas activas revisadas.
 
-Última compilación verificada: 30.544 entradas ES y 25.968 EN, versión de caché sinonimia-v6210. El runtime tiene 56.512 entradas activas; quedan **54.578** sin revisión manual. Los lotes 300–494 reúnen 1.498 decisiones sobre 1.487 fichas identificadas por idioma e ID: 1.271 aparecen en el runtime y 216 no. De las activas de ese tramo, 1.267 son ES y 4 EN. En las 1.267 definiciones ES activas de estos lotes, ninguna frase supera las 12 palabras; la más larga tiene 12. Se revisaron también sinónimos y ejemplos en contexto. En total, las tablas de auditoría reúnen 2.635 filas y 2.558 fichas identificadas por idioma e ID. De ellas, 1.934 están activas en el runtime y 624 no aparecen en él; esa ausencia no confirma por sí sola una exclusión editorial. Las exclusiones nuevas se documentan por separado con su motivo y evidencia. La última comprobación completa `node scripts/check.js`, anterior al lote 225, terminó con código 1 por 76 discrepancias entre ejemplos y sinónimos; no se ha repetido después.
+Última compilación verificada: 30.528 entradas ES y 25.955 EN, versión de caché sinonimia-v6214. El runtime tiene 56.483 entradas activas; quedan **54.517** sin revisión manual. Los lotes 300–498 reúnen 1.530 decisiones sobre 1.519 fichas identificadas por idioma e ID: 1.303 aparecen en el runtime y 216 no. De las activas de ese tramo, 1.299 son ES y 4 EN. En las 1.299 definiciones ES activas de estos lotes, ninguna frase supera las 12 palabras; la más larga tiene 12. Se revisaron también sinónimos y ejemplos en contexto. En total, las tablas de auditoría reúnen 2.667 filas y 2.590 fichas identificadas por idioma e ID. De ellas, 1.966 están activas en el runtime y 624 no aparecen en él; esa ausencia no confirma por sí sola una exclusión editorial. Las exclusiones nuevas se documentan con su motivo y evidencia en los archivos editoriales. La última comprobación completa `node scripts/check.js`, anterior al lote 225, terminó con código 1 por 76 discrepancias entre ejemplos y sinónimos; no se ha repetido después.

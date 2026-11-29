@@ -7,7 +7,7 @@
    que lo creara.
 
    Por qué hace falta, con un caso real: las páginas estáticas de sinonimia
-   (about/, legal/, config/) no cargan js/i18n.js, así que no tienen
+   (about/, legal/) no cargan js/i18n.js, así que no tienen
    `App.i18n`, y su contenido no son tablas sino pares de bloques
    `[data-lang-block="es"|"en"]` que about.js muestra u oculta moviendo
    `data-lang` en <html>. El desplegable escribía el localStorage, avisaba a
@@ -48,7 +48,7 @@ const PATCHES = [
     "     nativeName, prev)`. Se llama SIEMPRE, tenga o no `App.i18n`:\n" +
     "     hay páginas cuyo contenido no son tablas sino pares de bloques\n" +
     "     `[data-lang-block]` que se muestran u ocultan moviendo un\n" +
-    "     atributo en <html> (las about/ legal/ config/ de sinonimia).\n"
+    "     atributo en <html> (about/ y legal/ de sinonimia).\n"
   ],
   /* 2) El objeto público, que antes no se creaba en ningún punto. */
   [

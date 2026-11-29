@@ -40,7 +40,6 @@ const CASOS = [
   ['apptonomia', 'team/index.html'],
   ['sinonimia', '404.html'],
   ['sinonimia', 'about/index.html'],
-  ['sinonimia', 'config/index.html'],
   ['sinonimia', 'index.html'],
   ['sinonimia', 'legal/index.html'],
   ['sinonimia', 'legal/privacidad.html'],

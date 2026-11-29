@@ -29,7 +29,13 @@ function run(options) {
     }
   });
   fs.readdirSync(jsDir).filter(function (f) {
-    return f.endsWith(".js") && requiredJs.indexOf("js/" + f) === -1 && !/^dict\..+\.js$/.test(f);
+    // Dictionary source shards are evaluated from the manifest by check.js,
+    // which parses their syntax once while loading the actual source data.
+    // Spawning one Node process per shard here repeats that parse thousands of
+    // times and makes the gate needlessly slow. Unlisted data shards are still
+    // rejected by check.js's manifest consistency check.
+    return f.endsWith(".js") && requiredJs.indexOf("js/" + f) === -1 &&
+      !/^dict\..+\.js$/.test(f) && !/^data\..+\.js$/.test(f);
   }).forEach(function (f) {
     try {
       execFileSync(process.execPath, ["--check", path.join(jsDir, f)]);

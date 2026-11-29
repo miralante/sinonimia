@@ -200,7 +200,7 @@ input:focus-visible {
      ambos, en modo oscuro el texto quedaba del mismo color que su
      fondo (1:1, invisible) al cambiar a azul.
      "!important" no es capricho: las páginas internas tienen
-     `.page-config a { color: ... }`, que es más específica que un
+     `.page-about-app a { color: ... }`, que es más específica que un
      `.skip-link` suelto y le pisaba el color. */
   background: var(--skip-fondo, var(--color-primario-oscuro)) !important;
   color: var(--skip-texto, #fff) !important;
@@ -1138,8 +1138,8 @@ span.detalle-navegacion-enlace {
 
 /* ==========================================================================
  * Pages: /about/ (about/index.html), /legal/ (legal/index.html,
- * legal/privacidad.html), /config/ (config/
- * index.html) and 404.html.
+ * legal/privacidad.html), /about-app/ (about-app/index.html)
+ * and 404.html.
  *
  * These pages were originally served with their own <style> blocks. They
  * have been moved here so they satisfy the strict `style-src-elem 'self'`
@@ -1150,21 +1150,21 @@ span.detalle-navegacion-enlace {
  *   .page-about       — about/index.html (project presentation)
  *   .page-legal       — legal/index.html (legal notice index)
  *   .page-privacidad  — legal/privacidad.html (privacy policy)
- *   .page-config      — config/index.html (settings / data reset)
+ *   .page-about-app      — about-app/index.html (achievements)
  *   .page-404         — 404.html (Cloudflare Pages not-found response)
  *
- * Layout is the same on all /about/, /legal/, /config/ pages
- * (hero header with language picker + sections in cards + footer with
+ * Informational pages share the same page shell and design tokens
+ * (hero header with language picker, cards and footer with
  * back-to-dict buttons); privacy only differs in narrower max-width
  * and a few list-style tweaks. Single .envoltorio + shared .cabecera
  * / .btn / .lang-btn / .pie-* / .pie-nota rules cover all of them.
  * ========================================================================== */
 .page-about,
 .page-legal,
-.page-config,
+.page-about-app,
 .page-404,
 .page-privacidad {
-  /* Estas páginas internas (about/legal/config) son una plantilla
+  /* Estas páginas informativas (about, about-app y legal) son una plantilla
      aparte con su propia paleta. Redeclarar aquí los tokens a valores
      claros los pisaba y anulaba la paleta oscura del tema entero: el
      skip-link quedaba con el texto del mismo color que su fondo y
@@ -1223,7 +1223,7 @@ span.detalle-navegacion-enlace {
    por mucho que la persona haya forzado el tema. */
 [data-theme="dark"] .page-about,
 [data-theme="dark"] .page-legal,
-[data-theme="dark"] .page-config,
+[data-theme="dark"] .page-about-app,
 [data-theme="dark"] .page-404,
 [data-theme="dark"] .page-privacidad {
   --color-fondo: #14161E;
@@ -1263,7 +1263,7 @@ span.detalle-navegacion-enlace {
    texto negro sobre negro. */
 [data-theme="contrast"] .page-about,
 [data-theme="contrast"] .page-legal,
-[data-theme="contrast"] .page-config,
+[data-theme="contrast"] .page-about-app,
 [data-theme="contrast"] .page-404,
 [data-theme="contrast"] .page-privacidad {
   --color-fondo: #FFFFFF;
@@ -1302,21 +1302,21 @@ span.detalle-navegacion-enlace {
    quedaba ilegible (1.53:1). */
 .page-about a:not(.suite-chrome-menu),
 .page-legal a:not(.suite-chrome-menu),
-.page-config a:not(.suite-chrome-menu),
+.page-about-app a:not(.suite-chrome-menu),
 .page-404 a:not(.suite-chrome-menu) { color: var(--color-primario-oscuro); }
 .page-about :focus-visible,
 .page-legal :focus-visible,
-.page-config :focus-visible,
+.page-about-app :focus-visible,
 .page-404 :focus-visible { outline: 3px solid var(--color-foco); outline-offset: 2px; }
 .page-about html,
 .page-legal html,
-.page-config html,
+.page-about-app html,
 .page-404 html { scroll-behavior: smooth; }
 
 .page-legal .envoltorio { max-width: 760px; }
-.page-config .envoltorio { max-width: 760px; }
+.page-about-app .envoltorio { max-width: 760px; }
 .page-legal .envoltorio,
-.page-config .envoltorio { margin: 0 auto; padding: 0 1.25rem 4rem; }
+.page-about-app .envoltorio { margin: 0 auto; padding: 0 1.25rem 4rem; }
 
 /* --- 404.html: the "page not found" landing (see also 404.html). --- */
 .page-404 .error-404 {
@@ -1367,8 +1367,8 @@ span.detalle-navegacion-enlace {
    (1.53:1 sobre el azul de la cabecera, 1.00:1 en alto contraste). */
 .page-legal header.cabecera .boton-cta,
 .page-legal header.cabecera .boton-cta:visited,
-.page-config header.cabecera .boton-cta,
-.page-config header.cabecera .boton-cta:visited,
+.page-about-app header.cabecera .boton-cta,
+.page-about-app header.cabecera .boton-cta:visited,
 .page-404 header.cabecera .boton-cta,
 .page-404 header.cabecera .boton-cta:visited,
 .page-privacidad header.cabecera .boton-cta,
@@ -1396,7 +1396,7 @@ span.detalle-navegacion-enlace {
 }
 
 .page-legal header.cabecera,
-.page-config header.cabecera,
+.page-about-app header.cabecera,
 .page-404 header.cabecera,
 .page-privacidad header.cabecera {
   /* El gradiente va con los tokens de cabecera, no con --color-primario:
@@ -1409,20 +1409,20 @@ span.detalle-navegacion-enlace {
   text-align: center;
 }
 .page-legal header.cabecera { padding: 2rem 1.25rem 1.75rem; }
-.page-config header.cabecera { padding: 2rem 1.25rem 1.75rem; }
+.page-about-app header.cabecera { padding: 2rem 1.25rem 1.75rem; }
 .page-legal header.cabecera .envoltorio,
-.page-config header.cabecera .envoltorio { padding: 0 1.25rem; }
+.page-about-app header.cabecera .envoltorio { padding: 0 1.25rem; }
 .page-legal .logo-about { font-size: 2.5rem; line-height: 1; margin-bottom: 0.25rem; }
-.page-config .logo-about { font-size: 2.5rem; line-height: 1; margin-bottom: 0.25rem; }
+.page-about-app .logo-about { font-size: 2.5rem; line-height: 1; margin-bottom: 0.25rem; }
 .page-legal header.cabecera h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
-.page-config header.cabecera h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
+.page-about-app header.cabecera h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
 .page-legal header.cabecera h1 span,
-.page-config header.cabecera h1 span { color: #ffd7a8; }
+.page-about-app header.cabecera h1 span { color: #ffd7a8; }
 .page-legal .lema { margin: 0; font-size: 1rem; opacity: 0.92; }
-.page-config .lema { margin: 0; font-size: 1rem; opacity: 0.92; }
+.page-about-app .lema { margin: 0; font-size: 1rem; opacity: 0.92; }
 
 .page-legal nav.indice,
-.page-config nav.indice {
+.page-about-app nav.indice {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -1430,9 +1430,9 @@ span.detalle-navegacion-enlace {
   font-size: 0.95rem;
 }
 .page-legal nav.indice { margin-top: 1.25rem; }
-.page-config nav.indice { margin-top: 1.25rem; }
+.page-about-app nav.indice { margin-top: 1.25rem; }
 .page-legal nav.indice a,
-.page-config nav.indice a {
+.page-about-app nav.indice a {
   /* Sobre la cabecera (azul solido), el color de enlace se leia a
      1.53:1. Va con el token de cabecera, que si se adapta al tema. */
   color: var(--cabecera-texto, #fff);
@@ -1442,10 +1442,10 @@ span.detalle-navegacion-enlace {
 }
 .page-legal nav.indice a:hover,
 .page-legal nav.indice a:focus-visible,
-.page-config nav.indice a:hover,
-.page-config nav.indice a:focus-visible { border-color: var(--cabecera-texto, #ffd7a8); }
+.page-about-app nav.indice a:hover,
+.page-about-app nav.indice a:focus-visible { border-color: var(--cabecera-texto, #ffd7a8); }
 
-.page-config main section {
+.page-about-app main section {
   background: var(--color-tarjeta);
   border: 1px solid var(--color-borde);
   border-radius: 12px;
@@ -1453,7 +1453,7 @@ span.detalle-navegacion-enlace {
   margin: 2rem 0;
   scroll-margin-top: 1rem;
 }
-.page-config main section {
+.page-about-app main section {
   background: var(--color-tarjeta);
   border: 1px solid var(--color-borde);
   border-radius: 12px;
@@ -1461,18 +1461,18 @@ span.detalle-navegacion-enlace {
   margin: 1.5rem 0;
   scroll-margin-top: 1rem;
 }
-.page-config main h2 {
+.page-about-app main h2 {
   color: var(--color-primario-oscuro);
   margin-top: 0;
   border-bottom: 2px solid var(--color-borde);
   padding-bottom: 0.5rem;
 }
-.page-config main h2 { font-size: 1.25rem; }
-.page-config main h3 { margin-top: 0; font-size: 1.05rem; }
-.page-config main p,
-.page-config main li { font-size: 1rem; }
-.page-config main ul { padding-left: 1.25rem; }
-.page-config main li { margin-bottom: 0.5rem; }
+.page-about-app main h2 { font-size: 1.25rem; }
+.page-about-app main h3 { margin-top: 0; font-size: 1.05rem; }
+.page-about-app main p,
+.page-about-app main li { font-size: 1rem; }
+.page-about-app main ul { padding-left: 1.25rem; }
+.page-about-app main li { margin-bottom: 0.5rem; }
 
 
 .page-legal .resumen {
@@ -1502,7 +1502,7 @@ span.detalle-navegacion-enlace {
 
 .page-legal footer[class*="pie-"],
 .page-privacidad footer[class*="pie-"],
-.page-config footer[class*="pie-"] {
+.page-about-app footer[class*="pie-"] {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -1511,10 +1511,10 @@ span.detalle-navegacion-enlace {
 }
 .page-about .btn,
 .page-legal .btn,
-.page-config .btn,
+.page-about-app .btn,
 .page-about .boton-cta,
 .page-legal .boton-cta,
-.page-config .boton-cta {
+.page-about-app .boton-cta {
   display: inline-block;
   font: inherit;
   font-weight: 700;
@@ -1529,11 +1529,11 @@ span.detalle-navegacion-enlace {
 .page-about .btn:focus-visible,
 .page-legal .btn:hover,
 .page-legal .btn:focus-visible,
-.page-config .btn:hover,
-.page-config .btn:focus-visible { background: var(--color-primario); color: var(--texto-sobre-primario, #fff); }
+.page-about-app .btn:hover,
+.page-about-app .btn:focus-visible { background: var(--color-primario); color: var(--texto-sobre-primario, #fff); }
 .page-about .pie-nota,
 .page-legal .pie-nota,
-.page-config .pie-nota {
+.page-about-app .pie-nota {
   text-align: center;
   font-size: 0.85rem;
   /* Gris fijo #666 daba 5.3:1 en claro pero se quedaba igual en
@@ -1547,8 +1547,8 @@ span.detalle-navegacion-enlace {
  * page reuses the attribute.
  *
  * These rules are `!important` on purpose. The attribute is what decides
- * which language is on screen, and plain rules lose: `.page-config
- * nav.indice { display: flex }` and `.page-config .boton-peligro
+ * which language is on screen, and plain rules lose: `.page-about-app
+ * nav.indice { display: flex }` and `.page-about-app .boton-peligro
  * { display: inline-block }` are later and at least as specific, so nine
  * Spanish blocks stayed on screen after switching to English (the nav, the
  * section leads, the storage keys and the delete button). It never showed
@@ -1561,33 +1561,30 @@ span.detalle-navegacion-enlace {
  */
 .page-about [data-lang-block],
 .page-legal [data-lang-block],
-.page-config [data-lang-block],
+.page-about-app [data-lang-block],
 .page-privacidad [data-lang-block] { display: none !important; }
 html[data-lang="es"] .page-about [data-lang-block="es"],
 html[data-lang="es"] .page-legal [data-lang-block="es"],
-html[data-lang="es"] .page-config [data-lang-block="es"],
+html[data-lang="es"] .page-about-app [data-lang-block="es"],
 html[data-lang="es"] .page-privacidad [data-lang-block="es"] { display: block !important; }
 html[data-lang="en"] .page-about [data-lang-block="en"],
 html[data-lang="en"] .page-legal [data-lang-block="en"],
-html[data-lang="en"] .page-config [data-lang-block="en"],
+html[data-lang="en"] .page-about-app [data-lang-block="en"],
 html[data-lang="en"] .page-privacidad [data-lang-block="en"] { display: block !important; }
 html[data-lang="es"] .page-about span[data-lang-block="es"],
 html[data-lang="en"] .page-about span[data-lang-block="en"],
 html[data-lang="es"] .page-legal span[data-lang-block="es"],
 html[data-lang="en"] .page-legal span[data-lang-block="en"],
-html[data-lang="es"] .page-config span[data-lang-block="es"],
-html[data-lang="en"] .page-config span[data-lang-block="en"],
+html[data-lang="es"] .page-about-app span[data-lang-block="es"],
+html[data-lang="en"] .page-about-app span[data-lang-block="en"],
 html[data-lang="es"] .page-privacidad span[data-lang-block="es"],
 html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inline !important; }
 
-/* --- config.html: settings / data-reset page (suite-wide §B.6.2
- * contract). The reset is a destructive action, so the button is given
- * the loudest available token (--color-peligro, AAA contrast against
- * white at 7.6:1) and the two-step confirmation lives in config.js,
- * not in CSS.
+/* --- Shared page-shell styles. The About the app page shows achievements;
+ * its interactive behavior lives in JavaScript, not in CSS.
  */
-.page-config main section { padding: 1.5rem 1.5rem 1.75rem; }
-.page-config .lista-datos {
+.page-about-app main section { padding: 1.5rem 1.5rem 1.75rem; }
+.page-about-app .lista-datos {
   list-style: none;
   padding: 0;
   margin: 1rem 0 0;
@@ -1595,7 +1592,7 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   grid-template-columns: 1fr;
   gap: 0.75rem;
 }
-.page-config .lista-datos li {
+.page-about-app .lista-datos li {
   background: var(--color-fondo);
   border: 1px solid var(--color-borde);
   border-radius: 10px;
@@ -1603,15 +1600,15 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   font-size: 1rem;
   line-height: 1.5;
 }
-.page-config .lista-datos li strong { color: var(--color-primario-oscuro); display: block; margin-bottom: 0.25rem; }
-.page-config .lista-datos li code {
+.page-about-app .lista-datos li strong { color: var(--color-primario-oscuro); display: block; margin-bottom: 0.25rem; }
+.page-about-app .lista-datos li code {
   display: block;
   margin-top: 0.4rem;
   font-size: 0.85rem;
   color: #555;
   word-break: break-all;
 }
-.page-config .nota {
+.page-about-app .nota {
   margin-top: 1rem;
   padding: 0.75rem 1rem;
   /* Fondo y borde con tokens: fijos, el crema claro se quedaba en el
@@ -1622,13 +1619,13 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   border-radius: 10px;
   font-size: 0.95rem;
 }
-.page-config .actions {
+.page-about-app .actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
   margin-top: 1rem;
 }
-.page-config .boton-peligro {
+.page-about-app .boton-peligro {
   display: inline-block;
   font: inherit;
   font-weight: 700;
@@ -1640,12 +1637,12 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   background: var(--color-peligro);
   cursor: pointer;
 }
-.page-config .boton-peligro:hover,
-.page-config .boton-peligro:focus-visible {
+.page-about-app .boton-peligro:hover,
+.page-about-app .boton-peligro:focus-visible {
   background: #7f1d1d;
   border-color: #7f1d1d;
 }
-.page-config .boton-secundario {
+.page-about-app .boton-secundario {
   display: inline-block;
   font: inherit;
   font-weight: 700;
@@ -1657,12 +1654,12 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   background: var(--color-tarjeta);
   cursor: pointer;
 }
-.page-config .boton-secundario:hover,
-.page-config .boton-secundario:focus-visible {
+.page-about-app .boton-secundario:hover,
+.page-about-app .boton-secundario:focus-visible {
   border-color: var(--color-primario-oscuro);
   color: var(--color-primario-oscuro);
 }
-.page-config .aviso {
+.page-about-app .aviso {
   margin-top: 1rem;
   padding: 0.75rem 1rem;
   background: #fef2f2;
@@ -1671,7 +1668,7 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   border-radius: 10px;
   font-size: 0.95rem;
 }
-.page-config .confirmado {
+.page-about-app .confirmado {
   margin-top: 1rem;
   padding: 0.75rem 1rem;
   background: #ecfdf5;
@@ -1682,7 +1679,7 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
 }
 
 /* about-app/index.html — "About the app" page with the achievements
- * grid (js/achievements.js). The body also carries .page-config, so the
+ * grid (js/achievements.js). The body also carries .page-about-app, so the
  * header, cards, buttons and footer come from the rules above; only the
  * badge grid lives here. Text stays at easy-read sizes (no tiny labels).
  */
@@ -1734,12 +1731,12 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
 
 @media print {
   .page-legal header.cabecera,
-  .page-config header.cabecera { background: none; color: var(--color-texto); }
+  .page-about-app header.cabecera { background: none; color: var(--color-texto); }
   .page-legal header.cabecera h1 span,
-  .page-config header.cabecera h1 span { color: var(--color-acento); }
-  .page-config nav.indice, .page-legal nav.indice, .page-legal footer[class*="pie-"], .page-privacidad footer[class*="pie-"], .page-config footer[class*="pie-"] { display: none; }
+  .page-about-app header.cabecera h1 span { color: var(--color-acento); }
+  .page-about-app nav.indice, .page-legal nav.indice, .page-legal footer[class*="pie-"], .page-privacidad footer[class*="pie-"], .page-about-app footer[class*="pie-"] { display: none; }
   .page-legal main section,
-  .page-config main section { break-inside: avoid; border: none; padding: 0; }
+  .page-about-app main section { break-inside: avoid; border: none; padding: 0; }
 }
 
 /* ---------- Responsive: tablet (641px–1023px) ----------

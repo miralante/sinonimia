@@ -1,7 +1,7 @@
 /*
- * about.js — shared language switcher for the static "hidden" routes of
- * Sinonimia (about/index.html, legal/index.html, and any future route that
- * uses the same markup — config/ already loads this script too).
+ * about.js — shared language switcher for the static informational routes
+ * of Sinonimia (about/index.html, legal/index.html, and any future route
+ * that uses the same markup).
  *
  * These pages are not linked from index.html, the READMEs, or any
  * other doc: they are reached by typing the address directly. They

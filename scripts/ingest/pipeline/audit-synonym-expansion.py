@@ -122,6 +122,25 @@ def definition_overlap(definition: str, gloss: str) -> float:
     return round(len(left & right) / len(left | right), 3) if left and right else 0.0
 
 
+def load_exclusions(lang: str) -> dict[tuple[str, str], dict]:
+    path = ROOT / "scripts" / "ingest" / "pipeline" / "decisions" / f"synonym-exclusions-{lang}.json"
+    if not path.is_file():
+        return {}
+    decisions = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(decisions, list):
+        raise ValueError(f"{path}: expected a JSON array")
+    exclusions = {}
+    for decision in decisions:
+        if (not isinstance(decision, dict) or not decision.get("entry") or
+                not decision.get("candidate") or not str(decision.get("reason", "")).strip()):
+            raise ValueError(f"{path}: every exclusion requires entry, candidate, and reason")
+        key = (str(decision["entry"]), norm(decision["candidate"]))
+        if key in exclusions:
+            raise ValueError(f"{path}: duplicate exclusion for {key[0]}/{key[1]}")
+        exclusions[key] = decision
+    return exclusions
+
+
 def review_language(lang: str, entries: list[dict], groups: dict[str, dict]) -> tuple[list[dict], dict]:
     by_lemma = index_groups(groups)
     headwords: dict[str, list[str]] = defaultdict(list)
@@ -183,8 +202,17 @@ def review_language(lang: str, entries: list[dict], groups: dict[str, dict]) -> 
                 "existingHeadwordCollisionIds": collision_ids,
                 "alreadyUsedAsSynonymElsewhere": key in established_synonyms,
             })
-    stats["candidateCount"] = len(proposals)
-    return proposals, stats
+    exclusions = load_exclusions(lang)
+    raw_candidate_count = len(proposals)
+    kept = [proposal for proposal in proposals
+            if (proposal["entryId"], norm(proposal["candidate"])) not in exclusions]
+    matched_exclusions = raw_candidate_count - len(kept)
+    stats["rawCandidateCount"] = raw_candidate_count
+    stats["reviewedExclusionCount"] = len(exclusions)
+    stats["matchedReviewedExclusionCount"] = matched_exclusions
+    stats["pendingCandidateCount"] = len(kept)
+    stats["candidateCount"] = raw_candidate_count
+    return kept, stats
 
 
 def main() -> int:
@@ -201,7 +229,7 @@ def main() -> int:
         data, stats = review_language(lang, dictionaries[lang], loader())
         proposals.extend(data)
         summaries[lang] = stats
-    output = {"method": "same-synset plus at least one existing synonym seed; manual review required",
+    output = {"method": "same-synset plus at least one existing synonym seed; explicit exclusions are omitted",
               "summaries": summaries, "candidates": proposals}
     destination = Path(args.out).resolve()
     destination.parent.mkdir(parents=True, exist_ok=True)

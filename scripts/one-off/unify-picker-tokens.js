@@ -54,10 +54,6 @@ const EDITS = [
     ['locale-picker.css?v=sinonimia-v4aa', 'locale-picker.css?v=' + COMPONENT_TOKEN],
     ['locale-picker.js?v=sinonimia-v4aa', 'locale-picker.js?v=' + COMPONENT_TOKEN],
   ]],
-  ['config/index.html', [
-    ['locale-picker.css?v=sinonimia-v4aa', 'locale-picker.css?v=' + COMPONENT_TOKEN],
-    ['locale-picker.js?v=sinonimia-v4aa', 'locale-picker.js?v=' + COMPONENT_TOKEN],
-  ]],
   ['team/index.html', [
     ['locale-picker.css?v=sinonimia-v4aa', 'locale-picker.css?v=' + COMPONENT_TOKEN],
     ['locale-picker.js?v=sinonimia-v4aa', 'locale-picker.js?v=' + COMPONENT_TOKEN],

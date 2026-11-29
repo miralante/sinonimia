@@ -97,6 +97,12 @@ definitions or complete synsets are copied into the app. See
 [`doc/en/sources-guide.md`](../../doc/en/sources-guide.md) for the editorial
 review rule.
 
+When a reviewed proposal is not an appropriate synonym or has multiple
+competing destinations, record `{ "entry", "candidate", "reason" }` in
+`decisions/synonym-exclusions-<lang>.json`. The audit omits those reviewed
+proposals from the next pending report, while keeping the source totals and
+matched-exclusion count visible.
+
 **Pictogram visual verification, cheaply**: fetch the ARASAAC
 `_300.png` preset (300×300, ≈120 vision tokens) for the temporary copy
 you view with the Read tool to decide — not the `_500.png` (≈333

@@ -1,0 +1,22 @@
+[
+  {
+    "entry": "dismount",
+    "candidate": "get down",
+    "reason": "La expresión tiene varios sentidos y el informe la propone para destinos distintos; no se puede resolver con seguridad a esta ficha única."
+  },
+  {
+    "entry": "lower-2",
+    "candidate": "get down",
+    "reason": "El synset propuesto significa mover algo hacia abajo y no coincide con esta ficha, que significa desanimar."
+  },
+  {
+    "entry": "round2453-lower-position",
+    "candidate": "get down",
+    "reason": "Aunque este sentido físico coincide, la misma expresión aparece en propuestas para desmontar y para desanimar; añadirla a un único destino haría ambigua la búsqueda."
+  },
+  {
+    "entry": "bring-down-depress",
+    "candidate": "get down",
+    "reason": "El synset propuesto significa mover algo hacia abajo y no coincide con esta ficha, que significa entristecer o quitar esperanza."
+  }
+]
