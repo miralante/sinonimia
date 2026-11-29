@@ -343,7 +343,7 @@
 {const i=d.findIndex(q=>q.id==="colegiado");if(i<0)throw Error("Missing entry colegiado");d[i]["example"].text="El colegiado detuvo el partido por una falta.";}
 {const i=d.findIndex(q=>q.id==="corrupto");if(i<0)throw Error("Missing entry corrupto");d[i]["exampleSynonym"].text="El funcionario que incurre en corrupción aceptó dinero ilegal.";}
 {const i=d.findIndex(q=>q.id==="criminalizar");if(i<0)throw Error("Missing entry criminalizar");d[i]["exampleSynonym"].text="La ley puede tipificar como delito la venta de esos productos.";}
-{const i=d.findIndex(q=>q.id==="cuatrimestre");if(i<0)throw Error("Missing entry cuatrimestre");d[i]["exampleSynonym"].text="El curso se divide en un periodo de cuatro meses.";}
+{const i=d.findIndex(q=>q.id==="cuatrimestre");if(i<0)throw Error("Missing entry cuatrimestre");d[i]["exampleSynonym"].text="El curso se divide en dos periodos de cuatro meses.";}
 {const i=d.findIndex(q=>q.id==="despenalizar");if(i<0)throw Error("Missing entry despenalizar");d[i]["exampleSynonym"].text="El país decidió retirar sanciones penales por esa conducta.";}
 {const i=d.findIndex(q=>q.id==="detentar");if(i<0)throw Error("Missing entry detentar");d[i]["example"].text="El dictador llegó a detentar el poder sin apoyo legal.";}
 {const i=d.findIndex(q=>q.id==="detentar");if(i<0)throw Error("Missing entry detentar");d[i]["exampleSynonym"].text="El funcionario llegó a ejercer sin título legítimo el cargo público.";}

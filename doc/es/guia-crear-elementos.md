@@ -119,24 +119,22 @@ decisión editorial ni duplicar contenido:
    exclusiones de fichas concretas. Si una decisión afecta a otra acepción
    del mismo lema, no la apliques automáticamente a la candidata: compara
    el `id`, la definición y el motivo.
-2. **Busca la palabra como lema y como sinónimo en el diccionario del
-   idioma.** El informe detallado permite localizar coincidencias sin abrir
-   los grandes archivos de datos:
+2. **Busca la palabra tanto como lema como en la lista de sinónimos del
+   diccionario del idioma.** Puede estar registrada solo como sinónimo, así
+   que no basta con comprobar los lemas. El informe detallado permite localizar
+   coincidencias sin abrir los grandes archivos de datos:
 
    ```sh
    node scripts/content-status.js --detalle --lang {idioma} | rg -i --fixed-strings "{palabra}"
    ```
 
-   **Precaución:** una coincidencia puede estar en el campo del lema o en la
-   lista de sinónimos. Revisa cuál de los dos campos coincide antes de decidir
-   que la palabra no está en el diccionario. Si aparece como lema, comprueba
-   si la ficha ya cubre la misma acepción o si la candidata propone otra que
-   merezca entrada propia. Si aparece como sinónimo, revisa a qué ficha
-   pertenece: la palabra ya se puede encontrar desde esa ficha, pero quizá
-   necesite una entrada propia si aporta una acepción o información distinta.
-   Una coincidencia en un ejemplo tampoco equivale a una entrada ni a un
-   sinónimo. No descartes ni dupliques la candidata sin revisar el tipo de
-   coincidencia.
+   **Precaución:** la palabra puede figurar como lema o solo como sinónimo.
+   Comprueba en qué campo aparece antes de decidir si ya está incluida. Si es
+   un lema, revisa si la ficha cubre la misma acepción que la candidata. Si es
+   un sinónimo, revisa a qué ficha pertenece: quizá ya baste para encontrar la
+   palabra, aunque una acepción distinta puede justificar una ficha propia.
+   Una coincidencia en un ejemplo no cuenta como lema ni como sinónimo. No
+   descartes ni dupliques la candidata sin revisar el tipo de coincidencia.
 3. **Revisa la categoría.** Busca posibles solapamientos de concepto,
    sinónimos y escenarios de ejemplo en la categoría donde iría la nueva
    ficha:
@@ -155,9 +153,9 @@ pasos tanto a candidatas de cualquier fuente como a fichas que ya existen.
 #### 1. Confirma que la palabra es válida
 
 - Debe estar documentada, ser válida y tener un uso actual que la persona
-  pueda encontrar. Descarta voces arcaicas, en desuso, raras, poco conocidas
-  o de uso muy limitado, aunque aparezcan en un diccionario. Que una palabra
-  sea técnica no basta para descartarla: conserva los términos actuales y
+  pueda encontrar. Descarta voces arcaicas, en desuso, raras, poco conocidas,
+  de uso muy limitado o propias de una región o país, aunque aparezcan en un
+  diccionario. Que una palabra sea técnica no basta para descartarla: conserva los términos actuales y
   útiles que aparecen en documentos reales del ámbito de Sinonimia.
 - Comprueba cada candidata nueva en el diccionario del idioma:
   [RAE/DLE](https://dle.rae.es/) para `es` o [Collins English
@@ -226,10 +224,22 @@ pasos tanto a candidatas de cualquier fuente como a fichas que ya existen.
 - Decide entre entrada y sinónimo según lo que necesite quien consulta:
   usa un sinónimo para una variante menor o una reformulación; crea una
   entrada cuando esa palabra necesite explicación, categoría, ejemplo o
-  forma gramatical propios. La búsqueda indexa la palabra, la definición y
-  los sinónimos (`matchesSearch` en `js/app.js`), pero encontrar una ficha
-  relacionada no garantiza que la palabra esté explicada con suficiente
-  claridad.
+  forma gramatical propios. Para revisar derivaciones, ejecuta
+  `node scripts/ingest/pipeline/audit-lexical-families.js <es|en> --word <lema>`
+  o genera un informe con `--out <ruta.json>`. La raíz compartida solo propone
+  una revisión: compara significado y uso antes de fusionar. Si la derivación
+  no necesita explicación propia pero tampoco funciona como sinónimo didáctico,
+  regístrala como alias de búsqueda en
+  `scripts/ingest/pipeline/decisions/search-alias-merges-<idioma>.json`.
+  Para rescatar formas de `rejected-words-<idioma>.txt`, genera candidatos con
+  `python scripts/ingest/pipeline/audit-rejected-search-aliases.py <es|en>` y
+  añade solo los destinos únicos y sin colisiones a
+  `scripts/ingest/pipeline/decisions/search-alias-additions-<idioma>.json`, con
+  su evidencia. El build aplica esas decisiones como alias de búsqueda, no como
+  sinónimos.
+  Al buscar un alias único, el producto muestra esa forma como título y enlaza
+  con la ficha canónica. Conserva fichas separadas cuando cambie el sentido o
+  el uso.
 - Revisa todas las acepciones difíciles de una palabra. Cada significado
   independiente que cumpla los criterios puede tener su propia ficha, con
   `id`, `situacion` y `definicion`; no lo añadas entre paréntesis al lema

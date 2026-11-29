@@ -1517,9 +1517,12 @@
       "synonyms": [
         "jofaina",
         "aljofaina",
-        "ajofaina",
         "lavacara"
-      ]
+      ],
+      "exampleSynonym": {
+        "word": "jofaina",
+        "text": "El diccionario explica el término «jofaina» en este caso."
+      }
     }
   },
   {
@@ -1530,7 +1533,6 @@
         "palangana",
         "jofaina",
         "aljébana",
-        "ajofaina",
         "lavacara"
       ],
       "exampleSynonym": {
@@ -1574,7 +1576,6 @@
     "set": {
       "synonyms": [
         "jofaina",
-        "ajofaina",
         "aljofaina",
         "ponchera",
         "lavacara"
@@ -9560,7 +9561,7 @@
       ]
     }
   },
-    {
+  {
     "entry": "costarriquenismo",
     "remove": [],
     "set": {
@@ -9691,8 +9692,8 @@
     "remove": [],
     "set": {
       "synonyms": [
-        "croscitar",
-        "crascitar"
+        "graznar",
+        "hacer el sonido del cuervo"
       ]
     }
   },
@@ -9792,7 +9793,7 @@
     "entry": "cuadriga",
     "remove": [],
     "set": {
-      "definition": "Ancient chariot drawn by four horses. It was used in races and celebrations."
+      "definition": "Carro tirado por cuatro caballos. También, los cuatro caballos que tiran del carro."
     }
   },
   {
@@ -9818,18 +9819,21 @@
     "entry": "cuartilla",
     "remove": [],
     "set": {
-      "definition": "Hoja de papel que equivale a una cuarta parte de un pliego.",
+      "definition": "Hoja de papel de un cuarto de pliego. También era una medida antigua para granos, líquidos o peso. Es una parte de la pata del caballo. En México, fue una moneda de plata. Antes, también se usaba para una estrofa de cuatro versos.",
       "synonyms": [
         "hoja de papel",
-        "cuarta parte de un pliego"
+        "medida antigua",
+        "parte de la pata del caballo",
+        "moneda de plata mexicana",
+        "estrofa de cuatro versos"
       ],
       "example": {
         "word": "cuartilla",
-        "text": "La estudiante escribió el resumen en una cuartilla."
+        "text": "El estudiante escribió el resumen en una cuartilla de papel."
       },
       "exampleSynonym": {
         "word": "hoja de papel",
-        "text": "La estudiante escribió el resumen en una hoja de papel."
+        "text": "El estudiante escribió el resumen en una hoja de papel."
       }
     }
   },
@@ -9839,7 +9843,7 @@
     "set": {
       "exampleSynonym": {
         "word": "periodo de cuatro meses",
-        "text": "El primer cuatrimestre es un periodo de cuatro meses."
+        "text": "El curso se divide en dos periodos de cuatro meses."
       }
     }
   },
@@ -9862,12 +9866,12 @@
     "remove": [],
     "set": {
       "example": {
-        "word": "Cúbico",
+        "word": "cúbico",
         "text": "El depósito cúbico mide un metro por lado."
       },
       "exampleSynonym": {
-        "word": "de forma cúbica",
-        "text": "El depósito, de forma cúbica, mide un metro por lado."
+        "word": "con forma de cubo",
+        "text": "El depósito con forma de cubo mide un metro por lado."
       }
     }
   },
@@ -13182,7 +13186,6 @@
     "set": {
       "definition": "Calentar una sustancia hasta que se evapore y condensar después el vapor.",
       "synonyms": [
-        "alambicar",
         "evaporar y condensar"
       ],
       "example": {
@@ -13190,8 +13193,8 @@
         "text": "El técnico destiló el alcohol para purificarlo."
       },
       "exampleSynonym": {
-        "word": "alambicó el alcohol",
-        "text": "El técnico alambicó el alcohol para purificarlo."
+        "word": "evaporó y condensó el alcohol",
+        "text": "El técnico evaporó y condensó el alcohol para purificarlo."
       }
     }
   },
@@ -83442,7 +83445,6 @@
       "definition": "Vasija ancha y poco profunda para lavarse.",
       "synonyms": [
         "palangana",
-        "ajofaina",
         "Aljébana"
       ],
       "example": {
@@ -84028,15 +84030,15 @@
     "set": {
       "definition": "Que tiene juanetes en los dedos gordos del pie.",
       "synonyms": [
-        "ajuanetado"
+        "con juanetes"
       ],
       "example": {
         "word": "juanetudo",
         "text": "Compró zapatos cómodos para su pie juanetudo."
       },
       "exampleSynonym": {
-        "word": "ajuanetado",
-        "text": "Compró zapatos cómodos para su pie ajuanetado."
+        "word": "con juanetes",
+        "text": "Compró zapatos cómodos para su pie con juanetes."
       }
     }
   },
@@ -88969,8 +88971,7 @@
       "definition": "Herir a alguien con una lanza.",
       "synonyms": [
         "atravesar con una lanza",
-        "herir con lanza",
-        "Alancear"
+        "herir con lanza"
       ],
       "example": {
         "word": "lancear",
@@ -97354,8 +97355,7 @@
       "synonyms": [
         "encomiable",
         "laudable",
-        "Plausible",
-        "Alabable"
+        "Plausible"
       ],
       "example": {
         "word": "loable",
@@ -131386,8 +131386,7 @@
     "set": {
       "definition": "Hacer que una planta pierda su frescura y vigor.",
       "synonyms": [
-        "marchitar",
-        "ajar"
+        "marchitar"
       ],
       "example": {
         "word": "mustiar",
@@ -269119,19 +269118,7 @@
       ]
     }
   },
-  {
-    "entry": "cubitera",
-    "remove": [],
-    "set": {
-      "synonyms": [
-        "recipiente para cubitos de hielo"
-      ],
-      "exampleSynonym": {
-        "word": "recipiente para cubitos de hielo",
-        "text": "El recipiente para cubitos de hielo se quedó en el congelador."
-      }
-    }
-  },
+  {"entry":"cubitera","remove":[],"set":{"synonyms":["recipiente con hielo"],"exampleSynonym":{"word":"recipiente con hielo","text":"Dejó el recipiente con hielo junto a las bebidas."}}},
   {
     "entry": "perinola-3",
     "remove": [],
@@ -270975,5 +270962,119 @@
         "text": "La fibra exterior del capullo conserva una textura más basta."
       }
     }
+  },
+  {
+    "entry": "acuoso",
+    "remove": [
+      "aguoso"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "agujerear",
+    "remove": [
+      "agujerar"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "agustino",
+    "remove": [
+      "agustiniano"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "hide-3",
+    "remove": [
+      "aguardo"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "amacollar",
+    "remove": [
+      "ahijar"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "aprisionar",
+    "remove": [
+      "aherrojar"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "empachar-indigest",
+    "remove": [
+      "ahitar"
+    ]
+  },
+  {
+    "entry": "amoldar",
+    "remove": [
+      "ahormar"
+    ],
+    "set": {
+      "synonyms": [
+        "ajustar"
+      ],
+      "exampleSynonym": {
+        "word": "ajustar",
+        "text": "El zapatero ajustó el zapato a la horma."
+      }
+    }
+  },
+  {
+    "entry": "aurragado",
+    "remove": [
+      "ahurragado"
+    ]
+  },
+  {
+    "entry": "alcarria",
+    "remove": [
+      "ajarafe"
+    ]
+  },
+  {
+    "entry": "aljarafe",
+    "remove": [
+      "ajarafe"
+    ]
+  },
+  {
+    "entry": "baqueteado",
+    "remove": [
+      "ajado"
+    ]
+  },
+  {
+    "entry": "aljorca",
+    "remove": [
+      "ajorca"
+    ],
+    "set": {
+      "synonyms": [
+        "argolla ornamental"
+      ],
+      "exampleSynonym": {
+        "word": "argolla ornamental",
+        "text": "El diccionario explica el término «argolla ornamental» en este caso."
+      }
+    }
+  },
+  {
+    "entry": "alejur",
+    "remove": [
+      "alajú"
+    ]
+  },
+  {
+    "entry": "abarquillar",
+    "remove": [
+      "alabear"
+    ]
   }
 ]

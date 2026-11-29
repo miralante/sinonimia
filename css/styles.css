@@ -54,6 +54,31 @@
   --cabecera-fondo-2: #073f52;
   --cabecera-texto: #fff;
   --cabecera-texto-punto: #ffd9a8;
+  /* La cabecera compartida (assets/js/suite-chrome.js) pinta sus botones
+     sólidos —el "← Menú" y el "Volver"— con el slot de marca que la app
+     declara. Aqui --accent y --color-on-accent apuntan a los tokens de
+     sinonimia, asi que el boton sale del color de la app y cambia con el
+     tema (claro, oscuro, contraste) sin repetir valores. Sin estos dos
+     tokens el boton caia en un azul que no era de esta app. */
+  --accent: var(--color-primario);
+  --color-on-accent: var(--texto-sobre-primario);
+  /* Alias en ingles de los tokens de sinonimia. Los componentes compartidos
+     (el cajon de ajustes, las plantillas de about/legal) los buscan con
+     estos nombres; sin ellos caian en sus valores de respaldo (una tarjeta
+     blanca con texto oscuro en el tema oscuro) y la pagina legal se
+     quedaba con enlaces claros sobre tarjetas blancas (1.14:1).
+     La pagina .page-about ya los declaraba en su ambito: esto los deja
+     en toda la app. */
+  --color-bg: var(--color-fondo);
+  --color-surface: var(--color-tarjeta);
+  --color-text: var(--color-texto);
+  --color-text-soft: var(--color-texto-suave);
+  --color-border: var(--color-borde);
+  --color-focus: var(--color-foco);
+  /* Version clara del color de la app: la usa el cajon de ajustes para la
+     opcion seleccionada y el bloque compartido para la marca. En el tema
+     oscuro el texto del cajon es claro, asi que ahi la version es oscura. */
+  --accent-soft: #dceef2;
 }
 
 /* -------- Tema oscuro --------
@@ -79,6 +104,10 @@
   --texto-sobre-primario: #14161E;
   --texto-sobre-peligro: #14161E;
   --texto-sobre-acento: #14161E;
+  /* Version oscura del color de la app para la opcion seleccionada del
+     cajon de ajustes: con el azul claro del componente comun, el texto
+     claro de este tema se quedaba a 1.03:1. */
+  --accent-soft: #14343f;
   /* La cabecera se mantiene oscura en dark con texto claro: si se
      aclarara con el primario, el logo y el punto perderian contraste. */
   --cabecera-fondo: #0F2833;
@@ -112,6 +141,9 @@
 [data-theme="contrast"] {
   --color-primario: #000000;
   --color-primario-oscuro: #0044AA;
+  /* La opcion seleccionada del cajon de ajustes va en claro (con el texto
+     oscuro de este tema encima), no en el azul claro del componente comun. */
+  --accent-soft: #dceef2;
   --color-tarjeta: #FFFFFF;
   --color-pildora: #FFFFFF;
   --color-acento: #000000;
@@ -191,6 +223,10 @@ input:focus-visible {
 .cabecera {
   background: var(--cabecera-fondo, var(--color-primario));
   color: var(--cabecera-texto, var(--texto-sobre-primario, #fff));
+  /* El lema de la cabecera lo pinta el bloque compartido con el color de
+     texto suave de la app (un gris oscuro) que sobre la banda de color no
+     se leia. Aqui manda el texto de la cabecera. */
+  --suite-tagline-color: var(--cabecera-texto, var(--texto-sobre-primario, #fff));
 }
 
 .tagline {
@@ -1259,11 +1295,15 @@ span.detalle-navegacion-enlace {
   --acento-legal: #4A3A00;
 }
 
-/* Opción "Auto": sin tema forzado, estas páginas siguen al sistema. */
-.page-about a,
-.page-legal a,
-.page-config a,
-.page-404 a { color: var(--color-primario-oscuro); }
+/* Opción "Auto": sin tema forzado, estas páginas siguen al sistema.
+   El botón "← Menú" de la cabecera queda fuera: es un control con relleno
+   (el color de la app) y su texto es el "sobre ese color"; con esta regla
+   su etiqueta tomaba el primario oscuro sobre el propio relleno y se
+   quedaba ilegible (1.53:1). */
+.page-about a:not(.suite-chrome-menu),
+.page-legal a:not(.suite-chrome-menu),
+.page-config a:not(.suite-chrome-menu),
+.page-404 a:not(.suite-chrome-menu) { color: var(--color-primario-oscuro); }
 .page-about :focus-visible,
 .page-legal :focus-visible,
 .page-config :focus-visible,
@@ -1786,6 +1826,21 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   padding-block: 4px;
 }
 
+/* The app's own colour, resolved once for the whole header. The filled buttons
+   (the "← Menú" button and the back link) are painted with the brand slot the
+   app sets: --accent, the name the suite uses for it. The ink on that fill is
+   --color-on-accent, so a light accent in the dark theme keeps a dark ink.
+   Both names are English: a token of the app's own palette is named in the
+   language of the code, not in Spanish. An app that sets no brand slot gets a
+   neutral outline button that inherits the page's own ink: never the colour
+   of another app. */
+.suite-chrome-menu,
+.back-link {
+  --suite-brand-fill: var(--accent, transparent);
+  --suite-brand-line: var(--accent, currentColor);
+  --suite-brand-ink: var(--color-on-accent, currentColor);
+}
+
 .suite-chrome-brand {
   display: flex;
   align-items: center;
@@ -1862,7 +1917,7 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   text-align: start;
   font-size: var(--texto-grande, 1.5rem);
   line-height: 1.2;
-  color: var(--accent, var(--acento, inherit));
+  color: var(--accent, inherit);
 }
 
 /* The back link of a subpage: a bordered button, the same in every suite app.
@@ -1877,9 +1932,9 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   min-height: var(--button-min, var(--boton-min, var(--tocable, 44px)));
   padding: 6px 16px;
   border-radius: var(--radius, var(--radio, 12px));
-  background: var(--accent, var(--acento, #1B6CA8));
-  border: 2px solid var(--accent, var(--acento, #1B6CA8));
-  color: var(--color-on-accent, #FFFFFF);
+  background: var(--suite-brand-fill);
+  border: 2px solid var(--suite-brand-line);
+  color: var(--suite-brand-ink);
   font-size: var(--text-small, var(--texto-pequeno, var(--texto-300, 1rem)));
   font-weight: 700;
   text-decoration: none;
@@ -1888,7 +1943,7 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
 .back-link:hover { filter: brightness(1.08); }
 
 .back-link:focus-visible {
-  outline: 2px solid var(--accent, var(--acento, currentColor));
+  outline: 2px solid var(--suite-brand-line);
   outline-offset: 3px;
 }
 
@@ -1995,20 +2050,23 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
 
 /* The "← Menú" button (teclatlon's top-bar button, drawn for every suite page). It has the
    look of the shared back link (.back-link: accent fill, on-accent text), so the header
-   shows one button in one style. Styled here, not through the app's .btn classes. */
+   shows one button in one style. Styled here, not through the app's .btn classes. The
+   fill is the app's own colour (--suite-brand-fill, resolved above). */
 .suite-chrome-menu {
   flex: 0 0 auto;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  min-height: var(--button-min, var(--boton-min, var(--tocable, 44px)));
-  padding: 6px 16px;
+  /* A compact control, the size of teclatlon's own compact buttons (btn-compact), not the
+     full-size button: an app's --button-min (64px in teclatlon) must not make it tall. */
+  min-height: 36px;
+  padding: 4px 12px;
   font: inherit;
   font-size: var(--text-small, var(--texto-pequeno, var(--texto-300, 1rem)));
   font-weight: 700;
-  color: var(--color-on-accent, #FFFFFF);
-  background: var(--accent, var(--acento, #1B6CA8));
-  border: 2px solid var(--accent, var(--acento, #1B6CA8));
+  color: var(--suite-brand-ink);
+  background: var(--suite-brand-fill);
+  border: 2px solid var(--suite-brand-line);
   border-radius: var(--radius, var(--radio, 12px));
   text-decoration: none;
   cursor: pointer;
@@ -2020,7 +2078,7 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
 .suite-chrome-menu:hover { filter: brightness(1.08); }
 
 .suite-chrome-menu:focus-visible {
-  outline: 2px solid var(--accent, var(--acento, currentColor));
+  outline: 2px solid var(--suite-brand-line);
   outline-offset: 3px;
 }
 
@@ -2166,3 +2224,21 @@ main.is-celebrating > :not(.celebration) {
   font-size: 1.25rem;
 }
 /* suite:celebrate:end */
+
+/* ---------------------------------------------------------------------------
+   Ajustes de la cabecera de la portada, FUERA del bloque sincronizado
+   suite:suite-chrome (que va antes, en este mismo fichero) y despues de el:
+   dentro del bloque manda el orden de cascada y un override colocado arriba
+   lo pisa.
+
+   En la banda de color de la portada, el boton "← Menú" se pinta como el
+   engranaje que tiene al lado: contorno y texto del color de la cabecera.
+   Con el relleno del color de la app (--accent) se perderia dentro de la
+   banda, que es justo ese mismo color. En las paginas de crema (about,
+   legal) el boton compartido si sale del color de la app.
+   --------------------------------------------------------------------------- */
+.cabecera .suite-chrome-menu {
+  background: transparent;
+  border-color: var(--cabecera-texto, var(--texto-sobre-primario, #fff));
+  color: var(--cabecera-texto, var(--texto-sobre-primario, #fff));
+}

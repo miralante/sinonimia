@@ -51,6 +51,9 @@ set of recipes that keep every sibling consistent.
 - One thing per commit — large commits can be asked to be split.
 - If you close an issue, include `Closes #123` at the end.
 
+Before your first commit, run `npm run setup:hooks`. The pre-commit hook
+checks the CRLF-safe dictionary editing regression; CI runs the same check.
+
 ---
 
 ## 👥 Project roles

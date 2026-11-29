@@ -17641,8 +17641,7 @@
       "synonyms": [
         "saying",
         "maxim",
-        "adage",
-        "apothegm"
+        "adage"
       ],
       "example": {
         "word": "aphorism",
@@ -34669,7 +34668,9 @@
   },
   {
     "entry": "bee-2",
-    "remove": [],
+    "remove": [
+      "apiary"
+    ],
     "set": {
       "definition": "A social gathering where people work or compete together.",
       "synonyms": [
@@ -34810,7 +34811,9 @@
   },
   {
     "entry": "beekeeper",
-    "remove": [],
+    "remove": [
+      "apiarist"
+    ],
     "set": {
       "definition": "A person who owns and cares for bees.",
       "synonyms": [
@@ -34830,11 +34833,12 @@
   },
   {
     "entry": "beekeeping",
-    "remove": [],
+    "remove": [
+      "apiculture"
+    ],
     "set": {
       "definition": "The practice of keeping and caring for bees.",
       "synonyms": [
-        "apiculture",
         "bee farming"
       ],
       "example": {
@@ -34842,8 +34846,8 @@
         "text": "Beekeeping can support healthy bee colonies."
       },
       "exampleSynonym": {
-        "word": "apiculture",
-        "text": "Apiculture can support healthy bee colonies."
+        "word": "bee farming",
+        "text": "Bee farming can support healthy bee colonies."
       },
       "situacion": "trabajo"
     }
@@ -222464,7 +222468,9 @@
   },
   {
     "entry": "monkey",
-    "remove": [],
+    "remove": [
+      "ape"
+    ],
     "set": {
       "example": {
         "word": "monkey",
@@ -233278,7 +233284,9 @@
   },
   {
     "entry": "simian",
-    "remove": [],
+    "remove": [
+      "ape"
+    ],
     "set": {
       "example": {
         "word": "simian",
@@ -270205,6 +270213,30 @@
       "exampleSynonym": {
         "word": "pry",
         "text": "He tried not to pry into his colleague’s private messages."
+      }
+    }
+  },
+  {
+    "entry": "round3454-anthropoid-noun",
+    "remove": [
+      "ape"
+    ]
+  },
+  {
+    "entry": "apiarian",
+    "remove": [
+      "apiarist"
+    ]
+  },
+  {
+    "entry": "round3568-axiomatic-maxim",
+    "remove": [
+      "aphoristic"
+    ],
+    "set": {
+      "exampleSynonym": {
+        "word": "expressed as a maxim",
+        "text": "The rule was expressed as a maxim and helped everyone remember it."
       }
     }
   }

@@ -39,13 +39,28 @@
       return "";
     }
 
-    function displayedSearchSynonym(entry, normalizedQuery) {
-      if (options.getEntryByName().has(normalizedQuery)) return "";
-      var synonymMatches = options.getEntryBySynonym().get(normalizedQuery) || [];
-      if (synonymMatches.length !== 1 || synonymMatches[0].id !== entry.id) return "";
-      var synonym = exactSearchSynonym(entry, normalizedQuery);
+    function exactSearchAlias(entry, normalizedQuery) {
+      if (!normalizedQuery) return "";
+      var aliases = entry.searchAliases || [];
+      for (var i = 0; i < aliases.length; i += 1) {
+        if (options.normalize(aliases[i]) === normalizedQuery) return aliases[i];
+      }
+      return "";
+    }
+
+    function displayedSearchForm(entry, normalizedQuery) {
+      if (!normalizedQuery || options.getEntryByName().has(normalizedQuery)) return "";
+      var matchesById = new Map();
+      [
+        options.getEntryBySynonym().get(normalizedQuery) || [],
+        options.getEntryBySearchAlias().get(normalizedQuery) || []
+      ].forEach(function (matches) {
+        matches.forEach(function (match) { matchesById.set(match.id, match); });
+      });
+      if (matchesById.size !== 1 || !matchesById.has(entry.id)) return "";
+      var form = exactSearchSynonym(entry, normalizedQuery) || exactSearchAlias(entry, normalizedQuery);
       var language = options.getLanguage();
-      return synonym ? synonym.charAt(0).toLocaleUpperCase(language) + synonym.slice(1) : "";
+      return form ? form.charAt(0).toLocaleUpperCase(language) + form.slice(1) : "";
     }
 
     function alphabeticalEntries() {
@@ -90,7 +105,7 @@
     return {
       alphabeticalEntries: alphabeticalEntries,
       availableLetters: availableLetters,
-      displayedSearchSynonym: displayedSearchSynonym,
+      displayedSearchForm: displayedSearchForm,
       filteredEntries: filteredEntries,
       searchKeys: searchKeys,
     };

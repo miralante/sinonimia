@@ -424,6 +424,11 @@ it never edits data or makes decisions. Every source form that would disappear
 (headword, search alias, and synonyms) must be explicitly listed in `forms`, so
 merging cannot silently drop search routes.
 
+When a query exactly matches one unique search alias, the result card and
+detail page use the searched form as the title and identify the canonical
+headword. The link keeps the canonical `id`. If an alias is ambiguous, results
+use each entry's headword so readers can distinguish the concepts.
+
 Run `node scripts/ingest/pipeline/audit-lexical-families.js en --out
 <path.json>` (or `es`) to create the review report. An approved decision has
 this shape:

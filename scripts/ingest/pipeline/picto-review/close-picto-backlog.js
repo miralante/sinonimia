@@ -28,6 +28,7 @@
 const fs = require("fs");
 const path = require("path");
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
+const { replaceAnchoredField } = require("../shared/data-source-edit.js");
 const CATEGORY_DEFAULTS = require(path.join(ROOT, "scripts", "category-pictogram-defaults.js"));
 const STATE_PATH = path.join(__dirname, "..", "..", "wip", "resustitucion-state.json");
 const MIN_SHARED = 3;
@@ -70,18 +71,14 @@ function buildAlt(keywords) {
   const text = keywords.slice(0, 3).join(", ");
   return text ? text.charAt(0).toUpperCase() + text.slice(1) : null;
 }
-const IMAGEN_FIELD_RE = /imagen: \{ id: \d+, alt: "(?:[^"\\]|\\.)*" \},/y;
 function replaceImagenField(src, entryId, newImagenId, newAlt) {
-  const idAnchor = 'id: "' + entryId + '",';
-  const anchorPos = src.indexOf(idAnchor);
-  if (anchorPos === -1) return null;
-  const imgStart = src.indexOf("imagen: {", anchorPos);
-  if (imgStart === -1) return null;
-  IMAGEN_FIELD_RE.lastIndex = imgStart;
-  const match = IMAGEN_FIELD_RE.exec(src);
-  if (!match || match.index !== imgStart) return null;
-  const newField = "imagen: { id: " + newImagenId + ", alt: " + JSON.stringify(newAlt) + " },";
-  return src.slice(0, imgStart) + newField + src.slice(imgStart + match[0].length);
+  return replaceAnchoredField(
+    src,
+    'id: "' + entryId + '",',
+    ["imagen: {"],
+    /imagen: \{ id: \d+, alt: "(?:[^"\\]|\\.)*" \},/,
+    () => "imagen: { id: " + newImagenId + ", alt: " + JSON.stringify(newAlt) + " },",
+  );
 }
 
 (async () => {

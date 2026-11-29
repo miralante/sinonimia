@@ -155437,5 +155437,510 @@
     "id": "round3461-antichrist-specific",
     "word": "Antichrist",
     "reason": "Names a specific figure in Christian eschatology; a specialist proper religious name outside the intended everyday vocabulary."
+  },
+  {
+    "id": "anticline",
+    "word": "Anticline",
+    "reason": "Specialist geology term for a fold in rock layers; outside general vocabulary."
+  },
+  {
+    "id": "anticongestant",
+    "word": "Anticongestant",
+    "reason": "Rare or nonstandard label for a blocked-nose medicine; the familiar, established term is «decongestant»."
+  },
+  {
+    "id": "anticultural",
+    "word": "Anticultural",
+    "reason": "Rare political or cultural adjective with little use in general English."
+  },
+  {
+    "id": "anticulture",
+    "word": "Anticulture",
+    "reason": "Rare term from cultural theory; the entry definition blurs it with the more familiar «counterculture»."
+  },
+  {
+    "id": "antidictatorial",
+    "word": "Antidictatorial",
+    "reason": "Uncommon political compound with limited use in present-day general English."
+  },
+  {
+    "id": "antifebrile",
+    "word": "Antifebrile",
+    "reason": "Uncommon medical adjective for reducing fever; the familiar term is «fever-reducing» or «antipyretic»."
+  },
+  {
+    "id": "antifoam",
+    "word": "Antifoam",
+    "reason": "Technical term for an industrial or chemical substance used to reduce foam; little familiar in general vocabulary."
+  },
+  {
+    "id": "antiknock",
+    "word": "Antiknock",
+    "reason": "Specialist fuel term for an additive that prevents engine knocking; rarely used outside automotive or fuel contexts."
+  },
+  {
+    "id": "round3464-antiknock-adj",
+    "word": "antiknock",
+    "reason": "Separate adjectival sense of the same specialist and uncommon fuel term; exclude by ID."
+  },
+  {
+    "id": "antilogical",
+    "word": "Antilogical",
+    "reason": "Rare philosophical adjective meaning opposed to logic; «illogical» is the familiar general word."
+  },
+  {
+    "id": "antilogy",
+    "word": "antilogy",
+    "reason": "Rare rhetorical or philosophical term for a contradiction or inconsistency."
+  },
+  {
+    "id": "antimacassar",
+    "word": "Antimacassar",
+    "reason": "Rare, old-fashioned name for a decorative cloth cover placed on a chair or sofa."
+  },
+  {
+    "id": "antimonial",
+    "word": "Antimonial",
+    "reason": "Adjetivo especializado de química para sustancias que contienen antimony; no es vocabulario general."
+  },
+  {
+    "id": "round3465-antimonial-noun",
+    "word": "antimonial",
+    "reason": "Sentido farmacológico especializado para un fármaco con antimony; poco conocido fuera de la historia de la medicina."
+  },
+  {
+    "id": "antimonide",
+    "word": "Antimonide",
+    "reason": "Término especializado de química para un compuesto de antimony."
+  },
+  {
+    "id": "antimonious",
+    "word": "antimonious",
+    "reason": "Adjetivo de química referido a sustancias con antimony; uso técnico poco familiar."
+  },
+  {
+    "id": "antinatural",
+    "word": "antinatural",
+    "reason": "Palabra válida, pero poco frecuente y menos familiar que «unnatural»."
+  },
+  {
+    "id": "antinomy",
+    "word": "Antinomy",
+    "reason": "Término poco conocido de filosofía o derecho para una contradicción entre leyes, principios o ideas."
+  },
+  {
+    "id": "round3466-antinomy-philosophy",
+    "word": "antinomy",
+    "reason": "Sentido técnico de filosofía para una contradicción entre ideas; poco conocido en vocabulario general."
+  },
+  {
+    "id": "antiphonal",
+    "word": "Antiphonal",
+    "reason": "Adjetivo especializado de música y liturgia, referido al canto alternado."
+  },
+  {
+    "id": "round3467-antiphonal-adjective",
+    "word": "antiphonal",
+    "reason": "Sentido técnico musical o litúrgico de «antiphonal»; poco familiar en el uso general."
+  },
+  {
+    "id": "antipoetic",
+    "word": "Antipoetic",
+    "reason": "Adjective for a literary concept limited to poetry that breaks poetic conventions; uncommon and specific to literary discussion."
+  },
+  {
+    "id": "antipope",
+    "word": "antipope",
+    "reason": "Historical church term for a rival claimant to the papacy; uncommon and restricted to church history."
+  },
+  {
+    "id": "antirational",
+    "word": "Antirational",
+    "reason": "Collins defines this as opposed to rationalism, a specialized philosophical sense unfamiliar in general vocabulary."
+  },
+  {
+    "id": "antirationalism",
+    "word": "Antirationalism",
+    "reason": "Specialized philosophical label for opposition to rationalism; little-known outside that subject."
+  },
+  {
+    "id": "antitetanic",
+    "word": "Antitetanic",
+    "reason": "Collins no documenta esta forma; además, es un adjetivo médico muy específico y poco familiar."
+  },
+  {
+    "id": "round3469-antithesis-hegel",
+    "word": "antithesis",
+    "reason": "Sentido restringido a la filosofía de Hegel y poco conocido fuera de ese campo; se excluye esta acepción, no las acepciones generales de «antithesis»."
+  },
+  {
+    "id": "antithetic",
+    "word": "antithetic",
+    "reason": "Adjetivo poco frecuente y especializado, usado sobre todo como variante de «antithetical»."
+  },
+  {
+    "id": "antonomasia",
+    "word": "antonomasia",
+    "reason": "Término técnico de retórica para sustituir un nombre por un título o usar un nombre propio como cualidad; es poco conocido."
+  },
+  {
+    "id": "round3470-antonomasia-name",
+    "word": "antonomasia",
+    "reason": "Sentido retórico poco conocido de un nombre propio usado para representar una cualidad."
+  },
+  {
+    "id": "antonomastic",
+    "word": "antonomastic",
+    "reason": "Adjetivo retórico derivado de «antonomasia», poco conocido y especializado."
+  },
+  {
+    "id": "antonomastically",
+    "word": "Antonomastically",
+    "reason": "Adverbio retórico poco conocido; no se aceptan adverbios como entradas independientes."
+  },
+  {
+    "id": "antonymy",
+    "word": "Antonymy",
+    "reason": "Término gramatical especializado para la relación entre palabras de significado opuesto; poco conocido fuera de la lingüística."
+  },
+  {
+    "id": "round3471-anuran-adjective",
+    "word": "anuran",
+    "reason": "Adjetivo zoológico referido al orden Anura; voz especializada y poco conocida."
+  },
+  {
+    "id": "anxiolytic",
+    "word": "Anxiolytic",
+    "reason": "Collins lo documenta como término farmacológico para una clase de medicamentos que reduce la ansiedad; es vocabulario médico especializado y poco conocido."
+  },
+  {
+    "id": "round3471-anxiolytic-adjective",
+    "word": "anxiolytic",
+    "reason": "Adjetivo farmacológico especializado para medicamentos destinados a reducir la ansiedad; poco conocido fuera del ámbito médico."
+  },
+  {
+    "id": "anxious-2",
+    "word": "Anxious",
+    "reason": "Ficha duplicada del sentido común de «anxious» (preocupado o nervioso); la ficha principal ya lo cubre."
+  },
+  {
+    "id": "round3471-anxious-eager",
+    "word": "anxious",
+    "reason": "Ficha duplicada del sentido de «anxious» como «eager»; se conserva la ficha anterior de esa acepción."
+  },
+  {
+    "id": "round3472-any-comparative",
+    "word": "any",
+    "reason": "Palabra funcional muy básica; en el comparativo negativo, «any» solo intensifica una construcción fácilmente comprensible sin ficha propia."
+  },
+  {
+    "id": "aorist",
+    "word": "Aorist",
+    "reason": "Término gramatical especializado para un tiempo verbal de griego clásico y otras lenguas flexivas; poco conocido en el uso general."
+  },
+  {
+    "id": "round3472-aorist-adjective",
+    "word": "aorist",
+    "reason": "Adjetivo gramatical especializado referido al aoristo; poco conocido fuera del estudio de lenguas clásicas."
+  },
+  {
+    "id": "apace",
+    "word": "apace",
+    "reason": "Adverbio formal para «quickly»; la guía no admite adverbios como entradas independientes."
+  },
+  {
+    "id": "apacheta",
+    "word": "Apacheta",
+    "reason": "Collins lo marca como propio de los Andes y el Cono Sur; es un término cultural regional poco conocido."
+  },
+  {
+    "id": "round3473-apartment-royal",
+    "word": "apartments",
+    "reason": "Sentido británico y muy específico para las habitaciones privadas de una persona importante o de la realeza; fuera del alcance general."
+  },
+  {
+    "id": "ape",
+    "word": "ape",
+    "reason": "Se excluye esta ficha porque su única acepción es el nombre de un animal; se conserva por separado el uso verbal vigente de «ape» con el sentido de imitar."
+  },
+  {
+    "id": "round3474-apex-ticket",
+    "word": "Apex",
+    "reason": "Sentido británico muy específico de un billete de transporte barato reservado con antelación; es poco conocido fuera de ese sistema tarifario."
+  },
+  {
+    "id": "round3474-apex-tip",
+    "word": "apex",
+    "reason": "Ficha duplicada del sentido de «apex» como extremo o punta, ya explicado en la ficha general."
+  },
+  {
+    "id": "aphonia",
+    "word": "aphonia",
+    "reason": "Término médico poco conocido para la pérdida de la voz causada por daños en el aparato vocal."
+  },
+  {
+    "id": "aphoristic",
+    "word": "aphoristic",
+    "reason": "Adjetivo literario derivado de «aphorism», de uso menos común y con una explicación basada en otro término poco familiar."
+  },
+  {
+    "id": "round3475-aphoristic-tendency",
+    "word": "aphoristic",
+    "reason": "Ficha duplicada del sentido de «aphoristic» como tendencia a usar aforismos; no aporta una acepción independiente."
+  },
+  {
+    "id": "apiarist",
+    "word": "apiarist",
+    "reason": "Término profesional poco conocido para una persona que cuida abejas; «beekeeper» es la palabra general y familiar."
+  },
+  {
+    "id": "apiary",
+    "word": "apiary",
+    "reason": "Término poco familiar para el lugar donde se mantienen colmenas; se restringe al ámbito de la apicultura."
+  },
+  {
+    "id": "apiculture",
+    "word": "apiculture",
+    "reason": "Término especializado y poco conocido para la cría y el cuidado de abejas."
+  },
+  {
+    "id": "aplastic",
+    "word": "Aplastic",
+    "reason": "Adjetivo médico muy especializado para tejidos que no desarrollan tejido nuevo o no se regeneran."
+  },
+  {
+    "id": "round3476-aplastic-tissue",
+    "word": "aplastic",
+    "reason": "Ficha duplicada de la acepción médica especializada de «aplastic»; ambas describen la falta de formación o regeneración de tejido."
+  },
+  {
+    "id": "apnea-2",
+    "word": "Apnea",
+    "reason": "Ficha duplicada y con una glosa imprecisa: la apnea es una interrupción temporal de la respiración, ya explicada en la ficha general."
+  },
+  {
+    "id": "round3476-apocalypse-revelation",
+    "word": "apocalypse",
+    "reason": "Sentido literario y poco conocido de «apocalypse» como revelación profética; no es el uso actual general que necesita explicar el diccionario."
+  },
+  {
+    "id": "round3476-apocalyptic-prediction",
+    "word": "apocalyptic",
+    "reason": "Ficha redundante: describe advertencias o predicciones de desastres, matiz que ya queda cubierto por la acepción general de «apocalyptic»."
+  },
+  {
+    "id": "apocope",
+    "word": "apocope",
+    "reason": "Término especializado de lingüística para la pérdida de sonidos al final de una palabra; es poco conocido fuera de ese campo."
+  },
+  {
+    "id": "round3477-apocryphal-bible",
+    "word": "apocryphal",
+    "reason": "Sentido religioso y especializado referido a los libros apócrifos; la ficha general ya conserva el uso actual de «apocryphal» con el sentido de dudoso o probablemente falso."
+  },
+  {
+    "id": "apodictic",
+    "word": "Apodictic",
+    "reason": "Adjetivo muy poco conocido, de registro formal o filosófico, para algo demostrado como necesariamente verdadero."
+  },
+  {
+    "id": "round3477-apodictic-logic",
+    "word": "apodictic",
+    "reason": "Acepción restringida a la lógica, poco conocida y ya contenida en el significado general de «apodictic»."
+  },
+  {
+    "id": "apoliticism",
+    "word": "Apoliticism",
+    "reason": "Sustantivo abstracto poco conocido y de uso académico para la cualidad de mantenerse al margen de la política."
+  },
+  {
+    "id": "apollonian",
+    "word": "Apollonian",
+    "reason": "Adjetivo poco conocido y derivado del nombre propio Apolo; su uso se restringe sobre todo a contextos literarios o filosóficos."
+  },
+  {
+    "id": "round3477-apollonian-philosophy",
+    "word": "apollonian",
+    "reason": "Acepción especializada de la filosofía de Nietzsche, poco conocida y derivada del nombre propio Apolo."
+  },
+  {
+    "id": "apology",
+    "word": "Apology",
+    "reason": "La ficha solo recoge el sentido formal y poco habitual de discurso en defensa de una creencia; no explica el uso general de «apology» como disculpa."
+  },
+  {
+    "id": "apophony",
+    "word": "apophony",
+    "reason": "Término especializado de fonética y lingüística para un cambio vocálico con función gramatical; es poco conocido fuera de ese campo."
+  },
+  {
+    "id": "aporetic",
+    "word": "Aporetic",
+    "reason": "Término filosófico poco conocido para algo que expresa duda, perplejidad o una dificultad sin resolver."
+  },
+  {
+    "id": "aposiopesis",
+    "word": "Aposiopesis",
+    "reason": "Nombre especializado de retórica para interrumpir una frase a propósito; es poco conocido fuera del estudio literario."
+  },
+  {
+    "id": "round3479-apostate-adjective",
+    "word": "apostate",
+    "reason": "Acepción adjetiva redundante con el uso principal de «apostate» y poco útil frente a «apóstata» o «que ha abandonado una creencia»."
+  },
+  {
+    "id": "apostatize",
+    "word": "apostatize",
+    "reason": "Verbo formal y poco conocido, restringido sobre todo a renunciar a una fe, creencia o lealtad; puede expresarse con «abandonar» o «renunciar»."
+  },
+  {
+    "id": "apostolate",
+    "word": "Apostolate",
+    "reason": "Término eclesiástico poco conocido para el cargo o la actividad de un apóstol."
+  },
+  {
+    "id": "round3479-apostolate-papal-office",
+    "word": "apostolate",
+    "reason": "Acepción restringida al cargo y la autoridad del papa o a misiones de la Iglesia católica; es especializada y poco conocida."
+  },
+  {
+    "id": "apostolic-2",
+    "word": "Apostolic",
+    "reason": "Acepción eclesiástica específica para lo relativo al papa o a su cargo; no es el uso general de «apostolic»."
+  },
+  {
+    "id": "apostolicity",
+    "word": "Apostolicity",
+    "reason": "Término teológico poco conocido para la condición de remontarse a los apóstoles."
+  },
+  {
+    "id": "round3480-apostrophe-rhetoric",
+    "word": "apostrophe",
+    "reason": "Acepción técnica de retórica: dirigirse a alguien ausente o a una cosa como si estuviera presente."
+  },
+  {
+    "id": "apothecary",
+    "word": "apothecary",
+    "reason": "Collins marca esta palabra como anticuada para «farmacéutico»; la entrada describe además una profesión del pasado."
+  },
+  {
+    "id": "round3480-apothecary-pharmacy",
+    "word": "apothecary",
+    "reason": "Ficha duplicada del sentido anticuado de «apothecary» como persona que preparaba y vendía medicinas."
+  },
+  {
+    "id": "apothegm",
+    "word": "apothegm",
+    "reason": "Variante ortográfica poco conocida de «apophthegm», para un dicho breve; «aphorism» es la forma general más familiar."
+  },
+  {
+    "id": "apothem",
+    "word": "apothem",
+    "reason": "Término especializado de geometría para la distancia del centro de un polígono regular a uno de sus lados."
+  },
+  {
+    "id": "apotheosis",
+    "word": "apotheosis",
+    "reason": "Voz formal y poco conocida para el punto culminante o la idealización de algo; no resulta adecuada para el público destinatario."
+  },
+  {
+    "id": "round3480-apotheosis-deification",
+    "word": "apotheosis",
+    "reason": "Acepción formal y poco conocida de «apotheosis» para la deificación de una persona; no resulta adecuada para el público destinatario."
+  },
+  {
+    "id": "apotropaic",
+    "word": "apotropaic",
+    "reason": "Adjetivo raro y especializado para algo que aleja el mal o la mala suerte; incumple el criterio de vocabulario poco conocido."
+  },
+  {
+    "id": "appellative",
+    "word": "appellative",
+    "reason": "Nombre formal y poco conocido para una denominación o título; «name» o «title» son formas comunes."
+  },
+  {
+    "id": "round3483-appellative-adjective",
+    "word": "appellative",
+    "reason": "Acepción gramatical especializada, relativa a nombres o títulos; es poco conocida fuera de la lingüística."
+  },
+  {
+    "id": "round3483-appellative-common-noun",
+    "word": "appellative",
+    "reason": "Acepción técnica de gramática para un nombre común; es poco conocida fuera del estudio lingüístico."
+  },
+  {
+    "id": "round3483-appellative-common-use",
+    "word": "appellative",
+    "reason": "Acepción técnica de gramática para un nombre propio usado como común; es muy especializada."
+  },
+  {
+    "id": "round3483-appendage-animal",
+    "word": "appendage",
+    "reason": "Acepción de historia natural para un órgano que sobresale del cuerpo de un animal; queda fuera del contenido general y especializado de Sinonimia."
+  },
+  {
+    "id": "round3483-appendage-plant",
+    "word": "appendage",
+    "reason": "Acepción de historia natural para una parte adicional de una planta; queda fuera del contenido general y especializado de Sinonimia."
+  },
+  {
+    "id": "appendectomy",
+    "word": "Appendectomy",
+    "reason": "Collins registra esta forma como propia del inglés estadounidense; es una variante médica específica de país frente a «appendicectomy»."
+  },
+  {
+    "id": "appendicular",
+    "word": "Appendicular",
+    "reason": "Adjetivo anatómico especializado para las extremidades; es poco conocido fuera de la medicina."
+  },
+  {
+    "id": "round3484-appendicular-appendix",
+    "word": "appendicular",
+    "reason": "Acepción anatómica especializada relativa al apéndice vermiforme; es poco conocida fuera de la medicina."
+  },
+  {
+    "id": "appraiser",
+    "word": "Appraiser",
+    "reason": "Collins marca esta voz como propia del inglés estadounidense; en inglés británico usa «valuer», por lo que es específica de una variante nacional."
+  },
+  {
+    "id": "round3488-apprehend-fear",
+    "word": "apprehend",
+    "reason": "Sentido poco frecuente de «apprehend» que Collins recoge en su diccionario general británico, pero no en su diccionario avanzado de uso; «dread» o «fear» son las formas actuales habituales."
+  },
+  {
+    "id": "round3488-apprehend-understand",
+    "word": "apprehend",
+    "reason": "Collins marca este sentido de «apprehend» como literario; «understand» o «grasp» son las formas actuales habituales."
+  },
+  {
+    "id": "round3488-apprehension-understanding",
+    "word": "apprehension",
+    "reason": "Sentido formal y poco frecuente de «apprehension» para la comprensión de algo; «understanding» o «awareness» son las formas habituales."
+  },
+  {
+    "id": "apsara",
+    "word": "Apsara",
+    "reason": "Término especializado de la mitología hindú para un espíritu femenino; es poco conocido fuera de ese ámbito."
+  },
+  {
+    "id": "apsis",
+    "word": "apsis",
+    "reason": "Término astronómico especializado para uno de los extremos de la órbita de un cuerpo celeste."
+  },
+  {
+    "id": "round3491-apsis-apse",
+    "word": "apsis",
+    "reason": "Sentido arquitectónico poco conocido para el ábside de una iglesia; «apse» es la forma habitual."
+  },
+  {
+    "id": "aptness",
+    "word": "aptness",
+    "reason": "Nombre poco frecuente para la cualidad de ser apropiado o para una tendencia; «suitability» o «tendency» son formas más habituales."
+  },
+  {
+    "id": "aquarian",
+    "word": "Aquarian",
+    "reason": "Término específico de astrología para quien nació bajo el signo de Acuario; es poco conocido fuera de ese contexto."
   }
 ]

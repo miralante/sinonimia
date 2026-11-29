@@ -281,6 +281,11 @@ no modifica datos ni toma decisiones. Toda forma del registro fuente que vaya a
 desaparecer (lema, alias de búsqueda y sinónimos) debe figurar explícitamente en
 `forms`, evitando perder rutas de búsqueda al fusionar.
 
+Cuando una búsqueda coincide exactamente con un alias único, la tarjeta y el
+detalle muestran la forma buscada como título y señalan el lema de la ficha
+canónica. El enlace conserva el `id` canónico. Si el alias es ambiguo, se muestra
+el lema de cada ficha para que la persona pueda distinguir los conceptos.
+
 Ejecuta `node scripts/ingest/pipeline/audit-lexical-families.js es --out
 <ruta.json>` (o `en`) para crear el informe revisable. Una decisión aprobada
 tiene esta forma:

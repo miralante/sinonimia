@@ -76,6 +76,29 @@ seleccionarlas.
 
 
 
+**G. Auditoría de sinónimos por acepción.** Para buscar formas que faltan en una ficha, usa el generador local:
+
+```sh
+python scripts/ingest/pipeline/audit-synonym-expansion.py
+```
+
+Compara cada lema y sus sinónimos actuales con los conjuntos de sinónimos del
+MCR español y Open English WordNet. Solo propone formas del mismo conjunto que
+el lema y al menos un sinónimo ya revisado; las coincidencias son sugerencias,
+no decisiones. El informe puede incluir voces raras, matices distintos y formas
+que no encajan en la definición fácil. Comprueba cada candidata en su acepción
+concreta en el DLE o Collins; descarta las que sean más generales, regionales,
+arcaicas, difíciles o válidas para otro sentido. No fusiones fichas por compartir
+un sinónimo. Anota las aceptadas en `synonym-additions-<idioma>.json` con la
+fuente que confirma el uso; aplícalas con
+`node scripts/ingest/pipeline/apply-reviewed-synonym-additions.js <idioma>`.
+
+El archivo de candidatos y los datos descargados en `scripts/download/` son
+locales. La herramienta usa el componente español MCR 3.0, CC BY 3.0, distribuido
+en OMW 1.4, y Open English WordNet 2025, CC BY 4.0 y derivado de Princeton
+WordNet. Solo sirven para proponer relaciones por acepción: no se copian sus
+definiciones ni se incorporan los conjuntos completos al diccionario.
+
 ## 3. Glosarios y corpus por categoría
 
 | Categoría | Glosarios ES / EN | Corpus ES / EN |

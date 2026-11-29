@@ -37,6 +37,7 @@ const fs = require("fs");
 const path = require("path");
 
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
+const { replaceAnchoredField } = require("../shared/data-source-edit.js");
 const ONE_OFF_DIR = path.join(__dirname, "..", "..", "wip");
 const STATE_PATH = path.join(ONE_OFF_DIR, "resustitucion-state.json");
 const REVIEW_PATH = path.join(ONE_OFF_DIR, "picto-review.md");
@@ -219,19 +220,14 @@ async function findCandidate(entry, locale, excludeId) {
 // ~540MB in one run). Returning null on no-match is deliberate: a failed
 // anchor must surface as a per-entry error, never silently fall back to a
 // byte-offset guess.
-const IMAGEN_FIELD_RE = /imagen: \{ id: \d+, alt: "(?:[^"\\]|\\.)*" \},/y;
-
 function replaceImagenField(src, entryId, newImagenId, newAlt) {
-  const idAnchor = 'id: "' + entryId + '",';
-  const anchorPos = src.indexOf(idAnchor);
-  if (anchorPos === -1) return null;
-  const imgStart = src.indexOf("imagen: {", anchorPos);
-  if (imgStart === -1) return null;
-  IMAGEN_FIELD_RE.lastIndex = imgStart;
-  const match = IMAGEN_FIELD_RE.exec(src);
-  if (!match || match.index !== imgStart) return null;
-  const newField = "imagen: { id: " + newImagenId + ", alt: " + JSON.stringify(newAlt) + " },";
-  return src.slice(0, imgStart) + newField + src.slice(imgStart + match[0].length);
+  return replaceAnchoredField(
+    src,
+    'id: "' + entryId + '",',
+    ["imagen: {"],
+    /imagen: \{ id: \d+, alt: "(?:[^"\\]|\\.)*" \},/,
+    () => "imagen: { id: " + newImagenId + ", alt: " + JSON.stringify(newAlt) + " },",
+  );
 }
 
 async function processLang(lang, state) {

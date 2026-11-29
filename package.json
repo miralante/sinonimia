@@ -9,7 +9,9 @@
     "test:sw": "node scripts/smoke-sw.js",
     "test:sw-redirects": "node scripts/check-sw-redirects.js",
     "test:offline": "node scripts/smoke-offline.js",
-    "test:contrast": "powershell -ExecutionPolicy Bypass -File ..\\contrast\\check-contrast.ps1"
+    "test:contrast": "powershell -ExecutionPolicy Bypass -File ..\\contrast\\check-contrast.ps1",
+    "test:ingest-eol": "node scripts/ingest/pipeline/check-crlf-safety.js",
+    "setup:hooks": "node scripts/setup-git-hooks.js"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",

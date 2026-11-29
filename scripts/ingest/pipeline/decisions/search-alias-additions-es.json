@@ -1,0 +1,1632 @@
+[
+  {
+    "entry": "secuestrar",
+    "add": [
+      "abducir"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "01471043-v"
+      ],
+      "matchedExistingSynonyms": [
+        "raptar"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "analogo",
+    "add": [
+      "afín"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "02071782-a"
+      ],
+      "matchedExistingSynonyms": [
+        "semejante"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "memo",
+    "add": [
+      "alcornoque"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "10013114-n"
+      ],
+      "matchedExistingSynonyms": [
+        "bobo"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "mengua",
+    "add": [
+      "aminoración"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "07355887-n"
+      ],
+      "matchedExistingSynonyms": [
+        "reduccion"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "opositor",
+    "add": [
+      "antagonista"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "09773245-n"
+      ],
+      "matchedExistingSynonyms": [
+        "adversario",
+        "oponente"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "edicto-mandato",
+    "add": [
+      "auto"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "06539770-n"
+      ],
+      "matchedExistingSynonyms": [
+        "decreto"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "tirania",
+    "add": [
+      "Autoritarismo"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "08440630-n"
+      ],
+      "matchedExistingSynonyms": [
+        "dictadura"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "glucido",
+    "add": [
+      "azúcar"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "14792703-n"
+      ],
+      "matchedExistingSynonyms": [
+        "carbohidrato"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "temblar-1576-2",
+    "add": [
+      "batir"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "01889610-v"
+      ],
+      "matchedExistingSynonyms": [
+        "sacudirse"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "round3173-interes-beneficio",
+    "add": [
+      "bien"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05159725-n",
+        "05143077-n"
+      ],
+      "matchedExistingSynonyms": [
+        "beneficio",
+        "provecho"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "bajel",
+    "add": [
+      "buque"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "04194289-n"
+      ],
+      "matchedExistingSynonyms": [
+        "barco",
+        "embarcacion",
+        "nave"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "salvedad",
+    "add": [
+      "calificación"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "06762380-n"
+      ],
+      "matchedExistingSynonyms": [
+        "reserva"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "certamen",
+    "add": [
+      "campeonato"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "07456188-n"
+      ],
+      "matchedExistingSynonyms": [
+        "concurso"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "delator",
+    "add": [
+      "canario"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "10091012-n"
+      ],
+      "matchedExistingSynonyms": [
+        "soplon"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "patochada",
+    "add": [
+      "cante"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "00074790-n"
+      ],
+      "matchedExistingSynonyms": [
+        "disparate"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "correspondiente",
+    "add": [
+      "capaz"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "01020885-a"
+      ],
+      "matchedExistingSynonyms": [
+        "apropiado"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "round3442-malicia-astuteness",
+    "add": [
+      "capricho"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "04650010-n"
+      ],
+      "matchedExistingSynonyms": [
+        "astucia",
+        "sagacidad"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "abolengo",
+    "add": [
+      "casta"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "08101937-n"
+      ],
+      "matchedExistingSynonyms": [
+        "estirpe",
+        "linaje"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "guijarro",
+    "add": [
+      "china"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "09388023-n"
+      ],
+      "matchedExistingSynonyms": [
+        "canto rodado"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "cannabis",
+    "add": [
+      "chocolate"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "03990834-n"
+      ],
+      "matchedExistingSynonyms": [
+        "canamo"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "notar-apuntar",
+    "add": [
+      "comentar"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "01058574-v",
+        "01020005-v"
+      ],
+      "matchedExistingSynonyms": [
+        "apuntar"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "predica",
+    "add": [
+      "consejo"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "06712325-n"
+      ],
+      "matchedExistingSynonyms": [
+        "sermon"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "adiposidad",
+    "add": [
+      "corpulencia"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "04999401-n"
+      ],
+      "matchedExistingSynonyms": [
+        "gordura"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "round2663-fiambre-cadaver",
+    "add": [
+      "cuerpo"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05218119-n"
+      ],
+      "matchedExistingSynonyms": [
+        "cadaver",
+        "muerto"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "asentaderas",
+    "add": [
+      "culo"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05559256-n"
+      ],
+      "matchedExistingSynonyms": [
+        "nalgas",
+        "posaderas",
+        "trasero"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "escasez",
+    "add": [
+      "Deficiencia"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "14449405-n"
+      ],
+      "matchedExistingSynonyms": [
+        "carencia"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "ruina",
+    "add": [
+      "desolación"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "07335581-n"
+      ],
+      "matchedExistingSynonyms": [
+        "destruccion"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "round3354-ligero-speed",
+    "add": [
+      "dinámico"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "00032733-a"
+      ],
+      "matchedExistingSynonyms": [
+        "rapido"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "salvedad",
+    "add": [
+      "discreción"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "06762380-n"
+      ],
+      "matchedExistingSynonyms": [
+        "reserva"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "chaparron",
+    "add": [
+      "ducha"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "07363668-n"
+      ],
+      "matchedExistingSynonyms": [
+        "aguacero"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "fabula",
+    "add": [
+      "elucubración"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "06757891-n"
+      ],
+      "matchedExistingSynonyms": [
+        "invencion"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "embrujo-fascinacion",
+    "add": [
+      "encantamiento"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05979454-n"
+      ],
+      "matchedExistingSynonyms": [
+        "encanto"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "enhebrar",
+    "add": [
+      "enfilar"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "01359432-v"
+      ],
+      "matchedExistingSynonyms": [
+        "ensartar"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "nucleo",
+    "add": [
+      "enjundia"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05921123-n"
+      ],
+      "matchedExistingSynonyms": [
+        "centro",
+        "esencia",
+        "meollo"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "literato",
+    "add": [
+      "ensayista"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "10064405-n"
+      ],
+      "matchedExistingSynonyms": [
+        "escritor"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "plataforma",
+    "add": [
+      "entarimado"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "03961939-n"
+      ],
+      "matchedExistingSynonyms": [
+        "tarima"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "deceso",
+    "add": [
+      "expiración"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "07333649-n"
+      ],
+      "matchedExistingSynonyms": [
+        "fallecimiento"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "round3173-interes-curiosidad",
+    "add": [
+      "exploración"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05797597-n"
+      ],
+      "matchedExistingSynonyms": [
+        "atencion"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "sofocar",
+    "add": [
+      "extinguir"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "01569017-v"
+      ],
+      "matchedExistingSynonyms": [
+        "ahogar"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "pauta",
+    "add": [
+      "fórmula"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05667613-n"
+      ],
+      "matchedExistingSynonyms": [
+        "norma",
+        "regla"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "dolo",
+    "add": [
+      "fraudulencia"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "06760969-n"
+      ],
+      "matchedExistingSynonyms": [
+        "engano",
+        "fraude"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "chabacaneria",
+    "add": [
+      "garruleria"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "04818700-n"
+      ],
+      "matchedExistingSynonyms": [
+        "ordinariez"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "cannabis",
+    "add": [
+      "grifa"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "03990834-n"
+      ],
+      "matchedExistingSynonyms": [
+        "canamo"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "asentaderas",
+    "add": [
+      "grupa"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05559256-n"
+      ],
+      "matchedExistingSynonyms": [
+        "nalgas",
+        "posaderas",
+        "trasero"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "viso-forro-vestido",
+    "add": [
+      "guardainfante"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "03920737-n"
+      ],
+      "matchedExistingSynonyms": [
+        "combinacion"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "birlar",
+    "add": [
+      "guindar"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "02276866-v"
+      ],
+      "matchedExistingSynonyms": [
+        "hurtar",
+        "robar"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "gandulear",
+    "add": [
+      "haraganear"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "02417504-v"
+      ],
+      "matchedExistingSynonyms": [
+        "holgazanear"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "ganduleria",
+    "add": [
+      "haraganeria"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "00741478-n"
+      ],
+      "matchedExistingSynonyms": [
+        "pereza"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "peste-5",
+    "add": [
+      "hediondez"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05715150-n"
+      ],
+      "matchedExistingSynonyms": [
+        "hedor",
+        "tufo"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "bobalicon",
+    "add": [
+      "idiota"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "10557404-n"
+      ],
+      "matchedExistingSynonyms": [
+        "tonto"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "memo",
+    "add": [
+      "imbécil"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "10013114-n"
+      ],
+      "matchedExistingSynonyms": [
+        "bobo"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "ruego",
+    "add": [
+      "imploración"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "07186828-n"
+      ],
+      "matchedExistingSynonyms": [
+        "suplica"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "artifice",
+    "add": [
+      "inventor"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "10214637-n"
+      ],
+      "matchedExistingSynonyms": [
+        "autor"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "texto",
+    "add": [
+      "Lectura"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "06365467-n"
+      ],
+      "matchedExistingSynonyms": [
+        "escrito"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "delator",
+    "add": [
+      "Malsín"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "10091012-n"
+      ],
+      "matchedExistingSynonyms": [
+        "soplon"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "vera",
+    "add": [
+      "margen"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "09213565-n"
+      ],
+      "matchedExistingSynonyms": [
+        "orilla"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "cannabis",
+    "add": [
+      "maría"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "03990834-n"
+      ],
+      "matchedExistingSynonyms": [
+        "canamo"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "hito",
+    "add": [
+      "miliario"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "07271167-n"
+      ],
+      "matchedExistingSynonyms": [
+        "mojon"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "asentaderas",
+    "add": [
+      "nalga"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05559256-n"
+      ],
+      "matchedExistingSynonyms": [
+        "nalgas",
+        "posaderas",
+        "trasero"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "asentaderas",
+    "add": [
+      "ocote"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05559256-n"
+      ],
+      "matchedExistingSynonyms": [
+        "nalgas",
+        "posaderas",
+        "trasero"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "colmar",
+    "add": [
+      "ocupar"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "02649042-v"
+      ],
+      "matchedExistingSynonyms": [
+        "llenar"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "asentaderas",
+    "add": [
+      "pandero"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05559256-n"
+      ],
+      "matchedExistingSynonyms": [
+        "nalgas",
+        "posaderas",
+        "trasero"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "conferenciante",
+    "add": [
+      "panelista"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "09615336-n"
+      ],
+      "matchedExistingSynonyms": [
+        "conferencista"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "round3383-localidad-seat",
+    "add": [
+      "plaza"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "08647616-n"
+      ],
+      "matchedExistingSynonyms": [
+        "asiento"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "desman",
+    "add": [
+      "Plétora"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05119714-n"
+      ],
+      "matchedExistingSynonyms": [
+        "exceso"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "cannabis",
+    "add": [
+      "polen"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "03990834-n"
+      ],
+      "matchedExistingSynonyms": [
+        "canamo"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "asentaderas",
+    "add": [
+      "pompis"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05559256-n"
+      ],
+      "matchedExistingSynonyms": [
+        "nalgas",
+        "posaderas",
+        "trasero"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "cannabis",
+    "add": [
+      "pote"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "03990834-n"
+      ],
+      "matchedExistingSynonyms": [
+        "canamo"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "prevencion-2",
+    "add": [
+      "precaución"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05615869-n"
+      ],
+      "matchedExistingSynonyms": [
+        "prevision"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "predica",
+    "add": [
+      "predicación"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "06712325-n"
+      ],
+      "matchedExistingSynonyms": [
+        "sermon"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "presidir",
+    "add": [
+      "presidente"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "02440020-v"
+      ],
+      "matchedExistingSynonyms": [
+        "dirigir"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "hormigueo",
+    "add": [
+      "Prurito"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05722868-n"
+      ],
+      "matchedExistingSynonyms": [
+        "cosquilleo"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "pugil",
+    "add": [
+      "pugilista"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "09870208-n"
+      ],
+      "matchedExistingSynonyms": [
+        "boxeador"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "latido",
+    "add": [
+      "pulso"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "07400906-n"
+      ],
+      "matchedExistingSynonyms": [
+        "pulsacion"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "intelectual",
+    "add": [
+      "racional"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "01780343-a"
+      ],
+      "matchedExistingSynonyms": [
+        "mental"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "intercesor",
+    "add": [
+      "réferi"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "09803429-n"
+      ],
+      "matchedExistingSynonyms": [
+        "mediador"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "congoja",
+    "add": [
+      "remordimiento"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "14329762-n"
+      ],
+      "matchedExistingSynonyms": [
+        "angustia"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "particion",
+    "add": [
+      "repartición"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "01085793-n"
+      ],
+      "matchedExistingSynonyms": [
+        "reparto"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "impertinencia-groseria",
+    "add": [
+      "replica"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "06721949-n"
+      ],
+      "matchedExistingSynonyms": [
+        "insolencia"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "fastuosidad",
+    "add": [
+      "rumbo"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "04815002-n"
+      ],
+      "matchedExistingSynonyms": [
+        "esplendor"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "glucido",
+    "add": [
+      "sacarosa"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "14792703-n"
+      ],
+      "matchedExistingSynonyms": [
+        "carbohidrato"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "bocata",
+    "add": [
+      "sándwich"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "07696527-n"
+      ],
+      "matchedExistingSynonyms": [
+        "bocadillo"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "abolengo",
+    "add": [
+      "Sangre"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "08101937-n"
+      ],
+      "matchedExistingSynonyms": [
+        "estirpe",
+        "linaje"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "podre",
+    "add": [
+      "secreción"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05417472-n"
+      ],
+      "matchedExistingSynonyms": [
+        "pus"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "figurante",
+    "add": [
+      "supernumerario"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "10676569-n"
+      ],
+      "matchedExistingSynonyms": [
+        "extra"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "podre",
+    "add": [
+      "supuración"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05417472-n"
+      ],
+      "matchedExistingSynonyms": [
+        "pus"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "carcelero",
+    "add": [
+      "tornillo"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "10149867-n"
+      ],
+      "matchedExistingSynonyms": [
+        "funcionario de prisiones"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "comercializar",
+    "add": [
+      "transar"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "02244956-v"
+      ],
+      "matchedExistingSynonyms": [
+        "vender"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "mutacion",
+    "add": [
+      "transmutación"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "07359599-n"
+      ],
+      "matchedExistingSynonyms": [
+        "alteracion",
+        "cambio",
+        "transformacion"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "asentaderas",
+    "add": [
+      "traste"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05559256-n"
+      ],
+      "matchedExistingSynonyms": [
+        "nalgas",
+        "posaderas",
+        "trasero"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "podre",
+    "add": [
+      "ulceración"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "05417472-n"
+      ],
+      "matchedExistingSynonyms": [
+        "pus"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "tremendo",
+    "add": [
+      "vasto"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "01385255-a"
+      ],
+      "matchedExistingSynonyms": [
+        "enorme"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "bigardia",
+    "add": [
+      "vituperio"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "01222859-n"
+      ],
+      "matchedExistingSynonyms": [
+        "burla"
+      ],
+      "glosses": []
+    }
+  },
+  {
+    "entry": "rumor",
+    "add": [
+      "voz"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Multilingual Central Repository (OMW 1.4)",
+      "synsets": [
+        "07223450-n"
+      ],
+      "matchedExistingSynonyms": [
+        "chisme"
+      ],
+      "glosses": []
+    }
+  }
+]

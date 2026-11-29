@@ -3,6 +3,7 @@
 // tanto en data.es.js como en data.es.2.js. Es idempotente por entrada.
 const fs = require("fs");
 const path = require("path");
+const { preserveLineEndings } = require("../shared/data-source-edit.js");
 
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
 const batch = require(process.argv[2] || "../batches/batch_en_corpus_nuevo.js");
@@ -18,7 +19,8 @@ const markerOpen = "/*traduccion-start*/";
 const markerClose = "/*traduccion-end*/";
 const sources = files.map((file) => {
   const bytes = fs.readFileSync(file);
-  return { file, crlf: bytes.includes(0x0d), src: bytes.toString("utf8").replace(/\r\n/g, "\n") };
+  const original = bytes.toString("utf8");
+  return { file, original, src: original.replace(/\r\n|\r/g, "\n") };
 });
 
 function locate(src, escapedId) {
@@ -66,5 +68,5 @@ if (notFound.length) {
   console.error("No se localizaron estos ES ids: " + notFound.join(", "));
   process.exit(1);
 }
-sources.forEach((item) => fs.writeFileSync(item.file, item.crlf ? item.src.replace(/\n/g, "\r\n") : item.src, "utf8"));
+sources.forEach((item) => fs.writeFileSync(item.file, preserveLineEndings(item.original, item.src), "utf8"));
 console.log(`Inyectadas ${injected} traducciones en ${sources.length} fichero(s) español(es).`);

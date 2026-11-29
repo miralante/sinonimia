@@ -6,6 +6,17 @@ This is the project-specific CI/CD and Cloudflare deployment runbook. For the su
 
 Run the checks required by `.github/workflows/validate.yml` from this repository before merging. Project-specific checks and the suite-wide Playwright, crawler, service-worker, and release checks are listed in the linked CI/CD guide.
 
+Sinonimia-specific gates in that workflow are:
+
+- `npm run test:ingest-eol` checks dictionary field edits against CRLF fixtures
+  and scans ingestion writers for newline-only field locators.
+- The Playwright job runs `npm run test:crawl`, `npm run test:ui`,
+  `npm run test:sw`, `npm run test:sw-redirects`, and `npm run test:offline`.
+- The cache-bump job runs `node scripts/check-version-bump.js`.
+
+For local commits, enable the CRLF regression pre-commit hook once with
+`npm run setup:hooks`.
+
 ## Cloudflare deployment profile — Sinonimia
 
 > **Deploy:** automatic on every push to `main` through the Cloudflare Git connector; Workers Builds deploys the repo and GitHub Actions only validates. The Cloudflare dashboard is the source of truth for project settings. This is a Worker with static assets, not classic Pages. Live at <https://sinonimia.miralante.workers.dev>.

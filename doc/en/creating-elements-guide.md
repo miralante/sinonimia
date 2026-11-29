@@ -112,9 +112,10 @@ node scripts/content-status.js --detalle --categoria {categoria} --lang {idioma}
 
 Do not open `js/data.{idioma}.js` directly; the files are very large.
 
-**Search precaution:** a match may be in an entry's headword or in its
-synonym list. Check which field matched before deciding that the word is
-missing. If it appears as a synonym, inspect the entry it belongs to: the
+**Search precaution:** check both the entry's headword and synonym list. A
+word may be recorded only as a synonym, so searching headwords alone is not
+enough. Check which field matched before deciding that the word is missing.
+If it appears as a synonym, inspect the entry it belongs to: the
 word is already discoverable there, but it may still need its own entry if
 it adds a distinct meaning or useful information. A match in an example is
 not an entry or a synonym. Do not reject or duplicate a candidate until you
@@ -128,8 +129,9 @@ steps to candidates from every source and to entries already in the dictionary.
 #### 1. Confirm that the word is valid
 
 - It must be documented and in current use. Exclude archaic, obsolete,
-  rare, little-known, or very restricted words, even if a dictionary lists
-  them. A technical word is not automatically out of scope: keep current,
+  rare, little-known, very restricted, or region- or country-specific words,
+  even if a dictionary lists them. A technical word is not automatically out of scope: keep
+  current,
   useful terms people may encounter in real documents related to Sinonimia.
 - Check each new candidate in the dictionary for its language: [RAE/DLE](https://dle.rae.es/)
   for `es`, or [Collins English Dictionary](https://www.collinsdictionary.com/dictionary/english)
@@ -190,10 +192,21 @@ steps to candidates from every source and to entries already in the dictionary.
   either form literally.
 - Choose between an entry and a synonym based on what the reader needs: use
   a synonym for a minor variant or rewording; create an entry when the word
-  needs its own explanation, category, example, or grammatical form. Search
-  indexes the headword, definition, and synonyms (`matchesSearch` in
-  `js/app.js`), but reaching a related entry does not ensure the word is
-  explained clearly enough.
+  needs its own explanation, category, example, or grammatical form. To review
+  derived forms, run
+  `node scripts/ingest/pipeline/audit-lexical-families.js <es|en> --word <headword>`
+  or create a report with `--out <path.json>`. A shared root is only a review
+  signal: compare meaning and use before merging. If a derived form needs no
+  separate explanation but is not a teaching synonym, record it as a search
+  alias in `scripts/ingest/pipeline/decisions/search-alias-merges-<language>.json`.
+  To recover forms from `rejected-words-<language>.txt`, generate candidates
+  with `python scripts/ingest/pipeline/audit-rejected-search-aliases.py <es|en>`
+  and add only unique, collision-free destinations to
+  `scripts/ingest/pipeline/decisions/search-alias-additions-<language>.json`,
+  with their evidence. The build applies these as search aliases, not as
+  synonyms.
+  A unique alias search displays the searched form as the title and links to the
+  canonical entry. Keep separate entries when the sense or use differs.
 - Review all hard senses of a word. Each independent sense that meets the
   criteria may have its own entry with its own `id`, `situacion`, and
   `definicion`; do not add a parenthetical clarification to the headword

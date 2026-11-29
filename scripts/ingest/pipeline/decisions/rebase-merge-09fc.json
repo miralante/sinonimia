@@ -24019,9 +24019,9 @@
         {
           "id": "cuatropea-livestock-fair-area-1378",
           "word": "cuatropea",
-          "definition": "Zona de feria donde se vende ganado.",
+          "definition": "Lugar de una feria donde se vende ganado.",
           "synonyms": [
-            "zona ganadera"
+            "lugar de venta de ganado"
           ],
           "image": {
             "id": 2450,
@@ -24029,11 +24029,11 @@
           },
           "example": {
             "word": "cuatropea",
-            "text": "La cuatropea estaba llena de reses."
+            "text": "La cuatropea estaba llena de ganado."
           },
           "exampleSynonym": {
-            "word": "zona ganadera",
-            "text": "La zona ganadera estaba llena de reses."
+            "word": "lugar de venta de ganado",
+            "text": "El lugar de venta de ganado estaba lleno de animales."
           },
           "situacion": "conocimiento"
         },
@@ -57535,7 +57535,6 @@
               "palangana",
               "jofaina",
               "aljébana",
-              "ajofaina",
               "lavacara",
               "almofía"
             ]
@@ -58618,8 +58617,8 @@
         "crocitar": {
           "set": {
             "synonyms": [
-              "croscitar",
-              "crascitar"
+              "graznar",
+              "hacer el sonido del cuervo"
             ]
           },
           "unset": []
@@ -58632,24 +58631,27 @@
         },
         "cuadriga": {
           "set": {
-            "definition": "Ancient chariot drawn by four horses. It was used in races and celebrations."
+            "definition": "Carro tirado por cuatro caballos. También, los cuatro caballos que tiran del carro."
           },
           "unset": []
         },
         "cuartilla": {
           "set": {
-            "definition": "Hoja de papel que equivale a una cuarta parte de un pliego.",
+            "definition": "Hoja de papel de un cuarto de pliego. También era una medida antigua para granos, líquidos o peso. Es una parte de la pata del caballo. En México, fue una moneda de plata. Antes, también se usaba para una estrofa de cuatro versos.",
             "synonyms": [
               "hoja de papel",
-              "cuarta parte de un pliego"
+              "medida antigua",
+              "parte de la pata del caballo",
+              "moneda de plata mexicana",
+              "estrofa de cuatro versos"
             ],
             "example": {
               "word": "cuartilla",
-              "text": "La estudiante escribió el resumen en una cuartilla."
+              "text": "El estudiante escribió el resumen en una cuartilla de papel."
             },
             "exampleSynonym": {
               "word": "hoja de papel",
-              "text": "La estudiante escribió el resumen en una hoja de papel."
+              "text": "El estudiante escribió el resumen en una hoja de papel."
             }
           },
           "unset": []
@@ -62815,7 +62817,6 @@
           "set": {
             "synonyms": [
               "palangana",
-              "ajofaina",
               "aljébana"
             ]
           },
@@ -62862,8 +62863,7 @@
           "set": {
             "synonyms": [
               "atravesar con una lanza",
-              "herir con lanza",
-              "alancear"
+              "herir con lanza"
             ]
           },
           "unset": []
@@ -92857,8 +92857,7 @@
           "set": {
             "synonyms": [
               "encomiable",
-              "laudable",
-              "alabable"
+              "laudable"
             ]
           },
           "unset": []
@@ -107951,23 +107950,7 @@
           },
           "unset": []
         },
-        "cubitera": {
-          "set": {
-            "definition": "Recipiente que contiene cubitos de hielo.",
-            "synonyms": [
-              "recipiente para cubitos de hielo"
-            ],
-            "example": {
-              "word": "cubitera",
-              "text": "La cubitera mantiene frías las bebidas."
-            },
-            "exampleSynonym": {
-              "word": "recipiente para cubitos de hielo",
-              "text": "El recipiente para cubitos de hielo se quedó en el congelador."
-            }
-          },
-          "unset": []
-        },
+        "cubitera": {"set":{"definition":"Recipiente para hacer o servir cubitos de hielo. También, recipiente con hielo para mantener frías las botellas.","synonyms":["recipiente con hielo"],"example":{"word":"cubitera","text":"Dejó la cubitera con hielo junto a las bebidas."},"exampleSynonym":{"word":"recipiente con hielo","text":"Dejó el recipiente con hielo junto a las bebidas."}},"unset":[]},
         "cuchilleria": {
           "set": {
             "definition": "Oficio de fabricar o vender cuchillos y otros cubiertos.",
@@ -123085,15 +123068,15 @@
           "set": {
             "definition": "Impuesto antiguo por vender caballos o mulas en el mercado.",
             "synonyms": [
-              "tasa por venta de caballerías"
+              "impuesto por vender caballos o mulas"
             ],
             "example": {
               "word": "cuatropea",
-              "text": "La cuatropea gravaba la venta de caballos."
+              "text": "El documento antiguo registra la cuatropea por vender una mula."
             },
             "exampleSynonym": {
-              "word": "tasa por venta de caballerías",
-              "text": "La tasa por venta de caballerías gravaba la venta de caballos."
+              "word": "impuesto por vender caballos o mulas",
+              "text": "El documento antiguo registra el impuesto por vender una mula."
             }
           },
           "unset": []
@@ -131821,17 +131804,17 @@
         },
         "cubeto": {
           "set": {
-            "definition": "Recipiente pequeño de madera, parecido a una cubeta.",
+            "definition": "Recipiente de madera más pequeño que una cubeta.",
             "synonyms": [
-              "cubo"
+              "recipiente de madera"
             ],
             "example": {
               "word": "cubeto",
               "text": "El cubeto quedó lleno de agua."
             },
             "exampleSynonym": {
-              "word": "cubo",
-              "text": "El cubo quedó lleno de agua."
+              "word": "recipiente de madera",
+              "text": "El recipiente de madera quedó lleno de agua."
             }
           },
           "unset": []
@@ -151640,36 +151623,36 @@
         },
         "cuartucho": {
           "set": {
-            "definition": "Habitación o casa pequeña y en mal estado. Se dice con desprecio.",
+            "definition": "Cuarto o vivienda pequeña y en mal estado. Se dice para mostrar desprecio.",
             "synonyms": [
-              "habitación pequeña",
-              "cuarto pequeño"
+              "cuarto pequeño",
+              "habitación pequeña"
             ],
             "example": {
               "word": "cuartucho",
               "text": "El estudiante alquiló un cuartucho oscuro junto a la estación."
             },
             "exampleSynonym": {
-              "word": "habitación pequeña",
-              "text": "El estudiante alquiló una habitación pequeña y oscura junto a la estación."
+              "word": "cuarto pequeño",
+              "text": "El estudiante alquiló un cuarto pequeño y oscuro junto a la estación."
             }
           },
           "unset": []
         },
         "cubata": {
           "set": {
-            "definition": "Mezcla de licor, casi siempre ron, y refresco de cola. Es un nombre informal usado en España.",
+            "definition": "Bebida de ron u otro licor con refresco de cola. En España, es una forma informal de llamar al cubalibre.",
             "synonyms": [
               "ron con cola",
               "cubalibre"
             ],
             "example": {
               "word": "cubata",
-              "text": "Bebieron un cubata después de la cena."
+              "text": "Pidieron un cubata con hielo en la terraza."
             },
             "exampleSynonym": {
-              "word": "ron con cola",
-              "text": "Bebieron ron con cola después de la cena."
+              "word": "cubalibre",
+              "text": "Pidieron un cubalibre con hielo en la terraza."
             }
           },
           "unset": []
@@ -189064,8 +189047,7 @@
             "synonyms": [
               "saying",
               "maxim",
-              "adage",
-              "apothegm"
+              "adage"
             ],
             "definition": "A short, memorable saying that expresses a general truth or idea.",
             "example": {

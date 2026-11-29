@@ -3,6 +3,7 @@
 // Usage: node scripts/ingest/pipeline/batch/apply-picto-fixes.js <es|en> <fixesFile.js> [dataFile.js]
 const fs = require("fs");
 const path = require("path");
+const { replaceAnchoredField } = require("../shared/data-source-edit.js");
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
 
 const lang = process.argv[2];
@@ -38,30 +39,23 @@ async function downloadImage(id) {
 // call — it inflated js/data.*.js from ~1.1MB to ~540MB in one run before
 // this was caught. A failed anchor now surfaces as a skipped entry, never
 // a silent byte-offset guess.
-const IMAGEN_FIELD_RE = /(?:image|imagen): \{ id: \d+, alt: "(?:[^"\\]|\\.)*" \},/y;
-
 (async () => {
   for (const fix of fixes) {
-    const idAnchor = 'id: "' + fix.id + '",';
-    const anchorPos = src.indexOf(idAnchor);
-    if (anchorPos === -1) {
+    const newLine = replaceAnchoredField(
+      src,
+      'id: "' + fix.id + '",',
+      ["image: {", "imagen: {"],
+      /(?:image|imagen): \{ id: \d+, alt: "(?:[^"\\]|\\.)*" \},/,
+      (oldField) => {
+        const fieldName = oldField.slice(0, oldField.indexOf(": "));
+        return fieldName + ": { id: " + fix.imgId + ", alt: " + JSON.stringify(fix.alt) + " },";
+      },
+    );
+    if (newLine === null) {
       console.log("! entry id not found: " + fix.id);
       continue;
     }
-    let imgLineStart = src.indexOf("image: {", anchorPos);
-    const legacyImgLineStart = src.indexOf("imagen: {", anchorPos);
-    if (imgLineStart === -1 || (legacyImgLineStart !== -1 && legacyImgLineStart < imgLineStart)) {
-      imgLineStart = legacyImgLineStart;
-    }
-    IMAGEN_FIELD_RE.lastIndex = imgLineStart;
-    const match = imgLineStart === -1 ? null : IMAGEN_FIELD_RE.exec(src);
-    if (!match || match.index !== imgLineStart) {
-      console.log("! could not match imagen field for: " + fix.id);
-      continue;
-    }
-    const fieldName = match[0].slice(0, match[0].indexOf(": "));
-    const newLine = fieldName + ": { id: " + fix.imgId + ", alt: " + JSON.stringify(fix.alt) + " },";
-    src = src.slice(0, imgLineStart) + newLine + src.slice(imgLineStart + match[0].length);
+    src = newLine;
     const ok = await downloadImage(fix.imgId);
     console.log((ok ? "OK " : "FAIL ") + fix.id + " -> img " + fix.imgId + (ok ? "" : " (download failed)"));
   }

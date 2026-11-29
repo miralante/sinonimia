@@ -1,0 +1,2636 @@
+[
+  {
+    "entry": "round3323-academic-scholar",
+    "add": [
+      "academician"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-09778400-n"
+      ],
+      "matchedExistingSynonyms": [
+        "faculty member"
+      ],
+      "glosses": [
+        "an educator who works at a college or university"
+      ]
+    }
+  },
+  {
+    "entry": "virtuoso",
+    "add": [
+      "ACE"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-09781932-n"
+      ],
+      "matchedExistingSynonyms": [
+        "adept"
+      ],
+      "glosses": [
+        "someone who is dazzlingly skilled in any field"
+      ]
+    }
+  },
+  {
+    "entry": "radiotherapy",
+    "add": [
+      "actinotherapy"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00706833-n"
+      ],
+      "matchedExistingSynonyms": [
+        "radiation therapy"
+      ],
+      "glosses": [
+        "(medicine) the treatment of disease (especially cancer) by exposure to a radioactive substance"
+      ]
+    }
+  },
+  {
+    "entry": "genuine",
+    "add": [
+      "actual"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02470192-s"
+      ],
+      "matchedExistingSynonyms": [
+        "real"
+      ],
+      "glosses": [
+        "being or reflecting the essential or genuine character of something"
+      ]
+    }
+  },
+  {
+    "entry": "misconduct",
+    "add": [
+      "actus reus"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00734044-n"
+      ],
+      "matchedExistingSynonyms": [
+        "wrongdoing"
+      ],
+      "glosses": [
+        "activity that transgresses moral or civil law"
+      ]
+    }
+  },
+  {
+    "entry": "risk-3",
+    "add": [
+      "adventure"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02550045-v"
+      ],
+      "matchedExistingSynonyms": [
+        "chance"
+      ],
+      "glosses": [
+        "take a risk in the hope of a favorable outcome"
+      ]
+    }
+  },
+  {
+    "entry": "flyer-2",
+    "add": [
+      "Aeronaut"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-09845606-n"
+      ],
+      "matchedExistingSynonyms": [
+        "aviator"
+      ],
+      "glosses": [
+        "someone who operates an aircraft"
+      ]
+    }
+  },
+  {
+    "entry": "sore",
+    "add": [
+      "Afflictive"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01809309-s"
+      ],
+      "matchedExistingSynonyms": [
+        "painful"
+      ],
+      "glosses": [
+        "causing misery or pain or distress"
+      ]
+    }
+  },
+  {
+    "entry": "round3531-assignation-allocation",
+    "add": [
+      "Apportionment"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01085569-n"
+      ],
+      "matchedExistingSynonyms": [
+        "allocation"
+      ],
+      "glosses": [
+        "the act of distributing by allotting or apportioning; distribution according to a plan"
+      ]
+    }
+  },
+  {
+    "entry": "ancillary",
+    "add": [
+      "appurtenant"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02363453-s"
+      ],
+      "matchedExistingSynonyms": [
+        "auxiliary"
+      ],
+      "glosses": [
+        "furnishing added support"
+      ]
+    }
+  },
+  {
+    "entry": "shame",
+    "add": [
+      "attaint"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02552922-v"
+      ],
+      "matchedExistingSynonyms": [
+        "disgrace",
+        "dishonour"
+      ],
+      "glosses": [
+        "bring shame or dishonor upon"
+      ]
+    }
+  },
+  {
+    "entry": "infant",
+    "add": [
+      "babe"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-09846929-n"
+      ],
+      "matchedExistingSynonyms": [
+        "baby"
+      ],
+      "glosses": [
+        "a very young child (birth to 1 year) who has not yet begun to walk or talk"
+      ]
+    }
+  },
+  {
+    "entry": "noodle-informal-word-for-a-head",
+    "add": [
+      "bean"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-05547087-n"
+      ],
+      "matchedExistingSynonyms": [
+        "noggin"
+      ],
+      "glosses": [
+        "informal terms for a human head"
+      ]
+    }
+  },
+  {
+    "entry": "round3360-advance-noun-improvement",
+    "add": [
+      "betterment"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-07371988-n"
+      ],
+      "matchedExistingSynonyms": [
+        "improvement"
+      ],
+      "glosses": [
+        "a change for the better; progress in development"
+      ]
+    }
+  },
+  {
+    "entry": "braggart-adj",
+    "add": [
+      "big"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01896819-s"
+      ],
+      "matchedExistingSynonyms": [
+        "boastful"
+      ],
+      "glosses": [
+        "exhibiting self-importance"
+      ]
+    }
+  },
+  {
+    "entry": "deliver-6",
+    "add": [
+      "Birth"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00056644-v"
+      ],
+      "matchedExistingSynonyms": [
+        "bear",
+        "give birth"
+      ],
+      "glosses": [
+        "cause to be born"
+      ]
+    }
+  },
+  {
+    "entry": "tattler",
+    "add": [
+      "blabbermouth"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-10712192-n"
+      ],
+      "matchedExistingSynonyms": [
+        "tattletale"
+      ],
+      "glosses": [
+        "someone who gossips indiscreetly"
+      ]
+    }
+  },
+  {
+    "entry": "censurable",
+    "add": [
+      "blameable"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01324481-s"
+      ],
+      "matchedExistingSynonyms": [
+        "blameworthy"
+      ],
+      "glosses": [
+        "deserving blame or censure as being wrong or evil or injurious"
+      ]
+    }
+  },
+  {
+    "entry": "round3261-wide-range",
+    "add": [
+      "blanket"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00528239-s"
+      ],
+      "matchedExistingSynonyms": [
+        "broad",
+        "extensive"
+      ],
+      "glosses": [
+        "broad in scope or content"
+      ]
+    }
+  },
+  {
+    "entry": "round3081-twinkle-noun",
+    "add": [
+      "Blink"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02164320-v"
+      ],
+      "matchedExistingSynonyms": [
+        "flash"
+      ],
+      "glosses": [
+        "gleam or glow intermittently"
+      ]
+    }
+  },
+  {
+    "entry": "bleary",
+    "add": [
+      "Blurry"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00785203-s"
+      ],
+      "matchedExistingSynonyms": [
+        "blurred"
+      ],
+      "glosses": [
+        "indistinct or hazy in outline"
+      ]
+    }
+  },
+  {
+    "entry": "impart-quality",
+    "add": [
+      "bring"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02329474-v"
+      ],
+      "matchedExistingSynonyms": [
+        "add",
+        "lend"
+      ],
+      "glosses": [
+        "bestow a quality on"
+      ]
+    }
+  },
+  {
+    "entry": "cushion",
+    "add": [
+      "buffer"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01579748-v"
+      ],
+      "matchedExistingSynonyms": [
+        "soften"
+      ],
+      "glosses": [
+        "protect from impact"
+      ]
+    }
+  },
+  {
+    "entry": "coitus",
+    "add": [
+      "carnal knowledge"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00847184-n"
+      ],
+      "matchedExistingSynonyms": [
+        "copulation",
+        "sexual intercourse"
+      ],
+      "glosses": [
+        "sexual activity between individuals, especially the insertion of a man's penis into a woman's vagina until orgasm and ejaculation occur"
+      ]
+    }
+  },
+  {
+    "entry": "throw-away",
+    "add": [
+      "cast away"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02227100-v"
+      ],
+      "matchedExistingSynonyms": [
+        "discard"
+      ],
+      "glosses": [
+        "throw or cast away"
+      ]
+    }
+  },
+  {
+    "entry": "millilitre",
+    "add": [
+      "CC"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-13644955-n"
+      ],
+      "matchedExistingSynonyms": [
+        "milliliter",
+        "ml"
+      ],
+      "glosses": [
+        "a metric unit of volume equal to one thousandth of a liter"
+      ]
+    }
+  },
+  {
+    "entry": "caesarean-section",
+    "add": [
+      "cesarean section"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00186627-n"
+      ],
+      "matchedExistingSynonyms": [
+        "c-section"
+      ],
+      "glosses": [
+        "the delivery of a fetus by surgical incision through the abdominal wall and uterus (from the belief that Julius Caesar was born that way)"
+      ]
+    }
+  },
+  {
+    "entry": "drub",
+    "add": [
+      "clobber"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01415566-v"
+      ],
+      "matchedExistingSynonyms": [
+        "thrash"
+      ],
+      "glosses": [
+        "beat thoroughly and conclusively in a competition or fight"
+      ]
+    }
+  },
+  {
+    "entry": "descend",
+    "add": [
+      "come down"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01974840-v"
+      ],
+      "matchedExistingSynonyms": [
+        "go down"
+      ],
+      "glosses": [
+        "move downward and lower, but not necessarily all the way"
+      ]
+    }
+  },
+  {
+    "entry": "bray-grind",
+    "add": [
+      "comminute"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00331892-v"
+      ],
+      "matchedExistingSynonyms": [
+        "grind"
+      ],
+      "glosses": [
+        "reduce to small pieces or particles by pounding or abrading"
+      ]
+    }
+  },
+  {
+    "entry": "disdain-2",
+    "add": [
+      "contemn"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01778720-v"
+      ],
+      "matchedExistingSynonyms": [
+        "despise",
+        "scorn"
+      ],
+      "glosses": [
+        "look down on with disdain"
+      ]
+    }
+  },
+  {
+    "entry": "chicken-coop",
+    "add": [
+      "Coop."
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-03020043-n"
+      ],
+      "matchedExistingSynonyms": [
+        "henhouse"
+      ],
+      "glosses": [
+        "a farm building for housing poultry"
+      ]
+    }
+  },
+  {
+    "entry": "apprehend",
+    "add": [
+      "COP"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01217701-v"
+      ],
+      "matchedExistingSynonyms": [
+        "arrest"
+      ],
+      "glosses": [
+        "take into custody"
+      ]
+    }
+  },
+  {
+    "entry": "rhytidectomy",
+    "add": [
+      "cosmetic surgery"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00675401-n"
+      ],
+      "matchedExistingSynonyms": [
+        "facelift",
+        "rhytidoplasty"
+      ],
+      "glosses": [
+        "plastic surgery to remove wrinkles and other signs of aging from your face; an incision is made near the hair line and skin is pulled back and excess tissue is excised"
+      ]
+    }
+  },
+  {
+    "entry": "homeland",
+    "add": [
+      "country of origin"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-08527190-n"
+      ],
+      "matchedExistingSynonyms": [
+        "native land"
+      ],
+      "glosses": [
+        "the country where you were born"
+      ]
+    }
+  },
+  {
+    "entry": "hertz",
+    "add": [
+      "CPS"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-15304090-n"
+      ],
+      "matchedExistingSynonyms": [
+        "cycle per second",
+        "hz"
+      ],
+      "glosses": [
+        "the unit of frequency; one hertz has a periodic interval of one second (named for Heinrich Rudolph Hertz)"
+      ]
+    }
+  },
+  {
+    "entry": "incriminate",
+    "add": [
+      "Criminate"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00844668-v"
+      ],
+      "matchedExistingSynonyms": [
+        "accuse"
+      ],
+      "glosses": [
+        "bring an accusation against; level a charge against"
+      ]
+    }
+  },
+  {
+    "entry": "coagulation-blood-clotting",
+    "add": [
+      "Curdling"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-13475652-n"
+      ],
+      "matchedExistingSynonyms": [
+        "clotting"
+      ],
+      "glosses": [
+        "the process of forming semisolid lumps in a liquid"
+      ]
+    }
+  },
+  {
+    "entry": "whore",
+    "add": [
+      "cyprian"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-10505025-n"
+      ],
+      "matchedExistingSynonyms": [
+        "prostitute"
+      ],
+      "glosses": [
+        "a woman who engages in sexual intercourse for money"
+      ]
+    }
+  },
+  {
+    "entry": "calciferol",
+    "add": [
+      "D"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-15116794-n"
+      ],
+      "matchedExistingSynonyms": [
+        "ergocalciferol"
+      ],
+      "glosses": [
+        "a fat-soluble vitamin that prevents rickets"
+      ]
+    }
+  },
+  {
+    "entry": "calciferol",
+    "add": [
+      "D$"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-15116794-n"
+      ],
+      "matchedExistingSynonyms": [
+        "ergocalciferol"
+      ],
+      "glosses": [
+        "a fat-soluble vitamin that prevents rickets"
+      ]
+    }
+  },
+  {
+    "entry": "calciferol",
+    "add": [
+      "D."
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-15116794-n"
+      ],
+      "matchedExistingSynonyms": [
+        "ergocalciferol"
+      ],
+      "glosses": [
+        "a fat-soluble vitamin that prevents rickets"
+      ]
+    }
+  },
+  {
+    "entry": "round3131-unredeemed-sin",
+    "add": [
+      "damned"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01454004-s"
+      ],
+      "matchedExistingSynonyms": [
+        "unsaved"
+      ],
+      "glosses": [
+        "in danger of the eternal punishment of Hell"
+      ]
+    }
+  },
+  {
+    "entry": "morose",
+    "add": [
+      "dark"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01140878-s"
+      ],
+      "matchedExistingSynonyms": [
+        "sullen"
+      ],
+      "glosses": [
+        "showing a brooding ill humor"
+      ]
+    }
+  },
+  {
+    "entry": "patch",
+    "add": [
+      "darn"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-03750776-n"
+      ],
+      "matchedExistingSynonyms": [
+        "mend"
+      ],
+      "glosses": [
+        "sewing that repairs a worn or torn hole (especially in a garment)"
+      ]
+    }
+  },
+  {
+    "entry": "engagement",
+    "add": [
+      "date"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-08401740-n"
+      ],
+      "matchedExistingSynonyms": [
+        "appointment"
+      ],
+      "glosses": [
+        "a meeting arranged in advance"
+      ]
+    }
+  },
+  {
+    "entry": "decennium",
+    "add": [
+      "decennary"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-15229779-n"
+      ],
+      "matchedExistingSynonyms": [
+        "decade"
+      ],
+      "glosses": [
+        "a period of 10 years"
+      ]
+    }
+  },
+  {
+    "entry": "behead",
+    "add": [
+      "decollate"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01574185-v"
+      ],
+      "matchedExistingSynonyms": [
+        "decapitate"
+      ],
+      "glosses": [
+        "cut the head of"
+      ]
+    }
+  },
+  {
+    "entry": "misappropriate",
+    "add": [
+      "defalcate"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02297496-v"
+      ],
+      "matchedExistingSynonyms": [
+        "embezzle"
+      ],
+      "glosses": [
+        "appropriate (as property entrusted to one's care) fraudulently to one's own use"
+      ]
+    }
+  },
+  {
+    "entry": "delimit",
+    "add": [
+      "delimitate"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00732286-v",
+        "oewn-02617665-v"
+      ],
+      "matchedExistingSynonyms": [
+        "define",
+        "demarcate"
+      ],
+      "glosses": [
+        "determine the essential quality of",
+        "set, mark, or draw the boundaries of something"
+      ]
+    }
+  },
+  {
+    "entry": "decrepit",
+    "add": [
+      "derelict"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02591968-s"
+      ],
+      "matchedExistingSynonyms": [
+        "run-down"
+      ],
+      "glosses": [
+        "worn and broken down by hard use"
+      ]
+    }
+  },
+  {
+    "entry": "abstain",
+    "add": [
+      "desist"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01198570-v"
+      ],
+      "matchedExistingSynonyms": [
+        "refrain"
+      ],
+      "glosses": [
+        "choose not to consume"
+      ]
+    }
+  },
+  {
+    "entry": "peeling",
+    "add": [
+      "desquamation"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-11465660-n"
+      ],
+      "matchedExistingSynonyms": [
+        "shedding"
+      ],
+      "glosses": [
+        "loss of bits of outer skin by peeling or shedding or coming off in scales"
+      ]
+    }
+  },
+  {
+    "entry": "breach-of-the-peace",
+    "add": [
+      "disorderly conduct"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00773202-n"
+      ],
+      "matchedExistingSynonyms": [
+        "disturbance of the peace"
+      ],
+      "glosses": [
+        "any act of molesting, interrupting, hindering, agitating, or arousing from a state of repose or otherwise depriving inhabitants of the peace and quiet to which they are entitled"
+      ]
+    }
+  },
+  {
+    "entry": "deflection",
+    "add": [
+      "divagation"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00351206-n"
+      ],
+      "matchedExistingSynonyms": [
+        "deviation"
+      ],
+      "glosses": [
+        "a turning aside (of your course or attention or concern)"
+      ]
+    }
+  },
+  {
+    "entry": "deflection",
+    "add": [
+      "diversion"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00351206-n"
+      ],
+      "matchedExistingSynonyms": [
+        "deviation"
+      ],
+      "glosses": [
+        "a turning aside (of your course or attention or concern)"
+      ]
+    }
+  },
+  {
+    "entry": "repair",
+    "add": [
+      "doctor"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00261534-v"
+      ],
+      "matchedExistingSynonyms": [
+        "fix",
+        "mend",
+        "restore"
+      ],
+      "glosses": [
+        "restore by replacing a part or putting together what is torn or broken"
+      ]
+    }
+  },
+  {
+    "entry": "anoint",
+    "add": [
+      "embrocate"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00085379-v"
+      ],
+      "matchedExistingSynonyms": [
+        "oil"
+      ],
+      "glosses": [
+        "administer an oil or ointment to; often in a religious ceremony of blessing"
+      ]
+    }
+  },
+  {
+    "entry": "purchaser",
+    "add": [
+      "emptor"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-09904597-n"
+      ],
+      "matchedExistingSynonyms": [
+        "buyer"
+      ],
+      "glosses": [
+        "a person who buys"
+      ]
+    }
+  },
+  {
+    "entry": "clairvoyance",
+    "add": [
+      "ESP"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-07271363-n"
+      ],
+      "matchedExistingSynonyms": [
+        "second sight"
+      ],
+      "glosses": [
+        "apparent power to perceive things that are not present to the senses"
+      ]
+    }
+  },
+  {
+    "entry": "aesthetic",
+    "add": [
+      "Esthetic"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02401653-s"
+      ],
+      "matchedExistingSynonyms": [
+        "artistic"
+      ],
+      "glosses": [
+        "aesthetically pleasing"
+      ]
+    }
+  },
+  {
+    "entry": "and-so-on",
+    "add": [
+      "ETC"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00104351-r"
+      ],
+      "matchedExistingSynonyms": [
+        "and so forth"
+      ],
+      "glosses": [
+        "continuing in the same way"
+      ]
+    }
+  },
+  {
+    "entry": "eternally",
+    "add": [
+      "everlastingly"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00088030-r"
+      ],
+      "matchedExistingSynonyms": [
+        "forever"
+      ],
+      "glosses": [
+        "for a limitless time"
+      ]
+    }
+  },
+  {
+    "entry": "eternally",
+    "add": [
+      "evermore"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00088030-r"
+      ],
+      "matchedExistingSynonyms": [
+        "forever"
+      ],
+      "glosses": [
+        "for a limitless time"
+      ]
+    }
+  },
+  {
+    "entry": "viable",
+    "add": [
+      "executable"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01828067-s"
+      ],
+      "matchedExistingSynonyms": [
+        "workable"
+      ],
+      "glosses": [
+        "capable of being done with means at hand and circumstances as they are"
+      ]
+    }
+  },
+  {
+    "entry": "rush-4",
+    "add": [
+      "festinate"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00460453-v"
+      ],
+      "matchedExistingSynonyms": [
+        "hasten",
+        "hurry"
+      ],
+      "glosses": [
+        "act at high speed"
+      ]
+    }
+  },
+  {
+    "entry": "inflame",
+    "add": [
+      "fire up"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01764964-v"
+      ],
+      "matchedExistingSynonyms": [
+        "ignite"
+      ],
+      "glosses": [
+        "arouse or excite feelings and passions"
+      ]
+    }
+  },
+  {
+    "entry": "flaccid",
+    "add": [
+      "flabby"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01023329-s"
+      ],
+      "matchedExistingSynonyms": [
+        "soft"
+      ],
+      "glosses": [
+        "out of condition; not strong or robust; incapable of exertion or endurance"
+      ]
+    }
+  },
+  {
+    "entry": "flutter-3",
+    "add": [
+      "flapping"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-07453884-n"
+      ],
+      "matchedExistingSynonyms": [
+        "flap"
+      ],
+      "glosses": [
+        "the motion made by flapping up and down"
+      ]
+    }
+  },
+  {
+    "entry": "seasoning",
+    "add": [
+      "Flavoring"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-07825344-n"
+      ],
+      "matchedExistingSynonyms": [
+        "flavouring"
+      ],
+      "glosses": [
+        "something added to food primarily for the savor it imparts"
+      ]
+    }
+  },
+  {
+    "entry": "fluent-2",
+    "add": [
+      "fluid"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01143332-s"
+      ],
+      "matchedExistingSynonyms": [
+        "smooth"
+      ],
+      "glosses": [
+        "smooth and unconstrained in movement"
+      ]
+    }
+  },
+  {
+    "entry": "flutter-3",
+    "add": [
+      "fluttering"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-07453884-n"
+      ],
+      "matchedExistingSynonyms": [
+        "flap"
+      ],
+      "glosses": [
+        "the motion made by flapping up and down"
+      ]
+    }
+  },
+  {
+    "entry": "stride",
+    "add": [
+      "footstep"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-13779389-n"
+      ],
+      "matchedExistingSynonyms": [
+        "pace",
+        "step"
+      ],
+      "glosses": [
+        "the distance covered by a step"
+      ]
+    }
+  },
+  {
+    "entry": "enter",
+    "add": [
+      "Get in"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02020375-v"
+      ],
+      "matchedExistingSynonyms": [
+        "go into"
+      ],
+      "glosses": [
+        "to come or go into"
+      ]
+    }
+  },
+  {
+    "entry": "bulge",
+    "add": [
+      "gibbosity"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-13917127-n"
+      ],
+      "matchedExistingSynonyms": [
+        "protrusion",
+        "swelling"
+      ],
+      "glosses": [
+        "something that bulges out or is protuberant or projects from its surroundings"
+      ]
+    }
+  },
+  {
+    "entry": "crumb-person",
+    "add": [
+      "git"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-10559272-n"
+      ],
+      "matchedExistingSynonyms": [
+        "lowlife"
+      ],
+      "glosses": [
+        "a person who is deemed to be despicable or contemptible"
+      ]
+    }
+  },
+  {
+    "entry": "occur",
+    "add": [
+      "HAP"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00340744-v"
+      ],
+      "matchedExistingSynonyms": [
+        "happen",
+        "take place"
+      ],
+      "glosses": [
+        "come to pass"
+      ]
+    }
+  },
+  {
+    "entry": "booze",
+    "add": [
+      "hard liquor"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-07917827-n"
+      ],
+      "matchedExistingSynonyms": [
+        "liquor",
+        "spirits"
+      ],
+      "glosses": [
+        "an alcoholic beverage that is distilled rather than fermented"
+      ]
+    }
+  },
+  {
+    "entry": "whore",
+    "add": [
+      "harlot"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-10505025-n"
+      ],
+      "matchedExistingSynonyms": [
+        "prostitute"
+      ],
+      "glosses": [
+        "a woman who engages in sexual intercourse for money"
+      ]
+    }
+  },
+  {
+    "entry": "hefty-3",
+    "add": [
+      "healthy"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00627250-s"
+      ],
+      "matchedExistingSynonyms": [
+        "sizable"
+      ],
+      "glosses": [
+        "large in amount or extent or degree"
+      ]
+    }
+  },
+  {
+    "entry": "vermifuge",
+    "add": [
+      "helminthic"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-04535925-n"
+      ],
+      "matchedExistingSynonyms": [
+        "anthelmintic"
+      ],
+      "glosses": [
+        "a medication capable of causing the evacuation of parasitic intestinal worms"
+      ]
+    }
+  },
+  {
+    "entry": "future",
+    "add": [
+      "hereafter"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-15146567-n"
+      ],
+      "matchedExistingSynonyms": [
+        "time to come"
+      ],
+      "glosses": [
+        "the time yet to come"
+      ]
+    }
+  },
+  {
+    "entry": "homosexual",
+    "add": [
+      "homophile"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-10202544-n"
+      ],
+      "matchedExistingSynonyms": [
+        "gay"
+      ],
+      "glosses": [
+        "someone who is sexually attracted to persons of the same sex"
+      ]
+    }
+  },
+  {
+    "entry": "hotspot-trouble",
+    "add": [
+      "hot spot"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-08603857-n"
+      ],
+      "matchedExistingSynonyms": [
+        "trouble spot"
+      ],
+      "glosses": [
+        "a place of political unrest and potential violence"
+      ]
+    }
+  },
+  {
+    "entry": "echinococcosis",
+    "add": [
+      "hydatidosis"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-14476880-n"
+      ],
+      "matchedExistingSynonyms": [
+        "hydatid disease"
+      ],
+      "glosses": [
+        "infestation with larval echinococci (tapeworms)"
+      ]
+    }
+  },
+  {
+    "entry": "ibidem",
+    "add": [
+      "IB"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00257456-r"
+      ],
+      "matchedExistingSynonyms": [
+        "ibid"
+      ],
+      "glosses": [
+        "in the same place (used when citing a reference)"
+      ]
+    }
+  },
+  {
+    "entry": "icing",
+    "add": [
+      "ICE"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-07636431-n"
+      ],
+      "matchedExistingSynonyms": [
+        "frosting"
+      ],
+      "glosses": [
+        "a flavored sugar topping used to coat and decorate cakes"
+      ]
+    }
+  },
+  {
+    "entry": "icing",
+    "add": [
+      "Ice."
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-07636431-n"
+      ],
+      "matchedExistingSynonyms": [
+        "frosting"
+      ],
+      "glosses": [
+        "a flavored sugar topping used to coat and decorate cakes"
+      ]
+    }
+  },
+  {
+    "entry": "double-4",
+    "add": [
+      "image"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-10046971-n"
+      ],
+      "matchedExistingSynonyms": [
+        "look-alike"
+      ],
+      "glosses": [
+        "someone who closely resembles a famous person (especially an actor)"
+      ]
+    }
+  },
+  {
+    "entry": "incriminate",
+    "add": [
+      "impeach"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00844668-v"
+      ],
+      "matchedExistingSynonyms": [
+        "accuse"
+      ],
+      "glosses": [
+        "bring an accusation against; level a charge against"
+      ]
+    }
+  },
+  {
+    "entry": "round2804-perpetual-repeated",
+    "add": [
+      "incessant"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00597981-s"
+      ],
+      "matchedExistingSynonyms": [
+        "constant"
+      ],
+      "glosses": [
+        "uninterrupted in time and indefinitely long continuing"
+      ]
+    }
+  },
+  {
+    "entry": "instigator",
+    "add": [
+      "inciter"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-10228847-n"
+      ],
+      "matchedExistingSynonyms": [
+        "provoker"
+      ],
+      "glosses": [
+        "someone who deliberately foments trouble"
+      ]
+    }
+  },
+  {
+    "entry": "inflammatory",
+    "add": [
+      "incitive"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01903445-s"
+      ],
+      "matchedExistingSynonyms": [
+        "incendiary"
+      ],
+      "glosses": [
+        "arousing to action or rebellion"
+      ]
+    }
+  },
+  {
+    "entry": "indentation",
+    "add": [
+      "indenture"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-06401396-n"
+      ],
+      "matchedExistingSynonyms": [
+        "indent"
+      ],
+      "glosses": [
+        "the space left between the margin and the start of an indented line"
+      ]
+    }
+  },
+  {
+    "entry": "introduction",
+    "add": [
+      "intro."
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-07232009-n"
+      ],
+      "matchedExistingSynonyms": [
+        "presentation"
+      ],
+      "glosses": [
+        "formally making a person known to another or to the public"
+      ]
+    }
+  },
+  {
+    "entry": "ire",
+    "add": [
+      "IRA"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00760325-n"
+      ],
+      "matchedExistingSynonyms": [
+        "wrath"
+      ],
+      "glosses": [
+        "belligerence aroused by a real or supposed wrong (personified as one of the deadly sins)"
+      ]
+    }
+  },
+  {
+    "entry": "editorial-junior-younger-2345",
+    "add": [
+      "JR"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02108662-s"
+      ],
+      "matchedExistingSynonyms": [
+        "younger"
+      ],
+      "glosses": [
+        "used of the younger of two persons of the same name especially used to distinguish a son from his father"
+      ]
+    }
+  },
+  {
+    "entry": "discontinue",
+    "add": [
+      "lay off"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02686624-v"
+      ],
+      "matchedExistingSynonyms": [
+        "cease",
+        "stop"
+      ],
+      "glosses": [
+        "put an end to a state or an activity"
+      ]
+    }
+  },
+  {
+    "entry": "legitimate-3",
+    "add": [
+      "licit"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01404228-s"
+      ],
+      "matchedExistingSynonyms": [
+        "lawful"
+      ],
+      "glosses": [
+        "authorized, sanctioned by, or in accordance with law"
+      ]
+    }
+  },
+  {
+    "entry": "beating-7",
+    "add": [
+      "licking"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01163216-n"
+      ],
+      "matchedExistingSynonyms": [
+        "thrashing"
+      ],
+      "glosses": [
+        "the act of inflicting corporal punishment with repeated blows"
+      ]
+    }
+  },
+  {
+    "entry": "as-well",
+    "add": [
+      "likewise"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00048072-r"
+      ],
+      "matchedExistingSynonyms": [
+        "also",
+        "too"
+      ],
+      "glosses": [
+        "in addition"
+      ]
+    }
+  },
+  {
+    "entry": "police-lineup",
+    "add": [
+      "lineup"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-08448162-n"
+      ],
+      "matchedExistingSynonyms": [
+        "identity parade"
+      ],
+      "glosses": [
+        "a line of persons arranged by police for inspection or identification"
+      ]
+    }
+  },
+  {
+    "entry": "fluent-2",
+    "add": [
+      "liquid"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01143332-s"
+      ],
+      "matchedExistingSynonyms": [
+        "smooth"
+      ],
+      "glosses": [
+        "smooth and unconstrained in movement"
+      ]
+    }
+  },
+  {
+    "entry": "round2424-liquidity-physical",
+    "add": [
+      "liquidness"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-04944220-n",
+        "oewn-14504004-n"
+      ],
+      "matchedExistingSynonyms": [
+        "fluidity",
+        "liquid state"
+      ],
+      "glosses": [
+        "the property of flowing easily",
+        "the state in which a substance exhibits a characteristic readiness to flow with little or no tendency to disperse and relatively high incompressibility"
+      ]
+    }
+  },
+  {
+    "entry": "round2418-lilliputian-adjective-petty",
+    "add": [
+      "little"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01284018-s"
+      ],
+      "matchedExistingSynonyms": [
+        "petty",
+        "trivial"
+      ],
+      "glosses": [
+        "(informal) small and of little importance"
+      ]
+    }
+  },
+  {
+    "entry": "royal",
+    "add": [
+      "majestic"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01595801-s"
+      ],
+      "matchedExistingSynonyms": [
+        "regal"
+      ],
+      "glosses": [
+        "belonging to or befitting a supreme ruler"
+      ]
+    }
+  },
+  {
+    "entry": "hooliganism",
+    "add": [
+      "malicious mischief"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01252403-n"
+      ],
+      "matchedExistingSynonyms": [
+        "vandalism"
+      ],
+      "glosses": [
+        "willful wanton and malicious destruction of the property of others"
+      ]
+    }
+  },
+  {
+    "entry": "maturity-2",
+    "add": [
+      "maturity date"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-15178185-n"
+      ],
+      "matchedExistingSynonyms": [
+        "due date"
+      ],
+      "glosses": [
+        "the date on which an obligation must be repaid"
+      ]
+    }
+  },
+  {
+    "entry": "mighty",
+    "add": [
+      "mightily"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00032793-r"
+      ],
+      "matchedExistingSynonyms": [
+        "powerful"
+      ],
+      "glosses": [
+        "(Southern regional intensive) very; to a great degree"
+      ]
+    }
+  },
+  {
+    "entry": "deliberate-2",
+    "add": [
+      "moot"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00814706-v"
+      ],
+      "matchedExistingSynonyms": [
+        "consider"
+      ],
+      "glosses": [
+        "think about carefully; weigh"
+      ]
+    }
+  },
+  {
+    "entry": "bewilderment",
+    "add": [
+      "obfuscation"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-05692835-n"
+      ],
+      "matchedExistingSynonyms": [
+        "puzzlement"
+      ],
+      "glosses": [
+        "confusion resulting from failure to understand"
+      ]
+    }
+  },
+  {
+    "entry": "public-address-system",
+    "add": [
+      "p/a"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-04024549-n"
+      ],
+      "matchedExistingSynonyms": [
+        "pa system"
+      ],
+      "glosses": [
+        "an electronic amplification system used as a communication system in public areas"
+      ]
+    }
+  },
+  {
+    "entry": "public-address-system",
+    "add": [
+      "PA"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-04024549-n"
+      ],
+      "matchedExistingSynonyms": [
+        "pa system"
+      ],
+      "glosses": [
+        "an electronic amplification system used as a communication system in public areas"
+      ]
+    }
+  },
+  {
+    "entry": "public-address-system",
+    "add": [
+      "Pa."
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-04024549-n"
+      ],
+      "matchedExistingSynonyms": [
+        "pa system"
+      ],
+      "glosses": [
+        "an electronic amplification system used as a communication system in public areas"
+      ]
+    }
+  },
+  {
+    "entry": "cursory",
+    "add": [
+      "passing"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00313032-s"
+      ],
+      "matchedExistingSynonyms": [
+        "superficial"
+      ],
+      "glosses": [
+        "hasty and without attention to detail; not thorough"
+      ]
+    }
+  },
+  {
+    "entry": "round3364-advocate-lawyer",
+    "add": [
+      "pleader"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-09795104-n"
+      ],
+      "matchedExistingSynonyms": [
+        "counsel"
+      ],
+      "glosses": [
+        "a lawyer who pleads cases in court"
+      ]
+    }
+  },
+  {
+    "entry": "spark-plug",
+    "add": [
+      "plug"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-04276380-n"
+      ],
+      "matchedExistingSynonyms": [
+        "sparking plug"
+      ],
+      "glosses": [
+        "electrical device that fits into the cylinder head of an internal-combustion engine and ignites the gas by means of an electric spark"
+      ]
+    }
+  },
+  {
+    "entry": "round3019-throbbing-noun",
+    "add": [
+      "pounding"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-07416326-n"
+      ],
+      "matchedExistingSynonyms": [
+        "throb"
+      ],
+      "glosses": [
+        "an instance of rapid strong pulsation (of the heart)"
+      ]
+    }
+  },
+  {
+    "entry": "beg",
+    "add": [
+      "pray"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00761314-v"
+      ],
+      "matchedExistingSynonyms": [
+        "implore"
+      ],
+      "glosses": [
+        "call upon in supplication; entreat"
+      ]
+    }
+  },
+  {
+    "entry": "sermon",
+    "add": [
+      "preaching"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-07258497-n"
+      ],
+      "matchedExistingSynonyms": [
+        "discourse"
+      ],
+      "glosses": [
+        "an address of a religious nature (usually delivered during a church service)"
+      ]
+    }
+  },
+  {
+    "entry": "round3188-victorian-prudish",
+    "add": [
+      "prissy"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01886245-s"
+      ],
+      "matchedExistingSynonyms": [
+        "prudish"
+      ],
+      "glosses": [
+        "exaggeratedly proper"
+      ]
+    }
+  },
+  {
+    "entry": "round2919-project-extend",
+    "add": [
+      "Protrude"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02719247-v"
+      ],
+      "matchedExistingSynonyms": [
+        "stick out"
+      ],
+      "glosses": [
+        "extend out or project in space"
+      ]
+    }
+  },
+  {
+    "entry": "round2788-pee-verb",
+    "add": [
+      "puddle"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00071765-v"
+      ],
+      "matchedExistingSynonyms": [
+        "urinate",
+        "wee"
+      ],
+      "glosses": [
+        "eliminate urine"
+      ]
+    }
+  },
+  {
+    "entry": "round3195-violet-color-noun",
+    "add": [
+      "purplish"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00381374-s"
+      ],
+      "matchedExistingSynonyms": [
+        "purple"
+      ],
+      "glosses": [
+        "of a color intermediate between red and blue"
+      ]
+    }
+  },
+  {
+    "entry": "implement",
+    "add": [
+      "put through"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00486949-v"
+      ],
+      "matchedExistingSynonyms": [
+        "carry out"
+      ],
+      "glosses": [
+        "pursue to a conclusion or bring to a successful issue"
+      ]
+    }
+  },
+  {
+    "entry": "vituperate",
+    "add": [
+      "rail"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00849550-v"
+      ],
+      "matchedExistingSynonyms": [
+        "revile"
+      ],
+      "glosses": [
+        "spread negative information about"
+      ]
+    }
+  },
+  {
+    "entry": "skim",
+    "add": [
+      "rake"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02156708-v"
+      ],
+      "matchedExistingSynonyms": [
+        "scan"
+      ],
+      "glosses": [
+        "examine hastily"
+      ]
+    }
+  },
+  {
+    "entry": "immovable-property",
+    "add": [
+      "real property"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-13267374-n"
+      ],
+      "matchedExistingSynonyms": [
+        "real estate"
+      ],
+      "glosses": [
+        "property consisting of houses and land"
+      ]
+    }
+  },
+  {
+    "entry": "immovable-property",
+    "add": [
+      "realty"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-13267374-n"
+      ],
+      "matchedExistingSynonyms": [
+        "real estate"
+      ],
+      "glosses": [
+        "property consisting of houses and land"
+      ]
+    }
+  },
+  {
+    "entry": "lasso",
+    "add": [
+      "reata"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-03649692-n"
+      ],
+      "matchedExistingSynonyms": [
+        "lariat"
+      ],
+      "glosses": [
+        "a long noosed rope used to catch animals"
+      ]
+    }
+  },
+  {
+    "entry": "metric-ton",
+    "add": [
+      "T"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-13747698-n"
+      ],
+      "matchedExistingSynonyms": [
+        "metric ton",
+        "tonne"
+      ],
+      "glosses": [
+        "a unit of weight equivalent to 1000 kilograms"
+      ]
+    }
+  },
+  {
+    "entry": "hitch-5",
+    "add": [
+      "Thumb"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-01960814-v"
+      ],
+      "matchedExistingSynonyms": [
+        "hitchhike"
+      ],
+      "glosses": [
+        "travel by getting free rides from motorists"
+      ]
+    }
+  },
+  {
+    "entry": "olibanum",
+    "add": [
+      "thus"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-14898102-n"
+      ],
+      "matchedExistingSynonyms": [
+        "frankincense"
+      ],
+      "glosses": [
+        "an aromatic gum resin obtained from various Arabian or East African trees; formerly valued for worship and for embalming and fumigation"
+      ]
+    }
+  },
+  {
+    "entry": "over-and-over",
+    "add": [
+      "time and time again"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-00178467-r"
+      ],
+      "matchedExistingSynonyms": [
+        "again and again",
+        "repeatedly",
+        "time and again"
+      ],
+      "glosses": [
+        "repeatedly"
+      ]
+    }
+  },
+  {
+    "entry": "blowtorch",
+    "add": [
+      "torch"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02858670-n"
+      ],
+      "matchedExistingSynonyms": [
+        "blowlamp"
+      ],
+      "glosses": [
+        "a burner that mixes air and gas to produce a very hot flame"
+      ]
+    }
+  },
+  {
+    "entry": "ruffian",
+    "add": [
+      "tough"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-09898763-n"
+      ],
+      "matchedExistingSynonyms": [
+        "hooligan"
+      ],
+      "glosses": [
+        "a cruel and brutal fellow"
+      ]
+    }
+  },
+  {
+    "entry": "round2451-loud-garish",
+    "add": [
+      "trashy"
+    ],
+    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "evidence": {
+      "source": "Open English WordNet 2025",
+      "synsets": [
+        "oewn-02402358-s"
+      ],
+      "matchedExistingSynonyms": [
+        "flashy",
+        "garish",
+        "gaudy"
+      ],
+      "glosses": [
+        "tastelessly showy"
+      ]
+    }
+  }
+]

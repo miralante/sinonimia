@@ -1,0 +1,356 @@
+[
+  {
+    "entry": "distribute",
+    "add": [
+      "give out"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/distribute",
+    "note": "Collins lists give out as a synonym for distribute when handing or delivering things to people."
+  },
+  {
+    "entry": "bum",
+    "add": [
+      "bottom"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english-thesaurus/bum",
+    "note": "Collins thesaurus lists bottom for the British informal body-part sense."
+  },
+  {
+    "entry": "dreadful",
+    "add": [
+      "terrible"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/dreadful",
+    "note": "The entry defines this sense as very bad or unpleasant; Collins lists terrible as a synonym."
+  },
+  {
+    "entry": "project",
+    "add": [
+      "task"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/project",
+    "note": "The entry describes a planned piece of work with a goal; Collins gives task for the project noun sense."
+  },
+  {
+    "entry": "declaration",
+    "add": [
+      "proclamation"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/declaration",
+    "note": "Collins lists proclamation for the official announcement or statement sense."
+  },
+  {
+    "entry": "complimentary",
+    "add": [
+      "gratis"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/complimentary",
+    "note": "Collins defines this sense as given free and notes gratis is also an adjective meaning free."
+  },
+  {
+    "entry": "dispute",
+    "add": [
+      "difference of opinion"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/dispute",
+    "note": "Collins identifies a dispute as an argument or disagreement, and its American English entry gives difference of opinion for this noun sense."
+  },
+  {
+    "entry": "ecg",
+    "add": [
+      "EKG",
+      "cardiogram"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/electrocardiogram",
+    "note": "Collins gives ECG and US/Canadian EKG as abbreviations of electrocardiogram, and also lists cardiogram as a name for the same medical record."
+  },
+  {
+    "entry": "congenital",
+    "add": [
+      "inborn"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/congenital",
+    "note": "Collins lists inborn for the sense of a condition or feature present from birth."
+  },
+  {
+    "entry": "assailant",
+    "add": [
+      "aggressor"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/assailant",
+    "note": "Collins lists aggressor for a person who physically attacks someone."
+  },
+  {
+    "entry": "ostracize",
+    "add": [
+      "banish"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/ostracize",
+    "note": "Collins gives banish for excluding a person from a group or society."
+  },
+  {
+    "entry": "fontanelle",
+    "add": [
+      "soft spot"
+    ],
+    "source": "https://medlineplus.gov/ency/article/003310.htm",
+    "note": "MedlinePlus identifies the membrane-covered gap between an infant's skull bones as a soft spot or fontanelle. The source shard contains duplicate IDs, so this decision is applied by the build overlay."
+  },
+  {
+    "entry": "osteoarthritis",
+    "add": [
+      "degenerative arthritis"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/medgen/45244",
+    "note": "NCBI MedGen lists degenerative arthritis as a synonym of osteoarthritis (SNOMED CT concept 396275006), matching this dictionary sense."
+  },
+  {
+    "entry": "depression-en",
+    "add": [
+      "depressive disorder"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/medgen/4229",
+    "note": "NCBI MedGen lists depressive disorder as a synonym for depression (Concept C0011581), matching this entry's clinical sense."
+  },
+  {
+    "entry": "gobbler",
+    "add": [
+      "tom"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/tom",
+    "note": "Collins defines tom as the male of various animals, including the turkey; it is a shorter exact name for this male-turkey sense."
+  },
+  {
+    "entry": "index-finger",
+    "add": [
+      "index finger"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/index-finger",
+    "note": "Collins defines index finger as the finger next to the thumb and identifies forefinger as another name, matching the anatomical sense of this entry."
+  },
+  {
+    "entry": "consultant-2",
+    "add": [
+      "advisor"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/consultant",
+    "note": "Collins lists adviser for the expert-advice sense of consultant; its adviser entry gives advisor as a variant spelling. The addition follows the rebase overlay that defines this entry as a person who gives expert advice."
+  },
+  {
+    "entry": "round2383-latency-response",
+    "add": [
+      "response time"
+    ],
+    "source": "https://meshb.nlm.nih.gov/record/ui?name=Reaction+Time",
+    "note": "The NLM MeSH Reaction Time record defines the interval from stimulus onset until an observed response and lists Response Time as an alternative term, matching this latency sense."
+  },
+  {
+    "entry": "mediator",
+    "add": [
+      "go-between"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english-thesaurus/mediator",
+    "note": "Collins lists go-between as a synonym of mediator in the negotiator sense, matching this entry's role of helping two sides reach an agreement."
+  },
+  {
+    "entry": "pool",
+    "add": [
+      "swimming bath"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/swimming-pool",
+    "note": "Collins lists swimming baths among synonyms for swimming pool and defines swimming bath as a public swimming pool, especially an indoor one (British usage)."
+  },
+  {
+    "entry": "nape",
+    "add": [
+      "scruff"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/scruff",
+    "note": "Collins defines scruff as the nape or back of the neck, matching this anatomical sense."
+  },
+  {
+    "entry": "pontiff",
+    "add": [
+      "Bishop of Rome"
+    ],
+    "source": "https://www.collinsdictionary.com/us/dictionary/english/pontiff",
+    "note": "Collins identifies the pontiff as the Roman Catholic pope, the Bishop of Rome, matching this modern sense rather than the ancient Roman priesthood source record."
+  },
+  {
+    "entry": "double-bass",
+    "add": [
+      "contrabass"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/double-bass",
+    "note": "Collins explicitly gives contrabass as an alternative name for the double bass. The addition is applied after the editorial overlay that defines this entry as the lowest string instrument."
+  },
+  {
+    "entry": "steelworks",
+    "add": [
+      "steel plant",
+      "steel factory"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/steelworks ; https://www.collinsdictionary.com/dictionary/english/steelworks",
+    "note": "Collins defines a steelworks as a factory where steel is made and describes the British sense as a plant where steel is made, matching this industrial facility sense. Collins defines a steelworks as a factory where steel is made, matching this industrial facility sense."
+  },
+  {
+    "entry": "gobbler",
+    "add": [
+      "turkey cock"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/turkey-cock",
+    "note": "Collins defines turkey cock as a male turkey, matching the active gobbler sense. The addition is applied after the editorial overlay that corrects the source entry."
+  },
+  {
+    "entry": "quarter",
+    "add": [
+      "one-fourth"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/quarter",
+    "note": "Collins defines a quarter as one of four equal parts and also as one divided by four; one-fourth is the direct written equivalent. The addition is applied after the editorial overlay that supplies this fraction sense."
+  },
+  {
+    "entry": "mastoid",
+    "add": [
+      "mastoid process"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/mastoid-process",
+    "note": "Collins lists mastoid as another name for the mastoid process, matching the anatomical bone sense. The addition is applied after the editorial overlay that defines the active sense."
+  },
+  {
+    "entry": "as-well",
+    "add": [
+      "besides"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/as-well",
+    "note": "Collins gives 'besides; in addition' for the additive sense of as well, matching this entry's meaning. The addition is applied after historical corrections."
+  },
+  {
+    "entry": "bowler-hat",
+    "add": [
+      "derby"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/bowler-hat",
+    "note": "Collins says derby is the American term for a bowler hat, matching this hat sense."
+  },
+  {
+    "entry": "flute-player",
+    "add": [
+      "flautist"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/flautist",
+    "note": "Collins defines flautist as someone who plays the flute and marks it mainly British; this complements the US form flutist already in the entry."
+  },
+  {
+    "entry": "invoice",
+    "add": [
+      "account"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/invoice",
+    "note": "Collins lists account as a synonym of invoice in the noun sense: a document listing supplied goods or services and the amount due."
+  },
+  {
+    "entry": "rice-paddy",
+    "add": [
+      "paddy field"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/paddy-field",
+    "note": "Collins defines paddy field as land used for growing rice, matching this entry’s rice-growing field sense."
+  },
+  {
+    "entry": "pulmonary",
+    "add": [
+      "pulmonic"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/pulmonic",
+    "note": "Collins cross-references pulmonic to pulmonary; both mean relating to the lungs in this adjectival sense."
+  },
+  {
+    "entry": "goalkeeper",
+    "add": [
+      "goaltender"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/goaltender",
+    "note": "Collins defines goaltender as a goalkeeper (US/Canadian ice hockey usage), matching the hockey part of this sports sense."
+  },
+  {
+    "entry": "copulate",
+    "add": [
+      "couple"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/couple",
+    "note": "Collins gives an intransitive sense of couple meaning to unite in sexual intercourse or copulate, matching this verb sense."
+  },
+  {
+    "entry": "knoll",
+    "add": [
+      "hummock"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/hummock",
+    "note": "Collins lists knoll as a synonym of hummock and defines it as a small raised area or low rounded hill, matching this entry."
+  },
+  {
+    "entry": "lanky",
+    "add": [
+      "gangly"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/gangly",
+    "note": "Collins defines gangly as awkwardly tall and thin, matching the tall, thin, awkward sense of lanky."
+  },
+  {
+    "entry": "sperm",
+    "add": [
+      "spermatozoon"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/spermatozoon",
+    "note": "Collins defines a spermatozoon as a sperm and also calls it sperm, matching this reproductive-cell sense."
+  },
+  {
+    "entry": "inhabitant",
+    "add": [
+      "denizen"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/denizen",
+    "note": "Collins lists inhabitant as a synonym of denizen and defines denizen as a person, animal, or plant living in a place, matching this entry."
+  },
+  {
+    "entry": "purchaser",
+    "add": [
+      "vendee"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/vendee",
+    "note": "Collins defines vendee (mainly legal) as a person to whom something is sold, i.e. a buyer, matching the purchaser sense."
+  },
+  {
+    "entry": "round3496-arboreal-tree-like",
+    "add": [
+      "tree-shaped"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/arboreal",
+    "note": "Collins defines arboreal as of or relating to a tree and also as resembling a tree; tree-shaped matches this specific sense."
+  },
+  {
+    "entry": "round2634-neat-undiluted",
+    "add": [
+      "full-strength"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/full-strength",
+    "note": "Collins defines neat alcoholic drinks as served without added water or other liquid, and full-strength whisky as undiluted, matching this drink sense."
+  },
+  {
+    "entry": "round2453-lower-position",
+    "add": [
+      "take down"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/take-down",
+    "note": "Collins defines take down as moving something from a higher place to a lower one, matching this transitive lower sense."
+  },
+  {
+    "entry": "deck-3",
+    "add": [
+      "deck of cards"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/deck",
+    "note": "Collins defines a deck of cards as a complete set of playing cards, matching this card-set sense."
+  }
+]

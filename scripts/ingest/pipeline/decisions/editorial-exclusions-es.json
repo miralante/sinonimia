@@ -202211,5 +202211,995 @@
     "id": "agroquimica",
     "word": "Agroquímica",
     "reason": "Rama especializada de la química agrícola, poco conocida fuera de ese ámbito."
+  },
+  {
+    "id": "agror",
+    "word": "Agror",
+    "reason": "Voz poco conocida para el sabor acre; la ficha además la marca como desusada, condición que el DLE no señala."
+  },
+  {
+    "id": "aguacal",
+    "word": "Aguacal",
+    "reason": "Nombre poco conocido de una mezcla de agua y cal usada para blanquear paredes."
+  },
+  {
+    "id": "aguacatal",
+    "word": "Aguacatal",
+    "reason": "Voz poco frecuente para un terreno de aguacates, limitada a un contexto agrícola específico."
+  },
+  {
+    "id": "aguachinoso",
+    "word": "Aguachinoso",
+    "reason": "Voz regional de Honduras y Venezuela para «aguachento»; no es de uso general."
+  },
+  {
+    "id": "aguacibera",
+    "word": "Aguacibera",
+    "reason": "Término agrícola poco conocido para el agua que riega un terreno sembrado en seco."
+  },
+  {
+    "id": "aguadar",
+    "word": "Aguadar",
+    "reason": "La ficha generaliza el uso, pero el DLE marca sus sentidos como propios de Guatemala."
+  },
+  {
+    "id": "aguadera",
+    "word": "Aguadera",
+    "reason": "La acepción descrita es propia de Salamanca; el DLE la marca como regional."
+  },
+  {
+    "id": "aguadija",
+    "word": "Aguadija",
+    "reason": "Término poco conocido y especializado para el líquido que aparece en granos o llagas."
+  },
+  {
+    "id": "aguaducho",
+    "word": "Aguaducho",
+    "reason": "Voz poco conocida para una avenida de agua; varios de sus otros sentidos nombran usos y objetos antiguos."
+  },
+  {
+    "id": "aguadura",
+    "word": "Aguadura",
+    "reason": "Término veterinario poco conocido para dolencias del casco de las caballerías."
+  },
+  {
+    "id": "aguamanil",
+    "word": "Aguamanil",
+    "reason": "Nombre poco conocido de una jarra o palangana para lavarse las manos, propio de un uso doméstico antiguo."
+  },
+  {
+    "id": "aguamanos",
+    "word": "Aguamanos",
+    "reason": "Nombre poco conocido de un recipiente o del agua para lavarse las manos, propio de un uso doméstico antiguo."
+  },
+  {
+    "id": "aguamelado",
+    "word": "Aguamelado",
+    "reason": "Adjetivo poco conocido y limitado a describir algo bañado o mezclado con aguamiel; es un derivado de uso muy restringido."
+  },
+  {
+    "id": "aguanal",
+    "word": "Aguanal",
+    "reason": "Voz rural marcada por el DLE como regional de Álava para una zanja de desagüe de sembrados."
+  },
+  {
+    "id": "aguanosidad",
+    "word": "Aguanosidad",
+    "reason": "Voz marcada como desusada por el DLE para un humor acuoso detenido en el cuerpo."
+  },
+  {
+    "id": "aguapie",
+    "word": "Aguapié",
+    "reason": "Nombre poco conocido de un vino de baja calidad elaborado a partir del orujo; el DLE marca como desusado su otro sentido."
+  },
+  {
+    "id": "aguardadero",
+    "word": "Aguardadero",
+    "reason": "Término cinegético especializado para el lugar donde se espera a una pieza de caza."
+  },
+  {
+    "id": "aguardador",
+    "word": "Aguardador",
+    "reason": "La ficha define a quien espera, pero el DLE registra «aguardador» como voz desusada para guardador o defensor; la acepción incluida es errónea."
+  },
+  {
+    "id": "aguardentoso",
+    "word": "Aguardentoso",
+    "reason": "Adjetivo poco frecuente para una voz áspera o una bebida/sabor con aguardiente."
+  },
+  {
+    "id": "aguardillado",
+    "word": "Aguardillado",
+    "reason": "Variante poco usada de «abuhardillado», sin información distinta que justifique una ficha propia."
+  },
+  {
+    "id": "aguardo",
+    "word": "Aguardo",
+    "reason": "Sustantivo poco familiar, usado sobre todo para el acecho y la espera cinegética; hay formas más comunes como «espera» y «acecho»."
+  },
+  {
+    "id": "aguasal",
+    "word": "Aguasal",
+    "reason": "Variante poco frecuente de «agua sal» para el agua cargada de sal; la forma habitual es «salmuera»."
+  },
+  {
+    "id": "aguaverde",
+    "word": "Aguaverde",
+    "reason": "Nombre poco conocido de una medusa verde; se excluye por ser una denominación zoológica muy específica y de escaso uso general."
+  },
+  {
+    "id": "agudez",
+    "word": "Agudez",
+    "reason": "El DLE marca todos sus sentidos como poco usados y remite a «agudeza»."
+  },
+  {
+    "id": "aguedas",
+    "word": "Águedas",
+    "reason": "La ficha nombra a las mujeres de la festividad local de Santa Águeda; es una referencia cultural muy específica, no una voz de uso general."
+  },
+  {
+    "id": "aguela",
+    "word": "Agüela",
+    "reason": "El DLE marca la voz como poco usada; designa una renta histórica sobre derechos de préstamos documentados."
+  },
+  {
+    "id": "aguera",
+    "word": "Agüera",
+    "reason": "Nombre poco conocido de una zanja agrícola para conducir el agua de lluvia a las heredades."
+  },
+  {
+    "id": "aguijada",
+    "word": "Aguijada",
+    "reason": "Herramienta rural específica para arrear bueyes o limpiar el arado; voz poco conocida fuera de la agricultura tradicional."
+  },
+  {
+    "id": "aguijadera",
+    "word": "Aguijadera",
+    "reason": "Variante de «aguijada» para una herramienta agrícola tradicional, específica y poco conocida."
+  },
+  {
+    "id": "aguijador",
+    "word": "Aguijador",
+    "reason": "Derivado poco frecuente referido a quien aguija animales; la definición candidata lo limita al manejo de bueyes."
+  },
+  {
+    "id": "aguijadura",
+    "word": "Aguijadura",
+    "reason": "Nombre poco usual de la acción de aguijar, ligada al manejo de animales con una aguijada."
+  },
+  {
+    "id": "aguijonar",
+    "word": "Aguijonar",
+    "reason": "El DLE marca el verbo como desusado y remite a «aguijonear»."
+  },
+  {
+    "id": "aguijoneador",
+    "word": "Aguijoneador",
+    "reason": "Derivado de uso muy poco frecuente; equivale a «que aguijonea» y no aporta una voz familiar independiente."
+  },
+  {
+    "id": "aguisar",
+    "word": "Aguisar",
+    "reason": "El DLE marca sus dos sentidos como desusados."
+  },
+  {
+    "id": "aguizgar",
+    "word": "Aguizgar",
+    "reason": "Verbo poco conocido equivalente a «estimular»; la ficha no añade un sentido general que justifique esta variante."
+  },
+  {
+    "id": "agujal",
+    "word": "Agujal",
+    "reason": "Término de construcción tradicional para el hueco de una pared de tapial; es especializado y poco conocido."
+  },
+  {
+    "id": "agujar",
+    "word": "Agujar",
+    "reason": "El DLE marca «agujar» como desusado."
+  },
+  {
+    "id": "agujazo",
+    "word": "Agujazo",
+    "reason": "Voz poco usual para una punzada de aguja, equivalente a «pinchazo»."
+  },
+  {
+    "id": "agujerar",
+    "word": "Agujerar",
+    "reason": "El DLE lo remite a «agujerear» sin una acepción propia; es una variante menos familiar y redundante."
+  },
+  {
+    "id": "agujon",
+    "word": "Agujón",
+    "reason": "Nombre poco conocido de un pasador grande para el pelo; «pasador» es la forma familiar."
+  },
+  {
+    "id": "aguoso",
+    "word": "Aguoso",
+    "reason": "El DLE marca todos sus sentidos como poco usados y remite a «acuoso»."
+  },
+  {
+    "id": "agur",
+    "word": "Agur",
+    "reason": "Despedida tomada del euskera, propia sobre todo del ámbito vasco; su alcance es regional y limitado."
+  },
+  {
+    "id": "agustinianismo",
+    "word": "Agustinianismo",
+    "reason": "Doctrina teológica y filosófica muy especializada, sin uso general independiente de «agustinismo»."
+  },
+  {
+    "id": "agustiniano",
+    "word": "Agustiniano",
+    "reason": "Adjetivo especializado para lo relativo a san Agustín o a su orden; la ficha ofrece solo la paráfrasis académica «de san Agustín»."
+  },
+  {
+    "id": "agustinismo",
+    "word": "Agustinismo",
+    "reason": "Doctrina teológica y filosófica muy especializada, marcada como término de filosofía; su ficha no es vocabulario de uso general."
+  },
+  {
+    "id": "aguzadero",
+    "word": "Aguzadero",
+    "reason": "La ficha lo define como piedra para afilar, pero el DLE da para «aguzadero» el sentido cinegético de lugar al que acuden los jabalíes; la piedra es «aguzadera»."
+  },
+  {
+    "id": "aguzador",
+    "word": "Aguzador",
+    "reason": "Voz poco conocida para quien o lo que aguza; la ficha presenta como nombre corriente de oficio un derivado de uso limitado."
+  },
+  {
+    "id": "aguzadura",
+    "word": "Aguzadura",
+    "reason": "Nominalización poco familiar, con un sentido ligado al arreglo de la reja del arado; la ficha la presenta como término general de afilado."
+  },
+  {
+    "id": "ahajar",
+    "word": "Ahajar",
+    "reason": "El DLE marca «ahajar» como desusado y remite a «ajar»."
+  },
+  {
+    "id": "ahebrado",
+    "word": "Ahebrado",
+    "reason": "Adjetivo poco familiar y descriptivo para algo formado por hebras; «fibroso» o «hebroso» son formas más conocidas."
+  },
+  {
+    "id": "ahechadero",
+    "word": "Ahechadero",
+    "reason": "Lugar dedicado a ahechar grano; voz agrícola específica y poco conocida."
+  },
+  {
+    "id": "ahechador",
+    "word": "Ahechador",
+    "reason": "Persona o cosa que ahecha grano; oficio agrícola específico y poco conocido."
+  },
+  {
+    "id": "ahechadura",
+    "word": "Ahechadura",
+    "reason": "Residuo de una técnica antigua de limpieza del grano; voz muy poco conocida, usada más en plural."
+  },
+  {
+    "id": "ahechar",
+    "word": "Ahechar",
+    "reason": "Verbo para limpiar trigo con un harnero; labor agrícola específica y término poco conocido."
+  },
+  {
+    "id": "ahecho",
+    "word": "Ahecho",
+    "reason": "El DLE lo marca como desusado; nombra la acción de limpiar grano con una criba."
+  },
+  {
+    "id": "ahelear",
+    "word": "Ahelear",
+    "reason": "Verbo poco conocido para amargar o entristecer; el DLE marca como desusados varios de sus sentidos."
+  },
+  {
+    "id": "ahelgado",
+    "word": "Ahelgado",
+    "reason": "El DLE lo marca como poco usado y remite a «helgado»."
+  },
+  {
+    "id": "ahembrado",
+    "word": "Ahembrado",
+    "reason": "Adjetivo poco familiar, derivado de «hembra» y equivalente a «afeminado»; la ficha no aporta un sentido general independiente."
+  },
+  {
+    "id": "ahermanar",
+    "word": "Ahermanar",
+    "reason": "El DLE marca el verbo como desusado y remite a «hermanar»."
+  },
+  {
+    "id": "aherrojar",
+    "word": "Aherrojar",
+    "reason": "Verbo literario y poco frecuente para encadenar, oprimir o subyugar; hay alternativas actuales y más familiares."
+  },
+  {
+    "id": "aherrumbrar",
+    "word": "Aherrumbrar",
+    "reason": "Verbo poco frecuente para dar sabor metálico u oxidarse; «oxidar» y «oxidarse» son formas más conocidas."
+  },
+  {
+    "id": "aherventar",
+    "word": "Aherventar",
+    "reason": "El DLE marca el verbo como desusado."
+  },
+  {
+    "id": "ahervorarse",
+    "word": "Ahervorarse",
+    "reason": "Voz muy poco conocida y restringida al calentamiento de granos por fermentación."
+  },
+  {
+    "id": "ahidalgar",
+    "word": "Ahidalgar",
+    "reason": "El DLE marca el verbo como poco usado."
+  },
+  {
+    "id": "ahijadero",
+    "word": "Ahijadero",
+    "reason": "El DLE marca el sustantivo como regional de Salamanca; designa un prado reservado para ovejas."
+  },
+  {
+    "id": "ahijador",
+    "word": "Ahijador",
+    "reason": "Oficio ganadero específico del cuidado de ovejas paridas y corderos en un «ahijadero»; fuera del uso general."
+  },
+  {
+    "id": "ahijar",
+    "word": "Ahijar",
+    "reason": "Verbo poco conocido, con sentidos ligados a animales y agricultura; otros sentidos son desusados o se expresan con palabras más familiares."
+  },
+  {
+    "id": "ahilado",
+    "word": "Ahilado",
+    "reason": "Participio usado como adjetivo en sentidos poéticos y poco conocidos: una voz tenue o un viento suave y continuo."
+  },
+  {
+    "id": "ahilar",
+    "word": "Ahilar",
+    "reason": "La ficha mezcla el sentido válido «ir formando hilera» con una explicación no respaldada para el infinitivo: la voz delgada y tenue es «ahilado», participio usado como adjetivo. Se excluye la ficha por definición mezclada o errónea."
+  },
+  {
+    "id": "ahincar",
+    "word": "Ahincar",
+    "reason": "Verbo poco familiar para instar con empeño o apresurarse; las ideas se expresan con formas más conocidas como «insistir» y «darse prisa»."
+  },
+  {
+    "id": "ahinojar",
+    "word": "Ahinojar",
+    "reason": "El DLE marca ambos sentidos del verbo como poco usados."
+  },
+  {
+    "id": "ahistoricidad",
+    "word": "Ahistoricidad",
+    "reason": "Sustantivo abstracto de uso académico, derivado de «ahistórico» y poco familiar en vocabulario general."
+  },
+  {
+    "id": "ahistoricismo",
+    "word": "Ahistoricismo",
+    "reason": "Término especializado de teoría histórica para una tendencia de análisis poco conocida fuera de ese campo."
+  },
+  {
+    "id": "ahistorico",
+    "word": "Ahistórico",
+    "reason": "Adjetivo de uso académico y poco familiar, referido a prescindir del contexto histórico."
+  },
+  {
+    "id": "ahitar",
+    "word": "Ahitar",
+    "reason": "Verbo poco conocido con sentidos especializados de amojonar y de causar o padecer empacho; hay alternativas de uso general más familiares."
+  },
+  {
+    "id": "ahitera",
+    "word": "Ahitera",
+    "reason": "El DLE marca esta voz coloquial como desusada."
+  },
+  {
+    "id": "aho",
+    "word": "Ahó",
+    "reason": "El DLE marca como desusada esta interjección rural para llamar a alguien de lejos."
+  },
+  {
+    "id": "ahocicar",
+    "word": "Ahocicar",
+    "reason": "Verbo coloquial poco conocido; sus sentidos de castigar a un animal y vencer en una disputa son de uso limitado."
+  },
+  {
+    "id": "ahocinarse",
+    "word": "Ahocinarse",
+    "reason": "Sentido muy específico de un río que fluye por angosturas; voz poco conocida y restringida a una descripción geográfica."
+  },
+  {
+    "id": "ahogadizo",
+    "word": "Ahogadizo",
+    "reason": "Adjetivo poco conocido con sentidos específicos sobre frutas ásperas y maderas que se hunden."
+  },
+  {
+    "id": "ahogador",
+    "word": "Ahogador",
+    "reason": "La ficha reúne un adjetivo transparente, un collar antiguo y un sentido femenino regional de Costa Rica y Nicaragua; no ofrece una voz general independiente."
+  },
+  {
+    "id": "ahoguio",
+    "word": "Ahoguío",
+    "reason": "Variante poco familiar de «ahogo» o «asfixia», sin un sentido independiente que justifique una ficha."
+  },
+  {
+    "id": "ahombrado",
+    "word": "Ahombrado",
+    "reason": "Adjetivo coloquial poco familiar para calificar a una mujer, un niño o una cualidad como parecidos a un hombre."
+  },
+  {
+    "id": "cruentar",
+    "word": "Cruentar",
+    "reason": "El DLE marca como desusados sus dos sentidos: «ensangrentar» y «encruelecerse»."
+  },
+  {
+    "id": "crustula",
+    "word": "Crústula",
+    "reason": "El DLE marca la voz como desusada; significa «corteza» o «costra»."
+  },
+  {
+    "id": "cuakero",
+    "word": "Cuákero",
+    "reason": "El DLE lo marca como forma poco usada de «cuáquero», la forma habitual."
+  },
+  {
+    "id": "ahormar",
+    "word": "Ahormar",
+    "reason": "Verbo poco familiar y limitado al ajuste de una cosa a su horma o molde; «amoldar» es la alternativa general más conocida."
+  },
+  {
+    "id": "ahornagarse",
+    "word": "Ahornagarse",
+    "reason": "Voz agrícola muy específica para el daño que el calor excesivo causa a la tierra o a sus frutos; es poco conocida fuera de ese contexto."
+  },
+  {
+    "id": "ahornar",
+    "word": "Ahornar",
+    "reason": "Variante poco familiar de «hornear»; el único sentido adicional describe de forma muy específica el pan quemado por fuera y crudo por dentro."
+  },
+  {
+    "id": "ahorquillado",
+    "word": "Ahorquillado",
+    "reason": "Adjetivo técnico y poco familiar para algo que tiene forma de horquilla."
+  },
+  {
+    "id": "ahorquillar",
+    "word": "Ahorquillar",
+    "reason": "Verbo poco conocido para dar forma de horquilla o sujetar ramas de árboles frutales con horquillas."
+  },
+  {
+    "id": "ahorrado",
+    "word": "Ahorrado",
+    "reason": "La ficha usa un participio verbal en lugar del infinitivo «ahorrar»; además, el DLE marca como poco usados los sentidos adjetivos de «ahorrado»."
+  },
+  {
+    "id": "ahoyadura",
+    "word": "Ahoyadura",
+    "reason": "Sustantivo poco usado que solo nombra la acción o el resultado de «ahoyar»; no aporta un concepto distinto que necesite explicación."
+  },
+  {
+    "id": "ahoyar",
+    "word": "Ahoyar",
+    "reason": "Verbo para hacer hoyos, acción directa y transparente que no necesita una ficha propia."
+  },
+  {
+    "id": "ahuchador",
+    "word": "Ahuchador",
+    "reason": "El DLE marca esta voz como desusada."
+  },
+  {
+    "id": "ahuecador",
+    "word": "Ahuecador",
+    "reason": "La ficha se refiere a una herramienta especializada de tornería, poco conocida fuera de ese oficio."
+  },
+  {
+    "id": "ahuesado",
+    "word": "Ahuesado",
+    "reason": "Adjetivo poco familiar para un color blanco amarillento o una dureza parecida a la del hueso; el uso recogido se limita además al papel."
+  },
+  {
+    "id": "ahuevar",
+    "word": "Ahuevar",
+    "reason": "La ficha mezcla el sentido de dar forma de huevo con el sinónimo regional «aburrir» y omite las marcas geográficas de varios sentidos; la definición y los sinónimos no corresponden entre sí."
+  },
+  {
+    "id": "ahurragado",
+    "word": "Ahurragado",
+    "reason": "El DLE marca esta voz como desusada."
+  },
+  {
+    "id": "ahusar",
+    "word": "Ahusar",
+    "reason": "Verbo poco conocido y muy específico para dar forma de huso o estrecharse con esa forma."
+  },
+  {
+    "id": "ahuyentador",
+    "word": "Ahuyentador",
+    "reason": "Adjetivo transparente derivado de «ahuyentar» («que ahuyenta»); no necesita entrada propia."
+  },
+  {
+    "id": "airar",
+    "word": "Airar",
+    "reason": "Verbo poco conocido y poco usado frente a alternativas generales como «enojar» o «enfurecer»; uno de sus sentidos en el DLE está marcado como desusado."
+  },
+  {
+    "id": "aireo",
+    "word": "Aireo",
+    "reason": "Como sustantivo, nombra la acción de airear; es un derivado poco usado y transparente. Además, la forma coincide con «yo aireo», conjugación que no se admite como lema."
+  },
+  {
+    "id": "airosidad",
+    "word": "Airosidad",
+    "reason": "Sustantivo poco conocido para la gracia o gallardía del porte; puede expresarse con palabras más familiares como «gracia» o «garbo»."
+  },
+  {
+    "id": "aislable",
+    "word": "Aislable",
+    "reason": "Adjetivo derivado y transparente: significa simplemente «que puede aislarse» y no requiere explicación propia."
+  },
+  {
+    "id": "aislador",
+    "word": "Aislador",
+    "reason": "La ficha solo presenta el adjetivo genérico «que aísla» y remite a «aislante»; no aporta una acepción clara que justifique entrada propia."
+  },
+  {
+    "id": "ajado",
+    "word": "Ajado",
+    "reason": "La acepción incorporada («que tiene ajos») está marcada como desusada en el DLE; el uso como participio de «ajar» no se admite como forma verbal conjugada."
+  },
+  {
+    "id": "ajadura",
+    "word": "Ajadura",
+    "reason": "Sustantivo poco usado que solo nombra la acción o el resultado de «ajar»; no aporta un concepto distinto que necesite explicación."
+  },
+  {
+    "id": "ajamonarse",
+    "word": "Ajamonarse",
+    "reason": "Verbo coloquial poco conocido y con una descripción estereotipada sobre el envejecimiento y el cuerpo de las mujeres."
+  },
+  {
+    "id": "ajaqueca",
+    "word": "Ajaqueca",
+    "reason": "El DLE marca esta variante de «jaqueca» como desusada."
+  },
+  {
+    "id": "ajaquefa",
+    "word": "Ajaquefa",
+    "reason": "Voz antigua y poco conocida para un tejado o una cubierta; no es vocabulario actual de uso general."
+  },
+  {
+    "id": "ajar",
+    "word": "Ajar",
+    "reason": "La ficha incorporada recoge únicamente el sustantivo «terreno sembrado de ajos», sentido poco conocido y sin utilidad general para el público destinatario."
+  },
+  {
+    "id": "ajarafe",
+    "word": "Ajarafe",
+    "reason": "Voz antigua y poco conocida para un terreno alto o una terraza; el DLE remite a «aljarafe»."
+  },
+  {
+    "id": "ajaspajas",
+    "word": "Ajaspajas",
+    "reason": "Voz rara y poco conocida, usada para nombrar algo insignificante; hay alternativas actuales y familiares como «bagatela»."
+  },
+  {
+    "id": "ajedrecistico",
+    "word": "Ajedrecístico",
+    "reason": "Adjetivo transparente y especializado que solo significa «relativo al ajedrez»; no necesita explicación independiente."
+  },
+  {
+    "id": "ajenable",
+    "word": "Ajenable",
+    "reason": "El DLE marca esta variante de «enajenable» como desusada."
+  },
+  {
+    "id": "ajenabo",
+    "word": "Ajenabo",
+    "reason": "El DLE remite esta variante antigua al nombre de una planta usada como condimento; es una voz poco conocida y redundante con «jenabe»."
+  },
+  {
+    "id": "ajenador",
+    "word": "Ajenador",
+    "reason": "El DLE marca esta variante de «enajenante» como desusada."
+  },
+  {
+    "id": "ajeo",
+    "word": "Ajeo",
+    "reason": "Término de caza poco conocido para la acción de reclamar una perdiz; depende además del verbo especializado «ajear»."
+  },
+  {
+    "id": "ajiaceite",
+    "word": "Ajiaceite",
+    "reason": "Variante regional del nombre de una salsa, con formas más extendidas como «ajoaceite» y «alioli»."
+  },
+  {
+    "id": "ajironar",
+    "word": "Ajironar",
+    "reason": "Verbo poco conocido para hacer jirones; el DLE marca como poco usado su sentido relacionado con prendas antiguas."
+  },
+  {
+    "id": "ajoblanco",
+    "word": "Ajoblanco",
+    "reason": "Nombre de una sopa que el DLE marca como propio de España; queda fuera por ser específico de una tradición culinaria regional."
+  },
+  {
+    "id": "ajofaina",
+    "word": "Ajofaina",
+    "reason": "Variante poco usada de «jofaina», una vasija antigua para lavarse; no aporta un concepto actual independiente."
+  },
+  {
+    "id": "ajolin",
+    "word": "Ajolín",
+    "reason": "Nombre antiguo y poco conocido de un insecto; se excluye también por ser una entrada de fauna sin utilidad general."
+  },
+  {
+    "id": "ajonjo",
+    "word": "Ajonjo",
+    "reason": "Voz antigua y especializada para una sustancia pegajosa usada para cazar pájaros."
+  },
+  {
+    "id": "ajonuez",
+    "word": "Ajonuez",
+    "reason": "Nombre antiguo y poco conocido de una salsa de ajo y nuez moscada."
+  },
+  {
+    "id": "ajorar",
+    "word": "Ajorar",
+    "reason": "El DLE marca como antiguo el verbo para llevar por fuerza a personas o ganado; no es de uso actual general."
+  },
+  {
+    "id": "ajorca",
+    "word": "Ajorca",
+    "reason": "Nombre poco conocido de un tipo concreto de argolla ornamental para muñecas, brazos o tobillos."
+  },
+  {
+    "id": "ajornalar",
+    "word": "Ajornalar",
+    "reason": "Verbo antiguo y poco conocido para contratar a alguien por un jornal."
+  },
+  {
+    "id": "ajoro",
+    "word": "Ajoro",
+    "reason": "Sustantivo antiguo y poco conocido para la prisa o el apremio."
+  },
+  {
+    "id": "ajotrino",
+    "word": "Ajotrino",
+    "reason": "El DLE lo marca como regional de Álava y Burgos y nombra una planta silvestre; incumple los criterios de regionalismo y plantas."
+  },
+  {
+    "id": "ajuanetado",
+    "word": "Ajuanetado",
+    "reason": "Adjetivo derivado y transparente («que tiene un juanete»); no necesita una entrada independiente."
+  },
+  {
+    "id": "ajuiciar",
+    "word": "Ajuiciar",
+    "reason": "El DLE marca este verbo como desusado; hoy se expresa con «hacer entrar en razón»."
+  },
+  {
+    "id": "ajustero",
+    "word": "Ajustero",
+    "reason": "El DLE restringe esta voz a Nicaragua y República Dominicana; es un término regional."
+  },
+  {
+    "id": "ajuston",
+    "word": "Ajustón",
+    "reason": "El DLE limita sus acepciones a Ecuador, El Salvador y Honduras rural; incumple el criterio contra regionalismos."
+  },
+  {
+    "id": "alabable",
+    "word": "Alabable",
+    "reason": "El DLE marca este adjetivo como poco usado y ofrece alternativas actuales como «loable» y «encomiable»."
+  },
+  {
+    "id": "cuatrillo",
+    "word": "Cuatrillo",
+    "reason": "El DLE recoge un juego de cartas y lo marca como poco usado. La definición activa de herramienta agrícola no tiene una fuente editorial identificada. Se excluye por el uso escaso y la falta de respaldo del sentido activo. Evidencia: https://dle.rae.es/cuatrillo"
+  },
+  {
+    "id": "cuatrodoblar",
+    "word": "Cuatrodoblar",
+    "reason": "El DLE marca esta forma verbal como desusada; ya no se usa en el español actual. Evidencia: https://dle.rae.es/cuatrodoblar"
+  },
+  {
+    "id": "alabador",
+    "word": "Alabador",
+    "reason": "Derivado transparente: significa simplemente «que alaba» o «persona que alaba»; no necesita una ficha para entenderlo."
+  },
+  {
+    "id": "alabandina",
+    "word": "Alabandina",
+    "reason": "El DLE la marca como mineral poco común; es un tecnicismo de geología poco conocido fuera de ese campo."
+  },
+  {
+    "id": "alabardazo",
+    "word": "Alabardazo",
+    "reason": "Golpe dado con una alabarda, arma histórica poco conocida; la voz es rara y no tiene un uso general actual."
+  },
+  {
+    "id": "alabardero",
+    "word": "Alabardero",
+    "reason": "Voz vinculada a soldados armados con alabardas y al cuerpo de guardia real de España; es un término histórico y muy específico."
+  },
+  {
+    "id": "alabastrado",
+    "word": "Alabastrado",
+    "reason": "Adjetivo transparente que solo significa «parecido al alabastro»; es un término descriptivo poco frecuente."
+  },
+  {
+    "id": "alabastrina",
+    "word": "Alabastrina",
+    "reason": "Nombre de una lámina antigua de alabastro usada en claraboyas; es un término arquitectónico histórico y poco conocido."
+  },
+  {
+    "id": "alabastrino",
+    "word": "Alabastrino",
+    "reason": "Adjetivo transparente que significa «de alabastro» o «parecido al alabastro»; no aporta un concepto actual independiente."
+  },
+  {
+    "id": "alabastrita",
+    "word": "Alabastrita",
+    "reason": "El DLE marca esta voz como poco usada y remite a «alabastro yesoso»."
+  },
+  {
+    "id": "alabeado",
+    "word": "Alabeado",
+    "reason": "Adjetivo técnico para una superficie con torsión o curvatura irregular; es una voz especializada de arquitectura y carpintería, poco conocida por el público general."
+  },
+  {
+    "id": "alabear",
+    "word": "Alabear",
+    "reason": "Verbo especializado, usado sobre todo para curvar o torcer madera; «combar» o «curvar» son formas más familiares."
+  },
+  {
+    "id": "alabiado",
+    "word": "Alabiado",
+    "reason": "El DLE marca como poco usado este término numismático para una moneda con rebabas."
+  },
+  {
+    "id": "alacet",
+    "word": "Alacet",
+    "reason": "El DLE limita esta voz aragonesa al significado de «fundamento de un edificio»; es regional."
+  },
+  {
+    "id": "alaco",
+    "word": "Alaco",
+    "reason": "La forma no aparece como entrada verificable en el DLE; la definición del diccionario no tiene respaldo en la fuente editorial exigida."
+  },
+  {
+    "id": "alacranado",
+    "word": "Alacranado",
+    "reason": "El DLE marca ambas acepciones como poco usadas; son usos figurados o zoológicos de baja frecuencia."
+  },
+  {
+    "id": "alacranero",
+    "word": "Alacranero",
+    "reason": "El DLE restringe sus sentidos a Costa Rica, Honduras, Colombia y El Salvador; es regional."
+  },
+  {
+    "id": "aladar",
+    "word": "Aladar",
+    "reason": "Nombre poco conocido del mechón de pelo que cae junto a las sienes; el DLE indica que se usa más en plural y ofrece «mechón» como alternativa."
+  },
+  {
+    "id": "aladrar",
+    "word": "Aladrar",
+    "reason": "El DLE limita este verbo a Aragón, Burgos y Cantabria; es regional."
+  },
+  {
+    "id": "alagar",
+    "word": "Alagar",
+    "reason": "Verbo poco conocido para llenar de lagos o charcos; «inundar» y «encharcar» son alternativas actuales más familiares."
+  },
+  {
+    "id": "alaguna",
+    "word": "Alaguna",
+    "reason": "El DLE marca esta variante de «laguna» como desusada."
+  },
+  {
+    "id": "alahilca",
+    "word": "Alahílca",
+    "reason": "El DLE marca esta voz para «colgadura o tapicería» como desusada."
+  },
+  {
+    "id": "alajor",
+    "word": "Alajor",
+    "reason": "Nombra un tributo de una institución histórica de propiedad urbana; es un concepto antiguo y poco conocido."
+  },
+  {
+    "id": "alaju",
+    "word": "Alajú",
+    "reason": "El DLE marca «alajú» como poco usado y la voz nombra un dulce regional, poco conocido fuera de su zona tradicional."
+  },
+  {
+    "id": "alalo",
+    "word": "Álalo",
+    "reason": "La forma correcta es «álalo»; es un adjetivo infrecuente y de uso médico muy especializado para quien padece alalia."
+  },
+  {
+    "id": "alambar",
+    "word": "Alámbar",
+    "reason": "El DLE marca esta variante de «ámbar» como desusada."
+  },
+  {
+    "id": "alambicar",
+    "word": "Alambicar",
+    "reason": "El verbo es poco conocido en sus sentidos de destilar y, en especial, de complicar o sutilizar el lenguaje; hay alternativas actuales más familiares."
+  },
+  {
+    "id": "alamborado",
+    "word": "Alamborado",
+    "reason": "Adjetivo especializado de arquitectura referido al alambor de una construcción; es poco conocido fuera de ese campo."
+  },
+  {
+    "id": "alamina",
+    "word": "Alamina",
+    "reason": "El DLE limita esta multa histórica a los olleros de Sevilla; el referente es regional y hoy obsoleto."
+  },
+  {
+    "id": "alampar",
+    "word": "Alampar",
+    "reason": "El DLE marca su primer sentido como regional de Álava; el sentido pronominal restante es raro y poco conocido."
+  },
+  {
+    "id": "alamud",
+    "word": "Alamud",
+    "reason": "Nombra un antiguo pasador de hierro para asegurar puertas y ventanas; es un objeto histórico poco conocido."
+  },
+  {
+    "id": "alanceador",
+    "word": "Alanceador",
+    "reason": "Derivado poco conocido de un verbo asociado al uso de lanzas; tiene un sentido histórico y otro taurino especializado."
+  },
+  {
+    "id": "alancear",
+    "word": "Alancear",
+    "reason": "El verbo se refiere a herir con lanzas, uso hoy raro y ligado a contextos históricos o taurinos; su otro sentido está marcado como desusado."
+  },
+  {
+    "id": "alandrearse",
+    "word": "Alandrearse",
+    "reason": "Término infrecuente y especializado de sericultura para describir un cambio en los gusanos de seda."
+  },
+  {
+    "id": "alantoina",
+    "word": "Alantoína",
+    "reason": "El DLE la define como término de biología sobre el metabolismo nitrogenado y el líquido amniótico; es poco conocida fuera de ámbitos especializados."
+  },
+  {
+    "id": "alaqueca",
+    "word": "Alaqueca",
+    "reason": "El DLE marca esta variante de «cornalina» como poco usada."
+  },
+  {
+    "id": "alaqueque",
+    "word": "Alaqueque",
+    "reason": "El DLE marca esta variante, usada más en plural, como poco usada."
+  },
+  {
+    "id": "alarconiano",
+    "word": "Alarconiano",
+    "reason": "Adjetivo propio de crítica literaria referido a dos escritores concretos y a sus obras; es muy específico y poco conocido fuera de ese campo."
+  },
+  {
+    "id": "alardoso",
+    "word": "Alardoso",
+    "reason": "Adjetivo poco conocido y de uso reducido para una apariencia lujosa o aparatosa; «ostentoso» es la forma más familiar."
+  },
+  {
+    "id": "alaridar",
+    "word": "Alaridar",
+    "reason": "El DLE marca este verbo como desusado."
+  },
+  {
+    "id": "alarije",
+    "word": "Alarije",
+    "reason": "Nombre de una variedad de uva, término especializado de viticultura y poco conocido fuera de ese ámbito."
+  },
+  {
+    "id": "alarmega",
+    "word": "Alármega",
+    "reason": "Nombre botánico alternativo de una planta; es una voz poco conocida y especializada."
+  },
+  {
+    "id": "alastoso",
+    "word": "Alastoso",
+    "reason": "El DLE restringe este adjetivo regional a Nicaragua."
+  },
+  {
+    "id": "alates",
+    "word": "Alatés",
+    "reason": "Voz de germanía para un criado de un rufián o ladrón; es jerga histórica poco conocida."
+  },
+  {
+    "id": "alatinado",
+    "word": "Alatinado",
+    "reason": "Adjetivo literario poco conocido para un estilo afectadamente pulcro o que imita el latín."
+  },
+  {
+    "id": "alaton",
+    "word": "Alatón",
+    "reason": "El DLE marca esta variante de «latón» como desusada."
+  },
+  {
+    "id": "alatron",
+    "word": "Alatrón",
+    "reason": "Término especializado y poco conocido de mineralogía para una costra natural de nitro."
+  },
+  {
+    "id": "alazan",
+    "word": "Alazán",
+    "reason": "Color específico del pelaje de los caballos; es poco conocido fuera del ámbito ecuestre."
+  },
+  {
+    "id": "alazo",
+    "word": "Alazo",
+    "reason": "Término poco frecuente y ligado a las aves para el golpe que dan con las alas."
+  },
+  {
+    "id": "albacara",
+    "word": "Albacara",
+    "reason": "Término de arquitectura militar para un recinto de antiguas fortalezas; es histórico y poco conocido."
+  },
+  {
+    "id": "albaceato",
+    "word": "Albaceato",
+    "reason": "El DLE limita esta voz a Panamá; es regional."
+  },
+  {
+    "id": "albada",
+    "word": "Albada",
+    "reason": "Variante poco usada de «alborada» y nombre de una planta; uno de sus sentidos es además regional de Huesca."
+  },
+  {
+    "id": "albadena",
+    "word": "Albadena",
+    "reason": "El DLE marca como desusado este nombre de una antigua prenda de seda."
+  },
+  {
+    "id": "albahaquero",
+    "word": "Albahaquero",
+    "reason": "Nombre poco conocido de un tiesto para flores; «maceta» o «tiesto» son formas más familiares."
+  },
+  {
+    "id": "albahio",
+    "word": "Albahío",
+    "reason": "Término poco conocido para un tono blanco amarillento, usado especialmente para el pelaje del ganado."
+  },
+  {
+    "id": "albala",
+    "word": "Albalá",
+    "reason": "Nombre de documentos históricos, en especial cartas o cédulas reales; es poco conocido en el uso actual."
+  },
+  {
+    "id": "albalaero",
+    "word": "Albalaero",
+    "reason": "Ocupación histórica poco conocida relacionada con el despacho de albalaes."
+  },
+  {
+    "id": "albanalero",
+    "word": "Albañalero",
+    "reason": "Nombre especializado de un oficio relacionado con alcantarillas y albañales; es poco conocido fuera de ese trabajo."
+  },
+  {
+    "id": "albanila",
+    "word": "Albañila",
+    "reason": "La ficha atribuye a «albañila» un sentido de abeja albañila que el DLE no recoge; el uso correcto es el femenino de «albañil». La definición de la ficha es errónea."
+  },
+  {
+    "id": "albanilear",
+    "word": "Albañilear",
+    "reason": "Verbo poco frecuente para ocuparse de tareas de albañilería por entretenimiento; «hacer trabajos de albañilería» es más habitual."
+  },
+  {
+    "id": "albaquia",
+    "word": "Albaquía",
+    "reason": "Término contable poco conocido para un resto de deuda o renta que queda sin pagar o dividir."
+  },
+  {
+    "id": "albar",
+    "word": "Albar",
+    "reason": "Adjetivo poco usado para «blanco»; aparece sobre todo en combinaciones como «espino albar». «Blanco» es la forma común."
   }
 ]

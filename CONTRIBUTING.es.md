@@ -53,6 +53,9 @@ hermano coherente.
 - Una cosa por commit — commits grandes se pueden pedir trocear.
 - Si cierran un issue, incluir `Closes #123` al final.
 
+Antes del primer commit, ejecuta `npm run setup:hooks`. El hook pre-commit
+comprueba la regresión de edición segura con CRLF; CI ejecuta la misma prueba.
+
 ---
 
 ## 👥 Roles del proyecto

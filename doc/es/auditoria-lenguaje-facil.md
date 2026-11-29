@@ -5176,10 +5176,216 @@ Las ocho fichas estaban activas en el runtime. No se añadieron exclusiones.
 
 Las ocho fichas estaban activas en el runtime. No se añadieron exclusiones.
 
+## Lote 482
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `crispir` | Quitadas las etiquetas gramatical y de especialidad; explicado directamente el uso de pintura y brocha dura. [DLE](https://dle.rae.es/crispir) |
+| ES | `cristaleria` | Quitada la etiqueta gramatical y separados los sentidos de tienda, conjunto de objetos y vajilla. [DLE](https://dle.rae.es/cristaler%C3%ADa) |
+| ES | `cristalografia` | Quitadas las etiquetas gramatical y geológica; explicado como el estudio de las formas de los cristales. [DLE](https://dle.rae.es/cristalograf%C3%ADa) |
+| ES | `cristalografico` | Quitadas las etiquetas gramatical y geológica; explicado con una referencia sencilla a la forma de los cristales. [DLE](https://dle.rae.es/cristalogr%C3%A1fico) |
+| ES | `cristero` | No está activo: se conserva la exclusión editorial previa por su uso histórico muy específico; el DLE lo limita a la rebelión mexicana de 1926–1929. [DLE](https://dle.rae.es/cristero) |
+| ES | `cristianar` | Quitada la etiqueta gramatical y explicado directamente como bautizar a alguien. [DLE](https://dle.rae.es/cristianar) |
+| ES | `cristino` | Quitadas las etiquetas gramatical e histórica; resumido como partidario de Isabel II en la guerra carlista. [DLE](https://dle.rae.es/cristino) |
+| ES | `crisuela` | Quitada la etiqueta gramatical y reemplazados los nombres técnicos de las piezas del candil por una explicación directa. [DLE](https://dle.rae.es/crisuela) |
+
+Siete fichas estaban activas en el runtime; `cristero` ya estaba excluida editorialmente. No se añadieron exclusiones.
+
+## Lote 483
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `crisuelo` | No está activo: se conserva la exclusión editorial previa; el DLE marca la voz como desusada. [DLE](https://dle.rae.es/crisuelo) |
+| ES | `criteriologico` | Quitadas las etiquetas gramatical y filosófica; explicado con palabras directas cómo se decide si algo es verdadero. [DLE](https://dle.rae.es/criteriol%C3%B3gico), [criteriología](https://dle.rae.es/criteriolog%C3%ADa) |
+| ES | `criticable` | Quitada la etiqueta gramatical y simplificados la definición y los sinónimos. [DLE](https://dle.rae.es/criticable) |
+| ES | `criticador` | Quitada la etiqueta gramatical; se conserva que es poco usada con palabras sencillas. [DLE](https://dle.rae.es/criticador) |
+| ES | `criticastro` | Quitadas las etiquetas gramatical y despectiva; descrito directamente como insulto. [DLE](https://dle.rae.es/criticastro) |
+| ES | `criticidad` | Quitada la etiqueta gramatical y explicado como gravedad o importancia de una situación. [DLE](https://dle.rae.es/criticidad) |
+| ES | `criticismo` | Quitadas las etiquetas gramatical y filosófica; separados en dos frases sus sentidos y simplificados los sinónimos. [DLE](https://dle.rae.es/criticismo) |
+| ES | `criticon` | Quitadas las etiquetas gramatical y coloquial; explicado el uso informal con palabras sencillas. [DLE](https://dle.rae.es/critic%C3%B3n) |
+| ES | `critiquizar` | No está activo: se conserva la exclusión editorial previa; el DLE la marca como coloquial y poco usada. [DLE](https://dle.rae.es/critiquizar) |
+| ES | `crizneja` | Quitada la etiqueta gramatical y la referencia técnica a la pleita; se conserva el sentido de trenza de pelo o fibras. [DLE](https://dle.rae.es/crizneja) |
+
+Ocho fichas estaban activas en el runtime; `crisuelo` y `critiquizar` ya estaban excluidas editorialmente. No se añadieron exclusiones.
+
+## Lote 484
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `croajar` | No está activo: se conserva la exclusión editorial previa por ser poco usada; el DLE lo confirma. [DLE](https://dle.rae.es/croajar) |
+| ES | `croar` | Quitadas las etiquetas gramatical y de onomatopeya; explicado directamente el sonido de la rana. [DLE](https://dle.rae.es/croar) |
+| ES | `croche` | Quitada la etiqueta gramatical y separados con palabras sencillas los sentidos de ganchillo y boxeo. [DLE](https://dle.rae.es/croch%C3%A9) |
+| ES | `crochel` | No está activo: se conserva la exclusión editorial previa por ser una voz desusada. [DLE](https://dle.rae.es/crochel) |
+| ES | `crocitar` | Explicado directamente como el sonido del cuervo; sustituidos en la capa editorial los sinónimos poco claros. [DLE](https://dle.rae.es/crocitar) |
+| ES | `crocodilo` | No está activo: se conserva la exclusión editorial previa para nombres de animales; el DLE lo registra como variante poco usada de «cocodrilo». [DLE](https://dle.rae.es/crocodilo) |
+| ES | `crol` | Se conserva la definición breve ya presente en la capa editorial; se cambia el sinónimo inglés por «estilo libre». [DLE](https://dle.rae.es/crol) |
+| ES | `cromlech` | Quitadas las etiquetas gramatical y técnica; explicado como un monumento prehistórico de piedras en círculo u óvalo. [DLE](https://dle.rae.es/cr%C3%B3mlech) |
+| ES | `cromolitografia` | Quitada la etiqueta gramatical y separados los sentidos de técnica de impresión e imagen obtenida. [DLE](https://dle.rae.es/cromolitograf%C3%ADa) |
+| ES | `cromolitografiar` | Quitada la etiqueta gramatical y explicado el proceso de imprimir varios colores uno tras otro. [DLE](https://dle.rae.es/cromolitografiar) |
+| ES | `cromolitografico` | Quitadas las etiquetas gramatical y técnica; explicado como algo relacionado con imprimir imágenes en varios colores. [DLE](https://dle.rae.es/cromolitogr%C3%A1fico) |
+
+Ocho fichas estaban activas en el runtime; `croajar`, `crochel` y `crocodilo` ya estaban excluidas editorialmente. No se añadieron exclusiones.
+
+## Lote 485
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cromosomico` | Quitada la etiqueta gramatical y explicado directamente como algo relacionado con los cromosomas. [DLE](https://dle.rae.es/cromos%C3%B3mico) |
+| ES | `cron` | Explicado como un periodo definido por la dirección del campo magnético, con palabras sencillas. La Comisión Internacional de Estratigrafía define «cron» como el intervalo de tiempo de una unidad de polaridad magnética; el IGME documenta el uso español. [ICS](https://stratigraphy.org/guide/magn), [IGME](https://info.igme.es/cartografiadigital/datos/magna50/memorias/MMagna0209.pdf) |
+| ES | `cronologico` | Quitada la etiqueta gramatical; explicados con palabras directas el orden de los hechos y su relación con el tiempo. [DLE](https://dle.rae.es/cronol%C3%B3gico) |
+| ES | `cronometrar` | Quitada la etiqueta verbal y explicado directamente como medir cuánto dura algo con un cronómetro. [DLE](https://dle.rae.es/cronometrar) |
+| ES | `cronometrico` | Quitada la etiqueta gramatical; sustituido «cronometría» por la idea sencilla de medir el tiempo. [DLE](https://dle.rae.es/cronom%C3%A9trico) |
+| ES | `croquis` | Quitadas las etiquetas gramaticales y separado en una frase breve el dibujo rápido y sencillo. [DLE](https://dle.rae.es/croquis) |
+| ES | `croscitar` | Quitada la etiqueta verbal; explicado directamente como hacer el sonido del cuervo. Se conservan sus variantes documentadas. [DLE](https://dle.rae.es/croscitar) |
+| ES | `crotalo` | Quitada la etiqueta gramatical; explicados por separado el instrumento antiguo y la serpiente de cascabel. [DLE](https://dle.rae.es/cr%C3%B3talo) |
+
+Las ocho fichas estaban activas en el runtime. No se añadieron exclusiones.
+
+## Lote 486
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cruciforme` | Quitada la etiqueta gramatical y explicado directamente como algo con forma de cruz. [DLE](https://dle.rae.es/cruciforme) |
+| ES | `crudelisimo` | Quitada la etiqueta gramatical y sustituido el superlativo culto por «muy cruel». [DLE](https://dle.rae.es/crudel%C3%ADsimo) |
+| ES | `crudeza` | Simplificados los sentidos de falta de cocción o suavidad y de dureza; el ejemplo muestra el uso referido al clima. [DLE](https://dle.rae.es/crudeza) |
+| ES | `crudillo` | Explicado como una tela áspera y resistente usada para reforzar ropa; simplificado el ejemplo. [DLE](https://dle.rae.es/crudillo) |
+| ES | `cruentar` | No está activo: se excluye porque el DLE marca como desusados sus dos sentidos, «ensangrentar» y «encruelecerse». [DLE](https://dle.rae.es/cruentar) |
+| ES | `cruento` | Quitada la etiqueta gramatical y resumido como algo que hace correr sangre o está manchado de sangre. [DLE](https://dle.rae.es/cruento) |
+| ES | `crujidero` | Quitada la etiqueta gramatical; explicados el adjetivo y la trenza que se une al látigo. [DLE](https://dle.rae.es/crujidero) |
+| ES | `cruorico` | Quitada la etiqueta gramatical y explicado «crúor» como la parte de la sangre que forma un coágulo. [DLE](https://dle.rae.es/cru%C3%B3rico), [crúor](https://dle.rae.es/cr%C3%BAor) |
+
+Siete fichas estaban activas; `cruentar` se excluye con evidencia editorial del DLE.
+
+## Lote 487
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `crustula` | Se excluye del runtime: el DLE marca como desusada la voz que significa «corteza» o «costra». [DLE](https://dle.rae.es/cr%C3%BAstula) |
+| ES | `cuadranura` | Corregida la acepción según el DLE: grietas que salen del centro del tronco y pueden pudrir el árbol; simplificados el ejemplo y el sinónimo. [DLE](https://dle.rae.es/cuadranura) |
+| ES | `cuadrienio` | Quitada la etiqueta gramatical y explicado directamente como un periodo de cuatro años. [DLE](https://dle.rae.es/cuadrienio) |
+| ES | `cuadriga` | Sustituida en la capa editorial la definición inglesa; explicados el carro y los cuatro caballos que lo tiran. [DLE](https://dle.rae.es/cuadriga) |
+| ES | `cuadriguero` | Quitada la etiqueta gramatical y explicado como quien conduce un carro de cuatro caballos. [DLE](https://dle.rae.es/cuadriguero) |
+| ES | `cuadrimestre` | Quitadas las etiquetas gramaticales y explicado como un periodo de cuatro meses. [DLE](https://dle.rae.es/cuadrimestre) |
+| ES | `cuadriplicar` | Quitada la etiqueta verbal y explicados en frases breves los sentidos de multiplicar por cuatro y aumentar cuatro veces. [DLE](https://dle.rae.es/cuadriplicar) |
+| ES | `cuadrisilabo` | Sustituido el ejemplo incorrecto por «camiseta», palabra que tiene cuatro sílabas. [DLE](https://dle.rae.es/cuadris%C3%ADlabo) |
+| ES | `cuadriyugo` | Quitada la etiqueta gramatical y explicado directamente como un carro tirado por cuatro caballos. [DLE](https://dle.rae.es/cuadriyugo) |
+
+Ocho fichas estaban activas al revisar el lote; `crústula` se excluye con evidencia del DLE.
+
+## Lote 488
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cuadruplicar` | Quitadas las etiquetas gramaticales y explicado directamente como multiplicar por cuatro o hacerse cuatro veces mayor. [DLE](https://dle.rae.es/cuadruplicar) |
+| ES | `cuajado` | Quitada la etiqueta gramatical; simplificados el sentido de espesarse, el uso informal y el plato de carne, fruta o huevo con azúcar. [DLE](https://dle.rae.es/cuajado) |
+| ES | `cuajar` | Explicados en dos frases breves los sentidos de espesar, llenar, gustar, salir bien y la parte del estómago. [DLE](https://dle.rae.es/cuajar) |
+| ES | `cuajaron` | Sustituida la definición circular por una explicación directa de la porción de sangre u otro líquido espesado. [DLE](https://dle.rae.es/cuajar%C3%B3n) |
+| ES | `cuakero` | Se excluye del runtime: el DLE marca esta variante como poco usada y remite a «cuáquero». [DLE](https://dle.rae.es/cu%C3%A1quero) |
+| ES | `cualificar` | Explicados sus dos sentidos: describir cualidades y preparar a alguien para un trabajo. [DLE](https://dle.rae.es/cualificar) |
+| ES | `cualitativo` | Cambiada la definición circular por una referencia sencilla a las características de algo. [DLE](https://dle.rae.es/cualitativo) |
+| ES | `cuantiar` | Sustituidas «cuantía» y «justipreciar» por la idea directa de calcular cantidades, medidas o números. [DLE](https://dle.rae.es/cuantiar) |
+| ES | `cuantidad` | Conservada la definición sencilla y añadido que el DLE señala su uso sobre todo en matemáticas. [DLE](https://dle.rae.es/cuantidad) |
+
+Ocho fichas estaban activas al revisar el lote; `cuákero` se excluye con evidencia del DLE. Las fichas de `cualificar`, `cualitativo`, `cuantiar` y `cuantidad` también se actualizaron en la capa editorial `Round 1960` de `js/data.es.4.js`, que sobrescribía la fuente base.
+
+## Lote 489
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cuantioso` | Se explica directamente que algo hay en gran cantidad o número; se elimina «excesivo», que ampliaba el sentido del DLE. Se ajustan sinónimo y ejemplo. [DLE](https://dle.rae.es/cuantioso) |
+| ES | `cuantitativo` | Sustituida la definición circular por «Que se refiere a la cantidad de algo»; revisados sinónimos y ejemplo. [DLE](https://dle.rae.es/cuantitativo) |
+| ES | `cuarcifero` | Reducida la explicación a que contiene cuarzo; simplificados los sinónimos y el ejemplo. [DLE](https://dle.rae.es/cuarc%C3%ADfero) |
+| ES | `cuarcita` | Reducida la descripción técnica a una roca formada por cuarzo; ajustados sinónimo y ejemplo. [DLE](https://dle.rae.es/cuarcita) |
+| ES | `cuarentavo` | Explicado como cada una de las 40 partes iguales de algo; revisados el sinónimo y el ejemplo. [DLE](https://dle.rae.es/cuarentavo) |
+| ES | `cuarentenal` | Actualizado al sentido vigente del DLE: relacionado con el número 40. Simplificados el sinónimo y el ejemplo. [DLE](https://dle.rae.es/cuarentenal) |
+| ES | `cuarenton` | Explicado directamente el grupo de edad; conservada la nota de uso informal con palabras sencillas. [DLE](https://dle.rae.es/cuarent%C3%B3n) |
+| ES | `cuartear` | Explicados en dos frases breves los sentidos de dividir, agrietar y añadir caballos a un carro; renovados sinónimos y ejemplo. [DLE](https://dle.rae.es/cuartear) |
+
+Se revisaron ocho fichas activas. `cuarango` y `cuarenteno` ya constaban como excluidas en `editorial-exclusions-es.json`; no se cuentan como activas. Las correcciones de `cuantioso` y `cuantitativo` están en `Round 1960`; las otras seis fichas se actualizaron también en `Round 1961` de `js/data.es.4.js`. Se corrigió además el bloque posterior `Round 1961 example and synonym repairs`, que restauraba el texto anterior de `cuarentenal` y `cuartear`.
+
+## Lote 490
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cuarteta` | Se explica como una estrofa de cuatro versos; se simplifica la explicación de la rima. [DLE](https://dle.rae.es/cuarteta) |
+| ES | `cuartilla` | Se conservan sus sentidos de hoja, medida antigua, parte de la pata del caballo, moneda mexicana y uso antiguo por «cuarteta», con frases sencillas. [DLE](https://dle.rae.es/cuartilla) |
+| ES | `cuartillo` | Se explican con palabras comunes sus sentidos de medida para granos o líquidos y de moneda. [DLE](https://dle.rae.es/cuartillo) |
+| ES | `cuartucho` | Se cambia «voz despectiva» por una explicación directa de su uso; se simplifican sinónimos y ejemplo. [DLE](https://dle.rae.es/cuartucho) |
+| ES | `cuatrero` | Se sustituye «hurta» por «roba» y se cambia «reses» por «vacas» en el ejemplo. [DLE](https://dle.rae.es/cuatrero) |
+| ES | `cuatricromia` | Se explica directamente como imprimir imágenes en cuatro colores; se simplifican sinónimos y ejemplo. [DLE](https://dle.rae.es/cuatricrom%C3%ADa) |
+| ES | `cuatriduano` | Se elimina la etiqueta gramatical y el sinónimo poco conocido «cuatridial». [DLE](https://dle.rae.es/cuatriduano) |
+| ES | `cuatrienio` | Se explican por separado el período de cuatro años y el aumento de sueldo por antigüedad. [DLE](https://dle.rae.es/cuatrienio) |
+
+Se revisaron ocho fichas activas; no se añadió ninguna exclusión. Las definiciones, sinónimos y ejemplos se actualizaron en js/data.es.js y en las capas que podían sobrescribirlos: js/data.es.2b.js, js/data.es.4.js (Round 1961–1963), scripts/ingest/pipeline/decisions/synonym-corrections-es.json y scripts/ingest/pipeline/decisions/rebase-merge-09fc.json.
+
+## Lote 491
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cuatrillizo` | Se explica como una persona o animal nacido junto con otros tres; se revisan sinónimos y ejemplos. [DLE](https://dle.rae.es/cuatrillizo) |
+| ES | `cuatrillo` | Nueva exclusión: el DLE marca como poco usado el juego de cartas; la definición activa de herramienta agrícola no tiene una fuente editorial identificada. [DLE](https://dle.rae.es/cuatrillo) |
+| ES | `cuatrimestral` | Se expresa directamente la repetición o duración de cuatro meses; se ajustan sinónimos y ejemplo. [DLE](https://dle.rae.es/cuatrimestral) |
+| ES | `cuatrimestre` | Se acorta la explicación del periodo y su uso en educación; se alinean sinónimo y ejemplo. [DLE](https://dle.rae.es/cuatrimestre) |
+| ES | `cuatrin` | Se conserva que es una moneda antigua española de poco valor y se cambia «circuló» por «se usó». [DLE](https://dle.rae.es/cuatr%C3%ADn) |
+| ES | `cuatrisilabo` | Se elimina la etiqueta gramatical y se explica directamente que tiene cuatro sílabas. [DLE](https://dle.rae.es/cuatris%C3%ADlabo) |
+| ES | `cuatrodoblar` | Nueva exclusión: el DLE marca este verbo como desusado. [DLE](https://dle.rae.es/cuatrodoblar) |
+| ES | `cuatrotanto` | Exclusión editorial ya registrada por uso raro o poco frecuente; se confirma que no está activa. |
+| ES | `cuatropea` | Se conserva el sentido de impuesto por vender caballos o mulas; se simplifican el sinónimo y el ejemplo. [DLE](https://dle.rae.es/cuatropea) |
+| ES | `cuatropea-livestock-fair-area-1378` | Se revisa por separado el sentido de lugar de feria donde se vende ganado; se cambia «reses» por «ganado». [DLE](https://dle.rae.es/cuatropea) |
+
+Se revisaron siete fichas activas y se añadieron dos exclusiones con motivo y evidencia en editorial-exclusions-es.json. `cuatrotanto` ya estaba excluida por uso raro o poco frecuente. La acepción animal de `cuatropea` también estaba excluida por la política editorial de alcance y figura en el registro anterior; se confirmó que ambas están ausentes del runtime. Las entradas excluidas no se cuentan como activas.
+
+## Lote 492
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cubalibre` | Se ajusta la definición para incluir otros licores además del ron; se mantienen sinónimos y ejemplo claros. [DLE](https://dle.rae.es/cubalibre) |
+| ES | `cubanismo` | Se explican sus sentidos con palabras directas; se cambia «expresión» por «palabra cubana» en el ejemplo. [DLE](https://dle.rae.es/cubanismo) |
+| ES | `cubata` | Se explica qué bebida es y que en España es una forma informal de llamar al cubalibre. [DLE](https://dle.rae.es/cubata) |
+| ES | `cubero` | Se explica qué son las cubas y se cambian sinónimos técnicos por frases directas. [DLE](https://dle.rae.es/cubero) |
+| ES | `cubeto` | Se conserva que es un recipiente de madera menor que una cubeta; se aclara el sinónimo. [DLE](https://dle.rae.es/cubeto) |
+| ES | `cubico` | Se separan el sentido de forma y los usos matemáticos; se quita el sinónimo idéntico. [DLE](https://dle.rae.es/c%C3%BAbico) |
+| ES | `cubijar` | Se reemplaza «variante de cobijar» por una explicación directa y se mantienen refugio y protección. [DLE](https://dle.rae.es/cubijar) |
+| ES | `cubil` | Se explican por separado el refugio de los animales y el lugar por donde corre el agua. [DLE](https://dle.rae.es/cubil) |
+
+Se revisaron ocho fichas activas. No se añadieron exclusiones. Se actualizaron las fuentes canónicas y las capas de corrección, ejemplos y rebase que podían prevalecer.
+
+## Lote 493
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cubilar` | Se explican por separado el lugar donde duerme el ganado y la acción de recogerse allí. [DLE](https://dle.rae.es/cubilar) |
+| ES | `cubilete` | Se resumen sus usos como molde, vaso para dados, vaso antiguo y recipiente para trucos. [DLE](https://dle.rae.es/cubilete) |
+| ES | `cubismo` | Se cambia la explicación de perspectiva y estructuras por una descripción con formas geométricas. [DLE](https://dle.rae.es/cubismo) |
+| ES | `cubitera` | Se explican sus usos para hacer o servir hielo y para enfriar botellas. [DLE](https://dle.rae.es/cubitera) |
+| ES | `cubre-enchufes` | Se mantiene una definición directa y se quita la mención a niños, según la regla de contenido visible de §2.3. |
+| ES | `cubrecama` | Se conserva la definición breve; sinónimos y ejemplo encajan con el uso sobre la cama. [DLE](https://dle.rae.es/cubrecama) |
+| ES | `cubrecorse` | Se explica como una prenda antigua que se llevaba sobre el corsé y se revisa el ejemplo. [DLE](https://dle.rae.es/cubrecors%C3%A9) |
+| ES | `cubrenuca` | Se explican por separado la pieza de tela y la parte del casco que cubre la nuca. [DLE](https://dle.rae.es/cubrenuca) |
+
+Se revisaron ocho fichas activas. No se añadieron exclusiones.
+
+## Lote 494
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cubrimiento` | Se limita la definición a la acción y al objeto que cubre algo; se ajustan sinónimos y ejemplo. [DLE](https://dle.rae.es/cubrimiento) |
+| ES | `cucana` | Se explica directamente el juego del palo enjabonado; se simplifican sinónimo y ejemplo. [DLE](https://dle.rae.es/cuca%C3%B1a) |
+| ES | `cuchar` | Se resumen en dos frases la medida o cantidad antigua de grano y el impuesto; se cambia el ejemplo metalingüístico. [DLE](https://dle.rae.es/cuchar) |
+| ES | `cucharadita` | Se define con palabras comunes la cantidad que cabe en una cuchara pequeña; se quita la equivalencia no respaldada de cinco mililitros. [DLE](https://dle.rae.es/cucharadita) |
+| ES | `cucharal` | Se acorta la descripción de la bolsa y se sustituye «pastoril» por «de piel». [DLE](https://dle.rae.es/cucharal) |
+| ES | `cucharear` | Se explican directamente sus dos sentidos con cuchara y se simplifican sinónimos y ejemplo. [DLE](https://dle.rae.es/cucharear) |
+| ES | `cucharero` | Se explican la persona que hace o vende cucharas y la pieza para guardarlas; se revisan sinónimos y ejemplo. [DLE](https://dle.rae.es/cucharero) |
+| ES | `cucharetazo` | Se acorta la definición y se cambia el sinónimo circular por «cucharazo»; se renueva el ejemplo. [DLE](https://dle.rae.es/cucharetazo) |
+
+Se revisaron ocho fichas activas. No se añadieron exclusiones. Las fuentes base de `js/data.es.js` y las capas que sobrescribían estas fichas (`js/data.es.2b.js` y `js/data.es.4.js`) quedaron actualizadas.
+
+Siguiente lote pendiente: ocho fichas activas, en orden alfabético y aún sin revisar: `cucharetear`, `cucharrena`, `cucharro`, `cuchichear`, `cuchicheo`, `cuchichi`, `cuchichiar` y `cuchillada`.
+
 ## Cobertura
 
 En el inicio de esta auditoría, el runtime contenía 32.554 entradas ES y 27.254 EN. Un escaneo superficial señaló 6.893 definiciones ES y 5.427 EN con alguna frase de más de 12 palabras, además de 710 ES y 162 EN con más de dos frases. Son candidatas automáticas, no errores confirmados; el conteo no detecta por sí solo vocabulario difícil ni evalúa la precisión de cada sentido.
 
 El barrido de definiciones que contienen «coloquial» encuentra 162 entradas ES activas. Son candidatas, no errores confirmados: la marca de registro puede ayudar a entender el uso. La ausencia de una ficha en el runtime no demuestra que esté excluida; solo se registra como exclusión cuando hay una decisión editorial documentada con su motivo y evidencia. La locución incompleta `round2497-a-esparragar-idiom` consta como excluida en la nota del lote 1 y no forma parte de las entradas activas revisadas.
 
-Última compilación verificada: 30.793 entradas ES y 26.141 EN, versión de caché `sinonimia-v6180`. El runtime tiene 56.934 entradas activas; quedan **55.099** sin revisión manual. Los lotes 300–480 reúnen 1377 decisiones sobre 1366 fichas identificadas por idioma e ID: 1164 aparecen en el runtime y 202 no. De las activas de ese tramo, 1160 son ES y 4 EN. En las 1160 definiciones ES activas revisadas de estos lotes, ninguna frase supera las 12 palabras; la más larga tiene 12. Se revisaron también sinónimos y ejemplos en contexto. En total, las tablas de auditoría reúnen 2514 filas y 2439 fichas identificadas por idioma e ID. De ellas, 1835 están activas en el runtime y 604 no aparecen en él; esa ausencia no confirma por sí sola una exclusión editorial. Las exclusiones nuevas se documentan por separado con su motivo y evidencia. La última comprobación completa `node scripts/check.js`, anterior al lote 225, terminó con código 1 por 76 discrepancias entre ejemplos y sinónimos; no se ha repetido después.
+Última compilación verificada: 30.544 entradas ES y 25.968 EN, versión de caché sinonimia-v6210. El runtime tiene 56.512 entradas activas; quedan **54.578** sin revisión manual. Los lotes 300–494 reúnen 1.498 decisiones sobre 1.487 fichas identificadas por idioma e ID: 1.271 aparecen en el runtime y 216 no. De las activas de ese tramo, 1.267 son ES y 4 EN. En las 1.267 definiciones ES activas de estos lotes, ninguna frase supera las 12 palabras; la más larga tiene 12. Se revisaron también sinónimos y ejemplos en contexto. En total, las tablas de auditoría reúnen 2.635 filas y 2.558 fichas identificadas por idioma e ID. De ellas, 1.934 están activas en el runtime y 624 no aparecen en él; esa ausencia no confirma por sí sola una exclusión editorial. Las exclusiones nuevas se documentan por separado con su motivo y evidencia. La última comprobación completa `node scripts/check.js`, anterior al lote 225, terminó con código 1 por 76 discrepancias entre ejemplos y sinónimos; no se ha repetido después.

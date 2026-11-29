@@ -74,6 +74,29 @@ to tag it. If this technique gets rebuilt in the future, it must
 
 
 
+**G. Sense-based synonym audit.** To find forms missing from an entry, run the local generator:
+
+```sh
+python scripts/ingest/pipeline/audit-synonym-expansion.py
+```
+
+It compares each headword and its current synonyms with synonym sets in Spanish
+MCR and Open English WordNet. It proposes only forms in a set that contains the
+headword and at least one reviewed synonym; matches are suggestions, not
+decisions. Reports may include rare words, different nuances, or forms that do
+not fit the easy-read definition. Check each candidate in its specific sense in
+Collins; reject it if it is broader, regional, archaic, difficult, or valid for
+another sense. Do not merge entries because they share one synonym. Record
+accepted forms in `synonym-additions-<language>.json` with a source confirming
+the use, then apply them with
+`node scripts/ingest/pipeline/apply-reviewed-synonym-additions.js <language>`.
+
+The candidate report and downloads under `scripts/download/` are local. The
+tool uses the Spanish MCR 3.0 component, CC BY 3.0, distributed in OMW 1.4, and
+Open English WordNet 2025, CC BY 4.0 and derived from Princeton WordNet. They
+only suggest sense relations: their definitions are not copied and their full
+synsets are not imported into the dictionary.
+
 ## 3. Glossaries and corpora by category
 
 | Category | ES / EN glossaries | ES / EN corpus |

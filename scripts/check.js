@@ -127,7 +127,6 @@ function manifestDataFiles() {
 
 const dictionaryFiles = manifestDataFiles();
 const dictionaryBuilder = require("./build-dictionary-data.js");
-const { applySynonymMerges } = require("./ingest/pipeline/shared/apply-synonym-merges");
 dictionaryFiles.forEach(function (relativePath) {
   loadAsGlobal(relativePath, "window.DICCIONARIOS", "global.DICCIONARIOS");
 });
@@ -391,12 +390,9 @@ ok("dictionary source manifest and cache-busting checked (" + dictionaryFiles.le
   let built;
   let productionDictionaries;
   try {
-    // Keep source validation separate from the production output, which omits
-    // editorial exclusions and applies confirmed synonym merges. Use the
-    // builder's loader here so generated hashes match the production build.
-    productionDictionaries = dictionaryBuilder.applyRebaseMergeOverlay(
-      applySynonymMerges(dictionaryBuilder.loadSourceDictionaries())
-    );
+    // Share the builder's full production preparation path, including reviewed
+    // synonym and search-alias additions, so this check compares like with like.
+    productionDictionaries = dictionaryBuilder.loadProductionDictionaries();
     built = dictionaryBuilder.build(productionDictionaries);
   } catch (e) {
     fail("scripts/build-dictionary-data.js: " + e.message);

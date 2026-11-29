@@ -47,6 +47,9 @@ jobs:
       - name: Run structural and i18n checks
         run: npm run lint
 
+      - name: Check CRLF-safe dictionary edits
+        run: npm run test:ingest-eol
+
       - name: Suite header and footer markup
         run: npm run lint:markup
 
@@ -129,6 +132,11 @@ jobs:
         # here can see this: the static servers above serve the file directly,
         # which is exactly why this defect shipped with every gate green.
         run: npm run test:sw-redirects
+
+      - name: Run offline dictionary smoke
+        # Exercises background caching of both dictionaries and pictograms,
+        # offline navigation, word details, and the sentence game.
+        run: npm run test:offline
 
   suite-drift:
     name: Shared header copies match the suite template

@@ -16,6 +16,7 @@ const vm = require('vm');
 
 const ROOT = path.resolve(__dirname, '..', '..', '..', '..');
 const { applySynonymMerges } = require('./apply-synonym-merges');
+const { applySynonymAdditions } = require('./apply-synonym-additions');
 
 function loadDict(fileRel) {
   const ctx = {};
@@ -32,7 +33,7 @@ function loadDict(fileRel) {
       vm.runInContext(fs.readFileSync(shardPath, 'utf8'), ctx, { filename: shard.file });
     }
   }
-  return applySynonymMerges(ctx.DICCIONARIOS || {});
+  return applySynonymAdditions(applySynonymMerges(ctx.DICCIONARIOS || {})).dictionaries;
 }
 
 module.exports = { loadDict };

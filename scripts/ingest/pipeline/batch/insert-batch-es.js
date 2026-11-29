@@ -7,6 +7,7 @@
 //      (defaults to scripts/ingest/batches/batch_es_corpus_nuevo.js)
 const fs = require("fs");
 const path = require("path");
+const { preserveLineEndings } = require("../shared/data-source-edit.js");
 
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
 const { loadProperNounSet, isProperNoun } = require("../shared/proper-noun-check.js");
@@ -68,7 +69,7 @@ function formatEntry(b) {
   if (usingShard && !hasConcatArray) {
     const newSrc = src.trimEnd() +
       "\nDICCIONARIOS.es = DICCIONARIOS.es.concat([\n" + formatted + "\n]);\n";
-    fs.writeFileSync(dataPath, newSrc);
+    fs.writeFileSync(dataPath, preserveLineEndings(src, newSrc), "utf8");
     console.log("Insertadas:", batch.length, "nuevas entradas en", dataPath);
     console.log("Tamaño:", src.length, "->", newSrc.length);
     return;
@@ -81,7 +82,7 @@ function formatEntry(b) {
     ? before + ",\n" + formatted + "\n]);\n"
     : before + ",\n\n" + "  // --- " + headerComment + " ---\n" + formatted + "\n];\n";
 
-  fs.writeFileSync(dataPath, newSrc);
+  fs.writeFileSync(dataPath, preserveLineEndings(src, newSrc), "utf8");
   console.log("Insertadas:", batch.length, "nuevas entradas en", dataPath);
   console.log("Tamaño:", src.length, "->", newSrc.length);
 })();

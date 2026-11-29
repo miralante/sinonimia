@@ -74,6 +74,29 @@ review happens before insertion. Run the audit with `--out path.json` to save
 the complete report; the default output is limited to its highest-priority
 candidates.
 
+### Sense-based synonym expansion
+
+`python pipeline/audit-synonym-expansion.py` compares every runtime headword
+and its current synonyms with sense sets from Spanish MCR 3.0 and Open English
+WordNet 2025. The source files belong under `scripts/download/` and are local:
+
+- MCR's Spanish component is CC BY 3.0; the OMW 1.4 archive is at
+  <https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/omw-1.4.zip>.
+- Open English WordNet 2025 is CC BY 4.0 and derived from Princeton WordNet;
+  download <https://en-word.net/static/english-wordnet-2025.xml.gz>.
+
+These resources only generate candidates. A candidate must share a source
+synset with the headword and at least one existing synonym; this is still not
+enough to accept it. Check the exact sense and everyday usefulness in DLE or
+Collins, and record accepted additions with that confirming source in
+`decisions/synonym-additions-<lang>.json`. `apply-reviewed-synonym-additions.js`
+edits the source entry; the builder and `load-dict.js` apply the same decisions
+after historical corrections and overlays so they remain searchable. No source
+definitions or complete synsets are copied into the app. See
+[`doc/es/guia-fuentes.md`](../../doc/es/guia-fuentes.md) /
+[`doc/en/sources-guide.md`](../../doc/en/sources-guide.md) for the editorial
+review rule.
+
 **Pictogram visual verification, cheaply**: fetch the ARASAAC
 `_300.png` preset (300×300, ≈120 vision tokens) for the temporary copy
 you view with the Read tool to decide — not the `_500.png` (≈333

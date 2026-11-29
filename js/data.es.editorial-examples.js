@@ -18,7 +18,7 @@
 {const i=d.findIndex(e=>e.id==="clandestino");if(i>=0)d[i].exampleSynonym.word="oculto";}
 {const i=d.findIndex(e=>e.id==="colegiado");if(i>=0)d[i].example.word="colegiada";}
 {const i=d.findIndex(e=>e.id==="consular");if(i>=0)d[i].exampleSynonym.word="relativa al consulado";}
-{const i=d.findIndex(e=>e.id==="cuatrimestre");if(i>=0)d[i].exampleSynonym.word="periodos de cuatro meses";}
+{const i=d.findIndex(e=>e.id==="cuatrimestre");if(i>=0)d[i].exampleSynonym.word="periodo de cuatro meses";}
 {const i=d.findIndex(e=>e.id==="damnificado");if(i>=0)d[i].example.word="damnificadas";}
 {const i=d.findIndex(e=>e.id==="damnificado");if(i>=0)d[i].exampleSynonym.word="afectadas";}
 {const i=d.findIndex(e=>e.id==="diabetico");if(i>=0)d[i].example.word="diabética";}

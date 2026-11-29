@@ -23,6 +23,7 @@
   var entryById = new Map();
   var entryByName = new Map();
   var entryBySynonym = new Map();
+  var entryBySearchAlias = new Map();
   var suiteAudioContext = null;
 
   function playSuiteSound(kind) {
@@ -90,7 +91,8 @@
     getState: function () { return state; },
     getSearchValue: function () { return searchInput.value; },
     getEntryByName: function () { return entryByName; },
-    getEntryBySynonym: function () { return entryBySynonym; }
+    getEntryBySynonym: function () { return entryBySynonym; },
+    getEntryBySearchAlias: function () { return entryBySearchAlias; }
   });
 
   // entryByName maps a normalized headword to an ARRAY of entries, never a
@@ -104,6 +106,7 @@
     entryById = new Map();
     entryByName = new Map();
     entryBySynonym = new Map();
+    entryBySearchAlias = new Map();
     activeDictionary.forEach(function (entry) {
       entryById.set(entry.id, entry);
       var key = normalize(entry.word);
@@ -114,6 +117,12 @@
         if (!entryBySynonym.has(synonymKey)) entryBySynonym.set(synonymKey, []);
         var matches = entryBySynonym.get(synonymKey);
         if (!matches.some(function (match) { return match.id === entry.id; })) matches.push(entry);
+      });
+      (entry.searchAliases || []).forEach(function (alias) {
+        var aliasKey = normalize(alias);
+        if (!entryBySearchAlias.has(aliasKey)) entryBySearchAlias.set(aliasKey, []);
+        var aliasMatches = entryBySearchAlias.get(aliasKey);
+        if (!aliasMatches.some(function (match) { return match.id === entry.id; })) aliasMatches.push(entry);
       });
     });
   }
@@ -175,7 +184,7 @@
     var li = document.createElement("li");
     li.className = "card";
     var a = document.createElement("a");
-    var searchAlias = searchTools.displayedSearchSynonym(entry, normalize(searchInput.value || ""));
+    var searchAlias = searchTools.displayedSearchForm(entry, normalize(searchInput.value || ""));
     a.href = wordLink(entry.id, searchAlias);
     a.className = "card-enlace";
 
@@ -323,7 +332,7 @@
 
   function renderDetail(id, displayWord) {
     var entry = entryById.get(id);
-    var searchAlias = displayWord && searchTools.displayedSearchSynonym(entry || { synonyms: [] }, normalize(displayWord));
+    var searchAlias = displayWord && searchTools.displayedSearchForm(entry || { synonyms: [] }, normalize(displayWord));
     if (entry && !SinonimiaDictionary.hasDetail(entry)) {
       // The list only carries the light index; the example sentences and
       // translation links live in a small per-word chunk fetched on demand.

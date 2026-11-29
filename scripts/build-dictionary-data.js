@@ -48,6 +48,8 @@ const path = require("path");
 const vm = require("vm");
 const crypto = require("crypto");
 const { applySynonymMerges } = require("./ingest/pipeline/shared/apply-synonym-merges");
+const { applySynonymAdditions } = require("./ingest/pipeline/shared/apply-synonym-additions");
+const { applySearchAliasAdditions } = require("./ingest/pipeline/shared/apply-search-alias-additions");
 const { loadEditorialExclusions } = require("./ingest/pipeline/shared/editorial-exclusions");
 
 const ROOT = path.join(__dirname, "..");
@@ -494,13 +496,20 @@ function applyRebaseMergeOverlay(dictionaries, mergedAliasUpdates) {
   return dictionaries;
 }
 
-function main() {
-  const started = Date.now();
+// One canonical runtime preparation path for both the build and its verifier.
+function loadProductionDictionaries() {
   const dictionaries = loadSourceDictionaries();
   const mergedAliasUpdates = applyMergeAliasOverlayUpdates(dictionaries);
   applySynonymMerges(dictionaries);
   applyRebaseMergeOverlay(dictionaries, mergedAliasUpdates);
-  const result = build(dictionaries);
+  applySynonymAdditions(dictionaries);
+  applySearchAliasAdditions(dictionaries);
+  return dictionaries;
+}
+
+function main() {
+  const started = Date.now();
+  const result = build(loadProductionDictionaries());
 
   const keep = new Set(result.files.map(function (f) { return f.path; }));
   fs.readdirSync(JS_DIR).forEach(function (name) {
@@ -532,6 +541,7 @@ function main() {
 module.exports = {
   build: build,
   loadSourceDictionaries: loadSourceDictionaries,
+  loadProductionDictionaries: loadProductionDictionaries,
   applyRebaseMergeOverlay: applyRebaseMergeOverlay,
   chunkOf: chunkOf,
   contentHash: contentHash,

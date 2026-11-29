@@ -3,6 +3,7 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
+const { preserveLineEndings } = require("../shared/data-source-edit.js");
 
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
 const MAX_SHARD_BYTES = 23_500_000;
@@ -78,7 +79,7 @@ function formatContinuation(entries, number) {
     if (Buffer.byteLength(newSrc, "utf8") > MAX_SHARD_BYTES) {
       throw new Error(`El batch supera el límite del shard EN ${lastPath}`);
     }
-    fs.writeFileSync(lastPath, newSrc);
+    fs.writeFileSync(lastPath, preserveLineEndings(src, newSrc), "utf8");
     console.log("Insertadas:", batch.length, "nuevas entradas en", lastPath);
     console.log("Tamaño:", Buffer.byteLength(src, "utf8"), "->", Buffer.byteLength(newSrc, "utf8"));
     return;
@@ -91,7 +92,7 @@ function formatContinuation(entries, number) {
   const targetBytes = Buffer.byteLength(newSrc, "utf8");
 
   if (targetBytes <= MAX_SHARD_BYTES) {
-    fs.writeFileSync(lastPath, newSrc);
+    fs.writeFileSync(lastPath, preserveLineEndings(src, newSrc), "utf8");
     console.log("Insertadas:", batch.length, "nuevas entradas en", lastPath);
     console.log("Tamaño:", Buffer.byteLength(src, "utf8"), "->", targetBytes);
     return;

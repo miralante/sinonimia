@@ -19,6 +19,7 @@
 const fs = require("fs");
 const path = require("path");
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
+const { replaceAnchoredField } = require("../shared/data-source-edit.js");
 
 const pairsPath = process.argv[2];
 if (!pairsPath) {
@@ -36,18 +37,14 @@ function loadDictionary(lang) {
   eval(src);
   return DICCIONARIOS[lang];
 }
-const IMAGEN_FIELD_RE = /imagen: \{ id: \d+, alt: "(?:[^"\\]|\\.)*" \},/y;
 function replaceImagenField(src, entryId, newImagenId, newAlt) {
-  const idAnchor = 'id: "' + entryId + '",';
-  const anchorPos = src.indexOf(idAnchor);
-  if (anchorPos === -1) return null;
-  const imgStart = src.indexOf("imagen: {", anchorPos);
-  if (imgStart === -1) return null;
-  IMAGEN_FIELD_RE.lastIndex = imgStart;
-  const match = IMAGEN_FIELD_RE.exec(src);
-  if (!match || match.index !== imgStart) return null;
-  const newField = "imagen: { id: " + newImagenId + ", alt: " + JSON.stringify(newAlt) + " },";
-  return src.slice(0, imgStart) + newField + src.slice(imgStart + match[0].length);
+  return replaceAnchoredField(
+    src,
+    'id: "' + entryId + '",',
+    ["imagen: {"],
+    /imagen: \{ id: \d+, alt: "(?:[^"\\]|\\.)*" \},/,
+    () => "imagen: { id: " + newImagenId + ", alt: " + JSON.stringify(newAlt) + " },",
+  );
 }
 
 const esDict = loadDictionary("es");

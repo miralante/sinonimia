@@ -229,9 +229,12 @@ belongs to the in-flight work before adding new changes.
 #### A.2.3 Before finishing
 
 1. Always run `node scripts/check.js`.
-2. Before pushing, run `npm run test:ui`, `node scripts/smoke-sw.js`,
-   and `node scripts/check-version-bump.js`; do not push if any required
-   check fails.
+2. Before pushing, run the CI checks that apply to the change, including
+   `npm run lint:markup`, `npm run test:ingest-eol`, `npm run test:ui`,
+   `npm run test:crawl`, `npm run test:sw`, `npm run test:sw-redirects`,
+   `npm run test:offline`,
+   and `node scripts/check-version-bump.js`; do not push if a required
+   check fails. See [`CI-CD.md`](CI-CD.md) for the full gate list.
 3. Report only verifications you actually ran; flag remaining manual
    tests.
 

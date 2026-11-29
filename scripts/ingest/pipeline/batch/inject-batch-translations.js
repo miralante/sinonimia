@@ -19,6 +19,7 @@
 // own batch targets, leaving every other id's existing link untouched.
 const fs = require("fs");
 const path = require("path");
+const { preserveLineEndings } = require("../shared/data-source-edit.js");
 
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
 const FILE = path.join(ROOT, "js", "data.es.js");
@@ -34,8 +35,8 @@ batchEn.forEach((b) => {
 console.log("Traducciones a inyectar:", Object.keys(ES_TO_EN).length);
 
 const rawBytes = fs.readFileSync(FILE);
-const isCrlf = rawBytes.includes(0x0d);
-let src = rawBytes.toString("utf8").replace(/\r\n/g, "\n");
+const original = rawBytes.toString("utf8");
+let src = original.replace(/\r\n|\r/g, "\n");
 
 const MARKER_OPEN = "/*traduccion-start*/";
 const MARKER_CLOSE = "/*traduccion-end*/";
@@ -73,5 +74,5 @@ if (notFound.length > 0) {
   process.exit(1);
 }
 
-fs.writeFileSync(FILE, isCrlf ? src.replace(/\n/g, "\r\n") : src, "utf8");
-console.log(`Inyectadas ${injected} traducciones en ${FILE} (line endings: ${isCrlf ? "CRLF" : "LF"})`);
+fs.writeFileSync(FILE, preserveLineEndings(original, src), "utf8");
+console.log(`Inyectadas ${injected} traducciones en ${FILE}`);
