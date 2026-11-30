@@ -320,11 +320,6 @@
     "reason": "Recite means to say or repeat aloud and is not equivalent to listing items separately."
   },
   {
-    "entry": "laxity",
-    "candidate": "remissness",
-    "reason": "This does not apply to the separate physical-looseness sense."
-  },
-  {
     "entry": "round2389-laxity-physical",
     "candidate": "remissness",
     "reason": "Remissness concerns negligence, not physical looseness."
@@ -478,5 +473,1740 @@
     "entry": "looter",
     "candidate": "spoiler",
     "reason": "Spoiler is not a clear current general term for a person who loots."
+  },
+  {
+    "entry": "loudspeaker",
+    "candidate": "loudspeaker system",
+    "reason": "A loudspeaker is a device; a speaker system, loudspeaker system, or speaker unit names a collection or configuration of equipment rather than the individual device."
+  },
+  {
+    "entry": "loudspeaker",
+    "candidate": "speaker system",
+    "reason": "A loudspeaker is a device; a speaker system, loudspeaker system, or speaker unit names a collection or configuration of equipment rather than the individual device."
+  },
+  {
+    "entry": "loudspeaker",
+    "candidate": "speaker unit",
+    "reason": "A loudspeaker is a device; a speaker system, loudspeaker system, or speaker unit names a collection or configuration of equipment rather than the individual device."
+  },
+  {
+    "entry": "lower-jaw",
+    "candidate": "jowl",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "lot",
+    "candidate": "batch",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "lot",
+    "candidate": "flock",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "lot",
+    "candidate": "mess",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "lot",
+    "candidate": "mickle",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "lot",
+    "candidate": "mint",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "lot",
+    "candidate": "muckle",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "lot",
+    "candidate": "passel",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "lot",
+    "candidate": "peck",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "lot",
+    "candidate": "pot",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "lot",
+    "candidate": "tidy sum",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "lot",
+    "candidate": "wad",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "loyalty",
+    "candidate": "dedication",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "lubricant",
+    "candidate": "lubricator",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "lounge-chair",
+    "candidate": "overstuffed chair",
+    "reason": "An overstuffed chair is a specific padded chair and is not interchangeable with a lounge chair."
+  },
+  {
+    "entry": "lord",
+    "candidate": "noble",
+    "reason": "Noble is a person’s social class or title, not a synonym for the title lord in this entry."
+  },
+  {
+    "entry": "lower-2",
+    "candidate": "let down",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "lop-plant",
+    "candidate": "dress",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "round2449-lordly-arrogant",
+    "candidate": "disdainful",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "round2449-lordly-arrogant",
+    "candidate": "imperious",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "round2449-lordly-arrogant",
+    "candidate": "prideful",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "round2449-lordly-arrogant",
+    "candidate": "swaggering",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "round2450-loser-insult",
+    "candidate": "nonstarter",
+    "reason": "Nonstarter usually describes a failed idea, candidate, or proposal; it does not directly name a loser as a person."
+  },
+  {
+    "entry": "round2450-lot-fate",
+    "candidate": "circumstances",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "round2450-lot-fate",
+    "candidate": "luck",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "round2451-loud-garish",
+    "candidate": "cheap",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "round2451-loud-garish",
+    "candidate": "flash",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "round2451-loud-garish",
+    "candidate": "gimcrack",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "round2451-loud-garish",
+    "candidate": "meretricious",
+    "reason": "The candidate does not substitute for the entry in the reviewed sense."
+  },
+  {
+    "entry": "round2452-louse-person",
+    "candidate": "insect",
+    "reason": "Insect is the literal animal sense of louse, not the figurative insult."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "bang",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "bed",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "bonk",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "eff",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "fuck",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "have a go at it",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "have it away",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "have it off",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "hump",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "jazz",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "know",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "lie with",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "make out",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "roll in the hay",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "round2452-love-sex",
+    "candidate": "screw",
+    "reason": "This candidate is vulgar, archaic, narrowly regional, or ambiguous and is not a clear general equivalent for the sexual-intercourse sense."
+  },
+  {
+    "entry": "lull",
+    "candidate": "tranquilize",
+    "reason": "Tranquilize, tranquillise, and tranquillize mean medically or chemically sedate someone, not soothe with a gentle sound or movement."
+  },
+  {
+    "entry": "lull",
+    "candidate": "tranquillise",
+    "reason": "Tranquilize, tranquillise, and tranquillize mean medically or chemically sedate someone, not soothe with a gentle sound or movement."
+  },
+  {
+    "entry": "lull",
+    "candidate": "tranquillize",
+    "reason": "Tranquilize, tranquillise, and tranquillize mean medically or chemically sedate someone, not soothe with a gentle sound or movement."
+  },
+  {
+    "entry": "lump",
+    "candidate": "clod",
+    "reason": "Clod is a piece of earth or soil, while this entry refers to an irregular mass more generally."
+  },
+  {
+    "entry": "luminary",
+    "candidate": "notability",
+    "reason": "Notability names prominence or fame, not the person who is prominent."
+  },
+  {
+    "entry": "lucre",
+    "candidate": "earnings",
+    "reason": "Earnings may be revenue rather than profit, and net alone is incomplete; these terms do not necessarily carry the greed or dishonesty sense."
+  },
+  {
+    "entry": "lucre",
+    "candidate": "net",
+    "reason": "Earnings may be revenue rather than profit, and net alone is incomplete; these terms do not necessarily carry the greed or dishonesty sense."
+  },
+  {
+    "entry": "lump-2",
+    "candidate": "chunk",
+    "reason": "Chunk and clod describe making chunks or clods, a more specific action than forming a rounded mass."
+  },
+  {
+    "entry": "lump-2",
+    "candidate": "clod",
+    "reason": "Chunk and clod describe making chunks or clods, a more specific action than forming a rounded mass."
+  },
+  {
+    "entry": "lump-3",
+    "candidate": "chunk",
+    "reason": "Chunk and clod describe pressing material into those specific shapes rather than into lumps generally."
+  },
+  {
+    "entry": "lump-3",
+    "candidate": "clod",
+    "reason": "Chunk and clod describe pressing material into those specific shapes rather than into lumps generally."
+  },
+  {
+    "entry": "lunge-3",
+    "candidate": "hurl",
+    "reason": "Hurl means throw and hurtle means move rapidly; neither specifically names a sudden forward thrust to attack or reach."
+  },
+  {
+    "entry": "lunge-3",
+    "candidate": "hurtle",
+    "reason": "Hurl means throw and hurtle means move rapidly; neither specifically names a sudden forward thrust to attack or reach."
+  },
+  {
+    "entry": "lush-2",
+    "candidate": "exuberant",
+    "reason": "Exuberant and riotous describe energetic or excessive qualities, not specifically thick, healthy plant growth."
+  },
+  {
+    "entry": "lush-2",
+    "candidate": "riotous",
+    "reason": "Exuberant and riotous describe energetic or excessive qualities, not specifically thick, healthy plant growth."
+  },
+  {
+    "entry": "round2456-lucre-greed",
+    "candidate": "earnings",
+    "reason": "Earnings, net, and net income are broader or incomplete and do not preserve the profit sense in this entry."
+  },
+  {
+    "entry": "round2456-lucre-greed",
+    "candidate": "net",
+    "reason": "Earnings, net, and net income are broader or incomplete and do not preserve the profit sense in this entry."
+  },
+  {
+    "entry": "round2456-lucre-greed",
+    "candidate": "net income",
+    "reason": "Earnings, net, and net income are broader or incomplete and do not preserve the profit sense in this entry."
+  },
+  {
+    "entry": "round2464-macabre",
+    "candidate": "sick",
+    "reason": "Sick is informal and much broader; it does not specifically retain the disturbing death-or-injury sense."
+  },
+  {
+    "entry": "round2466-machinist-maker",
+    "candidate": "shop mechanic",
+    "reason": "A shop mechanic repairs equipment; a machinist operates machine tools or makes parts, so the jobs are related but distinct."
+  },
+  {
+    "entry": "round2468-madhouse-chaos",
+    "candidate": "booby hatch",
+    "reason": "These expressions primarily name a psychiatric institution or a slang term for one, not any noisy or confusing place."
+  },
+  {
+    "entry": "round2468-madhouse-chaos",
+    "candidate": "crazy house",
+    "reason": "These expressions primarily name a psychiatric institution or a slang term for one, not any noisy or confusing place."
+  },
+  {
+    "entry": "round2468-madhouse-chaos",
+    "candidate": "cuckoo's nest",
+    "reason": "These expressions primarily name a psychiatric institution or a slang term for one, not any noisy or confusing place."
+  },
+  {
+    "entry": "round2468-madhouse-chaos",
+    "candidate": "funny farm",
+    "reason": "These expressions primarily name a psychiatric institution or a slang term for one, not any noisy or confusing place."
+  },
+  {
+    "entry": "round2468-madhouse-chaos",
+    "candidate": "funny house",
+    "reason": "These expressions primarily name a psychiatric institution or a slang term for one, not any noisy or confusing place."
+  },
+  {
+    "entry": "round2468-madhouse-chaos",
+    "candidate": "loony bin",
+    "reason": "These expressions primarily name a psychiatric institution or a slang term for one, not any noisy or confusing place."
+  },
+  {
+    "entry": "round2468-madhouse-chaos",
+    "candidate": "nut house",
+    "reason": "These expressions primarily name a psychiatric institution or a slang term for one, not any noisy or confusing place."
+  },
+  {
+    "entry": "round2468-madhouse-chaos",
+    "candidate": "nuthouse",
+    "reason": "These expressions primarily name a psychiatric institution or a slang term for one, not any noisy or confusing place."
+  },
+  {
+    "entry": "round2468-madhouse-chaos",
+    "candidate": "sanatorium",
+    "reason": "These expressions primarily name a psychiatric institution or a slang term for one, not any noisy or confusing place."
+  },
+  {
+    "entry": "round2468-madhouse-chaos",
+    "candidate": "snake pit",
+    "reason": "These expressions primarily name a psychiatric institution or a slang term for one, not any noisy or confusing place."
+  },
+  {
+    "entry": "round2469-magazine-gun",
+    "candidate": "cartridge clip",
+    "reason": "A cartridge clip or clip is a distinct device from a firearm magazine, even though the terms are sometimes confused."
+  },
+  {
+    "entry": "round2469-magazine-gun",
+    "candidate": "clip",
+    "reason": "A cartridge clip or clip is a distinct device from a firearm magazine, even though the terms are sometimes confused."
+  },
+  {
+    "entry": "round2471-magnetism-force",
+    "candidate": "magnetic attraction",
+    "reason": "Magnetic attraction names only attraction and does not cover magnetism’s repulsive force."
+  },
+  {
+    "entry": "round2473-mahogany-color",
+    "candidate": "burnt sienna",
+    "reason": "These are distinct reddish or brown color names, not interchangeable names for the mahogany shade."
+  },
+  {
+    "entry": "round2473-mahogany-color",
+    "candidate": "sepia",
+    "reason": "These are distinct reddish or brown color names, not interchangeable names for the mahogany shade."
+  },
+  {
+    "entry": "round2473-mahogany-color",
+    "candidate": "Venetian red",
+    "reason": "These are distinct reddish or brown color names, not interchangeable names for the mahogany shade."
+  },
+  {
+    "entry": "manichean",
+    "candidate": "Manichee",
+    "reason": "Manichee names a follower of Manichaeism; it is not the adjective meaning relating to the religion."
+  },
+  {
+    "entry": "round2477-make-up-compose",
+    "candidate": "be",
+    "reason": "Be and represent are broader verbs and do not mean that several parts form a whole."
+  },
+  {
+    "entry": "round2477-make-up-compose",
+    "candidate": "represent",
+    "reason": "Be and represent are broader verbs and do not mean that several parts form a whole."
+  },
+  {
+    "entry": "round2477-make-up-reconcile",
+    "candidate": "settle",
+    "reason": "Settle usually means resolving a disagreement, not necessarily becoming friends again."
+  },
+  {
+    "entry": "round2488-manipulate-figures",
+    "candidate": "wangle",
+    "reason": "Wangle means obtain something by scheming, not falsify or alter figures."
+  },
+  {
+    "entry": "mastoid",
+    "candidate": "mastoidal",
+    "reason": "Mastoidal is an adjective meaning relating to the mastoid; mastoid here is the bone itself."
+  },
+  {
+    "entry": "march-2",
+    "candidate": "exhibit",
+    "reason": "Exhibit means show or display; it does not mean walking with steady, purposeful steps."
+  },
+  {
+    "entry": "round2494-margin-border-verb",
+    "candidate": "perimeter",
+    "reason": "Perimeter names a boundary, not the act of adding one around a page or image."
+  },
+  {
+    "entry": "round2502-masque-masked-ball",
+    "candidate": "mask",
+    "reason": "Mask names a covering or the act of masking, not the masked ball itself."
+  },
+  {
+    "entry": "mark-make-sign",
+    "candidate": "notice",
+    "reason": "Notice means observe or become aware of something, not make a mark on it."
+  },
+  {
+    "entry": "menstruation",
+    "candidate": "flow",
+    "reason": "Flow alone is a generic word and does not specifically name menstruation."
+  },
+  {
+    "entry": "meander-2",
+    "candidate": "wander",
+    "reason": "Wander describes aimless movement but does not necessarily follow a winding path."
+  },
+  {
+    "entry": "round2524-memory-computer",
+    "candidate": "memory board",
+    "reason": "Memory board is a hardware module, not the information-storage capacity; store is too broad and ambiguous."
+  },
+  {
+    "entry": "round2524-memory-computer",
+    "candidate": "store",
+    "reason": "Memory board is a hardware module, not the information-storage capacity; store is too broad and ambiguous."
+  },
+  {
+    "entry": "round2511-meander-wander",
+    "candidate": "thread",
+    "reason": "Thread means pass through a narrow route and does not itself mean walking without a destination."
+  },
+  {
+    "entry": "merry-go-round",
+    "candidate": "whirligig",
+    "reason": "Whirligig is a broader spinning toy or device, not specifically a carousel ride."
+  },
+  {
+    "entry": "mess-up",
+    "candidate": "bobble",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "mess-up",
+    "candidate": "bollix",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "mess-up",
+    "candidate": "bollix up",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "mess-up",
+    "candidate": "bollocks",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "mess-up",
+    "candidate": "bollocks up",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "mess-up",
+    "candidate": "botch up",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "mess-up",
+    "candidate": "bumble",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "mess-up",
+    "candidate": "fuck up",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "mess-up",
+    "candidate": "louse up",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "round2531-meridian-peak",
+    "candidate": "elevation",
+    "reason": "Elevation is a height above a reference level and does not necessarily mean the highest point of success."
+  },
+  {
+    "entry": "round2534-mess-up-verb",
+    "candidate": "bobble",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "round2534-mess-up-verb",
+    "candidate": "bollix",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "round2534-mess-up-verb",
+    "candidate": "bollix up",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "round2534-mess-up-verb",
+    "candidate": "bollocks",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "round2534-mess-up-verb",
+    "candidate": "bollocks up",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "round2534-mess-up-verb",
+    "candidate": "botch up",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "round2534-mess-up-verb",
+    "candidate": "bumble",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "round2534-mess-up-verb",
+    "candidate": "fuck up",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "round2534-mess-up-verb",
+    "candidate": "louse up",
+    "reason": "These forms are strongly vulgar, regionally marked, or uncommon: bollix, bollix up, bollocks, bollocks up, fuck up, and louse up."
+  },
+  {
+    "entry": "microbe",
+    "candidate": "bug",
+    "reason": "Bug is ambiguous and usually means an insect or software defect; it is not a dependable replacement for microbe."
+  },
+  {
+    "entry": "round2546-middle-adjective",
+    "candidate": "mediate",
+    "reason": "Mediate is usually a verb or means serving as an intermediary, not simply being in the middle of a series."
+  },
+  {
+    "entry": "mighty",
+    "candidate": "mightily",
+    "reason": "Mightily is an adverb, not an adjective synonym."
+  },
+  {
+    "entry": "mighty",
+    "candidate": "right",
+    "reason": "Right is only a regional intensifier in this candidate sense and is too context-bound."
+  },
+  {
+    "entry": "mile",
+    "candidate": "mi",
+    "reason": "Mi is an abbreviation or symbol, not a lexical synonym."
+  },
+  {
+    "entry": "mile",
+    "candidate": "stat mi",
+    "reason": "Stat mi is an abbreviation, not a lexical synonym."
+  },
+  {
+    "entry": "military",
+    "candidate": "military machine",
+    "reason": "This is a figurative expression rather than a neutral synonym for military forces."
+  },
+  {
+    "entry": "military",
+    "candidate": "war machine",
+    "reason": "This is a figurative expression rather than a neutral synonym for military forces."
+  },
+  {
+    "entry": "military-5",
+    "candidate": "military machine",
+    "reason": "This is a figurative expression rather than a neutral synonym for military forces."
+  },
+  {
+    "entry": "military-5",
+    "candidate": "war machine",
+    "reason": "This is a figurative expression rather than a neutral synonym for military forces."
+  },
+  {
+    "entry": "round2549-mill-factory",
+    "candidate": "manufactory",
+    "reason": "Manufactory is an uncommon formal variant; manufacturing plant is clearer for learners."
+  },
+  {
+    "entry": "minimalism",
+    "candidate": "reductivism",
+    "reason": "Reductivism is a related critical movement or tendency, not a reliable synonym for minimalism."
+  },
+  {
+    "entry": "minister",
+    "candidate": "curate",
+    "reason": "A curate is a specific clerical role, not a general synonym for a minister."
+  },
+  {
+    "entry": "minister",
+    "candidate": "parson",
+    "reason": "Parson is a narrower or regional term and does not replace minister in all contexts."
+  },
+  {
+    "entry": "minister",
+    "candidate": "rector",
+    "reason": "A rector is a particular clerical or institutional office, not a general synonym for minister."
+  },
+  {
+    "entry": "round2554-minister-clergy",
+    "candidate": "curate",
+    "reason": "A curate is a specific clerical role, not a general synonym for a minister."
+  },
+  {
+    "entry": "round2554-minister-clergy",
+    "candidate": "parson",
+    "reason": "Parson is a narrower or regional term and does not replace minister in all contexts."
+  },
+  {
+    "entry": "round2554-minister-clergy",
+    "candidate": "rector",
+    "reason": "A rector is a particular clerical or institutional office, not a general synonym for minister."
+  },
+  {
+    "entry": "minister-religious-leader-who-teaches-a-faith",
+    "candidate": "curate",
+    "reason": "A curate is a specific clerical role, not a general synonym for a minister."
+  },
+  {
+    "entry": "minister-religious-leader-who-teaches-a-faith",
+    "candidate": "parson",
+    "reason": "Parson is a narrower or regional term and does not replace minister in all contexts."
+  },
+  {
+    "entry": "minister-religious-leader-who-teaches-a-faith",
+    "candidate": "rector",
+    "reason": "A rector is a particular clerical or institutional office, not a general synonym for minister."
+  },
+  {
+    "entry": "minstrel",
+    "candidate": "folk singer",
+    "reason": "A folk singer is a modern musical role and not an exact replacement for a historical minstrel."
+  },
+  {
+    "entry": "minstrel",
+    "candidate": "poet-singer",
+    "reason": "This descriptive phrase is not an established synonym for minstrel."
+  },
+  {
+    "entry": "misappropriate",
+    "candidate": "defalcate",
+    "reason": "Defalcate is a rare technical legal term, not a useful general synonym for learners."
+  },
+  {
+    "entry": "misappropriate",
+    "candidate": "malversate",
+    "reason": "Malversate is a rare technical legal term, not a useful general synonym for learners."
+  },
+  {
+    "entry": "misappropriate",
+    "candidate": "peculate",
+    "reason": "Peculate is a rare technical legal term, not a useful general synonym for learners."
+  },
+  {
+    "entry": "miscellany",
+    "candidate": "motley",
+    "reason": "Motley is generally an adjective and does not function as a direct noun synonym here."
+  },
+  {
+    "entry": "miscellany",
+    "candidate": "salmagundi",
+    "reason": "Salmagundi is an obscure, dated word with little learner value."
+  },
+  {
+    "entry": "miscellany",
+    "candidate": "smorgasbord",
+    "reason": "Smorgasbord usually names a buffet; the figurative use is less direct than the accepted alternatives."
+  },
+  {
+    "entry": "miscellany",
+    "candidate": "variety",
+    "reason": "Variety means a kind or range, not necessarily a collection of mixed items."
+  },
+  {
+    "entry": "mischievous",
+    "candidate": "arch",
+    "reason": "Arch is old-fashioned and marked; it is not a clear everyday substitute."
+  },
+  {
+    "entry": "mischievous",
+    "candidate": "pixilated",
+    "reason": "Pixilated means eccentric or confused in US usage, not simply mischievous."
+  },
+  {
+    "entry": "mischievous",
+    "candidate": "wicked",
+    "reason": "Wicked can imply serious immorality and is stronger than mischievous."
+  },
+  {
+    "entry": "misconduct",
+    "candidate": "actus reus",
+    "reason": "Actus reus is the technical legal element of a crime, not a synonym for misconduct."
+  },
+  {
+    "entry": "misconstrue",
+    "candidate": "be amiss",
+    "reason": "Be amiss means be wrong or inappropriate, not interpret something incorrectly."
+  },
+  {
+    "entry": "miserable",
+    "candidate": "misfortunate",
+    "reason": "Misfortunate is uncommon and adds little value for learners."
+  },
+  {
+    "entry": "round2559-miserable-quality",
+    "candidate": "misfortunate",
+    "reason": "Misfortunate is uncommon and adds little value for learners."
+  },
+  {
+    "entry": "round2559-miserable-pity",
+    "candidate": "misfortunate",
+    "reason": "Misfortunate is uncommon and adds little value for learners."
+  },
+  {
+    "entry": "misery",
+    "candidate": "miserableness",
+    "reason": "Miserableness is an uncommon derivative; misery is the natural everyday form."
+  },
+  {
+    "entry": "misprint",
+    "candidate": "erratum",
+    "reason": "An erratum is often a correction notice, not the original printing mistake."
+  },
+  {
+    "entry": "misprint",
+    "candidate": "literal",
+    "reason": "Literal alone does not mean a printing error."
+  },
+  {
+    "entry": "miss",
+    "candidate": "overleap",
+    "reason": "Overleap is rare or literary in this sense."
+  },
+  {
+    "entry": "miss",
+    "candidate": "pretermit",
+    "reason": "Pretermit is rare and formal."
+  },
+  {
+    "entry": "missing-2",
+    "candidate": "wanting",
+    "reason": "Wanting is less common in this sense and may be confused with the verb meaning desiring."
+  },
+  {
+    "entry": "missing-3",
+    "candidate": "wanting",
+    "reason": "Wanting is less common in this sense and may be confused with the verb meaning desiring."
+  },
+  {
+    "entry": "misunderstanding",
+    "candidate": "mistaking",
+    "reason": "Mistaking is generally a verb form; it is not a natural noun synonym for misunderstanding."
+  },
+  {
+    "entry": "round2565-mix-abstract",
+    "candidate": "coalesce",
+    "reason": "Coalesce means unite or grow together into one, a narrower process than mixing."
+  },
+  {
+    "entry": "round2565-mix-abstract",
+    "candidate": "conflate",
+    "reason": "Conflate often means confusing or combining ideas, not mixing elements generally."
+  },
+  {
+    "entry": "round2565-mix-abstract",
+    "candidate": "flux",
+    "reason": "Flux means flow or change, not mix in this sense."
+  },
+  {
+    "entry": "round2565-mix-abstract",
+    "candidate": "fuse",
+    "reason": "Fuse means join by melting or combine into one, a more specific process."
+  },
+  {
+    "entry": "round2565-mix-abstract",
+    "candidate": "immix",
+    "reason": "Immix is rare and archaic."
+  },
+  {
+    "entry": "modernity",
+    "candidate": "modernism",
+    "reason": "Modernism is a cultural or artistic movement, not the quality of being current."
+  },
+  {
+    "entry": "modest-4",
+    "candidate": "small",
+    "reason": "Small describes size or amount and is not a dependable synonym for low station or quality."
+  },
+  {
+    "entry": "moisten-2",
+    "candidate": "wash",
+    "reason": "Washing cleans something and may use water, but does not simply mean make moist."
+  },
+  {
+    "entry": "molest",
+    "candidate": "chevvy",
+    "reason": "This spelling is uncommon and regional."
+  },
+  {
+    "entry": "molest",
+    "candidate": "chevy",
+    "reason": "This spelling is uncommon and regional."
+  },
+  {
+    "entry": "molest",
+    "candidate": "chivvy",
+    "reason": "This spelling is uncommon and regional."
+  },
+  {
+    "entry": "molest",
+    "candidate": "chivy",
+    "reason": "This spelling is uncommon and regional."
+  },
+  {
+    "entry": "molest",
+    "candidate": "harry",
+    "reason": "Harry is literary or less common and does not improve the learner entry."
+  },
+  {
+    "entry": "molest",
+    "candidate": "provoke",
+    "reason": "Provoke means cause a reaction, not continually annoy."
+  },
+  {
+    "entry": "molybdenum",
+    "candidate": "atomic number 42",
+    "reason": "This is a descriptive fact, not a synonym for the element name."
+  },
+  {
+    "entry": "money-box",
+    "candidate": "bank",
+    "reason": "Bank usually means a financial institution, not a home money container."
+  },
+  {
+    "entry": "monosaccharide",
+    "candidate": "monosaccharose",
+    "reason": "Monosaccharose is uncommon and adds little value for learners."
+  },
+  {
+    "entry": "round2583-monumental-figurative",
+    "candidate": "monolithic",
+    "reason": "Monolithic implies a single massive structure, not simply imposing size."
+  },
+  {
+    "entry": "mordacious",
+    "candidate": "nipping",
+    "reason": "Nipping usually describes a physical biting or stinging sensation, not mordant language."
+  },
+  {
+    "entry": "mordant",
+    "candidate": "vitriolic",
+    "reason": "Vitriolic usually describes harsh speech or criticism, not chemical corrosion."
+  },
+  {
+    "entry": "more-or-less",
+    "candidate": "some",
+    "reason": "Some is indefinite but does not necessarily mean close to the correct quantity."
+  },
+  {
+    "entry": "morose",
+    "candidate": "dark",
+    "reason": "Dark is too broad and does not reliably mean ill-humored."
+  },
+  {
+    "entry": "morose",
+    "candidate": "glowering",
+    "reason": "Glowering specifically means staring angrily, not being morose generally."
+  },
+  {
+    "entry": "morose",
+    "candidate": "saturnine",
+    "reason": "Saturnine is uncommon and adds little value for learners."
+  },
+  {
+    "entry": "munificent",
+    "candidate": "too-generous",
+    "reason": "Too-generous is not a natural lexical synonym and implies excessive generosity."
+  },
+  {
+    "entry": "murder",
+    "candidate": "bump off",
+    "reason": "Bump off is slang and informal."
+  },
+  {
+    "entry": "murder",
+    "candidate": "hit",
+    "reason": "Hit is slang and ambiguous."
+  },
+  {
+    "entry": "murder",
+    "candidate": "off",
+    "reason": "Off alone is ambiguous and depends on a slang phrasal construction."
+  },
+  {
+    "entry": "murder",
+    "candidate": "polish off",
+    "reason": "Polish off usually means finish something and is ambiguous."
+  },
+  {
+    "entry": "murder",
+    "candidate": "remove",
+    "reason": "Remove is a euphemism and does not clearly mean murder."
+  },
+  {
+    "entry": "round2611-murder-verb",
+    "candidate": "bump off",
+    "reason": "Bump off is slang and informal."
+  },
+  {
+    "entry": "round2611-murder-verb",
+    "candidate": "hit",
+    "reason": "Hit is slang and ambiguous."
+  },
+  {
+    "entry": "round2611-murder-verb",
+    "candidate": "off",
+    "reason": "Off alone is ambiguous and depends on a slang phrasal construction."
+  },
+  {
+    "entry": "round2611-murder-verb",
+    "candidate": "polish off",
+    "reason": "Polish off usually means finish something and is ambiguous."
+  },
+  {
+    "entry": "round2611-murder-verb",
+    "candidate": "remove",
+    "reason": "Remove is a euphemism and does not clearly mean murder."
+  },
+  {
+    "entry": "round2619-myriad-adjective",
+    "candidate": "infinite",
+    "reason": "Infinite means without any limit and is stronger than merely too numerous to count."
+  },
+  {
+    "entry": "round2619-myriad-adjective",
+    "candidate": "innumerous",
+    "reason": "Innumerous is uncommon and adds little value for learners."
+  },
+  {
+    "entry": "round2619-myriad-adjective",
+    "candidate": "uncounted",
+    "reason": "Uncounted means not counted, not necessarily too numerous to count."
+  },
+  {
+    "entry": "round2619-myriad-adjective",
+    "candidate": "unnumberable",
+    "reason": "Unnumberable is uncommon; numberless and unnumbered are clearer."
+  },
+  {
+    "entry": "round2619-myriad-adjective",
+    "candidate": "unnumerable",
+    "reason": "Unnumerable is uncommon; numberless and unnumbered are clearer."
+  },
+  {
+    "entry": "mystery",
+    "candidate": "secret",
+    "reason": "A secret is hidden information, not necessarily something that baffles understanding."
+  },
+  {
+    "entry": "mystify",
+    "candidate": "beat",
+    "reason": "Beat is slang and context-dependent in this sense."
+  },
+  {
+    "entry": "mystify",
+    "candidate": "get",
+    "reason": "Get is too broad and does not reliably mean mystify."
+  },
+  {
+    "entry": "mystify",
+    "candidate": "gravel",
+    "reason": "Gravel is uncommon in this sense."
+  },
+  {
+    "entry": "mystify",
+    "candidate": "pose",
+    "reason": "Pose means present a problem, not necessarily mystify someone."
+  },
+  {
+    "entry": "mystify",
+    "candidate": "stick",
+    "reason": "Stick is ambiguous and depends on a phrasal construction."
+  },
+  {
+    "entry": "narghile",
+    "candidate": "calean",
+    "reason": "Calean is an obscure variant and adds little learner value."
+  },
+  {
+    "entry": "narghile",
+    "candidate": "chicha",
+    "reason": "Chicha is ambiguous and commonly names a drink in Spanish-speaking regions."
+  },
+  {
+    "entry": "narrative",
+    "candidate": "narration",
+    "reason": "Narration is a process or act of telling; it is less directly interchangeable with narrative in all uses."
+  },
+  {
+    "entry": "narrow",
+    "candidate": "constringe",
+    "reason": "Constringe is a rare technical verb and is not a useful everyday synonym."
+  },
+  {
+    "entry": "nation-2",
+    "candidate": "land",
+    "reason": "Land means territory and does not necessarily mean a politically organized people."
+  },
+  {
+    "entry": "round2632-naughty-suggestive",
+    "candidate": "gamey",
+    "reason": "Gamey is uncommon in this meaning."
+  },
+  {
+    "entry": "round2632-naughty-suggestive",
+    "candidate": "gamy",
+    "reason": "Gamy is uncommon in this meaning."
+  },
+  {
+    "entry": "round2632-naughty-suggestive",
+    "candidate": "juicy",
+    "reason": "Juicy is broad and does not reliably mean sexually suggestive."
+  },
+  {
+    "entry": "nauseous",
+    "candidate": "noisome",
+    "reason": "Noisome is old-fashioned and uncommon."
+  },
+  {
+    "entry": "nauseous",
+    "candidate": "offensive",
+    "reason": "Offensive is broader and does not necessarily cause nausea."
+  },
+  {
+    "entry": "nauseous",
+    "candidate": "vile",
+    "reason": "Vile means morally bad or disgusting more broadly, not specifically nausea-causing."
+  },
+  {
+    "entry": "nauseous-2",
+    "candidate": "noisome",
+    "reason": "Noisome is old-fashioned and uncommon."
+  },
+  {
+    "entry": "nauseous-2",
+    "candidate": "offensive",
+    "reason": "Offensive is broader and does not necessarily cause nausea."
+  },
+  {
+    "entry": "nauseous-2",
+    "candidate": "queasy",
+    "reason": "Queasy describes feeling nausea, rather than causing it."
+  },
+  {
+    "entry": "nauseous-2",
+    "candidate": "vile",
+    "reason": "Vile means morally bad or disgusting more broadly, not specifically nausea-causing."
+  },
+  {
+    "entry": "round2634-near-approach",
+    "candidate": "come on",
+    "reason": "Come on is ambiguous and depends on a phrasal context."
+  },
+  {
+    "entry": "round2634-near-approach",
+    "candidate": "go up",
+    "reason": "Go up is direction-specific and does not generally mean move towards."
+  },
+  {
+    "entry": "necromancer",
+    "candidate": "thaumaturge",
+    "reason": "Thaumaturge is rare and adds little value for learners."
+  },
+  {
+    "entry": "necromancer",
+    "candidate": "thaumaturgist",
+    "reason": "Thaumaturgist is rare and adds little value for learners."
+  },
+  {
+    "entry": "necrophilia",
+    "candidate": "necromania",
+    "reason": "Necromania is an uncommon technical variant."
+  },
+  {
+    "entry": "necropolis",
+    "candidate": "memorial park",
+    "reason": "A memorial park is a particular landscaped cemetery, not a general synonym for necropolis."
+  },
+  {
+    "entry": "negligence",
+    "candidate": "nonperformance",
+    "reason": "Nonperformance is failure to perform an obligation and is not a general synonym for negligence."
+  },
+  {
+    "entry": "neodymium",
+    "candidate": "atomic number 60",
+    "reason": "This is a descriptive fact, not a synonym for the element name."
+  },
+  {
+    "entry": "neptunium",
+    "candidate": "atomic number 93",
+    "reason": "This is a descriptive fact, not a synonym for the element name."
+  },
+  {
+    "entry": "net",
+    "candidate": "meshing",
+    "reason": "Meshing names the act or process of forming a mesh, not the fabric itself."
+  },
+  {
+    "entry": "dent-10",
+    "candidate": "snick",
+    "reason": "Snick is uncommon and adds little value for learners."
+  },
+  {
+    "entry": "nimbleness",
+    "candidate": "legerity",
+    "reason": "Legerity is rare and formal."
+  },
+  {
+    "entry": "nimbleness",
+    "candidate": "lightsomeness",
+    "reason": "Lightsomeness is uncommon and not a clear everyday synonym."
+  },
+  {
+    "entry": "round2657-nimbus-halo",
+    "candidate": "gloriole",
+    "reason": "Gloriole is an uncommon technical or art-history term."
+  },
+  {
+    "entry": "nipple",
+    "candidate": "mamilla",
+    "reason": "Mamilla is a misspelling; mammilla is the established variant."
+  },
+  {
+    "entry": "nipple",
+    "candidate": "tit",
+    "reason": "Tit is vulgar and informal, not a neutral synonym for learners."
+  },
+  {
+    "entry": "niobium",
+    "candidate": "atomic number 41",
+    "reason": "This is a descriptive fact, not a synonym for the element name."
+  },
+  {
+    "entry": "nobelium",
+    "candidate": "atomic number 102",
+    "reason": "This is a descriptive fact, not a synonym for the element name."
+  },
+  {
+    "entry": "nomenclature",
+    "candidate": "language",
+    "reason": "Language is broader and does not specifically mean a naming system for a discipline."
+  },
+  {
+    "entry": "nonpayment",
+    "candidate": "nonremittal",
+    "reason": "Nonremittal is uncommon and formal, with little value for general learners."
+  },
+  {
+    "entry": "Gummy-sticky-or-gum-like",
+    "candidate": "mucilaginous",
+    "reason": "Mucilaginous is a technical and uncommon descriptor."
+  },
+  {
+    "entry": "Gummy-sticky-or-gum-like",
+    "candidate": "viscid",
+    "reason": "Viscid is uncommon and formal."
+  },
+  {
+    "entry": "Complimentary-given-free",
+    "candidate": "gratuitous",
+    "reason": "Gratuitous is ambiguous and often means unnecessary or uncalled-for."
+  },
+  {
+    "entry": "complimentary-given-free-as-courtesy-1277",
+    "candidate": "gratuitous",
+    "reason": "Gratuitous is ambiguous and often means unnecessary or uncalled-for."
+  },
+  {
+    "entry": "Mortality-rate-of-deaths",
+    "candidate": "deathrate",
+    "reason": "Deathrate as one word is an uncommon spelling."
+  },
+  {
+    "entry": "Mortality-rate-of-deaths",
+    "candidate": "fatality rate",
+    "reason": "Fatality rate usually refers to deaths from a specific event or disease."
+  },
+  {
+    "entry": "Cloaca-sewer-channel",
+    "candidate": "sewerage",
+    "reason": "Sewerage is the system for carrying sewage, not an individual waste pipe."
+  },
+  {
+    "entry": "nimbus-1495-2",
+    "candidate": "gloriole",
+    "reason": "Gloriole is an uncommon technical or art-history term."
+  },
+  {
+    "entry": "nucleus-cell",
+    "candidate": "karyon",
+    "reason": "Karyon is a rare scientific term with little value for general learners."
+  },
+  {
+    "entry": "nullify",
+    "candidate": "avoid",
+    "reason": "Avoid is ambiguous and usually means keep away from, not declare invalid."
+  },
+  {
+    "entry": "round2674-nucleus-cell",
+    "candidate": "karyon",
+    "reason": "Karyon is a rare scientific term with little value for general learners."
+  },
+  {
+    "entry": "objector",
+    "candidate": "contestant",
+    "reason": "A contestant competes in an event and does not necessarily dissent from a policy."
+  },
+  {
+    "entry": "obnubilate",
+    "candidate": "becloud",
+    "reason": "Becloud is uncommon and formal."
+  },
+  {
+    "entry": "obnubilate",
+    "candidate": "befog",
+    "reason": "Befog is uncommon and adds little learner value."
+  },
+  {
+    "entry": "obscenity",
+    "candidate": "salacity",
+    "reason": "Salacity is uncommon and formal."
+  },
+  {
+    "entry": "royal",
+    "candidate": "purple",
+    "reason": "Purple is a metaphor for royalty in some phrases, but does not generally mean royal."
+  },
+  {
+    "entry": "rubidium",
+    "candidate": "atomic number 37",
+    "reason": "This is a descriptive fact, not a synonym for the element name."
+  },
+  {
+    "entry": "ruffian",
+    "candidate": "yobo",
+    "reason": "Yobo is an uncommon spelling variant with little learner value."
+  },
+  {
+    "entry": "ruling",
+    "candidate": "regnant",
+    "reason": "Regnant is rare and formal."
+  },
+  {
+    "entry": "ruminate",
+    "candidate": "excogitate",
+    "reason": "Excogitate is rare and formal."
+  },
+  {
+    "entry": "ruminate",
+    "candidate": "speculate",
+    "reason": "Speculate means form a theory or conjecture, not simply reflect deeply."
+  },
+  {
+    "entry": "rumination",
+    "candidate": "reflexion",
+    "reason": "Reflexion is an uncommon spelling; reflection is the standard form."
+  },
+  {
+    "entry": "rump",
+    "candidate": "arse",
+    "reason": "Arse is vulgar and informal."
+  },
+  {
+    "entry": "rump",
+    "candidate": "ass",
+    "reason": "Ass is vulgar and ambiguous."
+  },
+  {
+    "entry": "rump",
+    "candidate": "bum",
+    "reason": "Bum is regional slang and less neutral than the existing headword."
+  },
+  {
+    "entry": "rump",
+    "candidate": "buns",
+    "reason": "Buns is informal slang."
+  },
+  {
+    "entry": "rump",
+    "candidate": "can",
+    "reason": "Can is ambiguous and slang."
+  },
+  {
+    "entry": "rump",
+    "candidate": "derriere",
+    "reason": "Derriere is a marked euphemism and spelling variant."
+  },
+  {
+    "entry": "rump",
+    "candidate": "fanny",
+    "reason": "Fanny has strongly different regional meanings and can be vulgar."
+  },
+  {
+    "entry": "rump",
+    "candidate": "fundament",
+    "reason": "Fundament is formal and uncommon."
+  },
+  {
+    "entry": "rump",
+    "candidate": "hind end",
+    "reason": "Hind end is less common than the accepted neutral alternatives."
+  },
+  {
+    "entry": "rump",
+    "candidate": "keister",
+    "reason": "Keister is regional slang."
+  },
+  {
+    "entry": "rump",
+    "candidate": "nates",
+    "reason": "Nates is a rare anatomical term."
+  },
+  {
+    "entry": "rump",
+    "candidate": "prat",
+    "reason": "Prat is British slang and can mean a foolish person."
+  },
+  {
+    "entry": "rump",
+    "candidate": "stern",
+    "reason": "Stern is chiefly used for an animal or ship in this sense."
+  },
+  {
+    "entry": "rump",
+    "candidate": "tail",
+    "reason": "Tail is ambiguous and not a usual human-body synonym."
+  },
+  {
+    "entry": "rump",
+    "candidate": "tail end",
+    "reason": "Tail end is ambiguous and not a usual human-body synonym."
+  },
+  {
+    "entry": "rump",
+    "candidate": "tooshie",
+    "reason": "Tooshie is childish and informal."
+  },
+  {
+    "entry": "rump",
+    "candidate": "tush",
+    "reason": "Tush is informal slang."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "arse",
+    "reason": "Arse is vulgar and informal."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "ass",
+    "reason": "Ass is vulgar and ambiguous."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "bum",
+    "reason": "Bum is regional slang and less neutral than the existing headword."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "buns",
+    "reason": "Buns is informal slang."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "can",
+    "reason": "Can is ambiguous and slang."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "derriere",
+    "reason": "Derriere is a marked euphemism and spelling variant."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "fanny",
+    "reason": "Fanny has strongly different regional meanings and can be vulgar."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "fundament",
+    "reason": "Fundament is formal and uncommon."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "keister",
+    "reason": "Keister is regional slang."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "nates",
+    "reason": "Nates is a rare anatomical term."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "prat",
+    "reason": "Prat is British slang and can mean a foolish person."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "stern",
+    "reason": "Stern is chiefly used for an animal or ship in this sense."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "tail",
+    "reason": "Tail is ambiguous and not a usual human-body synonym."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "tail end",
+    "reason": "Tail end is ambiguous and not a usual human-body synonym."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "tooshie",
+    "reason": "Tooshie is childish and informal."
+  },
+  {
+    "entry": "rump-2",
+    "candidate": "tush",
+    "reason": "Tush is informal slang."
+  },
+  {
+    "entry": "rush-4",
+    "candidate": "festinate",
+    "reason": "Festinate is rare and formal."
+  },
+  {
+    "entry": "ruthenium",
+    "candidate": "atomic number 44",
+    "reason": "This is a descriptive fact, not a synonym for the element name."
+  },
+  {
+    "entry": "rutherfordium",
+    "candidate": "atomic number 104",
+    "reason": "This is a descriptive fact, not a synonym for the element name."
+  },
+  {
+    "entry": "rutherfordium",
+    "candidate": "Unq",
+    "reason": "Unq is a temporary symbol, not a lexical synonym."
+  },
+  {
+    "entry": "sanctimonious-2",
+    "candidate": "pietistic",
+    "reason": "Pietistic describes strong religious devotion and does not necessarily imply hypocrisy."
+  },
+  {
+    "entry": "sanctimonious-2",
+    "candidate": "pietistical",
+    "reason": "Pietistical describes strong religious devotion and does not necessarily imply hypocrisy."
+  },
+  {
+    "entry": "sanctimonious",
+    "candidate": "pietistic",
+    "reason": "Pietistic describes strong religious devotion and does not necessarily imply hypocrisy."
+  },
+  {
+    "entry": "sanctimonious",
+    "candidate": "pietistical",
+    "reason": "Pietistical describes strong religious devotion and does not necessarily imply hypocrisy."
+  },
+  {
+    "entry": "sanskrit",
+    "candidate": "Sanskritic language",
+    "reason": "This is a descriptive phrase, not a separate lexical synonym."
+  },
+  {
+    "entry": "sarcasm",
+    "candidate": "satire",
+    "reason": "Satire is a broader literary mode and does not always mean a caustic remark."
+  },
+  {
+    "entry": "savage",
+    "candidate": "fell",
+    "reason": "Fell is archaic and uncommon in this sense."
+  },
+  {
+    "entry": "savage",
+    "candidate": "roughshod",
+    "reason": "Roughshod is used in a specific phrase and is not a general synonym."
+  },
+  {
+    "entry": "scab",
+    "candidate": "rat",
+    "reason": "Rat is ambiguous and informal; it does not clearly identify a strikebreaker."
+  },
+  {
+    "entry": "scallywag",
+    "candidate": "monkey",
+    "reason": "Monkey usually names an animal and is not a clear general synonym for scallywag."
+  },
+  {
+    "entry": "scam-2",
+    "candidate": "bunco",
+    "reason": "Bunco is uncommon and regional."
+  },
+  {
+    "entry": "scam-2",
+    "candidate": "goldbrick",
+    "reason": "Goldbrick is dated slang."
+  },
+  {
+    "entry": "scam-2",
+    "candidate": "hornswoggle",
+    "reason": "Hornswoggle is informal and regional."
+  },
+  {
+    "entry": "scam-2",
+    "candidate": "mulct",
+    "reason": "Mulct is rare and formal."
+  },
+  {
+    "entry": "scam-2",
+    "candidate": "nobble",
+    "reason": "Nobble is regional and uncommon."
+  },
+  {
+    "entry": "scam-2",
+    "candidate": "rook",
+    "reason": "Rook is dated slang in this sense."
+  },
+  {
+    "entry": "scandium",
+    "candidate": "atomic number 21",
+    "reason": "This is a descriptive fact, not a synonym for the element name."
+  },
+  {
+    "entry": "scintillate",
+    "candidate": "coruscate",
+    "reason": "Coruscate is rare and formal."
+  },
+  {
+    "entry": "scold",
+    "candidate": "call down",
+    "reason": "Call down is uncommon and old-fashioned in this sense."
+  },
+  {
+    "entry": "scold",
+    "candidate": "call on the carpet",
+    "reason": "This is an idiom and less direct than the accepted alternatives."
+  },
+  {
+    "entry": "scold",
+    "candidate": "chew up",
+    "reason": "Chew up is less common and not a clear general substitute."
+  },
+  {
+    "entry": "scold",
+    "candidate": "have words",
+    "reason": "Have words means argue and does not necessarily mean scold."
+  },
+  {
+    "entry": "scold",
+    "candidate": "jaw",
+    "reason": "Jaw is regional slang."
+  },
+  {
+    "entry": "scold",
+    "candidate": "lambast",
+    "reason": "Lambast is uncommon and formal."
+  },
+  {
+    "entry": "scold",
+    "candidate": "lambaste",
+    "reason": "Lambaste is uncommon and formal."
+  },
+  {
+    "entry": "scold",
+    "candidate": "rag",
+    "reason": "Rag usually means tease, not censure severely."
+  },
+  {
+    "entry": "scold",
+    "candidate": "remonstrate",
+    "reason": "Remonstrate means protest or argue, not necessarily reprimand."
+  },
+  {
+    "entry": "scold",
+    "candidate": "trounce",
+    "reason": "Trounce usually means defeat or beat decisively."
+  },
+  {
+    "entry": "scold-3",
+    "candidate": "call down",
+    "reason": "Call down is uncommon and old-fashioned in this sense."
+  },
+  {
+    "entry": "scold-3",
+    "candidate": "call on the carpet",
+    "reason": "This is an idiom and less direct than the accepted alternatives."
+  },
+  {
+    "entry": "scold-3",
+    "candidate": "chew up",
+    "reason": "Chew up is less common and not a clear general substitute."
+  },
+  {
+    "entry": "scold-3",
+    "candidate": "have words",
+    "reason": "Have words means argue and does not necessarily mean scold."
+  },
+  {
+    "entry": "scold-3",
+    "candidate": "jaw",
+    "reason": "Jaw is regional slang."
+  },
+  {
+    "entry": "scold-3",
+    "candidate": "lambast",
+    "reason": "Lambast is uncommon and formal."
+  },
+  {
+    "entry": "scold-3",
+    "candidate": "lambaste",
+    "reason": "Lambaste is uncommon and formal."
+  },
+  {
+    "entry": "scold-3",
+    "candidate": "rag",
+    "reason": "Rag usually means tease, not censure severely."
+  },
+  {
+    "entry": "scold-3",
+    "candidate": "remonstrate",
+    "reason": "Remonstrate means protest or argue, not necessarily reprimand."
+  },
+  {
+    "entry": "scold-3",
+    "candidate": "trounce",
+    "reason": "Trounce usually means defeat or beat decisively."
+  },
+  {
+    "entry": "scotch",
+    "candidate": "baffle",
+    "reason": "Baffle means confuse or puzzle, not prevent a plan."
+  },
+  {
+    "entry": "scotch",
+    "candidate": "bilk",
+    "reason": "Bilk means cheat or defraud, not prevent a plan."
+  },
+  {
+    "entry": "scotch",
+    "candidate": "queer",
+    "reason": "Queer is old-fashioned in this verb sense."
+  },
+  {
+    "entry": "scratch-draw-lines-on-a-surface",
+    "candidate": "cacography",
+    "reason": "Cacography is a rare technical word for bad handwriting."
   }
 ]

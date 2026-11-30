@@ -1343,9 +1343,9 @@
     "entry": "alcorque",
     "remove": [],
     "set": {
+      "definition": "Hoyo que se hace alrededor del pie de una planta o árbol para retener el agua de riego.",
       "synonyms": [
-        "hoyo de riego",
-        "chanclo de corcho (acepción antigua)"
+        "hoyo de riego"
       ]
     }
   },
@@ -57877,24 +57877,35 @@
     "entry": "hipoteca-inversa",
     "remove": [],
     "set": {
-      "definition": "Préstamo que permite recibir dinero usando la vivienda como garantía. El propietario suele seguir viviendo allí."
+      "definition": "Préstamo para personas mayores que usan su casa como respaldo. Reciben dinero y pueden seguir viviendo allí.",
+      "synonyms": [
+        "préstamo para mayores con su casa como respaldo"
+      ],
+      "example": {
+        "word": "hipoteca inversa",
+        "text": "Carmen pidió una hipoteca inversa para recibir dinero sin vender su casa."
+      },
+      "exampleSynonym": {
+        "word": "préstamo para mayores con su casa como respaldo",
+        "text": "Carmen pidió un préstamo para mayores con su casa como respaldo."
+      }
     }
   },
   {
     "entry": "hipotecar",
     "remove": [],
     "set": {
-      "definition": "Usar una propiedad como garantía para asegurar una deuda.",
+      "definition": "Poner una casa como respaldo para pedir dinero al banco.",
       "synonyms": [
-        "dar un inmueble en garantía"
+        "usar una casa como respaldo para pedir dinero"
       ],
       "example": {
-        "word": "hipotecar",
-        "text": "El negocio decidió hipotecar un inmueble."
+        "word": "hipotecar la casa",
+        "text": "Ana hipotecó su casa para pedir dinero al banco."
       },
       "exampleSynonym": {
-        "word": "gravar un inmueble con una hipoteca",
-        "text": "El banco puede gravar un inmueble con una hipoteca."
+        "word": "usar una casa como respaldo para pedir dinero",
+        "text": "Ana usó su casa como respaldo para pedir dinero al banco."
       }
     }
   },
@@ -271467,6 +271478,153 @@
       "exampleSynonym": {
         "word": "de dependencia entre oraciones",
         "text": "La relación de dependencia entre oraciones muestra cómo una oración se une a otra."
+      }
+    }
+  },
+  {
+    "entry": "alcahuetear",
+    "remove": [
+      "alcahuetar"
+    ]
+  },
+  {
+    "entry": "alcahueteria",
+    "remove": [
+      "alcahotería"
+    ]
+  },
+  {
+    "entry": "alcanzable",
+    "remove": [
+      "alcanzadizo"
+    ]
+  },
+  {
+    "entry": "alcoholera",
+    "remove": [],
+    "set": {
+      "definition": "Fábrica donde se produce alcohol.",
+      "synonyms": [
+        "fábrica de alcohol"
+      ]
+    }
+  },
+  {
+    "entry": "alcoholero",
+    "remove": [],
+    "set": {
+      "definition": "Adjetivo: perteneciente o relativo a la producción y al comercio del alcohol. Como sustantivo femenino, fábrica donde se produce alcohol.",
+      "synonyms": [
+        "relativo a la industria del alcohol",
+        "fábrica de alcohol"
+      ]
+    }
+  },
+  {
+    "entry": "hipotaxis",
+    "remove": [],
+    "set": {
+      "definition": "Relación entre oraciones: una depende de otra.",
+      "synonyms": [
+        "dependencia entre oraciones"
+      ],
+      "example": {
+        "word": "hipotaxis",
+        "text": "En «Vine porque me llamaste» hay hipotaxis."
+      },
+      "exampleSynonym": {
+        "word": "dependencia entre oraciones",
+        "text": "En «Vine porque me llamaste» hay dependencia entre oraciones."
+      }
+    }
+  },
+  {
+    "entry": "hipoteca",
+    "remove": [],
+    "set": {
+      "definition": "Préstamo que usa una casa como respaldo. Lo devuelves poco a poco.",
+      "synonyms": [
+        "préstamo para la vivienda"
+      ],
+      "example": {
+        "word": "hipoteca",
+        "text": "Pagamos la hipoteca cada mes."
+      },
+      "exampleSynonym": {
+        "word": "préstamo para la vivienda",
+        "text": "Pagamos el préstamo para la vivienda cada mes."
+      }
+    }
+  },
+  {
+    "entry": "hipoteca-a-tipo-fijo",
+    "remove": [],
+    "set": {
+      "definition": "Préstamo para una casa con intereses que no cambian. La cuota se mantiene igual cada mes.",
+      "synonyms": [
+        "préstamo con la misma cuota cada mes"
+      ],
+      "example": {
+        "word": "hipoteca a tipo fijo",
+        "text": "Marta eligió una hipoteca fija para pagar igual cada mes."
+      },
+      "exampleSynonym": {
+        "word": "préstamo con la misma cuota cada mes",
+        "text": "Marta eligió un préstamo con la misma cuota cada mes."
+      }
+    }
+  },
+  {
+    "entry": "hipoteca-a-tipo-variable",
+    "remove": [],
+    "set": {
+      "definition": "Préstamo para una casa con intereses que pueden cambiar. La cuota puede subir o bajar.",
+      "synonyms": [
+        "préstamo con intereses variables"
+      ],
+      "example": {
+        "word": "hipoteca a tipo variable",
+        "text": "Este año subió la cuota de su hipoteca a tipo variable."
+      },
+      "exampleSynonym": {
+        "word": "préstamo con intereses variables",
+        "text": "Este año subió la cuota del préstamo con intereses variables."
+      }
+    }
+  },
+  {
+    "entry": "hipotecario",
+    "remove": [],
+    "set": {
+      "definition": "Se dice de un préstamo que usa una casa como respaldo.",
+      "synonyms": [
+        "que usa una casa como respaldo"
+      ],
+      "example": {
+        "word": "hipotecario",
+        "text": "El banco ofreció un préstamo hipotecario."
+      },
+      "exampleSynonym": {
+        "word": "que usa una casa como garantía",
+        "text": "El banco ofreció un préstamo que usa una casa como garantía."
+      }
+    }
+  },
+  {
+    "entry": "hipotenso",
+    "remove": [],
+    "set": {
+      "definition": "Que tiene la presión de la sangre más baja de lo normal.",
+      "synonyms": [
+        "con la presión de la sangre baja"
+      ],
+      "example": {
+        "word": "hipotenso",
+        "text": "El médico dijo que Luis estaba hipotenso."
+      },
+      "exampleSynonym": {
+        "word": "con la presión de la sangre baja",
+        "text": "El médico dijo que Luis tenía la presión de la sangre baja."
       }
     }
   }

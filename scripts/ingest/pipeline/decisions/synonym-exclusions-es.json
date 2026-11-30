@@ -733,5 +733,1950 @@
     "entry": "capar",
     "candidate": "mutilar",
     "reason": "Emascular y esterilizar describen procedimientos más específicos; mutilar es más amplio y no expresa por sí solo castrar."
+  },
+  {
+    "entry": "capitalizar",
+    "candidate": "lucrar",
+    "reason": "Lucrar significa obtener beneficio; no equivale a aumentar capital ni a aprovechar una situación en todos los sentidos de capitalizar."
+  },
+  {
+    "entry": "carcamal",
+    "candidate": "antigualla",
+    "reason": "Antigualla se aplica a cosas anticuadas; matusalén es una alusión hiperbólica y viejo es demasiado general; ninguno conserva por sí solo el sentido despectivo de persona muy vieja."
+  },
+  {
+    "entry": "carcamal",
+    "candidate": "matusalén",
+    "reason": "Antigualla se aplica a cosas anticuadas; matusalén es una alusión hiperbólica y viejo es demasiado general; ninguno conserva por sí solo el sentido despectivo de persona muy vieja."
+  },
+  {
+    "entry": "carcamal",
+    "candidate": "veterano",
+    "reason": "Antigualla se aplica a cosas anticuadas; matusalén es una alusión hiperbólica y viejo es demasiado general; ninguno conserva por sí solo el sentido despectivo de persona muy vieja."
+  },
+  {
+    "entry": "carcamal",
+    "candidate": "viejo",
+    "reason": "Antigualla se aplica a cosas anticuadas; matusalén es una alusión hiperbólica y viejo es demasiado general; ninguno conserva por sí solo el sentido despectivo de persona muy vieja."
+  },
+  {
+    "entry": "carcomer",
+    "candidate": "amargar",
+    "reason": "Amargar significa causar disgusto y supurar expulsar líquido; no expresan roer o consumir poco a poco."
+  },
+  {
+    "entry": "carcomer",
+    "candidate": "supurar",
+    "reason": "Amargar significa causar disgusto y supurar expulsar líquido; no expresan roer o consumir poco a poco."
+  },
+  {
+    "entry": "carecer",
+    "candidate": "fallir",
+    "reason": "Fallir es una forma arcaica o rara y no es una alternativa actual clara para no tener algo."
+  },
+  {
+    "entry": "castrar",
+    "candidate": "mutilar",
+    "reason": "Mutilar es más amplio y no identifica la extirpación o inutilización de órganos reproductores."
+  },
+  {
+    "entry": "cautivador",
+    "candidate": "bello",
+    "reason": "Bello, bonito, hermoso y precioso describen belleza; cautivador también se aplica a lo que atrae la atención o despierta admiración sin ser bello."
+  },
+  {
+    "entry": "cautivador",
+    "candidate": "bonito",
+    "reason": "Bello, bonito, hermoso y precioso describen belleza; cautivador también se aplica a lo que atrae la atención o despierta admiración sin ser bello."
+  },
+  {
+    "entry": "cautivador",
+    "candidate": "hermoso",
+    "reason": "Bello, bonito, hermoso y precioso describen belleza; cautivador también se aplica a lo que atrae la atención o despierta admiración sin ser bello."
+  },
+  {
+    "entry": "cautivador",
+    "candidate": "precioso",
+    "reason": "Bello, bonito, hermoso y precioso describen belleza; cautivador también se aplica a lo que atrae la atención o despierta admiración sin ser bello."
+  },
+  {
+    "entry": "cautivar",
+    "candidate": "arrebatar",
+    "reason": "Arrebatar, deleitar, raptar y transportar tienen sentidos propios; embelezar no es la forma normativa de embelesar. Solo encantar coincide en este uso."
+  },
+  {
+    "entry": "cautivar",
+    "candidate": "deleitar",
+    "reason": "Arrebatar, deleitar, raptar y transportar tienen sentidos propios; embelezar no es la forma normativa de embelesar. Solo encantar coincide en este uso."
+  },
+  {
+    "entry": "cautivar",
+    "candidate": "embelezar",
+    "reason": "Arrebatar, deleitar, raptar y transportar tienen sentidos propios; embelezar no es la forma normativa de embelesar. Solo encantar coincide en este uso."
+  },
+  {
+    "entry": "cautivar",
+    "candidate": "raptar",
+    "reason": "Arrebatar, deleitar, raptar y transportar tienen sentidos propios; embelezar no es la forma normativa de embelesar. Solo encantar coincide en este uso."
+  },
+  {
+    "entry": "cautivar",
+    "candidate": "transportar",
+    "reason": "Arrebatar, deleitar, raptar y transportar tienen sentidos propios; embelezar no es la forma normativa de embelesar. Solo encantar coincide en este uso."
+  },
+  {
+    "entry": "certidumbre",
+    "candidate": "aplomo",
+    "reason": "Aplomo es serenidad y autoridad es poder o reconocimiento; no son certeza. Convicción sí coincide."
+  },
+  {
+    "entry": "certidumbre",
+    "candidate": "autoridad",
+    "reason": "Aplomo es serenidad y autoridad es poder o reconocimiento; no son certeza. Convicción sí coincide."
+  },
+  {
+    "entry": "chanclo",
+    "candidate": "almadreña",
+    "reason": "Almadreña, galocha y sabot son tipos de calzado relacionados, no nombres intercambiables del chanclo descrito."
+  },
+  {
+    "entry": "chanclo",
+    "candidate": "galocha",
+    "reason": "Almadreña, galocha y sabot son tipos de calzado relacionados, no nombres intercambiables del chanclo descrito."
+  },
+  {
+    "entry": "chanclo",
+    "candidate": "sabot",
+    "reason": "Almadreña, galocha y sabot son tipos de calzado relacionados, no nombres intercambiables del chanclo descrito."
+  },
+  {
+    "entry": "chirriar",
+    "candidate": "crepitar",
+    "reason": "Crepitar y crujir describen otros tipos de sonido; no conservan el chirrido agudo y desagradable de la ficha."
+  },
+  {
+    "entry": "chirriar",
+    "candidate": "crujir",
+    "reason": "Crepitar y crujir describen otros tipos de sonido; no conservan el chirrido agudo y desagradable de la ficha."
+  },
+  {
+    "entry": "cauce",
+    "candidate": "fondo del río",
+    "reason": "Fondo del río puede referirse al fondo del agua; lecho del río es la equivalencia precisa."
+  },
+  {
+    "entry": "censurar",
+    "candidate": "amonestar",
+    "reason": "Estas propuestas expresan reprimenda, discusión, rechazo, gritos o regaño en situaciones concretas; no sustituyen censurar en sus sentidos generales de juzgar, desaprobar o ejercer censura."
+  },
+  {
+    "entry": "censurar",
+    "candidate": "dar una paliza",
+    "reason": "Estas propuestas expresan reprimenda, discusión, rechazo, gritos o regaño en situaciones concretas; no sustituyen censurar en sus sentidos generales de juzgar, desaprobar o ejercer censura."
+  },
+  {
+    "entry": "censurar",
+    "candidate": "discutir",
+    "reason": "Estas propuestas expresan reprimenda, discusión, rechazo, gritos o regaño en situaciones concretas; no sustituyen censurar en sus sentidos generales de juzgar, desaprobar o ejercer censura."
+  },
+  {
+    "entry": "censurar",
+    "candidate": "echar una reprimenda",
+    "reason": "Estas propuestas expresan reprimenda, discusión, rechazo, gritos o regaño en situaciones concretas; no sustituyen censurar en sus sentidos generales de juzgar, desaprobar o ejercer censura."
+  },
+  {
+    "entry": "censurar",
+    "candidate": "increpar",
+    "reason": "Estas propuestas expresan reprimenda, discusión, rechazo, gritos o regaño en situaciones concretas; no sustituyen censurar en sus sentidos generales de juzgar, desaprobar o ejercer censura."
+  },
+  {
+    "entry": "censurar",
+    "candidate": "llamar la atención",
+    "reason": "Estas propuestas expresan reprimenda, discusión, rechazo, gritos o regaño en situaciones concretas; no sustituyen censurar en sus sentidos generales de juzgar, desaprobar o ejercer censura."
+  },
+  {
+    "entry": "censurar",
+    "candidate": "poner verde",
+    "reason": "Estas propuestas expresan reprimenda, discusión, rechazo, gritos o regaño en situaciones concretas; no sustituyen censurar en sus sentidos generales de juzgar, desaprobar o ejercer censura."
+  },
+  {
+    "entry": "censurar",
+    "candidate": "rechazar",
+    "reason": "Estas propuestas expresan reprimenda, discusión, rechazo, gritos o regaño en situaciones concretas; no sustituyen censurar en sus sentidos generales de juzgar, desaprobar o ejercer censura."
+  },
+  {
+    "entry": "censurar",
+    "candidate": "reconvenir",
+    "reason": "Estas propuestas expresan reprimenda, discusión, rechazo, gritos o regaño en situaciones concretas; no sustituyen censurar en sus sentidos generales de juzgar, desaprobar o ejercer censura."
+  },
+  {
+    "entry": "censurar",
+    "candidate": "regañar",
+    "reason": "Estas propuestas expresan reprimenda, discusión, rechazo, gritos o regaño en situaciones concretas; no sustituyen censurar en sus sentidos generales de juzgar, desaprobar o ejercer censura."
+  },
+  {
+    "entry": "censurar",
+    "candidate": "reprender a gritos",
+    "reason": "Estas propuestas expresan reprimenda, discusión, rechazo, gritos o regaño en situaciones concretas; no sustituyen censurar en sus sentidos generales de juzgar, desaprobar o ejercer censura."
+  },
+  {
+    "entry": "censurar",
+    "candidate": "tener unas palabras",
+    "reason": "Estas propuestas expresan reprimenda, discusión, rechazo, gritos o regaño en situaciones concretas; no sustituyen censurar en sus sentidos generales de juzgar, desaprobar o ejercer censura."
+  },
+  {
+    "entry": "censurar",
+    "candidate": "vociferar",
+    "reason": "Estas propuestas expresan reprimenda, discusión, rechazo, gritos o regaño en situaciones concretas; no sustituyen censurar en sus sentidos generales de juzgar, desaprobar o ejercer censura."
+  },
+  {
+    "entry": "certamen",
+    "candidate": "campeonato",
+    "reason": "Campeonato es una competición deportiva, contienda una disputa y prueba una evaluación; no equivalen al certamen abierto en general."
+  },
+  {
+    "entry": "certamen",
+    "candidate": "contienda",
+    "reason": "Campeonato es una competición deportiva, contienda una disputa y prueba una evaluación; no equivalen al certamen abierto en general."
+  },
+  {
+    "entry": "certamen",
+    "candidate": "prueba",
+    "reason": "Campeonato es una competición deportiva, contienda una disputa y prueba una evaluación; no equivalen al certamen abierto en general."
+  },
+  {
+    "entry": "cinismo",
+    "candidate": "caradura",
+    "reason": "Caradura designa a una persona descarada; cinismo es una actitud o conducta y no equivale a esa persona."
+  },
+  {
+    "entry": "cerillo",
+    "candidate": "candela",
+    "reason": "Candela significa vela o llama según el uso; no es el fósforo llamado cerillo."
+  },
+  {
+    "entry": "charlador",
+    "candidate": "chismoso",
+    "reason": "La propuesta no es intercambiable con la ficha en la acepción revisada."
+  },
+  {
+    "entry": "chufleta",
+    "candidate": "agudeza",
+    "reason": "Agudeza es ingenio; chiste, idea, ocurrencia y salida pueden ser graciosos pero no designan necesariamente una broma o chanza."
+  },
+  {
+    "entry": "chufleta",
+    "candidate": "chiste",
+    "reason": "Agudeza es ingenio; chiste, idea, ocurrencia y salida pueden ser graciosos pero no designan necesariamente una broma o chanza."
+  },
+  {
+    "entry": "chufleta",
+    "candidate": "idea",
+    "reason": "Agudeza es ingenio; chiste, idea, ocurrencia y salida pueden ser graciosos pero no designan necesariamente una broma o chanza."
+  },
+  {
+    "entry": "chufleta",
+    "candidate": "ocurrencia",
+    "reason": "Agudeza es ingenio; chiste, idea, ocurrencia y salida pueden ser graciosos pero no designan necesariamente una broma o chanza."
+  },
+  {
+    "entry": "chufleta",
+    "candidate": "salida",
+    "reason": "Agudeza es ingenio; chiste, idea, ocurrencia y salida pueden ser graciosos pero no designan necesariamente una broma o chanza."
+  },
+  {
+    "entry": "compensacion",
+    "candidate": "indemnidad",
+    "reason": "Indemnidad es ausencia de daño y restitución es devolver algo; ninguno sustituye la compensación en todos sus sentidos."
+  },
+  {
+    "entry": "compensacion",
+    "candidate": "restitución",
+    "reason": "Indemnidad es ausencia de daño y restitución es devolver algo; ninguno sustituye la compensación en todos sus sentidos."
+  },
+  {
+    "entry": "cobijar",
+    "candidate": "esconder",
+    "reason": "Esconder significa ocultar y no dar refugio o protección."
+  },
+  {
+    "entry": "collado",
+    "candidate": "otero",
+    "reason": "Otero es una elevación o cerro, no un paso bajo entre montañas."
+  },
+  {
+    "entry": "colmar",
+    "candidate": "ocupar",
+    "reason": "Ocupar significa tomar un espacio; no equivale a llenarlo hasta rebosar ni a satisfacer en abundancia."
+  },
+  {
+    "entry": "comercializar",
+    "candidate": "transar",
+    "reason": "Transar significa negociar o hacer una transacción, no preparar un producto para venderlo ni ponerlo en el mercado."
+  },
+  {
+    "entry": "computar",
+    "candidate": "averigüar",
+    "reason": "Averiguar, codificar y deducir son acciones distintas de contar, calcular o tener en cuenta."
+  },
+  {
+    "entry": "computar",
+    "candidate": "codificar",
+    "reason": "Averiguar, codificar y deducir son acciones distintas de contar, calcular o tener en cuenta."
+  },
+  {
+    "entry": "computar",
+    "candidate": "deducir",
+    "reason": "Averiguar, codificar y deducir son acciones distintas de contar, calcular o tener en cuenta."
+  },
+  {
+    "entry": "conejal",
+    "candidate": "colonia de conejos",
+    "reason": "Una colonia de conejos es un grupo de animales, no el lugar donde se crían."
+  },
+  {
+    "entry": "conejar",
+    "candidate": "colonia de conejos",
+    "reason": "Una colonia de conejos es un grupo, no una madriguera o lugar de cría."
+  },
+  {
+    "entry": "conferenciante",
+    "candidate": "interlocutor",
+    "reason": "Interlocutor participa en una conversación; panelista es un tipo de conferenciante y la forma parti está truncada."
+  },
+  {
+    "entry": "conferenciante",
+    "candidate": "panelista",
+    "reason": "Interlocutor participa en una conversación; panelista es un tipo de conferenciante y la forma parti está truncada."
+  },
+  {
+    "entry": "conferenciante",
+    "candidate": "parti",
+    "reason": "Interlocutor participa en una conversación; panelista es un tipo de conferenciante y la forma parti está truncada."
+  },
+  {
+    "entry": "confrontar",
+    "candidate": "afrontar",
+    "reason": "Afrontar y enfrentarse a significan hacer frente a algo; confrontar aquí es poner a dos personas cara a cara."
+  },
+  {
+    "entry": "confrontar",
+    "candidate": "enfrentarse a",
+    "reason": "Afrontar y enfrentarse a significan hacer frente a algo; confrontar aquí es poner a dos personas cara a cara."
+  },
+  {
+    "entry": "comprimir",
+    "candidate": "hacer bultos",
+    "reason": "Hacer bultos es empaquetar o agrupar; no reducir el volumen mediante presión."
+  },
+  {
+    "entry": "cloro-bleach-cleaning-liquid",
+    "candidate": "hipoclorito de sodio",
+    "reason": "Hipoclorito de sodio es el compuesto químico que puede contener el producto, no el nombre intercambiable del líquido comercial."
+  },
+  {
+    "entry": "colonizar-poblar-territorio",
+    "candidate": "asentarse",
+    "reason": "Asentarse es establecerse en un lugar; no expresa la acción transitiva de poblar un territorio."
+  },
+  {
+    "entry": "companero-pareja",
+    "candidate": "novio",
+    "reason": "Novio es una relación afectiva más específica y no cubre todos los sentidos de compañero de vida o pareja."
+  },
+  {
+    "entry": "contravencion",
+    "candidate": "ofensa",
+    "reason": "Ofensa puede ser un insulto o agravio y no siempre una infracción de una norma."
+  },
+  {
+    "entry": "congoja",
+    "candidate": "picor",
+    "reason": "Picor es una sensación de picazón y remordimiento es culpa por una acción; no significan angustia intensa."
+  },
+  {
+    "entry": "congoja",
+    "candidate": "remordimiento",
+    "reason": "Picor es una sensación de picazón y remordimiento es culpa por una acción; no significan angustia intensa."
+  },
+  {
+    "entry": "convencionalismo",
+    "candidate": "formalismo",
+    "reason": "Formalismo es atención a las formas o reglas formales; no equivale a una costumbre aceptada o a una teoría de acuerdos."
+  },
+  {
+    "entry": "correveidile",
+    "candidate": "bocazas",
+    "reason": "Bocazas es quien habla indiscretamente, chivato quien delata y fisgón quien curiosea; ninguno designa necesariamente a quien lleva chismes."
+  },
+  {
+    "entry": "correveidile",
+    "candidate": "chivato",
+    "reason": "Bocazas es quien habla indiscretamente, chivato quien delata y fisgón quien curiosea; ninguno designa necesariamente a quien lleva chismes."
+  },
+  {
+    "entry": "correveidile",
+    "candidate": "fisgón",
+    "reason": "Bocazas es quien habla indiscretamente, chivato quien delata y fisgón quien curiosea; ninguno designa necesariamente a quien lleva chismes."
+  },
+  {
+    "entry": "crepitar",
+    "candidate": "chirriar",
+    "reason": "Chirriar y rechinar describen otros ruidos, no el sonido rápido y repetido de la leña al arder."
+  },
+  {
+    "entry": "crepitar",
+    "candidate": "rechinar",
+    "reason": "Chirriar y rechinar describen otros ruidos, no el sonido rápido y repetido de la leña al arder."
+  },
+  {
+    "entry": "contrincante",
+    "candidate": "competición",
+    "reason": "Competición nombra la actividad, no a la persona que compite."
+  },
+  {
+    "entry": "correspondiente",
+    "candidate": "capaz",
+    "reason": "Capaz significa que alguien tiene capacidad; no que algo sea adecuado para una situación."
+  },
+  {
+    "entry": "corrida",
+    "candidate": "enredo",
+    "reason": "Enredo y escalera son otros conceptos y no sustituyen corrida en los sentidos de la ficha."
+  },
+  {
+    "entry": "corrida",
+    "candidate": "escalera",
+    "reason": "Enredo y escalera son otros conceptos y no sustituyen corrida en los sentidos de la ficha."
+  },
+  {
+    "entry": "creativo",
+    "candidate": "ingenioso",
+    "reason": "Ingenioso destaca la agudeza; creativo destaca la capacidad de crear y no siempre se pueden intercambiar."
+  },
+  {
+    "entry": "crujir",
+    "candidate": "chirriar",
+    "reason": "Chirriar y crepitar describen sonidos diferentes del crujido seco de algo que roza, se aprieta o se quiebra."
+  },
+  {
+    "entry": "crujir",
+    "candidate": "crepitar",
+    "reason": "Chirriar y crepitar describen sonidos diferentes del crujido seco de algo que roza, se aprieta o se quiebra."
+  },
+  {
+    "entry": "constatar",
+    "candidate": "controlar",
+    "reason": "Controlar, examinar e investigar son acciones que pueden preceder a la comprobación, pero no afirman que el hecho haya quedado verificado."
+  },
+  {
+    "entry": "constatar",
+    "candidate": "examinar",
+    "reason": "Controlar, examinar e investigar son acciones que pueden preceder a la comprobación, pero no afirman que el hecho haya quedado verificado."
+  },
+  {
+    "entry": "constatar",
+    "candidate": "investigar",
+    "reason": "Controlar, examinar e investigar son acciones que pueden preceder a la comprobación, pero no afirman que el hecho haya quedado verificado."
+  },
+  {
+    "entry": "contendiente",
+    "candidate": "competición",
+    "reason": "Competición nombra la actividad, no a una persona que compite."
+  },
+  {
+    "entry": "conjurar-4",
+    "candidate": "agitar",
+    "reason": "Agitar, despertar, exponer, invitar y traer no equivalen a invocar o hacer comparecer un espíritu."
+  },
+  {
+    "entry": "conjurar-4",
+    "candidate": "despertar",
+    "reason": "Agitar, despertar, exponer, invitar y traer no equivalen a invocar o hacer comparecer un espíritu."
+  },
+  {
+    "entry": "conjurar-4",
+    "candidate": "exponer",
+    "reason": "Agitar, despertar, exponer, invitar y traer no equivalen a invocar o hacer comparecer un espíritu."
+  },
+  {
+    "entry": "conjurar-4",
+    "candidate": "invitar",
+    "reason": "Agitar, despertar, exponer, invitar y traer no equivalen a invocar o hacer comparecer un espíritu."
+  },
+  {
+    "entry": "conjurar-4",
+    "candidate": "traer",
+    "reason": "Agitar, despertar, exponer, invitar y traer no equivalen a invocar o hacer comparecer un espíritu."
+  },
+  {
+    "entry": "corregir-moderar-actividad",
+    "candidate": "castigar",
+    "reason": "Castigar es imponer una sanción y no moderar la intensidad."
+  },
+  {
+    "entry": "cuartilla",
+    "candidate": "folio",
+    "reason": "Folio, hoja y pliego son formatos o unidades de papel distintos; ninguno es la medida de un cuarto de pliego en todos los sentidos de cuartilla."
+  },
+  {
+    "entry": "cuartilla",
+    "candidate": "hoja",
+    "reason": "Folio, hoja y pliego son formatos o unidades de papel distintos; ninguno es la medida de un cuarto de pliego en todos los sentidos de cuartilla."
+  },
+  {
+    "entry": "cuartilla",
+    "candidate": "pliego",
+    "reason": "Folio, hoja y pliego son formatos o unidades de papel distintos; ninguno es la medida de un cuarto de pliego en todos los sentidos de cuartilla."
+  },
+  {
+    "entry": "cuchillada",
+    "candidate": "tajada",
+    "reason": "Tajada es una porción cortada y no necesariamente una herida causada por un arma."
+  },
+  {
+    "entry": "cuchufleta",
+    "candidate": "agudeza",
+    "reason": "Agudeza es ingenio; idea, ocurrencia y salida son expresiones amplias y no necesariamente bromas."
+  },
+  {
+    "entry": "cuchufleta",
+    "candidate": "comentario burlón",
+    "reason": "Agudeza es ingenio; idea, ocurrencia y salida son expresiones amplias y no necesariamente bromas."
+  },
+  {
+    "entry": "cuchufleta",
+    "candidate": "idea",
+    "reason": "Agudeza es ingenio; idea, ocurrencia y salida son expresiones amplias y no necesariamente bromas."
+  },
+  {
+    "entry": "cuchufleta",
+    "candidate": "ocurrencia",
+    "reason": "Agudeza es ingenio; idea, ocurrencia y salida son expresiones amplias y no necesariamente bromas."
+  },
+  {
+    "entry": "cuchufleta",
+    "candidate": "pulla",
+    "reason": "Agudeza es ingenio; idea, ocurrencia y salida son expresiones amplias y no necesariamente bromas."
+  },
+  {
+    "entry": "cuchufleta",
+    "candidate": "salida",
+    "reason": "Agudeza es ingenio; idea, ocurrencia y salida son expresiones amplias y no necesariamente bromas."
+  },
+  {
+    "entry": "curda",
+    "candidate": "castaña",
+    "reason": "Las propuestas nombran una borrachera, fiesta o juerga, no a la persona borracha; la ficha reúne ambos sentidos y no se puede asignar con seguridad."
+  },
+  {
+    "entry": "curda",
+    "candidate": "cuchipanda",
+    "reason": "Las propuestas nombran una borrachera, fiesta o juerga, no a la persona borracha; la ficha reúne ambos sentidos y no se puede asignar con seguridad."
+  },
+  {
+    "entry": "curda",
+    "candidate": "francachela",
+    "reason": "Las propuestas nombran una borrachera, fiesta o juerga, no a la persona borracha; la ficha reúne ambos sentidos y no se puede asignar con seguridad."
+  },
+  {
+    "entry": "curda",
+    "candidate": "melopea",
+    "reason": "Las propuestas nombran una borrachera, fiesta o juerga, no a la persona borracha; la ficha reúne ambos sentidos y no se puede asignar con seguridad."
+  },
+  {
+    "entry": "curda",
+    "candidate": "parranda",
+    "reason": "Las propuestas nombran una borrachera, fiesta o juerga, no a la persona borracha; la ficha reúne ambos sentidos y no se puede asignar con seguridad."
+  },
+  {
+    "entry": "curda",
+    "candidate": "tranca",
+    "reason": "Las propuestas nombran una borrachera, fiesta o juerga, no a la persona borracha; la ficha reúne ambos sentidos y no se puede asignar con seguridad."
+  },
+  {
+    "entry": "curda",
+    "candidate": "turca",
+    "reason": "Las propuestas nombran una borrachera, fiesta o juerga, no a la persona borracha; la ficha reúne ambos sentidos y no se puede asignar con seguridad."
+  },
+  {
+    "entry": "decrecer",
+    "candidate": "reducir",
+    "reason": "Reducir suele ser transitivo y significa hacer que algo disminuya; decrecer describe que algo disminuye."
+  },
+  {
+    "entry": "curvatura",
+    "candidate": "giro",
+    "reason": "Giro, recodo y vuelta nombran un cambio de dirección o un lugar curvo, no la forma curva como propiedad geométrica."
+  },
+  {
+    "entry": "curvatura",
+    "candidate": "recodo",
+    "reason": "Giro, recodo y vuelta nombran un cambio de dirección o un lugar curvo, no la forma curva como propiedad geométrica."
+  },
+  {
+    "entry": "curvatura",
+    "candidate": "vuelta",
+    "reason": "Giro, recodo y vuelta nombran un cambio de dirección o un lugar curvo, no la forma curva como propiedad geométrica."
+  },
+  {
+    "entry": "deceso",
+    "candidate": "liberación",
+    "reason": "Liberación es una acción de liberar, pérdida es un concepto amplio y trance es una situación difícil; no nombran la muerte."
+  },
+  {
+    "entry": "deceso",
+    "candidate": "pérdida",
+    "reason": "Liberación es una acción de liberar, pérdida es un concepto amplio y trance es una situación difícil; no nombran la muerte."
+  },
+  {
+    "entry": "deceso",
+    "candidate": "trance",
+    "reason": "Liberación es una acción de liberar, pérdida es un concepto amplio y trance es una situación difícil; no nombran la muerte."
+  },
+  {
+    "entry": "curativo",
+    "candidate": "cura",
+    "reason": "Cura, remedio y remisión son sustantivos; no sustituyen al adjetivo que indica que un método sirve para curar."
+  },
+  {
+    "entry": "curativo",
+    "candidate": "remedio",
+    "reason": "Cura, remedio y remisión son sustantivos; no sustituyen al adjetivo que indica que un método sirve para curar."
+  },
+  {
+    "entry": "curativo",
+    "candidate": "remisión",
+    "reason": "Cura, remedio y remisión son sustantivos; no sustituyen al adjetivo que indica que un método sirve para curar."
+  },
+  {
+    "entry": "debilidad-punto-vulnerable",
+    "candidate": "error",
+    "reason": "Error y fallo pueden ser resultados o equivocaciones; no son necesariamente un defecto o punto vulnerable."
+  },
+  {
+    "entry": "debilidad-punto-vulnerable",
+    "candidate": "fallo",
+    "reason": "Error y fallo pueden ser resultados o equivocaciones; no son necesariamente un defecto o punto vulnerable."
+  },
+  {
+    "entry": "deformar",
+    "candidate": "afear",
+    "reason": "Afear significa hacer feo y manchar ensuciar; ninguno equivale a alterar la forma o tergiversar información."
+  },
+  {
+    "entry": "deformar",
+    "candidate": "manchar",
+    "reason": "Afear significa hacer feo y manchar ensuciar; ninguno equivale a alterar la forma o tergiversar información."
+  },
+  {
+    "entry": "deleitar",
+    "candidate": "arrebatar",
+    "reason": "Arrebatar y transportar tienen sentidos más amplios; embelezar no es la forma española normativa (embelesar) y raptar significa secuestrar."
+  },
+  {
+    "entry": "deleitar",
+    "candidate": "embelezar",
+    "reason": "Arrebatar y transportar tienen sentidos más amplios; embelezar no es la forma española normativa (embelesar) y raptar significa secuestrar."
+  },
+  {
+    "entry": "deleitar",
+    "candidate": "raptar",
+    "reason": "Arrebatar y transportar tienen sentidos más amplios; embelezar no es la forma española normativa (embelesar) y raptar significa secuestrar."
+  },
+  {
+    "entry": "deleitar",
+    "candidate": "transportar",
+    "reason": "Arrebatar y transportar tienen sentidos más amplios; embelezar no es la forma española normativa (embelesar) y raptar significa secuestrar."
+  },
+  {
+    "entry": "depravar",
+    "candidate": "desmoralizar",
+    "reason": "Desmoralizar significa quitar el ánimo; profanar, tratar algo sagrado sin respeto; subvertir, alterar un orden. No significan viciar o pervertir."
+  },
+  {
+    "entry": "depravar",
+    "candidate": "profanar",
+    "reason": "Desmoralizar significa quitar el ánimo; profanar, tratar algo sagrado sin respeto; subvertir, alterar un orden. No significan viciar o pervertir."
+  },
+  {
+    "entry": "depravar",
+    "candidate": "subvertir",
+    "reason": "Desmoralizar significa quitar el ánimo; profanar, tratar algo sagrado sin respeto; subvertir, alterar un orden. No significan viciar o pervertir."
+  },
+  {
+    "entry": "deprimir",
+    "candidate": "espantar",
+    "reason": "Espantar significa asustar y no disminuir un volumen, humillar ni causar decaimiento del ánimo."
+  },
+  {
+    "entry": "depurativo",
+    "candidate": "catártico",
+    "reason": "Catártico y laxante describen purgas o evacuación intestinal, no la depuración del organismo o de la sangre."
+  },
+  {
+    "entry": "depurativo",
+    "candidate": "laxante",
+    "reason": "Catártico y laxante describen purgas o evacuación intestinal, no la depuración del organismo o de la sangre."
+  },
+  {
+    "entry": "desagradar",
+    "candidate": "ofender",
+    "reason": "Ofender es causar agravio; no siempre significa simplemente desagradar o disgustar."
+  },
+  {
+    "entry": "desagraviar",
+    "candidate": "corregir",
+    "reason": "Corregir significa enmendar; no reparar un agravio ni resarcir a la persona ofendida."
+  },
+  {
+    "entry": "desaire",
+    "candidate": "corte",
+    "reason": "Corte puede ser interrupción o separación; no nombra con claridad una descortesía o falta de gentileza."
+  },
+  {
+    "entry": "desaliento",
+    "candidate": "disuasión",
+    "reason": "Disuasión es la acción de impedir o persuadir para que no se haga algo; no el estado de ánimo desalentado."
+  },
+  {
+    "entry": "desanimo",
+    "candidate": "disuasión",
+    "reason": "Disuasión es impedir o persuadir para que no se haga algo; no la falta de ánimo o entusiasmo."
+  },
+  {
+    "entry": "delator",
+    "candidate": "canario",
+    "reason": "Canario es jerga regional, infiltrado es un agente introducido en un grupo y malsín es una forma anticuada; informante sí coincide."
+  },
+  {
+    "entry": "delator",
+    "candidate": "infiltrado",
+    "reason": "Canario es jerga regional, infiltrado es un agente introducido en un grupo y malsín es una forma anticuada; informante sí coincide."
+  },
+  {
+    "entry": "delator",
+    "candidate": "malsín",
+    "reason": "Canario es jerga regional, infiltrado es un agente introducido en un grupo y malsín es una forma anticuada; informante sí coincide."
+  },
+  {
+    "entry": "desaprobar",
+    "candidate": "negar",
+    "reason": "Negar, prohibir, proscribir y vetar son actos de rechazo formal o prohibición; desaprobar es expresar desacuerdo."
+  },
+  {
+    "entry": "desaprobar",
+    "candidate": "prohibir",
+    "reason": "Negar, prohibir, proscribir y vetar son actos de rechazo formal o prohibición; desaprobar es expresar desacuerdo."
+  },
+  {
+    "entry": "desaprobar",
+    "candidate": "proscribir",
+    "reason": "Negar, prohibir, proscribir y vetar son actos de rechazo formal o prohibición; desaprobar es expresar desacuerdo."
+  },
+  {
+    "entry": "desaprobar",
+    "candidate": "vetar",
+    "reason": "Negar, prohibir, proscribir y vetar son actos de rechazo formal o prohibición; desaprobar es expresar desacuerdo."
+  },
+  {
+    "entry": "desarreglado",
+    "candidate": "desaseado",
+    "reason": "Desaseado, desorganizado y sucio describen falta de aseo u orden; la ficha también incluye exceso en la comida o bebida, así que no son equivalentes en conjunto."
+  },
+  {
+    "entry": "desarreglado",
+    "candidate": "desorganizado",
+    "reason": "Desaseado, desorganizado y sucio describen falta de aseo u orden; la ficha también incluye exceso en la comida o bebida, así que no son equivalentes en conjunto."
+  },
+  {
+    "entry": "desarreglado",
+    "candidate": "sucio",
+    "reason": "Desaseado, desorganizado y sucio describen falta de aseo u orden; la ficha también incluye exceso en la comida o bebida, así que no son equivalentes en conjunto."
+  },
+  {
+    "entry": "desaseado",
+    "candidate": "desordenado",
+    "reason": "La propuesta no coincide con la acepción concreta de la ficha."
+  },
+  {
+    "entry": "desaseado",
+    "candidate": "desorganizado",
+    "reason": "La propuesta no coincide con la acepción concreta de la ficha."
+  },
+  {
+    "entry": "descollar",
+    "candidate": "sobrepasar",
+    "reason": "Sobrepasar es superar una cantidad o límite; no necesariamente sobresalir entre otras personas o cosas."
+  },
+  {
+    "entry": "desfigurar",
+    "candidate": "manchar",
+    "reason": "Manchar significa ensuciar; no equivale a alterar o afear la forma o las facciones."
+  },
+  {
+    "entry": "desgarbado",
+    "candidate": "tosco",
+    "reason": "Tosco suele significar basto o poco refinado; no describe necesariamente la falta de gracia o elegancia en movimientos o aspecto."
+  },
+  {
+    "entry": "descartar",
+    "candidate": "evitar",
+    "reason": "Evitar es no hacer o no encontrarse con algo; no apartar algo por considerarlo inútil."
+  },
+  {
+    "entry": "desenredar",
+    "candidate": "peinar",
+    "reason": "Peinar se limita principalmente al cabello y no significa quitar nudos de hilos o cuerdas en general."
+  },
+  {
+    "entry": "desenmaranar",
+    "candidate": "peinar",
+    "reason": "Peinar se limita al cabello y no equivale a deshacer enredos en hilos, cuerdas u otros objetos."
+  },
+  {
+    "entry": "desbloquear",
+    "candidate": "descongelar",
+    "reason": "Descongelar es quitar el hielo y soltar es liberar; ninguno significa quitar el obstáculo en todos los sentidos de desbloquear."
+  },
+  {
+    "entry": "desbloquear",
+    "candidate": "soltar",
+    "reason": "Descongelar es quitar el hielo y soltar es liberar; ninguno significa quitar el obstáculo en todos los sentidos de desbloquear."
+  },
+  {
+    "entry": "desechar-dejar-de-usar",
+    "candidate": "arrojar",
+    "reason": "Arrojar, echar y expulsar describen un movimiento físico; olvidar es dejar de recordar, no dejar de usar un objeto."
+  },
+  {
+    "entry": "desechar-dejar-de-usar",
+    "candidate": "echar",
+    "reason": "Arrojar, echar y expulsar describen un movimiento físico; olvidar es dejar de recordar, no dejar de usar un objeto."
+  },
+  {
+    "entry": "desechar-dejar-de-usar",
+    "candidate": "expulsar",
+    "reason": "Arrojar, echar y expulsar describen un movimiento físico; olvidar es dejar de recordar, no dejar de usar un objeto."
+  },
+  {
+    "entry": "desechar-dejar-de-usar",
+    "candidate": "olvidar",
+    "reason": "Arrojar, echar y expulsar describen un movimiento físico; olvidar es dejar de recordar, no dejar de usar un objeto."
+  },
+  {
+    "entry": "desechar-expulsar-o-arrojar",
+    "candidate": "deshacerse",
+    "reason": "Deshacerse es una acción del agente, olvidar es dejar de recordar; no son formas de expulsar o arrojar un objeto."
+  },
+  {
+    "entry": "desechar-expulsar-o-arrojar",
+    "candidate": "olvidar",
+    "reason": "Deshacerse es una acción del agente, olvidar es dejar de recordar; no son formas de expulsar o arrojar un objeto."
+  },
+  {
+    "entry": "desgrenar",
+    "candidate": "enredar",
+    "reason": "La propuesta no coincide con la acepción concreta de la ficha."
+  },
+  {
+    "entry": "desleir",
+    "candidate": "aclarar",
+    "reason": "Aclarar, cortar y reducir pueden cambiar concentración o claridad, pero no expresan disolver o desunir una sustancia en un líquido."
+  },
+  {
+    "entry": "desleir",
+    "candidate": "cortar",
+    "reason": "Aclarar, cortar y reducir pueden cambiar concentración o claridad, pero no expresan disolver o desunir una sustancia en un líquido."
+  },
+  {
+    "entry": "desleir",
+    "candidate": "reducir",
+    "reason": "Aclarar, cortar y reducir pueden cambiar concentración o claridad, pero no expresan disolver o desunir una sustancia en un líquido."
+  },
+  {
+    "entry": "desman",
+    "candidate": "plétora",
+    "reason": "Plétora es abundancia, no exceso o tropelía; tampoco nombra al mamífero."
+  },
+  {
+    "entry": "desmentir",
+    "candidate": "denegar",
+    "reason": "Denegar es rehusar algo; no declarar que una afirmación es falsa ni demostrar que no es cierta."
+  },
+  {
+    "entry": "despilfarro",
+    "candidate": "gasto",
+    "reason": "Gasto es cualquier salida de dinero; no implica exceso inútil."
+  },
+  {
+    "entry": "desprecio",
+    "candidate": "depreciación",
+    "reason": "Depreciación es una pérdida de valor y menoscabo un daño o reducción; no falta de aprecio o respeto."
+  },
+  {
+    "entry": "desprecio",
+    "candidate": "menoscabo",
+    "reason": "Depreciación es una pérdida de valor y menoscabo un daño o reducción; no falta de aprecio o respeto."
+  },
+  {
+    "entry": "desposeer",
+    "candidate": "deprivar",
+    "reason": "Deprivar es poco asentado en español general y no es la alternativa clara de uso común para quitar una posesión."
+  },
+  {
+    "entry": "desposar-3",
+    "candidate": "llevar al altar",
+    "reason": "Llevar al altar se refiere a la ceremonia o a quien acompaña a la pareja, no es intercambiable en todos los usos de contraer matrimonio."
+  },
+  {
+    "entry": "desproveer",
+    "candidate": "empobrecer",
+    "reason": "Empobrecer es hacer pobre; desproveer es quitar o privar de algo y no siempre implica pobreza."
+  },
+  {
+    "entry": "detectar",
+    "candidate": "observar",
+    "reason": "Observar es mirar o examinar; puede ayudar a detectar algo, pero no sustituye al verbo en todos sus usos."
+  },
+  {
+    "entry": "deteriorar",
+    "candidate": "arruinar",
+    "reason": "Arruinar implica destruir o echar a perder por completo, con más intensidad que deteriorar."
+  },
+  {
+    "entry": "deteriorar",
+    "candidate": "desflorar",
+    "reason": "Desflorar tiene sentidos específicos que no equivalen al deterioro general."
+  },
+  {
+    "entry": "deteriorar",
+    "candidate": "manchar",
+    "reason": "Manchar es ensuciar o marcar; no equivale a deteriorar en general."
+  },
+  {
+    "entry": "deteriorar",
+    "candidate": "viciar",
+    "reason": "Viciar es corromper o alterar de forma específica y no sustituye al deterioro general."
+  },
+  {
+    "entry": "deuda",
+    "candidate": "responsabilidad",
+    "reason": "Una responsabilidad puede generar una deuda, pero no es una cantidad o compromiso pendiente de pago."
+  },
+  {
+    "entry": "diablura",
+    "candidate": "bufonería",
+    "reason": "Una bufonería es una acción de bufón; una diablura es una travesura o acción maliciosa."
+  },
+  {
+    "entry": "difundir-2",
+    "candidate": "desplegarse",
+    "reason": "Desplegarse es una forma pronominal y no reemplaza el uso transitivo de difundir."
+  },
+  {
+    "entry": "difundir-2",
+    "candidate": "prppagar",
+    "reason": "La forma candidata contiene un error ortográfico y no se incorpora."
+  },
+  {
+    "entry": "difundir-3",
+    "candidate": "desplegarse",
+    "reason": "Desplegarse es una forma pronominal y no reemplaza el uso transitivo de difundir."
+  },
+  {
+    "entry": "difundir-3",
+    "candidate": "prppagar",
+    "reason": "La forma candidata contiene un error ortográfico y no se incorpora."
+  },
+  {
+    "entry": "digerir-2",
+    "candidate": "empapar",
+    "reason": "Empapar es mojar o impregnar; no equivale a asimilar en esta acepción figurada."
+  },
+  {
+    "entry": "dignificar-2",
+    "candidate": "distinguir",
+    "reason": "Distinguir significa diferenciar o señalar; no equivale a conferir dignidad."
+  },
+  {
+    "entry": "dignificar",
+    "candidate": "distinguir",
+    "reason": "Distinguir significa diferenciar o señalar; no equivale a conferir dignidad."
+  },
+  {
+    "entry": "diocesis",
+    "candidate": "diócesi",
+    "reason": "Diócesi es una forma italiana, no una variante española de diócesis."
+  },
+  {
+    "entry": "diocesis",
+    "candidate": "episcopado",
+    "reason": "El episcopado es el conjunto o dignidad de los obispos, no el territorio de una diócesis."
+  },
+  {
+    "entry": "discapacitar",
+    "candidate": "invalidar",
+    "reason": "Invalidar suele significar quitar validez; no es una sustitución general de discapacitar."
+  },
+  {
+    "entry": "discernir",
+    "candidate": "detectar",
+    "reason": "Detectar es advertir o descubrir; discernir implica distinguir con claridad y no coincide en todos los usos."
+  },
+  {
+    "entry": "discernir",
+    "candidate": "sentir",
+    "reason": "Sentir es experimentar una sensación; no equivale a discernir."
+  },
+  {
+    "entry": "discontinuar",
+    "candidate": "abandonar",
+    "reason": "Abandonar significa dejar algo de forma definitiva o renunciar; discontinuar puede ser solo interrumpirlo."
+  },
+  {
+    "entry": "discontinuar",
+    "candidate": "romper",
+    "reason": "Romper es quebrar o interrumpir una relación o acuerdo en usos específicos; no es equivalente general."
+  },
+  {
+    "entry": "disculpar",
+    "candidate": "disculparse",
+    "reason": "Disculpar es excusar a alguien; disculparse es pedir perdón y cambia la relación entre participantes."
+  },
+  {
+    "entry": "disculpar",
+    "candidate": "justificar",
+    "reason": "Justificar es aportar razones o demostrar la corrección; no siempre equivale a excusar."
+  },
+  {
+    "entry": "disculpar",
+    "candidate": "racionalizar",
+    "reason": "Racionalizar es explicar o justificar mediante razones, no excusar directamente."
+  },
+  {
+    "entry": "diseminar",
+    "candidate": "desplegarse",
+    "reason": "Desplegarse describe extenderse o abrirse, pero no sustituye a diseminar en todos los usos."
+  },
+  {
+    "entry": "diseminar",
+    "candidate": "prppagar",
+    "reason": "La forma candidata contiene un error ortográfico y no se incorpora."
+  },
+  {
+    "entry": "diseno",
+    "candidate": "innovación",
+    "reason": "Una innovación es una novedad; no equivale a un diseño o plan."
+  },
+  {
+    "entry": "diseno",
+    "candidate": "invención",
+    "reason": "Una invención es algo creado; no equivale necesariamente a su diseño."
+  },
+  {
+    "entry": "diseno",
+    "candidate": "invento",
+    "reason": "Un invento es el resultado creado, no el diseño o proyecto."
+  },
+  {
+    "entry": "diseno-2",
+    "candidate": "anteproyecto",
+    "reason": "Un anteproyecto es una fase preliminar, no equivalente al diseño ya elaborado."
+  },
+  {
+    "entry": "disfrazar",
+    "candidate": "disimular",
+    "reason": "Disimular puede ocultar una intención, mientras disfrazar suele cambiar apariencia o presentar algo bajo otra forma."
+  },
+  {
+    "entry": "disimular",
+    "candidate": "acallar",
+    "reason": "Acallar es hacer callar; no equivale a ocultar o disimular algo."
+  },
+  {
+    "entry": "disolver-2",
+    "candidate": "diluir",
+    "reason": "Diluir reduce la concentración; disolver incorpora una sustancia en un líquido y no siempre es intercambiable."
+  },
+  {
+    "entry": "distribuidor-2",
+    "candidate": "mensajero",
+    "reason": "Un mensajero lleva mensajes o paquetes; no es un distribuidor en general."
+  },
+  {
+    "entry": "distribuidor-2",
+    "candidate": "portador",
+    "reason": "Portador significa quien lleva algo, no quien lo distribuye."
+  },
+  {
+    "entry": "distribuidor-2",
+    "candidate": "recadero",
+    "reason": "Recadero es quien hace encargos; no equivale a distribuidor."
+  },
+  {
+    "entry": "distribuidor",
+    "candidate": "mensajero",
+    "reason": "Un mensajero lleva mensajes o paquetes; no es un distribuidor en general."
+  },
+  {
+    "entry": "distribuidor",
+    "candidate": "portador",
+    "reason": "Portador significa quien lleva algo, no quien lo distribuye."
+  },
+  {
+    "entry": "distribuidor",
+    "candidate": "recadero",
+    "reason": "Recadero es quien hace encargos; no equivale a distribuidor."
+  },
+  {
+    "entry": "diva",
+    "candidate": "prima dona",
+    "reason": "La forma candidata no tiene la grafía establecida prima donna."
+  },
+  {
+    "entry": "divinidad",
+    "candidate": "dios",
+    "reason": "Dios es una divinidad concreta; divinidad designa la naturaleza divina o un dios en sentido general."
+  },
+  {
+    "entry": "domesticar",
+    "candidate": "controlar",
+    "reason": "Controlar no significa necesariamente amansar o domesticar."
+  },
+  {
+    "entry": "domesticar",
+    "candidate": "entrenar",
+    "reason": "Entrenar enseña tareas o habilidades; no equivale a domesticar un animal."
+  },
+  {
+    "entry": "eden",
+    "candidate": "cielo",
+    "reason": "El cielo es un lugar o concepto distinto; Edén es un paraíso concreto o figurado."
+  },
+  {
+    "entry": "eden",
+    "candidate": "tierra prometida",
+    "reason": "La Tierra Prometida es una referencia bíblica específica, no un sinónimo general de Edén."
+  },
+  {
+    "entry": "edicto-mandato",
+    "candidate": "auto",
+    "reason": "Un auto es una resolución judicial concreta y no equivale a edicto en general."
+  },
+  {
+    "entry": "edicto-mandato",
+    "candidate": "sentencia",
+    "reason": "Una sentencia resuelve un proceso judicial; un edicto es una disposición o anuncio público."
+  },
+  {
+    "entry": "educar-desarrollar-intelectual",
+    "candidate": "alimentar",
+    "reason": "Alimentar es nutrir física o figuradamente, no desarrollar la formación intelectual."
+  },
+  {
+    "entry": "educar-desarrollar-intelectual",
+    "candidate": "criar",
+    "reason": "Criar se refiere al cuidado y desarrollo general; no equivale a educar intelectualmente."
+  },
+  {
+    "entry": "educar-desarrollar-intelectual",
+    "candidate": "ser padre",
+    "reason": "Ser padre es una relación familiar, no una acción educativa equivalente."
+  },
+  {
+    "entry": "elemental",
+    "candidate": "central",
+    "reason": "Central significa principal o situado en el centro; no siempre equivale a básico o elemental."
+  },
+  {
+    "entry": "elemental",
+    "candidate": "primordial",
+    "reason": "Primordial suele significar primero en el tiempo; elemental significa básico o fundamental."
+  },
+  {
+    "entry": "embaucar",
+    "candidate": "confundir",
+    "reason": "Confundir es hacer perder claridad; no implica necesariamente engañar."
+  },
+  {
+    "entry": "embaucar",
+    "candidate": "defraudar",
+    "reason": "Defraudar implica fraude o perjuicio, más específico que embaucar."
+  },
+  {
+    "entry": "embaucar",
+    "candidate": "encandilar",
+    "reason": "Encandilar es deslumbrar o fascinar, no engañar."
+  },
+  {
+    "entry": "embaucar",
+    "candidate": "falsear",
+    "reason": "Falsear es alterar la verdad o falsificar, no equivale a embaucar en general."
+  },
+  {
+    "entry": "embrollo",
+    "candidate": "laberinto",
+    "reason": "Laberinto es un espacio complejo o una metáfora; no es un sinónimo directo de embrollo."
+  },
+  {
+    "entry": "empapar",
+    "candidate": "lavar",
+    "reason": "Lavar limpia con agua; empapar solo deja algo muy mojado."
+  },
+  {
+    "entry": "empeno",
+    "candidate": "pignoración",
+    "reason": "Pignoración es un término técnico para dar algo en prenda y no una equivalencia clara para empeño."
+  },
+  {
+    "entry": "empeño-garantia",
+    "candidate": "pignoración",
+    "reason": "Pignoración es un término técnico para dar algo en prenda y no una equivalencia clara para empeño."
+  },
+  {
+    "entry": "emperejilar",
+    "candidate": "arreglar",
+    "reason": "Arreglar tiene muchos sentidos y no implica necesariamente adornar o acicalar."
+  },
+  {
+    "entry": "emperejilar",
+    "candidate": "componer",
+    "reason": "Componer puede significar reparar u ordenar, no necesariamente acicalar."
+  },
+  {
+    "entry": "emperifollar",
+    "candidate": "arreglar",
+    "reason": "Arreglar tiene muchos sentidos y no implica necesariamente adornar o acicalar."
+  },
+  {
+    "entry": "emperifollar",
+    "candidate": "componer",
+    "reason": "Componer puede significar reparar u ordenar, no necesariamente acicalar."
+  },
+  {
+    "entry": "emplazamiento-lugar",
+    "candidate": "colocación",
+    "reason": "Colocación suele nombrar la acción de colocar, no el lugar donde algo está."
+  },
+  {
+    "entry": "empollar",
+    "candidate": "aclocarse",
+    "reason": "Aclocarse es una voz regional poco conocida para sentarse sobre huevos."
+  },
+  {
+    "entry": "empollar",
+    "candidate": "cubrir",
+    "reason": "Cubrir es poner algo encima; no equivale por sí solo a incubar."
+  },
+  {
+    "entry": "empollar-incubar",
+    "candidate": "aclocarse",
+    "reason": "Aclocarse es una voz regional poco conocida para sentarse sobre huevos."
+  },
+  {
+    "entry": "empollar-incubar",
+    "candidate": "cubrir",
+    "reason": "Cubrir es poner algo encima; no equivale por sí solo a incubar."
+  },
+  {
+    "entry": "enflaquecer-become-thin",
+    "candidate": "reducir",
+    "reason": "Reducir es demasiado general y no especifica perder grosor o peso."
+  },
+  {
+    "entry": "enflaquecer",
+    "candidate": "reducir",
+    "reason": "Reducir es demasiado general y no especifica perder grosor o peso."
+  },
+  {
+    "entry": "enfrascarse",
+    "candidate": "aislarse",
+    "reason": "Aislarse es apartarse de otros, no concentrarse profundamente."
+  },
+  {
+    "entry": "enfrascarse",
+    "candidate": "embelesarse",
+    "reason": "Embelesarse es quedar fascinado, no simplemente concentrarse."
+  },
+  {
+    "entry": "enfrascarse",
+    "candidate": "empaparse",
+    "reason": "Empaparse es mojarse o aprender algo a fondo; no sustituye en todos los usos a enfrascarse."
+  },
+  {
+    "entry": "enfrascarse",
+    "candidate": "zambullirse",
+    "reason": "Zambullirse es entrar en el agua; su uso figurado es menos directo que sumergirse."
+  },
+  {
+    "entry": "enfriar",
+    "candidate": "congelar",
+    "reason": "Congelar reduce la temperatura hasta solidificar; enfriar no necesariamente."
+  },
+  {
+    "entry": "engalanar-person-2341",
+    "candidate": "componer",
+    "reason": "Componer es demasiado general y puede significar reparar u ordenar."
+  },
+  {
+    "entry": "engalanar",
+    "candidate": "componer",
+    "reason": "Componer es demasiado general y puede significar reparar u ordenar."
+  },
+  {
+    "entry": "engatusar",
+    "candidate": "confundir",
+    "reason": "Confundir es causar desconcierto, no necesariamente engañar con halagos."
+  },
+  {
+    "entry": "engatusar",
+    "candidate": "defraudar",
+    "reason": "Defraudar implica causar un perjuicio o cometer fraude, más específico que engatusar."
+  },
+  {
+    "entry": "engatusar",
+    "candidate": "encandilar",
+    "reason": "Encandilar es fascinar o deslumbrar, no necesariamente engañar."
+  },
+  {
+    "entry": "engatusar",
+    "candidate": "enredar",
+    "reason": "Enredar puede confundir, pero no equivale a engatusar en todos los usos."
+  },
+  {
+    "entry": "engatusar",
+    "candidate": "falsear",
+    "reason": "Falsear es alterar o falsificar algo, no engatusar a una persona."
+  },
+  {
+    "entry": "enmaranar",
+    "candidate": "atrapar",
+    "reason": "Atrapar es capturar; enmarañar es enredar o complicar algo."
+  },
+  {
+    "entry": "enmaranar",
+    "candidate": "engranar",
+    "reason": "Engranar es encajar piezas o coordinarse, no enmarañar."
+  },
+  {
+    "entry": "ennoblecer",
+    "candidate": "distinguir",
+    "reason": "Distinguir puede significar honrar, pero no equivale en general a ennoblecer."
+  },
+  {
+    "entry": "round2372-enormidad-atrocity",
+    "candidate": "avalancha",
+    "reason": "Avalancha es una gran cantidad o fenómeno, no una atrocidad."
+  },
+  {
+    "entry": "round2372-enormidad-atrocity",
+    "candidate": "cantidad",
+    "reason": "Cantidad expresa número o volumen, no una acción atroz."
+  },
+  {
+    "entry": "round2372-enormidad-atrocity",
+    "candidate": "cúmulo",
+    "reason": "Cúmulo es una acumulación, no una atrocidad."
+  },
+  {
+    "entry": "round2372-enormidad-atrocity",
+    "candidate": "fajo",
+    "reason": "Fajo es un conjunto de objetos agrupados, no una atrocidad."
+  },
+  {
+    "entry": "round2372-enormidad-atrocity",
+    "candidate": "lote",
+    "reason": "Lote es un conjunto o parcela, no una atrocidad."
+  },
+  {
+    "entry": "round2372-enormidad-atrocity",
+    "candidate": "mogollón",
+    "reason": "Mogollón significa gran cantidad en lenguaje coloquial, no atrocidad."
+  },
+  {
+    "entry": "round2372-enormidad-atrocity",
+    "candidate": "montaña",
+    "reason": "Montaña es una elevación o cantidad metafórica, no una atrocidad."
+  },
+  {
+    "entry": "round2372-enormidad-atrocity",
+    "candidate": "montón",
+    "reason": "Montón es una gran cantidad, no una atrocidad."
+  },
+  {
+    "entry": "round2372-enormidad-atrocity",
+    "candidate": "multitud",
+    "reason": "Multitud es un conjunto numeroso, no una atrocidad."
+  },
+  {
+    "entry": "round2372-enormidad-atrocity",
+    "candidate": "passel",
+    "reason": "Passel no es una voz asentada de uso general en español."
+  },
+  {
+    "entry": "round2372-enormidad-atrocity",
+    "candidate": "pila",
+    "reason": "Pila es una cantidad o conjunto, no una atrocidad."
+  },
+  {
+    "entry": "round2374-enredar-catch-net",
+    "candidate": "engranar",
+    "reason": "Engranar significa encajar o coordinar piezas, no atrapar en una red."
+  },
+  {
+    "entry": "enredar",
+    "candidate": "engranar",
+    "reason": "Engranar significa encajar o coordinar piezas, no atrapar en una red."
+  },
+  {
+    "entry": "enriquecer",
+    "candidate": "arreglar",
+    "reason": "Arreglar puede reparar algo; no equivale siempre a enriquecer o mejorar."
+  },
+  {
+    "entry": "ensimismarse",
+    "candidate": "aislarse",
+    "reason": "Aislarse es apartarse de otros y no implica quedar absorto."
+  },
+  {
+    "entry": "ensimismarse",
+    "candidate": "embelesarse",
+    "reason": "Embelesarse es quedar fascinado; ensimismarse es concentrarse en uno mismo."
+  },
+  {
+    "entry": "ensimismarse",
+    "candidate": "empaparse",
+    "reason": "Empaparse significa mojarse o aprender algo profundamente, no ensimismarse."
+  },
+  {
+    "entry": "ensimismarse",
+    "candidate": "zambullirse",
+    "reason": "Zambullirse es entrar en el agua; su uso figurado es menos directo que sumergirse."
+  },
+  {
+    "entry": "envalentonar",
+    "candidate": "recrear",
+    "reason": "Recrear significa divertir o volver a crear y no equivale a infundir valor."
+  },
+  {
+    "entry": "escalofrio",
+    "candidate": "emoción",
+    "reason": "La emoción puede causar un escalofrío, pero no es el temblor mismo."
+  },
+  {
+    "entry": "escalofrio",
+    "candidate": "hormigueo",
+    "reason": "El hormigueo es una sensación de cosquilleo, no un escalofrío."
+  },
+  {
+    "entry": "round2449-escandalizar-offend",
+    "candidate": "deshonrar",
+    "reason": "Deshonrar es quitar honra; escandalizar es causar indignación o sorpresa."
+  },
+  {
+    "entry": "round2450-escandalo-uproar",
+    "candidate": "lata",
+    "reason": "Lata significa molestia o aburrimiento, no un alboroto público."
+  },
+  {
+    "entry": "round2450-escandalo-uproar",
+    "candidate": "lío",
+    "reason": "Lío es confusión o problema, no necesariamente alboroto público."
+  },
+  {
+    "entry": "round2450-escandalo-uproar",
+    "candidate": "molestia",
+    "reason": "Una molestia puede ser leve y no equivale a un escándalo."
+  },
+  {
+    "entry": "round2450-escandalo-uproar",
+    "candidate": "problema",
+    "reason": "Un problema no implica publicidad ni alboroto."
+  },
+  {
+    "entry": "escape",
+    "candidate": "polvorosa",
+    "reason": "Polvorosa forma parte de la locución poner pies en polvorosa, no es sinónimo independiente de escape."
+  },
+  {
+    "entry": "escasez",
+    "candidate": "deseo",
+    "reason": "El deseo es una aspiración, no la falta o insuficiencia de algo."
+  },
+  {
+    "entry": "espectro",
+    "candidate": "wraith",
+    "reason": "Wraith es una voz inglesa, no un sinónimo español."
+  },
+  {
+    "entry": "esplendor",
+    "candidate": "radiancia espectral",
+    "reason": "Es una descripción técnica o figurada, no una expresión sinónima asentada."
+  },
+  {
+    "entry": "round2514-esplendor-prestige",
+    "candidate": "resplandor",
+    "reason": "Resplandor es luz o brillo y no equivale al prestigio social."
+  },
+  {
+    "entry": "estatus",
+    "candidate": "antigüedad",
+    "reason": "La antigüedad es el tiempo de permanencia o precedencia, no la posición social en general."
+  },
+  {
+    "entry": "estatus",
+    "candidate": "standing",
+    "reason": "Standing es un anglicismo y no aporta una forma española clara."
+  },
+  {
+    "entry": "encrespar",
+    "candidate": "arrugar",
+    "reason": "Arrugar produce pliegues y no es una sustitución general de encrespar."
+  },
+  {
+    "entry": "encrespar",
+    "candidate": "retorcer",
+    "reason": "Retorcer significa girar sobre sí mismo, no necesariamente encrespar."
+  },
+  {
+    "entry": "encrespar-water",
+    "candidate": "arrugar",
+    "reason": "Arrugar produce pliegues; encrespar el agua produce ondas o una superficie rizada."
+  },
+  {
+    "entry": "encrespar-water",
+    "candidate": "retorcer",
+    "reason": "Retorcer es girar algo sobre sí mismo y no equivale a encrespar el agua."
+  },
+  {
+    "entry": "estigmatizar",
+    "candidate": "denunciar",
+    "reason": "Denunciar es acusar o dar noticia de un hecho; no equivale a etiquetar o estigmatizar."
+  },
+  {
+    "entry": "estimador",
+    "candidate": "computador",
+    "reason": "Un estimador calcula o estima; un computador es una máquina de cálculo."
+  },
+  {
+    "entry": "estimular-activate-function",
+    "candidate": "exhortar",
+    "reason": "Exhortar es dirigir una recomendación o discurso, no activar una función en general."
+  },
+  {
+    "entry": "estimular-activate-function",
+    "candidate": "jalear",
+    "reason": "Jalear es animar con gritos, un uso específico y coloquial."
+  },
+  {
+    "entry": "estriar",
+    "candidate": "arrugar",
+    "reason": "Estriar forma rayas o surcos; arrugar forma pliegues y no es equivalente."
+  },
+  {
+    "entry": "estropear",
+    "candidate": "desflorar",
+    "reason": "Desflorar tiene sentidos específicos que no equivalen a estropear en general."
+  },
+  {
+    "entry": "estropear",
+    "candidate": "manchar",
+    "reason": "Manchar ensucia o marca; no siempre estropea el objeto."
+  },
+  {
+    "entry": "estropear",
+    "candidate": "viciar",
+    "reason": "Viciar corrompe o altera en sentidos específicos, no equivale a estropear en general."
+  },
+  {
+    "entry": "round2566-eternizar-lasting",
+    "candidate": "immortalizar",
+    "reason": "La forma candidata está mal escrita en español; la grafía correcta es inmortalizar."
+  },
+  {
+    "entry": "eternizar",
+    "candidate": "immortalizar",
+    "reason": "La forma candidata está mal escrita en español; la grafía correcta es inmortalizar."
+  },
+  {
+    "entry": "evidenciar",
+    "candidate": "ser testigo",
+    "reason": "Ser testigo significa presenciar un hecho; no equivale a evidenciarlo."
+  },
+  {
+    "entry": "evidenciar",
+    "candidate": "testificar",
+    "reason": "Testificar es declarar como testigo, no mostrar o probar una idea."
+  },
+  {
+    "entry": "round2576-evocar-spirit",
+    "candidate": "agitar",
+    "reason": "Agitar es mover o alterar algo, no invocar un espíritu."
+  },
+  {
+    "entry": "round2576-evocar-spirit",
+    "candidate": "despertar",
+    "reason": "Despertar puede evocar recuerdos, pero no es sinónimo general de invocar un espíritu."
+  },
+  {
+    "entry": "round2576-evocar-spirit",
+    "candidate": "exponer",
+    "reason": "Exponer significa presentar o explicar, no invocar."
+  },
+  {
+    "entry": "round2576-evocar-spirit",
+    "candidate": "invitar",
+    "reason": "Invitar es pedir a alguien que participe, no evocar."
+  },
+  {
+    "entry": "round2576-evocar-spirit",
+    "candidate": "traer",
+    "reason": "Traer significa llevar algo hacia aquí y no equivale a invocar."
+  },
+  {
+    "entry": "excusar",
+    "candidate": "disculparse",
+    "reason": "Disculparse es pedir perdón; excusar es justificar o perdonar a otra persona."
+  },
+  {
+    "entry": "excusar",
+    "candidate": "racionalizar",
+    "reason": "Racionalizar es buscar razones para explicar algo, no excusar directamente."
+  },
+  {
+    "entry": "exhortar",
+    "candidate": "activar",
+    "reason": "Activar significa poner en funcionamiento; exhortar es animar verbalmente a actuar."
+  },
+  {
+    "entry": "round2594-expedir-send",
+    "candidate": "descargar",
+    "reason": "Descargar es bajar o quitar una carga y no equivale a expedir o enviar."
+  },
+  {
+    "entry": "expirar",
+    "candidate": "asfixiarse",
+    "reason": "Asfixiarse es una causa específica de muerte, no el acto general de expirar."
+  },
+  {
+    "entry": "expirar",
+    "candidate": "caer muerto",
+    "reason": "Caer muerto implica una forma o momento particular de morir."
+  },
+  {
+    "entry": "expirar",
+    "candidate": "finar",
+    "reason": "Finar es una forma arcaica y poco usada."
+  },
+  {
+    "entry": "expirar",
+    "candidate": "quedarse",
+    "reason": "Quedarse es una forma incompleta sin el complemento que expresa el resultado."
+  },
+  {
+    "entry": "expirar",
+    "candidate": "torcer la cabeza",
+    "reason": "No es una expresión asentada de uso general para morir."
+  },
+  {
+    "entry": "round2600-extender-apply",
+    "candidate": "ensanchar",
+    "reason": "Ensanchar significa hacer más ancho, no aplicar una sustancia."
+  },
+  {
+    "entry": "fabula",
+    "candidate": "elucubración",
+    "reason": "Elucubración es una reflexión o hipótesis elaborada, no un relato ficticio."
+  },
+  {
+    "entry": "fachendear",
+    "candidate": "bravear",
+    "reason": "Bravear es una voz poco asentada y no mejora la entrada para el uso general."
+  },
+  {
+    "entry": "fachendear",
+    "candidate": "dragonear",
+    "reason": "Dragonear es raro y de uso regional."
+  },
+  {
+    "entry": "fachendear",
+    "candidate": "gallardear",
+    "reason": "Gallardear es una voz poco frecuente."
+  },
+  {
+    "entry": "facultar",
+    "candidate": "titular",
+    "reason": "Facultar es autorizar; titular es dar o recibir un título y no equivale en general."
+  },
+  {
+    "entry": "falsificar",
+    "candidate": "desfigurar",
+    "reason": "Desfigurar cambia el aspecto, pero no siempre implica falsificar."
+  },
+  {
+    "entry": "falsificar",
+    "candidate": "hacer trampa",
+    "reason": "Hacer trampa es engañar en un juego o procedimiento, no falsificar un objeto o dato."
+  },
+  {
+    "entry": "fanatismo",
+    "candidate": "dogmatismo",
+    "reason": "Dogmatismo es una actitud de aceptación rígida; no equivale siempre a fanatismo."
+  },
+  {
+    "entry": "farolear",
+    "candidate": "bravear",
+    "reason": "Bravear es una voz poco asentada y no mejora la entrada para el uso general."
+  },
+  {
+    "entry": "farolear",
+    "candidate": "dragonear",
+    "reason": "Dragonear es raro y de uso regional."
+  },
+  {
+    "entry": "farolear",
+    "candidate": "gallardear",
+    "reason": "Gallardear es una voz poco frecuente."
+  },
+  {
+    "entry": "fascinar",
+    "candidate": "embelezar",
+    "reason": "La forma candidata no es la grafía española asentada; la forma correcta es embelesar."
+  },
+  {
+    "entry": "fascinar",
+    "candidate": "raptar",
+    "reason": "Raptar significa secuestrar; no equivale a fascinar en el uso general."
+  },
+  {
+    "entry": "fastuosidad",
+    "candidate": "rumbo",
+    "reason": "Rumbo puede significar generosidad o garbo, pero no es equivalente general de fastuosidad."
+  },
+  {
+    "entry": "fatigar",
+    "candidate": "aburrir",
+    "reason": "Aburrir causa falta de interés; fatigar produce cansancio y no siempre se intercambian."
+  },
+  {
+    "entry": "fatigar",
+    "candidate": "hastiar",
+    "reason": "Hastiar expresa aburrimiento o saturación, no cansancio físico en general."
+  },
+  {
+    "entry": "fenecer",
+    "candidate": "asfixiarse",
+    "reason": "Asfixiarse es una causa específica de muerte, no el acto general de fenecer."
+  },
+  {
+    "entry": "fenecer",
+    "candidate": "caer muerto",
+    "reason": "Caer muerto implica una forma o momento particular de morir."
+  },
+  {
+    "entry": "fenecer",
+    "candidate": "finar",
+    "reason": "Finar es una forma arcaica y poco usada."
+  },
+  {
+    "entry": "fenecer",
+    "candidate": "quedarse",
+    "reason": "Quedarse es una forma incompleta sin el complemento que expresa el resultado."
+  },
+  {
+    "entry": "fenecer",
+    "candidate": "torcer la cabeza",
+    "reason": "No es una expresión asentada de uso general para morir."
+  },
+  {
+    "entry": "fiador",
+    "candidate": "aval",
+    "reason": "Aval suele designar la garantía, no a la persona que la otorga."
+  },
+  {
+    "entry": "round2663-fiambre-cadaver",
+    "candidate": "cenizas",
+    "reason": "Las cenizas son restos de un cuerpo cremado, no el cadáver en general."
+  },
+  {
+    "entry": "filibustero",
+    "candidate": "corsario de Berbería",
+    "reason": "Un corsario de Berbería es una clase histórica concreta de pirata, no un filibustero en general."
+  },
+  {
+    "entry": "finura",
+    "candidate": "minucia",
+    "reason": "Una minucia es un detalle insignificante; finura es delicadeza o precisión."
+  },
+  {
+    "entry": "round2694-flema-temple",
+    "candidate": "indiferencia",
+    "reason": "La indiferencia es falta de interés; la flema describe calma o serenidad."
+  },
+  {
+    "entry": "follon",
+    "candidate": "excitación",
+    "reason": "La excitación puede ser una emoción intensa y no equivale a desorden o alboroto."
+  },
+  {
+    "entry": "foso",
+    "candidate": "brecha",
+    "reason": "Brecha es una abertura o ruptura, no un foso en general."
+  },
+  {
+    "entry": "foso",
+    "candidate": "cavidad",
+    "reason": "Cavidad es cualquier hueco interior y no equivale necesariamente a un foso."
+  },
+  {
+    "entry": "round2749-frugalidad-spending",
+    "candidate": "templanza",
+    "reason": "La templanza es moderación general; la frugalidad se refiere al gasto austero."
+  },
+  {
+    "entry": "round2750-frustrar-plan",
+    "candidate": "votar en contra",
+    "reason": "Votar en contra puede frustrar un plan, pero es una acción concreta y no un sinónimo general."
+  },
+  {
+    "entry": "round2764-furia-violence",
+    "candidate": "fuerza",
+    "reason": "Fuerza es capacidad física o intensidad; furia es ira o violencia desatada."
+  },
+  {
+    "entry": "round2774-gala-grace",
+    "candidate": "ánimo",
+    "reason": "Ánimo es energía o disposición, no gracia o elegancia."
+  },
+  {
+    "entry": "round2774-gala-grace",
+    "candidate": "brío",
+    "reason": "Brío es energía o decisión, no gracia o elegancia."
+  },
+  {
+    "entry": "round2798-garante-person",
+    "candidate": "aval",
+    "reason": "Aval suele nombrar la garantía, no a la persona garante."
+  },
+  {
+    "entry": "generosidad",
+    "candidate": "largeza",
+    "reason": "La forma candidata está mal escrita; la forma correcta es largueza."
+  },
+  {
+    "entry": "generosidad",
+    "candidate": "munificiencia",
+    "reason": "La forma candidata está mal escrita; la forma correcta es munificencia."
+  },
+  {
+    "entry": "genetico",
+    "candidate": "inherente",
+    "reason": "Inherente significa propio o inseparable; genético se refiere a los genes."
+  },
+  {
+    "entry": "genialidad",
+    "candidate": "hechicería",
+    "reason": "Hechicería es magia; no equivale a capacidad o ingenio extraordinario."
+  },
+  {
+    "entry": "genialidad",
+    "candidate": "magia",
+    "reason": "Magia es hechicería; no equivale a capacidad o ingenio extraordinario."
+  },
+  {
+    "entry": "glucido",
+    "candidate": "azúcar",
+    "reason": "El azúcar es un tipo de glúcido, no un equivalente general."
+  },
+  {
+    "entry": "glucido",
+    "candidate": "sacarosa",
+    "reason": "La sacarosa es un azúcar concreto, no un equivalente general."
+  },
+  {
+    "entry": "gozar",
+    "candidate": "deleitar",
+    "reason": "Deleitar significa causar placer a alguien; gozar expresa disfrutar o sentir placer."
+  },
+  {
+    "entry": "gozar",
+    "candidate": "encantarse",
+    "reason": "Encantarse expresa quedar fascinado y no sustituye gozar en general."
+  },
+  {
+    "entry": "round2868-grandeza-majesty",
+    "candidate": "enormidad",
+    "reason": "Enormidad expresa tamaño excesivo, no majestad o grandeza moral."
+  },
+  {
+    "entry": "round2875-gravamen-tax",
+    "candidate": "carga",
+    "reason": "Carga es un peso o responsabilidad y no necesariamente un tributo."
+  },
+  {
+    "entry": "round2875-gravamen-tax",
+    "candidate": "gabela",
+    "reason": "Gabela es una voz antigua y poco usada."
+  },
+  {
+    "entry": "graznar",
+    "candidate": "disputar",
+    "reason": "Disputar es discutir o competir, no graznar."
+  },
+  {
+    "entry": "graznar",
+    "candidate": "gritar",
+    "reason": "Gritar es elevar la voz, no producir necesariamente el sonido áspero de graznar."
+  },
+  {
+    "entry": "graznar",
+    "candidate": "lamentarse",
+    "reason": "Lamentarse es expresar pena, no graznar."
+  },
+  {
+    "entry": "graznar",
+    "candidate": "quejarse",
+    "reason": "Quejarse expresa malestar, no graznar."
+  },
+  {
+    "entry": "graznar",
+    "candidate": "renegar",
+    "reason": "Renegar es maldecir o rechazar, no graznar."
+  },
+  {
+    "entry": "round2984-hidratar-piel",
+    "candidate": "lavar",
+    "reason": "Lavar es limpiar con agua y no hidratar la piel."
+  },
+  {
+    "entry": "round2984-hidratar-piel",
+    "candidate": "mojar",
+    "reason": "Mojar humedece superficialmente y no equivale a hidratar."
+  },
+  {
+    "entry": "identificar-detectar",
+    "candidate": "describir",
+    "reason": "Describir aporta rasgos, pero no equivale a identificar algo."
+  },
+  {
+    "entry": "idolatrar",
+    "candidate": "heroificar",
+    "reason": "Heroificar no es una voz asentada de uso general."
+  },
+  {
+    "entry": "impactar",
+    "candidate": "deshonrar",
+    "reason": "Deshonrar es quitar honra; impactar no implica necesariamente deshonra."
+  },
+  {
+    "entry": "impertinencia-groseria",
+    "candidate": "boca",
+    "reason": "Boca solo se usa en locuciones para expresar descaro y no es un sinónimo independiente."
+  },
+  {
+    "entry": "impertinencia-groseria",
+    "candidate": "réplica",
+    "reason": "Una réplica puede ser impertinente, pero no equivale a impertinencia en general."
   }
 ]

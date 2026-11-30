@@ -11,6 +11,7 @@ const ROOT = path.resolve(__dirname, '../../..');
 const args = process.argv.slice(2);
 const lang = args.find(arg => arg === 'es' || arg === 'en');
 const dryRun = args.includes('--dry-run');
+const skipNoncanonical = args.includes('--skip-noncanonical');
 const selectedEntries = new Set();
 for (let i = 0; i < args.length; i += 1) {
   if (args[i] !== '--entry') continue;
@@ -20,7 +21,7 @@ for (let i = 0; i < args.length; i += 1) {
   i += 1;
 }
 if (!lang) {
-  console.error('Usage: node scripts/ingest/pipeline/apply-reviewed-synonym-additions.js <es|en> [--entry <id> ...] [--dry-run]');
+  console.error('Usage: node scripts/ingest/pipeline/apply-reviewed-synonym-additions.js <es|en> [--entry <id> ...] [--dry-run] [--skip-noncanonical]');
   process.exit(2);
 }
 
@@ -48,30 +49,49 @@ const selectedDecisions = selectedEntries.size
 const edits = new Map();
 let additions = 0;
 
+// Index every selected source entry in one pass. Reading all 3,000+ shards
+// once per decision made large reviewed batches needlessly expensive.
+const matchesByEntry = new Map(selectedDecisions.map(decision => [decision.entry, []]));
+for (const relative of shardFiles) {
+  const file = path.join(ROOT, relative);
+  const original = fs.readFileSync(file, 'utf8');
+  const idPattern = /"id":"([^"]+)"/g;
+  let match;
+  while ((match = idPattern.exec(original)) !== null) {
+    const matches = matchesByEntry.get(match[1]);
+    if (matches) matches.push({ file, relative, first: match.index, original });
+  }
+}
+
 for (const decision of selectedDecisions) {
   if (!decision.entry || !Array.isArray(decision.add) || decision.add.length === 0) {
     throw new Error(`${lang}: invalid synonym addition decision`);
   }
   const anchor = `"id":"${decision.entry}"`;
-  const matches = [];
-  for (const relative of shardFiles) {
-    const file = path.join(ROOT, relative);
-    const original = edits.get(file)?.text ?? fs.readFileSync(file, 'utf8');
-    const first = original.indexOf(anchor);
-    if (first >= 0) matches.push({ file, relative, first, original });
+  const matches = matchesByEntry.get(decision.entry) || [];
+  if (matches.length !== 1 && skipNoncanonical) {
+    console.log(`${lang}/${decision.entry}: registry only (${matches.length} source matches)`);
+    continue;
   }
   if (matches.length !== 1) {
     throw new Error(`${lang}/${decision.entry}: expected exactly one source entry, found ${matches.length}`);
   }
-  const { file, relative, first, original } = matches[0];
-  if (original.indexOf(anchor, first + anchor.length) >= 0) {
+  const { file, relative } = matches[0];
+  const original = edits.get(file)?.text ?? matches[0].original;
+  const currentFirst = original.indexOf(anchor);
+  if (currentFirst < 0) throw new Error(`${lang}/${decision.entry}: source entry disappeared from ${relative}`);
+  if (original.indexOf(anchor, currentFirst + anchor.length) >= 0) {
     throw new Error(`${lang}/${decision.entry}: duplicate id anchor in ${relative}`);
   }
-  const objectStart = original.lastIndexOf('{', first);
+  const objectStart = original.lastIndexOf('{', currentFirst);
   const objectEnd = findObjectEnd(original, objectStart);
   const objectText = original.slice(objectStart, objectEnd);
   const parsed = JSON.parse(objectText);
   if (parsed.id !== decision.entry || !Array.isArray(parsed.synonyms)) {
+    if (skipNoncanonical) {
+      console.log(`${lang}/${decision.entry}: registry only (source object is a patch or example)`);
+      continue;
+    }
     throw new Error(`${lang}/${decision.entry}: source object shape changed in ${relative}`);
   }
   const before = new Set(parsed.synonyms.map(normalize));

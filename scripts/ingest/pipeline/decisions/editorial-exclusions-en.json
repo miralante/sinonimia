@@ -156242,5 +156242,110 @@
     "id": "round3503-archpriest-england",
     "word": "archpriest",
     "reason": "Narrow historical title for the former head of Roman Catholic clergy in England, 1598–1623; little-known and obsolete."
+  },
+  {
+    "id": "round3503-ardent-burning",
+    "word": "ardent",
+    "reason": "Collins marca como raro el sentido «burning»; se conserva el uso general referido a sentimientos intensos y entusiasmo."
+  },
+  {
+    "id": "argonaut",
+    "word": "Argonaut",
+    "reason": "Nombre de un personaje de la mitología griega, impropio como entrada general según el criterio de exclusión de nombres propios."
+  },
+  {
+    "id": "round3505-argonaut-adventurer",
+    "word": "argonaut",
+    "reason": "Uso figurado raro y poco conocido derivado del nombre de los argonautas; no es vocabulario general."
+  },
+  {
+    "id": "round3505-argonaut-gold-rush",
+    "word": "argonaut",
+    "reason": "Designación histórica poco conocida de quienes participaron en la fiebre del oro de California."
+  },
+  {
+    "id": "round3505-argot-secret",
+    "word": "argot",
+    "reason": "Sentido histórico de argot secreto asociado a grupos cerrados; se solapa con la definición general conservada y es de alcance más restringido."
+  },
+  {
+    "id": "arian",
+    "word": "Arian",
+    "reason": "Adjetivo y sustantivo eponímicos para Arius y sus seguidores; se limita a una doctrina religiosa especializada y poco conocida."
+  },
+  {
+    "id": "arianism",
+    "word": "arianism",
+    "reason": "Doctrina teológica histórica especializada y poco conocida; no cumple el criterio de vocabulario general."
+  },
+  {
+    "id": "aristocratism",
+    "word": "Aristocratism",
+    "reason": "Abstract noun for belief in rule by aristocrats; Collins records it, but it is a rare and little-known political term."
+  },
+  {
+    "id": "round3507-aristocratism-principles",
+    "word": "aristocratism",
+    "reason": "Rare abstract noun for aristocratic principles; it is little-known and duplicates the specialist sense of the same lemma."
+  },
+  {
+    "id": "aristophanic",
+    "word": "Aristophanic",
+    "reason": "Adjective derived from the proper name Aristophanes, used for the Greek playwright or his works; it is an obscure literary and historical eponym."
+  },
+  {
+    "id": "aristotelian",
+    "word": "Aristotelian",
+    "reason": "Adjective derived from Aristotle and his philosophy; it is an eponym used in specialized philosophy, outside general vocabulary."
+  },
+  {
+    "id": "round3507-aristotelian-follower",
+    "word": "Aristotelian",
+    "reason": "A specialist, eponymic label for a follower of Aristotle; it is not general-purpose vocabulary."
+  },
+  {
+    "id": "arm-stroke",
+    "word": "arm stroke",
+    "reason": "Context-specific phrase for a swimming movement; it is specialized sports vocabulary and not a general-purpose lexical entry."
+  },
+  {
+    "id": "armagnac",
+    "word": "Armagnac",
+    "reason": "Name of a brandy from the Armagnac region in France; it is a geographically specific product name derived from a place name."
+  },
+  {
+    "id": "round3509-armchair-figurative",
+    "word": "armchair",
+    "reason": "The definition gives «armchair» a standalone noun sense meaning a person; Collins supports «armchair» as an adjective in phrases such as «armchair critic», so this entry has an inaccurate part of speech and definition."
+  },
+  {
+    "id": "armenian-2",
+    "word": "Armenian",
+    "reason": "Adjective meaning from or relating to Armenia, its people, or culture; this is a demonym and is excluded by the editorial criteria."
+  },
+  {
+    "id": "round3511-armour-animal",
+    "word": "armour",
+    "reason": "Specialized sense for the protective outer covering of animals; the project excludes animal-specific vocabulary."
+  },
+  {
+    "id": "aromatherapy-2",
+    "word": "Aromatherapy",
+    "reason": "This definition repeats the retained general aromatherapy sense without adding a distinct meaning."
+  },
+  {
+    "id": "arquebus",
+    "word": "arquebus",
+    "reason": "Historical firearm used before the musket; it is an obsolete weapon name and little-known outside specialist history."
+  },
+  {
+    "id": "arracacha",
+    "word": "Arracacha",
+    "reason": "A root crop identified by Collins as a South American plant and popular food in South America; its reference is region-specific and little-known to a general English reader."
+  },
+  {
+    "id": "arrest-warrant-2",
+    "word": "arrest warrant",
+    "reason": "This entry conflates an arrest warrant, which authorizes taking a person into custody, with a search warrant, which authorizes searching a place; its definition is inaccurate."
   }
 ]

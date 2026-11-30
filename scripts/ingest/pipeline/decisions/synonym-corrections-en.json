@@ -270239,5 +270239,11 @@
         "text": "The rule was expressed as a maxim and helped everyone remember it."
       }
     }
+  },
+  {
+    "entry": "round2800-peripatetic-philosopher",
+    "remove": [
+      "Aristotelian"
+    ]
   }
 ]

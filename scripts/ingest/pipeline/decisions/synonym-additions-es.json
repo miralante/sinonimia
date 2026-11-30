@@ -296,20 +296,25 @@
       "chanza",
       "burla",
       "guasa",
-      "befa"
+      "befa",
+      "cuchufleta",
+      "comentario burlón",
+      "pulla"
     ],
     "source": "https://dle.rae.es/chufleta",
-    "note": "El DLE lista chanza, burla, guasa y befa como sinónimos de chufleta en la acepción coloquial de broma o chanza."
+    "note": "Cuchufleta figura entre los sinónimos del DLE; comentario burlón y pulla conservan el sentido de broma o comentario mordaz."
   },
   {
     "entry": "cuchufleta",
     "add": [
       "chanza",
       "burla",
-      "zumba"
+      "zumba",
+      "chufleta",
+      "chiste"
     ],
     "source": "https://dle.rae.es/cuchufleta",
-    "note": "El DLE lista chanza, burla y zumba como sinónimos de cuchufleta en la acepción coloquial de broma o chanza."
+    "note": "El DLE remite cuchufleta a chufleta; chiste coincide con el sentido informal de broma."
   },
   {
     "entry": "gravamen",
@@ -360,10 +365,12 @@
     "add": [
       "desobediencia",
       "quebrantamiento",
-      "vulneración"
+      "vulneración",
+      "falta",
+      "violación"
     ],
-    "source": "https://dle.rae.es/contravención",
-    "note": "El DLE enumera desobediencia, quebrantamiento y vulneración entre los sinónimos de contravención en el sentido de infringir una norma; la ficha distingue ese sentido legal."
+    "source": "https://dle.rae.es/contravenci%C3%B3n",
+    "note": "Falta y violación conservan el sentido de infringir una norma."
   },
   {
     "entry": "gravamen",
@@ -396,8 +403,7 @@
   {
     "entry": "localizacion",
     "add": [
-      "emplazamiento",
-      "colocación"
+      "emplazamiento"
     ],
     "source": "https://dle.rae.es/localización",
     "note": "El DLE lista emplazamiento y colocación como sinónimos de localización en la acepción de acción y efecto de localizar."
@@ -680,5 +686,1614 @@
     ],
     "source": "https://dle.rae.es/camorrero",
     "note": "Peleador recoge el sentido de persona propensa a buscar peleas."
+  },
+  {
+    "entry": "carcamal",
+    "add": [
+      "vejestorio"
+    ],
+    "source": "https://dle.rae.es/vejestorio",
+    "note": "El DLE recoge carcamal como sinónimo de vejestorio para la acepción despectiva de persona muy vieja."
+  },
+  {
+    "entry": "castrar",
+    "add": [
+      "esterilizar"
+    ],
+    "source": "https://dle.rae.es/castrar",
+    "note": "Se añade solo para el sentido de extirpar o inutilizar los órganos reproductores; no para los demás sentidos de castrar."
+  },
+  {
+    "entry": "cauce",
+    "add": [
+      "lecho del río"
+    ],
+    "source": "https://dle.rae.es/cauce",
+    "note": "El DLE define cauce como lecho de los ríos y arroyos; la expresión conserva el sentido geográfico de la ficha."
+  },
+  {
+    "entry": "cautivar",
+    "add": [
+      "encantar"
+    ],
+    "source": "https://dle.rae.es/cautivar",
+    "note": "El DLE lista encantar para el sentido de atraer o ganar la atención, el afecto o la voluntad de alguien."
+  },
+  {
+    "entry": "cenizo",
+    "add": [
+      "aguafiestas"
+    ],
+    "source": "https://dle.rae.es/cenizo",
+    "note": "El DLE lista aguafiestas como sinónimo de cenizo aplicado a una persona que trae mala suerte o la trae a otros."
+  },
+  {
+    "entry": "certamen",
+    "add": [
+      "competición"
+    ],
+    "source": "https://dle.rae.es/certamen",
+    "note": "El DLE lista competición para el sentido de concurso o certamen abierto."
+  },
+  {
+    "entry": "certidumbre",
+    "add": [
+      "convicción"
+    ],
+    "source": "https://dle.rae.es/certidumbre",
+    "note": "El DLE lista convicción como sinónimo de certidumbre en el sentido de certeza."
+  },
+  {
+    "entry": "censurar",
+    "add": [
+      "reprender",
+      "reprobar",
+      "reprochar"
+    ],
+    "source": "https://dle.rae.es/censurar",
+    "note": "El DLE lista estas tres voces para el sentido de corregir o reprobar algo o a alguien."
+  },
+  {
+    "entry": "chauvinismo",
+    "add": [
+      "jingoísmo",
+      "ultranacionalismo"
+    ],
+    "source": "https://dle.rae.es/chauvinismo",
+    "note": "Se aceptan para la exaltación nacional desmesurada; conservan el matiz de adhesión nacionalista extrema."
+  },
+  {
+    "entry": "chovinismo",
+    "add": [
+      "jingoísmo",
+      "patrioterismo",
+      "ultranacionalismo"
+    ],
+    "source": "https://dle.rae.es/chovinismo",
+    "note": "Patrioterismo está listado por el DLE bajo chauvinismo; jingoísmo y ultranacionalismo expresan la misma exaltación nacional extrema en el sentido propuesto."
+  },
+  {
+    "entry": "charlador",
+    "add": [
+      "charlatán",
+      "cotorra",
+      "parlanchín"
+    ],
+    "source": "https://dle.rae.es/charlador",
+    "note": "El DLE lista charlatán como sinónimo de charlador; charlatán recoge cotorra y parlanchín para el sentido de persona que habla mucho."
+  },
+  {
+    "entry": "cloro-bleach-cleaning-liquid",
+    "add": [
+      "agua de Javel"
+    ],
+    "source": "https://dle.rae.es/cloro",
+    "note": "Agua de Javel es la denominación de una disolución blanqueadora que coincide con el líquido de limpieza descrito."
+  },
+  {
+    "entry": "cobijar",
+    "add": [
+      "albergar",
+      "amparar"
+    ],
+    "source": "https://dle.rae.es/cobijar",
+    "note": "Albergar coincide con dar refugio y amparar con proteger; ambos conservan sentidos de cobijar."
+  },
+  {
+    "entry": "colmar",
+    "add": [
+      "rellenar"
+    ],
+    "source": "https://dle.rae.es/colmar",
+    "note": "Rellenar coincide con colmar en el sentido de llenar un espacio o recipiente."
+  },
+  {
+    "entry": "confortar",
+    "add": [
+      "alentar",
+      "solazar"
+    ],
+    "source": "https://dle.rae.es/confortar",
+    "note": "Alentar y solazar se ajustan a dar ánimo o consuelo, uno de los sentidos de confortar."
+  },
+  {
+    "entry": "congoja",
+    "add": [
+      "ansia"
+    ],
+    "source": "https://dle.rae.es/congoja",
+    "note": "Ansia coincide con el sentido de angustia o inquietud intensa de congoja."
+  },
+  {
+    "entry": "conjurar-4",
+    "add": [
+      "evocar",
+      "llamar"
+    ],
+    "source": "https://dle.rae.es/conjurar",
+    "note": "Evocar y llamar coinciden con el sentido de hacer comparecer o invocar un espíritu."
+  },
+  {
+    "entry": "consocio",
+    "add": [
+      "asociado",
+      "copartícipe"
+    ],
+    "source": "https://dle.rae.es/consocio",
+    "note": "Ambas voces designan a quien comparte una asociación o participa con otro en una empresa."
+  },
+  {
+    "entry": "constatar",
+    "add": [
+      "comprobar"
+    ],
+    "source": "https://dle.rae.es/constatar",
+    "note": "Comprobar es la equivalencia directa para verificar que un hecho es cierto."
+  },
+  {
+    "entry": "contendiente",
+    "add": [
+      "adversario",
+      "competidor",
+      "contrincante"
+    ],
+    "source": "https://dle.rae.es/contendiente",
+    "note": "Las tres voces designan a quien compite contra otra persona o equipo."
+  },
+  {
+    "entry": "contrincante",
+    "add": [
+      "adversario",
+      "contendiente",
+      "rival"
+    ],
+    "source": "https://dle.rae.es/contrincante",
+    "note": "Estas voces designan a la persona que compite con otra."
+  },
+  {
+    "entry": "corregir-moderar-actividad",
+    "add": [
+      "atemperar"
+    ],
+    "source": "https://dle.rae.es/atemperar",
+    "note": "Atemperar coincide con disminuir o moderar la intensidad de algo."
+  },
+  {
+    "entry": "correspondiente",
+    "add": [
+      "acertado",
+      "adecuado",
+      "conveniente",
+      "idóneo"
+    ],
+    "source": "https://dle.rae.es/correspondiente",
+    "note": "Estas voces conservan el sentido de algo apropiado o adecuado para una situación."
+  },
+  {
+    "entry": "correveidile",
+    "add": [
+      "murmurador"
+    ],
+    "source": "https://dle.rae.es/correveidile",
+    "note": "Murmurador coincide con la persona que difunde chismes; las otras propuestas aluden a indiscreción, delación o curiosidad."
+  },
+  {
+    "entry": "cuajar",
+    "add": [
+      "condensar"
+    ],
+    "source": "https://dle.rae.es/cuajar",
+    "note": "Condensar coincide con espesar un líquido, uno de los sentidos de cuajar."
+  },
+  {
+    "entry": "cuchillada",
+    "add": [
+      "corte profundo"
+    ],
+    "source": "https://dle.rae.es/cuchillada",
+    "note": "Corte profundo describe la herida causada por un cuchillo u otra arma con filo."
+  },
+  {
+    "entry": "dadiva",
+    "add": [
+      "presente"
+    ],
+    "source": "https://dle.rae.es/d%C3%A1diva",
+    "note": "Presente coincide con la cosa que se da gratuitamente."
+  },
+  {
+    "entry": "debilidad-punto-vulnerable",
+    "add": [
+      "defecto"
+    ],
+    "source": "https://dle.rae.es/debilidad",
+    "note": "Defecto coincide con el sentido de punto vulnerable o aspecto débil."
+  },
+  {
+    "entry": "deceso",
+    "add": [
+      "defunción",
+      "expiración",
+      "partida",
+      "tránsito"
+    ],
+    "source": "https://dle.rae.es/deceso",
+    "note": "Estas voces nombran la muerte; expiración, partida y tránsito se usan también como denominaciones eufemísticas."
+  },
+  {
+    "entry": "dechado",
+    "add": [
+      "ejemplar",
+      "muestra"
+    ],
+    "source": "https://dle.rae.es/dechado",
+    "note": "Ejemplar y muestra pueden nombrar un modelo o caso que sirve de ejemplo."
+  },
+  {
+    "entry": "delator",
+    "add": [
+      "informante"
+    ],
+    "source": "https://dle.rae.es/delator",
+    "note": "Informante coincide con quien acusa o revela información; las demás propuestas son un infiltrado, un soplón regional o una forma anticuada."
+  },
+  {
+    "entry": "deleitar",
+    "add": [
+      "cautivar",
+      "fascinar"
+    ],
+    "source": "https://dle.rae.es/deleitar",
+    "note": "El DLE lista cautivar y fascinar como sinónimos de producir deleite."
+  },
+  {
+    "entry": "denso",
+    "add": [
+      "espeso"
+    ],
+    "source": "https://dle.rae.es/denso",
+    "note": "Espeso coincide con denso en la descripción de una materia concentrada o compacta."
+  },
+  {
+    "entry": "desalentar",
+    "add": [
+      "abatir"
+    ],
+    "source": "https://dle.rae.es/desalentar",
+    "note": "Abatir coincide con quitar el ánimo a alguien."
+  },
+  {
+    "entry": "desamparar",
+    "add": [
+      "dejar",
+      "desasistir"
+    ],
+    "source": "https://dle.rae.es/desamparar",
+    "note": "El DLE lista dejar y desasistir para el sentido de abandonar a alguien sin amparo."
+  },
+  {
+    "entry": "desaseado",
+    "add": [
+      "desarreglado"
+    ],
+    "source": "https://dle.rae.es/desaseado",
+    "note": "Desarreglado coincide con la falta de arreglo o aseo personal."
+  },
+  {
+    "entry": "desasosiego",
+    "add": [
+      "agitación"
+    ],
+    "source": "https://dle.rae.es/desasosiego",
+    "note": "Agitación coincide con la falta de calma o sosiego."
+  },
+  {
+    "entry": "descartar",
+    "add": [
+      "eliminar"
+    ],
+    "source": "https://dle.rae.es/descartar",
+    "note": "Eliminar coincide con apartar o quitar algo que no se considera útil o adecuado."
+  },
+  {
+    "entry": "descollar",
+    "add": [
+      "destacarse"
+    ],
+    "source": "https://dle.rae.es/descollar",
+    "note": "Destacarse coincide con sobresalir o llamar la atención por encima de otros."
+  },
+  {
+    "entry": "desechar-dejar-de-usar",
+    "add": [
+      "descartar",
+      "deshacerse"
+    ],
+    "source": "https://dle.rae.es/desechar",
+    "note": "Descartar y deshacerse coinciden con dejar de usar algo y apartarlo."
+  },
+  {
+    "entry": "desechar-expulsar-o-arrojar",
+    "add": [
+      "descartar",
+      "echar",
+      "expulsar",
+      "tirar"
+    ],
+    "source": "https://dle.rae.es/desechar",
+    "note": "Estas voces coinciden con expulsar o lanzar algo fuera."
+  },
+  {
+    "entry": "deslizar-resbalar",
+    "add": [
+      "deslizarse",
+      "resbalarse"
+    ],
+    "source": "https://dle.rae.es/deslizar",
+    "note": "Deslizarse y resbalarse coinciden con moverse sin control sobre una superficie lisa o mojada."
+  },
+  {
+    "entry": "despilfarrador",
+    "add": [
+      "dilapidador"
+    ],
+    "source": "https://dle.rae.es/despilfarrador",
+    "note": "Dilapidador designa a quien gasta bienes o dinero sin medida."
+  },
+  {
+    "entry": "desposar-2",
+    "add": [
+      "contraer esponsales"
+    ],
+    "source": "https://dle.rae.es/desposar",
+    "note": "Contraer esponsales coincide con prometerse antes del matrimonio."
+  },
+  {
+    "entry": "desposar-3",
+    "add": [
+      "contraer nupcias",
+      "enlazarse",
+      "matrimoniarse"
+    ],
+    "source": "https://dle.rae.es/desposar",
+    "note": "Estas formas significan contraer matrimonio; llevar al altar se refiere específicamente a la ceremonia."
+  },
+  {
+    "entry": "desposeer",
+    "add": [
+      "desnudar"
+    ],
+    "source": "https://dle.rae.es/desposeer",
+    "note": "Desnudar puede usarse figuradamente para quitar a alguien lo que posee."
+  },
+  {
+    "entry": "despota-2",
+    "add": [
+      "autócrata"
+    ],
+    "source": "https://dle.rae.es/d%C3%A9spota",
+    "note": "Autócrata designa a quien ejerce el poder de forma autoritaria, como el déspota de esta ficha."
+  },
+  {
+    "entry": "desproposito",
+    "add": [
+      "barbaridad"
+    ],
+    "source": "https://dle.rae.es/despropósito",
+    "note": "Barbaridad puede designar una acción o dicho disparatado, como despropósito."
+  },
+  {
+    "entry": "detectar",
+    "add": [
+      "encontrar"
+    ],
+    "source": "https://dle.rae.es/detectar",
+    "note": "Encontrar puede expresar el descubrimiento de algo que se detecta."
+  },
+  {
+    "entry": "detestar",
+    "add": [
+      "abominar"
+    ],
+    "source": "https://dle.rae.es/detestar",
+    "note": "Abominar es sentir aversión intensa, como detestar."
+  },
+  {
+    "entry": "diestro-2",
+    "add": [
+      "competente",
+      "habilidoso",
+      "mañoso"
+    ],
+    "source": "https://dle.rae.es/diestro",
+    "note": "Las tres formas pueden describir a quien actúa con destreza en la acepción de esta ficha."
+  },
+  {
+    "entry": "difundir-2",
+    "add": [
+      "diseminar"
+    ],
+    "source": "https://dle.rae.es/difundir",
+    "note": "Diseminar equivale a extender o propagar algo en esta acepción."
+  },
+  {
+    "entry": "difundir-3",
+    "add": [
+      "diseminar"
+    ],
+    "source": "https://dle.rae.es/difundir",
+    "note": "Diseminar equivale a extender o propagar algo en esta acepción."
+  },
+  {
+    "entry": "digerir-2",
+    "add": [
+      "absorber"
+    ],
+    "source": "https://dle.rae.es/digerir",
+    "note": "Absorber puede expresar asimilar o incorporar algo, como en esta acepción figurada de digerir."
+  },
+  {
+    "entry": "dignificar-2",
+    "add": [
+      "ennoblecer"
+    ],
+    "source": "https://dle.rae.es/dignificar",
+    "note": "Ennoblecer es conferir dignidad o elevar el valor de alguien o algo."
+  },
+  {
+    "entry": "dignificar",
+    "add": [
+      "ennoblecer"
+    ],
+    "source": "https://dle.rae.es/dignificar",
+    "note": "Ennoblecer es conferir dignidad o elevar el valor de alguien o algo."
+  },
+  {
+    "entry": "dilapidar",
+    "add": [
+      "prodigar"
+    ],
+    "source": "https://dle.rae.es/dilapidar",
+    "note": "Prodigar puede significar gastar o emplear algo en abundancia."
+  },
+  {
+    "entry": "diligencia-2",
+    "add": [
+      "trámite legal"
+    ],
+    "source": "https://dle.rae.es/diligencia",
+    "note": "En el uso jurídico una diligencia es un trámite o actuación formal."
+  },
+  {
+    "entry": "dinamismo-2",
+    "add": [
+      "animación",
+      "energía",
+      "marcha"
+    ],
+    "source": "https://dle.rae.es/dinamismo",
+    "note": "Estas voces describen actividad, movimiento o energía en la acepción de dinamismo."
+  },
+  {
+    "entry": "dinamismo",
+    "add": [
+      "actividad",
+      "animación",
+      "marcha"
+    ],
+    "source": "https://dle.rae.es/dinamismo",
+    "note": "Estas voces describen actividad o movimiento en la acepción de dinamismo."
+  },
+  {
+    "entry": "discontinuar",
+    "add": [
+      "parar"
+    ],
+    "source": "https://dle.rae.es/discontinuar",
+    "note": "Parar puede sustituir discontinuar cuando se interrumpe o se deja de hacer algo."
+  },
+  {
+    "entry": "disimular",
+    "add": [
+      "cubrir",
+      "tapar"
+    ],
+    "source": "https://dle.rae.es/disimular",
+    "note": "Cubrir y tapar pueden ocultar algo, como disimular en esta acepción."
+  },
+  {
+    "entry": "diva",
+    "add": [
+      "prima donna"
+    ],
+    "source": "https://dle.rae.es/diva",
+    "note": "Prima donna designa a la cantante principal de una ópera, como diva en su sentido teatral."
+  },
+  {
+    "entry": "ejemplar",
+    "add": [
+      "dechado",
+      "ejemplo",
+      "modelo"
+    ],
+    "source": "https://dle.rae.es/ejemplar",
+    "note": "Dechado, ejemplo y modelo pueden designar algo que sirve de referencia en esta acepción."
+  },
+  {
+    "entry": "ejemplificar",
+    "add": [
+      "ofrecer como ejemplo"
+    ],
+    "source": "https://dle.rae.es/ejemplificar",
+    "note": "Ejemplificar es presentar u ofrecer algo como ejemplo."
+  },
+  {
+    "entry": "ejercer",
+    "add": [
+      "llevar a cabo"
+    ],
+    "source": "https://dle.rae.es/ejercer",
+    "note": "Llevar a cabo puede sustituir ejercer cuando se realiza una función, actividad o derecho."
+  },
+  {
+    "entry": "eludir",
+    "add": [
+      "rehuir"
+    ],
+    "source": "https://dle.rae.es/eludir",
+    "note": "Rehuir y eludir significan evitar algo o apartarse de ello."
+  },
+  {
+    "entry": "embargar",
+    "add": [
+      "confiscar",
+      "secuestrar"
+    ],
+    "source": "https://dle.rae.es/embargar",
+    "note": "Confiscar y secuestrar pueden designar la retención legal de bienes en esta acepción."
+  },
+  {
+    "entry": "embarullar",
+    "add": [
+      "desconcertar",
+      "mezclar"
+    ],
+    "source": "https://dle.rae.es/embarullar",
+    "note": "Desconcertar y mezclar pueden expresar confundir o revolver algo en esta acepción."
+  },
+  {
+    "entry": "distribuir",
+    "add": [
+      "adjudicar"
+    ],
+    "source": "https://dle.rae.es/distribuir",
+    "note": "Adjudicar equivale a asignar algo a alguien en la acepción de repartir o asignar."
+  },
+  {
+    "entry": "embaucar",
+    "add": [
+      "enredar",
+      "timar"
+    ],
+    "source": "https://dle.rae.es/embaucar",
+    "note": "Enredar y timar pueden significar engañar en esta acepción de embaucar."
+  },
+  {
+    "entry": "embrollo",
+    "add": [
+      "maraña",
+      "revoltijo"
+    ],
+    "source": "https://dle.rae.es/embrollo",
+    "note": "Maraña y revoltijo describen algo confuso, mezclado o enredado."
+  },
+  {
+    "entry": "embrujar-fascinar",
+    "add": [
+      "encantar",
+      "hipnotizar",
+      "magnetizar"
+    ],
+    "source": "https://dle.rae.es/embrujar",
+    "note": "Las tres formas pueden expresar fascinar o ejercer una atracción intensa."
+  },
+  {
+    "entry": "embrujo-fascinacion",
+    "add": [
+      "encantamiento"
+    ],
+    "source": "https://dle.rae.es/embrujo",
+    "note": "Encantamiento designa una fascinación o hechizo, como embrujo."
+  },
+  {
+    "entry": "emperejilar",
+    "add": [
+      "atildar",
+      "emperifollar"
+    ],
+    "source": "https://dle.rae.es/emperejilar",
+    "note": "Atildar y emperifollar significan adornar o acicalar con esmero."
+  },
+  {
+    "entry": "emperifollar",
+    "add": [
+      "atildar",
+      "emperejilar"
+    ],
+    "source": "https://dle.rae.es/emperifollar",
+    "note": "Atildar y emperejilar significan adornar o acicalar con esmero."
+  },
+  {
+    "entry": "emplazamiento-lugar",
+    "add": [
+      "localización",
+      "lugar",
+      "posición",
+      "radicación"
+    ],
+    "source": "https://dle.rae.es/emplazamiento",
+    "note": "Estas voces pueden nombrar el sitio o ubicación de algo en esta acepción."
+  },
+  {
+    "entry": "enflaquecer-become-thin",
+    "add": [
+      "bajar peso",
+      "rebajar"
+    ],
+    "source": "https://dle.rae.es/enflaquecer",
+    "note": "Bajar peso y rebajar pueden expresar una disminución del peso o del grosor en esta acepción."
+  },
+  {
+    "entry": "enflaquecer",
+    "add": [
+      "bajar peso",
+      "perder peso",
+      "rebajar"
+    ],
+    "source": "https://dle.rae.es/enflaquecer",
+    "note": "Estas expresiones describen hacerse más delgado o perder peso."
+  },
+  {
+    "entry": "enfrascarse",
+    "add": [
+      "absorberse",
+      "abstraerse",
+      "sumergirse"
+    ],
+    "source": "https://dle.rae.es/enfrascarse",
+    "note": "Estas formas pueden significar concentrarse profundamente o quedar absorto."
+  },
+  {
+    "entry": "enfriar",
+    "add": [
+      "refrigerar"
+    ],
+    "source": "https://dle.rae.es/enfriar",
+    "note": "Refrigerar y enfriar significan hacer que algo baje de temperatura."
+  },
+  {
+    "entry": "enfurecer",
+    "add": [
+      "sulfurar"
+    ],
+    "source": "https://dle.rae.es/enfurecer",
+    "note": "Sulfurar puede significar enfurecer o irritar mucho."
+  },
+  {
+    "entry": "engalanar-person-2341",
+    "add": [
+      "acicalar",
+      "adornar",
+      "ataviar",
+      "atildar",
+      "emperejilar",
+      "emperifollar"
+    ],
+    "source": "https://dle.rae.es/engalanar",
+    "note": "Estas voces pueden significar adornar o arreglar a una persona para que luzca mejor."
+  },
+  {
+    "entry": "engalanar",
+    "add": [
+      "acicalar",
+      "ataviar",
+      "atildar",
+      "emperifollar"
+    ],
+    "source": "https://dle.rae.es/engalanar",
+    "note": "Estas voces pueden significar adornar o arreglar a una persona para que luzca mejor."
+  },
+  {
+    "entry": "engatusar",
+    "add": [
+      "engañar",
+      "timar"
+    ],
+    "source": "https://dle.rae.es/engatusar",
+    "note": "Engañar y timar pueden expresar embaucar con halagos o artimañas."
+  },
+  {
+    "entry": "enhebrar",
+    "add": [
+      "encordar",
+      "enfilar",
+      "engarzar"
+    ],
+    "source": "https://dle.rae.es/enhebrar",
+    "note": "Encordar, enfilar y engarzar pueden significar pasar o ensartar un hilo o cordón."
+  },
+  {
+    "entry": "round2357-enigma-mystery",
+    "add": [
+      "acertijo",
+      "adivinanza",
+      "rompecabezas"
+    ],
+    "source": "https://dle.rae.es/enigma",
+    "note": "Acertijo, adivinanza y rompecabezas pueden designar algo difícil de resolver."
+  },
+  {
+    "entry": "enigma",
+    "add": [
+      "misterio",
+      "rompecabezas"
+    ],
+    "source": "https://dle.rae.es/enigma",
+    "note": "Misterio y rompecabezas pueden designar algo difícil de comprender o resolver."
+  },
+  {
+    "entry": "round2368-enmascarar-ocultar",
+    "add": [
+      "disfrazar"
+    ],
+    "source": "https://dle.rae.es/enmascarar",
+    "note": "Disfrazar puede significar ocultar o cambiar la apariencia de algo en esta acepción."
+  },
+  {
+    "entry": "enmascarar",
+    "add": [
+      "disimular"
+    ],
+    "source": "https://dle.rae.es/enmascarar",
+    "note": "Disimular puede significar ocultar o encubrir una intención o característica."
+  },
+  {
+    "entry": "enredar",
+    "add": [
+      "atrapar"
+    ],
+    "source": "https://dle.rae.es/enredar",
+    "note": "Atrapar puede describir enredar o prender algo en una red o maraña."
+  },
+  {
+    "entry": "round2374-enredar-catch-net",
+    "add": [
+      "enmarañar"
+    ],
+    "source": "https://dle.rae.es/enredar",
+    "note": "Enmarañar y enredar significan enredar algo hasta complicarlo o atraparlo."
+  },
+  {
+    "entry": "round2374-enredo-tangle",
+    "add": [
+      "embrollo",
+      "laberinto",
+      "revoltijo"
+    ],
+    "source": "https://dle.rae.es/enredo",
+    "note": "Estas voces pueden nombrar un conjunto confuso o difícil de resolver."
+  },
+  {
+    "entry": "enredo",
+    "add": [
+      "embrollo",
+      "laberinto",
+      "maraña",
+      "revoltijo"
+    ],
+    "source": "https://dle.rae.es/enredo",
+    "note": "Estas voces pueden nombrar un conjunto confuso o difícil de resolver."
+  },
+  {
+    "entry": "enrevesado",
+    "add": [
+      "complejo"
+    ],
+    "source": "https://dle.rae.es/enrevesado",
+    "note": "Complejo y enrevesado describen algo difícil de entender o resolver."
+  },
+  {
+    "entry": "round2375-enriquecer-improve",
+    "add": [
+      "ameliorar",
+      "perfeccionar"
+    ],
+    "source": "https://dle.rae.es/enriquecer",
+    "note": "Ameliorar y perfeccionar pueden significar mejorar o hacer más valioso algo."
+  },
+  {
+    "entry": "enrollado",
+    "add": [
+      "bobinado",
+      "enroscado"
+    ],
+    "source": "https://dle.rae.es/enrollado",
+    "note": "Bobinado y enroscado describen algo enrollado en forma de rollo o espiral."
+  },
+  {
+    "entry": "ensimismarse",
+    "add": [
+      "absorberse",
+      "concentrarse",
+      "enfrascarse",
+      "sumergirse"
+    ],
+    "source": "https://dle.rae.es/ensimismarse",
+    "note": "Estas formas pueden expresar quedar absorto o concentrado en pensamientos o actividad."
+  },
+  {
+    "entry": "round2372-enormidad-atrocity",
+    "add": [
+      "bestialidad",
+      "burrada"
+    ],
+    "source": "https://dle.rae.es/enormidad",
+    "note": "Bestialidad y burrada pueden nombrar una acción o cosa muy grave o disparatada."
+  },
+  {
+    "entry": "entallador",
+    "add": [
+      "tallador"
+    ],
+    "source": "https://dle.rae.es/entallador",
+    "note": "Tallador es quien talla o esculpe, como entallador en esta acepción."
+  },
+  {
+    "entry": "envalentonar",
+    "add": [
+      "alentar",
+      "dar ánimos"
+    ],
+    "source": "https://dle.rae.es/envalentonar",
+    "note": "Alentar y dar ánimos pueden infundir valor o ánimo a alguien."
+  },
+  {
+    "entry": "escalofrio",
+    "add": [
+      "tiritón"
+    ],
+    "source": "https://dle.rae.es/escalofrío",
+    "note": "Tiritón es un temblor breve que puede sentirse como un escalofrío."
+  },
+  {
+    "entry": "round2449-escandalizar-offend",
+    "add": [
+      "chocar",
+      "consternar",
+      "horrorizar",
+      "impactar"
+    ],
+    "source": "https://dle.rae.es/escandalizar",
+    "note": "Estas formas pueden causar escándalo o una impresión de ofensa y horror."
+  },
+  {
+    "entry": "escasez",
+    "add": [
+      "deficiencia"
+    ],
+    "source": "https://dle.rae.es/escasez",
+    "note": "Deficiencia puede significar falta o escasez de algo."
+  },
+  {
+    "entry": "espectro",
+    "add": [
+      "sombra"
+    ],
+    "source": "https://dle.rae.es/espectro",
+    "note": "Sombra puede designar una aparición o figura espectral."
+  },
+  {
+    "entry": "espita",
+    "add": [
+      "llave de tonel"
+    ],
+    "source": "https://dle.rae.es/espita",
+    "note": "Llave de tonel es una denominación descriptiva de una espita."
+  },
+  {
+    "entry": "estatus",
+    "add": [
+      "categoría",
+      "jerarquía",
+      "nivel"
+    ],
+    "source": "https://dle.rae.es/estatus",
+    "note": "Estas voces pueden designar la posición o rango social de alguien."
+  },
+  {
+    "entry": "estigmatizar",
+    "add": [
+      "calificar",
+      "tildar"
+    ],
+    "source": "https://dle.rae.es/estigmatizar",
+    "note": "Calificar y tildar pueden atribuir a alguien una característica, a menudo despectiva."
+  },
+  {
+    "entry": "estimular-activate-function",
+    "add": [
+      "animar",
+      "dar ánimos",
+      "incitar",
+      "motivar"
+    ],
+    "source": "https://dle.rae.es/estimular",
+    "note": "Estas formas pueden impulsar o animar una acción o función."
+  },
+  {
+    "entry": "estropear",
+    "add": [
+      "arruinar"
+    ],
+    "source": "https://dle.rae.es/estropear",
+    "note": "Arruinar puede significar estropear o echar a perder algo."
+  },
+  {
+    "entry": "eternidad",
+    "add": [
+      "infinito"
+    ],
+    "source": "https://dle.rae.es/eternidad",
+    "note": "Infinito puede nombrar lo que no tiene fin, como la eternidad."
+  },
+  {
+    "entry": "round2566-eternizar-lasting",
+    "add": [
+      "hacer eterno"
+    ],
+    "source": "https://dle.rae.es/eternizar",
+    "note": "Hacer eterno expresa prolongar algo indefinidamente."
+  },
+  {
+    "entry": "eternizar",
+    "add": [
+      "hacer eterno"
+    ],
+    "source": "https://dle.rae.es/eternizar",
+    "note": "Hacer eterno expresa prolongar algo indefinidamente."
+  },
+  {
+    "entry": "eterno",
+    "add": [
+      "inacabable",
+      "interminable",
+      "perdurable",
+      "sempiterno"
+    ],
+    "source": "https://dle.rae.es/eterno",
+    "note": "Estas voces describen algo que dura o parece no tener fin."
+  },
+  {
+    "entry": "evadir",
+    "add": [
+      "rehuir"
+    ],
+    "source": "https://dle.rae.es/evadir",
+    "note": "Rehuir y evadir pueden significar evitar algo."
+  },
+  {
+    "entry": "eventual",
+    "add": [
+      "incierto"
+    ],
+    "source": "https://dle.rae.es/eventual",
+    "note": "Incierto puede describir algo que depende de una posibilidad o eventualidad."
+  },
+  {
+    "entry": "evidenciar",
+    "add": [
+      "mostrar",
+      "probar"
+    ],
+    "source": "https://dle.rae.es/evidenciar",
+    "note": "Mostrar y probar pueden poner algo de manifiesto o dejarlo claro."
+  },
+  {
+    "entry": "round2576-evocar-spirit",
+    "add": [
+      "conjurar",
+      "llamar"
+    ],
+    "source": "https://dle.rae.es/evocar",
+    "note": "Conjurar y llamar pueden invocar o hacer aparecer un espíritu."
+  },
+  {
+    "entry": "exacerbar",
+    "add": [
+      "exasperar"
+    ],
+    "source": "https://dle.rae.es/exacerbar",
+    "note": "Exasperar puede intensificar o agravar algo."
+  },
+  {
+    "entry": "round2578-exaltar-increase",
+    "add": [
+      "animar",
+      "inspirar",
+      "revigorizar"
+    ],
+    "source": "https://dle.rae.es/exaltar",
+    "note": "Estas voces pueden elevar o intensificar el ánimo o la energía."
+  },
+  {
+    "entry": "round2579-exasperar-worsen",
+    "add": [
+      "exacerbar"
+    ],
+    "source": "https://dle.rae.es/exasperar",
+    "note": "Exacerbar puede agravar o hacer más intenso algo."
+  },
+  {
+    "entry": "round2580-exceder-surpass",
+    "add": [
+      "trascender"
+    ],
+    "source": "https://dle.rae.es/exceder",
+    "note": "Trascender puede significar superar un límite o nivel."
+  },
+  {
+    "entry": "exceder",
+    "add": [
+      "trascender"
+    ],
+    "source": "https://dle.rae.es/exceder",
+    "note": "Trascender puede significar superar un límite o nivel."
+  },
+  {
+    "entry": "excitante",
+    "add": [
+      "electrizante"
+    ],
+    "source": "https://dle.rae.es/excitante",
+    "note": "Electrizante y excitante describen algo que provoca gran emoción."
+  },
+  {
+    "entry": "excusado",
+    "add": [
+      "servicio",
+      "váter",
+      "W.C.",
+      "wáter",
+      "WC"
+    ],
+    "source": "https://dle.rae.es/excusado",
+    "note": "Estas voces designan el retrete o servicio en el uso de esta ficha."
+  },
+  {
+    "entry": "execrar",
+    "add": [
+      "aborrecer",
+      "detestar"
+    ],
+    "source": "https://dle.rae.es/execrar",
+    "note": "Aborrecer y detestar expresan sentir aversión intensa, como execrar."
+  },
+  {
+    "entry": "exhortar",
+    "add": [
+      "dar ánimos",
+      "estimular",
+      "incitar",
+      "jalear",
+      "motivar"
+    ],
+    "source": "https://dle.rae.es/exhortar",
+    "note": "Estas formas pueden animar o impulsar a alguien a actuar."
+  },
+  {
+    "entry": "expirar",
+    "add": [
+      "dejar de existir",
+      "diñar",
+      "entregar el alma",
+      "espichar",
+      "estirar la pata",
+      "fenecer",
+      "hincar el pico",
+      "liar el petate",
+      "perder la vida"
+    ],
+    "source": "https://dle.rae.es/expirar",
+    "note": "Estas expresiones pueden significar morir, con distintos registros."
+  },
+  {
+    "entry": "round2597-exponer-risk",
+    "add": [
+      "comprometer"
+    ],
+    "source": "https://dle.rae.es/exponer",
+    "note": "Comprometer puede significar poner a alguien o algo en una situación de riesgo."
+  },
+  {
+    "entry": "extender",
+    "add": [
+      "ensanchar"
+    ],
+    "source": "https://dle.rae.es/extender",
+    "note": "Ensanchar y extender pueden significar hacer algo más amplio."
+  },
+  {
+    "entry": "round2604-extraer-infer",
+    "add": [
+      "quitar",
+      "restar",
+      "substraer",
+      "sustraer"
+    ],
+    "source": "https://dle.rae.es/extraer",
+    "note": "Estas voces pueden expresar sacar o descontar algo de un conjunto."
+  },
+  {
+    "entry": "fabula",
+    "add": [
+      "ficción"
+    ],
+    "source": "https://dle.rae.es/fábula",
+    "note": "Una fábula es una ficción o relato imaginario."
+  },
+  {
+    "entry": "fachendear",
+    "add": [
+      "alardear",
+      "farolear",
+      "gloriarse",
+      "ostentar",
+      "ufanarse",
+      "vanagloriarse"
+    ],
+    "source": "https://dle.rae.es/fachendear",
+    "note": "Estas formas pueden significar presumir o mostrar orgullo de manera ostentosa."
+  },
+  {
+    "entry": "falsificar",
+    "add": [
+      "fingir",
+      "manipular"
+    ],
+    "source": "https://dle.rae.es/falsificar",
+    "note": "Fingir y manipular pueden alterar o presentar falsamente algo."
+  },
+  {
+    "entry": "fanfarronada",
+    "add": [
+      "bravuconería",
+      "pavoneo"
+    ],
+    "source": "https://dle.rae.es/fanfarronada",
+    "note": "Bravuconería y pavoneo describen una exhibición jactanciosa."
+  },
+  {
+    "entry": "farfullar",
+    "add": [
+      "hablar incoherentemente"
+    ],
+    "source": "https://dle.rae.es/farfullar",
+    "note": "Farfullar es hablar de manera confusa o poco clara."
+  },
+  {
+    "entry": "farolear",
+    "add": [
+      "alardear",
+      "fachendear",
+      "gloriarse",
+      "jactarse",
+      "ostentar",
+      "ufanarse",
+      "vanagloriarse"
+    ],
+    "source": "https://dle.rae.es/farolear",
+    "note": "Estas voces pueden significar presumir o hacer ostentación."
+  },
+  {
+    "entry": "round2640-fascinar-archaic",
+    "add": [
+      "encantar",
+      "hipnotizar",
+      "magnetizar"
+    ],
+    "source": "https://dle.rae.es/fascinar",
+    "note": "Estas formas pueden expresar atraer intensamente la atención o el interés."
+  },
+  {
+    "entry": "fascinar",
+    "add": [
+      "arrebatar",
+      "deleitar",
+      "transportar"
+    ],
+    "source": "https://dle.rae.es/fascinar",
+    "note": "Estas formas pueden expresar cautivar o producir una emoción intensa."
+  },
+  {
+    "entry": "fastuosidad",
+    "add": [
+      "ostentación",
+      "pompa"
+    ],
+    "source": "https://dle.rae.es/fastuosidad",
+    "note": "Ostentación y pompa expresan lujo o esplendor aparente."
+  },
+  {
+    "entry": "fenecer",
+    "add": [
+      "dejar de existir",
+      "diñar",
+      "entregar el alma",
+      "espichar",
+      "estirar la pata",
+      "expirar",
+      "hincar el pico",
+      "liar el petate",
+      "perder la vida",
+      "perecer",
+      "sucumbir"
+    ],
+    "source": "https://dle.rae.es/fenecer",
+    "note": "Estas expresiones pueden significar morir, con distintos registros."
+  },
+  {
+    "entry": "fertil",
+    "add": [
+      "rico"
+    ],
+    "source": "https://dle.rae.es/fértil",
+    "note": "Rico puede describir un suelo fértil y productivo."
+  },
+  {
+    "entry": "fiador",
+    "add": [
+      "garantizador"
+    ],
+    "source": "https://dle.rae.es/fiador",
+    "note": "Garantizador puede designar a quien garantiza una obligación."
+  },
+  {
+    "entry": "round2663-fiambre-cadaver",
+    "add": [
+      "cuerpo",
+      "restos",
+      "restos mortales"
+    ],
+    "source": "https://dle.rae.es/fiambre",
+    "note": "Cuerpo, restos y restos mortales pueden referirse a un cadáver."
+  },
+  {
+    "entry": "figurante",
+    "add": [
+      "supernumerario"
+    ],
+    "source": "https://dle.rae.es/figurante",
+    "note": "Supernumerario puede designar a una persona que ocupa un papel secundario o de figuración."
+  },
+  {
+    "entry": "round2670-fijar-establish",
+    "add": [
+      "especificar",
+      "precisar"
+    ],
+    "source": "https://dle.rae.es/fijar",
+    "note": "Especificar y precisar pueden establecer algo con claridad."
+  },
+  {
+    "entry": "round2694-flema-temple",
+    "add": [
+      "impavidez",
+      "imperturbabilidad"
+    ],
+    "source": "https://dle.rae.es/flema",
+    "note": "Impavidez e imperturbabilidad describen serenidad ante situaciones difíciles."
+  },
+  {
+    "entry": "follon",
+    "add": [
+      "agitación",
+      "trastorno"
+    ],
+    "source": "https://dle.rae.es/follón",
+    "note": "Agitación y trastorno pueden describir un alboroto o desorden."
+  },
+  {
+    "entry": "formular",
+    "add": [
+      "introducir",
+      "presentar",
+      "proponer"
+    ],
+    "source": "https://dle.rae.es/formular",
+    "note": "Estas formas pueden expresar presentar o plantear una propuesta, petición o idea."
+  },
+  {
+    "entry": "round2719-fortificar-general",
+    "add": [
+      "intensificar",
+      "reforzar"
+    ],
+    "source": "https://dle.rae.es/fortificar",
+    "note": "Intensificar y reforzar pueden aumentar o hacer más fuerte algo."
+  },
+  {
+    "entry": "round2719-fortuna-wealth",
+    "add": [
+      "hacienda"
+    ],
+    "source": "https://dle.rae.es/fortuna",
+    "note": "Hacienda puede designar los bienes o riqueza de una persona."
+  },
+  {
+    "entry": "foso",
+    "add": [
+      "fosa",
+      "pozo"
+    ],
+    "source": "https://dle.rae.es/foso",
+    "note": "Fosa y pozo pueden nombrar una excavación profunda en el terreno."
+  },
+  {
+    "entry": "frondoso",
+    "add": [
+      "foliado"
+    ],
+    "source": "https://dle.rae.es/frondoso",
+    "note": "Foliado describe algo que tiene abundantes hojas."
+  },
+  {
+    "entry": "round2750-frustrar-plan",
+    "add": [
+      "echar abajo",
+      "vencer"
+    ],
+    "source": "https://dle.rae.es/frustrar",
+    "note": "Echar abajo o vencer un plan puede impedir que se realice."
+  },
+  {
+    "entry": "fundamental",
+    "add": [
+      "primordial"
+    ],
+    "source": "https://dle.rae.es/fundamental",
+    "note": "Primordial puede significar de importancia fundamental."
+  },
+  {
+    "entry": "gandulear",
+    "add": [
+      "haraganear"
+    ],
+    "source": "https://dle.rae.es/gandulear",
+    "note": "Haraganear y gandulear significan holgazanear o evitar el trabajo."
+  },
+  {
+    "entry": "ganduleria",
+    "add": [
+      "haraganería",
+      "poltronería",
+      "vagancia"
+    ],
+    "source": "https://dle.rae.es/gandulería",
+    "note": "Estas voces describen pereza o falta de ganas de trabajar."
+  },
+  {
+    "entry": "round2798-garante-person",
+    "add": [
+      "garantizador"
+    ],
+    "source": "https://dle.rae.es/garante",
+    "note": "Garantizador puede designar a quien garantiza una obligación."
+  },
+  {
+    "entry": "generosidad",
+    "add": [
+      "largueza",
+      "munificencia"
+    ],
+    "source": "https://dle.rae.es/generosidad",
+    "note": "Largueza y munificencia expresan liberalidad o generosidad."
+  },
+  {
+    "entry": "genio",
+    "add": [
+      "talento"
+    ],
+    "source": "https://dle.rae.es/genio",
+    "note": "Talento puede significar capacidad o aptitud destacada."
+  },
+  {
+    "entry": "round2828-gentil-religious",
+    "add": [
+      "goy"
+    ],
+    "source": "https://dle.rae.es/gentil",
+    "note": "Goy puede designar a una persona que no pertenece al pueblo judío."
+  },
+  {
+    "entry": "glucido",
+    "add": [
+      "hidrato de carbono"
+    ],
+    "source": "https://dle.rae.es/glúcido",
+    "note": "Glúcido e hidrato de carbono son nombres de este tipo de nutriente."
+  },
+  {
+    "entry": "gorron",
+    "add": [
+      "sacadineros"
+    ],
+    "source": "https://dle.rae.es/gorrón",
+    "note": "Sacadineros puede designar a quien obtiene dinero de otros de forma abusiva."
+  },
+  {
+    "entry": "gozo",
+    "add": [
+      "placer"
+    ],
+    "source": "https://dle.rae.es/gozo",
+    "note": "Placer y gozo describen una sensación de satisfacción o alegría."
+  },
+  {
+    "entry": "gratuito",
+    "add": [
+      "libre"
+    ],
+    "source": "https://dle.rae.es/gratuito",
+    "note": "Libre puede significar sin coste o gratuito."
+  },
+  {
+    "entry": "round2875-gravamen-tax",
+    "add": [
+      "canon",
+      "contribución",
+      "imposición",
+      "tasa",
+      "tributación"
+    ],
+    "source": "https://dle.rae.es/gravamen",
+    "note": "Estas voces pueden designar tributos o cargas fiscales."
+  },
+  {
+    "entry": "guijarro",
+    "add": [
+      "china"
+    ],
+    "source": "https://dle.rae.es/guijarro",
+    "note": "China puede nombrar una piedra pequeña y lisa."
+  },
+  {
+    "entry": "hito",
+    "add": [
+      "miliario"
+    ],
+    "source": "https://dle.rae.es/hito",
+    "note": "Miliario es una piedra o señal que marca distancias en una vía."
+  },
+  {
+    "entry": "identificar-detectar",
+    "add": [
+      "denominar",
+      "distinguir",
+      "nombrar"
+    ],
+    "source": "https://dle.rae.es/identificar",
+    "note": "Estas formas pueden expresar reconocer o asignar un nombre o identidad."
+  },
+  {
+    "entry": "idolatrar",
+    "add": [
+      "reverenciar"
+    ],
+    "source": "https://dle.rae.es/idolatrar",
+    "note": "Reverenciar e idolatrar expresan gran respeto o veneración."
+  },
+  {
+    "entry": "ilustrar",
+    "add": [
+      "iluminar"
+    ],
+    "source": "https://dle.rae.es/ilustrar",
+    "note": "Iluminar puede significar aclarar o explicar una idea."
+  },
+  {
+    "entry": "impactar",
+    "add": [
+      "consternar",
+      "escandalizar",
+      "horrorizar",
+      "ofender"
+    ],
+    "source": "https://dle.rae.es/impactar",
+    "note": "Estas voces pueden causar una impresión fuerte o desagradable."
+  },
+  {
+    "entry": "impacto",
+    "add": [
+      "golpetazo"
+    ],
+    "source": "https://dle.rae.es/impacto",
+    "note": "Golpetazo es un golpe fuerte, como un impacto."
+  },
+  {
+    "entry": "impacto-fuerza",
+    "add": [
+      "golpetazo"
+    ],
+    "source": "https://dle.rae.es/impacto",
+    "note": "Golpetazo es un golpe fuerte, como un impacto."
+  },
+  {
+    "entry": "impasibilidad",
+    "add": [
+      "flema",
+      "impavidez",
+      "indiferencia"
+    ],
+    "source": "https://dle.rae.es/impasibilidad",
+    "note": "Estas voces describen calma o falta de alteración ante algo."
+  },
+  {
+    "entry": "impasible",
+    "add": [
+      "impertérrito",
+      "inalterado",
+      "indiferente"
+    ],
+    "source": "https://dle.rae.es/impasible",
+    "note": "Estas voces describen a quien no se altera ante algo."
+  },
+  {
+    "entry": "round3065-imperecedero-eterno",
+    "add": [
+      "inacabable",
+      "infinito",
+      "interminable",
+      "perpetuo",
+      "sempiterno"
+    ],
+    "source": "https://dle.rae.es/imperecedero",
+    "note": "Estas voces describen algo que no se acaba o dura indefinidamente."
+  },
+  {
+    "entry": "impertinencia-groseria",
+    "add": [
+      "descoco"
+    ],
+    "source": "https://dle.rae.es/impertinencia",
+    "note": "Descoco puede significar falta de vergüenza o atrevimiento grosero."
+  },
+  {
+    "entry": "implicar",
+    "add": [
+      "afectar",
+      "influir"
+    ],
+    "source": "https://dle.rae.es/implicar",
+    "note": "Afectar e influir pueden expresar tener efecto en algo o alguien."
   }
 ]

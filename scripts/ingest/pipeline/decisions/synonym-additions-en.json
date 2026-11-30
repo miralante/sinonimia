@@ -148,10 +148,11 @@
   {
     "entry": "mediator",
     "add": [
-      "go-between"
+      "go-between",
+      "intermediator"
     ],
-    "source": "https://www.collinsdictionary.com/dictionary/english-thesaurus/mediator",
-    "note": "Collins lists go-between as a synonym of mediator in the negotiator sense, matching this entry's role of helping two sides reach an agreement."
+    "source": "https://en-word.net/",
+    "note": "Intermediator names a person who helps other parties reach an agreement."
   },
   {
     "entry": "pool",
@@ -773,18 +774,15 @@
     "entry": "round2452-love-sex",
     "add": [
       "have intercourse",
-      "sleep with"
+      "sleep with",
+      "be intimate",
+      "do it",
+      "get it on",
+      "get laid",
+      "sleep together"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01429048-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
-  },
-  {
-    "entry": "round2453-lower-position",
-    "add": [
-      "get down"
-    ],
-    "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01977139-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+    "note": "These are common euphemistic alternatives for the sexual-intercourse sense. More vulgar or ambiguous slang and expressions that do not entail intercourse are excluded."
   },
   {
     "entry": "round2918-program-show",
@@ -2774,5 +2772,2305 @@
     ],
     "source": "https://en-word.net/lemma/looter",
     "note": "Same person sense of someone who steals goods from a place."
+  },
+  {
+    "entry": "lop-plant",
+    "add": [
+      "clip",
+      "crop",
+      "snip",
+      "trim"
+    ],
+    "source": "https://en-word.net/",
+    "note": "The candidates share the plant-pruning sense of lop in English WordNet; trim and the cutting verbs remain limited to cutting back or removing plant growth."
+  },
+  {
+    "entry": "loquacious",
+    "add": [
+      "gabby",
+      "talky"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/loquacious",
+    "note": "Collins defines loquacious as talking a lot and gives talky and gabby for the same talkative sense."
+  },
+  {
+    "entry": "loquacity",
+    "add": [
+      "garrulousness",
+      "loquaciousness"
+    ],
+    "source": "https://www.collinsdictionary.com/us/dictionary/english/loquacity",
+    "note": "Collins defines loquacity as talkativeness or garrulity and identifies loquaciousness as its derivative equivalent."
+  },
+  {
+    "entry": "round2449-lordly-arrogant",
+    "add": [
+      "supercilious",
+      "sniffy"
+    ],
+    "source": "https://www.collinsdictionary.com/english-language-learning/lordly",
+    "note": "Both candidates preserve the disapproving sense of behaving as if one were superior; Collins includes stuck-up among lordly synonyms."
+  },
+  {
+    "entry": "lot",
+    "add": [
+      "deal",
+      "good deal",
+      "great deal",
+      "hatful",
+      "heap",
+      "mass",
+      "mountain",
+      "quite a little",
+      "raft",
+      "sight",
+      "slew",
+      "stack",
+      "spate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These candidates express a large number or amount in the quantity sense of lot; regional, money-specific, animal-specific, and unit-of-measure terms are excluded."
+  },
+  {
+    "entry": "round2450-lot-fate",
+    "add": [
+      "portion"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Portion matches lot as a person’s share or allotted condition in the fate sense."
+  },
+  {
+    "entry": "round2451-loud-garish",
+    "add": [
+      "brassy",
+      "tacky",
+      "tatty",
+      "tawdry",
+      "trashy"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These candidates preserve the showy, gaudy, or tasteless quality of loud in this sense."
+  },
+  {
+    "entry": "lounger",
+    "add": [
+      "reclining chair"
+    ],
+    "source": "https://en-word.net/",
+    "note": "The candidate names the chair sense of lounger, rather than a person who lounges."
+  },
+  {
+    "entry": "round2452-louse-person",
+    "add": [
+      "dirt ball"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Dirt ball is an informal insult for a mean or despicable person, matching this figurative sense of louse."
+  },
+  {
+    "entry": "round2452-love-endearment",
+    "add": [
+      "baby",
+      "beloved",
+      "dearest",
+      "dearie",
+      "deary",
+      "honey",
+      "sweetie"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These forms are used as affectionate names for a person dear to the speaker."
+  },
+  {
+    "entry": "round2452-lover-enthusiast",
+    "add": [
+      "buff",
+      "devotee"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both candidates mean an enthusiastic follower or admirer of a subject or activity."
+  },
+  {
+    "entry": "low",
+    "add": [
+      "humble",
+      "lowly",
+      "modest"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These candidates share the low-status or humble-position sense of low."
+  },
+  {
+    "entry": "lower-2",
+    "add": [
+      "take down"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Take down matches lower in the sense of depressing someone’s spirits; let down more often means disappoint and is excluded."
+  },
+  {
+    "entry": "lower-jaw",
+    "add": [
+      "jawbone",
+      "mandibula",
+      "mandibular bone",
+      "submaxilla"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These terms name the lower jaw or its bone; jowl refers to the cheek or flesh around the jaw."
+  },
+  {
+    "entry": "round2454-lowliness-status",
+    "add": [
+      "lowness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Lowness matches a low social position or humble condition."
+  },
+  {
+    "entry": "loyalty",
+    "add": [
+      "allegiance"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Allegiance is faithful loyalty or support; dedication is broader commitment and is excluded."
+  },
+  {
+    "entry": "lubricant",
+    "add": [
+      "lube"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Lube is the informal shortened name for a lubricant; a lubricator is a device that applies it."
+  },
+  {
+    "entry": "lucent",
+    "add": [
+      "aglow",
+      "lambent"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both candidates express shining or glowing light, matching the lucent sense."
+  },
+  {
+    "entry": "round2455-lucid-transparent",
+    "add": [
+      "crystal clear",
+      "crystalline",
+      "limpid",
+      "pellucid"
+    ],
+    "source": "https://en-word.net/",
+    "note": "All four candidates preserve the sense of allowing light to pass through clearly or being transparent."
+  },
+  {
+    "entry": "lucidity",
+    "add": [
+      "limpidity",
+      "lucidness",
+      "pellucidity"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These nouns describe clarity or transparency, matching the clarity sense of lucidity."
+  },
+  {
+    "entry": "luck-2",
+    "add": [
+      "fortune",
+      "hazard"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Fortune and hazard can both denote outcomes or events determined by chance in this luck sense."
+  },
+  {
+    "entry": "round2456-luck-chance",
+    "add": [
+      "hazard"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Hazard matches chance itself, without implying a favourable outcome."
+  },
+  {
+    "entry": "lucre",
+    "add": [
+      "net income",
+      "net profit",
+      "profits"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These terms preserve the money or profit sense; generic earnings and net are too broad or incomplete."
+  },
+  {
+    "entry": "round2456-lucre-greed",
+    "add": [
+      "net profit",
+      "profits"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These candidates retain the profit-as-money sense associated with lucre; generic earnings are broader."
+  },
+  {
+    "entry": "lull",
+    "add": [
+      "calm down",
+      "quiet",
+      "quieten",
+      "still"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs match making someone calm or quiet; the medical sedation terms are excluded."
+  },
+  {
+    "entry": "lumberjack",
+    "add": [
+      "faller",
+      "feller"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both names refer to a person who fells trees for wood."
+  },
+  {
+    "entry": "luminary",
+    "add": [
+      "guiding light",
+      "leading light"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both phrases can name an influential or eminent person who guides a field."
+  },
+  {
+    "entry": "lump",
+    "add": [
+      "ball",
+      "glob"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Ball and glob match an irregular solid piece or mass; clod is limited to earth or soil."
+  },
+  {
+    "entry": "lump-2",
+    "add": [
+      "ball",
+      "glob"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both verbs can mean forming material into a rounded or globular mass."
+  },
+  {
+    "entry": "lump-3",
+    "add": [
+      "ball",
+      "glob"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both verbs can mean pressing loose material into rounded masses."
+  },
+  {
+    "entry": "round2459-lump-swelling",
+    "add": [
+      "puffiness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Puffiness is a swelling or raised area, matching the lump sense described here."
+  },
+  {
+    "entry": "lush-2",
+    "add": [
+      "profuse"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Profuse matches growth that is abundant and thick."
+  },
+  {
+    "entry": "round2460-lush-drinker",
+    "add": [
+      "alky",
+      "boozer",
+      "dipsomaniac",
+      "soaker",
+      "souse"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These are established informal or older names for a person who drinks excessively; their marked register is part of this slang entry."
+  },
+  {
+    "entry": "round2461-lust-verb",
+    "add": [
+      "hunger",
+      "starve",
+      "thirst"
+    ],
+    "source": "https://en-word.net/",
+    "note": "All three can express a strong metaphorical desire, matching the verb sense of lust."
+  },
+  {
+    "entry": "luster-2",
+    "add": [
+      "lustre",
+      "shininess"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Lustre is the spelling variant and shininess names the soft reflected shine in this entry."
+  },
+  {
+    "entry": "round2461-luster-shine",
+    "add": [
+      "lustre",
+      "shininess"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Lustre is the spelling variant and shininess names the reflected shine in this entry."
+  },
+  {
+    "entry": "lustrous",
+    "add": [
+      "glistening",
+      "sheeny",
+      "shining"
+    ],
+    "source": "https://en-word.net/",
+    "note": "All three describe a surface that shines softly."
+  },
+  {
+    "entry": "round2461-lusty-desire",
+    "add": [
+      "concupiscent"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Concupiscent means showing strong sexual desire."
+  },
+  {
+    "entry": "lycanthrope",
+    "add": [
+      "loup-garou",
+      "wolfman"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both names refer to a person who turns into a wolf in folklore."
+  },
+  {
+    "entry": "round2464-macabre",
+    "add": [
+      "grisly"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Grisly preserves the disturbing association with death or injury."
+  },
+  {
+    "entry": "round2468-madness-foolish",
+    "add": [
+      "craziness",
+      "folly"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both terms mean foolish or unreasonable behaviour in this sense of madness."
+  },
+  {
+    "entry": "round2469-mafia-sicilian",
+    "add": [
+      "Maffia"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Maffia is a documented spelling variant of mafia."
+  },
+  {
+    "entry": "round2470-magnesia",
+    "add": [
+      "periclase"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Periclase is the mineral form of magnesium oxide named by this magnesia entry."
+  },
+  {
+    "entry": "round2477-make-up-compose",
+    "add": [
+      "comprise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Comprise matches make up in the sense of forming a whole from several parts."
+  },
+  {
+    "entry": "round2477-make-up-invent",
+    "add": [
+      "cook up",
+      "fabricate",
+      "manufacture",
+      "vamp",
+      "vamp up"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs can all mean inventing a story, excuse, or other thing that is not true."
+  },
+  {
+    "entry": "round2477-make-up-reconcile",
+    "add": [
+      "conciliate",
+      "patch up"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both candidates match becoming friends again after a disagreement."
+  },
+  {
+    "entry": "round2478-malady-illness",
+    "add": [
+      "sickness",
+      "unwellness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both nouns name illness or the condition of being unwell."
+  },
+  {
+    "entry": "round2478-malaise-unease",
+    "add": [
+      "uneasiness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Uneasiness matches a vague, difficult-to-explain feeling of unhappiness or discomfort."
+  },
+  {
+    "entry": "round2479-malformation-condition",
+    "add": [
+      "misshapenness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Misshapenness describes an abnormal development or shape of a body part."
+  },
+  {
+    "entry": "round2479-malformation-deformity",
+    "add": [
+      "misshapenness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Misshapenness describes a body part with an abnormal shape or structure."
+  },
+  {
+    "entry": "round2480-malice-ill-will",
+    "add": [
+      "maliciousness",
+      "spitefulness",
+      "venom"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These terms preserve the sense of hostile ill will or desire to harm."
+  },
+  {
+    "entry": "round2482-maltreatment",
+    "add": [
+      "ill-usage"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Ill-usage is a synonym for cruel or harmful treatment."
+  },
+  {
+    "entry": "mangy-2",
+    "add": [
+      "mangey"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Mangey is a spelling variant of mangy."
+  },
+  {
+    "entry": "round2488-manipulate-figures",
+    "add": [
+      "cook",
+      "fake",
+      "fudge",
+      "misrepresent"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs match changing figures or records to make them misleading."
+  },
+  {
+    "entry": "round2490-manufacture-false",
+    "add": [
+      "cook up",
+      "invent",
+      "vamp",
+      "vamp up"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs match inventing a false story or piece of information."
+  },
+  {
+    "entry": "round2490-manufacture-noun",
+    "add": [
+      "fabrication"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Fabrication names the process of making goods in this sense."
+  },
+  {
+    "entry": "manufacturing",
+    "add": [
+      "fabrication"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Fabrication names the process of making goods, usually in a factory."
+  },
+  {
+    "entry": "round2494-margin-allowance",
+    "add": [
+      "leeway",
+      "tolerance"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both candidates match extra room, time, or money allowed for uncertainty or error."
+  },
+  {
+    "entry": "round2494-margin-edge",
+    "add": [
+      "perimeter"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Perimeter names the outer edge or boundary of an area."
+  },
+  {
+    "entry": "Marijuana-dried-cannabis-drug",
+    "add": [
+      "ganja",
+      "marihuana"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Ganja is a common name for the drug; marihuana is a spelling variant of marijuana."
+  },
+  {
+    "entry": "round2502-masque-masked-ball",
+    "add": [
+      "masquerade party"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A masquerade party is a masked ball or party."
+  },
+  {
+    "entry": "materialize",
+    "add": [
+      "materialise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Materialise is the British spelling variant of materialize."
+  },
+  {
+    "entry": "matter",
+    "add": [
+      "subject",
+      "topic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Subject and topic match a problem or issue someone must deal with."
+  },
+  {
+    "entry": "maturity-2",
+    "add": [
+      "maturity date"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Maturity date is the exact term for when a bond or policy becomes due for payment."
+  },
+  {
+    "entry": "meander-2",
+    "add": [
+      "thread",
+      "weave"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Thread and weave can describe following a winding path through or around obstacles."
+  },
+  {
+    "entry": "round2511-meander-wander",
+    "add": [
+      "weave",
+      "wind"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Weave and wind match a slow route that bends without a fixed straight path."
+  },
+  {
+    "entry": "medicament",
+    "add": [
+      "medication",
+      "medicinal drug"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both names refer to a medicine used to treat illness."
+  },
+  {
+    "entry": "medium-2",
+    "add": [
+      "sensitive"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Sensitive is used for a person who claims psychic contact with the dead."
+  },
+  {
+    "entry": "round2522-melodious-related-to-melody",
+    "add": [
+      "musical"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Musical matches the sense of being related to a melody or tune."
+  },
+  {
+    "entry": "round2524-memory-computer",
+    "add": [
+      "computer memory",
+      "storage"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Computer memory and storage name the component or capacity used to retain information for later use."
+  },
+  {
+    "entry": "round2525-mend-improve",
+    "add": [
+      "fix"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Fix matches improving or repairing a bad situation or relationship."
+  },
+  {
+    "entry": "mender",
+    "add": [
+      "fixer"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Fixer names a person who repairs damaged things."
+  },
+  {
+    "entry": "menstruation",
+    "add": [
+      "catamenia",
+      "menses",
+      "menstruum"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These technical or medical terms name menstruation or menstrual flow."
+  },
+  {
+    "entry": "mentality",
+    "add": [
+      "mind-set",
+      "outlook"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both candidates describe a person’s usual way of thinking or seeing things."
+  },
+  {
+    "entry": "round2528-mentality-mindset",
+    "add": [
+      "mind-set"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Mind-set is a direct equivalent for a usual way of thinking."
+  },
+  {
+    "entry": "round2531-meridian-peak",
+    "add": [
+      "acme",
+      "height",
+      "pinnacle",
+      "summit",
+      "superlative",
+      "tiptop",
+      "top"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These terms name the highest point or peak of success or development."
+  },
+  {
+    "entry": "merry-go-round",
+    "add": [
+      "carrousel"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Carrousel is a spelling variant of carousel, the rotating amusement ride."
+  },
+  {
+    "entry": "mess-up",
+    "add": [
+      "ball up",
+      "blow",
+      "bodge",
+      "botch",
+      "bungle",
+      "flub",
+      "fluff",
+      "foul up",
+      "fumble",
+      "mishandle",
+      "muck up",
+      "muff",
+      "screw up"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These common verbs mean doing something incorrectly or handling it badly; rarer or strongly vulgar variants are excluded."
+  },
+  {
+    "entry": "round2534-mess-up-verb",
+    "add": [
+      "ball up",
+      "blow",
+      "bodge",
+      "botch",
+      "bungle",
+      "flub",
+      "fluff",
+      "foul up",
+      "fumble",
+      "mishandle",
+      "muck up",
+      "muff",
+      "screw up"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These common verbs mean doing something badly or spoiling it; rarer or strongly vulgar variants are excluded."
+  },
+  {
+    "entry": "methanol",
+    "add": [
+      "methyl alcohol",
+      "wood spirit"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Methyl alcohol is the chemical name and wood spirit is a common name for methanol."
+  },
+  {
+    "entry": "meticulousness",
+    "add": [
+      "punctiliousness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Punctiliousness means great care and precision about details."
+  },
+  {
+    "entry": "metric-ton",
+    "add": [
+      "MT",
+      "t"
+    ],
+    "source": "https://en-word.net/",
+    "note": "MT is an abbreviation and t is the SI symbol for the metric tonne."
+  },
+  {
+    "entry": "miaow",
+    "add": [
+      "miaou",
+      "miaul"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Miaou is a spelling variant and miaul is a verb meaning to make a cat’s meow."
+  },
+  {
+    "entry": "round2546-middle-waist",
+    "add": [
+      "midriff"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Midriff means the middle area of the human torso."
+  },
+  {
+    "entry": "round2548-mildness-temperament",
+    "add": [
+      "softness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Softness can describe a gentle, mild temperament."
+  },
+  {
+    "entry": "mildness",
+    "add": [
+      "softness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Softness can describe a gentle, mild temperament."
+  },
+  {
+    "entry": "mile",
+    "add": [
+      "international mile",
+      "land mile"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These expressions name the standard land mile represented by this entry."
+  },
+  {
+    "entry": "military",
+    "add": [
+      "armed services"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Armed services means the military forces of a nation."
+  },
+  {
+    "entry": "military-5",
+    "add": [
+      "armed services"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Armed services means the military forces of a nation."
+  },
+  {
+    "entry": "round2549-mill-factory",
+    "add": [
+      "manufacturing plant"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A manufacturing plant is a factory, matching this sense of mill."
+  },
+  {
+    "entry": "minister",
+    "add": [
+      "minister of religion"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Minister of religion names a person authorized to conduct religious worship, matching this sense."
+  },
+  {
+    "entry": "round2554-minister-clergy",
+    "add": [
+      "minister of religion"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Minister of religion names a person authorized to conduct religious worship, matching this sense."
+  },
+  {
+    "entry": "minister-religious-leader-who-teaches-a-faith",
+    "add": [
+      "minister of religion"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Minister of religion names a person authorized to conduct religious worship, matching this sense."
+  },
+  {
+    "entry": "minuscule",
+    "add": [
+      "lower-case letter"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A lower-case letter is the typographic form described in this sense of minuscule."
+  },
+  {
+    "entry": "miraculous",
+    "add": [
+      "marvelous"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Marvelous can mean having the character of a miracle."
+  },
+  {
+    "entry": "misadventure",
+    "add": [
+      "mischance"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Mischance means an instance of misfortune, matching this sense."
+  },
+  {
+    "entry": "miscellany",
+    "add": [
+      "mixed bag",
+      "mixture",
+      "potpourri"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words can mean a collection containing varied kinds of things."
+  },
+  {
+    "entry": "misconduct",
+    "add": [
+      "wrongful conduct"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Wrongful conduct describes activity that transgresses moral or civil law."
+  },
+  {
+    "entry": "misconstrue",
+    "add": [
+      "misapprehend",
+      "misconceive"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both verbs mean to interpret something in the wrong way."
+  },
+  {
+    "entry": "miserable",
+    "add": [
+      "hapless",
+      "pathetic",
+      "piteous",
+      "pitiable",
+      "pitiful"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words can mean deserving or arousing pity in this sense."
+  },
+  {
+    "entry": "round2559-miserable-quality",
+    "add": [
+      "hapless",
+      "pathetic",
+      "piteous",
+      "pitiable"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words can mean deserving or arousing pity in this sense."
+  },
+  {
+    "entry": "round2559-miserable-pity",
+    "add": [
+      "hapless",
+      "pathetic",
+      "piteous",
+      "pitiable",
+      "pitiful"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words can mean deserving or arousing pity in this sense."
+  },
+  {
+    "entry": "mishap",
+    "add": [
+      "mischance"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Mischance means an instance of misfortune."
+  },
+  {
+    "entry": "misprint",
+    "add": [
+      "literal error"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A literal error is a mistake in printed matter."
+  },
+  {
+    "entry": "miss",
+    "add": [
+      "drop",
+      "leave out",
+      "neglect",
+      "omit"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs mean to leave something undone or leave it out."
+  },
+  {
+    "entry": "misshapen",
+    "add": [
+      "ill-shapen"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Ill-shapen is a spelling variant for badly formed or misshapen."
+  },
+  {
+    "entry": "round2562-misshapen-figurative",
+    "add": [
+      "deformed",
+      "ill-shapen",
+      "malformed"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words describe something badly formed or out of shape."
+  },
+  {
+    "entry": "missing-2",
+    "add": [
+      "lacking"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Lacking and wanting can mean nonexistent in this sense."
+  },
+  {
+    "entry": "missing-3",
+    "add": [
+      "lacking"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Lacking and wanting can mean nonexistent in this sense."
+  },
+  {
+    "entry": "misstep",
+    "add": [
+      "trip",
+      "trip-up"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Trip and trip-up can mean an embarrassing blunder in this sense."
+  },
+  {
+    "entry": "round2563-mister-address",
+    "add": [
+      "Mr."
+    ],
+    "source": "https://en-word.net/",
+    "note": "Mr. is the standard abbreviation for mister as a form of address."
+  },
+  {
+    "entry": "mistrustful",
+    "add": [
+      "leery",
+      "untrusting"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both adjectives mean openly distrustful and unwilling to confide."
+  },
+  {
+    "entry": "round2565-mix-abstract",
+    "add": [
+      "commingle",
+      "meld",
+      "merge"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs mean to mix or combine different elements."
+  },
+  {
+    "entry": "round2568-modal-grammar",
+    "add": [
+      "modal auxiliary verb"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Modal auxiliary verb is the full grammatical name for this class of auxiliary."
+  },
+  {
+    "entry": "round2569-model-representation",
+    "add": [
+      "theoretical account"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A theoretical account can describe a hypothetical model of a complex process."
+  },
+  {
+    "entry": "round2569-moderate-person",
+    "add": [
+      "middle of the roader",
+      "moderationist"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both terms can describe a person who takes a political position in the center."
+  },
+  {
+    "entry": "modernity",
+    "add": [
+      "contemporaneousness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Contemporaneousness is the quality of being current or of the present."
+  },
+  {
+    "entry": "modest-4",
+    "add": [
+      "low",
+      "lowly"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words can mean low or limited in station or quality in this sense."
+  },
+  {
+    "entry": "molest",
+    "add": [
+      "beset",
+      "hassle",
+      "plague"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs can mean to annoy continually or chronically."
+  },
+  {
+    "entry": "money-box",
+    "add": [
+      "savings bank"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A savings bank can mean a container for keeping money at home."
+  },
+  {
+    "entry": "mononucleosis",
+    "add": [
+      "infectious mononucleosis",
+      "kissing disease",
+      "mono"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These are common names or descriptions for mononucleosis."
+  },
+  {
+    "entry": "morbid",
+    "add": [
+      "pathologic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Pathologic means caused by or manifesting disease or pathology."
+  },
+  {
+    "entry": "mordacious",
+    "add": [
+      "barbed",
+      "pungent"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both words can describe language capable of wounding or biting."
+  },
+  {
+    "entry": "mordant",
+    "add": [
+      "corrosive",
+      "erosive"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Corrosive and erosive describe a substance that destroys material by chemical action."
+  },
+  {
+    "entry": "more-or-less",
+    "add": [
+      "around",
+      "close to",
+      "just about",
+      "or so"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These phrases express an imprecise quantity fairly close to the correct amount."
+  },
+  {
+    "entry": "morose",
+    "add": [
+      "dour",
+      "glum",
+      "moody",
+      "sour"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These adjectives can describe a brooding, gloomy or ill-humored manner."
+  },
+  {
+    "entry": "mundane",
+    "add": [
+      "quotidian",
+      "unremarkable",
+      "workaday"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words can describe events found in the ordinary course of life."
+  },
+  {
+    "entry": "mundane-3",
+    "add": [
+      "quotidian",
+      "routine",
+      "unremarkable",
+      "workaday"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words can describe ordinary or routine life and events."
+  },
+  {
+    "entry": "munificent",
+    "add": [
+      "overgenerous",
+      "unsparing",
+      "unstinting"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words describe giving very generously."
+  },
+  {
+    "entry": "murder",
+    "add": [
+      "dispatch"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Dispatch can mean to kill intentionally and with premeditation."
+  },
+  {
+    "entry": "round2611-murder-verb",
+    "add": [
+      "dispatch"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Dispatch can mean to kill intentionally and with premeditation."
+  },
+  {
+    "entry": "round2611-murmur-heart",
+    "add": [
+      "cardiac murmur"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Cardiac murmur is the medical name for an abnormal sound of the heart."
+  },
+  {
+    "entry": "murmur",
+    "add": [
+      "cardiac murmur"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Cardiac murmur is the medical name for an abnormal sound of the heart."
+  },
+  {
+    "entry": "musculature",
+    "add": [
+      "muscular structure"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Muscular structure describes the muscular system of an organism."
+  },
+  {
+    "entry": "round2614-muslim-adjective",
+    "add": [
+      "Moslem"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Moslem is an older spelling variant of Muslim."
+  },
+  {
+    "entry": "myopia",
+    "add": [
+      "shortsightedness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Shortsightedness is the common name for myopia."
+  },
+  {
+    "entry": "round2619-myriad-adjective",
+    "add": [
+      "multitudinous",
+      "numberless",
+      "unnumbered"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These adjectives mean too numerous to be counted."
+  },
+  {
+    "entry": "mystery",
+    "add": [
+      "closed book"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A closed book is something that baffles understanding and cannot be explained."
+  },
+  {
+    "entry": "mystify",
+    "add": [
+      "amaze",
+      "baffle",
+      "bewilder",
+      "dumbfound",
+      "flummox",
+      "nonplus",
+      "stupefy",
+      "vex"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs mean to make something a mystery or to bewilder someone."
+  },
+  {
+    "entry": "mythical",
+    "add": [
+      "fabulous",
+      "mythologic",
+      "mythological"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These adjectives describe something based on traditional stories or myths."
+  },
+  {
+    "entry": "narghile",
+    "add": [
+      "hubble-bubble",
+      "hubbly-bubbly",
+      "kalian",
+      "nargileh",
+      "sheesha"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These are regional names for a water pipe used for smoking tobacco."
+  },
+  {
+    "entry": "narrative",
+    "add": [
+      "tale"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Narration and tale can mean a message or story telling events."
+  },
+  {
+    "entry": "round2632-naughty-suggestive",
+    "add": [
+      "blue",
+      "racy",
+      "spicy"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These adjectives can mean suggestive of sexual impropriety."
+  },
+  {
+    "entry": "nauseate",
+    "add": [
+      "churn up",
+      "revolt"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs can mean to cause aversion or offend the moral sense."
+  },
+  {
+    "entry": "round2632-nauseate-disgust",
+    "add": [
+      "churn up",
+      "sicken"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs can mean to cause aversion or disgust."
+  },
+  {
+    "entry": "nauseous",
+    "add": [
+      "loathsome",
+      "nauseating"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both adjectives describe something causing or able to cause nausea."
+  },
+  {
+    "entry": "nauseous-2",
+    "add": [
+      "loathsome",
+      "nauseating"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both adjectives describe something causing or able to cause nausea."
+  },
+  {
+    "entry": "nautical",
+    "add": [
+      "marine"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Marine and nautical relate to ships, shipping or navigation."
+  },
+  {
+    "entry": "navy",
+    "add": [
+      "dark blue"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Navy is a dark shade of blue."
+  },
+  {
+    "entry": "round2634-near-approach",
+    "add": [
+      "come near",
+      "draw close"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These phrases mean to move towards something."
+  },
+  {
+    "entry": "necromancer",
+    "add": [
+      "magician",
+      "wizard"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A necromancer is a practitioner of magic or sorcery."
+  },
+  {
+    "entry": "necropolis",
+    "add": [
+      "burial site",
+      "burying ground",
+      "cemetery",
+      "graveyard"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words name a tract of land used for burials."
+  },
+  {
+    "entry": "negligence",
+    "add": [
+      "neglect"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Neglect can mean failure to act with reasonable prudence."
+  },
+  {
+    "entry": "net",
+    "add": [
+      "meshwork"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Meshwork is an open fabric of string, rope or wire woven at regular intervals."
+  },
+  {
+    "entry": "round2657-nimbus-halo",
+    "add": [
+      "aura",
+      "glory"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Aura and glory can name radiant light drawn around a saint’s head."
+  },
+  {
+    "entry": "nipple",
+    "add": [
+      "mammilla",
+      "pap"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Mammilla is a spelling variant and pap is an anatomical term for nipple."
+  },
+  {
+    "entry": "round2659-nobody-noun",
+    "add": [
+      "cipher",
+      "cypher"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Cipher and cypher can mean a person of no influence."
+  },
+  {
+    "entry": "noise",
+    "add": [
+      "disturbance"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Disturbance can describe electrical or acoustic activity that disrupts communication."
+  },
+  {
+    "entry": "nonconformism",
+    "add": [
+      "nonconformance"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Nonconformance means a lack of orthodoxy in thoughts or beliefs."
+  },
+  {
+    "entry": "noodle-informal-word-for-a-head",
+    "add": [
+      "attic",
+      "bean",
+      "bonce",
+      "dome"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These are informal terms for a human head."
+  },
+  {
+    "entry": "Notability-notable-person",
+    "add": [
+      "guiding light",
+      "leading light",
+      "luminary"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These phrases can describe a notable person who inspires others."
+  },
+  {
+    "entry": "mold-influence-someones-character-or-development",
+    "add": [
+      "mold"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Mold is the US spelling of mould in this verb sense."
+  },
+  {
+    "entry": "moth-eaten-old-or-worn-out",
+    "add": [
+      "ratty",
+      "tatty"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both adjectives describe something showing signs of wear."
+  },
+  {
+    "entry": "conquer-take-control-of-a-place",
+    "add": [
+      "appropriate",
+      "seize"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Both verbs can mean take possession of a place by force."
+  },
+  {
+    "entry": "Gummy-sticky-or-gum-like",
+    "add": [
+      "gluey",
+      "glutinous",
+      "pasty",
+      "viscous"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words describe something having sticky properties."
+  },
+  {
+    "entry": "Complimentary-given-free",
+    "add": [
+      "costless",
+      "gratis"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Costless and gratis mean costing nothing."
+  },
+  {
+    "entry": "complimentary-given-free-as-courtesy-1277",
+    "add": [
+      "costless",
+      "gratis"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Costless and gratis mean costing nothing."
+  },
+  {
+    "entry": "Mortality-rate-of-deaths",
+    "add": [
+      "mortality rate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Mortality rate is the ratio of deaths in an area to its population."
+  },
+  {
+    "entry": "Integrity-whole-and-undamaged-state",
+    "add": [
+      "unity"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Unity can describe an undivided or unbroken completeness."
+  },
+  {
+    "entry": "coil-looped-length-or-shape",
+    "add": [
+      "curl"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Curl can mean winding around something in coils or loops."
+  },
+  {
+    "entry": "lady-noble-or-royal-title",
+    "add": [
+      "peeress"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A peeress is a woman of the British peerage."
+  },
+  {
+    "entry": "fullness-richness-or-completeness-1279",
+    "add": [
+      "mellowness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Mellowness can describe a sensation that is rich and pleasing."
+  },
+  {
+    "entry": "haematocrit-ratio",
+    "add": [
+      "hematocrit"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Hematocrit is the US spelling variant for the blood-cell volume ratio."
+  },
+  {
+    "entry": "notice-2",
+    "add": [
+      "detect",
+      "discover",
+      "find"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs can mean to discover or determine something by perception."
+  },
+  {
+    "entry": "novelize",
+    "add": [
+      "fictionalise",
+      "novelise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These are spelling variants of novelize."
+  },
+  {
+    "entry": "novice",
+    "add": [
+      "initiate",
+      "tiro",
+      "tyro"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words can mean someone new to a field or activity."
+  },
+  {
+    "entry": "novice-2",
+    "add": [
+      "initiate",
+      "tiro",
+      "tyro"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words can mean someone new to a field or activity."
+  },
+  {
+    "entry": "nucleus",
+    "add": [
+      "core group"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A core group is a small group of indispensable people or things."
+  },
+  {
+    "entry": "nude",
+    "add": [
+      "au naturel"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Au naturel can mean having no clothes on the body."
+  },
+  {
+    "entry": "nullify",
+    "add": [
+      "annul",
+      "quash"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Annul and quash can mean declare invalid."
+  },
+  {
+    "entry": "round2675-number-performance",
+    "add": [
+      "bit",
+      "turn"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A bit or turn can be a short performance within a longer program."
+  },
+  {
+    "entry": "numismatist",
+    "add": [
+      "numismatologist"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A numismatologist is a collector and student of money and coins."
+  },
+  {
+    "entry": "objectify",
+    "add": [
+      "depersonalise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Depersonalise can mean make impersonal or present someone as an object."
+  },
+  {
+    "entry": "round2681-objective-goal",
+    "add": [
+      "object"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Object can mean the goal intended to be attained."
+  },
+  {
+    "entry": "objector",
+    "add": [
+      "dissident",
+      "protester"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A dissident or protester is a person who dissents from an established policy."
+  },
+  {
+    "entry": "obligation",
+    "add": [
+      "responsibility"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Responsibility can describe a social force that binds someone to act."
+  },
+  {
+    "entry": "obnubilate",
+    "add": [
+      "fog",
+      "haze over",
+      "mist",
+      "obscure"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs can mean make something less visible or clear."
+  },
+  {
+    "entry": "obscenity",
+    "add": [
+      "bawdiness",
+      "salaciousness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words describe behavior or content that is sexually obscene."
+  },
+  {
+    "entry": "round2683-obscure-known",
+    "add": [
+      "unsung"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Unsung means not famous or acclaimed."
+  },
+  {
+    "entry": "round2683-obscure-hide",
+    "add": [
+      "blot out",
+      "obliterate",
+      "veil"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs can make something imperceptible by obscuring or concealing it."
+  },
+  {
+    "entry": "round2684-observe-notice",
+    "add": [
+      "detect",
+      "discover",
+      "find"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs can mean discover or determine something by perception."
+  },
+  {
+    "entry": "round2684-observe-remark",
+    "add": [
+      "mention",
+      "note"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Mention and note can mean make mention of something."
+  },
+  {
+    "entry": "routine",
+    "add": [
+      "function",
+      "subprogram",
+      "subroutine"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These terms can name a set sequence of steps within a larger computer program."
+  },
+  {
+    "entry": "rowdiness",
+    "add": [
+      "rowdyism"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Rowdyism means rowdy behavior."
+  },
+  {
+    "entry": "royal",
+    "add": [
+      "imperial",
+      "majestic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Imperial and majestic can mean belonging or befitting a supreme ruler."
+  },
+  {
+    "entry": "rubella",
+    "add": [
+      "epidemic roseola"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Epidemic roseola is a medical name for rubella."
+  },
+  {
+    "entry": "ruddy",
+    "add": [
+      "blood-red",
+      "carmine",
+      "cerise",
+      "cherry",
+      "cherry-red",
+      "crimson",
+      "red",
+      "ruby",
+      "ruby-red",
+      "scarlet"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words can name red shades resembling blood, cherries, tomatoes or rubies."
+  },
+  {
+    "entry": "ruffian",
+    "add": [
+      "bully",
+      "roughneck",
+      "rowdy",
+      "tough",
+      "yob",
+      "yobbo"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These terms can describe a cruel, brutal or disorderly person."
+  },
+  {
+    "entry": "ruminate",
+    "add": [
+      "chew over",
+      "contemplate",
+      "mull",
+      "mull over",
+      "muse",
+      "think over"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs mean reflect deeply on a subject."
+  },
+  {
+    "entry": "rumination",
+    "add": [
+      "contemplation",
+      "musing",
+      "thoughtfulness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words describe calm and sustained consideration."
+  },
+  {
+    "entry": "rump",
+    "add": [
+      "backside",
+      "behind",
+      "bottom",
+      "butt",
+      "buttocks",
+      "rear",
+      "seat"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These are common terms for the fleshy part of the body used for sitting."
+  },
+  {
+    "entry": "rump-2",
+    "add": [
+      "backside",
+      "behind",
+      "bottom",
+      "butt",
+      "buttocks",
+      "hindquarters",
+      "rear end",
+      "seat"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These are common terms for the fleshy part of the body used for sitting."
+  },
+  {
+    "entry": "run-across",
+    "add": [
+      "meet",
+      "see"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Run across can mean meet or see someone by chance."
+  },
+  {
+    "entry": "run-aground",
+    "add": [
+      "ground"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A vessel that runs aground is grounded."
+  },
+  {
+    "entry": "run-over-last-longer-than-planned",
+    "add": [
+      "brim over",
+      "overflow",
+      "well over"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These phrases mean flow or run over a limit or brim."
+  },
+  {
+    "entry": "rush-4",
+    "add": [
+      "look sharp"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Look sharp can mean act quickly or hurry."
+  },
+  {
+    "entry": "rustling",
+    "add": [
+      "whisper",
+      "whispering"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words can describe a light noise like leaves or silk moving."
+  },
+  {
+    "entry": "rutherfordium",
+    "add": [
+      "unnilquadium"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Unnilquadium was an earlier systematic name for rutherfordium."
+  },
+  {
+    "entry": "ruthlessness",
+    "add": [
+      "cruelty",
+      "pitilessness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words describe extreme heartlessness."
+  },
+  {
+    "entry": "saccharine",
+    "add": [
+      "cloying",
+      "treacly"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These adjectives mean overly sweet."
+  },
+  {
+    "entry": "sacrifice",
+    "add": [
+      "forfeiture"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Forfeiture can mean losing or surrendering something as a penalty."
+  },
+  {
+    "entry": "sacrilegious",
+    "add": [
+      "profane"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Profane can mean grossly irreverent toward what is held sacred."
+  },
+  {
+    "entry": "sacrosanct",
+    "add": [
+      "inviolate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Inviolate means that something must be kept sacred or untouched."
+  },
+  {
+    "entry": "saddle",
+    "add": [
+      "charge"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Charge can mean impose a task or responsibility on someone."
+  },
+  {
+    "entry": "sagacity",
+    "add": [
+      "judgement",
+      "judgment",
+      "sagaciousness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words describe the mental ability to understand and discriminate between relations."
+  },
+  {
+    "entry": "salary",
+    "add": [
+      "earnings",
+      "remuneration",
+      "wage"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words can mean payment received for work."
+  },
+  {
+    "entry": "salient",
+    "add": [
+      "outstanding",
+      "spectacular",
+      "striking"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These adjectives describe a quality that attracts attention."
+  },
+  {
+    "entry": "salmon-2",
+    "add": [
+      "pinkish-orange"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Salmon is a pinkish-orange color."
+  },
+  {
+    "entry": "salve",
+    "add": [
+      "unction"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Unction is an ointment or soothing preparation applied externally."
+  },
+  {
+    "entry": "sameness",
+    "add": [
+      "humdrum"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Humdrum can describe wearisome constancy and lack of variety."
+  },
+  {
+    "entry": "sanctify",
+    "add": [
+      "bless",
+      "hallow"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Bless and hallow can mean render holy by religious rites."
+  },
+  {
+    "entry": "sanctimonious-2",
+    "add": [
+      "holier-than-thou",
+      "pharisaic",
+      "pharisaical"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These terms describe excessive or hypocritical piety."
+  },
+  {
+    "entry": "sanctimonious",
+    "add": [
+      "holier-than-thou",
+      "pharisaic",
+      "pharisaical"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These terms describe excessive or hypocritical piety."
+  },
+  {
+    "entry": "sanctuary",
+    "add": [
+      "asylum"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Asylum can mean shelter from danger or hardship."
+  },
+  {
+    "entry": "sarcasm",
+    "add": [
+      "caustic remark"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A caustic remark can convey insult or scorn through witty language."
+  },
+  {
+    "entry": "satanic",
+    "add": [
+      "demonic",
+      "diabolic",
+      "fiendish",
+      "hellish",
+      "infernal",
+      "unholy"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These adjectives can describe extreme evil or cruelty."
+  },
+  {
+    "entry": "satiate",
+    "add": [
+      "fill",
+      "replete"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words can mean fill to satisfaction."
+  },
+  {
+    "entry": "satisfy",
+    "add": [
+      "conform to",
+      "fill",
+      "fit",
+      "fulfil",
+      "fulfill"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs can mean meet a want, need, condition or restriction."
+  },
+  {
+    "entry": "savage",
+    "add": [
+      "barbarous",
+      "cruel",
+      "vicious"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These adjectives can describe a person or action disposed to inflict pain or suffering."
+  },
+  {
+    "entry": "savagery",
+    "add": [
+      "barbarism"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Barbarism can mean a brutal or savage act."
+  },
+  {
+    "entry": "savour",
+    "add": [
+      "savor"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Savor is the US spelling of savour."
+  },
+  {
+    "entry": "sawing-machine",
+    "add": [
+      "saw"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A saw is a power tool used for cutting wood."
+  },
+  {
+    "entry": "scallywag",
+    "add": [
+      "imp",
+      "rapscallion",
+      "scalawag"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words can describe a playfully mischievous person."
+  },
+  {
+    "entry": "scam-2",
+    "add": [
+      "con",
+      "diddle",
+      "short-change",
+      "swindle",
+      "victimize"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs can mean deprive someone of something by deceit."
+  },
+  {
+    "entry": "scandalize",
+    "add": [
+      "appal",
+      "appall",
+      "outrage",
+      "scandalise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs mean strike with disgust or revulsion; spellings vary by region."
+  },
+  {
+    "entry": "scapula",
+    "add": [
+      "shoulder bone"
+    ],
+    "source": "https://en-word.net/",
+    "note": "The scapula is the shoulder bone."
+  },
+  {
+    "entry": "schedule",
+    "add": [
+      "docket"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A docket can be a temporally organized plan of matters to attend to."
+  },
+  {
+    "entry": "scold",
+    "add": [
+      "bawl out",
+      "berate",
+      "chew out",
+      "dress down",
+      "lecture",
+      "rebuke",
+      "take to task"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These expressions mean censure someone severely or angrily."
+  },
+  {
+    "entry": "scold-3",
+    "add": [
+      "bawl out",
+      "berate",
+      "chew out",
+      "chide",
+      "dress down",
+      "lecture",
+      "rebuke",
+      "take to task"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These expressions mean censure someone severely or angrily."
+  },
+  {
+    "entry": "scorn",
+    "add": [
+      "despite"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Despite can mean contempt or lack of respect."
+  },
+  {
+    "entry": "scotch",
+    "add": [
+      "cross",
+      "foil",
+      "frustrate",
+      "spoil"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs can hinder or prevent a plan or desire."
+  },
+  {
+    "entry": "scrape",
+    "add": [
+      "excoriation"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Excoriation is an abraded area where skin is torn or worn off."
+  },
+  {
+    "entry": "Scrape-small-mark-or-abrasion",
+    "add": [
+      "excoriation",
+      "scratch"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Excoriation and scratch can describe an abraded area of skin."
+  },
+  {
+    "entry": "scratch-draw-lines-on-a-surface",
+    "add": [
+      "scribble"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Scribble can mean poor or careless handwriting."
+  },
+  {
+    "entry": "scratch-cancel-plan-informally-1278",
+    "add": [
+      "call off",
+      "scrub"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These verbs can mean cancel something that was scheduled."
+  },
+  {
+    "entry": "scratchy",
+    "add": [
+      "grating",
+      "gravelly",
+      "rasping"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These adjectives describe an unpleasantly harsh or grating sound."
+  },
+  {
+    "entry": "scream-5",
+    "add": [
+      "screaming",
+      "screech",
+      "screeching",
+      "shrieking"
+    ],
+    "source": "https://en-word.net/",
+    "note": "These words describe a high-pitched or sharp piercing cry."
   }
 ]

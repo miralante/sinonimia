@@ -203624,5 +203624,235 @@
     "id": "alcahuetar",
     "word": "Alcahuetar",
     "reason": "El DLE marca como desusado este verbo y remite al actual «alcahuetear»."
+  },
+  {
+    "id": "alcaiceria",
+    "word": "Alcaicería",
+    "reason": "Voz histórica y poco conocida para un mercado o barrio comercial de seda; la ficha limita la acepción a un contexto local e histórico."
+  },
+  {
+    "id": "alcaico",
+    "word": "Alcaico",
+    "reason": "Término de métrica especializado, derivado del nombre propio del poeta Alceo; no pertenece al vocabulario general."
+  },
+  {
+    "id": "alcaidiado",
+    "word": "Alcaidiado",
+    "reason": "El DLE marca como antiguo este sinónimo de alcaidía; no cumple el criterio de uso actual."
+  },
+  {
+    "id": "alcairia",
+    "word": "Alcairía",
+    "reason": "Voz antigua y regional de Salamanca, marcada como poco usada; no es vocabulario general."
+  },
+  {
+    "id": "alcalifa",
+    "word": "Alcalifa",
+    "reason": "Variante desusada de califa según el DLE."
+  },
+  {
+    "id": "alcalimetro",
+    "word": "Alcalímetro",
+    "reason": "Voz histórica y especializada de química para un instrumento de análisis de álcalis. Está documentada por la RAE, pero hoy es demasiado poco conocida y técnica para el público general."
+  },
+  {
+    "id": "alcalizar",
+    "word": "Alcalizar",
+    "reason": "Verbo de química, sinónimo técnico de alcalinizar y de alcance especializado; se excluye por no ser vocabulario general."
+  },
+  {
+    "id": "alcaller",
+    "word": "Alcaller",
+    "reason": "Voz poco conocida para el alfarero o su taller, propia de un oficio tradicional específico."
+  },
+  {
+    "id": "alcalleria",
+    "word": "Alcallería",
+    "reason": "Voz poco conocida para el conjunto de vasijas de barro, ligada a un ámbito artesanal específico."
+  },
+  {
+    "id": "alcalometria",
+    "word": "Alcalometría",
+    "reason": "Término de química especializado y poco conocido. La definición de la ficha confunde «alcalometría» con «alcalimetría»; no se conserva porque su definición no es fiable y el tecnicismo no es de uso general."
+  },
+  {
+    "id": "alcamonias",
+    "word": "Alcamonías",
+    "reason": "Nombre plural poco conocido para semillas de ciertas plantas aromáticas usadas como condimento; es vocabulario específico y de conocimiento limitado."
+  },
+  {
+    "id": "alcanciazo",
+    "word": "Alcanciazo",
+    "reason": "Derivado transparente pero muy poco conocido para un golpe dado con una alcancía; no aporta vocabulario general."
+  },
+  {
+    "id": "alcandara",
+    "word": "Alcándara",
+    "reason": "Voz poco conocida y especializada para la percha de aves de cetrería; el sentido restante también es poco usual."
+  },
+  {
+    "id": "alcandial",
+    "word": "Alcandial",
+    "reason": "Nombre agrícola poco conocido para un terreno sembrado de alcandía, un cereal forrajero; es vocabulario específico de cultivo."
+  },
+  {
+    "id": "alcanforar",
+    "word": "Alcanforar",
+    "reason": "Verbo válido, pero poco usado y ligado a preparar o tratar objetos y sustancias con alcanfor; las fuentes lo documentan sobre todo en participio y en textos históricos."
+  },
+  {
+    "id": "alcanzadizo",
+    "word": "Alcanzadizo",
+    "reason": "Sinónimo poco usado de «alcanzable»; las fuentes históricas lo marcan como poco usado y la ficha duplica una voz general más conocida."
+  },
+  {
+    "id": "alcanzador",
+    "word": "Alcanzador",
+    "reason": "La definición de la ficha no corresponde al uso lexicográfico documentado: ASALE registra «alcanzador» como intermediario comercial en Perú. Se excluye por regionalismo y definición errónea."
+  },
+  {
+    "id": "alcanzadura",
+    "word": "Alcanzadura",
+    "reason": "Voz de veterinaria para una lesión en la pata de un animal, junto al casco; es vocabulario específico de animales."
+  },
+  {
+    "id": "alcaparral",
+    "word": "Alcaparral",
+    "reason": "Nombre de un terreno poblado de alcaparros; pertenece al vocabulario específico de plantas y cultivo."
+  },
+  {
+    "id": "alcaparrosa",
+    "word": "Alcaparrosa",
+    "reason": "Variante histórica de «caparrosa» para un mineral o compuesto usado en tintas y otros procesos; es un término poco conocido y especializado."
+  },
+  {
+    "id": "alcaravanero",
+    "word": "Alcaravanero",
+    "reason": "Nombre de un ave de cetrería que persigue alcaravanes; es vocabulario zoológico y cinegético especializado."
+  },
+  {
+    "id": "alcarcenal",
+    "word": "Alcarceñal",
+    "reason": "Nombre agrícola poco conocido para un terreno sembrado de alcarceñas; es vocabulario específico de cultivo."
+  },
+  {
+    "id": "alcarchofado",
+    "word": "Alcarchofado",
+    "reason": "La ficha marca la voz como desusada; el DLE la define como bordado con motivos de alcarchofa."
+  },
+  {
+    "id": "alcarchofar",
+    "word": "Alcarchofar",
+    "reason": "El DLE marca como desusado este verbo; no cumple el criterio de uso actual."
+  },
+  {
+    "id": "alcarracero",
+    "word": "Alcarracero",
+    "reason": "Voz poco conocida para quien fabrica o vende alcarrazas o para el vasar donde se colocan; las fuentes la documentan principalmente en Andalucía."
+  },
+  {
+    "id": "alcarraza",
+    "word": "Alcarraza",
+    "reason": "Vasija tradicional porosa para mantener fresca el agua, hoy de conocimiento limitado y vinculada a usos regionales y de cocina tradicional."
+  },
+  {
+    "id": "alcarria",
+    "word": "Alcarria",
+    "reason": "Término geográfico para un terreno alto y raso, ligado a una formación del paisaje característica de La Alcarria; es de alcance regional y poco conocido."
+  },
+  {
+    "id": "alcartaz",
+    "word": "Alcartaz",
+    "reason": "Voz rara para un cucurucho o capirote de papel; se excluye por ser poco conocida y reemplazable por «cucurucho»."
+  },
+  {
+    "id": "alcatara",
+    "word": "Alcatara",
+    "reason": "Variante poco conocida de «alquitara» para un aparato de destilación; no es vocabulario general actual."
+  },
+  {
+    "id": "alcavela",
+    "word": "Alcavela",
+    "reason": "Voz antigua para un grupo, linaje, mesnada o manada; los sentidos proceden de textos medievales y no son de uso actual general."
+  },
+  {
+    "id": "alcedo",
+    "word": "Alcedo",
+    "reason": "Voz poco conocida para un terreno poblado de arces; pertenece al vocabulario específico de vegetación."
+  },
+  {
+    "id": "alcionio",
+    "word": "Alcionio",
+    "reason": "Término zoológico para una colonia de antozoos marinos; es especializado y poco conocido."
+  },
+  {
+    "id": "alcobilla",
+    "word": "Alcobilla",
+    "reason": "La acepción de la ficha es una pieza antigua de la balanza; el DHLE también registra usos regionales y antiguos. No es vocabulario general actual."
+  },
+  {
+    "id": "alcocarra",
+    "word": "Alcocarra",
+    "reason": "Voz histórica para una mueca de burla, documentada en refranes de los siglos XVI y XVII; es rara y poco conocida."
+  },
+  {
+    "id": "alcoholador",
+    "word": "Alcoholador",
+    "reason": "Voz histórica para un objeto con el que se frotaban o lavaban los ojos y para quien aplica alcohol; la definición actual de la ficha no está respaldada con precisión y el término es poco conocido."
+  },
+  {
+    "id": "alcoholato",
+    "word": "Alcoholato",
+    "reason": "La ficha la presenta como voz farmacéutica antigua, pero no se encuentra en el DLE actual; no hay respaldo suficiente para conservar esta definición histórica como vocabulario válido del diccionario."
+  },
+  {
+    "id": "alcoholimetria",
+    "word": "Alcoholimetría",
+    "reason": "Tecnismo de química para determinar el contenido de alcohol en líquidos o vapores; es especializado y poco conocido fuera del ámbito técnico."
+  },
+  {
+    "id": "alcohometria",
+    "word": "Alcohometría",
+    "reason": "Variante química de «alcoholimetría» y sinónimo directo; es un tecnicismo redundante y poco conocido."
+  },
+  {
+    "id": "alcohometro",
+    "word": "Alcohómetro",
+    "reason": "Instrumento técnico para medir el contenido de alcohol en líquidos; es vocabulario de química poco conocido y queda cubierto por la voz general «alcoholímetro»."
+  },
+  {
+    "id": "alcolla",
+    "word": "Alcolla",
+    "reason": "Voz para una ampolla grande de vidrio, sin uso general actual; es un nombre de recipiente muy poco conocido."
+  },
+  {
+    "id": "alconcilla",
+    "word": "Alconcilla",
+    "reason": "Nombre antiguo de un afeite rojizo; designa un cosmético histórico y poco conocido."
+  },
+  {
+    "id": "alcorci",
+    "word": "Alcorcí",
+    "reason": "Voz para una especie de joyel; es un objeto histórico y poco conocido, sin uso general actual."
+  },
+  {
+    "id": "alcorza",
+    "word": "Alcorza",
+    "reason": "Nombre de una pasta tradicional de azúcar y almidón para cubrir dulces o hacer figuras; es vocabulario de repostería poco conocido."
+  },
+  {
+    "id": "alcorzar",
+    "word": "Alcorzar",
+    "reason": "Verbo de repostería para cubrir algo con alcorza; es poco conocido y su otra acepción aparece marcada como desusada."
+  },
+  {
+    "id": "alcotest",
+    "word": "Alcotest",
+    "reason": "La ficha no identifica una acepción general respaldada: «Alcotest» es también una marca comercial de dispositivos de medición de alcohol y no debe incorporarse como nombre común sin evidencia de lexicalización."
+  },
+  {
+    "id": "alcribis",
+    "word": "Alcribís",
+    "reason": "El DLE marca esta voz para «tobera» como desusada; no cumple el criterio de uso actual."
   }
 ]
