@@ -156052,5 +156052,195 @@
     "id": "arboreous",
     "word": "arboreous",
     "reason": "A rare adjective for a place covered with trees; it is little-known and falls under the natural-world scope rule."
+  },
+  {
+    "id": "round3496-arboreous-tree-like",
+    "word": "arboreous",
+    "reason": "A rare adjective meaning tree-like; it is little-known and falls under the natural-world scope rule."
+  },
+  {
+    "id": "arborescent",
+    "word": "arborescent",
+    "reason": "Rare and specialized adjective describing tree-like growth; it falls within the natural-world scope."
+  },
+  {
+    "id": "arboretum",
+    "word": "Arboretum",
+    "reason": "Specialized place devoted to trees; it falls within the natural-world scope."
+  },
+  {
+    "id": "arboriculture",
+    "word": "Arboriculture",
+    "reason": "Specialized cultivation of trees and shrubs; it falls within the natural-world scope."
+  },
+  {
+    "id": "arboriculturist",
+    "word": "Arboriculturist",
+    "reason": "Specialized occupation caring for trees and shrubs; it falls within the natural-world scope."
+  },
+  {
+    "id": "arborize",
+    "word": "Arborize",
+    "reason": "Specialized verb for tree-like branching; it falls within the natural-world scope."
+  },
+  {
+    "id": "round3497-arborize-intransitive",
+    "word": "arborize",
+    "reason": "Specialized sense for tree-like growth; it falls within the natural-world scope."
+  },
+  {
+    "id": "arcature",
+    "word": "Arcature",
+    "reason": "Rare architecture term for a decorative row of arches; it is too specialized for general vocabulary."
+  },
+  {
+    "id": "round3497-arcature-blind-arches",
+    "word": "arcature",
+    "reason": "Specialized architectural sense for shallow decorative arches; it is too specialized for general vocabulary."
+  },
+  {
+    "id": "round3497-arch-roguish",
+    "word": "arch",
+    "reason": "A relatively uncommon literary adjective for playful mischief; it is little-known to the intended audience."
+  },
+  {
+    "id": "round3497-arch-superior",
+    "word": "arch",
+    "reason": "A relatively uncommon adjective for a knowingly superior manner; it is little-known to the intended audience."
+  },
+  {
+    "id": "archaeozoology",
+    "word": "Archaeozoology",
+    "reason": "Specialized study of animal remains; it falls within the natural-world scope."
+  },
+  {
+    "id": "archaize",
+    "word": "archaize",
+    "reason": "Verb uncommon in current general English for giving something an archaic style; it is little-known to the intended reader."
+  },
+  {
+    "id": "round3499-archaize-intransitive",
+    "word": "archaize",
+    "reason": "Uncommon verb sense meaning to use archaisms; it is little-known to the intended reader."
+  },
+  {
+    "id": "round3499-archangel-pigeon",
+    "word": "archangel",
+    "reason": "Names a pigeon breed, so it falls within the excluded animal vocabulary."
+  },
+  {
+    "id": "archangelic",
+    "word": "archangelic",
+    "reason": "Rare derivative adjective meaning like an archangel; the meaning is transparent from «archangel»."
+  },
+  {
+    "id": "archbishop-2",
+    "word": "Archbishop",
+    "reason": "Derived adjective sense meaning related to an archbishop; the established adjective «archiepiscopal» is clearer."
+  },
+  {
+    "id": "archbishopric",
+    "word": "archbishopric",
+    "reason": "Specialized church term for an archbishop’s office, rank, or jurisdiction; it is less useful than the current general term «archdiocese»."
+  },
+  {
+    "id": "archbishopric-2",
+    "word": "Archbishopric",
+    "reason": "Specialized church term for territory governed by an archbishop; the current general term «archdiocese» is clearer."
+  },
+  {
+    "id": "archconfraternity",
+    "word": "Archconfraternity",
+    "reason": "Narrow Roman Catholic institutional term for a confraternity with authority to share privileges; too specialized for general vocabulary."
+  },
+  {
+    "id": "archdeacon",
+    "word": "Archdeacon",
+    "reason": "Specialized church title for a cleric who assists a bishop; little-known outside ecclesiastical contexts."
+  },
+  {
+    "id": "archdeaconry",
+    "word": "Archdeaconry",
+    "reason": "Specialized church term for an archdeacon’s office, rank, or duties; little-known outside ecclesiastical contexts."
+  },
+  {
+    "id": "round3500-archdeaconry-residence",
+    "word": "archdeaconry",
+    "reason": "Rare secondary sense meaning an archdeacon’s residence; little-known and specialized."
+  },
+  {
+    "id": "archducal",
+    "word": "Archducal",
+    "reason": "Rare adjective for matters relating to an archduke or archduchy; tied to historical nobility."
+  },
+  {
+    "id": "archduchess",
+    "word": "archduchess",
+    "reason": "Historical royal title for the wife or widow of an archduke; little-known in current general use."
+  },
+  {
+    "id": "round3500-archduchess-princess",
+    "word": "archduchess",
+    "reason": "Historical title for a princess of the former Austrian imperial family; too specific and little-known."
+  },
+  {
+    "id": "archduchy",
+    "word": "Archduchy",
+    "reason": "Historical political term for territory ruled by an archduke or archduchess; little-known in current general use."
+  },
+  {
+    "id": "round3501-archetypal-jungian",
+    "word": "archetypal",
+    "reason": "Specialized psychoanalytic sense relating specifically to Jungian archetypes; the general adjective sense is retained."
+  },
+  {
+    "id": "round3501-archetype-jungian",
+    "word": "archetype",
+    "reason": "Specialized psychoanalytic sense for innate images or patterns in the psyche; the general noun senses are retained."
+  },
+  {
+    "id": "archimandrite",
+    "word": "Archimandrite",
+    "reason": "Specialized title in Eastern Christian churches for a monastery head or distinguished priest; little-known outside that religious context."
+  },
+  {
+    "id": "round3501-archimandrite-superior",
+    "word": "archimandrite",
+    "reason": "Specialized Eastern Christian rank for an abbot in charge of several monasteries; little-known to a general reader."
+  },
+  {
+    "id": "round3501-archimandrite-title",
+    "word": "archimandrite",
+    "reason": "Specialized Eastern Christian honorific for certain priests; little-known to a general reader."
+  },
+  {
+    "id": "archimedean",
+    "word": "Archimedean",
+    "reason": "Adjective derived from the proper name Archimedes; the entry is a specialist eponym and is outside general vocabulary."
+  },
+  {
+    "id": "round3501-archimedean-math",
+    "word": "archimedean",
+    "reason": "Highly specialized mathematical property of ordered fields; it is little-known outside advanced mathematics."
+  },
+  {
+    "id": "archpriest",
+    "word": "Archpriest",
+    "reason": "Specialized Christian clerical title for a senior priest; little-known outside religious contexts."
+  },
+  {
+    "id": "archpriest-2",
+    "word": "Archpriest",
+    "reason": "Specialized Christian clerical title for a priest who assists a bishop; it is not general-purpose vocabulary."
+  },
+  {
+    "id": "round3503-archpriest-bishop",
+    "word": "archpriest",
+    "reason": "Historical and specialized sense for a bishop’s chief clerical assistant, especially during the bishop’s absence."
+  },
+  {
+    "id": "round3503-archpriest-england",
+    "word": "archpriest",
+    "reason": "Narrow historical title for the former head of Roman Catholic clergy in England, 1598–1623; little-known and obsolete."
   }
 ]

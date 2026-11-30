@@ -4,7 +4,7 @@
  estetico:{definition:'Perteneciente o relativo a la estética, a la belleza o al arte.',synonyms:['relativo a la belleza','artístico','estético']},
  estetoscopio:{definition:'Instrumento médico para escuchar los sonidos internos del cuerpo, especialmente los del corazón y los pulmones.',synonyms:['fonendoscopio','instrumento de auscultación']},
  esteva:{definition:'Pieza del arado por la que lo guía quien lo maneja.',synonyms:['mancera','pieza de guía del arado']},
- estevado:{definition:'Dicho de una persona o de sus piernas: arqueadas de modo que, al juntar los pies, las rodillas quedan separadas.',synonyms:['patizambo','con las piernas arqueadas']},
+ estevado:{definition:'Persona con piernas arqueadas: al juntar los pies, sus rodillas quedan separadas.',synonyms:['persona con las piernas arqueadas'],example:{word:'estevado',text:'El hombre estevado juntó los pies; sus rodillas quedaron separadas.'},exampleSynonym:{word:'persona con piernas arqueadas',text:'La persona con piernas arqueadas juntó los pies; sus rodillas quedaron separadas.'}},
  estevon:{definition:'Aumentativo de esteva.',synonyms:['esteva grande','mancera grande']},
  estezado:{definition:'Labor textil que adorna un paño con cuero recortado, característica del traje del mayoral soriano.',synonyms:['adorno de cuero recortado','labor textil soriana']},
  estezar:{definition:'Curtir pieles en seco.',synonyms:['curtir en seco','adobar pieles']},

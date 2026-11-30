@@ -15,7 +15,7 @@
  estrupo:{definition:'Desusado. Estupro: delito de abuso sexual, cuya definición jurídica depende de la legislación aplicable.',synonyms:['estupro','abuso sexual']},
  estuante:{definition:'Que hierve, bulle o se agita con intensidad.',synonyms:['bullente','hirviente','agitado']},
  estuario:{synonyms:['desembocadura fluvial','zona de mezcla de agua dulce y salada','ría (según región)']},
- estucador:{definition:'Persona que aplica o trabaja el estuco en paredes y elementos decorativos.',synonyms:['yesero','aplicador de estuco','estuquista']},
+ estucador:{definition:'Persona que cubre paredes con una pasta decorativa.',synonyms:['decorador de paredes'],example:{word:'estucador',text:'El estucador cubrió la pared con una pasta lisa.'},exampleSynonym:{word:'decorador de paredes',text:'El decorador cubrió la pared con una pasta lisa.'}},
  estuchar:{definition:'Guardar o envolver algo en un estuche.',synonyms:['guardar en un estuche','enfundar']},
  estuche:{definition:'Caja o envoltura diseñada para guardar, proteger y ordenar uno o varios objetos.',synonyms:['caja','funda','estuchera']},
  estucheria:{definition:'Fabricación y comercio de estuches.',synonyms:['manufactura de estuches','industria de estuches']},

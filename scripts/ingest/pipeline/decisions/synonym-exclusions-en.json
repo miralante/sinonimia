@@ -18,5 +18,465 @@
     "entry": "bring-down-depress",
     "candidate": "get down",
     "reason": "El synset propuesto significa mover algo hacia abajo y no coincide con esta ficha, que significa entristecer o quitar esperanza."
+  },
+  {
+    "entry": "cast",
+    "candidate": "plaster bandage",
+    "reason": "A cast is the hard support placed around an injury; a plaster bandage is a material used to make one and is not the only kind of cast."
+  },
+  {
+    "entry": "vertigo",
+    "candidate": "giddiness",
+    "reason": "Giddiness can describe general dizziness or faintness; it does not necessarily mean the spinning sensation defined by vertigo."
+  },
+  {
+    "entry": "vertigo",
+    "candidate": "lightheadedness",
+    "reason": "Lightheadedness is a faint or unsteady feeling and is not the spinning sensation defined by vertigo."
+  },
+  {
+    "entry": "punishment",
+    "candidate": "penalisation",
+    "reason": "Penalisation names the act or process of penalising; the candidate does not denote the resulting punishment in every use."
+  },
+  {
+    "entry": "punishment",
+    "candidate": "penalization",
+    "reason": "Penalization names the act or process of penalizing; the candidate does not denote the resulting punishment in every use."
+  },
+  {
+    "entry": "pool",
+    "candidate": "natatorium",
+    "reason": "A natatorium is a building or facility containing a pool, not the pool itself; it is also a specialized term."
+  },
+  {
+    "entry": "heating",
+    "candidate": "heating plant",
+    "reason": "A heating plant is equipment or a facility, while the entry also covers the process of warming a building."
+  },
+  {
+    "entry": "promotion",
+    "candidate": "furtherance",
+    "reason": "Furtherance means advancing a cause or plan, not a person’s move to a better job."
+  },
+  {
+    "entry": "project",
+    "candidate": "labor",
+    "reason": "Labor is work or effort; it is not a planned piece of work with a defined goal."
+  },
+  {
+    "entry": "declaration",
+    "candidate": "annunciation",
+    "reason": "Annunciation commonly refers to a specific religious announcement and is not a general formal declaration."
+  },
+  {
+    "entry": "mediator",
+    "candidate": "intercessor",
+    "reason": "An intercessor advocates or intervenes for someone; a mediator helps both sides reach agreement."
+  },
+  {
+    "entry": "court",
+    "candidate": "judicature",
+    "reason": "Judicature refers to the judicial system or administration, not the court institution or courtroom in the entry."
+  },
+  {
+    "entry": "collect",
+    "candidate": "pull together",
+    "reason": "This phrasal verb has several unrelated meanings and is not a stable lexical synonym for the entry’s multiple senses."
+  },
+  {
+    "entry": "guarantor",
+    "candidate": "warranter",
+    "reason": "A warranter provides a warranty; that role is not necessarily the guarantor who promises to meet another party’s debt or obligation."
+  },
+  {
+    "entry": "guarantor",
+    "candidate": "warrantor",
+    "reason": "A warrantor provides a warranty; that role is not necessarily the guarantor who promises to meet another party’s debt or obligation."
+  },
+  {
+    "entry": "pacemaker",
+    "candidate": "SA node",
+    "reason": "The sinoatrial node is natural heart tissue; the entry describes an implanted electronic device."
+  },
+  {
+    "entry": "pacemaker",
+    "candidate": "sinoatrial node",
+    "reason": "The sinoatrial node is natural heart tissue; the entry describes an implanted electronic device."
+  },
+  {
+    "entry": "radiotherapy",
+    "candidate": "actinotherapy",
+    "reason": "Actinotherapy is a specialized treatment using selected light radiation and does not cover radiotherapy generally."
+  },
+  {
+    "entry": "radiotherapy",
+    "candidate": "irradiation",
+    "reason": "Irradiation is exposure to radiation; radiotherapy is the use of radiation as treatment."
+  },
+  {
+    "entry": "constitution",
+    "candidate": "organic law",
+    "reason": "An organic law is a specific kind of law and is not a general synonym for a country’s constitution."
+  },
+  {
+    "entry": "hairstylist",
+    "candidate": "styler",
+    "reason": "Styler can refer to a styling tool or a person who styles objects; it is not a clear synonym for hairstylist."
+  },
+  {
+    "entry": "cpr",
+    "candidate": "cardiac resuscitation",
+    "reason": "CPR is cardiopulmonary resuscitation; the proposed phrase omits the pulmonary component and is not an established equivalent."
+  },
+  {
+    "entry": "cpr",
+    "candidate": "kiss of life",
+    "reason": "The kiss of life refers to rescue breathing, which is only one possible component of CPR."
+  },
+  {
+    "entry": "cpr",
+    "candidate": "mouth-to-mouth resuscitation",
+    "reason": "Mouth-to-mouth resuscitation is a breathing technique and does not cover CPR as a whole."
+  },
+  {
+    "entry": "safety-glass",
+    "candidate": "shatterproof glass",
+    "reason": "Safety glass can be designed to reduce injury when it breaks; it is not necessarily shatterproof."
+  },
+  {
+    "entry": "abuse",
+    "candidate": "ill-usage",
+    "reason": "This is an uncommon or dated expression; it is not a useful current variant for the dictionary’s general audience."
+  },
+  {
+    "entry": "pension-plan",
+    "candidate": "pension account",
+    "reason": "An account is a container for funds, while the entry describes a broader arrangement for retirement income."
+  },
+  {
+    "entry": "pension-plan",
+    "candidate": "retirement account",
+    "reason": "A retirement account is a container for funds, not necessarily a pension plan or its income arrangement."
+  },
+  {
+    "entry": "pension-plan",
+    "candidate": "retirement program",
+    "reason": "A retirement program can include services or policies beyond the financial arrangement defined in the entry."
+  },
+  {
+    "entry": "pension-plan",
+    "candidate": "retirement savings account",
+    "reason": "This is an account type rather than the broader pension plan described by the entry."
+  },
+  {
+    "entry": "memorandum",
+    "candidate": "memoranda",
+    "reason": "Memoranda is simply the plural inflection of memorandum; storing it as a synonym would repeat a form rather than add a concept."
+  },
+  {
+    "entry": "defamation",
+    "candidate": "aspersion",
+    "reason": "An aspersion is a damaging remark or insinuation; it need not be a false claim or the full harm to reputation defined by defamation."
+  },
+  {
+    "entry": "defamation",
+    "candidate": "denigration",
+    "reason": "Denigration is disparagement and does not necessarily involve false claims, which are part of the entry’s definition."
+  },
+  {
+    "entry": "assignment",
+    "candidate": "designation",
+    "reason": "Designation can mean naming or appointing someone; it does not cover a task or legal transfer in the entry."
+  },
+  {
+    "entry": "assignment",
+    "candidate": "naming",
+    "reason": "Naming is the act of giving a name, not a task, appointment, or legal transfer."
+  },
+  {
+    "entry": "sabotage",
+    "candidate": "countermine",
+    "reason": "Countermine means thwart or work against; it does not necessarily involve the deliberate damage or obstruction defined by sabotage."
+  },
+  {
+    "entry": "mortuary",
+    "candidate": "dead room",
+    "reason": "Dead room is not an established current English synonym for mortuary."
+  },
+  {
+    "entry": "autopsy",
+    "candidate": "PM",
+    "reason": "PM is an ambiguous abbreviation and is not a clear lexical synonym for autopsy."
+  },
+  {
+    "entry": "burial",
+    "candidate": "entombment",
+    "reason": "Entombment is burial in a tomb, a narrower method than placing a body in the ground."
+  },
+  {
+    "entry": "burial",
+    "candidate": "sepulture",
+    "reason": "Sepulture is an archaic or uncommon term and is not useful as a current general variant."
+  },
+  {
+    "entry": "candidacy",
+    "candidate": "electioneering",
+    "reason": "Electioneering is campaign activity, not the state or period of being a candidate."
+  },
+  {
+    "entry": "candidacy",
+    "candidate": "political campaign",
+    "reason": "A political campaign can support a candidacy, but it is not the candidacy itself."
+  },
+  {
+    "entry": "defraud",
+    "candidate": "bunco",
+    "reason": "A US informal term for a particular kind of swindle; too regional and colloquial as a general synonym."
+  },
+  {
+    "entry": "defraud",
+    "candidate": "diddle",
+    "reason": "A colloquial term for cheating or swindling; not a neutral general variant."
+  },
+  {
+    "entry": "defraud",
+    "candidate": "goldbrick",
+    "reason": "A slang term with narrower or variable senses, not a general equivalent of defraud."
+  },
+  {
+    "entry": "defraud",
+    "candidate": "hornswoggle",
+    "reason": "A strongly informal and regional term, not a general equivalent of defraud."
+  },
+  {
+    "entry": "defraud",
+    "candidate": "mulct",
+    "reason": "A rare formal term for obtaining money by fraud; not a useful current general variant."
+  },
+  {
+    "entry": "defraud",
+    "candidate": "nobble",
+    "reason": "A regional or specialized term with senses beyond defrauding; not a general equivalent."
+  },
+  {
+    "entry": "defraud",
+    "candidate": "short-change",
+    "reason": "Means to give someone less money than due, a specific way of cheating rather than defrauding generally."
+  },
+  {
+    "entry": "diuretic",
+    "candidate": "diuretic drug",
+    "reason": "This is a descriptive phrase repeating the headword’s definition, not a distinct lexical variant."
+  },
+  {
+    "entry": "encampment",
+    "candidate": "cantonment",
+    "reason": "A cantonment is a military encampment or quarters, a specialized subset of the broader entry."
+  },
+  {
+    "entry": "hereditary",
+    "candidate": "familial",
+    "reason": "Familial means relating to a family and does not necessarily mean passed from parents to children through genes."
+  },
+  {
+    "entry": "hereditary",
+    "candidate": "transmitted",
+    "reason": "Transmitted means passed along generally; it does not by itself specify inheritance through genes."
+  },
+  {
+    "entry": "inheritor",
+    "candidate": "heritor",
+    "reason": "Heritor is a rare or regional form and is not useful as a current general variant."
+  },
+  {
+    "entry": "loanshark",
+    "candidate": "shylock",
+    "reason": "This is an outdated ethnicized term; it is not suitable as a neutral dictionary synonym."
+  },
+  {
+    "entry": "disability",
+    "candidate": "handicap",
+    "reason": "This term can carry an outdated or stigmatizing framing and does not express the same neutral concept in current usage."
+  },
+  {
+    "entry": "impound",
+    "candidate": "attach",
+    "reason": "A legal attachment is a specific form of seizure and does not cover the full sense of impound."
+  },
+  {
+    "entry": "infringe",
+    "candidate": "conflict",
+    "reason": "Conflict can mean incompatibility or opposition without violating a right, law, or rule."
+  },
+  {
+    "entry": "infringe",
+    "candidate": "run afoul",
+    "reason": "Incomplete phrasal form; the usable equivalent is run afoul of, which is recorded as an addition."
+  },
+  {
+    "entry": "itemize",
+    "candidate": "recite",
+    "reason": "Recite means to say or repeat aloud and is not equivalent to listing items separately."
+  },
+  {
+    "entry": "laxity",
+    "candidate": "remissness",
+    "reason": "This does not apply to the separate physical-looseness sense."
+  },
+  {
+    "entry": "round2389-laxity-physical",
+    "candidate": "remissness",
+    "reason": "Remissness concerns negligence, not physical looseness."
+  },
+  {
+    "entry": "layover",
+    "candidate": "stop",
+    "reason": "Stop is much broader and does not specify a pause while travelling."
+  },
+  {
+    "entry": "lead",
+    "candidate": "atomic number 82",
+    "reason": "This is a definitional gloss for the element, not a lexical equivalent."
+  },
+  {
+    "entry": "ledger",
+    "candidate": "book",
+    "reason": "Book is too broad to identify a financial record."
+  },
+  {
+    "entry": "legislature",
+    "candidate": "law-makers",
+    "reason": "Law-makers are the members; the legislature is the institution or body."
+  },
+  {
+    "entry": "legitimize",
+    "candidate": "decriminalise",
+    "reason": "Decriminalising is a narrower legal action, not legitimising in general."
+  },
+  {
+    "entry": "legitimize",
+    "candidate": "decriminalize",
+    "reason": "Decriminalising is a narrower legal action, not legitimising in general."
+  },
+  {
+    "entry": "lesbian",
+    "candidate": "tribade",
+    "reason": "This is an obsolete and stigmatizing historical label, unsuitable as a neutral synonym."
+  },
+  {
+    "entry": "limelight",
+    "candidate": "glare",
+    "reason": "Glare names bright light; the public-attention sense is carried by public eye."
+  },
+  {
+    "entry": "limp",
+    "candidate": "hitch",
+    "reason": "A hitch is a short uneven step or interruption, not the general manner of walking with an injury."
+  },
+  {
+    "entry": "lineage",
+    "candidate": "blood",
+    "reason": "Blood alone does not name a line of descent."
+  },
+  {
+    "entry": "lineage",
+    "candidate": "line",
+    "reason": "Line is too broad without the family-descent sense."
+  },
+  {
+    "entry": "lineage",
+    "candidate": "origin",
+    "reason": "Origin is broader and does not specify descent from ancestors."
+  },
+  {
+    "entry": "lineage",
+    "candidate": "parentage",
+    "reason": "Parentage specifies a person’s parents, narrower than a family line across generations."
+  },
+  {
+    "entry": "lineage",
+    "candidate": "stemma",
+    "reason": "A stemma is a diagram of relationships, not the lineage itself."
+  },
+  {
+    "entry": "round2421-linger-stay",
+    "candidate": "footle",
+    "reason": "Rare informal verb not a clear general equivalent."
+  },
+  {
+    "entry": "round2421-linger-stay",
+    "candidate": "lallygag",
+    "reason": "Rare informal verb for wasting time, not necessarily staying in one place."
+  },
+  {
+    "entry": "round2421-linger-stay",
+    "candidate": "lollygag",
+    "reason": "Rare informal verb for wasting time, not necessarily staying in one place."
+  },
+  {
+    "entry": "round2421-linger-stay",
+    "candidate": "loaf",
+    "reason": "Loaf means spend time idly, not remain somewhere longer than necessary."
+  },
+  {
+    "entry": "round2421-linger-stay",
+    "candidate": "lounge",
+    "reason": "Lounge means sit or recline comfortably, not linger generally."
+  },
+  {
+    "entry": "round2421-linger-stay",
+    "candidate": "lurk",
+    "reason": "Lurk adds concealment and is not a neutral equivalent."
+  },
+  {
+    "entry": "round2421-linger-stay",
+    "candidate": "mess about",
+    "reason": "This means behave aimlessly, not specifically stay in a place."
+  },
+  {
+    "entry": "loanshark",
+    "candidate": "moneylender",
+    "reason": "Moneylender is broader and does not carry the loan-shark sense of extreme or illegal rates."
+  },
+  {
+    "entry": "longing",
+    "candidate": "hungriness",
+    "reason": "Hungriness normally describes appetite; as a metaphor it is not a common direct substitute for longing."
+  },
+  {
+    "entry": "loot",
+    "candidate": "foray",
+    "reason": "A foray is a raid or incursion, not the act of stealing goods."
+  },
+  {
+    "entry": "loot",
+    "candidate": "reave",
+    "reason": "This is archaic and not a useful current equivalent."
+  },
+  {
+    "entry": "loot",
+    "candidate": "strip",
+    "reason": "Strip is broader and does not necessarily mean stealing."
+  },
+  {
+    "entry": "round2448-loot-stolen-goods",
+    "candidate": "dirty money",
+    "reason": "Dirty money is proceeds of crime, not stolen goods generally."
+  },
+  {
+    "entry": "round2448-loot-stolen-goods",
+    "candidate": "pillage",
+    "reason": "Pillage names the act of looting, not the stolen goods."
+  },
+  {
+    "entry": "looter",
+    "candidate": "freebooter",
+    "reason": "Freebooter usually denotes a pirate or unauthorized raider, a narrower historical role."
+  },
+  {
+    "entry": "looter",
+    "candidate": "spoiler",
+    "reason": "Spoiler is not a clear current general term for a person who loots."
   }
 ]

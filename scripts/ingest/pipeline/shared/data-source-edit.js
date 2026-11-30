@@ -31,10 +31,13 @@ function replaceAnchoredField(source, anchor, fieldMarkers, fieldPattern, makeRe
   return source.slice(0, fieldStart) + replacement + source.slice(fieldStart + match[0].length);
 }
 
-/** Normalize generated text to the consistent newline style in its source. */
+/** Preserve the source's newline style when generated text is rewritten. */
 function preserveLineEndings(original, edited) {
   const styles = new Set(original.match(/\r\n|\n|\r/g) || []);
-  if (styles.size > 1) throw new Error("Refusing to rewrite a file with mixed line endings");
+  // Field edits keep the original text around the replaced property. If the
+  // source already mixes newline styles, returning the edited text unchanged
+  // preserves each untouched line instead of normalizing the whole file.
+  if (styles.size > 1) return edited;
   if (!styles.size) return edited;
 
   const [style] = styles;

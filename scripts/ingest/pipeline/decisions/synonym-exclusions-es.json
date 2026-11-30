@@ -3,5 +3,735 @@
     "entry": "seguro",
     "candidate": "póliza de seguros",
     "reason": "No son la misma acepción: el seguro es el contrato que cubre el riesgo y la póliza es el documento que acredita ese contrato; no se añade como sinónimo."
+  },
+  {
+    "entry": "aval",
+    "candidate": "garantizador",
+    "reason": "Forma poco asentada y de uso raro; la ficha ya ofrece las formas habituales garante y fiador."
+  },
+  {
+    "entry": "almacenaje",
+    "candidate": "reposición",
+    "reason": "Reposición es volver a poner o sustituir algo; no significa guardar bienes o materiales."
+  },
+  {
+    "entry": "amnesia",
+    "candidate": "olvido total",
+    "reason": "Es más estrecha que la ficha, que incluye pérdidas parciales y totales de memoria."
+  },
+  {
+    "entry": "atribucion",
+    "candidate": "función",
+    "reason": "Función es demasiado general y no equivale a la facultad o responsabilidad concreta que se atribuye."
+  },
+  {
+    "entry": "ausentismo",
+    "candidate": "ausentismo escolar",
+    "reason": "Limita el concepto a la escuela, mientras que la ficha también abarca el trabajo y otras actividades."
+  },
+  {
+    "entry": "ausentismo",
+    "candidate": "cimarra",
+    "reason": "La RAE la restringe a faltar a clase sin justificación en Argentina y Chile; no equivale al ausentismo general."
+  },
+  {
+    "entry": "ausentismo",
+    "candidate": "inasistencia escolar",
+    "reason": "Limita el concepto a la escuela, mientras que la ficha también abarca el trabajo y otras actividades."
+  },
+  {
+    "entry": "carcelero",
+    "candidate": "tornillo",
+    "reason": "No es sinónimo del vigilante de una cárcel; la RAE recoge otros sentidos de tornillo, como una pieza roscada o una sensación de frío intenso."
+  },
+  {
+    "entry": "jurisdiccion",
+    "candidate": "función",
+    "reason": "Función no expresa la autoridad para gobernar o decidir sobre determinados asuntos."
+  },
+  {
+    "entry": "dolo",
+    "candidate": "fraudulencia",
+    "reason": "La forma propuesta no es una equivalencia asentada para la intención consciente de engañar o perjudicar."
+  },
+  {
+    "entry": "facultativo",
+    "candidate": "DM",
+    "reason": "Abreviatura de doctor en medicina, no sinónimo léxico de facultativo."
+  },
+  {
+    "entry": "facultativo",
+    "candidate": "doc",
+    "reason": "Abreviatura informal de doctor, no sinónimo léxico de facultativo."
+  },
+  {
+    "entry": "facultativo",
+    "candidate": "Dr.",
+    "reason": "Tratamiento abreviado de doctor, no sinónimo léxico de facultativo."
+  },
+  {
+    "entry": "autoctono",
+    "candidate": "indígena",
+    "reason": "Los términos se solapan, pero autóctono también se aplica a especies, lenguas y otros elementos originarios de un lugar."
+  },
+  {
+    "entry": "nucleo",
+    "candidate": "enjundia",
+    "reason": "La propuesta corresponde a usos figurados de sustancia o importancia y no equivale de forma general a la parte central de algo."
+  },
+  {
+    "entry": "mutacion",
+    "candidate": "conver",
+    "reason": "La propuesta está truncada y no es una forma léxica completa."
+  },
+  {
+    "entry": "mutacion",
+    "candidate": "transmutación",
+    "reason": "Es un tipo específico de transformación y no equivale a cualquier cambio o alteración."
+  },
+  {
+    "entry": "emplazamiento",
+    "candidate": "lugar",
+    "reason": "Es demasiado general y ya están recogidos sitio y posición para el sentido espacial."
+  },
+  {
+    "entry": "emplazamiento",
+    "candidate": "radicación",
+    "reason": "Alude a radicar o establecerse en un lugar y no funciona como variante general de emplazamiento."
+  },
+  {
+    "entry": "compensacion",
+    "candidate": "daños",
+    "reason": "Los daños son aquello que puede originar una compensación, no la compensación misma."
+  },
+  {
+    "entry": "compensacion",
+    "candidate": "enmiendas",
+    "reason": "Una enmienda corrige o modifica algo; no es un pago o beneficio compensatorio."
+  },
+  {
+    "entry": "compensacion",
+    "candidate": "indemnificaciones",
+    "reason": "Es un plural flexivo de indemnización; se mantiene la forma de lema indemnización, ya incorporada."
+  },
+  {
+    "entry": "localizacion",
+    "candidate": "colocación",
+    "reason": "La forma ya se incorpora a emplazamiento; asignarla también a localización podría llevar la búsqueda a dos conceptos distintos."
+  },
+  {
+    "entry": "localizacion",
+    "candidate": "lugar",
+    "reason": "Lugar es el resultado o sitio localizado, no la acción de localizar que define la ficha."
+  },
+  {
+    "entry": "localizacion",
+    "candidate": "radicación",
+    "reason": "La propuesta puede referirse al establecimiento de una persona o entidad y no equivale de forma general a localización."
+  },
+  {
+    "entry": "organizacion",
+    "candidate": "sistema",
+    "reason": "Sistema puede ser un modo de organizar, pero no equivale a la acción y disposición de tareas o recursos."
+  },
+  {
+    "entry": "transaccion",
+    "candidate": "operación comercial",
+    "reason": "Es más estrecha que la ficha, que también incluye acuerdos no comerciales y transacciones jurídicas."
+  },
+  {
+    "entry": "evidencia",
+    "candidate": "hecho",
+    "reason": "Un hecho puede ser objeto de evidencia, pero no es la prueba o indicio que la ficha define."
+  },
+  {
+    "entry": "independencia",
+    "candidate": "autodirección",
+    "reason": "Describe una capacidad de dirigirse, no la autonomía o ausencia de dependencia en general."
+  },
+  {
+    "entry": "independencia",
+    "candidate": "autoresponsabilidad",
+    "reason": "Describe asumir responsabilidad propia, no la independencia o autonomía en general."
+  },
+  {
+    "entry": "notar",
+    "candidate": "poner atención",
+    "reason": "Poner atención es prestar atención; notar es percibir o advertir algo, aunque se puede notar algo sin estar buscándolo."
+  },
+  {
+    "entry": "educado",
+    "candidate": "cívico",
+    "reason": "Cívico alude a la ciudadanía o al civismo; educado describe buena educación o urbanidad."
+  },
+  {
+    "entry": "elaborado",
+    "candidate": "sofisticado",
+    "reason": "Sofisticado describe complejidad o refinamiento; algo elaborado puede estar preparado sin ser sofisticado."
+  },
+  {
+    "entry": "elaborar",
+    "candidate": "comenzar de cero",
+    "reason": "Comenzar de cero describe un método de producción, no el significado general de elaborar."
+  },
+  {
+    "entry": "elaborar",
+    "candidate": "partir de cero",
+    "reason": "Partir de cero describe un método de producción, no el significado general de elaborar."
+  },
+  {
+    "entry": "abolengo",
+    "candidate": "árbol genealógico",
+    "reason": "Un árbol genealógico representa antepasados; no es la ascendencia o el linaje mismos."
+  },
+  {
+    "entry": "abolengo",
+    "candidate": "sangre",
+    "reason": "Sangre tiene muchos sentidos y no expresa por sí sola el linaje o la ascendencia."
+  },
+  {
+    "entry": "adiposidad",
+    "candidate": "corpulencia",
+    "reason": "Corpulencia describe el tamaño o volumen corporal, no la cantidad de grasa acumulada."
+  },
+  {
+    "entry": "adiposidad",
+    "candidate": "grasa",
+    "reason": "La grasa es una sustancia; adiposidad es la cantidad acumulada en el cuerpo."
+  },
+  {
+    "entry": "adulterar",
+    "candidate": "hacer trampa",
+    "reason": "Hacer trampa es engañar; adulterar es alterar o falsificar la composición, calidad o pureza de algo."
+  },
+  {
+    "entry": "almadrena",
+    "candidate": "galocha",
+    "reason": "La galocha es un tipo de calzado de madera con refuerzos de hierro; no es exactamente el zueco de una sola pieza definido para almadreña."
+  },
+  {
+    "entry": "almadrena",
+    "candidate": "sabot",
+    "reason": "El DLE no recoge sabot como voz española; no se incorpora como variante asentada."
+  },
+  {
+    "entry": "amonestar",
+    "candidate": "poner verde",
+    "reason": "Poner verde es criticar o censurar con dureza; no equivale a advertir o reprender en general."
+  },
+  {
+    "entry": "amonestar",
+    "candidate": "reprender a gritos",
+    "reason": "Añade que la reprimenda se hace a gritos, algo que no forma parte del significado de amonestar."
+  },
+  {
+    "entry": "amonestar",
+    "candidate": "tener unas palabras",
+    "reason": "Es una expresión eufemística que puede aludir a una conversación o reprimenda, no una equivalencia léxica estable."
+  },
+  {
+    "entry": "anhelar",
+    "candidate": "doler",
+    "reason": "Doler solo se relaciona con desear en expresiones figuradas; no es una variante general de anhelar."
+  },
+  {
+    "entry": "ansiar",
+    "candidate": "doler",
+    "reason": "Doler solo se relaciona con desear en expresiones figuradas; no es una variante general de ansiar."
+  },
+  {
+    "entry": "aplomo",
+    "candidate": "convicción",
+    "reason": "Convicción es una creencia firme; aplomo es serenidad y seguridad al actuar o expresarse."
+  },
+  {
+    "entry": "apologia",
+    "candidate": "eulogio",
+    "reason": "Eulogio no es un sustantivo común asentado para apología; la propuesta no corresponde al discurso de defensa o alabanza."
+  },
+  {
+    "entry": "artifice",
+    "candidate": "descubridor",
+    "reason": "Un descubridor encuentra algo; artífice es quien ejecuta una obra o es su autor o causa."
+  },
+  {
+    "entry": "artifice",
+    "candidate": "inventor",
+    "reason": "Inventor solo cubre la creación de algo nuevo; artífice también incluye ejecutar una obra con habilidad o ser su causa."
+  },
+  {
+    "entry": "asear",
+    "candidate": "almohazar",
+    "reason": "Almohazar se limita a frotar o limpiar caballerías; es una tarea específica, no el aseo general de la ficha."
+  },
+  {
+    "entry": "asear",
+    "candidate": "cuidar",
+    "reason": "Cuidar significa atender o proteger; no equivale a limpiar o componer con esmero."
+  },
+  {
+    "entry": "asediar",
+    "candidate": "acosar sexualmente",
+    "reason": "Es un tipo específico de acoso y no equivale al cerco o la presión general descritos en la ficha."
+  },
+  {
+    "entry": "asediar",
+    "candidate": "atosigar",
+    "reason": "Atosigar significa importunar o apremiar; no expresa el cerco ni todos los sentidos de asediar."
+  },
+  {
+    "entry": "asediar",
+    "candidate": "fastidiar",
+    "reason": "Fastidiar es molestar, pero no equivale al cerco o presión persistente propios de asediar."
+  },
+  {
+    "entry": "asediar",
+    "candidate": "perseguir",
+    "reason": "Perseguir puede ser seguir o buscar a alguien; no equivale a asediar en general."
+  },
+  {
+    "entry": "asediar",
+    "candidate": "plagar",
+    "reason": "Plagar significa llenar o infestar; no equivale a cercar o presionar."
+  },
+  {
+    "entry": "asediar",
+    "candidate": "provocar",
+    "reason": "Provocar es incitar una reacción; no equivale a asediar."
+  },
+  {
+    "entry": "ataraxia",
+    "candidate": "paz",
+    "reason": "Paz puede referirse a ausencia de conflicto o concordia general; la ficha designa específicamente imperturbabilidad o serenidad del ánimo."
+  },
+  {
+    "entry": "ataraxia",
+    "candidate": "reposo",
+    "reason": "Reposo describe descanso o falta de actividad y no implica por sí mismo la serenidad mental de ataraxia."
+  },
+  {
+    "entry": "atormentador",
+    "candidate": "atosigador",
+    "reason": "Atosigar es importunar o agobiar repetidamente; no equivale en todos los casos a causar tormento."
+  },
+  {
+    "entry": "aval",
+    "candidate": "fiador",
+    "reason": "La ficha define a una persona que garantiza una deuda, mientras que aval designa la garantía u obligación; fiador corresponde a avalista, no a aval."
+  },
+  {
+    "entry": "banalidad",
+    "candidate": "perogrullada",
+    "reason": "Perogrullada es una afirmación obvia; la ficha también cubre cosas triviales que no son afirmaciones."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "ancas",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "ano",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "as de oros",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "asiento",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "cachas",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "cachetes",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "culo",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "fin",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "fondo",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "glúteos",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "grupa",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "nalga",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "ocóte",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "pandero",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "pompis",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "posas",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "posterior",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "rulé",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "suelo",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "tras",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "traste",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "asentaderas",
+    "candidate": "tuje",
+    "reason": "No se incorpora por diferencia de parte anatómica, sentido demasiado amplio o registro/regionalismo distinto; se conserva el equivalente neutro o directamente respaldado por el DLE."
+  },
+  {
+    "entry": "azimo",
+    "candidate": "no elevado",
+    "reason": "Es una paráfrasis de la definición, no una variante léxica asentada."
+  },
+  {
+    "entry": "bestialidad",
+    "candidate": "avalancha",
+    "reason": "Estas voces corresponden al sentido de gran cantidad, ajeno a los sentidos de brutalidad o relación con animales de la ficha; no se mezclan en una entrada con acepciones distintas."
+  },
+  {
+    "entry": "bestialidad",
+    "candidate": "burrada",
+    "reason": "Estas voces corresponden al sentido de gran cantidad, ajeno a los sentidos de brutalidad o relación con animales de la ficha; no se mezclan en una entrada con acepciones distintas."
+  },
+  {
+    "entry": "bestialidad",
+    "candidate": "cantidad",
+    "reason": "Estas voces corresponden al sentido de gran cantidad, ajeno a los sentidos de brutalidad o relación con animales de la ficha; no se mezclan en una entrada con acepciones distintas."
+  },
+  {
+    "entry": "bestialidad",
+    "candidate": "cúmulo",
+    "reason": "Estas voces corresponden al sentido de gran cantidad, ajeno a los sentidos de brutalidad o relación con animales de la ficha; no se mezclan en una entrada con acepciones distintas."
+  },
+  {
+    "entry": "bestialidad",
+    "candidate": "enormidad",
+    "reason": "Estas voces corresponden al sentido de gran cantidad, ajeno a los sentidos de brutalidad o relación con animales de la ficha; no se mezclan en una entrada con acepciones distintas."
+  },
+  {
+    "entry": "bestialidad",
+    "candidate": "fajo",
+    "reason": "Estas voces corresponden al sentido de gran cantidad, ajeno a los sentidos de brutalidad o relación con animales de la ficha; no se mezclan en una entrada con acepciones distintas."
+  },
+  {
+    "entry": "bestialidad",
+    "candidate": "lote",
+    "reason": "Estas voces corresponden al sentido de gran cantidad, ajeno a los sentidos de brutalidad o relación con animales de la ficha; no se mezclan en una entrada con acepciones distintas."
+  },
+  {
+    "entry": "bestialidad",
+    "candidate": "mogollón",
+    "reason": "Estas voces corresponden al sentido de gran cantidad, ajeno a los sentidos de brutalidad o relación con animales de la ficha; no se mezclan en una entrada con acepciones distintas."
+  },
+  {
+    "entry": "bestialidad",
+    "candidate": "montaña",
+    "reason": "Estas voces corresponden al sentido de gran cantidad, ajeno a los sentidos de brutalidad o relación con animales de la ficha; no se mezclan en una entrada con acepciones distintas."
+  },
+  {
+    "entry": "bestialidad",
+    "candidate": "montón",
+    "reason": "Estas voces corresponden al sentido de gran cantidad, ajeno a los sentidos de brutalidad o relación con animales de la ficha; no se mezclan en una entrada con acepciones distintas."
+  },
+  {
+    "entry": "bestialidad",
+    "candidate": "multitud",
+    "reason": "Estas voces corresponden al sentido de gran cantidad, ajeno a los sentidos de brutalidad o relación con animales de la ficha; no se mezclan en una entrada con acepciones distintas."
+  },
+  {
+    "entry": "bestialidad",
+    "candidate": "passel",
+    "reason": "Estas voces corresponden al sentido de gran cantidad, ajeno a los sentidos de brutalidad o relación con animales de la ficha; no se mezclan en una entrada con acepciones distintas."
+  },
+  {
+    "entry": "bestialidad",
+    "candidate": "pila",
+    "reason": "Estas voces corresponden al sentido de gran cantidad, ajeno a los sentidos de brutalidad o relación con animales de la ficha; no se mezclan en una entrada con acepciones distintas."
+  },
+  {
+    "entry": "bienhechor",
+    "candidate": "ayudante",
+    "reason": "Ayudante asiste en una tarea; bienhechor es quien hace o procura un bien, por lo que no son equivalentes."
+  },
+  {
+    "entry": "bigardia",
+    "candidate": "dicterio",
+    "reason": "Dicterio y vituperio son insultos o expresiones ofensivas, no equivalentes claros de bigardía."
+  },
+  {
+    "entry": "bigardia",
+    "candidate": "vituperio",
+    "reason": "Dicterio y vituperio son insultos o expresiones ofensivas, no equivalentes claros de bigardía."
+  },
+  {
+    "entry": "birlar",
+    "candidate": "atrapar",
+    "reason": "Atrapar y enganchar no implican hurtar; quitar es demasiado amplio para el sentido de birlar."
+  },
+  {
+    "entry": "birlar",
+    "candidate": "enganchar",
+    "reason": "Atrapar y enganchar no implican hurtar; quitar es demasiado amplio para el sentido de birlar."
+  },
+  {
+    "entry": "birlar",
+    "candidate": "quitar",
+    "reason": "Atrapar y enganchar no implican hurtar; quitar es demasiado amplio para el sentido de birlar."
+  },
+  {
+    "entry": "bobalicon",
+    "candidate": "idiota",
+    "reason": "Tiene una intensidad y carga despectiva mayores que bobalicón; se conserva badulaque como equivalente más ajustado."
+  },
+  {
+    "entry": "bravuconeria",
+    "candidate": "pavoneo",
+    "reason": "Pavoneo es exhibición ostentosa y no implica alarde amenazador o bravata."
+  },
+  {
+    "entry": "brinco",
+    "candidate": "giro",
+    "reason": "Un giro es una vuelta o rotación; no equivale a un salto o brinco."
+  },
+  {
+    "entry": "bucanero",
+    "candidate": "corsario de Berbería",
+    "reason": "Es una categoría histórica y geográfica específica, no equivalente general de bucanero."
+  },
+  {
+    "entry": "bufonada",
+    "candidate": "slapstick",
+    "reason": "Slapstick designa un estilo de comedia física, no cualquier acto ridículo o bufonesco."
+  },
+  {
+    "entry": "bulla",
+    "candidate": "agitación",
+    "reason": "Son términos más amplios o figurativos y no equivalen al ruido o gritería de personas."
+  },
+  {
+    "entry": "bulla",
+    "candidate": "movimiento",
+    "reason": "Son términos más amplios o figurativos y no equivalen al ruido o gritería de personas."
+  },
+  {
+    "entry": "bulla",
+    "candidate": "torbellino",
+    "reason": "Son términos más amplios o figurativos y no equivalen al ruido o gritería de personas."
+  },
+  {
+    "entry": "burrada",
+    "candidate": "avalancha",
+    "reason": "Estas voces solo coinciden con el sentido de gran cantidad; la ficha también incluye otros sentidos de burrada y no debe presentar ese grupo como equivalencia general."
+  },
+  {
+    "entry": "burrada",
+    "candidate": "bestialidad",
+    "reason": "Estas voces solo coinciden con el sentido de gran cantidad; la ficha también incluye otros sentidos de burrada y no debe presentar ese grupo como equivalencia general."
+  },
+  {
+    "entry": "burrada",
+    "candidate": "cantidad",
+    "reason": "Estas voces solo coinciden con el sentido de gran cantidad; la ficha también incluye otros sentidos de burrada y no debe presentar ese grupo como equivalencia general."
+  },
+  {
+    "entry": "burrada",
+    "candidate": "cúmulo",
+    "reason": "Estas voces solo coinciden con el sentido de gran cantidad; la ficha también incluye otros sentidos de burrada y no debe presentar ese grupo como equivalencia general."
+  },
+  {
+    "entry": "burrada",
+    "candidate": "enormidad",
+    "reason": "Estas voces solo coinciden con el sentido de gran cantidad; la ficha también incluye otros sentidos de burrada y no debe presentar ese grupo como equivalencia general."
+  },
+  {
+    "entry": "burrada",
+    "candidate": "fajo",
+    "reason": "Estas voces solo coinciden con el sentido de gran cantidad; la ficha también incluye otros sentidos de burrada y no debe presentar ese grupo como equivalencia general."
+  },
+  {
+    "entry": "burrada",
+    "candidate": "lote",
+    "reason": "Estas voces solo coinciden con el sentido de gran cantidad; la ficha también incluye otros sentidos de burrada y no debe presentar ese grupo como equivalencia general."
+  },
+  {
+    "entry": "burrada",
+    "candidate": "mogollón",
+    "reason": "Estas voces solo coinciden con el sentido de gran cantidad; la ficha también incluye otros sentidos de burrada y no debe presentar ese grupo como equivalencia general."
+  },
+  {
+    "entry": "burrada",
+    "candidate": "montaña",
+    "reason": "Estas voces solo coinciden con el sentido de gran cantidad; la ficha también incluye otros sentidos de burrada y no debe presentar ese grupo como equivalencia general."
+  },
+  {
+    "entry": "burrada",
+    "candidate": "montón",
+    "reason": "Estas voces solo coinciden con el sentido de gran cantidad; la ficha también incluye otros sentidos de burrada y no debe presentar ese grupo como equivalencia general."
+  },
+  {
+    "entry": "burrada",
+    "candidate": "multitud",
+    "reason": "Estas voces solo coinciden con el sentido de gran cantidad; la ficha también incluye otros sentidos de burrada y no debe presentar ese grupo como equivalencia general."
+  },
+  {
+    "entry": "burrada",
+    "candidate": "passel",
+    "reason": "Estas voces solo coinciden con el sentido de gran cantidad; la ficha también incluye otros sentidos de burrada y no debe presentar ese grupo como equivalencia general."
+  },
+  {
+    "entry": "burrada",
+    "candidate": "pila",
+    "reason": "Estas voces solo coinciden con el sentido de gran cantidad; la ficha también incluye otros sentidos de burrada y no debe presentar ese grupo como equivalencia general."
+  },
+  {
+    "entry": "cacto",
+    "candidate": "cactaceae",
+    "reason": "Cactaceae es la familia botánica; cacto es una planta de esa familia."
+  },
+  {
+    "entry": "calico",
+    "candidate": "percal",
+    "reason": "Son tejidos de algodón con características distintas; no se usa como equivalencia exacta."
+  },
+  {
+    "entry": "caluroso",
+    "candidate": "afectuoso",
+    "reason": "Estos candidatos pertenecen al sentido figurado de trato cálido; la ficha solo define temperatura alta o producción de calor."
+  },
+  {
+    "entry": "caluroso",
+    "candidate": "amoroso",
+    "reason": "Estos candidatos pertenecen al sentido figurado de trato cálido; la ficha solo define temperatura alta o producción de calor."
+  },
+  {
+    "entry": "camorrero",
+    "candidate": "alborotador",
+    "reason": "Alborotador es más amplio y no implica propensión a buscar peleas."
+  },
+  {
+    "entry": "canje",
+    "candidate": "retorno",
+    "reason": "Canje es un intercambio; retorno es volver o devolver algo, sin equivalencia general."
+  },
+  {
+    "entry": "cannabis",
+    "candidate": "chaquetón",
+    "reason": "Son nombres coloquiales o regionales asociados a la droga o a productos concretos; la ficha define cáñamo y no debe mezclar esos usos."
+  },
+  {
+    "entry": "cannabis",
+    "candidate": "chocolate",
+    "reason": "Son nombres coloquiales o regionales asociados a la droga o a productos concretos; la ficha define cáñamo y no debe mezclar esos usos."
+  },
+  {
+    "entry": "cannabis",
+    "candidate": "costo",
+    "reason": "Son nombres coloquiales o regionales asociados a la droga o a productos concretos; la ficha define cáñamo y no debe mezclar esos usos."
+  },
+  {
+    "entry": "cannabis",
+    "candidate": "grifa",
+    "reason": "Son nombres coloquiales o regionales asociados a la droga o a productos concretos; la ficha define cáñamo y no debe mezclar esos usos."
+  },
+  {
+    "entry": "cannabis",
+    "candidate": "hierba",
+    "reason": "Son nombres coloquiales o regionales asociados a la droga o a productos concretos; la ficha define cáñamo y no debe mezclar esos usos."
+  },
+  {
+    "entry": "cannabis",
+    "candidate": "maría",
+    "reason": "Son nombres coloquiales o regionales asociados a la droga o a productos concretos; la ficha define cáñamo y no debe mezclar esos usos."
+  },
+  {
+    "entry": "cannabis",
+    "candidate": "marijuana",
+    "reason": "Son nombres coloquiales o regionales asociados a la droga o a productos concretos; la ficha define cáñamo y no debe mezclar esos usos."
+  },
+  {
+    "entry": "cannabis",
+    "candidate": "Mary Jane",
+    "reason": "Son nombres coloquiales o regionales asociados a la droga o a productos concretos; la ficha define cáñamo y no debe mezclar esos usos."
+  },
+  {
+    "entry": "cannabis",
+    "candidate": "polen",
+    "reason": "Son nombres coloquiales o regionales asociados a la droga o a productos concretos; la ficha define cáñamo y no debe mezclar esos usos."
+  },
+  {
+    "entry": "cannabis",
+    "candidate": "pote",
+    "reason": "Son nombres coloquiales o regionales asociados a la droga o a productos concretos; la ficha define cáñamo y no debe mezclar esos usos."
+  },
+  {
+    "entry": "capar",
+    "candidate": "emascular",
+    "reason": "Emascular y esterilizar describen procedimientos más específicos; mutilar es más amplio y no expresa por sí solo castrar."
+  },
+  {
+    "entry": "capar",
+    "candidate": "esterilizar",
+    "reason": "Emascular y esterilizar describen procedimientos más específicos; mutilar es más amplio y no expresa por sí solo castrar."
+  },
+  {
+    "entry": "capar",
+    "candidate": "mutilar",
+    "reason": "Emascular y esterilizar describen procedimientos más específicos; mutilar es más amplio y no expresa por sí solo castrar."
   }
 ]

@@ -20486,7 +20486,9 @@
   },
   {
     "entry": "arborescent",
-    "remove": [],
+    "remove": [
+      "arboreous"
+    ],
     "unset": [
       "translation"
     ],
@@ -20494,8 +20496,7 @@
       "definition": "Having the shape or growth pattern of a tree.",
       "synonyms": [
         "tree-shaped",
-        "branching",
-        "arboreous"
+        "branching"
       ],
       "example": {
         "word": "arborescent",
@@ -20998,8 +20999,7 @@
       "definition": "A church area governed by an archbishop.",
       "synonyms": [
         "bishop’s district",
-        "archbishop’s diocese",
-        "Archbishopric"
+        "archbishop’s diocese"
       ],
       "example": {
         "word": "archdiocese",

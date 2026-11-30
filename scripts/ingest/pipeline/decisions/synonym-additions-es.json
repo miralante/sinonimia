@@ -2,10 +2,11 @@
   {
     "entry": "acontecer",
     "add": [
-      "ocurrir"
+      "ocurrir",
+      "acaecer"
     ],
     "source": "https://dle.rae.es/acontecer",
-    "note": "DLE lists ocurrir among the synonyms and affines for the intransitive verb sense."
+    "note": "DLE lists ocurrir among the synonyms and affines for the intransitive verb sense. El DLE incluye acaecer entre los sinónimos y afines de acontecer."
   },
   {
     "entry": "altitud",
@@ -84,10 +85,11 @@
   {
     "entry": "carcelero",
     "add": [
-      "guardia"
+      "guardia",
+      "guardia de prisión"
     ],
     "source": "https://dle.rae.es/carcelero",
-    "note": "The DLE lists guardia for the sense of a person who watches a prison."
+    "note": "The DLE lists guardia for the sense of a person who watches a prison. El DLE incluye guardia entre los sinónimos de carcelero para la persona que vigila la cárcel; guardia de prisión concreta esa misma función para búsquedas."
   },
   {
     "entry": "genuino",
@@ -142,18 +144,21 @@
     "entry": "acaecer",
     "add": [
       "acontecer",
-      "pasar"
+      "pasar",
+      "llegar a ocurrir",
+      "llegar a pasar"
     ],
     "source": "https://dle.rae.es/acaecer ; https://dle.rae.es/acaecer",
-    "note": "The DLE includes acontecer among the equivalents for the sense of suceder. El DLE da pasar como sinónimo de acaecer en el sentido actual de suceder, que coincide con la ficha."
+    "note": "The DLE includes acontecer among the equivalents for the sense of suceder. El DLE da pasar como sinónimo de acaecer en el sentido actual de suceder, que coincide con la ficha. En el sentido de suceder, las expresiones llegar a ocurrir y llegar a pasar describen el mismo hecho de que algo acontezca."
   },
   {
     "entry": "amonestar",
     "add": [
-      "regañar"
+      "regañar",
+      "llamar la atención"
     ],
     "source": "https://dle.rae.es/amonestar",
-    "note": "The DLE lists regañar for the sense of warning or reprimanding someone."
+    "note": "The DLE lists regañar for the sense of warning or reprimanding someone. Llamar la atención expresa el sentido de advertir o reprender que recoge la ficha."
   },
   {
     "entry": "apelativo",
@@ -207,10 +212,11 @@
   {
     "entry": "adherir",
     "add": [
-      "unirse"
+      "unirse",
+      "pegarse"
     ],
     "source": "https://dle.rae.es/adherir",
-    "note": "El DLE da unirse como sinónimo de adherirse en el sentido de sumarse o manifestar apoyo, que la ficha incluye al hablar de apoyar una idea."
+    "note": "El DLE da unirse como sinónimo de adherirse en el sentido de sumarse o manifestar apoyo, que la ficha incluye al hablar de apoyar una idea. En el sentido pronominal de una cosa que se pega a otra, adherirse equivale a pegarse."
   },
   {
     "entry": "notar",
@@ -310,10 +316,11 @@
     "add": [
       "impuesto",
       "tributo",
-      "canon"
+      "canon",
+      "gabela"
     ],
     "source": "https://dle.rae.es/gravamen",
-    "note": "El DLE enumera impuesto, tributo y canon como sinónimos de gravamen en la acepción de carga tributaria ligada a una propiedad o estado."
+    "note": "El DLE enumera impuesto, tributo y canon como sinónimos de gravamen en la acepción de carga tributaria ligada a una propiedad o estado. El DLE enumera gabela entre los sinónimos de gravamen en el sentido de tributo ligado a una propiedad o estado."
   },
   {
     "entry": "nucleo",
@@ -357,5 +364,321 @@
     ],
     "source": "https://dle.rae.es/contravención",
     "note": "El DLE enumera desobediencia, quebrantamiento y vulneración entre los sinónimos de contravención en el sentido de infringir una norma; la ficha distingue ese sentido legal."
+  },
+  {
+    "entry": "gravamen",
+    "add": [
+      "tasa",
+      "contribución"
+    ],
+    "source": "https://dle.rae.es/gravamen",
+    "note": "El DLE incluye tasa y contribución entre los sinónimos de gravamen en la acepción de carga tributaria ligada a una propiedad o estado."
+  },
+  {
+    "entry": "nucleo",
+    "add": [
+      "médula",
+      "entraña",
+      "fondo"
+    ],
+    "source": "https://dle.rae.es/núcleo",
+    "note": "El DLE enumera médula, entraña y fondo como sinónimos de núcleo en el sentido de parte o punto central de algo, que corresponde a esta ficha."
+  },
+  {
+    "entry": "organizacion",
+    "add": [
+      "estructura",
+      "orden"
+    ],
+    "source": "https://dle.rae.es/organización",
+    "note": "El DLE da estructura y orden como sinónimos de organización en la acepción de disposición o arreglo, relacionada con esta ficha de organización de tareas y recursos."
+  },
+  {
+    "entry": "localizacion",
+    "add": [
+      "emplazamiento",
+      "colocación"
+    ],
+    "source": "https://dle.rae.es/localización",
+    "note": "El DLE lista emplazamiento y colocación como sinónimos de localización en la acepción de acción y efecto de localizar."
+  },
+  {
+    "entry": "emplazamiento",
+    "add": [
+      "colocación",
+      "enclave",
+      "instalación"
+    ],
+    "source": "https://dle.rae.es/emplazamiento",
+    "note": "El DLE lista colocación, enclave e instalación entre los sinónimos del sentido espacial de emplazamiento, distinto del sentido legal de citación."
+  },
+  {
+    "entry": "opositor",
+    "add": [
+      "contrincante",
+      "enemigo"
+    ],
+    "source": "https://dle.rae.es/opositor",
+    "note": "El DLE lista contrincante y enemigo entre los sinónimos de opositor en la acepción de persona que se opone a otra, incluida en la ficha."
+  },
+  {
+    "entry": "denegar",
+    "add": [
+      "negar",
+      "rehusar",
+      "vetar",
+      "vedar",
+      "descartar"
+    ],
+    "source": "https://dle.rae.es/denegar",
+    "note": "El DLE enumera estas voces entre los sinónimos y afines de denegar en la acepción de no conceder lo solicitado, que coincide con la ficha."
+  },
+  {
+    "entry": "compensacion",
+    "add": [
+      "indemnización"
+    ],
+    "source": "https://dle.rae.es/compensación",
+    "note": "El DLE lista indemnización entre los sinónimos de compensación para el sentido de pago o reparación."
+  },
+  {
+    "entry": "residencia",
+    "add": [
+      "morada"
+    ],
+    "source": "https://dle.rae.es/morada",
+    "note": "El DLE marca morada como voz culta para el lugar donde se habita y lista residencia entre sus sinónimos; se incorpora como variante de búsqueda del sentido de vivienda."
+  },
+  {
+    "entry": "peritonitis",
+    "add": [
+      "inflamación peritoneal"
+    ],
+    "source": "https://dle.rae.es/peritonitis",
+    "note": "El DLE define peritonitis como inflamación del peritoneo; inflamación peritoneal expresa el mismo concepto con una forma adjetival frecuente."
+  },
+  {
+    "entry": "laxante",
+    "add": [
+      "catártico"
+    ],
+    "source": "https://dle.rae.es/catártico",
+    "note": "El DLE recoge catártico para el medicamento que sirve para purgar, sentido médico equivalente al de laxante."
+  },
+  {
+    "entry": "hormigueo",
+    "add": [
+      "hormiguillo",
+      "prurito"
+    ],
+    "source": "https://dle.rae.es/hormiguillo",
+    "note": "El DLE define una acepción de hormiguillo como cosquilleo, picazón o prurito y enumera hormigueo como sinónimo; estas formas corresponden al sentido corporal de la ficha."
+  },
+  {
+    "entry": "alquilador",
+    "add": [
+      "casero"
+    ],
+    "source": "https://dle.rae.es/casero",
+    "note": "En su acepción de dueño de una casa que la alquila, el DLE lista arrendador entre los sinónimos; casero expresa esa misma figura."
+  },
+  {
+    "entry": "abolengo",
+    "add": [
+      "casta",
+      "línea de descendencia",
+      "línea de sangre"
+    ],
+    "source": "https://dle.rae.es/abolengo",
+    "note": "El DLE lista casta entre los sinónimos de abolengo; línea de descendencia y línea de sangre expresan el mismo linaje."
+  },
+  {
+    "entry": "abrasar",
+    "add": [
+      "quemarse"
+    ],
+    "source": "https://dle.rae.es/abrasar",
+    "note": "El DLE indica que abrasar también se usa pronominalmente y da ejemplos de quemarse o abrasarse."
+  },
+  {
+    "entry": "analogo",
+    "add": [
+      "afín"
+    ],
+    "source": "https://dle.rae.es/análogo",
+    "note": "El DLE incluye afín entre los sinónimos de análogo en el sentido de semejante o equivalente."
+  },
+  {
+    "entry": "arzobispado",
+    "add": [
+      "arquidiócesis"
+    ],
+    "source": "https://dle.rae.es/arzobispado",
+    "note": "En el sentido del territorio donde ejerce jurisdicción el arzobispo, el DLE da archidiócesis; arquidiócesis remite a archidiócesis."
+  },
+  {
+    "entry": "asediar",
+    "add": [
+      "molestar repetidamente"
+    ],
+    "source": "https://dle.rae.es/asediar",
+    "note": "La expresión resume el sentido figurado de acosar o hostigar de manera persistente."
+  },
+  {
+    "entry": "asidero",
+    "add": [
+      "agarradera"
+    ],
+    "source": "https://dle.rae.es/asidero",
+    "note": "La ficha describe la parte por donde se ase un objeto; agarradera nombra la pieza que permite sujetarlo."
+  },
+  {
+    "entry": "asilo-refuge-sense",
+    "add": [
+      "abrigo",
+      "cobijo",
+      "protección",
+      "resguardo"
+    ],
+    "source": "https://dle.rae.es/asilo",
+    "note": "Solo para el sentido de lugar que sirve de refugio: el DLE recoge cobijo, protección, refugio y resguardo como afines."
+  },
+  {
+    "entry": "ataraxia",
+    "add": [
+      "tranquilidad de espíritu",
+      "sosiego"
+    ],
+    "source": "https://dle.rae.es/ataraxia",
+    "note": "El DLE define ataraxia como imperturbabilidad o serenidad y recoge calma y tranquilidad como sinónimos; sosiego y tranquilidad de espíritu corresponden al mismo estado."
+  },
+  {
+    "entry": "bajel",
+    "add": [
+      "buque"
+    ],
+    "source": "https://dle.rae.es/bajel",
+    "note": "En el sentido de embarcación, el DLE incluye buque entre los sinónimos de bajel."
+  },
+  {
+    "entry": "bajio",
+    "add": [
+      "barra"
+    ],
+    "source": "https://dle.rae.es/baj%C3%ADo",
+    "note": "La propuesta se limita al sentido náutico de elevación del fondo que puede impedir la navegación."
+  },
+  {
+    "entry": "banalidad",
+    "add": [
+      "cliché"
+    ],
+    "source": "https://en-word.net/lemma/banality",
+    "note": "En el sentido de dicho o asunto trivial, cliché sirve como variante de búsqueda para una expresión o idea gastada."
+  },
+  {
+    "entry": "barrena",
+    "add": [
+      "barreno",
+      "taladro"
+    ],
+    "source": "https://dle.rae.es/barrena",
+    "note": "El DLE enumera barreno y taladro entre los sinónimos del instrumento de perforación."
+  },
+  {
+    "entry": "asentaderas",
+    "add": [
+      "cola",
+      "nalgas",
+      "trasero",
+      "posaderas"
+    ],
+    "source": "https://dle.rae.es/asentaderas",
+    "note": "El DLE define asentaderas como nalgas y enumera cola, trasero y posaderas como sinónimos; se usa cola solo como equivalente de ese sentido."
+  },
+  {
+    "entry": "birlar",
+    "add": [
+      "afanar",
+      "guindar"
+    ],
+    "source": "https://dle.rae.es/birlar",
+    "note": "El DLE enumera afanar como sinónimo del sentido de hurtar; guindar se incorpora en ese mismo sentido coloquial."
+  },
+  {
+    "entry": "bobalicon",
+    "add": [
+      "badulaque"
+    ],
+    "source": "https://dle.rae.es/bobalic%C3%B3n",
+    "note": "Badulaque nombra a una persona necia o ingenua, sin el matiz más fuerte de idiota."
+  },
+  {
+    "entry": "bocata",
+    "add": [
+      "sándwich"
+    ],
+    "source": "https://dle.rae.es/bocata",
+    "note": "El DLE recoge sándwich entre los sinónimos de bocata, acortamiento coloquial de bocadillo."
+  },
+  {
+    "entry": "bravuconeria",
+    "add": [
+      "fanfarronada"
+    ],
+    "source": "https://dle.rae.es/bravuconer%C3%ADa",
+    "note": "Fanfarronada es un acto de alarde o amenaza propio de una bravuconería."
+  },
+  {
+    "entry": "bravura",
+    "add": [
+      "intrepidez",
+      "osadía"
+    ],
+    "source": "https://dle.rae.es/bravura",
+    "note": "En el sentido de valentía ante un peligro, el DLE enumera intrepidez y osadía entre los sinónimos."
+  },
+  {
+    "entry": "brunir",
+    "add": [
+      "abrillantar",
+      "pulimentar"
+    ],
+    "source": "https://dle.rae.es/brunir",
+    "note": "En el sentido de pulir para dar brillo, abrillantar y pulimentar expresan la misma acción."
+  },
+  {
+    "entry": "bulla",
+    "add": [
+      "jaleo",
+      "revuelo",
+      "ruido"
+    ],
+    "source": "https://dle.rae.es/bulla",
+    "note": "El DLE enumera jaleo, revuelo y ruido para el sentido de gritería o tumulto."
+  },
+  {
+    "entry": "cabezoneria",
+    "add": [
+      "empecinamiento"
+    ],
+    "source": "https://dle.rae.es/cabezoner%C3%ADa",
+    "note": "Empecinamiento expresa la conducta terca que define cabezonería."
+  },
+  {
+    "entry": "camelo",
+    "add": [
+      "fraude"
+    ],
+    "source": "https://dle.rae.es/camelo",
+    "note": "Fraude coincide con el sentido de engaño o noticia falsa."
+  },
+  {
+    "entry": "camorrero",
+    "add": [
+      "peleador"
+    ],
+    "source": "https://dle.rae.es/camorrero",
+    "note": "Peleador recoge el sentido de persona propensa a buscar peleas."
   }
 ]

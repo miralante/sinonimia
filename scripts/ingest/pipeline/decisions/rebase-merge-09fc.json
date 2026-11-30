@@ -56826,17 +56826,17 @@
         },
         "prejudicial": {
           "set": {
-            "definition": "Pregunta que un tribunal debe resolver antes de decidir otro asunto.",
+            "definition": "Asunto que un tribunal debe resolver antes de decidir el caso principal.",
             "synonyms": [
-              "pregunta previa"
+              "asunto previo"
             ],
             "example": {
               "word": "cuestión prejudicial",
-              "text": "El juez hizo una cuestión prejudicial antes de resolver el caso."
+              "text": "El tribunal resolvió la cuestión prejudicial antes de decidir el caso principal."
             },
             "exampleSynonym": {
-              "word": "pregunta previa",
-              "text": "El juez hizo una pregunta previa antes de resolver el caso."
+              "word": "asunto previo",
+              "text": "El tribunal resolvió el asunto previo antes de decidir el caso principal."
             }
           },
           "unset": []
@@ -143956,17 +143956,17 @@
         },
         "cuesquiza": {
           "set": {
-            "definition": "Tunda de golpes o puñetazos.",
+            "definition": "Golpes repetidos que recibe una persona.",
             "synonyms": [
               "paliza"
             ],
             "example": {
               "word": "cuesquiza",
-              "text": "Le dieron cuesquiza después de la pelea en el bar."
+              "text": "Tras la pelea, recibió una cuesquiza."
             },
             "exampleSynonym": {
               "word": "paliza",
-              "text": "Le dieron paliza después de la pelea en el bar."
+              "text": "Tras la pelea, recibió una paliza."
             }
           },
           "unset": []
@@ -145724,7 +145724,7 @@
         },
         "cuevudo": {
           "set": {
-            "definition": "Afortunado o suertudo.",
+            "definition": "En Chile, se dice de alguien que tiene mucha suerte.",
             "synonyms": [
               "afortunado"
             ],
@@ -145741,7 +145741,7 @@
         },
         "decemnovenal": {
           "set": {
-            "definition": "Relativo a un ciclo que dura diecinueve años.",
+            "definition": "Relacionado con el ciclo lunar de diecinueve años. Es una palabra antigua.",
             "synonyms": [
               "de diecinueve años"
             ],
@@ -145758,24 +145758,24 @@
         },
         "dejativo": {
           "set": {
-            "definition": "Perezoso, flojo o falto de energía.",
+            "definition": "Que es perezoso, flojo y tiene poca energía. Se usa poco.",
             "synonyms": [
               "perezoso"
             ],
             "example": {
               "word": "dejativo",
-              "text": "El ayudante dejativo evitaba cualquier tarea pesada."
+              "text": "El ayudante dejativo evitaba las tareas y parecía cansado."
             },
             "exampleSynonym": {
               "word": "perezoso",
-              "text": "El ayudante perezoso evitaba cualquier tarea pesada."
+              "text": "El ayudante perezoso evitaba las tareas y parecía cansado."
             }
           },
           "unset": []
         },
         "demografo": {
           "set": {
-            "definition": "Especialista que estudia el tamaño y los cambios de población.",
+            "definition": "Persona que estudia la población y cómo cambia.",
             "synonyms": [
               "experto en población"
             ],
@@ -145792,7 +145792,7 @@
         },
         "desambientado": {
           "set": {
-            "definition": "Que está fuera del ambiente donde suele estar.",
+            "definition": "Que está fuera de su ambiente habitual.",
             "synonyms": [
               "fuera de lugar"
             ],
@@ -145809,7 +145809,7 @@
         },
         "descuitado": {
           "set": {
-            "definition": "Que vive tranquilo, sin preocupaciones ni pesares.",
+            "definition": "Que vive tranquilo y sin preocupaciones.",
             "synonyms": [
               "despreocupado"
             ],
@@ -145826,34 +145826,34 @@
         },
         "desgalichado": {
           "set": {
-            "definition": "Que viste sin cuidado y lleva un aspecto desordenado.",
+            "definition": "Desarreglado o poco elegante al moverse. Es una palabra informal.",
             "synonyms": [
               "descuidado"
             ],
             "example": {
               "word": "desgalichado",
-              "text": "El actor desgalichado llegó tarde al ensayo."
+              "text": "El actor desgalichado llegó con la ropa desordenada."
             },
             "exampleSynonym": {
               "word": "descuidado",
-              "text": "El actor descuidado llegó tarde al ensayo."
+              "text": "El actor descuidado llegó con la ropa desordenada."
             }
           },
           "unset": []
         },
         "desmanotado": {
           "set": {
-            "definition": "Que tiene poco ánimo o decisión para actuar.",
+            "definition": "Que tiene poco ánimo y se atreve poco. Es un uso coloquial.",
             "synonyms": [
               "apocado"
             ],
             "example": {
               "word": "desmanotado",
-              "text": "El testigo desmanotado no quiso declarar."
+              "text": "La testigo desmanotada no se atrevió a hablar en la reunión."
             },
             "exampleSynonym": {
               "word": "apocado",
-              "text": "El testigo apocado no quiso declarar."
+              "text": "La testigo apocada no se atrevió a hablar en la reunión."
             }
           },
           "unset": []
@@ -145861,8 +145861,7 @@
         "dialipetalo": {
           "set": {
             "synonyms": [
-              "con pétalos libres",
-              "polipétalo"
+              "con pétalos separados"
             ]
           },
           "unset": []
@@ -145870,103 +145869,109 @@
         "dialisepalo": {
           "set": {
             "synonyms": [
-              "con sépalos libres",
-              "polisépalo"
+              "con sépalos separados"
             ]
           },
           "unset": []
         },
         "estereotipador": {
           "set": {
-            "definition": "Persona que atribuye ideas fijas a todo un grupo.",
+            "definition": "Persona que cree que todas las personas de un grupo son iguales.",
             "synonyms": [
               "prejuicioso"
             ],
             "example": {
               "word": "estereotipador",
-              "text": "El estereotipador juzgó a todos los jóvenes por igual."
+              "text": "El estereotipador creía que todos los jóvenes eran iguales."
             },
             "exampleSynonym": {
               "word": "prejuicioso",
-              "text": "El prejuicioso juzgó a todos los jóvenes por igual."
+              "text": "El prejuicioso creía que todos los jóvenes eran iguales."
             }
           },
           "unset": []
         },
         "estevado": {
           "set": {
-            "definition": "Dicho de piernas: arqueadas, con las rodillas separadas al juntar los pies.",
+            "definition": "Persona con piernas arqueadas: al juntar los pies, sus rodillas quedan separadas.",
             "synonyms": [
-              "patizambo"
+              "persona con las piernas arqueadas"
             ],
             "example": {
               "word": "estevado",
-              "text": "El niño estevado caminaba con cuidado."
+              "text": "El hombre estevado juntó los pies; sus rodillas quedaron separadas."
             },
             "exampleSynonym": {
-              "word": "patizambo",
-              "text": "El niño patizambo caminaba con cuidado."
+              "word": "persona con piernas arqueadas",
+              "text": "La persona con piernas arqueadas juntó los pies; sus rodillas quedaron separadas."
             }
           },
           "unset": []
         },
         "fotofobo": {
           "set": {
-            "definition": "Dicho de una persona, que siente una molestia intensa ante la luz; como sustantivo, persona que la padece.",
+            "definition": "Que siente mucha molestia por la luz.",
             "synonyms": [
-              "persona sensible a la luz",
-              "persona con fotofobia"
-            ]
+              "sensible a la luz"
+            ],
+            "example": {
+              "word": "fotófobo",
+              "text": "La luz molestaba mucho al paciente fotófobo."
+            },
+            "exampleSynonym": {
+              "word": "sensible a la luz",
+              "text": "La luz molestaba mucho al paciente sensible a la luz."
+            }
           },
           "unset": []
         },
         "francote": {
           "set": {
-            "definition": "Dicho de una persona: abierta, sincera y sencilla en el trato.",
+            "definition": "Persona abierta, sincera y sencilla en el trato.",
             "synonyms": [
               "franco"
             ],
             "example": {
               "word": "francote",
-              "text": "El francote habló con todos sin rodeos."
+              "text": "El hombre francote habló con todos con sinceridad."
             },
             "exampleSynonym": {
               "word": "franco",
-              "text": "El franco habló con todos sin rodeos."
+              "text": "El hombre franco habló con todos con sinceridad."
             }
           },
           "unset": []
         },
         "galamero": {
           "set": {
-            "definition": "En algunos lugares, persona aficionada a comer dulces.",
+            "definition": "Persona a quien le gustan mucho los dulces. Se usa poco.",
             "synonyms": [
               "goloso"
             ],
             "example": {
               "word": "galamero",
-              "text": "Mi hermano es muy galamero y siempre pide postre."
+              "text": "A mi hermano le encantan los dulces; es muy galamero."
             },
             "exampleSynonym": {
               "word": "goloso",
-              "text": "Mi hermano es muy goloso y siempre pide postre."
+              "text": "A mi hermano le encantan los dulces; es muy goloso."
             }
           },
           "unset": []
         },
         "girostatico": {
           "set": {
-            "definition": "Relativo al giróstato, aparato que mantiene su orientación al girar.",
+            "definition": "Propio de un aparato que gira rápido sobre su eje.",
             "synonyms": [
-              "relativo al giróstato"
+              "de un aparato que gira rápido"
             ],
             "example": {
               "word": "girostático",
-              "text": "El efecto girostático estabilizó el aparato."
+              "text": "El efecto girostático ayudó a mantener estable el aparato."
             },
             "exampleSynonym": {
-              "word": "relativo al giróstato",
-              "text": "El efecto relativo al giróstato estabilizó el aparato."
+              "word": "de un aparato que gira rápido",
+              "text": "El efecto de un aparato que gira rápido ayudó a mantener estable el aparato."
             }
           },
           "unset": []
@@ -151910,7 +151915,6 @@
           "set": {
             "definition": "Albóndiga pequeña. Esta forma es antigua y popular.",
             "synonyms": [
-              "albondiguilla",
               "albóndiga pequeña"
             ],
             "example": {
@@ -151918,8 +151922,8 @@
               "text": "Mi abuela sirvió almondiguillas pequeñas con la sopa."
             },
             "exampleSynonym": {
-              "word": "albondiguilla",
-              "text": "Mi abuela sirvió albondiguillas pequeñas con la sopa."
+              "word": "albóndiga pequeña",
+              "text": "Mi abuela sirvió una albóndiga pequeña como aperitivo."
             }
           },
           "unset": []
@@ -157277,6 +157281,76 @@
             "exampleSynonym": {
               "word": "ley sobre delitos y castigos",
               "text": "El robo está castigado con cárcel en la ley sobre delitos y castigos."
+            }
+          },
+          "unset": []
+        },
+        "filautero": {
+          "set": {
+            "definition": "Persona que solo piensa en su propio beneficio. Se usa poco.",
+            "synonyms": [
+              "egoísta"
+            ],
+            "example": {
+              "word": "filautero",
+              "text": "Lo llamaron filautero porque solo pensaba en su beneficio."
+            },
+            "exampleSynonym": {
+              "word": "egoísta",
+              "text": "Lo llamaron egoísta porque solo pensaba en su beneficio."
+            }
+          },
+          "unset": []
+        },
+        "fundillon": {
+          "set": {
+            "definition": "En Nicaragua, persona con las nalgas grandes.",
+            "synonyms": [
+              "nalgudo",
+              "de nalgas grandes"
+            ],
+            "example": {
+              "word": "fundillón",
+              "text": "En Nicaragua, el hombre fundillón llamó la atención."
+            },
+            "exampleSynonym": {
+              "word": "nalgudo",
+              "text": "En Nicaragua, el hombre nalgudo llamó la atención."
+            }
+          },
+          "unset": []
+        },
+        "hidromecanico": {
+          "set": {
+            "definition": "Que usa el agua para mover una máquina.",
+            "synonyms": [
+              "movida por agua",
+              "que funciona con agua"
+            ],
+            "example": {
+              "word": "hidromecánica",
+              "text": "La turbina hidromecánica usa la corriente del río."
+            },
+            "exampleSynonym": {
+              "word": "movida por agua",
+              "text": "La turbina movida por agua usa la corriente del río."
+            }
+          },
+          "unset": []
+        },
+        "hipotactico": {
+          "set": {
+            "definition": "En gramática, indica que una oración depende de otra.",
+            "synonyms": [
+              "de dependencia entre oraciones"
+            ],
+            "example": {
+              "word": "hipotáctica",
+              "text": "La relación hipotáctica muestra cómo una oración se une a otra."
+            },
+            "exampleSynonym": {
+              "word": "de dependencia entre oraciones",
+              "text": "La relación de dependencia entre oraciones muestra cómo una oración se une a otra."
             }
           },
           "unset": []
@@ -189240,8 +189314,7 @@
           "set": {
             "synonyms": [
               "tree-shaped",
-              "branching",
-              "arboreous"
+              "branching"
             ],
             "definition": "Having the shape or growth pattern of a tree.",
             "example": {
@@ -192697,8 +192770,7 @@
           "set": {
             "synonyms": [
               "bishop’s district",
-              "archbishop’s diocese",
-              "Archbishopric"
+              "archbishop’s diocese"
             ],
             "definition": "A church area governed by an archbishop.",
             "example": {

@@ -5410,7 +5410,7 @@ Se revisaron ocho fichas activas. No se añadieron exclusiones. Las fuentes base
 
 Se revisaron ocho fichas activas en español. No se añadieron exclusiones. La ficha ES `cuchipanda` sigue activa; la entrada EN homógrafa está excluida por ser una palabra española, según `editorial-exclusions-en.json`.
 
-Siguiente lote pendiente: ocho fichas activas, en orden alfabético y aún sin revisar: `cuesco`, `cuesquiza`, `prejudicial`, `cuestor`, `cuestura`, `cueto`, `cuevano` y `cuevudo`.
+Siguiente lote pendiente: ocho fichas activas, aún sin revisar, en el orden del runtime: `diatesico`, `dicroico`, `doctrinador`, `donquijotesco`, `ductivo`, `elefanciaco`, `encatarrado` y `encoladora`.
 
 ## Lote 497
 
@@ -5457,10 +5457,115 @@ Se revisaron ocho fichas activas en español. No se añadieron exclusiones.
 
 Se revisaron ocho fichas activas en español. No se añadieron exclusiones. Para poder regenerar el diccionario, se retiraron dos adiciones de sinónimos ligadas a una entrada EN ya excluida editorialmente; se conserva su exclusión documentada y la ficha no aparece como activa.
 
+## Lote 500
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `cuesco` | Se explican directamente sus dos sentidos activos y se conserva la marca de habla informal para el uso vulgar. [DLE](https://dle.rae.es/cuesco) |
+| ES | `cuesquiza` | Se reemplaza la definición circular por una explicación directa de los golpes y se ajusta el ejemplo al sentido activo. |
+| ES | `prejudicial` | Se explica qué debe hacer el tribunal antes de decidir el caso principal; se actualizan el sinónimo y los ejemplos para que concuerden. [DLE](https://dle.rae.es/cuestion) |
+| ES | `cuestor` | Se resume su función romana con palabras comunes y se alinea el ejemplo con la administración del dinero público. [DLE](https://dle.rae.es/cuestor) |
+| ES | `cuestura` | Se define directamente como el cargo de cuestor en Roma y se retira una paráfrasis poco clara. [DLE](https://dle.rae.es/cuestura) |
+| ES | `cueto` | Se conservan los dos sentidos activos con frases breves y se hace coincidir el sinónimo con el ejemplo. [DLE](https://dle.rae.es/cueto) |
+| ES | `cuevano` | Se separan en frases cortas los dos tipos de cesto y se explican sus usos. [DLE](https://dle.rae.es/cu%C3%A9vano) |
+| ES | `cuevudo` | Se expresa directamente el sentido y se conserva que es un uso chileno. [DLE](https://dle.rae.es/cuevudo) |
+
+Se revisaron ocho fichas activas en español. No se añadieron exclusiones.
+
+## Lote 501
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `decemnovenal` | Se reemplaza la definición que repetía la palabra por una explicación del ciclo lunar de diecinueve años; se conserva que es una palabra antigua. [DLE](https://dle.rae.es/ciclo) |
+| ES | `dejativo` | Se explica con palabras comunes y se conserva que hoy se usa poco. [DLE](https://dle.rae.es/dejativo) |
+| ES | `demografo` | Se simplifica la explicación del oficio y se conservan el sinónimo y el ejemplo. [DLE](https://dle.rae.es/dem%C3%B3grafo) |
+| ES | `desambientado` | Se cambia «ambiente donde suele estar» por «ambiente habitual» y se alinea con el sinónimo y el ejemplo. [DLE](https://dle.rae.es/desambientado) |
+| ES | `descuitado` | Se sustituye «pesadumbre ni cuidados» por «tranquilo y sin preocupaciones». [DLE](https://dle.rae.es/descuitado) |
+| ES | `desgalichado` | Se explican con palabras comunes los sentidos de desaliñado y desgarbado; se conserva que es un uso informal. [DLE](https://dle.rae.es/desgalichado) |
+| ES | `desmanotado` | Se sustituye «apocado, pusilánime» por una explicación sencilla y se conserva el uso coloquial. [DLE](https://dle.rae.es/desmanotado) |
+| ES | `despendedor` | Se reemplazan «malbaratar» y «hacienda» por palabras comunes y se conserva que hoy casi no se usa. [DLE](https://dle.rae.es/despendedor) |
+
+Se revisaron ocho fichas activas en español. No se añadieron exclusiones.
+
+## Lote 502
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `deverbativo` | Se explica que algo se forma a partir de un verbo y se aclara el uso de la palabra como nombre de ese tipo de formación. [DLE](https://dle.rae.es/deverbativo) |
+| ES | `diablesco` | Se sustituye «perteneciente» por una explicación directa: relacionado con el diablo o parecido a él. [DLE](https://dle.rae.es/diablesco) |
+| ES | `diafasico` | Se explica la variación según la situación y se simplifican el sinónimo y los ejemplos. [DLE](https://dle.rae.es/diaf%C3%A1sico) |
+| ES | `dialipetalo` | Se reemplazan «dicho de» y «pétalos libres» por una explicación directa y un ejemplo con una rosa. [DLE](https://dle.rae.es/dialip%C3%A9talo) |
+| ES | `dialisepalo` | Se explica qué son los sépalos y se ajusta el ejemplo al sentido botánico activo. [DLE](https://dle.rae.es/dialis%C3%A9palo) |
+| ES | `dialitico` | Se conserva la relación con la diálisis y se aclara que es un tratamiento para limpiar la sangre. [DLE](https://dle.rae.es/dial%C3%ADtico) |
+| ES | `diamagnetico` | Se explica directamente qué le ocurre al material cuando se acerca un imán. [DLE](https://dle.rae.es/diamagn%C3%A9tico) |
+| ES | `diapreado` | Se sustituye la etiqueta heráldica por una explicación concreta aplicada a un escudo. [DLE](https://dle.rae.es/diapreado) |
+
+Se revisaron ocho fichas activas en español. No se añadieron exclusiones.
+
+## Lote 503
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `diatesico` | Se sustituye «predisposición» por «tendencia» y se ajustan el ejemplo y el sinónimo al sentido médico activo. [DLE](https://dle.rae.es/di%C3%A1tesis) |
+| ES | `dicroico` | Se explica el cambio de color al mirar el material desde ángulos distintos y se retira un sinónimo impreciso. [DLE](https://dle.rae.es/dicro%C3%ADsmo) |
+| ES | `doctrinador` | Se aclara que «doctrina» es un conjunto de ideas y se explica directamente el uso para una persona. [DLE](https://dle.rae.es/doctrinador) |
+| ES | `donquijotesco` | Se añade el contexto mínimo para entender la referencia a Don Quijote y se sustituye el sinónimo de la misma raíz. [DLE](https://dle.rae.es/quijotesco) |
+| ES | `ductivo` | Se conserva la definición breve y el sinónimo exacto «conducente»; se ajusta el ejemplo para que resulte más claro. [DLE](https://dle.rae.es/ductivo) |
+| ES | `elefanciaco` | Se sustituye «elefancía» por «elefantiasis» y se explica brevemente la enfermedad. [DLE](https://dle.rae.es/elefantiasis) |
+| ES | `encatarrado` | Se mantiene la explicación sencilla y se indica que la palabra está en desuso. [DLE](https://dle.rae.es/encatarrado) |
+| ES | `encoladora` | Se cambia «cola o adhesivo» por «pegamento» y se conserva el uso de la máquina en la industria textil. [DLE](https://dle.rae.es/encolador) |
+
+Se revisaron ocho fichas activas en español. No se añadieron exclusiones.
+
+## Lote 504
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `entrepretado` | Se explica directamente la herida del caballo y se mantienen sus dos ubicaciones posibles. [DLE](https://dle.rae.es/entrepretado) |
+| ES | `ergonomo` | Se explica el trabajo de la persona sin depender de la palabra técnica «ergonomía»; se alinean sinónimo y ejemplo. [DLE](https://dle.rae.es/erg%C3%B3nomo), [ergonomía](https://dle.rae.es/ergonom%C3%ADa) |
+| ES | `escamon` | Se sustituye «se escama» por una explicación directa y se expresa el uso coloquial con palabras comunes. [DLE](https://dle.rae.es/escam%C3%B3n) |
+| ES | `esclavon` | Se cambia «dominio absoluto» por «control total» y se alinea el ejemplo con el sentido activo. [DLE](https://dle.rae.es/esclav%C3%B3n) |
+| ES | `estereotipador` | Se explica directamente la idea que la persona atribuye a un grupo y se alinean el sinónimo y el ejemplo. [DLE](https://dle.rae.es/estereotipador) |
+| ES | `estevado` | Se retiran «Dicho de» y la referencia a la esteva; se describe la postura con palabras comunes. [DLE](https://dle.rae.es/estevado) |
+| ES | `estucador` | Se explica el oficio sin exigir conocer la palabra «estuco» y se actualizan el sinónimo y el ejemplo. [DLE](https://dle.rae.es/estucador), [estuco](https://dle.rae.es/estuco) |
+| ES | `farfallon` | Se reemplazan «farfullero» y la etiqueta «U. t. c. s.»; se conserva que es un uso informal. [DLE](https://dle.rae.es/farfall%C3%B3n), [farfullar](https://dle.rae.es/farfullar) |
+
+Las ocho fichas estaban activas en el runtime. Se revisaron definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 505
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `farfullero` | Se sustituye «atropelladamente» por una frase directa y se conserva el uso informal con palabras sencillas. [DLE](https://dle.rae.es/farfullero), [farfullar](https://dle.rae.es/farfullar) |
+| ES | `fatamorgana` | Se explica la imagen del espejismo y se conserva que la palabra se usa poco. [DLE](https://dle.rae.es/fatamorgana) |
+| ES | `faulkneriano` | Se aclara la referencia a William Faulkner y se explica el sentido relativo al estilo de sus novelas. [DLE](https://dle.rae.es/faulkneriano) |
+| ES | `fibroplasia` | Se explica la formación del tejido con fibras y se mantiene el ejemplo de reparación de una herida. [DLE](https://dle.rae.es/fibroplasia) |
+| ES | `fideero` | Se cambia «fabrica» por «hace» y se alinea el ejemplo con la venta de fideos. [DLE](https://dle.rae.es/fideero) |
+| ES | `figonero` | Se explica qué hace en un local de comidas y se evita repetir «figón». [DLE](https://dle.rae.es/figonero), [figón](https://dle.rae.es/fig%C3%B3n) |
+| ES | `figurero` | Se reemplazan «gestos afectados» y los sinónimos poco claros; se conserva el uso informal. [DLE](https://dle.rae.es/figurero), [figurería](https://dle.rae.es/figurer%C3%ADa) |
+| ES | `fijon` | Se revisa de nuevo la ficha del lote 323: se expresa directamente que nota detalles y se conservan la región y el uso informal. [DLE](https://dle.rae.es/fij%C3%B3n) |
+
+Las ocho fichas estaban activas en el runtime. Se revisaron definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 506
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `filautero` | Se define directamente el egoísmo y se conserva que la palabra se usa poco. [DLE](https://dle.rae.es/filautero) |
+| ES | `fotofobo` | Se explica la molestia ante la luz sin usar «fotofobia»; se alinea el ejemplo. [DLE](https://dle.rae.es/fot%C3%B3fobo), [fotofobia](https://dle.rae.es/fotofobia) |
+| ES | `francote` | Se quita «Dicho de una persona» y se expresa el trato abierto y sincero con palabras sencillas. [DLE](https://dle.rae.es/francote) |
+| ES | `fundillon` | Se conserva el uso de Nicaragua y se cambia «prominentes» por «grandes». [DLE](https://dle.rae.es/fundill%C3%B3n) |
+| ES | `galamero` | Se explica directamente que le gustan los dulces y se conserva que se usa poco. [DLE](https://dle.rae.es/galamero) |
+| ES | `girostatico` | Se explica el aparato con palabras comunes, sin depender de «giróstato». [DLE](https://dle.rae.es/girost%C3%A1tico), [giróstato](https://dle.rae.es/gir%C3%B3stato) |
+| ES | `hidromecanico` | Se conserva la definición directa y se comprueba que ejemplo y sinónimo la expresan. [DLE](https://dle.rae.es/hidromec%C3%A1nico) |
+| ES | `hipotactico` | Se explica la dependencia entre oraciones con palabras sencillas y se alinea el ejemplo. [DLE](https://dle.rae.es/hipot%C3%A1ctico), [hipotaxis](https://dle.rae.es/hipotaxis) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como excluidas editorialmente. Se revisaron definición, sinónimos y ejemplos. No se añadieron exclusiones.
+
 ## Cobertura
 
 En el inicio de esta auditoría, el runtime contenía 32.554 entradas ES y 27.254 EN. Un escaneo superficial señaló 6.893 definiciones ES y 5.427 EN con alguna frase de más de 12 palabras, además de 710 ES y 162 EN con más de dos frases. Son candidatas automáticas, no errores confirmados; el conteo no detecta por sí solo vocabulario difícil ni evalúa la precisión de cada sentido.
 
 El barrido de definiciones que contienen «coloquial» encuentra 162 entradas ES activas. Son candidatas, no errores confirmados: la marca de registro puede ayudar a entender el uso. La ausencia de una ficha en el runtime no demuestra que esté excluida; solo se registra como exclusión cuando hay una decisión editorial documentada con su motivo y evidencia. La locución incompleta `round2497-a-esparragar-idiom` consta como excluida en la nota del lote 1 y no forma parte de las entradas activas revisadas.
 
-Última compilación verificada: 30.528 entradas ES y 25.955 EN, versión de caché sinonimia-v6214. El runtime tiene 56.483 entradas activas; quedan **54.517** sin revisión manual. Los lotes 300–498 reúnen 1.530 decisiones sobre 1.519 fichas identificadas por idioma e ID: 1.303 aparecen en el runtime y 216 no. De las activas de ese tramo, 1.299 son ES y 4 EN. En las 1.299 definiciones ES activas de estos lotes, ninguna frase supera las 12 palabras; la más larga tiene 12. Se revisaron también sinónimos y ejemplos en contexto. En total, las tablas de auditoría reúnen 2.667 filas y 2.590 fichas identificadas por idioma e ID. De ellas, 1.966 están activas en el runtime y 624 no aparecen en él; esa ausencia no confirma por sí sola una exclusión editorial. Las exclusiones nuevas se documentan con su motivo y evidencia en los archivos editoriales. La última comprobación completa `node scripts/check.js`, anterior al lote 225, terminó con código 1 por 76 discrepancias entre ejemplos y sinónimos; no se ha repetido después.
+Última compilación verificada: 30.479 entradas ES y 25.919 EN, versión de caché sinonimia-v6221. El runtime tiene 56.398 entradas activas; quedan **54.380** sin revisión manual. Los lotes 300–505 reúnen 1.586 decisiones sobre 1.574 fichas identificadas por idioma e ID: 1.358 aparecen en el runtime y 216 no. De las activas de ese tramo, 1.354 son ES y 4 EN. En las 1.354 definiciones ES activas de estos lotes, ninguna frase supera las 12 palabras; la más larga tiene 12. Se revisaron también sinónimos y ejemplos en contexto. En total, las tablas de auditoría reúnen 2.723 filas y 2.645 fichas identificadas por idioma e ID. De ellas, 2.018 están activas en el runtime y 627 no aparecen en él; esa ausencia no confirma por sí sola una exclusión editorial. Las exclusiones nuevas se documentan con su motivo y evidencia en los archivos editoriales. Siguiente lote pendiente: ocho fichas activas en español, en el orden del runtime: `filautero`, `fotofobo`, `francote`, `fundillon`, `galamero`, `girostatico`, `hidromecanico` e `hipotactico`. La última comprobación completa `node scripts/check.js`, anterior al lote 225, terminó con código 1 por 76 discrepancias entre ejemplos y sinónimos; no se ha repetido después.

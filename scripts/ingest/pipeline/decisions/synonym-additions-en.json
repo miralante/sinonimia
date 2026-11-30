@@ -75,10 +75,11 @@
   {
     "entry": "assailant",
     "add": [
-      "aggressor"
+      "aggressor",
+      "assaulter"
     ],
     "source": "https://www.collinsdictionary.com/dictionary/english/assailant",
-    "note": "Collins lists aggressor for a person who physically attacks someone."
+    "note": "Collins lists aggressor for a person who physically attacks someone. Additional OEWN matches were verified against their entry-specific synsets: A person who attacks; OEWN synset oewn-09840655-n. Same-synset noun for a person who attacks another."
   },
   {
     "entry": "ostracize",
@@ -204,10 +205,11 @@
   {
     "entry": "quarter",
     "add": [
-      "one-fourth"
+      "one-fourth",
+      "quartern"
     ],
     "source": "https://www.collinsdictionary.com/dictionary/english/quarter",
-    "note": "Collins defines a quarter as one of four equal parts and also as one divided by four; one-fourth is the direct written equivalent. The addition is applied after the editorial overlay that supplies this fraction sense."
+    "note": "Collins defines a quarter as one of four equal parts and also as one divided by four; one-fourth is the direct written equivalent. The addition is applied after the editorial overlay that supplies this fraction sense. Additional OEWN matches were verified against their entry-specific synsets: In the sense “one of four equal parts”; OEWN synset oewn-13759620-n. Quartern is a rare variant."
   },
   {
     "entry": "mastoid",
@@ -228,10 +230,11 @@
   {
     "entry": "bowler-hat",
     "add": [
-      "derby"
+      "derby",
+      "plug hat"
     ],
     "source": "https://www.collinsdictionary.com/dictionary/english/bowler-hat",
-    "note": "Collins says derby is the American term for a bowler hat, matching this hat sense."
+    "note": "Collins says derby is the American term for a bowler hat, matching this hat sense. Additional OEWN matches were verified against their entry-specific synsets: A hard, round felt hat with a narrow brim; OEWN synset oewn-02884998-n."
   },
   {
     "entry": "flute-player",
@@ -308,10 +311,12 @@
   {
     "entry": "inhabitant",
     "add": [
-      "denizen"
+      "denizen",
+      "habitant",
+      "indweller"
     ],
     "source": "https://www.collinsdictionary.com/dictionary/english/denizen",
-    "note": "Collins lists inhabitant as a synonym of denizen and defines denizen as a person, animal, or plant living in a place, matching this entry."
+    "note": "Collins lists inhabitant as a synonym of denizen and defines denizen as a person, animal, or plant living in a place, matching this entry. Additional OEWN matches were verified against their entry-specific synsets: A person who inhabits a particular place; OEWN synset oewn-09643248-n."
   },
   {
     "entry": "purchaser",
@@ -539,10 +544,11 @@
     "entry": "tract",
     "add": [
       "parcel of land",
-      "piece of ground"
+      "piece of ground",
+      "parcel"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-08691133-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-08691133-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense. Additional OEWN matches were verified against their entry-specific synsets: An extended area of land; OEWN synset oewn-08691133-n. This adds the single-word equivalent to the existing “parcel of land” phrase."
   },
   {
     "entry": "pontiff",
@@ -564,10 +570,11 @@
     "entry": "corpse",
     "add": [
       "remains",
-      "stiff"
+      "stiff",
+      "clay"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-05225393-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-05225393-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense. Additional OEWN matches were verified against their entry-specific synsets: Slang sense meaning the dead body of a person; OEWN synset oewn-00073897-n aligns it with corpse."
   },
   {
     "entry": "cadaver",
@@ -614,18 +621,20 @@
     "entry": "bondage",
     "add": [
       "thralldom",
-      "thraldom"
+      "thraldom",
+      "thrall"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-14020738-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-14020738-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense. Additional OEWN matches were verified against their entry-specific synsets: The state of being under another’s control; OEWN synset oewn-14020738-n."
   },
   {
     "entry": "pistol",
     "add": [
-      "side arm"
+      "side arm",
+      "shooting iron"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-03954735-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-03954735-n, which also contain the entry headword and an existing synonym; the definition matches this specific sense. Additional OEWN matches were verified against their entry-specific synsets: A firearm held and fired with one hand; OEWN synset oewn-03954735-n lists this informal synonym."
   },
   {
     "entry": "phylogenesis",
@@ -670,10 +679,11 @@
   {
     "entry": "hug-verb-embrace",
     "add": [
-      "squeeze"
+      "squeeze",
+      "bosom"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01427110-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01427110-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense. Additional OEWN matches were verified against their entry-specific synsets: In the verb sense “hold someone tightly in your arms”; OEWN synset oewn-01427110-v. This use is uncommon/archaic."
   },
   {
     "entry": "compel-2",
@@ -710,10 +720,11 @@
   {
     "entry": "repeat",
     "add": [
-      "replicate"
+      "replicate",
+      "reduplicate"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01738383-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense."
+    "note": "Open English WordNet 2025 places these forms in synset(s) oewn-01738383-v, which also contain the entry headword and an existing synonym; the definition matches this specific sense. Additional OEWN matches were verified against their entry-specific synsets: In the sense “make or do or perform again”; OEWN synset oewn-01738383-v."
   },
   {
     "entry": "copulate-2",
@@ -884,10 +895,12 @@
       "hubbly-bubbly",
       "nargileh",
       "sheesha",
-      "kalian"
+      "kalian",
+      "calean",
+      "hubble-bubble"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-03538194-n with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-03538194-n with the headword and an existing synonym; the glossary meaning matches this specific entry sense. Further same-sense OEWN terms were checked against their synsets: Names for the water-cooled tobacco pipe; OEWN synset oewn-03538194-n."
   },
   {
     "entry": "plagiarist",
@@ -1014,10 +1027,11 @@
       "fearful",
       "fearsome",
       "horrific",
-      "terrible"
+      "terrible",
+      "horrendous"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-00195400-s with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+    "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-00195400-s with the headword and an existing synonym; the glossary meaning matches this specific entry sense. Further same-sense OEWN terms were checked against their synsets: Causing fear or dread; OEWN synset oewn-00195400-s."
   },
   {
     "entry": "round3131-unripe-development",
@@ -1039,5 +1053,1726 @@
     ],
     "source": "https://en-word.net/",
     "note": "Open English WordNet 2025 groups these terms in synset(s) oewn-00076153-v with the headword and an existing synonym; the glossary meaning matches this specific entry sense."
+  },
+  {
+    "entry": "as-well",
+    "add": [
+      "likewise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these forms in synset(s) oewn-00048072-r with the headword and at least one existing synonym; their glossary sense matches this entry."
+  },
+  {
+    "entry": "usage",
+    "add": [
+      "exercise",
+      "utilisation"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these forms in synset(s) oewn-00948944-n with the headword and at least one existing synonym; their glossary sense matches this entry."
+  },
+  {
+    "entry": "translate",
+    "add": [
+      "interpret"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these forms in synset(s) oewn-00961859-v with the headword and at least one existing synonym; their glossary sense matches this entry."
+  },
+  {
+    "entry": "bell-ringer",
+    "add": [
+      "toller"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these forms in synset(s) oewn-10734500-n with the headword and at least one existing synonym; their glossary sense matches this entry."
+  },
+  {
+    "entry": "quarter",
+    "add": [
+      "fourth part",
+      "twenty-five percent"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these forms in synset(s) oewn-13759620-n with the headword and at least one existing synonym; their glossary sense matches this entry."
+  },
+  {
+    "entry": "filamentous-2",
+    "add": [
+      "filamentlike",
+      "thready"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these forms in synset(s) oewn-02422647-s with the headword and at least one existing synonym; their glossary sense matches this entry."
+  },
+  {
+    "entry": "satyr-man-with-strong-sexual-desires",
+    "add": [
+      "letch"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 groups these forms in synset(s) oewn-10572408-n with the headword and at least one existing synonym; their glossary sense matches this entry."
+  },
+  {
+    "entry": "complimentary",
+    "add": [
+      "costless"
+    ],
+    "source": "https://en-word.net/lemma/complimentary",
+    "note": "Only for the sense of provided without charge; it does not describe the separate sense of expressing praise or approval."
+  },
+  {
+    "entry": "deed",
+    "add": [
+      "deed of conveyance"
+    ],
+    "source": "https://dictionary.cambridge.org/dictionary/english/deed-of-conveyance",
+    "note": "A deed of conveyance is a legal document transferring property rights, matching the property-document sense in the entry."
+  },
+  {
+    "entry": "transplant",
+    "add": [
+      "transplantation"
+    ],
+    "source": "https://dictionary.cambridge.org/dictionary/english/transplantation",
+    "note": "The medical sense of transplantation is the procedure of moving tissue or an organ, matching the operation sense of transplant."
+  },
+  {
+    "entry": "sync",
+    "add": [
+      "synchronise"
+    ],
+    "source": "https://dictionary.cambridge.org/dictionary/english/sync",
+    "note": "Sync is informal for synchronize; synchronise is the usual British spelling of synchronize."
+  },
+  {
+    "entry": "computer",
+    "add": [
+      "computing machine",
+      "data processor",
+      "electronic computer",
+      "information processing system"
+    ],
+    "source": "https://en-word.net/lemma/computer",
+    "note": "Open English Wordnet lists these forms in the same synset as computer for a machine that performs calculations automatically."
+  },
+  {
+    "entry": "scanner",
+    "add": [
+      "digital scanner"
+    ],
+    "source": "https://en-word.net/lemma/scanner",
+    "note": "A digital scanner is the digital image or text capturing device described by the entry."
+  },
+  {
+    "entry": "pension-plan",
+    "add": [
+      "retirement savings plan"
+    ],
+    "source": "https://en-word.net/lemma/pension-plan",
+    "note": "This phrase names the same arrangement for saving or investing to provide income during retirement."
+  },
+  {
+    "entry": "decennium",
+    "add": [
+      "decennary"
+    ],
+    "source": "https://en-word.net/lemma/decennium",
+    "note": "A period of ten years; OEWN synset oewn-15229779-n groups decennary with decennium and decade."
+  },
+  {
+    "entry": "dilapidate",
+    "add": [
+      "crumble"
+    ],
+    "source": "https://en-word.net/lemma/dilapidate",
+    "note": "In the sense “fall into decay or ruin”; OEWN synset oewn-00209244-v aligns crumble with this intransitive sense."
+  },
+  {
+    "entry": "unload",
+    "add": [
+      "unlade"
+    ],
+    "source": "https://en-word.net/lemma/unload",
+    "note": "In the sense “remove the load from a container or vehicle”; OEWN synset oewn-01490749-v. Unlade is an uncommon/archaic form."
+  },
+  {
+    "entry": "paunchy",
+    "add": [
+      "abdominous"
+    ],
+    "source": "https://en-word.net/lemma/paunchy",
+    "note": "Both mean having a large belly; OEWN synset oewn-00989648-s. Abdominous is rare."
+  },
+  {
+    "entry": "lazaretto",
+    "add": [
+      "lazar house",
+      "lazaret",
+      "lazarette"
+    ],
+    "source": "https://en-word.net/lemma/lazaretto",
+    "note": "A hospital for people with infectious diseases; OEWN synset oewn-03656129-n groups these historical names."
+  },
+  {
+    "entry": "sickle",
+    "add": [
+      "reap hook"
+    ],
+    "source": "https://en-word.net/lemma/sickle",
+    "note": "The curved hand tool used to cut grass or crops; OEWN synset oewn-04220420-n."
+  },
+  {
+    "entry": "trade-balance",
+    "add": [
+      "visible balance"
+    ],
+    "source": "https://en-word.net/lemma/trade-balance",
+    "note": "The merchandise-import/export balance; OEWN synset oewn-13430536-n."
+  },
+  {
+    "entry": "spirituality-church-property-or-revenue-1411",
+    "add": [
+      "spiritualty"
+    ],
+    "source": "https://en-word.net/",
+    "note": "The church property or income sense; OEWN synset oewn-13268717-n."
+  },
+  {
+    "entry": "dependence",
+    "add": [
+      "dependance"
+    ],
+    "source": "https://en-word.net/lemma/dependence",
+    "note": "Variant spelling for the state of relying on or being controlled by someone or something; OEWN synset oewn-14024833-n."
+  },
+  {
+    "entry": "unrealizable",
+    "add": [
+      "undoable"
+    ],
+    "source": "https://en-word.net/lemma/unrealizable",
+    "note": "Something impossible to achieve; OEWN synset oewn-01829567-s."
+  },
+  {
+    "entry": "clepsydra",
+    "add": [
+      "water glass"
+    ],
+    "source": "https://en-word.net/lemma/clepsydra",
+    "note": "A clock that measures time by the escape of water; OEWN synset oewn-04565633-n."
+  },
+  {
+    "entry": "singer-3",
+    "add": [
+      "vocaliser",
+      "vocalizer"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A person who sings; OEWN synset oewn-10619214-n. These are spelling variants of vocalizer."
+  },
+  {
+    "entry": "snare-drum",
+    "add": [
+      "snare"
+    ],
+    "source": "https://en-word.net/lemma/snare-drum",
+    "note": "The drum sense; OEWN synset oewn-04256525-n. The word is ambiguous outside this sense."
+  },
+  {
+    "entry": "perjury",
+    "add": [
+      "bearing false witness"
+    ],
+    "source": "https://en-word.net/lemma/perjury",
+    "note": "Same-synset phrasal equivalent for the legal act of knowingly giving false testimony under oath."
+  },
+  {
+    "entry": "defamation",
+    "add": [
+      "calumny"
+    ],
+    "source": "https://en-word.net/view/lemma/defamation",
+    "note": "Open English WordNet places calumny in the same synset as defamation; the other candidates are narrower or carry a different emphasis."
+  },
+  {
+    "entry": "disability",
+    "add": [
+      "disablement"
+    ],
+    "source": "https://en-word.net/lemma/disability",
+    "note": "Same-synset noun describing the state or condition of being disabled."
+  },
+  {
+    "entry": "default",
+    "add": [
+      "nonremittal"
+    ],
+    "source": "https://en-word.net/lemma/default",
+    "note": "Same-synset term for failure to pay a debt or other amount due."
+  },
+  {
+    "entry": "brokerage",
+    "add": [
+      "securities firm"
+    ],
+    "source": "https://en-word.net/lemma/brokerage",
+    "note": "Same-synset organization that buys and sells securities for clients."
+  },
+  {
+    "entry": "judiciary",
+    "add": [
+      "judicature",
+      "judicatory"
+    ],
+    "source": "https://en-word.net/view/lemma/judiciary",
+    "note": "Open English WordNet lists both as same-synset terms for the judicial branch or its body of judges."
+  },
+  {
+    "entry": "testify",
+    "add": [
+      "take the stand"
+    ],
+    "source": "https://en-word.net/lemma/testify",
+    "note": "Same-synset phrase for giving evidence as a witness in court."
+  },
+  {
+    "entry": "antenatal",
+    "add": [
+      "antepartum"
+    ],
+    "source": "https://en-word.net/lemma/antenatal",
+    "note": "Same-synset medical adjective meaning before childbirth."
+  },
+  {
+    "entry": "burial",
+    "add": [
+      "inhumation"
+    ],
+    "source": "https://en-word.net/lemma/burial",
+    "note": "Same-synset term for placing a dead body in the ground."
+  },
+  {
+    "entry": "deformity",
+    "add": [
+      "misshapenness"
+    ],
+    "source": "https://en-word.net/lemma/deformity",
+    "note": "Same-synset noun for an abnormal or misshapen form."
+  },
+  {
+    "entry": "edict",
+    "add": [
+      "fiat",
+      "rescript"
+    ],
+    "source": "https://en-word.net/lemma/edict",
+    "note": "Same-synset terms for a formal order issued by an authority."
+  },
+  {
+    "entry": "impound",
+    "add": [
+      "sequester"
+    ],
+    "source": "https://en-word.net/lemma/impound",
+    "note": "Same-synset verb for taking and holding property under legal or official authority."
+  },
+  {
+    "entry": "incentive",
+    "add": [
+      "motivator"
+    ],
+    "source": "https://en-word.net/lemma/incentive",
+    "note": "Same-synset noun for something that motivates or encourages action."
+  },
+  {
+    "entry": "infringe",
+    "add": [
+      "run afoul of"
+    ],
+    "source": "https://en-word.net/lemma/infringe",
+    "note": "Normalized the candidate phrasal verb run afoul to its complete form run afoul of, which means to violate or come into conflict with a rule or law."
+  },
+  {
+    "entry": "itemize",
+    "add": [
+      "itemise"
+    ],
+    "source": "https://en-word.net/lemma/itemize",
+    "note": "British spelling variant of the same verb."
+  },
+  {
+    "entry": "larceny",
+    "add": [
+      "thievery",
+      "thieving"
+    ],
+    "source": "https://en-word.net/lemma/larceny",
+    "note": "Same-synset nouns for the act or crime of stealing."
+  },
+  {
+    "entry": "adhere",
+    "add": [
+      "hold fast"
+    ],
+    "source": "https://en-word.net/",
+    "note": "In the sense “stick to firmly”; OEWN synset oewn-01359453-v."
+  },
+  {
+    "entry": "celibacy",
+    "add": [
+      "sexual abstention"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Abstaining from sexual relations; OEWN synset oewn-01071049-n."
+  },
+  {
+    "entry": "sensor",
+    "add": [
+      "sensing element"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A device that receives a signal or stimulus and responds; OEWN synset oewn-03185635-n."
+  },
+  {
+    "entry": "vanguard",
+    "add": [
+      "cutting edge"
+    ],
+    "source": "https://en-word.net/",
+    "note": "The leading position in a movement or field; OEWN synset oewn-06219154-n."
+  },
+  {
+    "entry": "opportunism",
+    "add": [
+      "self-seeking"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Taking advantage of opportunities without regard for consequences to others; OEWN synset oewn-04842719-n."
+  },
+  {
+    "entry": "holiness",
+    "add": [
+      "sanctitude"
+    ],
+    "source": "https://en-word.net/",
+    "note": "The quality of being holy; OEWN synset oewn-04862369-n. Sanctitude is uncommon."
+  },
+  {
+    "entry": "attacker-4",
+    "add": [
+      "aggressor",
+      "assaulter"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A person who attacks; OEWN synset oewn-09840655-n."
+  },
+  {
+    "entry": "attacker-5",
+    "add": [
+      "aggressor",
+      "assaulter"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A person who attacks; OEWN synset oewn-09840655-n."
+  },
+  {
+    "entry": "slavery-2",
+    "add": [
+      "thrall"
+    ],
+    "source": "https://en-word.net/",
+    "note": "The state of being under another person’s control; OEWN synset oewn-14020738-n."
+  },
+  {
+    "entry": "hubbub",
+    "add": [
+      "brouhaha"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Loud, confused noise from many sources; OEWN synset oewn-07400260-n."
+  },
+  {
+    "entry": "infrared-noun",
+    "add": [
+      "infrared emission",
+      "infrared light"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Electromagnetic radiation beyond visible light; OEWN synset oewn-11489881-n."
+  },
+  {
+    "entry": "round2367-labour-verb",
+    "add": [
+      "labor"
+    ],
+    "source": "https://en-word.net/",
+    "note": "The verb sense; US spelling variant of labour. OEWN synsets oewn-02424873-v and oewn-00621992-n."
+  },
+  {
+    "entry": "round2400-legislation-process",
+    "add": [
+      "legislating"
+    ],
+    "source": "https://en-word.net/",
+    "note": "The act of making or enacting laws; OEWN synset oewn-01128014-n. Same noun for the process of making laws."
+  },
+  {
+    "entry": "round2419-limelight-public-attention",
+    "add": [
+      "public eye"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A focus of public attention; OEWN synset oewn-14457235-n. Same sense of a position receiving public attention."
+  },
+  {
+    "entry": "round2556-minute-short-time",
+    "add": [
+      "second"
+    ],
+    "source": "https://en-word.net/",
+    "note": "In the sense “an indefinitely short time”; OEWN synset oewn-15271664-n."
+  },
+  {
+    "entry": "round2769-part-adverb",
+    "add": [
+      "partially"
+    ],
+    "source": "https://en-word.net/",
+    "note": "To some extent, not wholly; OEWN synset oewn-00008102-r."
+  },
+  {
+    "entry": "elk-2",
+    "add": [
+      "Alces alces"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Scientific name for the European sense of elk; OEWN synset oewn-02435629-n."
+  },
+  {
+    "entry": "exasperate-2",
+    "add": [
+      "aggravate",
+      "exacerbate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "In the sense “make worse”; OEWN synset oewn-00208618-v."
+  },
+  {
+    "entry": "butchery-massacre",
+    "add": [
+      "carnage",
+      "mass murder"
+    ],
+    "source": "https://en-word.net/",
+    "note": "The savage and excessive killing of many people; OEWN synset oewn-00224850-n."
+  },
+  {
+    "entry": "slaughter-mass-killing",
+    "add": [
+      "carnage",
+      "mass murder"
+    ],
+    "source": "https://en-word.net/",
+    "note": "The mass-killing sense; OEWN synset oewn-00224850-n."
+  },
+  {
+    "entry": "czarina-wife",
+    "add": [
+      "czaritza",
+      "tsaritsa",
+      "tzarina"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Names/spelling variants for the wife or widow of a czar; OEWN synset oewn-10007111-n."
+  },
+  {
+    "entry": "lasso",
+    "add": [
+      "riata",
+      "reata"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Names for a long noosed rope used to catch animals; OEWN synset oewn-03649692-n. Both are same-synset names for the long looped rope used to catch livestock."
+  },
+  {
+    "entry": "heal-2",
+    "add": [
+      "bring around"
+    ],
+    "source": "https://en-word.net/",
+    "note": "In the sense “provide a cure for, make healthy again”; OEWN synset oewn-00081478-v."
+  },
+  {
+    "entry": "brow-eyebrow",
+    "add": [
+      "supercilium"
+    ],
+    "source": "https://en-word.net/",
+    "note": "The arch of hair above each eye; OEWN synset oewn-05321060-n. Technical term."
+  },
+  {
+    "entry": "nephropathy",
+    "add": [
+      "renal disorder"
+    ],
+    "source": "https://en-word.net/",
+    "note": "A disease affecting the kidneys; OEWN synset oewn-14136710-n."
+  },
+  {
+    "entry": "water-fountain",
+    "add": [
+      "bubbler"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: bubbler [oewn-03246038-n; a public fountain to provide a jet of drinking water]."
+  },
+  {
+    "entry": "cohabit",
+    "add": [
+      "shack up"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: shack up [oewn-02657288-v; share living quarters; usually said of people who are not married and live together as a couple]."
+  },
+  {
+    "entry": "sedative",
+    "add": [
+      "downer"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: downer [oewn-04173614-n; a drug that reduces excitability and calms a person]."
+  },
+  {
+    "entry": "abstain",
+    "add": [
+      "desist"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: desist [oewn-01198570-v; choose not to consume]."
+  },
+  {
+    "entry": "ill-treatment",
+    "add": [
+      "ill-usage"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: ill-usage [oewn-00420921-n; cruel or inhumane treatment]."
+  },
+  {
+    "entry": "task",
+    "add": [
+      "chore"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: chore [oewn-00720957-n; a specific piece of work required to be done as a duty or for a specific fee]."
+  },
+  {
+    "entry": "tributary",
+    "add": [
+      "affluent",
+      "confluent"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: affluent [oewn-09301903-n; a branch that flows into the main stream]; confluent [oewn-09301903-n; a branch that flows into the main stream]."
+  },
+  {
+    "entry": "enliven",
+    "add": [
+      "invigorate",
+      "liven"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: invigorate [oewn-00193180-v; make lively]; liven [oewn-00193180-v; make lively]."
+  },
+  {
+    "entry": "drool",
+    "add": [
+      "drivel"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: drivel [oewn-00102728-v, oewn-05424022-n; let saliva drivel from the mouth / saliva spilling from the mouth]."
+  },
+  {
+    "entry": "captivity",
+    "add": [
+      "incarceration"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: incarceration [oewn-14022691-n; the state of being imprisoned]."
+  },
+  {
+    "entry": "forsake",
+    "add": [
+      "desert"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: desert [oewn-00615748-v; leave someone who needs or counts on you; leave in the lurch]."
+  },
+  {
+    "entry": "elucidate",
+    "add": [
+      "clear up"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: clear up [oewn-00941888-v; make clear and (more) comprehensible]."
+  },
+  {
+    "entry": "mesmerizer",
+    "add": [
+      "hypnotiser",
+      "mesmerist"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: hypnotiser [oewn-10214880-n; a person who induces hypnosis]; mesmerist [oewn-10214880-n; a person who induces hypnosis]."
+  },
+  {
+    "entry": "millilitre",
+    "add": [
+      "cc",
+      "cubic centimeter",
+      "cubic centimetre"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: cc [oewn-13644955-n; a metric unit of volume equal to one thousandth of a liter]; cubic centimeter [oewn-13644955-n; a metric unit of volume equal to one thousandth of a liter]; cubic centimetre [oewn-13644955-n; a metric unit of volume equal to one thousandth of a liter]."
+  },
+  {
+    "entry": "mutilator",
+    "add": [
+      "mangler"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: mangler [oewn-10361686-n; a person who mutilates or destroys or disfigures or cripples]."
+  },
+  {
+    "entry": "onomatopoetic",
+    "add": [
+      "imitative",
+      "onomatopoeical"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: imitative [oewn-01220250-a; (of words) formed in imitation of a natural sound]; onomatopoeical [oewn-01220250-a; (of words) formed in imitation of a natural sound]."
+  },
+  {
+    "entry": "ornamental",
+    "add": [
+      "cosmetic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: cosmetic [oewn-01094927-s; serving an esthetic rather than a useful purpose]."
+  },
+  {
+    "entry": "shoo-away",
+    "add": [
+      "shoo"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: shoo [oewn-02007494-v; drive away by crying ‘shoo!’]."
+  },
+  {
+    "entry": "sycophant",
+    "add": [
+      "ass-kisser",
+      "crawler"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: ass-kisser [oewn-10704310-n; a person who tries to please someone in order to gain a personal advantage]; crawler [oewn-10704310-n; a person who tries to please someone in order to gain a personal advantage]."
+  },
+  {
+    "entry": "pekingese",
+    "add": [
+      "Peke"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: Peke [oewn-02088731-n; a Chinese breed of small short-legged dogs with a long silky coat and broad flat muzzle]."
+  },
+  {
+    "entry": "cursory",
+    "add": [
+      "casual",
+      "perfunctory"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: casual [oewn-00313032-s; hasty and without attention to detail; not thorough]; perfunctory [oewn-00313032-s; hasty and without attention to detail; not thorough]."
+  },
+  {
+    "entry": "inter",
+    "add": [
+      "entomb",
+      "inhume"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: entomb [oewn-02461925-v; place in a grave or tomb]; inhume [oewn-02461925-v; place in a grave or tomb]."
+  },
+  {
+    "entry": "sword",
+    "add": [
+      "brand",
+      "steel"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: brand [oewn-04380981-n; a cutting or thrusting weapon that has a long metal blade and a hilt with a hand guard]; steel [oewn-04380981-n; a cutting or thrusting weapon that has a long metal blade and a hilt with a hand guard]."
+  },
+  {
+    "entry": "ululation",
+    "add": [
+      "howl"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: howl [oewn-07141442-n; a long loud emotional utterance]."
+  },
+  {
+    "entry": "centimetre",
+    "add": [
+      "centimeter"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: centimeter [oewn-13680636-n; a metric unit of length equal to one hundredth of a meter]."
+  },
+  {
+    "entry": "detrimental",
+    "add": [
+      "prejudicial"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: prejudicial [oewn-01165528-s; (sometimes followed by ‘to’) causing harm or injury]."
+  },
+  {
+    "entry": "emit",
+    "add": [
+      "give out"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: give out [oewn-02773266-v; give off, send forth, or discharge; as of light, heat, or radiation, vapor, etc.]."
+  },
+  {
+    "entry": "eternally",
+    "add": [
+      "everlastingly",
+      "evermore"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: everlastingly [oewn-00088030-r; for a limitless time]; evermore [oewn-00088030-r; for a limitless time]."
+  },
+  {
+    "entry": "womanizer",
+    "add": [
+      "womaniser"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: womaniser [oewn-10808758-n; a man who likes many women and has short sexual relationships with them]."
+  },
+  {
+    "entry": "primordial",
+    "add": [
+      "primal",
+      "primaeval"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: primal [oewn-00817158-s; having existed from the beginning; in an earliest or original stage or state]; primaeval [oewn-00817158-s; having existed from the beginning; in an earliest or original stage or state]."
+  },
+  {
+    "entry": "streamlet",
+    "add": [
+      "rill",
+      "runnel"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: rill [oewn-09438816-n; a small stream]; runnel [oewn-09438816-n; a small stream]."
+  },
+  {
+    "entry": "strike-off",
+    "add": [
+      "cross out",
+      "strike out"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: cross out [oewn-00802412-v; remove from a list]; strike out [oewn-00802412-v; remove from a list]."
+  },
+  {
+    "entry": "illuminated",
+    "add": [
+      "well-lighted"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: well-lighted [oewn-00272446-s; provided with artificial light]."
+  },
+  {
+    "entry": "dentistry",
+    "add": [
+      "odontology"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: odontology [oewn-06056961-n; the branch of medicine dealing with the anatomy and development and diseases of the teeth]."
+  },
+  {
+    "entry": "wheelbarrow",
+    "add": [
+      "barrow"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: barrow [oewn-02800454-n; a cart for carrying small loads; has handles and one or more wheels]."
+  },
+  {
+    "entry": "flowerbed",
+    "add": [
+      "bed of flowers"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: bed of flowers [oewn-03373198-n; a bed in which flowers are growing]."
+  },
+  {
+    "entry": "winding",
+    "add": [
+      "tortuous",
+      "twisty"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: tortuous [oewn-02321464-s; marked by repeated turns and bends]; twisty [oewn-02321464-s; marked by repeated turns and bends]."
+  },
+  {
+    "entry": "elbow",
+    "add": [
+      "cubital joint",
+      "cubitus",
+      "human elbow"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: cubital joint [oewn-05587575-n; hinge joint between the forearm and upper arm and the corresponding joint in the forelimb of a quadruped]; cubitus [oewn-05587575-n; hinge joint between the forearm and upper arm and the corresponding joint in the forelimb of a quadruped]; human elbow [oewn-05587575-n; hinge joint between the forearm and upper arm and the corresponding joint in the forelimb of a quadruped]."
+  },
+  {
+    "entry": "abut",
+    "add": [
+      "butt against",
+      "butt on",
+      "edge",
+      "march"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: butt against [oewn-01469607-v; lie adjacent to another or share a boundary]; butt on [oewn-01469607-v; lie adjacent to another or share a boundary]; edge [oewn-01469607-v; lie adjacent to another or share a boundary]; march [oewn-01469607-v; lie adjacent to another or share a boundary]."
+  },
+  {
+    "entry": "annoying",
+    "add": [
+      "galling",
+      "pesky",
+      "vexing"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: galling [oewn-00090253-s; causing irritation or annoyance]; pesky [oewn-00090253-s; causing irritation or annoyance]; vexing [oewn-00090253-s; causing irritation or annoyance]."
+  },
+  {
+    "entry": "eternalize",
+    "add": [
+      "eternalise",
+      "eternise",
+      "eternize"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: eternalise [oewn-00554285-v; make famous forever]; eternise [oewn-00554285-v; make famous forever]; eternize [oewn-00554285-v; make famous forever]."
+  },
+  {
+    "entry": "infant",
+    "add": [
+      "babe"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: babe [oewn-09846929-n; a very young child (birth to 1 year) who has not yet begun to walk or talk]."
+  },
+  {
+    "entry": "languor",
+    "add": [
+      "lassitude"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: lassitude [oewn-07499249-n; a feeling of lack of interest or energy]."
+  },
+  {
+    "entry": "ecdysis",
+    "add": [
+      "molt",
+      "moult",
+      "moulting"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: molt [oewn-13538045-n; periodic shedding of the cuticle in arthropods or the outer skin in reptiles]; moult [oewn-13538045-n; periodic shedding of the cuticle in arthropods or the outer skin in reptiles]; moulting [oewn-13538045-n; periodic shedding of the cuticle in arthropods or the outer skin in reptiles]."
+  },
+  {
+    "entry": "strut",
+    "add": [
+      "prance"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: prance [oewn-01920627-v, oewn-00290969-n; a proud stiff pompous gait / to walk with a lofty proud gait, often in an attempt to impress others]."
+  },
+  {
+    "entry": "repulse",
+    "add": [
+      "fight off",
+      "rebuff",
+      "repel"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: fight off [oewn-01133623-v; force or drive back]; rebuff [oewn-01133623-v; force or drive back]; repel [oewn-01133623-v; force or drive back]."
+  },
+  {
+    "entry": "senescence",
+    "add": [
+      "aging"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: aging [oewn-13450179-n; the organic process of growing older and showing the effects of increasing age]."
+  },
+  {
+    "entry": "vulcanite",
+    "add": [
+      "hard rubber"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: hard rubber [oewn-15032101-n; a hard nonresilient rubber formed by vulcanizing natural rubber]."
+  },
+  {
+    "entry": "vest",
+    "add": [
+      "singlet"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: singlet [oewn-04230374-n; a collarless men's undergarment for the upper part of the body]."
+  },
+  {
+    "entry": "vapid",
+    "add": [
+      "bland",
+      "flavorless",
+      "flavourless",
+      "insipid",
+      "savorless",
+      "savourless"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: bland [oewn-02408319-s; lacking taste or flavor or tang]; flavorless [oewn-02408319-s; lacking taste or flavor or tang]; flavourless [oewn-02408319-s; lacking taste or flavor or tang]; insipid [oewn-02408319-s; lacking taste or flavor or tang]; savorless [oewn-02408319-s; lacking taste or flavor or tang]; savourless [oewn-02408319-s; lacking taste or flavor or tang]."
+  },
+  {
+    "entry": "switch-2",
+    "add": [
+      "electric switch"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: electric switch [oewn-04379457-n; control consisting of a mechanical or electrical or electronic device for making or breaking or changing the connections in a circuit]."
+  },
+  {
+    "entry": "search-4",
+    "add": [
+      "hunting"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: hunting [oewn-00947217-n; the activity of looking thoroughly in order to find something or someone]."
+  },
+  {
+    "entry": "shrink-2",
+    "add": [
+      "flinch",
+      "quail",
+      "wince"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: flinch [oewn-02064997-v; draw back, as with fear or pain]; quail [oewn-02064997-v; draw back, as with fear or pain]; wince [oewn-02064997-v; draw back, as with fear or pain]."
+  },
+  {
+    "entry": "grace-2",
+    "add": [
+      "adorn",
+      "beautify",
+      "embellish"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: adorn [oewn-02754802-v, oewn-01679858-v; be beautiful to look at / make more attractive by adding ornament, colour, etc.]; beautify [oewn-02754802-v, oewn-01679858-v; be beautiful to look at / make more attractive by adding ornament, colour, etc.]; embellish [oewn-02754802-v, oewn-01679858-v; be beautiful to look at / make more attractive by adding ornament, colour, etc.]."
+  },
+  {
+    "entry": "align-3",
+    "add": [
+      "adjust",
+      "aline"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: adjust [oewn-00465234-v; place in a line or arrange so as to be parallel or straight]; aline [oewn-00465234-v; place in a line or arrange so as to be parallel or straight]."
+  },
+  {
+    "entry": "deliberate-2",
+    "add": [
+      "debate",
+      "moot",
+      "turn over"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: debate [oewn-00814706-v; think about carefully; weigh]; moot [oewn-00814706-v; think about carefully; weigh]; turn over [oewn-00814706-v; think about carefully; weigh]."
+  },
+  {
+    "entry": "flicker-2",
+    "add": [
+      "flitter",
+      "flutter",
+      "waver"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: flitter [oewn-01882712-v; move back and forth very rapidly]; flutter [oewn-01882712-v; move back and forth very rapidly]; waver [oewn-01882712-v; move back and forth very rapidly]."
+  },
+  {
+    "entry": "corroborate-2",
+    "add": [
+      "affirm",
+      "substantiate",
+      "support",
+      "sustain"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: affirm [oewn-00667804-v; establish or strengthen as with new evidence or facts]; substantiate [oewn-00667804-v; establish or strengthen as with new evidence or facts]; support [oewn-00667804-v; establish or strengthen as with new evidence or facts]; sustain [oewn-00667804-v; establish or strengthen as with new evidence or facts]."
+  },
+  {
+    "entry": "imbalance-2",
+    "add": [
+      "dissymmetry"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: dissymmetry [oewn-13921202-n; lack of proportion; imbalance among the parts of something]."
+  },
+  {
+    "entry": "squeak-4",
+    "add": [
+      "screak",
+      "screech",
+      "skreak",
+      "whine"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: screak [oewn-02176108-v; make a high-pitched, screeching noise]; screech [oewn-02176108-v; make a high-pitched, screeching noise]; skreak [oewn-02176108-v; make a high-pitched, screeching noise]; whine [oewn-02176108-v; make a high-pitched, screeching noise]."
+  },
+  {
+    "entry": "delegate-3",
+    "add": [
+      "depute",
+      "designate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: depute [oewn-02396945-v; give an assignment to (a person) to a post, or assign a task to (a person)]; designate [oewn-02396945-v; give an assignment to (a person) to a post, or assign a task to (a person)]."
+  },
+  {
+    "entry": "morbid-3",
+    "add": [
+      "diseased",
+      "pathologic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: diseased [oewn-01179790-s; caused by or altered by or manifesting disease or pathology]; pathologic [oewn-01179790-s; caused by or altered by or manifesting disease or pathology]."
+  },
+  {
+    "entry": "veranda",
+    "add": [
+      "gallery"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: gallery [oewn-04534943-n; a porch along the outside of a building (sometimes partly enclosed)]."
+  },
+  {
+    "entry": "scab-3",
+    "add": [
+      "blackleg",
+      "rat"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: blackleg [oewn-10573883-n; someone who works (or provides workers) during a strike]; rat [oewn-10573883-n; someone who works (or provides workers) during a strike]."
+  },
+  {
+    "entry": "hulk-2",
+    "add": [
+      "heavyweight",
+      "whale"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: heavyweight [oewn-10148670-n; a very large person; impressive in size or qualities]; whale [oewn-10148670-n; a very large person; impressive in size or qualities]."
+  },
+  {
+    "entry": "dim-5",
+    "add": [
+      "dense",
+      "dumb",
+      "obtuse",
+      "slow"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: dense [oewn-00442596-s; slow to learn or understand; lacking intellectual acuity]; dumb [oewn-00442596-s; slow to learn or understand; lacking intellectual acuity]; obtuse [oewn-00442596-s; slow to learn or understand; lacking intellectual acuity]; slow [oewn-00442596-s; slow to learn or understand; lacking intellectual acuity]."
+  },
+  {
+    "entry": "hole-6",
+    "add": [
+      "fix",
+      "jam",
+      "kettle of fish",
+      "muddle",
+      "pickle"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: fix [oewn-14432893-n; informal terms for a difficult situation]; jam [oewn-14432893-n; informal terms for a difficult situation]; kettle of fish [oewn-14432893-n; informal terms for a difficult situation]; muddle [oewn-14432893-n; informal terms for a difficult situation]; pickle [oewn-14432893-n; informal terms for a difficult situation]."
+  },
+  {
+    "entry": "round2387-laurel-wreath",
+    "add": [
+      "bay wreath"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: bay wreath [oewn-03654118-n; (antiquity) a wreath of laurel foliage worn on the head as an emblem of victory]. Same-synset name for a wreath made from bay leaves."
+  },
+  {
+    "entry": "round2451-lounge-airport",
+    "add": [
+      "waiting area"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: waiting area [oewn-03697143-n; a room (as in a hotel or airport) with seating where people can wait]."
+  },
+  {
+    "entry": "round2503-master-original-copy",
+    "add": [
+      "original"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: original [oewn-03732765-n; an original creation (i.e., an audio recording) from which copies can be made]."
+  },
+  {
+    "entry": "round2687-occlusive-consonant",
+    "add": [
+      "plosive consonant",
+      "stop"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: plosive consonant [oewn-07130622-n; a consonant produced by stopping the flow of air at some point and suddenly releasing it]; stop [oewn-07130622-n; a consonant produced by stopping the flow of air at some point and suddenly releasing it]."
+  },
+  {
+    "entry": "round2740-pacemaker-natural",
+    "add": [
+      "SA node",
+      "sinoatrial node"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: SA node [oewn-05396803-n; a specialized bit of heart tissue that controls the heartbeat]; sinoatrial node [oewn-05396803-n; a specialized bit of heart tissue that controls the heartbeat]."
+  },
+  {
+    "entry": "round2752-panegyric-praise",
+    "add": [
+      "eulogy",
+      "paean",
+      "pean"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: eulogy [oewn-06706894-n; a formal expression of praise]; paean [oewn-06706894-n; a formal expression of praise]; pean [oewn-06706894-n; a formal expression of praise]."
+  },
+  {
+    "entry": "round2757-paper-essay",
+    "add": [
+      "composition",
+      "theme"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: composition [oewn-06421395-n; an essay (especially one written as an assignment)]; theme [oewn-06421395-n; an essay (especially one written as an assignment)]."
+  },
+  {
+    "entry": "round2770-partner-romantic",
+    "add": [
+      "better half",
+      "mate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: better half [oewn-10660018-n; a person's partner in marriage]; mate [oewn-10660018-n; a person's partner in marriage]."
+  },
+  {
+    "entry": "round2771-pass-time",
+    "add": [
+      "glide by",
+      "slide by",
+      "slip away",
+      "slip by"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: glide by [oewn-02076777-v; for time to move forward]; slide by [oewn-02076777-v; for time to move forward]; slip away [oewn-02076777-v; for time to move forward]; slip by [oewn-02076777-v; for time to move forward]."
+  },
+  {
+    "entry": "round2840-pith-essence",
+    "add": [
+      "heart",
+      "kernel",
+      "marrow",
+      "nitty-gritty",
+      "nub",
+      "substance",
+      "sum"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: heart [oewn-05929717-n; the choicest or most essential or most vital part of some idea or experience]; kernel [oewn-05929717-n; the choicest or most essential or most vital part of some idea or experience]; marrow [oewn-05929717-n; the choicest or most essential or most vital part of some idea or experience]; nitty-gritty [oewn-05929717-n; the choicest or most essential or most vital part of some idea or experience]; nub [oewn-05929717-n; the choicest or most essential or most vital part of some idea or experience]; substance [oewn-05929717-n; the choicest or most essential or most vital part of some idea or experience]; sum [oewn-05929717-n; the choicest or most essential or most vital part of some idea or experience]."
+  },
+  {
+    "entry": "disquiet-2",
+    "add": [
+      "perturb",
+      "unhinge"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: perturb [oewn-01768023-v; disturb in mind or make uneasy or cause to be worried or alarmed]; unhinge [oewn-01768023-v; disturb in mind or make uneasy or cause to be worried or alarmed]."
+  },
+  {
+    "entry": "don-4",
+    "add": [
+      "assume",
+      "get into",
+      "wear"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: assume [oewn-00050369-v; put clothing on one's body]; get into [oewn-00050369-v; put clothing on one's body]; wear [oewn-00050369-v; put clothing on one's body]."
+  },
+  {
+    "entry": "eccentric-3",
+    "add": [
+      "flake",
+      "oddball"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: flake [oewn-10062653-n; a person with an unusual or odd personality]; oddball [oewn-10062653-n; a person with an unusual or odd personality]."
+  },
+  {
+    "entry": "elamite-3",
+    "add": [
+      "Elamitic",
+      "Elamitic language",
+      "Susian",
+      "Susian language"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: Elamitic [oewn-06981128-n; an extinct ancient language of unknown affinities; spoken by the Elamites]; Elamitic language [oewn-06981128-n; an extinct ancient language of unknown affinities; spoken by the Elamites]; Susian [oewn-06981128-n; an extinct ancient language of unknown affinities; spoken by the Elamites]; Susian language [oewn-06981128-n; an extinct ancient language of unknown affinities; spoken by the Elamites]."
+  },
+  {
+    "entry": "embrace-noun",
+    "add": [
+      "bosom",
+      "squeeze"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: bosom [oewn-01427110-v; hold (someone) tightly in your arms, usually with fondness]; squeeze [oewn-01427110-v; hold (someone) tightly in your arms, usually with fondness]."
+  },
+  {
+    "entry": "esteem-2",
+    "add": [
+      "prise",
+      "prize"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: prise [oewn-00695834-v; regard highly; think much of]; prize [oewn-00695834-v; regard highly; think much of]."
+  },
+  {
+    "entry": "round3037-torture-experience",
+    "add": [
+      "torment"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: torment [oewn-07510691-n; intense feelings of suffering; acute mental or physical pain]."
+  },
+  {
+    "entry": "round3249-whale-large-thing",
+    "add": [
+      "heavyweight",
+      "hulk"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: heavyweight [oewn-10148670-n; a very large person; impressive in size or qualities]; hulk [oewn-10148670-n; a very large person; impressive in size or qualities]."
+  },
+  {
+    "entry": "round3364-advocate-lawyer",
+    "add": [
+      "counsellor",
+      "counselor",
+      "counselor-at-law",
+      "pleader"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: counsellor [oewn-09795104-n; a lawyer who pleads cases in court]; counselor [oewn-09795104-n; a lawyer who pleads cases in court]; counselor-at-law [oewn-09795104-n; a lawyer who pleads cases in court]; pleader [oewn-09795104-n; a lawyer who pleads cases in court]."
+  },
+  {
+    "entry": "round3430-analgesic-noun",
+    "add": [
+      "anodyne",
+      "pain pill"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: anodyne [oewn-02710542-n; a medicine used to relieve pain]; pain pill [oewn-02710542-n; a medicine used to relieve pain]."
+  },
+  {
+    "entry": "round3556-authorize-empower",
+    "add": [
+      "authorise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: authorise [oewn-02479404-v; give or delegate power or authority to]."
+  },
+  {
+    "entry": "blemish-verb",
+    "add": [
+      "defect"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: defect [oewn-04699505-n; a mark or flaw that spoils the appearance of something (especially on a person's body)]."
+  },
+  {
+    "entry": "buffalo-bison",
+    "add": [
+      "American buffalo",
+      "Bison bison"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: American buffalo [oewn-02413348-n; large shaggy-haired brown bison of North American plains]; Bison bison [oewn-02413348-n; large shaggy-haired brown bison of North American plains]."
+  },
+  {
+    "entry": "tobacconist-shop",
+    "add": [
+      "tobacconist shop"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: tobacconist shop [oewn-04450391-n; a shop that sells pipes and pipe tobacco and cigars and cigarettes]."
+  },
+  {
+    "entry": "grating-4",
+    "add": [
+      "gravelly",
+      "raspy",
+      "rough",
+      "scratchy"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: gravelly [oewn-00300342-s; unpleasantly harsh or grating in sound]; raspy [oewn-00300342-s; unpleasantly harsh or grating in sound]; rough [oewn-00300342-s; unpleasantly harsh or grating in sound]; scratchy [oewn-00300342-s; unpleasantly harsh or grating in sound]."
+  },
+  {
+    "entry": "get-on-4",
+    "add": [
+      "maturate",
+      "mature",
+      "senesce"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: maturate [oewn-00248912-v; grow old or older]; mature [oewn-00248912-v; grow old or older]; senesce [oewn-00248912-v; grow old or older]."
+  },
+  {
+    "entry": "seize-confiscate-property",
+    "add": [
+      "attach",
+      "impound",
+      "sequester"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: attach [oewn-02278138-v; take temporary possession of as a security, by legal authority]; impound [oewn-02278138-v; take temporary possession of as a security, by legal authority]; sequester [oewn-02278138-v; take temporary possession of as a security, by legal authority]."
+  },
+  {
+    "entry": "site-website-on-the-internet",
+    "add": [
+      "internet site",
+      "web site"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: internet site [oewn-06370600-n; a computer connected to the internet that maintains a series of web pages on the World Wide Web; a computer connected to the internet that maintains a series of web pages on the World Wide Web]; web site [oewn-06370600-n; a computer connected to the internet that maintains a series of web pages on the World Wide Web; a computer connected to the internet that maintains a series of web pages on the World Wide Web]."
+  },
+  {
+    "entry": "stake-money-wagered",
+    "add": [
+      "bet",
+      "stakes"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: bet [oewn-13364541-n; the money risked on a gamble]; stakes [oewn-13364541-n; the money risked on a gamble]."
+  },
+  {
+    "entry": "seraglio-secluded-womens-quarters",
+    "add": [
+      "hareem",
+      "serail"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: hareem [oewn-03499206-n; living quarters reserved for wives and concubines and female relatives in a Muslim household]; serail [oewn-03499206-n; living quarters reserved for wives and concubines and female relatives in a Muslim household]."
+  },
+  {
+    "entry": "nimbus-1495-2",
+    "add": [
+      "aura",
+      "aureole",
+      "glory"
+    ],
+    "source": "https://en-word.net/",
+    "note": "OEWN 2025 same-synset review; the listed forms share source senses with this entry and their glosses fit its definition: aura [oewn-04958893-n; an indication of radiant light drawn around the head of a saint]; aureole [oewn-04958893-n; an indication of radiant light drawn around the head of a saint]; glory [oewn-04958893-n; an indication of radiant light drawn around the head of a saint]."
+  },
+  {
+    "entry": "larder",
+    "add": [
+      "buttery"
+    ],
+    "source": "https://en-word.net/lemma/larder",
+    "note": "Same synset for a room or cupboard where food is stored."
+  },
+  {
+    "entry": "lascivious",
+    "add": [
+      "libidinous"
+    ],
+    "source": "https://en-word.net/lemma/lascivious",
+    "note": "Direct same-synset equivalent meaning strongly sexually desireful."
+  },
+  {
+    "entry": "round2382-lashing-punishment",
+    "add": [
+      "flagellation",
+      "tanning"
+    ],
+    "source": "https://en-word.net/lemma/lashing",
+    "note": "Same-synset terms for a severe beating or whipping."
+  },
+  {
+    "entry": "round2383-latency-disease",
+    "add": [
+      "reaction time",
+      "response time"
+    ],
+    "source": "https://en-word.net/lemma/latency",
+    "note": "Same concept for the delay between a stimulus and the resulting response."
+  },
+  {
+    "entry": "laudable",
+    "add": [
+      "applaudable"
+    ],
+    "source": "https://en-word.net/lemma/laudable",
+    "note": "Direct same-synset adjective meaning deserving praise."
+  },
+  {
+    "entry": "laudable-2",
+    "add": [
+      "applaudable"
+    ],
+    "source": "https://en-word.net/lemma/laudable",
+    "note": "Same equivalent for the duplicate entry with the same sense."
+  },
+  {
+    "entry": "laxity",
+    "add": [
+      "laxness",
+      "remissness"
+    ],
+    "source": "https://en-word.net/lemma/laxity",
+    "note": "Both denote lack of care or strictness in enforcing rules."
+  },
+  {
+    "entry": "round2389-laxity-physical",
+    "add": [
+      "laxness"
+    ],
+    "source": "https://en-word.net/lemma/laxity",
+    "note": "Direct equivalent for physical looseness."
+  },
+  {
+    "entry": "round2391-lead-astray-bad-behavior",
+    "add": [
+      "misdirect",
+      "mislead"
+    ],
+    "source": "https://en-word.net/lemma/lead",
+    "note": "Same-synset verbs for causing someone to behave badly or go the wrong way."
+  },
+  {
+    "entry": "round2393-lease-verb",
+    "add": [
+      "rent"
+    ],
+    "source": "https://en-word.net/lemma/lease",
+    "note": "Same verb sense of paying to use property for a period."
+  },
+  {
+    "entry": "leatherback",
+    "add": [
+      "leatherback turtle"
+    ],
+    "source": "https://en-word.net/lemma/leatherback",
+    "note": "The full common-name phrase for the species named by the headword."
+  },
+  {
+    "entry": "round2394-leave-farewell",
+    "add": [
+      "leave-taking",
+      "parting"
+    ],
+    "source": "https://en-word.net/lemma/leave",
+    "note": "Same-synset nouns for an act of saying goodbye or departing."
+  },
+  {
+    "entry": "round2395-leaven-verb-dough",
+    "add": [
+      "prove"
+    ],
+    "source": "https://en-word.net/lemma/leaven",
+    "note": "In baking, prove means to let dough rise, matching this leavening sense."
+  },
+  {
+    "entry": "ledger",
+    "add": [
+      "book of account",
+      "leger"
+    ],
+    "source": "https://en-word.net/lemma/ledger",
+    "note": "Book of account names the same financial record; leger is a recognized spelling variant."
+  },
+  {
+    "entry": "round2396-leech-parasite-person",
+    "add": [
+      "sponge"
+    ],
+    "source": "https://en-word.net/lemma/leech",
+    "note": "Same figurative sense of a person who exploits others for gain."
+  },
+  {
+    "entry": "legislature",
+    "add": [
+      "general assembly",
+      "legislative body"
+    ],
+    "source": "https://en-word.net/lemma/legislature",
+    "note": "Same governing body with authority to make laws."
+  },
+  {
+    "entry": "legitimize",
+    "add": [
+      "legalise",
+      "legalize",
+      "legitimate",
+      "legitimatise",
+      "legitimatize",
+      "legitimise"
+    ],
+    "source": "https://en-word.net/lemma/legitimize",
+    "note": "Direct same-synset forms meaning to make lawful or officially accepted, including British spellings."
+  },
+  {
+    "entry": "lenity",
+    "add": [
+      "lenience",
+      "mildness"
+    ],
+    "source": "https://en-word.net/lemma/lenity",
+    "note": "Same concept of gentle or less harsh treatment."
+  },
+  {
+    "entry": "level-2",
+    "add": [
+      "even",
+      "flush"
+    ],
+    "source": "https://en-word.net/lemma/level",
+    "note": "Same adjective sense of a flat, even surface."
+  },
+  {
+    "entry": "lewd",
+    "add": [
+      "raunchy",
+      "salacious"
+    ],
+    "source": "https://en-word.net/lemma/lewd",
+    "note": "Same-synset adjectives for sexually offensive or indecent conduct."
+  },
+  {
+    "entry": "lineage",
+    "add": [
+      "blood line",
+      "bloodline",
+      "line of descent",
+      "pedigree",
+      "stock"
+    ],
+    "source": "https://en-word.net/lemma/lineage",
+    "note": "Same-synset terms for a family line of descent or ancestry."
+  },
+  {
+    "entry": "round2421-lineage-derivation",
+    "add": [
+      "ancestry"
+    ],
+    "source": "https://en-word.net/lemma/lineage",
+    "note": "Same concept for the origin or development of an idea or tradition."
+  },
+  {
+    "entry": "round2421-linger-stay",
+    "add": [
+      "hang around",
+      "tarry",
+      "mill around",
+      "mill about"
+    ],
+    "source": "https://en-word.net/lemma/linger",
+    "note": "Same-synset verbs for staying in a place longer than necessary."
+  },
+  {
+    "entry": "round2424-liquidity-physical",
+    "add": [
+      "liquidness"
+    ],
+    "source": "https://en-word.net/lemma/liquidity",
+    "note": "Direct noun equivalent for the state of being liquid."
+  },
+  {
+    "entry": "round2429-litigious-argumentative",
+    "add": [
+      "combative",
+      "disputatious",
+      "disputative"
+    ],
+    "source": "https://en-word.net/lemma/litigious",
+    "note": "Same argumentative sense: inclined to argue or disagree."
+  },
+  {
+    "entry": "logger",
+    "add": [
+      "faller",
+      "feller"
+    ],
+    "source": "https://en-word.net/lemma/logger",
+    "note": "Same occupational sense for a person who cuts down trees."
+  },
+  {
+    "entry": "round2448-loose-verb",
+    "add": [
+      "free",
+      "liberate",
+      "unloose",
+      "unloosen"
+    ],
+    "source": "https://en-word.net/lemma/loose",
+    "note": "Same verb sense of releasing or setting someone or something free."
+  },
+  {
+    "entry": "loot",
+    "add": [
+      "despoil",
+      "rifle"
+    ],
+    "source": "https://en-word.net/lemma/loot",
+    "note": "Same verb sense of stealing goods from a place."
+  },
+  {
+    "entry": "round2448-loot-stolen-goods",
+    "add": [
+      "prize",
+      "swag"
+    ],
+    "source": "https://en-word.net/lemma/loot",
+    "note": "Same noun sense for goods taken during a raid or riot."
+  },
+  {
+    "entry": "looter",
+    "add": [
+      "despoiler",
+      "raider"
+    ],
+    "source": "https://en-word.net/lemma/looter",
+    "note": "Same person sense of someone who steals goods from a place."
   }
 ]

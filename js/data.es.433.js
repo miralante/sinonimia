@@ -6,7 +6,7 @@
  estereorradian:{definition:'Unidad del Sistema Internacional para medir ángulos sólidos; su símbolo es sr.',synonyms:['sr','unidad de ángulo sólido']},
  estereoscopico:{definition:'Perteneciente o relativo a la estereoscopía o a la percepción de profundidad mediante imágenes ligeramente diferentes.',synonyms:['tridimensional','con efecto de relieve']},
  estereoscopio:{definition:'Instrumento óptico que permite ver una imagen con sensación de profundidad a partir de dos imágenes tomadas desde puntos ligeramente distintos.',synonyms:['visor estereoscópico','visor 3D']},
- estereotipador:{definition:'Persona que prepara o reproduce estereotipos de impresión; también, quien asigna o mantiene estereotipos sociales.',synonyms:['estereotipista','reproductor de estereotipos']},
+ estereotipador:{definition:'Persona que cree que todas las personas de un grupo son iguales.',synonyms:['prejuicioso'],example:{word:'estereotipador',text:'El estereotipador creía que todos los jóvenes eran iguales.'},exampleSynonym:{word:'prejuicioso',text:'El prejuicioso creía que todos los jóvenes eran iguales.'}},
  estereotipar:{definition:'Imprimir mediante una plancha estereotípica; también, atribuir a una persona o grupo una imagen fija y simplificada.',synonyms:['reproducir por estereotipia','encasillar','generalizar']},
  estereotipia:{definition:'Impresión hecha con una plancha estereotípica; también, repetición involuntaria y persistente de palabras o movimientos.',synonyms:['estereotipado (impresión)','repetición estereotipada']},
  estereotipico:{definition:'Perteneciente o relativo a un estereotipo; repetido de manera fija y poco original.',synonyms:['estereotipado','convencional','repetitivo']},

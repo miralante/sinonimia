@@ -11075,7 +11075,7 @@
     "entry": "despendedor",
     "remove": [],
     "set": {
-      "definition": "Antiguo: persona que gasta sus bienes sin cuidado.",
+      "definition": "Persona que gasta sus bienes en exceso y sin cuidado. Hoy casi no se usa.",
       "synonyms": [
         "derrochador",
         "malgastador"
@@ -15488,17 +15488,17 @@
     "entry": "deverbativo",
     "remove": [],
     "set": {
-      "definition": "Formado a partir de un verbo; también se usa como sustantivo.",
+      "definition": "Que se forma a partir de un verbo. También se llama así a una palabra de ese tipo.",
       "synonyms": [
-        "deverbal"
+        "formado a partir de un verbo"
       ],
       "example": {
         "word": "deverbativo",
-        "text": "El sufijo forma un adjetivo deverbativo."
+        "text": "La palabra «lavable» es deverbativa porque se forma del verbo «lavar»."
       },
       "exampleSynonym": {
-        "word": "deverbal",
-        "text": "El sufijo forma un adjetivo deverbal."
+        "word": "formado a partir de un verbo",
+        "text": "La palabra «lavable» está formada a partir del verbo «lavar»."
       }
     }
   },
@@ -15969,7 +15969,7 @@
     "entry": "diablesco",
     "remove": [],
     "set": {
-      "definition": "Perteneciente o parecido al diablo.",
+      "definition": "Relacionado con el diablo o parecido a él.",
       "synonyms": [
         "diabólico"
       ],
@@ -16441,17 +16441,17 @@
     "entry": "diafasico",
     "remove": [],
     "set": {
-      "definition": "Lingüística: diferencia causada por los distintos registros de habla.",
+      "definition": "Relacionado con las distintas formas de hablar según la situación.",
       "synonyms": [
-        "propio de distintos registros"
+        "según la situación"
       ],
       "example": {
         "word": "diferencia diafásica",
-        "text": "La diferencia diafásica depende del registro de habla."
+        "text": "La diferencia diafásica se nota entre una charla con amigos y una entrevista."
       },
       "exampleSynonym": {
-        "word": "diferencia propia de distintos registros",
-        "text": "La diferencia propia de distintos registros depende del registro de habla."
+        "word": "según la situación",
+        "text": "Las diferencias según la situación se notan al hablar con amigos o en una entrevista."
       }
     }
   },
@@ -17020,18 +17020,17 @@
     "entry": "dialipetalo",
     "remove": [],
     "set": {
-      "definition": "Dicho de una flor o su corola, tiene pétalos separados entre sí.",
+      "definition": "Que tiene los pétalos separados.",
       "synonyms": [
-        "con pétalos libres",
-        "Polipétalo"
+        "con pétalos separados"
       ],
       "example": {
         "word": "flor dialipétala",
-        "text": "La magnolia es una flor dialipétala."
+        "text": "La rosa es una flor dialipétala, con los pétalos separados."
       },
       "exampleSynonym": {
-        "word": "flor de pétalos libres",
-        "text": "La magnolia es una flor de pétalos libres."
+        "word": "flor con pétalos separados",
+        "text": "La rosa es una flor con pétalos separados."
       }
     }
   },
@@ -17039,17 +17038,17 @@
     "entry": "dialisepalo",
     "remove": [],
     "set": {
-      "definition": "Dicho de un cáliz, tiene sépalos separados entre sí.",
+      "definition": "Que tiene separados los sépalos, las piezas que rodean la flor.",
       "synonyms": [
-        "con sépalos libres"
+        "con sépalos separados"
       ],
       "example": {
-        "word": "cáliz dialisépalo",
-        "text": "El cáliz dialisépalo tiene sépalos separados."
+        "word": "flor dialisépala",
+        "text": "La amapola tiene un cáliz dialisépalo, con sépalos separados."
       },
       "exampleSynonym": {
-        "word": "cáliz con sépalos libres",
-        "text": "El cáliz con sépalos libres tiene sépalos separados."
+        "word": "flor con sépalos separados",
+        "text": "La amapola tiene un cáliz con sépalos separados."
       }
     }
   },
@@ -17122,7 +17121,7 @@
     "entry": "dialitico",
     "remove": [],
     "set": {
-      "definition": "Perteneciente o relativo a la diálisis.",
+      "definition": "Relacionado con la diálisis, un tratamiento que limpia la sangre.",
       "synonyms": [
         "relacionado con la diálisis"
       ],
@@ -17385,17 +17384,17 @@
     "entry": "diamagnetico",
     "remove": [],
     "set": {
-      "definition": "Dicho de un material, un imán fuerte lo repele.",
+      "definition": "Material que un imán fuerte repele.",
       "synonyms": [
         "repelido por un imán fuerte"
       ],
       "example": {
         "word": "material diamagnético",
-        "text": "El material diamagnético se aleja del imán."
+        "text": "El material diamagnético se aleja del imán fuerte."
       },
       "exampleSynonym": {
         "word": "material repelido por un imán fuerte",
-        "text": "El material repelido por un imán fuerte se aleja del imán."
+        "text": "El material repelido por un imán fuerte se aleja de él."
       }
     }
   },
@@ -17842,17 +17841,17 @@
     "entry": "diapreado",
     "remove": [],
     "set": {
-      "definition": "Dicho de una pieza heráldica: decorada con varios colores que forman hojas.",
+      "definition": "En un escudo, con varios colores que forman dibujos de hojas.",
       "synonyms": [
-        "decorado con motivos de hojas"
+        "decorado con dibujos de hojas de varios colores"
       ],
       "example": {
         "word": "diapreado",
-        "text": "El escudo mostraba un palo diapreado."
+        "text": "El escudo tenía una franja diapreada con hojas de varios colores."
       },
       "exampleSynonym": {
-        "word": "decorado con motivos de hojas",
-        "text": "El escudo mostraba un palo decorado con motivos de hojas."
+        "word": "decorado con dibujos de hojas de varios colores",
+        "text": "El escudo tenía una franja decorada con dibujos de hojas de varios colores."
       }
     }
   },
@@ -18262,17 +18261,17 @@
     "entry": "diatesico",
     "remove": [],
     "set": {
-      "definition": "Relacionado con una predisposición natural a ciertas enfermedades.",
+      "definition": "En medicina, relacionado con la tendencia natural a padecer ciertas enfermedades.",
       "synonyms": [
-        "relativo a una predisposición médica"
+        "relacionado con una tendencia natural a enfermar"
       ],
       "example": {
         "word": "diatésico",
-        "text": "El médico evaluó el factor diatésico."
+        "text": "El médico tuvo en cuenta el factor diatésico del paciente."
       },
       "exampleSynonym": {
-        "word": "relativo a una predisposición médica",
-        "text": "El médico evaluó el factor relativo a una predisposición médica."
+        "word": "relacionado con una tendencia natural a enfermar",
+        "text": "El médico tuvo en cuenta la tendencia natural del paciente a enfermar."
       }
     }
   },
@@ -18767,10 +18766,9 @@
     "entry": "dicroico",
     "remove": [],
     "set": {
-      "definition": "Material que muestra colores distintos según el ángulo desde donde se mira.",
+      "definition": "Material que muestra colores distintos al mirarlo desde ángulos diferentes.",
       "synonyms": [
-        "que muestra dos colores según el ángulo",
-        "de coloración variable"
+        "que muestra dos colores según el ángulo"
       ],
       "image": {
         "id": 2450,
@@ -18778,11 +18776,11 @@
       },
       "example": {
         "word": "dicroico",
-        "text": "El vidrio dicroico cambia de color al girarlo."
+        "text": "El vidrio dicroico cambia de color al mirarlo desde otro ángulo."
       },
       "exampleSynonym": {
         "word": "que muestra dos colores según el ángulo",
-        "text": "El vidrio que muestra dos colores según el ángulo cambia de color al girarlo."
+        "text": "El vidrio que muestra dos colores según el ángulo parece cambiar al girarlo."
       },
       "situacion": "conocimiento"
     }
@@ -26033,18 +26031,17 @@
     "entry": "doctrinador",
     "remove": [],
     "set": {
-      "definition": "Que enseña o difunde una doctrina; también, persona que lo hace.",
+      "definition": "Que enseña o difunde una doctrina, un conjunto de ideas. También puede ser la persona que las enseña.",
       "synonyms": [
-        "difusor de una doctrina",
-        "instructor doctrinal"
+        "persona que difunde una doctrina"
       ],
       "example": {
         "word": "doctrinador",
-        "text": "El autor fue un doctrinador influyente de su época."
+        "text": "El doctrinador enseñaba las ideas de su movimiento."
       },
       "exampleSynonym": {
-        "word": "difusor de una doctrina",
-        "text": "El autor fue un difusor de una doctrina influyente en su época."
+        "word": "persona que difunde una doctrina",
+        "text": "La persona que difundía la doctrina enseñaba las ideas de su movimiento."
       },
       "situacion": "educacion"
     }
@@ -27051,17 +27048,17 @@
     "entry": "donquijotesco",
     "remove": [],
     "set": {
-      "definition": "Relacionado con Don Quijote de la Mancha.",
+      "definition": "Relacionado con Don Quijote, personaje de la novela de Cervantes.",
       "synonyms": [
-        "quijotesco"
+        "relacionado con Don Quijote"
       ],
       "example": {
         "word": "donquijotesco",
         "text": "El pasaje donquijotesco inspira a los lectores."
       },
       "exampleSynonym": {
-        "word": "quijotesco",
-        "text": "El pasaje quijotesco inspira a los lectores."
+        "word": "relacionado con Don Quijote",
+        "text": "El pasaje relacionado con Don Quijote inspira a los lectores."
       },
       "situacion": "arte"
     }
@@ -28048,11 +28045,11 @@
       ],
       "example": {
         "word": "ductivo",
-        "text": "La medida fue ductiva: ayudó a reducir el gasto."
+        "text": "La medida ductiva ayudó a reducir el gasto."
       },
       "exampleSynonym": {
         "word": "conducente",
-        "text": "La medida fue conducente: ayudó a reducir el gasto."
+        "text": "La medida conducente ayudó a reducir el gasto."
       },
       "situacion": "conocimiento"
     }
@@ -30758,6 +30755,24 @@
       },
       "translation": {
         "en": "electronic"
+      }
+    }
+  },
+  {
+    "entry": "elefanciaco",
+    "remove": [],
+    "set": {
+      "definition": "Relacionado con la elefantiasis. Esta enfermedad causa hinchazón en algunas partes del cuerpo.",
+      "synonyms": [
+        "relacionado con la elefantiasis"
+      ],
+      "example": {
+        "word": "elefancíaco",
+        "text": "La hinchazón elefancíaca dificultaba caminar."
+      },
+      "exampleSynonym": {
+        "word": "relacionado con la elefantiasis",
+        "text": "La hinchazón relacionada con la elefantiasis dificultaba caminar."
       }
     }
   },
@@ -36356,7 +36371,7 @@
     "entry": "encatarrado",
     "remove": [],
     "set": {
-      "definition": "Que tiene catarro o está resfriado.",
+      "definition": "En desuso. Que tiene catarro o está resfriado.",
       "synonyms": [
         "resfriado",
         "acatarrado"
@@ -37311,18 +37326,18 @@
     "entry": "encoladora",
     "remove": [],
     "set": {
-      "definition": "Máquina que aplica una capa de cola o adhesivo, especialmente en la industria textil.",
+      "definition": "Máquina que pone pegamento en los tejidos.",
       "synonyms": [
         "máquina de encolar",
         "máquina encoladora"
       ],
       "example": {
         "word": "encoladora",
-        "text": "La encoladora cubrió la tela con adhesivo."
+        "text": "La encoladora puso pegamento sobre la tela."
       },
       "exampleSynonym": {
         "word": "máquina de encolar",
-        "text": "La máquina de encolar cubrió la tela con adhesivo."
+        "text": "La máquina de encolar puso pegamento sobre la tela."
       }
     }
   },
@@ -43003,10 +43018,10 @@
     "entry": "entrepretado",
     "remove": [],
     "set": {
-      "definition": "De un caballo: que tiene una herida en el pecho o en las patas delanteras.",
+      "definition": "Caballo con una herida en el pecho o en las patas delanteras.",
       "synonyms": [
         "herido en el pecho",
-        "lastimado en las patas delanteras"
+        "herido en las patas delanteras"
       ],
       "example": {
         "word": "entrepretado",
@@ -47318,18 +47333,17 @@
     "entry": "ergonomo",
     "remove": [],
     "set": {
-      "definition": "Especialista que estudia cómo adaptar objetos, tareas y espacios a las personas que los usan.",
+      "definition": "Especialista que estudia cómo adaptar objetos y espacios a las personas.",
       "synonyms": [
-        "especialista en ergonomía",
-        "profesional de la ergonomía"
+        "experto en adaptar objetos y espacios a las personas"
       ],
       "example": {
         "word": "ergónomo",
-        "text": "El ergónomo revisó la altura de las mesas de trabajo."
+        "text": "El ergónomo revisó la silla para que fuera cómoda."
       },
       "exampleSynonym": {
-        "word": "especialista en ergonomía",
-        "text": "La especialista en ergonomía revisó la altura de las mesas de trabajo."
+        "word": "experto en adaptar objetos y espacios a las personas",
+        "text": "El experto en adaptar objetos y espacios revisó la silla."
       },
       "translation": {
         "en": "ergonomist; a specialist in adapting objects and workplaces to people"
@@ -49019,19 +49033,17 @@
     "entry": "escamon",
     "remove": [],
     "set": {
-      "definition": "Que desconfía con facilidad.",
+      "definition": "Persona que desconfía con facilidad. Se usa en conversaciones informales.",
       "synonyms": [
-        "receloso",
-        "desconfiado",
-        "suspicaz"
+        "desconfiado"
       ],
       "example": {
         "word": "escamón",
-        "text": "Es escamón y no acepta una oferta sin comprobarla."
+        "text": "Es escamón y comprueba cada oferta antes de aceptarla."
       },
       "exampleSynonym": {
         "word": "desconfiado",
-        "text": "Es desconfiado y no acepta una oferta sin comprobarla."
+        "text": "Es desconfiado y comprueba cada oferta antes de aceptarla."
       },
       "situacion": "vida-diaria",
       "translation": {
@@ -51262,19 +51274,17 @@
     "entry": "esclavon",
     "remove": [],
     "set": {
-      "definition": "Que vive bajo el dominio absoluto de otra persona.",
+      "definition": "Que vive bajo el control total de otra persona.",
       "synonyms": [
-        "sometido",
-        "dominado",
-        "subyugado"
+        "controlado por otra persona"
       ],
       "example": {
         "word": "esclavón",
-        "text": "El texto describe a un campesino esclavón."
+        "text": "El campesino esclavón no podía decidir dónde vivir."
       },
       "exampleSynonym": {
-        "word": "sometido",
-        "text": "El texto describe a un campesino sometido."
+        "word": "controlado por otra persona",
+        "text": "El campesino controlado por otra persona no podía decidir dónde vivir."
       },
       "situacion": "historia",
       "translation": {
@@ -54134,7 +54144,19 @@
     "entry": "fijon",
     "remove": [],
     "set": {
-      "definition": "Persona que se fija en muchos detalles. Se usa de manera informal en Cuba y México."
+      "definition": "En Cuba y México, persona que nota muchos detalles. Se usa en conversaciones informales.",
+      "synonyms": [
+        "observador",
+        "persona que nota muchos detalles"
+      ],
+      "example": {
+        "word": "fijón",
+        "text": "Es muy fijón y nota cualquier cambio."
+      },
+      "exampleSynonym": {
+        "word": "observador",
+        "text": "Es muy observador y nota cualquier cambio."
+      }
     }
   },
   {
@@ -54504,10 +54526,17 @@
     "remove": [],
     "set": {
       "synonyms": [
-        "farfullador",
-        "que habla atropelladamente",
-        "Farfallón"
-      ]
+        "persona que habla muy deprisa"
+      ],
+      "definition": "Persona que habla muy deprisa y cuesta entenderla. Se usa en conversaciones informales.",
+      "example": {
+        "word": "farfullero",
+        "text": "El farfullero tuvo que repetir su explicación."
+      },
+      "exampleSynonym": {
+        "word": "persona que habla muy deprisa",
+        "text": "La persona que habla muy deprisa tuvo que repetir su explicación."
+      }
     }
   },
   {
@@ -55282,11 +55311,18 @@
     "entry": "fotofobo",
     "remove": [],
     "set": {
-      "definition": "Dicho de una persona, que siente una molestia intensa ante la luz; como sustantivo, persona que la padece.",
+      "definition": "Que siente mucha molestia por la luz.",
       "synonyms": [
-        "persona sensible a la luz",
-        "persona con fotofobia"
-      ]
+        "sensible a la luz"
+      ],
+      "example": {
+        "word": "fotófobo",
+        "text": "La luz molestaba mucho al paciente fotófobo."
+      },
+      "exampleSynonym": {
+        "word": "sensible a la luz",
+        "text": "La luz molestaba mucho al paciente sensible a la luz."
+      }
     }
   },
   {
@@ -88299,8 +88335,7 @@
       "definition": "Depósito natural de agua, por lo común menor que un lago.",
       "synonyms": [
         "lago pequeño",
-        "balsa",
-        "albufera"
+        "balsa"
       ],
       "example": {
         "word": "laguna",
@@ -194144,17 +194179,17 @@
     "entry": "prejudicial",
     "remove": [],
     "set": {
-      "definition": "Pregunta que un tribunal debe resolver antes de decidir otro asunto.",
+      "definition": "Asunto que un tribunal debe resolver antes de decidir el caso principal.",
       "synonyms": [
-        "pregunta previa"
+        "asunto previo"
       ],
       "example": {
         "word": "cuestión prejudicial",
-        "text": "El juez hizo una cuestión prejudicial antes de resolver el caso."
+        "text": "El tribunal resolvió la cuestión prejudicial antes de decidir el caso principal."
       },
       "exampleSynonym": {
-        "word": "pregunta previa",
-        "text": "El juez hizo una pregunta previa antes de resolver el caso."
+        "word": "asunto previo",
+        "text": "El tribunal resolvió el asunto previo antes de decidir el caso principal."
       }
     }
   },
@@ -268517,11 +268552,19 @@
     "entry": "cuentero",
     "remove": [],
     "set": {
-      "definition": "Persona que acostumbra a contar enredos, chismes o embustes; usado también como sustantivo.",
+      "definition": "Persona que suele contar chismes o mentiras.",
       "synonyms": [
-        "cuentista",
-        "cuentón"
-      ]
+        "chismoso",
+        "mentiroso"
+      ],
+      "example": {
+        "word": "cuentero",
+        "text": "El cuentero inventó un rumor sobre sus vecinos."
+      },
+      "exampleSynonym": {
+        "word": "chismoso",
+        "text": "El chismoso inventó un rumor sobre sus vecinos."
+      }
     }
   },
   {
@@ -269315,6 +269358,19 @@
       "image": {
         "id": 11459,
         "alt": "Una máquina impulsada por agua y otros dispositivos tecnológicos"
+      },
+      "definition": "Que usa el agua para mover una máquina.",
+      "synonyms": [
+        "movida por agua",
+        "que funciona con agua"
+      ],
+      "example": {
+        "word": "hidromecánica",
+        "text": "La turbina hidromecánica usa la corriente del río."
+      },
+      "exampleSynonym": {
+        "word": "movida por agua",
+        "text": "La turbina movida por agua usa la corriente del río."
       }
     }
   },
@@ -271077,12 +271133,6 @@
     }
   },
   {
-    "entry": "alborada",
-    "remove": [
-      "albada"
-    ]
-  },
-  {
     "entry": "aletazo",
     "remove": [
       "alazo"
@@ -271105,5 +271155,319 @@
     "remove": [
       "albareque"
     ]
+  },
+  {
+    "entry": "round3489-mariscal-veterinarian",
+    "remove": [
+      "albéitar"
+    ]
+  },
+  {
+    "entry": "alifara",
+    "remove": [
+      "alboroque"
+    ]
+  },
+  {
+    "entry": "almondiguilla",
+    "remove": [
+      "albondiguilla"
+    ]
+  },
+  {
+    "entry": "almoronia",
+    "remove": [
+      "alboronía"
+    ]
+  },
+  {
+    "entry": "estereotipador",
+    "remove": [],
+    "set": {
+      "definition": "Persona que cree que todas las personas de un grupo son iguales.",
+      "synonyms": [
+        "prejuicioso"
+      ],
+      "example": {
+        "word": "estereotipador",
+        "text": "El estereotipador creía que todos los jóvenes eran iguales."
+      },
+      "exampleSynonym": {
+        "word": "prejuicioso",
+        "text": "El prejuicioso creía que todos los jóvenes eran iguales."
+      }
+    }
+  },
+  {
+    "entry": "estevado",
+    "remove": [],
+    "set": {
+      "definition": "Persona con piernas arqueadas: al juntar los pies, sus rodillas quedan separadas.",
+      "synonyms": [
+        "persona con las piernas arqueadas"
+      ],
+      "example": {
+        "word": "estevado",
+        "text": "El hombre estevado juntó los pies; sus rodillas quedaron separadas."
+      },
+      "exampleSynonym": {
+        "word": "persona con piernas arqueadas",
+        "text": "La persona con piernas arqueadas juntó los pies; sus rodillas quedaron separadas."
+      }
+    }
+  },
+  {
+    "entry": "estucador",
+    "remove": [],
+    "set": {
+      "definition": "Persona que cubre paredes con una pasta decorativa.",
+      "synonyms": [
+        "decorador de paredes"
+      ],
+      "example": {
+        "word": "estucador",
+        "text": "El estucador cubrió la pared con una pasta lisa."
+      },
+      "exampleSynonym": {
+        "word": "decorador de paredes",
+        "text": "El decorador cubrió la pared con una pasta lisa."
+      }
+    }
+  },
+  {
+    "entry": "farfallon",
+    "remove": [],
+    "set": {
+      "definition": "Persona que habla muy deprisa y cuesta entenderla. Se usa en conversaciones informales.",
+      "synonyms": [
+        "persona que habla muy deprisa"
+      ],
+      "example": {
+        "word": "farfallón",
+        "text": "El farfallón habló deprisa y nadie entendió su mensaje."
+      },
+      "exampleSynonym": {
+        "word": "persona que habla muy deprisa",
+        "text": "La persona que hablaba muy deprisa no pudo explicar el mensaje."
+      }
+    }
+  },
+  {
+    "entry": "fatamorgana",
+    "remove": [],
+    "set": {
+      "definition": "Imagen de un objeto lejano que parece estar en otro lugar. Se usa poco.",
+      "synonyms": [
+        "espejismo"
+      ],
+      "example": {
+        "word": "fatamorgana",
+        "text": "Desde el barco, una isla lejana parecía una fatamorgana."
+      },
+      "exampleSynonym": {
+        "word": "espejismo",
+        "text": "Desde el barco, una isla lejana parecía un espejismo."
+      }
+    }
+  },
+  {
+    "entry": "faulkneriano",
+    "remove": [],
+    "set": {
+      "definition": "De William Faulkner o de sus libros. También, parecido al estilo de sus novelas.",
+      "synonyms": [
+        "de William Faulkner o de sus libros",
+        "parecido al estilo de sus novelas"
+      ],
+      "example": {
+        "word": "faulkneriano",
+        "text": "La novela tiene un estilo faulkneriano."
+      },
+      "exampleSynonym": {
+        "word": "parecido al estilo de sus novelas",
+        "text": "La novela tiene un estilo parecido al de las novelas de Faulkner."
+      }
+    }
+  },
+  {
+    "entry": "fibroplasia",
+    "remove": [],
+    "set": {
+      "definition": "En medicina, proceso en que se forma tejido con fibras. Puede ocurrir al reparar una herida.",
+      "synonyms": [
+        "formación de tejido con fibras"
+      ],
+      "example": {
+        "word": "fibroplasia",
+        "text": "La fibroplasia ocurre cuando el cuerpo repara una herida."
+      },
+      "exampleSynonym": {
+        "word": "formación de tejido con fibras",
+        "text": "La formación de tejido con fibras ocurre cuando el cuerpo repara una herida."
+      }
+    }
+  },
+  {
+    "entry": "fideero",
+    "remove": [],
+    "set": {
+      "definition": "Persona que hace fideos u otras pastas.",
+      "synonyms": [
+        "persona que hace fideos"
+      ],
+      "example": {
+        "word": "fideero",
+        "text": "El fideero llevó sus fideos al mercado."
+      },
+      "exampleSynonym": {
+        "word": "persona que hace fideos",
+        "text": "La persona que hace fideos llevó sus fideos al mercado."
+      }
+    }
+  },
+  {
+    "entry": "figonero",
+    "remove": [],
+    "set": {
+      "definition": "Persona que lleva un local donde se venden comidas sencillas.",
+      "synonyms": [
+        "encargado de una casa de comidas"
+      ],
+      "example": {
+        "word": "figonero",
+        "text": "El figonero sirvió comida a los viajeros."
+      },
+      "exampleSynonym": {
+        "word": "encargado de una casa de comidas",
+        "text": "El encargado de la casa de comidas sirvió a los viajeros."
+      }
+    }
+  },
+  {
+    "entry": "figurero",
+    "remove": [],
+    "set": {
+      "definition": "En el habla informal, persona que suele hacer muecas.",
+      "synonyms": [
+        "persona que suele hacer muecas"
+      ],
+      "example": {
+        "word": "figurero",
+        "text": "El figurero hacía muecas para divertir al público."
+      },
+      "exampleSynonym": {
+        "word": "persona que suele hacer muecas",
+        "text": "La persona que suele hacer muecas divertía al público."
+      }
+    }
+  },
+  {
+    "entry": "filautero",
+    "remove": [],
+    "set": {
+      "definition": "Persona que solo piensa en su propio beneficio. Se usa poco.",
+      "synonyms": [
+        "egoísta"
+      ],
+      "example": {
+        "word": "filautero",
+        "text": "Lo llamaron filautero porque solo pensaba en su beneficio."
+      },
+      "exampleSynonym": {
+        "word": "egoísta",
+        "text": "Lo llamaron egoísta porque solo pensaba en su beneficio."
+      }
+    }
+  },
+  {
+    "entry": "francote",
+    "remove": [],
+    "set": {
+      "definition": "Persona abierta, sincera y sencilla en el trato.",
+      "synonyms": [
+        "franco"
+      ],
+      "example": {
+        "word": "francote",
+        "text": "El hombre francote habló con todos con sinceridad."
+      },
+      "exampleSynonym": {
+        "word": "franco",
+        "text": "El hombre franco habló con todos con sinceridad."
+      }
+    }
+  },
+  {
+    "entry": "fundillon",
+    "remove": [],
+    "set": {
+      "definition": "En Nicaragua, persona con las nalgas grandes.",
+      "synonyms": [
+        "nalgudo",
+        "de nalgas grandes"
+      ],
+      "example": {
+        "word": "fundillón",
+        "text": "En Nicaragua, el hombre fundillón llamó la atención."
+      },
+      "exampleSynonym": {
+        "word": "nalgudo",
+        "text": "En Nicaragua, el hombre nalgudo llamó la atención."
+      }
+    }
+  },
+  {
+    "entry": "galamero",
+    "remove": [],
+    "set": {
+      "definition": "Persona a quien le gustan mucho los dulces. Se usa poco.",
+      "synonyms": [
+        "goloso"
+      ],
+      "example": {
+        "word": "galamero",
+        "text": "A mi hermano le encantan los dulces; es muy galamero."
+      },
+      "exampleSynonym": {
+        "word": "goloso",
+        "text": "A mi hermano le encantan los dulces; es muy goloso."
+      }
+    }
+  },
+  {
+    "entry": "girostatico",
+    "remove": [],
+    "set": {
+      "definition": "Propio de un aparato que gira rápido sobre su eje.",
+      "synonyms": [
+        "de un aparato que gira rápido"
+      ],
+      "example": {
+        "word": "girostático",
+        "text": "El efecto girostático ayudó a mantener estable el aparato."
+      },
+      "exampleSynonym": {
+        "word": "de un aparato que gira rápido",
+        "text": "El efecto de un aparato que gira rápido ayudó a mantener estable el aparato."
+      }
+    }
+  },
+  {
+    "entry": "hipotactico",
+    "remove": [],
+    "set": {
+      "definition": "En gramática, indica que una oración depende de otra.",
+      "synonyms": [
+        "de dependencia entre oraciones"
+      ],
+      "example": {
+        "word": "hipotáctica",
+        "text": "La relación hipotáctica muestra cómo una oración se une a otra."
+      },
+      "exampleSynonym": {
+        "word": "de dependencia entre oraciones",
+        "text": "La relación de dependencia entre oraciones muestra cómo una oración se une a otra."
+      }
+    }
   }
 ]
