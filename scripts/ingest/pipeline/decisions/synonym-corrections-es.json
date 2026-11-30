@@ -271544,15 +271544,15 @@
     "set": {
       "definition": "Préstamo que usa una casa como respaldo. Lo devuelves poco a poco.",
       "synonyms": [
-        "préstamo para la vivienda"
+        "préstamo para comprar una casa"
       ],
       "example": {
         "word": "hipoteca",
         "text": "Pagamos la hipoteca cada mes."
       },
       "exampleSynonym": {
-        "word": "préstamo para la vivienda",
-        "text": "Pagamos el préstamo para la vivienda cada mes."
+        "word": "préstamo para comprar una casa",
+        "text": "Pagamos el préstamo para comprar la casa cada mes."
       }
     }
   },
@@ -271580,15 +271580,15 @@
     "set": {
       "definition": "Préstamo para una casa con intereses que pueden cambiar. La cuota puede subir o bajar.",
       "synonyms": [
-        "préstamo con intereses variables"
+        "préstamo con intereses que pueden cambiar"
       ],
       "example": {
         "word": "hipoteca a tipo variable",
         "text": "Este año subió la cuota de su hipoteca a tipo variable."
       },
       "exampleSynonym": {
-        "word": "préstamo con intereses variables",
-        "text": "Este año subió la cuota del préstamo con intereses variables."
+        "word": "préstamo con intereses que pueden cambiar",
+        "text": "Este año subió la cuota del préstamo con intereses que pueden cambiar."
       }
     }
   },
@@ -271605,8 +271605,8 @@
         "text": "El banco ofreció un préstamo hipotecario."
       },
       "exampleSynonym": {
-        "word": "que usa una casa como garantía",
-        "text": "El banco ofreció un préstamo que usa una casa como garantía."
+        "word": "que usa una casa como respaldo",
+        "text": "El banco ofreció un préstamo que usa una casa como respaldo."
       }
     }
   },

@@ -156347,5 +156347,25 @@
     "id": "arrest-warrant-2",
     "word": "arrest warrant",
     "reason": "This entry conflates an arrest warrant, which authorizes taking a person into custody, with a search warrant, which authorizes searching a place; its definition is inaccurate."
+  },
+  {
+    "id": "arroyo",
+    "word": "arroyo",
+    "reason": "Collins marks this dry stream-bed term as mainly US and specifically Southwestern US; it is region-specific English vocabulary."
+  },
+  {
+    "id": "arthropod",
+    "word": "arthropod",
+    "reason": "A zoological classification for an invertebrate phylum; it is specialist animal terminology and little-known outside biology."
+  },
+  {
+    "id": "arthroscope",
+    "word": "Arthroscope",
+    "reason": "A tubular instrument inserted into a joint for examination or surgery; it is specialist medical equipment vocabulary."
+  },
+  {
+    "id": "arthroscopy",
+    "word": "Arthroscopy",
+    "reason": "A procedure for examining or treating the inside of a joint with an arthroscope; it is specialist medical terminology."
   }
 ]

@@ -2208,5 +2208,705 @@
     "entry": "scratch-draw-lines-on-a-surface",
     "candidate": "cacography",
     "reason": "Cacography is a rare technical word for bad handwriting."
+  },
+  {
+    "entry": "complimentary",
+    "candidate": "gratuitous",
+    "reason": "This card combines “free of charge” with “expressing praise”; gratuitous can also mean unwarranted, so it would conflate distinct senses."
+  },
+  {
+    "entry": "vertigo-en",
+    "candidate": "giddiness",
+    "reason": "Giddiness can mean light-headedness or unsteadiness, which does not necessarily include the false sensation of movement defined here."
+  },
+  {
+    "entry": "vertigo-en",
+    "candidate": "lightheadedness",
+    "reason": "Lightheadedness can be a symptom but is not the same as vertigo’s sensation that the person or surroundings are spinning."
+  },
+  {
+    "entry": "heating",
+    "candidate": "heat",
+    "reason": "Heating is the system or equipment; heat is the energy or warmth it produces."
+  },
+  {
+    "entry": "water-supply",
+    "candidate": "water",
+    "reason": "A water supply is the service or network making water available, not water itself."
+  },
+  {
+    "entry": "cardiologist",
+    "candidate": "heart surgeon",
+    "reason": "A cardiologist treats heart conditions and is not necessarily a surgeon."
+  },
+  {
+    "entry": "radiotherapy",
+    "candidate": "radiation",
+    "reason": "Radiation is used by radiotherapy but is not the treatment itself."
+  },
+  {
+    "entry": "computer-virus",
+    "candidate": "virus",
+    "reason": "Virus is broader and can denote a biological pathogen; the entry specifically describes self-replicating harmful software."
+  },
+  {
+    "entry": "speaker",
+    "candidate": "loudspeaker system",
+    "reason": "A loudspeaker system is equipment, whereas the card also defines a person who speaks; this candidate does not name the whole entry."
+  },
+  {
+    "entry": "speaker",
+    "candidate": "speaker system",
+    "reason": "A speaker system usually comprises equipment or multiple components and is not equivalent to the device or person described by the card."
+  },
+  {
+    "entry": "speaker",
+    "candidate": "speaker unit",
+    "reason": "A speaker unit names a component; the card combines a person and an audio device, so this is not an equivalent synonym."
+  },
+  {
+    "entry": "storage-room",
+    "candidate": "stowage",
+    "reason": "Stowage means the act or arrangement of storing things, not the room used to store them."
+  },
+  {
+    "entry": "pill",
+    "candidate": "lozenge",
+    "reason": "A lozenge is designed to dissolve in the mouth; this entry describes a solid medicine swallowed, so the dosage forms differ."
+  },
+  {
+    "entry": "hairstylist",
+    "candidate": "stylist",
+    "reason": "Stylist is broader and can refer to clothing, hair, or other design; it does not specifically mean a hair professional."
+  },
+  {
+    "entry": "tax-return",
+    "candidate": "return",
+    "reason": "Return has many unrelated senses; using it as an equivalent would direct tax-return searches to a broad, ambiguous card."
+  },
+  {
+    "entry": "insurance-policy",
+    "candidate": "insurance",
+    "reason": "Insurance is the coverage or arrangement; an insurance policy is the written contract specifying its terms."
+  },
+  {
+    "entry": "expiry",
+    "candidate": "termination",
+    "reason": "Termination can occur before a contract’s expiry; the terms are related but not equivalent."
+  },
+  {
+    "entry": "project",
+    "candidate": "labour",
+    "reason": "Labour is work or effort in general, while a project is a planned piece of work with a defined goal."
+  },
+  {
+    "entry": "dispute",
+    "candidate": "difference",
+    "reason": "A difference may be any disagreement or distinction; this entry means a serious disagreement, so the terms are too broad to treat as equivalent."
+  },
+  {
+    "entry": "vet",
+    "candidate": "veterinary",
+    "reason": "Veterinary is principally an adjective describing animal medicine, not the person who practises it."
+  },
+  {
+    "entry": "car-park",
+    "candidate": "park",
+    "reason": "Park is highly ambiguous and commonly names a public green space or the act of parking; it is not a safe equivalent for car park."
+  },
+  {
+    "entry": "parentage",
+    "candidate": "blood",
+    "reason": "Blood alone is far broader and does not specifically mean a person’s descent from their parents."
+  },
+  {
+    "entry": "parentage",
+    "candidate": "blood line",
+    "reason": "Duplicate spacing variant of bloodline; keep one canonical form rather than storing the same concept twice."
+  },
+  {
+    "entry": "parentage",
+    "candidate": "line",
+    "reason": "Line has many unrelated senses and is too broad to represent hereditary descent."
+  },
+  {
+    "entry": "parentage",
+    "candidate": "stemma",
+    "reason": "Stemma is a specialist term for a diagram or genealogy and is not a general synonym for parentage."
+  },
+  {
+    "entry": "parentage",
+    "candidate": "stock",
+    "reason": "Stock has many senses, including ancestry, but is too ambiguous to serve as an equivalent for parentage."
+  },
+  {
+    "entry": "rest-area",
+    "candidate": "layby",
+    "reason": "Duplicate spelling variant of lay-by; keep the established hyphenated form as the single synonym."
+  },
+  {
+    "entry": "rest-area",
+    "candidate": "pull-off",
+    "reason": "A pull-off is a roadside place to leave the carriageway and may not offer the rest facilities described by this entry."
+  },
+  {
+    "entry": "bill-of-exchange",
+    "candidate": "order of payment",
+    "reason": "An order of payment is broader; a bill of exchange is a specific negotiable trade document with defined legal features."
+  },
+  {
+    "entry": "credit-line",
+    "candidate": "line",
+    "reason": "Line is too broad and has many unrelated meanings; it does not identify a credit arrangement."
+  },
+  {
+    "entry": "credit-line",
+    "candidate": "personal credit line",
+    "reason": "This restricts the concept to personal borrowers, while the entry covers any borrower; it is a narrower type."
+  },
+  {
+    "entry": "credit-line",
+    "candidate": "personal line of credit",
+    "reason": "This restricts the concept to personal borrowers, while the entry covers any borrower; it is a narrower type."
+  },
+  {
+    "entry": "assault",
+    "candidate": "assail",
+    "reason": "Assault is a noun naming an attack; assail is a verb and does not match this noun entry."
+  },
+  {
+    "entry": "sabotage",
+    "candidate": "counteract",
+    "reason": "Counteract means oppose an effect, not deliberately damage or obstruct an activity or organization."
+  },
+  {
+    "entry": "sabotage",
+    "candidate": "subvert",
+    "reason": "Subvert can undermine a system or purpose but does not necessarily mean deliberately damaging or obstructing operations."
+  },
+  {
+    "entry": "sabotage",
+    "candidate": "weaken",
+    "reason": "Weaken is broader and can describe any loss of strength, not deliberate sabotage."
+  },
+  {
+    "entry": "deficiency",
+    "candidate": "want",
+    "reason": "Want can mean lack in a formal use, but it is highly ambiguous and commonly means desire; it is not a safe search synonym here."
+  },
+  {
+    "entry": "asylum",
+    "candidate": "sanctuary",
+    "reason": "Sanctuary is shelter or a safe place; this entry specifically means legal permission to remain in a country."
+  },
+  {
+    "entry": "autonomy",
+    "candidate": "self-reliance",
+    "reason": "Self-reliance is reliance on one’s own abilities; autonomy is freedom to make decisions without outside control."
+  },
+  {
+    "entry": "autonomy",
+    "candidate": "self-sufficiency",
+    "reason": "Self-sufficiency is independence from outside help, not specifically freedom to make one’s own decisions."
+  },
+  {
+    "entry": "candidacy",
+    "candidate": "campaigning",
+    "reason": "Campaigning is activity undertaken by a candidate, not the state or period of being a candidate."
+  },
+  {
+    "entry": "encampment",
+    "candidate": "bivouac",
+    "reason": "Bivouac is specifically a temporary camp, often military, while encampment here is a general group of tents or shelters."
+  },
+  {
+    "entry": "endangerment",
+    "candidate": "hazard",
+    "reason": "A hazard is a source of danger; endangerment is the act of putting something at risk."
+  },
+  {
+    "entry": "endangerment",
+    "candidate": "jeopardy",
+    "reason": "Jeopardy is a state of danger, while endangerment is the act of putting someone or something in danger."
+  },
+  {
+    "entry": "expatriate",
+    "candidate": "exile",
+    "reason": "Exile often implies forced absence from one’s country; expatriate here simply means someone living abroad."
+  },
+  {
+    "entry": "hereditary",
+    "candidate": "transmissible",
+    "reason": "Transmissible means capable of being transmitted, often between people; hereditary specifically passes through genes from parents to children."
+  },
+  {
+    "entry": "ostracize",
+    "candidate": "ban",
+    "reason": "Ban means prohibit or forbid, while ostracize means exclude or shun a person from a group."
+  },
+  {
+    "entry": "overcharge",
+    "candidate": "surcharge",
+    "reason": "A surcharge is an extra fee; overcharge means charging more than the correct or agreed amount."
+  },
+  {
+    "entry": "overwhelm",
+    "candidate": "overtake",
+    "reason": "Overtake usually means catch up with or pass; it does not match the strong emotional effect in this sense."
+  },
+  {
+    "entry": "overwhelm",
+    "candidate": "whelm",
+    "reason": "Whelm is archaic or rare and would reduce clarity; overwhelm already expresses the common concept."
+  },
+  {
+    "entry": "overrule",
+    "candidate": "overthrow",
+    "reason": "Overthrow usually means remove a government or leader, not set aside a decision or ruling."
+  },
+  {
+    "entry": "oversight",
+    "candidate": "superintendence",
+    "reason": "Superintendence is a rare formal term for supervision; it is not a useful current equivalent for this entry’s common sense."
+  },
+  {
+    "entry": "oversight",
+    "candidate": "supervising",
+    "reason": "Supervising is a participial form or activity, not a noun equivalent for oversight."
+  },
+  {
+    "entry": "patronize",
+    "candidate": "keep going",
+    "reason": "Keep going means continue, not patronize a business or treat someone condescendingly."
+  },
+  {
+    "entry": "patronize",
+    "candidate": "patronage",
+    "reason": "Patronage is a noun for support or customer relations, whereas patronize is the verb; they are related forms, not synonyms."
+  },
+  {
+    "entry": "perpetrate",
+    "candidate": "pull",
+    "reason": "Pull only means perpetrate in narrow slang phrases such as “pull a prank”; it is not a general synonym for a harmful or criminal act."
+  },
+  {
+    "entry": "pilfer",
+    "candidate": "abstract",
+    "reason": "Abstract is a specialized or formal use for stealing or removing something and is not a clear general synonym for pilfer."
+  },
+  {
+    "entry": "pilfer",
+    "candidate": "cabbage",
+    "reason": "Cabbage is rare slang for stealing; it is not a useful current equivalent for pilfer."
+  },
+  {
+    "entry": "pilfer",
+    "candidate": "hook",
+    "reason": "Hook is too broad and has many unrelated meanings; its theft use is slang and not a safe general synonym."
+  },
+  {
+    "entry": "pilfer",
+    "candidate": "nobble",
+    "reason": "Nobble is specialized British slang and is not a clear current equivalent for general users."
+  },
+  {
+    "entry": "pilfer",
+    "candidate": "snarf",
+    "reason": "Snarf is informal and regionally limited slang; it is not a reliable general synonym."
+  },
+  {
+    "entry": "pilfer",
+    "candidate": "sneak",
+    "reason": "Sneak can mean move secretly, but does not necessarily mean steal."
+  },
+  {
+    "entry": "postmortem",
+    "candidate": "PM",
+    "reason": "PM is a highly ambiguous abbreviation, commonly meaning afternoon or project manager, so it is unsafe as a search synonym."
+  },
+  {
+    "entry": "purchaser",
+    "candidate": "emptor",
+    "reason": "Emptor is a rare Latin-derived legal form and is not a useful current synonym for purchaser."
+  },
+  {
+    "entry": "reprimand",
+    "candidate": "reprehension",
+    "reason": "Reprehension is rare and formal; rebuke and reproof already express the concept in clearer current language."
+  },
+  {
+    "entry": "reprimand",
+    "candidate": "reproval",
+    "reason": "Reproval is uncommon and formal; it adds little beyond the existing clear synonyms rebuke and reproof."
+  },
+  {
+    "entry": "sedative",
+    "candidate": "depressant",
+    "reason": "A depressant is a broader class of substances that slows nervous-system activity; not every depressant is a sedative."
+  },
+  {
+    "entry": "seclusion",
+    "candidate": "privateness",
+    "reason": "Privateness is uncommon and unclear; privacy already expresses the concept in current, familiar language."
+  },
+  {
+    "entry": "smallpox",
+    "candidate": "variola major",
+    "reason": "Variola major is a particular severe form of smallpox, not a synonym for the disease in general."
+  },
+  {
+    "entry": "sponsor",
+    "candidate": "patron",
+    "reason": "A patron may support an artist or cause, but sponsor also includes organizations and formal funding or immigration responsibilities."
+  },
+  {
+    "entry": "squalor",
+    "candidate": "sordidness",
+    "reason": "Sordidness can mean moral corruption or unpleasantness; squalor specifically describes severe dirt, neglect, or poverty."
+  },
+  {
+    "entry": "stipulate",
+    "candidate": "condition",
+    "reason": "Condition is a noun naming a term or requirement; stipulate is the act of stating it."
+  },
+  {
+    "entry": "stipulate",
+    "candidate": "qualify",
+    "reason": "Qualify means limit or modify a statement, not state a specific contractual requirement."
+  },
+  {
+    "entry": "tendinitis",
+    "candidate": "tenonitis",
+    "reason": "Tenonitis is an uncommon, potentially nonstandard form; retain the established terms tendinitis and tendonitis."
+  },
+  {
+    "entry": "treason",
+    "candidate": "lese majesty",
+    "reason": "Lèse-majesté is a specialized offense against a sovereign or ruler, narrower than betrayal of one’s country."
+  },
+  {
+    "entry": "abrasion",
+    "candidate": "excoriation",
+    "reason": "Excoriation refers particularly to skin rubbed or torn away; abrasion here covers damage to any surface."
+  },
+  {
+    "entry": "adhesion",
+    "candidate": "adherence",
+    "reason": "The source candidate is adherence to a cause or belief, while this entry means one surface sticking to another."
+  },
+  {
+    "entry": "agitation",
+    "candidate": "fermentation",
+    "reason": "Fermentation is a chemical or biological process; it is not the restless state defined here."
+  },
+  {
+    "entry": "agitation",
+    "candidate": "tempestuousness",
+    "reason": "Tempestuousness is a rare quality of violent turbulence and is not a clear equivalent for ordinary worry or restless excitement."
+  },
+  {
+    "entry": "surety",
+    "candidate": "warranter",
+    "reason": "Warranter is uncommon and potentially unclear; guarantor is the familiar term already provided."
+  },
+  {
+    "entry": "surety",
+    "candidate": "warrantor",
+    "reason": "Warrantor is uncommon and potentially unclear; guarantor is the familiar term already provided."
+  },
+  {
+    "entry": "psychiatrist",
+    "candidate": "head-shrinker",
+    "reason": "Head-shrinker is slang and can sound derogatory; it is not an appropriate neutral synonym for the medical profession."
+  },
+  {
+    "entry": "insurance-broker",
+    "candidate": "general agent",
+    "reason": "A general agent represents an insurer, whereas an insurance broker helps a customer arrange coverage; their roles differ."
+  },
+  {
+    "entry": "insurance-broker",
+    "candidate": "underwriter",
+    "reason": "An underwriter assesses and accepts insurance risk; this is distinct from the broker who arranges a policy."
+  },
+  {
+    "entry": "breach-of-the-peace",
+    "candidate": "disorderly behavior",
+    "reason": "Disorderly behavior is a broad description; disorderly conduct is the established legal term that fits the card more closely."
+  },
+  {
+    "entry": "theft",
+    "candidate": "thieving",
+    "reason": "Thieving is commonly an adjective or activity form; thievery is the clearer noun equivalent for this noun entry."
+  },
+  {
+    "entry": "doubt",
+    "candidate": "doubtfulness",
+    "reason": "Doubtfulness is uncommon and awkward; dubiousness and uncertainty express the concept more clearly."
+  },
+  {
+    "entry": "doubt",
+    "candidate": "dubiety",
+    "reason": "Dubiety is a rare, formal word and is not useful as a general synonym."
+  },
+  {
+    "entry": "doubt",
+    "candidate": "incertitude",
+    "reason": "Incertitude is a rare formal term; uncertainty is the clearer current equivalent already provided."
+  },
+  {
+    "entry": "remember",
+    "candidate": "call back",
+    "reason": "Call back is highly ambiguous and most often means return a telephone call; call up and recollect cover the memory sense."
+  },
+  {
+    "entry": "remember",
+    "candidate": "retrieve",
+    "reason": "Retrieve can mean recover an object or data; it is broader than recalling something from memory."
+  },
+  {
+    "entry": "remember",
+    "candidate": "think",
+    "reason": "Think is a broad mental activity and does not specifically mean recall."
+  },
+  {
+    "entry": "teach",
+    "candidate": "learn",
+    "reason": "Teach means help someone learn; learn is the process the learner performs, so they are complementary rather than synonymous."
+  },
+  {
+    "entry": "dignity",
+    "candidate": "self-regard",
+    "reason": "Self-regard is a person’s own evaluation of themselves; dignity is the worth and respect every person deserves."
+  },
+  {
+    "entry": "dignity",
+    "candidate": "self-worth",
+    "reason": "Self-worth is a person’s perception of their own value, not the inherent worth and respect described by dignity."
+  },
+  {
+    "entry": "privacy",
+    "candidate": "privateness",
+    "reason": "Privateness is uncommon and unclear; privacy already expresses the concept in familiar current English."
+  },
+  {
+    "entry": "patch",
+    "candidate": "darn",
+    "reason": "Darn means repair fabric by weaving thread, while patch means cover or join with a piece of material; the methods differ."
+  },
+  {
+    "entry": "support",
+    "candidate": "financial backing",
+    "reason": "This is a narrow financial-funding sense absent from the displayed support definition, which describes general help, evidence, approval, or weight-bearing."
+  },
+  {
+    "entry": "support",
+    "candidate": "financial support",
+    "reason": "This is a narrow financial-funding sense absent from the displayed support definition, which describes general help, evidence, approval, or weight-bearing."
+  },
+  {
+    "entry": "support",
+    "candidate": "funding",
+    "reason": "Funding names provision of money, not the general senses of support defined on this card."
+  },
+  {
+    "entry": "country",
+    "candidate": "land",
+    "reason": "Land is highly ambiguous and includes territory, property, and soil; country as a nation is more specific."
+  },
+  {
+    "entry": "mountain-range",
+    "candidate": "chain",
+    "reason": "Chain is too broad and has many unrelated senses; it does not safely identify a mountain range."
+  },
+  {
+    "entry": "mountain-range",
+    "candidate": "range",
+    "reason": "Range has unrelated senses and may refer to extent or a verb; chain of mountains is the unambiguous phrase."
+  },
+  {
+    "entry": "universal",
+    "candidate": "cosmopolitan",
+    "reason": "Cosmopolitan means worldwide or internationally influenced, not applicable to every person or case within a defined group."
+  },
+  {
+    "entry": "universal",
+    "candidate": "ecumenical",
+    "reason": "Ecumenical is chiefly related to the Christian churches or worldwide scope, not the general applicability defined here."
+  },
+  {
+    "entry": "universal",
+    "candidate": "oecumenical",
+    "reason": "Oecumenical is an uncommon spelling with the same specialized limits as ecumenical, not a general synonym for universal."
+  },
+  {
+    "entry": "universal",
+    "candidate": "world-wide",
+    "reason": "World-wide refers to global scope, whereas universal can apply to all members of a smaller defined group."
+  },
+  {
+    "entry": "universal",
+    "candidate": "worldwide",
+    "reason": "Worldwide means global in extent; universal here means applicable to every person or case within a particular scope."
+  },
+  {
+    "entry": "cold-weather",
+    "candidate": "frigidness",
+    "reason": "Frigidness is an uncommon derivative; frigidity is the clearer noun equivalent for the same cold-temperature sense."
+  },
+  {
+    "entry": "genuine",
+    "candidate": "actual",
+    "reason": "Actual can mean current or real in fact; genuine specifically contrasts authenticity with imitation or falsity."
+  },
+  {
+    "entry": "genuine",
+    "candidate": "literal",
+    "reason": "Literal means exact or nonfigurative, not genuine or authentic."
+  },
+  {
+    "entry": "extroverted",
+    "candidate": "forthcoming",
+    "reason": "Forthcoming can mean cooperative or ready to share information, not necessarily sociable or outgoing."
+  },
+  {
+    "entry": "impeccable",
+    "candidate": "incorrupted",
+    "reason": "Incorrupted means not corrupted or contaminated, not perfect and free of mistakes."
+  },
+  {
+    "entry": "particle",
+    "candidate": "atom",
+    "reason": "An atom is a specific scientific unit of matter, not any very small or discrete particle."
+  },
+  {
+    "entry": "particle",
+    "candidate": "molecule",
+    "reason": "A molecule is a specific chemical unit and is not interchangeable with particle in general."
+  },
+  {
+    "entry": "particle",
+    "candidate": "mote",
+    "reason": "Mote is literary and usually means a tiny speck of dust, narrower than the general matter or radiation sense."
+  },
+  {
+    "entry": "family-planning",
+    "candidate": "birth prevention",
+    "reason": "Birth prevention is an uncommon phrase and does not cover the broader practice of choosing how many children to have and when."
+  },
+  {
+    "entry": "indebtedness",
+    "candidate": "liability",
+    "reason": "Liability is any legal or financial responsibility; indebtedness specifically is money owed."
+  },
+  {
+    "entry": "disciplinary",
+    "candidate": "disciplinal",
+    "reason": "Disciplinal is rare and dated; disciplinary is the established current form already represented by the entry."
+  },
+  {
+    "entry": "repeal",
+    "candidate": "countermand",
+    "reason": "Countermand usually cancels an order or instruction, not a law or part of a law."
+  },
+  {
+    "entry": "repeal",
+    "candidate": "reverse",
+    "reason": "Reverse is broader and usually sets aside a decision or outcome; it is not the clearest equivalent for repealing a law."
+  },
+  {
+    "entry": "repeal",
+    "candidate": "vacate",
+    "reason": "Vacate is a specialized legal verb for setting aside a judgment or order, not repealing legislation in general."
+  },
+  {
+    "entry": "coup-d-etat",
+    "candidate": "takeover",
+    "reason": "A takeover can be lawful or commercial; coup d’état specifically means an unlawful seizure of state power."
+  },
+  {
+    "entry": "detention",
+    "candidate": "hold",
+    "reason": "Hold is highly ambiguous and does not specifically mean keeping someone in custody."
+  },
+  {
+    "entry": "writing",
+    "candidate": "authorship",
+    "reason": "Authorship is the state or fact of being the author of a work, not the act of forming written words."
+  },
+  {
+    "entry": "tail",
+    "candidate": "arse",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "ass",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "backside",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "behind",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "bottom",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "bum",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "buns",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "butt",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "buttocks",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "can",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "derriere",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "fanny",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "fundament",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "hind end",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "hindquarters",
+    "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
   }
 ]

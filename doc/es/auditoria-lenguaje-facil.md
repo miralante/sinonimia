@@ -5577,6 +5577,16 @@ Las ocho fichas estaban activas en el runtime y no constaban como excluidas edit
 
 Las ocho fichas estaban activas y no constaban como excluidas editorialmente. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
 
+## Lote 508
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `round3006-hipoteca-loan` | Se explica el préstamo con palabras comunes, se cambia el sinónimo técnico y se alinea el ejemplo. [DLE](https://dle.rae.es/hipoteca) |
+| ES | `round3006-hipotecario-secured` | Se cambia la fórmula pasiva por una explicación directa de la casa como respaldo y se alinea el ejemplo. [DLE](https://dle.rae.es/hipotecario) |
+| ES | `round3006-hipotenso-person` | Se explica la presión baja sin «arterial» y se conserva el sentido de persona y su ejemplo médico. [DLE](https://dle.rae.es/hipotenso) |
+
+Las tres fichas estaban activas en el runtime. Se revisaron definición, sinónimos y ejemplos. No se añadieron exclusiones.
+
 ## Cobertura
 
 En el inicio de esta auditoría, el runtime contenía 32.554 entradas ES y 27.254 EN. Un escaneo superficial señaló 6.893 definiciones ES y 5.427 EN con alguna frase de más de 12 palabras, además de 710 ES y 162 EN con más de dos frases. Son candidatas automáticas, no errores confirmados; el conteo no detecta por sí solo vocabulario difícil ni evalúa la precisión de cada sentido.

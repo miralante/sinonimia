@@ -56021,7 +56021,7 @@
         },
         "hipoteca-inversa": {
           "set": {
-            "definition": "Préstamo que permite recibir dinero usando la vivienda como garantía. El propietario suele seguir viviendo allí."
+            "definition": "Préstamo para personas mayores que usan su casa como respaldo. Reciben dinero y pueden seguir viviendo allí."
           },
           "unset": []
         },

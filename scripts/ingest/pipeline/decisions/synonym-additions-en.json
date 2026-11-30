@@ -84,10 +84,13 @@
   {
     "entry": "ostracize",
     "add": [
-      "banish"
+      "banish",
+      "blackball",
+      "cast out",
+      "ostracise"
     ],
     "source": "https://www.collinsdictionary.com/dictionary/english/ostracize",
-    "note": "Collins gives banish for excluding a person from a group or society."
+    "note": "Collins gives banish for excluding a person from a group or society. These forms match excluding or expelling someone from a community; ostracise is the British spelling. OEWN synset oewn-02509666-v."
   },
   {
     "entry": "fontanelle",
@@ -512,10 +515,11 @@
   {
     "entry": "mountain-range",
     "add": [
-      "range of mountains"
+      "range of mountains",
+      "chain of mountains"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 places range of mountains with mountain range and mountain chain in synset oewn-09426609-n, matching this connected-mountains sense."
+    "note": "Open English WordNet 2025 places range of mountains with mountain range and mountain chain in synset oewn-09426609-n, matching this connected-mountains sense. A chain of mountains names the same connected series of mountains. OEWN synset oewn-09258148-n."
   },
   {
     "entry": "bibliophile",
@@ -1223,10 +1227,11 @@
   {
     "entry": "trade-balance",
     "add": [
-      "visible balance"
+      "visible balance",
+      "trade gap"
     ],
     "source": "https://en-word.net/lemma/trade-balance",
-    "note": "The merchandise-import/export balance; OEWN synset oewn-13430536-n."
+    "note": "The merchandise-import/export balance; OEWN synset oewn-13430536-n. Trade gap names the difference between the value of a country’s imports and exports."
   },
   {
     "entry": "spirituality-church-property-or-revenue-1411",
@@ -4357,14 +4362,6 @@
     "note": "Mellowness can describe a sensation that is rich and pleasing."
   },
   {
-    "entry": "haematocrit-ratio",
-    "add": [
-      "hematocrit"
-    ],
-    "source": "https://en-word.net/",
-    "note": "Hematocrit is the US spelling variant for the blood-cell volume ratio."
-  },
-  {
     "entry": "notice-2",
     "add": [
       "detect",
@@ -5072,5 +5069,460 @@
     ],
     "source": "https://en-word.net/",
     "note": "These words describe a high-pitched or sharp piercing cry."
+  },
+  {
+    "entry": "collect",
+    "add": [
+      "garner"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/collect",
+    "note": "For the sense “bring things together,” garner means to gather or collect; it is not attached to the separate money-collection sense. OEWN synset oewn-01383303-v."
+  },
+  {
+    "entry": "pill",
+    "add": [
+      "tab"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/pill",
+    "note": "Tab is an informal short form for a tablet dose of medicine, matching this entry’s informal tablet sense. OEWN synset oewn-03942844-n."
+  },
+  {
+    "entry": "stock-market",
+    "add": [
+      "securities market"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/stock-market",
+    "note": "Both name the market where securities are traded; the candidate matches this entry’s shares-and-securities definition. OEWN synset oewn-04330164-n."
+  },
+  {
+    "entry": "grumble",
+    "add": [
+      "murmur"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/grumble",
+    "note": "For the low-voiced complaint sense, murmur matches the entry’s “complain in a low voice” definition. OEWN synset oewn-00916047-v."
+  },
+  {
+    "entry": "fuse",
+    "add": [
+      "electrical fuse"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/fuse",
+    "note": "Electrical fuse names the same safety device described by this entry. OEWN synset for an electrical circuit fuse."
+  },
+  {
+    "entry": "parcel",
+    "add": [
+      "bundle"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/parcel",
+    "note": "For the package prepared for sending, bundle can name a collection wrapped or boxed together; it is not applied to the land or verb senses. OEWN package synset."
+  },
+  {
+    "entry": "vet",
+    "add": [
+      "veterinary surgeon"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/vet",
+    "note": "Veterinary surgeon is a British English name for a veterinarian, matching the person who provides animal health care. OEWN synset oewn-10599806-n."
+  },
+  {
+    "entry": "car-park",
+    "add": [
+      "parking lot"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/car-park",
+    "note": "Parking lot is the American English equivalent of the British English car park in this entry. OEWN synset for a lot where cars are parked."
+  },
+  {
+    "entry": "parentage",
+    "add": [
+      "bloodline",
+      "line of descent",
+      "lineage",
+      "pedigree"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/parentage",
+    "note": "These forms name hereditary descent or family line, matching the ancestry sense; the separate origin/source sense is not expanded. OEWN synset oewn-04923743-n."
+  },
+  {
+    "entry": "rest-area",
+    "add": [
+      "lay-by"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/rest-area",
+    "note": "Lay-by is retained as the established British road-side stopping place equivalent; the unhyphenated spelling is excluded as a duplicate orthographic variant. OEWN road-side stopping-place synset."
+  },
+  {
+    "entry": "enrolment",
+    "add": [
+      "enrollment"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/enrolment",
+    "note": "Enrollment is the American spelling of the same act or process; keep both search forms attached to this concept. OEWN synset oewn-00050857-n."
+  },
+  {
+    "entry": "credit-line",
+    "add": [
+      "bank line"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/credit-line",
+    "note": "Bank line names the maximum credit a customer may draw, matching the approved-limit sense of credit line. OEWN synset oewn-13400586-n."
+  },
+  {
+    "entry": "police-lineup",
+    "add": [
+      "lineup"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/police-lineup",
+    "note": "Lineup is the short form for this group of people shown to identify a suspect. OEWN synset oewn-08448162-n."
+  },
+  {
+    "entry": "autopsy",
+    "add": [
+      "post-mortem",
+      "postmortem",
+      "postmortem examination"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/autopsy",
+    "note": "These forms name the same examination of a body after death. Hyphenation is preserved as a search form because search normalization does not remove punctuation. OEWN synset oewn-00142216-n."
+  },
+  {
+    "entry": "defraud",
+    "add": [
+      "con",
+      "rook",
+      "scam",
+      "victimize"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/defraud",
+    "note": "These verbs share the sense of depriving someone of money or property by deceit. OEWN synset oewn-02578034-v."
+  },
+  {
+    "entry": "disclosure",
+    "add": [
+      "revealing"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/disclosure",
+    "note": "In the information-sharing sense, revealing is the act of making information known. OEWN synset oewn-07228055-n."
+  },
+  {
+    "entry": "drowsiness",
+    "add": [
+      "somnolence"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/drowsiness",
+    "note": "Somnolence is a formal equivalent for a very sleepy state. OEWN synset oewn-14053917-n."
+  },
+  {
+    "entry": "overrule",
+    "add": [
+      "override",
+      "overturn"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/overrule",
+    "note": "Override matches the sense of setting aside a decision by higher authority. OEWN synset oewn-00718035-v. Overturn is an established equivalent when a higher authority sets aside a decision or ruling. OEWN synset oewn-00718035-v."
+  },
+  {
+    "entry": "overwhelm",
+    "add": [
+      "sweep over"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/overwhelm",
+    "note": "For the emotional sense, an emotion can sweep over a person and affect them strongly. OEWN emotion-overwhelm synset."
+  },
+  {
+    "entry": "patronize",
+    "add": [
+      "patronise"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/patronize",
+    "note": "Patronise is the British spelling of the same verb; retain both forms so either search spelling reaches this concept."
+  },
+  {
+    "entry": "pilfer",
+    "add": [
+      "lift",
+      "pinch",
+      "swipe"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/pilfer",
+    "note": "These verbs share the informal sense of stealing belongings or small items. OEWN synset oewn-02281711-v."
+  },
+  {
+    "entry": "postmortem",
+    "add": [
+      "necropsy",
+      "post-mortem",
+      "post-mortem examination",
+      "postmortem examination"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/postmortem",
+    "note": "All forms name a medical examination of a body after death. Hyphenated and unhyphenated forms are both kept as search spellings because punctuation is not normalized. OEWN synset oewn-00142216-n."
+  },
+  {
+    "entry": "preemie",
+    "add": [
+      "premature infant",
+      "premie",
+      "preterm baby"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/preemie",
+    "note": "These names refer to a baby born before full term; the spelling and phrase variants remain search forms for the same concept. OEWN synset oewn-10485017-n."
+  },
+  {
+    "entry": "racism",
+    "add": [
+      "racialism"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/racism",
+    "note": "Racialism is an established variant term for the same race-based beliefs or discriminatory treatment. OEWN synset oewn-01157531-n."
+  },
+  {
+    "entry": "septicemia",
+    "add": [
+      "septicaemia"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/septicemia",
+    "note": "Septicaemia is the British spelling of the same bloodstream infection; retain both forms for search. OEWN synset oewn-14213319-n."
+  },
+  {
+    "entry": "shortfall",
+    "add": [
+      "shortage"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/shortfall",
+    "note": "Shortage is the same deficit sense: an amount below what is needed or expected. OEWN synset oewn-05121671-n."
+  },
+  {
+    "entry": "treaty",
+    "add": [
+      "pact"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/treaty",
+    "note": "Pact is a written agreement between states or sovereigns, matching the formal international agreement sense. OEWN synset oewn-06786235-n."
+  },
+  {
+    "entry": "abrasion",
+    "add": [
+      "scratch"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/abrasion",
+    "note": "Scratch can name damage to a surface caused by rubbing, matching the general abrasion definition. OEWN synset oewn-14310051-n."
+  },
+  {
+    "entry": "agitation",
+    "add": [
+      "ferment"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/agitation",
+    "note": "Ferment can describe a state of agitation or turbulent change, matching this restless-excitement sense. OEWN synset oewn-14002988-n."
+  },
+  {
+    "entry": "shareholder",
+    "add": [
+      "shareowner"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/shareholder",
+    "note": "Shareowner names someone who owns shares in a corporation, the same concept as shareholder. OEWN synset oewn-10677408-n."
+  },
+  {
+    "entry": "breach-of-the-peace",
+    "add": [
+      "disorderly conduct"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/breach-of-the-peace",
+    "note": "Both phrases describe public behaviour that unlawfully disturbs other people’s peace; retain the spelling variants used in the entry’s definition. OEWN synset oewn-00773202-n."
+  },
+  {
+    "entry": "theft",
+    "add": [
+      "larceny",
+      "thievery"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/theft",
+    "note": "Larceny and thievery both name the unlawful taking of another person’s property, matching this general theft concept. OEWN synset oewn-00782543-n."
+  },
+  {
+    "entry": "doubt",
+    "add": [
+      "dubiousness"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/doubt",
+    "note": "Dubiousness is the state of being unsure, matching the feeling described here. OEWN synset oewn-05706212-n."
+  },
+  {
+    "entry": "observe",
+    "add": [
+      "detect",
+      "discover",
+      "find"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/observe",
+    "note": "These verbs match the notice/determine-by-perception sense; they are not applied to the separate senses of making a remark or following a custom. OEWN synset oewn-02158938-v."
+  },
+  {
+    "entry": "remember",
+    "add": [
+      "call up",
+      "recollect"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/remember",
+    "note": "Both expressions mean bringing knowledge back from memory, matching the recall sense. OEWN synset oewn-00609334-v."
+  },
+  {
+    "entry": "discount",
+    "add": [
+      "deduction"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/discount",
+    "note": "Deduction can name an amount subtracted from a selling price, matching this price-reduction sense. OEWN selling-price reduction synset."
+  },
+  {
+    "entry": "supply",
+    "add": [
+      "supplying"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/supply",
+    "note": "For the act-of-providing sense, supplying is the corresponding noun/gerund form and should resolve to the same concept. OEWN supply-activity synset."
+  },
+  {
+    "entry": "cold-weather",
+    "add": [
+      "coldness",
+      "frigidity"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/cold",
+    "note": "Coldness names the condition of having a low temperature or lacking warmth; attach it to the low-temperature concept only. Frigidity can name the absence of warmth or a very low temperature, matching this concept’s noun sense."
+  },
+  {
+    "entry": "impeccable",
+    "add": [
+      "immaculate"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/impeccable",
+    "note": "Immaculate matches the sense of being perfect and without fault or error."
+  },
+  {
+    "entry": "viable",
+    "add": [
+      "executable",
+      "feasible",
+      "practicable"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/viable",
+    "note": "These words match the capable-of-being-carried-out-successfully sense, not the biological sense of viable."
+  },
+  {
+    "entry": "take-on",
+    "add": [
+      "tackle"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/take-on",
+    "note": "Tackle matches the sense of accepting or undertaking a task or challenge."
+  },
+  {
+    "entry": "gravity",
+    "add": [
+      "gravitational attraction"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/gravity",
+    "note": "Gravitational attraction names the force that pulls masses together, matching the physics sense of gravity."
+  },
+  {
+    "entry": "particle",
+    "add": [
+      "speck"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/particle",
+    "note": "Speck is a tiny piece of matter, matching the ordinary nontechnical sense of particle; it is not applied to the grammar sense."
+  },
+  {
+    "entry": "patent",
+    "add": [
+      "manifest",
+      "palpable",
+      "plain",
+      "unmistakable",
+      "apparent"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/patent",
+    "note": "These terms match the adjective sense “obvious or open to view”; they do not apply to the legal-right noun or the verb sense."
+  },
+  {
+    "entry": "gravitation",
+    "add": [
+      "gravitational force"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/gravitation",
+    "note": "Gravitational force names the same force that pulls objects with mass toward one another."
+  },
+  {
+    "entry": "relativity",
+    "add": [
+      "Einstein's theory of relativity",
+      "relativity theory"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/relativity",
+    "note": "Both phrases name the same physical theory linking space, time, and motion; retain them as searchable concept forms."
+  },
+  {
+    "entry": "cauterization",
+    "add": [
+      "cauterisation"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/cauterization",
+    "note": "Cauterisation is the British spelling of the same medical procedure; keep both spellings searchable."
+  },
+  {
+    "entry": "repeal",
+    "add": [
+      "annul",
+      "lift",
+      "overturn",
+      "rescind"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/repeal",
+    "note": "These verbs match formally cancelling a law or removing it from force; lift is used for a ban or restriction."
+  },
+  {
+    "entry": "coup-d-etat",
+    "add": [
+      "putsch"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/coup-d-etat",
+    "note": "Putsch is a synonym for a sudden, unlawful seizure or attempted seizure of state power."
+  },
+  {
+    "entry": "shingles",
+    "add": [
+      "zoster"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/shingles",
+    "note": "Zoster is the medical name for shingles caused by varicella-zoster virus."
+  },
+  {
+    "entry": "face-value",
+    "add": [
+      "par value"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/face-value",
+    "note": "In finance, par value is the nominal value printed on a security or financial instrument, matching this sense of face value."
+  },
+  {
+    "entry": "detention",
+    "add": [
+      "detainment"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/detention",
+    "note": "Detainment is the act of keeping someone in custody or preventing them from leaving, matching detention."
+  },
+  {
+    "entry": "writing",
+    "add": [
+      "penning"
+    ],
+    "source": "https://www.collinsdictionary.com/dictionary/english/writing",
+    "note": "Penning is the act of forming written words; it is kept as a searchable form of the same writing activity."
   }
 ]

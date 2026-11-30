@@ -3,10 +3,12 @@
     "entry": "acontecer",
     "add": [
       "ocurrir",
-      "acaecer"
+      "acaecer",
+      "llegar a ocurrir",
+      "llegar a pasar"
     ],
     "source": "https://dle.rae.es/acontecer",
-    "note": "DLE lists ocurrir among the synonyms and affines for the intransitive verb sense. El DLE incluye acaecer entre los sinónimos y afines de acontecer."
+    "note": "DLE lists ocurrir among the synonyms and affines for the intransitive verb sense. El DLE incluye acaecer entre los sinónimos y afines de acontecer. These phrases express the same event sense as pasar algo; they provide search access to the concept without adding separate entries. MCR synset 00339934-v."
   },
   {
     "entry": "altitud",
@@ -68,10 +70,11 @@
   {
     "entry": "opositor",
     "add": [
-      "oponente"
+      "oponente",
+      "contrario"
     ],
     "source": "https://dle.rae.es/opositor",
-    "note": "The DLE lists oponente for the sense of a person who opposes another."
+    "note": "The DLE lists oponente for the sense of a person who opposes another. La definición identifica a quien se enfrenta a otra persona o sostiene ideas opuestas; contrario comparte ese sentido personal. Candidata MCR synset 09773245-n."
   },
   {
     "entry": "atribucion",
@@ -135,10 +138,11 @@
   {
     "entry": "vulnerar",
     "add": [
-      "violar"
+      "violar",
+      "romper"
     ],
     "source": "https://dle.rae.es/vulnerar",
-    "note": "The DLE lists violar for the sense of transgressing a law or precept."
+    "note": "The DLE lists violar for the sense of transgressing a law or precept. Romper se añade solo para el sentido de incumplir o transgredir una ley, norma o derecho. MCR synset jurídico."
   },
   {
     "entry": "acaecer",
@@ -146,35 +150,42 @@
       "acontecer",
       "pasar",
       "llegar a ocurrir",
-      "llegar a pasar"
+      "llegar a pasar",
+      "sobrevenir",
+      "tener lugar"
     ],
     "source": "https://dle.rae.es/acaecer ; https://dle.rae.es/acaecer",
-    "note": "The DLE includes acontecer among the equivalents for the sense of suceder. El DLE da pasar como sinónimo de acaecer en el sentido actual de suceder, que coincide con la ficha. En el sentido de suceder, las expresiones llegar a ocurrir y llegar a pasar describen el mismo hecho de que algo acontezca."
+    "note": "The DLE includes acontecer among the equivalents for the sense of suceder. El DLE da pasar como sinónimo de acaecer en el sentido actual de suceder, que coincide con la ficha. En el sentido de suceder, las expresiones llegar a ocurrir y llegar a pasar describen el mismo hecho de que algo acontezca. Both words name something happening or taking place; sobrevenir is especially apt for the unexpected event allowed by this definition. MCR synset 00339934-v."
   },
   {
     "entry": "amonestar",
     "add": [
       "regañar",
-      "llamar la atención"
+      "llamar la atención",
+      "echar una reprimenda",
+      "increpar",
+      "reprochar"
     ],
     "source": "https://dle.rae.es/amonestar",
-    "note": "The DLE lists regañar for the sense of warning or reprimanding someone. Llamar la atención expresa el sentido de advertir o reprender que recoge la ficha."
+    "note": "The DLE lists regañar for the sense of warning or reprimanding someone. Llamar la atención expresa el sentido de advertir o reprender que recoge la ficha. These are verbal acts of admonishing or reprimanding, matching the conduct-correction sense. MCR synset 00824767-v."
   },
   {
     "entry": "apelativo",
     "add": [
-      "mote"
+      "mote",
+      "remoquete"
     ],
     "source": "https://dle.rae.es/apelativo",
-    "note": "The DLE lists mote for the noun sense of a nickname or appellation."
+    "note": "The DLE lists mote for the noun sense of a nickname or appellation. Remoquete is a nickname or sobriquet, matching the noun sense of apelativo. MCR synset for nickname."
   },
   {
     "entry": "anhelar",
     "add": [
-      "desear"
+      "desear",
+      "desear ardientemente"
     ],
     "source": "https://dle.rae.es/anhelar",
-    "note": "The DLE lists desear for the sense of strongly wanting something."
+    "note": "The DLE lists desear for the sense of strongly wanting something. A direct paraphrase of desear algo intensamente; MCR synset 01828405-v."
   },
   {
     "entry": "enlace",
@@ -229,10 +240,15 @@
   {
     "entry": "increpar",
     "add": [
-      "echar una reprimenda"
+      "echar una reprimenda",
+      "censurar",
+      "llamar la atención",
+      "poner verde",
+      "regañar",
+      "reprochar"
     ],
     "source": "https://dle.rae.es/increpar",
-    "note": "La ficha define increpar como reprender con dureza y severidad; echar una reprimenda expresa esa misma acción en forma fraseológica."
+    "note": "La ficha define increpar como reprender con dureza y severidad; echar una reprimenda expresa esa misma acción en forma fraseológica. Estas expresiones comparten el sentido de reprender o censurar con dureza; poner verde se conserva marcado por su registro coloquial. MCR synset de reprimenda. Reprochar comparte el sentido de expresar una censura o reprensión dura. MCR synset de reprimenda."
   },
   {
     "entry": "embarazar",
@@ -261,10 +277,11 @@
   {
     "entry": "malsano",
     "add": [
-      "no saludable"
+      "no saludable",
+      "poco saludable"
     ],
     "source": "https://dle.rae.es/malsano",
-    "note": "La definición del DLE, que perjudica la salud, coincide con no saludable en esta acepción adjetiva."
+    "note": "La definición del DLE, que perjudica la salud, coincide con no saludable en esta acepción adjetiva. Poco saludable expresa que algo perjudica la salud, como define malsano."
   },
   {
     "entry": "acontecer",
@@ -322,10 +339,11 @@
       "impuesto",
       "tributo",
       "canon",
-      "gabela"
+      "gabela",
+      "imposición"
     ],
     "source": "https://dle.rae.es/gravamen",
-    "note": "El DLE enumera impuesto, tributo y canon como sinónimos de gravamen en la acepción de carga tributaria ligada a una propiedad o estado. El DLE enumera gabela entre los sinónimos de gravamen en el sentido de tributo ligado a una propiedad o estado."
+    "note": "El DLE enumera impuesto, tributo y canon como sinónimos de gravamen en la acepción de carga tributaria ligada a una propiedad o estado. El DLE enumera gabela entre los sinónimos de gravamen en el sentido de tributo ligado a una propiedad o estado. Se conserva para el sentido de carga tributaria: la imposición puede designar el tributo o carga que recae sobre un bien. Candidata MCR synset 13308999-n."
   },
   {
     "entry": "nucleo",
@@ -355,10 +373,11 @@
     "entry": "emplazamiento",
     "add": [
       "sitio",
-      "posición"
+      "posición",
+      "localización"
     ],
     "source": "https://dle.rae.es/emplazamiento",
-    "note": "En la acepción de lugar donde se sitúa algo, sitio y posición expresan la misma localización que recoge la ficha."
+    "note": "En la acepción de lugar donde se sitúa algo, sitio y posición expresan la misma localización que recoge la ficha. Se añade para el sentido de lugar donde algo está situado, que coincide con el sentido espacial incluido en la ficha; no para el sentido jurídico de citación. MCR synset de ubicación."
   },
   {
     "entry": "contravencion",
@@ -493,10 +512,11 @@
     "add": [
       "casta",
       "línea de descendencia",
-      "línea de sangre"
+      "línea de sangre",
+      "pedigrí"
     ],
     "source": "https://dle.rae.es/abolengo",
-    "note": "El DLE lista casta entre los sinónimos de abolengo; línea de descendencia y línea de sangre expresan el mismo linaje."
+    "note": "El DLE lista casta entre los sinónimos de abolengo; línea de descendencia y línea de sangre expresan el mismo linaje. Pedigrí can name a person’s ancestry or lineage and matches the hereditary sense of abolengo. MCR synset 08101937-n."
   },
   {
     "entry": "abrasar",
@@ -2295,5 +2315,329 @@
     ],
     "source": "https://dle.rae.es/implicar",
     "note": "Afectar e influir pueden expresar tener efecto en algo o alguien."
+  },
+  {
+    "entry": "prescripcion",
+    "add": [
+      "regla"
+    ],
+    "source": "https://dle.rae.es/prescripci%C3%B3n",
+    "note": "La definición de esta ficha es «Norma, orden o indicación que establece lo que debe hacerse»; regla comparte ese sentido normativo. Candidata MCR synset 06652242-n."
+  },
+  {
+    "entry": "impugnar",
+    "add": [
+      "disputar"
+    ],
+    "source": "https://dle.rae.es/impugnar",
+    "note": "En esta ficha, impugnar es cuestionar formalmente una decisión, un dato o una prueba; disputar comparte ese sentido de cuestionar. Candidata MCR synset 00869126-v."
+  },
+  {
+    "entry": "jurisdiccion",
+    "add": [
+      "atribución"
+    ],
+    "source": "https://dle.rae.es/jurisdicci%C3%B3n",
+    "note": "La ficha usa jurisdicción como autoridad para gobernar o decidir; atribución nombra la facultad conferida para decidir sobre esos asuntos. Candidata MCR synset 14515633-n."
+  },
+  {
+    "entry": "pignoracion",
+    "add": [
+      "prenda"
+    ],
+    "source": "https://dle.rae.es/pignoraci%C3%B3n",
+    "note": "Prenda se añade solo con el sentido jurídico de bien entregado como garantía de una deuda, que coincide con la definición de pignoración. Candidata MCR synset 13350875-n."
+  },
+  {
+    "entry": "analisis",
+    "add": [
+      "escrutinio"
+    ],
+    "source": "https://dle.rae.es/an%C3%A1lisis",
+    "note": "Escrutinio se añade para el sentido de examen minucioso; no se extiende al uso médico de la ficha. MCR synset de examen."
+  },
+  {
+    "entry": "mutacion",
+    "add": [
+      "modificación"
+    ],
+    "source": "https://dle.rae.es/mutaci%C3%B3n",
+    "note": "La definición describe un cambio o alteración; modificación expresa ese mismo cambio. MCR synset de cambio."
+  },
+  {
+    "entry": "suposicion",
+    "add": [
+      "especulación"
+    ],
+    "source": "https://dle.rae.es/suposici%C3%B3n",
+    "note": "En el sentido de idea provisional admitida como posible, especulación y conjetura designan una hipótesis no confirmada. MCR synset de conjetura."
+  },
+  {
+    "entry": "agravar",
+    "add": [
+      "exacerbar"
+    ],
+    "source": "https://dle.rae.es/agravar",
+    "note": "Exacerbar matches the sense of making a situation or condition more severe; it is not applied to the separate sense of increasing a tax or weight. MCR synset 00208210-v."
+  },
+  {
+    "entry": "ansiar",
+    "add": [
+      "desear ardientemente"
+    ],
+    "source": "https://dle.rae.es/ansiar",
+    "note": "Direct equivalent of desear algo con intensidad; MCR synset for intense desire."
+  },
+  {
+    "entry": "ataner",
+    "add": [
+      "referirse",
+      "tratarse"
+    ],
+    "source": "https://dle.rae.es/ata%C3%B1er",
+    "note": "Referirse a algo y tratarse de algo expresan el asunto al que algo incumbe; se añaden para este sentido de atañer. MCR synset 02676054-v."
+  },
+  {
+    "entry": "atascar",
+    "add": [
+      "tapar"
+    ],
+    "source": "https://dle.rae.es/atascar",
+    "note": "Tapar se añade para el sentido de obstruir un conducto o espacio, no para quedar detenido o impedir el avance de una explicación. MCR synset 01479333-v."
+  },
+  {
+    "entry": "ataviar",
+    "add": [
+      "atildar",
+      "componer"
+    ],
+    "source": "https://dle.rae.es/ataviar",
+    "note": "Ambos verbos comparten el sentido de arreglar o adornar a una persona. MCR synset 00293977-v."
+  },
+  {
+    "entry": "atenuar",
+    "add": [
+      "menguar"
+    ],
+    "source": "https://dle.rae.es/atenuar",
+    "note": "Menguar coincide con el sentido de volverse menos intenso o reducirse. MCR synset 00232956-v."
+  },
+  {
+    "entry": "atosigar",
+    "add": [
+      "asediar",
+      "fastidiar",
+      "molestar repetidamente"
+    ],
+    "source": "https://dle.rae.es/atosigar",
+    "note": "Asediar comparte el sentido de apremiar o molestar insistentemente; MCR synset 01789514-v. Ambas formas expresan molestar o causar disgusto de manera insistente, sentido incluido en la ficha. MCR synset 01789514-v."
+  },
+  {
+    "entry": "atusar",
+    "add": [
+      "arreglarse el pelo",
+      "peinar con estilo"
+    ],
+    "source": "https://dle.rae.es/atusar",
+    "note": "Estas frases describen el sentido de alisar o arreglar el cabello, uno de los usos explícitos de atusar. MCR synset 00038849-v."
+  },
+  {
+    "entry": "austeridad",
+    "add": [
+      "templanza"
+    ],
+    "source": "https://dle.rae.es/austeridad",
+    "note": "Templanza coincide con la sobriedad y moderación que definen la cualidad de austero. MCR synset 04893358-n."
+  },
+  {
+    "entry": "aventurar",
+    "add": [
+      "aventurarse",
+      "correr un riesgo",
+      "poner en peligro"
+    ],
+    "source": "https://dle.rae.es/aventurar",
+    "note": "La propia ficha marca el uso pronominal aventurarse para emprender una acción incierta o arriesgada; se añade para que la búsqueda llegue al mismo concepto. MCR synset 02544348-v. Ambas expresiones nombran arriesgar o exponer algo o a alguien a un peligro, según la definición de la ficha. MCR synset 02544348-v."
+  },
+  {
+    "entry": "bacin",
+    "add": [
+      "bacinica"
+    ],
+    "source": "https://dle.rae.es/bac%C3%ADn",
+    "note": "Bacinica comparte con bacín el sentido de recipiente u orinal; DLE la remite a bacinilla. MCR synset 03004275-n."
+  },
+  {
+    "entry": "chabacaneria",
+    "add": [
+      "horterada",
+      "mal gusto",
+      "zafiedad"
+    ],
+    "source": "https://dle.rae.es/chabacaner%C3%ADa",
+    "note": "Horterada y zafiedad coinciden con la falta de gusto o vulgaridad; mal gusto es la paráfrasis directa de ese sentido. MCR synset 04818700-n."
+  },
+  {
+    "entry": "chaparron",
+    "add": [
+      "ducha"
+    ],
+    "source": "https://dle.rae.es/chaparr%C3%B3n",
+    "note": "Ducha se añade únicamente para el sentido meteorológico de lluvia intensa y breve, no para el sentido de abundancia."
+  },
+  {
+    "entry": "encoger",
+    "add": [
+      "contraer"
+    ],
+    "source": "https://dle.rae.es/encoger",
+    "note": "Contraer coincide con hacer que algo se vuelva más pequeño. MCR synset 00243900-v."
+  },
+  {
+    "entry": "encomio",
+    "add": [
+      "panegírico"
+    ],
+    "source": "https://dle.rae.es/encomio",
+    "note": "Panegírico es un elogio solemne o muy entusiasta, coincidente con la definición de encomio. MCR synset de alabanza."
+  },
+  {
+    "entry": "incentivar",
+    "add": [
+      "alentar",
+      "animar"
+    ],
+    "source": "https://dle.rae.es/incentivar",
+    "note": "Alentar y animar comparten el sentido de estimular para que algo aumente o mejore. MCR synset de estímulo."
+  },
+  {
+    "entry": "incontable",
+    "add": [
+      "innumerable"
+    ],
+    "source": "https://dle.rae.es/incontable",
+    "note": "Innumerable coincide con la acepción de algo tan numeroso que no se puede contar o calcular. MCR synset de cantidad incalculable."
+  },
+  {
+    "entry": "infructifero",
+    "add": [
+      "improductivo"
+    ],
+    "source": "https://dle.rae.es/infruct%C3%ADfero",
+    "note": "Improductivo expresa que algo no da fruto o no alcanza el resultado buscado."
+  },
+  {
+    "entry": "infructuoso",
+    "add": [
+      "estéril",
+      "improductivo"
+    ],
+    "source": "https://dle.rae.es/infructuoso",
+    "note": "Estéril e improductivo coinciden con algo que no produce el resultado deseado."
+  },
+  {
+    "entry": "infundio",
+    "add": [
+      "bola",
+      "mentira",
+      "trola"
+    ],
+    "source": "https://dle.rae.es/infundio",
+    "note": "La RAE define infundio como mentira, patraña o noticia falsa tendenciosa; bola y trola son equivalentes coloquiales en ese sentido."
+  },
+  {
+    "entry": "instaurar",
+    "add": [
+      "constituir"
+    ],
+    "source": "https://dle.rae.es/instaurar",
+    "note": "Constituir comparte el sentido de establecer oficialmente una institución, sistema o norma. MCR synset de establecer."
+  },
+  {
+    "entry": "intrincado",
+    "add": [
+      "complicado"
+    ],
+    "source": "https://dle.rae.es/intrincado",
+    "note": "Complicado expresa que algo es difícil de entender o resolver, igual que intrincado."
+  },
+  {
+    "entry": "irreflexivo",
+    "add": [
+      "impremeditado",
+      "no meditado"
+    ],
+    "source": "https://dle.rae.es/irreflexivo",
+    "note": "Ambas formas expresan actuar o decidir sin pensar de antemano; MCR synset de acción precipitada."
+  },
+  {
+    "entry": "jactarse",
+    "add": [
+      "fachendear",
+      "farolear",
+      "gloriarse",
+      "ufanarse",
+      "vanagloriarse"
+    ],
+    "source": "https://dle.rae.es/jactarse",
+    "note": "La RAE recoge estas formas para presumir o hacer ostentación de los propios méritos. Fachendear y farolear son coloquiales; conservar esa marca de uso al mostrar la ficha."
+  },
+  {
+    "entry": "lactar",
+    "add": [
+      "dar de mamar"
+    ],
+    "source": "https://dle.rae.es/lactar",
+    "note": "Dar de mamar es la paráfrasis directa de lactar."
+  },
+  {
+    "entry": "languetear",
+    "add": [
+      "dar langüetazos"
+    ],
+    "source": "https://dle.rae.es/lang%C3%BCetear",
+    "note": "Dar langüetazos es la acción de pasar la lengua repetidamente sobre algo, coincidente con la definición."
+  },
+  {
+    "entry": "licito",
+    "add": [
+      "legítimo"
+    ],
+    "source": "https://dle.rae.es/l%C3%ADcito",
+    "note": "Legítimo coincide con lo permitido por la ley o justo y razonable."
+  },
+  {
+    "entry": "majar",
+    "add": [
+      "aplastar",
+      "moler"
+    ],
+    "source": "https://dle.rae.es/majar",
+    "note": "Aplastar y moler expresan reducir algo a golpes o triturarlo, como indica la definición de majar."
+  },
+  {
+    "entry": "malentender",
+    "add": [
+      "confundir",
+      "malinterpretar"
+    ],
+    "source": "https://dle.rae.es/malentender",
+    "note": "Confundir y malinterpretar comparten el sentido de entender algo de forma equivocada."
+  },
+  {
+    "entry": "malgastador",
+    "add": [
+      "dilapidador"
+    ],
+    "source": "https://dle.rae.es/malgastador",
+    "note": "Dilapidador nombra a quien gasta dinero o recursos sin cuidado, igual que malgastador."
+  },
+  {
+    "entry": "malinterpretar",
+    "add": [
+      "confundir"
+    ],
+    "source": "https://dle.rae.es/malinterpretar",
+    "note": "Confundir puede significar interpretar equivocadamente algo, coincidente con malinterpretar."
   }
 ]
