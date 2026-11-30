@@ -8213,5 +8213,25 @@
     "entry": "round3525-asp-viper",
     "candidate": "Vipera aspis",
     "reason": "La ficha de destino está excluida editorialmente y no se publica en el índice."
+  },
+  {
+    "entry": "round3524-ask-require",
+    "candidate": "involve",
+    "reason": "La ficha de destino está excluida editorialmente y no se publica en el índice."
+  },
+  {
+    "entry": "round3524-ask-require",
+    "candidate": "necessitate",
+    "reason": "La ficha de destino está excluida editorialmente y no se publica en el índice."
+  },
+  {
+    "entry": "round3524-ask-require",
+    "candidate": "need",
+    "reason": "La ficha de destino está excluida editorialmente y no se publica en el índice."
+  },
+  {
+    "entry": "round3524-ask-require",
+    "candidate": "take",
+    "reason": "La ficha de destino está excluida editorialmente y no se publica en el índice."
   }
 ]

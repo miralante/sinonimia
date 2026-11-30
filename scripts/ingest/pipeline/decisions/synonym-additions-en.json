@@ -28571,12 +28571,7 @@
   },
   {
     "entry": "round3524-ask-require",
-    "add": [
-      "involve",
-      "necessitate",
-      "need",
-      "take"
-    ],
+    "add": [],
     "source": "candidate-review",
     "note": "Equivalent variant confirmed against the target sense."
   },
