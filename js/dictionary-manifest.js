@@ -12,9 +12,9 @@
  */
 window.SINONIMIA_DICTIONARY_SHARDS = {
   es: [
-    { file: "js/data.es.js", src: "js/data.es.js?v=f125243a25" },
+    { file: "js/data.es.js", src: "js/data.es.js?v=d2a7460a34" },
     { file: "js/data.es.2.js", src: "js/data.es.2.js?v=eda5656c29" },
-    { file: "js/data.es.2b.js", src: "js/data.es.2b.js?v=a9f077a06b" },
+    { file: "js/data.es.2b.js", src: "js/data.es.2b.js?v=0cb2bbc5d5" },
     { file: "js/data.es.3.js", src: "js/data.es.3.js?v=33161f2e6e" },
     { file: "js/data.es.4.js", src: "js/data.es.4.js?v=fc7638b6ad" },
     { file: "js/data.es.5.js", src: "js/data.es.5.js?v=6a9f87b40d" },

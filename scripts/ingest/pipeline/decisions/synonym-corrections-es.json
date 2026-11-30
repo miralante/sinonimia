@@ -5161,7 +5161,18 @@
       ]
     }
   },
-  {"entry":"brujulear","remove":[],"set":{"definition":"Averiguar algo por indicios o buscar cómo lograrlo. También, andar sin rumbo o hacer negocios turbios en Nicaragua.","synonyms":["buscar pistas","buscar cómo lograr algo","vagar"]}},
+  {
+    "entry": "brujulear",
+    "remove": [],
+    "set": {
+      "definition": "Averiguar algo por indicios o buscar cómo lograrlo. También, andar sin rumbo o hacer negocios turbios en Nicaragua.",
+      "synonyms": [
+        "buscar pistas",
+        "buscar cómo lograr algo",
+        "vagar"
+      ]
+    }
+  },
   {
     "entry": "brulote",
     "remove": [],
@@ -9891,7 +9902,25 @@
       ]
     }
   },
-  {"entry":"culear","remove":[],"set":{"definition":"Mover las nalgas; dicho de un vehículo, moverse de atrás al girar. En Argentina, Chile y Colombia, tener relaciones sexuales; es vulgar.","synonyms":["mover las nalgas","tener relaciones sexuales"],"example":{"word":"culear","text":"En Chile, contaron que la pareja culeó."},"exampleSynonym":{"word":"tener relaciones sexuales","text":"En Chile, contaron que la pareja tuvo relaciones sexuales."}}},
+  {
+    "entry": "culear",
+    "remove": [],
+    "set": {
+      "definition": "Mover las nalgas; dicho de un vehículo, moverse de atrás al girar. En Argentina, Chile y Colombia, tener relaciones sexuales; es vulgar.",
+      "synonyms": [
+        "mover las nalgas",
+        "tener relaciones sexuales"
+      ],
+      "example": {
+        "word": "culear",
+        "text": "En Chile, contaron que la pareja culeó."
+      },
+      "exampleSynonym": {
+        "word": "tener relaciones sexuales",
+        "text": "En Chile, contaron que la pareja tuvo relaciones sexuales."
+      }
+    }
+  },
   {
     "entry": "curaduria",
     "remove": [],
@@ -93709,7 +93738,6 @@
     "set": {
       "definition": "Herramienta puntiaguda que sirve para perforar o coser cuero.",
       "synonyms": [
-        "alesna",
         "punzón de zapatero"
       ],
       "example": {
@@ -93717,8 +93745,8 @@
         "text": "El zapatero usó una lezna para perforar el cuero."
       },
       "exampleSynonym": {
-        "word": "alesna",
-        "text": "El zapatero usó una alesna para perforar el cuero."
+        "word": "punzón de zapatero",
+        "text": "El zapatero usó un punzón de zapatero para perforar el cuero."
       },
       "translation": {
         "en": "awl"

@@ -197044,11 +197044,12 @@
   },
   {
     "entry": "inquire",
-    "remove": [],
+    "remove": [
+      "ask"
+    ],
     "set": {
       "definition": "To ask for information; also, to investigate a question or matter.",
       "synonyms": [
-        "ask",
         "question",
         "investigate",
         "look into"
@@ -197056,10 +197057,6 @@
       "example": {
         "word": "inquire",
         "text": "She called to inquire about the schedule."
-      },
-      "exampleSynonym": {
-        "word": "ask",
-        "text": "She called to ask about the schedule."
       }
     }
   },
@@ -270246,6 +270243,24 @@
     "entry": "round2800-peripatetic-philosopher",
     "remove": [
       "Aristotelian"
+    ]
+  },
+  {
+    "entry": "request",
+    "remove": [
+      "ask for"
+    ]
+  },
+  {
+    "entry": "inquire-ask",
+    "remove": [
+      "ask"
+    ]
+  },
+  {
+    "entry": "round3274-wish-request",
+    "remove": [
+      "ask"
     ]
   }
 ]
