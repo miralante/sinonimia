@@ -3395,11 +3395,6 @@
     "reason": "Juzgar mal es evaluar incorrectamente, no necesariamente interpretar o entender algo mal."
   },
   {
-    "entry": "malgastador",
-    "candidate": "dilapidador",
-    "reason": "Dilapidador ya se acepta como equivalencia de malgastador; esta exclusión no se aplica."
-  },
-  {
     "entry": "malhechor",
     "candidate": "transgresor",
     "reason": "Transgresor puede incumplir una regla sin cometer un delito; malhechor es quien comete delitos."
@@ -3408,5 +3403,1740 @@
     "entry": "aldabada",
     "candidate": "aldabazo",
     "reason": "«Aldabazo» se excluye como voz poco usada y redundante frente a «aldabonazo»; no debe seguir ofreciéndose como sinónimo de «aldabada»."
+  },
+  {
+    "entry": "malinterpretar",
+    "candidate": "equivocar",
+    "reason": "Equivocar(se) es cometer o inducir a error; no expresa necesariamente interpretar algo de forma incorrecta."
+  },
+  {
+    "entry": "malinterpretar",
+    "candidate": "juzgar mal",
+    "reason": "Juzgar mal es evaluar incorrectamente; malinterpretar es interpretar incorrectamente, por lo que difieren en uso."
+  },
+  {
+    "entry": "manar",
+    "candidate": "hincharse",
+    "reason": "Hincharse es aumentar de volumen; no significa que un líquido brote o salga desde dentro."
+  },
+  {
+    "entry": "mascullar",
+    "candidate": "musitar",
+    "reason": "Musitar es hablar en voz baja; no implica hablar entre dientes ni pronunciar de modo ininteligible."
+  },
+  {
+    "entry": "mengua",
+    "candidate": "aminoración",
+    "reason": "Forma rara y menos útil para el usuario; no se incorpora frente a la forma habitual disminución."
+  },
+  {
+    "entry": "mengua",
+    "candidate": "baja",
+    "reason": "Baja tiene varios usos y solo se aproxima en contextos de disminución; el DLE señala como equivalentes directos disminución y rebaja."
+  },
+  {
+    "entry": "mengua",
+    "candidate": "caída",
+    "reason": "Caída puede ser un descenso o pérdida concreta, pero no equivale de forma general a mengua."
+  },
+  {
+    "entry": "mengua",
+    "candidate": "descenso",
+    "reason": "Descenso expresa movimiento hacia abajo o reducción en ciertos valores; no cubre todos los sentidos de mengua."
+  },
+  {
+    "entry": "menguar",
+    "candidate": "atenuar",
+    "reason": "Atenuar significa reducir intensidad o fuerza y es normalmente transitivo; no equivale al sentido general intransitivo de hacerse menor."
+  },
+  {
+    "entry": "mentar",
+    "candidate": "advertir",
+    "reason": "Advertir significa avisar o hacer notar; no equivale a nombrar o mencionar."
+  },
+  {
+    "entry": "mentar",
+    "candidate": "referir",
+    "reason": "Referir suele significar relatar o remitir; no expresa el sentido general de nombrar o mencionar."
+  },
+  {
+    "entry": "moderar",
+    "candidate": "castigar",
+    "reason": "Castigar es imponer una pena; no significa reducir la intensidad ni evitar excesos."
+  },
+  {
+    "entry": "moderar",
+    "candidate": "corregir",
+    "reason": "Corregir es enmendar o reprender; no equivale al sentido de reducir intensidad o exceso."
+  },
+  {
+    "entry": "mojigateria",
+    "candidate": "pedantería",
+    "reason": "Pedantería es exhibir conocimientos o corrección, no aparentar una rectitud moral o religiosa excesiva."
+  },
+  {
+    "entry": "molienda",
+    "candidate": "pulverización",
+    "reason": "Pulverizar reduce a polvo; molienda también puede triturar o moler sin llegar a ese grado."
+  },
+  {
+    "entry": "mondar",
+    "candidate": "rebajar",
+    "reason": "Rebajar es disminuir o quitar una parte; no significa quitar específicamente la piel o partes sobrantes como mondar."
+  },
+  {
+    "entry": "neonato",
+    "candidate": "ninyo recien nacido",
+    "reason": "La cadena de origen no es una forma española correcta; se registra aparte la frase normalizada “niño recién nacido”."
+  },
+  {
+    "entry": "nutriente",
+    "candidate": "alimento",
+    "reason": "Un alimento puede contener nutrientes, pero no es por ello una sustancia nutriente en sí."
+  },
+  {
+    "entry": "nutriente",
+    "candidate": "comida",
+    "reason": "La comida es el conjunto de alimentos; no equivale a una sustancia nutriente específica."
+  },
+  {
+    "entry": "nutriente",
+    "candidate": "sustento",
+    "reason": "Sustento es aquello que mantiene o alimenta en general; es más amplio que una sustancia nutriente."
+  },
+  {
+    "entry": "obispado",
+    "candidate": "diócesi",
+    "reason": "La forma está truncada o mal formada; se incorpora la grafía correcta “diócesis” como término equivalente."
+  },
+  {
+    "entry": "obispado",
+    "candidate": "episcopado",
+    "reason": "Episcopado designa principalmente la dignidad o el conjunto de obispos, no el territorio de una diócesis."
+  },
+  {
+    "entry": "obviar",
+    "candidate": "alejar",
+    "reason": "Alejar es llevar algo a distancia, no evitar un obstáculo en el sentido de obviar."
+  },
+  {
+    "entry": "obviar",
+    "candidate": "atajar",
+    "reason": "Atajar es detener o cortar el curso de algo; no equivale a evitar o sortear un inconveniente."
+  },
+  {
+    "entry": "obviar",
+    "candidate": "capear",
+    "reason": "Capear significa hacer frente o sortear una situación adversa en usos específicos; no es equivalente general de obviar."
+  },
+  {
+    "entry": "obviar",
+    "candidate": "desviar",
+    "reason": "Desviar es cambiar la dirección de algo; no significa necesariamente evitar un obstáculo."
+  },
+  {
+    "entry": "obviar",
+    "candidate": "detener",
+    "reason": "Detener es parar algo, no evitarlo o apartarlo para continuar."
+  },
+  {
+    "entry": "obviar",
+    "candidate": "prohibir",
+    "reason": "Prohibir es impedir mediante una norma, con sentido distinto de obviar."
+  },
+  {
+    "entry": "ofuscar",
+    "candidate": "ensombrecer",
+    "reason": "Ensombrecer es oscurecer o hacer sombra; no coincide con confundir las ideas o turbar la vista en el sentido recogido en la ficha."
+  },
+  {
+    "entry": "oportunismo",
+    "candidate": "interés propio",
+    "reason": "El interés propio es un motivo o beneficio personal; el oportunismo es la actitud de aprovechar circunstancias para obtenerlo."
+  },
+  {
+    "entry": "pampa",
+    "candidate": "pradera",
+    "reason": "Una pradera es un tipo amplio de terreno herbáceo; pampa designa una llanura extensa sudamericana sin árboles, por lo que conserva su referencia geográfica y ecológica."
+  },
+  {
+    "entry": "pelotera",
+    "candidate": "choque",
+    "reason": "Choque puede ser un conflicto, pero también una colisión; no es equivalente inequívoco de riña o discusión ruidosa."
+  },
+  {
+    "entry": "pelotera",
+    "candidate": "encontrón",
+    "reason": "Encontrón suele ser un encuentro brusco o un desacuerdo puntual, no una riña o discusión entre varias personas."
+  },
+  {
+    "entry": "pelotera",
+    "candidate": "palabras",
+    "reason": "Palabras alude a un intercambio verbal, pero no implica la riña o contienda ruidosa que define pelotera."
+  },
+  {
+    "entry": "pelotera",
+    "candidate": "roce",
+    "reason": "Roce suele ser una discrepancia leve o fricción, más débil que una pelotera."
+  },
+  {
+    "entry": "pendenciero",
+    "candidate": "alborotador",
+    "reason": "Alborotador es quien causa agitación o desorden; no implica necesariamente propensión a riñas."
+  },
+  {
+    "entry": "pervertir",
+    "candidate": "desmoralizar",
+    "reason": "El verbo tiene un sentido propio —desalentar, degradar, violar lo sagrado o subvertir— que no equivale en general a corromper costumbres, ideas o comportamiento."
+  },
+  {
+    "entry": "pervertir",
+    "candidate": "envilecer",
+    "reason": "El verbo tiene un sentido propio —desalentar, degradar, violar lo sagrado o subvertir— que no equivale en general a corromper costumbres, ideas o comportamiento."
+  },
+  {
+    "entry": "pervertir",
+    "candidate": "profanar",
+    "reason": "El verbo tiene un sentido propio —desalentar, degradar, violar lo sagrado o subvertir— que no equivale en general a corromper costumbres, ideas o comportamiento."
+  },
+  {
+    "entry": "pervertir",
+    "candidate": "subvertir",
+    "reason": "El verbo tiene un sentido propio —desalentar, degradar, violar lo sagrado o subvertir— que no equivale en general a corromper costumbres, ideas o comportamiento."
+  },
+  {
+    "entry": "peto",
+    "candidate": "égida",
+    "reason": "Égida significa protección o amparo figurado, no una prenda que cubre el pecho."
+  },
+  {
+    "entry": "peto",
+    "candidate": "patrocinio",
+    "reason": "Patrocinio es apoyo o financiación, no una prenda o parte de prenda."
+  },
+  {
+    "entry": "peto",
+    "candidate": "plastrón",
+    "reason": "Plastrón es una pieza protectora especializada; no equivale en general a cualquier prenda o parte que cubre el pecho."
+  },
+  {
+    "entry": "polucionar",
+    "candidate": "ensuciar",
+    "reason": "Ensuciar es hacer sucio en general; polucionar es contaminar con sustancias nocivas, sobre todo el medioambiente."
+  },
+  {
+    "entry": "pormenor",
+    "candidate": "punto",
+    "reason": "Punto puede significar asunto o aspecto, pero no expresa necesariamente el detalle pequeño y concreto de pormenor."
+  },
+  {
+    "entry": "prenar",
+    "candidate": "fertilizar",
+    "reason": "Fertilizar es aportar o producir fertilidad y puede referirse a procesos biológicos o técnicos; no equivale en el uso común a hacer concebir a una hembra."
+  },
+  {
+    "entry": "presuponer",
+    "candidate": "comportar",
+    "reason": "Comportar o implicar significa llevar consigo una consecuencia; presuponer es dar algo por cierto antes de comprobarlo."
+  },
+  {
+    "entry": "presuponer",
+    "candidate": "implicar",
+    "reason": "Implicar es incluir o suponer como consecuencia, no dar por cierto sin comprobar."
+  },
+  {
+    "entry": "proferir",
+    "candidate": "verbalizar",
+    "reason": "Verbalizar es expresar con palabras, pero no implica proferir en voz alta."
+  },
+  {
+    "entry": "pugna",
+    "candidate": "cara a cara",
+    "reason": "Cara a cara significa frente a frente, no pelea o enfrentamiento en sí."
+  },
+  {
+    "entry": "pugna",
+    "candidate": "encuentro",
+    "reason": "Encuentro puede ser una reunión o coincidencia sin pelea ni enfrentamiento."
+  },
+  {
+    "entry": "raer",
+    "candidate": "arañar",
+    "reason": "Arañar es hacer arañazos; no equivale al sentido de raspar con instrumento para quitar pelos o sustancias adheridas."
+  },
+  {
+    "entry": "raer",
+    "candidate": "rascar",
+    "reason": "Rascar puede aliviar picor o frotar una superficie, pero no necesariamente raspar para quitar material adherido."
+  },
+  {
+    "entry": "rechinar",
+    "candidate": "crepitar",
+    "reason": "Crepitar es un sonido seco o repetido, como el de una llama; no necesariamente se produce por rozamiento como rechinar."
+  },
+  {
+    "entry": "recodo",
+    "candidate": "giro",
+    "reason": "Giro puede ser cualquier cambio de dirección, no necesariamente la curva pronunciada de un camino o río."
+  },
+  {
+    "entry": "referendo",
+    "candidate": "consulta",
+    "reason": "Una consulta puede recabar opiniones sin someter una decisión a votación directa de la ciudadanía."
+  },
+  {
+    "entry": "refrigerar",
+    "candidate": "congelar",
+    "reason": "Congelar es llevar algo al punto de congelación; refrigerar es enfriarlo sin que necesariamente se congele."
+  },
+  {
+    "entry": "refrigerar",
+    "candidate": "refrescar",
+    "reason": "Refrescar puede enfriar por cualquier medio y también significa aliviar o renovar; no coincide con el uso técnico de refrigerar con aparato."
+  },
+  {
+    "entry": "remozar",
+    "candidate": "reformar",
+    "reason": "Reformar cambia o modifica algo; no significa necesariamente darle un aspecto más nuevo o moderno."
+  },
+  {
+    "entry": "remozar",
+    "candidate": "restaurar",
+    "reason": "Restaurar devuelve algo a su estado anterior; remozar le da un aspecto más nuevo o moderno."
+  },
+  {
+    "entry": "reprochable",
+    "candidate": "incriminable",
+    "reason": "Incriminable significa que puede ser acusado o implicado en un delito, no que merezca crítica."
+  },
+  {
+    "entry": "reprochable",
+    "candidate": "recriminable",
+    "reason": "Recriminable se refiere a reprochar o responder con reproches, no a merecer censura."
+  },
+  {
+    "entry": "resplandecer",
+    "candidate": "relumbrar",
+    "reason": "Relumbrar suele indicar brillo intenso o deslumbrante; es más específico que brillar o emitir luz."
+  },
+  {
+    "entry": "salvedad",
+    "candidate": "calificación",
+    "reason": "Calificación expresa una matización en algunos contextos, pero no equivale de forma general a una aclaración que limita lo dicho."
+  },
+  {
+    "entry": "salvedad",
+    "candidate": "discreción",
+    "reason": "Discreción es prudencia o reserva en el actuar, no una aclaración que matiza lo dicho."
+  },
+  {
+    "entry": "salvedad",
+    "candidate": "prudencia",
+    "reason": "Prudencia es cautela al actuar, no una aclaración o excepción."
+  },
+  {
+    "entry": "salvedad",
+    "candidate": "requisito",
+    "reason": "Un requisito es una condición necesaria, no una salvedad."
+  },
+  {
+    "entry": "sazonador",
+    "candidate": "relish",
+    "reason": "Relish es un condimento o salsa específica, no una mezcla de condimentos en general."
+  },
+  {
+    "entry": "sempiterno",
+    "candidate": "imperecedero",
+    "reason": "Imperecedero es aquello que no perece; no equivale exactamente a una duración eterna o interminable."
+  },
+  {
+    "entry": "sempiterno",
+    "candidate": "perdurable",
+    "reason": "Perdurable significa duradero, sin implicar que dure para siempre."
+  },
+  {
+    "entry": "sesgo",
+    "candidate": "asimetría estadística",
+    "reason": "La asimetría estadística es una propiedad de una distribución de datos, no una inclinación espacial."
+  },
+  {
+    "entry": "sesgo",
+    "candidate": "soslayo",
+    "reason": "Soslayo suele funcionar como adverbio o indicar oblicuidad lateral, no como nombre general de la dirección inclinada."
+  },
+  {
+    "entry": "sosiego",
+    "candidate": "ataraxia",
+    "reason": "Ataraxia es un término filosófico especializado y menos usual que calma o tranquilidad."
+  },
+  {
+    "entry": "sucesivo",
+    "candidate": "futuro",
+    "reason": "Futuro indica posterioridad temporal; sucesivo alude a una cosa que viene después en un orden."
+  },
+  {
+    "entry": "suplicante",
+    "candidate": "orante",
+    "reason": "Orante es quien ora o reza; suplicante es quien ruega con insistencia, no necesariamente en sentido religioso."
+  },
+  {
+    "entry": "suspicacia",
+    "candidate": "cautela",
+    "reason": "Cautela es prudencia para evitar riesgos, no tendencia a desconfiar de intenciones ajenas."
+  },
+  {
+    "entry": "suspicacia",
+    "candidate": "incredulidad",
+    "reason": "Incredulidad es falta de creencia o aceptación; no implica desconfianza sobre intenciones."
+  },
+  {
+    "entry": "talante",
+    "candidate": "temperamento",
+    "reason": "Temperamento suele ser una disposición habitual o innata, no la actitud ante una situación concreta."
+  },
+  {
+    "entry": "tedio",
+    "candidate": "desgana",
+    "reason": "Desgana es falta de ganas, no aburrimiento profundo."
+  },
+  {
+    "entry": "tedio",
+    "candidate": "desinterés",
+    "reason": "Desinterés es falta de interés y puede ser causa del tedio, pero no el estado de aburrimiento mismo."
+  },
+  {
+    "entry": "tedio",
+    "candidate": "pesadez",
+    "reason": "Pesadez puede describir algo tedioso, no necesariamente la experiencia de aburrimiento."
+  },
+  {
+    "entry": "vanagloriarse",
+    "candidate": "bravear",
+    "reason": "Bravear puede significar alardear o amenazar con valentía; tiene un matiz distinto de presumir de las propias cualidades."
+  },
+  {
+    "entry": "vanagloriarse",
+    "candidate": "dragonear",
+    "reason": "Dragonear es una forma rara y no equivale de manera usual a jactarse o presumir."
+  },
+  {
+    "entry": "vanagloriarse",
+    "candidate": "gallardear",
+    "reason": "Gallardear es poco usual y suele referirse a mostrar gallardía o valentía, no a presumir en general."
+  },
+  {
+    "entry": "vanagloriarse",
+    "candidate": "ostentar",
+    "reason": "Ostentar es exhibir algo públicamente, sin implicar necesariamente vanagloria."
+  },
+  {
+    "entry": "yermo",
+    "candidate": "infructuoso",
+    "reason": "Infructuoso se aplica sobre todo a esfuerzos o acciones sin resultado; no a la ausencia de cultivos o vegetación."
+  },
+  {
+    "entry": "acudir",
+    "candidate": "proceder",
+    "reason": "Proceder puede significar tener origen o actuar de una manera, no presentarse o ir a un lugar."
+  },
+  {
+    "entry": "ajustar",
+    "candidate": "corresponder",
+    "reason": "Corresponder es coincidir o guardar relación con algo; no expresa ajustar físicamente para que encaje."
+  },
+  {
+    "entry": "alemana",
+    "candidate": "salsa alemana",
+    "reason": "La alemana descrita es una danza histórica; una salsa alemana es una figura o forma de baile distinta."
+  },
+  {
+    "entry": "angustia",
+    "candidate": "trastorno de ansiedad",
+    "reason": "Un trastorno de ansiedad es una condición clínica, no una emoción de angustia."
+  },
+  {
+    "entry": "cliche",
+    "candidate": "perogrullada",
+    "reason": "Una perogrullada es una afirmación obvia, aunque no se repita; cliché exige repetición excesiva."
+  },
+  {
+    "entry": "cliche",
+    "candidate": "trivialidad",
+    "reason": "Una trivialidad es algo sin importancia, no necesariamente una frase o idea repetida."
+  },
+  {
+    "entry": "encajar",
+    "candidate": "corresponder",
+    "reason": "Corresponder es guardar relación o coincidir; no significa meter una cosa dentro de otra para que quede firme."
+  },
+  {
+    "entry": "encantar",
+    "candidate": "embelezar",
+    "reason": "La forma del candidato no es la grafía estándar española; se incorpora la forma correcta embelesar."
+  },
+  {
+    "entry": "encantar",
+    "candidate": "raptar",
+    "reason": "Raptar significa secuestrar; el sentido metafórico de arrebatar los sentidos no es el uso general de encantar."
+  },
+  {
+    "entry": "encantar",
+    "candidate": "transportar",
+    "reason": "Transportar solo se aproxima en usos literarios de éxtasis; no es equivalente general de gustar mucho."
+  },
+  {
+    "entry": "vilipendiar",
+    "candidate": "suplicar",
+    "reason": "Suplicar significa rogar o pedir con insistencia; no significa despreciar o humillar."
+  },
+  {
+    "entry": "encender",
+    "candidate": "calentar",
+    "reason": "Calentar es aumentar la temperatura; no equivale a hacer que algo empiece a arder o poner un aparato en marcha."
+  },
+  {
+    "entry": "encender",
+    "candidate": "determinar el sexo",
+    "reason": "Determinar el sexo no corresponde a ninguno de los sentidos definidos de encender; la sugerencia es espuria."
+  },
+  {
+    "entry": "incalculable",
+    "candidate": "infinto",
+    "reason": "La cadena está mal escrita y, aunque se corrigiera a infinito, no sería equivalente general de algo que no puede calcularse con precisión."
+  },
+  {
+    "entry": "inconsciente",
+    "candidate": "ignorante",
+    "reason": "Ignorante es quien carece de conocimiento; inconsciente aquí es quien no advierte algo o sus consecuencias."
+  },
+  {
+    "entry": "incredulidad",
+    "candidate": "cautela",
+    "reason": "Estas voces expresan prudencia o desconfianza hacia alguien, mientras que incredulidad es dificultad para creer una afirmación."
+  },
+  {
+    "entry": "incredulidad",
+    "candidate": "recelo",
+    "reason": "Estas voces expresan prudencia o desconfianza hacia alguien, mientras que incredulidad es dificultad para creer una afirmación."
+  },
+  {
+    "entry": "incredulidad",
+    "candidate": "sospecha",
+    "reason": "Estas voces expresan prudencia o desconfianza hacia alguien, mientras que incredulidad es dificultad para creer una afirmación."
+  },
+  {
+    "entry": "incredulidad",
+    "candidate": "suspicacia",
+    "reason": "Estas voces expresan prudencia o desconfianza hacia alguien, mientras que incredulidad es dificultad para creer una afirmación."
+  },
+  {
+    "entry": "incriminar",
+    "candidate": "culpar",
+    "reason": "Culpar es atribuir responsabilidad en general; incriminar es acusar de un delito, con alcance jurídico más específico."
+  },
+  {
+    "entry": "indiferente",
+    "candidate": "impertérrito",
+    "reason": "Impertérrito significa que no se intimida o perturba; no equivale a no mostrar interés o preocupación."
+  },
+  {
+    "entry": "indiferente",
+    "candidate": "inalterado",
+    "reason": "Inalterado significa que no ha cambiado, no que carezca de interés o preocupación."
+  },
+  {
+    "entry": "indirecta",
+    "candidate": "soplo",
+    "reason": "Soplo suele ser una confidencia o información secreta, no un comentario indirecto."
+  },
+  {
+    "entry": "inepto",
+    "candidate": "chapucero",
+    "reason": "Chapucero es quien trabaja sin cuidado o con mala calidad; no siempre carece de capacidad."
+  },
+  {
+    "entry": "inepto",
+    "candidate": "desatinado",
+    "reason": "Desatinado es desacertado o imprudente, no necesariamente poco hábil."
+  },
+  {
+    "entry": "inepto",
+    "candidate": "patoso",
+    "reason": "Patoso suele referirse a torpeza física, no a falta general de capacidad."
+  },
+  {
+    "entry": "inepto",
+    "candidate": "tapagujeros",
+    "reason": "Tapagujeros es quien cubre una vacante o sustituye a alguien, no una persona inepta."
+  },
+  {
+    "entry": "inepto",
+    "candidate": "tropezador",
+    "reason": "Tropezador alude a quien tropieza, no a quien tiene poca habilidad en general."
+  },
+  {
+    "entry": "influir",
+    "candidate": "comprometer",
+    "reason": "Comprometer significa implicar, poner en riesgo o asumir una obligación, no producir un efecto en algo."
+  },
+  {
+    "entry": "influir",
+    "candidate": "implicar",
+    "reason": "Implicar significa incluir o suponer algo, no influir en ello."
+  },
+  {
+    "entry": "intelectual",
+    "candidate": "racional",
+    "reason": "Racional se refiere a la razón o a actuar con lógica; intelectual se refiere al pensamiento y al intelecto."
+  },
+  {
+    "entry": "intercambio",
+    "candidate": "retorno",
+    "reason": "Retorno es volver o devolver algo, no un intercambio recíproco en general."
+  },
+  {
+    "entry": "invitar",
+    "candidate": "requerir",
+    "reason": "Requerir puede imponer o exigir algo; invitar es pedir participación sin exigirla."
+  },
+  {
+    "entry": "juerga",
+    "candidate": "alborozo",
+    "reason": "Alborozo es un estado de alegría, no una fiesta o celebración."
+  },
+  {
+    "entry": "juntar",
+    "candidate": "asociar",
+    "reason": "Asociar es relacionar conceptos o unir grupos; no equivale siempre a juntar físicamente cosas."
+  },
+  {
+    "entry": "ladrar",
+    "candidate": "gañir",
+    "reason": "Gañir es emitir un gemido o chillido, especialmente por dolor; ladrar es el sonido propio del perro."
+  },
+  {
+    "entry": "machacar",
+    "candidate": "aplastar(se)",
+    "reason": "La ficha ya incluye aplastar; la forma con paréntesis no es una variante léxica distinta y no se añade literalmente."
+  },
+  {
+    "entry": "machacar",
+    "candidate": "magullar(se)",
+    "reason": "Magullar significa causar un moretón o lesión, no aplastar o romper en trozos."
+  },
+  {
+    "entry": "machacar",
+    "candidate": "moler",
+    "reason": "Moler es triturar hasta desmenuzar o hacer polvo, una acción más específica que machacar."
+  },
+  {
+    "entry": "manipular",
+    "candidate": "empuñar",
+    "reason": "Empuñar es agarrar algo con el puño, un uso más específico que manipular."
+  },
+  {
+    "entry": "manipular",
+    "candidate": "esgrimir",
+    "reason": "Esgrimir es manejar o blandir un arma o argumento, no manipular objetos en general."
+  },
+  {
+    "entry": "memo",
+    "candidate": "imbécil",
+    "reason": "Imbécil es un insulto mucho más fuerte y peyorativo que memo."
+  },
+  {
+    "entry": "memo",
+    "candidate": "simple",
+    "reason": "Simple puede significar ingenuo o de pocas luces, con un matiz distinto y a menudo menos insultante que memo."
+  },
+  {
+    "entry": "liar",
+    "candidate": "adherir",
+    "reason": "Adherir significa pegar o unir; no equivale a atar algo con una cuerda."
+  },
+  {
+    "entry": "liar",
+    "candidate": "adherirse",
+    "reason": "Adherirse significa pegarse o incorporarse; no equivale a atar algo con una cuerda."
+  },
+  {
+    "entry": "liar",
+    "candidate": "asociarse",
+    "reason": "Asociarse significa unirse con otras personas, no atar algo."
+  },
+  {
+    "entry": "liar",
+    "candidate": "incorporarse",
+    "reason": "Incorporarse significa agregarse o unirse, no atar algo."
+  },
+  {
+    "entry": "liar",
+    "candidate": "ligarse",
+    "reason": "Ligarse en este uso significa establecer una relación o unirse, no atar algo con una cuerda."
+  },
+  {
+    "entry": "liar",
+    "candidate": "pegar",
+    "reason": "Pegar significa unir adhiriendo o golpear, no atar con una cuerda."
+  },
+  {
+    "entry": "liar",
+    "candidate": "pegarse",
+    "reason": "Pegar(se) significa adherirse o golpearse, no atar con una cuerda."
+  },
+  {
+    "entry": "liar",
+    "candidate": "unirse",
+    "reason": "Unirse significa juntarse o asociarse, no atar algo."
+  },
+  {
+    "entry": "liar",
+    "candidate": "vincular",
+    "reason": "Vincular significa relacionar o unir, no atar algo con una cuerda."
+  },
+  {
+    "entry": "menear",
+    "candidate": "agitarse",
+    "reason": "Agitarse es moverse uno mismo con inquietud; menear suele ser mover algo de un lado a otro."
+  },
+  {
+    "entry": "menear",
+    "candidate": "temblar",
+    "reason": "Temblar es vibrar involuntariamente, no mover algo de un lado a otro."
+  },
+  {
+    "entry": "misterio",
+    "candidate": "acertijo",
+    "reason": "Un acertijo es un enigma planteado como juego o pregunta; misterio designa algo inexplicable o desconocido."
+  },
+  {
+    "entry": "misterio",
+    "candidate": "adivinanza",
+    "reason": "Una adivinanza es una pregunta o pasatiempo que se resuelve; misterio tiene un sentido más amplio de hecho inexplicable."
+  },
+  {
+    "entry": "misterio",
+    "candidate": "rompecabezas",
+    "reason": "Un rompecabezas es un juego o problema que exige resolver una dificultad; no equivale a un hecho misterioso."
+  },
+  {
+    "entry": "misterioso",
+    "candidate": "secreto",
+    "reason": "Secreto significa oculto o reservado; misterioso significa inexplicable, enigmático u oscuro."
+  },
+  {
+    "entry": "modernidad",
+    "candidate": "contemporaneidad",
+    "reason": "Contemporaneidad indica coincidencia temporal; modernidad es la cualidad o condición de moderno."
+  },
+  {
+    "entry": "nobleza",
+    "candidate": "caballería",
+    "reason": "Caballería designa una institución o grupo histórico; nobleza en esta ficha expresa virtud o calidad moral."
+  },
+  {
+    "entry": "nobleza",
+    "candidate": "caballería medieval",
+    "reason": "Caballería medieval es una institución histórica, no la virtud moral llamada nobleza."
+  },
+  {
+    "entry": "orden",
+    "candidate": "sistema",
+    "reason": "Sistema es un conjunto organizado; no equivale a la disposición o secuencia expresada aquí por orden."
+  },
+  {
+    "entry": "paraiso",
+    "candidate": "cielo",
+    "reason": "El cielo es el ámbito religioso de la vida eterna; el paraíso de esta ficha alude al jardín bíblico del Edén."
+  },
+  {
+    "entry": "paraiso",
+    "candidate": "tierra prometida",
+    "reason": "La tierra prometida es el territorio prometido al pueblo de Israel, no el jardín del Edén."
+  },
+  {
+    "entry": "parir",
+    "candidate": "nacer",
+    "reason": "Nacer es venir al mundo; parir es dar a luz."
+  },
+  {
+    "entry": "parlanchin",
+    "candidate": "charlatán",
+    "reason": "Charlatán suele implicar palabrería engañosa o falta de seriedad, matiz que no contiene necesariamente parlanchín."
+  },
+  {
+    "entry": "parlanchin",
+    "candidate": "chismoso",
+    "reason": "Chismoso se refiere a quien cuenta chismes, no simplemente a quien habla mucho."
+  },
+  {
+    "entry": "parpadeo",
+    "candidate": "vacilación",
+    "reason": "Vacilación es duda o falta de decisión; no equivale al movimiento de los párpados."
+  },
+  {
+    "entry": "pauta",
+    "candidate": "fórmula",
+    "reason": "Fórmula suele ser un procedimiento o expresión fija, no una regla o modelo de guía en general."
+  },
+  {
+    "entry": "pauta",
+    "candidate": "normal",
+    "reason": "Normal es un adjetivo y no equivale como sustantivo a una regla o modelo."
+  },
+  {
+    "entry": "pericia",
+    "candidate": "destreza manual",
+    "reason": "La destreza manual es una habilidad específica; pericia puede referirse a habilidad y experiencia en cualquier ámbito."
+  },
+  {
+    "entry": "platica",
+    "candidate": "confabulación",
+    "reason": "Confabulación implica un acuerdo secreto, mientras que plática es una conversación en general."
+  },
+  {
+    "entry": "plausible",
+    "candidate": "probable",
+    "reason": "Probable expresa posibilidad o verosimilitud mayor; plausible significa que algo parece razonable o creíble."
+  },
+  {
+    "entry": "podre",
+    "candidate": "humor",
+    "reason": "Humor es un término antiguo y ambiguo para ciertos líquidos corporales; no es una equivalencia clara y actual de podre."
+  },
+  {
+    "entry": "podre",
+    "candidate": "pirulencia",
+    "reason": "Pirulencia es una voz rara y de uso muy restringido, poco útil como equivalente general de podre."
+  },
+  {
+    "entry": "podre",
+    "candidate": "secreción",
+    "reason": "Secreción es cualquier sustancia producida o expulsada por el organismo, categoría más amplia que la podre."
+  },
+  {
+    "entry": "podre",
+    "candidate": "supuración",
+    "reason": "Supuración es el proceso o resultado de producir pus, no necesariamente la materia misma."
+  },
+  {
+    "entry": "podre",
+    "candidate": "ulceración",
+    "reason": "Ulceración es la formación de una úlcera, no el pus que sale de una herida."
+  },
+  {
+    "entry": "posada",
+    "candidate": "hospedaje",
+    "reason": "Hospedaje es el alojamiento o servicio de alojamiento, no el establecimiento que lo ofrece."
+  },
+  {
+    "entry": "predica",
+    "candidate": "consejo",
+    "reason": "Un consejo es una recomendación; no equivale al discurso religioso de una prédica."
+  },
+  {
+    "entry": "predica",
+    "candidate": "reprensión",
+    "reason": "Una reprensión es una censura o reprimenda, no necesariamente un discurso religioso."
+  },
+  {
+    "entry": "presidir",
+    "candidate": "gobernar",
+    "reason": "Gobernar es dirigir o administrar una entidad en general; presidir es ocupar la posición principal en una reunión, organización o acto."
+  },
+  {
+    "entry": "presidir",
+    "candidate": "presidente",
+    "reason": "Presidente es quien preside, no el verbo presidir."
+  },
+  {
+    "entry": "pretender",
+    "candidate": "ensayar",
+    "reason": "Ensayar es practicar o probar una acción; no significa querer alcanzar algo."
+  },
+  {
+    "entry": "pretendiente",
+    "candidate": "imitador barato",
+    "reason": "Imitador barato designa una copia de baja calidad, no a quien aspira a algo."
+  },
+  {
+    "entry": "protector",
+    "candidate": "guardián",
+    "reason": "Guardián designa normalmente a una persona que protege; esta ficha define el adjetivo protector."
+  },
+  {
+    "entry": "receptor",
+    "candidate": "beneficiario",
+    "reason": "Beneficiario es quien recibe un beneficio, un sentido más restringido que receptor."
+  },
+  {
+    "entry": "receptor",
+    "candidate": "ganador",
+    "reason": "Ganador es quien vence o recibe un premio, no quien recibe cualquier mensaje, envío o beneficio."
+  },
+  {
+    "entry": "receptor",
+    "candidate": "titular",
+    "reason": "Titular es quien posee un cargo o derecho, no quien recibe algo."
+  },
+  {
+    "entry": "refriega",
+    "candidate": "batalla campal",
+    "reason": "Una batalla campal es un enfrentamiento amplio e intenso; refriega designa una pelea breve y de menor importancia."
+  },
+  {
+    "entry": "reganar",
+    "candidate": "criticar",
+    "reason": "Criticar es valorar o censurar algo, pero no necesariamente reprender a una persona."
+  },
+  {
+    "entry": "reganar",
+    "candidate": "dar una paliza",
+    "reason": "Dar una paliza es golpear físicamente; regañar consiste en reprender con palabras."
+  },
+  {
+    "entry": "reganar",
+    "candidate": "discutir",
+    "reason": "Discutir es intercambiar opiniones o disputar, no necesariamente reprender."
+  },
+  {
+    "entry": "reganar",
+    "candidate": "rechazar",
+    "reason": "Rechazar significa no aceptar, no reprender a alguien."
+  },
+  {
+    "entry": "reganar",
+    "candidate": "reprender a gritos",
+    "reason": "Regañar no requiere gritar; la expresión añade una manera específica de hacerlo."
+  },
+  {
+    "entry": "reganar",
+    "candidate": "tener unas palabras",
+    "reason": "Tener unas palabras suele implicar una discusión, no necesariamente una reprimenda."
+  },
+  {
+    "entry": "reganar",
+    "candidate": "vociferar",
+    "reason": "Vociferar es gritar con vehemencia; no equivale a reprender."
+  },
+  {
+    "entry": "regar",
+    "candidate": "atomizar",
+    "reason": "Atomizar es pulverizar un líquido en partículas finas, una forma específica de rociar y no regar en general."
+  },
+  {
+    "entry": "reparar",
+    "candidate": "atender",
+    "reason": "Atender es prestar atención o cuidar; no equivale a arreglar algo roto."
+  },
+  {
+    "entry": "rigidez",
+    "candidate": "austeridad",
+    "reason": "Austeridad se refiere a sobriedad o severidad de costumbres, no a la resistencia física a doblarse."
+  },
+  {
+    "entry": "rigidez",
+    "candidate": "inclemencia",
+    "reason": "Inclemencia es rigor o dureza de condiciones, no la dificultad de un cuerpo para cambiar de forma."
+  },
+  {
+    "entry": "rigidez",
+    "candidate": "rigor",
+    "reason": "Rigor puede significar severidad o exactitud, pero no es equivalente claro de la rigidez física definida aquí."
+  },
+  {
+    "entry": "rigidez",
+    "candidate": "rigurosidad",
+    "reason": "Rigurosidad expresa severidad o exactitud, no la propiedad física de no doblarse."
+  },
+  {
+    "entry": "rigidez",
+    "candidate": "severidad",
+    "reason": "Severidad es dureza de trato o exigencia, no resistencia física a deformarse."
+  },
+  {
+    "entry": "rival",
+    "candidate": "competición",
+    "reason": "Competición es la disputa o actividad; rival es quien compite."
+  },
+  {
+    "entry": "rival",
+    "candidate": "competidor",
+    "reason": "Competidor designa a una persona que compite; esta ficha define rival como adjetivo."
+  },
+  {
+    "entry": "rival",
+    "candidate": "contendiente",
+    "reason": "Contendiente es un sustantivo para quien disputa algo, no el adjetivo rival de esta ficha."
+  },
+  {
+    "entry": "rival",
+    "candidate": "contrincante",
+    "reason": "Contrincante designa a una persona enfrentada en una competición, no el adjetivo rival definido aquí."
+  },
+  {
+    "entry": "rudo",
+    "candidate": "brutal",
+    "reason": "Brutal implica violencia o crueldad; es más fuerte y distinto de tosco o áspero."
+  },
+  {
+    "entry": "ruina",
+    "candidate": "desolación",
+    "reason": "Desolación es un estado de abandono o tristeza; no equivale directamente a destrucción o deterioro."
+  },
+  {
+    "entry": "ruina",
+    "candidate": "tormento",
+    "reason": "Tormento es sufrimiento, no destrucción o deterioro material."
+  },
+  {
+    "entry": "sanar",
+    "candidate": "reavivar",
+    "reason": "Reavivar es dar nueva fuerza o intensidad, no devolver la salud."
+  },
+  {
+    "entry": "rigor",
+    "candidate": "austeridad",
+    "reason": "Austeridad se refiere principalmente a sobriedad o moderación, no a la severidad de una norma o trato."
+  },
+  {
+    "entry": "rigor",
+    "candidate": "inclemencia",
+    "reason": "Inclemencia se usa sobre todo para la dureza del tiempo o de las condiciones, no como equivalente general de rigor."
+  },
+  {
+    "entry": "secuestrar",
+    "candidate": "coger",
+    "reason": "Coger es demasiado amplio y no implica retener a una persona contra su voluntad."
+  },
+  {
+    "entry": "secuestrar",
+    "candidate": "pescar",
+    "reason": "Pescar puede significar atrapar, pero no implica secuestrar o retener a una persona por la fuerza."
+  },
+  {
+    "entry": "severidad",
+    "candidate": "austeridad",
+    "reason": "Austeridad significa sobriedad o moderación y no equivale necesariamente a dureza de trato o castigo."
+  },
+  {
+    "entry": "severidad",
+    "candidate": "inclemencia",
+    "reason": "Inclemencia suele referirse al rigor de las condiciones meteorológicas o ambientales."
+  },
+  {
+    "entry": "sofocar",
+    "candidate": "apagar",
+    "reason": "Apagar se refiere normalmente a extinguir una luz o fuego, no a impedir la respiración en este sentido."
+  },
+  {
+    "entry": "sofocar",
+    "candidate": "extinguir",
+    "reason": "Extinguir significa apagar o hacer desaparecer algo, no dificultar la respiración en la acepción de esta ficha."
+  },
+  {
+    "entry": "someter",
+    "candidate": "contener",
+    "reason": "Contener significa sujetar o frenar, pero no equivale a dominar o humillar a una persona o grupo."
+  },
+  {
+    "entry": "temporal",
+    "candidate": "eventual",
+    "reason": "Eventual suele significar posible o sujeto a una circunstancia; no expresa de forma clara duración limitada."
+  },
+  {
+    "entry": "tentador",
+    "candidate": "atractivo",
+    "reason": "Atractivo puede resultar agradable o interesante, pero no necesariamente incita a hacer algo."
+  },
+  {
+    "entry": "texto",
+    "candidate": "lectura",
+    "reason": "Lectura es la acción de leer o una obra destinada a leerse; no equivale al conjunto de palabras escritas definido aquí."
+  },
+  {
+    "entry": "timar",
+    "candidate": "multar",
+    "reason": "Multar es imponer una sanción económica, no quitar algo mediante engaño."
+  },
+  {
+    "entry": "timar",
+    "candidate": "victimizar",
+    "reason": "Victimizar es tratar a alguien como víctima o presentarlo así; no implica necesariamente estafarlo."
+  },
+  {
+    "entry": "tirania",
+    "candidate": "totalitarismo",
+    "reason": "Totalitarismo es un sistema político específico de control amplio del Estado; no es equivalente general de tiranía."
+  },
+  {
+    "entry": "inmortalizar",
+    "candidate": "immortalizar",
+    "reason": "Immortalizar con doble m inicial no es la grafía estándar española; se conserva la forma correcta inmortalizar."
+  },
+  {
+    "entry": "irreflexion",
+    "candidate": "irresponsabilidad",
+    "reason": "Irresponsabilidad es falta de responsabilidad, no necesariamente falta de reflexión antes de actuar."
+  },
+  {
+    "entry": "jocosidad",
+    "candidate": "alegría",
+    "reason": "Alegría es un estado de ánimo; jocosidad es la cualidad de lo gracioso o jocoso."
+  },
+  {
+    "entry": "narcotizar",
+    "candidate": "anestesiar",
+    "reason": "Anestesiar elimina o reduce la sensibilidad, a menudo con un alcance distinto al de adormecer mediante un narcótico."
+  },
+  {
+    "entry": "repipi",
+    "candidate": "sabelotodo",
+    "reason": "Sabelotodo describe a quien presume de saberlo todo, pero no necesariamente es presumido y pedante."
+  },
+  {
+    "entry": "seccionar",
+    "candidate": "parcelar",
+    "reason": "Parcelar significa dividir un terreno en parcelas, un uso más restringido que dividir algo en secciones."
+  },
+  {
+    "entry": "tonificar",
+    "candidate": "estirar",
+    "reason": "Estirar es alargar o extender, no fortalecer o dar energía al cuerpo."
+  },
+  {
+    "entry": "tonificar",
+    "candidate": "hacer ejercicio",
+    "reason": "Hacer ejercicio puede tonificar, pero es una actividad que produce el efecto, no un sinónimo de tonificar."
+  },
+  {
+    "entry": "incubar",
+    "candidate": "cubrir",
+    "reason": "Cubrir es más amplio y no implica calentar los huevos para que nazcan las crías."
+  },
+  {
+    "entry": "instituir",
+    "candidate": "plantar",
+    "reason": "Plantar significa colocar en tierra o introducir algo; no es un equivalente claro de establecer formalmente."
+  },
+  {
+    "entry": "nutrimento",
+    "candidate": "alimento",
+    "reason": "El alimento contiene o aporta nutrimentos, pero no es la sustancia nutritiva misma."
+  },
+  {
+    "entry": "nutrimento",
+    "candidate": "comida",
+    "reason": "La comida es el conjunto de alimentos o una preparación, no el nutrimento específico."
+  },
+  {
+    "entry": "oblicuidad",
+    "candidate": "asimetría estadística",
+    "reason": "La asimetría estadística es una propiedad de una distribución de datos, no una inclinación respecto de una línea recta."
+  },
+  {
+    "entry": "oblicuidad",
+    "candidate": "soslayo",
+    "reason": "Soslayo significa de lado o indirectamente; no es un sustantivo equivalente a oblicuidad."
+  },
+  {
+    "entry": "paseante",
+    "candidate": "peatón",
+    "reason": "Peatón es cualquier persona que va a pie; paseante añade que pasea, generalmente por gusto."
+  },
+  {
+    "entry": "patochada",
+    "candidate": "caída",
+    "reason": "Caída suele ser el acto de caer o un descenso; no equivale a una acción o dicho tonto."
+  },
+  {
+    "entry": "patochada",
+    "candidate": "cante",
+    "reason": "Cante puede significar una señal o algo que destaca, pero no es una equivalencia clara de patochada."
+  },
+  {
+    "entry": "patochada",
+    "candidate": "chapucería",
+    "reason": "Chapucería es un trabajo mal hecho; no toda patochada es una ejecución defectuosa."
+  },
+  {
+    "entry": "patochada",
+    "candidate": "embrollo",
+    "reason": "Embrollo es una confusión o situación complicada, no una acción o dicho tonto."
+  },
+  {
+    "entry": "patochada",
+    "candidate": "estropeo",
+    "reason": "Estropeo es deterioro o daño, no una tontería o error en general."
+  },
+  {
+    "entry": "plastron",
+    "candidate": "égida",
+    "reason": "Égida significa protección o amparo, no una prenda de vestir."
+  },
+  {
+    "entry": "plastron",
+    "candidate": "patrocinio",
+    "reason": "Patrocinio es apoyo o financiación, no una corbata o prenda."
+  },
+  {
+    "entry": "plastron",
+    "candidate": "peto",
+    "reason": "Peto es una prenda o pieza que cubre el pecho, no la corbata ancha definida en esta ficha."
+  },
+  {
+    "entry": "pocima",
+    "candidate": "brevaje",
+    "reason": "Brevaje es una grafía incorrecta; la forma estándar es brebaje."
+  },
+  {
+    "entry": "pocima",
+    "candidate": "hierba",
+    "reason": "Una hierba puede ser ingrediente de una pócima, pero no es la bebida preparada."
+  },
+  {
+    "entry": "impremeditado",
+    "candidate": "precipitado",
+    "reason": "Precipitado significa hecho con prisa o irreflexión; no equivale necesariamente a no premeditado."
+  },
+  {
+    "entry": "insincero",
+    "candidate": "deshonroso",
+    "reason": "Deshonroso significa que causa deshonra; insincero describe a quien no expresa lo que piensa o siente."
+  },
+  {
+    "entry": "jingoismo",
+    "candidate": "ultranacionalismo",
+    "reason": "Ultranacionalismo es una ideología política más amplia y específica, no un equivalente exacto del patriotismo agresivo definido aquí."
+  },
+  {
+    "entry": "orientador",
+    "candidate": "especialista",
+    "reason": "Especialista es quien domina un área concreta, pero no necesariamente aconseja o ayuda a resolver problemas."
+  },
+  {
+    "entry": "patoso",
+    "candidate": "chapucero",
+    "reason": "Chapucero describe a quien hace trabajos de forma descuidada, no necesariamente a quien es torpe."
+  },
+  {
+    "entry": "patoso",
+    "candidate": "desatinado",
+    "reason": "Desatinado significa desacertado o falto de juicio, no inhábil o desmañado."
+  },
+  {
+    "entry": "patoso",
+    "candidate": "tapagujeros",
+    "reason": "Tapagujeros designa a quien cubre una vacante o necesidad provisionalmente, no a una persona torpe."
+  },
+  {
+    "entry": "identificar-marca",
+    "candidate": "denominar",
+    "reason": "Denominar es dar un nombre, no servir como señal para reconocer a alguien o algo."
+  },
+  {
+    "entry": "identificar-marca",
+    "candidate": "describir",
+    "reason": "Describir es explicar características, no identificar mediante una señal."
+  },
+  {
+    "entry": "identificar-marca",
+    "candidate": "descubrir",
+    "reason": "Descubrir es encontrar o revelar algo, no servir como marca identificadora."
+  },
+  {
+    "entry": "identificar-marca",
+    "candidate": "nombrar",
+    "reason": "Nombrar es dar o mencionar un nombre, no funcionar como una señal de identificación."
+  },
+  {
+    "entry": "embarullar-confundir",
+    "candidate": "mezclar",
+    "reason": "Mezclar significa juntar cosas, pero no necesariamente confundir o desorientar a una persona."
+  },
+  {
+    "entry": "encender-aparato",
+    "candidate": "calentar",
+    "reason": "Calentar es aumentar la temperatura, no poner un aparato o una luz en funcionamiento."
+  },
+  {
+    "entry": "encender-aparato",
+    "candidate": "determinar el sexo",
+    "reason": "Determinar el sexo es una acepción distinta y ajena a poner un aparato en funcionamiento."
+  },
+  {
+    "entry": "encender-aparato",
+    "candidate": "excitar",
+    "reason": "Excitar significa estimular o provocar una reacción, no encender un aparato."
+  },
+  {
+    "entry": "round2375-enriquecer-improve",
+    "candidate": "arreglar",
+    "reason": "Arreglar significa reparar o corregir, no aportar valor a una obra o experiencia."
+  },
+  {
+    "entry": "round2508-espichar-die-colloquial",
+    "candidate": "asfixiarse",
+    "reason": "Asfixiarse es morir o sufrir por falta de respiración, una causa específica y no un sinónimo general de morir."
+  },
+  {
+    "entry": "round2508-espichar-die-colloquial",
+    "candidate": "quedarse",
+    "reason": "Quedarse significa permanecer; no equivale a morir."
+  },
+  {
+    "entry": "round2508-espichar-die-colloquial",
+    "candidate": "torcer la cabeza",
+    "reason": "La expresión no es una forma clara o general de decir morir y puede describir una postura física."
+  },
+  {
+    "entry": "perseguir-2",
+    "candidate": "acosar sexualmente",
+    "reason": "Acosar sexualmente es una forma específica de persecución y no un equivalente general del sentido de esta ficha."
+  },
+  {
+    "entry": "perseguir-2",
+    "candidate": "plagar",
+    "reason": "Plagar significa llenar o infestar, no buscar repetidamente a una persona."
+  },
+  {
+    "entry": "perseguir-2",
+    "candidate": "provocar",
+    "reason": "Provocar es incitar o causar una reacción, no perseguir insistentemente."
+  },
+  {
+    "entry": "perspectiva-4",
+    "candidate": "escena",
+    "reason": "Escena es un lugar o conjunto de elementos visibles, no el panorama observado desde un punto."
+  },
+  {
+    "entry": "round2829-genuino-sincere",
+    "candidate": "real",
+    "reason": "Real significa que existe o no es ficticio; genuino en esta ficha describe sinceridad al expresar sentimientos."
+  },
+  {
+    "entry": "pertinacia-2",
+    "candidate": "cabezonería",
+    "reason": "Cabezonería es obstinación de una persona, no la duración o persistencia de una cosa."
+  },
+  {
+    "entry": "pertinacia-2",
+    "candidate": "perseverancia",
+    "reason": "Perseverancia describe la constancia de una persona, no la duración de algo."
+  },
+  {
+    "entry": "pertinacia-2",
+    "candidate": "tenacidad",
+    "reason": "Tenacidad suele describir firmeza o persistencia de una persona o material, no la duración de un fenómeno."
+  },
+  {
+    "entry": "pesadez-2",
+    "candidate": "desgana",
+    "reason": "Desgana es falta de ganas, no aburrimiento o fastidio producido por algo repetitivo."
+  },
+  {
+    "entry": "pesadez-2",
+    "candidate": "desinterés",
+    "reason": "Desinterés es falta de interés, no el aburrimiento o fastidio mismo."
+  },
+  {
+    "entry": "pescar-3",
+    "candidate": "entrampar",
+    "reason": "Entrampar es poner una trampa o engañar para atrapar; es una acción distinta de agarrar rápidamente."
+  },
+  {
+    "entry": "peto-5",
+    "candidate": "égida",
+    "reason": "Égida significa protección o amparo, no la parte inferior de la coraza de una tortuga."
+  },
+  {
+    "entry": "peto-5",
+    "candidate": "patrocinio",
+    "reason": "Patrocinio es apoyo o financiación, no una parte de la anatomía de una tortuga."
+  },
+  {
+    "entry": "peto-5",
+    "candidate": "pechera",
+    "reason": "Pechera es una parte de una prenda o armadura humana, no el plastrón de una tortuga."
+  },
+  {
+    "entry": "practicar-ejercer",
+    "candidate": "llevar a cabo",
+    "reason": "Llevar a cabo significa realizar una acción concreta, no ejercer un oficio de manera habitual."
+  },
+  {
+    "entry": "presumir-2",
+    "candidate": "dragonear",
+    "reason": "Dragonear significa desempeñar o fingir un cargo o función, no hablar con orgullo de los propios logros."
+  },
+  {
+    "entry": "proliferar-2",
+    "candidate": "acaudalar",
+    "reason": "Acaudalar significa acumular riqueza o bienes, no aumentar en número."
+  },
+  {
+    "entry": "proliferar-2",
+    "candidate": "fly high",
+    "reason": "Fly high is an English expression meaning prosper or succeed, not a Spanish synonym for increasing in number."
+  },
+  {
+    "entry": "proliferar-2",
+    "candidate": "prosperar",
+    "reason": "Prosperar significa progresar o tener éxito, no necesariamente aumentar en número."
+  },
+  {
+    "entry": "proscribir-2",
+    "candidate": "desaprobar",
+    "reason": "Desaprobar es expresar una opinión desfavorable, no prohibir una costumbre o un uso."
+  },
+  {
+    "entry": "proscribir-2",
+    "candidate": "negar",
+    "reason": "Negar es no conceder o afirmar que algo no existe, no prohibirlo."
+  },
+  {
+    "entry": "proscribir-2",
+    "candidate": "rechazar",
+    "reason": "Rechazar es no aceptar algo, no prohibir una costumbre o uso."
+  },
+  {
+    "entry": "round3099-incontable-numerous",
+    "candidate": "infinto",
+    "reason": "Infinto es una errata; la forma correcta es infinito."
+  },
+  {
+    "entry": "round3128-inflamar-fire",
+    "candidate": "encender(se)",
+    "reason": "La forma entre paréntesis no es una entrada canónica; se registra la forma verbal encenderse."
+  },
+  {
+    "entry": "round3173-interes-curiosidad",
+    "candidate": "encuesta",
+    "reason": "Una encuesta es una técnica para obtener información, no curiosidad o atención por algo."
+  },
+  {
+    "entry": "round3173-interes-curiosidad",
+    "candidate": "estudio",
+    "reason": "Un estudio es una actividad de análisis; no equivale al interés o curiosidad que la motiva."
+  },
+  {
+    "entry": "round3173-interes-curiosidad",
+    "candidate": "exploración",
+    "reason": "La exploración puede ser una actividad motivada por interés, pero no es el interés mismo."
+  },
+  {
+    "entry": "round3173-interes-curiosidad",
+    "candidate": "investigación",
+    "reason": "La investigación es una actividad sistemática, no curiosidad o atención por algo."
+  },
+  {
+    "entry": "round3173-interes-beneficio",
+    "candidate": "bien",
+    "reason": "Bien puede significar una cosa útil o valiosa, pero no es una equivalencia clara de interés como ventaja o beneficio."
+  },
+  {
+    "entry": "round3260-juglar-poet",
+    "candidate": "cantante folclórico",
+    "reason": "Un cantante folclórico interpreta música tradicional, pero no necesariamente es poeta o juglar medieval."
+  },
+  {
+    "entry": "round3272-juzgar-assess",
+    "candidate": "estudiar",
+    "reason": "Estudiar es analizar o aprender algo; no equivale a formar un juicio tras valorarlo."
+  },
+  {
+    "entry": "round3278-labor-textile",
+    "candidate": "adorno",
+    "reason": "Adorno es el elemento decorativo, mientras que labor es el trabajo hecho a mano que lo produce."
+  },
+  {
+    "entry": "round3278-labor-sewing",
+    "candidate": "adorno",
+    "reason": "Adorno es un elemento decorativo; labor es el trabajo de coser o bordar que puede producirlo."
+  },
+  {
+    "entry": "round3327-legar-generations",
+    "candidate": "heredar",
+    "reason": "Heredar significa recibir algo de otra persona; legar significa transmitirlo o dejarlo a otra persona."
+  },
+  {
+    "entry": "round3354-ligero-speed",
+    "candidate": "dinámico",
+    "reason": "Dinámico significa activo o cambiante, no necesariamente rápido al moverse."
+  },
+  {
+    "entry": "round3354-ligero-speed",
+    "candidate": "enérgico",
+    "reason": "Enérgico expresa fuerza o vigor, no rapidez de movimiento."
+  },
+  {
+    "entry": "round3373-litoral-noun",
+    "candidate": "playa",
+    "reason": "Una playa es una franja concreta de costa, no la costa en general."
+  },
+  {
+    "entry": "round3442-malicia-astuteness",
+    "candidate": "capricho",
+    "reason": "Capricho es un deseo o antojo, no agudeza mental o astucia."
+  },
+  {
+    "entry": "round3464-manipular-deceive",
+    "candidate": "fingir",
+    "reason": "Fingir es aparentar o simular, no alterar datos o hechos."
+  },
+  {
+    "entry": "round3464-manipular-deceive",
+    "candidate": "hacer trampa",
+    "reason": "Hacer trampa es actuar deshonestamente para obtener ventaja, no modificar datos o hechos en general."
+  },
+  {
+    "entry": "round3508-matador-bullfighter",
+    "candidate": "maestro",
+    "reason": "Maestro es una forma de tratamiento o reconocimiento para algunos toreros, no el torero que mata al toro con la espada."
+  },
+  {
+    "entry": "round3525-mecer-liquid",
+    "candidate": "oscilar",
+    "reason": "Oscilar es moverse de un lado a otro, pero no implica agitar un líquido para mezclarlo."
+  },
+  {
+    "entry": "round3525-mecer-liquid",
+    "candidate": "tambalear",
+    "reason": "Tambalear es moverse con inestabilidad, no mezclar un líquido."
+  },
+  {
+    "entry": "notar-apuntar",
+    "candidate": "comentar",
+    "reason": "Comentar es expresar una opinión o explicación, no anotar información para recordarla."
+  },
+  {
+    "entry": "notar-apuntar",
+    "candidate": "observar",
+    "reason": "Observar es mirar o examinar, no escribir una nota para recordar algo."
+  },
+  {
+    "entry": "paraiso-2",
+    "candidate": "edén",
+    "reason": "Edén es el jardín bíblico, no el lugar celestial donde los justos gozan de la presencia de Dios."
+  },
+  {
+    "entry": "paraiso-2",
+    "candidate": "tierra prometida",
+    "reason": "La tierra prometida es un territorio prometido en la tradición bíblica, no el cielo."
+  },
+  {
+    "entry": "reganar-2",
+    "candidate": "amonestar",
+    "reason": "Amonestar es advertir o reprender, pero no necesariamente discutir con enfado."
+  },
+  {
+    "entry": "reganar-2",
+    "candidate": "censurar",
+    "reason": "Censurar es desaprobar o criticar, no discutir con alguien."
+  },
+  {
+    "entry": "reganar-2",
+    "candidate": "criticar",
+    "reason": "Criticar es valorar o censurar, pero no necesariamente discutir con enfado."
+  },
+  {
+    "entry": "reganar-2",
+    "candidate": "dar una paliza",
+    "reason": "Dar una paliza es golpear físicamente; no es discutir con alguien."
+  },
+  {
+    "entry": "reganar-2",
+    "candidate": "echar una reprimenda",
+    "reason": "Echar una reprimenda es reprender unilateralmente, no necesariamente discutir."
+  },
+  {
+    "entry": "reganar-2",
+    "candidate": "llamar la atención",
+    "reason": "Llamar la atención es advertir o reprender, pero no implica una discusión."
+  },
+  {
+    "entry": "reganar-2",
+    "candidate": "poner verde",
+    "reason": "Poner verde es criticar duramente, no necesariamente discutir con la persona."
+  },
+  {
+    "entry": "reganar-2",
+    "candidate": "rechazar",
+    "reason": "Rechazar es no aceptar algo, no discutir con alguien."
+  },
+  {
+    "entry": "reganar-2",
+    "candidate": "reconvenir",
+    "reason": "Reconvenir es reprender, pero no necesariamente discutir con enfado."
+  },
+  {
+    "entry": "reganar-2",
+    "candidate": "reprender a gritos",
+    "reason": "Regañar no requiere gritar y la expresión añade una manera específica."
+  },
+  {
+    "entry": "reganar-2",
+    "candidate": "vociferar",
+    "reason": "Vociferar es gritar con vehemencia, no discutir por sí solo."
+  },
+  {
+    "entry": "regular-2",
+    "candidate": "mediocre",
+    "reason": "Mediocre suele indicar calidad inferior o poco satisfactoria, no un nivel intermedio."
+  },
+  {
+    "entry": "round5102-surcar-lines",
+    "candidate": "arrugar",
+    "reason": "Arrugar es formar pliegues o arrugas; no equivale a hacer líneas como surcos en una superficie."
+  },
+  {
+    "entry": "subsistir-stay-alive-with-little",
+    "candidate": "existir",
+    "reason": "Existir es estar vivo o tener realidad, pero no implica seguir viviendo con pocos recursos."
+  },
+  {
+    "entry": "subsistir-stay-alive-with-little",
+    "candidate": "vivir",
+    "reason": "Vivir es demasiado general y no expresa mantenerse con pocos recursos o alimentos."
+  },
+  {
+    "entry": "transcurrir",
+    "candidate": "seguir",
+    "reason": "Seguir significa continuar, no necesariamente pasar el tiempo."
+  },
+  {
+    "entry": "zangolotear-shake-violently",
+    "candidate": "batir a golpes",
+    "reason": "Batir a golpes significa golpear repetidamente, no mover algo de forma continua y violenta."
+  },
+  {
+    "entry": "zangolotear-shake-violently",
+    "candidate": "maltratar",
+    "reason": "Maltratar significa tratar mal o causar daño; no equivale a mover algo violentamente."
+  },
+  {
+    "entry": "severidad-strict-observance-of-rules",
+    "candidate": "austeridad",
+    "reason": "Austeridad significa sobriedad o moderación, no rigor en el cumplimiento de normas."
+  },
+  {
+    "entry": "severidad-strict-observance-of-rules",
+    "candidate": "inclemencia",
+    "reason": "Inclemencia se refiere sobre todo al rigor del tiempo o de las condiciones."
+  },
+  {
+    "entry": "traspasar-pass-forward-or-enter",
+    "candidate": "ceder",
+    "reason": "Ceder significa transferir un derecho o propiedad, no pasar adelante o dirigirse a otra parte."
+  },
+  {
+    "entry": "traspasar-pass-forward-or-enter",
+    "candidate": "dar",
+    "reason": "Dar significa entregar algo a alguien, no avanzar o dirigirse a otra parte."
+  },
+  {
+    "entry": "traspasar-pass-forward-or-enter",
+    "candidate": "entregar",
+    "reason": "Entregar es poner algo en manos de alguien, no pasar adelante."
+  },
+  {
+    "entry": "chapucero-persona-que-trabaja-sin-cuidado",
+    "candidate": "desatinado",
+    "reason": "Desatinado significa desacertado o falto de juicio, no necesariamente alguien que trabaja de forma tosca."
+  },
+  {
+    "entry": "chapucero-persona-que-trabaja-sin-cuidado",
+    "candidate": "tapagujeros",
+    "reason": "Tapagujeros designa a quien cubre provisionalmente una vacante o necesidad, no a una persona chapucera."
+  },
+  {
+    "entry": "chapucero-persona-que-trabaja-sin-cuidado",
+    "candidate": "tropezador",
+    "reason": "Tropezador describe a quien tropieza, no a quien trabaja de manera descuidada."
+  },
+  {
+    "entry": "sucumbir-morir-a-causa-de-algo",
+    "candidate": "asfixiarse",
+    "reason": "Asfixiarse es morir o sufrir por falta de respiración, una causa específica y no un sinónimo general de sucumbir."
+  },
+  {
+    "entry": "sucumbir-morir-a-causa-de-algo",
+    "candidate": "quedarse",
+    "reason": "Quedarse significa permanecer y no equivale a morir."
+  },
+  {
+    "entry": "sucumbir-morir-a-causa-de-algo",
+    "candidate": "torcer la cabeza",
+    "reason": "La expresión no es una forma clara o general de decir sucumbir o morir."
+  },
+  {
+    "entry": "alifato",
+    "candidate": "alefato",
+    "reason": "«Alefato» se rechaza por ser un término especializado y poco conocido para el alfabeto hebreo; se retira también como sinónimo de «alifato»."
+  },
+  {
+    "entry": "ametalar",
+    "candidate": "alear",
+    "reason": "«Alear» se rechaza por rareza y por reunir sentidos animales y metalúrgicos poco conocidos; se retira como sinónimo de «ametalar»."
+  },
+  {
+    "entry": "soltar-free-a-person",
+    "candidate": "desbloquear",
+    "reason": "Desbloquear es quitar un bloqueo o cerrar una cerradura, no dejar libre a una persona o animal."
+  },
+  {
+    "entry": "soltar-free-a-person",
+    "candidate": "descongelar",
+    "reason": "Descongelar es quitar el hielo o devolver algo a temperatura normal, no liberar a una persona."
+  },
+  {
+    "entry": "rigurosidad-1574-3",
+    "candidate": "austeridad",
+    "reason": "Austeridad significa sobriedad o moderación, no intensidad extrema del frío."
+  },
+  {
+    "entry": "rigurosidad-1574-3",
+    "candidate": "rigidez",
+    "reason": "Rigidez es falta de flexibilidad o dureza, no intensidad de una condición meteorológica."
+  },
+  {
+    "entry": "temblar-1576-2",
+    "candidate": "batir",
+    "reason": "Batir significa golpear o agitar repetidamente, pero no es una equivalencia clara del movimiento sísmico de la tierra."
+  },
+  {
+    "entry": "topetazo-object-collision",
+    "candidate": "toque",
+    "reason": "Toque suele ser un contacto leve, mientras que topetazo implica un choque o golpe."
+  },
+  {
+    "entry": "ajustar-apretar-partes",
+    "candidate": "atar",
+    "reason": "Atar significa sujetar con nudos o ligaduras, no apretar las partes para que queden firmes."
+  },
+  {
+    "entry": "ajustar-apretar-partes",
+    "candidate": "estirar",
+    "reason": "Estirar es alargar o extender, no apretar para que las partes queden firmes."
+  },
+  {
+    "entry": "viso-forro-vestido",
+    "candidate": "guardainfante",
+    "reason": "Guardainfante es una prenda o armazón que ahueca una falda, no un forro interior."
+  },
+  {
+    "entry": "tabloide-periodico-sensacionalista",
+    "candidate": "tableta",
+    "reason": "Tableta es una pieza plana o dispositivo electrónico, no un periódico sensacionalista."
+  },
+  {
+    "entry": "severo-grave-o-intenso",
+    "candidate": "peligroso",
+    "reason": "Peligroso significa que puede causar daño, pero un problema grave no es necesariamente peligroso."
+  },
+  {
+    "entry": "severo-grave-o-intenso",
+    "candidate": "tremendo",
+    "reason": "Tremendo significa muy grande o intenso, pero no equivale de forma precisa a grave en esta acepción."
   }
 ]

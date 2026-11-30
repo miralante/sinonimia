@@ -5161,18 +5161,7 @@
       ]
     }
   },
-  {
-    "entry": "brujulear",
-    "remove": [],
-    "set": {
-      "definition": "Coloquial y poco usado: descubrir por indicios y conjeturas un suceso o negocio; buscar con diligencia por varios caminos el logro de una pretensión; andar sin rumbo fijo.",
-      "synonyms": [
-        "averiguar",
-        "buscar con diligencia",
-        "vagar"
-      ]
-    }
-  },
+  {"entry":"brujulear","remove":[],"set":{"definition":"Averiguar algo por indicios o buscar cómo lograrlo. También, andar sin rumbo o hacer negocios turbios en Nicaragua.","synonyms":["buscar pistas","buscar cómo lograr algo","vagar"]}},
   {
     "entry": "brulote",
     "remove": [],
@@ -9902,16 +9891,7 @@
       ]
     }
   },
-  {
-    "entry": "culear",
-    "remove": [],
-    "set": {
-      "definition": "Coloquial y vulgar: mover las nalgas; dicho de un vehículo, desplazarse de atrás en una curva o sobre una superficie resbaladiza.",
-      "synonyms": [
-        "mover las nalgas"
-      ]
-    }
-  },
+  {"entry":"culear","remove":[],"set":{"definition":"Mover las nalgas; dicho de un vehículo, moverse de atrás al girar. En Argentina, Chile y Colombia, tener relaciones sexuales; es vulgar.","synonyms":["mover las nalgas","tener relaciones sexuales"],"example":{"word":"culear","text":"En Chile, contaron que la pareja culeó."},"exampleSynonym":{"word":"tener relaciones sexuales","text":"En Chile, contaron que la pareja tuvo relaciones sexuales."}}},
   {
     "entry": "curaduria",
     "remove": [],
@@ -57913,17 +57893,17 @@
     "entry": "hipotermia",
     "remove": [],
     "set": {
-      "definition": "Descenso peligroso de la temperatura corporal.",
+      "definition": "Temperatura del cuerpo mucho más baja de lo normal.",
       "synonyms": [
-        "temperatura corporal muy baja"
+        "bajada grave de la temperatura del cuerpo"
       ],
       "example": {
         "word": "hipotermia",
-        "text": "La hipotermia requiere atención urgente."
+        "text": "Una hipotermia grave requiere atención urgente."
       },
       "exampleSynonym": {
-        "word": "temperatura corporal muy baja",
-        "text": "La temperatura corporal muy baja requiere atención urgente."
+        "word": "bajada grave de la temperatura del cuerpo",
+        "text": "Una bajada grave de la temperatura del cuerpo requiere atención urgente."
       }
     }
   },
@@ -57931,17 +57911,17 @@
     "entry": "hipotiroideo",
     "remove": [],
     "set": {
-      "definition": "Persona cuya glándula tiroides produce pocas hormonas.",
+      "definition": "Persona cuya tiroides produce pocas hormonas.",
       "synonyms": [
-        "persona con hipotiroidismo"
+        "persona con la tiroides poco activa"
       ],
       "example": {
         "word": "hipotiroideo",
-        "text": "El hipotiroideo necesita controles médicos."
+        "text": "Luis es hipotiroideo y se hace análisis cada año."
       },
       "exampleSynonym": {
-        "word": "persona con hipotiroidismo",
-        "text": "La persona con hipotiroidismo necesita controles médicos."
+        "word": "persona con la tiroides poco activa",
+        "text": "Luis es una persona con la tiroides poco activa y se hace análisis cada año."
       },
       "translation": {
         "en": "hypothyroid-person"
@@ -57957,8 +57937,8 @@
         "text": "La histoquímica detectó proteínas en la muestra de tejido."
       },
       "exampleSynonym": {
-        "word": "química de los tejidos",
-        "text": "La química de los tejidos detectó proteínas en la muestra."
+        "word": "análisis químico de los tejidos",
+        "text": "El análisis químico de los tejidos detectó proteínas en la muestra."
       }
     }
   },
@@ -57998,8 +57978,7 @@
     "remove": [],
     "set": {
       "synonyms": [
-        "hojas caídas",
-        "Frasca"
+        "hojas caídas"
       ]
     }
   },
@@ -58494,7 +58473,7 @@
     "entry": "hornillo",
     "remove": [],
     "set": {
-      "definition": "Cocina pequeña y portátil que funciona con gas o electricidad.",
+      "definition": "Utensilio pequeño y portátil para cocinar o calentar alimentos.",
       "synonyms": [
         "cocina portátil"
       ],
@@ -271566,7 +271545,7 @@
       ],
       "example": {
         "word": "hipoteca a tipo fijo",
-        "text": "Marta eligió una hipoteca fija para pagar igual cada mes."
+        "text": "Marta eligió una hipoteca a tipo fijo para pagar igual cada mes."
       },
       "exampleSynonym": {
         "word": "préstamo con la misma cuota cada mes",
@@ -271627,5 +271606,93 @@
         "text": "El médico dijo que Luis tenía la presión de la sangre baja."
       }
     }
+  },
+  {
+    "entry": "hipotiroidismo",
+    "remove": [],
+    "set": {
+      "exampleSynonym": {
+        "word": "la tiroides produce pocas hormonas",
+        "text": "El médico explicó que la tiroides produce pocas hormonas."
+      }
+    }
+  },
+  {
+    "entry": "hipotenusa",
+    "remove": [],
+    "set": {
+      "exampleSynonym": {
+        "word": "lado más largo del triángulo",
+        "text": "El lado más largo del triángulo queda frente al ángulo de 90 grados."
+      }
+    }
+  },
+  {
+    "entry": "hirsuto",
+    "remove": [],
+    "set": {
+      "exampleSynonym": {
+        "word": "con el pelo duro y desordenado",
+        "text": "El animal, con el pelo duro y desordenado, parecía hirsuto."
+      }
+    }
+  },
+  {
+    "entry": "histamina",
+    "remove": [],
+    "set": {
+      "exampleSynonym": {
+        "word": "sustancia que interviene en alergias",
+        "text": "La histamina es una sustancia que interviene en alergias."
+      }
+    }
+  },
+  {
+    "entry": "hipovitaminosis",
+    "remove": [],
+    "set": {
+      "exampleSynonym": {
+        "word": "falta de vitaminas",
+        "text": "El análisis confirmó una falta de vitaminas."
+      }
+    }
+  },
+  {
+    "entry": "hipotonia",
+    "remove": [],
+    "set": {
+      "exampleSynonym": {
+        "word": "músculos más flojos de lo normal",
+        "text": "Ana tenía los músculos más flojos de lo normal en las piernas."
+      }
+    }
+  },
+  {
+    "entry": "round3006-hipoteca-loan",
+    "remove": [],
+    "set": {
+      "exampleSynonym": {
+        "word": "préstamo para comprar una casa",
+        "text": "La familia pidió un préstamo para comprar una casa."
+      }
+    }
+  },
+  {
+    "entry": "alifato",
+    "remove": [
+      "alefato"
+    ]
+  },
+  {
+    "entry": "ametalar",
+    "remove": [
+      "alear"
+    ]
+  },
+  {
+    "entry": "chalar",
+    "remove": [
+      "alelar"
+    ]
   }
 ]

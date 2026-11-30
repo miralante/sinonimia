@@ -6214,11 +6214,12 @@
   },
   {
     "entry": "aesthetic",
-    "remove": [],
+    "remove": [
+      "artistic"
+    ],
     "set": {
       "definition": "Relating to art, beauty, or good taste.",
       "synonyms": [
-        "artistic",
         "beauty-related",
         "tasteful"
       ],
@@ -59021,12 +59022,13 @@
   },
   {
     "entry": "cultural",
-    "remove": [],
+    "remove": [
+      "artistic"
+    ],
     "set": {
       "definition": "Relating to a group's ideas, arts, customs, or way of life.",
       "synonyms": [
         "social",
-        "artistic",
         "civilizational"
       ],
       "example": {

@@ -6,7 +6,7 @@
 
 La revisión cubre las entradas activas en español e inglés del runtime. Se comprueba cada ficha en contexto: definición, sinónimos y ejemplo. Se aplican [los criterios de lectura fácil en español](spec.md#31-lectura-fácil) y [los criterios en inglés](../en/spec.md#design-principle-easy-read-language).
 
-Un barrido automático de frases largas, definiciones extensas y fórmulas metalingüísticas ayuda a encontrar candidatas. El barrido actual de definiciones que contienen «coloquial» encuentra 162 entradas ES activas; son candidatas, no errores confirmados. No cuenta como revisión: cada cambio o exclusión requiere una decisión editorial por ID. Las exclusiones nuevas se anotan con el motivo y la evidencia en `scripts/ingest/pipeline/decisions/editorial-exclusions-<idioma>.json`.
+Un barrido automático de frases largas, definiciones extensas y fórmulas metalingüísticas ayuda a encontrar candidatas. El barrido actual encuentra 149 definiciones ES activas que contienen «coloquial»; son candidatas, no errores confirmados. No cuenta como revisión: cada cambio o exclusión requiere una decisión editorial por ID. Las exclusiones nuevas se anotan con el motivo y la evidencia en `scripts/ingest/pipeline/decisions/editorial-exclusions-<idioma>.json`.
 
 ## Lote 1
 
@@ -5587,10 +5587,162 @@ Las ocho fichas estaban activas y no constaban como excluidas editorialmente. Se
 
 Las tres fichas estaban activas en el runtime. Se revisaron definición, sinónimos y ejemplos. No se añadieron exclusiones.
 
+## Lote 509
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `hipotenusa` | Se explica por su posición frente al ángulo de 90 grados y se comprueba que el ejemplo aclara el mismo rasgo. [DLE](https://dle.rae.es/hipotenusa) |
+| ES | `hipotermia` | Se describe directamente la temperatura corporal baja y se conserva la urgencia solo en el ejemplo de hipotermia grave. [DLE](https://dle.rae.es/hipotermia) |
+| ES | `hipotermico` | Se mantiene el sentido de una persona con temperatura corporal baja, separado del nombre de la afección. [DLE](https://dle.rae.es/hipot%C3%A9rmico), [MedlinePlus](https://medlineplus.gov/spanish/ency/article/000038.htm) |
+| ES | `hipotesis` | Se cambia la explicación metalingüística por una idea posible que se comprueba con datos. [DLE](https://dle.rae.es/hip%C3%B3tesis) |
+| ES | `hipotiroideo` | Se explica el sentido referido a una persona con una tiroides poco activa. [DLE](https://dle.rae.es/hipotiroideo) |
+| ES | `round3007-hipotiroideo-adjective` | Se conserva por separado el uso adjetivo y se explica con palabras comunes. [DLE](https://dle.rae.es/hipotiroideo) |
+| ES | `hipotiroidismo` | Se explica qué produce la tiroides y se mantiene separado del adjetivo y de la persona afectada. [DLE](https://dle.rae.es/hipotiroidismo) |
+| ES | `hipotonia` | Se explica el tono muscular bajo con la frase común «más flojos de lo normal». [DLE](https://dle.rae.es/hipoton%C3%ADa) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
+## Lote 510
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `hipotonico` | Se explica el tono muscular con «músculos flojos» y se alinean el sinónimo y el ejemplo. [DLE](https://dle.rae.es/hipoton%C3%ADa) |
+| ES | `hipovitaminosis` | Se cambian «organismo» y «deficiencia» por «cuerpo» y «falta», más comunes. [DLE](https://dle.rae.es/hipovitaminosis) |
+| ES | `hipoxia` | Se expresa la falta de oxígeno con palabras comunes y se conserva el ejemplo causal. [DLE](https://dle.rae.es/hipoxia) |
+| ES | `hirsuto` | Se quita «abundante», que no corresponde a este sentido, y se explica el pelo duro y desordenado. [DLE](https://dle.rae.es/hirsuto) |
+| ES | `hispanico` | Se explica Hispania como el antiguo nombre romano de la península ibérica. [DLE](https://dle.rae.es/hisp%C3%A1nico) |
+| ES | `hispanidad` | Se conserva la explicación directa de los pueblos y las culturas que comparten la lengua española. [DLE](https://dle.rae.es/hispanidad) |
+| ES | `hispanohablante` | Se conserva «Que habla español», una definición directa y breve; el ejemplo y los sinónimos se refieren a personas que hablan español. [DLE](https://dle.rae.es/hispanohablante) |
+| ES | `histamina` | Se divide la explicación en dos frases breves para conservar su función en las alergias y como mensajera en el cerebro. [DLE](https://dle.rae.es/histamina), [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK27927/) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
+## Lote 511
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `histocompatibilidad` | Se explica la compatibilidad de tejidos por lo que permite en un trasplante y se alinea el ejemplo. [DLE](https://dle.rae.es/histocompatibilidad) |
+| ES | `histograma` | Se conserva la explicación breve del gráfico y se comprueba que el ejemplo muestra cómo se usa. [DLE](https://dle.rae.es/histograma) |
+| ES | `histologia` | Se conserva la definición breve del estudio de los tejidos y su ejemplo. [DLE](https://dle.rae.es/histolog%C3%ADa) |
+| ES | `histologico` | Se elimina la repetición de «histología» y se usa «estudio de los tejidos»; se alinea el ejemplo. [DLE](https://dle.rae.es/histol%C3%B3gico) |
+| ES | `histona` | Se sustituye «proteína», demasiado general, por una frase que describe su relación con el ADN. [DLE](https://dle.rae.es/histona) |
+| ES | `histoquimica` | Se acorta la definición a un estudio de las sustancias químicas de los tejidos y se alinea el ejemplo. [DLE](https://dle.rae.es/histoqu%C3%ADmico) |
+| ES | `historia-clinica-electronica` | Se conserva el tipo de registro y se quitan detalles sobre datos y privacidad que no hacen falta para explicar el término. [Ministerio de Sanidad](https://www.sanidad.gob.es/areas/saludDigital/historiaClinicaSNS/tratDatos.htm) |
+| ES | `historial-crediticio` | Se explica como registro de créditos y pagos, sin limitarlo solo a préstamos. [Banco de España](https://clientebancario.bde.es/pcb/es/blog/que-pasa-cuando-pides-un-prestamo.html) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
+## Lote 512
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `historial-de-navegacion` | Se conserva la definición como lista de páginas visitadas y se comprueba su uso al borrar datos del navegador. [Ayuda de Firefox](https://support.mozilla.org/es/kb/limpiar-el-historial-de-navegacion-busquedas-y-des) |
+| ES | `historial-medico` | Se conserva la lista breve de datos de salud y tratamientos anteriores. [MedlinePlus](https://medlineplus.gov/personalhealthrecords.html) |
+| ES | `historiar` | Se cambia la explicación abstracta por la acción directa de contar la historia de alguien o algo. [DLE](https://dle.rae.es/historiar) |
+| ES | `historicidad` | Se explica directamente que algo haya ocurrido de verdad, en lugar de usar «cualidad de». [DLE](https://dle.rae.es/historicidad) |
+| ES | `historicismo` | Se conserva la explicación sencilla de las ideas y los hechos según su época. [DLE](https://dle.rae.es/historicismo) |
+| ES | `historieta` | Se conserva la explicación breve del relato con dibujos, acorde con el ejemplo y el sinónimo. [DLE](https://dle.rae.es/historieta) |
+| ES | `historiografia` | Se explica con palabras comunes como estudio de cómo se cuenta y se escribe la historia. [DLE](https://dle.rae.es/historiograf%C3%ADa) |
+| ES | `histrion` | Se cambia la referencia a comedias y tragedias por «actor de teatro» y se conserva el contexto de la antigua Roma. [DLE](https://dle.rae.es/histri%C3%B3n) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
+## Lote 513
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `histrionico` | Se cambia «expresa sus ideas» por una descripción breve del habla o la actuación exagerada; se ajustan los ejemplos. [DLE: histrión](https://dle.rae.es/histri%C3%B3n), [histrionismo](https://dle.rae.es/histrionismo) |
+| ES | `hitleriano` | Se conserva la definición directa de relación con Hitler y el régimen nazi; sinónimo y ejemplo mantienen ese sentido. [DLE](https://dle.rae.es/hitleriano) |
+| ES | `hocicada` | Se limita la definición al golpe que un animal da con el hocico, de acuerdo con el ejemplo y el sentido del DLE. [DLE](https://dle.rae.es/hocicada) |
+| ES | `hocicon` | Se conserva la explicación breve del animal con el hocico grande o saliente; ejemplo y sinónimo coinciden. [DLE](https://dle.rae.es/hocic%C3%B3n) |
+| ES | `hogaza` | Se cambia «normalmente redondo» por un dato de tamaño respaldado por el DLE; se sustituye el sinónimo redundante «hogaza de pan» por «pan grande». [DLE](https://dle.rae.es/hogaza) |
+| ES | `hojalateria` | Se conserva la definición directa del taller y se comprueba su ajuste con el ejemplo y el sinónimo. [DLE](https://dle.rae.es/hojalater%C3%ADa) |
+| ES | `hojaldrado` | Se explica la masa por sus capas finas y se comprueba que el sinónimo y el ejemplo mantienen el sentido de hojaldre. [DLE: hojaldrado](https://dle.rae.es/hojaldrado), [hojaldre](https://dle.rae.es/hojaldre) |
+| ES | `hojaldrar` | Se acorta la explicación a la preparación de una masa con capas finas; el sinónimo y el ejemplo siguen ese uso. [DLE](https://dle.rae.es/hojaldrar), [hojaldre](https://dle.rae.es/hojaldre) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
+## Lote 514
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `hojarasca` | Se conserva la definición concreta y el sinónimo «hojas caídas»; se retira «frasca», voz desusada según el DLE. [DLE: hojarasca](https://dle.rae.es/hojarasca), [frasca](https://dle.rae.es/frasca) |
+| ES | `hojear` | Se conserva la explicación de pasar páginas sin leer con detalle; el ejemplo de consultar un catálogo coincide con ese uso. [DLE](https://dle.rae.es/hojear) |
+| ES | `holgado` | Se conserva el sentido de estar sin ocupación con una explicación directa y ejemplos sobre tareas pendientes. [DLE](https://dle.rae.es/holgado) |
+| ES | `holgar` | Se conserva «descansar después de un esfuerzo», respaldado por el DLE; «reposar» y el ejemplo mantienen el sentido. [DLE](https://dle.rae.es/holgar) |
+| ES | `holgazaneria` | Se conserva la explicación sencilla de la falta de ganas de trabajar; el sinónimo y el ejemplo encajan. [DLE](https://dle.rae.es/holgazaner%C3%ADa) |
+| ES | `holgura` | Se conserva la explicación del espacio que permite que algo quepa o se mueva; coincide con el ejemplo. [DLE](https://dle.rae.es/holgura) |
+| ES | `holismo` | Se conserva la idea del conjunto como algo que supera a sus partes, expresada con palabras comunes; el ejemplo la aplica a una persona. [DLE](https://dle.rae.es/holismo) |
+| ES | `holistico` | Se conserva la explicación directa de considerar algo como un conjunto y se comprueba el ejemplo de análisis del problema. [DLE](https://dle.rae.es/hol%C3%ADstico) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
+## Lote 515
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `hollar` | Se conserva la explicación directa de pisar y dejar una huella; ejemplo y sinónimo son coherentes. [DLE](https://dle.rae.es/hollar) |
+| ES | `hollejo` | Se conserva la explicación breve de la piel fina de algunos frutos y el ejemplo de la uva. [DLE](https://dle.rae.es/hollejo) |
+| ES | `holoceno` | Se conserva la descripción de la época geológica actual posterior a la última glaciación. [DLE](https://dle.rae.es/holoceno) |
+| ES | `hombrear` | Se conserva la definición del joven que quiere parecer adulto; se cambia «presumir» por «querer parecer adulto» para que el sinónimo y su ejemplo expresen el mismo sentido. [DLE](https://dle.rae.es/hombrear) |
+| ES | `homerico` | Se conserva la explicación directa sobre Homero y sus poemas; el ejemplo y el sinónimo se refieren a sus obras. [DLE](https://dle.rae.es/hom%C3%A9rico) |
+| ES | `homilia` | Se conserva la explicación sencilla de una charla religiosa y se ajustan los ejemplos para que suenen naturales. [DLE](https://dle.rae.es/homil%C3%ADa) |
+| ES | `homogeneizar` | Se conserva la explicación precisa de uniformar la composición de una mezcla, respaldada por el ejemplo del laboratorio. [DLE](https://dle.rae.es/homogeneizar) |
+| ES | `homogeneo` | Se conserva la explicación breve de las características iguales o parecidas; el sinónimo y el ejemplo mantienen el sentido. [DLE](https://dle.rae.es/homog%C3%A9neo) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
+## Lote 516
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `hondonada` | Se conserva la explicación concreta de una zona baja del terreno; el ejemplo y el sinónimo coinciden. [DLE](https://dle.rae.es/hondonada) |
+| ES | `hondura` | Se conserva la explicación de la profundidad de un hueco y el ejemplo del pozo. [DLE](https://dle.rae.es/hondura) |
+| ES | `honorabilidad` | Se conserva la explicación directa de una persona honrada y respetada; el sinónimo y el ejemplo se ajustan al sentido. [DLE](https://dle.rae.es/honorabilidad) |
+| ES | `honorifico` | Se conserva la explicación de algo que reconoce un mérito o muestra respeto; el ejemplo usa un título. [DLE](https://dle.rae.es/honor%C3%ADfico) |
+| ES | `horadable` | Se conserva la explicación de algo que puede atravesarse haciendo un agujero; el sinónimo es equivalente. [DLE](https://dle.rae.es/horadable) |
+| ES | `horadar` | Se conserva la explicación breve de agujerear algo de lado a lado; el ejemplo y el sinónimo coinciden. [DLE](https://dle.rae.es/horadar) |
+| ES | `horma` | Se conserva la explicación del molde para dar forma a un zapato; el ejemplo muestra su uso dentro del calzado. [DLE](https://dle.rae.es/horma) |
+| ES | `hornillo` | Se sustituye la lista de combustibles por la función directa del utensilio: cocinar o calentar alimentos; se mantiene el ejemplo de acampada. [DLE](https://dle.rae.es/hornillo) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
+## Lote 517
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `apalancar` | Se explican sus sentidos con frases directas y se alinea el ejemplo con el uso de una palanca. [DLE](https://dle.rae.es/apalancar) |
+| ES | `arrequive` | Se cambia «labor o guarnición» por una explicación directa; se distinguen los usos en plural. [DLE](https://dle.rae.es/arrequive) |
+| ES | `brujulear` | Se reemplaza la etiqueta metalingüística por una explicación breve; se conserva el uso nicaragüense. [DLE](https://dle.rae.es/brujulear) |
+| ES | `cacareador` | Se explica directamente el sonido y el uso referido a una persona; se alinea el ejemplo. [DLE](https://dle.rae.es/cacareador) |
+| ES | `cacareo` | Se explica el sonido de las gallinas y el uso de presumir sin «en sentido coloquial». [DLE](https://dle.rae.es/cacareo) |
+| ES | `callejuela` | Se simplifica el sentido figurado y se alinea el ejemplo con «evasiva». [DLE](https://dle.rae.es/callejuela) |
+| ES | `culear` | Se explican el movimiento, el uso referido a vehículos y el sentido sexual regional; se aclaran países y registro. [DLE](https://dle.rae.es/culear) |
+| ES | `cultureta` | Se acorta la definición, se identifica el uso español y despectivo, y se distinguen persona y actividad. [DLE](https://dle.rae.es/cultureta) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
+## Lote 518
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `angaripola` | Se cambia «guardapiés» por «faldas» y se explica el sentido plural con palabras comunes. [DLE](https://dle.rae.es/angaripola) |
+| ES | `antanazo` | Se conserva «hace mucho tiempo» y se elimina una acepción histórica no respaldada por el DLE consultado. [DLE](https://dle.rae.es/anta%C3%B1azo) |
+| ES | `apalear` | Se resumen sus sentidos y se sustituye el ejemplo mezclado por uno sobre sacudir una alfombra. [DLE](https://dle.rae.es/apalear) |
+| ES | `apitonar` | Se acortan los sentidos y se explica el uso antiguo de «enfadarse» con palabras directas. [DLE](https://dle.rae.es/apitonar) |
+| ES | `aporrar` | Se cambia la marca metalingüística por la explicación directa de quedarse sin poder responder. [DLE](https://dle.rae.es/aporrar) |
+| ES | `archi` | Se explica el prefijo con ejemplos y se sustituyen un sinónimo y un ejemplo ajenos a su sentido. [DLE](https://dle.rae.es/archi-) |
+| ES | `armatoste` | Se simplifican sus cuatro sentidos y se cambia «mamotreto» por sinónimos más claros. [DLE](https://dle.rae.es/armatoste) |
+| ES | `arrimar` | Se explican los sentidos comunes con palabras directas; se retira «contribuir o trabajar», no respaldado por el DLE, y se alinea el ejemplo. [DLE](https://dle.rae.es/arrimar) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
 ## Cobertura
 
 En el inicio de esta auditoría, el runtime contenía 32.554 entradas ES y 27.254 EN. Un escaneo superficial señaló 6.893 definiciones ES y 5.427 EN con alguna frase de más de 12 palabras, además de 710 ES y 162 EN con más de dos frases. Son candidatas automáticas, no errores confirmados; el conteo no detecta por sí solo vocabulario difícil ni evalúa la precisión de cada sentido.
 
-El barrido de definiciones que contienen «coloquial» encuentra 162 entradas ES activas. Son candidatas, no errores confirmados: la marca de registro puede ayudar a entender el uso. La ausencia de una ficha en el runtime no demuestra que esté excluida; solo se registra como exclusión cuando hay una decisión editorial documentada con su motivo y evidencia. La locución incompleta `round2497-a-esparragar-idiom` consta como excluida en la nota del lote 1 y no forma parte de las entradas activas revisadas.
+El barrido de definiciones que contienen «coloquial» encuentra 154 entradas ES activas. Son candidatas, no errores confirmados: la marca de registro puede ayudar a entender el uso. La ausencia de una ficha en el runtime no demuestra que esté excluida; solo se registra como exclusión cuando hay una decisión editorial documentada con su motivo y evidencia. La locución incompleta `round2497-a-esparragar-idiom` consta como excluida en la nota del lote 1 y no forma parte de las entradas activas revisadas.
 
-Última compilación verificada: 30.427 entradas ES y 25.890 EN, versión de caché sinonimia-v6224. El runtime tiene 56.317 entradas activas; quedan **54.292** sin revisión manual. Los lotes 300–506 reúnen 1.594 decisiones sobre 1.582 fichas identificadas por idioma e ID: 1.366 aparecen en el runtime, 1.362 son ES y 4 EN; 216 no aparecen. En las 1.362 definiciones ES activas de estos lotes, ninguna frase supera las 12 palabras; la más larga tiene 12. Se revisaron también sinónimos y ejemplos en contexto. En total, las tablas de auditoría reúnen 2.731 filas y 2.653 fichas identificadas por idioma e ID. De ellas, 2.025 están activas en el runtime y 628 no aparecen en él; esa ausencia no confirma por sí sola una exclusión editorial. Las exclusiones nuevas se documentan con su motivo y evidencia en los archivos editoriales. Siguiente lote pendiente: ocho fichas activas en español, aún sin revisar: `hipotaxis`, `hipoteca`, `hipoteca-a-tipo-fijo`, `hipoteca-a-tipo-variable`, `hipoteca-inversa`, `hipotecar`, `hipotecario` e `hipotenso`. La comprobación completa posterior a esta revisión queda pendiente.
+Última compilación verificada: 30.361 entradas ES y 25.845 EN, versión de caché sinonimia-v6232. El runtime tiene 56.206 entradas activas; quedan **54.100** sin revisión manual, según las fichas activas ya auditadas. Los lotes 300–517 reúnen 1.677 filas sobre 1.665 fichas identificadas por idioma e ID: 1.449 aparecen en runtime, 1.445 ES y 4 EN; 216 no aparecen. En las 1.445 definiciones ES activas de esos lotes, ninguna frase supera las 12 palabras; la más larga tiene 12. Se revisaron también sinónimos y ejemplos en contexto. En total, las tablas de auditoría reúnen 2.814 filas y 2.736 fichas identificadas por idioma e ID: 2.691 ES y 45 EN. De ellas, 2.106 están activas en runtime (2.067 ES y 39 EN) y 630 no aparecen; esa ausencia no confirma por sí sola una exclusión editorial. En los lotes 507–517 no se añadieron exclusiones. Los lotes 515–517 están compilados y verificados en el runtime.
+
+Siguiente lote pendiente: ocho candidatas activas con «coloquial» en la definición, aún sin revisar: `angaripola`, `antanazo`, `apalear`, `apitonar`, `aporrar`, `archi`, `armatoste` y `arrimar`. La comprobación global completa posterior a esta revisión queda pendiente.

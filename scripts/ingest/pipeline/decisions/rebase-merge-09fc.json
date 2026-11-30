@@ -2120,8 +2120,8 @@
             "varilla de flecha"
           ],
           "image": {
-            "id": 20172,
-            "alt": "Una flecha con una barra larga entre la punta y las plumas"
+            "id": 5471,
+            "alt": "Una flecha"
           },
           "example": {
             "word": "astil",
@@ -2141,8 +2141,8 @@
             "barra de balanza"
           ],
           "image": {
-            "id": 20172,
-            "alt": "Una balanza con una barra horizontal y dos platillos"
+            "id": 2655,
+            "alt": "Báscula, balanza"
           },
           "example": {
             "word": "astil",
@@ -2162,8 +2162,8 @@
             "eje de la pluma"
           ],
           "image": {
-            "id": 20172,
-            "alt": "Una pluma con su eje central visible"
+            "id": 5545,
+            "alt": "Una pluma"
           },
           "example": {
             "word": "astil",
@@ -110668,17 +110668,17 @@
         },
         "histocompatibilidad": {
           "set": {
-            "definition": "Compatibilidad de tejidos entre personas para un trasplante.",
+            "definition": "Posibilidad de que el cuerpo acepte el tejido de otra persona.",
             "synonyms": [
               "compatibilidad de tejidos"
             ],
             "example": {
               "word": "histocompatibilidad",
-              "text": "La histocompatibilidad puede influir en el éxito del trasplante."
+              "text": "Los médicos comprobaron la histocompatibilidad antes del trasplante."
             },
             "exampleSynonym": {
               "word": "compatibilidad de tejidos",
-              "text": "La compatibilidad de tejidos puede influir en el éxito del trasplante."
+              "text": "Los médicos comprobaron si los tejidos eran compatibles antes del trasplante."
             }
           },
           "unset": []
@@ -125291,17 +125291,17 @@
         },
         "histona": {
           "set": {
-            "definition": "Proteína que ayuda a empaquetar el ADN dentro del núcleo celular.",
+            "definition": "Proteína que ayuda a ordenar el ADN dentro del núcleo celular.",
             "synonyms": [
-              "proteína"
+              "proteína que organiza el ADN"
             ],
             "example": {
               "word": "histona",
-              "text": "La histona se une al ADN."
+              "text": "La histona ayuda a ordenar el ADN dentro de la célula."
             },
             "exampleSynonym": {
-              "word": "proteína",
-              "text": "La proteína se une al ADN."
+              "word": "proteína que organiza el ADN",
+              "text": "La proteína que organiza el ADN ayuda a ordenarlo dentro de la célula."
             }
           },
           "unset": []

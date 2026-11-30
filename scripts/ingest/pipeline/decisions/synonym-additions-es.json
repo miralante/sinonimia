@@ -37,7 +37,8 @@
   {
     "entry": "insertar",
     "add": [
-      "meter"
+      "meter",
+      "poner"
     ],
     "source": "https://dle.rae.es/insertar",
     "note": "The DLE lists meter for the sense of including or introducing something into another thing."
@@ -261,7 +262,20 @@
   {
     "entry": "round2508-espichar-die-colloquial",
     "add": [
-      "estirar la pata"
+      "estirar la pata",
+      "caer muerto",
+      "dejar de existir",
+      "diñar",
+      "entregar el alma",
+      "expirar",
+      "fallecer",
+      "fenecer",
+      "finar",
+      "hincar el pico",
+      "liar el petate",
+      "perder la vida",
+      "perecer",
+      "sucumbir"
     ],
     "source": "https://dle.rae.es/espichar",
     "note": "El DLE registra estirar la pata entre los sinónimos de espichar en su acepción coloquial de morir."
@@ -1546,7 +1560,8 @@
     "entry": "round2375-enriquecer-improve",
     "add": [
       "ameliorar",
-      "perfeccionar"
+      "perfeccionar",
+      "mejorar"
     ],
     "source": "https://dle.rae.es/enriquecer",
     "note": "Ameliorar y perfeccionar pueden significar mejorar o hacer más valioso algo."
@@ -2635,9 +2650,1857 @@
   {
     "entry": "malinterpretar",
     "add": [
-      "confundir"
+      "confundir",
+      "malentender"
     ],
     "source": "https://dle.rae.es/malinterpretar",
-    "note": "Confundir puede significar interpretar equivocadamente algo, coincidente con malinterpretar."
+    "note": "Confundir puede significar interpretar equivocadamente algo, coincidente con malinterpretar. Malentender es entender de forma incorrecta, equivalente al sentido de interpretar algo incorrectamente. La palabra conserva su ficha propia y se añade como acceso al concepto."
+  },
+  {
+    "entry": "mascullar",
+    "add": [
+      "barbotar",
+      "decir entre dientes"
+    ],
+    "source": "https://dle.rae.es/mascullar",
+    "note": "El DLE incluye barbotar como sinónimo y afín del sentido coloquial de hablar entre dientes o pronunciar con dificultad. Paráfrasis directa del sentido coloquial de hablar entre dientes; aporta una forma de búsqueda transparente."
+  },
+  {
+    "entry": "mengua",
+    "add": [
+      "disminución",
+      "rebaja"
+    ],
+    "source": "https://dle.rae.es/mengua",
+    "note": "El DLE la incluye como sinónimo del sentido de acción y efecto de menguar. El DLE la incluye como sinónimo del sentido de acción y efecto de menguar."
+  },
+  {
+    "entry": "mentar",
+    "add": [
+      "citar",
+      "aludir"
+    ],
+    "source": "https://dle.rae.es/mentar",
+    "note": "El DLE incluye citar entre los sinónimos y afines del sentido de nombrar o mencionar. El DLE incluye aludir entre los sinónimos y afines del sentido de nombrar o mencionar."
+  },
+  {
+    "entry": "merma",
+    "add": [
+      "reducción"
+    ],
+    "source": "https://dle.rae.es/merma",
+    "note": "Reducción expresa el mismo descenso de cantidad, tamaño o valor y el DLE la recoge entre los sinónimos de merma."
+  },
+  {
+    "entry": "mojigateria",
+    "add": [
+      "gazmoñada"
+    ],
+    "source": "https://dle.rae.es/mojigatería",
+    "note": "Gazmoñada nombra una manifestación de mojigatería y coincide con la conducta de rectitud moral o religiosa afectada."
+  },
+  {
+    "entry": "neonato",
+    "add": [
+      "niño recién nacido"
+    ],
+    "source": "https://dle.rae.es/neonato",
+    "note": "Se normaliza la secuencia codificada como “ninyo recien nacido”; la frase correcta es una forma transparente de buscar el concepto de neonato."
+  },
+  {
+    "entry": "obispado",
+    "add": [
+      "diócesis"
+    ],
+    "source": "https://dle.rae.es/obispado",
+    "note": "Diócesis es la forma correcta del término territorial propuesto por la fuente; ambas designan la jurisdicción territorial de un obispo."
+  },
+  {
+    "entry": "obviar",
+    "add": [
+      "esquivar"
+    ],
+    "source": "https://dle.rae.es/obviar",
+    "note": "Esquivar comparte el sentido de evitar o apartar un obstáculo o inconveniente."
+  },
+  {
+    "entry": "otero",
+    "add": [
+      "collado"
+    ],
+    "source": "https://dle.rae.es/otero",
+    "note": "El DLE incluye collado entre los sinónimos y afines de otero para el sentido de cerro aislado."
+  },
+  {
+    "entry": "ovacionar",
+    "add": [
+      "vitorear"
+    ],
+    "source": "https://dle.rae.es/ovacionar",
+    "note": "El DLE incluye vitorear entre los sinónimos y afines de aclamar o tributar una ovación. El DLE incluye vitorear entre los sinónimos y afines de aclamar o tributar una ovación."
+  },
+  {
+    "entry": "pelotera",
+    "add": [
+      "altercado",
+      "discusión",
+      "pleito"
+    ],
+    "source": "https://dle.rae.es/pelotera",
+    "note": "Altercado nombra una riña o disputa y coincide con la definición de pelotera. El DLE incluye discusión entre los sinónimos y afines de pelotera. Pleito puede nombrar una disputa o riña; se añade para el sentido coloquial de contienda. Altercado nombra una riña o disputa y coincide con la definición de pelotera. El DLE incluye discusión entre los sinónimos y afines de pelotera. Pleito puede nombrar una disputa o riña; se añade para el sentido coloquial de contienda."
+  },
+  {
+    "entry": "pendenciero",
+    "add": [
+      "camorrero"
+    ],
+    "source": "https://dle.rae.es/pendenciero",
+    "note": "Camorrero es una forma de uso corriente para quien busca o suele tener riñas, equivalente a pendenciero. Camorrero es una forma corriente para quien busca o suele tener riñas, equivalente a pendenciero."
+  },
+  {
+    "entry": "practicable",
+    "add": [
+      "factible",
+      "viable"
+    ],
+    "source": "https://dle.rae.es/practicable",
+    "note": "El DLE incluye factible entre los sinónimos y afines del sentido de que puede ponerse en práctica. El DLE incluye viable entre los sinónimos y afines del sentido de que puede ponerse en práctica. El DLE incluye factible entre los sinónimos del sentido de que puede ponerse en práctica. El DLE incluye viable entre los sinónimos del sentido de que puede ponerse en práctica."
+  },
+  {
+    "entry": "prenar",
+    "add": [
+      "dejar embarazada",
+      "embarazar"
+    ],
+    "source": "https://dle.rae.es/pre%C3%B1ar",
+    "note": "Paráfrasis directa del sentido de fecundar o hacer concebir a una hembra. El DLE incluye embarazar entre los sinónimos y afines de preñar en el sentido de hacer concebir. Paráfrasis directa del sentido de fecundar o hacer concebir a una hembra. El DLE incluye embarazar entre los sinónimos y afines de preñar en el sentido de hacer concebir."
+  },
+  {
+    "entry": "pugil",
+    "add": [
+      "pugilista"
+    ],
+    "source": "https://dle.rae.es/púgil",
+    "note": "Pugilista es una denominación habitual de la persona que practica boxeo."
+  },
+  {
+    "entry": "pugna",
+    "add": [
+      "conflicto",
+      "confrontación"
+    ],
+    "source": "https://dle.rae.es/pugna",
+    "note": "Conflicto coincide con el sentido de pelea o enfrentamiento entre personas o grupos. Confrontación nombra el enfrentamiento entre personas o grupos descrito en la ficha."
+  },
+  {
+    "entry": "purgante",
+    "add": [
+      "catártico",
+      "depurativo"
+    ],
+    "source": "https://dle.rae.es/purgante",
+    "note": "El DLE incluye catártico entre los sinónimos y afines de la medicina purgante. El DLE incluye depurativo entre los sinónimos y afines de la medicina purgante."
+  },
+  {
+    "entry": "principiar",
+    "add": [
+      "empezar"
+    ],
+    "source": "https://dle.rae.es/principiar",
+    "note": "Empezar y principiar coinciden en dar comienzo a algo."
+  },
+  {
+    "entry": "probidad",
+    "add": [
+      "honestidad"
+    ],
+    "source": "https://dle.rae.es/probidad",
+    "note": "Honestidad expresa la honradez en el actuar y cumplir obligaciones."
+  },
+  {
+    "entry": "proferir",
+    "add": [
+      "articular"
+    ],
+    "source": "https://dle.rae.es/proferir",
+    "note": "Articular puede significar expresar palabras o sonidos en voz alta, igual que proferir."
+  },
+  {
+    "entry": "rechinar",
+    "add": [
+      "crujir"
+    ],
+    "source": "https://dle.rae.es/rechinar",
+    "note": "Crujir es producir un ruido desagradable por rozamiento o presión, coincidente con este sentido de rechinar."
+  },
+  {
+    "entry": "recodo",
+    "add": [
+      "curvatura",
+      "vuelta"
+    ],
+    "source": "https://dle.rae.es/recodo",
+    "note": "Curvatura expresa la curva pronunciada de un camino, río u otra línea. Vuelta puede nombrar una curva o cambio brusco de dirección en un camino o curso."
+  },
+  {
+    "entry": "regodearse",
+    "add": [
+      "complacerse"
+    ],
+    "source": "https://dle.rae.es/regodearse",
+    "note": "Complacerse en algo coincide con disfrutar de ello con satisfacción."
+  },
+  {
+    "entry": "rehuir",
+    "add": [
+      "eludir",
+      "evadir"
+    ],
+    "source": "https://dle.rae.es/rehuir",
+    "note": "Eludir comparte el sentido de evitar o apartarse de algo. Evitar o evadir algo comparte el sentido de apartarse de ello por miedo, sospecha o riesgo."
+  },
+  {
+    "entry": "reprochable",
+    "add": [
+      "criticable",
+      "reprensible"
+    ],
+    "source": "https://dle.rae.es/reprochable",
+    "note": "Criticable es aquello que merece crítica, como lo incorrecto o injusto descrito en la ficha. Reprensible significa que merece reprobación o crítica."
+  },
+  {
+    "entry": "resplandecer",
+    "add": [
+      "brillar",
+      "lucir"
+    ],
+    "source": "https://dle.rae.es/resplandecer",
+    "note": "Brillar comparte el sentido de emitir luz. Lucir puede significar brillar o emitir luz en este sentido."
+  },
+  {
+    "entry": "sempiterno",
+    "add": [
+      "inacabable",
+      "infinito",
+      "interminable",
+      "perpetuo"
+    ],
+    "source": "https://dle.rae.es/sempiterno",
+    "note": "Inacabable expresa que algo no termina, como el sentido de duración indefinida de sempiterno. Infinito puede describir una duración sin término. Interminable expresa algo que dura o parece durar sin terminar. Perpetuo expresa duración para siempre."
+  },
+  {
+    "entry": "sesgo",
+    "add": [
+      "desviación",
+      "oblicuidad"
+    ],
+    "source": "https://dle.rae.es/sesgo",
+    "note": "Desviación comparte la dirección apartada de la línea recta. Oblicuidad nombra la inclinación respecto de una línea recta."
+  },
+  {
+    "entry": "sosiego",
+    "add": [
+      "paz",
+      "serenidad",
+      "tranquilidad",
+      "tranquilidad de espíritu"
+    ],
+    "source": "https://dle.rae.es/sosiego",
+    "note": "Paz puede nombrar la calma o falta de agitación que define sosiego. Serenidad es calma y tranquilidad, coincidente con sosiego. Tranquilidad es calma y falta de agitación. Paráfrasis directa del estado de calma interior definido como sosiego."
+  },
+  {
+    "entry": "sufragio",
+    "add": [
+      "derecho al voto"
+    ],
+    "source": "https://dle.rae.es/sufragio",
+    "note": "Derecho al voto describe el sufragio ejercido por una persona en una elección."
+  },
+  {
+    "entry": "sumir",
+    "add": [
+      "sumergir"
+    ],
+    "source": "https://dle.rae.es/sumir",
+    "note": "Sumergir significa hundir o meter completamente dentro de algo."
+  },
+  {
+    "entry": "suspicacia",
+    "add": [
+      "recelo",
+      "sospecha"
+    ],
+    "source": "https://dle.rae.es/suspicacia",
+    "note": "Recelo expresa desconfianza respecto de las intenciones ajenas. Sospecha expresa desconfianza o duda acerca de las intenciones ajenas."
+  },
+  {
+    "entry": "talante",
+    "add": [
+      "disposición"
+    ],
+    "source": "https://dle.rae.es/talante",
+    "note": "Disposición coincide con la actitud o disposición con que alguien afronta una situación."
+  },
+  {
+    "entry": "tedio",
+    "add": [
+      "hastío"
+    ],
+    "source": "https://dle.rae.es/tedio",
+    "note": "Hastío expresa aburrimiento profundo o cansancio ante algo poco interesante."
+  },
+  {
+    "entry": "tonada",
+    "add": [
+      "canto",
+      "melodía"
+    ],
+    "source": "https://dle.rae.es/tonada",
+    "note": "Canto nombra una composición para ser cantada; coincide con el sentido de tonada. Melodía puede designar la composición breve destinada al canto."
+  },
+  {
+    "entry": "tozudez",
+    "add": [
+      "cabezonería",
+      "empecinamiento",
+      "terquedad"
+    ],
+    "source": "https://dle.rae.es/tozudez",
+    "note": "Cabezonería es una forma corriente de la insistencia obstinada en no cambiar de idea. Empecinamiento expresa obstinación e insistencia en mantener una idea. Terquedad es obstinación o insistencia en no cambiar de opinión."
+  },
+  {
+    "entry": "traspie",
+    "add": [
+      "paso en falso"
+    ],
+    "source": "https://dle.rae.es/traspi%C3%A9",
+    "note": "Paso en falso puede nombrar un resbalón o tropiezo al caminar."
+  },
+  {
+    "entry": "vanagloriarse",
+    "add": [
+      "alardear",
+      "fachendear",
+      "farolear",
+      "gloriarse",
+      "presumir",
+      "ufanarse"
+    ],
+    "source": "https://dle.rae.es/vanagloriarse",
+    "note": "Forma equivalente de presumir o jactarse de las propias cualidades o acciones. Forma equivalente de presumir o jactarse de las propias cualidades o acciones. Forma equivalente de presumir o jactarse de las propias cualidades o acciones. Forma equivalente de presumir o jactarse de las propias cualidades o acciones. Forma equivalente de presumir o jactarse de las propias cualidades o acciones. Forma equivalente de presumir o jactarse de las propias cualidades o acciones."
+  },
+  {
+    "entry": "veinteavo",
+    "add": [
+      "vigésimo"
+    ],
+    "source": "https://dle.rae.es/veinteavo",
+    "note": "El DLE incluye vigésimo entre los sinónimos de cada una de las veinte partes iguales de un todo."
+  },
+  {
+    "entry": "vilipendiar",
+    "add": [
+      "despreciar"
+    ],
+    "source": "https://dle.rae.es/vilipendiar",
+    "note": "El DLE incluye despreciar entre los sinónimos y afines de vilipendiar."
+  },
+  {
+    "entry": "voluptuoso",
+    "add": [
+      "epicúreo",
+      "lujurioso"
+    ],
+    "source": "https://dle.rae.es/voluptuoso",
+    "note": "El DLE incluye epicúreo entre los sinónimos de quien se entrega a los placeres sensuales. El DLE incluye lujurioso entre los sinónimos de dado a los placeres o deleites sensuales."
+  },
+  {
+    "entry": "yermo",
+    "add": [
+      "improductivo",
+      "infructífero"
+    ],
+    "source": "https://dle.rae.es/yermo",
+    "note": "Improductivo coincide con la falta de cultivos o vegetación del terreno yermo. Infructífero describe un terreno que no produce frutos o vegetación."
+  },
+  {
+    "entry": "zafiedad",
+    "add": [
+      "tosquedad"
+    ],
+    "source": "https://dle.rae.es/zafiedad",
+    "note": "El DLE incluye tosquedad entre los sinónimos y afines de zafiedad."
+  },
+  {
+    "entry": "angustia",
+    "add": [
+      "ansia",
+      "preocupación"
+    ],
+    "source": "https://dle.rae.es/angustia",
+    "note": "El DLE incluye ansia entre los sinónimos del sentido de temor opresivo o inquietud. El DLE incluye preocupación entre los sinónimos y afines del sentido de temor o inquietud."
+  },
+  {
+    "entry": "ansioso",
+    "add": [
+      "nervioso"
+    ],
+    "source": "https://dle.rae.es/ansioso",
+    "note": "El DLE incluye nervioso entre los sinónimos del sentido acompañado de ansias o congojas."
+  },
+  {
+    "entry": "antepasado",
+    "add": [
+      "ascendente"
+    ],
+    "source": "https://dle.rae.es/antepasado",
+    "note": "Ascendente designa a una persona de una generación anterior en la línea familiar."
+  },
+  {
+    "entry": "aranar",
+    "add": [
+      "rascar"
+    ],
+    "source": "https://dle.rae.es/ara%C3%B1ar",
+    "note": "Rascar con las uñas coincide con raspar o rasgar utilizando las uñas."
+  },
+  {
+    "entry": "cliche",
+    "add": [
+      "banalidad"
+    ],
+    "source": "https://dle.rae.es/clich%C3%A9",
+    "note": "Banalidad puede designar una idea o frase trivial y muy repetida, sentido de cliché."
+  },
+  {
+    "entry": "encantar",
+    "add": [
+      "arrebatar",
+      "cautivar",
+      "embelesar"
+    ],
+    "source": "https://dle.rae.es/encantar",
+    "note": "Arrebatar puede expresar el efecto de cautivar o causar un agrado intenso. Cautivar expresa fascinar o causar gran agrado. Se corrige la grafía defectuosa embelezar: embelesar significa arrebatar o cautivar los sentidos, próximo al sentido de encantar."
+  },
+  {
+    "entry": "encender",
+    "add": [
+      "excitar"
+    ],
+    "source": "https://dle.rae.es/encender",
+    "note": "Excitar coincide con encender en el sentido figurado de avivar una emoción."
+  },
+  {
+    "entry": "encrucijada",
+    "add": [
+      "intersección"
+    ],
+    "source": "https://dle.rae.es/encrucijada",
+    "note": "Intersección describe el lugar donde se cruzan varios caminos o calles."
+  },
+  {
+    "entry": "incalculable",
+    "add": [
+      "innumerable"
+    ],
+    "source": "https://dle.rae.es/incalculable",
+    "note": "Innumerable coincide cuando incalculable se refiere a una cantidad tan grande que no puede contarse con precisión."
+  },
+  {
+    "entry": "indicador",
+    "add": [
+      "marca"
+    ],
+    "source": "https://dle.rae.es/indicador",
+    "note": "Marca puede ser un signo visible que señala o indica información sobre algo."
+  },
+  {
+    "entry": "indiferente",
+    "add": [
+      "insensible"
+    ],
+    "source": "https://dle.rae.es/indiferente",
+    "note": "Insensible puede describir a quien no muestra interés o preocupación, aunque también tiene otros sentidos."
+  },
+  {
+    "entry": "inepto",
+    "add": [
+      "negado"
+    ],
+    "source": "https://dle.rae.es/inepto",
+    "note": "Negado se usa de forma coloquial para quien carece de habilidad o capacidad para una actividad."
+  },
+  {
+    "entry": "intercambio",
+    "add": [
+      "cambio"
+    ],
+    "source": "https://dle.rae.es/intercambio",
+    "note": "Cambio coincide con el acto de intercambiar o dar y recibir algo."
+  },
+  {
+    "entry": "invento",
+    "add": [
+      "innovación"
+    ],
+    "source": "https://dle.rae.es/invento",
+    "note": "Innovación coincide con la creación nueva de una idea u objeto, uno de los sentidos de invento."
+  },
+  {
+    "entry": "lamentar",
+    "add": [
+      "sentir"
+    ],
+    "source": "https://dle.rae.es/lamentar",
+    "note": "Sentir puede expresar pesar o pena por algo, como lamentar."
+  },
+  {
+    "entry": "latido",
+    "add": [
+      "pulso"
+    ],
+    "source": "https://dle.rae.es/latido",
+    "note": "Pulso coincide con la pulsación rítmica del corazón o de una arteria."
+  },
+  {
+    "entry": "legitimo",
+    "add": [
+      "lícito"
+    ],
+    "source": "https://dle.rae.es/leg%C3%ADtimo",
+    "note": "Lícito significa conforme a la ley, igual que el sentido de legítimo en esta ficha."
+  },
+  {
+    "entry": "localidad",
+    "add": [
+      "villa"
+    ],
+    "source": "https://dle.rae.es/localidad",
+    "note": "Villa puede designar un pueblo o localidad habitada."
+  },
+  {
+    "entry": "machacar",
+    "add": [
+      "majar",
+      "triturar"
+    ],
+    "source": "https://dle.rae.es/machacar",
+    "note": "Majar significa machacar o golpear para reducir algo en trozos. Triturar coincide con romper o aplastar algo en trozos pequeños."
+  },
+  {
+    "entry": "ingenioso",
+    "add": [
+      "imaginativo"
+    ],
+    "source": "https://dle.rae.es/ingenioso",
+    "note": "Imaginativo comparte la facilidad para encontrar ideas originales."
+  },
+  {
+    "entry": "manoso",
+    "add": [
+      "competente",
+      "experto",
+      "habilidoso"
+    ],
+    "source": "https://dle.rae.es/ma%C3%B1oso",
+    "note": "Competente expresa capacidad y habilidad para hacer algo. Experto puede describir a quien realiza algo con gran habilidad. Habilidoso coincide con la destreza manual o práctica de mañoso."
+  },
+  {
+    "entry": "meditar",
+    "add": [
+      "ponderar"
+    ],
+    "source": "https://dle.rae.es/meditar",
+    "note": "Ponderar significa considerar algo con atención y detenimiento."
+  },
+  {
+    "entry": "memo",
+    "add": [
+      "alcornoque"
+    ],
+    "source": "https://dle.rae.es/memo",
+    "note": "Alcornoque es un insulto coloquial para una persona tonta, como memo."
+  },
+  {
+    "entry": "modernidad",
+    "add": [
+      "modernez"
+    ],
+    "source": "https://dle.rae.es/modernidad",
+    "note": "Modernez es una variante menos frecuente que expresa la cualidad o condición de moderno."
+  },
+  {
+    "entry": "mudar",
+    "add": [
+      "alterar",
+      "variar"
+    ],
+    "source": "https://dle.rae.es/mudar",
+    "note": "Alterar y variar expresan cambios de estado, aspecto o condición comprendidos en mudar."
+  },
+  {
+    "entry": "orden",
+    "add": [
+      "ordenación"
+    ],
+    "source": "https://dle.rae.es/orden",
+    "note": "Ordenación expresa la disposición ordenada de elementos."
+  },
+  {
+    "entry": "parir",
+    "add": [
+      "tener",
+      "traer al mundo"
+    ],
+    "source": "https://dle.rae.es/parir",
+    "note": "Tener y traer al mundo se usan para expresar dar a luz."
+  },
+  {
+    "entry": "parlanchin",
+    "add": [
+      "charlador",
+      "cotorra"
+    ],
+    "source": "https://dle.rae.es/parlanch%C3%ADn",
+    "note": "Charlador y cotorra describen a quien habla mucho; cotorra es coloquial."
+  },
+  {
+    "entry": "pauta",
+    "add": [
+      "convención",
+      "modelo"
+    ],
+    "source": "https://dle.rae.es/pauta",
+    "note": "Convención puede ser una norma acordada y modelo es una guía que se toma como referencia."
+  },
+  {
+    "entry": "perpetuo",
+    "add": [
+      "imperecedero",
+      "inacabable",
+      "infinito",
+      "interminable",
+      "sempiterno"
+    ],
+    "source": "https://dle.rae.es/perpetuo",
+    "note": "Todos expresan duración sin fin o permanencia indefinida."
+  },
+  {
+    "entry": "plantear",
+    "add": [
+      "introducir",
+      "presentar",
+      "proponer"
+    ],
+    "source": "https://dle.rae.es/plantear",
+    "note": "Los tres verbos pueden expresar exponer o poner una cuestión sobre la mesa."
+  },
+  {
+    "entry": "plataforma",
+    "add": [
+      "entarimado"
+    ],
+    "source": "https://dle.rae.es/plataforma",
+    "note": "Entarimado puede designar una superficie elevada hecha con tablas."
+  },
+  {
+    "entry": "posada",
+    "add": [
+      "hostal",
+      "hostería"
+    ],
+    "source": "https://dle.rae.es/posada",
+    "note": "Hostal y hostería son establecimientos de alojamiento para viajeros."
+  },
+  {
+    "entry": "precisar",
+    "add": [
+      "determinar",
+      "fijar"
+    ],
+    "source": "https://dle.rae.es/precisar",
+    "note": "Determinar y fijar expresan establecer algo con exactitud."
+  },
+  {
+    "entry": "predica",
+    "add": [
+      "predicación"
+    ],
+    "source": "https://dle.rae.es/predica",
+    "note": "Predicación designa el discurso o enseñanza religiosa predicada."
+  },
+  {
+    "entry": "preservativo",
+    "add": [
+      "goma"
+    ],
+    "source": "https://dle.rae.es/preservativo",
+    "note": "Goma se usa coloquialmente para referirse al preservativo, aunque es una forma informal y regional."
+  },
+  {
+    "entry": "pretender",
+    "add": [
+      "buscar",
+      "tratar"
+    ],
+    "source": "https://dle.rae.es/pretender",
+    "note": "Buscar y tratar de expresan intentar alcanzar o conseguir algo."
+  },
+  {
+    "entry": "pretendiente",
+    "add": [
+      "solicitante"
+    ],
+    "source": "https://dle.rae.es/pretendiente",
+    "note": "Solicitante es quien pide o aspira a obtener algo."
+  },
+  {
+    "entry": "procurar",
+    "add": [
+      "afanarse",
+      "luchar"
+    ],
+    "source": "https://dle.rae.es/procurar",
+    "note": "Ambos verbos pueden expresar esforzarse para lograr algo."
+  },
+  {
+    "entry": "proporcionar",
+    "add": [
+      "abastecer",
+      "entregar",
+      "proveer"
+    ],
+    "source": "https://dle.rae.es/proporcionar",
+    "note": "Los tres verbos expresan dar o suministrar algo a alguien."
+  },
+  {
+    "entry": "quebrantar",
+    "add": [
+      "romper",
+      "vulnerar"
+    ],
+    "source": "https://dle.rae.es/quebrantar",
+    "note": "Romper y vulnerar pueden significar incumplir una ley, norma o acuerdo."
+  },
+  {
+    "entry": "recompensar",
+    "add": [
+      "compensar"
+    ],
+    "source": "https://dle.rae.es/recompensar",
+    "note": "Compensar puede significar dar una remuneración o recompensa por un servicio."
+  },
+  {
+    "entry": "region",
+    "add": [
+      "área"
+    ],
+    "source": "https://dle.rae.es/región",
+    "note": "Área puede designar una extensión de territorio con características comunes."
+  },
+  {
+    "entry": "relato",
+    "add": [
+      "cuento",
+      "historia"
+    ],
+    "source": "https://dle.rae.es/relato",
+    "note": "Cuento e historia pueden designar una narración de hechos."
+  },
+  {
+    "entry": "reganar",
+    "add": [
+      "amonestar",
+      "censurar",
+      "echar una reprimenda",
+      "increpar",
+      "llamar la atención",
+      "poner verde",
+      "reconvenir",
+      "reprochar"
+    ],
+    "source": "https://dle.rae.es/rega%C3%B1ar",
+    "note": "Estas expresiones pueden significar reprender a alguien; poner verde es coloquial."
+  },
+  {
+    "entry": "respetar",
+    "add": [
+      "apreciar",
+      "estimar"
+    ],
+    "source": "https://dle.rae.es/respetar",
+    "note": "Apreciar y estimar pueden expresar consideración y reconocimiento del valor de alguien."
+  },
+  {
+    "entry": "rudo",
+    "add": [
+      "grosero"
+    ],
+    "source": "https://dle.rae.es/rudo",
+    "note": "Grosero puede describir algo tosco, áspero o de maneras poco refinadas."
+  },
+  {
+    "entry": "ruego",
+    "add": [
+      "imploración"
+    ],
+    "source": "https://dle.rae.es/ruego",
+    "note": "Imploración es una petición hecha con insistencia o humildad."
+  },
+  {
+    "entry": "rumor",
+    "add": [
+      "voz"
+    ],
+    "source": "https://dle.rae.es/rumor",
+    "note": "Voz puede designar una noticia o información que circula entre la gente."
+  },
+  {
+    "entry": "rigor",
+    "add": [
+      "dureza",
+      "rigidez",
+      "rigurosidad"
+    ],
+    "source": "https://dle.rae.es/rigor",
+    "note": "Dureza, rigidez y rigurosidad pueden expresar exigencia estricta o severidad."
+  },
+  {
+    "entry": "secuestrar",
+    "add": [
+      "abducir"
+    ],
+    "source": "https://dle.rae.es/secuestrar",
+    "note": "Abducir puede significar llevarse a alguien por la fuerza."
+  },
+  {
+    "entry": "semejante",
+    "add": [
+      "similar"
+    ],
+    "source": "https://dle.rae.es/semejante",
+    "note": "Similar expresa que una persona o cosa se parece a otra."
+  },
+  {
+    "entry": "severidad",
+    "add": [
+      "rigidez",
+      "rigor",
+      "rigurosidad"
+    ],
+    "source": "https://dle.rae.es/severidad",
+    "note": "Rigidez, rigor y rigurosidad pueden expresar dureza en el trato o exigencia estricta."
+  },
+  {
+    "entry": "severo",
+    "add": [
+      "riguroso"
+    ],
+    "source": "https://dle.rae.es/severo",
+    "note": "Riguroso expresa que se exige cumplir algo con rigor."
+  },
+  {
+    "entry": "sobrellevar",
+    "add": [
+      "aguantar",
+      "apechar",
+      "digerir",
+      "sufrir",
+      "tolerar"
+    ],
+    "source": "https://dle.rae.es/sobrellevar",
+    "note": "Estos verbos pueden expresar soportar una carga, dificultad o situación desagradable; apechar es coloquial."
+  },
+  {
+    "entry": "sofocar",
+    "add": [
+      "asfixiar"
+    ],
+    "source": "https://dle.rae.es/sofocar",
+    "note": "Asfixiar significa dificultar o impedir la respiración."
+  },
+  {
+    "entry": "subida",
+    "add": [
+      "ascenso"
+    ],
+    "source": "https://dle.rae.es/subida",
+    "note": "Ascenso es la acción de subir a un lugar más alto."
+  },
+  {
+    "entry": "temporal",
+    "add": [
+      "transitorio"
+    ],
+    "source": "https://dle.rae.es/temporal",
+    "note": "Transitorio expresa que algo dura solo durante un periodo limitado."
+  },
+  {
+    "entry": "tenacidad",
+    "add": [
+      "cabezonería",
+      "persistencia",
+      "pertinacia"
+    ],
+    "source": "https://dle.rae.es/tenacidad",
+    "note": "Las tres voces pueden expresar persistencia firme pese a las dificultades; cabezonería y pertinacia añaden un matiz de obstinación."
+  },
+  {
+    "entry": "tenaz",
+    "add": [
+      "constante"
+    ],
+    "source": "https://dle.rae.es/tenaz",
+    "note": "Constante expresa firmeza y continuidad al perseguir un propósito."
+  },
+  {
+    "entry": "tenso",
+    "add": [
+      "rígido"
+    ],
+    "source": "https://dle.rae.es/tenso",
+    "note": "Rígido puede describir algo estirado o que no cede con facilidad."
+  },
+  {
+    "entry": "tentador",
+    "add": [
+      "incitante"
+    ],
+    "source": "https://dle.rae.es/tentador",
+    "note": "Incitante expresa que algo impulsa o induce a alguien a actuar."
+  },
+  {
+    "entry": "terquedad",
+    "add": [
+      "cabezonería",
+      "empecinamiento",
+      "tozudez"
+    ],
+    "source": "https://dle.rae.es/terquedad",
+    "note": "Las tres voces expresan insistencia obstinada en mantener una idea o decisión."
+  },
+  {
+    "entry": "testificar",
+    "add": [
+      "demostrar",
+      "evidenciar",
+      "mostrar",
+      "ser testigo"
+    ],
+    "source": "https://dle.rae.es/testificar",
+    "note": "Testificar puede consistir en probar o afirmar algo mediante un testimonio; ser testigo describe la acción relacionada."
+  },
+  {
+    "entry": "timar",
+    "add": [
+      "defraudar",
+      "embaucar",
+      "engañar"
+    ],
+    "source": "https://dle.rae.es/timar",
+    "note": "Los tres verbos pueden significar obtener algo de alguien mediante engaño."
+  },
+  {
+    "entry": "tirania",
+    "add": [
+      "absolutismo",
+      "autoritarismo",
+      "despotismo"
+    ],
+    "source": "https://dle.rae.es/tiran%C3%ADa",
+    "note": "Absolutismo, autoritarismo y despotismo describen formas de gobierno con poder concentrado y escasos límites."
+  },
+  {
+    "entry": "tratado",
+    "add": [
+      "acuerdo",
+      "convenio",
+      "tratado internacional"
+    ],
+    "source": "https://dle.rae.es/tratado",
+    "note": "Acuerdo y convenio expresan un pacto formal; tratado internacional explicita el tipo de acuerdo de esta ficha."
+  },
+  {
+    "entry": "vera",
+    "add": [
+      "margen"
+    ],
+    "source": "https://dle.rae.es/vera",
+    "note": "Margen puede designar la orilla o borde de un río, camino u otro lugar."
+  },
+  {
+    "entry": "inmortalizar",
+    "add": [
+      "hacer eterno"
+    ],
+    "source": "https://dle.rae.es/inmortalizar",
+    "note": "Hacer eterno expresa que algo perdure o se conserve para siempre en la memoria o la fama."
+  },
+  {
+    "entry": "presagiar",
+    "add": [
+      "vislumbrar"
+    ],
+    "source": "https://dle.rae.es/presagiar",
+    "note": "Vislumbrar puede significar prever o anticipar algo de manera todavía poco clara."
+  },
+  {
+    "entry": "introducir",
+    "add": [
+      "incluir",
+      "poner"
+    ],
+    "source": "https://dle.rae.es/introducir",
+    "note": "Incluir y poner expresan colocar algo dentro de un conjunto, espacio o texto."
+  },
+  {
+    "entry": "encefalopatia",
+    "add": [
+      "enfermedad cerebral"
+    ],
+    "source": "https://dle.rae.es/encefalopat%C3%ADa",
+    "note": "Enfermedad cerebral expresa una enfermedad o alteración que afecta al encéfalo."
+  },
+  {
+    "entry": "irreflexion",
+    "add": [
+      "insensatez"
+    ],
+    "source": "https://dle.rae.es/irreflexi%C3%B3n",
+    "note": "Insensatez puede expresar falta de juicio o reflexión antes de actuar."
+  },
+  {
+    "entry": "repipi",
+    "add": [
+      "sabidillo",
+      "sabihondo"
+    ],
+    "source": "https://dle.rae.es/repipi",
+    "note": "Sabidillo y sabihondo pueden describir a quien se muestra pedante o demasiado entendido."
+  },
+  {
+    "entry": "viandante",
+    "add": [
+      "peatón"
+    ],
+    "source": "https://dle.rae.es/viandante",
+    "note": "Peatón es quien se desplaza a pie."
+  },
+  {
+    "entry": "reiniciar",
+    "add": [
+      "reactivar",
+      "renovar"
+    ],
+    "source": "https://dle.rae.es/reiniciar",
+    "note": "Reactivar o renovar una actividad puede consistir en comenzarla de nuevo."
+  },
+  {
+    "entry": "incubar",
+    "add": [
+      "aclocarse"
+    ],
+    "source": "https://dle.rae.es/incubar",
+    "note": "Aclocarse es ponerse una gallina sobre los huevos para incubarlos; es una voz poco común."
+  },
+  {
+    "entry": "instituir",
+    "add": [
+      "constituir",
+      "instaurar"
+    ],
+    "source": "https://dle.rae.es/instituir",
+    "note": "Constituir e instaurar significan crear o establecer formalmente."
+  },
+  {
+    "entry": "oblicuidad",
+    "add": [
+      "sesgo"
+    ],
+    "source": "https://dle.rae.es/oblicuidad",
+    "note": "Sesgo puede expresar una desviación o inclinación respecto de una posición recta."
+  },
+  {
+    "entry": "opacar",
+    "add": [
+      "oscurecer"
+    ],
+    "source": "https://dle.rae.es/opacar",
+    "note": "Oscurecer puede significar reducir el brillo o la luz."
+  },
+  {
+    "entry": "patochada",
+    "add": [
+      "blooper",
+      "cagada",
+      "equivocación",
+      "metedura de pata",
+      "plancha"
+    ],
+    "source": "https://dle.rae.es/patochada",
+    "note": "Estas voces pueden nombrar una tontería o error fuera de lugar; cagada es vulgar y blooper es un préstamo informal."
+  },
+  {
+    "entry": "pocima",
+    "add": [
+      "brebaje"
+    ],
+    "source": "https://dle.rae.es/p%C3%B3cima",
+    "note": "Brebaje es una bebida preparada con varias sustancias, a menudo medicinales."
+  },
+  {
+    "entry": "relumbrar",
+    "add": [
+      "brillar",
+      "lucir",
+      "relucir"
+    ],
+    "source": "https://dle.rae.es/relumbrar",
+    "note": "Los tres verbos expresan brillar con intensidad."
+  },
+  {
+    "entry": "trola",
+    "add": [
+      "bola",
+      "falsedad",
+      "infundio"
+    ],
+    "source": "https://dle.rae.es/trola",
+    "note": "Bola, falsedad e infundio pueden designar una mentira; bola es coloquial."
+  },
+  {
+    "entry": "impremeditado",
+    "add": [
+      "no meditado"
+    ],
+    "source": "https://dle.rae.es/impremeditado",
+    "note": "No meditado expresa que algo no fue pensado o planeado de antemano."
+  },
+  {
+    "entry": "jingoismo",
+    "add": [
+      "chovinismo",
+      "patrioterismo"
+    ],
+    "source": "https://dle.rae.es/jingo%C3%ADsmo",
+    "note": "Chovinismo y patrioterismo describen un patriotismo exagerado o agresivo."
+  },
+  {
+    "entry": "remoquete",
+    "add": [
+      "apelativo",
+      "mote",
+      "sobrenombre"
+    ],
+    "source": "https://dle.rae.es/remoquete",
+    "note": "Apelativo, mote y sobrenombre pueden ser nombres alternativos o familiares dados a una persona."
+  },
+  {
+    "entry": "sabidillo",
+    "add": [
+      "pedante",
+      "repipi",
+      "sabihondo"
+    ],
+    "source": "https://dle.rae.es/sabidillo",
+    "note": "Las tres voces describen a quien presume de saber mucho o se muestra pedante."
+  },
+  {
+    "entry": "suplantador",
+    "add": [
+      "imitador"
+    ],
+    "source": "https://dle.rae.es/suplantador",
+    "note": "Imitador puede designar a quien reproduce o representa a otra persona, incluso haciéndose pasar por ella."
+  },
+  {
+    "entry": "orientador",
+    "add": [
+      "consejero",
+      "consultor"
+    ],
+    "source": "https://dle.rae.es/orientador",
+    "note": "Consejero y consultor pueden ser personas que aconsejan y ayudan a encontrar soluciones."
+  },
+  {
+    "entry": "patoso",
+    "add": [
+      "incompetente",
+      "inepto",
+      "negado",
+      "tropezador"
+    ],
+    "source": "https://dle.rae.es/patoso",
+    "note": "Estas voces pueden describir a alguien torpe o poco hábil; negado es coloquial."
+  },
+  {
+    "entry": "encubrir",
+    "add": [
+      "esconder"
+    ],
+    "source": "https://dle.rae.es/encubrir",
+    "note": "Esconder significa ocultar algo para que no se conozca."
+  },
+  {
+    "entry": "embarullar-confundir",
+    "add": [
+      "desconcertar",
+      "enredar"
+    ],
+    "source": "https://dle.rae.es/embarullar",
+    "note": "Desconcertar y enredar pueden significar confundir o desorientar."
+  },
+  {
+    "entry": "perseguir-2",
+    "add": [
+      "asediar",
+      "atosigar",
+      "fastidiar",
+      "molestar repetidamente"
+    ],
+    "source": "https://dle.rae.es/perseguir",
+    "note": "Asediar y atosigar, y las expresiones fastidiar o molestar repetidamente, pueden describir hostigar a alguien con insistencia."
+  },
+  {
+    "entry": "perspectiva-4",
+    "add": [
+      "visión"
+    ],
+    "source": "https://dle.rae.es/perspectiva",
+    "note": "Visión puede designar el panorama que se contempla desde un lugar."
+  },
+  {
+    "entry": "round2827-genio-talent",
+    "add": [
+      "talento"
+    ],
+    "source": "https://dle.rae.es/genio",
+    "note": "Talento expresa una capacidad extraordinaria para crear o inventar."
+  },
+  {
+    "entry": "pesadez-2",
+    "add": [
+      "hastío"
+    ],
+    "source": "https://dle.rae.es/pesadez",
+    "note": "Hastío es aburrimiento o fastidio intenso."
+  },
+  {
+    "entry": "pescar-3",
+    "add": [
+      "cazar"
+    ],
+    "source": "https://dle.rae.es/pescar",
+    "note": "Cazar puede significar atrapar o capturar algo."
+  },
+  {
+    "entry": "pescar-5",
+    "add": [
+      "coger"
+    ],
+    "source": "https://dle.rae.es/pescar",
+    "note": "Coger puede significar atrapar a alguien en el momento de hacer algo."
+  },
+  {
+    "entry": "peste-5",
+    "add": [
+      "hediondez"
+    ],
+    "source": "https://dle.rae.es/peste",
+    "note": "Hediondez es un olor muy desagradable."
+  },
+  {
+    "entry": "plantilla-2",
+    "add": [
+      "guía",
+      "pauta"
+    ],
+    "source": "https://dle.rae.es/plantilla",
+    "note": "Guía y pauta pueden ser modelos que sirven de orientación para hacer algo."
+  },
+  {
+    "entry": "posada-2",
+    "add": [
+      "albergue",
+      "hostal",
+      "hostería"
+    ],
+    "source": "https://dle.rae.es/posada",
+    "note": "Albergue, hostal y hostería pueden ser alojamientos o refugios para personas."
+  },
+  {
+    "entry": "presumir-2",
+    "add": [
+      "bravear",
+      "fachendear",
+      "farolear",
+      "gallardear",
+      "gloriarse",
+      "ostentar",
+      "ufanarse",
+      "vanagloriarse"
+    ],
+    "source": "https://dle.rae.es/presumir",
+    "note": "Estas voces pueden significar hablar con orgullo de uno mismo o de los propios logros; varias son coloquiales."
+  },
+  {
+    "entry": "presuponer-2",
+    "add": [
+      "comportar",
+      "suponer"
+    ],
+    "source": "https://dle.rae.es/presuponer",
+    "note": "Comportar y suponer pueden significar implicar o llevar algo consigo como consecuencia."
+  },
+  {
+    "entry": "prevencion-2",
+    "add": [
+      "cautela",
+      "cuidado",
+      "precaución"
+    ],
+    "source": "https://dle.rae.es/prevenci%C3%B3n",
+    "note": "Cautela, cuidado y precaución pueden describir medidas anticipadas para afrontar una necesidad o riesgo."
+  },
+  {
+    "entry": "prodigar-2",
+    "add": [
+      "derrochar",
+      "dilapidar",
+      "disipar"
+    ],
+    "source": "https://dle.rae.es/prodigar",
+    "note": "Los tres verbos expresan gastar o emplear algo sin medida."
+  },
+  {
+    "entry": "prodigio-3",
+    "add": [
+      "maravilla"
+    ],
+    "source": "https://dle.rae.es/prodigio",
+    "note": "Maravilla puede designar un hecho extraordinario atribuido a una intervención divina."
+  },
+  {
+    "entry": "profilactico-2",
+    "add": [
+      "goma"
+    ],
+    "source": "https://dle.rae.es/profil%C3%A1ctico",
+    "note": "Goma se usa coloquialmente para referirse al preservativo."
+  },
+  {
+    "entry": "proliferar-2",
+    "add": [
+      "florecer"
+    ],
+    "source": "https://dle.rae.es/proliferar",
+    "note": "Florecer puede expresar desarrollarse o crecer abundantemente."
+  },
+  {
+    "entry": "purgante-2",
+    "add": [
+      "catártico",
+      "depurativo"
+    ],
+    "source": "https://dle.rae.es/purgante",
+    "note": "Catártico y depurativo pueden describir un medicamento que ayuda a evacuar el intestino."
+  },
+  {
+    "entry": "round3070-imposicion-tributo",
+    "add": [
+      "canon",
+      "contribución",
+      "gabela",
+      "gravamen",
+      "tasa",
+      "tributación"
+    ],
+    "source": "https://dle.rae.es/imposici%C3%B3n",
+    "note": "Estas voces designan pagos obligatorios establecidos por una norma o autoridad; gabela es menos común."
+  },
+  {
+    "entry": "round3071-impostura-engano",
+    "add": [
+      "decepción",
+      "fraude"
+    ],
+    "source": "https://dle.rae.es/impostura",
+    "note": "Decepción y fraude pueden designar un engaño que se presenta como verdadero."
+  },
+  {
+    "entry": "round3099-incontable-numerous",
+    "add": [
+      "incalculable",
+      "infinito"
+    ],
+    "source": "https://dle.rae.es/incontable",
+    "note": "Incalculable e infinito pueden expresar una cantidad tan grande que no puede contarse."
+  },
+  {
+    "entry": "round3102-incriminar-evidence",
+    "add": [
+      "culpar"
+    ],
+    "source": "https://dle.rae.es/incriminar",
+    "note": "Culpar puede significar atribuir a alguien participación en un delito."
+  },
+  {
+    "entry": "round3128-inflamar-fire",
+    "add": [
+      "encenderse",
+      "prenderse"
+    ],
+    "source": "https://dle.rae.es/inflamar",
+    "note": "Encenderse y prenderse expresan iniciar la combustión de algo inflamable."
+  },
+  {
+    "entry": "round3133-infructifero-purpose",
+    "add": [
+      "estéril",
+      "improductivo",
+      "yermo"
+    ],
+    "source": "https://dle.rae.es/infructífero",
+    "note": "Estas voces describen algo que no produce el resultado esperado."
+  },
+  {
+    "entry": "round3260-juglar-poet",
+    "add": [
+      "cantante poeta"
+    ],
+    "source": "https://dle.rae.es/juglar",
+    "note": "Cantante poeta expresa la faceta de poeta y músico propia de algunos juglares, aunque no conserva por sí sola el matiz histórico."
+  },
+  {
+    "entry": "round3272-juzgar-assess",
+    "add": [
+      "estimar"
+    ],
+    "source": "https://dle.rae.es/juzgar",
+    "note": "Estimar puede significar valorar o formar un juicio sobre algo o alguien."
+  },
+  {
+    "entry": "round3290-laguna-text-gap",
+    "add": [
+      "blanco",
+      "vacío"
+    ],
+    "source": "https://dle.rae.es/laguna",
+    "note": "Blanco y vacío pueden designar la parte que falta en un texto."
+  },
+  {
+    "entry": "round3290-laguna-series-gap",
+    "add": [
+      "blanco",
+      "vacío"
+    ],
+    "source": "https://dle.rae.es/laguna",
+    "note": "Blanco y vacío pueden designar una falta dentro de una serie o conjunto."
+  },
+  {
+    "entry": "round3323-lecho-riverbed",
+    "add": [
+      "lecho del río"
+    ],
+    "source": "https://dle.rae.es/lecho",
+    "note": "Lecho del río es el fondo por el que corre un río o arroyo."
+  },
+  {
+    "entry": "round3327-legar-generations",
+    "add": [
+      "dejar"
+    ],
+    "source": "https://dle.rae.es/legar",
+    "note": "Dejar puede significar transmitir o entregar algo a otras personas o generaciones."
+  },
+  {
+    "entry": "round3327-legislador-body",
+    "add": [
+      "asamblea legislativa",
+      "cuerpo legislativo",
+      "órgano legislador"
+    ],
+    "source": "https://dle.rae.es/legislador",
+    "note": "Estas expresiones designan el órgano o conjunto que debate y aprueba leyes."
+  },
+  {
+    "entry": "round3340-letrado-lawyer",
+    "add": [
+      "picapleitos"
+    ],
+    "source": "https://dle.rae.es/letrado",
+    "note": "Picapleitos designa coloquial y despectivamente a un abogado."
+  },
+  {
+    "entry": "round3352-lidiar-battle",
+    "add": [
+      "pelear"
+    ],
+    "source": "https://dle.rae.es/lidiar",
+    "note": "Pelear expresa luchar contra alguien o algo."
+  },
+  {
+    "entry": "round3354-ligero-speed",
+    "add": [
+      "ágil"
+    ],
+    "source": "https://dle.rae.es/ligero",
+    "note": "Ágil puede describir a quien o aquello que se mueve con rapidez."
+  },
+  {
+    "entry": "round3383-localidad-seat",
+    "add": [
+      "plaza"
+    ],
+    "source": "https://dle.rae.es/localidad",
+    "note": "Plaza puede designar un asiento numerado para un espectáculo."
+  },
+  {
+    "entry": "round3464-manipular-deceive",
+    "add": [
+      "adulterar",
+      "desfigurar",
+      "falsificar"
+    ],
+    "source": "https://dle.rae.es/manipular",
+    "note": "Estos verbos pueden expresar alterar datos o hechos para falsearlos o engañar."
+  },
+  {
+    "entry": "round3522-meado-urine",
+    "add": [
+      "orín",
+      "orines",
+      "pipí",
+      "pis"
+    ],
+    "source": "https://dle.rae.es/meado",
+    "note": "Orín, orines, pipí y pis son nombres coloquiales o populares de la orina."
+  },
+  {
+    "entry": "round3577-miaja-amount",
+    "add": [
+      "partícula"
+    ],
+    "source": "https://dle.rae.es/miaja",
+    "note": "Partícula puede designar una porción o cantidad muy pequeña."
+  },
+  {
+    "entry": "organizacion-structure",
+    "add": [
+      "orden",
+      "ordenación",
+      "sistema"
+    ],
+    "source": "https://dle.rae.es/organización",
+    "note": "Orden, ordenación y sistema pueden describir la disposición y relación de las partes de un conjunto."
+  },
+  {
+    "entry": "paliar-distress",
+    "add": [
+      "amortiguar"
+    ],
+    "source": "https://dle.rae.es/paliar",
+    "note": "Amortiguar puede significar suavizar o reducir la intensidad de un malestar."
+  },
+  {
+    "entry": "pasto-3",
+    "add": [
+      "pastura"
+    ],
+    "source": "https://dle.rae.es/pasto",
+    "note": "Pastura puede designar el terreno destinado al pastoreo del ganado."
+  },
+  {
+    "entry": "pastura-3",
+    "add": [
+      "pasto"
+    ],
+    "source": "https://dle.rae.es/pastura",
+    "note": "Pasto puede designar el terreno cubierto de hierba donde pacen los animales."
+  },
+  {
+    "entry": "rechazar-4",
+    "add": [
+      "declinar"
+    ],
+    "source": "https://dle.rae.es/rechazar",
+    "note": "Declinar puede significar no aceptar una solicitud o invitación."
+  },
+  {
+    "entry": "reganar-2",
+    "add": [
+      "reprender",
+      "increpar",
+      "reprochar",
+      "tener unas palabras"
+    ],
+    "source": "https://dle.rae.es/rega%C3%B1ar",
+    "note": "Estas expresiones pueden describir una discusión o reprimenda airada."
+  },
+  {
+    "entry": "registrar-4",
+    "add": [
+      "apuntar",
+      "asentar"
+    ],
+    "source": "https://dle.rae.es/registrar",
+    "note": "Apuntar y asentar pueden significar anotar o dejar constancia de un dato."
+  },
+  {
+    "entry": "regular-2",
+    "add": [
+      "corriente",
+      "ordinario"
+    ],
+    "source": "https://dle.rae.es/regular",
+    "note": "Corriente y ordinario pueden describir una calidad o estado intermedio o común."
+  },
+  {
+    "entry": "relato-2",
+    "add": [
+      "historia",
+      "narración"
+    ],
+    "source": "https://dle.rae.es/relato",
+    "note": "Historia y narración pueden designar una relación breve de hechos reales o inventados."
+  },
+  {
+    "entry": "reliquia-3",
+    "add": [
+      "souvenir"
+    ],
+    "source": "https://dle.rae.es/reliquia",
+    "note": "Souvenir es un objeto que se conserva como recuerdo afectivo."
+  },
+  {
+    "entry": "renir-2",
+    "add": [
+      "altercar",
+      "pelearse"
+    ],
+    "source": "https://dle.rae.es/re%C3%B1ir",
+    "note": "Altercar y pelearse pueden significar discutir o luchar con otra persona."
+  },
+  {
+    "entry": "saborear-2",
+    "add": [
+      "gustar"
+    ],
+    "source": "https://dle.rae.es/saborear",
+    "note": "Gustar puede expresar disfrutar de algo agradable o valioso."
+  },
+  {
+    "entry": "transcurrir",
+    "add": [
+      "deslizarse",
+      "esfumarse",
+      "trascurrir"
+    ],
+    "source": "https://dle.rae.es/transcurrir",
+    "note": "Deslizarse y esfumarse se usan figuradamente para el paso del tiempo; trascurrir es una variante de transcurrir."
+  },
+  {
+    "entry": "tremendo",
+    "add": [
+      "colosal",
+      "descomunal",
+      "gigantesco",
+      "inmenso",
+      "vasto"
+    ],
+    "source": "https://dle.rae.es/tremendo",
+    "note": "Estas voces expresan gran tamaño o intensidad."
+  },
+  {
+    "entry": "traicionar-fail-someone",
+    "add": [
+      "abandonar"
+    ],
+    "source": "https://dle.rae.es/traicionar",
+    "note": "Abandonar a alguien que confía en ti puede constituir una traición."
+  },
+  {
+    "entry": "tolerar-endure-patiently",
+    "add": [
+      "apechar",
+      "digerir",
+      "sobrellevar",
+      "soportar",
+      "sufrir"
+    ],
+    "source": "https://dle.rae.es/tolerar",
+    "note": "Estos verbos pueden expresar soportar con paciencia algo molesto o difícil; apechar es coloquial."
+  },
+  {
+    "entry": "severidad-strict-observance-of-rules",
+    "add": [
+      "dureza",
+      "rigidez",
+      "rigurosidad"
+    ],
+    "source": "https://dle.rae.es/severidad",
+    "note": "Dureza, rigidez y rigurosidad pueden expresar el rigor al cumplir una regla."
+  },
+  {
+    "entry": "traspasar-transfer-right-or-ownership",
+    "add": [
+      "dar",
+      "entregar",
+      "pasar"
+    ],
+    "source": "https://dle.rae.es/traspasar",
+    "note": "Dar, entregar y pasar pueden expresar ceder un derecho o la propiedad de algo."
+  },
+  {
+    "entry": "trastabillar-vacilar-o-equivocarse-al-hablar",
+    "add": [
+      "tropezar"
+    ],
+    "source": "https://dle.rae.es/trastabillar",
+    "note": "Tropezar puede usarse figuradamente al equivocarse o trabarse al hablar."
+  },
+  {
+    "entry": "transmitir-pass-traits-or-knowledge-to-others",
+    "add": [
+      "dejar",
+      "legar"
+    ],
+    "source": "https://dle.rae.es/transmitir",
+    "note": "Dejar y legar pueden expresar transmitir una cualidad, costumbre o conocimiento a otras personas."
+  },
+  {
+    "entry": "chapucero-persona-que-trabaja-sin-cuidado",
+    "add": [
+      "incompetente",
+      "inepto",
+      "negado",
+      "patoso"
+    ],
+    "source": "https://dle.rae.es/chapucero",
+    "note": "Estas voces pueden describir a alguien poco hábil o que trabaja mal; negado es coloquial."
+  },
+  {
+    "entry": "sucumbir-morir-a-causa-de-algo",
+    "add": [
+      "caer muerto",
+      "dejar de existir",
+      "diñar",
+      "entregar el alma",
+      "espichar",
+      "estirar la pata",
+      "expirar",
+      "fallecer",
+      "fenecer",
+      "finar",
+      "hincar el pico",
+      "liar el petate",
+      "perder la vida",
+      "perecer"
+    ],
+    "source": "https://dle.rae.es/sucumbir",
+    "note": "Estas voces y expresiones pueden significar morir; algunas son coloquiales o humorísticas."
+  },
+  {
+    "entry": "rigurosidad-1574-3",
+    "add": [
+      "inclemencia",
+      "rigor",
+      "severidad"
+    ],
+    "source": "https://dle.rae.es/rigurosidad",
+    "note": "Inclemencia, rigor y severidad pueden expresar la intensidad extrema de condiciones como el frío."
+  },
+  {
+    "entry": "temblar-1576-2",
+    "add": [
+      "agitar",
+      "sacudir"
+    ],
+    "source": "https://dle.rae.es/temblar",
+    "note": "Agitar y sacudir pueden describir el movimiento sísmico de la tierra."
+  },
+  {
+    "entry": "tonada-melody",
+    "add": [
+      "canción",
+      "canto"
+    ],
+    "source": "https://dle.rae.es/tonada",
+    "note": "Canción y canto pueden referirse a la melodía o música de una composición vocal."
+  },
+  {
+    "entry": "topetazo-object-collision",
+    "add": [
+      "golpe"
+    ],
+    "source": "https://dle.rae.es/topetazo",
+    "note": "Golpe puede designar el choque de un objeto contra otro."
+  },
+  {
+    "entry": "vanidad-falta-fundamento",
+    "add": [
+      "insignificancia",
+      "vacío"
+    ],
+    "source": "https://dle.rae.es/vanidad",
+    "note": "Insignificancia y vacío pueden expresar falta de valor o contenido sólido."
+  },
+  {
+    "entry": "tortuosidad-conducta-indirecta",
+    "add": [
+      "complicación"
+    ],
+    "source": "https://dle.rae.es/tortuosidad",
+    "note": "Complicación puede describir el carácter indirecto o enrevesado de una conducta."
+  },
+  {
+    "entry": "ajustar-adaptar-norma",
+    "add": [
+      "acomodar"
+    ],
+    "source": "https://dle.rae.es/ajustar",
+    "note": "Acomodar puede significar adaptar algo a una norma o situación."
+  },
+  {
+    "entry": "ajustar-apretar-partes",
+    "add": [
+      "tensar"
+    ],
+    "source": "https://dle.rae.es/ajustar",
+    "note": "Tensar puede significar apretar o poner tirantes las partes de algo."
+  },
+  {
+    "entry": "ajustar-venir-justo",
+    "add": [
+      "corresponder"
+    ],
+    "source": "https://dle.rae.es/ajustar",
+    "note": "Corresponder puede significar encajar o ajustarse bien."
+  },
+  {
+    "entry": "sumir-hacer-caer-estado",
+    "add": [
+      "sumergir"
+    ],
+    "source": "https://dle.rae.es/sumir",
+    "note": "Sumergir puede significar hacer que alguien o algo entre profundamente en un estado o situación."
+  },
+  {
+    "entry": "tentador-atractivo",
+    "add": [
+      "incitador",
+      "incitante"
+    ],
+    "source": "https://dle.rae.es/tentador",
+    "note": "Incitador e incitante describen algo que impulsa o tienta a aceptar o hacer algo."
+  },
+  {
+    "entry": "severo-grave-o-intenso",
+    "add": [
+      "serio",
+      "terrible"
+    ],
+    "source": "https://dle.rae.es/severo",
+    "note": "Serio y terrible pueden describir un problema o enfermedad grave o intenso."
   }
 ]

@@ -156367,5 +156367,195 @@
     "id": "arthroscopy",
     "word": "Arthroscopy",
     "reason": "A procedure for examining or treating the inside of a joint with an arthroscope; it is specialist medical terminology."
+  },
+  {
+    "id": "articulator",
+    "word": "articulator",
+    "reason": "The word is uncommon; its general “person or thing that articulates” sense is vague, while the retained phonetics sense is specialist terminology."
+  },
+  {
+    "id": "round3520-articulator-phonetics",
+    "word": "articulator",
+    "reason": "A specialist phonetics term for an organ involved in producing speech sounds; little-known outside that field."
+  },
+  {
+    "id": "round3520-artifice-deception",
+    "word": "artifice",
+    "reason": "This duplicates the deception sense already covered by the retained «artifice» entry."
+  },
+  {
+    "id": "artificer",
+    "word": "Artificer",
+    "reason": "A rare, little-known word for a skilled craftsperson; the separate military sense is highly specialized."
+  },
+  {
+    "id": "artificer-2",
+    "word": "Artificer",
+    "reason": "A military job title for a serviceman trained in mechanics; specialized and little-known vocabulary."
+  },
+  {
+    "id": "round3520-artificer-inventor",
+    "word": "artificer",
+    "reason": "An uncommon literary term for an ingenious maker or inventor, covered by the retained common words «inventor» and «maker»."
+  },
+  {
+    "id": "artillery-3",
+    "word": "Artillery",
+    "reason": "The definition repeats the general meaning of the retained «artillery» entry rather than adding an independent sense."
+  },
+  {
+    "id": "round3521-artiodactyl-adjective",
+    "word": "artiodactyl",
+    "reason": "A specialist zoological classification for animals with an even number of toes; little-known and outside general vocabulary."
+  },
+  {
+    "id": "artistic",
+    "word": "artistic",
+    "reason": "A familiar, straightforward adjective for creativity or relation to art; it does not need an easy-read dictionary entry."
+  },
+  {
+    "id": "round3521-artistic-quality",
+    "word": "artistic",
+    "reason": "A familiar, straightforward sense of «artistic» meaning beautiful or pleasingly arranged; no separate entry is needed."
+  },
+  {
+    "id": "round3521-artistic-talent",
+    "word": "artistic",
+    "reason": "A familiar, straightforward sense of «artistic» that does not need a separate easy-read entry."
+  },
+  {
+    "id": "aryan",
+    "word": "Aryan",
+    "reason": "Ethnic and historical label rather than general vocabulary; Collins notes that the racial sense was misused by Nazi ideology and is avoided in modern use."
+  },
+  {
+    "id": "round3521-aryan-adjective",
+    "word": "Aryan",
+    "reason": "Ethnic and historical adjective, outside general vocabulary; modern use is avoided because of its association with Nazi racial ideology."
+  },
+  {
+    "id": "asbestosis",
+    "word": "Asbestosis",
+    "reason": "A little-known specialist medical term for a disease caused by asbestos exposure; too narrow for the general vocabulary list."
+  },
+  {
+    "id": "ash",
+    "word": "ash",
+    "reason": "A familiar basic word for the residue left by burning; its meaning is straightforward and does not need a separate easy-read entry."
+  },
+  {
+    "id": "ashamed",
+    "word": "ashamed",
+    "reason": "A familiar, basic adjective with a straightforward meaning; it does not need a separate easy-read entry."
+  },
+  {
+    "id": "round3523-ashamed-reluctant",
+    "word": "ashamed",
+    "reason": "A secondary, straightforward sense of the familiar word «ashamed»; it does not need a separate entry."
+  },
+  {
+    "id": "ashen",
+    "word": "Ashen",
+    "reason": "An uncommon descriptive adjective whose meaning is readily explained by the familiar word «pale»."
+  },
+  {
+    "id": "round3523-ash-remains",
+    "word": "ashes",
+    "reason": "A straightforward sense of the familiar word «ashes», meaning cremated remains; no separate entry is needed."
+  },
+  {
+    "id": "ashlar",
+    "word": "ashlar",
+    "reason": "A specialist architectural term for dressed building stone, little-known outside construction and architecture."
+  },
+  {
+    "id": "round3523-ashlar-masonry",
+    "word": "ashlar",
+    "reason": "Specialist architectural terminology for masonry built with ashlar blocks."
+  },
+  {
+    "id": "round3523-ashlar-veneer",
+    "word": "ashlar",
+    "reason": "Specialist architectural terminology for a thin stone facing; little-known outside construction."
+  },
+  {
+    "id": "ashy",
+    "word": "Ashy",
+    "reason": "Derivado descriptivo y transparente de «ash»; su acepción significa cubierto de ceniza o del color de la ceniza y no necesita una ficha independiente."
+  },
+  {
+    "id": "round3524-ask-finance",
+    "word": "ask",
+    "reason": "A narrow financial term for a security’s lowest selling price; little-known outside securities trading."
+  },
+  {
+    "id": "round3524-ask-invite",
+    "word": "ask",
+    "reason": "A common, straightforward use of the familiar verb “ask”; it does not need a separate easy-read entry."
+  },
+  {
+    "id": "round3524-ask-noun",
+    "word": "ask",
+    "reason": "A straightforward noun sense of the familiar verb “ask”, meaning a request or demand; no separate entry is needed."
+  },
+  {
+    "id": "round3524-ask-price",
+    "word": "ask",
+    "reason": "A common, straightforward use of “ask” to name a price; it does not need a separate entry."
+  },
+  {
+    "id": "round3524-ask-request",
+    "word": "ask",
+    "reason": "A basic, familiar use of “ask” meaning to request something; no separate entry is needed."
+  },
+  {
+    "id": "round3524-ask-require",
+    "word": "ask",
+    "reason": "A familiar, straightforward use of “ask” meaning to need or require; no separate entry is needed."
+  },
+  {
+    "id": "round3524-ask-for-trouble",
+    "word": "ask for",
+    "reason": "A familiar phrase meaning to behave provocatively and invite trouble; it does not need an entry in this dictionary."
+  },
+  {
+    "id": "ask-for-it",
+    "word": "Ask for it",
+    "reason": "A familiar phrase equivalent to “ask for trouble”; no separate entry is needed."
+  },
+  {
+    "id": "asp",
+    "word": "Asp",
+    "reason": "A name for several venomous snake species, including cobras and vipers; excluded as an animal name."
+  },
+  {
+    "id": "round3525-asp-egyptian",
+    "word": "asp",
+    "reason": "A species-specific name for the Egyptian cobra, tied to a historical account; excluded as an animal name."
+  },
+  {
+    "id": "round3525-asp-viper",
+    "word": "asp",
+    "reason": "A species-specific name for a viper found in southern Europe; excluded as an animal name."
+  },
+  {
+    "id": "aspergillosis",
+    "word": "Aspergillosis",
+    "reason": "Collins marks the fungal infection as rare; it is a little-known, highly specific medical term."
+  },
+  {
+    "id": "asphalt-3",
+    "word": "Asphalt",
+    "reason": "A straightforward verb derived from the familiar noun “asphalt”, meaning to cover something with it."
+  },
+  {
+    "id": "round3527-asphalt-paving-mixture",
+    "word": "asphalt",
+    "reason": "A construction-specific sense for a paving mixture, already covered by the retained general asphalt entry."
+  },
+  {
+    "id": "asphalt-paver",
+    "word": "Asphalt paver",
+    "reason": "A specialist construction-machine name, little-known outside road building."
   }
 ]

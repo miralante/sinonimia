@@ -2908,5 +2908,5310 @@
     "entry": "tail",
     "candidate": "hindquarters",
     "reason": "The source gloss refers to a human buttock, while this card defines an animal appendage or trailing part; the senses differ."
+  },
+  {
+    "entry": "tail",
+    "candidate": "keister",
+    "reason": "The candidate was generated from the human-buttocks synset, while this card covers an animal tail, a trailing part, or a queue; the source sense does not match."
+  },
+  {
+    "entry": "tail",
+    "candidate": "nates",
+    "reason": "The candidate was generated from the human-buttocks synset, while this card covers an animal tail, a trailing part, or a queue; the source sense does not match."
+  },
+  {
+    "entry": "tail",
+    "candidate": "posterior",
+    "reason": "The candidate was generated from the human-buttocks synset, while this card covers an animal tail, a trailing part, or a queue; the source sense does not match."
+  },
+  {
+    "entry": "tail",
+    "candidate": "prat",
+    "reason": "The candidate was generated from the human-buttocks synset, while this card covers an animal tail, a trailing part, or a queue; the source sense does not match."
+  },
+  {
+    "entry": "tail",
+    "candidate": "rear",
+    "reason": "The candidate was generated from the human-buttocks synset, while this card covers an animal tail, a trailing part, or a queue; the source sense does not match."
+  },
+  {
+    "entry": "tail",
+    "candidate": "rump",
+    "reason": "The candidate was generated from the human-buttocks synset, while this card covers an animal tail, a trailing part, or a queue; the source sense does not match."
+  },
+  {
+    "entry": "tail",
+    "candidate": "seat",
+    "reason": "The candidate was generated from the human-buttocks synset, while this card covers an animal tail, a trailing part, or a queue; the source sense does not match."
+  },
+  {
+    "entry": "tail",
+    "candidate": "stern",
+    "reason": "The candidate was generated from the human-buttocks synset, while this card covers an animal tail, a trailing part, or a queue; the source sense does not match."
+  },
+  {
+    "entry": "tail",
+    "candidate": "tail end",
+    "reason": "The candidate was generated from the human-buttocks synset, while this card covers an animal tail, a trailing part, or a queue; the source sense does not match."
+  },
+  {
+    "entry": "tail",
+    "candidate": "tooshie",
+    "reason": "The candidate was generated from the human-buttocks synset, while this card covers an animal tail, a trailing part, or a queue; the source sense does not match."
+  },
+  {
+    "entry": "tail",
+    "candidate": "tush",
+    "reason": "The candidate was generated from the human-buttocks synset, while this card covers an animal tail, a trailing part, or a queue; the source sense does not match."
+  },
+  {
+    "entry": "guarantee",
+    "candidate": "warrantee",
+    "reason": "Warrantee is the recipient of a warranty, a person rather than the guarantee or assurance itself."
+  },
+  {
+    "entry": "request",
+    "candidate": "bespeak",
+    "reason": "Bespeak is dated or formal and often means order or indicate; it is not a general current equivalent of asking for something."
+  },
+  {
+    "entry": "request",
+    "candidate": "call for",
+    "reason": "Call for commonly means require or demand, not make a formal or polite request."
+  },
+  {
+    "entry": "request",
+    "candidate": "quest",
+    "reason": "Quest means a search or pursuit, not an act of asking."
+  },
+  {
+    "entry": "judgment",
+    "candidate": "sagaciousness",
+    "reason": "This derivative is uncommon and redundant once the established equivalent sagacity is included."
+  },
+  {
+    "entry": "sober",
+    "candidate": "unplayful",
+    "reason": "Unplayful means lacking playfulness; that sense is not included in this card’s meanings of sober."
+  },
+  {
+    "entry": "pain",
+    "candidate": "hurt",
+    "reason": "The source candidate is a verb meaning to cause emotional anguish; this card defines the noun pain, so the part of speech and sense do not match."
+  },
+  {
+    "entry": "suspicious",
+    "candidate": "funny",
+    "reason": "Funny commonly means strange or humorous and does not necessarily imply suspicion; fishy and shady cover the relevant informal sense."
+  },
+  {
+    "entry": "gatekeeper",
+    "candidate": "hall porter",
+    "reason": "A hall porter is a specific building attendant role, narrower than the access-control concept."
+  },
+  {
+    "entry": "gatekeeper",
+    "candidate": "ostiary",
+    "reason": "Ostiary is a rare, specialized church office and is not a general gatekeeper."
+  },
+  {
+    "entry": "gatekeeper",
+    "candidate": "porter",
+    "reason": "Porter has several occupational senses and does not consistently denote a person controlling access."
+  },
+  {
+    "entry": "goalkeeper",
+    "candidate": "netkeeper",
+    "reason": "Netkeeper is a rare, dated or sport-specific label; it is not a current general variant useful for this card."
+  },
+  {
+    "entry": "con",
+    "candidate": "bunco",
+    "reason": "The candidate belongs to the narrower “deprive someone of money or property by deceit” sense; the card’s general verb sense is to deceive, so adding it would imply a financial or regional nuance not present in the definition."
+  },
+  {
+    "entry": "con",
+    "candidate": "defraud",
+    "reason": "The candidate belongs to the narrower “deprive someone of money or property by deceit” sense; the card’s general verb sense is to deceive, so adding it would imply a financial or regional nuance not present in the definition."
+  },
+  {
+    "entry": "con",
+    "candidate": "diddle",
+    "reason": "The candidate belongs to the narrower “deprive someone of money or property by deceit” sense; the card’s general verb sense is to deceive, so adding it would imply a financial or regional nuance not present in the definition."
+  },
+  {
+    "entry": "con",
+    "candidate": "goldbrick",
+    "reason": "The candidate belongs to the narrower “deprive someone of money or property by deceit” sense; the card’s general verb sense is to deceive, so adding it would imply a financial or regional nuance not present in the definition."
+  },
+  {
+    "entry": "con",
+    "candidate": "hornswoggle",
+    "reason": "The candidate belongs to the narrower “deprive someone of money or property by deceit” sense; the card’s general verb sense is to deceive, so adding it would imply a financial or regional nuance not present in the definition."
+  },
+  {
+    "entry": "con",
+    "candidate": "mulct",
+    "reason": "The candidate belongs to the narrower “deprive someone of money or property by deceit” sense; the card’s general verb sense is to deceive, so adding it would imply a financial or regional nuance not present in the definition."
+  },
+  {
+    "entry": "con",
+    "candidate": "nobble",
+    "reason": "The candidate belongs to the narrower “deprive someone of money or property by deceit” sense; the card’s general verb sense is to deceive, so adding it would imply a financial or regional nuance not present in the definition."
+  },
+  {
+    "entry": "con",
+    "candidate": "rook",
+    "reason": "The candidate belongs to the narrower “deprive someone of money or property by deceit” sense; the card’s general verb sense is to deceive, so adding it would imply a financial or regional nuance not present in the definition."
+  },
+  {
+    "entry": "con",
+    "candidate": "short-change",
+    "reason": "The candidate belongs to the narrower “deprive someone of money or property by deceit” sense; the card’s general verb sense is to deceive, so adding it would imply a financial or regional nuance not present in the definition."
+  },
+  {
+    "entry": "con",
+    "candidate": "swindle",
+    "reason": "The candidate belongs to the narrower “deprive someone of money or property by deceit” sense; the card’s general verb sense is to deceive, so adding it would imply a financial or regional nuance not present in the definition."
+  },
+  {
+    "entry": "con",
+    "candidate": "victimize",
+    "reason": "The candidate belongs to the narrower “deprive someone of money or property by deceit” sense; the card’s general verb sense is to deceive, so adding it would imply a financial or regional nuance not present in the definition."
+  },
+  {
+    "entry": "ascent",
+    "candidate": "acclivity",
+    "reason": "An acclivity is an upward slope, a place or terrain feature, not the act of moving or climbing upward."
+  },
+  {
+    "entry": "ascent",
+    "candidate": "raise",
+    "reason": "Raise is a verb or an increase, not the act of ascending."
+  },
+  {
+    "entry": "ascent",
+    "candidate": "upgrade",
+    "reason": "Upgrade means improve or promote; it is not movement upward."
+  },
+  {
+    "entry": "annex",
+    "candidate": "wing",
+    "reason": "A wing is a section extending from a building, not necessarily an added building as defined by annex."
+  },
+  {
+    "entry": "grip",
+    "candidate": "clench",
+    "reason": "Clench usually means close or contract tightly, a narrower action than grasping or holding firmly."
+  },
+  {
+    "entry": "grip",
+    "candidate": "clutches",
+    "reason": "Clutches is a context-specific plural noun for a tight hold; it is not a general equivalent for grip."
+  },
+  {
+    "entry": "get",
+    "candidate": "find",
+    "reason": "The source sense means receive a specified treatment, not the general act of obtaining or acquiring something."
+  },
+  {
+    "entry": "get",
+    "candidate": "incur",
+    "reason": "Incur means become subject to or bring upon oneself, usually something undesirable; it is narrower than get."
+  },
+  {
+    "entry": "enter",
+    "candidate": "come in",
+    "reason": "Come in adds movement toward the speaker and is not fully interchangeable with neutral enter."
+  },
+  {
+    "entry": "enter",
+    "candidate": "go in",
+    "reason": "Go in adds movement away from the speaker and is not fully interchangeable with neutral enter."
+  },
+  {
+    "entry": "enter",
+    "candidate": "move into",
+    "reason": "Move into commonly means relocate or begin occupying a place, not simply go inside it."
+  },
+  {
+    "entry": "fire",
+    "candidate": "displace",
+    "reason": "Displace means replace or remove from a position, not specifically dismiss from employment."
+  },
+  {
+    "entry": "fire",
+    "candidate": "force out",
+    "reason": "Force out implies pressure or compulsion and can describe resignation or removal from other roles."
+  },
+  {
+    "entry": "fire",
+    "candidate": "give notice",
+    "reason": "Giving notice may be done by either employer or employee and does not itself mean dismissal."
+  },
+  {
+    "entry": "fire",
+    "candidate": "send away",
+    "reason": "Send away is broader than dismissing someone from a job."
+  },
+  {
+    "entry": "label",
+    "candidate": "mark",
+    "reason": "The candidate is a verb meaning attach a label; the card defines the physical label noun."
+  },
+  {
+    "entry": "bar-code",
+    "candidate": "Universal Product Code",
+    "reason": "A Universal Product Code is one specific barcode standard, not a general equivalent for every barcode."
+  },
+  {
+    "entry": "pole",
+    "candidate": "perch",
+    "reason": "The source sense is a unit of length or area, not a long supporting rod."
+  },
+  {
+    "entry": "carnage",
+    "candidate": "mass murder",
+    "reason": "Mass murder implies intentional homicide; carnage also covers violent mass killing and destruction without that narrower intent."
+  },
+  {
+    "entry": "clothes",
+    "candidate": "wearing apparel",
+    "reason": "Wearing apparel is a formal or legalistic phrase rather than a natural everyday synonym."
+  },
+  {
+    "entry": "motive",
+    "candidate": "need",
+    "reason": "A need can be one reason for acting, but motive is a broader reason or intention."
+  },
+  {
+    "entry": "peril",
+    "candidate": "risk",
+    "reason": "Risk is the possibility of danger; peril is the serious or immediate danger itself."
+  },
+  {
+    "entry": "vestibule",
+    "candidate": "antechamber",
+    "reason": "An antechamber is a room before another room, not necessarily an entrance room."
+  },
+  {
+    "entry": "vestibule",
+    "candidate": "anteroom",
+    "reason": "An anteroom is a room before another room, not necessarily an entrance room."
+  },
+  {
+    "entry": "pack",
+    "candidate": "wad",
+    "reason": "Wad as a noun names the compressed mass produced, not the general act of packing; the verb is uncommon."
+  },
+  {
+    "entry": "absolution",
+    "candidate": "remittal",
+    "reason": "Remittal is uncommon and can mean cancellation or sending something back; “remission of sin” already captures the religious sense."
+  },
+  {
+    "entry": "plague",
+    "candidate": "pest",
+    "reason": "The word is ambiguous and commonly means a nuisance or harmful organism; the disease sense is rare, so omit it from the user-facing synonym set."
+  },
+  {
+    "entry": "performance",
+    "candidate": "carrying into action",
+    "reason": "This phrase is unnatural and less useful than the direct phrase carrying out."
+  },
+  {
+    "entry": "affection",
+    "candidate": "affectionateness",
+    "reason": "Affectionateness describes a disposition or quality, rather than the feeling itself."
+  },
+  {
+    "entry": "affection",
+    "candidate": "philia",
+    "reason": "Philia is a specialist Greek-derived term and not a common equivalent."
+  },
+  {
+    "entry": "affection",
+    "candidate": "warmheartedness",
+    "reason": "Warmheartedness is a personal disposition, not the feeling of fondness itself."
+  },
+  {
+    "entry": "affection",
+    "candidate": "warmness",
+    "reason": "Warmness is ambiguous and commonly physical; it is not a clear synonym for affection."
+  },
+  {
+    "entry": "treachery",
+    "candidate": "treason",
+    "reason": "Treason is betrayal of a state or sovereign and is narrower than betrayal of personal trust or loyalty."
+  },
+  {
+    "entry": "clandestine",
+    "candidate": "cloak-and-dagger",
+    "reason": "This idiom suggests espionage or dramatic intrigue, narrower and more marked than simply secret."
+  },
+  {
+    "entry": "clandestine",
+    "candidate": "hole-and-corner",
+    "reason": "This dated idiom has a disapproving, underhanded tone not present in the general meaning of clandestine."
+  },
+  {
+    "entry": "clandestine",
+    "candidate": "hugger-mugger",
+    "reason": "Rare and archaic expression for secrecy or confusion; not a useful current synonym."
+  },
+  {
+    "entry": "clandestine",
+    "candidate": "undercover",
+    "reason": "Undercover describes concealed identity or activity, often by an agent; it is narrower than secret in general."
+  },
+  {
+    "entry": "clandestine",
+    "candidate": "underground",
+    "reason": "Underground often describes an organized secret movement or subculture, not any secret act."
+  },
+  {
+    "entry": "dengue-fever",
+    "candidate": "dandy fever",
+    "reason": "Historical name for dengue, no longer a useful current search synonym."
+  },
+  {
+    "entry": "incarcerate",
+    "candidate": "lag",
+    "reason": "Lag is rare slang and does not offer a useful general synonym."
+  },
+  {
+    "entry": "incarcerate",
+    "candidate": "remand",
+    "reason": "Remand is a specific legal order to return someone to custody or send them for trial, not general imprisonment."
+  },
+  {
+    "entry": "inquiry",
+    "candidate": "interrogation",
+    "reason": "Interrogation is sustained or formal questioning, narrower than a general inquiry or request for information."
+  },
+  {
+    "entry": "spray",
+    "candidate": "nebuliser",
+    "reason": "A nebuliser is a specialized medical device, not a general spray device."
+  },
+  {
+    "entry": "spray",
+    "candidate": "nebulizer",
+    "reason": "A nebulizer is a specialized medical device, not a general spray device."
+  },
+  {
+    "entry": "stroke",
+    "candidate": "apoplexy",
+    "reason": "Apoplexy is an older and narrower medical term, often associated with sudden loss of consciousness or hemorrhage; it is not the general modern term for every stroke."
+  },
+  {
+    "entry": "mortality",
+    "candidate": "fatality rate",
+    "reason": "Fatality rate usually measures deaths among diagnosed cases, not the population mortality rate."
+  },
+  {
+    "entry": "appraise",
+    "candidate": "measure",
+    "reason": "Measure is broader and may estimate size or extent without estimating worth."
+  },
+  {
+    "entry": "straw-man",
+    "candidate": "scarer",
+    "reason": "Scarer is a broad agent noun and does not specifically mean a scarecrow."
+  },
+  {
+    "entry": "urticaria",
+    "candidate": "urtication",
+    "reason": "Urtication can mean irritation or a nettle-induced rash and is not a clear current synonym for allergic urticaria."
+  },
+  {
+    "entry": "otolaryngologist",
+    "candidate": "rhinolaryngologist",
+    "reason": "Rhinolaryngologist is an uncommon narrower specialist label and does not clearly cover the ear specialty in this entry."
+  },
+  {
+    "entry": "attack",
+    "candidate": "assail",
+    "reason": "The candidate source senses are verbs, while this card defines the noun action of an attack."
+  },
+  {
+    "entry": "alarm",
+    "candidate": "alarum",
+    "reason": "Alarum is an archaic spelling; it is not a useful current spelling variant."
+  },
+  {
+    "entry": "remind",
+    "candidate": "cue",
+    "reason": "Cue is limited to prompting a performer with forgotten words, not the general senses of remind."
+  },
+  {
+    "entry": "mortality",
+    "candidate": "deathrate",
+    "reason": "The standard form is the spaced phrase death rate, already present; the concatenated form is not standard."
+  },
+  {
+    "entry": "fondness",
+    "candidate": "affectionateness",
+    "reason": "This candidate has a different meaning or register: it describes a disposition, a broad metaphor, a specialized Greek term, or physical warmth rather than the feeling of fondness."
+  },
+  {
+    "entry": "fondness",
+    "candidate": "heart",
+    "reason": "This candidate has a different meaning or register: it describes a disposition, a broad metaphor, a specialized Greek term, or physical warmth rather than the feeling of fondness."
+  },
+  {
+    "entry": "fondness",
+    "candidate": "philia",
+    "reason": "This candidate has a different meaning or register: it describes a disposition, a broad metaphor, a specialized Greek term, or physical warmth rather than the feeling of fondness."
+  },
+  {
+    "entry": "fondness",
+    "candidate": "warmheartedness",
+    "reason": "This candidate has a different meaning or register: it describes a disposition, a broad metaphor, a specialized Greek term, or physical warmth rather than the feeling of fondness."
+  },
+  {
+    "entry": "fondness",
+    "candidate": "warmness",
+    "reason": "This candidate has a different meaning or register: it describes a disposition, a broad metaphor, a specialized Greek term, or physical warmth rather than the feeling of fondness."
+  },
+  {
+    "entry": "congestion",
+    "candidate": "over-crowding",
+    "reason": "The standard compound overcrowding is already included as a synonym; the hyphenated spelling adds no distinct meaning or useful concept."
+  },
+  {
+    "entry": "administration",
+    "candidate": "brass",
+    "reason": "The candidate names the officials or people administering an organization, whereas this card defines the work or process of managing it."
+  },
+  {
+    "entry": "administration",
+    "candidate": "establishment",
+    "reason": "Establishment names an organization or institution, not the work of managing it."
+  },
+  {
+    "entry": "administration",
+    "candidate": "governance",
+    "reason": "Governance describes systems or methods of governing; the source candidate is the governing body, a different sense from this card."
+  },
+  {
+    "entry": "administration",
+    "candidate": "governing body",
+    "reason": "This is the group of people who administer, not the work of managing an organization."
+  },
+  {
+    "entry": "administration",
+    "candidate": "organisation",
+    "reason": "An organisation is a structured group, not the administrative work performed for it."
+  },
+  {
+    "entry": "jubilant",
+    "candidate": "prideful",
+    "reason": "Prideful means proud and can be arrogant; it does not necessarily convey joy."
+  },
+  {
+    "entry": "jubilant",
+    "candidate": "triumphal",
+    "reason": "Triumphal describes something relating to victory or celebration, not a person’s joyful feeling."
+  },
+  {
+    "entry": "subdue",
+    "candidate": "get over",
+    "reason": "The source sense is successfully overcoming a difficulty; this card’s senses concern controlling, quieting, or conquering someone or something."
+  },
+  {
+    "entry": "subdue",
+    "candidate": "master",
+    "reason": "The source sense is successfully overcoming a difficulty; this card’s senses concern controlling, quieting, or conquering someone or something."
+  },
+  {
+    "entry": "subdue",
+    "candidate": "surmount",
+    "reason": "The source sense is successfully overcoming a difficulty; this card’s senses concern controlling, quieting, or conquering someone or something."
+  },
+  {
+    "entry": "abductor",
+    "candidate": "snatcher",
+    "reason": "A snatcher grabs or takes something quickly; the term does not necessarily mean abducting and detaining a person."
+  },
+  {
+    "entry": "abhorrent",
+    "candidate": "obscene",
+    "reason": "Obscene means indecent or offensive, not necessarily arousing strong disgust or hatred."
+  },
+  {
+    "entry": "insolation",
+    "candidate": "siriasis",
+    "reason": "The source refers to heatstroke after sun exposure, while this card defines the amount of solar energy reaching an area."
+  },
+  {
+    "entry": "insolation",
+    "candidate": "thermic fever",
+    "reason": "The source refers to heatstroke after sun exposure, not the amount of solar energy reaching an area."
+  },
+  {
+    "entry": "warehousing",
+    "candidate": "reposition",
+    "reason": "Reposition means place in a different position, not store goods in a warehouse."
+  },
+  {
+    "entry": "ensure",
+    "candidate": "insure",
+    "reason": "Insure normally means provide or buy insurance; it is not the standard spelling for ensure in this sense."
+  },
+  {
+    "entry": "insure",
+    "candidate": "underwrite",
+    "reason": "Underwrite is the insurer’s act of accepting or guaranteeing a risk, not the policyholder’s act of paying for insurance."
+  },
+  {
+    "entry": "collaborator",
+    "candidate": "pardner",
+    "reason": "Pardner is a dialectal pronunciation spelling of partner, not a standard synonym for collaborator."
+  },
+  {
+    "entry": "institute",
+    "candidate": "plant",
+    "reason": "Plant is informal and typically means to establish something in a place or introduce it into a context; it does not match the formal establishing sense here."
+  },
+  {
+    "entry": "abject",
+    "candidate": "low",
+    "reason": "Low is too broad and has many unrelated senses; it is not a clear synonym for abject in this entry."
+  },
+  {
+    "entry": "occur",
+    "candidate": "pass",
+    "reason": "Pass is highly ambiguous and does not clearly convey happen in this entry without context."
+  },
+  {
+    "entry": "wealthy",
+    "candidate": "substantial",
+    "reason": "Substantial generally means considerable in amount or importance, not specifically rich."
+  },
+  {
+    "entry": "acclaim",
+    "candidate": "spat",
+    "reason": "Spat is an uncommon and unclear candidate in this sense; clap is the direct, useful equivalent."
+  },
+  {
+    "entry": "stimulate",
+    "candidate": "brace",
+    "reason": "Brace usually means prepare or strengthen; it does not clearly mean stimulate in the sense shown."
+  },
+  {
+    "entry": "crouch",
+    "candidate": "scrunch",
+    "reason": "Scrunch means to squeeze or hunch up and does not clearly mean crouch in this context."
+  },
+  {
+    "entry": "crouch",
+    "candidate": "scrunch up",
+    "reason": "Scrunch up usually means curl, squeeze, or wrinkle up, not simply lower the body into a crouch."
+  },
+  {
+    "entry": "inflame",
+    "candidate": "heat",
+    "reason": "Heat has many senses and is not a clear general synonym for inflame in the emotional sense."
+  },
+  {
+    "entry": "inflame",
+    "candidate": "wake",
+    "reason": "Wake usually means stop sleeping or bring to awareness; it is not a clear equivalent here."
+  },
+  {
+    "entry": "aggravate",
+    "candidate": "exasperate",
+    "reason": "Exasperate means irritate or anger; it does not match the worsen-a-condition sense proposed by the source synset."
+  },
+  {
+    "entry": "insulator",
+    "candidate": "dielectric",
+    "reason": "A dielectric is a specific electrical insulating material, narrower than the heat, sound, or electricity insulator defined here."
+  },
+  {
+    "entry": "stir",
+    "candidate": "budge",
+    "reason": "Budge means move slightly, not mix a liquid or cause activity or a feeling."
+  },
+  {
+    "entry": "stir",
+    "candidate": "shift",
+    "reason": "Shift means move or change position, not mix or cause activity in the senses in this entry."
+  },
+  {
+    "entry": "hillock",
+    "candidate": "hammock",
+    "reason": "A hammock is a suspended bed; hummock is the candidate that means a small hill."
+  },
+  {
+    "entry": "cringe",
+    "candidate": "squinch",
+    "reason": "Squinch usually means squeeze or scrunch the eyes or face, not recoil from fear or pain."
+  },
+  {
+    "entry": "right-away",
+    "candidate": "directly",
+    "reason": "Directly has many senses, including in a straight line or without an intermediary; it is not a reliable synonym for immediately."
+  },
+  {
+    "entry": "haughtiness",
+    "candidate": "high-handedness",
+    "reason": "High-handedness is domineering or arbitrary conduct, not simply behaving with superior pride."
+  },
+  {
+    "entry": "rump",
+    "candidate": "posterior",
+    "reason": "Posterior most often refers to the human buttocks, while this entry defines the hindquarters of animals and the corresponding meat cut."
+  },
+  {
+    "entry": "unsportsmanlike",
+    "candidate": "cheating",
+    "reason": "Cheating is an act or method of gaining an unfair advantage, not an adjective describing conduct or play."
+  },
+  {
+    "entry": "pig-out",
+    "candidate": "satiate",
+    "reason": "Satiate means satisfy an appetite, not eat too much."
+  },
+  {
+    "entry": "pig-out",
+    "candidate": "overindulge",
+    "reason": "Overindulge means indulge excessively in any activity, not specifically eat a large amount."
+  },
+  {
+    "entry": "apostate",
+    "candidate": "ratter",
+    "reason": "Ratter usually means an informer or betrayer in a narrower slang sense, not generally someone who leaves a belief or cause."
+  },
+  {
+    "entry": "estimable",
+    "candidate": "good",
+    "reason": "Good is much broader and does not specifically mean worthy of respect or admiration."
+  },
+  {
+    "entry": "sophistry",
+    "candidate": "sophistication",
+    "reason": "Sophistication means refinement or complexity; it is not a deliberately misleading argument."
+  },
+  {
+    "entry": "muleteer",
+    "candidate": "skinner",
+    "reason": "Skinner is too broad and does not specifically mean someone who drives or tends mules."
+  },
+  {
+    "entry": "wrinkle",
+    "candidate": "seam",
+    "reason": "A seam is a join between pieces of material, not a small fold or line."
+  },
+  {
+    "entry": "besiege",
+    "candidate": "circumvent",
+    "reason": "Circumvent means go around or avoid, not surround a place with armed forces."
+  },
+  {
+    "entry": "beset",
+    "candidate": "provoke",
+    "reason": "Provoke means cause a reaction or anger, not continually trouble or harass someone."
+  },
+  {
+    "entry": "assert",
+    "candidate": "swan",
+    "reason": "Swan is not a common or clear verb meaning to assert; the candidate is too obscure and ambiguous for this entry."
+  },
+  {
+    "entry": "assert",
+    "candidate": "verify",
+    "reason": "Verify means establish that something is true, not state or assert it."
+  },
+  {
+    "entry": "fuss",
+    "candidate": "hustle",
+    "reason": "Hustle means move or work energetically, not excessive worry, bother, or commotion."
+  },
+  {
+    "entry": "thunderous",
+    "candidate": "thundery",
+    "reason": "Thundery means characterized by thunder or stormy weather, not necessarily very loud."
+  },
+  {
+    "entry": "automaton",
+    "candidate": "golem",
+    "reason": "A golem is a creature from folklore, not a machine that carries out instructions automatically."
+  },
+  {
+    "entry": "subjugate",
+    "candidate": "reduce",
+    "reason": "Reduce is too broad and does not by itself mean bring under control or force into subjection."
+  },
+  {
+    "entry": "bauble",
+    "candidate": "novelty",
+    "reason": "Novelty means something new or unusual, not necessarily a small decorative object."
+  },
+  {
+    "entry": "barbaric",
+    "candidate": "barbarian",
+    "reason": "Barbarian is primarily a noun for a person, while barbaric is an adjective."
+  },
+  {
+    "entry": "muddy",
+    "candidate": "dingy",
+    "reason": "Dingy means dull or dirty-looking, not necessarily covered with or containing mud."
+  },
+  {
+    "entry": "batholith",
+    "candidate": "plutonic rock",
+    "reason": "Plutonic rock is a broad rock category; a batholith is one large mass formed from such rock."
+  },
+  {
+    "entry": "bum",
+    "candidate": "arse",
+    "reason": "Arse is a vulgar regional equivalent and is not appropriate as an unmarked general synonym."
+  },
+  {
+    "entry": "bum",
+    "candidate": "ass",
+    "reason": "Ass is vulgar and highly informal; it is not an unmarked general synonym."
+  },
+  {
+    "entry": "bum",
+    "candidate": "can",
+    "reason": "Can is highly informal and context-dependent slang, so it is not a clear general synonym."
+  },
+  {
+    "entry": "bum",
+    "candidate": "fanny",
+    "reason": "Fanny means buttocks in some varieties of English but refers to female genitalia in others, making it ambiguous."
+  },
+  {
+    "entry": "bum",
+    "candidate": "prat",
+    "reason": "Prat commonly means a foolish person in British English, not the body part."
+  },
+  {
+    "entry": "bipartite",
+    "candidate": "two-way",
+    "reason": "Two-way usually means operating or moving in two directions, not divided into two parts."
+  },
+  {
+    "entry": "wield",
+    "candidate": "manage",
+    "reason": "Manage is too broad and does not specifically mean hold and use a tool or weapon."
+  },
+  {
+    "entry": "squealer",
+    "candidate": "blabber",
+    "reason": "Blabber is someone who talks excessively, not necessarily someone who reveals confidential information."
+  },
+  {
+    "entry": "spark-plug",
+    "candidate": "plug",
+    "reason": "Plug is far too broad and can refer to many devices or objects; it does not specifically mean a spark plug."
+  },
+  {
+    "entry": "rowdiness",
+    "candidate": "roughness",
+    "reason": "Roughness can mean harshness or violence, but does not necessarily mean noisy, unruly behavior."
+  },
+  {
+    "entry": "pith",
+    "candidate": "inwardness",
+    "reason": "Inwardness means an internal quality or state, not the essential part of an idea."
+  },
+  {
+    "entry": "cabalistic",
+    "candidate": "cryptic",
+    "reason": "Cryptic means obscure or mysterious, while cabalistic relates to the Kabbalah."
+  },
+  {
+    "entry": "cabalistic",
+    "candidate": "cryptical",
+    "reason": "Cryptical means obscure or mysterious, while cabalistic relates to the Kabbalah."
+  },
+  {
+    "entry": "cabalistic",
+    "candidate": "sibylline",
+    "reason": "Sibylline means prophetic or mysterious, not related to the Kabbalah."
+  },
+  {
+    "entry": "club",
+    "candidate": "gild",
+    "reason": "Gild is an archaic spelling of guild, a specific type of association rather than a general club."
+  },
+  {
+    "entry": "club",
+    "candidate": "guild",
+    "reason": "A guild is a specific association of people in a trade or craft, not a general club."
+  },
+  {
+    "entry": "club",
+    "candidate": "lodge",
+    "reason": "A lodge is a particular kind of organization or meeting place, not a general club."
+  },
+  {
+    "entry": "club",
+    "candidate": "order",
+    "reason": "An order is a formal society or institution, not a general club."
+  },
+  {
+    "entry": "clique",
+    "candidate": "camp",
+    "reason": "Camp can mean a faction or group sharing beliefs, but not necessarily a small exclusive social circle."
+  },
+  {
+    "entry": "clique",
+    "candidate": "pack",
+    "reason": "Pack usually means a group of animals or a group with a different, often hostile, implication."
+  },
+  {
+    "entry": "coterie",
+    "candidate": "camp",
+    "reason": "Camp can mean a faction, but not necessarily a close-knit exclusive group."
+  },
+  {
+    "entry": "coterie",
+    "candidate": "pack",
+    "reason": "Pack usually means a group of animals or a group with a different, often hostile, implication."
+  },
+  {
+    "entry": "kaolin",
+    "candidate": "china stone",
+    "reason": "China stone is a feldspathic rock used in ceramics, not the fine white clay kaolin."
+  },
+  {
+    "entry": "kaolin",
+    "candidate": "terra alba",
+    "reason": "Terra alba is a broad term for white earth or clay, not specifically kaolin."
+  },
+  {
+    "entry": "rattling",
+    "candidate": "alert",
+    "reason": "Alert means attentive or watchful, not lively or brisk."
+  },
+  {
+    "entry": "zephyr",
+    "candidate": "air",
+    "reason": "Air is the general substance surrounding us, not a gentle wind."
+  },
+  {
+    "entry": "cerium",
+    "candidate": "atomic number 58",
+    "reason": "Atomic number 58 identifies cerium but is not a synonym for the metal."
+  },
+  {
+    "entry": "vulgarity",
+    "candidate": "commonness",
+    "reason": "Commonness means the state of being ordinary or widespread, not lack of refinement."
+  },
+  {
+    "entry": "shanty",
+    "candidate": "hutch",
+    "reason": "A hutch is usually a small enclosure or cage, not a crude dwelling for people."
+  },
+  {
+    "entry": "chauvinism",
+    "candidate": "ultranationalism",
+    "reason": "Ultranationalism is a distinct political ideology and can be more extreme than excessive patriotism or group superiority."
+  },
+  {
+    "entry": "clutch",
+    "candidate": "clutches",
+    "reason": "Clutches is a plural form; the base noun clutch is already the headword and is not a separate synonym."
+  },
+  {
+    "entry": "coder",
+    "candidate": "software engineer",
+    "reason": "A software engineer designs systems and software, a broader professional role than someone who writes code."
+  },
+  {
+    "entry": "abridge",
+    "candidate": "cut",
+    "reason": "Cut can mean remove text or shorten it, but does not imply retaining the main ideas."
+  },
+  {
+    "entry": "typesetter",
+    "candidate": "typographer",
+    "reason": "A typographer designs or arranges type and page layout; this is a related but distinct role from a typesetter."
+  },
+  {
+    "entry": "concupiscent",
+    "candidate": "lusty",
+    "reason": "Lusty often means vigorous or robust, not characterized by strong sensual or sexual desire."
+  },
+  {
+    "entry": "condition",
+    "candidate": "consideration",
+    "reason": "A consideration is a factor to take into account, not a state, circumstance, or requirement."
+  },
+  {
+    "entry": "confine",
+    "candidate": "throttle",
+    "reason": "Throttle usually means choke, suppress, or control forcefully; it is not a clear general synonym for confine."
+  },
+  {
+    "entry": "comforter",
+    "candidate": "comfort",
+    "reason": "Comfort is an emotion or act of consolation, not a thick bed covering."
+  },
+  {
+    "entry": "congest",
+    "candidate": "crap up",
+    "reason": "Crap up is vulgar and ambiguous, so it is not a useful general synonym for obstruct."
+  },
+  {
+    "entry": "consumptive",
+    "candidate": "lunger",
+    "reason": "Lunger is a noun for a person with pulmonary tuberculosis, while this entry defines an adjective."
+  },
+  {
+    "entry": "conventionalism",
+    "candidate": "convention",
+    "reason": "A convention is an established practice; conventionalism is adherence to conventions or a doctrine about them."
+  },
+  {
+    "entry": "pert",
+    "candidate": "irreverent",
+    "reason": "Irreverent means lacking respect for authority or sacred things; it does not necessarily mean lively, saucy, or impertinent."
+  },
+  {
+    "entry": "huff",
+    "candidate": "chuff",
+    "reason": "Chuff usually refers to a puffing or engine sound, not a short angry or annoyed breath."
+  },
+  {
+    "entry": "cosmogonic",
+    "candidate": "cosmogenic",
+    "reason": "Cosmogenic means produced by cosmic rays, not relating to the origin or development of the universe."
+  },
+  {
+    "entry": "woeful",
+    "candidate": "deplorable",
+    "reason": "Deplorable usually means shockingly bad or deserving condemnation, not sad or full of sorrow."
+  },
+  {
+    "entry": "woeful",
+    "candidate": "execrable",
+    "reason": "Execrable means extremely bad or detestable, not sad or full of sorrow."
+  },
+  {
+    "entry": "boldness",
+    "candidate": "hardiness",
+    "reason": "Hardiness is toughness or ability to endure difficult conditions, not bravery or confidence."
+  },
+  {
+    "entry": "supplant",
+    "candidate": "supervene upon",
+    "reason": "Supervene upon means occur later or as a consequence, not take someone’s or something’s place."
+  },
+  {
+    "entry": "overthrow",
+    "candidate": "subvert",
+    "reason": "Subvert means undermine or weaken a system, not directly remove a ruler or government from power."
+  },
+  {
+    "entry": "disenchantment",
+    "candidate": "disillusion",
+    "reason": "Disillusion is usually the act of freeing someone from false beliefs; disenchantment is the resulting feeling of disappointment."
+  },
+  {
+    "entry": "cultural",
+    "candidate": "artistic",
+    "reason": "«Artistic» se excluye como entrada por ser familiar y no necesitar explicación; se elimina como sinónimo para que no siga indexado como forma rechazada."
+  },
+  {
+    "entry": "aesthetic",
+    "candidate": "artistic",
+    "reason": "«Artistic» se excluye como entrada por ser familiar y no necesitar explicación; se elimina como sinónimo para que no siga indexado como forma rechazada."
+  },
+  {
+    "entry": "carelessness",
+    "candidate": "nonperformance",
+    "reason": "Nonperformance is failure to carry out a duty or agreement, not necessarily failure to give care or attention."
+  },
+  {
+    "entry": "unravel",
+    "candidate": "unscramble",
+    "reason": "Unscramble usually means put something into order or decode it, not separate tangled threads."
+  },
+  {
+    "entry": "devalue",
+    "candidate": "undervalue",
+    "reason": "Undervalue means assign too low a value; it does not mean officially lower a currency’s exchange value."
+  },
+  {
+    "entry": "defer",
+    "candidate": "remit",
+    "reason": "Remit means send something back, refer it, or cancel a debt; it does not generally mean postpone an event."
+  },
+  {
+    "entry": "dispense",
+    "candidate": "shell out",
+    "reason": "Shell out means pay or spend money, not distribute or administer something."
+  },
+  {
+    "entry": "wander",
+    "candidate": "roll",
+    "reason": "Roll means move by turning over, not move about without a fixed route or destination."
+  },
+  {
+    "entry": "erratum",
+    "candidate": "literal",
+    "reason": "Literal means exactly following the words or original sense; it is not a mistake in writing or printing."
+  },
+  {
+    "entry": "scrutinize",
+    "candidate": "audit",
+    "reason": "Audit is a specific examination of accounts or records, not a general synonym for examining anything carefully."
+  },
+  {
+    "entry": "spheric",
+    "candidate": "global",
+    "reason": "Global means worldwide or relating to the whole world, not shaped like a sphere."
+  },
+  {
+    "entry": "stolidity",
+    "candidate": "indifference",
+    "reason": "Indifference is lack of interest or concern, while stolidity describes an unemotional manner."
+  },
+  {
+    "entry": "strontium",
+    "candidate": "atomic number 38",
+    "reason": "Atomic number 38 identifies strontium but is not a synonym for the element."
+  },
+  {
+    "entry": "exacerbate",
+    "candidate": "exasperate",
+    "reason": "Exasperate means irritate or anger someone, not make a problem or illness worse."
+  },
+  {
+    "entry": "surpass",
+    "candidate": "surmount",
+    "reason": "Surmount means overcome an obstacle, not exceed or be better than someone or something."
+  },
+  {
+    "entry": "trinket",
+    "candidate": "novelty",
+    "reason": "Novelty means something new or unusual and does not necessarily describe a small ornament."
+  },
+  {
+    "entry": "wrangle",
+    "candidate": "words",
+    "reason": "Words is too broad and does not specifically mean an angry dispute."
+  },
+  {
+    "entry": "futile",
+    "candidate": "sleeveless",
+    "reason": "Sleeveless alone means without sleeves; only the idiom sleeveless errand means futile."
+  },
+  {
+    "entry": "hertz",
+    "candidate": "cycle",
+    "reason": "A cycle is one repetition of an event, not a frequency unit equal to one cycle per second."
+  },
+  {
+    "entry": "skim",
+    "candidate": "rake",
+    "reason": "Rake has many senses and does not clearly mean examine or read quickly in this entry."
+  },
+  {
+    "entry": "impassiveness",
+    "candidate": "indifference",
+    "reason": "Indifference is lack of interest or concern, not simply lack of emotional expression."
+  },
+  {
+    "entry": "impassivity",
+    "candidate": "indifference",
+    "reason": "Indifference is lack of interest or concern, not simply lack of emotional reaction."
+  },
+  {
+    "entry": "unskilled",
+    "candidate": "amateur",
+    "reason": "An amateur is a nonprofessional and may still be skilled; unskilled means lacking the skill."
+  },
+  {
+    "entry": "implement",
+    "candidate": "follow up",
+    "reason": "Follow up means take further action afterward, not put a plan into action."
+  },
+  {
+    "entry": "unsuitability",
+    "candidate": "ineptness",
+    "reason": "Ineptness is lack of skill or competence, not the state of being unsuitable for a purpose."
+  },
+  {
+    "entry": "incompatibility",
+    "candidate": "repugnance",
+    "reason": "Repugnance means strong dislike or opposition and is not a clear general synonym for incompatibility."
+  },
+  {
+    "entry": "unconnected",
+    "candidate": "confused",
+    "reason": "Confused means unclear or disordered, not physically separate or unlinked."
+  },
+  {
+    "entry": "unconnected",
+    "candidate": "disordered",
+    "reason": "Disordered means lacking order, not physically separate or unlinked."
+  },
+  {
+    "entry": "unconnected",
+    "candidate": "garbled",
+    "reason": "Garbled means confused or distorted, usually of information, not physically unlinked."
+  },
+  {
+    "entry": "unconnected",
+    "candidate": "illogical",
+    "reason": "Illogical means not following logic, not physically separate or unlinked."
+  },
+  {
+    "entry": "inscrutable",
+    "candidate": "deep",
+    "reason": "Deep can mean profound, but does not necessarily mean difficult to understand or read."
+  },
+  {
+    "entry": "inexorable",
+    "candidate": "grim",
+    "reason": "Grim means stern or gloomy, not impossible to persuade or stop."
+  },
+  {
+    "entry": "inexorable",
+    "candidate": "stern",
+    "reason": "Stern means strict or severe, not necessarily unwilling to change or impossible to stop."
+  },
+  {
+    "entry": "innumerable",
+    "candidate": "infinite",
+    "reason": "Infinite means without any limit, while innumerable means too many to count; the terms are not always interchangeable."
+  },
+  {
+    "entry": "insurgent",
+    "candidate": "freedom fighter",
+    "reason": "Freedom fighter is a favorable political label for some insurgents, not a neutral synonym."
+  },
+  {
+    "entry": "insurrectionist",
+    "candidate": "freedom fighter",
+    "reason": "Freedom fighter is a favorable political label for some insurgents, not a neutral synonym."
+  },
+  {
+    "entry": "rebel",
+    "candidate": "freedom fighter",
+    "reason": "Freedom fighter is a favorable political label for some rebels, not a neutral synonym."
+  },
+  {
+    "entry": "seditious",
+    "candidate": "insurgent",
+    "reason": "Insurgent describes a person or group in rebellion; seditious describes speech or conduct that encourages rebellion."
+  },
+  {
+    "entry": "intelligible",
+    "candidate": "perceivable",
+    "reason": "Perceivable means detectable by the senses, not necessarily clear enough to be understood."
+  },
+  {
+    "entry": "understandable",
+    "candidate": "perceivable",
+    "reason": "Perceivable means able to be sensed, not necessarily easy to understand."
+  },
+  {
+    "entry": "introspective",
+    "candidate": "introverted",
+    "reason": "Introverted describes a personality directed inward or socially reserved, not the act of examining one’s own thoughts."
+  },
+  {
+    "entry": "hovel",
+    "candidate": "hutch",
+    "reason": "A hutch is usually a small enclosure for animals or storage, not a run-down human dwelling."
+  },
+  {
+    "entry": "hippie",
+    "candidate": "hipster",
+    "reason": "A hipster is a distinct modern subculture, not a spelling variant or synonym of hippie."
+  },
+  {
+    "entry": "rhytidectomy",
+    "candidate": "cosmetic surgery",
+    "reason": "Cosmetic surgery is a broader category that includes procedures other than a facelift."
+  },
+  {
+    "entry": "rhytidectomy",
+    "candidate": "lift",
+    "reason": "Lift is too broad and may refer to many cosmetic or non-cosmetic procedures."
+  },
+  {
+    "entry": "mercantile",
+    "candidate": "mercenary",
+    "reason": "Mercenary means motivated by personal gain, not relating to trade or commerce."
+  },
+  {
+    "entry": "millilitre",
+    "candidate": "mil",
+    "reason": "Mil commonly means one thousandth of an inch, not one thousandth of a litre."
+  },
+  {
+    "entry": "dwell",
+    "candidate": "populate",
+    "reason": "Populate means fill a place with inhabitants, not live there oneself."
+  },
+  {
+    "entry": "chigoe",
+    "candidate": "chigger",
+    "reason": "A chigger is a different mite; it is not the tropical flea known as a chigoe."
+  },
+  {
+    "entry": "diocese",
+    "candidate": "episcopate",
+    "reason": "Episcopate refers to the office or collective body of bishops, not the territory governed by one bishop."
+  },
+  {
+    "entry": "knoll",
+    "candidate": "hammock",
+    "reason": "Hammock most commonly means a suspended bed; the rare regional hill sense is ambiguous for a general synonym."
+  },
+  {
+    "entry": "ovoid",
+    "candidate": "prolate",
+    "reason": "Prolate means elongated or stretched along one axis, not simply egg-shaped or oval."
+  },
+  {
+    "entry": "crowbar",
+    "candidate": "pry",
+    "reason": "Pry is the action performed with a crowbar, not the tool itself."
+  },
+  {
+    "entry": "paleness",
+    "candidate": "lividity",
+    "reason": "Lividity is a bluish discoloration, especially after bruising or death, not ordinary pallor."
+  },
+  {
+    "entry": "paleness",
+    "candidate": "lividness",
+    "reason": "Lividness is a bluish or dark discoloration, not the state of being pale."
+  },
+  {
+    "entry": "paleness",
+    "candidate": "luridness",
+    "reason": "Luridness means shocking or glaring appearance, not lack of skin color."
+  },
+  {
+    "entry": "sparing",
+    "candidate": "scotch",
+    "reason": "Scotch is not a clear general synonym for economical or restrained use."
+  },
+  {
+    "entry": "sycophant",
+    "candidate": "lackey",
+    "reason": "A lackey is a servile follower, but need not flatter someone for personal advantage."
+  },
+  {
+    "entry": "thinking",
+    "candidate": "intelligent",
+    "reason": "Intelligent describes the capacity to reason, not the mental activity of forming ideas and choices."
+  },
+  {
+    "entry": "thingamabob",
+    "candidate": "gimmick",
+    "reason": "A gimmick is a device or trick, not a placeholder word for an object whose name is forgotten."
+  },
+  {
+    "entry": "thingamabob",
+    "candidate": "thingmabob",
+    "reason": "Thingmabob is a misspelling; the standard form is thingamabob."
+  },
+  {
+    "entry": "fold",
+    "candidate": "flexure",
+    "reason": "Flexure is a noun for bending or a bend, not a verb meaning bend one part over another."
+  },
+  {
+    "entry": "fold",
+    "candidate": "plication",
+    "reason": "Plication is the process or result of folding, not the verb fold."
+  },
+  {
+    "entry": "crease",
+    "candidate": "seam",
+    "reason": "A seam is a join between pieces of material, not a line or ridge made by folding."
+  },
+  {
+    "entry": "put-off",
+    "candidate": "remit",
+    "reason": "Remit means send back, refer, or cancel a debt; it does not generally mean postpone."
+  },
+  {
+    "entry": "praseodymium",
+    "candidate": "atomic number 59",
+    "reason": "Atomic number 59 identifies praseodymium but is not a synonym for the element."
+  },
+  {
+    "entry": "parody",
+    "candidate": "mockery",
+    "reason": "Mockery is ridicule or scorn, not necessarily a work that imitates another in a humorous or critical way."
+  },
+  {
+    "entry": "slit",
+    "candidate": "dent",
+    "reason": "A dent is an inward depression, not a long narrow cut or opening."
+  },
+  {
+    "entry": "slit",
+    "candidate": "prick",
+    "reason": "A prick is a small puncture, not a long narrow cut."
+  },
+  {
+    "entry": "rhenium",
+    "candidate": "atomic number 75",
+    "reason": "Atomic number 75 identifies rhenium but is not a synonym for the element."
+  },
+  {
+    "entry": "exude",
+    "candidate": "exudate",
+    "reason": "Exudate is a noun for liquid released from tissue, while exude is the verb describing the release."
+  },
+  {
+    "entry": "rivulet",
+    "candidate": "run",
+    "reason": "Run is a broad term for a stream or flow and does not specifically mean a very small stream."
+  },
+  {
+    "entry": "rhodium",
+    "candidate": "atomic number 45",
+    "reason": "Atomic number 45 identifies rhodium but is not a synonym for the element."
+  },
+  {
+    "entry": "seasoning",
+    "candidate": "flavorer",
+    "reason": "Flavorer is a person or agent that adds flavor, not the seasoning substance itself."
+  },
+  {
+    "entry": "seasoning",
+    "candidate": "flavourer",
+    "reason": "Flavourer is a person or agent that adds flavour, not the seasoning substance itself."
+  },
+  {
+    "entry": "seasoning",
+    "candidate": "seasoner",
+    "reason": "Seasoner refers to a person or device that seasons, not the seasoning substance or process."
+  },
+  {
+    "entry": "sedate",
+    "candidate": "tranquilize",
+    "reason": "Tranquilize is a verb meaning make calm, while sedate in this entry is an adjective."
+  },
+  {
+    "entry": "sedate",
+    "candidate": "tranquillise",
+    "reason": "Tranquillise is a verb meaning make calm, while sedate in this entry is an adjective."
+  },
+  {
+    "entry": "sedate",
+    "candidate": "tranquillize",
+    "reason": "Tranquillize is a verb meaning make calm, while sedate in this entry is an adjective."
+  },
+  {
+    "entry": "reap",
+    "candidate": "glean",
+    "reason": "Glean means gather what remains after a harvest, not cut and gather a crop."
+  },
+  {
+    "entry": "selenium",
+    "candidate": "atomic number 34",
+    "reason": "Atomic number 34 identifies selenium but is not a synonym for the element."
+  },
+  {
+    "entry": "soporific",
+    "candidate": "hypnagogic",
+    "reason": "Hypnagogic describes the state or experiences occurring while falling asleep, not something that induces sleep."
+  },
+  {
+    "entry": "soporific",
+    "candidate": "hypnogogic",
+    "reason": "Hypnogogic is a variant of hypnagogic and describes the transition into sleep, not a sleep-inducing agent."
+  },
+  {
+    "entry": "somniferous",
+    "candidate": "hypnagogic",
+    "reason": "Hypnagogic describes the state or experiences occurring while falling asleep, not something that induces sleep."
+  },
+  {
+    "entry": "somniferous",
+    "candidate": "hypnogogic",
+    "reason": "Hypnogogic is a variant of hypnagogic and describes the transition into sleep, not something that induces sleep."
+  },
+  {
+    "entry": "thallium",
+    "candidate": "atomic number 81",
+    "reason": "Atomic number 81 identifies thallium but is not a synonym for the element."
+  },
+  {
+    "entry": "technetium",
+    "candidate": "atomic number 43",
+    "reason": "Atomic number 43 identifies technetium but is not a synonym for the element."
+  },
+  {
+    "entry": "teleprinter",
+    "candidate": "telex",
+    "reason": "Telex is a communications system or service, not the printing device itself."
+  },
+  {
+    "entry": "teletypewriter",
+    "candidate": "telex",
+    "reason": "Telex is a communications system or service, not the printing device itself."
+  },
+  {
+    "entry": "theorizer",
+    "candidate": "idealogue",
+    "reason": "Idealogue means an impractical or doctrinaire ideologist, not someone who develops theories."
+  },
+  {
+    "entry": "shy",
+    "candidate": "unsure",
+    "reason": "Unsure means uncertain, which is broader than nervous or uncomfortable around other people."
+  },
+  {
+    "entry": "baffle",
+    "candidate": "get",
+    "reason": "Get is too broad and usually means understand; it is not a direct synonym for baffle."
+  },
+  {
+    "entry": "baffle",
+    "candidate": "stick",
+    "reason": "Stick has many senses and does not clearly mean leave someone unable to understand."
+  },
+  {
+    "entry": "baffle",
+    "candidate": "vex",
+    "reason": "Vex means annoy or irritate, not necessarily confuse or puzzle."
+  },
+  {
+    "entry": "tortuous",
+    "candidate": "voluminous",
+    "reason": "Voluminous means large or extensive, not full of twists and bends."
+  },
+  {
+    "entry": "verbose",
+    "candidate": "tedious",
+    "reason": "Tedious means boring or tiresome, not using more words than needed."
+  },
+  {
+    "entry": "xenon",
+    "candidate": "atomic number 54",
+    "reason": "Atomic number 54 identifies xenon but is not a synonym for the element."
+  },
+  {
+    "entry": "enigma",
+    "candidate": "secret",
+    "reason": "A secret is information kept hidden; it is not necessarily a person or thing that is difficult to understand."
+  },
+  {
+    "entry": "harry",
+    "candidate": "provoke",
+    "reason": "Provoke means incite or cause a reaction, not continually bother or demand something from someone."
+  },
+  {
+    "entry": "worship",
+    "candidate": "hero-worship",
+    "reason": "Hero-worship is figurative admiration of a person, not religious respect and love for a god."
+  },
+  {
+    "entry": "worship",
+    "candidate": "idolise",
+    "reason": "Idolise means admire someone excessively, not necessarily worship a deity."
+  },
+  {
+    "entry": "worship",
+    "candidate": "idolize",
+    "reason": "Idolize means admire someone excessively, not necessarily worship a deity."
+  },
+  {
+    "entry": "affirm",
+    "candidate": "verify",
+    "reason": "Verify means establish that something is true, not state it firmly."
+  },
+  {
+    "entry": "affirm",
+    "candidate": "swan",
+    "reason": "Swan is an obscure and unclear verb in this sense, not a useful standard synonym for affirm."
+  },
+  {
+    "entry": "booze",
+    "candidate": "John Barleycorn",
+    "reason": "John Barleycorn is a dated personification or allusion to alcohol, not a clear synonym for alcoholic drink."
+  },
+  {
+    "entry": "scare-off",
+    "candidate": "pall",
+    "reason": "Pall means become dull or lose interest, not frighten someone away."
+  },
+  {
+    "entry": "student",
+    "candidate": "assimilator",
+    "reason": "An assimilator is someone who absorbs or integrates information, a narrower process than being a student."
+  },
+  {
+    "entry": "clap",
+    "candidate": "spat",
+    "reason": "Spat is an uncommon and unclear candidate for the act or sound of clapping."
+  },
+  {
+    "entry": "attest",
+    "candidate": "take the stand",
+    "reason": "Taking the stand is a specific courtroom action, not a general way to state or show that something is true."
+  },
+  {
+    "entry": "authenticity",
+    "candidate": "legitimacy",
+    "reason": "Legitimacy means lawfulness or acceptability, not necessarily genuineness or fidelity to an original source."
+  },
+  {
+    "entry": "booty",
+    "candidate": "dirty money",
+    "reason": "Dirty money is money obtained illegally, but booty can include valuable goods and is not necessarily money."
+  },
+  {
+    "entry": "bounce",
+    "candidate": "reverberate",
+    "reason": "Reverberate usually describes sound echoing or a continuing effect, not an object springing back."
+  },
+  {
+    "entry": "breeze",
+    "candidate": "air",
+    "reason": "Air is the general gas surrounding us, not a gentle wind."
+  },
+  {
+    "entry": "brutal",
+    "candidate": "roughshod",
+    "reason": "Roughshod describes domineering or inconsiderate conduct, not necessarily cruelty or violence."
+  },
+  {
+    "entry": "brutish",
+    "candidate": "brute",
+    "reason": "Brute is primarily a noun for a person or animal, while this entry is an adjective."
+  },
+  {
+    "entry": "dive",
+    "candidate": "plunk",
+    "reason": "Plunk means drop or place something heavily, not jump headfirst into water."
+  },
+  {
+    "entry": "wad",
+    "candidate": "compact",
+    "reason": "This is a verb meaning compress, not the defined noun mass."
+  },
+  {
+    "entry": "wad",
+    "candidate": "pack",
+    "reason": "This is a verb use or broader action, not the defined noun mass."
+  },
+  {
+    "entry": "bulge",
+    "candidate": "excrescence",
+    "reason": "Usually an abnormal growth or outgrowth; narrower than an ordinary bulge."
+  },
+  {
+    "entry": "bulge",
+    "candidate": "extrusion",
+    "reason": "Describes a process or a material forced outward, not a general rounded swelling."
+  },
+  {
+    "entry": "bulge",
+    "candidate": "gibbosity",
+    "reason": "Rare technical term for a specific convex shape."
+  },
+  {
+    "entry": "bulge",
+    "candidate": "gibbousness",
+    "reason": "Specific shape term, not a general synonym for a swelling."
+  },
+  {
+    "entry": "bulge",
+    "candidate": "jut",
+    "reason": "Primarily a verb for projecting outward."
+  },
+  {
+    "entry": "outing",
+    "candidate": "expedition",
+    "reason": "Usually a planned journey with a purpose, not a short pleasure outing."
+  },
+  {
+    "entry": "outing",
+    "candidate": "sashay",
+    "reason": "A manner of walking, not a trip or excursion."
+  },
+  {
+    "entry": "campaign",
+    "candidate": "effort",
+    "reason": "Too broad; an effort need not be an organized campaign."
+  },
+  {
+    "entry": "jerk",
+    "candidate": "jerking",
+    "reason": "Inflected form/process rather than a lexical synonym for the sudden movement."
+  },
+  {
+    "entry": "jerk",
+    "candidate": "saccade",
+    "reason": "Specific rapid eye movement, narrower than a general sudden movement."
+  },
+  {
+    "entry": "fuck",
+    "candidate": "do it",
+    "reason": "Vague phrase with many meanings."
+  },
+  {
+    "entry": "fuck",
+    "candidate": "eff",
+    "reason": "Euphemistic spelling/pronunciation of the headword, not an independent synonym."
+  },
+  {
+    "entry": "fuck",
+    "candidate": "have a go at it",
+    "reason": "Ambiguous idiom, commonly meaning to attempt something."
+  },
+  {
+    "entry": "fuck",
+    "candidate": "jazz",
+    "reason": "Not a standard synonym in the stated sense."
+  },
+  {
+    "entry": "fuck",
+    "candidate": "know",
+    "reason": "Only occurs in an archaic biblical phrase; too ambiguous without context."
+  },
+  {
+    "entry": "fuck",
+    "candidate": "love",
+    "reason": "Too broad; does not entail sexual intercourse."
+  },
+  {
+    "entry": "fuck",
+    "candidate": "make out",
+    "reason": "Usually means kissing or petting and does not entail intercourse."
+  },
+  {
+    "entry": "cardinal",
+    "candidate": "primal",
+    "reason": "Means original or fundamental, not necessarily most important."
+  },
+  {
+    "entry": "cargo",
+    "candidate": "loading",
+    "reason": "The act or process of loading, not the goods carried."
+  },
+  {
+    "entry": "crimson",
+    "candidate": "cerise",
+    "reason": "Usually a pinkish red, a distinct shade."
+  },
+  {
+    "entry": "crimson",
+    "candidate": "cherry",
+    "reason": "An imprecise shade label, not a stable synonym for deep vivid red."
+  },
+  {
+    "entry": "crimson",
+    "candidate": "red",
+    "reason": "Broader color category."
+  },
+  {
+    "entry": "crimson",
+    "candidate": "reddish",
+    "reason": "Means somewhat red; broader and less specific."
+  },
+  {
+    "entry": "crimson",
+    "candidate": "ruddy",
+    "reason": "Usually describes a healthy or flushed red complexion."
+  },
+  {
+    "entry": "ram",
+    "candidate": "random memory",
+    "reason": "Not an established expansion of the acronym."
+  },
+  {
+    "entry": "carriage",
+    "candidate": "passenger car",
+    "reason": "Railway carriage sense, not the defined horse-drawn vehicle."
+  },
+  {
+    "entry": "cataclysm",
+    "candidate": "tragedy",
+    "reason": "A tragedy may be personal or dramatic and need not be a destructive event."
+  },
+  {
+    "entry": "chill",
+    "candidate": "quiver",
+    "reason": "A quiver is a movement, not the cold or fearful sensation defined here."
+  },
+  {
+    "entry": "chill",
+    "candidate": "thrill",
+    "reason": "Excitement or pleasure, a different sensation."
+  },
+  {
+    "entry": "cay",
+    "candidate": "Florida key",
+    "reason": "Name for a geographically specific island group, not a general synonym."
+  },
+  {
+    "entry": "sentinel",
+    "candidate": "scout",
+    "reason": "A scout explores or gathers information; guarding is not inherent."
+  },
+  {
+    "entry": "sentinel",
+    "candidate": "spotter",
+    "reason": "A spotter observes or identifies, but need not guard a place."
+  },
+  {
+    "entry": "sentinel",
+    "candidate": "watch",
+    "reason": "Usually the act or period of keeping watch, not the guard itself."
+  },
+  {
+    "entry": "chlorine",
+    "candidate": "atomic number 17",
+    "reason": "Identifier for the element, not a lexical synonym."
+  },
+  {
+    "entry": "cobalt",
+    "candidate": "atomic number 27",
+    "reason": "Identifier for the element, not a lexical synonym."
+  },
+  {
+    "entry": "depot",
+    "candidate": "storage",
+    "reason": "Storage is an activity or condition, not the facility itself."
+  },
+  {
+    "entry": "coitus",
+    "candidate": "carnal knowledge",
+    "reason": "Euphemistic legal phrase with variable scope and dated usage."
+  },
+  {
+    "entry": "coitus",
+    "candidate": "relation",
+    "reason": "Too broad and ambiguous to mean sexual intercourse without context."
+  },
+  {
+    "entry": "permeate",
+    "candidate": "riddle",
+    "reason": "Usually means to perforate or fill with holes, a different action."
+  },
+  {
+    "entry": "conciliate",
+    "candidate": "gentle",
+    "reason": "Means make gentle or mild, not specifically win goodwill or appease."
+  },
+  {
+    "entry": "conquer",
+    "candidate": "stamp down",
+    "reason": "Means suppress or repress, not defeat and take control or overcome."
+  },
+  {
+    "entry": "conquer",
+    "candidate": "suppress",
+    "reason": "Means hold back or repress, not necessarily defeat or overcome."
+  },
+  {
+    "entry": "depot",
+    "candidate": "entrepot",
+    "reason": "A trading center or transshipment point, a specialized type of depot rather than a general equivalent."
+  },
+  {
+    "entry": "controversy",
+    "candidate": "arguing",
+    "reason": "A gerund/process, not the dispute or public argument itself."
+  },
+  {
+    "entry": "cutter",
+    "candidate": "cutlery",
+    "reason": "Cutlery is a set/category of eating utensils, not a cutting tool or machine."
+  },
+  {
+    "entry": "cosmology",
+    "candidate": "cosmogeny",
+    "reason": "Specifically the study or account of the universe's origin, narrower than cosmology."
+  },
+  {
+    "entry": "twilight",
+    "candidate": "fall",
+    "reason": "Ambiguous and usually refers to autumn or a downward movement."
+  },
+  {
+    "entry": "chromium",
+    "candidate": "atomic number 24",
+    "reason": "An identifier for the element, not a lexical synonym."
+  },
+  {
+    "entry": "cue",
+    "candidate": "remind",
+    "reason": "Verb sense; the defined entry is the signal itself."
+  },
+  {
+    "entry": "cultured",
+    "candidate": "polite",
+    "reason": "Politeness alone does not imply education or interest in the arts."
+  },
+  {
+    "entry": "summit",
+    "candidate": "superlative",
+    "reason": "Usually an adjective or grammatical form, not the highest point or level."
+  },
+  {
+    "entry": "inquisitive",
+    "candidate": "speculative",
+    "reason": "Means based on conjecture, not eager to learn or find out."
+  },
+  {
+    "entry": "inquisitive",
+    "candidate": "wondering",
+    "reason": "A state of uncertainty or thought, not a stable adjective meaning curious."
+  },
+  {
+    "entry": "kitschy",
+    "candidate": "bathetic",
+    "reason": "Means disappointingly anticlimactic, not kitsch-like or sentimental."
+  },
+  {
+    "entry": "dandy",
+    "candidate": "dude",
+    "reason": "Broad informal term for a man, with no necessary concern for dress."
+  },
+  {
+    "entry": "dandy",
+    "candidate": "gallant",
+    "reason": "Describes courteous or brave behavior, not a dandy's dress-consciousness."
+  },
+  {
+    "entry": "weak",
+    "candidate": "fallible",
+    "reason": "Means capable of making mistakes; not the defined physical-strength sense."
+  },
+  {
+    "entry": "weak",
+    "candidate": "imperfect",
+    "reason": "Means flawed or incomplete; not the defined physical-strength sense."
+  },
+  {
+    "entry": "deity",
+    "candidate": "immortal",
+    "reason": "An immortal need not be a god or goddess."
+  },
+  {
+    "entry": "deplorable",
+    "candidate": "distressing",
+    "reason": "Something distressing causes upset but need not itself be bad or deserving criticism."
+  },
+  {
+    "entry": "deplorable",
+    "candidate": "sad",
+    "reason": "Too broad; sad does not entail being unacceptable or deserving condemnation."
+  },
+  {
+    "entry": "disaster",
+    "candidate": "tragedy",
+    "reason": "A tragedy may be a personal or dramatic event without great physical damage or loss."
+  },
+  {
+    "entry": "appoint",
+    "candidate": "nominate",
+    "reason": "To nominate is to propose a candidate, not officially select or appoint them."
+  },
+  {
+    "entry": "tear",
+    "candidate": "snag",
+    "reason": "A snag is usually a small tear or catch, narrower than a general rip or split."
+  },
+  {
+    "entry": "devour",
+    "candidate": "go through",
+    "reason": "Ambiguous phrase that can mean use, read, or consume; not a stable synonym."
+  },
+  {
+    "entry": "divulge",
+    "candidate": "discover",
+    "reason": "Usually means learn or find out information, rather than reveal it to others."
+  },
+  {
+    "entry": "divulge",
+    "candidate": "unwrap",
+    "reason": "Primarily means remove wrapping; only metaphorically means reveal."
+  },
+  {
+    "entry": "effect",
+    "candidate": "event",
+    "reason": "An event is not necessarily a result caused by a prior event."
+  },
+  {
+    "entry": "thrust",
+    "candidate": "squeeze",
+    "reason": "Compressing between surfaces is distinct from a sudden forceful push."
+  },
+  {
+    "entry": "thrust",
+    "candidate": "stuff",
+    "reason": "Means pack or fill tightly, not push suddenly with force."
+  },
+  {
+    "entry": "feeble",
+    "candidate": "decrepit",
+    "reason": "Specifically suggests weakness from age or deterioration."
+  },
+  {
+    "entry": "feeble",
+    "candidate": "rickety",
+    "reason": "Means structurally shaky or in poor repair, not generally physically weak."
+  },
+  {
+    "entry": "feeble",
+    "candidate": "sapless",
+    "reason": "Means lacking vigor or vitality, usually not physical strength specifically."
+  },
+  {
+    "entry": "consignment",
+    "candidate": "loading",
+    "reason": "The process of loading, not the goods entrusted or transported."
+  },
+  {
+    "entry": "belch",
+    "candidate": "bubble",
+    "reason": "Usually means release bubbles, not noisily expel gas from the stomach."
+  },
+  {
+    "entry": "shudder",
+    "candidate": "thrill",
+    "reason": "Usually an exciting or pleasurable sensation, not a shiver or convulsive tremble."
+  },
+  {
+    "entry": "viewer",
+    "candidate": "witness",
+    "reason": "A witness sees an event; a viewer need not be present at or witness an event."
+  },
+  {
+    "entry": "spectral",
+    "candidate": "spiritual",
+    "reason": "Relates to spirit or religion broadly, not necessarily ghostlike."
+  },
+  {
+    "entry": "eternal",
+    "candidate": "ageless",
+    "reason": "Means not aging or old-fashioned, not necessarily lasting forever."
+  },
+  {
+    "entry": "eternal",
+    "candidate": "unceasing",
+    "reason": "Means continuing without interruption, but not necessarily forever."
+  },
+  {
+    "entry": "require",
+    "candidate": "ask",
+    "reason": "Asking for something does not mean it is necessary or required."
+  },
+  {
+    "entry": "require",
+    "candidate": "postulate",
+    "reason": "To postulate is to assume or propose as a basis, not to need or demand."
+  },
+  {
+    "entry": "ferocious",
+    "candidate": "furious",
+    "reason": "Usually means extremely angry; anger does not entail fierceness or violence."
+  },
+  {
+    "entry": "float",
+    "candidate": "blow",
+    "reason": "Means move by air current, not remain on or move across a liquid surface."
+  },
+  {
+    "entry": "force",
+    "candidate": "forcefulness",
+    "reason": "The quality of being forceful, not physical power itself."
+  },
+  {
+    "entry": "frustrate",
+    "candidate": "bilk",
+    "reason": "Means cheat or defraud, not prevent plans or efforts from succeeding."
+  },
+  {
+    "entry": "genetic",
+    "candidate": "transmissible",
+    "reason": "Can refer to infectious or transferable conditions, not specifically inherited genetic traits."
+  },
+  {
+    "entry": "genetic",
+    "candidate": "transmitted",
+    "reason": "Means passed on generally; not necessarily genetic or hereditary."
+  },
+  {
+    "entry": "genitalia",
+    "candidate": "crotch",
+    "reason": "The crotch is an external body region, not the reproductive organs themselves."
+  },
+  {
+    "entry": "global",
+    "candidate": "world",
+    "reason": "As a standalone noun it means the earth or humanity, not an adjective meaning worldwide."
+  },
+  {
+    "entry": "stew",
+    "candidate": "swither",
+    "reason": "Means hesitate or be uncertain, not a state of worry or agitation."
+  },
+  {
+    "entry": "heroic",
+    "candidate": "larger-than-life",
+    "reason": "Means unusually impressive or exaggerated in scale, not specifically related to heroes or heroic conduct."
+  },
+  {
+    "entry": "hydrogen",
+    "candidate": "atomic number 1",
+    "reason": "Identifier for the chemical element, not a lexical synonym."
+  },
+  {
+    "entry": "hostile",
+    "candidate": "uncongenial",
+    "reason": "Means unpleasant or not agreeable; does not necessarily express opposition or hostility."
+  },
+  {
+    "entry": "impediment",
+    "candidate": "hinderance",
+    "reason": "Nonstandard misspelling of hindrance; correct form is separately handled if present."
+  },
+  {
+    "entry": "impostor",
+    "candidate": "role player",
+    "reason": "A role player may act a role without deceiving anyone about identity or status."
+  },
+  {
+    "entry": "unreachable",
+    "candidate": "unapproachable",
+    "reason": "Usually describes a person who is difficult to approach, not a place or thing impossible to reach."
+  },
+  {
+    "entry": "unreachable",
+    "candidate": "unreached",
+    "reason": "Means not yet attained or contacted, not necessarily impossible to access."
+  },
+  {
+    "entry": "indecorous",
+    "candidate": "indecent",
+    "reason": "Often specifically means sexually offensive or morally improper, narrower and more loaded than poor decorum."
+  },
+  {
+    "entry": "indecorous",
+    "candidate": "uncomely",
+    "reason": "Usually means unattractive in appearance, not improper conduct or taste."
+  },
+  {
+    "entry": "ingest",
+    "candidate": "have",
+    "reason": "Too broad and context-dependent to mean take into the body."
+  },
+  {
+    "entry": "injustice",
+    "candidate": "shabbiness",
+    "reason": "Means poor quality or mean behavior broadly, not specifically an unfair act or lack of justice."
+  },
+  {
+    "entry": "immensity",
+    "candidate": "grandness",
+    "reason": "Usually grandeur or importance, not sheer size or extent."
+  },
+  {
+    "entry": "untouchable",
+    "candidate": "unobtainable",
+    "reason": "Impossible to obtain is a different sense from physically beyond reach of contact."
+  },
+  {
+    "entry": "untouchable",
+    "candidate": "unprocurable",
+    "reason": "Impossible to procure is a different sense from physically beyond reach of contact."
+  },
+  {
+    "entry": "intrigue",
+    "candidate": "connive",
+    "reason": "Verb meaning secretly cooperate or plot; candidate and entry use different parts of speech."
+  },
+  {
+    "entry": "irony",
+    "candidate": "caustic remark",
+    "reason": "A caustic remark can be insulting without expressing the opposite of what is meant."
+  },
+  {
+    "entry": "irony",
+    "candidate": "satire",
+    "reason": "Satire is a broader genre or mode of criticism and need not use verbal irony."
+  },
+  {
+    "entry": "irrefutable",
+    "candidate": "positive",
+    "reason": "Positive means certain or definite, but does not mean impossible to prove wrong."
+  },
+  {
+    "entry": "jaguar",
+    "candidate": "panther",
+    "reason": "Panther is a broad/common name for several large cats, not a specific synonym for jaguar."
+  },
+  {
+    "entry": "fuck-up",
+    "candidate": "bollocks",
+    "reason": "Usually an exclamation, noun, or profanity, not a verb meaning mishandle or make a mistake."
+  },
+  {
+    "entry": "batch",
+    "candidate": "deal",
+    "reason": "A large quantity or amount is not necessarily a group made or handled together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "flock",
+    "reason": "Usually a group of animals or people, not a batch of items handled together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "good deal",
+    "reason": "Means a large amount generally, not a batch grouped or handled together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "great deal",
+    "reason": "Means a large amount generally, not a batch grouped or handled together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "hatful",
+    "reason": "Means a large quantity, not a batch handled or made together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "heap",
+    "reason": "A pile or large amount is not necessarily a batch grouped or handled together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "mass",
+    "reason": "A large amount or body is not necessarily a batch grouped or handled together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "mess",
+    "reason": "A disorderly collection is not necessarily a batch handled together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "mickle",
+    "reason": "Means a large amount, not specifically a batch or grouped set."
+  },
+  {
+    "entry": "batch",
+    "candidate": "mint",
+    "reason": "Slang for a large amount of money, not a batch."
+  },
+  {
+    "entry": "batch",
+    "candidate": "mountain",
+    "reason": "Figurative large amount, not a batch grouped or handled together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "muckle",
+    "reason": "Means a large amount, not specifically a batch."
+  },
+  {
+    "entry": "batch",
+    "candidate": "passel",
+    "reason": "A group or large number, but not necessarily made or handled together as a batch."
+  },
+  {
+    "entry": "batch",
+    "candidate": "peck",
+    "reason": "A unit or large amount, not a batch handled together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "plenty",
+    "reason": "Means more than enough or a large amount, not a batch."
+  },
+  {
+    "entry": "batch",
+    "candidate": "pot",
+    "reason": "A large amount in some idioms, not a batch grouped or handled together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "quite a little",
+    "reason": "Means a considerable amount, not a batch grouped or handled together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "raft",
+    "reason": "Means a large number or amount, not a batch as defined."
+  },
+  {
+    "entry": "batch",
+    "candidate": "sight",
+    "reason": "Means a large number or amount in this phrase, not a batch."
+  },
+  {
+    "entry": "batch",
+    "candidate": "slew",
+    "reason": "Means a large number, not specifically a batch handled together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "spate",
+    "reason": "A sudden large number or amount, not a batch grouped or handled together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "stack",
+    "reason": "A pile or large number, not necessarily a batch handled together."
+  },
+  {
+    "entry": "batch",
+    "candidate": "tidy sum",
+    "reason": "A considerable amount of money, not a batch."
+  },
+  {
+    "entry": "batch",
+    "candidate": "wad",
+    "reason": "A mass or lump of material, not a batch grouped or handled together."
+  },
+  {
+    "entry": "wizard",
+    "candidate": "necromancer",
+    "reason": "A necromancer practices a specific kind of magic and is narrower than a wizard."
+  },
+  {
+    "entry": "wet",
+    "candidate": "besotted",
+    "reason": "Means drunk, a separate sense not included in the defined liquid-covered meaning of wet."
+  },
+  {
+    "entry": "wet",
+    "candidate": "blind drunk",
+    "reason": "Means drunk, a separate sense not included in the defined liquid-covered meaning of wet."
+  },
+  {
+    "entry": "wet",
+    "candidate": "blotto",
+    "reason": "Means drunk, a separate sense not included in the defined liquid-covered meaning of wet."
+  },
+  {
+    "entry": "wet",
+    "candidate": "cockeyed",
+    "reason": "Means drunk or askew, a separate sense not included in the definition."
+  },
+  {
+    "entry": "wet",
+    "candidate": "crocked",
+    "reason": "Means drunk, a separate sense not included in the defined liquid-covered meaning of wet."
+  },
+  {
+    "entry": "wet",
+    "candidate": "fuddled",
+    "reason": "Means confused or drunk, a separate sense not included in the definition."
+  },
+  {
+    "entry": "wet",
+    "candidate": "loaded",
+    "reason": "Means drunk or carrying a load, a separate sense not included in the definition."
+  },
+  {
+    "entry": "wet",
+    "candidate": "pie-eyed",
+    "reason": "Means drunk, a separate sense not included in the defined liquid-covered meaning of wet."
+  },
+  {
+    "entry": "wet",
+    "candidate": "pissed",
+    "reason": "Means drunk in some varieties, a separate sense not included in the definition."
+  },
+  {
+    "entry": "wet",
+    "candidate": "pixilated",
+    "reason": "Means mildly intoxicated or eccentric, a separate sense not included in the definition."
+  },
+  {
+    "entry": "wet",
+    "candidate": "plastered",
+    "reason": "Means drunk, a separate sense not included in the defined liquid-covered meaning of wet."
+  },
+  {
+    "entry": "wet",
+    "candidate": "slopped",
+    "reason": "Means drunk in slang, a separate sense not included in the definition."
+  },
+  {
+    "entry": "wet",
+    "candidate": "sloshed",
+    "reason": "Means drunk, a separate sense not included in the defined liquid-covered meaning of wet."
+  },
+  {
+    "entry": "wet",
+    "candidate": "smashed",
+    "reason": "Means drunk, a separate sense not included in the defined liquid-covered meaning of wet."
+  },
+  {
+    "entry": "wet",
+    "candidate": "soused",
+    "reason": "Means drunk, a separate sense not included in the defined liquid-covered meaning of wet."
+  },
+  {
+    "entry": "wet",
+    "candidate": "sozzled",
+    "reason": "Means drunk, a separate sense not included in the defined liquid-covered meaning of wet."
+  },
+  {
+    "entry": "wet",
+    "candidate": "squiffy",
+    "reason": "Means mildly drunk, a separate sense not included in the definition."
+  },
+  {
+    "entry": "wet",
+    "candidate": "stiff",
+    "reason": "Means drunk in some phrases or contexts, a separate sense not included in the definition."
+  },
+  {
+    "entry": "wet",
+    "candidate": "tight",
+    "reason": "Means drunk in slang, a separate sense not included in the definition."
+  },
+  {
+    "entry": "pass-away",
+    "candidate": "choke",
+    "reason": "Means die by choking or suffocation, a specific cause of death rather than a general euphemism for die."
+  },
+  {
+    "entry": "pass-away",
+    "candidate": "exit",
+    "reason": "Usually means leave a place or end a performance, not a conventional euphemism for dying."
+  },
+  {
+    "entry": "batch",
+    "candidate": "pile",
+    "reason": "A pile is a heap of items, not necessarily things made or handled together at one time."
+  },
+  {
+    "entry": "movable",
+    "candidate": "transferable",
+    "reason": "Means capable of being transferred or assigned, not necessarily physically movable."
+  },
+  {
+    "entry": "movable",
+    "candidate": "transferrable",
+    "reason": "Means capable of being transferred or assigned, not necessarily physically movable; spelling variant of transferable."
+  },
+  {
+    "entry": "filth",
+    "candidate": "stain",
+    "reason": "A stain is a mark or discoloration, not a large amount of dirty material."
+  },
+  {
+    "entry": "obtain",
+    "candidate": "incur",
+    "reason": "Means bring upon oneself a cost or liability, not acquire or receive an item."
+  },
+  {
+    "entry": "dusk",
+    "candidate": "fall",
+    "reason": "Ambiguous term commonly meaning autumn or a downward movement, not specifically twilight."
+  },
+  {
+    "entry": "orgy",
+    "candidate": "debauch",
+    "reason": "Usually a verb meaning corrupt or indulge excessively; the noun is debauchery."
+  },
+  {
+    "entry": "orgy",
+    "candidate": "riot",
+    "reason": "Usually a violent public disturbance, not a gathering of uncontrolled indulgence."
+  },
+  {
+    "entry": "dun",
+    "candidate": "fawn",
+    "reason": "Usually a lighter yellowish-brown shade, not the defined dull greyish brown."
+  },
+  {
+    "entry": "pinch",
+    "candidate": "tweet",
+    "reason": "Not a common or clear equivalent for squeezing between the fingers; highly ambiguous."
+  },
+  {
+    "entry": "pinch",
+    "candidate": "twinge",
+    "reason": "A brief pain or pang, not the act of squeezing between fingers."
+  },
+  {
+    "entry": "pinch",
+    "candidate": "twitch",
+    "reason": "A brief involuntary movement, not the act of squeezing between fingers."
+  },
+  {
+    "entry": "platinum",
+    "candidate": "atomic number 78",
+    "reason": "Identifier for the chemical element, not a lexical synonym."
+  },
+  {
+    "entry": "plutonium",
+    "candidate": "atomic number 94",
+    "reason": "Identifier for the chemical element, not a lexical synonym."
+  },
+  {
+    "entry": "politics",
+    "candidate": "political science",
+    "reason": "The academic study of government, rather than the activities of governing."
+  },
+  {
+    "entry": "spokesperson",
+    "candidate": "interpreter",
+    "reason": "An interpreter translates between languages and need not represent or speak for an organization."
+  },
+  {
+    "entry": "posture",
+    "candidate": "position",
+    "reason": "Candidate refers to a mental attitude, while this entry defines bodily position."
+  },
+  {
+    "entry": "propose",
+    "candidate": "advise",
+    "reason": "Advising recommends an action but does not necessarily offer a plan for consideration."
+  },
+  {
+    "entry": "publicity",
+    "candidate": "packaging",
+    "reason": "Packaging is product presentation or marketing strategy, not publicity itself."
+  },
+  {
+    "entry": "puma",
+    "candidate": "panther",
+    "reason": "A broad/common name for several large cats and not a specific synonym for puma."
+  },
+  {
+    "entry": "chemist",
+    "candidate": "pill pusher",
+    "reason": "Slang can refer to a prescriber or drug dealer, not specifically a pharmacist."
+  },
+  {
+    "entry": "chemist",
+    "candidate": "pill roller",
+    "reason": "Dated slang, often derogatory, and not a standard term for a chemist or pharmacist."
+  },
+  {
+    "entry": "kiosk",
+    "candidate": "cubicle",
+    "reason": "A cubicle is an enclosed small space, not necessarily a sales or information booth."
+  },
+  {
+    "entry": "posy",
+    "candidate": "corsage",
+    "reason": "A corsage is a small floral arrangement worn on clothing, not a bunch of cut flowers held together."
+  },
+  {
+    "entry": "carry-out",
+    "candidate": "action",
+    "reason": "A noun meaning an act, not a verb meaning complete or put into effect."
+  },
+  {
+    "entry": "recital",
+    "candidate": "reading",
+    "reason": "Reading aloud from text is distinct from reciting a prepared passage from memory."
+  },
+  {
+    "entry": "repair",
+    "candidate": "touch on",
+    "reason": "Means briefly mention or address a subject, not restore something damaged."
+  },
+  {
+    "entry": "reprove",
+    "candidate": "reproof",
+    "reason": "A noun meaning disapproval or rebuke, while reprove is the act of rebuking."
+  },
+  {
+    "entry": "repulsive",
+    "candidate": "obscene",
+    "reason": "Means offensively indecent or explicit, not necessarily disgusting or intensely aversive."
+  },
+  {
+    "entry": "resultant",
+    "candidate": "accompanying",
+    "reason": "Something may accompany an event without being caused by it."
+  },
+  {
+    "entry": "resultant",
+    "candidate": "attendant",
+    "reason": "Means accompanying or associated, not necessarily caused by the preceding event."
+  },
+  {
+    "entry": "resultant",
+    "candidate": "collateral",
+    "reason": "Means indirect or secondary, not simply a consequence."
+  },
+  {
+    "entry": "resultant",
+    "candidate": "concomitant",
+    "reason": "Means occurring together, not necessarily as a consequence."
+  },
+  {
+    "entry": "resultant",
+    "candidate": "incidental",
+    "reason": "Means secondary or occurring by chance, not caused as a result."
+  },
+  {
+    "entry": "robot",
+    "candidate": "golem",
+    "reason": "A golem is a mythical animated being, not a computer-controlled machine."
+  },
+  {
+    "entry": "wise",
+    "candidate": "heady",
+    "reason": "Usually means bold, exciting, or intoxicating, not showing good judgment."
+  },
+  {
+    "entry": "indentation",
+    "candidate": "indenture",
+    "reason": "An indenture is a legal contract, not a dent or indentation."
+  },
+  {
+    "entry": "retinue",
+    "candidate": "cortege",
+    "reason": "A cortege is a procession, often for a funeral, not a group serving and accompanying an important person."
+  },
+  {
+    "entry": "silicon",
+    "candidate": "atomic number 14",
+    "reason": "Identifier for the chemical element, not a lexical synonym."
+  },
+  {
+    "entry": "sincere",
+    "candidate": "solemn",
+    "reason": "Means serious or grave in manner, not necessarily honest or genuine in feeling."
+  },
+  {
+    "entry": "synthetic",
+    "candidate": "semisynthetic",
+    "reason": "Means partly synthetic, while synthetic describes the broader fully/artificially made category."
+  },
+  {
+    "entry": "welfare",
+    "candidate": "upbeat",
+    "reason": "An adjective meaning cheerful or optimistic, not the noun state of health and well-being."
+  },
+  {
+    "entry": "sodium",
+    "candidate": "atomic number 11",
+    "reason": "Identifier for the chemical element, not a lexical synonym."
+  },
+  {
+    "entry": "betray",
+    "candidate": "lead astray",
+    "reason": "Means mislead or cause someone to make a mistake, not necessarily break their trust through disloyalty."
+  },
+  {
+    "entry": "vacillate",
+    "candidate": "fluctuate",
+    "reason": "Usually vary or rise and fall, not repeatedly hesitate between choices or opinions."
+  },
+  {
+    "entry": "vietnamese",
+    "candidate": "Annamese",
+    "reason": "Historical and dated ethnonym; avoid as an unlabelled contemporary language synonym."
+  },
+  {
+    "entry": "vietnamese",
+    "candidate": "Annamese language",
+    "reason": "Historical and dated name for Vietnamese; keep excluded until the entry supports historical usage labels."
+  },
+  {
+    "entry": "vietnamese",
+    "candidate": "Annamite",
+    "reason": "Historical and dated ethnonym; avoid as an unlabelled contemporary language synonym."
+  },
+  {
+    "entry": "vietnamese",
+    "candidate": "Annamite language",
+    "reason": "Historical and dated name for Vietnamese; keep excluded until the entry supports historical usage labels."
+  },
+  {
+    "entry": "virginal",
+    "candidate": "virtuous",
+    "reason": "Means morally good or chaste, not necessarily sexually untouched or original."
+  },
+  {
+    "entry": "vitality",
+    "candidate": "elan vital",
+    "reason": "A historical philosophical concept of a vital force, not the ordinary capacity to live and grow."
+  },
+  {
+    "entry": "vitality",
+    "candidate": "vital force",
+    "reason": "A hypothetical philosophical/biological force, not the ordinary state of being lively or alive."
+  },
+  {
+    "entry": "announcement",
+    "candidate": "annunciation",
+    "reason": "Usually refers to a formal religious announcement, especially the Christian feast, rather than a general public message."
+  },
+  {
+    "entry": "dismissal",
+    "candidate": "liberation",
+    "reason": "Means release from oppression or constraint, not specifically termination of employment."
+  },
+  {
+    "entry": "dismissal",
+    "candidate": "release",
+    "reason": "Too broad; release does not necessarily mean ending someone's employment."
+  },
+  {
+    "entry": "bang",
+    "candidate": "bolt",
+    "reason": "Means move suddenly or run away, not make a sharp noise or impact."
+  },
+  {
+    "entry": "bang",
+    "candidate": "slap",
+    "reason": "Means strike with an open hand or an impact, not the defined noise/action sense."
+  },
+  {
+    "entry": "bang",
+    "candidate": "slapdash",
+    "reason": "Means careless or hasty, unrelated to a sudden sharp noise or impact."
+  },
+  {
+    "entry": "decriminalize",
+    "candidate": "legalise",
+    "reason": "Means make legal generally, which may involve more than removing criminal penalties."
+  },
+  {
+    "entry": "decriminalize",
+    "candidate": "legitimate",
+    "reason": "Means make lawful or valid, a broader change than removing criminal penalties."
+  },
+  {
+    "entry": "decriminalize",
+    "candidate": "legitimatise",
+    "reason": "Means make legitimate or lawful generally, not specifically decriminalize."
+  },
+  {
+    "entry": "decriminalize",
+    "candidate": "legitimatize",
+    "reason": "Means make legitimate or lawful generally, not specifically decriminalize."
+  },
+  {
+    "entry": "decriminalize",
+    "candidate": "legitimise",
+    "reason": "Means make legitimate or lawful generally, not specifically decriminalize."
+  },
+  {
+    "entry": "decriminalize",
+    "candidate": "legitimize",
+    "reason": "Means make legitimate or lawful generally, not specifically decriminalize."
+  },
+  {
+    "entry": "assistant",
+    "candidate": "help",
+    "reason": "As a noun, help means assistance or aid, not the person providing it."
+  },
+  {
+    "entry": "impersonation",
+    "candidate": "caricature",
+    "reason": "A caricature exaggerates features for effect and does not necessarily imitate the person's voice or behavior."
+  },
+  {
+    "entry": "carmine",
+    "candidate": "cerise",
+    "reason": "Usually a pinkish-red shade distinct from deep carmine red."
+  },
+  {
+    "entry": "carmine",
+    "candidate": "cherry",
+    "reason": "Imprecise color label and not a stable synonym for carmine."
+  },
+  {
+    "entry": "carmine",
+    "candidate": "red",
+    "reason": "Broader color category than the specific carmine shade."
+  },
+  {
+    "entry": "carmine",
+    "candidate": "reddish",
+    "reason": "Means somewhat red and is broader and less specific."
+  },
+  {
+    "entry": "carmine",
+    "candidate": "ruddy",
+    "reason": "Usually describes a flushed or healthy complexion, not the specific pigment shade."
+  },
+  {
+    "entry": "perfect",
+    "candidate": "everlasting",
+    "reason": "Means lasting forever, a duration sense unrelated to complete or absolute quality."
+  },
+  {
+    "entry": "sore",
+    "candidate": "afflictive",
+    "reason": "Means causing pain or distress, while sore describes a person or body part feeling pain."
+  },
+  {
+    "entry": "grim",
+    "candidate": "blue",
+    "reason": "Means sad or melancholy, not necessarily unpleasant or worrying in the defined sense."
+  },
+  {
+    "entry": "warp",
+    "candidate": "falsify",
+    "reason": "Means alter information to make it false, not physically bend an object out of shape."
+  },
+  {
+    "entry": "warp",
+    "candidate": "garble",
+    "reason": "Means distort a message or story, not physically bend an object out of shape."
+  },
+  {
+    "entry": "wheelbarrow",
+    "candidate": "lawn cart",
+    "reason": "A lawn cart may have multiple wheels and a different design; it is not specifically a hand-pushed one-wheel cart."
+  },
+  {
+    "entry": "fog",
+    "candidate": "becloud",
+    "reason": "Verb meaning make obscure, while the defined entry is the cloud of water droplets."
+  },
+  {
+    "entry": "fog",
+    "candidate": "befog",
+    "reason": "Verb meaning make unclear, while the defined entry is the cloud of water droplets."
+  },
+  {
+    "entry": "fog",
+    "candidate": "cloud",
+    "reason": "Candidate is a verb meaning obscure; the entry defines the atmospheric noun."
+  },
+  {
+    "entry": "fog",
+    "candidate": "haze over",
+    "reason": "Verb phrase meaning become unclear, not the atmospheric fog noun."
+  },
+  {
+    "entry": "fog",
+    "candidate": "obnubilate",
+    "reason": "Rare verb meaning obscure or cloud, while the entry defines the atmospheric noun."
+  },
+  {
+    "entry": "fog",
+    "candidate": "obscure",
+    "reason": "Verb meaning make unclear, not the atmospheric fog noun."
+  },
+  {
+    "entry": "anteroom",
+    "candidate": "hall",
+    "reason": "A hall is a broad passage or room and need not serve as a waiting room."
+  },
+  {
+    "entry": "verifiable",
+    "candidate": "falsifiable",
+    "reason": "Capable of being disproved is not the same as capable of being shown true."
+  },
+  {
+    "entry": "confidence",
+    "candidate": "authority",
+    "reason": "Authority is power or command; confident manner is only one possible association."
+  },
+  {
+    "entry": "gorge",
+    "candidate": "satiate",
+    "reason": "Means satisfy appetite, rather than eat greedily or in excessive quantity."
+  },
+  {
+    "entry": "helper",
+    "candidate": "help",
+    "reason": "Help is assistance or aid, not the person who provides it."
+  },
+  {
+    "entry": "discontinue",
+    "candidate": "break",
+    "reason": "A break may be temporary and does not necessarily mean stop an activity permanently."
+  },
+  {
+    "entry": "beatitude",
+    "candidate": "beatification",
+    "reason": "Beatification is a formal religious process/status, not simply a state of happiness."
+  },
+  {
+    "entry": "brilliance",
+    "candidate": "grandeur",
+    "reason": "Grandeur means impressive scale or dignity, not great brightness or radiance."
+  },
+  {
+    "entry": "brilliance",
+    "candidate": "grandness",
+    "reason": "Grandness means importance or impressive scale, not light or radiance."
+  },
+  {
+    "entry": "brilliance",
+    "candidate": "magnificence",
+    "reason": "Magnificence means impressive beauty or scale, not literal brightness."
+  },
+  {
+    "entry": "brilliance",
+    "candidate": "splendor",
+    "reason": "Splendor is grandeur or impressive beauty, not literal brightness."
+  },
+  {
+    "entry": "carapace",
+    "candidate": "cuticle",
+    "reason": "A cuticle is an outer layer of tissue or exoskeleton, not specifically the hard protective shell described here."
+  },
+  {
+    "entry": "hooliganism",
+    "candidate": "malicious mischief",
+    "reason": "Means intentional property damage, not necessarily violent or disorderly group behavior."
+  },
+  {
+    "entry": "cartilaginous",
+    "candidate": "rubbery",
+    "reason": "Describes a texture that is elastic or hard to chew, not something made of or related to cartilage."
+  },
+  {
+    "entry": "caustic",
+    "candidate": "mordant",
+    "reason": "Usually means sharply witty or biting in speech, not chemically corrosive."
+  },
+  {
+    "entry": "caustic",
+    "candidate": "vitriolic",
+    "reason": "Means bitterly abusive or acidic in tone, not chemically corrosive."
+  },
+  {
+    "entry": "botch",
+    "candidate": "bollocks",
+    "reason": "Usually a noun or exclamation; the phrasal verb is bollocks up."
+  },
+  {
+    "entry": "cry-out",
+    "candidate": "outcry",
+    "reason": "A noun for a loud protest or cry, while the entry is a verb phrase."
+  },
+  {
+    "entry": "nephropathy",
+    "candidate": "nephrosis",
+    "reason": "A specific kidney disease or syndrome, narrower than the general category of kidney-damaging conditions."
+  },
+  {
+    "entry": "deflection",
+    "candidate": "digression",
+    "reason": "A departure from a topic in speech or writing, not a change in physical direction."
+  },
+  {
+    "entry": "deflection",
+    "candidate": "divagation",
+    "reason": "A wandering from the topic or course of thought, not necessarily a physical directional change."
+  },
+  {
+    "entry": "deprave",
+    "candidate": "misdirect",
+    "reason": "Means direct incorrectly, not morally corrupt or degrade someone."
+  },
+  {
+    "entry": "penitence",
+    "candidate": "penance",
+    "reason": "A punishment or act of reparation for wrongdoing, not the feeling of sorrow or regret."
+  },
+  {
+    "entry": "dismount",
+    "candidate": "unhorse",
+    "reason": "Means throw someone from a horse, a causative action rather than simply get off."
+  },
+  {
+    "entry": "pomposity",
+    "candidate": "splashiness",
+    "reason": "Means flamboyant or flashy display, not necessarily self-important or pompous behavior."
+  },
+  {
+    "entry": "dyad",
+    "candidate": "couplet",
+    "reason": "Specifically a pair of poetic lines, not a general pair of things or people."
+  },
+  {
+    "entry": "dyad",
+    "candidate": "distich",
+    "reason": "Specifically a two-line verse, not a general pair of things or people."
+  },
+  {
+    "entry": "dyad",
+    "candidate": "duet",
+    "reason": "A pair performing music together, a narrower specialized type of dyad."
+  },
+  {
+    "entry": "dyad",
+    "candidate": "span",
+    "reason": "A span is a period or distance, not a pair of things."
+  },
+  {
+    "entry": "rebound",
+    "candidate": "reverberate",
+    "reason": "Usually means echo or resonate, not physically bounce back after impact."
+  },
+  {
+    "entry": "distich",
+    "candidate": "brace",
+    "reason": "A generic pair of objects, not specifically a two-line unit of verse."
+  },
+  {
+    "entry": "distich",
+    "candidate": "duad",
+    "reason": "A generic set of two, not specifically a two-line verse unit."
+  },
+  {
+    "entry": "distich",
+    "candidate": "duet",
+    "reason": "A musical performance by two people, not a two-line verse unit."
+  },
+  {
+    "entry": "distich",
+    "candidate": "duo",
+    "reason": "A pair of people or performers, not specifically a two-line verse unit."
+  },
+  {
+    "entry": "distich",
+    "candidate": "dyad",
+    "reason": "A general pair treated as a unit, not specifically a two-line verse unit."
+  },
+  {
+    "entry": "distich",
+    "candidate": "pair",
+    "reason": "A generic pair, not specifically a two-line verse unit."
+  },
+  {
+    "entry": "distich",
+    "candidate": "span",
+    "reason": "A period or distance, not a two-line verse unit."
+  },
+  {
+    "entry": "distich",
+    "candidate": "twain",
+    "reason": "A pair or two people/things, not specifically a two-line verse unit."
+  },
+  {
+    "entry": "distich",
+    "candidate": "twosome",
+    "reason": "A pair of people or things, not specifically a two-line verse unit."
+  },
+  {
+    "entry": "distich",
+    "candidate": "yoke",
+    "reason": "A pair joined or considered together, not specifically a two-line verse unit."
+  },
+  {
+    "entry": "distich",
+    "candidate": "couple",
+    "reason": "A generic pair of items, not specifically two lines of verse forming a unit."
+  },
+  {
+    "entry": "cumbersome",
+    "candidate": "ill-chosen",
+    "reason": "Means poorly selected, not physically large or awkward to carry."
+  },
+  {
+    "entry": "cumbersome",
+    "candidate": "inapt",
+    "reason": "Means unsuitable or not fitting, not physically bulky or difficult to handle."
+  },
+  {
+    "entry": "cumbersome",
+    "candidate": "inept",
+    "reason": "Describes lack of skill, not a large or awkward object."
+  },
+  {
+    "entry": "speculate",
+    "candidate": "hypothecate",
+    "reason": "In finance, means pledge as security; it does not mean form a tentative theory."
+  },
+  {
+    "entry": "theorize",
+    "candidate": "hypothecate",
+    "reason": "In finance, means pledge as security; it does not mean propose or examine an explanation."
+  },
+  {
+    "entry": "eudaemonia",
+    "candidate": "upbeat",
+    "reason": "An adjective meaning optimistic or cheerful, not the noun state of well-being."
+  },
+  {
+    "entry": "doodle",
+    "candidate": "scrabble",
+    "reason": "Usually means write or draw hastily or awkwardly, not make aimless informal sketches."
+  },
+  {
+    "entry": "countersink",
+    "candidate": "counterbore",
+    "reason": "A counterbore creates a flat-bottomed recess; a countersink creates a conical widening, so the tools differ."
+  },
+  {
+    "entry": "reign",
+    "candidate": "predominate",
+    "reason": "Means be greater in number or influence, not rule a country as monarch."
+  },
+  {
+    "entry": "reign",
+    "candidate": "prevail",
+    "reason": "Means win or be widespread, not hold sovereign rule."
+  },
+  {
+    "entry": "uncivilized",
+    "candidate": "barbarian",
+    "reason": "A noun for a person, while the entry defines an adjective describing behavior."
+  },
+  {
+    "entry": "unforgiving",
+    "candidate": "grim",
+    "reason": "Means very serious or unpleasant, not necessarily unwilling to forgive or relent."
+  },
+  {
+    "entry": "impregnable",
+    "candidate": "strong",
+    "reason": "Strength does not necessarily mean impossible to breach or capture."
+  },
+  {
+    "entry": "instruct",
+    "candidate": "learn",
+    "reason": "Learning is acquiring knowledge, while instructing is imparting it to someone else."
+  },
+  {
+    "entry": "uncompromising",
+    "candidate": "sturdy",
+    "reason": "Means physically strong or robust, not unwilling to make concessions."
+  },
+  {
+    "entry": "inject",
+    "candidate": "come in",
+    "reason": "Means enter or arrive, not put something into or between other elements."
+  },
+  {
+    "entry": "conniving",
+    "candidate": "shrewd",
+    "reason": "Means astute or clever, not necessarily secretly dishonest or scheming."
+  },
+  {
+    "entry": "undermine",
+    "candidate": "counteract",
+    "reason": "Means act against or neutralize an effect, not gradually weaken or subvert a structure."
+  },
+  {
+    "entry": "whore",
+    "candidate": "bawd",
+    "reason": "A bawd is a brothel keeper or procurer, not a person who sells sex."
+  },
+  {
+    "entry": "oval",
+    "candidate": "prolate",
+    "reason": "Describes an elongated spheroid, not a general oval shape."
+  },
+  {
+    "entry": "paneling",
+    "candidate": "pane",
+    "reason": "A pane is a single sheet or section, commonly of glass, not a covering of decorative panels."
+  },
+  {
+    "entry": "kindred",
+    "candidate": "tribe",
+    "reason": "A tribe is a broader social group and need not consist only of relatives."
+  },
+  {
+    "entry": "personify",
+    "candidate": "be",
+    "reason": "A general copular verb, not a synonym for attribute human qualities or embody an idea."
+  },
+  {
+    "entry": "pertinacious",
+    "candidate": "dour",
+    "reason": "Means stern or gloomy, not necessarily persistent or unwilling to yield."
+  },
+  {
+    "entry": "pervert",
+    "candidate": "misdirect",
+    "reason": "Means direct incorrectly, not corrupt morally or distort something from its proper use."
+  },
+  {
+    "entry": "pressure",
+    "candidate": "coerce",
+    "reason": "Verb meaning compel, while the entry defines a physical force acting on a surface."
+  },
+  {
+    "entry": "pressure",
+    "candidate": "hale",
+    "reason": "Verb meaning force or compel, not the noun physical force defined in this entry."
+  },
+  {
+    "entry": "pressure",
+    "candidate": "squeeze",
+    "reason": "Verb meaning compress, not the noun physical force defined in this entry."
+  },
+  {
+    "entry": "prognathous",
+    "candidate": "hypognathous",
+    "reason": "Describes a differently oriented jaw, not one that projects outward."
+  },
+  {
+    "entry": "shaking",
+    "candidate": "palpitation",
+    "reason": "Usually refers to abnormal heartbeats, not a general shaking movement."
+  },
+  {
+    "entry": "presumptuousness",
+    "candidate": "assumption",
+    "reason": "Means a belief taken for granted, not audacious behavior beyond what is proper."
+  },
+  {
+    "entry": "subvert",
+    "candidate": "counteract",
+    "reason": "Means neutralize or act against an effect, not weaken an authority from within."
+  },
+  {
+    "entry": "romanize",
+    "candidate": "Latinise",
+    "reason": "The candidate gloss means write using the Latin alphabet, while the entry is adapting to Roman culture."
+  },
+  {
+    "entry": "romanize",
+    "candidate": "Romanise",
+    "reason": "The candidate gloss means write using the Latin alphabet, while the entry is adapting to Roman culture."
+  },
+  {
+    "entry": "flicker",
+    "candidate": "flutter",
+    "reason": "Describes rapid movement back and forth, not the unsteady shining or burning of a light."
+  },
+  {
+    "entry": "vitreous",
+    "candidate": "vitrified",
+    "reason": "Describes a ceramic surface fused to become shiny and nonporous, not generally made of or like glass."
+  },
+  {
+    "entry": "battler",
+    "candidate": "belligerent",
+    "reason": "Usually describes a hostile or combative attitude, not a person who perseveres through difficulty."
+  },
+  {
+    "entry": "roost",
+    "candidate": "rest",
+    "reason": "Candidate is the verb meaning sit or rest, while this entry defines the place where birds rest."
+  },
+  {
+    "entry": "shadowy",
+    "candidate": "faint",
+    "reason": "Means weak or barely perceptible, not dark or hidden by shadows."
+  },
+  {
+    "entry": "shadowy",
+    "candidate": "vague",
+    "reason": "Means unclear or indefinite, not dark or partly hidden by shadows."
+  },
+  {
+    "entry": "shadowy",
+    "candidate": "wispy",
+    "reason": "Means thin and delicate, not dark or hidden by shadows."
+  },
+  {
+    "entry": "cubicle",
+    "candidate": "kiosk",
+    "reason": "A kiosk is usually a booth for sales or information, not a changing or shower compartment."
+  },
+  {
+    "entry": "bipartisan",
+    "candidate": "two-way",
+    "reason": "Means mutual or bidirectional, not involving two political parties."
+  },
+  {
+    "entry": "faker",
+    "candidate": "role player",
+    "reason": "A role player may act a part openly and need not deceive others or pretend to possess false skills."
+  },
+  {
+    "entry": "immaculate",
+    "candidate": "spic",
+    "reason": "Ambiguous form that is commonly an offensive slur; avoid as an unlabelled synonym."
+  },
+  {
+    "entry": "uneasy",
+    "candidate": "queasy",
+    "reason": "Usually means nauseated or sick to the stomach, not anxious or worried."
+  },
+  {
+    "entry": "jawbone",
+    "candidate": "jowl",
+    "reason": "A jowl is fleshy tissue along the jaw, not the jaw bone itself."
+  },
+  {
+    "entry": "replacement",
+    "candidate": "permutation",
+    "reason": "A permutation is a rearrangement of elements, not substitution of one thing for another."
+  },
+  {
+    "entry": "wormy",
+    "candidate": "cringing",
+    "reason": "Means submissive or servile, a separate figurative sense not included in the defined worm-infested/worm-shaped meaning."
+  },
+  {
+    "entry": "wormy",
+    "candidate": "groveling",
+    "reason": "Means submissive or servile, a separate figurative sense not included in the definition."
+  },
+  {
+    "entry": "wormy",
+    "candidate": "grovelling",
+    "reason": "Means submissive or servile, a separate figurative sense not included in the definition."
+  },
+  {
+    "entry": "repellent",
+    "candidate": "wicked",
+    "reason": "Means morally bad, not necessarily disgusting or aversive."
+  },
+  {
+    "entry": "grungy",
+    "candidate": "raunchy",
+    "reason": "Usually means sexually explicit or vulgar, not dirty or untidy in the physical sense."
+  },
+  {
+    "entry": "torpid",
+    "candidate": "soggy",
+    "reason": "Usually means wet and soft, not inactive or lethargic."
+  },
+  {
+    "entry": "reanimate",
+    "candidate": "recreate",
+    "reason": "Means create or experience again, not restore a person to consciousness."
+  },
+  {
+    "entry": "reanimate",
+    "candidate": "renovate",
+    "reason": "Means repair or improve a building or object, not restore consciousness."
+  },
+  {
+    "entry": "reanimate",
+    "candidate": "repair",
+    "reason": "Means fix damage to an object or situation, not restore a person to consciousness."
+  },
+  {
+    "entry": "rank",
+    "candidate": "order",
+    "reason": "Candidate is a verb meaning assign a rank; this entry defines the noun position itself."
+  },
+  {
+    "entry": "rank",
+    "candidate": "place",
+    "reason": "Candidate is a verb meaning assign a position; this entry defines the noun position itself."
+  },
+  {
+    "entry": "rank",
+    "candidate": "range",
+    "reason": "Candidate is a verb meaning rank or arrange; this entry defines the noun position itself."
+  },
+  {
+    "entry": "rank",
+    "candidate": "rate",
+    "reason": "Candidate is a verb meaning assign a rating; this entry defines the noun position itself."
+  },
+  {
+    "entry": "cowl",
+    "candidate": "bonnet",
+    "reason": "Candidate refers to an engine covering, not a hood or garment worn on the head."
+  },
+  {
+    "entry": "cardiologist-2",
+    "candidate": "heart surgeon",
+    "reason": "A heart surgeon performs surgery and is not necessarily a cardiologist who diagnoses and treats heart disease medically."
+  },
+  {
+    "entry": "stamp-2",
+    "candidate": "postage",
+    "reason": "Postage is the fee paid for delivery, not the adhesive label used to pay it."
+  },
+  {
+    "entry": "unravel-2",
+    "candidate": "unknot",
+    "reason": "Means physically undo a knot, while this entry defines freeing someone from an abstract difficulty."
+  },
+  {
+    "entry": "unravel-2",
+    "candidate": "unpick",
+    "reason": "Means remove stitches, a physical textile sense rather than resolving an abstract difficulty."
+  },
+  {
+    "entry": "unravel-2",
+    "candidate": "unscramble",
+    "reason": "Means reorganize or decode scrambled material, not free someone from a difficult situation."
+  },
+  {
+    "entry": "chill-2",
+    "candidate": "thrill",
+    "reason": "Usually an exciting or pleasurable sensation, not the cold sensation described here."
+  },
+  {
+    "entry": "expire-2",
+    "candidate": "choke",
+    "reason": "Means die by choking or suffocation, a specific cause rather than a general synonym for die."
+  },
+  {
+    "entry": "expire-2",
+    "candidate": "exit",
+    "reason": "Usually means leave a place or end a performance, not a conventional synonym for dying."
+  },
+  {
+    "entry": "fraud-2",
+    "candidate": "role player",
+    "reason": "A role player may act openly and need not deceive anyone about being genuine."
+  },
+  {
+    "entry": "poisonous-2",
+    "candidate": "vicious",
+    "reason": "Means cruel or malicious, not producing poison that harms when an animal bites."
+  },
+  {
+    "entry": "boast-2",
+    "candidate": "blow",
+    "reason": "Candidate is a verb meaning brag, while this entry defines a thing someone is proud of."
+  },
+  {
+    "entry": "boast-2",
+    "candidate": "bluster",
+    "reason": "Candidate is a verb or manner of loud self-assertion, not the boastful claim itself."
+  },
+  {
+    "entry": "boast-2",
+    "candidate": "gas",
+    "reason": "Slang verb meaning brag, while this entry defines the claim or achievement one boasts about."
+  },
+  {
+    "entry": "boast-2",
+    "candidate": "gasconade",
+    "reason": "Means boastful talk, but this entry defines the thing one is proud of; not the claim itself."
+  },
+  {
+    "entry": "boast-2",
+    "candidate": "shoot a line",
+    "reason": "Verb phrase meaning brag or exaggerate, not the boastful thing itself."
+  },
+  {
+    "entry": "boast-2",
+    "candidate": "swash",
+    "reason": "Verb meaning swagger or boast, not the thing someone is proud of."
+  },
+  {
+    "entry": "boast-2",
+    "candidate": "tout",
+    "reason": "Means promote or praise, not the boastful claim or achievement itself."
+  },
+  {
+    "entry": "boast-2",
+    "candidate": "vaunt",
+    "reason": "Verb meaning boast or praise, not the thing someone is proud of."
+  },
+  {
+    "entry": "fog-2",
+    "candidate": "daze",
+    "reason": "Means a state of mental confusion, while this entry defines a physical cloud of smoke or dust."
+  },
+  {
+    "entry": "wire-2",
+    "candidate": "telegraph",
+    "reason": "Means send a message by telegraph, not install electrical or signal wires in a building."
+  },
+  {
+    "entry": "chill-3",
+    "candidate": "thrill",
+    "reason": "Usually an exciting or pleasurable sensation, not a sudden feeling of cold."
+  },
+  {
+    "entry": "chill-4",
+    "candidate": "thrill",
+    "reason": "Usually an exciting or pleasurable sensation, not a sudden feeling of cold."
+  },
+  {
+    "entry": "hood-8",
+    "candidate": "bonnet",
+    "reason": "Candidate refers to an engine cover, not a garment worn over the head."
+  },
+  {
+    "entry": "hood-8",
+    "candidate": "cowling",
+    "reason": "A cowling is an engine covering, not a hooded garment worn on the head."
+  },
+  {
+    "entry": "carmine-2",
+    "candidate": "cerise",
+    "reason": "Usually a pinkish-red shade distinct from deep carmine red."
+  },
+  {
+    "entry": "carmine-2",
+    "candidate": "cherry",
+    "reason": "Imprecise color label and not a stable synonym for carmine."
+  },
+  {
+    "entry": "carmine-2",
+    "candidate": "red",
+    "reason": "Broader color category than the specific carmine shade."
+  },
+  {
+    "entry": "carmine-2",
+    "candidate": "reddish",
+    "reason": "Means somewhat red and is broader and less specific."
+  },
+  {
+    "entry": "carmine-2",
+    "candidate": "ruddy",
+    "reason": "Usually describes a flushed complexion, not the specific pigment shade."
+  },
+  {
+    "entry": "bruise-2",
+    "candidate": "offend",
+    "reason": "Means hurt someone's feelings or break social rules, not cause physical injury without a cut."
+  },
+  {
+    "entry": "bruise-2",
+    "candidate": "spite",
+    "reason": "Means deliberately hurt or annoy someone, not cause a physical bruise."
+  },
+  {
+    "entry": "bruise-2",
+    "candidate": "wound",
+    "reason": "Candidate gloss refers to emotional hurt; this entry defines physical injury without a cut."
+  },
+  {
+    "entry": "fuck-3",
+    "candidate": "do it",
+    "reason": "Vague phrase with many possible meanings."
+  },
+  {
+    "entry": "fuck-3",
+    "candidate": "eff",
+    "reason": "Euphemistic spelling/pronunciation of the headword, not an independent synonym."
+  },
+  {
+    "entry": "fuck-3",
+    "candidate": "have a go at it",
+    "reason": "Ambiguous idiom, commonly meaning attempt something."
+  },
+  {
+    "entry": "fuck-3",
+    "candidate": "jazz",
+    "reason": "Not a standard synonym in the stated sexual sense."
+  },
+  {
+    "entry": "fuck-3",
+    "candidate": "know",
+    "reason": "Only occurs in a dated phrase and is too ambiguous without context."
+  },
+  {
+    "entry": "fuck-3",
+    "candidate": "love",
+    "reason": "Too broad and does not entail sexual intercourse."
+  },
+  {
+    "entry": "fuck-3",
+    "candidate": "make out",
+    "reason": "Usually means kissing or petting and does not entail intercourse."
+  },
+  {
+    "entry": "root-4",
+    "candidate": "settle",
+    "reason": "Means become established in a home or life, not develop roots in soil."
+  },
+  {
+    "entry": "root-4",
+    "candidate": "settle down",
+    "reason": "Means establish a stable residence or lifestyle, not grow roots in soil."
+  },
+  {
+    "entry": "root-4",
+    "candidate": "steady down",
+    "reason": "Means become stable or calm, not grow roots in soil."
+  },
+  {
+    "entry": "freight-2",
+    "candidate": "loading",
+    "reason": "The process of loading goods, not the goods being carried."
+  },
+  {
+    "entry": "bounce-2",
+    "candidate": "reverberate",
+    "reason": "Usually means sound echoing or resonating, not physically bouncing back from a surface."
+  },
+  {
+    "entry": "infertile-2",
+    "candidate": "unfertile",
+    "reason": "Candidate gloss refers to inability to reproduce, while this entry describes unproductive land."
+  },
+  {
+    "entry": "modest-2",
+    "candidate": "low",
+    "reason": "Candidate means low in rank or quality, not unboastful about abilities."
+  },
+  {
+    "entry": "modest-2",
+    "candidate": "lowly",
+    "reason": "Candidate means humble in social rank, not unboastful about achievements."
+  },
+  {
+    "entry": "modest-2",
+    "candidate": "small",
+    "reason": "Candidate means limited in size, not unboastful about abilities or achievements."
+  },
+  {
+    "entry": "vent-3",
+    "candidate": "release",
+    "reason": "Candidate refers to expressing emotion, not an opening that allows air, gas, or liquid through."
+  },
+  {
+    "entry": "besiege-2",
+    "candidate": "circumvent",
+    "reason": "Means go around or avoid, not gather around or encircle."
+  },
+  {
+    "entry": "vent-4",
+    "candidate": "outlet",
+    "reason": "A noun for an opening or channel, while the entry defines the verb action of letting a substance escape."
+  },
+  {
+    "entry": "despicable-4",
+    "candidate": "ugly",
+    "reason": "Means unattractive in appearance, not necessarily morally reprehensible."
+  },
+  {
+    "entry": "despicable-4",
+    "candidate": "worthless",
+    "reason": "Means lacking value or usefulness, not necessarily deserving moral condemnation."
+  },
+  {
+    "entry": "spiritualism-2",
+    "candidate": "otherworldliness",
+    "reason": "Means concern with spiritual matters broadly, not specifically belief in communication with spirits of the dead."
+  },
+  {
+    "entry": "spiritualism-2",
+    "candidate": "spirituality",
+    "reason": "A broad concern with spiritual life, not the specific belief defined here."
+  },
+  {
+    "entry": "hefty-2",
+    "candidate": "brawny",
+    "reason": "Describes a person's muscular build, not an action done forcefully."
+  },
+  {
+    "entry": "hefty-2",
+    "candidate": "muscular",
+    "reason": "Describes physical build, not an action done with considerable force."
+  },
+  {
+    "entry": "hefty-2",
+    "candidate": "sinewy",
+    "reason": "Describes a lean, muscular body, not an action done with force."
+  },
+  {
+    "entry": "muddy-8",
+    "candidate": "dingy",
+    "reason": "Means dull or dirty in color, not covered with mud."
+  },
+  {
+    "entry": "crop-2",
+    "candidate": "clip",
+    "reason": "Candidate refers to cutting or tending plant growth, not trimming an image."
+  },
+  {
+    "entry": "crop-2",
+    "candidate": "cut back",
+    "reason": "Means prune or reduce plant growth, not trim the edges of a photo."
+  },
+  {
+    "entry": "crop-2",
+    "candidate": "dress",
+    "reason": "Means tend or prepare a plant/land, not trim a photograph."
+  },
+  {
+    "entry": "crop-2",
+    "candidate": "lop",
+    "reason": "Means cut branches from a tree, not crop an image."
+  },
+  {
+    "entry": "crop-2",
+    "candidate": "prune",
+    "reason": "Means cut away plant growth, not trim the edges of a photo."
+  },
+  {
+    "entry": "crop-2",
+    "candidate": "snip",
+    "reason": "Means cut with scissors or shears, not crop the framing of an image."
+  },
+  {
+    "entry": "climb-4",
+    "candidate": "raise",
+    "reason": "Means lift something, not the act of moving upward by climbing."
+  },
+  {
+    "entry": "climb-4",
+    "candidate": "upgrade",
+    "reason": "Means improve to a higher level or version, not physically climb upward."
+  },
+  {
+    "entry": "coating-3",
+    "candidate": "application",
+    "reason": "The process of applying a covering, not the protective layer itself."
+  },
+  {
+    "entry": "fight-6",
+    "candidate": "engagement",
+    "reason": "A noun for a battle or hostile meeting, while this entry defines the verb action."
+  },
+  {
+    "entry": "fluff-5",
+    "candidate": "bollocks",
+    "reason": "Usually a noun or exclamation; the relevant verb phrase is bollocks up."
+  },
+  {
+    "entry": "sharp-7",
+    "candidate": "acute",
+    "reason": "The candidate sense means perceptive or intellectually sharp, not having a cutting edge."
+  },
+  {
+    "entry": "sharp-7",
+    "candidate": "discriminating",
+    "reason": "Means able to make fine distinctions, not having a thin edge that cuts."
+  },
+  {
+    "entry": "sharp-7",
+    "candidate": "incisive",
+    "reason": "Means clear or analytically sharp, not physically edged for cutting."
+  },
+  {
+    "entry": "sharp-7",
+    "candidate": "knifelike",
+    "reason": "Candidate gloss refers to mental distinction-making; this entry defines a cutting edge."
+  },
+  {
+    "entry": "sharp-7",
+    "candidate": "penetrating",
+    "reason": "Means perceptive or intellectually deep, not having a cutting edge."
+  },
+  {
+    "entry": "sharp-7",
+    "candidate": "penetrative",
+    "reason": "Means perceptive or able to penetrate ideas, not physically edged."
+  },
+  {
+    "entry": "sharp-7",
+    "candidate": "piercing",
+    "reason": "Means penetrating insight or a high sound, not having a thin cutting edge."
+  },
+  {
+    "entry": "fight-8",
+    "candidate": "engagement",
+    "reason": "A noun for a battle, while this entry defines the act of fighting as a verb."
+  },
+  {
+    "entry": "throw-away",
+    "candidate": "put away",
+    "reason": "Usually means store or place somewhere, not discard."
+  },
+  {
+    "entry": "calciferol",
+    "candidate": "cholecalciferol",
+    "reason": "Vitamin D3, whereas this entry specifies vitamin D2."
+  },
+  {
+    "entry": "calciferol",
+    "candidate": "D",
+    "reason": "Too broad; the entry is specifically vitamin D2."
+  },
+  {
+    "entry": "calciferol",
+    "candidate": "vitamin D",
+    "reason": "Too broad; the entry is specifically vitamin D2."
+  },
+  {
+    "entry": "unblinking",
+    "candidate": "unintimidated",
+    "reason": "Means not frightened or deterred, not literally looking steadily."
+  },
+  {
+    "entry": "unblinking",
+    "candidate": "unshrinking",
+    "reason": "Means not recoiling from danger, not literally looking steadily."
+  },
+  {
+    "entry": "emesis",
+    "candidate": "regurgitation",
+    "reason": "Regurgitation can occur without vomiting and is a distinct process."
+  },
+  {
+    "entry": "globular",
+    "candidate": "global",
+    "reason": "Means worldwide or comprehensive, not spherical."
+  },
+  {
+    "entry": "independent",
+    "candidate": "self-governing",
+    "reason": "Political autonomy, while this entry describes personal self-reliance."
+  },
+  {
+    "entry": "independent",
+    "candidate": "sovereign",
+    "reason": "Political sovereignty is a different sense from personal self-reliance."
+  },
+  {
+    "entry": "impregnable-2",
+    "candidate": "secure",
+    "reason": "Means protected or safe generally, not necessarily impossible to breach."
+  },
+  {
+    "entry": "impregnable-2",
+    "candidate": "strong",
+    "reason": "A broad quality and not equivalent to impossible to enter or defeat."
+  },
+  {
+    "entry": "psychophysiology",
+    "candidate": "neuropsychology",
+    "reason": "A related but distinct field focused on neurological bases of behavior."
+  },
+  {
+    "entry": "bestial",
+    "candidate": "brute",
+    "reason": "Normally a noun here; the target entry is an adjective."
+  },
+  {
+    "entry": "extramarital-2",
+    "candidate": "extracurricular",
+    "reason": "Means outside a course or curriculum, not outside marriage."
+  },
+  {
+    "entry": "aspidistra",
+    "candidate": "Aspidistra elatio",
+    "reason": "Misspelled or incomplete botanical name; the accepted species name is Aspidistra elatior."
+  },
+  {
+    "entry": "pinna",
+    "candidate": "ear",
+    "reason": "Too broad; the pinna is only the visible outer part of the ear."
+  },
+  {
+    "entry": "sewer-4",
+    "candidate": "sewerage",
+    "reason": "Refers to sewage or the whole drainage system, not an individual pipe or channel."
+  },
+  {
+    "entry": "risk-3",
+    "candidate": "adventure",
+    "reason": "Different sense and part of speech from the noun meaning possibility of harm."
+  },
+  {
+    "entry": "risk-3",
+    "candidate": "gamble",
+    "reason": "Verb in the candidate sense; the target entry is the noun meaning possibility of harm."
+  },
+  {
+    "entry": "risk-3",
+    "candidate": "hazard",
+    "reason": "Verb meaning expose to danger, rather than the noun chance of harm."
+  },
+  {
+    "entry": "risk-3",
+    "candidate": "run a risk",
+    "reason": "Verb phrase, while the target is the noun meaning possibility of harm."
+  },
+  {
+    "entry": "risk-3",
+    "candidate": "take a chance",
+    "reason": "Verb phrase and often means acting despite uncertainty, not the risk itself."
+  },
+  {
+    "entry": "risk-3",
+    "candidate": "take chances",
+    "reason": "Verb phrase and often means acting despite uncertainty, not the risk itself."
+  },
+  {
+    "entry": "house-3",
+    "candidate": "family",
+    "reason": "Refers to the people who live together, not the building."
+  },
+  {
+    "entry": "house-3",
+    "candidate": "household",
+    "reason": "Refers to the people or domestic unit, not the building."
+  },
+  {
+    "entry": "house-3",
+    "candidate": "menage",
+    "reason": "Refers to a household or domestic unit, not the building."
+  },
+  {
+    "entry": "herald-2",
+    "candidate": "predecessor",
+    "reason": "Means something that came before, but does not necessarily indicate a future event."
+  },
+  {
+    "entry": "sneak-in",
+    "candidate": "insert",
+    "reason": "Means place inside but does not carry the required secrecy."
+  },
+  {
+    "entry": "sneak-in",
+    "candidate": "stick in",
+    "reason": "Means insert casually, not secretly enter or bring something in."
+  },
+  {
+    "entry": "eloquence",
+    "candidate": "smoothness",
+    "reason": "A related quality of style, but smooth speech does not necessarily have eloquent power or persuasiveness."
+  },
+  {
+    "entry": "gesticulate-2",
+    "candidate": "motion",
+    "reason": "Movement is broader and does not necessarily mean communicating by gesture."
+  },
+  {
+    "entry": "dim-2",
+    "candidate": "vague",
+    "reason": "Means unclear in meaning or outline, a different sense from being hard to see at a distance or in shadow."
+  },
+  {
+    "entry": "dim-2",
+    "candidate": "wispy",
+    "reason": "Means thin or insubstantial, not specifically hard to see at a distance or in shadow."
+  },
+  {
+    "entry": "slaty-2",
+    "candidate": "stone-gray",
+    "reason": "A broader color reference that may mean granite gray rather than the slate color specified here."
+  },
+  {
+    "entry": "slaty-2",
+    "candidate": "stone-grey",
+    "reason": "A broader color reference that may mean granite gray rather than the slate color specified here."
+  },
+  {
+    "entry": "enumeration",
+    "candidate": "reckoning",
+    "reason": "Usually means calculating or estimating, not listing items one by one."
+  },
+  {
+    "entry": "skirmish-4",
+    "candidate": "encounter",
+    "reason": "A meeting or confrontation need not involve a fight."
+  },
+  {
+    "entry": "sunna",
+    "candidate": "hadith",
+    "reason": "Hadith are reports about Muhammad, while sunna refers to normative practice; they are related but distinct."
+  },
+  {
+    "entry": "herald-4",
+    "candidate": "harbinger",
+    "reason": "Noun for something that foreshadows an event; the target is a verb."
+  },
+  {
+    "entry": "herald-5",
+    "candidate": "foretell",
+    "reason": "Means predict the future, not publicly announce an event."
+  },
+  {
+    "entry": "herald-5",
+    "candidate": "harbinger",
+    "reason": "Noun for something that foreshadows an event; the target is a verb."
+  },
+  {
+    "entry": "fog-noun",
+    "candidate": "becloud",
+    "reason": "Verb meaning make less visible or unclear; the target entry is a noun for the weather phenomenon."
+  },
+  {
+    "entry": "fog-noun",
+    "candidate": "befog",
+    "reason": "Verb meaning obscure; the target entry is a noun for the weather phenomenon."
+  },
+  {
+    "entry": "fog-noun",
+    "candidate": "cloud",
+    "reason": "Verb meaning obscure; the target entry is a noun for the weather phenomenon."
+  },
+  {
+    "entry": "fog-noun",
+    "candidate": "haze over",
+    "reason": "Verb phrase meaning become unclear; the target entry is a noun for the weather phenomenon."
+  },
+  {
+    "entry": "fog-noun",
+    "candidate": "obnubilate",
+    "reason": "Verb meaning cloud or obscure; the target entry is a noun for the weather phenomenon."
+  },
+  {
+    "entry": "fog-noun",
+    "candidate": "obscure",
+    "reason": "Verb meaning make unclear; the target entry is a noun for the weather phenomenon."
+  },
+  {
+    "entry": "impregnable-position",
+    "candidate": "inviolable",
+    "reason": "Usually means sacred or immune from violation, not a military or strategic position that cannot be defeated."
+  },
+  {
+    "entry": "impregnable-position",
+    "candidate": "secure",
+    "reason": "Means safe or protected generally, not necessarily impossible to defeat."
+  },
+  {
+    "entry": "impregnable-position",
+    "candidate": "strong",
+    "reason": "A broad quality and not equivalent to impossible to defeat."
+  },
+  {
+    "entry": "index-economic-measure",
+    "candidate": "indicant",
+    "reason": "Means an indicator or sign generally, not specifically a numerical measure."
+  },
+  {
+    "entry": "index-pointer",
+    "candidate": "index number",
+    "reason": "Numerical measure, not a pointer or needle on a device."
+  },
+  {
+    "entry": "index-pointer",
+    "candidate": "indicant",
+    "reason": "An indicator or sign generally, not specifically a pointer on a device."
+  },
+  {
+    "entry": "induction-reasoning",
+    "candidate": "generalisation",
+    "reason": "A conclusion produced by induction, not the reasoning process itself."
+  },
+  {
+    "entry": "inept-unskilled",
+    "candidate": "cumbersome",
+    "reason": "Means awkward or burdensome in operation, not lacking skill."
+  },
+  {
+    "entry": "inept-unskilled",
+    "candidate": "ill-chosen",
+    "reason": "Means inappropriate or poorly selected, not unskilled."
+  },
+  {
+    "entry": "inept-unskilled",
+    "candidate": "inapt",
+    "reason": "Means unsuitable or inappropriate, not lacking skill."
+  },
+  {
+    "entry": "inexorable-unavoidable",
+    "candidate": "grim",
+    "reason": "Means bleak or severe, not impossible to stop."
+  },
+  {
+    "entry": "inexorable-unavoidable",
+    "candidate": "stern",
+    "reason": "Means strict or severe, not impossible to stop."
+  },
+  {
+    "entry": "inexorable-unavoidable",
+    "candidate": "unforgiving",
+    "reason": "Means harsh or unwilling to forgive, not impossible to stop."
+  },
+  {
+    "entry": "inexorable-unpersuadable",
+    "candidate": "grim",
+    "reason": "Means bleak or severe, not unwilling to change one's mind."
+  },
+  {
+    "entry": "inexorable-unpersuadable",
+    "candidate": "stern",
+    "reason": "Means strict or severe, not unwilling to be persuaded."
+  },
+  {
+    "entry": "inexorable-unpersuadable",
+    "candidate": "unforgiving",
+    "reason": "Means unwilling to forgive, not unwilling to change one's mind."
+  },
+  {
+    "entry": "infringe-law",
+    "candidate": "conflict",
+    "reason": "To conflict with a law is not necessarily to break or violate it."
+  },
+  {
+    "entry": "ingredient-food",
+    "candidate": "factor",
+    "reason": "A factor is a contributing cause or consideration, not necessarily a food or substance in a mixture."
+  },
+  {
+    "entry": "inheritor-tradition",
+    "candidate": "heritor",
+    "reason": "This term specifically denotes a legal heir to property, not someone benefiting from a tradition."
+  },
+  {
+    "entry": "inhibit-process",
+    "candidate": "bottle up",
+    "reason": "Refers specifically to suppressing emotions or impulses, not slowing or preventing a process generally."
+  },
+  {
+    "entry": "iniquity-injustice",
+    "candidate": "shabbiness",
+    "reason": "Means poor quality or moral degradation, not simply an unfair situation."
+  },
+  {
+    "entry": "initiation-start",
+    "candidate": "innovation",
+    "reason": "Means introducing something new, not the act of starting a process generally."
+  },
+  {
+    "entry": "injustice-unfairness",
+    "candidate": "shabbiness",
+    "reason": "Means poor quality or moral degradation, not lack of fairness."
+  },
+  {
+    "entry": "inquisitive-learning",
+    "candidate": "speculative",
+    "reason": "Means based on conjecture or theory, not eager to learn or find out."
+  },
+  {
+    "entry": "insurgent-adjective",
+    "candidate": "freedom fighter",
+    "reason": "Noun for a person in a rebellion, while the target entry is an adjective describing participation."
+  },
+  {
+    "entry": "insurgent-adjective",
+    "candidate": "insurrectionist",
+    "reason": "Noun for a participant in a rebellion, while the target entry is an adjective."
+  },
+  {
+    "entry": "intersection-math",
+    "candidate": "convergence",
+    "reason": "Refers to a meeting or coming together, not the common elements of sets or shapes."
+  },
+  {
+    "entry": "invest-confer",
+    "candidate": "endue",
+    "reason": "Means endow with a quality or ability, not formally grant a role or title."
+  },
+  {
+    "entry": "invest-confer",
+    "candidate": "indue",
+    "reason": "Means endow with a quality or ability, not formally grant a role or title."
+  },
+  {
+    "entry": "jail-verb",
+    "candidate": "remand",
+    "reason": "Specifically return or commit someone to custody pending legal proceedings; narrower than jailing generally."
+  },
+  {
+    "entry": "jazzy-colourful",
+    "candidate": "sporty",
+    "reason": "Describes a casual or athletic style, not necessarily bright or colourful."
+  },
+  {
+    "entry": "editorial-junior-younger-2345",
+    "candidate": "jr.",
+    "reason": "Abbreviation for the younger of two people with the same name, not someone younger by a stated number of years."
+  },
+  {
+    "entry": "hearing-2",
+    "candidate": "audition",
+    "reason": "Usually means a trial performance or test, not the ability to hear."
+  },
+  {
+    "entry": "heat-4",
+    "candidate": "warmth",
+    "reason": "Often means friendliness or literal heat, not anger or emotional intensity in an argument."
+  },
+  {
+    "entry": "height-3",
+    "candidate": "acme",
+    "reason": "Usually refers to the highest degree or development, not a physical high place."
+  },
+  {
+    "entry": "height-3",
+    "candidate": "meridian",
+    "reason": "Usually means a peak stage or a line of longitude, not a physical high place."
+  },
+  {
+    "entry": "height-3",
+    "candidate": "superlative",
+    "reason": "Means the highest degree or form, not a physical high place."
+  },
+  {
+    "entry": "hereditary-2",
+    "candidate": "genetic",
+    "reason": "Refers to biological inheritance, not titles or positions passed down by succession."
+  },
+  {
+    "entry": "hitch-3",
+    "candidate": "buck",
+    "reason": "Means jump or jerk, not a quick pull or movement."
+  },
+  {
+    "entry": "hollow-5",
+    "candidate": "vacuous",
+    "reason": "Means lacking thought or significance, not physically empty inside."
+  },
+  {
+    "entry": "hazard-3",
+    "candidate": "pretend",
+    "reason": "Means claim or feign, not put forward a guess despite possible error."
+  },
+  {
+    "entry": "humbug-person",
+    "candidate": "dupery",
+    "reason": "Abstract noun for deception, not a person who deceives."
+  },
+  {
+    "entry": "humbug-person",
+    "candidate": "fraudulence",
+    "reason": "Abstract quality or act of fraud, not a person."
+  },
+  {
+    "entry": "humbug-person",
+    "candidate": "hoax",
+    "reason": "A deceptive act or false story, not a person."
+  },
+  {
+    "entry": "humbug-person",
+    "candidate": "put-on",
+    "reason": "A deceptive performance or pretense, not a person."
+  },
+  {
+    "entry": "immaculate-flawless",
+    "candidate": "incorrupted",
+    "reason": "Means unspoiled or uncorrupted, not necessarily flawless or without errors."
+  },
+  {
+    "entry": "round2364-kola-seed",
+    "candidate": "Cola acuminata",
+    "reason": "Botanical name of the kola tree, not the seed itself."
+  },
+  {
+    "entry": "round2364-kola-seed",
+    "candidate": "kola nut tree",
+    "reason": "Names the tree rather than its caffeine-containing seed."
+  },
+  {
+    "entry": "round2410-lexicon-vocabulary",
+    "candidate": "mental lexicon",
+    "reason": "Refers to an individual's mental store of word knowledge, not the vocabulary commonly used by a group or subject."
+  },
+  {
+    "entry": "round2410-liaison-romantic",
+    "candidate": "intimacy",
+    "reason": "Closeness or private familiarity, not necessarily a sexual or romantic relationship."
+  },
+  {
+    "entry": "round2410-liaison-romantic",
+    "candidate": "involvement",
+    "reason": "A broad participation or connection, not necessarily a romantic or sexual relationship."
+  },
+  {
+    "entry": "round2549-mill-verb",
+    "candidate": "pulverisation",
+    "reason": "Noun for the act of grinding, while the target entry is a verb."
+  },
+  {
+    "entry": "round2549-mill-verb",
+    "candidate": "pulverization",
+    "reason": "Noun for the act of grinding, while the target entry is a verb."
+  },
+  {
+    "entry": "round2706-ooze-quality-figurative",
+    "candidate": "exudate",
+    "reason": "A noun referring to a substance secreted or released, not showing a quality strongly."
+  },
+  {
+    "entry": "round2706-ooze-quality-figurative",
+    "candidate": "ooze out",
+    "reason": "Means seep or flow out gradually, a liquid-release sense rather than displaying a quality."
+  },
+  {
+    "entry": "round2706-ooze-quality-figurative",
+    "candidate": "transude",
+    "reason": "Means pass or seep through, usually of liquid, not display a quality strongly."
+  },
+  {
+    "entry": "round2707-open-honest",
+    "candidate": "heart-to-heart",
+    "reason": "A frank conversation between people, not an adjective describing an honest and open person."
+  },
+  {
+    "entry": "round2720-orthodox-church",
+    "candidate": "Russian Orthodox",
+    "reason": "A specific branch within Eastern Orthodoxy, not equivalent to the broader category."
+  },
+  {
+    "entry": "round2727-outside-adverb",
+    "candidate": "alfresco",
+    "reason": "Means outdoors or in the open air, not on or toward the outer side of a building."
+  },
+  {
+    "entry": "round2729-overcharge-electric",
+    "candidate": "surcharge",
+    "reason": "Usually refers to an additional or excessive fee, not charging a battery with too much electricity."
+  },
+  {
+    "entry": "round2729-overcoat-coating",
+    "candidate": "greatcoat",
+    "reason": "A heavy item of clothing worn over other clothes, not a protective layer applied to a surface."
+  },
+  {
+    "entry": "round2736-overwhelm-defeat",
+    "candidate": "overtake",
+    "reason": "Means catch up with or pass, not defeat an opponent by superior force."
+  },
+  {
+    "entry": "round2741-package-set",
+    "candidate": "packet",
+    "reason": "A small packet of items, not specifically a bundled set of services or products."
+  },
+  {
+    "entry": "round2741-package-set",
+    "candidate": "parcel",
+    "reason": "A physical package or shipment, not a bundled set of services or products."
+  },
+  {
+    "entry": "round2746-palaver-chatter",
+    "candidate": "blab",
+    "reason": "The candidate is a verb meaning talk freely, while the target is a noun for talk."
+  },
+  {
+    "entry": "round2746-palaver-chatter",
+    "candidate": "blabber",
+    "reason": "The candidate is a verb meaning talk rapidly, while the target is a noun for talk."
+  },
+  {
+    "entry": "round2746-palaver-chatter",
+    "candidate": "clack",
+    "reason": "The candidate sense describes the act of talking or making noise, not long idle talk as a noun."
+  },
+  {
+    "entry": "round2746-palaver-chatter",
+    "candidate": "gabble",
+    "reason": "The candidate is a verb meaning speak rapidly, while the target is a noun for talk."
+  },
+  {
+    "entry": "round2746-palaver-chatter",
+    "candidate": "gibber",
+    "reason": "The candidate is a verb meaning speak incoherently, while the target is a noun for talk."
+  },
+  {
+    "entry": "round2746-palaver-chatter",
+    "candidate": "maunder",
+    "reason": "The candidate is a verb meaning talk aimlessly, while the target is a noun for talk."
+  },
+  {
+    "entry": "round2746-palaver-chatter",
+    "candidate": "piffle",
+    "reason": "Means nonsense or trivial talk, but the supplied candidate sense is verb-like speech, not the target noun sense."
+  },
+  {
+    "entry": "round2746-palaver-chatter",
+    "candidate": "prate",
+    "reason": "The candidate is a verb meaning talk foolishly, while the target is a noun for talk."
+  },
+  {
+    "entry": "round2746-palaver-chatter",
+    "candidate": "prattle",
+    "reason": "The candidate is a verb meaning talk foolishly, while the target is a noun for talk."
+  },
+  {
+    "entry": "round2746-palaver-chatter",
+    "candidate": "tattle",
+    "reason": "The candidate is a verb meaning gossip or report, not long idle talk as a noun."
+  },
+  {
+    "entry": "round2746-palaver-chatter",
+    "candidate": "tittle-tattle",
+    "reason": "Usually refers to gossip or idle talk, but the supplied candidate sense is verb-focused and less aligned with confused talk."
+  },
+  {
+    "entry": "round2746-palaver-chatter",
+    "candidate": "twaddle",
+    "reason": "Means foolish or trivial talk, but is less aligned with long confused chatter in the supplied candidate sense."
+  },
+  {
+    "entry": "round2752-panel-discussion",
+    "candidate": "control board",
+    "reason": "Equipment control hardware, not a group of people chosen to discuss or judge something."
+  },
+  {
+    "entry": "round2752-panel-discussion",
+    "candidate": "control panel",
+    "reason": "Equipment control hardware, not a discussion or judging group."
+  },
+  {
+    "entry": "round2752-panel-discussion",
+    "candidate": "instrument panel",
+    "reason": "Dashboard controls and displays, not a discussion or judging group."
+  },
+  {
+    "entry": "round2754-panorama-picture",
+    "candidate": "diorama",
+    "reason": "A three-dimensional miniature scene, not a long unrolled picture shown section by section."
+  },
+  {
+    "entry": "round2759-parade-march",
+    "candidate": "exhibit",
+    "reason": "Means display something, but does not specifically mean march in a public procession."
+  },
+  {
+    "entry": "round2769-part-role",
+    "candidate": "office",
+    "reason": "An official position or post, not the role or function someone performs in an activity or story."
+  },
+  {
+    "entry": "round2752-paneling-process",
+    "candidate": "pane",
+    "reason": "A pane is a section or panel in a surface, not the process of covering a surface with panels."
+  },
+  {
+    "entry": "round2779-patronize-customer",
+    "candidate": "sponsor",
+    "reason": "Means support or fund, not act as a regular customer of a shop or service."
+  },
+  {
+    "entry": "round2783-peak-level",
+    "candidate": "elevation",
+    "reason": "Means height or altitude generally, not specifically the highest level or greatest point."
+  },
+  {
+    "entry": "round2785-pecan-tree",
+    "candidate": "Carya illinoinsis",
+    "reason": "Misspelled botanical name; the accepted form is Carya illinoensis."
+  },
+  {
+    "entry": "round2788-pee-verb",
+    "candidate": "make",
+    "reason": "Incomplete on its own; the relevant expression is make water."
+  },
+  {
+    "entry": "round2798-perfume-liquid",
+    "candidate": "aroma",
+    "reason": "A pleasant smell, not the scented liquid applied to skin or clothes."
+  },
+  {
+    "entry": "round2801-periphery-figurative",
+    "candidate": "outer boundary",
+    "reason": "Physical edge or surface, not the less important or less central part of a group or activity."
+  },
+  {
+    "entry": "round2806-personify-embody",
+    "candidate": "be",
+    "reason": "A highly general verb and not equivalent to represent or exemplify a quality."
+  },
+  {
+    "entry": "round2807-pert-cheeky",
+    "candidate": "irreverent",
+    "reason": "Means lacking respect for authority or tradition, not necessarily cheeky or rudely bold."
+  },
+  {
+    "entry": "round2807-pervert-moral",
+    "candidate": "misdirect",
+    "reason": "Means guide in the wrong direction, not make someone act immorally."
+  },
+  {
+    "entry": "round2807-pervert-moral",
+    "candidate": "profane",
+    "reason": "Usually means treat something sacred irreverently or make it secular, not morally corrupt a person."
+  },
+  {
+    "entry": "round2807-pervert-moral",
+    "candidate": "vitiate",
+    "reason": "Means impair or spoil, not specifically corrupt someone's moral behavior."
+  },
+  {
+    "entry": "round2812-pharisaic-hypocritical",
+    "candidate": "pietistic",
+    "reason": "Means excessively religious or pious, but does not necessarily imply hypocrisy."
+  },
+  {
+    "entry": "round2812-pharisaic-hypocritical",
+    "candidate": "pietistical",
+    "reason": "Means excessively religious or pious, but does not necessarily imply hypocrisy."
+  },
+  {
+    "entry": "round2840-pitch-roof-slope",
+    "candidate": "incline",
+    "reason": "The supplied sense is a verb meaning be at an angle, while the target is the noun for the angle or slope itself."
+  },
+  {
+    "entry": "round2863-politics-study",
+    "candidate": "government",
+    "reason": "Government is the governing system or activity, not the study of how countries and groups are governed."
+  },
+  {
+    "entry": "round2903-pretender-impostor",
+    "candidate": "role player",
+    "reason": "Usually means someone acting out a role, not necessarily a deceitful impersonator."
+  },
+  {
+    "entry": "disengagement-3",
+    "candidate": "fallback",
+    "reason": "Usually refers to a military retreat, not withdrawal from a policy, role, or general area of involvement."
+  },
+  {
+    "entry": "disjointed-2",
+    "candidate": "confused",
+    "reason": "Means unclear or disoriented, not physically separated at the joints."
+  },
+  {
+    "entry": "disjointed-2",
+    "candidate": "disordered",
+    "reason": "Means lacking order generally, not physically separated at the joints."
+  },
+  {
+    "entry": "disjointed-2",
+    "candidate": "garbled",
+    "reason": "Means confused or distorted in communication, not physically separated at the joints."
+  },
+  {
+    "entry": "disjointed-2",
+    "candidate": "illogical",
+    "reason": "Means lacking logical sense, not physically separated at the joints."
+  },
+  {
+    "entry": "disjointed-2",
+    "candidate": "scattered",
+    "reason": "Means dispersed, not specifically disconnected at the joints."
+  },
+  {
+    "entry": "disjointed-2",
+    "candidate": "unconnected",
+    "reason": "Means unrelated or disconnected in general, not physically separated at joints."
+  },
+  {
+    "entry": "disquiet-2",
+    "candidate": "disorder",
+    "reason": "Means disrupt or disturb organization, not cause worry or unease."
+  },
+  {
+    "entry": "divinity-2",
+    "candidate": "immortal",
+    "reason": "A being that does not die is not necessarily a god or spirit worshipped as a deity."
+  },
+  {
+    "entry": "domesticate-2",
+    "candidate": "tame",
+    "reason": "Usually refers to making an animal less wild, not developing a wild plant for cultivation."
+  },
+  {
+    "entry": "dreadful-2",
+    "candidate": "dread",
+    "reason": "The candidate sense is a noun for fear, while the target is an adjective describing something fear-causing."
+  },
+  {
+    "entry": "ejaculate-3",
+    "candidate": "come",
+    "reason": "Verb or slang for the act of orgasm, not the seminal fluid itself."
+  },
+  {
+    "entry": "ejaculate-3",
+    "candidate": "cum",
+    "reason": "Verb or slang for the act of orgasm, not the seminal fluid itself."
+  },
+  {
+    "entry": "encounter-meet",
+    "candidate": "see",
+    "reason": "Seeing someone does not necessarily involve meeting them, especially by chance."
+  },
+  {
+    "entry": "engage-7",
+    "candidate": "operate",
+    "reason": "Operating a machine is distinct from making its parts fit or engage with one another."
+  },
+  {
+    "entry": "evade-3",
+    "candidate": "circumvent",
+    "reason": "The candidate sense is avoiding a duty or issue, not physically moving away from capture or impact."
+  },
+  {
+    "entry": "evade-3",
+    "candidate": "fudge",
+    "reason": "Means evade or obscure an answer or detail, not move away to avoid capture or impact."
+  },
+  {
+    "entry": "evade-3",
+    "candidate": "hedge",
+    "reason": "Means avoid committing oneself in speech, not physically move away from capture or impact."
+  },
+  {
+    "entry": "evade-3",
+    "candidate": "put off",
+    "reason": "Means postpone or avoid addressing something, not physically move away from capture or impact."
+  },
+  {
+    "entry": "evade-3",
+    "candidate": "skirt",
+    "reason": "The supplied sense is avoiding a duty or issue, not moving away from capture or impact."
+  },
+  {
+    "entry": "round2996-recess-verb",
+    "candidate": "break up",
+    "reason": "Usually means disperse or end a meeting, not suspend it temporarily and resume later."
+  },
+  {
+    "entry": "round2996-recession-wall",
+    "candidate": "corner",
+    "reason": "A corner is an angle or junction, not a recessed hollow in a wall."
+  },
+  {
+    "entry": "round3020-thrust-stab",
+    "candidate": "knife thrust",
+    "reason": "Noun phrase for a blow, while the target entry is a verb meaning push a pointed object into something."
+  },
+  {
+    "entry": "round3020-thrust-noun-lunge",
+    "candidate": "hurl",
+    "reason": "Verb meaning throw forcefully, not a noun for a sudden thrust or attack."
+  },
+  {
+    "entry": "round3020-thrust-noun-lunge",
+    "candidate": "hurtle",
+    "reason": "Verb meaning move rapidly or forcefully, not a noun for a sudden thrust or attack."
+  },
+  {
+    "entry": "round3039-tousle-noun",
+    "candidate": "dishevel",
+    "reason": "Verb meaning make untidy, while the target entry is a noun for the messy or tangled state."
+  },
+  {
+    "entry": "round3078-turn-on-verb-arouse",
+    "candidate": "sex",
+    "reason": "Means engage in sexual activity, not cause someone to feel sexually excited."
+  },
+  {
+    "entry": "round3080-twin-related-adjective",
+    "candidate": "duplicate",
+    "reason": "Means an exact copy, not two distinct things that are closely connected."
+  },
+  {
+    "entry": "round3081-twist-meaning",
+    "candidate": "twine",
+    "reason": "Means twist or wind things together physically, not distort someone's words or meaning."
+  },
+  {
+    "entry": "round3100-unctuous-food",
+    "candidate": "fulsome",
+    "reason": "In the relevant sense means excessive or insincere praise, not oily or creamy food texture."
+  },
+  {
+    "entry": "round3100-unctuous-food",
+    "candidate": "smarmy",
+    "reason": "Means ingratiating or falsely flattering, not rich or oily in texture."
+  },
+  {
+    "entry": "round3100-unctuous-food",
+    "candidate": "soapy",
+    "reason": "Means resembling soap or slippery, not necessarily rich and creamy like the food sense of unctuous."
+  },
+  {
+    "entry": "round3118-universe-field",
+    "candidate": "creation",
+    "reason": "Means all created things or the act of creating, not a particular world or area of activity."
+  },
+  {
+    "entry": "round3118-universe-field",
+    "candidate": "existence",
+    "reason": "Means the state of being or everything that exists, not a particular world or field."
+  },
+  {
+    "entry": "round3167-vaunt-noun",
+    "candidate": "shoot a line",
+    "reason": "Verb phrase meaning boast, while the target entry is a noun for a boastful claim or display."
+  },
+  {
+    "entry": "round3167-vaunt-noun",
+    "candidate": "tout",
+    "reason": "Verb meaning praise or promote, not a noun for a boastful claim."
+  },
+  {
+    "entry": "round3172-ventilate-discuss",
+    "candidate": "air out",
+    "reason": "Means expose to fresh air, not openly discuss an idea or feeling."
+  },
+  {
+    "entry": "round3195-violent-intense",
+    "candidate": "trigger-happy",
+    "reason": "Means eager to use a gun or react with violence, not simply extremely strong or forceful."
+  },
+  {
+    "entry": "round3237-weak-argument",
+    "candidate": "weakly",
+    "reason": "Adverb, while the target entry is an adjective describing an argument."
+  },
+  {
+    "entry": "round3267-winding-road",
+    "candidate": "voluminous",
+    "reason": "Means large in volume or amount, not characterized by repeated turns."
+  },
+  {
+    "entry": "round3269-windy-wordy",
+    "candidate": "tedious",
+    "reason": "Means boring or tiresome, not necessarily long or overly wordy."
+  },
+  {
+    "entry": "round3274-wish-verb",
+    "candidate": "wishing",
+    "reason": "The supplied candidate sense is a noun for desire, while the target is the verb meaning want or hope."
+  },
+  {
+    "entry": "round3288-wound-verb",
+    "candidate": "offend",
+    "reason": "Means upset or insult emotionally, while the target entry is physical injury."
+  },
+  {
+    "entry": "round3288-wound-verb",
+    "candidate": "spite",
+    "reason": "Means deliberately hurt or thwart someone, not physically injure their body."
+  },
+  {
+    "entry": "round3289-wriggle-noun",
+    "candidate": "wrestle",
+    "reason": "Usually means struggle or fight, not a twisting body movement."
+  },
+  {
+    "entry": "round3291-writing-text",
+    "candidate": "authorship",
+    "reason": "The act or role of creating a written work, not the written words or text itself."
+  },
+  {
+    "entry": "round3291-writing-text",
+    "candidate": "penning",
+    "reason": "The act of writing or composing, not the written words or text itself."
+  },
+  {
+    "entry": "round3299-yoke-verb",
+    "candidate": "brace",
+    "reason": "Noun for a pair, while the target entry is a verb meaning join or harness animals."
+  },
+  {
+    "entry": "round3299-yoke-verb",
+    "candidate": "couplet",
+    "reason": "Noun for a pair of lines or things, not a verb meaning harness animals."
+  },
+  {
+    "entry": "round3299-yoke-verb",
+    "candidate": "distich",
+    "reason": "Noun for a two-line verse, not a verb meaning harness animals."
+  },
+  {
+    "entry": "round3299-yoke-verb",
+    "candidate": "duad",
+    "reason": "Noun for a group of two, not a verb meaning harness animals."
+  },
+  {
+    "entry": "round3299-yoke-verb",
+    "candidate": "duet",
+    "reason": "Noun for two performers or a piece for two, not a verb meaning harness animals."
+  },
+  {
+    "entry": "round3299-yoke-verb",
+    "candidate": "duo",
+    "reason": "Noun for two people or things, not a verb meaning harness animals."
+  },
+  {
+    "entry": "round3299-yoke-verb",
+    "candidate": "dyad",
+    "reason": "Noun for a pair, not a verb meaning harness animals."
+  },
+  {
+    "entry": "round3299-yoke-verb",
+    "candidate": "pair",
+    "reason": "Noun for two things, while the target entry is a verb meaning harness animals."
+  },
+  {
+    "entry": "round3299-yoke-verb",
+    "candidate": "span",
+    "reason": "Noun for a pair of animals, not a verb meaning harness them together."
+  },
+  {
+    "entry": "round3299-yoke-verb",
+    "candidate": "twain",
+    "reason": "Noun or pronoun for two, not a verb meaning harness animals."
+  },
+  {
+    "entry": "round3299-yoke-verb",
+    "candidate": "twosome",
+    "reason": "Noun for a pair, not a verb meaning harness animals."
+  },
+  {
+    "entry": "round3321-abuse-verb-harm",
+    "candidate": "step",
+    "reason": "The supplied sense does not match treating someone cruelly or harmfully."
+  },
+  {
+    "entry": "round3334-ache-longing",
+    "candidate": "languish",
+    "reason": "Means suffer or become weak, not specifically feel longing for an absent person or thing."
+  },
+  {
+    "entry": "round3369-affirm-ratify",
+    "candidate": "corroborate",
+    "reason": "Means support a claim with evidence, not uphold or confirm a court decision."
+  },
+  {
+    "entry": "round3369-affirm-ratify",
+    "candidate": "substantiate",
+    "reason": "Means provide evidence for a claim, not ratify or uphold a decision."
+  },
+  {
+    "entry": "round3375-age-mature",
+    "candidate": "get on",
+    "reason": "Means grow older in general, not age food or drink to develop flavor."
+  },
+  {
+    "entry": "round3375-age-mature",
+    "candidate": "senesce",
+    "reason": "Means grow old or deteriorate, not mature food or drink for better flavor."
+  },
+  {
+    "entry": "round3378-agitate-upset",
+    "candidate": "raise up",
+    "reason": "Means lift or elevate, not worry or unsettle someone."
+  },
+  {
+    "entry": "round3417-ambush-verb",
+    "candidate": "scupper",
+    "reason": "Means ruin or thwart, not hide and wait to attack someone."
+  },
+  {
+    "entry": "round3452-antedate-precede",
+    "candidate": "forgo",
+    "reason": "Means give something up, not precede or happen earlier; the relevant form is forego."
+  },
+  {
+    "entry": "round3461-anticipate-action",
+    "candidate": "foresee",
+    "reason": "Means predict or expect an event, but not prepare for or prevent it by acting in advance."
+  },
+  {
+    "entry": "round3463-antifungal-noun",
+    "candidate": "fungicide",
+    "reason": "A broad substance that kills fungi, not specifically a medicine used to treat infections in people."
+  },
+  {
+    "entry": "round3524-ask-require",
+    "candidate": "postulate",
+    "reason": "Means assume or propose as a basis, not need or require something."
+  },
+  {
+    "entry": "round3524-ask-noun",
+    "candidate": "call for",
+    "reason": "Verb phrase meaning require, not a noun for a request or demand."
+  },
+  {
+    "entry": "round3524-ask-noun",
+    "candidate": "involve",
+    "reason": "Verb meaning entail or include, not a noun for a request or demand."
+  },
+  {
+    "entry": "round3524-ask-noun",
+    "candidate": "necessitate",
+    "reason": "Verb meaning make necessary, not a noun for a request or demand."
+  },
+  {
+    "entry": "round3524-ask-noun",
+    "candidate": "need",
+    "reason": "The supplied sense is a verb meaning require, not a noun for a request or demand."
+  },
+  {
+    "entry": "round3524-ask-noun",
+    "candidate": "postulate",
+    "reason": "Verb meaning assume or propose, not a noun for a request or demand."
+  },
+  {
+    "entry": "round3524-ask-noun",
+    "candidate": "require",
+    "reason": "Verb meaning need, not a noun for a request or demand."
+  },
+  {
+    "entry": "round3524-ask-noun",
+    "candidate": "take",
+    "reason": "Verb meaning require or need, not a noun for a request or demand."
+  },
+  {
+    "entry": "round3547-attention-care",
+    "candidate": "aid",
+    "reason": "Aid means help or assistance generally, not care or treatment provided to a person or thing."
+  },
+  {
+    "entry": "beleaguer-2",
+    "candidate": "circumvent",
+    "reason": "Means go around or avoid, not surround a place with soldiers."
+  },
+  {
+    "entry": "bell-5",
+    "candidate": "gong",
+    "reason": "A gong is a different percussion instrument, not the sound made by a bell."
+  },
+  {
+    "entry": "betray-3",
+    "candidate": "denounce",
+    "reason": "Means accuse or report someone, not reveal a feeling or fact unintentionally."
+  },
+  {
+    "entry": "betray-3",
+    "candidate": "grass",
+    "reason": "Slang for inform on someone, not reveal a feeling or fact unintentionally."
+  },
+  {
+    "entry": "betray-3",
+    "candidate": "rat",
+    "reason": "Slang for inform on someone, not reveal a feeling or fact unintentionally."
+  },
+  {
+    "entry": "betray-3",
+    "candidate": "shit",
+    "reason": "Slang for inform on someone or treat them badly, not reveal something unintentionally."
+  },
+  {
+    "entry": "betray-3",
+    "candidate": "shop",
+    "reason": "British slang for inform on someone, not reveal a feeling or fact unintentionally."
+  },
+  {
+    "entry": "betray-3",
+    "candidate": "snitch",
+    "reason": "Means inform on someone, not reveal a feeling or fact unintentionally."
+  },
+  {
+    "entry": "betray-3",
+    "candidate": "stag",
+    "reason": "Slang for inform on someone, not reveal a feeling or fact unintentionally."
+  },
+  {
+    "entry": "betray-3",
+    "candidate": "tell on",
+    "reason": "Means report someone's wrongdoing, not reveal a feeling or fact unintentionally."
+  },
+  {
+    "entry": "fate-3",
+    "candidate": "designate",
+    "reason": "Verb meaning assign or name beforehand, while the target entry is a disastrous ending."
+  },
+  {
+    "entry": "fate-3",
+    "candidate": "destine",
+    "reason": "Verb meaning determine someone's future, while the target entry is a disastrous ending."
+  },
+  {
+    "entry": "brag-noun",
+    "candidate": "shoot a line",
+    "reason": "Verb phrase meaning boast, while the target entry is a noun for boastful talk."
+  },
+  {
+    "entry": "brag-noun",
+    "candidate": "tout",
+    "reason": "Verb meaning promote or praise, while the target entry is a noun for boastful talk."
+  },
+  {
+    "entry": "breach-barrier",
+    "candidate": "falling out",
+    "reason": "Means a disagreement or relationship break, not an opening in a wall or defence."
+  },
+  {
+    "entry": "breach-barrier",
+    "candidate": "severance",
+    "reason": "Means separation or termination, not an opening made in a physical barrier."
+  },
+  {
+    "entry": "buccaneer-verb",
+    "candidate": "sea robber",
+    "reason": "Noun for a pirate, while the target entry is a verb meaning raid as a pirate."
+  },
+  {
+    "entry": "buccaneer-verb",
+    "candidate": "sea rover",
+    "reason": "Noun for a pirate, while the target entry is a verb meaning raid as a pirate."
+  },
+  {
+    "entry": "call-up-display",
+    "candidate": "call back",
+    "reason": "The supplied candidate sense is recalling something from memory, not retrieving data for display."
+  },
+  {
+    "entry": "call-up-display",
+    "candidate": "recall",
+    "reason": "The supplied candidate sense is memory retrieval, not retrieving stored data to display."
+  },
+  {
+    "entry": "call-up-display",
+    "candidate": "recollect",
+    "reason": "Means remember mentally, not retrieve stored computer data."
+  },
+  {
+    "entry": "call-up-display",
+    "candidate": "remember",
+    "reason": "Means bring to mind, not retrieve stored data for display."
+  },
+  {
+    "entry": "call-up-display",
+    "candidate": "think",
+    "reason": "Means use one's mind, not retrieve stored data for display."
+  },
+  {
+    "entry": "crimson-adjective",
+    "candidate": "cerise",
+    "reason": "A bright pinkish-red hue, not the deeper vivid red specified for crimson."
+  },
+  {
+    "entry": "crimson-adjective",
+    "candidate": "red",
+    "reason": "Too broad; crimson is a specific deep red shade."
+  },
+  {
+    "entry": "crimson-adjective",
+    "candidate": "reddish",
+    "reason": "Too broad and less specific than the vivid deep red of crimson."
+  },
+  {
+    "entry": "crimson-adjective",
+    "candidate": "ruddy",
+    "reason": "Often describes a healthy or flushed complexion, not specifically the crimson color."
+  },
+  {
+    "entry": "cringe-secondhand",
+    "candidate": "flinch",
+    "reason": "The supplied sense is recoiling from fear or pain, not reacting to another person's embarrassing behavior."
+  },
+  {
+    "entry": "cringe-secondhand",
+    "candidate": "funk",
+    "reason": "Means fear or panic, not embarrassment or disgust at someone else's actions."
+  },
+  {
+    "entry": "cringe-secondhand",
+    "candidate": "quail",
+    "reason": "Means shrink from fear, not feel embarrassment or disgust at another person's actions."
+  },
+  {
+    "entry": "cringe-secondhand",
+    "candidate": "recoil",
+    "reason": "The supplied sense is physical or fearful withdrawal, not secondhand embarrassment."
+  },
+  {
+    "entry": "cringe-secondhand",
+    "candidate": "shrink",
+    "reason": "Means draw back from fear or pain, not feel embarrassed by someone else's actions."
+  },
+  {
+    "entry": "cringe-secondhand",
+    "candidate": "squinch",
+    "reason": "Means squeeze or contract, often of the eyes, not feel secondhand embarrassment."
+  },
+  {
+    "entry": "crow-boast",
+    "candidate": "bragging",
+    "reason": "Noun or participle for boasting, while the target entry is a verb."
+  },
+  {
+    "entry": "crow-boast",
+    "candidate": "crowing",
+    "reason": "Noun or participle for boasting, while the target entry is a verb."
+  },
+  {
+    "entry": "crow-boast",
+    "candidate": "line-shooting",
+    "reason": "Noun phrase for boastful talk, while the target entry is a verb."
+  },
+  {
+    "entry": "crow-boast",
+    "candidate": "vaporing",
+    "reason": "Noun or participle for boastful talk, while the target entry is a verb."
+  },
+  {
+    "entry": "bug-device",
+    "candidate": "intercept",
+    "reason": "Means secretly receive a communication, not the device used to record or transmit it."
+  },
+  {
+    "entry": "cum-verb",
+    "candidate": "seed",
+    "reason": "Noun for semen, while the target entry is a verb meaning reach orgasm."
+  },
+  {
+    "entry": "cum-verb",
+    "candidate": "semen",
+    "reason": "Noun for seminal fluid, while the target entry is a verb meaning reach orgasm."
+  },
+  {
+    "entry": "cum-verb",
+    "candidate": "seminal fluid",
+    "reason": "Noun for semen, while the target entry is a verb meaning reach orgasm."
+  },
+  {
+    "entry": "culture-soil",
+    "candidate": "finish",
+    "reason": "The supplied sense is a developed state of refinement, not growing crops in soil."
+  },
+  {
+    "entry": "culture-soil",
+    "candidate": "polish",
+    "reason": "The supplied sense means refinement, not growing plants in prepared soil."
+  },
+  {
+    "entry": "culture-soil",
+    "candidate": "refinement",
+    "reason": "Means cultivation of taste or manners, not agricultural crop growing."
+  },
+  {
+    "entry": "cultured-lab",
+    "candidate": "civilised",
+    "reason": "Means socially refined, not grown in a prepared laboratory medium."
+  },
+  {
+    "entry": "cultured-lab",
+    "candidate": "civilized",
+    "reason": "Means socially refined, not grown in a prepared laboratory medium."
+  },
+  {
+    "entry": "cultured-lab",
+    "candidate": "genteel",
+    "reason": "Means refined in manners, not grown in a prepared medium."
+  },
+  {
+    "entry": "cultured-lab",
+    "candidate": "polite",
+    "reason": "Means courteous, not grown in a prepared laboratory medium."
+  },
+  {
+    "entry": "cumbersome-system",
+    "candidate": "ill-chosen",
+    "reason": "Means poorly selected, not complicated or inefficient in operation."
+  },
+  {
+    "entry": "cumbersome-system",
+    "candidate": "inapt",
+    "reason": "Means unsuitable or inappropriate, not complicated or inefficient."
+  },
+  {
+    "entry": "cumbersome-system",
+    "candidate": "inept",
+    "reason": "Means lacking skill or suitability, not cumbersome as a system."
+  },
+  {
+    "entry": "cycle-bicycle",
+    "candidate": "wheel",
+    "reason": "A wheel is only one component of a bicycle, not the bicycle itself."
+  },
+  {
+    "entry": "defend-3",
+    "candidate": "fend for",
+    "reason": "Means look after or defend oneself, not argue in support of another person."
+  },
+  {
+    "entry": "deity-2",
+    "candidate": "god",
+    "reason": "A god is a divine being, not the state or quality of being divine."
+  },
+  {
+    "entry": "deity-2",
+    "candidate": "immortal",
+    "reason": "An immortal is a being that does not die, not the state or quality of divinity."
+  },
+  {
+    "entry": "depositary-2",
+    "candidate": "deposit",
+    "reason": "Usually names an act or amount placed in storage, not the place where valuables are kept."
+  },
+  {
+    "entry": "develop-5",
+    "candidate": "acquire",
+    "reason": "Means come to possess or undergo a change, not design and produce a new product."
+  },
+  {
+    "entry": "develop-5",
+    "candidate": "get",
+    "reason": "Means obtain or become, not design and produce a new product."
+  },
+  {
+    "entry": "develop-5",
+    "candidate": "grow",
+    "reason": "Means increase or develop, not design and produce a new product."
+  },
+  {
+    "entry": "develop-9",
+    "candidate": "produce",
+    "reason": "Means cause or create a condition, not become affected by an illness."
+  },
+  {
+    "entry": "dictate-4",
+    "candidate": "prescribe",
+    "reason": "Verb meaning issue an order, while the target is a noun for the order itself."
+  },
+  {
+    "entry": "flatulent-2",
+    "candidate": "colicky",
+    "reason": "Means suffering from colic or abdominal pain, not simply having excessive intestinal gas."
+  },
+  {
+    "entry": "fluency-3",
+    "candidate": "eloquence",
+    "reason": "Means effective or persuasive speech, not smooth physical movement."
+  },
+  {
+    "entry": "flush-4",
+    "candidate": "bang",
+    "reason": "Noun meaning excitement or pleasure, not the verb meaning flow or spread suddenly."
+  },
+  {
+    "entry": "flush-4",
+    "candidate": "boot",
+    "reason": "Noun meaning excitement or thrill, not the verb meaning flow or spread suddenly."
+  },
+  {
+    "entry": "flush-4",
+    "candidate": "charge",
+    "reason": "Noun for excitement or emotional force, not the verb meaning flow or spread suddenly."
+  },
+  {
+    "entry": "flush-4",
+    "candidate": "kick",
+    "reason": "Noun meaning a thrill or excitement, not the verb meaning flow or spread suddenly."
+  },
+  {
+    "entry": "flush-4",
+    "candidate": "thrill",
+    "reason": "Noun meaning excitement or pleasure, not the verb meaning flow or spread suddenly."
+  },
+  {
+    "entry": "flush-6",
+    "candidate": "even out",
+    "reason": "Verb phrase meaning make a surface level, while the target is an adjective describing its state."
+  },
+  {
+    "entry": "rogue-playful-troublemaker",
+    "candidate": "knave",
+    "reason": "Means a dishonest or deceitful person, not necessarily a playful troublemaker."
+  },
+  {
+    "entry": "rogue-playful-troublemaker",
+    "candidate": "rapscallion",
+    "reason": "Usually means a mischievous or disreputable person, not specifically playful in this sense."
+  },
+  {
+    "entry": "rogue-playful-troublemaker",
+    "candidate": "scalawag",
+    "reason": "Usually means a disreputable person, not specifically a playful troublemaker."
+  },
+  {
+    "entry": "rogue-playful-troublemaker",
+    "candidate": "scallywag",
+    "reason": "Usually means a disreputable person, not specifically a playful troublemaker."
+  },
+  {
+    "entry": "rogue-playful-troublemaker",
+    "candidate": "varlet",
+    "reason": "Means a dishonest or low-status person, not specifically a playful troublemaker."
+  },
+  {
+    "entry": "god-2",
+    "candidate": "immortal",
+    "reason": "An immortal being does not necessarily have divine status or receive worship."
+  },
+  {
+    "entry": "god-3",
+    "candidate": "graven image",
+    "reason": "An idol or effigy is something worshipped, not necessarily a person or thing valued above all others."
+  },
+  {
+    "entry": "gold-6",
+    "candidate": "gilded",
+    "reason": "Means covered with a thin layer of gold or gold-colored material, not made of or containing gold throughout."
+  },
+  {
+    "entry": "give-away-2",
+    "candidate": "discover",
+    "reason": "Means find or learn information, not reveal information that was meant to stay secret."
+  },
+  {
+    "entry": "seize-capture-person",
+    "candidate": "appropriate",
+    "reason": "Means take something for one's own use, not capture or arrest a person."
+  },
+  {
+    "entry": "seize-capture-person",
+    "candidate": "conquer",
+    "reason": "Means defeat or take control of a territory, not capture or arrest an individual."
+  },
+  {
+    "entry": "polish-shine",
+    "candidate": "glossiness",
+    "reason": "Noun for a quality of a surface, while the target entry is a verb meaning polish it."
+  },
+  {
+    "entry": "coupling-pairing",
+    "candidate": "conjugation",
+    "reason": "Specifically refers to grammatical or reproductive pairing, not general pairing of people, animals, or things."
+  },
+  {
+    "entry": "coupling-pairing",
+    "candidate": "mating",
+    "reason": "Specifically refers to sexual reproduction, not general pairing of people or objects."
+  },
+  {
+    "entry": "coupling-pairing",
+    "candidate": "sexual union",
+    "reason": "Specifically refers to sexual relations, not general pairing of people, animals, or objects."
+  },
+  {
+    "entry": "remand-return-person-to-custody",
+    "candidate": "remit",
+    "reason": "Means send a matter or case back to an authority, not return a person to custody."
+  },
+  {
+    "entry": "tangle-messy-mass-of-threads-or-wires",
+    "candidate": "ravel",
+    "reason": "The supplied candidate sense is a verb meaning tangle or complicate, while the target is a noun for the resulting mass."
+  },
+  {
+    "entry": "shaking-body-trembling-from-cold-or-fear",
+    "candidate": "palpitation",
+    "reason": "Refers to a rapid or irregular heartbeat, not repeated trembling of the body."
+  },
+  {
+    "entry": "slenderness-small-amount",
+    "candidate": "slimness",
+    "reason": "Describes a thin body shape, not a small amount or weak degree of something."
+  },
+  {
+    "entry": "suffocate-stifle-development",
+    "candidate": "asphyxiate",
+    "reason": "Means physically deprive someone of oxygen, not prevent development or free action figuratively."
+  },
+  {
+    "candidate": "slimness",
+    "entry": "slenderness-small-or-weak-amount",
+    "reason": "This sense means a small amount or weak degree; slimness refers to a thin body shape."
+  },
+  {
+    "entry": "asp",
+    "candidate": "Vipera aspis",
+    "reason": "This is specifically the European asp viper; the general entry also includes the Egyptian asp, so it is not equivalent to the broader term."
+  },
+  {
+    "entry": "round3521-artiodactyl-adjective",
+    "candidate": "artiodactylous",
+    "reason": "Means relating to the Artiodactyla order, a broader taxonomic sense than simply having an even number of toes on each foot."
+  },
+  {
+    "entry": "ashy",
+    "candidate": "ash-gray",
+    "reason": "El destino usa una palabra cabecera rechazada por el filtro editorial; no se publica como entrada ni como alias."
+  },
+  {
+    "entry": "round3524-ask-require",
+    "candidate": "demand",
+    "reason": "La ficha de destino está excluida editorialmente y no se publica en el índice."
+  },
+  {
+    "entry": "round3525-asp-egyptian",
+    "candidate": "Naja haje",
+    "reason": "La ficha de destino está excluida editorialmente y no se publica en el índice."
+  },
+  {
+    "entry": "round3525-asp-viper",
+    "candidate": "Vipera aspis",
+    "reason": "La ficha de destino está excluida editorialmente y no se publica en el índice."
   }
 ]

@@ -98,6 +98,16 @@ async function main() {
     const stored = await page.evaluate(async () => (await (await caches.open('sinonimia-data')).keys()).length);
     assert.equal(stored, totalFiles, 'La caché de datos debe contener los ' + totalFiles + ' ficheros del diccionario');
 
+    // Keep offline detail checks tied to entries that actually exist in the
+    // generated indexes. The dictionary changes over time, so fixed IDs can
+    // disappear and make this smoke test fail before it reaches offline code.
+    const offlineSpanishEntry = await page.evaluate(() => {
+      const entry = window.SinonimiaDictionary.entries('es').find((item) =>
+        item.id && item.word && item.image && item.image.id);
+      return entry && { id: entry.id, word: entry.word };
+    });
+    assert.ok(offlineSpanishEntry, 'El índice español debe tener al menos una entrada');
+
     // 3b. Pictograms are NOT downloaded on their own: only an offer is shown.
     const pictogramRequests = () => everything.filter((p) => /^\/img\/\d+\.png$/.test(p)).length;
     assert.ok(pictogramRequests() < manifest.images.length / 2,
@@ -117,9 +127,9 @@ async function main() {
     const requestsBeforeCut = everything.length;
     await page.goto(base + '/#/es/', { waitUntil: 'domcontentloaded' });
     await page.waitForSelector('#word-list .card', { timeout: 30000 });
-    await page.goto(base + '/#/es/word/comparecer');
+    await page.goto(base + '/#/es/word/' + encodeURIComponent(offlineSpanishEntry.id));
     await page.waitForSelector('#detail-view:not([hidden]) h2', { timeout: 30000 });
-    assert.equal((await page.locator('#detail-view h2').first().textContent()).trim(), 'Comparecer');
+    assert.equal((await page.locator('#detail-view h2').first().textContent()).trim(), offlineSpanishEntry.word);
     assert.ok(await page.locator('#detail-view .sentences').count(), 'Sin conexión el detalle debe mostrar sus frases');
 
     await page.goto(base + '/#/es/juego/frase');
@@ -129,15 +139,21 @@ async function main() {
     await page.goto(base + '/#/en/');
     await page.waitForFunction(() => document.documentElement.lang === 'en' &&
       document.querySelectorAll('#word-list .card').length > 0, null, { timeout: 30000 });
-    await page.goto(base + '/#/en/word/apostille');
+    const offlineEnglishEntry = await page.evaluate(() => {
+      const entry = window.SinonimiaDictionary.entries('en').find((item) =>
+        item.id && item.word && item.image && item.image.id);
+      return entry && { id: entry.id, word: entry.word };
+    });
+    assert.ok(offlineEnglishEntry, 'The English index must contain at least one entry');
+    await page.goto(base + '/#/en/word/' + encodeURIComponent(offlineEnglishEntry.id));
     await page.waitForSelector('#detail-view:not([hidden]) h2', { timeout: 30000 });
-    assert.equal((await page.locator('#detail-view h2').first().textContent()).trim(), 'Apostille');
+    assert.equal((await page.locator('#detail-view h2').first().textContent()).trim(), offlineEnglishEntry.word);
 
     // Nothing at all (shell, dictionary, pictograms) may reach the server while
     // offline, and the pictograms on screen must really be drawn.
     const offlineRequests = everything.slice(requestsBeforeCut);
     assert.deepEqual(offlineRequests, [], 'Sin conexión no debe pedirse nada al servidor: ' + offlineRequests.join(', '));
-    await page.goto(base + '/#/es/word/comparecer');
+    await page.goto(base + '/#/es/word/' + encodeURIComponent(offlineSpanishEntry.id));
     await page.waitForSelector('#detail-view:not([hidden]) .detail-image', { timeout: 30000 });
     assert.ok(await page.locator('#detail-view .detail-image').evaluate((img) =>
       img.complete && img.naturalWidth > 0), 'Sin conexión el pictograma de la palabra debe verse');
