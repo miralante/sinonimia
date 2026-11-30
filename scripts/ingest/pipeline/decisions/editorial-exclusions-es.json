@@ -204129,5 +204129,155 @@
     "id": "aleudar",
     "word": "Aleudar",
     "reason": "Variante de «leudar» para un proceso específico de panificación; es poco conocida y no añade una forma de uso general."
+  },
+  {
+    "id": "alevantar",
+    "word": "Alevantar",
+    "reason": "El DLE marca el verbo como desusado; corresponde a «levantar»."
+  },
+  {
+    "id": "aleve",
+    "word": "Aleve",
+    "reason": "Voz poco frecuente y de registro literario; el uso sustantivo que incluye la ficha está además marcado como desusado."
+  },
+  {
+    "id": "alevilla",
+    "word": "Alevilla",
+    "reason": "Nombre de una mariposa; se excluyen los nombres de animales."
+  },
+  {
+    "id": "aleya",
+    "word": "Aleya",
+    "reason": "Término específico para los versículos del Corán, poco conocido fuera de estudios religiosos."
+  },
+  {
+    "id": "aleznado",
+    "word": "Aleznado",
+    "reason": "Adjetivo raro y derivado transparente para una forma puntiaguda; no requiere entrada propia."
+  },
+  {
+    "id": "alfabetismo",
+    "word": "Alfabetismo",
+    "reason": "El DLE restringe su uso a numerosos países americanos; en el español general se emplea «alfabetización»."
+  },
+  {
+    "id": "alfabetizador-adjective",
+    "word": "alfabetizador",
+    "reason": "Adjetivo derivado cuyo sentido «relativo a la alfabetización» se entiende directamente y ya queda cubierto por la ficha nominal."
+  },
+  {
+    "id": "alfaguara",
+    "word": "Alfaguara",
+    "reason": "Voz poco conocida para un manantial copioso; «manantial» es la forma general."
+  },
+  {
+    "id": "alfaharero",
+    "word": "Alfaharero",
+    "reason": "El DLE marca esta variante de «alfarero» como desusada."
+  },
+  {
+    "id": "alfaida",
+    "word": "Alfaida",
+    "reason": "Voz antigua y poco conocida para un fenómeno mareal muy específico."
+  },
+  {
+    "id": "alfajia",
+    "word": "Alfajía",
+    "reason": "Término especializado de carpintería y construcción, poco conocido fuera de esos oficios."
+  },
+  {
+    "id": "alfalfal",
+    "word": "Alfalfal",
+    "reason": "Nombre poco conocido de un terreno cultivado con alfalfa, propio del vocabulario agrícola."
+  },
+  {
+    "id": "alfalfar",
+    "word": "Alfalfar",
+    "reason": "El sustantivo es poco conocido y agrícola; el sentido verbal se restringe a Argentina, Bolivia y Chile."
+  },
+  {
+    "id": "alfaque",
+    "word": "Alfaque",
+    "reason": "Voz poco conocida para un banco de arena fluvial y usada con mayor frecuencia en plural."
+  },
+  {
+    "id": "alfaqueque",
+    "word": "Alfaqueque",
+    "reason": "Oficio histórico de rescatar o negociar la liberación de cautivos; no es vocabulario actual de uso general."
+  },
+  {
+    "id": "alfaqui",
+    "word": "Alfaquí",
+    "reason": "Término especializado y poco conocido para un experto en derecho islámico."
+  },
+  {
+    "id": "alfaraz",
+    "word": "Alfaraz",
+    "reason": "Nombre histórico de un caballo de guerra; además, la ficha nombra un animal."
+  },
+  {
+    "id": "alfardilla",
+    "word": "Alfardilla",
+    "reason": "Sus acepciones son una tasa de riego limitada a Aragón y un adorno textil especializado."
+  },
+  {
+    "id": "alfardon",
+    "word": "Alfardón",
+    "reason": "Nombre poco conocido de un tipo específico de azulejo; la otra acepción se limita a Aragón."
+  },
+  {
+    "id": "alfarjia",
+    "word": "Alfarjía",
+    "reason": "Término técnico de carpintería y construcción, poco conocido fuera de esos oficios."
+  },
+  {
+    "id": "alfarnate",
+    "word": "Alfarnate",
+    "reason": "Regionalismo exclusivo de República Dominicana."
+  },
+  {
+    "id": "alfarrazar",
+    "word": "Alfarrazar",
+    "reason": "Uso regional limitado a Murcia y Valencia."
+  },
+  {
+    "id": "alfaya",
+    "word": "Alfaya",
+    "reason": "El DLE marca sus acepciones como desusadas."
+  },
+  {
+    "id": "alfoli",
+    "word": "Alfolí",
+    "reason": "Voz antigua y poco conocida para un almacén de grano o sal."
+  },
+  {
+    "id": "alfombrero",
+    "word": "Alfombrero",
+    "reason": "Nombre poco conocido de un oficio específico, derivado de alfombra."
+  },
+  {
+    "id": "alfonsi",
+    "word": "Alfonsí",
+    "reason": "Adjetivo derivado del nombre propio Alfonso; nombra a Alfonso X, su época u obra."
+  },
+  {
+    "id": "alfonsino",
+    "word": "Alfonsino",
+    "reason": "Adjetivo derivado de nombres propios de reyes llamados Alfonso y término histórico; también se usa como nombre de peces, un sentido excluido por referirse a un animal."
+  },
+  {
+    "id": "alholi",
+    "word": "Alholí",
+    "reason": "Es una variante poco conocida de «alfolí», voz que remite a un granero o almacén de sal y no resulta útil para el público general."
+  },
+  {
+    "id": "alholia",
+    "word": "Alholía",
+    "reason": "El DLE la marca como desusada y remite a «alfolí»."
+  },
+  {
+    "id": "cachucho",
+    "word": "Cachucho",
+    "reason": "Sus acepciones son una antigua medida, usos de armería, recipientes y embarcaciones poco conocidos, un regionalismo andaluz, una acepción desusada y un nombre de pez; no queda un sentido general vigente que justifique la ficha."
   }
 ]

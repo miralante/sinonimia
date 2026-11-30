@@ -8233,5 +8233,30 @@
     "entry": "round3524-ask-require",
     "candidate": "take",
     "reason": "La ficha de destino está excluida editorialmente y no se publica en el índice."
+  },
+  {
+    "entry": "aspidistra",
+    "candidate": "Aspidistra elatior",
+    "reason": "This is the scientific name of a particular species, not an equivalent common name for the broader headword."
+  },
+  {
+    "entry": "round3527-aspirant-adjective",
+    "candidate": "aspirer",
+    "reason": "This is a person who aspires (a noun), not an adjective for someone hoping to achieve a goal."
+  },
+  {
+    "entry": "aspidistra",
+    "candidate": "bar-room plant",
+    "reason": "The target headword Aspidistra is excluded as a plant name; its specific common-name alias is therefore not published."
+  },
+  {
+    "entry": "round3527-aspirant-adjective",
+    "candidate": "wannabe",
+    "reason": "This adjective sense has no separate entry; the equivalent informal form is already searchable under the active noun entry Aspirant."
+  },
+  {
+    "entry": "round3527-aspirant-adjective",
+    "candidate": "wannabee",
+    "reason": "This adjective sense has no separate entry; the spelling variant is already searchable under the active noun entry Aspirant."
   }
 ]

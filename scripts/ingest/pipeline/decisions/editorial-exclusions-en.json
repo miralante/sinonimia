@@ -156557,5 +156557,65 @@
     "id": "asphalt-paver",
     "word": "Asphalt paver",
     "reason": "A specialist construction-machine name, little-known outside road building."
+  },
+  {
+    "id": "aspidistra",
+    "word": "Aspidistra",
+    "reason": "A name for a genus of Asian houseplants; excluded as a plant name."
+  },
+  {
+    "id": "round3527-aspirant-adjective",
+    "word": "aspirant",
+    "reason": "The adjective is a formal, transparent use of the retained noun “aspirant” and does not need a separate entry."
+  },
+  {
+    "id": "round3528-assault-adjective",
+    "word": "assault",
+    "reason": "The definition and synonyms are misleading: “assault” does not generally mean a military rifle or combat weapon."
+  },
+  {
+    "id": "round3528-assault-military",
+    "word": "assault",
+    "reason": "A narrow military sense of “assault”; the general attack sense is retained and covers what a general reader needs."
+  },
+  {
+    "id": "round3528-assault-sexual",
+    "word": "assault",
+    "reason": "The definition incorrectly equates sexual assault with rape; the term is also broader than this definition."
+  },
+  {
+    "id": "assegai",
+    "word": "assegai",
+    "reason": "A culturally and geographically specific Southern African weapon name; Collins also gives a Southern African tree sense."
+  },
+  {
+    "id": "round3529-assemble-people",
+    "word": "assemble",
+    "reason": "This duplicates the ordinary gathering sense already included in the retained “assemble” entry."
+  },
+  {
+    "id": "assembler",
+    "word": "Assembler",
+    "reason": "A specialist job or machine label derived transparently from “assemble”; it is little-known outside manufacturing."
+  },
+  {
+    "id": "round3530-assessor-court",
+    "word": "assessor",
+    "reason": "This specialist court-adviser sense is already included in the retained general assessor entry; it does not need a duplicate record."
+  },
+  {
+    "id": "round3530-assessor-examiner",
+    "word": "assessor",
+    "reason": "This evaluator sense is already covered by the retained general assessor entry."
+  },
+  {
+    "id": "round3531-asset-property",
+    "word": "asset",
+    "reason": "This repeats the property-owned sense already included in the retained asset entry."
+  },
+  {
+    "id": "asset-concealment",
+    "word": "Asset concealment",
+    "reason": "A narrow legal or financial phrase for hiding property from claimants; it is uncommon general vocabulary."
   }
 ]

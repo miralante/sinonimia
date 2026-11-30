@@ -7,7 +7,7 @@
       exampleSynonym: { word: "reabrir un asunto", text: "La noticia volvió a reabrir un asunto olvidado." },
     },
     varada: { exampleSynonym: { word: "varamiento" } },
-    aturar: { exampleSynonym: { text: "Al notar su enojo, el pastor intentó moderarse antes de responder." } },
+    aturar: { exampleSynonym: { text: "El pastor logró detener a las bestias antes del camino." } },
     quinchar: { exampleSynonym: { text: "Decidieron cubrir con quinchas la parcela de caña." } },
     rabosear: { exampleSynonym: { text: "La rama llegó a deslucir la pintura de la puerta." } },
     recudir: { exampleSynonym: { text: "La institución tuvo que pagar a los beneficiarios la cantidad que les correspondía." } },

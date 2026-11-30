@@ -6,7 +6,7 @@
 
 La revisión cubre las entradas activas en español e inglés del runtime. Se comprueba cada ficha en contexto: definición, sinónimos y ejemplo. Se aplican [los criterios de lectura fácil en español](spec.md#31-lectura-fácil) y [los criterios en inglés](../en/spec.md#design-principle-easy-read-language).
 
-Un barrido automático de frases largas, definiciones extensas y fórmulas metalingüísticas ayuda a encontrar candidatas. El barrido actual encuentra 141 definiciones ES activas que contienen «coloquial»; son candidatas, no errores confirmados. No cuenta como revisión: cada cambio o exclusión requiere una decisión editorial por ID. Las exclusiones nuevas se anotan con el motivo y la evidencia en `scripts/ingest/pipeline/decisions/editorial-exclusions-<idioma>.json`.
+Un barrido automático de frases largas, definiciones extensas y fórmulas metalingüísticas ayuda a encontrar candidatas. El barrido actual encuentra 105 definiciones ES activas que contienen «coloquial»; son candidatas, no errores confirmados. No cuenta como revisión: cada cambio o exclusión requiere una decisión editorial por ID. Las exclusiones nuevas se anotan con el motivo y la evidencia en `scripts/ingest/pipeline/decisions/editorial-exclusions-<idioma>.json`.
 
 ## Lote 1
 
@@ -5737,12 +5737,42 @@ Las ocho fichas estaban activas en el runtime y no constaban como exclusiones ed
 
 Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
 
+## Lote 519
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `asentaderas` | Se elimina «coloquial y plural» como etiqueta y se explica la parte del cuerpo con una frase directa. [DLE](https://dle.rae.es/asentaderas) |
+| ES | `aserrador` | Se aclaran la persona, la máquina y el taller; se retiran abreviaturas y una marca de uso incorrecta. [DLE](https://dle.rae.es/aserrador) |
+| ES | `atrapar` | Se acortan los sentidos y se conserva el ejemplo de detener a quien huye. [DLE](https://dle.rae.es/atrapar) |
+| ES | `aturar` | Se explican sus usos antiguos, regionales y coloquiales con palabras directas; se alinea el ejemplo con «detener». [DLE](https://dle.rae.es/aturar) |
+| ES | `aventar` | Se simplifican los sentidos y se cambia «ablentar» por una frase clara para el ejemplo del grano. [DLE](https://dle.rae.es/aventar) |
+| ES | `calenda` | Se explica la lectura religiosa y se acortan los sentidos plurales; el ejemplo aclara «calendas griegas». [DLE](https://dle.rae.es/calenda) |
+| ES | `calentito` | Se sustituye «diminutivo de caliente» por su sentido de algo recién hecho o sucedido y se corrige la capa editorial. [DLE](https://dle.rae.es/calentito) |
+| ES | `calentura` | Se simplifican los sentidos y se conserva la indicación de uso coloquial y regional. [DLE](https://dle.rae.es/calentura) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
+## Lote 520
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `campaneo` | Se separan el toque de campanas, el giro irregular de un proyectil y el balanceo del cuerpo; se mejora el ejemplo de los dos primeros sentidos. [DLE](https://dle.rae.es/campaneo), [campanear](https://dle.rae.es/campanear) |
+| ES | `campanillo` | Se explica directamente el cencerro y se conserva el uso de Álava con una frase clara. [DLE](https://dle.rae.es/campanillo) |
+| ES | `capotear` | Se separa el uso con la capa de los sentidos figurados; se aclaran estos últimos con palabras directas. [DLE](https://dle.rae.es/capotear), [capear](https://dle.rae.es/capear) |
+| ES | `cascajo` | Se ordenan los sentidos de piedras y objetos rotos, mezcla navideña, mueble viejo, vasija y moneda; se alinea el ejemplo del sinónimo. [DLE](https://dle.rae.es/cascajo), [vellón](https://dle.rae.es/vell%C3%B3n) |
+| ES | `cascaruleta` | Se simplifican los sentidos de trigo y ruido de dientes; se corrige el ejemplo para que describa el golpe en la barbilla que produce el ruido. [DLE](https://dle.rae.es/cascaruleta) |
+| ES | `cenizo` | Se separan los sentidos de color, planta, hongo y mala suerte; el ejemplo y su sinónimo se centran en la persona con mala suerte. [DLE](https://dle.rae.es/cenizo) |
+| ES | `chafallar` | Se retira la etiqueta metalingüística «coloquial» y se explica directamente el sentido; se alinea el sinónimo del ejemplo con el texto. [DLE](https://dle.rae.es/chafallar) |
+| ES | `chafalmejas` | Se corrige la definición errónea de ave en la fuente base y se conserva el sentido coloquial de pintor o pintora con poca habilidad. [DLE](https://dle.rae.es/chafalmejas) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
 ## Cobertura
 
 En el inicio de esta auditoría, el runtime contenía 32.554 entradas ES y 27.254 EN. Un escaneo superficial señaló 6.893 definiciones ES y 5.427 EN con alguna frase de más de 12 palabras, además de 710 ES y 162 EN con más de dos frases. Son candidatas automáticas, no errores confirmados; el conteo no detecta por sí solo vocabulario difícil ni evalúa la precisión de cada sentido.
 
-El barrido de definiciones que contienen «coloquial» encuentra 141 entradas ES activas. Son candidatas, no errores confirmados: la marca de registro puede ayudar a entender el uso. La ausencia de una ficha en el runtime no demuestra que esté excluida; solo se registra como exclusión cuando hay una decisión editorial documentada con su motivo y evidencia. La locución incompleta `round2497-a-esparragar-idiom` consta como excluida en la nota del lote 1 y no forma parte de las entradas activas revisadas.
+El barrido de definiciones que contienen «coloquial» encuentra 105 entradas ES activas. Son candidatas, no errores confirmados: la marca de registro puede ayudar a entender el uso. La ausencia de una ficha en el runtime no demuestra que esté excluida; solo se registra como exclusión cuando hay una decisión editorial documentada con su motivo y evidencia. La locución incompleta `round2497-a-esparragar-idiom` consta como excluida en la nota del lote 1 y no forma parte de las entradas activas revisadas.
 
-Última compilación verificada: 30.361 entradas ES y 25.845 EN, versión de caché sinonimia-v6232. El runtime tiene 56.206 entradas activas; quedan **54.092** sin revisión manual, según las fichas activas ya auditadas. Los lotes 300–518 reúnen 1.685 filas sobre 1.673 fichas identificadas por idioma e ID: 1.457 aparecen en runtime, 1.453 ES y 4 EN; 216 no aparecen. En las 1.453 definiciones ES activas de esos lotes, ninguna frase supera las 12 palabras; la más larga tiene 12. Se revisaron también sinónimos y ejemplos en contexto. En total, las tablas de auditoría reúnen 2.822 filas y 2.744 fichas identificadas por idioma e ID: 2.699 ES y 45 EN. De ellas, 2.114 están activas en runtime (2.075 ES y 39 EN) y 630 no aparecen; esa ausencia no confirma por sí sola una exclusión editorial. En los lotes 507–518 no se añadieron exclusiones. Los lotes 515–518 están compilados y verificados en el runtime.
+Última compilación verificada: 30.331 entradas ES y 25.833 EN, versión de caché sinonimia-v6234. El runtime tiene 56.164 entradas activas; quedan **54.035** sin revisión manual, según las fichas activas ya auditadas. Los lotes 300–520 reúnen 1.701 filas sobre 1.689 fichas identificadas por idioma e ID (1.681 ES y 8 EN): 1.473 aparecen en runtime, 1.469 ES y 4 EN; 216 no aparecen. En las 1.469 definiciones ES activas de esos lotes, ninguna frase supera las 12 palabras; la más larga tiene 12. Se revisaron también sinónimos y ejemplos en contexto. En total, las tablas de auditoría reúnen 2.838 filas y 2.760 fichas identificadas por idioma e ID (2.715 ES y 45 EN). De ellas, 2.129 están activas en runtime (2.090 ES y 39 EN) y 631 no aparecen; esa ausencia no confirma por sí sola una exclusión editorial. En los lotes 507–520 no se añadieron exclusiones. Los lotes 515–520 están compilados y verificados en el runtime.
 
-Siguiente lote pendiente: ocho candidatas activas con «coloquial» en la definición, aún sin revisar: `asentaderas`, `aserrador`, `atrapar`, `aturar`, `aventar`, `calenda`, `calentito` y `calentura`. La comprobación global completa posterior a esta revisión queda pendiente.
+Siguiente lote pendiente: ocho candidatas activas con «coloquial» en la definición, aún sin revisar: `champurrar`, `coladera-lenient-school-or-exam-student-slang`, `cona`, `cona-annoying-thing`, `correntio-light-and-unrestrained`, `cotilleria`, `cunear` y `cutrez`. La comprobación global completa posterior a esta revisión queda pendiente.

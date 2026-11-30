@@ -5727,12 +5727,12 @@
     "entry": "calentura",
     "remove": [],
     "set": {
-      "definition": "Fiebre; erupción en los labios; coloquialmente, excitación sexual; también, en Canarias, enojo; en desuso, calor.",
+      "definition": "Fiebre, ampollas en los labios; antiguamente, también calor. En el habla diaria, deseo sexual; en Canarias, enfado.",
       "synonyms": [
         "fiebre",
-        "pupa",
-        "excitación sexual",
-        "enojo (Canarias)"
+        "ampolla en los labios",
+        "deseo sexual",
+        "enfado (Canarias)"
       ]
     }
   },
@@ -268810,17 +268810,15 @@
     "entry": "aventar",
     "remove": [],
     "set": {
-      "definition": "Hacer o echar aire a algo; echar al viento algo, especialmente los granos para limpiarlos; dicho del viento, impeler algo. Coloquialmente, echar o expulsar; como pronominal, huir o escaparse. Dicho de un cuerpo, llenarse de gases.",
+      "definition": "Echar aire o lanzar algo al viento; este puede moverlo. En el habla diaria, expulsar, huir o llenarse de gases.",
       "synonyms": [
         "airear",
         "ventilar",
-        "arrojar",
-        "lanzar",
-        "impeler",
+        "lanzar al viento",
+        "empujar",
         "expulsar",
         "huir",
-        "escapar",
-        "ablentar"
+        "llenarse de gases"
       ]
     }
   },
@@ -271721,6 +271719,24 @@
     "entry": "chalar",
     "remove": [
       "alelar"
+    ]
+  },
+  {
+    "entry": "alevoso",
+    "remove": [
+      "aleve"
+    ]
+  },
+  {
+    "entry": "alfarero",
+    "remove": [
+      "alfaharero"
+    ]
+  },
+  {
+    "entry": "alfarjia",
+    "remove": [
+      "alfajía"
     ]
   }
 ]

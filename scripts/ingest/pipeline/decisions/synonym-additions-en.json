@@ -21955,15 +21955,6 @@
     "note": "Equivalent variant confirmed against the target sense."
   },
   {
-    "entry": "aspidistra",
-    "add": [
-      "Aspidistra elatior",
-      "bar-room plant"
-    ],
-    "source": "candidate-review",
-    "note": "Equivalent variant confirmed against the target sense."
-  },
-  {
     "entry": "caracul",
     "add": [
       "broadtail"
@@ -26512,16 +26503,6 @@
     "note": "Equivalent variant confirmed against the target sense."
   },
   {
-    "entry": "round3527-aspirant-adjective",
-    "add": [
-      "aspirer",
-      "wannabe",
-      "wannabee"
-    ],
-    "source": "candidate-review",
-    "note": "Equivalent variant confirmed against the target sense."
-  },
-  {
     "entry": "round3530-assess-value",
     "add": [
       "evaluate",
@@ -28560,30 +28541,6 @@
     "add": [
       "hematocrit"
     ],
-    "source": "candidate-review",
-    "note": "Equivalent variant confirmed against the target sense."
-  },
-  {
-    "entry": "ashy",
-    "add": [],
-    "source": "candidate-review",
-    "note": "Equivalent variant confirmed against the target sense."
-  },
-  {
-    "entry": "round3524-ask-require",
-    "add": [],
-    "source": "candidate-review",
-    "note": "Equivalent variant confirmed against the target sense."
-  },
-  {
-    "entry": "round3525-asp-egyptian",
-    "add": [],
-    "source": "candidate-review",
-    "note": "Equivalent variant confirmed against the target sense."
-  },
-  {
-    "entry": "round3525-asp-viper",
-    "add": [],
     "source": "candidate-review",
     "note": "Equivalent variant confirmed against the target sense."
   }

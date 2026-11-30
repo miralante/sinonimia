@@ -40,61 +40,80 @@ const { loadRejectedWords, listPath } = require('../filters/rejected-words');
 const { loadSinonimiaCoverage, isAlreadyCovered } = require('../filters/sinonimia-coverage');
 
 function parseArgs(argv) {
-  const out = { lang: null, reason: null, category: null, words: [] };
+  const out = { lang: null, reason: null, category: null, words: [], wordsByLang: {}, knownActive: false };
+  let activeLang = null;
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
-    if (a === '--lang') { out.lang = argv[++i]; continue; }
+    if (a === '--lang') {
+      activeLang = argv[++i];
+      out.lang = out.lang || activeLang;
+      if (!out.wordsByLang[activeLang]) out.wordsByLang[activeLang] = [];
+      continue;
+    }
+    if (a === '--known-active') { out.knownActive = true; continue; }
     if (a === '--reason') { out.reason = argv[++i]; continue; }
     if (a === '--category') { out.category = argv[++i]; continue; }
-    out.words.push(a);
+    if (activeLang) out.wordsByLang[activeLang].push(a);
+    else out.words.push(a);
   }
   return out;
 }
 
 const args = parseArgs(process.argv.slice(2));
 
-if (!args.lang || !['es', 'en'].includes(args.lang)) {
-  console.error('Usage: record-rejection.js --lang es|en [--reason "..."] [--category <situacion>] word1 [word2 ...]');
+const groupedLangs = Object.keys(args.wordsByLang);
+const validGrouped = groupedLangs.length > 0 && groupedLangs.every(lang => ['es', 'en'].includes(lang)) && args.words.length === 0;
+if ((!validGrouped && (!args.lang || !['es', 'en'].includes(args.lang))) || (validGrouped && args.words.length)) {
+  console.error('Usage: record-rejection.js [--known-active] --lang es|en [--reason "..."] [--category <situacion>] word1 [word2 ...]');
+  console.error('   or: record-rejection.js [--known-active] --lang es word1 [word2 ...] --lang en word1 [word2 ...]');
+  console.error('   --known-active skips the runtime coverage scan when every word was just verified active (e.g. during a full dictionary audit).');
   process.exit(1);
 }
-if (args.words.length === 0) {
+const jobs = validGrouped
+  ? groupedLangs.map(lang => [lang, args.wordsByLang[lang]])
+  : [[args.lang, args.words]];
+if (jobs.some(([, words]) => words.length === 0)) {
   console.error('No words given.');
   process.exit(1);
 }
 
-const file = listPath(args.lang);
-const existing = loadRejectedWords(args.lang);
-const rejectedSet = existing.set;
-const landed = loadSinonimiaCoverage();
+// The coverage scan builds a large in-memory index. During a full-dictionary
+// audit the rejected words are known to be active by construction, so callers
+// can skip that expensive warning-only check after verifying the source IDs.
+const landed = args.knownActive ? null : loadSinonimiaCoverage();
 
-let existingWords = [];
-if (fs.existsSync(file)) {
-  existingWords = fs.readFileSync(file, 'utf8').split(/\r?\n/).map((w) => w.trim()).filter(Boolean);
-}
-
-let added = 0, skippedDup = 0, warnedLanded = 0;
-
-for (const word of args.words) {
-  const folded = normalizeWord(word);
-  if (rejectedSet.has(folded)) {
-    console.log('skip (already recorded as rejected): ' + word);
-    skippedDup++;
-    continue;
+for (const [lang, words] of jobs) {
+  const file = listPath(lang);
+  const rejectedSet = loadRejectedWords(lang).set;
+  let existingWords = [];
+  if (fs.existsSync(file)) {
+    existingWords = fs.readFileSync(file, 'utf8').split(/\r?\n/).map((w) => w.trim()).filter(Boolean);
   }
-  if (isAlreadyCovered(word, landed)) {
-    console.log('! WARNING: "' + word + '" is currently present in js/data.' + args.lang + '.js — recording the rejection anyway, but double-check this isn\'t a mixed-up word list.');
-    warnedLanded++;
+
+  let added = 0, skippedDup = 0, warnedLanded = 0;
+
+  for (const word of words) {
+    const folded = normalizeWord(word);
+    if (rejectedSet.has(folded)) {
+      console.log('skip (already recorded as rejected): ' + word);
+      skippedDup++;
+      continue;
+    }
+    if (landed && isAlreadyCovered(word, landed)) {
+      console.log('! WARNING: "' + word + '" is currently present in js/data.' + lang + '.js — recording the rejection anyway, but double-check this isn\'t a mixed-up word list.');
+      warnedLanded++;
+    }
+    existingWords.push(word);
+    rejectedSet.add(folded);
+    added++;
   }
-  existingWords.push(word);
-  rejectedSet.add(folded);
-  added++;
+
+  existingWords.sort((a, b) => a.localeCompare(b));
+  fs.writeFileSync(file, existingWords.join('\n') + '\n', 'utf8');
+
+  console.log('--- record-rejection summary (' + lang + ') ---');
+  console.log('added        :', added);
+  console.log('skipped_dup  :', skippedDup);
+  console.log('warned_landed:', warnedLanded);
+  console.log('list         :', file, '(' + existingWords.length + ' total words)');
 }
-
-existingWords.sort((a, b) => a.localeCompare(b));
-fs.writeFileSync(file, existingWords.join('\n') + '\n', 'utf8');
-
-console.log('--- record-rejection summary ---');
-console.log('added        :', added);
-console.log('skipped_dup  :', skippedDup);
-console.log('warned_landed:', warnedLanded);
-console.log('list         :', file, '(' + existingWords.length + ' total words)');

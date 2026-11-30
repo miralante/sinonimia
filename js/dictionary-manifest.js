@@ -12,16 +12,16 @@
  */
 window.SINONIMIA_DICTIONARY_SHARDS = {
   es: [
-    { file: "js/data.es.js", src: "js/data.es.js?v=d2a7460a34" },
-    { file: "js/data.es.2.js", src: "js/data.es.2.js?v=eda5656c29" },
-    { file: "js/data.es.2b.js", src: "js/data.es.2b.js?v=0cb2bbc5d5" },
+    { file: "js/data.es.js", src: "js/data.es.js?v=10263fff35" },
+    { file: "js/data.es.2.js", src: "js/data.es.2.js?v=84908fbedc" },
+    { file: "js/data.es.2b.js", src: "js/data.es.2b.js?v=bbf143e515" },
     { file: "js/data.es.3.js", src: "js/data.es.3.js?v=33161f2e6e" },
     { file: "js/data.es.4.js", src: "js/data.es.4.js?v=fc7638b6ad" },
     { file: "js/data.es.5.js", src: "js/data.es.5.js?v=6a9f87b40d" },
     { file: "js/data.es.6.js", src: "js/data.es.6.js?v=ccc1132ad4" },
     { file: "js/data.es.7.js", src: "js/data.es.7.js?v=860a227519" },
     { file: "js/data.es.8.js", src: "js/data.es.8.js?v=e1abcefe07" },
-    { file: "js/data.es.9.js", src: "js/data.es.9.js?v=77712084c8" },
+    { file: "js/data.es.9.js", src: "js/data.es.9.js?v=d83cee9b8e" },
     { file: "js/data.es.10.js", src: "js/data.es.10.js?v=7deb173b12" },
     { file: "js/data.es.11.js", src: "js/data.es.11.js?v=081b219f27" },
     { file: "js/data.es.12.js", src: "js/data.es.12.js?v=15dd68e3ef" },
@@ -3028,8 +3028,8 @@ window.SINONIMIA_DICTIONARY_SHARDS = {
     { file: "js/data.en.example-rewrite-v5214.js", src: "js/data.en.example-rewrite-v5214.js?v=b089b365cd" },
     { file: "js/data.en.example-rewrite-v5215.js", src: "js/data.en.example-rewrite-v5215.js?v=209bee9643" },
     { file: "js/data.en.example-rewrite-v5216.js", src: "js/data.en.example-rewrite-v5216.js?v=80092670f6" },
-    { file: "js/data.en.example-rewrite-v5217.js", src: "js/data.en.example-rewrite-v5217.js?v=ab95a62f85" },
-    { file: "js/data.en.example-rewrite-v5218.js", src: "js/data.en.example-rewrite-v5218.js?v=06175f3a20" },
+    { file: "js/data.en.example-rewrite-v5217.js", src: "js/data.en.example-rewrite-v5217.js?v=2859c984ea" },
+    { file: "js/data.en.example-rewrite-v5218.js", src: "js/data.en.example-rewrite-v5218.js?v=d98fcadb61" },
     { file: "js/data.en.example-rewrite-v5219.js", src: "js/data.en.example-rewrite-v5219.js?v=1c8abfee82" },
     { file: "js/data.en.example-rewrite-v5220.js", src: "js/data.en.example-rewrite-v5220.js?v=4f7fc47f30" },
     { file: "js/data.en.example-rewrite-v5221.js", src: "js/data.en.example-rewrite-v5221.js?v=a276063794" },
@@ -3084,7 +3084,7 @@ window.SINONIMIA_DICTIONARY_SHARDS = {
     { file: "js/data.en.example-rewrite-v5270.js", src: "js/data.en.example-rewrite-v5270.js?v=c6a1f80e16" },
     { file: "js/data.en.example-rewrite-v5271.js", src: "js/data.en.example-rewrite-v5271.js?v=be205b420f" },
     { file: "js/data.en.editorial-b15-reviewed-v5197.js", src: "js/data.en.editorial-b15-reviewed-v5197.js?v=2ccdc25a97" },
-    { file: "js/data.es.editorial-b15-reviewed-v5197.js", src: "js/data.es.editorial-b15-reviewed-v5197.js?v=026c16c712" },
+    { file: "js/data.es.editorial-b15-reviewed-v5197.js", src: "js/data.es.editorial-b15-reviewed-v5197.js?v=0b38abd41e" },
   ],
 };
 

@@ -7,7 +7,7 @@
       exampleSynonym: { word: "reabrir un conflicto", text: "La noticia llevó a reabrir un conflicto olvidado." },
     },
     varada: { exampleSynonym: { word: "varamiento" } },
-    aturar: { exampleSynonym: { text: "Al notar su enojo, el pastor intentó moderarse antes de responder." } },
+    aturar: { exampleSynonym: { text: "El pastor logró detener a las bestias antes del camino." } },
     autoadhesivo: { example: { word: "autoadhesiva" } },
     canariego: {
       definition: "Dicho de una piel de oveja: procedente de una res muerta en una cañada; dicho de una persona, perro o caballo: que viaja con rebaños trashumantes.",

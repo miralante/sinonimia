@@ -87459,7 +87459,7 @@
         },
         "calentito": {
           "set": {
-            "definition": "Coloquial, dicho de algo, recién hecho o sucedido.",
+            "definition": "Significa que algo se hizo o pasó hace poco.",
             "synonyms": [
               "reciente"
             ],
@@ -104625,7 +104625,7 @@
         },
         "campanillo": {
           "set": {
-            "definition": "Álava, coloquial: cencerro de cobre o bronce con forma de campana.",
+            "definition": "Cencerro de cobre o bronce con forma de campana. Se llama así en Álava.",
             "synonyms": [
               "cencerro"
             ],
@@ -120579,17 +120579,17 @@
         },
         "chafalmejas": {
           "set": {
-            "definition": "En uso coloquial, pintor de poca habilidad.",
+            "definition": "En el habla diaria, pintor o pintora con poca habilidad.",
             "synonyms": [
               "pintamonas"
             ],
             "example": {
               "word": "chafalmejas",
-              "text": "El chafalmejas pintó la pared de azul."
+              "text": "El crítico llamó chafalmejas al pintor por sus cuadros mal hechos."
             },
             "exampleSynonym": {
               "word": "pintamonas",
-              "text": "El pintamonas pintó la pared de azul."
+              "text": "El crítico llamó pintamonas al pintor por sus cuadros mal hechos."
             }
           },
           "unset": []

@@ -43,7 +43,11 @@ assert.equal(replaceAnchoredField(malformed, 'id: "es-1",', ["imagen: {"], IMAGE
 
 assert.equal(preserveLineEndings("uno\r\ndos\r\n", "uno\ndos\n"), "uno\r\ndos\r\n");
 assert.equal(preserveLineEndings("uno\ndos\n", "uno\r\ndos\r\n"), "uno\ndos\n");
-assert.throws(() => preserveLineEndings("uno\r\ndos\n", "cambio\n"), /mixed line endings/);
+assert.equal(
+  preserveLineEndings("uno\r\ndos\n", "cambio\n"),
+  "cambio\n",
+  "mixed-style edits are left unchanged rather than normalized",
+);
 
 const jsonLikeObject = [
   '{"id":"en-1",',

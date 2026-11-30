@@ -364,8 +364,10 @@ entiende. El proceso recomendado es:
    de palabras por categoría e idioma, las categorías con menos de 8 entradas
    y los desequilibrios entre idiomas. Usar `--detalle --categoria <tema>
    --lang <es|en>` para ver palabras, sinónimos, definiciones y ejemplos ya
-   existentes. No abrir el archivo de datos completo para planificar: supera
-   un megabyte.
+   existentes. Al comprobar si una candidata ya está incluida, buscarla tanto
+   como lema como entre los sinónimos: puede aparecer de cualquiera de las dos
+   formas. No abrir el archivo de datos completo para planificar: supera un
+   megabyte.
 2. **Elegir una combinación de idioma y categoría** marcada por el
    diagnóstico. El contenido no se comparte automáticamente entre idiomas.
 3. **Buscar candidatos** en glosarios de lenguaje claro o mediante un corpus
