@@ -84,7 +84,7 @@ location.
 Sinonimia is a static, dependency-free plain-language dictionary. It
 explains hard/technical words (bureaucratic, legal, health) using
 short "lectura fácil" (easy-read) definitions, a synonym repeated
-inside the same example sentence, and an ARASAAC pictogram. See
+inside the same example sentence, and a pictogram. See
 [`doc/en/spec.md`](doc/en/spec.md) (or [`doc/es/spec.md`](doc/es/spec.md))
 for the full product definition — target audience, the easy-read
 writing rules that every definition/example must follow, the
@@ -144,12 +144,15 @@ HTML/CSS/JS.
   `doc/en/spec.md`). Reserve a direct read/grep of `js/data.<lang>.js`
   for surgical fixes to one already-located entry, never for planning
   what to add next.
-- **Adding a pictogram for a new word**: search ARASAAC's public API
-  — `https://api.arasaac.org/api/pictograms/es/search/<term>` — pick
-  a non-schematic result whose keywords match, then download
-  `https://static.arasaac.org/pictograms/<id>/<id>_500.png` into
-  `img/<id>.png`. Images are licensed CC BY-NC-SA (Gobierno de Aragón
-  / Sergio Palao); keep the attribution in the footer intact.
+- **Adding a pictogram for a new word**: search OpenSymbols first with
+  `node scripts/search-pictogram.js "<term>" <lang>`. Configure
+  `OPENSYMBOLS_SECRET` (or `OPENSYMBOLS_TOKEN`) so the script actually
+  searches OpenSymbols; never commit either credential. Review the
+  candidates and their licenses, and use ARASAAC only as the fallback
+  when OpenSymbols has no suitable result or is unavailable. Follow the
+  bank-specific download and attribution requirements; preserve the
+  existing footer credit and update it in the same change if the selected
+  image comes from another bank.
 
 #### Architecture
 

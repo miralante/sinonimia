@@ -156617,5 +156617,2855 @@
     "id": "asset-concealment",
     "word": "Asset concealment",
     "reason": "A narrow legal or financial phrase for hiding property from claimants; it is uncommon general vocabulary."
+  },
+  {
+    "id": "assiduity",
+    "word": "Assiduity",
+    "reason": "A formal, uncommon noun for diligence or constant effort; a general reader is more likely to encounter “diligence”."
+  },
+  {
+    "id": "assiduous",
+    "word": "assiduous",
+    "reason": "An uncommon, formal adjective for steady effort; the everyday word “diligent” already covers it."
+  },
+  {
+    "id": "assign-2",
+    "word": "Assign",
+    "reason": "This repeats the ordinary task-responsibility sense already covered by the retained assign entry."
+  },
+  {
+    "id": "round3531-assign-task",
+    "word": "assign",
+    "reason": "This repeats the ordinary task-giving sense already covered by the retained assign entry."
+  },
+  {
+    "id": "assignation",
+    "word": "assignation",
+    "reason": "A formal, little-known word, usually for a secret meeting with a lover; its other sense is the act of assigning."
+  },
+  {
+    "id": "round3531-assignation-allocation",
+    "word": "assignation",
+    "reason": "This formal, uncommon sense repeats the act-of-assigning meaning of “assignation”."
+  },
+  {
+    "id": "assimilable",
+    "word": "Assimilable",
+    "reason": "An uncommon, technical derivative meaning capable of being absorbed or incorporated; it is not general-document vocabulary."
+  },
+  {
+    "id": "round3532-assimilate-food",
+    "word": "assimilate",
+    "reason": "Repeats the food-absorption sense already covered by the retained general assimilate entry."
+  },
+  {
+    "id": "round3532-assimilate-group",
+    "word": "assimilate",
+    "reason": "Repeats the social-integration sense already covered by the retained general assimilate entry."
+  },
+  {
+    "id": "round3532-assimilate-information",
+    "word": "assimilate",
+    "reason": "Repeats the learning-and-understanding sense already covered by the retained general assimilate entry."
+  },
+  {
+    "id": "round3532-assimilation-nutrients",
+    "word": "assimilation",
+    "reason": "Specialized physiology sense already covered in the general assimilation entry."
+  },
+  {
+    "id": "round3532-assimilation-phonetics",
+    "word": "assimilation",
+    "reason": "Specialized phonetics sense already covered in the general assimilation entry."
+  },
+  {
+    "id": "assimilative",
+    "word": "Assimilative",
+    "reason": "An uncommon derivative adjective; the general reader can use assimilating or related to assimilation."
+  },
+  {
+    "id": "assimilator",
+    "word": "Assimilator",
+    "reason": "An uncommon derivative noun for a person or thing that assimilates; not useful general vocabulary."
+  },
+  {
+    "id": "round3533-assistant-rank",
+    "word": "assistant",
+    "reason": "Repeats the rank-title use already covered by the retained assistant entry."
+  },
+  {
+    "id": "round3533-assistant-shop",
+    "word": "assistant",
+    "reason": "Repeats the shop-worker use already covered by the retained assistant entry."
+  },
+  {
+    "id": "assistantship",
+    "word": "assistantship",
+    "reason": "Collins labels this a US education term for a graduate teaching or research post; too country- and institution-specific."
+  },
+  {
+    "id": "associable",
+    "word": "Associable",
+    "reason": "An uncommon derivative meaning capable of being associated; not useful general vocabulary."
+  },
+  {
+    "id": "round3533-associate-colleague",
+    "word": "associate",
+    "reason": "Repeats the work-colleague sense already covered by the retained associate entry."
+  },
+  {
+    "id": "round3533-associate-rank",
+    "word": "associate",
+    "reason": "Repeats the rank-title adjective already covered by the retained associate entry."
+  },
+  {
+    "id": "round3533-association-link",
+    "word": "association",
+    "reason": "Repeats the general connection sense already covered by the retained association entry."
+  },
+  {
+    "id": "round3533-association-memory",
+    "word": "association",
+    "reason": "A specialized psychology sense of association, not general vocabulary."
+  },
+  {
+    "id": "assonant",
+    "word": "assonant",
+    "reason": "A literary prosody term for vowel-sound correspondence; too specialized and little known for general vocabulary."
+  },
+  {
+    "id": "round3533-assonant-noun",
+    "word": "assonant",
+    "reason": "A specialist noun for a word or phrase exhibiting assonance; too narrow and little known for general vocabulary."
+  },
+  {
+    "id": "assumable",
+    "word": "Assumable",
+    "reason": "An uncommon derivative, mainly used for obligations or mortgages that can be taken over; too narrow for general vocabulary."
+  },
+  {
+    "id": "round3535-asterisk-linguistics",
+    "word": "asterisk",
+    "reason": "Specialized linguistic senses of the asterisk symbol, not general vocabulary."
+  },
+  {
+    "id": "asthenia",
+    "word": "Asthenia",
+    "reason": "A little-known clinical term for unusual bodily weakness; not general vocabulary."
+  },
+  {
+    "id": "round3536-astigmatism-optics",
+    "word": "astigmatism",
+    "reason": "Specialized optics sense for image distortion by a lens system; the general eye-condition sense remains."
+  },
+  {
+    "id": "astronautics",
+    "word": "astronautics",
+    "reason": "A specialized and relatively uncommon field name for the science and technology of space flight."
+  },
+  {
+    "id": "cosmonautics",
+    "word": "cosmonautics",
+    "reason": "Obscure specialist synonym of «astronautics»; its current definition is circular and Collins defines it as another name for astronautics."
+  },
+  {
+    "id": "asymptote",
+    "word": "asymptote",
+    "reason": "Specialized mathematical term for a line that a curve approaches; too technical for the general vocabulary selected."
+  },
+  {
+    "id": "asyndeton",
+    "word": "asyndeton",
+    "reason": "Specialist term in rhetoric and grammar for omitting conjunctions; little known outside those fields."
+  },
+  {
+    "id": "athenaeum",
+    "word": "athenaeum",
+    "reason": "Uncommon name for a literary or scientific learning institution; the separate library-building sense is also excluded."
+  },
+  {
+    "id": "round3541-athenaeum-library",
+    "word": "athenaeum",
+    "reason": "Uncommon name for a building containing a reading room or library; the separate learning-institution sense is also excluded."
+  },
+  {
+    "id": "atlantic",
+    "word": "Atlantic",
+    "reason": "Proper geographic adjective derived from the named Atlantic Ocean; excluded under the rule against proper names and their direct geographic forms."
+  },
+  {
+    "id": "atole",
+    "word": "Atole",
+    "reason": "A Mexican corn-based drink name specific to regional food culture; excluded under the rule against region-specific terms."
+  },
+  {
+    "id": "atomistic",
+    "word": "atomistic",
+    "reason": "Specialist adjective for atomism or for a theory describing unrelated elements; uncommon outside technical and academic writing."
+  },
+  {
+    "id": "round3543-atomistic-fragmented",
+    "word": "atomistic",
+    "reason": "Specialist adjective for a fragmented system made of unrelated elements; uncommon outside technical and academic writing."
+  },
+  {
+    "id": "atrioventricular",
+    "word": "Atrioventricular",
+    "reason": "Highly specialized medical adjective for structures or connections between the heart’s atria and ventricles; little known outside clinical use."
+  },
+  {
+    "id": "attachment-5",
+    "word": "Attachment",
+    "reason": "The definition mixes affection with a hobby or inclination and duplicates the accurate affection sense in «round3545-attachment-affection»."
+  },
+  {
+    "id": "round3545-attachment-assignment",
+    "word": "attachment",
+    "reason": "Temporary work placement sense marked mainly British English; excluded under the rule against region-specific usage."
+  },
+  {
+    "id": "attacker-3",
+    "word": "Attacker",
+    "reason": "Duplicate physical-force definition already covered by the general «attacker» entry."
+  },
+  {
+    "id": "attacker-4",
+    "word": "Attacker",
+    "reason": "Redundant group wording for the same basic sense; the canonical entry covers a person or group that attacks."
+  },
+  {
+    "id": "attacker-5",
+    "word": "Attacker",
+    "reason": "Redundant animal wording for the same basic sense; the canonical entry covers an attacker regardless of species."
+  },
+  {
+    "id": "attendant-2",
+    "word": "Attendant",
+    "reason": "La definición no está respaldada por Collins: «attendant» designa a una persona que acompaña, presta asistencia o está presente, no específicamente a quien cuida a un niño. La ficha principal conserva los sentidos válidos."
+  },
+  {
+    "id": "attention",
+    "word": "attention",
+    "reason": "Sentido general y frecuente de concentrarse en algo; no necesita una ficha propia para el público destinatario."
+  },
+  {
+    "id": "round3547-attention-affection",
+    "word": "attention",
+    "reason": "Uso secundario y poco habitual de «attentions», normalmente en plural, para actos de interés o cortesía; no aporta una acepción general necesaria."
+  },
+  {
+    "id": "round3547-attention-interest",
+    "word": "attention",
+    "reason": "Sentido corriente de interés o atención pública, ya expresable con palabras más comunes; no necesita ficha propia."
+  },
+  {
+    "id": "round3547-attention-notice",
+    "word": "attention",
+    "reason": "Sentido corriente de llamar la atención sobre algo, fácilmente expresable con «notice»; no necesita ficha propia."
+  },
+  {
+    "id": "attentive",
+    "word": "attentive",
+    "reason": "Adjetivo frecuente y transparente: significa prestar atención o mostrar consideración; no necesita ficha propia."
+  },
+  {
+    "id": "round3548-attenuate-thin",
+    "word": "attenuate",
+    "reason": "Acepción de «attenuate» para hacer algo fino o delgado, de uso muy especializado y poco útil para el público destinatario."
+  },
+  {
+    "id": "attenuating",
+    "word": "Attenuating",
+    "reason": "Forma participial de «attenuate», no infinitivo. La forma verbal base «attenuate» se conserva."
+  },
+  {
+    "id": "round3548-attic-adjective",
+    "word": "Attic",
+    "reason": "Acepción geográfica y cultural derivada de Attica/Atenas, incluida la referencia al dialecto griego antiguo; se excluye por nombre propio y especialización."
+  },
+  {
+    "id": "round3548-attic-architecture",
+    "word": "attic",
+    "reason": "Acepción de arquitectura clásica, especializada y poco conocida."
+  },
+  {
+    "id": "round3548-attic-greek",
+    "word": "Attic",
+    "reason": "Nombre de un dialecto del griego antiguo, especializado y ligado a una región histórica."
+  },
+  {
+    "id": "round3548-attire-verb",
+    "word": "attire",
+    "reason": "Verbo formal y poco frecuente para vestir a alguien; «dress» es la forma habitual."
+  },
+  {
+    "id": "attired",
+    "word": "Attired",
+    "reason": "Adjetivo formal y poco frecuente equivalente a «dressed»; no aporta vocabulario general necesario."
+  },
+  {
+    "id": "attitudinal",
+    "word": "Attitudinal",
+    "reason": "Adjetivo formal y poco frecuente para algo relacionado con actitudes; la propia Collins lo marca como formal."
+  },
+  {
+    "id": "attract",
+    "word": "attract",
+    "reason": "Verbo frecuente de nivel B1 para atraer o hacer que algo se acerque; no necesita una ficha propia para el público destinatario."
+  },
+  {
+    "id": "round3549-attract-interest",
+    "word": "attract",
+    "reason": "Sentido B2 corriente de captar interés o agrado; puede expresarse con palabras más comunes y no requiere ficha propia."
+  },
+  {
+    "id": "attractive",
+    "word": "attractive",
+    "reason": "Sentido básico de nivel A2 para algo o alguien agradable a la vista o al oído; no necesita ficha propia."
+  },
+  {
+    "id": "round3549-attractive-interest",
+    "word": "attractive",
+    "reason": "Sentido corriente de resultar interesante o apetecible; no requiere una ficha independiente."
+  },
+  {
+    "id": "attributable-2",
+    "word": "Attributable",
+    "reason": "Duplicado de la acepción principal de «attributable»: ambas describen algo causado por una persona, hecho o situación."
+  },
+  {
+    "id": "round3550-attribute-symbol",
+    "word": "attribute",
+    "reason": "Sentido especializado de emblema u objeto representativo, propio de contextos históricos o iconográficos."
+  },
+  {
+    "id": "audiophone",
+    "word": "Audiophone",
+    "reason": "Nombre histórico y poco conocido de un aparato auditivo que transmitía vibraciones por los dientes; Collins lo documenta con origen en 1875–1880."
+  },
+  {
+    "id": "round3552-auditor-class",
+    "word": "auditor",
+    "reason": "Acepción de «auditor» para un estudiante que asiste a clase sin crédito, marcada por Collins como australiana, estadounidense y canadiense."
+  },
+  {
+    "id": "augur",
+    "word": "augur",
+    "reason": "Nombre histórico de un sacerdote romano que interpretaba presagios; es una ocupación religiosa de la Antigüedad, no vocabulario actual general."
+  },
+  {
+    "id": "round3552-auger",
+    "word": "augur",
+    "reason": "Acepción nominal rara de «augur» para una persona que predice el futuro; el sentido se expresa con palabras más conocidas como «prophet»."
+  },
+  {
+    "id": "round3552-augur-predict",
+    "word": "augur",
+    "reason": "Duplica la acepción vigente de «augur» como verbo que predice algo a partir de señales; se conserva la ficha verbal principal."
+  },
+  {
+    "id": "aurochs",
+    "word": "aurochs",
+    "reason": "Nombra una especie animal extinta; las fichas de animales están fuera del alcance editorial."
+  },
+  {
+    "id": "aurresku",
+    "word": "Aurresku",
+    "reason": "No se encontró una entrada verificable en Collins; además, nombra una danza ceremonial vasca, de uso cultural y geográfico restringido."
+  },
+  {
+    "id": "round3555-austere-plain",
+    "word": "austere",
+    "reason": "Duplica el sentido de «austere» que ya describe algo sencillo y sin adornos; Collins recoge ese sentido en la entrada principal."
+  },
+  {
+    "id": "australopithecus",
+    "word": "Australopithecus",
+    "reason": "Término especializado para un grupo extinto de homínidos; pertenece al vocabulario técnico de paleoantropología."
+  },
+  {
+    "id": "autobiographer",
+    "word": "Autobiographer",
+    "reason": "Nombre transparente y poco frecuente para quien escribe su autobiografía; la frase «writer of an autobiography» ya expresa la idea sin una ficha propia."
+  },
+  {
+    "id": "round3557-autobiographical-literary",
+    "word": "autobiographical",
+    "reason": "Duplica la acepción principal de «autobiographical»: ambas describen algo relacionado con la vida del propio autor."
+  },
+  {
+    "id": "round3557-autobiography-practice",
+    "word": "autobiography",
+    "reason": "Sentido abstracto poco necesario para la práctica de escribir sobre la propia vida; la acepción principal ya cubre la autobiografía como género escrito."
+  },
+  {
+    "id": "round3558-autograph-manuscript",
+    "word": "autograph",
+    "reason": "Acepción especializada y poco conocida de «autograph» para un manuscrito escrito por su autor original."
+  },
+  {
+    "id": "autogyro",
+    "word": "Autogyro",
+    "reason": "Nombre técnico y poco frecuente de un tipo de aeronave; «gyroplane» es una forma más extendida y comprensible."
+  },
+  {
+    "id": "automatic-subtitles",
+    "word": "Automatic subtitles",
+    "reason": "No se encontró una entrada verificable de esta expresión en Collins; se usa una formulación descriptiva, no un lema documentado."
+  },
+  {
+    "id": "automatic-translation",
+    "word": "Automatic translation",
+    "reason": "Duplica «machine translation», que ya ofrece esta forma como sinónimo de búsqueda; se elimina la ficha aparte y se conserva la ruta de sinónimo."
+  },
+  {
+    "id": "automaticity",
+    "word": "automaticity",
+    "reason": "No se encontró una entrada verificable en Collins; además, es un término abstracto y poco conocido para algo que ocurre sin control consciente."
+  },
+  {
+    "id": "round3560-automation-degree",
+    "word": "automation",
+    "reason": "Sentido técnico redundante: el grado de automatización describe cuánto de un proceso está automatizado, concepto que ya cubre la ficha principal «automation»."
+  },
+  {
+    "id": "autosuggestion",
+    "word": "Autosuggestion",
+    "reason": "No se encontró una entrada verificable en Collins; es un término psicológico poco frecuente para influirse mediante pensamientos repetidos."
+  },
+  {
+    "id": "autumnal",
+    "word": "autumnal",
+    "reason": "La acepción de «autumnal» para una persona que ya pasó la mediana edad es poco frecuente y no forma parte del uso general actual; Collins recoge principalmente los sentidos relacionados con el otoño."
+  },
+  {
+    "id": "auxin",
+    "word": "auxin",
+    "reason": "Nombre de una hormona vegetal; se excluye el vocabulario de plantas y sus componentes."
+  },
+  {
+    "id": "averroism",
+    "word": "Averroism",
+    "reason": "Specialized and little-known name for the teachings of the medieval philosopher Averroes; it is unlikely to be needed in the everyday or practical documents covered by the dictionary."
+  },
+  {
+    "id": "averse-2",
+    "word": "Averse",
+    "reason": "This is a botanical sense about the direction of plant parts, which is outside the editorial scope."
+  },
+  {
+    "id": "avesta",
+    "word": "Avesta",
+    "reason": "This is the proper name of a collection of sacred Zoroastrian writings, a highly specialized religious title outside the editorial scope."
+  },
+  {
+    "id": "avestan",
+    "word": "Avestan",
+    "reason": "This names an ancient Iranian language and is a highly specialized historical language term."
+  },
+  {
+    "id": "round3563-avestan-adjective",
+    "word": "Avestan",
+    "reason": "This adjective refers to the Avesta or its ancient language; it is a highly specialized historical and religious term."
+  },
+  {
+    "id": "avicular",
+    "word": "avicular",
+    "reason": "This is a specialized zoological adjective about birds, outside the editorial scope."
+  },
+  {
+    "id": "aviculture",
+    "word": "aviculture",
+    "reason": "This is a specialized term for keeping and breeding birds; the animal-related subject is outside the editorial scope."
+  },
+  {
+    "id": "avocet",
+    "word": "avocet",
+    "reason": "This names a bird species, which is outside the editorial scope."
+  },
+  {
+    "id": "awned",
+    "word": "Awned",
+    "reason": "This is a botanical adjective for plants or seeds with awns, outside the editorial scope."
+  },
+  {
+    "id": "round3567-axe-musical-instrument",
+    "word": "axe",
+    "reason": "Collins marks this musical-instrument sense as US slang; it is region-specific slang and is not retained."
+  },
+  {
+    "id": "axenic",
+    "word": "Axenic",
+    "reason": "This is a rare, highly specialized biology term for a sterile or uncontaminated culture; it is unlikely to be useful in the practical documents covered by the dictionary."
+  },
+  {
+    "id": "axil",
+    "word": "Axil",
+    "reason": "This is the botanical name for the angle where a leaf or branch joins its stem, outside the editorial scope."
+  },
+  {
+    "id": "axinite",
+    "word": "Axinite",
+    "reason": "A little-known mineral name used in specialized geology; it is too rare for the dictionary’s practical vocabulary."
+  },
+  {
+    "id": "axiological",
+    "word": "axiological",
+    "reason": "A specialist philosophy adjective about value theory and judgments; it is uncommon outside that field."
+  },
+  {
+    "id": "axiology",
+    "word": "axiology",
+    "reason": "A specialist philosophical field and little-known term for the study of values; it is outside the practical vocabulary scope."
+  },
+  {
+    "id": "axiomatic",
+    "word": "axiomatic",
+    "reason": "The axiom-related sense is technical and overlaps with the retained common sense meaning self-evident; that common sense remains under the separate self-evident entry."
+  },
+  {
+    "id": "round3568-axiomatic-maxim",
+    "word": "axiomatic",
+    "reason": "This aphoristic sense is uncommon and formal; the common self-evident sense is retained."
+  },
+  {
+    "id": "round3568-axiomatic-system",
+    "word": "axiomatic",
+    "reason": "This is a specialized logic and mathematics sense about formal systems of axioms; it is too technical for the practical vocabulary scope."
+  },
+  {
+    "id": "axiomatize",
+    "word": "axiomatize",
+    "reason": "A specialized mathematics and logic verb for expressing a theory as axioms; it is uncommon in general use."
+  },
+  {
+    "id": "axoid",
+    "word": "Axoid",
+    "reason": "A little-known technical geometry term for a curve traced around an advancing axis; it is too specialized for the practical vocabulary."
+  },
+  {
+    "id": "round3568-axolotl-other-salamander",
+    "word": "axolotl",
+    "reason": "This entry describes an animal species, which is outside the editorial scope."
+  },
+  {
+    "id": "azoic",
+    "word": "Azoic",
+    "reason": "This is an uncommon scientific adjective for lifeless conditions; it is too specialized for general vocabulary."
+  },
+  {
+    "id": "round3569-azoic-geological",
+    "word": "azoic",
+    "reason": "This is an obsolete or superseded geological period label for Earth’s earliest time; it is rare and specialized."
+  },
+  {
+    "id": "azoospermia",
+    "word": "Azoospermia",
+    "reason": "A highly specialized and little-known medical diagnosis term; the dictionary is excluding rare specialist vocabulary."
+  },
+  {
+    "id": "round3570-azure-heraldry",
+    "word": "azure",
+    "reason": "This is a specialist heraldry sense; the current general color sense of azure is retained."
+  },
+  {
+    "id": "round3570-azure-serene",
+    "word": "azure",
+    "reason": "This is a rare literary use meaning serene; the common blue-color sense is retained."
+  },
+  {
+    "id": "round3570-azure-sky",
+    "word": "azure",
+    "reason": "This is a poetic, old noun sense for the sky; the common blue-color sense is retained."
+  },
+  {
+    "id": "azurite",
+    "word": "azurite",
+    "reason": "A little-known copper mineral and ore name used in specialized geology; it is too rare for the practical vocabulary."
+  },
+  {
+    "id": "round3570-azurite-gem",
+    "word": "azurite",
+    "reason": "This is a gemstone sense of the rare mineral name azurite; the mineral and gemstone senses are both outside the practical vocabulary scope."
+  },
+  {
+    "id": "round3571-babel-biblical",
+    "word": "Babel",
+    "reason": "This sense names a biblical city and tower; proper names are outside the editorial scope."
+  },
+  {
+    "id": "babirusa",
+    "word": "babirusa",
+    "reason": "This names a wild pig species, which is outside the editorial scope."
+  },
+  {
+    "id": "babism",
+    "word": "Babism",
+    "reason": "This names a little-known Persian religious movement; the term is rare and specialized."
+  },
+  {
+    "id": "round3572-baccalaureate-exam",
+    "word": "baccalaureate",
+    "reason": "This is the school examination sense used in France and some other countries; it is country-specific, while the general degree sense remains."
+  },
+  {
+    "id": "round3572-baccalaureate-programme",
+    "word": "baccalaureate",
+    "reason": "This names a school programme used as an alternative to A levels; it is specific to the UK education system."
+  },
+  {
+    "id": "round3572-baccalaureate-service",
+    "word": "baccalaureate",
+    "reason": "This is a United States graduation ceremony sense; it is country-specific and uncommon, while the general degree sense remains."
+  },
+  {
+    "id": "round3572-bacchanal-adjective",
+    "word": "bacchanal",
+    "reason": "This is an uncommon mythology-related adjective for Bacchus or wild celebrations; it is rare and specialized."
+  },
+  {
+    "id": "round3572-bacchanal-follower",
+    "word": "bacchanal",
+    "reason": "This is a mythology-specific sense for a follower of Bacchus; it is rare and outside the practical vocabulary scope."
+  },
+  {
+    "id": "round3572-bacchanal-reveller",
+    "word": "bacchanal",
+    "reason": "This is an uncommon literary noun for a participant in a bacchanal; it is too rare for the practical vocabulary scope."
+  },
+  {
+    "id": "bacchante",
+    "word": "bacchante",
+    "reason": "This is a rare mythological term for a priestess or female follower of Bacchus."
+  },
+  {
+    "id": "round3572-bacchante-reveller",
+    "word": "bacchante",
+    "reason": "This is an uncommon literary sense for a female reveler; it is not general vocabulary."
+  },
+  {
+    "id": "bacchic",
+    "word": "Bacchic",
+    "reason": "This adjective refers to Bacchus, an obscure classical mythology reference; it is too specialized for the practical vocabulary."
+  },
+  {
+    "id": "round3572-bacchic-intoxicated",
+    "word": "Bacchic",
+    "reason": "This is a rare figurative sense meaning riotously drunk; it is not common general vocabulary."
+  },
+  {
+    "id": "round3573-bacillus-genus",
+    "word": "Bacillus",
+    "reason": "This is the capitalized taxonomic genus name Bacillus, a specialist microbiology term; the general common noun bacillus remains."
+  },
+  {
+    "id": "round3574-backgammon-verb",
+    "word": "backgammon",
+    "reason": "This is a rare specialist verb for winning a triple score in backgammon; it is not general vocabulary."
+  },
+  {
+    "id": "round3574-backgammon-victory",
+    "word": "backgammon",
+    "reason": "This is a technical game-specific term for a triple-score victory in backgammon; it is uncommon and outside the practical vocabulary scope."
+  },
+  {
+    "id": "round3575-backlash-mechanical",
+    "word": "backlash",
+    "reason": "This is a specialist machinery sense for movement between worn or poorly fitting parts; the common social or political sense remains."
+  },
+  {
+    "id": "backload",
+    "word": "Backload",
+    "reason": "This is an uncommon transport term for a load carried on a return journey; it is specialized and little known."
+  },
+  {
+    "id": "round3575-backload-financial",
+    "word": "backload",
+    "reason": "This is a specialist financial verb for postponing obligations until the end of a contract or budget; it is uncommon general vocabulary."
+  },
+  {
+    "id": "round3575-backload-truck-verb",
+    "word": "backload",
+    "reason": "This is an uncommon transport verb for loading a lorry for its return journey; it is specialized and little known."
+  },
+  {
+    "id": "bacteriologist",
+    "word": "Bacteriologist",
+    "reason": "Collins la define como especialista científico en bacterias; es una ocupación muy especializada y poco conocida fuera de ese campo."
+  },
+  {
+    "id": "baffle-2",
+    "word": "baffle",
+    "reason": "Nombre técnico de una placa o dispositivo para controlar fluidos, luz o sonido; es demasiado específico para el vocabulario de uso general."
+  },
+  {
+    "id": "baffle-5",
+    "word": "baffle",
+    "reason": "Verbo técnico para regular el movimiento de fluidos, luz o sonido; es demasiado específico para el vocabulario de uso general."
+  },
+  {
+    "id": "bagasse",
+    "word": "bagasse",
+    "reason": "Nombre especializado de la fibra vegetal que queda tras prensar la caña de azúcar; queda fuera del vocabulario natural y técnico priorizado."
+  },
+  {
+    "id": "bagasse-2",
+    "word": "bagasse",
+    "reason": "Tipo de papel fabricado con fibra de caña; es un producto especializado y poco conocido."
+  },
+  {
+    "id": "bagatelle",
+    "word": "bagatelle",
+    "reason": "Voz poco conocida para algo de poca importancia; «trifle» expresa el sentido con una palabra más usual."
+  },
+  {
+    "id": "round3580-bagatelle-billiards",
+    "word": "bagatelle",
+    "reason": "Juego de billar poco conocido y especializado."
+  },
+  {
+    "id": "round3580-bagatelle-game",
+    "word": "bagatelle",
+    "reason": "Juego de mesa poco conocido que no aporta vocabulario de uso general."
+  },
+  {
+    "id": "round3580-bagatelle-music",
+    "word": "bagatelle",
+    "reason": "Nombre especializado y poco conocido para una pieza musical breve y ligera."
+  },
+  {
+    "id": "bagging",
+    "word": "bagging",
+    "reason": "Nombre poco conocido de una tela basta para fabricar sacos; es un término textil especializado."
+  },
+  {
+    "id": "bail-4",
+    "word": "bail",
+    "reason": "Sentido específico de cricket para las piezas de madera del wicket; es deportivo y poco conocido fuera de ese ámbito."
+  },
+  {
+    "id": "bail-5",
+    "word": "bail",
+    "reason": "Verbo náutico para sacar agua de una embarcación; es un uso especializado y de poco interés general."
+  },
+  {
+    "id": "bail-7",
+    "word": "bail",
+    "reason": "Sentido jurídico poco común para la persona que garantiza la comparecencia de alguien; se expresa de forma más clara como surety."
+  },
+  {
+    "id": "bailee",
+    "word": "Bailee",
+    "reason": "Término de derecho contractual para quien recibe bienes en depósito; es una figura jurídica muy especializada."
+  },
+  {
+    "id": "bailiff",
+    "word": "Bailiff",
+    "reason": "La acepción se limita al funcionario que ejecuta órdenes judiciales en el sistema británico; las demás acepciones de la palabra también son propias de jurisdicciones concretas."
+  },
+  {
+    "id": "round3581-bailiff-court",
+    "word": "bailiff",
+    "reason": "Sentido específico del sistema judicial estadounidense para un funcionario que mantiene el orden en la sala."
+  },
+  {
+    "id": "round3581-bailiff-estate",
+    "word": "bailiff",
+    "reason": "Sentido británico de un encargado de finca o propiedad; es una acepción geográfica y laboralmente específica."
+  },
+  {
+    "id": "round3581-bailiff-local",
+    "word": "bailiff",
+    "reason": "Cargo administrativo local propio de ciertas jurisdicciones británicas; es histórico o geográficamente limitado."
+  },
+  {
+    "id": "bailiwick",
+    "word": "Bailiwick",
+    "reason": "El sentido figurado para el ámbito de actividad está marcado como estadounidense y la palabra es poco conocida."
+  },
+  {
+    "id": "bailiwick-2",
+    "word": "bailiwick",
+    "reason": "Término jurídico para el territorio de un bailiff; es especializado y depende de instituciones británicas."
+  },
+  {
+    "id": "bailment",
+    "word": "Bailment",
+    "reason": "Concepto de derecho contractual sobre la entrega de bienes en custodia; es una figura jurídica muy especializada."
+  },
+  {
+    "id": "bailment-2",
+    "word": "bailment",
+    "reason": "Sentido de derecho penal para el acto de conceder bail; es una figura jurídica poco conocida y muy especializada."
+  },
+  {
+    "id": "baize",
+    "word": "baize",
+    "reason": "Nombre de una tela de lana gruesa usada sobre todo en mesas de billar; es un material textil especializado y poco conocido."
+  },
+  {
+    "id": "baize-2",
+    "word": "baize",
+    "reason": "Sentido textil específico para un artículo hecho de baize; la tela es especializada y poco conocida."
+  },
+  {
+    "id": "baize-3",
+    "word": "baize",
+    "reason": "Verbo de uso limitado para cubrir algo con baize, una tela especializada y poco conocida."
+  },
+  {
+    "id": "baking-2",
+    "word": "baking",
+    "reason": "Sentido poco conocido para la cantidad de pan o pasteles horneados a la vez; el proceso general se expresa con «baking»."
+  },
+  {
+    "id": "balalaika",
+    "word": "balalaika",
+    "reason": "Nombre de un instrumento tradicional ruso poco conocido fuera de contextos musicales o culturales específicos."
+  },
+  {
+    "id": "balancer",
+    "word": "Balancer",
+    "reason": "Nombre de una estructura anatómica de la mosca; es vocabulario especializado de animales."
+  },
+  {
+    "id": "balancer-2",
+    "word": "balancer",
+    "reason": "Nombre poco usual de un artista que hace equilibrios o acrobacias; «acrobat» es la forma habitual."
+  },
+  {
+    "id": "balancing",
+    "word": "Balancing",
+    "reason": "Forma nominal transparente de «balance» para mantener el equilibrio; no necesita una ficha separada."
+  },
+  {
+    "id": "balancing-2",
+    "word": "Balancing",
+    "reason": "Sentido contable especializado de «balancing» para cuadrar débitos y créditos."
+  },
+  {
+    "id": "balas-ruby",
+    "word": "balas ruby",
+    "reason": "Nombre especializado y poco conocido de una variedad de espinela roja usada como gema."
+  },
+  {
+    "id": "balata-2",
+    "word": "balata",
+    "reason": "Nombre de una goma obtenida de la savia de un árbol tropical; es un material especializado ligado a una planta."
+  },
+  {
+    "id": "baldric",
+    "word": "Baldric",
+    "reason": "Nombre histórico y poco conocido de una correa para llevar espada."
+  },
+  {
+    "id": "baleful",
+    "word": "baleful",
+    "reason": "Adjetivo literario y poco frecuente para algo amenazador o dañino; el sentido se expresa con palabras más usuales."
+  },
+  {
+    "id": "ballast-3",
+    "word": "ballast",
+    "reason": "Sentido ferroviario especializado para la piedra colocada bajo las vías."
+  },
+  {
+    "id": "ballast-5",
+    "word": "ballast",
+    "reason": "Uso técnico de construcción para la grava que se mezcla con el hormigón; es un sentido especializado."
+  },
+  {
+    "id": "ballast-6",
+    "word": "ballast",
+    "reason": "Sentido de electrónica para el dispositivo que regula la corriente de una lámpara o circuito; es especializado."
+  },
+  {
+    "id": "ballistic-2",
+    "word": "ballistic",
+    "reason": "Sentido de física para el movimiento de proyectiles tras cesar el impulso; es técnico y poco útil fuera del campo."
+  },
+  {
+    "id": "ballistic-3",
+    "word": "ballistic",
+    "reason": "Sentido técnico de medición basado en un impulso breve; es especializado y poco conocido."
+  },
+  {
+    "id": "balsamy",
+    "word": "Balsamy",
+    "reason": "Adjetivo poco frecuente para algo que huele o sabe a bálsamo; «balsamic» es la forma habitual."
+  },
+  {
+    "id": "balustrade-2",
+    "word": "balustrade",
+    "reason": "Duplicado del sentido de barandilla o muro bajo de balcón o escalera ya recogido en «Balustrade»."
+  },
+  {
+    "id": "bam",
+    "word": "Bam",
+    "reason": "Sentido informal británico para engañar o estafar; es regional y poco conocido fuera del Reino Unido."
+  },
+  {
+    "id": "bam-2",
+    "word": "bam",
+    "reason": "Nombre informal británico para un engaño o una estafa; es regional y poco conocido fuera del Reino Unido."
+  },
+  {
+    "id": "ban",
+    "word": "ban",
+    "reason": "Unidad monetaria de Rumanía y Moldavia equivalente a una centésima de leu; es específica de esos países y corresponde a una subdivisión numérica."
+  },
+  {
+    "id": "ban-5",
+    "word": "ban",
+    "reason": "Convocatoria feudal inglesa para que los vasallos cumplieran el servicio militar; es histórica y específica de ese sistema."
+  },
+  {
+    "id": "band-4",
+    "word": "band",
+    "reason": "Uso geológico especializado para una capa estrecha de roca u otro mineral."
+  },
+  {
+    "id": "band-5",
+    "word": "band",
+    "reason": "Uso anatómico especializado para una estructura que conecta o sujeta partes del cuerpo."
+  },
+  {
+    "id": "band-6",
+    "word": "band",
+    "reason": "Término poco conocido de encuadernación para la cinta que refuerza el lomo de un libro."
+  },
+  {
+    "id": "band-7",
+    "word": "band",
+    "reason": "Término especializado de física del estado sólido para un grupo de niveles de energía."
+  },
+  {
+    "id": "band-aid",
+    "word": "band-aid",
+    "reason": "La ficha usa un nombre de marca registrada como lema para una solución temporal; se excluye por ser marca."
+  },
+  {
+    "id": "banding",
+    "word": "banding",
+    "reason": "Término especializado de carpintería para una incrustación decorativa de tiras de madera."
+  },
+  {
+    "id": "banding-2",
+    "word": "banding",
+    "reason": "Término especializado de educación para agrupar estudiantes según su rendimiento."
+  },
+  {
+    "id": "banditry",
+    "word": "banditry",
+    "reason": "Nombre poco frecuente para el robo cometido por bandas de bandoleros; «robbery» o «armed robbery» son formas más usuales."
+  },
+  {
+    "id": "bandoneon",
+    "word": "bandoneon",
+    "reason": "Nombre de un instrumento poco conocido fuera de la música de tango y de contextos culturales específicos."
+  },
+  {
+    "id": "bank-holiday",
+    "word": "Bank holiday",
+    "reason": "Nombre propio de un feriado oficial británico; su uso se limita al Reino Unido."
+  },
+  {
+    "id": "banker",
+    "word": "banker",
+    "reason": "La primera acepción es transparente y común para la persona que trabaja en un banco; no necesita ficha de vocabulario."
+  },
+  {
+    "id": "banker-2",
+    "word": "banker",
+    "reason": "Sentido específico de ciertos juegos de azar para quien administra la banca; es especializado y poco conocido."
+  },
+  {
+    "id": "banking",
+    "word": "Banking",
+    "reason": "Sentido aeronáutico para la inclinación de un avión al girar; es un uso técnico especializado."
+  },
+  {
+    "id": "banking-4",
+    "word": "banking",
+    "reason": "Uso poco frecuente para un terraplén junto a un río; Collins lo registra entre los sentidos británicos."
+  },
+  {
+    "id": "banking-5",
+    "word": "banking",
+    "reason": "Uso vial y técnico para una curva inclinada hacia el exterior; es un sentido especializado."
+  },
+  {
+    "id": "banner-5",
+    "word": "Banner",
+    "reason": "El sentido adjetival «outstandingly successful» está marcado como estadounidense en Collins."
+  },
+  {
+    "id": "banquet-2",
+    "word": "banquet",
+    "reason": "Duplicado del sentido de comida formal para muchos invitados ya recogido en «banquet»."
+  },
+  {
+    "id": "banquet-3",
+    "word": "banquet",
+    "reason": "Verbo poco usado y transparente: celebrar o participar en un banquete."
+  },
+  {
+    "id": "bantu",
+    "word": "Bantu",
+    "reason": "Nombre especializado de una familia lingüística vinculada a regiones concretas de África; es vocabulario geográfico y lingüístico poco común."
+  },
+  {
+    "id": "bantustan",
+    "word": "Bantustan",
+    "reason": "Término histórico específico del régimen del apartheid en Sudáfrica; hoy es poco frecuente y está ligado a ese contexto regional."
+  },
+  {
+    "id": "bantustan-2",
+    "word": "Bantustan",
+    "reason": "Uso metafórico poco frecuente derivado de un concepto histórico específico de Sudáfrica."
+  },
+  {
+    "id": "banyan-2",
+    "word": "banyan",
+    "reason": "Nombre de una casta mercantil del norte y oeste de India; es un uso histórico y geográfico poco conocido."
+  },
+  {
+    "id": "banyan-3",
+    "word": "banyan",
+    "reason": "Nombre de una prenda histórica asociada a India; es un uso regional y poco conocido."
+  },
+  {
+    "id": "baptismal",
+    "word": "baptismal",
+    "reason": "Adjetivo formal y transparente derivado de «baptism»; la relación con el bautismo se entiende sin una ficha propia."
+  },
+  {
+    "id": "baptize-4",
+    "word": "baptize",
+    "reason": "Uso religioso figurado para limpiar o purificar; es poco frecuente y la idea ya está contenida en el rito de «baptize»."
+  },
+  {
+    "id": "bar-6",
+    "word": "bar",
+    "reason": "Sentido musical marcado por Collins como principalmente británico; en Estados Unidos se usa «measure»."
+  },
+  {
+    "id": "barbaric-2",
+    "word": "barbaric",
+    "reason": "Uso histórico referido a pueblos considerados incivilizados; es poco frecuente y queda cubierto por el sentido general de crueldad o falta de civilización."
+  },
+  {
+    "id": "barbarism-4",
+    "word": "barbarism",
+    "reason": "Término especializado y poco frecuente de lingüística para una forma considerada incorrecta en un idioma."
+  },
+  {
+    "id": "barbarism-5",
+    "word": "barbarism",
+    "reason": "Uso histórico para un supuesto estado social sin civilización desarrollada; es poco frecuente y refleja una clasificación anticuada."
+  },
+  {
+    "id": "barbarize",
+    "word": "barbarize",
+    "reason": "The current senses are uncommon derivatives of “barbarous,” including a rare language-use sense; they are not useful enough for a separate entry."
+  },
+  {
+    "id": "barber's-wife",
+    "word": "barber's wife",
+    "reason": "This is a transparent phrase meaning a barber’s spouse, not a difficult or independent vocabulary item."
+  },
+  {
+    "id": "barberry",
+    "word": "Barberry",
+    "reason": "Both entries name a berry and its plant, which are outside the dictionary’s editorial scope."
+  },
+  {
+    "id": "barbican",
+    "word": "barbican",
+    "reason": "Both senses name specialized parts of historical fortifications and are too rare for this dictionary."
+  },
+  {
+    "id": "barcarolle",
+    "word": "barcarolle",
+    "reason": "Both senses are rare musical terms for a Venetian boat song or music modeled on it."
+  },
+  {
+    "id": "bard",
+    "word": "bard",
+    "reason": "The senses are marked literary, old-fashioned, archaic, historical, or specialized; they are too uncommon for this dictionary."
+  },
+  {
+    "id": "bare-property",
+    "word": "Bare property",
+    "reason": "Collins defines this as another name for “bare ownership”; the duplicate entry is removed while the phrase remains a synonym under the retained entry."
+  },
+  {
+    "id": "barbarize-2",
+    "word": "barbarize",
+    "reason": "The current senses are uncommon derivatives of “barbarous,” including a rare language-use sense; they are not useful enough for a separate entry."
+  },
+  {
+    "id": "barbarize-3",
+    "word": "barbarize",
+    "reason": "The current senses are uncommon derivatives of “barbarous,” including a rare language-use sense; they are not useful enough for a separate entry."
+  },
+  {
+    "id": "barberry-2",
+    "word": "Barberry",
+    "reason": "Both entries name a berry and its plant, which are outside the dictionary’s editorial scope."
+  },
+  {
+    "id": "barbican-2",
+    "word": "barbican",
+    "reason": "Both senses name specialized parts of historical fortifications and are too rare for this dictionary."
+  },
+  {
+    "id": "barcarolle-2",
+    "word": "barcarolle",
+    "reason": "Both senses are rare musical terms for a Venetian boat song or music modeled on it."
+  },
+  {
+    "id": "bard-2",
+    "word": "bard",
+    "reason": "The senses are marked literary, old-fashioned, archaic, historical, or specialized; they are too uncommon for this dictionary."
+  },
+  {
+    "id": "bard-3",
+    "word": "bard",
+    "reason": "The senses are marked literary, old-fashioned, archaic, historical, or specialized; they are too uncommon for this dictionary."
+  },
+  {
+    "id": "bard-4",
+    "word": "bard",
+    "reason": "The senses are marked literary, old-fashioned, archaic, historical, or specialized; they are too uncommon for this dictionary."
+  },
+  {
+    "id": "bard-5",
+    "word": "bard",
+    "reason": "The senses are marked literary, old-fashioned, archaic, historical, or specialized; they are too uncommon for this dictionary."
+  },
+  {
+    "id": "baric",
+    "word": "Baric",
+    "reason": "This technical adjective relates to weight or atmospheric pressure and is too uncommon for the dictionary."
+  },
+  {
+    "id": "baric-2",
+    "word": "Baric",
+    "reason": "This technical adjective means containing barium and is too uncommon for the dictionary."
+  },
+  {
+    "id": "baritonal",
+    "word": "Baritonal",
+    "reason": "A rare, transparent music adjective derived from “baritone”; the form does not need its own entry."
+  },
+  {
+    "id": "bark-2",
+    "word": "Bark",
+    "reason": "This sense names the outer covering of a tree, which is outside the dictionary’s natural-world scope."
+  },
+  {
+    "id": "barking-5",
+    "word": "Barking",
+    "reason": "This is the -ing form of “bark” used for the same dog sound already covered by the noun “bark.”"
+  },
+  {
+    "id": "barky",
+    "word": "barky",
+    "reason": "This uncommon, transparent adjective means covered with or resembling tree bark."
+  },
+  {
+    "id": "barn-4",
+    "word": "barn",
+    "reason": "A highly specialized unit used in nuclear physics; it is too technical and uncommon for this dictionary."
+  },
+  {
+    "id": "barograph",
+    "word": "Barograph",
+    "reason": "A specialized meteorological instrument that records atmospheric pressure; the general term “barometer” is more useful."
+  },
+  {
+    "id": "barony",
+    "word": "barony",
+    "reason": "A historical rank of nobility specific to British and Irish systems; it is rare and region-bound."
+  },
+  {
+    "id": "barony-2",
+    "word": "barony",
+    "reason": "A historical estate held by a baron, specific to feudal systems; it is rare and region-bound."
+  },
+  {
+    "id": "barracan",
+    "word": "barracan",
+    "reason": "Nombre de una tela muy específica; es un término textil poco conocido y de uso regional o histórico."
+  },
+  {
+    "id": "barrack",
+    "word": "Barrack",
+    "reason": "La ficha recoge un sentido raro («choza improvisada») que Collins marca como infrecuente; otros usos regionales de la voz tampoco son generales."
+  },
+  {
+    "id": "barracks-6",
+    "word": "Barracks",
+    "reason": "Duplicado del sentido de alojamiento militar ya recogido en «barracks»."
+  },
+  {
+    "id": "barracuda-2",
+    "word": "barracuda",
+    "reason": "Sentido figurado marcado por Collins como propio del inglés estadounidense; es específico de una región."
+  },
+  {
+    "id": "barrage-3",
+    "word": "barrage",
+    "reason": "Duplicado del sentido general de una gran cantidad de preguntas, que ya recoge «barrage-2»."
+  },
+  {
+    "id": "barrel-7",
+    "word": "barrel",
+    "reason": "El sentido verbal de avanzar rápidamente está marcado por Collins como principalmente estadounidense; es regional."
+  },
+  {
+    "id": "barrel-hoop",
+    "word": "barrel hoop",
+    "reason": "Término especializado de tonelería para el aro que sujeta las duelas de un barril; es poco conocido y muy específico."
+  },
+  {
+    "id": "barricade-2",
+    "word": "Barricade",
+    "reason": "Duplicado del sentido de barrera para bloquear un paso ya recogido en «barricade»."
+  },
+  {
+    "id": "barricade-thing-that-blocks-progress",
+    "word": "barricade",
+    "reason": "Collins documenta «barricade» como barrera física y como verbo, pero no respalda esta acepción nominal figurada; la ficha no tiene una definición verificable para la parte de la oración propuesta."
+  },
+  {
+    "id": "barrister",
+    "word": "Barrister",
+    "reason": "Collins define este cargo como propio de los tribunales superiores de Inglaterra y Gales; es una figura jurídica específica de esos países."
+  },
+  {
+    "id": "bartender-2",
+    "word": "Bartender",
+    "reason": "Collins marca esta voz como principalmente estadounidense y canadiense; es una variante regional de «barman»."
+  },
+  {
+    "id": "barter-noun-2",
+    "word": "barter",
+    "reason": "La definición de «trato a veces deshonesto» no coincide con los sentidos nominales de Collins, que describen el intercambio o los bienes intercambiados."
+  },
+  {
+    "id": "barware",
+    "word": "Barware",
+    "reason": "Nombre poco conocido del conjunto de vasos y utensilios para preparar o servir bebidas en un bar; es vocabulario comercial muy específico."
+  },
+  {
+    "id": "barycenter",
+    "word": "Barycentre",
+    "reason": "Término de astronomía o física para el centro de masa de un sistema; es especializado y poco conocido fuera de esas disciplinas."
+  },
+  {
+    "id": "basalt-2",
+    "word": "basalt",
+    "reason": "Sentido histórico para una cerámica negra sin esmaltar inspirada en el basalto; es raro y muy específico."
+  },
+  {
+    "id": "basanite",
+    "word": "Basanite",
+    "reason": "Nombre de una roca volcánica definida por su composición mineral; es un término geológico muy especializado y poco conocido."
+  },
+  {
+    "id": "bascinet",
+    "word": "bascinet",
+    "reason": "Variante ortográfica de «basinet», nombre de un casco medieval; es vocabulario histórico raro y poco conocido."
+  },
+  {
+    "id": "base-6",
+    "word": "base",
+    "reason": "Collins marca como literario el sentido de «base» que significa inmoral o deshonroso; no es vocabulario general actual."
+  },
+  {
+    "id": "baseness",
+    "word": "baseness",
+    "reason": "Nombre poco frecuente y literario para la cualidad de ser inmoral o deshonroso; el sentido se expresa con palabras más habituales."
+  },
+  {
+    "id": "basilian",
+    "word": "Basilian",
+    "reason": "Nombre propio de una orden monástica cristiana vinculada a san Basilio; es un término religioso e histórico muy específico."
+  },
+  {
+    "id": "basilian-2",
+    "word": "Basilian",
+    "reason": "Nombre de quien pertenece a una orden monástica vinculada a san Basilio; es un término religioso e histórico muy específico."
+  },
+  {
+    "id": "basilisk",
+    "word": "basilisk",
+    "reason": "Criatura de la mitología clásica descrita como una serpiente o monstruo que mataba con la mirada; es vocabulario mitológico raro."
+  },
+  {
+    "id": "basilisk-2",
+    "word": "basilisk",
+    "reason": "Nombre de un género de lagartos tropicales; se excluye por nombrar animales."
+  },
+  {
+    "id": "basis-3",
+    "word": "basis",
+    "reason": "Sentido de «razón que apoya una decisión» repetido por la definición general de «basis» y sus otros sentidos actuales."
+  },
+  {
+    "id": "basis-4",
+    "word": "basis",
+    "reason": "Término especializado de álgebra lineal para un conjunto de vectores; es poco conocido fuera de las matemáticas."
+  },
+  {
+    "id": "basketry",
+    "word": "basketry",
+    "reason": "Nombre poco común de la técnica de tejer cestas; «basket weaving» es la expresión general más clara."
+  },
+  {
+    "id": "basketry-2",
+    "word": "basketry",
+    "reason": "Nombre poco común de los objetos hechos mediante cestería; es vocabulario artesanal específico."
+  },
+  {
+    "id": "basque-2",
+    "word": "Basque",
+    "reason": "Nombra la lengua de una comunidad y región concretas; es vocabulario regional y además deriva de un gentilicio."
+  },
+  {
+    "id": "basque-speaker-2",
+    "word": "Basque speaker",
+    "reason": "La definición está mal redactada y se refiere a quien habla una lengua de una región concreta; es redundante y regional."
+  },
+  {
+    "id": "bass-4",
+    "word": "bass",
+    "reason": "Duplicado del adjetivo musical «bass», que ya se define como productor de sonidos muy graves."
+  },
+  {
+    "id": "bassoon-2",
+    "word": "bassoon",
+    "reason": "La definición corresponde a «bassoonist» (persona que toca el fagot), no a «bassoon» (el instrumento); la ficha asigna al lema una definición equivocada."
+  },
+  {
+    "id": "basswood-2",
+    "word": "basswood",
+    "reason": "Nombra árboles del género Tilia o su madera; se excluye por la política editorial sobre términos de plantas y naturaleza."
+  },
+  {
+    "id": "bast",
+    "word": "Bast",
+    "reason": "Sus sentidos son términos botánicos para el floema y fibras vegetales; se excluye por la política editorial sobre vocabulario de plantas."
+  },
+  {
+    "id": "bast-2",
+    "word": "bast",
+    "reason": "Nombra fibras obtenidas de la corteza interna de plantas; se excluye por la política editorial sobre vocabulario de plantas."
+  },
+  {
+    "id": "bastardize-2",
+    "word": "bastardize",
+    "reason": "Este sentido de declarar a alguien ilegítimo es arcaico o jurídico histórico; Collins lo marca como arcaico en el uso británico."
+  },
+  {
+    "id": "bastardy",
+    "word": "Bastardy",
+    "reason": "Collins marca como arcaico el sentido de condición de hijo ilegítimo; es un término jurídico histórico y poco conocido."
+  },
+  {
+    "id": "bastardy-2",
+    "word": "bastardy",
+    "reason": "Nombre raro y anticuado para el acto de engendrar un hijo fuera del matrimonio; es un uso jurídico histórico poco conocido."
+  },
+  {
+    "id": "round2995-baste-beat",
+    "word": "baste",
+    "reason": "Duplicado de «baste-3», que ya recoge el sentido de golpear con fuerza; se conserva una sola ficha para ese sentido."
+  },
+  {
+    "id": "round2995-baste-verbal",
+    "word": "baste",
+    "reason": "Collins documenta este sentido de «baste» como uso estadounidense; es un sentido regional y se conserva la acepción general de golpear en «baste-3»."
+  },
+  {
+    "id": "bastille",
+    "word": "bastille",
+    "reason": "El sentido de fortaleza pequeña es raro y de uso histórico; hoy «Bastille» remite sobre todo a la prisión de París, nombre propio histórico."
+  },
+  {
+    "id": "bastille-2",
+    "word": "bastille",
+    "reason": "El sentido de prisión remite a la Bastilla de París o a un uso figurado histórico; es poco común y se confunde con un nombre propio."
+  },
+  {
+    "id": "bath-3",
+    "word": "bath",
+    "reason": "Sentido técnico para la cantidad de líquido en un baño de tratamiento; es poco conocido fuera de procesos especializados."
+  },
+  {
+    "id": "bath-4",
+    "word": "bath",
+    "reason": "Recipiente de líquido usado para tratar o procesar materiales; es un sentido técnico y poco conocido."
+  },
+  {
+    "id": "batholith",
+    "word": "batholith",
+    "reason": "Término geológico especializado para una gran masa de roca ígnea formada en profundidad."
+  },
+  {
+    "id": "bathymetric",
+    "word": "Bathymetric",
+    "reason": "Adjetivo técnico de la medición de profundidades acuáticas, poco conocido fuera de la oceanografía."
+  },
+  {
+    "id": "bathymetry",
+    "word": "bathymetry",
+    "reason": "Término técnico de oceanografía para medir profundidades; es poco conocido fuera de esa disciplina."
+  },
+  {
+    "id": "bathymetry-2",
+    "word": "bathymetry",
+    "reason": "Sentido técnico de carta que representa el relieve submarino; es poco conocido fuera de la cartografía marina."
+  },
+  {
+    "id": "bathypelagic",
+    "word": "Bathypelagic",
+    "reason": "Adjetivo oceanográfico para la zona profunda del océano entre aproximadamente 1000 y 4000 metros; es muy especializado."
+  },
+  {
+    "id": "battered-2",
+    "word": "Battered",
+    "reason": "La definición es demasiado amplia y repite «battered» como deteriorado; Collins respalda el sentido concreto de algo viejo y en mal estado por el uso."
+  },
+  {
+    "id": "battery-4",
+    "word": "battery",
+    "reason": "Nombre técnico de una unidad de artillería; es vocabulario militar especializado y poco conocido."
+  },
+  {
+    "id": "battery-5",
+    "word": "battery",
+    "reason": "Sentido militar para la estructura fortificada que sostiene artillería; es vocabulario especializado."
+  },
+  {
+    "id": "battery-6",
+    "word": "battery",
+    "reason": "Sentido jurídico de agresión o contacto ofensivo, cuyo alcance depende del derecho penal de cada jurisdicción; no es una acepción general."
+  },
+  {
+    "id": "battery-7",
+    "word": "battery",
+    "reason": "Término específico del béisbol para la pareja de lanzador y receptor; es vocabulario deportivo especializado."
+  },
+  {
+    "id": "battery-8",
+    "word": "battery",
+    "reason": "Uso musical poco común para el conjunto de percusión de una orquesta; se prefiere «percussion section»."
+  },
+  {
+    "id": "battery-saving-mode",
+    "word": "battery-saving mode",
+    "reason": "Entrada duplicada de «battery saver» para la misma función del dispositivo; se conserva la frase «battery-saving mode» como sinónimo de búsqueda de «Battery saver»."
+  },
+  {
+    "id": "batting-2",
+    "word": "batting",
+    "reason": "Sentido estadounidense de relleno de algodón, lana o fibras para acolchados; es una variante regional frente al inglés general «wadding»."
+  },
+  {
+    "id": "baud",
+    "word": "Baud",
+    "reason": "Unidad técnica de telecomunicaciones para medir la velocidad de señal o transmisión de datos; es poco conocida fuera de esa especialidad."
+  },
+  {
+    "id": "bauxite",
+    "word": "bauxite",
+    "reason": "Nombre de una roca y mena de aluminio; es vocabulario geológico y mineralógico especializado."
+  },
+  {
+    "id": "bay-3",
+    "word": "bay",
+    "reason": "Nombre del color rojizo de ciertos caballos; es un término especializado de pelaje animal."
+  },
+  {
+    "id": "bay-4",
+    "word": "bay",
+    "reason": "Nombra un caballo de pelaje rojizo y crin oscura; se excluye por la política editorial sobre términos de animales."
+  },
+  {
+    "id": "bay-5",
+    "word": "bay",
+    "reason": "Sentido animal para el aullido grave y prolongado de un perro o sabueso; se excluye por ser vocabulario específico de animales."
+  },
+  {
+    "id": "bay-6",
+    "word": "bay",
+    "reason": "Verbo para el aullido grave de perros o lobos; se excluye por ser vocabulario específico de animales."
+  },
+  {
+    "id": "bayonet-2",
+    "word": "bayonet",
+    "reason": "Sentido técnico para un mecanismo de conexión que se inserta y gira hasta quedar trabado; es vocabulario de montaje especializado."
+  },
+  {
+    "id": "beacian-2",
+    "word": "Beacian",
+    "reason": "La definición está dañada («to pers., u.») y no permite identificar un significado verificable; la forma tampoco tiene respaldo léxico fiable."
+  },
+  {
+    "id": "bearing-4",
+    "word": "bearing",
+    "reason": "Duplica la definición general de «bearing» como pieza que sostiene partes móviles y reduce la fricción; se conserva una sola ficha."
+  },
+  {
+    "id": "bearing-5",
+    "word": "bearing",
+    "reason": "Sentido mecánico muy específico para un rodamiento de bolas o rodillos; es vocabulario técnico de maquinaria."
+  },
+  {
+    "id": "beatify",
+    "word": "beatify",
+    "reason": "Sentido eclesiástico específico: declarar beata a una persona fallecida como paso hacia su canonización."
+  },
+  {
+    "id": "beatitude-2",
+    "word": "beatitude",
+    "reason": "Tratamiento honorífico especializado para dirigentes de rango patriarcal en algunas iglesias orientales."
+  },
+  {
+    "id": "beatitude-3",
+    "word": "beatitude",
+    "reason": "Nombre religioso específico de las bienaventuranzas del Sermón de la Montaña."
+  },
+  {
+    "id": "beaver",
+    "word": "beaver",
+    "reason": "Sentido de la piel del castor; se excluye por nombrar un producto animal, según el criterio editorial de excluir vocabulario de animales y sus productos."
+  },
+  {
+    "id": "beaver-3",
+    "word": "beaver",
+    "reason": "Sombrero histórico hecho de piel de castor, propio del siglo XIX."
+  },
+  {
+    "id": "beaver-2",
+    "word": "beaver cloth",
+    "reason": "Tejido de lana grueso descrito por Collins como antes usado para abrigos; término textil histórico y poco conocido."
+  },
+  {
+    "id": "become-malnourished",
+    "word": "become malnourished",
+    "reason": "Frase verbal completamente transparente, no una unidad léxica que necesite ficha propia."
+  },
+  {
+    "id": "become-worm-eaten",
+    "word": "become worm-eaten",
+    "reason": "Frase verbal transparente y muy específica para describir un daño causado por insectos que comen madera."
+  },
+  {
+    "id": "becquerian-2",
+    "word": "becquerian",
+    "reason": "Adjetivo derivado del apellido del poeta Gustavo Adolfo Bécquer; es una referencia a un nombre propio."
+  },
+  {
+    "id": "bedded",
+    "word": "Bedded",
+    "reason": "Adjetivo especializado para describir capas geológicas; es vocabulario técnico y poco conocido."
+  },
+  {
+    "id": "bedroom-3",
+    "word": "Bedroom",
+    "reason": "Sentido para una localidad cuyos habitantes viajan a otra ciudad para trabajar; Collins lo marca como uso de Estados Unidos."
+  },
+  {
+    "id": "bee-2",
+    "word": "bee",
+    "reason": "Reunión para trabajar o competir, marcada como propia de Estados Unidos."
+  },
+  {
+    "id": "bee-3",
+    "word": "bee",
+    "reason": "Sentido náutico especializado para piezas de madera de un barco."
+  },
+  {
+    "id": "beech-2",
+    "word": "beech",
+    "reason": "Sentido que nombra la madera de un árbol; se excluye por vocabulario de plantas y sus productos."
+  },
+  {
+    "id": "beef-4",
+    "word": "beef",
+    "reason": "Uso informal estadounidense para la fuerza o el tamaño muscular."
+  },
+  {
+    "id": "beekeeping",
+    "word": "beekeeping",
+    "reason": "Nombre de una actividad especializada de cría y cuidado de abejas."
+  },
+  {
+    "id": "beep-3",
+    "word": "beep",
+    "reason": "Sentido tecnológico para contactar mediante un busca o pager, aparato hoy obsoleto."
+  },
+  {
+    "id": "beetle-2",
+    "word": "beetle",
+    "reason": "Herramienta pesada de madera para golpear o apisonar; objeto técnico y poco conocido."
+  },
+  {
+    "id": "beetle-4",
+    "word": "Beetle",
+    "reason": "Juego de dados poco conocido en el que se dibuja un escarabajo por partes."
+  },
+  {
+    "id": "beetle-5",
+    "word": "beetle",
+    "reason": "Uso informal poco frecuente para moverse con prisa o corretear."
+  },
+  {
+    "id": "beetle-6",
+    "word": "beetle",
+    "reason": "Sentido poco conocido para sobresalir o quedar colgando sobre un borde."
+  },
+  {
+    "id": "beetle-7",
+    "word": "beetle",
+    "reason": "Máquina especializada que termina tejidos golpeándolos con mazos de madera."
+  },
+  {
+    "id": "beetle-8",
+    "word": "beetle",
+    "reason": "Verbo técnico derivado de una herramienta antigua para golpear o machacar con ella."
+  },
+  {
+    "id": "beetroot",
+    "word": "Beetroot",
+    "reason": "Nombre de una hortaliza y de la raíz de la planta, con uso marcado como británico; se excluye por tratarse de vocabulario de plantas."
+  },
+  {
+    "id": "befall",
+    "word": "befall",
+    "reason": "Verbo marcado como literario para algo malo que le sucede a alguien."
+  },
+  {
+    "id": "beg-3",
+    "word": "beg",
+    "reason": "Sentido referido al comportamiento de un perro que se sienta sobre las patas traseras y levanta las delanteras."
+  },
+  {
+    "id": "beggar-2",
+    "word": "Beggar",
+    "reason": "Uso informal marcado como principalmente británico para llamar a alguien «individuo» o «tipo»."
+  },
+  {
+    "id": "beguinage",
+    "word": "beguinage",
+    "reason": "Nombre histórico y poco conocido de una comunidad cristiana medieval de mujeres laicas o de sus edificios."
+  },
+  {
+    "id": "beguine",
+    "word": "Beguine",
+    "reason": "Nombre histórico de una integrante de una comunidad religiosa medieval poco conocida."
+  },
+  {
+    "id": "beguine-2",
+    "word": "beguine",
+    "reason": "Sentido regional para una danza caribeña o su música."
+  },
+  {
+    "id": "begum",
+    "word": "Begum",
+    "reason": "Título honorífico de algunas mujeres de alto rango en el sur de Asia; es específico de una región y una cultura."
+  },
+  {
+    "id": "beige-2",
+    "word": "beige",
+    "reason": "Sentido poco conocido para una tela de lana sin teñir, antes sin blanquear."
+  },
+  {
+    "id": "bel",
+    "word": "bel",
+    "reason": "Unidad técnica de relación entre niveles de potencia, usada sobre todo en acústica y sustituida habitualmente por el decibel."
+  },
+  {
+    "id": "belittle",
+    "word": "belittle",
+    "reason": "Definición truncada e incorrecta («Consider unworthy or inferior;»); no ofrece una acepción completa."
+  },
+  {
+    "id": "bell-2",
+    "word": "bell",
+    "reason": "Sentido especializado de poner una campana a un animal."
+  },
+  {
+    "id": "bell-3",
+    "word": "Bell",
+    "reason": "Sentido de llamada profunda de un ciervo o perro de caza, además de tener el lema capitalizado incorrectamente como «Bell»."
+  },
+  {
+    "id": "bell-4",
+    "word": "bell",
+    "reason": "Nombre del grito profundo de un ciervo o perro de caza; uso ligado a sonidos animales."
+  },
+  {
+    "id": "bellicose",
+    "word": "bellicose",
+    "reason": "Adjetivo marcado como literario y poco habitual para «agresivo» o «beligerante»."
+  },
+  {
+    "id": "bellicosity",
+    "word": "bellicosity",
+    "reason": "Nombre derivado poco frecuente para la cualidad de ser belicoso."
+  },
+  {
+    "id": "below-2",
+    "word": "Below",
+    "reason": "Definición incorrecta: describe a una persona que busca objetos perdidos, un sentido ajeno al adverbio o preposición «below»."
+  },
+  {
+    "id": "belting",
+    "word": "belting",
+    "reason": "Acepción marcada como informal británica con el significado de «excelente»; es específica de una variedad regional."
+  },
+  {
+    "id": "belting-2",
+    "word": "belting",
+    "reason": "Término técnico poco frecuente para el material usado en correas o bandas de transmisión."
+  },
+  {
+    "id": "benedictine",
+    "word": "Benedictine",
+    "reason": "Nombre derivado de san Benito para una persona o una orden religiosa, además de nombre de un licor de marca; se excluye por referencia a nombre propio y marca."
+  },
+  {
+    "id": "benedictine-2",
+    "word": "Benedictine",
+    "reason": "Sentido de nombre de un licor de marca."
+  },
+  {
+    "id": "benedictine-3",
+    "word": "Benedictine",
+    "reason": "Adjetivo derivado del nombre propio de san Benito y de la orden religiosa que lleva su nombre."
+  },
+  {
+    "id": "beneficial-4",
+    "word": "beneficial",
+    "reason": "Sentido jurídico especializado referido a un interés beneficial o al derecho a percibir beneficios de una propiedad."
+  },
+  {
+    "id": "bengal",
+    "word": "Bengal",
+    "reason": "Nombre propio de una región y nombre de una raza de gato; se excluye por nombre propio y por referirse a una raza animal."
+  },
+  {
+    "id": "bengal-2",
+    "word": "Bengal",
+    "reason": "Adjetivo derivado del nombre propio de la región de Bengal y referido a una raza de gato."
+  },
+  {
+    "id": "benignity",
+    "word": "benignity",
+    "reason": "Sustantivo abstracto poco conocido para la cualidad de ser amable o benigno."
+  },
+  {
+    "id": "benjamite",
+    "word": "Benjamite",
+    "reason": "Nombre derivado del nombre propio Benjamin para un miembro de una tribu bíblica; referencia histórica muy específica."
+  },
+  {
+    "id": "bent-4",
+    "word": "bent",
+    "reason": "Sentido informal marcado como británico para una persona deshonesta; uso regional."
+  },
+  {
+    "id": "bent-5",
+    "word": "bent",
+    "reason": "Sentido informal marcado como británico para algo robado u obtenido ilegalmente; uso regional."
+  },
+  {
+    "id": "benthic",
+    "word": "benthic",
+    "reason": "Adjetivo técnico y poco conocido de biología marina para lo que vive o se relaciona con el fondo acuático."
+  },
+  {
+    "id": "benthos",
+    "word": "benthos",
+    "reason": "Término técnico y poco conocido de biología marina para los organismos del fondo acuático."
+  },
+  {
+    "id": "bentonite",
+    "word": "Bentonite",
+    "reason": "Nombre poco conocido de una arcilla volcánica específica, propio de la mineralogía y de usos industriales especializados."
+  },
+  {
+    "id": "benzine",
+    "word": "Benzine",
+    "reason": "Nombre poco conocido de una mezcla líquida derivada del petróleo, usada sobre todo como disolvente."
+  },
+  {
+    "id": "benzine-2",
+    "word": "benzine",
+    "reason": "Sentido antiguo para un combustible de petróleo; Collins marca este uso como arcaico en inglés americano."
+  },
+  {
+    "id": "benzoic",
+    "word": "Benzoic",
+    "reason": "Adjetivo químico poco conocido y derivado que solo describe la relación con el ácido benzoico."
+  },
+  {
+    "id": "benzoin",
+    "word": "benzoin",
+    "reason": "Nombre poco conocido de una resina aromática usada en incienso, perfumes y medicinas."
+  },
+  {
+    "id": "benzoin-3",
+    "word": "benzoin",
+    "reason": "Nombre muy especializado y poco conocido de un compuesto químico."
+  },
+  {
+    "id": "benzol-2",
+    "word": "benzol",
+    "reason": "Nombre técnico poco conocido para una mezcla de benceno y otros hidrocarburos."
+  },
+  {
+    "id": "bergamasco",
+    "word": "Bergamasco",
+    "reason": "Nombre de una raza de perro; vocabulario de razas animales excluido."
+  },
+  {
+    "id": "bergamot-2",
+    "word": "Bergamot",
+    "reason": "Aceite aromático extraído de un cítrico; término botánico y de perfumería poco común, fuera del alcance del diccionario."
+  },
+  {
+    "id": "bergamot-4",
+    "word": "bergamot",
+    "reason": "Variedad de pera; nombre de una planta y su fruto, fuera del alcance del diccionario."
+  },
+  {
+    "id": "berkelium",
+    "word": "berkelium",
+    "reason": "Nombre de un elemento químico sintético muy raro y especializado."
+  },
+  {
+    "id": "berry-3",
+    "word": "berry",
+    "reason": "Definición incorrecta: la ficha presenta una «berry» como una semilla seca; el uso propuesto se refiere a un fruto o a sus semillas y además es vocabulario botánico excluido."
+  },
+  {
+    "id": "besieger",
+    "word": "besieger",
+    "reason": "Nombre de agente poco frecuente para la persona o el ejército que sitia una plaza."
+  },
+  {
+    "id": "besmirch",
+    "word": "besmirch",
+    "reason": "Verbo marcado como literario y poco frecuente; sus sentidos literal y figurado no son de uso general."
+  },
+  {
+    "id": "besmirch-2",
+    "word": "besmirch",
+    "reason": "Verbo marcado como literario y poco frecuente para dañar la reputación de alguien."
+  },
+  {
+    "id": "bestialize",
+    "word": "bestialize",
+    "reason": "Verbo derivado poco conocido para volver cruel o parecido a un animal."
+  },
+  {
+    "id": "betatron",
+    "word": "Betatron",
+    "reason": "Nombre poco conocido de un acelerador de electrones, tecnicismo de física y radioterapia."
+  },
+  {
+    "id": "bethel",
+    "word": "bethel",
+    "reason": "Sentido de uso estadounidense para una capilla de marineros; específico de región y poco conocido."
+  },
+  {
+    "id": "bethel-2",
+    "word": "bethel",
+    "reason": "Nombre religioso poco conocido para una capilla de ciertos grupos protestantes no anglicanos."
+  },
+  {
+    "id": "bevor",
+    "word": "bevor",
+    "reason": "Obsolete and highly specialized name for a piece of historical armour."
+  },
+  {
+    "id": "bewail",
+    "word": "bewail",
+    "reason": "Collins marks the verb as literary and journalism usage; it is uncommon and formal."
+  },
+  {
+    "id": "bey",
+    "word": "bey",
+    "reason": "A historical Ottoman title and a form of address specific to Turkey; country-specific and uncommon."
+  },
+  {
+    "id": "bey-2",
+    "word": "bey",
+    "reason": "A Turkish form of address; country-specific and uncommon."
+  },
+  {
+    "id": "bezant",
+    "word": "Bezant",
+    "reason": "Name for a Byzantine medieval coin; historical and little known."
+  },
+  {
+    "id": "bezant-2",
+    "word": "bezant",
+    "reason": "Architectural term for a flat-disc ornament; highly specialized and little known."
+  },
+  {
+    "id": "bezant-3",
+    "word": "bezant",
+    "reason": "Heraldic term for a small gold circle; highly specialized and little known."
+  },
+  {
+    "id": "bezoar",
+    "word": "Bezoar",
+    "reason": "Rare medical term for a mass found in the stomach or intestines, often of animal origin."
+  },
+  {
+    "id": "biangular",
+    "word": "Biangular",
+    "reason": "Rare specialist geometry adjective with a meaning that can be expressed as «having two angles»."
+  },
+  {
+    "id": "bias-3",
+    "word": "bias",
+    "reason": "Lawn-bowls sense specific to a regional sport; the general senses of «bias» remain."
+  },
+  {
+    "id": "bias-5",
+    "word": "bias",
+    "reason": "Electronics sense for the voltage or current applied to a device; specialist technical vocabulary."
+  },
+  {
+    "id": "bias-6",
+    "word": "bias",
+    "reason": "Tape-recording sense is obsolete or highly specialized and uncommon in current use."
+  },
+  {
+    "id": "biaxial",
+    "word": "Biaxial",
+    "reason": "Specialist adjective used mainly for crystals, joints and other technical descriptions."
+  },
+  {
+    "id": "biaxial-2",
+    "word": "biaxial",
+    "reason": "Highly specialized optics sense describing a crystal with two optical axes."
+  },
+  {
+    "id": "bible-basher",
+    "word": "Bible-basher",
+    "reason": "Collins marks this as informal British slang; it is region-specific and can be derogatory."
+  },
+  {
+    "id": "bibliographer",
+    "word": "Bibliographer",
+    "reason": "Specialist academic occupation for compiling or studying bibliographies; little known in ordinary use."
+  },
+  {
+    "id": "bibliographer-2",
+    "word": "bibliographer",
+    "reason": "Duplicate specialist sense of a person who studies the history and description of books."
+  },
+  {
+    "id": "bibliography-2",
+    "word": "bibliography",
+    "reason": "Specialist library-science sense for the study of books and their history."
+  },
+  {
+    "id": "bibliology",
+    "word": "Bibliology",
+    "reason": "Specialist term for the study of biblical literature."
+  },
+  {
+    "id": "bibliology-2",
+    "word": "bibliology",
+    "reason": "Specialist term for the scientific description of books."
+  },
+  {
+    "id": "bibliomania",
+    "word": "bibliomania",
+    "reason": "Rare term for an extreme urge or craze to collect books."
+  },
+  {
+    "id": "bibliomaniac",
+    "word": "bibliomaniac",
+    "reason": "Rare derivative naming a person with an extreme urge to collect books."
+  },
+  {
+    "id": "bibliomaniac-2",
+    "word": "bibliomaniac",
+    "reason": "Rare derivative used adjectivally for an extreme fondness for books."
+  },
+  {
+    "id": "bibliophile",
+    "word": "bibliophile",
+    "reason": "Uncommon literary term for a person who loves or collects books."
+  },
+  {
+    "id": "bibliophilism",
+    "word": "bibliophilism",
+    "reason": "Rare derivative for the condition of having a fondness for books."
+  },
+  {
+    "id": "bicapsular",
+    "word": "Bicapsular",
+    "reason": "Specialist botanical adjective describing a plant capsule; excluded with botanical vocabulary."
+  },
+  {
+    "id": "bicarbonated",
+    "word": "Bicarbonated",
+    "reason": "Not found as a headword in Collins; the form is unverified and is likely a transparent derivative of «bicarbonate»."
+  },
+  {
+    "id": "bicephalous",
+    "word": "bicephalous",
+    "reason": "Collins marks the sense as biological and defines it as having two heads; it is specialist zoological vocabulary."
+  },
+  {
+    "id": "bicephalous-2",
+    "word": "bicephalous",
+    "reason": "The crescent-shaped sense is uncommon and little known."
+  },
+  {
+    "id": "bicephaly",
+    "word": "Bicephaly",
+    "reason": "Specialist medical term for the condition of having two heads; rare and outside general practical vocabulary."
+  },
+  {
+    "id": "bichromate",
+    "word": "Bichromate",
+    "reason": "Chemistry name for dichromate; specialist vocabulary with little use in ordinary documents."
+  },
+  {
+    "id": "bichromy",
+    "word": "Bichromy",
+    "reason": "Little-known specialist term for using two colours in art or printing."
+  },
+  {
+    "id": "biconcave",
+    "word": "biconcave",
+    "reason": "Specialist optical term for a lens with concave faces on both sides; little use in general documents."
+  },
+  {
+    "id": "biconvex",
+    "word": "biconvex",
+    "reason": "Specialist optical term for a lens with convex faces on both sides; little use in general documents."
+  },
+  {
+    "id": "bicorn",
+    "word": "bicorn",
+    "reason": "Historical name for a two-cornered hat; uncommon and obsolete in practical modern contexts."
+  },
+  {
+    "id": "bicorn-2",
+    "word": "bicorn",
+    "reason": "The two-horned sense is technical or zoological and the word is little known."
+  },
+  {
+    "id": "bicorn-3",
+    "word": "bicorn",
+    "reason": "Rare adjective meaning crescent-shaped, with no sufficient practical use for the target audience."
+  },
+  {
+    "id": "bicorn-4",
+    "word": "Bicorn",
+    "reason": "Obscure creature from early literature and mythology; excluded as little-known animal vocabulary."
+  },
+  {
+    "id": "bid-6",
+    "word": "bid",
+    "reason": "Collins marks the sense meaning “invite or tell someone to do something” as literary; the current everyday senses of “bid” remain."
+  },
+  {
+    "id": "biface",
+    "word": "biface",
+    "reason": "A specialist archaeological name for a prehistoric stone tool; uncommon in general documents."
+  },
+  {
+    "id": "bifid",
+    "word": "bifid",
+    "reason": "A specialist descriptive term for a structure divided into two lobes; uncommon in general use."
+  },
+  {
+    "id": "biga",
+    "word": "biga",
+    "reason": "A historical term for a Roman chariot drawn by two horses; little-known and not useful in current general documents."
+  },
+  {
+    "id": "bilabial",
+    "word": "bilabial",
+    "reason": "A technical phonetics term for a sound made with both lips; too specialized for the general vocabulary."
+  },
+  {
+    "id": "bilabial-2",
+    "word": "bilabial",
+    "reason": "A technical phonetics term for a speech sound made with both lips; too specialized for the general vocabulary."
+  },
+  {
+    "id": "bighead-4",
+    "word": "bighead",
+    "reason": "A veterinary disease affecting animals; excluded under the editorial rule against animal terminology."
+  },
+  {
+    "id": "big-mouth-2",
+    "word": "big mouth",
+    "reason": "The source definition is erroneous and does not describe a supported dictionary sense; the valid idiom remains under its separate entry."
+  },
+  {
+    "id": "bilateral-4",
+    "word": "bilateral",
+    "reason": "A sociological term for descent through both parents; the sense is specialized and little known."
+  },
+  {
+    "id": "bile-4",
+    "word": "bile",
+    "reason": "Collins marks the bodily-humours sense as archaic."
+  },
+  {
+    "id": "bilgewater",
+    "word": "bilgewater",
+    "reason": "Collins marks the term as nautical and defines it as another name for bilge water; too specialized for general vocabulary."
+  },
+  {
+    "id": "biliary",
+    "word": "biliary",
+    "reason": "A specialized physiology adjective for bile and the ducts that carry it; it is already present in the rejection list."
+  },
+  {
+    "id": "bilingualism-3",
+    "word": "bilingualism",
+    "reason": "A government programme supporting English-French bilingualism, specifically marked Canadian by Collins; excluded as country-specific."
+  },
+  {
+    "id": "bilious-3",
+    "word": "bilious",
+    "reason": "Written, disapproving description of a yellow-green colour; uncommon and not needed for practical general vocabulary."
+  },
+  {
+    "id": "bilious-4",
+    "word": "bilious",
+    "reason": "Written and occasional use meaning very angry or bad-tempered; uncommon for the target vocabulary."
+  },
+  {
+    "id": "billet",
+    "word": "Billet",
+    "reason": "This sense names military lodging assigned to a soldier; it is specialized military vocabulary."
+  },
+  {
+    "id": "billet-3",
+    "word": "billet",
+    "reason": "A short piece of firewood; a less familiar, specialized use of “billet.”"
+  },
+  {
+    "id": "billet-4",
+    "word": "billet",
+    "reason": "A partly processed metal bar; specialized metallurgical vocabulary."
+  },
+  {
+    "id": "billet-5",
+    "word": "billet",
+    "reason": "A carved architectural ornament; specialized and little-known."
+  },
+  {
+    "id": "billet-6",
+    "word": "billet",
+    "reason": "The verb for assigning lodging to a soldier; specialized military vocabulary."
+  },
+  {
+    "id": "billet-7",
+    "word": "billet",
+    "reason": "An informal job or position sense, marked in Collins as British; excluded as regional and uncommon."
+  },
+  {
+    "id": "billing-3",
+    "word": "billing",
+    "reason": "Collins marks this publicity sense mainly US and Canadian; excluded as country-specific."
+  },
+  {
+    "id": "billon",
+    "word": "billon",
+    "reason": "A rare numismatic and metallurgical term for an alloy used in coinage."
+  },
+  {
+    "id": "billon-2",
+    "word": "billon",
+    "reason": "A rare numismatic term for a coin made from billon alloy."
+  },
+  {
+    "id": "billy",
+    "word": "billy",
+    "reason": "The male-goat sense is excluded under the editorial rule against animal vocabulary; the other senses are region-specific or specialized."
+  },
+  {
+    "id": "billy-2",
+    "word": "billy",
+    "reason": "The police-club sense is marked US regional by Collins; excluded as country-specific."
+  },
+  {
+    "id": "billy-5",
+    "word": "billy",
+    "reason": "A specialized textile-machine term, little known outside the industry."
+  },
+  {
+    "id": "bilocular",
+    "word": "bilocular",
+    "reason": "Collins marks this adjective as Biology and uses it chiefly to describe plant ovaries; too specialized."
+  },
+  {
+    "id": "bimetal",
+    "word": "bimetal",
+    "reason": "A specialized materials term for an object made from two kinds of metal."
+  },
+  {
+    "id": "bimetal-2",
+    "word": "bimetal",
+    "reason": "A technical materials adjective meaning made from two metals; little-known in general use."
+  },
+  {
+    "id": "binder-6",
+    "word": "binder",
+    "reason": "The bookbinding occupation is specialized and little known outside the publishing trade."
+  },
+  {
+    "id": "binder-7",
+    "word": "binder",
+    "reason": "An agricultural machine for cutting and bundling grain; specialized farming vocabulary."
+  },
+  {
+    "id": "binocular-2",
+    "word": "binocular",
+    "reason": "The noun is normally plural (“binoculars”); Collins marks this sense plural, so the singular definition is invalid."
+  },
+  {
+    "id": "biocatalyst",
+    "word": "Biocatalyst",
+    "reason": "A biochemical term for an enzyme or other substance that speeds a biochemical reaction; too specialized and little known for general use."
+  },
+  {
+    "id": "biocenosis",
+    "word": "biocenosis",
+    "reason": "An ecology term for a community of organisms, mainly plants and animals; specialized and based on animal/plant vocabulary."
+  },
+  {
+    "id": "biochemist",
+    "word": "Biochemist",
+    "reason": "Occupation in a specialized science field; little likely to be encountered in the project’s everyday legal, health, or administrative materials."
+  },
+  {
+    "id": "biochip",
+    "word": "Biochip",
+    "reason": "Highly specialized laboratory technology for testing biological samples; little known outside the field."
+  },
+  {
+    "id": "biochip-2",
+    "word": "biochip",
+    "reason": "Experimental microchip made from biological molecules; highly specialized and little known."
+  },
+  {
+    "id": "bioclimatic",
+    "word": "Bioclimatic",
+    "reason": "Specialized term in climate science, ecology, and architecture; little known in general use."
+  },
+  {
+    "id": "biodynamics",
+    "word": "Biodynamics",
+    "reason": "Specialized agricultural method with limited general use and familiarity."
+  },
+  {
+    "id": "bioelectric",
+    "word": "Bioelectric",
+    "reason": "Highly specialized adjective for electrical activity in living tissue; little known outside biology and medicine."
+  },
+  {
+    "id": "bioelectricity",
+    "word": "Bioelectricity",
+    "reason": "Specialized biological term for electrical activity in living organisms; little known in general use."
+  },
+  {
+    "id": "bioelement",
+    "word": "bioelement",
+    "reason": "Specialized chemistry and biology term for an element needed by living things."
+  },
+  {
+    "id": "bioenergetic",
+    "word": "Bioenergetic",
+    "reason": "Specialized adjective for energy use and change in living things."
+  },
+  {
+    "id": "bioenergetics",
+    "word": "Bioenergetics",
+    "reason": "Specialized branch of biology studying energy use and change in living organisms."
+  },
+  {
+    "id": "biogenetic",
+    "word": "Biogenetic",
+    "reason": "Specialized biological adjective about the origin or development of living things."
+  },
+  {
+    "id": "biogeography",
+    "word": "biogeography",
+    "reason": "Specialized branch of biology that studies where plants and animals live."
+  },
+  {
+    "id": "bioinformatics",
+    "word": "Bioinformatics",
+    "reason": "Specialized information-science field using large biological and pharmaceutical databases; little known outside research."
+  },
+  {
+    "id": "biologic-2",
+    "word": "Biologic",
+    "reason": "Broad adjective meaning related to biology or living things; the medical noun sense is reviewed and retained under “biologic”."
+  },
+  {
+    "id": "biologism",
+    "word": "Biologism",
+    "reason": "Specialized social-science term for explaining human behaviour through biology; little known outside academic discussion."
+  },
+  {
+    "id": "biophysicist",
+    "word": "Biophysicist",
+    "reason": "Specialized occupation in a narrow research field; little likely to be encountered in the project’s practical health materials."
+  },
+  {
+    "id": "biophysics",
+    "word": "Biophysics",
+    "reason": "Specialized academic field applying physics to biology; too narrow and little known for general use."
+  },
+  {
+    "id": "biopolymer",
+    "word": "Biopolymer",
+    "reason": "Specialized biotechnology and materials-science term for a polymer made by a living organism."
+  },
+  {
+    "id": "biopolymer-2",
+    "word": "Biopolymer",
+    "reason": "Specialized materials-science sense for a biologically produced polymer made synthetically."
+  },
+  {
+    "id": "biostratigraphy",
+    "word": "Biostratigraphy",
+    "reason": "Specialized geology term for studying rock layers through the fossils they contain."
+  },
+  {
+    "id": "biosynthesis",
+    "word": "Biosynthesis",
+    "reason": "Specialized biology term for making chemical substances inside living things; little known outside biology and biochemistry."
+  },
+  {
+    "id": "biotype",
+    "word": "Biotype",
+    "reason": "Specialized genetics and botany term for a group of organisms with shared genetic traits; not general vocabulary."
+  },
+  {
+    "id": "biotype-2",
+    "word": "Biotype",
+    "reason": "Specialized genetics sense for a distinguishing feature of an organism’s genotype; not general vocabulary."
+  },
+  {
+    "id": "bipedalism",
+    "word": "Bipedalism",
+    "reason": "Specialized biology and anthropology term for moving on two legs; little known outside those fields."
+  },
+  {
+    "id": "biphasic",
+    "word": "Biphasic",
+    "reason": "Technical adjective for a process or treatment with two phases; the reviewed example is narrowly medical and the word is little known outside specialist contexts."
+  },
+  {
+    "id": "bipod",
+    "word": "Bipod",
+    "reason": "Specialized term for a two-legged support, chiefly for equipment such as firearms or cameras; little known in general use."
+  },
+  {
+    "id": "bipolarity",
+    "word": "Bipolarity",
+    "reason": "Abstract and uncommon term for having two poles or sides; the reviewed political use is not general vocabulary."
+  },
+  {
+    "id": "birch-2",
+    "word": "Birch",
+    "reason": "Obsolete or historical verb for striking someone with a birch rod as punishment."
+  },
+  {
+    "id": "birdlime",
+    "word": "Birdlime",
+    "reason": "Historical bird-catching substance; the practice is obsolete and the term is little known."
+  },
+  {
+    "id": "birdlime-2",
+    "word": "Birdlime",
+    "reason": "Historical verb for applying birdlime to catch birds; the practice is obsolete and the term is little known."
+  },
+  {
+    "id": "birefringent",
+    "word": "Birefringent",
+    "reason": "Specialized optics term for a material that shows double refraction; little known outside physics and materials science."
+  },
+  {
+    "id": "bisector",
+    "word": "bisector",
+    "reason": "Mathematics term for a line or plane that divides an angle or line; specialist and little known outside geometry."
+  },
+  {
+    "id": "bisexuality-2",
+    "word": "Bisexuality",
+    "reason": "Technical biological sense for plants or organisms with male and female reproductive organs; not general vocabulary and refers to a biological trait rather than the common human orientation sense."
+  },
+  {
+    "id": "bishopric",
+    "word": "Bishopric",
+    "reason": "Rare ecclesiastical term for the area, office, or period associated with a bishop; the common equivalent for the area is “diocese”."
+  },
+  {
+    "id": "bishopric-2",
+    "word": "Bishopric",
+    "reason": "Rare ecclesiastical term for the office or rank of a bishop."
+  },
+  {
+    "id": "bishopric-3",
+    "word": "Bishopric",
+    "reason": "Rare ecclesiastical term for the period during which someone serves as a bishop."
+  },
+  {
+    "id": "bitonality",
+    "word": "Bitonality",
+    "reason": "Specialist music-theory term for using two musical keys at once; little known outside music theory."
+  },
+  {
+    "id": "bituminous",
+    "word": "bituminous",
+    "reason": "Technical adjective for a material that contains or resembles bitumen; little known outside construction, geology, and materials contexts."
+  },
+  {
+    "id": "bituminous-coal",
+    "word": "bituminous coal",
+    "reason": "Specialist name for a type of coal; little known outside geology, mining, and energy contexts."
+  },
+  {
+    "id": "bivalent",
+    "word": "Bivalent",
+    "reason": "Technical chemistry adjective for an element or ion with valence two; little known outside chemistry."
+  },
+  {
+    "id": "bivalent-2",
+    "word": "Bivalent",
+    "reason": "Technical genetics term for paired homologous chromosomes during cell division; little known outside genetics."
+  },
+  {
+    "id": "bivouac",
+    "word": "Bivouac",
+    "reason": "Term for a temporary camp used mainly by soldiers or mountain climbers; little known outside those specialized contexts."
+  },
+  {
+    "id": "bivouac-2",
+    "word": "Bivouac",
+    "reason": "Historical or specialist verb for staying in a temporary outdoor camp, used mainly in military or mountain-climbing contexts; little known in general use."
+  },
+  {
+    "id": "blackbuck",
+    "word": "blackbuck",
+    "reason": "Name of a particular Indian antelope; exclude animal species names under the editorial criteria."
+  },
+  {
+    "id": "blackjack-3",
+    "word": "Blackjack",
+    "reason": "US informal term for a short, heavy stick used as a weapon; this regional weapon sense is uncommon."
+  },
+  {
+    "id": "blackjack-4",
+    "word": "Blackjack",
+    "reason": "Verb sense for hitting someone with a blackjack, a regional and uncommon weapon-related use."
+  },
+  {
+    "id": "blackness-darkness",
+    "word": "Blackness",
+    "reason": "Duplicate sense of the common blackness entry: darkness or absence of light."
+  },
+  {
+    "id": "blackness-pigment",
+    "word": "Blackness",
+    "reason": "The pigment sense is unsupported: the dictionaries give blackness as the quality or state of being black or very dark, not a pigment."
+  },
+  {
+    "id": "blackthorn-2",
+    "word": "Blackthorn",
+    "reason": "Bastón hecho de madera de endrino; objeto específico poco conocido."
+  },
+  {
+    "id": "bladder-3",
+    "word": "Bladder",
+    "reason": "Uso técnico y poco común para una ampolla, quiste o vesícula llena de líquido."
+  },
+  {
+    "id": "bladder-4",
+    "word": "Bladder",
+    "reason": "Acepción botánica para una estructura sacular de ciertas plantas; especializada y fuera del vocabulario general."
+  },
+  {
+    "id": "blanching-2",
+    "word": "Blanching",
+    "reason": "Ficha duplicada: la pérdida repentina de color en la cara ya está cubierta por la ficha «blanching»."
+  },
+  {
+    "id": "bland-6",
+    "word": "bland",
+    "reason": "Palabra inglesa demasiado básica para el alcance editorial; ya consta en la lista de rechazos."
+  },
+  {
+    "id": "bland-gentle-and-not-irritating-or-stimulating",
+    "word": "bland",
+    "reason": "Acepción cotidiana de un adjetivo demasiado básico para el alcance editorial; la palabra ya consta en la lista de rechazos."
+  },
+  {
+    "id": "blasting-2",
+    "word": "Blasting",
+    "reason": "Definición y ejemplo corruptos que no describen ningún sentido válido de «blasting»."
+  },
+  {
+    "id": "blazon",
+    "word": "blazon",
+    "reason": "Acepción de heráldica para la descripción formal de un escudo; uso especializado y poco conocido."
+  },
+  {
+    "id": "blazon-2",
+    "word": "blazon",
+    "reason": "Sentido heráldico técnico para describir un escudo según sus reglas."
+  },
+  {
+    "id": "blazon-3",
+    "word": "blazon",
+    "reason": "Verbo poco frecuente para anunciar algo de forma llamativa; «proclaim» o «announce» son más comunes."
+  },
+  {
+    "id": "blazon-emblem",
+    "word": "Blazon",
+    "reason": "Nombre heráldico poco conocido para un escudo o emblema de armas."
+  },
+  {
+    "id": "blight",
+    "word": "Blight",
+    "reason": "Sentido especializado de fitopatología para una enfermedad que hace secarse a las plantas."
+  },
+  {
+    "id": "blockhouse",
+    "word": "Blockhouse",
+    "reason": "Nombre poco conocido de una construcción militar fortificada, en su mayoría histórica."
+  },
+  {
+    "id": "blonde",
+    "word": "blonde lace",
+    "reason": "Nombre poco conocido de un tipo específico de encaje francés de seda."
+  },
+  {
+    "id": "bloodhound-2",
+    "word": "Bloodhound",
+    "reason": "Sentido figurado sin respaldo suficiente en Collins; además, el sentido principal de esta palabra es el nombre de una raza de perro, excluido por el criterio editorial."
+  },
+  {
+    "id": "bloomers-2",
+    "word": "Bloomers",
+    "reason": "Prenda femenina anticuada o de uso histórico, ya fuera de uso general."
+  },
+  {
+    "id": "blossom",
+    "word": "blossom",
+    "reason": "Sentido botánico: nombra las flores de una planta; se excluye por el criterio editorial sobre plantas."
+  },
+  {
+    "id": "blossom-verb",
+    "word": "Blossom",
+    "reason": "Sentido botánico: producir flores; se excluye por el criterio editorial sobre plantas. Se conserva el sentido figurado en otra ficha."
+  },
+  {
+    "id": "ball-blow",
+    "word": "blow from a ball",
+    "reason": "Frase descriptiva para un golpe causado por una pelota, sin respaldo como entrada léxica independiente."
+  },
+  {
+    "id": "blow-with-a-buckler",
+    "word": "blow with a buckler",
+    "reason": "Frase descriptiva de un golpe con un escudo pequeño; concepto histórico y demasiado específico para una entrada de uso general."
+  },
+  {
+    "id": "blowgun",
+    "word": "blowgun",
+    "reason": "Collins la marca como voz estadounidense para «blowpipe»; se excluyen términos limitados a una región."
+  },
+  {
+    "id": "bluetooth",
+    "word": "Bluetooth",
+    "reason": "Nombre de una marca registrada de Bluetooth SIG, excluida por el criterio editorial sobre marcas."
+  },
+  {
+    "id": "bluetooth-2",
+    "word": "Bluetooth",
+    "reason": "Ficha duplicada de la marca Bluetooth, ya representada por el otro ID; se excluyen ambos sentidos por ser una marca."
+  },
+  {
+    "id": "boarder",
+    "word": "boarder",
+    "reason": "Acepción marcada como británica: estudiante que vive en un internado; no se usa con ese sentido de forma general."
+  },
+  {
+    "id": "boarder-2",
+    "word": "boarder",
+    "reason": "Acepción marcada como estadounidense para quien paga por alojamiento y comidas en una casa."
+  },
+  {
+    "id": "bock",
+    "word": "bock",
+    "reason": "La definición actual lo presenta como un vaso de cerveza; Collins recoge un tipo de cerveza y lo marca como uso estadounidense. La acepción disponible es inexacta y poco conocida."
+  },
+  {
+    "id": "boilermaker-drink",
+    "word": "boilermaker",
+    "reason": "Sentido coloquial estadounidense para una bebida de whisky con cerveza; es un uso regional."
+  },
+  {
+    "id": "boilermaking",
+    "word": "boilermaking",
+    "reason": "Término técnico de una actividad industrial muy especializada y poco conocida fuera del sector."
+  },
+  {
+    "id": "bolter",
+    "word": "bolter",
+    "reason": "Sentido animal poco común para un caballo que se escapa de repente."
+  },
+  {
+    "id": "bolter-sifter",
+    "word": "bolter",
+    "reason": "Nombre especializado de un aparato para tamizar harina u otros polvos, poco conocido fuera de la molienda."
+  },
+  {
+    "id": "bombardon",
+    "word": "bombardon",
+    "reason": "Nombre muy especializado de un instrumento de viento de registro bajo."
+  },
+  {
+    "id": "bombardon-bassoon",
+    "word": "bombardon",
+    "reason": "Sentido histórico y especializado para un tipo antiguo de fagot grave."
+  },
+  {
+    "id": "bombardon-organ",
+    "word": "bombardon",
+    "reason": "Término muy especializado de organería para un registro grave del órgano."
+  },
+  {
+    "id": "bombardone",
+    "word": "bombardon",
+    "reason": "Variante muy poco conocida del nombre de un instrumento de viento de registro bajo."
+  },
+  {
+    "id": "bonapartism",
+    "word": "Bonapartism",
+    "reason": "Doctrina política especializada cuyo nombre deriva de la familia Bonaparte; poco conocida fuera de historia y ciencia política."
+  },
+  {
+    "id": "bonapartism-2",
+    "word": "Bonapartism",
+    "reason": "Sentido especializado para el apoyo a la dinastía de Napoleón Bonaparte; poco conocido fuera de historia política."
+  },
+  {
+    "id": "bond-bail",
+    "word": "bond",
+    "reason": "Sentido legal asociado al sistema de fianza de Estados Unidos; uso específico de una jurisdicción."
+  },
+  {
+    "id": "bonded-customs",
+    "word": "bonded",
+    "reason": "Sentido de comercio exterior sobre mercancías almacenadas hasta pagar impuestos; demasiado específico para el vocabulario general."
+  },
+  {
+    "id": "bonded-material",
+    "word": "bonded",
+    "reason": "Sentido técnico de fabricación para materiales unidos por capas o fibras."
+  },
+  {
+    "id": "bonded-pair",
+    "word": "bonded",
+    "reason": "Uso especializado, especialmente en adopción de animales, para dos individuos estrechamente unidos."
+  },
+  {
+    "id": "bonesetter",
+    "word": "bonesetter",
+    "reason": "Nombre poco conocido de una persona que trata fracturas sin ser médico o cirujano; práctica tradicional especializada."
+  },
+  {
+    "id": "bonhomie",
+    "word": "bonhomie",
+    "reason": "Sustantivo formal y poco frecuente para la cordialidad o el buen humor."
+  },
+  {
+    "id": "boning-machine",
+    "word": "Boning machine",
+    "reason": "Nombre de una máquina especializada de la industria cárnica para retirar huesos."
+  },
+  {
+    "id": "bonnet-hood",
+    "word": "bonnet",
+    "reason": "Sentido automovilístico marcado como británico; en Estados Unidos se usa «hood»."
+  },
+  {
+    "id": "bonus-2",
+    "word": "Bonus",
+    "reason": "Definición incorrecta y redundante: el bono navideño es un pago extra, no un cargo que se cobra en Navidad."
+  },
+  {
+    "id": "bonus-3",
+    "word": "bonus",
+    "reason": "Duplicado de un sentido general de «bonus» que ya está recogido en otra ficha activa."
+  },
+  {
+    "id": "booby-2",
+    "word": "booby",
+    "reason": "Nombre de una especie o grupo de aves; se excluye el vocabulario de animales."
+  },
+  {
+    "id": "booster-electrical",
+    "word": "booster",
+    "reason": "Sentido técnico de electricidad, marcado como estadounidense, para un aparato que varía el voltaje de un circuito."
+  },
+  {
+    "id": "booster-radio",
+    "word": "booster",
+    "reason": "Sentido técnico de radio y televisión para un amplificador de señal entre la antena y el receptor."
+  },
+  {
+    "id": "booster-supporter",
+    "word": "booster",
+    "reason": "Sentido marcado como estadounidense para un partidario entusiasta de un equipo, institución o lugar."
+  },
+  {
+    "id": "bootie-marine",
+    "word": "bootie",
+    "reason": "Sentido británico coloquial restringido al nombre de un Royal Marine; es regional y de baja familiaridad."
+  },
+  {
+    "id": "bootstrap-attach",
+    "word": "bootstrap",
+    "reason": "Sentido de uso especializado para asociar o adjuntar una cosa a otra; poco familiar fuera de contextos técnicos."
+  },
+  {
+    "id": "bootstrap-boot-loop",
+    "word": "bootstrap",
+    "reason": "Nombre poco conocido para la presilla de una bota que ayuda a ponérsela; se prefiere «boot loop» o «pull tab»."
+  },
+  {
+    "id": "bootstrap-buyout",
+    "word": "bootstrap",
+    "reason": "Sentido financiero especializado para una oferta de compra del control de una empresa."
+  },
+  {
+    "id": "bootstrap-computing",
+    "word": "bootstrap",
+    "reason": "Sentido técnico de informática para el proceso de carga inicial de un ordenador."
+  },
+  {
+    "id": "bootstrap-electronics",
+    "word": "bootstrap",
+    "reason": "Sentido especializado de electrónica para un amplificador autoaccionado o autosuficiente."
+  },
+  {
+    "id": "borborygmus",
+    "word": "borborygmus",
+    "reason": "Término fisiológico raro y poco conocido para el ruido de gas en los intestinos."
+  },
+  {
+    "id": "bordure",
+    "word": "bordure",
+    "reason": "Término especializado de heráldica para el borde decorado de un escudo."
+  },
+  {
+    "id": "bore",
+    "word": "bore",
+    "reason": "Sentido poco conocido y específico de ríos y mareas para una gran ola que remonta un estuario."
+  },
+  {
+    "id": "bore-2",
+    "word": "Bore",
+    "reason": "Sentido técnico para el diámetro interior de un tubo o cilindro."
+  },
+  {
+    "id": "bore-5",
+    "word": "bore",
+    "reason": "Sentido poco conocido y restringido a carreras de caballos o atletismo para apartar a competidores empujándolos."
+  },
+  {
+    "id": "boric",
+    "word": "boric",
+    "reason": "Adjetivo químico poco familiar para algo que contiene boro."
+  },
+  {
+    "id": "boride",
+    "word": "boride",
+    "reason": "Nombre especializado de química para un compuesto de boro y otro elemento."
+  },
+  {
+    "id": "boring",
+    "word": "boring",
+    "reason": "Sentido técnico de fabricación para el proceso de ensanchar un orificio perforado."
+  },
+  {
+    "id": "boring-chips",
+    "word": "boring",
+    "reason": "Término especializado de fabricación para los fragmentos que produce el taladrado."
+  },
+  {
+    "id": "boring-hole",
+    "word": "boring",
+    "reason": "Sentido técnico para el orificio producido o ensanchado al taladrar."
+  },
+  {
+    "id": "boring-sample",
+    "word": "boring",
+    "reason": "Término geológico especializado para una muestra de estratos obtenida mediante perforación."
+  },
+  {
+    "id": "boring-machine",
+    "word": "boring machine",
+    "reason": "Nombre especializado de ingeniería para una máquina que perfora o ensancha orificios y túneles."
+  },
+  {
+    "id": "borrow-golf",
+    "word": "borrow",
+    "reason": "Sentido propio del golf para corregir la trayectoria de un golpe según la inclinación del terreno."
+  },
+  {
+    "id": "borrow-material",
+    "word": "borrow",
+    "reason": "Término especializado de obra para el material extraído de un hoyo de préstamo y usado como relleno."
+  },
+  {
+    "id": "boss-2",
+    "word": "boss",
+    "reason": "Sentido de jerga británica para «excelente» o «muy bueno», poco familiar fuera de esa variedad regional."
+  },
+  {
+    "id": "bot",
+    "word": "bot",
+    "reason": "Nombre de una larva que vive dentro del cuerpo de un animal; se excluye el vocabulario de animales."
+  },
+  {
+    "id": "botanical-plural",
+    "word": "botanicals",
+    "reason": "Sentido de uso especializado para medicamentos o drogas preparados a partir de plantas."
+  },
+  {
+    "id": "botanize",
+    "word": "botanize",
+    "reason": "Verbo poco familiar para recolectar o estudiar plantas; no aporta una acepción general necesaria."
+  },
+  {
+    "id": "botanize-area",
+    "word": "botanize",
+    "reason": "Sentido poco usado y especializado para explorar y estudiar las plantas de una zona."
   }
 ]

@@ -12,3 +12,4 @@ DICCIONARIOS.en = [{"id":"rectify","word":"Rectify","image":{"id":28189,"alt":"A
 (()=>{const e=DICCIONARIOS.en.find(x=>x.id==="delicious");if(e)e.synonyms=["tasty","savory","delectable","delightful"];})();
 
 ;(()=>{const e=DICCIONARIOS.en.find(x=>x.id==="summary");if(!e)throw Error("missing summary entry");e.translation={...(e.translation||{}),es:"resumen"};})();
+

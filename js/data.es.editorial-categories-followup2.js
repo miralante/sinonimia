@@ -322,8 +322,8 @@
 {const i=d.findIndex(q=>q.id==="acechar");if(i<0)throw Error("Missing entry acechar");d[i]["exampleSynonym"].text="El gato suele aguardar oculto para atrapar a los pájaros del jardín.";}
 {const i=d.findIndex(q=>q.id==="agredir");if(i<0)throw Error("Missing entry agredir");d[i]["example"].text="No debes agredir a nadie durante una discusión.";}
 {const i=d.findIndex(q=>q.id==="agredir");if(i<0)throw Error("Missing entry agredir");d[i]["exampleSynonym"].text="No debes atacar a nadie durante una discusión.";}
-{const i=d.findIndex(q=>q.id==="alevosia");if(i<0)throw Error("Missing entry alevosia");d[i]["example"].text="El juez investigó si el acusado actuó con alevosía.";}
-{const i=d.findIndex(q=>q.id==="alevosia");if(i<0)throw Error("Missing entry alevosia");d[i]["exampleSynonym"].text="El juez vio una actuación que asegura la indefensión en ese ataque.";}
+{const i=d.findIndex(q=>q.id==="alevosia");if(i<0)throw Error("Missing entry alevosia");d[i]["example"].text="El ataque por sorpresa se investigó como alevosía.";}
+{const i=d.findIndex(q=>q.id==="alevosia");if(i<0)throw Error("Missing entry alevosia");d[i]["exampleSynonym"].text="El ataque a traición dejó a la víctima sin defensa.";}
 {const i=d.findIndex(q=>q.id==="amortizar");if(i<0)throw Error("Missing entry amortizar");d[i]["example"].text="La empresa logró amortizar el préstamo en cinco años.";}
 {const i=d.findIndex(q=>q.id==="amortizar");if(i<0)throw Error("Missing entry amortizar");d[i]["exampleSynonym"].text="La empresa empezó a reembolsar gradualmente una deuda bancaria.";}
 {const i=d.findIndex(q=>q.id==="anemico");if(i<0)throw Error("Missing entry anemico");d[i]["exampleSynonym"].text="El paciente quedó débil y con anemia después de la operación.";}
@@ -484,7 +484,7 @@
 {const i=d.findIndex(q=>q.id==="acechar");if(i<0)throw Error("Missing entry acechar");d[i]["exampleSynonym"].word="aguardar oculto";d[i]["exampleSynonym"].text="El gato suele aguardar oculto para atrapar a los pájaros del jardín.";}
 {const i=d.findIndex(q=>q.id==="agredir");if(i<0)throw Error("Missing entry agredir");d[i]["example"].word="agredir";d[i]["example"].text="No debes agredir a nadie durante una discusión.";}
 {const i=d.findIndex(q=>q.id==="agredir");if(i<0)throw Error("Missing entry agredir");d[i]["exampleSynonym"].word="atacar";d[i]["exampleSynonym"].text="No debes atacar a nadie durante una discusión.";}
-{const i=d.findIndex(q=>q.id==="alevosia");if(i<0)throw Error("Missing entry alevosia");d[i]["exampleSynonym"].word="actuación que asegura la indefensión";d[i]["exampleSynonym"].text="El juez vio una actuación que asegura la indefensión en ese ataque.";}
+{const i=d.findIndex(q=>q.id==="alevosia");if(i<0)throw Error("Missing entry alevosia");d[i]["exampleSynonym"].word="actuación que asegura la indefensión";d[i]["exampleSynonym"].text="El ataque a traición dejó a la víctima sin defensa.";}
 
 // v5071 source fixes: A132 active runtime examples
 {const i=d.findIndex(q=>q.id==="amortizar");if(i<0)throw Error("Missing entry amortizar");d[i]["exampleSynonym"].word="reembolsar gradualmente una deuda";d[i]["exampleSynonym"].text="La empresa empezó a reembolsar gradualmente una deuda bancaria.";}

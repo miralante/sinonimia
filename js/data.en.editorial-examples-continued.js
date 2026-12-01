@@ -206,8 +206,8 @@ split("en","flake-4",[{"id":"flake-noun-piece","word":"flake","definition":"A sm
     exampleSynonym:{word:"amante de los placeres",text:"El amante de los placeres disfrutó de una buena comida con sus amigos."}
   });
   set(es,"round2419-enzurronar-enclose",{
-    example:{word:"enzurronar",text:"La familia quiso enzurronar la manta dentro del zurrón."},
-    exampleSynonym:{word:"encerrar",text:"La familia quiso encerrar la manta dentro del zurrón."}
+    example:{word:"enzurronó",text:"Antes de salir, la familia enzurronó la manta en una bolsa."},
+    exampleSynonym:{word:"guardar en una bolsa",text:"Antes de salir, la familia guardó la manta en una bolsa."}
   });
 
   set(en,"round2421-lineament-characteristic",{

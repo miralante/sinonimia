@@ -24882,8 +24882,7 @@
     "set": {
       "definition": "Having astigmatism, an eye problem that can blur vision.",
       "synonyms": [
-        "person with astigmatism",
-        "short-sighted"
+        "person with astigmatism"
       ],
       "example": {
         "word": "astigmatic",
@@ -25735,18 +25734,19 @@
       "translation"
     ],
     "set": {
-      "definition": "Track-and-field sports such as running and jumping, mainly in British English.",
+      "definition": "Physical sports or exercise; in British English, especially track-and-field events such as running and jumping.",
       "synonyms": [
         "track and field",
-        "track events"
+        "track events",
+        "physical sports"
       ],
       "example": {
         "word": "athletics",
-        "text": "She competes in athletics at university."
+        "text": "She took part in athletics at school."
       },
       "exampleSynonym": {
         "word": "track and field",
-        "text": "She competes in track and field at university."
+        "text": "She took part in track and field at school."
       },
       "situacion": "deportes"
     }
@@ -26515,11 +26515,9 @@
   {
     "entry": "attacker",
     "remove": [],
-    "unset": [
-      "translation"
-    ],
+    "unset": [],
     "set": {
-      "definition": "A person who attacks someone or something.",
+      "definition": "A person or group that attacks someone or something, physically or with harsh criticism.",
       "synonyms": [
         "assailant",
         "aggressor"
@@ -26671,29 +26669,6 @@
         "text": "The parking assistant showed us where to leave the car."
       },
       "situacion": "trabajo"
-    }
-  },
-  {
-    "entry": "attendant-2",
-    "remove": [],
-    "unset": [
-      "translation"
-    ],
-    "set": {
-      "definition": "Someone who looks after a child when their parents are away.",
-      "synonyms": [
-        "child minder",
-        "caregiver"
-      ],
-      "example": {
-        "word": "attendant",
-        "text": "The attendant cared for the child while her parents worked."
-      },
-      "exampleSynonym": {
-        "word": "child minder",
-        "text": "The child minder cared for the child while her parents worked."
-      },
-      "situacion": "vida-diaria"
     }
   },
   {
@@ -39616,18 +39591,18 @@
     "entry": "biorhythm",
     "remove": [],
     "set": {
-      "definition": "A theory that a person’s energy and mood change in regular cycles.",
+      "definition": "A regular pattern in a living body’s processes, such as sleeping and waking.",
       "synonyms": [
-        "biological cycle theory",
-        "body rhythm theory"
+        "body rhythm",
+        "biological cycle"
       ],
       "example": {
         "word": "biorhythm",
-        "text": "The app showed a biorhythm chart for the week."
+        "text": "Night work can change a person’s biorhythm of sleeping and waking."
       },
       "exampleSynonym": {
-        "word": "biological cycle theory",
-        "text": "The app showed a biological cycle theory chart for the week."
+        "word": "body rhythm",
+        "text": "Night work can change a person’s body rhythm of sleeping and waking."
       },
       "situacion": "conocimiento"
     }
@@ -39676,18 +39651,18 @@
     "entry": "biotechnology",
     "remove": [],
     "set": {
-      "definition": "Using living things to make useful products or solve problems.",
+      "definition": "Using living cells or organisms to make useful products or solve problems.",
       "synonyms": [
-        "use of living things in technology",
-        "applied biology"
+        "using living cells to make useful products",
+        "using living organisms in technology"
       ],
       "example": {
         "word": "biotechnology",
-        "text": "Biotechnology helped make a new vaccine."
+        "text": "Biotechnology helped researchers develop a new vaccine."
       },
       "exampleSynonym": {
-        "word": "use of living things in technology",
-        "text": "The use of living things in technology helped make a new vaccine."
+        "word": "using living cells to make useful products",
+        "text": "Using living cells to make useful products helped researchers develop a new vaccine."
       },
       "situacion": "conocimiento"
     }
@@ -39736,18 +39711,18 @@
     "entry": "bipartite",
     "remove": [],
     "set": {
-      "definition": "Divided into two parts or made up of two groups.",
+      "definition": "Divided into two parts or consisting of two parts.",
       "synonyms": [
         "two-part",
         "divided in two"
       ],
       "example": {
         "word": "bipartite",
-        "text": "The bipartite agreement named both groups."
+        "text": "The report described a bipartite system with two connected sections."
       },
       "exampleSynonym": {
         "word": "two-part",
-        "text": "The two-part agreement named both groups."
+        "text": "The report described a two-part system with two connected sections."
       },
       "situacion": "conocimiento"
     }
@@ -40117,18 +40092,18 @@
     "entry": "bisulfite",
     "remove": [],
     "set": {
-      "definition": "A chemical salt that contains the HSO3 group.",
+      "definition": "A salt containing the hydrogen sulfite ion, used in some foods and drinks as a preservative.",
       "synonyms": [
         "hydrogen sulfite",
-        "acid sulfite"
+        "food preservative salt"
       ],
       "example": {
         "word": "bisulfite",
-        "text": "The label listed sodium bisulfite."
+        "text": "The wine label lists sodium bisulfite as a preservative."
       },
       "exampleSynonym": {
         "word": "hydrogen sulfite",
-        "text": "The label listed sodium hydrogen sulfite."
+        "text": "The wine label lists sodium hydrogen sulfite as a preservative."
       },
       "situacion": "conocimiento"
     }
@@ -40187,18 +40162,18 @@
     "entry": "bitters",
     "remove": [],
     "set": {
-      "definition": "A liquid flavored with bitter herbs, used in drinks or as tonic.",
+      "definition": "A bitter liquid added in small amounts to drinks for flavour.",
       "synonyms": [
-        "herbal bitters",
-        "bitter herbal drink"
+        "cocktail bitters",
+        "bitter drink flavouring"
       ],
       "example": {
         "word": "bitters",
-        "text": "She added bitters to the drink."
+        "text": "She added a few drops of bitters to the drink."
       },
       "exampleSynonym": {
-        "word": "herbal bitters",
-        "text": "The bartender added herbal bitters to the cocktail."
+        "word": "cocktail bitters",
+        "text": "She added a few drops of cocktail bitters to the drink."
       },
       "situacion": "vida-diaria"
     }
@@ -40377,7 +40352,7 @@
     "entry": "blacken-2",
     "remove": [],
     "set": {
-      "definition": "To damage someone’s good name by making false claims.",
+      "definition": "To harm someone’s reputation by saying or writing negative things about them.",
       "synonyms": [
         "discredit",
         "smear"
@@ -40388,7 +40363,7 @@
       },
       "exampleSynonym": {
         "word": "discredit",
-        "text": "They tried to discredit her name with lies."
+        "text": "They tried to discredit her with false claims."
       },
       "situacion": "legal"
     }
@@ -40497,14 +40472,14 @@
     "entry": "blackness-4",
     "remove": [],
     "set": {
-      "definition": "The identity, culture, and lived experience of Black people.",
+      "definition": "The state or quality of being Black; often used in discussions of Black identity and culture.",
       "synonyms": [
         "Black identity",
         "Black culture"
       ],
       "example": {
-        "word": "blackness",
-        "text": "The essay explores blackness in Caribbean poetry."
+        "word": "Blackness",
+        "text": "The essay explores Blackness in Caribbean poetry."
       },
       "exampleSynonym": {
         "word": "Black identity",
@@ -40668,7 +40643,8 @@
       "definition": "Briefly boiling food, or suddenly becoming pale.",
       "synonyms": [
         "scalding",
-        "turning pale"
+        "turning pale",
+        "paling"
       ],
       "example": {
         "word": "blanching",
@@ -70393,12 +70369,13 @@
   },
   {
     "entry": "denigrate",
-    "remove": [],
+    "remove": [
+      "belittle"
+    ],
     "set": {
       "definition": "Criticize someone unfairly to damage their reputation.",
       "synonyms": [
         "disparage",
-        "belittle",
         "defame"
       ],
       "example": {
@@ -74368,8 +74345,7 @@
     "set": {
       "definition": "To make someone or something seem less valuable or important.",
       "synonyms": [
-        "demean",
-        "belittle"
+        "demean"
       ],
       "example": {
         "word": "devalue",
@@ -77834,8 +77810,7 @@
       "word": "diocese",
       "definition": "A church area led by one bishop.",
       "synonyms": [
-        "church area",
-        "bishopric"
+        "church area"
       ],
       "image": {
         "id": 3118,
@@ -86287,9 +86262,7 @@
     "set": {
       "word": "Divalent",
       "definition": "Describes an atom or ion that can form two chemical bonds.",
-      "synonyms": [
-        "bivalent"
-      ],
+      "synonyms": [],
       "image": {
         "id": 2450,
         "alt": "An atom forms two chemical bonds."
@@ -86299,8 +86272,8 @@
         "text": "The divalent ion formed two bonds."
       },
       "exampleSynonym": {
-        "word": "bivalent",
-        "text": "The bivalent ion formed two bonds."
+        "word": "divalent",
+        "text": "The divalent ion formed two bonds."
       },
       "situacion": "conocimiento"
     }
@@ -104246,7 +104219,6 @@
       "word": "electrobiological",
       "definition": "Related to electrical activity in living organisms.",
       "synonyms": [
-        "bioelectric",
         "electrobiology-related"
       ],
       "image": {
@@ -195749,20 +195721,17 @@
     "entry": "ingenious",
     "remove": [],
     "set": {
-      "definition": "Very clever and involving new ideas, methods, or equipment.",
+      "definition": "An ingenious person finds new ways to solve problems.",
       "synonyms": [
-        "clever",
-        "creative",
-        "original",
-        "inventive"
+        "creative"
       ],
       "example": {
         "word": "ingenious",
-        "text": "The idea is ingenious."
+        "text": "The ingenious mechanic fixed the bike with a simple part."
       },
       "exampleSynonym": {
-        "word": "clever",
-        "text": "The idea is clever."
+        "word": "creative",
+        "text": "The creative mechanic fixed the bike with a simple part."
       }
     }
   },
@@ -197773,7 +197742,6 @@
       "definition": "Having little or no flavor.",
       "synonyms": [
         "tasteless",
-        "bland",
         "dull"
       ],
       "example": {
@@ -226913,7 +226881,9 @@
   },
   {
     "entry": "rhapsode",
-    "remove": [],
+    "remove": [
+      "bard"
+    ],
     "set": {
       "example": {
         "word": "rhapsode",
@@ -230025,8 +229995,7 @@
     "remove": [],
     "set": {
       "synonyms": [
-        "house troops",
-        "billet"
+        "house troops"
       ]
     }
   },
@@ -269134,7 +269103,6 @@
     "set": {
       "synonyms": [
         "hand axe",
-        "biface",
         "prehistoric stone axe"
       ],
       "definition": "A prehistoric stone tool shaped or flaked on both faces and held in the hand."
@@ -270262,5 +270230,230 @@
     "remove": [
       "ask"
     ]
+  },
+  {
+    "entry": "cosmonautics",
+    "remove": [
+      "astronautics"
+    ]
+  },
+  {
+    "entry": "sport",
+    "remove": [
+      "athletics"
+    ]
+  },
+  {
+    "entry": "sports",
+    "remove": [
+      "athletics"
+    ]
+  },
+  {
+    "entry": "attachment-2",
+    "remove": [],
+    "set": {
+      "definition": "An extra item attached to or included with something larger.",
+      "synonyms": [
+        "extra item",
+        "addition",
+        "enclosure"
+      ],
+      "example": {
+        "word": "attachment",
+        "text": "The report included an attachment with the updated figures."
+      },
+      "exampleSynonym": {
+        "word": "extra item",
+        "text": "The report included an extra item with the updated figures."
+      }
+    }
+  },
+  {
+    "entry": "minstrel",
+    "remove": [
+      "bard"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "round2393-learned-legal-title",
+    "remove": [
+      "barrister"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "sordidness",
+    "remove": [
+      "baseness"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "battery saver",
+    "remove": [],
+    "set": {
+      "synonyms": [
+        "power-saving mode",
+        "battery-saving mode"
+      ]
+    }
+  },
+  {
+    "entry": "combative",
+    "remove": [
+      "bellicose"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "cocked-hat",
+    "remove": [
+      "bicorn"
+    ],
+    "set": {
+      "synonyms": [
+        "tricorne",
+        "tricorn"
+      ],
+      "exampleSynonym": {
+        "word": "tricorne",
+        "text": "The portrait shows the naval officer wearing a tricorne."
+      }
+    }
+  },
+  {
+    "entry": "big-wheel",
+    "remove": [],
+    "set": {
+      "definition": "An important or influential person, especially in an organization.",
+      "synonyms": [
+        "big shot",
+        "big cheese",
+        "important person",
+        "influential person"
+      ],
+      "example": {
+        "word": "big wheel",
+        "text": "She became a big wheel in the company."
+      },
+      "exampleSynonym": {
+        "word": "big shot",
+        "text": "She became a big shot in the company."
+      }
+    }
+  },
+  {
+    "entry": "baton-4",
+    "remove": [
+      "billy",
+      "billy club",
+      "billystick",
+      "nightstick"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "bipartite-2",
+    "remove": [],
+    "set": {
+      "definition": "Involving two separate parties or groups.",
+      "synonyms": [
+        "involving two parties",
+        "shared by two groups"
+      ],
+      "example": {
+        "word": "bipartite",
+        "text": "The bipartite agreement was signed by the two unions."
+      },
+      "exampleSynonym": {
+        "word": "involving two parties",
+        "text": "The agreement involving two parties was signed by the two unions."
+      }
+    }
+  },
+  {
+    "entry": "bipolar-2",
+    "remove": [],
+    "set": {
+      "definition": "Related to bipolar disorder, a mental health condition that affects a person’s mood and energy.",
+      "synonyms": [
+        "related to bipolar disorder",
+        "about bipolar disorder"
+      ],
+      "example": {
+        "word": "bipolar",
+        "text": "The clinic offers support for people with bipolar disorder."
+      },
+      "exampleSynonym": {
+        "word": "related to bipolar disorder",
+        "text": "The clinic offers support for people with a condition related to bipolar disorder."
+      }
+    }
+  },
+  {
+    "entry": "bipolar-3",
+    "remove": [],
+    "set": {
+      "definition": "Bipolar disorder, a mental health condition that affects a person’s mood and energy.",
+      "synonyms": [
+        "bipolar disorder",
+        "condition affecting mood and energy"
+      ],
+      "example": {
+        "word": "bipolar",
+        "text": "The article explains how bipolar disorder can affect daily life."
+      },
+      "exampleSynonym": {
+        "word": "bipolar disorder",
+        "text": "The article explains how bipolar disorder can affect daily life."
+      }
+    }
+  },
+  {
+    "entry": "bisect-2",
+    "remove": [],
+    "set": {
+      "definition": "To divide an area or line by running through it from one side to another.",
+      "synonyms": [
+        "run through and divide",
+        "divide by crossing through"
+      ],
+      "example": {
+        "word": "bisect",
+        "text": "The main road bisects the town from end to end."
+      },
+      "exampleSynonym": {
+        "word": "run through and divide",
+        "text": "The main road runs through and divides the town from end to end."
+      }
+    }
+  },
+  {
+    "entry": "soft-coal",
+    "remove": [],
+    "set": {
+      "definition": "A soft, black type of coal that burns with a smoky flame.",
+      "synonyms": [
+        "dark, smoky coal"
+      ],
+      "example": {
+        "word": "soft coal",
+        "text": "The furnace was designed to burn soft coal rather than anthracite."
+      },
+      "exampleSynonym": {
+        "word": "dark, smoky coal",
+        "text": "The furnace was designed to burn dark, smoky coal rather than anthracite."
+      }
+    }
+  },
+  {
+    "entry": "blue-eyed",
+    "remove": [],
+    "set": {
+      "definition": "Having blue eyes.",
+      "synonyms": []
+    }
   }
 ]

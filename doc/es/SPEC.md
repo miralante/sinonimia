@@ -390,19 +390,22 @@ entiende. El proceso recomendado es:
 6. **Redactar la entrada completa** (`definicion`, `sinonimos`, `ejemplo` y
    `ejemploSinonimo`) en el idioma elegido y siguiendo la sección de lectura
    fácil.
-7. **Buscar el pictograma** con `node scripts/search-pictogram.js
-   "<término>" <idioma>`. Primero se intenta OpenSymbols si existe
-   `OPENSYMBOLS_SECRET`; si no, o si falla, se usa automáticamente ARASAAC.
-   Revisar siempre los candidatos y comprobar antes si el concepto ya usa una
-   imagen de `img/`.
+7. **Buscar primero el pictograma en OpenSymbols** con `node
+   scripts/search-pictogram.js "<término>" <idioma>`. Configura
+   `OPENSYMBOLS_SECRET` o `OPENSYMBOLS_TOKEN` para que el buscador lo consulte;
+   no guardes esas credenciales en el repositorio. Usa ARASAAC como alternativa
+   solo si OpenSymbols no tiene una imagen adecuada o no está disponible.
+   Revisa siempre los candidatos y sus licencias, y comprueba antes si el
+   concepto ya usa una imagen de `img/`.
 8. **Usar un respaldo de categoría** solo después de comprobar que la palabra,
    sus sinónimos y términos cercanos no tienen un pictograma adecuado. La
    tabla canónica está en `scripts/category-pictogram-defaults.js`.
 9. **Validar** con `node scripts/check.js`.
 
-Un resultado de búsqueda no descarga ni selecciona nada automáticamente. Si
-se incorpora una imagen que no sea de ARASAAC, hay que revisar su licencia y
-actualizar los créditos de `footerCreditsHtml` en el mismo cambio.
+Un resultado de búsqueda no descarga ni selecciona nada automáticamente. Hay
+que revisar la licencia de la imagen elegida y actualizar los créditos de
+`footerCreditsHtml` en el mismo cambio si se incorpora una imagen de un banco
+distinto de ARASAAC.
 
 ## 8. Mantenimiento y fuentes
 

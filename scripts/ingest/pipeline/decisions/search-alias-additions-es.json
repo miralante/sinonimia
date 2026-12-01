@@ -68,24 +68,6 @@
     }
   },
   {
-    "entry": "opositor",
-    "add": [
-      "antagonista"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Multilingual Central Repository (OMW 1.4)",
-      "synsets": [
-        "09773245-n"
-      ],
-      "matchedExistingSynonyms": [
-        "adversario",
-        "oponente"
-      ],
-      "glosses": []
-    }
-  },
-  {
     "entry": "edicto-mandato",
     "add": [
       "auto"
@@ -98,23 +80,6 @@
       ],
       "matchedExistingSynonyms": [
         "decreto"
-      ],
-      "glosses": []
-    }
-  },
-  {
-    "entry": "tirania",
-    "add": [
-      "Autoritarismo"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Multilingual Central Repository (OMW 1.4)",
-      "synsets": [
-        "08440630-n"
-      ],
-      "matchedExistingSynonyms": [
-        "dictadura"
       ],
       "glosses": []
     }
@@ -295,24 +260,6 @@
     }
   },
   {
-    "entry": "abolengo",
-    "add": [
-      "casta"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Multilingual Central Repository (OMW 1.4)",
-      "synsets": [
-        "08101937-n"
-      ],
-      "matchedExistingSynonyms": [
-        "estirpe",
-        "linaje"
-      ],
-      "glosses": []
-    }
-  },
-  {
     "entry": "guijarro",
     "add": [
       "china"
@@ -436,23 +383,6 @@
     }
   },
   {
-    "entry": "escasez",
-    "add": [
-      "Deficiencia"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Multilingual Central Repository (OMW 1.4)",
-      "synsets": [
-        "14449405-n"
-      ],
-      "matchedExistingSynonyms": [
-        "carencia"
-      ],
-      "glosses": []
-    }
-  },
-  {
     "entry": "ruina",
     "add": [
       "desolación"
@@ -533,23 +463,6 @@
       ],
       "matchedExistingSynonyms": [
         "invencion"
-      ],
-      "glosses": []
-    }
-  },
-  {
-    "entry": "embrujo-fascinacion",
-    "add": [
-      "encantamiento"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Multilingual Central Repository (OMW 1.4)",
-      "synsets": [
-        "05979454-n"
-      ],
-      "matchedExistingSynonyms": [
-        "encanto"
       ],
       "glosses": []
     }
@@ -746,25 +659,6 @@
     }
   },
   {
-    "entry": "asentaderas",
-    "add": [
-      "grupa"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Multilingual Central Repository (OMW 1.4)",
-      "synsets": [
-        "05559256-n"
-      ],
-      "matchedExistingSynonyms": [
-        "nalgas",
-        "posaderas",
-        "trasero"
-      ],
-      "glosses": []
-    }
-  },
-  {
     "entry": "viso-forro-vestido",
     "add": [
       "guardainfante"
@@ -847,23 +741,6 @@
       "matchedExistingSynonyms": [
         "hedor",
         "tufo"
-      ],
-      "glosses": []
-    }
-  },
-  {
-    "entry": "bobalicon",
-    "add": [
-      "idiota"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Multilingual Central Repository (OMW 1.4)",
-      "synsets": [
-        "10557404-n"
-      ],
-      "matchedExistingSynonyms": [
-        "tonto"
       ],
       "glosses": []
     }
@@ -1200,23 +1077,6 @@
     }
   },
   {
-    "entry": "predica",
-    "add": [
-      "predicación"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Multilingual Central Repository (OMW 1.4)",
-      "synsets": [
-        "06712325-n"
-      ],
-      "matchedExistingSynonyms": [
-        "sermon"
-      ],
-      "glosses": []
-    }
-  },
-  {
     "entry": "presidir",
     "add": [
       "presidente"
@@ -1246,23 +1106,6 @@
       ],
       "matchedExistingSynonyms": [
         "cosquilleo"
-      ],
-      "glosses": []
-    }
-  },
-  {
-    "entry": "pugil",
-    "add": [
-      "pugilista"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Multilingual Central Repository (OMW 1.4)",
-      "synsets": [
-        "09870208-n"
-      ],
-      "matchedExistingSynonyms": [
-        "boxeador"
       ],
       "glosses": []
     }
@@ -1421,24 +1264,6 @@
     }
   },
   {
-    "entry": "abolengo",
-    "add": [
-      "Sangre"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Multilingual Central Repository (OMW 1.4)",
-      "synsets": [
-        "08101937-n"
-      ],
-      "matchedExistingSynonyms": [
-        "estirpe",
-        "linaje"
-      ],
-      "glosses": []
-    }
-  },
-  {
     "entry": "podre",
     "add": [
       "secreción"
@@ -1591,23 +1416,6 @@
       ],
       "matchedExistingSynonyms": [
         "enorme"
-      ],
-      "glosses": []
-    }
-  },
-  {
-    "entry": "bigardia",
-    "add": [
-      "vituperio"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Multilingual Central Repository (OMW 1.4)",
-      "synsets": [
-        "01222859-n"
-      ],
-      "matchedExistingSynonyms": [
-        "burla"
       ],
       "glosses": []
     }

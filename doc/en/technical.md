@@ -458,20 +458,20 @@ checks the shape (object keyed by language code, values are strings or
 arrays of strings) and that every referenced id exists in the target
 language's dictionary.
 
-## Pictograms: ARASAAC (+ OpenSymbols for search)
+## Pictograms: OpenSymbols-first, with per-bank credits
 
-Every entry's `imagen.id` is a pictogram id, and today every image in
-`img/` comes from **[ARASAAC](https://arasaac.org)** (Aragonese Portal for
-Augmentative and Alternative Communication), a public pictogram bank
-maintained by the Government of Aragón, authored by Sergio Palao. Sinonimia
-downloads and serves these images locally at `img/<arasaac-id>.png` (not
-hotlinked). Two dictionary entries — in the same language or across
-languages — can point at the same `imagen.id` and share one file, since
-ARASAAC's drawings are language-neutral concepts, not localized text.
+Every entry's `imagen.id` is a numeric pictogram id. Images are stored and
+served locally as `img/<id>.png` (not hotlinked). Most current pictograms
+come from **[ARASAAC](https://arasaac.org)**, the public bank maintained by
+the Government of Aragón and authored by Sergio Palao. A search result from
+OpenSymbols can also come from another bank, such as The Noun Project or
+Twemoji. Two entries in the same or different languages can share an
+`imagen.id` when they use the same concept image.
 
 ARASAAC's license (CC BY-NC-SA) requires attribution and forbids commercial
-use without ARASAAC's permission; the attribution lives in the page footer
-(`js/i18n.js`'s `footerCreditsHtml` key) and must stay intact.
+use without ARASAAC's permission. Other banks have their own terms. Keep the
+bank, author, and license details for each selected image in the page footer
+(`footerCreditsHtml` in `js/strings.es.js` and `js/strings.en.js`).
 
 **Finding a pictogram**: run `node scripts/search-pictogram.js "<term>" es`.
 It tries **[OpenSymbols](https://www.opensymbols.org)** first — an
@@ -509,13 +509,11 @@ node scripts/search-pictogram.js "corregir un error" es
 Either path only lists candidates (bank, license, author, image URL) for a
 human to review; nothing is downloaded or picked automatically.
 
-**Multi-license caveat**: unlike the ARASAAC-only fallback, an OpenSymbols
-result can come from a bank with a *different* license (e.g. Sclera is
-CC BY-NC, Mulberry is CC BY-SA — check each result's `license`/`author`
-fields). The footer's `footerCreditsHtml` currently only credits ARASAAC; the
-moment a non-ARASAAC image is actually added to `img/`, that key needs to
-grow a credit line for the new bank too. Don't add a non-ARASAAC image
-without updating it in the same change.
+**Multi-license caveat**: an OpenSymbols result can come from a bank with a
+different license (e.g. Sclera is CC BY-NC, Mulberry is CC BY-SA — check each
+result's `license` and `author` fields). Keep the footer credits accurate as
+images are added. Don't add an image without recording its bank, author, and
+license in the same change.
 
 Whichever path finds it, check `img/` first — the concept you need might
 already be there.

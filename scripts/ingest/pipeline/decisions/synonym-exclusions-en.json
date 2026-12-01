@@ -8258,5 +8258,1100 @@
     "entry": "round3527-aspirant-adjective",
     "candidate": "wannabee",
     "reason": "This adjective sense has no separate entry; the spelling variant is already searchable under the active noun entry Aspirant."
+  },
+  {
+    "entry": "denigrate",
+    "candidate": "belittle",
+    "reason": "«Belittle» se excluyó por tener una definición incompleta; se retira también como ruta de sinónimo."
+  },
+  {
+    "entry": "devalue-2",
+    "candidate": "belittle",
+    "reason": "«Belittle» se excluyó por tener una definición incompleta; se retira también como ruta de sinónimo."
+  },
+  {
+    "entry": "combative",
+    "candidate": "bellicose",
+    "reason": "«Bellicose» se excluyó por ser un adjetivo literario y poco habitual; se conserva «combative»."
+  },
+  {
+    "entry": "insipid",
+    "candidate": "bland",
+    "reason": "La palabra está registrada en la lista editorial de rechazos; no debe quedar disponible como sinónimo."
+  },
+  {
+    "entry": "vapid",
+    "candidate": "bland",
+    "reason": "La palabra está registrada en la lista editorial de rechazos; no debe quedar disponible como sinónimo."
+  },
+  {
+    "entry": "denigrate",
+    "candidate": "asperse",
+    "reason": "Rare and formal; lower everyday usefulness than the direct alternatives accepted for this sense."
+  },
+  {
+    "entry": "denigrate",
+    "candidate": "calumniate",
+    "reason": "Formal and relatively uncommon; the more useful direct alternatives are recorded for this sense."
+  },
+  {
+    "entry": "denigrate",
+    "candidate": "smirch",
+    "reason": "Uncommon and literary; the more useful direct alternatives are recorded for this sense."
+  },
+  {
+    "entry": "necromancer",
+    "candidate": "sorcerer",
+    "reason": "A sorcerer is a general magic practitioner; the target sense specifically involves communicating with the dead to discover the future."
+  },
+  {
+    "entry": "sport",
+    "candidate": "disport",
+    "reason": "Archaic or formal; not a useful current equivalent for the specific verb sense."
+  },
+  {
+    "entry": "sport",
+    "candidate": "lark",
+    "reason": "Ambiguous and less common as a verb meaning to frolic; the target entry does not separate this sub-sense into its own synonym row."
+  },
+  {
+    "entry": "sport",
+    "candidate": "lark about",
+    "reason": "Primarily informal/regional and less useful; the target entry does not separate this sub-sense into its own synonym row."
+  },
+  {
+    "entry": "sport",
+    "candidate": "rollick",
+    "reason": "Less common and not a clear everyday equivalent for the target entry as a whole."
+  },
+  {
+    "entry": "sport",
+    "candidate": "run around",
+    "reason": "Broader and ambiguous; running around does not necessarily mean playing boisterously."
+  },
+  {
+    "entry": "sport",
+    "candidate": "skylark",
+    "reason": "Uncommon and dated; not a useful current equivalent for the target verb sense."
+  },
+  {
+    "entry": "quarter",
+    "candidate": "quartern",
+    "reason": "A rare or dated term and also used for a particular measure; omit from the general “one of four equal parts” sense."
+  },
+  {
+    "entry": "truncheon",
+    "candidate": "billy",
+    "reason": "Previously removed in the editorial review as a regional/less familiar synonym; preserve that exclusion."
+  },
+  {
+    "entry": "truncheon",
+    "candidate": "billy club",
+    "reason": "Previously removed in the editorial review as a regional/less familiar synonym; preserve that exclusion."
+  },
+  {
+    "entry": "truncheon",
+    "candidate": "billystick",
+    "reason": "Previously removed in the editorial review as a regional/less familiar synonym; preserve that exclusion."
+  },
+  {
+    "entry": "truncheon",
+    "candidate": "nightstick",
+    "reason": "Previously removed in the editorial review as a regional/less familiar synonym; preserve that exclusion."
+  },
+  {
+    "entry": "noise",
+    "candidate": "interference",
+    "reason": "The source gloss is specifically electrical or acoustic disturbance of communication; it is narrower than the active general noise sense."
+  },
+  {
+    "entry": "round2965-quarter-billet",
+    "candidate": "billet",
+    "reason": "Previously removed from this Quarter entry during editorial review because the military lodging term is specialized; preserve that exclusion."
+  },
+  {
+    "entry": "baton-4",
+    "candidate": "billy",
+    "reason": "Previously removed in the editorial review as a regional/less familiar synonym; preserve that exclusion."
+  },
+  {
+    "entry": "baton-4",
+    "candidate": "billy club",
+    "reason": "Previously removed in the editorial review as a regional/less familiar synonym; preserve that exclusion."
+  },
+  {
+    "entry": "baton-4",
+    "candidate": "billystick",
+    "reason": "Previously removed in the editorial review as a regional/less familiar synonym; preserve that exclusion."
+  },
+  {
+    "entry": "baton-4",
+    "candidate": "nightstick",
+    "reason": "Previously removed in the editorial review as a regional/less familiar synonym; preserve that exclusion."
+  },
+  {
+    "entry": "defendant",
+    "candidate": "suspect",
+    "reason": "A suspect may not have been charged or sued; the terms refer to different legal stages."
+  },
+  {
+    "entry": "minutes",
+    "candidate": "proceedings",
+    "reason": "Proceedings are the events or matters discussed; minutes are the written record of those events."
+  },
+  {
+    "entry": "minutes",
+    "candidate": "transactions",
+    "reason": "Transactions are activities or dealings, not the official written record of a meeting."
+  },
+  {
+    "entry": "diarrhoea",
+    "candidate": "looseness",
+    "reason": "Too broad; it does not specify the frequent loose bowel movements of the target sense."
+  },
+  {
+    "entry": "suitcase",
+    "candidate": "bag",
+    "reason": "A bag is a broad container category and does not specifically mean a travel case for clothes."
+  },
+  {
+    "entry": "delivery-van",
+    "candidate": "delivery truck",
+    "reason": "A truck is not necessarily a van; this is a related vehicle type, not an exact equivalent."
+  },
+  {
+    "entry": "delivery-van",
+    "candidate": "panel truck",
+    "reason": "A panel truck is a specific enclosed truck body and is not an exact equivalent of every delivery van."
+  },
+  {
+    "entry": "sewage",
+    "candidate": "sewerage",
+    "reason": "Sewage is waste matter; sewerage is the drainage system or its operation."
+  },
+  {
+    "entry": "chattel",
+    "candidate": "personal chattel",
+    "reason": "Redundant legal phrasing with little added search value; the clearer equivalent “movable” is accepted."
+  },
+  {
+    "entry": "chicanery",
+    "candidate": "chicane",
+    "reason": "The candidate is a verb, while the target is a noun for deceptive conduct."
+  },
+  {
+    "entry": "chicanery",
+    "candidate": "guile",
+    "reason": "Means slyness or cunning rather than the deceptive tricks or practices defined in the target."
+  },
+  {
+    "entry": "chicanery",
+    "candidate": "shenanigan",
+    "reason": "Usually a mischievous act or prank; broader and less serious than deceptive trickery."
+  },
+  {
+    "entry": "chicanery",
+    "candidate": "wile",
+    "reason": "Names an individual trick or stratagem, not the practice of using tricks defined here."
+  },
+  {
+    "entry": "embezzlement",
+    "candidate": "defalcation",
+    "reason": "A rare legal term with lower everyday usefulness; the clearer current equivalent “misappropriation” is accepted."
+  },
+  {
+    "entry": "embezzlement",
+    "candidate": "misapplication",
+    "reason": "Can mean improper use without theft or conversion of entrusted property; broader than embezzlement."
+  },
+  {
+    "entry": "embezzlement",
+    "candidate": "peculation",
+    "reason": "A rare legal term with lower everyday usefulness; the clearer current equivalent “misappropriation” is accepted."
+  },
+  {
+    "entry": "kidnapping",
+    "candidate": "snatch",
+    "reason": "The candidate is generally a verb or an act of grabbing; it does not name the crime of unlawful taking and detention."
+  },
+  {
+    "entry": "pallbearer",
+    "candidate": "bearer",
+    "reason": "A bearer can carry many things; the target specifically means someone carrying a coffin at a funeral."
+  },
+  {
+    "entry": "psychiatry",
+    "candidate": "psychopathology",
+    "reason": "The study of mental disorders is related to psychiatry but is not the same medical branch."
+  },
+  {
+    "entry": "remittance",
+    "candidate": "remission",
+    "reason": "Remission usually means cancellation/reduction of a debt or improvement of illness, not money sent to someone."
+  },
+  {
+    "entry": "remittance",
+    "candidate": "remitment",
+    "reason": "Rare or dated term for an act of remitting; not a clear current synonym for a sum of money sent."
+  },
+  {
+    "entry": "remittance",
+    "candidate": "remittal",
+    "reason": "Rare formal term for the act of sending/remitting, not the money transfer amount defined here."
+  },
+  {
+    "entry": "smog",
+    "candidate": "smogginess",
+    "reason": "Names the quality or condition of being smoggy, not the air pollution itself."
+  },
+  {
+    "entry": "testator",
+    "candidate": "testate",
+    "reason": "“Testate” is an adjective meaning having made a will, not the person who made it."
+  },
+  {
+    "entry": "heart-failure",
+    "candidate": "coronary failure",
+    "reason": "Coronary failure refers to coronary circulation/function; it is not equivalent to the broader condition of inadequate heart pumping."
+  },
+  {
+    "entry": "hyperthyroidism",
+    "candidate": "thyrotoxicosis",
+    "reason": "Thyrotoxicosis describes effects of excess thyroid hormone and can have causes beyond an overactive thyroid gland; it is not an exact equivalent."
+  },
+  {
+    "entry": "candidiasis",
+    "candidate": "monilia disease",
+    "reason": "An older disease name based on outdated fungal taxonomy; omit from current searchable synonyms."
+  },
+  {
+    "entry": "candidiasis",
+    "candidate": "moniliasis",
+    "reason": "An older term based on outdated fungal taxonomy and less useful than the current name candidiasis."
+  },
+  {
+    "entry": "obstetrics",
+    "candidate": "midwifery",
+    "reason": "Midwifery is the profession/practice of supporting childbirth; obstetrics is the medical specialty."
+  },
+  {
+    "entry": "obstetrics",
+    "candidate": "tocology",
+    "reason": "Rare historical term for the study of childbirth; omit from current searchable synonyms."
+  },
+  {
+    "entry": "orphanhood",
+    "candidate": "orphanage",
+    "reason": "An orphanage is an institution for children, not the state of being an orphan."
+  },
+  {
+    "entry": "pediatrics",
+    "candidate": "pedology",
+    "reason": "Pedology is a different field (soil science or child study), not the medical specialty of pediatrics."
+  },
+  {
+    "entry": "anticoagulant",
+    "candidate": "decoagulant",
+    "reason": "An uncommon or nonstandard term and not a clear current equivalent; the precise medication phrase is accepted."
+  },
+  {
+    "entry": "abjure",
+    "candidate": "resile",
+    "reason": "A rare formal verb about withdrawing from an agreement or position; it is less useful and not a direct general equivalent here."
+  },
+  {
+    "entry": "abjure",
+    "candidate": "retract",
+    "reason": "Usually means taking back a statement or claim; the target specifically means renouncing a belief."
+  },
+  {
+    "entry": "golden-jackal",
+    "candidate": "jackal",
+    "reason": "Jackal is the broader animal category and does not specify the golden jackal species."
+  },
+  {
+    "entry": "ember",
+    "candidate": "coal",
+    "reason": "Coal is a broader fuel material and need not be a small glowing fragment left after a fire."
+  },
+  {
+    "entry": "courtly",
+    "candidate": "formal",
+    "reason": "Formal is broader and does not necessarily convey the refined, graceful manner associated with a royal court."
+  },
+  {
+    "entry": "balustrade",
+    "candidate": "balusters",
+    "reason": "Balusters are the individual posts forming a balustrade, not the railing or low wall as a whole."
+  },
+  {
+    "entry": "cacography",
+    "candidate": "scratch",
+    "reason": "The candidate meanings are marks, cuts, or scraping, not bad handwriting or incorrect spelling."
+  },
+  {
+    "entry": "skinflint",
+    "candidate": "churl",
+    "reason": "Churl is chiefly an ill-mannered or surly person and is not a clear current synonym for a miser."
+  },
+  {
+    "entry": "skinflint",
+    "candidate": "niggard",
+    "reason": "Rare and archaic, with a high risk of being misunderstood; omit for current search usefulness."
+  },
+  {
+    "entry": "conchology",
+    "candidate": "shell collecting",
+    "reason": "Collecting shells is a hobby/activity; conchology is the study and classification of mollusc shells."
+  },
+  {
+    "entry": "dropper",
+    "candidate": "eye dropper",
+    "reason": "An eye dropper is a specific type; the target covers tubes used to dispense any liquid in drops."
+  },
+  {
+    "entry": "demote",
+    "candidate": "break",
+    "reason": "Not a direct current synonym for moving someone to a lower rank or position."
+  },
+  {
+    "entry": "demote",
+    "candidate": "bump",
+    "reason": "Too broad and ambiguous; a bump can mean an impact or increase rather than lowering rank."
+  },
+  {
+    "entry": "demote",
+    "candidate": "kick downstairs",
+    "reason": "Informal and figurative; the clear direct equivalent “relegate” is accepted."
+  },
+  {
+    "entry": "rescindable",
+    "candidate": "voidable",
+    "reason": "Voidable is a specific legal status of an agreement or contract; rescindable is broader and not interchangeable in every use."
+  },
+  {
+    "entry": "detriment",
+    "candidate": "hurt",
+    "reason": "Hurt commonly means pain or injury; it does not clearly cover the disadvantage or loss defined by detriment."
+  },
+  {
+    "entry": "dolmen",
+    "candidate": "cromlech",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "dolmen",
+    "candidate": "portal tomb",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "ecclesiastical",
+    "candidate": "ecclesiastic",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "emigrant",
+    "candidate": "outgoer",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "emotionality",
+    "candidate": "emotionalism",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "evocative",
+    "candidate": "resonant",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "squinter",
+    "candidate": "squint-eye",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "hydroponics",
+    "candidate": "aquiculture",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "hydroponics",
+    "candidate": "tank farming",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "hypnotist",
+    "candidate": "hypnotiser",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "hypnotist",
+    "candidate": "hypnotizer",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "hypnotist",
+    "candidate": "mesmerist",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "islet",
+    "candidate": "isle",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "milky",
+    "candidate": "whitish",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "lapis-lazuli",
+    "candidate": "lazuli",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "lithosphere",
+    "candidate": "geosphere",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "marimba",
+    "candidate": "xylophone",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "flyswatter",
+    "candidate": "swatter",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "megalith",
+    "candidate": "megalithic structure",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "monocle",
+    "candidate": "eyeglass",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "ocarina",
+    "candidate": "sweet potato",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "permute",
+    "candidate": "commute",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "dowry",
+    "candidate": "dower",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "dowry",
+    "candidate": "dowery",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "dowry",
+    "candidate": "portion",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "reelect",
+    "candidate": "return",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "rhombus",
+    "candidate": "rhomb",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "rhombohedral",
+    "candidate": "trigonal",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "xylophone",
+    "candidate": "marimba",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "concept",
+    "candidate": "construct",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "convince",
+    "candidate": "convert",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "adipose-tissue",
+    "candidate": "fat",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "homosexuality",
+    "candidate": "gayness",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "homosexuality",
+    "candidate": "homoeroticism",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "homosexuality",
+    "candidate": "homosexualism",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "homosexuality",
+    "candidate": "queerness",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "insecticide",
+    "candidate": "insect powder",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "myrrh",
+    "candidate": "sweet cicely",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "decal",
+    "candidate": "decalcomania",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "gunpowder",
+    "candidate": "powder",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "try-on",
+    "candidate": "try",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "entourage",
+    "candidate": "cortege",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "taurus",
+    "candidate": "Bull",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "veal",
+    "candidate": "veau",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "thoracic",
+    "candidate": "pectoral",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "slot-machine",
+    "candidate": "coin machine",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "transversal",
+    "candidate": "cross",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "vampire",
+    "candidate": "lamia",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "coagulation",
+    "candidate": "clotting",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "coagulation",
+    "candidate": "curdling",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "foundry",
+    "candidate": "metalworks",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "legionella",
+    "candidate": "Legionella pneumophila",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "legionella",
+    "candidate": "Legionella pneumophilia",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "distillery",
+    "candidate": "still",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "chiffonier",
+    "candidate": "commode",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "insularity",
+    "candidate": "detachment",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "insularity",
+    "candidate": "insularism",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "insularity",
+    "candidate": "insulation",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "disbelieve",
+    "candidate": "discredit",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "diarist",
+    "candidate": "journalist",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "breeder",
+    "candidate": "stock breeder",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "emancipator",
+    "candidate": "manumitter",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "reusable",
+    "candidate": "reclaimable",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "reusable",
+    "candidate": "recyclable",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "cofferdam",
+    "candidate": "caisson",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "cofferdam",
+    "candidate": "pneumatic caisson",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "cadet",
+    "candidate": "plebe",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "lotto",
+    "candidate": "beano",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "lotto",
+    "candidate": "bingo",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "lotto",
+    "candidate": "keno",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "girlish",
+    "candidate": "schoolgirlish",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "participle",
+    "candidate": "participial",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "gourmet",
+    "candidate": "bon vivant",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "gravimetry",
+    "candidate": "hydrometry",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "prioress",
+    "candidate": "abbess",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "prioress",
+    "candidate": "mother superior",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "protectorate",
+    "candidate": "associated state",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "dowsing",
+    "candidate": "dowse",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "psalmody",
+    "candidate": "hymnody",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "silkiness",
+    "candidate": "sleekness",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "vaudeville",
+    "candidate": "music hall",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "dysosmia",
+    "candidate": "parosmia",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "ilk",
+    "candidate": "like",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "cigarette",
+    "candidate": "butt",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "grown",
+    "candidate": "big",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "definitely",
+    "candidate": "emphatically",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "definitely",
+    "candidate": "in spades",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "patriotic",
+    "candidate": "loyal",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "penitential",
+    "candidate": "penitentiary",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "vassal",
+    "candidate": "liege",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "baccarat",
+    "candidate": "chemin de fer",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "minutes-2",
+    "candidate": "transactions",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "decal-3",
+    "candidate": "decalcomania",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "modernity-2",
+    "candidate": "contemporaneity",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "modernity-2",
+    "candidate": "contemporaneousness",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "modernity-2",
+    "candidate": "modernism",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "modernity-2",
+    "candidate": "modernness",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "lubricant-3",
+    "candidate": "lubricator",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "remittance-3",
+    "candidate": "remission",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "furrowed-2",
+    "candidate": "rugged",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "horrifying-3",
+    "candidate": "ugly",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "avitaminosis",
+    "candidate": "hypovitaminosis",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "sultan",
+    "candidate": "grand Turk",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "mandibular",
+    "candidate": "inframaxillary",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "polariscope",
+    "candidate": "polarimeter",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "monomania",
+    "candidate": "possession",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "ragtime",
+    "candidate": "rag",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "figural",
+    "candidate": "figurative",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "eloquent-2",
+    "candidate": "facile",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "eloquent-2",
+    "candidate": "fluent",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "eloquent-2",
+    "candidate": "silver",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "eloquent-2",
+    "candidate": "silver-tongued",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "eloquent-2",
+    "candidate": "smooth-spoken",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "pedant",
+    "candidate": "bookworm",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "pedant",
+    "candidate": "scholastic",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "big-shot",
+    "candidate": "big deal",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "ball-bearing",
+    "candidate": "needle bearing",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "ball-bearing",
+    "candidate": "roller bearing",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "livewire",
+    "candidate": "sharpie",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "livewire",
+    "candidate": "sharpy",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "bogeyman",
+    "candidate": "booger",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "hemostasis-2",
+    "candidate": "hemostasis",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "heretical-2",
+    "candidate": "dissident",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "hovel-shed",
+    "candidate": "shack",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "hovel-shed",
+    "candidate": "shanty",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "round2451-lotto-card-game",
+    "candidate": "beano",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "round2451-lotto-card-game",
+    "candidate": "bingo",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "round2451-lotto-card-game",
+    "candidate": "keno",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "round2480-malingering",
+    "candidate": "skulking",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "round2749-palmar-botany",
+    "candidate": "volar",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "round2756-papacy-system",
+    "candidate": "pontificate",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "round2756-papacy-succession",
+    "candidate": "pontificate",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "dynamometer-2",
+    "candidate": "ergometer",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "embouchure-playing",
+    "candidate": "mouthpiece",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "emigrant-adjective",
+    "candidate": "emigre",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "emigrant-adjective",
+    "candidate": "emigree",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "emigrant-adjective",
+    "candidate": "outgoer",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "ensilage-2",
+    "candidate": "silage",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "round2929-protagonism-advocacy",
+    "candidate": "advocacy",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "round2936-psalmody-collection",
+    "candidate": "hymnody",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "round3061-tricuspid-tooth",
+    "candidate": "tricuspidate",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "round3463-antidiabetic-adj",
+    "candidate": "antidiabetic drug",
+    "reason": "The entry definition expresses a different or narrower sense than the proposed synset form; exclude it to avoid merging distinct senses."
+  },
+  {
+    "entry": "bond",
+    "candidate": "attach",
+    "reason": "La propuesta procede de un sentido verbal («crear vínculos»), mientras que esta ficha es el sustantivo «conexión estrecha»; difieren categoría y acepción."
+  },
+  {
+    "entry": "bond",
+    "candidate": "bind",
+    "reason": "La propuesta procede de un sentido verbal («crear vínculos»), mientras que esta ficha es el sustantivo «conexión estrecha»; difieren categoría y acepción."
   }
 ]

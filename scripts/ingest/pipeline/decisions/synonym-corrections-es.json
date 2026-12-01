@@ -738,9 +738,17 @@
     "remove": [],
     "set": {
       "synonyms": [
-        "comprador",
-        "persona que adquiere"
-      ]
+        "comprador"
+      ],
+      "definition": "Persona que compra o recibe un bien o un derecho.",
+      "example": {
+        "word": "adquirente",
+        "text": "El adquirente firmó el contrato después de revisar las condiciones de la venta."
+      },
+      "exampleSynonym": {
+        "word": "comprador",
+        "text": "El comprador firmó el contrato después de revisar las condiciones de la venta."
+      }
     }
   },
   {
@@ -834,10 +842,9 @@
     "remove": [],
     "set": {
       "synonyms": [
-        "afligente",
         "doloroso",
         "angustioso",
-        "Afligible"
+        "penoso"
       ]
     }
   },
@@ -894,17 +901,17 @@
     "entry": "afrodisiaco",
     "remove": [],
     "set": {
-      "definition": "Dicho de algo: que aumenta o estimula el deseo sexual.",
+      "definition": "Que aumenta el deseo sexual.",
       "synonyms": [
         "estimulante"
       ],
       "example": {
-        "word": "afrodisíaco",
-        "text": "El chocolate se considera afrodisíaco."
+        "word": "afrodisíaca",
+        "text": "La bebida se anunciaba como afrodisíaca."
       },
       "exampleSynonym": {
         "word": "estimulante",
-        "text": "El chocolate se considera estimulante."
+        "text": "La bebida se anunciaba como estimulante."
       }
     }
   },
@@ -958,10 +965,9 @@
     "entry": "agorafobia",
     "remove": [],
     "set": {
-      "definition": "Miedo intenso a situaciones donde escapar o pedir ayuda puede resultar difícil. Puede ocurrir en multitudes, espacios cerrados o transporte público.",
+      "definition": "Miedo intenso a lugares donde puede ser difícil escapar o pedir ayuda. Puede aparecer en multitudes o en el transporte público.",
       "synonyms": [
-        "trastorno de ansiedad agorafóbica",
-        "miedo intenso a situaciones de difícil escape"
+        "miedo a no poder escapar"
       ]
     }
   },
@@ -1006,11 +1012,10 @@
     "entry": "agrura",
     "remove": [],
     "set": {
-      "definition": "Sustantivo femenino: sabor agrio o ácido.",
+      "definition": "Sabor ácido de algo. En algunos países, también significa ardor por ácido en el estómago.",
       "synonyms": [
-        "agror",
         "acidez",
-        "acedía"
+        "sabor ácido"
       ]
     }
   },
@@ -1074,8 +1079,7 @@
     "set": {
       "synonyms": [
         "curar con humo",
-        "someter al humo",
-        "Afumar"
+        "llenar de humo"
       ]
     }
   },
@@ -1092,7 +1096,7 @@
     "entry": "ajenidad",
     "remove": [],
     "set": {
-      "definition": "En el trabajo, una persona trabaja para otra. La otra organiza la tarea y recibe sus resultados."
+      "definition": "Situación de quien trabaja para otra persona. Esa persona organiza el trabajo y recibe sus resultados."
     }
   },
   {
@@ -1100,7 +1104,7 @@
     "remove": [],
     "set": {
       "synonyms": [
-        "justiciar"
+        "matar"
       ]
     }
   },
@@ -1109,7 +1113,7 @@
     "remove": [],
     "set": {
       "synonyms": [
-        "en comercio minorista"
+        "en pequeñas cantidades"
       ]
     }
   },
@@ -1268,11 +1272,12 @@
     "entry": "albur",
     "remove": [],
     "set": {
-      "definition": "Sustantivo masculino: mújol; contingencia o azar al que se confía el resultado de algo; en el juego del monte, las dos primeras cartas que saca el banquero.",
+      "definition": "Juego de palabras de doble sentido, usado en México y República Dominicana. Pez llamado mújol; azar que decide algo; dos primeras cartas del monte.",
       "synonyms": [
+        "juego de palabras de doble sentido",
         "mújol (pez)",
         "azar",
-        "contingencia"
+        "primeras cartas del monte"
       ]
     }
   },
@@ -1291,10 +1296,19 @@
     "entry": "alcancia",
     "remove": [],
     "set": {
-      "definition": "Recipiente, generalmente de barro, con una ranura para guardar monedas; para sacar el dinero, hay que romperlo.",
+      "definition": "Recipiente con una ranura para guardar monedas. Para sacarlas, hay que romperlo.",
       "synonyms": [
-        "hucha"
-      ]
+        "hucha",
+        "recipiente para guardar monedas"
+      ],
+      "example": {
+        "word": "alcancía",
+        "text": "Guardó sus monedas en una alcancía y la rompió al necesitar dinero."
+      },
+      "exampleSynonym": {
+        "word": "caja para guardar dinero",
+        "text": "Guardó sus monedas en una caja para guardar dinero y la rompió al necesitarlo."
+      }
     }
   },
   {
@@ -1324,18 +1338,18 @@
     "entry": "alcoholismo",
     "remove": [],
     "set": {
-      "definition": "Problema de salud relacionado con el consumo de alcohol difícil de controlar. Puede afectar la vida diaria y requiere apoyo profesional.",
+      "definition": "Enfermedad que hace que una persona dependa del alcohol y no pueda dejar de beber.",
       "synonyms": [
-        "trastorno por consumo de alcohol",
-        "dependencia del alcohol"
+        "dependencia del alcohol",
+        "adicción al alcohol"
       ],
       "example": {
         "word": "alcoholismo",
         "text": "Buscó ayuda profesional para tratar su alcoholismo."
       },
       "exampleSynonym": {
-        "word": "trastorno por consumo de alcohol",
-        "text": "El trastorno por consumo de alcohol puede afectar la salud y la vida diaria."
+        "word": "dependencia del alcohol",
+        "text": "Buscó ayuda profesional para tratar su dependencia del alcohol."
       }
     }
   },
@@ -1343,10 +1357,18 @@
     "entry": "alcorque",
     "remove": [],
     "set": {
-      "definition": "Hoyo que se hace alrededor del pie de una planta o árbol para retener el agua de riego.",
+      "definition": "Hoyo alrededor de una planta o un árbol que retiene el agua del riego.",
       "synonyms": [
         "hoyo de riego"
-      ]
+      ],
+      "example": {
+        "word": "alcorque",
+        "text": "El jardinero limpió el alcorque antes de regar el árbol."
+      },
+      "exampleSynonym": {
+        "word": "hoyo de riego",
+        "text": "El jardinero limpió el hoyo de riego antes de regar el árbol."
+      }
     }
   },
   {
@@ -1379,18 +1401,17 @@
     "entry": "alevosia",
     "remove": [],
     "set": {
-      "definition": "Forma de cometer un delito que deja a la víctima sin defensa. La ley puede considerar esto un agravante.",
+      "definition": "Ataque preparado para que la víctima no pueda defenderse. La ley puede castigar más este tipo de ataque.",
       "synonyms": [
-        "actuación que asegura la indefensión",
-        "agravante de alevosía"
+        "a traición"
       ],
       "example": {
         "word": "alevosía",
-        "text": "La fiscalía alegó alevosía en el ataque planeado."
+        "text": "El ataque por sorpresa se investigó como alevosía."
       },
       "exampleSynonym": {
-        "word": "actuación que asegura la indefensión",
-        "text": "Una actuación que asegura la indefensión puede ser alevosa."
+        "word": "a traición",
+        "text": "El ataque a traición dejó a la víctima sin defensa."
       }
     }
   },
@@ -1526,12 +1547,14 @@
   },
   {
     "entry": "aljofaina",
-    "remove": [],
+    "remove": [
+      "aljebana",
+      "aljébana"
+    ],
     "set": {
       "synonyms": [
         "palangana",
         "jofaina",
-        "aljébana",
         "lavacara"
       ],
       "exampleSynonym": {
@@ -1563,11 +1586,12 @@
     "entry": "almidon",
     "remove": [],
     "set": {
-      "definition": "A substance plants use to store energy. It is found in foods like potatoes, rice, and maize.",
+      "definition": "Sustancia que sirve de reserva de energía en muchas plantas. Está en alimentos como la patata y el arroz, y también se usa para que algunas telas queden tiesas.",
       "synonyms": [
         "fécula"
       ]
-    }
+    },
+    "unset": []
   },
   {
     "entry": "almofia",
@@ -2164,8 +2188,7 @@
     "set": {
       "synonyms": [
         "angustioso",
-        "agobiante",
-        "Angustiador"
+        "agobiante"
       ]
     }
   },
@@ -2317,7 +2340,18 @@
     "entry": "anticongelante",
     "remove": [],
     "set": {
-      "definition": "Liquid added to a car’s cooling system to keep it from freezing. It helps the engine work in cold weather."
+      "definition": "Líquido que se añade al sistema del motor para evitar que se congele.",
+      "synonyms": [
+        "líquido que evita que se congele"
+      ],
+      "example": {
+        "word": "anticongelante",
+        "text": "El mecánico revisó el anticongelante antes del invierno."
+      },
+      "exampleSynonym": {
+        "word": "líquido que evita que se congele",
+        "text": "El mecánico revisó el líquido que evita que se congele el motor antes del invierno."
+      }
     }
   },
   {
@@ -2363,7 +2397,19 @@
     "entry": "antidroga",
     "remove": [],
     "set": {
-      "definition": "Opposed to illegal drugs or their sale. Often used to describe a policy or campaign."
+      "definition": "Que combate el consumo o el tráfico de drogas; se usa para describir políticas, campañas o servicios.",
+      "synonyms": [
+        "contra las drogas",
+        "que combate el consumo de drogas"
+      ],
+      "example": {
+        "word": "antidroga",
+        "text": "La ciudad puso en marcha un programa antidroga para prevenir el consumo y el tráfico de drogas."
+      },
+      "exampleSynonym": {
+        "word": "contra las drogas",
+        "text": "La ciudad puso en marcha un programa contra las drogas para prevenir el consumo y el tráfico de drogas."
+      }
     }
   },
   {
@@ -2389,9 +2435,17 @@
     "remove": [],
     "set": {
       "synonyms": [
-        "resistente a los terremotos",
-        "Sismorresistente"
-      ]
+        "sismorresistente",
+        "resistente a los terremotos"
+      ],
+      "example": {
+        "word": "antisísmico",
+        "text": "El edificio antisísmico resistió el terremoto."
+      },
+      "exampleSynonym": {
+        "word": "sismorresistente",
+        "text": "El edificio sismorresistente resistió el terremoto."
+      }
     }
   },
   {
@@ -2419,7 +2473,18 @@
     "entry": "antropocentrico",
     "remove": [],
     "set": {
-      "definition": "Que pone al ser humano en el centro. Interpreta el mundo desde la perspectiva humana."
+      "definition": "Que sitúa al ser humano en el centro e interpreta el mundo desde su perspectiva.",
+      "synonyms": [
+        "relativo al antropocentrismo"
+      ],
+      "example": {
+        "word": "antropocéntrico",
+        "text": "El enfoque antropocéntrico evalúa el entorno desde las necesidades humanas."
+      },
+      "exampleSynonym": {
+        "word": "relativo al antropocentrismo",
+        "text": "El enfoque relativo al antropocentrismo evalúa el entorno desde las necesidades humanas."
+      }
     }
   },
   {
@@ -2583,9 +2648,10 @@
     "entry": "apedazar",
     "remove": [],
     "set": {
-      "definition": "Romper algo en muchos trozos pequeños.",
+      "definition": "Romper algo en pedazos pequeños; también, echar pedazos para remendar.",
       "synonyms": [
-        "hacer añicos"
+        "hacer añicos",
+        "remendar"
       ],
       "example": {
         "word": "apedazar",
@@ -2676,12 +2742,11 @@
     "entry": "apolillar",
     "remove": [],
     "set": {
-      "definition": "Dicho de la polilla: roer, penetrar o destruir ropa u otros objetos; también, en uso pronominal, quedar anticuado.",
+      "definition": "Las polillas roen y dañan la ropa y otros objetos. También significa quedar pasado de moda.",
       "synonyms": [
-        "carcomer",
-        "deteriorar",
         "estropear",
-        "quedarse anticuado"
+        "dañar",
+        "quedarse pasado de moda"
       ]
     }
   },
@@ -3205,11 +3270,11 @@
     "entry": "arrugar",
     "remove": [],
     "set": {
-      "definition": "Hacer arrugas o formar pliegues; en uso pronominal, encogerse o acobardarse.",
+      "definition": "Hacer arrugas en algo, como en la cara o la ropa. También, echarse atrás por miedo.",
       "synonyms": [
         "fruncir",
         "plegar",
-        "encogerse",
+        "echarse atrás",
         "acobardarse"
       ]
     }
@@ -6203,11 +6268,19 @@
     "entry": "capsula",
     "remove": [],
     "set": {
-      "definition": "Forma de medicamento cubierta por una capa que se disuelve. La cápsula libera la dosis al tomarla.",
+      "definition": "Cubierta que se disuelve y contiene un medicamento. También es el medicamento que va dentro.",
       "synonyms": [
-        "forma farmacéutica encapsulada",
-        "dosis en cápsula"
-      ]
+        "cubierta soluble",
+        "medicamento en cápsula"
+      ],
+      "example": {
+        "word": "cápsula",
+        "text": "Tomó la cápsula siguiendo las instrucciones del prospecto."
+      },
+      "exampleSynonym": {
+        "word": "medicamento en cápsula",
+        "text": "Tomó el medicamento en cápsula siguiendo las instrucciones del prospecto."
+      }
     }
   },
   {
@@ -6762,7 +6835,18 @@
     "entry": "ceceo",
     "remove": [],
     "set": {
-      "definition": "Forma de pronunciar la s con un sonido parecido a z. Se usa en algunas variedades del español."
+      "definition": "Pronunciar la s con la lengua entre los dientes. Se oye en algunas zonas de habla española.",
+      "synonyms": [
+        "pronunciar la s entre los dientes"
+      ],
+      "example": {
+        "word": "ceceo",
+        "text": "En esa zona, la gente pronuncia la s entre los dientes."
+      },
+      "exampleSynonym": {
+        "word": "pronunciar la s entre los dientes",
+        "text": "Pronunciar la s entre los dientes es cecear."
+      }
     }
   },
   {
@@ -7288,11 +7372,12 @@
     "entry": "chaveta",
     "remove": [],
     "set": {
-      "definition": "Clavo hendido que se remacha separando las dos mitades de su punta; también, clavija o pasador que impide que se salgan piezas de una barra. Coloquialmente, cabeza humana o persona que ha perdido la razón.",
+      "definition": "Clavo o pasador que sujeta piezas en una barra. En el habla diaria, cabeza o persona que está loca.",
       "synonyms": [
         "pasador",
         "clavija",
-        "cabeza (coloquial)"
+        "cabeza",
+        "loco"
       ]
     }
   },
@@ -7360,12 +7445,6 @@
         "instrumento de viento"
       ]
     }
-  },
-  {
-    "entry": "chirlar",
-    "remove": [
-      "chacharear"
-    ]
   },
   {
     "entry": "chismotear",
@@ -9968,7 +10047,7 @@
     "entry": "curvatura",
     "remove": [],
     "set": {
-      "definition": "Forma curva de una línea, una superficie o una pieza.",
+      "definition": "Curva de una línea, una superficie o una pieza.",
       "synonyms": [
         "curva"
       ],
@@ -11122,18 +11201,18 @@
     "entry": "despendolarse",
     "remove": [],
     "set": {
-      "definition": "En España, actuar sin respeto ni medida; uso coloquial.",
+      "definition": "En España, perder el control y faltar al respeto.",
       "synonyms": [
-        "desmadrarse",
-        "perder el control"
+        "perder el control",
+        "actuar sin respeto"
       ],
       "example": {
         "word": "se despendoló",
         "text": "Tras la fiesta, se despendoló y gritó a todos."
       },
       "exampleSynonym": {
-        "word": "se desmadró",
-        "text": "Tras la fiesta, se desmadró y gritó a todos."
+        "word": "perdió el control",
+        "text": "Tras la fiesta, perdió el control y gritó a todos."
       }
     }
   },
@@ -11162,18 +11241,18 @@
     "entry": "despepitar",
     "remove": [],
     "set": {
-      "definition": "En uso coloquial, decir algo que se guardaba.",
+      "definition": "En el habla diaria, contar algo que se estaba callando.",
       "synonyms": [
-        "desembuchar",
-        "soltar lo que se piensa"
+        "contar",
+        "decir lo que se callaba"
       ],
       "example": {
         "word": "despepita",
-        "text": "Al final, despepita todo lo que callaba."
+        "text": "Al final, despepita lo que llevaba tiempo callando."
       },
       "exampleSynonym": {
-        "word": "desembucha",
-        "text": "Al final, desembucha todo lo que callaba."
+        "word": "cuenta",
+        "text": "Al final, cuenta lo que llevaba tiempo callando."
       }
     }
   },
@@ -26602,11 +26681,12 @@
   },
   {
     "entry": "domar",
-    "remove": [],
+    "remove": [
+      "amansar"
+    ],
     "set": {
       "definition": "Amansar a un animal y acostumbrarlo a obedecer mediante ejercicio y enseñanza.",
       "synonyms": [
-        "amansar",
         "domesticar",
         "amaestrar"
       ],
@@ -26615,8 +26695,8 @@
         "text": "Aprendió a domar caballos sin emplear la fuerza."
       },
       "exampleSynonym": {
-        "word": "amansar",
-        "text": "Aprendió a amansar caballos sin emplear la fuerza."
+        "word": "domesticar",
+        "text": "Aprendió a domesticar caballos sin emplear la fuerza."
       },
       "situacion": "animales"
     }
@@ -26644,11 +26724,12 @@
   },
   {
     "entry": "domesticar",
-    "remove": [],
+    "remove": [
+      "amansar"
+    ],
     "set": {
       "definition": "Acostumbrar a un animal salvaje a vivir bajo el cuidado y control de las personas.",
       "synonyms": [
-        "amansar",
         "domar",
         "amaestrar"
       ],
@@ -26657,8 +26738,8 @@
         "text": "No es fácil domesticar a todos los animales salvajes."
       },
       "exampleSynonym": {
-        "word": "amansar",
-        "text": "No es fácil amansar a todos los animales salvajes."
+        "word": "domar",
+        "text": "No es fácil domar a todos los animales salvajes."
       },
       "situacion": "animales"
     }
@@ -28426,18 +28507,18 @@
     "entry": "duplicidad",
     "remove": [],
     "set": {
-      "definition": "Forma de actuar con engaño, ocultando lo que una persona piensa o pretende.",
+      "definition": "Engaño que consiste en ocultar lo que se piensa o se quiere.",
       "synonyms": [
-        "doblez",
+        "engaño",
         "falta de sinceridad"
       ],
       "example": {
         "word": "duplicidad",
-        "text": "El informe reveló la duplicidad de sus promesas."
+        "text": "La duplicidad de sus promesas hizo que nadie confiara en él."
       },
       "exampleSynonym": {
-        "word": "doblez",
-        "text": "El informe reveló el doblez de sus promesas."
+        "word": "engaño",
+        "text": "El engaño en sus promesas hizo que nadie confiara en él."
       }
     }
   },
@@ -44617,7 +44698,6 @@
     "set": {
       "definition": "Figura retórica que repite al final de una frase la palabra con la que empieza la frase siguiente.",
       "synonyms": [
-        "anadiplosis",
         "epanalepsis",
         "epanástrofe"
       ],
@@ -44626,8 +44706,8 @@
         "text": "En «Verde que te quiero verde», la palabra repetida crea una figura de epanadiplosis."
       },
       "exampleSynonym": {
-        "word": "anadiplosis",
-        "text": "En «Verde que te quiero verde», la palabra repetida crea una figura de anadiplosis."
+        "word": "epanalepsis",
+        "text": "La figura se conoce como epanalepsis."
       },
       "translation": {
         "en": "anadiplosis; repetition of a word at the end of one phrase and start of the next"
@@ -44662,7 +44742,6 @@
     "set": {
       "definition": "Figura retórica que repite al final de una frase la palabra con la que empieza la frase siguiente.",
       "synonyms": [
-        "anadiplosis",
         "epanadiplosis"
       ],
       "example": {
@@ -44670,8 +44749,8 @@
         "text": "El poeta usó una epanalepsis para enlazar dos versos."
       },
       "exampleSynonym": {
-        "word": "anadiplosis",
-        "text": "El poeta usó una anadiplosis para enlazar dos versos."
+        "word": "epanadiplosis",
+        "text": "La figura se conoce como epanadiplosis."
       },
       "translation": {
         "en": "anadiplosis; repetition of a word at the end of one phrase and start of the next"
@@ -44684,8 +44763,7 @@
     "set": {
       "definition": "Figura retórica que repite al final de una frase la palabra con la que empieza la frase siguiente.",
       "synonyms": [
-        "epanadiplosis",
-        "anadiplosis"
+        "epanadiplosis"
       ],
       "example": {
         "word": "epanástrofe",
@@ -71658,7 +71736,7 @@
     "entry": "injuria",
     "remove": [],
     "set": {
-      "definition": "Expresión o acción que ofende gravemente a alguien o daña su honor.",
+      "definition": "Ofensa grave con palabras o acciones. Puede dañar el buen nombre de alguien.",
       "synonyms": [
         "ofensa",
         "agravio",
@@ -71666,11 +71744,11 @@
       ],
       "example": {
         "word": "injuria",
-        "text": "La crítica se convirtió en una injuria contra su reputación."
+        "text": "El comentario fue una injuria grave."
       },
       "exampleSynonym": {
         "word": "ofensa",
-        "text": "La crítica se convirtió en una ofensa contra su reputación."
+        "text": "El comentario fue una ofensa grave."
       }
     }
   },
@@ -83494,12 +83572,14 @@
   },
   {
     "entry": "jofaina",
-    "remove": [],
+    "remove": [
+      "aljebana",
+      "aljébana"
+    ],
     "set": {
       "definition": "Vasija ancha y poco profunda para lavarse.",
       "synonyms": [
-        "palangana",
-        "Aljébana"
+        "palangana"
       ],
       "example": {
         "word": "jofaina",
@@ -83876,17 +83956,17 @@
     "entry": "jorobeta",
     "remove": [],
     "set": {
-      "definition": "Persona con la espalda curvada; uso coloquial.",
+      "definition": "Persona con la espalda curvada, en tono informal.",
       "synonyms": [
         "jorobado"
       ],
       "example": {
         "word": "jorobeta",
-        "text": "El cuento presenta a un jorobeta como protagonista."
+        "text": "En el cuento, el jorobeta tenía una curva en la espalda."
       },
       "exampleSynonym": {
         "word": "jorobado",
-        "text": "El cuento presenta a un jorobado como protagonista."
+        "text": "En el cuento, el jorobado tenía una curva en la espalda."
       }
     }
   },
@@ -88137,18 +88217,17 @@
     "entry": "lagarta",
     "remove": [],
     "set": {
-      "definition": "Insulto coloquial y despectivo para una prostituta.",
+      "definition": "Insulto para una mujer que ofrece sexo a cambio de dinero.",
       "synonyms": [
-        "prostituta",
-        "ramera"
+        "prostituta"
       ],
       "example": {
         "word": "lagarta",
-        "text": "La llamaron lagarta, un insulto despectivo."
+        "text": "Su rival la insultó al llamarla lagarta."
       },
       "exampleSynonym": {
         "word": "prostituta",
-        "text": "La llamaron prostituta, un insulto despectivo."
+        "text": "Su rival la insultó al llamarla prostituta."
       }
     }
   },
@@ -99815,7 +99894,6 @@
     "set": {
       "definition": "Producir varios tallos desde la base, como hacen algunas plantas.",
       "synonyms": [
-        "amacollar",
         "formar macolla"
       ],
       "example": {
@@ -99823,8 +99901,8 @@
         "text": "El arroz comienza a macollar en verano."
       },
       "exampleSynonym": {
-        "word": "amacollar",
-        "text": "El arroz comienza a amacollar en verano."
+        "word": "formar macolla",
+        "text": "El arroz comienza a formar macolla en verano."
       }
     }
   },
@@ -103646,7 +103724,7 @@
     "entry": "mandilon",
     "remove": [],
     "set": {
-      "definition": "Hombre muy sumiso a su pareja, en uso coloquial.",
+      "definition": "Hombre que suele obedecer a su pareja; se dice con burla.",
       "synonyms": [
         "sumiso",
         "dominado"
@@ -104522,7 +104600,7 @@
       "translation"
     ],
     "set": {
-      "definition": "Acción de manipular algo; uso coloquial.",
+      "definition": "Manejo de algo, a menudo con las manos.",
       "synonyms": [
         "manipulación",
         "manejo"
@@ -105011,8 +105089,7 @@
     "set": {
       "definition": "Carácter tranquilo, suave y poco agresivo.",
       "synonyms": [
-        "docilidad",
-        "apacibilidad"
+        "docilidad"
       ],
       "example": {
         "word": "mansedumbre",
@@ -122097,18 +122174,18 @@
     "entry": "mocarra",
     "remove": [],
     "set": {
-      "definition": "Muchacho que se mete en asuntos de personas mayores; coloquial.",
+      "definition": "Muchacho que se mete en asuntos de adultos.",
       "synonyms": [
-        "muchacho entrometido",
+        "muchacho que se mete en asuntos de adultos",
         "niño atrevido"
       ],
       "example": {
         "word": "mocarra",
-        "text": "El mocarra interrumpió la conversación de los adultos."
+        "text": "El mocarra se metió en la conversación de los adultos."
       },
       "exampleSynonym": {
-        "word": "muchacho entrometido",
-        "text": "El muchacho entrometido interrumpió la conversación de los adultos."
+        "word": "muchacho que se mete en asuntos de adultos",
+        "text": "El muchacho se metió en la conversación de los adultos."
       },
       "situacion": "vida-diaria"
     }
@@ -122117,18 +122194,18 @@
     "entry": "mocarro",
     "remove": [],
     "set": {
-      "definition": "Moco que cuelga de la nariz por falta de limpieza; coloquial.",
+      "definition": "Moco que cuelga de la nariz porque no se ha limpiado.",
       "synonyms": [
-        "moco colgante",
+        "moco que cuelga de la nariz",
         "moco sin limpiar"
       ],
       "example": {
         "word": "mocarro",
-        "text": "Se limpió el mocarro con un pañuelo."
+        "text": "El mocarro le colgaba de la nariz y se lo limpió."
       },
       "exampleSynonym": {
-        "word": "moco colgante",
-        "text": "Se limpió el moco colgante con un pañuelo."
+        "word": "moco que cuelga de la nariz",
+        "text": "El moco le colgaba de la nariz y se lo limpió."
       },
       "situacion": "vida-diaria"
     }
@@ -122650,18 +122727,17 @@
     "entry": "modernez",
     "remove": [],
     "set": {
-      "definition": "Uso coloquial despectivo: cualidad de algo considerado demasiado moderno.",
+      "definition": "Algo que alguien considera demasiado moderno. Se dice para criticarlo.",
       "synonyms": [
-        "modernidad afectada",
-        "modernidad excesiva"
+        "estilo demasiado moderno"
       ],
       "example": {
         "word": "modernez",
         "text": "Criticó la modernez del nuevo edificio."
       },
       "exampleSynonym": {
-        "word": "modernidad afectada",
-        "text": "Criticó la modernidad afectada del nuevo edificio."
+        "word": "estilo demasiado moderno",
+        "text": "Criticó el estilo demasiado moderno del edificio."
       },
       "situacion": "sociedad"
     }
@@ -124948,19 +125024,17 @@
     "entry": "mondrigo",
     "remove": [],
     "set": {
-      "definition": "Coloquialmente, persona vil o despreciable.",
+      "definition": "Persona muy mala o despreciable.",
       "synonyms": [
-        "vil",
-        "despreciable",
-        "ruin"
+        "mala persona"
       ],
       "example": {
         "word": "móndrigo",
-        "text": "El móndrigo abandonó a sus compañeros."
+        "text": "El móndrigo dejó solos a sus compañeros."
       },
       "exampleSynonym": {
-        "word": "vil",
-        "text": "El vil abandonó a sus compañeros."
+        "word": "mala persona",
+        "text": "La mala persona dejó solos a sus compañeros."
       },
       "situacion": "sociedad"
     }
@@ -125727,8 +125801,7 @@
     "set": {
       "definition": "Lente que se usa delante de un solo ojo.",
       "synonyms": [
-        "lente",
-        "anteojo"
+        "lente"
       ],
       "example": {
         "word": "monóculo",
@@ -132531,18 +132604,18 @@
     "entry": "naranjo",
     "remove": [],
     "set": {
-      "definition": "Hombre rudo o poco instruido, en uso coloquial.",
+      "definition": "Hombre tosco o con poca educación.",
       "synonyms": [
         "hombre tosco",
-        "hombre ignorante"
+        "hombre con poca educación"
       ],
       "example": {
         "word": "naranjo",
-        "text": "En el pueblo llamaban naranjo al hombre poco instruido."
+        "text": "El naranjo no sabía leer ni escribir."
       },
       "exampleSynonym": {
-        "word": "hombre tosco",
-        "text": "En el pueblo llamaban hombre tosco al hombre poco instruido."
+        "word": "hombre con poca educación",
+        "text": "El hombre con poca educación no sabía leer ni escribir."
       },
       "situacion": "sociedad"
     }
@@ -151886,8 +151959,7 @@
     "set": {
       "definition": "Hecho o idea que parece contrario a la lógica.",
       "synonyms": [
-        "contradicción aparente",
-        "antinomia"
+        "contradicción aparente"
       ],
       "example": {
         "word": "Paradoja",
@@ -153566,11 +153638,12 @@
   },
   {
     "entry": "parir-2",
-    "remove": [],
+    "remove": [
+      "aovar"
+    ],
     "set": {
       "synonyms": [
-        "poner huevos",
-        "aovar"
+        "poner huevos"
       ]
     }
   },
@@ -160653,8 +160726,7 @@
       "definition": "Tratar pieles con agua y cal para aflojar y quitarles el pelo.",
       "synonyms": [
         "quitar el pelo a las pieles",
-        "depilar pieles",
-        "Apelambrar"
+        "depilar pieles"
       ],
       "example": {
         "word": "Pelambrar",
@@ -167780,7 +167852,7 @@
     "remove": [],
     "set": {
       "word": "Pésame",
-      "definition": "Expresión de condolencia por la muerte de una persona.",
+      "definition": "Palabras de apoyo tras la muerte de una persona cercana.",
       "synonyms": [
         "condolencia",
         "sentido pésame"
@@ -185551,7 +185623,6 @@
       "word": "Portadilla",
       "definition": "Página inicial de una sección o libro, antes de la portada.",
       "synonyms": [
-        "anteportada",
         "portada interior"
       ],
       "image": {
@@ -185563,8 +185634,8 @@
         "text": "La portadilla presenta el título del capítulo."
       },
       "exampleSynonym": {
-        "word": "anteportada",
-        "text": "La anteportada presenta el título del capítulo."
+        "word": "portada interior",
+        "text": "La portada interior presenta el título del capítulo."
       },
       "situacion": "arte"
     }
@@ -216809,17 +216880,17 @@
     ],
     "set": {
       "word": "Queja",
-      "definition": "Expresión de dolor, molestia o descontento.",
+      "definition": "Palabras o sonidos que muestran dolor, molestia o descontento.",
       "synonyms": [
         "protesta"
       ],
       "example": {
         "word": "queja",
-        "text": "La queja de Ana llegó al director."
+        "text": "La queja de Ana por el ruido llegó al director."
       },
       "exampleSynonym": {
         "word": "protesta",
-        "text": "La protesta de Ana llegó al director."
+        "text": "La protesta de Ana por el ruido llegó al director."
       },
       "situacion": "vida-diaria",
       "image": {
@@ -220641,18 +220712,18 @@
     ],
     "set": {
       "word": "Rabotazo",
-      "definition": "Expresión insultante acompañada de gestos groseros.",
+      "definition": "Insulto acompañado de gestos groseros.",
       "synonyms": [
-        "expresión insultante",
-        "insulto con gestos groseros"
+        "insulto con gestos groseros",
+        "rabotada"
       ],
       "example": {
         "word": "rabotazo",
         "text": "El rabotazo ofendió a todos los presentes."
       },
       "exampleSynonym": {
-        "word": "expresión insultante",
-        "text": "La expresión insultante ofendió a todos los presentes."
+        "word": "insulto con gestos groseros",
+        "text": "El insulto con gestos groseros ofendió a todos los presentes."
       },
       "situacion": "vida-diaria",
       "image": {
@@ -242332,17 +242403,17 @@
     "remove": [],
     "set": {
       "word": "Regodeo",
-      "definition": "Diversión o fiesta, en el uso coloquial.",
+      "definition": "Diversión o fiesta. Es una palabra informal.",
       "synonyms": [
-        "jolgorio"
+        "fiesta"
       ],
       "example": {
         "word": "regodeo",
         "text": "El regodeo del pueblo duró hasta la madrugada."
       },
       "exampleSynonym": {
-        "word": "jolgorio",
-        "text": "El jolgorio del pueblo duró hasta la madrugada."
+        "word": "fiesta",
+        "text": "La fiesta del pueblo duró hasta la madrugada."
       },
       "situacion": "vida-diaria",
       "image": {
@@ -257321,7 +257392,7 @@
     "remove": [],
     "set": {
       "word": "Rular",
-      "definition": "Desplazarse girando, en uso coloquial.",
+      "definition": "Moverse rodando.",
       "synonyms": [
         "rodar"
       ],
@@ -257330,12 +257401,12 @@
         "alt": "Unas ruedas ruedan por un camino."
       },
       "example": {
-        "word": "rular",
-        "text": "Los ciclistas suelen rular por la ruta."
+        "word": "ruló",
+        "text": "La pelota ruló hasta la puerta."
       },
       "exampleSynonym": {
-        "word": "rodar",
-        "text": "Los ciclistas suelen rodar por la ruta."
+        "word": "rodó",
+        "text": "La pelota rodó hasta la puerta."
       },
       "situacion": "regional"
     }
@@ -258953,21 +259024,21 @@
     "remove": [],
     "set": {
       "word": "Sacamantecas",
-      "definition": "En uso coloquial, criminal que abre el cuerpo de sus víctimas.",
+      "definition": "Criminal que abre el cuerpo de sus víctimas para sacarles los órganos.",
       "synonyms": [
-        "destripador"
+        "criminal"
       ],
       "image": {
         "id": 7024,
-        "alt": "Una ilustración antigua muestra a un criminal de una leyenda."
+        "alt": "Ilustración antigua de un criminal de leyenda."
       },
       "example": {
         "word": "sacamantecas",
-        "text": "El relato popular hablaba de un sacamantecas."
+        "text": "El relato popular hablaba de un sacamantecas que atacaba a sus víctimas."
       },
       "exampleSynonym": {
-        "word": "destripador",
-        "text": "El relato popular hablaba de un destripador."
+        "word": "criminal",
+        "text": "El relato popular hablaba de un criminal que atacaba a sus víctimas."
       },
       "situacion": "arte"
     }
@@ -263402,9 +263473,15 @@
   },
   {
     "entry": "tangar",
-    "remove": [
-      "perrear"
-    ]
+    "remove": [],
+    "set": {
+      "definition": "Engañar o estafar a alguien. También, evitar una responsabilidad.",
+      "synonyms": [
+        "engañar",
+        "estafar",
+        "librarse de una tarea"
+      ]
+    }
   },
   {
     "entry": "tapabarro",
@@ -267744,10 +267821,12 @@
   },
   {
     "entry": "ajardinar",
-    "remove": [
-      "jardinear"
-    ],
-    "set": {}
+    "remove": [],
+    "set": {
+      "synonyms": [
+        "convertir en jardín"
+      ]
+    }
   },
   {
     "entry": "anon",
@@ -268164,7 +268243,8 @@
   {
     "entry": "alharaquiento",
     "remove": [
-      "alaraco"
+      "alaraco",
+      "alharaquero"
     ],
     "set": {}
   },
@@ -268200,19 +268280,19 @@
     "entry": "aguachinar",
     "remove": [],
     "set": {
-      "definition": "Estropear una comida o bebida al añadirle demasiada agua; también, llenar de agua algo o encharcar un terreno.",
+      "definition": "Estropear una comida por añadirle demasiada agua. También, llenar algo o un terreno de agua.",
       "synonyms": [
-        "aguachar",
         "aguar",
-        "encharcar"
+        "estropear con agua",
+        "llenar de agua"
       ],
       "example": {
-        "word": "aguachinó",
-        "text": "La salsa se aguachinó porque le añadieron demasiada agua."
+        "word": "aguachinar",
+        "text": "El exceso de agua aguachinó la salsa."
       },
       "exampleSynonym": {
-        "word": "se aguó",
-        "text": "La salsa se aguó porque le añadieron demasiada agua."
+        "word": "aguar",
+        "text": "El exceso de agua aguó la salsa."
       }
     }
   },
@@ -268456,7 +268536,7 @@
     "entry": "alborotado",
     "remove": [],
     "set": {
-      "definition": "Dicho del pelo, revuelto o enmarañado; de una persona, que obra precipitadamente y sin reflexión; inquieto, díscolo o revoltoso.",
+      "definition": "Si se habla del pelo, significa revuelto. De una persona, inquieta, que actúa sin pensar o causa alboroto.",
       "synonyms": [
         "revuelto (pelo)",
         "atolondrado",
@@ -268602,10 +268682,10 @@
     "entry": "culebron",
     "remove": [],
     "set": {
-      "definition": "Telenovela sumamente larga y melodramática; historia real insólita, lacrimógena y prolongada; coloquialmente, hombre muy astuto y solapado o herpes zóster.",
+      "definition": "Telenovela larga y dramática; también, historia real larga, triste y extraña. En el habla diaria, hombre astuto o enfermedad que causa ampollas dolorosas.",
       "synonyms": [
-        "telenovela melodramática",
-        "drama prolongado",
+        "telenovela larga",
+        "historia dramática",
         "herpes zóster"
       ]
     }
@@ -271047,27 +271127,6 @@
     }
   },
   {
-    "entry": "acuoso",
-    "remove": [
-      "aguoso"
-    ],
-    "set": {}
-  },
-  {
-    "entry": "agujerear",
-    "remove": [
-      "agujerar"
-    ],
-    "set": {}
-  },
-  {
-    "entry": "agustino",
-    "remove": [
-      "agustiniano"
-    ],
-    "set": {}
-  },
-  {
     "entry": "hide-3",
     "remove": [
       "aguardo"
@@ -271488,21 +271547,64 @@
   },
   {
     "entry": "alcahuetear",
-    "remove": [
-      "alcahuetar"
-    ]
+    "remove": [],
+    "set": {
+      "definition": "Ayudar a dos personas a iniciar una relación amorosa. También, ayudar a alguien a ocultar una falta.",
+      "synonyms": [
+        "ayudar a iniciar una relación",
+        "encubrir"
+      ],
+      "example": {
+        "word": "alcahuetear",
+        "text": "No quiso alcahuetear lo que hacía mal su amigo."
+      },
+      "exampleSynonym": {
+        "word": "encubrir",
+        "text": "No quiso encubrir lo que hacía mal su amigo."
+      }
+    }
   },
   {
     "entry": "alcahueteria",
     "remove": [
       "alcahotería"
-    ]
+    ],
+    "set": {
+      "definition": "Ayuda para que dos personas inicien una relación amorosa. También es ayudar a ocultar una falta.",
+      "synonyms": [
+        "ayuda para iniciar una relación",
+        "encubrimiento"
+      ],
+      "example": {
+        "word": "alcahuetería",
+        "text": "La alcahuetería permitió que su amigo ocultara la falta."
+      },
+      "exampleSynonym": {
+        "word": "encubrimiento",
+        "text": "El encubrimiento permitió que su amigo ocultara la falta."
+      }
+    }
   },
   {
     "entry": "alcanzable",
     "remove": [
       "alcanzadizo"
-    ]
+    ],
+    "set": {
+      "definition": "Que se puede alcanzar o conseguir con facilidad.",
+      "synonyms": [
+        "posible",
+        "realizable"
+      ],
+      "example": {
+        "word": "alcanzable",
+        "text": "Con un plan realista, el objetivo es alcanzable."
+      },
+      "exampleSynonym": {
+        "word": "posible",
+        "text": "Con un plan realista, el objetivo es posible."
+      }
+    }
   },
   {
     "entry": "alcoholera",
@@ -271511,18 +271613,35 @@
       "definition": "Fábrica donde se produce alcohol.",
       "synonyms": [
         "fábrica de alcohol"
-      ]
+      ],
+      "example": {
+        "word": "alcoholera",
+        "text": "La alcoholera de la localidad elaboraba alcohol para uso industrial."
+      },
+      "exampleSynonym": {
+        "word": "fábrica de alcohol",
+        "text": "La fábrica de alcohol de la localidad elaboraba alcohol para uso industrial."
+      }
     }
   },
   {
     "entry": "alcoholero",
     "remove": [],
     "set": {
-      "definition": "Adjetivo: perteneciente o relativo a la producción y al comercio del alcohol. Como sustantivo femenino, fábrica donde se produce alcohol.",
+      "definition": "Relacionado con la producción o venta de alcohol. Alcoholera también puede ser una fábrica donde se produce alcohol o un recipiente para alcohol de uso cosmético.",
       "synonyms": [
-        "relativo a la industria del alcohol",
-        "fábrica de alcohol"
-      ]
+        "relacionado con la producción o venta de alcohol",
+        "fábrica de alcohol",
+        "recipiente para alcohol de uso cosmético"
+      ],
+      "example": {
+        "word": "alcoholera",
+        "text": "La alcoholera de la ciudad dio empleo a varias familias."
+      },
+      "exampleSynonym": {
+        "word": "fábrica de alcohol",
+        "text": "La fábrica de alcohol de la ciudad dio empleo a varias familias."
+      }
     }
   },
   {
@@ -271738,5 +271857,874 @@
     "remove": [
       "alfajía"
     ]
+  },
+  {
+    "entry": "aljamel",
+    "remove": [
+      "alhamel"
+    ]
+  },
+  {
+    "entry": "aulagar",
+    "remove": [
+      "aliagar"
+    ]
+  },
+  {
+    "entry": "alicate",
+    "remove": [],
+    "set": {
+      "definition": "Herramienta pequeña de metal con dos brazos que sirve para sujetar objetos o doblar alambre.",
+      "synonyms": [
+        "tenaza",
+        "pinza"
+      ],
+      "example": {
+        "word": "alicate",
+        "text": "Sujetó el alambre con un alicate."
+      },
+      "exampleSynonym": {
+        "word": "tenaza",
+        "text": "Sujetó el alambre con una tenaza."
+      }
+    }
+  },
+  {
+    "entry": "alicuota-tributaria",
+    "remove": [
+      "tasa del impuesto (según el país)"
+    ],
+    "set": {
+      "synonyms": [
+        "tipo impositivo",
+        "porcentaje del impuesto"
+      ]
+    }
+  },
+  {
+    "entry": "alimentador",
+    "remove": [
+      "alimentante"
+    ]
+  },
+  {
+    "entry": "aliron",
+    "remove": [],
+    "set": {
+      "definition": "Exclamación o expresión usada para celebrar una victoria deportiva.",
+      "synonyms": [
+        "grito de celebración"
+      ],
+      "example": {
+        "word": "alirón",
+        "text": "Los aficionados cantaron el alirón al ganar el campeonato."
+      },
+      "exampleSynonym": {
+        "word": "grito de celebración",
+        "text": "Los aficionados lanzaron un grito de celebración al ganar el campeonato."
+      }
+    }
+  },
+  {
+    "entry": "alisado",
+    "remove": [
+      "alisadura"
+    ]
+  },
+  {
+    "entry": "alisar",
+    "remove": [],
+    "set": {
+      "synonyms": [
+        "pulir",
+        "suavizar",
+        "peinar"
+      ],
+      "example": {
+        "word": "alisar",
+        "text": "Alisó la madera antes de pintarla."
+      },
+      "exampleSynonym": {
+        "word": "pulir",
+        "text": "Pulió la madera antes de pintarla."
+      }
+    }
+  },
+  {
+    "entry": "allegar",
+    "remove": [],
+    "unset": [],
+    "set": {
+      "word": "Allegar",
+      "definition": "Reunir o agrupar algo, como fondos, documentos o pruebas.",
+      "synonyms": [
+        "reunir",
+        "juntar",
+        "agrupar"
+      ],
+      "example": {
+        "word": "allegar",
+        "text": "La asociación logró allegar fondos para reparar el centro."
+      },
+      "exampleSynonym": {
+        "word": "reunir",
+        "text": "La asociación logró reunir fondos para reparar el centro."
+      },
+      "situacion": "trabajo"
+    }
+  },
+  {
+    "entry": "almacenaje",
+    "remove": [],
+    "unset": [],
+    "set": {
+      "word": "Almacenaje",
+      "definition": "Acción de guardar bienes durante un tiempo. También, el importe que se paga por conservarlos en un almacén o depósito.",
+      "synonyms": [
+        "almacenamiento",
+        "coste de almacenamiento"
+      ],
+      "example": {
+        "word": "almacenaje",
+        "text": "La empresa cobró el almacenaje de la mercancía por cada día."
+      },
+      "exampleSynonym": {
+        "word": "almacenamiento",
+        "text": "La empresa cobró el almacenamiento de la mercancía por cada día."
+      },
+      "situacion": "trabajo"
+    }
+  },
+  {
+    "entry": "almidonado",
+    "remove": [],
+    "unset": [],
+    "set": {
+      "definition": "Acción de poner almidón en la ropa o prenda planchada con almidón. También describe a alguien muy arreglado, a veces demasiado."
+    }
+  },
+  {
+    "entry": "almohadazo",
+    "remove": [],
+    "unset": [],
+    "set": {
+      "synonyms": [
+        "golpe de almohada",
+        "Almohadillazo"
+      ]
+    }
+  },
+  {
+    "entry": "domador",
+    "remove": [
+      "amansador"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "amarillear",
+    "remove": [
+      "amarillar",
+      "amarillecer"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "amarillento",
+    "remove": [
+      "amarilloso",
+      "amarillejo"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "amarroso",
+    "remove": [
+      "amargoso"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "cuezo",
+    "remove": [
+      "amasadera"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "anquear",
+    "remove": [
+      "amblar"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "feculento",
+    "remove": [
+      "amiláceo"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "amuchiguar",
+    "remove": [
+      "amochiguar"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "demarcar",
+    "remove": [
+      "amojonar"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "amontazgar",
+    "remove": [
+      "amontadgar"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "alpechin",
+    "remove": [
+      "amurca"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "flashback",
+    "remove": [
+      "analepsis"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "anatematizar",
+    "remove": [
+      "anatemizar"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "anieblar",
+    "remove": [
+      "aneblar"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "anfisbena",
+    "remove": [
+      "anfesibena"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "anilla",
+    "remove": [],
+    "set": {
+      "definition": "Aro pequeño que sujeta o permite deslizar un objeto. También, faja de papel que identifica un puro.",
+      "synonyms": [
+        "aro",
+        "argolla"
+      ],
+      "example": {
+        "word": "anilla",
+        "text": "La cortina se desliza por la anilla de la barra."
+      },
+      "exampleSynonym": {
+        "word": "aro",
+        "text": "La cortina se desliza por el aro de la barra."
+      }
+    }
+  },
+  {
+    "entry": "anillar",
+    "remove": [],
+    "set": {
+      "definition": "Sujetar, ceñir o dar forma de anillo a algo.",
+      "synonyms": [
+        "rodear",
+        "sujetar con un aro"
+      ],
+      "example": {
+        "word": "anilló",
+        "text": "El artesano anilló el metal para unir las piezas."
+      },
+      "exampleSynonym": {
+        "word": "rodeó",
+        "text": "El artesano rodeó el metal para unir las piezas."
+      }
+    }
+  },
+  {
+    "entry": "aninado",
+    "remove": [
+      "aniñado"
+    ],
+    "set": {
+      "definition": "Que tiene acciones, comportamiento o aspecto semejantes a los de un niño.",
+      "synonyms": [
+        "infantil",
+        "pueril"
+      ],
+      "example": {
+        "word": "aniñado",
+        "text": "Llevaba un atuendo aniñado."
+      },
+      "exampleSynonym": {
+        "word": "infantil",
+        "text": "Llevaba un atuendo infantil."
+      }
+    }
+  },
+  {
+    "entry": "aninarse",
+    "remove": [
+      "aniñarse"
+    ],
+    "set": {
+      "definition": "Adoptar acciones, comportamiento o aspecto propios de un niño.",
+      "synonyms": [
+        "infantilizarse",
+        "comportarse como un niño"
+      ],
+      "example": {
+        "word": "aniñarse",
+        "text": "Al jugar con su hijo, el adulto se aniñaba."
+      },
+      "exampleSynonym": {
+        "word": "infantilizarse",
+        "text": "Al jugar con su hijo, el adulto se infantilizaba."
+      }
+    }
+  },
+  {
+    "entry": "anisar",
+    "remove": [],
+    "set": {
+      "definition": "Añadir anís o esencia de anís a una comida o bebida.",
+      "synonyms": [
+        "añadir anís",
+        "aromatizar con anís"
+      ],
+      "example": {
+        "word": "anisar",
+        "text": "Puedes anisar la leche con una pizca de esta especia."
+      },
+      "exampleSynonym": {
+        "word": "añadir anís",
+        "text": "Puedes añadir anís a la leche con una pizca de esta especia."
+      }
+    }
+  },
+  {
+    "entry": "anomalo",
+    "remove": [],
+    "set": {
+      "definition": "Irregular o extraño; se aparta de lo normal o habitual.",
+      "example": {
+        "word": "anómalo",
+        "text": "El informe detectó un comportamiento anómalo del sistema."
+      }
+    }
+  },
+  {
+    "entry": "anonadar",
+    "remove": [],
+    "set": {
+      "definition": "1. Reducir a la nada o destruir por completo. 2. Abrumar o dejar muy desconcertado a alguien.",
+      "example": {
+        "word": "anonadar",
+        "text": "La noticia lo anonadó."
+      }
+    }
+  },
+  {
+    "entry": "anorexico",
+    "remove": [],
+    "set": {
+      "definition": "Perteneciente o relativo a la anorexia. Dicho de una persona: que padece anorexia.",
+      "example": {
+        "word": "anoréxico",
+        "text": "El equipo médico atendió a una persona anoréxica."
+      }
+    }
+  },
+  {
+    "entry": "antecedentes",
+    "remove": [],
+    "set": {
+      "definition": "Información que consta oficialmente sobre delitos o condenas anteriores de una persona."
+    }
+  },
+  {
+    "entry": "anteojera",
+    "remove": [],
+    "set": {
+      "definition": "Caja para guardar anteojos. También, prejuicio que impide ver una situación con amplitud.",
+      "synonyms": [
+        "funda para anteojos",
+        "prejuicio",
+        "ideas preconcebidas"
+      ],
+      "example": {
+        "word": "anteojeras",
+        "text": "El equipo debe analizar el problema sin anteojeras."
+      },
+      "exampleSynonym": {
+        "word": "ideas preconcebidas",
+        "text": "El equipo debe analizar el problema sin ideas preconcebidas."
+      }
+    }
+  },
+  {
+    "entry": "antojera",
+    "remove": [
+      "anteojera"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "antiacido",
+    "remove": [],
+    "set": {
+      "definition": "Sustancia que neutraliza el ácido del estómago y alivia la acidez."
+    }
+  },
+  {
+    "entry": "antiadherente",
+    "remove": [],
+    "set": {
+      "example": {
+        "word": "antiadherente",
+        "text": "La sartén tiene una capa antiadherente que evita que se pegue la comida."
+      },
+      "exampleSynonym": {
+        "word": "evita que se pegue",
+        "text": "La sartén tiene una capa que evita que se pegue la comida."
+      }
+    }
+  },
+  {
+    "entry": "antialcoholico",
+    "remove": [],
+    "set": {
+      "definition": "Que combate el alcoholismo; se dice de una campaña o un tratamiento con ese fin.",
+      "synonyms": [
+        "contra el alcoholismo"
+      ],
+      "example": {
+        "word": "antialcohólico",
+        "text": "La asociación organizó una campaña antialcohólica para combatir el alcoholismo."
+      },
+      "exampleSynonym": {
+        "word": "contra el alcoholismo",
+        "text": "La asociación organizó una campaña contra el alcoholismo."
+      }
+    }
+  },
+  {
+    "entry": "antuviador",
+    "remove": [
+      "anticipador"
+    ],
+    "set": {}
+  },
+  {
+    "entry": "anticiclonico",
+    "remove": [],
+    "set": {
+      "definition": "Relacionado con un anticiclón, una zona de alta presión atmosférica.",
+      "synonyms": [
+        "relacionado con un anticiclón"
+      ],
+      "example": {
+        "word": "anticiclónico",
+        "text": "El viento anticiclónico despejó las nubes durante la tarde."
+      },
+      "exampleSynonym": {
+        "word": "relacionado con un anticiclón",
+        "text": "El viento relacionado con un anticiclón despejó las nubes durante la tarde."
+      }
+    }
+  },
+  {
+    "entry": "anticlimax",
+    "remove": [],
+    "set": {
+      "definition": "Momento en que la tensión baja después de un momento culminante.",
+      "synonyms": [
+        "bajada de tensión"
+      ],
+      "example": {
+        "word": "anticlímax",
+        "text": "El último capítulo produjo un anticlímax después de tanta expectativa."
+      },
+      "exampleSynonym": {
+        "word": "bajada de tensión",
+        "text": "El último capítulo produjo una bajada de tensión después de tanta expectativa."
+      }
+    }
+  },
+  {
+    "entry": "antiespasmodico",
+    "remove": [],
+    "set": {
+      "definition": "Que alivia los espasmos. También se usa como sustantivo para un medicamento con ese efecto.",
+      "synonyms": [
+        "medicamento que alivia los espasmos"
+      ],
+      "example": {
+        "word": "antiespasmódico",
+        "text": "El médico indicó un antiespasmódico para aliviar los espasmos."
+      },
+      "exampleSynonym": {
+        "word": "medicamento que alivia los espasmos",
+        "text": "El médico indicó un medicamento que alivia los espasmos."
+      }
+    }
+  },
+  {
+    "entry": "antigualla",
+    "remove": [],
+    "set": {
+      "definition": "Objeto viejo, pasado de moda o sin utilidad; también, una costumbre propia de otra época.",
+      "synonyms": [
+        "objeto pasado de moda",
+        "objeto viejo",
+        "costumbre anticuada"
+      ],
+      "example": {
+        "word": "antigualla",
+        "text": "Esa antigualla ya no se usa."
+      },
+      "exampleSynonym": {
+        "word": "objeto pasado de moda",
+        "text": "Ese objeto pasado de moda ya no se usa."
+      }
+    }
+  },
+  {
+    "entry": "antiguedad",
+    "remove": [],
+    "set": {
+      "definition": "Tiempo que una persona lleva trabajando en una empresa, empleo o institución; puede influir en sus derechos y condiciones laborales.",
+      "synonyms": [
+        "tiempo trabajado",
+        "años de servicio"
+      ],
+      "example": {
+        "word": "antigüedad",
+        "text": "Tiene diez años de antigüedad en la empresa y puede solicitar una revisión de sus condiciones."
+      },
+      "exampleSynonym": {
+        "word": "años de servicio",
+        "text": "Tiene diez años de servicio en la empresa y puede solicitar una revisión de sus condiciones."
+      }
+    }
+  },
+  {
+    "entry": "antijuridico",
+    "remove": [],
+    "set": {
+      "definition": "Contrario al ordenamiento jurídico, es decir, a las leyes y principios que rigen en una sociedad.",
+      "synonyms": [
+        "contrario a derecho",
+        "sin justificación jurídica"
+      ],
+      "example": {
+        "word": "antijurídico",
+        "text": "El tribunal declaró antijurídica la conducta porque vulneraba la ley."
+      },
+      "exampleSynonym": {
+        "word": "contrario a derecho",
+        "text": "El tribunal declaró la conducta contraria a derecho porque vulneraba la ley."
+      }
+    }
+  },
+  {
+    "entry": "antiliberal",
+    "remove": [],
+    "set": {
+      "definition": "Contrario a las ideas del liberalismo o a las personas que las defienden.",
+      "synonyms": [
+        "contrario al liberalismo"
+      ],
+      "example": {
+        "word": "antiliberal",
+        "text": "La propuesta antiliberal restringía la libertad de expresión."
+      },
+      "exampleSynonym": {
+        "word": "contrario al liberalismo",
+        "text": "La propuesta contraria al liberalismo restringía la libertad de expresión."
+      }
+    }
+  },
+  {
+    "entry": "antimicotico",
+    "remove": [],
+    "set": {
+      "definition": "Medicamento o sustancia que previene o trata infecciones causadas por hongos.",
+      "synonyms": [
+        "antifúngico",
+        "medicamento contra los hongos"
+      ],
+      "example": {
+        "word": "antimicótico",
+        "text": "El dermatólogo indicó una crema antimicótica para tratar la infección."
+      },
+      "exampleSynonym": {
+        "word": "antifúngico",
+        "text": "El dermatólogo indicó una crema antifúngica para tratar la infección."
+      }
+    }
+  },
+  {
+    "entry": "antiniebla",
+    "remove": [],
+    "set": {
+      "definition": "Diseñado para ayudar a ver o circular cuando hay niebla; se aplica sobre todo a los faros y otros equipos de vehículos.",
+      "synonyms": [
+        "faro antiniebla",
+        "para circular con niebla"
+      ],
+      "example": {
+        "word": "antiniebla",
+        "text": "El conductor encendió el antiniebla al entrar en la sierra."
+      },
+      "exampleSynonym": {
+        "word": "faro antiniebla",
+        "text": "El conductor encendió el faro antiniebla al entrar en la sierra."
+      }
+    }
+  },
+  {
+    "entry": "antioccidental",
+    "remove": [],
+    "set": {
+      "definition": "Que se opone a los países occidentales, a sus políticas o a su influencia.",
+      "synonyms": [
+        "opuesto a Occidente",
+        "contrario a la influencia occidental"
+      ],
+      "example": {
+        "word": "antioccidental",
+        "text": "El manifiesto defendía una postura antioccidental."
+      },
+      "exampleSynonym": {
+        "word": "opuesto a Occidente",
+        "text": "El manifiesto defendía una postura opuesta a Occidente."
+      }
+    }
+  },
+  {
+    "entry": "antiquisimo",
+    "remove": [],
+    "set": {
+      "definition": "Forma superlativa irregular de «antiguo»: muy antiguo.",
+      "synonyms": [
+        "muy antiguo"
+      ],
+      "example": {
+        "word": "antiquísimo",
+        "text": "El antiquísimo manuscrito se conserva en el archivo."
+      },
+      "exampleSynonym": {
+        "word": "muy antiguo",
+        "text": "El manuscrito muy antiguo se conserva en el archivo."
+      }
+    }
+  },
+  {
+    "entry": "antisocial",
+    "remove": [],
+    "set": {
+      "definition": "Que se opone al orden o a la convivencia social; también, que perjudica a la sociedad.",
+      "synonyms": [
+        "contrario a la convivencia social",
+        "perjudicial para la sociedad"
+      ],
+      "example": {
+        "word": "antisocial",
+        "text": "Fue sancionado por su conducta antisocial."
+      },
+      "exampleSynonym": {
+        "word": "contrario a la convivencia social",
+        "text": "Fue sancionado por una conducta contraria a la convivencia social."
+      }
+    }
+  },
+  {
+    "entry": "antisolar",
+    "remove": [],
+    "set": {
+      "synonyms": [
+        "protector frente al sol",
+        "que protege de la radiación solar"
+      ],
+      "example": {
+        "word": "antisolar",
+        "text": "Eligió unas gafas antisolares para protegerse del sol."
+      },
+      "exampleSynonym": {
+        "word": "protector frente al sol",
+        "text": "Eligió unas gafas con filtro protector frente al sol."
+      }
+    }
+  },
+  {
+    "entry": "antiviral",
+    "remove": [],
+    "set": {
+      "definition": "Dicho de un medicamento, una sustancia o un tratamiento: que se utiliza para combatir los virus.",
+      "synonyms": [
+        "antivírico",
+        "medicamento contra los virus"
+      ],
+      "example": {
+        "word": "antiviral",
+        "text": "El médico indicó un tratamiento antiviral para la infección."
+      },
+      "exampleSynonym": {
+        "word": "antivírico",
+        "text": "El médico indicó un tratamiento antivírico para la infección."
+      }
+    }
+  },
+  {
+    "entry": "antracita",
+    "remove": [],
+    "set": {
+      "definition": "Variedad de carbón mineral muy dura, brillante y rica en carbono.",
+      "synonyms": [
+        "carbón duro"
+      ],
+      "example": {
+        "word": "antracita",
+        "text": "La estufa quema antracita, un carbón duro con alto contenido de carbono."
+      },
+      "exampleSynonym": {
+        "word": "carbón duro",
+        "text": "La estufa quema carbón duro con alto contenido de carbono."
+      }
+    }
+  },
+  {
+    "entry": "antrax",
+    "remove": [],
+    "set": {
+      "definition": "Inflamación bacteriana de varios folículos pilosos, con acumulación de pus.",
+      "synonyms": [
+        "carbunclo",
+        "grupo de forúnculos"
+      ],
+      "example": {
+        "word": "ántrax",
+        "text": "El ántrax le causó una inflamación dolorosa en la piel."
+      },
+      "exampleSynonym": {
+        "word": "grupo de forúnculos",
+        "text": "El grupo de forúnculos le causó una inflamación dolorosa en la piel."
+      }
+    }
+  },
+  {
+    "entry": "antrax-anthrax-disease",
+    "remove": [],
+    "set": {
+      "definition": "Nombre del carbunco, enfermedad infecciosa causada por la bacteria Bacillus anthracis.",
+      "synonyms": [
+        "carbunco",
+        "ántrax maligno"
+      ],
+      "example": {
+        "word": "ántrax",
+        "text": "El ántrax puede transmitirse del ganado a las personas."
+      },
+      "exampleSynonym": {
+        "word": "carbunco",
+        "text": "El carbunco puede transmitirse del ganado a las personas."
+      }
+    }
+  },
+  {
+    "entry": "antropomorfismo",
+    "remove": [],
+    "set": {
+      "definition": "Atribución de forma o cualidades humanas a animales, cosas o seres divinos.",
+      "synonyms": [
+        "atribución de rasgos humanos"
+      ],
+      "example": {
+        "word": "antropomorfismo",
+        "text": "El antropomorfismo aparece cuando un animal habla y actúa como una persona en un cuento."
+      },
+      "exampleSynonym": {
+        "word": "atribución de rasgos humanos",
+        "text": "La atribución de rasgos humanos aparece cuando un animal habla y actúa como una persona en un cuento."
+      }
+    }
+  },
+  {
+    "entry": "apatia",
+    "remove": [],
+    "set": {
+      "definition": "Falta de interés, ánimo, vigor o energía.",
+      "synonyms": [
+        "indiferencia",
+        "desinterés",
+        "desgana",
+        "indolencia"
+      ],
+      "example": {
+        "word": "apatía",
+        "text": "La apatía le quitó las ganas de participar."
+      },
+      "exampleSynonym": {
+        "word": "indiferencia",
+        "text": "La indiferencia le quitó las ganas de participar."
+      }
+    }
+  },
+  {
+    "entry": "apelante",
+    "remove": [],
+    "set": {
+      "definition": "Persona que apela una decisión para pedir que se revise.",
+      "synonyms": [
+        "recurrente"
+      ],
+      "example": {
+        "word": "apelante",
+        "text": "La persona apelante pidió que revisaran la decisión."
+      },
+      "exampleSynonym": {
+        "word": "recurrente",
+        "text": "La persona recurrente pidió que revisaran la decisión."
+      }
+    }
+  },
+  {
+    "entry": "apellidar",
+    "remove": [],
+    "set": {
+      "definition": "Llamar o nombrar a alguien; también, tener el apellido que se indica.",
+      "synonyms": [
+        "llamar",
+        "nombrar",
+        "tener el apellido"
+      ],
+      "example": {
+        "word": "apellidar",
+        "text": "La prensa apellidó «histórico» al acuerdo."
+      },
+      "exampleSynonym": {
+        "word": "llamar",
+        "text": "La prensa llamó «histórico» al acuerdo."
+      }
+    }
   }
 ]

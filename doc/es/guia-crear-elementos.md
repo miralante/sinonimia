@@ -121,19 +121,22 @@ decisión editorial ni duplicar contenido:
    el `id`, la definición y el motivo.
 2. **Busca la palabra en el diccionario del idioma.** Puede aparecer como
    lema (palabra de entrada) o solo como sinónimo, así que no basta con
-   comprobar los lemas. El informe detallado permite localizar coincidencias
-   sin abrir los grandes archivos de datos:
+   comprobar los lemas. El informe detallado muestra lemas, sinónimos,
+   definiciones y ejemplos, y permite localizar coincidencias sin abrir los
+   grandes archivos de datos:
 
    ```sh
    node scripts/content-status.js --detalle --lang {idioma} | rg -i --fixed-strings "{palabra}"
    ```
 
-   **Precaución:** comprueba dónde aparece la palabra antes de decidir si ya
-   está incluida. Si es un lema, revisa si la ficha cubre la misma acepción que
-   la candidata. Si es un sinónimo, revisa a qué ficha pertenece: quizá ya
-   permita encontrar la palabra, aunque una acepción distinta puede justificar
-   una ficha propia. Una coincidencia en un ejemplo no cuenta como lema ni como
-   sinónimo. No descartes ni dupliques la candidata sin revisar la coincidencia.
+   **Precaución:** comprueba tanto el campo como la palabra completa: la
+   búsqueda puede encontrarla dentro de otra palabra, una definición o un
+   ejemplo. Si aparece como lema, revisa si la ficha cubre la misma acepción
+   que la candidata. Si aparece como sinónimo, revisa
+   a qué ficha pertenece: quizá ya permita encontrar la palabra, aunque una
+   acepción distinta puede justificar una ficha propia. Una aparición solo en
+   la definición o el ejemplo no cuenta como lema ni como sinónimo. No descartes
+   ni dupliques la candidata sin revisar la coincidencia.
 3. **Revisa la categoría.** Busca posibles solapamientos de concepto,
    sinónimos y escenarios de ejemplo en la categoría donde iría la nueva
    ficha:
@@ -244,8 +247,11 @@ pasos tanto a candidatas de cualquier fuente como a fichas que ya existen.
   `id`, `situacion` y `definicion`; no lo añadas entre paréntesis al lema
   (ver «Palabras con doble significado» en `SPEC.md`).
 - La minería automática descarta una palabra solo si su lema ya aparece en
-  el campo `palabra` de una entrada. Si aparece únicamente como sinónimo o
-  en un ejemplo, sigue siendo candidata para revisión editorial.
+  el campo `palabra` de una entrada. Si aparece como sinónimo, no la des por
+  ausente ni la descartes automáticamente: revisa qué acepción cubre la ficha
+  y si basta con esa ruta de búsqueda. Solo crea otra entrada si la palabra
+  tiene una acepción independiente que necesita explicación propia. Si aparece
+  únicamente en un ejemplo, todavía no está cubierta como lema ni como sinónimo.
 
 #### 4. Comprueba el alcance y asigna la categoría
 
@@ -299,9 +305,12 @@ redirecciones de búsqueda. Consulta el flujo y el estado de la ingesta en
 ### 3.2 Cómo incorporar los pictogramas
 
 1. Busca el lema en [OpenSymbols](https://www.opensymbols.org/) con
-   `node scripts/search-pictogram.js "<lema>" <idioma>`. Si no encuentras
-   una imagen adecuada, prueba un sinónimo o una descripción breve; el
-   buscador también consulta ARASAAC como alternativa.
+   `node scripts/search-pictogram.js "<lema>" <idioma>` y configura antes
+   `OPENSYMBOLS_SECRET` o `OPENSYMBOLS_TOKEN` para que la búsqueda se haga allí.
+   No guardes estas credenciales en el repositorio. Si no encuentras una
+   imagen adecuada, prueba un sinónimo o una descripción breve; usa ARASAAC
+   como alternativa solo si OpenSymbols no tiene una imagen adecuada o no está
+   disponible.
 2. Elige una imagen que represente el sentido de la ficha. Reutiliza el
    `image.id` de otra entrada si ya tiene una imagen adecuada; si no, guarda
    la imagen como `img/<id>.png` y asigna ese id y un texto alternativo breve

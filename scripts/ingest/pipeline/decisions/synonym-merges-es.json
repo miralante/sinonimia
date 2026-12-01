@@ -2598,5 +2598,12 @@
       "credo-christian-prayer"
     ],
     "reason": "Exact duplicate headword, definition and topic; retain one searchable card."
+  },
+  {
+    "canonical": "anglofono",
+    "aliases": [
+      "anglohablante",
+      "angloparlante"
+    ]
   }
 ]

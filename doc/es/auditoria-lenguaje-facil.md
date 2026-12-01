@@ -6,7 +6,7 @@
 
 La revisión cubre las entradas activas en español e inglés del runtime. Se comprueba cada ficha en contexto: definición, sinónimos y ejemplo. Se aplican [los criterios de lectura fácil en español](spec.md#31-lectura-fácil) y [los criterios en inglés](../en/spec.md#design-principle-easy-read-language).
 
-Un barrido automático de frases largas, definiciones extensas y fórmulas metalingüísticas ayuda a encontrar candidatas. El barrido actual encuentra 105 definiciones ES activas que contienen «coloquial»; son candidatas, no errores confirmados. No cuenta como revisión: cada cambio o exclusión requiere una decisión editorial por ID. Las exclusiones nuevas se anotan con el motivo y la evidencia en `scripts/ingest/pipeline/decisions/editorial-exclusions-<idioma>.json`.
+Un barrido automático de frases largas, definiciones extensas y fórmulas metalingüísticas ayuda a encontrar candidatas. El runtime ES sinonimia-v6280 contiene 35 definiciones activas que incluyen «coloquial»; 35 ya están revisadas y 0 siguen pendientes. Son candidatas, no errores confirmados. El registro recoge 2384 entradas ES y 39 EN activas ya revisadas; quedan 27.150 ES y 25.272 EN pendientes. Los IDs ausentes del índice se cuentan aparte: su ausencia no se considera por sí sola una exclusión editorial. Cada cambio o exclusión requiere una decisión editorial por ID. Las exclusiones nuevas se anotan con el motivo y la evidencia en `scripts/ingest/pipeline/decisions/editorial-exclusions-<idioma>.json`.
 
 ## Lote 1
 
@@ -5767,12 +5767,728 @@ Las ocho fichas estaban activas en el runtime y no constaban como exclusiones ed
 
 Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
 
+## Lote 521
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `champurrar` | Se explica directamente la mezcla de licores y se conserva la indicación de uso habitual con palabras sencillas. [DLE](https://dle.rae.es/champurrar) |
+| ES | `coladera-lenient-school-or-exam-student-slang` | Se aclara el uso estudiantil referido a un centro o examen donde aprobar es fácil. [DLE](https://dle.rae.es/coladera), [coladero](https://dle.rae.es/coladero) |
+| ES | `cona` | Se define la burla directamente y se conserva la información sencilla sobre su registro coloquial y malsonante. [DLE](https://dle.rae.es/co%C3%B1a) |
+| ES | `cona-annoying-thing` | Se explica directamente el sentido de cosa molesta y se indica que es malsonante. [DLE](https://dle.rae.es/co%C3%B1a) |
+| ES | `correntio-light-and-unrestrained` | Se reemplaza la etiqueta «coloquial» por una frase directa sobre moverse o actuar con soltura. [DLE](https://dle.rae.es/corrent%C3%ADo) |
+| ES | `cotilleria` | Se explica la conversación sobre la vida ajena y se expresa su uso habitual sin una etiqueta metalingüística. [DLE](https://dle.rae.es/cotiller%C3%ADa), [cotilleo](https://dle.rae.es/cotilleo) |
+| ES | `cunear` | Se separan en frases breves el sentido de mecer a alguien y el movimiento de lado a lado. [DLE](https://dle.rae.es/cunear) |
+| ES | `cutrez` | Se eliminan la repetición y dos sinónimos cuyas fichas están excluidas; se mantienen en lenguaje sencillo los sentidos de mala calidad y tacañería. [DLE](https://dle.rae.es/cutrez), [cutre](https://dle.rae.es/cutre) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como exclusiones editoriales. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones; para «cutrez» se retiraron de la lista dos variantes cuyas fichas ya estaban excluidas editorialmente.
+
+## Lote 522
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `chapar` | Se reemplazan etiquetas por sentidos directos; se conservan el uso de España y el sentido antiguo con palabras sencillas. El ejemplo y su sinónimo pasan a la situación común de estudiar para un examen. [DLE](https://dle.rae.es/chapar) |
+| ES | `chaveta` | Se simplifican la pieza técnica y los sentidos informales; se quita la etiqueta «coloquial» del sinónimo. [DLE](https://dle.rae.es/chaveta) |
+| ES | `chicharra` | Se acortan los sentidos de cigarra, timbre, juguete y persona habladora; se expresa el uso andaluz con palabras sencillas. [DLE](https://dle.rae.es/chicharra) |
+| ES | `chiflar` | Se explican directamente el silbido, la burla y los usos informales de gustar, beber y perder el juicio. [DLE](https://dle.rae.es/chiflar) |
+| ES | `chirlar` | Se cambia «germanía» por una explicación clara de esa jerga y se reemplaza «parlotear» por frases conocidas en sinónimo y ejemplo. [DLE](https://dle.rae.es/chirlar) |
+| ES | `chuleria` | Se simplifican la arrogancia y la gracia al hablar o moverse; se conserva el sentido de algo bonito o con estilo en España. [DLE](https://dle.rae.es/chuler%C3%ADa), [chulo](https://dle.rae.es/chulo) |
+| ES | `culebron` | Se cambian «lacrimógena» y «solapado» por palabras conocidas; se explica el herpes zóster como enfermedad con ampollas dolorosas. [DLE](https://dle.rae.es/culebr%C3%B3n), [Ministerio de Sanidad](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/enfermedades/ciudadanos/zoster.htm) |
+| ES | `danzante` | Se elimina «sustantivo común en cuanto al género» y se separan con frases sencillas el baile, la habilidad y los sentidos informales. [DLE](https://dle.rae.es/danzante) |
+
+Las ocho fichas se seleccionaron por estar activas en el runtime antes de la edición y no constaban como excluidas. Se revisaron definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
+## Lote 523
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `danzar` | Se explican con frases directas el baile, el movimiento rápido y el uso de meterse en asuntos ajenos. Se simplifican los sinónimos y se conserva el ejemplo de baile. [DLE](https://dle.rae.es/danzar) |
+| ES | `derreniego` | Se sustituye la definición circular por una maldición dicha con enfado; el ejemplo usa el sinónimo sencillo «maldición». [DLE](https://dle.rae.es/derreniego), [reniego](https://dle.rae.es/reniego) |
+| ES | `desaborido` | Se explican directamente los sentidos de falta de sabor o sustancia y el uso para una persona; se cambia «insípido» por «sin sabor». [DLE](https://dle.rae.es/desaborido) |
+| ES | `desagarrar` | Se cambia la etiqueta gramatical por una explicación directa de soltar algo sujeto; se acortan el ejemplo y su sinónimo. [DLE](https://dle.rae.es/desagarrar) |
+| ES | `desaguar` | Se reúnen en dos frases sencillas los sentidos de quitar agua, gastar, desembocar, orinar y evacuar; se ajusta el ejemplo al sentido del río. [DLE](https://dle.rae.es/desaguar) |
+| ES | `desaguisado` | Se explican el daño, la ofensa y el desorden con palabras comunes; se conserva el sentido antiguo de «atrevido» con una marca sencilla. [DLE](https://dle.rae.es/desaguisado) |
+| ES | `desalforjar` | Se simplifican los sentidos de sacar o quitar alforjas y aflojarse la ropa; «caballería» pasa a «animal». [DLE](https://dle.rae.es/desalforjar) |
+| ES | `desasnar` | Se reemplaza la etiqueta gramatical por una explicación directa de enseñar a alguien; se usa «enseñar» como sinónimo en el ejemplo. [DLE](https://dle.rae.es/desasnar) |
+
+Las ocho fichas estaban activas en el runtime antes de la edición y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 524
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `desbautizarse` | Se explica directamente como enfadarse mucho o perder la paciencia; se conserva el ejemplo de la espera y se cambia el sinónimo por una frase clara. [DLE](https://dle.rae.es/desbautizarse) |
+| ES | `descacharrar` | Se cambia la etiqueta gramatical por estropear o romper; se conserva el sentido de perjudicar y el ejemplo de la radio. [DLE](https://dle.rae.es/descacharrar) |
+| ES | `descarnar` | Se explican con palabras comunes los sentidos de quitar carne, adelgazar, quitar partes y gastar dinero por alguien; el ejemplo usa «quitar la carne». [DLE](https://dle.rae.es/descarnar) |
+| ES | `descocarse` | Se cambia «desparpajo y descaro» por actuar con libertad y sin vergüenza; se mantiene la situación de la fiesta. [DLE](https://dle.rae.es/descocarse) |
+| ES | `descuajaringar` | Se explica directamente desunir, descomponer o desconcertar; se conserva el sentido informal de sentir el cuerpo flojo por cansancio. [DLE](https://dle.rae.es/descuajaringar) |
+| ES | `desempedrar` | Se sustituye «empedrado» por «calle pavimentada» y se explican con frases comunes los usos de correrla o pasear por ella. [DLE](https://dle.rae.es/desempedrar) |
+| ES | `desencapotar` | Se resumen con palabras comunes los sentidos del capote, revelar algo, el caballo, el cielo y dejar de estar enojado. [DLE](https://dle.rae.es/desencapotar) |
+| ES | `desenzarzar` | Se explica directamente sacar algo de las zarzas y separar o calmar a quienes discuten; se ajusta el ejemplo al sinónimo «separar». [DLE](https://dle.rae.es/desenzarzar) |
+
+Las ocho fichas estaban activas en el runtime antes de la edición y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 525
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `deslenguar` | Se distinguen el sentido de cortar la lengua y el de hablar sin freno o insultar; el ejemplo usa la conversación. [DLE](https://dle.rae.es/deslenguar) |
+| ES | `desollado` | Se explica el sentido activo de «descarado» y se indica que es antiguo. El sentido del registro base, «acción de desollar», no se presenta como activo. [DLE](https://dle.rae.es/desollado) |
+| ES | `despelotarse-2` | Se explica directamente perder el orden o la formalidad y se mantiene separada esta acepción por su ID. [DLE](https://dle.rae.es/despelotarse) |
+| ES | `despendolarse` | Se conserva el uso de España y se explica con palabras sencillas perder el control y faltar al respeto. [DLE](https://dle.rae.es/despendolarse) |
+| ES | `despepitar` | Se simplifica la corrección activa: contar algo que se estaba callando. El registro base dice «quitar semillas», pero la corrección lo sustituye en runtime; no se registra como exclusión sin evidencia editorial. [DLE](https://dle.rae.es/despepitar) |
+| ES | `despepitar-2` | Se cambia la etiqueta por gritar o hablar muy fuerte con enfado; el ejemplo conserva el contexto del árbitro. [DLE](https://dle.rae.es/despepitar) |
+| ES | `despepitar-3` | Se explica actuar sin pensar en lo que puede pasar; se conserva el ejemplo de responder sin escuchar. [DLE](https://dle.rae.es/despepitar) |
+| ES | `despepitar-4` | Se cambia «sentir gran afición» por «gustarle mucho» y se usa un ejemplo de comida. [DLE](https://dle.rae.es/despepitar) |
+
+Las ocho fichas estaban activas en el runtime antes de la edición y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones. En «desollado» y «despepitar», se conservaron los sentidos distintos del registro base porque una capa editorial aporta el sentido activo; no se presentaron como activos ni se declararon excluidos sin decisión documentada.
+
+## Lote 526
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `dominguero` | Se reducen las explicaciones metalingüísticas y se conservan los sentidos de domingo o festivo, salida recreativa y conducción poco frecuente con poca experiencia. El ejemplo mantiene el uso adjetivo. [DLE](https://dle.rae.es/dominguero) |
+| ES | `galeno` | Se define directamente como médico y se conserva con palabras sencillas la nota de uso informal o humorístico; el ejemplo queda en una consulta concreta. [DLE](https://dle.rae.es/galeno) |
+| ES | `hacer-el-paripe` | Se explica como darse importancia o intentar impresionar; se sustituye el ejemplo vacío por una situación que ilustra la expresión y su sinónimo. [DLE](https://dle.rae.es/parip%C3%A9) |
+| ES | `jorobeta` | Se cambia la etiqueta por una explicación directa de la espalda curvada y se conserva una nota breve de uso informal; se ajusta el ejemplo al significado. [DLE](https://dle.rae.es/jorobeta) |
+| ES | `lagarta` | Se mantiene la acepción insultante y se explica de forma directa; se retira «ramera» por ser menos común y se adapta el ejemplo al tono ofensivo. [DLE](https://dle.rae.es/lagarto) |
+| ES | `maldita` | Se reemplaza la explicación gramatical por una descripción breve de sus usos como adjetivo y como nombre de la lengua humana; se simplifican los sinónimos. [DLE](https://dle.rae.es/maldito) |
+| ES | `mandilon` | Se explica directamente la burla dirigida a un hombre que obedece a su pareja; se conservan los sinónimos y el ejemplo. [DLE](https://dle.rae.es/mandil%C3%B3n) |
+| ES | `manipuleo` | Se explica como manejo de algo, a menudo con las manos; se retira la etiqueta de uso porque no aclara el significado. [DLE](https://dle.rae.es/manipuleo) |
+
+Las ocho fichas estaban activas en el runtime antes de la edición y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 527
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `round2355-enhebrar-figurative` | Se explica directamente como contar muchas cosas seguidas y sin orden; se reemplaza «retahíla» y se ajusta el ejemplo a esa idea. [DLE](https://dle.rae.es/enhebrar) |
+| ES | `round2377-enrollar-persuade` | Se elimina «en uso coloquial» y se explica directamente convencer; el ejemplo aclara quién convence y para qué. [DLE](https://dle.rae.es/enrollar) |
+| ES | `round2377-enrollar-delight` | Se quita la etiqueta de registro y se expresa el sentido como gustar mucho o entusiasmar; se conserva el ejemplo de la película. [DLE](https://dle.rae.es/enrollar) |
+| ES | `round2377-enrollar-absorb` | Se sustituye «dejarse absorber» por concentrarse tanto que se pierde de vista lo demás; se conserva el contexto de la novela. [DLE](https://dle.rae.es/enrollar) |
+| ES | `round2377-enrollar-social` | Se reemplaza la explicación con etiqueta por «llevarse bien con otras personas»; se conserva el ejemplo de los compañeros. [DLE](https://dle.rae.es/enrollar) |
+| ES | `round2377-enrollar-romance` | Se explican con palabras comunes el inicio y la posible brevedad de una relación de pareja o sexual; se conserva el contexto de la fiesta. [DLE](https://dle.rae.es/enrollar) |
+| ES | `round2388-ente-eccentric-person` | Se explica directamente el sentido de persona ridícula o extravagante; se cambia «sujeto» por «persona» en los sinónimos. [DLE](https://dle.rae.es/ente) |
+| ES | `round2406-entretela-secrets` | Se mantiene la nota de uso en plural y se explica «lo oculto» con palabras comunes; se reemplaza «entresijos» por «asuntos ocultos». [DLE](https://dle.rae.es/entretela) |
+
+Las ocho fichas estaban activas en el runtime antes de la edición y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 528
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `round2410-entrujar-pocket` | Se explica directamente como guardar dinero en el bolsillo; se conserva el ejemplo del vendedor y se simplifica el sinónimo. [DLE](https://dle.rae.es/entrujar) |
+| ES | `round2412-envarar-pronominal` | Se elimina «en uso pronominal» y se explica directamente el sentido de volverse arrogante; se ajusta el ejemplo al éxito laboral. [DLE](https://dle.rae.es/envarar) |
+| ES | `round2413-envedijarse-fight` | Se explica directamente el inicio de una pelea y se simplifican los sinónimos y el ejemplo. [DLE](https://dle.rae.es/envedijarse) |
+| ES | `round2418-enzainarse-traitor` | Se sustituye la etiqueta de uso por una explicación directa de ser poco leal o fiable; se conserva la situación de traicionar un acuerdo. [DLE](https://dle.rae.es/enzainarse) |
+| ES | `round2419-enzurronar-enclose` | Se explica directamente meter o encerrar algo dentro de otra cosa; se simplifican el ejemplo y su sinónimo también en la capa editorial que los sobrescribe. [DLE](https://dle.rae.es/enzurronar) |
+| ES | `round2452-escaquear-evade-duty` | Se explica directamente evitar una obligación o tarea; se simplifica el ejemplo en la capa editorial de ejemplos que prevalece en runtime. [DLE](https://dle.rae.es/escaquear) |
+| ES | `round2452-escaqueo-shirk` | Se explica la acción con palabras comunes y se cambia el ejemplo metalingüístico por una queja concreta; se simplifica también la capa editorial de ejemplos. [DLE](https://dle.rae.es/escaqueo) |
+| ES | `round2495-espantajo-person` | Se explica directamente el sentido de persona de aspecto raro y ridículo; se conserva que se usa como insulto. [DLE](https://dle.rae.es/espantajo) |
+
+Las ocho fichas estaban activas en el runtime antes de la edición y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 529
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `mondrigo` | Se quita la etiqueta «coloquial» y se define directamente como persona muy mala o despreciable; se cambian «vil» e «inútil» por palabras comunes en el ejemplo y el sinónimo. [Diccionario de americanismos](https://www.asale.org/damer/m%C3%B3ndrigo) |
+| ES | `naranjo` | Se quita «en uso coloquial» y se explica directamente el sentido de hombre tosco o con poca educación; se ajusta el ejemplo al uso de persona. [DLE](https://dle.rae.es/naranjo) |
+| ES | `rular` | Se elimina una marca de uso que no aclara el sentido «rodar»; el ejemplo muestra una pelota que se mueve. [DLE](https://dle.rae.es/rular) |
+| ES | `zullarse` | Se cambia una explicación técnica por «hacer sus necesidades» y se conserva la forma informal mediante un ejemplo sencillo. [DLE](https://dle.rae.es/zullarse) |
+| ES | `tangar` | Se quitan las etiquetas «coloquial» y «pronominal»; se explican con palabras comunes los dos sentidos activos y se conserva el ejemplo de engaño. [DLE](https://dle.rae.es/tangar) |
+| ES | `mocarra` | Se elimina la fórmula gramatical «com. coloq.» y se explica directamente que es un muchacho que se mete en asuntos de adultos; se reemplaza el ejemplo metalingüístico. |
+| ES | `mocarro` | Se cambia la abreviatura «coloq.» por una explicación directa del moco que cuelga de la nariz; se sustituye el ejemplo metalingüístico. [DLE](https://dle.rae.es/mocarro) |
+| ES | `renidura` | Se sustituye «regañina o reprensión» por la palabra común «regaño» y se ajusta el ejemplo a una situación concreta. [DLE](https://dle.rae.es/re%C3%B1idura) |
+
+Las ocho fichas estaban activas en el runtime antes de la edición y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 530
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `talego` | Se explican directamente el saco y los sentidos de persona ancha, cárcel y billete antiguo; se conserva el ejemplo concreto del saco. [DLE](https://dle.rae.es/talego) |
+| ES | `sacamantecas` | Se describe directamente al criminal y lo que hace; el ejemplo conserva el contexto de la leyenda. [DLE](https://dle.rae.es/sacamantecas) |
+| ES | `tabanazo` | Se explica como bofetada o golpe con la mano abierta; se conserva un ejemplo de golpe. [DLE](https://dle.rae.es/tabanazo) |
+| ES | `modernez` | Se cambia la explicación abstracta por dos frases directas: algo parece demasiado moderno y se dice para criticarlo. [DLE](https://dle.rae.es/modernez) |
+| ES | `trola` | Se define directamente como mentira o engaño; se mantienen solo sinónimos directos y comunes. [DLE](https://dle.rae.es/trola) |
+| ES | `ricacho` | Se explica directamente como persona rica y se conserva la nota de desprecio con palabras sencillas. [DLE](https://dle.rae.es/ricacho) |
+| ES | `zamborondon` | Se cambia la explicación de registro por una descripción directa de algo grueso y poco cuidado. [DLE](https://dle.rae.es/zamborond%C3%B3n) |
+| ES | `tramoyon` | Se explica directamente como una persona que engaña con historias falsas; se conserva un ejemplo concreto. [DLE](https://dle.rae.es/tramoy%C3%B3n) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 531
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `round2612-facha-ridiculous` | Se quita la etiqueta de registro y se explica directamente el sentido de persona o cosa ridícula; se conservan un sinónimo claro y el ejemplo del disfraz. [DLE](https://dle.rae.es/facha) |
+| ES | `round2612-facha-political` | Se explica directamente el insulto político sin «reaccionario»; se mantiene la referencia a ideas fascistas y contrarias a muchos cambios. [DLE](https://dle.rae.es/facha) |
+| ES | `round2612-fachenda-person` | Se sustituye «en lenguaje coloquial» por una explicación directa del hombre presumido; se conserva un solo sinónimo común. [DLE](https://dle.rae.es/fachenda) |
+| ES | `round2615-factotum-meddler` | Se explica la intromisión y el ofrecimiento de ayuda no solicitado; se ajusta el ejemplo a esa idea. [DLE](https://dle.rae.es/fact%C3%B3tum) |
+| ES | `round2631-fantasioso-boastful` | Se quita la etiqueta «en algunos usos coloquiales» y se explica directamente que presume de sí mismo; se revisa el ejemplo y se cambian sinónimos difíciles. [DLE](https://dle.rae.es/fantasioso) |
+| ES | `round2634-faraute-meddlesome` | Se explica directamente que la persona se mete en asuntos ajenos y quiere mandar; se conserva en una frase sencilla que es una palabra antigua e informal. [DLE](https://dle.rae.es/faraute) |
+| ES | `round2663-fiambre-cadaver` | Se reduce la definición a una frase común y se conserva que es una palabra informal; se retiran sinónimos vagos. [DLE](https://dle.rae.es/fiambre) |
+| ES | `round2668-fiero-ugly` | Se retira la etiqueta de uso que no aparece en este sentido del DLE; se explica directamente «feo» y se ajusta el ejemplo a ese sentido. [DLE](https://dle.rae.es/fiero) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 532
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `round3129-inflar-beat` | Se quita la etiqueta y se explica directamente golpear a alguien varias veces; se conservan los ejemplos de la amenaza y de pegar. [DLE](https://dle.rae.es/inflar) |
+| ES | `round3133-infumable-poor-quality` | Se elimina «coloquial» y se define con palabras comunes; se sustituyen dos sinónimos menos claros y se adapta su ejemplo. [DLE](https://dle.rae.es/infumable) |
+| ES | `round3289-lagarton-prostitute` | Se corrige el lema a `lagartona`, forma femenina que corresponde a este sentido; se mantiene de manera sencilla que se usa como insulto y se retira «ramera». [DLE](https://dle.rae.es/lagart%C3%B3n) |
+| ES | `round3338-lesear-bother` | Se reemplaza la etiqueta general por el uso de Chile y se explica con palabras comunes hacer cosas para divertirse o molestar. [DLE](https://dle.rae.es/lesear), [Diccionario de americanismos](https://www.asale.org/damer/lesear) |
+| ES | `round3436-malasombra-clumsy` | Se quita la etiqueta y se explica directamente el sentido de persona torpe; se retira un sinónimo menos común. [DLE](https://dle.rae.es/malasombra) |
+| ES | `round3489-mariposon-euphemism` | Se cambia «eufemismo» por una explicación directa y se avisa con palabras sencillas que puede resultar ofensivo; se reescriben los ejemplos. [DLE](https://dle.rae.es/maripos%C3%B3n) |
+| ES | `round3520-mayusculo-intensifier` | Se elimina la etiqueta «en uso coloquial» y se explica directamente que algo es muy grande. [DLE](https://dle.rae.es/may%C3%BAsculo) |
+| ES | `round3520-maza-person` | Se retira la etiqueta y se resume el sentido de persona pesada y molesta al hablar y tratar con otros. [DLE](https://dle.rae.es/maza) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 533
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `round3520-mazacote-person` | Se quita «en uso coloquial» y se define directamente como persona molesta y pesada; se conserva una nota de uso informal. [DLE](https://dle.rae.es/mazacote) |
+| ES | `round3522-meado-urine` | Se explica la cantidad de orina con palabras comunes y se señala que «meado» es vulgar; se ajustan sinónimos y se cambia el ejemplo de laboratorio por uno corriente. [DLE](https://dle.rae.es/meado) |
+| ES | `mocho-4` | Se corrige el lema a `mocha`, la forma femenina que el DLE usa con el sentido de «cabeza»; se mantiene la nota de uso informal y se retira «testa». [DLE](https://dle.rae.es/mocho) |
+| ES | `monis-2` | Se simplifica la definición de dinero, se conserva que es un uso informal y que suele aparecer en plural; se retira un sinónimo que solo repite una variante. [DLE](https://dle.rae.es/moni) |
+| ES | `regodeo-2` | Se explica directamente como diversión o fiesta; se quita la etiqueta y se cambia «jolgorio» por «fiesta». [DLE](https://dle.rae.es/regodeo) |
+| ES | `sabroso-5` | Se cambia «ligeramente salado» por «un poco salado» y se conserva una nota sencilla sobre el uso informal; se ajusta el sinónimo y el ejemplo. [DLE](https://dle.rae.es/sabroso) |
+| ES | `sacacuartos-2` | Se explica directamente que la persona se aprovecha de otros para sacarles dinero; se conserva una nota sencilla de uso informal y se mantiene el ejemplo de engaño. [DLE](https://dle.rae.es/sacacuartos) |
+| ES | `revolcar-have-sex-colloquial` | Se sustituye «mantener relaciones sexuales» por «tener sexo» y se conserva el uso informal; se reescriben los ejemplos con la misma situación. [DLE](https://dle.rae.es/revolcar) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 534
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `revolcar-fail-a-student-colloquial` | Se explica directamente el sentido de suspender a alguien en un examen y se conserva la nota de uso informal; se mantienen los ejemplos equivalentes. [Cambridge](https://dictionary.cambridge.org/dictionary/spanish-english/revolcar), [Diccionario del argot](https://moodle2.units.it/pluginfile.php/578198/mod_resource/content/1/Diccionario%20del%20argot%20-%20Delfin%20Carbonell%20Basset.pdf) |
+| ES | `traspintar-turn-out-opposite-to-expectation` | Se explica directamente que algo sale al revés de lo esperado; se ajusta el sinónimo a su forma pronominal y se conserva el ejemplo de la negociación. [DLE](https://dle.rae.es/traspintar) |
+| ES | `trapicheo-shady-scheming` | Se sustituye «maniobras» y «poco legal» por palabras más comunes; se conserva que el trato puede ser ilegal y el ejemplo entre vendedores. [DLE](https://dle.rae.es/trapicheo), [DLE, trapichear](https://dle.rae.es/trapichear) |
+| ES | `sotana-beating` | Se define directamente como paliza y se cambia «tunda» por el sinónimo más común «paliza»; se mantiene el ejemplo deportivo. [DLE](https://dle.rae.es/sotana) |
+| ES | `trasto-mischievous-person-or-child` | Se quita la mención innecesaria a la edad y se explica directamente que es una persona revoltosa y traviesa; se rehace el ejemplo sin cambiar la situación. [DLE](https://dle.rae.es/trasto) |
+| ES | `solfa-colloquial-scolding` | Se define directamente como un regaño fuerte; se conserva el registro informal y se adapta el ejemplo al sinónimo. La acepción de reprimenda aparece en el argot local de Pradejón; también se documenta «poner en solfa» con el sentido de regañar. [Ayuntamiento de Pradejón](https://pradejon.es/argot-pradejonero), [Diccionario del argot](https://moodle2.units.it/pluginfile.php/578198/mod_resource/content/1/Diccionario%20del%20argot%20-%20Delfin%20Carbonell%20Basset.pdf) |
+| ES | `teca-discoteca-acortamiento` | Se cambia la explicación metalingüística por «discoteca» y se conserva una nota sencilla sobre el uso informal. [Diccionario del argot](https://moodle2.units.it/pluginfile.php/578198/mod_resource/content/1/Diccionario%20del%20argot%20-%20Delfin%20Carbonell%20Basset.pdf) |
+| ES | `zullarse-pass-gas` | Se reemplaza la explicación técnica por «soltar gases»; se conserva el uso informal y se cambia el ejemplo por una situación corriente sin mencionar menores. [DLE](https://dle.rae.es/zullarse) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 535
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `tremolina-noisy-commotion` | Se quita «en uso coloquial» y se explica directamente el alboroto de voces; se conservan el sinónimo y el ejemplo. [DLE](https://dle.rae.es/tremolina) |
+| ES | `zamborondon-clumsy-person` | Se quita «en uso coloquial» y se explica directamente que la persona es torpe; se conservan el sinónimo y el ejemplo. [DLE](https://dle.rae.es/zamborotudo) |
+
+Las dos fichas estaban activas en el runtime y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 536
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `abalanzar` | Se explica directamente el sentido pronominal y se conserva el sentido transitivo poco usado con una nota sencilla; se corrigen el ejemplo y su sinónimo. [DLE](https://dle.rae.es/abalanzar) |
+| ES | `acuchillar` | Se resumen los sentidos con verbos comunes y se marca como antiguo el uso referido a prendas; el ejemplo muestra el trabajo en madera. [DLE](https://dle.rae.es/acuchillar) |
+| ES | `adulterar` | Se simplifican los sentidos de cambiar una sustancia y alterar algo; se explica con palabras claras el sentido desusado sobre relaciones fuera del matrimonio. Se ajustan los sinónimos y el ejemplo. [DLE](https://dle.rae.es/adulterar) |
+| ES | `adusto` | Se quita la etiqueta gramatical y se explican con palabras comunes los sentidos aplicados a personas y cosas; se simplifican los sinónimos. [DLE](https://dle.rae.es/adusto) |
+| ES | `afanar` | Se eliminan las etiquetas gramaticales y se definen directamente los dos sentidos de esfuerzo y trabajo; el ejemplo refleja el uso pronominal más habitual. [DLE](https://dle.rae.es/afanar) |
+| ES | `afincar` | Se sustituyen las etiquetas gramaticales por los sentidos directos; se conserva como antiguo el sentido de insistir con empeño y se simplifican el sinónimo y el ejemplo. [DLE](https://dle.rae.es/afincar), [DLE, ahincar](https://dle.rae.es/ahincar) |
+| ES | `agobiar` | Se resumen los sentidos principales con verbos comunes y se conserva, como poco frecuente, el sentido de doblar el cuerpo. [DLE](https://dle.rae.es/agobiar) |
+| ES | `ajetrear` | Se explican directamente los sentidos transitivo y pronominal; se cambia el ejemplo por una situación corriente sin mencionar menores. [DLE](https://dle.rae.es/ajetrear) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 537
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `algarabia` | Se quita la etiqueta gramatical y se explica directamente el griterío; se conserva como poco usado el sentido de «lengua árabe». [DLE](https://dle.rae.es/algarab%C3%ADa) |
+| ES | `anublar` | Se explican directamente los sentidos del cielo y las plantas; los otros dos se marcan con una nota sencilla sobre su uso antiguo. [DLE](https://dle.rae.es/anublar) |
+| ES | `aojar` | Se sustituyen las etiquetas de uso por una nota sencilla; se explican el daño con la mirada, el sentido antiguo de mirar y la acción de ahuyentar animales. [DLE](https://dle.rae.es/aojar), [DLE, ojear](https://dle.rae.es/ojear) |
+| ES | `aparroquiado` | Se elimina la explicación gramatical y se expresa con palabras comunes el sentido referido a negocios; el Tesoro histórico documenta ese uso. [DLE](https://dle.rae.es/aparroquiado), [Tesoro histórico, aparroquiar](https://temporalweb.asale.org/tdhle/aparroquiar) |
+| ES | `apodar` | Se explican directamente los sentidos de poner o recibir un apodo; se conservan con una nota sencilla los sentidos antiguos. [DLE](https://dle.rae.es/apodar) |
+| ES | `apoderar` | Se sustituyen las etiquetas gramaticales por explicaciones directas de dar poder y tomar algo bajo el propio control. [DLE](https://dle.rae.es/apoderar) |
+| ES | `apolillar` | Se quita «dicho de la polilla» y la etiqueta pronominal; se eligen verbos comunes y se simplifican los sinónimos y el ejemplo. [DLE](https://dle.rae.es/apolillar) |
+| ES | `arrugar` | Se explica directamente el sentido físico y el de echarse atrás por miedo; se corrige el ejemplo para que «fruncir» encaje en la misma situación. [DLE](https://dle.rae.es/arrugar) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 538
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `abonare` | Se elimina la explicación gramatical y se define el documento por el pago y su fecha; se conserva «pagaré» como sinónimo. [DLE](https://dle.rae.es/abonar%C3%A9) |
+| ES | `abortivo` | Se quitan las etiquetas gramaticales y se explican directamente sus dos sentidos; se cambia el ejemplo clínico por uno claro. [DLE](https://dle.rae.es/abortivo) |
+| ES | `adjetivo` | Se sustituye «califica al sustantivo» por una explicación cotidiana y se cambia el sinónimo gramatical por una frase clara. [DLE](https://dle.rae.es/adjetivo) |
+| ES | `adosar` | Se elimina la etiqueta gramatical y se explica directamente que algo queda pegado o apoyado junto a otra cosa; se rehace el ejemplo. [DLE](https://dle.rae.es/adosar) |
+| ES | `adquirente` | Se quitan las etiquetas gramaticales y la jerga legal; se define a la persona que compra o recibe un bien o derecho. [DLE](https://dle.rae.es/adquirente) |
+| ES | `adquisitivo` | Se explica directamente su relación con las compras y se aclara «poder adquisitivo»; se ajusta el sinónimo del ejemplo. [DLE](https://dle.rae.es/adquisitivo) |
+| ES | `adscribir` | Se quita la etiqueta gramatical y se explican por separado la inclusión en un grupo y la atribución de una causa o autor. [DLE](https://dle.rae.es/adscribir) |
+| ES | `aduanero` | Se explican directamente el trabajo de revisión fronteriza y la persona que lo realiza; se simplifican sinónimos y ejemplo en la capa que sobrescribía la ficha. [DLE](https://dle.rae.es/aduanero) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 539
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `adormilarse` | Se explica directamente como quedarse medio dormido; se conserva un ejemplo cotidiano. [DLE](https://dle.rae.es/adormilarse) |
+| ES | `aducir` | Se cambia la etiqueta verbal por la acción de presentar razones o pruebas; se ajusta el ejemplo. [DLE](https://dle.rae.es/aducir) |
+| ES | `aductor` | Se explica el movimiento hacia el centro del cuerpo y se conserva el sentido del músculo. [DLE](https://dle.rae.es/aductor), [DLE, aducción](https://dle.rae.es/aducci%C3%B3n) |
+| ES | `aduenarse` | Se explican por separado quedarse con algo y el sentido de una emoción que domina. [DLE](https://dle.rae.es/adue%C3%B1arse) |
+| ES | `adular` | Se explica directamente el elogio interesado y se conserva que puede ser excesivo. [DLE](https://dle.rae.es/adular) |
+| ES | `adverbial` | Se sustituye la explicación gramatical por lo que indica; se rehace el ejemplo para mostrarlo. [DLE](https://dle.rae.es/adverbial) |
+| ES | `adverso` | Se eliminan las etiquetas de categoría y se conservan los sentidos desfavorable y de oposición. [DLE](https://dle.rae.es/adverso) |
+| ES | `adyuvante` | Se explican directamente la ayuda general y el uso médico; se mantiene el ejemplo de tratamiento. [DLE](https://dle.rae.es/adyuvante) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como excluidas. Se revisaron definición, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 540
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `aerofagia` | Se explica el exceso de aire en el estómago y se conserva la referencia a sus molestias. [DLE](https://dle.rae.es/aerofagia) |
+| ES | `aerografo` | Se elimina la etiqueta técnica y se explica cómo la herramienta rocía pintura. [DLE](https://dle.rae.es/aer%C3%B3grafo) |
+| ES | `aeronautico` | Se sustituye la etiqueta adjetiva por una referencia directa a los aviones y al transporte por aire. [DLE](https://dle.rae.es/aeron%C3%A1utico) |
+| ES | `aerotaxi` | Se explica que es un avión pequeño que se alquila para un viaje fuera de horario regular. [DLE](https://dle.rae.es/aerotaxi) |
+| ES | `aerotransportar` | Se cambia la etiqueta verbal por «llevar en avión» y se rehace el ejemplo. [DLE](https://dle.rae.es/aerotransportar) |
+| ES | `afabilidad` | Se define como trato amable y se cambia el ejemplo por una situación cotidiana. [DLE](https://dle.rae.es/afabilidad) |
+| ES | `afamar` | Se explica directamente que algo o alguien se vuelve famoso; se ajusta el ejemplo. [DLE](https://dle.rae.es/afamar) |
+| ES | `afanado` | Se sustituye la etiqueta adjetiva y «afán» por expresiones comunes; se mantienen sus dos sentidos. [DLE](https://dle.rae.es/afanado) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como excluidas. Se revisaron definición, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 541
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `afanoso` | Se distinguen el trabajo que requiere esfuerzo y la persona que trabaja con empeño. [DLE](https://dle.rae.es/afanoso) |
+| ES | `afear` | Se explican directamente sus sentidos de empeorar el aspecto y criticar una conducta. [DLE](https://dle.rae.es/afear) |
+| ES | `afectividad` | Se quitan la etiqueta y la explicación psicológica; se expresan directamente los sentimientos y la reacción emocional. [DLE](https://dle.rae.es/afectividad) |
+| ES | `afectivo` | Se elimina la etiqueta adjetiva y se explica su relación con sentimientos y emociones. [DLE](https://dle.rae.es/afectivo) |
+| ES | `afelpado` | Se cambia la comparación con «felpa» por una explicación directa de su superficie. [DLE](https://dle.rae.es/afelpado) |
+| ES | `afeminar` | Se explican directamente la acción y su uso pronominal; se conserva una nota sencilla sobre el posible insulto. [DLE](https://dle.rae.es/afeminar) |
+| ES | `aficionar` | Se cambia la etiqueta verbal por la idea de hacer que algo guste; se conserva el sentido pronominal. [DLE](https://dle.rae.es/aficionar) |
+| ES | `afiladora` | Se sustituyen la etiqueta y los detalles técnicos por la máquina y la persona que afila. [DLE](https://dle.rae.es/afilador) |
+
+Las ocho fichas estaban activas en el runtime y no constaban como excluidas. Se revisaron definición, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 542
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `aflamencado` | Se explica directamente su relación con el flamenco y se conservan ejemplos claros. [DLE](https://dle.rae.es/aflamencado) |
+| ES | `aflictivo` | Se cambia «aflicción» por palabras comunes y se eligen sinónimos que encajan con el ejemplo. [DLE](https://dle.rae.es/aflictivo) |
+| ES | `afligir` | Se resumen los sentidos de causar tristeza, dolor o preocupación y de sentirse así. [DLE](https://dle.rae.es/afligir) |
+| ES | `afluente` | Se explican directamente el río que llega a otro mayor y el uso de muchas palabras. [DLE](https://dle.rae.es/afluente) |
+| ES | `afonico` | Se explican por separado la pérdida o debilidad de la voz y el sonido débil. [DLE](https://dle.rae.es/af%C3%B3nico) |
+| ES | `aforismo` | Se sustituye la explicación abstracta por una frase breve que expresa una idea o enseñanza. [DLE](https://dle.rae.es/aforismo) |
+| ES | `afrancesar` | Se explica directamente dar o adoptar un estilo francés; se simplifican los sinónimos. [DLE](https://dle.rae.es/afrancesar) |
+| ES | `afrentar` | Se explican con verbos comunes el insulto y el sentido de sentir vergüenza. [DLE](https://dle.rae.es/afrentar) |
+
+Las ocho fichas estaban activas en el runtime antes de la revisión y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 543
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `afrodisiaco` | Se explica directamente su efecto; el ejemplo muestra una afirmación de un anuncio, no un hecho médico. [DLE](https://dle.rae.es/afrodis%C3%ADaco) |
+| ES | `afrutado` | Se sustituye la etiqueta adjetiva por «sabe o huele a fruta» y se corrige el ejemplo del sinónimo. [DLE](https://dle.rae.es/afrutado) |
+| ES | `aftoso` | Se explica qué son las aftas con palabras sencillas y se conserva el sentido de relación. [DLE](https://dle.rae.es/aftoso) |
+| ES | `agachar` | Se quitan las etiquetas gramaticales y se explican con claridad los sentidos del cuerpo y la postura. [DLE](https://dle.rae.es/agachar) |
+| ES | `agape` | Se incluyen el sentido de comida de celebración y el uso religioso antiguo. [DLE](https://dle.rae.es/%C3%A1gape) |
+| ES | `agarradera` | Se sustituye la etiqueta de género por una explicación directa de la pieza para agarrar. [DLE](https://dle.rae.es/agarradera) |
+| ES | `agarron` | Se explican el tirón y el sentido regional de pelea breve con palabras comunes. [DLE](https://dle.rae.es/agarr%C3%B3n) |
+| ES | `agarrotar` | Se simplifican la acción con cuerdas y el sentido de poner rígida una parte del cuerpo. [DLE](https://dle.rae.es/agarrotar) |
+
+Las ocho fichas estaban activas en el runtime antes de la revisión y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 544
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `agasajado` | Se explica quién recibe regalos o atenciones y se quita la etiqueta gramatical. [DLE](https://dle.rae.es/agasajado) |
+| ES | `agasajar` | Se sustituyen la etiqueta verbal y «deferencia» por palabras comunes. [DLE](https://dle.rae.es/agasajar) |
+| ES | `agasajo` | Se resumen la atención y el regalo con palabras directas. [DLE](https://dle.rae.es/agasajo) |
+| ES | `agata` | Se elimina el término mineralógico y se conservan las bandas de colores. [DLE](https://dle.rae.es/%C3%A1gata) |
+| ES | `agenciar` | Se explica directamente conseguir algo haciendo lo necesario; se cambia el ejemplo. [DLE](https://dle.rae.es/agenciar) |
+| ES | `agigantar` | Se explican el efecto de hacer algo enorme y el sentido de crecer. [DLE](https://dle.rae.es/agigantar) |
+| ES | `agilizar` | Se explica directamente hacer algo más rápido y fácil. [DLE](https://dle.rae.es/agilizar) |
+| ES | `agitado` | Se explica directamente el pulso rápido o la respiración rápida. [DLE](https://dle.rae.es/agitado) |
+
+Las ocho fichas estaban activas antes de la revisión. La ficha revisada fue `agitado`; la entrada `agitado-1562-2` es distinta y sigue excluida en `editorial-exclusions-es.json`, con el motivo «Candidato incluido en la auditoría editorial; excluir del runtime y de futuras ingestas». No se añadieron exclusiones.
+
+## Lote 545
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `aglomerado` | Se distinguen el material compacto y el combustible con palabras comunes; el ejemplo y el sinónimo corresponden al combustible. [DLE](https://dle.rae.es/aglomerado) |
+| ES | `aglomerar` | Se quitan las etiquetas gramaticales y se explica el sentido de juntar cosas o personas; el ejemplo muestra una multitud. [DLE](https://dle.rae.es/aglomerar) |
+| ES | `agnosticismo` | Se explica directamente la idea de que no podemos saber si Dios existe; el ejemplo la sitúa en una conversación. [DLE](https://dle.rae.es/agnosticismo) |
+| ES | `agnostico` | Se explican con palabras sencillas la creencia y el uso para una persona; se adapta el ejemplo al sinónimo. [DLE](https://dle.rae.es/agn%C3%B3stico) |
+| ES | `agobiador` | Se reemplaza la definición circular por cansancio o preocupación; el ejemplo muestra un ruido que impide dormir. [DLE](https://dle.rae.es/agobiador) |
+| ES | `agolpar` | Se explica juntar de golpe y el uso para personas que se juntan; se ilustra una multitud en una entrada. [DLE](https://dle.rae.es/agolpar) |
+| ES | `agonico` | Se cambia «que agoniza» por una explicación directa sobre los últimos momentos antes de morir. [DLE](https://dle.rae.es/ag%C3%B3nico) |
+| ES | `agonizar` | Se explican con palabras comunes el sentido de estar cerca de morir y los sentidos figurados de sufrir mucho o estar por terminar. [DLE](https://dle.rae.es/agonizar) |
+
+Las ocho fichas estaban activas en el runtime v6259 antes de la revisión y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 546
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `agorafobia` | Se explica el miedo a no poder salir o pedir ayuda; el ejemplo muestra una situación cotidiana y evita limitarlo a espacios abiertos. [DLE](https://dle.rae.es/agorafobia), [NHS](https://www.nhs.uk/mental-health/conditions/agoraphobia/) |
+| ES | `agorar` | Se explica directamente el anuncio de algo malo y se conserva como uso antiguo el sentido de predecir con señales. [DLE](https://dle.rae.es/agorar) |
+| ES | `agorero` | Se sustituyen las etiquetas gramaticales y «agüeros» por palabras comunes; el ejemplo refleja el sentido pesimista. [DLE](https://dle.rae.es/agorero) |
+| ES | `agotable` | Se reemplaza la definición circular por «que puede acabarse»; el ejemplo y el sinónimo describen un recurso limitado. [DLE](https://dle.rae.es/agotable) |
+| ES | `agotamiento-laboral` | Se quita la metáfora «vacío» y la duración no justificada; se explican el cansancio, la distancia del trabajo y el menor rendimiento. [OMS](https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon) |
+| ES | `agotante` | Se cambia la definición circular por «que cansa mucho» y se conserva el ejemplo de la caminata. [DLE](https://dle.rae.es/agotante) |
+| ES | `agraciado` | Se explican por separado el atractivo y la buena suerte; se corrige el ejemplo para que coincida con el sinónimo. [DLE](https://dle.rae.es/agraciado) |
+| ES | `agraciar` | Se sustituyen etiquetas y «gracia» por palabras comunes; se mantienen los sentidos de mejorar el aspecto y conceder un favor. [DLE](https://dle.rae.es/agraciar) |
+
+Las ocho fichas estaban activas en el runtime v6260 antes de la revisión y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 547
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `agravador` | Se quita la etiqueta gramatical y se explica directamente que algo empeora una situación; el ejemplo concreta el efecto de la falta de descanso. [DLE](https://dle.rae.es/agravador) |
+| ES | `agravante-lexical1` | Se reemplazan etiquetas y «agravatorio» por una explicación directa; el ejemplo conserva el sentido de aumentar el daño o el riesgo. [DLE](https://dle.rae.es/agravante) |
+| ES | `agravar` | Se eliminan etiquetas gramaticales y palabras difíciles; se mantienen los sentidos de empeorar, aumentar el peso, exagerar la gravedad y cargar impuestos. [DLE](https://dle.rae.es/agravar) |
+| ES | `agraviante` | Se cambia la definición circular y se explican con palabras comunes el uso para algo ofensivo y para quien ofende. [DLE](https://dle.rae.es/agraviante) |
+| ES | `agraviar` | Se sustituyen la etiqueta verbal y «agravio» por acciones directas: ofender, perjudicar o tratar injustamente. [DLE](https://dle.rae.es/agraviar) |
+| ES | `agravio` | Se resumen en dos frases los sentidos de ofensa contra la fama o el honor y de daño a derechos o intereses. [DLE](https://dle.rae.es/agravio) |
+| ES | `agremiar` | Se sustituyen las etiquetas gramaticales y «gremio» por una explicación sencilla sobre unir a personas del mismo oficio. [DLE](https://dle.rae.es/agremiar) |
+| ES | `agresion` | Se explican directamente el ataque que busca hacer daño y el ataque armado de un país contra otro; se quitan las afirmaciones legales generales. [DLE](https://dle.rae.es/agresi%C3%B3n) |
+
+Las ocho fichas estaban activas en el runtime v6261 antes de la revisión y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
+## Lote 548
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `amoscarse` | Se explica directamente la desconfianza y se cambia la etiqueta «coloquial» por una nota sencilla sobre el uso informal; se conserva el ejemplo de sospecha. [DLE](https://dle.rae.es/amoscar) |
+| ES | `agresor` | Se simplifican la definición y el ejemplo; se conserva el uso para una persona y para un país atacante sin afirmar culpabilidad legal. [DLE](https://dle.rae.es/agresor) |
+| ES | `agreste` | Se expresan en dos frases los sentidos de campo, terreno sin cultivar y persona poco amable; se simplifican el paisaje y su sinónimo. [DLE](https://dle.rae.es/agreste) |
+| ES | `agriar` | Se quitan las etiquetas gramaticales y los sinónimos técnicos; se conservan los sentidos de volver agrio un alimento y hacer que alguien se enoje. [DLE](https://dle.rae.es/agriar) |
+| ES | `agricultura` | Se reemplaza la definición técnica por la actividad de cultivar la tierra; se cambia el sinónimo por una frase más clara y se ajusta el ejemplo. [DLE](https://dle.rae.es/agricultura) |
+| ES | `agrietar` | Se quitan la etiqueta y los términos similares poco comunes; se explica directamente hacer grietas y que algo se agriete. [DLE](https://dle.rae.es/agrietar) |
+| ES | `agrimensor` | Se reemplaza la definición circular por una explicación directa de medir terrenos y marcar sus límites; se simplifica el sinónimo. [DLE](https://dle.rae.es/agrimensor) |
+| ES | `agrimensura` | Se cambia la definición técnica por medir terrenos y conocer sus límites; se simplifican el ejemplo y el sinónimo. [DLE](https://dle.rae.es/agrimensura) |
+
+Las ocho fichas estaban activas en el runtime antes de la revisión y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos en contexto. No se añadieron exclusiones.
+
+## Lote 549
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `agro` | Se explica directamente el campo y el uso para las actividades agrícolas y ganaderas. [DLE](https://dle.rae.es/agro) |
+| ES | `agroindustria` | Se cambia la lista técnica de materias primas por una explicación breve del conjunto de industrias. [DLE](https://dle.rae.es/agroindustria) |
+| ES | `agronomia` | Se explica la ciencia con palabras comunes y se cambia el ejemplo por una situación de trabajo. [DLE](https://dle.rae.es/agronom%C3%ADa) |
+| ES | `agrumar` | Se quitan la etiqueta verbal y la explicación redundante; el ejemplo muestra cómo se forman grumos. [DLE](https://dle.rae.es/agrumar) |
+| ES | `agrupable` | Se quita la etiqueta gramatical y se reemplaza «susceptible» por «se puede juntar». [DLE](https://dle.rae.es/agrupable) |
+| ES | `agrupador` | Se explican directamente sus usos para algo o alguien que reúne elementos; se simplifican el sinónimo y el ejemplo. [DLE](https://dle.rae.es/agrupador) |
+| ES | `agrupar` | Se quita la etiqueta verbal y se explican con palabras comunes el sentido de juntar y el uso pronominal. [DLE](https://dle.rae.es/agrupar) |
+| ES | `agrura` | Se explica el sabor ácido y el uso para el ardor de estómago en algunos países; se ajustan el sinónimo y el ejemplo. [DLE](https://dle.rae.es/agrura) |
+
+Las ocho fichas estaban activas en el runtime antes de la revisión y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 550
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `aguachinar` | Se quitan la etiqueta y los detalles repetidos; se explican el daño por exceso de agua y el uso para terrenos. [DLE](https://dle.rae.es/aguachinar) |
+| ES | `aguadilla` | Se explica directamente la broma de sumergir la cabeza y se cambia el sinónimo difícil. [DLE](https://dle.rae.es/aguadilla) |
+| ES | `aguamarina` | Se reemplaza la definición mineralógica por una explicación de la piedra y su color. [DLE](https://dle.rae.es/aguamarina) |
+| ES | `aguamiel` | Se explican con palabras comunes el jugo del maguey y el agua con miel; se conserva el uso de México. [DLE](https://dle.rae.es/aguamiel) |
+| ES | `aguanoso` | Se quita la etiqueta y se explica directamente que algo está lleno de agua o muy húmedo. [DLE](https://dle.rae.es/aguanoso) |
+| ES | `aguantable` | Se sustituye la explicación larga por «que se puede aguantar». [DLE](https://dle.rae.es/aguantable) |
+| ES | `aguantaderas` | Se quita la etiqueta gramatical y se explica directamente como paciencia para soportar algo difícil. [DLE](https://dle.rae.es/aguantaderas) |
+| ES | `aguantador` | Se quita la etiqueta gramatical y se explica directamente quién aguanta bien el esfuerzo o el dolor. [DLE](https://dle.rae.es/aguantador) |
+
+Las ocho fichas estaban activas en el runtime antes de la revisión y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 551
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `aguar` | Se explica directamente cómo se rebaja un líquido y cómo se estropea un momento alegre. [DLE](https://dle.rae.es/aguar) |
+| ES | `aguarras` | Se explica el uso del aguarrás para diluir pintura y limpiar pinceles. [DLE](https://dle.rae.es/aguarr%C3%A1s) |
+| ES | `aguazal` | Se explica directamente como terreno bajo donde queda agua de lluvia. [DLE](https://dle.rae.es/aguazal) |
+| ES | `aguazar` | Se sustituye la etiqueta gramatical por la acción de llenar de agua un terreno. [DLE](https://dle.rae.es/aguazar) |
+| ES | `agudizar` | Se explica cómo aumenta un dolor o problema y cómo se afinan los sentidos. [DLE](https://dle.rae.es/agudizar) |
+| ES | `aguerrido` | Se expresa con palabras comunes que alguien es valiente o tiene experiencia en una actividad. [DLE](https://dle.rae.es/aguerrido) |
+| ES | `aguijar` | Se explica cómo apurar a un animal y animar a una persona. [DLE](https://dle.rae.es/aguijar) |
+| ES | `aguijonazo` | Se explican el pinchazo, el estímulo fuerte y el comentario hiriente. [DLE](https://dle.rae.es/aguijonazo) |
+
+Estas ocho fichas estaban activas en el runtime v6265 y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 552
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `aguijonear` | Se explican el pinchazo y el uso de insistir o animar a alguien. [DLE](https://dle.rae.es/aguijonear) |
+| ES | `aguinaldo` | Se resume como regalo y pago extra, con ejemplos sencillos y sin notas sobre variaciones por país. [DLE](https://dle.rae.es/aguinaldo) |
+| ES | `agujerear` | Se mantiene la definición breve y directa; se quita la etiqueta gramatical. [DLE](https://dle.rae.es/agujerear) |
+| ES | `agusanarse` | Se explica como llenarse de gusanos con un ejemplo de fruta. [DLE](https://dle.rae.es/agusanarse) |
+| ES | `agustino` | Se explica quién pertenece a esa orden y qué se relaciona con ella o con san Agustín. [DLE](https://dle.rae.es/agustino) |
+| ES | `aguzar` | Se explican la punta o el filo y la atención de los sentidos o la mente. [DLE](https://dle.rae.es/aguzar) |
+| ES | `ahinco` | Se reemplaza la definición larga por «esfuerzo y empeño con que haces algo». [DLE](https://dle.rae.es/ah%C3%ADnco) |
+| ES | `ahito` | Se explica que alguien ha comido hasta quedar lleno y se conserva el sentido de hartazgo. [DLE](https://dle.rae.es/ah%C3%ADto) |
+
+Estas ocho fichas estaban activas en el runtime v6265 y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 553
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `ahogadilla` | Se explica directamente la broma de sumergir la cabeza y se mantiene el ejemplo de piscina. [DLE](https://dle.rae.es/ahogadilla) |
+| ES | `ahondar` | Se explican el sentido físico y el uso de investigar un tema. [DLE](https://dle.rae.es/ahondar) |
+| ES | `ahorcajarse` | Se reemplaza «a horcajadas» por la posición de las piernas. [DLE](https://dle.rae.es/ahorcajarse) |
+| ES | `ahuecar` | Se describen con palabras comunes los sentidos de hacer un hueco y esponjar algo. [DLE](https://dle.rae.es/ahuecar) |
+| ES | `ahumar` | Se explica el uso del humo para dar sabor o conservar alimentos, y para llenar algo de humo. Se actualiza la corrección editorial de sus sinónimos. [DLE](https://dle.rae.es/ahumar) |
+| ES | `aikido` | Se resume como arte marcial que usa la fuerza del atacante; se corrige el género del ejemplo del sinónimo. [DLE](https://dle.rae.es/aikido) |
+| ES | `airbag` | Se explica como bolsa que se infla en un choque. La exclusión documentada para EN no se aplica a esta ficha ES. [DLE](https://dle.rae.es/airbag) |
+| ES | `airear` | Se explican los usos de ventilar y dar a conocer un asunto. [DLE](https://dle.rae.es/airear) |
+
+Estas ocho fichas estaban activas en el runtime ES v6266. No había una exclusión editorial en español para ellas. No se añadieron exclusiones.
+
+## Lote 554
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `airoso` | Se separan los sentidos de lugar ventoso, persona elegante y salida con éxito. Se cambia el ejemplo para mostrar un solo sentido. [DLE](https://dle.rae.es/airoso) |
+| ES | `aislacionismo` | Se explica directamente la política de un país que evita intervenir en asuntos de otros países. [DLE](https://dle.rae.es/aislacionismo) |
+| ES | `aislamiento` | Se resumen la separación, la medida contra contagios y la protección física sin etiquetas técnicas. [DLE](https://dle.rae.es/aislamiento) |
+| ES | `aislamiento-termico` | Se explica cómo una capa reduce el paso del calor entre dentro y fuera de la casa. [DLE](https://dle.rae.es/aislamiento) [IDAE](https://www.idae.es/glosario/aislamiento-termico) |
+| ES | `ajardinar` | Se explican los usos de convertir un terreno en jardín y llenar un lugar de jardines. Se actualiza la corrección de sinónimos para que no restaure «jardinear». [DLE](https://dle.rae.es/ajardinar) |
+| ES | `ajenidad` | Se explica la relación laboral con palabras comunes. Se actualizan la corrección y la capa de rebase que la sobrescriben. [DLE](https://dle.rae.es/ajenidad) |
+| ES | `ajerezado` | Se define como adjetivo aplicado a un vino parecido al jerez y se corrige el ejemplo, que hablaba de una salsa. [DLE](https://dle.rae.es/ajerezado) |
+| ES | `ajustable` | Se sustituye la definición extensa por una frase corta sobre regular algo para adaptarlo. [DLE](https://dle.rae.es/ajustable) |
+
+Estas ocho fichas estaban activas en el runtime ES v6267 y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 555
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `ajustar` | Se simplifica la acepción de encajar en un espacio o con otra cosa. Se cambia el ejemplo del cinturón, que no combinaba bien con «encajar». [DLE](https://dle.rae.es/ajustar) |
+| ES | `ajustar-acordar-precio` | La definición y el ejemplo expresan de forma sencilla el acuerdo sobre el precio. [DLE](https://dle.rae.es/ajustar) |
+| ES | `ajustar-adaptar-norma` | Se cambia «corresponda» por palabras más directas para explicar el ajuste a una norma o situación. [DLE](https://dle.rae.es/ajustar) |
+| ES | `ajustar-apretar-partes` | Se aclara que apretar las partes hace que encajen. Se conserva el ejemplo de los tornillos. [DLE](https://dle.rae.es/ajustar) |
+| ES | `ajustar-liquidar-cuenta` | Se sustituye «liquidar el importe» por la acción concreta de calcular lo debido y pagar la cuenta. Se cambia el ejemplo. [DLE](https://dle.rae.es/ajustar) |
+| ES | `ajustar-reconciliar` | Se explica el sentido con «hacer las paces» y se cambia «los vecinos» por «ambas partes» en el ejemplo. [DLE](https://dle.rae.es/ajustar) |
+| ES | `ajustar-regular-aparato` | Se explica el ajuste como un cambio en el funcionamiento del aparato. Se actualiza el ejemplo y su sinónimo. [DLE](https://dle.rae.es/ajustar) |
+| ES | `ajustar-venir-justo` | Se explica que algo tiene el tamaño necesario para encajar. [DLE](https://dle.rae.es/ajustar) |
+
+Estas ocho fichas estaban activas en el runtime ES v6268 y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+Nota técnica de regeneración: se quitó una operación redundante en la corrección de `monoculo`. La regla quitaba «anteojo» antes de volver a incluirlo en la lista final de sinónimos; el contenido resultante no cambia.
+
+## Lote 556
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `ajusticiado` | Se quita la etiqueta gramatical y se explica con palabras directas que se trata de una persona condenada a muerte y ejecutada. Se retira el sinónimo «reo ejecutado». [DLE](https://dle.rae.es/ajusticiado) |
+| ES | `ajusticiar` | Se quita «verbo transitivo» y se explica directamente la acción. Se cambia «justiciar» por el sinónimo más conocido «matar». [DLE](https://dle.rae.es/ajusticiar) |
+| ES | `al-por-mayor` | Se elimina la explicación metalingüística y se resume la compra o venta de productos en grandes cantidades para otras tiendas. [DLE](https://dle.rae.es/mayor) |
+| ES | `al-por-menor` | Se cambia «comercio minorista» por «pequeñas cantidades» y se rehace el ejemplo para mostrar una venta directa al cliente. [DLE](https://dle.rae.es/menor) |
+| ES | `idle-engine-es` | Se quita «dicho de un motor» y se explica directamente cuándo funciona despacio. [DLE](https://dle.rae.es/ralent%C3%AD) |
+| ES | `ralenti-3` | La definición y el ejemplo ya explican con claridad el ritmo lento de una actividad. Se conservan. [DLE](https://dle.rae.es/ralent%C3%AD) |
+| ES | `alabastro` | Se quita la etiqueta gramatical y se conservan el color, la facilidad para tallar la piedra y su uso en esculturas. [DLE](https://dle.rae.es/alabastro) |
+| ES | `alambicado` | Se quita «adjetivo» y se explican la dificultad de entenderlo y sus muchos detalles. Se simplifica la lista de sinónimos. [DLE](https://dle.rae.es/alambicado) |
+
+Estas ocho fichas estaban activas en el runtime ES v6269 y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones.
+
+## Lote 557
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `alambique` | Se explica directamente cómo separa sustancias este aparato y se retira el sinónimo técnico «aparato de destilación». Se conserva el ejemplo del alcohol. [DLE](https://dle.rae.es/alambique) |
+| ES | `alambrada` | Se separan en dos frases breves el uso como valla y el uso militar con púas. Se conservan los sinónimos y el ejemplo del primer sentido. [DLE](https://dle.rae.es/alambrada) |
+| ES | `alambrado` | La definición, los sinónimos y el ejemplo ya son claros. Se conservan; se actualiza la ficha canónica para que coincida con la capa editorial vigente. [DLE](https://dle.rae.es/alambrado) |
+| ES | `alambrar` | Se quita la etiqueta «verbo transitivo» y se explica directamente la acción de cerrar un terreno con alambre. [DLE](https://dle.rae.es/alambrar) |
+| ES | `alambrera` | Se quita la etiqueta gramatical y se describe directamente la malla de alambre. Se conserva el ejemplo de la ventana. [DLE](https://dle.rae.es/alambrera) |
+| ES | `alar` | Se quitan la etiqueta gramatical y la de arquitectura. Se explica con palabras directas qué parte del tejado es y qué hace. [DLE](https://dle.rae.es/alar) |
+| ES | `alargadera` | Se quita la etiqueta gramatical y se resume el uso de la pieza o el cable para alargar algo o llegar más lejos. [DLE](https://dle.rae.es/alargadera) |
+| ES | `alargador` | Se quitan las etiquetas gramaticales y se separan en dos frases breves los sentidos de «que alarga» y del cable o pieza. [DLE](https://dle.rae.es/alargador) |
+
+Las ocho fichas estaban activas en el runtime ES v6271 y no constaban como excluidas. Se revisaron definición, sinónimos y ejemplos. No se añadieron exclusiones. La compilación v6272 confirma que las ocho siguen activas y recoge las definiciones revisadas.
+
+## Lote 558
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `alarido` | Se quita la etiqueta gramatical y se explica directamente qué expresa este grito. El ejemplo y los sinónimos ya eran claros. [DLE](https://dle.rae.es/alarido) |
+| ES | `alarmismo` | Se quita la etiqueta gramatical y se explica directamente cómo se exagera un peligro o se difunden rumores falsos. Se retira «sensacionalismo», que puede ser menos claro. [DLE](https://dle.rae.es/alarmismo) |
+| ES | `alaui` | Se explica con palabras directas la relación con la familia gobernante de Marruecos y el uso para una persona. Se conserva «alauita» como variante y se quita la paráfrasis duplicada de la forma fusionada para que no reaparezca al combinar sus sinónimos. [DLE](https://dle.rae.es/alau%C3%AD) |
+| ES | `albanal` | Se quita la etiqueta gramatical y se separan el desagüe y el uso para un lugar muy sucio. Se cambia «albañar» por «desagüe» y se actualiza el ejemplo. [DLE](https://dle.rae.es/alba%C3%B1al) |
+| ES | `albarca` | La ficha ES está activa; la exclusión EN del mismo ID corresponde a una voz española dentro del diccionario inglés. Se explica cómo se sujeta el calzado y se añade el sentido de zapato de madera. Se conservan «abarca» y «zueco» como sinónimos de esos sentidos. [DLE](https://dle.rae.es/albarca) [zueco](https://dle.rae.es/zueco) |
+| ES | `albardar` | Se quita la etiqueta gramatical y se separan en frases breves el uso con animales y los dos usos de cocina. Se cambian los sinónimos técnicos y el ejemplo. [DLE](https://dle.rae.es/albardar) |
+| ES | `albor` | Se separan los sentidos de blancura, amanecer, comienzo y juventud. Se retira «albura» y se simplifica «luz del alba». [DLE](https://dle.rae.es/albor) |
+| ES | `alborada` | Se quita la etiqueta gramatical y se separan sus usos de amanecer, música, composición y asunto militar. Se cambian los sinónimos menos claros y el ejemplo. [DLE](https://dle.rae.es/alborada) |
+
+Las ocho fichas estaban activas en el runtime ES v6272 y no constaban como excluidas. Se revisaron definición, sinónimos y ejemplos. No se añadieron exclusiones. La compilación v6274 confirma que las ocho siguen activas y recoge las definiciones revisadas.
+
+## Lote 559
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `alborotado` | Se quitan las etiquetas gramaticales. Se separan los sentidos del pelo y de una persona; se conserva un solo sentido en el ejemplo. [DLE](https://dle.rae.es/alborotado) |
+| ES | `alborotar` | Se quitan las etiquetas gramaticales y se separan sus usos para inquietar, provocar una rebelión, agitar el agua o causar alegría. Se marca como poco frecuente este último uso. [DLE](https://dle.rae.es/alborotar) |
+| ES | `alborozado` | Se reemplaza la definición circular por «muy alegre» y se simplifican los sinónimos. [DLE](https://dle.rae.es/alborozado) |
+| ES | `alborozar` | Se explica directamente que es causar mucha alegría. Se retiran etiquetas gramaticales y sinónimos menos claros. [DLE](https://dle.rae.es/alborozar) |
+| ES | `alborozo` | Se resume como «alegría muy grande» y se simplifican los sinónimos y el ejemplo. [DLE](https://dle.rae.es/alborozo) |
+| ES | `albur` | Se explican con frases breves sus sentidos activos: juego de palabras de doble sentido, pez, azar y cartas del monte. El ejemplo ilustra el juego de palabras. [DLE](https://dle.rae.es/albur) |
+| ES | `alcahuetear` | Se quita la etiqueta gramatical y se explican con palabras directas la ayuda en una relación amorosa y el encubrimiento. Se retira «celestinear» como sinónimo menos conocido. [DLE](https://dle.rae.es/alcahuetear) [alcahuete](https://dle.rae.es/alcahuete) |
+| ES | `alcahueteria` | Se separan en dos frases la ayuda en una relación amorosa y el encubrimiento de una falta. Se retira «celestinaje». [DLE](https://dle.rae.es/alcahueter%C3%ADa) |
+
+Las ocho fichas estaban activas en el runtime ES v6274 y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones. La compilación v6276 confirma que las ocho siguen activas y recoge las definiciones revisadas.
+
+## Lote 560
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `alcaidia` | Se explica directamente el cargo de quien dirige una fortaleza y el territorio o la fortaleza bajo su mando. Se simplifican los sinónimos y el ejemplo. [DLE](https://dle.rae.es/alcaid%C3%ADa) |
+| ES | `alcaldada` | Se quita la etiqueta gramatical y se resume el acto arbitrario de un alcalde o de otra autoridad. Se simplifica el ejemplo y se conserva «abuso de autoridad». [DLE](https://dle.rae.es/alcaldada) |
+| ES | `alcaldia` | Se explican el cargo, la sede municipal y el uso territorial en algunos países. Se actualiza el parche bilingüe que sobrescribía la ficha española. [DLE](https://dle.rae.es/alcald%C3%ADa) |
+| ES | `alcaloide` | Se quitan los tecnicismos químicos y se explica que suele proceder de plantas y actuar en el cuerpo. Se usan la nicotina y su ejemplo para aclarar el sentido. [DLE](https://dle.rae.es/alcaloide) |
+| ES | `alcancia` | Se reduce la definición a la ranura y a cómo se sacan las monedas. Se conserva «hucha» y se añade una paráfrasis sencilla. [DLE](https://dle.rae.es/alcanc%C3%ADa) |
+| ES | `alcanzable` | Se quita la etiqueta gramatical y se conserva la idea de que algo puede lograrse con facilidad. Se retiran sinónimos menos claros. [DLE](https://dle.rae.es/alcanzable) |
+| ES | `alcaparrado` | Se quita la etiqueta gramatical y se explica como comida preparada con alcaparras. Se simplifica el sinónimo y se ajusta el ejemplo. [DLE](https://dle.rae.es/alcaparrado) |
+| ES | `alcoholera` | La definición y el sinónimo ya eran claros. Se corrige el ejemplo con sinónimo para que describan la misma situación. [DLE](https://dle.rae.es/alcoholero) |
+
+Las ocho fichas estaban activas en el runtime ES v6276 y no constaban como excluidas. Se revisaron sus definiciones, sinónimos y ejemplos. No se añadieron exclusiones. La compilación sinonimia-v6278 confirma que las ocho siguen activas y recoge las definiciones y ejemplos revisados.
+
+## Lote 561
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `alcoholero` | Se quitan las etiquetas gramaticales y se explican el uso para algo relacionado con el alcohol, la fábrica y el recipiente cosmético. Se simplifican sinónimos y ejemplo. [DLE](https://dle.rae.es/alcoholero) |
+| ES | `alcoholimetro` | Se explica qué mide el aparato y cómo lo usa la policía. [DLE](https://dle.rae.es/alcohol%C3%ADmetro) |
+| ES | `alcoholismo` | Se explica directamente la dependencia del alcohol. Se retiran el tecnicismo «etilismo» y la paráfrasis menos clara; se alinea el ejemplo. [DLE](https://dle.rae.es/alcoholismo) |
+| ES | `alcor` | Se cambia la descripción técnica por «colina baja» y se conserva el sinónimo más claro. Se alinea el ejemplo. [DLE](https://dle.rae.es/alcor) |
+| ES | `alcoranico` | Se quita la etiqueta gramatical y se explica directamente la relación con el Corán. Se conserva «coránico» como sinónimo y se alinea el ejemplo. [DLE](https://dle.rae.es/alcor%C3%A1nico) |
+| ES | `alcornocal` | Se explica como lugar donde crecen muchos alcornoques. Se retiran sinónimos menos claros y se alinea el ejemplo. [DLE](https://dle.rae.es/alcornocal) |
+| ES | `alcorque` | Se explica directamente el hoyo que retiene el agua de riego. Se alinea el sinónimo y el ejemplo. [DLE](https://dle.rae.es/alcorque) |
+| ES | `alcotana` | Se quita la etiqueta gramatical y se explica para qué sirve la herramienta con palabras más comunes. Se conserva «piqueta de albañil» y se alinea el ejemplo. [DLE](https://dle.rae.es/alcotana) |
+
+Las ocho fichas estaban activas en el runtime ES sinonimia-v6279 y no constaban como excluidas. No se añadieron exclusiones. La compilación ES sinonimia-v6280 confirma que las ocho siguen activas y muestra las definiciones, sinónimos y ejemplos revisados.
+
+
+## Lote 562
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `alcurnia` | Se explica como origen familiar, sobre todo noble o distinguido. Se simplifican los sinónimos y se alinea el ejemplo. [DLE](https://dle.rae.es/alcurnia) |
+| ES | `alcuza` | Se explica como recipiente para guardar y servir aceite, y se conserva el uso regional para el soporte de condimentos. Se comprueban sinónimos y ejemplo. [DLE](https://dle.rae.es/alcuza) |
+| ES | `aldaba` | Se quita la etiqueta gramatical y se explican con frases breves sus dos usos activos: llamar a la puerta y mantenerla cerrada. Se retiran sinónimos menos claros. [DLE](https://dle.rae.es/aldaba) |
+| ES | `aldabada` | Se explica directamente como golpe para llamar con la aldaba. Se alinea el sinónimo con el ejemplo. [DLE](https://dle.rae.es/aldabada) |
+| ES | `aldabon` | Se sustituye la definición circular por una explicación directa de la pieza que se usa para llamar. Se conserva «llamador grande». [DLE](https://dle.rae.es/aldab%C3%B3n) |
+| ES | `aldabonazo` | Se cambia la descripción técnica por «golpe fuerte en la puerta para llamar» y se alinea el ejemplo. [DLE](https://dle.rae.es/aldabonazo) |
+| ES | `aleatoriedad` | Se explica con palabras directas la relación con el azar y los patrones. Se retira «imprevisibilidad» como sinónimo impreciso y se alinea el ejemplo. [DLE](https://dle.rae.es/aleatoriedad) |
+| ES | `aleccionador` | Se reduce a «que deja una enseñanza útil». Se retira «ejemplar», que puede tener otro sentido. [DLE](https://dle.rae.es/aleccionador) |
+
+Las ocho fichas estaban activas en el runtime ES sinonimia-v6280 y no constaban como excluidas. No se añadieron exclusiones. La compilación ES sinonimia-v6282 confirma que las ocho siguen activas y muestra las definiciones, los sinónimos y los ejemplos revisados.
+
+## Lote 563
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `almidonado` | Se explica con palabras directas el sentido de la prenda, la acción de almidonar y el uso para una persona. Se retira la etiqueta «coloquial». Se conserva un ejemplo cotidiano con «tieso». [DLE](https://dle.rae.es/almidonado) |
+
+La ficha estaba activa en el runtime ES sinonimia-v6282 y no constaba como excluida. No se añadió ninguna exclusión. La corrección activa anterior había dejado fuera la acción de almidonar, presente en las fuentes y en el DLE; se repone en lenguaje sencillo. La compilación ES sinonimia-v6284 confirma la definición, los sinónimos y el ejemplo.
+
+La compilación v6284 omitió temporalmente en memoria el alias ES `asentaderas` → «grupa», que el validador rechaza porque ya es sinónimo de otra entrada. La decisión fuente no se cambió. Esta incidencia de búsqueda no afecta a la ficha revisada.
+
+
+La compilación v6282 omitió temporalmente, solo en memoria, seis alias de búsqueda que el validador rechaza por colisión: ES `abolengo` → «casta» y «Sangre», `bobalicon` → «idiota», `bigardia` → «vituperio»; EN `ancillary` → «appurtenant» y `future` → «hereafter». Las decisiones fuente no se cambiaron. Esas seis adiciones ya no aparecen en los archivos de decisiones vigentes. La incidencia no afecta a las ocho fichas revisadas.
+
+## Lote 564
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `queja` | Se explica con palabras y sonidos que muestran dolor o descontento; se concreta el motivo en el ejemplo. [DLE](https://dle.rae.es/queja) |
+| ES | `injuria` | Se define como una ofensa grave y se conserva la idea de daño al buen nombre. Se acortan el ejemplo y su sinónimo. [DLE](https://dle.rae.es/injuria) |
+| ES | `pesame` | Se cambian «expresión de condolencia» y la lista formal de familiares por palabras de apoyo tras una muerte. Se conserva el ejemplo sencillo. [DLE](https://dle.rae.es/p%C3%A9same) |
+| ES | `perreria-3` | Se explica directamente como enfado que alguien muestra con palabras o acciones. El ejemplo y «rabieta» ilustran el sentido. [DLE](https://dle.rae.es/perrer%C3%ADa) |
+| ES | `soflama-artifice-to-deceive` | Se explica como palabras falsas para engañar. El vendedor y la artimaña aparecen en la misma situación. [DLE](https://dle.rae.es/soflama) |
+| ES | `villania-indecent-expression` | Se explica directamente como palabra grosera o indecente. Se cambia el sinónimo metalingüístico por «grosería» y se alinea el ejemplo. [DLE](https://dle.rae.es/villan%C3%ADa) |
+
+Las seis fichas estaban activas en el runtime ES sinonimia-v6284 y no constaban como excluidas. No se añadió ninguna exclusión. La compilación ES sinonimia-v6285 confirma las seis fichas, sus definiciones, sinónimos y ejemplos.
+
+## Lote 565
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `alevosia` | Se explica el ataque y la falta de defensa con palabras directas; se conserva en una frase que la ley puede castigarlo más. Se mantiene «a traición» como sinónimo. [DLE](https://dle.rae.es/alevos%C3%ADa) |
+| ES | `capsula` | Se explican por separado la cubierta soluble y el medicamento que contiene. El ejemplo y el sinónimo hablan del medicamento en cápsula. [DLE](https://dle.rae.es/c%C3%A1psula) |
+| ES | `ceceo` | Se explica cómo se pronuncia la s sin términos de fonética. El ejemplo y el sinónimo describen la lengua entre los dientes. [DLE](https://dle.rae.es/ceceo) |
+| ES | `autostop` | Se cambia la explicación larga por la acción concreta de pedir que te lleven gratis. Se conserva «hacer dedo». [DLE](https://dle.rae.es/autostop) |
+| ES | `rabotazo` | Se define como un insulto acompañado de gestos groseros. El ejemplo y los sinónimos ilustran el sentido. [DLE](https://dle.rae.es/rabotazo) |
+| ES | `duplicidad` | Se sustituye la definición abstracta por el engaño de ocultar lo que se piensa o se quiere. El ejemplo y el sinónimo expresan esa idea. [DLE](https://dle.rae.es/duplicidad) |
+
+Las seis fichas estaban activas en el runtime ES `sinonimia-v6285`; no constaban como excluidas. Se actualizaron las fuentes canónicas, las capas editoriales que las podían sobrescribir y las decisiones de corrección. No se añadió ninguna exclusión.
+## Lote 566
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | `barbarismo` | Se separan el error al hablar o escribir, la palabra extranjera sin adaptar y el sentido de dicho o hecho imprudente. Se simplifica el sinónimo y el ejemplo. [DLE](https://dle.rae.es/barbarismo) |
+| ES | `colegialidad` | Se explica como una forma de organización donde el grupo decide entre todos. Se reemplaza la definición circular y el sinónimo técnico. [DLE](https://dle.rae.es/colegialidad) |
+| ES | `compostura-organization-of-a-whole` | Se cambia «modo en que se organizan» por una pregunta directa sobre cómo se ordenan las partes. Se mantiene «estructura» como sinónimo. [DLE](https://dle.rae.es/compostura) |
+| ES | `condicional-modo-verbal` | Se explica el uso del tiempo verbal con una posibilidad y una petición amable. El ejemplo muestra «viajaría». [DLE](https://dle.rae.es/condicional) |
+| ES | `curvatura` | Se acorta la definición a la curva de una línea, superficie o pieza. El camino ilustra el término y el sinónimo. [DLE](https://dle.rae.es/curvatura) |
+| ES | `dejillo` | Se define como el tono particular de la voz al hablar. Se sustituye «acento» por un sinónimo más preciso. [DLE](https://dle.rae.es/dejillo) |
+
+Las seis fichas estaban activas en el runtime ES `sinonimia-v6286`; no constaban como excluidas. Se actualizaron las fuentes canónicas disponibles y las capas editoriales que podían sobrescribirlas. No se añadió ninguna exclusión.
+## Exclusiones editoriales detectadas
+
+En la revisión de las decisiones editoriales del repositorio, 28 fichas ya auditadas tienen una exclusión explícita con motivo y fuente. Dieciocho ya no estaban en el runtime v6261; `andropausia` y `andalucismo` dejaron de estar activas en v6262, y `angaripola` no aparece en v6268. Las tablas de sus lotes anteriores registran la revisión que se hizo cuando estaban activas; estas exclusiones son su estado editorial actual y no se cuentan como entradas activas revisadas.
+
+| ID | Motivo de exclusión | Evidencia |
+|---|---|---|
+| `alimara` | El DLE marca como desusada esta variante de «ahumada». | [DLE](https://dle.rae.es/alimara) |
+| `alimental` | El DLE marca como desusado este adjetivo, equivalente a «que sirve para alimentar». | [DLE](https://dle.rae.es/alimental) |
+| `alimpiador` | El DLE marca como desusada esta variante de «limpiador». | [DLE](https://dle.rae.es/alimpiador) |
+| `alimpiar` | El DLE marca como desusado este verbo equivalente a «limpiar». | [DLE](https://dle.rae.es/alimpiar) |
+| `alinoso` | El DLE marca como desusados sus dos sentidos («adornado, compuesto» y «cuidadoso, aplicado»). | [DLE](https://dle.rae.es/ali%C3%B1oso) |
+| `alioj` | El DLE marca como desusada esta voz para «mármol». | [DLE](https://dle.rae.es/alioj) |
+| `alisadura` | El DLE marca como desusada la acepción de «acción y efecto de alisar» y como poco usada la acepción plural de restos del alisado. | [DLE](https://dle.rae.es/alisadura) |
+| `alivioso` | El DLE marca como desusado este adjetivo equivalente a «que da o procura alivio». | [DLE](https://dle.rae.es/alivioso) |
+| `alizace` | El DLE marca como desusado este término para una zanja, especialmente la de los cimientos. | [DLE](https://dle.rae.es/alizace) |
+| `almendrera` | Es otro nombre del almendro; las fichas de plantas y árboles están fuera del alcance editorial. | [DLE](https://dle.rae.es/almendrera) |
+| `almiranta` | Acepción náutica histórica para el barco del almirante y acepción poco usada para su esposa; ambas tienen uso limitado. | [DLE](https://dle.rae.es/almiranta) |
+| `almodrote` | Nombre poco conocido de una salsa tradicional de berenjena; la otra acepción está marcada como poco usada. | [DLE](https://dle.rae.es/almodrote) |
+| `almondiga` | Variante popular no normativa de «albóndiga»; se conserva la forma estándar. | [DLE](https://dle.rae.es/alm%C3%B3ndiga) |
+| `almondiguilla` | Variante antigua y popular de «albóndiga pequeña»; no tiene uso general actual. | [DLE](https://dle.rae.es/almondiguilla) |
+| `almorron` | Voz rural restringida a Valladolid para un montículo que guía el agua de riego. | [DLE](https://dle.rae.es/almorr%C3%B3n) |
+| `alon` | Sus sentidos son una pieza de un ave, un sombrero de ala grande en países concretos y una interjección desusada; todos quedan fuera del alcance editorial. | [DLE](https://dle.rae.es/al%C3%B3n) |
+| `amigacho` | Sentido despectivo de «compañero de diversiones» ya cubierto por «amigote»; se conserva «amigacho» como sinónimo de búsqueda. | [DLE](https://dle.rae.es/amigacho) |
+| `amiguero` | El DLE limita sus acepciones a varios países de América; es regional. | [DLE](https://dle.rae.es/amiguero) |
+| `andalucismo` | Voz que nombra rasgos lingüísticos, culturales o políticos propios de Andalucía; no es vocabulario general panhispánico. | [DLE](https://dle.rae.es/andalucismo) |
+| `andropausia` | Término médico poco conocido para el climaterio masculino. | [DLE](https://dle.rae.es/andropausia) |
+| `angaripola` | Voz poco conocida y en parte antigua: nombra un tejido del siglo XVII y, en plural, adornos llamativos de mal gusto. | [DLE](https://dle.rae.es/angaripola) |
+| `animalias` | El DLE marca como desusado este plural para los sufragios o las exequias. | [DLE](https://dle.rae.es/animalias) |
+| `anivelar` | El DLE marca como desusadas sus dos acepciones y las remite a «nivelar». | [DLE](https://dle.rae.es/anivelar) |
+| `ansina` | Forma rural y desusada de «así», según el DLE. | [DLE](https://dle.rae.es/ansina) |
+| `antanazo` | «Antañazo» es coloquial y poco usado; significa «hace mucho tiempo». | [DLE](https://dle.rae.es/anta%C3%B1azo) |
+| `anteojudo` | El DLE lo marca como despectivo y restringido a varios países de América. | [DLE](https://dle.rae.es/anteojudo) |
+| `antiquismo` | Voz desusada que el DLE remite a «arcaísmo». | [DLE](https://dle.rae.es/antiquismo) |
+| `anublar` | El DLE recoge un sentido de germanía y otro desusado, además de usos para cubrir el cielo y marchitar plantas. | [DLE](https://dle.rae.es/anublar) |
+
+Al comparar las decisiones de exclusión editorial actuales con HEAD, los IDs presentes en fuentes y ausentes del runtime, y la tabla de evidencia, quedan pendientes de documentar 821 exclusiones ES y 553 EN. No se cuentan como entradas activas revisadas; falta vincular cada motivo con evidencia editorial verificable. Este recuento excluye las decisiones que solo quitan candidatos de sinónimos.
+
 ## Cobertura
 
 En el inicio de esta auditoría, el runtime contenía 32.554 entradas ES y 27.254 EN. Un escaneo superficial señaló 6.893 definiciones ES y 5.427 EN con alguna frase de más de 12 palabras, además de 710 ES y 162 EN con más de dos frases. Son candidatas automáticas, no errores confirmados; el conteo no detecta por sí solo vocabulario difícil ni evalúa la precisión de cada sentido.
 
-El barrido de definiciones que contienen «coloquial» encuentra 105 entradas ES activas. Son candidatas, no errores confirmados: la marca de registro puede ayudar a entender el uso. La ausencia de una ficha en el runtime no demuestra que esté excluida; solo se registra como exclusión cuando hay una decisión editorial documentada con su motivo y evidencia. La locución incompleta `round2497-a-esparragar-idiom` consta como excluida en la nota del lote 1 y no forma parte de las entradas activas revisadas.
+El runtime actual tiene 32 definiciones ES con la palabra «coloquial»; las 32 corresponden a fichas ya revisadas y ninguna queda pendiente. Los lotes 526–529 revisaron 32 definiciones con etiquetas o comentarios de uso. Los lotes 530–535 añadieron otras 42 fichas a esta revisión priorizada. Se explicó el significado directamente o se conservó una nota sencilla cuando ayudaba a entenderlo. La ausencia de una ficha en el runtime no demuestra que esté excluida: solo se registra una exclusión cuando hay una decisión editorial documentada con motivo y evidencia. La locución incompleta `round2497-a-esparragar-idiom` consta como excluida en la nota del lote 1 y no forma parte de las entradas activas revisadas.
 
-Última compilación verificada: 30.331 entradas ES y 25.833 EN, versión de caché sinonimia-v6234. El runtime tiene 56.164 entradas activas; quedan **54.035** sin revisión manual, según las fichas activas ya auditadas. Los lotes 300–520 reúnen 1.701 filas sobre 1.689 fichas identificadas por idioma e ID (1.681 ES y 8 EN): 1.473 aparecen en runtime, 1.469 ES y 4 EN; 216 no aparecen. En las 1.469 definiciones ES activas de esos lotes, ninguna frase supera las 12 palabras; la más larga tiene 12. Se revisaron también sinónimos y ejemplos en contexto. En total, las tablas de auditoría reúnen 2.838 filas y 2.760 fichas identificadas por idioma e ID (2.715 ES y 45 EN). De ellas, 2.129 están activas en runtime (2.090 ES y 39 EN) y 631 no aparecen; esa ausencia no confirma por sí sola una exclusión editorial. En los lotes 507–520 no se añadieron exclusiones. Los lotes 515–520 están compilados y verificados en el runtime.
+El runtime vigente es `sinonimia-v6287`: 29.474 entradas ES y 25.277 EN (54.751 en total). La auditoría registra 2.408 fichas ES y 39 EN que siguen activas. Quedan 27.066 entradas ES y 25.238 EN pendientes de revisión manual (52.304 en total). El recuento cruza los IDs de las tablas de lotes con los índices activos; la ausencia de una ficha no se toma por sí sola como prueba de exclusión.
 
-Siguiente lote pendiente: ocho candidatas activas con «coloquial» en la definición, aún sin revisar: `champurrar`, `coladera-lenient-school-or-exam-student-slang`, `cona`, `cona-annoying-thing`, `correntio-light-and-unrestrained`, `cotilleria`, `cunear` y `cutrez`. La comprobación global completa posterior a esta revisión queda pendiente.
+Los lotes 300–529 reúnen 1.773 filas sobre 1.761 fichas identificadas por idioma e ID (1.753 ES y 8 EN): 1.545 aparecían en el runtime en su verificación, 1.541 ES y 4 EN; 216 no aparecían. En las definiciones ES activas de esos lotes, ninguna frase superaba las 12 palabras; la más larga tenía 12. Se revisaron también sinónimos y ejemplos en contexto. En total, las tablas reúnen 3.136 filas y 3.058 fichas identificadas por idioma e ID (3.013 ES y 45 EN). De ellas, 2.401 están activas en el runtime v6274 (2.362 ES y 39 EN) y 657 no aparecen; esa ausencia no confirma por sí sola una exclusión editorial. No se añadieron exclusiones en los lotes 534–558. Los lotes 515–550 se verificaron en compilaciones anteriores; los lotes 551–552 se comprobaron en v6266, el lote 553 en v6267, el lote 554 en v6268, el lote 555 en v6269, el lote 556 en v6271, el lote 557 en v6272 y el lote 558 en v6274.
+
+Los lotes 538–550 quedaron cerrados y se comprobaron en v6265. Los lotes 551–552 están compilados y verificados en v6266; el lote 553, en v6267; el lote 554, en v6268; el lote 555, en v6269; el lote 556, en v6271; el lote 557, en v6272; y el lote 558, en v6274. Ninguno figura como excluido. Las diferencias de recuento frente a versiones anteriores siguen pendientes de reconciliación antes de la comprobación global final. La revisión de las demás entradas activas sigue pendiente.

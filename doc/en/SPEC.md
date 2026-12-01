@@ -524,14 +524,15 @@ the dictionary needs to grow:
    letter, **in the chosen language** — the whole entry (`definicion`,
    `sinonimos`, `ejemplo`, `ejemploSinonimo`) goes in `js/data.<lang>.js`,
    never mixed with another language.
-6. **Find the pictogram** with
+6. **Search OpenSymbols first for the pictogram** with
    `node scripts/search-pictogram.js "<term>" <lang>`, using the same
-   language code as the word (`es`, `en`...), not always `es` (uses
-   OpenSymbols if `OPENSYMBOLS_SECRET` is set, otherwise falls back to
-   ARASAAC alone). Before searching, check whether the concept already has
-   a pictogram in `img/` from a word in another language — ARASAAC's
-   pictograms are drawings with no text, so the same `imagen.id` serves
-   the same concept in any language.
+   language code as the word (`es`, `en`...), not always `es`. Configure
+   `OPENSYMBOLS_SECRET` or `OPENSYMBOLS_TOKEN` so the search actually uses
+   OpenSymbols; never commit either credential. Use ARASAAC as a fallback
+   only when OpenSymbols has no suitable image or is unavailable. Review
+   each candidate's license. Before searching, check whether the concept
+   already has a suitable pictogram in `img/` from a word in another
+   language — the same `imagen.id` can serve the same concept in any language.
 7. **Validate**: `node scripts/check.js` before considering the word
    done. It checks every language's words at once, so one run is enough
    even if you touched several `js/data.<lang>.js` files.

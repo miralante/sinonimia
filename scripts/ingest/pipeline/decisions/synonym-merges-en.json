@@ -3585,5 +3585,11 @@
       "snub-deliberately-ignore"
     ],
     "reason": "Exact duplicate headword, definition and topic; retain one searchable card."
+  },
+  {
+    "canonical": "bevel-4",
+    "aliases": [
+      "false-square"
+    ]
   }
 ]

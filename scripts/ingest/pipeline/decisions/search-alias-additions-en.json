@@ -152,11 +152,11 @@
     }
   },
   {
-    "entry": "round3531-assignation-allocation",
+    "entry": "allocation",
     "add": [
       "Apportionment"
     ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
+    "reason": "Apportionment comparte un synset con allocation; al excluir la ficha redundante de assignation, se conserva como alias de búsqueda de Allocation.",
     "evidence": {
       "source": "Open English WordNet 2025",
       "synsets": [
@@ -167,25 +167,6 @@
       ],
       "glosses": [
         "the act of distributing by allotting or apportioning; distribution according to a plan"
-      ]
-    }
-  },
-  {
-    "entry": "ancillary",
-    "add": [
-      "appurtenant"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Open English WordNet 2025",
-      "synsets": [
-        "oewn-02363453-s"
-      ],
-      "matchedExistingSynonyms": [
-        "auxiliary"
-      ],
-      "glosses": [
-        "furnishing added support"
       ]
     }
   },
@@ -1554,25 +1535,6 @@
       ],
       "glosses": [
         "a medication capable of causing the evacuation of parasitic intestinal worms"
-      ]
-    }
-  },
-  {
-    "entry": "future",
-    "add": [
-      "hereafter"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Open English WordNet 2025",
-      "synsets": [
-        "oewn-15146567-n"
-      ],
-      "matchedExistingSynonyms": [
-        "time to come"
-      ],
-      "glosses": [
-        "the time yet to come"
       ]
     }
   },

@@ -11,7 +11,7 @@
   moderativo:{synonyms:['moderador','que modera','relativo a moderar']},
   moderato:{definition:'En música, indicación de tempo moderado.',synonyms:['tempo moderado','andante moderado']},
   
-  modernez:{definition:'Cualidad de moderno; a veces, modernidad afectada o excesiva.',synonyms:['modernidad','modernismo']},
+  modernez:{definition:'Algo que alguien considera demasiado moderno. Se dice para criticarlo.',synonyms:['estilo demasiado moderno']},
   modernidad:{definition:'Cualidad o condición de moderno; época histórica o cultural caracterizada por la modernidad.',synonyms:['carácter moderno','época moderna']},
   modernizador:{synonyms:['renovador','actualizador','reformador']},
   modernizar:{synonyms:['actualizar','renovar','poner al día']}

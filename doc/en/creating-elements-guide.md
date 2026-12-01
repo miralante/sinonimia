@@ -112,14 +112,21 @@ node scripts/content-status.js --detalle --categoria {categoria} --lang {idioma}
 
 Do not open `js/data.{idioma}.js` directly; the files are very large.
 
-**Search precaution:** check both the entry's headword and synonym list. A
-word may be recorded only as a synonym, so searching headwords alone is not
-enough. Check which field matched before deciding that the word is missing.
-If it appears as a synonym, inspect the entry it belongs to: the
-word is already discoverable there, but it may still need its own entry if
-it adds a distinct meaning or useful information. A match in an example is
-not an entry or a synonym. Do not reject or duplicate a candidate until you
-have checked the kind of match.
+**Search precaution:** check both the entry's headword and synonym list. The
+detailed report shows headwords, synonyms, definitions, and examples, so search
+both fields without opening the large data files:
+
+```sh
+node scripts/content-status.js --detalle --lang {language} | rg -i --fixed-strings "{word}"
+```
+
+Check both the field and the complete word form: the search may find it inside
+another word, a definition, or an example. If it appears as a headword, check
+whether the entry covers the same sense. If it appears as a synonym, inspect
+the entry it belongs to: that may already make
+the word discoverable, but a distinct sense may justify its own entry. A match
+only in a definition or example does not count as a headword or synonym. Do not
+reject or duplicate a candidate until you have checked the kind of match.
 
 ### 3.1 Criteria for accepting a word
 
@@ -212,8 +219,11 @@ steps to candidates from every source and to entries already in the dictionary.
   `definicion`; do not add a parenthetical clarification to the headword
   (see "Words with double meaning" in `SPEC.md`).
 - Automatic mining rejects a word only when its lemma already appears in an
-  entry's `word` field. If it appears only as a synonym or example, it remains
-  a candidate for editorial review.
+  entry's `word` field. If it appears as a synonym, do not treat it as missing
+  or reject it automatically: check which sense the entry covers and whether
+  that search path is enough. Create a separate entry only if the word has an
+  independent sense that needs its own explanation. A match only in an example
+  does not mean the word is covered as a headword or synonym.
 
 #### 4. Check scope and assign a category
 

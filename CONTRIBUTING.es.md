@@ -106,19 +106,25 @@ pipeline del maintainer.
 1. Lee `doc/es/SPEC.md` — no es opcional. Contiene las reglas de
    lectura fácil, la arquitectura multi-idioma y las restricciones
    innegociables de producto.
-2. Ejecuta `node scripts/content-status.js --detalle --categoria
-   <tema> --lang <es|en>` y comprueba si la palabra ya aparece en el
-   diccionario propio de ese idioma, tanto como lema como dentro de los
-   sinónimos. Revisa en qué campo aparece y su significado: una coincidencia
-   como sinónimo no significa que la palabra ya tenga ficha propia.
-   Revisa también las familias que propone
+2. Busca la palabra en todo el diccionario del idioma con
+   `node scripts/content-status.js --detalle --lang <es|en> | rg -i --fixed-strings "<palabra>"`.
+   **Comprueba tanto los lemas como las listas de sinónimos**: puede estar
+   registrada de cualquiera de las dos formas. No concluyas que falta porque
+   no aparezca como lema. **Precaución:** el informe también muestra
+   definiciones y ejemplos, y una búsqueda textual puede encontrar la palabra
+   dentro de otra. Confirma que la coincidencia es la palabra completa y que
+   aparece como lema o sinónimo; revisa su significado. Si aparece solo como
+   sinónimo, eso no significa que ya tenga ficha propia.
+3. Revisa los posibles solapamientos con las entradas de la categoría
+   correspondiente: ejecuta `node scripts/content-status.js --detalle
+   --categoria <tema> --lang <es|en>`. Revisa también las familias que propone
    `node scripts/ingest/pipeline/audit-lexical-families.js <es|en>
-   --word <lema> --out <ruta.json>`. Si comparte raíz con otra entrada, compara su
-   definición y uso: la raíz solo propone una revisión, no una fusión.
+   --word <lema> --out <ruta.json>`. Si comparte raíz con otra entrada,
+   compara su definición y uso: la raíz solo propone una revisión, no una fusión.
    Si es una variante redundante, conserva una ficha y registra las formas
    retiradas como alias en `search-alias-merges-<idioma>.json`; si nombra
    otro concepto útil, conserva su ficha.
-3. Antes de incorporarla, valida obligatoriamente la palabra nueva en
+4. Antes de incorporarla, valida obligatoriamente la palabra nueva en
    el diccionario externo de ese idioma: [RAE/DLE](https://dle.rae.es/)
    para `es` (pásale la palabra como término de búsqueda) o
    [Collins English Dictionary](https://www.collinsdictionary.com/dictionary/english)
@@ -132,21 +138,24 @@ pipeline del maintainer.
    gentilicios, aunque figuren en el diccionario. Si no hay entrada,
    descarta la candidata; solo corrige y vuelve a comprobar si era una
    errata. No copies la definición externa.
-4. Edita `js/data.<lang>.js` y rellena los campos siguiendo la spec.
+5. Edita `js/data.<lang>.js` y rellena los campos siguiendo la spec.
    La definición debe corresponder a la acepción verificada; corrígela
    antes de insertar si es errónea. Si no puede quedar fiel a esa
    acepción, no añadas la entrada.
-5. `ejemplo.palabra` y `ejemploSinonimo.palabra` deben aparecer
+6. `ejemplo.palabra` y `ejemploSinonimo.palabra` deben aparecer
    literalmente dentro de `ejemplo.texto` y `ejemploSinonimo.texto`
    (el resaltado del sitio depende de ello).
-6. Comprueba el diccionario del otro idioma para localizar una voz
+7. Comprueba el diccionario del otro idioma para localizar una voz
    equivalente clara. Si existe, enlaza ambas entradas por id con
    `traduccion` y añade el enlace recíproco si falta. Añade la voz
    equivalente solo si también cumple por sí misma los criterios de
    dificultad de ese idioma.
-7. Consigue un pictograma con `node scripts/search-pictogram.js`
-   (ARASAAC u OpenSymbols; respeta la licencia que indique el script).
-8. Ejecuta `node scripts/build-dictionary-data.js` (regenera el índice y
+8. Busca primero un pictograma en OpenSymbols con
+   `node scripts/search-pictogram.js` y las credenciales configuradas
+   (`OPENSYMBOLS_SECRET` o `OPENSYMBOLS_TOKEN`). Usa ARASAAC como alternativa
+   solo si OpenSymbols no tiene una imagen adecuada o no está disponible;
+   respeta la licencia y actualiza los créditos si hace falta.
+9. Ejecuta `node scripts/build-dictionary-data.js` (regenera el índice y
    los ficheros de detalle que carga el navegador), sube `VERSION` en
    `sw.js` y ejecuta `node scripts/check.js` para verificar que todo
    resuelve y que nada generado está desactualizado.

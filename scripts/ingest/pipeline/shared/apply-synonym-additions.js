@@ -60,8 +60,14 @@ function applySynonymAdditions(dictionaries) {
         }
         throw new Error(`${lang}: synonym addition references missing entry ${decision.entry}`);
       }
-      if (!Array.isArray(decision.add) || !decision.add.length) {
-        throw new Error(`${lang}/${decision.entry}: synonym addition must contain at least one word`);
+      if (!Array.isArray(decision.add)) {
+        throw new Error(`${lang}/${decision.entry}: synonym addition must be an array`);
+      }
+      if (!decision.add.length) {
+        if (typeof decision.note !== 'string' || !decision.note.trim()) {
+          throw new Error(`${lang}/${decision.entry}: an empty synonym decision needs an explanatory note`);
+        }
+        continue;
       }
       entry.synonyms = entry.synonyms || [];
       const existing = new Set(entry.synonyms.map(normalize));

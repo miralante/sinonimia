@@ -7860,3 +7860,6 @@ const letargoso=byId("letargoso");if(letargoso){letargoso.synonyms=(letargoso.sy
 const adquirente=byId("adquirente");if(adquirente)adquirente.synonyms=(adquirente.synonyms||[]).filter(word=>word!=="adquiridor"&&word!=="adquisidor");
 }
 })();
+
+// Lote 560: ejemplo final de alcoholera.
+;(()=>{const e=window.DICCIONARIOS?.es?.find(x=>x.id==="alcoholera");if(e){e.example={word:"alcoholera",text:"La alcoholera de la localidad elaboraba alcohol para uso industrial."};e.exampleSynonym={word:"fábrica de alcohol",text:"La fábrica de alcohol de la localidad elaboraba alcohol para uso industrial."};}})();

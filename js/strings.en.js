@@ -92,7 +92,7 @@ window.App.i18n.register({
   "previousWordAria": "Previous word: {word}",
   "nextWordAria": "Next word: {word}",
   "footerMessage": "Sinonimia explains hard words. Short sentences. Everyday examples.",
-  "footerCreditsHtml": "Pictograms: <a href=\"https://arasaac.org\" target=\"_blank\" rel=\"noopener\">ARASAAC</a> (CC BY-NC-SA) and <a href=\"https://opensymbols.org/\" target=\"_blank\" rel=\"noopener\">OpenSymbols</a>.",
+  "footerCreditsHtml": "Pictograms: <a href=\"https://arasaac.org\" target=\"_blank\" rel=\"noopener\">ARASAAC</a> (CC BY-NC-SA); offering symbol: <a href=\"https://thenounproject.com/\" target=\"_blank\" rel=\"noopener\">The Noun Project</a>, by Symbolon (CC BY); idea symbol: <a href=\"https://twemoji.twitter.com/\" target=\"_blank\" rel=\"noopener\">Twemoji</a>, by Twitter (CC BY). Found through <a href=\"https://opensymbols.org/\" target=\"_blank\" rel=\"noopener\">OpenSymbols</a>.",
   "footerPrivacyHtml": "<a href=\"legal/\">Privacy</a>",
   "detailTitleSuffix": " — Sinonimia",
   "yourTurn": "Now it's your turn",

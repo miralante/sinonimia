@@ -204279,5 +204279,4331 @@
     "id": "cachucho",
     "word": "Cachucho",
     "reason": "Sus acepciones son una antigua medida, usos de armería, recipientes y embarcaciones poco conocidos, un regionalismo andaluz, una acepción desusada y un nombre de pez; no queda un sentido general vigente que justifique la ficha."
+  },
+  {
+    "id": "alfonsismo",
+    "word": "Alfonsismo",
+    "reason": "Movimiento histórico ligado a Alfonso XIII y a la restauración de la monarquía; término político muy específico y derivado de un nombre propio."
+  },
+  {
+    "id": "alforjero",
+    "word": "Alforjero",
+    "reason": "Nombre derivado para un oficio y una función específicos relacionados con las alforjas; poco útil y poco conocido fuera de ese contexto."
+  },
+  {
+    "id": "alforza",
+    "word": "Alforza",
+    "reason": "Término poco conocido de costura para un pliegue cosido; la ficha describe un detalle técnico de prendas."
+  },
+  {
+    "id": "alforzar",
+    "word": "Alforzar",
+    "reason": "Verbo de costura poco conocido y derivado directamente de «alforza»."
+  },
+  {
+    "id": "alfoz",
+    "word": "Alfoz",
+    "reason": "Término histórico y poco conocido para un territorio dependiente de una villa."
+  },
+  {
+    "id": "algar",
+    "word": "Algar",
+    "reason": "La definición de la ficha no coincide con el DLE: sus acepciones son una cueva regional de Andalucía y una mancha de algas en el fondo marino; ambas quedan fuera del alcance general."
+  },
+  {
+    "id": "algara",
+    "word": "Algara",
+    "reason": "Nombre histórico de una incursión de caballería; el DLE marca además como desusado el sentido de vanguardia."
+  },
+  {
+    "id": "algarabiado",
+    "word": "Algarabiado",
+    "reason": "Adjetivo poco conocido para quien sabe o habla una acepción antigua de «algarabía»."
+  },
+  {
+    "id": "algarazo",
+    "word": "Algarazo",
+    "reason": "Regionalismo limitado a Aragón y Guadalajara."
+  },
+  {
+    "id": "algareador",
+    "word": "Algareador",
+    "reason": "Derivado poco conocido para quien vocea o difunde noticias de un lugar a otro."
+  },
+  {
+    "id": "algarear",
+    "word": "Algarear",
+    "reason": "Verbo poco conocido para hacer algaras o alborotar dando voces."
+  },
+  {
+    "id": "algarero",
+    "word": "Algarero",
+    "reason": "Voz poco conocida y derivada para quien anuncia noticias de un lugar a otro."
+  },
+  {
+    "id": "algarivo",
+    "word": "Algarivo",
+    "reason": "La propia definición reconoce que es una voz poco frecuente."
+  },
+  {
+    "id": "algarrada",
+    "word": "Algarrada",
+    "reason": "Nombre de una máquina de guerra usada antiguamente; objeto histórico y muy específico."
+  },
+  {
+    "id": "algarrobal",
+    "word": "Algarrobal",
+    "reason": "Nombre de un terreno poblado de algarrobos; queda fuera el vocabulario de plantas y cultivos."
+  },
+  {
+    "id": "algebrico",
+    "word": "Algébrico",
+    "reason": "Adjetivo técnico y transparente derivado de «álgebra»; la ficha duplica la forma más usual «algebraico»."
+  },
+  {
+    "id": "algodonal",
+    "word": "Algodonal",
+    "reason": "Nombre de un terreno plantado de algodón; queda fuera el vocabulario de plantas y cultivos."
+  },
+  {
+    "id": "algorfa",
+    "word": "Algorfa",
+    "reason": "Voz poco conocida para un sobrado o cámara alta de almacenamiento; no es vocabulario general actual."
+  },
+  {
+    "id": "algorin",
+    "word": "Algorín",
+    "reason": "Término técnico de una instalación tradicional de molino de aceite, poco conocido fuera de ese oficio."
+  },
+  {
+    "id": "algoso",
+    "word": "Algoso",
+    "reason": "Adjetivo poco usado para describir algo cubierto de algas; se limita a una descripción naturalista poco habitual."
+  },
+  {
+    "id": "alguacileria",
+    "word": "Alguacilería",
+    "reason": "Voz poco conocida para una acción o treta propia de un alguacil."
+  },
+  {
+    "id": "alguacilesco",
+    "word": "Alguacilesco",
+    "reason": "Derivado poco conocido que solo significa relativo o propio de un alguacil."
+  },
+  {
+    "id": "alguacilillo",
+    "word": "Alguacilillo",
+    "reason": "Término propio de las corridas de toros para un papel ritual específico."
+  },
+  {
+    "id": "alguarin",
+    "word": "Alguarín",
+    "reason": "Regionalismo de Aragón, según el DLE."
+  },
+  {
+    "id": "alguaza",
+    "word": "Alguaza",
+    "reason": "Voz poco conocida de carpintería para una bisagra o gozne, sustituible por la forma general."
+  },
+  {
+    "id": "alguinio",
+    "word": "Alguinio",
+    "reason": "Regionalismo de Teruel, según el DLE."
+  },
+  {
+    "id": "alhajera",
+    "word": "Alhajera",
+    "reason": "Variante poco conocida y redundante de alhajero, ya incluido para el mismo objeto."
+  },
+  {
+    "id": "alhaju",
+    "word": "Alhajú",
+    "reason": "Dulce tradicional identificado específicamente con Cuenca; vocabulario regional y culturalmente localizado."
+  },
+  {
+    "id": "alhamar",
+    "word": "Alhamar",
+    "reason": "El DLE marca la voz como poco usada."
+  },
+  {
+    "id": "alhamel",
+    "word": "Alhamel",
+    "reason": "El DLE marca todas sus acepciones como regionales de Andalucía."
+  },
+  {
+    "id": "alhami",
+    "word": "Alhamí",
+    "reason": "El DLE marca la voz como poco usada."
+  },
+  {
+    "id": "alhania",
+    "word": "Alhanía",
+    "reason": "El DLE marca todas sus acepciones como desusadas."
+  },
+  {
+    "id": "alharaquero",
+    "word": "Alharaquero",
+    "reason": "El DLE restringe la voz a varios países y regiones; además, remite a la variante «Alharaquiento»."
+  },
+  {
+    "id": "alhenar",
+    "word": "Alheñar",
+    "reason": "Verbo poco conocido con acepciones técnicas sobre teñido con alheña y enfermedades de plantas o mieses."
+  },
+  {
+    "id": "alhidada",
+    "word": "Alhidada",
+    "reason": "El DLE marca esta variante como desusada y remite a «alidada»."
+  },
+  {
+    "id": "alholvar",
+    "word": "Alholvar",
+    "reason": "Nombre de un terreno plantado de una especie vegetal, fuera del vocabulario general seleccionado."
+  },
+  {
+    "id": "alhombra",
+    "word": "Alhombra",
+    "reason": "Forma antigua o variante de «alfombra»; no aporta una entrada distinta de uso actual."
+  },
+  {
+    "id": "alhondiguero",
+    "word": "Alhondiguero",
+    "reason": "Nombre poco conocido de un cargo ligado a una institución histórica de almacenamiento y comercio de grano."
+  },
+  {
+    "id": "alhorra",
+    "word": "Alhorra",
+    "reason": "Regionalismo de Canarias y término fitopatológico de los cereales."
+  },
+  {
+    "id": "alhorre",
+    "word": "Alhorre",
+    "reason": "Voz médica poco conocida para el meconio o una erupción de recién nacidos."
+  },
+  {
+    "id": "alhorro",
+    "word": "Alhorro",
+    "reason": "El DLE lo marca como regionalismo de Álava."
+  },
+  {
+    "id": "alhumajo",
+    "word": "Alhumajo",
+    "reason": "Nombre de hojarasca de pino, restringido a vocabulario de plantas."
+  },
+  {
+    "id": "aliabierto",
+    "word": "Aliabierto",
+    "reason": "Adjetivo descriptivo de aves, restringido a vocabulario zoológico."
+  },
+  {
+    "id": "aliacan",
+    "word": "Aliacán",
+    "reason": "Voz poco conocida para «ictericia», que ya tiene una denominación general y clara."
+  },
+  {
+    "id": "aliacanado",
+    "word": "Aliacanado",
+    "reason": "Adjetivo médico poco conocido para quien padece ictericia; «ictérico» es la forma general."
+  },
+  {
+    "id": "aliaceo",
+    "word": "Aliáceo",
+    "reason": "Adjetivo científico poco conocido referido al ajo o a su olor y sabor."
+  },
+  {
+    "id": "aliadofilo",
+    "word": "Aliadófilo",
+    "reason": "Término histórico poco conocido, limitado a partidarios de las naciones aliadas durante las guerras mundiales."
+  },
+  {
+    "id": "aliagar",
+    "word": "Aliagar",
+    "reason": "Nombre de un terreno poblado de aliagas; vocabulario de cultivos y plantas, no de uso general."
+  },
+  {
+    "id": "alible",
+    "word": "Alible",
+    "reason": "Adjetivo poco conocido para algo capaz de alimentar; «nutritivo» y «alimenticio» son las formas habituales."
+  },
+  {
+    "id": "alicante",
+    "word": "Alicante",
+    "reason": "Nombre de varias serpientes venenosas; además coincide con un topónimo y queda fuera por la exclusión de nombres de animales y propios."
+  },
+  {
+    "id": "alicortar",
+    "word": "Alicortar",
+    "reason": "Verbo poco conocido para cortar las alas o dejar impedida para volar a un ave; la ficha también ofrece una paráfrasis figurada más usual."
+  },
+  {
+    "id": "alicorto",
+    "word": "Alicorto",
+    "reason": "Adjetivo poco conocido para aves de alas cortas y, figuradamente, para personas de imaginación o aspiraciones limitadas."
+  },
+  {
+    "id": "alicuanta",
+    "word": "Alicuanta",
+    "reason": "Voz matemática poco conocida que remite a «parte alicuanta»."
+  },
+  {
+    "id": "alidada",
+    "word": "Alidada",
+    "reason": "Instrumento técnico de topografía para dirigir visuales y medir ángulos; término especializado poco conocido."
+  },
+  {
+    "id": "alidona",
+    "word": "Alidona",
+    "reason": "La palabra no aparece en el DLE; la definición de una piedra supuestamente hallada en golondrinas carece de respaldo y resulta dudosa."
+  },
+  {
+    "id": "alienado",
+    "word": "Alienado",
+    "reason": "La ficha reduce la voz a «loco o demente» y añade una paráfrasis imprecisa; se excluye por definición inadecuada y potencialmente estigmatizante."
+  },
+  {
+    "id": "alienigeno",
+    "word": "Alienígeno",
+    "reason": "La definición de la ficha no corresponde al uso que registra el DLE («extraño, no natural») y parece confundir la voz con «alienígena»; además, es una variante poco conocida."
+  },
+  {
+    "id": "alier",
+    "word": "Alier",
+    "reason": "El DLE marca sus dos acepciones como desusadas: un soldado de marina y un remero de galera."
+  },
+  {
+    "id": "alifa",
+    "word": "Alifa",
+    "reason": "Regionalismo de Andalucía y México para una caña de azúcar de dos años; además, pertenece a vocabulario agrícola poco conocido."
+  },
+  {
+    "id": "alifafe",
+    "word": "Alifafe",
+    "reason": "Voz poco conocida, usada más en plural para un achaque leve; sus otras acepciones son veterinaria y desusada."
+  },
+  {
+    "id": "alifara",
+    "word": "Alifara",
+    "reason": "El DLE limita la voz a Aragón; significa convite o merienda ofrecida como obsequio en un acuerdo."
+  },
+  {
+    "id": "alifato",
+    "word": "Alifato",
+    "reason": "Término especializado y poco conocido para el orden tradicional de las consonantes árabes."
+  },
+  {
+    "id": "alifero",
+    "word": "Alífero",
+    "reason": "Variante literaria poco conocida de «alígero», que ya significa «alado»."
+  },
+  {
+    "id": "aliger",
+    "word": "Áliger",
+    "reason": "El DLE marca como desusado este nombre de una pieza de la guarnición de la espada."
+  },
+  {
+    "id": "aligero",
+    "word": "Alígero",
+    "reason": "Adjetivo literario poco conocido; sus sentidos («que tiene alas» y «ligero, veloz») cuentan con formas generales."
+  },
+  {
+    "id": "alijador",
+    "word": "Alijador",
+    "reason": "Término poco conocido para oficios especializados de carga portuaria y separación de borra de algodón."
+  },
+  {
+    "id": "alijar",
+    "word": "Alijar",
+    "reason": "Verbo de uso especializado en carga marítima, contrabando y procesamiento de algodón; incluye además una acepción restringida a República Dominicana."
+  },
+  {
+    "id": "alijariego",
+    "word": "Alijariego",
+    "reason": "El DLE marca como desusado este adjetivo referido a un alijar."
+  },
+  {
+    "id": "alijo",
+    "word": "Alijo",
+    "reason": "Se excluye solo esta acepción de acción de descargar mercancías, ligada al uso marítimo; se conserva la ficha de «alijo» como conjunto de mercancías de contrabando."
+  },
+  {
+    "id": "alimanero",
+    "word": "Alimañero",
+    "reason": "Nombre poco conocido de un guarda o cazador especializado en controlar alimañas."
+  },
+  {
+    "id": "alimara",
+    "word": "Alimara",
+    "reason": "El DLE marca como desusada esta variante de «ahumada».",
+    "evidence": "https://dle.rae.es/alimara"
+  },
+  {
+    "id": "alimental",
+    "word": "Alimental",
+    "reason": "El DLE marca como desusado este adjetivo, equivalente a «que sirve para alimentar».",
+    "evidence": "https://dle.rae.es/alimental"
+  },
+  {
+    "id": "alimentoso",
+    "word": "Alimentoso",
+    "reason": "Adjetivo poco conocido para algo que nutre mucho; «nutritivo» y «sustancioso» son las formas habituales."
+  },
+  {
+    "id": "alimonarse",
+    "word": "Alimonarse",
+    "reason": "Verbo agrícola poco conocido para una enfermedad que amarillea las hojas de ciertos árboles."
+  },
+  {
+    "id": "alimpiador",
+    "word": "Alimpiador",
+    "reason": "El DLE marca como desusada esta variante de «limpiador».",
+    "evidence": "https://dle.rae.es/alimpiador"
+  },
+  {
+    "id": "alimpiar",
+    "word": "Alimpiar",
+    "reason": "El DLE marca como desusado este verbo equivalente a «limpiar».",
+    "evidence": "https://dle.rae.es/alimpiar"
+  },
+  {
+    "id": "alindar",
+    "word": "Alindar",
+    "reason": "Verbo poco conocido y restringido a señalar los límites de una heredad; su otra acepción es desusada."
+  },
+  {
+    "id": "alinoso",
+    "word": "Aliñoso",
+    "reason": "El DLE marca como desusados sus dos sentidos («adornado, compuesto» y «cuidadoso, aplicado»).",
+    "evidence": "https://dle.rae.es/ali%C3%B1oso"
+  },
+  {
+    "id": "alioj",
+    "word": "Alioj",
+    "reason": "El DLE marca como desusada esta voz para «mármol».",
+    "evidence": "https://dle.rae.es/alioj"
+  },
+  {
+    "id": "aliquebrar",
+    "word": "Aliquebrar",
+    "reason": "Verbo poco conocido limitado a quebrar las alas a un ave."
+  },
+  {
+    "id": "alirrojo",
+    "word": "Alirrojo",
+    "reason": "Adjetivo de uso zoológico para describir aves de alas rojas; queda fuera del vocabulario general seleccionado."
+  },
+  {
+    "id": "alisadura",
+    "word": "Alisadura",
+    "reason": "El DLE marca como desusada la acepción de «acción y efecto de alisar» y como poco usada la acepción plural de restos del alisado.",
+    "evidence": "https://dle.rae.es/alisadura"
+  },
+  {
+    "id": "alisal",
+    "word": "Alisal",
+    "reason": "Nombre del lugar poblado de alisos; se excluye por pertenecer al vocabulario específico de plantas."
+  },
+  {
+    "id": "aliterado",
+    "word": "Aliterado",
+    "reason": "Término técnico de retórica para algo que contiene aliteración; poco conocido fuera del estudio literario."
+  },
+  {
+    "id": "alivioso",
+    "word": "Alivioso",
+    "reason": "El DLE marca como desusado este adjetivo equivalente a «que da o procura alivio».",
+    "evidence": "https://dle.rae.es/alivioso"
+  },
+  {
+    "id": "alizace",
+    "word": "Alizace",
+    "reason": "El DLE marca como desusado este término para una zanja, especialmente la de los cimientos.",
+    "evidence": "https://dle.rae.es/alizace"
+  },
+  {
+    "id": "alizar",
+    "word": "Alizar",
+    "reason": "Término arquitectónico poco común para el friso de azulejos de la parte baja de una pared o cada una de sus piezas."
+  },
+  {
+    "id": "alizarina",
+    "word": "Alizarina",
+    "reason": "Nombre especializado y poco conocido de una materia colorante extraída de la rubia."
+  },
+  {
+    "id": "aljabibe",
+    "word": "Aljabibe",
+    "reason": "El DLE marca como desusada esta voz para quien vende ropa usada y baratijas."
+  },
+  {
+    "id": "aljama",
+    "word": "Aljama",
+    "reason": "Voz histórica para comunidades musulmanas o judías y sus barrios o edificios religiosos en la Edad Media; poco conocida fuera del estudio histórico."
+  },
+  {
+    "id": "aljamel",
+    "word": "Aljamel",
+    "reason": "Regionalismo de Andalucía que remite a «alhamel», también excluida por su marca regional."
+  },
+  {
+    "id": "aljamia",
+    "word": "Aljamía",
+    "reason": "Voz histórica y especializada para lenguas romances o textos escritos con caracteres árabes o hebreos."
+  },
+  {
+    "id": "aljamiado",
+    "word": "Aljamiado",
+    "reason": "Adjetivo histórico especializado para personas que hablaban aljamía o textos escritos en aljamía."
+  },
+  {
+    "id": "aljarafe",
+    "word": "Aljarafe",
+    "reason": "Variante poco común de «ajarafe», término para una terraza, azotea o terreno elevado."
+  },
+  {
+    "id": "aljebana",
+    "word": "Aljébana",
+    "reason": "Variante poco conocida de «jofaina»; la forma general «jofaina» ya cubre ese significado."
+  },
+  {
+    "id": "aljeceria",
+    "word": "Aljecería",
+    "reason": "Voz poco común del oficio de yesería, sin un significado general distinto de «yesería»."
+  },
+  {
+    "id": "aljecero",
+    "word": "Aljecero",
+    "reason": "Nombre poco conocido para un yesero; «yesero» es la forma habitual."
+  },
+  {
+    "id": "aljerife",
+    "word": "Aljerife",
+    "reason": "Nombre poco conocido de una red de pesca grande usada en las riberas de los ríos."
+  },
+  {
+    "id": "aljerifero",
+    "word": "Aljerifero",
+    "reason": "Oficio muy poco común ligado a la pesca con aljerife, red que ya se excluyó por ser un término poco conocido y especializado."
+  },
+  {
+    "id": "aljezar",
+    "word": "Aljezar",
+    "reason": "Voz poco común que remite a «yesar»; designa un terreno con yeso y no aporta un concepto de uso general."
+  },
+  {
+    "id": "aljezon",
+    "word": "Aljezón",
+    "reason": "Nombre poco conocido de un cascote de yeso empleado en construcción; es demasiado específico para el vocabulario general."
+  },
+  {
+    "id": "aljibero",
+    "word": "Aljibero",
+    "reason": "Oficio poco conocido y muy específico: la persona encargada de cuidar aljibes."
+  },
+  {
+    "id": "aljofar",
+    "word": "Aljófar",
+    "reason": "Voz literaria poco frecuente para las perlas pequeñas o las gotas de rocío."
+  },
+  {
+    "id": "aljofifa",
+    "word": "Aljofifa",
+    "reason": "Nombre poco conocido de un paño basto de lana para fregar el suelo; «bayeta» es la forma habitual."
+  },
+  {
+    "id": "aljonje",
+    "word": "Aljonje",
+    "reason": "Variante poco conocida de «ajonje», una sustancia vegetal pegajosa usada para cazar pájaros."
+  },
+  {
+    "id": "aljor",
+    "word": "Aljor",
+    "reason": "Voz poco conocida que solo remite a «aljez», mineral de yeso."
+  },
+  {
+    "id": "aljorca",
+    "word": "Aljorca",
+    "reason": "El DLE marca como desusado este nombre antiguo de la «ajorca»."
+  },
+  {
+    "id": "aljuba",
+    "word": "Aljuba",
+    "reason": "Nombre poco conocido de una vestidura histórica de origen morisco, sin uso general actual."
+  },
+  {
+    "id": "aljuma",
+    "word": "Aljuma",
+    "reason": "Voz regional de Albacete y Andalucía para partes del pino o brotes de plantas; además pertenece al vocabulario botánico."
+  },
+  {
+    "id": "alkermes",
+    "word": "Alkermes",
+    "reason": "El DLE marca como desusada esta variante gráfica de «alquermes»."
+  },
+  {
+    "id": "allanabarrancos",
+    "word": "Allanabarrancos",
+    "reason": "El DLE marca esta voz como regional de Álava y Aragón."
+  },
+  {
+    "id": "allanador",
+    "word": "Allanador",
+    "reason": "Derivado transparente de «allanar»; la ficha no aporta un significado independiente difícil."
+  },
+  {
+    "id": "allariz",
+    "word": "Allariz",
+    "reason": "Nombre de un tejido asociado a Allariz, localidad gallega; depende de un topónimo y no es una voz general."
+  },
+  {
+    "id": "allegadera",
+    "word": "Allegadera",
+    "reason": "El DLE marca esta herramienta agrícola como regional de Álava y La Rioja."
+  },
+  {
+    "id": "allegadizo",
+    "word": "Allegadizo",
+    "reason": "Adjetivo poco conocido y transparente para algo que se añade sin selección con el único fin de aumentar el número."
+  },
+  {
+    "id": "allegador",
+    "word": "Allegador",
+    "reason": "Derivado poco usado y transparente; sus sentidos como herramienta para la trilla o para atizar el fuego son muy específicos."
+  },
+  {
+    "id": "allegretto",
+    "word": "Allegretto",
+    "reason": "Término italiano de tempo y forma musical, especializado y poco conocido fuera del ámbito de la música."
+  },
+  {
+    "id": "allegro",
+    "word": "Allegro",
+    "reason": "Término italiano de tempo y forma musical, especializado y poco conocido fuera del ámbito de la música."
+  },
+  {
+    "id": "alloza",
+    "word": "Alloza",
+    "reason": "Nombra la almendra verde, un fruto; la guía excluye plantas, árboles y frutos."
+  },
+  {
+    "id": "allozar",
+    "word": "Allozar",
+    "reason": "Verbo de uso muy limitado referido a terrenos poblados de almendros silvestres; además pertenece al ámbito de las plantas."
+  },
+  {
+    "id": "allozo",
+    "word": "Allozo",
+    "reason": "Nombra el almendro silvestre; la guía excluye plantas y árboles."
+  },
+  {
+    "id": "almacabra",
+    "word": "Almacabra",
+    "reason": "Voz histórica para un antiguo cementerio musulmán; no tiene uso general actual."
+  },
+  {
+    "id": "almaceria",
+    "word": "Almacería",
+    "reason": "Voz poco conocida para elementos de arquitectura doméstica y rural; sus dos sentidos son muy específicos."
+  },
+  {
+    "id": "almacigado",
+    "word": "Almacigado",
+    "reason": "Adjetivo poco conocido derivado de una resina vegetal, usado para describir un color muy específico."
+  },
+  {
+    "id": "almacigar",
+    "word": "Almacigar",
+    "reason": "Acción poco común de perfumar con almáciga, resina de una planta; es un uso muy especializado."
+  },
+  {
+    "id": "almaciguero",
+    "word": "Almaciguero",
+    "reason": "Adjetivo botánico poco usado relativo a la almáciga o al lentisco."
+  },
+  {
+    "id": "almadana",
+    "word": "Almádana",
+    "reason": "Variante de «almádena», nombre poco conocido de un mazo especializado para romper piedras; no requiere ficha propia."
+  },
+  {
+    "id": "almadena",
+    "word": "Almádena",
+    "reason": "Nombre poco conocido de un mazo especializado para romper piedras; no es vocabulario general útil."
+  },
+  {
+    "id": "almadia",
+    "word": "Almadía",
+    "reason": "Nombre poco conocido de embarcaciones tradicionales de troncos o de remo; no es vocabulario general de uso actual."
+  },
+  {
+    "id": "almadiar",
+    "word": "Almadiar",
+    "reason": "Verbo poco usado para sentir mareo, sobre todo por el movimiento de una embarcación; «marearse» es la forma habitual."
+  },
+  {
+    "id": "almadiero",
+    "word": "Almadiero",
+    "reason": "Oficio muy específico ligado a la conducción de almadías, embarcaciones poco conocidas."
+  },
+  {
+    "id": "almadraba",
+    "word": "Almadraba",
+    "reason": "Término especializado para la pesca tradicional del atún, el lugar y la temporada de esa actividad; es poco conocido fuera de las zonas y del sector pesquero donde se usa."
+  },
+  {
+    "id": "almadrabero",
+    "word": "Almadrabero",
+    "reason": "Nombre de oficio y adjetivo ligados a la pesca del atún con almadraba; uso muy específico y poco conocido."
+  },
+  {
+    "id": "almadraque",
+    "word": "Almadraque",
+    "reason": "Voz antigua y poco conocida para un colchón o cojín; no tiene uso general actual."
+  },
+  {
+    "id": "almadrena",
+    "word": "Almadreña",
+    "reason": "Nombre poco conocido de un calzado tradicional de madera, restringido a usos y regiones concretos."
+  },
+  {
+    "id": "almadrenero",
+    "word": "Almadreñero",
+    "reason": "Oficio poco conocido de fabricar o vender almadreñas, un calzado tradicional de madera."
+  },
+  {
+    "id": "almagra",
+    "word": "Almagra",
+    "reason": "Variante poco conocida de «almagre», nombre de un pigmento mineral de uso especializado."
+  },
+  {
+    "id": "almagradura",
+    "word": "Almagradura",
+    "reason": "Voz de uso muy raro e histórico para la acción de teñir o marcar con almagre; la RAE la documenta en sus diccionarios históricos, sin evidencia de uso general actual."
+  },
+  {
+    "id": "almagral",
+    "word": "Almagral",
+    "reason": "Nombre poco conocido de un terreno donde abunda el almagre; uso geológico y local muy específico."
+  },
+  {
+    "id": "almagrar",
+    "word": "Almagrar",
+    "reason": "Verbo de uso muy limitado para teñir con almagre; sus otros sentidos están marcados como desusados y restringidos a la germanía."
+  },
+  {
+    "id": "almagre",
+    "word": "Almagre",
+    "reason": "Nombre poco conocido de un pigmento de óxido de hierro, propio de contextos especializados de arte, pintura o restauración."
+  },
+  {
+    "id": "almagrero",
+    "word": "Almagrero",
+    "reason": "Adjetivo poco usado y transparente para un terreno donde abunda el almagre."
+  },
+  {
+    "id": "almahala",
+    "word": "Almahala",
+    "reason": "Voz histórica para una hueste o grupo de guerra, sin uso general actual."
+  },
+  {
+    "id": "almaizal",
+    "word": "Almaizal",
+    "reason": "Nombre histórico y poco conocido de una toca de gasa asociada a la vestimenta morisca."
+  },
+  {
+    "id": "almaizar",
+    "word": "Almaizar",
+    "reason": "Nombre histórico y poco conocido de un paño para cubrir la cabeza, asociado a la vestimenta morisca."
+  },
+  {
+    "id": "almajal",
+    "word": "Almajal",
+    "reason": "Nombre botánico y geográfico de un terreno poblado de almarjos; muy específico y poco conocido."
+  },
+  {
+    "id": "almajaneque",
+    "word": "Almajaneque",
+    "reason": "Máquina de guerra medieval para atacar murallas; término histórico muy especializado."
+  },
+  {
+    "id": "almajar",
+    "word": "Almajar",
+    "reason": "Una acepción está marcada como desusada y la otra nombra un terreno de almarjos, propia de un uso botánico y local."
+  },
+  {
+    "id": "almajara",
+    "word": "Almajara",
+    "reason": "Término agrícola poco conocido para una cama de siembra abonada con estiércol reciente."
+  },
+  {
+    "id": "almalafa",
+    "word": "Almalafa",
+    "reason": "Nombre histórico de prendas moriscas y bereberes; concepto cultural y regional muy específico."
+  },
+  {
+    "id": "almanaquero",
+    "word": "Almanaquero",
+    "reason": "Derivado transparente y poco frecuente para la persona que hace o vende almanaques; no requiere una ficha propia."
+  },
+  {
+    "id": "almancebe",
+    "word": "Almancebe",
+    "reason": "Voz marcada como antigua para una red de pesca del Guadalquivir; es histórica y geográficamente restringida."
+  },
+  {
+    "id": "almandina",
+    "word": "Almandina",
+    "reason": "Nombre mineralógico poco conocido para una variedad de granate; es vocabulario especializado que no requiere ficha general propia."
+  },
+  {
+    "id": "almandino",
+    "word": "Almandino",
+    "reason": "Nombre mineralógico poco conocido para una variedad de granate; es vocabulario especializado que no requiere ficha general propia."
+  },
+  {
+    "id": "almanta",
+    "word": "Almanta",
+    "reason": "Voz agrícola poco conocida para un espacio entre hileras de cultivo o una franja de siembra; su uso es restringido."
+  },
+  {
+    "id": "almarada",
+    "word": "Almarada",
+    "reason": "Nombra herramientas antiguas o muy especializadas —un puñal, una aguja de alpargatero y una barra de horno—, sin uso general actual."
+  },
+  {
+    "id": "almarbatar",
+    "word": "Almarbatar",
+    "reason": "Voz de carpintería histórica y muy especializada; la documentación lexicográfica remite a ensamblajes de techumbres árabes."
+  },
+  {
+    "id": "almarjal",
+    "word": "Almarjal",
+    "reason": "Uno de sus sentidos es antiguo y botánico; el otro nombra un terreno pantanoso con una voz poco conocida que se solapa con «marjal»."
+  },
+  {
+    "id": "almarra",
+    "word": "Almarrá",
+    "reason": "Nombre poco conocido de un cilindro usado para separar la semilla de la borra del algodón; es una herramienta especializada."
+  },
+  {
+    "id": "almarraja",
+    "word": "Almarraja",
+    "reason": "Voz marcada como antigua para un recipiente de vidrio usado para rociar agua; no tiene uso general actual."
+  },
+  {
+    "id": "almastiga",
+    "word": "Almástiga",
+    "reason": "Variante de «almáciga» para la resina de una planta; se excluye el vocabulario de plantas y sus productos."
+  },
+  {
+    "id": "almastigado",
+    "word": "Almastigado",
+    "reason": "Adjetivo derivado de una resina vegetal, poco conocido y sin necesidad de una ficha léxica propia."
+  },
+  {
+    "id": "almatriche",
+    "word": "Almatriche",
+    "reason": "Voz agrícola poco conocida para una reguera o canal de riego; su uso es especializado y restringido."
+  },
+  {
+    "id": "almatroque",
+    "word": "Almatroque",
+    "reason": "Voz marcada como antigua para una red de pesca del Guadalquivir; es histórica y geográficamente restringida."
+  },
+  {
+    "id": "almazarron",
+    "word": "Almazarrón",
+    "reason": "Nombre poco conocido de un pigmento mineral de óxido de hierro; es vocabulario especializado de arte y restauración."
+  },
+  {
+    "id": "almejar",
+    "word": "Almejar",
+    "reason": "Nombre poco conocido de un lugar de cría de almejas; pertenece a un uso técnico restringido de la acuicultura."
+  },
+  {
+    "id": "almeji",
+    "word": "Almejí",
+    "reason": "Nombre histórico y poco conocido de una prenda de vestir de origen árabe; no tiene uso general actual."
+  },
+  {
+    "id": "almejia",
+    "word": "Almejía",
+    "reason": "Nombre histórico y poco conocido de una prenda de vestir de origen árabe; no tiene uso general actual."
+  },
+  {
+    "id": "almenado",
+    "word": "Almenado",
+    "reason": "Acepción de arquitectura y heráldica para una forma con almenas, poco conocida fuera de esos ámbitos; «almenaje» cubre el sustantivo."
+  },
+  {
+    "id": "almenara",
+    "word": "Almenara",
+    "reason": "Las acepciones actuales de la ficha son históricas (fuegos de aviso y candeleros) o están marcadas como regionales de Teruel y Zaragoza; no tienen uso general actual."
+  },
+  {
+    "id": "almendral",
+    "word": "Almendral",
+    "reason": "Nombra un lugar poblado de almendros o al propio árbol; las fichas de plantas y árboles están fuera del alcance editorial."
+  },
+  {
+    "id": "almendrera",
+    "word": "Almendrera",
+    "reason": "Es otro nombre del almendro; las fichas de plantas y árboles están fuera del alcance editorial.",
+    "evidence": "https://dle.rae.es/almendrera"
+  },
+  {
+    "id": "almendrero",
+    "word": "Almendrero",
+    "reason": "Uno de sus sentidos nombra al almendro y el otro un recipiente poco conocido para servir almendras; no requiere ficha general propia."
+  },
+  {
+    "id": "almendrilla",
+    "word": "Almendrilla",
+    "reason": "Sus sentidos nombran una lima y una grava de uso especializado, además de labores y adornos antiguos; no tiene un sentido general necesario."
+  },
+  {
+    "id": "almenilla",
+    "word": "Almenilla",
+    "reason": "Nombre poco conocido de un adorno con forma de almena, propio de cenefas y guarniciones de trajes."
+  },
+  {
+    "id": "almete",
+    "word": "Almete",
+    "reason": "Nombre histórico de una pieza de armadura usada entre los siglos XV y XVII; no tiene uso general actual."
+  },
+  {
+    "id": "almidoneria",
+    "word": "Almidonería",
+    "reason": "Nombre poco conocido y especializado de una fábrica donde se elabora almidón; no requiere una ficha independiente."
+  },
+  {
+    "id": "almijar",
+    "word": "Almijar",
+    "reason": "La RAE marca el término como regional de Andalucía para el lugar donde se secan uvas o aceitunas."
+  },
+  {
+    "id": "almijara",
+    "word": "Almijara",
+    "reason": "Sentido histórico y muy específico de un depósito de aceite de las minas de Almadén."
+  },
+  {
+    "id": "almijarero",
+    "word": "Almijarero",
+    "reason": "Oficio derivado de una instalación histórica de las minas de Almadén; no tiene uso general actual."
+  },
+  {
+    "id": "almijarra",
+    "word": "Almijarra",
+    "reason": "Nombre poco conocido de una pieza de molinos y norias; es vocabulario técnico y rural de uso restringido."
+  },
+  {
+    "id": "almimbar",
+    "word": "Almimbar",
+    "reason": "Variante poco conocida de «minbar» para el púlpito de una mezquita; no es la forma habitual ni requiere una ficha propia."
+  },
+  {
+    "id": "almiranta",
+    "word": "Almiranta",
+    "reason": "Acepción náutica histórica para el barco del almirante y acepción poco usada para su esposa; ambas tienen uso limitado.",
+    "evidence": "https://dle.rae.es/almiranta"
+  },
+  {
+    "id": "almirantesa",
+    "word": "Almirantesa",
+    "reason": "Forma femenina marcada como desusada y discriminatoria; no tiene uso general actual."
+  },
+  {
+    "id": "almizclar",
+    "word": "Almizclar",
+    "reason": "Verbo poco usado para perfumar con almizcle; se conserva como sinónimo de búsqueda de «aromatizar», donde ya figura, sin mantener una ficha propia."
+  },
+  {
+    "id": "almizcleno",
+    "word": "Almizcleño",
+    "reason": "Adjetivo poco frecuente para algo que huele a almizcle; su segundo sentido es un nombre botánico poco usado."
+  },
+  {
+    "id": "almizque",
+    "word": "Almizque",
+    "reason": "La RAE marca esta variante de «almizcle» como desusada."
+  },
+  {
+    "id": "almo",
+    "word": "Almo",
+    "reason": "Adjetivo marcado como poético, con sentidos literarios poco conocidos y sin uso general actual."
+  },
+  {
+    "id": "almocaden",
+    "word": "Almocadén",
+    "reason": "Nombre histórico de un rango militar antiguo; no tiene uso general actual."
+  },
+  {
+    "id": "almocatracia",
+    "word": "Almocatracía",
+    "reason": "Nombre histórico de un impuesto sobre tejidos; no tiene uso actual general."
+  },
+  {
+    "id": "almocela",
+    "word": "Almocela",
+    "reason": "Voz poco conocida para un colchón de saco relleno, asociado a jornaleros del campo; no tiene uso general actual."
+  },
+  {
+    "id": "almocrebe",
+    "word": "Almocrebe",
+    "reason": "Nombre antiguo de un arriero que transportaba cargas con mulas; no tiene uso general actual."
+  },
+  {
+    "id": "almocri",
+    "word": "Almocrí",
+    "reason": "Nombre histórico de una persona autorizada a leer el Corán en una mezquita; es una función religiosa antigua y especializada."
+  },
+  {
+    "id": "almodi",
+    "word": "Almodí",
+    "reason": "Voz regional e histórica para una casa pública de compra, venta o almacenaje de grano."
+  },
+  {
+    "id": "almodon",
+    "word": "Almodón",
+    "reason": "Voz antigua para una clase de harina de trigo; no tiene uso general actual."
+  },
+  {
+    "id": "almodrote",
+    "word": "Almodrote",
+    "reason": "Nombre poco conocido de una salsa tradicional de berenjena; la otra acepción está marcada como poco usada.",
+    "evidence": "https://dle.rae.es/almodrote"
+  },
+  {
+    "id": "almofia",
+    "word": "Almofía",
+    "reason": "La forma ya figura como sinónimo de búsqueda en «Aljofaina»; se retira la ficha duplicada y se conserva esa ruta útil."
+  },
+  {
+    "id": "almoflate",
+    "word": "Almoflate",
+    "reason": "Nombre poco conocido de una cuchilla de guarnicionero para trabajar cuero; es una herramienta muy especializada."
+  },
+  {
+    "id": "almofrez",
+    "word": "Almofrez",
+    "reason": "Variante antigua de «almofrej» para una funda de cama de viaje; no tiene uso general actual."
+  },
+  {
+    "id": "almohadillazo",
+    "word": "Almohadillazo",
+    "reason": "La acepción coincide con «almohadazo», que se conserva como ficha principal; se añade «almohadillazo» como sinónimo para mantener la búsqueda sin duplicar la entrada."
+  },
+  {
+    "id": "almohadillero",
+    "word": "Almohadillero",
+    "reason": "Oficio poco conocido de fabricar, vender o alquilar almohadillas en espectáculos; no tiene uso general actual."
+  },
+  {
+    "id": "almohazador",
+    "word": "Almohazador",
+    "reason": "Oficio poco conocido de limpiar caballos con una almohaza; es vocabulario rural y especializado."
+  },
+  {
+    "id": "almojarife",
+    "word": "Almojarife",
+    "reason": "Nombre histórico de un oficial real que recaudaba y custodiaba rentas; no tiene uso administrativo actual."
+  },
+  {
+    "id": "almona",
+    "word": "Almona",
+    "reason": "Acepciones marcadas como regionales de Andalucía o Cádiz, además de un uso antiguo; no tiene uso general actual."
+  },
+  {
+    "id": "almondiga",
+    "word": "Almóndiga",
+    "reason": "Variante popular no normativa de «albóndiga»; se conserva la forma estándar.",
+    "evidence": "https://dle.rae.es/alm%C3%B3ndiga"
+  },
+  {
+    "id": "almondiguilla",
+    "word": "Almondiguilla",
+    "reason": "Variante antigua y popular de «albóndiga pequeña»; no tiene uso general actual.",
+    "evidence": "https://dle.rae.es/almondiguilla"
+  },
+  {
+    "id": "almora",
+    "word": "Almora",
+    "reason": "Voz regional y poco usada para un montón de piedras en tierras de labor."
+  },
+  {
+    "id": "almori",
+    "word": "Almorí",
+    "reason": "Nombre antiguo de una masa de harina, miel y otros ingredientes para hacer tortas; no tiene uso general actual."
+  },
+  {
+    "id": "almoronia",
+    "word": "Almoronía",
+    "reason": "Variante poco conocida de «alboronía» para un guiso de verduras; no tiene una ruta de búsqueda activa que justifique una ficha propia."
+  },
+  {
+    "id": "almorraniento",
+    "word": "Almorraniento",
+    "reason": "Adjetivo derivado y poco usado para quien padece almorranas; la ficha de «Almorrana» cubre el concepto necesario."
+  },
+  {
+    "id": "almorron",
+    "word": "Almorrón",
+    "reason": "Voz rural restringida a Valladolid para un montículo que guía el agua de riego.",
+    "evidence": "https://dle.rae.es/almorr%C3%B3n"
+  },
+  {
+    "id": "almosna",
+    "word": "Almosna",
+    "reason": "Forma antigua de «limosna»; se conserva la forma vigente."
+  },
+  {
+    "id": "almotacen",
+    "word": "Almotacén",
+    "reason": "La mayor parte de los sentidos son históricos y el sentido vigente de inspector de mercados corresponde específicamente a Marruecos."
+  },
+  {
+    "id": "almotacenadgo",
+    "word": "Almotacenadgo",
+    "reason": "Nombre antiguo y desusado del oficio o cargo del almotacén."
+  },
+  {
+    "id": "almotalafe",
+    "word": "Almotalafe",
+    "reason": "Oficio desusado de supervisar la seda; no tiene uso actual general."
+  },
+  {
+    "id": "almotazania",
+    "word": "Almotazanía",
+    "reason": "Forma histórica de «almotacenazgo», oficio y derechos del almotacén; no tiene uso actual general."
+  },
+  {
+    "id": "almozala",
+    "word": "Almozala",
+    "reason": "Voz documentada en textos aljamiados y moriscos para una alfombrilla o lugar de oración; sus otros sentidos están en desuso y la voz es demasiado histórica y poco conocida."
+  },
+  {
+    "id": "almud",
+    "word": "Almud",
+    "reason": "Antigua medida de capacidad cuyo valor variaba por época y región; es una unidad histórica, no una medida de uso actual general."
+  },
+  {
+    "id": "almudada",
+    "word": "Almudada",
+    "reason": "Medida antigua de terreno basada en la cantidad de grano que se siembra con un almud; es vocabulario agrario histórico y poco conocido."
+  },
+  {
+    "id": "almudejo",
+    "word": "Almudejo",
+    "reason": "El DLE no registra este lema y la ficha describe una medida histórica derivada del almud; no tiene uso actual verificable."
+  },
+  {
+    "id": "almudero",
+    "word": "Almudero",
+    "reason": "El DLE no registra este lema y la ficha nombra un oficio histórico ligado a las medidas públicas de grano; no tiene uso actual verificable."
+  },
+  {
+    "id": "almuecin",
+    "word": "Almuecín",
+    "reason": "La forma está cubierta como sinónimo de «Almuédano» y «Muecín», que se conservan; se retira la ficha duplicada, pero se mantiene la ruta de búsqueda como sinónimo."
+  },
+  {
+    "id": "almunia",
+    "word": "Almunia",
+    "reason": "Voz poco conocida para una huerta o finca agrícola; no aporta una acepción difícil que requiera ficha propia frente a las formas actuales más usuales."
+  },
+  {
+    "id": "almutacen",
+    "word": "Almutacén",
+    "reason": "Forma antigua de «almotacén»; el DLE marca como desusado este nombre histórico de un inspector de pesas y medidas."
+  },
+  {
+    "id": "almutazaf",
+    "word": "Almutazaf",
+    "reason": "El DLE marca esta variante de «almotacén» como desusada; nombra un cargo histórico sin uso actual general."
+  },
+  {
+    "id": "alna",
+    "word": "Alna",
+    "reason": "Antigua medida de longitud para tejidos, de valor variable según el lugar; no es una unidad de uso actual."
+  },
+  {
+    "id": "alnado",
+    "word": "Alnado",
+    "reason": "Voz poco usada para «hijastro»; la forma común y suficiente es «hijastro» o «hijastra»."
+  },
+  {
+    "id": "alnedo",
+    "word": "Alnedo",
+    "reason": "El DLE marca como desusado este término para un lugar poblado de alisos; además, nombra vegetación, fuera del alcance editorial."
+  },
+  {
+    "id": "alobadado",
+    "word": "Alobadado",
+    "reason": "Sus sentidos describen a alguien mordido por un lobo o a un animal con una afección veterinaria; son sentidos ligados a animales."
+  },
+  {
+    "id": "alobar",
+    "word": "Alobar",
+    "reason": "La ficha mezcla un uso limitado a Navarra y sentidos ligados al lobo con un uso coloquial poco frecuente; no ofrece un sentido general suficientemente conocido y útil para una ficha."
+  },
+  {
+    "id": "alobreguecer",
+    "word": "Alobreguecer",
+    "reason": "El DLE marca este verbo como desusado y remite a «lobreguecer»."
+  },
+  {
+    "id": "alobunado",
+    "word": "Alobunado",
+    "reason": "Describe el color del pelo parecido al de un lobo; es un adjetivo animalístico poco útil fuera de esa descripción."
+  },
+  {
+    "id": "alocar",
+    "word": "Alocar",
+    "reason": "Voz poco frecuente para «enloquecer», «aturdir» o «atolondrar»; las formas usuales ya expresan estos sentidos."
+  },
+  {
+    "id": "alodial",
+    "word": "Alodial",
+    "reason": "El DLE marca como poco usado este término del antiguo derecho para bienes libres de cargas señoriales."
+  },
+  {
+    "id": "alodio",
+    "word": "Alodio",
+    "reason": "Voz jurídica poco conocida para una heredad libre de cargas o un censo sobre inmuebles; el concepto se expresa con vocabulario actual más accesible y la voz no tiene uso general."
+  },
+  {
+    "id": "aloetico",
+    "word": "Aloético",
+    "reason": "Adjetivo que solo significa relativo al áloe; es vocabulario botánico y queda fuera del alcance editorial."
+  },
+  {
+    "id": "alogador",
+    "word": "Alogador",
+    "reason": "El DLE marca como desusado este nombre de quien alquila o arrienda; «arrendador» es la forma vigente."
+  },
+  {
+    "id": "alogar",
+    "word": "Alogar",
+    "reason": "El DLE marca como desusado este verbo para alquilar o arrendar; se conservan las formas actuales."
+  },
+  {
+    "id": "alogico",
+    "word": "Alógico",
+    "reason": "Adjetivo filosófico poco conocido para algo que está fuera de la lógica; «ilógico» expresa la idea con una forma más usual."
+  },
+  {
+    "id": "aloguer",
+    "word": "Aloguer",
+    "reason": "El DLE marca como desusado este nombre de un alquiler o arrendamiento."
+  },
+  {
+    "id": "alojeria",
+    "word": "Alojería",
+    "reason": "Nombre histórico de la tienda donde se preparaba y vendía aloja; no tiene uso actual general."
+  },
+  {
+    "id": "alojero",
+    "word": "Alojero",
+    "reason": "Nombre histórico de vendedores y puestos de aloja en corrales de comedias y teatros antiguos."
+  },
+  {
+    "id": "alomado",
+    "word": "Alomado",
+    "reason": "El primer sentido es transparente («con forma de lomo») y el segundo describe una característica de caballos; no necesita una ficha propia."
+  },
+  {
+    "id": "alombar",
+    "word": "Alombar",
+    "reason": "El DLE limita este sinónimo agrícola de «alomar» a Álava, Cantabria y León; se retira la entrada y también su ruta de sinónimo regional."
+  },
+  {
+    "id": "alombra",
+    "word": "Alombra",
+    "reason": "El DLE marca como desusada esta variante de «alfombra»."
+  },
+  {
+    "id": "alon",
+    "word": "Alón",
+    "reason": "Sus sentidos son una pieza de un ave, un sombrero de ala grande en países concretos y una interjección desusada; todos quedan fuera del alcance editorial.",
+    "evidence": "https://dle.rae.es/al%C3%B3n"
+  },
+  {
+    "id": "alongado",
+    "word": "Alongado",
+    "reason": "Adjetivo poco conocido derivado de «alongar», verbo desusado; «alargado» y «prolongado» son las formas actuales."
+  },
+  {
+    "id": "alongar",
+    "word": "Alongar",
+    "reason": "El DLE marca como desusado este verbo y remite a «alargar». "
+  },
+  {
+    "id": "alopiado",
+    "word": "Alopiado",
+    "reason": "El DLE la marca como desusada y remite a «opiado»; no es una forma actual de uso general."
+  },
+  {
+    "id": "alopicia",
+    "word": "Alopicia",
+    "reason": "El DLE la marca como desusada y remite a «alopecia»; se conserva la forma vigente."
+  },
+  {
+    "id": "aloque",
+    "word": "Aloque",
+    "reason": "Voz válida para un tipo de vino o su color, pero poco conocida y limitada a un ámbito enológico; no tiene uso general suficiente para esta colección."
+  },
+  {
+    "id": "aloquecer",
+    "word": "Aloquecer",
+    "reason": "El DLE la marca como desusada y señala además un uso vulgar de Asturias; se conserva «enloquecer»."
+  },
+  {
+    "id": "alora",
+    "word": "Alora",
+    "reason": "El DLE la marca como desusada; se conserva «entonces»."
+  },
+  {
+    "id": "alpanata",
+    "word": "Alpañata",
+    "reason": "La voz designa una herramienta muy específica de alfarería y tiene además un sentido regional de Granada; es demasiado especializada y poco conocida."
+  },
+  {
+    "id": "alparcear",
+    "word": "Alparcear",
+    "reason": "El DLE marca como poco usado este verbo para aparear animales en un acuerdo de reparto de crías; es una práctica y un término rurales poco conocidos."
+  },
+  {
+    "id": "alparceria",
+    "word": "Alparcería",
+    "reason": "La acepción de aparcería es coloquial y la otra se limita a Aragón; se conserva «aparcería» para el sentido vigente y general."
+  },
+  {
+    "id": "alparcero",
+    "word": "Alparcero",
+    "reason": "El DLE limita el sentido de persona habladora y chismosa a Aragón; es regional."
+  },
+  {
+    "id": "alpargatado",
+    "word": "Alpargatado",
+    "reason": "Adjetivo transparente y muy específico para un zapato hecho a modo de alpargata; no requiere ficha propia."
+  },
+  {
+    "id": "alpargatar",
+    "word": "Alpargatar",
+    "reason": "Verbo de oficio para fabricar alpargatas, poco conocido fuera de ese ámbito específico."
+  },
+  {
+    "id": "alpargate",
+    "word": "Alpargate",
+    "reason": "Variante de «alpargata» sin un significado distinto; se conserva la forma más usual."
+  },
+  {
+    "id": "alpargateria",
+    "word": "Alpargatería",
+    "reason": "Nombre de una tienda o taller de alpargatas, ligado a un oficio y producto específicos y de uso poco general."
+  },
+  {
+    "id": "alpargatero",
+    "word": "Alpargatero",
+    "reason": "Nombre de oficio ligado a la fabricación o venta de alpargatas, de uso poco general."
+  },
+  {
+    "id": "alpatana",
+    "word": "Alpatana",
+    "reason": "El DLE limita sus acepciones a Andalucía; es una voz regional."
+  },
+  {
+    "id": "alpechinera",
+    "word": "Alpechinera",
+    "reason": "Nombre muy específico de la tinaja o pozo donde se recoge el alpechín; es poco conocido y de uso especializado."
+  },
+  {
+    "id": "alpende",
+    "word": "Alpende",
+    "reason": "Variante de «alpendre» sin un significado propio; se conserva la forma principal."
+  },
+  {
+    "id": "alpistela",
+    "word": "Alpistela",
+    "reason": "El DLE la marca como desusada y remite a «alpistera»."
+  },
+  {
+    "id": "alpistero",
+    "word": "Alpistero",
+    "reason": "Nombre técnico de un tipo de harnero para limpiar alpiste; es un utensilio agrícola muy específico y poco conocido."
+  },
+  {
+    "id": "alquerque",
+    "word": "Alquerque",
+    "reason": "El DLE lo define como un antiguo juego de mesa y su tablero; es un término histórico y poco conocido."
+  },
+  {
+    "id": "alquez",
+    "word": "Alquez",
+    "reason": "Antigua medida de capacidad para el vino, hoy poco conocida y sin uso general."
+  },
+  {
+    "id": "alquezar",
+    "word": "Alquezar",
+    "reason": "El DLE limita esta voz para desviar agua de riego a Granada; es regional."
+  },
+  {
+    "id": "alquibla",
+    "word": "Alquibla",
+    "reason": "Término poco conocido y restringido al contexto de la orientación de la oración musulmana; no tiene uso general en los documentos previstos."
+  },
+  {
+    "id": "alquifol",
+    "word": "Alquifol",
+    "reason": "Nombre poco conocido de un óxido de cobalto usado como pigmento para loza y vidrio; es vocabulario mineralógico y artesanal muy especializado."
+  },
+  {
+    "id": "alquiladizo",
+    "word": "Alquiladizo",
+    "reason": "El DLE lo marca como poco usado y lo restringe a un uso antiguo, incluso despectivo; no es una forma actual de uso general."
+  },
+  {
+    "id": "alquilon",
+    "word": "Alquilón",
+    "reason": "La forma sin tilde no está en el DLE y la forma con tilde alude a un uso despectivo poco frecuente ligado a trabajos por paga; no tiene uso actual general."
+  },
+  {
+    "id": "alquinal",
+    "word": "Alquinal",
+    "reason": "Nombre poco conocido de una toca o velo usado históricamente; es vestimenta antigua."
+  },
+  {
+    "id": "alquitifa",
+    "word": "Alquitifa",
+    "reason": "El DLE la marca como desusada y remite a «alcatifa»."
+  },
+  {
+    "id": "alquitrabe",
+    "word": "Alquitrabe",
+    "reason": "El DLE la marca como desusada y remite a «arquitrabe»."
+  },
+  {
+    "id": "alrota",
+    "word": "Alrota",
+    "reason": "Nombre poco conocido de restos de estopa del lino; es vocabulario textil muy especializado."
+  },
+  {
+    "id": "alta-de-autonomos",
+    "word": "Alta de autónomos",
+    "reason": "La expresión nombra un trámite administrativo específico de España; la entrada general «alta» se conserva."
+  },
+  {
+    "id": "alta-en-la-seguridad-social",
+    "word": "Alta en la Seguridad Social",
+    "reason": "La expresión se refiere a un trámite propio del sistema español de Seguridad Social; la entrada general «alta» se conserva."
+  },
+  {
+    "id": "altabaque",
+    "word": "Altabaque",
+    "reason": "El DLE la marca como desusada y remite a «tabaque»."
+  },
+  {
+    "id": "altamia",
+    "word": "Altamía",
+    "reason": "El DLE marca como desusada esta voz para una especie de taza."
+  },
+  {
+    "id": "altana",
+    "word": "Altana",
+    "reason": "El sentido se limita a la germanía y «llamarse a altana» es una locución desusada; no tiene uso general actual."
+  },
+  {
+    "id": "altanez",
+    "word": "Altanez",
+    "reason": "El DLE la marca como poco usada y remite a «altanería», que se conserva."
+  },
+  {
+    "id": "altarero",
+    "word": "Altarero",
+    "reason": "Nombre de un oficio específico de preparar y vestir altares para fiestas y procesiones; es poco conocido y de uso limitado."
+  },
+  {
+    "id": "altaricon",
+    "word": "Altaricón",
+    "reason": "El DLE limita esta voz coloquial a Asturias y Cantabria; es regional."
+  },
+  {
+    "id": "alteradizo",
+    "word": "Alteradizo",
+    "reason": "El DLE lo da como sinónimo de «alterable», forma más usual que se conserva."
+  },
+  {
+    "id": "alterante",
+    "word": "Alterante",
+    "reason": "El sentido médico del DLE es especializado y la acepción general «que altera» ya queda cubierta por «alterador»; la ficha no aporta un uso general conocido."
+  },
+  {
+    "id": "alterativo",
+    "word": "Alterativo",
+    "reason": "Término médico poco conocido para una sustancia que altera favorablemente ciertos procesos; es demasiado especializado para el vocabulario general."
+  },
+  {
+    "id": "altercador",
+    "word": "Altercador",
+    "reason": "Derivado poco frecuente para quien discute o es propenso a discutir; se conservan «altercar», «disputador» y «pendenciero»."
+  },
+  {
+    "id": "alteza-height-or-elevation",
+    "word": "alteza",
+    "reason": "Este uso de «alteza» como altura física es poco frecuente y queda cubierto por «altura»; se conserva el tratamiento honorífico vigente."
+  },
+  {
+    "id": "altilocuente",
+    "word": "Altilocuente",
+    "reason": "El DLE lo define por remisión a «grandilocuente»; es un sinónimo poco usual y no requiere ficha propia."
+  },
+  {
+    "id": "altilocuo",
+    "word": "Altílocuo",
+    "reason": "El DLE lo define por remisión a «grandilocuente»; es una variante poco usual y no requiere ficha propia."
+  },
+  {
+    "id": "altimetria",
+    "word": "Altimetría",
+    "reason": "Nombre técnico de la parte de la topografía dedicada a medir alturas del terreno; es vocabulario especializado y poco conocido."
+  },
+  {
+    "id": "altiplanicie",
+    "word": "Altiplanicie",
+    "reason": "Tiene la misma definición que «altiplano», que se conserva y ya ofrece «altiplanicie» como sinónimo de búsqueda; se retira la ficha duplicada."
+  },
+  {
+    "id": "altiplanico",
+    "word": "Altiplánico",
+    "reason": "El DLE incluye el sentido de persona natural de un altiplano, especialmente de Bolivia; es un gentilicio y además una voz geográficamente restringida."
+  },
+  {
+    "id": "altiricon",
+    "word": "Altiricón",
+    "reason": "Voz coloquial poco conocida para una persona muy alta o corpulenta; se puede expresar con «alto» o «corpulento»."
+  },
+  {
+    "id": "altisono",
+    "word": "Altísono",
+    "reason": "El DLE lo registra como remisión a «altisonante»; es una variante menos usual y no aporta un significado distinto."
+  },
+  {
+    "id": "altitonante",
+    "word": "Altitonante",
+    "reason": "El DLE la marca como voz literaria para «que truena desde lo alto»; es un término poco conocido y fuera del uso práctico actual."
+  },
+  {
+    "id": "altivar",
+    "word": "Altivar",
+    "reason": "El DLE marca sus dos sentidos como desusados; no tiene uso general vigente."
+  },
+  {
+    "id": "altividad",
+    "word": "Altividad",
+    "reason": "El DLE la marca como desusada y remite a «altivez», que se conserva."
+  },
+  {
+    "id": "altor",
+    "word": "Altor",
+    "reason": "El DLE la define por remisión a «altura»; es una variante poco conocida que no añade una acepción propia."
+  },
+  {
+    "id": "altostrato",
+    "word": "Altostrato",
+    "reason": "Nombre meteorológico especializado para una capa concreta de nubes; es un término poco conocido y de uso muy limitado."
+  },
+  {
+    "id": "altramucero",
+    "word": "Altramucero",
+    "reason": "Oficio poco conocido de vender altramuces, sin utilidad como vocabulario general actual."
+  },
+  {
+    "id": "alubiar",
+    "word": "Alubiar",
+    "reason": "El DLE define esta voz como terreno sembrado de alubias; es un término agrícola raro y poco conocido."
+  },
+  {
+    "id": "aluciar",
+    "word": "Aluciar",
+    "reason": "El DLE marca como desusados sus dos sentidos: dar brillo o pulirse."
+  },
+  {
+    "id": "alucinado",
+    "word": "Alucinado",
+    "reason": "La definición actual de la ficha no corresponde a las acepciones del DLE («trastornado» o «visionario»); se retira por glosa errónea y uso poco adecuado."
+  },
+  {
+    "id": "alucinado-facultades",
+    "word": "alucinado",
+    "reason": "La definición es imprecisa y la acepción del DLE («trastornado, ido, sin razón») resulta poco adecuada como ficha actual."
+  },
+  {
+    "id": "alucinador",
+    "word": "Alucinador",
+    "reason": "La ficha dice que algo causa alucinaciones, pero el DLE define «alucinador» como quien alucina; el sentido propuesto no está respaldado y la voz es poco usual."
+  },
+  {
+    "id": "aluenarse",
+    "word": "Alueñarse",
+    "reason": "El DLE marca sus dos sentidos como desusados; la glosa del lote omite esa marca."
+  },
+  {
+    "id": "alufrar",
+    "word": "Alufrar",
+    "reason": "El DLE limita expresamente esta voz a Aragón; es regional y tiene equivalente general en «divisar»."
+  },
+  {
+    "id": "alugar",
+    "word": "Alugar",
+    "reason": "El DLE marca la voz como desusada para «alquilar» o «arrendar»."
+  },
+  {
+    "id": "alumbrador",
+    "word": "Alumbrador",
+    "reason": "Derivado transparente de «alumbrar» («que alumbra»), sin significado difícil que necesite ficha propia."
+  },
+  {
+    "id": "alumbrante",
+    "word": "Alumbrante",
+    "reason": "El adjetivo solo repite «que alumbra» y el DLE marca su sentido de oficio como poco usado."
+  },
+  {
+    "id": "alumbrera",
+    "word": "Alumbrera",
+    "reason": "Nombre técnico de la mina o cantera de alumbre; es un término minero poco conocido."
+  },
+  {
+    "id": "aluminar",
+    "word": "Aluminar",
+    "reason": "Proceso técnico para recubrir un material con aluminio; es una variante de «aluminizar» y ambas son demasiado especializadas para el uso general."
+  },
+  {
+    "id": "aluminita",
+    "word": "Aluminita",
+    "reason": "Nombre de un mineral específico, vocabulario geológico raro y poco conocido."
+  },
+  {
+    "id": "aluminizar",
+    "word": "Aluminizar",
+    "reason": "Proceso industrial de tratar o recubrir superficies con aluminio; es un término especializado de uso limitado."
+  },
+  {
+    "id": "aluminotermia",
+    "word": "Aluminotermia",
+    "reason": "Técnica metalúrgica especializada para obtener metales mediante aluminio y calor; es poco conocida fuera de ese campo."
+  },
+  {
+    "id": "alunado",
+    "word": "Alunado",
+    "reason": "Forma poco usual equivalente a «lunático»; otras acepciones del DLE son regionales o describen animales."
+  },
+  {
+    "id": "alunarado",
+    "word": "Alunarado",
+    "reason": "Adjetivo poco conocido para tejidos y papeles con lunares; la otra acepción se aplica al ganado."
+  },
+  {
+    "id": "alunarse",
+    "word": "Alunarse",
+    "reason": "Voz poco conocida para indicar que un alimento se estropea; no tiene uso general suficiente."
+  },
+  {
+    "id": "alustrar",
+    "word": "Alustrar",
+    "reason": "El DLE marca la voz como desusada para «lustrar» o «sacar brillo»."
+  },
+  {
+    "id": "alvareque",
+    "word": "Alvareque",
+    "reason": "El DLE marca como desusada esta variante de «albareque», nombre de una red de pesca; es una voz obsoleta y poco conocida."
+  },
+  {
+    "id": "alveopalatal",
+    "word": "Alveopalatal",
+    "reason": "Término muy especializado de fonética para una clase concreta de sonidos; es poco conocido fuera de la lingüística."
+  },
+  {
+    "id": "alzacuello",
+    "word": "Alzacuello",
+    "reason": "Nombre de una prenda clerical específica, hoy poco conocida y de uso limitado."
+  },
+  {
+    "id": "alzada",
+    "word": "Alzada",
+    "reason": "La ficha recoge un recurso administrativo propio de España; no es una voz de alcance general para la persona destinataria."
+  },
+  {
+    "id": "alzadera",
+    "word": "Alzadera",
+    "reason": "El DLE la marca como antigua y la ficha describe un mecanismo de elevación ya poco conocido."
+  },
+  {
+    "id": "alzador",
+    "word": "Alzador",
+    "reason": "La primera acepción de la ficha es demasiado transparente y la segunda es un oficio especializado de imprenta."
+  },
+  {
+    "id": "alzadura",
+    "word": "Alzadura",
+    "reason": "Derivado transparente de «alzar» para la acción de levantar, sin un significado propio difícil que justifique ficha."
+  },
+  {
+    "id": "alzapano",
+    "word": "Alzapaño",
+    "reason": "Nombre poco conocido de un accesorio específico para recoger cortinas."
+  },
+  {
+    "id": "alzapon",
+    "word": "Alzapón",
+    "reason": "Nombre de una prenda antigua; el objeto y la voz han quedado en desuso."
+  },
+  {
+    "id": "alzaprima",
+    "word": "Alzaprima",
+    "reason": "Nombre poco conocido de una herramienta de palanca, con acepciones adicionales técnicas o regionales."
+  },
+  {
+    "id": "alzaprimar",
+    "word": "Alzaprimar",
+    "reason": "Verbo derivado directamente de «alzaprima» para usar esa herramienta; es poco conocido y transparente."
+  },
+  {
+    "id": "amachetear",
+    "word": "Amachetear",
+    "reason": "Verbo transparente para dar machetazos; es una acción específica y de escaso uso general."
+  },
+  {
+    "id": "amacizar",
+    "word": "Amacizar",
+    "reason": "Verbo poco conocido y transparente para hacer macizo o consolidar algo."
+  },
+  {
+    "id": "amacollar",
+    "word": "Amacollar",
+    "reason": "El único sentido es «formar macolla», una fase de crecimiento de las plantas; se excluye por vocabulario botánico específico."
+  },
+  {
+    "id": "amadronado",
+    "word": "Amadroñado",
+    "reason": "Adjetivo poco conocido que describe algo parecido al madroño; es un derivado ligado a una planta y de uso muy limitado."
+  },
+  {
+    "id": "amaestradura",
+    "word": "Amaestradura",
+    "reason": "El DLE marca la voz como desusada; significa artificio o maña para disimular o engañar."
+  },
+  {
+    "id": "amainador",
+    "word": "Amainador",
+    "reason": "La ficha recoge un oficio o mecanismo marítimo para reducir velas o aflojar cabos; es especializado y poco conocido."
+  },
+  {
+    "id": "amaitinar",
+    "word": "Amaitinar",
+    "reason": "El DLE marca la voz como rural; significa mirar con atención, acechar o espiar."
+  },
+  {
+    "id": "amajadar",
+    "word": "Amajadar",
+    "reason": "Verbo de ganadería para preparar una majada o recoger allí el ganado; es una labor rural específica."
+  },
+  {
+    "id": "amajanar",
+    "word": "Amajanar",
+    "reason": "Verbo rural para marcar lindes con majanos; es una labor agrícola específica y poco conocida."
+  },
+  {
+    "id": "amalar",
+    "word": "Amalar",
+    "reason": "Voz antigua y poco usada para echar a perder algo o enfermar."
+  },
+  {
+    "id": "amalear",
+    "word": "Amalear",
+    "reason": "El DLE marca la voz como desusada para «dañar» o «echar a perder»."
+  },
+  {
+    "id": "amalgamador",
+    "word": "Amalgamador",
+    "reason": "Adjetivo transparente derivado de «amalgamar», sin un significado propio difícil que justifique ficha separada."
+  },
+  {
+    "id": "amallarse",
+    "word": "Amallarse",
+    "reason": "Voz poco conocida y de uso limitado para enredarse en una malla o red."
+  },
+  {
+    "id": "amamantador",
+    "word": "Amamantador",
+    "reason": "Derivado transparente para quien amamanta; su definición confunde a quien alimenta con leche con «lactante», que suele ser quien la recibe."
+  },
+  {
+    "id": "amanar",
+    "word": "Amanar",
+    "reason": "El DLE marca la voz como poco usada para preparar o poner algo a mano."
+  },
+  {
+    "id": "amanecida",
+    "word": "Amanecida",
+    "reason": "Nombre derivado y transparente para el amanecer o el tiempo en que empieza a clarear; «amanecer» expresa el mismo concepto con una forma más usual."
+  },
+  {
+    "id": "amanerar",
+    "word": "Amanerar",
+    "reason": "Verbo derivado para dar un estilo afectado o adoptar maneras artificiosas; es una formación transparente y de uso limitado."
+  },
+  {
+    "id": "amaniatar",
+    "word": "Amaniatar",
+    "reason": "El DLE la marca como voz rural y remite a «maniatar», forma general que se conserva."
+  },
+  {
+    "id": "amanojar",
+    "word": "Amanojar",
+    "reason": "Verbo agrícola para agrupar cosechas en manojos; es una labor especializada y poco conocida."
+  },
+  {
+    "id": "amansador",
+    "word": "Amansador",
+    "reason": "Derivado transparente para quien amansa; la ficha describe un oficio centrado en animales y no aporta un significado general distinto."
+  },
+  {
+    "id": "amantar",
+    "word": "Amantar",
+    "reason": "Verbo transparente para cubrir con una manta, una acción cotidiana que no necesita explicación propia."
+  },
+  {
+    "id": "amanuense",
+    "word": "Amanuense",
+    "reason": "Nombre de un oficio antiguo de copia y escritura a mano, hoy poco conocido y fuera del uso general."
+  },
+  {
+    "id": "amapolar",
+    "word": "Amapolar",
+    "reason": "Verbo poco conocido para pintar de rojo o enrojecer las mejillas; su uso es limitado."
+  },
+  {
+    "id": "amaracino",
+    "word": "Amaracino",
+    "reason": "Adjetivo botánico poco conocido referido al amáraco o la mejorana y a preparados hechos con esa planta."
+  },
+  {
+    "id": "amaranar",
+    "word": "Amarañar",
+    "reason": "El DLE marca como antigua esta variante de «enmarañar»."
+  },
+  {
+    "id": "amarecer",
+    "word": "Amarecer",
+    "reason": "Verbo de ganadería para el apareamiento de ovejas; es una actividad especializada y ligada a animales."
+  },
+  {
+    "id": "amargazon",
+    "word": "Amargazón",
+    "reason": "El DLE marca como desusada esta variante de «amargor» o «amargura»."
+  },
+  {
+    "id": "amargoso",
+    "word": "Amargoso",
+    "reason": "Derivado poco usado y transparente de «amargo»; la ficha no aporta un significado distinto que requiera explicación propia."
+  },
+  {
+    "id": "amarguero",
+    "word": "Amarguero",
+    "reason": "Voz regional andaluza aplicada a un espárrago silvestre; es una denominación botánica local."
+  },
+  {
+    "id": "amarguillo",
+    "word": "Amarguillo",
+    "reason": "Nombre de una almendra amarga y de usos culinarios concretos; es una voz específica y poco conocida."
+  },
+  {
+    "id": "amarillar",
+    "word": "Amarillar",
+    "reason": "Verbo poco usado para amarillear o palidecer; el concepto general ya queda cubierto por «amarillear»."
+  },
+  {
+    "id": "amarillecer",
+    "word": "Amarillecer",
+    "reason": "Variante derivada y poco usada de «amarillear», sin una acepción independiente necesaria."
+  },
+  {
+    "id": "amarillejo",
+    "word": "Amarillejo",
+    "reason": "Adjetivo poco usado para un tono amarillo apagado; «amarillento» expresa el mismo concepto con una forma general."
+  },
+  {
+    "id": "amarillez",
+    "word": "Amarillez",
+    "reason": "Nombre transparente de la cualidad de ser amarillo; «tono amarillo» expresa el concepto con palabras más habituales."
+  },
+  {
+    "id": "amarillor",
+    "word": "Amarillor",
+    "reason": "El DLE la marca como desusada y remite a «amarillez»."
+  },
+  {
+    "id": "amarilloso",
+    "word": "Amarilloso",
+    "reason": "Adjetivo derivado y poco usado, sin diferencia útil respecto de «amarillento»."
+  },
+  {
+    "id": "amarinar",
+    "word": "Amarinar",
+    "reason": "La definición actual es errónea: el DLE la define como dotar un barco de tripulación. Ese uso marítimo es especializado y poco conocido."
+  },
+  {
+    "id": "amaritud",
+    "word": "Amaritud",
+    "reason": "El DLE la marca como desusada y remite a «amargor»."
+  },
+  {
+    "id": "amarizarse",
+    "word": "Amarizarse",
+    "reason": "El DLE recoge únicamente la unión sexual del ganado lanar; es un uso ganadero especializado y poco conocido."
+  },
+  {
+    "id": "amarraco",
+    "word": "Amarraco",
+    "reason": "Sus dos sentidos se limitan al tanteo y a la ficha del mus; es vocabulario muy específico de un juego."
+  },
+  {
+    "id": "amarradijo",
+    "word": "Amarradijo",
+    "reason": "El DLE la marca como regional en España y la registra en Colombia, Honduras y México; no es una voz general."
+  },
+  {
+    "id": "amarreco",
+    "word": "Amarreco",
+    "reason": "El DLE la remite a «amarraco» y solo nombra una ficha de cinco puntos del mus; es una variante de uso muy específico."
+  },
+  {
+    "id": "amarrido",
+    "word": "Amarrido",
+    "reason": "Voz poco conocida para «afligido», «melancólico» o «triste»; hay sinónimos generales más habituales."
+  },
+  {
+    "id": "amarro",
+    "word": "Amarro",
+    "reason": "Nombre transparente de la acción de amarrar; además, ya aparece como sinónimo de «atadura», así que no necesita ficha propia."
+  },
+  {
+    "id": "amarronado",
+    "word": "Amarronado",
+    "reason": "Adjetivo transparente derivado de «marrón» para describir un color; no necesita una explicación independiente."
+  },
+  {
+    "id": "amarroso",
+    "word": "Amarroso",
+    "reason": "El DLE la limita a Costa Rica y a una fruta de sabor áspero; el candidato la describía erróneamente como voz antigua y rural."
+  },
+  {
+    "id": "amartelar",
+    "word": "Amartelar",
+    "reason": "Aunque conserva acepciones generales en el DLE, es un verbo poco conocido y de uso marcadamente literario; también tiene un sentido limitado a Bolivia."
+  },
+  {
+    "id": "amasadera",
+    "word": "Amasadera",
+    "reason": "El sentido general ya se encuentra bajo «artesa» como sinónimo; el otro sentido del candidato es regional de Murcia y no justifica otra ficha."
+  },
+  {
+    "id": "amasadero",
+    "word": "Amasadero",
+    "reason": "Nombre transparente y poco frecuente del local donde se amasa pan."
+  },
+  {
+    "id": "amasado",
+    "word": "Amasado",
+    "reason": "Nombre transparente de la acción de amasar; el participio regular no necesita una entrada propia."
+  },
+  {
+    "id": "amasador",
+    "word": "Amasador",
+    "reason": "Derivado transparente para quien o lo que amasa; la ficha no aporta un significado difícil independiente."
+  },
+  {
+    "id": "amasadura",
+    "word": "Amasadura",
+    "reason": "Nombre transparente de la acción de amasar, ya cubierta por «amasado»; no aporta una acepción independiente."
+  },
+  {
+    "id": "amasio",
+    "word": "Amasio",
+    "reason": "El DLE no lo marca como desusado, pero es una voz poco conocida para «querido» y no aporta un sentido distinto que justifique una ficha."
+  },
+  {
+    "id": "amatador",
+    "word": "Amatador",
+    "reason": "El DLE la marca como desusada y la define como «que mata»."
+  },
+  {
+    "id": "amatar",
+    "word": "Amatar",
+    "reason": "El DLE la marca como desusada y remite a «matar»."
+  },
+  {
+    "id": "amatiste",
+    "word": "Amatiste",
+    "reason": "El DLE la marca como antigua y la remite a «amatista»; es una variante en desuso que no necesita ficha propia."
+  },
+  {
+    "id": "amatividad",
+    "word": "Amatividad",
+    "reason": "Voz abstracta y muy poco conocida para el instinto o la inclinación amorosa; no aporta una necesidad de consulta suficiente."
+  },
+  {
+    "id": "amativo",
+    "word": "Amativo",
+    "reason": "Adjetivo poco conocido para «propenso a amar»; la idea se expresa con voces generales como «amoroso»."
+  },
+  {
+    "id": "amatorio",
+    "word": "Amatorio",
+    "reason": "Adjetivo formal y literario para lo relativo al amor; el sentido se expresa con «amoroso» y el candidato no aporta un uso actual común."
+  },
+  {
+    "id": "amayorazgar",
+    "word": "Amayorazgar",
+    "reason": "Verbo de derecho histórico sobre la creación de mayorazgos; es una voz muy especializada y poco conocida."
+  },
+  {
+    "id": "amazona-guerrera",
+    "word": "amazona",
+    "reason": "Sentido mitológico de una mujer del pueblo de las amazonas; es especializado y no es el sentido general conservado en «amazona»."
+  },
+  {
+    "id": "amazonico",
+    "word": "Amazónico",
+    "reason": "Adjetivo geográfico referido a la Amazonia o mitológico referido a las amazonas; es específico de una región o de un grupo mítico."
+  },
+  {
+    "id": "amazonio",
+    "word": "Amazonio",
+    "reason": "El DLE lo marca como desusado y variante de «amazónico»."
+  },
+  {
+    "id": "ambagioso",
+    "word": "Ambagioso",
+    "reason": "El DLE lo marca como poco usado y su definición de «lleno de rodeos» no coincide con la acepción académica."
+  },
+  {
+    "id": "ambarar",
+    "word": "Ambarar",
+    "reason": "El DLE marca como desusado este verbo para comunicar olor de ámbar."
+  },
+  {
+    "id": "ambarino",
+    "word": "Ambarino",
+    "reason": "Adjetivo transparente que significa «relativo al ámbar» o «de color parecido al ámbar»; no necesita ficha propia."
+  },
+  {
+    "id": "ambicionable",
+    "word": "Ambicionable",
+    "reason": "Derivado transparente y poco usado de «ambicionar»; su significado se entiende por la forma y no requiere explicación propia."
+  },
+  {
+    "id": "ambicionear",
+    "word": "Ambicionear",
+    "reason": "El DLE marca como desusado este verbo; significa dar muestras de ambición o aspirar a algo."
+  },
+  {
+    "id": "ambientalismo",
+    "word": "Ambientalismo",
+    "reason": "El Diccionario de americanismos lo registra en varios países de América, sin uso general en España; es una variante regional frente a «ecologismo»."
+  },
+  {
+    "id": "amblador",
+    "word": "Amblador",
+    "reason": "Nombra la forma de caminar de un animal; ese vocabulario de movimiento animal queda fuera del alcance editorial."
+  },
+  {
+    "id": "ambladura",
+    "word": "Ambladura",
+    "reason": "Nombra una marcha de ciertos cuadrúpedos; ese vocabulario de movimiento animal queda fuera del alcance editorial."
+  },
+  {
+    "id": "amblar",
+    "word": "Amblar",
+    "reason": "Su sentido actual se refiere a la marcha de un animal y su otro sentido está en desuso."
+  },
+  {
+    "id": "ambleo",
+    "word": "Ambleo",
+    "reason": "Voz muy poco conocida para un cirio de gran peso o el candelero correspondiente; es vocabulario litúrgico especializado."
+  },
+  {
+    "id": "ambligonio",
+    "word": "Ambligonio",
+    "reason": "Término especializado y poco conocido de geometría para un triángulo obtusángulo."
+  },
+  {
+    "id": "ambon",
+    "word": "Ambón",
+    "reason": "Mueble litúrgico específico desde el que se leen textos en una iglesia; es un término religioso poco conocido."
+  },
+  {
+    "id": "ambrolla",
+    "word": "Ambrolla",
+    "reason": "El DLE la marca como antigua y la remite a «embrollo»."
+  },
+  {
+    "id": "ambrollar",
+    "word": "Ambrollar",
+    "reason": "El DLE la marca como antigua y la remite a «embrollar»."
+  },
+  {
+    "id": "ambrosiano",
+    "word": "Ambrosiano",
+    "reason": "Adjetivo referido a san Ambrosio y a su rito litúrgico de Milán; combina un nombre propio y un uso religioso específico."
+  },
+  {
+    "id": "ambuesta",
+    "word": "Ambuesta",
+    "reason": "El DLE la marca expresamente como poco usada; significa lo que cabe entre las dos manos juntas."
+  },
+  {
+    "id": "ambular",
+    "word": "Ambular",
+    "reason": "El DLE la marca como poco usada; significa «andar» y no aporta un sentido independiente."
+  },
+  {
+    "id": "ambulativo",
+    "word": "Ambulativo",
+    "reason": "El DLE marca sus dos sentidos como poco usados; significa cambiar de lugar con frecuencia o referirse a quien lo hace."
+  },
+  {
+    "id": "ameba",
+    "word": "Ameba",
+    "reason": "Nombra un organismo unicelular; se excluye el vocabulario de animales, plantas y otros seres vivos."
+  },
+  {
+    "id": "amebeo",
+    "word": "Amebeo",
+    "reason": "Voz literaria muy poco conocida para un tipo de diálogo poético alternado; no forma parte del vocabulario práctico general."
+  },
+  {
+    "id": "amel",
+    "word": "Ámel",
+    "reason": "Nombra un cargo administrativo de algunos países árabes; es un término poco conocido, limitado a una región y un sistema político concretos."
+  },
+  {
+    "id": "amelgador",
+    "word": "Amelgador",
+    "reason": "Nombre de una labor agrícola específica y poco conocida: trazar amelgas para la siembra."
+  },
+  {
+    "id": "amelgar",
+    "word": "Amelgar",
+    "reason": "Verbo agrícola poco conocido para trazar franjas de siembra; además, el DLE limita otra acepción a Aragón."
+  },
+  {
+    "id": "amellar",
+    "word": "Amellar",
+    "reason": "La definición de la ficha no corresponde al sentido general documentado por el DLE («hacer mellas»); se excluye la ficha errónea."
+  },
+  {
+    "id": "amelocotonado",
+    "word": "Amelocotonado",
+    "reason": "Adjetivo derivado y poco conocido para describir algo parecido al melocotón; no tiene uso práctico suficiente como entrada."
+  },
+  {
+    "id": "amelonado",
+    "word": "Amelonado",
+    "reason": "Adjetivo derivado y poco conocido para describir algo parecido a un melón; no tiene uso práctico suficiente como entrada."
+  },
+  {
+    "id": "amembrillado",
+    "word": "Amembrillado",
+    "reason": "Adjetivo derivado y poco conocido para describir algo parecido al membrillo; no tiene uso práctico suficiente como entrada."
+  },
+  {
+    "id": "amenguadero",
+    "word": "Amenguadero",
+    "reason": "El DLE marca esta voz como antigua; significa «que amengua»."
+  },
+  {
+    "id": "amente",
+    "word": "Amente",
+    "reason": "El DLE marca esta voz como desusada o poco usada; significa «demente»."
+  },
+  {
+    "id": "amiba",
+    "word": "Amiba",
+    "reason": "Sinónimo de «ameba» que nombra el mismo organismo unicelular; se excluye por el criterio de vocabulario de seres vivos."
+  },
+  {
+    "id": "amibo",
+    "word": "Amibo",
+    "reason": "Sinónimo de «ameba» y «amiba» para el mismo organismo unicelular; se excluye por el criterio de vocabulario de seres vivos."
+  },
+  {
+    "id": "amercendearse",
+    "word": "Amercendearse",
+    "reason": "No se encontró una entrada verificable en el DLE para esta forma; la ficha la presenta como voz desusada y no aporta un respaldo léxico actual."
+  },
+  {
+    "id": "americio",
+    "word": "Americio",
+    "reason": "Nombre de un elemento químico radiactivo, de uso muy especializado y poco conocido fuera de la química nuclear."
+  },
+  {
+    "id": "amerizar",
+    "word": "Amerizar",
+    "reason": "La acepción coincide con la ya disponible como sinónimo de «amarar» y «amarizar»; se retira la ficha duplicada y se conserva la ruta de búsqueda por sinónimo."
+  },
+  {
+    "id": "amesnador",
+    "word": "Amesnador",
+    "reason": "El DLE marca como desusado este antiguo cargo de custodio real."
+  },
+  {
+    "id": "amesnar",
+    "word": "Amesnar",
+    "reason": "El DLE marca como desusado este verbo equivalente a guardar o poner a salvo."
+  },
+  {
+    "id": "amestizado",
+    "word": "Amestizado",
+    "reason": "Adjetivo poco conocido para describir a una persona como mestiza; es una clasificación racial imprecisa y no necesaria para el vocabulario práctico."
+  },
+  {
+    "id": "ametalado",
+    "word": "Ametalado",
+    "reason": "Adjetivo derivado y poco conocido para describir algo del color del latón; el significado se expresa de forma directa."
+  },
+  {
+    "id": "ametalar",
+    "word": "Ametalar",
+    "reason": "Verbo metalúrgico muy especializado para alear metales; no es vocabulario general."
+  },
+  {
+    "id": "ametisto",
+    "word": "Ametisto",
+    "reason": "El DLE marca esta forma como desusada y la remite a «amatista»."
+  },
+  {
+    "id": "ametria",
+    "word": "Ametría",
+    "reason": "Término especializado y poco conocido de métrica para la falta de regularidad en un verso."
+  },
+  {
+    "id": "ametrico",
+    "word": "Amétrico",
+    "reason": "Adjetivo técnico derivado de «ametría» y de uso muy limitado."
+  },
+  {
+    "id": "amezquindarse",
+    "word": "Amezquindarse",
+    "reason": "El DLE marca esta forma pronominal como poco usada; significa «entristecerse»."
+  },
+  {
+    "id": "amianta",
+    "word": "Amianta",
+    "reason": "El DLE marca esta variante de «amianto» como desusada."
+  },
+  {
+    "id": "amianto",
+    "word": "Amianto",
+    "reason": "La definición actual es incorrecta y circular: atribuye al amianto una composición que no corresponde y luego lo vuelve a definir como amianto; se excluye la ficha errónea."
+  },
+  {
+    "id": "amicicia",
+    "word": "Amicicia",
+    "reason": "El DLE marca sus sentidos como desusados; equivale a «amistad»."
+  },
+  {
+    "id": "amicisimo",
+    "word": "Amicísimo",
+    "reason": "No hay una entrada independiente verificable para este superlativo transparente de «amigo»; no necesita ficha propia."
+  },
+  {
+    "id": "amidos",
+    "word": "Amidos",
+    "reason": "El DLE marca este adverbio como desusado; significa «de mala gana» o «a la fuerza»."
+  },
+  {
+    "id": "amigabilidad",
+    "word": "Amigabilidad",
+    "reason": "Nombre derivado y poco conocido para la disposición a hacer amistades; la idea se expresa con palabras más usuales como «afabilidad» o «sociabilidad»."
+  },
+  {
+    "id": "amigacho",
+    "word": "Amigacho",
+    "reason": "Sentido despectivo de «compañero de diversiones» ya cubierto por «amigote»; se conserva «amigacho» como sinónimo de búsqueda.",
+    "evidence": "https://dle.rae.es/amigacho"
+  },
+  {
+    "id": "amigajado",
+    "word": "Amigajado",
+    "reason": "El DLE marca esta voz como desusada; significa «hecho migajas»."
+  },
+  {
+    "id": "amiguero",
+    "word": "Amiguero",
+    "reason": "El DLE limita sus acepciones a varios países de América; es regional.",
+    "evidence": "https://dle.rae.es/amiguero"
+  },
+  {
+    "id": "amilaceo",
+    "word": "Amiláceo",
+    "reason": "Adjetivo técnico y poco conocido para algo que contiene almidón; «con almidón» expresa la misma idea de forma más directa."
+  },
+  {
+    "id": "amillarar",
+    "word": "Amillarar",
+    "reason": "Verbo de fiscalidad histórica para calcular bienes y rentas con el fin de repartir contribuciones; es especializado y poco conocido."
+  },
+  {
+    "id": "amillonado",
+    "word": "Amillonado",
+    "reason": "Adjetivo ligado al antiguo impuesto de los millones; nombra un sistema fiscal histórico que ya no se usa."
+  },
+  {
+    "id": "amiloideo",
+    "word": "Amiloideo",
+    "reason": "Adjetivo especializado de anatomía patológica para depósitos de proteínas amiloides; es muy poco conocido fuera de informes médicos especializados."
+  },
+  {
+    "id": "amnestia",
+    "word": "Amnestía",
+    "reason": "El DLE marca esta variante antigua de «amnistía» como desusada."
+  },
+  {
+    "id": "amochiguar",
+    "word": "Amochiguar",
+    "reason": "El DLE marca este verbo como desusado; significa «multiplicar» o «aumentar»."
+  },
+  {
+    "id": "amodita",
+    "word": "Amodita",
+    "reason": "Nombra una víbora; se excluye por la política editorial sobre términos de animales."
+  },
+  {
+    "id": "amodorrecer",
+    "word": "Amodorrecer",
+    "reason": "El DLE la marca como desusada; sus sentidos se expresan actualmente con «amodorrar» o «amodorrarse»."
+  },
+  {
+    "id": "amodorrido",
+    "word": "Amodorrido",
+    "reason": "Adjetivo poco conocido para quien padece modorra; se prefiere la forma más usual «amodorrado»."
+  },
+  {
+    "id": "amohinar",
+    "word": "Amohinar",
+    "reason": "Verbo poco conocido para causar tristeza o disgusto; puede expresarse con «entristecer» o «disgustar»."
+  },
+  {
+    "id": "amojonador",
+    "word": "Amojonador",
+    "reason": "Nombre de un oficio específico de deslinde de terrenos, poco conocido fuera del ámbito catastral."
+  },
+  {
+    "id": "amojonar",
+    "word": "Amojonar",
+    "reason": "Verbo especializado de deslinde de propiedades mediante mojones; no es vocabulario general."
+  },
+  {
+    "id": "amok",
+    "word": "Amok",
+    "reason": "El DLE limita la voz a un ataque de locura homicida atribuido a los malayos; es un término cultural muy específico y poco conocido."
+  },
+  {
+    "id": "amolada",
+    "word": "Amolada",
+    "reason": "El DLE la marca como voz de México; es una forma regional para la acción de perjudicar o causar molestias."
+  },
+  {
+    "id": "amoladera",
+    "word": "Amoladera",
+    "reason": "Nombre poco conocido de una piedra o herramienta abrasiva; puede expresarse con «piedra de afilar» o «afiladera»."
+  },
+  {
+    "id": "amoladura",
+    "word": "Amoladura",
+    "reason": "Nombre poco conocido y técnico del proceso de amolar y de los residuos que deja; la idea se expresa con «afilado» o «residuos»."
+  },
+  {
+    "id": "amoldador",
+    "word": "Amoldador",
+    "reason": "Derivado poco conocido para quien o aquello que amolda; se prefieren «moldeador» o una descripción directa."
+  },
+  {
+    "id": "amollador",
+    "word": "Amollador",
+    "reason": "Adjetivo poco conocido y derivado de «amollar»; la propia definición remite a otro verbo poco usual."
+  },
+  {
+    "id": "amollecer",
+    "word": "Amollecer",
+    "reason": "El DLE marca este verbo como poco usado; se prefiere «ablandar»."
+  },
+  {
+    "id": "amollentadura",
+    "word": "Amollentadura",
+    "reason": "El DLE marca este nombre como desusado; significa «acción y efecto de amollentar»."
+  },
+  {
+    "id": "amollentativo",
+    "word": "Amollentativo",
+    "reason": "El DLE marca este adjetivo como desusado."
+  },
+  {
+    "id": "amolletado",
+    "word": "Amolletado",
+    "reason": "El DLE marca este adjetivo como desusado; significa «de forma de mollete»."
+  },
+  {
+    "id": "amonal",
+    "word": "Amonal",
+    "reason": "Nombre de un explosivo industrial de composición específica; es vocabulario técnico y poco conocido."
+  },
+  {
+    "id": "amonestador",
+    "word": "Amonestador",
+    "reason": "Derivado poco usado y transparente de «amonestar»; se expresa de forma más directa como «persona que amonesta»."
+  },
+  {
+    "id": "amoniacal",
+    "word": "Amoniacal",
+    "reason": "Adjetivo químico muy especializado y poco conocido fuera del contexto de compuestos de amoníaco."
+  },
+  {
+    "id": "amonotelico",
+    "word": "Amonotélico",
+    "reason": "La forma «amonotélico» no aparece en el DLE; la palabra documentada es «amoniotélico». Esta ficha contiene una forma inválida."
+  },
+  {
+    "id": "amontadgar",
+    "word": "Amontadgar",
+    "reason": "Variante histórica de un verbo referido al cobro del antiguo montazgo; es una forma antigua y poco conocida."
+  },
+  {
+    "id": "amontazgar",
+    "word": "Amontazgar",
+    "reason": "Verbo para cobrar el montazgo, tributo histórico aplicado al paso del ganado; es vocabulario fiscal antiguo y poco conocido."
+  },
+  {
+    "id": "amontonador",
+    "word": "Amontonador",
+    "reason": "Derivado poco conocido para la persona o el aparato que amontona; la función puede describirse directamente."
+  },
+  {
+    "id": "amoralismo",
+    "word": "Amoralismo",
+    "reason": "Término filosófico poco conocido para una doctrina que prescinde de los juicios morales."
+  },
+  {
+    "id": "amorbar",
+    "word": "Amorbar",
+    "reason": "El DLE marca sus acepciones como desusadas; ambas equivalen a «enfermar»."
+  },
+  {
+    "id": "amorcar",
+    "word": "Amorcar",
+    "reason": "Forma poco usada que remite a «amurcar»; se conserva la forma actual más clara."
+  },
+  {
+    "id": "amorcillo",
+    "word": "Amorcillo",
+    "reason": "Nombre poco conocido de una figura alada del arte clásico y diminutivo literario de «amor»."
+  },
+  {
+    "id": "amordazador",
+    "word": "Amordazador",
+    "reason": "Derivado poco frecuente de «amordazar»; puede expresarse como «persona o instrumento que pone una mordaza»."
+  },
+  {
+    "id": "amorecada",
+    "word": "Amorecada",
+    "reason": "Nombre antiguo de un topetazo de carnero; está en desuso y pertenece al vocabulario ganadero especializado."
+  },
+  {
+    "id": "amorecer",
+    "word": "Amorecer",
+    "reason": "Verbo ganadero para la monta de ovejas; es una voz específica de la reproducción animal."
+  },
+  {
+    "id": "amorfia",
+    "word": "Amorfia",
+    "reason": "Término técnico y poco conocido para la cualidad de carecer de forma definida."
+  },
+  {
+    "id": "amorfismo",
+    "word": "Amorfismo",
+    "reason": "Término técnico poco conocido de ciencias y filosofía para la falta de forma o estructura definida."
+  },
+  {
+    "id": "amoricones",
+    "word": "Amoricones",
+    "reason": "El DLE marca esta voz plural para las muestras de cariño o los amoríos como desusada."
+  },
+  {
+    "id": "amoriscado",
+    "word": "Amoriscado",
+    "reason": "Adjetivo histórico, poco conocido, formado a partir de «morisco» para describir semejanzas con ese grupo histórico."
+  },
+  {
+    "id": "amormado",
+    "word": "Amormado",
+    "reason": "Adjetivo veterinario aplicado a una bestia enferma de muermo; es vocabulario animal especializado."
+  },
+  {
+    "id": "amorrionado",
+    "word": "Amorrionado",
+    "reason": "El DLE marca como desusado este adjetivo para algo que tiene forma de morrión."
+  },
+  {
+    "id": "amortajador",
+    "word": "Amortajador",
+    "reason": "Nombre poco conocido de la persona que prepara un cadáver para el entierro; se expresa de forma directa como «persona que amortaja»."
+  },
+  {
+    "id": "amortecer",
+    "word": "Amortecer",
+    "reason": "Verbo poco usado para «amortiguar» o para quedar como muerto; se prefieren las formas actuales «amortiguar» y «desmayarse»."
+  },
+  {
+    "id": "amoscador",
+    "word": "Amoscador",
+    "reason": "El DLE marca este abanico o instrumento para espantar moscas como antiguo."
+  },
+  {
+    "id": "amosquilarse",
+    "word": "Amosquilarse",
+    "reason": "Verbo ganadero para el comportamiento de una res que busca sombra para huir de las moscas; es demasiado específico y poco conocido."
+  },
+  {
+    "id": "amostachado",
+    "word": "Amostachado",
+    "reason": "Adjetivo derivado y poco usual para alguien que tiene bigote; se expresa de forma directa como «con bigote»."
+  },
+  {
+    "id": "amotinador",
+    "word": "Amotinador",
+    "reason": "Derivado poco frecuente para quien provoca un motín; puede expresarse con «persona que incita a una rebelión»."
+  },
+  {
+    "id": "ampa",
+    "word": "AMPA",
+    "reason": "Sigla de una asociación escolar propia de España; es un uso institucional regional, no una palabra general."
+  },
+  {
+    "id": "amparador",
+    "word": "Amparador",
+    "reason": "El DLE marca este adjetivo como poco frecuente; se expresa de forma más usual con «protector» o «defensor»."
+  },
+  {
+    "id": "amparo",
+    "word": "Amparo",
+    "reason": "Esta ficha describe un recurso constitucional cuyo nombre, alcance y procedimiento dependen de cada país; es un sentido jurídico regional."
+  },
+  {
+    "id": "ampelita",
+    "word": "Ampelita",
+    "reason": "Nombre poco conocido de una roca arcillosa carbonosa, con uso mineralógico específico."
+  },
+  {
+    "id": "ampelografia",
+    "word": "Ampelografía",
+    "reason": "Término especializado y poco conocido para describir y clasificar variedades de vid y sus cultivos."
+  },
+  {
+    "id": "ampelografico",
+    "word": "Ampelográfico",
+    "reason": "Adjetivo técnico derivado de «ampelografía», disciplina especializada de la viticultura."
+  },
+  {
+    "id": "ampelografo",
+    "word": "Ampelógrafo",
+    "reason": "Nombre de una persona especializada en clasificar variedades de vid; es una profesión de ámbito muy específico."
+  },
+  {
+    "id": "amplexo",
+    "word": "Amplexo",
+    "reason": "Término zoológico especializado para el abrazo de apareamiento de ciertos anfibios; se excluye por rareza y por referirse al comportamiento animal."
+  },
+  {
+    "id": "ampliador",
+    "word": "Ampliador",
+    "reason": "Derivado poco usado para aquello o quien amplía; la definición es transparente y suele expresarse con «que amplía» o «amplificador»."
+  },
+  {
+    "id": "ampliadora",
+    "word": "Ampliadora",
+    "reason": "Nombre de un aparato de fotografía analógica para proyectar negativos sobre papel; es vocabulario técnico y poco conocido hoy."
+  },
+  {
+    "id": "ampliativo",
+    "word": "Ampliativo",
+    "reason": "Adjetivo poco frecuente y derivado de «ampliar»; puede expresarse con «que amplía»."
+  },
+  {
+    "id": "amplificativo",
+    "word": "Amplificativo",
+    "reason": "Adjetivo derivado poco usado y de sentido fácilmente expresable con «amplificador» o «que amplifica»."
+  },
+  {
+    "id": "amplo",
+    "word": "Amplo",
+    "reason": "El propio diccionario marca esta voz como antigua y literaria; para este sentido se usan «ancho», «extenso» o «espacioso»."
+  },
+  {
+    "id": "ampo",
+    "word": "Ampo",
+    "reason": "Voz poética poco conocida para la blancura de la nieve o un copo de nieve."
+  },
+  {
+    "id": "ampollar",
+    "word": "Ampollar",
+    "reason": "La ficha recoge el adjetivo raro «de forma de ampolla»; no es una voz de uso general para quien consulta el diccionario."
+  },
+  {
+    "id": "amuchachado",
+    "word": "Amuchachado",
+    "reason": "Adjetivo poco frecuente para describir a alguien con aspecto o maneras de muchacho."
+  },
+  {
+    "id": "amuchiguar",
+    "word": "Amuchiguar",
+    "reason": "Variante antigua de «amochiguar», marcada como desusada."
+  },
+  {
+    "id": "amuelar",
+    "word": "Amuelar",
+    "reason": "Término rural de la trilla para formar un montón con el trigo limpio; es una labor agrícola específica y poco conocida."
+  },
+  {
+    "id": "amufar",
+    "word": "Amufar",
+    "reason": "El DLE marca esta forma como desusada y remite a «amurcar»."
+  },
+  {
+    "id": "amugar",
+    "word": "Amugar",
+    "reason": "Uso regional de Venezuela para una señal de comportamiento de las caballerías; es vocabulario animal y local."
+  },
+  {
+    "id": "amugronador",
+    "word": "Amugronador",
+    "reason": "Término especializado de viticultura para quien acoda sarmientos o para aquello que permite hacerlo."
+  },
+  {
+    "id": "amugronar",
+    "word": "Amugronar",
+    "reason": "Término especializado de viticultura para reproducir una vid mediante el acodo de un sarmiento."
+  },
+  {
+    "id": "amuinar",
+    "word": "Amuinar",
+    "reason": "El DLE limita esta voz a México; se conserva el verbo general «enojar» o «irritar»."
+  },
+  {
+    "id": "amujerado",
+    "word": "Amujerado",
+    "reason": "Adjetivo poco actual y estereotipado para atribuir a un hombre rasgos considerados femeninos."
+  },
+  {
+    "id": "amular",
+    "word": "Amular",
+    "reason": "La ficha del diccionario recoge un sentido desusado sobre la esterilidad de una mujer o una yegua; los otros usos son regionales o poco frecuentes."
+  },
+  {
+    "id": "amulatado",
+    "word": "Amulatado",
+    "reason": "Adjetivo histórico para clasificar el color o los rasgos de una persona mediante una categoría racial hoy inadecuada."
+  },
+  {
+    "id": "amunecado",
+    "word": "Amuñecado",
+    "reason": "Adjetivo poco frecuente para algo que tiene aspecto de muñeco; la ficha no aporta un sentido común distinto de «con aspecto de muñeco»."
+  },
+  {
+    "id": "amununar",
+    "word": "Amuñuñar",
+    "reason": "La definición lo marca como rural y variante de otra voz; es una forma poco conocida y de uso limitado."
+  },
+  {
+    "id": "amurca",
+    "word": "Amurca",
+    "reason": "El DLE marca esta voz como poco usada y remite a «alpechín»."
+  },
+  {
+    "id": "amurcar",
+    "word": "Amurcar",
+    "reason": "Verbo para la acción de golpear con los cuernos, limitado al comportamiento animal."
+  },
+  {
+    "id": "amurillar",
+    "word": "Amurillar",
+    "reason": "Término rural y agrícola para apretar tierra alrededor de una planta; es vocabulario de cultivo muy específico."
+  },
+  {
+    "id": "amusco",
+    "word": "Amusco",
+    "reason": "Variante poco conocida de «musco» para describir un color pardo oscuro."
+  },
+  {
+    "id": "amusgar",
+    "word": "Amusgar",
+    "reason": "La ficha recoge el sentido especializado de echar hacia atrás las orejas de un caballo o toro; se excluye por centrarse en comportamiento animal."
+  },
+  {
+    "id": "amustiar",
+    "word": "Amustiar",
+    "reason": "Verbo especializado para hacer que una planta pierda frescura; puede expresarse con «marchitar» o «mustiar»."
+  },
+  {
+    "id": "anabaptismo",
+    "word": "Anabaptismo",
+    "reason": "Término teológico e histórico poco conocido para las doctrinas de un movimiento cristiano concreto."
+  },
+  {
+    "id": "anacoresis",
+    "word": "Anacoresis",
+    "reason": "Término poco conocido, con sentidos monásticos y ecológicos especializados."
+  },
+  {
+    "id": "anacoretico",
+    "word": "Anacorético",
+    "reason": "Adjetivo religioso poco usado que solo indica relación con la vida del anacoreta."
+  },
+  {
+    "id": "anacreontico",
+    "word": "Anacreóntico",
+    "reason": "Adjetivo literario especializado derivado del nombre propio del poeta griego Anacreonte."
+  },
+  {
+    "id": "anacronia",
+    "word": "Anacronía",
+    "reason": "Término técnico de narratología para alterar el orden temporal de un relato; es poco conocido fuera del análisis literario."
+  },
+  {
+    "id": "anadear",
+    "word": "Anadear",
+    "reason": "Verbo poco frecuente para andar moviendo mucho las caderas, con una comparación explícita con el modo de andar del ánade."
+  },
+  {
+    "id": "anadiplosis",
+    "word": "Anadiplosis",
+    "reason": "Figura retórica especializada para la repetición de la última palabra de una cláusula al comienzo de la siguiente."
+  },
+  {
+    "id": "anadon",
+    "word": "Anadón",
+    "reason": "Nombre de la cría del ánade; término de fauna poco común."
+  },
+  {
+    "id": "anadromo",
+    "word": "Anádromo",
+    "reason": "Adjetivo de zoología para peces que viven en el mar y remontan ríos para desovar."
+  },
+  {
+    "id": "anafre",
+    "word": "Anafre",
+    "reason": "Ficha duplicada de «anafe»; se conserva «anafre» como sinónimo de búsqueda en la ficha de «anafe»."
+  },
+  {
+    "id": "anaglifo",
+    "word": "Anaglifo",
+    "reason": "Término técnico de escultura y fotografía para una obra en relieve o una imagen tridimensional vista con filtros."
+  },
+  {
+    "id": "analepsis",
+    "word": "Analepsis",
+    "reason": "Tecnicismo de narratología para un salto hacia un hecho anterior en un relato; suele expresarse con «retrospección» o «flashback»."
+  },
+  {
+    "id": "analistico",
+    "word": "Analístico",
+    "reason": "Adjetivo poco conocido para lo relativo a los anales o a su redacción."
+  },
+  {
+    "id": "analitica",
+    "word": "Analítica",
+    "reason": "Sentido de «prueba médica» propio del uso de España; en un diccionario panhispánico se prefiere la forma general «análisis»."
+  },
+  {
+    "id": "analitica-test-result-1413",
+    "word": "analítica",
+    "reason": "Sentido regional de España para el resultado de una prueba de laboratorio; queda cubierto por «análisis» o «resultado del análisis»."
+  },
+  {
+    "id": "anamorfosis",
+    "word": "Anamorfosis",
+    "reason": "Término especializado de óptica y arte para una imagen deformada que se reconoce desde cierto punto de vista o con un dispositivo."
+  },
+  {
+    "id": "anapestico",
+    "word": "Anapéstico",
+    "reason": "Tecnicismo de métrica para lo relativo al anapesto."
+  },
+  {
+    "id": "anaplasia",
+    "word": "Anaplasia",
+    "reason": "Tecnicismo médico para la regresión de células a un estado menos diferenciado."
+  },
+  {
+    "id": "anaptixis",
+    "word": "Anaptixis",
+    "reason": "Tecnicismo de fonética y fonología para la inserción de una vocal entre consonantes."
+  },
+  {
+    "id": "anarcoide",
+    "word": "Anarcoide",
+    "reason": "Voz poco frecuente, de uso despectivo, para algo o alguien que tiende al desorden."
+  },
+  {
+    "id": "anarquizante",
+    "word": "Anarquizante",
+    "reason": "Derivado político poco frecuente para quien promueve el anarquismo o tiende a él."
+  },
+  {
+    "id": "anarquizar",
+    "word": "Anarquizar",
+    "reason": "Verbo poco frecuente para introducir anarquía o desorden; en uso general se expresa con «desorganizar» o «causar desorden»."
+  },
+  {
+    "id": "anasarca",
+    "word": "Anasarca",
+    "reason": "Tecnicismo médico para un edema generalizado."
+  },
+  {
+    "id": "anascote",
+    "word": "Anascote",
+    "reason": "Nombre poco conocido de un tipo de tela de lana; una de sus acepciones está marcada como desusada."
+  },
+  {
+    "id": "anastomosarse",
+    "word": "Anastomosarse",
+    "reason": "Verbo especializado de botánica y zoología para la unión de estructuras que forman una anastomosis."
+  },
+  {
+    "id": "anastomosis",
+    "word": "Anastomosis",
+    "reason": "Término especializado de botánica y zoología para la unión de elementos anatómicos de la misma naturaleza."
+  },
+  {
+    "id": "anastrofe",
+    "word": "Anástrofe",
+    "reason": "Tecnicismo gramatical para un tipo de inversión del orden de palabras."
+  },
+  {
+    "id": "anatematizador",
+    "word": "Anatematizador",
+    "reason": "Derivado poco usado que designa a quien anatematiza."
+  },
+  {
+    "id": "anatematizar",
+    "word": "Anatematizar",
+    "reason": "Verbo formal y poco frecuente para imponer un anatema o condenar solemnemente."
+  },
+  {
+    "id": "anatemizar",
+    "word": "Anatemizar",
+    "reason": "Variante poco usada de «anatematizar»; se excluye también su ruta de sinónimo."
+  },
+  {
+    "id": "anca",
+    "word": "Anca",
+    "reason": "Voz de anatomía animal para la parte posterior de caballerías y otros animales."
+  },
+  {
+    "id": "ancado",
+    "word": "Ancado",
+    "reason": "Término veterinario especializado para un defecto de las patas traseras de una caballería."
+  },
+  {
+    "id": "ancheza",
+    "word": "Ancheza",
+    "reason": "Forma marcada como desusada de «anchura»."
+  },
+  {
+    "id": "anchicorto",
+    "word": "Anchicorto",
+    "reason": "Adjetivo poco conocido y de uso muy limitado; su significado se expresa de manera transparente como «ancho y corto»."
+  },
+  {
+    "id": "ancho-de-banda",
+    "word": "Ancho de banda",
+    "reason": "Definición incorrecta: confunde el ancho de banda con la cantidad de internet que puede pasar por una conexión."
+  },
+  {
+    "id": "anchoar",
+    "word": "Anchoar",
+    "reason": "Verbo culinario muy específico para preparar aceitunas o pescado al modo de las anchoas."
+  },
+  {
+    "id": "anchor",
+    "word": "Anchor",
+    "reason": "Voz marcada como poco usada para «anchura»."
+  },
+  {
+    "id": "anchuron",
+    "word": "Anchurón",
+    "reason": "Forma no verificable en el DLE y de uso poco conocido para una excavación o un hoyo ancho."
+  },
+  {
+    "id": "ancila",
+    "word": "Ancila",
+    "reason": "Voz marcada como poco usada para «sierva», «esclava» o «criada»."
+  },
+  {
+    "id": "ancilar",
+    "word": "Ancilar",
+    "reason": "Derivado poco conocido que remite a «ancila», voz marcada como poco usada."
+  },
+  {
+    "id": "ancladero",
+    "word": "Ancladero",
+    "reason": "Término náutico especializado para un lugar donde puede fondear una embarcación."
+  },
+  {
+    "id": "ancorca",
+    "word": "Ancorca",
+    "reason": "Voz poco conocida para un pigmento ocre; el sinónimo general es «ocre»."
+  },
+  {
+    "id": "andabata",
+    "word": "Andábata",
+    "reason": "Referencia histórica poco conocida a un tipo de gladiador romano."
+  },
+  {
+    "id": "andadero",
+    "word": "Andadero",
+    "reason": "Definición incorrecta para el lema: «andadero» significa transitable a pie; «pasarela» no es su definición."
+  },
+  {
+    "id": "andalucismo",
+    "word": "Andalucismo",
+    "reason": "Voz que nombra rasgos lingüísticos, culturales o políticos propios de Andalucía; no es vocabulario general panhispánico.",
+    "evidence": "https://dle.rae.es/andalucismo"
+  },
+  {
+    "id": "andancio",
+    "word": "Andancio",
+    "reason": "Uso regional del norte de España para una epidemia leve."
+  },
+  {
+    "id": "andantesco",
+    "word": "Andantesco",
+    "reason": "Adjetivo literario de uso poco frecuente relacionado con los caballeros andantes."
+  },
+  {
+    "id": "andantino",
+    "word": "Andantino",
+    "reason": "Indicación musical especializada para un tempo entre andante y allegro."
+  },
+  {
+    "id": "andarina",
+    "word": "Andarina",
+    "reason": "Nombre de un ave (golondrina) y variante de «andorina»; término de fauna poco conocido."
+  },
+  {
+    "id": "andarraya",
+    "word": "Andarraya",
+    "reason": "Nombre poco conocido de un juego antiguo de tablero."
+  },
+  {
+    "id": "andel",
+    "word": "Andel",
+    "reason": "Voz rural poco frecuente para la rodada que deja un carro al cruzar el campo."
+  },
+  {
+    "id": "andero",
+    "word": "Andero",
+    "reason": "Término poco conocido para quien lleva una imagen o carga procesional en andas."
+  },
+  {
+    "id": "andesita",
+    "word": "Andesita",
+    "reason": "Tecnicismo de geología para una roca volcánica."
+  },
+  {
+    "id": "andinismo",
+    "word": "Andinismo",
+    "reason": "Nombre de una actividad de montaña marcado como más usado en América y ligado a los Andes."
+  },
+  {
+    "id": "andola",
+    "word": "Andola",
+    "reason": "Nombre poco conocido de una canción popular del siglo XVII."
+  },
+  {
+    "id": "androfobo",
+    "word": "Andrófobo",
+    "reason": "Término poco conocido de salud mental para una persona que padece androfobia."
+  },
+  {
+    "id": "androgenico",
+    "word": "Androgénico",
+    "reason": "Adjetivo médico especializado relativo a los andrógenos."
+  },
+  {
+    "id": "androgeno",
+    "word": "Andrógeno",
+    "reason": "Término de fisiología para una hormona sexual; vocabulario biomédico especializado."
+  },
+  {
+    "id": "andrologia",
+    "word": "Andrología",
+    "reason": "Especialidad médica poco conocida sobre enfermedades del aparato reproductor masculino."
+  },
+  {
+    "id": "andropausia",
+    "word": "Andropausia",
+    "reason": "Término médico poco conocido para el climaterio masculino.",
+    "evidence": "https://dle.rae.es/andropausia"
+  },
+  {
+    "id": "anear",
+    "word": "Anear",
+    "reason": "Definición incorrecta: la ficha dice que significa medir una tela por anas, pero el DLE registra otros sentidos, uno regional y otro relativo a lugares poblados de aneas."
+  },
+  {
+    "id": "aneblar",
+    "word": "Aneblar",
+    "reason": "Verbo marcado como poco usado en el DLE para cubrir de niebla o deslustrar algo."
+  },
+  {
+    "id": "aneblarse",
+    "word": "Aneblarse",
+    "reason": "Forma pronominal de «aneblar», verbo marcado como poco usado; se retira también «aneblar» como sinónimo de «anieblar»."
+  },
+  {
+    "id": "anegable",
+    "word": "Anegable",
+    "reason": "Adjetivo marcado como poco usado y equivalente al término general «inundable»."
+  },
+  {
+    "id": "anejir",
+    "word": "Anejir",
+    "reason": "Voz poco conocida para un refrán o sentencia en verso que se puede cantar."
+  },
+  {
+    "id": "aneldo",
+    "word": "Aneldo",
+    "reason": "Nombre de una planta (eneldo), fuera del alcance editorial de Sinonimia."
+  },
+  {
+    "id": "anemografo",
+    "word": "Anemógrafo",
+    "reason": "Instrumento meteorológico muy especializado y poco conocido; la definición es correcta, pero no corresponde a vocabulario general útil para la persona destinataria."
+  },
+  {
+    "id": "anemometrico",
+    "word": "Anemométrico",
+    "reason": "Adjetivo técnico derivado, de uso restringido a la medición del viento y sus instrumentos."
+  },
+  {
+    "id": "anemoscopio",
+    "word": "Anemoscopio",
+    "reason": "Nombre poco conocido de un instrumento meteorológico especializado para indicar la dirección del viento."
+  },
+  {
+    "id": "anepigrafico",
+    "word": "Anepigráfico",
+    "reason": "Adjetivo raro y especializado de epigrafía, referido a inscripciones o títulos ausentes."
+  },
+  {
+    "id": "aneroide",
+    "word": "Aneroide",
+    "reason": "Término técnico poco conocido que solo se usa para describir un tipo de barómetro."
+  },
+  {
+    "id": "anexionismo",
+    "word": "Anexionismo",
+    "reason": "Doctrina política muy específica y poco conocida sobre la anexión de territorios."
+  },
+  {
+    "id": "anfesibena",
+    "word": "Anfesibena",
+    "reason": "Nombre de un animal fantástico de la mitología; queda fuera del alcance editorial de Sinonimia."
+  },
+  {
+    "id": "anfibol",
+    "word": "Anfíbol",
+    "reason": "Nombre de un grupo mineralógico poco conocido y especializado."
+  },
+  {
+    "id": "anfibolita",
+    "word": "Anfibolita",
+    "reason": "Nombre poco conocido de una roca metamórfica; tecnicismo geológico especializado."
+  },
+  {
+    "id": "anfibraco",
+    "word": "Anfíbraco",
+    "reason": "Término raro y muy especializado de métrica clásica para un pie de tres sílabas."
+  },
+  {
+    "id": "anfiction",
+    "word": "Anfictión",
+    "reason": "Nombre poco conocido de un delegado de las antiguas anfictionías griegas."
+  },
+  {
+    "id": "round5096-anfictionia-assembly",
+    "word": "anfictionía",
+    "reason": "Concepto histórico de la antigua Grecia y poco conocido: asamblea de una anfictionía."
+  },
+  {
+    "id": "round5096-anfictionia-league",
+    "word": "anfictionía",
+    "reason": "Concepto histórico de la antigua Grecia y poco conocido: alianza entre ciudades."
+  },
+  {
+    "id": "anfigeno",
+    "word": "Anfígeno",
+    "reason": "Nombre poco conocido y especializado de un grupo de elementos químicos, también llamado calcógenos."
+  },
+  {
+    "id": "anfimacro",
+    "word": "Anfímacro",
+    "reason": "Término raro de métrica clásica para un pie de tres sílabas."
+  },
+  {
+    "id": "anfipodo",
+    "word": "Anfípodo",
+    "reason": "Nombre de un grupo de pequeños crustáceos acuáticos; vocabulario zoológico excluido."
+  },
+  {
+    "id": "anfisbena",
+    "word": "Anfisbena",
+    "reason": "Nombre de un animal mitológico y de un grupo de reptiles; la ficha pertenece a zoología e historia natural, fuera del alcance del diccionario."
+  },
+  {
+    "id": "anfractuoso",
+    "word": "Anfractuoso",
+    "reason": "Adjetivo poco conocido y raro, equivalente a «sinuoso» o «tortuoso»."
+  },
+  {
+    "id": "anganillas",
+    "word": "Anganillas",
+    "reason": "Nombre poco conocido de aperos para transportar carga en una caballería."
+  },
+  {
+    "id": "angarilla",
+    "word": "Angarilla",
+    "reason": "Nombre poco conocido de una camilla antigua o un armazón de carga para caballerías; «camilla» es la forma general."
+  },
+  {
+    "id": "angarillar",
+    "word": "Angarillar",
+    "reason": "Verbo muy específico para poner angarillas a una cabalgadura."
+  },
+  {
+    "id": "angarillero",
+    "word": "Angarillero",
+    "reason": "Voz marcada como chilena para una persona que carga angarillas; regionalismo."
+  },
+  {
+    "id": "angaripola",
+    "word": "Angaripola",
+    "reason": "Voz poco conocida y en parte antigua: nombra un tejido del siglo XVII y, en plural, adornos llamativos de mal gusto.",
+    "evidence": "https://dle.rae.es/angaripola"
+  },
+  {
+    "id": "angaro",
+    "word": "Ángaro",
+    "reason": "El DLE lo marca como desusado: señal de fuego antigua para avisar desde una torre."
+  },
+  {
+    "id": "angazo",
+    "word": "Angazo",
+    "reason": "Nombre poco conocido de un instrumento para pescar mariscos; su segundo uso como rastrillo es regional de Asturias."
+  },
+  {
+    "id": "angelizar",
+    "word": "Angelizar",
+    "reason": "El DLE marca este verbo como poco usado y define un sentido religioso muy específico."
+  },
+  {
+    "id": "anglesita",
+    "word": "Anglesita",
+    "reason": "Nombre poco conocido de un mineral, sulfato natural de plomo, propio de la mineralogía."
+  },
+  {
+    "id": "anglicado",
+    "word": "Anglicado",
+    "reason": "Adjetivo poco conocido de lingüística para algo influido por el inglés o que lo imita."
+  },
+  {
+    "id": "anglicanizante",
+    "word": "Anglicanizante",
+    "reason": "Forma derivada poco conocida para una persona o rasgo que imita lo anglicano o inglés."
+  },
+  {
+    "id": "angloamericanismo",
+    "word": "Angloamericanismo",
+    "reason": "Tecnicismo lingüístico referido específicamente al inglés de Estados Unidos; uso regional y muy especializado."
+  },
+  {
+    "id": "anglofobo",
+    "word": "Anglófobo",
+    "reason": "Término poco frecuente para el rechazo de lo inglés; no aporta una voz de uso amplio para el diccionario."
+  },
+  {
+    "id": "anglomania",
+    "word": "Anglomanía",
+    "reason": "Voz poco frecuente para una afición acusada por lo inglés o por sus anglicismos."
+  },
+  {
+    "id": "angoja",
+    "word": "Angoja",
+    "reason": "El DLE la marca como desusada; significa «congoja»."
+  },
+  {
+    "id": "angojoso",
+    "word": "Angojoso",
+    "reason": "Derivado ligado a «angoja», voz desusada, y poco conocido; su sentido se expresa con «angustioso»."
+  },
+  {
+    "id": "angor",
+    "word": "Angor",
+    "reason": "El DLE la marca como regional de Murcia; el sentido general ya se expresa con «angustia»."
+  },
+  {
+    "id": "angorra",
+    "word": "Angorra",
+    "reason": "Nombre poco conocido de una protección de cuero o tela usada en ciertos oficios."
+  },
+  {
+    "id": "angstrom",
+    "word": "Ángstrom",
+    "reason": "Unidad de longitud muy especializada, poco conocida fuera de contextos técnicos de física y química."
+  },
+  {
+    "id": "anguarina",
+    "word": "Anguarina",
+    "reason": "Nombre poco conocido de una prenda rústica antigua."
+  },
+  {
+    "id": "angula",
+    "word": "Angula",
+    "reason": "Nombre de una fase juvenil de la anguila; se excluye por referirse a un animal."
+  },
+  {
+    "id": "angustiador",
+    "word": "Angustiador",
+    "reason": "Forma derivada poco frecuente y redundante con «angustiante»."
+  },
+  {
+    "id": "anheloso",
+    "word": "Anheloso",
+    "reason": "Adjetivo poco conocido limitado a describir una respiración cansada y difícil."
+  },
+  {
+    "id": "anhidrido",
+    "word": "Anhídrido",
+    "reason": "Tecnicismo de química poco conocido; el DLE marca la variante sin tilde como poco usada y registra sentidos químicos especializados."
+  },
+  {
+    "id": "anidiar",
+    "word": "Anidiar",
+    "reason": "El DLE la marca como voz regional de Salamanca para blanquear paredes y limpiar una casa."
+  },
+  {
+    "id": "anieblar",
+    "word": "Anieblar",
+    "reason": "El DLE la marca como voz regional de España, con uso pronominal en Andalucía y Aragón."
+  },
+  {
+    "id": "anihilar",
+    "word": "Anihilar",
+    "reason": "El DLE la marca como poco usada; equivale a «aniquilar»."
+  },
+  {
+    "id": "animalia",
+    "word": "Animalia",
+    "reason": "El DLE la marca como poco usada y la define como «animal»; es vocabulario animal poco conocido."
+  },
+  {
+    "id": "animalias",
+    "word": "Animalias",
+    "reason": "Plural desusado para sufragios o exequias, según el DLE."
+  },
+  {
+    "id": "animalidad",
+    "word": "Animalidad",
+    "reason": "Concepto abstracto y poco conocido para la condición animal, sin utilidad clara en los contextos cotidianos del diccionario."
+  },
+  {
+    "id": "animizar",
+    "word": "Animizar",
+    "reason": "Verbo filosófico poco conocido para atribuir alma a seres inanimados o convertirse en espíritu; queda fuera del vocabulario práctico general."
+  },
+  {
+    "id": "aniquilable",
+    "word": "Aniquilable",
+    "reason": "Adjetivo derivado poco usado y transparente: «que se puede aniquilar»."
+  },
+  {
+    "id": "aniquilante",
+    "word": "Aniquilante",
+    "reason": "Adjetivo poco usado y redundante con «aniquilador», que expresa el mismo sentido."
+  },
+  {
+    "id": "anisete",
+    "word": "Anisete",
+    "reason": "Nombre poco conocido de un tipo concreto de licor; «anisado» permite expresar el concepto con una voz más general."
+  },
+  {
+    "id": "anisotropo",
+    "word": "Anisótropo",
+    "reason": "Término marcado como Física para describir propiedades que varían según la dirección de medida; demasiado especializado."
+  },
+  {
+    "id": "anivelar",
+    "word": "Anivelar",
+    "reason": "El DLE marca sus dos sentidos como desusados y los remite a «nivelar»."
+  },
+  {
+    "id": "anobio",
+    "word": "Anobio",
+    "reason": "Nombre zoológico especializado de un coleóptero; se excluye por referirse a un animal y ser poco conocido."
+  },
+  {
+    "id": "anodinia",
+    "word": "Anodinia",
+    "reason": "Término marcado como médico para la falta de dolor; es especializado y poco conocido fuera del ámbito clínico."
+  },
+  {
+    "id": "anofeles",
+    "word": "Anofeles",
+    "reason": "Nombre zoológico de un mosquito; se excluye por referirse a un animal."
+  },
+  {
+    "id": "anomico",
+    "word": "Anómico",
+    "reason": "Adjetivo especializado de psicología y sociología, relativo a la anomia; poco conocido para el uso general."
+  },
+  {
+    "id": "anomuro",
+    "word": "Anomuro",
+    "reason": "Nombre zoológico de un grupo de crustáceos; se excluye por referirse a animales y ser especializado."
+  },
+  {
+    "id": "anonadador",
+    "word": "Anonadador",
+    "reason": "Derivado poco frecuente de «anonadar»; no aporta una entrada práctica frente al verbo común."
+  },
+  {
+    "id": "anonimidad",
+    "word": "Anonimidad",
+    "reason": "Variante poco conocida y redundante de «anonimato»."
+  },
+  {
+    "id": "anopsia",
+    "word": "Anopsia",
+    "reason": "Término médico especializado para la pérdida total de la vista."
+  },
+  {
+    "id": "anosognosia",
+    "word": "Anosognosia",
+    "reason": "Término psiquiátrico especializado para la falta de conciencia de la propia enfermedad."
+  },
+  {
+    "id": "anoticiar",
+    "word": "Anoticiar",
+    "reason": "El DLE limita su uso a Argentina, Bolivia y Uruguay; se excluye por regionalismo."
+  },
+  {
+    "id": "anquear",
+    "word": "Anquear",
+    "reason": "El DLE lo marca como poco usado y restringe su definición al paso de caballerías; además, es vocabulario animal especializado."
+  },
+  {
+    "id": "anquialmendrado",
+    "word": "Anquialmendrado",
+    "reason": "Adjetivo ecuestre para describir la grupa de una caballería; especializado y poco útil fuera del vocabulario animal."
+  },
+  {
+    "id": "anquilostomiasis",
+    "word": "Anquilostomiasis",
+    "reason": "Nombre de una infección parasitaria poco conocida; es terminología médica muy específica para el vocabulario general."
+  },
+  {
+    "id": "anquiseco",
+    "word": "Anquiseco",
+    "reason": "Adjetivo ecuestre para describir las ancas de una caballería; especializado y poco conocido."
+  },
+  {
+    "id": "ansaron",
+    "word": "Ansarón",
+    "reason": "Nombre de un ganso joven; se excluye por referirse a un animal."
+  },
+  {
+    "id": "ansimesmo",
+    "word": "Ansimesmo",
+    "reason": "El DLE marca esta forma de «asimismo» como desusada."
+  },
+  {
+    "id": "ansina",
+    "word": "Ansina",
+    "reason": "El DLE marca esta forma de «así» como desusada y rural."
+  },
+  {
+    "id": "ansiosidad",
+    "word": "Ansiosidad",
+    "reason": "El DLE marca sus sentidos como desusados y los remite a «ansia» o «anhelo»."
+  },
+  {
+    "id": "antanada",
+    "word": "Antañada",
+    "reason": "El DLE la marca como poco usada y la define como relación de sucesos muy antiguos."
+  },
+  {
+    "id": "antanazo",
+    "word": "Antañazo",
+    "reason": "El DLE la marca como coloquial y poco usada; equivale a «hace mucho tiempo»."
+  },
+  {
+    "id": "antanon",
+    "word": "Antañón",
+    "reason": "Adjetivo poco conocido para «muy viejo»; «viejo» y «antiguo» son alternativas habituales."
+  },
+  {
+    "id": "anteado",
+    "word": "Anteado",
+    "reason": "El DLE marca como poco usado el color amarillo anaranjado semejante al del ante."
+  },
+  {
+    "id": "anteanteayer",
+    "word": "Anteanteayer",
+    "reason": "No figura como lema en la 24.ª edición actual del DLE; se excluye por falta de validez documental vigente."
+  },
+  {
+    "id": "antecapilla",
+    "word": "Antecapilla",
+    "reason": "Término de arquitectura religiosa para una pieza contigua a una capilla; poco conocido y limitado a edificios de culto."
+  },
+  {
+    "id": "antecopreterito",
+    "word": "Antecopretérito",
+    "reason": "Nombre gramatical especializado y poco conocido para un tiempo verbal; «pretérito pluscuamperfecto» es la denominación de uso general."
+  },
+  {
+    "id": "antecoro",
+    "word": "Antecoro",
+    "reason": "Término arquitectónico de iglesias para la pieza de acceso al coro; especializado y poco conocido."
+  },
+  {
+    "id": "antecuarto",
+    "word": "Antecuarto",
+    "reason": "El DLE marca esta voz como desusada y la remite a «recibimiento» o «antesala»."
+  },
+  {
+    "id": "antedespacho",
+    "word": "Antedespacho",
+    "reason": "Nombre poco común de una pieza de acceso a un despacho; puede expresarse como «antesala» o «sala de espera»."
+  },
+  {
+    "id": "antedia",
+    "word": "Antedía",
+    "reason": "No se encontró respaldo en el DLE vigente para esta forma; se excluye por falta de validez documental."
+  },
+  {
+    "id": "anteferir",
+    "word": "Anteferir",
+    "reason": "El DLE marca este verbo como desusado y lo remite a «preferir»."
+  },
+  {
+    "id": "anteguerra",
+    "word": "Anteguerra",
+    "reason": "Voz poco conocida para el período anterior a una guerra; «preguerra» es la forma habitual."
+  },
+  {
+    "id": "antehistorico",
+    "word": "Antehistórico",
+    "reason": "El DLE marca esta variante de «prehistórico» como poco usada."
+  },
+  {
+    "id": "antejuicio",
+    "word": "Antejuicio",
+    "reason": "El DLE define un trámite jurídico histórico relativo a jueces y magistrados; no es una figura general vigente."
+  },
+  {
+    "id": "antelucano",
+    "word": "Antelucano",
+    "reason": "El DLE lo marca como poco usado; es una voz rara para lo que ocurre antes del amanecer."
+  },
+  {
+    "id": "antemeridiano",
+    "word": "Antemeridiano",
+    "reason": "La voz tiene una acepción adverbial restringida a varios países y el término es poco conocido; se excluye por regionalismo y baja familiaridad."
+  },
+  {
+    "id": "antemuro",
+    "word": "Antemuro",
+    "reason": "El DLE lo marca como vocabulario de milicia y lo define por referencia a «falsabraga»; es un término especializado y poco conocido."
+  },
+  {
+    "id": "antenado",
+    "word": "Antenado",
+    "reason": "El DLE marca esta variante de «hijastro» como desusada."
+  },
+  {
+    "id": "antenotar",
+    "word": "Antenotar",
+    "reason": "El DLE marca este verbo, equivalente a «intitular», como desusado."
+  },
+  {
+    "id": "anteojudo",
+    "word": "Anteojudo",
+    "reason": "El DLE lo marca como despectivo y restringido a numerosos países de América; es regional y ofensivo."
+  },
+  {
+    "id": "antepalco",
+    "word": "Antepalco",
+    "reason": "Nombre poco conocido de una pieza de acceso a un palco; se limita a algunos locales teatrales."
+  },
+  {
+    "id": "antepasar",
+    "word": "Antepasar",
+    "reason": "El DLE marca este verbo, equivalente a «anteceder», como desusado."
+  },
+  {
+    "id": "antepechado",
+    "word": "Antepechado",
+    "reason": "Adjetivo arquitectónico poco conocido para algo que tiene antepecho; no aporta una voz de uso general."
+  },
+  {
+    "id": "antepenultimo",
+    "word": "Antepenúltimo",
+    "reason": "Ordinal que expresa el lugar inmediatamente anterior al penúltimo; se excluye por el criterio editorial contra números y ordinales."
+  },
+  {
+    "id": "anteporta",
+    "word": "Anteporta",
+    "reason": "Variante editorial poco conocida de «anteportada»; voz especializada de la composición de libros."
+  },
+  {
+    "id": "anteportada",
+    "word": "Anteportada",
+    "reason": "Término especializado de la composición de libros para una hoja preliminar; poco conocido fuera del ámbito editorial."
+  },
+  {
+    "id": "antepuerta",
+    "word": "Antepuerta",
+    "reason": "Voz poco conocida para una cortina colocada delante de una puerta; su otra acepción es militar e histórica."
+  },
+  {
+    "id": "antetitulo",
+    "word": "Antetítulo",
+    "reason": "Término específico de la estructura de titulares periodísticos; poco conocido fuera del ámbito editorial."
+  },
+  {
+    "id": "antever",
+    "word": "Antever",
+    "reason": "El DLE lo remite a «prever»; es una variante poco conocida que no necesita ficha propia."
+  },
+  {
+    "id": "antevispera",
+    "word": "Antevíspera",
+    "reason": "Voz válida pero rara y poco conocida para el día anterior a la víspera de una fecha."
+  },
+  {
+    "id": "antevocalico",
+    "word": "Antevocálico",
+    "reason": "Término especializado de fonética, poco conocido fuera del ámbito lingüístico."
+  },
+  {
+    "id": "antiacademico",
+    "word": "Antiacadémico",
+    "reason": "Adjetivo abstracto y poco conocido, limitado al academicismo y a las convenciones artísticas o académicas."
+  },
+  {
+    "id": "antiafrodisiaco",
+    "word": "Antiafrodisíaco",
+    "reason": "Término médico poco conocido para una sustancia que reduce el deseo sexual."
+  },
+  {
+    "id": "antialcali",
+    "word": "Antiálcali",
+    "reason": "Término químico muy poco conocido para una sustancia que neutraliza álcalis."
+  },
+  {
+    "id": "antialgico",
+    "word": "Antiálgico",
+    "reason": "Término médico poco conocido que el DLE remite a «analgésico»."
+  },
+  {
+    "id": "antiamericanismo",
+    "word": "Antiamericanismo",
+    "reason": "Actitud política específica contra Estados Unidos; voz de uso limitado y vinculada a un país."
+  },
+  {
+    "id": "antiamericano",
+    "word": "Antiamericano",
+    "reason": "Adjetivo de uso político limitado referido específicamente a Estados Unidos o a su influencia."
+  },
+  {
+    "id": "antiartistico",
+    "word": "Antiartístico",
+    "reason": "Adjetivo abstracto y poco conocido para lo contrario al arte o a sus principios estéticos."
+  },
+  {
+    "id": "antibritanico",
+    "word": "Antibritánico",
+    "reason": "Adjetivo derivado de un gentilicio y referido específicamente a Gran Bretaña; se excluye por el criterio sobre gentilicios y usos nacionales."
+  },
+  {
+    "id": "antiburgues",
+    "word": "Antiburgués",
+    "reason": "Término político y de teoría social poco conocido para lo contrario a la burguesía o al espíritu burgués."
+  },
+  {
+    "id": "anticanonico",
+    "word": "Anticanónico",
+    "reason": "Término religioso poco conocido referido a los cánones y disposiciones eclesiásticas."
+  },
+  {
+    "id": "anticarro",
+    "word": "Anticarro",
+    "reason": "Término militar especializado para armas o dispositivos contra tanques."
+  },
+  {
+    "id": "anticatarral",
+    "word": "Anticatarral",
+    "reason": "Voz médica o farmacéutica poco conocida para productos contra el catarro; no es vocabulario de uso general actual."
+  },
+  {
+    "id": "anticatolico",
+    "word": "Anticatólico",
+    "reason": "Adjetivo poco frecuente y transparente para una postura contraria al catolicismo; tiene un uso religioso e histórico limitado."
+  },
+  {
+    "id": "anticipada",
+    "word": "Anticipada",
+    "reason": "El DLE recoge este nombre con un sentido militar histórico de acometida traidora; no es vocabulario actual de uso general."
+  },
+  {
+    "id": "anticipador",
+    "word": "Anticipador",
+    "reason": "Derivado poco usado y transparente de «anticipar»; el DLE solo lo define como «que anticipa» y ya aparece como sinónimo de «Antuviador»."
+  },
+  {
+    "id": "anticipante",
+    "word": "Anticipante",
+    "reason": "No se encontró una entrada verificable en el DLE; además, es una formación rara que no aporta un sentido independiente claro."
+  },
+  {
+    "id": "anticipativo",
+    "word": "Anticipativo",
+    "reason": "No se encontró una entrada verificable en el DLE; la ficha presenta una formación poco usada y no aporta un sentido independiente de «anticipar»."
+  },
+  {
+    "id": "anticlinal",
+    "word": "Anticlinal",
+    "reason": "Término especializado de geología para un pliegue de roca; es poco conocido fuera de esa disciplina."
+  },
+  {
+    "id": "anticoncepcionismo",
+    "word": "Anticoncepcionismo",
+    "reason": "Término poco conocido para una práctica o postura sobre los métodos anticonceptivos; «anticoncepción» es la voz actual y suficiente."
+  },
+  {
+    "id": "anticoncepcionismo-doctrine",
+    "word": "anticoncepcionismo",
+    "reason": "Sentido doctrinal poco conocido y redundante con la ficha general de anticoncepción."
+  },
+  {
+    "id": "anticongestivo",
+    "word": "Anticongestivo",
+    "reason": "Voz farmacológica poco conocida para un descongestionante; la forma de uso general es «descongestionante»."
+  },
+  {
+    "id": "anticresis",
+    "word": "Anticresis",
+    "reason": "Contrato de garantía inmobiliaria poco conocido y de uso estrictamente jurídico; el término no suele formar parte del vocabulario general."
+  },
+  {
+    "id": "anticretico",
+    "word": "Anticrético",
+    "reason": "Adjetivo jurídico derivado de «anticresis», una figura contractual poco conocida y de uso muy restringido."
+  },
+  {
+    "id": "anticristiano",
+    "word": "Anticristiano",
+    "reason": "Adjetivo ideológico poco frecuente y transparente; no aporta una acepción general distinta de «contrario al cristianismo»."
+  },
+  {
+    "id": "anticristo",
+    "word": "Anticristo",
+    "reason": "Figura de la escatología cristiana, con nombre propio y uso limitado a una tradición religiosa."
+  },
+  {
+    "id": "anticultural",
+    "word": "Anticultural",
+    "reason": "Adjetivo poco usado y transparente para algo contrario a la cultura; el DLE solo ofrece ejemplos de uso limitado."
+  },
+  {
+    "id": "antidetonante",
+    "word": "Antidetonante",
+    "reason": "Aditivo técnico para combustibles de motores de explosión; término especializado y poco conocido fuera del ámbito de motores y combustibles."
+  },
+  {
+    "id": "antidictatorial",
+    "word": "Antidictatorial",
+    "reason": "Adjetivo político derivado y poco usado; «contrario a la dictadura» expresa la misma idea con palabras más comunes."
+  },
+  {
+    "id": "antielectron",
+    "word": "Antielectrón",
+    "reason": "Nombre técnico del positrón, partícula de física de altas energías; el sinónimo más conocido es «positrón» y la forma es poco conocida fuera de esa especialidad."
+  },
+  {
+    "id": "antiespanolismo",
+    "word": "Antiespañolismo",
+    "reason": "Actitud poco frecuente referida específicamente al rechazo de España; es una voz política e histórica de alcance limitado a un país."
+  },
+  {
+    "id": "antiespumante",
+    "word": "Antiespumante",
+    "reason": "Sustancia de uso técnico en procesos industriales y productos especializados para evitar espuma; voz poco conocida fuera de esos contextos."
+  },
+  {
+    "id": "antieuropeismo",
+    "word": "Antieuropeísmo",
+    "reason": "Postura política poco conocida y específica del debate sobre la integración europea; no es vocabulario general."
+  },
+  {
+    "id": "antifebril",
+    "word": "Antifebril",
+    "reason": "Voz médica poco usada para un medicamento que baja la fiebre; en la información sanitaria actual son más habituales «antitérmico» y «antipirético»."
+  },
+  {
+    "id": "antiflogistico",
+    "word": "Antiflogístico",
+    "reason": "Voz médica poco conocida para un antiinflamatorio; se conserva la forma actual y común «antiinflamatorio»."
+  },
+  {
+    "id": "antigramatical",
+    "word": "Antigramatical",
+    "reason": "Término especializado de gramática, poco conocido fuera del análisis lingüístico; se puede expresar con «incorrecto gramaticalmente»."
+  },
+  {
+    "id": "antihiatico",
+    "word": "Antihiático",
+    "reason": "Término especializado de fonética para un recurso que evita la formación de un hiato; poco conocido fuera del análisis lingüístico."
+  },
+  {
+    "id": "antilogia",
+    "word": "Antilogía",
+    "reason": "Voz poco frecuente para una contradicción entre textos o expresiones; «contradicción» es la palabra común."
+  },
+  {
+    "id": "antilogico",
+    "word": "Antilógico",
+    "reason": "Adjetivo poco usado y transparente para algo contrario a la lógica; «ilógico» es la forma común."
+  },
+  {
+    "id": "antimacasar",
+    "word": "Antimacasar",
+    "reason": "Pieza de tela decorativa para cubrir el respaldo de un asiento; objeto doméstico anticuado y poco conocido."
+  },
+  {
+    "id": "antimeridiano",
+    "word": "Antimeridiano",
+    "reason": "Término especializado de geografía para la mitad opuesta de un meridiano; poco conocido fuera de esa disciplina."
+  },
+  {
+    "id": "antimonio",
+    "word": "Antimonio",
+    "reason": "Nombre de un elemento químico poco conocido fuera de la química y de ciertos usos industriales especializados."
+  },
+  {
+    "id": "antimonita",
+    "word": "Antimonita",
+    "reason": "Nombre de un mineral y mena de antimonio; tecnicismo mineralógico poco conocido."
+  },
+  {
+    "id": "antimoniuro",
+    "word": "Antimoniuro",
+    "reason": "Nombre de una familia de compuestos químicos de antimonio; tecnicismo poco conocido fuera de la química."
+  },
+  {
+    "id": "antineutrino",
+    "word": "Antineutrino",
+    "reason": "Partícula subatómica especializada de física; término poco conocido fuera de esa disciplina."
+  },
+  {
+    "id": "antinomia",
+    "word": "Antinomia",
+    "reason": "Término jurídico y filosófico poco conocido para una contradicción entre normas o principios; «contradicción» expresa la idea en lenguaje general."
+  },
+  {
+    "id": "antinorteamericano",
+    "word": "Antinorteamericano",
+    "reason": "Adjetivo político referido específicamente a Estados Unidos o a sus políticas; uso poco frecuente y ligado a un país."
+  },
+  {
+    "id": "antipapa",
+    "word": "Antipapa",
+    "reason": "Voz de historia eclesiástica poco conocida fuera de los estudios sobre disputas papales."
+  },
+  {
+    "id": "antipatria",
+    "word": "Antipatria",
+    "reason": "La definición vigente no corresponde a la acepción del DLE; además, es una voz política poco conocida para la negación de la idea de patria."
+  },
+  {
+    "id": "antipatriotismo",
+    "word": "Antipatriotismo",
+    "reason": "Voz política poco usada y poco conocida para una actitud considerada antipatriota."
+  },
+  {
+    "id": "antipendio",
+    "word": "Antipendio",
+    "reason": "Nombre poco conocido de un elemento decorativo de altar, propio del vocabulario litúrgico."
+  },
+  {
+    "id": "antiperistaltico",
+    "word": "Antiperistáltico",
+    "reason": "Término especializado de biología para un movimiento digestivo inverso; poco conocido fuera de esa disciplina."
+  },
+  {
+    "id": "antiperistasis",
+    "word": "Antiperístasis",
+    "reason": "Voz filosófica antigua y poco conocida para la intensificación de una cualidad por otra contraria."
+  },
+  {
+    "id": "antiquismo",
+    "word": "Antiquismo",
+    "reason": "Voz poco conocida para una palabra o expresión anticuada; se explica con el término común «palabra anticuada»."
+  },
+  {
+    "id": "antirracional",
+    "word": "Antirracional",
+    "reason": "Adjetivo poco usado y transparente para algo contrario a la razón; «irracional» es la forma común."
+  },
+  {
+    "id": "antisatelite",
+    "word": "Antisatélite",
+    "reason": "Término militar y aeroespacial especializado para sistemas contra satélites; poco conocido fuera de ese ámbito."
+  },
+  {
+    "id": "antisovietismo",
+    "word": "Antisovietismo",
+    "reason": "Voz política e histórica ligada a la antigua Unión Soviética; poco útil y poco conocida en el uso actual."
+  },
+  {
+    "id": "antispasto",
+    "word": "Antispasto",
+    "reason": "Término especializado de métrica clásica para un pie de la poesía griega y latina."
+  },
+  {
+    "id": "antistrofa",
+    "word": "Antistrofa",
+    "reason": "Término especializado de métrica clásica para una parte del canto lírico griego."
+  },
+  {
+    "id": "antiviperino",
+    "word": "Antiviperino",
+    "reason": "El DLE lo marca como uso de México; forma regional para un antídoto contra veneno de víboras."
+  },
+  {
+    "id": "antocianina",
+    "word": "Antocianina",
+    "reason": "Término botánico especializado para pigmentos de órganos vegetales."
+  },
+  {
+    "id": "antojana",
+    "word": "Antojana",
+    "reason": "El DLE la marca como voz regional de Asturias para el terreno delante de una casa."
+  },
+  {
+    "id": "antojera",
+    "word": "Antojera",
+    "reason": "Nombre poco conocido de una pieza de la cabezada de una caballería, hoy más fácil de reconocer como «anteojera»."
+  },
+  {
+    "id": "antologador",
+    "word": "Antologador",
+    "reason": "Ficha duplicada: tiene la misma definición que «antólogo» y ya figura como sinónimo de esa entrada."
+  },
+  {
+    "id": "antonomasia",
+    "word": "Antonomasia",
+    "reason": "Término especializado de retórica, poco conocido fuera del análisis literario."
+  },
+  {
+    "id": "antonomastico",
+    "word": "Antonomástico",
+    "reason": "Adjetivo especializado y poco conocido derivado de «antonomasia»."
+  },
+  {
+    "id": "antosta",
+    "word": "Antosta",
+    "reason": "El DLE la marca como voz regional de Aragón para un fragmento desprendido de una pared o techo."
+  },
+  {
+    "id": "antracosis",
+    "word": "Antracosis",
+    "reason": "Término médico especializado para una neumoconiosis causada por polvo de carbón."
+  },
+  {
+    "id": "antropofagia",
+    "word": "Antropofagia",
+    "reason": "Voz poco común para el concepto habitual «canibalismo»."
+  },
+  {
+    "id": "antropofagico",
+    "word": "Antropofágico",
+    "reason": "Adjetivo poco frecuente y fácilmente deducible de «antropofagia»; aporta poco vocabulario de uso general."
+  },
+  {
+    "id": "antropofago",
+    "word": "Antropófago",
+    "reason": "Voz poco frecuente para una persona caníbal; se prioriza el término común «caníbal»."
+  },
+  {
+    "id": "antropogenesis",
+    "word": "Antropogénesis",
+    "reason": "Término especializado y poco conocido para el estudio del origen y la evolución humanos."
+  },
+  {
+    "id": "antropogenetico",
+    "word": "Antropogenético",
+    "reason": "Adjetivo técnico y poco frecuente derivado de «antropogénesis»."
+  },
+  {
+    "id": "antropografico",
+    "word": "Antropográfico",
+    "reason": "Adjetivo de una disciplina especializada y poco conocido fuera de ese ámbito."
+  },
+  {
+    "id": "antropoide",
+    "word": "Antropoide",
+    "reason": "La acepción del DLE es zoológica y nombra a un tipo de primate, fuera del alcance editorial."
+  },
+  {
+    "id": "antropomorfita",
+    "word": "Antropomorfita",
+    "reason": "Nombre histórico y poco conocido de quienes seguían una doctrina religiosa antigua."
+  },
+  {
+    "id": "antroponimo",
+    "word": "Antropónimo",
+    "reason": "Término técnico de lingüística para el nombre propio de una persona, poco conocido fuera de esa especialidad."
+  },
+  {
+    "id": "antropopiteco",
+    "word": "Antropopiteco",
+    "reason": "El DLE marca como hoy en desuso esta denominación zoológica del chimpancé."
+  },
+  {
+    "id": "antroposofia",
+    "word": "Antroposofía",
+    "reason": "Doctrina filosófica esotérica y especializada, poco conocida para el público destinatario."
+  },
+  {
+    "id": "antroposofo",
+    "word": "Antropósofo",
+    "reason": "Nombre muy poco conocido del seguidor de la antroposofía, una doctrina esotérica especializada."
+  },
+  {
+    "id": "antropozoico",
+    "word": "Antropozoico",
+    "reason": "Adjetivo geológico especializado y poco conocido, sin utilidad general frente a «cuaternario»."
+  },
+  {
+    "id": "antruejar",
+    "word": "Antruejar",
+    "reason": "Verbo muy poco conocido y restringido a las antiguas burlas de Carnaval."
+  },
+  {
+    "id": "antruido",
+    "word": "Antruido",
+    "reason": "El DLE la marca como poco usada y remite a «antruejo»."
+  },
+  {
+    "id": "antuviador",
+    "word": "Antuviador",
+    "reason": "El DLE la marca como desusada."
+  },
+  {
+    "id": "antuviar",
+    "word": "Antuviar",
+    "reason": "El DLE marca como desusada su acepción de adelantar o anticipar; la otra pertenece a la germanía."
+  },
+  {
+    "id": "antuvio",
+    "word": "Antuvio",
+    "reason": "El DLE la marca como desusada."
+  },
+  {
+    "id": "anual-planta",
+    "word": "Anual",
+    "reason": "Acepción botánica: describe una planta que completa su ciclo vital en un año."
+  },
+  {
+    "id": "anubarrado",
+    "word": "Anubarrado",
+    "reason": "Adjetivo poco frecuente para un cielo nublado; existen términos cotidianos más claros, como «nublado» o «nuboso»."
+  },
+  {
+    "id": "anublar",
+    "word": "Anublar",
+    "reason": "Variante poco usada de «nublar», con acepciones desusadas, de germanía y relativas a plantas."
+  },
+  {
+    "id": "anudador",
+    "word": "Anudador",
+    "reason": "Derivado poco conocido que solo significa «que anuda»; no aporta un concepto distinto del verbo común «anudar»."
+  },
+  {
+    "id": "anuente",
+    "word": "Anuente",
+    "reason": "Adjetivo formal y poco conocido para decir que alguien consiente o está de acuerdo."
+  },
+  {
+    "id": "anulativo",
+    "word": "Anulativo",
+    "reason": "Adjetivo poco frecuente para algo que puede anular; se prefiere la forma más común «anulador»."
+  },
+  {
+    "id": "anulete",
+    "word": "Anulete",
+    "reason": "Término especializado de heráldica para una figura en forma de anillo."
+  },
+  {
+    "id": "anuloso",
+    "word": "Anuloso",
+    "reason": "Adjetivo poco conocido para una forma compuesta de anillos o con forma de anillo."
+  },
+  {
+    "id": "anumerar",
+    "word": "Anumerar",
+    "reason": "El DLE la marca como desusada y remite al verbo común «numerar»."
+  },
+  {
+    "id": "anzolar",
+    "word": "Anzolar",
+    "reason": "Verbo de uso muy específico en la pesca: poner anzuelos o capturar algo con ellos; es poco conocido frente a «pescar con anzuelo»."
+  },
+  {
+    "id": "anacal",
+    "word": "Añacal",
+    "reason": "Oficio histórico de transportar trigo al molino, hoy poco conocido y limitado a una actividad tradicional."
+  },
+  {
+    "id": "anacalero",
+    "word": "Añacalero",
+    "reason": "El DLE lo marca como regional o dialectal de Cádiz y Málaga; nombra un oficio tradicional hoy poco conocido."
+  },
+  {
+    "id": "anafil",
+    "word": "Añafil",
+    "reason": "Instrumento musical histórico de origen morisco, hoy poco conocido y de uso especializado."
+  },
+  {
+    "id": "anafilero",
+    "word": "Añafilero",
+    "reason": "Nombre de quien tocaba el añafil, instrumento histórico y poco conocido."
+  },
+  {
+    "id": "analejo",
+    "word": "Añalejo",
+    "reason": "Calendario litúrgico especializado para organizar los rezos y el oficio eclesiástico del año."
+  },
+  {
+    "id": "anascar",
+    "word": "Añascar",
+    "reason": "El DLE marca sus acepciones como desusadas."
+  },
+  {
+    "id": "anedir",
+    "word": "Añedir",
+    "reason": "El DLE marca la forma como desusada y regional o dialectal; equivale al verbo común «añadir»."
+  },
+  {
+    "id": "anejado",
+    "word": "Añejado",
+    "reason": "Forma participial usada como nombre de la acción de añejar; es un derivado poco frecuente y prescindible frente a «añejamiento»."
+  },
+  {
+    "id": "anejez",
+    "word": "Añejez",
+    "reason": "Nombre derivado poco conocido para la cualidad de añejo; puede expresarse con «vejez» o «antigüedad», según el contexto."
+  },
+  {
+    "id": "anidir",
+    "word": "Añidir",
+    "reason": "El DLE marca la forma como desusada y regional o dialectal; equivale al verbo común «añadir»."
+  },
+  {
+    "id": "anilar",
+    "word": "Añilar",
+    "reason": "Verbo poco frecuente y muy específico para teñir con añil; se expresa con «teñir de añil»."
+  },
+  {
+    "id": "anino",
+    "word": "Añino",
+    "reason": "Término poco conocido de ganadería y curtido para un cordero de un año y para sus pieles o lana."
+  },
+  {
+    "id": "anir",
+    "word": "Añir",
+    "reason": "El DLE marca todas sus acepciones como desusadas y remite a «añil»."
+  },
+  {
+    "id": "round3218-jacobeo-year",
+    "word": "Año Jacobeo",
+    "reason": "Año jubilar ligado específicamente a Santiago de Compostela; es una denominación religiosa y regional poco general."
+  },
+  {
+    "id": "anojal",
+    "word": "Añojal",
+    "reason": "Término poco conocido de agricultura para un terreno que se cultiva por temporadas o un monte claro recién rozado."
+  },
+  {
+    "id": "anojo",
+    "word": "Añojo",
+    "reason": "Voz especializada de ganadería y tauromaquia para animales de una edad concreta y para su carne."
+  },
+  {
+    "id": "aocar",
+    "word": "Aocar",
+    "reason": "El DLE marca la voz como desusada y remite al verbo común «ahuecar»."
+  },
+  {
+    "id": "aojador",
+    "word": "Aojador",
+    "reason": "Nombre poco conocido de una persona a quien se atribuye la capacidad supersticiosa de causar mal de ojo."
+  },
+  {
+    "id": "aojo",
+    "word": "Aojo",
+    "reason": "Nombre poco conocido para la acción de aojar; se expresa de forma más clara con «mal de ojo»."
+  },
+  {
+    "id": "aoristo",
+    "word": "Aoristo",
+    "reason": "Término muy especializado de gramática histórica para una categoría o tiempo verbal de ciertas lenguas."
+  },
+  {
+    "id": "round5097-aoristo-past",
+    "word": "aoristo",
+    "reason": "Sentido gramatical muy especializado y poco conocido; se excluye junto con el otro sentido de «aoristo»."
+  },
+  {
+    "id": "aovar",
+    "word": "Aovar",
+    "reason": "Verbo especializado de biología para la puesta de huevos por aves y otros animales."
+  },
+  {
+    "id": "apabilar",
+    "word": "Apabilar",
+    "reason": "Voz de uso muy específico para preparar la mecha de una vela; su otro sentido está limitado regionalmente a Aragón y Murcia."
+  },
+  {
+    "id": "apacentador",
+    "word": "Apacentador",
+    "reason": "Derivado poco conocido para quien apacienta el ganado; se prefiere la palabra corriente «pastor»."
+  },
+  {
+    "id": "apacer",
+    "word": "Apacer",
+    "reason": "El DLE marca sus acepciones como desusadas y remite a «apacentar» y «alimentar»."
+  },
+  {
+    "id": "apacibilidad",
+    "word": "Apacibilidad",
+    "reason": "Nombre abstracto poco usado para la cualidad de apacible; en el uso corriente se expresa mejor con «calma», «serenidad» o «tranquilidad»."
+  },
+  {
+    "id": "apadrinador",
+    "word": "Apadrinador",
+    "reason": "Derivado poco conocido y redundante frente a «padrino», «madrina» o «patrocinador»."
+  },
+  {
+    "id": "apagadizo",
+    "word": "Apagadizo",
+    "reason": "Adjetivo poco conocido para describir materiales que arden con dificultad o se apagan fácilmente."
+  },
+  {
+    "id": "apagavelas",
+    "word": "Apagavelas",
+    "reason": "Nombre poco conocido de un utensilio antiguo para apagar velas o cirios colocados en alto."
+  },
+  {
+    "id": "apalambrar",
+    "word": "Apalambrar",
+    "reason": "El DLE marca el verbo como desusado."
+  },
+  {
+    "id": "apaleador",
+    "word": "Apaleador",
+    "reason": "Derivado agente poco usado; la acción se expresa habitualmente con «golpear» o «apalear»."
+  },
+  {
+    "id": "apaleo",
+    "word": "Apaleo",
+    "reason": "Nombre poco conocido de una labor agrícola de aventar el grano con pala y del tiempo dedicado a ella."
+  },
+  {
+    "id": "apaletado",
+    "word": "Apaletado",
+    "reason": "Adjetivo derivado poco conocido y peyorativo para algo que parece paleto."
+  },
+  {
+    "id": "apanalado",
+    "word": "Apanalado",
+    "reason": "Adjetivo de uso botánico o descriptivo especializado para estructuras con celdillas semejantes a un panal."
+  },
+  {
+    "id": "apaniaguado",
+    "word": "Apaniaguado",
+    "reason": "El DLE marca la voz como desusada."
+  },
+  {
+    "id": "apanojado",
+    "word": "Apanojado",
+    "reason": "Término botánico especializado para tallos o flores dispuestos en forma de panoja."
+  },
+  {
+    "id": "apantallar",
+    "word": "Apantallar",
+    "reason": "La ficha recoge usos marcados geográficamente para varios países latinoamericanos, Argentina, Paraguay y España; no ofrece un sentido de uso general que justifique incluirla según el criterio de evitar regionalismos."
+  },
+  {
+    "id": "apantanar",
+    "word": "Apantanar",
+    "reason": "Verbo poco frecuente y restringido a la acción de inundar deliberadamente un terreno para dejarlo como un pantano."
+  },
+  {
+    "id": "aparasolado",
+    "word": "Aparasolado",
+    "reason": "Adjetivo poco frecuente y principalmente botánico para una estructura con forma de parasol o de umbela."
+  },
+  {
+    "id": "aparceria",
+    "word": "Aparcería",
+    "reason": "Término agrario y jurídico poco conocido para contratos de reparto de frutos o beneficios entre propietario y cultivador."
+  },
+  {
+    "id": "aparcero",
+    "word": "Aparcero",
+    "reason": "Término agrario poco conocido; otros sentidos están marcados como desusados o regionales de Argentina, Bolivia y Uruguay."
+  },
+  {
+    "id": "aparcionero",
+    "word": "Aparcionero",
+    "reason": "El DLE marca la voz como desusada."
+  },
+  {
+    "id": "aparencial",
+    "word": "Aparencial",
+    "reason": "Adjetivo poco conocido para algo que solo tiene existencia aparente; se prefiere «aparente»."
+  },
+  {
+    "id": "aparentador",
+    "word": "Aparentador",
+    "reason": "Derivado poco conocido para quien aparenta algo; se prefiere «fingidor» o «presuntuoso», según el contexto."
+  },
+  {
+    "id": "aparir",
+    "word": "Aparir",
+    "reason": "El DLE marca el verbo como desusado y remite a «aparecer»."
+  },
+  {
+    "id": "aparrado",
+    "word": "Aparrado",
+    "reason": "Adjetivo poco conocido y peyorativo para una persona gruesa y de poca estatura; su otro sentido vegetal está en desuso."
+  },
+  {
+    "id": "aparroquiado",
+    "word": "Aparroquiado",
+    "reason": "Adjetivo religioso poco conocido para quien está establecido en una parroquia."
+  },
+  {
+    "id": "aparroquiar",
+    "word": "Aparroquiar",
+    "reason": "El DLE marca el sentido comercial como poco usado y el sentido religioso como desusado."
+  },
+  {
+    "id": "aparroquiarse",
+    "word": "Aparroquiarse",
+    "reason": "Uso poco conocido y restringido a hacerse feligrés de una parroquia o ganar clientela habitual."
+  },
+  {
+    "id": "apartadijo",
+    "word": "Apartadijo",
+    "reason": "Voz poco conocida y redundante con «apartadizo» y «porción»."
+  },
+  {
+    "id": "apartadizo",
+    "word": "Apartadizo",
+    "reason": "Voz de baja familiaridad; sus sentidos se expresan con «huraño», «retirado» o «compartimento»."
+  },
+  {
+    "id": "apartador",
+    "word": "Apartador",
+    "reason": "Nombre de baja familiaridad y derivado transparente; los sentidos se expresan con «separador» o «clasificador»."
+  },
+  {
+    "id": "apartijo",
+    "word": "Apartijo",
+    "reason": "Voz poco conocida y redundante con «apartadijo», «espacio separado» y «porción apartada»."
+  },
+  {
+    "id": "aparvadero",
+    "word": "Aparvadero",
+    "reason": "El DLE la marca como voz regional de Burgos para un utensilio agrícola."
+  },
+  {
+    "id": "apastar",
+    "word": "Apastar",
+    "reason": "Verbo poco conocido y redundante con «apacentar»; no aporta una acepción general distinta."
+  },
+  {
+    "id": "apasturar",
+    "word": "Apasturar",
+    "reason": "Verbo en desuso para llevar el ganado a pastar."
+  },
+  {
+    "id": "apatanado",
+    "word": "Apatanado",
+    "reason": "Derivado poco conocido que equivale al adjetivo común «tosco» o «rústico»."
+  },
+  {
+    "id": "apeador",
+    "word": "Apeador",
+    "reason": "La acepción de nombre designa a quien mide límites de fincas, una actividad técnica y poco familiar; la otra es un derivado verbal transparente."
+  },
+  {
+    "id": "apechusques",
+    "word": "Apechusques",
+    "reason": "El DLE marca la voz como regional en Andalucía, La Mancha y Murcia."
+  },
+  {
+    "id": "apedreo",
+    "word": "Apedreo",
+    "reason": "Nombre poco familiar y redundante con «apedreamiento», «pedrea» y «lapidación»."
+  },
+  {
+    "id": "apegar",
+    "word": "Apegar",
+    "reason": "La acepción transitiva está en desuso y es regional de España; la acepción vigente se expresa con el verbo pronominal «apegarse», que tiene ficha propia."
+  },
+  {
+    "id": "apelambrar",
+    "word": "Apelambrar",
+    "reason": "Verbo técnico de curtido de pieles, poco conocido fuera de esa actividad especializada."
+  },
+  {
+    "id": "apeldar",
+    "word": "Apeldar",
+    "reason": "El DLE la marca como coloquial y poco usada para «escapar» o «huir»."
+  },
+  {
+    "id": "apellar",
+    "word": "Apellar",
+    "reason": "Verbo especializado del curtido de pieles para untar y adobar una piel."
+  },
+  {
+    "id": "apendicular",
+    "word": "Apendicular",
+    "reason": "Adjetivo técnico de anatomía y botánica para lo relativo al apéndice."
   }
 ]

@@ -92,7 +92,7 @@ window.App.i18n.register({
   "previousWordAria": "Palabra anterior: {word}",
   "nextWordAria": "Palabra siguiente: {word}",
   "footerMessage": "Sinonimia explica palabras difíciles. Frases cortas. Ejemplos de cada día.",
-  "footerCreditsHtml": "Pictogramas: <a href=\"https://arasaac.org\" target=\"_blank\" rel=\"noopener\">ARASAAC</a> (CC BY-NC-SA) y <a href=\"https://opensymbols.org/\" target=\"_blank\" rel=\"noopener\">OpenSymbols</a>.",
+  "footerCreditsHtml": "Pictogramas: <a href=\"https://arasaac.org\" target=\"_blank\" rel=\"noopener\">ARASAAC</a> (CC BY-NC-SA); símbolo de ofrenda: <a href=\"https://thenounproject.com/\" target=\"_blank\" rel=\"noopener\">The Noun Project</a>, de Symbolon (CC BY); símbolo de idea: <a href=\"https://twemoji.twitter.com/\" target=\"_blank\" rel=\"noopener\">Twemoji</a>, de Twitter (CC BY). Encontrados mediante <a href=\"https://opensymbols.org/\" target=\"_blank\" rel=\"noopener\">OpenSymbols</a>.",
   "footerPrivacyHtml": "<a href=\"legal/\">Privacidad</a>",
   "detailTitleSuffix": " — Sinonimia",
   "yourTurn": "Ahora te toca a ti",

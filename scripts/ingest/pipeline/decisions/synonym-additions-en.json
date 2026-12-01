@@ -2062,7 +2062,6 @@
   {
     "entry": "vapid",
     "add": [
-      "bland",
       "flavorless",
       "flavourless",
       "insipid",
@@ -4281,7 +4280,6 @@
   {
     "entry": "noodle-informal-word-for-a-head",
     "add": [
-      "attic",
       "bean",
       "bonce",
       "dome"
@@ -9439,7 +9437,6 @@
   {
     "entry": "bemoan",
     "add": [
-      "bewail",
       "deplore"
     ],
     "source": "candidate-review",
@@ -10526,7 +10523,6 @@
     "add": [
       "affableness",
       "amiableness",
-      "bonhomie",
       "geniality"
     ],
     "source": "candidate-review",
@@ -10811,15 +10807,6 @@
     "add": [
       "form",
       "variety"
-    ],
-    "source": "candidate-review",
-    "note": "Equivalent variant confirmed against the target sense."
-  },
-  {
-    "entry": "bond",
-    "add": [
-      "attach",
-      "bind"
     ],
     "source": "candidate-review",
     "note": "Equivalent variant confirmed against the target sense."
@@ -12123,8 +12110,7 @@
     "add": [
       "affableness",
       "amiability",
-      "amiableness",
-      "bonhomie"
+      "amiableness"
     ],
     "source": "candidate-review",
     "note": "Equivalent variant confirmed against the target sense."
@@ -14791,17 +14777,6 @@
       "roiled",
       "steamed",
       "stung"
-    ],
-    "source": "candidate-review",
-    "note": "Equivalent variant confirmed against the target sense."
-  },
-  {
-    "entry": "truncheon",
-    "add": [
-      "billy",
-      "billy club",
-      "billystick",
-      "nightstick"
     ],
     "source": "candidate-review",
     "note": "Equivalent variant confirmed against the target sense."
@@ -18270,14 +18245,6 @@
     "entry": "introduction",
     "add": [
       "intro"
-    ],
-    "source": "candidate-review",
-    "note": "Equivalent variant confirmed against the target sense."
-  },
-  {
-    "entry": "ingenious",
-    "add": [
-      "cunning"
     ],
     "source": "candidate-review",
     "note": "Equivalent variant confirmed against the target sense."
@@ -23352,7 +23319,6 @@
   {
     "entry": "round2373-lament-verb",
     "add": [
-      "bewail",
       "deplore"
     ],
     "source": "candidate-review",
@@ -26798,17 +26764,6 @@
     "note": "Equivalent variant confirmed against the target sense."
   },
   {
-    "entry": "baton-4",
-    "add": [
-      "billy",
-      "billy club",
-      "billystick",
-      "nightstick"
-    ],
-    "source": "candidate-review",
-    "note": "Equivalent variant confirmed against the target sense."
-  },
-  {
     "entry": "belch-2",
     "add": [
       "belching",
@@ -27559,8 +27514,7 @@
   {
     "entry": "deplore-2",
     "add": [
-      "bemoan",
-      "bewail"
+      "bemoan"
     ],
     "source": "candidate-review",
     "note": "Equivalent variant confirmed against the target sense."
@@ -28543,5 +28497,3754 @@
     ],
     "source": "candidate-review",
     "note": "Equivalent variant confirmed against the target sense."
+  },
+  {
+    "entry": "denigrate",
+    "add": [
+      "besmirch",
+      "slander",
+      "smear",
+      "sully"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-00848188-v supports these equivalents for the exact target sense (gloss: charge falsely or with malicious intent; attack the good name and reputation of someone)."
+  },
+  {
+    "entry": "bemoan",
+    "add": [
+      "bewail"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-00913303-v supports these equivalents for the exact target sense (gloss: regret strongly)."
+  },
+  {
+    "entry": "pontiff",
+    "add": [
+      "Bishop of Rome"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-10473089-n supports these equivalents for the exact target sense (gloss: the head of the Roman Catholic Church)."
+  },
+  {
+    "entry": "sordidness",
+    "add": [
+      "squalidness"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-14522695-n supports these equivalents for the exact target sense (gloss: sordid dirtiness)."
+  },
+  {
+    "entry": "as-well",
+    "add": [
+      "besides"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-00048072-r supports these equivalents for the exact target sense (gloss: in addition)."
+  },
+  {
+    "entry": "usage",
+    "add": [
+      "employment"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-00948944-n supports these equivalents for the exact target sense (gloss: the act of using)."
+  },
+  {
+    "entry": "sport",
+    "add": [
+      "cavort",
+      "frisk",
+      "gambol",
+      "romp"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-01887709-v supports these equivalents for the exact target sense (gloss: play boisterously)."
+  },
+  {
+    "entry": "distribute",
+    "add": [
+      "give out"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-02206426-v supports these equivalents for the exact target sense (gloss: give to several people)."
+  },
+  {
+    "entry": "minuscule",
+    "add": [
+      "lowercase",
+      "small letter"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-06837807-n supports these equivalents for the exact target sense (gloss: the characters that were once kept in bottom half of a compositor's type case)."
+  },
+  {
+    "entry": "quarter",
+    "add": [
+      "one-fourth",
+      "one-quarter"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-13759620-n supports these equivalents for the exact target sense (gloss: one of four equal parts)."
+  },
+  {
+    "entry": "gobbler",
+    "add": [
+      "tom"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-01796985-n supports these equivalents for the exact target sense (gloss: male turkey)."
+  },
+  {
+    "entry": "double-bass",
+    "add": [
+      "contrabass",
+      "string bass"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-02807100-n supports these equivalents for the exact target sense (gloss: largest and lowest member of the violin family)."
+  },
+  {
+    "entry": "round2373-lament-verb",
+    "add": [
+      "bewail"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-00913303-v supports these equivalents for the exact target sense (gloss: regret strongly)."
+  },
+  {
+    "entry": "round2800-peripatetic-philosopher",
+    "add": [
+      "Aristotelian"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-09827503-n, oewn-03039979-a supports these equivalents for the exact target sense (gloss: a follower of Aristotle or an adherent of Aristotelianism / of or relating to Aristotle or his philosophy)."
+  },
+  {
+    "entry": "deplore-2",
+    "add": [
+      "bewail"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-00913303-v supports these equivalents for the exact target sense (gloss: regret strongly)."
+  },
+  {
+    "entry": "filamentous-2",
+    "add": [
+      "filiform"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-02422647-s supports these equivalents for the exact target sense (gloss: thin in diameter; resembling a thread)."
+  },
+  {
+    "entry": "sperm",
+    "add": [
+      "spermatozoon"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-05465045-n supports these equivalents for the exact target sense (gloss: the male reproductive cell; the male gamete)."
+  },
+  {
+    "entry": "satyr-man-with-strong-sexual-desires",
+    "add": [
+      "lech"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-10572408-n supports these equivalents for the exact target sense (gloss: man with strong sexual desires)."
+  },
+  {
+    "entry": "noodle-informal-word-for-a-head",
+    "add": [
+      "attic"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 shared synset oewn-05547087-n supports these equivalents for the exact target sense (gloss: informal terms for a human head)."
+  },
+  {
+    "entry": "exchange-rate",
+    "add": [
+      "rate of exchange"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-13347642-n; the target definition confirms these exact equivalents (gloss: the charge for exchanging currency of one country for currency of another)."
+  },
+  {
+    "entry": "dentist",
+    "add": [
+      "dental practitioner",
+      "tooth doctor"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-10023944-n; the target definition confirms these exact equivalents (gloss: a person qualified to practice dentistry)."
+  },
+  {
+    "entry": "diarrhoea",
+    "add": [
+      "diarrhea",
+      "looseness of the bowels"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-14395318-n; the target definition confirms these exact equivalents (gloss: frequent and watery bowel movements; can be a symptom of infection or food poisoning or colitis or a gastrointestinal tumor)."
+  },
+  {
+    "entry": "suitcase",
+    "add": [
+      "grip",
+      "traveling bag",
+      "travelling bag"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-02776843-n; the target definition confirms these exact equivalents (gloss: a portable rectangular container for carrying clothes)."
+  },
+  {
+    "entry": "prosthesis",
+    "add": [
+      "prosthetic device"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-04020105-n; the target definition confirms these exact equivalents (gloss: corrective consisting of a replacement for a part of the body)."
+  },
+  {
+    "entry": "sclerosis",
+    "add": [
+      "induration"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-14133893-n; the target definition confirms these exact equivalents (gloss: any pathological hardening or thickening of tissue)."
+  },
+  {
+    "entry": "arsonist",
+    "add": [
+      "firebug",
+      "incendiary"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-09830112-n; the target definition confirms these exact equivalents (gloss: a criminal who illegally sets fire to property)."
+  },
+  {
+    "entry": "chattel",
+    "add": [
+      "movable"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-13266745-n; the target definition confirms these exact equivalents (gloss: personal as opposed to real property; any tangible movable property (furniture or domestic animals or a car etc.))."
+  },
+  {
+    "entry": "chicanery",
+    "add": [
+      "trickery"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-00754297-n; the target definition confirms these exact equivalents (gloss: the use of tricks to deceive someone (usually to extract money from them))."
+  },
+  {
+    "entry": "embezzlement",
+    "add": [
+      "misappropriation"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-00778229-n; the target definition confirms these exact equivalents (gloss: the fraudulent appropriation of funds or property entrusted to your care but actually owned by someone else)."
+  },
+  {
+    "entry": "gingivitis",
+    "add": [
+      "ulitis"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-14104698-n; the target definition confirms these exact equivalents (gloss: inflammation of the gums)."
+  },
+  {
+    "entry": "misogyny",
+    "add": [
+      "misogynism"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-07562452-n; the target definition confirms these exact equivalents (gloss: hatred of women)."
+  },
+  {
+    "entry": "psychiatry",
+    "add": [
+      "psychological medicine"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-06065477-n; the target definition confirms these exact equivalents (gloss: the branch of medicine dealing with the diagnosis and treatment of mental disorders)."
+  },
+  {
+    "entry": "sonogram",
+    "add": [
+      "echogram"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-04267474-n; the target definition confirms these exact equivalents (gloss: an image of a structure that is produced by ultrasonography (reflections of high-frequency sound waves); used to observe fetal growth or to study bodily organs)."
+  },
+  {
+    "entry": "urology",
+    "add": [
+      "urogenital medicine"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-06074758-n; the target definition confirms these exact equivalents (gloss: the branch of medicine that deals with the diagnosis and treatment of disorders of the urinary tract or urogenital system)."
+  },
+  {
+    "entry": "haematology",
+    "add": [
+      "hematology"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-06060665-n; the target definition confirms these exact equivalents (gloss: the branch of medicine that deals with diseases of the blood and blood-forming organs)."
+  },
+  {
+    "entry": "genetics",
+    "add": [
+      "genetic science"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-06085077-n; the target definition confirms these exact equivalents (gloss: the branch of biology that studies heredity and variation in organisms)."
+  },
+  {
+    "entry": "eupnea",
+    "add": [
+      "eupnoea"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-00835152-n; the target definition confirms these exact equivalents (gloss: normal relaxed breathing)."
+  },
+  {
+    "entry": "arbitral",
+    "add": [
+      "arbitrational"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-02648381-a; the target definition confirms these exact equivalents (gloss: relating to or resulting from arbitration)."
+  },
+  {
+    "entry": "endodontics",
+    "add": [
+      "endodontia"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-06057715-n; the target definition confirms these exact equivalents (gloss: the branch of dentistry dealing with diseases of the dental pulp)."
+  },
+  {
+    "entry": "myocarditis",
+    "add": [
+      "myocardial inflammation"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-14362792-n; the target definition confirms these exact equivalents (gloss: inflammation of the myocardium (the muscular tissue of the heart))."
+  },
+  {
+    "entry": "obstetrics",
+    "add": [
+      "OB"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-06062970-n; the target definition confirms these exact equivalents (gloss: the branch of medicine dealing with childbirth and care of the mother)."
+  },
+  {
+    "entry": "pediatrics",
+    "add": [
+      "pediatric medicine",
+      "pediatrics"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-06071181-n; the target definition confirms these exact equivalents (gloss: the branch of medicine concerned with the treatment of infants and children)."
+  },
+  {
+    "entry": "anticoagulant",
+    "add": [
+      "anticoagulant medication"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-02721170-n; the target definition confirms these exact equivalents (gloss: medicine that prevents or retards the clotting of blood)."
+  },
+  {
+    "entry": "abjure",
+    "add": [
+      "forswear",
+      "recant"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-00800379-v; the target definition confirms these exact equivalents (gloss: formally reject or disavow a formerly held belief, usually under pressure)."
+  },
+  {
+    "entry": "golden-jackal",
+    "add": [
+      "Canis aureus"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-81495019-n; the target definition confirms these exact equivalents (gloss: a jackal native to Europe and Asia with a golden coat)."
+  },
+  {
+    "entry": "androgen",
+    "add": [
+      "androgenic hormone"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-14771766-n; the target definition confirms these exact equivalents (gloss: male sex hormone that is produced in the testes and responsible for typical male sexual characteristics)."
+  },
+  {
+    "entry": "courtly",
+    "add": [
+      "stately"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-00755359-s; the target definition confirms these exact equivalents (gloss: refined or imposing in manner or appearance; befitting a royal court)."
+  },
+  {
+    "entry": "gold-bearing",
+    "add": [
+      "auriferous"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-01532468-s; the target definition confirms these exact equivalents (gloss: containing gold)."
+  },
+  {
+    "entry": "balustrade",
+    "add": [
+      "banister",
+      "bannister",
+      "handrail"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-02791171-n; the target definition confirms these exact equivalents (gloss: a railing at the side of a staircase or balcony to prevent people from falling)."
+  },
+  {
+    "entry": "meritorious",
+    "add": [
+      "meritable"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-02597188-s; the target definition confirms these exact equivalents (gloss: deserving reward or praise)."
+  },
+  {
+    "entry": "thief",
+    "add": [
+      "stealer"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-10727453-n; the target definition confirms these exact equivalents (gloss: a criminal who takes property belonging to someone else with the intention of keeping it or selling it)."
+  },
+  {
+    "entry": "cacophonic",
+    "add": [
+      "cacophonous"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-00299633-a; the target definition confirms these exact equivalents (gloss: having an unpleasant sound)."
+  },
+  {
+    "entry": "cacography",
+    "add": [
+      "scrawl",
+      "scribble"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-06415790-n; the target definition confirms these exact equivalents (gloss: poor handwriting)."
+  },
+  {
+    "entry": "sophistical",
+    "add": [
+      "sophistic"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-02510685-s; the target definition confirms these exact equivalents (gloss: plausible but misleading)."
+  },
+  {
+    "entry": "capybara",
+    "add": [
+      "capibara",
+      "Hydrochoerus hydrochaeris"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-02368132-n; the target definition confirms these exact equivalents (gloss: pig-sized tailless South American amphibious rodent with partly webbed feet; largest living rodent)."
+  },
+  {
+    "entry": "caviar",
+    "add": [
+      "caviare"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-07815555-n; the target definition confirms these exact equivalents (gloss: salted roe of sturgeon or other large fish; usually served as an hors d'oeuvre)."
+  },
+  {
+    "entry": "skinflint",
+    "add": [
+      "scrooge"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-10377436-n; the target definition confirms these exact equivalents (gloss: a selfish person who is unwilling to give or spend)."
+  },
+  {
+    "entry": "zither",
+    "add": [
+      "cither",
+      "zithern"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-04622583-n; the target definition confirms these exact equivalents (gloss: a musical stringed instrument with strings stretched over a flat sounding board; it is laid flat and played with a plectrum and with fingers)."
+  },
+  {
+    "entry": "coaxial",
+    "add": [
+      "coaxal"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-00545337-s; the target definition confirms these exact equivalents (gloss: having a common axis)."
+  },
+  {
+    "entry": "stallion",
+    "add": [
+      "entire"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-02379833-n; the target definition confirms these exact equivalents (gloss: uncastrated adult male horse)."
+  },
+  {
+    "entry": "demote",
+    "add": [
+      "relegate"
+    ],
+    "source": "candidate-review",
+    "note": "OEWN 2025 single headword synset oewn-02404473-v; the target definition confirms these exact equivalents (gloss: assign to a lower position; reduce in rank)."
+  },
+  {
+    "entry": "digraph",
+    "add": [
+      "digram"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06843888-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "emigrant",
+    "add": [
+      "emigre"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10071783-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "emigrant",
+    "add": [
+      "emigree"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10071783-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "lagoon",
+    "add": [
+      "laguna"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09351652-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "lagoon",
+    "add": [
+      "lagune"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09351652-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "evocative",
+    "add": [
+      "redolent"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01984733-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "evocative",
+    "add": [
+      "remindful"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01984733-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "evocative",
+    "add": [
+      "reminiscent"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01984733-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "foundling",
+    "add": [
+      "abandoned infant"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10127652-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "extrude",
+    "add": [
+      "squeeze out"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01679675-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "fjord",
+    "add": [
+      "fiord"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09304010-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "fiord",
+    "add": [
+      "fjord"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09304010-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "foie-gras",
+    "add": [
+      "pate de foie gras"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-07874173-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hectogram",
+    "add": [
+      "hg"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13746584-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hectolitre",
+    "add": [
+      "hectoliter"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13646100-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hectolitre",
+    "add": [
+      "hl"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13646100-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hectometre",
+    "add": [
+      "hectometer"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13681602-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hectometre",
+    "add": [
+      "hm"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13681602-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hyoid-bone",
+    "add": [
+      "hyoid"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05282661-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hyoid-bone",
+    "add": [
+      "os hyoideum"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05282661-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hypnotist",
+    "add": [
+      "mesmerizer"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10214880-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "soft-coal",
+    "add": [
+      "bituminous coal"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14839256-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "kerosene",
+    "add": [
+      "coal oil"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14711794-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "kerosene",
+    "add": [
+      "kerosine"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14711794-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "kerosene",
+    "add": [
+      "lamp oil"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14711794-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "milky",
+    "add": [
+      "milklike"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00436098-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "eyewash",
+    "add": [
+      "collyrium"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03314159-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "eyewash",
+    "add": [
+      "eye-lotion"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03314159-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "comprehensible",
+    "add": [
+      "comprehendible"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00535112-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "flyswatter",
+    "add": [
+      "flyswat"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-04376369-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "dwindle",
+    "add": [
+      "dwindle away"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00268567-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "dwindle",
+    "add": [
+      "dwindle down"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00268567-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "monosyllable",
+    "add": [
+      "monosyllabic word"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06305090-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "nanometre",
+    "add": [
+      "micromillimeter"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13679972-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "nanometre",
+    "add": [
+      "micromillimetre"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13679972-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "nanometre",
+    "add": [
+      "millimicron"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13679972-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "nanometre",
+    "add": [
+      "nanometer"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13679972-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "nanometre",
+    "add": [
+      "nm"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13679972-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "naumachia",
+    "add": [
+      "naumachy"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03816703-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "pedophilia",
+    "add": [
+      "paedophilia"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00739568-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "panhellenic",
+    "add": [
+      "Pan-Hellenic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03027540-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "paradoxical",
+    "add": [
+      "self-contradictory"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00943164-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "pasteurize",
+    "add": [
+      "pasteurise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00365282-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "permute",
+    "add": [
+      "transpose"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00381095-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "pejorative",
+    "add": [
+      "dislogistic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00910465-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "pejorative",
+    "add": [
+      "dyslogistic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00910465-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "reelect",
+    "add": [
+      "re-elect"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02406438-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "averse",
+    "add": [
+      "antipathetic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01296665-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "averse",
+    "add": [
+      "antipathetical"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01296665-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "averse",
+    "add": [
+      "indisposed"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01296665-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "averse",
+    "add": [
+      "loath"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01296665-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "averse",
+    "add": [
+      "loth"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01296665-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "rhombus",
+    "add": [
+      "diamond"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13905618-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "brill",
+    "add": [
+      "Scophthalmus rhombus"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02665623-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "salt-lick",
+    "add": [
+      "lick"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09443567-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "semicircle",
+    "add": [
+      "hemicycle"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13896890-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "translucent",
+    "add": [
+      "semitransparent"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00434341-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hurdy-gurdy",
+    "add": [
+      "hurdy gurdy"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02799187-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hurdy-gurdy",
+    "add": [
+      "wheel fiddle"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02799187-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "anonymity",
+    "add": [
+      "namelessness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14459751-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "crux",
+    "add": [
+      "crux of the matter"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06619047-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "astronaut",
+    "add": [
+      "cosmonaut"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09837427-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "pothole",
+    "add": [
+      "chuckhole"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09420951-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "carcass",
+    "add": [
+      "carcase"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01761398-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "calligraphy",
+    "add": [
+      "chirography"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06415612-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "calligraphy",
+    "add": [
+      "penmanship"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06415612-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "cathedra",
+    "add": [
+      "bishop's throne"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02987359-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "concept",
+    "add": [
+      "conception"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05844071-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "convince",
+    "add": [
+      "win over"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00771598-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "defiant",
+    "add": [
+      "noncompliant"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00698972-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "scruffy",
+    "add": [
+      "seedy"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02593709-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "merciless",
+    "add": [
+      "unmerciful"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01511081-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "dexterity",
+    "add": [
+      "manual dexterity"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05650660-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "dexterity",
+    "add": [
+      "sleight"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05650660-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "dune",
+    "add": [
+      "sand dune"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09293641-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "epicentre",
+    "add": [
+      "epicenter"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-08595522-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "undergraduate",
+    "add": [
+      "undergrad"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10756259-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "exactness",
+    "add": [
+      "exactitude"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-04810679-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "fosse",
+    "add": [
+      "moat"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03781583-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "geisha",
+    "add": [
+      "geisha girl"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10142395-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "adipose-tissue",
+    "add": [
+      "fatty tissue"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05276464-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "grotto",
+    "add": [
+      "grot"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09317783-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "tinplate",
+    "add": [
+      "tin plate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-04446974-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hospitality",
+    "add": [
+      "cordial reception"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06644013-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "myrrh",
+    "add": [
+      "gum myrrh"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-12713636-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "monogamy",
+    "add": [
+      "monogamousness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13989356-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "orthography",
+    "add": [
+      "writing system"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06362609-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "fibula",
+    "add": [
+      "calf bone"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05601956-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "savanna",
+    "add": [
+      "savannah"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-08663422-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "entourage",
+    "add": [
+      "retinue"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-08446124-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "entourage",
+    "add": [
+      "suite"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-08446124-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "second-lieutenant",
+    "add": [
+      "2nd lieutenant"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10588455-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "transversal",
+    "add": [
+      "thwartwise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01448808-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "transversal",
+    "add": [
+      "transverse"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01448808-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "legislate",
+    "add": [
+      "pass"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02472093-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "cessation",
+    "add": [
+      "surcease"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-07376675-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "antidiabetic",
+    "add": [
+      "antidiabetic drug"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02722016-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "cenobite",
+    "add": [
+      "coenobite"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10538884-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "susceptibility",
+    "add": [
+      "susceptibleness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14553663-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hospitalize",
+    "add": [
+      "hospitalise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02353923-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "drug-trafficking",
+    "add": [
+      "drug traffic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01116165-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "drug-trafficking",
+    "add": [
+      "narcotraffic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01116165-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "pilgrimage",
+    "add": [
+      "pilgrim's journey"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00312513-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "politicize",
+    "add": [
+      "politicise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00535302-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "catholicism",
+    "add": [
+      "Catholicity"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06237394-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "cleric",
+    "add": [
+      "divine"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09947594-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "cleric",
+    "add": [
+      "ecclesiastic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09947594-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "pecuniary",
+    "add": [
+      "monetary"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02786741-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "tapered",
+    "add": [
+      "narrowing"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02573639-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "tapered",
+    "add": [
+      "tapering"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02573639-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "excrete",
+    "add": [
+      "egest"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00072742-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "excrete",
+    "add": [
+      "eliminate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00072742-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "excrete",
+    "add": [
+      "pass"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00072742-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "unsaddle",
+    "add": [
+      "offsaddle"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01495233-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "lintel",
+    "add": [
+      "header"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03508377-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "entrepreneur",
+    "add": [
+      "enterpriser"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10080160-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "insole",
+    "add": [
+      "innersole"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03578999-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "cenobitic",
+    "add": [
+      "cenobitical"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02697367-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "cenobitic",
+    "add": [
+      "coenobitic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02697367-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "cenobitic",
+    "add": [
+      "coenobitical"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02697367-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "humanize",
+    "add": [
+      "humanise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01805480-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "invincibility",
+    "add": [
+      "indomitability"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05039183-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "love-bite",
+    "add": [
+      "hickey"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14250344-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "plywood",
+    "add": [
+      "plyboard"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03977576-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "copelate",
+    "add": [
+      "bone-ash cup"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02872315-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "copelate",
+    "add": [
+      "refractory pot"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02872315-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "cruciform",
+    "add": [
+      "cruciate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02381002-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "deforest",
+    "add": [
+      "disafforest"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00196368-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "deforest",
+    "add": [
+      "disforest"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00196368-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "taster",
+    "add": [
+      "sampler"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10711978-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "taster",
+    "add": [
+      "taste tester"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10711978-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "taster",
+    "add": [
+      "taste-tester"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10711978-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "pyramidal",
+    "add": [
+      "pyramidic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01816283-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "pyramidal",
+    "add": [
+      "pyramidical"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01816283-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "diarist",
+    "add": [
+      "diary keeper"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10031140-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "disyllable",
+    "add": [
+      "dissyllable"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06301319-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "mourner",
+    "add": [
+      "griever"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10354959-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "mourner",
+    "add": [
+      "lamenter"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10354959-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "mourner",
+    "add": [
+      "sorrower"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10354959-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "sinuosity",
+    "add": [
+      "sinuousness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13907864-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "epigram",
+    "add": [
+      "quip"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-07168435-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "speleologist",
+    "add": [
+      "potholer"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10479852-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "speleologist",
+    "add": [
+      "spelaeologist"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10479852-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "speleologist",
+    "add": [
+      "spelunker"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10479852-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "fatuous",
+    "add": [
+      "asinine"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00442050-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "fatuous",
+    "add": [
+      "inane"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00442050-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "floriculture",
+    "add": [
+      "flower gardening"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00923213-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "geophysics",
+    "add": [
+      "geophysical science"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06127169-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "tinsmith",
+    "add": [
+      "tinner"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10732023-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "egg-cup",
+    "add": [
+      "eggcup"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03271409-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "incredibility",
+    "add": [
+      "incredibleness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-04791406-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "burette",
+    "add": [
+      "buret"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02924976-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "intangibility",
+    "add": [
+      "impalpability"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-04767551-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "intangibility",
+    "add": [
+      "intangibleness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-04767551-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "irritant",
+    "add": [
+      "thorn"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05840108-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "pulling",
+    "add": [
+      "pull"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00115251-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "jointer",
+    "add": [
+      "jointer plane"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03606851-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "jointer",
+    "add": [
+      "jointing plane"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03606851-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "jointer",
+    "add": [
+      "long plane"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03606851-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "drawbridge",
+    "add": [
+      "lift bridge"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03238447-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "drizzly",
+    "add": [
+      "drippy"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02560004-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "demineralize",
+    "add": [
+      "demineralise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00575591-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "multiethnic",
+    "add": [
+      "multi-ethnic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02257081-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "mutism",
+    "add": [
+      "muteness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14575578-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "westernize",
+    "add": [
+      "occidentalise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00524725-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "westernize",
+    "add": [
+      "occidentalize"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00524725-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "westernize",
+    "add": [
+      "westernise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00524725-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "particularity",
+    "add": [
+      "specialness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-04769888-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "formalin",
+    "add": [
+      "formol"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14872649-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "fraternize",
+    "add": [
+      "fraternise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02395069-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "gourmet",
+    "add": [
+      "epicure"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10081464-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "gourmet",
+    "add": [
+      "epicurean"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10081464-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "gourmet",
+    "add": [
+      "foodie"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10081464-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "gourmet",
+    "add": [
+      "gastronome"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10081464-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hyperthermia",
+    "add": [
+      "hyperthermy"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14067656-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "polysyllable",
+    "add": [
+      "polysyllabic word"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06313073-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "interlinear",
+    "add": [
+      "interlineal"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02760743-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "unsaleable",
+    "add": [
+      "unsalable"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02069762-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "dowsing",
+    "add": [
+      "rhabdomancy"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05784676-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "reproductive",
+    "add": [
+      "generative"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01085280-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "reproductive",
+    "add": [
+      "procreative"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01085280-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "oophorectomy",
+    "add": [
+      "ovariectomy"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00687823-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "pavilion",
+    "add": [
+      "marquee"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03907057-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "sardonic",
+    "add": [
+      "snarky"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02086960-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "systematize",
+    "add": [
+      "systematise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00481900-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "systematize",
+    "add": [
+      "systemise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00481900-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "systematize",
+    "add": [
+      "systemize"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00481900-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "crossbill",
+    "add": [
+      "Loxia curvirostra"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01536534-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "sexualize",
+    "add": [
+      "sexualise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00569048-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "tricuspid",
+    "add": [
+      "tricuspidate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02057068-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "volatilize",
+    "add": [
+      "volatilise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00553330-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "spackle",
+    "add": [
+      "spackling compound"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-15073455-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "antisemitism",
+    "add": [
+      "anti-Semitism"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06213691-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "boric",
+    "add": [
+      "boracic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03062275-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "dysosmia",
+    "add": [
+      "olfactory impairment"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14082503-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "vibrio",
+    "add": [
+      "vibrion"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01366803-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "briquette",
+    "add": [
+      "briquet"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02905715-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "farrier",
+    "add": [
+      "horseshoer"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10099457-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "goldsmith",
+    "add": [
+      "gold-worker"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10156135-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "goldsmith",
+    "add": [
+      "goldworker"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10156135-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "cigarette",
+    "add": [
+      "cigaret"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03034648-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "cigarette",
+    "add": [
+      "coffin nail"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03034648-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "cigarette",
+    "add": [
+      "fag"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03034648-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "tear-gas",
+    "add": [
+      "lachrymator"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-15092444-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "tear-gas",
+    "add": [
+      "lacrimator"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-15092444-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "tear-gas",
+    "add": [
+      "teargas"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-15092444-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "grown",
+    "add": [
+      "adult"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01491979-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "grown",
+    "add": [
+      "full-grown"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01491979-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "grown",
+    "add": [
+      "fully grown"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01491979-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "grown",
+    "add": [
+      "grownup"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01491979-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "damsel",
+    "add": [
+      "damoiselle"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10008706-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "damsel",
+    "add": [
+      "damosel"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10008706-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "damsel",
+    "add": [
+      "damozel"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10008706-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "damsel",
+    "add": [
+      "demoiselle"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10008706-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "definitely",
+    "add": [
+      "by all odds"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00037329-r proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "definitely",
+    "add": [
+      "decidedly"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00037329-r proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "definitely",
+    "add": [
+      "unquestionably"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00037329-r proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "bliss",
+    "add": [
+      "blissfulness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14011390-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "bliss",
+    "add": [
+      "cloud nine"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14011390-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "bliss",
+    "add": [
+      "seventh heaven"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14011390-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "bliss",
+    "add": [
+      "walking on air"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14011390-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "isomorphic",
+    "add": [
+      "isomorphous"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02839802-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "preset",
+    "add": [
+      "predetermined"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01802142-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "gastric",
+    "add": [
+      "stomachal"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02743923-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "gastric",
+    "add": [
+      "stomachic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02743923-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "question-mark",
+    "add": [
+      "interrogation point"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06857090-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "goatherd",
+    "add": [
+      "goat herder"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10153698-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "pyre",
+    "add": [
+      "funeral pyre"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-07980108-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "might",
+    "add": [
+      "mightiness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05037846-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "might",
+    "add": [
+      "power"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05037846-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "euclidean",
+    "add": [
+      "euclidian"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03076632-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "graphologist",
+    "add": [
+      "handwriting expert"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10163708-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "indispensability",
+    "add": [
+      "indispensableness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05179018-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "indispensability",
+    "add": [
+      "vitalness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05179018-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "subsoil",
+    "add": [
+      "undersoil"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14719999-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "silversmith",
+    "add": [
+      "silver-worker"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10618157-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "silversmith",
+    "add": [
+      "silverworker"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10618157-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "vassal",
+    "add": [
+      "feudatory"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10766249-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "vassal",
+    "add": [
+      "liege subject"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10766249-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "rapist",
+    "add": [
+      "raper"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10526823-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "commissar",
+    "add": [
+      "political commissar"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09962176-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "yogic",
+    "add": [
+      "yogistic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02997336-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "periodicity",
+    "add": [
+      "cyclicity"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-04775044-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "quadrupedal",
+    "add": [
+      "four-footed"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00243422-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "quadrupedal",
+    "add": [
+      "quadruped"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00243422-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "afterlife",
+    "add": [
+      "hereafter"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-15168824-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "deject",
+    "add": [
+      "cast down"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01818363-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "deject",
+    "add": [
+      "demoralise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01818363-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "deject",
+    "add": [
+      "demoralize"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01818363-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "deject",
+    "add": [
+      "depress"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01818363-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "deject",
+    "add": [
+      "dismay"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01818363-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "deject",
+    "add": [
+      "dispirit"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01818363-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "deject",
+    "add": [
+      "get down"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01818363-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "inopportunely",
+    "add": [
+      "malapropos"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00377896-r proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "life-insurance-2",
+    "add": [
+      "life assurance"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13368252-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "life-sentence-2",
+    "add": [
+      "life"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-15249872-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "misogyny-2",
+    "add": [
+      "misogynism"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-07562452-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "lender-2",
+    "add": [
+      "loaner"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10274089-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "minutes-2",
+    "add": [
+      "proceedings"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06520103-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "remote-control-3",
+    "add": [
+      "remote"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-04082075-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "self-sufficient-2",
+    "add": [
+      "self-sufficing"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00732883-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "self-sufficient-2",
+    "add": [
+      "self-sustaining"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00732883-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "bulldozer-2",
+    "add": [
+      "dozer"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02919525-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "champagne-3",
+    "add": [
+      "bubbly"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-07909617-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "meritorious-3",
+    "add": [
+      "meritable"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02597188-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "fluffy-2",
+    "add": [
+      "downlike"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01157533-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "fluffy-2",
+    "add": [
+      "downy"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01157533-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "fluffy-2",
+    "add": [
+      "flossy"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01157533-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "complainant",
+    "add": [
+      "plaintiff"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10457619-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "bribery-4",
+    "add": [
+      "graft"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00777759-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "bulldozer-5",
+    "add": [
+      "dozer"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02919525-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "geothermal-2",
+    "add": [
+      "geothermic"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02746405-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "indelible-2",
+    "add": [
+      "unerasable"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00901781-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "questioner-3",
+    "add": [
+      "asker"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10227450-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "questioner-3",
+    "add": [
+      "enquirer"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10227450-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "questioner-3",
+    "add": [
+      "inquirer"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10227450-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "questioner-3",
+    "add": [
+      "querier"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10227450-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "meritorious-4",
+    "add": [
+      "meritable"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02597188-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "visitor-3",
+    "add": [
+      "visitant"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10776861-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "get-dressed-3",
+    "add": [
+      "dress"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00046251-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "lagoon-4",
+    "add": [
+      "laguna"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09351652-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "lagoon-4",
+    "add": [
+      "lagune"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09351652-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "lubricant-3",
+    "add": [
+      "lube"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14914810-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "lubricant-3",
+    "add": [
+      "lubricating substance"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14914810-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "remittance-3",
+    "add": [
+      "remitment"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13320476-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "remittance-3",
+    "add": [
+      "remittal"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-13320476-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "catoptric-2",
+    "add": [
+      "catoptrical"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02695294-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "shameless-6",
+    "add": [
+      "unblushing"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00156987-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "cooking-4",
+    "add": [
+      "cookery"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00244785-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "cooking-4",
+    "add": [
+      "preparation"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00244785-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "horrifying-3",
+    "add": [
+      "atrocious"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00195081-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "horrifying-3",
+    "add": [
+      "frightful"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00195081-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "horrifying-3",
+    "add": [
+      "horrible"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00195081-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "botanize",
+    "add": [
+      "botanise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00647068-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "sperm-2",
+    "add": [
+      "sperm cell"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05465045-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "sperm-2",
+    "add": [
+      "spermatozoan"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05465045-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "sperm-2",
+    "add": [
+      "spermatozoon"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05465045-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "improbability-2",
+    "add": [
+      "improbableness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-04765707-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "finable",
+    "add": [
+      "fineable"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01325573-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "flexor",
+    "add": [
+      "flexor muscle"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05304002-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "matrilineal",
+    "add": [
+      "matrilinear"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01419660-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "otherness",
+    "add": [
+      "distinctness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-04750006-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "otherness",
+    "add": [
+      "separateness"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-04750006-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "patrilineal",
+    "add": [
+      "patrilinear"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01419810-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "pipette",
+    "add": [
+      "pipet"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03953387-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "observable",
+    "add": [
+      "discernible"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01290488-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "observable",
+    "add": [
+      "evident"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01290488-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "palmar",
+    "add": [
+      "volar"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02783873-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "impala",
+    "add": [
+      "Aepyceros melampus"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02425345-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "criterium",
+    "add": [
+      "crit"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-07474344-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "elemi",
+    "add": [
+      "gum elemi"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-12711789-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "taekwondo",
+    "add": [
+      "tae kwon do"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00828342-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "latria",
+    "add": [
+      "adoration"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01046021-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "lenticular",
+    "add": [
+      "biconvex"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00539965-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "lenticular",
+    "add": [
+      "convexo-convex"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00539965-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "lenticular",
+    "add": [
+      "lentiform"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00539965-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "recumbent",
+    "add": [
+      "accumbent"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01241074-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "recumbent",
+    "add": [
+      "decumbent"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01241074-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "gourmand-3",
+    "add": [
+      "glutton"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10152508-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "gourmand-3",
+    "add": [
+      "gourmandizer"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10152508-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "liar-8",
+    "add": [
+      "prevaricator"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10276234-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "slaughterhouse-2",
+    "add": [
+      "abattoir"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02669573-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "slaughterhouse-2",
+    "add": [
+      "butchery"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02669573-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "slaughterhouse-2",
+    "add": [
+      "shambles"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02669573-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "liar-9",
+    "add": [
+      "prevaricator"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10276234-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "sickle-3",
+    "add": [
+      "reap hook"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-04220420-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "sickle-3",
+    "add": [
+      "reaping hook"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-04220420-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "april",
+    "add": [
+      "Apr"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-15235985-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "big-shot",
+    "add": [
+      "big cheese"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09873287-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "big-shot",
+    "add": [
+      "big enchilada"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09873287-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "big-shot",
+    "add": [
+      "big fish"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09873287-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "big-shot",
+    "add": [
+      "big gun"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09873287-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "big-shot",
+    "add": [
+      "big wheel"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09873287-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "big-shot",
+    "add": [
+      "head honcho"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09873287-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "narrator",
+    "add": [
+      "storyteller"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10365535-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "narrator",
+    "add": [
+      "teller"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10365535-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "kris",
+    "add": [
+      "crease"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03634019-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "kris",
+    "add": [
+      "creese"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03634019-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "nostril-horse",
+    "add": [
+      "anterior naris"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-05607864-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "livewire",
+    "add": [
+      "busy bee"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10060753-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "livewire",
+    "add": [
+      "eager beaver"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10060753-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "bogeyman",
+    "add": [
+      "boogeyman"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09511247-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "bogeyman",
+    "add": [
+      "bugaboo"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09511247-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "bogeyman",
+    "add": [
+      "bugbear"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09511247-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "inconceivable-extremely-unlikely",
+    "add": [
+      "impossible"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02427488-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "inconceivable-extremely-unlikely",
+    "add": [
+      "out of the question"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02427488-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "inconceivable-extremely-unlikely",
+    "add": [
+      "unimaginable"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02427488-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hemostasis-2",
+    "add": [
+      "haemostasia"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00678077-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hemostasis-2",
+    "add": [
+      "hemostasia"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00678077-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "heretical-2",
+    "add": [
+      "heterodox"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01695927-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hovel-shed",
+    "add": [
+      "hut"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03552234-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "hovel-shed",
+    "add": [
+      "hutch"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03552234-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "humanize-intransitive",
+    "add": [
+      "humanise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01805480-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2379-lapis-color",
+    "add": [
+      "lazuli"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14953935-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2386-laudanum-medicines",
+    "add": [
+      "tincture of opium"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03652422-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2428-litigation-lawsuit",
+    "add": [
+      "judicial proceeding"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01189300-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2457-luggage-suitcase",
+    "add": [
+      "baggage"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02777635-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2466-machine-translation",
+    "add": [
+      "MT"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06142954-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2467-macromolecule",
+    "add": [
+      "supermolecule"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14969026-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2473-maharani-wife",
+    "add": [
+      "maharanee"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10301467-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2481-malodorous",
+    "add": [
+      "ill-smelling"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01056843-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2481-malodorous",
+    "add": [
+      "malodourous"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01056843-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2481-malodorous",
+    "add": [
+      "stinky"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01056843-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2481-malodorous",
+    "add": [
+      "unpleasant-smelling"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01056843-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2717-orgasm-verb",
+    "add": [
+      "climax"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00062953-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2717-orgasm-verb",
+    "add": [
+      "coming"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00062953-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2717-orgasm-verb",
+    "add": [
+      "sexual climax"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00062953-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2735-oversize-noun",
+    "add": [
+      "outsize"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01392927-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2735-oversize-noun",
+    "add": [
+      "outsized"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01392927-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2735-oversize-noun",
+    "add": [
+      "oversized"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01392927-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2816-phlegmatic-sluggish",
+    "add": [
+      "phlegmatical"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00861527-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2833-pilgrimage-personal",
+    "add": [
+      "pilgrim's journey"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00312513-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "embouchure-mouthpiece",
+    "add": [
+      "mouthpiece"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-03800320-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "emotive-characterized",
+    "add": [
+      "affectional"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00857434-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "emotive-characterized",
+    "add": [
+      "affective"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00857434-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round2941-psychotropic-drug",
+    "add": [
+      "psychoactive"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01781519-a proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3057-treaty-document",
+    "add": [
+      "accord"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06786235-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3057-treaty-document",
+    "add": [
+      "pact"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-06786235-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3117-unionist-worker",
+    "add": [
+      "trade unionist"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10740613-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3117-unionist-worker",
+    "add": [
+      "union member"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10740613-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3129-unquenchable-fire",
+    "add": [
+      "quenchless"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02085803-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3196-virgo-person",
+    "add": [
+      "Virgin"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09772258-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3249-wham-noun",
+    "add": [
+      "wallop"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01418461-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3249-wham-noun",
+    "add": [
+      "whack"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01418461-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3249-wham-noun",
+    "add": [
+      "whop"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-01418461-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3432-anarchic-disorder",
+    "add": [
+      "anarchical"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00602836-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3432-anarchic-disorder",
+    "add": [
+      "lawless"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00602836-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3436-ancillary-noun",
+    "add": [
+      "accessory"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02363453-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3436-ancillary-noun",
+    "add": [
+      "adjunct"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02363453-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3436-ancillary-noun",
+    "add": [
+      "adjuvant"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02363453-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3436-ancillary-noun",
+    "add": [
+      "appurtenant"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02363453-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "round3436-ancillary-noun",
+    "add": [
+      "auxiliary"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02363453-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "botanize-area",
+    "add": [
+      "botanise"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00647068-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "curator-museum",
+    "add": [
+      "conservator"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-10003419-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "curvilinear-motion",
+    "add": [
+      "curvilineal"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-02323328-s proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "slack-off-become-weaker",
+    "add": [
+      "abate"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00245945-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "slack-off-become-weaker",
+    "add": [
+      "die away"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00245945-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "slack-off-become-weaker",
+    "add": [
+      "let up"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00245945-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "slack-off-become-weaker",
+    "add": [
+      "slack"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-00245945-v proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "Attacker-person-who-insults",
+    "add": [
+      "aggressor"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09840655-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "Attacker-person-who-insults",
+    "add": [
+      "assailant"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09840655-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "Attacker-person-who-insults",
+    "add": [
+      "assaulter"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-09840655-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "haemorrhage-bleeding",
+    "add": [
+      "bleeding"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14311737-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "haemorrhage-bleeding",
+    "add": [
+      "hemorrhage"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14311737-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+  },
+  {
+    "entry": "leucocytosis",
+    "add": [
+      "leukocytosis"
+    ],
+    "source": "https://en-word.net/",
+    "note": "Open English WordNet 2025 synset oewn-14219703-n proposes this form; the specific entry definition was checked manually and supports this synonym."
   }
 ]

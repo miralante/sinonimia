@@ -12,7 +12,7 @@
     fornicador: { exampleSynonym: { text: "El texto religioso llamaba fornicador a la persona que fornica fuera del matrimonio." } },
     estrangulador: { exampleSynonym: { word: "obstruía" } },
     estrategico: { example: { word: "estratégica" } },
-    "agravante-lexical1": { exampleSynonym: { text: "La reincidencia se consideró un factor agravatorio." } },
+    "agravante-lexical1": {"exampleSynonym":{"text":"El humo es perjudicial para quienes tienen asma."}},
     autobusero: { example: { word: "autobusera" } },
     ditono: { exampleSynonym: { text: "En el sistema pitagórico, la tercera mayor pitagórica tiene una razón de 81:64." } },
     eccematoso: { example: { word: "eccematosa" }, exampleSynonym: { word: "eczematosa" } },

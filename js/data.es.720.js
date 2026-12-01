@@ -4,7 +4,7 @@
   mondongueria:{synonyms:['tienda de mondongo','puesto de casquería']},
   mondonguero:{definition:'Persona que vende o prepara mondongo, vísceras o tripas.',synonyms:['casquero','vendedor de mondongo']},
   mondonguil:{definition:'Perteneciente o relativo al mondongo; coloquial y poco usado.',synonyms:['relativo al mondongo']},
-  mondrigo:{definition:'Móndrigo: vil, despreciable o de poco valor; voz coloquial y poco usada.',synonyms:['vil','despreciable','inútil']},
+  mondrigo:{definition:'Persona muy mala o despreciable.',synonyms:['mala persona']},
   monear:{definition:'Hacer monadas o gestos; juguetear o hacer movimientos ociosos con algo. En algunos países tiene otros sentidos regionales.',synonyms:['hacer monadas','juguetear','remolonear']},
   monecillo:{definition:'Monaguillo; forma antigua usada en Andalucía.',synonyms:['monaguillo','acólito']},
   moneda:{definition:'Pieza de metal u otro material que representa un valor y sirve como medio de pago; también, unidad monetaria.',synonyms:['divisa','unidad monetaria','dinero']},

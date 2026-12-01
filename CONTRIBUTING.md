@@ -99,11 +99,16 @@ for the maintainer's pipeline.
 1. Read `doc/en/SPEC.md` — it isn't optional. It contains the
    easy-read rules, the multi-language architecture, and the
    non-negotiable product constraints.
-2. Run `node scripts/content-status.js --detalle --categoria <topic>
-   --lang <es|en>` and check whether the word already appears in that
-   language's dictionary, either as a headword or in another entry's
-   synonyms. Inspect the field and meaning: a synonym match does not mean
-   the word already has its own entry.
+2. Search the entire dictionary for that language with
+   `node scripts/content-status.js --detalle --lang <es|en> | rg -i --fixed-strings "<word>"`.
+   **Check both headwords and synonym lists**: the word may be recorded in
+   either place, so do not assume it is missing because it is not a headword.
+   **Caution:** the report also contains definitions and examples, and a text
+   search may find the word inside a longer word. Confirm that the match is
+   the complete word and appears as a headword or synonym; review its meaning.
+   A word found only as a synonym still does not have its own entry.
+3. Review possible overlaps with entries in the relevant category by running
+   `node scripts/content-status.js --detalle --categoria <topic> --lang <es|en>`.
    Also review the families suggested by
    `node scripts/ingest/pipeline/audit-lexical-families.js <es|en>
    --word <headword> --out <path.json>`. If the candidate shares a root with an existing
@@ -111,7 +116,7 @@ for the maintainer's pipeline.
    merge decision. For a redundant variant, keep one entry and record
    removed forms as aliases in `search-alias-merges-<language>.json`; keep
    a separate entry when it teaches a useful distinct concept.
-3. Before adding it, validate every new word against that language's
+4. Before adding it, validate every new word against that language's
    external dictionary: [RAE/DLE](https://dle.rae.es/) for `es` (pass
    the word as the search term), or [Collins English
    Dictionary](https://www.collinsdictionary.com/dictionary/english)
@@ -124,20 +129,22 @@ for the maintainer's pipeline.
    or invalid words with no verifiable entry, and demonyms even when
    listed. If no entry is found, reject the candidate; correct and
    recheck only if it was a typo. Do not copy the external definition.
-4. Edit `js/data.<lang>.js` and fill in its fields following the spec.
+5. Edit `js/data.<lang>.js` and fill in its fields following the spec.
    Its definition must match the verified sense; correct an inaccurate
    definition before insertion. If it cannot be made accurate, do not
    add the entry.
-5. `ejemplo.palabra` and `ejemploSinonimo.palabra` must appear verbatim
+6. `ejemplo.palabra` and `ejemploSinonimo.palabra` must appear verbatim
    inside `ejemplo.texto` and `ejemploSinonimo.texto` (site
    highlighting depends on it).
-6. Check the other language's dictionary for a clear counterpart. If it
+7. Check the other language's dictionary for a clear counterpart. If it
    exists, link both entries by id with `traduccion`, adding the reciprocal
    link to the existing entry if needed. Add a counterpart entry only if it
    independently qualifies as difficult in that language.
-7. Source a pictogram via `node scripts/search-pictogram.js` (ARASAAC
-   or OpenSymbols; respect the license noted by the script).
-8. Run `node scripts/build-dictionary-data.js` (it regenerates the
+8. Search OpenSymbols first with `node scripts/search-pictogram.js` and
+   configured credentials (`OPENSYMBOLS_SECRET` or `OPENSYMBOLS_TOKEN`).
+   Use ARASAAC only if OpenSymbols has no suitable image or is unavailable;
+   follow the license and update the credits when needed.
+9. Run `node scripts/build-dictionary-data.js` (it regenerates the
    index and detail files the browser actually loads), bump `VERSION`
    in `sw.js`, then run `node scripts/check.js` to verify everything
    resolves and nothing generated is stale.
