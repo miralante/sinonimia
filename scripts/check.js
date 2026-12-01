@@ -522,6 +522,11 @@ const FORBIDDEN_TERMS = [
   { term: "menor de edad", match: "substring" },
   { term: "menores de edad", match: "substring" },
   { term: "personas menores", match: "substring" },
+  { term: "different abilities", match: "substring" },
+  { term: "menor que", match: "substring" },
+  { term: "menores que", match: "substring" },
+  { term: "paciente", match: "word" },
+  { term: "patient", match: "word" },
   { term: "minor", match: "word" }, // minor / minors
   { term: "underage", match: "word" },
   { term: "children", match: "word" },
