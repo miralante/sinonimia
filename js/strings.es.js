@@ -9,7 +9,7 @@ window.App.i18n.register({
       "appName": "Sinonimia"
     },
     "moreGoal": "A por más",
-    "starEarned": "¡Has conseguido una nueva estrella!",
+    "starEarned": "¡Has ganado una estrella!",
     "starsReached": "Ya tienes {n} estrellas",
     "starsGoal": "A por las {n} estrellas"
   },
