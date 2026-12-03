@@ -1,6 +1,6 @@
 /* Sinonimia feedback: the closing celebration (achievement screen) for the sentence star.
    The celebrate block below is copied from apptonomia/scripts/suite/celebrate.js by
-   apptonomia/scripts/sync-answer-round.js. Never edit that block by hand.
+   apptonomia/scripts/suite/sync-answer-round.js. Never edit that block by hand.
    The hooks are this app's own, outside the block. */
 (function () {
   window.App = window.App || {};
@@ -27,7 +27,7 @@
      Apptonomia achievement screen ("logros"). ONE definition for every suite app.
      Canonical source: apptonomia/scripts/suite/celebrate.js. The block between the
      begin/end markers is copied byte for byte into assets/js/feedback.js of each app
-     (and into the new-app template) by apptonomia/scripts/sync-answer-round.js.
+     (and into the new-app template) by apptonomia/scripts/suite/sync-answer-round.js.
      Never edit a copy by hand.
 
      The achievement is a state of the page, not a layer over it: it takes the place
