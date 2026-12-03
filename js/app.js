@@ -128,7 +128,7 @@
   }
 
   // Cross-language links ("see it in English") are resolved when the dictionary
-  // data is generated (scripts/build-dictionary-data.js: explicit `traduccion`
+  // data is generated (scripts/build/build-dictionary-data.js: explicit `traduccion`
   // first, shared-pictogram fallback second) and arrive with the entry's detail
   // as `entry.translations`, so the other language never has to be loaded just
   // to draw them.

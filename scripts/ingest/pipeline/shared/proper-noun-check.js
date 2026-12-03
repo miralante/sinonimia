@@ -19,7 +19,7 @@
  * print a visible warning in that case so the gap is never silent.
  *
  * Both languages' Kaikki caches live in the same scripts/download/,
- * shared with the tracked scripts/corpus-candidates.js — there used to
+ * shared with the tracked scripts/content/corpus-candidates.js — there used to
  * be a second, ingest-only scripts/ingest/download/ that the EN cache
  * lived under instead (a real bug, fixed 2026-09-04, lived here: both
  * languages pointed at scripts/download/ while kaikki-en-extract.jsonl.gz

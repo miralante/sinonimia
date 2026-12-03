@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /*
  * Sinonimia's check script. No dependencies (plain Node), so anyone can run
- * it without installing anything: node scripts/check.js
+ * it without installing anything: node scripts/checks/check.js
  *
  * Checks what an editor can't: that every example sentence really contains
  * the word it claims to contain, that no pictogram is missing, that
@@ -29,7 +29,7 @@ const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
 
-const ROOT = path.join(__dirname, "..");
+const ROOT = path.join(__dirname, '..', '..');
 const jsDir = path.join(ROOT, "js");
 let errorCount = 0;
 
@@ -53,7 +53,7 @@ function normalize(text) {
     .trim();
 }
 
-require("./checks/source-files.js").run({ ROOT: ROOT, fail: fail, ok: ok });
+require("./source-files.js").run({ ROOT: ROOT, fail: fail, ok: ok });
 
 // --- 3. Load the dictionaries and the interface texts without a browser ---
 function loadAsGlobal(relativePath, pattern, replacement) {
@@ -126,7 +126,7 @@ function manifestDataFiles() {
 }
 
 const dictionaryFiles = manifestDataFiles();
-const dictionaryBuilder = require("./build-dictionary-data.js");
+const dictionaryBuilder = require("../build/build-dictionary-data.js");
 // Loading thousands of small shards with one eval per file is very slow on
 // Windows. They are generated assignment/IIFE fragments, so evaluate them as
 // one script while keeping a source marker between files for useful errors.
@@ -393,7 +393,7 @@ Object.keys(global.SINONIMIA_DICTIONARY_SHARDS || {}).forEach(function (language
     if (shard.src !== expectedSrc) {
       fail(
         "js/dictionary-manifest.js: " + shard.file + " uses \"" + shard.src +
-        "\" but the file hash requires \"" + expectedSrc + "\" — run: node scripts/build-dictionary-data.js"
+        "\" but the file hash requires \"" + expectedSrc + "\" — run: node scripts/build/build-dictionary-data.js"
       );
     }
   });
@@ -403,9 +403,9 @@ ok("dictionary source manifest and cache-busting checked (" + dictionaryFiles.le
 // --- 6d. Generated runtime dictionary (index + detail chunks) ---
 // The browser and the service worker only ever load js/dict.* and
 // js/dictionary-data.js. They are derived from the source shards by
-// scripts/build-dictionary-data.js, so this check regenerates them in memory
+// scripts/build/build-dictionary-data.js, so this check regenerates them in memory
 // and fails on ANY difference: a stale file, a missing file, a leftover file
-// or a hand edit. Fix: node scripts/build-dictionary-data.js. Rebuilding the
+// or a hand edit. Fix: node scripts/build/build-dictionary-data.js. Rebuilding the
 // full production dataset uses several GB of memory, so skip this independent
 // derived-file check when earlier source checks already failed; those errors
 // are the actionable cause and are reported below.
@@ -420,7 +420,7 @@ if (errorCount > 0) {
     productionDictionaries = dictionaryBuilder.loadProductionDictionaries();
     built = dictionaryBuilder.build(productionDictionaries);
   } catch (e) {
-    fail("scripts/build-dictionary-data.js: " + e.message);
+    fail("scripts/build/build-dictionary-data.js: " + e.message);
     return;
   }
 
@@ -430,23 +430,23 @@ if (errorCount > 0) {
     expectedFiles.add(file.path);
     const target = path.join(ROOT, file.path);
     if (!fs.existsSync(target)) {
-      fail(file.path + ": missing — run: node scripts/build-dictionary-data.js");
+      fail(file.path + ": missing — run: node scripts/build/build-dictionary-data.js");
       stale++;
     } else if (fs.readFileSync(target, "utf8") !== file.content) {
-      fail(file.path + ": out of date — run: node scripts/build-dictionary-data.js");
+      fail(file.path + ": out of date — run: node scripts/build/build-dictionary-data.js");
       stale++;
     }
   });
   fs.readdirSync(jsDir).filter(function (f) { return /^dict\..+\.js$/.test(f); }).forEach(function (f) {
     if (!expectedFiles.has("js/" + f)) {
-      fail("js/" + f + ": not produced by the dictionary build (stale) — run: node scripts/build-dictionary-data.js");
+      fail("js/" + f + ": not produced by the dictionary build (stale) — run: node scripts/build/build-dictionary-data.js");
       stale++;
     }
   });
 
   const manifestPath = path.join(ROOT, "js/dictionary-data.js");
   if (!fs.existsSync(manifestPath) || fs.readFileSync(manifestPath, "utf8") !== built.manifestSource) {
-    fail("js/dictionary-data.js: out of date — run: node scripts/build-dictionary-data.js");
+    fail("js/dictionary-data.js: out of date — run: node scripts/build/build-dictionary-data.js");
     stale++;
   }
 
@@ -483,7 +483,7 @@ if (errorCount > 0) {
     });
   });
   if (chunkMismatch) {
-    fail("js/dictionary-loader.js chunkOf disagrees with scripts/build-dictionary-data.js for " + chunkMismatch + " id(s)");
+    fail("js/dictionary-loader.js chunkOf disagrees with scripts/build/build-dictionary-data.js for " + chunkMismatch + " id(s)");
   }
 
   if (stale === 0 && chunkMismatch === 0) {
@@ -571,7 +571,7 @@ const aboutTargets = fs.existsSync(aboutDir)
 });
 ok("index.html, js/i18n.js, and about/*.html do not mention disability, occupational therapy, or minors");
 
-require("./checks/project-policies.js").run({ ROOT: ROOT, fail: fail, ok: ok });
+require("./project-policies.js").run({ ROOT: ROOT, fail: fail, ok: ok });
 
 // --- Result ---
 console.log("");

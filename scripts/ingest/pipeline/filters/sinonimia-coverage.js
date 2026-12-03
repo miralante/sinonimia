@@ -8,7 +8,7 @@
  * could collide with existing content, not just as a headword: a
  * dictionary entry's `sinonimos[]`, and the highlighted word inside
  * `ejemplo.palabra` / `ejemploSinonimo.palabra`, are just as real a
- * duplicate as `palabra` itself (see scripts/check.js's own substring
+ * duplicate as `palabra` itself (see scripts/checks/check.js's own substring
  * checks on those same fields, and doc/es/guia-crear-elementos.md §3.2
  * criterion 5).
  *

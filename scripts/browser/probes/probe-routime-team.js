@@ -13,9 +13,9 @@
 const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
-const { chromium } = require(path.join(__dirname, '..', '..', 'node_modules', 'playwright'));
+const { chromium } = require(path.join(__dirname, '..', '..', '..', 'node_modules', 'playwright'));
 
-const ROOT = path.resolve(__dirname, '..', '..', '..', 'routime');
+const ROOT = path.resolve(__dirname, '..', '..', '..', '..', 'routime');
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json' };
 
 const server = http.createServer((req, res) => {

@@ -27,7 +27,7 @@ const path = require('path');
 
 const SUITE = path.resolve(__dirname, '..', '..', '..');
 const SMOKES = ['calculia', 'ludia', 'memofun', 'okeymoney', 'routime', 'sinonimia'].map(
-  (p) => `${p}/scripts/ui-smoke.js`
+  (p) => `${p}/scripts/browser/ui-smoke.js`
 );
 
 // El clic en "auto" y su aserción, en cualquiera de los seis.

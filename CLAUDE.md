@@ -100,11 +100,36 @@ disability, but **nothing user-facing may say so** — not in
 language. That framing only belongs in maintainer-facing docs
 (`doc/*/SPEC.md`, this file, `CONTRIBUTING.md` /
 `CONTRIBUTING.es.md`, `README.md` / `README.es.md`).
-`scripts/check.js` enforces this with a blocklist scan over
+`scripts/checks/check.js` enforces this with a blocklist scan over
 `index.html` and `js/i18n.js` — it does not scan `js/data.*.js`, since
 a dictionary entry about an actual disability-related bureaucratic
 term (e.g. a disability-certificate procedure) would be legitimate
 content, not a violation.
+
+## Scripts layout (suite-wide)
+
+Every app of the suite organises `scripts/` the same way, so a script that
+lives in one app can be found in the same place in the others:
+
+| Folder | What lives there |
+|---|---|
+| `scripts/browser/` | scripts that drive a real browser (Playwright/Chromium): the UI crawler, the SW-redirect gate, the offline smoke |
+| `scripts/build/` | generators that write into the app (head, llms.txt, dictionary data) |
+| `scripts/checks/` | gates and audits that run with plain Node, without a browser |
+| `scripts/content/` | content authoring tools (entries, pictograms, translations) |
+| `scripts/dev/` | local servers, git hooks and housekeeping |
+| `scripts/one-off/` | one-shot scripts, kept for the record |
+
+The npm script names are the contract (`npm run lint`, `npm run test:crawl`,
+`npm run test:sw`, `npm run test:sw-redirects`, `npm run test:offline`);
+the folder only says what kind of script it is. `scripts/ingest/` (the content
+pipeline), `scripts/download/` (caches) and `scripts/suite/` (the canonical
+kit in apptonomia) are app-specific.
+
+The canonical kit lives in `apptonomia/scripts/suite/` and is copied into the
+apps by `scripts/sync-suite-test-kit.js`, `scripts/sync-check-common.js` and
+`scripts/sync-suite-crawler.js`. Edit the canonical file and run the sync;
+never edit a copy by hand.
 
 #### Commands
 
@@ -118,7 +143,7 @@ HTML/CSS/JS.
 - **Validate everything** (this repo's only "test" step, and what CI
   runs on every PR via `.github/workflows/check.yml`):
   ```
-  node scripts/check.js
+  node scripts/checks/check.js
   ```
   It checks JS syntax, CSS brace balance, that every `ejemplo.palabra`
   / `ejemploSinonimo.palabra` is an exact (accent-insensitive)
@@ -135,7 +160,7 @@ HTML/CSS/JS.
 - **Planning new dictionary entries — don't read `js/data.<lang>.js`
   directly**: it's 1MB+/20,000+ lines per language, far too large to
   open wholesale just to check what a category already covers. Use
-  `node scripts/content-status.js --detalle --categoria <topic>
+  `node scripts/content/content-status.js --detalle --categoria <topic>
   --lang <es|en>` instead — scoped to the category+language you're
   about to work on, it lists every existing headword with its
   synonyms, definición and ejemplo, enough to avoid both duplicating
@@ -145,7 +170,7 @@ HTML/CSS/JS.
   for surgical fixes to one already-located entry, never for planning
   what to add next.
 - **Adding a pictogram for a new word**: search OpenSymbols first with
-  `node scripts/search-pictogram.js "<term>" <lang>`. Configure
+  `node scripts/content/search-pictogram.js "<term>" <lang>`. Configure
   `OPENSYMBOLS_SECRET` (or `OPENSYMBOLS_TOKEN`) so the script actually
   searches OpenSymbols; never commit either credential. Review the
   candidates and their licenses, and use ARASAAC only as the fallback
@@ -200,7 +225,7 @@ Run before any modification:
 ```bash
 git status --short
 git log --oneline -3
-node scripts/check.js
+node scripts/checks/check.js
 ```
 
 Keep uncommitted changes that are not yours (A.3 covers destructive
@@ -231,12 +256,12 @@ belongs to the in-flight work before adding new changes.
 
 #### A.2.3 Before finishing
 
-1. Always run `node scripts/check.js`.
+1. Always run `node scripts/checks/check.js`.
 2. Before pushing, run the CI checks that apply to the change, including
    `npm run lint:markup`, `npm run test:ingest-eol`, `npm run test:ui`,
    `npm run test:crawl`, `npm run test:sw`, `npm run test:sw-redirects`,
    `npm run test:offline`,
-   and `node scripts/check-version-bump.js`; do not push if a required
+   and `node scripts/checks/check-version-bump.js`; do not push if a required
    check fails. See [`CI-CD.md`](CI-CD.md) for the full gate list.
 3. Report only verifications you actually ran; flag remaining manual
    tests.
@@ -312,18 +337,18 @@ offline copy is precached per `VERSION`, so a file changed without a bump
 stays stale offline and the installed worker does not re-install.
 **Rule**: bump `VERSION` on every commit that
 touches any file in `FILES`, and add any new file to `FILES` at the
-same time. Run `node scripts/check-version-bump.js` to verify the
+same time. Run `node scripts/checks/check-version-bump.js` to verify the
 bump is consistent. Full contract: [`CI-CD.md`](CI-CD.md)
 § "Cache contract".
 
 The dictionary the browser loads is **generated** (`js/dict.*`,
 `js/dictionary-data.js`) from the `js/data.*.js` sources: after any
-change to a source shard run `node scripts/build-dictionary-data.js`
+change to a source shard run `node scripts/build/build-dictionary-data.js`
 (then bump `VERSION`; `check.js` fails on stale output). Those files
 live in a separate, hash-keyed `sinonimia-data` cache that a `VERSION`
 bump does not wipe, and are downloaded in full in the background for
 offline use — see [`doc/en/technical.md`](doc/en/technical.md)
-("Offline copy"). `node scripts/smoke-offline.js` verifies it.
+("Offline copy"). `node scripts/browser/smoke-offline.js` verifies it.
 
 ### B.1.1 File-shard contract (suite-wide)
 
@@ -368,7 +393,7 @@ across the Apptonomia suite.
 - **Self-test for "did I cover both languages?"**: search the new
   string or data shape in the `es` files, then the `en` files; if
   the `es` change has no `en` mirror (or vice versa), it is not
-  done. `scripts/check.js` enforces key parity of `t()` keys in
+  done. `scripts/checks/check.js` enforces key parity of `t()` keys in
   `js/i18n.js` (it fails if `js/app.js` calls a key missing from any
   `I18N` block) but does not enforce translation quality or
   dictionary-parity — proofread both.
@@ -407,10 +432,10 @@ This project follows the suite-wide GEO/AEO/LLMO layers defined in
 ↔ [`../apptonomia/doc/es/guia-de-cumplimiento.md` §7](../apptonomia/doc/es/guia-de-cumplimiento.md#7-geo-aeo-y-llmo-presencia-en-buscadores-answer-engines-y-llms)
 and summarised in [`../apptonomia/CLAUDE.md` §B.6](../apptonomia/CLAUDE.md#b6-geo-aeo-and-llmo-search--answer-engine--and-llm-visibility):
 
-- **GEO** — six `<meta name="DC.*">` rendered by `scripts/build-head.js`
+- **GEO** — six `<meta name="DC.*">` rendered by `scripts/build/build-head.js`
   from `app.config.json > dc*` (geography-agnostic, Dublin Core).
 - **AEO** — `FAQPage` JSON-LD injected into the existing `@graph` by
-  `scripts/build-head.js`, with 3–5 `{question, answer}` pairs sourced
+  `scripts/build/build-head.js`, with 3–5 `{question, answer}` pairs sourced
   from `app.config.json > faq[]`. No visible FAQ block on the landing.
 - **LLMO** — `/llms.txt` at the project root, linked from `<head>`
   via `<link rel="alternate" type="text/markdown">`, generated by
@@ -419,7 +444,7 @@ and summarised in [`../apptonomia/CLAUDE.md` §B.6](../apptonomia/CLAUDE.md#b6-g
   Applebot-Extended, PerplexityBot, anthropic-ai, cohere-ai, Claude-Web)
   in `robots.txt`.
 
-`scripts/check.js` enforces the four gates (Dublin Core count,
+`scripts/checks/check.js` enforces the four gates (Dublin Core count,
 `FAQPage` node, `llms.txt` existence, AI-crawler UA list). The
 canonical source for the policy is the metaproject's guide §7.
 
@@ -428,6 +453,6 @@ canonical source for the policy is the metaproject's guide §7.
 Assets are served `Cache-Control: no-cache, must-revalidate` (see `_headers`), so
 HTML and static files carry no `?v=`. The only tokens left are the content hashes
 in the generated `js/dictionary-data.js` and `js/dictionary-manifest.js`. Never hand-edit
-them: run `node scripts/build-dictionary-data.js` after changing a dictionary shard;
-`node scripts/check.js` fails when they are stale.
+them: run `node scripts/build/build-dictionary-data.js` after changing a dictionary shard;
+`node scripts/checks/check.js` fails when they are stale.
 

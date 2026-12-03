@@ -5,7 +5,7 @@
  * lectura-fácil text already written) and:
  *   - skips anything already covered (palabra or a synonym already exists)
  *   - validates ejemplo/ejemploSinonimo substring rule (same check as
- *     scripts/check.js) before touching any file
+ *     scripts/checks/check.js) before touching any file
  *   - slugifies an id, dedup-safe against existing ids
  *   - searches ARASAAC for a real pictogram (tries each pictogramTerms
  *     entry in order), downloads it into img/ if not already present
@@ -31,7 +31,7 @@
  *   3. node scripts/ingest/pipeline/batch/ingest-batch.js
  *      scripts/ingest/batches/batch_es_finanzas_1.js es
  *      # appends the finished entries to js/data.es.js
- *   4. node scripts/check.js
+ *   4. node scripts/checks/check.js
  *      # re-runs the full validator over the merged data
  */
 const fs = require("fs");

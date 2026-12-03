@@ -1,5 +1,5 @@
 // Inject `traduccion: { en: "..." }` (or array literal) into every entry
-// in js/data.es.js that appears in scripts/.mapping.js. Uses regex over
+// in js/data.es.js that appears in scripts/content/.mapping.js. Uses regex over
 // the file's text — robust because each entry block always ends with
 // `situacion: "<key>",` followed by `  },`. We insert the `traduccion`
 // field on a new line right after the `situacion` line, inside the same
@@ -26,9 +26,9 @@ function loadDictionaries() {
 function loadMap() {
   const ctx = {};
   vm.createContext(ctx);
-  const raw = fs.readFileSync("scripts/.mapping.js", "utf8");
+  const raw = fs.readFileSync("scripts/content/.mapping.js", "utf8");
   const cleaned = raw.replace(/if \(typeof module !== "undefined"\) module\.exports = TRADUCCIONES;\s*$/, "TRADUCCIONES;");
-  ctx.TRADUCCIONES = vm.runInContext(cleaned, ctx, { filename: "scripts/.mapping.js" });
+  ctx.TRADUCCIONES = vm.runInContext(cleaned, ctx, { filename: "scripts/content/.mapping.js" });
   return ctx.TRADUCCIONES;
 }
 

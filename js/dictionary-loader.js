@@ -2,7 +2,7 @@
  * Dictionary loader for static hosting (window.SinonimiaDictionary).
  *
  * The dictionary is split in two layers, both generated from js/data.*.js by
- * scripts/build-dictionary-data.js and listed in js/dictionary-data.js:
+ * scripts/build/build-dictionary-data.js and listed in js/dictionary-data.js:
  *
  * - INDEX shards (per language): one light row per entry — enough for the
  *   list, the search, the alphabet, the topic filters, the word of the day
@@ -45,7 +45,7 @@
     return states[language];
   }
 
-  // Same function as chunkOf in scripts/build-dictionary-data.js.
+  // Same function as chunkOf in scripts/build/build-dictionary-data.js.
   function chunkOf(id) {
     var h = 0x811c9dc5;
     for (var i = 0; i < id.length; i++) {

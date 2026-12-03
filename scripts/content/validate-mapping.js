@@ -1,4 +1,4 @@
-// Sanity-check TRADUCCIONES (scripts/.mapping.js) against the live data
+// Sanity-check TRADUCCIONES (scripts/content/.mapping.js) against the live data
 // files. Validates:
 //   - every ES id and EN id in the map exists in its data file
 //   - coverage: every ES entry is either auto-matched (unique-pictogram
@@ -22,9 +22,9 @@ for (const lang of ["es", "en"]) {
 }
 const ctx = loadInNewContext("", "validate-mapping");
 Object.assign(ctx, merged);
-const raw = fs.readFileSync("scripts/.mapping.js", "utf8");
+const raw = fs.readFileSync("scripts/content/.mapping.js", "utf8");
 const cleaned = raw.replace(/if \(typeof module !== "undefined"\) module\.exports = TRADUCCIONES;\s*$/, "TRADUCCIONES;");
-ctx.TRADUCCIONES = vm.runInContext(cleaned, ctx, { filename: "scripts/.mapping.js" });
+ctx.TRADUCCIONES = vm.runInContext(cleaned, ctx, { filename: "scripts/content/.mapping.js" });
 const map = ctx.TRADUCCIONES;
 
 const es = ctx.DICCIONARIOS.es;

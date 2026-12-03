@@ -12,7 +12,7 @@
    the visible text changed. */
 'use strict';
 const path = require('path');
-const { chromium } = require(path.join(__dirname, '..', '..', 'node_modules', 'playwright'));
+const { chromium } = require(path.join(__dirname, '..', '..', '..', 'node_modules', 'playwright'));
 
 const ORIGIN = process.env.SMOKE_BASE || 'http://127.0.0.1:4173';
 const PAGES = [

@@ -21,7 +21,7 @@ adding a word to the dictionary.
 **A. Domain corpus and *keyness*.** The main method for one specific category. Collect 15-30 real excerpts under `dev/corpus/` (sources in section 3) and run:
 
 ```sh
-node scripts/corpus-candidates.js dev/corpus/{categoria}-{idioma}.txt {idioma} 40
+node scripts/content/corpus-candidates.js dev/corpus/{categoria}-{idioma}.txt {idioma} 40
 ```
 
 It compares corpus frequency against general language and prioritizes domain-specific words. It has worked well with employment contracts, payslips, severance letters, utility bills, property deeds, land-registry extracts, and mortgages.
@@ -118,7 +118,7 @@ synsets are not imported into the dictionary.
 | [OpenSymbols](https://www.opensymbols.org/) | Preferred search source: it brings several symbol banks together. Results may have different licenses; check each image's bank, author, and license. |
 | [ARASAAC](https://arasaac.org/) | Pictogram bank and the search tool's alternative when OpenSymbols has no usable result. Attribution under CC BY-NC-SA is required. |
 
-The `node scripts/search-pictogram.js` tool queries OpenSymbols when
+The `node scripts/content/search-pictogram.js` tool queries OpenSymbols when
 available and uses ARASAAC as a fallback. The guide to creating entries
 explains how to choose and associate an image.
 

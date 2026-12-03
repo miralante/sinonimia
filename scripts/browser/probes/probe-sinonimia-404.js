@@ -12,9 +12,9 @@
 const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
-const { chromium } = require(path.join(__dirname, '..', '..', 'node_modules', 'playwright'));
+const { chromium } = require(path.join(__dirname, '..', '..', '..', 'node_modules', 'playwright'));
 
-const ROOT = path.resolve(__dirname, '..', '..', '..', 'sinonimia');
+const ROOT = path.resolve(__dirname, '..', '..', '..');
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.png': 'image/png', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2' };
 
 const server = http.createServer((req, res) => {

@@ -56,7 +56,7 @@ Cada entrada sigue el esquema definido en [`tecnico.md`](tecnico.md)
 - `categoria` (uno de los temas listados en
   [`actividades.md`](actividades.md) §1).
 - `pictograma` (referencia al pictograma; búscalo con
-  `node scripts/search-pictogram.js`).
+  `node scripts/content/search-pictogram.js`).
 
 Campos opcionales:
 
@@ -126,7 +126,7 @@ decisión editorial ni duplicar contenido:
    grandes archivos de datos:
 
    ```sh
-   node scripts/content-status.js --detalle --lang {idioma} | rg -i --fixed-strings "{palabra}"
+   node scripts/content/content-status.js --detalle --lang {idioma} | rg -i --fixed-strings "{palabra}"
    ```
 
    **Precaución:** comprueba tanto el campo como la palabra completa: la
@@ -142,7 +142,7 @@ decisión editorial ni duplicar contenido:
    ficha:
 
    ```sh
-   node scripts/content-status.js --detalle --categoria {categoria} --lang {idioma}
+   node scripts/content/content-status.js --detalle --categoria {categoria} --lang {idioma}
    ```
 
 No abras `js/data.{idioma}.js` directamente: son archivos muy grandes.
@@ -305,7 +305,7 @@ redirecciones de búsqueda. Consulta el flujo y el estado de la ingesta en
 ### 3.2 Cómo incorporar los pictogramas
 
 1. Busca el lema en [OpenSymbols](https://www.opensymbols.org/) con
-   `node scripts/search-pictogram.js "<lema>" <idioma>` y configura antes
+   `node scripts/content/search-pictogram.js "<lema>" <idioma>` y configura antes
    `OPENSYMBOLS_SECRET` o `OPENSYMBOLS_TOKEN` para que la búsqueda se haga allí.
    No guardes estas credenciales en el repositorio. Si no encuentras una
    imagen adecuada, prueba un sinónimo o una descripción breve; usa ARASAAC
@@ -391,7 +391,7 @@ de línea a pelo.
 
 Con la palabra ya elegida, redacta la entrada con las reglas de
 lectura fácil de `SPEC.md` y añádela editando `js/data.<lang>.js` (y
-**solo** ese fichero). El validador (`scripts/check.js`) recorre
+**solo** ese fichero). El validador (`scripts/checks/check.js`) recorre
 todos los idiomas en una sola pasada y rechaza:
 
 - Una entrada que no encaja con el esquema.
@@ -403,9 +403,9 @@ todos los idiomas en una sola pasada y rechaza:
 Antes de abrir el PR:
 
 ```sh
-node scripts/search-pictogram.js <palabra> <idioma>
-node scripts/content-status.js --detalle --categoria <categoria> --lang <lang>
-node scripts/check.js
+node scripts/content/search-pictogram.js <palabra> <idioma>
+node scripts/content/content-status.js --detalle --categoria <categoria> --lang <lang>
+node scripts/checks/check.js
 ```
 
 ## 6. Lista de comprobación antes de abrir un PR
@@ -420,12 +420,12 @@ node scripts/check.js
 - [ ] Frase de ejemplo que usa la palabra en un contexto real y
       concreto.
 - [ ] Pictograma localizado e inspeccionado
-      (`node scripts/search-pictogram.js`).
+      (`node scripts/content/search-pictogram.js`).
 - [ ] Sin duplicado de una entrada existente en el mismo idioma y
       tema.
 - [ ] Voz equivalente del otro idioma comprobada; cuando existe, ambas
       entradas incluyen el enlace `traduccion` correspondiente.
-- [ ] `node scripts/check.js` pasa.
+- [ ] `node scripts/checks/check.js` pasa.
 
 ## 7. Ver también
 

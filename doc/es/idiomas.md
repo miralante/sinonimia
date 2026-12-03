@@ -68,7 +68,7 @@ Lo que esta política **no** es:
   (`…-aprendidas-<lang>`, `…-juego-aciertos-<lang>`,
   `…-mis-frases-<lang>`), así que un idioma nuevo empieza en limpio y
   nunca colisiona con otro.
-- `scripts/check.js` recorre **todos** los idiomas en una sola
+- `scripts/checks/check.js` recorre **todos** los idiomas en una sola
   pasada: añadir un idioma extiende las mismas comprobaciones
   automáticamente.
 
@@ -80,7 +80,7 @@ cambia.
 
 ## 3. Ficheros que sí hay que tocar al añadir un idioma
 
-El orden importa — el validador (`scripts/check.js`) es la última
+El orden importa — el validador (`scripts/checks/check.js`) es la última
 puerta, y falla si se salta cualquiera de estos pasos.
 
 ### 3.1 `js/i18n.js` — textos de la interfaz
@@ -111,7 +111,7 @@ tercero:
    `fa`), documenta aquí que `css/styles.css` necesita una regla
    `dir="rtl"` para `<html>` en ese idioma — es el único trozo de
    CSS que genuinamente varía por idioma, y el único que
-   `scripts/check.js` no coge automáticamente.
+   `scripts/checks/check.js` no coge automáticamente.
 
 ### 3.2 `js/data.<código>.js` — el diccionario
 
@@ -232,7 +232,7 @@ Al añadir un idioma:
    claves en `I18N.<código>` (se mantienen en dos sitios a
    propósito — `bootstrap-i18n.js` no puede cargar `js/i18n.js` desde
    `<head>` sin una dependencia circular, así que se reflejan a
-   mano). `scripts/check.js` no enforza este espejo (las cadenas
+   mano). `scripts/checks/check.js` no enforza este espejo (las cadenas
    son dinámicas), pero si divergen, el título y la meta-descripción
    parpadean entre las versiones pre-pintado y post-`app.js`.
 2. Añade el código nuevo al array `AVAILABLE` — si no,
@@ -263,14 +263,14 @@ tocar" es donde se ve la decisión de arquitectura:
 - **`css/styles.css`** — salvo por la matización RTL del paso 6 de
   3.1. El selector de idioma, las pastillas de tema, el buscador,
   los juegos y las reglas tipográficas son agnósticas al idioma.
-- **`scripts/check.js`** — recorre `Object.keys(I18N)` y
+- **`scripts/checks/check.js`** — recorre `Object.keys(I18N)` y
   `Object.keys(DICCIONARIOS)` automáticamente. Eso sí, **marca
   en rojo** un idioma nuevo que no satisfaga las comprobaciones
   existentes (toda entrada con id único, `situacion` válida,
   fichero de pictograma, ejemplos que contienen la palabra). Es
   esperable un CI rojo en el primer commit de un idioma nuevo;
   itera hasta que esté en verde.
-- **`scripts/content-status.js`** — cuenta palabras por
+- **`scripts/content/content-status.js`** — cuenta palabras por
   `situacion` por idioma. Un idioma nuevo parte de 0; el script
   sugerirá las nueve categorías por orden de necesidad.
 - **El CSP en `_headers`** — no tiene orígenes específicos por
@@ -392,7 +392,7 @@ No lo hagas si:
 
 Para quien acaba de decir "vamos a añadir catalán":
 
-1. `node scripts/content-status.js` — mira los conteos actuales
+1. `node scripts/content/content-status.js` — mira los conteos actuales
    por idioma y categoría.
 2. Crea `js/data.ca.js` con las primeras ~20 entradas en `ca`,
    siguiendo las reglas de lectura fácil de [`SPEC.md`](SPEC.md) →
@@ -416,14 +416,14 @@ Para quien acaba de decir "vamos a añadir catalán":
    `BOOTSTRAP_I18N` con `htmlLang`, `metaTitle` y
    `metaDescription` reflejando las mismas claves en `I18N.ca`, y
    añade `"ca"` al array `AVAILABLE`.
-9. Busca pictogramas: `node scripts/search-pictogram.js "<término>" ca`
+9. Busca pictogramas: `node scripts/content/search-pictogram.js "<término>" ca`
    para cada entrada nueva (cae solo a ARASAAC si OpenSymbols no
    tiene resultados en catalán).
 10. Añade campos `traduccion` en **ambas direcciones** entre las
     entradas nuevas y sus equivalentes en `es`/`en`.
-11. Ejecuta `node scripts/check.js` — arregla cualquier cosa en
+11. Ejecuta `node scripts/checks/check.js` — arregla cualquier cosa en
     rojo.
-12. Ejecuta `node scripts/content-status.js --detalle` —
+12. Ejecuta `node scripts/content/content-status.js --detalle` —
     confirma que los conteos por categoría ya no están por debajo
     de 8 para `ca` en las categorías que rellenaste.
 13. Actualiza la sección "Probarlo" de `README.md` /

@@ -87,7 +87,7 @@ Secciones a desarrollar según crezca el proyecto:
 
 Esta sección es el **hueco para el inventario de entradas por
 categoría**. Para ver la lista real de entradas de una categoría,
-usa `node scripts/content-status.js --detalle --categoria <tema>
+usa `node scripts/content/content-status.js --detalle --categoria <tema>
 --lang <es|en>` (ver [`guia-rapida.md`](guia-rapida.md)) — ese
 script lista cada término con sus sinónimos, definición y ejemplo,
 acotado a una categoría + idioma. Reserva la lectura directa de
@@ -127,12 +127,12 @@ capa de localización `js/i18n.js`. Ver
 - **Ninguna mención clínica o de discapacidad en ninguna
   superficie visible para el usuario** (ver [`SPEC.md`](SPEC.md)
   § "Regla obligatoria: cero menciones en el producto visible").
-  `scripts/check.js` lo aplica sobre `index.html` y `js/i18n.js`
+  `scripts/checks/check.js` lo aplica sobre `index.html` y `js/i18n.js`
   con un escaneo de lista negra.
 - **Las entradas del diccionario que nombran un concepto clínico
   por su nombre real sí están permitidas** (p. ej. una entrada
   sobre un procedimiento de certificado de discapacidad): eso es
-  contenido, no etiquetado de audiencia. `scripts/check.js` **no**
+  contenido, no etiquetado de audiencia. `scripts/checks/check.js` **no**
   escanea `js/data.<lang>.js` por este motivo.
 - **Contenido en español primero** (`es` es la fuente de verdad;
   ver [`I18N.md`](I18N.md)).

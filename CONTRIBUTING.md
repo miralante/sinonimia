@@ -100,7 +100,7 @@ for the maintainer's pipeline.
    easy-read rules, the multi-language architecture, and the
    non-negotiable product constraints.
 2. Search the entire dictionary for that language with
-   `node scripts/content-status.js --detalle --lang <es|en> | rg -i --fixed-strings "<word>"`.
+   `node scripts/content/content-status.js --detalle --lang <es|en> | rg -i --fixed-strings "<word>"`.
    **Check both headwords and synonym lists**: the word may be recorded in
    either place, so do not assume it is missing because it is not a headword.
    **Caution:** the report also contains definitions and examples, and a text
@@ -108,7 +108,7 @@ for the maintainer's pipeline.
    the complete word and appears as a headword or synonym; review its meaning.
    A word found only as a synonym still does not have its own entry.
 3. Review possible overlaps with entries in the relevant category by running
-   `node scripts/content-status.js --detalle --categoria <topic> --lang <es|en>`.
+   `node scripts/content/content-status.js --detalle --categoria <topic> --lang <es|en>`.
    Also review the families suggested by
    `node scripts/ingest/pipeline/audit-lexical-families.js <es|en>
    --word <headword> --out <path.json>`. If the candidate shares a root with an existing
@@ -140,13 +140,13 @@ for the maintainer's pipeline.
    exists, link both entries by id with `traduccion`, adding the reciprocal
    link to the existing entry if needed. Add a counterpart entry only if it
    independently qualifies as difficult in that language.
-8. Search OpenSymbols first with `node scripts/search-pictogram.js` and
+8. Search OpenSymbols first with `node scripts/content/search-pictogram.js` and
    configured credentials (`OPENSYMBOLS_SECRET` or `OPENSYMBOLS_TOKEN`).
    Use ARASAAC only if OpenSymbols has no suitable image or is unavailable;
    follow the license and update the credits when needed.
-9. Run `node scripts/build-dictionary-data.js` (it regenerates the
+9. Run `node scripts/build/build-dictionary-data.js` (it regenerates the
    index and detail files the browser actually loads), bump `VERSION`
-   in `sw.js`, then run `node scripts/check.js` to verify everything
+   in `sw.js`, then run `node scripts/checks/check.js` to verify everything
    resolves and nothing generated is stale.
 
 ### New language
@@ -174,7 +174,7 @@ never is — open an issue first.
 
 ## ✅ Checklist before opening a PR
 
-- [ ] `node scripts/check.js` passes locally.
+- [ ] `node scripts/checks/check.js` passes locally.
 - [ ] If you added or changed words, **every supported locale** is
       still in lock-step (or you noted the gap explicitly).
 - [ ] Pictograms are credited (`footerCreditsHtml` in `js/i18n.js`

@@ -31,7 +31,7 @@ English (`word`, `definition`, `image`, `synonyms`, `searchAliases`, `example`,
 `exampleSynonym`, and route segment `word`; `situacion` was kept, see
 below) across `js/data.es.js`, `js/data.en.js`, `js/app.js`, and every
 tool under `scripts/ingest/pipeline/` that reads or writes those
-fields. `scripts/check.js`, `scripts/content-status.js`, and
+fields. `scripts/checks/check.js`, `scripts/content/content-status.js`, and
 `doc/*/SPEC.md` / `CONTRIBUTING.md` / `CONTRIBUTING.es.md` were updated
 to match. **Known consequence**: any previously-shared or indexed link
 using the old `#/<lang>/palabra/<id>` route shape no longer resolves —
@@ -67,7 +67,7 @@ details:
 
 Everything else — function names, local variables, parameters, and every
 comment in `js/app.js`, `js/i18n.js`, `js/data.*.js`, `css/styles.css`, and
-`scripts/check.js` — is English. That includes the `I18N` object's keys
+`scripts/checks/check.js` — is English. That includes the `I18N` object's keys
 in `js/i18n.js` (e.g. `heroLabel`, `searchPlaceholder`, `topic_tramites`):
 they are English identifiers like the rest of the code, referenced
 verbatim in `index.html`'s `data-i18n="..."` attributes and in
@@ -81,7 +81,7 @@ above, touch it everywhere it's used or not at all.
 Sinonimia is a static site: plain HTML, CSS, and vanilla JavaScript, no
 build step, no bundler, no framework, no runtime dependencies. It runs by
 opening `index.html` in a browser or serving the folder with any static
-file server. `scripts/check.js` (Node, zero dependencies) is the only
+file server. `scripts/checks/check.js` (Node, zero dependencies) is the only
 tooling in the repo, and it only runs at commit/CI time — it never runs in
 the browser.
 
@@ -95,10 +95,10 @@ js/dict.<lang>.idx.<n>.js  GENERATED light index shards (what the list/search/ga
 js/dict.<lang>.det.<kkk>.js GENERATED detail chunks (examples, alt text, translation links)
 js/dictionary-data.js    GENERATED runtime manifest of every dict.* file with its ?v= hash
 js/dictionary-loader.js  loader: SinonimiaDictionary.loadIndex / loadDetail
-scripts/build-dictionary-data.js  regenerates js/dict.* and js/dictionary-data.js
+scripts/build/build-dictionary-data.js  regenerates js/dict.* and js/dictionary-data.js
 js/app.js            the entire client app (router, rendering, state)
 img/<arasaac-id>.png pictograms
-scripts/check.js   the CI/local validation script
+scripts/checks/check.js   the CI/local validation script
 ```
 
 ## Hosting
@@ -142,7 +142,7 @@ not here — this doc only covers what affects the code.
   scripts/*.js` invoked locally/CI, not server endpoints.
 - **No env vars, no secrets at runtime.** The app makes no
   server-side calls; `OPENSYMBOLS_SECRET` (used by
-  `scripts/search-pictogram.js` to talk to OpenSymbols) is only
+  `scripts/content/search-pictogram.js` to talk to OpenSymbols) is only
   read from the developer's shell environment at content-edit time.
 - **Cache is content-addressed by path, not hash.** HTML is cached
   per the default (so users see updates on reload); dictionary shards,
@@ -154,7 +154,7 @@ not here — this doc only covers what affects the code.
   `404.html` loads no dictionary at all (it only needs the language list).
   The application never depends on a fixed number of data files. If an
   index shard would approach the host's per-file limit, lower
-  `INDEX_ROWS_PER_SHARD` in `scripts/build-dictionary-data.js`; do not put
+  `INDEX_ROWS_PER_SHARD` in `scripts/build/build-dictionary-data.js`; do not put
   the whole dictionary back into a single file.
 
 ## Browser support
@@ -229,7 +229,7 @@ In practice this means:
   also work for the keys iPadOS remaps (e.g. `Meta` for `Ctrl`,
   `Alt+Left` for `Back`).
 
-The CI validation (`scripts/check.js`) doesn't currently run any
+The CI validation (`scripts/checks/check.js`) doesn't currently run any
 browser tests — there's no headless Chrome / WebDriver in the repo
 and no CI budget for one. Before adding a browser-automation
 dependency, see the "no runtime dependencies" point above: every
@@ -270,8 +270,8 @@ itself — so the next person to touch it knows exactly what to do.
 - **Dictionary data layers.** The people-edited source stays in
   `js/data.<lang>[.<shard>].js` (listed, with hashes, in
   `js/dictionary-manifest.js`; the ingestion pipeline and
-  `scripts/content-status.js` read it). The browser never loads it.
-  **`scripts/build-dictionary-data.js`** derives from it, per language:
+  `scripts/content/content-status.js` read it). The browser never loads it.
+  **`scripts/build/build-dictionary-data.js`** derives from it, per language:
   *index shards* `js/dict.<lang>.idx.<n>.js` (rows of
   `[id, word, definition, synonyms, imageId, topic, searchAliases?]`) and *detail chunks*
   `js/dict.<lang>.det.<kkk>.js` (`[imageAlt, exampleWord, exampleText,
@@ -288,8 +288,8 @@ itself — so the next person to touch it knows exactly what to do.
   `image.alt`, `translations`). Adding a language or splitting an existing
   one changes source data and the generated files, not `js/app.js` or
   page-specific code. **After ANY change to a `js/data.*.js` file run
-  `node scripts/build-dictionary-data.js`, then bump `VERSION` in `sw.js`**
-  (`js/dictionary-data.js` is in `FILES`); `scripts/check.js` fails when the
+  `node scripts/build/build-dictionary-data.js`, then bump `VERSION` in `sw.js`**
+  (`js/dictionary-data.js` is in `FILES`); `scripts/checks/check.js` fails when the
   generated files are stale.
 - **Offline copy.** `sw.js` keeps two caches: the shell (`FILES`, tied to
   `VERSION`) and `sinonimia-data`, which holds the generated dictionary
@@ -311,7 +311,7 @@ itself — so the next person to touch it knows exactly what to do.
   `localStorage` (`sinonimia-offline-images`) and later visits only complete
   what is missing; the offer never appears under data-saver. Offline,
   anything not stored yet shows the `offlineMissing` message instead of
-  failing silently. `node scripts/smoke-offline.js` proves the whole flow in
+  failing silently. `node scripts/browser/smoke-offline.js` proves the whole flow in
   a real browser (cold load fetches only one index, network cut, reload,
   word, game and language switch all work, nothing re-downloaded).
   The full step-by-step for a new language — including the mirrored
@@ -453,7 +453,7 @@ across languages? Because ARASAAC has only one "money" pictogram, one
 "document" pictogram, one "pen" pictogram, etc., and the dictionary has
 many unrelated words that share each of those — so the unique-pictogram
 fallback can only resolve a fraction of the entries. `translation` is
-where the human editor disambiguates the rest. `scripts/check.js`
+where the human editor disambiguates the rest. `scripts/checks/check.js`
 checks the shape (object keyed by language code, values are strings or
 arrays of strings) and that every referenced id exists in the target
 language's dictionary.
@@ -473,7 +473,7 @@ use without ARASAAC's permission. Other banks have their own terms. Keep the
 bank, author, and license details for each selected image in the page footer
 (`footerCreditsHtml` in `js/strings.es.js` and `js/strings.en.js`).
 
-**Finding a pictogram**: run `node scripts/search-pictogram.js "<term>" es`.
+**Finding a pictogram**: run `node scripts/content/search-pictogram.js "<term>" es`.
 It tries **[OpenSymbols](https://www.opensymbols.org)** first — an
 aggregator that queries ARASAAC, Sclera, Mulberry, and other open-licensed
 banks behind one API, searchable directly in Spanish (`locale=es`) — using
@@ -482,7 +482,7 @@ https://www.opensymbols.org/api) read from the `OPENSYMBOLS_SECRET`
 environment variable. Never commit that secret.
 
 ```
-OPENSYMBOLS_SECRET=xxxx node scripts/search-pictogram.js "corregir un error" es
+OPENSYMBOLS_SECRET=xxxx node scripts/content/search-pictogram.js "corregir un error" es
 ```
 
 If you already have a short-lived access token (the JSON the secret
@@ -492,7 +492,7 @@ step and uses the token directly. Useful when the token was generated
 ahead of time by another tool:
 
 ```
-OPENSYMBOLS_TOKEN=temp::... node scripts/search-pictogram.js "corregir un error" es
+OPENSYMBOLS_TOKEN=temp::... node scripts/content/search-pictogram.js "corregir un error" es
 ```
 
 **The script automatically falls back to ARASAAC's own public API** (no
@@ -503,7 +503,7 @@ limit, service down), or OpenSymbols returns zero results for the term.
 That fallback is why the script also works with no setup at all:
 
 ```
-node scripts/search-pictogram.js "corregir un error" es
+node scripts/content/search-pictogram.js "corregir un error" es
 ```
 
 Either path only lists candidates (bank, license, author, image URL) for a
@@ -534,7 +534,7 @@ ingest pipeline happened to have on hand — that's how earlier batches
 ended up with entries pointing at a specific cathedral or a Christmas
 Yule log for a finance term, which is worse than an honestly generic
 icon. Assign the deliberate per-`situacion` default from
-[`scripts/category-pictogram-defaults.js`](../../scripts/category-pictogram-defaults.js)
+[`scripts/content/category-pictogram-defaults.js`](../../scripts/content/category-pictogram-defaults.js)
 instead:
 
 | `situacion` | pictogram id | keyword(s) |
@@ -575,7 +575,7 @@ earlier progress counts too. They are shown on `about-app/` ("About the
 app"), linked from the footer right before "Settings". They are never taken
 away; "Clear my data" erases them with the rest of the `sinonimia-` prefix.
 
-## Validation (`scripts/check.js`)
+## Validation (`scripts/checks/check.js`)
 
 Zero-dependency Node script, run locally and in CI
 (`.github/workflows/check.yml`) on every push/PR. It checks, in order:
@@ -587,7 +587,7 @@ a unique id, a valid `situacion`, an `imagen.id` with a matching file under
 `js/app.js` looks up with `getElementById` exists in `index.html`; that
 the source manifest lists every shard exactly once and each `?v=` value
 matches that shard's content hash; that the generated `js/dict.*` files and
-`js/dictionary-data.js` are exactly what `scripts/build-dictionary-data.js`
+`js/dictionary-data.js` are exactly what `scripts/build/build-dictionary-data.js`
 produces from the source (no stale, missing or hand-edited file) and that the
 loader and the builder pick the same detail chunk for every id; that
 any `traduccion` field on an entry is well-formed (object keyed by
@@ -598,7 +598,7 @@ disability/therapy-related terms (the user-facing product's non-negotiable
 rule from `SPEC.md` — `js/data.*.js` is deliberately exempt, since a
 disability-related bureaucratic term could be a legitimate future entry).
 
-## Growing the content (`scripts/content-status.js`)
+## Growing the content (`scripts/content/content-status.js`)
 
 A second zero-dependency script, separate from validation: it reports word
 counts per `situacion` category and per language, flags categories below
@@ -845,7 +845,7 @@ the **template**; deviations are called out where they apply.
 
 Each standalone folder ships its own `strings.es.js` /
 `strings.en.js`. They follow the **flat-key, IIFE-register**
-pattern; `scripts/check.js` extracts the dictionary via
+pattern; `scripts/checks/check.js` extracts the dictionary via
 `vm.createContext` with a stub `App.i18n.register` and enforces
 key parity between locales.
 
@@ -972,7 +972,7 @@ Two rules govern changes to `FILES`:
    because the `activate` handler only purges caches with a
    different name.
 
-`scripts/check-version-bump.js` enforces (2): it
+`scripts/checks/check-version-bump.js` enforces (2): it
 `git show HEAD:sw.js` to see what `VERSION` was at the last
 commit, compares against the current `VERSION`, and checks
 that `FILES` and the diff against HEAD agree. If they don't,
@@ -1001,7 +1001,7 @@ incomplete until **every** file in this list is updated:
    `DATA.templates.<locale>`, `DATA.numpadSteps.<locale>`).
 6. `sw.js`: add the new `strings.<locale>.js` files to
    `FILES` and bump `VERSION`.
-7. `scripts/check.js`: the parity check works in N locales
+7. `scripts/checks/check.js`: the parity check works in N locales
    with no code change (it picks up every
    `strings.<locale>.js` pair via `fs.readdirSync`); confirm
    the script still passes after the locale is added.
@@ -1056,8 +1056,8 @@ Run this on every PR that touches any of the surface files
 (`*.html`, `*.js`, `*.css`, `sw.js`, `manifest.json`, `data.js`):
 
 ```bash
-node scripts/check.js           # must report OK (N checks, no failures)
-node scripts/check-version-bump.js   # must pass
+node scripts/checks/check.js           # must report OK (N checks, no failures)
+node scripts/checks/check-version-bump.js   # must pass
 ```
 
 Then open the affected pages in a browser at

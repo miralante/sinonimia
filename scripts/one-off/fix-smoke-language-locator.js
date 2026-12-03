@@ -23,7 +23,7 @@ const path = require('path');
 
 const SUITE = path.resolve(__dirname, '..', '..', '..');
 const FILES = ['calculia', 'ludia', 'memofun', 'okeymoney', 'routime'].map((p) =>
-  path.join(SUITE, p, 'scripts', 'ui-smoke.js')
+  path.join(SUITE, p, 'scripts', 'browser', 'ui-smoke.js')
 );
 
 // --- A: dentro de languageLocator(), abrir el cajón si está cerrado -----

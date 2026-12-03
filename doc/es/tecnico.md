@@ -23,7 +23,7 @@ deliberadas en español — pasaron a inglés (`word`, `definition`,
 `word`; `situacion` se mantuvo, ver más abajo) en `js/data.es.js`,
 `js/data.en.js`, `js/app.js` y todas las herramientas de
 `scripts/ingest/pipeline/` que leen o escriben esos campos.
-`scripts/check.js`, `scripts/content-status.js` y la documentación se
+`scripts/checks/check.js`, `scripts/content/content-status.js` y la documentación se
 actualizaron para coincidir. **Consecuencia conocida**: cualquier enlace
 compartido o indexado antes con la ruta antigua `#/<idioma>/palabra/<id>`
 ya no funciona — no hay redirección de compatibilidad. Si esto importa
@@ -70,11 +70,11 @@ js/dict.<idioma>.idx.<n>.js  ÍNDICE ligero GENERADO (lo que necesitan lista, b�
 js/dict.<idioma>.det.<kkk>.js fragmentos de DETALLE GENERADOS (ejemplos, alt, enlaces de traducción)
 js/dictionary-data.js    manifiesto de ejecución GENERADO con el ?v= de cada dict.*
 js/dictionary-loader.js  cargador: SinonimiaDictionary.loadIndex / loadDetail
-scripts/build-dictionary-data.js  regenera js/dict.* y js/dictionary-data.js
+scripts/build/build-dictionary-data.js  regenera js/dict.* y js/dictionary-data.js
 js/app.js           router, renderizado y estado de la aplicación
 js/bootstrap-i18n.js textos mínimos para evitar flash de idioma
 img/<id>.png        pictogramas servidos localmente
-scripts/check.js  validación local y de CI
+scripts/checks/check.js  validación local y de CI
 ```
 
 El orden de carga de los archivos de datos debe preceder a `js/app.js`. No hay
@@ -105,7 +105,7 @@ ligero del idioma activo; las frases de ejemplo de una palabra llegan en un
 fragmento pequeño de detalle al abrirla o jugarla, y `404.html` no carga
 ningún diccionario. Si un shard del índice se acercara al límite por fichero
 del proveedor, se baja `INDEX_ROWS_PER_SHARD` en
-`scripts/build-dictionary-data.js`; no se vuelve a concentrar todo en un
+`scripts/build/build-dictionary-data.js`; no se vuelve a concentrar todo en un
 único archivo.
 
 ### 3.3 Service worker (`sw.js`)
@@ -145,12 +145,12 @@ completo solo se descarga **si la persona acepta** el ofrecimiento del pie
 `localStorage` (`sinonimia-offline-images`) y las visitas siguientes solo
 completan lo que falte; con ahorro de datos no se ofrece. Sin
 conexión, lo que aún no está guardado muestra el mensaje `offlineMissing`.
-`node scripts/smoke-offline.js` prueba el flujo completo en un navegador real.
+`node scripts/browser/smoke-offline.js` prueba el flujo completo en un navegador real.
 
-**Verificación local antes de pushear.** `scripts/check-version-bump.js`
+**Verificación local antes de pushear.** `scripts/checks/check-version-bump.js`
 falla el commit/push si un archivo listado en `FILES` cambió sin que
 `VERSION` también se haya bumpeado en el mismo diff — corre
-`node scripts/check-version-bump.js` antes de cada push que toque
+`node scripts/checks/check-version-bump.js` antes de cada push que toque
 alguno de esos archivos.
 
 Ver [`CI-CD.md`](../../CI-CD.md) §"Cache contract" para el
@@ -324,16 +324,16 @@ distintos.
   clave cruda, y sustituye marcadores `{nombre}`.
 - Capas de datos del diccionario. La fuente sigue en
   `js/data.<idioma>[.<shard>].js` (listada en `js/dictionary-manifest.js`;
-  la leen la ingesta y `scripts/content-status.js`), pero el navegador no la
-  carga. `scripts/build-dictionary-data.js` genera por idioma un índice
+  la leen la ingesta y `scripts/content/content-status.js`), pero el navegador no la
+  carga. `scripts/build/build-dictionary-data.js` genera por idioma un índice
   ligero (`js/dict.<idioma>.idx.<n>.js`, filas `[id, palabra, definición,
   sinónimos, idPictograma, tema]`) y fragmentos de detalle
   (`js/dict.<idioma>.det.<kkk>.js`: alt, frases de ejemplo y enlaces de
   traducción ya resueltos, en el fragmento `fnv1a(id) % 128`).
   `js/dictionary-loader.js` expone `SinonimiaDictionary.loadIndex(idioma)` y
   `loadDetail(idioma, entradas)`. **Tras cualquier cambio en un
-  `js/data.*.js` ejecuta `node scripts/build-dictionary-data.js` y sube
-  `VERSION` en `sw.js`**; `scripts/check.js` falla si lo generado está
+  `js/data.*.js` ejecuta `node scripts/build/build-dictionary-data.js` y sube
+  `VERSION` en `sw.js`**; `scripts/checks/check.js` falla si lo generado está
   desactualizado. Añadir un idioma o dividir un diccionario solo cambia los
   datos y lo generado, no `js/app.js` ni las páginas.
 - `js/app.js` es una IIFE que contiene router, renderizado, índices, juegos y
@@ -386,7 +386,7 @@ ARASAAC usa licencia CC BY-NC-SA y requiere atribución. Los créditos viven en
 Ejecutar:
 
 ```text
-node scripts/search-pictogram.js "<término>" <idioma>
+node scripts/content/search-pictogram.js "<término>" <idioma>
 ```
 
 El script intenta primero OpenSymbols cuando existe `OPENSYMBOLS_SECRET` y
@@ -403,7 +403,7 @@ añadir sus créditos en `footerCreditsHtml` en el mismo cambio.
 
 Antes de usar un respaldo, probar el término, sus sinónimos y sinónimos de la
 definición. Para palabras abstractas sin pictograma adecuado se usa el
-respaldo deliberado de `scripts/category-pictogram-defaults.js`:
+respaldo deliberado de `scripts/content/category-pictogram-defaults.js`:
 
 | `situacion` | id | concepto |
 |---|---:|---|
@@ -439,7 +439,7 @@ se quitan; "Borrar mis datos" los borra con el resto del prefijo `sinonimia-`.
 
 ## 10. Validación
 
-Ejecutar `node scripts/check.js` en local y en CI
+Ejecutar `node scripts/checks/check.js` en local y en CI
 (`.github/workflows/check.yml`). El script comprueba:
 
 1. Sintaxis de todos los JavaScript.
@@ -675,7 +675,7 @@ la **plantilla**; las desviaciones se indican donde apliquen.
 
 Cada carpeta standalone trae su propio par `strings.es.js` /
 `strings.en.js`. Siguen el patrón **clave plana,
-IIFE-register**; `scripts/check.js` extrae el diccionario vía
+IIFE-register**; `scripts/checks/check.js` extrae el diccionario vía
 `vm.createContext` con un stub `App.i18n.register` y verifica
 la paridad de claves entre locales.
 
@@ -806,7 +806,7 @@ Dos reglas gobiernan cambios en `FILES`:
    vieja para siempre, porque el handler `activate` solo
    purga caches con un nombre distinto.
 
-`scripts/check-version-bump.js` aplica (2): hace
+`scripts/checks/check-version-bump.js` aplica (2): hace
 `git show HEAD:sw.js` para ver qué `VERSION` había en el
 último commit, lo compara contra el `VERSION` actual, y
 verifica que `FILES` y el diff contra HEAD coincidan. Si no
@@ -838,7 +838,7 @@ esta lista estén actualizados:
    `DATA.templates.<locale>`, `DATA.numpadSteps.<locale>`).
 6. `sw.js`: añadir los nuevos `strings.<locale>.js` a
    `FILES` y bumpear `VERSION`.
-7. `scripts/check.js`: la verificación de paridad funciona
+7. `scripts/checks/check.js`: la verificación de paridad funciona
    en N locales sin cambios de código (los coge todos vía
    `fs.readdirSync`); confirmar que el script sigue pasando
    tras añadir el locale.
@@ -898,8 +898,8 @@ ficheros de superficie (`*.html`, `*.js`, `*.css`, `sw.js`,
 `manifest.json`, `data.js`):
 
 ```bash
-node scripts/check.js           # debe reportar OK (N checks, sin fallos)
-node scripts/check-version-bump.js   # debe pasar
+node scripts/checks/check.js           # debe reportar OK (N checks, sin fallos)
+node scripts/checks/check-version-bump.js   # debe pasar
 ```
 
 Después abrir las páginas afectadas en un navegador en

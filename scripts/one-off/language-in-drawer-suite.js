@@ -12,7 +12,7 @@
 
    1) `locale-picker-config.js`: una línea, `languageInDrawer: true`.
 
-   2) `scripts/ui-smoke.js`: su bloque afirmaba explícitamente lo contrario
+   2) `scripts/browser/ui-smoke.js`: su bloque afirmaba explícitamente lo contrario
       —"El selector de idioma no debe vivir dentro del cajón de ajustes"—
       y que el ⚙️ es hermano inmediato del desplegable. Se reescribe para
       comprobar lo nuevo: abrir el ⚙️, cambiar el idioma desde dentro, y que
@@ -123,7 +123,7 @@ for (const p of PROJECTS) {
   if (cfg.indexOf(CONFIG_ANCHOR) === -1) throw new Error(p.name + ': el config no tiene «' + CONFIG_ANCHOR + '»');
   if (cfg.indexOf('languageInDrawer') !== -1) throw new Error(p.name + ': el config ya trae languageInDrawer');
 
-  const smokeFile = path.join(projDir, 'scripts', 'ui-smoke.js');
+  const smokeFile = path.join(projDir, 'scripts', 'browser', 'ui-smoke.js');
   const smoke = fs.readFileSync(smokeFile, 'utf8');
   const startAt = smoke.indexOf(SMOKE_START);
   if (startAt === -1) throw new Error(p.name + ': ui-smoke.js no tiene el bloque del modelo de cabecera');

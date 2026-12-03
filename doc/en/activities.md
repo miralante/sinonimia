@@ -39,7 +39,7 @@ The dictionary is organised by topic to make browsing easier:
 | **Educación y trabajo** | School, training, employment, contracts. |
 
 The exact categories and the per-topic word counts can be inspected
-with `node scripts/content-status.js` (see
+with `node scripts/content/content-status.js` (see
 [`creating-elements-guide.md`](creating-elements-guide.md) §3).
 
 ---
@@ -87,13 +87,13 @@ This is the support role's task. The short version:
    target language** (see [`SPEC.md`](SPEC.md) "Process for
    expanding content").
 2. Verify the word is not already covered with a similar definition
-   (`node scripts/content-status.js --detalle`).
+   (`node scripts/content/content-status.js --detalle`).
 3. Write the entry following the easy-read rules in
    [`SPEC.md`](SPEC.md).
 4. Find and inspect a pictogram
-   (`node scripts/search-pictogram.js`).
+   (`node scripts/content/search-pictogram.js`).
 5. Validate before opening the PR:
-   `node scripts/check.js`.
+   `node scripts/checks/check.js`.
 
 Sources and methods for finding words are in
 [`sources-guide.md`](sources-guide.md); editorial criteria and the

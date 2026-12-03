@@ -11,7 +11,7 @@
    https://*.apptonomia.uk en vez del árbol de trabajo. */
 'use strict';
 const path = require('path');
-const { chromium } = require(path.join(__dirname, '..', '..', 'node_modules', 'playwright'));
+const { chromium } = require(path.join(__dirname, '..', '..', '..', 'node_modules', 'playwright'));
 
 const SITES = process.argv.slice(2).length
   ? process.argv.slice(2)

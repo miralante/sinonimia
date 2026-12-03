@@ -55,7 +55,7 @@ model". Minimum required fields:
 - `categoria` (one of the topics listed in
   [`activities.md`](activities.md) §1).
 - `pictograma` (a pictogram reference; find it with
-  `node scripts/search-pictogram.js`).
+  `node scripts/content/search-pictogram.js`).
 
 Optional fields:
 
@@ -106,8 +106,8 @@ To avoid duplicating a word, a synonym, or an example scenario, check
 what already exists in the category you're targeting first:
 
 ```sh
-node scripts/content-status.js
-node scripts/content-status.js --detalle --categoria {categoria} --lang {idioma}
+node scripts/content/content-status.js
+node scripts/content/content-status.js --detalle --categoria {categoria} --lang {idioma}
 ```
 
 Do not open `js/data.{idioma}.js` directly; the files are very large.
@@ -117,7 +117,7 @@ detailed report shows headwords, synonyms, definitions, and examples, so search
 both fields without opening the large data files:
 
 ```sh
-node scripts/content-status.js --detalle --lang {language} | rg -i --fixed-strings "{word}"
+node scripts/content/content-status.js --detalle --lang {language} | rg -i --fixed-strings "{word}"
 ```
 
 Check both the field and the complete word form: the search may find it inside
@@ -273,7 +273,7 @@ redirects. See the workflow and ingestion status in
 ### 3.2 How to add pictograms
 
 1. Search the headword in [OpenSymbols](https://www.opensymbols.org/) with
-   `node scripts/search-pictogram.js "<headword>" <language>`. If no suitable
+   `node scripts/content/search-pictogram.js "<headword>" <language>`. If no suitable
    image appears, try a synonym or a short description; the search also checks
    ARASAAC as a fallback.
 2. Choose an image that matches the entry's sense. Reuse another entry's
@@ -355,7 +355,7 @@ search.
 
 With the word chosen, write the entry using SPEC.md's easy-read
 rules and add it by editing `js/data.<lang>.js` (and **only** that
-file). The validator (`scripts/check.js`) runs over every language in
+file). The validator (`scripts/checks/check.js`) runs over every language in
 a single pass and will reject:
 
 - An entry that doesn't match the schema.
@@ -367,9 +367,9 @@ a single pass and will reject:
 Before opening the PR:
 
 ```sh
-node scripts/search-pictogram.js <word> <language>
-node scripts/content-status.js --detalle --categoria <categoria> --lang <lang>
-node scripts/check.js
+node scripts/content/search-pictogram.js <word> <language>
+node scripts/content/content-status.js --detalle --categoria <categoria> --lang <lang>
+node scripts/checks/check.js
 ```
 
 ## 6. Compliance checklist before opening a PR
@@ -383,12 +383,12 @@ node scripts/check.js
 - [ ] Example sentence uses the word in a concrete, real-life
       context.
 - [ ] Pictogram found and inspected
-      (`node scripts/search-pictogram.js`).
+      (`node scripts/content/search-pictogram.js`).
 - [ ] No duplicate of an existing entry in the same language and
       topic.
 - [ ] Equivalent in the other language checked; when it exists, both
       entries have the corresponding `traduccion` link.
-- [ ] `node scripts/check.js` passes.
+- [ ] `node scripts/checks/check.js` passes.
 
 ## 7. See also
 

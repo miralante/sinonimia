@@ -107,7 +107,7 @@ pipeline del maintainer.
    lectura fácil, la arquitectura multi-idioma y las restricciones
    innegociables de producto.
 2. Busca la palabra en todo el diccionario del idioma con
-   `node scripts/content-status.js --detalle --lang <es|en> | rg -i --fixed-strings "<palabra>"`.
+   `node scripts/content/content-status.js --detalle --lang <es|en> | rg -i --fixed-strings "<palabra>"`.
    **Comprueba tanto los lemas como las listas de sinónimos**: puede estar
    registrada de cualquiera de las dos formas. No concluyas que falta porque
    no aparezca como lema. **Precaución:** el informe también muestra
@@ -116,7 +116,7 @@ pipeline del maintainer.
    aparece como lema o sinónimo; revisa su significado. Si aparece solo como
    sinónimo, eso no significa que ya tenga ficha propia.
 3. Revisa los posibles solapamientos con las entradas de la categoría
-   correspondiente: ejecuta `node scripts/content-status.js --detalle
+   correspondiente: ejecuta `node scripts/content/content-status.js --detalle
    --categoria <tema> --lang <es|en>`. Revisa también las familias que propone
    `node scripts/ingest/pipeline/audit-lexical-families.js <es|en>
    --word <lema> --out <ruta.json>`. Si comparte raíz con otra entrada,
@@ -151,13 +151,13 @@ pipeline del maintainer.
    equivalente solo si también cumple por sí misma los criterios de
    dificultad de ese idioma.
 8. Busca primero un pictograma en OpenSymbols con
-   `node scripts/search-pictogram.js` y las credenciales configuradas
+   `node scripts/content/search-pictogram.js` y las credenciales configuradas
    (`OPENSYMBOLS_SECRET` o `OPENSYMBOLS_TOKEN`). Usa ARASAAC como alternativa
    solo si OpenSymbols no tiene una imagen adecuada o no está disponible;
    respeta la licencia y actualiza los créditos si hace falta.
-9. Ejecuta `node scripts/build-dictionary-data.js` (regenera el índice y
+9. Ejecuta `node scripts/build/build-dictionary-data.js` (regenera el índice y
    los ficheros de detalle que carga el navegador), sube `VERSION` en
-   `sw.js` y ejecuta `node scripts/check.js` para verificar que todo
+   `sw.js` y ejecuta `node scripts/checks/check.js` para verificar que todo
    resuelve y que nada generado está desactualizado.
 
 ### Nuevo idioma
@@ -185,7 +185,7 @@ casi nunca lo es — abre un issue antes.
 
 ## ✅ Checklist antes de abrir PR
 
-- [ ] `node scripts/check.js` pasa en local.
+- [ ] `node scripts/checks/check.js` pasa en local.
 - [ ] Si añadiste o cambiaste palabras, **todos los locales
       soportados** siguen alineados (o anotaste la brecha
       explícitamente).

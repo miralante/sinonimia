@@ -3,7 +3,7 @@
  *
  * Canonicalizes a word for comparison: Unicode NFD normalize + strip
  * combining marks (accent-insensitive fold) + lowercase + trim. Same
- * semantics as scripts/check.js's own word comparisons.
+ * semantics as scripts/checks/check.js's own word comparisons.
  *
  * Extracted 2026-09-04: this exact function existed as 8 separate,
  * independently-typed copies across filters/sinonimia-coverage.js,

@@ -82,7 +82,7 @@ Sections to flesh out as the project grows:
 
 This section is the **placeholder for the headword inventory per
 category**. To see the actual headword list for a given category,
-use `node scripts/content-status.js --detalle --categoria <topic>
+use `node scripts/content/content-status.js --detalle --categoria <topic>
 --lang <es|en>` (see [`quick-guide.md`](quick-guide.md)) — that
 script lists every existing headword with its synonyms, definition
 and example, scoped to one category + one language. Reserve direct
@@ -120,12 +120,12 @@ Both games read the same entry shape and never bypass the
 
 - **No clinical / disability mention in any user-facing surface**
   (see [`SPEC.md`](SPEC.md) § "Mandatory rule: zero mentions in
-  the user-facing product"). `scripts/check.js` enforces this on
+  the user-facing product"). `scripts/checks/check.js` enforces this on
   `index.html` and `js/i18n.js` with a blocklist scan.
 - **Dictionary entries that name a clinical concept by its
   real-world name are allowed** (e.g. an entry about a disability
   certificate procedure): that is content, not audience labelling.
-  `scripts/check.js` does **not** scan `js/data.<lang>.js` for
+  `scripts/checks/check.js` does **not** scan `js/data.<lang>.js` for
   this reason.
 - **Spanish-first content** (`es` is the source of truth; see
   [`I18N.md`](I18N.md)).

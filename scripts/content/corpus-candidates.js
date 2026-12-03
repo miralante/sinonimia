@@ -32,18 +32,18 @@
  * to force a fresh download.
  *
  * Usage:
- *   node scripts/corpus-candidates.js <archivo-corpus.txt> <es|en> [top-n]
+ *   node scripts/content/corpus-candidates.js <archivo-corpus.txt> <es|en> [top-n]
  *
  * Example:
- *   node scripts/corpus-candidates.js ~/textos/boe-resoluciones.txt es 40
+ *   node scripts/content/corpus-candidates.js ~/textos/boe-resoluciones.txt es 40
  */
 
 const fs = require("fs");
 const path = require("path");
 const zlib = require("zlib");
 
-const ROOT = path.join(__dirname, "..");
-const CACHE_DIR = path.join(__dirname, "download");
+const ROOT = path.join(__dirname, '..', '..');
+const CACHE_DIR = path.join(__dirname, '..', 'download');
 
 // hermitdave/FrequencyWords: one language file per entry. Add a URL here
 // before using a language this script doesn't know about yet.
@@ -82,7 +82,7 @@ const lang = process.argv[3];
 const topN = parseInt(process.argv[4], 10) || 30;
 
 if (!corpusPath || !lang) {
-  console.error("Usage: node scripts/corpus-candidates.js <archivo-corpus.txt> <es|en> [top-n]");
+  console.error("Usage: node scripts/content/corpus-candidates.js <archivo-corpus.txt> <es|en> [top-n]");
   process.exit(1);
 }
 if (!FREQ_LIST_URL[lang]) {
@@ -248,7 +248,7 @@ const MIN_DOMAIN_COUNT = 2; // ignore one-off typos/noise in the corpus
 
   console.log(
     "\nSiguiente paso: para cada candidato que tenga sentido, confirma con\n" +
-    "node scripts/content-status.js --detalle --categoria <categoria> --lang " + lang + "\n" +
+    "node scripts/content/content-status.js --detalle --categoria <categoria> --lang " + lang + "\n" +
     "que no está ya cubierto bajo otro sinónimo ni con el mismo escenario\n" +
     "de ejemplo, elige a mano en qué categoría encaja, y sigue el resto del\n" +
     "proceso de doc/en/spec.md (escribir la entrada, buscar pictograma con\n" +

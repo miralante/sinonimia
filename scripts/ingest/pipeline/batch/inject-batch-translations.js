@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Inyecta `traduccion: { en: "<id-en>" }` en las entradas ES del batch
-// corpus-nuevo. Sigue el mismo formato que scripts/inject-translations.js
+// corpus-nuevo. Sigue el mismo formato que scripts/content/inject-translations.js
 // (marcadores /*traduccion-start*/ /*traduccion-end*/) para ser idempotente.
 //
 // Uso: node scripts/ingest/pipeline/batch/inject-batch-translations.js

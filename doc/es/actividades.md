@@ -42,7 +42,7 @@ exploración:
 | **Educación y trabajo** | Escuela, formación, empleo, contratos. |
 
 Las categorías exactas y el conteo de palabras por tema se pueden
-consultar con `node scripts/content-status.js` (ver
+consultar con `node scripts/content/content-status.js` (ver
 [`guia-crear-elementos.md`](guia-crear-elementos.md) §3).
 
 ---
@@ -92,12 +92,12 @@ Esta es la tarea del rol de apoyo. La versión corta:
    idioma de destino** (ver [`SPEC.md`](SPEC.md) "Proceso para
    ampliar el contenido").
 2. Comprueba que la palabra no esté ya cubierta con una definición
-   parecida (`node scripts/content-status.js --detalle`).
+   parecida (`node scripts/content/content-status.js --detalle`).
 3. Escribe la entrada siguiendo las reglas de lectura fácil de
    [`SPEC.md`](SPEC.md).
 4. Busca e inspecciona un pictograma
-   (`node scripts/search-pictogram.js`).
-5. Valida antes de abrir el PR: `node scripts/check.js`.
+   (`node scripts/content/search-pictogram.js`).
+5. Valida antes de abrir el PR: `node scripts/checks/check.js`.
 
 Las fuentes y métodos para encontrar palabras están en
 [`guia-fuentes.md`](guia-fuentes.md); los criterios editoriales y el

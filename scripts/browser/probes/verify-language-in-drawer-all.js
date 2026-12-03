@@ -19,9 +19,9 @@
 const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
-const { chromium } = require(path.join(__dirname, '..', '..', 'node_modules', 'playwright'));
+const { chromium } = require(path.join(__dirname, '..', '..', '..', 'node_modules', 'playwright'));
 
-const SUITE = path.resolve(__dirname, '..', '..', '..');
+const SUITE = path.resolve(__dirname, '..', '..', '..', '..');
 const PROJECTS = ['apptonomia', 'calculia', 'ludia', 'memofun', 'okeymoney', 'routime', 'sinonimia'];
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',

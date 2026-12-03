@@ -33,7 +33,7 @@
  *       listapalabras_words_es.txt (one word per line, sorted, deduped)
  *       for inspectability, but stage 2 runs in-process on the same
  *       result — no need to re-read it back. The shared `listapalabras_`
- *       prefix is what scripts/clean-downloads.js's exclude matches on
+ *       prefix is what scripts/dev/clean-downloads.js's exclude matches on
  *       to protect all of this source's files from its sweep — losing
  *       them means re-scraping the whole site, not re-running one fetch.
  *

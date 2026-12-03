@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /*
  * Content-gap report for Sinonimia. Zero dependencies, run locally:
- *   node scripts/content-status.js
+ *   node scripts/content/content-status.js
  *
  * This is the first step of the content-growth process documented in
  * doc/en/spec.md ("Process for expanding content"). It does NOT write or
@@ -24,9 +24,9 @@
  *   4. Whether the two languages have drifted far apart in size.
  *
  * Usage:
- *   node scripts/content-status.js                     # summary + gaps
- *   node scripts/content-status.js --detalle            # + word/synonym/definicion/ejemplo per category
- *   node scripts/content-status.js --detalle --categoria salud --lang es
+ *   node scripts/content/content-status.js                     # summary + gaps
+ *   node scripts/content/content-status.js --detalle            # + word/synonym/definicion/ejemplo per category
+ *   node scripts/content/content-status.js --detalle --categoria salud --lang es
  *                                                          # scoped to one category+language — the
  *                                                          # right-sized digest before writing a batch,
  *                                                          # see "Process for expanding content" step 1
@@ -35,7 +35,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const ROOT = path.join(__dirname, "..");
+const ROOT = path.join(__dirname, '..', '..');
 const MIN_WORDS_PER_TOPIC = 8; // matches doc/en/spec.md's "un puñado de palabras reales"
 const detailed = process.argv.includes("--detalle") || process.argv.includes("--detail");
 
@@ -160,10 +160,10 @@ if (languages.length > 1) {
 console.log(
   "Next step: pick a topic flagged above, research candidate words for it\n" +
   "(see \"Process for expanding content\" in doc/en/spec.md). Re-run scoped\n" +
-  "to it — e.g. node scripts/content-status.js --detalle --categoria " +
+  "to it — e.g. node scripts/content/content-status.js --detalle --categoria " +
   (categoriaFilter || "<topic>") + " --lang " + (langFilter || "<es|en>") + " —\n" +
   "to see existing headwords, synonyms, definiciones and ejemplos so you\n" +
   "don't duplicate a concept or recycle the same illustrative scenario.\n" +
   "Write each entry following the lectura-fácil rules, find its pictogram\n" +
-  "with scripts/search-pictogram.js, then run scripts/check.js."
+  "with scripts/content/search-pictogram.js, then run scripts/checks/check.js."
 );

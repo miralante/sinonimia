@@ -82,7 +82,7 @@ La regla no cubre:
 - `about/index.html`, que presenta el origen y el contexto interno del
   proyecto.
 
-`node scripts/check.js` comprueba automáticamente los archivos visibles
+`node scripts/checks/check.js` comprueba automáticamente los archivos visibles
 indicados arriba. No se debe ocultar una mención problemática trasladándola a
 otro texto de interfaz.
 
@@ -343,7 +343,7 @@ Esta es la versión resumida; el procedimiento completo está en
 6. Reflejar `htmlLang`, `metaTitle` y `metaDescription` en
    `js/bootstrap-i18n.js`.
 7. Revisar RTL, variantes regionales, enlaces `traduccion` y categorías.
-8. Ejecutar `node scripts/check.js`.
+8. Ejecutar `node scripts/checks/check.js`.
 
 No se modifica `js/app.js`: búsqueda, rutas, juegos, progreso y palabra del
 día funcionan con cualquier clave presente en `DICCIONARIOS`.
@@ -360,7 +360,7 @@ La calidad de una definición requiere criterio humano. El script de validación
 comprueba la forma de los datos, pero no puede decidir si una definición se
 entiende. El proceso recomendado es:
 
-1. **Diagnosticar** con `node scripts/content-status.js`. Revisar el número
+1. **Diagnosticar** con `node scripts/content/content-status.js`. Revisar el número
    de palabras por categoría e idioma, las categorías con menos de 8 entradas
    y los desequilibrios entre idiomas. Usar `--detalle --categoria <tema>
    --lang <es|en>` para ver palabras, sinónimos, definiciones y ejemplos ya
@@ -374,7 +374,7 @@ entiende. El proceso recomendado es:
    del dominio comparado con un corpus de lengua general. La técnica de
    *keyness* ayuda a encontrar términos propios del dominio, pero el criterio
    humano decide si son difíciles y en qué categoría encajan. Para el análisis
-   de corpus se puede usar `node scripts/corpus-candidates.js <archivo>
+   de corpus se puede usar `node scripts/content/corpus-candidates.js <archivo>
    <idioma>`.
 4. **Descartar duplicados** y escenarios repetidos comparando la salida de
    `--detalle`. No traducir automáticamente las palabras del otro idioma.
@@ -391,7 +391,7 @@ entiende. El proceso recomendado es:
    `ejemploSinonimo`) en el idioma elegido y siguiendo la sección de lectura
    fácil.
 7. **Buscar primero el pictograma en OpenSymbols** con `node
-   scripts/search-pictogram.js "<término>" <idioma>`. Configura
+   scripts/content/search-pictogram.js "<término>" <idioma>`. Configura
    `OPENSYMBOLS_SECRET` o `OPENSYMBOLS_TOKEN` para que el buscador lo consulte;
    no guardes esas credenciales en el repositorio. Usa ARASAAC como alternativa
    solo si OpenSymbols no tiene una imagen adecuada o no está disponible.
@@ -399,8 +399,8 @@ entiende. El proceso recomendado es:
    concepto ya usa una imagen de `img/`.
 8. **Usar un respaldo de categoría** solo después de comprobar que la palabra,
    sus sinónimos y términos cercanos no tienen un pictograma adecuado. La
-   tabla canónica está en `scripts/category-pictogram-defaults.js`.
-9. **Validar** con `node scripts/check.js`.
+   tabla canónica está en `scripts/content/category-pictogram-defaults.js`.
+9. **Validar** con `node scripts/checks/check.js`.
 
 Un resultado de búsqueda no descarga ni selecciona nada automáticamente. Hay
 que revisar la licencia de la imagen elegida y actualizar los créditos de

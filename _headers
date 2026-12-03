@@ -83,8 +83,8 @@
 # `js/dict.*`, `js/data.*` and `img/*` are revalidated on each request, like
 # every other asset. The shards listed in js/dictionary-data.js carry a content
 # hash `?v=` (sha256, first 10 hex chars) written by the generator and verified
-# by `scripts/check.js`. Never hand-edit it: run
-# `node scripts/build-dictionary-data.js` after editing a dictionary shard.
+# by `scripts/checks/check.js`. Never hand-edit it: run
+# `node scripts/build/build-dictionary-data.js` after editing a dictionary shard.
 #
 # `js/app.js`, `js/i18n.js` and `css/styles.css` are revalidated on each request
 # (no-cache): a deploy reaches every browser at once, and index.html and

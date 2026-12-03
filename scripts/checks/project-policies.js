@@ -176,7 +176,7 @@ function run(options) {
   /* `download` and `ingest` are excluded for the same reason sizeExcluded
      above excludes them: scripts/download/ is a regenerable local cache of
      word lists and source dumps, not part of the app (see
-     scripts/clean-downloads.js). The word-list HTML in there carries inline
+     scripts/dev/clean-downloads.js). The word-list HTML in there carries inline
      scripts, but no route serves them. */
   var inlineExcluded = ['.git', 'node_modules', '.claude', 'graphify-out', 'graphify-out-meta', 'test-results', 'doc', 'ingest', 'download'];
   var inlineScriptHits = [];

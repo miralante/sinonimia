@@ -21,7 +21,7 @@ incorporar una palabra al diccionario.
 **A. Corpus de dominio y *keyness*.** Método principal para cubrir una categoría concreta. Reúne 15-30 fragmentos reales en `dev/corpus/` (fuentes en la sección 3) y ejecuta:
 
 ```sh
-node scripts/corpus-candidates.js dev/corpus/{categoria}-{idioma}.txt {idioma} 40
+node scripts/content/corpus-candidates.js dev/corpus/{categoria}-{idioma}.txt {idioma} 40
 ```
 
 Compara la frecuencia del corpus con la lengua general y prioriza lo específico del dominio. Ha funcionado bien con contratos laborales, nóminas, finiquitos, facturas, escrituras, notas simples e hipotecas.
@@ -120,7 +120,7 @@ definiciones ni se incorporan los conjuntos completos al diccionario.
 | [OpenSymbols](https://www.opensymbols.org/) | Fuente de búsqueda preferida: reúne varios bancos de símbolos. Los resultados pueden tener licencias distintas; revisa banco, autoría y licencia de cada imagen. |
 | [ARASAAC](https://arasaac.org/) | Banco de pictogramas y alternativa del buscador cuando OpenSymbols no da un resultado utilizable. Requiere atribución CC BY-NC-SA. |
 
-El buscador `node scripts/search-pictogram.js` consulta OpenSymbols cuando está
+El buscador `node scripts/content/search-pictogram.js` consulta OpenSymbols cuando está
 disponible y usa ARASAAC como alternativa. La guía para crear entradas explica
 cómo elegir y asociar la imagen.
 

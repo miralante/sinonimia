@@ -2,7 +2,7 @@
 /*
  * Production smoke test: catches drift between what's deployed and what's
  * cached at the edge/in visitors' browsers — the class of bug
- * scripts/check.js structurally cannot see, because check.js only
+ * scripts/checks/check.js structurally cannot see, because check.js only
  * checks the source tree, not what a real visitor is actually served.
  *
  * Concretely: fetches the live index.html, follows the exact
@@ -19,8 +19,8 @@
  *   - the current one (window.App.i18n, js/strings.<locale>.js per language);
  *   - the old one (a global `I18N` object with every language inside).
  *
- * Run manually: node scripts/smoke-prod.js
- * Run against a different deploy: PROD_URL=https://... node scripts/smoke-prod.js
+ * Run manually: node scripts/checks/smoke-prod.js
+ * Run against a different deploy: PROD_URL=https://... node scripts/checks/smoke-prod.js
  */
 
 const vm = require('node:vm');

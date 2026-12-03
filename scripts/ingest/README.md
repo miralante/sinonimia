@@ -52,7 +52,7 @@ appending the finished entries to `js/data.<lang>.js`
 (`inject-batch-translations.js`, or a small one-off script following
 the same anchor-based pattern for cases it doesn't cover), applying
 pictogram fixes (`apply-picto-fixes.js`), and bumping the `?v=`
-cache-busting hashes / `sw.js` `VERSION` (`scripts/check.js` reports
+cache-busting hashes / `sw.js` `VERSION` (`scripts/checks/check.js` reports
 the correct hash — copy it, don't recompute it by hand).
 
 ### Synonym-based duplicate rule
@@ -175,8 +175,8 @@ task is done, not just its output.
 used to be two separate cache directories** (`scripts/download/` and
 `scripts/ingest/download/` — user's call: one shared cache for the whole
 project). It sits outside `scripts/ingest/` on purpose now because the
-tracked, shipped `scripts/corpus-candidates.js` also uses it as a shared
-cache. The `scripts/clean-downloads.js` tool manages that cache and
+tracked, shipped `scripts/content/corpus-candidates.js` also uses it as a shared
+cache. The `scripts/dev/clean-downloads.js` tool manages that cache and
 deliberately leaves the ignored work areas under `scripts/ingest/` alone.
 See its own header for cache exclusions; some source data is expensive to
 fetch again. Temporary review state is also preserved because deleting a
@@ -273,12 +273,12 @@ These are run on every batch, in roughly this order.
 
 | Script | Purpose |
 | --- | --- |
-| `validate-batch-es.js` / `validate-batch-en.js` | Pre-flight check on a batch file (same easy-read rules as `scripts/check.js`, but scoped to the batch). Catches `ejemplo.palabra` not in `ejemplo.texto`, missing required fields, etc., before they land in `js/data.<lang>.js`. |
+| `validate-batch-es.js` / `validate-batch-en.js` | Pre-flight check on a batch file (same easy-read rules as `scripts/checks/check.js`, but scoped to the batch). Catches `ejemplo.palabra` not in `ejemplo.texto`, missing required fields, etc., before they land in `js/data.<lang>.js`. |
 | `dedupe-batch.js` | Drops entries from a batch whose `id` or `palabra` already exists in `js/data.es.js`. Outputs the kept entries to stdout. |
 | `audit-synonym-duplicates.js` | Lists entries connected because a synonym matches another headword. Ranks mutual links with identical definitions first; output is a review report, never an automatic merge. |
 | `ingest-batch.js` | The main ingest: appends a deduped, validated batch to `js/data.<lang>.js`, searching ARASAAC for each entry's pictogram and downloading it into `img/` if missing. |
 | `insert-batch-es.js` / `insert-batch-en.js` | Format-only variant: writes the batch to `js/data.<lang>.js` without the ARASAAC search (use this when the pictogram is already known or the batch has no pictogram terms). |
-| `inject-batch-translations.js` | After an EN batch is inserted, injects the `traduccion: { en: "<id-en>" }` field into the corresponding ES entries (mirrors what `scripts/inject-translations.js` does for the global `scripts/.mapping.js`). |
+| `inject-batch-translations.js` | After an EN batch is inserted, injects the `traduccion: { en: "<id-en>" }` field into the corresponding ES entries (mirrors what `scripts/content/inject-translations.js` does for the global `scripts/content/.mapping.js`). |
 | `apply-picto-fixes.js` | Apply a `fixes/` file to `js/data.<lang>.js`: rewrites the `imagen.id` and `imagen.alt` for a list of ids, downloading the new pictogram into `img/` if it's not already there. |
 | `batch-pictogram-search.js` | One-shot ARASAAC search across a list of terms, returning the first few non-schematic candidates per term. Use this to scout pictograms for an entire batch in one pass before you commit to downloading them. |
 | `batch-status.js` | Batch-status sweep across every file in `batches/`: which ones fully landed in `js/data.<lang>.js` (safe to delete), which are partial, which were never run through the pipeline. See the batch-tracking section of `creating-elements-guide.md` / `guia-crear-elementos.md`. |
@@ -321,7 +321,7 @@ instead, which is unaffected and still runs on every batch insertion.
 visible warning — same contract as `shared/proper-noun-check.js`'s Kaikki
 guard. `common-words.js` has no English backing list, so EN-facing
 scripts skip that one filter (noted inline where relevant). `dedupe-batch.js`
-(id/palabra match at insertion time) and `scripts/corpus-candidates.js`
+(id/palabra match at insertion time) and `scripts/content/corpus-candidates.js`
 (a root-level shared tool, so it must stay self-contained — see its own
 comment) intentionally don't
 `require` any of these — different scope or a hard dependency-direction
@@ -386,10 +386,10 @@ flowchart LR
     ARASAAC --> IMG[("img/*.png")]
     I --> DATA[("js/data.lang.js")]
     IB --> DATA
-    DATA --> CHECK(["node scripts/check.js"])
+    DATA --> CHECK(["node scripts/checks/check.js"])
     DATA --> INJECT["inject-batch-translations.js<br/>after both languages land"]
     INJECT --> MAP[(".mapping.js")]
-    MAP --> VALMAP(["node scripts/validate-mapping.js"])
+    MAP --> VALMAP(["node scripts/content/validate-mapping.js"])
 ```
 
 ```sh
@@ -406,12 +406,12 @@ node scripts/ingest/pipeline/batch/ingest-batch.js \
      scripts/ingest/batches/batch_es_finanzas_1.js es
 
 # 4. Re-run the full validator on the merged data
-node scripts/check.js
+node scripts/checks/check.js
 ```
 
 Repeat the equivalent EN steps. After both languages are in,
 `scripts/ingest/pipeline/batch/inject-batch-translations.js` wires the
-ES→EN links, and `node scripts/validate-mapping.js` confirms the
+ES→EN links, and `node scripts/content/validate-mapping.js` confirms the
 mapping still covers every entry that needs an explicit link.
 
 ### `pipeline/picto-review/` — pictogram review & backlog scripts
@@ -507,7 +507,7 @@ Both directories hold **data** (not scripts), even though the files
 end in `.js` (they have to be `require`-able). Treat them as
 content-area artifacts:
 
-- They are not linted by `scripts/check.js` (it only checks
+- They are not linted by `scripts/checks/check.js` (it only checks
   `js/data.<lang>.js`).
 - They are not run as scripts.
 - You can delete them freely after a batch lands in the data files —
@@ -565,7 +565,7 @@ What actually belongs here:
 - Genuine one-off scratch (a `git format-patch` output, a local server
   log) still belongs here too, in the old sense — it's just no longer
   the *only* thing this directory holds. It is gitignored along with
-  the rest of `scripts/ingest/`. `scripts/clean-downloads.js` does not
+  the rest of `scripts/ingest/`. `scripts/dev/clean-downloads.js` does not
   clean it for you, so prune true scratch by hand — but check
   `PROGRESS.md` before deleting anything you didn't create yourself,
   since it's easy to mistake active review state for clutter (this is
@@ -599,7 +599,7 @@ all. If it has to be a file for reuse within the session, put it in
 
 ## Why a `pipeline/` and not a `test/`
 
-Sinonimia has no test framework (`scripts/check.js` is the only
+Sinonimia has no test framework (`scripts/checks/check.js` is the only
 "test" CI runs, and it asserts invariants on real content). The
 `pipeline/` scripts are not tests — they are ingestion helpers that
 modify `js/data.<lang>.js` and `img/`. Putting them under `test/`

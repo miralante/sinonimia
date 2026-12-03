@@ -173,8 +173,8 @@ con algunos archivos en la raíz del repositorio:
 Para ampliar el diccionario:
 
 ```bash
-node scripts/content-status.js
-node scripts/content-status.js --detalle --categoria <categoría> --lang <es|en>
+node scripts/content/content-status.js
+node scripts/content/content-status.js --detalle --categoria <categoría> --lang <es|en>
 ```
 
 Antes de añadir palabras, el primer comando dice qué categorías
@@ -190,7 +190,7 @@ ampliar el contenido" en [`doc/es/spec.md`](doc/es/spec.md).
 ## ✅ Validar los cambios
 
 ```bash
-node scripts/check.js
+node scripts/checks/check.js
 ```
 
 No hace falta `npm install` — el script solo usa la librería estándar
@@ -281,8 +281,8 @@ El directorio `scripts/.cache/` (listas de frecuencias de palabras
 que descarga `corpus-candidates.js`) se puede vaciar con:
 
 ```bash
-node scripts/clean-downloads.js            # dry-run: muestra qué se borraría
-node scripts/clean-downloads.js --apply    # borra de verdad
+node scripts/dev/clean-downloads.js            # dry-run: muestra qué se borraría
+node scripts/dev/clean-downloads.js --apply    # borra de verdad
 ```
 
 La siguiente ejecución de `corpus-candidates.js` reconstruye la caché

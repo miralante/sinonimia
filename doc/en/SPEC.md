@@ -87,7 +87,7 @@ Where it applies and where it doesn't:
   (see the previous section).
 `about/privacidad
 
-This rule is checked automatically: `node scripts/check.js` fails if any
+This rule is checked automatically: `node scripts/checks/check.js` fails if any
 of those terms show up in `index.html`, `js/i18n.js`, or `about/*.html`.
 
 ### Public-facing wording: "persona tipo" euphemism
@@ -442,14 +442,14 @@ natural history. Reject such candidates during ingestion (§A.2.2 of
 `CLAUDE.md`), and remove any that already exist.
 
 Writing an easy-read definition needs human judgment — it can't be
-templated without it showing (that's why `scripts/check.js` checks the
+templated without it showing (that's why `scripts/checks/check.js` checks the
 shape of the data, but never a definition's quality: only a person, or an
 AI, reading it out loud, can judge that). What can be automated is the
 bookkeeping that needs to happen before writing anything, and that's what
-`scripts/content-status.js` does. The full process, repeatable every time
+`scripts/content/content-status.js` does. The full process, repeatable every time
 the dictionary needs to grow:
 
-1. **Diagnosis**: `node scripts/content-status.js` — counts words by
+1. **Diagnosis**: `node scripts/content/content-status.js` — counts words by
    category and language, flags categories with fewer than 8 words (the
    threshold the "Multi-language architecture" section above already
    required, so the topic filter doesn't end up with empty boxes), and
@@ -459,7 +459,7 @@ the dictionary needs to grow:
    already covered under another word, or write a new entry that recycles
    an illustrative scenario already used elsewhere in the same category.
    Once you've picked a category and language (step 2), re-run scoped to
-   them — `node scripts/content-status.js --detalle --categoria salud
+   them — `node scripts/content/content-status.js --detalle --categoria salud
    --lang es` — instead of the unscoped report: this is also the way to
    get this information **without ever opening `js/data.<lang>.js`
    directly**, which at 1MB+/20,000+ lines per language is far too large
@@ -491,7 +491,7 @@ the dictionary needs to grow:
      `tramites/salud/vida-diaria/finanzas/vivienda/trabajo/legal/tecnologia/
      seguridad/educacion` (those are AIVD categories, not domain
      categories) — fitting each term still needs human judgment.
-     `node scripts/corpus-candidates.js <corpus-file.txt> <lang>` implements
+     `node scripts/content/corpus-candidates.js <corpus-file.txt> <lang>` implements
      the keyness half: you supply the domain corpus (a `.txt` with real
      excerpts of that category's kind of document), and it compares
      frequencies against
@@ -525,7 +525,7 @@ the dictionary needs to grow:
    `sinonimos`, `ejemplo`, `ejemploSinonimo`) goes in `js/data.<lang>.js`,
    never mixed with another language.
 6. **Search OpenSymbols first for the pictogram** with
-   `node scripts/search-pictogram.js "<term>" <lang>`, using the same
+   `node scripts/content/search-pictogram.js "<term>" <lang>`, using the same
    language code as the word (`es`, `en`...), not always `es`. Configure
    `OPENSYMBOLS_SECRET` or `OPENSYMBOLS_TOKEN` so the search actually uses
    OpenSymbols; never commit either credential. Use ARASAAC as a fallback
@@ -533,7 +533,7 @@ the dictionary needs to grow:
    each candidate's license. Before searching, check whether the concept
    already has a suitable pictogram in `img/` from a word in another
    language — the same `imagen.id` can serve the same concept in any language.
-7. **Validate**: `node scripts/check.js` before considering the word
+7. **Validate**: `node scripts/checks/check.js` before considering the word
    done. It checks every language's words at once, so one run is enough
    even if you touched several `js/data.<lang>.js` files.
 
@@ -553,7 +553,7 @@ and 5 in `en` — `aforo`, `franja horaria`, `justificante`, `incidencia`,
 `lost property`. Two non-obvious things came out of that pass that weren't
 documented before:
 
-- **`scripts/search-pictogram.js` searches by literal word match, not by
+- **`scripts/content/search-pictogram.js` searches by literal word match, not by
   meaning.** Exact terms like "aforo", "capacidad", "justificante", or
   "incidencia" returned no results in ARASAAC, but a more common synonym
   did ("lleno", "completo", "recibo", "problema"). If the exact term finds

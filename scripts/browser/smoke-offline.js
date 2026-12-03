@@ -2,10 +2,10 @@
 'use strict';
 
 /*
- * scripts/smoke-offline.js — end-to-end check of the lazy dictionary and of
+ * scripts/browser/smoke-offline.js — end-to-end check of the lazy dictionary and of
  * the offline copy, in a real browser.
  *
- *   node scripts/smoke-offline.js
+ *   node scripts/browser/smoke-offline.js
  *
  * What it proves:
  *   1. A cold visit downloads only the ACTIVE language's index (no other
@@ -28,7 +28,7 @@ const http = require('node:http');
 const path = require('node:path');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');
 
-const ROOT = path.resolve(__dirname, '..');
+const ROOT = path.resolve(__dirname, '..', '..');
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
   '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8',

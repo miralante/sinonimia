@@ -169,8 +169,8 @@ at the repository root:
 To expand the dictionary:
 
 ```bash
-node scripts/content-status.js
-node scripts/content-status.js --detalle --categoria <topic> --lang <es|en>
+node scripts/content/content-status.js
+node scripts/content/content-status.js --detalle --categoria <topic> --lang <es|en>
 ```
 
 Before adding words, the first command reports which categories have
@@ -187,7 +187,7 @@ described in "Process for expanding content" in
 ## ✅ Validating changes
 
 ```bash
-node scripts/check.js
+node scripts/checks/check.js
 ```
 
 No `npm install` needed — the script only uses Node's standard library.
@@ -275,8 +275,8 @@ The `scripts/.cache/` directory (frequency-word lists downloaded by
 `corpus-candidates.js`) can be cleared with:
 
 ```bash
-node scripts/clean-downloads.js            # dry-run: shows what would be removed
-node scripts/clean-downloads.js --apply    # actually delete it
+node scripts/dev/clean-downloads.js            # dry-run: shows what would be removed
+node scripts/dev/clean-downloads.js --apply    # actually delete it
 ```
 
 The next call to `corpus-candidates.js` rebuilds the cache

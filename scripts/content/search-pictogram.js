@@ -34,14 +34,14 @@
  *   generated ahead of time by another tool.
  *
  * Usage:
- *   node scripts/search-pictogram.js <term> [locale]
- *   OPENSYMBOLS_SECRET=xxxx node scripts/search-pictogram.js <term> [locale]
- *   OPENSYMBOLS_TOKEN=temp::... node scripts/search-pictogram.js <term> [locale]
+ *   node scripts/content/search-pictogram.js <term> [locale]
+ *   OPENSYMBOLS_SECRET=xxxx node scripts/content/search-pictogram.js <term> [locale]
+ *   OPENSYMBOLS_TOKEN=temp::... node scripts/content/search-pictogram.js <term> [locale]
  *
  * Examples:
- *   node scripts/search-pictogram.js "corregir un error" es
- *   OPENSYMBOLS_SECRET=xxxx node scripts/search-pictogram.js "corregir un error" es
- *   OPENSYMBOLS_TOKEN=temp::... node scripts/search-pictogram.js "corregir un error" es
+ *   node scripts/content/search-pictogram.js "corregir un error" es
+ *   OPENSYMBOLS_SECRET=xxxx node scripts/content/search-pictogram.js "corregir un error" es
+ *   OPENSYMBOLS_TOKEN=temp::... node scripts/content/search-pictogram.js "corregir un error" es
  *
  * Licensing: unlike querying ARASAAC alone (always CC BY-NC-SA), an
  * OpenSymbols result can come from a bank with a *different* license (e.g.
@@ -55,7 +55,7 @@
 function loadDotEnv() {
   const fs = require("fs");
   const path = require("path");
-  const envPath = path.join(__dirname, "..", ".env");
+  const envPath = path.join(__dirname, '..', '..', '.env');
   if (!fs.existsSync(envPath)) return;
   for (const line of fs.readFileSync(envPath, "utf8").split(/\r?\n/)) {
     const m = /^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*)\s*$/.exec(line);
@@ -73,7 +73,7 @@ const term = process.argv[2];
 const locale = process.argv[3] || "es";
 
 if (!term) {
-  console.error("Usage: node scripts/search-pictogram.js <term> [locale]");
+  console.error("Usage: node scripts/content/search-pictogram.js <term> [locale]");
   process.exit(1);
 }
 

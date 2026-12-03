@@ -2,7 +2,7 @@
 /*
  * Bulk re-pictogramming pass.
  *
- * Before OpenSymbols was wired into scripts/search-pictogram.js, batches
+ * Before OpenSymbols was wired into scripts/content/search-pictogram.js, batches
  * were pictured with a plain ARASAAC keyword search, and an exact-term
  * miss (very common — see SPEC.md's "Ejemplo real de una pasada completa")
  * silently fell back to whatever the picker had on hand, so lots of
@@ -11,7 +11,7 @@
  * entries, and tries to find that entry its own, better pictogram.
  *
  * Search: OpenSymbols first (aggregates ARASAAC + other banks), ARASAAC
- * direct as fallback — same order scripts/search-pictogram.js already
+ * direct as fallback — same order scripts/content/search-pictogram.js already
  * uses. Auto-apply only happens for a **direct ARASAAC** result that is
  * **not schematic** and differs from the id already in use — OpenSymbols'
  * aggregated results don't expose the `schematic` flag, so they can't be

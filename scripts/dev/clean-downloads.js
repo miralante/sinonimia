@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 /*
- * scripts/clean-downloads.js — housekeeping for Sinonimia's local cache dir.
+ * scripts/dev/clean-downloads.js — housekeeping for Sinonimia's local cache dir.
  *
  * Sinonimia has one regenerable cache that grows over time, scripts/download/:
- * frequency-word lists downloaded by scripts/corpus-candidates.js, Kaikki
+ * frequency-word lists downloaded by scripts/content/corpus-candidates.js, Kaikki
  * extracts and other pipeline input caches used by
  * scripts/ingest/pipeline/candidates/*.js, and a few downloaded-but-
  * expensive-to-redo source dumps (see `exclude` below). Used to be split
@@ -31,9 +31,9 @@
  * leaves them alone. They're already in .gitignore.
  *
  * Usage:
- *   node scripts/clean-downloads.js            # dry-run (default): shows what would be removed
- *   node scripts/clean-downloads.js --apply    # actually removes the files
- *   node scripts/clean-downloads.js --help
+ *   node scripts/dev/clean-downloads.js            # dry-run (default): shows what would be removed
+ *   node scripts/dev/clean-downloads.js --apply    # actually removes the files
+ *   node scripts/dev/clean-downloads.js --help
  *
  * Why a dry-run by default: deleting things is irreversible, and a
  * maintainer who runs this from muscle memory shouldn't have to think
@@ -54,11 +54,11 @@
 const fs = require("fs");
 const path = require("path");
 
-const ROOT = path.join(__dirname, "..");
+const ROOT = path.join(__dirname, '..', '..');
 const TARGETS = [
   {
-    dir: path.join(__dirname, "download"),
-    note: "shared cache: frequency lists (scripts/corpus-candidates.js), Kaikki extracts (proper-noun safety net for every batch insertion, and es-candidates-listapalabras.js's own filters), listapalabras.com's scraped pages",
+    dir: path.join(__dirname, '..', 'download'),
+    note: "shared cache: frequency lists (scripts/content/corpus-candidates.js), Kaikki extracts (proper-noun safety net for every batch insertion, and es-candidates-listapalabras.js's own filters), listapalabras.com's scraped pages",
     // - listapalabras.com has no API — every `listapalabras_*` file (the
     //   word list plus one `listapalabras_letra-<L>[-completa].html` per
     //   scraped letter, 27+ files) is a slow, reverse-engineered
@@ -74,14 +74,14 @@ const TARGETS = [
     exclude: [
       "listapalabras_*",
       // The frequency list is read by scripts/ingest/pipeline/filters/
-      // common-words.js on every build, and scripts/corpus-candidates.js
+      // common-words.js on every build, and scripts/content/corpus-candidates.js
       // honours a gzipped freq-es.txt.gz when one is present (a plain
       // fetch, but re-downloading it is pure noise).
       "freq-es*",
     ],
   },
   {
-    dir: path.join(__dirname, "ingest", "wip"),
+    dir: path.join(__dirname, '..', 'ingest', 'wip'),
     note: "per-round audit dumps the ingestion pipeline leaves behind in wip/ (round<N>-audit-<lang>.json, round<N>-synonym-audit-<lang>.json, round<N>-duplicates-<lang>.json, round<N>-synonyms-<lang>.json)",
     // Each round writes a full dictionary dump to disk: ~19 MB for es plus
     // ~29 MB for en, and every round supersedes the previous one. Nothing
@@ -212,9 +212,9 @@ const args = process.argv.slice(2);
 if (args.includes("--help") || args.includes("-h")) {
   console.log(
     "Usage:\n" +
-    "  node scripts/clean-downloads.js            # dry-run (default): shows what would be removed\n" +
-    "  node scripts/clean-downloads.js --apply    # actually removes the files\n" +
-    "  node scripts/clean-downloads.js --help\n"
+    "  node scripts/dev/clean-downloads.js            # dry-run (default): shows what would be removed\n" +
+    "  node scripts/dev/clean-downloads.js --apply    # actually removes the files\n" +
+    "  node scripts/dev/clean-downloads.js --help\n"
   );
   process.exit(0);
 }
@@ -295,5 +295,5 @@ for (const s of summary) {
 console.log(
   "Removed " + totalFiles + " file(s) (" + bytesHuman(totalBytes) + ").\n" +
   "scripts/download/ will be rebuilt automatically on the next\n" +
-  "node scripts/corpus-candidates.js run."
+  "node scripts/content/corpus-candidates.js run."
 );
