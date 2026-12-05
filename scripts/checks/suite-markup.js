@@ -197,6 +197,66 @@ function chromeOrderProblem(html, file, appRoot) {
   return null;
 }
 
+/* The kinds of page: the home (the app's first page), an info page (about/, legal/ and the
+   other pages that only inform), a hub (a menu of activities: it has the instruction and no
+   progress bar), an activity (a page with the activity components) and the 404. Every page
+   declares its kind on <body data-suite-kind="...">, so the tests and the checks know which
+   expectations apply to it. */
+/* THE SHELL. Every home, info, hub and error page of the suite has the same components in
+   every app, as the template (apptonomia/doc/templates) has them. Each kind adds its own parts
+   on top of the common ones. Each rule names the part it misses, so a failure says what to fix.
+   Apptonomia (the landing), ludia and sinonimia are not part of this alignment
+   (SHELL_EXEMPT_APPS). Apps with no star counter are listed in STARS_EXEMPT_APPS. */
+const SHELL_KINDS = ['home', 'info', 'hub', 'error'];
+const SHELL_EXEMPT_APPS = ['apptonomia', 'ludia', 'sinonimia'];
+const STARS_EXEMPT_APPS = ['apptonomia', 'ludia', 'sinonimia'];
+const SHELL_HEADER_ATTRS = ['data-suite-logo', 'data-suite-byline', 'data-suite-portal'];
+const SHELL_FOOTER_ATTRS = ['data-suite-base', 'data-suite-contact'];
+
+/* The parts of one page that the shell requires. Returns the missing ones (empty when it conforms). */
+function shellProblems(html, kind, appName) {
+  if (!SHELL_KINDS.includes(kind) || SHELL_EXEMPT_APPS.includes(appName)) return [];
+  const out = [];
+  const header = mountTag(html, 'data-suite-header');
+  if (header === null) {
+    out.push('shell: no header mount (data-suite-header)');
+  } else {
+    for (const a of SHELL_HEADER_ATTRS) if (attrOf(header, a) === null) out.push('shell: header lacks ' + a);
+    if (kind === 'home' && attrOf(header, 'data-suite-heading') === null) out.push('shell: home header lacks data-suite-heading');
+  }
+  if (!/<footer\b[^>]*\bdata-suite-footer\b/.test(html)) out.push('shell: the footer is not a <footer data-suite-footer> element');
+  const footer = mountTag(html, 'data-suite-footer');
+  if (footer !== null) for (const a of SHELL_FOOTER_ATTRS) if (attrOf(footer, a) === null) out.push('shell: footer lacks ' + a);
+  if (!/<main\b[^>]*\bclass="[^"]*\bsuite-body\b/.test(html)) out.push('shell: no <main class="suite-body"> (the body)');
+  if (kind === 'home') {
+    if (!/\bdata-suite-details\b/.test(html)) out.push('shell: home has no details row (data-suite-details: the greeting)');
+    if (!STARS_EXEMPT_APPS.includes(appName) && !/\bdata-suite-stars\b/.test(html)) out.push('shell: home has no star counter (data-suite-stars)');
+  }
+  if ((kind === 'info' || kind === 'hub') && !/\bdata-suite-activity\b/.test(html)) {
+    out.push('shell: ' + kind + ' has no activity block (data-suite-activity: the back link and the title)');
+  }
+  return out;
+}
+
+const KINDS = ['home', 'info', 'hub', 'activity', 'error'];
+
+/* The kind declared on <body>: null when the attribute is absent, the value otherwise. */
+function bodyKind(html) {
+  const tag = html.match(/<body\b([^>]*)>/);
+  return tag ? attrOf(tag[1], 'data-suite-kind') : null;
+}
+
+/* The flow of an activity, declared on <body data-suite-flow="...">. Only "single" is
+   declared: a single-screen activity (one task on one screen, no sequence of items), which
+   needs no progress bar. Every other activity is a sequence and keeps the bar. */
+const FLOWS = ['single'];
+
+/* The flow declared on <body>: null when absent, the value otherwise. */
+function bodyFlow(html) {
+  const tag = html.match(/<body\b([^>]*)>/);
+  return tag ? attrOf(tag[1], 'data-suite-flow') : null;
+}
+
 /* Returns the list of problems of one page, empty when it conforms. `isActivity(slug, folder)`
    tells whether the app lists the folder `slug` somewhere outside `folder` itself. */
 function pageProblems(file, appRoot, appName, isActivity = () => false) {
@@ -206,12 +266,23 @@ function pageProblems(file, appRoot, appName, isActivity = () => false) {
   const loads = /<script\b[^>]*\bsuite-chrome\.js/.test(html);
   const picker = /<script\b[^>]*\blocale-picker\.js/.test(html);
   const oldFoot = /\bdata-pie-app\b/.test(html);
+  const kind = bodyKind(html);
   const out = [];
   if (!headerMount) out.push('no data-suite-header mount');
   if (!footerMount) out.push('no data-suite-footer mount');
   if (!loads) out.push('no suite-chrome.js script');
   if (!picker) out.push('no locale-picker.js script');
   if (oldFoot) out.push('still uses data-pie-app');
+  if (kind === null) out.push('body has no data-suite-kind (' + KINDS.join(', ') + ')');
+  else if (!KINDS.includes(kind)) out.push('body data-suite-kind "' + kind + '" is not one of ' + KINDS.join(', '));
+  const flow = bodyFlow(html);
+  if (flow !== null && !FLOWS.includes(flow)) out.push('body data-suite-flow "' + flow + '" is not one of ' + FLOWS.join(', '));
+  if (flow !== null && kind !== 'activity') out.push('body data-suite-flow applies only to an activity');
+  /* A hub is a menu: its instruction is in the body, and it has no progress bar (a menu is
+     not a sequence). The runtime check of the smoke reads the same two facts. */
+  if (kind === 'hub' && !/class="instruction"/.test(html)) out.push('a hub has no instruction (class="instruction") in its body');
+  if (kind === 'hub' && /data-suite-progress/.test(html)) out.push('a hub has a progress bar (data-suite-progress); a hub has none');
+  out.push(...shellProblems(html, kind, appName));
   if (backLinkOutsideActivity(html)) out.push('back link outside its data-suite-activity block');
   const order = chromeOrderProblem(html, file, appRoot);
   if (order) out.push(order);
@@ -220,18 +291,18 @@ function pageProblems(file, appRoot, appName, isActivity = () => false) {
   return out.concat(mountProblems(file, appRoot, appName, html));
 }
 
-/* La identidad de la app: la declara ella misma (data-suite-name), no la carpeta
-   en la que está desplegada. El repo miralante/enroca es la app Ludia, y el CI
-   lo despliega como `enroca` mientras el espacio de trabajo lo llama `ludia`:
-   con el nombre de la carpeta, sus exenciones (legal/ y refresh.html, que son
-   stubs de redirección) no se aplicaban y el lint los daba por buenos páginas. */
+/* The identity of the app: the app declares it itself (data-suite-name), not the folder
+   it is deployed from. The miralante/enroca repo is the Ludia app, and CI deploys it as
+   `enroca` while the workspace calls it `ludia`. With the folder name, its exemptions
+   (legal/ and refresh.html, which are redirect stubs) did not apply and the lint passed
+   pages it should have flagged. */
 function appId(appRoot) {
   try {
     const html = fs.readFileSync(path.join(appRoot, 'index.html'), 'utf8');
     const declared = html.match(/data-suite-name="([^"]+)"/);
     if (declared && declared[1].trim()) return declared[1].trim().toLowerCase();
   } catch (error) {
-    /* La app no tiene index.html: se cae al nombre de la carpeta. */
+    /* No index.html: fall back to the folder name. */
   }
   return path.basename(path.resolve(appRoot));
 }
