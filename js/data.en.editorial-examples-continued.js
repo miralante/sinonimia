@@ -207,7 +207,7 @@ split("en","flake-4",[{"id":"flake-noun-piece","word":"flake","definition":"A sm
   });
   set(es,"round2419-enzurronar-enclose",{
     example:{word:"enzurronó",text:"Antes de salir, la familia enzurronó la manta en una bolsa."},
-    exampleSynonym:{word:"guardar en una bolsa",text:"Antes de salir, la familia guardó la manta en una bolsa."}
+    exampleSynonym:{word:"guardar en una bolsa",text:"Antes de salir, la familia fue a guardar en una bolsa la manta."}
   });
 
   set(en,"round2421-lineament-characteristic",{

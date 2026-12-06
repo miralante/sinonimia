@@ -28,3 +28,4 @@ doc/
 shot-*.png
 
 *.md
+app.config.json

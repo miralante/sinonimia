@@ -1,7 +1,7 @@
 /* Reviewed Spanish dictionary updates for batch 2011. */
 (()=>{
   const updates={
-    desagarrar:{definition:"En el habla diaria, soltar algo o dejar libre algo sujeto.",synonyms:["soltar","liberar","dejar libre"],example:{"word":"desagarrar","text":"Al abrir la mano, el niño desagarró el juguete."},exampleSynonym:{"word":"soltar","text":"Al abrir la mano, el niño soltó el juguete."}},
+    desagarrar:{definition:"En el habla diaria, soltar algo o dejar libre algo sujeto.",synonyms:["soltar","liberar","dejar libre"],example:{"word":"desagarrar","text":"Al abrir la mano, el niño quiso desagarrar el juguete."},exampleSynonym:{"word":"soltar","text":"Al abrir la mano, el niño quiso soltar el juguete."}},
     desagotar:{definition:"Verbo transitivo, usado también como pronominal: en Argentina, extraer todo el líquido contenido en un recipiente; poco usado, desaguar o agotar.",synonyms:["vaciar","desaguar","agotar"],example:{word:"desagotar",text:"Tuvieron que desagotar el tanque antes de repararlo."},exampleSynonym:{word:"vaciar",text:"Tuvieron que vaciar el tanque antes de repararlo."}},
     desagraciado:{definition:"Adjetivo desusado: sin gracia.",synonyms:["sin gracia","carente de gracia","deslucido"],example:{word:"desagraciado",text:"El retrato presentaba un rostro desagraciado, según la descripción antigua."},exampleSynonym:{word:"deslucido",text:"El retrato presentaba un rostro deslucido, según la descripción antigua."}},
     desagraciar:{definition:"Verbo transitivo, poco usado: quitar la gracia o afear.",synonyms:["afear","deslucir","quitar la gracia"],example:{word:"desagraciar",text:"La humedad llegó a desagraciar la pintura de la fachada."},exampleSynonym:{word:"afear",text:"La humedad llegó a afear la pintura de la fachada."}},

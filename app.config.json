@@ -6,6 +6,8 @@
   "keywords": "sinonimia, apptonomia, diccionario, sinónimos, lectura fácil, easy read, accesibilidad cognitiva, palabras difíciles, vocabulario, pictogramas arasaac, aplicaciones gratuitas sin registro",
   "author": "Apptonomia",
   "themeColor": "#FAF7F2",
+  "ogAccent": "#0a5c78",
+  "ogAccentInk": "#FFFFFF",
   "colorScheme": "light",
   "iconAsset": "img/logo.svg",
   "manifest": "./manifest.json",
