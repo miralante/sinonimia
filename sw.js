@@ -27,10 +27,11 @@
    ============================================================ */
 importScripts('./js/dictionary-data.js');
 
-var VERSION = 'sinonimia-v6342';
+var VERSION = 'sinonimia-v6344';
 
 var FILES = [
   './',
+  './celebration/',
   './404.html',
   './manifest.json',
   './css/styles.css',
