@@ -1719,7 +1719,7 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
 .page-about-app .achievement-badge-status { font-size: 0.9rem; font-weight: 700; color: #555; }
 .page-about-app .achievement-badge.unlocked .achievement-badge-status { color: #8a3c00; }
 .page-about-app .envoltorio { padding-bottom: 1rem; }
-.page-about-app footer.pie-about-app { padding-bottom: 2rem; }
+.page-about-app div.pie-about-app { padding-bottom: 2rem; }
 
 /* 404.html — the page is small enough that almost everything lives in
  * the markup. Keep just the layout helpers here.
