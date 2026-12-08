@@ -689,7 +689,7 @@
   // technology knows the content is about to change, and the UI smoke test
   // waits for it to clear before touching the next control.
   var pendingLoads = 0;
-  var mainEl = document.getElementById("contenido");
+  var mainEl = document.getElementById("content");
   function setBusy(delta) {
     pendingLoads += delta;
     if (pendingLoads > 0) mainEl.setAttribute("aria-busy", "true");
