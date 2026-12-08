@@ -942,9 +942,9 @@
     list.push(id);
     localStorage.setItem(progressKey(), JSON.stringify(list));
     updateProgressBar();
-    statDiscovered.classList.remove("animar-numero");
+    statDiscovered.classList.remove("animate-number");
     void statDiscovered.offsetWidth;
-    statDiscovered.classList.add("animar-numero");
+    statDiscovered.classList.add("animate-number");
   }
 
   // --- Word of the day ---
