@@ -16,7 +16,6 @@ window.App.i18n.register({
   "suiteBy": "Una app de",
   "metaTitle": "Sinonimia — Diccionario fácil de palabras difíciles",
   "metaDescription": "Diccionario en lenguaje sencillo: palabras técnicas y difíciles de trámites y de salud, explicadas con ejemplos de la vida diaria y sus sinónimos.",
-  "skipToContent": "Saltar al contenido",
   "tagline": "Palabras difíciles, explicadas fácil",
   "fontSize": "Tamaño de letra",
   "decreaseFontSize": "Reducir tamaño de letra",

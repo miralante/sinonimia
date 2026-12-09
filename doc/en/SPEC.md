@@ -183,7 +183,7 @@ retirement pay, or a cheap guesthouse). Sinonimia treats these as **two
 ordinary entries**, each with its own `id` and its own `situacion`, and
 both deliberately use the same text in `palabra` (it isn't disambiguated
 by adding something like "Pensión (money)" to the `palabra` field: each
-entry is already distinguished by its `definicion` and by the topic pill
+entry is already distinguished by its `definition` and by the topic pill
 on its detail page, the same way a paper dictionary numbers senses instead
 of inventing a different headword for each one).
 
@@ -327,7 +327,7 @@ Rules governing gamification:
    target word's (`pickDistractorEntries` in `js/app.js`), and only fall
    back to another word from the same topic if there aren't enough from
    different topics. The hint itself shows the target's topic (a
-   `tema-pill` badge) so that contrast is something the person can
+   `topic-pill` badge) so that contrast is something the person can
    actually see and use, not something they have to already know. That
    way, re-reading the hint or the sentence lets you rule out options
    because they don't fit the topic, instead of having to guess among
@@ -417,7 +417,7 @@ step. Each piece lives in its own file:
    split it into another shard instead of exceeding the limit.
 4. The language is mounted by the shared dropdown in
    `<div id="locale-picker"></div>`; there is no button to add.
-   `<button class="idioma-btn" data-lang="<lang>">XX</button>`.
+   `<button class="lang-btn" data-lang="<lang>">XX</button>`.
 
 None of this touches `js/app.js`: search, routing, progress, and word of
 the day already work for any language that appears in `DICCIONARIOS`.
@@ -454,12 +454,12 @@ the dictionary needs to grow:
    threshold the "Multi-language architecture" section above already
    required, so the topic filter doesn't end up with empty boxes), and
    warns if one language has fallen far behind another in the same
-   category. With `--detalle` it also lists every existing word with its
-   synonyms, definición and ejemplo, so you don't propose a term that's
+   category. With `--detail` it also lists every existing word with its
+   synonyms, definición and example, so you don't propose a term that's
    already covered under another word, or write a new entry that recycles
    an illustrative scenario already used elsewhere in the same category.
    Once you've picked a category and language (step 2), re-run scoped to
-   them — `node scripts/content/content-status.js --detalle --categoria salud
+   them — `node scripts/content/content-status.js --detail --categoria salud
    --lang es` — instead of the unscoped report: this is also the way to
    get this information **without ever opening `js/data.<lang>.js`
    directly**, which at 1MB+/20,000+ lines per language is far too large
@@ -500,8 +500,8 @@ the dictionary needs to grow:
      baseline), downloaded and cached the first time it runs.
 
    Whichever source you use, discard terms that already show up in that
-   category+language's scoped `--detalle` listing, and check each
-   candidate's likely example scenario against the `ejemplo` column
+   category+language's scoped `--detail` listing, and check each
+   candidate's likely example scenario against the `example` column
    already shown there — a category shouldn't lean on the same illustrative
    situation (e.g. "el ayuntamiento le pide que...") for every entry.
    **Don't translate words that already exist in the other language**:
@@ -521,8 +521,8 @@ the dictionary needs to grow:
    independently meets that language's editorial criteria; do not add
    word-for-word translations by default. One-to-many links are supported.
 5. **Write each entry** following this document's easy-read rules to the
-   letter, **in the chosen language** — the whole entry (`definicion`,
-   `sinonimos`, `ejemplo`, `ejemploSinonimo`) goes in `js/data.<lang>.js`,
+   letter, **in the chosen language** — the whole entry (`definition`,
+   `sinonimos`, `example`, `ejemploSinonimo`) goes in `js/data.<lang>.js`,
    never mixed with another language.
 6. **Search OpenSymbols first for the pictogram** with
    `node scripts/content/search-pictogram.js "<term>" <lang>`, using the same

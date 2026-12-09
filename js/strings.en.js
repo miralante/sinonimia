@@ -16,7 +16,6 @@ window.App.i18n.register({
   "suiteBy": "An app by",
   "metaTitle": "Sinonimia — An easy dictionary for hard words",
   "metaDescription": "A plain-language dictionary: hard official and health words explained with everyday examples and simple synonyms.",
-  "skipToContent": "Skip to content",
   "tagline": "Hard words, made easy",
   "fontSize": "Text size",
   "decreaseFontSize": "Decrease text size",

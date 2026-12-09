@@ -27,149 +27,22 @@
   --tam-base: 18px;
   --color-fondo: #fbfaf7;
   --color-texto: #202020;
-  --color-texto-suave: #4a4a4a;
   --color-primario: #0a5c78;
+  --accent: var(--color-primario);
+  --color-on-accent: #ffffff;
   --color-primario-oscuro: #073f52;
   --color-tarjeta: #ffffff;
-  --color-pildora: #eef3f0;
   --color-borde: #d8d3c8;
   --color-acento: #b45309;
   --color-foco: #d6001c;
   --color-peligro: #b91c1c;
   --radio: 14px;
   --fuente: 'Atkinson Hyperlegible', 'Nunito', "Segoe UI", Verdana, Arial, sans-serif;
-  /* Texto legible ENCIMA de los fondos solidos (botones primarios).
-     En oscuro el primario se aclara, asi que el texto tiene que
-     volverse oscuro o el boton quedaria blanco sobre azul claro. */
-  --texto-sobre-primario: #fff;
-  /* Texto sobre el rojo de "borrar mis datos". En oscuro y contraste el
-     rojo se aclara (para que se distinga sobre el fondo), así que el
-     blanco fijo se quedaba ilegible: 2.32:1 y 2.86:1. */
-  --texto-sobre-peligro: #fff;
-  --texto-sobre-acento: #fff;
-  /* La cabecera lleva fondo sólido propio en vez de --color-primario:
-     en oscuro ese primario se aclara a azul y el texto blanco encima
-     quedaba en 2.23:1. Se mantiene oscura con texto claro. */
-  --cabecera-fondo: #0a5c78;
-  --cabecera-fondo-2: #073f52;
-  --cabecera-texto: #fff;
-  --cabecera-texto-punto: #ffd9a8;
-  /* La cabecera compartida (assets/js/suite-chrome.js) pinta sus botones
-     sólidos —el "← Menú" y el "Volver"— con el slot de marca que la app
-     declara. Aqui --accent y --color-on-accent apuntan a los tokens de
-     sinonimia, asi que el boton sale del color de la app y cambia con el
-     tema (claro, oscuro, contraste) sin repetir valores. Sin estos dos
-     tokens el boton caia en un azul que no era de esta app. */
-  --accent: var(--color-primario);
-  --color-on-accent: var(--texto-sobre-primario);
-  /* Alias en ingles de los tokens de sinonimia. Los componentes compartidos
-     (el cajon de ajustes, las plantillas de about/legal) los buscan con
-     estos nombres; sin ellos caian en sus valores de respaldo (una tarjeta
-     blanca con texto oscuro en el tema oscuro) y la pagina legal se
-     quedaba con enlaces claros sobre tarjetas blancas (1.14:1).
-     La pagina .page-about ya los declaraba en su ambito: esto los deja
-     en toda la app. */
-  --color-bg: var(--color-fondo);
-  --color-surface: var(--color-tarjeta);
-  --color-text: var(--color-texto);
-  --color-text-soft: var(--color-texto-suave);
-  --color-border: var(--color-borde);
-  --color-focus: var(--color-foco);
-  /* Version clara del color de la app: la usa el cajon de ajustes para la
-     opcion seleccionada y el bloque compartido para la marca. En el tema
-     oscuro el texto del cajon es claro, asi que ahi la version es oscura. */
-  --accent-soft: #dceef2;
-}
-
-/* -------- Tema oscuro --------
-   Lo activa el conmutador del engranaje con data-theme="dark". El tema por
-   defecto es "light" y el "auto" ya no existe: delegaba en
-   prefers-color-scheme, con lo que en un equipo en oscuro el sitio salía
-   oscuro sin que nadie lo hubiera pedido. El alto contraste es el tercer
-   tema: data-theme="contrast". */
-[data-theme="dark"] {
-  --color-fondo: #14161E;
-  --color-texto: #F2F0EA;
-  --color-texto-suave: #B3B0C8;
-  --color-primario: #6BB4F2;
-  --color-primario-oscuro: #9ACBFA;
-  --color-tarjeta: #1E2230;
-  --color-pildora: #252B33;
-  --color-borde: #39405A;
-  --color-acento: #F0B472;
-  --color-foco: #8FCBFF;
-  --color-peligro: #F2907A;
-  --nota-fondo: #33261E;
-  --nota-borde: #4E3A28;
-  --texto-sobre-primario: #14161E;
-  --texto-sobre-peligro: #14161E;
-  --texto-sobre-acento: #14161E;
-  /* Version oscura del color de la app para la opcion seleccionada del
-     cajon de ajustes: con el azul claro del componente comun, el texto
-     claro de este tema se quedaba a 1.03:1. */
-  --accent-soft: #14343f;
-  /* La cabecera se mantiene oscura en dark con texto claro: si se
-     aclarara con el primario, el logo y el punto perderian contraste. */
-  --cabecera-fondo: #0F2833;
-  --cabecera-fondo-2: #0A1E27;
-  --cabecera-texto: #EAF4FA;
-  --cabecera-texto-punto: #F0B472;
-  --skip-fondo: #0F2833;
-  --skip-texto: #EAF4FA;
-}
-
-/* -------- Alto contraste (data-theme="contrast", el extremo de la serie) --------
-   OJO, al tocar este bloque: el alto contraste de la suite no lo pinta
-   solo esta regla. css/locale-picker.css tiene
-
-       html[data-a11y-contrast="high"] { --color-fondo:#FFF; ... }
-       html[data-a11y-contrast="high"] body { color:#000 !important;
-                                             background:#FFF !important }
-
-   y el cajón pone las dos cosas a la vez (data-theme="contrast" y
-   data-a11y-contrast="high"). Ese selector es tipo+atributo (0,1,1) y
-   gana a [data-theme="contrast"] (0,1,0), así que el papel, el texto y
-   los bordes los manda el bloque compartido en TODA la suite, y aquí
-   solo sobreviven los tokens que ese bloque no declara.
-
-   De ahí las dos reglas que mandan en este bloque:
-   1) Los tokens de superficie --color-tarjeta y --color-pildora van en
-      BLANCO, no en negro: la página es blanca y el texto negro, así que
-      una tarjeta negra dejaba texto negro sobre negro.
-   2) Cada color que aquí se declara tiene que ser legible sobre blanco
-      o llevar encima su --texto-sobre-*. */
-[data-theme="contrast"] {
-  --color-primario: #000000;
-  --color-primario-oscuro: #0044AA;
-  /* La opcion seleccionada del cajon de ajustes va en claro (con el texto
-     oscuro de este tema encima), no en el azul claro del componente comun. */
-  --accent-soft: #dceef2;
-  --color-tarjeta: #FFFFFF;
-  --color-pildora: #FFFFFF;
-  --color-acento: #000000;
-  /* El anillo de foco se ve igual sobre el papel blanco (8:1) y sobre
-     un boton negro (3.4:1). Un amarillo de alto contraste solo se veria
-     sobre negro y desapareceria sobre el papel. */
-  --color-foco: #B00020;
-  --color-peligro: #B00020;
-  --nota-fondo: #FFFFFF;
-  --nota-borde: #000000;
-  --texto-sobre-primario: #FFFFFF;
-  --texto-sobre-peligro: #FFFFFF;
-  --texto-sobre-acento: #FFFFFF;
-  /* La cabecera conserva fondo propio (negro, no el transparente) para
-     que el logo blanco y el punto amarillo no se pierdan. */
-  --cabecera-fondo: #000000;
-  --cabecera-fondo-2: #000000;
-  --cabecera-texto: #FFFFFF;
-  --cabecera-texto-punto: #FFFF00;
-  --skip-fondo: #000000;
-  --skip-texto: #FFFF00;
 }
 
 * { box-sizing: border-box; }
 
-html { font-size: var(--tam-base); scroll-behavior: smooth; overflow-x: hidden; }
+html { font-size: var(--tam-base); scroll-behavior: smooth; }
 
 body {
   margin: 0;
@@ -177,7 +50,6 @@ body {
   color: var(--color-texto);
   font-family: var(--fuente);
   line-height: 1.6;
-  overflow-x: clip;
 }
 
 h1, h2, h3 { line-height: 1.25; }
@@ -192,26 +64,6 @@ input:focus-visible {
   outline-offset: 2px;
 }
 
-.skip-link {
-  position: absolute;
-  left: -999px;
-  top: 0;
-  /* Fondo y texto con tokens distintos: con --color-primario-oscuro en
-     ambos, en modo oscuro el texto quedaba del mismo color que su
-     fondo (1:1, invisible) al cambiar a azul.
-     "!important" no es capricho: las páginas internas tienen
-     `.page-about-app a { color: ... }`, que es más específica que un
-     `.skip-link` suelto y le pisaba el color. */
-  background: var(--skip-fondo, var(--color-primario-oscuro)) !important;
-  color: var(--skip-texto, #fff) !important;
-  padding: 0.75rem 1rem;
-  z-index: 100;
-  border-radius: 0 0 8px 0;
-}
-.skip-link:focus {
-  left: 0;
-}
-
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
@@ -219,20 +71,81 @@ input:focus-visible {
 
 /* ---------- Header ---------- */
 
-/* The home header keeps its colours (the app's tokens); its layout is the shared header block. */
 .cabecera {
-  background: var(--cabecera-fondo, var(--color-primario));
-  color: var(--cabecera-texto, var(--texto-sobre-primario, #fff));
-  /* El lema de la cabecera lo pinta el bloque compartido con el color de
-     texto suave de la app (un gris oscuro) que sobre la banda de color no
-     se leia. Aqui manda el texto de la cabecera. */
-  --suite-tagline-color: var(--cabecera-texto, var(--texto-sobre-primario, #fff));
+  background: var(--color-primario);
+  color: #fff;
+  padding: 1.25rem 1.25rem 1rem;
 }
+
+.cabecera-fila {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.cabecera h1 {
+  margin: 0;
+  font-size: 1.9rem;
+}
+.cabecera h1 a {
+  color: #fff;
+  text-decoration: none;
+}
+.cabecera-punto { color: var(--color-acento); }
 
 .tagline {
   margin: 0;
   opacity: 0.92;
   font-size: 1.05rem;
+}
+
+.a11y-barra {
+  max-width: 900px;
+  margin: 0.9rem auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.a11y-etiqueta { opacity: 0.9; }
+
+.a11y-grupo { display: inline-flex; gap: 0.3rem; }
+
+.idioma-selector {
+  display: inline-flex;
+  gap: 0.3rem;
+  padding-right: 0.6rem;
+  margin-right: 0.3rem;
+  border-right: 1px solid rgba(255,255,255,0.4);
+}
+
+.a11y-barra button {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.6);
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.35rem 0.7rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.a11y-barra button:hover { background: rgba(255,255,255,0.25); }
+
+.idioma-btn.activo,
+.idioma-btn[aria-pressed="true"] {
+  background: var(--color-acento);
+  border-color: var(--color-acento);
+  font-weight: bold;
+}
+
+.a11y-contraste[aria-pressed="true"] {
+  background: #fff;
+  color: var(--color-primario-oscuro);
+  font-weight: bold;
 }
 
 /* ---------- Main content ---------- */
@@ -252,19 +165,17 @@ main {
   margin-bottom: 1.75rem;
 }
 
-.hero-word,
-.hero-progress {
+.hero-palabra,
+.hero-progreso {
   background: var(--color-tarjeta);
   border: 1px solid var(--color-borde);
   border-radius: var(--radio);
   padding: 1.25rem 1.4rem;
 }
 
-.hero-word {
-  /* Gradiente del primario, con el texto del token: en contraste el
-     primario pasa a amarillo puro y el blanco fijo se perdería. */
+.hero-palabra {
   background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-primario-oscuro) 100%);
-  color: var(--texto-sobre-primario, #fff);
+  color: #fff;
   border: none;
 }
 
@@ -276,7 +187,7 @@ main {
   opacity: 0.9;
 }
 
-.hero-word-name {
+.hero-palabra-nombre {
   margin: 0.2rem 0 1rem;
   font-size: 2rem;
   font-weight: bold;
@@ -285,7 +196,7 @@ main {
 .boton-cta {
   display: inline-block;
   background: var(--color-acento);
-  color: var(--texto-sobre-primario, #fff);
+  color: #fff;
   text-decoration: none;
   font-weight: bold;
   font-size: 1.05rem;
@@ -311,56 +222,34 @@ main {
   font-size: 1rem;
 }
 
-.hero-progress {
+.hero-progreso {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 0.85rem;
 }
 
-/* Two independent counters (words discovered, words in the dictionary).
-   Deliberately not shown as a fraction or percentage of each other. */
-.hero-stat {
-  margin: 0;
-  display: flex;
-  align-items: baseline;
-  gap: 0.5rem;
-}
-
-.hero-stat-numero {
+.hero-progreso-texto {
+  margin: 0 0 0.6rem;
   font-weight: bold;
-  font-size: 1.4rem;
   color: var(--color-primario-oscuro);
 }
 
-.hero-stat-numero.animar-numero {
-  animation: destello-progreso 0.6s ease;
-}
-
-.hero-stat-etiqueta {
-  color: var(--color-texto-suave, inherit);
-}
-
-/* Ludia's compact progress track. */
-.barra-progress,
 .barra-progreso {
-  background: var(--color-borde);
-  border: 0;
-  border-radius: 4px;
-  height: 6px;
+  background: var(--color-fondo);
+  border: 1px solid var(--color-borde);
+  border-radius: 999px;
+  height: 1rem;
   overflow: hidden;
 }
 
-.barra-progress-relleno,
 .barra-progreso-relleno {
   height: 100%;
   width: 0;
-  background: var(--color-primario);
-  background-image: repeating-linear-gradient(45deg, rgba(0, 0, 0, 0.18) 0 3px, transparent 3px 6px);
-  border-radius: 4px;
+  background: linear-gradient(90deg, var(--color-acento), var(--color-primario));
+  border-radius: 999px;
   transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
-.barra-progress-relleno.animar-relleno {
+.barra-progreso-relleno.animar-relleno {
   animation: destello-progreso 0.6s ease;
 }
 
@@ -389,7 +278,7 @@ main {
   align-items: stretch;
 }
 
-.buscador-fila #search {
+.buscador-fila #buscar {
   flex: 1;
   /* iOS Safari otherwise keeps the rendered <input> wide enough to fit its
      placeholder in one line, so the two buttons squeeze the field out of
@@ -398,7 +287,7 @@ main {
   min-width: 0;
 }
 
-#search {
+#buscar {
   width: 100%;
   font-size: 1.15rem;
   padding: 0.7rem 0.9rem;
@@ -408,18 +297,15 @@ main {
   color: var(--color-texto);
 }
 
-.help-texto {
+.ayuda-texto {
   margin: 0.4rem 0 0;
   font-size: 0.9rem;
-  /* Gris fijo ilegible sobre el fondo oscuro (#14161E) y en alto
-     contraste; el token de texto suave acompaña a cada tema. */
-  color: var(--color-texto-suave, #4a4a4a);
-}
-
+  color: #4a4a4a;
 .tu-frase-estrellas {
   margin: 0.5rem 0 0.8rem;
   color: var(--color-acento);
   font-weight: bold;
+}
 }
 
 .resultados-info {
@@ -438,7 +324,7 @@ main {
 }
 .filtros-etiqueta { font-weight: bold; }
 
-.filter-btn {
+.filtro-btn {
   background: var(--color-tarjeta);
   border: 2px solid var(--color-borde);
   border-radius: 999px;
@@ -447,11 +333,11 @@ main {
   font-size: 1rem;
   color: var(--color-texto);
 }
-.filter-btn.activo,
-.filter-btn[aria-pressed="true"] {
+.filtro-btn.activo,
+.filtro-btn[aria-pressed="true"] {
   background: var(--color-primario);
   border-color: var(--color-primario);
-  color: var(--texto-sobre-primario, #fff);
+  color: #fff;
   font-weight: bold;
 }
 
@@ -469,14 +355,11 @@ main {
   border-radius: 6px;
   cursor: pointer;
   font-size: 1rem;
-  /* Sin esto el <button> usaba su negro por defecto (buttontext) y en
-     tema oscuro quedaba negro sobre la tarjeta oscura: ilegible. */
-  color: var(--color-texto);
 }
 .alfabeto button.activo {
   background: var(--color-acento);
   border-color: var(--color-acento);
-  color: var(--texto-sobre-primario, #fff);
+  color: #fff;
 }
 .alfabeto button:disabled {
   opacity: 0.35;
@@ -485,7 +368,7 @@ main {
 
 /* ---------- Result cards ---------- */
 
-.cards {
+.tarjetas {
   list-style: none;
   margin: 1.5rem 0 0;
   padding: 0;
@@ -494,7 +377,7 @@ main {
   gap: 1rem;
 }
 
-.card {
+.tarjeta {
   position: relative;
   background: var(--color-tarjeta);
   border: 1px solid var(--color-borde);
@@ -503,20 +386,20 @@ main {
   transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
 
-.card:hover,
-.card:focus-within {
+.tarjeta:hover,
+.tarjeta:focus-within {
   transform: translateY(-4px);
   box-shadow: 0 8px 18px rgba(10, 92, 120, 0.15);
   border-color: var(--color-primario);
 }
 
-.card a.card-enlace {
+.tarjeta a.tarjeta-enlace {
   text-decoration: none;
   color: inherit;
   display: block;
 }
 
-.card-image {
+.tarjeta-imagen {
   display: block;
   width: 100%;
   height: 110px;
@@ -527,16 +410,16 @@ main {
   transition: transform 0.18s ease;
 }
 
-.card:hover .card-image {
+.tarjeta:hover .tarjeta-imagen {
   transform: scale(1.06);
 }
 
-.card-aprendida {
+.tarjeta-aprendida {
   position: absolute;
   top: 0.6rem;
   right: 0.6rem;
   background: var(--color-primario);
-  color: var(--texto-sobre-primario, #fff);
+  color: #fff;
   width: 1.6rem;
   height: 1.6rem;
   border-radius: 50%;
@@ -547,53 +430,19 @@ main {
   font-weight: bold;
 }
 
-.card h3 {
+.tarjeta h3 {
   margin: 0 0 0.25rem;
   color: var(--color-primario-oscuro);
   font-size: 1.3rem;
 }
 
-.card .short-definition {
+.tarjeta .definicion-corta {
   margin: 0.5rem 0 0;
 }
 
 .sin-resultados {
   margin-top: 2rem;
   font-size: 1.1rem;
-}
-
-/* External-search suggestions shown under "no results": wrap to as many rows
-   as the width needs, so nothing overflows at 320px. */
-.sin-resultados-enlaces {
-  list-style: none;
-  margin: 0.75rem 0 0;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-}
-
-.sin-resultados-enlaces li {
-  max-width: 100%;
-}
-
-/* Plain tips under the links (search the Internet, ask your chatbot). */
-.sin-resultados-consejos {
-  margin: 1rem 0 0;
-  padding-left: 1.25rem;
-  overflow-wrap: anywhere;
-}
-
-.sin-resultados-consejos li + li {
-  margin-top: 0.4rem;
-}
-
-.sin-resultados-enlaces a {
-  display: inline-block;
-  max-width: 100%;
-  white-space: normal;   /* .boton-secundario is nowrap; these labels must wrap */
-  text-align: center;
-  overflow-wrap: anywhere;
 }
 
 /* ---------- Detail view ---------- */
@@ -620,7 +469,7 @@ main {
   flex-wrap: wrap;
 }
 
-.detail-image {
+.detalle-imagen {
   width: 110px;
   height: 110px;
   object-fit: contain;
@@ -637,11 +486,6 @@ main {
   color: var(--color-primario-oscuro);
 }
 
-.detail-canonical-name {
-  margin: 0.2rem 0 0;
-  color: var(--color-texto-secundario, #555);
-}
-
 .tema-pill {
   display: inline-block;
   background: var(--color-fondo);
@@ -655,14 +499,14 @@ main {
   margin-top: 0.5rem;
 }
 
-.detail-translations {
+.detalle-traducciones {
   margin-top: 1.5rem;
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
 }
 
-.detail-translation {
+.detalle-traduccion {
   display: inline-block;
   background: var(--color-fondo);
   border: 1px solid var(--color-primario);
@@ -673,8 +517,8 @@ main {
   text-decoration: none;
 }
 
-.detail-translation:hover,
-.detail-translation:focus {
+.detalle-traduccion:hover,
+.detalle-traduccion:focus {
   text-decoration: underline;
 }
 
@@ -713,21 +557,8 @@ span.detalle-navegacion-enlace {
 }
 
 .detalle .definicion {
-  /* Llamada destacada dentro de la ficha: la definición es la respuesta a
-     "¿qué significa esta palabra?" y debe leerse ANTES de los sinónimos y
-     los ejemplos. Caja con fondo neutro del tema, franja izquierda en el
-     naranja de acento (mismo color que los h3 "SE PUEDE DECIR TAMBIÉN" /
-     "EN UNA FRASE DE CADA DÍA" y la barra de .sentences) y tipografía más
-     grande y semibold. En alto-contraste --color-fondo y la tarjeta
-     coinciden; el border-left y el font-weight siguen dándole jerarquía. */
-  font-size: 1.5rem;
-  line-height: 1.45;
-  font-weight: 600;
-  margin: 1.5rem 0 1.5rem;
-  padding: 1rem 1.25rem;
-  background: var(--color-fondo);
-  border-left: 4px solid var(--color-acento);
-  border-radius: var(--radio);
+  font-size: 1.25rem;
+  margin: 0 0 1.25rem;
 }
 
 .detalle h3 {
@@ -738,7 +569,7 @@ span.detalle-navegacion-enlace {
   margin: 1.4rem 0 0.5rem;
 }
 
-.synonyms-list {
+.sinonimos-lista {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -746,51 +577,48 @@ span.detalle-navegacion-enlace {
   flex-wrap: wrap;
   gap: 0.5rem;
 }
-.synonyms-list li {
-  /* Fondo claro fijo: en oscuro la pila quedaba #eef3f0 con texto claro
-     encima (1.02:1). */
-  background: var(--color-pildora, #eef3f0);
+.sinonimos-lista li {
+  background: #eef3f0;
   border: 1px solid var(--color-borde);
   border-radius: 999px;
   padding: 0.3rem 0.9rem;
 }
 
-.sentences {
+.frases {
   border-left: 4px solid var(--color-primario);
   padding-left: 1rem;
   margin: 0;
 }
-.sentences p {
+.frases p {
   margin: 0.4rem 0;
   font-size: 1.15rem;
   animation: aparecer 0.5s ease both;
 }
-.sentences p:nth-child(2) { animation-delay: 0.1s; }
-.sentences p:nth-child(3) { animation-delay: 0.2s; }
+.frases p:nth-child(2) { animation-delay: 0.1s; }
+.frases p:nth-child(3) { animation-delay: 0.2s; }
 
 @keyframes aparecer {
   from { opacity: 0; transform: translateY(6px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
-.detail-image {
+.detalle-imagen {
   animation: aparecer-imagen 0.35s ease both;
 }
 @keyframes aparecer-imagen {
   from { opacity: 0; transform: scale(0.85); }
   to { opacity: 1; transform: scale(1); }
 }
-.sentences .destacado {
+.frases .destacado {
   font-weight: bold;
   color: var(--color-primario-oscuro);
   text-decoration: underline;
   text-decoration-color: var(--color-acento);
   text-decoration-thickness: 2px;
 }
-.sentences .equivale {
+.frases .equivale {
   font-size: 0.95rem;
-  /* Gris fijo: en oscuro el texto salia #4a4a4a sobre #1E2230 (1.79:1). */
-  color: var(--color-texto-suave);
+  color: #4a4a4a;
   margin: 0.3rem 0 0.8rem;
 }
 
@@ -833,7 +661,7 @@ span.detalle-navegacion-enlace {
   font-size: 1.1rem;
 }
 .tu-frase-aviso:empty { display: none; }
-.tu-frase-aviso .your-sentence-text {
+.tu-frase-aviso .tu-frase-texto {
   color: var(--color-primario-oscuro);
   font-style: italic;
 }
@@ -865,7 +693,7 @@ span.detalle-navegacion-enlace {
   margin-top: 1rem;
 }
 
-.juego-menu-option {
+.juego-menu-opcion {
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
@@ -877,8 +705,8 @@ span.detalle-navegacion-enlace {
   color: var(--color-texto);
   transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
-.juego-menu-option:hover,
-.juego-menu-option:focus-visible {
+.juego-menu-opcion:hover,
+.juego-menu-opcion:focus-visible {
   transform: translateY(-4px);
   border-color: var(--color-primario);
   box-shadow: 0 8px 18px rgba(10, 92, 120, 0.15);
@@ -896,7 +724,7 @@ span.detalle-navegacion-enlace {
 }
 
 .juego-menu-desc {
-  color: var(--color-texto-suave);
+  color: #4a4a4a;
 }
 
 .juego-pista {
@@ -910,7 +738,7 @@ span.detalle-navegacion-enlace {
   margin: 1rem 0 1.5rem;
 }
 
-.game-hint-image {
+.juego-pista-imagen {
   width: 100px;
   height: 100px;
   object-fit: contain;
@@ -928,7 +756,7 @@ span.detalle-navegacion-enlace {
   align-self: flex-start;
 }
 
-.game-hint-text {
+.juego-pista-texto {
   margin: 0;
   font-size: 1.3rem;
 }
@@ -959,14 +787,14 @@ span.detalle-navegacion-enlace {
   text-decoration-thickness: 2px;
 }
 
-.game-options {
+.juego-opciones {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 0.75rem;
   margin-bottom: 1rem;
 }
 
-.game-option {
+.juego-opcion {
   font-size: 1.1rem;
   padding: 0.75rem 1rem;
   border: 2px solid var(--color-borde);
@@ -976,26 +804,21 @@ span.detalle-navegacion-enlace {
   cursor: pointer;
   transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
 }
-.game-option:hover:not(:disabled) {
+.juego-opcion:hover:not(:disabled) {
   border-color: var(--color-primario);
   transform: translateY(-2px);
 }
-.game-option:disabled {
+.juego-opcion:disabled {
   cursor: default;
 }
-.game-option.correcta {
+.juego-opcion.correcta {
   background: #dff3e6;
   border-color: #2f9e57;
   color: #1d6b39;
   font-weight: bold;
   animation: acierto-pop 0.35s ease both;
 }
-/* Game 3 (match): the word picked, waiting for its meaning. The outline is a shape, not only a colour. */
-.game-option.seleccionada {
-  outline: 3px solid #1B6CA8;
-  outline-offset: 2px;
-}
-.game-option.incorrecta {
+.juego-opcion.incorrecta {
   background: #fbe4e4;
   border-color: #c94b4b;
   color: #9a2f2f;
@@ -1029,7 +852,7 @@ span.detalle-navegacion-enlace {
 
 .pie-mensaje {
   background: var(--color-primario);
-  color: var(--texto-sobre-primario, #fff);
+  color: #fff;
 }
 
 .pie-mensaje p {
@@ -1044,70 +867,133 @@ span.detalle-navegacion-enlace {
   max-width: 900px;
   margin: 0 auto;
   padding: 0.75rem 1.25rem 1.5rem;
-  /* Gris fijo #9a9a9a daba 2.7:1 sobre el crema claro. El token de
-     texto suave acompaña a cada tema. */
-  color: var(--color-texto-suave, #6b6b6b);
+  color: #9a9a9a;
   font-size: 0.65rem;
 }
 
 .pie-creditos a {
-  color: var(--color-texto-suave, #6b6b6b);
+  color: #9a9a9a;
 }
 
 .pie-proyectos {
   max-width: 900px;
   margin: 0 auto;
   padding: 0 1.25rem 1.5rem;
-  /* Gris fijo #9a9a9a: 2.7:1 sobre el crema claro y 2.4:1 sobre el papel
-     del alto contraste. Antes solo se tapaba con un parche específico de
-     ese modo; el token acompaña a cada tema. */
-  color: var(--color-texto-suave, #6b6b6b);
+  color: #9a9a9a;
   font-size: 0.65rem;
 }
 
 .pie-proyectos a {
-  color: var(--color-texto-suave, #6b6b6b);
+  color: #9a9a9a;
 }
 
-/* ---------- High contrast ----------
-   El alto contraste ya no se pinta con una clase propia. Lo aplica el
-   cajón de ajustes compartido con data-theme="contrast" y
-   data-a11y-contrast="high", igual que en las otras 7 apps. Antes
-   convivían dos caminos con paletas distintas (esta: fondo negro y
-   texto amarillo; la del cajón: papel blanco y texto negro), así que el
-   botón de la cabecera y la casilla del cajón llegaban a temas
-   diferentes.
+body.alto-contraste .pie-mensaje {
+  background: #000;
+  border-top: 3px solid #fff;
+}
+body.alto-contraste .pie-creditos {
+  color: #d0d0d0;
+}
+body.alto-contraste .pie-creditos a {
+  color: #ffff00;
+}
+body.alto-contraste .pie-proyectos {
+  color: #d0d0d0;
+}
+body.alto-contraste .pie-proyectos a {
+  color: #ffff00;
+}
 
-   El papel en alto contraste es blanco (lo fija el bloque compartido
-   de css/locale-picker.css), así que de todo el bloque anterior solo
-   sobrevive lo que sigue siendo útil sobre blanco: bordes más
-   gruesos, el contorno de los botones y el borde del estado activo.
-   Los colores de texto y de fondo ya salen de los tokens. */
-[data-theme="contrast"] .tarjeta,
-[data-theme="contrast"] .detalle,
-[data-theme="contrast"] .juego-menu-option,
-[data-theme="contrast"] .game-option {
+/* ---------- High contrast ---------- */
+
+body.alto-contraste {
+  --color-fondo: #000000;
+  --color-texto: #ffffff;
+  --color-primario: #000000;
+  --color-primario-oscuro: #ffff00;
+  --color-tarjeta: #000000;
+  --color-borde: #ffffff;
+  --color-acento: #ffff00;
+  --color-foco: #00e5ff;
+}
+body.alto-contraste .cabecera {
+  border-bottom: 3px solid #ffffff;
+}
+body.alto-contraste a { color: #ffff00; }
+body.alto-contraste .a11y-barra button {
+  background: #000;
+  border-color: #fff;
+}
+body.alto-contraste .idioma-btn.activo,
+body.alto-contraste .idioma-btn[aria-pressed="true"] {
+  background: #ffff00;
+  color: #000;
+  border-color: #ffff00;
+}
+body.alto-contraste .filtro-btn.activo,
+body.alto-contraste .filtro-btn[aria-pressed="true"] {
+  background: #ffff00;
+  color: #000;
+  border-color: #ffff00;
+}
+body.alto-contraste .tarjeta,
+body.alto-contraste .detalle {
   border-width: 2px;
 }
-
-/* El botón primario no lleva borde (se apoya en su sombra), y una
-   sombra no separa nada de un papel blanco: necesita contorno. */
-[data-theme="contrast"] .boton-cta {
-  border: 2px solid #000000;
+body.alto-contraste .sinonimos-lista li {
+  background: #000;
+  color: #fff;
+}
+body.alto-contraste .frases .destacado {
+  color: #ffff00;
+}
+body.alto-contraste .hero-palabra {
+  background: #000;
+  border: 2px solid #ffff00;
+}
+body.alto-contraste .hero-progreso {
+  border-width: 2px;
+}
+body.alto-contraste .boton-cta {
+  background: #ffff00;
+  color: #000;
   box-shadow: none;
 }
-
-[data-theme="contrast"] .juego-menu-option:hover,
-[data-theme="contrast"] .juego-menu-option:focus-visible {
-  border-color: #000000;
+body.alto-contraste .barra-progreso-relleno {
+  background: #ffff00;
 }
-
-/* Las respuestas correctas e incorrectas del juego traen verde y rojo
-   claros fijos (#dff3e6 / #fbe4e4). Sobre papel blanco se leen bien,
-   pero el borde de color se perdía, así que se refuerza. */
-[data-theme="contrast"] .game-option.correcta,
-[data-theme="contrast"] .game-option.incorrecta {
-  border-width: 3px;
+body.alto-contraste .tarjeta-aprendida {
+  background: #ffff00;
+  color: #000;
+}
+body.alto-contraste .juego-opcion.correcta {
+  background: #000;
+  border-color: #ffff00;
+  color: #ffff00;
+}
+body.alto-contraste .juego-opcion.incorrecta {
+  background: #000;
+  border-color: #fff;
+  color: #fff;
+}
+body.alto-contraste .juego-mensaje-correcto,
+body.alto-contraste .juego-mensaje-incorrecto,
+body.alto-contraste .juego-aciertos,
+body.alto-contraste .tu-frase-aviso .tu-frase-texto {
+  color: #ffff00;
+}
+body.alto-contraste .juego-menu-opcion {
+  border-width: 2px;
+}
+body.alto-contraste .juego-menu-opcion:hover,
+body.alto-contraste .juego-menu-opcion:focus-visible {
+  border-color: #ffff00;
+}
+body.alto-contraste .juego-pista-frase .hueco,
+body.alto-contraste .juego-pista-frase .destacado {
+  color: #ffff00;
+  border-color: #ffff00;
+  text-decoration-color: #ffff00;
 }
 
 /* ---------- Responsive ---------- */
@@ -1119,7 +1005,7 @@ span.detalle-navegacion-enlace {
   .buscador-fila {
     flex-wrap: wrap;
   }
-  .buscador-fila #search {
+  .buscador-fila #buscar {
     flex-basis: 100%;
   }
 }
@@ -1128,18 +1014,10 @@ span.detalle-navegacion-enlace {
   .cabecera h1 { font-size: 1.5rem; }
   .detalle h2 { font-size: 1.7rem; }
   .detalle { padding: 1.1rem 1.1rem 1.5rem; }
-  /* Phones: give the content the full width. The 1.25rem gutters (at an
-     18px root) plus the card padding left barely ~300px of a 390px iPhone
-     screen for the result text. */
-  main { padding-left: 0.75rem; padding-right: 0.75rem; }
-  .cards { grid-template-columns: 1fr; gap: 0.75rem; }
-  .card { padding: 0.8rem 0.85rem; }
 }
 
 /* ==========================================================================
- * Pages: /about/ (about/index.html), /legal/ (legal/index.html,
- * legal/privacidad.html), /about-app/ (about-app/index.html)
- * and 404.html.
+ * Pages: /about/ (about/index.html, legal/) and 404.html.
  *
  * These pages were originally served with their own <style> blocks. They
  * have been moved here so they satisfy the strict `style-src-elem 'self'`
@@ -1148,43 +1026,28 @@ span.detalle-navegacion-enlace {
  *
  * All selectors are scoped to a wrapper class on <body>:
  *   .page-about       — about/index.html (project presentation)
- *   .page-legal       — legal/index.html (legal notice index)
- *   .page-privacidad  — legal/privacidad.html (privacy policy)
- *   .page-about-app      — about-app/index.html (achievements)
+ *   .page-legal  — legal/ (privacy policy)
  *   .page-404         — 404.html (Cloudflare Pages not-found response)
  *
- * Informational pages share the same page shell and design tokens
- * (hero header with language picker, cards and footer with
- * back-to-dict buttons); privacy only differs in narrower max-width
- * and a few list-style tweaks. Single .envoltorio + shared .cabecera
- * / .btn / .lang-btn / .pie-* / .pie-nota rules cover all of them.
+ * Layout is the same on both /about/ pages (hero header with language
+ * picker + sections in cards + footer with back-to-dict buttons);
+ * privacidad only differs in narrower max-width and a few list-style
+ * tweaks. Single .envoltorio + shared .cabecera / .btn / .idioma-btn
+ * / .pie-about / .pie-nota / .pie-nota rules cover both.
  * ========================================================================== */
+
 .page-about,
 .page-legal,
-.page-about-app,
-.page-404,
-.page-privacidad {
-  /* Estas páginas informativas (about, about-app y legal) son una plantilla
-     aparte con su propia paleta. Redeclarar aquí los tokens a valores
-     claros los pisaba y anulaba la paleta oscura del tema entero: el
-     skip-link quedaba con el texto del mismo color que su fondo y
-     los botones de borrar, blancos sobre rojo claro. Se mantienen los
-     valores de claro solo como override de :root, y cada tema los
-     sobreescribe con su propio juego. */
+.page-config,
+.page-404 {
   --color-fondo: #fbfaf7;
   --color-texto: #202020;
-  --color-texto-suave: #4a4a4a;
   --color-primario: #0a5c78;
   --color-primario-oscuro: #073f52;
   --color-tarjeta: #ffffff;
-  --color-pildora: #eef3f0;
   --color-borde: #d8d3c8;
   --color-acento: #b45309;
   --color-foco: #d6001c;
-  --color-peligro: #b91c1c;
-  --texto-sobre-primario: #fff;
-  --texto-sobre-peligro: #fff;
-  --texto-sobre-acento: #fff;
   --acento-tramites: #0a5c78;
   --acento-salud: #b4304a;
   --acento-vida-diaria: #b45309;
@@ -1198,125 +1061,25 @@ span.detalle-navegacion-enlace {
   font-family: var(--fuente);
   line-height: 1.6;
 }
-
-/* Vocabulario de la plantilla About (about/styles.css de la suite).
-   Se define en el body, así que los temas oscuro y contraste de arriba
-   se reflejan aquí sin repetir valores. */
-.page-about {
-  --color-bg: var(--color-fondo);
-  --color-surface: var(--color-tarjeta);
-  --color-text: var(--color-texto);
-  --color-text-soft: var(--color-texto-suave);
-  --color-border: var(--color-borde);
-  --color-focus: var(--color-foco);
-  --accent: var(--color-primario);
-  --radius: var(--radio);
-  --space: 1rem;
-  --text-small: 0.9rem;
-  --text-base: 1.05rem;
-  --text-large: 1.4rem;
-  --text-title: 2.2rem;
-}
-
-/* Las mismas páginas en tema oscuro y en alto contraste. Sin esto
-   quedan siempre en claro, por muy oscuro que esté el sistema o
-   por mucho que la persona haya forzado el tema. */
-[data-theme="dark"] .page-about,
-[data-theme="dark"] .page-legal,
-[data-theme="dark"] .page-about-app,
-[data-theme="dark"] .page-404,
-[data-theme="dark"] .page-privacidad {
-  --color-fondo: #14161E;
-  --color-texto: #F2F0EA;
-  --color-texto-suave: #B3B0C8;
-  --color-primario: #6BB4F2;
-  --color-primario-oscuro: #9ACBFA;
-  --color-tarjeta: #1E2230;
-  --color-pildora: #252B33;
-  --color-borde: #39405A;
-  --color-acento: #F0B472;
-  --color-foco: #8FCBFF;
-  --color-peligro: #F2907A;
-  --nota-fondo: #33261E;
-  --nota-borde: #4E3A28;
-  --texto-sobre-primario: #14161E;
-  --texto-sobre-peligro: #14161E;
-  --texto-sobre-acento: #14161E;
-  --cabecera-fondo: #0F2833;
-  --cabecera-fondo-2: #0A1E27;
-  --cabecera-texto: #EAF4FA;
-  --cabecera-texto-punto: #F0B472;
-  --acento-tramites: #6BB4F2;
-  --acento-salud: #F09BC0;
-  --acento-vida-diaria: #F0B472;
-  --acento-finanzas: #7BD389;
-  --acento-vivienda: #C3A0F0;
-  --acento-trabajo: #8FCBFF;
-  --acento-legal: #E0B85C;
-}
-
-/* Mismo juego que el [data-theme="contrast"] de arriba, y por el mismo
-   motivo: estas páginas redeclaran los tokens sobre el <body>, así que
-   sus valores ganan a los de html y no pueden quedarse en la paleta
-   negra de la cabecera del bloque. El papel es blanco (lo fija el
-   bloque compartido de locale-picker.css) y una tarjeta negra dejaba
-   texto negro sobre negro. */
-[data-theme="contrast"] .page-about,
-[data-theme="contrast"] .page-legal,
-[data-theme="contrast"] .page-about-app,
-[data-theme="contrast"] .page-404,
-[data-theme="contrast"] .page-privacidad {
-  --color-fondo: #FFFFFF;
-  --color-texto: #000000;
-  --color-texto-suave: #202020;
-  --color-borde: #000000;
-  --color-primario: #000000;
-  --color-primario-oscuro: #0044AA;
-  --color-tarjeta: #FFFFFF;
-  --color-pildora: #FFFFFF;
-  --color-acento: #000000;
-  --color-foco: #B00020;
-  --color-peligro: #B00020;
-  --nota-fondo: #FFFFFF;
-  --nota-borde: #000000;
-  --texto-sobre-primario: #FFFFFF;
-  --texto-sobre-peligro: #FFFFFF;
-  --texto-sobre-acento: #FFFFFF;
-  --cabecera-fondo: #000000;
-  --cabecera-fondo-2: #000000;
-  --cabecera-texto: #FFFFFF;
-  --cabecera-texto-punto: #FFFF00;
-  --acento-tramites: #0044AA;
-  --acento-salud: #B00020;
-  --acento-vida-diaria: #7A3B00;
-  --acento-finanzas: #1E5B33;
-  --acento-vivienda: #4A2E7A;
-  --acento-trabajo: #1B3B6F;
-  --acento-legal: #4A3A00;
-}
-
-/* Opción "Auto": sin tema forzado, estas páginas siguen al sistema.
-   El botón "← Menú" de la cabecera queda fuera: es un control con relleno
-   (el color de la app) y su texto es el "sobre ese color"; con esta regla
-   su etiqueta tomaba el primario oscuro sobre el propio relleno y se
-   quedaba ilegible (1.53:1). */
-.page-about a:not(.suite-chrome-menu),
-.page-legal a:not(.suite-chrome-menu),
-.page-about-app a:not(.suite-chrome-menu),
-.page-404 a:not(.suite-chrome-menu) { color: var(--color-primario-oscuro); }
+.page-about a,
+.page-legal a,
+.page-config a,
+.page-404 a { color: var(--color-primario-oscuro); }
 .page-about :focus-visible,
 .page-legal :focus-visible,
-.page-about-app :focus-visible,
+.page-config :focus-visible,
 .page-404 :focus-visible { outline: 3px solid var(--color-foco); outline-offset: 2px; }
 .page-about html,
 .page-legal html,
-.page-about-app html,
+.page-config html,
 .page-404 html { scroll-behavior: smooth; }
 
+.page-about .envoltorio { max-width: 900px; }
 .page-legal .envoltorio { max-width: 760px; }
-.page-about-app .envoltorio { max-width: 760px; }
+.page-config .envoltorio { max-width: 760px; }
+.page-about .envoltorio,
 .page-legal .envoltorio,
-.page-about-app .envoltorio { margin: 0 auto; padding: 0 1.25rem 4rem; }
+.page-config .envoltorio { margin: 0 auto; padding: 0 1.25rem 4rem; }
 
 /* --- 404.html: the "page not found" landing (see also 404.html). --- */
 .page-404 .error-404 {
@@ -1338,7 +1101,7 @@ span.detalle-navegacion-enlace {
   margin: 0 0 0.75rem;
   color: var(--color-texto);
 }
-.page-404 .error-404-description {
+.page-404 .error-404-descripcion {
   margin: 0 auto 1.5rem;
   max-width: 32rem;
   color: var(--color-texto);
@@ -1348,104 +1111,112 @@ span.detalle-navegacion-enlace {
   font-weight: 600;
   color: var(--color-primario-oscuro);
 }
-.page-404 .error-404-actions {
+.page-404 .error-404-acciones {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
   justify-content: center;
 }
-.page-404 .error-404-actions .boton-cta { min-width: 12rem; }
+.page-404 .error-404-acciones .boton-cta { min-width: 12rem; }
 @media (max-width: 480px) {
   .page-404 .error-404-codigo { font-size: 3.75rem; }
   .page-404 .error-404-encabezado { font-size: 1.35rem; }
-  .page-404 .error-404-actions .boton-cta { width: 100%; }
+  .page-404 .error-404-acciones .boton-cta { width: 100%; }
 }
 
-/* El botón de la cabecera se pinta sobre --color-primario, así que su
-   texto tiene que ser el "sobre primario". Sin esta regla gana el color
-   de enlace de `.page-* a` / `.boton-cta` y queda tono sobre tono
-   (1.53:1 sobre el azul de la cabecera, 1.00:1 en alto contraste). */
-.page-legal header.cabecera .boton-cta,
-.page-legal header.cabecera .boton-cta:visited,
-.page-about-app header.cabecera .boton-cta,
-.page-about-app header.cabecera .boton-cta:visited,
-.page-404 header.cabecera .boton-cta,
-.page-404 header.cabecera .boton-cta:visited,
-.page-privacidad header.cabecera .boton-cta,
-.page-privacidad header.cabecera .boton-cta:visited {
-  color: var(--cabecera-texto, var(--texto-sobre-primario, #fff));
-  background: var(--cabecera-boton-fondo, transparent);
-  border-color: var(--cabecera-texto, var(--texto-sobre-primario, #fff));
-}
-
-/* Los botones del cuerpo del 404 van sobre --color-primario / acento
-   sólidos, así que también necesitan el texto "sobre" ese color y no el
-   de enlace, que se leía a 1.30:1 sobre el azul. */
-.page-404 .error-404 .boton-cta {
-  color: var(--texto-sobre-primario, #fff);
-}
-.page-404 .error-404 .boton-cta.boton-secundario {
-  background: var(--color-primario);
-  color: var(--texto-sobre-primario, #fff);
-  border-color: var(--texto-sobre-primario, #fff);
-}
-.page-404 .error-404 .boton-cta:not(.boton-secundario) {
-  background: var(--color-acento);
-  color: var(--texto-sobre-acento, #fff);
-  border-color: var(--texto-sobre-acento, #fff);
-}
-
+.page-about header.cabecera,
 .page-legal header.cabecera,
-.page-about-app header.cabecera,
-.page-404 header.cabecera,
-.page-privacidad header.cabecera {
-  /* El gradiente va con los tokens de cabecera, no con --color-primario:
-     en oscuro ese primario se aclara a azul y el `color: #fff` fijo
-     quedaba en 2.23:1. Se aplica a las cuatro páginas internas: si
-     falta en alguna, su cabecera se queda sin fondo y el texto blanco
-     queda sobre el crema de la página (1.04:1). */
-  background: linear-gradient(135deg, var(--cabecera-fondo, var(--color-primario)) 0%, var(--cabecera-fondo-2, var(--color-primario-oscuro)) 100%);
-  color: var(--cabecera-texto, #fff);
+.page-config header.cabecera {
+  background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-primario-oscuro) 100%);
+  color: #fff;
   text-align: center;
 }
+.page-about header.cabecera { padding: 2.5rem 1.25rem 2rem; }
 .page-legal header.cabecera { padding: 2rem 1.25rem 1.75rem; }
-.page-about-app header.cabecera { padding: 2rem 1.25rem 1.75rem; }
+.page-config header.cabecera { padding: 2rem 1.25rem 1.75rem; }
+.page-about header.cabecera .envoltorio,
 .page-legal header.cabecera .envoltorio,
-.page-about-app header.cabecera .envoltorio { padding: 0 1.25rem; }
-.page-legal .logo-about { font-size: 2.5rem; line-height: 1; margin-bottom: 0.25rem; }
-.page-about-app .logo-about { font-size: 2.5rem; line-height: 1; margin-bottom: 0.25rem; }
-.page-legal header.cabecera h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
-.page-about-app header.cabecera h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
-.page-legal header.cabecera h1 span,
-.page-about-app header.cabecera h1 span { color: #ffd7a8; }
-.page-legal .lema { margin: 0; font-size: 1rem; opacity: 0.92; }
-.page-about-app .lema { margin: 0; font-size: 1rem; opacity: 0.92; }
+.page-config header.cabecera .envoltorio { padding: 0 1.25rem; }
 
+.page-about .idioma-selector { margin-bottom: 1.5rem; }
+.page-legal .idioma-selector { margin-bottom: 1.25rem; }
+.page-config .idioma-selector { margin-bottom: 1.25rem; }
+.page-about .idioma-btn,
+.page-legal .idioma-btn,
+.page-config .idioma-btn {
+  font: inherit;
+  font-weight: 700;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+.page-about .idioma-btn[aria-pressed="true"],
+.page-legal .idioma-btn[aria-pressed="true"],
+.page-config .idioma-btn[aria-pressed="true"] {
+  background: #fff;
+  color: var(--color-primario-oscuro);
+  border-color: #fff;
+}
+.page-about .idioma-btn + .idioma-btn,
+.page-legal .idioma-btn + .idioma-btn,
+.page-config .idioma-btn + .idioma-btn { margin-left: 0.5rem; }
+.page-about .aviso-ruta {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 10px;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  max-width: 32rem;
+  margin: 0 auto 1.5rem;
+}
+.page-about .logo-about { font-size: 3rem; line-height: 1; margin-bottom: 0.25rem; }
+.page-legal .logo-about { font-size: 2.5rem; line-height: 1; margin-bottom: 0.25rem; }
+.page-config .logo-about { font-size: 2.5rem; line-height: 1; margin-bottom: 0.25rem; }
+.page-about header.cabecera h1 { margin: 0 0 0.25rem; font-size: 2.2rem; }
+.page-legal header.cabecera h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
+.page-config header.cabecera h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
+.page-about header.cabecera h1 span,
+.page-legal header.cabecera h1 span,
+.page-config header.cabecera h1 span { color: #ffd7a8; }
+.page-about .lema { margin: 0 0 1rem; font-size: 1.1rem; opacity: 0.92; }
+.page-legal .lema { margin: 0; font-size: 1rem; opacity: 0.92; }
+.page-config .lema { margin: 0; font-size: 1rem; opacity: 0.92; }
+.page-about .entradilla { max-width: 40rem; margin: 0 auto 1.75rem; font-size: 1.05rem; }
+
+.page-about nav.indice,
 .page-legal nav.indice,
-.page-about-app nav.indice {
+.page-config nav.indice {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.5rem 1.25rem;
   font-size: 0.95rem;
 }
+.page-about nav.indice { margin-top: 0; }
 .page-legal nav.indice { margin-top: 1.25rem; }
-.page-about-app nav.indice { margin-top: 1.25rem; }
+.page-config nav.indice { margin-top: 1.25rem; }
+.page-about nav.indice a,
 .page-legal nav.indice a,
-.page-about-app nav.indice a {
-  /* Sobre la cabecera (azul solido), el color de enlace se leia a
-     1.53:1. Va con el token de cabecera, que si se adapta al tema. */
-  color: var(--cabecera-texto, #fff);
+.page-config nav.indice a {
+  color: #fff;
   text-decoration: none;
   border-bottom: 2px solid rgba(255, 255, 255, 0.4);
   padding-bottom: 2px;
 }
+.page-about nav.indice a:hover,
+.page-about nav.indice a:focus-visible,
 .page-legal nav.indice a:hover,
 .page-legal nav.indice a:focus-visible,
-.page-about-app nav.indice a:hover,
-.page-about-app nav.indice a:focus-visible { border-color: var(--cabecera-texto, #ffd7a8); }
+.page-config nav.indice a:hover,
+.page-config nav.indice a:focus-visible { border-color: #ffd7a8; }
 
-.page-about-app main section {
+.page-about main section,
+.page-legal main section,
+.page-config main section {
   background: var(--color-tarjeta);
   border: 1px solid var(--color-borde);
   border-radius: 12px;
@@ -1453,7 +1224,8 @@ span.detalle-navegacion-enlace {
   margin: 2rem 0;
   scroll-margin-top: 1rem;
 }
-.page-about-app main section {
+.page-legal main section,
+.page-config main section {
   background: var(--color-tarjeta);
   border: 1px solid var(--color-borde);
   border-radius: 12px;
@@ -1461,25 +1233,76 @@ span.detalle-navegacion-enlace {
   margin: 1.5rem 0;
   scroll-margin-top: 1rem;
 }
-.page-about-app main h2 {
+.page-about main h2,
+.page-legal main h2,
+.page-config main h2 {
   color: var(--color-primario-oscuro);
   margin-top: 0;
   border-bottom: 2px solid var(--color-borde);
   padding-bottom: 0.5rem;
 }
-.page-about-app main h2 { font-size: 1.25rem; }
-.page-about-app main h3 { margin-top: 0; font-size: 1.05rem; }
-.page-about-app main p,
-.page-about-app main li { font-size: 1rem; }
-.page-about-app main ul { padding-left: 1.25rem; }
-.page-about-app main li { margin-bottom: 0.5rem; }
+.page-about main h2 { font-size: 1.4rem; }
+.page-legal main h2 { font-size: 1.25rem; }
+.page-config main h2 { font-size: 1.25rem; }
+.page-about main h3 { margin-top: 0; }
+.page-legal main h3 { margin-top: 0; font-size: 1.05rem; }
+.page-config main h3 { margin-top: 0; font-size: 1.05rem; }
+.page-legal main p,
+.page-legal main li { font-size: 1rem; }
+.page-config main p,
+.page-config main li { font-size: 1rem; }
+.page-legal main ul { padding-left: 1.25rem; }
+.page-config main ul { padding-left: 1.25rem; }
+.page-legal main li { margin-bottom: 0.5rem; }
+.page-config main li { margin-bottom: 0.5rem; }
 
+.page-about .grid-principios,
+.page-about .grid-areas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+.page-about .principio,
+.page-about .area {
+  background: var(--color-fondo);
+  border: 1px solid var(--color-borde);
+  border-left: 5px solid var(--acento, var(--color-primario));
+  border-radius: 10px;
+  padding: 1rem 1.1rem;
+}
+.page-about .principio h3,
+.page-about .area h3 {
+  font-size: 1.05rem;
+  color: var(--color-primario-oscuro);
+}
+.page-about .principio p,
+.page-about .area p { margin-bottom: 0; font-size: 0.95rem; }
+.page-about .area-cifra {
+  font-weight: 700;
+  color: var(--acento, var(--color-acento));
+  margin-top: 0.4rem !important;
+}
+.page-about .cifras {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 1rem;
+  margin: 0 0 1.5rem;
+}
+.page-about .cifra {
+  text-align: center;
+  background: var(--color-fondo);
+  border: 1px solid var(--color-borde);
+  border-radius: 10px;
+  padding: 1rem 0.5rem;
+}
+.page-about .cifra strong { display: block; font-size: 1.8rem; color: var(--color-acento); }
+.page-about .cifra span { font-size: 0.9rem; }
+.page-about .lista-colaborar li { margin-bottom: 0.75rem; }
 
 .page-legal .resumen {
-  /* Fondo y borde con tokens: fijos, el crema claro se quedaba en el
-     tema oscuro y el texto claro encima quedaba en 1.06:1. */
-  background: var(--nota-fondo, #fdf6e7);
-  border: 1px solid var(--nota-borde, #e8d8a8);
+  background: #fdf6e7;
+  border: 1px solid #e8d8a8;
   border-left: 5px solid var(--color-acento);
   border-radius: 10px;
   padding: 1rem 1.25rem;
@@ -1500,9 +1323,12 @@ span.detalle-navegacion-enlace {
 }
 .page-legal .dato strong { color: var(--color-primario-oscuro); }
 
-.page-legal footer[class*="pie-"],
-.page-privacidad footer[class*="pie-"],
-.page-about-app footer[class*="pie-"] {
+/* The wrapper of the shared footer. It is a <div>, not a <footer>: the page's
+   only <footer> is the shared mount (js/suite-chrome.js). The rule names the
+   class, not the element, so the wrapper can be any tag. */
+.page-about .pie-about,
+.page-legal .pie-about,
+.page-config .pie-about {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -1511,10 +1337,10 @@ span.detalle-navegacion-enlace {
 }
 .page-about .btn,
 .page-legal .btn,
-.page-about-app .btn,
+.page-config .btn,
 .page-about .boton-cta,
 .page-legal .boton-cta,
-.page-about-app .boton-cta {
+.page-config .boton-cta {
   display: inline-block;
   font: inherit;
   font-weight: 700;
@@ -1529,62 +1355,45 @@ span.detalle-navegacion-enlace {
 .page-about .btn:focus-visible,
 .page-legal .btn:hover,
 .page-legal .btn:focus-visible,
-.page-about-app .btn:hover,
-.page-about-app .btn:focus-visible { background: var(--color-primario); color: var(--texto-sobre-primario, #fff); }
+.page-config .btn:hover,
+.page-config .btn:focus-visible { background: var(--color-primario); color: #fff; }
 .page-about .pie-nota,
 .page-legal .pie-nota,
-.page-about-app .pie-nota {
+.page-config .pie-nota {
   text-align: center;
   font-size: 0.85rem;
-  /* Gris fijo #666 daba 5.3:1 en claro pero se quedaba igual en
-     oscuro; con el token acompaña a cada tema. */
-  color: var(--color-texto-suave, #666);
+  color: #666;
   padding: 1.5rem 1.25rem 0;
 }
 
-/* `[data-lang-block]` driven visibility: scoped to the static template
- * pages only, so we don't accidentally hide anything elsewhere if a future
- * page reuses the attribute.
- *
- * These rules are `!important` on purpose. The attribute is what decides
- * which language is on screen, and plain rules lose: `.page-about-app
- * nav.indice { display: flex }` and `.page-about-app .boton-peligro
- * { display: inline-block }` are later and at least as specific, so nine
- * Spanish blocks stayed on screen after switching to English (the nav, the
- * section leads, the storage keys and the delete button). It never showed
- * while the dropdown on this page was dead — nobody could switch language,
- * so nothing to look wrong.
- *
- * `.page-privacidad` was missing from every group here: both languages were
- * visible at once and the switcher looked broken because it set `data-lang`
- * and no rule listened.
+/* `[data-lang-block]` driven visibility: scoped to /about/ pages only so
+ * we don't accidentally hide anything elsewhere if a future page reuses
+ * the attribute.
  */
 .page-about [data-lang-block],
 .page-legal [data-lang-block],
-.page-about-app [data-lang-block],
-.page-privacidad [data-lang-block] { display: none !important; }
-html[data-lang="es"] .page-about [data-lang-block="es"],
-html[data-lang="es"] .page-legal [data-lang-block="es"],
-html[data-lang="es"] .page-about-app [data-lang-block="es"],
-html[data-lang="es"] .page-privacidad [data-lang-block="es"] { display: block !important; }
-html[data-lang="en"] .page-about [data-lang-block="en"],
-html[data-lang="en"] .page-legal [data-lang-block="en"],
-html[data-lang="en"] .page-about-app [data-lang-block="en"],
-html[data-lang="en"] .page-privacidad [data-lang-block="en"] { display: block !important; }
-html[data-lang="es"] .page-about span[data-lang-block="es"],
-html[data-lang="en"] .page-about span[data-lang-block="en"],
-html[data-lang="es"] .page-legal span[data-lang-block="es"],
-html[data-lang="en"] .page-legal span[data-lang-block="en"],
-html[data-lang="es"] .page-about-app span[data-lang-block="es"],
-html[data-lang="en"] .page-about-app span[data-lang-block="en"],
-html[data-lang="es"] .page-privacidad span[data-lang-block="es"],
-html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inline !important; }
+.page-config [data-lang-block] { display: none; }
+.page-about html[data-lang="es"] [data-lang-block="es"],
+.page-legal html[data-lang="es"] [data-lang-block="es"],
+.page-config html[data-lang="es"] [data-lang-block="es"] { display: block; }
+.page-about html[data-lang="en"] [data-lang-block="en"],
+.page-legal html[data-lang="en"] [data-lang-block="en"],
+.page-config html[data-lang="en"] [data-lang-block="en"] { display: block; }
+.page-about html[data-lang="es"] span[data-lang-block="es"],
+.page-about html[data-lang="en"] span[data-lang-block="en"],
+.page-legal html[data-lang="es"] span[data-lang-block="es"],
+.page-legal html[data-lang="en"] span[data-lang-block="en"],
+.page-config html[data-lang="es"] span[data-lang-block="es"],
+.page-config html[data-lang="en"] span[data-lang-block="en"] { display: inline; }
 
-/* --- Shared page-shell styles. The About the app page shows achievements;
- * its interactive behavior lives in JavaScript, not in CSS.
+/* --- config.html: settings / data-reset page (suite-wide §B.6.2
+ * contract). The reset is a destructive action, so the button is given
+ * the loudest available token (--color-peligro, AAA contrast against
+ * white at 7.6:1) and the two-step confirmation lives in config.js,
+ * not in CSS.
  */
-.page-about-app main section { padding: 1.5rem 1.5rem 1.75rem; }
-.page-about-app .lista-datos {
+.page-config main section { padding: 1.5rem 1.5rem 1.75rem; }
+.page-config .lista-datos {
   list-style: none;
   padding: 0;
   margin: 1rem 0 0;
@@ -1592,7 +1401,7 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   grid-template-columns: 1fr;
   gap: 0.75rem;
 }
-.page-about-app .lista-datos li {
+.page-config .lista-datos li {
   background: var(--color-fondo);
   border: 1px solid var(--color-borde);
   border-radius: 10px;
@@ -1600,32 +1409,30 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   font-size: 1rem;
   line-height: 1.5;
 }
-.page-about-app .lista-datos li strong { color: var(--color-primario-oscuro); display: block; margin-bottom: 0.25rem; }
-.page-about-app .lista-datos li code {
+.page-config .lista-datos li strong { color: var(--color-primario-oscuro); display: block; margin-bottom: 0.25rem; }
+.page-config .lista-datos li code {
   display: block;
   margin-top: 0.4rem;
   font-size: 0.85rem;
   color: #555;
   word-break: break-all;
 }
-.page-about-app .nota {
+.page-config .nota {
   margin-top: 1rem;
   padding: 0.75rem 1rem;
-  /* Fondo y borde con tokens: fijos, el crema claro se quedaba en el
-     tema oscuro y el texto claro encima quedaba en 1.06:1. */
-  background: var(--nota-fondo, #fdf6e7);
-  border: 1px solid var(--nota-borde, #e8d8a8);
+  background: #fdf6e7;
+  border: 1px solid #e8d8a8;
   border-left: 5px solid var(--color-acento);
   border-radius: 10px;
   font-size: 0.95rem;
 }
-.page-about-app .actions {
+.page-config .acciones {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
   margin-top: 1rem;
 }
-.page-about-app .boton-peligro {
+.page-config .boton-peligro {
   display: inline-block;
   font: inherit;
   font-weight: 700;
@@ -1633,16 +1440,16 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   padding: 0.6rem 1.1rem;
   border-radius: 999px;
   border: 2px solid var(--color-peligro);
-  color: var(--texto-sobre-peligro, #fff);
+  color: #fff;
   background: var(--color-peligro);
   cursor: pointer;
 }
-.page-about-app .boton-peligro:hover,
-.page-about-app .boton-peligro:focus-visible {
+.page-config .boton-peligro:hover,
+.page-config .boton-peligro:focus-visible {
   background: #7f1d1d;
   border-color: #7f1d1d;
 }
-.page-about-app .boton-secundario {
+.page-config .boton-secundario {
   display: inline-block;
   font: inherit;
   font-weight: 700;
@@ -1654,12 +1461,12 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   background: var(--color-tarjeta);
   cursor: pointer;
 }
-.page-about-app .boton-secundario:hover,
-.page-about-app .boton-secundario:focus-visible {
+.page-config .boton-secundario:hover,
+.page-config .boton-secundario:focus-visible {
   border-color: var(--color-primario-oscuro);
   color: var(--color-primario-oscuro);
 }
-.page-about-app .aviso {
+.page-config .aviso {
   margin-top: 1rem;
   padding: 0.75rem 1rem;
   background: #fef2f2;
@@ -1668,7 +1475,7 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   border-radius: 10px;
   font-size: 0.95rem;
 }
-.page-about-app .confirmado {
+.page-config .confirmado {
   margin-top: 1rem;
   padding: 0.75rem 1rem;
   background: #ecfdf5;
@@ -1677,49 +1484,6 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   border-radius: 10px;
   font-weight: 600;
 }
-
-/* about-app/index.html — "About the app" page with the achievements
- * grid (js/achievements.js). The body also carries .page-about-app, so the
- * header, cards, buttons and footer come from the rules above; only the
- * badge grid lives here. Text stays at easy-read sizes (no tiny labels).
- */
-.page-about-app .achievements-count {
-  font-weight: 700;
-  color: var(--color-primario-oscuro);
-  margin: 0.75rem 0 0;
-}
-.page-about-app main ul.achievements-grid {
-  list-style: none;
-  padding: 0;
-  margin: 1rem 0 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr));
-  gap: 0.75rem;
-}
-.page-about-app main li.achievement-badge {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 0.35rem;
-  margin: 0;
-  padding: 1rem 0.75rem;
-  border-radius: 12px;
-  border: 2px solid var(--color-borde);
-  background: var(--color-fondo);
-}
-.page-about-app .achievement-badge.unlocked {
-  border-color: var(--color-acento);
-  background: #fff7ed;
-}
-.page-about-app .achievement-badge.locked .achievement-badge-icon { filter: grayscale(1); opacity: 0.5; }
-.page-about-app .achievement-badge-icon { font-size: 2rem; line-height: 1; }
-.page-about-app .achievement-badge-name { font-weight: 700; color: var(--color-texto); }
-.page-about-app .achievement-badge-desc { font-size: 0.95rem; color: #444; line-height: 1.35; }
-.page-about-app .achievement-badge-status { font-size: 0.9rem; font-weight: 700; color: #555; }
-.page-about-app .achievement-badge.unlocked .achievement-badge-status { color: #8a3c00; }
-.page-about-app .envoltorio { padding-bottom: 1rem; }
-.page-about-app div.pie-about-app { padding-bottom: 2rem; }
 
 /* 404.html — the page is small enough that almost everything lives in
  * the markup. Keep just the layout helpers here.
@@ -1730,19 +1494,36 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
 .page-404 .error-404 .boton-cta { margin-top: 1rem; }
 
 @media print {
+  .page-about header.cabecera,
+  .page-about header.cabecera,
   .page-legal header.cabecera,
-  .page-about-app header.cabecera { background: none; color: var(--color-texto); }
+  .page-config header.cabecera { background: none; color: var(--color-texto); }
+  .page-about header.cabecera h1 span,
+  .page-about header.cabecera h1 span,
   .page-legal header.cabecera h1 span,
-  .page-about-app header.cabecera h1 span { color: var(--color-acento); }
-  .page-about-app nav.indice, .page-legal nav.indice, .page-legal footer[class*="pie-"], .page-privacidad footer[class*="pie-"], .page-about-app footer[class*="pie-"] { display: none; }
+  .page-config header.cabecera h1 span { color: var(--color-acento); }
+  .page-about .idioma-selector,
+  .page-about .idioma-selector,
+  .page-legal .idioma-selector,
+  .page-config .idioma-selector,
+  .page-about .aviso-ruta,
+  .page-about nav.indice,
+  .page-config nav.indice,
+  .page-legal nav.indice,
+  .page-about .pie-about,
+  .page-about .pie-about,
+  .page-legal .pie-about,
+  .page-config .pie-about { display: none; }
+  .page-about main section,
+  .page-about main section,
   .page-legal main section,
-  .page-about-app main section { break-inside: avoid; border: none; padding: 0; }
+  .page-config main section { break-inside: avoid; border: none; padding: 0; }
 }
 
 /* ---------- Responsive: tablet (641px–1023px) ----------
    Puente entre el mobile (<=640) y el desktop ancho (>=1024). El layout
    ya es de una columna en mobile, así que aquí sobre todo engordamos
-   tipografía y damos m¡s padding a las tarjetas del diccionario. */
+   tipografía y damos más padding a las tarjetas del diccionario. */
 @media (min-width: 641px) and (max-width: 1023px) {
   .cabecera h1 { font-size: 1.85rem; }
   .detalle { padding: 1.5rem 1.75rem 2rem; }
@@ -1752,7 +1533,7 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
 /* ---------- Responsive: escritorio ancho (>=1024px) ----------
    El diccionario ya limita el ancho del contenido (envoltorio max-width
    900px), pero en monitores grandes el texto se ve pequeño y las tarjetas
-   muy comprimidas verticalmente. Engordamos tipografía, damos m¡s aire
+   muy comprimidas verticalmente. Engordamos tipografía, damos más aire
    y activamos un layout de dos columnas en el detalle para usar el
    espacio horizontal sobrante (pictograma a la izquierda, ficha a la
    derecha). En tablets y mobile sigue apilado. */
@@ -1764,8 +1545,8 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   .detalle .definicion { font-size: 1.15rem; }
   .detalle .ejemplo { font-size: 1.1rem; }
   /* Dos columnas en el detalle (pictograma | ficha), 1fr y 2fr para que
-     la ficha tenga m¡s sitio que la imagen. Solo cuando hay imagen
-     presente (.detail-image que es la clase del <img> inyectada por
+     la ficha tenga más sitio que la imagen. Solo cuando hay imagen
+     presente (.detalle-imagen que es la clase del <img> inyectada por
      app.js al renderizar una entrada con pictograma). */
   .detalle .detalle-cabecera {
     display: grid;
@@ -1773,36 +1554,61 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
     gap: 2rem;
     align-items: start;
   }
-  .detalle .detalle-cabecera .detail-image { margin: 0; }
+  .detalle .detalle-cabecera .detalle-imagen { margin: 0; }
 }
 
-/* Suite attribution: sits right under the app name, same convention
-   as the rest of the Apptonomia suite (Calculia, Memofun, Teclatlon...). */
-.suite-brand-copy { min-width: 0; }
-.suite-attribution {
-  position: static;
-  margin: 2px 0 0;
-  font-size: 0.75rem;
-  font-weight: 400;
-  line-height: 1.25;
-  letter-spacing: normal;
-  white-space: nowrap;
-  color: inherit;
+/* suite:celebrate:begin
+   Apptonomia achievement screen, styles. ONE definition for every suite app.
+   Canonical source: apptonomia/scripts/suite/celebrate.css. Copied byte for byte
+   into each app's shared stylesheet by apptonomia/scripts/suite/sync-suite-blocks.js.
+   Never edit a copy by hand. The achievement is a state of the page: while it is
+   shown, <main> carries .is-celebrating and the activity's own content is hidden. */
+.celebration {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem 1rem;
+  text-align: center;
 }
-.suite-attribution a {
-  color: inherit;
+
+.celebration.hidden {
+  display: none;
+}
+
+main.is-celebrating > :not(.celebration) {
+  display: none;
+}
+
+.celebration .emoji {
+  font-size: 80px;
+  line-height: 1;
+}
+
+.celebration .message {
+  font-size: 1.75rem;
   font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
-}
-.suite-attribution a:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 2px;
-  border-radius: 2px;
+  color: var(--color-acierto, var(--color-success, var(--exito, #1f6f43)));
 }
 
-.mostrar-mas-fila { text-align: center; margin: 1.25rem 0; }
-.mostrar-mas-fila [hidden] { display: none; }
+.celebration .goal {
+  max-width: 32rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.celebration .goal.hidden {
+  display: none;
+}
+
+.celebration .celebration-more {
+  min-height: 56px;
+  min-width: min(100%, 14rem);
+  font-size: 1.25rem;
+}
+/* suite:celebrate:end */
 
 /* suite:suite-chrome:begin
    Shared header and footer of every suite app, styles. ONE definition for the
@@ -1906,6 +1712,19 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
 
 .suite-chrome-activity .back-link { flex: none; }
 
+/* The title's icon (data-suite-icon): one size in every app, beside the heading. */
+.suite-chrome-title-icon {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  font-size: var(--texto-grande, 1.5rem);
+  line-height: 1.2;
+  white-space: nowrap;
+  font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
+}
+
+.suite-chrome-title-icon > * { width: 1.4em; height: 1.4em; }
+
 /* An activity icon floats at the start of the title; the text wraps beside it onto more
    lines, left-aligned, inside the space the title has (it never pushes the controls). */
 .suite-chrome-activity h1 .activity-icon { display: inline-block; float: inline-start; width: 1.4em; height: 1.4em; margin-inline-end: 0.2em; }
@@ -1985,6 +1804,36 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   text-align: start;
   color: var(--suite-tagline-color, var(--color-text-soft, var(--color-texto-suave, var(--texto-secundario, inherit))));
 }
+
+/* The subtitle of the header (data-suite-subtitle): the name of a subactivity, on its own line
+   under the title row. Empty (no text, or hidden) it takes no room. The text is the app's; the
+   size, colour and line are the block's. Same colour as the tagline, a step below the title. */
+.suite-chrome-subtitle {
+  order: 3;
+  flex: 1 0 100%;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-weight: 600;
+  font-size: var(--suite-subtitle-size, 1.1rem);
+  line-height: 1.3;
+  text-align: start;
+  color: var(--suite-subtitle-color, var(--color-text-soft, var(--color-texto-suave, var(--texto-secundario, inherit))));
+  font-family: var(--fuente), 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* One line: the icon keeps its size and the name sits beside it. A name longer than the
+   screen wraps beside the icon, never under it, so it is not cut. */
+.suite-chrome-subtitle > .suite-chrome-icon { flex: none; display: inline-flex; white-space: nowrap; }
+.suite-chrome-subtitle > .suite-chrome-icon > * { width: 1.6em; height: 1.6em; }
+.suite-chrome-subtitle > .suite-chrome-subtitle-text { min-width: 0; }
+
+.suite-chrome-subtitle[hidden],
+.suite-chrome-subtitle:empty { display: none; }
 
 /* The navigation row of the header (data-suite-nav): the links to the app's main sections.
    The links are the app's; the row, its spacing and the current-page mark are the block's. */
@@ -2118,7 +1967,8 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
   .suite-chrome-header { padding-block: 2px; }
   .suite-chrome-details > p { font-size: var(--suite-tagline-size-phone, 16px); }
   .suite-chrome-name { font-size: 1rem; }
-  .suite-chrome-activity h1 { font-size: 1.25rem; }
+  .suite-chrome-activity h1,
+  .suite-chrome-title-icon { font-size: 1.25rem; }
   /* Phones: the brand gives up width (its byline wraps) so the stars and the gear keep
      the first row. The activity block takes the row below: the back link keeps its
      size and the title text wraps inside the space that is left beside it. */
@@ -2130,33 +1980,45 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
 }
 
 /* The body: the page's content region, between the header and the footer.
-   Every suite page marks it with class="suite-body" on its <main>. The class
+   Every suite page marks it with class="suite-main" on its <main>. The class
    is generic on purpose: it sets the width, the side gutters and min-width:0
    (so nothing pushes the page sideways). It never sets a grid, a flex or a
    vertical rhythm: each app keeps its own inner layout (stack, pila, modulos,
-   cards, decks). An app sets its width with --suite-body-max in its tokens.
+   cards, decks). An app sets its width with --suite-main-max in its tokens.
    A body placed directly inside a .container takes no gutters of its own, since
    the container already provides them for the header, the body and the footer. */
-.suite-body {
+.suite-main,
+.suite-chrome-instruction,
+.suite-chrome-progress {
   box-sizing: border-box;
   width: 100%;
-  max-width: var(--suite-body-max, 100%);
+  max-width: var(--suite-main-max, 100%);
   margin-inline: auto;
-  padding-inline: var(--suite-body-gutter, clamp(12px, 3vw, 24px));
-  padding-block: var(--suite-body-pad-block, 0);
+  padding-inline: var(--suite-main-gutter, clamp(12px, 3vw, 24px));
+  padding-block: var(--suite-main-pad-block, 0);
   min-width: 0;
 }
 
-:where(.container) > .suite-body {
+:where(.container) > .suite-main,
+:where(.container) > .suite-chrome-instruction,
+:where(.container) > .suite-chrome-progress {
   padding-inline: 0;
 }
 
-/* The page progress bar, a component of its own like the header and the footer.
-   The script moves each page bar into a row (.suite-chrome-progress) right under
-   the header, at the top of the page body: the row takes the body's width, so the
-   bar lines up with the content below it. The bar keeps its id and its updates.
-   Only the layout and the size are shared; the colours are the app's own, from
-   its tokens, so each app keeps its branding. */
+/* The page progress bar and the instruction, components of their own like the header
+   and the footer. The script moves them out of the body, between the header and the
+   body, each in a row with the body's width and gutters. The nodes keep their ids and
+   their updates. Only the layout and the size are shared; the colours are the app's
+   own, from its tokens, so each app keeps its branding. */
+.suite-chrome-instruction,
+.suite-chrome-progress {
+  padding-block: 0;
+}
+
+.suite-chrome-instruction-item.hidden,
+.suite-chrome-emptied {
+  display: none !important;
+}
 .suite-chrome-progress {
   box-sizing: border-box;
   width: 100%;
@@ -2175,78 +2037,28 @@ html[data-lang="en"] .page-privacidad span[data-lang-block="en"] { display: inli
 .suite-chrome-progress > .progress-bar .progress-fill {
   height: 100%;
 }
-/* suite:suite-chrome:end */
 
-/* Page body (suite-body, see the shared block): the main rule above keeps its own spacing and width. */
-.suite-body { --suite-body-max: 900px; --suite-body-gutter: 1.25rem; --suite-body-pad-block: 1.5rem 3rem; }
-
-/* suite:celebrate:begin
-   Apptonomia achievement screen, styles. ONE definition for every suite app.
-   Canonical source: apptonomia/scripts/suite/celebrate.css. Copied byte for byte
-   into each app's shared stylesheet by apptonomia/scripts/suite/sync-suite-blocks.js.
-   Never edit a copy by hand. The achievement is a state of the page: while it is
-   shown, <main> carries .is-celebrating and the activity's own content is hidden. */
-.celebration {
-  display: flex;
-  flex-direction: column;
+/* The skip link: out of sight above the page until the keyboard reaches it. */
+.suite-chrome-skip {
+  position: fixed;
+  z-index: 1000;
+  inset-block-start: 8px;
+  inset-inline-start: 8px;
+  display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  padding: 2rem 1rem;
-  text-align: center;
-}
-
-.celebration.hidden {
-  display: none;
-}
-
-main.is-celebrating > :not(.celebration) {
-  display: none;
-}
-
-.celebration .emoji {
-  font-size: 80px;
-  line-height: 1;
-}
-
-.celebration .message {
-  font-size: 1.75rem;
+  min-height: 44px;
+  padding: 6px 16px;
+  border-radius: var(--radius, var(--radio, 12px));
+  background: var(--accent, #1a1a1a);
+  color: var(--color-on-accent, #fff);
   font-weight: 700;
-  color: var(--color-acierto, var(--color-success, var(--exito, #1f6f43)));
+  text-decoration: none;
+  transform: translateY(-200%);
 }
 
-.celebration .goal {
-  max-width: 32rem;
-  font-size: 1.25rem;
-  font-weight: 600;
-  overflow-wrap: anywhere;
+.suite-chrome-skip:focus {
+  transform: none;
+  outline: 3px solid var(--accent, #1a1a1a);
+  outline-offset: 2px;
 }
-
-.celebration .goal.hidden {
-  display: none;
-}
-
-.celebration .celebration-more {
-  min-height: 56px;
-  min-width: min(100%, 14rem);
-  font-size: 1.25rem;
-}
-/* suite:celebrate:end */
-
-/* ---------------------------------------------------------------------------
-   Ajustes de la cabecera de la portada, FUERA del bloque sincronizado
-   suite:suite-chrome (que va antes, en este mismo fichero) y despues de el:
-   dentro del bloque manda el orden de cascada y un override colocado arriba
-   lo pisa.
-
-   En la banda de color de la portada, el boton "← Menú" se pinta como el
-   engranaje que tiene al lado: contorno y texto del color de la cabecera.
-   Con el relleno del color de la app (--accent) se perderia dentro de la
-   banda, que es justo ese mismo color. En las paginas de crema (about,
-   legal) el boton compartido si sale del color de la app.
-   --------------------------------------------------------------------------- */
-.cabecera .suite-chrome-menu {
-  background: transparent;
-  border-color: var(--cabecera-texto, var(--texto-sobre-primario, #fff));
-  color: var(--cabecera-texto, var(--texto-sobre-primario, #fff));
-}
+/* suite:suite-chrome:end */

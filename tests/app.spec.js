@@ -86,11 +86,11 @@ async function waitForGameDone(page) {
   try { await page.waitForTimeout(SETTLE_MS); } catch { /* page gone */ }
 }
 
-/** After clicking a game option, wait for .correcta or .incorrecta to appear. */
+/** After clicking a game option, wait for .correct or .incorrect to appear. */
 async function waitForAnswerDone(page) {
   try {
     await page.waitForFunction(
-      () => document.querySelector('.game-option.correcta,.game-option.incorrecta'),
+      () => document.querySelector('.game-option.correct,.game-option.incorrect'),
       { timeout: 5000 }
     );
   } catch { /* safety net */ }
@@ -414,12 +414,12 @@ test('8 — detail view shows word, definition, synonyms and navigation',
       await expect(heading).toBeVisible();
       expect((await heading.textContent()).trim()).not.toBe('');
 
-      const definition = page.locator('#detail-view .definicion');
+      const definition = page.locator('#detail-view .definition');
       await expect(definition).toBeVisible();
       expect((await definition.textContent()).trim()).not.toBe('');
 
       await expect(page.locator('#detail-view .synonyms-list')).toBeVisible();
-      await expect(page.locator('.detalle-navegacion')).toBeVisible();
+      await expect(page.locator('.detail-navigation')).toBeVisible();
       expect(errors).toHaveLength(0);
     } finally {
       page.removeAllListeners('pageerror');
@@ -465,14 +465,14 @@ test('11 — word game menu is reachable', async ({ browser }) => {
   const page = await openAppAtListView(browser);
   await expect(page.locator('#game-view')).toBeHidden({ timeout: 3000 });
 
-  await page.goto(BASE + '#/es/juego');
+  await page.goto(BASE + '#/es/game');
   await expect(page.locator('#game-view')).toBeVisible({ timeout: NAV_TIMEOUT });
-  await expect(page.locator('.juego-menu')).toBeVisible();
+  await expect(page.locator('.game-menu')).toBeVisible();
 });
 
 test('12 — word game shows pictogram, clue and option buttons', async ({ browser }) => {
   const page = await openAppAtListView(browser);
-  await page.goto(BASE + '#/es/juego/word');
+  await page.goto(BASE + '#/es/game/word');
   await waitForGameDone(page);
 
   await expect(page.locator('.game-hint-image')).toBeVisible();
@@ -483,7 +483,7 @@ test('12 — word game shows pictogram, clue and option buttons', async ({ brows
 test('13 — selecting the correct word game option shows correct feedback',
   async ({ browser }) => {
     const page = await openAppAtListView(browser);
-    await page.goto(BASE + '#/es/juego/word');
+    await page.goto(BASE + '#/es/game/word');
     await waitForGameDone(page);
 
     const buttons = page.locator('.game-option');
@@ -493,14 +493,14 @@ test('13 — selecting the correct word game option shows correct feedback',
       await buttons.nth(i).click();
       await waitForAnswerDone(page);
       const isCorrect = await buttons.nth(i).evaluate(el =>
-        el.classList.contains('correcta') && !el.classList.contains('incorrecta'));
+        el.classList.contains('correct') && !el.classList.contains('incorrect'));
       if (isCorrect) {
         foundCorrect = true;
-        await expect(page.locator('.juego-mensaje-correcto')).toBeVisible({ timeout: 3000 });
+        await expect(page.locator('.game-message-correct')).toBeVisible({ timeout: 3000 });
         break;
       }
       // Wrong answer: reload game and try the next option.
-      await page.goto(BASE + '#/es/juego/word');
+      await page.goto(BASE + '#/es/game/word');
       await waitForGameDone(page);
     }
     expect(foundCorrect).toBeTruthy();
@@ -511,7 +511,7 @@ test('14 — "next" button loads a new round of the word game', async ({ browser
 
   // --- Round 1 ---
   console.log('Navigating to game round 1...');
-  await page.goto(BASE + '#/es/juego/word');
+  await page.goto(BASE + '#/es/game/word');
   console.log('After goto round 1, waiting for game...');
   await waitForGameDone(page);
   console.log('Game round 1 ready.');
@@ -524,7 +524,7 @@ test('14 — "next" button loads a new round of the word game', async ({ browser
 
   // --- Round 2 ---
   console.log('Navigating to game round 2...');
-  await page.goto(BASE + '#/es/juego/word');
+  await page.goto(BASE + '#/es/game/word');
   console.log('After goto round 2, waiting for game...');
   await waitForGameDone(page);
   console.log('Game round 2 ready.');
@@ -546,16 +546,16 @@ test('14 — "next" button loads a new round of the word game', async ({ browser
 test('15 — sentence game shows a sentence with a blank and option buttons',
   async ({ browser }) => {
     const page = await openAppAtListView(browser);
-    await page.goto(BASE + '#/es/juego/frase');
+    await page.goto(BASE + '#/es/game/frase');
     await waitForGameDone(page);
 
-    await expect(page.locator('.hueco')).toBeVisible();
+    await expect(page.locator('.gap')).toBeVisible();
     await expect(page.locator('.game-option')).toHaveCount(3);
   });
 
 test('16 — sentence game correct answer shows feedback', async ({ browser }) => {
   const page = await openAppAtListView(browser);
-  await page.goto(BASE + '#/es/juego/frase');
+  await page.goto(BASE + '#/es/game/frase');
   await waitForGameDone(page);
 
   const buttons = page.locator('.game-option');
@@ -565,13 +565,13 @@ test('16 — sentence game correct answer shows feedback', async ({ browser }) =
     await buttons.nth(i).click();
     await waitForAnswerDone(page);
     const isCorrect = await buttons.nth(i).evaluate(el =>
-      el.classList.contains('correcta') && !el.classList.contains('incorrecta'));
+      el.classList.contains('correct') && !el.classList.contains('incorrect'));
     if (isCorrect) {
       foundCorrect = true;
-      await expect(page.locator('.juego-mensaje-correcto')).toBeVisible({ timeout: 3000 });
+      await expect(page.locator('.game-message-correct')).toBeVisible({ timeout: 3000 });
       break;
     }
-    await page.goto(BASE + '#/es/juego/frase');
+    await page.goto(BASE + '#/es/game/frase');
     await waitForGameDone(page);
   }
   expect(foundCorrect).toBeTruthy();
@@ -589,7 +589,7 @@ test('16 — sentence game correct answer shows feedback', async ({ browser }) =
 /* Open the shared settings drawer from the header gear.
  *
  * Idempotent on purpose. El ⚙️ es un conmutador: pulsarlo con el cajón ya
- * abierto lo CIERRA. Antes el idioma vivía en la cabecera y el cajón solo
+ * abierto lo CIERRA. Antes el idioma vivía en la header y el cajón solo
  * se abría para ajustes, así que "abrir" y "cerrar" nunca se confundían.
  * Ahora el idioma es la primera fila del cajón y cualquier prueba que
  * cambie el idioma deja el cajón abierto —en la 404 la página se repinta
@@ -644,7 +644,7 @@ for (const path of STATIC_LANG_PAGES) {
 
       // The only language control is the shared one, and no two-button
       // switcher is left behind on any of these pages.
-      await expect(page.locator('.idioma-btn')).toHaveCount(0);
+      await expect(page.locator('.lang-btn')).toHaveCount(0);
       await expect(page.locator('#locale-picker .locale-picker-btn')).toHaveCount(1);
       // It lives INSIDE the ⚙️ drawer (`languageInDrawer` in this app's
       // locale-picker-config.js), so with the drawer closed the button is
@@ -708,7 +708,7 @@ test('17a — the header exposes one settings control, not duplicated ones', asy
   await expect(page.locator('#letra-menos')).toHaveCount(0);
   await expect(page.locator('#letra-normal')).toHaveCount(0);
   await expect(page.locator('#contraste-toggle')).toHaveCount(0);
-  await expect(page.locator('body.alto-contraste')).toHaveCount(0);
+  await expect(page.locator('body.high-contrast')).toHaveCount(0);
 });
 
 test('17b — "large" text size in the drawer enlarges the root font size', async ({ browser }) => {
@@ -774,7 +774,7 @@ test('17e — high contrast in the drawer switches the page to the contrast them
     document.documentElement.getAttribute('data-theme'))).toBe('contrast');
   expect(await page.evaluate(() =>
     document.documentElement.getAttribute('data-a11y-contrast'))).toBe('high');
-  expect(await page.evaluate(() => document.body.classList.contains('alto-contraste')))
+  expect(await page.evaluate(() => document.body.classList.contains('high-contrast')))
     .toBe(false);
   expect((await savedSettings(page)).contrast).toBe(true);
 
@@ -983,16 +983,16 @@ test('25 — search: shows no-results message for non-existent word', async ({ b
   await expect(page.locator('#word-list .card')).toHaveCount(0);
 });
 
-test('26 — play: juego menu is reachable and shows game options', async ({ browser }) => {
+test('26 — play: game menu is reachable and shows game options', async ({ browser }) => {
   const page = await openAppAtListView(browser);
   await expect(page.locator('#game-view')).toBeHidden({ timeout: 3000 });
 
   // Navigate to game menu (same pattern as existing test 11).
-  await page.goto(BASE + '#/es/juego');
+  await page.goto(BASE + '#/es/game');
   await expect(page.locator('#game-view')).toBeVisible({ timeout: NAV_TIMEOUT });
-  await expect(page.locator('.juego-menu')).toBeVisible();
+  await expect(page.locator('.game-menu')).toBeVisible();
   // The three games should be offered: words, sentences and matching.
-  await expect(page.locator('.juego-menu-option')).toHaveCount(3);
+  await expect(page.locator('.game-menu-option')).toHaveCount(3);
 });
 
 test('27 — cross-language: detail view shows translation link', async ({ browser }) => {
@@ -1037,7 +1037,7 @@ test('29 — opening a word unlocks an achievement shown on "About the app"', as
   await waitForCards(page);
 
   // The footer links to About the app immediately before legal information.
-  const footerLinks = await page.locator('footer.pie .pie-enlaces > a').evaluateAll(
+  const footerLinks = await page.locator('footer.footer .footer-links > a').evaluateAll(
     links => links.map(a => a.getAttribute('href')));
   expect(footerLinks.indexOf('about/')).toBeGreaterThanOrEqual(0);
   expect(footerLinks.indexOf('legal/')).toBe(footerLinks.indexOf('about/') + 1);

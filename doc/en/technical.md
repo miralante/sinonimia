@@ -49,8 +49,8 @@ details:
   every entry of `js/data.<lang>.js`. Unlike the other field names, this
   one was deliberately left alone in the 2026-09-17 rename above.
 - **HTML `id`/`class` attributes and their CSS selectors that are still
-  Spanish** (e.g. `.cabecera`, `.tarjetas`'s sibling static-chrome
-  classes, `.filtros`, `.a11y-*`) — shared literally between
+  Spanish** (e.g. `.header`, `.tarjetas`'s sibling static-chrome
+  classes, `.filters`, `.a11y-*`) — shared literally between
   `index.html`, `css/styles.css`, and the string literals `js/app.js`
   passes to `getElementById` / `className`. Some of these (the dynamic,
   JS-injected ones: `.card`, `.detail-image`, `.game-option`, etc.) were
@@ -59,7 +59,7 @@ details:
 - **`localStorage` key names** (e.g. `sinonimia-idioma`,
   `sinonimia-aprendidas-<lang>`) — a persisted data contract; renaming
   would silently discard anyone's already-saved progress.
-- **The `"juego"` URL path segment** in the hash router (`#/<lang>/juego`)
+- **The `"game"` URL path segment** in the hash router (`#/<lang>/game`)
   — deliberately not translated per language, so the route shape stays
   identical for every language. This is a routing token, not user-facing
   text. (The sibling `"palabra"` segment was renamed to `"word"` in the
@@ -331,7 +331,7 @@ itself — so the next person to touch it knows exactly what to do.
 ## Routing and view state
 
 Hash-based, no History API: `#/<lang>/`, `#/<lang>/palabra/<id>`,
-`#/<lang>/juego`, `#/<lang>/juego/palabra`, `#/<lang>/juego/frase`.
+`#/<lang>/game`, `#/<lang>/game/palabra`, `#/<lang>/game/frase`.
 `route()` parses the hash, resolves/validates the language segment first
 (redirecting to `initialLanguage()`'s pick if it's missing or invalid), then
 dispatches to one of the render functions. Exactly one of `#vista-lista` /
@@ -581,7 +581,7 @@ Zero-dependency Node script, run locally and in CI
 (`.github/workflows/check.yml`) on every push/PR. It checks, in order:
 JS syntax of every file; CSS brace balance; that every dictionary entry has
 a unique id, a valid `situacion`, an `imagen.id` with a matching file under
-`img/`, and `ejemplo`/`ejemploSinonimo` whose `palabra` is a real
+`img/`, and `example`/`ejemploSinonimo` whose `palabra` is a real
 (accent-insensitive) substring of their own `texto`; that every `t()` key
 `js/app.js` uses exists in every `I18N` language block; that every DOM id
 `js/app.js` looks up with `getElementById` exists in `index.html`; that
@@ -602,9 +602,9 @@ disability-related bureaucratic term could be a legitimate future entry).
 
 A second zero-dependency script, separate from validation: it reports word
 counts per `situacion` category and per language, flags categories below
-the 8-word threshold, and (with `--detalle`, optionally scoped with
+the 8-word threshold, and (with `--detail`, optionally scoped with
 `--categoria <topic>` and `--lang <es|en>`) lists every existing headword
-with its synonyms, definición and ejemplo, so a new entry doesn't
+with its synonyms, definición and example, so a new entry doesn't
 duplicate a concept or recycle an illustrative scenario already covered —
 all without opening the megabyte-plus `js/data.<lang>.js` files directly.
 It's the bookkeeping half of content growth — it deliberately does
@@ -625,7 +625,7 @@ everything under `sinonimia-idioma:accessibility`. High contrast is a third
 theme (`data-theme="contrast"`), not a class of its own — so the app must not
 add its own text-size or contrast buttons next to the gear, because two paths
 to the same setting end up producing two different themes. Dynamic UI regions
-(`#resultados-info`, the "your sentence saved" notice, game feedback) use
+(`#results-info`, the "your sentence saved" notice, game feedback) use
 `aria-live="polite"`; focus is moved to the new view's heading on every
 navigation (`h2.focus()`).
 
@@ -771,7 +771,7 @@ the **template**; deviations are called out where they apply.
 </head>
 <body>
   <div class="container {legal|about}">
-    <header class="cabecera-{legal|about}">
+    <header class="header-{legal|about}">
       <!-- Language is a first-level control in the header, not a
            sub-item of the settings drawer: the shared component mounts
            inside .suite-controls and the gear is inserted on its own,
@@ -782,21 +782,21 @@ the **template**; deviations are called out where they apply.
       <img src="../assets/img/icono.svg" alt="" width="80" height="80"
            class="logo-{legal|about}">
       <h1>…</h1>
-      <p class="lema" data-i18n="tagline">…</p>
-      <p class="entradilla" data-i18n="lead">…</p>
-      <nav class="indice">…optional, only on long pages…</nav>
+      <p class="motto" data-i18n="tagline">…</p>
+      <p class="lead" data-i18n="lead">…</p>
+      <nav class="index">…optional, only on long pages…</nav>
     </header>
 
-    <main class="pila">
+    <main class="stack">
       <section class="card">…</section>
     </main>
 
-    <footer class="pie-{legal|about}">
-      <a class="btn btn-secundario" href="../"
+    <footer class="footer-{legal|about}">
+      <a class="btn btn-secondary" href="../"
          data-i18n="footerActivities">Ir a la aplicación</a>
-      <a class="btn btn-secundario" href="../legal/"
+      <a class="btn btn-secondary" href="../legal/"
          data-i18n="footerDataProtection">Protección de datos</a>
-      <a class="btn btn-secundario" href="../about/"
+      <a class="btn btn-secondary" href="../about/"
          data-i18n="footerAbout">Sobre este proyecto</a>
     </footer>
   </div>
@@ -885,16 +885,16 @@ is what the CSS scopes under:
 
 ```css
 .legal-page { max-width: 880px; }
-.legal-page .cabecera-legal { … }
-.legal-page .indice a { … }
+.legal-page .header-legal { … }
+.legal-page .index a { … }
 .legal-page section { … }
 ```
 
 Do **not** introduce per-page classnames that collide with the
-shared components (`base.css` already defines `.cabecera`,
-`.lema`, `.indice`, `.btn`, `.card`, `.pila`, …). When the
+shared components (`base.css` already defines `.header`,
+`.motto`, `.index`, `.btn`, `.card`, `.stack`, …). When the
 standalone page needs a different look, scope the rule under
-the page class — never under a generic `.cabecera` or `.indice`.
+the page class — never under a generic `.header` or `.index`.
 
 ### 2 The shared core
 

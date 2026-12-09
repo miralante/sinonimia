@@ -38,16 +38,16 @@ Estos nombres en español se mantienen deliberadamente:
   `conocimiento`). A diferencia del resto de campos, este se mantuvo
   tal cual en el cambio del 2026-09-17.
 - Atributos `id` y `class` de HTML y sus selectores CSS que siguen en
-  español (p. ej. `.cabecera`, `.filtros`, `.a11y-*`), compartidos entre
+  español (p. ej. `.header`, `.filters`, `.a11y-*`), compartidos entre
   `index.html`, `css/styles.css` y `js/app.js`. Las clases dinámicas que
   inyecta JS (`.card`, `.detail-image`, `.game-option`, etc.) sí pasaron
   a inglés en el mismo cambio.
 - Claves de `localStorage`, como `sinonimia-idioma`,
   `sinonimia-aprendidas-<idioma>`, `sinonimia-juego-aciertos-<idioma>` y
   `sinonimia-mis-frases-<idioma>`.
-- El segmento de ruta `"juego"` del router hash. Es un token de URL, no
+- El segmento de ruta `"game"` del router hash. Es un token de URL, no
   texto traducible. (El segmento hermano `"palabra"` pasó a `"word"` en
-  el cambio del 2026-09-17 — ver la nota de arriba.)
+  el cambio del 2026-09-17 — ver la note de arriba.)
 
 Todo lo demás debe seguir la convención técnica en inglés. Si se cambia uno de
 estos contratos, hay que actualizar todos sus consumidores en el mismo cambio.
@@ -66,7 +66,7 @@ js/i18n.js          textos de interfaz por idioma
 js/dictionary-manifest.js manifiesto ordenado de shards + hashes
 js/data.<idioma>[.<shard>].js fragmentos FUENTE del diccionario (los editan personas/ingesta; el navegador no los carga)
 js/dictionary-manifest.js manifiesto de los fragmentos fuente + hashes (solo herramientas)
-js/dict.<idioma>.idx.<n>.js  ÍNDICE ligero GENERADO (lo que necesitan lista, búsqueda y juegos)
+js/dict.<idioma>.idx.<n>.js  ÍNDICE ligero GENERADO (lo que necesitan list, búsqueda y juegos)
 js/dict.<idioma>.det.<kkk>.js fragmentos de DETALLE GENERADOS (ejemplos, alt, enlaces de traducción)
 js/dictionary-data.js    manifiesto de ejecución GENERADO con el ?v= de cada dict.*
 js/dictionary-loader.js  cargador: SinonimiaDictionary.loadIndex / loadDetail
@@ -101,8 +101,8 @@ El sitio se despliega en **Cloudflare Pages**, no en Workers:
 `immutable`. El manifiesto `js/dictionary-data.js` contiene cada fichero
 generado y su query `?v=` calculada a partir de los primeros diez caracteres
 de SHA-256. Antes del primer pintado `js/app.js` solo descarga el índice
-ligero del idioma activo; las frases de ejemplo de una palabra llegan en un
-fragmento pequeño de detalle al abrirla o jugarla, y `404.html` no carga
+ligero del idioma active; las frases de example de una palabra llegan en un
+fragmento pequeño de detail al abrirla o jugarla, y `404.html` no carga
 ningún diccionario. Si un shard del índice se acercara al límite por fichero
 del proveedor, se baja `INDEX_ROWS_PER_SHARD` en
 `scripts/build/build-dictionary-data.js`; no se vuelve a concentrar todo en un
@@ -120,7 +120,7 @@ caché primero porque sus URLs llevan hash y son inmutables.
 **Regla de bump de `VERSION`** (`sw.js` declara `var VERSION =
 "sinonimia-vN";`): bumpear `VERSION` en cada commit que toque cualquier archivo
 de `FILES` o que añada un archivo nuevo que deba quedar en caché. El handler
-`install` del SW compara `VERSION` con el nombre de la caché activa y solo
+`install` del SW compara `VERSION` con el name de la caché activa y solo
 re-fetch + activa cuando difieren; un bump que no aterriza es silencioso y
 las personas usuarias finales siguen viendo los archivos antiguos hasta que el
 SW se desinstala.
@@ -130,17 +130,17 @@ el *shell* (`FILES`, atado a `VERSION`) y `sinonimia-data`, con los ficheros
 generados `js/dict.*` guardados por su URL con hash. Esa segunda caché **no
 se borra al subir `VERSION`**: una release que no cambia el diccionario no
 vuelve a descargar nada, y un lote de contenido solo descarga los ficheros
-cuyo hash cambió. El SW conoce la lista por `js/dictionary-data.js`
+cuyo hash cambió. El SW conoce la list por `js/dictionary-data.js`
 (`importScripts`), que sí está en `FILES`: si cambia, se bumpea `VERSION`.
 Unos segundos después del primer pintado (y nunca si el navegador pide
 ahorrar datos o la conexión es 2G) la página envía
 `{type: 'warm-dictionary'}` y el SW descarga, de cuatro en cuatro, todos los
-fragmentos de los dos idiomas (primero el activo y los índices), informa del
-progreso en el pie (`#offline-status`) y al terminar elimina los ficheros de
+fragmentos de los dos idiomas (primero el active y los índices), informa del
+progreso en el footer (`#offline-status`) y al terminar elimina los ficheros de
 versiones antiguas. Los pictogramas (`img/<id>.png`, unos 40 MB en total, ids
 listados en `js/dictionary-data.js`) tienen su propia caché `sinonimia-img`,
 que tampoco borra un bump de `VERSION`. Se guardan al verse, y el conjunto
-completo solo se descarga **si la persona acepta** el ofrecimiento del pie
+completo solo se descarga **si la persona acepta** el ofrecimiento del footer
 (`#offline-images`, que indica el tamaño). La elección se recuerda en
 `localStorage` (`sinonimia-offline-images`) y las visitas siguientes solo
 completan lo que falte; con ahorro de datos no se ofrece. Sin
@@ -169,7 +169,7 @@ La interfaz usa dos tipografías autoalojadas en `css/fonts/`:
 
 Ambas fuentes tienen licencia SIL OFL 1.1 y se distribuyen como `.woff2` en
 `css/fonts/`. La CSS las expone a través de la variable `--fuente`, definida
-en `:root` con la pila
+en `:root` con la stack
 `'Atkinson Hyperlegible', 'Nunito', "Segoe UI", Verdana, Arial, sans-serif`
 y aplicada en `body` (y en la vista `about/privacidad.html`) con
 `font-family: var(--fuente)`. Los bloques `@font-face` usan `font-display:
@@ -201,14 +201,14 @@ por el uso previsto en iPad.
   `Ctrl` y `Alt+Left` por Atrás.
 
 El tamaño de letra, el tema y el alto contraste no se implementan en la app: los
-pinta el cajón de ajustes compartido (`js/locale-picker.js`, el ⚙️ de la cabecera,
+pinta el cajón de ajustes compartido (`js/locale-picker.js`, el ⚙️ de la header,
 igual que en las otras 7 de la suite), que escribe `data-a11y-text`,
 `data-theme` y el `font-size` de `<html>` y lo guarda todo en
 `sinonimia-idioma:accessibility`. El alto contraste es un tercer tema
 (`data-theme="contrast"`), no una clase propia: la app no debe añadir botones de
 tamaño ni de contraste junto al engranaje, porque dos caminos al mismo ajuste
-terminan dando dos temas distintos. Las regiones dinámicas (`#resultados-info`, el
-aviso de frase guardada y el feedback de juego) usan `aria-live="polite"`. Al
+terminan dando dos temas distintos. Las regiones dinámicas (`#results-info`, el
+notice de frase guardada y el feedback de game) usan `aria-live="polite"`. Al
 navegar, el foco pasa al encabezado de la vista nueva.
 
 La validación no ejecuta pruebas de navegador porque el repositorio no incluye
@@ -236,7 +236,7 @@ Cada elemento de `DICCIONARIOS.<idioma>` tiene esta forma:
 Reglas del esquema:
 
 - Solo `id` debe ser único. `word` puede repetirse para representar un
-  homónimo; el índice mantiene un array de entradas con el mismo nombre.
+  homónimo; el índice mantiene un array de entradas con el mismo name.
 - `image.id` apunta a `img/<id>.png` y `image.alt` es obligatorio.
 - `searchAliases` es opcional. Sus formas llevan a esta ficha, pero no se
   presentan como sinónimos ni se usan como respuestas en los juegos.
@@ -245,7 +245,7 @@ Reglas del esquema:
   `seguridad`, `educacion`, `conocimiento`.
 - `example.word` y `exampleSynonym.word` deben ser exactamente la
   forma que aparece en su propio `text`, aunque sea una forma conjugada o
-  concordada y no la cabecera.
+  concordada y no la header.
 - `translation` es opcional (el campo se llamaba `traduccion` antes del
   cambio del 2026-09-17 — las herramientas de lote de
   `scripts/ingest/pipeline/` siguen usando `traduccion` como clave de
@@ -263,7 +263,7 @@ enlace con varias entradas.
 
 La deduplicación por sinónimos se aplica al construir y cargar el diccionario:
 `scripts/ingest/pipeline/decisions/synonym-merges-<idioma>.json` conserva las
-fusiones editoriales aprobadas. El proceso incorpora el lema eliminado y sus
+fusiones editoriales aprobadas. El proceso incorpora el motto eliminado y sus
 sinónimos a `synonyms[]` de la ficha canónica y omite la ficha duplicada del
 índice generado. La interfaz conserva el alias buscado como título y enlaza
 con el mismo `id`. Las coincidencias de `audit-synonym-duplicates.js` son
@@ -278,13 +278,13 @@ formas a `searchAliases[]`, las incluye en el índice de búsqueda y las muestra
 separadas de los sinónimos en la ficha. No se usan en los juegos como respuestas
 equivalentes. `audit-lexical-families.js` propone grupos por sufijo para revisión;
 no modifica datos ni toma decisiones. Toda forma del registro fuente que vaya a
-desaparecer (lema, alias de búsqueda y sinónimos) debe figurar explícitamente en
+desaparecer (motto, alias de búsqueda y sinónimos) debe figurar explícitamente en
 `forms`, evitando perder rutas de búsqueda al fusionar.
 
-Cuando una búsqueda coincide exactamente con un alias único, la tarjeta y el
-detalle muestran la forma buscada como título y señalan el lema de la ficha
+Cuando una búsqueda coincide exactamente con un alias único, la card-item y el
+detail muestran la forma buscada como título y señalan el motto de la ficha
 canónica. El enlace conserva el `id` canónico. Si el alias es ambiguo, se muestra
-el lema de cada ficha para que la persona pueda distinguir los conceptos.
+el motto de cada ficha para que la persona pueda distinguir los conceptos.
 
 Ejecuta `node scripts/ingest/pipeline/audit-lexical-families.js es --out
 <ruta.json>` (o `en`) para crear el informe revisable. Una decisión aprobada
@@ -298,11 +298,11 @@ tiene esta forma:
 }
 ```
 
-El alias debe tener definición revisada y no puede colisionar con otro lema.
-La lista `forms` debe repetir todas las formas que desaparecerían de la ficha
+El alias debe tener definición revisada y no puede colisionar con otro motto.
+La list `forms` debe repetir todas las formas que desaparecerían de la ficha
 retirada, incluidas las que hoy figuren como sinónimos.
 
-Al buscar, las coincidencias exactas con el lema, un sinónimo o un alias de
+Al buscar, las coincidencias exactas con el motto, un sinónimo o un alias de
 búsqueda tienen prioridad
 sobre las coincidencias parciales dentro de una definición u otra frase.
 
@@ -321,14 +321,14 @@ distintos.
 
 - `js/i18n.js` contiene solo textos de interfaz. `translate(language, key,
   variables)` busca el idioma solicitado, recurre a español y después a la
-  clave cruda, y sustituye marcadores `{nombre}`.
+  clave cruda, y sustituye marcadores `{name}`.
 - Capas de datos del diccionario. La fuente sigue en
   `js/data.<idioma>[.<shard>].js` (listada en `js/dictionary-manifest.js`;
   la leen la ingesta y `scripts/content/content-status.js`), pero el navegador no la
   carga. `scripts/build/build-dictionary-data.js` genera por idioma un índice
   ligero (`js/dict.<idioma>.idx.<n>.js`, filas `[id, palabra, definición,
-  sinónimos, idPictograma, tema]`) y fragmentos de detalle
-  (`js/dict.<idioma>.det.<kkk>.js`: alt, frases de ejemplo y enlaces de
+  sinónimos, idPictograma, tema]`) y fragmentos de detail
+  (`js/dict.<idioma>.det.<kkk>.js`: alt, frases de example y enlaces de
   traducción ya resueltos, en el fragmento `fnv1a(id) % 128`).
   `js/dictionary-loader.js` expone `SinonimiaDictionary.loadIndex(idioma)` y
   `loadDetail(idioma, entradas)`. **Tras cualquier cambio en un
@@ -349,9 +349,9 @@ Las rutas son hash-based y no usan History API:
 ```text
 #/<idioma>/
 #/<idioma>/palabra/<id>
-#/<idioma>/juego
-#/<idioma>/juego/palabra
-#/<idioma>/juego/frase
+#/<idioma>/game
+#/<idioma>/game/palabra
+#/<idioma>/game/frase
 ```
 
 `route()` valida primero el idioma y redirige al idioma inicial si falta o no
@@ -362,7 +362,7 @@ su contenedor con `innerHTML = ""` y lo reconstruye.
 Al cambiar `currentLanguage`, `buildIndexes()` reconstruye:
 
 - `entryById`, para resolver rutas y entradas.
-- `entryByName`, un mapa de nombre normalizado a arrays de entradas, para
+- `entryByName`, un mapa de name normalizado a arrays de entradas, para
   enlazar sinónimos ambiguos y elegir distractores.
 
 El estado persistido se separa por idioma:
@@ -391,7 +391,7 @@ node scripts/content/search-pictogram.js "<término>" <idioma>
 
 El script intenta primero OpenSymbols cuando existe `OPENSYMBOLS_SECRET` y
 recurre automáticamente a la API pública de ARASAAC si no hay secreto, falla
-la petición o no hay resultados. Solo lista candidatos para revisión humana;
+la petición o no hay resultados. Solo list candidatos para revisión humana;
 no descarga ni elige imágenes automáticamente. Nunca subir el secreto al
 repositorio.
 
@@ -426,7 +426,7 @@ No dejar una palabra abstracta con una imagen elegida por casualidad.
 La palabra del día, "sorpréndeme", el progreso, la frase propia y los juegos
 se implementan en `js/app.js` mediante `renderGameMenu`, `renderWordGame` y
 `renderSentenceGame`. Todos leen `activeDictionary` y no tienen casos
-especiales por idioma. Las reglas de producto que limitan cualquier juego
+especiales por idioma. Las reglas de producto que limitan cualquier game
 nuevo están en [`SPEC.md`](SPEC.md).
 
 Logros: `js/achievements.js` tiene el catálogo (seis logros), la clave
@@ -434,7 +434,7 @@ Logros: `js/achievements.js` tiene el catálogo (seis logros), la clave
 `js/app.js` los desbloquea en cada evento de progreso (`checkAchievements`,
 `registerGameAnswer`); casi todos se deducen del progreso ya guardado, así
 que cuentan también el progreso anterior. Se muestran en `about-app/`
-("Sobre la app"), enlazada en el pie justo antes de "Configuración". Nunca
+("Sobre la app"), enlazada en el footer justo antes de "Configuración". Nunca
 se quitan; "Borrar mis datos" los borra con el resto del prefijo `sinonimia-`.
 
 ## 10. Validación
@@ -445,7 +445,7 @@ Ejecutar `node scripts/checks/check.js` en local y en CI
 1. Sintaxis de todos los JavaScript.
 2. Balance de llaves de `css/styles.css`.
 3. IDs únicos, categorías válidas, pictogramas existentes y campos
-   `ejemplo` / `ejemploSinonimo` coherentes.
+   `example` / `ejemploSinonimo` coherentes.
 4. Forma y referencias de `traduccion`.
 5. Paridad de claves de `I18N` usadas por `js/app.js` y `data-i18n*` de
    `index.html`.
@@ -515,11 +515,11 @@ esqueleto mínimo:
    navegación entre páginas es un clic normal en un `<a>`.
 3. Las páginas informativas (`about/`, `legal/`)
    comparten la misma forma: `index.html` + `styles.css` + par
-   `strings.<locale>.js`, y se enlazan entre sí desde el pie. Los ajustes
-   y el borrado de datos están en el cajón del engranaje de la cabecera;
+   `strings.<locale>.js`, y se enlazan entre sí desde el footer. Los ajustes
+   y el borrado de datos están en el cajón del engranaje de la header;
    no hay una página `config/`.
 4. Un **service worker** (`sw.js`, network-first) cachea el
-   shell (lista `FILES`, `VERSION` bumped) para que la app
+   shell (list `FILES`, `VERSION` bumped) para que la app
    funcione offline.
 5. **Sin paso de build**, sin `package.json`, sin frameworks,
    sin bundlers, sin CDNs de JS. La raíz del repo es el
@@ -557,7 +557,7 @@ Cada app expone las mismas cinco carpetas:
     styles.css
     strings.es.js
     strings.en.js
-  legal/                  # Página de protección de datos (enlazada desde el pie)
+  legal/                  # Página de protección de datos (enlazada desde el footer)
     index.html
     styles.css
     strings.es.js
@@ -602,29 +602,29 @@ la **plantilla**; las desviaciones se indican donde apliquen.
 </head>
 <body>
   <div class="container {legal|about}">
-    <header class="cabecera-{legal|about}">
-      <!-- El idioma vive dentro del cajon del engranaje, como primera fila: el componente compartido lo mueve alli. En la cabecera solo queda el engranaje. No hay ningun boton de idioma en el HTML. -->
+    <header class="header-{legal|about}">
+      <!-- El idioma vive dentro del cajon del engranaje, como primera fila: el componente compartido lo mueve alli. En la header solo queda el engranaje. No hay ningun boton de idioma en el HTML. -->
       <div class="suite-controls">
         <div id="locale-picker"></div>
       </div>
       <img src="../assets/img/icono.svg" alt="" width="80" height="80"
            class="logo-{legal|about}">
       <h1>…</h1>
-      <p class="lema" data-i18n="tagline">…</p>
-      <p class="entradilla" data-i18n="lead">…</p>
-      <nav class="indice">…opcional, solo en páginas largas…</nav>
+      <p class="motto" data-i18n="tagline">…</p>
+      <p class="lead" data-i18n="lead">…</p>
+      <nav class="index">…opcional, solo en páginas largas…</nav>
     </header>
 
-    <main class="pila">
+    <main class="stack">
       <section class="card">…</section>
     </main>
 
-    <footer class="pie-{legal|about}">
-      <a class="btn btn-secundario" href="../"
+    <footer class="footer-{legal|about}">
+      <a class="btn btn-secondary" href="../"
          data-i18n="footerActivities">Ir a la aplicación</a>
-      <a class="btn btn-secundario" href="../legal/"
+      <a class="btn btn-secondary" href="../legal/"
          data-i18n="footerDataProtection">Protección de datos</a>
-      <a class="btn btn-secundario" href="../about/"
+      <a class="btn btn-secondary" href="../about/"
          data-i18n="footerAbout">Sobre este proyecto</a>
     </footer>
   </div>
@@ -664,11 +664,11 @@ la **plantilla**; las desviaciones se indican donde apliquen.
   la página scopea sus reglas (`legal-page`, `about-page`,
   `team-page`). Sin prefijos ancestro `.sp-*` (eran residuo
   de la fusión SPA, retirado en 2026-09; ver `git log`).
-- El pie de `about/` y `legal/` enlaza las páginas informativas.
+- El footer de `about/` y `legal/` enlaza las páginas informativas.
   Los ajustes y el borrado de datos están en el cajón del engranaje.
   La raíz de la app
-  (`index.html`) **no** renderiza este pie (tiene su propio
-  pie con el botón de reset y el enlace a protección de datos
+  (`index.html`) **no** renderiza este footer (tiene su propio
+  footer con el botón de reset y el enlace a protección de datos
   — ver §2 arriba).
 
 #### 12.1.3 El par de strings
@@ -716,17 +716,17 @@ etc.) es la que usa el CSS para scope:
 
 ```css
 .legal-page { max-width: 880px; }
-.legal-page .cabecera-legal { … }
-.legal-page .indice a { … }
+.legal-page .header-legal { … }
+.legal-page .index a { … }
 .legal-page section { … }
 ```
 
 **No** introduzcas nombres de clase por página que colisionen
 con los componentes compartidos (`base.css` ya define
-`.cabecera`, `.lema`, `.indice`, `.btn`, `.card`, `.pila`, …).
+`.header`, `.motto`, `.index`, `.btn`, `.card`, `.stack`, …).
 Cuando la página standalone necesite un aspecto distinto,
 scopea la regla bajo la clase de la página — nunca bajo un
-`.cabecera` o `.indice` genérico.
+`.header` o `.index` genérico.
 
 ### 12.2 El núcleo compartido
 
@@ -742,17 +742,17 @@ justificación canónica).
 | `utils.js` | `App.utils.shuffle / $ / $$ / reducedMotion / wakeLock` | cada página |
 | `i18n.js` | `App.i18n.{locale, setLocale, lang, register, t, pick, apply, SUPPORTED, DEFAULT_LOCALE, LABEL, FLAG}` | cada página |
 | `tts.js` | `App.tts.speak` | solo páginas que leen en voz alta (la mayoría) |
-| `storage.js` | `App.storage.{get, set, remove}` | páginas que leen o escriben `localStorage`, incluido el cajón de ajustes de la cabecera |
+| `storage.js` | `App.storage.{get, set, remove}` | páginas que leen o escriben `localStorage`, incluido el cajón de ajustes de la header |
 | `feedback.js` | `App.feedback.{success, encourage, celebrate}` | solo el `app.js` de la actividad |
 
 El orden de carga es `utils.js → i18n.js → tts.js → storage.js →
 feedback.js → strings.<locale>.js → data.js → app.js`. `i18n.js`
 debe cargar **antes** que `tts.js` y `feedback.js`, que leen
-el idioma activo.
+el idioma active.
 
 Tanto `strings.es.js` como `strings.en.js` cargan siempre (no
 están gateados por `locale`); `App.i18n.locale()` decide cuál
-está activo. El locale se elige primero de
+está active. El locale se elige primero de
 `localStorage['teclatlon:locale']`, luego de `navigator.language`
 (fallback `'es'`).
 
@@ -804,7 +804,7 @@ Dos reglas gobiernan cambios en `FILES`:
    `VERSION`** (`'teclatlon-vN'` → `'teclatlon-vN+1'`). Sin el
    bump, un usuario offline queda atascado en la versión
    vieja para siempre, porque el handler `activate` solo
-   purga caches con un nombre distinto.
+   purga caches con un name distinto.
 
 `scripts/checks/check-version-bump.js` aplica (2): hace
 `git show HEAD:sw.js` para ver qué `VERSION` había en el
@@ -823,7 +823,7 @@ mismo modo que hace `index.html`.
 
 Estas son no negociables en toda la suite. Un cambio de
 locale está incompleto hasta que **todos** los ficheros de
-esta lista estén actualizados:
+esta list estén actualizados:
 
 1. `assets/js/i18n.js#SUPPORTED` y `#DEFAULT_LOCALE`.
 2. `assets/js/i18n.js#BCP47` (para selección de voz en
@@ -843,7 +843,7 @@ esta lista estén actualizados:
    `fs.readdirSync`); confirmar que el script sigue pasando
    tras añadir el locale.
 
-La receta paso a paso completa (con código de ejemplo) está
+La receta paso a paso completa (con código de example) está
 en [`I18N.md`](I18N.md).
 
 ### 12.5 Lo que está **prohibido** (en toda la suite)
@@ -861,7 +861,7 @@ de usar uno de estos, para y vuelve a leer esta sección".
   ver `git log` para las lecciones aprendidas. La
   navegación entre páginas debe ser siempre un clic real en
   un `<a>`, y cada ruta oculta debe estar a un clic de
-  cualquier otra vía el pie compartido.
+  cualquier otra vía el footer compartido.
 - **Sin `App.goLegal` / `App.goAbout` / `view-legal` /
   `view-about` / `sp-legal` / `sp-about` / `sp-idioma` /
   `subpages.css`.** Todos pertenecen al modelo de fusión
@@ -906,14 +906,14 @@ Después abrir las páginas afectadas en un navegador en
 `http://localhost:<puerto>/<ruta>` y recorrer el smoke
 manual:
 
-- `index.html` arranca en la pantalla de nombre o en el menú
+- `index.html` arranca en la pantalla de name o en el menú
   según el estado guardado; el roundtrip de `localStorage`
   funciona; el botón "🗑️ Borrar mi progreso" resetea tanto
   los datos como la UI.
-- `/legal/` carga con el h1, lema y pie localizados; el
+- `/legal/` carga con el h1, motto y footer localizados; el
   selector de idioma cambia `lang`, `document.title` y cada
   texto `data-i18n` sin parpadeo de valores antiguos.
-- `/about/` igual; el pie de las páginas informativas enlaza
+- `/about/` igual; el footer de las páginas informativas enlaza
   `/about/` y `/legal/` sin recargas antes de que el SW se prime.
 - El cajón del engranaje abre y funciona su control de borrado de datos.
 - Refrescar una vez tras la primera carga y verificar que

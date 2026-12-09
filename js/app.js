@@ -162,7 +162,7 @@
     Array.prototype.forEach.call(alphabetNav.children, function (btn) {
       var letter = btn.textContent.toLowerCase();
       var active = state.letter === letter;
-      btn.classList.toggle("activo", active);
+      btn.classList.toggle("active", active);
       btn.setAttribute("aria-pressed", active ? "true" : "false");
     });
   }
@@ -186,7 +186,7 @@
     var a = document.createElement("a");
     var searchAlias = searchTools.displayedSearchForm(entry, normalize(searchInput.value || ""));
     a.href = wordLink(entry.id, searchAlias);
-    a.className = "card-enlace";
+    a.className = "card-link";
 
     var img = document.createElement("img");
     img.className = "card-image";
@@ -203,7 +203,7 @@
     a.appendChild(img);
     if (isLearned(entry.id)) {
       var badge = document.createElement("span");
-      badge.className = "card-aprendida";
+      badge.className = "card-learned";
       badge.setAttribute("aria-label", t("alreadyDiscovered"));
       badge.textContent = "✓";
       a.appendChild(badge);
@@ -255,7 +255,7 @@
     EXTERNAL_SEARCHES.forEach(function (item) {
       var li = document.createElement("li");
       var a = document.createElement("a");
-      a.className = "boton-cta boton-secundario";
+      a.className = "cta-button secondary-button";
       a.href = t(item.url, vars);
       a.target = "_blank";
       a.rel = "noopener noreferrer";
@@ -267,7 +267,7 @@
   }
 
   function renderList() {
-    showView("lista");
+    showView("list");
     listResults = searchTools.filteredEntries();
     listShown = 0;
     listEl.innerHTML = "";
@@ -301,7 +301,7 @@
 
     p.appendChild(document.createTextNode(before));
     var mark = document.createElement("span");
-    mark.className = "destacado";
+    mark.className = "highlighted";
     mark.textContent = middle;
     p.appendChild(mark);
     p.appendChild(document.createTextNode(after));
@@ -325,7 +325,7 @@
       el = document.createElement("span");
       el.setAttribute("aria-hidden", "true");
     }
-    el.className = "detalle-navegacion-enlace detalle-navegacion-" + direction;
+    el.className = "detail-navigation-link detail-navigation-" + direction;
     el.textContent = t(direction === "previous" ? "previousWord" : "nextWord");
     return el;
   }
@@ -337,7 +337,7 @@
       // The list only carries the light index; the example sentences and
       // translation links live in a small per-word chunk fetched on demand.
       withDetails([entry], function () { renderDetail(id, searchAlias); }, function () {
-        showView("detalle");
+        showView("detail");
         showUnavailable(detailView, "#/" + currentLanguage + "/");
       });
       return;
@@ -352,11 +352,11 @@
       notFoundBackLink.textContent = t("backToSearch");
       detailView.appendChild(notFound);
       detailView.appendChild(notFoundBackLink);
-      showView("detalle");
+      showView("detail");
       return;
     }
 
-    showView("detalle");
+    showView("detail");
     detailView.innerHTML = "";
 
     var backLink = document.createElement("a");
@@ -366,7 +366,7 @@
     detailView.appendChild(backLink);
 
     var header = document.createElement("div");
-    header.className = "detalle-cabecera";
+    header.className = "detail-header";
 
     var img = document.createElement("img");
     img.className = "detail-image";
@@ -389,7 +389,7 @@
     }
 
     var topicPill = document.createElement("span");
-    topicPill.className = "tema-pill";
+    topicPill.className = "topic-pill";
     topicPill.textContent = t("topic_" + entry.situacion);
     titleBox.appendChild(topicPill);
 
@@ -397,7 +397,7 @@
     detailView.appendChild(header);
 
     var def = document.createElement("p");
-    def.className = "definicion";
+    def.className = "definition";
     def.textContent = entry.definition;
     detailView.appendChild(def);
 
@@ -460,7 +460,7 @@
     sentences.appendChild(createHighlightedSentence(entry.example.text, entry.example.word));
 
     var simplifiedLabel = document.createElement("p");
-    simplifiedLabel.className = "equivale";
+    simplifiedLabel.className = "equivalent";
     simplifiedLabel.textContent = t("saidSimply");
     sentences.appendChild(simplifiedLabel);
 
@@ -492,7 +492,7 @@
     var nextEntry = currentIndex < ordered.length - 1 ? ordered[currentIndex + 1] : null;
 
     var wordNav = document.createElement("nav");
-    wordNav.className = "detalle-navegacion";
+    wordNav.className = "detail-navigation";
     wordNav.setAttribute("aria-label", t("wordNavLabel"));
     wordNav.appendChild(buildWordNavLink("previous", previousEntry));
     wordNav.appendChild(buildWordNavLink("next", nextEntry));
@@ -554,30 +554,30 @@
 
   function createYourSentenceBlock(entry) {
     var section = document.createElement("div");
-    section.className = "tu-frase";
+    section.className = "your-sentence";
 
     var h3 = document.createElement("h3");
     h3.textContent = t("yourTurn");
     section.appendChild(h3);
 
     var instructions = document.createElement("p");
-    instructions.className = "help-texto";
+    instructions.className = "help-text";
     instructions.textContent = t("sentenceInstruction");
     section.appendChild(instructions);
     var stars = document.createElement("p");
-    stars.className = "tu-frase-estrellas";
+    stars.className = "your-sentence-stars";
     stars.textContent = t("sentenceStars", { n: sentenceStars().length });
     section.appendChild(stars);
 
     var fieldId = "tu-frase-campo-" + entry.id;
 
     var form = document.createElement("form");
-    form.className = "tu-frase-form";
+    form.className = "your-sentence-form";
     form.noValidate = true;
 
     var label = document.createElement("label");
     label.setAttribute("for", fieldId);
-    label.className = "tu-frase-label";
+    label.className = "your-sentence-label";
     label.textContent = t("sentenceLabel");
 
     var field = document.createElement("textarea");
@@ -588,11 +588,11 @@
 
     var saveBtn = document.createElement("button");
     saveBtn.type = "submit";
-    saveBtn.className = "boton-cta boton-secundario";
+    saveBtn.className = "cta-button secondary-button";
     saveBtn.textContent = t("saveSentence");
 
     var notice = document.createElement("p");
-    notice.className = "tu-frase-aviso";
+    notice.className = "your-sentence-notice";
     notice.setAttribute("role", "status");
     notice.setAttribute("aria-live", "polite");
 
@@ -605,7 +605,7 @@
       quotedText.textContent = "“" + text + "”";
       notice.appendChild(savedLabel);
       notice.appendChild(quotedText);
-      notice.classList.add("aparecer-una-vez");
+      notice.classList.add("appear-once");
     }
 
     form.addEventListener("submit", function (evt) {
@@ -617,9 +617,9 @@
       if (earnSentenceStar(entry.id)) {
         var count = sentenceStars().length;
         stars.textContent = t("sentenceStars", { n: count });
-        stars.classList.remove("acierto-pop");
+        stars.classList.remove("hit-pop");
         void stars.offsetWidth;
-        stars.classList.add("acierto-pop");
+        stars.classList.add("hit-pop");
         /* The one reward screen of the suite: congratulation plus the progress line. */
         /* A sentence star does not end an activity: "A por más" stays on the page. */
         window.App.feedback.celebrate("", function () {}, window.ApptonomiaStars.line(count, {
@@ -630,7 +630,7 @@
     });
 
     var row = document.createElement("div");
-    row.className = "tu-frase-fila";
+    row.className = "your-sentence-line";
     row.appendChild(field);
     row.appendChild(saveBtn);
 
@@ -650,14 +650,14 @@
     // A list render can still be yielding between chunks when navigation
     // changes to a detail page or a game. Invalidate it immediately so it
     // cannot keep building thousands of hidden cards in the background.
-    listView.hidden = name !== "lista";
-    detailView.hidden = name !== "detalle";
-    gameView.hidden = name !== "juego";
-    noResults.hidden = name !== "lista";
+    listView.hidden = name !== "list";
+    detailView.hidden = name !== "detail";
+    gameView.hidden = name !== "game";
+    noResults.hidden = name !== "list";
   }
 
   // --- Routing: #/<lang>/  and  #/<lang>/word/<id> ---
-  // The "word" / "juego" path segments are deliberately NOT translated per
+  // The "word" / "game" path segments are deliberately NOT translated per
   // language: they're routing tokens, not user-facing text, so the URL shape
   // stays identical across languages (#/es/word/x, #/en/word/y).
   var booted = false;
@@ -737,13 +737,13 @@
         try { displayWord = decodeURIComponent(parts[3]); } catch (e) { displayWord = ""; }
       }
       renderDetail(parts[2], displayWord);
-    } else if (parts[1] === "juego" && (parts[2] === "word" || parts[2] === "palabra")) {
+    } else if (parts[1] === "game" && (parts[2] === "word" || parts[2] === "palabra")) {
       renderWordGame();
-    } else if (parts[1] === "juego" && parts[2] === "frase") {
+    } else if (parts[1] === "game" && parts[2] === "frase") {
       renderSentenceGame();
-    } else if (parts[1] === "juego" && parts[2] === "unir") {
+    } else if (parts[1] === "game" && parts[2] === "unir") {
       renderMatchGame();
-    } else if (parts[1] === "juego") {
+    } else if (parts[1] === "game") {
       renderGameMenu();
     } else {
       document.title = t("metaTitle");
@@ -774,7 +774,7 @@
 
     languageButtons.forEach(function (btn) {
       var active = btn.getAttribute("data-lang") === currentLanguage;
-      btn.classList.toggle("activo", active);
+      btn.classList.toggle("active", active);
       btn.setAttribute("aria-pressed", active ? "true" : "false");
     });
   }
@@ -811,10 +811,10 @@
   filterButtons.forEach(function (btn) {
     btn.addEventListener("click", function () {
       filterButtons.forEach(function (b) {
-        b.classList.remove("activo");
+        b.classList.remove("active");
         b.setAttribute("aria-pressed", "false");
       });
-      btn.classList.add("activo");
+      btn.classList.add("active");
       btn.setAttribute("aria-pressed", "true");
       state.topic = btn.getAttribute("data-tema");
       if (location.hash.indexOf("/word/") !== -1) {
@@ -858,9 +858,9 @@
   // El tamaño de letra, el tema y el alto contraste NO se controlan
   // aquí: los lleva el cajón de ajustes compartido (js/locale-picker.js),
   // que escribe data-a11y-text, data-theme y el font-size de <html>.
-  // Este bloque ponía el mismo font-size y un body.alto-contraste
+  // Este bloque ponía el mismo font-size y un body.high-contrast
   // propio en su propia clave, y los dos pelearon por el mismo ajuste:
-  // la cabecera y el cajón llegaban a temas distintos.
+  // la header y el cajón llegaban a temas distintos.
 
   // --- Progress: discovered words (this browser only, per language) ---
   // Shown as two independent counters (discovered / in the dictionary),
@@ -956,7 +956,7 @@
   }
 
   function initHero() {
-    document.getElementById("juego-cta").href = "#/" + currentLanguage + "/juego";
+    document.getElementById("juego-cta").href = "#/" + currentLanguage + "/game";
     if (activeDictionary.length === 0) return;
     var wordOfDay = activeDictionary[dayIndex()];
     document.getElementById("hero-word-name").textContent = wordOfDay.word;
@@ -1010,13 +1010,13 @@
 
   function createScoreBadge() {
     var scoreEl = document.createElement("p");
-    scoreEl.className = "juego-aciertos";
+    scoreEl.className = "game-hits";
     scoreEl.textContent = t("gameScore", { n: savedScore() });
     return scoreEl;
   }
 
   function renderGameMenu() {
-    showView("juego");
+    showView("game");
     gameView.innerHTML = "";
 
     gameView.appendChild(createBackLink(t("backToSearch"), "#/" + currentLanguage + "/"));
@@ -1027,14 +1027,14 @@
     gameView.appendChild(h2);
 
     var instructions = document.createElement("p");
-    instructions.className = "help-texto";
+    instructions.className = "help-text";
     instructions.textContent = t("gameMenuInstruction");
     gameView.appendChild(instructions);
 
     gameView.appendChild(createScoreBadge());
 
     var menu = document.createElement("div");
-    menu.className = "juego-menu";
+    menu.className = "game-menu";
 
     [
       { href: "word", title: t("wordGameTitle"), desc: t("wordGameDescription"), icon: "🖼️" },
@@ -1042,20 +1042,20 @@
       { href: "unir", title: t("matchGameTitle"), desc: t("matchGameDescription"), icon: "🔗" },
     ].forEach(function (option) {
       var card = document.createElement("a");
-      card.className = "juego-menu-option";
-      card.href = "#/" + currentLanguage + "/juego/" + option.href;
+      card.className = "game-menu-option";
+      card.href = "#/" + currentLanguage + "/game/" + option.href;
 
       var icon = document.createElement("span");
-      icon.className = "juego-menu-icono";
+      icon.className = "game-menu-icon";
       icon.setAttribute("aria-hidden", "true");
       icon.textContent = option.icon;
 
       var title = document.createElement("span");
-      title.className = "juego-menu-titulo";
+      title.className = "game-menu-title";
       title.textContent = option.title;
 
       var desc = document.createElement("span");
-      desc.className = "juego-menu-desc";
+      desc.className = "game-menu-desc";
       desc.textContent = option.desc;
 
       card.appendChild(icon);
@@ -1098,16 +1098,16 @@
   }
 
   function markScoreEarned(scoreEl) {
-    scoreEl.classList.remove("acierto-pop");
+    scoreEl.classList.remove("hit-pop");
     void scoreEl.offsetWidth;
-    scoreEl.classList.add("acierto-pop");
+    scoreEl.classList.add("hit-pop");
   }
 
   function renderWordGame() {
-    showView("juego");
+    showView("game");
     gameView.innerHTML = "";
 
-    gameView.appendChild(createBackLink(t("gameBackToMenu"), "#/" + currentLanguage + "/juego"));
+    gameView.appendChild(createBackLink(t("gameBackToMenu"), "#/" + currentLanguage + "/game"));
 
     var h2 = document.createElement("h2");
     h2.tabIndex = -1;
@@ -1117,7 +1117,7 @@
     if (checkTooFewWords(h2)) return;
 
     var instructions = document.createElement("p");
-    instructions.className = "help-texto";
+    instructions.className = "help-text";
     instructions.textContent = t("wordGameInstruction");
     gameView.appendChild(instructions);
 
@@ -1128,7 +1128,7 @@
     gameTargetId = target.id;
 
     var clue = document.createElement("div");
-    clue.className = "juego-pista";
+    clue.className = "game-hint";
 
     var img = document.createElement("img");
     img.className = "game-hint-image";
@@ -1137,10 +1137,10 @@
     clue.appendChild(img);
 
     var content = document.createElement("div");
-    content.className = "juego-pista-contenido";
+    content.className = "game-hint-content";
 
     var topicPill = document.createElement("span");
-    topicPill.className = "tema-pill";
+    topicPill.className = "topic-pill";
     topicPill.textContent = t("topic_" + target.situacion);
     content.appendChild(topicPill);
 
@@ -1157,7 +1157,7 @@
     options.className = "game-options";
 
     var message = document.createElement("p");
-    message.className = "juego-mensaje";
+    message.className = "game-message";
     message.setAttribute("role", "status");
     message.setAttribute("aria-live", "polite");
 
@@ -1171,15 +1171,15 @@
       btn.textContent = option.word;
 
       btn.addEventListener("click", function () {
-        if (btn.classList.contains("correcta")) return;
+        if (btn.classList.contains("correct")) return;
 
         if (option.id === gameTargetId) {
-          btn.classList.add("correcta");
+          btn.classList.add("correct");
           Array.prototype.forEach.call(options.children, function (other) {
             other.disabled = true;
           });
           message.textContent = t("gameCorrect");
-          message.className = "juego-mensaje juego-mensaje-correcto";
+          message.className = "game-message game-message-correct";
           playSuiteSound("success");
           scoreEl.textContent = t("gameScore", { n: addPoint() });
           markScoreEarned(scoreEl);
@@ -1187,17 +1187,17 @@
 
           var nextBtn = document.createElement("button");
           nextBtn.type = "button";
-          nextBtn.className = "boton-cta";
+          nextBtn.className = "cta-button";
           nextBtn.textContent = t("gameNext");
           nextBtn.addEventListener("click", renderWordGame);
           gameView.appendChild(nextBtn);
           nextBtn.focus();
         } else {
-          btn.classList.add("incorrecta");
+          btn.classList.add("incorrect");
           btn.disabled = true;
           missedThisRound = true;
           message.textContent = t("wordGameIncorrect");
-          message.className = "juego-mensaje juego-mensaje-incorrecto";
+          message.className = "game-message game-message-incorrect";
           playSuiteSound("error");
         }
       });
@@ -1229,10 +1229,10 @@
   }
 
   function renderMatchGame() {
-    showView("juego");
+    showView("game");
     gameView.innerHTML = "";
 
-    gameView.appendChild(createBackLink(t("gameBackToMenu"), "#/" + currentLanguage + "/juego"));
+    gameView.appendChild(createBackLink(t("gameBackToMenu"), "#/" + currentLanguage + "/game"));
 
     var h2 = document.createElement("h2");
     h2.tabIndex = -1;
@@ -1242,7 +1242,7 @@
     if (checkTooFewWords(h2)) return;
 
     var instructions = document.createElement("p");
-    instructions.className = "help-texto";
+    instructions.className = "help-text";
     instructions.textContent = t("matchGameInstruction");
     gameView.appendChild(instructions);
 
@@ -1256,7 +1256,7 @@
     var matched = 0;
 
     var message = document.createElement("p");
-    message.className = "juego-mensaje";
+    message.className = "game-message";
     message.setAttribute("role", "status");
     message.setAttribute("aria-live", "polite");
 
@@ -1272,11 +1272,11 @@
       btn.textContent = pair.entry.word;
       btn.addEventListener("click", function () {
         if (pair.done) return;
-        if (selected) selected.word.classList.remove("seleccionada");
+        if (selected) selected.word.classList.remove("selected");
         selected = pair;
-        pair.word.classList.add("seleccionada");
+        pair.word.classList.add("selected");
         message.textContent = t("matchGamePick");
-        message.className = "juego-mensaje";
+        message.className = "game-message";
       });
       pair.word = btn;
       wordsBox.appendChild(btn);
@@ -1291,16 +1291,16 @@
         if (!selected || pair.done) return;
         var chosen = selected;
         selected = null;
-        chosen.word.classList.remove("seleccionada");
+        chosen.word.classList.remove("selected");
         if (chosen === pair) {
           pair.done = true;
-          pair.word.classList.add("correcta");
+          pair.word.classList.add("correct");
           pair.word.disabled = true;
-          pair.meaning.classList.add("correcta");
+          pair.meaning.classList.add("correct");
           pair.meaning.disabled = true;
           matched += 1;
           message.textContent = t("matchGameLinked");
-          message.className = "juego-mensaje juego-mensaje-correcto";
+          message.className = "game-message game-message-correct";
           playSuiteSound("success");
           if (matched === pairs.length) {
             message.textContent = t("matchGameDone");
@@ -1308,7 +1308,7 @@
             markScoreEarned(scoreEl);
             var nextBtn = document.createElement("button");
             nextBtn.type = "button";
-            nextBtn.className = "boton-cta";
+            nextBtn.className = "cta-button";
             nextBtn.textContent = t("gameNext");
             nextBtn.addEventListener("click", renderMatchGame);
             gameView.appendChild(nextBtn);
@@ -1316,7 +1316,7 @@
           }
         } else {
           message.textContent = t("matchGameWrong");
-          message.className = "juego-mensaje juego-mensaje-incorrecto";
+          message.className = "game-message game-message-incorrect";
           playSuiteSound("error");
         }
       });
@@ -1348,7 +1348,7 @@
 
     p.appendChild(document.createTextNode(before));
     var blank = document.createElement("span");
-    blank.className = "hueco";
+    blank.className = "gap";
     blank.textContent = "▁▁▁▁▁";
     p.appendChild(blank);
     p.appendChild(document.createTextNode(after));
@@ -1356,10 +1356,10 @@
   }
 
   function renderSentenceGame() {
-    showView("juego");
+    showView("game");
     gameView.innerHTML = "";
 
-    gameView.appendChild(createBackLink(t("gameBackToMenu"), "#/" + currentLanguage + "/juego"));
+    gameView.appendChild(createBackLink(t("gameBackToMenu"), "#/" + currentLanguage + "/game"));
 
     var h2 = document.createElement("h2");
     h2.tabIndex = -1;
@@ -1369,7 +1369,7 @@
     if (checkTooFewWords(h2)) return;
 
     var instructions = document.createElement("p");
-    instructions.className = "help-texto";
+    instructions.className = "help-text";
     instructions.textContent = t("sentenceGameInstruction");
     gameView.appendChild(instructions);
 
@@ -1385,10 +1385,10 @@
     withDetails([target].concat(distractorEntries), function () {
 
       var clue = document.createElement("div");
-      clue.className = "juego-pista juego-pista-frase";
+      clue.className = "game-hint game-hint-sentence";
 
       var topicPill = document.createElement("span");
-      topicPill.className = "tema-pill";
+      topicPill.className = "topic-pill";
       topicPill.textContent = t("topic_" + target.situacion);
       clue.appendChild(topicPill);
 
@@ -1399,7 +1399,7 @@
       options.className = "game-options";
 
       var message = document.createElement("p");
-      message.className = "juego-mensaje";
+      message.className = "game-message";
       message.setAttribute("role", "status");
       message.setAttribute("aria-live", "polite");
 
@@ -1417,17 +1417,17 @@
         btn.textContent = optionWord;
 
         btn.addEventListener("click", function () {
-          if (btn.classList.contains("correcta")) return;
+          if (btn.classList.contains("correct")) return;
 
           if (optionWord === correctWord) {
-            btn.classList.add("correcta");
+            btn.classList.add("correct");
             Array.prototype.forEach.call(options.children, function (other) {
               other.disabled = true;
             });
             clue.innerHTML = "";
             clue.appendChild(createHighlightedSentence(target.example.text, target.example.word));
             message.textContent = t("gameCorrect");
-            message.className = "juego-mensaje juego-mensaje-correcto";
+            message.className = "game-message game-message-correct";
             playSuiteSound("success");
             scoreEl.textContent = t("gameScore", { n: addPoint() });
             markScoreEarned(scoreEl);
@@ -1435,17 +1435,17 @@
 
             var nextBtn = document.createElement("button");
             nextBtn.type = "button";
-            nextBtn.className = "boton-cta";
+            nextBtn.className = "cta-button";
             nextBtn.textContent = t("gameNext");
             nextBtn.addEventListener("click", renderSentenceGame);
             gameView.appendChild(nextBtn);
             nextBtn.focus();
           } else {
-            btn.classList.add("incorrecta");
+            btn.classList.add("incorrect");
             btn.disabled = true;
             missedThisRound = true;
             message.textContent = t("sentenceGameIncorrect");
-            message.className = "juego-mensaje juego-mensaje-incorrecto";
+            message.className = "game-message game-message-incorrect";
             playSuiteSound("error");
           }
         });

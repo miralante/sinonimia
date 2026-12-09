@@ -173,22 +173,10 @@ console.log(
     console.log('~ skipping SW-redirect check: ' + suiteTool + ' not found');
     return;
   }
-  /* The redirect check drives a browser, so it needs Playwright. The CI job that
-     runs this gate (cache-bump) checks the diff only and installs nothing, so
-     there the check is skipped instead of failing for a missing dependency; the
-     ui-smoke job runs it with the dependencies installed. */
-  const repoRoot = require('path').join(__dirname, '..', '..');
-  try {
-    require.resolve('playwright', { paths: [repoRoot] });
-  } catch (e) {
-    console.log('~ skipping SW-redirect check: playwright is not installed ' +
-      '(the ui-smoke job runs it with the npm dependencies)');
-    return;
-  }
   try {
     const out = require('node:child_process').execFileSync(
       process.execPath, [suiteTool, 'sinonimia'],
-      { cwd: require('path').join(__dirname, '..'), encoding: 'utf8', stdio: 'pipe' }
+      { cwd: require('path').join(__dirname, '..', '..'), encoding: 'utf8', stdio: 'pipe' }
     );
     console.log(String(out).trim());
   } catch (e) {

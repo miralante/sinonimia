@@ -119,9 +119,9 @@ decisión editorial ni duplicar contenido:
    exclusiones de fichas concretas. Si una decisión afecta a otra acepción
    del mismo lema, no la apliques automáticamente a la candidata: compara
    el `id`, la definición y el motivo.
-2. **Busca la palabra en el diccionario del idioma.** Puede aparecer como
-   lema (palabra de entrada) o solo como sinónimo, así que no basta con
-   comprobar los lemas. El informe detallado muestra lemas, sinónimos,
+2. **Busca la palabra en todo el diccionario del idioma.** La candidata puede
+   aparecer como lema o solo como sinónimo; comprueba ambas cosas. Buscar
+   únicamente entre los lemas no basta. El informe detallado muestra lemas, sinónimos,
    definiciones y ejemplos, y permite localizar coincidencias sin abrir los
    grandes archivos de datos:
 
@@ -129,14 +129,16 @@ decisión editorial ni duplicar contenido:
    node scripts/content/content-status.js --detalle --lang {idioma} | rg -i --fixed-strings "{palabra}"
    ```
 
-   **Precaución:** comprueba tanto el campo como la palabra completa: la
-   búsqueda puede encontrarla dentro de otra palabra, una definición o un
-   ejemplo. Si aparece como lema, revisa si la ficha cubre la misma acepción
-   que la candidata. Si aparece como sinónimo, revisa
-   a qué ficha pertenece: quizá ya permita encontrar la palabra, aunque una
-   acepción distinta puede justificar una ficha propia. Una aparición solo en
-   la definición o el ejemplo no cuenta como lema ni como sinónimo. No descartes
-   ni dupliques la candidata sin revisar la coincidencia.
+   **Precaución:** en el diccionario, la palabra buscada puede aparecer como
+   lema o como sinónimo; confirma ambos campos. Comprueba también que la
+   coincidencia sea completa: la búsqueda puede encontrar la forma dentro de
+   otra palabra, una definición o un ejemplo. Si aparece como lema, revisa si
+   la ficha cubre la misma acepción. Si aparece como sinónimo, comprueba a qué
+   ficha pertenece y qué acepción cubre: esa ruta quizá ya permita encontrar
+   la palabra, pero otro sentido independiente puede justificar una ficha
+   propia. Una aparición solo en la definición o el ejemplo no cuenta como
+   lema ni como sinónimo. No descartes ni dupliques la candidata hasta revisar
+   la coincidencia.
 3. **Revisa la categoría.** Busca posibles solapamientos de concepto,
    sinónimos y escenarios de ejemplo en la categoría donde iría la nueva
    ficha:
@@ -147,50 +149,54 @@ decisión editorial ni duplicar contenido:
 
 No abras `js/data.{idioma}.js` directamente: son archivos muy grandes.
 
-### 3.1 Criterios para aceptar una palabra
+### 3.1 Criterios para revisar una palabra
 
-Evalúa cada palabra **por separado y en su acepción concreta**. Aplica estos
-pasos tanto a candidatas de cualquier fuente como a fichas que ya existen.
+Evalúa cada palabra **por separado y en cada acepción**. Usa este orden para
+revisar candidatas nuevas y fichas existentes: primero descarta lo que no
+pertenece al diccionario; después comprueba si la persona destinataria
+necesita una explicación; por último decide si corresponde una ficha propia.
 
-#### 1. Confirma que la palabra es válida
+#### 1. Aplica los criterios de exclusión
 
-- Debe estar documentada, ser válida y tener un uso actual que la persona
-  pueda encontrar. Descarta voces arcaicas, en desuso, raras, poco conocidas,
-  de uso muy limitado o propias de una región o país, aunque aparezcan en un
-  diccionario. Que una palabra sea técnica no basta para descartarla: conserva los términos actuales y
-  útiles que aparecen en documentos reales del ámbito de Sinonimia.
-- Comprueba cada candidata nueva en el diccionario del idioma:
-  [RAE/DLE](https://dle.rae.es/) para `es` o [Collins English
-  Dictionary](https://www.collinsdictionary.com/dictionary/english) para
-  `en` (usa la ruta
-  `https://www.collinsdictionary.com/dictionary/english/<word>` para
-  Collins). Confirma que el lema o una variante reconocida existe y que
-  documenta la acepción propuesta. Esta comprobación es obligatoria para
-  aceptar una palabra durante la ingesta; no es una ayuda opcional de
-  redacción. Si no encuentras una entrada verificable, descártala. Solo
-  vuelve a evaluarla si corriges la forma y confirmas la corrección en el
-  diccionario. No copies su definición.
-- Descarta formas inventadas o inválidas. Una errata solo se puede revisar
-  de nuevo después de corregirla y verificar la forma correcta.
-- No incluyas adverbios como entradas independientes. Descarta también
-  palabras gramaticales o funcionales —como preposiciones, conjunciones,
-  determinantes y partículas— cuando solo expresan una relación, un grado o
-  una circunstancia y no aportan un significado léxico que necesite
-  explicación. Aplica el criterio a la acepción concreta: si un lema tiene
-  además un sentido independiente de otra categoría, evalúalo por separado.
-- Conserva el infinitivo, no las formas verbales conjugadas. Descarta
-  plurales y formas con pronombre enclítico si no tienen entrada propia.
-- Descarta los numerales y ordinales cuando la ficha solo expresa un número
-  o un orden. Evalúa por separado otros sentidos independientes del mismo
-  lema.
-- Descarta nombres propios (personas, apellidos, ciudades, países y marcas)
-  y gentilicios, aunque aparezcan en el diccionario de referencia:
-  DLE para español o Collins para inglés.
-- La definición debe corresponder a la acepción documentada. Si es errónea,
-  retira la ficha; solo consérvala si corriges la definición y confirmas que
-  refleja fielmente una acepción vigente.
+Descarta la palabra o acepción cuando se cumpla alguno de estos criterios:
 
-#### 2. Comprueba que necesita explicación
+- **Forma no válida o no comprobada.** No incluyas palabras inventadas,
+  inválidas o con errores de escritura. Comprueba cada candidata nueva en el
+  diccionario del idioma: [RAE/DLE](https://dle.rae.es/) para `es` o
+  [Collins English Dictionary](https://www.collinsdictionary.com/dictionary/english)
+  para `en` (ruta: `https://www.collinsdictionary.com/dictionary/english/<word>`).
+  Confirma que exista el lema —o una variante reconocida— y que la fuente
+  documente la acepción propuesta. Si no puedes verificarla, descártala; solo
+  vuelve a evaluarla después de corregir la forma y comprobarla. No copies la
+  definición de la fuente.
+- **Forma gramatical que no debe tener ficha propia.** Conserva los verbos en
+  infinitivo; descarta las formas conjugadas, los plurales y las formas con
+  pronombre enclítico si no tienen una entrada independiente justificada.
+  No añadas adverbios como entradas independientes. Descarta también palabras
+  funcionales —preposiciones, conjunciones, determinantes o partículas— cuando
+  solo expresen una relación, un grado o una circunstancia. Evalúa aparte
+  cualquier otra acepción independiente del mismo lema.
+- **Número u orden.** Descarta numerales y ordinales cuando solo expresen una
+  cantidad o una posición. Evalúa aparte otros sentidos del mismo lema.
+- **Nombre propio o gentilicio.** Descarta nombres de personas, apellidos,
+  ciudades, países, marcas y gentilicios, aunque aparezcan en el DLE o en
+  Collins.
+- **Animales, plantas y naturaleza.** Descarta nombres de animales, plantas
+  y términos de clasificación de seres vivos o de naturaleza; este vocabulario
+  específico queda fuera del alcance del diccionario.
+- **Uso demasiado limitado.** Descarta voces raras, poco conocidas, en desuso,
+  anticuadas, de uso muy restringido o propias de una región o país. Que una
+  palabra aparezca en un diccionario no basta para incluirla. Que sea técnica
+  tampoco basta para excluirla: conserva términos actuales y útiles que
+  aparecen en documentos reales del ámbito de Sinonimia.
+- **Definición incorrecta.** Si la ficha no corresponde a una acepción
+  documentada, retírala. Solo consérvala si corriges la definición y verificas
+  que describe fielmente un sentido vigente.
+
+Si una palabra tiene varios sentidos, aplica cada criterio al sentido
+concreto: una acepción excluida no invalida automáticamente las demás.
+
+#### 2. Comprueba que la persona destinataria necesita explicación
 
 - **Persona de referencia:** el objetivo interno de Sinonimia es apoyar a
   personas con discapacidad intelectual que aprenden vocabulario, a menudo

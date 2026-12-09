@@ -33,10 +33,10 @@ const PAGES = [
       await p.waitForTimeout(500);
 
       const gear = await p.locator('.locale-settings-trigger').count();
-      const legacy = await p.locator('.idioma-btn').count();
+      const legacy = await p.locator('.lang-btn').count();
       const appI18n = await p.evaluate(() => !!(window.App && window.App.i18n));
 
-      // Texto visible del CONTENIDO (no de la cabecera, que es igual en
+      // Texto visible del CONTENIDO (no de la header, que es igual en
       // los dos idiomas), con el idioma inicial.
       const before = (await p.locator('main').first().innerText()).replace(/\s+/g, ' ').slice(0, 80);
       const langBefore = await p.evaluate(() => document.documentElement.getAttribute('lang'));
@@ -46,7 +46,7 @@ const PAGES = [
       const headerBtn = p.locator('#locale-picker .locale-picker-btn');
       const drawerBtn = p.locator('#accessibility-settings .locale-picker-btn');
       if (await headerBtn.count()) {
-        // Modelo de cabecera (sinonimia): el desplegable está junto al ⚙️.
+        // Modelo de header (sinonimia): el desplegable está junto al ⚙️.
         await headerBtn.click();
         await p.waitForTimeout(200);
         const other = langBefore === 'en' ? 'es' : 'en';
@@ -72,7 +72,7 @@ const PAGES = [
         };
       } else if (legacy > 0) {
         const other = dataLangBefore === 'en' ? 'es' : 'en';
-        await p.click(`.idioma-btn[data-lang="${other}"]`);
+        await p.click(`.lang-btn[data-lang="${other}"]`);
         await p.waitForTimeout(400);
         switched = {
           changed: (await p.locator('main').first().innerText()).replace(/\s+/g, ' ').slice(0, 80) !== before,

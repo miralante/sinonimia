@@ -32,7 +32,7 @@ const snap = (p) => p.evaluate(() => ({
   url: location.pathname + location.hash,
   lang: document.documentElement.getAttribute('lang'),
   storage: localStorage.getItem('sinonimia-idioma'),
-  heading: (document.querySelector('.error-404-encabezado') || {}).textContent || '(no hay .error-404-encabezado)',
+  heading: (document.querySelector('.error-404-heading') || {}).textContent || '(no hay .error-404-heading)',
   homeHref: (document.querySelector('#error-404-inicio') || {}).getAttribute
     ? document.querySelector('#error-404-inicio').getAttribute('href') : '(no hay #error-404-inicio)',
   drawerHidden: document.getElementById('accessibility-settings')

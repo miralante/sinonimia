@@ -50,10 +50,10 @@ What this policy is **not**:
 - `translate(language, key, variables)` looks up `I18N[language][key]`
   with Spanish → English → raw-key fallback, so the UI never breaks
   because a key is missing in one language.
-- The hash router (`#/<lang>/palabra/<id>`, `#/<lang>/juego`, …)
+- The hash router (`#/<lang>/palabra/<id>`, `#/<lang>/game`, …)
   validates the `<lang>` segment against `AVAILABLE_LANGUAGES` and
   redirects unknown languages to the default. The route *shape*
-  (`palabra`, `juego`) is intentionally not translated, so all
+  (`palabra`, `game`) is intentionally not translated, so all
   languages share the same URL grammar.
 - Search, the alphabet filter, the topic filter, word-of-the-day,
   "Surprise me", both games, the progress bar, and the
@@ -152,7 +152,7 @@ Two additions, in this order (the manifest and loader must run before
 2. The language is no longer added with a button: the page mounts the shared
    dropdown in `<div id="locale-picker"></div>` and declares the languages in
    its `locale-picker-config.js`.
-   `<button type="button" class="idioma-btn" data-lang="<code>" aria-pressed="false"><FLAG/NATIVE LABEL></button>`.
+   `<button type="button" class="lang-btn" data-lang="<code>" aria-pressed="false"><FLAG/NATIVE LABEL></button>`.
    - The button label is the **endonym** (the language's name for
      itself), not "Catalan" or "Spanish" — `Català`, `Español`,
      `English`, `Português`. This is the convention used by the
@@ -177,7 +177,7 @@ which:
 - Sets `<html data-lang="<code>">` and toggles which
   `data-lang-block` is visible via CSS (`[data-lang-block]` rules at
   the bottom of `css/styles.css`, scoped to `.page-about` /
-  `.page-privacidad`).
+  `.page-privacy`).
 
 When adding a language:
 
@@ -257,7 +257,7 @@ where the architecture decision shows up:
   language. A new language starts at 0; the script will suggest the
   nine categories in order of need.
 - **The CSP in `_headers`** — no language-specific sources.
-- **Routing / URL grammar** — route tokens (`palabra`, `juego`) are
+- **Routing / URL grammar** — route tokens (`palabra`, `game`) are
   not translated on purpose. URLs stay
   `#/<lang>/palabra/<id>` for every language.
 
@@ -393,7 +393,7 @@ For the person who just said "let's add Catalan":
 10. Add `traduccion` fields in **both directions** between the new
     entries and their `es`/`en` equivalents.
 11. Run `node scripts/checks/check.js` — fix anything red.
-12. Run `node scripts/content/content-status.js --detalle` — confirm the
+12. Run `node scripts/content/content-status.js --detail` — confirm the
     category counts are no longer below 8 for `ca` in the
     categories you filled.
 13. Update `README.md` / `README.es.md` "Try it" section with a
