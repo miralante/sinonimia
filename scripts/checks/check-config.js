@@ -83,7 +83,7 @@ const PROFILE = PROFILES[APP] || {};
 
 /* ---------- locate the picker files ---------- */
 const CONFIG_CANDIDATES = ['js/locale-picker-config.js', 'assets/js/locale-picker-config.js'];
-const CSS_CANDIDATES = ['assets/css/locale-picker.css', 'css/locale-picker.css'];
+const CSS_CANDIDATES = ['assets/css/locale-picker.css', 'assets/css/locale-picker.css'];
 
 const configPath = CONFIG_CANDIDATES.map((p) => path.join(ROOT, p)).find((f) => fs.existsSync(f));
 if (!configPath) {

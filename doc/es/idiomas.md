@@ -75,7 +75,7 @@ Lo que esta política **no** es:
 Lo que esto significa: un idioma nuevo es un ejercicio de contenido +
 textos de interfaz, no un refactor. Los únicos archivos que quizá
 **toques** están en la sección 3; los únicos que quizá **crees** en
-la sección 4. Nada en `js/app.js`, `css/styles.css` o `scripts/`
+la sección 4. Nada en `js/app.js`, `assets/css/styles.css` o `scripts/`
 cambia.
 
 ## 3. Ficheros que sí hay que tocar al añadir un idioma
@@ -108,7 +108,7 @@ tercero:
    atributo `<html lang="…">` que `js/app.js` establece al arrancar,
    del que dependen lectores de pantalla y buscadores.
 6. Si el idioma se lee de derecha a izquierda (p. ej. `ar`, `he`,
-   `fa`), documenta aquí que `css/styles.css` necesita una regla
+   `fa`), documenta aquí que `assets/css/styles.css` necesita una regla
    `dir="rtl"` para `<html>` en ese idioma — es el único trozo de
    CSS que genuinamente varía por idioma, y el único que
    `scripts/checks/check.js` no coge automáticamente.
@@ -188,7 +188,7 @@ Llevan su propio `about.js`, que:
   === "en")` arriba.
 - Establece `<html data-lang="<código>">` y conmuta qué bloque
   `data-lang-block` es visible vía CSS (reglas `[data-lang-block]`
-  al final de `css/styles.css`, scoped a `.page-about` /
+  al final de `assets/css/styles.css`, scoped a `.page-about` /
   `.page-privacy`).
 
 Al añadir un idioma:
@@ -260,7 +260,7 @@ tocar" es donde se ve la decisión de arquitectura:
 - **`js/app.js`** — nunca. Si te encuentras queriendo editarlo
   para un idioma nuevo, eso es un bug en este documento, no en
   `app.js`. Vuelve a leerlo.
-- **`css/styles.css`** — salvo por la matización RTL del paso 6 de
+- **`assets/css/styles.css`** — salvo por la matización RTL del paso 6 de
   3.1. El selector de idioma, las pastillas de tema, el search,
   los juegos y las reglas tipográficas son agnósticas al idioma.
 - **`scripts/checks/check.js`** — recorre `Object.keys(I18N)` y

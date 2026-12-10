@@ -1,0 +1,15 @@
+/* ==========================================================================
+   Sinonimia — brand. The only file that sets this app's brand slots.
+   Loads after suite-base.css (the suite template defaults) and before
+   styles.css. The values are the ones Sinonimia already used.
+
+   --accent is the app's blue-teal (the same as --color-primario in
+   styles.css), and --color-on-accent is the ink on it. --accent-soft is the
+   pale tint the app already used as its fallback in the shared pickers.
+   ========================================================================== */
+
+:root {
+  --accent: #0a5c78;
+  --accent-soft: #e8f3ee;
+  --color-on-accent: #ffffff;
+}

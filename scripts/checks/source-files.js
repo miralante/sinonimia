@@ -72,13 +72,13 @@ function run(options) {
   });
   
   // --- 2. Balanced braces in the CSS (no CSS linter is configured) ---
-  const css = fs.readFileSync(path.join(ROOT, "css/styles.css"), "utf8");
+  const css = fs.readFileSync(path.join(ROOT, "assets/css/styles.css"), "utf8");
   const openBraces = (css.match(/{/g) || []).length;
   const closeBraces = (css.match(/}/g) || []).length;
   if (openBraces === closeBraces) {
-    ok("css/styles.css: balanced braces (" + openBraces + ")");
+    ok("assets/css/styles.css: balanced braces (" + openBraces + ")");
   } else {
-    fail("css/styles.css: unbalanced braces (" + openBraces + " open, " + closeBraces + " closed)");
+    fail("assets/css/styles.css: unbalanced braces (" + openBraces + " open, " + closeBraces + " closed)");
   }
 }
 

@@ -27,14 +27,16 @@
    ============================================================ */
 importScripts('./js/dictionary-data.js');
 
-var VERSION = 'sinonimia-v6568';
+var VERSION = 'sinonimia-v6569';
 
 var FILES = [
   './',
   './404.html',
   './manifest.json',
-  './css/styles.css',
-  './css/locale-picker.css',
+  './assets/css/suite-base.css',
+  './assets/css/brand.css',
+  './assets/css/styles.css',
+  './assets/css/locale-picker.css',
   './js/i18n.js',
   './js/strings.es.js',
   './js/strings.en.js',

@@ -4,21 +4,21 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url('fonts/atkinson-hyperlegible-400.woff2') format('woff2');
+  src: url('../fonts/atkinson-hyperlegible-400.woff2') format('woff2');
 }
 @font-face {
   font-family: 'Atkinson Hyperlegible';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url('fonts/atkinson-hyperlegible-700.woff2') format('woff2');
+  src: url('../fonts/atkinson-hyperlegible-700.woff2') format('woff2');
 }
 @font-face {
   font-family: 'Nunito';
   font-style: normal;
   font-weight: 400 900;
   font-display: swap;
-  src: url('fonts/nunito-variable.woff2') format('woff2-variations');
+  src: url('../fonts/nunito-variable.woff2') format('woff2-variations');
 }
 
 /* ---------- Base and accessibility ---------- */
@@ -28,8 +28,6 @@
   --color-fondo: #fbfaf7;
   --color-texto: #202020;
   --color-primario: #0a5c78;
-  --accent: var(--color-primario);
-  --color-on-accent: #ffffff;
   --color-primario-oscuro: #073f52;
   --color-tarjeta: #ffffff;
   --color-borde: #d8d3c8;
@@ -1557,58 +1555,6 @@ body.alto-contraste .juego-pista-frase .destacado {
   .detalle .detalle-cabecera .detalle-imagen { margin: 0; }
 }
 
-/* suite:celebrate:begin
-   Apptonomia achievement screen, styles. ONE definition for every suite app.
-   Canonical source: apptonomia/scripts/suite/celebrate.css. Copied byte for byte
-   into each app's shared stylesheet by apptonomia/scripts/suite/sync-suite-blocks.js.
-   Never edit a copy by hand. The achievement is a state of the page: while it is
-   shown, <main> carries .is-celebrating and the activity's own content is hidden. */
-.celebration {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  padding: 2rem 1rem;
-  text-align: center;
-}
-
-.celebration.hidden {
-  display: none;
-}
-
-main.is-celebrating > :not(.celebration) {
-  display: none;
-}
-
-.celebration .emoji {
-  font-size: 80px;
-  line-height: 1;
-}
-
-.celebration .message {
-  font-size: 1.75rem;
-  font-weight: 700;
-  color: var(--color-acierto, var(--color-success, var(--exito, #1f6f43)));
-}
-
-.celebration .goal {
-  max-width: 32rem;
-  font-size: 1.25rem;
-  font-weight: 600;
-  overflow-wrap: anywhere;
-}
-
-.celebration .goal.hidden {
-  display: none;
-}
-
-.celebration .celebration-more {
-  min-height: 56px;
-  min-width: min(100%, 14rem);
-  font-size: 1.25rem;
-}
-/* suite:celebrate:end */
 
 /* suite:suite-chrome:begin
    Shared header and footer of every suite app, styles. ONE definition for the

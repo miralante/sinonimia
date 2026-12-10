@@ -51,7 +51,7 @@ details:
 - **HTML `id`/`class` attributes and their CSS selectors that are still
   Spanish** (e.g. `.header`, `.tarjetas`'s sibling static-chrome
   classes, `.filters`, `.a11y-*`) — shared literally between
-  `index.html`, `css/styles.css`, and the string literals `js/app.js`
+  `index.html`, `assets/css/styles.css`, and the string literals `js/app.js`
   passes to `getElementById` / `className`. Some of these (the dynamic,
   JS-injected ones: `.card`, `.detail-image`, `.game-option`, etc.) were
   renamed to English in the same 2026-09-17 pass; the static structural
@@ -66,7 +66,7 @@ details:
   2026-09-17 pass — see the note above.)
 
 Everything else — function names, local variables, parameters, and every
-comment in `js/app.js`, `js/i18n.js`, `js/data.*.js`, `css/styles.css`, and
+comment in `js/app.js`, `js/i18n.js`, `js/data.*.js`, `assets/css/styles.css`, and
 `scripts/checks/check.js` — is English. That includes the `I18N` object's keys
 in `js/i18n.js` (e.g. `heroLabel`, `searchPlaceholder`, `topic_tramites`):
 they are English identifiers like the rest of the code, referenced
@@ -87,7 +87,7 @@ the browser.
 
 ```
 index.html          markup for every view + data-i18n hooks
-css/styles.css       all styling (custom properties for theming)
+assets/css/styles.css       all styling (custom properties for theming)
 js/i18n.js           interface copy, per language
 js/data.<lang>[.<shard>].js dictionary SOURCE shards (edited by people/ingestion, not loaded by the browser)
 js/dictionary-manifest.js ordered source shard manifest + hashes (tooling only)
@@ -168,7 +168,7 @@ support is therefore not optional, it's part of the definition of
 
 ## Typography
 
-The UI uses two self-hosted typefaces loaded from `css/fonts/`:
+The UI uses two self-hosted typefaces loaded from `assets/fonts/`:
 
 - **Atkinson Hyperlegible** (weights 400 and 700) — for high-contrast
   areas and short UI labels, chosen for the letter-shape
@@ -178,7 +178,7 @@ The UI uses two self-hosted typefaces loaded from `css/fonts/`:
   explanations approachable.
 
 Both fonts are SIL OFL 1.1 licensed and are bundled as `.woff2` files
-in `css/fonts/`. The CSS exposes them through the `--fuente` custom
+in `assets/fonts/`. The CSS exposes them through the `--fuente` custom
 property, set in `:root` to
 `'Atkinson Hyperlegible', 'Nunito', "Segoe UI", Verdana, Arial, sans-serif`
 and applied to `body` (and the `about/privacidad.html` view) via
@@ -206,7 +206,7 @@ In practice this means:
 - **No build step means no automatic prefixing.** When you add a
   CSS feature that's only prefixed on WebKit (`-webkit-*`), you
   have to add the prefixed property alongside the unprefixed one
-  by hand. `css/styles.css` is the only stylesheet, so this is a
+  by hand. `assets/css/styles.css` is the only stylesheet, so this is a
   one-file audit.
 - **The CSP in `_headers` has already been shaped around Safari.**
   The comment block above the `Content-Security-Policy` line calls

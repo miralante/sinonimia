@@ -69,7 +69,7 @@ What this policy is **not**:
 What this means: a new language is a content + UI-copy exercise, not
 a refactor. The only files you may need to **edit** are listed in
 section 3; the only files you may need to **create** are listed in
-section 4. Nothing in `js/app.js`, `css/styles.css`, or `scripts/`
+section 4. Nothing in `js/app.js`, `assets/css/styles.css`, or `scripts/`
 changes.
 
 ## 3. Files that must change when adding a language
@@ -100,7 +100,7 @@ The file ships two language blocks today (`es`, `en`). To add a third:
    `<html lang="…">` attribute set by `js/app.js`'s boot path, which
    screen readers and search engines rely on.
 6. If the language reads right-to-left (e.g. `ar`, `he`, `fa`),
-   document here that `css/styles.css` needs a `dir="rtl"` rule for
+   document here that `assets/css/styles.css` needs a `dir="rtl"` rule for
    `<html>` in that language — this is the one piece of CSS that
    genuinely varies per language, and the only one `scripts/checks/check.js`
    doesn't catch automatically.
@@ -176,7 +176,7 @@ which:
   at the top.
 - Sets `<html data-lang="<code>">` and toggles which
   `data-lang-block` is visible via CSS (`[data-lang-block]` rules at
-  the bottom of `css/styles.css`, scoped to `.page-about` /
+  the bottom of `assets/css/styles.css`, scoped to `.page-about` /
   `.page-privacy`).
 
 When adding a language:
@@ -244,7 +244,7 @@ where the architecture decision shows up:
 - **`js/app.js`** — never. If you find yourself wanting to edit it
   for a new language, that's a bug in this document, not in
   `app.js`. Read it again.
-- **`css/styles.css`** — except for the RTL caveat in 3.1 step 6.
+- **`assets/css/styles.css`** — except for the RTL caveat in 3.1 step 6.
   The language selector, the topic pills, the search box, the games,
   and the typography rules are language-agnostic.
 - **`scripts/checks/check.js`** — it iterates over `Object.keys(I18N)` and

@@ -39,7 +39,7 @@ Estos nombres en español se mantienen deliberadamente:
   tal cual en el cambio del 2026-09-17.
 - Atributos `id` y `class` de HTML y sus selectores CSS que siguen en
   español (p. ej. `.header`, `.filters`, `.a11y-*`), compartidos entre
-  `index.html`, `css/styles.css` y `js/app.js`. Las clases dinámicas que
+  `index.html`, `assets/css/styles.css` y `js/app.js`. Las clases dinámicas que
   inyecta JS (`.card`, `.detail-image`, `.game-option`, etc.) sí pasaron
   a inglés en el mismo cambio.
 - Claves de `localStorage`, como `sinonimia-idioma`,
@@ -61,7 +61,7 @@ navegador.
 
 ```text
 index.html          marcado de las vistas y enlaces data-i18n
-css/styles.css      estilos y propiedades personalizadas del tema
+assets/css/styles.css      estilos y propiedades personalizadas del tema
 js/i18n.js          textos de interfaz por idioma
 js/dictionary-manifest.js manifiesto ordenado de shards + hashes
 js/data.<idioma>[.<shard>].js fragmentos FUENTE del diccionario (los editan personas/ingesta; el navegador no los carga)
@@ -158,7 +158,7 @@ contrato de despliegue completo, y [`CLAUDE.md`](../../CLAUDE.md) §B.1
 (ya no) — esta sección del `tecnico.md` es la fuente canónica.
 ## Tipografía
 
-La interfaz usa dos tipografías autoalojadas en `css/fonts/`:
+La interfaz usa dos tipografías autoalojadas en `assets/fonts/`:
 
 - **Atkinson Hyperlegible** (pesos 400 y 700) — para zonas de alto contraste
   y etiquetas cortas, elegida por la desambiguación de letras que ayuda a
@@ -168,7 +168,7 @@ La interfaz usa dos tipografías autoalojadas en `css/fonts/`:
   largos en un registro cercano.
 
 Ambas fuentes tienen licencia SIL OFL 1.1 y se distribuyen como `.woff2` en
-`css/fonts/`. La CSS las expone a través de la variable `--fuente`, definida
+`assets/fonts/`. La CSS las expone a través de la variable `--fuente`, definida
 en `:root` con la stack
 `'Atkinson Hyperlegible', 'Nunito', "Segoe UI", Verdana, Arial, sans-serif`
 y aplicada en `body` (y en la vista `about/privacidad.html`) con
@@ -443,7 +443,7 @@ Ejecutar `node scripts/checks/check.js` en local y en CI
 (`.github/workflows/check.yml`). El script comprueba:
 
 1. Sintaxis de todos los JavaScript.
-2. Balance de llaves de `css/styles.css`.
+2. Balance de llaves de `assets/css/styles.css`.
 3. IDs únicos, categorías válidas, pictogramas existentes y campos
    `example` / `ejemploSinonimo` coherentes.
 4. Forma y referencias de `traduccion`.

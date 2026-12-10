@@ -86,7 +86,7 @@
 # by `scripts/checks/check.js`. Never hand-edit it: run
 # `node scripts/build/build-dictionary-data.js` after editing a dictionary shard.
 #
-# `js/app.js`, `js/i18n.js` and `css/styles.css` are revalidated on each request
+# `js/app.js`, `js/i18n.js` and `assets/css/styles.css` are revalidated on each request
 # (no-cache): a deploy reaches every browser at once, and index.html and
 # i18n.js cannot disagree about the keys they use.
 # ---------------------------------------------------------------------------
@@ -95,7 +95,7 @@
 /js/data.*
   Cache-Control: no-cache, must-revalidate
 # css and the page scripts are revalidated on every request (no-cache).
-/css/*
+/assets/css/*
   Cache-Control: no-cache, must-revalidate
 /img/*
   Cache-Control: no-cache, must-revalidate

@@ -8,7 +8,7 @@
  * pick the language with the buttons in the header. The picked language
  * is also honored from `?lang=…` so a deep link can force one.
  *
- * The matching styles live in css/styles.css, scoped to `.page-about` /
+ * The matching styles live in assets/css/styles.css, scoped to `.page-about` /
  * `.page-privacidad` (see the `[data-lang-block]` display rules at the
  * bottom of the stylesheet).
  *
@@ -39,7 +39,7 @@
     * Shared footer injector (sinonimia dialect).
     *
     * Sinonimia uses [data-lang-block="es"|"en"] paired with CSS
-    * selectors that match `<html data-lang="es">` (see css/styles.css
+    * selectors that match `<html data-lang="es">` (see assets/css/styles.css
     * `.page-about` / `.page-privacidad` blocks at the bottom of the
     * stylesheet). The CSS already handles show/hide; this injector
     * just has to generate the right pair of <a data-lang-block>
