@@ -19,13 +19,12 @@
 <link rel="stylesheet" href="../assets/css/locale-picker.css">
 
 </head>
-<body class="page-privacidad" data-suite-kind="info">
+<body class="page-privacidad" data-suite-kind="info" data-suite-blocks>
 
 <div class="container legal">
   <header>
     <div data-suite-header data-suite-logo="../img/logo.svg" data-suite-name="Sinonimia" data-suite-byline data-suite-portal="https://apptonomia.uk/"></div>
     <div class="suite-chrome-activity" data-suite-activity data-suite-icon="🔒">
-      <a href="../" class="back-link"><span data-lang-block="es">← Volver</span><span data-lang-block="en">← Back</span></a>
       <h1><span data-lang-block="es">Protección de datos</span><span data-lang-block="en">Data protection</span></h1>
     </div>
   </header>
@@ -52,7 +51,9 @@
     </nav>
     </div>
 
-  <main class="suite-main stack">
+  <main class="suite-main">
+
+  <div data-suite-block="content" class="stack">
 
     <section class="card" id="responsable">
       <h2 data-lang-block="es">Quién trata tus datos</h2>
@@ -140,7 +141,10 @@
       </div>
     </section>
 
+  </div>
   </main>
+
+  <div data-suite-flow-block data-suite-up="../"></div>
 
   <div class="pie-legal">
     <a class="btn" href="../" data-lang-block="es">Ir al diccionario</a>

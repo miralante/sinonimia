@@ -19,13 +19,12 @@
 <link rel="stylesheet" href="../assets/css/locale-picker.css">
 
 </head>
-<body class="page-about" data-suite-kind="info">
+<body class="page-about" data-suite-kind="info" data-suite-blocks>
 
 <div class="container about">
   <header>
     <div data-suite-header data-suite-logo="../img/logo.svg" data-suite-name="Sinonimia" data-suite-byline data-suite-portal="https://apptonomia.uk/"></div>
     <div class="suite-chrome-activity" data-suite-activity data-suite-icon="ℹ️">
-      <a href="../" class="back-link"><span data-lang-block="es">Menú</span><span data-lang-block="en">Menu</span></a>
       <h1><span data-lang-block="es">Sobre la app</span><span data-lang-block="en">About the app</span></h1>
     </div>
   </header>
@@ -53,7 +52,9 @@
     </nav>
     </div>
 
-  <main class="suite-main stack">
+  <main class="suite-main">
+
+  <div data-suite-block="content" class="stack">
 
     <section id="origen" class="card">
         <h2  data-lang-block="es">El origen</h2><h2  data-lang-block="en">The origin</h2>
@@ -192,7 +193,10 @@
           <span  data-lang-block="es">de cada repositorio.</span><span  data-lang-block="en">files of each repository.</span></p>
       </section>
 
+  </div>
   </main>
+
+  <div data-suite-flow-block data-suite-up="../"></div>
 
   <div class="footer-about">
     <a class="btn" href="../" data-lang-block="es">Ir al diccionario</a>
