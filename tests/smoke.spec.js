@@ -335,9 +335,10 @@ test('every celebration activity the home lists shows the achievement screen', a
   const failing = [];
   for (const url of celebrations) {
     await page.goto(url);
-    if ((await page.locator('main.suite-main #app-celebration').count()) === 0) failing.push(url);
+    const row = await page.locator('[data-suite-flow-block], .suite-chrome-flow, .suite-chrome-progress').count();
+    if ((await page.locator('main.suite-main #app-celebration').count()) === 0 || row > 0) failing.push(url);
   }
-  expect(failing, `${failing.length} celebration activities without the achievement screen`).toEqual([]);
+  expect(failing, `${failing.length} celebration activities do not show the achievement screen alone`).toEqual([]);
 });
 
 test('every hub the home lists has the instruction and no progress bar', async ({ page }) => {
@@ -394,6 +395,10 @@ test('the celebration page is a celebration page, with the components and the ac
   await expect(screen).toBeVisible();
   await expect(screen.locator('.message')).not.toBeEmpty();
   await expect(screen.locator('.celebration-more')).toHaveCount(1);
+  /* The achievement screen has NEITHER a flow block NOR a progress bar: no row above the footer,
+     and no bar under the header. Its "A por más" button is a plain button inside the screen. */
+  await expect(page.locator('[data-suite-flow-block], .suite-chrome-flow')).toHaveCount(0);
+  await expect(page.locator('[data-suite-progress], .suite-chrome-progress')).toHaveCount(0);
   expect(errors).toEqual([]);
 });
 

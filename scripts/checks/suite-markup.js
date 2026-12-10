@@ -577,8 +577,15 @@ function pageProblems(file, appRoot, appName, isActivity = () => false) {
   if (flow === 'celebration' && !CELEBRATION_SCREEN.test(html)) {
     out.push('an activity with the celebration flow has no achievement screen (#app-celebration in <main>)');
   }
-  if (flow === 'celebration' && /data-suite-progress/.test(html)) {
-    out.push('an activity with the celebration flow has a progress bar (data-suite-progress); it has none');
+  /* THE ACHIEVEMENT SCREEN has NEITHER a flow block NOR a progress bar: it is the end of the way.
+     A celebration page (kind celebration) and a celebration activity (flow celebration) draw no
+     row above the footer and no bar under the header; its button is a plain button in <main>.
+     Read from the markup, without comments and scripts. */
+  if (kind === 'celebration' || flow === 'celebration') {
+    const bare = stripComments(html);
+    if (/\bdata-suite-flow-block\b/.test(bare)) out.push('the achievement screen has a flow block (data-suite-flow-block): it has none, the screen is the end of the way');
+    if (/\bdata-suite-flow-button\b/.test(bare)) out.push('the achievement screen marks a flow button (data-suite-flow-button): its button stays in <main>');
+    if (/\bdata-suite-progress\b/.test(bare)) out.push('the achievement screen has a progress bar (data-suite-progress): it has none');
   }
   /* A hub is a menu: its instruction is in the body, and it has no progress bar (a menu is
      not a sequence). The runtime check of the smoke reads the same two facts. */
