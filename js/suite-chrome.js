@@ -12,9 +12,9 @@
      </div>
      <div class="suite-chrome-activity" data-suite-activity data-suite-icon="⚖️">   (subpages;
                                        the icon of the activity, the same as its menu card)
-       <a class="back-link" href="../">← Volver</a>   (href: the parent level. The
-                                                        link always goes there; it does
-                                                        not use the browser history)
+       (no back link in the header: the page names its level above on its flow block,
+        <div data-suite-flow-block data-suite-up="../"></div>, and the menu goes there,
+        never through the browser history)
        <h1>Activity title</h1>
      </div>
      <span class="stars" data-suite-stars id="stars">0 ⭐</span> (optional)
@@ -25,6 +25,9 @@
                                        the subactivity's name under the title row. Hidden while empty;
                                        the app fills it and unhides it. Pages with no subactivity omit it.)
      <main> ... </main>
+     <div data-suite-flow-block></div>                         (every page but a home page and the
+                                       achievement screen: the flow block, the row above the footer.
+                                       Empty in the markup.)
      <footer data-suite-footer
              data-suite-base="./"
              data-suite-contact="hello@apptonomia.uk"></footer>
@@ -49,11 +52,15 @@
        data-suite-name     the app's name when the page has no locale strings to
                            translate core.chrome.appName (optional)
 
-     MENU BUTTON: every header that is not a home page (no data-suite-heading) gets
-     a "← Menu" button in the controls row, the same button as the top bar of each
-     teclatlon screen. It links to the app's root, which is the footer's data-suite-base
-     (default "./"), so no page writes the path. A home page is the menu itself, so it
-     has no button.
+     MENU BUTTON: the "← Menu" button is not in the header. It is the first button of the
+     FLOW BLOCK, the row above the footer (see renderFlow below), on every page that is not a
+     home page. A home page is the menu itself: it has no flow block and no button.
+     It links up one level: the flow block's data-suite-up (the page names its level above),
+     or the footer's data-suite-base (default "./") for a single-page app.
+
+     FLOW BLOCK: <div data-suite-flow-block></div> between <main> and the footer. The buttons
+     of a screen that the page marks with data-suite-flow-button (inside <main>) are MOVED into
+     the row after the menu button: the app keeps their ids, listeners and updates.
      footer:
        data-suite-base     relative path from the page to the app root (default "./")
        data-suite-contact  e-mail address shown as a mailto: link (optional)
@@ -89,14 +96,16 @@
       'core.chrome.about': 'Sobre la app',
       'core.chrome.legal': 'Protección de datos',
       'core.chrome.byline': 'Una app de',
-      'core.chrome.menu': '← Menú',
+      'core.chrome.menu': 'Salir',
+      'core.chrome.menuAria': 'Salir',
       'core.chrome.skip': 'Ir al contenido'
     },
     en: {
       'core.chrome.about': 'About the app',
       'core.chrome.legal': 'Data protection',
       'core.chrome.byline': 'An app by',
-      'core.chrome.menu': '← Menu',
+      'core.chrome.menu': 'Exit',
+      'core.chrome.menuAria': 'Exit',
       'core.chrome.skip': 'Skip to content'
     }
   };
@@ -122,6 +131,12 @@
     var labels = document.querySelectorAll('[data-suite-label]');
     for (var i = 0; i < labels.length; i++) {
       labels[i].textContent = translate(labels[i].getAttribute('data-suite-label'));
+    }
+    /* A control that shows a picture and needs its name in words (the menu's exit sign)
+       carries data-suite-aria-label: its accessible name is redrawn, its content is not. */
+    var named = document.querySelectorAll('[data-suite-aria-label]');
+    for (var n = 0; n < named.length; n++) {
+      named[n].setAttribute('aria-label', translate(named[n].getAttribute('data-suite-aria-label')));
     }
   }
 
@@ -167,7 +182,6 @@
       } else if (glyph) {
         brand.appendChild(make('span', 'suite-chrome-mark', { 'aria-hidden': 'true' })).textContent = glyph;
       }
-      var copy = make('div', 'suite-chrome-brand-copy');
       /* On a home page the app's name is the page's main heading (h1); elsewhere it is a
          plain paragraph, since the page's own title is the heading. */
       var name = make(mount.hasAttribute('data-suite-heading') ? 'h1' : 'p', 'suite-chrome-name', null, 'core.chrome.appName');
@@ -175,11 +189,10 @@
          i18n core) has no core.chrome.appName to show, so it names the app itself. */
       var fallbackName = mount.getAttribute('data-suite-name');
       if (fallbackName && translate('core.chrome.appName') === 'core.chrome.appName') name.textContent = fallbackName;
-      copy.appendChild(name);
+      brand.appendChild(name);
       if (mount.hasAttribute('data-suite-byline')) {
-        copy.appendChild(byline(mount.getAttribute('data-suite-portal') || PORTAL));
+        brand.appendChild(byline(mount.getAttribute('data-suite-portal') || PORTAL));
       }
-      brand.appendChild(copy);
       mount.appendChild(brand);
     }
 
@@ -204,25 +217,9 @@
        of the row. The page keeps the node: it is moved, not copied. */
     var activity = document.querySelector('[data-suite-activity]');
     if (activity) mount.appendChild(activity);
-    var back = activity && activity.querySelector('.back-link');
-    if (back) namedFile(back);
 
     var controls = make('div', 'suite-chrome-controls');
-    /* ONE navigation button: "← Menú", teclatlon's top-bar button. It is drawn on every page
-       except a home page (the menu itself), at the start of the title row, where teclatlon
-       puts it: left of the title. On a subpage it takes the place of the page's own back
-       link: same target, one label, so the page never carries a second button. Without a
-       title row it sits in the controls row. */
-    if (!mount.hasAttribute('data-suite-heading')) {
-      var footer = document.querySelector('[data-suite-footer]');
-      var root = (footer && footer.getAttribute('data-suite-base')) || './';
-      var menu = menuButton(null, back ? back.getAttribute('href') : root);
-      if (activity) activity.insertBefore(menu, activity.firstChild);
-      else controls.appendChild(menu);
-      /* The page's own back link stays in the page: the app scripts and the checks read its
-         href and its node. It is only hidden, so the reader sees one button. */
-      if (back) back.hidden = true;
-    }
+    /* The "← Menú" button is not drawn here: it sits in the flow block (see renderFlow). */
     /* An app's star counter (data-suite-stars, wherever the app puts it) moves
        into this row, before the settings gear, so the counter and the gear share
        one line on every page. The node is moved, not copied: the app keeps its
@@ -342,17 +339,8 @@
     applySubtitle();
   };
 
-  /* A parent level written as a folder ("../common-group/") is opened at its index.html:
-     a server that does not map a folder to its index would otherwise show another page.
-     Every app gets this from the one shared definition, so no page has to write the file. */
-  function namedFile(link) {
-    var href = link.getAttribute('href');
-    if (href && /\/$/.test(href)) link.setAttribute('href', href + 'index.html');
-  }
-
-  /* The back link of a subpage is a plain link to its parent level (its href). It never
-     goes back through the browser history: the reader came from a group hub, a tab
-     opened on purpose, or another activity, and "Volver" must still land one level up. */
+  /* One footer link: a plain link whose label the block draws (data-suite-label), so a change
+     of language redraws it. */
   function linkItem(href, labelKey) {
     var item = make('li');
     var link = make('a', null, { href: href, 'data-suite-label': labelKey });
@@ -370,8 +358,9 @@
     list.appendChild(linkItem(base + 'legal/', 'core.chrome.legal'));
     if (contact) {
       var mail = make('li');
-      mail.appendChild(make('a', null, { href: 'mailto:' + contact }));
-      mail.firstChild.textContent = contact;
+      var address = make('a', null, { href: 'mailto:' + contact });
+      address.textContent = contact;
+      mail.appendChild(address);
       list.appendChild(mail);
     }
     mount.appendChild(list);
@@ -504,12 +493,18 @@
     }
   }
 
-  /* The one "← Menú" button of the suite, drawn here for every app. With an href it is a link
-     (a page's way up to the level above). Without one it is a button: the app attaches its own
-     handler to its id (a screen's step inside a single-page app). Its label, look and
-     position are the template's. */
+  /* The one menu button of the suite, drawn here for every app: a door and an arrow (the exit
+     sign), with its name in words for screen readers (core.chrome.menuAria, redrawn on a locale
+     change). With an href it is a link (a page's way up to the level above). Without one it is a
+     button: the app attaches its own handler to its id (a screen's step inside a single-page app).
+     Its target is the template's; its look is the app's own .btn (the caller adds the class), so
+     the menu takes the app's branding like every other button of the suite. */
+  /* The standard exit sign: a door bracket on the right and an arrow leaving it to the left,
+     drawn in the button's own colour (stroke="currentColor"), so it takes the app's branding and
+     needs no emoji font. The label "Salir" (core.chrome.menu) sits after it. */
+  var MENU_ICON = '<svg class="suite-chrome-menu-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 12H4"/><path d="M8 8l-4 4 4 4"/><path d="M10 5h10v14H10"/></svg>';
   function menuButton(id, href) {
-    var attrs = { 'data-suite-label': 'core.chrome.menu' };
+    var attrs = { 'data-suite-aria-label': 'core.chrome.menuAria' };
     if (id) attrs.id = id;
     var node;
     if (href) {
@@ -524,8 +519,81 @@
       attrs.type = 'button';
       node = make('button', 'suite-chrome-menu', attrs);
     }
-    node.textContent = translate('core.chrome.menu');
+    node.innerHTML = MENU_ICON;
+    /* The visible name, redrawn on a locale change like the other labels (data-suite-label). */
+    var label = make('span', 'suite-chrome-menu-text', { 'data-suite-label': 'core.chrome.menu' });
+    label.textContent = translate('core.chrome.menu');
+    node.appendChild(label);
+    node.setAttribute('aria-label', translate('core.chrome.menuAria'));
     return node;
+  }
+
+  /* THE FLOW BLOCK: the row above the footer, on every page that is not a home page. Its first
+     button is the "← Menú" (one level up), then the buttons of the screen that the page marks with
+     data-suite-flow-button in <main>. The marked buttons are MOVED here, not copied: the app keeps
+     their ids, listeners and updates. A moved button follows the place it came from: it is hidden
+     while that place (or anything around it) is hidden, and it goes when the app removes that place. */
+  function renderFlow(mount) {
+    var footer = document.querySelector('[data-suite-footer]');
+    var root = (footer && footer.getAttribute('data-suite-base')) || './';
+    mount.classList.add('suite-chrome-flow');
+    /* The page names the level above it on its flow block (data-suite-up). A page that names
+       none is a single-page app: its screens are the page's own, so its menu goes to the root
+       and App.backStep decides the step first (see the menu's click handler). */
+    var up = mount.getAttribute('data-suite-up');
+    var href = up === null ? root : (/\/$/.test(up) ? up + 'index.html' : up);
+    /* An app can name the menu's id (data-suite-menu-id on the block), for the code and the tests
+       that already use it. */
+    var menu = menuButton(mount.getAttribute('data-suite-menu-id'), href);
+    menu.classList.add('btn');
+    /* A single-page app's activity block is shown or hidden by the app's own screens. The menu
+       then follows that block, so it shows only where the block shows (an activity). */
+    var activity = document.querySelector('[data-suite-activity]');
+    if (up === null && activity) menu._suiteOrigin = activity;
+    mount.appendChild(menu);
+  }
+
+  function placeFlowButtons() {
+    var mount = document.querySelector('[data-suite-flow-block]');
+    var body = document.querySelector('main');
+    if (!mount || !body || !mount.classList.contains('suite-chrome-flow')) return;
+    var marked = Array.prototype.slice.call(body.querySelectorAll('[data-suite-flow-button]'));
+    if (!marked.length) return;
+    var origins = [];
+    for (var m = 0; m < marked.length; m++) origins.push(marked[m].parentNode);
+    /* An app that draws a screen again writes its buttons in the same place: the ones moved
+       from there before are the old drawing, and they go. A button written straight in <main>
+       has <main> as its place, which other buttons share, so it is never taken as an old drawing. */
+    for (var c = mount.childNodes.length - 1; c >= 0; c--) {
+      var old = mount.childNodes[c];
+      if (old.nodeType !== 1 || !old._suiteOrigin) continue;
+      if (old._suiteOrigin !== body && origins.indexOf(old._suiteOrigin) !== -1) mount.removeChild(old);
+    }
+    for (var n = 0; n < marked.length; n++) {
+      marked[n]._suiteOrigin = marked[n].parentNode;
+      mount.appendChild(marked[n]);
+    }
+    syncFlowButtons();
+  }
+
+  /* Written only on a change, so the observer that calls this does not call itself again. */
+  function syncFlowButtons() {
+    var mount = document.querySelector('[data-suite-flow-block]');
+    if (!mount) return;
+    for (var i = mount.childNodes.length - 1; i >= 0; i--) {
+      var node = mount.childNodes[i];
+      if (node.nodeType !== 1 || !node._suiteOrigin) continue;
+      var origin = node._suiteOrigin;
+      if (!document.body.contains(origin)) {
+        mount.removeChild(node);
+        continue;
+      }
+      var shown = true;
+      for (var up = origin; up && up !== document.body; up = up.parentNode) {
+        if (up.hidden || (up.classList && up.classList.contains('hidden'))) { shown = false; break; }
+      }
+      if (node.classList.contains('suite-chrome-flow-away') === shown) node.classList.toggle('suite-chrome-flow-away', !shown);
+    }
   }
 
   /* The skip link: the first stop of the Tab key, hidden until it has the focus, that jumps
@@ -555,8 +623,7 @@
     document.body.insertBefore(link, document.body.firstChild);
   }
 
-  /* Fills every empty [data-suite-header], [data-suite-footer] and [data-suite-menu-slot] mount.
-     A slot names its button's id: <span data-suite-menu-slot="btnBackToMenu"></span>. */
+  /* Fills every empty [data-suite-header] and [data-suite-footer] mount. */
   function render() {
     var headers = document.querySelectorAll('[data-suite-header]');
     for (var h = 0; h < headers.length; h++) {
@@ -570,13 +637,29 @@
       footers[f].classList.add('suite-chrome-footer');
       renderFooter(footers[f]);
     }
-    var slots = document.querySelectorAll('[data-suite-menu-slot]');
-    for (var s = 0; s < slots.length; s++) {
-      if (slots[s].childNodes.length !== 0) continue;
-      slots[s].appendChild(menuButton(slots[s].getAttribute('data-suite-menu-slot')));
+    /* A page that is not a home page and does not declare the flow block still gets its menu
+       button: the block is made above the footer (or after <main>, on a page with no footer).
+       The checks require the mount in the markup. The achievement screen (a celebration page,
+       or a celebration activity) has no flow block at all: it is the end of the way. */
+    var head = document.querySelector('[data-suite-header]');
+    var foot = document.querySelector('[data-suite-footer]');
+    var body = document.querySelector('main');
+    var achievement = document.body.getAttribute('data-suite-kind') === 'celebration' ||
+      document.body.getAttribute('data-suite-flow') === 'celebration';
+    if (head && !achievement && !head.hasAttribute('data-suite-heading') && !document.querySelector('[data-suite-flow-block]')) {
+      var made = document.createElement('div');
+      made.setAttribute('data-suite-flow-block', '');
+      if (foot) foot.parentNode.insertBefore(made, foot);
+      else if (body) body.parentNode.insertBefore(made, body.nextSibling);
+    }
+    var flows = document.querySelectorAll('[data-suite-flow-block]');
+    for (var fb = 0; fb < flows.length; fb++) {
+      if (flows[fb].childNodes.length !== 0) continue;
+      renderFlow(flows[fb]);
     }
     placeProgress();
     placeInstruction();
+    placeFlowButtons();
     placeSkipLink();
   }
 
@@ -601,17 +684,6 @@
   }
 
   window.App.chrome = { render: render, paintStars: paintStars, menuButton: menuButton };
-
-  /* The back link of a subpage goes one level up. When the reader is inside a step
-     of the page (a practice, a level, a task) that has a level above it on the same
-     page, the page says so with App.backStep: it moves to that level and returns true,
-     and the link does not navigate. It returns false everywhere else, and the link
-     goes to its href as usual. */
-  document.addEventListener('click', function (e) {
-    var link = e.target.closest ? e.target.closest('[data-suite-activity] .back-link') : null;
-    if (!link || typeof window.App.backStep !== 'function') return;
-    if (window.App.backStep()) e.preventDefault();
-  });
 
   /* The script sits at the end of <body>, so the mounts above it already exist and
      the picker is drawn before the deferred locale-picker.js runs. DOMContentLoaded
@@ -638,8 +710,10 @@
     new MutationObserver(function () {
       if (document.querySelector('[data-suite-progress]:not([data-suite-placed])')) placeProgress();
       if (document.querySelector('main [data-suite-instruction]')) placeInstruction();
+      if (document.querySelector('main [data-suite-flow-button]')) placeFlowButtons();
       syncRows();
       syncInstructions();
+      syncFlowButtons();
     }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'hidden'] });
   }
 })();
