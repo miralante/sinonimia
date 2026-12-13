@@ -44280,12 +44280,12 @@
         "malfunction"
       ],
       "example": {
-        "word": "break-down-2",
+        "word": "broke down",
         "text": "The car broke down on the way home."
       },
       "exampleSynonym": {
-        "word": "fail",
-        "text": "The car stopped working on the way home."
+        "word": "failed",
+        "text": "The car failed on the way home."
       },
       "situacion": "vida-diaria"
     }
@@ -44301,11 +44301,11 @@
         "snap off"
       ],
       "example": {
-        "word": "break-off",
-        "text": "She broke off a small piece of chocolate."
+        "word": "break off",
+        "text": "She had to break off a small piece of chocolate."
       },
       "exampleSynonym": {
-        "word": "detach",
+        "word": "snapped off",
         "text": "She snapped off a small piece of chocolate."
       },
       "situacion": "vida-diaria"
@@ -44322,7 +44322,7 @@
         "break free"
       ],
       "example": {
-        "word": "break-out",
+        "word": "break",
         "text": "The prisoners planned to break out at night."
       },
       "exampleSynonym": {
@@ -44343,11 +44343,11 @@
         "flare up"
       ],
       "example": {
-        "word": "break-out-2",
-        "text": "A fire broke out in the kitchen."
+        "word": "break out",
+        "text": "A fire can break out in the kitchen at any time."
       },
       "exampleSynonym": {
-        "word": "erupt",
+        "word": "started suddenly",
         "text": "A fire started suddenly in the kitchen."
       },
       "situacion": "seguridad"
@@ -44384,7 +44384,7 @@
         "decay"
       ],
       "example": {
-        "word": "breakdown-2",
+        "word": "breakdown",
         "text": "The breakdown of leaves enriches the soil."
       },
       "exampleSynonym": {
@@ -44409,7 +44409,7 @@
         "text": "We watched a breaker crash on the beach."
       },
       "exampleSynonym": {
-        "word": "surf wave",
+        "word": "large wave",
         "text": "We watched a large wave crash on the beach."
       },
       "situacion": "naturaleza"
@@ -44447,7 +44447,7 @@
         "fragmentation"
       ],
       "example": {
-        "word": "breakup-2",
+        "word": "breakup",
         "text": "The breakup of the ice blocked the river."
       },
       "exampleSynonym": {
@@ -44508,7 +44508,7 @@
         "breast milk pump"
       ],
       "example": {
-        "word": "breast-pump",
+        "word": "breast",
         "text": "She used a breast pump at work."
       },
       "exampleSynonym": {
@@ -44609,12 +44609,12 @@
         "safe to inhale"
       ],
       "example": {
-        "word": "breathable-2",
+        "word": "breathable",
         "text": "The filter makes the air more breathable."
       },
       "exampleSynonym": {
         "word": "fit to breathe",
-        "text": "The filter makes the air safer to breathe."
+        "text": "The filter makes the air fit to breathe."
       },
       "situacion": "salud"
     }
@@ -44659,7 +44659,7 @@
         "create"
       ],
       "example": {
-        "word": "breed-3",
+        "word": "breed",
         "text": "Unfair rules breed resentment."
       },
       "exampleSynonym": {
@@ -44903,7 +44903,7 @@
       },
       "exampleSynonym": {
         "word": "building block",
-        "text": "They used a clay block to build the wall."
+        "text": "They used a clay building block to build the wall."
       },
       "situacion": "vivienda"
     }
@@ -46467,7 +46467,7 @@
       },
       "exampleSynonym": {
         "word": "clean with a brush",
-        "text": "He cleaned the mud off his boots with a brush."
+        "text": "The mud on his boots was hard to clean with a brush."
       },
       "situacion": "vivienda"
     }
@@ -47515,7 +47515,7 @@
       },
       "exampleSynonym": {
         "word": "loose goods",
-        "text": "They sell loose rice."
+        "text": "They sell loose goods such as rice."
       },
       "situacion": "shopping"
     }
@@ -48864,7 +48864,7 @@
       },
       "exampleSynonym": {
         "word": "animal den",
-        "text": "The fox hid in its underground shelter."
+        "text": "The fox hid in its animal den."
       },
       "situacion": "nature"
     }
@@ -49852,7 +49852,7 @@
         "text": "The witch cackled in the old story."
       },
       "exampleSynonym": {
-        "word": "laugh harshly",
+        "word": "laughed harshly",
         "text": "The witch laughed harshly in the old story."
       },
       "situacion": "sound"
@@ -51042,7 +51042,7 @@
       },
       "exampleSynonym": {
         "word": "write beautifully",
-        "text": "She learned to write invitations beautifully."
+        "text": "She learned to write beautifully after a few lessons."
       },
       "situacion": "arts"
     }
@@ -51960,7 +51960,7 @@
       },
       "exampleSynonym": {
         "word": "beat with a cane",
-        "text": "The law once allowed officials to beat prisoners with a cane."
+        "text": "The old law said a guard could beat with a cane any prisoner."
       }
     }
   },
@@ -196013,8 +196013,8 @@
         "text": "She will inherit the house from her aunt."
       },
       "exampleSynonym": {
-        "word": "receive an inheritance",
-        "text": "She will receive the house from her aunt."
+        "word": "get property after someone dies",
+        "text": "She will get property after someone dies: when her aunt dies, the house will be hers."
       }
     }
   },
@@ -196664,8 +196664,8 @@
         "text": "The craftworker will inlay the box with mother-of-pearl."
       },
       "exampleSynonym": {
-        "word": "decorate with inlay",
-        "text": "The craftworker will decorate the box with inlay of mother-of-pearl."
+        "word": "set into a surface",
+        "text": "To set into a surface the pieces of shell, the artist used a fine glue."
       }
     }
   },
@@ -226964,11 +226964,11 @@
       ],
       "example": {
         "word": "ring bells",
-        "text": "The church bells rang repeatedly across the village."
+        "text": "The church began to ring bells when the service ended."
       },
       "exampleSynonym": {
         "word": "peal bells",
-        "text": "The church bells pealed repeatedly across the village."
+        "text": "The church began to peal bells when the service ended."
       },
       "situacion": "vida-diaria"
     }
@@ -227681,7 +227681,7 @@
       },
       "exampleSynonym": {
         "word": "company colours",
-        "text": "The delivery vans all use the company’s blue and white colours."
+        "text": "The delivery vans all paint the company colours on their sides."
       }
     }
   },
@@ -227700,7 +227700,7 @@
       },
       "exampleSynonym": {
         "word": "broadcast live online",
-        "text": "The band will broadcast its concert live online tonight."
+        "text": "The band will broadcast live online its concert tonight."
       }
     }
   },
@@ -228410,7 +228410,7 @@
       },
       "exampleSynonym": {
         "word": "check income for aid",
-        "text": "The office may check applicants’ income for housing support."
+        "text": "The office may check income for aid before giving the housing support."
       },
       "situacion": "finanzas"
     }
@@ -235823,8 +235823,8 @@
     "remove": [],
     "set": {
       "example": {
-        "word": "Sweet and sour",
-        "text": "They ordered sweet-and-sour chicken for dinner."
+        "word": "sweet and sour",
+        "text": "They ordered sweet and sour chicken for dinner."
       },
       "exampleSynonym": {
         "word": "sweet-sour",
@@ -246084,8 +246084,8 @@
         "text": "She decided to unfriend the account after repeated spam."
       },
       "exampleSynonym": {
-        "word": "remove as a friend",
-        "text": "She decided to remove the account as a friend after repeated spam."
+        "word": "removed him as a friend",
+        "text": "She removed him as a friend after he sent spam messages."
       }
     }
   },
@@ -258890,7 +258890,7 @@
         "look after"
       ],
       "example": {
-        "word": "watch over",
+        "word": "watched over",
         "text": "The nurse watched over the patient through the night."
       },
       "exampleSynonym": {
@@ -258980,8 +258980,8 @@
         "dilute"
       ],
       "example": {
-        "word": "water down",
-        "text": "She watered down the juice with cold water."
+        "word": "watered down",
+        "text": "She watered down the coffee because it tasted too strong."
       },
       "exampleSynonym": {
         "word": "dilute",
@@ -259957,8 +259957,8 @@
         "text": "She weighed the bag in her hand."
       },
       "exampleSynonym": {
-        "word": "test by lifting",
-        "text": "She tested the bag by lifting it."
+        "word": "guess how heavy it is",
+        "text": "She lifted the bag to guess how heavy it is."
       }
     }
   },
@@ -263521,7 +263521,7 @@
       },
       "exampleSynonym": {
         "word": "install wiring",
-        "text": "They installed wiring in the house for internet access."
+        "text": "They had to install wiring in the house for internet access."
       }
     }
   },
@@ -264615,7 +264615,7 @@
         "put in effort"
       ],
       "example": {
-        "word": "work hard",
+        "word": "worked hard",
         "text": "The team worked hard to finish early."
       },
       "exampleSynonym": {

@@ -1,0 +1,682 @@
+{
+  "es/amortizacion": {
+    "example": {
+      "text": "El banco aplica una amortización sobre el préstamo: cada mes cobra una parte de la deuda.",
+      "word": "amortización"
+    },
+    "exampleSynonym": {
+      "text": "Cada mes el banco cobra una parte del préstamo: es un pago gradual del préstamo.",
+      "word": "pago gradual del préstamo"
+    }
+  },
+  "es/antiguedad": {
+    "exampleSynonym": {
+      "text": "Lleva mucho tiempo en el empleo.",
+      "word": "tiempo en el empleo"
+    }
+  },
+  "es/cambio-de-titularidad": {
+    "example": {
+      "text": "Al entrar en el piso, tuvo que hacer un cambio de titularidad y poner el contrato de luz a su nombre.",
+      "word": "cambio de titularidad"
+    }
+  },
+  "es/vado": {
+    "exampleSynonym": {
+      "text": "Pidió el permiso para mantener libre la entrada de un garaje.",
+      "word": "permiso para mantener libre la entrada de un garaje"
+    }
+  },
+  "es/resonancia-magnetica": {
+    "example": {
+      "text": "El médico pidió una resonancia magnética de la rodilla.",
+      "word": "resonancia magnética"
+    }
+  },
+  "es/valvula-de-seguridad-del-gas": {
+    "example": {
+      "text": "La válvula de seguridad del gas cerró la llave cuando detectó un fallo.",
+      "word": "válvula de seguridad del gas"
+    }
+  },
+  "es/insolvencia": {
+    "example": {
+      "text": "La empresa cerró por insolvencia: no podía pagar sus deudas.",
+      "word": "insolvencia"
+    }
+  },
+  "es/reunificacion-de-deudas": {
+    "example": {
+      "text": "Pidió una reunificación de deudas para pagar una sola cuota.",
+      "word": "reunificación de deudas"
+    }
+  },
+  "es/roaming": {
+    "example": {
+      "text": "Al viajar, Sara hizo roaming al usar el móvil con la red de otra compañía.",
+      "word": "roaming"
+    }
+  },
+  "es/separacion-de-bienes": {
+    "example": {
+      "text": "En el matrimonio hubo una separación de bienes: cada persona conservó los suyos.",
+      "word": "separación de bienes"
+    }
+  },
+  "es/alojamiento-web": {
+    "example": {
+      "text": "El proveedor contrató un alojamiento web para guardar y publicar su web.",
+      "word": "alojamiento web"
+    }
+  },
+  "es/filtracion-de-datos": {
+    "example": {
+      "text": "Un correo enviado por error provocó una filtración de datos y dejó datos personales expuestos.",
+      "word": "filtración de datos"
+    }
+  },
+  "es/urticaria": {
+    "example": {
+      "text": "A Ana le salió urticaria en los brazos durante la noche y le picaba.",
+      "word": "urticaria"
+    }
+  },
+  "es/usura": {
+    "exampleSynonym": {
+      "text": "El juez revisó si el préstamo cobraba un interés abusivo.",
+      "word": "interés abusivo"
+    }
+  },
+  "es/suministro-contrato": {
+    "example": {
+      "text": "El contrato garantiza un suministro regular de agua a la escuela.",
+      "word": "suministro"
+    }
+  },
+  "es/consentimiento-digital": {
+    "example": {
+      "text": "El sitio pidió un consentimiento digital antes de usar sus datos.",
+      "word": "consentimiento digital"
+    }
+  },
+  "es/resiliencia": {
+    "exampleSynonym": {
+      "text": "Después de la inundación, la comunidad tuvo que recuperarse tras un problema y se reorganizó.",
+      "word": "recuperarse tras un problema"
+    }
+  },
+  "es/asumir": {
+    "exampleSynonym": {
+      "text": "El jefe tuvo que hacerse cargo de su error ante el equipo.",
+      "word": "hacerse cargo de"
+    }
+  },
+  "es/constelacion": {
+    "exampleSynonym": {
+      "text": "Por las noches le gustaba localizar un grupo de estrellas que parece formar una figura: la Osa Mayor.",
+      "word": "grupo de estrellas que parece formar una figura"
+    }
+  },
+  "es/comorbilidad": {
+    "example": {
+      "text": "La doctora tuvo en cuenta la comorbilidad de Ana al elegir su tratamiento.",
+      "word": "comorbilidad"
+    }
+  },
+  "es/cookie": {
+    "exampleSynonym": {
+      "text": "El sitio guardó un archivo pequeño de una página web para recordar el idioma.",
+      "word": "archivo pequeño de una página web"
+    }
+  },
+  "es/usurpacion": {
+    "exampleSynonym": {
+      "text": "Denunció que alguien se sirve de su identidad para hacerse pasar por otra persona en una red social.",
+      "word": "hacerse pasar por otra persona"
+    }
+  },
+  "es/abdicacion": {
+    "example": {
+      "text": "El rey anunció su abdicación: dejaría el trono.",
+      "word": "abdicación"
+    }
+  },
+  "es/escolarizacion": {
+    "exampleSynonym": {
+      "text": "El programa facilitó la inscripción en el colegio de los niños que llegaban a la zona.",
+      "word": "inscripción en el colegio"
+    }
+  },
+  "es/cervicalgia": {
+    "example": {
+      "text": "Le duele el cuello desde hace varios días y el médico lo llamó cervicalgia.",
+      "word": "cervicalgia"
+    }
+  },
+  "es/abordaje": {
+    "exampleSynonym": {
+      "text": "El cirujano explicó una manera de tratar un problema: la vía para llegar a la rodilla durante la operación.",
+      "word": "manera de tratar un problema"
+    }
+  },
+  "es/bioetica": {
+    "example": {
+      "text": "El comité de bioética revisó cómo proteger a quienes participaron en el estudio.",
+      "word": "bioética"
+    },
+    "exampleSynonym": {
+      "text": "El comité revisó decisiones responsables en medicina y biología para proteger a quienes participaron.",
+      "word": "decisiones responsables en medicina y biología"
+    }
+  },
+  "es/astrofisica": {
+    "exampleSynonym": {
+      "text": "El estudio físico de estrellas y planetas explica cómo nacen y cambian.",
+      "word": "estudio físico de estrellas y planetas"
+    }
+  },
+  "es/cambiario": {
+    "exampleSynonym": {
+      "text": "La empresa evaluó un riesgo relacionado con el cambio de monedas antes de cobrar en otra moneda.",
+      "word": "relacionado con el cambio de monedas"
+    }
+  },
+  "es/deficit-fiscal": {
+    "example": {
+      "text": "Ese año, el Estado tuvo un déficit fiscal: gastó más dinero del que recibió.",
+      "word": "déficit fiscal"
+    }
+  },
+  "es/derogacion": {
+    "exampleSynonym": {
+      "text": "La nueva ley sirvió para dejar sin efecto una ley: además, retiró tres artículos de la anterior.",
+      "word": "dejar sin efecto una ley"
+    }
+  },
+  "es/somatizacion": {
+    "example": {
+      "text": "El equipo atendió los síntomas, buscó otras causas y habló de una posible somatización.",
+      "word": "somatización"
+    }
+  },
+  "es/valuacion": {
+    "exampleSynonym": {
+      "text": "El informe incluye el cálculo de cuánto vale algo: en este caso, la vivienda.",
+      "word": "cálculo de cuánto vale algo"
+    }
+  },
+  "es/afianzar": {
+    "example": {
+      "text": "El aval sirvió para afianzar la obligación y garantizar su cumplimiento.",
+      "word": "afianzar"
+    }
+  },
+  "es/denegacion": {
+    "exampleSynonym": {
+      "text": "La autoridad tuvo que decir que no a una solicitud: la del permiso.",
+      "word": "decir que no a una solicitud"
+    }
+  },
+  "es/descredito": {
+    "example": {
+      "text": "La difusión de datos falsos causó el descrédito de la institución.",
+      "word": "descrédito"
+    }
+  },
+  "es/emplazar": {
+    "exampleSynonym": {
+      "text": "El juzgado tuvo que dar un plazo al testigo: dos semanas para presentarse.",
+      "word": "dar un plazo"
+    }
+  },
+  "es/anticoncepcion": {
+    "example": {
+      "text": "En la consulta le explicaron varias formas de anticoncepción para evitar un embarazo.",
+      "word": "anticoncepción"
+    }
+  },
+  "es/suplantacion": {
+    "example": {
+      "text": "Un estafador recurrió a la suplantación para abrir una cuenta con otra identidad.",
+      "word": "suplantación"
+    },
+    "exampleSynonym": {
+      "text": "El estafador empezó a hacerse pasar por otra persona para abrir una cuenta.",
+      "word": "hacerse pasar por otra persona"
+    }
+  },
+  "es/violacion": {
+    "exampleSynonym": {
+      "text": "El informe documentó un incumplimiento de un derecho, el de la privacidad, y pidió medidas de reparación.",
+      "word": "incumplimiento de un derecho"
+    }
+  },
+  "es/afiliar": {
+    "exampleSynonym": {
+      "text": "La organización permite dar de alta a nuevos trabajadores en línea.",
+      "word": "dar de alta a nuevos trabajadores"
+    }
+  },
+  "es/abogar": {
+    "exampleSynonym": {
+      "text": "En el juicio, el abogado tuvo que hablar a favor de alguien: su cliente.",
+      "word": "hablar a favor de alguien"
+    }
+  },
+  "es/adosar": {
+    "exampleSynonym": {
+      "text": "El encargado tuvo que poner pegada a la pared la caseta.",
+      "word": "poner pegada a"
+    }
+  },
+  "es/aductor": {
+    "exampleSynonym": {
+      "text": "El músculo que acerca una parte del cuerpo al centro, como el de la pierna, se lesionó.",
+      "word": "músculo que acerca una parte del cuerpo al centro"
+    }
+  },
+  "es/adular": {
+    "example": {
+      "text": "El asesor no dejó de adular al director para ganar su favor.",
+      "word": "adular"
+    }
+  },
+  "es/adverbial": {
+    "exampleSynonym": {
+      "text": "En «llegó temprano», «temprano» es una palabra que indica cuándo llegó.",
+      "word": "que indica cuándo"
+    }
+  },
+  "es/afamar": {
+    "exampleSynonym": {
+      "text": "Ese papel sirvió para hacer famoso al actor.",
+      "word": "hacer famoso"
+    }
+  },
+  "es/afrancesar": {
+    "exampleSynonym": {
+      "text": "La diseñadora supo dar un estilo francés al salón con algunos muebles antiguos.",
+      "word": "dar un estilo francés"
+    }
+  },
+  "es/agnosticismo": {
+    "exampleSynonym": {
+      "text": "Para Marta, es un no saber si Dios existe: acepta que nadie puede saberlo.",
+      "word": "no saber si Dios existe"
+    }
+  },
+  "es/agnostico": {
+    "exampleSynonym": {
+      "text": "El científico es una persona que cree que nadie puede saberlo y no afirma nada.",
+      "word": "persona que cree que nadie puede saberlo"
+    }
+  },
+  "es/apostrofo": {
+    "exampleSynonym": {
+      "text": "En «d’aquel», un signo que marca sonidos omitidos avisa de que falta una vocal.",
+      "word": "signo que marca sonidos omitidos"
+    }
+  },
+  "es/avio": {
+    "exampleSynonym": {
+      "text": "El pescador tuvo listos los utensilios necesarios antes del amanecer.",
+      "word": "utensilios necesarios"
+    }
+  },
+  "es/besucon": {
+    "exampleSynonym": {
+      "text": "El niño era una persona que besa mucho: saludaba a todos con un beso.",
+      "word": "persona que besa mucho"
+    }
+  },
+  "es/calarse": {
+    "exampleSynonym": {
+      "text": "Tuvo que encajarse el sombrero hasta las cejas antes de salir.",
+      "word": "encajarse el sombrero"
+    }
+  },
+  "es/carero": {
+    "exampleSynonym": {
+      "text": "El comprador buscó otra tienda porque aquel vendedor, que vende caro, no tenía descuento.",
+      "word": "que vende caro"
+    }
+  },
+  "es/cavernoso": {
+    "exampleSynonym": {
+      "text": "La voz bronca del actor resonó en la sala.",
+      "word": "bronca"
+    }
+  },
+  "es/cundir": {
+    "exampleSynonym": {
+      "text": "El arroz sabía rendir al cocerse y alcanzaba para todos.",
+      "word": "rendir"
+    }
+  },
+  "es/demarcar": {
+    "exampleSynonym": {
+      "text": "El equipo tuvo que poner límites a la zona de obras.",
+      "word": "poner límites"
+    }
+  },
+  "es/desabastecer": {
+    "exampleSynonym": {
+      "text": "La huelga podía impedir que lleguen los productos a los mercados durante varios días.",
+      "word": "impedir que lleguen los productos"
+    }
+  },
+  "es/desembocadura": {
+    "exampleSynonym": {
+      "text": "El río llega al mar por el lugar donde termina un río y allí se mezcla con el agua salada.",
+      "word": "lugar donde termina un río"
+    }
+  },
+  "es/desencoger": {
+    "example": {
+      "text": "Desencogió el jersey encogido hasta recuperar su forma.",
+      "word": "desencogió"
+    }
+  },
+  "es/desleir": {
+    "exampleSynonym": {
+      "text": "Hay que disolver la harina en agua fría antes de añadirla a la salsa.",
+      "word": "disolver"
+    }
+  },
+  "es/desmentir": {
+    "exampleSynonym": {
+      "text": "La portavoz tuvo que decir que no es cierto que la biblioteca vaya a cerrar.",
+      "word": "decir que no es cierto"
+    }
+  },
+  "es/destajo": {
+    "exampleSynonym": {
+      "text": "Los albañiles hacen un trabajo pagado por tarea: cobran por cada pared.",
+      "word": "trabajo pagado por tarea"
+    }
+  },
+  "es/enyugar": {
+    "exampleSynonym": {
+      "text": "Al amanecer, tuvieron que poner el yugo a las mulas para arar.",
+      "word": "poner el yugo"
+    }
+  },
+  "es/ergonomia": {
+    "exampleSynonym": {
+      "text": "La adaptación de objetos y tareas a las personas ayuda a diseñar sillas cómodas.",
+      "word": "adaptación de objetos y tareas a las personas"
+    }
+  },
+  "es/escenificar": {
+    "exampleSynonym": {
+      "text": "Los actores tuvieron que poner en escena el cuento para la obra escolar.",
+      "word": "poner en escena"
+    }
+  },
+  "es/gorgotear": {
+    "exampleSynonym": {
+      "text": "El agua empezó a hacer ruido de burbujas al salir de la tubería.",
+      "word": "hacer ruido de burbujas"
+    }
+  },
+  "es/secularizar": {
+    "example": {
+      "text": "El gobierno decidió secularizar los bienes de la Iglesia: pasaron a tener un uso civil.",
+      "word": "secularizar"
+    }
+  },
+  "es/travestismo": {
+    "exampleSynonym": {
+      "text": "En la obra, el personaje hace un uso de ropa asociada a otro género.",
+      "word": "uso de ropa asociada a otro género"
+    }
+  },
+  "es/atravesado": {
+    "exampleSynonym": {
+      "text": "La vecina que quiere hacer daño se alegró del fracaso del equipo.",
+      "word": "que quiere hacer daño"
+    }
+  },
+  "es/feudo": {
+    "exampleSynonym": {
+      "text": "El señor le entregó una tierra dada a cambio de servicios: a cambio, exigía fidelidad.",
+      "word": "tierra dada a cambio de servicios"
+    }
+  },
+  "es/tenacidad": {
+    "exampleSynonym": {
+      "text": "La estudiante sorprendió al jurado porque no dejó de seguir intentándolo.",
+      "word": "seguir intentándolo"
+    }
+  },
+  "es/empaquetar": {
+    "example": {
+      "text": "Empaquetaron los libros en cajas para la mudanza.",
+      "word": "empaquetaron"
+    },
+    "exampleSynonym": {
+      "text": "Tuvieron que hacer paquetes con los libros para la mudanza.",
+      "word": "hacer paquetes"
+    }
+  },
+  "es/desglosar": {
+    "exampleSynonym": {
+      "text": "La factura sirve para mostrar por separado cada gasto.",
+      "word": "mostrar por separado"
+    }
+  },
+  "es/deshumanizar": {
+    "exampleSynonym": {
+      "text": "En una guerra, puede llegar el momento de tratar como si no fuera una persona a las víctimas.",
+      "word": "tratar como si no fuera una persona"
+    }
+  },
+  "es/despersonalizar": {
+    "exampleSynonym": {
+      "text": "Para la secta, quitar la identidad de alguien era parte del método.",
+      "word": "quitar la identidad de alguien"
+    }
+  },
+  "es/desvalorizar": {
+    "exampleSynonym": {
+      "text": "El rumor pudo hacer que valoren menos al candidato.",
+      "word": "hacer que valoren menos"
+    }
+  },
+  "es/fanatizar": {
+    "exampleSynonym": {
+      "text": "Un discurso puede hacer que alguien sienta mucha pasión por una idea: el de ese mitin.",
+      "word": "hacer que alguien sienta mucha pasión por una idea"
+    }
+  },
+  "es/antipolilla": {
+    "example": {
+      "text": "Guardó los abrigos con un antipolilla para protegerlos de las polillas.",
+      "word": "antipolilla"
+    }
+  },
+  "es/round2567-etnografia-method": {
+    "example": {
+      "text": "La investigadora hizo una etnografía del barrio para saber cómo vive su gente.",
+      "word": "etnografía"
+    }
+  },
+  "es/round2735-franquicia-insurance": {
+    "exampleSynonym": {
+      "text": "El seguro fijaba la parte deducible: el cliente pagaba los primeros daños.",
+      "word": "deducible"
+    }
+  },
+  "es/patriarcal-2": {
+    "exampleSynonym": {
+      "text": "El dueño usó la forma de mandar como si cuidara a la gente con sus empleados.",
+      "word": "mandar como si cuidara a la gente"
+    }
+  },
+  "es/interlocutor": {
+    "exampleSynonym": {
+      "text": "Cada participante en una conversación explicó su punto de vista.",
+      "word": "participante en una conversación"
+    }
+  },
+  "es/clangor": {
+    "exampleSynonym": {
+      "word": "sonido de trompeta",
+      "text": "Se oyó un sonido de trompeta al empezar el desfile."
+    }
+  },
+  "es/deverbativo": {
+    "exampleSynonym": {
+      "word": "formado a partir de un verbo",
+      "text": "«Lavable» es un deverbativo formado a partir de un verbo."
+    }
+  },
+  "es/dialisepalo": {
+    "example": {
+      "word": "flor dialisépala",
+      "text": "La amapola es una flor dialisépala, con los sépalos separados."
+    },
+    "exampleSynonym": {
+      "word": "flor con sépalos separados",
+      "text": "La amapola es una flor con sépalos separados."
+    }
+  },
+  "es/diatesico": {
+    "exampleSynonym": {
+      "word": "relacionado con una tendencia natural a enfermar",
+      "text": "El médico tuvo en cuenta un rasgo relacionado con una tendencia natural a enfermar."
+    }
+  },
+  "es/discontinuidad": {
+    "exampleSynonym": {
+      "word": "espacio entre partes",
+      "text": "El informe detectó un espacio entre partes de la tubería."
+    }
+  },
+  "es/distinguible": {
+    "exampleSynonym": {
+      "word": "que se puede reconocer",
+      "text": "La luz verde del semáforo es un color que se puede reconocer con facilidad."
+    }
+  },
+  "es/electrizar": {
+    "exampleSynonym": {
+      "word": "hacer que tenga electricidad",
+      "text": "Frotar el globo con lana ayuda a hacer que tenga electricidad."
+    }
+  },
+  "es/emulsionante": {
+    "exampleSynonym": {
+      "word": "ayuda a mezclar líquidos",
+      "text": "La yema es un ingrediente que ayuda a mezclar líquidos que se separan."
+    }
+  },
+  "es/ergonomo": {
+    "exampleSynonym": {
+      "word": "experto en adaptar objetos y espacios a las personas",
+      "text": "La silla fue revisada por un experto en adaptar objetos y espacios a las personas."
+    }
+  },
+  "es/escabechar": {
+    "exampleSynonym": {
+      "word": "conservar con vinagre y aceite",
+      "text": "La cocinera sabe conservar con vinagre y aceite el pescado fresco."
+    }
+  },
+  "es/escalable": {
+    "exampleSynonym": {
+      "word": "que puede crecer o reducirse",
+      "text": "El programa de salud es un sistema que puede crecer o reducirse según las necesidades."
+    }
+  },
+  "es/mocarra": {
+    "exampleSynonym": {
+      "word": "muchacho que se mete en asuntos de adultos",
+      "text": "El chico del barrio es un muchacho que se mete en asuntos de adultos."
+    }
+  },
+  "es/mocarro": {
+    "exampleSynonym": {
+      "word": "moco que cuelga de la nariz",
+      "text": "El niño se limpió el moco que cuelga de la nariz."
+    }
+  },
+  "es/round2733-overo-pio": {
+    "example": {
+      "word": "overo",
+      "text": "El caballo overo tenía manchas blancas en el lomo."
+    }
+  },
+  "es/estucador": {
+    "exampleSynonym": {
+      "word": "decorador de paredes",
+      "text": "El decorador de paredes cubrió el muro con una pasta lisa."
+    }
+  },
+  "es/faulkneriano": {
+    "exampleSynonym": {
+      "word": "parecido al estilo de sus novelas",
+      "text": "El estilo de esa obra es parecido al estilo de sus novelas."
+    }
+  },
+  "es/hipotenso": {
+    "exampleSynonym": {
+      "word": "con la presión de la sangre baja",
+      "text": "El paciente estaba con la presión de la sangre baja y se mareaba."
+    }
+  },
+  "es/unicameral": {
+    "exampleSynonym": {
+      "word": "de una sola cámara",
+      "text": "El país tiene un parlamento de una sola cámara."
+    }
+  },
+  "es/bicefalia": {
+    "exampleSynonym": {
+      "word": "presencia de dos cabezas",
+      "text": "La fotografía de la criatura muestra la presencia de dos cabezas."
+    }
+  },
+  "es/calificable": {
+    "exampleSynonym": {
+      "word": "que se puede calificar",
+      "text": "El examen final es un trabajo que se puede calificar con una nota."
+    }
+  },
+  "es/ceceante": {
+    "exampleSynonym": {
+      "word": "persona que pronuncia la s como la z",
+      "text": "Su abuelo es una persona que pronuncia la s como la z."
+    }
+  },
+  "es/chatarrear": {
+    "exampleSynonym": {
+      "word": "convertir en chatarra",
+      "text": "El taller quiso convertir en chatarra una máquina vieja para reciclar el metal."
+    }
+  },
+  "es/codificable": {
+    "exampleSynonym": {
+      "word": "que puede expresarse con un código",
+      "text": "La señal de la radio es un sonido que puede expresarse con un código."
+    }
+  },
+  "es/delegable": {
+    "exampleSynonym": {
+      "word": "que se puede encargar a otra persona",
+      "text": "La revisión del informe es una tarea que se puede encargar a otra persona del equipo."
+    }
+  },
+  "es/discernible": {
+    "exampleSynonym": {
+      "word": "que se puede notar",
+      "text": "La diferencia entre las dos muestras es algo que se puede notar a simple vista."
+    }
+  },
+  "es/intersexual": {
+    "exampleSynonym": {
+      "word": "con rasgos sexuales diversos",
+      "text": "El informe explica los derechos de personas con rasgos sexuales diversos."
+    }
+  }
+}

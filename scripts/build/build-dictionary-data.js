@@ -504,7 +504,28 @@ function loadProductionDictionaries() {
   applyRebaseMergeOverlay(dictionaries, mergedAliasUpdates);
   applySynonymAdditions(dictionaries);
   applySearchAliasAdditions(dictionaries);
+  // The example-correction layer runs LAST on purpose: the rebase overlay
+  // restores the reviewed sentences of the entries it knows about, and those
+  // sentences are the ones the check.js rule ("the word must appear in its
+  // own sentence") rejects. Applying the layer here makes the correction the
+  // last word, whatever the other layers say.
+  applyExampleCorrectionLayer(dictionaries);
   return dictionaries;
+}
+
+// The layer is a regular source shard (js/data.<lang>.manual-examples.js) so
+// that check.js sees the same corrections it validates. It is evaluated again
+// here, after the merge layers, because those layers overwrite the examples.
+function applyExampleCorrectionLayer(dictionaries) {
+  for (const lang of Object.keys(dictionaries)) {
+    const file = path.join(JS_DIR, "data." + lang + ".manual-examples.js");
+    if (!fs.existsSync(file)) continue;
+    vm.runInNewContext(
+      fs.readFileSync(file, "utf8"),
+      { DICCIONARIOS: dictionaries },
+      { filename: file }
+    );
+  }
 }
 
 function main() {

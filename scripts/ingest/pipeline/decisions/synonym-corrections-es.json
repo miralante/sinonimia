@@ -7963,7 +7963,7 @@
       },
       "exampleSynonym": {
         "word": "sonido de trompeta",
-        "text": "El sonido de la trompeta anunció el inicio del desfile."
+        "text": "Se oyó un sonido de trompeta al empezar el desfile."
       }
     }
   },
@@ -15581,12 +15581,12 @@
         "formado a partir de un verbo"
       ],
       "example": {
-        "word": "deverbativo",
+        "word": "deverbativa",
         "text": "La palabra «lavable» es deverbativa porque se forma del verbo «lavar»."
       },
       "exampleSynonym": {
         "word": "formado a partir de un verbo",
-        "text": "La palabra «lavable» está formada a partir del verbo «lavar»."
+        "text": "«Lavable» es un deverbativo formado a partir de un verbo."
       }
     }
   },
@@ -17132,11 +17132,11 @@
       ],
       "example": {
         "word": "flor dialisépala",
-        "text": "La amapola tiene un cáliz dialisépalo, con sépalos separados."
+        "text": "La amapola es una flor dialisépala, con los sépalos separados."
       },
       "exampleSynonym": {
         "word": "flor con sépalos separados",
-        "text": "La amapola tiene un cáliz con sépalos separados."
+        "text": "La amapola es una flor con sépalos separados."
       }
     }
   },
@@ -17934,11 +17934,11 @@
         "decorado con dibujos de hojas de varios colores"
       ],
       "example": {
-        "word": "diapreado",
+        "word": "diapreada",
         "text": "El escudo tenía una franja diapreada con hojas de varios colores."
       },
       "exampleSynonym": {
-        "word": "decorado con dibujos de hojas de varios colores",
+        "word": "decorada con dibujos de hojas de varios colores",
         "text": "El escudo tenía una franja decorada con dibujos de hojas de varios colores."
       }
     }
@@ -18359,7 +18359,7 @@
       },
       "exampleSynonym": {
         "word": "relacionado con una tendencia natural a enfermar",
-        "text": "El médico tuvo en cuenta la tendencia natural del paciente a enfermar."
+        "text": "El médico tuvo en cuenta un rasgo relacionado con una tendencia natural a enfermar."
       }
     }
   },
@@ -26128,7 +26128,7 @@
         "text": "El doctrinador enseñaba las ideas de su movimiento."
       },
       "exampleSynonym": {
-        "word": "persona que difunde una doctrina",
+        "word": "persona que difundía la doctrina",
         "text": "La persona que difundía la doctrina enseñaba las ideas de su movimiento."
       },
       "situacion": "educacion"
@@ -28134,7 +28134,7 @@
         "conducente"
       ],
       "example": {
-        "word": "ductivo",
+        "word": "ductiva",
         "text": "La medida ductiva ayudó a reducir el gasto."
       },
       "exampleSynonym": {
@@ -30857,11 +30857,11 @@
         "relacionado con la elefantiasis"
       ],
       "example": {
-        "word": "elefancíaco",
+        "word": "elefancíaca",
         "text": "La hinchazón elefancíaca dificultaba caminar."
       },
       "exampleSynonym": {
-        "word": "relacionado con la elefantiasis",
+        "word": "relacionada con la elefantiasis",
         "text": "La hinchazón relacionada con la elefantiasis dificultaba caminar."
       }
     }
@@ -33462,12 +33462,12 @@
         "deslucirse"
       ],
       "example": {
-        "word": "empalidecer",
-        "text": "Empalideció al oír la noticia."
+        "word": "empalideció",
+        "text": "Su cara empalideció al recibir la noticia."
       },
       "exampleSynonym": {
-        "word": "palidecer",
-        "text": "Palideció al oír la noticia."
+        "word": "pálida",
+        "text": "Su cara se puso pálida al recibir la noticia."
       }
     }
   },
@@ -36050,8 +36050,8 @@
         "text": "La compañía puede encapsular la muestra."
       },
       "exampleSynonym": {
-        "word": "guardar en una cápsula",
-        "text": "La compañía puede guardar la muestra en una cápsula."
+        "word": "guardar la muestra en una cápsula",
+        "text": "El laboratorio puede guardar la muestra en una cápsula."
       }
     }
   },
@@ -36678,11 +36678,11 @@
         "espolvorear con ceniza"
       ],
       "example": {
-        "word": "encenizar",
+        "word": "encenizó",
         "text": "La explosión encenizó las hojas del jardín."
       },
       "exampleSynonym": {
-        "word": "cubrir de ceniza",
+        "word": "cubrió de ceniza",
         "text": "La explosión cubrió de ceniza las hojas del jardín."
       }
     }
@@ -36986,7 +36986,7 @@
         "text": "Lo llamaron enchufado porque consiguió el cargo por amistad."
       },
       "exampleSynonym": {
-        "word": "favorecido por contactos",
+        "word": "favorecido por sus contactos",
         "text": "Lo llamaron favorecido por sus contactos porque consiguió el cargo por amistad."
       }
     }
@@ -37464,8 +37464,8 @@
         "text": "Van a encolar la madera."
       },
       "exampleSynonym": {
-        "word": "pegar con cola",
-        "text": "Van a pegar la madera con cola."
+        "word": "pegar la madera con pegamento",
+        "text": "Van a pegar la madera con pegamento."
       }
     }
   },
@@ -38186,8 +38186,8 @@
         "text": "Después de alimentarlo, fue a encunar al bebé."
       },
       "exampleSynonym": {
-        "word": "acostar en la cuna",
-        "text": "Después de alimentarlo, fue a acostar al bebé en la cuna."
+        "word": "acostó al bebé en su cuna",
+        "text": "Después de darle de comer, acostó al bebé en su cuna."
       }
     }
   },
@@ -42829,11 +42829,11 @@
         "desviar"
       ],
       "example": {
-        "word": "entortar",
+        "word": "entortó",
         "text": "La presión entortó la varilla."
       },
       "exampleSynonym": {
-        "word": "torcer",
+        "word": "torció",
         "text": "La presión torció la varilla."
       }
     }
@@ -43252,8 +43252,8 @@
         "text": "La artista decidió entretallar la piedra."
       },
       "exampleSynonym": {
-        "word": "trabajar en bajorrelieve",
-        "text": "La artista decidió trabajar la piedra en bajorrelieve."
+        "word": "talló una figura poco profunda",
+        "text": "La artista talló una figura poco profunda en la piedra."
       }
     }
   },
@@ -43267,11 +43267,11 @@
         "combinar hilos"
       ],
       "example": {
-        "word": "entretejer",
+        "word": "entretejió",
         "text": "La artesana entretejió hilos rojos en la tela."
       },
       "exampleSynonym": {
-        "word": "combinar hilos",
+        "word": "combinó hilos",
         "text": "La artesana combinó hilos rojos con los de la tela."
       }
     }
@@ -43305,12 +43305,12 @@
         "reforzar una prenda por dentro"
       ],
       "example": {
-        "word": "entretelar",
+        "word": "entreteló",
         "text": "La modista entreteló el cuello de la chaqueta."
       },
       "exampleSynonym": {
-        "word": "poner entretela",
-        "text": "La modista puso entretela en el cuello de la chaqueta."
+        "word": "añadió una capa de tela",
+        "text": "La modista añadió una capa de tela al cuello de la chaqueta."
       }
     }
   },
@@ -47386,8 +47386,8 @@
         "text": "La ergonomía ayuda a diseñar sillas cómodas para trabajar."
       },
       "exampleSynonym": {
-        "word": "adaptación al usuario",
-        "text": "La adaptación de la silla a quien la usa permite trabajar con comodidad."
+        "word": "adaptación de objetos y tareas a las personas",
+        "text": "La adaptación de objetos y tareas a las personas ayuda a diseñar sillas cómodas."
       },
       "translation": {
         "en": "ergonomics; the study of adapting objects and tasks to people"
@@ -47430,7 +47430,7 @@
       },
       "exampleSynonym": {
         "word": "experto en adaptar objetos y espacios a las personas",
-        "text": "El experto en adaptar objetos y espacios revisó la silla."
+        "text": "La silla fue revisada por un experto en adaptar objetos y espacios a las personas."
       },
       "translation": {
         "en": "ergonomist; a specialist in adapting objects and workplaces to people"
@@ -48531,8 +48531,8 @@
         "text": "La cocinera escabechó el pescado para conservarlo varios días."
       },
       "exampleSynonym": {
-        "word": "conservar en escabeche",
-        "text": "La cocinera conservó el pescado en escabeche durante varios días."
+        "word": "conservar con vinagre y aceite",
+        "text": "La cocinera sabe conservar con vinagre y aceite el pescado fresco."
       },
       "situacion": "vida-diaria",
       "translation": {
@@ -48760,8 +48760,8 @@
         "text": "El programa es escalable y puede atender a más pacientes."
       },
       "exampleSynonym": {
-        "word": "adaptable a distintos tamaños",
-        "text": "El programa puede atender a más pacientes porque se adapta a distintos tamaños."
+        "word": "que puede crecer o reducirse",
+        "text": "El programa de salud es un sistema que puede crecer o reducirse según las necesidades."
       },
       "situacion": "tecnologia",
       "translation": {
@@ -51761,11 +51761,11 @@
         "unir piezas en una cadena"
       ],
       "example": {
-        "word": "eslabonar",
+        "word": "eslabonó",
         "text": "El joyero eslabonó las piezas para reparar la cadena."
       },
       "exampleSynonym": {
-        "word": "unir piezas en una cadena",
+        "word": "unió las piezas para reparar la cadena",
         "text": "El joyero unió las piezas para reparar la cadena."
       },
       "situacion": "vida-diaria"
@@ -51876,11 +51876,11 @@
         "pulir con abrasivo"
       ],
       "example": {
-        "word": "esmerilar",
+        "word": "esmeriló",
         "text": "El técnico esmeriló la pieza para quitarle las asperezas."
       },
       "exampleSynonym": {
-        "word": "pulir con abrasivo",
+        "word": "pulió la pieza",
         "text": "El técnico pulió la pieza para quitarle las asperezas."
       },
       "situacion": "conocimiento"
@@ -56322,11 +56322,11 @@
         "original"
       ],
       "example": {
-        "word": "genuino",
+        "word": "genuina",
         "text": "El museo conserva una carta genuina del escritor."
       },
       "exampleSynonym": {
-        "word": "auténtico",
+        "word": "auténtica",
         "text": "El museo conserva una carta auténtica del escritor."
       }
     }
@@ -67361,11 +67361,11 @@
         "prescribir"
       ],
       "example": {
-        "word": "indicar",
+        "word": "indica",
         "text": "El mapa indica dónde está la estación."
       },
       "exampleSynonym": {
-        "word": "señalar",
+        "word": "señala",
         "text": "El mapa señala dónde está la estación."
       }
     }
@@ -75488,7 +75488,7 @@
         "text": "La espuma dejó una capa insustancial sobre el agua."
       },
       "exampleSynonym": {
-        "word": "ligero",
+        "word": "ligera",
         "text": "La espuma dejó una capa ligera sobre el agua."
       }
     }
@@ -75870,11 +75870,11 @@
         "fuera de tiempo"
       ],
       "example": {
-        "word": "intempestivo",
+        "word": "intempestiva",
         "text": "La llamada intempestiva interrumpió la reunión."
       },
       "exampleSynonym": {
-        "word": "inoportuno",
+        "word": "inoportuna",
         "text": "La llamada inoportuna interrumpió la reunión."
       }
     }
@@ -77021,7 +77021,7 @@
       },
       "exampleSynonym": {
         "word": "participante en una conversación",
-        "text": "Cada participante en la conversación tuvo tiempo para explicar su punto de vista."
+        "text": "Cada participante en una conversación explicó su punto de vista."
       }
     }
   },
@@ -78863,12 +78863,12 @@
         "iniciar un tema"
       ],
       "example": {
-        "word": "introducir",
+        "word": "introdujo",
         "text": "La autora introdujo el tema antes de explicar los resultados."
       },
       "exampleSynonym": {
-        "word": "iniciar un tema",
-        "text": "La autora inició el tema antes de explicar los resultados."
+        "word": "presentó",
+        "text": "La autora presentó el tema antes de explicar los resultados."
       }
     }
   },
@@ -86670,8 +86670,8 @@
         "formado por erosión del agua"
       ],
       "example": {
-        "word": "kárstico",
-        "text": "El agua formó una cueva en la roca kárstica."
+        "word": "kárstica",
+        "text": "El agua abrió una cueva en la roca kárstica."
       },
       "exampleSynonym": {
         "word": "formado por erosión del agua",
@@ -122185,7 +122185,7 @@
       },
       "exampleSynonym": {
         "word": "muchacho que se mete en asuntos de adultos",
-        "text": "El muchacho se metió en la conversación de los adultos."
+        "text": "El chico del barrio es un muchacho que se mete en asuntos de adultos."
       },
       "situacion": "vida-diaria"
     }
@@ -122205,7 +122205,7 @@
       },
       "exampleSynonym": {
         "word": "moco que cuelga de la nariz",
-        "text": "El moco le colgaba de la nariz y se lo limpió."
+        "text": "El niño se limpió el moco que cuelga de la nariz."
       },
       "situacion": "vida-diaria"
     }
@@ -146225,7 +146225,7 @@
         "text": "Las aves otoñan en esta región."
       },
       "exampleSynonym": {
-        "word": "pasar el otoño",
+        "word": "pasan el otoño",
         "text": "Las aves pasan el otoño en esta región."
       },
       "situacion": "naturaleza"
@@ -226579,11 +226579,11 @@
         "nivelado"
       ],
       "example": {
-        "word": "raso",
+        "word": "rasa",
         "text": "Puso una cucharada rasa en el café."
       },
       "exampleSynonym": {
-        "word": "nivelado",
+        "word": "nivelada",
         "text": "Puso una cucharada nivelada en el café."
       },
       "situacion": "vida-diaria",
@@ -227734,11 +227734,11 @@
         "rastrero"
       ],
       "example": {
-        "word": "ratero",
+        "word": "ratera",
         "text": "La neblina ratera avanzaba junto al suelo."
       },
       "exampleSynonym": {
-        "word": "rastrero",
+        "word": "rastrera",
         "text": "La neblina rastrera avanzaba junto al suelo."
       },
       "situacion": "naturaleza",
@@ -227758,7 +227758,7 @@
         "que vuela bajo"
       ],
       "example": {
-        "word": "ratero",
+        "word": "ratera",
         "text": "El ave ratera pasó sobre el río."
       },
       "exampleSynonym": {
@@ -228022,7 +228022,7 @@
         "similar"
       ],
       "example": {
-        "word": "rayano",
+        "word": "rayana",
         "text": "La conducta rayana en la obsesión preocupó al grupo."
       },
       "exampleSynonym": {
@@ -241377,7 +241377,7 @@
         "text": "Solicitó una nota registral sobre la vivienda."
       },
       "exampleSynonym": {
-        "word": "relativo al registro",
+        "word": "relativa al registro",
         "text": "Solicitó una nota relativa al registro sobre la vivienda."
       },
       "situacion": "legal",
@@ -254401,8 +254401,8 @@
         "moteado"
       ],
       "example": {
-        "word": "round2733-overo-pio",
-        "text": "La yegua overa tenía manchas blancas."
+        "word": "overo",
+        "text": "El caballo overo tenía manchas blancas en el lomo."
       },
       "exampleSynonym": {
         "word": "pío",
@@ -268287,11 +268287,11 @@
         "llenar de agua"
       ],
       "example": {
-        "word": "aguachinar",
+        "word": "agua",
         "text": "El exceso de agua aguachinó la salsa."
       },
       "exampleSynonym": {
-        "word": "aguar",
+        "word": "agua",
         "text": "El exceso de agua aguó la salsa."
       }
     }
@@ -269670,11 +269670,11 @@
         "vender por primera vez"
       ],
       "example": {
-        "word": "Persignar",
+        "word": "persignó",
         "text": "El puesto se persignó por primera vez el sábado."
       },
       "exampleSynonym": {
-        "word": "empezar a vender",
+        "word": "empezó a vender",
         "text": "El puesto empezó a vender por primera vez el sábado."
       }
     }
@@ -271305,7 +271305,7 @@
       },
       "exampleSynonym": {
         "word": "decorador de paredes",
-        "text": "El decorador cubrió la pared con una pasta lisa."
+        "text": "El decorador de paredes cubrió el muro con una pasta lisa."
       }
     }
   },
@@ -271322,7 +271322,7 @@
         "text": "El farfallón habló deprisa y nadie entendió su mensaje."
       },
       "exampleSynonym": {
-        "word": "persona que habla muy deprisa",
+        "word": "persona que hablaba muy deprisa",
         "text": "La persona que hablaba muy deprisa no pudo explicar el mensaje."
       }
     }
@@ -271360,7 +271360,7 @@
       },
       "exampleSynonym": {
         "word": "parecido al estilo de sus novelas",
-        "text": "La novela tiene un estilo parecido al de las novelas de Faulkner."
+        "text": "El estilo de esa obra es parecido al estilo de sus novelas."
       }
     }
   },
@@ -271413,7 +271413,7 @@
         "text": "El figonero sirvió comida a los viajeros."
       },
       "exampleSynonym": {
-        "word": "encargado de una casa de comidas",
+        "word": "encargado de la casa de comidas",
         "text": "El encargado de la casa de comidas sirvió a los viajeros."
       }
     }
@@ -271748,7 +271748,7 @@
       },
       "exampleSynonym": {
         "word": "con la presión de la sangre baja",
-        "text": "El médico dijo que Luis tenía la presión de la sangre baja."
+        "text": "El paciente estaba con la presión de la sangre baja y se mareaba."
       }
     }
   },
@@ -272437,11 +272437,11 @@
       ],
       "example": {
         "word": "antijurídico",
-        "text": "El tribunal declaró antijurídica la conducta porque vulneraba la ley."
+        "text": "El tribunal declaró que el acto antijurídico iba contra la ley."
       },
       "exampleSynonym": {
-        "word": "contrario a derecho",
-        "text": "El tribunal declaró la conducta contraria a derecho porque vulneraba la ley."
+        "word": "contrario a la ley",
+        "text": "El tribunal declaró que el acto era contrario a la ley."
       }
     }
   },

@@ -1,0 +1,644 @@
+{
+  "en/round3287-worship-admire": {
+    "exampleSynonym": {
+      "word": "idolize",
+      "text": "Fans idolize the singer."
+    }
+  },
+  "en/round3286-worm-move": {
+    "exampleSynonym": {
+      "word": "squeeze through",
+      "text": "She managed to squeeze through the crowd."
+    }
+  },
+  "en/inherit": {
+    "exampleSynonym": {
+      "text": "She will get property after someone dies: when her aunt dies, the house will be hers.",
+      "word": "get property after someone dies"
+    }
+  },
+  "en/squatting": {
+    "exampleSynonym": {
+      "text": "Living in a place without permission continued for weeks in the empty house.",
+      "word": "living in a place without permission"
+    }
+  },
+  "en/overwhelm": {
+    "exampleSynonym": {
+      "text": "The flood could cover with water every low-lying village.",
+      "word": "cover with water"
+    }
+  },
+  "en/solvency": {
+    "example": {
+      "text": "The audit checked the charity's solvency, that is, whether it could pay its debts.",
+      "word": "solvency"
+    }
+  },
+  "en/squatter": {
+    "exampleSynonym": {
+      "text": "The owner found a person staying without permission inside the vacant building.",
+      "word": "person staying without permission"
+    }
+  },
+  "en/guardian": {
+    "exampleSynonym": {
+      "text": "Her aunt became the person responsible for someone’s care after the court hearing.",
+      "word": "person responsible for someone’s care"
+    }
+  },
+  "en/claim": {
+    "exampleSynonym": {
+      "text": "After an accident at work, you may need to ask for what you are owed.",
+      "word": "ask for what you are owed"
+    }
+  },
+  "en/contactless-payment": {
+    "example": {
+      "text": "He made a contactless payment by holding his phone near the card reader.",
+      "word": "contactless payment"
+    }
+  },
+  "en/cease-and-desist": {
+    "example": {
+      "text": "The lawyer sent a cease and desist letter about the shop sign.",
+      "word": "cease and desist"
+    },
+    "exampleSynonym": {
+      "text": "The company received a demand to stop an activity, such as using the shop sign.",
+      "word": "demand to stop an activity"
+    }
+  },
+  "en/retraction": {
+    "exampleSynonym": {
+      "text": "After finding an error, the newspaper published a withdrawal of a statement: its earlier one.",
+      "word": "withdrawal of a statement"
+    }
+  },
+  "en/spin-off": {
+    "exampleSynonym": {
+      "text": "The company formed a new company from an existing business: its research division became a separate firm.",
+      "word": "new company from an existing business"
+    }
+  },
+  "en/coup-d-etat": {
+    "example": {
+      "text": "The attempted coup d'état failed after two days.",
+      "word": "coup d'état"
+    }
+  },
+  "en/annulment-of-marriage": {
+    "example": {
+      "text": "The court approved the annulment of marriage after reviewing the case.",
+      "word": "annulment of marriage"
+    }
+  },
+  "en/speculation": {
+    "example": {
+      "text": "The announcement led to speculation that the companies might merge.",
+      "word": "speculation"
+    }
+  },
+  "en/sharpen": {
+    "exampleSynonym": {
+      "text": "She used a stone to make sharper the kitchen knife before cooking.",
+      "word": "make sharper"
+    }
+  },
+  "en/tease": {
+    "exampleSynonym": {
+      "text": "Her brother liked to make fun of her hat, but meant no harm.",
+      "word": "make fun of"
+    }
+  },
+  "en/shine": {
+    "example": {
+      "text": "The brass began to shine, and Ana did well in her solo.",
+      "word": "shine"
+    }
+  },
+  "en/shapeless": {
+    "exampleSynonym": {
+      "text": "After many washes, the sweater was without a clear shape.",
+      "word": "without a clear shape"
+    }
+  },
+  "en/eat-away": {
+    "example": {
+      "text": "Acid can eat away at the metal. Worry can eat away at him too.",
+      "word": "eat away"
+    }
+  },
+  "en/smear": {
+    "exampleSynonym": {
+      "text": "The newspaper published a false claim about the mayor.",
+      "word": "false claim"
+    }
+  },
+  "en/sickly-sweet": {
+    "example": {
+      "text": "The frosting was sickly sweet, so she added a little lemon.",
+      "word": "sickly sweet"
+    }
+  },
+  "en/spindle": {
+    "exampleSynonym": {
+      "text": "The spindle is the part that turns in a machine: it turns the wheel.",
+      "word": "part that turns in a machine"
+    }
+  },
+  "en/plasticity": {
+    "example": {
+      "text": "The study examined the plasticity of the brain, that is, how well it could adapt after injury.",
+      "word": "plasticity"
+    }
+  },
+  "en/reincarnate": {
+    "exampleSynonym": {
+      "text": "Some people believe the hero was to be reborn as a bird.",
+      "word": "be reborn"
+    }
+  },
+  "en/tell-off": {
+    "example": {
+      "text": "The supervisor had to tell off the worker for ignoring a safety rule.",
+      "word": "tell off"
+    }
+  },
+  "en/symphonic": {
+    "exampleSynonym": {
+      "text": "The film used music related to music played by an orchestra, which gave it a rich sound.",
+      "word": "related to music played by an orchestra"
+    }
+  },
+  "en/chasm": {
+    "example": {
+      "text": "A narrow bridge crossed the chasm between the cliffs.",
+      "word": "chasm"
+    }
+  },
+  "en/shelving": {
+    "exampleSynonym": {
+      "text": "Putting things on shelves took her the whole afternoon.",
+      "word": "putting things on shelves"
+    }
+  },
+  "en/dig": {
+    "exampleSynonym": {
+      "text": "They used a spade to make a hole in the ground for the new tree.",
+      "word": "make a hole in the ground"
+    }
+  },
+  "en/phoenix": {
+    "exampleSynonym": {
+      "text": "After the fire, the old theatre was something that makes a comeback: it returned with a new design.",
+      "word": "something that makes a comeback"
+    }
+  },
+  "en/sniff": {
+    "exampleSynonym": {
+      "text": "She had to breathe in through the nose before tasting the soup.",
+      "word": "breathe in through the nose"
+    }
+  },
+  "en/karma": {
+    "exampleSynonym": {
+      "text": "She believed the results of someone’s actions would follow from her kindness.",
+      "word": "results of someone’s actions"
+    }
+  },
+  "en/brick": {
+    "exampleSynonym": {
+      "text": "They used a clay building block to build the wall.",
+      "word": "building block"
+    }
+  },
+  "en/monogamy": {
+    "example": {
+      "text": "They agreed on monogamy: only one partner at a time.",
+      "word": "monogamy"
+    }
+  },
+  "en/patrol": {
+    "exampleSynonym": {
+      "text": "Officers walk around and check each platform of the station.",
+      "word": "walk around and check"
+    }
+  },
+  "en/alight": {
+    "exampleSynonym": {
+      "text": "Everyone had to get off the bus at the station.",
+      "word": "get off"
+    }
+  },
+  "en/sell": {
+    "exampleSynonym": {
+      "text": "They plan an offer for sale of the handmade furniture at the market.",
+      "word": "offer for sale"
+    }
+  },
+  "en/inflect": {
+    "exampleSynonym": {
+      "text": "In English, speakers have to change a word form to form the plural.",
+      "word": "change a word form"
+    }
+  },
+  "en/self-harm": {
+    "exampleSynonym": {
+      "text": "When someone is hurting yourself, a support team can help you find other ways to cope.",
+      "word": "hurting yourself"
+    }
+  },
+  "en/whitewash": {
+    "exampleSynonym": {
+      "text": "In spring they had to paint with whitewash the garden wall.",
+      "word": "paint with whitewash"
+    }
+  },
+  "en/infallibility": {
+    "exampleSynonym": {
+      "text": "He was sure of his own infallibility: never being wrong made him ignore good advice.",
+      "word": "never being wrong"
+    }
+  },
+  "en/weight": {
+    "exampleSynonym": {
+      "text": "The label shows how heavy it is: the parcel weighs two kilos.",
+      "word": "how heavy it is"
+    }
+  },
+  "en/break-off": {
+    "example": {
+      "text": "She had to break off a small piece of chocolate.",
+      "word": "break off"
+    }
+  },
+  "en/weld": {
+    "exampleSynonym": {
+      "text": "The technician used a weld to join metal in the broken steel frame.",
+      "word": "join metal"
+    }
+  },
+  "en/underuse": {
+    "exampleSynonym": {
+      "text": "We tend to not use enough of the meeting room.",
+      "word": "not use enough"
+    }
+  },
+  "en/unbribable": {
+    "exampleSynonym": {
+      "text": "The official, who cannot be bribed, refused the offer.",
+      "word": "cannot be bribed"
+    }
+  },
+  "en/unfathomable": {
+    "exampleSynonym": {
+      "text": "The decision seemed impossible to understand for the whole team.",
+      "word": "impossible to understand"
+    }
+  },
+  "en/pivot": {
+    "example": {
+      "text": "The shop made a pivot and began selling food online.",
+      "word": "pivot"
+    }
+  },
+  "en/inlay": {
+    "exampleSynonym": {
+      "text": "To set into a surface the pieces of shell, the artist used a fine glue.",
+      "word": "set into a surface"
+    }
+  },
+  "en/weighting": {
+    "exampleSynonym": {
+      "text": "The rubric shows how much it counts: each project has its weighting.",
+      "word": "how much it counts"
+    }
+  },
+  "en/perspective": {
+    "exampleSynonym": {
+      "text": "The drawing used perspective, a way to show depth in a drawing.",
+      "word": "way to show depth in a drawing"
+    }
+  },
+  "en/sweet-and-sour": {
+    "example": {
+      "text": "They ordered sweet and sour chicken for dinner.",
+      "word": "sweet and sour"
+    }
+  },
+  "en/return": {
+    "exampleSynonym": {
+      "text": "Sam had to give back the unopened blender to the shop.",
+      "word": "give back"
+    }
+  },
+  "en/cement-3": {
+    "exampleSynonym": {
+      "text": "The agreement was there to make stronger the partnership between the two groups.",
+      "word": "make stronger"
+    }
+  },
+  "en/break-out-2": {
+    "example": {
+      "text": "A fire can break out in the kitchen at any time.",
+      "word": "break out"
+    }
+  },
+  "en/weigh-4": {
+    "exampleSynonym": {
+      "text": "She lifted the bag to guess how heavy it is.",
+      "word": "guess how heavy it is"
+    }
+  },
+  "en/breathable-2": {
+    "exampleSynonym": {
+      "text": "The filter makes the air fit to breathe.",
+      "word": "fit to breathe"
+    }
+  },
+  "en/bulk-3": {
+    "exampleSynonym": {
+      "text": "They sell loose goods such as rice.",
+      "word": "loose goods"
+    }
+  },
+  "en/scab": {
+    "exampleSynonym": {
+      "text": "A crust on a wound formed over the cut as it healed.",
+      "word": "crust on a wound"
+    }
+  },
+  "en/pigeonhole": {
+    "exampleSynonym": {
+      "text": "The manager refused to categorize the artist too narrowly by genre.",
+      "word": "categorize the artist too narrowly"
+    }
+  },
+  "en/round2468-madden-mental": {
+    "exampleSynonym": {
+      "text": "The long isolation can make someone lose control of his thoughts.",
+      "word": "make someone lose control"
+    }
+  },
+  "en/round3094-unburden-confide": {
+    "exampleSynonym": {
+      "text": "She wanted to talk about a worry with her sister.",
+      "word": "talk about a worry"
+    }
+  },
+  "en/round3100-uncrown-depose": {
+    "exampleSynonym": {
+      "text": "They had to remove a ruler from power after the king lost the war.",
+      "word": "remove a ruler from power"
+    }
+  },
+  "en/round3104-underwater-finance": {
+    "exampleSynonym": {
+      "text": "Their home was in negative equity after prices fell.",
+      "word": "in negative equity"
+    }
+  },
+  "en/round3113-unheard-of-unprecedented": {
+    "exampleSynonym": {
+      "text": "Such low prices were something never seen before in the area.",
+      "word": "never seen before"
+    }
+  },
+  "en/round3120-unlink-chain": {
+    "exampleSynonym": {
+      "text": "He had to separate the links of the chain.",
+      "word": "separate the links"
+    }
+  },
+  "en/round3121-unload-sell-investments": {
+    "exampleSynonym": {
+      "text": "The company had to sell off some of its shares before the market fell.",
+      "word": "sell off"
+    }
+  },
+  "en/round3126-unplug-digital": {
+    "exampleSynonym": {
+      "text": "She decided to take a break from screens during lunch.",
+      "word": "take a break from screens"
+    }
+  },
+  "en/round3131-unredeemed-promise": {
+    "exampleSynonym": {
+      "text": "He made a promise that was not kept.",
+      "word": "not kept"
+    }
+  },
+  "en/round3133-unsaturated-solution": {
+    "exampleSynonym": {
+      "text": "The solution was able to dissolve more salt, so more salt dissolved in it.",
+      "word": "able to dissolve more"
+    }
+  },
+  "en/round3138-unsuccessful-person": {
+    "exampleSynonym": {
+      "text": "She did not get the job they wanted, because the other candidate was better.",
+      "word": "did not get the job they wanted"
+    }
+  },
+  "en/round3142-untouchable-immune": {
+    "example": {
+      "text": "The official acted as if he were untouchable and no one could punish him.",
+      "word": "untouchable"
+    }
+  },
+  "en/round3142-untraceable-source": {
+    "exampleSynonym": {
+      "text": "The payment came from a source no one could trace: it was impossible to find the source.",
+      "word": "impossible to find the source"
+    }
+  },
+  "en/round3148-upset-sick-verb": {
+    "exampleSynonym": {
+      "text": "A heavy meal can make someone feel sick.",
+      "word": "make someone feel sick"
+    }
+  },
+  "en/round3153-use-verb-exploit": {
+    "exampleSynonym": {
+      "text": "He was able to take advantage of his friend for a free place to stay.",
+      "word": "take advantage of"
+    }
+  },
+  "en/round3153-useless-person": {
+    "exampleSynonym": {
+      "text": "If you are bad at something, like fixing computers, ask a technician.",
+      "word": "bad at something"
+    }
+  },
+  "en/round3155-usurpation-property": {
+    "exampleSynonym": {
+      "text": "The court said it was illegal to take someone’s land: that is taking without permission.",
+      "word": "taking without permission"
+    }
+  },
+  "en/round3160-validation-proof": {
+    "exampleSynonym": {
+      "text": "The new tests were a way to show that something is correct.",
+      "word": "show that something is correct"
+    }
+  },
+  "en/round3160-validity-reasoning": {
+    "exampleSynonym": {
+      "text": "The researchers questioned the validity, that is, how well it follows from the reasons.",
+      "word": "how well it follows from the reasons"
+    }
+  },
+  "en/round3161-valuation-process": {
+    "exampleSynonym": {
+      "text": "The lender requested an independent valuation, an estimate of what something is worth.",
+      "word": "estimate of what something is worth"
+    }
+  },
+  "en/round3170-vend-utter": {
+    "exampleSynonym": {
+      "text": "To share an opinion in public is what the speaker did at the debate.",
+      "word": "share an opinion in public"
+    }
+  },
+  "en/round3190-vigil-prayer": {
+    "exampleSynonym": {
+      "text": "The vigil was a night gathering where neighbours remembered the victims.",
+      "word": "night gathering"
+    }
+  },
+  "en/round3207-volley-verb-sport": {
+    "exampleSynonym": {
+      "text": "She returned the ball in the air across the net before it bounced.",
+      "word": "returned the ball in the air across the net"
+    }
+  },
+  "en/round3240-weather-erosion": {
+    "exampleSynonym": {
+      "text": "Rain and wind slowly wear away the stone wall.",
+      "word": "wear away"
+    }
+  },
+  "en/round3243-weigh-consider": {
+    "exampleSynonym": {
+      "text": "They had to think about the risks before choosing a route.",
+      "word": "think about"
+    }
+  },
+  "en/round3254-whisper-secret": {
+    "exampleSynonym": {
+      "text": "He murmured the answer in her ear, so that nobody else could hear.",
+      "word": "murmured the answer in her ear"
+    }
+  },
+  "en/round3256-white-person": {
+    "exampleSynonym": {
+      "text": "The report compared residents of European ancestry with Black residents.",
+      "word": "residents of European ancestry"
+    }
+  },
+  "en/round3280-wonder-surprise-verb": {
+    "exampleSynonym": {
+      "text": "We could not help but be amazed by how large the old tree was.",
+      "word": "be amazed"
+    }
+  },
+  "en/bull-investor": {
+    "example": {
+      "text": "Some bulls bought shares because they expected prices to rise.",
+      "word": "bull"
+    }
+  },
+  "en/break-down-2": {
+    "example": {
+      "word": "broke down",
+      "text": "The car broke down on the way home."
+    },
+    "exampleSynonym": {
+      "word": "failed",
+      "text": "The car failed on the way home."
+    }
+  },
+  "en/brush-2": {
+    "exampleSynonym": {
+      "word": "clean with a brush",
+      "text": "The mud on his boots was hard to clean with a brush."
+    }
+  },
+  "en/burrow": {
+    "exampleSynonym": {
+      "word": "animal den",
+      "text": "The fox hid in its animal den."
+    }
+  },
+  "en/calligraph": {
+    "exampleSynonym": {
+      "word": "write beautifully",
+      "text": "She learned to write beautifully after a few lessons."
+    }
+  },
+  "en/cane-4": {
+    "exampleSynonym": {
+      "word": "beat with a cane",
+      "text": "The old law said a guard could beat with a cane any prisoner."
+    }
+  },
+  "en/ring-bells": {
+    "example": {
+      "word": "ring bells",
+      "text": "The church began to ring bells when the service ended."
+    },
+    "exampleSynonym": {
+      "word": "peal bells",
+      "text": "The church began to peal bells when the service ended."
+    }
+  },
+  "en/round2435-livery-company": {
+    "exampleSynonym": {
+      "word": "company colours",
+      "text": "The delivery vans all paint the company colours on their sides."
+    }
+  },
+  "en/round2435-livestream-verb": {
+    "exampleSynonym": {
+      "word": "broadcast live online",
+      "text": "The band will broadcast live online its concert tonight."
+    }
+  },
+  "en/round2512-means-test-verb": {
+    "exampleSynonym": {
+      "word": "check income for aid",
+      "text": "The office may check income for aid before giving the housing support."
+    }
+  },
+  "en/warn-2": {
+    "exampleSynonym": {
+      "word": "gave an official warning",
+      "text": "The officer gave an official warning to the driver about a possible fine."
+    }
+  },
+  "en/clear-3": {
+    "exampleSynonym": {
+      "word": "remove things",
+      "text": "The path crew will remove things that block the trail before winter."
+    }
+  },
+  "en/round3126-unpin-digital": {
+    "exampleSynonym": {
+      "word": "remove a message from the top",
+      "text": "She had to remove a message from the top of the chat."
+    }
+  },
+  "en/round3152-usage-language": {
+    "exampleSynonym": {
+      "word": "the way words are used",
+      "text": "The guide explains the way words are used in a language."
+    }
+  },
+  "en/round3283-work-medicine-verb": {
+    "exampleSynonym": {
+      "word": "take effect",
+      "text": "The medicine will take effect quickly."
+    }
+  }
+}
