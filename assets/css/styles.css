@@ -2128,3 +2128,77 @@ body[data-suite-kind="home"] .suite-chrome-header {
   outline: 3px solid #1B6CA8;
   outline-offset: 2px;
 }
+
+/* ---------- Home header and hero: this app's spacing on top of the shared header ----------
+   The shared block (suite-chrome) sets the brand, the byline and the tagline; these rules size
+   the brand as the band's title and give the hero room. The block itself is not touched. */
+.header {
+  padding: 2.25rem 1.75rem 2rem;
+  --suite-tagline-size: clamp(1.25rem, 1rem + 0.8vw, 1.6rem);
+  --suite-tagline-size-phone: 1.15rem;
+}
+.header .suite-chrome-brand {
+  row-gap: 0.2rem;
+  column-gap: 14px;
+}
+.header .suite-chrome-logo {
+  flex: 0 0 72px;
+  width: 72px;
+  height: 72px;
+}
+.header .suite-chrome-name {
+  font-size: clamp(2rem, 1.2rem + 2.4vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+.header .suite-chrome-byline {
+  font-size: 1.15rem;
+}
+/* The tagline starts under the name, not under the logo: its inset is the logo plus the gap. */
+.header .suite-chrome-details {
+  margin-top: 0.75rem;
+  padding-inline-start: 86px;
+}
+.header .suite-chrome-details > p {
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .header { padding: 1.5rem 1rem 1.35rem; }
+  .header .suite-chrome-logo { flex: 0 0 56px; width: 56px; height: 56px; }
+  .header .suite-chrome-name { font-size: 1.85rem; }
+  .header .suite-chrome-byline { font-size: 1rem; }
+  .header .suite-chrome-details { margin-top: 0.8rem; padding-inline-start: 70px; }
+}
+
+/* 320px and similar: the name gives way so it does not run into the stars and the gear. */
+@media (max-width: 360px) {
+  .header { padding-inline: 0.75rem; }
+  .header .suite-chrome-logo { flex: 0 0 44px; width: 44px; height: 44px; }
+  .header .suite-chrome-name { font-size: 1.6rem; }
+  .header .suite-chrome-details { padding-inline-start: 58px; }
+}
+
+main {
+  padding: 2.25rem 1.25rem 3rem;
+}
+.hero {
+  gap: 1.25rem;
+  margin-bottom: 2.25rem;
+}
+.hero-word,
+.hero-progress {
+  padding: 1.1rem 1.35rem;
+}
+.hero-word-name {
+  margin: 0.2rem 0 0.9rem;
+  font-size: 1.85rem;
+  line-height: 1.2;
+}
+.container > main.suite-main {
+  max-width: 900px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  padding-block: 2.25rem 3rem;
+}
