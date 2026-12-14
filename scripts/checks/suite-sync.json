@@ -1,0 +1,59 @@
+{
+  "note": "Written by apptonomia/scripts/suite/write-suite-manifest.js from the canonical sources. Do not edit.",
+  "copies": [
+    {
+      "file": "assets/css/styles.css",
+      "block": "suite-chrome",
+      "canonical": "suite-chrome.css",
+      "sha256": "2f480957d2cb3cc5a996d9b4767dfbc180557669885e414e6a65ea361d4acb81"
+    },
+    {
+      "file": "assets/css/suite-base.css",
+      "block": "answer-round",
+      "canonical": "answer-round.css",
+      "sha256": "5535aea9545ec9b031133ab21b2ef7770cbf3186adca3deb9d005ce38a5d53e3"
+    },
+    {
+      "file": "assets/css/suite-base.css",
+      "block": "carousel",
+      "canonical": "carousel.css",
+      "sha256": "d344ddb3af157eb9a82a7a037da6bbd1b67120867b529b3ee3cdc2f0a0b5d5ab"
+    },
+    {
+      "file": "assets/css/suite-base.css",
+      "block": "celebrate",
+      "canonical": "celebrate.css",
+      "sha256": "698c2410e5e110d09efe13d9b4db42102d256d776554a87061528dda03c1d38a"
+    },
+    {
+      "file": "assets/css/suite-base.css",
+      "block": "recall-card",
+      "canonical": "recall-card.css",
+      "sha256": "329811cb319d0195cc1f37dcf818e8e2c50c862ad8baa2239bb24de605ff20dc"
+    },
+    {
+      "file": "js/feedback.js",
+      "block": "buttons",
+      "canonical": "buttons.js",
+      "sha256": "8157201b8bf534562d023bb5e36bece0c004205e21559e33cab8905a5d75e7f9"
+    },
+    {
+      "file": "js/feedback.js",
+      "block": "celebrate",
+      "canonical": "celebrate.js",
+      "sha256": "25abc2a241c159b9499b4a2f87980c8b86df109f2bb5314bbf1b6589e680f90e"
+    },
+    {
+      "file": "js/suite-chrome.js",
+      "block": null,
+      "canonical": "suite-chrome.js",
+      "sha256": "881580f47b87b6cd4aea4b653cc72effc48f6a0b2336bcc0d47edc8542397053"
+    },
+    {
+      "file": "scripts/checks/check-suite-css.js",
+      "block": null,
+      "canonical": "check-suite-css.js",
+      "sha256": "f629a46a14e3c19077e497909a7315b88decd0c00d08fd890a7ddb173504bb7f"
+    }
+  ]
+}

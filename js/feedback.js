@@ -34,7 +34,8 @@
      of the activity's content inside <main> (the header and the back link stay), and
      it shows a congratulation, the progress line ("Ya tienes X · A por las Y") and
      the button "A por más". There is no timer: it stays until the person presses
-     the button.
+     the button. While it shows, <body> carries .is-celebrating and the page's flow row
+     and progress bar are hidden: the achievement screen has neither (celebrate.css).
 
      "A por más" returns the person to the entry point of the activity (the page as
      it starts: navigation.entry()), unless the activity passes its own action. The
@@ -77,7 +78,7 @@
   var navigation = {
     /** Goes back to the hub card that started the activity. */
     entry: function () {
-      var up = pageHref('.back-link');
+      var up = pageHref('[data-suite-flow-block] .suite-chrome-menu');
       if (up && urlPath(document.referrer) === urlPath(up) && window.history.length > 1) {
         window.history.back();
         return;
@@ -180,6 +181,7 @@
       if (after) {
         layer.classList.add('hidden');
         stage.classList.remove('is-celebrating');
+        document.body.classList.remove('is-celebrating');
         after();
       } else {
         // Leaving the activity: the achievement stays on screen until the page changes,
@@ -189,6 +191,7 @@
     };
     holdBackStep();
     stage.classList.add('is-celebrating');
+    document.body.classList.add('is-celebrating');
     layer.classList.remove('hidden');
     playCelebrationSound();
     button.focus();
@@ -197,5 +200,32 @@
   window.App.feedback.celebrate = celebrate;
   window.App.navigation = navigation;
   /* suite:celebrate:end */
+
+  /* suite:buttons:begin
+     Suite buttons made by script. ONE definition for every suite app.
+     Canonical source: apptonomia/scripts/suite/buttons.js. The block between the begin/end
+     markers is copied byte-for-byte into assets/js/feedback.js of each app by
+     apptonomia/scripts/suite/sync-suite-blocks.js. Never edit a copy by hand.
+
+     Rule: a script that needs a button calls App.buttons.create(classes). It never calls
+     document.createElement('button') itself, so every button is made the same way: type
+     "button", the classes the caller gives, and nothing else.
+       - create()                  -> class "btn": an action. Its look is the app's branding
+                                      (--accent, --color-on-accent), from its branding stylesheet.
+       - create('btn btn-secondary') or create('option-btn') -> the caller's own look (a variant
+                                      that is not a branded action, such as a keypad key or an answer option).
+     The caller sets the text and the listeners, as it always did. */
+
+  window.App = window.App || {};
+
+  function create(classes) {
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = classes || 'btn';
+    return button;
+  }
+
+  window.App.buttons = { create: create };
+  /* suite:buttons:end */
 
 })();

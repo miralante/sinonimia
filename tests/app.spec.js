@@ -1037,7 +1037,7 @@ test('29 — opening a word unlocks an achievement shown on "About the app"', as
   await waitForCards(page);
 
   // The footer links to About the app immediately before legal information.
-  const footerLinks = await page.locator('footer.footer .footer-links > a').evaluateAll(
+  const footerLinks = await page.locator('.footer-links > a').evaluateAll(
     links => links.map(a => a.getAttribute('href')));
   expect(footerLinks.indexOf('about/')).toBeGreaterThanOrEqual(0);
   expect(footerLinks.indexOf('legal/')).toBe(footerLinks.indexOf('about/') + 1);

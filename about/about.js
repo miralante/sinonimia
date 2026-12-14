@@ -4,9 +4,8 @@
  *
  * The /about/ pages are hidden routes with no shared state with index.html
  * (they don't load js/i18n.js or js/app.js). Each one ships its own ES/EN
- * content marked with `data-lang-block="es"` / `="en"`, and lets the user
- * pick the language with the buttons in the header. The picked language
- * is also honored from `?lang=…` so a deep link can force one.
+ * content marked with `data-lang-block="es"` / `="en"`. The language is the
+ * one the shared picker (gear drawer) stores; `?lang=…` forces one for a deep link.
  *
  * The matching styles live in assets/css/styles.css, scoped to `.page-about` /
  * `.page-privacidad` (see the `[data-lang-block]` display rules at the
@@ -17,23 +16,35 @@
  */
 (function () {
   var root = document.documentElement;
+  /* The key the shared locale picker (js/locale-picker.js) saves the choice under. */
+  var STORAGE_KEY = "sinonimia-idioma";
   var params = new URLSearchParams(location.search);
   var requested = params.get("lang");
+  var stored = null;
+  try {
+    stored = localStorage.getItem(STORAGE_KEY);
+  } catch (e) {
+    stored = null;
+  }
+  /* A ?lang= deep link wins; otherwise the language picked on the other pages. */
   if (requested === "es" || requested === "en") {
     root.setAttribute("data-lang", requested);
+  } else if (stored === "es" || stored === "en") {
+    root.setAttribute("data-lang", stored);
   }
+  /* <html data-lang> drives the [data-lang-block] rules; <html lang> is what a screen
+     reader announces, so both follow the language. */
   function setLang(lang) {
     root.setAttribute("data-lang", lang);
-    document.querySelectorAll(".idioma-btn").forEach(function (btn) {
-      btn.setAttribute("aria-pressed", String(btn.getAttribute("data-lang") === lang));
-    });
+    root.setAttribute("lang", lang);
   }
-  document.querySelectorAll(".idioma-btn").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      setLang(btn.getAttribute("data-lang"));
-    });
-  });
   setLang(root.getAttribute("data-lang"));
+  /* The shared picker calls this on every change. These pages load no App.i18n, so this
+     is the only place that re-translates them. */
+  window.LocalePicker = window.LocalePicker || {};
+  window.LocalePicker.onChange = function (locale) {
+    if (locale === "es" || locale === "en") setLang(locale);
+  };
 
   /* ---------------------------------------------------------------
     * Shared footer injector (sinonimia dialect).

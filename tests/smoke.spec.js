@@ -4,7 +4,7 @@
 // that belongs to a single app. Every page declares its kind on <body>
 // (data-suite-kind): the home, an info page (about/, legal/), a hub (a menu of
 // activities), an activity, the 404 (error), or the celebration page (celebration/, the
-// achievement screen as a page). The checks follow the kind, so each page
+// achievement screen as a page; it has neither a flow block nor a progress bar). The checks follow the kind, so each page
 // is held to the expectations of its own kind: every page has the three components of the
 // page (header, body, footer) and the parts of the header and the footer; an activity also
 // has the instruction and the progress bars, unless its flow is single or celebration (no
@@ -22,6 +22,7 @@
 'use strict';
 
 const { test, expect } = require('./playwright.js');
+const { headerProblems } = require('./header-problems.js');
 
 /* Fails the test on any console error or uncaught exception of the page. */
 function watchErrors(page) {
@@ -163,44 +164,7 @@ async function hubProblems(page) {
   });
 }
 
-/* 6. The header of what is on screen: an activity page (or an in-page mode) names its activity
-   in the title, the title has an icon, and a subtitle, when there is one, has an icon and
-   sits on one line (icon and name side by side). Read from the rendered page, because the
-   scripts and the translations write these texts. `needsTitle` is false for a home page
-   with no mode on screen. */
-async function headerProblems(page) {
-  await page.waitForLoadState('load');
-  return page.evaluate(() => {
-    const missing = [];
-    const header = document.querySelector('.suite-chrome-header');
-    if (!header) return ['header'];
-    const shown = (el) => Boolean(el && el.getClientRects().length);
-    const ownIcon = (el) => Boolean(el.querySelector('img, svg, .activity-icon')) || /^\s*(\p{Extended_Pictographic}|[0-9#*]\uFE0F?\u20E3)/u.test(el.textContent);
-    const block = header.querySelector('[data-suite-activity]');
-    const needsTitle = !header.hasAttribute('data-suite-heading') ? Boolean(block) : shown(block);
-    const activity = document.body.getAttribute('data-suite-kind') === 'activity';
-    if (activity && !block) missing.push('activity block in the header');
-    if (needsTitle) {
-      const title = block.querySelector('h1, h2');
-      if (!shown(title) || !title.textContent.trim()) missing.push('activity title in the header');
-      else if (title.textContent.trim() === header.querySelector('.suite-chrome-name').textContent.trim()) missing.push('activity title (it repeats the app name)');
-      else if (!shown(block.querySelector('.suite-chrome-title-icon')) && !ownIcon(title)) missing.push('icon in the title');
-    }
-    const subtitle = document.querySelector('[data-suite-subtitle]');
-    if (shown(subtitle)) {
-      const icon = subtitle.querySelector('.suite-chrome-icon');
-      const text = subtitle.querySelector('.suite-chrome-subtitle-text');
-      if (!shown(icon)) missing.push('icon in the subtitle');
-      else if (!text) missing.push('name in the subtitle');
-      else {
-        const a = icon.getBoundingClientRect();
-        const b = text.getBoundingClientRect();
-        if (b.left < a.right - 1 || b.top >= a.bottom || a.top >= b.bottom) missing.push('subtitle on one line (icon beside the name)');
-      }
-    }
-    return missing;
-  });
-}
+/* 6. The header of what is on screen: defined in header-problems.js (the shared rule). */
 
 test('every page the home leads to names its activity in the header, with icons', async ({ page }) => {
   test.setTimeout(240000);
@@ -335,8 +299,9 @@ test('every celebration activity the home lists shows the achievement screen', a
   const failing = [];
   for (const url of celebrations) {
     await page.goto(url);
-    const row = await page.locator('[data-suite-flow-block], .suite-chrome-flow, .suite-chrome-progress').count();
-    if ((await page.locator('main.suite-main #app-celebration').count()) === 0 || row > 0) failing.push(url);
+    if ((await page.locator('main.suite-main #app-celebration').count()) === 0) failing.push(url);
+    /* The achievement screen has neither a flow block nor a progress bar (no row above the footer, none under the header). */
+    if ((await page.locator('[data-suite-flow-block], .suite-chrome-flow, .suite-chrome-progress').count()) > 0) failing.push(`${url} (flow block or progress bar)`);
   }
   expect(failing, `${failing.length} celebration activities do not show the achievement screen alone`).toEqual([]);
 });
@@ -394,11 +359,11 @@ test('the celebration page is a celebration page, with the components and the ac
   const screen = page.locator('main.suite-main #app-celebration');
   await expect(screen).toBeVisible();
   await expect(screen.locator('.message')).not.toBeEmpty();
-  await expect(screen.locator('.celebration-more')).toHaveCount(1);
   /* The achievement screen has NEITHER a flow block NOR a progress bar: no row above the footer,
      and no bar under the header. Its "A por más" button is a plain button inside the screen. */
   await expect(page.locator('[data-suite-flow-block], .suite-chrome-flow')).toHaveCount(0);
   await expect(page.locator('[data-suite-progress], .suite-chrome-progress')).toHaveCount(0);
+  await expect(screen.locator('.celebration-more')).toHaveCount(1);
   expect(errors).toEqual([]);
 });
 
@@ -418,4 +383,67 @@ test('the 404 page is an error page, with the components, the error and the way 
   // that was asked for, so a relative link would resolve to another 404.
   await expect(page.locator('main a')).toHaveAttribute('href', '/');
   expect(without404(errors)).toEqual([]);
+});
+
+/* 10. The menu and the flow block. Every page that is not the home has ONE flow block, the row
+   above the footer: its first button is "← Menú", and the screen's own buttons (data-suite-flow-button)
+   are moved into it. The header draws no menu button. The order is main, flow block, footer. */
+test('a page that is not the home draws its menu in the flow block above the footer, not in the header', async ({ page }) => {
+  const urls = [
+    ...(await pagesOfKind(page, 'info', '.suite-chrome-footer a[href]')),
+    ...(await pagesOfKind(page, 'activity', 'main a[href]')),
+  ].slice(0, 12);
+  expect(urls.length).toBeGreaterThan(0);
+  for (const url of urls) {
+    await page.goto(url);
+    const flow = page.locator('[data-suite-flow-block]');
+    await expect(flow).toHaveCount(1);
+    await expect(flow.locator(':scope > .suite-chrome-menu')).toHaveCount(1);
+    await expect(page.locator('.suite-chrome-header .suite-chrome-menu')).toHaveCount(0);
+    await expect(page.locator('main [data-suite-flow-button]')).toHaveCount(0);
+    const order = await page.evaluate(() => {
+      const body = document.querySelector('main');
+      const flowNode = document.querySelector('[data-suite-flow-block]');
+      const footer = document.querySelector('.suite-chrome-footer');
+      const follows = (a, b) => Boolean(a && b && (a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING));
+      return { flowAfterBody: follows(body, flowNode), footerAfterFlow: follows(flowNode, footer) };
+    });
+    expect(order, url).toEqual({ flowAfterBody: true, footerAfterFlow: true });
+    /* The menu is the app's own .btn: its fill is the app's brand colour (--accent), as drawn by the
+       page's stylesheets. A probe with background var(--accent) gives the colour the page resolves. */
+    const fill = await page.evaluate(() => {
+      const menu = document.querySelector('[data-suite-flow-block] .btn');
+      const probe = document.createElement('span');
+      probe.style.background = 'var(--accent)';
+      document.body.appendChild(probe);
+      const brand = getComputedStyle(probe).backgroundColor;
+      probe.remove();
+      return { menu: menu ? getComputedStyle(menu).backgroundColor : null, brand };
+    });
+    expect(fill.menu, url).toBe(fill.brand);
+    /* The size of the row's buttons: every one is as wide as the row's content box, and as high as the
+       screen's sample (its first marked element, else its last visible control), when there is one. */
+    const size = await page.evaluate(() => {
+      const visible = (el) => el.getBoundingClientRect().width > 0;
+      const row = document.querySelector('[data-suite-flow-block]');
+      const cs = getComputedStyle(row);
+      const content = row.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+      const main = document.querySelector('main');
+      const marked = [...main.querySelectorAll('[data-suite-sample]')].find(visible);
+      const controls = [...main.querySelectorAll('.btn, button, .key')].filter((el) => !row.contains(el) && visible(el));
+      const sample = marked || controls[controls.length - 1] || null;
+      const buttons = [...row.querySelectorAll(':scope > .btn')].filter((b) => visible(b) && !b.classList.contains('suite-chrome-flow-away'));
+      return {
+        content: Math.round(content),
+        widths: buttons.map((b) => Math.round(b.getBoundingClientRect().width)),
+        heights: buttons.map((b) => Math.round(b.getBoundingClientRect().height)),
+        sample: sample ? Math.round(sample.getBoundingClientRect().height) : null,
+      };
+    });
+    expect(size.widths.length, url).toBeGreaterThan(0);
+    for (const width of size.widths) expect(Math.abs(width - size.content), url).toBeLessThanOrEqual(1);
+    if (size.sample !== null) {
+      for (const height of size.heights) expect(Math.abs(height - size.sample), url).toBeLessThanOrEqual(1);
+    }
+  }
 });

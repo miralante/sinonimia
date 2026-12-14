@@ -132,7 +132,7 @@ async function main() {
     assert.equal((await page.locator('#detail-view h2').first().textContent()).trim(), offlineSpanishEntry.word);
     assert.ok(await page.locator('#detail-view .sentences').count(), 'Sin conexión el detalle debe mostrar sus frases');
 
-    await page.goto(base + '/#/es/juego/frase');
+    await page.goto(base + '/#/es/game/frase');
     await page.waitForSelector('#game-view .game-option', { timeout: 30000 });
     assert.equal(await page.locator('#game-view .game-option').count(), 3, 'El juego de la frase debe funcionar sin conexión');
 

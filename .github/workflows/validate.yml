@@ -70,6 +70,15 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Install UI test dependencies
+        # The full check also runs the service-worker redirect gate,
+        # which drives Playwright, so it needs the same install as the
+        # ui-smoke job.
+        run: npm install --no-audit --no-fund
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
       - name: Verify VERSION was bumped when a cached file changed
         # DIFF_BASE matches the script's documented contract — see
         # the header comment in scripts/checks/check-version-bump.js.

@@ -1371,18 +1371,19 @@ body.high-contrast .game-hint-sentence .highlighted {
 .page-about [data-lang-block],
 .page-legal [data-lang-block],
 .page-config [data-lang-block] { display: none; }
-.page-about html[data-lang="es"] [data-lang-block="es"],
-.page-legal html[data-lang="es"] [data-lang-block="es"],
-.page-config html[data-lang="es"] [data-lang-block="es"] { display: block; }
-.page-about html[data-lang="en"] [data-lang-block="en"],
-.page-legal html[data-lang="en"] [data-lang-block="en"],
-.page-config html[data-lang="en"] [data-lang-block="en"] { display: block; }
-.page-about html[data-lang="es"] span[data-lang-block="es"],
-.page-about html[data-lang="en"] span[data-lang-block="en"],
-.page-legal html[data-lang="es"] span[data-lang-block="es"],
-.page-legal html[data-lang="en"] span[data-lang-block="en"],
-.page-config html[data-lang="es"] span[data-lang-block="es"],
-.page-config html[data-lang="en"] span[data-lang-block="en"] { display: inline; }
+/* <html> is the ancestor of <body class="page-…">, so the language comes first. */
+html[data-lang="es"] .page-about [data-lang-block="es"],
+html[data-lang="es"] .page-legal [data-lang-block="es"],
+html[data-lang="es"] .page-config [data-lang-block="es"],
+html[data-lang="en"] .page-about [data-lang-block="en"],
+html[data-lang="en"] .page-legal [data-lang-block="en"],
+html[data-lang="en"] .page-config [data-lang-block="en"] { display: block; }
+html[data-lang="es"] .page-about span[data-lang-block="es"],
+html[data-lang="en"] .page-about span[data-lang-block="en"],
+html[data-lang="es"] .page-legal span[data-lang-block="es"],
+html[data-lang="en"] .page-legal span[data-lang-block="en"],
+html[data-lang="es"] .page-config span[data-lang-block="es"],
+html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; }
 
 /* --- config.html: settings / data-reset page (suite-wide §B.6.2
  * contract). The reset is a destructive action, so the button is given
@@ -1981,9 +1982,22 @@ body.high-contrast .game-hint-sentence .highlighted {
   --suite-button-width: 160px;
 }
 
+/* The height is the sample's exactly (--button-height, set by the script), so the row's buttons take
+   the screen's button height, not a minimum. With a sample, the vertical padding is released and the
+   label is centred in that height; with none, the button keeps the suite's own padding. */
 .suite-chrome-flow > .btn {
+  box-sizing: border-box;
   width: var(--button-width, var(--suite-button-width));
-  min-height: var(--button-height, 0);
+  /* The suite paint wins here, also on /about/ and /legal/, whose card-style .btn (above) would
+     otherwise turn the menu white. */
+  background: var(--accent);
+  border-color: transparent;
+  color: var(--color-on-accent);
+}
+
+.suite-chrome-flow-sized > .btn {
+  height: var(--button-height);
+  padding-block: 0;
 }
 
 /* A moved button is hidden while the screen it came from is hidden (see suite-chrome.js). */
