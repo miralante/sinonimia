@@ -127,7 +127,7 @@ main.is-celebrating > :not(.celebration) {
    Canonical source: apptonomia/scripts/suite/answer-round.css. The block between
    the markers is copied byte for byte into each app's shared stylesheet by
    apptonomia/scripts/suite/sync-suite-blocks.js. Never edit a copy by hand. */
-.btn-got-it {
+.got-it-button {
   margin-left: auto;
   white-space: nowrap;
 }
@@ -160,10 +160,10 @@ button.blocked {
 }
 .help-block > p { margin: 0; flex: 1; }
 
-/* The answers of a round. A right answer keeps its colour (.correcta), a wrong one is marked
+/* The answers of a round. A right answer keeps its colour (.correct), a wrong one is marked
    (.animo) and stays disabled while the hint shows. The names of each app's tokens come first,
    the suite names and a literal value come last. */
-.btn-option {
+.option-button {
   width: 100%;
   box-sizing: border-box;
   min-height: var(--button-min, var(--boton-min, 48px));
@@ -178,17 +178,17 @@ button.blocked {
   text-align: left;
   cursor: pointer;
 }
-.btn-option:hover { border-color: var(--accent, #005A9C); }
-.btn-option:focus-visible { outline: 3px solid var(--color-focus, var(--color-foco, var(--accent, #1B6CA8))); outline-offset: 3px; }
-.btn-option.correct {
+.option-button:hover { border-color: var(--accent, #005A9C); }
+.option-button:focus-visible { outline: 3px solid var(--color-focus, var(--color-foco, var(--accent, #1B6CA8))); outline-offset: 3px; }
+.option-button.correct {
   border-color: var(--color-acierto, var(--color-success, #2E7D32));
   background: var(--color-acierto-suave, var(--color-success-soft, #E6F2E6));
 }
-.btn-option.encourage {
+.option-button.encourage {
   border-color: var(--color-animo, var(--accent-2, #8A5A00));
   background: var(--color-animo-suave, var(--accent-2-soft, #F7EFDD));
 }
-.btn-option:disabled { cursor: default; }
+.option-button:disabled { cursor: default; }
 
 /* The message of a try, in the response zone. The class comes from App.feedback.success
    (right) or App.feedback.encourage (wrong), in feedback.js. */
@@ -256,7 +256,7 @@ button.blocked {
    (doc/es/diseno.md §3.3). */
 /* The carousel arrows keep the plain look: they only move through the slides.
    The start and end buttons of the activity carry the progress bar's colour. */
-.carousel-controls .btn-secondary {
+.carousel-controls .secondary-button {
   background: var(--color-superficie);
   color: var(--color-texto);
   border-color: var(--color-borde);
@@ -388,3 +388,31 @@ button.blocked {
   .recall-card, .recall-card.is-revealed { transition: none; animation: none; }
 }
 /* suite:recall-card:end */
+
+/* ---- Bloque salto: el enlace de salto, primer punto de Tab ---- */
+
+/* The skip link: the first Tab stop of every page, a child of <body> (suite-chrome.js puts it
+   there, outside the header, the flow and the footer). Hidden above the page until it has the
+   focus; then it is the suite's button, painted with the app's brand slot. */
+.suite-chrome-skip {
+  position: fixed;
+  z-index: 1000;
+  inset-block-start: 8px;
+  inset-inline-start: 8px;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--button-min);
+  padding: 6px 16px;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: var(--color-on-accent);
+  font-weight: 700;
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.suite-chrome-skip:focus {
+  transform: none;
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
