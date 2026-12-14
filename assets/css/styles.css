@@ -69,7 +69,7 @@ input:focus-visible {
 
 /* ---------- Header ---------- */
 
-.cabecera {
+.header {
   background: var(--color-primario);
   color: #fff;
   padding: 1.25rem 1.25rem 1rem;
@@ -84,11 +84,11 @@ input:focus-visible {
   flex-wrap: wrap;
 }
 
-.cabecera h1 {
+.header h1 {
   margin: 0;
   font-size: 1.9rem;
 }
-.cabecera h1 a {
+.header h1 a {
   color: #fff;
   text-decoration: none;
 }
@@ -133,8 +133,8 @@ input:focus-visible {
 }
 .a11y-barra button:hover { background: rgba(255,255,255,0.25); }
 
-.idioma-btn.activo,
-.idioma-btn[aria-pressed="true"] {
+.lang-btn.active,
+.lang-btn[aria-pressed="true"] {
   background: var(--color-acento);
   border-color: var(--color-acento);
   font-weight: bold;
@@ -163,21 +163,21 @@ main {
   margin-bottom: 1.75rem;
 }
 
-.hero-palabra,
-.hero-progreso {
+.hero-word,
+.hero-progress {
   background: var(--color-tarjeta);
   border: 1px solid var(--color-borde);
   border-radius: var(--radio);
   padding: 1.25rem 1.4rem;
 }
 
-.hero-palabra {
+.hero-word {
   background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-primario-oscuro) 100%);
   color: #fff;
   border: none;
 }
 
-.hero-etiqueta {
+.hero-tag {
   margin: 0;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -185,13 +185,13 @@ main {
   opacity: 0.9;
 }
 
-.hero-palabra-nombre {
+.hero-word-name {
   margin: 0.2rem 0 1rem;
   font-size: 2rem;
   font-weight: bold;
 }
 
-.boton-cta {
+.cta-button {
   display: inline-block;
   background: var(--color-acento);
   color: #fff;
@@ -205,34 +205,34 @@ main {
   transition: transform 0.15s ease, box-shadow 0.15s ease;
   box-shadow: 0 3px 0 rgba(0,0,0,0.2);
 }
-.boton-cta:hover {
+.cta-button:hover {
   transform: translateY(-2px);
   box-shadow: 0 5px 10px rgba(0,0,0,0.25);
 }
-.boton-cta:active {
+.cta-button:active {
   transform: translateY(1px);
   box-shadow: 0 1px 0 rgba(0,0,0,0.2);
 }
 
-.boton-secundario {
+.secondary-button {
   background: var(--color-primario);
   white-space: nowrap;
   font-size: 1rem;
 }
 
-.hero-progreso {
+.hero-progress {
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
-.hero-progreso-texto {
+.hero-progress-text {
   margin: 0 0 0.6rem;
   font-weight: bold;
   color: var(--color-primario-oscuro);
 }
 
-.barra-progreso {
+.progress-track {
   background: var(--color-fondo);
   border: 1px solid var(--color-borde);
   border-radius: 999px;
@@ -240,14 +240,14 @@ main {
   overflow: hidden;
 }
 
-.barra-progreso-relleno {
+.progress-track-fill {
   height: 100%;
   width: 0;
   background: linear-gradient(90deg, var(--color-acento), var(--color-primario));
   border-radius: 999px;
   transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
-.barra-progreso-relleno.animar-relleno {
+.progress-track-fill.animate-fill {
   animation: destello-progreso 0.6s ease;
 }
 
@@ -263,20 +263,20 @@ main {
 
 /* ---------- Search box ---------- */
 
-.buscador label {
+.search label {
   display: block;
   font-weight: bold;
   margin-bottom: 0.4rem;
   font-size: 1.1rem;
 }
 
-.buscador-fila {
+.search-line {
   display: flex;
   gap: 0.6rem;
   align-items: stretch;
 }
 
-.buscador-fila #buscar {
+.search-line #search {
   flex: 1;
   /* iOS Safari otherwise keeps the rendered <input> wide enough to fit its
      placeholder in one line, so the two buttons squeeze the field out of
@@ -285,7 +285,7 @@ main {
   min-width: 0;
 }
 
-#buscar {
+#search {
   width: 100%;
   font-size: 1.15rem;
   padding: 0.7rem 0.9rem;
@@ -295,34 +295,34 @@ main {
   color: var(--color-texto);
 }
 
-.ayuda-texto {
+.help-text {
   margin: 0.4rem 0 0;
   font-size: 0.9rem;
   color: #4a4a4a;
-.tu-frase-estrellas {
+.your-sentence-stars {
   margin: 0.5rem 0 0.8rem;
   color: var(--color-acento);
   font-weight: bold;
 }
 }
 
-.resultados-info {
+.results-info {
   margin: 0.5rem 0 0;
   font-weight: bold;
   color: var(--color-primario-oscuro);
   min-height: 1.4em;
 }
 
-.filtros {
+.filters {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.5rem;
   margin-top: 1.5rem;
 }
-.filtros-etiqueta { font-weight: bold; }
+.filters-tag { font-weight: bold; }
 
-.filtro-btn {
+.filter-btn {
   background: var(--color-tarjeta);
   border: 2px solid var(--color-borde);
   border-radius: 999px;
@@ -331,21 +331,21 @@ main {
   font-size: 1rem;
   color: var(--color-texto);
 }
-.filtro-btn.activo,
-.filtro-btn[aria-pressed="true"] {
+.filter-btn.active,
+.filter-btn[aria-pressed="true"] {
   background: var(--color-primario);
   border-color: var(--color-primario);
   color: #fff;
   font-weight: bold;
 }
 
-.alfabeto {
+.alphabet {
   display: flex;
   flex-wrap: wrap;
   gap: 0.35rem;
   margin-top: 1rem;
 }
-.alfabeto button {
+.alphabet button {
   min-width: 2.2rem;
   padding: 0.3rem;
   border: 1px solid var(--color-borde);
@@ -354,19 +354,19 @@ main {
   cursor: pointer;
   font-size: 1rem;
 }
-.alfabeto button.activo {
+.alphabet button.active {
   background: var(--color-acento);
   border-color: var(--color-acento);
   color: #fff;
 }
-.alfabeto button:disabled {
+.alphabet button:disabled {
   opacity: 0.35;
   cursor: default;
 }
 
 /* ---------- Result cards ---------- */
 
-.tarjetas {
+.cards {
   list-style: none;
   margin: 1.5rem 0 0;
   padding: 0;
@@ -375,7 +375,7 @@ main {
   gap: 1rem;
 }
 
-.tarjeta {
+.card {
   position: relative;
   background: var(--color-tarjeta);
   border: 1px solid var(--color-borde);
@@ -384,20 +384,20 @@ main {
   transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
 
-.tarjeta:hover,
-.tarjeta:focus-within {
+.card:hover,
+.card:focus-within {
   transform: translateY(-4px);
   box-shadow: 0 8px 18px rgba(10, 92, 120, 0.15);
   border-color: var(--color-primario);
 }
 
-.tarjeta a.tarjeta-enlace {
+.card a.card-link {
   text-decoration: none;
   color: inherit;
   display: block;
 }
 
-.tarjeta-imagen {
+.card-image {
   display: block;
   width: 100%;
   height: 110px;
@@ -408,11 +408,11 @@ main {
   transition: transform 0.18s ease;
 }
 
-.tarjeta:hover .tarjeta-imagen {
+.card:hover .card-image {
   transform: scale(1.06);
 }
 
-.tarjeta-aprendida {
+.card-learned {
   position: absolute;
   top: 0.6rem;
   right: 0.6rem;
@@ -428,24 +428,24 @@ main {
   font-weight: bold;
 }
 
-.tarjeta h3 {
+.card h3 {
   margin: 0 0 0.25rem;
   color: var(--color-primario-oscuro);
   font-size: 1.3rem;
 }
 
-.tarjeta .definicion-corta {
+.card .short-definition {
   margin: 0.5rem 0 0;
 }
 
-.sin-resultados {
+.no-results {
   margin-top: 2rem;
   font-size: 1.1rem;
 }
 
 /* ---------- Detail view ---------- */
 
-.detalle {
+.detail {
   margin-top: 1.5rem;
   background: var(--color-tarjeta);
   border: 1px solid var(--color-borde);
@@ -453,21 +453,21 @@ main {
   padding: 1.5rem 1.75rem 2rem;
 }
 
-.detalle .volver {
+.detail .back {
   display: inline-block;
   margin-bottom: 1rem;
   font-weight: bold;
   text-decoration: none;
 }
 
-.detalle-cabecera {
+.detail-header {
   display: flex;
   align-items: center;
   gap: 1.25rem;
   flex-wrap: wrap;
 }
 
-.detalle-imagen {
+.detail-image {
   width: 110px;
   height: 110px;
   object-fit: contain;
@@ -478,13 +478,13 @@ main {
   flex-shrink: 0;
 }
 
-.detalle h2 {
+.detail h2 {
   margin: 0;
   font-size: 2.1rem;
   color: var(--color-primario-oscuro);
 }
 
-.tema-pill {
+.topic-pill {
   display: inline-block;
   background: var(--color-fondo);
   border: 1px solid var(--color-borde);
@@ -493,18 +493,18 @@ main {
   font-size: 0.9rem;
 }
 
-.detalle .tema-pill {
+.detail .topic-pill {
   margin-top: 0.5rem;
 }
 
-.detalle-traducciones {
+.detail-translations {
   margin-top: 1.5rem;
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
 }
 
-.detalle-traduccion {
+.detail-translation {
   display: inline-block;
   background: var(--color-fondo);
   border: 1px solid var(--color-primario);
@@ -515,12 +515,12 @@ main {
   text-decoration: none;
 }
 
-.detalle-traduccion:hover,
-.detalle-traduccion:focus {
+.detail-translation:hover,
+.detail-translation:focus {
   text-decoration: underline;
 }
 
-.detalle-navegacion {
+.detail-navigation {
   margin-top: 2rem;
   padding-top: 1.5rem;
   border-top: 2px dashed var(--color-borde);
@@ -529,7 +529,7 @@ main {
   gap: 1rem;
 }
 
-.detalle-navegacion-enlace {
+.detail-navigation-link {
   flex: 1 1 0;
   max-width: 48%;
   padding: 0.6rem 1rem;
@@ -540,26 +540,26 @@ main {
   color: var(--color-primario-oscuro);
 }
 
-.detalle-navegacion-siguiente {
+.detail-navigation-next {
   text-align: right;
 }
 
-a.detalle-navegacion-enlace:hover,
-a.detalle-navegacion-enlace:focus {
+a.detail-navigation-link:hover,
+a.detail-navigation-link:focus {
   border-color: var(--color-primario);
   background: var(--color-fondo);
 }
 
-span.detalle-navegacion-enlace {
+span.detail-navigation-link {
   visibility: hidden;
 }
 
-.detalle .definicion {
+.detail .definition {
   font-size: 1.25rem;
   margin: 0 0 1.25rem;
 }
 
-.detalle h3 {
+.detail h3 {
   font-size: 1.05rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -567,7 +567,7 @@ span.detalle-navegacion-enlace {
   margin: 1.4rem 0 0.5rem;
 }
 
-.sinonimos-lista {
+.synonyms-list {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -575,46 +575,46 @@ span.detalle-navegacion-enlace {
   flex-wrap: wrap;
   gap: 0.5rem;
 }
-.sinonimos-lista li {
+.synonyms-list li {
   background: #eef3f0;
   border: 1px solid var(--color-borde);
   border-radius: 999px;
   padding: 0.3rem 0.9rem;
 }
 
-.frases {
+.sentences {
   border-left: 4px solid var(--color-primario);
   padding-left: 1rem;
   margin: 0;
 }
-.frases p {
+.sentences p {
   margin: 0.4rem 0;
   font-size: 1.15rem;
   animation: aparecer 0.5s ease both;
 }
-.frases p:nth-child(2) { animation-delay: 0.1s; }
-.frases p:nth-child(3) { animation-delay: 0.2s; }
+.sentences p:nth-child(2) { animation-delay: 0.1s; }
+.sentences p:nth-child(3) { animation-delay: 0.2s; }
 
 @keyframes aparecer {
   from { opacity: 0; transform: translateY(6px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
-.detalle-imagen {
+.detail-image {
   animation: aparecer-imagen 0.35s ease both;
 }
 @keyframes aparecer-imagen {
   from { opacity: 0; transform: scale(0.85); }
   to { opacity: 1; transform: scale(1); }
 }
-.frases .destacado {
+.sentences .highlighted {
   font-weight: bold;
   color: var(--color-primario-oscuro);
   text-decoration: underline;
   text-decoration-color: var(--color-acento);
   text-decoration-thickness: 2px;
 }
-.frases .equivale {
+.sentences .equivalent {
   font-size: 0.95rem;
   color: #4a4a4a;
   margin: 0.3rem 0 0.8rem;
@@ -622,26 +622,26 @@ span.detalle-navegacion-enlace {
 
 /* ---------- Write your own sentence ---------- */
 
-.tu-frase {
+.your-sentence {
   margin-top: 2rem;
   padding-top: 1.5rem;
   border-top: 2px dashed var(--color-borde);
 }
 
-.tu-frase-label {
+.your-sentence-label {
   display: block;
   font-weight: bold;
   margin-bottom: 0.4rem;
 }
 
-.tu-frase-fila {
+.your-sentence-line {
   display: flex;
   flex-wrap: wrap;
   gap: 0.6rem;
   align-items: flex-start;
 }
 
-.tu-frase-fila textarea {
+.your-sentence-line textarea {
   flex: 1;
   min-width: 200px;
   font: inherit;
@@ -654,22 +654,22 @@ span.detalle-navegacion-enlace {
   resize: vertical;
 }
 
-.tu-frase-aviso {
+.your-sentence-notice {
   margin-top: 0.9rem;
   font-size: 1.1rem;
 }
-.tu-frase-aviso:empty { display: none; }
-.tu-frase-aviso .tu-frase-texto {
+.your-sentence-notice:empty { display: none; }
+.your-sentence-notice .tu-frase-texto {
   color: var(--color-primario-oscuro);
   font-style: italic;
 }
-.tu-frase-aviso.aparecer-una-vez {
+.your-sentence-notice.appear-once {
   animation: aparecer 0.4s ease both;
 }
 
 /* ---------- Game ---------- */
 
-.juego-aciertos {
+.game-hits {
   display: inline-block;
   background: var(--color-fondo);
   border: 1px solid var(--color-borde);
@@ -678,20 +678,20 @@ span.detalle-navegacion-enlace {
   font-weight: bold;
   color: var(--color-primario-oscuro);
 }
-.juego-aciertos.acierto-pop {
+.game-hits.hit-pop {
   animation: acierto-pop 0.4s ease;
 }
 
 /* ---------- Game menu ---------- */
 
-.juego-menu {
+.game-menu {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 1rem;
   margin-top: 1rem;
 }
 
-.juego-menu-opcion {
+.game-menu-option {
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
@@ -703,29 +703,29 @@ span.detalle-navegacion-enlace {
   color: var(--color-texto);
   transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
-.juego-menu-opcion:hover,
-.juego-menu-opcion:focus-visible {
+.game-menu-option:hover,
+.game-menu-option:focus-visible {
   transform: translateY(-4px);
   border-color: var(--color-primario);
   box-shadow: 0 8px 18px rgba(10, 92, 120, 0.15);
 }
 
-.juego-menu-icono {
+.game-menu-icon {
   font-size: 2.2rem;
   line-height: 1;
 }
 
-.juego-menu-titulo {
+.game-menu-title {
   font-size: 1.25rem;
   font-weight: bold;
   color: var(--color-primario-oscuro);
 }
 
-.juego-menu-desc {
+.game-menu-desc {
   color: #4a4a4a;
 }
 
-.juego-pista {
+.game-hint {
   display: flex;
   align-items: center;
   gap: 1.25rem;
@@ -736,7 +736,7 @@ span.detalle-navegacion-enlace {
   margin: 1rem 0 1.5rem;
 }
 
-.juego-pista-imagen {
+.game-hint-image {
   width: 100px;
   height: 100px;
   object-fit: contain;
@@ -744,32 +744,32 @@ span.detalle-navegacion-enlace {
   animation: aparecer-imagen 0.35s ease both;
 }
 
-.juego-pista-contenido {
+.game-hint-content {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
 }
 
-.juego-pista-contenido .tema-pill {
+.game-hint-content .topic-pill {
   align-self: flex-start;
 }
 
-.juego-pista-texto {
+.game-hint-text {
   margin: 0;
   font-size: 1.3rem;
 }
 
-.juego-pista-frase {
+.game-hint-sentence {
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
 }
-.juego-pista-frase p {
+.game-hint-sentence p {
   margin: 0;
   font-size: 1.3rem;
 }
-.juego-pista-frase .hueco {
+.game-hint-sentence .gap {
   display: inline-block;
   min-width: 4.5rem;
   border-bottom: 3px solid var(--color-acento);
@@ -777,7 +777,7 @@ span.detalle-navegacion-enlace {
   font-weight: bold;
   letter-spacing: 2px;
 }
-.juego-pista-frase .destacado {
+.game-hint-sentence .highlighted {
   font-weight: bold;
   color: var(--color-primario-oscuro);
   text-decoration: underline;
@@ -785,14 +785,14 @@ span.detalle-navegacion-enlace {
   text-decoration-thickness: 2px;
 }
 
-.juego-opciones {
+.game-options {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 0.75rem;
   margin-bottom: 1rem;
 }
 
-.juego-opcion {
+.game-option {
   font-size: 1.1rem;
   padding: 0.75rem 1rem;
   border: 2px solid var(--color-borde);
@@ -802,21 +802,21 @@ span.detalle-navegacion-enlace {
   cursor: pointer;
   transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
 }
-.juego-opcion:hover:not(:disabled) {
+.game-option:hover:not(:disabled) {
   border-color: var(--color-primario);
   transform: translateY(-2px);
 }
-.juego-opcion:disabled {
+.game-option:disabled {
   cursor: default;
 }
-.juego-opcion.correcta {
+.game-option.correct {
   background: #dff3e6;
   border-color: #2f9e57;
   color: #1d6b39;
   font-weight: bold;
   animation: acierto-pop 0.35s ease both;
 }
-.juego-opcion.incorrecta {
+.game-option.incorrect {
   background: #fbe4e4;
   border-color: #c94b4b;
   color: #9a2f2f;
@@ -834,26 +834,26 @@ span.detalle-navegacion-enlace {
   75% { transform: translateX(4px); }
 }
 
-.juego-mensaje {
+.game-message {
   min-height: 1.6em;
   font-weight: bold;
   font-size: 1.15rem;
 }
-.juego-mensaje-correcto { color: #1d6b39; }
-.juego-mensaje-incorrecto { color: #9a2f2f; }
+.game-message-correct { color: #1d6b39; }
+.game-message-incorrect { color: #9a2f2f; }
 
 /* ---------- Footer ---------- */
 
-.pie {
+.footer {
   margin-top: 2.5rem;
 }
 
-.pie-mensaje {
+.footer-message {
   background: var(--color-primario);
   color: #fff;
 }
 
-.pie-mensaje p {
+.footer-message p {
   max-width: 900px;
   margin: 0 auto;
   padding: 1.75rem 1.25rem;
@@ -861,7 +861,7 @@ span.detalle-navegacion-enlace {
   font-weight: bold;
 }
 
-.pie-creditos {
+.footer-credits {
   max-width: 900px;
   margin: 0 auto;
   padding: 0.75rem 1.25rem 1.5rem;
@@ -869,11 +869,11 @@ span.detalle-navegacion-enlace {
   font-size: 0.65rem;
 }
 
-.pie-creditos a {
+.footer-credits a {
   color: #9a9a9a;
 }
 
-.pie-proyectos {
+.footer-projects {
   max-width: 900px;
   margin: 0 auto;
   padding: 0 1.25rem 1.5rem;
@@ -881,30 +881,30 @@ span.detalle-navegacion-enlace {
   font-size: 0.65rem;
 }
 
-.pie-proyectos a {
+.footer-projects a {
   color: #9a9a9a;
 }
 
-body.alto-contraste .pie-mensaje {
+body.high-contrast .footer-message {
   background: #000;
   border-top: 3px solid #fff;
 }
-body.alto-contraste .pie-creditos {
+body.high-contrast .footer-credits {
   color: #d0d0d0;
 }
-body.alto-contraste .pie-creditos a {
+body.high-contrast .footer-credits a {
   color: #ffff00;
 }
-body.alto-contraste .pie-proyectos {
+body.high-contrast .footer-projects {
   color: #d0d0d0;
 }
-body.alto-contraste .pie-proyectos a {
+body.high-contrast .footer-projects a {
   color: #ffff00;
 }
 
 /* ---------- High contrast ---------- */
 
-body.alto-contraste {
+body.high-contrast {
   --color-fondo: #000000;
   --color-texto: #ffffff;
   --color-primario: #000000;
@@ -914,81 +914,81 @@ body.alto-contraste {
   --color-acento: #ffff00;
   --color-foco: #00e5ff;
 }
-body.alto-contraste .cabecera {
+body.high-contrast .header {
   border-bottom: 3px solid #ffffff;
 }
-body.alto-contraste a { color: #ffff00; }
-body.alto-contraste .a11y-barra button {
+body.high-contrast a { color: #ffff00; }
+body.high-contrast .a11y-barra button {
   background: #000;
   border-color: #fff;
 }
-body.alto-contraste .idioma-btn.activo,
-body.alto-contraste .idioma-btn[aria-pressed="true"] {
+body.high-contrast .lang-btn.active,
+body.high-contrast .lang-btn[aria-pressed="true"] {
   background: #ffff00;
   color: #000;
   border-color: #ffff00;
 }
-body.alto-contraste .filtro-btn.activo,
-body.alto-contraste .filtro-btn[aria-pressed="true"] {
+body.high-contrast .filter-btn.active,
+body.high-contrast .filter-btn[aria-pressed="true"] {
   background: #ffff00;
   color: #000;
   border-color: #ffff00;
 }
-body.alto-contraste .tarjeta,
-body.alto-contraste .detalle {
+body.high-contrast .card,
+body.high-contrast .detail {
   border-width: 2px;
 }
-body.alto-contraste .sinonimos-lista li {
+body.high-contrast .synonyms-list li {
   background: #000;
   color: #fff;
 }
-body.alto-contraste .frases .destacado {
+body.high-contrast .sentences .highlighted {
   color: #ffff00;
 }
-body.alto-contraste .hero-palabra {
+body.high-contrast .hero-word {
   background: #000;
   border: 2px solid #ffff00;
 }
-body.alto-contraste .hero-progreso {
+body.high-contrast .hero-progress {
   border-width: 2px;
 }
-body.alto-contraste .boton-cta {
+body.high-contrast .cta-button {
   background: #ffff00;
   color: #000;
   box-shadow: none;
 }
-body.alto-contraste .barra-progreso-relleno {
+body.high-contrast .progress-track-fill {
   background: #ffff00;
 }
-body.alto-contraste .tarjeta-aprendida {
+body.high-contrast .card-learned {
   background: #ffff00;
   color: #000;
 }
-body.alto-contraste .juego-opcion.correcta {
+body.high-contrast .game-option.correct {
   background: #000;
   border-color: #ffff00;
   color: #ffff00;
 }
-body.alto-contraste .juego-opcion.incorrecta {
+body.high-contrast .game-option.incorrect {
   background: #000;
   border-color: #fff;
   color: #fff;
 }
-body.alto-contraste .juego-mensaje-correcto,
-body.alto-contraste .juego-mensaje-incorrecto,
-body.alto-contraste .juego-aciertos,
-body.alto-contraste .tu-frase-aviso .tu-frase-texto {
+body.high-contrast .game-message-correct,
+body.high-contrast .game-message-incorrect,
+body.high-contrast .game-hits,
+body.high-contrast .your-sentence-notice .tu-frase-texto {
   color: #ffff00;
 }
-body.alto-contraste .juego-menu-opcion {
+body.high-contrast .game-menu-option {
   border-width: 2px;
 }
-body.alto-contraste .juego-menu-opcion:hover,
-body.alto-contraste .juego-menu-opcion:focus-visible {
+body.high-contrast .game-menu-option:hover,
+body.high-contrast .game-menu-option:focus-visible {
   border-color: #ffff00;
 }
-body.alto-contraste .juego-pista-frase .hueco,
-body.alto-contraste .juego-pista-frase .destacado {
+body.high-contrast .game-hint-sentence .gap,
+body.high-contrast .game-hint-sentence .highlighted {
   color: #ffff00;
   border-color: #ffff00;
   text-decoration-color: #ffff00;
@@ -1000,18 +1000,18 @@ body.alto-contraste .juego-pista-frase .destacado {
   /* Stack the search input above the two buttons so the field is always
      visible on phones (was being squeezed out at 375px by the buttons'
      intrinsic width). */
-  .buscador-fila {
+  .search-line {
     flex-wrap: wrap;
   }
-  .buscador-fila #buscar {
+  .search-line #search {
     flex-basis: 100%;
   }
 }
 
 @media (max-width: 480px) {
-  .cabecera h1 { font-size: 1.5rem; }
-  .detalle h2 { font-size: 1.7rem; }
-  .detalle { padding: 1.1rem 1.1rem 1.5rem; }
+  .header h1 { font-size: 1.5rem; }
+  .detail h2 { font-size: 1.7rem; }
+  .detail { padding: 1.1rem 1.1rem 1.5rem; }
 }
 
 /* ==========================================================================
@@ -1030,8 +1030,8 @@ body.alto-contraste .juego-pista-frase .destacado {
  * Layout is the same on both /about/ pages (hero header with language
  * picker + sections in cards + footer with back-to-dict buttons);
  * privacidad only differs in narrower max-width and a few list-style
- * tweaks. Single .envoltorio + shared .cabecera / .btn / .idioma-btn
- * / .pie-about / .pie-nota / .pie-nota rules cover both.
+ * tweaks. Single .wrapper + shared .header / .btn / .lang-btn
+ * / .footer-about / .footer-note / .footer-note rules cover both.
  * ========================================================================== */
 
 .page-about,
@@ -1072,12 +1072,12 @@ body.alto-contraste .juego-pista-frase .destacado {
 .page-config html,
 .page-404 html { scroll-behavior: smooth; }
 
-.page-about .envoltorio { max-width: 900px; }
-.page-legal .envoltorio { max-width: 760px; }
-.page-config .envoltorio { max-width: 760px; }
-.page-about .envoltorio,
-.page-legal .envoltorio,
-.page-config .envoltorio { margin: 0 auto; padding: 0 1.25rem 4rem; }
+.page-about .wrapper { max-width: 900px; }
+.page-legal .wrapper { max-width: 760px; }
+.page-config .wrapper { max-width: 760px; }
+.page-about .wrapper,
+.page-legal .wrapper,
+.page-config .wrapper { margin: 0 auto; padding: 0 1.25rem 4rem; }
 
 /* --- 404.html: the "page not found" landing (see also 404.html). --- */
 .page-404 .error-404 {
@@ -1086,7 +1086,7 @@ body.alto-contraste .juego-pista-frase .destacado {
   padding: 2rem 1.25rem 3rem;
   text-align: center;
 }
-.page-404 .error-404-codigo {
+.page-404 .error-404-code {
   font-size: 5rem;
   font-weight: 700;
   line-height: 1;
@@ -1094,7 +1094,7 @@ body.alto-contraste .juego-pista-frase .destacado {
   color: var(--color-primario);
   letter-spacing: 0.02em;
 }
-.page-404 .error-404-encabezado {
+.page-404 .error-404-heading {
   font-size: 1.6rem;
   margin: 0 0 0.75rem;
   color: var(--color-texto);
@@ -1104,7 +1104,7 @@ body.alto-contraste .juego-pista-frase .destacado {
   max-width: 32rem;
   color: var(--color-texto);
 }
-.page-404 .error-404-sugerencia {
+.page-404 .error-404-suggestion {
   margin: 0 0 1.25rem;
   font-weight: 600;
   color: var(--color-primario-oscuro);
@@ -1115,33 +1115,33 @@ body.alto-contraste .juego-pista-frase .destacado {
   gap: 0.75rem;
   justify-content: center;
 }
-.page-404 .error-404-acciones .boton-cta { min-width: 12rem; }
+.page-404 .error-404-acciones .cta-button { min-width: 12rem; }
 @media (max-width: 480px) {
-  .page-404 .error-404-codigo { font-size: 3.75rem; }
-  .page-404 .error-404-encabezado { font-size: 1.35rem; }
-  .page-404 .error-404-acciones .boton-cta { width: 100%; }
+  .page-404 .error-404-code { font-size: 3.75rem; }
+  .page-404 .error-404-heading { font-size: 1.35rem; }
+  .page-404 .error-404-acciones .cta-button { width: 100%; }
 }
 
-.page-about header.cabecera,
-.page-legal header.cabecera,
-.page-config header.cabecera {
+.page-about header.header,
+.page-legal header.header,
+.page-config header.header {
   background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-primario-oscuro) 100%);
   color: #fff;
   text-align: center;
 }
-.page-about header.cabecera { padding: 2.5rem 1.25rem 2rem; }
-.page-legal header.cabecera { padding: 2rem 1.25rem 1.75rem; }
-.page-config header.cabecera { padding: 2rem 1.25rem 1.75rem; }
-.page-about header.cabecera .envoltorio,
-.page-legal header.cabecera .envoltorio,
-.page-config header.cabecera .envoltorio { padding: 0 1.25rem; }
+.page-about header.header { padding: 2.5rem 1.25rem 2rem; }
+.page-legal header.header { padding: 2rem 1.25rem 1.75rem; }
+.page-config header.header { padding: 2rem 1.25rem 1.75rem; }
+.page-about header.header .wrapper,
+.page-legal header.header .wrapper,
+.page-config header.header .wrapper { padding: 0 1.25rem; }
 
 .page-about .idioma-selector { margin-bottom: 1.5rem; }
 .page-legal .idioma-selector { margin-bottom: 1.25rem; }
 .page-config .idioma-selector { margin-bottom: 1.25rem; }
-.page-about .idioma-btn,
-.page-legal .idioma-btn,
-.page-config .idioma-btn {
+.page-about .lang-btn,
+.page-legal .lang-btn,
+.page-config .lang-btn {
   font: inherit;
   font-weight: 700;
   padding: 0.4rem 0.9rem;
@@ -1151,17 +1151,17 @@ body.alto-contraste .juego-pista-frase .destacado {
   color: #fff;
   cursor: pointer;
 }
-.page-about .idioma-btn[aria-pressed="true"],
-.page-legal .idioma-btn[aria-pressed="true"],
-.page-config .idioma-btn[aria-pressed="true"] {
+.page-about .lang-btn[aria-pressed="true"],
+.page-legal .lang-btn[aria-pressed="true"],
+.page-config .lang-btn[aria-pressed="true"] {
   background: #fff;
   color: var(--color-primario-oscuro);
   border-color: #fff;
 }
-.page-about .idioma-btn + .idioma-btn,
-.page-legal .idioma-btn + .idioma-btn,
-.page-config .idioma-btn + .idioma-btn { margin-left: 0.5rem; }
-.page-about .aviso-ruta {
+.page-about .lang-btn + .lang-btn,
+.page-legal .lang-btn + .lang-btn,
+.page-config .lang-btn + .lang-btn { margin-left: 0.5rem; }
+.page-about .route-notice {
   display: inline-block;
   background: rgba(255, 255, 255, 0.12);
   border: 1px solid rgba(255, 255, 255, 0.35);
@@ -1174,43 +1174,43 @@ body.alto-contraste .juego-pista-frase .destacado {
 .page-about .logo-about { font-size: 3rem; line-height: 1; margin-bottom: 0.25rem; }
 .page-legal .logo-about { font-size: 2.5rem; line-height: 1; margin-bottom: 0.25rem; }
 .page-config .logo-about { font-size: 2.5rem; line-height: 1; margin-bottom: 0.25rem; }
-.page-about header.cabecera h1 { margin: 0 0 0.25rem; font-size: 2.2rem; }
-.page-legal header.cabecera h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
-.page-config header.cabecera h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
-.page-about header.cabecera h1 span,
-.page-legal header.cabecera h1 span,
-.page-config header.cabecera h1 span { color: #ffd7a8; }
-.page-about .lema { margin: 0 0 1rem; font-size: 1.1rem; opacity: 0.92; }
-.page-legal .lema { margin: 0; font-size: 1rem; opacity: 0.92; }
-.page-config .lema { margin: 0; font-size: 1rem; opacity: 0.92; }
-.page-about .entradilla { max-width: 40rem; margin: 0 auto 1.75rem; font-size: 1.05rem; }
+.page-about header.header h1 { margin: 0 0 0.25rem; font-size: 2.2rem; }
+.page-legal header.header h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
+.page-config header.header h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
+.page-about header.header h1 span,
+.page-legal header.header h1 span,
+.page-config header.header h1 span { color: #ffd7a8; }
+.page-about .motto { margin: 0 0 1rem; font-size: 1.1rem; opacity: 0.92; }
+.page-legal .motto { margin: 0; font-size: 1rem; opacity: 0.92; }
+.page-config .motto { margin: 0; font-size: 1rem; opacity: 0.92; }
+.page-about .lead { max-width: 40rem; margin: 0 auto 1.75rem; font-size: 1.05rem; }
 
-.page-about nav.indice,
-.page-legal nav.indice,
-.page-config nav.indice {
+.page-about nav.index,
+.page-legal nav.index,
+.page-config nav.index {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.5rem 1.25rem;
   font-size: 0.95rem;
 }
-.page-about nav.indice { margin-top: 0; }
-.page-legal nav.indice { margin-top: 1.25rem; }
-.page-config nav.indice { margin-top: 1.25rem; }
-.page-about nav.indice a,
-.page-legal nav.indice a,
-.page-config nav.indice a {
+.page-about nav.index { margin-top: 0; }
+.page-legal nav.index { margin-top: 1.25rem; }
+.page-config nav.index { margin-top: 1.25rem; }
+.page-about nav.index a,
+.page-legal nav.index a,
+.page-config nav.index a {
   color: #fff;
   text-decoration: none;
   border-bottom: 2px solid rgba(255, 255, 255, 0.4);
   padding-bottom: 2px;
 }
-.page-about nav.indice a:hover,
-.page-about nav.indice a:focus-visible,
-.page-legal nav.indice a:hover,
-.page-legal nav.indice a:focus-visible,
-.page-config nav.indice a:hover,
-.page-config nav.indice a:focus-visible { border-color: #ffd7a8; }
+.page-about nav.index a:hover,
+.page-about nav.index a:focus-visible,
+.page-legal nav.index a:hover,
+.page-legal nav.index a:focus-visible,
+.page-config nav.index a:hover,
+.page-config nav.index a:focus-visible { border-color: #ffd7a8; }
 
 .page-about main section,
 .page-legal main section,
@@ -1261,7 +1261,7 @@ body.alto-contraste .juego-pista-frase .destacado {
   gap: 1rem;
   margin-top: 1.25rem;
 }
-.page-about .principio,
+.page-about .principle,
 .page-about .area {
   background: var(--color-fondo);
   border: 1px solid var(--color-borde);
@@ -1269,14 +1269,14 @@ body.alto-contraste .juego-pista-frase .destacado {
   border-radius: 10px;
   padding: 1rem 1.1rem;
 }
-.page-about .principio h3,
+.page-about .principle h3,
 .page-about .area h3 {
   font-size: 1.05rem;
   color: var(--color-primario-oscuro);
 }
-.page-about .principio p,
+.page-about .principle p,
 .page-about .area p { margin-bottom: 0; font-size: 0.95rem; }
-.page-about .area-cifra {
+.page-about .area-figure {
   font-weight: 700;
   color: var(--acento, var(--color-acento));
   margin-top: 0.4rem !important;
@@ -1298,7 +1298,7 @@ body.alto-contraste .juego-pista-frase .destacado {
 .page-about .cifra span { font-size: 0.9rem; }
 .page-about .lista-colaborar li { margin-bottom: 0.75rem; }
 
-.page-legal .resumen {
+.page-legal .summary {
   background: #fdf6e7;
   border: 1px solid #e8d8a8;
   border-left: 5px solid var(--color-acento);
@@ -1307,26 +1307,26 @@ body.alto-contraste .juego-pista-frase .destacado {
   margin-top: 1rem;
   font-size: 1.05rem;
 }
-.page-legal .lista-datos {
+.page-legal .data-list {
   display: grid;
   grid-template-columns: 1fr;
   gap: 0.75rem;
   margin-top: 1rem;
 }
-.page-legal .dato {
+.page-legal .fact {
   background: var(--color-fondo);
   border: 1px solid var(--color-borde);
   border-radius: 10px;
   padding: 0.85rem 1rem;
 }
-.page-legal .dato strong { color: var(--color-primario-oscuro); }
+.page-legal .fact strong { color: var(--color-primario-oscuro); }
 
 /* The wrapper of the shared footer. It is a <div>, not a <footer>: the page's
    only <footer> is the shared mount (js/suite-chrome.js). The rule names the
    class, not the element, so the wrapper can be any tag. */
-.page-about .pie-about,
-.page-legal .pie-about,
-.page-config .pie-about {
+.page-about .footer-about,
+.page-legal .footer-about,
+.page-config .footer-about {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -1336,9 +1336,9 @@ body.alto-contraste .juego-pista-frase .destacado {
 .page-about .btn,
 .page-legal .btn,
 .page-config .btn,
-.page-about .boton-cta,
-.page-legal .boton-cta,
-.page-config .boton-cta {
+.page-about .cta-button,
+.page-legal .cta-button,
+.page-config .cta-button {
   display: inline-block;
   font: inherit;
   font-weight: 700;
@@ -1355,9 +1355,9 @@ body.alto-contraste .juego-pista-frase .destacado {
 .page-legal .btn:focus-visible,
 .page-config .btn:hover,
 .page-config .btn:focus-visible { background: var(--color-primario); color: #fff; }
-.page-about .pie-nota,
-.page-legal .pie-nota,
-.page-config .pie-nota {
+.page-about .footer-note,
+.page-legal .footer-note,
+.page-config .footer-note {
   text-align: center;
   font-size: 0.85rem;
   color: #666;
@@ -1391,7 +1391,7 @@ body.alto-contraste .juego-pista-frase .destacado {
  * not in CSS.
  */
 .page-config main section { padding: 1.5rem 1.5rem 1.75rem; }
-.page-config .lista-datos {
+.page-config .data-list {
   list-style: none;
   padding: 0;
   margin: 1rem 0 0;
@@ -1399,7 +1399,7 @@ body.alto-contraste .juego-pista-frase .destacado {
   grid-template-columns: 1fr;
   gap: 0.75rem;
 }
-.page-config .lista-datos li {
+.page-config .data-list li {
   background: var(--color-fondo);
   border: 1px solid var(--color-borde);
   border-radius: 10px;
@@ -1407,15 +1407,15 @@ body.alto-contraste .juego-pista-frase .destacado {
   font-size: 1rem;
   line-height: 1.5;
 }
-.page-config .lista-datos li strong { color: var(--color-primario-oscuro); display: block; margin-bottom: 0.25rem; }
-.page-config .lista-datos li code {
+.page-config .data-list li strong { color: var(--color-primario-oscuro); display: block; margin-bottom: 0.25rem; }
+.page-config .data-list li code {
   display: block;
   margin-top: 0.4rem;
   font-size: 0.85rem;
   color: #555;
   word-break: break-all;
 }
-.page-config .nota {
+.page-config .note {
   margin-top: 1rem;
   padding: 0.75rem 1rem;
   background: #fdf6e7;
@@ -1430,7 +1430,7 @@ body.alto-contraste .juego-pista-frase .destacado {
   gap: 0.75rem;
   margin-top: 1rem;
 }
-.page-config .boton-peligro {
+.page-config .danger-button {
   display: inline-block;
   font: inherit;
   font-weight: 700;
@@ -1442,12 +1442,12 @@ body.alto-contraste .juego-pista-frase .destacado {
   background: var(--color-peligro);
   cursor: pointer;
 }
-.page-config .boton-peligro:hover,
-.page-config .boton-peligro:focus-visible {
+.page-config .danger-button:hover,
+.page-config .danger-button:focus-visible {
   background: #7f1d1d;
   border-color: #7f1d1d;
 }
-.page-config .boton-secundario {
+.page-config .secondary-button {
   display: inline-block;
   font: inherit;
   font-weight: 700;
@@ -1459,12 +1459,12 @@ body.alto-contraste .juego-pista-frase .destacado {
   background: var(--color-tarjeta);
   cursor: pointer;
 }
-.page-config .boton-secundario:hover,
-.page-config .boton-secundario:focus-visible {
+.page-config .secondary-button:hover,
+.page-config .secondary-button:focus-visible {
   border-color: var(--color-primario-oscuro);
   color: var(--color-primario-oscuro);
 }
-.page-config .aviso {
+.page-config .notice {
   margin-top: 1rem;
   padding: 0.75rem 1rem;
   background: #fef2f2;
@@ -1473,7 +1473,7 @@ body.alto-contraste .juego-pista-frase .destacado {
   border-radius: 10px;
   font-size: 0.95rem;
 }
-.page-config .confirmado {
+.page-config .confirmed {
   margin-top: 1rem;
   padding: 0.75rem 1rem;
   background: #ecfdf5;
@@ -1489,29 +1489,29 @@ body.alto-contraste .juego-pista-frase .destacado {
 .page-404 { text-align: center; }
 .page-404 .error-404 { padding: 4rem 1rem; }
 .page-404 .error-404 h1 { font-size: 5rem; margin: 0; }
-.page-404 .error-404 .boton-cta { margin-top: 1rem; }
+.page-404 .error-404 .cta-button { margin-top: 1rem; }
 
 @media print {
-  .page-about header.cabecera,
-  .page-about header.cabecera,
-  .page-legal header.cabecera,
-  .page-config header.cabecera { background: none; color: var(--color-texto); }
-  .page-about header.cabecera h1 span,
-  .page-about header.cabecera h1 span,
-  .page-legal header.cabecera h1 span,
-  .page-config header.cabecera h1 span { color: var(--color-acento); }
+  .page-about header.header,
+  .page-about header.header,
+  .page-legal header.header,
+  .page-config header.header { background: none; color: var(--color-texto); }
+  .page-about header.header h1 span,
+  .page-about header.header h1 span,
+  .page-legal header.header h1 span,
+  .page-config header.header h1 span { color: var(--color-acento); }
   .page-about .idioma-selector,
   .page-about .idioma-selector,
   .page-legal .idioma-selector,
   .page-config .idioma-selector,
-  .page-about .aviso-ruta,
-  .page-about nav.indice,
-  .page-config nav.indice,
-  .page-legal nav.indice,
-  .page-about .pie-about,
-  .page-about .pie-about,
-  .page-legal .pie-about,
-  .page-config .pie-about { display: none; }
+  .page-about .route-notice,
+  .page-about nav.index,
+  .page-config nav.index,
+  .page-legal nav.index,
+  .page-about .footer-about,
+  .page-about .footer-about,
+  .page-legal .footer-about,
+  .page-config .footer-about { display: none; }
   .page-about main section,
   .page-about main section,
   .page-legal main section,
@@ -1523,9 +1523,9 @@ body.alto-contraste .juego-pista-frase .destacado {
    ya es de una columna en mobile, así que aquí sobre todo engordamos
    tipografía y damos más padding a las tarjetas del diccionario. */
 @media (min-width: 641px) and (max-width: 1023px) {
-  .cabecera h1 { font-size: 1.85rem; }
-  .detalle { padding: 1.5rem 1.75rem 2rem; }
-  .detalle h2 { font-size: 2rem; }
+  .header h1 { font-size: 1.85rem; }
+  .detail { padding: 1.5rem 1.75rem 2rem; }
+  .detail h2 { font-size: 2rem; }
 }
 
 /* ---------- Responsive: escritorio ancho (>=1024px) ----------
@@ -1536,23 +1536,23 @@ body.alto-contraste .juego-pista-frase .destacado {
    espacio horizontal sobrante (pictograma a la izquierda, ficha a la
    derecha). En tablets y mobile sigue apilado. */
 @media (min-width: 1024px) {
-  .cabecera h1 { font-size: 2.25rem; }
-  .cabecera .eslogan { font-size: 1.1rem; }
-  .detalle { padding: 2rem 2.5rem 2.5rem; }
-  .detalle h2 { font-size: 2.4rem; }
-  .detalle .definicion { font-size: 1.15rem; }
-  .detalle .ejemplo { font-size: 1.1rem; }
+  .header h1 { font-size: 2.25rem; }
+  .header .slogan { font-size: 1.1rem; }
+  .detail { padding: 2rem 2.5rem 2.5rem; }
+  .detail h2 { font-size: 2.4rem; }
+  .detail .definition { font-size: 1.15rem; }
+  .detail .example { font-size: 1.1rem; }
   /* Dos columnas en el detalle (pictograma | ficha), 1fr y 2fr para que
      la ficha tenga más sitio que la imagen. Solo cuando hay imagen
-     presente (.detalle-imagen que es la clase del <img> inyectada por
+     presente (.detail-image que es la clase del <img> inyectada por
      app.js al renderizar una entrada con pictograma). */
-  .detalle .detalle-cabecera {
+  .detail .detail-header {
     display: grid;
     grid-template-columns: minmax(160px, 240px) 2fr;
     gap: 2rem;
     align-items: start;
   }
-  .detalle .detalle-cabecera .detalle-imagen { margin: 0; }
+  .detail .detail-header .detail-image { margin: 0; }
 }
 
 
@@ -1994,3 +1994,123 @@ body.alto-contraste .juego-pista-frase .destacado {
 /* The skip link's geometry and colour live in the shared template (suite-base.css), since it
    sits outside the header. suite-chrome.js only creates it. */
 /* suite:suite-chrome:end */
+
+/* Ported from the suite stylesheet: the hero counters and the achievements page. */
+
+/* Two independent counters (words discovered, words in the dictionary).
+   Deliberately not shown as a fraction or percentage of each other. */
+.hero-stat {
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.hero-stat-number {
+  font-weight: bold;
+  font-size: 1.4rem;
+  color: var(--color-primario-oscuro);
+}
+
+.hero-stat-number.animate-number {
+  animation: destello-progreso 0.6s ease;
+}
+
+.hero-stat-tag {
+  color: var(--color-text-soft, inherit);
+}
+
+/* about-app/index.html — the achievements of this browser. Its own wrapper, its
+   motto and the grid of badges; the rest comes from the shared header and footer. */
+.page-about-app .wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+/* The motto of the achievements page is a whole sentence: it goes under the header's
+   row, on its own line, the way the old page had it. The app writes the words. */
+.page-about-app .motto {
+  margin: 0.25rem 0 0;
+  font-size: 1rem;
+  color: var(--color-text-soft);
+}
+.page-about-app .footer-about-app {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem 2rem;
+}
+.page-about-app .achievements-count {
+  font-weight: 700;
+  color: var(--color-primario-oscuro);
+  margin: 0.75rem 0 0;
+}
+.page-about-app main ul.achievements-grid {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr));
+  gap: 0.75rem;
+}
+.page-about-app main li.achievement-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 1rem 0.75rem;
+  border-radius: 12px;
+  border: 2px solid var(--color-border);
+  background: var(--color-bg);
+}
+.page-about-app .achievement-badge.unlocked {
+  border-color: var(--color-acento);
+  background: #fff7ed;
+}
+.page-about-app .achievement-badge.locked .achievement-badge-icon { filter: grayscale(1); opacity: 0.5; }
+.page-about-app .achievement-badge-icon { font-size: 2rem; }
+.page-about-app .achievement-badge-name { font-weight: 700; color: var(--color-text); }
+.page-about-app .achievement-badge-desc { font-size: 0.95rem; color: #444; line-height: 1.35; }
+.page-about-app .achievement-badge-status { font-size: 0.9rem; font-weight: 700; color: #555; }
+.page-about-app .achievement-badge.unlocked .achievement-badge-status { color: #8a3c00; }
+
+/* The home has the dark teal band: its tagline and subtitle take the band's white ink.
+   Scoped to the home (data-suite-kind="home"), because the inner pages have a light header. */
+body[data-suite-kind="home"] .suite-chrome-header {
+  --suite-tagline-color: var(--cabecera-texto, #fff);
+  --suite-subtitle-color: var(--cabecera-texto, #fff);
+}
+
+/* Ported from the suite stylesheet: the no-results tips and the show-more line. */
+.no-results-links li {
+  max-width: 100%;
+}
+
+.no-results-tips li + li {
+  margin-top: 0.4rem;
+}
+
+.no-results-links a {
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal;   /* .secondary-button is nowrap; these labels must wrap */
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.show-more-line [hidden] { display: none; }
+
+/* Ported from the suite stylesheet: the picked answer of the game and the sentence-form text. */
+.your-sentence-notice .your-sentence-text {
+  color: var(--color-primario-oscuro);
+  font-style: italic;
+}
+
+/* Game 3 (match): the word picked, waiting for its meaning. The outline is a shape, not only a colour. */
+.game-option.selected {
+  outline: 3px solid #1B6CA8;
+  outline-offset: 2px;
+}
