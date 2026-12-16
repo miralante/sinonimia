@@ -1,0 +1,1402 @@
+{
+  "emergencia": {
+    "definition": "Peligro que exige ayuda inmediata.",
+    "synonyms": [
+      "urgencia"
+    ],
+    "example": {
+      "word": "emergencia",
+      "text": "Hubo una emergencia en el edificio."
+    },
+    "exampleSynonym": {
+      "word": "urgencia",
+      "text": "Hubo una urgencia en el edificio."
+    }
+  },
+  "juicio-en-rebeldia": {
+    "definition": "Juicio que sigue sin presentarse la persona acusada.",
+    "synonyms": [
+      "juicio sin la persona acusada"
+    ],
+    "example": {
+      "word": "juicio en rebeldía",
+      "text": "El juicio en rebeldía siguió adelante."
+    },
+    "exampleSynonym": {
+      "word": "juicio sin la persona acusada",
+      "text": "El juicio sin la persona acusada siguió adelante."
+    }
+  },
+  "perfil-de-invitado": {
+    "definition": "Cuenta temporal para usar un dispositivo sin entrar en la cuenta personal.",
+    "synonyms": [
+      "modo invitado"
+    ],
+    "example": {
+      "word": "perfil de invitado",
+      "text": "Abrió el perfil de invitado."
+    },
+    "exampleSynonym": {
+      "word": "modo invitado",
+      "text": "Abrió el modo invitado."
+    }
+  },
+  "incineracion": {
+    "definition": "Quemar algo hasta convertirlo en cenizas.",
+    "synonyms": [
+      "quema"
+    ],
+    "example": {
+      "word": "incineración",
+      "text": "La incineración terminó por la tarde."
+    },
+    "exampleSynonym": {
+      "word": "quema",
+      "text": "La quema terminó por la tarde."
+    }
+  },
+  "incapacidad": {
+    "definition": "Falta de medios o habilidad para hacer algo.",
+    "synonyms": [
+      "limitación"
+    ],
+    "example": {
+      "word": "incapacidad",
+      "text": "Reconoció su incapacidad para terminar la tarea."
+    },
+    "exampleSynonym": {
+      "word": "limitación",
+      "text": "Reconoció su limitación para terminar la tarea."
+    }
+  },
+  "exhumacion": {
+    "definition": "Sacar de una tumba un cuerpo o sus restos.",
+    "synonyms": [
+      "desenterramiento"
+    ],
+    "example": {
+      "word": "exhumación",
+      "text": "La exhumación requirió permiso."
+    },
+    "exampleSynonym": {
+      "word": "desenterramiento",
+      "text": "El desenterramiento requirió permiso."
+    }
+  },
+  "ultraderecha": {
+    "definition": "Grupos políticos de la derecha más radical.",
+    "synonyms": [
+      "extrema derecha"
+    ],
+    "example": {
+      "word": "ultraderecha",
+      "text": "La ultraderecha presentó su propuesta."
+    },
+    "exampleSynonym": {
+      "word": "extrema derecha",
+      "text": "La extrema derecha presentó su propuesta."
+    }
+  },
+  "ultraizquierda": {
+    "definition": "Grupos políticos de la izquierda más radical.",
+    "synonyms": [
+      "extrema izquierda"
+    ],
+    "example": {
+      "word": "ultraizquierda",
+      "text": "La ultraizquierda presentó su propuesta."
+    },
+    "exampleSynonym": {
+      "word": "extrema izquierda",
+      "text": "La extrema izquierda presentó su propuesta."
+    }
+  },
+  "incautacion": {
+    "definition": "Retirada de bienes por una autoridad debido a una infracción.",
+    "synonyms": [
+      "retención legal"
+    ],
+    "example": {
+      "word": "incautación",
+      "text": "La incautación quedó registrada."
+    },
+    "exampleSynonym": {
+      "word": "retención legal",
+      "text": "La retención legal quedó registrada."
+    }
+  },
+  "independencia": {
+    "definition": "Poder actuar sin depender de otras personas.",
+    "synonyms": [
+      "autonomía"
+    ],
+    "example": {
+      "word": "independencia",
+      "text": "Valoraba su independencia."
+    },
+    "exampleSynonym": {
+      "word": "autonomía",
+      "text": "Valoraba su autonomía."
+    }
+  },
+  "provision": {
+    "definition": "Productos guardados para usarlos después.",
+    "synonyms": [
+      "reserva"
+    ],
+    "example": {
+      "word": "provisión",
+      "text": "La provisión de agua duró días."
+    },
+    "exampleSynonym": {
+      "word": "reserva",
+      "text": "La reserva de agua duró días."
+    }
+  },
+  "laboriosidad": {
+    "definition": "Trabajar con esfuerzo y constancia.",
+    "synonyms": [
+      "dedicación"
+    ],
+    "example": {
+      "word": "laboriosidad",
+      "text": "Su laboriosidad agradó al equipo."
+    },
+    "exampleSynonym": {
+      "word": "dedicación",
+      "text": "Su dedicación agradó al equipo."
+    }
+  },
+  "acefalia": {
+    "definition": "Falta de cabeza. En un grupo, falta de dirección.",
+    "synonyms": [
+      "falta de dirección"
+    ],
+    "example": {
+      "word": "acefalia",
+      "text": "La acefalia del grupo retrasó la reunión."
+    },
+    "exampleSynonym": {
+      "word": "falta de dirección",
+      "text": "La falta de dirección retrasó la reunión."
+    }
+  },
+  "adaptabilidad": {
+    "definition": "Poder ajustarse a situaciones distintas.",
+    "synonyms": [
+      "flexibilidad"
+    ],
+    "example": {
+      "word": "adaptabilidad",
+      "text": "Su adaptabilidad ayudó al equipo."
+    },
+    "exampleSynonym": {
+      "word": "flexibilidad",
+      "text": "Su flexibilidad ayudó al equipo."
+    }
+  },
+  "alumbrado": {
+    "definition": "Luces que iluminan una calle o un lugar público.",
+    "synonyms": [
+      "iluminación"
+    ],
+    "example": {
+      "word": "alumbrado",
+      "text": "Falló el alumbrado de la calle."
+    },
+    "exampleSynonym": {
+      "word": "iluminación",
+      "text": "Falló la iluminación de la calle."
+    }
+  },
+  "arboledo": {
+    "definition": "Grupo de árboles. Hoy se usa poco.",
+    "synonyms": [
+      "arbolado"
+    ],
+    "example": {
+      "word": "arboledo",
+      "text": "Pasearon por el arboledo."
+    },
+    "exampleSynonym": {
+      "word": "arbolado",
+      "text": "Pasearon por el arbolado."
+    }
+  },
+  "arrancasiega": {
+    "definition": "Arrancar o cortar el cereal antes de que crezca bastante.",
+    "synonyms": [
+      "cosecha temprana"
+    ],
+    "example": {
+      "word": "arrancasiega",
+      "text": "La arrancasiega adelantó la cosecha."
+    },
+    "exampleSynonym": {
+      "word": "cosecha temprana",
+      "text": "La cosecha temprana adelantó el trabajo."
+    }
+  },
+  "asimetria": {
+    "definition": "Falta de igualdad entre dos partes correspondientes.",
+    "synonyms": [
+      "desigualdad"
+    ],
+    "example": {
+      "word": "asimetría",
+      "text": "La asimetría del dibujo era visible."
+    },
+    "exampleSynonym": {
+      "word": "desigualdad",
+      "text": "La desigualdad del dibujo era visible."
+    }
+  },
+  "blandura": {
+    "definition": "Suavidad al tocar algo. También, falta de firmeza.",
+    "synonyms": [
+      "suavidad"
+    ],
+    "example": {
+      "word": "blandura",
+      "text": "Notó la blandura de la tela."
+    },
+    "exampleSynonym": {
+      "word": "suavidad",
+      "text": "Notó la suavidad de la tela."
+    }
+  },
+  "bronceria": {
+    "definition": "Grupo de objetos hechos de bronce.",
+    "synonyms": [
+      "piezas de bronce"
+    ],
+    "example": {
+      "word": "broncería",
+      "text": "Catalogó la broncería del museo."
+    },
+    "exampleSynonym": {
+      "word": "piezas de bronce",
+      "text": "Catalogó las piezas de bronce del museo."
+    }
+  },
+  "catorcena": {
+    "definition": "Grupo de catorce unidades. Hoy se usa poco.",
+    "synonyms": [
+      "grupo de catorce"
+    ],
+    "example": {
+      "word": "catorcena",
+      "text": "Compró una catorcena de piezas."
+    },
+    "exampleSynonym": {
+      "word": "grupo de catorce",
+      "text": "Compró un grupo de catorce piezas."
+    }
+  },
+  "causticidad": {
+    "definition": "Capacidad de corroer. En palabras, dureza que puede herir.",
+    "synonyms": [
+      "corrosividad"
+    ],
+    "example": {
+      "word": "causticidad",
+      "text": "Midieron la causticidad del líquido."
+    },
+    "exampleSynonym": {
+      "word": "corrosividad",
+      "text": "Midieron la corrosividad del líquido."
+    }
+  },
+  "chamanismo": {
+    "definition": "Creencias y prácticas de los chamanes.",
+    "synonyms": [
+      "creencias chamánicas"
+    ],
+    "example": {
+      "word": "chamanismo",
+      "text": "Estudiaron el chamanismo local."
+    },
+    "exampleSynonym": {
+      "word": "creencias chamánicas",
+      "text": "Estudiaron las creencias chamánicas locales."
+    }
+  },
+  "comicidad": {
+    "definition": "Capacidad de hacer reír.",
+    "synonyms": [
+      "gracia"
+    ],
+    "example": {
+      "word": "comicidad",
+      "text": "La comicidad de la escena nos gustó."
+    },
+    "exampleSynonym": {
+      "word": "gracia",
+      "text": "La gracia de la escena nos gustó."
+    }
+  },
+  "jogging": {
+    "definition": "Conjunto deportivo de chaqueta y pantalón.",
+    "synonyms": [
+      "chándal"
+    ],
+    "example": {
+      "word": "jogging",
+      "text": "Llevaba un jogging gris."
+    },
+    "exampleSynonym": {
+      "word": "chándal",
+      "text": "Llevaba un chándal gris."
+    }
+  },
+  "vitualla": {
+    "definition": "Alimentos guardados para un viaje o expedición.",
+    "synonyms": [
+      "provisiones"
+    ],
+    "example": {
+      "word": "vitualla",
+      "text": "Prepararon la vitualla del viaje."
+    },
+    "exampleSynonym": {
+      "word": "provisiones",
+      "text": "Prepararon las provisiones del viaje."
+    }
+  },
+  "ferocidad": {
+    "definition": "Crueldad o agresividad muy intensa.",
+    "synonyms": [
+      "fiereza"
+    ],
+    "example": {
+      "word": "ferocidad",
+      "text": "La ferocidad del animal asustó al grupo."
+    },
+    "exampleSynonym": {
+      "word": "fiereza",
+      "text": "La fiereza del animal asustó al grupo."
+    }
+  },
+  "mordida": {
+    "definition": "Clavar los dientes en algo.",
+    "synonyms": [
+      "mordisco"
+    ],
+    "example": {
+      "word": "mordida",
+      "text": "El perro dio una mordida al juguete."
+    },
+    "exampleSynonym": {
+      "word": "mordisco",
+      "text": "El perro dio un mordisco al juguete."
+    }
+  },
+  "soborno": {
+    "definition": "Ofrecer algo para conseguir un favor indebido.",
+    "synonyms": [
+      "cohecho"
+    ],
+    "example": {
+      "word": "soborno",
+      "text": "Denunciaron el soborno."
+    },
+    "exampleSynonym": {
+      "word": "cohecho",
+      "text": "Denunciaron el cohecho."
+    }
+  },
+  "zurra": {
+    "definition": "Preparar la piel para convertirla en cuero.",
+    "synonyms": [
+      "curtición"
+    ],
+    "example": {
+      "word": "zurra",
+      "text": "La zurra de las pieles llevó días."
+    },
+    "exampleSynonym": {
+      "word": "curtición",
+      "text": "La curtición de las pieles llevó días."
+    }
+  },
+  "constitucionalidad": {
+    "definition": "Ajustarse a lo que establece la Constitución.",
+    "synonyms": [
+      "validez constitucional"
+    ],
+    "example": {
+      "word": "constitucionalidad",
+      "text": "El tribunal estudió la constitucionalidad de la norma."
+    },
+    "exampleSynonym": {
+      "word": "validez constitucional",
+      "text": "El tribunal estudió la validez constitucional de la norma."
+    }
+  },
+  "derechismo": {
+    "definition": "Ideas y principios políticos de derecha.",
+    "synonyms": [
+      "ideología de derecha"
+    ],
+    "example": {
+      "word": "derechismo",
+      "text": "Analizó el derechismo del partido."
+    },
+    "exampleSynonym": {
+      "word": "ideología de derecha",
+      "text": "Analizó la ideología de derecha del partido."
+    }
+  },
+  "desgarbo": {
+    "definition": "Falta de elegancia al moverse o actuar.",
+    "synonyms": [
+      "torpeza"
+    ],
+    "example": {
+      "word": "desgarbo",
+      "text": "Se movía con desgarbo."
+    },
+    "exampleSynonym": {
+      "word": "torpeza",
+      "text": "Se movía con torpeza."
+    }
+  },
+  "didactismo": {
+    "definition": "Intención de enseñar algo mediante una obra.",
+    "synonyms": [
+      "carácter instructivo"
+    ],
+    "example": {
+      "word": "didactismo",
+      "text": "Notó el didactismo del libro."
+    },
+    "exampleSynonym": {
+      "word": "carácter instructivo",
+      "text": "Notó el carácter instructivo del libro."
+    }
+  },
+  "direccionalidad": {
+    "definition": "Capacidad de captar o emitir mejor hacia una dirección.",
+    "synonyms": [
+      "orientación de la señal"
+    ],
+    "example": {
+      "word": "direccionalidad",
+      "text": "Midieron la direccionalidad del aparato."
+    },
+    "exampleSynonym": {
+      "word": "orientación de la señal",
+      "text": "Midieron la orientación de la señal del aparato."
+    }
+  },
+  "disformidad": {
+    "definition": "Falta de forma regular o de proporción.",
+    "synonyms": [
+      "deformidad"
+    ],
+    "example": {
+      "word": "disformidad",
+      "text": "Notó la disformidad de la pieza."
+    },
+    "exampleSynonym": {
+      "word": "deformidad",
+      "text": "Notó la deformidad de la pieza."
+    }
+  },
+  "ejemplaridad": {
+    "definition": "Capacidad de servir como buen ejemplo.",
+    "synonyms": [
+      "buen ejemplo"
+    ],
+    "example": {
+      "word": "ejemplaridad",
+      "text": "Destacó la ejemplaridad de su conducta."
+    },
+    "exampleSynonym": {
+      "word": "buen ejemplo",
+      "text": "Destacó el buen ejemplo de su conducta."
+    }
+  },
+  "enverjado": {
+    "definition": "Rejas que cierran o adornan un edificio.",
+    "synonyms": [
+      "rejería"
+    ],
+    "example": {
+      "word": "enverjado",
+      "text": "Pintaron el enverjado del patio."
+    },
+    "exampleSynonym": {
+      "word": "rejería",
+      "text": "Pintaron la rejería del patio."
+    }
+  },
+  "religiosidad": {
+    "definition": "Vivir con fe y practicar una religión.",
+    "synonyms": [
+      "devoción religiosa"
+    ],
+    "example": {
+      "word": "religiosidad",
+      "text": "Su religiosidad era conocida."
+    },
+    "exampleSynonym": {
+      "word": "devoción religiosa",
+      "text": "Su devoción religiosa era conocida."
+    }
+  },
+  "telegenia": {
+    "definition": "Capacidad de resultar bien en televisión.",
+    "synonyms": [
+      "presencia en pantalla"
+    ],
+    "example": {
+      "word": "telegenia",
+      "text": "Destacaba por su telegenia."
+    },
+    "exampleSynonym": {
+      "word": "presencia en pantalla",
+      "text": "Destacaba por su presencia en pantalla."
+    }
+  },
+  "tersidad": {
+    "definition": "Suavidad y poca aspereza de una superficie.",
+    "synonyms": [
+      "suavidad"
+    ],
+    "example": {
+      "word": "tersidad",
+      "text": "Notó la tersidad de la tela."
+    },
+    "exampleSynonym": {
+      "word": "suavidad",
+      "text": "Notó la suavidad de la tela."
+    }
+  },
+  "intemporalidad": {
+    "definition": "No pertenecer a una época concreta.",
+    "synonyms": [
+      "carácter atemporal"
+    ],
+    "example": {
+      "word": "intemporalidad",
+      "text": "La intemporalidad del diseño agradó al grupo."
+    },
+    "exampleSynonym": {
+      "word": "carácter atemporal",
+      "text": "El carácter atemporal del diseño agradó al grupo."
+    }
+  },
+  "graderio": {
+    "definition": "Gradas donde se sienta el público.",
+    "synonyms": [
+      "conjunto de gradas"
+    ],
+    "example": {
+      "word": "graderío",
+      "text": "Llenaron el graderío del estadio."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de gradas",
+      "text": "Llenaron el conjunto de gradas del estadio."
+    }
+  },
+  "impetuosidad": {
+    "definition": "Moverse con mucha fuerza y rapidez.",
+    "synonyms": [
+      "ímpetu"
+    ],
+    "example": {
+      "word": "impetuosidad",
+      "text": "La impetuosidad del río preocupó al pueblo."
+    },
+    "exampleSynonym": {
+      "word": "ímpetu",
+      "text": "El ímpetu del río preocupó al pueblo."
+    }
+  },
+  "madrugon": {
+    "definition": "Levantarse muy temprano, antes de lo habitual.",
+    "synonyms": [
+      "madrugada"
+    ],
+    "example": {
+      "word": "madrugón",
+      "text": "El madrugón lo dejó cansado."
+    },
+    "exampleSynonym": {
+      "word": "madrugada",
+      "text": "La madrugada lo dejó cansado."
+    }
+  },
+  "unilateralidad": {
+    "definition": "Depender de una sola parte.",
+    "synonyms": [
+      "parcialidad"
+    ],
+    "example": {
+      "word": "unilateralidad",
+      "text": "Criticaron la unilateralidad de la decisión."
+    },
+    "exampleSynonym": {
+      "word": "parcialidad",
+      "text": "Criticaron la parcialidad de la decisión."
+    }
+  },
+  "profesionalidad": {
+    "definition": "Hacer bien un trabajo con responsabilidad.",
+    "synonyms": [
+      "competencia"
+    ],
+    "example": {
+      "word": "profesionalidad",
+      "text": "Valoraron su profesionalidad."
+    },
+    "exampleSynonym": {
+      "word": "competencia",
+      "text": "Valoraron su competencia."
+    }
+  },
+  "canceleria": {
+    "definition": "Barrotes que forman una reja o un cancel.",
+    "synonyms": [
+      "reja"
+    ],
+    "example": {
+      "word": "cancelería",
+      "text": "Limpiaron la cancelería de la entrada."
+    },
+    "exampleSynonym": {
+      "word": "reja",
+      "text": "Limpiaron la reja de la entrada."
+    }
+  },
+  "filatura": {
+    "definition": "Convertir fibras textiles en hilo.",
+    "synonyms": [
+      "hilado"
+    ],
+    "example": {
+      "word": "filatura",
+      "text": "La filatura del algodón terminó pronto."
+    },
+    "exampleSynonym": {
+      "word": "hilado",
+      "text": "El hilado del algodón terminó pronto."
+    }
+  },
+  "gerundiada": {
+    "definition": "Hablar mucho sin decir nada importante.",
+    "synonyms": [
+      "verborrea"
+    ],
+    "example": {
+      "word": "gerundiada",
+      "text": "Se cansó de tanta gerundiada."
+    },
+    "exampleSynonym": {
+      "word": "verborrea",
+      "text": "Se cansó de tanta verborrea."
+    }
+  },
+  "round2566-etica-professional": {
+    "definition": "Principios que guían la conducta en una profesión.",
+    "synonyms": [
+      "normas de conducta profesional"
+    ],
+    "example": {
+      "word": "ética",
+      "text": "Estudió la ética del periodismo."
+    },
+    "exampleSynonym": {
+      "word": "normas de conducta profesional",
+      "text": "Estudió las normas de conducta profesional del periodismo."
+    }
+  },
+  "round2576-evidencia-obvious": {
+    "definition": "Claridad de algo que no deja dudas.",
+    "synonyms": [
+      "claridad"
+    ],
+    "example": {
+      "word": "evidencia",
+      "text": "La evidencia del resultado sorprendió al grupo."
+    },
+    "exampleSynonym": {
+      "word": "claridad",
+      "text": "La claridad del resultado sorprendió al grupo."
+    }
+  },
+  "round2604-extranjeria-group": {
+    "definition": "Personas extranjeras que viven en un país.",
+    "synonyms": [
+      "población extranjera"
+    ],
+    "example": {
+      "word": "extranjería",
+      "text": "La extranjería local participó en la fiesta."
+    },
+    "exampleSynonym": {
+      "word": "población extranjera",
+      "text": "La población extranjera local participó en la fiesta."
+    }
+  },
+  "round2642-fatalidad-inevitability": {
+    "definition": "Hecho que se considera inevitable.",
+    "synonyms": [
+      "situación inevitable"
+    ],
+    "example": {
+      "word": "fatalidad",
+      "text": "Aceptó la fatalidad de su situación."
+    },
+    "exampleSynonym": {
+      "word": "situación inevitable",
+      "text": "Aceptó su situación inevitable."
+    }
+  },
+  "round2648-fecundidad-productivity": {
+    "definition": "Capacidad de producir muchos frutos, ideas o resultados.",
+    "synonyms": [
+      "productividad"
+    ],
+    "example": {
+      "word": "fecundidad",
+      "text": "Valoraron la fecundidad de las ideas."
+    },
+    "exampleSynonym": {
+      "word": "productividad",
+      "text": "Valoraron la productividad del trabajo."
+    }
+  },
+  "round2689-flacidez-vigor": {
+    "definition": "Falta de fuerza o energía al actuar.",
+    "synonyms": [
+      "debilidad"
+    ],
+    "example": {
+      "word": "flacidez",
+      "text": "Se notaba su flacidez al responder."
+    },
+    "exampleSynonym": {
+      "word": "debilidad",
+      "text": "Se notaba su debilidad al responder."
+    }
+  },
+  "round2698-flojera-pereza": {
+    "definition": "Falta de ganas para hacer algo.",
+    "synonyms": [
+      "pereza"
+    ],
+    "example": {
+      "word": "flojera",
+      "text": "La flojera le quitó las ganas de salir."
+    },
+    "exampleSynonym": {
+      "word": "pereza",
+      "text": "La pereza le quitó las ganas de salir."
+    }
+  },
+  "round2714-forja-process": {
+    "definition": "Dar forma al metal caliente mediante golpes.",
+    "synonyms": [
+      "forjadura"
+    ],
+    "example": {
+      "word": "forja",
+      "text": "La forja de la pieza llevó horas."
+    },
+    "exampleSynonym": {
+      "word": "forjadura",
+      "text": "La forjadura de la pieza llevó horas."
+    }
+  },
+  "round2740-frenada-capacidad": {
+    "definition": "Capacidad de un vehículo para reducir su velocidad.",
+    "synonyms": [
+      "capacidad de frenado"
+    ],
+    "example": {
+      "word": "frenada",
+      "text": "Evaluaron la frenada del coche."
+    },
+    "exampleSynonym": {
+      "word": "capacidad de frenado",
+      "text": "Evaluaron la capacidad de frenado del coche."
+    }
+  },
+  "round2742-frescura-landscape": {
+    "definition": "Aspecto agradable y lleno de vegetación de un lugar.",
+    "synonyms": [
+      "verdor"
+    ],
+    "example": {
+      "word": "frescura",
+      "text": "Disfrutaron de la frescura del valle."
+    },
+    "exampleSynonym": {
+      "word": "verdor",
+      "text": "Disfrutaron del verdor del valle."
+    }
+  },
+  "round2742-frescura-negligence": {
+    "definition": "Falta de cuidado o atención al hacer algo.",
+    "synonyms": [
+      "descuido"
+    ],
+    "example": {
+      "word": "frescura",
+      "text": "Su frescura causó un error."
+    },
+    "exampleSynonym": {
+      "word": "descuido",
+      "text": "Su descuido causó un error."
+    }
+  },
+  "round2754-fuero-historic-code": {
+    "definition": "Leyes antiguas propias de un territorio.",
+    "synonyms": [
+      "código local"
+    ],
+    "example": {
+      "word": "fuero",
+      "text": "Consultaron el fuero de la villa."
+    },
+    "exampleSynonym": {
+      "word": "código local",
+      "text": "Consultaron el código local de la villa."
+    }
+  },
+  "round2760-funcionariado-collective": {
+    "definition": "Personas que trabajan como funcionarios públicos.",
+    "synonyms": [
+      "empleados públicos"
+    ],
+    "example": {
+      "word": "funcionariado",
+      "text": "El funcionariado asistió a la reunión."
+    },
+    "exampleSynonym": {
+      "word": "empleados públicos",
+      "text": "Los empleados públicos asistieron a la reunión."
+    }
+  },
+  "round2825-generalidad-vaguedad": {
+    "definition": "Falta de precisión al hablar o escribir.",
+    "synonyms": [
+      "vaguedad"
+    ],
+    "example": {
+      "word": "generalidad",
+      "text": "La generalidad de la respuesta molestó al lector."
+    },
+    "exampleSynonym": {
+      "word": "vaguedad",
+      "text": "La vaguedad de la respuesta molestó al lector."
+    }
+  },
+  "round2826-genetica-inherited-traits": {
+    "definition": "Rasgos biológicos que un ser vivo hereda.",
+    "synonyms": [
+      "herencia biológica"
+    ],
+    "example": {
+      "word": "genética",
+      "text": "Estudiaron la genética de las plantas."
+    },
+    "exampleSynonym": {
+      "word": "herencia biológica",
+      "text": "Estudiaron la herencia biológica de las plantas."
+    }
+  },
+  "round2874-gratinado-process": {
+    "definition": "Dorar la parte superior de una comida.",
+    "synonyms": [
+      "dorado final"
+    ],
+    "example": {
+      "word": "gratinado",
+      "text": "El gratinado duró unos minutos."
+    },
+    "exampleSynonym": {
+      "word": "dorado final",
+      "text": "El dorado final duró unos minutos."
+    }
+  },
+  "round2864-grafia-spelling": {
+    "definition": "Cómo se escribe una palabra.",
+    "synonyms": [
+      "forma escrita"
+    ],
+    "example": {
+      "word": "grafía",
+      "text": "Consultó la grafía de la palabra."
+    },
+    "exampleSynonym": {
+      "word": "forma escrita",
+      "text": "Consultó la forma escrita de la palabra."
+    }
+  },
+  "round2876-gravidez-quality": {
+    "definition": "Peso que tiene algo.",
+    "synonyms": [
+      "peso"
+    ],
+    "example": {
+      "word": "gravidez",
+      "text": "Notó la gravidez de la piedra."
+    },
+    "exampleSynonym": {
+      "word": "peso",
+      "text": "Notó el peso de la piedra."
+    }
+  },
+  "pesantez-2": {
+    "definition": "Sensación de que algo pesa mucho o cuesta moverlo.",
+    "synonyms": [
+      "pesadez"
+    ],
+    "example": {
+      "word": "pesantez",
+      "text": "La pesantez del paquete le cansó."
+    },
+    "exampleSynonym": {
+      "word": "pesadez",
+      "text": "La pesadez del paquete le cansó."
+    }
+  },
+  "plataforma-4": {
+    "definition": "Propuestas de un partido, sindicato o grupo profesional.",
+    "synonyms": [
+      "programa de propuestas"
+    ],
+    "example": {
+      "word": "plataforma",
+      "text": "Presentaron la plataforma del partido."
+    },
+    "exampleSynonym": {
+      "word": "programa de propuestas",
+      "text": "Presentaron el programa de propuestas del partido."
+    }
+  },
+  "profesorado-2": {
+    "definition": "Profesores de un centro o sistema educativo.",
+    "synonyms": [
+      "equipo docente"
+    ],
+    "example": {
+      "word": "profesorado",
+      "text": "El profesorado asistió a la reunión."
+    },
+    "exampleSynonym": {
+      "word": "equipo docente",
+      "text": "El equipo docente asistió a la reunión."
+    }
+  },
+  "quincalleria-3": {
+    "definition": "Objetos pequeños de metal y poco valor.",
+    "synonyms": [
+      "baratijas"
+    ],
+    "example": {
+      "word": "quincallería",
+      "text": "Vendía quincallería en el mercado."
+    },
+    "exampleSynonym": {
+      "word": "baratijas",
+      "text": "Vendía baratijas en el mercado."
+    }
+  },
+  "round2961-hemiciclo-arrangement": {
+    "definition": "Objetos colocados formando medio círculo.",
+    "synonyms": [
+      "semicírculo"
+    ],
+    "example": {
+      "word": "hemiciclo",
+      "text": "Los asientos formaban un hemiciclo."
+    },
+    "exampleSynonym": {
+      "word": "semicírculo",
+      "text": "Los asientos formaban un semicírculo."
+    }
+  },
+  "round2969-heredad-estate": {
+    "definition": "Tierras o propiedades de una persona.",
+    "synonyms": [
+      "propiedad rural"
+    ],
+    "example": {
+      "word": "heredad",
+      "text": "Visitó su heredad en verano."
+    },
+    "exampleSynonym": {
+      "word": "propiedad rural",
+      "text": "Visitó su propiedad rural en verano."
+    }
+  },
+  "round2975-herramental-tools": {
+    "definition": "Herramientas que se usan en un oficio.",
+    "synonyms": [
+      "conjunto de herramientas"
+    ],
+    "example": {
+      "word": "herramental",
+      "text": "Ordenó el herramental del taller."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de herramientas",
+      "text": "Ordenó el conjunto de herramientas del taller."
+    }
+  },
+  "round2986-hidrografia-aguas": {
+    "definition": "Ríos, lagos y otras aguas de una zona.",
+    "synonyms": [
+      "aguas de la región"
+    ],
+    "example": {
+      "word": "hidrografía",
+      "text": "Estudiaron la hidrografía de la región."
+    },
+    "exampleSynonym": {
+      "word": "aguas de la región",
+      "text": "Estudiaron las aguas de la región."
+    }
+  },
+  "round3010-historiografia-obras": {
+    "definition": "Obras escritas sobre la historia.",
+    "synonyms": [
+      "obras históricas"
+    ],
+    "example": {
+      "word": "historiografía",
+      "text": "Leyó la historiografía del siglo pasado."
+    },
+    "exampleSynonym": {
+      "word": "obras históricas",
+      "text": "Leyó las obras históricas del siglo pasado."
+    }
+  },
+  "round3018-hombria-courage": {
+    "definition": "Valor y firmeza ante una dificultad.",
+    "synonyms": [
+      "valentía"
+    ],
+    "example": {
+      "word": "hombría",
+      "text": "Admiraron su hombría ante el problema."
+    },
+    "exampleSynonym": {
+      "word": "valentía",
+      "text": "Admiraron su valentía ante el problema."
+    }
+  },
+  "round3065-imperio-territorios": {
+    "definition": "Territorios bajo el poder de otro Estado.",
+    "synonyms": [
+      "dominio imperial"
+    ],
+    "example": {
+      "word": "imperio",
+      "text": "El imperio creció durante años."
+    },
+    "exampleSynonym": {
+      "word": "dominio imperial",
+      "text": "El dominio imperial creció durante años."
+    }
+  },
+  "round3067-impiedad-religion": {
+    "definition": "Falta de respeto o devoción hacia la religión.",
+    "synonyms": [
+      "irreverencia"
+    ],
+    "example": {
+      "word": "impiedad",
+      "text": "Su impiedad sorprendió a los vecinos."
+    },
+    "exampleSynonym": {
+      "word": "irreverencia",
+      "text": "Su irreverencia sorprendió a los vecinos."
+    }
+  },
+  "round3058-imagineria-literary": {
+    "definition": "Imágenes literarias usadas por un autor o una época.",
+    "synonyms": [
+      "imágenes literarias"
+    ],
+    "example": {
+      "word": "imaginería",
+      "text": "Estudió la imaginería del poeta."
+    },
+    "exampleSynonym": {
+      "word": "imágenes literarias",
+      "text": "Estudió las imágenes literarias del poeta."
+    }
+  },
+  "round3086-incapacidad-understanding": {
+    "definition": "Dificultad para entender algo.",
+    "synonyms": [
+      "falta de entendimiento"
+    ],
+    "example": {
+      "word": "incapacidad",
+      "text": "Reconoció su incapacidad para entenderlo."
+    },
+    "exampleSynonym": {
+      "word": "falta de entendimiento",
+      "text": "Reconoció su falta de entendimiento."
+    }
+  },
+  "round3086-incapacidad-means": {
+    "definition": "Falta de medios o preparación para una tarea.",
+    "synonyms": [
+      "falta de medios"
+    ],
+    "example": {
+      "word": "incapacidad",
+      "text": "Explicó su incapacidad para hacerlo."
+    },
+    "exampleSynonym": {
+      "word": "falta de medios",
+      "text": "Explicó su falta de medios para hacerlo."
+    }
+  },
+  "round3086-incapacidad-legal": {
+    "definition": "Falta de capacidad legal para ciertos actos o cargos.",
+    "synonyms": [
+      "inhabilitación"
+    ],
+    "example": {
+      "word": "incapacidad",
+      "text": "El juez examinó su incapacidad legal."
+    },
+    "exampleSynonym": {
+      "word": "inhabilitación",
+      "text": "El juez examinó su inhabilitación."
+    }
+  },
+  "round3127-infidelidad-faith": {
+    "definition": "Falta de adhesión a la fe católica.",
+    "synonyms": [
+      "falta de fe"
+    ],
+    "example": {
+      "word": "infidelidad",
+      "text": "El texto hablaba de infidelidad religiosa."
+    },
+    "exampleSynonym": {
+      "word": "falta de fe",
+      "text": "El texto hablaba de falta de fe."
+    }
+  },
+  "round3154-insensibilidad-emotional": {
+    "definition": "Falta de reacción ante los sentimientos de otros.",
+    "synonyms": [
+      "indiferencia"
+    ],
+    "example": {
+      "word": "insensibilidad",
+      "text": "Su insensibilidad sorprendió al grupo."
+    },
+    "exampleSynonym": {
+      "word": "indiferencia",
+      "text": "Su indiferencia sorprendió al grupo."
+    }
+  },
+  "round3167-intelectualidad-grupo": {
+    "definition": "Personas dedicadas al estudio o a crear ideas.",
+    "synonyms": [
+      "grupo de intelectuales"
+    ],
+    "example": {
+      "word": "intelectualidad",
+      "text": "La intelectualidad debatió el tema."
+    },
+    "exampleSynonym": {
+      "word": "grupo de intelectuales",
+      "text": "El grupo de intelectuales debatió el tema."
+    }
+  },
+  "round3189-invalidez-legal": {
+    "definition": "Falta de validez legal de un documento o decisión.",
+    "synonyms": [
+      "nulidad"
+    ],
+    "example": {
+      "word": "invalidez",
+      "text": "El juez declaró la invalidez del contrato."
+    },
+    "exampleSynonym": {
+      "word": "nulidad",
+      "text": "El juez declaró la nulidad del contrato."
+    }
+  },
+  "round3259-judicatura-court-system": {
+    "definition": "Jueces y magistrados de un sistema judicial.",
+    "synonyms": [
+      "magistratura"
+    ],
+    "example": {
+      "word": "judicatura",
+      "text": "La judicatura debatió la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "magistratura",
+      "text": "La magistratura debatió la propuesta."
+    }
+  },
+  "panteon-2": {
+    "definition": "Dioses de una religión o cultura.",
+    "synonyms": [
+      "conjunto de divinidades"
+    ],
+    "example": {
+      "word": "panteón",
+      "text": "Estudió el panteón griego."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de divinidades",
+      "text": "Estudió el conjunto de divinidades griegas."
+    }
+  },
+  "paricion-2": {
+    "definition": "Dar a luz a una cría o un bebé.",
+    "synonyms": [
+      "parto"
+    ],
+    "example": {
+      "word": "parición",
+      "text": "La parición fue larga."
+    },
+    "exampleSynonym": {
+      "word": "parto",
+      "text": "El parto fue largo."
+    }
+  },
+  "parnaso-2": {
+    "definition": "Poetas de un pueblo o una época.",
+    "synonyms": [
+      "conjunto de poetas"
+    ],
+    "example": {
+      "word": "parnaso",
+      "text": "Estudió el parnaso local."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de poetas",
+      "text": "Estudió el conjunto de poetas locales."
+    }
+  },
+  "pasera-3": {
+    "definition": "Secar frutas para convertirlas en pasas.",
+    "synonyms": [
+      "secado"
+    ],
+    "example": {
+      "word": "pasera",
+      "text": "La pasera duró varios días."
+    },
+    "exampleSynonym": {
+      "word": "secado",
+      "text": "El secado duró varios días."
+    }
+  },
+  "patronato-2": {
+    "definition": "Grupo de patronos que dirige una entidad.",
+    "synonyms": [
+      "grupo de patronos"
+    ],
+    "example": {
+      "word": "patronato",
+      "text": "El patronato se reunió ayer."
+    },
+    "exampleSynonym": {
+      "word": "grupo de patronos",
+      "text": "El grupo de patronos se reunió ayer."
+    }
+  },
+  "pauta-3": {
+    "definition": "Líneas donde se escriben las notas musicales.",
+    "synonyms": [
+      "pentagrama"
+    ],
+    "example": {
+      "word": "pauta",
+      "text": "Escribió las notas en la pauta."
+    },
+    "exampleSynonym": {
+      "word": "pentagrama",
+      "text": "Escribió las notas en el pentagrama."
+    }
+  },
+  "peinado-3": {
+    "definition": "Limpiar y alinear fibras textiles.",
+    "synonyms": [
+      "alineado de fibras"
+    ],
+    "example": {
+      "word": "peinado",
+      "text": "El peinado del algodón terminó pronto."
+    },
+    "exampleSynonym": {
+      "word": "alineado de fibras",
+      "text": "El alineado de fibras terminó pronto."
+    }
+  },
+  "peloteo-2": {
+    "definition": "Halagar a alguien para ganar su favor.",
+    "synonyms": [
+      "adulación"
+    ],
+    "example": {
+      "word": "peloteo",
+      "text": "Se cansó del peloteo."
+    },
+    "exampleSynonym": {
+      "word": "adulación",
+      "text": "Se cansó de la adulación."
+    }
+  },
+  "racaneria-2": {
+    "definition": "Dar o gastar menos de lo debido.",
+    "synonyms": [
+      "tacañería"
+    ],
+    "example": {
+      "word": "racanería",
+      "text": "Le molestó su racanería."
+    },
+    "exampleSynonym": {
+      "word": "tacañería",
+      "text": "Le molestó su tacañería."
+    }
+  },
+  "raciocinio-2": {
+    "definition": "Pensar para llegar a una conclusión.",
+    "synonyms": [
+      "razonamiento"
+    ],
+    "example": {
+      "word": "raciocinio",
+      "text": "Explicó su raciocinio."
+    },
+    "exampleSynonym": {
+      "word": "razonamiento",
+      "text": "Explicó su razonamiento."
+    }
+  },
+  "registro-6": {
+    "definition": "Datos guardados juntos en un sistema informático.",
+    "synonyms": [
+      "ficha de datos"
+    ],
+    "example": {
+      "word": "registro",
+      "text": "Abrió el registro del cliente."
+    },
+    "exampleSynonym": {
+      "word": "ficha de datos",
+      "text": "Abrió la ficha de datos del cliente."
+    }
+  }
+}
