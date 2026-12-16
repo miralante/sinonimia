@@ -1,0 +1,1402 @@
+{
+  "rozagante-2": {
+    "definition": "Que es larga y llamativa, como una prenda.",
+    "synonyms": [
+      "larga y vistosa"
+    ],
+    "example": {
+      "word": "rozagante",
+      "text": "Llevaba una capa rozagante."
+    },
+    "exampleSynonym": {
+      "word": "larga y vistosa",
+      "text": "Llevaba una capa larga y vistosa."
+    }
+  },
+  "revenir-preserve-or-liquor-turning-sour": {
+    "definition": "Volverse agria una conserva o una bebida.",
+    "synonyms": [
+      "agriarse"
+    ],
+    "example": {
+      "word": "revenir",
+      "text": "La bebida empezó a revenir."
+    },
+    "exampleSynonym": {
+      "word": "agriarse",
+      "text": "La bebida empezó a agriarse."
+    }
+  },
+  "ripioso-poetry-full-of-padding-rhymes": {
+    "definition": "Que tiene palabras innecesarias para completar el verso.",
+    "synonyms": [
+      "con palabras innecesarias"
+    ],
+    "example": {
+      "word": "ripioso",
+      "text": "Era un verso ripioso."
+    },
+    "exampleSynonym": {
+      "word": "con palabras innecesarias",
+      "text": "Era un verso con palabras innecesarias."
+    }
+  },
+  "transparentar-let-something-be-seen": {
+    "definition": "Dejar ver algo a través de un cuerpo.",
+    "synonyms": [
+      "dejar ver"
+    ],
+    "example": {
+      "word": "transparentar",
+      "text": "El vidrio empezó a transparentar la figura."
+    },
+    "exampleSynonym": {
+      "word": "dejar ver",
+      "text": "El vidrio empezó a dejar ver la figura."
+    }
+  },
+  "transparentar-worn-clothing": {
+    "definition": "Volverse demasiado fina una prenda por el desgaste.",
+    "synonyms": [
+      "clarear"
+    ],
+    "example": {
+      "word": "transparentar",
+      "text": "La tela empezó a transparentar."
+    },
+    "exampleSynonym": {
+      "word": "clarear",
+      "text": "La tela empezó a clarear."
+    }
+  },
+  "sideral-extremely-large-distance": {
+    "definition": "Que es extremadamente grande, como una distancia.",
+    "synonyms": [
+      "enorme"
+    ],
+    "example": {
+      "word": "sideral",
+      "text": "Había una distancia sideral."
+    },
+    "exampleSynonym": {
+      "word": "enorme",
+      "text": "Había una distancia enorme."
+    }
+  },
+  "testifical-evidence-based-on-witness-statements": {
+    "definition": "Que se basa en lo que dicen los testigos.",
+    "synonyms": [
+      "basada en testimonios"
+    ],
+    "example": {
+      "word": "testifical",
+      "text": "Presentaron una prueba testifical."
+    },
+    "exampleSynonym": {
+      "word": "basada en testimonios",
+      "text": "Presentaron una prueba basada en testimonios."
+    }
+  },
+  "sufrido-material-que-disimula-manchas": {
+    "definition": "Que disimula las manchas o el desgaste.",
+    "synonyms": [
+      "que no muestra manchas"
+    ],
+    "example": {
+      "word": "sufrido",
+      "text": "Eligió un color sufrido."
+    },
+    "exampleSynonym": {
+      "word": "que no muestra manchas",
+      "text": "Eligió un color que no muestra manchas."
+    }
+  },
+  "sesamoideo-small-bone-in-tendon-1309": {
+    "definition": "Que es pequeño y redondo, como un hueso dentro de un tendón.",
+    "synonyms": [
+      "pequeño y redondo"
+    ],
+    "example": {
+      "word": "sesamoideo",
+      "text": "Era un hueso sesamoideo."
+    },
+    "exampleSynonym": {
+      "word": "pequeño y redondo",
+      "text": "Era un hueso pequeño y redondo."
+    }
+  },
+  "comunicado-place-with-transport-access-sense-1318": {
+    "definition": "Que tiene conexiones de transporte con otros lugares.",
+    "synonyms": [
+      "bien comunicado"
+    ],
+    "example": {
+      "word": "comunicado",
+      "text": "El pueblo estaba comunicado."
+    },
+    "exampleSynonym": {
+      "word": "bien comunicado",
+      "text": "El pueblo estaba bien comunicado."
+    }
+  },
+  "chillon-vivid-color-1391": {
+    "definition": "Que resulta demasiado vivo o llamativo, como un color.",
+    "synonyms": [
+      "llamativo"
+    ],
+    "example": {
+      "word": "chillón",
+      "text": "Eligió un rojo chillón."
+    },
+    "exampleSynonym": {
+      "word": "llamativo",
+      "text": "Eligió un rojo llamativo."
+    }
+  },
+  "descaer-vessel-drift-off-course-1399": {
+    "definition": "Desviarse una embarcación de su rumbo.",
+    "synonyms": [
+      "desviarse del rumbo"
+    ],
+    "example": {
+      "word": "descaer",
+      "text": "La embarcación empezó a descaer."
+    },
+    "exampleSynonym": {
+      "word": "desviarse del rumbo",
+      "text": "La embarcación empezó a desviarse del rumbo."
+    }
+  },
+  "azorrar-become-drowsy-heavy-head-1402": {
+    "definition": "Sentir sueño o pesadez en la cabeza.",
+    "synonyms": [
+      "sentir sueño"
+    ],
+    "example": {
+      "word": "azorrar",
+      "text": "Empezó a azorrarse en el asiento."
+    },
+    "exampleSynonym": {
+      "word": "sentir sueño",
+      "text": "Empezó a sentir sueño en el asiento."
+    }
+  },
+  "sobrevenir-1485-2": {
+    "definition": "Llegar a un lugar de repente.",
+    "synonyms": [
+      "llegar de improviso"
+    ],
+    "example": {
+      "word": "sobrevenir",
+      "text": "El vecino pudo sobrevenir sin aviso."
+    },
+    "exampleSynonym": {
+      "word": "llegar de improviso",
+      "text": "El vecino pudo llegar de improviso."
+    }
+  },
+  "virtuoso-1490-4": {
+    "definition": "Que domina muy bien su instrumento musical.",
+    "synonyms": [
+      "muy hábil"
+    ],
+    "example": {
+      "word": "virtuoso",
+      "text": "Era un músico virtuoso."
+    },
+    "exampleSynonym": {
+      "word": "muy hábil",
+      "text": "Era un músico muy hábil."
+    }
+  },
+  "satirico-1582-2": {
+    "definition": "Que escribe obras que critican mediante la burla.",
+    "synonyms": [
+      "satirista"
+    ],
+    "example": {
+      "word": "satírico",
+      "text": "Era un escritor satírico."
+    },
+    "exampleSynonym": {
+      "word": "satirista",
+      "text": "Era un satirista."
+    }
+  },
+  "telegrafico-very-concise-style": {
+    "definition": "Que dice mucho con muy pocas palabras.",
+    "synonyms": [
+      "conciso"
+    ],
+    "example": {
+      "word": "telegráfico",
+      "text": "Usó un estilo telegráfico."
+    },
+    "exampleSynonym": {
+      "word": "conciso",
+      "text": "Usó un estilo conciso."
+    }
+  },
+  "agarrar-comida-pegarse": {
+    "definition": "Pegarse una comida al fondo de la olla y quemarse.",
+    "synonyms": [
+      "pegarse"
+    ],
+    "example": {
+      "word": "agarrar",
+      "text": "El arroz empezó a agarrarse."
+    },
+    "exampleSynonym": {
+      "word": "pegarse",
+      "text": "El arroz empezó a pegarse."
+    }
+  },
+  "castano-caballo-venezuela": {
+    "definition": "Que tiene un color rojizo, como un caballo.",
+    "synonyms": [
+      "rojizo"
+    ],
+    "example": {
+      "word": "castaño",
+      "text": "Vio un caballo castaño."
+    },
+    "exampleSynonym": {
+      "word": "rojizo",
+      "text": "Vio un caballo rojizo."
+    }
+  },
+  "sistematico-persona-rigida": {
+    "definition": "Que actúa siguiendo reglas con mucha rigidez.",
+    "synonyms": [
+      "metódico"
+    ],
+    "example": {
+      "word": "sistemático",
+      "text": "Era un hombre sistemático."
+    },
+    "exampleSynonym": {
+      "word": "metódico",
+      "text": "Era un hombre metódico."
+    }
+  },
+  "sardonico-risa-convulsiva": {
+    "definition": "Que parece forzada, como una sonrisa.",
+    "synonyms": [
+      "forzado"
+    ],
+    "example": {
+      "word": "sardónico",
+      "text": "Mostró un gesto sardónico."
+    },
+    "exampleSynonym": {
+      "word": "forzado",
+      "text": "Mostró un gesto forzado."
+    }
+  },
+  "titilar-parte-cuerpo-temblar": {
+    "definition": "Temblar ligeramente una parte del cuerpo.",
+    "synonyms": [
+      "vibrar"
+    ],
+    "example": {
+      "word": "titilar",
+      "text": "Le empezó a titilar el párpado."
+    },
+    "exampleSynonym": {
+      "word": "vibrar",
+      "text": "Le empezó a vibrar el párpado."
+    }
+  },
+  "camisero-prenda-estilo-camisa": {
+    "definition": "Que tiene características de una camisa.",
+    "synonyms": [
+      "parecido a una camisa"
+    ],
+    "example": {
+      "word": "camisero",
+      "text": "Compró un vestido camisero."
+    },
+    "exampleSynonym": {
+      "word": "parecido a una camisa",
+      "text": "Compró un vestido parecido a una camisa."
+    }
+  },
+  "triguero-que-vive-entre-el-trigo": {
+    "definition": "Que vive o se cría entre el trigo, como un ave.",
+    "synonyms": [
+      "que vive entre el trigo"
+    ],
+    "example": {
+      "word": "triguero",
+      "text": "Vio un pájaro triguero."
+    },
+    "exampleSynonym": {
+      "word": "que vive entre el trigo",
+      "text": "Vio un pájaro que vive entre el trigo."
+    }
+  },
+  "frondoso-bosque-denso": {
+    "definition": "Que tiene muchos árboles y plantas muy juntas.",
+    "synonyms": [
+      "espeso"
+    ],
+    "example": {
+      "word": "frondoso",
+      "text": "Cruzaron un bosque frondoso."
+    },
+    "exampleSynonym": {
+      "word": "espeso",
+      "text": "Cruzaron un bosque espeso."
+    }
+  },
+  "severo-grave-o-intenso": {
+    "definition": "Que es grave o intenso, como un problema.",
+    "synonyms": [
+      "grave"
+    ],
+    "example": {
+      "word": "severo",
+      "text": "Era un problema severo."
+    },
+    "exampleSynonym": {
+      "word": "grave",
+      "text": "Era un problema grave."
+    }
+  },
+  "centigrado-grado-de-temperatura": {
+    "definition": "Que mide la temperatura en la escala Celsius.",
+    "synonyms": [
+      "grado Celsius"
+    ],
+    "example": {
+      "word": "centígrado",
+      "text": "Marcaba un grado centígrado."
+    },
+    "exampleSynonym": {
+      "word": "grado Celsius",
+      "text": "Marcaba un grado Celsius."
+    }
+  },
+  "socorrido-recurso-practico": {
+    "definition": "Que resulta útil y fácil de usar.",
+    "synonyms": [
+      "práctico"
+    ],
+    "example": {
+      "word": "socorrido",
+      "text": "Encontró un recurso socorrido."
+    },
+    "exampleSynonym": {
+      "word": "práctico",
+      "text": "Encontró un recurso práctico."
+    }
+  },
+  "visceral-instintivo-e-intenso": {
+    "definition": "Que surge del instinto y se siente con fuerza.",
+    "synonyms": [
+      "instintivo"
+    ],
+    "example": {
+      "word": "visceral",
+      "text": "Fue un rechazo visceral."
+    },
+    "exampleSynonym": {
+      "word": "instintivo",
+      "text": "Fue un rechazo instintivo."
+    }
+  },
+  "sintonico-ajustado-a-una-frecuencia": {
+    "definition": "Que tiene la misma frecuencia que otra señal.",
+    "synonyms": [
+      "ajustado a la frecuencia"
+    ],
+    "example": {
+      "word": "sintónico",
+      "text": "El receptor estaba sintónico."
+    },
+    "exampleSynonym": {
+      "word": "ajustado a la frecuencia",
+      "text": "El receptor estaba ajustado a la frecuencia."
+    }
+  },
+  "materno-pariente-parte-madre": {
+    "definition": "Que pertenece a la familia de la madre.",
+    "synonyms": [
+      "por parte de madre"
+    ],
+    "example": {
+      "word": "materno",
+      "text": "Era un tío materno."
+    },
+    "exampleSynonym": {
+      "word": "por parte de madre",
+      "text": "Era un tío por parte de madre."
+    }
+  },
+  "intratable-condition": {
+    "definition": "Que resulta muy difícil de tratar.",
+    "synonyms": [
+      "difícil de tratar"
+    ],
+    "example": {
+      "word": "intratable",
+      "text": "Era un problema intratable."
+    },
+    "exampleSynonym": {
+      "word": "difícil de tratar",
+      "text": "Era un problema difícil de tratar."
+    }
+  },
+  "usufructuar-yield-utility": {
+    "definition": "Producir beneficios o utilidad, dicho de un bien.",
+    "synonyms": [
+      "rendir"
+    ],
+    "example": {
+      "word": "usufructuar",
+      "text": "La finca empezó a usufructuar."
+    },
+    "exampleSynonym": {
+      "word": "rendir",
+      "text": "La finca empezó a rendir."
+    }
+  },
+  "subsidiario-legal": {
+    "definition": "Que sustituye a otra responsabilidad principal.",
+    "synonyms": [
+      "supletorio"
+    ],
+    "example": {
+      "word": "subsidiario",
+      "text": "Tenía un deber subsidiario."
+    },
+    "exampleSynonym": {
+      "word": "supletorio",
+      "text": "Tenía un deber supletorio."
+    }
+  },
+  "maldadoso-evil-act-or-thing": {
+    "definition": "Que se hace con maldad.",
+    "synonyms": [
+      "malvado"
+    ],
+    "example": {
+      "word": "maldadoso",
+      "text": "Fue un acto maldadoso."
+    },
+    "exampleSynonym": {
+      "word": "malvado",
+      "text": "Fue un acto malvado."
+    }
+  },
+  "castano-persona-cabello": {
+    "definition": "Que tiene el pelo de color castaño.",
+    "synonyms": [
+      "de pelo castaño"
+    ],
+    "example": {
+      "word": "castaño",
+      "text": "Era un muchacho castaño."
+    },
+    "exampleSynonym": {
+      "word": "de pelo castaño",
+      "text": "Era un muchacho de pelo castaño."
+    }
+  },
+  "galante-woman-enjoys-flirting": {
+    "definition": "Que disfruta del coqueteo amoroso.",
+    "synonyms": [
+      "coqueta"
+    ],
+    "example": {
+      "word": "galante",
+      "text": "Era una mujer galante."
+    },
+    "exampleSynonym": {
+      "word": "coqueta",
+      "text": "Era una mujer coqueta."
+    }
+  },
+  "virulento-1555-2": {
+    "definition": "Que es grave o agresiva, como una infección.",
+    "synonyms": [
+      "grave"
+    ],
+    "example": {
+      "word": "virulenta",
+      "text": "Era una infección virulenta."
+    },
+    "exampleSynonym": {
+      "word": "grave",
+      "text": "Era una infección grave."
+    }
+  },
+  "coordinado-geometric-axis": {
+    "definition": "Que permite ubicar puntos en el espacio, dicho de un eje.",
+    "synonyms": [
+      "coordenado"
+    ],
+    "example": {
+      "word": "coordinado",
+      "text": "Dibujó un eje coordinado."
+    },
+    "exampleSynonym": {
+      "word": "coordenado",
+      "text": "Dibujó un eje coordenado."
+    }
+  },
+  "uvular-sound": {
+    "definition": "Que se produce al mover la úvula, dicho de un sonido.",
+    "synonyms": [
+      "articulado con la úvula"
+    ],
+    "example": {
+      "word": "uvular",
+      "text": "Pronunció un sonido uvular."
+    },
+    "exampleSynonym": {
+      "word": "articulado con la úvula",
+      "text": "Pronunció un sonido articulado con la úvula."
+    }
+  },
+  "gacho-2": {
+    "definition": "Que tiene uno o ambos cuernos inclinados hacia abajo.",
+    "synonyms": [
+      "cornigacho"
+    ],
+    "example": {
+      "word": "gacho",
+      "text": "Era un toro gacho."
+    },
+    "exampleSynonym": {
+      "word": "cornigacho",
+      "text": "Era un toro cornigacho."
+    }
+  },
+  "solariego-fundo-de-plena-propiedad": {
+    "definition": "Que pertenece plenamente a su dueño, dicho de un terreno.",
+    "synonyms": [
+      "de propiedad plena"
+    ],
+    "example": {
+      "word": "solariego",
+      "text": "Era un terreno solariego."
+    },
+    "exampleSynonym": {
+      "word": "de propiedad plena",
+      "text": "Era un terreno de propiedad plena."
+    }
+  },
+  "canariego-hide": {
+    "definition": "Que viene de una oveja muerta en una cañada.",
+    "synonyms": [
+      "de oveja cañariega"
+    ],
+    "example": {
+      "word": "cañariega",
+      "text": "Guardó la piel cañariega."
+    },
+    "exampleSynonym": {
+      "word": "de oveja cañariega",
+      "text": "Guardó la piel de oveja cañariega."
+    }
+  },
+  "severo": {
+    "definition": "Que es grave o intenso, como un problema.",
+    "synonyms": [
+      "grave"
+    ],
+    "example": {
+      "word": "severo",
+      "text": "Era un problema severo."
+    },
+    "exampleSynonym": {
+      "word": "grave",
+      "text": "Era un problema grave."
+    }
+  },
+  "frondoso": {
+    "definition": "Que tiene mucha vegetación, como un bosque.",
+    "synonyms": [
+      "espeso"
+    ],
+    "example": {
+      "word": "frondoso",
+      "text": "Cruzaron un bosque frondoso."
+    },
+    "exampleSynonym": {
+      "word": "espeso",
+      "text": "Cruzaron un bosque espeso."
+    }
+  },
+  "criticable": {
+    "definition": "Que merece críticas.",
+    "synonyms": [
+      "merece críticas"
+    ],
+    "example": {
+      "word": "criticable",
+      "text": "Era una decisión criticable."
+    },
+    "exampleSynonym": {
+      "word": "merece críticas",
+      "text": "Era una decisión que merece críticas."
+    }
+  },
+  "deleble": {
+    "definition": "Que se puede borrar con facilidad.",
+    "synonyms": [
+      "borrable"
+    ],
+    "example": {
+      "word": "deleble",
+      "text": "Era una marca deleble."
+    },
+    "exampleSynonym": {
+      "word": "borrable",
+      "text": "Era una marca borrable."
+    }
+  },
+  "demostrable": {
+    "definition": "Que se puede demostrar.",
+    "synonyms": [
+      "comprobable"
+    ],
+    "example": {
+      "word": "demostrable",
+      "text": "Era un hecho demostrable."
+    },
+    "exampleSynonym": {
+      "word": "comprobable",
+      "text": "Era un hecho comprobable."
+    }
+  },
+  "desmenuzable": {
+    "definition": "Que se puede dividir en trozos pequeños.",
+    "synonyms": [
+      "que se puede deshacer"
+    ],
+    "example": {
+      "word": "desmenuzable",
+      "text": "Era un material desmenuzable."
+    },
+    "exampleSynonym": {
+      "word": "que se puede deshacer",
+      "text": "Era un material que se puede deshacer."
+    }
+  },
+  "encasillable": {
+    "definition": "Que se puede colocar en un grupo.",
+    "synonyms": [
+      "clasificable"
+    ],
+    "example": {
+      "word": "encasillable",
+      "text": "Era un caso encasillable."
+    },
+    "exampleSynonym": {
+      "word": "clasificable",
+      "text": "Era un caso clasificable."
+    }
+  },
+  "sensibilidad-emotional-understanding": {
+    "definition": "Poder comprender los sentimientos de otras personas.",
+    "synonyms": [
+      "empatía"
+    ],
+    "example": {
+      "word": "sensibilidad",
+      "text": "Mostró sensibilidad ante su tristeza."
+    },
+    "exampleSynonym": {
+      "word": "empatía",
+      "text": "Mostró empatía ante su tristeza."
+    }
+  },
+  "salinidad-2": {
+    "definition": "Cantidad de sal que contiene algo.",
+    "synonyms": [
+      "contenido de sal"
+    ],
+    "example": {
+      "word": "salinidad",
+      "text": "Midieron la salinidad del agua."
+    },
+    "exampleSynonym": {
+      "word": "contenido de sal",
+      "text": "Midieron el contenido de sal del agua."
+    }
+  },
+  "rojez-2": {
+    "definition": "Color parecido al rojo.",
+    "synonyms": [
+      "tono rojo"
+    ],
+    "example": {
+      "word": "rojez",
+      "text": "Notó la rojez de la tela."
+    },
+    "exampleSynonym": {
+      "word": "tono rojo",
+      "text": "Notó el tono rojo de la tela."
+    }
+  },
+  "sutileza": {
+    "definition": "Delicadeza de algo poco evidente.",
+    "synonyms": [
+      "delicadeza"
+    ],
+    "example": {
+      "word": "sutileza",
+      "text": "Apreció la sutileza del comentario."
+    },
+    "exampleSynonym": {
+      "word": "delicadeza",
+      "text": "Apreció la delicadeza del comentario."
+    }
+  },
+  "trafago": {
+    "definition": "Ocupaciones que causan cansancio o molestia.",
+    "synonyms": [
+      "ajetreo"
+    ],
+    "example": {
+      "word": "tráfago",
+      "text": "Se cansó del tráfago diario."
+    },
+    "exampleSynonym": {
+      "word": "ajetreo",
+      "text": "Se cansó del ajetreo diario."
+    }
+  },
+  "cursilada": {
+    "definition": "Acción que muestra un gusto exagerado y poco natural.",
+    "synonyms": [
+      "acción cursi"
+    ],
+    "example": {
+      "word": "cursilada",
+      "text": "Le molestó aquella cursilada."
+    },
+    "exampleSynonym": {
+      "word": "acción cursi",
+      "text": "Le molestó aquella acción cursi."
+    }
+  },
+  "temporalidad": {
+    "definition": "Duración limitada a cierto tiempo.",
+    "synonyms": [
+      "transitoriedad"
+    ],
+    "example": {
+      "word": "temporalidad",
+      "text": "Estudió la temporalidad del empleo."
+    },
+    "exampleSynonym": {
+      "word": "transitoriedad",
+      "text": "Estudió la transitoriedad del empleo."
+    }
+  },
+  "santidad": {
+    "definition": "Cualidad de una persona considerada santa.",
+    "synonyms": [
+      "virtud religiosa"
+    ],
+    "example": {
+      "word": "santidad",
+      "text": "Admiraron su santidad."
+    },
+    "exampleSynonym": {
+      "word": "virtud religiosa",
+      "text": "Admiraron su virtud religiosa."
+    }
+  },
+  "esterilidad-lack-of-results-or-production": {
+    "definition": "Falta de resultados o producción.",
+    "synonyms": [
+      "falta de productividad"
+    ],
+    "example": {
+      "word": "esterilidad",
+      "text": "Criticó la esterilidad del trabajo."
+    },
+    "exampleSynonym": {
+      "word": "falta de productividad",
+      "text": "Criticó la falta de productividad del trabajo."
+    }
+  },
+  "bicefalia-two-leaders": {
+    "definition": "Dirección de una organización por dos personas.",
+    "synonyms": [
+      "doble dirección"
+    ],
+    "example": {
+      "word": "bicefalia",
+      "text": "La bicefalia complicó las decisiones."
+    },
+    "exampleSynonym": {
+      "word": "doble dirección",
+      "text": "La doble dirección complicó las decisiones."
+    }
+  },
+  "vileza-quality-of-being-vile": {
+    "definition": "Conducta baja o deshonesta.",
+    "synonyms": [
+      "maldad"
+    ],
+    "example": {
+      "word": "vileza",
+      "text": "Denunció la vileza del gesto."
+    },
+    "exampleSynonym": {
+      "word": "maldad",
+      "text": "Denunció la maldad del gesto."
+    }
+  },
+  "cristianismo-community": {
+    "definition": "Personas que siguen la religión cristiana.",
+    "synonyms": [
+      "grupo de cristianos"
+    ],
+    "example": {
+      "word": "cristianismo",
+      "text": "El cristianismo local se reunió."
+    },
+    "exampleSynonym": {
+      "word": "grupo de cristianos",
+      "text": "El grupo de cristianos local se reunió."
+    }
+  },
+  "monjio-community-of-nuns": {
+    "definition": "Grupo de mujeres que viven como monjas.",
+    "synonyms": [
+      "grupo de monjas"
+    ],
+    "example": {
+      "word": "monjío",
+      "text": "El monjío vivía allí."
+    },
+    "exampleSynonym": {
+      "word": "grupo de monjas",
+      "text": "El grupo de monjas vivía allí."
+    }
+  },
+  "textura-threads-in-fabric": {
+    "definition": "Orden en que se colocan los hilos de una tela.",
+    "synonyms": [
+      "trama"
+    ],
+    "example": {
+      "word": "textura",
+      "text": "Observó la textura de la tela."
+    },
+    "exampleSynonym": {
+      "word": "trama",
+      "text": "Observó la trama de la tela."
+    }
+  },
+  "tejedura-thread-arrangement": {
+    "definition": "Orden en que están los hilos de una tela.",
+    "synonyms": [
+      "trama"
+    ],
+    "example": {
+      "word": "tejedura",
+      "text": "Estudió la tejedura del tejido."
+    },
+    "exampleSynonym": {
+      "word": "trama",
+      "text": "Estudió la trama del tejido."
+    }
+  },
+  "registro-8": {
+    "definition": "Manera de expresarse adecuada a una situación.",
+    "synonyms": [
+      "estilo"
+    ],
+    "example": {
+      "word": "registro",
+      "text": "Usó un registro formal."
+    },
+    "exampleSynonym": {
+      "word": "estilo",
+      "text": "Usó un estilo formal."
+    }
+  },
+  "rejeria-2": {
+    "definition": "Verjas y otras obras hechas por un rejero.",
+    "synonyms": [
+      "obras de forja"
+    ],
+    "example": {
+      "word": "rejería",
+      "text": "Restauraron la rejería del edificio."
+    },
+    "exampleSynonym": {
+      "word": "obras de forja",
+      "text": "Restauraron las obras de forja del edificio."
+    }
+  },
+  "relajo-2": {
+    "definition": "Falta de rigor al cumplir reglas.",
+    "synonyms": [
+      "falta de rigor"
+    ],
+    "example": {
+      "word": "relajo",
+      "text": "Criticó el relajo en las normas."
+    },
+    "exampleSynonym": {
+      "word": "falta de rigor",
+      "text": "Criticó la falta de rigor en las normas."
+    }
+  },
+  "reniego-2": {
+    "definition": "Rechazo o abandono de una causa o creencia.",
+    "synonyms": [
+      "renuncia"
+    ],
+    "example": {
+      "word": "reniego",
+      "text": "Su reniego de la causa sorprendió."
+    },
+    "exampleSynonym": {
+      "word": "renuncia",
+      "text": "Su renuncia a la causa sorprendió."
+    }
+  },
+  "doblez-figurado": {
+    "definition": "Falta de sinceridad o intención engañosa.",
+    "synonyms": [
+      "falsedad"
+    ],
+    "example": {
+      "word": "doblez",
+      "text": "Rechazó su doblez."
+    },
+    "exampleSynonym": {
+      "word": "falsedad",
+      "text": "Rechazó su falsedad."
+    }
+  },
+  "civilizacion-process-sense": {
+    "definition": "Difusión de conocimientos y nuevas formas de vida.",
+    "synonyms": [
+      "instrucción"
+    ],
+    "example": {
+      "word": "civilización",
+      "text": "El texto describe la civilización del pueblo."
+    },
+    "exampleSynonym": {
+      "word": "instrucción",
+      "text": "El texto describe la instrucción del pueblo."
+    }
+  },
+  "tenido": {
+    "definition": "Dar color a una tela, cabello u otra cosa.",
+    "synonyms": [
+      "tintura"
+    ],
+    "example": {
+      "word": "teñido",
+      "text": "El teñido de la tela tardó horas."
+    },
+    "exampleSynonym": {
+      "word": "tintura",
+      "text": "La tintura de la tela tardó horas."
+    }
+  },
+  "inmadurez-psicologica": {
+    "definition": "Falta de madurez al pensar o comportarse.",
+    "synonyms": [
+      "falta de madurez"
+    ],
+    "example": {
+      "word": "inmadurez",
+      "text": "Notó su inmadurez al decidir."
+    },
+    "exampleSynonym": {
+      "word": "falta de madurez",
+      "text": "Notó su falta de madurez al decidir."
+    }
+  },
+  "simbologia-conjunto": {
+    "definition": "Símbolos propios de una materia o cultura.",
+    "synonyms": [
+      "sistema de símbolos"
+    ],
+    "example": {
+      "word": "simbología",
+      "text": "Estudió la simbología del cuadro."
+    },
+    "exampleSynonym": {
+      "word": "sistema de símbolos",
+      "text": "Estudió el sistema de símbolos del cuadro."
+    }
+  },
+  "tonsura-acto-de-tonsurar": {
+    "definition": "Cortar parte del cabello como señal religiosa.",
+    "synonyms": [
+      "corte de cabello"
+    ],
+    "example": {
+      "word": "tonsura",
+      "text": "La tonsura se hizo en la ceremonia."
+    },
+    "exampleSynonym": {
+      "word": "corte de cabello",
+      "text": "El corte de cabello se hizo en la ceremonia."
+    }
+  },
+  "revalida-accion-validar": {
+    "definition": "Confirmar otra vez la validez de un título.",
+    "synonyms": [
+      "renovación de validez"
+    ],
+    "example": {
+      "word": "reválida",
+      "text": "Solicitó la reválida del título."
+    },
+    "exampleSynonym": {
+      "word": "renovación de validez",
+      "text": "Solicitó la renovación de validez del título."
+    }
+  },
+  "vanidad-falta-fundamento": {
+    "definition": "Falta de valor, utilidad o fundamento.",
+    "synonyms": [
+      "futilidad"
+    ],
+    "example": {
+      "word": "vanidad",
+      "text": "Reconoció la vanidad del intento."
+    },
+    "exampleSynonym": {
+      "word": "futilidad",
+      "text": "Reconoció la futilidad del intento."
+    }
+  },
+  "sinsabor-falta-sabor": {
+    "definition": "Falta de sabor en una comida o bebida.",
+    "synonyms": [
+      "falta de sabor"
+    ],
+    "example": {
+      "word": "sinsabor",
+      "text": "Notó el sinsabor del caldo."
+    },
+    "exampleSynonym": {
+      "word": "falta de sabor",
+      "text": "Notó la falta de sabor del caldo."
+    }
+  },
+  "vaguedad-falta-precision": {
+    "definition": "Falta de claridad en una idea o explicación.",
+    "synonyms": [
+      "imprecisión"
+    ],
+    "example": {
+      "word": "vaguedad",
+      "text": "Criticó la vaguedad de la respuesta."
+    },
+    "exampleSynonym": {
+      "word": "imprecisión",
+      "text": "Criticó la imprecisión de la respuesta."
+    }
+  },
+  "seso-juicio-o-prudencia": {
+    "definition": "Capacidad de pensar y actuar con prudencia.",
+    "synonyms": [
+      "juicio"
+    ],
+    "example": {
+      "word": "seso",
+      "text": "Actuó con seso."
+    },
+    "exampleSynonym": {
+      "word": "juicio",
+      "text": "Actuó con juicio."
+    }
+  },
+  "yunta-pareja-inseparable": {
+    "definition": "Dos personas o cosas que suelen ir juntas.",
+    "synonyms": [
+      "pareja"
+    ],
+    "example": {
+      "word": "yunta",
+      "text": "Formaban una yunta inseparable."
+    },
+    "exampleSynonym": {
+      "word": "pareja",
+      "text": "Formaban una pareja inseparable."
+    }
+  },
+  "asomo-aparicion": {
+    "definition": "Aparecer o dejarse ver por un momento.",
+    "synonyms": [
+      "aparición"
+    ],
+    "example": {
+      "word": "asomo",
+      "text": "Su asomo sorprendió al grupo."
+    },
+    "exampleSynonym": {
+      "word": "aparición",
+      "text": "Su aparición sorprendió al grupo."
+    }
+  },
+  "ineducado": {
+    "definition": "Que tiene poca educación o formación.",
+    "synonyms": [
+      "poco instruido"
+    ],
+    "example": {
+      "word": "ineducado",
+      "text": "Era un joven ineducado."
+    },
+    "exampleSynonym": {
+      "word": "poco instruido",
+      "text": "Era un joven poco instruido."
+    }
+  },
+  "alcanzable": {
+    "definition": "Que se puede conseguir.",
+    "synonyms": [
+      "posible"
+    ],
+    "example": {
+      "word": "alcanzable",
+      "text": "Era una meta alcanzable."
+    },
+    "exampleSynonym": {
+      "word": "posible",
+      "text": "Era una meta posible."
+    }
+  },
+  "antojadizo": {
+    "definition": "Que tiene deseos cambiantes con frecuencia.",
+    "synonyms": [
+      "caprichoso"
+    ],
+    "example": {
+      "word": "antojadizo",
+      "text": "Era un niño antojadizo."
+    },
+    "exampleSynonym": {
+      "word": "caprichoso",
+      "text": "Era un niño caprichoso."
+    }
+  },
+  "audible": {
+    "definition": "Que se puede oír.",
+    "synonyms": [
+      "perceptible al oído"
+    ],
+    "example": {
+      "word": "audible",
+      "text": "Era un sonido audible."
+    },
+    "exampleSynonym": {
+      "word": "perceptible al oído",
+      "text": "Era un sonido perceptible al oído."
+    }
+  },
+  "barbicano": {
+    "definition": "Que tiene canas en la barba.",
+    "synonyms": [
+      "de barba canosa"
+    ],
+    "example": {
+      "word": "barbicano",
+      "text": "Era un hombre barbicano."
+    },
+    "exampleSynonym": {
+      "word": "de barba canosa",
+      "text": "Era un hombre de barba canosa."
+    }
+  },
+  "barbirrubio": {
+    "definition": "Que tiene la barba rubia.",
+    "synonyms": [
+      "de barba rubia"
+    ],
+    "example": {
+      "word": "barbirrubio",
+      "text": "Era un hombre barbirrubio."
+    },
+    "exampleSynonym": {
+      "word": "de barba rubia",
+      "text": "Era un hombre de barba rubia."
+    }
+  },
+  "barbirrucio": {
+    "definition": "Que tiene pelos blancos y negros en la barba.",
+    "synonyms": [
+      "de barba entrecana"
+    ],
+    "example": {
+      "word": "barbirrucio",
+      "text": "Era un hombre barbirrucio."
+    },
+    "exampleSynonym": {
+      "word": "de barba entrecana",
+      "text": "Era un hombre de barba entrecana."
+    }
+  },
+  "barbitaheno": {
+    "definition": "Que tiene la barba rojiza.",
+    "synonyms": [
+      "de barba rojiza"
+    ],
+    "example": {
+      "word": "barbitaheño",
+      "text": "Era un hombre barbitaheño."
+    },
+    "exampleSynonym": {
+      "word": "de barba rojiza",
+      "text": "Era un hombre de barba rojiza."
+    }
+  },
+  "cascarudo": {
+    "definition": "Que tiene una cáscara gruesa.",
+    "synonyms": [
+      "de cáscara gruesa"
+    ],
+    "example": {
+      "word": "cascarudo",
+      "text": "Era un fruto cascarudo."
+    },
+    "exampleSynonym": {
+      "word": "de cáscara gruesa",
+      "text": "Era un fruto de cáscara gruesa."
+    }
+  },
+  "cejudo": {
+    "definition": "Que tiene las cejas largas y pobladas.",
+    "synonyms": [
+      "de cejas pobladas"
+    ],
+    "example": {
+      "word": "cejudo",
+      "text": "Era un hombre cejudo."
+    },
+    "exampleSynonym": {
+      "word": "de cejas pobladas",
+      "text": "Era un hombre de cejas pobladas."
+    }
+  },
+  "chocolateado": {
+    "definition": "Que tiene chocolate.",
+    "synonyms": [
+      "con chocolate"
+    ],
+    "example": {
+      "word": "chocolateado",
+      "text": "Tomó un postre chocolateado."
+    },
+    "exampleSynonym": {
+      "word": "con chocolate",
+      "text": "Tomó un postre con chocolate."
+    }
+  },
+  "clivoso": {
+    "definition": "Que está en cuesta. Se usa en textos literarios.",
+    "synonyms": [
+      "inclinado"
+    ],
+    "example": {
+      "word": "clivoso",
+      "text": "Era un camino clivoso."
+    },
+    "exampleSynonym": {
+      "word": "inclinado",
+      "text": "Era un camino inclinado."
+    }
+  },
+  "cognoscible": {
+    "definition": "Que se puede conocer.",
+    "synonyms": [
+      "conocible"
+    ],
+    "example": {
+      "word": "cognoscible",
+      "text": "Era un hecho cognoscible."
+    },
+    "exampleSynonym": {
+      "word": "conocible",
+      "text": "Era un hecho conocible."
+    }
+  },
+  "colindante": {
+    "definition": "Que está junto a otro terreno o lugar.",
+    "synonyms": [
+      "vecino"
+    ],
+    "example": {
+      "word": "colindante",
+      "text": "Compró el terreno colindante."
+    },
+    "exampleSynonym": {
+      "word": "vecino",
+      "text": "Compró el terreno vecino."
+    }
+  },
+  "comarcano": {
+    "definition": "Que está cerca de otro lugar.",
+    "synonyms": [
+      "cercano"
+    ],
+    "example": {
+      "word": "comarcano",
+      "text": "Visitó un pueblo comarcano."
+    },
+    "exampleSynonym": {
+      "word": "cercano",
+      "text": "Visitó un pueblo cercano."
+    }
+  },
+  "computable": {
+    "definition": "Que se puede calcular o contar.",
+    "synonyms": [
+      "calculable"
+    ],
+    "example": {
+      "word": "computable",
+      "text": "Era un gasto computable."
+    },
+    "exampleSynonym": {
+      "word": "calculable",
+      "text": "Era un gasto calculable."
+    }
+  },
+  "inteligible": {
+    "definition": "Que se puede comprender con facilidad.",
+    "synonyms": [
+      "comprensible"
+    ],
+    "example": {
+      "word": "inteligible",
+      "text": "Era una explicación inteligible."
+    },
+    "exampleSynonym": {
+      "word": "comprensible",
+      "text": "Era una explicación comprensible."
+    }
+  },
+  "lavable": {
+    "definition": "Que se puede limpiar con agua u otro líquido.",
+    "synonyms": [
+      "que se puede lavar"
+    ],
+    "example": {
+      "word": "lavable",
+      "text": "Era una tela lavable."
+    },
+    "exampleSynonym": {
+      "word": "que se puede lavar",
+      "text": "Era una tela que se puede lavar."
+    }
+  }
+}

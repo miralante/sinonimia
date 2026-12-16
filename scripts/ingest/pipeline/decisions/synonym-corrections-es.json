@@ -258640,9 +258640,7 @@
   },
   {
     "entry": "alcanzable",
-    "remove": [
-      "alcanzadizo"
-    ],
+    "remove": [],
     "set": {
       "definition": "Que se puede alcanzar o conseguir con facilidad.",
       "synonyms": [
