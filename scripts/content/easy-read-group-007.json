@@ -16,15 +16,15 @@
   "rebatina": {
     "definition": "Acción de coger algo deprisa cuando muchos lo quieren.",
     "synonyms": [
-      "recogida apresurada"
+      "carrera por coger"
     ],
     "example": {
       "word": "rebatiña",
-      "text": "Se armó una rebatiña por los regalos."
+      "text": "Hubo una rebatiña por los regalos."
     },
     "exampleSynonym": {
-      "word": "recogida apresurada",
-      "text": "Se armó una recogida apresurada de regalos."
+      "word": "carrera por coger",
+      "text": "Hubo una carrera por coger los regalos."
     }
   },
   "refrendo": {
@@ -114,8 +114,7 @@
   "sahumerio": {
     "definition": "Acción de perfumar o limpiar con humo aromático.",
     "synonyms": [
-      "perfume con humo",
-      "perfumar con humo"
+      "perfume con humo"
     ],
     "example": {
       "word": "sahumerio",
@@ -274,16 +273,15 @@
   "acostada": {
     "definition": "Acción de meterse en la cama para dormir.",
     "synonyms": [
-      "dormida",
-      "noche"
+      "hora de acostarse"
     ],
     "example": {
       "word": "acostada",
       "text": "La acostada del niño fue temprana."
     },
     "exampleSynonym": {
-      "word": "dormida",
-      "text": "La dormida del niño fue temprana."
+      "word": "hora de acostarse",
+      "text": "La hora de acostarse del niño fue temprana."
     }
   },
   "calada": {
@@ -317,16 +315,15 @@
   "comodidad": {
     "definition": "Estado de bienestar físico y descanso.",
     "synonyms": [
-      "bienestar",
-      "sensación de bienestar"
+      "bienestar"
     ],
     "example": {
       "word": "comodidad",
-      "text": "Se sentó con comodidad."
+      "text": "Buscaba comodidad en el sofá."
     },
     "exampleSynonym": {
       "word": "bienestar",
-      "text": "Se sentó con bienestar."
+      "text": "Buscaba bienestar en el sofá."
     }
   },
   "cruza": {
@@ -574,9 +571,7 @@
   "integridad": {
     "definition": "Estado de algo completo y sin daños.",
     "synonyms": [
-      "estado intacto",
-      "entereza",
-      "completitud"
+      "estado intacto"
     ],
     "example": {
       "word": "integridad",
@@ -622,16 +617,15 @@
   "letargo": {
     "definition": "Estado de sueño profundo o poca actividad.",
     "synonyms": [
-      "somnolencia",
-      "inactividad"
+      "somnolencia"
     ],
     "example": {
       "word": "letargo",
-      "text": "El animal salió de su letargo."
+      "text": "El animal seguía en letargo."
     },
     "exampleSynonym": {
       "word": "somnolencia",
-      "text": "El animal salió de su somnolencia."
+      "text": "El animal seguía en somnolencia."
     }
   },
   "levantada": {
@@ -742,16 +736,15 @@
   "plenitud": {
     "definition": "Estado de algo que está completo.",
     "synonyms": [
-      "totalidad",
-      "integridad"
+      "totalidad"
     ],
     "example": {
       "word": "plenitud",
-      "text": "El depósito estaba en su plenitud."
+      "text": "Estudió la plenitud del conjunto."
     },
     "exampleSynonym": {
       "word": "totalidad",
-      "text": "El depósito estaba en su totalidad."
+      "text": "Estudió la totalidad del conjunto."
     }
   },
   "pobreza": {
@@ -802,16 +795,15 @@
   "prosa": {
     "definition": "Forma de escribir sin seguir las reglas del verso.",
     "synonyms": [
-      "texto no versificado",
-      "narrativa"
+      "texto no versificado"
     ],
     "example": {
       "word": "prosa",
-      "text": "El relato está en prosa."
+      "text": "Leyó un ejemplo de prosa."
     },
     "exampleSynonym": {
       "word": "texto no versificado",
-      "text": "El relato es un texto no versificado."
+      "text": "Leyó un ejemplo de texto no versificado."
     }
   },
   "prosperidad": {
@@ -833,8 +825,7 @@
   "quema": {
     "definition": "Acción de quemar algo.",
     "synonyms": [
-      "combustión",
-      "acción de quemar"
+      "combustión"
     ],
     "example": {
       "word": "quema",
@@ -906,15 +897,15 @@
   "sobriedad": {
     "definition": "Estado de quien no está bajo los efectos del alcohol.",
     "synonyms": [
-      "lucidez"
+      "estado sobrio"
     ],
     "example": {
       "word": "sobriedad",
-      "text": "Mantuvo la sobriedad durante la cena."
+      "text": "El informe confirmó su sobriedad."
     },
     "exampleSynonym": {
-      "word": "lucidez",
-      "text": "Mantuvo la lucidez durante la cena."
+      "word": "estado sobrio",
+      "text": "El informe confirmó su estado sobrio."
     }
   },
   "subida": {
@@ -933,9 +924,8 @@
     }
   },
   "textura": {
-    "definition": "Forma de tejer una tela.",
+    "definition": "Acción de tejer una tela.",
     "synonyms": [
-      "tejido",
       "acción de tejer"
     ],
     "example": {
@@ -943,8 +933,8 @@
       "text": "La textura de la tela llevó horas."
     },
     "exampleSynonym": {
-      "word": "tejido",
-      "text": "El tejido de la tela llevó horas."
+      "word": "acción de tejer",
+      "text": "La acción de tejer la tela llevó horas."
     }
   },
   "tinte": {
@@ -1139,7 +1129,6 @@
   "microgravedad": {
     "definition": "Situación en que los cuerpos parecen pesar muy poco.",
     "synonyms": [
-      "peso casi nulo",
       "gravedad muy reducida"
     ],
     "example": {
@@ -1147,22 +1136,22 @@
       "text": "La nave experimentó microgravedad."
     },
     "exampleSynonym": {
-      "word": "peso casi nulo",
-      "text": "La nave experimentó un peso casi nulo."
+      "word": "gravedad muy reducida",
+      "text": "La nave experimentó gravedad muy reducida."
     }
   },
   "reventa": {
     "definition": "Acción de vender algo que ya se había comprado.",
     "synonyms": [
-      "venta de segunda mano"
+      "venta posterior"
     ],
     "example": {
       "word": "reventa",
       "text": "La reventa de entradas terminó ayer."
     },
     "exampleSynonym": {
-      "word": "venta de segunda mano",
-      "text": "La venta de segunda mano de entradas terminó ayer."
+      "word": "venta posterior",
+      "text": "La venta posterior de entradas terminó ayer."
     }
   },
   "robinsonismo": {
@@ -1288,11 +1277,11 @@
     ],
     "example": {
       "word": "arrastrapiés",
-      "text": "Su arrastrapiés se oía en el pasillo."
+      "text": "Se oía su arrastrapiés en el pasillo."
     },
     "exampleSynonym": {
       "word": "paso arrastrado",
-      "text": "Su paso arrastrado se oía en el pasillo."
+      "text": "Se oía su paso arrastrado en el pasillo."
     }
   },
   "arrimadura": {
