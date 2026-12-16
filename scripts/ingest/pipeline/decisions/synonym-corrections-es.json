@@ -145748,9 +145748,7 @@
   },
   {
     "entry": "parir-2",
-    "remove": [
-      "aovar"
-    ],
+    "remove": [],
     "set": {
       "synonyms": [
         "poner huevos"

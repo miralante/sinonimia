@@ -1,0 +1,1402 @@
+{
+  "zullon": {
+    "definition": "Que expulsa gases con frecuencia.",
+    "synonyms": [
+      "flatulento"
+    ],
+    "example": {
+      "word": "zullón",
+      "text": "Era un hombre zullón."
+    },
+    "exampleSynonym": {
+      "word": "flatulento",
+      "text": "Era un hombre flatulento."
+    }
+  },
+  "patiestevado": {
+    "definition": "Que tiene las piernas arqueadas.",
+    "synonyms": [
+      "de piernas arqueadas"
+    ],
+    "example": {
+      "word": "patiestevado",
+      "text": "Era un hombre patiestevado."
+    },
+    "exampleSynonym": {
+      "word": "de piernas arqueadas",
+      "text": "Era un hombre de piernas arqueadas."
+    }
+  },
+  "recesivo": {
+    "definition": "Que queda oculto si está presente un rasgo dominante.",
+    "synonyms": [
+      "no dominante"
+    ],
+    "example": {
+      "word": "recesivo",
+      "text": "Era un rasgo recesivo."
+    },
+    "exampleSynonym": {
+      "word": "no dominante",
+      "text": "Era un rasgo no dominante."
+    }
+  },
+  "poliadelfos": {
+    "definition": "Que tiene estambres unidos en varios grupos.",
+    "synonyms": [
+      "estambres unidos en grupos"
+    ],
+    "example": {
+      "word": "poliadelfas",
+      "text": "Eran flores poliadelfas."
+    },
+    "exampleSynonym": {
+      "word": "estambres unidos en grupos",
+      "text": "Eran flores con estambres unidos en grupos."
+    }
+  },
+  "despezonar-2": {
+    "definition": "Romper o perder el pezón de una fruta.",
+    "synonyms": [
+      "perder el pezón"
+    ],
+    "example": {
+      "word": "despezonar",
+      "text": "La fruta empezó a despezonarse."
+    },
+    "exampleSynonym": {
+      "word": "perder el pezón",
+      "text": "La fruta empezó a perder el pezón."
+    }
+  },
+  "dextrogiro-2": {
+    "definition": "Que desvía hacia la derecha la luz polarizada.",
+    "synonyms": [
+      "desvía hacia la derecha"
+    ],
+    "example": {
+      "word": "dextrógira",
+      "text": "La sustancia es dextrógira."
+    },
+    "exampleSynonym": {
+      "word": "desvía hacia la derecha",
+      "text": "La sustancia desvía hacia la derecha la luz polarizada."
+    }
+  },
+  "enconarse-herida": {
+    "definition": "Inflamarse o empeorar una herida.",
+    "synonyms": [
+      "inflamarse"
+    ],
+    "example": {
+      "word": "enconarse",
+      "text": "La herida empezó a enconarse."
+    },
+    "exampleSynonym": {
+      "word": "inflamarse",
+      "text": "La herida empezó a inflamarse."
+    }
+  },
+  "engarrotar-pronominal-2344": {
+    "definition": "Quedar rígida una parte del cuerpo por el frío.",
+    "synonyms": [
+      "entumecerse"
+    ],
+    "example": {
+      "word": "engarrotar",
+      "text": "Las manos empezaron a engarrotarse."
+    },
+    "exampleSynonym": {
+      "word": "entumecerse",
+      "text": "Las manos empezaron a entumecerse."
+    }
+  },
+  "perpetuo-3": {
+    "definition": "Que no está sujeto a una nueva elección.",
+    "synonyms": [
+      "sin reelección"
+    ],
+    "example": {
+      "word": "perpetuo",
+      "text": "Era un cargo perpetuo."
+    },
+    "exampleSynonym": {
+      "word": "sin reelección",
+      "text": "Era un cargo sin reelección."
+    }
+  },
+  "picaresco-2": {
+    "definition": "Que cuenta las aventuras de personajes pícaros.",
+    "synonyms": [
+      "de pícaros"
+    ],
+    "example": {
+      "word": "picaresco",
+      "text": "Leyó un relato picaresco."
+    },
+    "exampleSynonym": {
+      "word": "de pícaros",
+      "text": "Leyó un relato de pícaros."
+    }
+  },
+  "pio-3": {
+    "definition": "Que tiene pelo blanco con manchas de otro color.",
+    "synonyms": [
+      "manchado"
+    ],
+    "example": {
+      "word": "pío",
+      "text": "Vio un caballo pío."
+    },
+    "exampleSynonym": {
+      "word": "manchado",
+      "text": "Vio un caballo manchado."
+    }
+  },
+  "plebeyo-4": {
+    "definition": "Que parece vulgar o poco refinado.",
+    "synonyms": [
+      "vulgar"
+    ],
+    "example": {
+      "word": "plebeyo",
+      "text": "Le pareció un gesto plebeyo."
+    },
+    "exampleSynonym": {
+      "word": "vulgar",
+      "text": "Le pareció un gesto vulgar."
+    }
+  },
+  "ponedor-2": {
+    "definition": "Que pone huevos, como una gallina.",
+    "synonyms": [
+      "que pone huevos"
+    ],
+    "example": {
+      "word": "ponedor",
+      "text": "Tenía una gallina ponedora."
+    },
+    "exampleSynonym": {
+      "word": "que pone huevos",
+      "text": "Tenía una gallina que pone huevos."
+    }
+  },
+  "portero-3": {
+    "definition": "Que no se ha cocido bastante, como un ladrillo.",
+    "synonyms": [
+      "poco cocido"
+    ],
+    "example": {
+      "word": "portero",
+      "text": "Era un ladrillo portero."
+    },
+    "exampleSynonym": {
+      "word": "poco cocido",
+      "text": "Era un ladrillo poco cocido."
+    }
+  },
+  "postverbal-derivado": {
+    "definition": "Que se forma a partir de un verbo.",
+    "synonyms": [
+      "derivada de un verbo"
+    ],
+    "example": {
+      "word": "postverbal",
+      "text": "Era una palabra postverbal."
+    },
+    "exampleSynonym": {
+      "word": "derivada de un verbo",
+      "text": "Era una palabra derivada de un verbo."
+    }
+  },
+  "practicable-camino": {
+    "definition": "Que se puede recorrer, como un camino.",
+    "synonyms": [
+      "transitable"
+    ],
+    "example": {
+      "word": "practicable",
+      "text": "El camino era practicable."
+    },
+    "exampleSynonym": {
+      "word": "transitable",
+      "text": "El camino era transitable."
+    }
+  },
+  "quebradizo-4": {
+    "definition": "Que hace adornos cantados con facilidad.",
+    "synonyms": [
+      "ágil al cantar"
+    ],
+    "example": {
+      "word": "quebradiza",
+      "text": "Tenía una voz quebradiza."
+    },
+    "exampleSynonym": {
+      "word": "ágil al cantar",
+      "text": "Tenía una voz ágil al cantar."
+    }
+  },
+  "misero-2": {
+    "definition": "Que solo cobra el pago por celebrar misa, dicho de un sacerdote.",
+    "synonyms": [
+      "que solo cobra por la misa"
+    ],
+    "example": {
+      "word": "mísero",
+      "text": "Era un sacerdote mísero."
+    },
+    "exampleSynonym": {
+      "word": "que solo cobra por la misa",
+      "text": "Era un sacerdote que solo cobra por la misa."
+    }
+  },
+  "mistagogico-2": {
+    "definition": "Que revela una doctrina oculta.",
+    "synonyms": [
+      "que revela misterios"
+    ],
+    "example": {
+      "word": "mistagógico",
+      "text": "Leyó un texto mistagógico."
+    },
+    "exampleSynonym": {
+      "word": "que revela misterios",
+      "text": "Leyó un texto que revela misterios."
+    }
+  },
+  "mistico-5": {
+    "definition": "Que escribe sobre la vida espiritual.",
+    "synonyms": [
+      "de literatura espiritual"
+    ],
+    "example": {
+      "word": "místico",
+      "text": "Era un autor místico."
+    },
+    "exampleSynonym": {
+      "word": "de literatura espiritual",
+      "text": "Era un autor de literatura espiritual."
+    }
+  },
+  "mocoso-2": {
+    "definition": "Que se atreve demasiado o desobedece, dicho de un niño.",
+    "synonyms": [
+      "desobediente"
+    ],
+    "example": {
+      "word": "mocoso",
+      "text": "Era un niño mocoso."
+    },
+    "exampleSynonym": {
+      "word": "desobediente",
+      "text": "Era un niño desobediente."
+    }
+  },
+  "monocular-2": {
+    "definition": "Que permite mirar con un solo ojo.",
+    "synonyms": [
+      "para un ojo"
+    ],
+    "example": {
+      "word": "monocular",
+      "text": "Usó un aparato monocular."
+    },
+    "exampleSynonym": {
+      "word": "para un ojo",
+      "text": "Usó un aparato para un ojo."
+    }
+  },
+  "monoculo-2": {
+    "definition": "Que tiene un solo ojo.",
+    "synonyms": [
+      "de un solo ojo"
+    ],
+    "example": {
+      "word": "monócula",
+      "text": "Era una persona monócula."
+    },
+    "exampleSynonym": {
+      "word": "de un solo ojo",
+      "text": "Era una persona de un solo ojo."
+    }
+  },
+  "monolingue-3": {
+    "definition": "Que enseña en una sola lengua.",
+    "synonyms": [
+      "de una lengua"
+    ],
+    "example": {
+      "word": "monolingüe",
+      "text": "Era una escuela monolingüe."
+    },
+    "exampleSynonym": {
+      "word": "de una lengua",
+      "text": "Era una escuela de una lengua."
+    }
+  },
+  "monolingue-4": {
+    "definition": "Que se imparte en una sola lengua.",
+    "synonyms": [
+      "en una lengua"
+    ],
+    "example": {
+      "word": "monolingüe",
+      "text": "Era una enseñanza monolingüe."
+    },
+    "exampleSynonym": {
+      "word": "en una lengua",
+      "text": "Era una enseñanza en una lengua."
+    }
+  },
+  "monosilabico-2": {
+    "definition": "Que tiene palabras de una sola sílaba, dicho de un idioma.",
+    "synonyms": [
+      "de palabras de una sílaba"
+    ],
+    "example": {
+      "word": "monosilábico",
+      "text": "Era un idioma monosilábico."
+    },
+    "exampleSynonym": {
+      "word": "de palabras de una sílaba",
+      "text": "Era un idioma de palabras de una sílaba."
+    }
+  },
+  "mortecino-2": {
+    "definition": "Que tiene poca luz o intensidad.",
+    "synonyms": [
+      "apagado"
+    ],
+    "example": {
+      "word": "mortecino",
+      "text": "Era un color mortecino."
+    },
+    "exampleSynonym": {
+      "word": "apagado",
+      "text": "Era un color apagado."
+    }
+  },
+  "multigrado-class": {
+    "definition": "Que reúne a estudiantes de distintos cursos.",
+    "synonyms": [
+      "con varios cursos"
+    ],
+    "example": {
+      "word": "multigrado",
+      "text": "Era una clase multigrado."
+    },
+    "exampleSynonym": {
+      "word": "con varios cursos",
+      "text": "Era una clase con varios cursos."
+    }
+  },
+  "nacer-river": {
+    "definition": "Empezar un río su curso en un lugar.",
+    "synonyms": [
+      "origina"
+    ],
+    "example": {
+      "word": "nace",
+      "text": "El río nace en la sierra."
+    },
+    "exampleSynonym": {
+      "word": "origina",
+      "text": "El río se origina en la sierra."
+    }
+  },
+  "naufragar-fracasar": {
+    "definition": "Fracasar un intento o negocio.",
+    "synonyms": [
+      "fracasó"
+    ],
+    "example": {
+      "word": "naufragó",
+      "text": "El proyecto naufragó al final."
+    },
+    "exampleSynonym": {
+      "word": "fracasó",
+      "text": "El proyecto fracasó al final."
+    }
+  },
+  "neolatino-lengua": {
+    "definition": "Que viene del latín, dicho de una lengua.",
+    "synonyms": [
+      "derivada del latín"
+    ],
+    "example": {
+      "word": "neolatina",
+      "text": "Era una lengua neolatina."
+    },
+    "exampleSynonym": {
+      "word": "derivada del latín",
+      "text": "Era una lengua derivada del latín."
+    }
+  },
+  "oficioso-no-oficial": {
+    "definition": "Que viene de alguien autorizado, sin confirmación oficial.",
+    "synonyms": [
+      "extraoficial"
+    ],
+    "example": {
+      "word": "oficioso",
+      "text": "Era un informe oficioso."
+    },
+    "exampleSynonym": {
+      "word": "extraoficial",
+      "text": "Era un informe extraoficial."
+    }
+  },
+  "operoso-task": {
+    "definition": "Que exige mucho trabajo o esfuerzo.",
+    "synonyms": [
+      "trabajosa"
+    ],
+    "example": {
+      "word": "operosa",
+      "text": "Fue una tarea operosa."
+    },
+    "exampleSynonym": {
+      "word": "trabajosa",
+      "text": "Fue una tarea trabajosa."
+    }
+  },
+  "optativo-desiderative": {
+    "definition": "Que expresa un deseo o una petición.",
+    "synonyms": [
+      "de deseo"
+    ],
+    "example": {
+      "word": "optativa",
+      "text": "Era una oración optativa."
+    },
+    "exampleSynonym": {
+      "word": "de deseo",
+      "text": "Era una oración de deseo."
+    }
+  },
+  "oracional-constituent": {
+    "definition": "Que forma una oración gramatical.",
+    "synonyms": [
+      "que forma una oración"
+    ],
+    "example": {
+      "word": "oracional",
+      "text": "Era un elemento oracional."
+    },
+    "exampleSynonym": {
+      "word": "que forma una oración",
+      "text": "Era un elemento que forma una oración."
+    }
+  },
+  "oral-phonetic": {
+    "definition": "Que se produce dejando salir el aire solo por la boca.",
+    "synonyms": [
+      "no nasal"
+    ],
+    "example": {
+      "word": "oral",
+      "text": "Era un sonido oral."
+    },
+    "exampleSynonym": {
+      "word": "no nasal",
+      "text": "Era un sonido no nasal."
+    }
+  },
+  "pachucho-overripe": {
+    "definition": "Que está demasiado maduro, como un fruto.",
+    "synonyms": [
+      "pasado"
+    ],
+    "example": {
+      "word": "pachucho",
+      "text": "El fruto estaba pachucho."
+    },
+    "exampleSynonym": {
+      "word": "pasado",
+      "text": "El fruto estaba pasado."
+    }
+  },
+  "palido-color": {
+    "definition": "Que tiene poco color o intensidad.",
+    "synonyms": [
+      "apagado"
+    ],
+    "example": {
+      "word": "pálido",
+      "text": "Eligió un color pálido."
+    },
+    "exampleSynonym": {
+      "word": "apagado",
+      "text": "Eligió un color apagado."
+    }
+  },
+  "pando-slow-river": {
+    "definition": "Que corre despacio por terreno llano, dicho de un río.",
+    "synonyms": [
+      "de corriente lenta"
+    ],
+    "example": {
+      "word": "pando",
+      "text": "Era un río pando."
+    },
+    "exampleSynonym": {
+      "word": "de corriente lenta",
+      "text": "Era un río de corriente lenta."
+    }
+  },
+  "parir-2": {
+    "definition": "Poner huevos, dicho de un ave.",
+    "synonyms": [
+      "poner huevos"
+    ],
+    "example": {
+      "word": "parir",
+      "text": "El ave empezó a parir."
+    },
+    "exampleSynonym": {
+      "word": "poner huevos",
+      "text": "El ave empezó a poner huevos."
+    }
+  },
+  "paroxitono-2": {
+    "definition": "Que termina en una palabra llana, dicho de un verso.",
+    "synonyms": [
+      "llano"
+    ],
+    "example": {
+      "word": "paroxítono",
+      "text": "Era un verso paroxítono."
+    },
+    "exampleSynonym": {
+      "word": "llano",
+      "text": "Era un verso llano."
+    }
+  },
+  "parpadeante-2": {
+    "definition": "Que se enciende y apaga muchas veces, como una luz.",
+    "synonyms": [
+      "intermitente"
+    ],
+    "example": {
+      "word": "parpadeante",
+      "text": "Vio una luz parpadeante."
+    },
+    "exampleSynonym": {
+      "word": "intermitente",
+      "text": "Vio una luz intermitente."
+    }
+  },
+  "pastoral-2": {
+    "definition": "Que recuerda la vida de pastores en el campo.",
+    "synonyms": [
+      "pastoril"
+    ],
+    "example": {
+      "word": "pastoral",
+      "text": "Leyó una obra pastoral."
+    },
+    "exampleSynonym": {
+      "word": "pastoril",
+      "text": "Leyó una obra pastoril."
+    }
+  },
+  "patriarcal-2": {
+    "definition": "Que se ejerce con autoridad paternalista.",
+    "synonyms": [
+      "paternalista"
+    ],
+    "example": {
+      "word": "patriarcal",
+      "text": "Era un poder patriarcal."
+    },
+    "exampleSynonym": {
+      "word": "paternalista",
+      "text": "Era un poder paternalista."
+    }
+  },
+  "peliagudo-2": {
+    "definition": "Que resulta difícil de resolver o entender.",
+    "synonyms": [
+      "complicado"
+    ],
+    "example": {
+      "word": "peliagudo",
+      "text": "Era un asunto peliagudo."
+    },
+    "exampleSynonym": {
+      "word": "complicado",
+      "text": "Era un asunto complicado."
+    }
+  },
+  "penetrante-2": {
+    "definition": "Que se percibe con mucha intensidad, como un olor.",
+    "synonyms": [
+      "intenso"
+    ],
+    "example": {
+      "word": "penetrante",
+      "text": "Había un olor penetrante."
+    },
+    "exampleSynonym": {
+      "word": "intenso",
+      "text": "Había un olor intenso."
+    }
+  },
+  "penitenciario-2": {
+    "definition": "Que escucha confesiones en una iglesia, dicho de un sacerdote.",
+    "synonyms": [
+      "confesor"
+    ],
+    "example": {
+      "word": "penitenciario",
+      "text": "Era un sacerdote penitenciario."
+    },
+    "exampleSynonym": {
+      "word": "confesor",
+      "text": "Era un sacerdote confesor."
+    }
+  },
+  "raso-6": {
+    "definition": "Que no tiene respaldo, dicho de una silla.",
+    "synonyms": [
+      "sin respaldo"
+    ],
+    "example": {
+      "word": "rasa",
+      "text": "Era una silla rasa."
+    },
+    "exampleSynonym": {
+      "word": "sin respaldo",
+      "text": "Era una silla sin respaldo."
+    }
+  },
+  "rasposo-2": {
+    "definition": "Que tiene muchas aristas, como algunas plantas.",
+    "synonyms": [
+      "con muchas raspas"
+    ],
+    "example": {
+      "word": "rasposo",
+      "text": "Era un cereal rasposo."
+    },
+    "exampleSynonym": {
+      "word": "con muchas raspas",
+      "text": "Era un cereal con muchas raspas."
+    }
+  },
+  "recesar-2": {
+    "definition": "Detener una corporación sus actividades por un tiempo.",
+    "synonyms": [
+      "detener sus actividades"
+    ],
+    "example": {
+      "word": "recesar",
+      "text": "La corporación decidió recesar."
+    },
+    "exampleSynonym": {
+      "word": "detener sus actividades",
+      "text": "La corporación decidió detener sus actividades."
+    }
+  },
+  "berrin": {
+    "definition": "Que se enfada o discute con facilidad.",
+    "synonyms": [
+      "se enfadaba fácilmente"
+    ],
+    "example": {
+      "word": "berrín",
+      "text": "Era un niño berrín."
+    },
+    "exampleSynonym": {
+      "word": "se enfadaba fácilmente",
+      "text": "El niño se enfadaba fácilmente."
+    }
+  },
+  "besucon": {
+    "definition": "Que da muchos besos. Se usa al hablar con confianza.",
+    "synonyms": [
+      "aficionado a los besos"
+    ],
+    "example": {
+      "word": "besucón",
+      "text": "Era un niño besucón."
+    },
+    "exampleSynonym": {
+      "word": "aficionado a los besos",
+      "text": "Era un niño aficionado a los besos."
+    }
+  },
+  "bianual": {
+    "definition": "Que ocurre dos veces al año.",
+    "synonyms": [
+      "dos veces al año"
+    ],
+    "example": {
+      "word": "bianual",
+      "text": "La revista era bianual."
+    },
+    "exampleSynonym": {
+      "word": "dos veces al año",
+      "text": "La revista salía dos veces al año."
+    }
+  },
+  "bicefalo": {
+    "definition": "Que tiene dos cabezas.",
+    "synonyms": [
+      "de dos cabezas"
+    ],
+    "example": {
+      "word": "bicéfala",
+      "text": "Vieron una figura bicéfala."
+    },
+    "exampleSynonym": {
+      "word": "de dos cabezas",
+      "text": "Vieron una figura de dos cabezas."
+    }
+  },
+  "biconcavo": {
+    "definition": "Que se curva hacia dentro por ambos lados.",
+    "synonyms": [
+      "cóncavo por ambas caras"
+    ],
+    "example": {
+      "word": "bicóncavo",
+      "text": "Era un cristal bicóncavo."
+    },
+    "exampleSynonym": {
+      "word": "cóncavo por ambas caras",
+      "text": "Era un cristal cóncavo por ambas caras."
+    }
+  },
+  "biconvexo": {
+    "definition": "Que se curva hacia fuera por ambos lados.",
+    "synonyms": [
+      "convexo por ambas caras"
+    ],
+    "example": {
+      "word": "biconvexo",
+      "text": "Era un cristal biconvexo."
+    },
+    "exampleSynonym": {
+      "word": "convexo por ambas caras",
+      "text": "Era un cristal convexo por ambas caras."
+    }
+  },
+  "bidente": {
+    "definition": "Que tiene dos dientes o puntas.",
+    "synonyms": [
+      "de dos puntas"
+    ],
+    "example": {
+      "word": "bidente",
+      "text": "Era una azada bidente."
+    },
+    "exampleSynonym": {
+      "word": "de dos puntas",
+      "text": "Era una azada de dos puntas."
+    }
+  },
+  "biempensante": {
+    "definition": "Que sigue las ideas morales o sociales más aceptadas.",
+    "synonyms": [
+      "convencional"
+    ],
+    "example": {
+      "word": "biempensante",
+      "text": "Tenía una opinión biempensante."
+    },
+    "exampleSynonym": {
+      "word": "convencional",
+      "text": "Tenía una opinión convencional."
+    }
+  },
+  "bienal": {
+    "definition": "Que ocurre cada dos años.",
+    "synonyms": [
+      "cada dos años"
+    ],
+    "example": {
+      "word": "bienal",
+      "text": "La feria era bienal."
+    },
+    "exampleSynonym": {
+      "word": "cada dos años",
+      "text": "La feria se celebraba cada dos años."
+    }
+  },
+  "bienhablado": {
+    "definition": "Que habla con buenos modales y cuidado.",
+    "synonyms": [
+      "de habla cuidada"
+    ],
+    "example": {
+      "word": "bienhablado",
+      "text": "Era un vecino bienhablado."
+    },
+    "exampleSynonym": {
+      "word": "de habla cuidada",
+      "text": "Era un vecino de habla cuidada."
+    }
+  },
+  "bienhechor": {
+    "definition": "Que ayuda a otras personas.",
+    "synonyms": [
+      "benefactor"
+    ],
+    "example": {
+      "word": "bienhechor",
+      "text": "Recibió a su bienhechor."
+    },
+    "exampleSynonym": {
+      "word": "benefactor",
+      "text": "Recibió a su benefactor."
+    }
+  },
+  "bifasico": {
+    "definition": "Que tiene dos fases.",
+    "synonyms": [
+      "de dos fases"
+    ],
+    "example": {
+      "word": "bifásico",
+      "text": "Era un proceso bifásico."
+    },
+    "exampleSynonym": {
+      "word": "de dos fases",
+      "text": "Era un proceso de dos fases."
+    }
+  },
+  "biforme": {
+    "definition": "Que tiene dos formas distintas.",
+    "synonyms": [
+      "de dos formas"
+    ],
+    "example": {
+      "word": "biforme",
+      "text": "Era una figura biforme."
+    },
+    "exampleSynonym": {
+      "word": "de dos formas",
+      "text": "Era una figura de dos formas."
+    }
+  },
+  "bifronte": {
+    "definition": "Que tiene dos caras. En personas, puede indicar falsedad.",
+    "synonyms": [
+      "de dos caras"
+    ],
+    "example": {
+      "word": "bifronte",
+      "text": "Era una figura bifronte."
+    },
+    "exampleSynonym": {
+      "word": "de dos caras",
+      "text": "Era una figura de dos caras."
+    }
+  },
+  "bilingue": {
+    "definition": "Que habla dos lenguas o está escrito en ellas.",
+    "synonyms": [
+      "en dos lenguas"
+    ],
+    "example": {
+      "word": "bilingüe",
+      "text": "Compró un libro bilingüe."
+    },
+    "exampleSynonym": {
+      "word": "en dos lenguas",
+      "text": "Compró un libro en dos lenguas."
+    }
+  },
+  "bimensual": {
+    "definition": "Que ocurre dos veces al mes.",
+    "synonyms": [
+      "dos veces al mes"
+    ],
+    "example": {
+      "word": "bimensual",
+      "text": "La reunión era bimensual."
+    },
+    "exampleSynonym": {
+      "word": "dos veces al mes",
+      "text": "La reunión se celebraba dos veces al mes."
+    }
+  },
+  "bimestral": {
+    "definition": "Que ocurre cada dos meses.",
+    "synonyms": [
+      "cada dos meses"
+    ],
+    "example": {
+      "word": "bimestral",
+      "text": "El pago era bimestral."
+    },
+    "exampleSynonym": {
+      "word": "cada dos meses",
+      "text": "El pago se hacía cada dos meses."
+    }
+  },
+  "binubo": {
+    "definition": "Que se ha casado por segunda vez.",
+    "synonyms": [
+      "casado por segunda vez"
+    ],
+    "example": {
+      "word": "bínubo",
+      "text": "Era un hombre bínubo."
+    },
+    "exampleSynonym": {
+      "word": "casado por segunda vez",
+      "text": "Era un hombre casado por segunda vez."
+    }
+  },
+  "bisilabo": {
+    "definition": "Que tiene dos sílabas.",
+    "synonyms": [
+      "de dos sílabas"
+    ],
+    "example": {
+      "word": "bisílaba",
+      "text": "Era una palabra bisílaba."
+    },
+    "exampleSynonym": {
+      "word": "de dos sílabas",
+      "text": "Era una palabra de dos sílabas."
+    }
+  },
+  "bisojo": {
+    "definition": "Que desvía uno o ambos ojos.",
+    "synonyms": [
+      "bizco"
+    ],
+    "example": {
+      "word": "bisojo",
+      "text": "El niño era bisojo."
+    },
+    "exampleSynonym": {
+      "word": "bizco",
+      "text": "El niño era bizco."
+    }
+  },
+  "blancuzco": {
+    "definition": "Que tiene un color parecido al blanco.",
+    "synonyms": [
+      "casi blanco"
+    ],
+    "example": {
+      "word": "blancuzco",
+      "text": "Era un tejido blancuzco."
+    },
+    "exampleSynonym": {
+      "word": "casi blanco",
+      "text": "Era un tejido casi blanco."
+    }
+  },
+  "bloguero": {
+    "definition": "Persona que escribe o mantiene un blog.",
+    "synonyms": [
+      "autor de un blog"
+    ],
+    "example": {
+      "word": "bloguero",
+      "text": "El bloguero publicó una nota."
+    },
+    "exampleSynonym": {
+      "word": "autor de un blog",
+      "text": "El autor de un blog publicó una nota."
+    }
+  },
+  "bordador": {
+    "definition": "Persona que hace bordados.",
+    "synonyms": [
+      "persona que borda"
+    ],
+    "example": {
+      "word": "bordador",
+      "text": "El bordador terminó la tela."
+    },
+    "exampleSynonym": {
+      "word": "persona que borda",
+      "text": "La persona que borda terminó la tela."
+    }
+  },
+  "bostezador": {
+    "definition": "Que bosteza con frecuencia.",
+    "synonyms": [
+      "que bosteza"
+    ],
+    "example": {
+      "word": "bostezador",
+      "text": "Era un niño bostezador."
+    },
+    "exampleSynonym": {
+      "word": "que bosteza",
+      "text": "Era un niño que bosteza mucho."
+    }
+  },
+  "bracero": {
+    "definition": "Persona que ofrece el brazo para que otra se apoye.",
+    "synonyms": [
+      "acompañante"
+    ],
+    "example": {
+      "word": "bracero",
+      "text": "Buscó un bracero para el paseo."
+    },
+    "exampleSynonym": {
+      "word": "acompañante",
+      "text": "Buscó un acompañante para el paseo."
+    }
+  },
+  "bramador": {
+    "definition": "Que emite un sonido fuerte y ronco.",
+    "synonyms": [
+      "que brama"
+    ],
+    "example": {
+      "word": "bramador",
+      "text": "Se oyó al mar bramador."
+    },
+    "exampleSynonym": {
+      "word": "que brama",
+      "text": "Se oyó al mar que brama."
+    }
+  },
+  "brillador": {
+    "definition": "Que brilla o refleja luz.",
+    "synonyms": [
+      "brillante"
+    ],
+    "example": {
+      "word": "brillador",
+      "text": "Era un metal brillador."
+    },
+    "exampleSynonym": {
+      "word": "brillante",
+      "text": "Era un metal brillante."
+    }
+  },
+  "brincador": {
+    "definition": "Que da saltos.",
+    "synonyms": [
+      "que brinca"
+    ],
+    "example": {
+      "word": "brincador",
+      "text": "Era un animal brincador."
+    },
+    "exampleSynonym": {
+      "word": "que brinca",
+      "text": "Era un animal que brinca."
+    }
+  },
+  "brindador": {
+    "definition": "Persona que propone un brindis.",
+    "synonyms": [
+      "Quien brinda"
+    ],
+    "example": {
+      "word": "brindador",
+      "text": "El brindador levantó su copa."
+    },
+    "exampleSynonym": {
+      "word": "Quien brinda",
+      "text": "Quien brinda levantó su copa."
+    }
+  },
+  "brioso": {
+    "definition": "Que actúa con energía y decisión.",
+    "synonyms": [
+      "enérgico"
+    ],
+    "example": {
+      "word": "brioso",
+      "text": "Era un caballo brioso."
+    },
+    "exampleSynonym": {
+      "word": "enérgico",
+      "text": "Era un caballo enérgico."
+    }
+  },
+  "briznoso": {
+    "definition": "Que tiene muchas hebras finas.",
+    "synonyms": [
+      "fibroso"
+    ],
+    "example": {
+      "word": "briznoso",
+      "text": "Era un material briznoso."
+    },
+    "exampleSynonym": {
+      "word": "fibroso",
+      "text": "Era un material fibroso."
+    }
+  },
+  "brumador": {
+    "definition": "Que abruma por su cantidad o intensidad.",
+    "synonyms": [
+      "abrumador"
+    ],
+    "example": {
+      "word": "brumador",
+      "text": "Era un ruido brumador."
+    },
+    "exampleSynonym": {
+      "word": "abrumador",
+      "text": "Era un ruido abrumador."
+    }
+  },
+  "burrero": {
+    "definition": "Persona que vendía leche de burra.",
+    "synonyms": [
+      "vendedor de leche de burra"
+    ],
+    "example": {
+      "word": "burrero",
+      "text": "El burrero llegaba temprano."
+    },
+    "exampleSynonym": {
+      "word": "vendedor de leche de burra",
+      "text": "El vendedor de leche de burra llegaba temprano."
+    }
+  },
+  "burriciego": {
+    "definition": "Que ve poco. Puede sonar ofensivo.",
+    "synonyms": [
+      "corto de vista"
+    ],
+    "example": {
+      "word": "burriciego",
+      "text": "Era un hombre burriciego."
+    },
+    "exampleSynonym": {
+      "word": "corto de vista",
+      "text": "Era un hombre corto de vista."
+    }
+  },
+  "cacareador": {
+    "definition": "Que hace el sonido de las gallinas. También, que presume mucho.",
+    "synonyms": [
+      "que cacarea"
+    ],
+    "example": {
+      "word": "cacareador",
+      "text": "Era un gallo cacareador."
+    },
+    "exampleSynonym": {
+      "word": "que cacarea",
+      "text": "Era un gallo que cacarea."
+    }
+  },
+  "cacofonico": {
+    "definition": "Que suena desagradable por la mezcla de sonidos.",
+    "synonyms": [
+      "discordante"
+    ],
+    "example": {
+      "word": "cacofónico",
+      "text": "Era un verso cacofónico."
+    },
+    "exampleSynonym": {
+      "word": "discordante",
+      "text": "Era un verso discordante."
+    }
+  },
+  "calamitoso": {
+    "definition": "Que causa desgracias o resulta muy triste.",
+    "synonyms": [
+      "desastroso"
+    ],
+    "example": {
+      "word": "calamitoso",
+      "text": "Fue un año calamitoso."
+    },
+    "exampleSynonym": {
+      "word": "desastroso",
+      "text": "Fue un año desastroso."
+    }
+  },
+  "calcareo": {
+    "definition": "Que contiene cal.",
+    "synonyms": [
+      "calizo"
+    ],
+    "example": {
+      "word": "calcáreo",
+      "text": "Era un suelo calcáreo."
+    },
+    "exampleSynonym": {
+      "word": "calizo",
+      "text": "Era un suelo calizo."
+    }
+  },
+  "calcinable": {
+    "definition": "Que puede convertirse en cal o ceniza con calor.",
+    "synonyms": [
+      "puede calcinarse"
+    ],
+    "example": {
+      "word": "calcinable",
+      "text": "Era un material calcinable."
+    },
+    "exampleSynonym": {
+      "word": "puede calcinarse",
+      "text": "El material puede calcinarse."
+    }
+  },
+  "calculable": {
+    "definition": "Que se puede calcular.",
+    "synonyms": [
+      "puede calcularse"
+    ],
+    "example": {
+      "word": "calculable",
+      "text": "El coste era calculable."
+    },
+    "exampleSynonym": {
+      "word": "puede calcularse",
+      "text": "El coste puede calcularse."
+    }
+  },
+  "calinoso": {
+    "definition": "Que tiene polvo fino o bruma en el aire.",
+    "synonyms": [
+      "brumoso"
+    ],
+    "example": {
+      "word": "calinoso",
+      "text": "Era un día calinoso."
+    },
+    "exampleSynonym": {
+      "word": "brumoso",
+      "text": "Era un día brumoso."
+    }
+  },
+  "calloso": {
+    "definition": "Que tiene partes de piel endurecida.",
+    "synonyms": [
+      "con callos"
+    ],
+    "example": {
+      "word": "calloso",
+      "text": "Tenía el pie calloso."
+    },
+    "exampleSynonym": {
+      "word": "con callos",
+      "text": "Tenía el pie con callos."
+    }
+  },
+  "calmoso": {
+    "definition": "Que está en calma. Al hablar informalmente, que es lento o perezoso.",
+    "synonyms": [
+      "calmado"
+    ],
+    "example": {
+      "word": "calmoso",
+      "text": "Era un hombre calmoso."
+    },
+    "exampleSynonym": {
+      "word": "calmado",
+      "text": "Era un hombre calmado."
+    }
+  },
+  "camelador": {
+    "definition": "Persona que halaga a otra para conquistarla.",
+    "synonyms": [
+      "adulador"
+    ],
+    "example": {
+      "word": "camelador",
+      "text": "Lo consideraban un camelador."
+    },
+    "exampleSynonym": {
+      "word": "adulador",
+      "text": "Lo consideraban un adulador."
+    }
+  },
+  "campaniforme": {
+    "definition": "Que tiene forma de campana.",
+    "synonyms": [
+      "en forma de campana"
+    ],
+    "example": {
+      "word": "campaniforme",
+      "text": "Vio una flor campaniforme."
+    },
+    "exampleSynonym": {
+      "word": "en forma de campana",
+      "text": "Vio una flor en forma de campana."
+    }
+  },
+  "campante": {
+    "definition": "Que sigue tranquilo aunque algo debería preocuparle.",
+    "synonyms": [
+      "despreocupado"
+    ],
+    "example": {
+      "word": "campante",
+      "text": "Llegó campante a casa."
+    },
+    "exampleSynonym": {
+      "word": "despreocupado",
+      "text": "Llegó despreocupado a casa."
+    }
+  },
+  "candajon": {
+    "definition": "Persona que va de casa en casa. Es una palabra informal.",
+    "synonyms": [
+      "callejero"
+    ],
+    "example": {
+      "word": "candajón",
+      "text": "Lo llamaban candajón."
+    },
+    "exampleSynonym": {
+      "word": "callejero",
+      "text": "Lo llamaban callejero."
+    }
+  },
+  "candoroso": {
+    "definition": "Que muestra sinceridad e ingenuidad.",
+    "synonyms": [
+      "ingenuo"
+    ],
+    "example": {
+      "word": "candoroso",
+      "text": "Tenía un gesto candoroso."
+    },
+    "exampleSynonym": {
+      "word": "ingenuo",
+      "text": "Tenía un gesto ingenuo."
+    }
+  },
+  "caprichudo": {
+    "definition": "Que actúa según sus caprichos.",
+    "synonyms": [
+      "caprichoso"
+    ],
+    "example": {
+      "word": "caprichudo",
+      "text": "Era un niño caprichudo."
+    },
+    "exampleSynonym": {
+      "word": "caprichoso",
+      "text": "Era un niño caprichoso."
+    }
+  },
+  "cargante": {
+    "definition": "Que molesta por insistir demasiado.",
+    "synonyms": [
+      "pesado"
+    ],
+    "example": {
+      "word": "cargante",
+      "text": "Era un vecino cargante."
+    },
+    "exampleSynonym": {
+      "word": "pesado",
+      "text": "Era un vecino pesado."
+    }
+  }
+}
