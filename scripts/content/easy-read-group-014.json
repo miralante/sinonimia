@@ -1,0 +1,1402 @@
+{
+  "acreditativo": {
+    "definition": "Que demuestra quién es alguien o qué derecho tiene.",
+    "synonyms": [
+      "demostraba"
+    ],
+    "example": {
+      "word": "acreditativo",
+      "text": "El papel era acreditativo de su derecho."
+    },
+    "exampleSynonym": {
+      "word": "demostraba",
+      "text": "El papel demostraba su derecho."
+    }
+  },
+  "digestivo": {
+    "definition": "Que ayuda al cuerpo a digerir los alimentos.",
+    "synonyms": [
+      "que ayuda a digerir"
+    ],
+    "example": {
+      "word": "digestiva",
+      "text": "Tomó una infusión digestiva."
+    },
+    "exampleSynonym": {
+      "word": "que ayuda a digerir",
+      "text": "Tomó una infusión que ayuda a digerir."
+    }
+  },
+  "digital": {
+    "definition": "Que representa información con números.",
+    "synonyms": [
+      "representado con números"
+    ],
+    "example": {
+      "word": "digital",
+      "text": "Era un dato digital."
+    },
+    "exampleSynonym": {
+      "word": "representado con números",
+      "text": "Era un dato representado con números."
+    }
+  },
+  "multiusuario": {
+    "definition": "Que permite usar un sistema a varias personas.",
+    "synonyms": [
+      "para varios usuarios"
+    ],
+    "example": {
+      "word": "multiusuario",
+      "text": "Compraron un programa multiusuario."
+    },
+    "exampleSynonym": {
+      "word": "para varios usuarios",
+      "text": "Compraron un programa para varios usuarios."
+    }
+  },
+  "gramatico": {
+    "definition": "Persona que estudia las reglas de una lengua.",
+    "synonyms": [
+      "especialista en gramática"
+    ],
+    "example": {
+      "word": "gramático",
+      "text": "El gramático explicó la regla."
+    },
+    "exampleSynonym": {
+      "word": "especialista en gramática",
+      "text": "El especialista en gramática explicó la regla."
+    }
+  },
+  "reformador": {
+    "definition": "Persona que propone cambiar una norma o institución.",
+    "synonyms": [
+      "impulsor de cambios"
+    ],
+    "example": {
+      "word": "reformador",
+      "text": "El reformador presentó su propuesta."
+    },
+    "exampleSynonym": {
+      "word": "impulsor de cambios",
+      "text": "El impulsor de cambios presentó su propuesta."
+    }
+  },
+  "alfanumerico": {
+    "definition": "Que combina letras y números.",
+    "synonyms": [
+      "con letras y números"
+    ],
+    "example": {
+      "word": "alfanumérico",
+      "text": "Escribió un código alfanumérico."
+    },
+    "exampleSynonym": {
+      "word": "con letras y números",
+      "text": "Escribió un código con letras y números."
+    }
+  },
+  "dilatoria": {
+    "definition": "Que retrasa o aplaza algo.",
+    "synonyms": [
+      "que retrasa"
+    ],
+    "example": {
+      "word": "dilatoria",
+      "text": "Presentó una petición dilatoria."
+    },
+    "exampleSynonym": {
+      "word": "que retrasa",
+      "text": "Presentó una petición que retrasa el trámite."
+    }
+  },
+  "exculpatorio": {
+    "definition": "Que ayuda a demostrar que alguien tiene menos culpa.",
+    "synonyms": [
+      "favorable a la defensa"
+    ],
+    "example": {
+      "word": "exculpatorio",
+      "text": "Aportó un dato exculpatorio."
+    },
+    "exampleSynonym": {
+      "word": "favorable a la defensa",
+      "text": "Aportó un dato favorable a la defensa."
+    }
+  },
+  "lobista": {
+    "definition": "Persona que intenta influir en decisiones públicas por un grupo.",
+    "synonyms": [
+      "representante de intereses"
+    ],
+    "example": {
+      "word": "lobista",
+      "text": "El lobista habló con la comisión."
+    },
+    "exampleSynonym": {
+      "word": "representante de intereses",
+      "text": "El representante de intereses habló con la comisión."
+    }
+  },
+  "perentorio": {
+    "definition": "Que expresa una decisión firme y no admite discusión.",
+    "synonyms": [
+      "definitiva"
+    ],
+    "example": {
+      "word": "perentoria",
+      "text": "Dio una respuesta perentoria."
+    },
+    "exampleSynonym": {
+      "word": "definitiva",
+      "text": "Dio una respuesta definitiva."
+    }
+  },
+  "periferico": {
+    "definition": "Que está lejos del centro o cerca del borde.",
+    "synonyms": [
+      "alejado del centro"
+    ],
+    "example": {
+      "word": "periférico",
+      "text": "Vivía en un barrio periférico."
+    },
+    "exampleSynonym": {
+      "word": "alejado del centro",
+      "text": "Vivía en un barrio alejado del centro."
+    }
+  },
+  "embargable": {
+    "definition": "Que un juez puede retener para cobrar una deuda.",
+    "synonyms": [
+      "sujeto a embargo"
+    ],
+    "example": {
+      "word": "embargable",
+      "text": "El bien era embargable."
+    },
+    "exampleSynonym": {
+      "word": "sujeto a embargo",
+      "text": "El bien estaba sujeto a embargo."
+    }
+  },
+  "homologable": {
+    "definition": "Que puede recibir reconocimiento oficial como equivalente.",
+    "synonyms": [
+      "puede reconocerse como equivalente"
+    ],
+    "example": {
+      "word": "homologable",
+      "text": "El título es homologable."
+    },
+    "exampleSynonym": {
+      "word": "puede reconocerse como equivalente",
+      "text": "El título puede reconocerse como equivalente."
+    }
+  },
+  "preuniversitario": {
+    "definition": "Que prepara para entrar en la universidad.",
+    "synonyms": [
+      "preparatorio para la universidad"
+    ],
+    "example": {
+      "word": "preuniversitario",
+      "text": "Hizo un curso preuniversitario."
+    },
+    "exampleSynonym": {
+      "word": "preparatorio para la universidad",
+      "text": "Hizo un curso preparatorio para la universidad."
+    }
+  },
+  "litigioso": {
+    "definition": "Que está en disputa ante un juez.",
+    "synonyms": [
+      "en disputa legal"
+    ],
+    "example": {
+      "word": "litigioso",
+      "text": "El terreno era litigioso."
+    },
+    "exampleSynonym": {
+      "word": "en disputa legal",
+      "text": "El terreno estaba en disputa legal."
+    }
+  },
+  "alimentario": {
+    "definition": "Que tiene relación con los alimentos o la alimentación.",
+    "synonyms": [
+      "en alimentos"
+    ],
+    "example": {
+      "word": "alimentario",
+      "text": "Estudiaron el gasto alimentario."
+    },
+    "exampleSynonym": {
+      "word": "en alimentos",
+      "text": "Estudiaron el gasto en alimentos."
+    }
+  },
+  "ebanista": {
+    "definition": "Persona que fabrica muebles y objetos de madera fina.",
+    "synonyms": [
+      "carpintero de muebles"
+    ],
+    "example": {
+      "word": "ebanista",
+      "text": "El ebanista hizo una mesa."
+    },
+    "exampleSynonym": {
+      "word": "carpintero de muebles",
+      "text": "El carpintero de muebles hizo una mesa."
+    }
+  },
+  "sancionatorio": {
+    "definition": "Que se refiere a castigos por incumplir una norma.",
+    "synonyms": [
+      "relativo a las sanciones"
+    ],
+    "example": {
+      "word": "sancionatorio",
+      "text": "Abrieron un proceso sancionatorio."
+    },
+    "exampleSynonym": {
+      "word": "relativo a las sanciones",
+      "text": "Abrieron un proceso relativo a las sanciones."
+    }
+  },
+  "registrador": {
+    "definition": "Persona que dirige o lleva un registro público.",
+    "synonyms": [
+      "encargado del registro"
+    ],
+    "example": {
+      "word": "registrador",
+      "text": "El registrador revisó el papel."
+    },
+    "exampleSynonym": {
+      "word": "encargado del registro",
+      "text": "El encargado del registro revisó el papel."
+    }
+  },
+  "tramitador": {
+    "definition": "Persona que se ocupa de trámites o expedientes.",
+    "synonyms": [
+      "gestor"
+    ],
+    "example": {
+      "word": "tramitador",
+      "text": "El tramitador revisó la solicitud."
+    },
+    "exampleSynonym": {
+      "word": "gestor",
+      "text": "El gestor revisó la solicitud."
+    }
+  },
+  "asegurable": {
+    "definition": "Que puede cubrirse con un seguro si cumple sus condiciones.",
+    "synonyms": [
+      "podía asegurarse"
+    ],
+    "example": {
+      "word": "asegurable",
+      "text": "El bien era asegurable."
+    },
+    "exampleSynonym": {
+      "word": "podía asegurarse",
+      "text": "El bien podía asegurarse."
+    }
+  },
+  "legalizable": {
+    "definition": "Que puede hacerse legal si cumple ciertos requisitos.",
+    "synonyms": [
+      "podía regularizarse"
+    ],
+    "example": {
+      "word": "legalizable",
+      "text": "El cambio era legalizable."
+    },
+    "exampleSynonym": {
+      "word": "podía regularizarse",
+      "text": "El cambio podía regularizarse."
+    }
+  },
+  "adoptable": {
+    "definition": "Que puede adoptarse. En personas, la ley permite su adopción.",
+    "synonyms": [
+      "podía adoptarse"
+    ],
+    "example": {
+      "word": "adoptable",
+      "text": "El animal era adoptable."
+    },
+    "exampleSynonym": {
+      "word": "podía adoptarse",
+      "text": "El animal podía adoptarse."
+    }
+  },
+  "adoptante": {
+    "definition": "Persona que adopta o quiere adoptar a alguien.",
+    "synonyms": [
+      "persona que adopta"
+    ],
+    "example": {
+      "word": "adoptante",
+      "text": "El adoptante presentó su solicitud."
+    },
+    "exampleSynonym": {
+      "word": "persona que adopta",
+      "text": "La persona que adopta presentó su solicitud."
+    }
+  },
+  "arbitrable": {
+    "definition": "Que puede resolverse por arbitraje según la ley.",
+    "synonyms": [
+      "admitía arbitraje"
+    ],
+    "example": {
+      "word": "arbitrable",
+      "text": "El conflicto era arbitrable."
+    },
+    "exampleSynonym": {
+      "word": "admitía arbitraje",
+      "text": "El conflicto admitía arbitraje."
+    }
+  },
+  "educable": {
+    "definition": "Que puede aprender con ayuda de la enseñanza.",
+    "synonyms": [
+      "capaz de aprender"
+    ],
+    "example": {
+      "word": "educable",
+      "text": "Decían que era educable."
+    },
+    "exampleSynonym": {
+      "word": "capaz de aprender",
+      "text": "Decían que era capaz de aprender."
+    }
+  },
+  "inaplicable": {
+    "definition": "Que no se puede usar en un caso concreto.",
+    "synonyms": [
+      "no era aplicable"
+    ],
+    "example": {
+      "word": "inaplicable",
+      "text": "La norma era inaplicable allí."
+    },
+    "exampleSynonym": {
+      "word": "no era aplicable",
+      "text": "La norma no era aplicable allí."
+    }
+  },
+  "pensionado": {
+    "definition": "Persona que recibe una pensión, por ejemplo, al jubilarse.",
+    "synonyms": [
+      "pensionista"
+    ],
+    "example": {
+      "word": "pensionado",
+      "text": "El pensionado cobró ayer."
+    },
+    "exampleSynonym": {
+      "word": "pensionista",
+      "text": "El pensionista cobró ayer."
+    }
+  },
+  "autorizador": {
+    "definition": "Que da permiso. También, persona o entidad que lo da.",
+    "synonyms": [
+      "que da permiso"
+    ],
+    "example": {
+      "word": "autorizador",
+      "text": "Era el órgano autorizador."
+    },
+    "exampleSynonym": {
+      "word": "que da permiso",
+      "text": "Era el órgano que da permiso."
+    }
+  },
+  "consumible": {
+    "definition": "Que se gasta al usarlo. También, producto que hay que reponer.",
+    "synonyms": [
+      "se gasta al usarlo"
+    ],
+    "example": {
+      "word": "consumible",
+      "text": "El material es consumible."
+    },
+    "exampleSynonym": {
+      "word": "se gasta al usarlo",
+      "text": "El material se gasta al usarlo."
+    }
+  },
+  "deudo": {
+    "definition": "Persona que tiene parentesco con otra.",
+    "synonyms": [
+      "pariente"
+    ],
+    "example": {
+      "word": "deudo",
+      "text": "Avisaron a su deudo."
+    },
+    "exampleSynonym": {
+      "word": "pariente",
+      "text": "Avisaron a su pariente."
+    }
+  },
+  "sancionable": {
+    "definition": "Que puede recibir un castigo por incumplir una norma.",
+    "synonyms": [
+      "podía castigarse"
+    ],
+    "example": {
+      "word": "sancionable",
+      "text": "La falta era sancionable."
+    },
+    "exampleSynonym": {
+      "word": "podía castigarse",
+      "text": "La falta podía castigarse."
+    }
+  },
+  "asistematico": {
+    "definition": "Que no sigue un sistema o método.",
+    "synonyms": [
+      "sin método"
+    ],
+    "example": {
+      "word": "asistemático",
+      "text": "Era un trabajo asistemático."
+    },
+    "exampleSynonym": {
+      "word": "sin método",
+      "text": "Era un trabajo sin método."
+    }
+  },
+  "cobrable": {
+    "definition": "Que se puede reclamar para recibir el pago.",
+    "synonyms": [
+      "se podía cobrar"
+    ],
+    "example": {
+      "word": "cobrable",
+      "text": "La deuda era cobrable."
+    },
+    "exampleSynonym": {
+      "word": "se podía cobrar",
+      "text": "La deuda se podía cobrar."
+    }
+  },
+  "incobrable": {
+    "definition": "Que no se puede cobrar, como una deuda.",
+    "synonyms": [
+      "que no se puede cobrar"
+    ],
+    "example": {
+      "word": "incobrable",
+      "text": "La deuda era incobrable."
+    },
+    "exampleSynonym": {
+      "word": "que no se puede cobrar",
+      "text": "Era una deuda que no se puede cobrar."
+    }
+  },
+  "inadmisible": {
+    "definition": "Que no cumple las condiciones para ser aceptado.",
+    "synonyms": [
+      "que no se puede aceptar"
+    ],
+    "example": {
+      "word": "inadmisible",
+      "text": "El recurso era inadmisible."
+    },
+    "exampleSynonym": {
+      "word": "que no se puede aceptar",
+      "text": "Era un recurso que no se puede aceptar."
+    }
+  },
+  "licenciado": {
+    "definition": "Persona que ha obtenido una licenciatura universitaria.",
+    "synonyms": [
+      "persona con licenciatura"
+    ],
+    "example": {
+      "word": "licenciado",
+      "text": "Es licenciado en historia."
+    },
+    "exampleSynonym": {
+      "word": "persona con licenciatura",
+      "text": "Es una persona con licenciatura en historia."
+    }
+  },
+  "pluriempleado": {
+    "definition": "Persona que tiene varios trabajos al mismo tiempo.",
+    "synonyms": [
+      "persona con varios trabajos"
+    ],
+    "example": {
+      "word": "pluriempleado",
+      "text": "El pluriempleado trabajaba por turnos."
+    },
+    "exampleSynonym": {
+      "word": "persona con varios trabajos",
+      "text": "La persona con varios trabajos trabajaba por turnos."
+    }
+  },
+  "presidenciable": {
+    "definition": "Que podría ser elegido presidente.",
+    "synonyms": [
+      "posible candidato a presidente"
+    ],
+    "example": {
+      "word": "presidenciable",
+      "text": "Era un político presidenciable."
+    },
+    "exampleSynonym": {
+      "word": "posible candidato a presidente",
+      "text": "Era un posible candidato a presidente."
+    }
+  },
+  "realquilado": {
+    "definition": "Persona que vive en una casa alquilada por otro inquilino.",
+    "synonyms": [
+      "subarrendatario"
+    ],
+    "example": {
+      "word": "realquilado",
+      "text": "El realquilado pagó la renta."
+    },
+    "exampleSynonym": {
+      "word": "subarrendatario",
+      "text": "El subarrendatario pagó la renta."
+    }
+  },
+  "sancionador": {
+    "definition": "Que impone castigos por incumplir normas.",
+    "synonyms": [
+      "que impone sanciones"
+    ],
+    "example": {
+      "word": "sancionador",
+      "text": "Actuó la autoridad sancionadora."
+    },
+    "exampleSynonym": {
+      "word": "que impone sanciones",
+      "text": "Actuó la autoridad que impone sanciones."
+    }
+  },
+  "inaccesible": {
+    "definition": "Al que no se puede llegar o entrar.",
+    "synonyms": [
+      "inalcanzable"
+    ],
+    "example": {
+      "word": "inaccesible",
+      "text": "El lugar era inaccesible."
+    },
+    "exampleSynonym": {
+      "word": "inalcanzable",
+      "text": "El lugar era inalcanzable."
+    }
+  },
+  "aplicable": {
+    "definition": "Que puede usarse en un caso concreto.",
+    "synonyms": [
+      "que puede usarse"
+    ],
+    "example": {
+      "word": "aplicable",
+      "text": "Es una regla aplicable."
+    },
+    "exampleSynonym": {
+      "word": "que puede usarse",
+      "text": "Es una regla que puede usarse."
+    }
+  },
+  "educador": {
+    "definition": "Persona que enseña o ayuda a aprender.",
+    "synonyms": [
+      "docente"
+    ],
+    "example": {
+      "word": "educador",
+      "text": "El educador preparó la clase."
+    },
+    "exampleSynonym": {
+      "word": "docente",
+      "text": "El docente preparó la clase."
+    }
+  },
+  "empleado": {
+    "definition": "Persona que trabaja para otra o una empresa por un salario.",
+    "synonyms": [
+      "asalariado"
+    ],
+    "example": {
+      "word": "empleado",
+      "text": "El empleado cobró hoy."
+    },
+    "exampleSynonym": {
+      "word": "asalariado",
+      "text": "El asalariado cobró hoy."
+    }
+  },
+  "reducible": {
+    "definition": "Que puede hacerse más pequeño o disminuir.",
+    "synonyms": [
+      "puede reducirse"
+    ],
+    "example": {
+      "word": "reducible",
+      "text": "El tamaño es reducible."
+    },
+    "exampleSynonym": {
+      "word": "puede reducirse",
+      "text": "El tamaño puede reducirse."
+    }
+  },
+  "irreducible": {
+    "definition": "Que no puede reducirse ni simplificarse más.",
+    "synonyms": [
+      "no puede simplificarse"
+    ],
+    "example": {
+      "word": "irreducible",
+      "text": "La fracción es irreducible."
+    },
+    "exampleSynonym": {
+      "word": "no puede simplificarse",
+      "text": "La fracción no puede simplificarse."
+    }
+  },
+  "educado": {
+    "definition": "Que trata a los demás con respeto y buenos modales.",
+    "synonyms": [
+      "cortés"
+    ],
+    "example": {
+      "word": "educado",
+      "text": "Fue educado con la visita."
+    },
+    "exampleSynonym": {
+      "word": "cortés",
+      "text": "Fue cortés con la visita."
+    }
+  },
+  "jubiloso": {
+    "definition": "Que siente o muestra mucha alegría.",
+    "synonyms": [
+      "alegre"
+    ],
+    "example": {
+      "word": "jubiloso",
+      "text": "Llegó jubiloso a casa."
+    },
+    "exampleSynonym": {
+      "word": "alegre",
+      "text": "Llegó alegre a casa."
+    }
+  },
+  "laborioso": {
+    "definition": "Que trabaja con esfuerzo y constancia.",
+    "synonyms": [
+      "trabajador"
+    ],
+    "example": {
+      "word": "laborioso",
+      "text": "Era un vecino laborioso."
+    },
+    "exampleSynonym": {
+      "word": "trabajador",
+      "text": "Era un vecino trabajador."
+    }
+  },
+  "desaplicado": {
+    "definition": "Que se esfuerza poco, sobre todo al estudiar.",
+    "synonyms": [
+      "poco aplicado"
+    ],
+    "example": {
+      "word": "desaplicado",
+      "text": "Era un alumno desaplicado."
+    },
+    "exampleSynonym": {
+      "word": "poco aplicado",
+      "text": "Era un alumno poco aplicado."
+    }
+  },
+  "seductivo": {
+    "definition": "Que tiene capacidad de atraer o seducir.",
+    "synonyms": [
+      "atractiva"
+    ],
+    "example": {
+      "word": "seductiva",
+      "text": "Tenía una voz seductiva."
+    },
+    "exampleSynonym": {
+      "word": "atractiva",
+      "text": "Tenía una voz atractiva."
+    }
+  },
+  "cobradero": {
+    "definition": "Que ya se puede cobrar o debe cobrarse.",
+    "synonyms": [
+      "cobrable"
+    ],
+    "example": {
+      "word": "cobradero",
+      "text": "El pago era cobradero."
+    },
+    "exampleSynonym": {
+      "word": "cobrable",
+      "text": "El pago era cobrable."
+    }
+  },
+  "deseducador": {
+    "definition": "Que dificulta aprender o perjudica la educación.",
+    "synonyms": [
+      "perjudicial para la educación"
+    ],
+    "example": {
+      "word": "deseducador",
+      "text": "Era un hábito deseducador."
+    },
+    "exampleSynonym": {
+      "word": "perjudicial para la educación",
+      "text": "Era un hábito perjudicial para la educación."
+    }
+  },
+  "abnegado": {
+    "definition": "Que renuncia a sus deseos por otras personas o una causa.",
+    "synonyms": [
+      "sacrificada"
+    ],
+    "example": {
+      "word": "abnegada",
+      "text": "Era una persona abnegada."
+    },
+    "exampleSynonym": {
+      "word": "sacrificada",
+      "text": "Era una persona sacrificada."
+    }
+  },
+  "acerrimo": {
+    "definition": "Que defiende una idea con mucha firmeza.",
+    "synonyms": [
+      "muy firme"
+    ],
+    "example": {
+      "word": "acérrimo",
+      "text": "Era un defensor acérrimo del cambio."
+    },
+    "exampleSynonym": {
+      "word": "muy firme",
+      "text": "Era un defensor muy firme del cambio."
+    }
+  },
+  "achacable": {
+    "definition": "Que puede deberse a alguien o algo, sobre todo si es negativo.",
+    "synonyms": [
+      "atribuible"
+    ],
+    "example": {
+      "word": "achacable",
+      "text": "El retraso era achacable al tráfico."
+    },
+    "exampleSynonym": {
+      "word": "atribuible",
+      "text": "El retraso era atribuible al tráfico."
+    }
+  },
+  "aciago": {
+    "definition": "Que trae desgracias o mucha tristeza.",
+    "synonyms": [
+      "desafortunado"
+    ],
+    "example": {
+      "word": "aciago",
+      "text": "Fue un día aciago."
+    },
+    "exampleSynonym": {
+      "word": "desafortunado",
+      "text": "Fue un día desafortunado."
+    }
+  },
+  "acicalado": {
+    "definition": "Que está limpio y bien arreglado.",
+    "synonyms": [
+      "arreglado"
+    ],
+    "example": {
+      "word": "acicalado",
+      "text": "Llegó muy acicalado."
+    },
+    "exampleSynonym": {
+      "word": "arreglado",
+      "text": "Llegó muy arreglado."
+    }
+  },
+  "acientifico": {
+    "definition": "Que ignora o rechaza la ciencia y sus métodos.",
+    "synonyms": [
+      "contrario a la ciencia"
+    ],
+    "example": {
+      "word": "acientífico",
+      "text": "Era un enfoque acientífico."
+    },
+    "exampleSynonym": {
+      "word": "contrario a la ciencia",
+      "text": "Era un enfoque contrario a la ciencia."
+    }
+  },
+  "aclarador": {
+    "definition": "Que ayuda a entender algo mejor. También, producto para aclarar el pelo.",
+    "synonyms": [
+      "explicativo"
+    ],
+    "example": {
+      "word": "aclarador",
+      "text": "Fue un comentario aclarador."
+    },
+    "exampleSynonym": {
+      "word": "explicativo",
+      "text": "Fue un comentario explicativo."
+    }
+  },
+  "acobardado": {
+    "definition": "Que tiene miedo y no se atreve a actuar.",
+    "synonyms": [
+      "asustado"
+    ],
+    "example": {
+      "word": "acobardado",
+      "text": "Se quedó acobardado."
+    },
+    "exampleSynonym": {
+      "word": "asustado",
+      "text": "Se quedó asustado."
+    }
+  },
+  "acojonante": {
+    "definition": "Que impresiona mucho, asusta o parece extraordinario. Es una palabra grosera.",
+    "synonyms": [
+      "impresionante"
+    ],
+    "example": {
+      "word": "acojonante",
+      "text": "Fue un ruido acojonante."
+    },
+    "exampleSynonym": {
+      "word": "impresionante",
+      "text": "Fue un ruido impresionante."
+    }
+  },
+  "acompasado": {
+    "definition": "Que sigue un ritmo regular. También, que se mueve despacio y con calma.",
+    "synonyms": [
+      "rítmico"
+    ],
+    "example": {
+      "word": "acompasado",
+      "text": "Llevaba un paso acompasado."
+    },
+    "exampleSynonym": {
+      "word": "rítmico",
+      "text": "Llevaba un paso rítmico."
+    }
+  },
+  "acomplejado": {
+    "definition": "Que se siente inseguro o cree valer menos que otros.",
+    "synonyms": [
+      "inseguro"
+    ],
+    "example": {
+      "word": "acomplejado",
+      "text": "Se sentía acomplejado."
+    },
+    "exampleSynonym": {
+      "word": "inseguro",
+      "text": "Se sentía inseguro."
+    }
+  },
+  "acotado": {
+    "definition": "Que tiene límites claros o marcados.",
+    "synonyms": [
+      "limitado"
+    ],
+    "example": {
+      "word": "acotado",
+      "text": "Era un espacio acotado."
+    },
+    "exampleSynonym": {
+      "word": "limitado",
+      "text": "Era un espacio limitado."
+    }
+  },
+  "acumulable": {
+    "definition": "Que puede sumarse a otras cantidades o ayudas.",
+    "synonyms": [
+      "que puede acumularse"
+    ],
+    "example": {
+      "word": "acumulable",
+      "text": "Era una ayuda acumulable."
+    },
+    "exampleSynonym": {
+      "word": "que puede acumularse",
+      "text": "Era una ayuda que puede acumularse."
+    }
+  },
+  "acumulativo": {
+    "definition": "Que aumenta al sumar varias cantidades o resultados.",
+    "synonyms": [
+      "que se acumula"
+    ],
+    "example": {
+      "word": "acumulativo",
+      "text": "Era un efecto acumulativo."
+    },
+    "exampleSynonym": {
+      "word": "que se acumula",
+      "text": "Era un efecto que se acumula."
+    }
+  },
+  "acuoso": {
+    "definition": "Que contiene mucha agua o se parece a ella. En frutas, que tiene mucho jugo.",
+    "synonyms": [
+      "aguado"
+    ],
+    "example": {
+      "word": "acuoso",
+      "text": "El zumo estaba acuoso."
+    },
+    "exampleSynonym": {
+      "word": "aguado",
+      "text": "El zumo estaba aguado."
+    }
+  },
+  "acuson": {
+    "definition": "Persona que suele acusar a otros. Se usa al hablar con confianza.",
+    "synonyms": [
+      "chivato"
+    ],
+    "example": {
+      "word": "acusón",
+      "text": "Lo llamaron acusón."
+    },
+    "exampleSynonym": {
+      "word": "chivato",
+      "text": "Lo llamaron chivato."
+    }
+  },
+  "adaptable": {
+    "definition": "Que puede ajustarse a distintas condiciones.",
+    "synonyms": [
+      "flexible"
+    ],
+    "example": {
+      "word": "adaptable",
+      "text": "Era un sistema adaptable."
+    },
+    "exampleSynonym": {
+      "word": "flexible",
+      "text": "Era un sistema flexible."
+    }
+  },
+  "adaptativo": {
+    "definition": "Que ayuda a ajustarse a los cambios.",
+    "synonyms": [
+      "ayuda a ajustarse"
+    ],
+    "example": {
+      "word": "adaptativa",
+      "text": "Tiene una respuesta adaptativa."
+    },
+    "exampleSynonym": {
+      "word": "ayuda a ajustarse",
+      "text": "Su respuesta ayuda a ajustarse."
+    }
+  },
+  "adelgazante": {
+    "definition": "Que ayuda a perder peso.",
+    "synonyms": [
+      "para adelgazar"
+    ],
+    "example": {
+      "word": "adelgazante",
+      "text": "Era un producto adelgazante."
+    },
+    "exampleSynonym": {
+      "word": "para adelgazar",
+      "text": "Era un producto para adelgazar."
+    }
+  },
+  "adepto": {
+    "definition": "Persona que apoya una idea o sigue a alguien.",
+    "synonyms": [
+      "seguidor"
+    ],
+    "example": {
+      "word": "adepto",
+      "text": "Era un adepto del grupo."
+    },
+    "exampleSynonym": {
+      "word": "seguidor",
+      "text": "Era un seguidor del grupo."
+    }
+  },
+  "adherente": {
+    "definition": "Que se pega a una superficie. También, persona que apoya una idea.",
+    "synonyms": [
+      "pegajoso"
+    ],
+    "example": {
+      "word": "adherente",
+      "text": "Era un material adherente."
+    },
+    "exampleSynonym": {
+      "word": "pegajoso",
+      "text": "Era un material pegajoso."
+    }
+  },
+  "adoquinado": {
+    "definition": "Que está cubierto con piedras llamadas adoquines.",
+    "synonyms": [
+      "empedrado"
+    ],
+    "example": {
+      "word": "adoquinado",
+      "text": "El camino estaba adoquinado."
+    },
+    "exampleSynonym": {
+      "word": "empedrado",
+      "text": "El camino estaba empedrado."
+    }
+  },
+  "adorador": {
+    "definition": "Persona que rinde culto o siente gran admiración.",
+    "synonyms": [
+      "admirador"
+    ],
+    "example": {
+      "word": "adorador",
+      "text": "Era un adorador de su obra."
+    },
+    "exampleSynonym": {
+      "word": "admirador",
+      "text": "Era un admirador de su obra."
+    }
+  },
+  "adquirente": {
+    "definition": "Persona que compra o recibe un bien o derecho.",
+    "synonyms": [
+      "comprador"
+    ],
+    "example": {
+      "word": "adquirente",
+      "text": "El adquirente firmó la compra."
+    },
+    "exampleSynonym": {
+      "word": "comprador",
+      "text": "El comprador firmó la compra."
+    }
+  },
+  "aductor": {
+    "definition": "Que acerca una parte del cuerpo al centro. También, músculo que hace ese movimiento.",
+    "synonyms": [
+      "músculo que acerca"
+    ],
+    "example": {
+      "word": "aductor",
+      "text": "Se lesionó un músculo aductor."
+    },
+    "exampleSynonym": {
+      "word": "músculo que acerca",
+      "text": "Se lesionó un músculo que acerca la pierna al centro."
+    }
+  },
+  "adverbial": {
+    "definition": "Que indica cómo, cuándo, dónde o cuánto ocurre algo.",
+    "synonyms": [
+      "que indica cómo"
+    ],
+    "example": {
+      "word": "adverbial",
+      "text": "Era una frase adverbial."
+    },
+    "exampleSynonym": {
+      "word": "que indica cómo",
+      "text": "Era una frase que indica cómo ocurre algo."
+    }
+  },
+  "afanado": {
+    "definition": "Que trabaja con mucho empeño o está muy ocupado.",
+    "synonyms": [
+      "ocupado"
+    ],
+    "example": {
+      "word": "afanado",
+      "text": "Estaba afanado en su tarea."
+    },
+    "exampleSynonym": {
+      "word": "ocupado",
+      "text": "Estaba ocupado en su tarea."
+    }
+  },
+  "afanoso": {
+    "definition": "Que exige mucho trabajo. También, que trabaja con empeño.",
+    "synonyms": [
+      "trabajador"
+    ],
+    "example": {
+      "word": "afanoso",
+      "text": "Era un hombre afanoso."
+    },
+    "exampleSynonym": {
+      "word": "trabajador",
+      "text": "Era un hombre trabajador."
+    }
+  },
+  "afelpado": {
+    "definition": "Que tiene una superficie suave y con pelusa.",
+    "synonyms": [
+      "suave y con pelusa"
+    ],
+    "example": {
+      "word": "afelpado",
+      "text": "Era un tejido afelpado."
+    },
+    "exampleSynonym": {
+      "word": "suave y con pelusa",
+      "text": "Era un tejido suave y con pelusa."
+    }
+  },
+  "aflictivo": {
+    "definition": "Que causa dolor o tristeza.",
+    "synonyms": [
+      "penosa"
+    ],
+    "example": {
+      "word": "aflictiva",
+      "text": "Recibió una noticia aflictiva."
+    },
+    "exampleSynonym": {
+      "word": "penosa",
+      "text": "Recibió una noticia penosa."
+    }
+  },
+  "afrutado": {
+    "definition": "Que sabe o huele a fruta.",
+    "synonyms": [
+      "frutal"
+    ],
+    "example": {
+      "word": "afrutado",
+      "text": "El vino tenía un aroma afrutado."
+    },
+    "exampleSynonym": {
+      "word": "frutal",
+      "text": "El vino tenía un aroma frutal."
+    }
+  },
+  "aftoso": {
+    "definition": "Que tiene aftas, pequeñas llagas en la boca.",
+    "synonyms": [
+      "con aftas"
+    ],
+    "example": {
+      "word": "aftosa",
+      "text": "Tenía la boca aftosa."
+    },
+    "exampleSynonym": {
+      "word": "con aftas",
+      "text": "Tenía la boca con aftas."
+    }
+  },
+  "agasajado": {
+    "definition": "Que recibe regalos o atenciones especiales.",
+    "synonyms": [
+      "obsequiado"
+    ],
+    "example": {
+      "word": "agasajado",
+      "text": "El invitado fue agasajado."
+    },
+    "exampleSynonym": {
+      "word": "obsequiado",
+      "text": "El invitado fue obsequiado."
+    }
+  },
+  "agnostico": {
+    "definition": "Persona que cree que no podemos saber si Dios existe.",
+    "synonyms": [
+      "nadie puede saber"
+    ],
+    "example": {
+      "word": "agnóstico",
+      "text": "Se declaró agnóstico."
+    },
+    "exampleSynonym": {
+      "word": "nadie puede saber",
+      "text": "Dijo que nadie puede saber si Dios existe."
+    }
+  },
+  "agobiador": {
+    "definition": "Que causa cansancio o mucha preocupación.",
+    "synonyms": [
+      "agobiante"
+    ],
+    "example": {
+      "word": "agobiador",
+      "text": "Fue un día agobiador."
+    },
+    "exampleSynonym": {
+      "word": "agobiante",
+      "text": "Fue un día agobiante."
+    }
+  },
+  "agonico": {
+    "definition": "Que está en los últimos momentos antes de morir.",
+    "synonyms": [
+      "agonizante"
+    ],
+    "example": {
+      "word": "agónico",
+      "text": "El paciente seguía agónico."
+    },
+    "exampleSynonym": {
+      "word": "agonizante",
+      "text": "El paciente seguía agonizante."
+    }
+  },
+  "agotable": {
+    "definition": "Que puede acabarse al usarlo.",
+    "synonyms": [
+      "que puede acabarse"
+    ],
+    "example": {
+      "word": "agotable",
+      "text": "Era un recurso agotable."
+    },
+    "exampleSynonym": {
+      "word": "que puede acabarse",
+      "text": "Era un recurso que puede acabarse."
+    }
+  },
+  "agraciado": {
+    "definition": "Que es atractivo o tiene buena suerte.",
+    "synonyms": [
+      "afortunado"
+    ],
+    "example": {
+      "word": "agraciado",
+      "text": "Fue un ganador agraciado."
+    },
+    "exampleSynonym": {
+      "word": "afortunado",
+      "text": "Fue un ganador afortunado."
+    }
+  },
+  "agravador": {
+    "definition": "Que hace que algo empeore.",
+    "synonyms": [
+      "que empeora"
+    ],
+    "example": {
+      "word": "agravador",
+      "text": "Era un factor agravador."
+    },
+    "exampleSynonym": {
+      "word": "que empeora",
+      "text": "Era un factor que empeora la situación."
+    }
+  },
+  "agraviante": {
+    "definition": "Que ofende o perjudica a alguien.",
+    "synonyms": [
+      "ofensivo"
+    ],
+    "example": {
+      "word": "agraviante",
+      "text": "Fue un comentario agraviante."
+    },
+    "exampleSynonym": {
+      "word": "ofensivo",
+      "text": "Fue un comentario ofensivo."
+    }
+  },
+  "agrimensor": {
+    "definition": "Persona que mide terrenos y marca sus límites.",
+    "synonyms": [
+      "medidor de terrenos"
+    ],
+    "example": {
+      "word": "agrimensor",
+      "text": "El agrimensor midió el campo."
+    },
+    "exampleSynonym": {
+      "word": "medidor de terrenos",
+      "text": "El medidor de terrenos midió el campo."
+    }
+  },
+  "agrupable": {
+    "definition": "Que se puede juntar con otras cosas.",
+    "synonyms": [
+      "que puede juntarse"
+    ],
+    "example": {
+      "word": "agrupable",
+      "text": "Era un elemento agrupable."
+    },
+    "exampleSynonym": {
+      "word": "que puede juntarse",
+      "text": "Era un elemento que puede juntarse con otros."
+    }
+  },
+  "agrupador": {
+    "definition": "Que reúne cosas en grupos.",
+    "synonyms": [
+      "organizador"
+    ],
+    "example": {
+      "word": "agrupador",
+      "text": "Usó un programa agrupador."
+    },
+    "exampleSynonym": {
+      "word": "organizador",
+      "text": "Usó un programa organizador."
+    }
+  },
+  "aguantable": {
+    "definition": "Que se puede soportar.",
+    "synonyms": [
+      "soportable"
+    ],
+    "example": {
+      "word": "aguantable",
+      "text": "El calor era aguantable."
+    },
+    "exampleSynonym": {
+      "word": "soportable",
+      "text": "El calor era soportable."
+    }
+  },
+  "ahito": {
+    "definition": "Que ha comido hasta quedar lleno. También, harto de algo.",
+    "synonyms": [
+      "saciado"
+    ],
+    "example": {
+      "word": "ahíto",
+      "text": "Quedó ahíto después de comer."
+    },
+    "exampleSynonym": {
+      "word": "saciado",
+      "text": "Quedó saciado después de comer."
+    }
+  }
+}
