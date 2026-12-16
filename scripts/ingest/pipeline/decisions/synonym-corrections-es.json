@@ -17334,9 +17334,7 @@
   },
   {
     "entry": "dibujo",
-    "remove": [
-      "delineación"
-    ],
+    "remove": [],
     "set": {
       "definition": "Conjunto de surcos de la banda de rodadura de un neumático.",
       "synonyms": [
