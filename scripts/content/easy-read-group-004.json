@@ -1,0 +1,1539 @@
+{
+  "carismatico": {
+    "definition": "Que atrae o entusiasma a los demás.",
+    "synonyms": [
+      "que atrae",
+      "magnético",
+      "atrayente"
+    ],
+    "example": {
+      "word": "carismático",
+      "text": "El líder carismático animó al grupo."
+    },
+    "exampleSynonym": {
+      "word": "que atrae",
+      "text": "El líder que atrae a los demás animó al grupo."
+    }
+  },
+  "diestro": {
+    "definition": "Que usa mejor la mano derecha.",
+    "synonyms": [
+      "que usa la derecha",
+      "que usa la mano derecha",
+      "no zurdo",
+      "derechero"
+    ],
+    "example": {
+      "word": "diestro",
+      "text": "El niño diestro escribe con facilidad."
+    },
+    "exampleSynonym": {
+      "word": "que usa la derecha",
+      "text": "El niño que usa la derecha escribe con facilidad."
+    }
+  },
+  "domesticado": {
+    "definition": "Acostumbrado a vivir bajo el cuidado de las personas.",
+    "synonyms": [
+      "acostumbrado al cuidado humano",
+      "domado",
+      "amansado",
+      "adiestrado"
+    ],
+    "example": {
+      "word": "domesticado",
+      "text": "El animal domesticado vivía en la granja."
+    },
+    "exampleSynonym": {
+      "word": "acostumbrado al cuidado humano",
+      "text": "El animal acostumbrado al cuidado humano vivía en la granja."
+    }
+  },
+  "embarazado": {
+    "definition": "Que lleva un bebé o una cría en el vientre.",
+    "synonyms": [
+      "esperando una cría",
+      "preñada",
+      "encinta",
+      "gestante"
+    ],
+    "example": {
+      "word": "embarazada",
+      "text": "La gata estaba embarazada."
+    },
+    "exampleSynonym": {
+      "word": "esperando una cría",
+      "text": "La gata estaba esperando una cría."
+    }
+  },
+  "empenado": {
+    "definition": "Muy intenso o difícil de resolver, como un conflicto.",
+    "synonyms": [
+      "intenso",
+      "reñido",
+      "encarnizado",
+      "acalorado"
+    ],
+    "example": {
+      "word": "empeñado",
+      "text": "El conflicto era empeñado."
+    },
+    "exampleSynonym": {
+      "word": "intenso",
+      "text": "El conflicto era intenso."
+    }
+  },
+  "enlatado": {
+    "definition": "Conservado dentro de una lata.",
+    "synonyms": [
+      "en conserva",
+      "conservado en lata"
+    ],
+    "example": {
+      "word": "enlatado",
+      "text": "Compró atún enlatado."
+    },
+    "exampleSynonym": {
+      "word": "en conserva",
+      "text": "Compró atún en conserva."
+    }
+  },
+  "jugoso": {
+    "definition": "Que tiene mucho jugo, como una fruta.",
+    "synonyms": [
+      "con mucho jugo",
+      "húmedo",
+      "caldoso"
+    ],
+    "example": {
+      "word": "jugosa",
+      "text": "La naranja estaba jugosa."
+    },
+    "exampleSynonym": {
+      "word": "con mucho jugo",
+      "text": "La naranja estaba con mucho jugo."
+    }
+  },
+  "junior": {
+    "definition": "Más joven que otra persona del mismo nombre.",
+    "synonyms": [
+      "más joven"
+    ],
+    "example": {
+      "word": "júnior",
+      "text": "En el texto aparece el señor júnior."
+    },
+    "exampleSynonym": {
+      "word": "más joven",
+      "text": "En el texto aparece el señor más joven."
+    }
+  },
+  "latir": {
+    "definition": "Dar golpes seguidos el corazón o una vena.",
+    "synonyms": [
+      "palpitar",
+      "pulsar"
+    ],
+    "example": {
+      "word": "latir",
+      "text": "El corazón empezó a latir."
+    },
+    "exampleSynonym": {
+      "word": "palpitar",
+      "text": "El corazón empezó a palpitar."
+    }
+  },
+  "meado": {
+    "definition": "Mojado con orina. Se usa de forma vulgar.",
+    "synonyms": [
+      "mojado con orina",
+      "mojado de orina",
+      "empapado de orina"
+    ],
+    "example": {
+      "word": "meado",
+      "text": "Encontró el papel meado."
+    },
+    "exampleSynonym": {
+      "word": "mojado con orina",
+      "text": "Encontró el papel mojado con orina."
+    }
+  },
+  "misero": {
+    "definition": "Que suele asistir a muchas misas.",
+    "synonyms": [
+      "que va a misa",
+      "asiduo a misa",
+      "aficionado a las misas"
+    ],
+    "example": {
+      "word": "misero",
+      "text": "Lo conocían como misero en el pueblo."
+    },
+    "exampleSynonym": {
+      "word": "que va a misa",
+      "text": "Lo conocían como alguien que va a misa en el pueblo."
+    }
+  },
+  "parir": {
+    "definition": "Dar a luz una o más crías.",
+    "synonyms": [
+      "dar a luz",
+      "alumbrar",
+      "tener",
+      "traer al mundo"
+    ],
+    "example": {
+      "word": "parir",
+      "text": "La gata empezó a parir."
+    },
+    "exampleSynonym": {
+      "word": "dar a luz",
+      "text": "La gata empezó a dar a luz."
+    }
+  },
+  "pastar": {
+    "definition": "Comer hierba el ganado en el campo.",
+    "synonyms": [
+      "comer hierba",
+      "pacer",
+      "alimentarse",
+      "apacentar",
+      "llevar a pastar"
+    ],
+    "example": {
+      "word": "pastar",
+      "text": "Las ovejas salieron a pastar."
+    },
+    "exampleSynonym": {
+      "word": "comer hierba",
+      "text": "Las ovejas salieron a comer hierba."
+    }
+  },
+  "calamorrar": {
+    "definition": "Darse golpes con la cabeza, como hacen los carneros. Es una palabra antigua.",
+    "synonyms": [
+      "darse cabezadas",
+      "topar"
+    ],
+    "example": {
+      "word": "calamorrar",
+      "text": "Los carneros empezaron a calamorrar."
+    },
+    "exampleSynonym": {
+      "word": "darse cabezadas",
+      "text": "Los carneros empezaron a darse cabezadas."
+    }
+  },
+  "canariego": {
+    "definition": "Que acompaña a los rebaños cuando cambian de pasto.",
+    "synonyms": [
+      "que acompaña rebaños",
+      "que acompaña a los rebaños trashumantes",
+      "acompañante del rebaño"
+    ],
+    "example": {
+      "word": "canariego",
+      "text": "El perro canariego siguió al rebaño."
+    },
+    "exampleSynonym": {
+      "word": "que acompaña rebaños",
+      "text": "El perro que acompaña rebaños siguió al rebaño."
+    }
+  },
+  "matalon": {
+    "definition": "Viejo y de poca utilidad, como un caballo.",
+    "synonyms": [
+      "viejo",
+      "mancarrón"
+    ],
+    "example": {
+      "word": "matalón",
+      "text": "El caballo matalón descansó."
+    },
+    "exampleSynonym": {
+      "word": "viejo",
+      "text": "El caballo viejo descansó."
+    }
+  },
+  "moviente": {
+    "definition": "Que puede trasladarse por sí mismo, como el ganado.",
+    "synonyms": [
+      "que puede moverse",
+      "semoviente",
+      "ganado móvil"
+    ],
+    "example": {
+      "word": "moviente",
+      "text": "El ganado moviente siguió al pastor."
+    },
+    "exampleSynonym": {
+      "word": "que puede moverse",
+      "text": "El ganado que puede moverse siguió al pastor."
+    }
+  },
+  "apimpollarse": {
+    "definition": "Empezar una planta a sacar brotes nuevos.",
+    "synonyms": [
+      "brotar",
+      "echar pimpollos"
+    ],
+    "example": {
+      "word": "apimpollarse",
+      "text": "La planta empezó a apimpollarse."
+    },
+    "exampleSynonym": {
+      "word": "brotar",
+      "text": "La planta empezó a brotar."
+    }
+  },
+  "azurronarse": {
+    "definition": "Quedarse el trigo atrapado en su cáscara por falta de agua.",
+    "synonyms": [
+      "quedarse en la cáscara",
+      "atascarse en la cáscara"
+    ],
+    "example": {
+      "word": "azurronarse",
+      "text": "El trigo empezó a azurronarse."
+    },
+    "exampleSynonym": {
+      "word": "quedarse en la cáscara",
+      "text": "El trigo empezó a quedarse en la cáscara."
+    }
+  },
+  "envedijarse": {
+    "definition": "Enredarse el pelo o la lana formando mechones apretados.",
+    "synonyms": [
+      "enredarse",
+      "apelmazarse",
+      "formar vedijas"
+    ],
+    "example": {
+      "word": "envedijarse",
+      "text": "La lana empezó a envedijarse."
+    },
+    "exampleSynonym": {
+      "word": "enredarse",
+      "text": "La lana empezó a enredarse."
+    }
+  },
+  "equipotencial": {
+    "definition": "Que tiene el mismo potencial eléctrico que otro punto.",
+    "synonyms": [
+      "de igual potencial eléctrico",
+      "con el mismo potencial"
+    ],
+    "example": {
+      "word": "equipotencial",
+      "text": "Los puntos eran equipotenciales."
+    },
+    "exampleSynonym": {
+      "word": "de igual potencial eléctrico",
+      "text": "Los puntos eran de igual potencial eléctrico."
+    }
+  },
+  "grajear": {
+    "definition": "Hacer un sonido áspero un cuervo o un grajo.",
+    "synonyms": [
+      "emitir un graznido",
+      "graznar"
+    ],
+    "example": {
+      "word": "grajear",
+      "text": "Se oyó grajear al cuervo."
+    },
+    "exampleSynonym": {
+      "word": "emitir un graznido",
+      "text": "Se oyó al cuervo emitir un graznido."
+    }
+  },
+  "interglaciar": {
+    "definition": "Que ocurre entre dos períodos de grandes hielos.",
+    "synonyms": [
+      "entre dos glaciaciones",
+      "entre glaciaciones",
+      "período interglacial"
+    ],
+    "example": {
+      "word": "interglaciar",
+      "text": "Estudiaron un período interglaciar."
+    },
+    "exampleSynonym": {
+      "word": "entre dos glaciaciones",
+      "text": "Estudiaron un período entre dos glaciaciones."
+    }
+  },
+  "intestar": {
+    "definition": "Encajar o unirse una cosa con otra.",
+    "synonyms": [
+      "unirse",
+      "encajar",
+      "acoplarse"
+    ],
+    "example": {
+      "word": "intestar",
+      "text": "Las piezas empezaron a intestarse."
+    },
+    "exampleSynonym": {
+      "word": "unirse",
+      "text": "Las piezas empezaron a unirse."
+    }
+  },
+  "jabardear": {
+    "definition": "Producir una colmena un grupo pequeño de abejas.",
+    "synonyms": [
+      "formar un enjambre",
+      "producir un enjambre pequeño"
+    ],
+    "example": {
+      "word": "jabardear",
+      "text": "La colmena empezó a jabardear."
+    },
+    "exampleSynonym": {
+      "word": "formar un enjambre",
+      "text": "La colmena empezó a formar un enjambre."
+    }
+  },
+  "monadelfos": {
+    "definition": "Con los filamentos de los estambres unidos en un grupo.",
+    "synonyms": [
+      "unidos en un grupo",
+      "estambres unidos",
+      "estambres monadelfos"
+    ],
+    "example": {
+      "word": "monadelfos",
+      "text": "La flor tiene estambres monadelfos."
+    },
+    "exampleSynonym": {
+      "word": "unidos en un grupo",
+      "text": "La flor tiene estambres unidos en un grupo."
+    }
+  },
+  "moscardear": {
+    "definition": "Poner huevos la abeja reina en las celdas.",
+    "synonyms": [
+      "poner huevos",
+      "poner huevos en las celdas",
+      "depositar larvas"
+    ],
+    "example": {
+      "word": "moscardear",
+      "text": "La reina empezó a moscardear."
+    },
+    "exampleSynonym": {
+      "word": "poner huevos",
+      "text": "La reina empezó a poner huevos."
+    }
+  },
+  "rabisalsera": {
+    "definition": "Que se muestra muy alegre y desenvuelta.",
+    "synonyms": [
+      "vivaz",
+      "persona muy vivaz y desenvuelta",
+      "persona suelta y vivaz"
+    ],
+    "example": {
+      "word": "rabisalsera",
+      "text": "La niña rabisalsera saludó a todos."
+    },
+    "exampleSynonym": {
+      "word": "vivaz",
+      "text": "La niña vivaz saludó a todos."
+    }
+  },
+  "rehilante": {
+    "definition": "Que se pronuncia con una vibración fuerte, como un sonido.",
+    "synonyms": [
+      "con vibración",
+      "rehilado"
+    ],
+    "example": {
+      "word": "rehilante",
+      "text": "Describió la consonante como rehilante."
+    },
+    "exampleSynonym": {
+      "word": "con vibración",
+      "text": "Describió la consonante como un sonido con vibración."
+    }
+  },
+  "unicameral": {
+    "definition": "Que tiene una sola cámara, como un parlamento.",
+    "synonyms": [
+      "de una sola cámara"
+    ],
+    "example": {
+      "word": "unicameral",
+      "text": "El país tiene un parlamento unicameral."
+    },
+    "exampleSynonym": {
+      "word": "de una sola cámara",
+      "text": "El país tiene un parlamento de una sola cámara."
+    }
+  },
+  "vigesimal": {
+    "definition": "Que usa el número veinte como base.",
+    "synonyms": [
+      "de base veinte"
+    ],
+    "example": {
+      "word": "vigesimal",
+      "text": "Estudiaron un sistema vigesimal."
+    },
+    "exampleSynonym": {
+      "word": "de base veinte",
+      "text": "Estudiaron un sistema de base veinte."
+    }
+  },
+  "ardalear": {
+    "definition": "Hacerse menos densa una planta o un grupo.",
+    "synonyms": [
+      "hacerse más rala",
+      "ralear",
+      "arralar"
+    ],
+    "example": {
+      "word": "ardalear",
+      "text": "La planta empezó a ardalear."
+    },
+    "exampleSynonym": {
+      "word": "hacerse más rala",
+      "text": "La planta empezó a hacerse más rala."
+    }
+  },
+  "arralar": {
+    "definition": "Hacerse menos denso o abundante.",
+    "synonyms": [
+      "hacerse menos denso",
+      "ralear"
+    ],
+    "example": {
+      "word": "arralar",
+      "text": "El follaje empezó a arralar."
+    },
+    "exampleSynonym": {
+      "word": "hacerse menos denso",
+      "text": "El follaje empezó a hacerse menos denso."
+    }
+  },
+  "arremansar": {
+    "definition": "Calmarse el agua y quedar con la superficie lisa.",
+    "synonyms": [
+      "aquietarse",
+      "calmarse",
+      "serenarse"
+    ],
+    "example": {
+      "word": "arremansar",
+      "text": "El agua empezó a arremansar."
+    },
+    "exampleSynonym": {
+      "word": "aquietarse",
+      "text": "El agua empezó a aquietarse."
+    }
+  },
+  "aselar": {
+    "definition": "Acomodarse un ave para dormir, generalmente en alto.",
+    "synonyms": [
+      "posarse",
+      "posarse para dormir",
+      "acomodarse en un lugar alto"
+    ],
+    "example": {
+      "word": "aselar",
+      "text": "La gallina empezó a aselar."
+    },
+    "exampleSynonym": {
+      "word": "posarse",
+      "text": "La gallina empezó a posarse."
+    }
+  },
+  "barbirralo": {
+    "definition": "Que tiene poca barba.",
+    "synonyms": [
+      "de poca barba",
+      "con barba rala"
+    ],
+    "example": {
+      "word": "barbirralo",
+      "text": "El hombre barbirralo saludó."
+    },
+    "exampleSynonym": {
+      "word": "de poca barba",
+      "text": "El hombre de poca barba saludó."
+    }
+  },
+  "barrearse": {
+    "definition": "Revolcarse un jabalí en el barro.",
+    "synonyms": [
+      "revolcarse",
+      "encenagarse"
+    ],
+    "example": {
+      "word": "barrearse",
+      "text": "El jabalí empezó a barrearse."
+    },
+    "exampleSynonym": {
+      "word": "revolcarse",
+      "text": "El jabalí empezó a revolcarse en el barro."
+    }
+  },
+  "cantalear": {
+    "definition": "Arrullar o cantar una paloma.",
+    "synonyms": [
+      "arrullar"
+    ],
+    "example": {
+      "word": "cantalear",
+      "text": "Se oyó cantalear a la paloma."
+    },
+    "exampleSynonym": {
+      "word": "arrullar",
+      "text": "Se oyó arrullar a la paloma."
+    }
+  },
+  "componible": {
+    "definition": "Que se puede formar al unir varias partes.",
+    "synonyms": [
+      "se podía unir",
+      "modular"
+    ],
+    "example": {
+      "word": "componible",
+      "text": "El mueble era componible."
+    },
+    "exampleSynonym": {
+      "word": "se podía unir",
+      "text": "El mueble se podía unir por partes."
+    }
+  },
+  "decurrente": {
+    "definition": "Que baja a lo largo del tallo, como una hoja.",
+    "synonyms": [
+      "que bajan por el tallo",
+      "extendida por el tallo"
+    ],
+    "example": {
+      "word": "decurrente",
+      "text": "La planta tiene hojas decurrentes."
+    },
+    "exampleSynonym": {
+      "word": "que bajan por el tallo",
+      "text": "La planta tiene hojas que bajan por el tallo."
+    }
+  },
+  "dimero": {
+    "definition": "Que tiene dos segmentos en cada tarso de las patas.",
+    "synonyms": [
+      "con dos partes",
+      "con dos segmentos",
+      "de dos artejos"
+    ],
+    "example": {
+      "word": "dímero",
+      "text": "El insecto era dímero."
+    },
+    "exampleSynonym": {
+      "word": "con dos partes",
+      "text": "El insecto tenía patas con dos partes."
+    }
+  },
+  "eflorescente": {
+    "definition": "Que forma pequeños cristales en su superficie.",
+    "synonyms": [
+      "formaba cristales",
+      "que forma cristales en la superficie"
+    ],
+    "example": {
+      "word": "eflorescente",
+      "text": "El material era eflorescente."
+    },
+    "exampleSynonym": {
+      "word": "formaba cristales",
+      "text": "El material formaba cristales en su superficie."
+    }
+  },
+  "efluir": {
+    "definition": "Salir hacia fuera un líquido o un gas.",
+    "synonyms": [
+      "salir",
+      "fluir hacia fuera"
+    ],
+    "example": {
+      "word": "efluir",
+      "text": "Se vio efluir el agua."
+    },
+    "exampleSynonym": {
+      "word": "salir",
+      "text": "Se vio salir el agua."
+    }
+  },
+  "galopante": {
+    "definition": "Que avanza muy rápido, como un proceso.",
+    "synonyms": [
+      "muy rápido",
+      "vertiginosa"
+    ],
+    "example": {
+      "word": "galopante",
+      "text": "El cambio era galopante."
+    },
+    "exampleSynonym": {
+      "word": "muy rápido",
+      "text": "El cambio era muy rápido."
+    }
+  },
+  "limicola": {
+    "definition": "Que vive en el barro, como algunos animales.",
+    "synonyms": [
+      "de zonas de barro",
+      "animal que vive en el lodo",
+      "organismo del barro"
+    ],
+    "example": {
+      "word": "limícola",
+      "text": "Observaron un ave limícola."
+    },
+    "exampleSynonym": {
+      "word": "de zonas de barro",
+      "text": "Observaron un ave de zonas de barro."
+    }
+  },
+  "milrayas": {
+    "definition": "Que tiene rayas muy finas y juntas.",
+    "synonyms": [
+      "de rayas finas",
+      "de rayas muy finas",
+      "tejido de rayas finas"
+    ],
+    "example": {
+      "word": "milrayas",
+      "text": "Compró una tela milrayas."
+    },
+    "exampleSynonym": {
+      "word": "de rayas finas",
+      "text": "Compró una tela de rayas finas."
+    }
+  },
+  "ministrable": {
+    "definition": "Que puede llegar a ser ministro.",
+    "synonyms": [
+      "posible ministro",
+      "posible candidata a ministra",
+      "persona con opciones de ser ministra"
+    ],
+    "example": {
+      "word": "ministrable",
+      "text": "El periódico nombró al candidato ministrable."
+    },
+    "exampleSynonym": {
+      "word": "posible ministro",
+      "text": "El periódico nombró al posible ministro."
+    }
+  },
+  "montanear": {
+    "definition": "Comer bellotas y otros frutos del monte, como un cerdo.",
+    "synonyms": [
+      "comer bellotas",
+      "comer en la montanera"
+    ],
+    "example": {
+      "word": "montanear",
+      "text": "El cerdo salió a montanear."
+    },
+    "exampleSynonym": {
+      "word": "comer bellotas",
+      "text": "El cerdo salió a comer bellotas."
+    }
+  },
+  "morucho": {
+    "definition": "Que tiene el pelo negro o muy oscuro, como el ganado.",
+    "synonyms": [
+      "de pelo oscuro",
+      "de pelaje oscuro",
+      "negro"
+    ],
+    "example": {
+      "word": "morucho",
+      "text": "El ganado morucho pastaba allí."
+    },
+    "exampleSynonym": {
+      "word": "de pelo oscuro",
+      "text": "El ganado de pelo oscuro pastaba allí."
+    }
+  },
+  "multifamiliar": {
+    "definition": "Que tiene viviendas para varias familias.",
+    "synonyms": [
+      "de varias viviendas",
+      "edificio de varias viviendas",
+      "residencial colectivo"
+    ],
+    "example": {
+      "word": "multifamiliar",
+      "text": "Viven en un edificio multifamiliar."
+    },
+    "exampleSynonym": {
+      "word": "de varias viviendas",
+      "text": "Viven en un edificio de varias viviendas."
+    }
+  },
+  "columbron": {
+    "definition": "Lo único que se alcanza a ver. Es una palabra antigua de delincuentes.",
+    "synonyms": [
+      "lo que se distinguía",
+      "lo que se alcanza a ver",
+      "lo que se distingue"
+    ],
+    "example": {
+      "word": "columbrón",
+      "text": "Entre la niebla vio un columbrón del puerto."
+    },
+    "exampleSynonym": {
+      "word": "lo que se distinguía",
+      "text": "Entre la niebla vio lo que se distinguía del puerto."
+    }
+  },
+  "conhorte": {
+    "definition": "Consuelo o ánimo. Es una palabra antigua.",
+    "synonyms": [
+      "consuelo",
+      "aliento"
+    ],
+    "example": {
+      "word": "conhorte",
+      "text": "Encontró conhorte en sus amigos."
+    },
+    "exampleSynonym": {
+      "word": "consuelo",
+      "text": "Encontró consuelo en sus amigos."
+    }
+  },
+  "consejar": {
+    "definition": "Dar consejo. Antes también significaba hablar de un asunto.",
+    "synonyms": [
+      "aconsejó",
+      "aconsejar",
+      "dar consejo",
+      "hablar de un asunto"
+    ],
+    "example": {
+      "word": "consejó",
+      "text": "La reina consejó al príncipe."
+    },
+    "exampleSynonym": {
+      "word": "aconsejó",
+      "text": "La reina aconsejó al príncipe."
+    }
+  },
+  "consoldar": {
+    "definition": "Unir algo roto. Es una palabra antigua.",
+    "synonyms": [
+      "consolidar"
+    ],
+    "example": {
+      "word": "consoldar",
+      "text": "Intentó consoldar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "consolidar",
+      "text": "Intentó consolidar la pieza."
+    }
+  },
+  "constringir": {
+    "definition": "Obligar a alguien o limitar algo. Es una palabra antigua.",
+    "synonyms": [
+      "obligar",
+      "apretar",
+      "limitar"
+    ],
+    "example": {
+      "word": "constringir",
+      "text": "No quiso constringir al vecino."
+    },
+    "exampleSynonym": {
+      "word": "obligar",
+      "text": "No quiso obligar al vecino."
+    }
+  },
+  "contrafacer": {
+    "definition": "Imitar o falsificar algo. Antes también significaba actuar contra una regla.",
+    "synonyms": [
+      "falsificar",
+      "actuar contra una regla"
+    ],
+    "example": {
+      "word": "contrafacer",
+      "text": "No se debe contrafacer una firma."
+    },
+    "exampleSynonym": {
+      "word": "falsificar",
+      "text": "No se debe falsificar una firma."
+    }
+  },
+  "contribular": {
+    "definition": "Causar mucha tristeza o angustia. Es una palabra antigua.",
+    "synonyms": [
+      "angustiar",
+      "afligir"
+    ],
+    "example": {
+      "word": "contribular",
+      "text": "La noticia pudo contribular al pueblo."
+    },
+    "exampleSynonym": {
+      "word": "angustiar",
+      "text": "La noticia pudo angustiar al pueblo."
+    }
+  },
+  "copiante": {
+    "definition": "Persona que copia. Es una palabra antigua.",
+    "synonyms": [
+      "copista"
+    ],
+    "example": {
+      "word": "copiante",
+      "text": "El copiante reprodujo el texto."
+    },
+    "exampleSynonym": {
+      "word": "copista",
+      "text": "El copista reprodujo el texto."
+    }
+  },
+  "erupcionar": {
+    "definition": "Empezar un volcán a expulsar materiales.",
+    "synonyms": [
+      "entrar en erupción",
+      "hacer erupción"
+    ],
+    "example": {
+      "word": "erupcionar",
+      "text": "El volcán empezó a erupcionar."
+    },
+    "exampleSynonym": {
+      "word": "entrar en erupción",
+      "text": "El volcán empezó a entrar en erupción."
+    }
+  },
+  "cartone": {
+    "definition": "Con tapas de cartón, como un libro.",
+    "synonyms": [
+      "encuadernado en cartón"
+    ],
+    "example": {
+      "word": "cartoné",
+      "text": "El libro era cartoné."
+    },
+    "exampleSynonym": {
+      "word": "encuadernado en cartón",
+      "text": "El libro estaba encuadernado en cartón."
+    }
+  },
+  "tembladero": {
+    "definition": "Que tiembla o se mueve repetidamente.",
+    "synonyms": [
+      "tembloroso"
+    ],
+    "example": {
+      "word": "tembladero",
+      "text": "El suelo parecía tembladero."
+    },
+    "exampleSynonym": {
+      "word": "tembloroso",
+      "text": "El suelo parecía tembloroso."
+    }
+  },
+  "mollino": {
+    "definition": "Que cae fino y suave, como la lluvia.",
+    "synonyms": [
+      "fina",
+      "menudo",
+      "suave"
+    ],
+    "example": {
+      "word": "mollina",
+      "text": "Cayó un agua mollina."
+    },
+    "exampleSynonym": {
+      "word": "fina",
+      "text": "Cayó un agua fina."
+    }
+  },
+  "asequible": {
+    "definition": "Que se puede conseguir con facilidad.",
+    "synonyms": [
+      "alcanzable",
+      "de precio razonable (si se refiere al coste)",
+      "fácil de comprender (si se refiere a una explicación)"
+    ],
+    "example": {
+      "word": "asequible",
+      "text": "La meta parecía asequible."
+    },
+    "exampleSynonym": {
+      "word": "alcanzable",
+      "text": "La meta parecía alcanzable."
+    }
+  },
+  "autodidacto": {
+    "definition": "Que aprende por su cuenta, sin maestro.",
+    "synonyms": [
+      "aprendía por su cuenta",
+      "autodidacta",
+      "autoeducado"
+    ],
+    "example": {
+      "word": "autodidacto",
+      "text": "El músico era autodidacto."
+    },
+    "exampleSynonym": {
+      "word": "aprendía por su cuenta",
+      "text": "El músico aprendía por su cuenta."
+    }
+  },
+  "azimo": {
+    "definition": "Hecho sin levadura, como un pan.",
+    "synonyms": [
+      "sin levadura",
+      "ácimo"
+    ],
+    "example": {
+      "word": "ázimo",
+      "text": "Compró pan ázimo."
+    },
+    "exampleSynonym": {
+      "word": "sin levadura",
+      "text": "Compró pan sin levadura."
+    }
+  },
+  "escaleno": {
+    "definition": "Que tiene tres lados de distinta longitud, como un triángulo.",
+    "synonyms": [
+      "de tres lados distintos",
+      "triángulo de tres lados distintos",
+      "triángulo escaleno"
+    ],
+    "example": {
+      "word": "escaleno",
+      "text": "Dibujó un triángulo escaleno."
+    },
+    "exampleSynonym": {
+      "word": "de tres lados distintos",
+      "text": "Dibujó un triángulo de tres lados distintos."
+    }
+  },
+  "polisintetico": {
+    "definition": "Que une muchos elementos en una palabra, como una lengua.",
+    "synonyms": [
+      "de muchos elementos por palabra",
+      "lengua de palabras complejas"
+    ],
+    "example": {
+      "word": "polisintética",
+      "text": "Estudiaron una lengua polisintética."
+    },
+    "exampleSynonym": {
+      "word": "de muchos elementos por palabra",
+      "text": "Estudiaron una lengua de muchos elementos por palabra."
+    }
+  },
+  "semidesnatado": {
+    "definition": "Con parte de la grasa retirada, como la leche.",
+    "synonyms": [
+      "con menos grasa",
+      "parcialmente desnatado",
+      "Semidescremado"
+    ],
+    "example": {
+      "word": "semidesnatado",
+      "text": "Compró un yogur semidesnatado."
+    },
+    "exampleSynonym": {
+      "word": "con menos grasa",
+      "text": "Compró un yogur con menos grasa."
+    }
+  },
+  "azulon": {
+    "definition": "De color azul intenso y luminoso.",
+    "synonyms": [
+      "azul intenso",
+      "azul vivo"
+    ],
+    "example": {
+      "word": "azulón",
+      "text": "Eligió un tejido azulón."
+    },
+    "exampleSynonym": {
+      "word": "azul intenso",
+      "text": "Eligió un tejido azul intenso."
+    }
+  },
+  "equiangulo": {
+    "definition": "Que tiene todos sus ángulos iguales.",
+    "synonyms": [
+      "de ángulos iguales",
+      "con todos sus ángulos iguales"
+    ],
+    "example": {
+      "word": "equiángulo",
+      "text": "Dibujó un polígono equiángulo."
+    },
+    "exampleSynonym": {
+      "word": "de ángulos iguales",
+      "text": "Dibujó un polígono de ángulos iguales."
+    }
+  },
+  "granel": {
+    "definition": "Sin envase ni cantidad fija, al vender un producto.",
+    "synonyms": [
+      "sin envasar",
+      "a granel"
+    ],
+    "example": {
+      "word": "granel",
+      "text": "Compró arroz a granel."
+    },
+    "exampleSynonym": {
+      "word": "sin envasar",
+      "text": "Compró arroz sin envasar."
+    }
+  },
+  "licoroso": {
+    "definition": "Fuerte y a veces dulce, como un vino parecido al licor.",
+    "synonyms": [
+      "fuerte y dulce",
+      "de sabor intenso",
+      "vino generoso",
+      "dulce y fuerte"
+    ],
+    "example": {
+      "word": "licoroso",
+      "text": "Sirvió un vino licoroso."
+    },
+    "exampleSynonym": {
+      "word": "fuerte y dulce",
+      "text": "Sirvió un vino fuerte y dulce."
+    }
+  },
+  "madrero": {
+    "definition": "Muy apegado a su madre.",
+    "synonyms": [
+      "apegado a su madre",
+      "muy unido a su madre"
+    ],
+    "example": {
+      "word": "madrero",
+      "text": "El niño madrero buscó a su madre."
+    },
+    "exampleSynonym": {
+      "word": "apegado a su madre",
+      "text": "El niño apegado a su madre la buscó."
+    }
+  },
+  "misivo": {
+    "definition": "Que se envía a alguien, como una carta.",
+    "synonyms": [
+      "enviado",
+      "carta enviada",
+      "comunicación escrita"
+    ],
+    "example": {
+      "word": "misivo",
+      "text": "Leyó el mensaje misivo."
+    },
+    "exampleSynonym": {
+      "word": "enviado",
+      "text": "Leyó el mensaje enviado."
+    }
+  },
+  "mortinato": {
+    "definition": "Que nace sin vida.",
+    "synonyms": [
+      "nacido sin vida",
+      "nacido muerto",
+      "sin vida al nacer"
+    ],
+    "example": {
+      "word": "mortinato",
+      "text": "El relato menciona a un bebé mortinato."
+    },
+    "exampleSynonym": {
+      "word": "nacido sin vida",
+      "text": "El relato menciona a un bebé nacido sin vida."
+    }
+  },
+  "pachanguero": {
+    "definition": "Sencillo y bullicioso, como una fiesta o música.",
+    "synonyms": [
+      "animada",
+      "festivo",
+      "bullicioso"
+    ],
+    "example": {
+      "word": "pachanguera",
+      "text": "Sonaba música pachanguera."
+    },
+    "exampleSynonym": {
+      "word": "animada",
+      "text": "Sonaba música animada."
+    }
+  },
+  "petroso": {
+    "definition": "Con muchas piedras, como un lugar.",
+    "synonyms": [
+      "pedregoso",
+      "lleno de piedras"
+    ],
+    "example": {
+      "word": "petroso",
+      "text": "El camino era petroso."
+    },
+    "exampleSynonym": {
+      "word": "pedregoso",
+      "text": "El camino era pedregoso."
+    }
+  },
+  "riscoso": {
+    "definition": "Con muchas rocas grandes, como un terreno.",
+    "synonyms": [
+      "rocoso",
+      "Escarpado"
+    ],
+    "example": {
+      "word": "riscoso",
+      "text": "El terreno era riscoso."
+    },
+    "exampleSynonym": {
+      "word": "rocoso",
+      "text": "El terreno era rocoso."
+    }
+  },
+  "semiplena": {
+    "definition": "Que aporta indicios parciales y necesita más pruebas.",
+    "synonyms": [
+      "parcial"
+    ],
+    "example": {
+      "word": "semiplena",
+      "text": "La prueba era semiplena."
+    },
+    "exampleSynonym": {
+      "word": "parcial",
+      "text": "La prueba era parcial."
+    }
+  },
+  "sintonico": {
+    "definition": "Que se adapta fácilmente a su entorno social.",
+    "synonyms": [
+      "adaptable",
+      "sociable"
+    ],
+    "example": {
+      "word": "sintónico",
+      "text": "Se mostró sintónico con el grupo."
+    },
+    "exampleSynonym": {
+      "word": "adaptable",
+      "text": "Se mostró adaptable con el grupo."
+    }
+  },
+  "tetrastilo": {
+    "definition": "Que tiene cuatro columnas en la fachada.",
+    "synonyms": [
+      "de cuatro columnas"
+    ],
+    "example": {
+      "word": "tetrástilo",
+      "text": "Vieron un templo tetrástilo."
+    },
+    "exampleSynonym": {
+      "word": "de cuatro columnas",
+      "text": "Vieron un templo de cuatro columnas."
+    }
+  },
+  "volanton": {
+    "definition": "Que está listo para empezar a volar, como un pájaro joven.",
+    "synonyms": [
+      "listo para volar",
+      "volandero"
+    ],
+    "example": {
+      "word": "volantón",
+      "text": "El pájaro volantón salió del nido."
+    },
+    "exampleSynonym": {
+      "word": "listo para volar",
+      "text": "El pájaro listo para volar salió del nido."
+    }
+  },
+  "oleifero": {
+    "definition": "Que contiene o produce aceite, como una planta.",
+    "synonyms": [
+      "que produce aceite",
+      "aceitero",
+      "productor de aceite"
+    ],
+    "example": {
+      "word": "oleífera",
+      "text": "Cultivan una planta oleífera."
+    },
+    "exampleSynonym": {
+      "word": "que produce aceite",
+      "text": "Cultivan una planta que produce aceite."
+    }
+  },
+  "serondo": {
+    "definition": "Que madura al final de la temporada, como un fruto.",
+    "synonyms": [
+      "tardío"
+    ],
+    "example": {
+      "word": "serondo",
+      "text": "Recogieron un fruto serondo."
+    },
+    "exampleSynonym": {
+      "word": "tardío",
+      "text": "Recogieron un fruto tardío."
+    }
+  },
+  "vadoso": {
+    "definition": "Con pasos poco profundos para cruzar.",
+    "synonyms": [
+      "tenía pasos poco profundos",
+      "con vados"
+    ],
+    "example": {
+      "word": "vadoso",
+      "text": "El terreno era vadoso."
+    },
+    "exampleSynonym": {
+      "word": "tenía pasos poco profundos",
+      "text": "El terreno tenía pasos poco profundos."
+    }
+  },
+  "cadanego": {
+    "definition": "Que produce muchos frutos cada año, como una planta.",
+    "synonyms": [
+      "de mucho fruto",
+      "fructífero"
+    ],
+    "example": {
+      "word": "cadanego",
+      "text": "El árbol cadanego dio frutos."
+    },
+    "exampleSynonym": {
+      "word": "de mucho fruto",
+      "text": "El árbol de mucho fruto dio frutos."
+    }
+  },
+  "electromotor": {
+    "definition": "Que transforma electricidad en movimiento.",
+    "synonyms": [
+      "eléctrico",
+      "motor eléctrico",
+      "accionado por electricidad"
+    ],
+    "example": {
+      "word": "electromotor",
+      "text": "Revisaron el aparato electromotor."
+    },
+    "exampleSynonym": {
+      "word": "eléctrico",
+      "text": "Revisaron el aparato eléctrico."
+    }
+  },
+  "iliquido": {
+    "definition": "Que aún está pendiente de calcular o pagar, como una deuda.",
+    "synonyms": [
+      "pendiente de liquidar",
+      "pendiente de liquidación",
+      "sin liquidar"
+    ],
+    "example": {
+      "word": "ilíquida",
+      "text": "La deuda seguía ilíquida."
+    },
+    "exampleSynonym": {
+      "word": "pendiente de liquidar",
+      "text": "La deuda seguía pendiente de liquidar."
+    }
+  },
+  "apetitivo": {
+    "definition": "Que despierta el apetito, como una comida.",
+    "synonyms": [
+      "apetecible",
+      "apetitoso"
+    ],
+    "example": {
+      "word": "apetitivo",
+      "text": "Sirvieron un plato apetitivo."
+    },
+    "exampleSynonym": {
+      "word": "apetecible",
+      "text": "Sirvieron un plato apetecible."
+    }
+  },
+  "arrebatadizo": {
+    "definition": "Que se enfada o altera con facilidad.",
+    "synonyms": [
+      "impulsivo",
+      "irritable"
+    ],
+    "example": {
+      "word": "arrebatadizo",
+      "text": "El vecino arrebatadizo se enfadó."
+    },
+    "exampleSynonym": {
+      "word": "impulsivo",
+      "text": "El vecino impulsivo se enfadó."
+    }
+  },
+  "ataudado": {
+    "definition": "Que tiene forma de ataúd.",
+    "synonyms": [
+      "con forma de ataúd",
+      "con forma trapezoidal"
+    ],
+    "example": {
+      "word": "ataudado",
+      "text": "Vieron un objeto ataudado."
+    },
+    "exampleSynonym": {
+      "word": "con forma de ataúd",
+      "text": "Vieron un objeto con forma de ataúd."
+    }
+  },
+  "atenorado": {
+    "definition": "Que se parece a la voz de un tenor.",
+    "synonyms": [
+      "parecido al de un tenor",
+      "de voz semejante a la del tenor",
+      "de timbre tenoril"
+    ],
+    "example": {
+      "word": "atenorado",
+      "text": "Tenía un tono atenorado."
+    },
+    "exampleSynonym": {
+      "word": "parecido al de un tenor",
+      "text": "Tenía un tono parecido al de un tenor."
+    }
+  },
+  "barceno": {
+    "definition": "De pelo blanco y pardo, a veces rojizo, como algunos animales.",
+    "synonyms": [
+      "de pelo blanco y pardo"
+    ],
+    "example": {
+      "word": "barceno",
+      "text": "El animal barceno descansaba."
+    },
+    "exampleSynonym": {
+      "word": "de pelo blanco y pardo",
+      "text": "El animal de pelo blanco y pardo descansaba."
+    }
+  },
+  "bemolado": {
+    "definition": "Que lleva un signo de bemol, como una nota.",
+    "synonyms": [
+      "con bemol",
+      "alterado con bemol"
+    ],
+    "example": {
+      "word": "bemolada",
+      "text": "Leyó una nota bemolada."
+    },
+    "exampleSynonym": {
+      "word": "con bemol",
+      "text": "Leyó una nota con bemol."
+    }
+  },
+  "cernejudo": {
+    "definition": "Que tiene las cejas pobladas.",
+    "synonyms": [
+      "de cejas pobladas",
+      "cejudo"
+    ],
+    "example": {
+      "word": "cernejudo",
+      "text": "El hombre cernejudo saludó."
+    },
+    "exampleSynonym": {
+      "word": "de cejas pobladas",
+      "text": "El hombre de cejas pobladas saludó."
+    }
+  },
+  "colicano": {
+    "definition": "Que tiene pelos blancos en la cola, como un animal.",
+    "synonyms": [
+      "de cola canosa",
+      "animal de cola canosa"
+    ],
+    "example": {
+      "word": "colicano",
+      "text": "El animal colicano descansaba."
+    },
+    "exampleSynonym": {
+      "word": "de cola canosa",
+      "text": "El animal de cola canosa descansaba."
+    }
+  },
+  "amargo": {
+    "definition": "Que tiene un sabor fuerte y poco dulce.",
+    "synonyms": [
+      "poco dulce"
+    ],
+    "example": {
+      "word": "amargo",
+      "text": "El café estaba amargo."
+    },
+    "exampleSynonym": {
+      "word": "poco dulce",
+      "text": "El café estaba poco dulce."
+    }
+  },
+  "claridad": {
+    "definition": "Facilidad para ver o entender algo.",
+    "synonyms": [
+      "nitidez"
+    ],
+    "example": {
+      "word": "claridad",
+      "text": "La imagen ganó claridad."
+    },
+    "exampleSynonym": {
+      "word": "nitidez",
+      "text": "La imagen ganó nitidez."
+    }
+  },
+  "rumor": {
+    "definition": "Información que circula sin estar confirmada.",
+    "synonyms": [
+      "chisme",
+      "voz"
+    ],
+    "example": {
+      "word": "rumor",
+      "text": "Circuló un rumor por el pueblo."
+    },
+    "exampleSynonym": {
+      "word": "chisme",
+      "text": "Circuló un chisme por el pueblo."
+    }
+  },
+  "reverdecer": {
+    "definition": "Volver a ponerse verde una planta.",
+    "synonyms": [
+      "enverdecer"
+    ],
+    "example": {
+      "word": "reverdecer",
+      "text": "El campo empezó a reverdecer."
+    },
+    "exampleSynonym": {
+      "word": "enverdecer",
+      "text": "El campo empezó a enverdecer."
+    }
+  }
+}

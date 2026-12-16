@@ -56,7 +56,7 @@ function applySynonymMerges(dictionaries) {
         if (!premergedCorrections[lang].has(correction.entry) || excludedIds.has(correction.entry)) continue;
         const entry = byId.get(correction.entry);
         if (!entry) continue;
-        const toRemove = new Set(correction.remove.map(normalize));
+        const toRemove = new Set((correction.remove || []).map(normalize));
         const before = entry.synonyms || [];
         entry.synonyms = before.filter(synonym => !toRemove.has(normalize(synonym)));
         const removedCount = before.length - entry.synonyms.length;
@@ -162,7 +162,7 @@ function applySynonymMerges(dictionaries) {
         if (excludedIds.has(correction.entry)) continue;
         const entry = survivingById.get(correction.entry);
         if (!entry) continue;
-        const toRemove = new Set(correction.remove.map(normalize));
+        const toRemove = new Set((correction.remove || []).map(normalize));
         const before = entry.synonyms || [];
         entry.synonyms = before.filter(synonym => !toRemove.has(normalize(synonym)));
         const removedCount = before.length - entry.synonyms.length;
