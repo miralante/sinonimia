@@ -1,0 +1,1402 @@
+{
+  "cancellation": {
+    "definition": "Deciding that an event or plan will not happen.",
+    "synonyms": [
+      "Calling off"
+    ],
+    "example": {
+      "word": "cancellation",
+      "text": "The cancellation of the trip surprised us."
+    },
+    "exampleSynonym": {
+      "word": "Calling off",
+      "text": "Calling off the trip surprised us."
+    }
+  },
+  "return-to-work": {
+    "definition": "Going back to your job after time away.",
+    "synonyms": [
+      "back to work"
+    ],
+    "example": {
+      "word": "return to work",
+      "text": "Her return to work was on Monday."
+    },
+    "exampleSynonym": {
+      "word": "back to work",
+      "text": "She went back to work on Monday."
+    }
+  },
+  "house-sale": {
+    "definition": "Selling a house to a buyer.",
+    "synonyms": [
+      "sale of a house"
+    ],
+    "example": {
+      "word": "house sale",
+      "text": "The house sale took a month."
+    },
+    "exampleSynonym": {
+      "word": "sale of a house",
+      "text": "The sale of a house took a month."
+    }
+  },
+  "litigation": {
+    "definition": "Taking a legal case to court or contesting one.",
+    "synonyms": [
+      "court action"
+    ],
+    "example": {
+      "word": "litigation",
+      "text": "The litigation lasted a year."
+    },
+    "exampleSynonym": {
+      "word": "court action",
+      "text": "The court action lasted a year."
+    }
+  },
+  "forfeiture": {
+    "definition": "Giving up something as a penalty.",
+    "synonyms": [
+      "loss"
+    ],
+    "example": {
+      "word": "forfeiture",
+      "text": "The late payment led to forfeiture of the deposit."
+    },
+    "exampleSynonym": {
+      "word": "loss",
+      "text": "The late payment led to the loss of the deposit."
+    }
+  },
+  "school-expulsion": {
+    "definition": "Removing a student from school permanently as punishment.",
+    "synonyms": [
+      "removal from school"
+    ],
+    "example": {
+      "word": "school expulsion",
+      "text": "The school announced his school expulsion."
+    },
+    "exampleSynonym": {
+      "word": "removal from school",
+      "text": "The school announced his removal from school."
+    }
+  },
+  "abstention": {
+    "definition": "Choosing not to vote for or against a proposal.",
+    "synonyms": [
+      "not voting"
+    ],
+    "example": {
+      "word": "abstention",
+      "text": "Her abstention surprised the group."
+    },
+    "exampleSynonym": {
+      "word": "not voting",
+      "text": "Her decision about not voting surprised the group."
+    }
+  },
+  "disclosure": {
+    "definition": "Sharing new or secret information with others.",
+    "synonyms": [
+      "revelation"
+    ],
+    "example": {
+      "word": "disclosure",
+      "text": "The disclosure surprised the team."
+    },
+    "exampleSynonym": {
+      "word": "revelation",
+      "text": "The revelation surprised the team."
+    }
+  },
+  "endangerment": {
+    "definition": "Putting someone or something in danger.",
+    "synonyms": [
+      "risk to visitors"
+    ],
+    "example": {
+      "word": "endangerment",
+      "text": "The report described the endangerment of visitors."
+    },
+    "exampleSynonym": {
+      "word": "risk to visitors",
+      "text": "The report described the risk to visitors."
+    }
+  },
+  "exhumation": {
+    "definition": "Removing a buried body from the ground.",
+    "synonyms": [
+      "removing a buried body"
+    ],
+    "example": {
+      "word": "exhumation",
+      "text": "The permit allowed the exhumation."
+    },
+    "exampleSynonym": {
+      "word": "removing a buried body",
+      "text": "The permit allowed removing a buried body."
+    }
+  },
+  "invoicing": {
+    "definition": "Preparing and sending bills that request payment.",
+    "synonyms": [
+      "billing"
+    ],
+    "example": {
+      "word": "invoicing",
+      "text": "She handles invoicing for the shop."
+    },
+    "exampleSynonym": {
+      "word": "billing",
+      "text": "She handles billing for the shop."
+    }
+  },
+  "whistleblowing": {
+    "definition": "Reporting suspected wrongdoing within an organization.",
+    "synonyms": [
+      "reporting wrongdoing"
+    ],
+    "example": {
+      "word": "whistleblowing",
+      "text": "The policy protects whistleblowing."
+    },
+    "exampleSynonym": {
+      "word": "reporting wrongdoing",
+      "text": "The policy protects reporting wrongdoing."
+    }
+  },
+  "inclusion": {
+    "definition": "Adding someone or something to a group.",
+    "synonyms": [
+      "addition"
+    ],
+    "example": {
+      "word": "inclusion",
+      "text": "The inclusion of the new member helped."
+    },
+    "exampleSynonym": {
+      "word": "addition",
+      "text": "The addition of the new member helped."
+    }
+  },
+  "hydration": {
+    "definition": "Taking in enough water to keep the body supplied.",
+    "synonyms": [
+      "fluid intake"
+    ],
+    "example": {
+      "word": "hydration",
+      "text": "The coach checked hydration during practice."
+    },
+    "exampleSynonym": {
+      "word": "fluid intake",
+      "text": "The coach checked fluid intake during practice."
+    }
+  },
+  "abandonment": {
+    "definition": "Leaving a person, place, or thing behind.",
+    "synonyms": [
+      "leaving"
+    ],
+    "example": {
+      "word": "abandonment",
+      "text": "The abandonment of the village took years."
+    },
+    "exampleSynonym": {
+      "word": "leaving",
+      "text": "The leaving of the village took years."
+    }
+  },
+  "adherence": {
+    "definition": "Following a plan, rule, or agreement.",
+    "synonyms": [
+      "Following a plan"
+    ],
+    "example": {
+      "word": "adherence",
+      "text": "Her adherence to the plan helped."
+    },
+    "exampleSynonym": {
+      "word": "Following a plan",
+      "text": "Following a plan helped her."
+    }
+  },
+  "imposition": {
+    "definition": "Making someone accept a rule, tax, or duty.",
+    "synonyms": [
+      "enforcement"
+    ],
+    "example": {
+      "word": "imposition",
+      "text": "The imposition of the rule caused debate."
+    },
+    "exampleSynonym": {
+      "word": "enforcement",
+      "text": "The enforcement of the rule caused debate."
+    }
+  },
+  "hospitalization": {
+    "definition": "Being admitted to a hospital for medical care.",
+    "synonyms": [
+      "hospital admission"
+    ],
+    "example": {
+      "word": "hospitalization",
+      "text": "His hospitalization lasted three days."
+    },
+    "exampleSynonym": {
+      "word": "hospital admission",
+      "text": "His hospital admission lasted three days."
+    }
+  },
+  "enactment": {
+    "definition": "Making a bill into law.",
+    "synonyms": [
+      "law making"
+    ],
+    "example": {
+      "word": "enactment",
+      "text": "The debate covered enactment of the new bill."
+    },
+    "exampleSynonym": {
+      "word": "law making",
+      "text": "The debate covered law making."
+    }
+  },
+  "incorporation": {
+    "definition": "Creating a company legally separate from its owners.",
+    "synonyms": [
+      "formation of a company"
+    ],
+    "example": {
+      "word": "incorporation",
+      "text": "They discussed incorporation of the business."
+    },
+    "exampleSynonym": {
+      "word": "formation of a company",
+      "text": "They discussed formation of a company."
+    }
+  },
+  "disinheritance": {
+    "definition": "Stopping someone from receiving an inheritance.",
+    "synonyms": [
+      "denial of inheritance"
+    ],
+    "example": {
+      "word": "disinheritance",
+      "text": "The family disputed the disinheritance."
+    },
+    "exampleSynonym": {
+      "word": "denial of inheritance",
+      "text": "The family disputed the denial of inheritance."
+    }
+  },
+  "writing": {
+    "definition": "Forming words to communicate ideas.",
+    "synonyms": [
+      "composition"
+    ],
+    "example": {
+      "word": "writing",
+      "text": "Her writing took several hours."
+    },
+    "exampleSynonym": {
+      "word": "composition",
+      "text": "Her composition took several hours."
+    }
+  },
+  "imputation": {
+    "definition": "Assigning a cause, quality, or responsibility to someone.",
+    "synonyms": [
+      "attribution"
+    ],
+    "example": {
+      "word": "imputation",
+      "text": "The report questioned the imputation of responsibility."
+    },
+    "exampleSynonym": {
+      "word": "attribution",
+      "text": "The report questioned the attribution of responsibility."
+    }
+  },
+  "exclusion": {
+    "definition": "Keeping someone or something out of a group.",
+    "synonyms": [
+      "keeping out"
+    ],
+    "example": {
+      "word": "exclusion",
+      "text": "The rule led to exclusion of visitors."
+    },
+    "exampleSynonym": {
+      "word": "keeping out",
+      "text": "The rule led to keeping out visitors."
+    }
+  },
+  "absorption": {
+    "definition": "Taking in a substance, energy, or information.",
+    "synonyms": [
+      "uptake"
+    ],
+    "example": {
+      "word": "absorption",
+      "text": "The study measured water absorption."
+    },
+    "exampleSynonym": {
+      "word": "uptake",
+      "text": "The study measured water uptake."
+    }
+  },
+  "marginalization": {
+    "definition": "Keeping someone away from the main group or activities.",
+    "synonyms": [
+      "exclusion"
+    ],
+    "example": {
+      "word": "marginalization",
+      "text": "The report examined social marginalization."
+    },
+    "exampleSynonym": {
+      "word": "exclusion",
+      "text": "The report examined social exclusion."
+    }
+  },
+  "elevation": {
+    "definition": "Lifting something to a higher position.",
+    "synonyms": [
+      "raising"
+    ],
+    "example": {
+      "word": "elevation",
+      "text": "The elevation of the shelf took time."
+    },
+    "exampleSynonym": {
+      "word": "raising",
+      "text": "The raising of the shelf took time."
+    }
+  },
+  "identification": {
+    "definition": "Recognizing who or what someone or something is.",
+    "synonyms": [
+      "recognition"
+    ],
+    "example": {
+      "word": "identification",
+      "text": "The identification of the plant took time."
+    },
+    "exampleSynonym": {
+      "word": "recognition",
+      "text": "The recognition of the plant took time."
+    }
+  },
+  "provision": {
+    "definition": "Supplying something or making it available.",
+    "synonyms": [
+      "supply"
+    ],
+    "example": {
+      "word": "provision",
+      "text": "The provision of meals began early."
+    },
+    "exampleSynonym": {
+      "word": "supply",
+      "text": "The supply of meals began early."
+    }
+  },
+  "haughtiness": {
+    "definition": "Acting as if you are better than others.",
+    "synonyms": [
+      "arrogance"
+    ],
+    "example": {
+      "word": "haughtiness",
+      "text": "His haughtiness upset the group."
+    },
+    "exampleSynonym": {
+      "word": "arrogance",
+      "text": "His arrogance upset the group."
+    }
+  },
+  "breastfeeding": {
+    "definition": "Feeding a baby milk from a breast.",
+    "synonyms": [
+      "nursing"
+    ],
+    "example": {
+      "word": "breastfeeding",
+      "text": "She asked for help with breastfeeding."
+    },
+    "exampleSynonym": {
+      "word": "nursing",
+      "text": "She asked for help with nursing."
+    }
+  },
+  "asceticism": {
+    "definition": "Living with strict self-control and few physical comforts.",
+    "synonyms": [
+      "self-denial"
+    ],
+    "example": {
+      "word": "asceticism",
+      "text": "They studied asceticism in ancient communities."
+    },
+    "exampleSynonym": {
+      "word": "self-denial",
+      "text": "They studied self-denial in ancient communities."
+    }
+  },
+  "self-criticism": {
+    "definition": "Judging your own actions or work carefully.",
+    "synonyms": [
+      "self-appraisal"
+    ],
+    "example": {
+      "word": "self-criticism",
+      "text": "His self-criticism helped improve the draft."
+    },
+    "exampleSynonym": {
+      "word": "self-appraisal",
+      "text": "His self-appraisal helped improve the draft."
+    }
+  },
+  "brusqueness": {
+    "definition": "Speaking quickly in a way that can seem rude.",
+    "synonyms": [
+      "curtness"
+    ],
+    "example": {
+      "word": "brusqueness",
+      "text": "Her brusqueness surprised the visitor."
+    },
+    "exampleSynonym": {
+      "word": "curtness",
+      "text": "Her curtness surprised the visitor."
+    }
+  },
+  "wholeness": {
+    "definition": "Being complete and undivided.",
+    "synonyms": [
+      "completeness"
+    ],
+    "example": {
+      "word": "wholeness",
+      "text": "They checked the wholeness of the set."
+    },
+    "exampleSynonym": {
+      "word": "completeness",
+      "text": "They checked the completeness of the set."
+    }
+  },
+  "thinness": {
+    "definition": "Having little thickness.",
+    "synonyms": [
+      "lack of thickness"
+    ],
+    "example": {
+      "word": "thinness",
+      "text": "The thinness of the paper surprised me."
+    },
+    "exampleSynonym": {
+      "word": "lack of thickness",
+      "text": "The lack of thickness of the paper surprised me."
+    }
+  },
+  "decoding": {
+    "definition": "Changing coded messages into readable words.",
+    "synonyms": [
+      "code breaking"
+    ],
+    "example": {
+      "word": "decoding",
+      "text": "The class practiced decoding."
+    },
+    "exampleSynonym": {
+      "word": "code breaking",
+      "text": "The class practiced code breaking."
+    }
+  },
+  "decongestion": {
+    "definition": "Reducing a blockage or crowded condition.",
+    "synonyms": [
+      "unblocking"
+    ],
+    "example": {
+      "word": "decongestion",
+      "text": "The plan focused on decongestion of roads."
+    },
+    "exampleSynonym": {
+      "word": "unblocking",
+      "text": "The plan focused on unblocking roads."
+    }
+  },
+  "disbursement": {
+    "definition": "Paying money out from a fund.",
+    "synonyms": [
+      "payment"
+    ],
+    "example": {
+      "word": "disbursement",
+      "text": "The disbursement took place on Friday."
+    },
+    "exampleSynonym": {
+      "word": "payment",
+      "text": "The payment took place on Friday."
+    }
+  },
+  "unevenness": {
+    "definition": "Being rough, irregular, or inconsistent.",
+    "synonyms": [
+      "irregularity"
+    ],
+    "example": {
+      "word": "unevenness",
+      "text": "The unevenness of the path slowed us."
+    },
+    "exampleSynonym": {
+      "word": "irregularity",
+      "text": "The irregularity of the path slowed us."
+    }
+  },
+  "deceitfulness": {
+    "definition": "Being dishonest and misleading.",
+    "synonyms": [
+      "dishonesty"
+    ],
+    "example": {
+      "word": "deceitfulness",
+      "text": "His deceitfulness upset the team."
+    },
+    "exampleSynonym": {
+      "word": "dishonesty",
+      "text": "His dishonesty upset the team."
+    }
+  },
+  "impermeability": {
+    "definition": "The ability to stop liquids or gases passing through.",
+    "synonyms": [
+      "resistance to liquids"
+    ],
+    "example": {
+      "word": "impermeability",
+      "text": "They tested the impermeability of the fabric."
+    },
+    "exampleSynonym": {
+      "word": "resistance to liquids",
+      "text": "They tested the resistance to liquids of the fabric."
+    }
+  },
+  "imposture": {
+    "definition": "Pretending to be someone else to deceive people.",
+    "synonyms": [
+      "false identity"
+    ],
+    "example": {
+      "word": "imposture",
+      "text": "The story centers on an imposture."
+    },
+    "exampleSynonym": {
+      "word": "false identity",
+      "text": "The story centers on a false identity."
+    }
+  },
+  "intrepidity": {
+    "definition": "Being brave when facing danger or difficulty.",
+    "synonyms": [
+      "bravery"
+    ],
+    "example": {
+      "word": "intrepidity",
+      "text": "Her intrepidity impressed the group."
+    },
+    "exampleSynonym": {
+      "word": "bravery",
+      "text": "Her bravery impressed the group."
+    }
+  },
+  "jolliness": {
+    "definition": "Being cheerful, lively, and good-humored.",
+    "synonyms": [
+      "cheerfulness"
+    ],
+    "example": {
+      "word": "jolliness",
+      "text": "His jolliness lifted our spirits."
+    },
+    "exampleSynonym": {
+      "word": "cheerfulness",
+      "text": "His cheerfulness lifted our spirits."
+    }
+  },
+  "loquacity": {
+    "definition": "Talking a great deal.",
+    "synonyms": [
+      "talkativeness"
+    ],
+    "example": {
+      "word": "loquacity",
+      "text": "His loquacity surprised us."
+    },
+    "exampleSynonym": {
+      "word": "talkativeness",
+      "text": "His talkativeness surprised us."
+    }
+  },
+  "docility": {
+    "definition": "Being calm and easy to guide.",
+    "synonyms": [
+      "calm obedience"
+    ],
+    "example": {
+      "word": "docility",
+      "text": "The trainer valued the animal's docility."
+    },
+    "exampleSynonym": {
+      "word": "calm obedience",
+      "text": "The trainer valued the animal's calm obedience."
+    }
+  },
+  "blackness": {
+    "definition": "Being black or very dark.",
+    "synonyms": [
+      "dark colour"
+    ],
+    "example": {
+      "word": "blackness",
+      "text": "The blackness of the sky surprised us."
+    },
+    "exampleSynonym": {
+      "word": "dark colour",
+      "text": "The dark colour of the sky surprised us."
+    }
+  },
+  "vividness": {
+    "definition": "Being bright, clear, or full of detail.",
+    "synonyms": [
+      "brightness"
+    ],
+    "example": {
+      "word": "vividness",
+      "text": "The vividness of the colours surprised us."
+    },
+    "exampleSynonym": {
+      "word": "brightness",
+      "text": "The brightness of the colours surprised us."
+    }
+  },
+  "insistence": {
+    "definition": "Asking firmly and repeatedly for something.",
+    "synonyms": [
+      "persistence"
+    ],
+    "example": {
+      "word": "insistence",
+      "text": "Her insistence changed his mind."
+    },
+    "exampleSynonym": {
+      "word": "persistence",
+      "text": "Her persistence changed his mind."
+    }
+  },
+  "pragmatism": {
+    "definition": "Solving problems by choosing practical solutions.",
+    "synonyms": [
+      "practical approach"
+    ],
+    "example": {
+      "word": "pragmatism",
+      "text": "They valued pragmatism in planning."
+    },
+    "exampleSynonym": {
+      "word": "practical approach",
+      "text": "They valued a practical approach to planning."
+    }
+  },
+  "excellence": {
+    "definition": "Being extremely good at something.",
+    "synonyms": [
+      "high quality"
+    ],
+    "example": {
+      "word": "excellence",
+      "text": "The school prizes excellence."
+    },
+    "exampleSynonym": {
+      "word": "high quality",
+      "text": "The school prizes high quality."
+    }
+  },
+  "impudence": {
+    "definition": "Being rude and showing too little respect.",
+    "synonyms": [
+      "cheek"
+    ],
+    "example": {
+      "word": "impudence",
+      "text": "His impudence annoyed the teacher."
+    },
+    "exampleSynonym": {
+      "word": "cheek",
+      "text": "His cheek annoyed the teacher."
+    }
+  },
+  "deletion": {
+    "definition": "Removing text or stored information.",
+    "synonyms": [
+      "removal"
+    ],
+    "example": {
+      "word": "deletion",
+      "text": "The deletion of the file took seconds."
+    },
+    "exampleSynonym": {
+      "word": "removal",
+      "text": "The removal of the file took seconds."
+    }
+  },
+  "amiability": {
+    "definition": "Being pleasant and friendly.",
+    "synonyms": [
+      "friendliness"
+    ],
+    "example": {
+      "word": "amiability",
+      "text": "Her amiability put us at ease."
+    },
+    "exampleSynonym": {
+      "word": "friendliness",
+      "text": "Her friendliness put us at ease."
+    }
+  },
+  "authenticity": {
+    "definition": "Being real or true to its source.",
+    "synonyms": [
+      "genuineness"
+    ],
+    "example": {
+      "word": "authenticity",
+      "text": "They checked the painting's authenticity."
+    },
+    "exampleSynonym": {
+      "word": "genuineness",
+      "text": "They checked the painting's genuineness."
+    }
+  },
+  "randomness": {
+    "definition": "Having no fixed order or pattern.",
+    "synonyms": [
+      "lack of pattern"
+    ],
+    "example": {
+      "word": "randomness",
+      "text": "The test measured randomness."
+    },
+    "exampleSynonym": {
+      "word": "lack of pattern",
+      "text": "The test measured the lack of pattern."
+    }
+  },
+  "goodness": {
+    "definition": "Being good, kind, or honest.",
+    "synonyms": [
+      "virtue"
+    ],
+    "example": {
+      "word": "goodness",
+      "text": "She trusted his goodness."
+    },
+    "exampleSynonym": {
+      "word": "virtue",
+      "text": "She trusted his virtue."
+    }
+  },
+  "brevity": {
+    "definition": "Using few words when speaking or writing.",
+    "synonyms": [
+      "conciseness"
+    ],
+    "example": {
+      "word": "brevity",
+      "text": "We appreciated the brevity of the note."
+    },
+    "exampleSynonym": {
+      "word": "conciseness",
+      "text": "We appreciated the conciseness of the note."
+    }
+  },
+  "deterioration": {
+    "definition": "Becoming worse in quality, value, or condition.",
+    "synonyms": [
+      "decline"
+    ],
+    "example": {
+      "word": "deterioration",
+      "text": "The report noted the deterioration of the roads."
+    },
+    "exampleSynonym": {
+      "word": "decline",
+      "text": "The report noted the decline of the roads."
+    }
+  },
+  "hardness": {
+    "definition": "Being firm and difficult to scratch or break.",
+    "synonyms": [
+      "firmness"
+    ],
+    "example": {
+      "word": "hardness",
+      "text": "They tested the hardness of the surface."
+    },
+    "exampleSynonym": {
+      "word": "firmness",
+      "text": "They tested the firmness of the surface."
+    }
+  },
+  "exactness": {
+    "definition": "Being accurate and precise.",
+    "synonyms": [
+      "precision"
+    ],
+    "example": {
+      "word": "exactness",
+      "text": "She admired the exactness of his measurements."
+    },
+    "exampleSynonym": {
+      "word": "precision",
+      "text": "She admired the precision of his measurements."
+    }
+  },
+  "frivolity": {
+    "definition": "Being lighthearted when seriousness is expected.",
+    "synonyms": [
+      "levity"
+    ],
+    "example": {
+      "word": "frivolity",
+      "text": "The joke added some frivolity to the meeting."
+    },
+    "exampleSynonym": {
+      "word": "levity",
+      "text": "The joke added some levity to the meeting."
+    }
+  },
+  "greatness": {
+    "definition": "Being very impressive or successful.",
+    "synonyms": [
+      "excellence"
+    ],
+    "example": {
+      "word": "greatness",
+      "text": "They praised the greatness of her work."
+    },
+    "exampleSynonym": {
+      "word": "excellence",
+      "text": "They praised the excellence of her work."
+    }
+  },
+  "impartiality": {
+    "definition": "Treating people fairly without favoring anyone.",
+    "synonyms": [
+      "fairness"
+    ],
+    "example": {
+      "word": "impartiality",
+      "text": "The judge was known for impartiality."
+    },
+    "exampleSynonym": {
+      "word": "fairness",
+      "text": "The judge was known for fairness."
+    }
+  },
+  "logic": {
+    "definition": "Reasoning that connects facts to reach a conclusion.",
+    "synonyms": [
+      "reasoning"
+    ],
+    "example": {
+      "word": "logic",
+      "text": "I understood the logic behind the plan."
+    },
+    "exampleSynonym": {
+      "word": "reasoning",
+      "text": "I understood the reasoning behind the plan."
+    }
+  },
+  "lucidity": {
+    "definition": "Being clear and easy to understand.",
+    "synonyms": [
+      "clarity"
+    ],
+    "example": {
+      "word": "lucidity",
+      "text": "We admired the lucidity of her explanation."
+    },
+    "exampleSynonym": {
+      "word": "clarity",
+      "text": "We admired the clarity of her explanation."
+    }
+  },
+  "viewpoint": {
+    "definition": "A way of thinking about a subject.",
+    "synonyms": [
+      "point of view"
+    ],
+    "example": {
+      "word": "viewpoint",
+      "text": "She shared her viewpoint on the issue."
+    },
+    "exampleSynonym": {
+      "word": "point of view",
+      "text": "She shared her point of view on the issue."
+    }
+  },
+  "recital": {
+    "definition": "Saying a poem or speech aloud from memory.",
+    "synonyms": [
+      "recitation"
+    ],
+    "example": {
+      "word": "recital",
+      "text": "The recital of the poem went well."
+    },
+    "exampleSynonym": {
+      "word": "recitation",
+      "text": "The recitation of the poem went well."
+    }
+  },
+  "tenacity": {
+    "definition": "Continuing to try despite difficulty.",
+    "synonyms": [
+      "persistence"
+    ],
+    "example": {
+      "word": "tenacity",
+      "text": "Her tenacity helped her finish the course."
+    },
+    "exampleSynonym": {
+      "word": "persistence",
+      "text": "Her persistence helped her finish the course."
+    }
+  },
+  "dismissal": {
+    "definition": "Ending someone's job.",
+    "synonyms": [
+      "firing"
+    ],
+    "example": {
+      "word": "dismissal",
+      "text": "The dismissal surprised the staff."
+    },
+    "exampleSynonym": {
+      "word": "firing",
+      "text": "The firing surprised the staff."
+    }
+  },
+  "consolidation": {
+    "definition": "Making something stronger or more stable.",
+    "synonyms": [
+      "strengthening"
+    ],
+    "example": {
+      "word": "consolidation",
+      "text": "The team planned the consolidation of the group."
+    },
+    "exampleSynonym": {
+      "word": "strengthening",
+      "text": "The team planned the strengthening of the group."
+    }
+  },
+  "inaccessibility": {
+    "definition": "Being hard or impossible to reach.",
+    "synonyms": [
+      "remoteness"
+    ],
+    "example": {
+      "word": "inaccessibility",
+      "text": "The inaccessibility of the village worried us."
+    },
+    "exampleSynonym": {
+      "word": "remoteness",
+      "text": "The remoteness of the village worried us."
+    }
+  },
+  "integration": {
+    "definition": "Bringing people or parts together into a group.",
+    "synonyms": [
+      "inclusion"
+    ],
+    "example": {
+      "word": "integration",
+      "text": "The integration of new students took time."
+    },
+    "exampleSynonym": {
+      "word": "inclusion",
+      "text": "The inclusion of new students took time."
+    }
+  },
+  "naturalization": {
+    "definition": "Giving citizenship to someone born in another country.",
+    "synonyms": [
+      "granting citizenship"
+    ],
+    "example": {
+      "word": "naturalization",
+      "text": "They discussed her naturalization."
+    },
+    "exampleSynonym": {
+      "word": "granting citizenship",
+      "text": "They discussed granting citizenship to her."
+    }
+  },
+  "self-exclusion": {
+    "definition": "Choosing to keep yourself out of an activity.",
+    "synonyms": [
+      "opting out"
+    ],
+    "example": {
+      "word": "self-exclusion",
+      "text": "The service offers self-exclusion."
+    },
+    "exampleSynonym": {
+      "word": "opting out",
+      "text": "The service offers the option of opting out."
+    }
+  },
+  "taxation": {
+    "definition": "Charging and collecting taxes.",
+    "synonyms": [
+      "tax collection"
+    ],
+    "example": {
+      "word": "taxation",
+      "text": "The class studied taxation."
+    },
+    "exampleSynonym": {
+      "word": "tax collection",
+      "text": "The class studied tax collection."
+    }
+  },
+  "imaging": {
+    "definition": "Making pictures from scans or digital data.",
+    "synonyms": [
+      "image creation"
+    ],
+    "example": {
+      "word": "imaging",
+      "text": "The team studied imaging methods."
+    },
+    "exampleSynonym": {
+      "word": "image creation",
+      "text": "The team studied image creation methods."
+    }
+  },
+  "domiciliation": {
+    "definition": "Establishing a person's legal place of residence.",
+    "synonyms": [
+      "establishment of residence"
+    ],
+    "example": {
+      "word": "domiciliation",
+      "text": "The form covered domiciliation."
+    },
+    "exampleSynonym": {
+      "word": "establishment of residence",
+      "text": "The form covered establishment of residence."
+    }
+  },
+  "recovery": {
+    "definition": "Getting well again after illness or injury.",
+    "synonyms": [
+      "return to health"
+    ],
+    "example": {
+      "word": "recovery",
+      "text": "Her recovery took a month."
+    },
+    "exampleSynonym": {
+      "word": "return to health",
+      "text": "Her return to health took a month."
+    }
+  },
+  "manufacturing": {
+    "definition": "Making goods, usually in a factory.",
+    "synonyms": [
+      "Production"
+    ],
+    "example": {
+      "word": "Manufacturing",
+      "text": "Manufacturing began in June."
+    },
+    "exampleSynonym": {
+      "word": "Production",
+      "text": "Production began in June."
+    }
+  },
+  "reasoning": {
+    "definition": "Thinking carefully to reach a conclusion.",
+    "synonyms": [
+      "logical thought"
+    ],
+    "example": {
+      "word": "reasoning",
+      "text": "Her reasoning was clear."
+    },
+    "exampleSynonym": {
+      "word": "logical thought",
+      "text": "Her logical thought was clear."
+    }
+  },
+  "voluntariness": {
+    "definition": "Acting by choice without pressure.",
+    "synonyms": [
+      "free choice"
+    ],
+    "example": {
+      "word": "voluntariness",
+      "text": "They checked the voluntariness of the decision."
+    },
+    "exampleSynonym": {
+      "word": "free choice",
+      "text": "They checked whether it was a free choice."
+    }
+  },
+  "whitening": {
+    "definition": "Making something white or whiter.",
+    "synonyms": [
+      "Making the fabric whiter"
+    ],
+    "example": {
+      "word": "whitening",
+      "text": "The whitening of the fabric took time."
+    },
+    "exampleSynonym": {
+      "word": "Making the fabric whiter",
+      "text": "Making the fabric whiter took time."
+    }
+  },
+  "healing": {
+    "definition": "Getting healthy again after illness or injury.",
+    "synonyms": [
+      "recovery"
+    ],
+    "example": {
+      "word": "healing",
+      "text": "Her healing took several weeks."
+    },
+    "exampleSynonym": {
+      "word": "recovery",
+      "text": "Her recovery took several weeks."
+    }
+  },
+  "coupling": {
+    "definition": "Joining two things or parts together.",
+    "synonyms": [
+      "connection"
+    ],
+    "example": {
+      "word": "coupling",
+      "text": "The coupling of the parts was secure."
+    },
+    "exampleSynonym": {
+      "word": "connection",
+      "text": "The connection of the parts was secure."
+    }
+  },
+  "artificiality": {
+    "definition": "Being made by people instead of occurring naturally.",
+    "synonyms": [
+      "unnatural quality"
+    ],
+    "example": {
+      "word": "artificiality",
+      "text": "The artificiality of the scene was obvious."
+    },
+    "exampleSynonym": {
+      "word": "unnatural quality",
+      "text": "The unnatural quality of the scene was obvious."
+    }
+  },
+  "embossing": {
+    "definition": "Pressing a raised design into a surface.",
+    "synonyms": [
+      "relief printing"
+    ],
+    "example": {
+      "word": "embossing",
+      "text": "The studio offers embossing services."
+    },
+    "exampleSynonym": {
+      "word": "relief printing",
+      "text": "The studio offers relief printing services."
+    }
+  },
+  "niceness": {
+    "definition": "Being pleasant and agreeable.",
+    "synonyms": [
+      "pleasantness"
+    ],
+    "example": {
+      "word": "niceness",
+      "text": "Her niceness helped everyone relax."
+    },
+    "exampleSynonym": {
+      "word": "pleasantness",
+      "text": "Her pleasantness helped everyone relax."
+    }
+  },
+  "erasure": {
+    "definition": "Removing writing, information, or a mark.",
+    "synonyms": [
+      "deletion"
+    ],
+    "example": {
+      "word": "erasure",
+      "text": "The erasure of the file was permanent."
+    },
+    "exampleSynonym": {
+      "word": "deletion",
+      "text": "The deletion of the file was permanent."
+    }
+  },
+  "burnishing": {
+    "definition": "Making a surface smooth and shiny by rubbing.",
+    "synonyms": [
+      "polishing"
+    ],
+    "example": {
+      "word": "burnishing",
+      "text": "The shop offered burnishing of metal."
+    },
+    "exampleSynonym": {
+      "word": "polishing",
+      "text": "The shop offered polishing of metal."
+    }
+  },
+  "sifting": {
+    "definition": "Separating fine material with a sieve.",
+    "synonyms": [
+      "sieving"
+    ],
+    "example": {
+      "word": "sifting",
+      "text": "The recipe starts with sifting the flour."
+    },
+    "exampleSynonym": {
+      "word": "sieving",
+      "text": "The recipe starts with sieving the flour."
+    }
+  },
+  "yellowing": {
+    "definition": "Becoming yellow.",
+    "synonyms": [
+      "turning yellow"
+    ],
+    "example": {
+      "word": "yellowing",
+      "text": "The yellowing of the paper was clear."
+    },
+    "exampleSynonym": {
+      "word": "turning yellow",
+      "text": "The paper was clearly turning yellow."
+    }
+  },
+  "circularity": {
+    "definition": "Being round or following a circular path.",
+    "synonyms": [
+      "roundness"
+    ],
+    "example": {
+      "word": "circularity",
+      "text": "They checked the circularity of the shape."
+    },
+    "exampleSynonym": {
+      "word": "roundness",
+      "text": "They checked the roundness of the shape."
+    }
+  },
+  "slenderness": {
+    "definition": "Being thin or narrow in shape.",
+    "synonyms": [
+      "slimness"
+    ],
+    "example": {
+      "word": "slenderness",
+      "text": "The slenderness of the shape surprised us."
+    },
+    "exampleSynonym": {
+      "word": "slimness",
+      "text": "The slimness of the shape surprised us."
+    }
+  },
+  "banality": {
+    "definition": "Being ordinary, dull, or unoriginal.",
+    "synonyms": [
+      "dullness"
+    ],
+    "example": {
+      "word": "banality",
+      "text": "The banality of the story disappointed us."
+    },
+    "exampleSynonym": {
+      "word": "dullness",
+      "text": "The dullness of the story disappointed us."
+    }
+  },
+  "ruggedness": {
+    "definition": "Being rough, rocky, and uneven, as land.",
+    "synonyms": [
+      "roughness"
+    ],
+    "example": {
+      "word": "ruggedness",
+      "text": "The ruggedness of the land slowed us."
+    },
+    "exampleSynonym": {
+      "word": "roughness",
+      "text": "The roughness of the land slowed us."
+    }
+  },
+  "unpredictability": {
+    "definition": "Being hard to predict in advance.",
+    "synonyms": [
+      "uncertainty"
+    ],
+    "example": {
+      "word": "unpredictability",
+      "text": "The unpredictability of the weather delayed us."
+    },
+    "exampleSynonym": {
+      "word": "uncertainty",
+      "text": "The uncertainty of the weather delayed us."
+    }
+  },
+  "immateriality": {
+    "definition": "Being unimportant to the matter being discussed.",
+    "synonyms": [
+      "unimportance"
+    ],
+    "example": {
+      "word": "immateriality",
+      "text": "They discussed the immateriality of the detail."
+    },
+    "exampleSynonym": {
+      "word": "unimportance",
+      "text": "They discussed the unimportance of the detail."
+    }
+  },
+  "insincerity": {
+    "definition": "Hiding your real thoughts or feelings.",
+    "synonyms": [
+      "dishonesty"
+    ],
+    "example": {
+      "word": "insincerity",
+      "text": "Her insincerity upset her friends."
+    },
+    "exampleSynonym": {
+      "word": "dishonesty",
+      "text": "Her dishonesty upset her friends."
+    }
+  }
+}
