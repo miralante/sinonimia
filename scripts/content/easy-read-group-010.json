@@ -1,0 +1,1484 @@
+{
+  "sapidez": {
+    "definition": "Cualidad de algo cuyo sabor se nota.",
+    "synonyms": [
+      "sabor perceptible"
+    ],
+    "example": {
+      "word": "sapidez",
+      "text": "Notó la sapidez de la fruta."
+    },
+    "exampleSynonym": {
+      "word": "sabor perceptible",
+      "text": "Notó el sabor perceptible de la fruta."
+    }
+  },
+  "sequedad": {
+    "definition": "Falta de agua o humedad en algo.",
+    "synonyms": [
+      "falta de humedad"
+    ],
+    "example": {
+      "word": "sequedad",
+      "text": "Notó la sequedad de la piel."
+    },
+    "exampleSynonym": {
+      "word": "falta de humedad",
+      "text": "Notó la falta de humedad de la piel."
+    }
+  },
+  "simpleza": {
+    "definition": "Cualidad de lo sencillo. También, falta de juicio.",
+    "synonyms": [
+      "sencillez",
+      "simplicidad"
+    ],
+    "example": {
+      "word": "simpleza",
+      "text": "Le gustó la simpleza del diseño."
+    },
+    "exampleSynonym": {
+      "word": "sencillez",
+      "text": "Le gustó la sencillez del diseño."
+    }
+  },
+  "solidez": {
+    "definition": "Firmeza de algo que resiste daños.",
+    "synonyms": [
+      "firmeza"
+    ],
+    "example": {
+      "word": "solidez",
+      "text": "Comprobó la solidez de la mesa."
+    },
+    "exampleSynonym": {
+      "word": "firmeza",
+      "text": "Comprobó la firmeza de la mesa."
+    }
+  },
+  "sonoridad": {
+    "definition": "Fuerza o riqueza del sonido.",
+    "synonyms": [
+      "resonancia"
+    ],
+    "example": {
+      "word": "sonoridad",
+      "text": "Destacó la sonoridad de la sala."
+    },
+    "exampleSynonym": {
+      "word": "resonancia",
+      "text": "Destacó la resonancia de la sala."
+    }
+  },
+  "soseria": {
+    "definition": "Falta de gracia o interés.",
+    "synonyms": [
+      "falta de gracia",
+      "insipidez"
+    ],
+    "example": {
+      "word": "sosería",
+      "text": "Notó la sosería del relato."
+    },
+    "exampleSynonym": {
+      "word": "falta de gracia",
+      "text": "Notó la falta de gracia del relato."
+    }
+  },
+  "sostenibilidad": {
+    "definition": "Capacidad de mantenerse sin agotar los recursos necesarios.",
+    "synonyms": [
+      "sustentabilidad"
+    ],
+    "example": {
+      "word": "sostenibilidad",
+      "text": "Estudiaron la sostenibilidad del proyecto."
+    },
+    "exampleSynonym": {
+      "word": "sustentabilidad",
+      "text": "Estudiaron la sustentabilidad del proyecto."
+    }
+  },
+  "superficialidad": {
+    "definition": "Falta de profundidad en una idea o análisis.",
+    "synonyms": [
+      "falta de profundidad"
+    ],
+    "example": {
+      "word": "superficialidad",
+      "text": "Criticó la superficialidad del análisis."
+    },
+    "exampleSynonym": {
+      "word": "falta de profundidad",
+      "text": "Criticó la falta de profundidad del análisis."
+    }
+  },
+  "tableado": {
+    "definition": "Conjunto de pliegues ordenados en una tela.",
+    "synonyms": [
+      "plisado"
+    ],
+    "example": {
+      "word": "tableado",
+      "text": "El tableado de la falda era bonito."
+    },
+    "exampleSynonym": {
+      "word": "plisado",
+      "text": "El plisado de la falda era bonito."
+    }
+  },
+  "tarso": {
+    "definition": "Conjunto de huesos de la parte posterior del pie.",
+    "synonyms": [
+      "grupo de huesos"
+    ],
+    "example": {
+      "word": "tarso",
+      "text": "Estudió el tarso del pie."
+    },
+    "exampleSynonym": {
+      "word": "grupo de huesos",
+      "text": "Estudió el grupo de huesos del pie."
+    }
+  },
+  "tenuidad": {
+    "definition": "Poca fuerza o intensidad de algo.",
+    "synonyms": [
+      "debilidad"
+    ],
+    "example": {
+      "word": "tenuidad",
+      "text": "Notó la tenuidad de la luz."
+    },
+    "exampleSynonym": {
+      "word": "debilidad",
+      "text": "Notó la debilidad de la luz."
+    }
+  },
+  "tersura": {
+    "definition": "Cualidad de una superficie suave y lisa.",
+    "synonyms": [
+      "suavidad"
+    ],
+    "example": {
+      "word": "tersura",
+      "text": "Notó la tersura de la tela."
+    },
+    "exampleSynonym": {
+      "word": "suavidad",
+      "text": "Notó la suavidad de la tela."
+    }
+  },
+  "tesitura": {
+    "definition": "Notas que una voz puede cantar con comodidad.",
+    "synonyms": [
+      "extensión vocal"
+    ],
+    "example": {
+      "word": "tesitura",
+      "text": "Probó la tesitura de su voz."
+    },
+    "exampleSynonym": {
+      "word": "extensión vocal",
+      "text": "Probó la extensión vocal de su voz."
+    }
+  },
+  "tetralogia": {
+    "definition": "Grupo de cuatro obras relacionadas entre sí.",
+    "synonyms": [
+      "serie de cuatro obras"
+    ],
+    "example": {
+      "word": "tetralogía",
+      "text": "Leyó la tetralogía completa."
+    },
+    "exampleSynonym": {
+      "word": "serie de cuatro obras",
+      "text": "Leyó la serie de cuatro obras completa."
+    }
+  },
+  "tortuosidad": {
+    "definition": "Cantidad de curvas y rodeos de un recorrido.",
+    "synonyms": [
+      "sinuosidad"
+    ],
+    "example": {
+      "word": "tortuosidad",
+      "text": "Notó la tortuosidad del camino."
+    },
+    "exampleSynonym": {
+      "word": "sinuosidad",
+      "text": "Notó la sinuosidad del camino."
+    }
+  },
+  "universalidad": {
+    "definition": "Cualidad de algo que vale para todos los casos.",
+    "synonyms": [
+      "validez general"
+    ],
+    "example": {
+      "word": "universalidad",
+      "text": "Estudió la universalidad de la norma."
+    },
+    "exampleSynonym": {
+      "word": "validez general",
+      "text": "Estudió la validez general de la norma."
+    }
+  },
+  "vacuidad": {
+    "definition": "Falta de contenido o ideas importantes.",
+    "synonyms": [
+      "vaciedad"
+    ],
+    "example": {
+      "word": "vacuidad",
+      "text": "Criticó la vacuidad del discurso."
+    },
+    "exampleSynonym": {
+      "word": "vaciedad",
+      "text": "Criticó la vaciedad del discurso."
+    }
+  },
+  "vulcanismo": {
+    "definition": "Procesos relacionados con el movimiento del magma y los volcanes.",
+    "synonyms": [
+      "actividad volcánica",
+      "conjunto de fenómenos volcánicos"
+    ],
+    "example": {
+      "word": "vulcanismo",
+      "text": "Estudió el vulcanismo de la isla."
+    },
+    "exampleSynonym": {
+      "word": "actividad volcánica",
+      "text": "Estudió la actividad volcánica de la isla."
+    }
+  },
+  "apatia": {
+    "definition": "Falta de interés, ánimo o energía.",
+    "synonyms": [
+      "indiferencia",
+      "desinterés",
+      "desgana",
+      "indolencia"
+    ],
+    "example": {
+      "word": "apatía",
+      "text": "Su apatía preocupó al grupo."
+    },
+    "exampleSynonym": {
+      "word": "indiferencia",
+      "text": "Su indiferencia preocupó al grupo."
+    }
+  },
+  "archipielago": {
+    "definition": "Grupo de islas cercanas entre sí.",
+    "synonyms": [
+      "grupo de islas"
+    ],
+    "example": {
+      "word": "archipiélago",
+      "text": "Visitó el archipiélago en verano."
+    },
+    "exampleSynonym": {
+      "word": "grupo de islas",
+      "text": "Visitó el grupo de islas en verano."
+    }
+  },
+  "barbarie": {
+    "definition": "Falta de educación o respeto por los demás.",
+    "synonyms": [
+      "incultura"
+    ],
+    "example": {
+      "word": "barbarie",
+      "text": "El autor criticó la barbarie del lugar."
+    },
+    "exampleSynonym": {
+      "word": "incultura",
+      "text": "El autor criticó la incultura del lugar."
+    }
+  },
+  "cinismo": {
+    "definition": "Falta de vergüenza al mentir o justificar algo malo.",
+    "synonyms": [
+      "descaro"
+    ],
+    "example": {
+      "word": "cinismo",
+      "text": "Le sorprendió su cinismo al mentir."
+    },
+    "exampleSynonym": {
+      "word": "descaro",
+      "text": "Le sorprendió su descaro al mentir."
+    }
+  },
+  "clero": {
+    "definition": "Conjunto de sacerdotes y otros ministros de una iglesia.",
+    "synonyms": [
+      "grupo de sacerdotes y ministros"
+    ],
+    "example": {
+      "word": "clero",
+      "text": "El clero asistió a la reunión."
+    },
+    "exampleSynonym": {
+      "word": "grupo de sacerdotes y ministros",
+      "text": "El grupo de sacerdotes y ministros asistió a la reunión."
+    }
+  },
+  "craneo": {
+    "definition": "Conjunto de huesos de la cabeza que protege el cerebro.",
+    "synonyms": [
+      "esqueleto de la cabeza",
+      "caja craneana"
+    ],
+    "example": {
+      "word": "cráneo",
+      "text": "El médico mostró el cráneo en la imagen."
+    },
+    "exampleSynonym": {
+      "word": "esqueleto de la cabeza",
+      "text": "El médico mostró el esqueleto de la cabeza en la imagen."
+    }
+  },
+  "debilidad": {
+    "definition": "Falta de fuerza física o de energía.",
+    "synonyms": [
+      "flaqueza",
+      "Languidez",
+      "Lasitud",
+      "flojera"
+    ],
+    "example": {
+      "word": "debilidad",
+      "text": "Sintió debilidad al levantarse."
+    },
+    "exampleSynonym": {
+      "word": "flaqueza",
+      "text": "Sintió flaqueza al levantarse."
+    }
+  },
+  "dedalo": {
+    "definition": "Lugar con muchos pasos que se cruzan y confunden.",
+    "synonyms": [
+      "laberinto"
+    ],
+    "example": {
+      "word": "dédalo",
+      "text": "Se perdió en el dédalo de calles."
+    },
+    "exampleSynonym": {
+      "word": "laberinto",
+      "text": "Se perdió en el laberinto de calles."
+    }
+  },
+  "deshonestidad": {
+    "definition": "Falta de honradez o respeto por la verdad.",
+    "synonyms": [
+      "falta de honradez"
+    ],
+    "example": {
+      "word": "deshonestidad",
+      "text": "El informe señaló su deshonestidad."
+    },
+    "exampleSynonym": {
+      "word": "falta de honradez",
+      "text": "El informe señaló su falta de honradez."
+    }
+  },
+  "desprecio": {
+    "definition": "Falta de aprecio o respeto hacia alguien o algo.",
+    "synonyms": [
+      "desdén",
+      "menosprecio"
+    ],
+    "example": {
+      "word": "desprecio",
+      "text": "Mostró su desprecio por la idea."
+    },
+    "exampleSynonym": {
+      "word": "desdén",
+      "text": "Mostró su desdén por la idea."
+    }
+  },
+  "gobernabilidad": {
+    "definition": "Capacidad de un gobierno para dirigir y mantener el orden.",
+    "synonyms": [
+      "capacidad para gobernar"
+    ],
+    "example": {
+      "word": "gobernabilidad",
+      "text": "Analizaron la gobernabilidad del país."
+    },
+    "exampleSynonym": {
+      "word": "capacidad para gobernar",
+      "text": "Analizaron la capacidad para gobernar el país."
+    }
+  },
+  "grandiosidad": {
+    "definition": "Grandeza que destaca por su tamaño o importancia.",
+    "synonyms": [
+      "grandeza",
+      "magnitud",
+      "esplendor"
+    ],
+    "example": {
+      "word": "grandiosidad",
+      "text": "Admiró la grandiosidad del edificio."
+    },
+    "exampleSynonym": {
+      "word": "grandeza",
+      "text": "Admiró la grandeza del edificio."
+    }
+  },
+  "griferia": {
+    "definition": "Conjunto de grifos de una instalación.",
+    "synonyms": [
+      "conjunto de grifos",
+      "grifos",
+      "llaves de agua"
+    ],
+    "example": {
+      "word": "grifería",
+      "text": "Cambió la grifería del baño."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de grifos",
+      "text": "Cambió el conjunto de grifos del baño."
+    }
+  },
+  "hidrosfera": {
+    "definition": "Conjunto de todas las aguas de la Tierra.",
+    "synonyms": [
+      "aguas de la Tierra",
+      "conjunto de aguas terrestres"
+    ],
+    "example": {
+      "word": "hidrosfera",
+      "text": "Estudió la hidrosfera del planeta."
+    },
+    "exampleSynonym": {
+      "word": "aguas de la Tierra",
+      "text": "Estudió las aguas de la Tierra."
+    }
+  },
+  "hilada": {
+    "definition": "Fila de cosas colocadas una junto a otra.",
+    "synonyms": [
+      "fila",
+      "hilera"
+    ],
+    "example": {
+      "word": "hilada",
+      "text": "Añadió una hilada de ladrillos."
+    },
+    "exampleSynonym": {
+      "word": "fila",
+      "text": "Añadió una fila de ladrillos."
+    }
+  },
+  "holgazaneria": {
+    "definition": "Falta de ganas de trabajar o hacer tareas.",
+    "synonyms": [
+      "pereza"
+    ],
+    "example": {
+      "word": "holgazanería",
+      "text": "Le reprochó su holgazanería."
+    },
+    "exampleSynonym": {
+      "word": "pereza",
+      "text": "Le reprochó su pereza."
+    }
+  },
+  "impiedad": {
+    "definition": "Falta de compasión hacia otras personas.",
+    "synonyms": [
+      "crueldad",
+      "falta de compasión"
+    ],
+    "example": {
+      "word": "impiedad",
+      "text": "El relato muestra su impiedad."
+    },
+    "exampleSynonym": {
+      "word": "crueldad",
+      "text": "El relato muestra su crueldad."
+    }
+  },
+  "impudor": {
+    "definition": "Falta de vergüenza al mostrar algo íntimo.",
+    "synonyms": [
+      "desvergüenza",
+      "impudicia"
+    ],
+    "example": {
+      "word": "impudor",
+      "text": "Le sorprendió su impudor."
+    },
+    "exampleSynonym": {
+      "word": "desvergüenza",
+      "text": "Le sorprendió su desvergüenza."
+    }
+  },
+  "electorado": {
+    "definition": "Personas que tienen derecho a votar en una zona.",
+    "synonyms": [
+      "cuerpo electoral",
+      "conjunto de votantes"
+    ],
+    "example": {
+      "word": "electorado",
+      "text": "El electorado votó el domingo."
+    },
+    "exampleSynonym": {
+      "word": "cuerpo electoral",
+      "text": "El cuerpo electoral votó el domingo."
+    }
+  },
+  "elenco": {
+    "definition": "Conjunto de actores que participan en una obra.",
+    "synonyms": [
+      "reparto",
+      "compañía"
+    ],
+    "example": {
+      "word": "elenco",
+      "text": "El elenco saludó al público."
+    },
+    "exampleSynonym": {
+      "word": "reparto",
+      "text": "El reparto saludó al público."
+    }
+  },
+  "encanto": {
+    "definition": "Cualidad que hace agradable o atractiva a una persona o cosa.",
+    "synonyms": [
+      "atractivo",
+      "gracia"
+    ],
+    "example": {
+      "word": "encanto",
+      "text": "Disfrutó del encanto del pueblo."
+    },
+    "exampleSynonym": {
+      "word": "atractivo",
+      "text": "Disfrutó del atractivo del pueblo."
+    }
+  },
+  "firmeza": {
+    "definition": "Cualidad de algo que se mantiene estable.",
+    "synonyms": [
+      "estabilidad",
+      "solidez"
+    ],
+    "example": {
+      "word": "firmeza",
+      "text": "Comprobó la firmeza de la mesa."
+    },
+    "exampleSynonym": {
+      "word": "estabilidad",
+      "text": "Comprobó la estabilidad de la mesa."
+    }
+  },
+  "frivolidad": {
+    "definition": "Falta de seriedad ante asuntos importantes.",
+    "synonyms": [
+      "ligereza"
+    ],
+    "example": {
+      "word": "frivolidad",
+      "text": "Le sorprendió su frivolidad en la reunión."
+    },
+    "exampleSynonym": {
+      "word": "ligereza",
+      "text": "Le sorprendió su ligereza en la reunión."
+    }
+  },
+  "incredulidad": {
+    "definition": "Dificultad para creer algo.",
+    "synonyms": [
+      "falta de confianza",
+      "escepticismo",
+      "desconfianza",
+      "duda"
+    ],
+    "example": {
+      "word": "incredulidad",
+      "text": "Mostró su incredulidad ante la noticia."
+    },
+    "exampleSynonym": {
+      "word": "falta de confianza",
+      "text": "Mostró su falta de confianza ante la noticia."
+    }
+  },
+  "individualidad": {
+    "definition": "Rasgos que distinguen a una persona o cosa.",
+    "synonyms": [
+      "identidad",
+      "singularidad",
+      "carácter propio"
+    ],
+    "example": {
+      "word": "individualidad",
+      "text": "El dibujo refleja su individualidad."
+    },
+    "exampleSynonym": {
+      "word": "identidad",
+      "text": "El dibujo refleja su identidad."
+    }
+  },
+  "infidelidad": {
+    "definition": "Falta de fidelidad a alguien o a un compromiso.",
+    "synonyms": [
+      "deslealtad",
+      "traición",
+      "adulterio",
+      "falta de fe"
+    ],
+    "example": {
+      "word": "infidelidad",
+      "text": "Le dolió su infidelidad."
+    },
+    "exampleSynonym": {
+      "word": "deslealtad",
+      "text": "Le dolió su deslealtad."
+    }
+  },
+  "infinidad": {
+    "definition": "Cualidad de algo que no tiene fin.",
+    "synonyms": [
+      "infinitud",
+      "inmensidad",
+      "ilimitación"
+    ],
+    "example": {
+      "word": "infinidad",
+      "text": "Meditó sobre la infinidad del espacio."
+    },
+    "exampleSynonym": {
+      "word": "infinitud",
+      "text": "Meditó sobre la infinitud del espacio."
+    }
+  },
+  "ingratitud": {
+    "definition": "Falta de agradecimiento por un favor recibido.",
+    "synonyms": [
+      "desagradecimiento",
+      "falta de reconocimiento"
+    ],
+    "example": {
+      "word": "ingratitud",
+      "text": "Le dolió su ingratitud."
+    },
+    "exampleSynonym": {
+      "word": "desagradecimiento",
+      "text": "Le dolió su desagradecimiento."
+    }
+  },
+  "inmoralidad": {
+    "definition": "Conducta contraria a lo que se considera correcto.",
+    "synonyms": [
+      "falta de moral",
+      "falta de moralidad",
+      "conducta inmoral",
+      "falta de ética"
+    ],
+    "example": {
+      "word": "inmoralidad",
+      "text": "Criticó la inmoralidad del trato."
+    },
+    "exampleSynonym": {
+      "word": "falta de moral",
+      "text": "Criticó la falta de moral del trato."
+    }
+  },
+  "inquietud": {
+    "definition": "Estado de preocupación o falta de calma.",
+    "synonyms": [
+      "intranquilidad",
+      "desasosiego",
+      "preocupación"
+    ],
+    "example": {
+      "word": "inquietud",
+      "text": "Sintió inquietud antes de la cita."
+    },
+    "exampleSynonym": {
+      "word": "intranquilidad",
+      "text": "Sintió intranquilidad antes de la cita."
+    }
+  },
+  "inseguridad": {
+    "definition": "Falta de protección, certeza o confianza en uno mismo.",
+    "synonyms": [
+      "falta de seguridad",
+      "riesgo",
+      "incertidumbre"
+    ],
+    "example": {
+      "word": "inseguridad",
+      "text": "Notó su inseguridad al hablar."
+    },
+    "exampleSynonym": {
+      "word": "falta de seguridad",
+      "text": "Notó su falta de seguridad al hablar."
+    }
+  },
+  "insensatez": {
+    "definition": "Falta de prudencia. También, acto poco razonable.",
+    "synonyms": [
+      "imprudencia",
+      "necedad",
+      "disparate"
+    ],
+    "example": {
+      "word": "insensatez",
+      "text": "Consideró una insensatez aquella decisión."
+    },
+    "exampleSynonym": {
+      "word": "imprudencia",
+      "text": "Consideró una imprudencia aquella decisión."
+    }
+  },
+  "lentitud": {
+    "definition": "Falta de rapidez al moverse o actuar.",
+    "synonyms": [
+      "poca rapidez",
+      "tardanza",
+      "falta de rapidez"
+    ],
+    "example": {
+      "word": "lentitud",
+      "text": "El servicio mostró lentitud."
+    },
+    "exampleSynonym": {
+      "word": "poca rapidez",
+      "text": "El servicio mostró poca rapidez."
+    }
+  },
+  "lindura": {
+    "definition": "Cualidad de alguien o algo muy bonito.",
+    "synonyms": [
+      "belleza",
+      "hermosura",
+      "encanto"
+    ],
+    "example": {
+      "word": "lindura",
+      "text": "Admiró la lindura del lugar."
+    },
+    "exampleSynonym": {
+      "word": "belleza",
+      "text": "Admiró la belleza del lugar."
+    }
+  },
+  "lucidez": {
+    "definition": "Capacidad de pensar con claridad.",
+    "synonyms": [
+      "claridad mental",
+      "perspicacia",
+      "discernimiento",
+      "claridad"
+    ],
+    "example": {
+      "word": "lucidez",
+      "text": "Conservó su lucidez durante la charla."
+    },
+    "exampleSynonym": {
+      "word": "claridad mental",
+      "text": "Conservó su claridad mental durante la charla."
+    }
+  },
+  "mecanismo": {
+    "definition": "Conjunto de piezas que producen movimiento.",
+    "synonyms": [
+      "conjunto de piezas",
+      "engranaje"
+    ],
+    "example": {
+      "word": "mecanismo",
+      "text": "Revisó el mecanismo del reloj."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de piezas",
+      "text": "Revisó el conjunto de piezas del reloj."
+    }
+  },
+  "mediocridad": {
+    "definition": "Calidad media o poco mérito de algo.",
+    "synonyms": [
+      "medianía",
+      "falta de excelencia"
+    ],
+    "example": {
+      "word": "mediocridad",
+      "text": "Criticó la mediocridad del trabajo."
+    },
+    "exampleSynonym": {
+      "word": "medianía",
+      "text": "Criticó la medianía del trabajo."
+    }
+  },
+  "mitologia": {
+    "definition": "Conjunto de relatos sobre dioses y héroes de una cultura.",
+    "synonyms": [
+      "mitos",
+      "mitos de una cultura",
+      "relatos tradicionales"
+    ],
+    "example": {
+      "word": "mitología",
+      "text": "Estudió la mitología griega."
+    },
+    "exampleSynonym": {
+      "word": "mitos",
+      "text": "Estudió los mitos de la cultura griega."
+    }
+  },
+  "musculatura": {
+    "definition": "Conjunto de músculos del cuerpo o de una parte.",
+    "synonyms": [
+      "masa muscular",
+      "sistema muscular"
+    ],
+    "example": {
+      "word": "musculatura",
+      "text": "Fortaleció la musculatura de la espalda."
+    },
+    "exampleSynonym": {
+      "word": "masa muscular",
+      "text": "Fortaleció la masa muscular de la espalda."
+    }
+  },
+  "naturalidad": {
+    "definition": "Forma de actuar sin fingir.",
+    "synonyms": [
+      "espontaneidad",
+      "carácter natural",
+      "condición natural"
+    ],
+    "example": {
+      "word": "naturalidad",
+      "text": "Habló con naturalidad ante todos."
+    },
+    "exampleSynonym": {
+      "word": "espontaneidad",
+      "text": "Habló con espontaneidad ante todos."
+    }
+  },
+  "nobleza": {
+    "definition": "Cualidad de quien actúa con honradez y generosidad.",
+    "synonyms": [
+      "honradez",
+      "lealtad",
+      "generosidad"
+    ],
+    "example": {
+      "word": "nobleza",
+      "text": "Valoró su nobleza al ayudar."
+    },
+    "exampleSynonym": {
+      "word": "honradez",
+      "text": "Valoró su honradez al ayudar."
+    }
+  },
+  "novedad": {
+    "definition": "Cualidad de algo nuevo o reciente.",
+    "synonyms": [
+      "carácter nuevo",
+      "innovación"
+    ],
+    "example": {
+      "word": "novedad",
+      "text": "Destacó la novedad del diseño."
+    },
+    "exampleSynonym": {
+      "word": "carácter nuevo",
+      "text": "Destacó el carácter nuevo del diseño."
+    }
+  },
+  "objetividad": {
+    "definition": "Forma de juzgar según los hechos y sin preferencias personales.",
+    "synonyms": [
+      "imparcialidad",
+      "neutralidad"
+    ],
+    "example": {
+      "word": "objetividad",
+      "text": "Valoró su objetividad en el informe."
+    },
+    "exampleSynonym": {
+      "word": "imparcialidad",
+      "text": "Valoró su imparcialidad en el informe."
+    }
+  },
+  "orquesta": {
+    "definition": "Grupo de músicos que tocan distintos instrumentos.",
+    "synonyms": [
+      "conjunto instrumental",
+      "agrupación musical"
+    ],
+    "example": {
+      "word": "orquesta",
+      "text": "Escuchó a la orquesta en el teatro."
+    },
+    "exampleSynonym": {
+      "word": "conjunto instrumental",
+      "text": "Escuchó al conjunto instrumental en el teatro."
+    }
+  },
+  "parafernalia": {
+    "definition": "Conjunto de objetos y actos que acompañan una actividad.",
+    "synonyms": [
+      "conjunto de objetos",
+      "aparato"
+    ],
+    "example": {
+      "word": "parafernalia",
+      "text": "Preparó la parafernalia de la fiesta."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de objetos",
+      "text": "Preparó el conjunto de objetos de la fiesta."
+    }
+  },
+  "parto": {
+    "definition": "Proceso en que nace una cría al terminar el embarazo.",
+    "synonyms": [
+      "alumbramiento",
+      "nacimiento"
+    ],
+    "example": {
+      "word": "parto",
+      "text": "El parto fue rápido."
+    },
+    "exampleSynonym": {
+      "word": "alumbramiento",
+      "text": "El alumbramiento fue rápido."
+    }
+  },
+  "pereza": {
+    "definition": "Falta de ganas de hacer algo.",
+    "synonyms": [
+      "desidia",
+      "desgana",
+      "holgazanería"
+    ],
+    "example": {
+      "word": "pereza",
+      "text": "Sintió pereza al ordenar la mesa."
+    },
+    "exampleSynonym": {
+      "word": "desidia",
+      "text": "Sintió desidia al ordenar la mesa."
+    }
+  },
+  "preciosidad": {
+    "definition": "Cualidad de algo muy bello. También, cosa muy bella.",
+    "synonyms": [
+      "belleza excepcional",
+      "gran hermosura"
+    ],
+    "example": {
+      "word": "preciosidad",
+      "text": "Admiró la preciosidad del paisaje."
+    },
+    "exampleSynonym": {
+      "word": "belleza excepcional",
+      "text": "Admiró la belleza excepcional del paisaje."
+    }
+  },
+  "problematica": {
+    "definition": "Conjunto de problemas de un tema o actividad.",
+    "synonyms": [
+      "problemas",
+      "los problemas de",
+      "conjunto de problemas"
+    ],
+    "example": {
+      "word": "problemática",
+      "text": "Estudió la problemática del transporte."
+    },
+    "exampleSynonym": {
+      "word": "problemas",
+      "text": "Estudió los problemas del transporte."
+    }
+  },
+  "psique": {
+    "definition": "Conjunto de pensamientos y emociones de una persona.",
+    "synonyms": [
+      "vida mental",
+      "mente"
+    ],
+    "example": {
+      "word": "psique",
+      "text": "El libro estudia la psique humana."
+    },
+    "exampleSynonym": {
+      "word": "vida mental",
+      "text": "El libro estudia la vida mental humana."
+    }
+  },
+  "pureza": {
+    "definition": "Ausencia de mezcla con otras sustancias.",
+    "synonyms": [
+      "falta de impurezas"
+    ],
+    "example": {
+      "word": "pureza",
+      "text": "Midió la pureza del agua."
+    },
+    "exampleSynonym": {
+      "word": "falta de impurezas",
+      "text": "Midió la falta de impurezas del agua."
+    }
+  },
+  "efectividad": {
+    "definition": "Capacidad de conseguir el resultado que se busca.",
+    "synonyms": [
+      "eficacia",
+      "capacidad para lograr resultados"
+    ],
+    "example": {
+      "word": "efectividad",
+      "text": "Comprobó la efectividad del método."
+    },
+    "exampleSynonym": {
+      "word": "eficacia",
+      "text": "Comprobó la eficacia del método."
+    }
+  },
+  "rareza": {
+    "definition": "Cualidad de algo poco común.",
+    "synonyms": [
+      "singularidad"
+    ],
+    "example": {
+      "word": "rareza",
+      "text": "Notó la rareza del hallazgo."
+    },
+    "exampleSynonym": {
+      "word": "singularidad",
+      "text": "Notó la singularidad del hallazgo."
+    }
+  },
+  "rasgo": {
+    "definition": "Cualidad que distingue a alguien o algo.",
+    "synonyms": [
+      "característica"
+    ],
+    "example": {
+      "word": "rasgo",
+      "text": "Describió un rasgo del personaje."
+    },
+    "exampleSynonym": {
+      "word": "característica",
+      "text": "Describió una característica del personaje."
+    }
+  },
+  "ridiculez": {
+    "definition": "Cualidad de algo absurdo o poco sensato.",
+    "synonyms": [
+      "absurdidad",
+      "desatino",
+      "fatuidad",
+      "majadería"
+    ],
+    "example": {
+      "word": "ridiculez",
+      "text": "Señaló la ridiculez de la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "absurdidad",
+      "text": "Señaló la absurdidad de la propuesta."
+    }
+  },
+  "sensibilidad": {
+    "definition": "Capacidad de notar sensaciones como frío o dolor.",
+    "synonyms": [
+      "percepción"
+    ],
+    "example": {
+      "word": "sensibilidad",
+      "text": "Conservó la sensibilidad del pie."
+    },
+    "exampleSynonym": {
+      "word": "percepción",
+      "text": "Conservó la percepción del pie."
+    }
+  },
+  "singularidad": {
+    "definition": "Cualidad de ser único o diferente.",
+    "synonyms": [
+      "carácter único"
+    ],
+    "example": {
+      "word": "singularidad",
+      "text": "Destacó la singularidad del diseño."
+    },
+    "exampleSynonym": {
+      "word": "carácter único",
+      "text": "Destacó el carácter único del diseño."
+    }
+  },
+  "tematica": {
+    "definition": "Conjunto de temas de una obra o actividad.",
+    "synonyms": [
+      "temas",
+      "tema"
+    ],
+    "example": {
+      "word": "temática",
+      "text": "Cambió la temática del curso."
+    },
+    "exampleSynonym": {
+      "word": "temas",
+      "text": "Cambió los temas del curso."
+    }
+  },
+  "texto": {
+    "definition": "Conjunto de palabras escritas que comunica una idea.",
+    "synonyms": [
+      "escrito"
+    ],
+    "example": {
+      "word": "texto",
+      "text": "Leyó el texto completo."
+    },
+    "exampleSynonym": {
+      "word": "escrito",
+      "text": "Leyó el escrito completo."
+    }
+  },
+  "trilogia": {
+    "definition": "Grupo de tres obras relacionadas entre sí.",
+    "synonyms": [
+      "serie de tres obras"
+    ],
+    "example": {
+      "word": "trilogía",
+      "text": "Leyó la trilogía completa."
+    },
+    "exampleSynonym": {
+      "word": "serie de tres obras",
+      "text": "Leyó la serie de tres obras completa."
+    }
+  },
+  "botonadura": {
+    "definition": "Conjunto de botones de una prenda.",
+    "synonyms": [
+      "abotonadura"
+    ],
+    "example": {
+      "word": "botonadura",
+      "text": "La botonadura del abrigo era grande."
+    },
+    "exampleSynonym": {
+      "word": "abotonadura",
+      "text": "La abotonadura del abrigo era grande."
+    }
+  },
+  "chabacanada": {
+    "definition": "Cosa vulgar o de mal gusto.",
+    "synonyms": [
+      "vulgaridad"
+    ],
+    "example": {
+      "word": "chabacanada",
+      "text": "Le molestó aquella chabacanada."
+    },
+    "exampleSynonym": {
+      "word": "vulgaridad",
+      "text": "Le molestó aquella vulgaridad."
+    }
+  },
+  "isocronia": {
+    "definition": "Coincidencia de hechos que duran lo mismo.",
+    "synonyms": [
+      "igualdad de duración",
+      "ritmo regular"
+    ],
+    "example": {
+      "word": "isocronía",
+      "text": "Estudiaron la isocronía de los movimientos."
+    },
+    "exampleSynonym": {
+      "word": "igualdad de duración",
+      "text": "Estudiaron la igualdad de duración de los movimientos."
+    }
+  },
+  "maleabilidad": {
+    "definition": "Capacidad de un metal para cambiar de forma sin romperse.",
+    "synonyms": [
+      "facilidad para deformarse",
+      "facilidad para deformarse sin romperse"
+    ],
+    "example": {
+      "word": "maleabilidad",
+      "text": "Midió la maleabilidad del metal."
+    },
+    "exampleSynonym": {
+      "word": "facilidad para deformarse",
+      "text": "Midió la facilidad para deformarse del metal."
+    }
+  },
+  "tosquedad": {
+    "definition": "Falta de cuidado o acabado fino en algo.",
+    "synonyms": [
+      "rudeza",
+      "bastedad"
+    ],
+    "example": {
+      "word": "tosquedad",
+      "text": "Notó la tosquedad del trabajo."
+    },
+    "exampleSynonym": {
+      "word": "rudeza",
+      "text": "Notó la rudeza del trabajo."
+    }
+  },
+  "artificialidad": {
+    "definition": "Cualidad de algo que parece poco natural.",
+    "synonyms": [
+      "falta de naturalidad"
+    ],
+    "example": {
+      "word": "artificialidad",
+      "text": "Notó la artificialidad del gesto."
+    },
+    "exampleSynonym": {
+      "word": "falta de naturalidad",
+      "text": "Notó la falta de naturalidad del gesto."
+    }
+  },
+  "artificiosidad": {
+    "definition": "Cualidad de algo que parece forzado o poco natural.",
+    "synonyms": [
+      "falta de naturalidad"
+    ],
+    "example": {
+      "word": "artificiosidad",
+      "text": "Notó la artificiosidad del discurso."
+    },
+    "exampleSynonym": {
+      "word": "falta de naturalidad",
+      "text": "Notó la falta de naturalidad del discurso."
+    }
+  },
+  "asincronismo": {
+    "definition": "Falta de coincidencia en el tiempo entre dos hechos.",
+    "synonyms": [
+      "asincronía"
+    ],
+    "example": {
+      "word": "asincronismo",
+      "text": "Detectó el asincronismo de las señales."
+    },
+    "exampleSynonym": {
+      "word": "asincronía",
+      "text": "Detectó la asincronía de las señales."
+    }
+  },
+  "barriqueria": {
+    "definition": "Conjunto de barricas o toneles.",
+    "synonyms": [
+      "conjunto de toneles",
+      "conjunto de barricas o toneles"
+    ],
+    "example": {
+      "word": "barriquería",
+      "text": "Visitó la barriquería de la bodega."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de toneles",
+      "text": "Visitó el conjunto de toneles de la bodega."
+    }
+  },
+  "cristiandad": {
+    "definition": "Conjunto de pueblos cristianos. También, condición de cristiano.",
+    "synonyms": [
+      "mundo cristiano",
+      "condición cristiana"
+    ],
+    "example": {
+      "word": "cristiandad",
+      "text": "Estudió la historia de la cristiandad."
+    },
+    "exampleSynonym": {
+      "word": "mundo cristiano",
+      "text": "Estudió la historia del mundo cristiano."
+    }
+  },
+  "aristotelismo": {
+    "definition": "Conjunto de ideas filosóficas de Aristóteles y sus seguidores.",
+    "synonyms": [
+      "pensamiento de Aristóteles"
+    ],
+    "example": {
+      "word": "aristotelismo",
+      "text": "Estudió el aristotelismo."
+    },
+    "exampleSynonym": {
+      "word": "pensamiento de Aristóteles",
+      "text": "Estudió el pensamiento de Aristóteles."
+    }
+  },
+  "biocompatibilidad": {
+    "definition": "Capacidad de un material para estar en el cuerpo sin dañarlo.",
+    "synonyms": [
+      "compatibilidad biológica"
+    ],
+    "example": {
+      "word": "biocompatibilidad",
+      "text": "Evaluaron la biocompatibilidad del material."
+    },
+    "exampleSynonym": {
+      "word": "compatibilidad biológica",
+      "text": "Evaluaron la compatibilidad biológica del material."
+    }
+  },
+  "bonachoneria": {
+    "definition": "Cualidad de quien es amable y sencillo.",
+    "synonyms": [
+      "afabilidad"
+    ],
+    "example": {
+      "word": "bonachonería",
+      "text": "Le gustó su bonachonería."
+    },
+    "exampleSynonym": {
+      "word": "afabilidad",
+      "text": "Le gustó su afabilidad."
+    }
+  },
+  "borrosidad": {
+    "definition": "Falta de nitidez en una imagen.",
+    "synonyms": [
+      "falta de nitidez",
+      "desenfoque"
+    ],
+    "example": {
+      "word": "borrosidad",
+      "text": "Notó la borrosidad de la imagen."
+    },
+    "exampleSynonym": {
+      "word": "falta de nitidez",
+      "text": "Notó la falta de nitidez de la imagen."
+    }
+  },
+  "boteria": {
+    "definition": "Conjunto de barriles y recipientes de un barco.",
+    "synonyms": [
+      "pipería"
+    ],
+    "example": {
+      "word": "botería",
+      "text": "Revisó la botería del barco."
+    },
+    "exampleSynonym": {
+      "word": "pipería",
+      "text": "Revisó la pipería del barco."
+    }
+  },
+  "campechania": {
+    "definition": "Cualidad de quien es franco y amable.",
+    "synonyms": [
+      "sencillez"
+    ],
+    "example": {
+      "word": "campechanía",
+      "text": "Le gustó su campechanía."
+    },
+    "exampleSynonym": {
+      "word": "sencillez",
+      "text": "Le gustó su sencillez."
+    }
+  },
+  "canoneria": {
+    "definition": "Conjunto de tubos que producen sonido en un órgano.",
+    "synonyms": [
+      "tubos del órgano",
+      "tubería sonora"
+    ],
+    "example": {
+      "word": "cañonería",
+      "text": "Revisó la cañonería del órgano."
+    },
+    "exampleSynonym": {
+      "word": "tubos del órgano",
+      "text": "Revisó los tubos del órgano."
+    }
+  },
+  "clavazon": {
+    "definition": "Conjunto de clavos colocados en algo.",
+    "synonyms": [
+      "clavos"
+    ],
+    "example": {
+      "word": "clavazón",
+      "text": "Observó la clavazón de la puerta."
+    },
+    "exampleSynonym": {
+      "word": "clavos",
+      "text": "Observó los clavos de la puerta."
+    }
+  },
+  "competitividad": {
+    "definition": "Capacidad de competir con éxito frente a otros.",
+    "synonyms": [
+      "capacidad competitiva"
+    ],
+    "example": {
+      "word": "competitividad",
+      "text": "Estudió la competitividad de la empresa."
+    },
+    "exampleSynonym": {
+      "word": "capacidad competitiva",
+      "text": "Estudió la capacidad competitiva de la empresa."
+    }
+  },
+  "complementariedad": {
+    "definition": "Relación en que dos cosas se completan entre sí.",
+    "synonyms": [
+      "complementación"
+    ],
+    "example": {
+      "word": "complementariedad",
+      "text": "Estudió la complementariedad de las piezas."
+    },
+    "exampleSynonym": {
+      "word": "complementación",
+      "text": "Estudió la complementación de las piezas."
+    }
+  },
+  "confortabilidad": {
+    "definition": "Cualidad de algo cómodo y agradable.",
+    "synonyms": [
+      "comodidad"
+    ],
+    "example": {
+      "word": "confortabilidad",
+      "text": "Valoró la confortabilidad del asiento."
+    },
+    "exampleSynonym": {
+      "word": "comodidad",
+      "text": "Valoró la comodidad del asiento."
+    }
+  },
+  "consonantismo": {
+    "definition": "Conjunto de consonantes y sus reglas en una lengua.",
+    "synonyms": [
+      "sistema de consonantes"
+    ],
+    "example": {
+      "word": "consonantismo",
+      "text": "Estudió el consonantismo de la lengua."
+    },
+    "exampleSynonym": {
+      "word": "sistema de consonantes",
+      "text": "Estudió el sistema de consonantes de la lengua."
+    }
+  }
+}
