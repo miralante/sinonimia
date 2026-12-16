@@ -35213,9 +35213,7 @@
   },
   {
     "entry": "beggar",
-    "remove": [
-      "panhandler"
-    ],
+    "remove": [],
     "set": {
       "definition": "A person who asks others for money or food, especially to survive.",
       "synonyms": [
@@ -226809,9 +226807,7 @@
   },
   {
     "entry": "reveller",
-    "remove": [
-      "reveler"
-    ],
+    "remove": [],
     "set": {
       "exampleSynonym": {
         "word": "partygoer",
@@ -236339,9 +236335,7 @@
   },
   {
     "entry": "teetotaller",
-    "remove": [
-      "teetotaler"
-    ],
+    "remove": [],
     "set": {
       "definition": "A person who does not drink alcohol; teetotaller is the standard British spelling."
     }
