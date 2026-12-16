@@ -1,0 +1,1618 @@
+{
+  "amortizable": {
+    "definition": "Que se puede pagar poco a poco.",
+    "synonyms": [
+      "pagadero a plazos",
+      "deuda pagadera en partes",
+      "préstamo que puede pagarse poco a poco"
+    ],
+    "example": {
+      "word": "amortizable",
+      "text": "El préstamo amortizable dura diez años."
+    },
+    "exampleSynonym": {
+      "word": "pagadero a plazos",
+      "text": "El préstamo pagadero a plazos dura diez años."
+    }
+  },
+  "cronica": {
+    "definition": "Que dura mucho tiempo, como una enfermedad.",
+    "synonyms": [
+      "de larga duración",
+      "persistente"
+    ],
+    "example": {
+      "word": "crónica",
+      "text": "Tiene una enfermedad crónica."
+    },
+    "exampleSynonym": {
+      "word": "de larga duración",
+      "text": "Tiene una enfermedad de larga duración."
+    }
+  },
+  "mineromedicinal": {
+    "definition": "Que contiene minerales y se usa para tratamientos, como el agua.",
+    "synonyms": [
+      "mineral de uso medicinal",
+      "agua mineral medicinal",
+      "agua de uso terapéutico"
+    ],
+    "example": {
+      "word": "mineromedicinal",
+      "text": "La fuente ofrece agua mineromedicinal."
+    },
+    "exampleSynonym": {
+      "word": "mineral de uso medicinal",
+      "text": "La fuente ofrece agua mineral de uso medicinal."
+    }
+  },
+  "amarizar": {
+    "definition": "Posarse en el agua un avión o una nave espacial.",
+    "synonyms": [
+      "acuatizar",
+      "amerizar",
+      "amarar"
+    ],
+    "example": {
+      "word": "amarizar",
+      "text": "El hidroavión tuvo que amarizar."
+    },
+    "exampleSynonym": {
+      "word": "acuatizar",
+      "text": "El hidroavión tuvo que acuatizar."
+    }
+  },
+  "antiarrugas": {
+    "definition": "Que ayuda a prevenir o reducir las arrugas.",
+    "synonyms": [
+      "contra las arrugas"
+    ],
+    "example": {
+      "word": "antiarrugas",
+      "text": "Compró una crema antiarrugas."
+    },
+    "exampleSynonym": {
+      "word": "contra las arrugas",
+      "text": "Compró una crema contra las arrugas."
+    }
+  },
+  "apalabrar": {
+    "definition": "Acordar algo de palabra con otra persona.",
+    "synonyms": [
+      "acordar de palabra",
+      "acordar",
+      "concertar",
+      "pactar"
+    ],
+    "example": {
+      "word": "apalabrar",
+      "text": "Los vecinos quisieron apalabrar la venta."
+    },
+    "exampleSynonym": {
+      "word": "acordar de palabra",
+      "text": "Los vecinos quisieron acordar de palabra la venta."
+    }
+  },
+  "apergaminarse": {
+    "definition": "Secarse y arrugarse la piel, sobre todo con los años.",
+    "synonyms": [
+      "arrugarse",
+      "acartonarse",
+      "secarse"
+    ],
+    "example": {
+      "word": "apergaminarse",
+      "text": "La piel empezó a apergaminarse con los años."
+    },
+    "exampleSynonym": {
+      "word": "arrugarse",
+      "text": "La piel empezó a arrugarse con los años."
+    }
+  },
+  "apezunar": {
+    "definition": "Golpear el suelo con las pezuñas o clavarlas en él.",
+    "synonyms": [
+      "patear el suelo",
+      "hincar la pezuña"
+    ],
+    "example": {
+      "word": "apezuñar",
+      "text": "El caballo empezó a apezuñar el suelo."
+    },
+    "exampleSynonym": {
+      "word": "patear el suelo",
+      "text": "El caballo empezó a patear el suelo."
+    }
+  },
+  "apoltronarse": {
+    "definition": "Volverse poco activo o sentarse con mucha comodidad.",
+    "synonyms": [
+      "acomodarse",
+      "holgazanear",
+      "vegetar",
+      "repantigarse",
+      "arrellanarse"
+    ],
+    "example": {
+      "word": "apoltronarse",
+      "text": "Quiso apoltronarse en el sofá."
+    },
+    "exampleSynonym": {
+      "word": "acomodarse",
+      "text": "Quiso acomodarse en el sofá."
+    }
+  },
+  "arable": {
+    "definition": "Que se puede preparar y cultivar, como un terreno.",
+    "synonyms": [
+      "cultivable",
+      "labrable"
+    ],
+    "example": {
+      "word": "arable",
+      "text": "La finca tiene tierra arable."
+    },
+    "exampleSynonym": {
+      "word": "cultivable",
+      "text": "La finca tiene tierra cultivable."
+    }
+  },
+  "arisco": {
+    "definition": "Que evita el trato con otros o resulta difícil de tratar.",
+    "synonyms": [
+      "huraño",
+      "hosco",
+      "esquivo",
+      "intratable",
+      "áspero"
+    ],
+    "example": {
+      "word": "arisco",
+      "text": "El gato arisco se escondió."
+    },
+    "exampleSynonym": {
+      "word": "huraño",
+      "text": "El gato huraño se escondió."
+    }
+  },
+  "armonioso": {
+    "definition": "Que suena agradable o tiene partes que combinan bien.",
+    "synonyms": [
+      "agradable",
+      "armónico",
+      "melodioso",
+      "musical"
+    ],
+    "example": {
+      "word": "armonioso",
+      "text": "El coro produjo un sonido armonioso."
+    },
+    "exampleSynonym": {
+      "word": "agradable",
+      "text": "El coro produjo un sonido agradable."
+    }
+  },
+  "arratonado": {
+    "definition": "Que han mordido o roído los ratones.",
+    "synonyms": [
+      "roído por ratones",
+      "ratonado"
+    ],
+    "example": {
+      "word": "arratonado",
+      "text": "Encontraron un saco arratonado."
+    },
+    "exampleSynonym": {
+      "word": "roído por ratones",
+      "text": "Encontraron un saco roído por ratones."
+    }
+  },
+  "asativo": {
+    "definition": "Cocinado en su propio jugo, sin añadir líquido.",
+    "synonyms": [
+      "cocido en su propio jugo",
+      "sin líquido añadido"
+    ],
+    "example": {
+      "word": "asativo",
+      "text": "Prepararon un guiso asativo."
+    },
+    "exampleSynonym": {
+      "word": "cocido en su propio jugo",
+      "text": "Prepararon un guiso cocido en su propio jugo."
+    }
+  },
+  "asayar": {
+    "definition": "Probar algo para ver qué resultado da. Es una palabra antigua.",
+    "synonyms": [
+      "probar",
+      "experimentar"
+    ],
+    "example": {
+      "word": "asayar",
+      "text": "El autor quiso asayar el método."
+    },
+    "exampleSynonym": {
+      "word": "probar",
+      "text": "El autor quiso probar el método."
+    }
+  },
+  "asmar": {
+    "definition": "Calcular un valor o juzgar algo. Es una palabra antigua.",
+    "synonyms": [
+      "calcular",
+      "considerar",
+      "comparar"
+    ],
+    "example": {
+      "word": "asmar",
+      "text": "El tasador quiso asmar el valor de la casa."
+    },
+    "exampleSynonym": {
+      "word": "calcular",
+      "text": "El tasador quiso calcular el valor de la casa."
+    }
+  },
+  "asnerizo": {
+    "definition": "Persona que guía burros. Es una palabra antigua.",
+    "synonyms": [
+      "guía de burros",
+      "persona que guía burros",
+      "arriero de asnos"
+    ],
+    "example": {
+      "word": "asnerizo",
+      "text": "El asnerizo guió a los burros."
+    },
+    "exampleSynonym": {
+      "word": "guía de burros",
+      "text": "El guía de burros los llevó por el camino."
+    }
+  },
+  "asobarcar": {
+    "definition": "Llevar algo bajo el brazo o recoger la ropa hasta las axilas. Es una palabra antigua.",
+    "synonyms": [
+      "llevar bajo el brazo",
+      "subir la ropa hasta las axilas"
+    ],
+    "example": {
+      "word": "asobarcar",
+      "text": "Quiso asobarcar el paquete."
+    },
+    "exampleSynonym": {
+      "word": "llevar bajo el brazo",
+      "text": "Quiso llevar bajo el brazo el paquete."
+    }
+  },
+  "asonante": {
+    "definition": "Que comparte vocales desde la última vocal acentuada, como una rima.",
+    "synonyms": [
+      "rima de vocales iguales",
+      "asonántico",
+      "de rima asonante"
+    ],
+    "example": {
+      "word": "asonante",
+      "text": "Casa y rama forman una rima asonante."
+    },
+    "exampleSynonym": {
+      "word": "rima de vocales iguales",
+      "text": "Casa y rama forman una rima de vocales iguales."
+    }
+  },
+  "asquear": {
+    "definition": "Dar asco a alguien.",
+    "synonyms": [
+      "repugnar",
+      "repeler",
+      "desagradar",
+      "disgustar",
+      "hastiar"
+    ],
+    "example": {
+      "word": "asquear",
+      "text": "El olor puede asquear a los visitantes."
+    },
+    "exampleSynonym": {
+      "word": "repugnar",
+      "text": "El olor puede repugnar a los visitantes."
+    }
+  },
+  "atal": {
+    "definition": "De esa clase o ya mencionado. Es una palabra antigua.",
+    "synonyms": [
+      "tal",
+      "semejante",
+      "dicho"
+    ],
+    "example": {
+      "word": "atal",
+      "text": "El texto menciona atal acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "tal",
+      "text": "El texto menciona tal acuerdo."
+    }
+  },
+  "atizacandiles": {
+    "definition": "Persona que se mete en asuntos ajenos y molesta. Es una palabra antigua.",
+    "synonyms": [
+      "entrometido",
+      "impertinente",
+      "metomentodo",
+      "fisgón"
+    ],
+    "example": {
+      "word": "atizacandiles",
+      "text": "El vecino era un atizacandiles."
+    },
+    "exampleSynonym": {
+      "word": "entrometido",
+      "text": "El vecino era un entrometido."
+    }
+  },
+  "atordecer": {
+    "definition": "Dejar a alguien aturdido. Es una palabra antigua.",
+    "synonyms": [
+      "aturdir",
+      "aturullar",
+      "atolondrar",
+      "confundir"
+    ],
+    "example": {
+      "word": "atordecer",
+      "text": "El ruido pudo atordecer al vecino."
+    },
+    "exampleSynonym": {
+      "word": "aturdir",
+      "text": "El ruido pudo aturdir al vecino."
+    }
+  },
+  "atronado": {
+    "definition": "Que actúa sin pensar o queda aturdido por un ruido fuerte.",
+    "synonyms": [
+      "atolondrado",
+      "alocado",
+      "precipitado",
+      "impulsivo",
+      "irreflexivo",
+      "aturdido"
+    ],
+    "example": {
+      "word": "atronado",
+      "text": "Estuvo tan atronado que aceptó sin leer."
+    },
+    "exampleSynonym": {
+      "word": "atolondrado",
+      "text": "Estuvo tan atolondrado que aceptó sin leer."
+    }
+  },
+  "autopropulsado": {
+    "definition": "Que se mueve con su propio motor, como un vehículo.",
+    "synonyms": [
+      "con motor propio",
+      "de propulsión propia",
+      "motorizado",
+      "autónomo"
+    ],
+    "example": {
+      "word": "autopropulsado",
+      "text": "Usaron un vehículo autopropulsado."
+    },
+    "exampleSynonym": {
+      "word": "con motor propio",
+      "text": "Usaron un vehículo con motor propio."
+    }
+  },
+  "avacado": {
+    "definition": "Dicho de un caballo, con mucho vientre y poca energía.",
+    "synonyms": [
+      "de vientre grande y poco vigor",
+      "barrigudo",
+      "ventrudo"
+    ],
+    "example": {
+      "word": "avacado",
+      "text": "Describió al caballo como avacado."
+    },
+    "exampleSynonym": {
+      "word": "de vientre grande y poco vigor",
+      "text": "Describió al caballo como de vientre grande y poco vigor."
+    }
+  },
+  "baqueteado": {
+    "definition": "Muy gastado por el uso. Una persona también puede tener mucha experiencia.",
+    "synonyms": [
+      "desgastado",
+      "curtido (persona)"
+    ],
+    "example": {
+      "word": "baqueteado",
+      "text": "El equipaje estaba baqueteado por los viajes."
+    },
+    "exampleSynonym": {
+      "word": "desgastado",
+      "text": "El equipaje estaba desgastado por los viajes."
+    }
+  },
+  "barbian": {
+    "definition": "Que actúa con valor y seguridad.",
+    "synonyms": [
+      "valiente",
+      "gallardo",
+      "desenvuelto",
+      "atrevido"
+    ],
+    "example": {
+      "word": "barbián",
+      "text": "El barbián se acercó a ayudar."
+    },
+    "exampleSynonym": {
+      "word": "valiente",
+      "text": "El valiente se acercó a ayudar."
+    }
+  },
+  "barbipungente": {
+    "definition": "Que empieza a tener barba, como un joven.",
+    "synonyms": [
+      "con barba incipiente",
+      "barbiponiente",
+      "de barba incipiente"
+    ],
+    "example": {
+      "word": "barbipungente",
+      "text": "El joven barbipungente empezó a afeitarse."
+    },
+    "exampleSynonym": {
+      "word": "con barba incipiente",
+      "text": "El joven con barba incipiente empezó a afeitarse."
+    }
+  },
+  "barbullon": {
+    "definition": "Que habla deprisa y de forma confusa.",
+    "synonyms": [
+      "hablador confuso",
+      "hablador atropellado"
+    ],
+    "example": {
+      "word": "barbullón",
+      "text": "El barbullón habló tan deprisa que nadie entendió."
+    },
+    "exampleSynonym": {
+      "word": "hablador confuso",
+      "text": "El hablador confuso habló tan deprisa que nadie entendió."
+    }
+  },
+  "barcino": {
+    "definition": "Que tiene pelo blanco y pardo, a veces rojizo.",
+    "synonyms": [
+      "de pelo blanco y pardo",
+      "hoscoso"
+    ],
+    "example": {
+      "word": "barcino",
+      "text": "El perro barcino descansaba en casa."
+    },
+    "exampleSynonym": {
+      "word": "de pelo blanco y pardo",
+      "text": "El perro de pelo blanco y pardo descansaba en casa."
+    }
+  },
+  "barrado": {
+    "definition": "Que tiene una franja de menor calidad, como una tela.",
+    "synonyms": [
+      "con una franja de menor calidad",
+      "con una franja",
+      "con una barra",
+      "abarrado"
+    ],
+    "example": {
+      "word": "barrado",
+      "text": "El sastre apartó el paño barrado."
+    },
+    "exampleSynonym": {
+      "word": "con una franja de menor calidad",
+      "text": "El sastre apartó el paño con una franja de menor calidad."
+    }
+  },
+  "barredor": {
+    "definition": "Persona o máquina que barre.",
+    "synonyms": [
+      "persona que barre",
+      "barrendero",
+      "máquina barredora"
+    ],
+    "example": {
+      "word": "barredor",
+      "text": "El barredor retiró las hojas de la entrada."
+    },
+    "exampleSynonym": {
+      "word": "persona que barre",
+      "text": "La persona que barre retiró las hojas de la entrada."
+    }
+  },
+  "barritar": {
+    "definition": "Emitir su voz un elefante.",
+    "synonyms": [
+      "dar un barrito",
+      "emitir un barrito",
+      "berrear",
+      "bramar"
+    ],
+    "example": {
+      "word": "barritar",
+      "text": "Se oyó barritar al elefante."
+    },
+    "exampleSynonym": {
+      "word": "dar un barrito",
+      "text": "Se oyó al elefante dar un barrito."
+    }
+  },
+  "barroso": {
+    "definition": "Que tiene barro o lo produce con facilidad.",
+    "synonyms": [
+      "lodoso",
+      "cenagoso"
+    ],
+    "example": {
+      "word": "barroso",
+      "text": "El camino barroso ensució las botas."
+    },
+    "exampleSynonym": {
+      "word": "lodoso",
+      "text": "El camino lodoso ensució las botas."
+    }
+  },
+  "bascular": {
+    "definition": "Moverse o inclinarse alrededor de un eje. También, cambiar de postura o preferencia.",
+    "synonyms": [
+      "balancearse",
+      "oscilar",
+      "inclinarse",
+      "decantarse"
+    ],
+    "example": {
+      "word": "bascular",
+      "text": "La mecedora empezó a bascular."
+    },
+    "exampleSynonym": {
+      "word": "balancearse",
+      "text": "La mecedora empezó a balancearse."
+    }
+  },
+  "bayo": {
+    "definition": "De color blanco amarillento, como el pelo de un caballo.",
+    "synonyms": [
+      "blanco amarillento",
+      "color crema"
+    ],
+    "example": {
+      "word": "bayo",
+      "text": "Montaba un caballo bayo."
+    },
+    "exampleSynonym": {
+      "word": "blanco amarillento",
+      "text": "Montaba un caballo blanco amarillento."
+    }
+  },
+  "beatifico": {
+    "definition": "Que muestra mucha calma y felicidad.",
+    "synonyms": [
+      "serena",
+      "sereno",
+      "dichoso",
+      "feliz"
+    ],
+    "example": {
+      "word": "beatífica",
+      "text": "Su rostro tenía una expresión beatífica."
+    },
+    "exampleSynonym": {
+      "word": "serena",
+      "text": "Su rostro tenía una expresión serena."
+    }
+  },
+  "befo": {
+    "definition": "Que tiene el labio inferior grueso.",
+    "synonyms": [
+      "de labio inferior grueso",
+      "belfo"
+    ],
+    "example": {
+      "word": "befo",
+      "text": "El caballo befo se acercó."
+    },
+    "exampleSynonym": {
+      "word": "de labio inferior grueso",
+      "text": "El caballo de labio inferior grueso se acercó."
+    }
+  },
+  "beis": {
+    "definition": "De color pardo claro o amarillento grisáceo.",
+    "synonyms": [
+      "beige",
+      "color arena"
+    ],
+    "example": {
+      "word": "beis",
+      "text": "Eligió una chaqueta beis."
+    },
+    "exampleSynonym": {
+      "word": "beige",
+      "text": "Eligió una chaqueta beige."
+    }
+  },
+  "beodo": {
+    "definition": "Borracho por haber bebido alcohol. Es una palabra poco usada.",
+    "synonyms": [
+      "borracho",
+      "ebrio",
+      "embriagado"
+    ],
+    "example": {
+      "word": "beodo",
+      "text": "El beodo pidió ayuda para volver a casa."
+    },
+    "exampleSynonym": {
+      "word": "borracho",
+      "text": "El borracho pidió ayuda para volver a casa."
+    }
+  },
+  "besuqueador": {
+    "definition": "Que da muchos besos seguidos.",
+    "synonyms": [
+      "que besa mucho",
+      "besucador",
+      "besucón"
+    ],
+    "example": {
+      "word": "besuqueador",
+      "text": "El niño besuqueador saludó a su familia."
+    },
+    "exampleSynonym": {
+      "word": "que besa mucho",
+      "text": "El niño que besa mucho saludó a su familia."
+    }
+  },
+  "bezudo": {
+    "definition": "Que tiene labios gruesos o salientes. También se dice del labio.",
+    "synonyms": [
+      "de labios gruesos",
+      "belfo"
+    ],
+    "example": {
+      "word": "bezudo",
+      "text": "El retrato mostraba a un hombre bezudo."
+    },
+    "exampleSynonym": {
+      "word": "de labios gruesos",
+      "text": "El retrato mostraba a un hombre de labios gruesos."
+    }
+  },
+  "bibliomano": {
+    "definition": "Persona que siente una afición excesiva por coleccionar libros.",
+    "synonyms": [
+      "coleccionista apasionado de libros",
+      "coleccionista compulsivo de libros",
+      "aficionado desmedido a los libros"
+    ],
+    "example": {
+      "word": "bibliómano",
+      "text": "El bibliómano buscaba primeras ediciones."
+    },
+    "exampleSynonym": {
+      "word": "coleccionista apasionado de libros",
+      "text": "El coleccionista apasionado de libros buscaba primeras ediciones."
+    }
+  },
+  "bifocal": {
+    "definition": "Que permite ver de cerca y de lejos con dos zonas distintas.",
+    "synonyms": [
+      "de dos focos",
+      "lente de dos potencias"
+    ],
+    "example": {
+      "word": "bifocal",
+      "text": "La lente bifocal permite ver de cerca y de lejos."
+    },
+    "exampleSynonym": {
+      "word": "de dos focos",
+      "text": "La lente de dos focos permite ver de cerca y de lejos."
+    }
+  },
+  "bilabial": {
+    "definition": "Que se produce juntando o acercando los dos labios.",
+    "synonyms": [
+      "hecha con ambos labios",
+      "sonido articulado con ambos labios",
+      "consonante bilabial"
+    ],
+    "example": {
+      "word": "bilabial",
+      "text": "La m es una consonante bilabial."
+    },
+    "exampleSynonym": {
+      "word": "hecha con ambos labios",
+      "text": "La m es una consonante hecha con ambos labios."
+    }
+  },
+  "binocular": {
+    "definition": "Que permite mirar objetos lejanos con los dos ojos.",
+    "synonyms": [
+      "para ambos ojos",
+      "prismático",
+      "de visión para ambos ojos"
+    ],
+    "example": {
+      "word": "binocular",
+      "text": "Usó un instrumento binocular."
+    },
+    "exampleSynonym": {
+      "word": "para ambos ojos",
+      "text": "Usó un instrumento para ambos ojos."
+    }
+  },
+  "blanducho": {
+    "definition": "Demasiado blando. También se dice de alguien con poca firmeza.",
+    "synonyms": [
+      "demasiado blando",
+      "fofo",
+      "flojo",
+      "pusilánime"
+    ],
+    "example": {
+      "word": "blanducho",
+      "text": "El pan quedó blanducho."
+    },
+    "exampleSynonym": {
+      "word": "demasiado blando",
+      "text": "El pan quedó demasiado blando."
+    }
+  },
+  "borbotar": {
+    "definition": "Salir o hervir un líquido con fuerza y muchas burbujas.",
+    "synonyms": [
+      "hervir con fuerza",
+      "borbotear",
+      "borbollar"
+    ],
+    "example": {
+      "word": "borbotar",
+      "text": "Se oyó borbotar el agua en la olla."
+    },
+    "exampleSynonym": {
+      "word": "hervir con fuerza",
+      "text": "Se oyó hervir con fuerza el agua en la olla."
+    }
+  },
+  "borrascoso": {
+    "definition": "Con tormentas o viento fuerte, como el tiempo o el mar.",
+    "synonyms": [
+      "tormentoso",
+      "tempestuoso"
+    ],
+    "example": {
+      "word": "borrascoso",
+      "text": "El mar estaba borrascoso."
+    },
+    "exampleSynonym": {
+      "word": "tormentoso",
+      "text": "El mar estaba tormentoso."
+    }
+  },
+  "borreguero": {
+    "definition": "Adecuado para alimentar ovejas, como un pasto.",
+    "synonyms": [
+      "para ovejas",
+      "pasto para borregos",
+      "terreno de pastoreo"
+    ],
+    "example": {
+      "word": "borreguero",
+      "text": "El ganado buscó un pasto borreguero."
+    },
+    "exampleSynonym": {
+      "word": "para ovejas",
+      "text": "El ganado buscó un pasto para ovejas."
+    }
+  },
+  "boscoso": {
+    "definition": "Cubierto de árboles o con muchos bosques.",
+    "synonyms": [
+      "cubierto de bosques",
+      "arbolado"
+    ],
+    "example": {
+      "word": "boscoso",
+      "text": "Caminaron por un lugar boscoso."
+    },
+    "exampleSynonym": {
+      "word": "cubierto de bosques",
+      "text": "Caminaron por un lugar cubierto de bosques."
+    }
+  },
+  "botarata": {
+    "definition": "Persona que gasta demasiado y sin cuidado.",
+    "synonyms": [
+      "derrochador",
+      "despilfarrador"
+    ],
+    "example": {
+      "word": "botarata",
+      "text": "El botarata gastó todo el dinero."
+    },
+    "exampleSynonym": {
+      "word": "derrochador",
+      "text": "El derrochador gastó todo el dinero."
+    }
+  },
+  "bramar": {
+    "definition": "Dar un sonido fuerte y ronco, como hace un toro.",
+    "synonyms": [
+      "dar bramidos",
+      "rugir"
+    ],
+    "example": {
+      "word": "bramar",
+      "text": "Se oyó bramar al toro."
+    },
+    "exampleSynonym": {
+      "word": "dar bramidos",
+      "text": "Se oyó al toro dar bramidos."
+    }
+  },
+  "bravio": {
+    "definition": "Silvestre o difícil de dominar, como un animal.",
+    "synonyms": [
+      "salvaje",
+      "silvestre",
+      "indómito"
+    ],
+    "example": {
+      "word": "bravío",
+      "text": "El animal bravío evitaba acercarse."
+    },
+    "exampleSynonym": {
+      "word": "salvaje",
+      "text": "El animal salvaje evitaba acercarse."
+    }
+  },
+  "brut": {
+    "definition": "Con muy poco azúcar, como algunos vinos espumosos.",
+    "synonyms": [
+      "muy seco",
+      "extra seco"
+    ],
+    "example": {
+      "word": "brut",
+      "text": "Pidió un cava brut."
+    },
+    "exampleSynonym": {
+      "word": "muy seco",
+      "text": "Pidió un cava muy seco."
+    }
+  },
+  "buchon": {
+    "definition": "Que infla mucho el buche, como una paloma doméstica.",
+    "synonyms": [
+      "de buche grande",
+      "palomo buchón"
+    ],
+    "example": {
+      "word": "buchona",
+      "text": "La paloma buchona infló el buche."
+    },
+    "exampleSynonym": {
+      "word": "de buche grande",
+      "text": "La paloma de buche grande infló el buche."
+    }
+  },
+  "buenmozo": {
+    "definition": "De buen aspecto físico, como un hombre.",
+    "synonyms": [
+      "atractivo",
+      "apuesto",
+      "bien parecido"
+    ],
+    "example": {
+      "word": "buenmozo",
+      "text": "El hombre buenmozo saludó a sus vecinos."
+    },
+    "exampleSynonym": {
+      "word": "atractivo",
+      "text": "El hombre atractivo saludó a sus vecinos."
+    }
+  },
+  "bullir": {
+    "definition": "Hervir un líquido o moverse algo con mucha actividad.",
+    "synonyms": [
+      "hervir",
+      "borbotear",
+      "agitarse",
+      "pulular",
+      "hormiguear"
+    ],
+    "example": {
+      "word": "bullir",
+      "text": "Se oyó bullir el agua en la olla."
+    },
+    "exampleSynonym": {
+      "word": "hervir",
+      "text": "Se oyó hervir el agua en la olla."
+    }
+  },
+  "buriel": {
+    "definition": "De color marrón rojizo oscuro.",
+    "synonyms": [
+      "marrón rojizo",
+      "pardo rojizo"
+    ],
+    "example": {
+      "word": "buriel",
+      "text": "Eligió una tela de color buriel."
+    },
+    "exampleSynonym": {
+      "word": "marrón rojizo",
+      "text": "Eligió una tela de color marrón rojizo."
+    }
+  },
+  "cabizbajo": {
+    "definition": "Con la cabeza baja por tristeza o preocupación.",
+    "synonyms": [
+      "con la cabeza baja",
+      "abatido",
+      "alicaído",
+      "triste",
+      "melancólico",
+      "Cabizcaído"
+    ],
+    "example": {
+      "word": "cabizbajo",
+      "text": "Volvió cabizbajo a casa."
+    },
+    "exampleSynonym": {
+      "word": "con la cabeza baja",
+      "text": "Volvió con la cabeza baja a casa."
+    }
+  },
+  "cabestrear": {
+    "definition": "Seguir un animal a quien lo lleva de una cuerda.",
+    "synonyms": [
+      "seguir sin resistirse",
+      "seguir del cabestro"
+    ],
+    "example": {
+      "word": "cabestrear",
+      "text": "El caballo empezó a cabestrear."
+    },
+    "exampleSynonym": {
+      "word": "seguir sin resistirse",
+      "text": "El caballo empezó a seguir sin resistirse."
+    }
+  },
+  "campanudo": {
+    "definition": "Con forma de campana o con un sonido fuerte. También describe un lenguaje exagerado.",
+    "synonyms": [
+      "retumbante",
+      "acampanado",
+      "resonante",
+      "altisonante",
+      "rimbombante"
+    ],
+    "example": {
+      "word": "campanudo",
+      "text": "Usó un tono campanudo al hablar."
+    },
+    "exampleSynonym": {
+      "word": "retumbante",
+      "text": "Usó un tono retumbante al hablar."
+    }
+  },
+  "canoro": {
+    "definition": "Que tiene un canto o sonido agradable.",
+    "synonyms": [
+      "melodiosa",
+      "melodioso",
+      "armonioso",
+      "sonoro",
+      "musical"
+    ],
+    "example": {
+      "word": "canora",
+      "text": "El ave canora cantó al amanecer."
+    },
+    "exampleSynonym": {
+      "word": "melodiosa",
+      "text": "El ave melodiosa cantó al amanecer."
+    }
+  },
+  "cansino": {
+    "definition": "Que se mueve despacio por cansancio. También puede resultar pesado por insistir.",
+    "synonyms": [
+      "lento",
+      "fatigado",
+      "pesado",
+      "tedioso"
+    ],
+    "example": {
+      "word": "cansino",
+      "text": "El caballo caminaba cansino."
+    },
+    "exampleSynonym": {
+      "word": "lento",
+      "text": "El caballo caminaba lento."
+    }
+  },
+  "capcioso": {
+    "definition": "Que busca engañar o confundir, como una pregunta.",
+    "synonyms": [
+      "engañoso",
+      "tramposo",
+      "falaz",
+      "insidioso"
+    ],
+    "example": {
+      "word": "capcioso",
+      "text": "El abogado hizo un comentario capcioso."
+    },
+    "exampleSynonym": {
+      "word": "engañoso",
+      "text": "El abogado hizo un comentario engañoso."
+    }
+  },
+  "capitoso": {
+    "definition": "Que insiste en su opinión y cambia difícilmente de idea.",
+    "synonyms": [
+      "terco",
+      "obstinado",
+      "caprichoso",
+      "porfiado"
+    ],
+    "example": {
+      "word": "capitoso",
+      "text": "El vecino capitoso no cambió de opinión."
+    },
+    "exampleSynonym": {
+      "word": "terco",
+      "text": "El vecino terco no cambió de opinión."
+    }
+  },
+  "caracolear": {
+    "definition": "Dar giros un caballo mientras avanza.",
+    "synonyms": [
+      "girar",
+      "cabriolear",
+      "hacer cabriolas"
+    ],
+    "example": {
+      "word": "caracolear",
+      "text": "El caballo empezó a caracolear."
+    },
+    "exampleSynonym": {
+      "word": "girar",
+      "text": "El caballo empezó a girar."
+    }
+  },
+  "carbonifero": {
+    "definition": "Que contiene carbón mineral, como un terreno. También se refiere al período geológico Carbonífero.",
+    "synonyms": [
+      "con carbón",
+      "que contiene carbón",
+      "carbonífero geológico"
+    ],
+    "example": {
+      "word": "carbonífero",
+      "text": "Estudiaron el terreno carbonífero."
+    },
+    "exampleSynonym": {
+      "word": "con carbón",
+      "text": "Estudiaron el terreno con carbón."
+    }
+  },
+  "carero": {
+    "definition": "Que vende a precios muy altos.",
+    "synonyms": [
+      "costoso",
+      "abusivo con los precios",
+      "que vende caro"
+    ],
+    "example": {
+      "word": "carero",
+      "text": "El comercio carero perdió clientes."
+    },
+    "exampleSynonym": {
+      "word": "costoso",
+      "text": "El comercio costoso perdió clientes."
+    }
+  },
+  "carrascoso": {
+    "definition": "Cubierto de encinas pequeñas, como un terreno.",
+    "synonyms": [
+      "cubierto de encinas",
+      "poblado de carrascas"
+    ],
+    "example": {
+      "word": "carrascoso",
+      "text": "El monte carrascoso se extendía al norte."
+    },
+    "exampleSynonym": {
+      "word": "cubierto de encinas",
+      "text": "El monte cubierto de encinas se extendía al norte."
+    }
+  },
+  "casadero": {
+    "definition": "Que tiene edad para casarse.",
+    "synonyms": [
+      "en edad de casarse",
+      "núbil"
+    ],
+    "example": {
+      "word": "casadero",
+      "text": "El joven casadero vivía allí."
+    },
+    "exampleSynonym": {
+      "word": "en edad de casarse",
+      "text": "El joven en edad de casarse vivía allí."
+    }
+  },
+  "cascado": {
+    "definition": "Muy gastado o deteriorado. Una voz cascada suena ronca.",
+    "synonyms": [
+      "deteriorado",
+      "gastado",
+      "ronco",
+      "apagado"
+    ],
+    "example": {
+      "word": "cascado",
+      "text": "El mueble cascado necesitaba arreglo."
+    },
+    "exampleSynonym": {
+      "word": "deteriorado",
+      "text": "El mueble deteriorado necesitaba arreglo."
+    }
+  },
+  "castanear": {
+    "definition": "Mover los dientes y hacerlos chocar repetidamente.",
+    "synonyms": [
+      "castañetear",
+      "dentellar"
+    ],
+    "example": {
+      "word": "castañear",
+      "text": "Le oí castañear los dientes."
+    },
+    "exampleSynonym": {
+      "word": "castañetear",
+      "text": "Le oí castañetear los dientes."
+    }
+  },
+  "castanuelo": {
+    "definition": "De color marrón castaño, como el pelo de un caballo.",
+    "synonyms": [
+      "de color castaño",
+      "castaño",
+      "de pelaje castaño"
+    ],
+    "example": {
+      "word": "castañuelo",
+      "text": "Montaba un caballo castañuelo."
+    },
+    "exampleSynonym": {
+      "word": "de color castaño",
+      "text": "Montaba un caballo de color castaño."
+    }
+  },
+  "catarrino": {
+    "definition": "Primate con las fosas nasales juntas y orientadas hacia abajo.",
+    "synonyms": [
+      "primate de nariz estrecha",
+      "catirrino",
+      "primate catarrino"
+    ],
+    "example": {
+      "word": "catarrino",
+      "text": "El investigador observó un catarrino."
+    },
+    "exampleSynonym": {
+      "word": "primate de nariz estrecha",
+      "text": "El investigador observó un primate de nariz estrecha."
+    }
+  },
+  "caudaloso": {
+    "definition": "Que lleva mucha agua, como un río. También describe a alguien rico.",
+    "synonyms": [
+      "de mucho caudal",
+      "de gran caudal",
+      "copioso",
+      "acaudalado (persona)"
+    ],
+    "example": {
+      "word": "caudaloso",
+      "text": "El río caudaloso cruzaba el valle."
+    },
+    "exampleSynonym": {
+      "word": "de mucho caudal",
+      "text": "El río de mucho caudal cruzaba el valle."
+    }
+  },
+  "cavicornio": {
+    "definition": "Que tiene cuernos huecos, como algunos animales que rumian.",
+    "synonyms": [
+      "de cuernos huecos",
+      "bóvido",
+      "rumiante de cuernos huecos"
+    ],
+    "example": {
+      "word": "cavicornio",
+      "text": "El animal cavicornio pastaba allí."
+    },
+    "exampleSynonym": {
+      "word": "de cuernos huecos",
+      "text": "El animal de cuernos huecos pastaba allí."
+    }
+  },
+  "cazurro": {
+    "definition": "Que habla poco y oculta sus intenciones. También puede ser tosco.",
+    "synonyms": [
+      "reservado",
+      "taimado",
+      "astuto",
+      "tosco",
+      "zafio",
+      "lerdo"
+    ],
+    "example": {
+      "word": "cazurro",
+      "text": "El hombre cazurro apenas habló."
+    },
+    "exampleSynonym": {
+      "word": "reservado",
+      "text": "El hombre reservado apenas habló."
+    }
+  },
+  "cebruno": {
+    "definition": "De color parecido al pelo del ciervo, como algunos caballos.",
+    "synonyms": [
+      "de color cervuno",
+      "cervuno"
+    ],
+    "example": {
+      "word": "cebruno",
+      "text": "Montaba un caballo cebruno."
+    },
+    "exampleSynonym": {
+      "word": "de color cervuno",
+      "text": "Montaba un caballo de color cervuno."
+    }
+  },
+  "cegajo": {
+    "definition": "Cordero o chivo que aún no llega a la edad de primal.",
+    "synonyms": [
+      "cordero joven",
+      "cordero que no llega a primal",
+      "chivo que no llega a primal"
+    ],
+    "example": {
+      "word": "cegajo",
+      "text": "El pastor contó el cegajo."
+    },
+    "exampleSynonym": {
+      "word": "cordero joven",
+      "text": "El pastor contó el cordero joven."
+    }
+  },
+  "cencido": {
+    "definition": "Que nadie ha pisado, como la hierba o el terreno.",
+    "synonyms": [
+      "sin pisar",
+      "no hollado"
+    ],
+    "example": {
+      "word": "cencida",
+      "text": "La hierba seguía cencida."
+    },
+    "exampleSynonym": {
+      "word": "sin pisar",
+      "text": "La hierba seguía sin pisar."
+    }
+  },
+  "ceniciento": {
+    "definition": "De color gris claro, como la ceniza.",
+    "synonyms": [
+      "gris ceniza",
+      "cenizo",
+      "cenizoso",
+      "cinerario",
+      "cinéreo",
+      "grisáceo"
+    ],
+    "example": {
+      "word": "ceniciento",
+      "text": "El cielo ceniciento cubrió el valle."
+    },
+    "exampleSynonym": {
+      "word": "gris ceniza",
+      "text": "El cielo gris ceniza cubrió el valle."
+    }
+  },
+  "centimano": {
+    "definition": "Gigante de los relatos antiguos que tiene cien manos.",
+    "synonyms": [
+      "gigante de cien manos",
+      "de cien manos"
+    ],
+    "example": {
+      "word": "centimano",
+      "text": "El relato menciona a un centimano."
+    },
+    "exampleSynonym": {
+      "word": "gigante de cien manos",
+      "text": "El relato menciona a un gigante de cien manos."
+    }
+  },
+  "cenudo": {
+    "definition": "Que frunce el ceño a menudo.",
+    "synonyms": [
+      "con el ceño fruncido",
+      "cejijunto",
+      "ceñoso",
+      "de ceño fruncido"
+    ],
+    "example": {
+      "word": "cenudo",
+      "text": "El hombre cenudo miró la carta."
+    },
+    "exampleSynonym": {
+      "word": "con el ceño fruncido",
+      "text": "El hombre con el ceño fruncido miró la carta."
+    }
+  },
+  "cespitoso": {
+    "definition": "Que crece formando grupos densos, como algunas plantas.",
+    "synonyms": [
+      "que forma césped",
+      "que crece en matas densas"
+    ],
+    "example": {
+      "word": "cespitoso",
+      "text": "El jardín tiene un pasto cespitoso."
+    },
+    "exampleSynonym": {
+      "word": "que forma césped",
+      "text": "El jardín tiene un pasto que forma césped."
+    }
+  },
+  "chamarillon": {
+    "definition": "Persona que juega mal a las cartas.",
+    "synonyms": [
+      "mal jugador de cartas",
+      "mal jugador de naipes"
+    ],
+    "example": {
+      "word": "chamarillón",
+      "text": "El chamarillón perdió la partida."
+    },
+    "exampleSynonym": {
+      "word": "mal jugador de cartas",
+      "text": "El mal jugador de cartas perdió la partida."
+    }
+  },
+  "chaparro": {
+    "definition": "Bajo y ancho, como una persona. También es una encina o roble pequeño.",
+    "synonyms": [
+      "bajo",
+      "rechoncho",
+      "rollizo",
+      "mata de encina",
+      "coscoja"
+    ],
+    "example": {
+      "word": "chaparro",
+      "text": "El hombre chaparro entró en la tienda."
+    },
+    "exampleSynonym": {
+      "word": "bajo",
+      "text": "El hombre bajo entró en la tienda."
+    }
+  },
+  "chascar": {
+    "definition": "Hacer un ruido seco y breve o romper algo con ese ruido. También significa comer deprisa.",
+    "synonyms": [
+      "romperse la rama",
+      "chasquear",
+      "crujir",
+      "restallar",
+      "crepitar",
+      "engullir"
+    ],
+    "example": {
+      "word": "chascar",
+      "text": "Se oyó chascar la rama."
+    },
+    "exampleSynonym": {
+      "word": "romperse la rama",
+      "text": "Se oyó romperse la rama con un chasquido."
+    }
+  },
+  "chicanero": {
+    "definition": "Que usa trucos para engañar o complicar algo.",
+    "synonyms": [
+      "tramposo",
+      "artificioso",
+      "enredador"
+    ],
+    "example": {
+      "word": "chicanero",
+      "text": "El chicanero discutió la regla."
+    },
+    "exampleSynonym": {
+      "word": "tramposo",
+      "text": "El tramposo discutió la regla."
+    }
+  },
+  "chirreador": {
+    "definition": "Que produce un ruido agudo y desagradable.",
+    "synonyms": [
+      "chirriante",
+      "chirriador",
+      "estridente",
+      "Chirriadero"
+    ],
+    "example": {
+      "word": "chirreador",
+      "text": "La puerta chirreadora molestaba."
+    },
+    "exampleSynonym": {
+      "word": "chirriante",
+      "text": "La puerta chirriante molestaba."
+    }
+  },
+  "chisporrotear": {
+    "definition": "Soltar chispas y hacer ruidos cortos repetidos.",
+    "synonyms": [
+      "chispear",
+      "crepitar",
+      "despedir chispas"
+    ],
+    "example": {
+      "word": "chisporrotear",
+      "text": "La leña empezó a chisporrotear."
+    },
+    "exampleSynonym": {
+      "word": "chispear",
+      "text": "La leña empezó a chispear."
+    }
+  },
+  "chite": {
+    "definition": "Forma antigua de pedir silencio.",
+    "synonyms": [
+      "silencio",
+      "chitón",
+      "chito"
+    ],
+    "example": {
+      "word": "chite",
+      "text": "En el cuento gritó «chite»."
+    },
+    "exampleSynonym": {
+      "word": "silencio",
+      "text": "En el cuento gritó «silencio»."
+    }
+  },
+  "cognombre": {
+    "definition": "Apellido o sobrenombre. Es una palabra antigua.",
+    "synonyms": [
+      "apellido",
+      "sobrenombre"
+    ],
+    "example": {
+      "word": "cognombre",
+      "text": "El texto recoge su cognombre."
+    },
+    "exampleSynonym": {
+      "word": "apellido",
+      "text": "El texto recoge su apellido."
+    }
+  },
+  "comblezo": {
+    "definition": "Rival en asuntos de amor. Es una palabra antigua.",
+    "synonyms": [
+      "rival amoroso",
+      "enemigo en amores",
+      "amante de un hombre casado"
+    ],
+    "example": {
+      "word": "comblezo",
+      "text": "El relato menciona a su comblezo."
+    },
+    "exampleSynonym": {
+      "word": "rival amoroso",
+      "text": "El relato menciona a su rival amoroso."
+    }
+  },
+  "comediar": {
+    "definition": "Dividir algo en dos partes casi iguales. También significa moderar a alguien.",
+    "synonyms": [
+      "dividir por igual",
+      "repartir por igual",
+      "dividir en partes iguales",
+      "moderar",
+      "contener"
+    ],
+    "example": {
+      "word": "comediar",
+      "text": "Quiso comediar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "dividir por igual",
+      "text": "Quiso dividir por igual el terreno."
+    }
+  },
+  "comedir": {
+    "definition": "Pensar antes de actuar. Es una palabra antigua.",
+    "synonyms": [
+      "reflexionar",
+      "planear",
+      "pensar antes de actuar",
+      "moderarse",
+      "contenerse"
+    ],
+    "example": {
+      "word": "comedir",
+      "text": "El autor quiso comedir su respuesta."
+    },
+    "exampleSynonym": {
+      "word": "reflexionar",
+      "text": "El autor quiso reflexionar sobre su respuesta."
+    }
+  },
+  "companeria": {
+    "definition": "Lugar donde se pagaba por sexo. Es una palabra antigua.",
+    "synonyms": [
+      "casa de prostitución",
+      "lugar donde se pagaba por sexo"
+    ],
+    "example": {
+      "word": "compañería",
+      "text": "El relato describe una compañería."
+    },
+    "exampleSynonym": {
+      "word": "casa de prostitución",
+      "text": "El relato describe una casa de prostitución."
+    }
+  },
+  "compano": {
+    "definition": "Compañero o compañera. Es una palabra antigua.",
+    "synonyms": [
+      "compañero",
+      "compañía",
+      "grupo de criados"
+    ],
+    "example": {
+      "word": "compaño",
+      "text": "El viajero saludó a su compaño."
+    },
+    "exampleSynonym": {
+      "word": "compañero",
+      "text": "El viajero saludó a su compañero."
+    }
+  },
+  "conhortar": {
+    "definition": "Consolar o dar ánimo. Es una palabra antigua.",
+    "synonyms": [
+      "consolar",
+      "confortar",
+      "animar",
+      "alentar"
+    ],
+    "example": {
+      "word": "conhortar",
+      "text": "Quiso conhortar a su amiga."
+    },
+    "exampleSynonym": {
+      "word": "consolar",
+      "text": "Quiso consolar a su amiga."
+    }
+  }
+}

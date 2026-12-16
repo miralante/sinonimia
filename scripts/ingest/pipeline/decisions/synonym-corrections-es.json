@@ -4820,12 +4820,6 @@
     }
   },
   {
-    "entry": "bezudo",
-    "remove": [
-      "bembón"
-    ]
-  },
-  {
     "entry": "bical",
     "remove": [],
     "unset": [
@@ -5567,10 +5561,6 @@
     }
   },
   {
-    "entry": "cacarear",
-    "remove": []
-  },
-  {
     "entry": "cachavazo",
     "remove": [],
     "set": {
@@ -6102,10 +6092,6 @@
         "text": "La hoguera iluminó el campamento."
       }
     }
-  },
-  {
-    "entry": "canguelo",
-    "remove": []
   },
   {
     "entry": "canijo",
@@ -26320,14 +26306,6 @@
       },
       "situacion": "tramites"
     }
-  },
-  {
-    "entry": "dodecaedro",
-    "remove": []
-  },
-  {
-    "entry": "dodecagono",
-    "remove": []
   },
   {
     "entry": "dogma",
@@ -62879,10 +62857,6 @@
     }
   },
   {
-    "entry": "impregnable",
-    "remove": []
-  },
-  {
     "entry": "impregnar",
     "remove": [],
     "set": {
@@ -62900,10 +62874,6 @@
         "text": "El agua logró empapar la alfombra."
       }
     }
-  },
-  {
-    "entry": "impremeditado",
-    "remove": []
   },
   {
     "entry": "imprenta",
@@ -271184,12 +271154,6 @@
     "entry": "aljarafe",
     "remove": [
       "ajarafe"
-    ]
-  },
-  {
-    "entry": "baqueteado",
-    "remove": [
-      "ajado"
     ]
   },
   {
