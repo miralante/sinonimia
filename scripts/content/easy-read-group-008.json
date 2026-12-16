@@ -1,0 +1,1535 @@
+{
+  "escalo": {
+    "definition": "Acción de subir por una pared u otro lugar difícil.",
+    "synonyms": [
+      "trepa",
+      "acción de escalar"
+    ],
+    "example": {
+      "word": "escalo",
+      "text": "El escalo fue difícil."
+    },
+    "exampleSynonym": {
+      "word": "trepa",
+      "text": "La trepa fue difícil."
+    }
+  },
+  "esclavitud": {
+    "definition": "Situación de quien vive sometido a otra persona sin libertad.",
+    "synonyms": [
+      "servidumbre",
+      "sometimiento",
+      "cautiverio"
+    ],
+    "example": {
+      "word": "esclavitud",
+      "text": "El libro explica la esclavitud."
+    },
+    "exampleSynonym": {
+      "word": "servidumbre",
+      "text": "El libro explica la servidumbre."
+    }
+  },
+  "igualdad-de-oportunidades": {
+    "definition": "Situación en que todos pueden acceder a las mismas opciones.",
+    "synonyms": [
+      "mismas oportunidades"
+    ],
+    "example": {
+      "word": "igualdad de oportunidades",
+      "text": "La escuela busca la igualdad de oportunidades."
+    },
+    "exampleSynonym": {
+      "word": "mismas oportunidades",
+      "text": "La escuela busca que todos tengan las mismas oportunidades."
+    }
+  },
+  "documentacion-action": {
+    "definition": "Acción de reunir o presentar documentos sobre un asunto.",
+    "synonyms": [
+      "preparación de documentos",
+      "registro"
+    ],
+    "example": {
+      "word": "documentación",
+      "text": "La documentación del trámite llevó días."
+    },
+    "exampleSynonym": {
+      "word": "preparación de documentos",
+      "text": "La preparación de documentos del trámite llevó días."
+    }
+  },
+  "domiciliacion-address": {
+    "definition": "Acción de indicar el domicilio legal de alguien o una empresa.",
+    "synonyms": [
+      "fijación del domicilio",
+      "registro del domicilio"
+    ],
+    "example": {
+      "word": "domiciliación",
+      "text": "La domiciliación de la empresa quedó registrada."
+    },
+    "exampleSynonym": {
+      "word": "fijación del domicilio",
+      "text": "La fijación del domicilio de la empresa quedó registrada."
+    }
+  },
+  "identificacion-reconocimiento": {
+    "definition": "Acción de descubrir que existe un problema o necesidad.",
+    "synonyms": [
+      "detección",
+      "descubrimiento"
+    ],
+    "example": {
+      "word": "identificación",
+      "text": "La identificación del problema fue rápida."
+    },
+    "exampleSynonym": {
+      "word": "detección",
+      "text": "La detección del problema fue rápida."
+    }
+  },
+  "elevacion-accion": {
+    "definition": "Acción de subir o levantar algo.",
+    "synonyms": [
+      "subida",
+      "ascenso"
+    ],
+    "example": {
+      "word": "elevación",
+      "text": "La elevación del objeto fue lenta."
+    },
+    "exampleSynonym": {
+      "word": "subida",
+      "text": "La subida del objeto fue lenta."
+    }
+  },
+  "elevacion-liturgica": {
+    "definition": "Momento de levantar el pan bendecido durante la misa.",
+    "synonyms": [
+      "alzamiento del pan"
+    ],
+    "example": {
+      "word": "elevación",
+      "text": "Todos miraron la elevación durante la misa."
+    },
+    "exampleSynonym": {
+      "word": "alzamiento del pan",
+      "text": "Todos miraron el alzamiento del pan durante la misa."
+    }
+  },
+  "embalse-accion": {
+    "definition": "Acción de acumular agua mediante una presa o dique.",
+    "synonyms": [
+      "retención de agua"
+    ],
+    "example": {
+      "word": "embalse",
+      "text": "El embalse del río comenzó ayer."
+    },
+    "exampleSynonym": {
+      "word": "retención de agua",
+      "text": "La retención de agua del río comenzó ayer."
+    }
+  },
+  "embozo-reserva": {
+    "definition": "Forma de ocultar lo que alguien piensa o siente.",
+    "synonyms": [
+      "disimulo",
+      "reserva",
+      "ocultación"
+    ],
+    "example": {
+      "word": "embozo",
+      "text": "Habló sin embozo."
+    },
+    "exampleSynonym": {
+      "word": "disimulo",
+      "text": "Habló sin disimulo."
+    }
+  },
+  "empapelado-accion": {
+    "definition": "Acción de cubrir paredes con papel.",
+    "synonyms": [
+      "revestimiento con papel",
+      "revestimiento mural",
+      "colocación de papel",
+      "empapelamiento"
+    ],
+    "example": {
+      "word": "empapelado",
+      "text": "El empapelado del cuarto terminó ayer."
+    },
+    "exampleSynonym": {
+      "word": "revestimiento con papel",
+      "text": "El revestimiento con papel del cuarto terminó ayer."
+    }
+  },
+  "empaquetadura-empaquetar": {
+    "definition": "Acción de preparar algo en paquetes.",
+    "synonyms": [
+      "embalaje",
+      "preparación",
+      "empaquetado"
+    ],
+    "example": {
+      "word": "empaquetadura",
+      "text": "La empaquetadura de las piezas fue rápida."
+    },
+    "exampleSynonym": {
+      "word": "embalaje",
+      "text": "El embalaje de las piezas fue rápido."
+    }
+  },
+  "empaste-action": {
+    "definition": "Acción de cubrir con pasta, encuadernar o rellenar una caries.",
+    "synonyms": [
+      "relleno",
+      "recubrimiento",
+      "encuadernación"
+    ],
+    "example": {
+      "word": "empaste",
+      "text": "El empaste de la muela quedó bien."
+    },
+    "exampleSynonym": {
+      "word": "relleno",
+      "text": "El relleno de la muela quedó bien."
+    }
+  },
+  "empeño-garantia": {
+    "definition": "Acción de dejar un objeto como garantía de un préstamo.",
+    "synonyms": [
+      "prenda",
+      "garantía"
+    ],
+    "example": {
+      "word": "empeño",
+      "text": "El empeño del reloj le dio dinero."
+    },
+    "exampleSynonym": {
+      "word": "prenda",
+      "text": "La prenda del reloj le dio dinero."
+    }
+  },
+  "engarce-jewelry-setting-2343": {
+    "definition": "Forma de sujetar una piedra en una joya.",
+    "synonyms": [
+      "engaste",
+      "montura"
+    ],
+    "example": {
+      "word": "engarce",
+      "text": "El engarce de la piedra era firme."
+    },
+    "exampleSynonym": {
+      "word": "engaste",
+      "text": "El engaste de la piedra era firme."
+    }
+  },
+  "round2475-escrupulosidad": {
+    "definition": "Forma de hacer algo con mucho cuidado y exactitud.",
+    "synonyms": [
+      "mucho cuidado",
+      "mucho cuidado y exactitud"
+    ],
+    "example": {
+      "word": "escrupulosidad",
+      "text": "Revisó el texto con escrupulosidad."
+    },
+    "exampleSynonym": {
+      "word": "mucho cuidado",
+      "text": "Revisó el texto con mucho cuidado."
+    }
+  },
+  "round2479-escupidero-desprecio": {
+    "definition": "Situación de quien recibe el desprecio de los demás.",
+    "synonyms": [
+      "objeto de desprecio"
+    ],
+    "example": {
+      "word": "escupidero",
+      "text": "El personaje fue escupidero de todos."
+    },
+    "exampleSynonym": {
+      "word": "objeto de desprecio",
+      "text": "El personaje fue objeto de desprecio de todos."
+    }
+  },
+  "round2481-escusa-ocultamiento": {
+    "definition": "Acción de esconder algo para que otros no lo vean.",
+    "synonyms": [
+      "ocultación",
+      "ocultamiento",
+      "disimulo"
+    ],
+    "example": {
+      "word": "escusa",
+      "text": "La escusa del objeto fue eficaz."
+    },
+    "exampleSynonym": {
+      "word": "ocultación",
+      "text": "La ocultación del objeto fue eficaz."
+    }
+  },
+  "round2523-esquinazo-avoid-meeting": {
+    "definition": "Acción de evitar encontrarse con alguien al cambiar de dirección.",
+    "synonyms": [
+      "esquivar",
+      "rehuir el encuentro"
+    ],
+    "example": {
+      "word": "esquinazo",
+      "text": "Le dio esquinazo al vecino."
+    },
+    "exampleSynonym": {
+      "word": "esquivar",
+      "text": "Intentó esquivar al vecino."
+    }
+  },
+  "round2523-esquinazo-abandon": {
+    "definition": "Acción de dejar a alguien esperando o abandonarlo.",
+    "synonyms": [
+      "dejar plantado",
+      "abandonar"
+    ],
+    "example": {
+      "word": "esquinazo",
+      "text": "Le dio esquinazo a su amigo."
+    },
+    "exampleSynonym": {
+      "word": "dejar plantado",
+      "text": "Decidió dejar plantado a su amigo."
+    }
+  },
+  "perfilado-2": {
+    "definition": "Acción de marcar el borde de algo.",
+    "synonyms": [
+      "delineación",
+      "trazado de contorno"
+    ],
+    "example": {
+      "word": "perfilado",
+      "text": "El perfilado del dibujo terminó ayer."
+    },
+    "exampleSynonym": {
+      "word": "delineación",
+      "text": "La delineación del dibujo terminó ayer."
+    }
+  },
+  "round2695-fletamento-accion": {
+    "definition": "Acción de alquilar un barco para transportar carga o personas.",
+    "synonyms": [
+      "alquiler",
+      "alquiler de barco",
+      "contratación de un flete"
+    ],
+    "example": {
+      "word": "fletamento",
+      "text": "El fletamento del barco costó mucho."
+    },
+    "exampleSynonym": {
+      "word": "alquiler",
+      "text": "El alquiler del barco costó mucho."
+    }
+  },
+  "round2826-genialidad-character": {
+    "definition": "Forma de ser muy original y brillante.",
+    "synonyms": [
+      "originalidad",
+      "carácter brillante"
+    ],
+    "example": {
+      "word": "genialidad",
+      "text": "Admiraban su genialidad."
+    },
+    "exampleSynonym": {
+      "word": "originalidad",
+      "text": "Admiraban su originalidad."
+    }
+  },
+  "round2827-genio-mood": {
+    "definition": "Estado de ánimo, que puede ser alegre o desagradable.",
+    "synonyms": [
+      "humor",
+      "talante",
+      "ánimo"
+    ],
+    "example": {
+      "word": "genio",
+      "text": "Hoy tiene buen genio."
+    },
+    "exampleSynonym": {
+      "word": "humor",
+      "text": "Hoy tiene buen humor."
+    }
+  },
+  "porte-6": {
+    "definition": "Forma de comportarse o presentarse una persona.",
+    "synonyms": [
+      "comportamiento",
+      "conducta"
+    ],
+    "example": {
+      "word": "porte",
+      "text": "Su porte llamó la atención."
+    },
+    "exampleSynonym": {
+      "word": "comportamiento",
+      "text": "Su comportamiento llamó la atención."
+    }
+  },
+  "postura-plantar": {
+    "definition": "Acción de plantar árboles o plantas jóvenes.",
+    "synonyms": [
+      "plantación",
+      "siembra de plantas"
+    ],
+    "example": {
+      "word": "postura",
+      "text": "La postura de los árboles terminó ayer."
+    },
+    "exampleSynonym": {
+      "word": "plantación",
+      "text": "La plantación de los árboles terminó ayer."
+    }
+  },
+  "practica-religion": {
+    "definition": "Acción de seguir las normas de una religión.",
+    "synonyms": [
+      "observancia religiosa",
+      "costumbre religiosa"
+    ],
+    "example": {
+      "word": "práctica",
+      "text": "Habló de su práctica religiosa."
+    },
+    "exampleSynonym": {
+      "word": "observancia religiosa",
+      "text": "Habló de su observancia religiosa."
+    }
+  },
+  "prejuicio-accion": {
+    "definition": "Opinión que se forma antes de conocer los hechos.",
+    "synonyms": [
+      "juicio prematuro",
+      "opinión anticipada"
+    ],
+    "example": {
+      "word": "prejuicio",
+      "text": "Su prejuicio afectó al trato."
+    },
+    "exampleSynonym": {
+      "word": "juicio prematuro",
+      "text": "Su juicio prematuro afectó al trato."
+    }
+  },
+  "prenez-figurativo": {
+    "definition": "Situación de un asunto que aún no se resuelve.",
+    "synonyms": [
+      "asunto sin resolver",
+      "situación pendiente"
+    ],
+    "example": {
+      "word": "preñez",
+      "text": "El relato alude a la preñez del asunto."
+    },
+    "exampleSynonym": {
+      "word": "asunto sin resolver",
+      "text": "El relato alude al asunto sin resolver."
+    }
+  },
+  "prestacion-3": {
+    "definition": "Acción de ofrecer o dar un servicio.",
+    "synonyms": [
+      "provisión"
+    ],
+    "example": {
+      "word": "prestación",
+      "text": "La prestación del servicio fue rápida."
+    },
+    "exampleSynonym": {
+      "word": "provisión",
+      "text": "La provisión del servicio fue rápida."
+    }
+  },
+  "igualdad-2": {
+    "definition": "Situación en que dos cosas tienen el mismo valor o cantidad.",
+    "synonyms": [
+      "equivalencia",
+      "paridad"
+    ],
+    "example": {
+      "word": "igualdad",
+      "text": "Comprobó la igualdad de las cantidades."
+    },
+    "exampleSynonym": {
+      "word": "equivalencia",
+      "text": "Comprobó la equivalencia de las cantidades."
+    }
+  },
+  "provision-2": {
+    "definition": "Acción de dar lo que alguien necesita.",
+    "synonyms": [
+      "abastecimiento",
+      "suministro"
+    ],
+    "example": {
+      "word": "provisión",
+      "text": "La provisión de agua terminó ayer."
+    },
+    "exampleSynonym": {
+      "word": "abastecimiento",
+      "text": "El abastecimiento de agua terminó ayer."
+    }
+  },
+  "round2955-hedonismo-lifestyle": {
+    "definition": "Forma de vida que busca disfrutar y evitar el dolor.",
+    "synonyms": [
+      "búsqueda del placer"
+    ],
+    "example": {
+      "word": "hedonismo",
+      "text": "El libro trata del hedonismo."
+    },
+    "exampleSynonym": {
+      "word": "búsqueda del placer",
+      "text": "El libro trata de la búsqueda del placer."
+    }
+  },
+  "round3016-holgura-economic": {
+    "definition": "Situación de quien tiene dinero suficiente para vivir bien.",
+    "synonyms": [
+      "desahogo económico"
+    ],
+    "example": {
+      "word": "holgura",
+      "text": "Vivía con holgura."
+    },
+    "exampleSynonym": {
+      "word": "desahogo económico",
+      "text": "Vivía con desahogo económico."
+    }
+  },
+  "round3067-implante-accion": {
+    "definition": "Acción de colocar una prótesis o sustancia dentro del cuerpo.",
+    "synonyms": [
+      "implantación",
+      "colocación quirúrgica"
+    ],
+    "example": {
+      "word": "implante",
+      "text": "Explicó el implante de la prótesis."
+    },
+    "exampleSynonym": {
+      "word": "implantación",
+      "text": "Explicó la implantación de la prótesis."
+    }
+  },
+  "round3108-independencia-political": {
+    "definition": "Situación de un país que deja de depender de otro.",
+    "synonyms": [
+      "soberanía",
+      "autonomía política",
+      "emancipación"
+    ],
+    "example": {
+      "word": "independencia",
+      "text": "El país celebró su independencia."
+    },
+    "exampleSynonym": {
+      "word": "soberanía",
+      "text": "El país celebró su soberanía."
+    }
+  },
+  "round3131-infortunio-state": {
+    "definition": "Situación desgraciada en que vive alguien.",
+    "synonyms": [
+      "desgracia",
+      "desventura",
+      "desdicha"
+    ],
+    "example": {
+      "word": "infortunio",
+      "text": "El relato describe su infortunio."
+    },
+    "exampleSynonym": {
+      "word": "desgracia",
+      "text": "El relato describe su desgracia."
+    }
+  },
+  "round3234-jauja-misleading": {
+    "definition": "Situación en que parece que hay de todo y nada falta.",
+    "synonyms": [
+      "abundancia",
+      "prosperidad",
+      "lugar ideal"
+    ],
+    "example": {
+      "word": "Jauja",
+      "text": "Creía vivir en Jauja."
+    },
+    "exampleSynonym": {
+      "word": "abundancia",
+      "text": "Creía vivir en la abundancia."
+    }
+  },
+  "round3280-labrado-farm-work": {
+    "definition": "Acción de arar y preparar la tierra para sembrar.",
+    "synonyms": [
+      "labranza",
+      "cultivo",
+      "arado"
+    ],
+    "example": {
+      "word": "labrado",
+      "text": "El labrado de la tierra terminó ayer."
+    },
+    "exampleSynonym": {
+      "word": "labranza",
+      "text": "La labranza de la tierra terminó ayer."
+    }
+  },
+  "round3283-lactancia-system": {
+    "definition": "Forma de alimentar a una cría con leche.",
+    "synonyms": [
+      "alimentación con leche",
+      "amamantamiento"
+    ],
+    "example": {
+      "word": "lactancia",
+      "text": "Estudiaron la lactancia de las crías."
+    },
+    "exampleSynonym": {
+      "word": "alimentación con leche",
+      "text": "Estudiaron la alimentación con leche de las crías."
+    }
+  },
+  "round3328-legitimacion-action": {
+    "definition": "Acción de dar validez legal a algo.",
+    "synonyms": [
+      "validación legal",
+      "reconocimiento legal"
+    ],
+    "example": {
+      "word": "legitimación",
+      "text": "La legitimación del acuerdo fue rápida."
+    },
+    "exampleSynonym": {
+      "word": "validación legal",
+      "text": "La validación legal del acuerdo fue rápida."
+    }
+  },
+  "round3339-letargo-animals": {
+    "definition": "Estado de reposo prolongado de algunos animales.",
+    "synonyms": [
+      "hibernación",
+      "reposo estacional"
+    ],
+    "example": {
+      "word": "letargo",
+      "text": "El animal salió de su letargo."
+    },
+    "exampleSynonym": {
+      "word": "hibernación",
+      "text": "El animal salió de su hibernación."
+    }
+  },
+  "round3476-maquiavelismo-behavior": {
+    "definition": "Forma de actuar con astucia y engaño para lograr un fin.",
+    "synonyms": [
+      "conducta maquiavélica",
+      "astucia sin escrúpulos"
+    ],
+    "example": {
+      "word": "maquiavelismo",
+      "text": "Criticó su maquiavelismo."
+    },
+    "exampleSynonym": {
+      "word": "conducta maquiavélica",
+      "text": "Criticó su conducta maquiavélica."
+    }
+  },
+  "evaluacion": {
+    "definition": "Proceso de examinar algo para conocer su calidad o progreso.",
+    "synonyms": [
+      "valoración",
+      "análisis",
+      "apreciación"
+    ],
+    "example": {
+      "word": "evaluación",
+      "text": "La evaluación del curso terminó."
+    },
+    "exampleSynonym": {
+      "word": "valoración",
+      "text": "La valoración del curso terminó."
+    }
+  },
+  "legislacion": {
+    "definition": "Conjunto de leyes vigentes sobre un tema o en un país.",
+    "synonyms": [
+      "conjunto de leyes",
+      "normativa"
+    ],
+    "example": {
+      "word": "legislación",
+      "text": "Consultó la legislación del país."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de leyes",
+      "text": "Consultó el conjunto de leyes del país."
+    }
+  },
+  "codigo-civil": {
+    "definition": "Conjunto de leyes sobre personas, familia, bienes y contratos.",
+    "synonyms": [
+      "leyes civiles"
+    ],
+    "example": {
+      "word": "código civil",
+      "text": "Leyó el código civil."
+    },
+    "exampleSynonym": {
+      "word": "leyes civiles",
+      "text": "Leyó las leyes civiles."
+    }
+  },
+  "nocturnidad": {
+    "definition": "Cualidad de lo que ocurre durante la noche.",
+    "synonyms": [
+      "carácter nocturno",
+      "actividad nocturna"
+    ],
+    "example": {
+      "word": "nocturnidad",
+      "text": "El informe señaló la nocturnidad del trabajo."
+    },
+    "exampleSynonym": {
+      "word": "carácter nocturno",
+      "text": "El informe señaló el carácter nocturno del trabajo."
+    }
+  },
+  "nulidad": {
+    "definition": "Falta de validez legal de un documento o contrato.",
+    "synonyms": [
+      "invalidez",
+      "falta de validez"
+    ],
+    "example": {
+      "word": "nulidad",
+      "text": "El tribunal declaró la nulidad del contrato."
+    },
+    "exampleSynonym": {
+      "word": "invalidez",
+      "text": "El tribunal declaró la invalidez del contrato."
+    }
+  },
+  "seleccion-de-personal": {
+    "definition": "Proceso de buscar y elegir trabajadores para un puesto.",
+    "synonyms": [
+      "elección de trabajadores",
+      "proceso de elegir trabajadores"
+    ],
+    "example": {
+      "word": "selección de personal",
+      "text": "La selección de personal terminó ayer."
+    },
+    "exampleSynonym": {
+      "word": "elección de trabajadores",
+      "text": "La elección de trabajadores terminó ayer."
+    }
+  },
+  "regimen-general": {
+    "definition": "Conjunto de normas para una categoría o actividad.",
+    "synonyms": [
+      "normativa general"
+    ],
+    "example": {
+      "word": "régimen general",
+      "text": "Consultó el régimen general."
+    },
+    "exampleSynonym": {
+      "word": "normativa general",
+      "text": "Consultó la normativa general."
+    }
+  },
+  "idoneidad": {
+    "definition": "Cualidad de servir para una tarea o un fin.",
+    "synonyms": [
+      "aptitud",
+      "adecuación"
+    ],
+    "example": {
+      "word": "idoneidad",
+      "text": "Evaluaron su idoneidad para el puesto."
+    },
+    "exampleSynonym": {
+      "word": "aptitud",
+      "text": "Evaluaron su aptitud para el puesto."
+    }
+  },
+  "incomparecencia": {
+    "definition": "Falta de asistencia a un acto obligatorio.",
+    "synonyms": [
+      "ausencia",
+      "falta de asistencia",
+      "no comparecencia"
+    ],
+    "example": {
+      "word": "incomparecencia",
+      "text": "El juez anotó su incomparecencia."
+    },
+    "exampleSynonym": {
+      "word": "ausencia",
+      "text": "El juez anotó su ausencia."
+    }
+  },
+  "iliquidez": {
+    "definition": "Falta de dinero disponible para pagar a tiempo.",
+    "synonyms": [
+      "falta de dinero disponible",
+      "falta de liquidez",
+      "escasez de efectivo"
+    ],
+    "example": {
+      "word": "iliquidez",
+      "text": "La iliquidez frenó los pagos."
+    },
+    "exampleSynonym": {
+      "word": "falta de dinero disponible",
+      "text": "La falta de dinero disponible frenó los pagos."
+    }
+  },
+  "legajo": {
+    "definition": "Conjunto de papeles sobre un mismo asunto.",
+    "synonyms": [
+      "expediente",
+      "carpeta de documentos"
+    ],
+    "example": {
+      "word": "legajo",
+      "text": "Abrió el legajo del caso."
+    },
+    "exampleSynonym": {
+      "word": "expediente",
+      "text": "Abrió el expediente del caso."
+    }
+  },
+  "normativa": {
+    "definition": "Conjunto de reglas que rigen una actividad.",
+    "synonyms": [
+      "reglamento",
+      "conjunto de normas",
+      "regulación"
+    ],
+    "example": {
+      "word": "normativa",
+      "text": "Consultó la normativa del centro."
+    },
+    "exampleSynonym": {
+      "word": "reglamento",
+      "text": "Consultó el reglamento del centro."
+    }
+  },
+  "patrimonio": {
+    "definition": "Bienes, derechos y deudas de alguien o una entidad.",
+    "synonyms": [
+      "bienes",
+      "herencia",
+      "riqueza"
+    ],
+    "example": {
+      "word": "patrimonio",
+      "text": "Declaró su patrimonio."
+    },
+    "exampleSynonym": {
+      "word": "bienes",
+      "text": "Declaró sus bienes."
+    }
+  },
+  "documentacion": {
+    "definition": "Conjunto de papeles que informan o acreditan algo.",
+    "synonyms": [
+      "documentos",
+      "expediente",
+      "papeles",
+      "registros"
+    ],
+    "example": {
+      "word": "documentación",
+      "text": "Entregó la documentación del curso."
+    },
+    "exampleSynonym": {
+      "word": "documentos",
+      "text": "Entregó los documentos del curso."
+    }
+  },
+  "incomunicacion": {
+    "definition": "Falta de comunicación entre personas.",
+    "synonyms": [
+      "aislamiento",
+      "separación",
+      "falta de comunicación"
+    ],
+    "example": {
+      "word": "incomunicación",
+      "text": "La incomunicación duró horas."
+    },
+    "exampleSynonym": {
+      "word": "aislamiento",
+      "text": "El aislamiento duró horas."
+    }
+  },
+  "profesionalizacion": {
+    "definition": "Proceso de convertir una actividad en profesión.",
+    "synonyms": [
+      "formación profesional",
+      "formalización profesional",
+      "conversión en profesión"
+    ],
+    "example": {
+      "word": "profesionalización",
+      "text": "La profesionalización del oficio avanzó."
+    },
+    "exampleSynonym": {
+      "word": "formación profesional",
+      "text": "La formación profesional del oficio avanzó."
+    }
+  },
+  "relatividad": {
+    "definition": "Dependencia de las circunstancias o comparaciones.",
+    "synonyms": [
+      "dependencia del contexto"
+    ],
+    "example": {
+      "word": "relatividad",
+      "text": "Explicó la relatividad del resultado."
+    },
+    "exampleSynonym": {
+      "word": "dependencia del contexto",
+      "text": "Explicó la dependencia del contexto del resultado."
+    }
+  },
+  "enjuiciamiento": {
+    "definition": "Proceso en que un tribunal examina y decide un caso.",
+    "synonyms": [
+      "juicio",
+      "proceso judicial"
+    ],
+    "example": {
+      "word": "enjuiciamiento",
+      "text": "El enjuiciamiento terminó ayer."
+    },
+    "exampleSynonym": {
+      "word": "juicio",
+      "text": "El juicio terminó ayer."
+    }
+  },
+  "monetizacion": {
+    "definition": "Acción de convertir algo en dinero o moneda.",
+    "synonyms": [
+      "creación de moneda",
+      "puesta en circulación legal"
+    ],
+    "example": {
+      "word": "monetización",
+      "text": "Estudiaron la monetización de la moneda."
+    },
+    "exampleSynonym": {
+      "word": "creación de moneda",
+      "text": "Estudiaron la creación de moneda."
+    }
+  },
+  "medicalizacion": {
+    "definition": "Proceso de tratar una situación como problema médico.",
+    "synonyms": [
+      "enfoque médico",
+      "tratamiento como enfermedad"
+    ],
+    "example": {
+      "word": "medicalización",
+      "text": "El libro analiza la medicalización del problema."
+    },
+    "exampleSynonym": {
+      "word": "enfoque médico",
+      "text": "El libro analiza el enfoque médico del problema."
+    }
+  },
+  "ordenamiento-juridico": {
+    "definition": "Conjunto de leyes y normas vigentes en un lugar.",
+    "synonyms": [
+      "sistema jurídico",
+      "orden legal"
+    ],
+    "example": {
+      "word": "ordenamiento jurídico",
+      "text": "Estudió el ordenamiento jurídico del país."
+    },
+    "exampleSynonym": {
+      "word": "sistema jurídico",
+      "text": "Estudió el sistema jurídico del país."
+    }
+  },
+  "negligencia": {
+    "definition": "Falta de cuidado al hacer una tarea o atender a alguien.",
+    "synonyms": [
+      "descuido",
+      "falta de atención"
+    ],
+    "example": {
+      "word": "negligencia",
+      "text": "El informe señaló negligencia en el trabajo."
+    },
+    "exampleSynonym": {
+      "word": "descuido",
+      "text": "El informe señaló descuido en el trabajo."
+    }
+  },
+  "incumplimiento-de-contrato": {
+    "definition": "Falta de cumplimiento de una obligación acordada en un contrato.",
+    "synonyms": [
+      "incumplimiento contractual",
+      "falta de cumplimiento del contrato",
+      "violación del contrato"
+    ],
+    "example": {
+      "word": "incumplimiento de contrato",
+      "text": "Denunció el incumplimiento de contrato."
+    },
+    "exampleSynonym": {
+      "word": "incumplimiento contractual",
+      "text": "Denunció el incumplimiento contractual."
+    }
+  },
+  "metabolismo": {
+    "definition": "Procesos con los que el cuerpo transforma alimentos en energía.",
+    "synonyms": [
+      "procesos del cuerpo",
+      "actividad metabólica"
+    ],
+    "example": {
+      "word": "metabolismo",
+      "text": "La consulta explicó el metabolismo."
+    },
+    "exampleSynonym": {
+      "word": "procesos del cuerpo",
+      "text": "La consulta explicó los procesos del cuerpo."
+    }
+  },
+  "senaletica": {
+    "definition": "Conjunto de señales que orientan o informan en un lugar.",
+    "synonyms": [
+      "sistema de señalización",
+      "señalización orientativa"
+    ],
+    "example": {
+      "word": "señalética",
+      "text": "Mejoraron la señalética del edificio."
+    },
+    "exampleSynonym": {
+      "word": "sistema de señalización",
+      "text": "Mejoraron el sistema de señalización del edificio."
+    }
+  },
+  "desmesura": {
+    "definition": "Falta de medida o moderación. Es un exceso.",
+    "synonyms": [
+      "exceso",
+      "descomedimiento",
+      "demasía"
+    ],
+    "example": {
+      "word": "desmesura",
+      "text": "Señaló la desmesura del gasto."
+    },
+    "exampleSynonym": {
+      "word": "exceso",
+      "text": "Señaló el exceso del gasto."
+    }
+  },
+  "desvelo": {
+    "definition": "Falta de sueño o acción de impedir que alguien duerma.",
+    "synonyms": [
+      "insomnio",
+      "vigilia",
+      "falta de sueño"
+    ],
+    "example": {
+      "word": "desvelo",
+      "text": "Pasó la noche en desvelo."
+    },
+    "exampleSynonym": {
+      "word": "insomnio",
+      "text": "Pasó la noche con insomnio."
+    }
+  },
+  "diafanidad": {
+    "definition": "Cualidad de dejar pasar la luz con claridad.",
+    "synonyms": [
+      "transparencia",
+      "claridad"
+    ],
+    "example": {
+      "word": "diafanidad",
+      "text": "Destacó la diafanidad del cristal."
+    },
+    "exampleSynonym": {
+      "word": "transparencia",
+      "text": "Destacó la transparencia del cristal."
+    }
+  },
+  "disconformidad": {
+    "definition": "Falta de acuerdo o satisfacción con algo.",
+    "synonyms": [
+      "desacuerdo",
+      "discrepancia",
+      "descontento",
+      "inconformidad"
+    ],
+    "example": {
+      "word": "disconformidad",
+      "text": "Mostró su disconformidad con la decisión."
+    },
+    "exampleSynonym": {
+      "word": "desacuerdo",
+      "text": "Mostró su desacuerdo con la decisión."
+    }
+  },
+  "disenso": {
+    "definition": "Opinión distinta de la de otra persona o grupo.",
+    "synonyms": [
+      "desacuerdo",
+      "discrepancia",
+      "oposición"
+    ],
+    "example": {
+      "word": "disenso",
+      "text": "El disenso retrasó la reunión."
+    },
+    "exampleSynonym": {
+      "word": "desacuerdo",
+      "text": "El desacuerdo retrasó la reunión."
+    }
+  },
+  "disyuntiva": {
+    "definition": "Situación en que hay que elegir entre dos opciones.",
+    "synonyms": [
+      "dilema",
+      "alternativa difícil",
+      "elección"
+    ],
+    "example": {
+      "word": "disyuntiva",
+      "text": "Se encontró ante una disyuntiva."
+    },
+    "exampleSynonym": {
+      "word": "dilema",
+      "text": "Se encontró ante un dilema."
+    }
+  },
+  "elegibilidad": {
+    "definition": "Cumplimiento de los requisitos para ser elegido.",
+    "synonyms": [
+      "aptitud",
+      "idoneidad"
+    ],
+    "example": {
+      "word": "elegibilidad",
+      "text": "Revisaron su elegibilidad para el puesto."
+    },
+    "exampleSynonym": {
+      "word": "aptitud",
+      "text": "Revisaron su aptitud para el puesto."
+    }
+  },
+  "embaste": {
+    "definition": "Unión provisional de telas con puntadas largas.",
+    "synonyms": [
+      "hilvanado",
+      "costura provisional"
+    ],
+    "example": {
+      "word": "embaste",
+      "text": "El embaste de la falda terminó."
+    },
+    "exampleSynonym": {
+      "word": "hilvanado",
+      "text": "El hilvanado de la falda terminó."
+    }
+  },
+  "embeleso": {
+    "definition": "Estado de quien siente gran fascinación.",
+    "synonyms": [
+      "fascinación",
+      "arrobamiento",
+      "embelesamiento"
+    ],
+    "example": {
+      "word": "embeleso",
+      "text": "Miró la sala con embeleso."
+    },
+    "exampleSynonym": {
+      "word": "fascinación",
+      "text": "Miró la sala con fascinación."
+    }
+  },
+  "emotividad": {
+    "definition": "Facilidad para sentir o expresar emociones.",
+    "synonyms": [
+      "sensibilidad",
+      "emocionalidad",
+      "afectividad"
+    ],
+    "example": {
+      "word": "emotividad",
+      "text": "Su emotividad se notó al hablar."
+    },
+    "exampleSynonym": {
+      "word": "sensibilidad",
+      "text": "Su sensibilidad se notó al hablar."
+    }
+  },
+  "empresariado": {
+    "definition": "Conjunto de empresarios de una región o sector.",
+    "synonyms": [
+      "sector empresarial",
+      "empresarios"
+    ],
+    "example": {
+      "word": "empresariado",
+      "text": "El empresariado asistió a la reunión."
+    },
+    "exampleSynonym": {
+      "word": "sector empresarial",
+      "text": "El sector empresarial asistió a la reunión."
+    }
+  },
+  "encalado": {
+    "definition": "Acción de cubrir una pared con cal para blanquearla.",
+    "synonyms": [
+      "blanqueo",
+      "encaladura"
+    ],
+    "example": {
+      "word": "encalado",
+      "text": "El encalado de la pared terminó ayer."
+    },
+    "exampleSynonym": {
+      "word": "blanqueo",
+      "text": "El blanqueo de la pared terminó ayer."
+    }
+  },
+  "endeblez": {
+    "definition": "Falta de fuerza o resistencia.",
+    "synonyms": [
+      "debilidad",
+      "fragilidad"
+    ],
+    "example": {
+      "word": "endeblez",
+      "text": "Notó la endeblez de la tabla."
+    },
+    "exampleSynonym": {
+      "word": "debilidad",
+      "text": "Notó la debilidad de la tabla."
+    }
+  },
+  "escaqueo": {
+    "definition": "División de algo en cuadros o casillas.",
+    "synonyms": [
+      "cuadriculado",
+      "división en casillas",
+      "marcado en cuadrícula"
+    ],
+    "example": {
+      "word": "escaqueo",
+      "text": "El escaqueo del dibujo fue preciso."
+    },
+    "exampleSynonym": {
+      "word": "cuadriculado",
+      "text": "El cuadriculado del dibujo fue preciso."
+    }
+  },
+  "escarbadura": {
+    "definition": "Acción de rascar o mover la superficie de la tierra.",
+    "synonyms": [
+      "remoción de tierra",
+      "acción de escarbar",
+      "rascado",
+      "remoción superficial"
+    ],
+    "example": {
+      "word": "escarbadura",
+      "text": "La escarbadura dejó tierra suelta."
+    },
+    "exampleSynonym": {
+      "word": "remoción de tierra",
+      "text": "La remoción de tierra dejó el suelo suelto."
+    }
+  },
+  "espesura": {
+    "definition": "Gran cantidad de elementos muy juntos, como árboles.",
+    "synonyms": [
+      "frondosidad",
+      "maleza"
+    ],
+    "example": {
+      "word": "espesura",
+      "text": "La espesura del bosque ocultaba el camino."
+    },
+    "exampleSynonym": {
+      "word": "frondosidad",
+      "text": "La frondosidad del bosque ocultaba el camino."
+    }
+  },
+  "esplendidez": {
+    "definition": "Gran belleza o magnificencia.",
+    "synonyms": [
+      "magnificencia",
+      "excelencia",
+      "suntuosidad"
+    ],
+    "example": {
+      "word": "esplendidez",
+      "text": "Admiró la esplendidez del salón."
+    },
+    "exampleSynonym": {
+      "word": "magnificencia",
+      "text": "Admiró la magnificencia del salón."
+    }
+  },
+  "estanqueidad": {
+    "definition": "Capacidad de impedir el paso de agua o gases.",
+    "synonyms": [
+      "hermeticidad",
+      "impermeabilidad"
+    ],
+    "example": {
+      "word": "estanqueidad",
+      "text": "Comprobaron la estanqueidad del depósito."
+    },
+    "exampleSynonym": {
+      "word": "hermeticidad",
+      "text": "Comprobaron la hermeticidad del depósito."
+    }
+  },
+  "eufonia": {
+    "definition": "Sonido agradable de una palabra o combinación de palabras.",
+    "synonyms": [
+      "sonoridad agradable",
+      "armonía de sonidos"
+    ],
+    "example": {
+      "word": "eufonía",
+      "text": "Le gustó la eufonía del nombre."
+    },
+    "exampleSynonym": {
+      "word": "sonoridad agradable",
+      "text": "Le gustó la sonoridad agradable del nombre."
+    }
+  },
+  "eurocentrismo": {
+    "definition": "Forma de ver el mundo dando más importancia a Europa.",
+    "synonyms": [
+      "visión eurocéntrica",
+      "enfoque centrado en Europa"
+    ],
+    "example": {
+      "word": "eurocentrismo",
+      "text": "El ensayo critica el eurocentrismo."
+    },
+    "exampleSynonym": {
+      "word": "visión eurocéntrica",
+      "text": "El ensayo critica la visión eurocéntrica."
+    }
+  },
+  "extraneza": {
+    "definition": "Sorpresa ante algo raro o poco habitual.",
+    "synonyms": [
+      "sorpresa",
+      "rareza",
+      "singularidad"
+    ],
+    "example": {
+      "word": "extrañeza",
+      "text": "Miró el cambio con extrañeza."
+    },
+    "exampleSynonym": {
+      "word": "sorpresa",
+      "text": "Miró el cambio con sorpresa."
+    }
+  },
+  "feligresia": {
+    "definition": "Conjunto de personas de una parroquia.",
+    "synonyms": [
+      "comunidad parroquial",
+      "conjunto de feligreses"
+    ],
+    "example": {
+      "word": "feligresía",
+      "text": "La feligresía acudió a la reunión."
+    },
+    "exampleSynonym": {
+      "word": "comunidad parroquial",
+      "text": "La comunidad parroquial acudió a la reunión."
+    }
+  },
+  "fileteado": {
+    "definition": "Acción de cortar un alimento en lonjas delgadas.",
+    "synonyms": [
+      "corte en filetes",
+      "fileteo"
+    ],
+    "example": {
+      "word": "fileteado",
+      "text": "El fileteado del pescado terminó ayer."
+    },
+    "exampleSynonym": {
+      "word": "corte en filetes",
+      "text": "El corte en filetes del pescado terminó ayer."
+    }
+  },
+  "flacidez": {
+    "definition": "Falta de firmeza en la piel u otras partes blandas.",
+    "synonyms": [
+      "laxitud",
+      "falta de firmeza",
+      "blandura",
+      "flaccidez",
+      "flojedad"
+    ],
+    "example": {
+      "word": "flacidez",
+      "text": "Notó la flacidez de la piel."
+    },
+    "exampleSynonym": {
+      "word": "laxitud",
+      "text": "Notó la laxitud de la piel."
+    }
+  },
+  "flaqueza": {
+    "definition": "Falta de fuerza o energía para hacer algo.",
+    "synonyms": [
+      "debilidad",
+      "falta de vigor",
+      "fragilidad"
+    ],
+    "example": {
+      "word": "flaqueza",
+      "text": "Sintió una flaqueza al levantarse."
+    },
+    "exampleSynonym": {
+      "word": "debilidad",
+      "text": "Sintió una debilidad al levantarse."
+    }
+  },
+  "flojedad": {
+    "definition": "Falta de fuerza o firmeza.",
+    "synonyms": [
+      "debilidad",
+      "falta de firmeza",
+      "flaccidez",
+      "flacidez"
+    ],
+    "example": {
+      "word": "flojedad",
+      "text": "Notó la flojedad de la cuerda."
+    },
+    "exampleSynonym": {
+      "word": "debilidad",
+      "text": "Notó la debilidad de la cuerda."
+    }
+  },
+  "flojera": {
+    "definition": "Falta de ganas o energía para hacer algo.",
+    "synonyms": [
+      "pereza",
+      "debilidad",
+      "cansancio"
+    ],
+    "example": {
+      "word": "flojera",
+      "text": "Tenía flojera esa mañana."
+    },
+    "exampleSynonym": {
+      "word": "pereza",
+      "text": "Tenía pereza esa mañana."
+    }
+  },
+  "frenada": {
+    "definition": "Acción de reducir o detener el movimiento al frenar.",
+    "synonyms": [
+      "detención",
+      "desaceleración",
+      "frenazo",
+      "regañina",
+      "reprimenda"
+    ],
+    "example": {
+      "word": "frenada",
+      "text": "La frenada fue suave."
+    },
+    "exampleSynonym": {
+      "word": "detención",
+      "text": "La detención fue suave."
+    }
+  },
+  "futilidad": {
+    "definition": "Falta de importancia o utilidad.",
+    "synonyms": [
+      "insignificancia",
+      "poca importancia"
+    ],
+    "example": {
+      "word": "futilidad",
+      "text": "Reconoció la futilidad del esfuerzo."
+    },
+    "exampleSynonym": {
+      "word": "insignificancia",
+      "text": "Reconoció la insignificancia del esfuerzo."
+    }
+  },
+  "galanteo": {
+    "definition": "Acción de mostrar interés amoroso por alguien.",
+    "synonyms": [
+      "cortejo"
+    ],
+    "example": {
+      "word": "galanteo",
+      "text": "El galanteo duró semanas."
+    },
+    "exampleSynonym": {
+      "word": "cortejo",
+      "text": "El cortejo duró semanas."
+    }
+  },
+  "galbana": {
+    "definition": "Falta de ganas o energía para hacer algo.",
+    "synonyms": [
+      "pereza"
+    ],
+    "example": {
+      "word": "galbana",
+      "text": "Tenía galbana después de comer."
+    },
+    "exampleSynonym": {
+      "word": "pereza",
+      "text": "Tenía pereza después de comer."
+    }
+  },
+  "gestualidad": {
+    "definition": "Gestos del cuerpo que comunican ideas o emociones.",
+    "synonyms": [
+      "lenguaje corporal"
+    ],
+    "example": {
+      "word": "gestualidad",
+      "text": "Observó su gestualidad al hablar."
+    },
+    "exampleSynonym": {
+      "word": "lenguaje corporal",
+      "text": "Observó su lenguaje corporal al hablar."
+    }
+  }
+}

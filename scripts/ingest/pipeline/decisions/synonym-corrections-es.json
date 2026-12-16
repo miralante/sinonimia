@@ -29650,9 +29650,7 @@
   },
   {
     "entry": "embalse-accion",
-    "remove": [
-      "represamiento"
-    ],
+    "remove": [],
     "set": {
       "exampleSynonym": {
         "word": "retención de agua",
