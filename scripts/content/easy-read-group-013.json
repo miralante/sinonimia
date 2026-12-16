@@ -1,0 +1,1402 @@
+{
+  "desembocar": {
+    "definition": "Llegar un río al mar o a otro río.",
+    "synonyms": [
+      "desaguar"
+    ],
+    "example": {
+      "word": "desembocar",
+      "text": "El río empezó a desembocar en el mar."
+    },
+    "exampleSynonym": {
+      "word": "desaguar",
+      "text": "El río empezó a desaguar en el mar."
+    }
+  },
+  "esquizado": {
+    "definition": "Que tiene pequeñas manchas, como un mármol.",
+    "synonyms": [
+      "salpicado"
+    ],
+    "example": {
+      "word": "esquizado",
+      "text": "El mármol estaba esquizado."
+    },
+    "exampleSynonym": {
+      "word": "salpicado",
+      "text": "El mármol estaba salpicado de manchas."
+    }
+  },
+  "lacteado": {
+    "definition": "Que contiene leche, como un alimento.",
+    "synonyms": [
+      "con leche"
+    ],
+    "example": {
+      "word": "lacteado",
+      "text": "Compró un postre lacteado."
+    },
+    "exampleSynonym": {
+      "word": "con leche",
+      "text": "Compró un postre con leche."
+    }
+  },
+  "lambron": {
+    "definition": "Que come mucho y sin moderación.",
+    "synonyms": [
+      "glotón"
+    ],
+    "example": {
+      "word": "lambrón",
+      "text": "Era un hombre lambrón."
+    },
+    "exampleSynonym": {
+      "word": "glotón",
+      "text": "Era un hombre glotón."
+    }
+  },
+  "monopetalo": {
+    "definition": "Que tiene un solo pétalo, como una flor.",
+    "synonyms": [
+      "unipétala"
+    ],
+    "example": {
+      "word": "monopétala",
+      "text": "Estudió una corola monopétala."
+    },
+    "exampleSynonym": {
+      "word": "unipétala",
+      "text": "Estudió una corola unipétala."
+    }
+  },
+  "monosepalo": {
+    "definition": "Que tiene un solo sépalo, como una flor.",
+    "synonyms": [
+      "de un sépalo"
+    ],
+    "example": {
+      "word": "monosépalo",
+      "text": "Observó un cáliz monosépalo."
+    },
+    "exampleSynonym": {
+      "word": "de un sépalo",
+      "text": "Observó un cáliz de un sépalo."
+    }
+  },
+  "personudo": {
+    "definition": "Que es alto y de cuerpo grande.",
+    "synonyms": [
+      "corpulento"
+    ],
+    "example": {
+      "word": "personudo",
+      "text": "El hombre era personudo."
+    },
+    "exampleSynonym": {
+      "word": "corpulento",
+      "text": "El hombre era corpulento."
+    }
+  },
+  "polipetalo": {
+    "definition": "Que tiene los pétalos separados unos de otros.",
+    "synonyms": [
+      "de pétalos separados"
+    ],
+    "example": {
+      "word": "polipétala",
+      "text": "Vio una flor polipétala."
+    },
+    "exampleSynonym": {
+      "word": "de pétalos separados",
+      "text": "Vio una flor de pétalos separados."
+    }
+  },
+  "polisepalo": {
+    "definition": "Que tiene los sépalos separados unos de otros.",
+    "synonyms": [
+      "de sépalos separados"
+    ],
+    "example": {
+      "word": "polisépala",
+      "text": "Vio una flor polisépala."
+    },
+    "exampleSynonym": {
+      "word": "de sépalos separados",
+      "text": "Vio una flor de sépalos separados."
+    }
+  },
+  "secarron": {
+    "definition": "Muy seco, como un terreno o un clima.",
+    "synonyms": [
+      "muy seco"
+    ],
+    "example": {
+      "word": "secarrón",
+      "text": "Era un terreno secarrón."
+    },
+    "exampleSynonym": {
+      "word": "muy seco",
+      "text": "Era un terreno muy seco."
+    }
+  },
+  "bebible": {
+    "definition": "De sabor aceptable y fácil de tomar, como una bebida.",
+    "synonyms": [
+      "fácil de tomar"
+    ],
+    "example": {
+      "word": "bebible",
+      "text": "El zumo era bebible."
+    },
+    "exampleSynonym": {
+      "word": "fácil de tomar",
+      "text": "El zumo era fácil de tomar."
+    }
+  },
+  "momperada": {
+    "definition": "Hecha de tela fina, prensada y brillante, como una lamparilla.",
+    "synonyms": [
+      "de tela fina y brillante"
+    ],
+    "example": {
+      "word": "momperada",
+      "text": "Conservó la lamparilla momperada."
+    },
+    "exampleSynonym": {
+      "word": "de tela fina y brillante",
+      "text": "Conservó la lamparilla de tela fina y brillante."
+    }
+  },
+  "acaudalado": {
+    "definition": "Que tiene mucho dinero o muchos bienes.",
+    "synonyms": [
+      "rico"
+    ],
+    "example": {
+      "word": "acaudalado",
+      "text": "Era un hombre acaudalado."
+    },
+    "exampleSynonym": {
+      "word": "rico",
+      "text": "Era un hombre rico."
+    }
+  },
+  "fehaciente": {
+    "definition": "Que demuestra algo de forma clara y fiable.",
+    "synonyms": [
+      "fiable"
+    ],
+    "example": {
+      "word": "fehaciente",
+      "text": "Presentó una prueba fehaciente."
+    },
+    "exampleSynonym": {
+      "word": "fiable",
+      "text": "Presentó una prueba fiable."
+    }
+  },
+  "arrendador": {
+    "definition": "Persona que alquila una vivienda o un bien a otra.",
+    "synonyms": [
+      "casero"
+    ],
+    "example": {
+      "word": "arrendador",
+      "text": "El arrendador reparó la vivienda."
+    },
+    "exampleSynonym": {
+      "word": "casero",
+      "text": "El casero reparó la vivienda."
+    }
+  },
+  "demandante": {
+    "definition": "Persona que presenta una demanda ante un juez.",
+    "synonyms": [
+      "persona que demanda"
+    ],
+    "example": {
+      "word": "demandante",
+      "text": "La demandante presentó sus documentos."
+    },
+    "exampleSynonym": {
+      "word": "persona que demanda",
+      "text": "La persona que demanda presentó sus documentos."
+    }
+  },
+  "moroso": {
+    "definition": "Que no paga una deuda dentro del plazo acordado.",
+    "synonyms": [
+      "deudor atrasado"
+    ],
+    "example": {
+      "word": "moroso",
+      "text": "El vecino era moroso."
+    },
+    "exampleSynonym": {
+      "word": "deudor atrasado",
+      "text": "El vecino era un deudor atrasado."
+    }
+  },
+  "donante": {
+    "definition": "Persona que entrega algo sin pedir nada a cambio.",
+    "synonyms": [
+      "persona que dona"
+    ],
+    "example": {
+      "word": "donante",
+      "text": "El donante entregó su regalo."
+    },
+    "exampleSynonym": {
+      "word": "persona que dona",
+      "text": "La persona que dona entregó su regalo."
+    }
+  },
+  "menor-de-edad": {
+    "definition": "Persona que todavía no tiene la edad legal adulta.",
+    "synonyms": [
+      "menor"
+    ],
+    "example": {
+      "word": "menor de edad",
+      "text": "El viajero era menor de edad."
+    },
+    "exampleSynonym": {
+      "word": "menor",
+      "text": "El viajero era menor."
+    }
+  },
+  "codeudor": {
+    "definition": "Persona que comparte con otra la obligación de pagar una deuda.",
+    "synonyms": [
+      "persona que comparte la deuda"
+    ],
+    "example": {
+      "word": "codeudor",
+      "text": "El banco avisó al codeudor."
+    },
+    "exampleSynonym": {
+      "word": "persona que comparte la deuda",
+      "text": "El banco avisó a la persona que comparte la deuda."
+    }
+  },
+  "coheredero": {
+    "definition": "Persona que recibe una herencia junto con otras.",
+    "synonyms": [
+      "heredero junto a otros"
+    ],
+    "example": {
+      "word": "coheredero",
+      "text": "Su hermano era coheredero."
+    },
+    "exampleSynonym": {
+      "word": "heredero junto a otros",
+      "text": "Su hermano era heredero junto a otros."
+    }
+  },
+  "persona-de-enlace": {
+    "definition": "Persona que facilita el contacto entre dos grupos.",
+    "synonyms": [
+      "intermediaria"
+    ],
+    "example": {
+      "word": "persona de enlace",
+      "text": "Nombraron a Ana persona de enlace."
+    },
+    "exampleSynonym": {
+      "word": "intermediaria",
+      "text": "Nombraron a Ana intermediaria."
+    }
+  },
+  "mentor": {
+    "definition": "Persona que orienta y aconseja a otra.",
+    "synonyms": [
+      "guía"
+    ],
+    "example": {
+      "word": "mentor",
+      "text": "Su mentor le dio consejos."
+    },
+    "exampleSynonym": {
+      "word": "guía",
+      "text": "Su guía le dio consejos."
+    }
+  },
+  "habitable": {
+    "definition": "Que tiene las condiciones necesarias para vivir allí.",
+    "synonyms": [
+      "apto para vivir"
+    ],
+    "example": {
+      "word": "habitable",
+      "text": "El piso era habitable."
+    },
+    "exampleSynonym": {
+      "word": "apto para vivir",
+      "text": "El piso era apto para vivir."
+    }
+  },
+  "reclamante": {
+    "definition": "Persona que pide una solución o reclama un derecho.",
+    "synonyms": [
+      "persona que reclama"
+    ],
+    "example": {
+      "word": "reclamante",
+      "text": "El reclamante presentó una queja."
+    },
+    "exampleSynonym": {
+      "word": "persona que reclama",
+      "text": "La persona que reclama presentó una queja."
+    }
+  },
+  "bipolar": {
+    "definition": "Que tiene dos polos o extremos.",
+    "synonyms": [
+      "de dos polos"
+    ],
+    "example": {
+      "word": "bipolar",
+      "text": "El imán es bipolar."
+    },
+    "exampleSynonym": {
+      "word": "de dos polos",
+      "text": "El imán es de dos polos."
+    }
+  },
+  "cesante": {
+    "definition": "Persona que ha perdido su empleo. En algunos países, dejó un cargo.",
+    "synonyms": [
+      "desempleado"
+    ],
+    "example": {
+      "word": "cesante",
+      "text": "El trabajador quedó cesante."
+    },
+    "exampleSynonym": {
+      "word": "desempleado",
+      "text": "El trabajador quedó desempleado."
+    }
+  },
+  "comatoso": {
+    "definition": "Que está en coma y no puede despertarse.",
+    "synonyms": [
+      "en coma"
+    ],
+    "example": {
+      "word": "comatoso",
+      "text": "El paciente seguía comatoso."
+    },
+    "exampleSynonym": {
+      "word": "en coma",
+      "text": "El paciente seguía en coma."
+    }
+  },
+  "insolvente": {
+    "definition": "Que no puede pagar sus deudas.",
+    "synonyms": [
+      "incapaz de pagar"
+    ],
+    "example": {
+      "word": "insolvente",
+      "text": "La empresa se declaró insolvente."
+    },
+    "exampleSynonym": {
+      "word": "incapaz de pagar",
+      "text": "La empresa se declaró incapaz de pagar."
+    }
+  },
+  "intestado": {
+    "definition": "Que murió sin dejar un testamento válido.",
+    "synonyms": [
+      "sin testar"
+    ],
+    "example": {
+      "word": "intestado",
+      "text": "El hombre murió intestado."
+    },
+    "exampleSynonym": {
+      "word": "sin testar",
+      "text": "El hombre murió sin testar."
+    }
+  },
+  "jornalero": {
+    "definition": "Persona que cobra por cada día de trabajo.",
+    "synonyms": [
+      "trabajador a jornal"
+    ],
+    "example": {
+      "word": "jornalero",
+      "text": "El jornalero cobró al anochecer."
+    },
+    "exampleSynonym": {
+      "word": "trabajador a jornal",
+      "text": "El trabajador a jornal cobró al anochecer."
+    }
+  },
+  "legatario": {
+    "definition": "Persona que recibe bienes concretos por un testamento.",
+    "synonyms": [
+      "beneficiario de un legado"
+    ],
+    "example": {
+      "word": "legatario",
+      "text": "El legatario recibió el reloj."
+    },
+    "exampleSynonym": {
+      "word": "beneficiario de un legado",
+      "text": "El beneficiario de un legado recibió el reloj."
+    }
+  },
+  "locatario": {
+    "definition": "Persona que paga por usar una vivienda o local alquilado.",
+    "synonyms": [
+      "arrendatario"
+    ],
+    "example": {
+      "word": "locatario",
+      "text": "El locatario pagó la renta."
+    },
+    "exampleSynonym": {
+      "word": "arrendatario",
+      "text": "El arrendatario pagó la renta."
+    }
+  },
+  "maquinista": {
+    "definition": "Persona que maneja máquinas, especialmente trenes.",
+    "synonyms": [
+      "conductor de tren"
+    ],
+    "example": {
+      "word": "maquinista",
+      "text": "El maquinista paró el tren."
+    },
+    "exampleSynonym": {
+      "word": "conductor de tren",
+      "text": "El conductor de tren paró el tren."
+    }
+  },
+  "monoparental": {
+    "definition": "Que tiene un solo padre o una sola madre.",
+    "synonyms": [
+      "de un solo progenitor"
+    ],
+    "example": {
+      "word": "monoparental",
+      "text": "Es una familia monoparental."
+    },
+    "exampleSynonym": {
+      "word": "de un solo progenitor",
+      "text": "Es una familia de un solo progenitor."
+    }
+  },
+  "perinatal": {
+    "definition": "Que ocurre justo antes o después del nacimiento.",
+    "synonyms": [
+      "cercano al nacimiento"
+    ],
+    "example": {
+      "word": "perinatal",
+      "text": "Estudiaron el periodo perinatal."
+    },
+    "exampleSynonym": {
+      "word": "cercano al nacimiento",
+      "text": "Estudiaron el periodo cercano al nacimiento."
+    }
+  },
+  "prejubilado": {
+    "definition": "Persona que se jubila antes de la edad habitual.",
+    "synonyms": [
+      "jubilado anticipado"
+    ],
+    "example": {
+      "word": "prejubilado",
+      "text": "El prejubilado volvió de visita."
+    },
+    "exampleSynonym": {
+      "word": "jubilado anticipado",
+      "text": "El jubilado anticipado volvió de visita."
+    }
+  },
+  "vitalicio": {
+    "definition": "Que dura toda la vida de una persona.",
+    "synonyms": [
+      "de por vida"
+    ],
+    "example": {
+      "word": "vitalicio",
+      "text": "Recibió un cargo vitalicio."
+    },
+    "exampleSynonym": {
+      "word": "de por vida",
+      "text": "Recibió un cargo de por vida."
+    }
+  },
+  "prestatario": {
+    "definition": "Persona que recibe un préstamo y debe devolverlo.",
+    "synonyms": [
+      "receptor del préstamo"
+    ],
+    "example": {
+      "word": "prestatario",
+      "text": "El prestatario firmó el contrato."
+    },
+    "exampleSynonym": {
+      "word": "receptor del préstamo",
+      "text": "El receptor del préstamo firmó el contrato."
+    }
+  },
+  "poderdante": {
+    "definition": "Persona que autoriza a otra a actuar en su nombre.",
+    "synonyms": [
+      "otorgante del poder"
+    ],
+    "example": {
+      "word": "poderdante",
+      "text": "El poderdante firmó el documento."
+    },
+    "exampleSynonym": {
+      "word": "otorgante del poder",
+      "text": "El otorgante del poder firmó el documento."
+    }
+  },
+  "doctorando": {
+    "definition": "Persona que estudia un doctorado y prepara su tesis.",
+    "synonyms": [
+      "estudiante de doctorado"
+    ],
+    "example": {
+      "word": "doctorando",
+      "text": "El doctorando presentó su tesis."
+    },
+    "exampleSynonym": {
+      "word": "estudiante de doctorado",
+      "text": "El estudiante de doctorado presentó su tesis."
+    }
+  },
+  "posoperatorio": {
+    "definition": "Que ocurre después de una operación.",
+    "synonyms": [
+      "posterior a la operación"
+    ],
+    "example": {
+      "word": "posoperatorio",
+      "text": "Fue un control posoperatorio."
+    },
+    "exampleSynonym": {
+      "word": "posterior a la operación",
+      "text": "Fue un control posterior a la operación."
+    }
+  },
+  "heredero": {
+    "definition": "Persona que recibe o puede recibir una herencia.",
+    "synonyms": [
+      "beneficiario de una herencia"
+    ],
+    "example": {
+      "word": "heredero",
+      "text": "El heredero recibió la casa."
+    },
+    "exampleSynonym": {
+      "word": "beneficiario de una herencia",
+      "text": "El beneficiario de una herencia recibió la casa."
+    }
+  },
+  "hermetico": {
+    "definition": "Que está cerrado y no deja pasar aire ni líquidos.",
+    "synonyms": [
+      "sellado"
+    ],
+    "example": {
+      "word": "hermético",
+      "text": "El envase era hermético."
+    },
+    "exampleSynonym": {
+      "word": "sellado",
+      "text": "El envase estaba sellado."
+    }
+  },
+  "innovador": {
+    "definition": "Que introduce ideas, métodos o productos nuevos.",
+    "synonyms": [
+      "novedoso"
+    ],
+    "example": {
+      "word": "innovador",
+      "text": "Presentó un método innovador."
+    },
+    "exampleSynonym": {
+      "word": "novedoso",
+      "text": "Presentó un método novedoso."
+    }
+  },
+  "melancolico": {
+    "definition": "Que siente o expresa una tristeza tranquila.",
+    "synonyms": [
+      "triste"
+    ],
+    "example": {
+      "word": "melancólico",
+      "text": "Tenía un aire melancólico."
+    },
+    "exampleSynonym": {
+      "word": "triste",
+      "text": "Tenía un aire triste."
+    }
+  },
+  "moderado": {
+    "definition": "Que evita los excesos al actuar.",
+    "synonyms": [
+      "comedido"
+    ],
+    "example": {
+      "word": "moderado",
+      "text": "Era moderado en sus gastos."
+    },
+    "exampleSynonym": {
+      "word": "comedido",
+      "text": "Era comedido en sus gastos."
+    }
+  },
+  "subsidiario": {
+    "definition": "Que ayuda cuando falta lo principal.",
+    "synonyms": [
+      "auxiliar"
+    ],
+    "example": {
+      "word": "subsidiario",
+      "text": "Prepararon un plan subsidiario."
+    },
+    "exampleSynonym": {
+      "word": "auxiliar",
+      "text": "Prepararon un plan auxiliar."
+    }
+  },
+  "rentista": {
+    "definition": "Persona que vive de los ingresos de sus bienes o inversiones.",
+    "synonyms": [
+      "persona que vive de rentas"
+    ],
+    "example": {
+      "word": "rentista",
+      "text": "El rentista vivía de sus propiedades."
+    },
+    "exampleSynonym": {
+      "word": "persona que vive de rentas",
+      "text": "La persona que vive de rentas vivía de sus propiedades."
+    }
+  },
+  "apelable": {
+    "definition": "Que se puede pedir a un juez que revise.",
+    "synonyms": [
+      "admitía apelación"
+    ],
+    "example": {
+      "word": "apelable",
+      "text": "La decisión era apelable."
+    },
+    "exampleSynonym": {
+      "word": "admitía apelación",
+      "text": "La decisión admitía apelación."
+    }
+  },
+  "ajerezado": {
+    "definition": "Que sabe o huele de forma parecida al vino de jerez.",
+    "synonyms": [
+      "con sabor a jerez"
+    ],
+    "example": {
+      "word": "ajerezado",
+      "text": "El caldo estaba ajerezado."
+    },
+    "exampleSynonym": {
+      "word": "con sabor a jerez",
+      "text": "El caldo estaba hecho con sabor a jerez."
+    }
+  },
+  "dulzaino": {
+    "definition": "Que resulta demasiado dulce al gusto.",
+    "synonyms": [
+      "empalagoso"
+    ],
+    "example": {
+      "word": "dulzaino",
+      "text": "El postre estaba dulzaino."
+    },
+    "exampleSynonym": {
+      "word": "empalagoso",
+      "text": "El postre estaba empalagoso."
+    }
+  },
+  "fumoso": {
+    "definition": "Que tiene mucho humo o está cubierto de él.",
+    "synonyms": [
+      "cubierto de humo"
+    ],
+    "example": {
+      "word": "fumoso",
+      "text": "El cuarto estaba fumoso."
+    },
+    "exampleSynonym": {
+      "word": "cubierto de humo",
+      "text": "El cuarto estaba cubierto de humo."
+    }
+  },
+  "insipiente": {
+    "definition": "Que tiene poco conocimiento sobre algo.",
+    "synonyms": [
+      "inexperto"
+    ],
+    "example": {
+      "word": "insipiente",
+      "text": "Era insipiente en el oficio."
+    },
+    "exampleSynonym": {
+      "word": "inexperto",
+      "text": "Era inexperto en el oficio."
+    }
+  },
+  "lampino": {
+    "definition": "Que tiene poco o ningún vello en la cara o el cuerpo.",
+    "synonyms": [
+      "sin barba"
+    ],
+    "example": {
+      "word": "lampiño",
+      "text": "Era un joven lampiño."
+    },
+    "exampleSynonym": {
+      "word": "sin barba",
+      "text": "Era un joven sin barba."
+    }
+  },
+  "zangolotear": {
+    "definition": "Moverse sin rumbo ni propósito.",
+    "synonyms": [
+      "vagar"
+    ],
+    "example": {
+      "word": "zangolotear",
+      "text": "Lo vio zangolotear por el pueblo."
+    },
+    "exampleSynonym": {
+      "word": "vagar",
+      "text": "Lo vio vagar por el pueblo."
+    }
+  },
+  "engallado-proud-2341": {
+    "definition": "Que muestra orgullo o superioridad.",
+    "synonyms": [
+      "altivo"
+    ],
+    "example": {
+      "word": "engallado",
+      "text": "Se quedó engallado ante todos."
+    },
+    "exampleSynonym": {
+      "word": "altivo",
+      "text": "Se quedó altivo ante todos."
+    }
+  },
+  "enganador-thing-2342": {
+    "definition": "Que hace creer algo falso.",
+    "synonyms": [
+      "engañoso"
+    ],
+    "example": {
+      "word": "engañador",
+      "text": "Era un aspecto engañador."
+    },
+    "exampleSynonym": {
+      "word": "engañoso",
+      "text": "Era un aspecto engañoso."
+    }
+  },
+  "perspicuo-2": {
+    "definition": "Que se explica con claridad.",
+    "synonyms": [
+      "claro al explicar"
+    ],
+    "example": {
+      "word": "perspicuo",
+      "text": "El maestro era perspicuo."
+    },
+    "exampleSynonym": {
+      "word": "claro al explicar",
+      "text": "El maestro era claro al explicar."
+    }
+  },
+  "quebradizo-2": {
+    "definition": "Que tiene poca fuerza o mala salud.",
+    "synonyms": [
+      "débil"
+    ],
+    "example": {
+      "word": "quebradizo",
+      "text": "Se sentía quebradizo tras la enfermedad."
+    },
+    "exampleSynonym": {
+      "word": "débil",
+      "text": "Se sentía débil tras la enfermedad."
+    }
+  },
+  "mocho-2": {
+    "definition": "Que lleva el pelo muy corto.",
+    "synonyms": [
+      "rapado"
+    ],
+    "example": {
+      "word": "mocho",
+      "text": "El muchacho estaba mocho."
+    },
+    "exampleSynonym": {
+      "word": "rapado",
+      "text": "El muchacho estaba rapado."
+    }
+  },
+  "mollar-3": {
+    "definition": "Que cree con facilidad lo que le dicen.",
+    "synonyms": [
+      "crédulo"
+    ],
+    "example": {
+      "word": "mollar",
+      "text": "Era un hombre mollar."
+    },
+    "exampleSynonym": {
+      "word": "crédulo",
+      "text": "Era un hombre crédulo."
+    }
+  },
+  "monarquico-2": {
+    "definition": "Que apoya la monarquía.",
+    "synonyms": [
+      "monarquista"
+    ],
+    "example": {
+      "word": "monárquico",
+      "text": "Era un vecino monárquico."
+    },
+    "exampleSynonym": {
+      "word": "monarquista",
+      "text": "Era un vecino monarquista."
+    }
+  },
+  "moruno-2": {
+    "definition": "Preparado al estilo del norte de África.",
+    "synonyms": [
+      "al estilo norteafricano"
+    ],
+    "example": {
+      "word": "moruno",
+      "text": "Sirvieron un plato moruno."
+    },
+    "exampleSynonym": {
+      "word": "al estilo norteafricano",
+      "text": "Sirvieron un plato al estilo norteafricano."
+    }
+  },
+  "mustiar-2": {
+    "definition": "Perder una planta su frescura y fuerza.",
+    "synonyms": [
+      "marchitarse"
+    ],
+    "example": {
+      "word": "mustiar",
+      "text": "Las hojas empezaron a mustiarse."
+    },
+    "exampleSynonym": {
+      "word": "marchitarse",
+      "text": "Las hojas empezaron a marchitarse."
+    }
+  },
+  "mustio-2": {
+    "definition": "Que ha perdido frescura, como una flor.",
+    "synonyms": [
+      "marchita"
+    ],
+    "example": {
+      "word": "mustia",
+      "text": "La flor estaba mustia."
+    },
+    "exampleSynonym": {
+      "word": "marchita",
+      "text": "La flor estaba marchita."
+    }
+  },
+  "naif-4": {
+    "definition": "Que muestra ingenuidad o inocencia.",
+    "synonyms": [
+      "ingenua"
+    ],
+    "example": {
+      "word": "naíf",
+      "text": "Tenía una mirada naíf."
+    },
+    "exampleSynonym": {
+      "word": "ingenua",
+      "text": "Tenía una mirada ingenua."
+    }
+  },
+  "naufragar-persona": {
+    "definition": "Sufrir el hundimiento del barco en que se viaja.",
+    "synonyms": [
+      "sufrir un naufragio"
+    ],
+    "example": {
+      "word": "naufragar",
+      "text": "Los viajeros pudieron naufragar cerca de la costa."
+    },
+    "exampleSynonym": {
+      "word": "sufrir un naufragio",
+      "text": "Los viajeros pudieron sufrir un naufragio cerca de la costa."
+    }
+  },
+  "parir-3": {
+    "definition": "Producir una cosa otra.",
+    "synonyms": [
+      "generó"
+    ],
+    "example": {
+      "word": "parió",
+      "text": "La idea parió nuevas dudas."
+    },
+    "exampleSynonym": {
+      "word": "generó",
+      "text": "La idea generó nuevas dudas."
+    }
+  },
+  "pastoso-2": {
+    "definition": "Que suena agradable y sin tonos metálicos, como una voz.",
+    "synonyms": [
+      "melodioso"
+    ],
+    "example": {
+      "word": "pastoso",
+      "text": "Tenía un tono pastoso."
+    },
+    "exampleSynonym": {
+      "word": "melodioso",
+      "text": "Tenía un tono melodioso."
+    }
+  },
+  "pastrana-2": {
+    "definition": "Que está hecha con poco cuidado.",
+    "synonyms": [
+      "tosca"
+    ],
+    "example": {
+      "word": "pastrana",
+      "text": "Era una obra pastrana."
+    },
+    "exampleSynonym": {
+      "word": "tosca",
+      "text": "Era una obra tosca."
+    }
+  },
+  "peliagudo-3": {
+    "definition": "Que es astuto o difícil de engañar.",
+    "synonyms": [
+      "astuto"
+    ],
+    "example": {
+      "word": "peliagudo",
+      "text": "Era un hombre peliagudo."
+    },
+    "exampleSynonym": {
+      "word": "astuto",
+      "text": "Era un hombre astuto."
+    }
+  },
+  "pendiente-5": {
+    "definition": "Que baja de altura, como un terreno.",
+    "synonyms": [
+      "inclinado"
+    ],
+    "example": {
+      "word": "pendiente",
+      "text": "Era un terreno pendiente."
+    },
+    "exampleSynonym": {
+      "word": "inclinado",
+      "text": "Era un terreno inclinado."
+    }
+  },
+  "penetrante-3": {
+    "definition": "Que suena agudo y fuerte.",
+    "synonyms": [
+      "agudo"
+    ],
+    "example": {
+      "word": "penetrante",
+      "text": "Se oyó un sonido penetrante."
+    },
+    "exampleSynonym": {
+      "word": "agudo",
+      "text": "Se oyó un sonido agudo."
+    }
+  },
+  "raido-2": {
+    "definition": "Que lleva ropa muy gastada.",
+    "synonyms": [
+      "desaliñado"
+    ],
+    "example": {
+      "word": "raído",
+      "text": "Parecía un hombre raído."
+    },
+    "exampleSynonym": {
+      "word": "desaliñado",
+      "text": "Parecía un hombre desaliñado."
+    }
+  },
+  "raso-5": {
+    "definition": "Que no tiene un título o cargo que lo distinga.",
+    "synonyms": [
+      "sin rango"
+    ],
+    "example": {
+      "word": "raso",
+      "text": "Era un miembro raso."
+    },
+    "exampleSynonym": {
+      "word": "sin rango",
+      "text": "Era un miembro sin rango."
+    }
+  },
+  "reglar-4": {
+    "definition": "Moderarse o contenerse.",
+    "synonyms": [
+      "moderar"
+    ],
+    "example": {
+      "word": "reglar",
+      "text": "Debía reglar sus gastos."
+    },
+    "exampleSynonym": {
+      "word": "moderar",
+      "text": "Debía moderar sus gastos."
+    }
+  },
+  "sagaz-2": {
+    "definition": "Que parece anticipar lo que va a ocurrir.",
+    "synonyms": [
+      "que presiente algo"
+    ],
+    "example": {
+      "word": "sagaz",
+      "text": "Era un animal sagaz."
+    },
+    "exampleSynonym": {
+      "word": "que presiente algo",
+      "text": "Era un animal que presiente algo."
+    }
+  },
+  "cateto-2": {
+    "definition": "Que tiene modales considerados rústicos. Puede ser despectivo.",
+    "synonyms": [
+      "rústico"
+    ],
+    "example": {
+      "word": "cateto",
+      "text": "Lo llamó cateto."
+    },
+    "exampleSynonym": {
+      "word": "rústico",
+      "text": "Lo llamó rústico."
+    }
+  },
+  "revenir-thing-expelling-its-moisture": {
+    "definition": "Soltar la humedad que contiene.",
+    "synonyms": [
+      "rezumar"
+    ],
+    "example": {
+      "word": "revenir",
+      "text": "La pared empezó a revenir."
+    },
+    "exampleSynonym": {
+      "word": "rezumar",
+      "text": "La pared empezó a rezumar."
+    }
+  },
+  "reverberar-sound-echo": {
+    "definition": "Rebotar un sonido y prolongarse en un lugar.",
+    "synonyms": [
+      "repetirse"
+    ],
+    "example": {
+      "word": "reverberar",
+      "text": "El sonido empezó a reverberar."
+    },
+    "exampleSynonym": {
+      "word": "repetirse",
+      "text": "El sonido empezó a repetirse."
+    }
+  },
+  "transparentar-reveal-hidden-feeling": {
+    "definition": "Dejar ver algo que se intenta ocultar.",
+    "synonyms": [
+      "dejar notar"
+    ],
+    "example": {
+      "word": "transparentaban",
+      "text": "Sus palabras transparentaban su tristeza."
+    },
+    "exampleSynonym": {
+      "word": "dejar notar",
+      "text": "Sus palabras podían dejar notar su tristeza."
+    }
+  },
+  "retratar-resemble-something": {
+    "definition": "Parecerse mucho una cosa a otra.",
+    "synonyms": [
+      "parece"
+    ],
+    "example": {
+      "word": "retrata",
+      "text": "El dibujo retrata la casa."
+    },
+    "exampleSynonym": {
+      "word": "parece",
+      "text": "El dibujo se parece a la casa."
+    }
+  },
+  "zangolotear-loose-object": {
+    "definition": "Moverse porque algo está flojo o mal colocado.",
+    "synonyms": [
+      "bambolearse"
+    ],
+    "example": {
+      "word": "zangolotear",
+      "text": "La tapa empezó a zangolotear."
+    },
+    "exampleSynonym": {
+      "word": "bambolearse",
+      "text": "La tapa empezó a bambolearse."
+    }
+  },
+  "colado-secret-intruder": {
+    "definition": "Que ha entrado sin permiso o a escondidas.",
+    "synonyms": [
+      "intruso"
+    ],
+    "example": {
+      "word": "colado",
+      "text": "Era un invitado colado."
+    },
+    "exampleSynonym": {
+      "word": "intruso",
+      "text": "Era un invitado intruso."
+    }
+  },
+  "tajante-brusco-y-poco-delicado": {
+    "definition": "Que habla de forma brusca y poco delicada.",
+    "synonyms": [
+      "brusco"
+    ],
+    "example": {
+      "word": "tajante",
+      "text": "Su comentario fue tajante."
+    },
+    "exampleSynonym": {
+      "word": "brusco",
+      "text": "Su comentario fue brusco."
+    }
+  },
+  "chillon-shrill-sound-1391": {
+    "definition": "Que suena muy agudo y resulta desagradable.",
+    "synonyms": [
+      "estridente"
+    ],
+    "example": {
+      "word": "chillón",
+      "text": "Tenía un sonido chillón."
+    },
+    "exampleSynonym": {
+      "word": "estridente",
+      "text": "Tenía un sonido estridente."
+    }
+  },
+  "desmorecerse-breathing-disturbed-by-laughter-or-crying-1405": {
+    "definition": "Respirar con dificultad por reír o llorar mucho.",
+    "synonyms": [
+      "quedarse sin aliento"
+    ],
+    "example": {
+      "word": "desmorecía",
+      "text": "Se desmorecía de risa."
+    },
+    "exampleSynonym": {
+      "word": "quedarse sin aliento",
+      "text": "Podía quedarse sin aliento de risa."
+    }
+  },
+  "vidrioso-1487-2": {
+    "definition": "Que se ofende o irrita con facilidad.",
+    "synonyms": [
+      "susceptible"
+    ],
+    "example": {
+      "word": "vidrioso",
+      "text": "Estaba muy vidrioso aquel día."
+    },
+    "exampleSynonym": {
+      "word": "susceptible",
+      "text": "Estaba muy susceptible aquel día."
+    }
+  },
+  "agarrar-planta-echar-raices": {
+    "definition": "Echar raíces y empezar a crecer, como una planta.",
+    "synonyms": [
+      "arraigar"
+    ],
+    "example": {
+      "word": "agarrar",
+      "text": "El esqueje empezó a agarrar."
+    },
+    "exampleSynonym": {
+      "word": "arraigar",
+      "text": "El esqueje empezó a arraigar."
+    }
+  },
+  "colonial-producto-importado": {
+    "definition": "Traído de América o Asia a Europa, como un alimento.",
+    "synonyms": [
+      "importado"
+    ],
+    "example": {
+      "word": "colonial",
+      "text": "Vendían un producto colonial."
+    },
+    "exampleSynonym": {
+      "word": "importado",
+      "text": "Vendían un producto importado."
+    }
+  },
+  "soplador-persona-aviva": {
+    "definition": "Que provoca o aviva algo.",
+    "synonyms": [
+      "provocador"
+    ],
+    "example": {
+      "word": "soplador",
+      "text": "Era un soplador de disputas."
+    },
+    "exampleSynonym": {
+      "word": "provocador",
+      "text": "Era un provocador de disputas."
+    }
+  },
+  "secarron-aspero-sin-gracia": {
+    "definition": "Que resulta áspero o tiene poca gracia.",
+    "synonyms": [
+      "áspero"
+    ],
+    "example": {
+      "word": "secarrón",
+      "text": "Tenía un trato secarrón."
+    },
+    "exampleSynonym": {
+      "word": "áspero",
+      "text": "Tenía un trato áspero."
+    }
+  },
+  "callejero-que-gusta-de-callejear": {
+    "definition": "Que disfruta de andar por las calles.",
+    "synonyms": [
+      "paseante"
+    ],
+    "example": {
+      "word": "callejero",
+      "text": "Era un vecino callejero."
+    },
+    "exampleSynonym": {
+      "word": "paseante",
+      "text": "Era un vecino paseante."
+    }
+  },
+  "trasnochado-alimento-echado-a-perder": {
+    "definition": "Que se ha alterado después de pasar una noche.",
+    "synonyms": [
+      "pasado"
+    ],
+    "example": {
+      "word": "trasnochado",
+      "text": "El alimento estaba trasnochado."
+    },
+    "exampleSynonym": {
+      "word": "pasado",
+      "text": "El alimento estaba pasado."
+    }
+  },
+  "arrastrado-servil": {
+    "definition": "Que se humilla para agradar a otros.",
+    "synonyms": [
+      "servil"
+    ],
+    "example": {
+      "word": "arrastrado",
+      "text": "Se mostró arrastrado ante su jefe."
+    },
+    "exampleSynonym": {
+      "word": "servil",
+      "text": "Se mostró servil ante su jefe."
+    }
+  },
+  "anoso": {
+    "definition": "Que tiene muchos años.",
+    "synonyms": [
+      "antiguo"
+    ],
+    "example": {
+      "word": "añoso",
+      "text": "Era un árbol añoso."
+    },
+    "exampleSynonym": {
+      "word": "antiguo",
+      "text": "Era un árbol antiguo."
+    }
+  },
+  "caldoso": {
+    "definition": "Que tiene mucho caldo.",
+    "synonyms": [
+      "con mucho caldo"
+    ],
+    "example": {
+      "word": "caldoso",
+      "text": "Comió un arroz caldoso."
+    },
+    "exampleSynonym": {
+      "word": "con mucho caldo",
+      "text": "Comió un arroz con mucho caldo."
+    }
+  },
+  "holgado": {
+    "definition": "Que tiene poco o ningún trabajo pendiente.",
+    "synonyms": [
+      "sin trabajo pendiente"
+    ],
+    "example": {
+      "word": "holgado",
+      "text": "Estaba holgado de trabajo."
+    },
+    "exampleSynonym": {
+      "word": "sin trabajo pendiente",
+      "text": "Estaba sin trabajo pendiente."
+    }
+  },
+  "inembargable": {
+    "definition": "Que la ley protege para que no se pueda embargar.",
+    "synonyms": [
+      "protegido frente al embargo"
+    ],
+    "example": {
+      "word": "inembargable",
+      "text": "El bien era inembargable."
+    },
+    "exampleSynonym": {
+      "word": "protegido frente al embargo",
+      "text": "El bien estaba protegido frente al embargo."
+    }
+  }
+}
