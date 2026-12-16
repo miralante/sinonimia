@@ -1,0 +1,27 @@
+// Check batch inputs before the expensive dictionary build.
+const fs=require('fs'),vm=require('vm');
+const group=Number(process.argv[2]),lang=process.argv[3]||'es';
+if(!Number.isInteger(group)||!['es','en'].includes(lang))throw Error('Usage: group language');
+const log=JSON.parse(fs.readFileSync('scripts/content/easy-read-progress.json','utf8'));
+const seen=new Set(log.batches.filter(b=>b.language===lang).flatMap(b=>b.ids)),index=new Map();
+for(const f of fs.readdirSync('js').filter(x=>x.startsWith('dict.'+lang+'.idx.')&&x.endsWith('.js'))) {
+  vm.runInNewContext(fs.readFileSync('js/'+f,'utf8'),{SinonimiaDictionary:{defineIndex:(l,s,rows)=>rows.forEach(r=>index.set(r[0],r))}});
+}
+let errors=[];
+for(const n of [group*2-1,group*2]) {
+  const file='scripts/content/easy-read-batch-'+String(n).padStart(3,'0')+'.txt';
+  const lines=fs.readFileSync(file,'utf8').trim().split(/\r?\n/);
+  if(lines.length!==50)errors.push(file+': '+lines.length+' entries');
+  for(const line of lines) {
+    const [id,definition,synonym,example,other,...extra]=line.split('|');
+    const r=index.get(id);
+    if(!r||seen.has(id)||!definition||!synonym||!example||!other||extra.length)errors.push(id+': invalid or repeated');
+    else {
+      for(const text of [definition,example,other]) for(const sentence of text.split(/[.!?]+/)) {
+        if((sentence.match(/[\p{L}\p{N}]+/gu)||[]).length>12)errors.push(id+': sentence too long');
+      }
+    }
+    seen.add(id);
+  }
+}
+if(errors.length){console.error(errors.join('\n'));process.exitCode=1;}else console.log('100 batch entries checked');

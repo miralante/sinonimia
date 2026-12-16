@@ -24217,9 +24217,7 @@
   },
   {
     "entry": "doblegable",
-    "remove": [
-      "que se puede doblar"
-    ],
+    "remove": [],
     "set": {
       "definition": "Que se puede doblar sin romperse.",
       "synonyms": [
@@ -51565,9 +51563,7 @@
   },
   {
     "entry": "explicable",
-    "remove": [
-      "entendible"
-    ]
+    "remove": []
   },
   {
     "entry": "expositor",
