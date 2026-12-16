@@ -270033,9 +270033,7 @@
   },
   {
     "entry": "grounding",
-    "remove": [
-      "ground wire"
-    ],
+    "remove": [],
     "set": {
       "definition": "The act of connecting electrical equipment or a conductor to the earth for safety.",
       "synonyms": [

@@ -1,0 +1,1402 @@
+{
+  "debt-consolidation": {
+    "definition": "Combining debts into one loan or repayment plan.",
+    "synonyms": [
+      "consolidating debts"
+    ],
+    "example": {
+      "word": "debt consolidation",
+      "text": "They discussed debt consolidation."
+    },
+    "exampleSynonym": {
+      "word": "consolidating debts",
+      "text": "They discussed consolidating debts."
+    }
+  },
+  "division-of-an-inheritance": {
+    "definition": "Sharing an inheritance among those entitled to it.",
+    "synonyms": [
+      "sharing an inheritance"
+    ],
+    "example": {
+      "word": "division of an inheritance",
+      "text": "The lawyer helped with division of an inheritance."
+    },
+    "exampleSynonym": {
+      "word": "sharing an inheritance",
+      "text": "The lawyer helped with sharing an inheritance."
+    }
+  },
+  "withdrawal": {
+    "definition": "Moving away, removing something, or taking it back.",
+    "synonyms": [
+      "removal"
+    ],
+    "example": {
+      "word": "withdrawal",
+      "text": "The withdrawal of funds took days."
+    },
+    "exampleSynonym": {
+      "word": "removal",
+      "text": "The removal of funds took days."
+    }
+  },
+  "disposition-of-assets": {
+    "definition": "Selling, giving away, or managing property.",
+    "synonyms": [
+      "transfer of property"
+    ],
+    "example": {
+      "word": "disposition of assets",
+      "text": "They discussed disposition of assets."
+    },
+    "exampleSynonym": {
+      "word": "transfer of property",
+      "text": "They discussed transfer of property."
+    }
+  },
+  "accession": {
+    "definition": "Gaining a position, title, or right.",
+    "synonyms": [
+      "acquisition"
+    ],
+    "example": {
+      "word": "accession",
+      "text": "The accession to the title was announced."
+    },
+    "exampleSynonym": {
+      "word": "acquisition",
+      "text": "The acquisition of the title was announced."
+    }
+  },
+  "division-of-marital-assets": {
+    "definition": "Sharing property when spouses separate or divorce.",
+    "synonyms": [
+      "division of marital property"
+    ],
+    "example": {
+      "word": "division of marital assets",
+      "text": "They discussed division of marital assets."
+    },
+    "exampleSynonym": {
+      "word": "division of marital property",
+      "text": "They discussed division of marital property."
+    }
+  },
+  "adulteration": {
+    "definition": "Lowering a product's quality by adding another substance.",
+    "synonyms": [
+      "dilution"
+    ],
+    "example": {
+      "word": "adulteration",
+      "text": "The test detected adulteration of the oil."
+    },
+    "exampleSynonym": {
+      "word": "dilution",
+      "text": "The test detected dilution of the oil."
+    }
+  },
+  "breakage": {
+    "definition": "Breaking something or damage from broken items.",
+    "synonyms": [
+      "damage"
+    ],
+    "example": {
+      "word": "breakage",
+      "text": "The box showed signs of breakage."
+    },
+    "exampleSynonym": {
+      "word": "damage",
+      "text": "The box showed signs of damage."
+    }
+  },
+  "infidelity": {
+    "definition": "Being unfaithful to a partner. It can also mean lack of religious faith.",
+    "synonyms": [
+      "unfaithfulness"
+    ],
+    "example": {
+      "word": "infidelity",
+      "text": "They discussed infidelity in the novel."
+    },
+    "exampleSynonym": {
+      "word": "unfaithfulness",
+      "text": "They discussed unfaithfulness in the novel."
+    }
+  },
+  "bruteness": {
+    "definition": "Being rough, cruel, or savage.",
+    "synonyms": [
+      "cruelty"
+    ],
+    "example": {
+      "word": "bruteness",
+      "text": "The story reveals his bruteness."
+    },
+    "exampleSynonym": {
+      "word": "cruelty",
+      "text": "The story reveals his cruelty."
+    }
+  },
+  "abasement": {
+    "definition": "Lowering someone's dignity or status.",
+    "synonyms": [
+      "humiliation"
+    ],
+    "example": {
+      "word": "abasement",
+      "text": "The character resisted abasement."
+    },
+    "exampleSynonym": {
+      "word": "humiliation",
+      "text": "The character resisted humiliation."
+    }
+  },
+  "appeasement": {
+    "definition": "Calming someone by giving them what they want.",
+    "synonyms": [
+      "conciliation"
+    ],
+    "example": {
+      "word": "appeasement",
+      "text": "The leaders discussed appeasement."
+    },
+    "exampleSynonym": {
+      "word": "conciliation",
+      "text": "The leaders discussed conciliation."
+    }
+  },
+  "tightening": {
+    "definition": "Making a muscle tense or stiff.",
+    "synonyms": [
+      "tensing"
+    ],
+    "example": {
+      "word": "tightening",
+      "text": "She noticed the tightening of her shoulders."
+    },
+    "exampleSynonym": {
+      "word": "tensing",
+      "text": "She noticed the tensing of her shoulders."
+    }
+  },
+  "taming": {
+    "definition": "Helping an animal get used to living near people.",
+    "synonyms": [
+      "domestication"
+    ],
+    "example": {
+      "word": "taming",
+      "text": "They studied the taming of horses."
+    },
+    "exampleSynonym": {
+      "word": "domestication",
+      "text": "They studied the domestication of horses."
+    }
+  },
+  "scarring": {
+    "definition": "Leaving a permanent mark on skin.",
+    "synonyms": [
+      "scar formation"
+    ],
+    "example": {
+      "word": "scarring",
+      "text": "The doctor noted some scarring."
+    },
+    "exampleSynonym": {
+      "word": "scar formation",
+      "text": "The doctor noted some scar formation."
+    }
+  },
+  "deterrence": {
+    "definition": "Discouraging an action by showing its likely costs.",
+    "synonyms": [
+      "discouragement"
+    ],
+    "example": {
+      "word": "deterrence",
+      "text": "The policy focused on deterrence."
+    },
+    "exampleSynonym": {
+      "word": "discouragement",
+      "text": "The policy focused on discouragement."
+    }
+  },
+  "sawing": {
+    "definition": "Cutting material with a saw.",
+    "synonyms": [
+      "cutting with a saw"
+    ],
+    "example": {
+      "word": "sawing",
+      "text": "The sawing took an hour."
+    },
+    "exampleSynonym": {
+      "word": "cutting with a saw",
+      "text": "The cutting with a saw took an hour."
+    }
+  },
+  "dusting": {
+    "definition": "Removing dust from a surface.",
+    "synonyms": [
+      "dust removal"
+    ],
+    "example": {
+      "word": "dusting",
+      "text": "The dusting took ten minutes."
+    },
+    "exampleSynonym": {
+      "word": "dust removal",
+      "text": "The dust removal took ten minutes."
+    }
+  },
+  "deployment": {
+    "definition": "Putting people or resources where they will be used.",
+    "synonyms": [
+      "placement"
+    ],
+    "example": {
+      "word": "deployment",
+      "text": "The deployment of staff took time."
+    },
+    "exampleSynonym": {
+      "word": "placement",
+      "text": "The placement of staff took time."
+    }
+  },
+  "stringing": {
+    "definition": "Putting strings on a musical instrument.",
+    "synonyms": [
+      "restringing"
+    ],
+    "example": {
+      "word": "stringing",
+      "text": "The stringing of the guitar took time."
+    },
+    "exampleSynonym": {
+      "word": "restringing",
+      "text": "The restringing of the guitar took time."
+    }
+  },
+  "assembly": {
+    "definition": "Joining separate parts to make a whole.",
+    "synonyms": [
+      "Putting together"
+    ],
+    "example": {
+      "word": "assembly",
+      "text": "The assembly of the shelf was easy."
+    },
+    "exampleSynonym": {
+      "word": "Putting together",
+      "text": "Putting together the shelf was easy."
+    }
+  },
+  "broaching": {
+    "definition": "Bringing up a subject for discussion.",
+    "synonyms": [
+      "bringing up"
+    ],
+    "example": {
+      "word": "broaching",
+      "text": "She hesitated before broaching the subject."
+    },
+    "exampleSynonym": {
+      "word": "bringing up",
+      "text": "She hesitated before bringing up the subject."
+    }
+  },
+  "intermixing": {
+    "definition": "Mixing two or more things together.",
+    "synonyms": [
+      "blending"
+    ],
+    "example": {
+      "word": "intermixing",
+      "text": "The intermixing of colours was clear."
+    },
+    "exampleSynonym": {
+      "word": "blending",
+      "text": "The blending of colours was clear."
+    }
+  },
+  "gleaning": {
+    "definition": "Gathering crops left after harvest.",
+    "synonyms": [
+      "Gathering leftover crops"
+    ],
+    "example": {
+      "word": "gleaning",
+      "text": "The gleaning began after harvest."
+    },
+    "exampleSynonym": {
+      "word": "Gathering leftover crops",
+      "text": "Gathering leftover crops began after harvest."
+    }
+  },
+  "felting": {
+    "definition": "Matting wool fibres together to make felt.",
+    "synonyms": [
+      "wool matting"
+    ],
+    "example": {
+      "word": "felting",
+      "text": "The workshop included felting."
+    },
+    "exampleSynonym": {
+      "word": "wool matting",
+      "text": "The workshop included wool matting."
+    }
+  },
+  "ruthlessness": {
+    "definition": "Showing no pity or kindness.",
+    "synonyms": [
+      "cruelty"
+    ],
+    "example": {
+      "word": "ruthlessness",
+      "text": "The story shows his ruthlessness."
+    },
+    "exampleSynonym": {
+      "word": "cruelty",
+      "text": "The story shows his cruelty."
+    }
+  },
+  "soundproofing": {
+    "definition": "Reducing sound entering or leaving a room.",
+    "synonyms": [
+      "noise insulation"
+    ],
+    "example": {
+      "word": "soundproofing",
+      "text": "The room needed soundproofing."
+    },
+    "exampleSynonym": {
+      "word": "noise insulation",
+      "text": "The room needed noise insulation."
+    }
+  },
+  "invincibility": {
+    "definition": "Being impossible to defeat or overcome.",
+    "synonyms": [
+      "unbeatability"
+    ],
+    "example": {
+      "word": "invincibility",
+      "text": "The team believed in its invincibility."
+    },
+    "exampleSynonym": {
+      "word": "unbeatability",
+      "text": "The team believed in its unbeatability."
+    }
+  },
+  "mounting": {
+    "definition": "Getting onto a horse to ride it.",
+    "synonyms": [
+      "Getting onto a horse"
+    ],
+    "example": {
+      "word": "Mounting",
+      "text": "Mounting took her a moment."
+    },
+    "exampleSynonym": {
+      "word": "Getting onto a horse",
+      "text": "Getting onto a horse took her a moment."
+    }
+  },
+  "discouragement": {
+    "definition": "Trying to persuade someone not to act.",
+    "synonyms": [
+      "dissuasion"
+    ],
+    "example": {
+      "word": "discouragement",
+      "text": "His discouragement changed her plans."
+    },
+    "exampleSynonym": {
+      "word": "dissuasion",
+      "text": "His dissuasion changed her plans."
+    }
+  },
+  "stenography": {
+    "definition": "Writing quickly using short forms of words.",
+    "synonyms": [
+      "shorthand"
+    ],
+    "example": {
+      "word": "stenography",
+      "text": "She learned stenography at school."
+    },
+    "exampleSynonym": {
+      "word": "shorthand",
+      "text": "She learned shorthand at school."
+    }
+  },
+  "grandiloquy": {
+    "definition": "Speaking with fancy, impressive words.",
+    "synonyms": [
+      "pompous speech"
+    ],
+    "example": {
+      "word": "grandiloquy",
+      "text": "His grandiloquy amused the audience."
+    },
+    "exampleSynonym": {
+      "word": "pompous speech",
+      "text": "His pompous speech amused the audience."
+    }
+  },
+  "batting": {
+    "definition": "Hitting a ball with a bat in a sport.",
+    "synonyms": [
+      "hitting"
+    ],
+    "example": {
+      "word": "batting",
+      "text": "The coach watched her batting."
+    },
+    "exampleSynonym": {
+      "word": "hitting",
+      "text": "The coach watched her hitting."
+    }
+  },
+  "payment": {
+    "definition": "Paying, or money paid for goods, services, or debt.",
+    "synonyms": [
+      "amount paid"
+    ],
+    "example": {
+      "word": "payment",
+      "text": "The payment appeared on the bill."
+    },
+    "exampleSynonym": {
+      "word": "amount paid",
+      "text": "The amount paid appeared on the bill."
+    }
+  },
+  "ideography": {
+    "definition": "Writing with symbols that represent ideas.",
+    "synonyms": [
+      "symbol writing"
+    ],
+    "example": {
+      "word": "ideography",
+      "text": "They studied ideography in class."
+    },
+    "exampleSynonym": {
+      "word": "symbol writing",
+      "text": "They studied symbol writing in class."
+    }
+  },
+  "wooliness": {
+    "definition": "Looking or feeling like wool.",
+    "synonyms": [
+      "woolly texture"
+    ],
+    "example": {
+      "word": "wooliness",
+      "text": "The wooliness of the coat surprised her."
+    },
+    "exampleSynonym": {
+      "word": "woolly texture",
+      "text": "The woolly texture of the coat surprised her."
+    }
+  },
+  "wickedness": {
+    "definition": "Being morally very bad or wrong.",
+    "synonyms": [
+      "immorality"
+    ],
+    "example": {
+      "word": "wickedness",
+      "text": "The story explores wickedness."
+    },
+    "exampleSynonym": {
+      "word": "immorality",
+      "text": "The story explores immorality."
+    }
+  },
+  "nomadism": {
+    "definition": "Living by moving from place to place.",
+    "synonyms": [
+      "nomadic living"
+    ],
+    "example": {
+      "word": "nomadism",
+      "text": "They studied nomadism in the region."
+    },
+    "exampleSynonym": {
+      "word": "nomadic living",
+      "text": "They studied nomadic living in the region."
+    }
+  },
+  "sedentary-lifestyle": {
+    "definition": "Living with very little physical activity.",
+    "synonyms": [
+      "inactive lifestyle"
+    ],
+    "example": {
+      "word": "sedentary lifestyle",
+      "text": "He wanted to change his sedentary lifestyle."
+    },
+    "exampleSynonym": {
+      "word": "inactive lifestyle",
+      "text": "He wanted to change his inactive lifestyle."
+    }
+  },
+  "flatness": {
+    "definition": "Being level without curves or bumps.",
+    "synonyms": [
+      "evenness"
+    ],
+    "example": {
+      "word": "flatness",
+      "text": "They checked the flatness of the surface."
+    },
+    "exampleSynonym": {
+      "word": "evenness",
+      "text": "They checked the evenness of the surface."
+    }
+  },
+  "verifiability": {
+    "definition": "Being possible to check and show as true.",
+    "synonyms": [
+      "ability to be checked"
+    ],
+    "example": {
+      "word": "verifiability",
+      "text": "They tested the verifiability of the claim."
+    },
+    "exampleSynonym": {
+      "word": "ability to be checked",
+      "text": "They tested the claim's ability to be checked."
+    }
+  },
+  "eclecticism": {
+    "definition": "Choosing ideas or styles from different sources.",
+    "synonyms": [
+      "selective method"
+    ],
+    "example": {
+      "word": "eclecticism",
+      "text": "The essay discusses eclecticism."
+    },
+    "exampleSynonym": {
+      "word": "selective method",
+      "text": "The essay discusses a selective method."
+    }
+  },
+  "trichotomy": {
+    "definition": "Dividing something into three parts or groups.",
+    "synonyms": [
+      "three-way classification"
+    ],
+    "example": {
+      "word": "trichotomy",
+      "text": "The lesson explained trichotomy."
+    },
+    "exampleSynonym": {
+      "word": "three-way classification",
+      "text": "The lesson explained three-way classification."
+    }
+  },
+  "school-expulsion-2": {
+    "definition": "Removing a student from school permanently as punishment.",
+    "synonyms": [
+      "permanent exclusion"
+    ],
+    "example": {
+      "word": "school expulsion",
+      "text": "The school considered school expulsion."
+    },
+    "exampleSynonym": {
+      "word": "permanent exclusion",
+      "text": "The school considered permanent exclusion."
+    }
+  },
+  "burning-5": {
+    "definition": "Using fire to destroy or change something.",
+    "synonyms": [
+      "combustion"
+    ],
+    "example": {
+      "word": "burning",
+      "text": "The burning changed the material."
+    },
+    "exampleSynonym": {
+      "word": "combustion",
+      "text": "The combustion changed the material."
+    }
+  },
+  "spelling-3": {
+    "definition": "Writing or naming the letters of a word.",
+    "synonyms": [
+      "orthography"
+    ],
+    "example": {
+      "word": "spelling",
+      "text": "Her spelling improved with practice."
+    },
+    "exampleSynonym": {
+      "word": "orthography",
+      "text": "Her orthography improved with practice."
+    }
+  },
+  "disconnection-2": {
+    "definition": "Stopping a service or breaking a connection.",
+    "synonyms": [
+      "interruption"
+    ],
+    "example": {
+      "word": "disconnection",
+      "text": "The disconnection lasted an hour."
+    },
+    "exampleSynonym": {
+      "word": "interruption",
+      "text": "The interruption lasted an hour."
+    }
+  },
+  "dispatch-3": {
+    "definition": "Sending a person or item somewhere.",
+    "synonyms": [
+      "sending"
+    ],
+    "example": {
+      "word": "dispatch",
+      "text": "The dispatch of the parcel took days."
+    },
+    "exampleSynonym": {
+      "word": "sending",
+      "text": "The sending of the parcel took days."
+    }
+  },
+  "pawn-2": {
+    "definition": "Leaving a valuable item as security for a loan.",
+    "synonyms": [
+      "pawning"
+    ],
+    "example": {
+      "word": "pawn",
+      "text": "The pawn of the watch helped him."
+    },
+    "exampleSynonym": {
+      "word": "pawning",
+      "text": "The pawning of the watch helped him."
+    }
+  },
+  "search-10": {
+    "definition": "Looking carefully for someone or something.",
+    "synonyms": [
+      "look"
+    ],
+    "example": {
+      "word": "search",
+      "text": "The search for the key took hours."
+    },
+    "exampleSynonym": {
+      "word": "look",
+      "text": "The look for the key took hours."
+    }
+  },
+  "sowing-3": {
+    "definition": "Putting seeds into the ground.",
+    "synonyms": [
+      "planting"
+    ],
+    "example": {
+      "word": "sowing",
+      "text": "The sowing began in spring."
+    },
+    "exampleSynonym": {
+      "word": "planting",
+      "text": "The planting began in spring."
+    }
+  },
+  "vanity-2": {
+    "definition": "Being useless or having no lasting value.",
+    "synonyms": [
+      "futility"
+    ],
+    "example": {
+      "word": "vanity",
+      "text": "He questioned the vanity of the effort."
+    },
+    "exampleSynonym": {
+      "word": "futility",
+      "text": "He questioned the futility of the effort."
+    }
+  },
+  "flight-2": {
+    "definition": "Running away from danger or an unpleasant place.",
+    "synonyms": [
+      "escape"
+    ],
+    "example": {
+      "word": "flight",
+      "text": "Their flight took hours."
+    },
+    "exampleSynonym": {
+      "word": "escape",
+      "text": "Their escape took hours."
+    }
+  },
+  "transference-2": {
+    "definition": "Moving something between people or places.",
+    "synonyms": [
+      "transfer"
+    ],
+    "example": {
+      "word": "transference",
+      "text": "The transference of records took time."
+    },
+    "exampleSynonym": {
+      "word": "transfer",
+      "text": "The transfer of records took time."
+    }
+  },
+  "compliance-2": {
+    "definition": "Following a rule, law, or agreement.",
+    "synonyms": [
+      "adherence"
+    ],
+    "example": {
+      "word": "compliance",
+      "text": "The team checked compliance with the rules."
+    },
+    "exampleSynonym": {
+      "word": "adherence",
+      "text": "The team checked adherence to the rules."
+    }
+  },
+  "help-5": {
+    "definition": "Helping someone, or a person or thing that helps.",
+    "synonyms": [
+      "assistance"
+    ],
+    "example": {
+      "word": "help",
+      "text": "We appreciated her help."
+    },
+    "exampleSynonym": {
+      "word": "assistance",
+      "text": "We appreciated her assistance."
+    }
+  },
+  "unknotting": {
+    "definition": "Undoing a knot.",
+    "synonyms": [
+      "untying"
+    ],
+    "example": {
+      "word": "unknotting",
+      "text": "The unknotting of the rope took time."
+    },
+    "exampleSynonym": {
+      "word": "untying",
+      "text": "The untying of the rope took time."
+    }
+  },
+  "emesis": {
+    "definition": "Vomiting, especially in medical language.",
+    "synonyms": [
+      "vomiting"
+    ],
+    "example": {
+      "word": "emesis",
+      "text": "The doctor noted emesis."
+    },
+    "exampleSynonym": {
+      "word": "vomiting",
+      "text": "The doctor noted vomiting."
+    }
+  },
+  "entrustment": {
+    "definition": "Giving someone a duty or responsibility.",
+    "synonyms": [
+      "assignment"
+    ],
+    "example": {
+      "word": "entrustment",
+      "text": "The entrustment of duties took time."
+    },
+    "exampleSynonym": {
+      "word": "assignment",
+      "text": "The assignment of duties took time."
+    }
+  },
+  "population-2": {
+    "definition": "Filling a place with people or animals.",
+    "synonyms": [
+      "settlement"
+    ],
+    "example": {
+      "word": "population",
+      "text": "The population of the area took years."
+    },
+    "exampleSynonym": {
+      "word": "settlement",
+      "text": "The settlement of the area took years."
+    }
+  },
+  "bribery-9": {
+    "definition": "Offering money or gifts to influence someone unfairly.",
+    "synonyms": [
+      "corruption"
+    ],
+    "example": {
+      "word": "bribery",
+      "text": "The inquiry examined bribery in the office."
+    },
+    "exampleSynonym": {
+      "word": "corruption",
+      "text": "The inquiry examined corruption in the office."
+    }
+  },
+  "enumeration": {
+    "definition": "Listing items one by one.",
+    "synonyms": [
+      "listing"
+    ],
+    "example": {
+      "word": "enumeration",
+      "text": "The enumeration of items took minutes."
+    },
+    "exampleSynonym": {
+      "word": "listing",
+      "text": "The listing of items took minutes."
+    }
+  },
+  "impersonality-neutral": {
+    "definition": "Being fair without letting personal interests guide decisions.",
+    "synonyms": [
+      "impartiality"
+    ],
+    "example": {
+      "word": "impersonality",
+      "text": "They valued the impersonality of the decision."
+    },
+    "exampleSynonym": {
+      "word": "impartiality",
+      "text": "They valued the impartiality of the decision."
+    }
+  },
+  "inaccessibility-understand": {
+    "definition": "Being difficult or impossible to understand.",
+    "synonyms": [
+      "obscurity"
+    ],
+    "example": {
+      "word": "inaccessibility",
+      "text": "The text's inaccessibility frustrated us."
+    },
+    "exampleSynonym": {
+      "word": "obscurity",
+      "text": "The text's obscurity frustrated us."
+    }
+  },
+  "incapacitation-legal": {
+    "definition": "Losing the legal ability to make decisions or exercise rights.",
+    "synonyms": [
+      "loss of legal capacity"
+    ],
+    "example": {
+      "word": "incapacitation",
+      "text": "The court considered incapacitation."
+    },
+    "exampleSynonym": {
+      "word": "loss of legal capacity",
+      "text": "The court considered loss of legal capacity."
+    }
+  },
+  "incorporation-general": {
+    "definition": "Adding something to a group or combining things.",
+    "synonyms": [
+      "addition"
+    ],
+    "example": {
+      "word": "incorporation",
+      "text": "The incorporation of new ideas helped."
+    },
+    "exampleSynonym": {
+      "word": "addition",
+      "text": "The addition of new ideas helped."
+    }
+  },
+  "evacuation": {
+    "definition": "Moving people away from danger or a place.",
+    "synonyms": [
+      "removal to safety"
+    ],
+    "example": {
+      "word": "evacuation",
+      "text": "The evacuation took an hour."
+    },
+    "exampleSynonym": {
+      "word": "removal to safety",
+      "text": "The removal to safety took an hour."
+    }
+  },
+  "encryption": {
+    "definition": "Changing information into a code to keep it private.",
+    "synonyms": [
+      "coding"
+    ],
+    "example": {
+      "word": "encryption",
+      "text": "The service uses encryption for messages."
+    },
+    "exampleSynonym": {
+      "word": "coding",
+      "text": "The service uses coding for messages."
+    }
+  },
+  "contempt-of-court": {
+    "definition": "Disobeying or disrespecting a court's rules or orders.",
+    "synonyms": [
+      "disobeying a court's orders"
+    ],
+    "example": {
+      "word": "contempt of court",
+      "text": "The judge considered contempt of court."
+    },
+    "exampleSynonym": {
+      "word": "disobeying a court's orders",
+      "text": "The judge considered whether someone was disobeying a court's orders."
+    }
+  },
+  "usurpation": {
+    "definition": "Taking control without having the right to do so.",
+    "synonyms": [
+      "wrongful taking of control"
+    ],
+    "example": {
+      "word": "usurpation",
+      "text": "The report described the usurpation of power."
+    },
+    "exampleSynonym": {
+      "word": "wrongful taking of control",
+      "text": "The report described the wrongful taking of control."
+    }
+  },
+  "detention": {
+    "definition": "Keeping someone in custody or preventing them from leaving.",
+    "synonyms": [
+      "confinement"
+    ],
+    "example": {
+      "word": "detention",
+      "text": "The detention lasted an hour."
+    },
+    "exampleSynonym": {
+      "word": "confinement",
+      "text": "The confinement lasted an hour."
+    }
+  },
+  "vaccination": {
+    "definition": "Giving a vaccine to help protect against disease.",
+    "synonyms": [
+      "immunization"
+    ],
+    "example": {
+      "word": "vaccination",
+      "text": "The clinic offered vaccination in spring."
+    },
+    "exampleSynonym": {
+      "word": "immunization",
+      "text": "The clinic offered immunization in spring."
+    }
+  },
+  "grounding": {
+    "definition": "Connecting electrical equipment to the earth for safety.",
+    "synonyms": [
+      "earthing"
+    ],
+    "example": {
+      "word": "grounding",
+      "text": "The electrician checked the grounding."
+    },
+    "exampleSynonym": {
+      "word": "earthing",
+      "text": "The electrician checked the earthing."
+    }
+  },
+  "dredging": {
+    "definition": "Removing mud from the bottom of a waterway.",
+    "synonyms": [
+      "riverbed clearing"
+    ],
+    "example": {
+      "word": "dredging",
+      "text": "The dredging took weeks."
+    },
+    "exampleSynonym": {
+      "word": "riverbed clearing",
+      "text": "The riverbed clearing took weeks."
+    }
+  },
+  "croesus": {
+    "definition": "A very rich person. The name comes from a rich king.",
+    "synonyms": [
+      "millionaire"
+    ],
+    "example": {
+      "word": "Croesus",
+      "text": "The story calls him a Croesus."
+    },
+    "exampleSynonym": {
+      "word": "millionaire",
+      "text": "The story calls him a millionaire."
+    }
+  },
+  "breakup-2": {
+    "definition": "Separating something into smaller parts.",
+    "synonyms": [
+      "division"
+    ],
+    "example": {
+      "word": "breakup",
+      "text": "The breakup of the group took months."
+    },
+    "exampleSynonym": {
+      "word": "division",
+      "text": "The division of the group took months."
+    }
+  },
+  "round3160-validity-reasoning": {
+    "definition": "Being based on truth or sound reasoning.",
+    "synonyms": [
+      "soundness"
+    ],
+    "example": {
+      "word": "validity",
+      "text": "They checked the validity of the argument."
+    },
+    "exampleSynonym": {
+      "word": "soundness",
+      "text": "They checked the soundness of the argument."
+    }
+  },
+  "round3161-valuation-process": {
+    "definition": "Estimating how much something is worth.",
+    "synonyms": [
+      "assessment of value"
+    ],
+    "example": {
+      "word": "valuation",
+      "text": "The valuation took a week."
+    },
+    "exampleSynonym": {
+      "word": "assessment of value",
+      "text": "The assessment of value took a week."
+    }
+  },
+  "round3243-weightiness-importance": {
+    "definition": "Being serious or important.",
+    "synonyms": [
+      "importance"
+    ],
+    "example": {
+      "word": "weightiness",
+      "text": "The weightiness of the issue concerned us."
+    },
+    "exampleSynonym": {
+      "word": "importance",
+      "text": "The importance of the issue concerned us."
+    }
+  },
+  "round3273-wiring-installation": {
+    "definition": "Installing wires in an electrical system.",
+    "synonyms": [
+      "Installing wires"
+    ],
+    "example": {
+      "word": "wiring",
+      "text": "The wiring took a day."
+    },
+    "exampleSynonym": {
+      "word": "Installing wires",
+      "text": "Installing wires took a day."
+    }
+  },
+  "round3296-yawn-act": {
+    "definition": "Opening the mouth and breathing deeply, often when tired.",
+    "synonyms": [
+      "yawning"
+    ],
+    "example": {
+      "word": "yawn",
+      "text": "His yawn interrupted the talk."
+    },
+    "exampleSynonym": {
+      "word": "yawning",
+      "text": "His yawning interrupted the talk."
+    }
+  },
+  "round3310-abandonment-activity": {
+    "definition": "Stopping work before it is finished.",
+    "synonyms": [
+      "Stopping"
+    ],
+    "example": {
+      "word": "abandonment",
+      "text": "The abandonment of the project surprised us."
+    },
+    "exampleSynonym": {
+      "word": "Stopping",
+      "text": "Stopping the project surprised us."
+    }
+  },
+  "round3326-accessibility-inclusive": {
+    "definition": "Being usable by people with different needs.",
+    "synonyms": [
+      "ease of use"
+    ],
+    "example": {
+      "word": "accessibility",
+      "text": "The team checked accessibility."
+    },
+    "exampleSynonym": {
+      "word": "ease of use",
+      "text": "The team checked ease of use."
+    }
+  },
+  "round3377-aging-product": {
+    "definition": "Leaving food or drink to develop flavour over time.",
+    "synonyms": [
+      "maturing"
+    ],
+    "example": {
+      "word": "ageing",
+      "text": "The ageing of the cheese took months."
+    },
+    "exampleSynonym": {
+      "word": "maturing",
+      "text": "The maturing of the cheese took months."
+    }
+  },
+  "round3468-antiquity-age": {
+    "definition": "Being very old.",
+    "synonyms": [
+      "great age"
+    ],
+    "example": {
+      "word": "antiquity",
+      "text": "The antiquity of the building surprised us."
+    },
+    "exampleSynonym": {
+      "word": "great age",
+      "text": "The great age of the building surprised us."
+    }
+  },
+  "round3532-assignment-act": {
+    "definition": "Giving someone a task or position.",
+    "synonyms": [
+      "allocation"
+    ],
+    "example": {
+      "word": "assignment",
+      "text": "The assignment of tasks took time."
+    },
+    "exampleSynonym": {
+      "word": "allocation",
+      "text": "The allocation of tasks took time."
+    }
+  },
+  "round3534-assortment-sorting": {
+    "definition": "Putting things into groups by type.",
+    "synonyms": [
+      "sorting"
+    ],
+    "example": {
+      "word": "assortment",
+      "text": "The assortment of the books took hours."
+    },
+    "exampleSynonym": {
+      "word": "sorting",
+      "text": "The sorting of the books took hours."
+    }
+  },
+  "round3534-assumption-power": {
+    "definition": "Taking power or accepting responsibility.",
+    "synonyms": [
+      "acceptance of responsibility"
+    ],
+    "example": {
+      "word": "assumption",
+      "text": "His assumption of responsibility helped."
+    },
+    "exampleSynonym": {
+      "word": "acceptance of responsibility",
+      "text": "His acceptance of responsibility helped."
+    }
+  },
+  "round3545-attachment-act": {
+    "definition": "Joining something or being joined.",
+    "synonyms": [
+      "connection"
+    ],
+    "example": {
+      "word": "attachment",
+      "text": "The attachment of the shelf was secure."
+    },
+    "exampleSynonym": {
+      "word": "connection",
+      "text": "The connection of the shelf was secure."
+    }
+  },
+  "round3550-attribution-cause": {
+    "definition": "Saying what caused something.",
+    "synonyms": [
+      "stated cause"
+    ],
+    "example": {
+      "word": "attribution",
+      "text": "The report questioned the attribution of the delay."
+    },
+    "exampleSynonym": {
+      "word": "stated cause",
+      "text": "The report questioned the stated cause of the delay."
+    }
+  },
+  "round3556-authorization-act": {
+    "definition": "Officially giving someone permission or power.",
+    "synonyms": [
+      "approval"
+    ],
+    "example": {
+      "word": "authorization",
+      "text": "The authorization took a day."
+    },
+    "exampleSynonym": {
+      "word": "approval",
+      "text": "The approval took a day."
+    }
+  },
+  "bungling-action": {
+    "definition": "Doing something badly or carelessly.",
+    "synonyms": [
+      "careless handling"
+    ],
+    "example": {
+      "word": "bungling",
+      "text": "The bungling delayed the work."
+    },
+    "exampleSynonym": {
+      "word": "careless handling",
+      "text": "The careless handling delayed the work."
+    }
+  },
+  "custody-safekeeping": {
+    "definition": "Keeping or protecting an item for its owner.",
+    "synonyms": [
+      "safekeeping"
+    ],
+    "example": {
+      "word": "custody",
+      "text": "The museum held the painting in custody."
+    },
+    "exampleSynonym": {
+      "word": "safekeeping",
+      "text": "The museum held the painting for safekeeping."
+    }
+  },
+  "decoration-2": {
+    "definition": "Making a room or object look more attractive.",
+    "synonyms": [
+      "Decorating"
+    ],
+    "example": {
+      "word": "decoration",
+      "text": "The decoration took a day."
+    },
+    "exampleSynonym": {
+      "word": "Decorating",
+      "text": "Decorating took a day."
+    }
+  },
+  "demarcation-2": {
+    "definition": "Marking limits or separating groups or things.",
+    "synonyms": [
+      "boundary setting"
+    ],
+    "example": {
+      "word": "demarcation",
+      "text": "The demarcation of the land took time."
+    },
+    "exampleSynonym": {
+      "word": "boundary setting",
+      "text": "The boundary setting took time."
+    }
+  },
+  "dictation-2": {
+    "definition": "Speaking words aloud for someone else to write down.",
+    "synonyms": [
+      "Speaking for transcription"
+    ],
+    "example": {
+      "word": "dictation",
+      "text": "The dictation took ten minutes."
+    },
+    "exampleSynonym": {
+      "word": "Speaking for transcription",
+      "text": "Speaking for transcription took ten minutes."
+    }
+  },
+  "remittance-act-of-sending": {
+    "definition": "Sending money to someone.",
+    "synonyms": [
+      "Sending money"
+    ],
+    "example": {
+      "word": "remittance",
+      "text": "The remittance took a day."
+    },
+    "exampleSynonym": {
+      "word": "Sending money",
+      "text": "Sending money took a day."
+    }
+  },
+  "modesty-2": {
+    "definition": "Avoiding boasts about yourself.",
+    "synonyms": [
+      "humility"
+    ],
+    "example": {
+      "word": "modesty",
+      "text": "Her modesty impressed us."
+    },
+    "exampleSynonym": {
+      "word": "humility",
+      "text": "Her humility impressed us."
+    }
+  },
+  "restitution": {
+    "definition": "Returning something lost or stolen to its owner.",
+    "synonyms": [
+      "return of stolen property"
+    ],
+    "example": {
+      "word": "restitution",
+      "text": "The judge ordered restitution."
+    },
+    "exampleSynonym": {
+      "word": "return of stolen property",
+      "text": "The judge ordered the return of stolen property."
+    }
+  },
+  "slimness-small-size": {
+    "definition": "Being slim or thin.",
+    "synonyms": [
+      "slenderness"
+    ],
+    "example": {
+      "word": "slimness",
+      "text": "The slimness of the frame pleased her."
+    },
+    "exampleSynonym": {
+      "word": "slenderness",
+      "text": "The slenderness of the frame pleased her."
+    }
+  }
+}
