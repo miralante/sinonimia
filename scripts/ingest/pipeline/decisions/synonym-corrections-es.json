@@ -7058,9 +7058,7 @@
   },
   {
     "entry": "chupeteo",
-    "remove": [
-      "denuncia (Chile, coloquial)"
-    ],
+    "remove": [],
     "set": {
       "definition": "Acción de chupetear.",
       "synonyms": [

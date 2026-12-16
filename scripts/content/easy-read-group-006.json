@@ -1,0 +1,1510 @@
+{
+  "americanismo": {
+    "definition": "Palabra o forma de hablar propia del español de América. También, costumbre americana o apego a lo americano.",
+    "synonyms": [
+      "palabra propia del español de América",
+      "costumbre americana",
+      "postura favorable a América"
+    ],
+    "example": {
+      "word": "americanismo",
+      "text": "El glosario explica un americanismo."
+    },
+    "exampleSynonym": {
+      "word": "palabra propia del español de América",
+      "text": "El glosario explica una palabra propia del español de América."
+    }
+  },
+  "anglicismo": {
+    "definition": "Palabra inglesa usada en otra lengua. También, forma de hablar propia del inglés.",
+    "synonyms": [
+      "palabra inglesa",
+      "expresión inglesa"
+    ],
+    "example": {
+      "word": "anglicismo",
+      "text": "«Fútbol» es un anglicismo."
+    },
+    "exampleSynonym": {
+      "word": "palabra inglesa",
+      "text": "«Fútbol» es una palabra inglesa adaptada al español."
+    }
+  },
+  "asturianismo": {
+    "definition": "Palabra o uso propio del habla asturiana. También, apego a Asturias y su cultura.",
+    "synonyms": [
+      "regionalismo asturiano",
+      "asturianidad",
+      "asturianismo lingüístico"
+    ],
+    "example": {
+      "word": "asturianismo",
+      "text": "El glosario señala un asturianismo."
+    },
+    "exampleSynonym": {
+      "word": "regionalismo asturiano",
+      "text": "El glosario señala un regionalismo asturiano."
+    }
+  },
+  "castellanismo": {
+    "definition": "Palabra o giro propio del castellano. También, apego a lo castellano.",
+    "synonyms": [
+      "palabra castellana",
+      "giro castellano",
+      "apego a lo castellano"
+    ],
+    "example": {
+      "word": "castellanismo",
+      "text": "El texto incluye un castellanismo."
+    },
+    "exampleSynonym": {
+      "word": "palabra castellana",
+      "text": "El texto incluye una palabra castellana."
+    }
+  },
+  "costarriquenismo": {
+    "definition": "Palabra o forma de hablar propia de Costa Rica. También, apego a su cultura.",
+    "synonyms": [
+      "palabra propia de Costa Rica",
+      "forma de hablar de Costa Rica",
+      "identidad costarricense",
+      "apego a Costa Rica"
+    ],
+    "example": {
+      "word": "costarriqueñismo",
+      "text": "El libro explica un costarriqueñismo."
+    },
+    "exampleSynonym": {
+      "word": "palabra propia de Costa Rica",
+      "text": "El libro explica una palabra propia de Costa Rica."
+    }
+  },
+  "cubanismo": {
+    "definition": "Palabra o forma de hablar propia de Cuba. También, amor por Cuba.",
+    "synonyms": [
+      "palabra cubana",
+      "forma de hablar de Cuba",
+      "amor por Cuba"
+    ],
+    "example": {
+      "word": "cubanismo",
+      "text": "El glosario recoge un cubanismo."
+    },
+    "exampleSynonym": {
+      "word": "palabra cubana",
+      "text": "El glosario recoge una palabra cubana."
+    }
+  },
+  "diantre": {
+    "definition": "Se dice al sentir sorpresa, admiración o disgusto. Suena más suave que «diablo».",
+    "synonyms": [
+      "Caramba",
+      "diablo",
+      "demonio",
+      "dianche",
+      "diaño"
+    ],
+    "example": {
+      "word": "Diantre",
+      "text": "¡Diantre, qué tarde es!"
+    },
+    "exampleSynonym": {
+      "word": "Caramba",
+      "text": "¡Caramba, qué tarde es!"
+    }
+  },
+  "hispanismo": {
+    "definition": "Palabra o forma de hablar propia del español. También, palabra española usada en otra lengua.",
+    "synonyms": [
+      "expresión española"
+    ],
+    "example": {
+      "word": "hispanismo",
+      "text": "El traductor reconoció un hispanismo."
+    },
+    "exampleSynonym": {
+      "word": "expresión española",
+      "text": "El traductor reconoció una expresión española."
+    }
+  },
+  "mecachis": {
+    "definition": "Se dice al sentir sorpresa o molestia leve. Es una forma informal de hablar.",
+    "synonyms": [
+      "Caramba",
+      "vaya"
+    ],
+    "example": {
+      "word": "Mecachis",
+      "text": "¡Mecachis, olvidé las llaves!"
+    },
+    "exampleSynonym": {
+      "word": "Caramba",
+      "text": "¡Caramba, olvidé las llaves!"
+    }
+  },
+  "palindromo": {
+    "definition": "Palabra o frase que se lee igual en ambos sentidos.",
+    "synonyms": [
+      "texto que se lee igual al revés",
+      "secuencia reversible"
+    ],
+    "example": {
+      "word": "palíndromo",
+      "text": "«Radar» es un palíndromo."
+    },
+    "exampleSynonym": {
+      "word": "texto que se lee igual al revés",
+      "text": "«Radar» es un texto que se lee igual al revés."
+    }
+  },
+  "perendeca": {
+    "definition": "Insulto que se dirige a una mujer al llamarla prostituta.",
+    "synonyms": [
+      "prostituta"
+    ],
+    "example": {
+      "word": "perendeca",
+      "text": "En la novela la llaman perendeca."
+    },
+    "exampleSynonym": {
+      "word": "prostituta",
+      "text": "En la novela la llaman prostituta."
+    }
+  },
+  "peruanismo": {
+    "definition": "Palabra o forma de hablar propia del español de Perú.",
+    "synonyms": [
+      "voz peruana",
+      "uso peruano"
+    ],
+    "example": {
+      "word": "peruanismo",
+      "text": "El glosario explica un peruanismo."
+    },
+    "exampleSynonym": {
+      "word": "voz peruana",
+      "text": "El glosario explica una voz peruana."
+    }
+  },
+  "polisilabo": {
+    "definition": "Palabra que tiene varias sílabas.",
+    "synonyms": [
+      "palabra de varias sílabas"
+    ],
+    "example": {
+      "word": "polisílabo",
+      "text": "«Mariposa» es un polisílabo."
+    },
+    "exampleSynonym": {
+      "word": "palabra de varias sílabas",
+      "text": "«Mariposa» es una palabra de varias sílabas."
+    }
+  },
+  "puertorriquenismo": {
+    "definition": "Palabra o forma de hablar propia de Puerto Rico.",
+    "synonyms": [
+      "voz puertorriqueña",
+      "palabra de Puerto Rico"
+    ],
+    "example": {
+      "word": "puertorriqueñismo",
+      "text": "El libro explica un puertorriqueñismo."
+    },
+    "exampleSynonym": {
+      "word": "voz puertorriqueña",
+      "text": "El libro explica una voz puertorriqueña."
+    }
+  },
+  "sanseacabo": {
+    "definition": "Se dice para dar un asunto por terminado.",
+    "synonyms": [
+      "y punto"
+    ],
+    "example": {
+      "word": "Sanseacabó",
+      "text": "No vuelvo a discutirlo. ¡Sanseacabó!"
+    },
+    "exampleSynonym": {
+      "word": "y punto",
+      "text": "No vuelvo a discutirlo, ¡y punto!"
+    }
+  },
+  "acronimo": {
+    "definition": "Palabra formada con iniciales o partes de otras palabras.",
+    "synonyms": [
+      "término abreviado"
+    ],
+    "example": {
+      "word": "acrónimo",
+      "text": "ONU es un acrónimo."
+    },
+    "exampleSynonym": {
+      "word": "término abreviado",
+      "text": "ONU es un término abreviado."
+    }
+  },
+  "adjetivo": {
+    "definition": "Palabra que dice cómo es alguien o algo.",
+    "synonyms": [
+      "palabra que describe"
+    ],
+    "example": {
+      "word": "adjetivo",
+      "text": "«Blanca» es un adjetivo en «casa blanca»."
+    },
+    "exampleSynonym": {
+      "word": "palabra que describe",
+      "text": "«Blanca» es una palabra que describe la casa."
+    }
+  },
+  "anagrama": {
+    "definition": "Palabra o frase formada al reordenar letras de otra.",
+    "synonyms": [
+      "juego de letras"
+    ],
+    "example": {
+      "word": "anagrama",
+      "text": "«Roma» es un anagrama de «amor»."
+    },
+    "exampleSynonym": {
+      "word": "juego de letras",
+      "text": "«Roma» es un juego de letras con «amor»."
+    }
+  },
+  "ergo": {
+    "definition": "Se usa para introducir una conclusión. Significa «por tanto».",
+    "synonyms": [
+      "por tanto",
+      "luego",
+      "así que"
+    ],
+    "example": {
+      "word": "ergo",
+      "text": "Estudió mucho, ergo estaba preparado."
+    },
+    "exampleSynonym": {
+      "word": "por tanto",
+      "text": "Estudió mucho, por tanto estaba preparado."
+    }
+  },
+  "jerga": {
+    "definition": "Palabras que usa un grupo o una profesión. A otras personas les pueden resultar difíciles.",
+    "synonyms": [
+      "argot"
+    ],
+    "example": {
+      "word": "jerga",
+      "text": "No entendía la jerga del oficio."
+    },
+    "exampleSynonym": {
+      "word": "argot",
+      "text": "No entendía el argot del oficio."
+    }
+  },
+  "obscenidad": {
+    "definition": "Palabra o acto que ofende por su contenido sexual.",
+    "synonyms": [
+      "indecencia",
+      "grosería"
+    ],
+    "example": {
+      "word": "obscenidad",
+      "text": "La frase era una obscenidad."
+    },
+    "exampleSynonym": {
+      "word": "indecencia",
+      "text": "La frase era una indecencia."
+    }
+  },
+  "pesame": {
+    "definition": "Palabras de apoyo para alguien que ha perdido a una persona cercana.",
+    "synonyms": [
+      "condolencia",
+      "sentido pésame",
+      "condolencias"
+    ],
+    "example": {
+      "word": "pésame",
+      "text": "Le dio el pésame a su amiga."
+    },
+    "exampleSynonym": {
+      "word": "condolencia",
+      "text": "Le dio la condolencia a su amiga."
+    }
+  },
+  "tecnicismo": {
+    "definition": "Palabra propia de una ciencia, oficio o profesión.",
+    "synonyms": [
+      "término técnico"
+    ],
+    "example": {
+      "word": "tecnicismo",
+      "text": "El médico explicó cada tecnicismo."
+    },
+    "exampleSynonym": {
+      "word": "término técnico",
+      "text": "El médico explicó cada término técnico."
+    }
+  },
+  "terminologia": {
+    "definition": "Palabras propias de una materia o profesión.",
+    "synonyms": [
+      "vocabulario",
+      "nomenclatura"
+    ],
+    "example": {
+      "word": "terminología",
+      "text": "Aprendió la terminología del oficio."
+    },
+    "exampleSynonym": {
+      "word": "vocabulario",
+      "text": "Aprendió el vocabulario del oficio."
+    }
+  },
+  "aragonesismo": {
+    "definition": "Palabra o forma de hablar propia de Aragón.",
+    "synonyms": [
+      "giro aragonés"
+    ],
+    "example": {
+      "word": "aragonesismo",
+      "text": "El texto incluye un aragonesismo."
+    },
+    "exampleSynonym": {
+      "word": "giro aragonés",
+      "text": "El texto incluye un giro aragonés."
+    }
+  },
+  "coloquialismo": {
+    "definition": "Palabra o forma de hablar propia de conversaciones informales.",
+    "synonyms": [
+      "uso informal"
+    ],
+    "example": {
+      "word": "coloquialismo",
+      "text": "La novela incluye un coloquialismo."
+    },
+    "exampleSynonym": {
+      "word": "uso informal",
+      "text": "La novela incluye un uso informal."
+    }
+  },
+  "cuantificador": {
+    "definition": "Palabra o símbolo que indica cuánto hay o cuántos son.",
+    "synonyms": [
+      "indicador de cantidad"
+    ],
+    "example": {
+      "word": "cuantificador",
+      "text": "«Muchos» funciona como cuantificador."
+    },
+    "exampleSynonym": {
+      "word": "indicador de cantidad",
+      "text": "«Muchos» funciona como indicador de cantidad."
+    }
+  },
+  "entrerrenglonadura": {
+    "definition": "Palabra o frase escrita entre dos líneas de un texto.",
+    "synonyms": [
+      "texto entre renglones",
+      "anotación entre líneas"
+    ],
+    "example": {
+      "word": "entrerrenglonadura",
+      "text": "Encontró una entrerrenglonadura en la carta."
+    },
+    "exampleSynonym": {
+      "word": "texto entre renglones",
+      "text": "Encontró un texto entre renglones en la carta."
+    }
+  },
+  "filipinismo": {
+    "definition": "Palabra o uso propio del español de Filipinas.",
+    "synonyms": [
+      "uso filipino",
+      "regionalismo filipino"
+    ],
+    "example": {
+      "word": "filipinismo",
+      "text": "El libro explica un filipinismo."
+    },
+    "exampleSynonym": {
+      "word": "uso filipino",
+      "text": "El libro explica un uso filipino."
+    }
+  },
+  "italianismo": {
+    "definition": "Palabra italiana usada en otra lengua.",
+    "synonyms": [
+      "palabra tomada del italiano",
+      "giro italiano"
+    ],
+    "example": {
+      "word": "italianismo",
+      "text": "El texto incluye un italianismo."
+    },
+    "exampleSynonym": {
+      "word": "palabra tomada del italiano",
+      "text": "El texto incluye una palabra tomada del italiano."
+    }
+  },
+  "mayismo": {
+    "definition": "Palabra de origen maya usada en español.",
+    "synonyms": [
+      "palabra de origen maya",
+      "expresión maya"
+    ],
+    "example": {
+      "word": "mayismo",
+      "text": "El glosario señala un mayismo."
+    },
+    "exampleSynonym": {
+      "word": "palabra de origen maya",
+      "text": "El glosario señala una palabra de origen maya."
+    }
+  },
+  "perifrasi": {
+    "definition": "Forma de decir algo con varias palabras sin nombrarlo directamente.",
+    "synonyms": [
+      "circunloquio",
+      "rodeo verbal",
+      "perifrasi"
+    ],
+    "example": {
+      "word": "perífrasis",
+      "text": "Usó una perífrasis para evitar el nombre."
+    },
+    "exampleSynonym": {
+      "word": "circunloquio",
+      "text": "Usó un circunloquio para evitar el nombre."
+    }
+  },
+  "provincialismo": {
+    "definition": "Palabra o forma de hablar propia de una provincia o comarca.",
+    "synonyms": [
+      "palabra regional",
+      "expresión local"
+    ],
+    "example": {
+      "word": "provincialismo",
+      "text": "El libro recoge un provincialismo."
+    },
+    "exampleSynonym": {
+      "word": "palabra regional",
+      "text": "El libro recoge una palabra regional."
+    }
+  },
+  "riojanismo": {
+    "definition": "Palabra o forma de hablar propia de La Rioja.",
+    "synonyms": [
+      "vocablo riojano"
+    ],
+    "example": {
+      "word": "riojanismo",
+      "text": "El texto contiene un riojanismo."
+    },
+    "exampleSynonym": {
+      "word": "vocablo riojano",
+      "text": "El texto contiene un vocablo riojano."
+    }
+  },
+  "valencianismo": {
+    "definition": "Palabra propia del valenciano o del español de Valencia.",
+    "synonyms": [
+      "expresión valenciana"
+    ],
+    "example": {
+      "word": "valencianismo",
+      "text": "Explicó un valencianismo."
+    },
+    "exampleSynonym": {
+      "word": "expresión valenciana",
+      "text": "Explicó una expresión valenciana."
+    }
+  },
+  "germanismo": {
+    "definition": "Palabra de origen alemán usada en otra lengua.",
+    "synonyms": [
+      "préstamo alemán"
+    ],
+    "example": {
+      "word": "germanismo",
+      "text": "El texto incluye un germanismo."
+    },
+    "exampleSynonym": {
+      "word": "préstamo alemán",
+      "text": "El texto incluye un préstamo alemán."
+    }
+  },
+  "inglesismo": {
+    "definition": "Palabra tomada del inglés.",
+    "synonyms": [
+      "anglicismo"
+    ],
+    "example": {
+      "word": "inglesismo",
+      "text": "El texto contiene un inglesismo."
+    },
+    "exampleSynonym": {
+      "word": "anglicismo",
+      "text": "El texto contiene un anglicismo."
+    }
+  },
+  "terminajo": {
+    "definition": "Palabra mal usada, poco culta o indecente. Suele decirse con desprecio.",
+    "synonyms": [
+      "vocablo vulgar"
+    ],
+    "example": {
+      "word": "terminajo",
+      "text": "Se burló del terminajo."
+    },
+    "exampleSynonym": {
+      "word": "vocablo vulgar",
+      "text": "Se burló del vocablo vulgar."
+    }
+  },
+  "combluezo": {
+    "definition": "Enemigo o rival en el amor. Es una palabra antigua.",
+    "synonyms": [
+      "enemigo",
+      "contrario",
+      "rival"
+    ],
+    "example": {
+      "word": "combluezo",
+      "text": "Lo llamó su combluezo."
+    },
+    "exampleSynonym": {
+      "word": "enemigo",
+      "text": "Lo llamó su enemigo."
+    }
+  },
+  "diantre-2": {
+    "definition": "Se dice para mostrar sorpresa, admiración o disgusto. Es una palabra informal.",
+    "synonyms": [
+      "Caramba"
+    ],
+    "example": {
+      "word": "Diantre",
+      "text": "¡Diantre, ya es tarde!"
+    },
+    "exampleSynonym": {
+      "word": "Caramba",
+      "text": "¡Caramba, ya es tarde!"
+    }
+  },
+  "round2427-epiteto-insult": {
+    "definition": "Palabra que elogia o insulta a alguien. Suele usarse para insultar.",
+    "synonyms": [
+      "insulto",
+      "calificativo"
+    ],
+    "example": {
+      "word": "epíteto",
+      "text": "Le dirigió un epíteto ofensivo."
+    },
+    "exampleSynonym": {
+      "word": "insulto",
+      "text": "Le dirigió un insulto ofensivo."
+    }
+  },
+  "round2432-equivoco-word": {
+    "definition": "Palabra que tiene varios significados y puede causar confusión.",
+    "synonyms": [
+      "palabra ambigua",
+      "palabra con varios significados"
+    ],
+    "example": {
+      "word": "equívoco",
+      "text": "Usó un equívoco en la frase."
+    },
+    "exampleSynonym": {
+      "word": "palabra ambigua",
+      "text": "Usó una palabra ambigua en la frase."
+    }
+  },
+  "round2602-extinto-deceased": {
+    "definition": "Que ha muerto. Se usa de manera formal.",
+    "synonyms": [
+      "fallecido",
+      "difunto",
+      "muerto"
+    ],
+    "example": {
+      "word": "extinto",
+      "text": "Recordaron al extinto escritor."
+    },
+    "exampleSynonym": {
+      "word": "fallecido",
+      "text": "Recordaron al fallecido escritor."
+    }
+  },
+  "round2663-fiambre-cadaver": {
+    "definition": "Persona muerta. Es una forma informal de decirlo.",
+    "synonyms": [
+      "muerto",
+      "cadáver",
+      "restos mortales"
+    ],
+    "example": {
+      "word": "fiambre",
+      "text": "El personaje encontró un fiambre."
+    },
+    "exampleSynonym": {
+      "word": "muerto",
+      "text": "El personaje encontró un muerto."
+    }
+  },
+  "round2820-gazapaton-malsonante": {
+    "definition": "Palabra grosera dicha por error o mal pronunciada.",
+    "synonyms": [
+      "palabrota",
+      "expresión malsonante"
+    ],
+    "example": {
+      "word": "gazapatón",
+      "text": "Se le escapó un gazapatón."
+    },
+    "exampleSynonym": {
+      "word": "palabrota",
+      "text": "Se le escapó una palabrota."
+    }
+  },
+  "peste-7": {
+    "definition": "Palabras de insulto o enojo contra alguien.",
+    "synonyms": [
+      "insultos",
+      "maldiciones",
+      "improperios"
+    ],
+    "example": {
+      "word": "peste",
+      "text": "Dijo pestes de su vecino."
+    },
+    "exampleSynonym": {
+      "word": "insultos",
+      "text": "Dijo insultos contra su vecino."
+    }
+  },
+  "picardia-4": {
+    "definition": "Palabra o broma atrevida que puede resultar grosera.",
+    "synonyms": [
+      "broma subida de tono",
+      "chiste verde"
+    ],
+    "example": {
+      "word": "picardía",
+      "text": "Contó una picardía."
+    },
+    "exampleSynonym": {
+      "word": "broma subida de tono",
+      "text": "Contó una broma subida de tono."
+    }
+  },
+  "predicativo-complemento": {
+    "definition": "Palabra que describe al sujeto o al objeto junto a un verbo.",
+    "synonyms": [
+      "complemento descriptivo",
+      "parte de una oración"
+    ],
+    "example": {
+      "word": "predicativo",
+      "text": "Analizó el predicativo de la oración."
+    },
+    "exampleSynonym": {
+      "word": "complemento descriptivo",
+      "text": "Analizó el complemento descriptivo de la oración."
+    }
+  },
+  "round2956-helenismo-loanword": {
+    "definition": "Palabra griega usada en otra lengua.",
+    "synonyms": [
+      "préstamo del griego"
+    ],
+    "example": {
+      "word": "helenismo",
+      "text": "El texto incluye un helenismo."
+    },
+    "exampleSynonym": {
+      "word": "préstamo del griego",
+      "text": "El texto incluye un préstamo del griego."
+    }
+  },
+  "round3009-hispanismo-loanword": {
+    "definition": "Palabra española usada en otro idioma.",
+    "synonyms": [
+      "palabra tomada del español"
+    ],
+    "example": {
+      "word": "hispanismo",
+      "text": "El traductor señaló un hispanismo."
+    },
+    "exampleSynonym": {
+      "word": "palabra tomada del español",
+      "text": "El traductor señaló una palabra tomada del español."
+    }
+  },
+  "paro": {
+    "definition": "Situación de quien no tiene trabajo.",
+    "synonyms": [
+      "desempleo",
+      "falta de empleo"
+    ],
+    "example": {
+      "word": "paro",
+      "text": "El paro aumentó este mes."
+    },
+    "exampleSynonym": {
+      "word": "desempleo",
+      "text": "El desempleo aumentó este mes."
+    }
+  },
+  "jubilacion": {
+    "definition": "Momento en que alguien deja de trabajar. Puede hacerlo por su edad.",
+    "synonyms": [
+      "retiro laboral"
+    ],
+    "example": {
+      "word": "jubilación",
+      "text": "Su jubilación será en junio."
+    },
+    "exampleSynonym": {
+      "word": "retiro laboral",
+      "text": "Su retiro laboral será en junio."
+    }
+  },
+  "registro": {
+    "definition": "Anotación o examen de algo para dejar constancia.",
+    "synonyms": [
+      "examen"
+    ],
+    "example": {
+      "word": "registro",
+      "text": "El registro incluyó un examen de los documentos."
+    },
+    "exampleSynonym": {
+      "word": "examen",
+      "text": "El examen incluyó todos los documentos."
+    }
+  },
+  "matricula": {
+    "definition": "Inscripción de alguien en un curso o centro.",
+    "synonyms": [
+      "inscripción",
+      "matriculación"
+    ],
+    "example": {
+      "word": "matrícula",
+      "text": "La matrícula termina el lunes."
+    },
+    "exampleSynonym": {
+      "word": "inscripción",
+      "text": "La inscripción termina el lunes."
+    }
+  },
+  "okupacion": {
+    "definition": "Ocupación de una vivienda o espacio ajeno sin permiso.",
+    "synonyms": [
+      "ocupación no autorizada",
+      "ocupación ilegal (según el caso)"
+    ],
+    "example": {
+      "word": "okupación",
+      "text": "El barrio debatió la okupación del edificio."
+    },
+    "exampleSynonym": {
+      "word": "ocupación no autorizada",
+      "text": "El barrio debatió la ocupación no autorizada del edificio."
+    }
+  },
+  "induccion": {
+    "definition": "Acción de provocar algo o llevar a alguien a hacerlo.",
+    "synonyms": [
+      "provocación",
+      "acción de inducir",
+      "impulso",
+      "motivación"
+    ],
+    "example": {
+      "word": "inducción",
+      "text": "La inducción del cambio llevó tiempo."
+    },
+    "exampleSynonym": {
+      "word": "provocación",
+      "text": "La provocación del cambio llevó tiempo."
+    }
+  },
+  "mendicidad": {
+    "definition": "Situación de quien pide ayuda o dinero para vivir.",
+    "synonyms": [
+      "necesidad de pedir limosna",
+      "indigencia",
+      "pobreza extrema"
+    ],
+    "example": {
+      "word": "mendicidad",
+      "text": "La campaña busca reducir la mendicidad."
+    },
+    "exampleSynonym": {
+      "word": "necesidad de pedir limosna",
+      "text": "La campaña busca reducir la necesidad de pedir limosna."
+    }
+  },
+  "orfandad": {
+    "definition": "Situación de quien ha perdido a su padre, su madre o ambos.",
+    "synonyms": [
+      "vida sin padres",
+      "situación de huérfano",
+      "pérdida de los padres"
+    ],
+    "example": {
+      "word": "orfandad",
+      "text": "El libro habla de la orfandad infantil."
+    },
+    "exampleSynonym": {
+      "word": "vida sin padres",
+      "text": "El libro habla de la vida sin padres de algunos niños."
+    }
+  },
+  "subempleo": {
+    "definition": "Situación de quien trabaja menos horas de las que desea.",
+    "synonyms": [
+      "empleo insuficiente",
+      "empleo con menos horas de las deseadas",
+      "trabajo a tiempo parcial involuntario"
+    ],
+    "example": {
+      "word": "subempleo",
+      "text": "El subempleo afecta a muchos vecinos."
+    },
+    "exampleSynonym": {
+      "word": "empleo insuficiente",
+      "text": "El empleo insuficiente afecta a muchos vecinos."
+    }
+  },
+  "recaudacion": {
+    "definition": "Cobro de impuestos u otros pagos.",
+    "synonyms": [
+      "cobro"
+    ],
+    "example": {
+      "word": "recaudación",
+      "text": "La recaudación de impuestos aumentó."
+    },
+    "exampleSynonym": {
+      "word": "cobro",
+      "text": "El cobro de impuestos aumentó."
+    }
+  },
+  "inclusion": {
+    "definition": "Acción de añadir a alguien o algo a un grupo.",
+    "synonyms": [
+      "incorporación",
+      "integración",
+      "inserción"
+    ],
+    "example": {
+      "word": "inclusión",
+      "text": "La inclusión de Ana alegró al grupo."
+    },
+    "exampleSynonym": {
+      "word": "incorporación",
+      "text": "La incorporación de Ana alegró al grupo."
+    }
+  },
+  "facturacion": {
+    "definition": "Preparación y envío de facturas por bienes o servicios.",
+    "synonyms": [
+      "emisión de facturas",
+      "cobro mediante facturas",
+      "proceso de facturación"
+    ],
+    "example": {
+      "word": "facturación",
+      "text": "La facturación terminó ayer."
+    },
+    "exampleSynonym": {
+      "word": "emisión de facturas",
+      "text": "La emisión de facturas terminó ayer."
+    }
+  },
+  "pluriempleo": {
+    "definition": "Situación de quien tiene varios trabajos a la vez.",
+    "synonyms": [
+      "empleo múltiple"
+    ],
+    "example": {
+      "word": "pluriempleo",
+      "text": "El pluriempleo le dejaba poco tiempo."
+    },
+    "exampleSynonym": {
+      "word": "empleo múltiple",
+      "text": "El empleo múltiple le dejaba poco tiempo."
+    }
+  },
+  "infraseguro": {
+    "definition": "Situación en que un bien está asegurado por menos de su valor.",
+    "synonyms": [
+      "seguro insuficiente",
+      "aseguramiento insuficiente"
+    ],
+    "example": {
+      "word": "infraseguro",
+      "text": "Detectaron un infraseguro en la casa."
+    },
+    "exampleSynonym": {
+      "word": "seguro insuficiente",
+      "text": "Detectaron un seguro insuficiente en la casa."
+    }
+  },
+  "impugnacion": {
+    "definition": "Petición formal de revisar una decisión o un acto.",
+    "synonyms": [
+      "recurso",
+      "oposición formal"
+    ],
+    "example": {
+      "word": "impugnación",
+      "text": "Presentó una impugnación de la decisión."
+    },
+    "exampleSynonym": {
+      "word": "recurso",
+      "text": "Presentó un recurso contra la decisión."
+    }
+  },
+  "imposicion": {
+    "definition": "Acción de obligar a alguien a aceptar algo.",
+    "synonyms": [
+      "exigencia",
+      "imposición obligatoria"
+    ],
+    "example": {
+      "word": "imposición",
+      "text": "Rechazó la imposición del horario."
+    },
+    "exampleSynonym": {
+      "word": "exigencia",
+      "text": "Rechazó la exigencia del nuevo horario."
+    }
+  },
+  "regularizacion": {
+    "definition": "Acción de poner algo en orden o cumplir las normas.",
+    "synonyms": [
+      "normalización"
+    ],
+    "example": {
+      "word": "regularización",
+      "text": "La regularización de los pagos terminó."
+    },
+    "exampleSynonym": {
+      "word": "normalización",
+      "text": "La normalización de los pagos terminó."
+    }
+  },
+  "gerencia-empresa": {
+    "definition": "Dirección y administración de una empresa.",
+    "synonyms": [
+      "dirección empresarial",
+      "administración"
+    ],
+    "example": {
+      "word": "gerencia",
+      "text": "La gerencia anunció cambios."
+    },
+    "exampleSynonym": {
+      "word": "dirección empresarial",
+      "text": "La dirección empresarial anunció cambios."
+    }
+  },
+  "endeudamiento": {
+    "definition": "Acción de contraer deudas.",
+    "synonyms": [
+      "acumulación de deudas",
+      "acción de contraer deudas"
+    ],
+    "example": {
+      "word": "endeudamiento",
+      "text": "El endeudamiento familiar aumentó."
+    },
+    "exampleSynonym": {
+      "word": "acumulación de deudas",
+      "text": "La acumulación de deudas familiares aumentó."
+    }
+  },
+  "encubrimiento": {
+    "definition": "Acción de ocultar algo o ayudar a que no se descubra.",
+    "synonyms": [
+      "ocultación",
+      "encubrimiento de un delito"
+    ],
+    "example": {
+      "word": "encubrimiento",
+      "text": "Investigaron el encubrimiento de los datos."
+    },
+    "exampleSynonym": {
+      "word": "ocultación",
+      "text": "Investigaron la ocultación de los datos."
+    }
+  },
+  "recusacion": {
+    "definition": "Petición de apartar a alguien de una función por falta de imparcialidad.",
+    "synonyms": [
+      "solicitud de apartamiento",
+      "rechazo"
+    ],
+    "example": {
+      "word": "recusación",
+      "text": "Presentó la recusación del juez."
+    },
+    "exampleSynonym": {
+      "word": "solicitud de apartamiento",
+      "text": "Presentó una solicitud de apartamiento del juez."
+    }
+  },
+  "mitigacion": {
+    "definition": "Reducción de un daño o de sus efectos.",
+    "synonyms": [
+      "reducción",
+      "atenuación"
+    ],
+    "example": {
+      "word": "mitigación",
+      "text": "La mitigación del ruido costó dinero."
+    },
+    "exampleSynonym": {
+      "word": "reducción",
+      "text": "La reducción del ruido costó dinero."
+    }
+  },
+  "duopolio": {
+    "definition": "Mercado en el que solo dos empresas ofrecen un producto o servicio.",
+    "synonyms": [
+      "mercado de dos empresas",
+      "mercado controlado por dos empresas"
+    ],
+    "example": {
+      "word": "duopolio",
+      "text": "El sector funciona como un duopolio."
+    },
+    "exampleSynonym": {
+      "word": "mercado de dos empresas",
+      "text": "El sector funciona como un mercado de dos empresas."
+    }
+  },
+  "exoneracion": {
+    "definition": "Liberación de una obligación, responsabilidad o pago.",
+    "synonyms": [
+      "exención",
+      "dispensa",
+      "descargo"
+    ],
+    "example": {
+      "word": "exoneración",
+      "text": "Solicitó la exoneración del pago."
+    },
+    "exampleSynonym": {
+      "word": "exención",
+      "text": "Solicitó la exención del pago."
+    }
+  },
+  "inconstitucionalidad": {
+    "definition": "Situación en que una norma contradice la Constitución.",
+    "synonyms": [
+      "falta de conformidad con la Constitución",
+      "incompatibilidad con la Constitución",
+      "contradicción constitucional"
+    ],
+    "example": {
+      "word": "inconstitucionalidad",
+      "text": "El tribunal estudió la inconstitucionalidad de la norma."
+    },
+    "exampleSynonym": {
+      "word": "falta de conformidad con la Constitución",
+      "text": "El tribunal revisó la falta de conformidad con la Constitución."
+    }
+  },
+  "indefension": {
+    "definition": "Falta de medios para defenderse de manera eficaz.",
+    "synonyms": [
+      "desprotección",
+      "falta de defensa",
+      "desamparo"
+    ],
+    "example": {
+      "word": "indefensión",
+      "text": "El retraso causó indefensión."
+    },
+    "exampleSynonym": {
+      "word": "desprotección",
+      "text": "El retraso causó desprotección."
+    }
+  },
+  "lenguaje-inclusivo": {
+    "definition": "Forma de hablar que busca representar a todas las personas.",
+    "synonyms": [
+      "lenguaje no discriminatorio",
+      "comunicación inclusiva"
+    ],
+    "example": {
+      "word": "lenguaje inclusivo",
+      "text": "La guía recomienda el lenguaje inclusivo."
+    },
+    "exampleSynonym": {
+      "word": "lenguaje no discriminatorio",
+      "text": "La guía recomienda el lenguaje no discriminatorio."
+    }
+  },
+  "nacionalizacion": {
+    "definition": "Paso de bienes o empresas privadas al Estado.",
+    "synonyms": [
+      "estatización",
+      "estatalización"
+    ],
+    "example": {
+      "word": "nacionalización",
+      "text": "Anunciaron la nacionalización de la empresa."
+    },
+    "exampleSynonym": {
+      "word": "estatización",
+      "text": "Anunciaron la estatización de la empresa."
+    }
+  },
+  "prevision": {
+    "definition": "Cálculo o idea de lo que puede ocurrir.",
+    "synonyms": [
+      "anticipación",
+      "preparación"
+    ],
+    "example": {
+      "word": "previsión",
+      "text": "La previsión del tiempo anunció lluvia."
+    },
+    "exampleSynonym": {
+      "word": "anticipación",
+      "text": "La anticipación del tiempo anunció lluvia."
+    }
+  },
+  "lactancia": {
+    "definition": "Acción de alimentar con leche materna o de mamar.",
+    "synonyms": [
+      "amamantamiento",
+      "lactación",
+      "crianza"
+    ],
+    "example": {
+      "word": "lactancia",
+      "text": "La lactancia duró varios meses."
+    },
+    "exampleSynonym": {
+      "word": "amamantamiento",
+      "text": "El amamantamiento duró varios meses."
+    }
+  },
+  "ligacion": {
+    "definition": "Unión de dos o más cosas.",
+    "synonyms": [
+      "unión",
+      "enlace",
+      "vínculo"
+    ],
+    "example": {
+      "word": "ligación",
+      "text": "Estudiaron la ligación de las piezas."
+    },
+    "exampleSynonym": {
+      "word": "unión",
+      "text": "Estudiaron la unión de las piezas."
+    }
+  },
+  "portacion": {
+    "definition": "Acción de llevar algo consigo.",
+    "synonyms": [
+      "porte",
+      "transporte"
+    ],
+    "example": {
+      "word": "portación",
+      "text": "La norma limita la portación de objetos."
+    },
+    "exampleSynonym": {
+      "word": "porte",
+      "text": "La norma limita el porte de objetos."
+    }
+  },
+  "administracion": {
+    "definition": "Organización y gestión de recursos o asuntos.",
+    "synonyms": [
+      "gestión",
+      "dirección"
+    ],
+    "example": {
+      "word": "administración",
+      "text": "La administración del dinero fue difícil."
+    },
+    "exampleSynonym": {
+      "word": "gestión",
+      "text": "La gestión del dinero fue difícil."
+    }
+  },
+  "identificacion": {
+    "definition": "Acción de reconocer a alguien o algo.",
+    "synonyms": [
+      "reconocimiento de identidad",
+      "comprobación de identidad"
+    ],
+    "example": {
+      "word": "identificación",
+      "text": "La identificación del visitante fue rápida."
+    },
+    "exampleSynonym": {
+      "word": "reconocimiento de identidad",
+      "text": "El reconocimiento de identidad del visitante fue rápido."
+    }
+  },
+  "inscripcion": {
+    "definition": "Anotación de alguien o algo en una lista o registro.",
+    "synonyms": [
+      "registro",
+      "matrícula",
+      "anotación"
+    ],
+    "example": {
+      "word": "inscripción",
+      "text": "La inscripción en el curso es gratuita."
+    },
+    "exampleSynonym": {
+      "word": "registro",
+      "text": "El registro en el curso es gratuito."
+    }
+  },
+  "localizacion": {
+    "definition": "Lugar donde está alguien o algo. También, acción de encontrarlo.",
+    "synonyms": [
+      "ubicación",
+      "situación",
+      "emplazamiento"
+    ],
+    "example": {
+      "word": "localización",
+      "text": "Compartió la localización del lugar."
+    },
+    "exampleSynonym": {
+      "word": "ubicación",
+      "text": "Compartió la ubicación del lugar."
+    }
+  },
+  "desistimiento": {
+    "definition": "Decisión de abandonar una petición o actividad.",
+    "synonyms": [
+      "renuncia",
+      "renuncia o abandono voluntario",
+      "retiro de una pretensión o recurso"
+    ],
+    "example": {
+      "word": "desistimiento",
+      "text": "Comunicó su desistimiento del recurso."
+    },
+    "exampleSynonym": {
+      "word": "renuncia",
+      "text": "Comunicó su renuncia al recurso."
+    }
+  },
+  "recobro": {
+    "definition": "Recuperación de algo que se había perdido o se debía.",
+    "synonyms": [
+      "recuperación"
+    ],
+    "example": {
+      "word": "recobro",
+      "text": "El recobro de la deuda fue lento."
+    },
+    "exampleSynonym": {
+      "word": "recuperación",
+      "text": "La recuperación de la deuda fue lenta."
+    }
+  },
+  "labor": {
+    "definition": "Trabajo que se hace o resultado de hacerlo.",
+    "synonyms": [
+      "trabajo",
+      "tarea",
+      "faena",
+      "quehacer"
+    ],
+    "example": {
+      "word": "labor",
+      "text": "Terminó su labor por la tarde."
+    },
+    "exampleSynonym": {
+      "word": "trabajo",
+      "text": "Terminó su trabajo por la tarde."
+    }
+  },
+  "caceo": {
+    "definition": "Acción de remover algo con un cazo.",
+    "synonyms": [
+      "acción de cacear",
+      "cacea",
+      "acción de remover con un cazo"
+    ],
+    "example": {
+      "word": "caceo",
+      "text": "El caceo de la salsa fue constante."
+    },
+    "exampleSynonym": {
+      "word": "acción de cacear",
+      "text": "La acción de cacear la salsa fue constante."
+    }
+  },
+  "cautividad": {
+    "definition": "Estado de quien vive sin libertad para salir.",
+    "synonyms": [
+      "cautiverio",
+      "confinamiento",
+      "prisión"
+    ],
+    "example": {
+      "word": "cautividad",
+      "text": "El animal vivió en cautividad."
+    },
+    "exampleSynonym": {
+      "word": "cautiverio",
+      "text": "El animal vivió en cautiverio."
+    }
+  },
+  "charloteo": {
+    "definition": "Conversación larga y poco seria.",
+    "synonyms": [
+      "charla",
+      "parloteo",
+      "cháchara"
+    ],
+    "example": {
+      "word": "charloteo",
+      "text": "Se oía un charloteo en el patio."
+    },
+    "exampleSynonym": {
+      "word": "charla",
+      "text": "Se oía una charla en el patio."
+    }
+  },
+  "chismoteo": {
+    "definition": "Acción de contar chismes.",
+    "synonyms": [
+      "chismeo",
+      "chismorreo",
+      "cotilleo"
+    ],
+    "example": {
+      "word": "chismoteo",
+      "text": "El chismoteo duró toda la tarde."
+    },
+    "exampleSynonym": {
+      "word": "chismeo",
+      "text": "El chismeo duró toda la tarde."
+    }
+  },
+  "chupeteo": {
+    "definition": "Acción de chupar varias veces.",
+    "synonyms": [
+      "succión repetida"
+    ],
+    "example": {
+      "word": "chupeteo",
+      "text": "Se oyó el chupeteo del bebé."
+    },
+    "exampleSynonym": {
+      "word": "succión repetida",
+      "text": "Se oyó la succión repetida del bebé."
+    }
+  },
+  "clamosidad": {
+    "definition": "Manera de gritar o pedir algo a voces. Se usa poco.",
+    "synonyms": [
+      "manera de gritar"
+    ],
+    "example": {
+      "word": "clamosidad",
+      "text": "Se quejó de su clamosidad."
+    },
+    "exampleSynonym": {
+      "word": "manera de gritar",
+      "text": "Se quejó de su manera de gritar."
+    }
+  },
+  "claveteo": {
+    "definition": "Acción de poner clavos para sujetar o adornar algo.",
+    "synonyms": [
+      "adorno con clavos"
+    ],
+    "example": {
+      "word": "claveteo",
+      "text": "El claveteo adornaba la puerta."
+    },
+    "exampleSynonym": {
+      "word": "adorno con clavos",
+      "text": "El adorno con clavos decoraba la puerta."
+    }
+  },
+  "compaseo": {
+    "definition": "Acción de marcar el ritmo de una pieza musical.",
+    "synonyms": [
+      "Marcar el ritmo",
+      "señalar el compás"
+    ],
+    "example": {
+      "word": "compaseo",
+      "text": "El compaseo acompañó la música."
+    },
+    "exampleSynonym": {
+      "word": "Marcar el ritmo",
+      "text": "Marcar el ritmo acompañó la música."
+    }
+  },
+  "completitud": {
+    "definition": "Estado de algo que tiene todas sus partes.",
+    "synonyms": [
+      "completez",
+      "completud"
+    ],
+    "example": {
+      "word": "completitud",
+      "text": "Comprobó la completitud del conjunto."
+    },
+    "exampleSynonym": {
+      "word": "completez",
+      "text": "Comprobó la completez del conjunto."
+    }
+  },
+  "conicidad": {
+    "definition": "Forma de cono o medida de cuánto se estrecha una pieza.",
+    "synonyms": [
+      "forma cónica",
+      "estrechamiento"
+    ],
+    "example": {
+      "word": "conicidad",
+      "text": "Midió la conicidad de la pieza."
+    },
+    "exampleSynonym": {
+      "word": "forma cónica",
+      "text": "Midió la forma cónica de la pieza."
+    }
+  },
+  "contorneo": {
+    "definition": "Acción de dibujar el borde o rodear un lugar.",
+    "synonyms": [
+      "dibujo del borde",
+      "dar la vuelta alrededor"
+    ],
+    "example": {
+      "word": "contorneo",
+      "text": "El contorneo de la figura fue preciso."
+    },
+    "exampleSynonym": {
+      "word": "dibujo del borde",
+      "text": "El dibujo del borde de la figura fue preciso."
+    }
+  }
+}
