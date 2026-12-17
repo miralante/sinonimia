@@ -6815,9 +6815,7 @@
   },
   {
     "entry": "chiflato",
-    "remove": [
-      "chifle"
-    ]
+    "remove": []
   },
   {
     "entry": "chiflon",
@@ -6979,9 +6977,7 @@
   },
   {
     "entry": "chueca",
-    "remove": [
-      "juego mapuche de pelota"
-    ]
+    "remove": []
   },
   {
     "entry": "chueco",
@@ -7127,9 +7123,7 @@
   },
   {
     "entry": "cimbronazo",
-    "remove": [
-      "tirón fuerte (regional)"
-    ],
+    "remove": [],
     "set": {
       "definition": "Sacudida muy violenta o vibración fuerte; también, golpe dado con una correa (cintarazo)."
     }
