@@ -24146,11 +24146,7 @@
   },
   {
     "entry": "doblador",
-    "remove": [
-      "dobladora",
-      "persona que dobla",
-      "plegador"
-    ],
+    "remove": [],
     "set": {
       "definition": "Persona que dobla la voz de un actor a otro idioma en una película o serie.",
       "synonyms": [
