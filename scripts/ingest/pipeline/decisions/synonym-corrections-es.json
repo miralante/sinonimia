@@ -8858,9 +8858,7 @@
   },
   {
     "entry": "coscorron",
-    "remove": [
-      "poroto jaspeado"
-    ],
+    "remove": [],
     "set": {
       "definition": "Golpe en la cabeza que duele, pero no sangra.",
       "synonyms": [
