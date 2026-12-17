@@ -1,0 +1,1402 @@
+{
+  "adecuacion": {
+    "definition": "Ajuste de algo a una necesidad o norma.",
+    "synonyms": [
+      "adaptación al propósito"
+    ],
+    "example": {
+      "word": "adecuación",
+      "text": "Revisaron la adecuación del local."
+    },
+    "exampleSynonym": {
+      "word": "adaptación al propósito",
+      "text": "Revisaron la adaptación al propósito previsto."
+    }
+  },
+  "domiciliacion": {
+    "definition": "Permiso para cobrar pagos directamente de una cuenta bancaria.",
+    "synonyms": [
+      "adeudo directo"
+    ],
+    "example": {
+      "word": "domiciliación",
+      "text": "Solicitó la domiciliación del recibo."
+    },
+    "exampleSynonym": {
+      "word": "adeudo directo",
+      "text": "Solicitó el adeudo directo del recibo."
+    }
+  },
+  "enajenacion": {
+    "definition": "Paso de una propiedad o un derecho a otra persona.",
+    "synonyms": [
+      "transmisión"
+    ],
+    "example": {
+      "word": "enajenación",
+      "text": "El contrato regula la enajenación del terreno."
+    },
+    "exampleSynonym": {
+      "word": "transmisión",
+      "text": "El contrato regula la transmisión del terreno."
+    }
+  },
+  "fidelizacion": {
+    "definition": "Acciones para que los clientes sigan comprando a una empresa.",
+    "synonyms": [
+      "retención de clientes"
+    ],
+    "example": {
+      "word": "fidelización",
+      "text": "La tienda mejoró su fidelización."
+    },
+    "exampleSynonym": {
+      "word": "retención de clientes",
+      "text": "La tienda mejoró su retención de clientes."
+    }
+  },
+  "ilacion": {
+    "definition": "Conexión lógica entre las partes de un discurso.",
+    "synonyms": [
+      "coherencia"
+    ],
+    "example": {
+      "word": "ilación",
+      "text": "El texto carece de ilación."
+    },
+    "exampleSynonym": {
+      "word": "coherencia",
+      "text": "El texto carece de coherencia."
+    }
+  },
+  "infestacion": {
+    "definition": "Presencia abundante de parásitos o animales dañinos.",
+    "synonyms": [
+      "plaga"
+    ],
+    "example": {
+      "word": "infestación",
+      "text": "Detectaron una infestación de insectos."
+    },
+    "exampleSynonym": {
+      "word": "plaga",
+      "text": "Detectaron una plaga de insectos."
+    }
+  },
+  "ratificacion": {
+    "definition": "Aprobación oficial de un acuerdo o decisión.",
+    "synonyms": [
+      "confirmación oficial"
+    ],
+    "example": {
+      "word": "ratificación",
+      "text": "Falta la ratificación del acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "confirmación oficial",
+      "text": "Falta la confirmación oficial del acuerdo."
+    }
+  },
+  "reccion": {
+    "definition": "Relación por la que una palabra determina la forma de otra.",
+    "synonyms": [
+      "régimen gramatical"
+    ],
+    "example": {
+      "word": "rección",
+      "text": "La clase estudia la rección verbal."
+    },
+    "exampleSynonym": {
+      "word": "régimen gramatical",
+      "text": "La clase estudia el régimen gramatical verbal."
+    }
+  },
+  "sedacion": {
+    "definition": "Uso de medicamentos para reducir la ansiedad o la conciencia.",
+    "synonyms": [
+      "reducción del estado de alerta"
+    ],
+    "example": {
+      "word": "sedación",
+      "text": "Le explicaron la sedación."
+    },
+    "exampleSynonym": {
+      "word": "reducción del estado de alerta",
+      "text": "Le explicaron la reducción del estado de alerta."
+    }
+  },
+  "subcontratacion": {
+    "definition": "Acuerdo para que otra empresa haga parte de un trabajo.",
+    "synonyms": [
+      "contratación de un tercero"
+    ],
+    "example": {
+      "word": "subcontratación",
+      "text": "La obra requiere subcontratación."
+    },
+    "exampleSynonym": {
+      "word": "contratación de un tercero",
+      "text": "La obra requiere la contratación de un tercero."
+    }
+  },
+  "suncion": {
+    "definition": "Consumo del pan y vino consagrados por el sacerdote en la misa.",
+    "synonyms": [
+      "comunión del celebrante"
+    ],
+    "example": {
+      "word": "sunción",
+      "text": "El texto explica la sunción."
+    },
+    "exampleSynonym": {
+      "word": "comunión del celebrante",
+      "text": "El texto explica la comunión del celebrante."
+    }
+  },
+  "certificacion": {
+    "definition": "Confirmación formal de que algo es cierto. También es el documento que lo confirma.",
+    "synonyms": [
+      "certificado"
+    ],
+    "example": {
+      "word": "certificación",
+      "text": "Pidió una certificación de estudios."
+    },
+    "exampleSynonym": {
+      "word": "certificado",
+      "text": "Pidió un certificado de estudios."
+    }
+  },
+  "compensacion": {
+    "definition": "Pago o beneficio por un daño, una pérdida o un trabajo.",
+    "synonyms": [
+      "indemnización"
+    ],
+    "example": {
+      "word": "compensación",
+      "text": "Recibió una compensación por el daño."
+    },
+    "exampleSynonym": {
+      "word": "indemnización",
+      "text": "Recibió una indemnización por el daño."
+    }
+  },
+  "comunicacion": {
+    "definition": "Intercambio de información o ideas. También puede ser un mensaje.",
+    "synonyms": [
+      "mensaje"
+    ],
+    "example": {
+      "word": "comunicación",
+      "text": "Llegó una comunicación del centro."
+    },
+    "exampleSynonym": {
+      "word": "mensaje",
+      "text": "Llegó un mensaje del centro."
+    }
+  },
+  "consideracion": {
+    "definition": "Respeto hacia alguien. También es tener algo en cuenta.",
+    "synonyms": [
+      "respeto"
+    ],
+    "example": {
+      "word": "consideración",
+      "text": "Lo trató con consideración."
+    },
+    "exampleSynonym": {
+      "word": "respeto",
+      "text": "Lo trató con respeto."
+    }
+  },
+  "elevacion": {
+    "definition": "Altura de un lugar sobre el nivel del mar.",
+    "synonyms": [
+      "altitud"
+    ],
+    "example": {
+      "word": "elevación",
+      "text": "La elevación del pueblo es considerable."
+    },
+    "exampleSynonym": {
+      "word": "altitud",
+      "text": "La altitud del pueblo es considerable."
+    }
+  },
+  "especulacion": {
+    "definition": "Idea sobre algo que no se conoce con certeza.",
+    "synonyms": [
+      "conjetura"
+    ],
+    "example": {
+      "word": "especulación",
+      "text": "La noticia era una especulación."
+    },
+    "exampleSynonym": {
+      "word": "conjetura",
+      "text": "La noticia era una conjetura."
+    }
+  },
+  "filtracion": {
+    "definition": "Paso de líquido o gas por una abertura o zona dañada.",
+    "synonyms": [
+      "fuga"
+    ],
+    "example": {
+      "word": "filtración",
+      "text": "Encontraron una filtración en el depósito."
+    },
+    "exampleSynonym": {
+      "word": "fuga",
+      "text": "Encontraron una fuga en el depósito."
+    }
+  },
+  "insolacion": {
+    "definition": "Enfermedad causada por exponerse demasiado al calor del sol.",
+    "synonyms": [
+      "enfermedad por calor"
+    ],
+    "example": {
+      "word": "insolación",
+      "text": "Sufrió una insolación durante la excursión."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad por calor",
+      "text": "Sufrió una enfermedad por calor durante la excursión."
+    }
+  },
+  "institucion": {
+    "definition": "Organización que cumple una función social, educativa o pública.",
+    "synonyms": [
+      "entidad"
+    ],
+    "example": {
+      "word": "institución",
+      "text": "La institución abrió una escuela."
+    },
+    "exampleSynonym": {
+      "word": "entidad",
+      "text": "La entidad abrió una escuela."
+    }
+  },
+  "integracion": {
+    "definition": "Incorporación de alguien a un grupo. También es unir varias partes.",
+    "synonyms": [
+      "incorporación"
+    ],
+    "example": {
+      "word": "integración",
+      "text": "Ayudaron a la integración de nuevos alumnos."
+    },
+    "exampleSynonym": {
+      "word": "incorporación",
+      "text": "Ayudaron a la incorporación de nuevos alumnos."
+    }
+  },
+  "ocultacion": {
+    "definition": "Acción de esconder algo para que otros no lo vean.",
+    "synonyms": [
+      "encubrimiento"
+    ],
+    "example": {
+      "word": "ocultación",
+      "text": "Investigan la ocultación de los documentos."
+    },
+    "exampleSynonym": {
+      "word": "encubrimiento",
+      "text": "Investigan el encubrimiento de los documentos."
+    }
+  },
+  "organizacion": {
+    "definition": "Preparación y orden de tareas o recursos para un fin.",
+    "synonyms": [
+      "planificación"
+    ],
+    "example": {
+      "word": "organización",
+      "text": "Mejoró la organización del trabajo."
+    },
+    "exampleSynonym": {
+      "word": "planificación",
+      "text": "Mejoró la planificación del trabajo."
+    }
+  },
+  "polucion": {
+    "definition": "Contaminación del aire, el agua o el suelo.",
+    "synonyms": [
+      "contaminación ambiental"
+    ],
+    "example": {
+      "word": "polución",
+      "text": "La ciudad combate la polución."
+    },
+    "exampleSynonym": {
+      "word": "contaminación ambiental",
+      "text": "La ciudad combate la contaminación ambiental."
+    }
+  },
+  "porcion": {
+    "definition": "Parte de un todo que se separa o se asigna.",
+    "synonyms": [
+      "parte"
+    ],
+    "example": {
+      "word": "porción",
+      "text": "Guardó una porción del pastel."
+    },
+    "exampleSynonym": {
+      "word": "parte",
+      "text": "Guardó una parte del pastel."
+    }
+  },
+  "prevencion": {
+    "definition": "Medidas que se toman para evitar un daño o problema.",
+    "synonyms": [
+      "protección"
+    ],
+    "example": {
+      "word": "prevención",
+      "text": "El centro trabaja en la prevención de lesiones."
+    },
+    "exampleSynonym": {
+      "word": "protección",
+      "text": "El centro trabaja en la protección frente a lesiones."
+    }
+  },
+  "suposicion": {
+    "definition": "Idea que se acepta como posible sin haberla comprobado.",
+    "synonyms": [
+      "conjetura"
+    ],
+    "example": {
+      "word": "suposición",
+      "text": "Era una simple suposición."
+    },
+    "exampleSynonym": {
+      "word": "conjetura",
+      "text": "Era una simple conjetura."
+    }
+  },
+  "transaccion": {
+    "definition": "Acuerdo o intercambio entre dos partes. En derecho, puede resolver una disputa.",
+    "synonyms": [
+      "trato"
+    ],
+    "example": {
+      "word": "transacción",
+      "text": "Cerraron la transacción ayer."
+    },
+    "exampleSynonym": {
+      "word": "trato",
+      "text": "Cerraron el trato ayer."
+    }
+  },
+  "violacion": {
+    "definition": "Incumplimiento de una ley o un derecho. También puede ser una agresión sexual.",
+    "synonyms": [
+      "quebrantamiento"
+    ],
+    "example": {
+      "word": "violación",
+      "text": "Denunció la violación de sus derechos."
+    },
+    "exampleSynonym": {
+      "word": "quebrantamiento",
+      "text": "Denunció el quebrantamiento de sus derechos."
+    }
+  },
+  "convalecencia": {
+    "definition": "Tiempo de recuperación después de una enfermedad o lesión.",
+    "synonyms": [
+      "periodo de recuperación"
+    ],
+    "example": {
+      "word": "convalecencia",
+      "text": "Pasó la convalecencia en casa."
+    },
+    "exampleSynonym": {
+      "word": "periodo de recuperación",
+      "text": "Pasó el periodo de recuperación en casa."
+    }
+  },
+  "medicolegal": {
+    "definition": "Relacionado con la medicina aplicada a asuntos legales.",
+    "synonyms": [
+      "médico-legal"
+    ],
+    "example": {
+      "word": "medicolegal",
+      "text": "El informe trata una cuestión medicolegal."
+    },
+    "exampleSynonym": {
+      "word": "médico-legal",
+      "text": "El informe trata una cuestión médico-legal."
+    }
+  },
+  "musicoterapia": {
+    "definition": "Uso de la música para ayudar a la salud o el bienestar.",
+    "synonyms": [
+      "terapia musical"
+    ],
+    "example": {
+      "word": "musicoterapia",
+      "text": "El centro ofrece musicoterapia."
+    },
+    "exampleSynonym": {
+      "word": "terapia musical",
+      "text": "El centro ofrece terapia musical."
+    }
+  },
+  "parafilia": {
+    "definition": "Interés sexual poco común. Por sí solo no indica un trastorno.",
+    "synonyms": [
+      "interés sexual atípico"
+    ],
+    "example": {
+      "word": "parafilia",
+      "text": "El artículo explica qué es una parafilia."
+    },
+    "exampleSynonym": {
+      "word": "interés sexual atípico",
+      "text": "El artículo explica qué es un interés sexual atípico."
+    }
+  },
+  "adjudicar": {
+    "definition": "Asignar oficialmente un contrato, premio o bien a alguien.",
+    "synonyms": [
+      "asignar oficialmente"
+    ],
+    "example": {
+      "word": "adjudicar",
+      "text": "Decidieron adjudicar el contrato."
+    },
+    "exampleSynonym": {
+      "word": "asignar oficialmente",
+      "text": "Decidieron asignar oficialmente el contrato."
+    }
+  },
+  "admisibilidad": {
+    "definition": "Posibilidad de aceptar algo porque cumple los requisitos.",
+    "synonyms": [
+      "posibilidad de aceptar"
+    ],
+    "example": {
+      "word": "admisibilidad",
+      "text": "El juez examinó la admisibilidad de la prueba."
+    },
+    "exampleSynonym": {
+      "word": "posibilidad de aceptar",
+      "text": "El juez examinó la posibilidad de aceptar la prueba."
+    }
+  },
+  "alegalidad": {
+    "definition": "Situación de algo que carece de una norma específica.",
+    "synonyms": [
+      "falta de regulación específica"
+    ],
+    "example": {
+      "word": "alegalidad",
+      "text": "El debate trata la alegalidad."
+    },
+    "exampleSynonym": {
+      "word": "falta de regulación específica",
+      "text": "El debate trata la falta de regulación específica."
+    }
+  },
+  "amparar": {
+    "definition": "Proteger o respaldar a alguien frente a un daño o una injusticia.",
+    "synonyms": [
+      "proteger"
+    ],
+    "example": {
+      "word": "amparar",
+      "text": "La ley busca amparar a la familia."
+    },
+    "exampleSynonym": {
+      "word": "proteger",
+      "text": "La ley busca proteger a la familia."
+    }
+  },
+  "asegurador": {
+    "definition": "Persona o entidad que cubre riesgos a cambio de un pago.",
+    "synonyms": [
+      "entidad de seguros"
+    ],
+    "example": {
+      "word": "asegurador",
+      "text": "El asegurador respondió a la consulta."
+    },
+    "exampleSynonym": {
+      "word": "entidad de seguros",
+      "text": "La entidad de seguros respondió a la consulta."
+    }
+  },
+  "asistencial": {
+    "definition": "Relacionado con la atención y ayuda a personas.",
+    "synonyms": [
+      "de atención"
+    ],
+    "example": {
+      "word": "asistencial",
+      "text": "El centro amplió su servicio asistencial."
+    },
+    "exampleSynonym": {
+      "word": "de atención",
+      "text": "El centro amplió su servicio de atención."
+    }
+  },
+  "contraseguro": {
+    "definition": "Seguro que puede devolver los pagos hechos por el asegurado.",
+    "synonyms": [
+      "seguro con devolución de primas"
+    ],
+    "example": {
+      "word": "contraseguro",
+      "text": "Contrató un contraseguro."
+    },
+    "exampleSynonym": {
+      "word": "seguro con devolución de primas",
+      "text": "Contrató un seguro con devolución de primas."
+    }
+  },
+  "contratransferencia": {
+    "definition": "Reacciones emocionales del terapeuta hacia la persona que atiende.",
+    "synonyms": [
+      "reacción del terapeuta"
+    ],
+    "example": {
+      "word": "contratransferencia",
+      "text": "La terapeuta revisó su contratransferencia."
+    },
+    "exampleSynonym": {
+      "word": "reacción del terapeuta",
+      "text": "La terapeuta revisó su reacción del terapeuta."
+    }
+  },
+  "cuasicontrato": {
+    "definition": "Hecho voluntario y legal que crea obligaciones sin un contrato previo.",
+    "synonyms": [
+      "hecho lícito generador de obligaciones"
+    ],
+    "example": {
+      "word": "cuasicontrato",
+      "text": "El curso estudia el cuasicontrato."
+    },
+    "exampleSynonym": {
+      "word": "hecho lícito generador de obligaciones",
+      "text": "El curso estudia el hecho lícito generador de obligaciones."
+    }
+  },
+  "desamparo": {
+    "definition": "Falta de la protección o ayuda que alguien necesita.",
+    "synonyms": [
+      "falta de protección"
+    ],
+    "example": {
+      "word": "desamparo",
+      "text": "El niño estaba en desamparo."
+    },
+    "exampleSynonym": {
+      "word": "falta de protección",
+      "text": "El niño estaba en una situación de falta de protección."
+    }
+  },
+  "desautorizar": {
+    "definition": "Retirar a alguien su permiso o respaldo. También es contradecirlo públicamente.",
+    "synonyms": [
+      "retirar la autorización"
+    ],
+    "example": {
+      "word": "desautorizar",
+      "text": "Decidieron desautorizar la actividad."
+    },
+    "exampleSynonym": {
+      "word": "retirar la autorización",
+      "text": "Decidieron retirar la autorización para la actividad."
+    }
+  },
+  "discapacitar": {
+    "definition": "Causar una limitación de las capacidades de una persona.",
+    "synonyms": [
+      "causar una discapacidad"
+    ],
+    "example": {
+      "word": "discapacitar",
+      "text": "La lesión puede discapacitar al paciente."
+    },
+    "exampleSynonym": {
+      "word": "causar una discapacidad",
+      "text": "La lesión puede causar una discapacidad al paciente."
+    }
+  },
+  "electroterapia": {
+    "definition": "Uso de estímulos eléctricos como tratamiento de salud.",
+    "synonyms": [
+      "terapia eléctrica"
+    ],
+    "example": {
+      "word": "electroterapia",
+      "text": "La clínica ofrece electroterapia."
+    },
+    "exampleSynonym": {
+      "word": "terapia eléctrica",
+      "text": "La clínica ofrece terapia eléctrica."
+    }
+  },
+  "ergoterapia": {
+    "definition": "Tratamiento con actividades para recuperar habilidades y autonomía.",
+    "synonyms": [
+      "terapia ocupacional"
+    ],
+    "example": {
+      "word": "ergoterapia",
+      "text": "El centro ofrece ergoterapia."
+    },
+    "exampleSynonym": {
+      "word": "terapia ocupacional",
+      "text": "El centro ofrece terapia ocupacional."
+    }
+  },
+  "hidroterapia": {
+    "definition": "Uso del agua como tratamiento de salud.",
+    "synonyms": [
+      "terapia con agua"
+    ],
+    "example": {
+      "word": "hidroterapia",
+      "text": "La clínica ofrece hidroterapia."
+    },
+    "exampleSynonym": {
+      "word": "terapia con agua",
+      "text": "La clínica ofrece terapia con agua."
+    }
+  },
+  "ilegalidad": {
+    "definition": "Condición de algo que va contra la ley.",
+    "synonyms": [
+      "carácter ilegal"
+    ],
+    "example": {
+      "word": "ilegalidad",
+      "text": "El juez confirmó la ilegalidad del acto."
+    },
+    "exampleSynonym": {
+      "word": "carácter ilegal",
+      "text": "El juez confirmó el carácter ilegal del acto."
+    }
+  },
+  "inaccesibilidad": {
+    "definition": "Dificultad o imposibilidad para llegar a un lugar o usar algo.",
+    "synonyms": [
+      "falta de acceso"
+    ],
+    "example": {
+      "word": "inaccesibilidad",
+      "text": "Denunció la inaccesibilidad del edificio."
+    },
+    "exampleSynonym": {
+      "word": "falta de acceso",
+      "text": "Denunció la falta de acceso al edificio."
+    }
+  },
+  "invulnerabilidad": {
+    "definition": "Imposibilidad de sufrir daño. También puede ser gran resistencia al daño.",
+    "synonyms": [
+      "resistencia al daño"
+    ],
+    "example": {
+      "word": "invulnerabilidad",
+      "text": "El personaje presume de invulnerabilidad."
+    },
+    "exampleSynonym": {
+      "word": "resistencia al daño",
+      "text": "El personaje presume de su resistencia al daño."
+    }
+  },
+  "laborable": {
+    "definition": "Que se cuenta como día de trabajo y no es festivo.",
+    "synonyms": [
+      "día de trabajo"
+    ],
+    "example": {
+      "word": "laborable",
+      "text": "El plazo acaba en un día laborable."
+    },
+    "exampleSynonym": {
+      "word": "día de trabajo",
+      "text": "El plazo acaba en un día de trabajo."
+    }
+  },
+  "legalismo": {
+    "definition": "Aplicación rígida de la ley sin atender a su propósito.",
+    "synonyms": [
+      "formalismo jurídico"
+    ],
+    "example": {
+      "word": "legalismo",
+      "text": "El autor critica el legalismo."
+    },
+    "exampleSynonym": {
+      "word": "formalismo jurídico",
+      "text": "El autor critica el formalismo jurídico."
+    }
+  },
+  "medicamentar": {
+    "definition": "Dar medicamentos a alguien para tratarlo.",
+    "synonyms": [
+      "medicar"
+    ],
+    "example": {
+      "word": "medicamentar",
+      "text": "La médica decidió medicamentar al paciente."
+    },
+    "exampleSynonym": {
+      "word": "medicar",
+      "text": "La médica decidió medicar al paciente."
+    }
+  },
+  "mediopensionado": {
+    "definition": "Servicio que incluye una comida además del alojamiento.",
+    "synonyms": [
+      "media pensión"
+    ],
+    "example": {
+      "word": "mediopensionado",
+      "text": "El hotel ofrece mediopensionado."
+    },
+    "exampleSynonym": {
+      "word": "media pensión",
+      "text": "El hotel ofrece media pensión."
+    }
+  },
+  "precontrato": {
+    "definition": "Acuerdo para firmar otro contrato más adelante.",
+    "synonyms": [
+      "acuerdo previo"
+    ],
+    "example": {
+      "word": "precontrato",
+      "text": "Firmaron un precontrato de venta."
+    },
+    "exampleSynonym": {
+      "word": "acuerdo previo",
+      "text": "Firmaron un acuerdo previo de venta."
+    }
+  },
+  "prejubilar": {
+    "definition": "Retirar a alguien del trabajo antes de la edad habitual.",
+    "synonyms": [
+      "jubilar antes de tiempo"
+    ],
+    "example": {
+      "word": "prejubilar",
+      "text": "La empresa decidió prejubilar al empleado."
+    },
+    "exampleSynonym": {
+      "word": "jubilar antes de tiempo",
+      "text": "La empresa decidió jubilar antes de tiempo al empleado."
+    }
+  },
+  "arbitrar": {
+    "definition": "Actuar como árbitro para resolver una disputa o dirigir un encuentro.",
+    "synonyms": [
+      "dirigir como árbitro"
+    ],
+    "example": {
+      "word": "arbitrar",
+      "text": "Le pidieron arbitrar el partido."
+    },
+    "exampleSynonym": {
+      "word": "dirigir como árbitro",
+      "text": "Le pidieron dirigir como árbitro el partido."
+    }
+  },
+  "aromatoterapia": {
+    "definition": "Uso de aromas para favorecer la relajación o el bienestar.",
+    "synonyms": [
+      "aromaterapia"
+    ],
+    "example": {
+      "word": "aromatoterapia",
+      "text": "El centro ofrece aromatoterapia."
+    },
+    "exampleSynonym": {
+      "word": "aromaterapia",
+      "text": "El centro ofrece aromaterapia."
+    }
+  },
+  "cinesiterapia": {
+    "definition": "Tratamiento con movimientos y ejercicios del cuerpo.",
+    "synonyms": [
+      "terapia por el movimiento"
+    ],
+    "example": {
+      "word": "cinesiterapia",
+      "text": "Le indicaron cinesiterapia."
+    },
+    "exampleSynonym": {
+      "word": "terapia por el movimiento",
+      "text": "Le indicaron terapia por el movimiento."
+    }
+  },
+  "cobaltoterapia": {
+    "definition": "Tratamiento de tumores con radiación de cobalto.",
+    "synonyms": [
+      "radioterapia con cobalto"
+    ],
+    "example": {
+      "word": "cobaltoterapia",
+      "text": "El texto describe la cobaltoterapia."
+    },
+    "exampleSynonym": {
+      "word": "radioterapia con cobalto",
+      "text": "El texto describe la radioterapia con cobalto."
+    }
+  },
+  "cobertor": {
+    "definition": "Tela que cubre algo para protegerlo o darle calor.",
+    "synonyms": [
+      "manta"
+    ],
+    "example": {
+      "word": "cobertor",
+      "text": "Puso un cobertor en la cama."
+    },
+    "exampleSynonym": {
+      "word": "manta",
+      "text": "Puso una manta en la cama."
+    }
+  },
+  "consumismo": {
+    "definition": "Tendencia a comprar más de lo necesario.",
+    "synonyms": [
+      "consumo excesivo"
+    ],
+    "example": {
+      "word": "consumismo",
+      "text": "El ensayo critica el consumismo."
+    },
+    "exampleSynonym": {
+      "word": "consumo excesivo",
+      "text": "El ensayo critica el consumo excesivo."
+    }
+  },
+  "desadeudar": {
+    "definition": "Librar a alguien de una deuda.",
+    "synonyms": [
+      "librar de una deuda"
+    ],
+    "example": {
+      "word": "desadeudar",
+      "text": "El acuerdo logró desadeudar a la familia."
+    },
+    "exampleSynonym": {
+      "word": "librar de una deuda",
+      "text": "El acuerdo logró librar de una deuda a la familia."
+    }
+  },
+  "desalquilar": {
+    "definition": "Poner fin a un alquiler.",
+    "synonyms": [
+      "dejar de alquilar"
+    ],
+    "example": {
+      "word": "desalquilar",
+      "text": "Decidió desalquilar la vivienda."
+    },
+    "exampleSynonym": {
+      "word": "dejar de alquilar",
+      "text": "Decidió dejar de alquilar la vivienda."
+    }
+  },
+  "videncia": {
+    "definition": "Supuesto don de conocer hechos mediante poderes paranormales.",
+    "synonyms": [
+      "clarividencia"
+    ],
+    "example": {
+      "word": "videncia",
+      "text": "El libro habla de la videncia."
+    },
+    "exampleSynonym": {
+      "word": "clarividencia",
+      "text": "El libro habla de la clarividencia."
+    }
+  },
+  "competencia": {
+    "definition": "Capacidad para hacer algo. También puede ser rivalidad o autoridad legal.",
+    "synonyms": [
+      "aptitud"
+    ],
+    "example": {
+      "word": "competencia",
+      "text": "Demostró competencia para el puesto."
+    },
+    "exampleSynonym": {
+      "word": "aptitud",
+      "text": "Demostró aptitud para el puesto."
+    }
+  },
+  "diligencia": {
+    "definition": "Cuidado y atención al hacer algo con rapidez.",
+    "synonyms": [
+      "esmero"
+    ],
+    "example": {
+      "word": "diligencia",
+      "text": "Trabajó con diligencia."
+    },
+    "exampleSynonym": {
+      "word": "esmero",
+      "text": "Trabajó con esmero."
+    }
+  },
+  "dolencia": {
+    "definition": "Enfermedad o molestia que afecta a la salud.",
+    "synonyms": [
+      "padecimiento"
+    ],
+    "example": {
+      "word": "dolencia",
+      "text": "Consultó por una dolencia leve."
+    },
+    "exampleSynonym": {
+      "word": "padecimiento",
+      "text": "Consultó por un padecimiento leve."
+    }
+  },
+  "evidencia": {
+    "definition": "Prueba o indicio de que algo ocurrió o es cierto.",
+    "synonyms": [
+      "prueba"
+    ],
+    "example": {
+      "word": "evidencia",
+      "text": "Encontraron evidencia del error."
+    },
+    "exampleSynonym": {
+      "word": "prueba",
+      "text": "Encontraron una prueba del error."
+    }
+  },
+  "desamparar": {
+    "definition": "Dejar a alguien sin la protección que necesita.",
+    "synonyms": [
+      "dejar sin protección"
+    ],
+    "example": {
+      "word": "desamparar",
+      "text": "La familia temía desamparar al niño."
+    },
+    "exampleSynonym": {
+      "word": "dejar sin protección",
+      "text": "La familia temía dejar sin protección al niño."
+    }
+  },
+  "desasegurar": {
+    "definition": "Quitar la seguridad de algo. En seguros, cancelar la cobertura.",
+    "synonyms": [
+      "cancelar el seguro"
+    ],
+    "example": {
+      "word": "desasegurar",
+      "text": "Decidió desasegurar el coche."
+    },
+    "exampleSynonym": {
+      "word": "cancelar el seguro",
+      "text": "Decidió cancelar el seguro del coche."
+    }
+  },
+  "desasistir": {
+    "definition": "Dejar de dar ayuda o atención a alguien.",
+    "synonyms": [
+      "desatender"
+    ],
+    "example": {
+      "word": "desasistir",
+      "text": "No quiso desasistir a sus pacientes."
+    },
+    "exampleSynonym": {
+      "word": "desatender",
+      "text": "No quiso desatender a sus pacientes."
+    }
+  },
+  "fitoterapia": {
+    "definition": "Uso de plantas medicinales para tratar problemas de salud.",
+    "synonyms": [
+      "tratamiento con plantas medicinales"
+    ],
+    "example": {
+      "word": "fitoterapia",
+      "text": "El curso estudia la fitoterapia."
+    },
+    "exampleSynonym": {
+      "word": "tratamiento con plantas medicinales",
+      "text": "El curso estudia el tratamiento con plantas medicinales."
+    }
+  },
+  "jubilar": {
+    "definition": "Retirar a alguien de su trabajo por edad o antigüedad.",
+    "synonyms": [
+      "retirar del servicio"
+    ],
+    "example": {
+      "word": "jubilar",
+      "text": "Decidieron jubilar al funcionario."
+    },
+    "exampleSynonym": {
+      "word": "retirar del servicio",
+      "text": "Decidieron retirar del servicio al funcionario."
+    }
+  },
+  "kinesiterapia": {
+    "definition": "Tratamiento con movimientos y ejercicios para recuperar funciones del cuerpo.",
+    "synonyms": [
+      "terapia con movimiento"
+    ],
+    "example": {
+      "word": "kinesiterapia",
+      "text": "Le indicaron kinesiterapia."
+    },
+    "exampleSynonym": {
+      "word": "terapia con movimiento",
+      "text": "Le indicaron terapia con movimiento."
+    }
+  },
+  "laborismo": {
+    "definition": "Movimiento político vinculado al Partido Laborista británico.",
+    "synonyms": [
+      "movimiento laborista"
+    ],
+    "example": {
+      "word": "laborismo",
+      "text": "El libro analiza el laborismo."
+    },
+    "exampleSynonym": {
+      "word": "movimiento laborista",
+      "text": "El libro analiza el movimiento laborista."
+    }
+  },
+  "laborterapia": {
+    "definition": "Uso de actividades de trabajo como parte de un tratamiento.",
+    "synonyms": [
+      "terapia mediante el trabajo"
+    ],
+    "example": {
+      "word": "laborterapia",
+      "text": "El centro ofrece laborterapia."
+    },
+    "exampleSynonym": {
+      "word": "terapia mediante el trabajo",
+      "text": "El centro ofrece terapia mediante el trabajo."
+    }
+  },
+  "licenciatura": {
+    "definition": "Estudios universitarios que llevan al título de licenciado.",
+    "synonyms": [
+      "título universitario"
+    ],
+    "example": {
+      "word": "licenciatura",
+      "text": "Terminó la licenciatura en junio."
+    },
+    "exampleSynonym": {
+      "word": "título universitario",
+      "text": "Obtuvo el título universitario en junio."
+    }
+  },
+  "mampara": {
+    "definition": "Panel que separa espacios dentro de una habitación.",
+    "synonyms": [
+      "separador"
+    ],
+    "example": {
+      "word": "mampara",
+      "text": "Instalaron una mampara en el baño."
+    },
+    "exampleSynonym": {
+      "word": "separador",
+      "text": "Instalaron un separador en el baño."
+    }
+  },
+  "masoterapia": {
+    "definition": "Uso de masajes para tratar molestias o problemas de salud.",
+    "synonyms": [
+      "terapia con masajes"
+    ],
+    "example": {
+      "word": "masoterapia",
+      "text": "La clínica ofrece masoterapia."
+    },
+    "exampleSynonym": {
+      "word": "terapia con masajes",
+      "text": "La clínica ofrece terapia con masajes."
+    }
+  },
+  "mecanoterapia": {
+    "definition": "Tratamiento físico con aparatos mecánicos y ejercicios.",
+    "synonyms": [
+      "terapia con aparatos"
+    ],
+    "example": {
+      "word": "mecanoterapia",
+      "text": "El centro utiliza mecanoterapia."
+    },
+    "exampleSynonym": {
+      "word": "terapia con aparatos",
+      "text": "El centro utiliza terapia con aparatos."
+    }
+  },
+  "beneficial": {
+    "definition": "Relacionado con un beneficio de la Iglesia, como un cargo con ingresos.",
+    "synonyms": [
+      "relativo a un beneficio eclesiástico"
+    ],
+    "example": {
+      "word": "beneficial",
+      "text": "El texto explica el cargo beneficial."
+    },
+    "exampleSynonym": {
+      "word": "relativo a un beneficio eclesiástico",
+      "text": "El texto explica el cargo relativo a un beneficio eclesiástico."
+    }
+  },
+  "cofinanciar": {
+    "definition": "Pagar algo entre varias personas o entidades.",
+    "synonyms": [
+      "financiar conjuntamente"
+    ],
+    "example": {
+      "word": "cofinanciar",
+      "text": "Los socios decidieron cofinanciar el proyecto."
+    },
+    "exampleSynonym": {
+      "word": "financiar conjuntamente",
+      "text": "Los socios decidieron financiar conjuntamente el proyecto."
+    }
+  },
+  "contratenor": {
+    "definition": "Cantante masculino con voz de registro muy agudo.",
+    "synonyms": [
+      "cantante de voz aguda"
+    ],
+    "example": {
+      "word": "contratenor",
+      "text": "El contratenor cantó en la ópera."
+    },
+    "exampleSynonym": {
+      "word": "cantante de voz aguda",
+      "text": "El cantante de voz aguda cantó en la ópera."
+    }
+  },
+  "contratreta": {
+    "definition": "Truco que se usa para frustrar otro engaño.",
+    "synonyms": [
+      "ardid contra otro ardid"
+    ],
+    "example": {
+      "word": "contratreta",
+      "text": "La novela cuenta su contratreta."
+    },
+    "exampleSynonym": {
+      "word": "ardid contra otro ardid",
+      "text": "La novela cuenta su ardid contra otro ardid."
+    }
+  },
+  "financiero": {
+    "definition": "Relacionado con el dinero, los gastos o las inversiones.",
+    "synonyms": [
+      "relativo a las finanzas"
+    ],
+    "example": {
+      "word": "financiero",
+      "text": "Revisó el informe financiero."
+    },
+    "exampleSynonym": {
+      "word": "relativo a las finanzas",
+      "text": "Revisó el informe relativo a las finanzas."
+    }
+  },
+  "deslegalizar": {
+    "definition": "Quitar a algo su condición de legal.",
+    "synonyms": [
+      "privar de legalidad"
+    ],
+    "example": {
+      "word": "deslegalizar",
+      "text": "El debate trata de deslegalizar la medida."
+    },
+    "exampleSynonym": {
+      "word": "privar de legalidad",
+      "text": "El debate trata de privar de legalidad a la medida."
+    }
+  },
+  "laboral": {
+    "definition": "Relacionado con el trabajo y sus condiciones.",
+    "synonyms": [
+      "del trabajo"
+    ],
+    "example": {
+      "word": "laboral",
+      "text": "Pidió asesoramiento laboral."
+    },
+    "exampleSynonym": {
+      "word": "del trabajo",
+      "text": "Pidió asesoramiento del trabajo."
+    }
+  },
+  "legalidad": {
+    "definition": "Cumplimiento de lo que establece la ley.",
+    "synonyms": [
+      "ajuste a la ley"
+    ],
+    "example": {
+      "word": "legalidad",
+      "text": "El juez examinó la legalidad del acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "ajuste a la ley",
+      "text": "El juez examinó el ajuste a la ley del acuerdo."
+    }
+  },
+  "legalizar": {
+    "definition": "Dar a algo validez según la ley.",
+    "synonyms": [
+      "regularizar"
+    ],
+    "example": {
+      "word": "legalizar",
+      "text": "Solicitó legalizar su situación."
+    },
+    "exampleSynonym": {
+      "word": "regularizar",
+      "text": "Solicitó regularizar su situación."
+    }
+  },
+  "medicinal": {
+    "definition": "Relacionado con la medicina o útil para tratar una enfermedad.",
+    "synonyms": [
+      "curativo"
+    ],
+    "example": {
+      "word": "medicinal",
+      "text": "La planta tiene uso medicinal."
+    },
+    "exampleSynonym": {
+      "word": "curativo",
+      "text": "La planta tiene uso curativo."
+    }
+  },
+  "prejuzgar": {
+    "definition": "Juzgar a alguien o algo antes de conocer bien los hechos.",
+    "synonyms": [
+      "decidir de antemano"
+    ],
+    "example": {
+      "word": "prejuzgar",
+      "text": "No debemos prejuzgar el resultado."
+    },
+    "exampleSynonym": {
+      "word": "decidir de antemano",
+      "text": "No debemos decidir de antemano el resultado."
+    }
+  },
+  "residenciar": {
+    "definition": "Antes, pedir cuentas a quien ocupó un cargo público. También, fijar residencia.",
+    "synonyms": [
+      "tomar cuenta de la gestión"
+    ],
+    "example": {
+      "word": "residenciar",
+      "text": "El texto explica cómo residenciar al funcionario."
+    },
+    "exampleSynonym": {
+      "word": "tomar cuenta de la gestión",
+      "text": "El texto explica cómo tomar cuenta de la gestión del funcionario."
+    }
+  },
+  "sancionar": {
+    "definition": "Aprobar una ley o autorizar algo. También es castigar una falta.",
+    "synonyms": [
+      "castigar"
+    ],
+    "example": {
+      "word": "sancionar",
+      "text": "El comité decidió sancionar la falta."
+    },
+    "exampleSynonym": {
+      "word": "castigar",
+      "text": "El comité decidió castigar la falta."
+    }
+  },
+  "semielaborado": {
+    "definition": "Que solo ha pasado por parte del proceso de fabricación.",
+    "synonyms": [
+      "parcialmente elaborado"
+    ],
+    "example": {
+      "word": "semielaborado",
+      "text": "Compraron un producto semielaborado."
+    },
+    "exampleSynonym": {
+      "word": "parcialmente elaborado",
+      "text": "Compraron un producto parcialmente elaborado."
+    }
+  },
+  "subemplear": {
+    "definition": "Dar a alguien un trabajo inferior a su capacidad o preparación.",
+    "synonyms": [
+      "emplear por debajo de su capacidad"
+    ],
+    "example": {
+      "word": "subemplear",
+      "text": "La empresa podría subemplear a profesionales cualificados."
+    },
+    "exampleSynonym": {
+      "word": "emplear por debajo de su capacidad",
+      "text": "La empresa podría emplear por debajo de su capacidad a profesionales cualificados."
+    }
+  },
+  "subsidiar": {
+    "definition": "Dar dinero público para ayudar a una persona o actividad.",
+    "synonyms": [
+      "subvencionar"
+    ],
+    "example": {
+      "word": "subsidiar",
+      "text": "El municipio decidió subsidiar el transporte."
+    },
+    "exampleSynonym": {
+      "word": "subvencionar",
+      "text": "El municipio decidió subvencionar el transporte."
+    }
+  },
+  "subsidiaridad": {
+    "definition": "Ayuda de una autoridad superior cuando la inferior no puede actuar.",
+    "synonyms": [
+      "subsidiariedad"
+    ],
+    "example": {
+      "word": "subsidiaridad",
+      "text": "El acuerdo respeta la subsidiaridad."
+    },
+    "exampleSynonym": {
+      "word": "subsidiariedad",
+      "text": "El acuerdo respeta la subsidiariedad."
+    }
+  },
+  "reelaborar": {
+    "definition": "Preparar algo otra vez con cambios.",
+    "synonyms": [
+      "rehacer"
+    ],
+    "example": {
+      "word": "reelaborar",
+      "text": "Tuvieron que reelaborar el informe."
+    },
+    "exampleSynonym": {
+      "word": "rehacer",
+      "text": "Tuvieron que rehacer el informe."
+    }
+  }
+}
