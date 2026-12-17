@@ -258833,9 +258833,7 @@
   },
   {
     "entry": "alicuota-tributaria",
-    "remove": [
-      "tasa del impuesto (según el país)"
-    ],
+    "remove": [],
     "set": {
       "synonyms": [
         "tipo impositivo",

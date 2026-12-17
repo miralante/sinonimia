@@ -1,0 +1,1402 @@
+{
+  "ciberseguridad": {
+    "definition": "Protección de sistemas y datos frente a daños o accesos no autorizados.",
+    "synonyms": [
+      "seguridad informática"
+    ],
+    "example": {
+      "word": "ciberseguridad",
+      "text": "Mejoraron la ciberseguridad."
+    },
+    "exampleSynonym": {
+      "word": "seguridad informática",
+      "text": "Mejoraron la seguridad informática."
+    }
+  },
+  "comparecencia": {
+    "definition": "Presentación de alguien ante una autoridad.",
+    "synonyms": [
+      "asistencia ante una autoridad"
+    ],
+    "example": {
+      "word": "comparecencia",
+      "text": "Confirmó su comparecencia."
+    },
+    "exampleSynonym": {
+      "word": "asistencia ante una autoridad",
+      "text": "Confirmó su asistencia ante una autoridad."
+    }
+  },
+  "contrademanda": {
+    "definition": "Demanda que presenta la parte demandada contra quien inició el proceso.",
+    "synonyms": [
+      "reconvención"
+    ],
+    "example": {
+      "word": "contrademanda",
+      "text": "Presentó una contrademanda."
+    },
+    "exampleSynonym": {
+      "word": "reconvención",
+      "text": "Presentó una reconvención."
+    }
+  },
+  "jurisdiccional": {
+    "definition": "Relacionado con la autoridad de jueces y tribunales.",
+    "synonyms": [
+      "de los tribunales"
+    ],
+    "example": {
+      "word": "jurisdiccional",
+      "text": "Revisó la decisión jurisdiccional."
+    },
+    "exampleSynonym": {
+      "word": "de los tribunales",
+      "text": "Revisó la decisión de los tribunales."
+    }
+  },
+  "homologar": {
+    "definition": "Dar a dos cosas el mismo valor o nivel.",
+    "synonyms": [
+      "equiparar"
+    ],
+    "example": {
+      "word": "homologar",
+      "text": "Decidieron homologar los títulos."
+    },
+    "exampleSynonym": {
+      "word": "equiparar",
+      "text": "Decidieron equiparar los títulos."
+    }
+  },
+  "patrimonial": {
+    "definition": "Relacionado con los bienes y derechos de una persona o entidad.",
+    "synonyms": [
+      "relativa a los bienes"
+    ],
+    "example": {
+      "word": "patrimonial",
+      "text": "Declaró su situación patrimonial."
+    },
+    "exampleSynonym": {
+      "word": "relativa a los bienes",
+      "text": "Declaró su situación relativa a los bienes."
+    }
+  },
+  "presupuestar": {
+    "definition": "Calcular por adelantado los ingresos y gastos previstos.",
+    "synonyms": [
+      "estimar"
+    ],
+    "example": {
+      "word": "presupuestar",
+      "text": "Van a presupuestar los gastos."
+    },
+    "exampleSynonym": {
+      "word": "estimar",
+      "text": "Van a estimar los gastos."
+    }
+  },
+  "presupuestario": {
+    "definition": "Relacionado con los ingresos y gastos previstos en un presupuesto.",
+    "synonyms": [
+      "relativo al presupuesto"
+    ],
+    "example": {
+      "word": "presupuestario",
+      "text": "Leyó el informe presupuestario."
+    },
+    "exampleSynonym": {
+      "word": "relativo al presupuesto",
+      "text": "Leyó el informe relativo al presupuesto."
+    }
+  },
+  "custodiar": {
+    "definition": "Guardar o vigilar algo o a alguien para protegerlo.",
+    "synonyms": [
+      "vigilar"
+    ],
+    "example": {
+      "word": "custodiar",
+      "text": "Decidieron custodiar los documentos."
+    },
+    "exampleSynonym": {
+      "word": "vigilar",
+      "text": "Decidieron vigilar los documentos."
+    }
+  },
+  "juridico": {
+    "definition": "Relacionado con el derecho o las leyes.",
+    "synonyms": [
+      "legal"
+    ],
+    "example": {
+      "word": "jurídico",
+      "text": "Consultó un texto jurídico."
+    },
+    "exampleSynonym": {
+      "word": "legal",
+      "text": "Consultó un texto legal."
+    }
+  },
+  "testimoniar": {
+    "definition": "Dar una declaración sobre unos hechos.",
+    "synonyms": [
+      "declarar"
+    ],
+    "example": {
+      "word": "testimoniar",
+      "text": "Decidió testimoniar ante el juez."
+    },
+    "exampleSynonym": {
+      "word": "declarar",
+      "text": "Decidió declarar ante el juez."
+    }
+  },
+  "convalidacion": {
+    "definition": "Reconocimiento oficial de la validez de estudios o documentos.",
+    "synonyms": [
+      "reconocimiento de validez"
+    ],
+    "example": {
+      "word": "convalidación",
+      "text": "Solicitó la convalidación de estudios."
+    },
+    "exampleSynonym": {
+      "word": "reconocimiento de validez",
+      "text": "Solicitó el reconocimiento de validez de estudios."
+    }
+  },
+  "patologia": {
+    "definition": "Estudio médico de las enfermedades. También puede nombrar una enfermedad.",
+    "synonyms": [
+      "estudio de enfermedades"
+    ],
+    "example": {
+      "word": "patología",
+      "text": "Estudió patología."
+    },
+    "exampleSynonym": {
+      "word": "estudio de enfermedades",
+      "text": "Estudió el estudio de enfermedades."
+    }
+  },
+  "psicoterapeuta": {
+    "definition": "Profesional que ayuda a tratar problemas emocionales mediante psicoterapia.",
+    "synonyms": [
+      "especialista en psicoterapia"
+    ],
+    "example": {
+      "word": "psicoterapeuta",
+      "text": "Consultó al psicoterapeuta."
+    },
+    "exampleSynonym": {
+      "word": "especialista en psicoterapia",
+      "text": "Consultó al especialista en psicoterapia."
+    }
+  },
+  "psiquiatra": {
+    "definition": "Médico que trata problemas de salud mental.",
+    "synonyms": [
+      "especialista en psiquiatría"
+    ],
+    "example": {
+      "word": "psiquiatra",
+      "text": "Visitó al psiquiatra."
+    },
+    "exampleSynonym": {
+      "word": "especialista en psiquiatría",
+      "text": "Visitó al especialista en psiquiatría."
+    }
+  },
+  "psiquiatrico": {
+    "definition": "Relacionado con la psiquiatría o la atención de la salud mental.",
+    "synonyms": [
+      "de salud mental"
+    ],
+    "example": {
+      "word": "psiquiátrico",
+      "text": "Recibió tratamiento psiquiátrico."
+    },
+    "exampleSynonym": {
+      "word": "de salud mental",
+      "text": "Recibió tratamiento de salud mental."
+    }
+  },
+  "caja-de-ahorros": {
+    "definition": "Entidad financiera que recibe ahorros y puede ofrecer préstamos.",
+    "synonyms": [
+      "entidad de ahorro"
+    ],
+    "example": {
+      "word": "caja de ahorros",
+      "text": "Visitó la caja de ahorros."
+    },
+    "exampleSynonym": {
+      "word": "entidad de ahorro",
+      "text": "Visitó la entidad de ahorro."
+    }
+  },
+  "transferencia-bancaria": {
+    "definition": "Envío de dinero de una cuenta bancaria a otra.",
+    "synonyms": [
+      "traspaso bancario"
+    ],
+    "example": {
+      "word": "transferencia bancaria",
+      "text": "Hizo una transferencia bancaria."
+    },
+    "exampleSynonym": {
+      "word": "traspaso bancario",
+      "text": "Hizo un traspaso bancario."
+    }
+  },
+  "demanda-de-divorcio": {
+    "definition": "Solicitud ante un tribunal para poner fin a un matrimonio.",
+    "synonyms": [
+      "solicitud judicial de divorcio"
+    ],
+    "example": {
+      "word": "demanda de divorcio",
+      "text": "Presentó una demanda de divorcio."
+    },
+    "exampleSynonym": {
+      "word": "solicitud judicial de divorcio",
+      "text": "Presentó una solicitud judicial de divorcio."
+    }
+  },
+  "sentencia-de-divorcio": {
+    "definition": "Decisión de un juez que declara el divorcio.",
+    "synonyms": [
+      "resolución judicial de divorcio"
+    ],
+    "example": {
+      "word": "sentencia de divorcio",
+      "text": "Leyó la sentencia de divorcio."
+    },
+    "exampleSynonym": {
+      "word": "resolución judicial de divorcio",
+      "text": "Leyó la resolución judicial de divorcio."
+    }
+  },
+  "colegio-de-abogados": {
+    "definition": "Organización profesional que agrupa a quienes ejercen la abogacía.",
+    "synonyms": [
+      "colegio profesional de abogados"
+    ],
+    "example": {
+      "word": "colegio de abogados",
+      "text": "Acudió al colegio de abogados."
+    },
+    "exampleSynonym": {
+      "word": "colegio profesional de abogados",
+      "text": "Acudió al colegio profesional de abogados."
+    }
+  },
+  "sala-de-vistas": {
+    "definition": "Sala de un juzgado donde se celebran vistas judiciales.",
+    "synonyms": [
+      "sala judicial"
+    ],
+    "example": {
+      "word": "sala de vistas",
+      "text": "Entró en la sala de vistas."
+    },
+    "exampleSynonym": {
+      "word": "sala judicial",
+      "text": "Entró en la sala judicial."
+    }
+  },
+  "rendir-cuentas": {
+    "definition": "Explicar cómo se ha gestionado algo bajo tu responsabilidad.",
+    "synonyms": [
+      "responder por la gestión"
+    ],
+    "example": {
+      "word": "rendir cuentas",
+      "text": "Debe rendir cuentas del gasto."
+    },
+    "exampleSynonym": {
+      "word": "responder por la gestión",
+      "text": "Debe responder por la gestión del gasto."
+    }
+  },
+  "informe-medico": {
+    "definition": "Documento sanitario que recoge información sobre la salud de una persona.",
+    "synonyms": [
+      "informe clínico"
+    ],
+    "example": {
+      "word": "informe médico",
+      "text": "Leyó el informe médico."
+    },
+    "exampleSynonym": {
+      "word": "informe clínico",
+      "text": "Leyó el informe clínico."
+    }
+  },
+  "reconocimiento-medico": {
+    "definition": "Revisión del estado de salud de una persona.",
+    "synonyms": [
+      "examen médico"
+    ],
+    "example": {
+      "word": "reconocimiento médico",
+      "text": "Pidió un reconocimiento médico."
+    },
+    "exampleSynonym": {
+      "word": "examen médico",
+      "text": "Pidió un examen médico."
+    }
+  },
+  "accidente-cerebrovascular": {
+    "definition": "Daño repentino en el cerebro. Puede romperse o taparse un vaso sanguíneo.",
+    "synonyms": [
+      "ictus"
+    ],
+    "example": {
+      "word": "accidente cerebrovascular",
+      "text": "Sufrió un accidente cerebrovascular."
+    },
+    "exampleSynonym": {
+      "word": "ictus",
+      "text": "Sufrió un ictus."
+    }
+  },
+  "torticolis": {
+    "definition": "Contracción dolorosa de músculos del cuello que inclina o gira la cabeza.",
+    "synonyms": [
+      "contractura cervical"
+    ],
+    "example": {
+      "word": "tortícolis",
+      "text": "Consultó por la tortícolis."
+    },
+    "exampleSynonym": {
+      "word": "contractura cervical",
+      "text": "Consultó por la contractura cervical."
+    }
+  },
+  "recetar": {
+    "definition": "Indicar un medicamento y cómo usarlo.",
+    "synonyms": [
+      "prescribir"
+    ],
+    "example": {
+      "word": "recetar",
+      "text": "Decidió recetar el medicamento."
+    },
+    "exampleSynonym": {
+      "word": "prescribir",
+      "text": "Decidió prescribir el medicamento."
+    }
+  },
+  "tramitar": {
+    "definition": "Realizar los pasos necesarios para resolver un asunto.",
+    "synonyms": [
+      "gestionar"
+    ],
+    "example": {
+      "word": "tramitar",
+      "text": "Va a tramitar la solicitud."
+    },
+    "exampleSynonym": {
+      "word": "gestionar",
+      "text": "Va a gestionar la solicitud."
+    }
+  },
+  "prestacion-municipal": {
+    "definition": "Ayuda o servicio que ofrece un ayuntamiento.",
+    "synonyms": [
+      "ayuda municipal"
+    ],
+    "example": {
+      "word": "prestación municipal",
+      "text": "Solicitó una prestación municipal."
+    },
+    "exampleSynonym": {
+      "word": "ayuda municipal",
+      "text": "Solicitó una ayuda municipal."
+    }
+  },
+  "trabajador-social": {
+    "definition": "Profesional que ayuda a personas con necesidades sociales. Facilita el acceso a servicios.",
+    "synonyms": [
+      "asistente social"
+    ],
+    "example": {
+      "word": "trabajador social",
+      "text": "Habló con el trabajador social."
+    },
+    "exampleSynonym": {
+      "word": "asistente social",
+      "text": "Habló con el asistente social."
+    }
+  },
+  "unidad-de-atencion-a-la-mujer": {
+    "definition": "Servicio que ofrece información y apoyo a mujeres.",
+    "synonyms": [
+      "servicio de atención a las mujeres"
+    ],
+    "example": {
+      "word": "unidad de atención a la mujer",
+      "text": "Visitó la unidad de atención a la mujer."
+    },
+    "exampleSynonym": {
+      "word": "servicio de atención a las mujeres",
+      "text": "Visitó el servicio de atención a las mujeres."
+    }
+  },
+  "informatica": {
+    "definition": "Disciplina que estudia cómo procesar información con ordenadores.",
+    "synonyms": [
+      "ciencia de la computación"
+    ],
+    "example": {
+      "word": "informática",
+      "text": "Estudió informática."
+    },
+    "exampleSynonym": {
+      "word": "ciencia de la computación",
+      "text": "Estudió ciencia de la computación."
+    }
+  },
+  "licencia-de-apertura": {
+    "definition": "Permiso municipal para iniciar una actividad en un local.",
+    "synonyms": [
+      "permiso de apertura"
+    ],
+    "example": {
+      "word": "licencia de apertura",
+      "text": "Solicitó la licencia de apertura."
+    },
+    "exampleSynonym": {
+      "word": "permiso de apertura",
+      "text": "Solicitó el permiso de apertura."
+    }
+  },
+  "oposicion": {
+    "definition": "Acción de oponerse a algo.",
+    "synonyms": [
+      "resistencia"
+    ],
+    "example": {
+      "word": "oposición",
+      "text": "Mostró oposición al cambio."
+    },
+    "exampleSynonym": {
+      "word": "resistencia",
+      "text": "Mostró resistencia al cambio."
+    }
+  },
+  "gestor-administrativo": {
+    "definition": "En España, profesional que realiza trámites administrativos para otras personas.",
+    "synonyms": [
+      "profesional de la gestión administrativa"
+    ],
+    "example": {
+      "word": "gestor administrativo",
+      "text": "Consultó al gestor administrativo."
+    },
+    "exampleSynonym": {
+      "word": "profesional de la gestión administrativa",
+      "text": "Consultó al profesional de la gestión administrativa."
+    }
+  },
+  "historia-clinica-electronica": {
+    "definition": "Registro digital de la información médica de una persona.",
+    "synonyms": [
+      "archivo médico digital"
+    ],
+    "example": {
+      "word": "historia clínica electrónica",
+      "text": "Revisó la historia clínica electrónica."
+    },
+    "exampleSynonym": {
+      "word": "archivo médico digital",
+      "text": "Revisó el archivo médico digital."
+    }
+  },
+  "efecto-adverso": {
+    "definition": "Efecto perjudicial asociado a un medicamento u otra intervención sanitaria.",
+    "synonyms": [
+      "reacción adversa"
+    ],
+    "example": {
+      "word": "efecto adverso",
+      "text": "Notificó un efecto adverso."
+    },
+    "exampleSynonym": {
+      "word": "reacción adversa",
+      "text": "Notificó una reacción adversa."
+    }
+  },
+  "sucursal-bancaria": {
+    "definition": "Oficina de un banco que atiende a sus clientes.",
+    "synonyms": [
+      "oficina bancaria"
+    ],
+    "example": {
+      "word": "sucursal bancaria",
+      "text": "Visitó la sucursal bancaria."
+    },
+    "exampleSynonym": {
+      "word": "oficina bancaria",
+      "text": "Visitó la oficina bancaria."
+    }
+  },
+  "credito-rotativo": {
+    "definition": "Crédito que permite volver a usar el dinero disponible al devolverlo.",
+    "synonyms": [
+      "crédito revolvente"
+    ],
+    "example": {
+      "word": "crédito rotativo",
+      "text": "Contrató un crédito rotativo."
+    },
+    "exampleSynonym": {
+      "word": "crédito revolvente",
+      "text": "Contrató un crédito revolvente."
+    }
+  },
+  "parcela": {
+    "definition": "Porción delimitada de terreno.",
+    "synonyms": [
+      "terreno"
+    ],
+    "example": {
+      "word": "parcela",
+      "text": "Compró una parcela."
+    },
+    "exampleSynonym": {
+      "word": "terreno",
+      "text": "Compró un terreno."
+    }
+  },
+  "hora-extraordinaria": {
+    "definition": "Hora trabajada por encima de la jornada ordinaria aplicable.",
+    "synonyms": [
+      "hora extra"
+    ],
+    "example": {
+      "word": "hora extraordinaria",
+      "text": "Cobró una hora extraordinaria."
+    },
+    "exampleSynonym": {
+      "word": "hora extra",
+      "text": "Cobró una hora extra."
+    }
+  },
+  "indemnizacion-por-despido": {
+    "definition": "Pago que puede corresponder cuando una persona pierde su empleo por despido.",
+    "synonyms": [
+      "compensación por despido"
+    ],
+    "example": {
+      "word": "indemnización por despido",
+      "text": "Solicitó la indemnización por despido."
+    },
+    "exampleSynonym": {
+      "word": "compensación por despido",
+      "text": "Solicitó la compensación por despido."
+    }
+  },
+  "permiso-por-enfermedad": {
+    "definition": "Permiso para faltar al trabajo por enfermedad.",
+    "synonyms": [
+      "licencia por enfermedad"
+    ],
+    "example": {
+      "word": "permiso por enfermedad",
+      "text": "Pidió un permiso por enfermedad."
+    },
+    "exampleSynonym": {
+      "word": "licencia por enfermedad",
+      "text": "Pidió una licencia por enfermedad."
+    }
+  },
+  "documento-publico": {
+    "definition": "Documento autorizado por una autoridad según las formalidades legales.",
+    "synonyms": [
+      "instrumento público"
+    ],
+    "example": {
+      "word": "documento público",
+      "text": "Presentó un documento público."
+    },
+    "exampleSynonym": {
+      "word": "instrumento público",
+      "text": "Presentó un instrumento público."
+    }
+  },
+  "representacion-legal": {
+    "definition": "Facultad legal de actuar en nombre de otra persona.",
+    "synonyms": [
+      "representación jurídica"
+    ],
+    "example": {
+      "word": "representación legal",
+      "text": "Acreditó su representación legal."
+    },
+    "exampleSynonym": {
+      "word": "representación jurídica",
+      "text": "Acreditó su representación jurídica."
+    }
+  },
+  "estado-civil": {
+    "definition": "Situación legal de alguien respecto al matrimonio.",
+    "synonyms": [
+      "situación matrimonial"
+    ],
+    "example": {
+      "word": "estado civil",
+      "text": "Declaró su estado civil."
+    },
+    "exampleSynonym": {
+      "word": "situación matrimonial",
+      "text": "Declaró su situación matrimonial."
+    }
+  },
+  "concesionario-coches": {
+    "definition": "Empresa autorizada para vender coches de una marca.",
+    "synonyms": [
+      "distribuidor autorizado"
+    ],
+    "example": {
+      "word": "concesionario",
+      "text": "Visitó el concesionario de coches."
+    },
+    "exampleSynonym": {
+      "word": "distribuidor autorizado",
+      "text": "Visitó el distribuidor autorizado."
+    }
+  },
+  "prevision-social": {
+    "definition": "Protección ante enfermedad, vejez, desempleo u otras necesidades.",
+    "synonyms": [
+      "protección social"
+    ],
+    "example": {
+      "word": "previsión social",
+      "text": "Estudió la previsión social."
+    },
+    "exampleSynonym": {
+      "word": "protección social",
+      "text": "Estudió la protección social."
+    }
+  },
+  "prejubilacion": {
+    "definition": "Acuerdo para dejar el trabajo antes de la edad habitual de jubilación.",
+    "synonyms": [
+      "retiro anticipado"
+    ],
+    "example": {
+      "word": "prejubilación",
+      "text": "Solicitó la prejubilación."
+    },
+    "exampleSynonym": {
+      "word": "retiro anticipado",
+      "text": "Solicitó el retiro anticipado."
+    }
+  },
+  "readmision-trabajador": {
+    "definition": "Vuelta al empleo después de anularse un despido.",
+    "synonyms": [
+      "reincorporación laboral"
+    ],
+    "example": {
+      "word": "readmisión",
+      "text": "Pidió su readmisión como trabajador."
+    },
+    "exampleSynonym": {
+      "word": "reincorporación laboral",
+      "text": "Pidió su reincorporación laboral."
+    }
+  },
+  "reconversion-profesional": {
+    "definition": "Cambio de profesión que puede requerir aprender nuevas tareas.",
+    "synonyms": [
+      "cambio de profesión"
+    ],
+    "example": {
+      "word": "reconversión profesional",
+      "text": "Preparó su reconversión profesional."
+    },
+    "exampleSynonym": {
+      "word": "cambio de profesión",
+      "text": "Preparó su cambio de profesión."
+    }
+  },
+  "reintegracion-laboral": {
+    "definition": "Vuelta al empleo después de una ausencia.",
+    "synonyms": [
+      "reincorporación al trabajo"
+    ],
+    "example": {
+      "word": "reintegración laboral",
+      "text": "Facilitó su reintegración laboral."
+    },
+    "exampleSynonym": {
+      "word": "reincorporación al trabajo",
+      "text": "Facilitó su reincorporación al trabajo."
+    }
+  },
+  "dispensario": {
+    "definition": "Centro que ofrece atención médica sin ingreso o entrega medicamentos.",
+    "synonyms": [
+      "centro de salud"
+    ],
+    "example": {
+      "word": "dispensario",
+      "text": "Visitó el dispensario."
+    },
+    "exampleSynonym": {
+      "word": "centro de salud",
+      "text": "Visitó el centro de salud."
+    }
+  },
+  "planificacion-familiar": {
+    "definition": "Información y servicios para decidir si tener hijos y cuándo.",
+    "synonyms": [
+      "planificación reproductiva"
+    ],
+    "example": {
+      "word": "planificación familiar",
+      "text": "Pidió orientación sobre planificación familiar."
+    },
+    "exampleSynonym": {
+      "word": "planificación reproductiva",
+      "text": "Pidió orientación sobre planificación reproductiva."
+    }
+  },
+  "hospitalizacion": {
+    "definition": "Ingreso en un hospital para recibir cuidados.",
+    "synonyms": [
+      "ingreso hospitalario"
+    ],
+    "example": {
+      "word": "hospitalización",
+      "text": "Necesitó hospitalización."
+    },
+    "exampleSynonym": {
+      "word": "ingreso hospitalario",
+      "text": "Necesitó un ingreso hospitalario."
+    }
+  },
+  "distanciamiento-social": {
+    "definition": "Reducción del contacto cercano entre personas para limitar contagios.",
+    "synonyms": [
+      "distanciamiento físico"
+    ],
+    "example": {
+      "word": "distanciamiento social",
+      "text": "Recomendaron el distanciamiento social."
+    },
+    "exampleSynonym": {
+      "word": "distanciamiento físico",
+      "text": "Recomendaron el distanciamiento físico."
+    }
+  },
+  "desabastecimiento": {
+    "definition": "Falta de productos o recursos disponibles.",
+    "synonyms": [
+      "escasez de suministros"
+    ],
+    "example": {
+      "word": "desabastecimiento",
+      "text": "Hubo desabastecimiento en las tiendas."
+    },
+    "exampleSynonym": {
+      "word": "escasez de suministros",
+      "text": "Hubo escasez de suministros en las tiendas."
+    }
+  },
+  "abdicacion": {
+    "definition": "Renuncia formal a un cargo. Suele referirse al trono.",
+    "synonyms": [
+      "renuncia al trono"
+    ],
+    "example": {
+      "word": "abdicación",
+      "text": "Anunció su abdicación."
+    },
+    "exampleSynonym": {
+      "word": "renuncia al trono",
+      "text": "Anunció su renuncia al trono."
+    }
+  },
+  "antijuridico": {
+    "definition": "Contrario a las leyes o principios del derecho.",
+    "synonyms": [
+      "contrario a derecho"
+    ],
+    "example": {
+      "word": "antijurídico",
+      "text": "Consideraron el acto antijurídico."
+    },
+    "exampleSynonym": {
+      "word": "contrario a derecho",
+      "text": "Consideraron el acto contrario a derecho."
+    }
+  },
+  "apremio": {
+    "definition": "Procedimiento legal para exigir una deuda u obligación.",
+    "synonyms": [
+      "procedimiento de cobro forzoso"
+    ],
+    "example": {
+      "word": "apremio",
+      "text": "Iniciaron el apremio de la deuda."
+    },
+    "exampleSynonym": {
+      "word": "procedimiento de cobro forzoso",
+      "text": "Iniciaron el procedimiento de cobro forzoso de la deuda."
+    }
+  },
+  "caucion": {
+    "definition": "Garantía que asegura el cumplimiento de una obligación.",
+    "synonyms": [
+      "garantía"
+    ],
+    "example": {
+      "word": "caución",
+      "text": "Depositó una caución."
+    },
+    "exampleSynonym": {
+      "word": "garantía",
+      "text": "Depositó una garantía."
+    }
+  },
+  "contraprestacion": {
+    "definition": "Dinero, bien o servicio que se recibe a cambio de algo.",
+    "synonyms": [
+      "prestación a cambio"
+    ],
+    "example": {
+      "word": "contraprestación",
+      "text": "Acordaron la contraprestación."
+    },
+    "exampleSynonym": {
+      "word": "prestación a cambio",
+      "text": "Acordaron la prestación a cambio."
+    }
+  },
+  "defraudacion": {
+    "definition": "Engaño para obtener un beneficio indebido o causar un perjuicio.",
+    "synonyms": [
+      "fraude"
+    ],
+    "example": {
+      "word": "defraudación",
+      "text": "Investigaron la defraudación."
+    },
+    "exampleSynonym": {
+      "word": "fraude",
+      "text": "Investigaron el fraude."
+    }
+  },
+  "desembargar": {
+    "definition": "Dejar sin efecto el embargo de un bien.",
+    "synonyms": [
+      "levantar el embargo"
+    ],
+    "example": {
+      "word": "desembargar",
+      "text": "Decidieron desembargar el bien."
+    },
+    "exampleSynonym": {
+      "word": "levantar el embargo",
+      "text": "Decidieron levantar el embargo del bien."
+    }
+  },
+  "estrado": {
+    "definition": "Lugar elevado desde el que alguien dirige un acto.",
+    "synonyms": [
+      "tarima"
+    ],
+    "example": {
+      "word": "estrado",
+      "text": "Subió al estrado."
+    },
+    "exampleSynonym": {
+      "word": "tarima",
+      "text": "Subió a la tarima."
+    }
+  },
+  "exonerar": {
+    "definition": "Liberar a alguien de una obligación o responsabilidad.",
+    "synonyms": [
+      "eximir"
+    ],
+    "example": {
+      "word": "exonerar",
+      "text": "Decidieron exonerar al responsable."
+    },
+    "exampleSynonym": {
+      "word": "eximir",
+      "text": "Decidieron eximir al responsable."
+    }
+  },
+  "incautarse": {
+    "definition": "Retener bienes relacionados con una infracción por orden oficial.",
+    "synonyms": [
+      "retener por orden oficial"
+    ],
+    "example": {
+      "word": "incautarse",
+      "text": "Decidieron incautarse de los bienes."
+    },
+    "exampleSynonym": {
+      "word": "retener por orden oficial",
+      "text": "Decidieron retener por orden oficial los bienes."
+    }
+  },
+  "inhabilitacion": {
+    "definition": "Pérdida legal del derecho a ejercer un cargo o profesión.",
+    "synonyms": [
+      "prohibición de ejercer"
+    ],
+    "example": {
+      "word": "inhabilitación",
+      "text": "Anunciaron la inhabilitación."
+    },
+    "exampleSynonym": {
+      "word": "prohibición de ejercer",
+      "text": "Anunciaron la prohibición de ejercer el cargo."
+    }
+  },
+  "inimputable": {
+    "definition": "Que no puede considerarse responsable penalmente según la ley.",
+    "synonyms": [
+      "sin imputabilidad penal"
+    ],
+    "example": {
+      "word": "inimputable",
+      "text": "El juez lo consideró inimputable."
+    },
+    "exampleSynonym": {
+      "word": "sin imputabilidad penal",
+      "text": "El juez lo consideró sin imputabilidad penal."
+    }
+  },
+  "injuria": {
+    "definition": "Ofensa grave que puede dañar el buen nombre de alguien.",
+    "synonyms": [
+      "agravio"
+    ],
+    "example": {
+      "word": "injuria",
+      "text": "Denunció la injuria."
+    },
+    "exampleSynonym": {
+      "word": "agravio",
+      "text": "Denunció el agravio."
+    }
+  },
+  "interrogatorio": {
+    "definition": "Serie de preguntas para obtener información o aclarar hechos.",
+    "synonyms": [
+      "ronda de preguntas"
+    ],
+    "example": {
+      "word": "interrogatorio",
+      "text": "Comenzó el interrogatorio."
+    },
+    "exampleSynonym": {
+      "word": "ronda de preguntas",
+      "text": "Comenzó la ronda de preguntas."
+    }
+  },
+  "mandamiento-judicial": {
+    "definition": "Orden escrita de un juez para realizar una acción concreta.",
+    "synonyms": [
+      "orden judicial"
+    ],
+    "example": {
+      "word": "mandamiento",
+      "text": "Recibió un mandamiento judicial."
+    },
+    "exampleSynonym": {
+      "word": "orden judicial",
+      "text": "Recibió una orden judicial."
+    }
+  },
+  "permuta": {
+    "definition": "Intercambio de una cosa por otra.",
+    "synonyms": [
+      "intercambio"
+    ],
+    "example": {
+      "word": "permuta",
+      "text": "Firmaron la permuta de terrenos."
+    },
+    "exampleSynonym": {
+      "word": "intercambio",
+      "text": "Firmaron el intercambio de terrenos."
+    }
+  },
+  "prevaricacion": {
+    "definition": "Delito de una autoridad que dicta a sabiendas una resolución injusta.",
+    "synonyms": [
+      "delito de autoridad"
+    ],
+    "example": {
+      "word": "prevaricación",
+      "text": "Investigaron la prevaricación."
+    },
+    "exampleSynonym": {
+      "word": "delito de autoridad",
+      "text": "Investigaron el delito de autoridad."
+    }
+  },
+  "promulgacion": {
+    "definition": "Acto por el que una autoridad hace oficial una ley.",
+    "synonyms": [
+      "declaración oficial de la ley"
+    ],
+    "example": {
+      "word": "promulgación",
+      "text": "Anunciaron la promulgación de la ley."
+    },
+    "exampleSynonym": {
+      "word": "declaración oficial de la ley",
+      "text": "Anunciaron la declaración oficial de la ley."
+    }
+  },
+  "providencia-judicial": {
+    "definition": "Decisión de un juez que ordena un trámite del proceso.",
+    "synonyms": [
+      "orden procesal"
+    ],
+    "example": {
+      "word": "providencia",
+      "text": "Leyó la providencia judicial."
+    },
+    "exampleSynonym": {
+      "word": "orden procesal",
+      "text": "Leyó la orden procesal."
+    }
+  },
+  "tipificar": {
+    "definition": "Clasificar algo. En derecho, definir una conducta sancionable en una norma.",
+    "synonyms": [
+      "definir legalmente"
+    ],
+    "example": {
+      "word": "tipificar",
+      "text": "Debatieron tipificar la conducta."
+    },
+    "exampleSynonym": {
+      "word": "definir legalmente",
+      "text": "Debatieron definir legalmente la conducta."
+    }
+  },
+  "otorgar": {
+    "definition": "Conceder formalmente un derecho, permiso o reconocimiento.",
+    "synonyms": [
+      "conceder"
+    ],
+    "example": {
+      "word": "otorgar",
+      "text": "Decidieron otorgar el permiso."
+    },
+    "exampleSynonym": {
+      "word": "conceder",
+      "text": "Decidieron conceder el permiso."
+    }
+  },
+  "patente-invencion": {
+    "definition": "Derecho que protege una invención durante un plazo y en un territorio.",
+    "synonyms": [
+      "patente"
+    ],
+    "example": {
+      "word": "patente",
+      "text": "Solicitó una patente de invención."
+    },
+    "exampleSynonym": {
+      "word": "patente",
+      "text": "Solicitó una patente."
+    }
+  },
+  "fotosintesis": {
+    "definition": "Proceso por el que las plantas producen alimento usando luz. También usan agua y dióxido de carbono.",
+    "synonyms": [
+      "producción de alimento mediante luz"
+    ],
+    "example": {
+      "word": "fotosíntesis",
+      "text": "Estudió la fotosíntesis."
+    },
+    "exampleSynonym": {
+      "word": "producción de alimento mediante luz",
+      "text": "Estudió la producción de alimento mediante luz."
+    }
+  },
+  "gravitacion": {
+    "definition": "Atracción entre cuerpos que tienen masa.",
+    "synonyms": [
+      "atracción gravitatoria"
+    ],
+    "example": {
+      "word": "gravitación",
+      "text": "Estudió la gravitación."
+    },
+    "exampleSynonym": {
+      "word": "atracción gravitatoria",
+      "text": "Estudió la atracción gravitatoria."
+    }
+  },
+  "certificado-eficiencia-energetica": {
+    "definition": "Documento que indica la eficiencia energética de un edificio.",
+    "synonyms": [
+      "certificado energético"
+    ],
+    "example": {
+      "word": "certificado de eficiencia energética",
+      "text": "Pidió el certificado de eficiencia energética."
+    },
+    "exampleSynonym": {
+      "word": "certificado energético",
+      "text": "Pidió el certificado energético."
+    }
+  },
+  "vishing": {
+    "definition": "Estafa por teléfono en que alguien finge ser una persona de confianza.",
+    "synonyms": [
+      "fraude por llamada telefónica"
+    ],
+    "example": {
+      "word": "vishing",
+      "text": "Denunció el vishing."
+    },
+    "exampleSynonym": {
+      "word": "fraude por llamada telefónica",
+      "text": "Denunció el fraude por llamada telefónica."
+    }
+  },
+  "ransomware": {
+    "definition": "Programa que bloquea archivos y exige dinero para recuperar el acceso.",
+    "synonyms": [
+      "programa de secuestro de archivos"
+    ],
+    "example": {
+      "word": "ransomware",
+      "text": "Detectaron ransomware."
+    },
+    "exampleSynonym": {
+      "word": "programa de secuestro de archivos",
+      "text": "Detectaron un programa de secuestro de archivos."
+    }
+  },
+  "ingreso-minimo-vital": {
+    "definition": "Ayuda económica para hogares con ingresos muy bajos que cumplen ciertos requisitos.",
+    "synonyms": [
+      "prestación de ingreso mínimo"
+    ],
+    "example": {
+      "word": "ingreso mínimo vital",
+      "text": "Solicitó el ingreso mínimo vital."
+    },
+    "exampleSynonym": {
+      "word": "prestación de ingreso mínimo",
+      "text": "Solicitó la prestación de ingreso mínimo."
+    }
+  },
+  "pension-no-contributiva": {
+    "definition": "Ayuda pública para quien cumple requisitos sin haber cotizado lo suficiente.",
+    "synonyms": [
+      "pensión asistencial"
+    ],
+    "example": {
+      "word": "pensión no contributiva",
+      "text": "Pidió una pensión no contributiva."
+    },
+    "exampleSynonym": {
+      "word": "pensión asistencial",
+      "text": "Pidió una pensión asistencial."
+    }
+  },
+  "alta-voluntaria": {
+    "definition": "Decisión de una persona hospitalizada de salir por su propia voluntad.",
+    "synonyms": [
+      "alta a petición del paciente"
+    ],
+    "example": {
+      "word": "alta voluntaria",
+      "text": "Solicitó el alta voluntaria."
+    },
+    "exampleSynonym": {
+      "word": "alta a petición del paciente",
+      "text": "Solicitó el alta a petición del paciente."
+    }
+  },
+  "smishing": {
+    "definition": "Estafa mediante mensajes de texto que buscan obtener datos o dinero.",
+    "synonyms": [
+      "fraude por SMS"
+    ],
+    "example": {
+      "word": "smishing",
+      "text": "Denunció el smishing."
+    },
+    "exampleSynonym": {
+      "word": "fraude por SMS",
+      "text": "Denunció el fraude por SMS."
+    }
+  },
+  "objecion-de-conciencia": {
+    "definition": "Negativa a actuar contra las propias convicciones morales o religiosas.",
+    "synonyms": [
+      "objeción por motivos de conciencia"
+    ],
+    "example": {
+      "word": "objeción de conciencia",
+      "text": "Declaró su objeción de conciencia."
+    },
+    "exampleSynonym": {
+      "word": "objeción por motivos de conciencia",
+      "text": "Declaró su objeción por motivos de conciencia."
+    }
+  },
+  "patriarca": {
+    "definition": "Hombre que ejerce autoridad en una familia o comunidad.",
+    "synonyms": [
+      "cabeza de familia"
+    ],
+    "example": {
+      "word": "patriarca",
+      "text": "Consultaron al patriarca."
+    },
+    "exampleSynonym": {
+      "word": "cabeza de familia",
+      "text": "Consultaron al cabeza de familia."
+    }
+  },
+  "escano": {
+    "definition": "Puesto de una persona elegida en un parlamento o asamblea.",
+    "synonyms": [
+      "puesto representativo"
+    ],
+    "example": {
+      "word": "escaño",
+      "text": "Obtuvo un escaño."
+    },
+    "exampleSynonym": {
+      "word": "puesto representativo",
+      "text": "Obtuvo un puesto representativo."
+    }
+  },
+  "disparidad": {
+    "definition": "Diferencia entre personas o cosas.",
+    "synonyms": [
+      "desigualdad"
+    ],
+    "example": {
+      "word": "disparidad",
+      "text": "Observaron una disparidad."
+    },
+    "exampleSynonym": {
+      "word": "desigualdad",
+      "text": "Observaron una desigualdad."
+    }
+  },
+  "poliedro": {
+    "definition": "Cuerpo geométrico con varias caras planas.",
+    "synonyms": [
+      "cuerpo geométrico"
+    ],
+    "example": {
+      "word": "poliedro",
+      "text": "Dibujó un poliedro."
+    },
+    "exampleSynonym": {
+      "word": "cuerpo geométrico",
+      "text": "Dibujó un cuerpo geométrico."
+    }
+  },
+  "predictor": {
+    "definition": "Factor que ayuda a anticipar un resultado.",
+    "synonyms": [
+      "indicador"
+    ],
+    "example": {
+      "word": "predictor",
+      "text": "Estudiaron el predictor."
+    },
+    "exampleSynonym": {
+      "word": "indicador",
+      "text": "Estudiaron el indicador."
+    }
+  },
+  "biliario": {
+    "definition": "Relacionado con la bilis o los órganos que la transportan.",
+    "synonyms": [
+      "relativo a la bilis"
+    ],
+    "example": {
+      "word": "biliario",
+      "text": "Estudió el sistema biliario."
+    },
+    "exampleSynonym": {
+      "word": "relativo a la bilis",
+      "text": "Estudió el sistema relativo a la bilis."
+    }
+  },
+  "grupo-etario": {
+    "definition": "Grupo de personas de edades parecidas.",
+    "synonyms": [
+      "grupo de edad"
+    ],
+    "example": {
+      "word": "grupo etario",
+      "text": "Comparó cada grupo etario."
+    },
+    "exampleSynonym": {
+      "word": "grupo de edad",
+      "text": "Comparó cada grupo de edad."
+    }
+  },
+  "torsion": {
+    "definition": "Giro de algo alrededor de su eje.",
+    "synonyms": [
+      "retorcimiento"
+    ],
+    "example": {
+      "word": "torsión",
+      "text": "Observó la torsión del tejido."
+    },
+    "exampleSynonym": {
+      "word": "retorcimiento",
+      "text": "Observó el retorcimiento del tejido."
+    }
+  },
+  "pulsion": {
+    "definition": "Impulso interno que lleva a actuar.",
+    "synonyms": [
+      "impulso interno"
+    ],
+    "example": {
+      "word": "pulsión",
+      "text": "Describió una pulsión."
+    },
+    "exampleSynonym": {
+      "word": "impulso interno",
+      "text": "Describió un impulso interno."
+    }
+  },
+  "oratoria": {
+    "definition": "Arte de hablar en público para informar o convencer.",
+    "synonyms": [
+      "elocuencia"
+    ],
+    "example": {
+      "word": "oratoria",
+      "text": "Estudió oratoria."
+    },
+    "exampleSynonym": {
+      "word": "elocuencia",
+      "text": "Estudió la elocuencia."
+    }
+  }
+}
