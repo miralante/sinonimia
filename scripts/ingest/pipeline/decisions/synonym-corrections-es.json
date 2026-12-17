@@ -5301,9 +5301,7 @@
   },
   {
     "entry": "calabobos",
-    "remove": [
-      "garúa"
-    ]
+    "remove": []
   },
   {
     "entry": "calcografico",
@@ -5387,9 +5385,7 @@
   },
   {
     "entry": "camandula",
-    "remove": [
-      "rosario"
-    ],
+    "remove": [],
     "set": {
       "definition": "Hipocresía o astucia. También describe a una persona que no es de fiar.",
       "synonyms": [
