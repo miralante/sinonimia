@@ -1,0 +1,1402 @@
+{
+  "gorrear": {
+    "definition": "Vivir a costa de otros sin pagar lo que corresponde.",
+    "synonyms": [
+      "aprovecharse"
+    ],
+    "example": {
+      "word": "gorrear",
+      "text": "No le gusta gorrear a sus amigos."
+    },
+    "exampleSynonym": {
+      "word": "aprovecharse",
+      "text": "No le gusta aprovecharse de sus amigos."
+    }
+  },
+  "gorronear": {
+    "definition": "Conseguir comida o diversión a costa de otros sin pagar.",
+    "synonyms": [
+      "vivir de gorra"
+    ],
+    "example": {
+      "word": "gorronear",
+      "text": "Solía gorronear en las fiestas."
+    },
+    "exampleSynonym": {
+      "word": "vivir de gorra",
+      "text": "Solía vivir de gorra en las fiestas."
+    }
+  },
+  "goyesco": {
+    "definition": "Relacionado con el pintor Francisco de Goya o su arte.",
+    "synonyms": [
+      "de Goya"
+    ],
+    "example": {
+      "word": "goyesco",
+      "text": "El cuadro tiene un estilo goyesco."
+    },
+    "exampleSynonym": {
+      "word": "de Goya",
+      "text": "El cuadro tiene un estilo de Goya."
+    }
+  },
+  "gozada": {
+    "definition": "Gran placer al disfrutar de algo.",
+    "synonyms": [
+      "deleite"
+    ],
+    "example": {
+      "word": "gozada",
+      "text": "Escuchar el concierto fue una gozada."
+    },
+    "exampleSynonym": {
+      "word": "deleite",
+      "text": "Escuchar el concierto fue un deleite."
+    }
+  },
+  "gozne": {
+    "definition": "Pieza móvil que une una puerta con su marco.",
+    "synonyms": [
+      "bisagra"
+    ],
+    "example": {
+      "word": "gozne",
+      "text": "El gozne de la puerta chirría."
+    },
+    "exampleSynonym": {
+      "word": "bisagra",
+      "text": "La bisagra de la puerta chirría."
+    }
+  },
+  "gracejo": {
+    "definition": "Habilidad para hacer reír al hablar o escribir.",
+    "synonyms": [
+      "ingenio"
+    ],
+    "example": {
+      "word": "gracejo",
+      "text": "Contó la historia con gracejo."
+    },
+    "exampleSynonym": {
+      "word": "ingenio",
+      "text": "Contó la historia con ingenio."
+    }
+  },
+  "gracil": {
+    "definition": "Delgado y de aspecto ligero o elegante.",
+    "synonyms": [
+      "esbelto"
+    ],
+    "example": {
+      "word": "grácil",
+      "text": "La figura tiene un cuerpo grácil."
+    },
+    "exampleSynonym": {
+      "word": "esbelto",
+      "text": "La figura tiene un cuerpo esbelto."
+    }
+  },
+  "graciosidad": {
+    "definition": "Comentario o acción que hace reír por su ingenio.",
+    "synonyms": [
+      "ocurrencia"
+    ],
+    "example": {
+      "word": "graciosidad",
+      "text": "Celebraron su graciosidad."
+    },
+    "exampleSynonym": {
+      "word": "ocurrencia",
+      "text": "Celebraron su ocurrencia."
+    }
+  },
+  "grafema": {
+    "definition": "Unidad mínima de escritura, como una letra.",
+    "synonyms": [
+      "signo escrito"
+    ],
+    "example": {
+      "word": "grafema",
+      "text": "La letra es un grafema."
+    },
+    "exampleSynonym": {
+      "word": "signo escrito",
+      "text": "La letra es un signo escrito."
+    }
+  },
+  "grafismo": {
+    "definition": "Forma particular en que alguien escribe o traza signos.",
+    "synonyms": [
+      "estilo de escritura"
+    ],
+    "example": {
+      "word": "grafismo",
+      "text": "Reconoció su grafismo."
+    },
+    "exampleSynonym": {
+      "word": "estilo de escritura",
+      "text": "Reconoció su estilo de escritura."
+    }
+  },
+  "grafito": {
+    "definition": "Mineral negro y blando que se usa en los lápices.",
+    "synonyms": [
+      "carbono mineral"
+    ],
+    "example": {
+      "word": "grafito",
+      "text": "El lápiz contiene grafito."
+    },
+    "exampleSynonym": {
+      "word": "carbono mineral",
+      "text": "El lápiz contiene carbono mineral."
+    }
+  },
+  "grafologia": {
+    "definition": "Práctica que intenta conocer la personalidad por la escritura.",
+    "synonyms": [
+      "análisis de la escritura"
+    ],
+    "example": {
+      "word": "grafología",
+      "text": "Estudia grafología."
+    },
+    "exampleSynonym": {
+      "word": "análisis de la escritura",
+      "text": "Estudia el análisis de la escritura."
+    }
+  },
+  "gragea": {
+    "definition": "Pastilla medicinal redonda con una capa dulce.",
+    "synonyms": [
+      "píldora azucarada"
+    ],
+    "example": {
+      "word": "gragea",
+      "text": "Tomó una gragea."
+    },
+    "exampleSynonym": {
+      "word": "píldora azucarada",
+      "text": "Tomó una píldora azucarada."
+    }
+  },
+  "granadina": {
+    "definition": "Bebida dulce hecha con zumo o jarabe de granada.",
+    "synonyms": [
+      "bebida de granada"
+    ],
+    "example": {
+      "word": "granadina",
+      "text": "Pidió una granadina."
+    },
+    "exampleSynonym": {
+      "word": "bebida de granada",
+      "text": "Pidió una bebida de granada."
+    }
+  },
+  "granate": {
+    "definition": "Color rojo oscuro parecido al de la piedra granate.",
+    "synonyms": [
+      "rojo vino"
+    ],
+    "example": {
+      "word": "granate",
+      "text": "Eligió un tono granate."
+    },
+    "exampleSynonym": {
+      "word": "rojo vino",
+      "text": "Eligió un tono rojo vino."
+    }
+  },
+  "grandillon": {
+    "definition": "Mucho más grande o alto de lo habitual.",
+    "synonyms": [
+      "muy grande"
+    ],
+    "example": {
+      "word": "grandillón",
+      "text": "Era un muchacho grandillón."
+    },
+    "exampleSynonym": {
+      "word": "muy grande",
+      "text": "Era un muchacho muy grande."
+    }
+  },
+  "granulometria": {
+    "definition": "Medición del tamaño de las partículas de un material.",
+    "synonyms": [
+      "estudio del tamaño de las partículas"
+    ],
+    "example": {
+      "word": "granulometría",
+      "text": "El informe incluye la granulometría."
+    },
+    "exampleSynonym": {
+      "word": "estudio del tamaño de las partículas",
+      "text": "El informe incluye el estudio del tamaño de las partículas."
+    }
+  },
+  "gratificar": {
+    "definition": "Dar dinero o un premio por un servicio.",
+    "synonyms": [
+      "recompensar"
+    ],
+    "example": {
+      "word": "gratificar",
+      "text": "Decidieron gratificar al trabajador."
+    },
+    "exampleSynonym": {
+      "word": "recompensar",
+      "text": "Decidieron recompensar al trabajador."
+    }
+  },
+  "gratinar": {
+    "definition": "Dorar la superficie de un alimento en el horno.",
+    "synonyms": [
+      "tostar por arriba"
+    ],
+    "example": {
+      "word": "gratinar",
+      "text": "Vamos a gratinar el queso."
+    },
+    "exampleSynonym": {
+      "word": "tostar por arriba",
+      "text": "Vamos a tostar por arriba el queso."
+    }
+  },
+  "gravar": {
+    "definition": "Imponer una carga o dificultad.",
+    "synonyms": [
+      "imponer una carga"
+    ],
+    "example": {
+      "word": "gravar",
+      "text": "La medida puede gravar a las familias."
+    },
+    "exampleSynonym": {
+      "word": "imponer una carga",
+      "text": "La medida puede imponer una carga a las familias."
+    }
+  },
+  "gravidez": {
+    "definition": "Embarazo de una mujer.",
+    "synonyms": [
+      "embarazo"
+    ],
+    "example": {
+      "word": "gravidez",
+      "text": "El informe menciona su gravidez."
+    },
+    "exampleSynonym": {
+      "word": "embarazo",
+      "text": "El informe menciona su embarazo."
+    }
+  },
+  "graznar": {
+    "definition": "Emitir algunas aves un sonido ronco.",
+    "synonyms": [
+      "chillar"
+    ],
+    "example": {
+      "word": "graznar",
+      "text": "Los cuervos empezaron a graznar."
+    },
+    "exampleSynonym": {
+      "word": "chillar",
+      "text": "Los cuervos empezaron a chillar."
+    }
+  },
+  "graznido": {
+    "definition": "Grito ronco de algunas aves.",
+    "synonyms": [
+      "grito de ave"
+    ],
+    "example": {
+      "word": "graznido",
+      "text": "Se oyó un graznido."
+    },
+    "exampleSynonym": {
+      "word": "grito de ave",
+      "text": "Se oyó un grito de ave."
+    }
+  },
+  "greca": {
+    "definition": "Franja decorativa con figuras que se repiten.",
+    "synonyms": [
+      "cenefa"
+    ],
+    "example": {
+      "word": "greca",
+      "text": "La pared tiene una greca."
+    },
+    "exampleSynonym": {
+      "word": "cenefa",
+      "text": "La pared tiene una cenefa."
+    }
+  },
+  "gregueria": {
+    "definition": "Texto muy breve que mezcla humor y metáforas.",
+    "synonyms": [
+      "frase humorística"
+    ],
+    "example": {
+      "word": "greguería",
+      "text": "Leyó una greguería."
+    },
+    "exampleSynonym": {
+      "word": "frase humorística",
+      "text": "Leyó una frase humorística."
+    }
+  },
+  "gremial": {
+    "definition": "Relacionado con un grupo de personas del mismo oficio.",
+    "synonyms": [
+      "del gremio"
+    ],
+    "example": {
+      "word": "gremial",
+      "text": "La reunión gremial fue ayer."
+    },
+    "exampleSynonym": {
+      "word": "del gremio",
+      "text": "La reunión del gremio fue ayer."
+    }
+  },
+  "gres": {
+    "definition": "Cerámica resistente cocida a mucha temperatura.",
+    "synonyms": [
+      "cerámica resistente"
+    ],
+    "example": {
+      "word": "gres",
+      "text": "Compró un jarrón de gres."
+    },
+    "exampleSynonym": {
+      "word": "cerámica resistente",
+      "text": "Compró un jarrón de cerámica resistente."
+    }
+  },
+  "grisalla": {
+    "definition": "Pintura hecha en tonos grises que puede imitar esculturas.",
+    "synonyms": [
+      "pintura gris"
+    ],
+    "example": {
+      "word": "grisalla",
+      "text": "El museo muestra una grisalla."
+    },
+    "exampleSynonym": {
+      "word": "pintura gris",
+      "text": "El museo muestra una pintura gris."
+    }
+  },
+  "grumo": {
+    "definition": "Pequeña masa espesa que se forma en un líquido.",
+    "synonyms": [
+      "masa espesa"
+    ],
+    "example": {
+      "word": "grumo",
+      "text": "Quedó un grumo en la salsa."
+    },
+    "exampleSynonym": {
+      "word": "masa espesa",
+      "text": "Quedó una masa espesa en la salsa."
+    }
+  },
+  "guaca": {
+    "definition": "Tumba inca que podía guardar objetos y tesoros.",
+    "synonyms": [
+      "tumba inca"
+    ],
+    "example": {
+      "word": "guaca",
+      "text": "Encontraron una guaca."
+    },
+    "exampleSynonym": {
+      "word": "tumba inca",
+      "text": "Encontraron una tumba inca."
+    }
+  },
+  "guache": {
+    "definition": "Pintura al agua que cubre como un color opaco.",
+    "synonyms": [
+      "acuarela opaca"
+    ],
+    "example": {
+      "word": "guache",
+      "text": "Pintó el paisaje con guache."
+    },
+    "exampleSynonym": {
+      "word": "acuarela opaca",
+      "text": "Pintó el paisaje con acuarela opaca."
+    }
+  },
+  "guano": {
+    "definition": "Abono natural formado por excrementos de aves.",
+    "synonyms": [
+      "abono de aves"
+    ],
+    "example": {
+      "word": "guano",
+      "text": "Usaron guano en el campo."
+    },
+    "exampleSynonym": {
+      "word": "abono de aves",
+      "text": "Usaron abono de aves en el campo."
+    }
+  },
+  "guardamangier": {
+    "definition": "Despensa de un palacio.",
+    "synonyms": [
+      "guardamangel"
+    ],
+    "example": {
+      "word": "guardamangier",
+      "text": "El texto menciona el guardamangier."
+    },
+    "exampleSynonym": {
+      "word": "guardamangel",
+      "text": "El texto menciona el guardamangel."
+    }
+  },
+  "guardapelo": {
+    "definition": "Joya pequeña donde se guarda pelo u otros recuerdos.",
+    "synonyms": [
+      "relicario pequeño"
+    ],
+    "example": {
+      "word": "guardapelo",
+      "text": "Conservó el guardapelo de su abuela."
+    },
+    "exampleSynonym": {
+      "word": "relicario pequeño",
+      "text": "Conservó el relicario pequeño de su abuela."
+    }
+  },
+  "guarecer": {
+    "definition": "Dar refugio o proteger del peligro.",
+    "synonyms": [
+      "proteger"
+    ],
+    "example": {
+      "word": "guarecer",
+      "text": "El techo puede guarecer del frío."
+    },
+    "exampleSynonym": {
+      "word": "proteger",
+      "text": "El techo puede proteger del frío."
+    }
+  },
+  "guasa": {
+    "definition": "Broma o burla hecha para divertir.",
+    "synonyms": [
+      "broma"
+    ],
+    "example": {
+      "word": "guasa",
+      "text": "Lo dijo en guasa."
+    },
+    "exampleSynonym": {
+      "word": "broma",
+      "text": "Lo dijo en broma."
+    }
+  },
+  "guateque": {
+    "definition": "Fiesta con música y baile, a menudo en casa.",
+    "synonyms": [
+      "fiesta en casa"
+    ],
+    "example": {
+      "word": "guateque",
+      "text": "Organizaron un guateque el sábado."
+    },
+    "exampleSynonym": {
+      "word": "fiesta en casa",
+      "text": "Organizaron una fiesta en casa el sábado."
+    }
+  },
+  "guedeja": {
+    "definition": "Mechón largo de pelo.",
+    "synonyms": [
+      "mechón largo"
+    ],
+    "example": {
+      "word": "guedeja",
+      "text": "Le caía una guedeja sobre la frente."
+    },
+    "exampleSynonym": {
+      "word": "mechón largo",
+      "text": "Le caía un mechón largo sobre la frente."
+    }
+  },
+  "guija": {
+    "definition": "Piedra pequeña y redondeada.",
+    "synonyms": [
+      "canto rodado"
+    ],
+    "example": {
+      "word": "guija",
+      "text": "Recogió una guija del río."
+    },
+    "exampleSynonym": {
+      "word": "canto rodado",
+      "text": "Recogió un canto rodado del río."
+    }
+  },
+  "guijarro": {
+    "definition": "Piedra pequeña y lisa, a menudo alisada por el agua.",
+    "synonyms": [
+      "piedra lisa"
+    ],
+    "example": {
+      "word": "guijarro",
+      "text": "Encontró un guijarro en la orilla."
+    },
+    "exampleSynonym": {
+      "word": "piedra lisa",
+      "text": "Encontró una piedra lisa en la orilla."
+    }
+  },
+  "guindo": {
+    "definition": "Árbol que da cerezas ácidas.",
+    "synonyms": [
+      "cerezo ácido"
+    ],
+    "example": {
+      "word": "guindo",
+      "text": "El guindo crece en el huerto."
+    },
+    "exampleSynonym": {
+      "word": "cerezo ácido",
+      "text": "El cerezo ácido crece en el huerto."
+    }
+  },
+  "guirigay": {
+    "definition": "Ruido y confusión de muchas voces a la vez.",
+    "synonyms": [
+      "barullo"
+    ],
+    "example": {
+      "word": "guirigay",
+      "text": "Había un guirigay en el patio."
+    },
+    "exampleSynonym": {
+      "word": "barullo",
+      "text": "Había un barullo en el patio."
+    }
+  },
+  "gulag": {
+    "definition": "Red de campos soviéticos de trabajo forzado.",
+    "synonyms": [
+      "campos de trabajo forzado"
+    ],
+    "example": {
+      "word": "gulag",
+      "text": "El libro describe el gulag."
+    },
+    "exampleSynonym": {
+      "word": "campos de trabajo forzado",
+      "text": "El libro describe los campos de trabajo forzado."
+    }
+  },
+  "gusanear": {
+    "definition": "Sentir un cosquilleo o picor en la piel.",
+    "synonyms": [
+      "hormiguear"
+    ],
+    "example": {
+      "word": "gusanear",
+      "text": "Le empezó a gusanear la pierna."
+    },
+    "exampleSynonym": {
+      "word": "hormiguear",
+      "text": "Le empezó a hormiguear la pierna."
+    }
+  },
+  "gutapercha": {
+    "definition": "Material natural parecido al caucho. Se usa en algunos tratamientos dentales.",
+    "synonyms": [
+      "material dental"
+    ],
+    "example": {
+      "word": "gutapercha",
+      "text": "El dentista usó gutapercha."
+    },
+    "exampleSynonym": {
+      "word": "material dental",
+      "text": "El dentista usó un material dental."
+    }
+  },
+  "habilitado": {
+    "definition": "Persona que cobra y paga fondos de una institución pública.",
+    "synonyms": [
+      "responsable de los pagos"
+    ],
+    "example": {
+      "word": "habilitado",
+      "text": "El habilitado revisó las cuentas."
+    },
+    "exampleSynonym": {
+      "word": "responsable de los pagos",
+      "text": "El responsable de los pagos revisó las cuentas."
+    }
+  },
+  "habitabilidad": {
+    "definition": "Condiciones que permiten vivir con seguridad en una vivienda.",
+    "synonyms": [
+      "condiciones para vivir"
+    ],
+    "example": {
+      "word": "habitabilidad",
+      "text": "Revisaron la habitabilidad del piso."
+    },
+    "exampleSynonym": {
+      "word": "condiciones para vivir",
+      "text": "Revisaron las condiciones para vivir en el piso."
+    }
+  },
+  "habiz": {
+    "definition": "Donación de propiedades a una institución religiosa musulmana.",
+    "synonyms": [
+      "legado religioso musulmán"
+    ],
+    "example": {
+      "word": "habiz",
+      "text": "El documento registra un habiz."
+    },
+    "exampleSynonym": {
+      "word": "legado religioso musulmán",
+      "text": "El documento registra un legado religioso musulmán."
+    }
+  },
+  "hacinar": {
+    "definition": "Amontonar muchas cosas unas sobre otras.",
+    "synonyms": [
+      "apilar"
+    ],
+    "example": {
+      "word": "hacinar",
+      "text": "No conviene hacinar las cajas."
+    },
+    "exampleSynonym": {
+      "word": "apilar",
+      "text": "No conviene apilar las cajas."
+    }
+  },
+  "hafnio": {
+    "definition": "Metal de símbolo Hf y número atómico 72.",
+    "synonyms": [
+      "Hf"
+    ],
+    "example": {
+      "word": "hafnio",
+      "text": "La muestra contiene hafnio."
+    },
+    "exampleSynonym": {
+      "word": "Hf",
+      "text": "La muestra contiene Hf."
+    }
+  },
+  "hagiografia": {
+    "definition": "Estudio o relato de la vida de los santos.",
+    "synonyms": [
+      "estudio de vidas de santos"
+    ],
+    "example": {
+      "word": "hagiografía",
+      "text": "El libro trata de hagiografía."
+    },
+    "exampleSynonym": {
+      "word": "estudio de vidas de santos",
+      "text": "El libro trata del estudio de vidas de santos."
+    }
+  },
+  "hagiografo": {
+    "definition": "Autor de un libro de la Biblia.",
+    "synonyms": [
+      "escritor bíblico"
+    ],
+    "example": {
+      "word": "hagiógrafo",
+      "text": "El hagiógrafo escribió el relato."
+    },
+    "exampleSynonym": {
+      "word": "escritor bíblico",
+      "text": "El escritor bíblico escribió el relato."
+    }
+  },
+  "haiga": {
+    "definition": "Pintura japonesa acompañada de un haiku.",
+    "synonyms": [
+      "pintura con haiku"
+    ],
+    "example": {
+      "word": "haiga",
+      "text": "El museo expone un haiga."
+    },
+    "exampleSynonym": {
+      "word": "pintura con haiku",
+      "text": "El museo expone una pintura con haiku."
+    }
+  },
+  "haiku": {
+    "definition": "Poema japonés breve, a menudo de tres versos.",
+    "synonyms": [
+      "poema japonés breve"
+    ],
+    "example": {
+      "word": "haiku",
+      "text": "Escribió un haiku."
+    },
+    "exampleSynonym": {
+      "word": "poema japonés breve",
+      "text": "Escribió un poema japonés breve."
+    }
+  },
+  "hampesco": {
+    "definition": "Relacionado con el mundo delictivo.",
+    "synonyms": [
+      "delictivo"
+    ],
+    "example": {
+      "word": "hampesco",
+      "text": "El relato describe un ambiente hampesco."
+    },
+    "exampleSynonym": {
+      "word": "delictivo",
+      "text": "El relato describe un ambiente delictivo."
+    }
+  },
+  "hampon": {
+    "definition": "Delincuente del mundo del hampa.",
+    "synonyms": [
+      "maleante"
+    ],
+    "example": {
+      "word": "hampón",
+      "text": "El relato habla de un hampón."
+    },
+    "exampleSynonym": {
+      "word": "maleante",
+      "text": "El relato habla de un maleante."
+    }
+  },
+  "haplologia": {
+    "definition": "Pérdida de una sílaba porque se parece a la siguiente.",
+    "synonyms": [
+      "reducción de sonidos parecidos"
+    ],
+    "example": {
+      "word": "haplología",
+      "text": "El curso explica la haplología."
+    },
+    "exampleSynonym": {
+      "word": "reducción de sonidos parecidos",
+      "text": "El curso explica la reducción de sonidos parecidos."
+    }
+  },
+  "harnear": {
+    "definition": "Pasar un material por un tamiz para separar partículas.",
+    "synonyms": [
+      "cribar"
+    ],
+    "example": {
+      "word": "harnear",
+      "text": "Hay que harnear la harina."
+    },
+    "exampleSynonym": {
+      "word": "cribar",
+      "text": "Hay que cribar la harina."
+    }
+  },
+  "havo": {
+    "definition": "Conjunto de celdas donde las abejas guardan miel.",
+    "synonyms": [
+      "panal"
+    ],
+    "example": {
+      "word": "havo",
+      "text": "Las abejas llenaron el havo."
+    },
+    "exampleSynonym": {
+      "word": "panal",
+      "text": "Las abejas llenaron el panal."
+    }
+  },
+  "hebdomada": {
+    "definition": "Período de siete días.",
+    "synonyms": [
+      "semana"
+    ],
+    "example": {
+      "word": "hebdómada",
+      "text": "Volvió tras una hebdómada."
+    },
+    "exampleSynonym": {
+      "word": "semana",
+      "text": "Volvió tras una semana."
+    }
+  },
+  "hebillar": {
+    "definition": "Poner hebillas a algo.",
+    "synonyms": [
+      "poner una hebilla"
+    ],
+    "example": {
+      "word": "hebillar",
+      "text": "Va a hebillar el cinturón."
+    },
+    "exampleSynonym": {
+      "word": "poner una hebilla",
+      "text": "Va a poner una hebilla al cinturón."
+    }
+  },
+  "hebraico": {
+    "definition": "Relacionado con el pueblo hebreo, su lengua o su cultura.",
+    "synonyms": [
+      "hebreo"
+    ],
+    "example": {
+      "word": "hebraico",
+      "text": "Estudia el idioma hebraico."
+    },
+    "exampleSynonym": {
+      "word": "hebreo",
+      "text": "Estudia el idioma hebreo."
+    }
+  },
+  "hechizar": {
+    "definition": "Afectar a alguien mediante supuesta magia.",
+    "synonyms": [
+      "embrujar"
+    ],
+    "example": {
+      "word": "hechizar",
+      "text": "En el cuento intentan hechizar al personaje."
+    },
+    "exampleSynonym": {
+      "word": "embrujar",
+      "text": "En el cuento intentan embrujar al personaje."
+    }
+  },
+  "hectarea": {
+    "definition": "Medida de superficie igual a diez mil metros cuadrados.",
+    "synonyms": [
+      "diez mil metros cuadrados"
+    ],
+    "example": {
+      "word": "hectárea",
+      "text": "El terreno mide una hectárea."
+    },
+    "exampleSynonym": {
+      "word": "diez mil metros cuadrados",
+      "text": "El terreno mide diez mil metros cuadrados."
+    }
+  },
+  "hectogramo": {
+    "definition": "Medida de masa igual a cien gramos.",
+    "synonyms": [
+      "cien gramos"
+    ],
+    "example": {
+      "word": "hectogramo",
+      "text": "La receta pide un hectogramo de queso."
+    },
+    "exampleSynonym": {
+      "word": "cien gramos",
+      "text": "La receta pide cien gramos de queso."
+    }
+  },
+  "hectolitro": {
+    "definition": "Medida de capacidad igual a cien litros.",
+    "synonyms": [
+      "cien litros"
+    ],
+    "example": {
+      "word": "hectolitro",
+      "text": "El depósito guarda un hectolitro."
+    },
+    "exampleSynonym": {
+      "word": "cien litros",
+      "text": "El depósito guarda cien litros."
+    }
+  },
+  "hectometro": {
+    "definition": "Medida de longitud igual a cien metros.",
+    "synonyms": [
+      "cien metros"
+    ],
+    "example": {
+      "word": "hectómetro",
+      "text": "La pista mide un hectómetro."
+    },
+    "exampleSynonym": {
+      "word": "cien metros",
+      "text": "La pista mide cien metros."
+    }
+  },
+  "heder": {
+    "definition": "Oler muy mal.",
+    "synonyms": [
+      "despedir mal olor"
+    ],
+    "example": {
+      "word": "heder",
+      "text": "La basura empezó a heder."
+    },
+    "exampleSynonym": {
+      "word": "despedir mal olor",
+      "text": "La basura empezó a despedir mal olor."
+    }
+  },
+  "hedonismo": {
+    "definition": "Idea que considera el placer el mayor bien.",
+    "synonyms": [
+      "doctrina del placer"
+    ],
+    "example": {
+      "word": "hedonismo",
+      "text": "Estudia el hedonismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina del placer",
+      "text": "Estudia la doctrina del placer."
+    }
+  },
+  "hegemonia": {
+    "definition": "Poder que un grupo ejerce sobre otros.",
+    "synonyms": [
+      "dominio"
+    ],
+    "example": {
+      "word": "hegemonía",
+      "text": "El libro estudia la hegemonía del grupo."
+    },
+    "exampleSynonym": {
+      "word": "dominio",
+      "text": "El libro estudia el dominio del grupo."
+    }
+  },
+  "hegira": {
+    "definition": "Viaje de Mahoma de La Meca a Medina.",
+    "synonyms": [
+      "viaje de Mahoma"
+    ],
+    "example": {
+      "word": "hégira",
+      "text": "El texto menciona la hégira."
+    },
+    "exampleSynonym": {
+      "word": "viaje de Mahoma",
+      "text": "El texto menciona el viaje de Mahoma."
+    }
+  },
+  "helenico": {
+    "definition": "Relacionado con la antigua Grecia o sus habitantes.",
+    "synonyms": [
+      "griego"
+    ],
+    "example": {
+      "word": "helénico",
+      "text": "Visitó un templo helénico."
+    },
+    "exampleSynonym": {
+      "word": "griego",
+      "text": "Visitó un templo griego."
+    }
+  },
+  "helenismo": {
+    "definition": "Período de la cultura griega tras Alejandro Magno.",
+    "synonyms": [
+      "período cultural griego"
+    ],
+    "example": {
+      "word": "helenismo",
+      "text": "Estudia el helenismo."
+    },
+    "exampleSynonym": {
+      "word": "período cultural griego",
+      "text": "Estudia ese período cultural griego."
+    }
+  },
+  "helenistico": {
+    "definition": "Relacionado con la cultura griega tras Alejandro Magno.",
+    "synonyms": [
+      "de la Grecia helenística"
+    ],
+    "example": {
+      "word": "helenística",
+      "text": "Visitó una ciudad helenística."
+    },
+    "exampleSynonym": {
+      "word": "de la Grecia helenística",
+      "text": "Visitó una ciudad de la Grecia helenística."
+    }
+  },
+  "helenizar": {
+    "definition": "Hacer que un lugar adopte la cultura griega.",
+    "synonyms": [
+      "extender la cultura griega"
+    ],
+    "example": {
+      "word": "helenizar",
+      "text": "El proceso buscó helenizar la región."
+    },
+    "exampleSynonym": {
+      "word": "extender la cultura griega",
+      "text": "El proceso buscó extender la cultura griega en la región."
+    }
+  },
+  "heliocentrismo": {
+    "definition": "Modelo que sitúa al Sol en el centro del sistema planetario.",
+    "synonyms": [
+      "modelo con el Sol en el centro"
+    ],
+    "example": {
+      "word": "heliocentrismo",
+      "text": "El libro explica el heliocentrismo."
+    },
+    "exampleSynonym": {
+      "word": "modelo con el Sol en el centro",
+      "text": "El libro explica el modelo con el Sol en el centro."
+    }
+  },
+  "helminto": {
+    "definition": "Gusano que vive como parásito en personas o animales.",
+    "synonyms": [
+      "gusano parásito"
+    ],
+    "example": {
+      "word": "helminto",
+      "text": "El estudio describe un helminto."
+    },
+    "exampleSynonym": {
+      "word": "gusano parásito",
+      "text": "El estudio describe un gusano parásito."
+    }
+  },
+  "hemeroteca": {
+    "definition": "Lugar donde se guardan periódicos y revistas.",
+    "synonyms": [
+      "archivo de periódicos y revistas"
+    ],
+    "example": {
+      "word": "hemeroteca",
+      "text": "Buscó la noticia en la hemeroteca."
+    },
+    "exampleSynonym": {
+      "word": "archivo de periódicos y revistas",
+      "text": "Buscó la noticia en el archivo de periódicos y revistas."
+    }
+  },
+  "hemiciclo": {
+    "definition": "Mitad de un círculo.",
+    "synonyms": [
+      "semicírculo"
+    ],
+    "example": {
+      "word": "hemiciclo",
+      "text": "Los asientos forman un hemiciclo."
+    },
+    "exampleSynonym": {
+      "word": "semicírculo",
+      "text": "Los asientos forman un semicírculo."
+    }
+  },
+  "hemicranea": {
+    "definition": "Dolor fuerte de cabeza que suele afectar un lado.",
+    "synonyms": [
+      "migraña"
+    ],
+    "example": {
+      "word": "hemicránea",
+      "text": "Sufría una hemicránea."
+    },
+    "exampleSynonym": {
+      "word": "migraña",
+      "text": "Sufría una migraña."
+    }
+  },
+  "hemisferico": {
+    "definition": "Con forma de media esfera.",
+    "synonyms": [
+      "semiesférico"
+    ],
+    "example": {
+      "word": "hemisférico",
+      "text": "El techo es hemisférico."
+    },
+    "exampleSynonym": {
+      "word": "semiesférico",
+      "text": "El techo es semiesférico."
+    }
+  },
+  "hemorroide": {
+    "definition": "Vena de la zona del ano que puede hincharse y causar molestias.",
+    "synonyms": [
+      "vena hinchada del ano"
+    ],
+    "example": {
+      "word": "hemorroide",
+      "text": "El médico explicó qué es una hemorroide."
+    },
+    "exampleSynonym": {
+      "word": "vena hinchada del ano",
+      "text": "El médico explicó qué es una vena hinchada del ano."
+    }
+  },
+  "henar": {
+    "definition": "Terreno donde se cultiva heno.",
+    "synonyms": [
+      "campo de heno"
+    ],
+    "example": {
+      "word": "henar",
+      "text": "Cruzaron el henar."
+    },
+    "exampleSynonym": {
+      "word": "campo de heno",
+      "text": "Cruzaron el campo de heno."
+    }
+  },
+  "henchir": {
+    "definition": "Llenar algo por completo.",
+    "synonyms": [
+      "llenar"
+    ],
+    "example": {
+      "word": "henchir",
+      "text": "El orgullo parecía henchir su pecho."
+    },
+    "exampleSynonym": {
+      "word": "llenar",
+      "text": "El orgullo parecía llenar su pecho."
+    }
+  },
+  "hendedura": {
+    "definition": "Grieta larga y estrecha en una superficie.",
+    "synonyms": [
+      "grieta"
+    ],
+    "example": {
+      "word": "hendedura",
+      "text": "Vio una hendedura en la pared."
+    },
+    "exampleSynonym": {
+      "word": "grieta",
+      "text": "Vio una grieta en la pared."
+    }
+  },
+  "hender": {
+    "definition": "Abrir una grieta profunda sin separar las partes.",
+    "synonyms": [
+      "rajar"
+    ],
+    "example": {
+      "word": "hender",
+      "text": "La sequía puede hender el suelo."
+    },
+    "exampleSynonym": {
+      "word": "rajar",
+      "text": "La sequía puede rajar el suelo."
+    }
+  },
+  "hendija": {
+    "definition": "Abertura pequeña y estrecha.",
+    "synonyms": [
+      "abertura pequeña"
+    ],
+    "example": {
+      "word": "hendija",
+      "text": "Entraba luz por la hendija."
+    },
+    "exampleSynonym": {
+      "word": "abertura pequeña",
+      "text": "Entraba luz por la abertura pequeña."
+    }
+  },
+  "heptagono": {
+    "definition": "Figura plana con siete lados.",
+    "synonyms": [
+      "figura de siete lados"
+    ],
+    "example": {
+      "word": "heptágono",
+      "text": "Dibujó un heptágono."
+    },
+    "exampleSynonym": {
+      "word": "figura de siete lados",
+      "text": "Dibujó una figura de siete lados."
+    }
+  },
+  "heraldica": {
+    "definition": "Estudio de los escudos y sus símbolos.",
+    "synonyms": [
+      "estudio de los escudos"
+    ],
+    "example": {
+      "word": "heráldica",
+      "text": "Estudia heráldica."
+    },
+    "exampleSynonym": {
+      "word": "estudio de los escudos",
+      "text": "Estudia el estudio de los escudos."
+    }
+  },
+  "heraldico": {
+    "definition": "Relacionado con los escudos y sus símbolos.",
+    "synonyms": [
+      "relativo a los escudos"
+    ],
+    "example": {
+      "word": "heráldico",
+      "text": "El dibujo muestra un símbolo heráldico."
+    },
+    "exampleSynonym": {
+      "word": "relativo a los escudos",
+      "text": "El dibujo muestra un símbolo relativo a los escudos."
+    }
+  },
+  "herbicida": {
+    "definition": "Producto que elimina hierbas no deseadas.",
+    "synonyms": [
+      "producto para eliminar hierbas"
+    ],
+    "example": {
+      "word": "herbicida",
+      "text": "El almacén vende herbicida."
+    },
+    "exampleSynonym": {
+      "word": "producto para eliminar hierbas",
+      "text": "El almacén vende un producto para eliminar hierbas."
+    }
+  },
+  "herboristeria": {
+    "definition": "Tienda que vende hierbas y plantas medicinales.",
+    "synonyms": [
+      "tienda de plantas medicinales"
+    ],
+    "example": {
+      "word": "herboristería",
+      "text": "Compró té en la herboristería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de plantas medicinales",
+      "text": "Compró té en la tienda de plantas medicinales."
+    }
+  },
+  "herboso": {
+    "definition": "Cubierto de hierba.",
+    "synonyms": [
+      "lleno de hierba"
+    ],
+    "example": {
+      "word": "herboso",
+      "text": "El terreno está herboso."
+    },
+    "exampleSynonym": {
+      "word": "lleno de hierba",
+      "text": "El terreno está lleno de hierba."
+    }
+  },
+  "hercio": {
+    "definition": "Unidad que mide cuántos ciclos ocurren en un segundo.",
+    "synonyms": [
+      "ciclo por segundo"
+    ],
+    "example": {
+      "word": "hercio",
+      "text": "La señal tiene un hercio."
+    },
+    "exampleSynonym": {
+      "word": "ciclo por segundo",
+      "text": "La señal tiene un ciclo por segundo."
+    }
+  },
+  "herculeo": {
+    "definition": "Relacionado con Hércules, héroe de la mitología griega.",
+    "synonyms": [
+      "de Hércules"
+    ],
+    "example": {
+      "word": "hercúleo",
+      "text": "El relato menciona el valor hercúleo."
+    },
+    "exampleSynonym": {
+      "word": "de Hércules",
+      "text": "El relato menciona el valor de Hércules."
+    }
+  },
+  "heredad": {
+    "definition": "Terreno cultivado que pertenece a una persona o familia.",
+    "synonyms": [
+      "finca"
+    ],
+    "example": {
+      "word": "heredad",
+      "text": "La heredad tenía olivos."
+    },
+    "exampleSynonym": {
+      "word": "finca",
+      "text": "La finca tenía olivos."
+    }
+  },
+  "hermafrodita": {
+    "definition": "Que tiene órganos reproductores masculinos y femeninos.",
+    "synonyms": [
+      "de ambos sexos"
+    ],
+    "example": {
+      "word": "hermafrodita",
+      "text": "La planta es hermafrodita."
+    },
+    "exampleSynonym": {
+      "word": "de ambos sexos",
+      "text": "La planta es de ambos sexos."
+    }
+  },
+  "hermafroditismo": {
+    "definition": "Presencia de órganos reproductores masculinos y femeninos en un organismo.",
+    "synonyms": [
+      "condición hermafrodita"
+    ],
+    "example": {
+      "word": "hermafroditismo",
+      "text": "El libro describe el hermafroditismo."
+    },
+    "exampleSynonym": {
+      "word": "condición hermafrodita",
+      "text": "El libro describe la condición hermafrodita."
+    }
+  },
+  "hermanar": {
+    "definition": "Unir o juntar dos cosas.",
+    "synonyms": [
+      "unir"
+    ],
+    "example": {
+      "word": "hermanar",
+      "text": "Buscan hermanar las dos ciudades."
+    },
+    "exampleSynonym": {
+      "word": "unir",
+      "text": "Buscan unir las dos ciudades."
+    }
+  },
+  "hermeneutica": {
+    "definition": "Método para comprender e interpretar un texto.",
+    "synonyms": [
+      "interpretación de textos"
+    ],
+    "example": {
+      "word": "hermenéutica",
+      "text": "Estudia hermenéutica."
+    },
+    "exampleSynonym": {
+      "word": "interpretación de textos",
+      "text": "Estudia la interpretación de textos."
+    }
+  }
+}
