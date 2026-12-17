@@ -26321,9 +26321,7 @@
   },
   {
     "entry": "ducha-de-emergencia",
-    "remove": [
-      "emergency shower"
-    ],
+    "remove": [],
     "set": {
       "definition": "Instalación de seguridad que echa mucha agua para lavar rápido a quien se ha expuesto a una sustancia peligrosa.",
       "synonyms": [
