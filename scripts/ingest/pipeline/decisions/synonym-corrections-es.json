@@ -6038,9 +6038,7 @@
   },
   {
     "entry": "carretero",
-    "remove": [
-      "fiestero (Chile)"
-    ],
+    "remove": [],
     "set": {
       "definition": "Persona que fabrica o conduce carros y carretas.",
       "synonyms": [
