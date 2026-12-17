@@ -23643,10 +23643,7 @@
   },
   {
     "entry": "dividendo",
-    "remove": [
-      "participación en las ganancias",
-      "reparto de beneficios"
-    ],
+    "remove": [],
     "set": {
       "definition": "Número que se divide por otro en una operación matemática.",
       "synonyms": [
