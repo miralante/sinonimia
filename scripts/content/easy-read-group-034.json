@@ -1,0 +1,1402 @@
+{
+  "neologia": {
+    "definition": "Creación de palabras nuevas.",
+    "synonyms": [
+      "formación de neologismos"
+    ],
+    "example": {
+      "word": "neología",
+      "text": "El curso estudia la neología."
+    },
+    "exampleSynonym": {
+      "word": "formación de neologismos",
+      "text": "El curso estudia la formación de neologismos."
+    }
+  },
+  "refregadura": {
+    "definition": "Acción de frotar algo repetidamente contra otra superficie.",
+    "synonyms": [
+      "frotamiento repetido"
+    ],
+    "example": {
+      "word": "refregadura",
+      "text": "La refregadura desgastó la tela."
+    },
+    "exampleSynonym": {
+      "word": "frotamiento repetido",
+      "text": "El frotamiento repetido desgastó la tela."
+    }
+  },
+  "eurocracia": {
+    "definition": "Conjunto de funcionarios y organismos de la Unión Europea.",
+    "synonyms": [
+      "burocracia de la Unión Europea"
+    ],
+    "example": {
+      "word": "eurocracia",
+      "text": "El artículo analiza la eurocracia."
+    },
+    "exampleSynonym": {
+      "word": "burocracia de la Unión Europea",
+      "text": "El artículo analiza la burocracia de la Unión Europea."
+    }
+  },
+  "mesotrofia": {
+    "definition": "Estado de un lago con una cantidad media de nutrientes.",
+    "synonyms": [
+      "nivel medio de nutrientes"
+    ],
+    "example": {
+      "word": "mesotrofia",
+      "text": "El estudio midió la mesotrofia del lago."
+    },
+    "exampleSynonym": {
+      "word": "nivel medio de nutrientes",
+      "text": "El estudio midió el nivel medio de nutrientes del lago."
+    }
+  },
+  "oligotrofia": {
+    "definition": "Estado de un lago con pocos nutrientes.",
+    "synonyms": [
+      "pobreza de nutrientes"
+    ],
+    "example": {
+      "word": "oligotrofia",
+      "text": "El informe describe la oligotrofia del lago."
+    },
+    "exampleSynonym": {
+      "word": "pobreza de nutrientes",
+      "text": "El informe describe la pobreza de nutrientes del lago."
+    }
+  },
+  "efectivo-personal": {
+    "definition": "Conjunto de personas que trabajan en una empresa u oficina.",
+    "synonyms": [
+      "personal"
+    ],
+    "example": {
+      "word": "efectivo",
+      "text": "El efectivo de la oficina aumentó."
+    },
+    "exampleSynonym": {
+      "word": "personal",
+      "text": "El personal de la oficina aumentó."
+    }
+  },
+  "enfermeria-studies": {
+    "definition": "Estudios necesarios para obtener el título de enfermería.",
+    "synonyms": [
+      "estudios de enfermería"
+    ],
+    "example": {
+      "word": "enfermería",
+      "text": "Terminó enfermería en junio."
+    },
+    "exampleSynonym": {
+      "word": "estudios de enfermería",
+      "text": "Terminó los estudios de enfermería en junio."
+    }
+  },
+  "round3268-jurisprudencia-rulings": {
+    "definition": "Conjunto de decisiones de jueces y tribunales.",
+    "synonyms": [
+      "decisiones judiciales"
+    ],
+    "example": {
+      "word": "jurisprudencia",
+      "text": "Consultó la jurisprudencia reciente."
+    },
+    "exampleSynonym": {
+      "word": "decisiones judiciales",
+      "text": "Consultó las decisiones judiciales recientes."
+    }
+  },
+  "round3270-justicia-judiciary": {
+    "definition": "Conjunto de jueces y tribunales que aplican las leyes.",
+    "synonyms": [
+      "poder judicial"
+    ],
+    "example": {
+      "word": "justicia",
+      "text": "La justicia examinó el caso."
+    },
+    "exampleSynonym": {
+      "word": "poder judicial",
+      "text": "El poder judicial examinó el caso."
+    }
+  },
+  "round3270-justicialismo-ideology": {
+    "definition": "Ideas políticas asociadas a Juan Domingo Perón.",
+    "synonyms": [
+      "ideología peronista"
+    ],
+    "example": {
+      "word": "justicialismo",
+      "text": "El ensayo estudia el justicialismo."
+    },
+    "exampleSynonym": {
+      "word": "ideología peronista",
+      "text": "El ensayo estudia la ideología peronista."
+    }
+  },
+  "round3313-latinidad-peoples": {
+    "definition": "Conjunto de los pueblos de origen latino.",
+    "synonyms": [
+      "comunidad latina"
+    ],
+    "example": {
+      "word": "latinidad",
+      "text": "El libro analiza la latinidad."
+    },
+    "exampleSynonym": {
+      "word": "comunidad latina",
+      "text": "El libro analiza la comunidad latina."
+    }
+  },
+  "round3326-legalidad-laws": {
+    "definition": "Conjunto de leyes vigentes en un país.",
+    "synonyms": [
+      "sistema legal"
+    ],
+    "example": {
+      "word": "legalidad",
+      "text": "El estudio describe la legalidad del país."
+    },
+    "exampleSynonym": {
+      "word": "sistema legal",
+      "text": "El estudio describe el sistema legal del país."
+    }
+  },
+  "round3327-legislacion-activity": {
+    "definition": "Proceso de crear y aprobar leyes.",
+    "synonyms": [
+      "actividad legislativa"
+    ],
+    "example": {
+      "word": "legislación",
+      "text": "El curso estudia la legislación."
+    },
+    "exampleSynonym": {
+      "word": "actividad legislativa",
+      "text": "El curso estudia la actividad legislativa."
+    }
+  },
+  "round3328-legislatura-body": {
+    "definition": "Grupo de personas que elabora o aprueba leyes.",
+    "synonyms": [
+      "parlamento"
+    ],
+    "example": {
+      "word": "legislatura",
+      "text": "La legislatura debatió la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "parlamento",
+      "text": "El parlamento debatió la propuesta."
+    }
+  },
+  "round3331-lenceria-household-linen": {
+    "definition": "Conjunto de ropa de cama o de mesa.",
+    "synonyms": [
+      "ropa blanca"
+    ],
+    "example": {
+      "word": "lencería",
+      "text": "Guardó la lencería en el armario."
+    },
+    "exampleSynonym": {
+      "word": "ropa blanca",
+      "text": "Guardó la ropa blanca en el armario."
+    }
+  },
+  "round3368-lirica-works": {
+    "definition": "Conjunto de poemas de una época o persona.",
+    "synonyms": [
+      "obra lírica"
+    ],
+    "example": {
+      "word": "lírica",
+      "text": "Estudió la lírica de la autora."
+    },
+    "exampleSynonym": {
+      "word": "obra lírica",
+      "text": "Estudió la obra lírica de la autora."
+    }
+  },
+  "round3370-literatura-period": {
+    "definition": "Conjunto de obras literarias de una época o país.",
+    "synonyms": [
+      "obras literarias"
+    ],
+    "example": {
+      "word": "literatura",
+      "text": "Estudió la literatura medieval."
+    },
+    "exampleSynonym": {
+      "word": "obras literarias",
+      "text": "Estudió las obras literarias medievales."
+    }
+  },
+  "round3370-literatura-subject": {
+    "definition": "Conjunto de obras escritas sobre un tema.",
+    "synonyms": [
+      "bibliografía"
+    ],
+    "example": {
+      "word": "literatura",
+      "text": "Revisó la literatura médica."
+    },
+    "exampleSynonym": {
+      "word": "bibliografía",
+      "text": "Revisó la bibliografía médica."
+    }
+  },
+  "round3423-magistratura-collective": {
+    "definition": "Conjunto de jueces que ejercen la función judicial.",
+    "synonyms": [
+      "cuerpo judicial"
+    ],
+    "example": {
+      "word": "magistratura",
+      "text": "La magistratura debatió la medida."
+    },
+    "exampleSynonym": {
+      "word": "cuerpo judicial",
+      "text": "El cuerpo judicial debatió la medida."
+    }
+  },
+  "round3481-marco-framework": {
+    "definition": "Conjunto de reglas que organizan una actividad.",
+    "synonyms": [
+      "estructura de referencia"
+    ],
+    "example": {
+      "word": "marco",
+      "text": "El marco regula el trabajo."
+    },
+    "exampleSynonym": {
+      "word": "estructura de referencia",
+      "text": "La estructura de referencia regula el trabajo."
+    }
+  },
+  "round3486-maricultura-knowledge": {
+    "definition": "Técnicas para criar plantas y animales marinos.",
+    "synonyms": [
+      "cultivo marino"
+    ],
+    "example": {
+      "word": "maricultura",
+      "text": "El curso estudia la maricultura."
+    },
+    "exampleSynonym": {
+      "word": "cultivo marino",
+      "text": "El curso estudia el cultivo marino."
+    }
+  },
+  "round3496-marroquineria-goods": {
+    "definition": "Conjunto de bolsos y otros objetos de cuero.",
+    "synonyms": [
+      "artículos de cuero"
+    ],
+    "example": {
+      "word": "marroquinería",
+      "text": "La tienda vende marroquinería."
+    },
+    "exampleSynonym": {
+      "word": "artículos de cuero",
+      "text": "La tienda vende artículos de cuero."
+    }
+  },
+  "round3528-medicacion-set": {
+    "definition": "Medicamentos y cuidados usados para un mismo fin.",
+    "synonyms": [
+      "tratamiento"
+    ],
+    "example": {
+      "word": "medicación",
+      "text": "El médico revisó la medicación."
+    },
+    "exampleSynonym": {
+      "word": "tratamiento",
+      "text": "El médico revisó el tratamiento."
+    }
+  },
+  "round3547-mendicidad-accion": {
+    "definition": "Acción de pedir limosna.",
+    "synonyms": [
+      "pedir limosna"
+    ],
+    "example": {
+      "word": "mendicidad",
+      "text": "El estudio analiza la mendicidad."
+    },
+    "exampleSynonym": {
+      "word": "pedir limosna",
+      "text": "El estudio analiza el hecho de pedir limosna."
+    }
+  },
+  "round3556-menudillo-giblets": {
+    "definition": "Partes comestibles del interior de un ave.",
+    "synonyms": [
+      "vísceras de ave"
+    ],
+    "example": {
+      "word": "menudillo",
+      "text": "Cocinó el menudillo con arroz."
+    },
+    "exampleSynonym": {
+      "word": "vísceras de ave",
+      "text": "Cocinó las vísceras de ave con arroz."
+    }
+  },
+  "round3558-merceria-goods": {
+    "definition": "Artículos pequeños para coser, como botones e hilos.",
+    "synonyms": [
+      "artículos de costura"
+    ],
+    "example": {
+      "word": "mercería",
+      "text": "Compró mercería en la tienda."
+    },
+    "exampleSynonym": {
+      "word": "artículos de costura",
+      "text": "Compró artículos de costura en la tienda."
+    }
+  },
+  "mineria-2": {
+    "definition": "Conjunto de personas que extraen minerales.",
+    "synonyms": [
+      "personal de las minas"
+    ],
+    "example": {
+      "word": "minería",
+      "text": "La minería asistió a la reunión."
+    },
+    "exampleSynonym": {
+      "word": "personal de las minas",
+      "text": "El personal de las minas asistió a la reunión."
+    }
+  },
+  "mineria-4": {
+    "definition": "Conjunto de minas de una región o país.",
+    "synonyms": [
+      "explotaciones mineras"
+    ],
+    "example": {
+      "word": "minería",
+      "text": "La minería regional creció."
+    },
+    "exampleSynonym": {
+      "word": "explotaciones mineras",
+      "text": "Las explotaciones mineras de la región crecieron."
+    }
+  },
+  "mojigateria-2": {
+    "definition": "Actitud de quien aparenta demasiada rectitud moral o religiosa.",
+    "synonyms": [
+      "conducta mojigata"
+    ],
+    "example": {
+      "word": "mojigatería",
+      "text": "Criticó su mojigatería."
+    },
+    "exampleSynonym": {
+      "word": "conducta mojigata",
+      "text": "Criticó su conducta mojigata."
+    }
+  },
+  "monacato-2": {
+    "definition": "Conjunto de monjes de una comunidad.",
+    "synonyms": [
+      "comunidad monástica"
+    ],
+    "example": {
+      "word": "monacato",
+      "text": "El libro estudia el monacato local."
+    },
+    "exampleSynonym": {
+      "word": "comunidad monástica",
+      "text": "El libro estudia la comunidad monástica local."
+    }
+  },
+  "moneda-4": {
+    "definition": "Conjunto de unidades de dinero usadas en un país.",
+    "synonyms": [
+      "sistema monetario"
+    ],
+    "example": {
+      "word": "moneda",
+      "text": "El país cambió su moneda."
+    },
+    "exampleSynonym": {
+      "word": "sistema monetario",
+      "text": "El país cambió su sistema monetario."
+    }
+  },
+  "montura-3": {
+    "definition": "Acción de unir las piezas de una máquina.",
+    "synonyms": [
+      "montaje de piezas"
+    ],
+    "example": {
+      "word": "montura",
+      "text": "La montura terminó en junio."
+    },
+    "exampleSynonym": {
+      "word": "montaje de piezas",
+      "text": "El montaje de piezas terminó en junio."
+    }
+  },
+  "moreria-3": {
+    "definition": "Población musulmana de una región o localidad.",
+    "synonyms": [
+      "comunidad musulmana"
+    ],
+    "example": {
+      "word": "morería",
+      "text": "El texto describe la morería."
+    },
+    "exampleSynonym": {
+      "word": "comunidad musulmana",
+      "text": "El texto describe la comunidad musulmana."
+    }
+  },
+  "mudada-3": {
+    "definition": "Acción de cambiarse de ropa.",
+    "synonyms": [
+      "cambio de ropa"
+    ],
+    "example": {
+      "word": "mudada",
+      "text": "La mudada fue rápida."
+    },
+    "exampleSynonym": {
+      "word": "cambio de ropa",
+      "text": "El cambio de ropa fue rápido."
+    }
+  },
+  "neura-nerviosismo": {
+    "definition": "Estado de nerviosismo o inquietud. Es informal.",
+    "synonyms": [
+      "nerviosismo"
+    ],
+    "example": {
+      "word": "neura",
+      "text": "Le entró la neura antes del examen."
+    },
+    "exampleSynonym": {
+      "word": "nerviosismo",
+      "text": "Le entró el nerviosismo antes del examen."
+    }
+  },
+  "nevasca-nevar": {
+    "definition": "Caída de nieve.",
+    "synonyms": [
+      "nevada"
+    ],
+    "example": {
+      "word": "nevasca",
+      "text": "La nevasca cubrió el camino."
+    },
+    "exampleSynonym": {
+      "word": "nevada",
+      "text": "La nevada cubrió el camino."
+    }
+  },
+  "nevazo-nevar": {
+    "definition": "Caída abundante de nieve.",
+    "synonyms": [
+      "nevada"
+    ],
+    "example": {
+      "word": "nevazo",
+      "text": "El nevazo cerró la carretera."
+    },
+    "exampleSynonym": {
+      "word": "nevada",
+      "text": "La nevada cerró la carretera."
+    }
+  },
+  "nomenclatura-tecnica": {
+    "definition": "Conjunto de términos usados en una materia o profesión.",
+    "synonyms": [
+      "vocabulario técnico"
+    ],
+    "example": {
+      "word": "nomenclatura",
+      "text": "Aprendió la nomenclatura médica."
+    },
+    "exampleSynonym": {
+      "word": "vocabulario técnico",
+      "text": "Aprendió el vocabulario técnico médico."
+    }
+  },
+  "nomenclatura-diccionario": {
+    "definition": "Conjunto de palabras incluidas en un diccionario.",
+    "synonyms": [
+      "vocabulario del diccionario"
+    ],
+    "example": {
+      "word": "nomenclatura",
+      "text": "Revisó la nomenclatura del diccionario."
+    },
+    "exampleSynonym": {
+      "word": "vocabulario del diccionario",
+      "text": "Revisó el vocabulario del diccionario."
+    }
+  },
+  "onomastica-name-set": {
+    "definition": "Conjunto de nombres propios de un lugar o país.",
+    "synonyms": [
+      "nombres propios locales"
+    ],
+    "example": {
+      "word": "onomástica",
+      "text": "Estudió la onomástica local."
+    },
+    "exampleSynonym": {
+      "word": "nombres propios locales",
+      "text": "Estudió los nombres propios locales."
+    }
+  },
+  "paganismo-collective": {
+    "definition": "Conjunto de personas que siguen religiones paganas.",
+    "synonyms": [
+      "comunidad pagana"
+    ],
+    "example": {
+      "word": "paganismo",
+      "text": "El libro describe el paganismo local."
+    },
+    "exampleSynonym": {
+      "word": "comunidad pagana",
+      "text": "El libro describe la comunidad pagana local."
+    }
+  },
+  "patologia-2": {
+    "definition": "Conjunto de síntomas que produce una enfermedad.",
+    "synonyms": [
+      "cuadro clínico"
+    ],
+    "example": {
+      "word": "patología",
+      "text": "El médico describió la patología."
+    },
+    "exampleSynonym": {
+      "word": "cuadro clínico",
+      "text": "El médico describió el cuadro clínico."
+    }
+  },
+  "peleteria-3": {
+    "definition": "Conjunto de pieles finas destinadas a la venta o confección.",
+    "synonyms": [
+      "lote de pieles"
+    ],
+    "example": {
+      "word": "peletería",
+      "text": "Vendió la peletería del almacén."
+    },
+    "exampleSynonym": {
+      "word": "lote de pieles",
+      "text": "Vendió el lote de pieles del almacén."
+    }
+  },
+  "pellejeria-3": {
+    "definition": "Conjunto de pieles o pellejos.",
+    "synonyms": [
+      "lote de pieles"
+    ],
+    "example": {
+      "word": "pellejería",
+      "text": "El comerciante revisó la pellejería."
+    },
+    "exampleSynonym": {
+      "word": "lote de pieles",
+      "text": "El comerciante revisó el lote de pieles."
+    }
+  },
+  "raedura-2": {
+    "definition": "Acción de raspar algo para quitar parte de su superficie.",
+    "synonyms": [
+      "acción de raspar"
+    ],
+    "example": {
+      "word": "raedura",
+      "text": "La raedura dejó una marca."
+    },
+    "exampleSynonym": {
+      "word": "acción de raspar",
+      "text": "La acción de raspar dejó una marca."
+    }
+  },
+  "colgadura-bed-sense": {
+    "definition": "Telas que cubren y adornan una cama.",
+    "synonyms": [
+      "cortinas de cama"
+    ],
+    "example": {
+      "word": "colgadura",
+      "text": "La colgadura era de seda."
+    },
+    "exampleSynonym": {
+      "word": "cortinas de cama",
+      "text": "Las cortinas de cama eran de seda."
+    }
+  },
+  "sierra-mountain-range": {
+    "definition": "Cadena alargada de montañas.",
+    "synonyms": [
+      "cordillera"
+    ],
+    "example": {
+      "word": "sierra",
+      "text": "Cruzaron la sierra en verano."
+    },
+    "exampleSynonym": {
+      "word": "cordillera",
+      "text": "Cruzaron la cordillera en verano."
+    }
+  },
+  "gajo-cluster-of-fruit-or-flowers": {
+    "definition": "Frutos o flores unidos a un mismo tallo.",
+    "synonyms": [
+      "racimo"
+    ],
+    "example": {
+      "word": "gajo",
+      "text": "Cortó un gajo de uvas."
+    },
+    "exampleSynonym": {
+      "word": "racimo",
+      "text": "Cortó un racimo de uvas."
+    }
+  },
+  "talante-persons-mood-or-temper": {
+    "definition": "Estado de ánimo o carácter habitual de alguien.",
+    "synonyms": [
+      "ánimo"
+    ],
+    "example": {
+      "word": "talante",
+      "text": "Mostró buen talante en la reunión."
+    },
+    "exampleSynonym": {
+      "word": "ánimo",
+      "text": "Mostró buen ánimo en la reunión."
+    }
+  },
+  "vinicultura-techniques-for-making-wine": {
+    "definition": "Técnicas para convertir uvas en vino.",
+    "synonyms": [
+      "elaboración del vino"
+    ],
+    "example": {
+      "word": "vinicultura",
+      "text": "Estudió la vinicultura de la región."
+    },
+    "exampleSynonym": {
+      "word": "elaboración del vino",
+      "text": "Estudió la elaboración del vino en la región."
+    }
+  },
+  "cosechero-person-with-crop": {
+    "definition": "Persona que tiene una cosecha.",
+    "synonyms": [
+      "productor agrícola"
+    ],
+    "example": {
+      "word": "cosechero",
+      "text": "El cosechero vendió las uvas."
+    },
+    "exampleSynonym": {
+      "word": "productor agrícola",
+      "text": "El productor agrícola vendió las uvas."
+    }
+  },
+  "topo-clumsy-person": {
+    "definition": "Persona que tropieza o se mueve con torpeza.",
+    "synonyms": [
+      "patoso"
+    ],
+    "example": {
+      "word": "topo",
+      "text": "Lo llamaban topo por sus tropiezos."
+    },
+    "exampleSynonym": {
+      "word": "patoso",
+      "text": "Lo llamaban patoso por sus tropiezos."
+    }
+  },
+  "topo-foolish-person": {
+    "definition": "Persona que entiende poco. Es despectivo.",
+    "synonyms": [
+      "lerdo"
+    ],
+    "example": {
+      "word": "topo",
+      "text": "El personaje lo llamó topo."
+    },
+    "exampleSynonym": {
+      "word": "lerdo",
+      "text": "El personaje lo llamó lerdo."
+    }
+  },
+  "tonadillero-singer": {
+    "definition": "Persona que canta canciones teatrales breves.",
+    "synonyms": [
+      "cantante"
+    ],
+    "example": {
+      "word": "tonadillero",
+      "text": "El tonadillero actuó en el teatro."
+    },
+    "exampleSynonym": {
+      "word": "cantante",
+      "text": "El cantante actuó en el teatro."
+    }
+  },
+  "trapalon-liar": {
+    "definition": "Persona que suele mentir. Es informal.",
+    "synonyms": [
+      "embustero"
+    ],
+    "example": {
+      "word": "trapalón",
+      "text": "El trapalón inventó otra historia."
+    },
+    "exampleSynonym": {
+      "word": "embustero",
+      "text": "El embustero inventó otra historia."
+    }
+  },
+  "fullero-person-who-cheats-at-games": {
+    "definition": "Persona que hace trampas al jugar.",
+    "synonyms": [
+      "tramposo"
+    ],
+    "example": {
+      "word": "fullero",
+      "text": "El fullero perdió la partida."
+    },
+    "exampleSynonym": {
+      "word": "tramposo",
+      "text": "El tramposo perdió la partida."
+    }
+  },
+  "vinicultor-elabora-vino": {
+    "definition": "Persona que elabora vino con uvas.",
+    "synonyms": [
+      "productor de vino"
+    ],
+    "example": {
+      "word": "vinicultor",
+      "text": "El vinicultor presentó su cosecha."
+    },
+    "exampleSynonym": {
+      "word": "productor de vino",
+      "text": "El productor de vino presentó su cosecha."
+    }
+  },
+  "suplicante-persona-que-presenta-una-suplica": {
+    "definition": "Persona que ruega o pide algo con insistencia.",
+    "synonyms": [
+      "persona que ruega"
+    ],
+    "example": {
+      "word": "suplicante",
+      "text": "El suplicante pidió ayuda."
+    },
+    "exampleSynonym": {
+      "word": "persona que ruega",
+      "text": "La persona que ruega pidió ayuda."
+    }
+  },
+  "trol-person-who-provokes-others-online": {
+    "definition": "Persona que provoca o molesta a otros en internet.",
+    "synonyms": [
+      "provocador en línea"
+    ],
+    "example": {
+      "word": "trol",
+      "text": "El trol publicó otro comentario."
+    },
+    "exampleSynonym": {
+      "word": "provocador en línea",
+      "text": "El provocador en línea publicó otro comentario."
+    }
+  },
+  "truhan-person-who-entertains-with-jokes-or-tricks": {
+    "definition": "Persona que divierte a otros con bromas.",
+    "synonyms": [
+      "bufón"
+    ],
+    "example": {
+      "word": "truhán",
+      "text": "El truhán hizo reír al público."
+    },
+    "exampleSynonym": {
+      "word": "bufón",
+      "text": "El bufón hizo reír al público."
+    }
+  },
+  "dependiente-store-worker-who-helps-customers": {
+    "definition": "Persona que atiende a los clientes de una tienda.",
+    "synonyms": [
+      "vendedor"
+    ],
+    "example": {
+      "word": "dependiente",
+      "text": "El dependiente mostró la camisa."
+    },
+    "exampleSynonym": {
+      "word": "vendedor",
+      "text": "El vendedor mostró la camisa."
+    }
+  },
+  "alcahuete-persona-que-lleva-chismes": {
+    "definition": "Persona que cuenta chismes de unos a otros.",
+    "synonyms": [
+      "chismoso"
+    ],
+    "example": {
+      "word": "alcahuete",
+      "text": "El alcahuete difundió el rumor."
+    },
+    "exampleSynonym": {
+      "word": "chismoso",
+      "text": "El chismoso difundió el rumor."
+    }
+  },
+  "chapucero-persona-que-trabaja-sin-cuidado": {
+    "definition": "Persona que trabaja sin cuidado. Es despectivo.",
+    "synonyms": [
+      "persona descuidada"
+    ],
+    "example": {
+      "word": "chapucero",
+      "text": "El chapucero dejó la pintura torcida."
+    },
+    "exampleSynonym": {
+      "word": "persona descuidada",
+      "text": "La persona descuidada dejó la pintura torcida."
+    }
+  },
+  "chapucero-mentiroso": {
+    "definition": "Persona que miente o engaña. Es despectivo.",
+    "synonyms": [
+      "mentiroso"
+    ],
+    "example": {
+      "word": "chapucero",
+      "text": "El chapucero inventó la historia."
+    },
+    "exampleSynonym": {
+      "word": "mentiroso",
+      "text": "El mentiroso inventó la historia."
+    }
+  },
+  "siervo-servidor-de-dios": {
+    "definition": "Persona que se considera al servicio de Dios.",
+    "synonyms": [
+      "servidor"
+    ],
+    "example": {
+      "word": "siervo",
+      "text": "El siervo habló de su fe."
+    },
+    "exampleSynonym": {
+      "word": "servidor",
+      "text": "El servidor habló de su fe."
+    }
+  },
+  "bolleria-conjunto-de-productos-de-pasteleria": {
+    "definition": "Bollos y otros productos de pastelería.",
+    "synonyms": [
+      "repostería"
+    ],
+    "example": {
+      "word": "bollería",
+      "text": "La bollería estaba recién hecha."
+    },
+    "exampleSynonym": {
+      "word": "repostería",
+      "text": "La repostería estaba recién hecha."
+    }
+  },
+  "rociero-persona-que-acude-a-la-romeria": {
+    "definition": "Persona que participa en la romería del Rocío.",
+    "synonyms": [
+      "romero del Rocío"
+    ],
+    "example": {
+      "word": "rociero",
+      "text": "El rociero llegó a la aldea."
+    },
+    "exampleSynonym": {
+      "word": "romero del Rocío",
+      "text": "El romero del Rocío llegó a la aldea."
+    }
+  },
+  "culto-ritos-y-ceremonias-religiosas": {
+    "definition": "Ritos y ceremonias de una religión.",
+    "synonyms": [
+      "ritual religioso"
+    ],
+    "example": {
+      "word": "culto",
+      "text": "El libro describe el culto local."
+    },
+    "exampleSynonym": {
+      "word": "ritual religioso",
+      "text": "El libro describe el ritual religioso local."
+    }
+  },
+  "reumatic-person-with-rheumatism": {
+    "definition": "Persona que padece reumatismo.",
+    "synonyms": [
+      "persona con reumatismo"
+    ],
+    "example": {
+      "word": "reumático",
+      "text": "El texto menciona al reumático."
+    },
+    "exampleSynonym": {
+      "word": "persona con reumatismo",
+      "text": "El texto menciona a la persona con reumatismo."
+    }
+  },
+  "cacaotero-person-who-grows-or-trades-cacao": {
+    "definition": "Persona que cultiva cacao o comercia con él.",
+    "synonyms": [
+      "cultivador de cacao"
+    ],
+    "example": {
+      "word": "cacaotero",
+      "text": "El cacaotero revisó la cosecha."
+    },
+    "exampleSynonym": {
+      "word": "cultivador de cacao",
+      "text": "El cultivador de cacao revisó la cosecha."
+    }
+  },
+  "ganadero-person-who-raises-livestock-1295": {
+    "definition": "Persona que cría ganado o es su dueña.",
+    "synonyms": [
+      "criador de ganado"
+    ],
+    "example": {
+      "word": "ganadero",
+      "text": "El ganadero cuidó el rebaño."
+    },
+    "exampleSynonym": {
+      "word": "criador de ganado",
+      "text": "El criador de ganado cuidó el rebaño."
+    }
+  },
+  "tahur-skilled-gambler-1315": {
+    "definition": "Persona hábil en los juegos de azar.",
+    "synonyms": [
+      "jugador hábil"
+    ],
+    "example": {
+      "word": "tahúr",
+      "text": "El tahúr conocía bien el juego."
+    },
+    "exampleSynonym": {
+      "word": "jugador hábil",
+      "text": "El jugador hábil conocía bien el juego."
+    }
+  },
+  "tahur-cheating-player-1315": {
+    "definition": "Persona que hace trampas al jugar.",
+    "synonyms": [
+      "tramposo"
+    ],
+    "example": {
+      "word": "tahúr",
+      "text": "El tahúr ocultó la trampa."
+    },
+    "exampleSynonym": {
+      "word": "tramposo",
+      "text": "El tramposo ocultó la trampa."
+    }
+  },
+  "tamborino-drummer-1387": {
+    "definition": "Persona que toca el tamboril.",
+    "synonyms": [
+      "tamborilero"
+    ],
+    "example": {
+      "word": "tamborino",
+      "text": "El tamborino marcó el ritmo."
+    },
+    "exampleSynonym": {
+      "word": "tamborilero",
+      "text": "El tamborilero marcó el ritmo."
+    }
+  },
+  "girifalte-outstanding-person-1399": {
+    "definition": "Persona que destaca por su habilidad o importancia.",
+    "synonyms": [
+      "figura sobresaliente"
+    ],
+    "example": {
+      "word": "girifalte",
+      "text": "Lo llamaban girifalte del grupo."
+    },
+    "exampleSynonym": {
+      "word": "figura sobresaliente",
+      "text": "Lo llamaban figura sobresaliente del grupo."
+    }
+  },
+  "zaragatero-flatterer-1413": {
+    "definition": "Persona que halaga mucho para conseguir el favor de alguien.",
+    "synonyms": [
+      "adulador"
+    ],
+    "example": {
+      "word": "zaragatero",
+      "text": "El zaragatero elogió al jefe."
+    },
+    "exampleSynonym": {
+      "word": "adulador",
+      "text": "El adulador elogió al jefe."
+    }
+  },
+  "bacaladero-3": {
+    "definition": "Persona que pesca o comercia con bacalao.",
+    "synonyms": [
+      "comerciante de bacalao"
+    ],
+    "example": {
+      "word": "bacaladero",
+      "text": "El bacaladero abrió la tienda."
+    },
+    "exampleSynonym": {
+      "word": "comerciante de bacalao",
+      "text": "El comerciante de bacalao abrió la tienda."
+    }
+  },
+  "alijo-1488-2": {
+    "definition": "Mercancías de contrabando reunidas en un lugar.",
+    "synonyms": [
+      "cargamento de contrabando"
+    ],
+    "example": {
+      "word": "alijo",
+      "text": "El informe menciona el alijo."
+    },
+    "exampleSynonym": {
+      "word": "cargamento de contrabando",
+      "text": "El informe menciona el cargamento de contrabando."
+    }
+  },
+  "solanera-1498-2": {
+    "definition": "Lugar donde da mucho el sol.",
+    "synonyms": [
+      "zona soleada"
+    ],
+    "example": {
+      "word": "solanera",
+      "text": "Nos sentamos en la solanera."
+    },
+    "exampleSynonym": {
+      "word": "zona soleada",
+      "text": "Nos sentamos en la zona soleada."
+    }
+  },
+  "sarta-1562-3": {
+    "definition": "Conjunto de personas o cosas colocadas en fila.",
+    "synonyms": [
+      "fila"
+    ],
+    "example": {
+      "word": "sarta",
+      "text": "Vio una sarta de cuentas."
+    },
+    "exampleSynonym": {
+      "word": "fila",
+      "text": "Vio una fila de cuentas."
+    }
+  },
+  "rezador-1563-2": {
+    "definition": "Persona que dirige o pronuncia oraciones.",
+    "synonyms": [
+      "persona que reza"
+    ],
+    "example": {
+      "word": "rezador",
+      "text": "El rezador inició la oración."
+    },
+    "exampleSynonym": {
+      "word": "persona que reza",
+      "text": "La persona que reza inició la oración."
+    }
+  },
+  "camaronada-1566-2": {
+    "definition": "Pesca de camarones.",
+    "synonyms": [
+      "pesca de camarones"
+    ],
+    "example": {
+      "word": "camaronada",
+      "text": "La camaronada comenzó temprano."
+    },
+    "exampleSynonym": {
+      "word": "pesca de camarones",
+      "text": "La pesca de camarones comenzó temprano."
+    }
+  },
+  "chismografia-rumor-account": {
+    "definition": "Conjunto de rumores que circulan entre la gente.",
+    "synonyms": [
+      "relación de chismes"
+    ],
+    "example": {
+      "word": "chismografía",
+      "text": "El libro recoge la chismografía local."
+    },
+    "exampleSynonym": {
+      "word": "relación de chismes",
+      "text": "El libro recoge la relación de chismes local."
+    }
+  },
+  "teorico-persona": {
+    "definition": "Persona que estudia o desarrolla teorías.",
+    "synonyms": [
+      "especialista en teoría"
+    ],
+    "example": {
+      "word": "teórico",
+      "text": "El teórico explicó su modelo."
+    },
+    "exampleSynonym": {
+      "word": "especialista en teoría",
+      "text": "El especialista en teoría explicó su modelo."
+    }
+  },
+  "blasfemo-persona": {
+    "definition": "Persona que ofende con palabras algo sagrado.",
+    "synonyms": [
+      "irreverente"
+    ],
+    "example": {
+      "word": "blasfemo",
+      "text": "El relato lo llamó blasfemo."
+    },
+    "exampleSynonym": {
+      "word": "irreverente",
+      "text": "El relato lo llamó irreverente."
+    }
+  },
+  "tuberculoso-persona": {
+    "definition": "Persona que padece tuberculosis.",
+    "synonyms": [
+      "persona con tuberculosis"
+    ],
+    "example": {
+      "word": "tuberculoso",
+      "text": "El texto menciona al tuberculoso."
+    },
+    "exampleSynonym": {
+      "word": "persona con tuberculosis",
+      "text": "El texto menciona a la persona con tuberculosis."
+    }
+  },
+  "tarabilla-persona-habladora": {
+    "definition": "Persona que habla mucho y muy deprisa. Es informal.",
+    "synonyms": [
+      "parlanchina"
+    ],
+    "example": {
+      "word": "tarabilla",
+      "text": "La llamaban tarabilla por hablar tanto."
+    },
+    "exampleSynonym": {
+      "word": "parlanchina",
+      "text": "La llamaban parlanchina por hablar tanto."
+    }
+  },
+  "ceceante-persona": {
+    "definition": "Persona que pronuncia la ese como el sonido de la zeta.",
+    "synonyms": [
+      "ceceador"
+    ],
+    "example": {
+      "word": "ceceante",
+      "text": "El ceceante leyó el texto."
+    },
+    "exampleSynonym": {
+      "word": "ceceador",
+      "text": "El ceceador leyó el texto."
+    }
+  },
+  "traidor-persona": {
+    "definition": "Persona que rompe la confianza o lealtad debida a otra.",
+    "synonyms": [
+      "desleal"
+    ],
+    "example": {
+      "word": "traidor",
+      "text": "Lo llamaron traidor por revelar el secreto."
+    },
+    "exampleSynonym": {
+      "word": "desleal",
+      "text": "Lo llamaron desleal por revelar el secreto."
+    }
+  },
+  "revisor-comprueba-billetes": {
+    "definition": "Persona que comprueba los billetes de los pasajeros.",
+    "synonyms": [
+      "inspector de billetes"
+    ],
+    "example": {
+      "word": "revisor",
+      "text": "El revisor pidió los billetes."
+    },
+    "exampleSynonym": {
+      "word": "inspector de billetes",
+      "text": "El inspector de billetes pidió los billetes."
+    }
+  },
+  "revisor-examina-instalaciones": {
+    "definition": "Persona que examina una instalación para comprobar su estado.",
+    "synonyms": [
+      "inspector"
+    ],
+    "example": {
+      "word": "revisor",
+      "text": "El revisor visitó la fábrica."
+    },
+    "exampleSynonym": {
+      "word": "inspector",
+      "text": "El inspector visitó la fábrica."
+    }
+  },
+  "suburbano-habitante-suburbios": {
+    "definition": "Persona que vive en las afueras de una ciudad.",
+    "synonyms": [
+      "residente de las afueras"
+    ],
+    "example": {
+      "word": "suburbano",
+      "text": "El suburbano tomó el tren."
+    },
+    "exampleSynonym": {
+      "word": "residente de las afueras",
+      "text": "El residente de las afueras tomó el tren."
+    }
+  },
+  "aspirador-persona-aspira": {
+    "definition": "Persona que aspira a conseguir un cargo o premio.",
+    "synonyms": [
+      "candidato"
+    ],
+    "example": {
+      "word": "aspirador",
+      "text": "El aspirador presentó su candidatura."
+    },
+    "exampleSynonym": {
+      "word": "candidato",
+      "text": "El candidato presentó su candidatura."
+    }
+  },
+  "seglar-persona-no-clero": {
+    "definition": "Persona que no pertenece al clero.",
+    "synonyms": [
+      "laico"
+    ],
+    "example": {
+      "word": "seglar",
+      "text": "El seglar participó en la reunión."
+    },
+    "exampleSynonym": {
+      "word": "laico",
+      "text": "El laico participó en la reunión."
+    }
+  },
+  "girador-hace-girar": {
+    "definition": "Persona que hace girar una manivela o mecanismo.",
+    "synonyms": [
+      "operador"
+    ],
+    "example": {
+      "word": "girador",
+      "text": "El girador movió la manivela."
+    },
+    "exampleSynonym": {
+      "word": "operador",
+      "text": "El operador movió la manivela."
+    }
+  },
+  "gallinero-vendedor-gallinas": {
+    "definition": "Persona que compra y vende gallinas.",
+    "synonyms": [
+      "comerciante de gallinas"
+    ],
+    "example": {
+      "word": "gallinero",
+      "text": "El gallinero abrió el puesto."
+    },
+    "exampleSynonym": {
+      "word": "comerciante de gallinas",
+      "text": "El comerciante de gallinas abrió el puesto."
+    }
+  },
+  "soplador-artesano-vidrio": {
+    "definition": "Persona que da forma al vidrio soplando por un tubo.",
+    "synonyms": [
+      "artesano vidriero"
+    ],
+    "example": {
+      "word": "soplador",
+      "text": "El soplador formó la botella."
+    },
+    "exampleSynonym": {
+      "word": "artesano vidriero",
+      "text": "El artesano vidriero formó la botella."
+    }
+  },
+  "adjunto-persona-ayudante": {
+    "definition": "Persona que ayuda a otra en su trabajo.",
+    "synonyms": [
+      "ayudante"
+    ],
+    "example": {
+      "word": "adjunto",
+      "text": "El adjunto preparó la reunión."
+    },
+    "exampleSynonym": {
+      "word": "ayudante",
+      "text": "El ayudante preparó la reunión."
+    }
+  },
+  "amo-dueno-casa-familia": {
+    "definition": "Persona que dirige una casa o familia.",
+    "synonyms": [
+      "jefe de familia"
+    ],
+    "example": {
+      "word": "amo",
+      "text": "El amo recibió a los viajeros."
+    },
+    "exampleSynonym": {
+      "word": "jefe de familia",
+      "text": "El jefe de familia recibió a los viajeros."
+    }
+  },
+  "camisero-fabricante-vendedor": {
+    "definition": "Persona que fabrica o vende camisas.",
+    "synonyms": [
+      "vendedor de camisas"
+    ],
+    "example": {
+      "word": "camisero",
+      "text": "El camisero abrió la tienda."
+    },
+    "exampleSynonym": {
+      "word": "vendedor de camisas",
+      "text": "El vendedor de camisas abrió la tienda."
+    }
+  }
+}
