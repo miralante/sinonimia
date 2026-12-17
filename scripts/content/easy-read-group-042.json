@@ -1,0 +1,1402 @@
+{
+  "aparatoso": {
+    "definition": "Que llama mucho la atención por su tamaño o complicación. Un accidente aparatoso parece muy grave.",
+    "synonyms": [
+      "llamativo"
+    ],
+    "example": {
+      "word": "aparatoso",
+      "text": "Fue un despliegue aparatoso."
+    },
+    "exampleSynonym": {
+      "word": "llamativo",
+      "text": "Fue un despliegue llamativo."
+    }
+  },
+  "ardoroso": {
+    "definition": "Que muestra mucho entusiasmo o fuerza.",
+    "synonyms": [
+      "ardiente"
+    ],
+    "example": {
+      "word": "ardoroso",
+      "text": "Habló con tono ardoroso."
+    },
+    "exampleSynonym": {
+      "word": "ardiente",
+      "text": "Habló con tono ardiente."
+    }
+  },
+  "enastado": {
+    "definition": "Que tiene cuernos o astas.",
+    "synonyms": [
+      "cornudo"
+    ],
+    "example": {
+      "word": "enastado",
+      "text": "El animal estaba enastado."
+    },
+    "exampleSynonym": {
+      "word": "cornudo",
+      "text": "El animal estaba cornudo."
+    }
+  },
+  "gestero": {
+    "definition": "Que hace muchos gestos al hablar.",
+    "synonyms": [
+      "gesticulador"
+    ],
+    "example": {
+      "word": "gestero",
+      "text": "Era un hombre gestero."
+    },
+    "exampleSynonym": {
+      "word": "gesticulador",
+      "text": "Era un hombre gesticulador."
+    }
+  },
+  "idolatrico": {
+    "definition": "Que se relaciona con la adoración de ídolos.",
+    "synonyms": [
+      "relativa a la idolatría"
+    ],
+    "example": {
+      "word": "idolátrica",
+      "text": "El texto describe una práctica idolátrica."
+    },
+    "exampleSynonym": {
+      "word": "relativa a la idolatría",
+      "text": "El texto describe una práctica relativa a la idolatría."
+    }
+  },
+  "inconexo": {
+    "definition": "Que no tiene relación con otras ideas o cosas.",
+    "synonyms": [
+      "desconectado"
+    ],
+    "example": {
+      "word": "inconexo",
+      "text": "El relato era inconexo."
+    },
+    "exampleSynonym": {
+      "word": "desconectado",
+      "text": "El relato estaba desconectado."
+    }
+  },
+  "incongruente": {
+    "definition": "Que no encaja con lo que se dice o se hace.",
+    "synonyms": [
+      "incoherente"
+    ],
+    "example": {
+      "word": "incongruente",
+      "text": "Su respuesta fue incongruente."
+    },
+    "exampleSynonym": {
+      "word": "incoherente",
+      "text": "Su respuesta fue incoherente."
+    }
+  },
+  "inconmovible": {
+    "definition": "Que no se deja alterar con facilidad.",
+    "synonyms": [
+      "imperturbable"
+    ],
+    "example": {
+      "word": "inconmovible",
+      "text": "Permaneció inconmovible ante la noticia."
+    },
+    "exampleSynonym": {
+      "word": "imperturbable",
+      "text": "Permaneció imperturbable ante la noticia."
+    }
+  },
+  "inconsolable": {
+    "definition": "Que no encuentra consuelo.",
+    "synonyms": [
+      "desconsolado"
+    ],
+    "example": {
+      "word": "inconsolable",
+      "text": "El niño estaba inconsolable."
+    },
+    "exampleSynonym": {
+      "word": "desconsolado",
+      "text": "El niño estaba desconsolado."
+    }
+  },
+  "inconstante": {
+    "definition": "Que cambia con frecuencia y no se mantiene igual.",
+    "synonyms": [
+      "variable"
+    ],
+    "example": {
+      "word": "inconstante",
+      "text": "El tiempo estuvo inconstante."
+    },
+    "exampleSynonym": {
+      "word": "variable",
+      "text": "El tiempo estuvo variable."
+    }
+  },
+  "incorporeo": {
+    "definition": "Que no tiene cuerpo material.",
+    "synonyms": [
+      "inmaterial"
+    ],
+    "example": {
+      "word": "incorpóreo",
+      "text": "El relato describe un ser incorpóreo."
+    },
+    "exampleSynonym": {
+      "word": "inmaterial",
+      "text": "El relato describe un ser inmaterial."
+    }
+  },
+  "incorruptible": {
+    "definition": "Que no acepta sobornos ni se deja corromper.",
+    "synonyms": [
+      "honrado"
+    ],
+    "example": {
+      "word": "incorruptible",
+      "text": "Lo consideraban incorruptible."
+    },
+    "exampleSynonym": {
+      "word": "honrado",
+      "text": "Lo consideraban honrado."
+    }
+  },
+  "inculpable": {
+    "definition": "Que no tiene culpa de lo ocurrido.",
+    "synonyms": [
+      "inocente"
+    ],
+    "example": {
+      "word": "inculpable",
+      "text": "Lo declararon inculpable."
+    },
+    "exampleSynonym": {
+      "word": "inocente",
+      "text": "Lo declararon inocente."
+    }
+  },
+  "inculto": {
+    "definition": "Que no se cultiva, dicho de un terreno.",
+    "synonyms": [
+      "baldío"
+    ],
+    "example": {
+      "word": "inculto",
+      "text": "El terreno estaba inculto."
+    },
+    "exampleSynonym": {
+      "word": "baldío",
+      "text": "El terreno estaba baldío."
+    }
+  },
+  "indeleble": {
+    "definition": "Que no se puede borrar.",
+    "synonyms": [
+      "imborrable"
+    ],
+    "example": {
+      "word": "indeleble",
+      "text": "Dejó una marca indeleble."
+    },
+    "exampleSynonym": {
+      "word": "imborrable",
+      "text": "Dejó una marca imborrable."
+    }
+  },
+  "indelegable": {
+    "definition": "Que no se puede encargar a otra persona.",
+    "synonyms": [
+      "que no se puede delegar"
+    ],
+    "example": {
+      "word": "indelegable",
+      "text": "Era una función indelegable."
+    },
+    "exampleSynonym": {
+      "word": "que no se puede delegar",
+      "text": "Era una función que no se puede delegar."
+    }
+  },
+  "indigesto": {
+    "definition": "Que cuesta digerir.",
+    "synonyms": [
+      "difícil de digerir"
+    ],
+    "example": {
+      "word": "indigesto",
+      "text": "El plato era indigesto."
+    },
+    "exampleSynonym": {
+      "word": "difícil de digerir",
+      "text": "El plato era difícil de digerir."
+    }
+  },
+  "indirecto": {
+    "definition": "Que no sigue el camino más directo.",
+    "synonyms": [
+      "menos directo"
+    ],
+    "example": {
+      "word": "indirecto",
+      "text": "Tomó un camino indirecto."
+    },
+    "exampleSynonym": {
+      "word": "menos directo",
+      "text": "Tomó un camino menos directo."
+    }
+  },
+  "indiscriminado": {
+    "definition": "Que se hace sin distinguir ni elegir.",
+    "synonyms": [
+      "generalizado"
+    ],
+    "example": {
+      "word": "indiscriminado",
+      "text": "Hubo un reparto indiscriminado."
+    },
+    "exampleSynonym": {
+      "word": "generalizado",
+      "text": "Hubo un reparto generalizado."
+    }
+  },
+  "indocil": {
+    "definition": "Que se resiste a obedecer o aprender.",
+    "synonyms": [
+      "rebelde"
+    ],
+    "example": {
+      "word": "indócil",
+      "text": "El alumno era indócil."
+    },
+    "exampleSynonym": {
+      "word": "rebelde",
+      "text": "El alumno era rebelde."
+    }
+  },
+  "infecundo": {
+    "definition": "Que no puede producir frutos o descendencia.",
+    "synonyms": [
+      "estéril"
+    ],
+    "example": {
+      "word": "infecundo",
+      "text": "El terreno era infecundo."
+    },
+    "exampleSynonym": {
+      "word": "estéril",
+      "text": "El terreno era estéril."
+    }
+  },
+  "infortunado": {
+    "definition": "Que tiene mala suerte.",
+    "synonyms": [
+      "desafortunado"
+    ],
+    "example": {
+      "word": "infortunado",
+      "text": "Fue un viaje infortunado."
+    },
+    "exampleSynonym": {
+      "word": "desafortunado",
+      "text": "Fue un viaje desafortunado."
+    }
+  },
+  "infundado": {
+    "definition": "Que no tiene razones o pruebas que lo apoyen.",
+    "synonyms": [
+      "sin fundamento"
+    ],
+    "example": {
+      "word": "infundado",
+      "text": "El temor era infundado."
+    },
+    "exampleSynonym": {
+      "word": "sin fundamento",
+      "text": "El temor era sin fundamento."
+    }
+  },
+  "inhabitado": {
+    "definition": "Que no tiene habitantes.",
+    "synonyms": [
+      "deshabitado"
+    ],
+    "example": {
+      "word": "inhabitado",
+      "text": "El pueblo estaba inhabitado."
+    },
+    "exampleSynonym": {
+      "word": "deshabitado",
+      "text": "El pueblo estaba deshabitado."
+    }
+  },
+  "injustificado": {
+    "definition": "Que no tiene una razón que lo explique.",
+    "synonyms": [
+      "infundado"
+    ],
+    "example": {
+      "word": "injustificado",
+      "text": "El retraso fue injustificado."
+    },
+    "exampleSynonym": {
+      "word": "infundado",
+      "text": "El retraso fue infundado."
+    }
+  },
+  "inmarcesible": {
+    "definition": "Que no se marchita. También, que no pierde su frescura.",
+    "synonyms": [
+      "imperecedera"
+    ],
+    "example": {
+      "word": "inmarcesible",
+      "text": "El texto habla de una belleza inmarcesible."
+    },
+    "exampleSynonym": {
+      "word": "imperecedera",
+      "text": "El texto habla de una belleza imperecedera."
+    }
+  },
+  "inmaterial": {
+    "definition": "Que no está hecho de materia.",
+    "synonyms": [
+      "intangible"
+    ],
+    "example": {
+      "word": "inmaterial",
+      "text": "Describió un mundo inmaterial."
+    },
+    "exampleSynonym": {
+      "word": "intangible",
+      "text": "Describió un mundo intangible."
+    }
+  },
+  "inmovible": {
+    "definition": "Que no se puede mover de su lugar.",
+    "synonyms": [
+      "inamovible"
+    ],
+    "example": {
+      "word": "inmovible",
+      "text": "La pieza era inmovible."
+    },
+    "exampleSynonym": {
+      "word": "inamovible",
+      "text": "La pieza era inamovible."
+    }
+  },
+  "insectivoro": {
+    "definition": "Que se alimenta sobre todo de insectos.",
+    "synonyms": [
+      "que come insectos"
+    ],
+    "example": {
+      "word": "insectívora",
+      "text": "El ave era insectívora."
+    },
+    "exampleSynonym": {
+      "word": "que come insectos",
+      "text": "El ave es una que come insectos."
+    }
+  },
+  "insoluble": {
+    "definition": "Que no se puede disolver en un líquido.",
+    "synonyms": [
+      "no soluble"
+    ],
+    "example": {
+      "word": "insoluble",
+      "text": "La sustancia era insoluble."
+    },
+    "exampleSynonym": {
+      "word": "no soluble",
+      "text": "La sustancia era no soluble."
+    }
+  },
+  "intangible": {
+    "definition": "Que no se puede tocar físicamente.",
+    "synonyms": [
+      "inmaterial"
+    ],
+    "example": {
+      "word": "intangible",
+      "text": "Era un bien intangible."
+    },
+    "exampleSynonym": {
+      "word": "inmaterial",
+      "text": "Era un bien inmaterial."
+    }
+  },
+  "interinstitucional": {
+    "definition": "Que se realiza entre varias instituciones.",
+    "synonyms": [
+      "entre instituciones"
+    ],
+    "example": {
+      "word": "interinstitucional",
+      "text": "Firmaron un acuerdo interinstitucional."
+    },
+    "exampleSynonym": {
+      "word": "entre instituciones",
+      "text": "Firmaron un acuerdo entre instituciones."
+    }
+  },
+  "intrascendente": {
+    "definition": "Que tiene poca importancia o consecuencias.",
+    "synonyms": [
+      "insignificante"
+    ],
+    "example": {
+      "word": "intrascendente",
+      "text": "Fue un cambio intrascendente."
+    },
+    "exampleSynonym": {
+      "word": "insignificante",
+      "text": "Fue un cambio insignificante."
+    }
+  },
+  "inutilizable": {
+    "definition": "Que no se puede usar.",
+    "synonyms": [
+      "inservible"
+    ],
+    "example": {
+      "word": "inutilizable",
+      "text": "El equipo quedó inutilizable."
+    },
+    "exampleSynonym": {
+      "word": "inservible",
+      "text": "El equipo quedó inservible."
+    }
+  },
+  "inviable": {
+    "definition": "Que no se puede llevar a cabo en esas condiciones.",
+    "synonyms": [
+      "impracticable"
+    ],
+    "example": {
+      "word": "inviable",
+      "text": "El plan era inviable."
+    },
+    "exampleSynonym": {
+      "word": "impracticable",
+      "text": "El plan era impracticable."
+    }
+  },
+  "irrecuperable": {
+    "definition": "Que no se puede recuperar o reparar.",
+    "synonyms": [
+      "insalvable"
+    ],
+    "example": {
+      "word": "irrecuperable",
+      "text": "El daño era irrecuperable."
+    },
+    "exampleSynonym": {
+      "word": "insalvable",
+      "text": "El daño era insalvable."
+    }
+  },
+  "irreductible": {
+    "definition": "Que no se puede reducir.",
+    "synonyms": [
+      "imposible de reducir"
+    ],
+    "example": {
+      "word": "irreductible",
+      "text": "Era una cantidad irreductible."
+    },
+    "exampleSynonym": {
+      "word": "imposible de reducir",
+      "text": "Era una cantidad imposible de reducir."
+    }
+  },
+  "irremediable": {
+    "definition": "Que no se puede corregir o arreglar.",
+    "synonyms": [
+      "sin remedio"
+    ],
+    "example": {
+      "word": "irremediable",
+      "text": "Fue un error irremediable."
+    },
+    "exampleSynonym": {
+      "word": "sin remedio",
+      "text": "Fue un error sin remedio."
+    }
+  },
+  "irrestricto": {
+    "definition": "Que no tiene límites o restricciones.",
+    "synonyms": [
+      "sin límites"
+    ],
+    "example": {
+      "word": "irrestricto",
+      "text": "El acceso era irrestricto."
+    },
+    "exampleSynonym": {
+      "word": "sin límites",
+      "text": "El acceso era sin límites."
+    }
+  },
+  "perfectible": {
+    "definition": "Que puede mejorarse.",
+    "synonyms": [
+      "mejorable"
+    ],
+    "example": {
+      "word": "perfectible",
+      "text": "El diseño era perfectible."
+    },
+    "exampleSynonym": {
+      "word": "mejorable",
+      "text": "El diseño era mejorable."
+    }
+  },
+  "pericial": {
+    "definition": "Que se basa en el análisis de una persona experta.",
+    "synonyms": [
+      "técnico"
+    ],
+    "example": {
+      "word": "pericial",
+      "text": "Pidió un informe pericial."
+    },
+    "exampleSynonym": {
+      "word": "técnico",
+      "text": "Pidió un informe técnico."
+    }
+  },
+  "picajoso": {
+    "definition": "Que se ofende con facilidad.",
+    "synonyms": [
+      "susceptible"
+    ],
+    "example": {
+      "word": "picajoso",
+      "text": "Era un compañero picajoso."
+    },
+    "exampleSynonym": {
+      "word": "susceptible",
+      "text": "Era un compañero susceptible."
+    }
+  },
+  "polivalente": {
+    "definition": "Que puede cumplir varias funciones.",
+    "synonyms": [
+      "versátil"
+    ],
+    "example": {
+      "word": "polivalente",
+      "text": "Era una herramienta polivalente."
+    },
+    "exampleSynonym": {
+      "word": "versátil",
+      "text": "Era una herramienta versátil."
+    }
+  },
+  "ponderable": {
+    "definition": "Que puede medirse o evaluarse.",
+    "synonyms": [
+      "mensurable"
+    ],
+    "example": {
+      "word": "ponderable",
+      "text": "Era un efecto ponderable."
+    },
+    "exampleSynonym": {
+      "word": "mensurable",
+      "text": "Era un efecto mensurable."
+    }
+  },
+  "practicable": {
+    "definition": "Que puede hacerse o llevarse a cabo.",
+    "synonyms": [
+      "posible"
+    ],
+    "example": {
+      "word": "practicable",
+      "text": "El plan era practicable."
+    },
+    "exampleSynonym": {
+      "word": "posible",
+      "text": "El plan era posible."
+    }
+  },
+  "prolijo": {
+    "definition": "Que se extiende demasiado en detalles.",
+    "synonyms": [
+      "extenso"
+    ],
+    "example": {
+      "word": "prolijo",
+      "text": "Fue un informe prolijo."
+    },
+    "exampleSynonym": {
+      "word": "extenso",
+      "text": "Fue un informe extenso."
+    }
+  },
+  "proteico": {
+    "definition": "Que puede cambiar mucho de forma o aspecto.",
+    "synonyms": [
+      "cambiante"
+    ],
+    "example": {
+      "word": "proteico",
+      "text": "Era un personaje proteico."
+    },
+    "exampleSynonym": {
+      "word": "cambiante",
+      "text": "Era un personaje cambiante."
+    }
+  },
+  "quebradizo": {
+    "definition": "Que se rompe con facilidad.",
+    "synonyms": [
+      "frágil"
+    ],
+    "example": {
+      "word": "quebradizo",
+      "text": "El vidrio era quebradizo."
+    },
+    "exampleSynonym": {
+      "word": "frágil",
+      "text": "El vidrio era frágil."
+    }
+  },
+  "razonado": {
+    "definition": "Que se apoya en razones o pruebas.",
+    "synonyms": [
+      "fundamentado"
+    ],
+    "example": {
+      "word": "razonado",
+      "text": "Presentó un argumento razonado."
+    },
+    "exampleSynonym": {
+      "word": "fundamentado",
+      "text": "Presentó un argumento fundamentado."
+    }
+  },
+  "rebatible": {
+    "definition": "Que puede discutirse con argumentos en contra.",
+    "synonyms": [
+      "refutable"
+    ],
+    "example": {
+      "word": "rebatible",
+      "text": "La idea era rebatible."
+    },
+    "exampleSynonym": {
+      "word": "refutable",
+      "text": "La idea era refutable."
+    }
+  },
+  "reiterativo": {
+    "definition": "Que se repite muchas veces.",
+    "synonyms": [
+      "repetitivo"
+    ],
+    "example": {
+      "word": "reiterativo",
+      "text": "El discurso era reiterativo."
+    },
+    "exampleSynonym": {
+      "word": "repetitivo",
+      "text": "El discurso era repetitivo."
+    }
+  },
+  "renegon": {
+    "definition": "Que se queja o protesta a menudo.",
+    "synonyms": [
+      "quejumbroso"
+    ],
+    "example": {
+      "word": "renegón",
+      "text": "Era un vecino renegón."
+    },
+    "exampleSynonym": {
+      "word": "quejumbroso",
+      "text": "Era un vecino quejumbroso."
+    }
+  },
+  "resarcible": {
+    "definition": "Que puede compensarse por una pérdida.",
+    "synonyms": [
+      "compensable"
+    ],
+    "example": {
+      "word": "resarcible",
+      "text": "El perjuicio era resarcible."
+    },
+    "exampleSynonym": {
+      "word": "compensable",
+      "text": "El perjuicio era compensable."
+    }
+  },
+  "retractil": {
+    "definition": "Que puede recogerse o plegarse.",
+    "synonyms": [
+      "plegable"
+    ],
+    "example": {
+      "word": "retráctil",
+      "text": "La escalera era retráctil."
+    },
+    "exampleSynonym": {
+      "word": "plegable",
+      "text": "La escalera era plegable."
+    }
+  },
+  "rezongon": {
+    "definition": "Que se queja a menudo entre dientes.",
+    "synonyms": [
+      "quejoso"
+    ],
+    "example": {
+      "word": "rezongón",
+      "text": "Lo llamaban rezongón."
+    },
+    "exampleSynonym": {
+      "word": "quejoso",
+      "text": "Lo llamaban quejoso."
+    }
+  },
+  "risible": {
+    "definition": "Que puede causar risa.",
+    "synonyms": [
+      "graciosa"
+    ],
+    "example": {
+      "word": "risible",
+      "text": "Era una excusa risible."
+    },
+    "exampleSynonym": {
+      "word": "graciosa",
+      "text": "Era una excusa graciosa."
+    }
+  },
+  "separativo": {
+    "definition": "Que sirve para separar dos cosas.",
+    "synonyms": [
+      "que separa"
+    ],
+    "example": {
+      "word": "separativo",
+      "text": "Había un muro separativo."
+    },
+    "exampleSynonym": {
+      "word": "que separa",
+      "text": "Había un muro que separa los espacios."
+    }
+  },
+  "sobreentendido": {
+    "definition": "Que se entiende sin decirse directamente.",
+    "synonyms": [
+      "implícito"
+    ],
+    "example": {
+      "word": "sobreentendido",
+      "text": "Era un acuerdo sobreentendido."
+    },
+    "exampleSynonym": {
+      "word": "implícito",
+      "text": "Era un acuerdo implícito."
+    }
+  },
+  "sobrentendido": {
+    "definition": "Que se entiende aunque no se diga expresamente.",
+    "synonyms": [
+      "tácito"
+    ],
+    "example": {
+      "word": "sobrentendido",
+      "text": "Era un permiso sobrentendido."
+    },
+    "exampleSynonym": {
+      "word": "tácito",
+      "text": "Era un permiso tácito."
+    }
+  },
+  "socarron": {
+    "definition": "Que se burla con humor y disimulo.",
+    "synonyms": [
+      "burlona"
+    ],
+    "example": {
+      "word": "socarrona",
+      "text": "Tenía una sonrisa socarrona."
+    },
+    "exampleSynonym": {
+      "word": "burlona",
+      "text": "Tenía una sonrisa burlona."
+    }
+  },
+  "subliminal": {
+    "definition": "Que puede influir sin que lo notemos conscientemente.",
+    "synonyms": [
+      "imperceptible"
+    ],
+    "example": {
+      "word": "subliminal",
+      "text": "El anuncio incluía un mensaje subliminal."
+    },
+    "exampleSynonym": {
+      "word": "imperceptible",
+      "text": "El anuncio incluía un mensaje imperceptible."
+    }
+  },
+  "sublingual": {
+    "definition": "Que se coloca debajo de la lengua.",
+    "synonyms": [
+      "bajo la lengua"
+    ],
+    "example": {
+      "word": "sublingual",
+      "text": "Usó una tableta sublingual."
+    },
+    "exampleSynonym": {
+      "word": "bajo la lengua",
+      "text": "Usó una tableta bajo la lengua."
+    }
+  },
+  "sucedaneo": {
+    "definition": "Que puede sustituir a otra cosa parecida.",
+    "synonyms": [
+      "sustitutivo"
+    ],
+    "example": {
+      "word": "sucedáneo",
+      "text": "Usó un café sucedáneo."
+    },
+    "exampleSynonym": {
+      "word": "sustitutivo",
+      "text": "Usó un café sustitutivo."
+    }
+  },
+  "sufridero": {
+    "definition": "Que se puede soportar o tolerar.",
+    "synonyms": [
+      "tolerable"
+    ],
+    "example": {
+      "word": "sufridero",
+      "text": "El calor era sufridero."
+    },
+    "exampleSynonym": {
+      "word": "tolerable",
+      "text": "El calor era tolerable."
+    }
+  },
+  "sugestionable": {
+    "definition": "Que se deja influir con facilidad.",
+    "synonyms": [
+      "influenciable"
+    ],
+    "example": {
+      "word": "sugestionable",
+      "text": "Era muy sugestionable."
+    },
+    "exampleSynonym": {
+      "word": "influenciable",
+      "text": "Era muy influenciable."
+    }
+  },
+  "superable": {
+    "definition": "Que se puede vencer o dejar atrás.",
+    "synonyms": [
+      "se podía superar"
+    ],
+    "example": {
+      "word": "superable",
+      "text": "El problema era superable."
+    },
+    "exampleSynonym": {
+      "word": "se podía superar",
+      "text": "El problema se podía superar."
+    }
+  },
+  "tacito": {
+    "definition": "Que se entiende sin decirse directamente.",
+    "synonyms": [
+      "implícito"
+    ],
+    "example": {
+      "word": "tácito",
+      "text": "Había un acuerdo tácito."
+    },
+    "exampleSynonym": {
+      "word": "implícito",
+      "text": "Había un acuerdo implícito."
+    }
+  },
+  "temblador": {
+    "definition": "Que se mueve con temblores repetidos.",
+    "synonyms": [
+      "temblorosa"
+    ],
+    "example": {
+      "word": "temblador",
+      "text": "Tenía una voz tembladora."
+    },
+    "exampleSynonym": {
+      "word": "temblorosa",
+      "text": "Tenía una voz temblorosa."
+    }
+  },
+  "tendente": {
+    "definition": "Que se dirige hacia un fin.",
+    "synonyms": [
+      "orientada"
+    ],
+    "example": {
+      "word": "tendente",
+      "text": "Era una medida tendente a reducir gastos."
+    },
+    "exampleSynonym": {
+      "word": "orientada",
+      "text": "Era una medida orientada a reducir gastos."
+    }
+  },
+  "tendiente": {
+    "definition": "Que se orienta hacia un fin.",
+    "synonyms": [
+      "orientado"
+    ],
+    "example": {
+      "word": "tendiente",
+      "text": "Era un cambio tendiente a mejorar el servicio."
+    },
+    "exampleSynonym": {
+      "word": "orientado",
+      "text": "Era un cambio orientado a mejorar el servicio."
+    }
+  },
+  "transformable": {
+    "definition": "Que puede cambiar de forma o estado.",
+    "synonyms": [
+      "modificable"
+    ],
+    "example": {
+      "word": "transformable",
+      "text": "Era un objeto transformable."
+    },
+    "exampleSynonym": {
+      "word": "modificable",
+      "text": "Era un objeto modificable."
+    }
+  },
+  "transmisible": {
+    "definition": "Que puede pasar de una persona o cosa a otra.",
+    "synonyms": [
+      "transferible"
+    ],
+    "example": {
+      "word": "transmisible",
+      "text": "El derecho era transmisible."
+    },
+    "exampleSynonym": {
+      "word": "transferible",
+      "text": "El derecho era transferible."
+    }
+  },
+  "treintanal": {
+    "definition": "Que tiene treinta años.",
+    "synonyms": [
+      "de treinta años"
+    ],
+    "example": {
+      "word": "treintañal",
+      "text": "Era un hombre treintañal."
+    },
+    "exampleSynonym": {
+      "word": "de treinta años",
+      "text": "Era un hombre de treinta años."
+    }
+  },
+  "alternativo": {
+    "definition": "Que sucede por turnos.",
+    "synonyms": [
+      "alternado"
+    ],
+    "example": {
+      "word": "alternativo",
+      "text": "Usaron un movimiento alternativo."
+    },
+    "exampleSynonym": {
+      "word": "alternado",
+      "text": "Usaron un movimiento alternado."
+    }
+  },
+  "aparente": {
+    "definition": "Que se puede ver o notar fácilmente.",
+    "synonyms": [
+      "visible"
+    ],
+    "example": {
+      "word": "aparente",
+      "text": "No había una señal aparente."
+    },
+    "exampleSynonym": {
+      "word": "visible",
+      "text": "No había una señal visible."
+    }
+  },
+  "aprobado": {
+    "definition": "Que ha recibido el visto bueno.",
+    "synonyms": [
+      "aceptado"
+    ],
+    "example": {
+      "word": "aprobado",
+      "text": "El proyecto estaba aprobado."
+    },
+    "exampleSynonym": {
+      "word": "aceptado",
+      "text": "El proyecto estaba aceptado."
+    }
+  },
+  "arrastrado": {
+    "definition": "Que se mueve por el suelo sin levantar el cuerpo.",
+    "synonyms": [
+      "rastrero"
+    ],
+    "example": {
+      "word": "arrastrado",
+      "text": "El animal avanzó arrastrado."
+    },
+    "exampleSynonym": {
+      "word": "rastrero",
+      "text": "El animal avanzó rastrero."
+    }
+  },
+  "artificial": {
+    "definition": "Hecho por personas u otros seres inteligentes.",
+    "synonyms": [
+      "hecha por personas"
+    ],
+    "example": {
+      "word": "artificial",
+      "text": "Era luz artificial."
+    },
+    "exampleSynonym": {
+      "word": "hecha por personas",
+      "text": "Era luz hecha por personas."
+    }
+  },
+  "asustadizo": {
+    "definition": "Que se asusta con facilidad.",
+    "synonyms": [
+      "miedoso"
+    ],
+    "example": {
+      "word": "asustadizo",
+      "text": "Era un animal asustadizo."
+    },
+    "exampleSynonym": {
+      "word": "miedoso",
+      "text": "Era un animal miedoso."
+    }
+  },
+  "atado": {
+    "definition": "Que se intimida con facilidad.",
+    "synonyms": [
+      "tímido"
+    ],
+    "example": {
+      "word": "atado",
+      "text": "Se mostró atado en la reunión."
+    },
+    "exampleSynonym": {
+      "word": "tímido",
+      "text": "Se mostró tímido en la reunión."
+    }
+  },
+  "ateo": {
+    "definition": "Que no cree en ningún dios.",
+    "synonyms": [
+      "no creyente"
+    ],
+    "example": {
+      "word": "ateo",
+      "text": "Era un autor ateo."
+    },
+    "exampleSynonym": {
+      "word": "no creyente",
+      "text": "Era un autor no creyente."
+    }
+  },
+  "banal": {
+    "definition": "Que tiene poca importancia o contenido.",
+    "synonyms": [
+      "trivial"
+    ],
+    "example": {
+      "word": "banal",
+      "text": "Fue un comentario banal."
+    },
+    "exampleSynonym": {
+      "word": "trivial",
+      "text": "Fue un comentario trivial."
+    }
+  },
+  "bravucon": {
+    "definition": "Que se esfuerza por parecer valiente.",
+    "synonyms": [
+      "fanfarrón"
+    ],
+    "example": {
+      "word": "bravucón",
+      "text": "Se mostró bravucón."
+    },
+    "exampleSynonym": {
+      "word": "fanfarrón",
+      "text": "Se mostró fanfarrón."
+    }
+  },
+  "chic": {
+    "definition": "Que destaca por su elegancia.",
+    "synonyms": [
+      "elegante"
+    ],
+    "example": {
+      "word": "chic",
+      "text": "Llevaba un abrigo chic."
+    },
+    "exampleSynonym": {
+      "word": "elegante",
+      "text": "Llevaba un abrigo elegante."
+    }
+  },
+  "convertible": {
+    "definition": "Que se puede transformar en otra cosa.",
+    "synonyms": [
+      "transformable"
+    ],
+    "example": {
+      "word": "convertible",
+      "text": "Era un espacio convertible."
+    },
+    "exampleSynonym": {
+      "word": "transformable",
+      "text": "Era un espacio transformable."
+    }
+  },
+  "craso": {
+    "definition": "Que es muy grave, dicho de un error.",
+    "synonyms": [
+      "grave"
+    ],
+    "example": {
+      "word": "craso",
+      "text": "Cometió un error craso."
+    },
+    "exampleSynonym": {
+      "word": "grave",
+      "text": "Cometió un error grave."
+    }
+  },
+  "desatado": {
+    "definition": "Que está suelto tras quitarle una atadura.",
+    "synonyms": [
+      "suelto"
+    ],
+    "example": {
+      "word": "desatado",
+      "text": "El perro estaba desatado."
+    },
+    "exampleSynonym": {
+      "word": "suelto",
+      "text": "El perro estaba suelto."
+    }
+  },
+  "desigual": {
+    "definition": "Que no tiene la misma cantidad o valor que otro.",
+    "synonyms": [
+      "distinto"
+    ],
+    "example": {
+      "word": "desigual",
+      "text": "Los resultados eran desiguales."
+    },
+    "exampleSynonym": {
+      "word": "distinto",
+      "text": "Los resultados eran distintos."
+    }
+  },
+  "desprevenido": {
+    "definition": "Que no está preparado para una situación.",
+    "synonyms": [
+      "sin preparar"
+    ],
+    "example": {
+      "word": "desprevenido",
+      "text": "Llegó desprevenido a la reunión."
+    },
+    "exampleSynonym": {
+      "word": "sin preparar",
+      "text": "Llegó sin preparar a la reunión."
+    }
+  },
+  "discutible": {
+    "definition": "Que se puede discutir o poner en duda.",
+    "synonyms": [
+      "debatible"
+    ],
+    "example": {
+      "word": "discutible",
+      "text": "Era una decisión discutible."
+    },
+    "exampleSynonym": {
+      "word": "debatible",
+      "text": "Era una decisión debatible."
+    }
+  },
+  "disfuncional": {
+    "definition": "Que no funciona bien o dificulta el funcionamiento de algo.",
+    "synonyms": [
+      "defectuoso"
+    ],
+    "example": {
+      "word": "disfuncional",
+      "text": "Era un sistema disfuncional."
+    },
+    "exampleSynonym": {
+      "word": "defectuoso",
+      "text": "Era un sistema defectuoso."
+    }
+  },
+  "disidente": {
+    "definition": "Que no está de acuerdo con las ideas de un grupo.",
+    "synonyms": [
+      "discrepante"
+    ],
+    "example": {
+      "word": "disidente",
+      "text": "Era un miembro disidente."
+    },
+    "exampleSynonym": {
+      "word": "discrepante",
+      "text": "Era un miembro discrepante."
+    }
+  },
+  "distraido": {
+    "definition": "Que presta poca atención porque piensa en otra cosa.",
+    "synonyms": [
+      "despistado"
+    ],
+    "example": {
+      "word": "distraído",
+      "text": "Estaba distraído en clase."
+    },
+    "exampleSynonym": {
+      "word": "despistado",
+      "text": "Estaba despistado en clase."
+    }
+  },
+  "emotivo": {
+    "definition": "Que se relaciona con las emociones.",
+    "synonyms": [
+      "emocional"
+    ],
+    "example": {
+      "word": "emotivo",
+      "text": "Fue un momento emotivo."
+    },
+    "exampleSynonym": {
+      "word": "emocional",
+      "text": "Fue un momento emocional."
+    }
+  },
+  "engreido": {
+    "definition": "Que se cree superior a los demás. También, demasiado consentido.",
+    "synonyms": [
+      "arrogante"
+    ],
+    "example": {
+      "word": "engreído",
+      "text": "Lo consideraban engreído."
+    },
+    "exampleSynonym": {
+      "word": "arrogante",
+      "text": "Lo consideraban arrogante."
+    }
+  },
+  "equivoco": {
+    "definition": "Que puede entenderse de varias maneras.",
+    "synonyms": [
+      "ambiguo"
+    ],
+    "example": {
+      "word": "equívoco",
+      "text": "Dio un mensaje equívoco."
+    },
+    "exampleSynonym": {
+      "word": "ambiguo",
+      "text": "Dio un mensaje ambiguo."
+    }
+  },
+  "eterno": {
+    "definition": "Que no tiene principio ni fin. También, que dura muchísimo.",
+    "synonyms": [
+      "perpetuo"
+    ],
+    "example": {
+      "word": "eterno",
+      "text": "Parecía un invierno eterno."
+    },
+    "exampleSynonym": {
+      "word": "perpetuo",
+      "text": "Parecía un invierno perpetuo."
+    }
+  },
+  "fallido": {
+    "definition": "Que no logra el resultado esperado.",
+    "synonyms": [
+      "frustrado"
+    ],
+    "example": {
+      "word": "fallido",
+      "text": "Fue un intento fallido."
+    },
+    "exampleSynonym": {
+      "word": "frustrado",
+      "text": "Fue un intento frustrado."
+    }
+  },
+  "forzoso": {
+    "definition": "Que no se puede evitar.",
+    "synonyms": [
+      "obligado"
+    ],
+    "example": {
+      "word": "forzoso",
+      "text": "Hizo un descanso forzoso."
+    },
+    "exampleSynonym": {
+      "word": "obligado",
+      "text": "Hizo un descanso obligado."
+    }
+  },
+  "fragil": {
+    "definition": "Que se rompe o se daña con facilidad.",
+    "synonyms": [
+      "quebradizo"
+    ],
+    "example": {
+      "word": "frágil",
+      "text": "El cristal era frágil."
+    },
+    "exampleSynonym": {
+      "word": "quebradizo",
+      "text": "El cristal era quebradizo."
+    }
+  }
+}
