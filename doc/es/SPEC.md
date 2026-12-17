@@ -86,15 +86,19 @@ La regla no cubre:
 indicados arriba. No se debe ocultar una mención problemática trasladándola a
 otro texto de interfaz.
 
-### 2.4 Eufemismo público: "persona tipo"
+### 2.4 Eufemismo público: "usuario/persona tipo"
+
+**Regla de interfaz (para agentes y personas):** la persona usuaria tiene discapacidad intelectual. Las palabras «discapacidad intelectual» y «discapacitado/a intelectual» no pueden aparecer en ningún texto que ella pueda ver u oír: interfaz, `strings.*.js`, páginas `about/` y `legal/`, ajustes, mensajes de error, títulos y metadatos visibles, texto alternativo, lectura en voz alta ni contenido de las actividades. En esas superficies se usa solo el eufemismo «usuario/persona tipo». Esta regla se cumple al crear o cambiar producto; la documentación interna sí usa «discapacidad intelectual».
+
+**Orientación del producto:** el producto se construye para personas con discapacidad intelectual. Cada decisión sobre contenido, navegación, lectura y accesibilidad se evalúa primero según si esa persona la entiende y la puede usar de forma autónoma.
 
 Cuando se presenta el proyecto de cara al **público general** (prensa,
 charlas, READMEs públicos que cualquiera pueda leer, el portal
 `apptonomia.uk`, etc.) el término "discapacidad intelectual" **no debe
 usarse** para describir la audiencia de la app, ni siquiera cuando el
 texto que lo rodea sería público. El eufemismo aceptado en esas
-superficies para referirse a la audiencia es **"persona tipo"** (en
-plural "personas tipo"), entendido como marcador genérico de perfil,
+superficies para referirse a la audiencia es **"usuario/persona tipo"** (en
+plural "usuarios/personas tipo"), entendido como marcador genérico de perfil,
 no como etiqueta para ninguna persona real.
 
 Dónde se aplica y dónde no:
@@ -103,7 +107,7 @@ Dónde se aplica y dónde no:
   pueda leer sin autenticarse: `README.es.md`, `README.md`, el portal en
   `apptonomia.uk`, charlas públicas, copy en redes, notas de prensa,
   material de marketing. En estas superficies se habla de la audiencia
-  como "la persona tipo" o "las personas tipo" de la app.
+  como "el usuario/persona tipo" o "los usuarios/personas tipo" de la app.
 - **No se aplica** a la documentación interna (`CLAUDE.md`,
   `doc/es/spec.md`, `doc/en/spec.md`, `tecnico.md`, `roles.md`,
   `CONTRIBUTING.es.md`, `CONTRIBUTING.md`) — esos archivos los lee quien
@@ -115,13 +119,13 @@ Dónde se aplica y dónde no:
   por incapacidad permanente, etc.) nombra el concepto como se nombra en
   el mundo real — eso es contenido, no etiquetado de audiencia.
 - **No se aplica** a la UI de la propia web: la regla de §2.3 sigue
-  prohibiendo **cualquier** mención, incluida "persona tipo", en
+  prohibiendo **cualquier** mención, incluida "usuario/persona tipo", en
   `index.html` / `js/i18n.js` / `about/privacidad.html`. El eufemismo es
   para el exterior, no para lo que lee quien visita el sitio.
 
 Razón: presentar el objetivo real del proyecto en documentación interna
 es útil y necesario; presentarlo en superficies de marketing o landing
-no es necesario ni respetuoso con la audiencia — "persona tipo"
+no es necesario ni respetuoso con la audiencia — "usuario/persona tipo"
 permite describir en público para qué sirve la app (qué perfil tiene
 quien la usa) sin nombrar públicamente un grupo clínico.
 

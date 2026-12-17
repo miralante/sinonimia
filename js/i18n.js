@@ -15,13 +15,11 @@
   window.App = window.App || {};
 
   var STORAGE_KEY = "sinonimia-idioma";
-  var SUPPORTED = ["es", "en"];
   var DEFAULT_LOCALE = "en";
-  var BCP47 = { es: "es-ES", en: "en-US" };
   var TITLE_SUFFIX = " | Sinonimia";
   var TEXT_FIELDS = {
-    titulo: 1, texto: 1, aviso: 1, avisoSeguro: 1,
-    confirmacion: 1, regla: 1, contacto: 1, relacion: 1
+    title: 1, text: 1, notice: 1, safeNotice: 1,
+    confirmation: 1, rule: 1, contact: 1, relation: 1
   };
 
   /* Built-in shell strings. strings.<locale>.js may override any of them:
@@ -31,6 +29,12 @@
     en: {}
   };
 
+  /* suite:i18n-core:begin */
+  /* Shared i18n engine: one definition for every suite app (suite:i18n-core).
+     Canonical source: apptonomia/scripts/suite/i18n-core.js. The constants above the block
+     (STORAGE_KEY, DEFAULT_LOCALE, TITLE_SUFFIX, TEXT_FIELDS, DICT) belong to each app. */
+  var SUPPORTED = ["es", "en"];
+  var BCP47 = { es: "es-ES", en: "en-US" };
   function detect() {
     try {
       var first = (navigator.languages && navigator.languages[0]) || navigator.language || "";
@@ -272,6 +276,8 @@
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
+  /* suite:i18n-core:end */
+
 })();
 
 /* Sinonimia keeps the language in the hash: #/es/… and #/en/word/… */

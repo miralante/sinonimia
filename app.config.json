@@ -1,5 +1,6 @@
 {
   "name": "Sinonimia",
+  "shape": "single-page",
   "domain": "sinonimia.apptonomia.uk",
   "title": "Sinonimia — Diccionario fácil de palabras difíciles",
   "description": "Diccionario en lenguaje sencillo: palabras técnicas y difíciles de trámites y de salud, explicadas con ejemplos de la vida diaria y sus sinónimos.",
@@ -8,6 +9,9 @@
   "themeColor": "#FAF7F2",
   "ogAccent": "#0a5c78",
   "ogAccentInk": "#FFFFFF",
+  "ogDescription": "Diccionario en lenguaje sencillo: palabras técnicas y difíciles de trámites y de salud, con ejemplos de la vida diaria y sus sinónimos. Gratis y sin registro. Parte de la suite Apptonomia.",
+  "twitterDescription": "Diccionario en lenguaje sencillo, con ejemplos de la vida diaria y sus sinónimos. Gratis y sin registro.",
+  "ogImageAlt": "Sinonimia — Diccionario fácil de palabras difíciles",
   "colorScheme": "light",
   "iconAsset": "img/logo.svg",
   "manifest": "./manifest.json",

@@ -1,20 +1,27 @@
 /*
- * achievements.js — Sinonimia achievements ("logros"): catalog, storage
- * and badge grid.
+ * achievements.js — Sinonimia achievements ("logros"): the rules, the
+ * progress they read and the badge grid.
  *
- * Shared by index.html (js/app.js unlocks them at the natural progress
- * events) and about-app/index.html (the "About the app" page, linked
- * from the main footer right before "Settings", which shows them).
+ * The engine (storage, the date of the first unlock, the rule that an
+ * achievement is never taken away) is the suite's shared
+ * js/achievements-engine.js (window.ApptonomiaAchievements), a byte-identical
+ * copy of apptonomia/scripts/suite/achievements-engine.js. This file keeps only
+ * what is Sinonimia's: the six achievements, the progress they read and how
+ * they are drawn.
+ *
+ * Used by js/app.js (unlocks them at the natural progress events) and by
+ * about-app/ ("About the app", which shows them).
  *
  * Storage: one localStorage key, `sinonimia-logros`, holding
- * { <achievement id>: <unlock timestamp in ms> }. It shares the
- * `sinonimia-` prefix, so the settings page's "Clear my data" button
- * (the gear reset) wipes it together with the rest of the progress.
+ * { <achievement id>: <unlock timestamp in ms> }. Same key and shape as before
+ * the migration to the shared engine, so earlier unlocks are kept. It shares the
+ * `sinonimia-` prefix, so the settings page's "Clear my data" button wipes it
+ * together with the rest of the progress.
  *
- * Achievements are never taken away (SPEC.md: progress only grows).
- * Most of them are derived from data the app already saves
- * (syncFromStorage), so people who used Sinonimia before this file
- * existed get credit the first time either page loads.
+ * Most achievements are derived from progress already saved, so people who used
+ * Sinonimia before this file existed get credit the first time either page
+ * loads. `streak3` needs live game answers and `allTopics` needs the dictionary,
+ * so js/app.js passes those two in through check().
  *
  * Texts come from js/i18n.js (`translate`): achievement<Name>,
  * achievement<Name>Desc, achievementLocked, achievementUnlockedAt.
@@ -31,7 +38,25 @@ var SINONIMIA_ACHIEVEMENTS = (function () {
     { id: "mySentence", icon: "✍️", key: "achievementMySentence" }
   ];
 
-  // --- Storage helpers (private-mode browsers throw on localStorage) ---
+  // Each rule reads one progress object (see progress()).
+  var RULES = {
+    firstWord: function (p) { return p.words >= 1; },
+    tenWords: function (p) { return p.words >= 10; },
+    firstStar: function (p) { return p.games >= 1; },
+    streak3: function (p) { return p.streak >= 3; },
+    allTopics: function (p) { return p.allTopics === true; },
+    mySentence: function (p) { return p.sentences >= 1; }
+  };
+
+  var board = ApptonomiaAchievements.create({
+    storageKey: STORAGE_KEY,
+    catalog: LIST.map(function (a) {
+      return { id: a.id, icon: a.icon, nameKey: a.key, descKey: a.key + "Desc", test: RULES[a.id] };
+    }),
+    t: function (key) { return window.App.i18n.t(key); }
+  });
+
+  // --- Progress saved on this device (private-mode browsers throw on localStorage) ---
   function readJson(key, fallback) {
     try {
       var value = JSON.parse(localStorage.getItem(key) || "null");
@@ -54,25 +79,6 @@ var SINONIMIA_ACHIEVEMENTS = (function () {
     return out;
   }
 
-  /** Unlocked achievements as { id: timestamp }. */
-  function unlocked() {
-    var data = readJson(STORAGE_KEY, {});
-    return data && typeof data === "object" && !Array.isArray(data) ? data : {};
-  }
-
-  /** Unlocks `id` once. Returns true only the first time. */
-  function achieve(id) {
-    var data = unlocked();
-    if (data[id]) return false;
-    data[id] = Date.now();
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
-    } catch (e) {
-      return false;
-    }
-    return true;
-  }
-
   // Sums a per-language list key (e.g. sinonimia-aprendidas-es + -en).
   function countListItems(prefix) {
     return keysWithPrefix(prefix).reduce(function (total, key) {
@@ -90,23 +96,33 @@ var SINONIMIA_ACHIEVEMENTS = (function () {
     }, 0);
   }
 
+  /** The progress the rules read: saved on this device, plus what `extra` adds. */
+  function progress(extra) {
+    var p = {
+      words: countListItems("sinonimia-aprendidas-"),
+      games: countNumbers("sinonimia-juego-aciertos-"),
+      sentences: countListItems("sinonimia-sentences-estrellas-"),
+      streak: 0,
+      allTopics: false
+    };
+    for (var key in extra || {}) {
+      if (Object.prototype.hasOwnProperty.call(extra, key)) p[key] = extra[key];
+    }
+    return p;
+  }
+
   /**
-   * Unlocks every achievement that can be derived from saved progress,
-   * in any language. `allTopics` needs the dictionary and `streak3`
-   * needs live game answers, so js/app.js handles those two.
+   * Checks every rule against saved progress plus `extra` (streak, allTopics),
+   * saves the new unlocks and returns their ids (may be []).
    */
-  function syncFromStorage() {
-    var words = countListItems("sinonimia-aprendidas-");
-    if (words >= 1) achieve("firstWord");
-    if (words >= 10) achieve("tenWords");
-    if (countNumbers("sinonimia-juego-aciertos-") >= 1) achieve("firstStar");
-    if (countListItems("sinonimia-sentences-estrellas-") >= 1) achieve("mySentence");
+  function check(extra) {
+    return board.evaluate(progress(extra));
   }
 
   /** Draws one badge per achievement inside `container` (a <ul>). */
   function render(container, language) {
     if (!container) return;
-    var done = unlocked();
+    var done = board.unlocked();
     container.innerHTML = "";
     LIST.forEach(function (a) {
       var isUnlocked = !!done[a.id];
@@ -144,9 +160,9 @@ var SINONIMIA_ACHIEVEMENTS = (function () {
 
   return {
     list: LIST,
-    unlocked: unlocked,
-    achieve: achieve,
-    syncFromStorage: syncFromStorage,
+    unlocked: function () { return board.unlocked(); },
+    check: check,
+    syncFromStorage: function () { return check(); },
     render: render
   };
 })();

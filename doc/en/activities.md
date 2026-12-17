@@ -13,7 +13,7 @@
 
 The dictionary is the heart of the project. Every entry follows the
 shape defined in [`SPEC.md`](SPEC.md) and the editorial rules in
-[`SPEC.md`'s "Process for expanding content"](../../SPEC.md). Each
+[`SPEC.md`'s "Process for expanding content"](SPEC.md). Each
 entry contains, at minimum:
 
 - The **word** itself (in the dictionary's own language).

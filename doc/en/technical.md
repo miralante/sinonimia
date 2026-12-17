@@ -128,8 +128,8 @@ debugging a deploy or adding a runtime feature:
   fails with `Missing entry-point to Worker script or to assets
   directory` — use the Pages subcommand instead.
 
-Operational details (dashboard settings, rollback, custom domains,
-the Pages-vs-Workers migration history) live in [`../../DEPLOY.md`](../../DEPLOY.md),
+Operational details (dashboard settings, rollback, custom domains)
+live in [`../../CI-CD.md`](../../CI-CD.md),
 not here — this doc only covers what affects the code.
 
 ### What this means for code
@@ -178,11 +178,11 @@ The UI uses two self-hosted typefaces loaded from `assets/fonts/`:
   explanations approachable.
 
 Both fonts are SIL OFL 1.1 licensed and are bundled as `.woff2` files
-in `assets/fonts/`. The CSS exposes them through the `--fuente` custom
+in `assets/fonts/`. The CSS exposes them through the `--font-text` custom
 property, set in `:root` to
 `'Atkinson Hyperlegible', 'Nunito', "Segoe UI", Verdana, Arial, sans-serif`
 and applied to `body` (and the `about/privacidad.html` view) via
-`font-family: var(--fuente)`. `@font-face` blocks use `font-display:
+`font-family: var(--font-text)`. `@font-face` blocks use `font-display:
 swap` so the first paint is never blocked on font loading.
 
 This matches the rest of the suite (Apptonomia, Calculia, Memofun,
@@ -567,18 +567,24 @@ special-case a language. `SPEC.md` documents the rules that constrain
 any future gamification (never hide content behind an interaction, never
 make a game punitive) — read it before adding a third game.
 
-Achievements: `js/achievements.js` holds the catalog (six achievements), the
-`sinonimia-logros` key (`{ id: timestamp }`) and the badge grid. `js/app.js`
-unlocks them at every progress event (`checkAchievements`,
-`registerGameAnswer`); most are derived from progress already saved, so
-earlier progress counts too. They are shown on `about-app/` ("About the
-app"), linked from the footer right before "Settings". They are never taken
-away; "Clear my data" erases them with the rest of the `sinonimia-` prefix.
+Achievements: the storage, the unlock date and the rule that an achievement is never taken
+away come from the shared engine `js/achievements-engine.js` (`window.ApptonomiaAchievements`), a
+byte-identical copy of `apptonomia/scripts/suite/achievements-engine.js`. `js/achievements.js`
+keeps only Sinonimia's six rules, the progress they read (`check`) and the badge grid. `js/app.js`
+calls `checkAchievements` at every progress event, and `registerGameAnswer` passes the answer streak
+on every game answer. Most achievements are derived from progress already saved, so earlier progress
+counts too. The key `sinonimia-logros` keeps the `{ id: timestamp }` shape it had before the
+migration. The grid is shown on `about-app/` ("About the app"), linked from the footer right before
+"Settings", and "Clear my data" erases the achievements with the rest of the `sinonimia-` prefix.
+
+Known deviations, open for a decision: the grid appears on `about-app/`, which the suite policy
+(`apptonomia/doc/en/spec.md` §2.6, item 5) does not allow, and a new achievement is not announced
+when it is earned, as that policy asks.
 
 ## Validation (`scripts/checks/check.js`)
 
 Zero-dependency Node script, run locally and in CI
-(`.github/workflows/check.yml`) on every push/PR. It checks, in order:
+(`.github/workflows/validate.yml`) on every push/PR. It checks, in order:
 JS syntax of every file; CSS brace balance; that every dictionary entry has
 a unique id, a valid `situacion`, an `imagen.id` with a matching file under
 `img/`, and `example`/`ejemploSinonimo` whose `palabra` is a real
@@ -654,7 +660,7 @@ is not for the person using the dictionary.
 
 ## Suite pattern — how every app of Miralante is built
 
-> 🌐 **Other language:** [Spanish](../es/tecnico.md#8-patrón-de-la-suite-cómo-se-construye-cada-app-de-miralante)
+> 🌐 **Other language:** [Spanish](../es/tecnico.md)
 
 This section is the **canonical, cross-project guide** for how
 every app of the [Miralante suite](https://apptonomia.uk) is

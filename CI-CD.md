@@ -65,3 +65,7 @@ No server-side calls or environment variables. ARASAAC pictograms are bundled in
 - [`.github/workflows/validate.yml`](.github/workflows/validate.yml) — validation; it does not deploy unless stated above.
 - [`CLAUDE.md`](CLAUDE.md) — agent workflow and, where applicable, the canonical service-worker cache contract (§B.1).
 - [Miralante's shared Cloudflare runbook](https://github.com/miralante/apptonomia/blob/main/CI-CD.md) — common setup and recovery steps.
+
+## Housekeeping notes
+
+The regenerable downloads in `scripts/download/` can be cleared with `node scripts/dev/clean-downloads.js`; the script keeps the source dumps that are slow to redo. The content pipeline is described in [`scripts/ingest/README.md`](scripts/ingest/README.md).

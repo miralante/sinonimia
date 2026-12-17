@@ -168,11 +168,11 @@ La interfaz usa dos tipografías autoalojadas en `assets/fonts/`:
   largos en un registro cercano.
 
 Ambas fuentes tienen licencia SIL OFL 1.1 y se distribuyen como `.woff2` en
-`assets/fonts/`. La CSS las expone a través de la variable `--fuente`, definida
+`assets/fonts/`. La CSS las expone a través de la variable `--font-text`, definida
 en `:root` con la stack
 `'Atkinson Hyperlegible', 'Nunito', "Segoe UI", Verdana, Arial, sans-serif`
 y aplicada en `body` (y en la vista `about/privacidad.html`) con
-`font-family: var(--fuente)`. Los bloques `@font-face` usan `font-display:
+`font-family: var(--font-text)`. Los bloques `@font-face` usan `font-display:
 swap` para que el primer pintado no se bloquee por la carga de la fuente.
 
 Esto coincide con el resto de la suite (Apptonomia, Calculia, Memofun,
@@ -429,18 +429,25 @@ se implementan en `js/app.js` mediante `renderGameMenu`, `renderWordGame` y
 especiales por idioma. Las reglas de producto que limitan cualquier game
 nuevo están en [`SPEC.md`](SPEC.md).
 
-Logros: `js/achievements.js` tiene el catálogo (seis logros), la clave
-`sinonimia-logros` (`{ id: marca de tiempo }`) y la rejilla de insignias.
-`js/app.js` los desbloquea en cada evento de progreso (`checkAchievements`,
-`registerGameAnswer`); casi todos se deducen del progreso ya guardado, así
-que cuentan también el progreso anterior. Se muestran en `about-app/`
-("Sobre la app"), enlazada en el footer justo antes de "Configuración". Nunca
-se quitan; "Borrar mis datos" los borra con el resto del prefijo `sinonimia-`.
+Logros: el almacenamiento, la fecha de desbloqueo y la regla de que un logro nunca se quita vienen
+del motor compartido `js/achievements-engine.js` (`window.ApptonomiaAchievements`), copia idéntica de
+`apptonomia/scripts/suite/achievements-engine.js`. `js/achievements.js` conserva solo las seis reglas
+de Sinonimia, el progreso que leen (`check`) y la rejilla de insignias. `js/app.js` llama a
+`checkAchievements` en cada evento de progreso, y `registerGameAnswer` pasa la racha de aciertos en
+cada respuesta de juego. Casi todos se deducen del progreso ya guardado, así que cuentan también el
+progreso anterior. La clave `sinonimia-logros` mantiene la forma `{ id: marca de tiempo }` que tenía
+antes de la migración. La rejilla se muestra en `about-app/` ("Sobre la app"), enlazada en el footer
+justo antes de "Configuración", y "Borrar mis datos" borra los logros con el resto del prefijo
+`sinonimia-`.
+
+Desviaciones conocidas, pendientes de decisión: la rejilla aparece en `about-app/`, que la política
+de la suite (`apptonomia/doc/es/spec.md` §2.6, punto 5) no permite, y un logro nuevo no se anuncia
+al conseguirlo, como pide esa política.
 
 ## 10. Validación
 
 Ejecutar `node scripts/checks/check.js` en local y en CI
-(`.github/workflows/check.yml`). El script comprueba:
+(`.github/workflows/validate.yml`). El script comprueba:
 
 1. Sintaxis de todos los JavaScript.
 2. Balance de llaves de `assets/css/styles.css`.
@@ -453,6 +460,19 @@ Ejecutar `node scripts/checks/check.js` en local y en CI
 7. Manifiesto de shards completo y hashes `?v=` correctos para cada fichero.
 8. Ausencia de menciones prohibidas en `index.html`, `js/i18n.js` y
    `about/privacidad.html`.
+
+### Crecer el contenido (`scripts/content/content-status.js`)
+
+Es un segundo script sin dependencias, separado de la validación: informa del número
+de palabras por categoría (`situacion`) y por idioma, marca las categorías por debajo
+del umbral de 8 palabras y, con `--detail` (acotable con `--categoria <tema>` y
+`--lang <es|en>`), lista cada palabra existente con sus sinónimos, definición y
+ejemplo. Así una entrada nueva no duplica un concepto ni repite un escenario
+ilustrativo ya usado, sin abrir los ficheros `js/data.<lang>.js` de más de un
+megabyte. Es la parte de contabilidad del crecimiento del contenido: a propósito no
+redacta definiciones, porque eso exige el criterio editorial descrito en el proceso de
+ampliación de contenido de `doc/es/SPEC.md`, que es lo que alimenta la salida de este
+script. Lee el script antes de cambiar el formato de los datos.
 
 ## 11. `about/` y rutas no enlazadas
 
@@ -478,7 +498,7 @@ cambio.
 
 ## 12. Patrón de la suite — cómo se construye cada app de Miralante
 
-> 🌐 **Other language:** [English](../en/technical.md#8-suite-pattern-how-every-app-of-miralante-is-built)
+> 🌐 **Other language:** [English](../en/technical.md)
 
 Esta sección es la **guía canónica y transversal** de cómo se
 construye y mantiene cada app de la [suite Miralante](https://apptonomia.uk).

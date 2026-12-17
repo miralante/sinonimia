@@ -118,7 +118,7 @@ async function openWordWithTranslation(page, maxCards = 180) {
       const link = page.locator('.detail-translation').first();
       if (await link.count() > 0) return link;
       // No translation on this word: back to the list and try the next one.
-      await page.locator('#detail-view .backToSearch').click();
+      await page.locator('[data-suite-flow-block] .suite-chrome-menu').click();
       await expect(page.locator('#word-list')).toBeVisible({ timeout: NAV_TIMEOUT });
       await waitForCards(page);
     }
@@ -452,7 +452,7 @@ test('10 — back link returns to the word list', async ({ browser }) => {
   await page.locator('#word-list .card a').first().click();
   await expect(page.locator('#detail-view')).toBeVisible({ timeout: NAV_TIMEOUT });
 
-  await page.locator('#detail-view .backToSearch').click();
+  await page.locator('[data-suite-flow-block] .suite-chrome-menu').click();
   await page.waitForTimeout(SETTLE_MS);
   await expect(page.locator('#word-list')).toBeVisible({ timeout: NAV_TIMEOUT });
 });
@@ -1023,7 +1023,7 @@ test('28 — cross-language: clicking translation link navigates to word in othe
   // Should now be on a detail view (possibly same or different language).
   await expect(page.locator('#detail-view')).toBeVisible({ timeout: NAV_TIMEOUT });
   // Back link should return to the word list.
-  await expect(page.locator('#detail-view .backToSearch')).toBeVisible();
+  await expect(page.locator('[data-suite-flow-block] .suite-chrome-menu')).toBeVisible();
 });
 
 // ===========================================================================
@@ -1054,4 +1054,22 @@ test('29 — opening a word unlocks an achievement shown on "About the app"', as
   expect(errors).toHaveLength(0);
   await page.close();
   await _lastCtx.close();
+});
+
+test('every word and game screen is named in the header, with its icon', async ({ page }) => {
+  const { headerProblems } = require('./header-problems.js');
+  await page.goto('./');
+  const word = await page.locator('#word-list a').first().getAttribute('href');
+  const routes = [word, '#/es/word/no-existe', '#/es/game', '#/es/game/word', '#/es/game/unir', '#/es/game/frase', '#/en/game/unir'];
+  const failing = [];
+  for (const route of routes) {
+    // A fresh load each time: a title left by the previous screen would hide a missing one.
+    await page.goto('about:blank');
+    await page.goto('./' + route);
+    await expect(page.locator('[data-suite-activity]')).toBeVisible();
+    await expect(page.locator('main[aria-busy]')).toHaveCount(0);
+    const problems = await headerProblems(page);
+    if (problems.length) failing.push(`${route}: ${problems.join(', ')}`);
+  }
+  expect(failing).toEqual([]);
 });

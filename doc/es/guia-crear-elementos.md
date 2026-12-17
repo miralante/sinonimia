@@ -224,7 +224,7 @@ concreto: una acepción excluida no invalida automáticamente las demás.
 #### 3. Decide si necesita una entrada propia
 
 - No descartes una forma léxica independiente solo porque comparte concepto
-  con otra ficha. Si la persona tipo puede encontrar esa palabra concreta
+  con otra ficha. Si el usuario/persona tipo puede encontrar esa palabra concreta
   en un documento real y todavía no tiene entrada propia, puede merecerla
   aunque ya aparezca como sinónimo o en un ejemplo. Por ejemplo,
   `Tetrapléjico` puede tener entrada aunque exista `Cuadripléjico`: son

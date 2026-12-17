@@ -54,31 +54,31 @@
     * `.page-about` / `.page-privacidad` blocks at the bottom of the
     * stylesheet). The CSS already handles show/hide; this injector
     * just has to generate the right pair of <a data-lang-block>
-    * children inside any <footer data-pie-app> marker.
+    * children inside any <footer data-footer-app> marker.
     *
     * Shared content (always emitted, same in every page):
     *   - "Ir al diccionario"   (es, href="../index.html")
     *   - "Go to the dictionary" (en, href="../index.html")
     *
-    * Page-specific pairs are declared via the data-pie-extra
+    * Page-specific pairs are declared via the data-footer-extra
     * attribute on the marker, encoded as
-    *   data-pie-extra="es-text|en-text|es-href|en-href"
+    *   data-footer-extra="es-text|en-text|es-href|en-href"
     * (the 4 fields separated by `|` and ES/EN separated by `^`).
     *
     * Idempotent: a footer that already has children is skipped.
     * --------------------------------------------------------------- */
-  function inyectarPie() {
-    var pies = document.querySelectorAll("footer[data-pie-app]");
-    for (var i = 0; i < pies.length; i++) {
-      var pie = pies[i];
-      if (pie.childNodes && pie.childNodes.length > 0) continue;
-      var extraClass = pie.getAttribute("data-pie-class");
-      if (extraClass) pie.className = (pie.className ? pie.className + " " : "") + extraClass;
+  function injectFooter() {
+    var footers = document.querySelectorAll("footer[data-footer-app]");
+    for (var i = 0; i < footers.length; i++) {
+      var footer = footers[i];
+      if (footer.childNodes && footer.childNodes.length > 0) continue;
+      var extraClass = footer.getAttribute("data-footer-class");
+      if (extraClass) footer.className = (footer.className ? footer.className + " " : "") + extraClass;
       var html = "";
       html += '<a class="btn" href="../index.html" data-lang-block="es">Ir al diccionario</a>';
       html += '<a class="btn" href="../index.html" data-lang-block="en">Go to the dictionary</a>';
       /* Optional page-specific pair. Format: "es-text^en-text^es-href|en-href" */
-      var extra = pie.getAttribute("data-pie-extra");
+      var extra = footer.getAttribute("data-footer-extra");
       if (extra) {
         var parts = extra.split("^");
         if (parts.length === 3) {
@@ -91,8 +91,8 @@
           }
         }
       }
-      pie.innerHTML = html;
+      footer.innerHTML = html;
     }
   }
-  inyectarPie();
+  injectFooter();
 })();

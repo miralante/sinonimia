@@ -338,7 +338,7 @@
       // translation links live in a small per-word chunk fetched on demand.
       withDetails([entry], function () { renderDetail(id, searchAlias); }, function () {
         showView("detail");
-        showUnavailable(detailView, "#/" + currentLanguage + "/");
+        showUnavailable(detailView);
       });
       return;
     }
@@ -346,24 +346,14 @@
       detailView.innerHTML = "";
       var notFound = document.createElement("p");
       notFound.textContent = t("wordNotFound");
-      var notFoundBackLink = document.createElement("a");
-      notFoundBackLink.className = "backToSearch";
-      notFoundBackLink.href = "#/" + currentLanguage + "/";
-      notFoundBackLink.textContent = t("backToSearch");
       detailView.appendChild(notFound);
-      detailView.appendChild(notFoundBackLink);
       showView("detail");
       return;
     }
 
     showView("detail");
     detailView.innerHTML = "";
-
-    var backLink = document.createElement("a");
-    backLink.className = "backToSearch";
-    backLink.href = "#/" + currentLanguage + "/";
-    backLink.textContent = t("backToSearch");
-    detailView.appendChild(backLink);
+    setActivityTitle(displayWord || entry.word, "📖");
 
     var header = document.createElement("div");
     header.className = "detail-header";
@@ -552,6 +542,14 @@
     return true;
   }
 
+  /* The header's star counter: the number of sentence stars in this language, the same count
+     the sentence block shows. The suite's chrome draws it (App.chrome.paintStars). */
+  function paintHeaderStars() {
+    if (window.App.chrome && window.App.chrome.paintStars) {
+      window.App.chrome.paintStars(sentenceStars().length);
+    }
+  }
+
   function createYourSentenceBlock(entry) {
     var section = document.createElement("div");
     section.className = "your-sentence";
@@ -616,6 +614,7 @@
       showAsSaved(text);
       if (earnSentenceStar(entry.id)) {
         var count = sentenceStars().length;
+        paintHeaderStars();
         stars.textContent = t("sentenceStars", { n: count });
         stars.classList.remove("hit-pop");
         void stars.offsetWidth;
@@ -654,6 +653,29 @@
     detailView.hidden = name !== "detail";
     gameView.hidden = name !== "game";
     noResults.hidden = name !== "list";
+    /* The contract (doc/en/single-page-app.md): the activity block, with the title of the word or
+       the game, shows on every screen but the list, which is the home. */
+    var activity = document.querySelector("[data-suite-activity]");
+    if (activity) activity.hidden = name === "list";
+    /* Every screen but the list is named from the start, so none is left without a title (a game
+       opened by its address, a word that does not exist). The word then replaces the default. */
+    if (name === "detail") setActivityTitle(t("detailLabel"), "📖");
+    else if (name === "game") setActivityTitle(t("gameLabel"), "🎮");
+  }
+
+  /* The one back step of the page (the contract's App.backStep): from a word or a game, back to
+     the list. On the list it returns false, and the chrome follows its own link to the app's home. */
+  window.App = window.App || {};
+  window.App.backStep = function () {
+    if (!listView.hidden) return false;
+    location.hash = "#/" + currentLanguage + "/";
+    return true;
+  };
+
+  function setActivityTitle(text, icon) {
+    if (window.App && window.App.suiteChrome && window.App.suiteChrome.setTitle) {
+      window.App.suiteChrome.setTitle(text, icon);
+    }
   }
 
   // --- Routing: #/<lang>/  and  #/<lang>/word/<id> ---
@@ -697,16 +719,11 @@
   }
 
   // Shown when a chunk cannot be fetched: offline (not saved yet) or a network error.
-  function showUnavailable(container, backHref) {
+  function showUnavailable(container) {
     container.innerHTML = "";
     var message = document.createElement("p");
     message.textContent = t(navigator.onLine === false ? "offlineMissing" : "loadError");
-    var back = document.createElement("a");
-    back.className = "backToSearch";
-    back.href = backHref;
-    back.textContent = t("backToSearch");
     container.appendChild(message);
-    container.appendChild(back);
   }
 
   function route() {
@@ -919,10 +936,11 @@
 
   function checkAchievements() {
     if (typeof SINONIMIA_ACHIEVEMENTS === "undefined") return;
-    SINONIMIA_ACHIEVEMENTS.syncFromStorage();
-    if (!SINONIMIA_ACHIEVEMENTS.unlocked().allTopics && hasWordInEveryTopic()) {
-      SINONIMIA_ACHIEVEMENTS.achieve("allTopics");
-    }
+    var done = SINONIMIA_ACHIEVEMENTS.unlocked();
+    SINONIMIA_ACHIEVEMENTS.check({
+      streak: firstTryStreak,
+      allTopics: !!done.allTopics || hasWordInEveryTopic()
+    });
   }
 
   // Game answers right on the first try, in a row, across rounds of both
@@ -931,9 +949,7 @@
 
   function registerGameAnswer(firstTry) {
     firstTryStreak = firstTry ? firstTryStreak + 1 : 0;
-    if (firstTryStreak >= 3 && typeof SINONIMIA_ACHIEVEMENTS !== "undefined") {
-      SINONIMIA_ACHIEVEMENTS.achieve("streak3");
-    }
+    checkAchievements();
   }
 
   function markLearned(id) {
@@ -1002,7 +1018,7 @@
 
   function createBackLink(text, href) {
     var backLink = document.createElement("a");
-    backLink.className = "backToSearch";
+    backLink.className = "back";
     backLink.href = href;
     backLink.textContent = text;
     return backLink;
@@ -1018,8 +1034,6 @@
   function renderGameMenu() {
     showView("game");
     gameView.innerHTML = "";
-
-    gameView.appendChild(createBackLink(t("backToSearch"), "#/" + currentLanguage + "/"));
 
     var h2 = document.createElement("h2");
     h2.tabIndex = -1;
@@ -1458,7 +1472,7 @@
 
       h2.focus();
     }, function () {
-      showUnavailable(gameView, "#/" + currentLanguage + "/");
+      showUnavailable(gameView);
     });
   }
 
@@ -1474,6 +1488,7 @@
     applyStaticTexts();
     buildAlphabet();
     initHero();
+    paintHeaderStars();
     updateProgressBar();
     route();
     requestOfflineCopy();

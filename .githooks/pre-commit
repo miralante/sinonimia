@@ -1,3 +1,4 @@
 #!/bin/sh
 set -eu
 npm run test:ingest-eol
+node scripts/checks/check-version-bump.js --align --stage || exit 1
