@@ -5678,11 +5678,7 @@
   },
   {
     "entry": "capibara",
-    "remove": [
-      "carpincho",
-      "capiguara",
-      "chigüire"
-    ],
+    "remove": [],
     "set": {
       "exampleSynonym": {
         "word": "roedor semiacuático",
@@ -6090,9 +6086,7 @@
   },
   {
     "entry": "cartola",
-    "remove": [
-      "estado de cuenta (Chile)"
-    ],
+    "remove": [],
     "set": {
       "definition": "En España, lateral móvil de la caja de un camión.",
       "synonyms": [
@@ -255175,9 +255169,7 @@
   },
   {
     "entry": "casposo",
-    "remove": [
-      "caspiento"
-    ],
+    "remove": [],
     "set": {
       "definition": "Lleno de caspa. En España, también describe algo viejo, descuidado o de mal gusto.",
       "synonyms": [
