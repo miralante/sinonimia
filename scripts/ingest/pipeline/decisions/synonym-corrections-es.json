@@ -6298,9 +6298,7 @@
   },
   {
     "entry": "ceiba",
-    "remove": [
-      "yaxché"
-    ],
+    "remove": [],
     "set": {
       "exampleSynonym": {
         "word": "árbol de la familia de las malváceas",
@@ -254990,9 +254988,7 @@
   },
   {
     "entry": "cedulon",
-    "remove": [
-      "paquín"
-    ],
+    "remove": [],
     "set": {}
   },
   {

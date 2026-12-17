@@ -1,0 +1,1402 @@
+{
+  "canteria": {
+    "definition": "Oficio de cortar y dar forma a la piedra para construir. También es una obra hecha con piedra labrada.",
+    "synonyms": [
+      "trabajo de piedra"
+    ],
+    "example": {
+      "word": "cantería",
+      "text": "Estudió la cantería."
+    },
+    "exampleSynonym": {
+      "word": "trabajo de piedra",
+      "text": "Estudió el trabajo de piedra."
+    }
+  },
+  "cantil": {
+    "definition": "Borde muy empinado de una costa o del fondo del mar. También es el borde de un precipicio.",
+    "synonyms": [
+      "borde escarpado"
+    ],
+    "example": {
+      "word": "cantil",
+      "text": "Caminó cerca del cantil."
+    },
+    "exampleSynonym": {
+      "word": "borde escarpado",
+      "text": "Caminó cerca del borde escarpado."
+    }
+  },
+  "cantillo": {
+    "definition": "Piedra pequeña usada en un juego infantil. También es una esquina.",
+    "synonyms": [
+      "piedra pequeña"
+    ],
+    "example": {
+      "word": "cantillo",
+      "text": "Recogió un cantillo."
+    },
+    "exampleSynonym": {
+      "word": "piedra pequeña",
+      "text": "Recogió una piedra pequeña."
+    }
+  },
+  "cantinela": {
+    "definition": "Canción breve. También es una idea o queja que se repite hasta cansar.",
+    "synonyms": [
+      "queja repetida"
+    ],
+    "example": {
+      "word": "cantinela",
+      "text": "Se cansó de la cantinela."
+    },
+    "exampleSynonym": {
+      "word": "queja repetida",
+      "text": "Se cansó de la queja repetida."
+    }
+  },
+  "cantizal": {
+    "definition": "Terreno con muchas piedras pequeñas.",
+    "synonyms": [
+      "terreno pedregoso"
+    ],
+    "example": {
+      "word": "cantizal",
+      "text": "Cruzaron el cantizal."
+    },
+    "exampleSynonym": {
+      "word": "terreno pedregoso",
+      "text": "Cruzaron el terreno pedregoso."
+    }
+  },
+  "capolar": {
+    "definition": "Picar carne en trozos muy pequeños. Se usa así en Aragón. En Murcia también tiene un sentido violento y vulgar.",
+    "synonyms": [
+      "picar la carne"
+    ],
+    "example": {
+      "word": "capolar",
+      "text": "Van a capolar la carne."
+    },
+    "exampleSynonym": {
+      "word": "picar la carne",
+      "text": "Van a picar la carne."
+    }
+  },
+  "careador": {
+    "definition": "Se dice del gallo usado para enfrentarlo con otro.",
+    "synonyms": [
+      "gallo de pelea"
+    ],
+    "example": {
+      "word": "careador",
+      "text": "El texto menciona un gallo careador."
+    },
+    "exampleSynonym": {
+      "word": "gallo de pelea",
+      "text": "El texto menciona un gallo de pelea."
+    }
+  },
+  "caricaturizar": {
+    "definition": "Representar a alguien o algo exagerando sus rasgos.",
+    "synonyms": [
+      "hacer una caricatura"
+    ],
+    "example": {
+      "word": "caricaturizar",
+      "text": "Quiso caricaturizar al personaje."
+    },
+    "exampleSynonym": {
+      "word": "hacer una caricatura",
+      "text": "Quiso hacer una caricatura del personaje."
+    }
+  },
+  "caricioso": {
+    "definition": "Que muestra cariño con caricias. Se usa poco y sobre todo en literatura.",
+    "synonyms": [
+      "cariñoso"
+    ],
+    "example": {
+      "word": "caricioso",
+      "text": "Tenía un gesto caricioso."
+    },
+    "exampleSynonym": {
+      "word": "cariñoso",
+      "text": "Tenía un gesto cariñoso."
+    }
+  },
+  "cariz": {
+    "definition": "Aspecto que presenta una situación o el cielo. También es el rumbo que toma un asunto.",
+    "synonyms": [
+      "aspecto"
+    ],
+    "example": {
+      "word": "cariz",
+      "text": "El asunto tomó otro cariz."
+    },
+    "exampleSynonym": {
+      "word": "aspecto",
+      "text": "El asunto tomó otro aspecto."
+    }
+  },
+  "carlon": {
+    "definition": "Antiguo vino tinto de la zona de Benicarló.",
+    "synonyms": [
+      "vino tinto"
+    ],
+    "example": {
+      "word": "carlón",
+      "text": "El texto menciona el carlón."
+    },
+    "exampleSynonym": {
+      "word": "vino tinto",
+      "text": "El texto menciona el vino tinto."
+    }
+  },
+  "caromomia": {
+    "definition": "Carne seca de cuerpos embalsamados. Antes se usaba en medicina.",
+    "synonyms": [
+      "carne embalsamada"
+    ],
+    "example": {
+      "word": "caromomía",
+      "text": "El libro menciona la caromomía."
+    },
+    "exampleSynonym": {
+      "word": "carne embalsamada",
+      "text": "El libro menciona la carne embalsamada."
+    }
+  },
+  "castigadera": {
+    "definition": "Correa o cuerda que sujeta el badajo del cencerro.",
+    "synonyms": [
+      "correa del badajo"
+    ],
+    "example": {
+      "word": "castigadera",
+      "text": "Ajustó la castigadera del cencerro."
+    },
+    "exampleSynonym": {
+      "word": "correa del badajo",
+      "text": "Ajustó la correa del badajo."
+    }
+  },
+  "catecumenado": {
+    "definition": "Enseñanza que prepara para el bautismo cristiano. También es el tiempo que dura esa preparación.",
+    "synonyms": [
+      "preparación para el bautismo"
+    ],
+    "example": {
+      "word": "catecumenado",
+      "text": "Empezó el catecumenado."
+    },
+    "exampleSynonym": {
+      "word": "preparación para el bautismo",
+      "text": "Empezó la preparación para el bautismo."
+    }
+  },
+  "catodonte": {
+    "definition": "Otro nombre del cachalote, una ballena de cabeza grande.",
+    "synonyms": [
+      "cachalote"
+    ],
+    "example": {
+      "word": "catodonte",
+      "text": "El libro describe un catodonte."
+    },
+    "exampleSynonym": {
+      "word": "cachalote",
+      "text": "El libro describe un cachalote."
+    }
+  },
+  "catolizar": {
+    "definition": "Convertir a alguien al catolicismo o difundir la fe católica.",
+    "synonyms": [
+      "convertir al catolicismo"
+    ],
+    "example": {
+      "word": "catolizar",
+      "text": "El texto habla de catolizar a la población."
+    },
+    "exampleSynonym": {
+      "word": "convertir al catolicismo",
+      "text": "El texto habla de convertir al catolicismo a la población."
+    }
+  },
+  "catonizar": {
+    "definition": "Reprender a alguien con dureza y aspereza.",
+    "synonyms": [
+      "reprender"
+    ],
+    "example": {
+      "word": "catonizar",
+      "text": "No quiso catonizar al alumno."
+    },
+    "exampleSynonym": {
+      "word": "reprender",
+      "text": "No quiso reprender al alumno."
+    }
+  },
+  "cauchal": {
+    "definition": "Lugar donde crecen muchos árboles de caucho.",
+    "synonyms": [
+      "plantación de caucho"
+    ],
+    "example": {
+      "word": "cauchal",
+      "text": "Trabajaba en un cauchal."
+    },
+    "exampleSynonym": {
+      "word": "plantación de caucho",
+      "text": "Trabajaba en una plantación de caucho."
+    }
+  },
+  "cauchil": {
+    "definition": "Depósito pequeño que recoge o reparte agua. Se usa en Granada.",
+    "synonyms": [
+      "depósito de agua"
+    ],
+    "example": {
+      "word": "cauchil",
+      "text": "El mapa muestra un cauchil."
+    },
+    "exampleSynonym": {
+      "word": "depósito de agua",
+      "text": "El mapa muestra un depósito de agua."
+    }
+  },
+  "causalidad": {
+    "definition": "Relación entre una causa y su efecto. También es la idea de que todo efecto tiene una causa.",
+    "synonyms": [
+      "relación de causa y efecto"
+    ],
+    "example": {
+      "word": "causalidad",
+      "text": "Estudió la causalidad."
+    },
+    "exampleSynonym": {
+      "word": "relación de causa y efecto",
+      "text": "Estudió la relación de causa y efecto."
+    }
+  },
+  "caustica": {
+    "definition": "Zona luminosa que se forma al reflejarse la luz. También aparece al cambiar de dirección. También es la forma femenina de cáustico.",
+    "synonyms": [
+      "zona luminosa"
+    ],
+    "example": {
+      "word": "cáustica",
+      "text": "El dibujo muestra una cáustica."
+    },
+    "exampleSynonym": {
+      "word": "zona luminosa",
+      "text": "El dibujo muestra una zona luminosa."
+    }
+  },
+  "cauz": {
+    "definition": "Canal por donde corre el agua. Se usa en Murcia.",
+    "synonyms": [
+      "canal"
+    ],
+    "example": {
+      "word": "cauz",
+      "text": "El agua corría por el cauz."
+    },
+    "exampleSynonym": {
+      "word": "canal",
+      "text": "El agua corría por el canal."
+    }
+  },
+  "cavero": {
+    "definition": "Trabajador del campo que abre zanjas para sacar agua de la tierra. Se usa en Álava.",
+    "synonyms": [
+      "trabajador agrícola"
+    ],
+    "example": {
+      "word": "cavero",
+      "text": "El cavero abrió una zanja."
+    },
+    "exampleSynonym": {
+      "word": "trabajador agrícola",
+      "text": "El trabajador agrícola abrió una zanja."
+    }
+  },
+  "cavilar": {
+    "definition": "Pensar mucho y con cuidado en algo. A veces se hace con preocupación.",
+    "synonyms": [
+      "reflexionar"
+    ],
+    "example": {
+      "word": "cavilar",
+      "text": "Se quedó a cavilar sobre el problema."
+    },
+    "exampleSynonym": {
+      "word": "reflexionar",
+      "text": "Se quedó a reflexionar sobre el problema."
+    }
+  },
+  "cayada": {
+    "definition": "Bastón con la parte superior curvada. Lo usan sobre todo los pastores.",
+    "synonyms": [
+      "bastón de pastor"
+    ],
+    "example": {
+      "word": "cayada",
+      "text": "Llevaba una cayada."
+    },
+    "exampleSynonym": {
+      "word": "bastón de pastor",
+      "text": "Llevaba un bastón de pastor."
+    }
+  },
+  "cayado": {
+    "definition": "Bastón curvo usado por pastores. También es el báculo de un obispo. En anatomía, es el arco inicial de la aorta.",
+    "synonyms": [
+      "bastón de pastor"
+    ],
+    "example": {
+      "word": "cayado",
+      "text": "El pastor llevaba un cayado."
+    },
+    "exampleSynonym": {
+      "word": "bastón de pastor",
+      "text": "El pastor llevaba un bastón de pastor."
+    }
+  },
+  "caz": {
+    "definition": "Canal que lleva agua a un lugar donde se aprovecha.",
+    "synonyms": [
+      "canal de agua"
+    ],
+    "example": {
+      "word": "caz",
+      "text": "Limpió el caz del molino."
+    },
+    "exampleSynonym": {
+      "word": "canal de agua",
+      "text": "Limpió el canal de agua del molino."
+    }
+  },
+  "cazadero": {
+    "definition": "Lugar donde se caza o que sirve para cazar. También describe algo que puede cazarse.",
+    "synonyms": [
+      "lugar de caza"
+    ],
+    "example": {
+      "word": "cazadero",
+      "text": "Conocía aquel cazadero."
+    },
+    "exampleSynonym": {
+      "word": "lugar de caza",
+      "text": "Conocía aquel lugar de caza."
+    }
+  },
+  "cazadotes": {
+    "definition": "Hombre que busca casarse con una mujer rica por interés económico.",
+    "synonyms": [
+      "interesado"
+    ],
+    "example": {
+      "word": "cazadotes",
+      "text": "Lo llamó cazadotes."
+    },
+    "exampleSynonym": {
+      "word": "interesado",
+      "text": "Lo llamó interesado."
+    }
+  },
+  "cazcalear": {
+    "definition": "Ir de un lado a otro fingiendo hacer algo útil.",
+    "synonyms": [
+      "andar de un lado a otro"
+    ],
+    "example": {
+      "word": "cazcalear",
+      "text": "Lo vieron cazcalear por el patio."
+    },
+    "exampleSynonym": {
+      "word": "andar de un lado a otro",
+      "text": "Lo vieron andar de un lado a otro por el patio."
+    }
+  },
+  "cazcarria": {
+    "definition": "Pegote de barro seco o suciedad pegada. También se escribe cascarria.",
+    "synonyms": [
+      "pegote de barro"
+    ],
+    "example": {
+      "word": "cazcarria",
+      "text": "Quitó una cazcarria del zapato."
+    },
+    "exampleSynonym": {
+      "word": "pegote de barro",
+      "text": "Quitó un pegote de barro del zapato."
+    }
+  },
+  "cazolada": {
+    "definition": "Cantidad de comida que cabe en una cazuela.",
+    "synonyms": [
+      "cazuela llena"
+    ],
+    "example": {
+      "word": "cazolada",
+      "text": "Preparó una cazolada de sopa."
+    },
+    "exampleSynonym": {
+      "word": "cazuela llena",
+      "text": "Preparó una cazuela llena de sopa."
+    }
+  },
+  "cazoletear": {
+    "definition": "Meterse sin necesidad en asuntos ajenos.",
+    "synonyms": [
+      "entrometerse"
+    ],
+    "example": {
+      "word": "cazoletear",
+      "text": "Dejó de cazoletear en sus asuntos."
+    },
+    "exampleSynonym": {
+      "word": "entrometerse",
+      "text": "Dejó de entrometerse en sus asuntos."
+    }
+  },
+  "cazurrear": {
+    "definition": "Comportarse con torpeza o malicia, como un cazurro.",
+    "synonyms": [
+      "comportarse con torpeza"
+    ],
+    "example": {
+      "word": "cazurrear",
+      "text": "No quiso cazurrear en la reunión."
+    },
+    "exampleSynonym": {
+      "word": "comportarse con torpeza",
+      "text": "No quiso comportarse con torpeza en la reunión."
+    }
+  },
+  "ceba": {
+    "definition": "Alimento abundante para engordar al ganado. También es el aporte de combustible a un horno.",
+    "synonyms": [
+      "alimento para engordar"
+    ],
+    "example": {
+      "word": "ceba",
+      "text": "Prepararon la ceba del ganado."
+    },
+    "exampleSynonym": {
+      "word": "alimento para engordar",
+      "text": "Prepararon el alimento para engordar al ganado."
+    }
+  },
+  "cebu": {
+    "definition": "Ganado vacuno con una joroba de grasa sobre el lomo. Es común en India y África.",
+    "synonyms": [
+      "ganado de joroba"
+    ],
+    "example": {
+      "word": "cebú",
+      "text": "Vieron un cebú en la granja."
+    },
+    "exampleSynonym": {
+      "word": "ganado de joroba",
+      "text": "Vieron ganado de joroba en la granja."
+    }
+  },
+  "ceca": {
+    "definition": "Lugar donde se fabrican monedas. Ir de ceca en meca es ir de un sitio a otro.",
+    "synonyms": [
+      "casa de moneda"
+    ],
+    "example": {
+      "word": "ceca",
+      "text": "Visitó la ceca."
+    },
+    "exampleSynonym": {
+      "word": "casa de moneda",
+      "text": "Visitó la casa de moneda."
+    }
+  },
+  "cecal": {
+    "definition": "Relacionado con el ciego, una parte del intestino grueso.",
+    "synonyms": [
+      "del ciego"
+    ],
+    "example": {
+      "word": "cecal",
+      "text": "El informe menciona la zona cecal."
+    },
+    "exampleSynonym": {
+      "word": "del ciego",
+      "text": "El informe menciona la zona del ciego."
+    }
+  },
+  "ceceo": {
+    "definition": "Pronunciación de la s con la lengua entre los dientes.",
+    "synonyms": [
+      "pronunciación de la s entre dientes"
+    ],
+    "example": {
+      "word": "ceceo",
+      "text": "Estudió el ceceo de la región."
+    },
+    "exampleSynonym": {
+      "word": "pronunciación de la s entre dientes",
+      "text": "Estudió la pronunciación de la s entre dientes en la región."
+    }
+  },
+  "cecografo": {
+    "definition": "Aparato que ayuda a escribir a las personas ciegas.",
+    "synonyms": [
+      "aparato de escritura"
+    ],
+    "example": {
+      "word": "cecógrafo",
+      "text": "El museo muestra un cecógrafo."
+    },
+    "exampleSynonym": {
+      "word": "aparato de escritura",
+      "text": "El museo muestra un aparato de escritura."
+    }
+  },
+  "cedazo": {
+    "definition": "Aro con una tela o malla que separa partículas finas de gruesas. También es una red de pesca.",
+    "synonyms": [
+      "tamiz"
+    ],
+    "example": {
+      "word": "cedazo",
+      "text": "Pasó la harina por el cedazo."
+    },
+    "exampleSynonym": {
+      "word": "tamiz",
+      "text": "Pasó la harina por el tamiz."
+    }
+  },
+  "cedilla": {
+    "definition": "Letra c con una marca debajo: ç. También se llama así a la marca sola.",
+    "synonyms": [
+      "c con cedilla"
+    ],
+    "example": {
+      "word": "cedilla",
+      "text": "El texto antiguo usa la cedilla."
+    },
+    "exampleSynonym": {
+      "word": "c con cedilla",
+      "text": "El texto antiguo usa la c con cedilla."
+    }
+  },
+  "cedreleon": {
+    "definition": "Aceite o resina de cedro que usaban los antiguos.",
+    "synonyms": [
+      "aceite de cedro"
+    ],
+    "example": {
+      "word": "cedreleón",
+      "text": "El texto menciona el cedreleón."
+    },
+    "exampleSynonym": {
+      "word": "aceite de cedro",
+      "text": "El texto menciona el aceite de cedro."
+    }
+  },
+  "cedreno": {
+    "definition": "Parte líquida de la esencia de cedro.",
+    "synonyms": [
+      "parte líquida de la esencia de cedro"
+    ],
+    "example": {
+      "word": "cedreno",
+      "text": "La muestra contiene cedreno."
+    },
+    "exampleSynonym": {
+      "word": "parte líquida de la esencia de cedro",
+      "text": "La muestra contiene parte líquida de la esencia de cedro."
+    }
+  },
+  "cedria": {
+    "definition": "Resina que sale del cedro.",
+    "synonyms": [
+      "resina de cedro"
+    ],
+    "example": {
+      "word": "cedria",
+      "text": "Recogieron cedria del árbol."
+    },
+    "exampleSynonym": {
+      "word": "resina de cedro",
+      "text": "Recogieron resina de cedro del árbol."
+    }
+  },
+  "cedrino": {
+    "definition": "Relacionado con el cedro.",
+    "synonyms": [
+      "de cedro"
+    ],
+    "example": {
+      "word": "cedrino",
+      "text": "El texto describe un aroma cedrino."
+    },
+    "exampleSynonym": {
+      "word": "de cedro",
+      "text": "El texto describe un aroma de cedro."
+    }
+  },
+  "cedrito": {
+    "definition": "Bebida de vino dulce y resina de cedro.",
+    "synonyms": [
+      "bebida de vino dulce"
+    ],
+    "example": {
+      "word": "cedrito",
+      "text": "El texto menciona el cedrito."
+    },
+    "exampleSynonym": {
+      "word": "bebida de vino dulce",
+      "text": "El texto menciona la bebida de vino dulce."
+    }
+  },
+  "cedroleo": {
+    "definition": "Aceite que se extrae del cedro.",
+    "synonyms": [
+      "aceite de cedro"
+    ],
+    "example": {
+      "word": "cedróleo",
+      "text": "El texto menciona el cedróleo."
+    },
+    "exampleSynonym": {
+      "word": "aceite de cedro",
+      "text": "El texto menciona el aceite de cedro."
+    }
+  },
+  "cedula": {
+    "definition": "Papel escrito o preparado para escribir. También es un documento oficial que acredita o comunica algo.",
+    "synonyms": [
+      "documento oficial"
+    ],
+    "example": {
+      "word": "cédula",
+      "text": "Recibió una cédula oficial."
+    },
+    "exampleSynonym": {
+      "word": "documento oficial",
+      "text": "Recibió un documento oficial."
+    }
+  },
+  "cedulon": {
+    "definition": "Anuncio que se pega en un lugar público. También puede ser un escrito anónimo.",
+    "synonyms": [
+      "anuncio público"
+    ],
+    "example": {
+      "word": "cedulón",
+      "text": "Leyó el cedulón de la plaza."
+    },
+    "exampleSynonym": {
+      "word": "anuncio público",
+      "text": "Leyó el anuncio público de la plaza."
+    }
+  },
+  "cefalotorax": {
+    "definition": "Parte del cuerpo de algunos animales. Une la cabeza y el tórax.",
+    "synonyms": [
+      "cabeza y el tórax"
+    ],
+    "example": {
+      "word": "cefalotórax",
+      "text": "Señaló el cefalotórax del cangrejo."
+    },
+    "exampleSynonym": {
+      "word": "cabeza y el tórax",
+      "text": "Señaló la cabeza y el tórax del cangrejo."
+    }
+  },
+  "cefear": {
+    "definition": "Escarbar la tierra con el hocico. Se usa en Salamanca.",
+    "synonyms": [
+      "hozar"
+    ],
+    "example": {
+      "word": "cefear",
+      "text": "El cerdo empezó a cefear."
+    },
+    "exampleSynonym": {
+      "word": "hozar",
+      "text": "El cerdo empezó a hozar."
+    }
+  },
+  "cefiro": {
+    "definition": "Viento del oeste. En poesía también es un viento suave. Nombra además una tela fina de algodón.",
+    "synonyms": [
+      "viento suave"
+    ],
+    "example": {
+      "word": "céfiro",
+      "text": "Soplaba un céfiro en la tarde."
+    },
+    "exampleSynonym": {
+      "word": "viento suave",
+      "text": "Soplaba un viento suave en la tarde."
+    }
+  },
+  "cefo": {
+    "definition": "Mono africano conocido como mono bigotudo.",
+    "synonyms": [
+      "mono bigotudo"
+    ],
+    "example": {
+      "word": "cefo",
+      "text": "El dibujo muestra un cefo."
+    },
+    "exampleSynonym": {
+      "word": "mono bigotudo",
+      "text": "El dibujo muestra un mono bigotudo."
+    }
+  },
+  "cegador": {
+    "definition": "Que deslumbra o impide ver por su intensidad. Antes también nombraba a quien adulaba.",
+    "synonyms": [
+      "deslumbrante"
+    ],
+    "example": {
+      "word": "cegador",
+      "text": "Había una luz cegadora."
+    },
+    "exampleSynonym": {
+      "word": "deslumbrante",
+      "text": "Había una luz deslumbrante."
+    }
+  },
+  "cegajear": {
+    "definition": "Ver poco o tener mala vista. Es una palabra antigua.",
+    "synonyms": [
+      "ver poco"
+    ],
+    "example": {
+      "word": "cegajear",
+      "text": "El texto antiguo usa cegajear."
+    },
+    "exampleSynonym": {
+      "word": "ver poco",
+      "text": "El texto antiguo habla de ver poco."
+    }
+  },
+  "cegajez": {
+    "definition": "Dolencia de los ojos. Es una palabra antigua.",
+    "synonyms": [
+      "dolencia ocular"
+    ],
+    "example": {
+      "word": "cegajez",
+      "text": "El texto menciona una cegajez."
+    },
+    "exampleSynonym": {
+      "word": "dolencia ocular",
+      "text": "El texto menciona una dolencia ocular."
+    }
+  },
+  "cegesimal": {
+    "definition": "Relacionado con el sistema de medidas basado en centímetros, gramos y segundos.",
+    "synonyms": [
+      "del sistema CGS"
+    ],
+    "example": {
+      "word": "cegesimal",
+      "text": "Estudió la unidad cegesimal."
+    },
+    "exampleSynonym": {
+      "word": "del sistema CGS",
+      "text": "Estudió la unidad del sistema CGS."
+    }
+  },
+  "ceguedad": {
+    "definition": "Falta de vista. También es no ver con claridad lo que ocurre.",
+    "synonyms": [
+      "ceguera"
+    ],
+    "example": {
+      "word": "ceguedad",
+      "text": "Habló de su ceguedad ante el problema."
+    },
+    "exampleSynonym": {
+      "word": "ceguera",
+      "text": "Habló de su ceguera ante el problema."
+    }
+  },
+  "ceiba": {
+    "definition": "Árbol americano de tronco grueso y semillas con fibra parecida al algodón. También nombra un alga en forma de cinta.",
+    "synonyms": [
+      "árbol de ceiba"
+    ],
+    "example": {
+      "word": "ceiba",
+      "text": "Crecía una ceiba en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "árbol de ceiba",
+      "text": "Crecía un árbol de ceiba en la plaza."
+    }
+  },
+  "ceibal": {
+    "definition": "Lugar donde crecen ceibas.",
+    "synonyms": [
+      "lugar de ceibas"
+    ],
+    "example": {
+      "word": "ceibal",
+      "text": "Atravesaron el ceibal."
+    },
+    "exampleSynonym": {
+      "word": "lugar de ceibas",
+      "text": "Atravesaron el lugar de ceibas."
+    }
+  },
+  "cejo": {
+    "definition": "Niebla que se levanta sobre el agua tras salir el sol. En Murcia también es un corte profundo de montaña.",
+    "synonyms": [
+      "niebla"
+    ],
+    "example": {
+      "word": "cejo",
+      "text": "El cejo cubría el río."
+    },
+    "exampleSynonym": {
+      "word": "niebla",
+      "text": "La niebla cubría el río."
+    }
+  },
+  "celar": {
+    "definition": "Vigilar que alguien cumpla una obligación. También es observar a alguien por desconfianza.",
+    "synonyms": [
+      "vigilar"
+    ],
+    "example": {
+      "word": "celar",
+      "text": "Le tocaba celar el cumplimiento de la norma."
+    },
+    "exampleSynonym": {
+      "word": "vigilar",
+      "text": "Le tocaba vigilar el cumplimiento de la norma."
+    }
+  },
+  "celeberrimo": {
+    "definition": "Muy famoso o muy conocido.",
+    "synonyms": [
+      "famosísimo"
+    ],
+    "example": {
+      "word": "celebérrimo",
+      "text": "Era un escritor celebérrimo."
+    },
+    "exampleSynonym": {
+      "word": "famosísimo",
+      "text": "Era un escritor famosísimo."
+    }
+  },
+  "celebrero": {
+    "definition": "Sacerdote que asistía a los entierros. Es una palabra antigua.",
+    "synonyms": [
+      "sacerdote"
+    ],
+    "example": {
+      "word": "celebrero",
+      "text": "El texto menciona al celebrero."
+    },
+    "exampleSynonym": {
+      "word": "sacerdote",
+      "text": "El texto menciona al sacerdote."
+    }
+  },
+  "celemin": {
+    "definition": "Antigua medida de granos. También medía superficies de tierra. Su valor variaba según el lugar.",
+    "synonyms": [
+      "medida antigua"
+    ],
+    "example": {
+      "word": "celemín",
+      "text": "Pagó un celemín de trigo."
+    },
+    "exampleSynonym": {
+      "word": "medida antigua",
+      "text": "Pagó una medida antigua de trigo."
+    }
+  },
+  "celeridad": {
+    "definition": "Rapidez al hacer algo.",
+    "synonyms": [
+      "rapidez"
+    ],
+    "example": {
+      "word": "celeridad",
+      "text": "Respondió con celeridad."
+    },
+    "exampleSynonym": {
+      "word": "rapidez",
+      "text": "Respondió con rapidez."
+    }
+  },
+  "celesta": {
+    "definition": "Instrumento de teclado que suena al golpear láminas de acero.",
+    "synonyms": [
+      "instrumento de teclado"
+    ],
+    "example": {
+      "word": "celesta",
+      "text": "Tocó la celesta en la orquesta."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de teclado",
+      "text": "Tocó el instrumento de teclado en la orquesta."
+    }
+  },
+  "celestina": {
+    "definition": "Mujer que ayuda a iniciar una relación amorosa entre otras dos personas.",
+    "synonyms": [
+      "mediadora amorosa"
+    ],
+    "example": {
+      "word": "celestina",
+      "text": "El relato presenta a una celestina."
+    },
+    "exampleSynonym": {
+      "word": "mediadora amorosa",
+      "text": "El relato presenta a una mediadora amorosa."
+    }
+  },
+  "celestineo": {
+    "definition": "Ayuda para iniciar una relación amorosa entre otras personas.",
+    "synonyms": [
+      "mediación amorosa"
+    ],
+    "example": {
+      "word": "celestineo",
+      "text": "El relato describe un celestineo."
+    },
+    "exampleSynonym": {
+      "word": "mediación amorosa",
+      "text": "El relato describe una mediación amorosa."
+    }
+  },
+  "cello": {
+    "definition": "Aro que mantiene juntas las tablas de un tonel.",
+    "synonyms": [
+      "aro del tonel"
+    ],
+    "example": {
+      "word": "cello",
+      "text": "Cambió el cello del tonel."
+    },
+    "exampleSynonym": {
+      "word": "aro del tonel",
+      "text": "Cambió el aro del tonel."
+    }
+  },
+  "celofan": {
+    "definition": "Lámina transparente y flexible de celulosa. Se usa para envolver objetos.",
+    "synonyms": [
+      "lámina de celulosa"
+    ],
+    "example": {
+      "word": "celofán",
+      "text": "Envolvió el regalo en celofán."
+    },
+    "exampleSynonym": {
+      "word": "lámina de celulosa",
+      "text": "Envolvió el regalo en una lámina de celulosa."
+    }
+  },
+  "celosia": {
+    "definition": "Enrejado que permite mirar desde dentro sin ser visto. También puede significar celos intensos.",
+    "synonyms": [
+      "enrejado de ventana"
+    ],
+    "example": {
+      "word": "celosía",
+      "text": "Miró por la celosía."
+    },
+    "exampleSynonym": {
+      "word": "enrejado de ventana",
+      "text": "Miró por el enrejado de ventana."
+    }
+  },
+  "celotipia": {
+    "definition": "Celos muy intensos. Pueden afectar a la salud o a la vida diaria.",
+    "synonyms": [
+      "celos intensos"
+    ],
+    "example": {
+      "word": "celotipia",
+      "text": "El texto habla de la celotipia."
+    },
+    "exampleSynonym": {
+      "word": "celos intensos",
+      "text": "El texto habla de los celos intensos."
+    }
+  },
+  "celuloide": {
+    "definition": "Material plástico de celulosa usado en fotografía y cine. También nombra las películas o el mundo del cine.",
+    "synonyms": [
+      "material plástico"
+    ],
+    "example": {
+      "word": "celuloide",
+      "text": "La película era de celuloide."
+    },
+    "exampleSynonym": {
+      "word": "material plástico",
+      "text": "La película era de material plástico."
+    }
+  },
+  "cenaculo": {
+    "definition": "Sala donde, según la tradición, Jesús celebró la última cena. También es un grupo de escritores o artistas.",
+    "synonyms": [
+      "sala de la última cena"
+    ],
+    "example": {
+      "word": "cenáculo",
+      "text": "Visitaron el cenáculo."
+    },
+    "exampleSynonym": {
+      "word": "sala de la última cena",
+      "text": "Visitaron la sala de la última cena."
+    }
+  },
+  "cenaga": {
+    "definition": "Terreno lleno de barro. Se usa en Burgos.",
+    "synonyms": [
+      "lodazal"
+    ],
+    "example": {
+      "word": "cenaga",
+      "text": "Cruzaron la cenaga."
+    },
+    "exampleSynonym": {
+      "word": "lodazal",
+      "text": "Cruzaron el lodazal."
+    }
+  },
+  "cenagal": {
+    "definition": "Lugar lleno de barro. También es un asunto difícil del que cuesta salir.",
+    "synonyms": [
+      "lodazal"
+    ],
+    "example": {
+      "word": "cenagal",
+      "text": "El camino era un cenagal."
+    },
+    "exampleSynonym": {
+      "word": "lodazal",
+      "text": "El camino era un lodazal."
+    }
+  },
+  "cenagar": {
+    "definition": "Llenar de barro algo. Es un uso antiguo.",
+    "synonyms": [
+      "enlodar"
+    ],
+    "example": {
+      "word": "cenagar",
+      "text": "El texto usa cenagar."
+    },
+    "exampleSynonym": {
+      "word": "enlodar",
+      "text": "El texto usa enlodar."
+    }
+  },
+  "cenagoso": {
+    "definition": "Lleno de barro espeso.",
+    "synonyms": [
+      "fangoso"
+    ],
+    "example": {
+      "word": "cenagoso",
+      "text": "El camino estaba cenagoso."
+    },
+    "exampleSynonym": {
+      "word": "fangoso",
+      "text": "El camino estaba fangoso."
+    }
+  },
+  "cencellada": {
+    "definition": "Humedad que se condensa por la noche. También es escarcha. Se usa en Salamanca.",
+    "synonyms": [
+      "escarcha"
+    ],
+    "example": {
+      "word": "cencellada",
+      "text": "La cencellada cubrió las hojas."
+    },
+    "exampleSynonym": {
+      "word": "escarcha",
+      "text": "La escarcha cubrió las hojas."
+    }
+  },
+  "cencerro": {
+    "definition": "Campana de metal que se ata al cuello del ganado.",
+    "synonyms": [
+      "campana de ganado"
+    ],
+    "example": {
+      "word": "cencerro",
+      "text": "Sonó el cencerro de la vaca."
+    },
+    "exampleSynonym": {
+      "word": "campana de ganado",
+      "text": "Sonó la campana de ganado de la vaca."
+    }
+  },
+  "cenero": {
+    "definition": "Terreno donde no ha pastado el ganado. Se usa en Aragón.",
+    "synonyms": [
+      "campo sin pastar"
+    ],
+    "example": {
+      "word": "cenero",
+      "text": "El ganado llegó al cenero."
+    },
+    "exampleSynonym": {
+      "word": "campo sin pastar",
+      "text": "El ganado llegó al campo sin pastar."
+    }
+  },
+  "ceni": {
+    "definition": "Latón o azófar muy fino.",
+    "synonyms": [
+      "latón fino"
+    ],
+    "example": {
+      "word": "cení",
+      "text": "El texto menciona el cení."
+    },
+    "exampleSynonym": {
+      "word": "latón fino",
+      "text": "El texto menciona el latón fino."
+    }
+  },
+  "cenicilla": {
+    "definition": "Enfermedad de las plantas causada por hongos. Forma un polvo blanco sobre las hojas.",
+    "synonyms": [
+      "oídio"
+    ],
+    "example": {
+      "word": "cenicilla",
+      "text": "La planta tiene cenicilla."
+    },
+    "exampleSynonym": {
+      "word": "oídio",
+      "text": "La planta tiene oídio."
+    }
+  },
+  "cenital": {
+    "definition": "Relacionado con el cenit, el punto del cielo justo sobre la cabeza.",
+    "synonyms": [
+      "desde arriba"
+    ],
+    "example": {
+      "word": "cenital",
+      "text": "La foto tiene luz cenital."
+    },
+    "exampleSynonym": {
+      "word": "desde arriba",
+      "text": "La foto tiene luz desde arriba."
+    }
+  },
+  "cenizo": {
+    "definition": "De color gris como la ceniza. También nombra plantas, hongos o a quien trae mala suerte.",
+    "synonyms": [
+      "gris ceniza"
+    ],
+    "example": {
+      "word": "cenizo",
+      "text": "Tenía un tono cenizo."
+    },
+    "exampleSynonym": {
+      "word": "gris ceniza",
+      "text": "Tenía un tono gris ceniza."
+    }
+  },
+  "cenobial": {
+    "definition": "Relacionado con una comunidad de religiosos que viven juntos.",
+    "synonyms": [
+      "de un monasterio"
+    ],
+    "example": {
+      "word": "cenobial",
+      "text": "Estudió la vida cenobial."
+    },
+    "exampleSynonym": {
+      "word": "de un monasterio",
+      "text": "Estudió la vida de un monasterio."
+    }
+  },
+  "cenobitico": {
+    "definition": "Relacionado con los religiosos que viven en comunidad.",
+    "synonyms": [
+      "de los religiosos en comunidad"
+    ],
+    "example": {
+      "word": "cenobítica",
+      "text": "Estudió la vida cenobítica."
+    },
+    "exampleSynonym": {
+      "word": "de los religiosos en comunidad",
+      "text": "Estudió la vida de los religiosos en comunidad."
+    }
+  },
+  "cenotafio": {
+    "definition": "Monumento que recuerda a alguien cuyos restos no están allí.",
+    "synonyms": [
+      "monumento conmemorativo"
+    ],
+    "example": {
+      "word": "cenotafio",
+      "text": "El museo muestra un cenotafio."
+    },
+    "exampleSynonym": {
+      "word": "monumento conmemorativo",
+      "text": "El museo muestra un monumento conmemorativo."
+    }
+  },
+  "cenozoico": {
+    "definition": "Era de la historia de la Tierra. Empezó hace unos 66 millones de años. Continúa hoy.",
+    "synonyms": [
+      "era geológica actual"
+    ],
+    "example": {
+      "word": "Cenozoico",
+      "text": "Estudió el Cenozoico."
+    },
+    "exampleSynonym": {
+      "word": "era geológica actual",
+      "text": "Estudió la era geológica actual."
+    }
+  },
+  "censar": {
+    "definition": "Anotar personas o cosas en un censo. También es contarlas para elaborar ese registro.",
+    "synonyms": [
+      "hacer un censo"
+    ],
+    "example": {
+      "word": "censar",
+      "text": "Van a censar a los vecinos."
+    },
+    "exampleSynonym": {
+      "word": "hacer un censo",
+      "text": "Van a hacer un censo de los vecinos."
+    }
+  },
+  "censual": {
+    "definition": "Relacionado con un censo.",
+    "synonyms": [
+      "del censo"
+    ],
+    "example": {
+      "word": "censual",
+      "text": "Revisó el registro censual."
+    },
+    "exampleSynonym": {
+      "word": "del censo",
+      "text": "Revisó el registro del censo."
+    }
+  },
+  "censurable": {
+    "definition": "Que merece una crítica o una censura.",
+    "synonyms": [
+      "criticable"
+    ],
+    "example": {
+      "word": "censurable",
+      "text": "Consideró censurable su conducta."
+    },
+    "exampleSynonym": {
+      "word": "criticable",
+      "text": "Consideró criticable su conducta."
+    }
+  },
+  "cent": {
+    "definition": "Moneda de poco valor usada en algunos países. Vale una centésima de la unidad monetaria.",
+    "synonyms": [
+      "centésima parte"
+    ],
+    "example": {
+      "word": "cent",
+      "text": "Pagó un cent."
+    },
+    "exampleSynonym": {
+      "word": "centésima parte",
+      "text": "Pagó una centésima parte de la unidad monetaria."
+    }
+  },
+  "centellar": {
+    "definition": "Emitir destellos de luz.",
+    "synonyms": [
+      "centellear"
+    ],
+    "example": {
+      "word": "centellar",
+      "text": "Las luces empezaron a centellar."
+    },
+    "exampleSynonym": {
+      "word": "centellear",
+      "text": "Las luces empezaron a centellear."
+    }
+  },
+  "centen": {
+    "definition": "Antigua moneda española de oro. Según la época valía cien escudos o cien reales.",
+    "synonyms": [
+      "moneda de oro"
+    ],
+    "example": {
+      "word": "centén",
+      "text": "El museo guarda un centén."
+    },
+    "exampleSynonym": {
+      "word": "moneda de oro",
+      "text": "El museo guarda una moneda de oro."
+    }
+  },
+  "centigramo": {
+    "definition": "Unidad de masa que equivale a una centésima de gramo. Su símbolo es cg.",
+    "synonyms": [
+      "centésima de gramo"
+    ],
+    "example": {
+      "word": "centigramo",
+      "text": "La medida era un centigramo."
+    },
+    "exampleSynonym": {
+      "word": "centésima de gramo",
+      "text": "La medida era una centésima de gramo."
+    }
+  },
+  "centilitro": {
+    "definition": "Medida de volumen igual a una centésima de litro. Su símbolo es cl.",
+    "synonyms": [
+      "centésima de litro"
+    ],
+    "example": {
+      "word": "centilitro",
+      "text": "Añadió un centilitro de agua."
+    },
+    "exampleSynonym": {
+      "word": "centésima de litro",
+      "text": "Añadió una centésima de litro de agua."
+    }
+  },
+  "centolla": {
+    "definition": "Cangrejo marino grande de caparazón redondo y patas largas. En España se llama así a la hembra.",
+    "synonyms": [
+      "cangrejo marino"
+    ],
+    "example": {
+      "word": "centolla",
+      "text": "Compró una centolla."
+    },
+    "exampleSynonym": {
+      "word": "cangrejo marino",
+      "text": "Compró un cangrejo marino."
+    }
+  }
+}
