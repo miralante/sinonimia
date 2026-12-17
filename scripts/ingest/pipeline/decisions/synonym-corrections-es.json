@@ -255011,10 +255011,7 @@
   },
   {
     "entry": "basaride",
-    "remove": [
-      "cacomiztle",
-      "cacomixtle"
-    ],
+    "remove": [],
     "set": {}
   },
   {
