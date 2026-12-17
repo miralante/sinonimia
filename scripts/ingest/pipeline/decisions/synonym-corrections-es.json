@@ -3453,9 +3453,7 @@
   },
   {
     "entry": "atornillador",
-    "remove": [
-      "desarmador"
-    ],
+    "remove": [],
     "set": {}
   },
   {
@@ -3674,9 +3672,7 @@
   },
   {
     "entry": "autoestop",
-    "remove": [
-      "aventón (Am.)"
-    ]
+    "remove": []
   },
   {
     "entry": "autoinmune",
@@ -258781,9 +258777,7 @@
   },
   {
     "entry": "aulagar",
-    "remove": [
-      "aliagar"
-    ]
+    "remove": []
   },
   {
     "entry": "alicate",
