@@ -2475,9 +2475,7 @@
   },
   {
     "entry": "apelotonar",
-    "remove": [
-      "achoclonar"
-    ],
+    "remove": [],
     "set": {}
   },
   {
@@ -255013,17 +255011,12 @@
   },
   {
     "entry": "apercollar",
-    "remove": [
-      "apergollar"
-    ],
+    "remove": [],
     "set": {}
   },
   {
     "entry": "aplanadora",
-    "remove": [
-      "cilindradora",
-      "planadora"
-    ],
+    "remove": [],
     "set": {}
   },
   {
