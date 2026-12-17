@@ -8280,9 +8280,7 @@
   },
   {
     "entry": "constipado",
-    "remove": [
-      "resfrío"
-    ]
+    "remove": []
   },
   {
     "entry": "constitucion-empresa",
@@ -255569,9 +255567,7 @@
   },
   {
     "entry": "corretear",
-    "remove": [
-      "perseguir"
-    ],
+    "remove": [],
     "set": {
       "definition": "Correr en varias direcciones por juego. También, andar de calle en calle o de casa en casa.",
       "synonyms": [
