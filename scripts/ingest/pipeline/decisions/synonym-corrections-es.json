@@ -7625,10 +7625,7 @@
   },
   {
     "entry": "coleto",
-    "remove": [
-      "saco de arpillera (Venezuela)",
-      "paño de fregar (Venezuela)"
-    ],
+    "remove": [],
     "set": {
       "definition": "Ropa de cuero que cubría la parte superior del cuerpo. Se usaba hace siglos.",
       "synonyms": [
@@ -7674,9 +7671,7 @@
   },
   {
     "entry": "collera",
-    "remove": [
-      "gemelos de camisa"
-    ],
+    "remove": [],
     "set": {
       "definition": "Collar acolchado para caballos o bueyes; también, adorno festivo de caballo. Además, cadena de presos o pareja de animales en Andalucía.",
       "synonyms": [
@@ -7773,9 +7768,7 @@
   },
   {
     "entry": "columpiar",
-    "remove": [
-      "hamacar (regional)"
-    ]
+    "remove": []
   },
   {
     "entry": "comadrear",
