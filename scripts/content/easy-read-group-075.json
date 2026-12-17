@@ -1,0 +1,1402 @@
+{
+  "cartera-de-inversion": {
+    "definition": "Conjunto de inversiones de una persona o empresa.",
+    "synonyms": [
+      "conjunto de inversiones"
+    ],
+    "example": {
+      "word": "cartera de inversión",
+      "text": "Revisó su cartera de inversión."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de inversiones",
+      "text": "Revisó su conjunto de inversiones."
+    }
+  },
+  "inflacion": {
+    "definition": "Subida general de precios. El dinero permite comprar menos.",
+    "synonyms": [
+      "subida general de precios"
+    ],
+    "example": {
+      "word": "inflación",
+      "text": "La inflación redujo su poder de compra."
+    },
+    "exampleSynonym": {
+      "word": "subida general de precios",
+      "text": "La subida general de precios redujo su poder de compra."
+    }
+  },
+  "memorando": {
+    "definition": "Nota breve que circula dentro de una organización.",
+    "synonyms": [
+      "nota interna"
+    ],
+    "example": {
+      "word": "memorando",
+      "text": "Envió un memorando al equipo."
+    },
+    "exampleSynonym": {
+      "word": "nota interna",
+      "text": "Envió una nota interna al equipo."
+    }
+  },
+  "circular": {
+    "definition": "Aviso escrito para informar a varias personas. También significa que tiene forma de círculo.",
+    "synonyms": [
+      "comunicado general"
+    ],
+    "example": {
+      "word": "circular",
+      "text": "La escuela envió una circular."
+    },
+    "exampleSynonym": {
+      "word": "comunicado general",
+      "text": "La escuela envió un comunicado general."
+    }
+  },
+  "directiva": {
+    "definition": "Instrucción que indica cómo actuar o qué objetivo seguir.",
+    "synonyms": [
+      "pauta"
+    ],
+    "example": {
+      "word": "directiva",
+      "text": "Siguieron la directiva del equipo."
+    },
+    "exampleSynonym": {
+      "word": "pauta",
+      "text": "Siguieron la pauta del equipo."
+    }
+  },
+  "tarjeta-de-fidelizacion": {
+    "definition": "Tarjeta que registra compras y permite recibir puntos o descuentos.",
+    "synonyms": [
+      "tarjeta de puntos"
+    ],
+    "example": {
+      "word": "tarjeta de fidelización",
+      "text": "Mostró su tarjeta de fidelización."
+    },
+    "exampleSynonym": {
+      "word": "tarjeta de puntos",
+      "text": "Mostró su tarjeta de puntos."
+    }
+  },
+  "fontaneria": {
+    "definition": "Sistema de tuberías que lleva y evacua agua en un edificio.",
+    "synonyms": [
+      "instalación de agua"
+    ],
+    "example": {
+      "word": "fontanería",
+      "text": "Revisaron la fontanería del edificio."
+    },
+    "exampleSynonym": {
+      "word": "instalación de agua",
+      "text": "Revisaron la instalación de agua del edificio."
+    }
+  },
+  "fuga-de-agua": {
+    "definition": "Escape accidental de agua de una instalación.",
+    "synonyms": [
+      "escape de agua"
+    ],
+    "example": {
+      "word": "fuga de agua",
+      "text": "Repararon la fuga de agua."
+    },
+    "exampleSynonym": {
+      "word": "escape de agua",
+      "text": "Repararon el escape de agua."
+    }
+  },
+  "aguas-residuales": {
+    "definition": "Agua que queda después de usos domésticos, industriales o agrícolas.",
+    "synonyms": [
+      "aguas usadas"
+    ],
+    "example": {
+      "word": "aguas residuales",
+      "text": "Trataron las aguas residuales."
+    },
+    "exampleSynonym": {
+      "word": "aguas usadas",
+      "text": "Trataron las aguas usadas."
+    }
+  },
+  "hepatitis": {
+    "definition": "Inflamación del hígado.",
+    "synonyms": [
+      "inflamación del hígado"
+    ],
+    "example": {
+      "word": "hepatitis",
+      "text": "Le diagnosticaron hepatitis."
+    },
+    "exampleSynonym": {
+      "word": "inflamación del hígado",
+      "text": "Le diagnosticaron una inflamación del hígado."
+    }
+  },
+  "meningitis": {
+    "definition": "Inflamación de las membranas que rodean el cerebro y la médula espinal.",
+    "synonyms": [
+      "inflamación de las meninges"
+    ],
+    "example": {
+      "word": "meningitis",
+      "text": "Le diagnosticaron meningitis."
+    },
+    "exampleSynonym": {
+      "word": "inflamación de las meninges",
+      "text": "Le diagnosticaron una inflamación de las meninges."
+    }
+  },
+  "psicosis": {
+    "definition": "Estado en que se altera la percepción de la realidad.",
+    "synonyms": [
+      "alteración del contacto con la realidad"
+    ],
+    "example": {
+      "word": "psicosis",
+      "text": "El médico evaluó la psicosis."
+    },
+    "exampleSynonym": {
+      "word": "alteración del contacto con la realidad",
+      "text": "El médico evaluó la alteración del contacto con la realidad."
+    }
+  },
+  "esclerosis": {
+    "definition": "Endurecimiento anormal de un tejido u órgano.",
+    "synonyms": [
+      "endurecimiento anormal"
+    ],
+    "example": {
+      "word": "esclerosis",
+      "text": "Detectaron esclerosis en el tejido."
+    },
+    "exampleSynonym": {
+      "word": "endurecimiento anormal",
+      "text": "Detectaron un endurecimiento anormal en el tejido."
+    }
+  },
+  "neurologia": {
+    "definition": "Rama de la medicina que estudia las enfermedades del sistema nervioso.",
+    "synonyms": [
+      "medicina del sistema nervioso"
+    ],
+    "example": {
+      "word": "neurología",
+      "text": "Estudió neurología."
+    },
+    "exampleSynonym": {
+      "word": "medicina del sistema nervioso",
+      "text": "Estudió medicina del sistema nervioso."
+    }
+  },
+  "oncologia": {
+    "definition": "Rama de la medicina que estudia y trata el cáncer.",
+    "synonyms": [
+      "medicina del cáncer"
+    ],
+    "example": {
+      "word": "oncología",
+      "text": "Estudió oncología."
+    },
+    "exampleSynonym": {
+      "word": "medicina del cáncer",
+      "text": "Estudió medicina del cáncer."
+    }
+  },
+  "cardiologia": {
+    "definition": "Rama de la medicina que estudia y trata las enfermedades del corazón.",
+    "synonyms": [
+      "medicina del corazón"
+    ],
+    "example": {
+      "word": "cardiología",
+      "text": "Estudió cardiología."
+    },
+    "exampleSynonym": {
+      "word": "medicina del corazón",
+      "text": "Estudió medicina del corazón."
+    }
+  },
+  "radiologia": {
+    "definition": "Especialidad médica que usa imágenes para diagnosticar enfermedades y guiar tratamientos.",
+    "synonyms": [
+      "diagnóstico por imagen"
+    ],
+    "example": {
+      "word": "radiología",
+      "text": "Trabaja en radiología."
+    },
+    "exampleSynonym": {
+      "word": "diagnóstico por imagen",
+      "text": "Trabaja en diagnóstico por imagen."
+    }
+  },
+  "leucemia": {
+    "definition": "Cáncer de los tejidos que producen las células de la sangre.",
+    "synonyms": [
+      "cáncer de los tejidos sanguíneos"
+    ],
+    "example": {
+      "word": "leucemia",
+      "text": "Le diagnosticaron leucemia."
+    },
+    "exampleSynonym": {
+      "word": "cáncer de los tejidos sanguíneos",
+      "text": "Le diagnosticaron cáncer de los tejidos sanguíneos."
+    }
+  },
+  "poder-judicial": {
+    "definition": "Parte del Estado que administra justicia mediante los tribunales.",
+    "synonyms": [
+      "rama judicial"
+    ],
+    "example": {
+      "word": "poder judicial",
+      "text": "Estudió el poder judicial."
+    },
+    "exampleSynonym": {
+      "word": "rama judicial",
+      "text": "Estudió la rama judicial."
+    }
+  },
+  "filial": {
+    "definition": "Empresa controlada por otra que mantiene su propia identidad legal.",
+    "synonyms": [
+      "empresa subsidiaria"
+    ],
+    "example": {
+      "word": "filial",
+      "text": "Abrieron una filial."
+    },
+    "exampleSynonym": {
+      "word": "empresa subsidiaria",
+      "text": "Abrieron una empresa subsidiaria."
+    }
+  },
+  "declarar-como-testigo": {
+    "definition": "Comunicar ante una autoridad lo que se sabe sobre unos hechos.",
+    "synonyms": [
+      "testificar"
+    ],
+    "example": {
+      "word": "declarar como testigo",
+      "text": "Decidió declarar como testigo."
+    },
+    "exampleSynonym": {
+      "word": "testificar",
+      "text": "Decidió testificar."
+    }
+  },
+  "declaracion-extrajudicial": {
+    "definition": "Declaración hecha fuera de un proceso judicial.",
+    "synonyms": [
+      "declaración fuera del proceso judicial"
+    ],
+    "example": {
+      "word": "declaración extrajudicial",
+      "text": "Leyó la declaración extrajudicial."
+    },
+    "exampleSynonym": {
+      "word": "declaración fuera del proceso judicial",
+      "text": "Leyó la declaración fuera del proceso judicial."
+    }
+  },
+  "rendimiento": {
+    "definition": "Resultados que consigue una persona, equipo o actividad.",
+    "synonyms": [
+      "desempeño"
+    ],
+    "example": {
+      "word": "rendimiento",
+      "text": "Mejoró su rendimiento."
+    },
+    "exampleSynonym": {
+      "word": "desempeño",
+      "text": "Mejoró su desempeño."
+    }
+  },
+  "radiacion": {
+    "definition": "Energía que se propaga mediante ondas o partículas.",
+    "synonyms": [
+      "emisión de energía"
+    ],
+    "example": {
+      "word": "radiación",
+      "text": "Midieron la radiación."
+    },
+    "exampleSynonym": {
+      "word": "emisión de energía",
+      "text": "Midieron la emisión de energía."
+    }
+  },
+  "andamio": {
+    "definition": "Estructura provisional que permite trabajar en altura.",
+    "synonyms": [
+      "plataforma de trabajo elevada"
+    ],
+    "example": {
+      "word": "andamio",
+      "text": "Montaron el andamio."
+    },
+    "exampleSynonym": {
+      "word": "plataforma de trabajo elevada",
+      "text": "Montaron la plataforma de trabajo elevada."
+    }
+  },
+  "latencia": {
+    "definition": "Tiempo entre una acción y su respuesta.",
+    "synonyms": [
+      "demora"
+    ],
+    "example": {
+      "word": "latencia",
+      "text": "Midieron la latencia de la red."
+    },
+    "exampleSynonym": {
+      "word": "demora",
+      "text": "Midieron la demora de la red."
+    }
+  },
+  "alojamiento-web": {
+    "definition": "Servicio que guarda un sitio web y permite acceder a él.",
+    "synonyms": [
+      "hospedaje web"
+    ],
+    "example": {
+      "word": "alojamiento web",
+      "text": "Contrató alojamiento web."
+    },
+    "exampleSynonym": {
+      "word": "hospedaje web",
+      "text": "Contrató hospedaje web."
+    }
+  },
+  "residencia-de-estudiantes": {
+    "definition": "Edificio donde viven estudiantes durante sus estudios.",
+    "synonyms": [
+      "residencia estudiantil"
+    ],
+    "example": {
+      "word": "residencia de estudiantes",
+      "text": "Visitó la residencia de estudiantes."
+    },
+    "exampleSynonym": {
+      "word": "residencia estudiantil",
+      "text": "Visitó la residencia estudiantil."
+    }
+  },
+  "educacion-terciaria": {
+    "definition": "Estudios que se cursan después de la educación secundaria.",
+    "synonyms": [
+      "educación superior"
+    ],
+    "example": {
+      "word": "educación terciaria",
+      "text": "Completó la educación terciaria."
+    },
+    "exampleSynonym": {
+      "word": "educación superior",
+      "text": "Completó la educación superior."
+    }
+  },
+  "asignatura-optativa": {
+    "definition": "Materia que el estudiante elige entre varias opciones.",
+    "synonyms": [
+      "materia optativa"
+    ],
+    "example": {
+      "word": "asignatura optativa",
+      "text": "Eligió una asignatura optativa."
+    },
+    "exampleSynonym": {
+      "word": "materia optativa",
+      "text": "Eligió una materia optativa."
+    }
+  },
+  "formacion-profesional": {
+    "definition": "Estudios que preparan para trabajar en una profesión u oficio.",
+    "synonyms": [
+      "enseñanza profesional"
+    ],
+    "example": {
+      "word": "formación profesional",
+      "text": "Terminó la formación profesional."
+    },
+    "exampleSynonym": {
+      "word": "enseñanza profesional",
+      "text": "Terminó la enseñanza profesional."
+    }
+  },
+  "clases-de-refuerzo": {
+    "definition": "Clases extra para repasar y practicar una materia.",
+    "synonyms": [
+      "clases de apoyo"
+    ],
+    "example": {
+      "word": "clases de refuerzo",
+      "text": "Asiste a clases de refuerzo."
+    },
+    "exampleSynonym": {
+      "word": "clases de apoyo",
+      "text": "Asiste a clases de apoyo."
+    }
+  },
+  "tanatorio": {
+    "definition": "Lugar donde se vela a una persona fallecida. Allí se espera el entierro o la cremación.",
+    "synonyms": [
+      "velatorio"
+    ],
+    "example": {
+      "word": "tanatorio",
+      "text": "Acudieron al tanatorio."
+    },
+    "exampleSynonym": {
+      "word": "velatorio",
+      "text": "Acudieron al velatorio."
+    }
+  },
+  "al-por-mayor": {
+    "definition": "En grandes cantidades, normalmente para vender a otras tiendas.",
+    "synonyms": [
+      "en grandes cantidades"
+    ],
+    "example": {
+      "word": "al por mayor",
+      "text": "Compran al por mayor."
+    },
+    "exampleSynonym": {
+      "word": "en grandes cantidades",
+      "text": "Compran en grandes cantidades."
+    }
+  },
+  "al-por-menor": {
+    "definition": "En pequeñas cantidades directamente a los clientes.",
+    "synonyms": [
+      "en pequeñas cantidades"
+    ],
+    "example": {
+      "word": "al por menor",
+      "text": "Venden al por menor."
+    },
+    "exampleSynonym": {
+      "word": "en pequeñas cantidades",
+      "text": "Venden en pequeñas cantidades."
+    }
+  },
+  "deficit-nutricional": {
+    "definition": "Falta de nutrientes que el cuerpo necesita.",
+    "synonyms": [
+      "carencia nutricional"
+    ],
+    "example": {
+      "word": "déficit nutricional",
+      "text": "Detectaron un déficit nutricional."
+    },
+    "exampleSynonym": {
+      "word": "carencia nutricional",
+      "text": "Detectaron una carencia nutricional."
+    }
+  },
+  "coaccion": {
+    "definition": "Presión o amenaza para obligar a alguien a actuar contra su voluntad.",
+    "synonyms": [
+      "presión indebida"
+    ],
+    "example": {
+      "word": "coacción",
+      "text": "Denunció la coacción."
+    },
+    "exampleSynonym": {
+      "word": "presión indebida",
+      "text": "Denunció la presión indebida."
+    }
+  },
+  "mediacion": {
+    "definition": "Ayuda de una persona neutral para resolver una disputa.",
+    "synonyms": [
+      "intervención neutral"
+    ],
+    "example": {
+      "word": "mediación",
+      "text": "Pidieron mediación."
+    },
+    "exampleSynonym": {
+      "word": "intervención neutral",
+      "text": "Pidieron una intervención neutral."
+    }
+  },
+  "censo": {
+    "definition": "Recuento oficial de datos sobre una población.",
+    "synonyms": [
+      "recuento de población"
+    ],
+    "example": {
+      "word": "censo",
+      "text": "Consultó el censo."
+    },
+    "exampleSynonym": {
+      "word": "recuento de población",
+      "text": "Consultó el recuento de población."
+    }
+  },
+  "citacion-judicial": {
+    "definition": "Convocatoria oficial de un tribunal para comparecer o realizar un trámite.",
+    "synonyms": [
+      "convocatoria judicial"
+    ],
+    "example": {
+      "word": "citación judicial",
+      "text": "Recibió una citación judicial."
+    },
+    "exampleSynonym": {
+      "word": "convocatoria judicial",
+      "text": "Recibió una convocatoria judicial."
+    }
+  },
+  "carcinoma": {
+    "definition": "Cáncer de células que recubren superficies del cuerpo o forman glándulas.",
+    "synonyms": [
+      "cáncer de origen epitelial"
+    ],
+    "example": {
+      "word": "carcinoma",
+      "text": "Le diagnosticaron un carcinoma."
+    },
+    "exampleSynonym": {
+      "word": "cáncer de origen epitelial",
+      "text": "Le diagnosticaron un cáncer de origen epitelial."
+    }
+  },
+  "paramedico": {
+    "definition": "Profesional que atiende urgencias médicas antes de llegar al hospital.",
+    "synonyms": [
+      "profesional de emergencias médicas"
+    ],
+    "example": {
+      "word": "paramédico",
+      "text": "Llegó el paramédico."
+    },
+    "exampleSynonym": {
+      "word": "profesional de emergencias médicas",
+      "text": "Llegó el profesional de emergencias médicas."
+    }
+  },
+  "melanoma": {
+    "definition": "Cáncer de las células que producen el pigmento de la piel.",
+    "synonyms": [
+      "cáncer de células pigmentarias"
+    ],
+    "example": {
+      "word": "melanoma",
+      "text": "Detectaron un melanoma."
+    },
+    "exampleSynonym": {
+      "word": "cáncer de células pigmentarias",
+      "text": "Detectaron un cáncer de células pigmentarias."
+    }
+  },
+  "linfoma": {
+    "definition": "Cáncer que afecta a las células del sistema linfático.",
+    "synonyms": [
+      "cáncer del sistema linfático"
+    ],
+    "example": {
+      "word": "linfoma",
+      "text": "Detectaron un linfoma."
+    },
+    "exampleSynonym": {
+      "word": "cáncer del sistema linfático",
+      "text": "Detectaron un cáncer del sistema linfático."
+    }
+  },
+  "asilo": {
+    "definition": "Protección que un país ofrece a quien huye de persecución.",
+    "synonyms": [
+      "protección internacional"
+    ],
+    "example": {
+      "word": "asilo",
+      "text": "Solicitó asilo."
+    },
+    "exampleSynonym": {
+      "word": "protección internacional",
+      "text": "Solicitó protección internacional."
+    }
+  },
+  "consulado": {
+    "definition": "Oficina de un país en otro que ayuda a sus ciudadanos. También realiza trámites.",
+    "synonyms": [
+      "oficina consular"
+    ],
+    "example": {
+      "word": "consulado",
+      "text": "Visitó el consulado."
+    },
+    "exampleSynonym": {
+      "word": "oficina consular",
+      "text": "Visitó la oficina consular."
+    }
+  },
+  "residuos-peligrosos": {
+    "definition": "Desechos que pueden dañar la salud o el medio ambiente.",
+    "synonyms": [
+      "desechos peligrosos"
+    ],
+    "example": {
+      "word": "residuos peligrosos",
+      "text": "Separaron los residuos peligrosos."
+    },
+    "exampleSynonym": {
+      "word": "desechos peligrosos",
+      "text": "Separaron los desechos peligrosos."
+    }
+  },
+  "aduana": {
+    "definition": "Autoridad que controla mercancías al cruzar una frontera. Puede cobrar impuestos.",
+    "synonyms": [
+      "servicio aduanero"
+    ],
+    "example": {
+      "word": "aduana",
+      "text": "Consultó a la aduana."
+    },
+    "exampleSynonym": {
+      "word": "servicio aduanero",
+      "text": "Consultó al servicio aduanero."
+    }
+  },
+  "filtracion-de-datos": {
+    "definition": "Exposición de datos a personas que no tienen permiso para verlos.",
+    "synonyms": [
+      "brecha de datos"
+    ],
+    "example": {
+      "word": "filtración de datos",
+      "text": "Investigaron la filtración de datos."
+    },
+    "exampleSynonym": {
+      "word": "brecha de datos",
+      "text": "Investigaron la brecha de datos."
+    }
+  },
+  "autopsia": {
+    "definition": "Examen de un cuerpo fallecido para estudiar la causa de la muerte.",
+    "synonyms": [
+      "necropsia"
+    ],
+    "example": {
+      "word": "autopsia",
+      "text": "Realizaron una autopsia."
+    },
+    "exampleSynonym": {
+      "word": "necropsia",
+      "text": "Realizaron una necropsia."
+    }
+  },
+  "amnistia": {
+    "definition": "Medida que elimina la responsabilidad penal por ciertos hechos.",
+    "synonyms": [
+      "medida de perdón general"
+    ],
+    "example": {
+      "word": "amnistía",
+      "text": "Aprobaron una amnistía."
+    },
+    "exampleSynonym": {
+      "word": "medida de perdón general",
+      "text": "Aprobaron una medida de perdón general."
+    }
+  },
+  "delito-grave": {
+    "definition": "Delito que la ley considera de especial gravedad.",
+    "synonyms": [
+      "crimen grave"
+    ],
+    "example": {
+      "word": "delito grave",
+      "text": "Investigaron un delito grave."
+    },
+    "exampleSynonym": {
+      "word": "crimen grave",
+      "text": "Investigaron un crimen grave."
+    }
+  },
+  "eutanasia": {
+    "definition": "Intervención médica que pone fin a la vida para aliviar el sufrimiento. La persona la solicita según la ley.",
+    "synonyms": [
+      "eutanasia voluntaria"
+    ],
+    "example": {
+      "word": "eutanasia",
+      "text": "Habló de la eutanasia."
+    },
+    "exampleSynonym": {
+      "word": "eutanasia voluntaria",
+      "text": "Habló de la eutanasia voluntaria."
+    }
+  },
+  "decomiso": {
+    "definition": "Retirada definitiva de bienes por orden de una autoridad.",
+    "synonyms": [
+      "confiscación"
+    ],
+    "example": {
+      "word": "decomiso",
+      "text": "Ordenaron el decomiso."
+    },
+    "exampleSynonym": {
+      "word": "confiscación",
+      "text": "Ordenaron la confiscación."
+    }
+  },
+  "marca-registrada": {
+    "definition": "Signo registrado que identifica productos o servicios.",
+    "synonyms": [
+      "marca inscrita"
+    ],
+    "example": {
+      "word": "marca registrada",
+      "text": "Consultó la marca registrada."
+    },
+    "exampleSynonym": {
+      "word": "marca inscrita",
+      "text": "Consultó la marca inscrita."
+    }
+  },
+  "suspension-escolar": {
+    "definition": "Medida que impide asistir al centro educativo durante un tiempo.",
+    "synonyms": [
+      "suspensión de asistencia escolar"
+    ],
+    "example": {
+      "word": "suspensión escolar",
+      "text": "Recibió una suspensión escolar."
+    },
+    "exampleSynonym": {
+      "word": "suspensión de asistencia escolar",
+      "text": "Recibió una suspensión de asistencia escolar."
+    }
+  },
+  "expulsion-escolar": {
+    "definition": "Decisión de separar a un estudiante del centro educativo.",
+    "synonyms": [
+      "exclusión escolar"
+    ],
+    "example": {
+      "word": "expulsión escolar",
+      "text": "Anunciaron la expulsión escolar."
+    },
+    "exampleSynonym": {
+      "word": "exclusión escolar",
+      "text": "Anunciaron la exclusión escolar."
+    }
+  },
+  "denegar": {
+    "definition": "Rechazar una solicitud o no conceder un permiso.",
+    "synonyms": [
+      "rechazar"
+    ],
+    "example": {
+      "word": "denegar",
+      "text": "Decidieron denegar la solicitud."
+    },
+    "exampleSynonym": {
+      "word": "rechazar",
+      "text": "Decidieron rechazar la solicitud."
+    }
+  },
+  "dengue": {
+    "definition": "Infección viral que transmiten principalmente ciertos mosquitos.",
+    "synonyms": [
+      "fiebre del dengue"
+    ],
+    "example": {
+      "word": "dengue",
+      "text": "Le diagnosticaron dengue."
+    },
+    "exampleSynonym": {
+      "word": "fiebre del dengue",
+      "text": "Le diagnosticaron fiebre del dengue."
+    }
+  },
+  "delinquir": {
+    "definition": "Cometer un delito.",
+    "synonyms": [
+      "cometer un delito"
+    ],
+    "example": {
+      "word": "delinquir",
+      "text": "Se le acusó de delinquir."
+    },
+    "exampleSynonym": {
+      "word": "cometer un delito",
+      "text": "Se le acusó de cometer un delito."
+    }
+  },
+  "deportar": {
+    "definition": "Ordenar oficialmente que una persona salga de un país.",
+    "synonyms": [
+      "expulsar del país"
+    ],
+    "example": {
+      "word": "deportar",
+      "text": "Decidieron deportar al ciudadano."
+    },
+    "exampleSynonym": {
+      "word": "expulsar del país",
+      "text": "Decidieron expulsar del país al ciudadano."
+    }
+  },
+  "derogar": {
+    "definition": "Dejar sin vigencia una ley u otra norma.",
+    "synonyms": [
+      "dejar sin vigencia"
+    ],
+    "example": {
+      "word": "derogar",
+      "text": "Decidieron derogar la ley."
+    },
+    "exampleSynonym": {
+      "word": "dejar sin vigencia",
+      "text": "Decidieron dejar sin vigencia la ley."
+    }
+  },
+  "desahuciar": {
+    "definition": "Obligar legalmente a alguien a dejar su vivienda. También puede significar quitar la esperanza.",
+    "synonyms": [
+      "desalojar"
+    ],
+    "example": {
+      "word": "desahuciar",
+      "text": "Intentaron desahuciar al vecino."
+    },
+    "exampleSynonym": {
+      "word": "desalojar",
+      "text": "Intentaron desalojar al vecino."
+    }
+  },
+  "desfalcar": {
+    "definition": "Apropiarse del dinero que se tiene confiado para administrarlo.",
+    "synonyms": [
+      "malversar fondos"
+    ],
+    "example": {
+      "word": "desfalcar",
+      "text": "Lo acusaron de desfalcar la empresa."
+    },
+    "exampleSynonym": {
+      "word": "malversar fondos",
+      "text": "Lo acusaron de malversar fondos de la empresa."
+    }
+  },
+  "desgravacion": {
+    "definition": "Reducción de los impuestos que se deben pagar.",
+    "synonyms": [
+      "reducción fiscal"
+    ],
+    "example": {
+      "word": "desgravación",
+      "text": "Solicitó una desgravación."
+    },
+    "exampleSynonym": {
+      "word": "reducción fiscal",
+      "text": "Solicitó una reducción fiscal."
+    }
+  },
+  "desnutricion": {
+    "definition": "Estado en que el cuerpo recibe o aprovecha pocos nutrientes.",
+    "synonyms": [
+      "nutrición insuficiente"
+    ],
+    "example": {
+      "word": "desnutrición",
+      "text": "Detectaron desnutrición."
+    },
+    "exampleSynonym": {
+      "word": "nutrición insuficiente",
+      "text": "Detectaron nutrición insuficiente."
+    }
+  },
+  "desocupacion": {
+    "definition": "Falta de empleo. También puede indicar que un espacio queda vacío.",
+    "synonyms": [
+      "desempleo"
+    ],
+    "example": {
+      "word": "desocupación",
+      "text": "Aumentó la desocupación."
+    },
+    "exampleSynonym": {
+      "word": "desempleo",
+      "text": "Aumentó el desempleo."
+    }
+  },
+  "despenalizar": {
+    "definition": "Dejar de considerar delito una conducta.",
+    "synonyms": [
+      "retirar la pena penal"
+    ],
+    "example": {
+      "word": "despenalizar",
+      "text": "Debatieron despenalizar la conducta."
+    },
+    "exampleSynonym": {
+      "word": "retirar la pena penal",
+      "text": "Debatieron retirar la pena penal a la conducta."
+    }
+  },
+  "detentar": {
+    "definition": "Ejercer un cargo o poder sin derecho a ello.",
+    "synonyms": [
+      "usurpar"
+    ],
+    "example": {
+      "word": "detentar",
+      "text": "Lo acusaron de detentar el cargo."
+    },
+    "exampleSynonym": {
+      "word": "usurpar",
+      "text": "Lo acusaron de usurpar el cargo."
+    }
+  },
+  "devaluacion": {
+    "definition": "Descenso oficial del valor de una moneda frente a otras.",
+    "synonyms": [
+      "pérdida de valor de la moneda"
+    ],
+    "example": {
+      "word": "devaluación",
+      "text": "Anunciaron una devaluación."
+    },
+    "exampleSynonym": {
+      "word": "pérdida de valor de la moneda",
+      "text": "Anunciaron una pérdida de valor de la moneda."
+    }
+  },
+  "diabetico": {
+    "definition": "Que tiene diabetes o está relacionado con ella.",
+    "synonyms": [
+      "relacionado con la diabetes"
+    ],
+    "example": {
+      "word": "diabético",
+      "text": "Estudió el riesgo diabético."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con la diabetes",
+      "text": "Estudió el riesgo relacionado con la diabetes."
+    }
+  },
+  "difteria": {
+    "definition": "Infección contagiosa que suele afectar la garganta.",
+    "synonyms": [
+      "infección diftérica"
+    ],
+    "example": {
+      "word": "difteria",
+      "text": "Le diagnosticaron difteria."
+    },
+    "exampleSynonym": {
+      "word": "infección diftérica",
+      "text": "Le diagnosticaron una infección diftérica."
+    }
+  },
+  "discriminar": {
+    "definition": "Distinguir o seleccionar una cosa entre otras.",
+    "synonyms": [
+      "diferenciar"
+    ],
+    "example": {
+      "word": "discriminar",
+      "text": "Aprendió a discriminar los sonidos."
+    },
+    "exampleSynonym": {
+      "word": "diferenciar",
+      "text": "Aprendió a diferenciar los sonidos."
+    }
+  },
+  "disenteria": {
+    "definition": "Enfermedad intestinal que causa diarrea con sangre.",
+    "synonyms": [
+      "diarrea con sangre"
+    ],
+    "example": {
+      "word": "disentería",
+      "text": "Sufrió disentería."
+    },
+    "exampleSynonym": {
+      "word": "diarrea con sangre",
+      "text": "Sufrió diarrea con sangre."
+    }
+  },
+  "dislexia": {
+    "definition": "Dificultad del aprendizaje que afecta la lectura y la escritura.",
+    "synonyms": [
+      "dificultad específica de lectura"
+    ],
+    "example": {
+      "word": "dislexia",
+      "text": "Recibió apoyo por su dislexia."
+    },
+    "exampleSynonym": {
+      "word": "dificultad específica de lectura",
+      "text": "Recibió apoyo por su dificultad específica de lectura."
+    }
+  },
+  "distrofia": {
+    "definition": "Alteración del desarrollo o del estado de un tejido u órgano.",
+    "synonyms": [
+      "trastorno del tejido"
+    ],
+    "example": {
+      "word": "distrofia",
+      "text": "Estudiaron la distrofia."
+    },
+    "exampleSynonym": {
+      "word": "trastorno del tejido",
+      "text": "Estudiaron el trastorno del tejido."
+    }
+  },
+  "drogadiccion": {
+    "definition": "Adicción que dificulta dejar de consumir drogas.",
+    "synonyms": [
+      "dependencia de drogas"
+    ],
+    "example": {
+      "word": "drogadicción",
+      "text": "Pidió ayuda por su drogadicción."
+    },
+    "exampleSynonym": {
+      "word": "dependencia de drogas",
+      "text": "Pidió ayuda por su dependencia de drogas."
+    }
+  },
+  "duelo": {
+    "definition": "Dolor y tristeza después de perder a alguien o algo importante.",
+    "synonyms": [
+      "pena por una pérdida"
+    ],
+    "example": {
+      "word": "duelo",
+      "text": "Habló de su duelo."
+    },
+    "exampleSynonym": {
+      "word": "pena por una pérdida",
+      "text": "Habló de su pena por una pérdida."
+    }
+  },
+  "edicto": {
+    "definition": "Aviso oficial que una autoridad publica para informar a muchas personas.",
+    "synonyms": [
+      "aviso público"
+    ],
+    "example": {
+      "word": "edicto",
+      "text": "Publicaron un edicto."
+    },
+    "exampleSynonym": {
+      "word": "aviso público",
+      "text": "Publicaron un aviso público."
+    }
+  },
+  "embalsamar": {
+    "definition": "Conservar un cuerpo fallecido para retrasar su descomposición.",
+    "synonyms": [
+      "preservar"
+    ],
+    "example": {
+      "word": "embalsamar",
+      "text": "Decidieron embalsamar el cuerpo."
+    },
+    "exampleSynonym": {
+      "word": "preservar",
+      "text": "Decidieron preservar el cuerpo."
+    }
+  },
+  "embargar": {
+    "definition": "Retener bienes o dinero por orden judicial para asegurar un pago.",
+    "synonyms": [
+      "retener judicialmente"
+    ],
+    "example": {
+      "word": "embargar",
+      "text": "Ordenaron embargar el dinero."
+    },
+    "exampleSynonym": {
+      "word": "retener judicialmente",
+      "text": "Ordenaron retener judicialmente el dinero."
+    }
+  },
+  "empadronar": {
+    "definition": "Inscribir a una persona en el registro municipal de habitantes.",
+    "synonyms": [
+      "inscribir en el padrón"
+    ],
+    "example": {
+      "word": "empadronar",
+      "text": "Fue a empadronar a su familia."
+    },
+    "exampleSynonym": {
+      "word": "inscribir en el padrón",
+      "text": "Fue a inscribir en el padrón a su familia."
+    }
+  },
+  "enajenar": {
+    "definition": "Transferir a otra persona la propiedad de un bien o derecho.",
+    "synonyms": [
+      "ceder"
+    ],
+    "example": {
+      "word": "enajenar",
+      "text": "Decidió enajenar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "ceder",
+      "text": "Decidió ceder el terreno."
+    }
+  },
+  "encausar": {
+    "definition": "Iniciar un proceso judicial contra alguien.",
+    "synonyms": [
+      "enjuiciar"
+    ],
+    "example": {
+      "word": "encausar",
+      "text": "Decidieron encausar al acusado."
+    },
+    "exampleSynonym": {
+      "word": "enjuiciar",
+      "text": "Decidieron enjuiciar al acusado."
+    }
+  },
+  "endodoncia": {
+    "definition": "Tratamiento que limpia y sella los conductos internos de un diente.",
+    "synonyms": [
+      "tratamiento de conductos"
+    ],
+    "example": {
+      "word": "endodoncia",
+      "text": "Necesitó una endodoncia."
+    },
+    "exampleSynonym": {
+      "word": "tratamiento de conductos",
+      "text": "Necesitó un tratamiento de conductos."
+    }
+  },
+  "endoscopia": {
+    "definition": "Exploración del interior del cuerpo con un tubo fino y una cámara.",
+    "synonyms": [
+      "exploración con cámara"
+    ],
+    "example": {
+      "word": "endoscopia",
+      "text": "Le hicieron una endoscopia."
+    },
+    "exampleSynonym": {
+      "word": "exploración con cámara",
+      "text": "Le hicieron una exploración con cámara."
+    }
+  },
+  "enfisema": {
+    "definition": "Enfermedad que daña los alvéolos de los pulmones y dificulta respirar.",
+    "synonyms": [
+      "enfermedad pulmonar con daño alveolar"
+    ],
+    "example": {
+      "word": "enfisema",
+      "text": "Le diagnosticaron enfisema."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad pulmonar con daño alveolar",
+      "text": "Le diagnosticaron una enfermedad pulmonar con daño alveolar."
+    }
+  },
+  "enjuiciar": {
+    "definition": "Llevar un asunto o persona ante un tribunal para que decida.",
+    "synonyms": [
+      "someter a juicio"
+    ],
+    "example": {
+      "word": "enjuiciar",
+      "text": "Decidieron enjuiciar al acusado."
+    },
+    "exampleSynonym": {
+      "word": "someter a juicio",
+      "text": "Decidieron someter a juicio al acusado."
+    }
+  },
+  "endeudarse": {
+    "definition": "Contraer una deuda que habrá que pagar.",
+    "synonyms": [
+      "contraer deudas"
+    ],
+    "example": {
+      "word": "endeudarse",
+      "text": "Prefiere no endeudarse."
+    },
+    "exampleSynonym": {
+      "word": "contraer deudas",
+      "text": "Prefiere no contraer deudas."
+    }
+  },
+  "epidural": {
+    "definition": "Relacionado con el espacio exterior a la membrana que rodea la médula.",
+    "synonyms": [
+      "peridural"
+    ],
+    "example": {
+      "word": "epidural",
+      "text": "Recibió anestesia epidural."
+    },
+    "exampleSynonym": {
+      "word": "peridural",
+      "text": "Recibió anestesia peridural."
+    }
+  },
+  "escarlatina": {
+    "definition": "Enfermedad infecciosa que suele causar dolor de garganta y manchas rojas.",
+    "synonyms": [
+      "fiebre escarlata"
+    ],
+    "example": {
+      "word": "escarlatina",
+      "text": "Le diagnosticaron escarlatina."
+    },
+    "exampleSynonym": {
+      "word": "fiebre escarlata",
+      "text": "Le diagnosticaron fiebre escarlata."
+    }
+  },
+  "esofagitis": {
+    "definition": "Inflamación del tubo que lleva comida al estómago.",
+    "synonyms": [
+      "inflamación del esófago"
+    ],
+    "example": {
+      "word": "esofagitis",
+      "text": "Le diagnosticaron esofagitis."
+    },
+    "exampleSynonym": {
+      "word": "inflamación del esófago",
+      "text": "Le diagnosticaron una inflamación del esófago."
+    }
+  },
+  "espasmo": {
+    "definition": "Contracción repentina e involuntaria de un músculo.",
+    "synonyms": [
+      "contracción muscular involuntaria"
+    ],
+    "example": {
+      "word": "espasmo",
+      "text": "Notó un espasmo."
+    },
+    "exampleSynonym": {
+      "word": "contracción muscular involuntaria",
+      "text": "Notó una contracción muscular involuntaria."
+    }
+  },
+  "erisipela": {
+    "definition": "Infección de la piel que causa enrojecimiento e hinchazón.",
+    "synonyms": [
+      "infección cutánea"
+    ],
+    "example": {
+      "word": "erisipela",
+      "text": "Le diagnosticaron erisipela."
+    },
+    "exampleSynonym": {
+      "word": "infección cutánea",
+      "text": "Le diagnosticaron una infección cutánea."
+    }
+  },
+  "estatuto": {
+    "definition": "Conjunto de normas que regula una institución o materia.",
+    "synonyms": [
+      "norma constitutiva"
+    ],
+    "example": {
+      "word": "estatuto",
+      "text": "Leyó el estatuto de la entidad."
+    },
+    "exampleSynonym": {
+      "word": "norma constitutiva",
+      "text": "Leyó la norma constitutiva de la entidad."
+    }
+  },
+  "estrabismo": {
+    "definition": "Desviación de los ojos que impide que miren juntos al mismo punto.",
+    "synonyms": [
+      "desalineación de los ojos"
+    ],
+    "example": {
+      "word": "estrabismo",
+      "text": "Detectaron estrabismo."
+    },
+    "exampleSynonym": {
+      "word": "desalineación de los ojos",
+      "text": "Detectaron una desalineación de los ojos."
+    }
+  },
+  "evasion-fiscal": {
+    "definition": "Evitar ilegalmente el pago de impuestos mediante engaños.",
+    "synonyms": [
+      "fraude fiscal"
+    ],
+    "example": {
+      "word": "evasión fiscal",
+      "text": "Investigaron la evasión fiscal."
+    },
+    "exampleSynonym": {
+      "word": "fraude fiscal",
+      "text": "Investigaron el fraude fiscal."
+    }
+  },
+  "excarcelar": {
+    "definition": "Poner en libertad a una persona presa.",
+    "synonyms": [
+      "liberar de prisión"
+    ],
+    "example": {
+      "word": "excarcelar",
+      "text": "Decidieron excarcelar al detenido."
+    },
+    "exampleSynonym": {
+      "word": "liberar de prisión",
+      "text": "Decidieron liberar de prisión al detenido."
+    }
+  },
+  "exculpar": {
+    "definition": "Quitar la culpa atribuida a alguien.",
+    "synonyms": [
+      "exonerar de culpa"
+    ],
+    "example": {
+      "word": "exculpar",
+      "text": "Intentaron exculpar al acusado."
+    },
+    "exampleSynonym": {
+      "word": "exonerar de culpa",
+      "text": "Intentaron exonerar de culpa al acusado."
+    }
+  },
+  "expedientar": {
+    "definition": "Abrir un procedimiento formal contra alguien por una posible falta.",
+    "synonyms": [
+      "abrir expediente"
+    ],
+    "example": {
+      "word": "expedientar",
+      "text": "Decidieron expedientar al empleado."
+    },
+    "exampleSynonym": {
+      "word": "abrir expediente",
+      "text": "Decidieron abrir expediente al empleado."
+    }
+  }
+}

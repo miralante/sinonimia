@@ -23270,9 +23270,7 @@
   },
   {
     "entry": "distrofia",
-    "remove": [
-      "alteración degenerativa o del desarrollo (según el contexto)"
-    ],
+    "remove": [],
     "set": {
       "definition": "Alteración que afecta al desarrollo o al estado de un tejido u órgano.",
       "synonyms": [
