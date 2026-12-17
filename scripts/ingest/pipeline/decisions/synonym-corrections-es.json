@@ -9920,9 +9920,7 @@
   },
   {
     "entry": "desmerecer",
-    "remove": [
-      "demeritar"
-    ],
+    "remove": [],
     "set": {}
   },
   {
@@ -256143,9 +256141,7 @@
   },
   {
     "entry": "desmadrar",
-    "remove": [
-      "accidentarse"
-    ],
+    "remove": [],
     "set": {
       "definition": "Conducirse sin respeto ni medida; separar de la madre las crías del ganado para que no mamen.",
       "synonyms": [
