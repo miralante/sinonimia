@@ -54459,9 +54459,7 @@
   },
   {
     "entry": "hidrocefalico",
-    "remove": [
-      "hidrocéfalo (afligido con hidrocefalia"
-    ],
+    "remove": [],
     "set": {
       "definition": "Que tiene relación con la hidrocefalia.",
       "synonyms": [
