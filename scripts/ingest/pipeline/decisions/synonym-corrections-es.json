@@ -4999,9 +4999,7 @@
   },
   {
     "entry": "caballada",
-    "remove": [
-      "tropilla"
-    ],
+    "remove": [],
     "set": {
       "definition": "Manada de caballos o de caballos y yeguas.",
       "synonyms": [
@@ -5201,9 +5199,7 @@
   },
   {
     "entry": "cachondear",
-    "remove": [
-      "guasearse"
-    ],
+    "remove": [],
     "set": {
       "definition": "Burlarse de alguien; es un uso informal. En México, también significa acariciar a alguien con cariño.",
       "synonyms": [
