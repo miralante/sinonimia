@@ -1629,9 +1629,7 @@
   },
   {
     "entry": "amariconado",
-    "remove": [
-      "cobarde (sentido regional)"
-    ],
+    "remove": [],
     "set": {
       "definition": "Adjetivo vulgar y despectivo: que se considera afeminado según estereotipos de género."
     }
@@ -5570,9 +5568,7 @@
   },
   {
     "entry": "canamelar",
-    "remove": [
-      "cañaduzal"
-    ],
+    "remove": [],
     "set": {
       "exampleSynonym": {
         "word": "cañaveral de azúcar",
@@ -255312,9 +255308,7 @@
   },
   {
     "entry": "cenzalo",
-    "remove": [
-      "mosco"
-    ],
+    "remove": [],
     "set": {}
   },
   {
@@ -255685,9 +255679,7 @@
   },
   {
     "entry": "cuter",
-    "remove": [
-      "trincheta"
-    ]
+    "remove": []
   },
   {
     "entry": "corretear",

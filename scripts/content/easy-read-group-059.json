@@ -1,0 +1,1402 @@
+{
+  "alelo": {
+    "definition": "Una de las versiones de un gen en un lugar concreto.",
+    "synonyms": [
+      "variante genética"
+    ],
+    "example": {
+      "word": "alelo",
+      "text": "Estudió un alelo."
+    },
+    "exampleSynonym": {
+      "word": "variante genética",
+      "text": "Estudió una variante genética."
+    }
+  },
+  "alergeno": {
+    "definition": "Sustancia que puede causar alergia. También describe algo relacionado con esas sustancias.",
+    "synonyms": [
+      "sustancia alergénica"
+    ],
+    "example": {
+      "word": "alérgeno",
+      "text": "Detectaron un alérgeno."
+    },
+    "exampleSynonym": {
+      "word": "sustancia alergénica",
+      "text": "Detectaron una sustancia alergénica."
+    }
+  },
+  "alfar": {
+    "definition": "Taller donde se fabrican objetos de barro.",
+    "synonyms": [
+      "alfarería"
+    ],
+    "example": {
+      "word": "alfar",
+      "text": "Visitó el alfar."
+    },
+    "exampleSynonym": {
+      "word": "alfarería",
+      "text": "Visitó la alfarería."
+    }
+  },
+  "alfiletero": {
+    "definition": "Recipiente pequeño para guardar alfileres y agujas.",
+    "synonyms": [
+      "acerico"
+    ],
+    "example": {
+      "word": "alfiletero",
+      "text": "Buscó el alfiletero."
+    },
+    "exampleSynonym": {
+      "word": "acerico",
+      "text": "Buscó el acerico."
+    }
+  },
+  "alfombrado": {
+    "definition": "Conjunto de alfombras de una habitación. También, la tarea de cubrir el suelo con ellas.",
+    "synonyms": [
+      "conjunto de alfombras"
+    ],
+    "example": {
+      "word": "alfombrado",
+      "text": "El alfombrado era rojo."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de alfombras",
+      "text": "El conjunto de alfombras era rojo."
+    }
+  },
+  "alforja": {
+    "definition": "Bolsa alargada con dos partes unidas. Se lleva sobre un animal o una bicicleta.",
+    "synonyms": [
+      "bolsa doble"
+    ],
+    "example": {
+      "word": "alforja",
+      "text": "Llevaba una alforja."
+    },
+    "exampleSynonym": {
+      "word": "bolsa doble",
+      "text": "Llevaba una bolsa doble."
+    }
+  },
+  "algarabia": {
+    "definition": "Griterío de varias personas que hablan a la vez. Antes también nombraba la lengua árabe.",
+    "synonyms": [
+      "barullo"
+    ],
+    "example": {
+      "word": "algarabía",
+      "text": "Había mucha algarabía."
+    },
+    "exampleSynonym": {
+      "word": "barullo",
+      "text": "Había mucho barullo."
+    }
+  },
+  "aljez": {
+    "definition": "Piedra de la que se obtiene el yeso.",
+    "synonyms": [
+      "piedra de yeso"
+    ],
+    "example": {
+      "word": "aljez",
+      "text": "Extrajeron aljez."
+    },
+    "exampleSynonym": {
+      "word": "piedra de yeso",
+      "text": "Extrajeron piedra de yeso."
+    }
+  },
+  "almazara": {
+    "definition": "Molino o instalación donde se extrae aceite de las aceitunas.",
+    "synonyms": [
+      "molino de aceite"
+    ],
+    "example": {
+      "word": "almazara",
+      "text": "Visitó la almazara."
+    },
+    "exampleSynonym": {
+      "word": "molino de aceite",
+      "text": "Visitó el molino de aceite."
+    }
+  },
+  "almiar": {
+    "definition": "Montón de heno o paja que se guarda al aire libre.",
+    "synonyms": [
+      "montón de paja"
+    ],
+    "example": {
+      "word": "almiar",
+      "text": "Vio un almiar de paja."
+    },
+    "exampleSynonym": {
+      "word": "montón de paja",
+      "text": "Vio un montón de paja."
+    }
+  },
+  "almibar": {
+    "definition": "Azúcar cocida en agua hasta formar un jarabe. También, fruta conservada en ese jarabe. «Estar hecho almíbar» es ser muy amable.",
+    "synonyms": [
+      "jarabe de azúcar"
+    ],
+    "example": {
+      "word": "almíbar",
+      "text": "Preparó el almíbar."
+    },
+    "exampleSynonym": {
+      "word": "jarabe de azúcar",
+      "text": "Preparó el jarabe de azúcar."
+    }
+  },
+  "almirez": {
+    "definition": "Mortero pequeño de metal para moler cosas.",
+    "synonyms": [
+      "mortero metálico"
+    ],
+    "example": {
+      "word": "almirez",
+      "text": "Usó un almirez."
+    },
+    "exampleSynonym": {
+      "word": "mortero metálico",
+      "text": "Usó un mortero metálico."
+    }
+  },
+  "almocafre": {
+    "definition": "Herramienta pequeña para quitar malas hierbas o trasplantar plantas.",
+    "synonyms": [
+      "azadilla"
+    ],
+    "example": {
+      "word": "almocafre",
+      "text": "Usó el almocafre."
+    },
+    "exampleSynonym": {
+      "word": "azadilla",
+      "text": "Usó la azadilla."
+    }
+  },
+  "amariconado": {
+    "definition": "Se dice de alguien cuyo aspecto se considera poco masculino. Es una palabra vulgar y despectiva.",
+    "synonyms": [
+      "afeminado"
+    ],
+    "example": {
+      "word": "amariconado",
+      "text": "Usaron el insulto «amariconado»."
+    },
+    "exampleSynonym": {
+      "word": "afeminado",
+      "text": "Usaron el insulto «afeminado»."
+    }
+  },
+  "apetalo": {
+    "definition": "Se dice de una flor que no tiene pétalos.",
+    "synonyms": [
+      "sin pétalos"
+    ],
+    "example": {
+      "word": "apétala",
+      "text": "Era un flor apétala."
+    },
+    "exampleSynonym": {
+      "word": "sin pétalos",
+      "text": "Era una flor sin pétalos."
+    }
+  },
+  "aplanador": {
+    "definition": "Que deja algo plano. También, persona o máquina que lo hace.",
+    "synonyms": [
+      "nivelador"
+    ],
+    "example": {
+      "word": "aplanador",
+      "text": "Usaron un aplanador."
+    },
+    "exampleSynonym": {
+      "word": "nivelador",
+      "text": "Usaron un nivelador."
+    }
+  },
+  "aplaudidor": {
+    "definition": "Persona que aplaude.",
+    "synonyms": [
+      "persona que aplaude"
+    ],
+    "example": {
+      "word": "aplaudidor",
+      "text": "Era un aplaudidor entusiasta."
+    },
+    "exampleSynonym": {
+      "word": "persona que aplaude",
+      "text": "Era una persona que aplaude con entusiasmo."
+    }
+  },
+  "aquele": {
+    "definition": "Significaba «aquel». Antes se usaba para señalar a alguien o algo.",
+    "synonyms": [
+      "aquel"
+    ],
+    "example": {
+      "word": "aquele",
+      "text": "Dijo «aquele»."
+    },
+    "exampleSynonym": {
+      "word": "aquel",
+      "text": "Dijo «aquel»."
+    }
+  },
+  "aqueste": {
+    "definition": "Significa «este». Se usa en poesía o en textos antiguos.",
+    "synonyms": [
+      "este"
+    ],
+    "example": {
+      "word": "aqueste",
+      "text": "Leyó «aqueste lugar»."
+    },
+    "exampleSynonym": {
+      "word": "este",
+      "text": "Leyó «este lugar»."
+    }
+  },
+  "argumentador": {
+    "definition": "Persona que da razones para defender una idea.",
+    "synonyms": [
+      "que argumenta"
+    ],
+    "example": {
+      "word": "argumentador",
+      "text": "Era un buen argumentador."
+    },
+    "exampleSynonym": {
+      "word": "que argumenta",
+      "text": "Era alguien que argumenta bien."
+    }
+  },
+  "aristarco": {
+    "definition": "Persona que entiende de crítica y juzga con demasiada dureza. Es una palabra culta.",
+    "synonyms": [
+      "crítico severo"
+    ],
+    "example": {
+      "word": "aristarco",
+      "text": "Lo llamaban aristarco."
+    },
+    "exampleSynonym": {
+      "word": "crítico severo",
+      "text": "Lo llamaban crítico severo."
+    }
+  },
+  "bromar": {
+    "definition": "Roer la madera, como hacen ciertos animales marinos.",
+    "synonyms": [
+      "roer"
+    ],
+    "example": {
+      "word": "bromar",
+      "text": "La broma suele bromar la madera."
+    },
+    "exampleSynonym": {
+      "word": "roer",
+      "text": "La broma suele roer la madera."
+    }
+  },
+  "caduquez": {
+    "definition": "Estado de algo que ha dejado de tener validez. Es una palabra antigua.",
+    "synonyms": [
+      "caducidad"
+    ],
+    "example": {
+      "word": "caduquez",
+      "text": "Habló de su caduquez."
+    },
+    "exampleSynonym": {
+      "word": "caducidad",
+      "text": "Habló de su caducidad."
+    }
+  },
+  "cancin": {
+    "definition": "Oveja de más de un año y menos de dos. En Valladolid, cordera que pare antes del año.",
+    "synonyms": [
+      "de uno a dos años"
+    ],
+    "example": {
+      "word": "cancina",
+      "text": "Era una oveja cancina."
+    },
+    "exampleSynonym": {
+      "word": "de uno a dos años",
+      "text": "Era una oveja de uno a dos años."
+    }
+  },
+  "canil": {
+    "definition": "En Asturias, colmillo. También nombra un pan moreno de la región.",
+    "synonyms": [
+      "colmillo"
+    ],
+    "example": {
+      "word": "canil",
+      "text": "Tenía un canil roto."
+    },
+    "exampleSynonym": {
+      "word": "colmillo",
+      "text": "Tenía un colmillo roto."
+    }
+  },
+  "caninez": {
+    "definition": "Ganas extremas de comer. Es una palabra antigua.",
+    "synonyms": [
+      "voracidad"
+    ],
+    "example": {
+      "word": "caninez",
+      "text": "Habló de su caninez."
+    },
+    "exampleSynonym": {
+      "word": "voracidad",
+      "text": "Habló de su voracidad."
+    }
+  },
+  "caniqui": {
+    "definition": "Tela fina de algodón. Antes se importaba de la India.",
+    "synonyms": [
+      "tela fina de algodón"
+    ],
+    "example": {
+      "word": "caniquí",
+      "text": "Vestía de caniquí."
+    },
+    "exampleSynonym": {
+      "word": "tela fina de algodón",
+      "text": "Vestía de tela fina de algodón."
+    }
+  },
+  "canonicato": {
+    "definition": "Cargo de canónigo y los beneficios que lleva asociados.",
+    "synonyms": [
+      "cargo de canónigo"
+    ],
+    "example": {
+      "word": "canonicato",
+      "text": "Obtuvo un canonicato."
+    },
+    "exampleSynonym": {
+      "word": "cargo de canónigo",
+      "text": "Obtuvo un cargo de canónigo."
+    }
+  },
+  "canonigo": {
+    "definition": "Miembro del grupo de sacerdotes que sirve en una catedral. También, planta de hojas comestibles.",
+    "synonyms": [
+      "miembro del cabildo"
+    ],
+    "example": {
+      "word": "canónigo",
+      "text": "Consultó al canónigo."
+    },
+    "exampleSynonym": {
+      "word": "miembro del cabildo",
+      "text": "Consultó al miembro del cabildo de la catedral."
+    }
+  },
+  "canturreo": {
+    "definition": "Canto a media voz, con las palabras poco claras.",
+    "synonyms": [
+      "tarareo"
+    ],
+    "example": {
+      "word": "canturreo",
+      "text": "Oyó un canturreo."
+    },
+    "exampleSynonym": {
+      "word": "tarareo",
+      "text": "Oyó un tarareo."
+    }
+  },
+  "canudo": {
+    "definition": "Canoso. También significaba antiguo o anciano. Es una palabra poco usada.",
+    "synonyms": [
+      "canoso"
+    ],
+    "example": {
+      "word": "canudo",
+      "text": "Era un hombre canudo."
+    },
+    "exampleSynonym": {
+      "word": "canoso",
+      "text": "Era un hombre canoso."
+    }
+  },
+  "canamelar": {
+    "definition": "Campo de cañas de azúcar.",
+    "synonyms": [
+      "cañaveral de azúcar"
+    ],
+    "example": {
+      "word": "cañamelar",
+      "text": "Cruzó el cañamelar."
+    },
+    "exampleSynonym": {
+      "word": "cañaveral de azúcar",
+      "text": "Cruzó el cañaveral de azúcar."
+    }
+  },
+  "canar": {
+    "definition": "Cañaveral. También, cerca de cañas en un río para dirigir los peces.",
+    "synonyms": [
+      "cañaveral"
+    ],
+    "example": {
+      "word": "cañar",
+      "text": "Cruzó el cañar."
+    },
+    "exampleSynonym": {
+      "word": "cañaveral",
+      "text": "Cruzó el cañaveral."
+    }
+  },
+  "caneo": {
+    "definition": "Acción de beber cañas de cerveza o manzanilla. Se usa de manera informal.",
+    "synonyms": [
+      "tomar cañas"
+    ],
+    "example": {
+      "word": "cañeo",
+      "text": "Salieron de cañeo."
+    },
+    "exampleSynonym": {
+      "word": "tomar cañas",
+      "text": "Salieron a tomar cañas."
+    }
+  },
+  "captador": {
+    "definition": "Persona que recoge algo. También, aparato que recibe señales o energía.",
+    "synonyms": [
+      "receptor"
+    ],
+    "example": {
+      "word": "captador",
+      "text": "Revisó el captador de señal."
+    },
+    "exampleSynonym": {
+      "word": "receptor",
+      "text": "Revisó el receptor de señal."
+    }
+  },
+  "captivo": {
+    "definition": "Significaba «cautivo». Es una palabra antigua.",
+    "synonyms": [
+      "cautivo"
+    ],
+    "example": {
+      "word": "captivo",
+      "text": "Leyó «captivo»."
+    },
+    "exampleSynonym": {
+      "word": "cautivo",
+      "text": "Leyó «cautivo»."
+    }
+  },
+  "captor": {
+    "definition": "Persona o animal que atrapa a otro.",
+    "synonyms": [
+      "capturador"
+    ],
+    "example": {
+      "word": "captor",
+      "text": "Huyó de su captor."
+    },
+    "exampleSynonym": {
+      "word": "capturador",
+      "text": "Huyó de su capturador."
+    }
+  },
+  "capucho": {
+    "definition": "Prenda antigua con punta que cubría la cabeza y caía hacia atrás.",
+    "synonyms": [
+      "capucha"
+    ],
+    "example": {
+      "word": "capucho",
+      "text": "Se puso el capucho."
+    },
+    "exampleSynonym": {
+      "word": "capucha",
+      "text": "Se puso la capucha."
+    }
+  },
+  "caracoleo": {
+    "definition": "Giros que da un caballo al moverse.",
+    "synonyms": [
+      "giro"
+    ],
+    "example": {
+      "word": "caracoleo",
+      "text": "Observó el caracoleo del caballo."
+    },
+    "exampleSynonym": {
+      "word": "giro",
+      "text": "Observó los giros del caballo."
+    }
+  },
+  "carapato": {
+    "definition": "Aceite que se obtiene del ricino. Es una palabra antigua.",
+    "synonyms": [
+      "aceite de ricino"
+    ],
+    "example": {
+      "word": "carapato",
+      "text": "Mencionó el carapato."
+    },
+    "exampleSynonym": {
+      "word": "aceite de ricino",
+      "text": "Mencionó el aceite de ricino."
+    }
+  },
+  "carbunclo": {
+    "definition": "Piedra roja a la que antes se atribuía luz propia.",
+    "synonyms": [
+      "carbúnculo"
+    ],
+    "example": {
+      "word": "carbunclo",
+      "text": "Describió un carbunclo."
+    },
+    "exampleSynonym": {
+      "word": "carbúnculo",
+      "text": "Describió un carbúnculo."
+    }
+  },
+  "caya": {
+    "definition": "En el antiguo gobierno de Argel, cargo inmediatamente inferior al agá.",
+    "synonyms": [
+      "cargo inferior al agá"
+    ],
+    "example": {
+      "word": "cayá",
+      "text": "Estudió el cargo de cayá."
+    },
+    "exampleSynonym": {
+      "word": "cargo inferior al agá",
+      "text": "Estudió el cargo inferior al agá."
+    }
+  },
+  "cela": {
+    "definition": "Celda. También significaba granero. Es una palabra antigua.",
+    "synonyms": [
+      "celda"
+    ],
+    "example": {
+      "word": "cela",
+      "text": "Entró en la cela."
+    },
+    "exampleSynonym": {
+      "word": "celda",
+      "text": "Entró en la celda."
+    }
+  },
+  "cenoso": {
+    "definition": "Lleno de barro o cieno. Es una palabra antigua.",
+    "synonyms": [
+      "cenagoso"
+    ],
+    "example": {
+      "word": "cenoso",
+      "text": "Era un terreno cenoso."
+    },
+    "exampleSynonym": {
+      "word": "cenagoso",
+      "text": "Era un terreno cenagoso."
+    }
+  },
+  "cenzalo": {
+    "definition": "Mosquito.",
+    "synonyms": [
+      "mosquito"
+    ],
+    "example": {
+      "word": "cénzalo",
+      "text": "Vio un cénzalo."
+    },
+    "exampleSynonym": {
+      "word": "mosquito",
+      "text": "Vio un mosquito."
+    }
+  },
+  "ceremoniatico": {
+    "definition": "Da mucha importancia a las ceremonias y formalidades.",
+    "synonyms": [
+      "ceremonioso"
+    ],
+    "example": {
+      "word": "ceremoniático",
+      "text": "Era muy ceremoniático."
+    },
+    "exampleSynonym": {
+      "word": "ceremonioso",
+      "text": "Era muy ceremonioso."
+    }
+  },
+  "cistico": {
+    "definition": "Relacionado con la vesícula biliar o con un quiste. Se usa en medicina.",
+    "synonyms": [
+      "relativo a la vesícula biliar"
+    ],
+    "example": {
+      "word": "cístico",
+      "text": "Estudió el conducto cístico."
+    },
+    "exampleSynonym": {
+      "word": "relativo a la vesícula biliar",
+      "text": "Estudió el conducto relativo a la vesícula biliar."
+    }
+  },
+  "citereo": {
+    "definition": "Relacionado con Afrodita, a quien se adoraba en la isla de Citera. Se usa en poesía.",
+    "synonyms": [
+      "relativo a Afrodita"
+    ],
+    "example": {
+      "word": "citereo",
+      "text": "Leyó un poema sobre el culto citereo."
+    },
+    "exampleSynonym": {
+      "word": "relativo a Afrodita",
+      "text": "Leyó un poema sobre el culto relativo a Afrodita."
+    }
+  },
+  "cumulador": {
+    "definition": "Que acumula algo. Es una palabra poco usada.",
+    "synonyms": [
+      "que acumula"
+    ],
+    "example": {
+      "word": "cumulador",
+      "text": "Era un acumulador de datos."
+    },
+    "exampleSynonym": {
+      "word": "que acumula",
+      "text": "Era alguien que acumula datos."
+    }
+  },
+  "curdo": {
+    "definition": "Lengua de los kurdos. Es otra forma de escribir «kurdo».",
+    "synonyms": [
+      "lengua kurda"
+    ],
+    "example": {
+      "word": "curdo",
+      "text": "Hablaba curdo."
+    },
+    "exampleSynonym": {
+      "word": "lengua kurda",
+      "text": "Hablaba la lengua kurda."
+    }
+  },
+  "cursiva": {
+    "definition": "Letra de imprenta inclinada hacia la derecha.",
+    "synonyms": [
+      "bastardilla"
+    ],
+    "example": {
+      "word": "cursiva",
+      "text": "Lo escribió en cursiva."
+    },
+    "exampleSynonym": {
+      "word": "bastardilla",
+      "text": "Lo escribió en bastardilla."
+    }
+  },
+  "cuter": {
+    "definition": "Cuchilla que se guarda dentro del mango. También, barco de vela.",
+    "synonyms": [
+      "cuchilla retráctil"
+    ],
+    "example": {
+      "word": "cúter",
+      "text": "Usó un cúter."
+    },
+    "exampleSynonym": {
+      "word": "cuchilla retráctil",
+      "text": "Usó una cuchilla retráctil."
+    }
+  },
+  "dacha": {
+    "definition": "Casa de campo rusa que se usa por temporadas.",
+    "synonyms": [
+      "casa de campo rusa"
+    ],
+    "example": {
+      "word": "dacha",
+      "text": "Pasaron el verano en una dacha."
+    },
+    "exampleSynonym": {
+      "word": "casa de campo rusa",
+      "text": "Pasaron el verano en una casa de campo rusa."
+    }
+  },
+  "dacio": {
+    "definition": "Antiguamente, tributo. También, lengua de la antigua Dacia.",
+    "synonyms": [
+      "tributo"
+    ],
+    "example": {
+      "word": "dacio",
+      "text": "Pagó el dacio."
+    },
+    "exampleSynonym": {
+      "word": "tributo",
+      "text": "Pagó el tributo."
+    }
+  },
+  "dactilografia": {
+    "definition": "Técnica de escribir con un teclado.",
+    "synonyms": [
+      "mecanografía"
+    ],
+    "example": {
+      "word": "dactilografía",
+      "text": "Estudió dactilografía."
+    },
+    "exampleSynonym": {
+      "word": "mecanografía",
+      "text": "Estudió mecanografía."
+    }
+  },
+  "dadiva": {
+    "definition": "Regalo que se da sin pedir nada a cambio.",
+    "synonyms": [
+      "regalo"
+    ],
+    "example": {
+      "word": "dádiva",
+      "text": "Recibió una dádiva."
+    },
+    "exampleSynonym": {
+      "word": "regalo",
+      "text": "Recibió un regalo."
+    }
+  },
+  "daguerrotipo": {
+    "definition": "Fotografía obtenida con un procedimiento antiguo. También, cámara usada para obtenerla.",
+    "synonyms": [
+      "fotografía antigua"
+    ],
+    "example": {
+      "word": "daguerrotipo",
+      "text": "Conservó el daguerrotipo."
+    },
+    "exampleSynonym": {
+      "word": "fotografía antigua",
+      "text": "Conservó la fotografía antigua."
+    }
+  },
+  "dalmata": {
+    "definition": "Lengua de las costas de Dalmacia, hablada hasta el siglo XIX.",
+    "synonyms": [
+      "lengua de Dalmacia"
+    ],
+    "example": {
+      "word": "dálmata",
+      "text": "Estudió el dálmata."
+    },
+    "exampleSynonym": {
+      "word": "lengua de Dalmacia",
+      "text": "Estudió la lengua de Dalmacia."
+    }
+  },
+  "damajuana": {
+    "definition": "Recipiente de cuerpo ancho y cuello corto para guardar líquidos.",
+    "synonyms": [
+      "garrafa"
+    ],
+    "example": {
+      "word": "damajuana",
+      "text": "Llenó la damajuana."
+    },
+    "exampleSynonym": {
+      "word": "garrafa",
+      "text": "Llenó la garrafa."
+    }
+  },
+  "damasquinado": {
+    "definition": "Adorno hecho al insertar hilos de oro o plata en otro metal.",
+    "synonyms": [
+      "adorno de metal"
+    ],
+    "example": {
+      "word": "damasquinado",
+      "text": "Dibujó el damasquinado."
+    },
+    "exampleSynonym": {
+      "word": "adorno de metal",
+      "text": "Dibujó el adorno de metal."
+    }
+  },
+  "damero": {
+    "definition": "Tablero de casillas claras y oscuras alternadas. También, pasatiempo de palabras o plano en cuadrícula.",
+    "synonyms": [
+      "tablero de casillas"
+    ],
+    "example": {
+      "word": "damero",
+      "text": "Preparó el damero."
+    },
+    "exampleSynonym": {
+      "word": "tablero de casillas",
+      "text": "Preparó el tablero de casillas."
+    }
+  },
+  "damerograma": {
+    "definition": "Pasatiempo que forma un texto con letras de palabras que se adivinan.",
+    "synonyms": [
+      "damero"
+    ],
+    "example": {
+      "word": "damerograma",
+      "text": "Resolvió el damerograma."
+    },
+    "exampleSynonym": {
+      "word": "damero",
+      "text": "Resolvió el damero."
+    }
+  },
+  "danzado": {
+    "definition": "Acción de bailar. También, grupo de bailarines de una función.",
+    "synonyms": [
+      "baile"
+    ],
+    "example": {
+      "word": "danzado",
+      "text": "Observó el danzado."
+    },
+    "exampleSynonym": {
+      "word": "baile",
+      "text": "Observó el baile."
+    }
+  },
+  "danzarin": {
+    "definition": "Persona que baila con destreza.",
+    "synonyms": [
+      "bailarín"
+    ],
+    "example": {
+      "word": "danzarín",
+      "text": "Actuó como danzarín."
+    },
+    "exampleSynonym": {
+      "word": "bailarín",
+      "text": "Actuó como bailarín."
+    }
+  },
+  "darico": {
+    "definition": "Moneda persa de oro acuñada por Darío.",
+    "synonyms": [
+      "moneda persa de oro"
+    ],
+    "example": {
+      "word": "darico",
+      "text": "Vio un darico."
+    },
+    "exampleSynonym": {
+      "word": "moneda persa de oro",
+      "text": "Vio una moneda persa de oro."
+    }
+  },
+  "dasonomia": {
+    "definition": "Estudio del cuidado, cultivo y aprovechamiento de los montes.",
+    "synonyms": [
+      "ciencia forestal"
+    ],
+    "example": {
+      "word": "dasonomía",
+      "text": "Estudió dasonomía."
+    },
+    "exampleSynonym": {
+      "word": "ciencia forestal",
+      "text": "Estudió ciencia forestal."
+    }
+  },
+  "dativo": {
+    "definition": "Caso gramatical que suele indicar a quién se dirige algo. También, palabra en ese caso.",
+    "synonyms": [
+      "caso dativo"
+    ],
+    "example": {
+      "word": "dativo",
+      "text": "Reconoció el dativo."
+    },
+    "exampleSynonym": {
+      "word": "caso dativo",
+      "text": "Reconoció el caso dativo."
+    }
+  },
+  "decagono": {
+    "definition": "Figura de diez lados y diez ángulos.",
+    "synonyms": [
+      "polígono de diez lados"
+    ],
+    "example": {
+      "word": "decágono",
+      "text": "Dibujó un decágono."
+    },
+    "exampleSynonym": {
+      "word": "polígono de diez lados",
+      "text": "Dibujó un polígono de diez lados."
+    }
+  },
+  "decagramo": {
+    "definition": "Unidad de masa igual a diez gramos. Su símbolo es dag.",
+    "synonyms": [
+      "diez gramos"
+    ],
+    "example": {
+      "word": "decagramo",
+      "text": "Pesó un decagramo."
+    },
+    "exampleSynonym": {
+      "word": "diez gramos",
+      "text": "Pesó diez gramos."
+    }
+  },
+  "decalitro": {
+    "definition": "Unidad de capacidad igual a diez litros. Su símbolo es dal.",
+    "synonyms": [
+      "diez litros"
+    ],
+    "example": {
+      "word": "decalitro",
+      "text": "Midió un decalitro."
+    },
+    "exampleSynonym": {
+      "word": "diez litros",
+      "text": "Midió diez litros."
+    }
+  },
+  "decalogo": {
+    "definition": "Los diez mandamientos de la ley de Dios. También, consejos básicos sobre un tema.",
+    "synonyms": [
+      "mandamientos"
+    ],
+    "example": {
+      "word": "decálogo",
+      "text": "Leyó el decálogo religioso."
+    },
+    "exampleSynonym": {
+      "word": "mandamientos",
+      "text": "Leyó los mandamientos religiosos."
+    }
+  },
+  "decametro": {
+    "definition": "Unidad de longitud igual a diez metros. Su símbolo es dam.",
+    "synonyms": [
+      "diez metros"
+    ],
+    "example": {
+      "word": "decámetro",
+      "text": "Midió un decámetro."
+    },
+    "exampleSynonym": {
+      "word": "diez metros",
+      "text": "Midió diez metros."
+    }
+  },
+  "decapado": {
+    "definition": "Proceso de quitar la capa que cubre un objeto.",
+    "synonyms": [
+      "retirada del recubrimiento"
+    ],
+    "example": {
+      "word": "decapado",
+      "text": "Terminó el decapado."
+    },
+    "exampleSynonym": {
+      "word": "retirada del recubrimiento",
+      "text": "Terminó la retirada del recubrimiento."
+    }
+  },
+  "decendida": {
+    "definition": "Bajada. Antes también nombraba una expedición con desembarco.",
+    "synonyms": [
+      "descenso"
+    ],
+    "example": {
+      "word": "decendida",
+      "text": "Describió la decendida."
+    },
+    "exampleSynonym": {
+      "word": "descenso",
+      "text": "Describió el descenso."
+    }
+  },
+  "decenio": {
+    "definition": "Período de diez años.",
+    "synonyms": [
+      "década"
+    ],
+    "example": {
+      "word": "decenio",
+      "text": "Pasó un decenio."
+    },
+    "exampleSynonym": {
+      "word": "década",
+      "text": "Pasó una década."
+    }
+  },
+  "dechado": {
+    "definition": "Ejemplo que se toma como modelo. También, muestra de costura o bordado para copiar.",
+    "synonyms": [
+      "modelo"
+    ],
+    "example": {
+      "word": "dechado",
+      "text": "Era un dechado de paciencia."
+    },
+    "exampleSynonym": {
+      "word": "modelo",
+      "text": "Era un modelo de paciencia."
+    }
+  },
+  "decibelio": {
+    "definition": "Unidad que mide niveles de sonido. Su símbolo es dB.",
+    "synonyms": [
+      "decibel"
+    ],
+    "example": {
+      "word": "decibelio",
+      "text": "Midió un decibelio."
+    },
+    "exampleSynonym": {
+      "word": "decibel",
+      "text": "Midió un decibel."
+    }
+  },
+  "decigramo": {
+    "definition": "Unidad de masa igual a una décima parte de un gramo. Su símbolo es dg.",
+    "synonyms": [
+      "décima parte de un gramo"
+    ],
+    "example": {
+      "word": "decigramo",
+      "text": "Pesó un decigramo."
+    },
+    "exampleSynonym": {
+      "word": "décima parte de un gramo",
+      "text": "Pesó una décima parte de un gramo."
+    }
+  },
+  "decilitro": {
+    "definition": "Unidad de volumen igual a una décima parte de un litro. Su símbolo es dl.",
+    "synonyms": [
+      "décima parte de un litro"
+    ],
+    "example": {
+      "word": "decilitro",
+      "text": "Midió un decilitro."
+    },
+    "exampleSynonym": {
+      "word": "décima parte de un litro",
+      "text": "Midió una décima parte de un litro."
+    }
+  },
+  "decimetro": {
+    "definition": "Unidad de longitud igual a una décima parte de un metro. Su símbolo es dm.",
+    "synonyms": [
+      "décima parte de un metro"
+    ],
+    "example": {
+      "word": "decímetro",
+      "text": "Midió un decímetro."
+    },
+    "exampleSynonym": {
+      "word": "décima parte de un metro",
+      "text": "Midió una décima parte de un metro."
+    }
+  },
+  "deiforme": {
+    "definition": "Que tiene forma de una divinidad. Se usa en poesía.",
+    "synonyms": [
+      "semejante a una deidad"
+    ],
+    "example": {
+      "word": "deiforme",
+      "text": "Describió una figura deiforme."
+    },
+    "exampleSynonym": {
+      "word": "semejante a una deidad",
+      "text": "Describió una figura semejante a una deidad."
+    }
+  },
+  "denostada": {
+    "definition": "Insulto u ofensa. Es una palabra antigua.",
+    "synonyms": [
+      "injuria"
+    ],
+    "example": {
+      "word": "denostada",
+      "text": "Recibió una denostada."
+    },
+    "exampleSynonym": {
+      "word": "injuria",
+      "text": "Recibió una injuria."
+    }
+  },
+  "dentezuelo": {
+    "definition": "Diente pequeño.",
+    "synonyms": [
+      "dientecillo"
+    ],
+    "example": {
+      "word": "dentezuelo",
+      "text": "Vio un dentezuelo."
+    },
+    "exampleSynonym": {
+      "word": "dientecillo",
+      "text": "Vio un dientecillo."
+    }
+  },
+  "dentudo": {
+    "definition": "Que tiene dientes muy grandes o salientes.",
+    "synonyms": [
+      "dentón"
+    ],
+    "example": {
+      "word": "dentudo",
+      "text": "Era un personaje dentudo."
+    },
+    "exampleSynonym": {
+      "word": "dentón",
+      "text": "Era un personaje dentón."
+    }
+  },
+  "deportismo": {
+    "definition": "Afición a practicar deportes.",
+    "synonyms": [
+      "afición deportiva"
+    ],
+    "example": {
+      "word": "deportismo",
+      "text": "Habló de su deportismo."
+    },
+    "exampleSynonym": {
+      "word": "afición deportiva",
+      "text": "Habló de su afición deportiva."
+    }
+  },
+  "depuradora": {
+    "definition": "Aparato o instalación que limpia algo, especialmente el agua.",
+    "synonyms": [
+      "planta depuradora"
+    ],
+    "example": {
+      "word": "depuradora",
+      "text": "Visitaron la depuradora."
+    },
+    "exampleSynonym": {
+      "word": "planta depuradora",
+      "text": "Visitaron la planta depuradora."
+    }
+  },
+  "derechura": {
+    "definition": "Cualidad de quien actúa con rectitud. También tuvo otros usos antiguos.",
+    "synonyms": [
+      "rectitud"
+    ],
+    "example": {
+      "word": "derechura",
+      "text": "Elogió su derechura."
+    },
+    "exampleSynonym": {
+      "word": "rectitud",
+      "text": "Elogió su rectitud."
+    }
+  },
+  "derogador": {
+    "definition": "Que deja sin efecto una ley o norma.",
+    "synonyms": [
+      "que deroga"
+    ],
+    "example": {
+      "word": "derogador",
+      "text": "Aprobó un decreto derogador."
+    },
+    "exampleSynonym": {
+      "word": "que deroga",
+      "text": "Aprobó un decreto que deroga la norma."
+    }
+  },
+  "derredor": {
+    "definition": "Contorno de algo.",
+    "synonyms": [
+      "contorno"
+    ],
+    "example": {
+      "word": "derredor",
+      "text": "Miró el derredor de la plaza."
+    },
+    "exampleSynonym": {
+      "word": "contorno",
+      "text": "Miró el contorno de la plaza."
+    }
+  },
+  "derrubio": {
+    "definition": "Caída de tierra al desmoronarse. También, tierra caída.",
+    "synonyms": [
+      "desmoronamiento"
+    ],
+    "example": {
+      "word": "derrubio",
+      "text": "Observó el derrubio."
+    },
+    "exampleSynonym": {
+      "word": "desmoronamiento",
+      "text": "Observó el desmoronamiento."
+    }
+  },
+  "derviche": {
+    "definition": "Miembro de una comunidad religiosa musulmana.",
+    "synonyms": [
+      "monje musulmán"
+    ],
+    "example": {
+      "word": "derviche",
+      "text": "Conoció a un derviche."
+    },
+    "exampleSynonym": {
+      "word": "monje musulmán",
+      "text": "Conoció a un monje musulmán."
+    }
+  },
+  "desaire": {
+    "definition": "Falta de atención o cortesía hacia alguien.",
+    "synonyms": [
+      "descortesía"
+    ],
+    "example": {
+      "word": "desaire",
+      "text": "Tomó el gesto como un desaire."
+    },
+    "exampleSynonym": {
+      "word": "descortesía",
+      "text": "Tomó el gesto como una descortesía."
+    }
+  },
+  "desajuste": {
+    "definition": "Pérdida del ajuste o del orden.",
+    "synonyms": [
+      "desarreglo"
+    ],
+    "example": {
+      "word": "desajuste",
+      "text": "Detectó un desajuste."
+    },
+    "exampleSynonym": {
+      "word": "desarreglo",
+      "text": "Detectó un desarreglo."
+    }
+  },
+  "desaliento": {
+    "definition": "Pérdida de ánimo o de fuerzas.",
+    "synonyms": [
+      "desánimo"
+    ],
+    "example": {
+      "word": "desaliento",
+      "text": "Sintió desaliento."
+    },
+    "exampleSynonym": {
+      "word": "desánimo",
+      "text": "Sintió desánimo."
+    }
+  },
+  "desalinizadora": {
+    "definition": "Instalación que quita la sal del agua del mar.",
+    "synonyms": [
+      "desaladora"
+    ],
+    "example": {
+      "word": "desalinizadora",
+      "text": "Visitó la desalinizadora."
+    },
+    "exampleSynonym": {
+      "word": "desaladora",
+      "text": "Visitó la desaladora."
+    }
+  },
+  "desamor": {
+    "definition": "Falta de amor o cariño. También, pérdida del afecto.",
+    "synonyms": [
+      "desafecto"
+    ],
+    "example": {
+      "word": "desamor",
+      "text": "Sufrió por el desamor."
+    },
+    "exampleSynonym": {
+      "word": "desafecto",
+      "text": "Sufrió por el desafecto."
+    }
+  },
+  "desanimo": {
+    "definition": "Falta de ánimo, entusiasmo o fuerzas.",
+    "synonyms": [
+      "desaliento"
+    ],
+    "example": {
+      "word": "desánimo",
+      "text": "Sintió desánimo."
+    },
+    "exampleSynonym": {
+      "word": "desaliento",
+      "text": "Sintió desaliento."
+    }
+  },
+  "desapego": {
+    "definition": "Falta de interés o cariño por algo o alguien.",
+    "synonyms": [
+      "distanciamiento"
+    ],
+    "example": {
+      "word": "desapego",
+      "text": "Mostró desapego."
+    },
+    "exampleSynonym": {
+      "word": "distanciamiento",
+      "text": "Mostró distanciamiento."
+    }
+  },
+  "desarraigo": {
+    "definition": "Pérdida de los vínculos con un lugar o una comunidad.",
+    "synonyms": [
+      "desarraigamiento"
+    ],
+    "example": {
+      "word": "desarraigo",
+      "text": "Sufrió el desarraigo."
+    },
+    "exampleSynonym": {
+      "word": "desarraigamiento",
+      "text": "Sufrió el desarraigamiento."
+    }
+  },
+  "desarrapado": {
+    "definition": "Que lleva ropa rota o muy gastada. También, persona muy pobre.",
+    "synonyms": [
+      "andrajoso"
+    ],
+    "example": {
+      "word": "desarrapado",
+      "text": "Parecía desarrapado."
+    },
+    "exampleSynonym": {
+      "word": "andrajoso",
+      "text": "Parecía andrajoso."
+    }
+  }
+}
