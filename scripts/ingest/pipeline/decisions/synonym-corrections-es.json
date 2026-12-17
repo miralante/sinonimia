@@ -259087,9 +259087,7 @@
   },
   {
     "entry": "aninarse",
-    "remove": [
-      "aniñarse"
-    ],
+    "remove": [],
     "set": {
       "definition": "Adoptar acciones, comportamiento o aspecto propios de un niño.",
       "synonyms": [
