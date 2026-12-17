@@ -1,0 +1,1402 @@
+{
+  "agotante": {
+    "definition": "Que cansa mucho.",
+    "synonyms": [
+      "agotador"
+    ],
+    "example": {
+      "word": "agotante",
+      "text": "Fue un viaje agotante."
+    },
+    "exampleSynonym": {
+      "word": "agotador",
+      "text": "Fue un viaje agotador."
+    }
+  },
+  "antiestres": {
+    "definition": "Que ayuda a reducir el estrés.",
+    "synonyms": [
+      "que reduce el estrés"
+    ],
+    "example": {
+      "word": "antiestrés",
+      "text": "Era una actividad antiestrés."
+    },
+    "exampleSynonym": {
+      "word": "que reduce el estrés",
+      "text": "Era una actividad que reduce el estrés."
+    }
+  },
+  "antisolar": {
+    "definition": "Que protege de los efectos del sol.",
+    "synonyms": [
+      "protector frente al sol"
+    ],
+    "example": {
+      "word": "antisolar",
+      "text": "Usó un producto antisolar."
+    },
+    "exampleSynonym": {
+      "word": "protector frente al sol",
+      "text": "Usó un producto protector frente al sol."
+    }
+  },
+  "anorante": {
+    "definition": "Que echa de menos a alguien o algo.",
+    "synonyms": [
+      "nostálgico"
+    ],
+    "example": {
+      "word": "añorante",
+      "text": "Se mostró añorante."
+    },
+    "exampleSynonym": {
+      "word": "nostálgico",
+      "text": "Se mostró nostálgico."
+    }
+  },
+  "aplaciente": {
+    "definition": "Que agrada o da placer.",
+    "synonyms": [
+      "agradable"
+    ],
+    "example": {
+      "word": "aplaciente",
+      "text": "Fue un sonido aplaciente."
+    },
+    "exampleSynonym": {
+      "word": "agradable",
+      "text": "Fue un sonido agradable."
+    }
+  },
+  "apostante": {
+    "definition": "Que apuesta. También nombra a quien hace una apuesta.",
+    "synonyms": [
+      "que apuesta"
+    ],
+    "example": {
+      "word": "apostante",
+      "text": "Era un participante apostante."
+    },
+    "exampleSynonym": {
+      "word": "que apuesta",
+      "text": "Era un participante que apuesta."
+    }
+  },
+  "arboricida": {
+    "definition": "Que destruye árboles. También nombra a quien lo hace.",
+    "synonyms": [
+      "que destruye árboles"
+    ],
+    "example": {
+      "word": "arboricida",
+      "text": "Era un producto arboricida."
+    },
+    "exampleSynonym": {
+      "word": "que destruye árboles",
+      "text": "Era un producto que destruye árboles."
+    }
+  },
+  "arrastrante": {
+    "definition": "Que arrastra algo.",
+    "synonyms": [
+      "que tira de algo"
+    ],
+    "example": {
+      "word": "arrastrante",
+      "text": "Era una fuerza arrastrante."
+    },
+    "exampleSynonym": {
+      "word": "que tira de algo",
+      "text": "Era una fuerza que tira de algo."
+    }
+  },
+  "arrobador": {
+    "definition": "Que despierta una admiración muy intensa.",
+    "synonyms": [
+      "cautivador"
+    ],
+    "example": {
+      "word": "arrobador",
+      "text": "Fue un paisaje arrobador."
+    },
+    "exampleSynonym": {
+      "word": "cautivador",
+      "text": "Fue un paisaje cautivador."
+    }
+  },
+  "biauricular": {
+    "definition": "Que se relaciona con los dos oídos.",
+    "synonyms": [
+      "de ambos oídos"
+    ],
+    "example": {
+      "word": "biauricular",
+      "text": "Era una medida biauricular."
+    },
+    "exampleSynonym": {
+      "word": "de ambos oídos",
+      "text": "Era una medida de ambos oídos."
+    }
+  },
+  "bienoliente": {
+    "definition": "Que tiene un olor agradable.",
+    "synonyms": [
+      "con olor agradable"
+    ],
+    "example": {
+      "word": "bienoliente",
+      "text": "Era una flor bienoliente."
+    },
+    "exampleSynonym": {
+      "word": "con olor agradable",
+      "text": "Era una flor con olor agradable."
+    }
+  },
+  "chispeante": {
+    "definition": "Que muestra alegría o ingenio.",
+    "synonyms": [
+      "animado"
+    ],
+    "example": {
+      "word": "chispeante",
+      "text": "Fue un comentario chispeante."
+    },
+    "exampleSynonym": {
+      "word": "animado",
+      "text": "Fue un comentario animado."
+    }
+  },
+  "circumpolar": {
+    "definition": "Que rodea uno de los polos.",
+    "synonyms": [
+      "que rodea el polo"
+    ],
+    "example": {
+      "word": "circumpolar",
+      "text": "Era una región circumpolar."
+    },
+    "exampleSynonym": {
+      "word": "que rodea el polo",
+      "text": "Era una región que rodea el polo."
+    }
+  },
+  "codiciable": {
+    "definition": "Que muchos desean tener.",
+    "synonyms": [
+      "deseable"
+    ],
+    "example": {
+      "word": "codiciable",
+      "text": "Era un premio codiciable."
+    },
+    "exampleSynonym": {
+      "word": "deseable",
+      "text": "Era un premio deseable."
+    }
+  },
+  "comenzante": {
+    "definition": "Que está empezando.",
+    "synonyms": [
+      "que empieza"
+    ],
+    "example": {
+      "word": "comenzante",
+      "text": "Era un escritor comenzante."
+    },
+    "exampleSynonym": {
+      "word": "que empieza",
+      "text": "Era un escritor que empieza."
+    }
+  },
+  "condonante": {
+    "definition": "Que perdona una falta o una deuda.",
+    "synonyms": [
+      "que perdona"
+    ],
+    "example": {
+      "word": "condonante",
+      "text": "Era una persona condonante."
+    },
+    "exampleSynonym": {
+      "word": "que perdona",
+      "text": "Era una persona que perdona."
+    }
+  },
+  "confinante": {
+    "definition": "Que comparte un límite con otro lugar.",
+    "synonyms": [
+      "contiguo"
+    ],
+    "example": {
+      "word": "confinante",
+      "text": "Era un terreno confinante."
+    },
+    "exampleSynonym": {
+      "word": "contiguo",
+      "text": "Era un terreno contiguo."
+    }
+  },
+  "congenial": {
+    "definition": "Que encaja con la forma de ser de alguien. También significa innato.",
+    "synonyms": [
+      "adecuada a su forma de ser"
+    ],
+    "example": {
+      "word": "congenial",
+      "text": "Era una tarea congenial."
+    },
+    "exampleSynonym": {
+      "word": "adecuada a su forma de ser",
+      "text": "Era una tarea adecuada a su forma de ser."
+    }
+  },
+  "constelar": {
+    "definition": "Formar una figura con un grupo de estrellas.",
+    "synonyms": [
+      "formar una constelación"
+    ],
+    "example": {
+      "word": "constelar",
+      "text": "Las estrellas pueden constelar el cielo."
+    },
+    "exampleSynonym": {
+      "word": "formar una constelación",
+      "text": "Las estrellas pueden formar una constelación."
+    }
+  },
+  "contaminante": {
+    "definition": "Que ensucia o daña el aire, agua o suelo.",
+    "synonyms": [
+      "que contamina"
+    ],
+    "example": {
+      "word": "contaminante",
+      "text": "Era un producto contaminante."
+    },
+    "exampleSynonym": {
+      "word": "que contamina",
+      "text": "Era un producto que contamina."
+    }
+  },
+  "corroborante": {
+    "definition": "Que confirma algo. También describe lo que fortalece.",
+    "synonyms": [
+      "que confirma"
+    ],
+    "example": {
+      "word": "corroborante",
+      "text": "Era una prueba corroborante."
+    },
+    "exampleSynonym": {
+      "word": "que confirma",
+      "text": "Era una prueba que confirma el dato."
+    }
+  },
+  "coruscante": {
+    "definition": "Que brilla con destellos.",
+    "synonyms": [
+      "brillante"
+    ],
+    "example": {
+      "word": "coruscante",
+      "text": "Era una luz coruscante."
+    },
+    "exampleSynonym": {
+      "word": "brillante",
+      "text": "Era una luz brillante."
+    }
+  },
+  "cuadrienal": {
+    "definition": "Que ocurre cada cuatro años.",
+    "synonyms": [
+      "cuatrienal"
+    ],
+    "example": {
+      "word": "cuadrienal",
+      "text": "Era una reunión cuadrienal."
+    },
+    "exampleSynonym": {
+      "word": "cuatrienal",
+      "text": "Era una reunión cuatrienal."
+    }
+  },
+  "decenal": {
+    "definition": "Que dura diez años o sucede cada diez años.",
+    "synonyms": [
+      "de diez años"
+    ],
+    "example": {
+      "word": "decenal",
+      "text": "Era un plan decenal."
+    },
+    "exampleSynonym": {
+      "word": "de diez años",
+      "text": "Era un plan de diez años."
+    }
+  },
+  "declinante": {
+    "definition": "Que disminuye poco a poco.",
+    "synonyms": [
+      "decreciente"
+    ],
+    "example": {
+      "word": "declinante",
+      "text": "Era una luz declinante."
+    },
+    "exampleSynonym": {
+      "word": "decreciente",
+      "text": "Era una luz decreciente."
+    }
+  },
+  "deprecante": {
+    "definition": "Que muestra desaprobación o pide algo con humildad.",
+    "synonyms": [
+      "que desaprueba"
+    ],
+    "example": {
+      "word": "deprecante",
+      "text": "Fue un gesto deprecante."
+    },
+    "exampleSynonym": {
+      "word": "que desaprueba",
+      "text": "Fue un gesto que desaprueba algo."
+    }
+  },
+  "deshidratante": {
+    "definition": "Que quita agua a algo o reseca.",
+    "synonyms": [
+      "secante"
+    ],
+    "example": {
+      "word": "deshidratante",
+      "text": "Era un producto deshidratante."
+    },
+    "exampleSynonym": {
+      "word": "secante",
+      "text": "Era un producto secante."
+    }
+  },
+  "dezmable": {
+    "definition": "Que estaba sujeto al pago del diezmo.",
+    "synonyms": [
+      "sujeta al diezmo"
+    ],
+    "example": {
+      "word": "dezmable",
+      "text": "Era una cosecha dezmable."
+    },
+    "exampleSynonym": {
+      "word": "sujeta al diezmo",
+      "text": "Era una cosecha sujeta al diezmo."
+    }
+  },
+  "difidente": {
+    "definition": "Que desconfía de otras personas.",
+    "synonyms": [
+      "desconfiado"
+    ],
+    "example": {
+      "word": "difidente",
+      "text": "Era un vecino difidente."
+    },
+    "exampleSynonym": {
+      "word": "desconfiado",
+      "text": "Era un vecino desconfiado."
+    }
+  },
+  "dogmatizante": {
+    "definition": "Que presenta sus ideas como verdades indiscutibles.",
+    "synonyms": [
+      "que impone dogmas"
+    ],
+    "example": {
+      "word": "dogmatizante",
+      "text": "Era un discurso dogmatizante."
+    },
+    "exampleSynonym": {
+      "word": "que impone dogmas",
+      "text": "Era un discurso que impone dogmas."
+    }
+  },
+  "eclesial": {
+    "definition": "Que pertenece a la Iglesia o se relaciona con ella.",
+    "synonyms": [
+      "de la Iglesia"
+    ],
+    "example": {
+      "word": "eclesial",
+      "text": "Era una comunidad eclesial."
+    },
+    "exampleSynonym": {
+      "word": "de la Iglesia",
+      "text": "Era una comunidad de la Iglesia."
+    }
+  },
+  "embotir": {
+    "definition": "Llenar algo hueco o meter una cosa en otra. Es una forma antigua de embutir.",
+    "synonyms": [
+      "embutir"
+    ],
+    "example": {
+      "word": "embotir",
+      "text": "Decidió embotir la pieza."
+    },
+    "exampleSynonym": {
+      "word": "embutir",
+      "text": "Decidió embutir la pieza."
+    }
+  },
+  "energizante": {
+    "definition": "Que aporta energía o estimula.",
+    "synonyms": [
+      "estimulante"
+    ],
+    "example": {
+      "word": "energizante",
+      "text": "Era una bebida energizante."
+    },
+    "exampleSynonym": {
+      "word": "estimulante",
+      "text": "Era una bebida estimulante."
+    }
+  },
+  "estomagante": {
+    "definition": "Que causa mucho disgusto o rechazo.",
+    "synonyms": [
+      "repugnante"
+    ],
+    "example": {
+      "word": "estomagante",
+      "text": "Fue un gesto estomagante."
+    },
+    "exampleSynonym": {
+      "word": "repugnante",
+      "text": "Fue un gesto repugnante."
+    }
+  },
+  "extracontractual": {
+    "definition": "Que ocurre fuera de un contrato.",
+    "synonyms": [
+      "ajena al contrato"
+    ],
+    "example": {
+      "word": "extracontractual",
+      "text": "Era una obligación extracontractual."
+    },
+    "exampleSynonym": {
+      "word": "ajena al contrato",
+      "text": "Era una obligación ajena al contrato."
+    }
+  },
+  "fontal": {
+    "definition": "Que nace de una fuente de agua.",
+    "synonyms": [
+      "de manantial"
+    ],
+    "example": {
+      "word": "fontal",
+      "text": "Era agua fontal."
+    },
+    "exampleSynonym": {
+      "word": "de manantial",
+      "text": "Era agua de manantial."
+    }
+  },
+  "futurible": {
+    "definition": "Que podría ocurrir si se cumplen ciertas condiciones.",
+    "synonyms": [
+      "posible"
+    ],
+    "example": {
+      "word": "futurible",
+      "text": "Era un cambio futurible."
+    },
+    "exampleSynonym": {
+      "word": "posible",
+      "text": "Era un cambio posible."
+    }
+  },
+  "globalizante": {
+    "definition": "Que reúne o integra distintos lugares o aspectos.",
+    "synonyms": [
+      "que integra"
+    ],
+    "example": {
+      "word": "globalizante",
+      "text": "Era una visión globalizante."
+    },
+    "exampleSynonym": {
+      "word": "que integra",
+      "text": "Era una visión que integra varios aspectos."
+    }
+  },
+  "inelegante": {
+    "definition": "Que carece de elegancia.",
+    "synonyms": [
+      "poco elegante"
+    ],
+    "example": {
+      "word": "inelegante",
+      "text": "Fue un gesto inelegante."
+    },
+    "exampleSynonym": {
+      "word": "poco elegante",
+      "text": "Fue un gesto poco elegante."
+    }
+  },
+  "infamante": {
+    "definition": "Que daña la reputación de alguien.",
+    "synonyms": [
+      "deshonrosa"
+    ],
+    "example": {
+      "word": "infamante",
+      "text": "Fue una acusación infamante."
+    },
+    "exampleSynonym": {
+      "word": "deshonrosa",
+      "text": "Fue una acusación deshonrosa."
+    }
+  },
+  "intercelular": {
+    "definition": "Que está o sucede entre las células.",
+    "synonyms": [
+      "entre células"
+    ],
+    "example": {
+      "word": "intercelular",
+      "text": "Era un espacio intercelular."
+    },
+    "exampleSynonym": {
+      "word": "entre células",
+      "text": "Era un espacio entre células."
+    }
+  },
+  "interlineal": {
+    "definition": "Que está escrito entre las líneas de un texto.",
+    "synonyms": [
+      "entre líneas"
+    ],
+    "example": {
+      "word": "interlineal",
+      "text": "Era una nota interlineal."
+    },
+    "exampleSynonym": {
+      "word": "entre líneas",
+      "text": "Era una nota entre líneas."
+    }
+  },
+  "interpelante": {
+    "definition": "Que pide a alguien una respuesta o explicación.",
+    "synonyms": [
+      "que pregunta"
+    ],
+    "example": {
+      "word": "interpelante",
+      "text": "Era un diputado interpelante."
+    },
+    "exampleSynonym": {
+      "word": "que pregunta",
+      "text": "Era un diputado que pregunta."
+    }
+  },
+  "irrisible": {
+    "definition": "Que provoca risa o merece desprecio.",
+    "synonyms": [
+      "ridícula"
+    ],
+    "example": {
+      "word": "irrisible",
+      "text": "Era una excusa irrisible."
+    },
+    "exampleSynonym": {
+      "word": "ridícula",
+      "text": "Era una excusa ridícula."
+    }
+  },
+  "iterable": {
+    "definition": "Que un programa puede recorrer elemento por elemento.",
+    "synonyms": [
+      "que se puede recorrer"
+    ],
+    "example": {
+      "word": "iterable",
+      "text": "Era una lista iterable."
+    },
+    "exampleSynonym": {
+      "word": "que se puede recorrer",
+      "text": "Era una lista que se puede recorrer."
+    }
+  },
+  "judicante": {
+    "definition": "Que juzga o decide un asunto.",
+    "synonyms": [
+      "juzgador"
+    ],
+    "example": {
+      "word": "judicante",
+      "text": "Era un órgano judicante."
+    },
+    "exampleSynonym": {
+      "word": "juzgador",
+      "text": "Era un órgano juzgador."
+    }
+  },
+  "larval": {
+    "definition": "Que se relaciona con la etapa de larva.",
+    "synonyms": [
+      "de larva"
+    ],
+    "example": {
+      "word": "larval",
+      "text": "Era una fase larval."
+    },
+    "exampleSynonym": {
+      "word": "de larva",
+      "text": "Era una fase de larva."
+    }
+  },
+  "liminar": {
+    "definition": "Que sirve de paso previo a otra cosa.",
+    "synonyms": [
+      "preliminar"
+    ],
+    "example": {
+      "word": "liminar",
+      "text": "Fue un texto liminar."
+    },
+    "exampleSynonym": {
+      "word": "preliminar",
+      "text": "Fue un texto preliminar."
+    }
+  },
+  "lujuriante": {
+    "definition": "Que crece en gran cantidad y con fuerza.",
+    "synonyms": [
+      "exuberante"
+    ],
+    "example": {
+      "word": "lujuriante",
+      "text": "Era una vegetación lujuriante."
+    },
+    "exampleSynonym": {
+      "word": "exuberante",
+      "text": "Era una vegetación exuberante."
+    }
+  },
+  "maternofilial": {
+    "definition": "Que relaciona a una madre con sus hijos.",
+    "synonyms": [
+      "entre madre e hijos"
+    ],
+    "example": {
+      "word": "maternofilial",
+      "text": "Era un vínculo maternofilial."
+    },
+    "exampleSynonym": {
+      "word": "entre madre e hijos",
+      "text": "Era un vínculo entre madre e hijos."
+    }
+  },
+  "medievalizante": {
+    "definition": "Que imita estilos de la Edad Media.",
+    "synonyms": [
+      "de estilo medieval"
+    ],
+    "example": {
+      "word": "medievalizante",
+      "text": "Era un edificio medievalizante."
+    },
+    "exampleSynonym": {
+      "word": "de estilo medieval",
+      "text": "Era un edificio de estilo medieval."
+    }
+  },
+  "monologante": {
+    "definition": "Que habla sin dar paso a otras personas.",
+    "synonyms": [
+      "que habla solo"
+    ],
+    "example": {
+      "word": "monologante",
+      "text": "Era un orador monologante."
+    },
+    "exampleSynonym": {
+      "word": "que habla solo",
+      "text": "Era un orador que habla solo."
+    }
+  },
+  "multiforme": {
+    "definition": "Que presenta muchas formas distintas.",
+    "synonyms": [
+      "variado"
+    ],
+    "example": {
+      "word": "multiforme",
+      "text": "Era un conjunto multiforme."
+    },
+    "exampleSynonym": {
+      "word": "variado",
+      "text": "Era un conjunto variado."
+    }
+  },
+  "multigrado": {
+    "definition": "Que reúne varios grados o niveles.",
+    "synonyms": [
+      "de varios niveles"
+    ],
+    "example": {
+      "word": "multigrado",
+      "text": "Era una clase multigrado."
+    },
+    "exampleSynonym": {
+      "word": "de varios niveles",
+      "text": "Era una clase de varios niveles."
+    }
+  },
+  "multiplataforma": {
+    "definition": "Que funciona en varios sistemas o plataformas.",
+    "synonyms": [
+      "compatible con varias plataformas"
+    ],
+    "example": {
+      "word": "multiplataforma",
+      "text": "Era una aplicación multiplataforma."
+    },
+    "exampleSynonym": {
+      "word": "compatible con varias plataformas",
+      "text": "Era una aplicación compatible con varias plataformas."
+    }
+  },
+  "multirracial": {
+    "definition": "Que reúne personas de varios grupos raciales.",
+    "synonyms": [
+      "plurirracial"
+    ],
+    "example": {
+      "word": "multirracial",
+      "text": "Era una comunidad multirracial."
+    },
+    "exampleSynonym": {
+      "word": "plurirracial",
+      "text": "Era una comunidad plurirracial."
+    }
+  },
+  "observante": {
+    "definition": "Que cumple con cuidado una norma o práctica.",
+    "synonyms": [
+      "cumplidor"
+    ],
+    "example": {
+      "word": "observante",
+      "text": "Era un vecino observante."
+    },
+    "exampleSynonym": {
+      "word": "cumplidor",
+      "text": "Era un vecino cumplidor."
+    }
+  },
+  "obsolescente": {
+    "definition": "Que está dejando de usarse.",
+    "synonyms": [
+      "en desuso"
+    ],
+    "example": {
+      "word": "obsolescente",
+      "text": "Era una tecnología obsolescente."
+    },
+    "exampleSynonym": {
+      "word": "en desuso",
+      "text": "Era una tecnología en desuso."
+    }
+  },
+  "occidentalizante": {
+    "definition": "Que promueve costumbres y formas de vida occidentales.",
+    "synonyms": [
+      "que promueve costumbres occidentales"
+    ],
+    "example": {
+      "word": "occidentalizante",
+      "text": "Era una tendencia occidentalizante."
+    },
+    "exampleSynonym": {
+      "word": "que promueve costumbres occidentales",
+      "text": "Era una tendencia que promueve costumbres occidentales."
+    }
+  },
+  "ofuscante": {
+    "definition": "Que deslumbra o causa confusión.",
+    "synonyms": [
+      "confuso"
+    ],
+    "example": {
+      "word": "ofuscante",
+      "text": "Era un argumento ofuscante."
+    },
+    "exampleSynonym": {
+      "word": "confuso",
+      "text": "Era un argumento confuso."
+    }
+  },
+  "paraoficial": {
+    "definition": "Que funciona como oficial sin tener ese rango.",
+    "synonyms": [
+      "semioficial"
+    ],
+    "example": {
+      "word": "paraoficial",
+      "text": "Fue una visita paraoficial."
+    },
+    "exampleSynonym": {
+      "word": "semioficial",
+      "text": "Fue una visita semioficial."
+    }
+  },
+  "posindustrial": {
+    "definition": "Que corresponde a una sociedad después de su industrialización.",
+    "synonyms": [
+      "de después de la industrialización"
+    ],
+    "example": {
+      "word": "posindustrial",
+      "text": "Era una sociedad posindustrial."
+    },
+    "exampleSynonym": {
+      "word": "de después de la industrialización",
+      "text": "Era una sociedad de después de la industrialización."
+    }
+  },
+  "prestante": {
+    "definition": "Que destaca por sus cualidades o méritos.",
+    "synonyms": [
+      "notable"
+    ],
+    "example": {
+      "word": "prestante",
+      "text": "Era un alumno prestante."
+    },
+    "exampleSynonym": {
+      "word": "notable",
+      "text": "Era un alumno notable."
+    }
+  },
+  "previdente": {
+    "definition": "Que se prepara para lo que podría pasar.",
+    "synonyms": [
+      "prudente"
+    ],
+    "example": {
+      "word": "previdente",
+      "text": "Era un vecino previdente."
+    },
+    "exampleSynonym": {
+      "word": "prudente",
+      "text": "Era un vecino prudente."
+    }
+  },
+  "protuberante": {
+    "definition": "Que sobresale y forma un bulto.",
+    "synonyms": [
+      "saliente"
+    ],
+    "example": {
+      "word": "protuberante",
+      "text": "Era una parte protuberante."
+    },
+    "exampleSynonym": {
+      "word": "saliente",
+      "text": "Era una parte saliente."
+    }
+  },
+  "rahez": {
+    "definition": "Que merece desprecio por su conducta.",
+    "synonyms": [
+      "despreciable"
+    ],
+    "example": {
+      "word": "rahez",
+      "text": "Fue un acto rahez."
+    },
+    "exampleSynonym": {
+      "word": "despreciable",
+      "text": "Fue un acto despreciable."
+    }
+  },
+  "referencial": {
+    "definition": "Que sirve para comparar u orientar.",
+    "synonyms": [
+      "orientativo"
+    ],
+    "example": {
+      "word": "referencial",
+      "text": "Era un valor referencial."
+    },
+    "exampleSynonym": {
+      "word": "orientativo",
+      "text": "Era un valor orientativo."
+    }
+  },
+  "reminiscente": {
+    "definition": "Que hace recordar algo de otra época.",
+    "synonyms": [
+      "que recuerda"
+    ],
+    "example": {
+      "word": "reminiscente",
+      "text": "Era un estilo reminiscente del pasado."
+    },
+    "exampleSynonym": {
+      "word": "que recuerda",
+      "text": "Era un estilo que recuerda al pasado."
+    }
+  },
+  "resolvente": {
+    "definition": "Que ayuda a resolver una dificultad.",
+    "synonyms": [
+      "que da solución"
+    ],
+    "example": {
+      "word": "resolvente",
+      "text": "Era una medida resolvente."
+    },
+    "exampleSynonym": {
+      "word": "que da solución",
+      "text": "Era una medida que da solución al problema."
+    }
+  },
+  "rusiente": {
+    "definition": "Que brilla al rojo por el calor.",
+    "synonyms": [
+      "candente"
+    ],
+    "example": {
+      "word": "rusiente",
+      "text": "Era un metal rusiente."
+    },
+    "exampleSynonym": {
+      "word": "candente",
+      "text": "Era un metal candente."
+    }
+  },
+  "sentimentaloide": {
+    "definition": "Que expresa sentimientos con exageración.",
+    "synonyms": [
+      "melodramático"
+    ],
+    "example": {
+      "word": "sentimentaloide",
+      "text": "Fue un relato sentimentaloide."
+    },
+    "exampleSynonym": {
+      "word": "melodramático",
+      "text": "Fue un relato melodramático."
+    }
+  },
+  "sobrenadante": {
+    "definition": "Que queda flotando sobre un líquido.",
+    "synonyms": [
+      "flotante"
+    ],
+    "example": {
+      "word": "sobrenadante",
+      "text": "Era una capa sobrenadante."
+    },
+    "exampleSynonym": {
+      "word": "flotante",
+      "text": "Era una capa flotante."
+    }
+  },
+  "solerte": {
+    "definition": "Que entiende rápido una situación y sabe actuar.",
+    "synonyms": [
+      "sagaz"
+    ],
+    "example": {
+      "word": "solerte",
+      "text": "Era un vecino solerte."
+    },
+    "exampleSynonym": {
+      "word": "sagaz",
+      "text": "Era un vecino sagaz."
+    }
+  },
+  "suavizante": {
+    "definition": "Que hace algo más suave. También es el producto que lo hace.",
+    "synonyms": [
+      "que suaviza"
+    ],
+    "example": {
+      "word": "suavizante",
+      "text": "Era un producto suavizante."
+    },
+    "exampleSynonym": {
+      "word": "que suaviza",
+      "text": "Era un producto que suaviza la ropa."
+    }
+  },
+  "termoestable": {
+    "definition": "Que mantiene sus propiedades con cambios de temperatura.",
+    "synonyms": [
+      "estable con el calor"
+    ],
+    "example": {
+      "word": "termoestable",
+      "text": "Era un material termoestable."
+    },
+    "exampleSynonym": {
+      "word": "estable con el calor",
+      "text": "Era un material estable con el calor."
+    }
+  },
+  "tricenal": {
+    "definition": "Que dura treinta años o se repite cada treinta años.",
+    "synonyms": [
+      "de treinta años"
+    ],
+    "example": {
+      "word": "tricenal",
+      "text": "Era un plan tricenal."
+    },
+    "exampleSynonym": {
+      "word": "de treinta años",
+      "text": "Era un plan de treinta años."
+    }
+  },
+  "undular": {
+    "definition": "Formar ondas o moverse como ellas.",
+    "synonyms": [
+      "ondular"
+    ],
+    "example": {
+      "word": "undular",
+      "text": "El agua empezó a undular."
+    },
+    "exampleSynonym": {
+      "word": "ondular",
+      "text": "El agua empezó a ondular."
+    }
+  },
+  "vestigial": {
+    "definition": "Que queda como resto y tiene poca función.",
+    "synonyms": [
+      "rudimentario"
+    ],
+    "example": {
+      "word": "vestigial",
+      "text": "Era un órgano vestigial."
+    },
+    "exampleSynonym": {
+      "word": "rudimentario",
+      "text": "Era un órgano rudimentario."
+    }
+  },
+  "chocante": {
+    "definition": "Que causa sorpresa o extrañeza.",
+    "synonyms": [
+      "sorprendente"
+    ],
+    "example": {
+      "word": "chocante",
+      "text": "Fue una noticia chocante."
+    },
+    "exampleSynonym": {
+      "word": "sorprendente",
+      "text": "Fue una noticia sorprendente."
+    }
+  },
+  "interestelar": {
+    "definition": "Que existe o sucede entre las estrellas.",
+    "synonyms": [
+      "entre estrellas"
+    ],
+    "example": {
+      "word": "interestelar",
+      "text": "Era una nube interestelar."
+    },
+    "exampleSynonym": {
+      "word": "entre estrellas",
+      "text": "Era una nube entre estrellas."
+    }
+  },
+  "irrevocable": {
+    "definition": "Que ya no se puede anular.",
+    "synonyms": [
+      "definitiva"
+    ],
+    "example": {
+      "word": "irrevocable",
+      "text": "Fue una decisión irrevocable."
+    },
+    "exampleSynonym": {
+      "word": "definitiva",
+      "text": "Fue una decisión definitiva."
+    }
+  },
+  "estimativo": {
+    "definition": "Que sirve para calcular algo aproximadamente.",
+    "synonyms": [
+      "aproximado"
+    ],
+    "example": {
+      "word": "estimativo",
+      "text": "Era un cálculo estimativo."
+    },
+    "exampleSynonym": {
+      "word": "aproximado",
+      "text": "Era un cálculo aproximado."
+    }
+  },
+  "retentivo": {
+    "definition": "Que conserva recuerdos o información.",
+    "synonyms": [
+      "que retiene"
+    ],
+    "example": {
+      "word": "retentiva",
+      "text": "Tenía una memoria retentiva."
+    },
+    "exampleSynonym": {
+      "word": "que retiene",
+      "text": "Tenía una memoria que retiene información."
+    }
+  },
+  "instantanea": {
+    "definition": "Que ocurre o dura solo un instante.",
+    "synonyms": [
+      "momentánea"
+    ],
+    "example": {
+      "word": "instantánea",
+      "text": "Fue una reacción instantánea."
+    },
+    "exampleSynonym": {
+      "word": "momentánea",
+      "text": "Fue una reacción momentánea."
+    }
+  },
+  "dispersor": {
+    "definition": "Que esparce algo.",
+    "synonyms": [
+      "que esparce"
+    ],
+    "example": {
+      "word": "dispersor",
+      "text": "Era un aparato dispersor."
+    },
+    "exampleSynonym": {
+      "word": "que esparce",
+      "text": "Era un aparato que esparce semillas."
+    }
+  },
+  "esquematico": {
+    "definition": "Que muestra las partes principales sin muchos detalles.",
+    "synonyms": [
+      "simplificado"
+    ],
+    "example": {
+      "word": "esquemático",
+      "text": "Era un dibujo esquemático."
+    },
+    "exampleSynonym": {
+      "word": "simplificado",
+      "text": "Era un dibujo simplificado."
+    }
+  },
+  "explicativo": {
+    "definition": "Que ayuda a entender algo.",
+    "synonyms": [
+      "que aclara"
+    ],
+    "example": {
+      "word": "explicativo",
+      "text": "Era un texto explicativo."
+    },
+    "exampleSynonym": {
+      "word": "que aclara",
+      "text": "Era un texto que aclara la duda."
+    }
+  },
+  "habilitante": {
+    "definition": "Que da permiso legal para actuar.",
+    "synonyms": [
+      "que autoriza"
+    ],
+    "example": {
+      "word": "habilitante",
+      "text": "Era una norma habilitante."
+    },
+    "exampleSynonym": {
+      "word": "que autoriza",
+      "text": "Era una norma que autoriza la actividad."
+    }
+  },
+  "limitador": {
+    "definition": "Que pone límites a algo.",
+    "synonyms": [
+      "que limita"
+    ],
+    "example": {
+      "word": "limitador",
+      "text": "Era un dispositivo limitador."
+    },
+    "exampleSynonym": {
+      "word": "que limita",
+      "text": "Era un dispositivo que limita la velocidad."
+    }
+  },
+  "micaceo": {
+    "definition": "Que contiene mica, un mineral brillante.",
+    "synonyms": [
+      "con mica"
+    ],
+    "example": {
+      "word": "micácea",
+      "text": "Era una piedra micácea."
+    },
+    "exampleSynonym": {
+      "word": "con mica",
+      "text": "Era una piedra con mica."
+    }
+  },
+  "ascendente": {
+    "definition": "Que sube. En astrología, indica un punto del cielo al nacer.",
+    "synonyms": [
+      "que asciende"
+    ],
+    "example": {
+      "word": "ascendente",
+      "text": "Era una línea ascendente."
+    },
+    "exampleSynonym": {
+      "word": "que asciende",
+      "text": "Era una línea que asciende."
+    }
+  },
+  "temperamental": {
+    "definition": "Que cambia de ánimo con facilidad.",
+    "synonyms": [
+      "voluble"
+    ],
+    "example": {
+      "word": "temperamental",
+      "text": "Era un artista temperamental."
+    },
+    "exampleSynonym": {
+      "word": "voluble",
+      "text": "Era un artista voluble."
+    }
+  },
+  "formico": {
+    "definition": "Que contiene ácido fórmico o se relaciona con él.",
+    "synonyms": [
+      "relativo al ácido fórmico"
+    ],
+    "example": {
+      "word": "fórmico",
+      "text": "Era un compuesto fórmico."
+    },
+    "exampleSynonym": {
+      "word": "relativo al ácido fórmico",
+      "text": "Era un compuesto relativo al ácido fórmico."
+    }
+  },
+  "discriminador": {
+    "definition": "Que distingue cosas. También describe un trato injusto por alguna característica.",
+    "synonyms": [
+      "que distingue"
+    ],
+    "example": {
+      "word": "discriminador",
+      "text": "Era un criterio discriminador."
+    },
+    "exampleSynonym": {
+      "word": "que distingue",
+      "text": "Era un criterio que distingue los casos."
+    }
+  },
+  "mnemonico": {
+    "definition": "Que ayuda a recordar algo.",
+    "synonyms": [
+      "para recordar"
+    ],
+    "example": {
+      "word": "mnemónica",
+      "text": "Era una regla mnemónica."
+    },
+    "exampleSynonym": {
+      "word": "para recordar",
+      "text": "Era una regla para recordar."
+    }
+  },
+  "modelico": {
+    "definition": "Que sirve de modelo.",
+    "synonyms": [
+      "ejemplar"
+    ],
+    "example": {
+      "word": "modélica",
+      "text": "Era una conducta modélica."
+    },
+    "exampleSynonym": {
+      "word": "ejemplar",
+      "text": "Era una conducta ejemplar."
+    }
+  },
+  "mencionable": {
+    "definition": "Que merece nombrarse al hablar de algo.",
+    "synonyms": [
+      "digno de mención"
+    ],
+    "example": {
+      "word": "mencionable",
+      "text": "Fue un logro mencionable."
+    },
+    "exampleSynonym": {
+      "word": "digno de mención",
+      "text": "Fue un logro digno de mención."
+    }
+  },
+  "multidisciplinar": {
+    "definition": "Que reúne conocimientos de varias materias.",
+    "synonyms": [
+      "de varias materias"
+    ],
+    "example": {
+      "word": "multidisciplinar",
+      "text": "Era un equipo multidisciplinar."
+    },
+    "exampleSynonym": {
+      "word": "de varias materias",
+      "text": "Era un equipo de varias materias."
+    }
+  },
+  "plurianual": {
+    "definition": "Que dura varios años.",
+    "synonyms": [
+      "de varios años"
+    ],
+    "example": {
+      "word": "plurianual",
+      "text": "Era un plan plurianual."
+    },
+    "exampleSynonym": {
+      "word": "de varios años",
+      "text": "Era un plan de varios años."
+    }
+  },
+  "posprandial": {
+    "definition": "Que ocurre después de comer.",
+    "synonyms": [
+      "posterior a la comida"
+    ],
+    "example": {
+      "word": "posprandial",
+      "text": "Era un paseo posprandial."
+    },
+    "exampleSynonym": {
+      "word": "posterior a la comida",
+      "text": "Era un paseo posterior a la comida."
+    }
+  }
+}
