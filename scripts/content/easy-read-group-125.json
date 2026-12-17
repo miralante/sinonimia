@@ -1,0 +1,1402 @@
+{
+  "filacteria": {
+    "definition": "Cinta que lleva una inscripción. Se ve a menudo en pinturas o esculturas.",
+    "synonyms": [
+      "cinta inscrita"
+    ],
+    "example": {
+      "word": "filacteria",
+      "text": "El dibujo muestra una filacteria."
+    },
+    "exampleSynonym": {
+      "word": "cinta inscrita",
+      "text": "El dibujo muestra una cinta inscrita."
+    }
+  },
+  "filantropia": {
+    "definition": "Ayuda a otras personas para mejorar su bienestar. Puede hacerse con donaciones o trabajo voluntario.",
+    "synonyms": [
+      "ayuda a otros"
+    ],
+    "example": {
+      "word": "filantropía",
+      "text": "El libro habla de la filantropía."
+    },
+    "exampleSynonym": {
+      "word": "ayuda a otros",
+      "text": "El libro habla de la ayuda a otros."
+    }
+  },
+  "filatelia": {
+    "definition": "Afición a coleccionar y estudiar sellos de correos.",
+    "synonyms": [
+      "colección de sellos"
+    ],
+    "example": {
+      "word": "filatelia",
+      "text": "Estudia filatelia."
+    },
+    "exampleSynonym": {
+      "word": "colección de sellos",
+      "text": "Estudia la colección de sellos."
+    }
+  },
+  "filatelico": {
+    "definition": "Relacionado con la colección y el estudio de sellos.",
+    "synonyms": [
+      "de sellos"
+    ],
+    "example": {
+      "word": "filatélica",
+      "text": "Visitó una exposición filatélica."
+    },
+    "exampleSynonym": {
+      "word": "de sellos",
+      "text": "Visitó una exposición de sellos."
+    }
+  },
+  "filetear": {
+    "definition": "Cortar alimentos en lonjas delgadas.",
+    "synonyms": [
+      "cortar el pescado en lonjas"
+    ],
+    "example": {
+      "word": "filetear",
+      "text": "Quiso filetear el pescado."
+    },
+    "exampleSynonym": {
+      "word": "cortar el pescado en lonjas",
+      "text": "Quiso cortar el pescado en lonjas."
+    }
+  },
+  "filfa": {
+    "definition": "Mentira o afirmación sin fundamento.",
+    "synonyms": [
+      "mentira"
+    ],
+    "example": {
+      "word": "filfa",
+      "text": "No creyó aquella filfa."
+    },
+    "exampleSynonym": {
+      "word": "mentira",
+      "text": "No creyó aquella mentira."
+    }
+  },
+  "filibustero": {
+    "definition": "Pirata que actuaba en el Caribe en los siglos XVII y XVIII.",
+    "synonyms": [
+      "pirata"
+    ],
+    "example": {
+      "word": "filibustero",
+      "text": "El relato menciona a un filibustero."
+    },
+    "exampleSynonym": {
+      "word": "pirata",
+      "text": "El relato menciona a un pirata."
+    }
+  },
+  "filicidio": {
+    "definition": "Muerte de un hijo causada por su padre o su madre.",
+    "synonyms": [
+      "muerte de un hijo"
+    ],
+    "example": {
+      "word": "filicidio",
+      "text": "El informe menciona un filicidio."
+    },
+    "exampleSynonym": {
+      "word": "muerte de un hijo",
+      "text": "El informe menciona la muerte de un hijo por su padre."
+    }
+  },
+  "filipica": {
+    "definition": "Reprimenda larga y muy dura.",
+    "synonyms": [
+      "reprimenda"
+    ],
+    "example": {
+      "word": "filípica",
+      "text": "Recibió una filípica."
+    },
+    "exampleSynonym": {
+      "word": "reprimenda",
+      "text": "Recibió una reprimenda."
+    }
+  },
+  "filmoteca": {
+    "definition": "Lugar o institución que conserva películas para estudiarlas y mostrarlas.",
+    "synonyms": [
+      "archivo de películas"
+    ],
+    "example": {
+      "word": "filmoteca",
+      "text": "Visitó la filmoteca."
+    },
+    "exampleSynonym": {
+      "word": "archivo de películas",
+      "text": "Visitó el archivo de películas."
+    }
+  },
+  "filologia": {
+    "definition": "Estudio de una lengua y de la cultura que muestran sus textos.",
+    "synonyms": [
+      "Estudia una lengua"
+    ],
+    "example": {
+      "word": "filología",
+      "text": "Estudia filología."
+    },
+    "exampleSynonym": {
+      "word": "Estudia una lengua",
+      "text": "Estudia una lengua y su cultura."
+    }
+  },
+  "fimo": {
+    "definition": "Estiércol o barro blando.",
+    "synonyms": [
+      "barro blando"
+    ],
+    "example": {
+      "word": "fimo",
+      "text": "El suelo tenía fimo."
+    },
+    "exampleSynonym": {
+      "word": "barro blando",
+      "text": "El suelo tenía barro blando."
+    }
+  },
+  "fincar": {
+    "definition": "Adquirir una finca o propiedad.",
+    "synonyms": [
+      "comprar una finca"
+    ],
+    "example": {
+      "word": "fincar",
+      "text": "Quiso fincar en el pueblo."
+    },
+    "exampleSynonym": {
+      "word": "comprar una finca",
+      "text": "Quiso comprar una finca en el pueblo."
+    }
+  },
+  "finisecular": {
+    "definition": "Relacionado con el final de un siglo.",
+    "synonyms": [
+      "de fin de siglo"
+    ],
+    "example": {
+      "word": "finisecular",
+      "text": "Leyó una novela finisecular."
+    },
+    "exampleSynonym": {
+      "word": "de fin de siglo",
+      "text": "Leyó una novela de fin de siglo."
+    }
+  },
+  "finura": {
+    "definition": "Delicadeza o cuidado especial al hacer algo o tratar a alguien.",
+    "synonyms": [
+      "delicadeza"
+    ],
+    "example": {
+      "word": "finura",
+      "text": "Trabajó con finura."
+    },
+    "exampleSynonym": {
+      "word": "delicadeza",
+      "text": "Trabajó con delicadeza."
+    }
+  },
+  "fiordo": {
+    "definition": "Entrada larga y estrecha del mar entre montañas altas.",
+    "synonyms": [
+      "entrada de mar"
+    ],
+    "example": {
+      "word": "fiordo",
+      "text": "Vieron un fiordo."
+    },
+    "exampleSynonym": {
+      "word": "entrada de mar",
+      "text": "Vieron una entrada de mar entre montañas."
+    }
+  },
+  "fisco": {
+    "definition": "Dinero y bienes que pertenecen al Estado.",
+    "synonyms": [
+      "hacienda pública"
+    ],
+    "example": {
+      "word": "fisco",
+      "text": "Declaró sus ingresos al fisco."
+    },
+    "exampleSynonym": {
+      "word": "hacienda pública",
+      "text": "Declaró sus ingresos a la hacienda pública."
+    }
+  },
+  "fisgar": {
+    "definition": "Curiosear sin permiso en asuntos ajenos.",
+    "synonyms": [
+      "curiosear"
+    ],
+    "example": {
+      "word": "fisgar",
+      "text": "No quiso fisgar en sus papeles."
+    },
+    "exampleSynonym": {
+      "word": "curiosear",
+      "text": "No quiso curiosear en sus papeles."
+    }
+  },
+  "fisiognomica": {
+    "definition": "Relacionado con la antigua creencia de conocer el carácter por el rostro.",
+    "synonyms": [
+      "de la fisiognomía"
+    ],
+    "example": {
+      "word": "fisiognómica",
+      "text": "Leyó una teoría fisiognómica."
+    },
+    "exampleSynonym": {
+      "word": "de la fisiognomía",
+      "text": "Leyó una teoría de la fisiognomía."
+    }
+  },
+  "fisiografico": {
+    "definition": "Relacionado con las formas naturales de la superficie terrestre.",
+    "synonyms": [
+      "del relieve terrestre"
+    ],
+    "example": {
+      "word": "fisiográfico",
+      "text": "Leyó un estudio fisiográfico."
+    },
+    "exampleSynonym": {
+      "word": "del relieve terrestre",
+      "text": "Leyó un estudio del relieve terrestre."
+    }
+  },
+  "fisiologico": {
+    "definition": "Relacionado con el funcionamiento del cuerpo de un ser vivo.",
+    "synonyms": [
+      "funcionamiento corporal"
+    ],
+    "example": {
+      "word": "fisiológico",
+      "text": "Observó un cambio fisiológico."
+    },
+    "exampleSynonym": {
+      "word": "funcionamiento corporal",
+      "text": "Observó un cambio en el funcionamiento corporal."
+    }
+  },
+  "fisonomia": {
+    "definition": "Forma y aspecto del rostro de una persona.",
+    "synonyms": [
+      "rostro"
+    ],
+    "example": {
+      "word": "fisonomía",
+      "text": "Recordó su fisonomía."
+    },
+    "exampleSynonym": {
+      "word": "rostro",
+      "text": "Recordó su rostro."
+    }
+  },
+  "flatulento": {
+    "definition": "Que produce gases en el aparato digestivo.",
+    "synonyms": [
+      "que produce gases"
+    ],
+    "example": {
+      "word": "flatulento",
+      "text": "El texto menciona un alimento flatulento."
+    },
+    "exampleSynonym": {
+      "word": "que produce gases",
+      "text": "El texto menciona un alimento que produce gases."
+    }
+  },
+  "flautin": {
+    "definition": "Flauta pequeña que produce notas muy agudas.",
+    "synonyms": [
+      "flauta pequeña"
+    ],
+    "example": {
+      "word": "flautín",
+      "text": "Tocó el flautín."
+    },
+    "exampleSynonym": {
+      "word": "flauta pequeña",
+      "text": "Tocó la flauta pequeña."
+    }
+  },
+  "fleco": {
+    "definition": "Adorno de hilos que cuelgan de un borde.",
+    "synonyms": [
+      "adorno de hilos"
+    ],
+    "example": {
+      "word": "fleco",
+      "text": "La manta lleva un fleco."
+    },
+    "exampleSynonym": {
+      "word": "adorno de hilos",
+      "text": "La manta lleva un adorno de hilos."
+    }
+  },
+  "flema": {
+    "definition": "Mucosidad espesa que sale de las vías respiratorias al toser.",
+    "synonyms": [
+      "mucosidad"
+    ],
+    "example": {
+      "word": "flema",
+      "text": "Expulsó una flema."
+    },
+    "exampleSynonym": {
+      "word": "mucosidad",
+      "text": "Expulsó mucosidad."
+    }
+  },
+  "fletar": {
+    "definition": "Alquilar un barco u otro transporte para llevar personas o mercancías.",
+    "synonyms": [
+      "alquilar"
+    ],
+    "example": {
+      "word": "fletar",
+      "text": "Decidieron fletar un barco."
+    },
+    "exampleSynonym": {
+      "word": "alquilar",
+      "text": "Decidieron alquilar un barco."
+    }
+  },
+  "flete": {
+    "definition": "Precio del transporte de mercancías o del alquiler de un transporte.",
+    "synonyms": [
+      "precio del transporte"
+    ],
+    "example": {
+      "word": "flete",
+      "text": "Pagó el flete de la carga."
+    },
+    "exampleSynonym": {
+      "word": "precio del transporte",
+      "text": "Pagó el precio del transporte de la carga."
+    }
+  },
+  "flexometro": {
+    "definition": "Cinta para medir que se enrolla dentro de una caja.",
+    "synonyms": [
+      "cinta métrica"
+    ],
+    "example": {
+      "word": "flexómetro",
+      "text": "Sacó el flexómetro."
+    },
+    "exampleSynonym": {
+      "word": "cinta métrica",
+      "text": "Sacó la cinta métrica."
+    }
+  },
+  "flojear": {
+    "definition": "Perder fuerza o energía poco a poco.",
+    "synonyms": [
+      "debilitarse"
+    ],
+    "example": {
+      "word": "flojear",
+      "text": "El viento empezó a flojear."
+    },
+    "exampleSynonym": {
+      "word": "debilitarse",
+      "text": "El viento empezó a debilitarse."
+    }
+  },
+  "floresta": {
+    "definition": "Bosque grande y espeso.",
+    "synonyms": [
+      "bosque espeso"
+    ],
+    "example": {
+      "word": "floresta",
+      "text": "Cruzaron la floresta."
+    },
+    "exampleSynonym": {
+      "word": "bosque espeso",
+      "text": "Cruzaron el bosque espeso."
+    }
+  },
+  "floricultura": {
+    "definition": "Cultivo de flores y plantas de adorno.",
+    "synonyms": [
+      "cultivo de flores"
+    ],
+    "example": {
+      "word": "floricultura",
+      "text": "Estudia floricultura."
+    },
+    "exampleSynonym": {
+      "word": "cultivo de flores",
+      "text": "Estudia el cultivo de flores."
+    }
+  },
+  "florilegio": {
+    "definition": "Colección de textos escogidos de varias obras.",
+    "synonyms": [
+      "colección de textos"
+    ],
+    "example": {
+      "word": "florilegio",
+      "text": "Leyó un florilegio."
+    },
+    "exampleSynonym": {
+      "word": "colección de textos",
+      "text": "Leyó una colección de textos."
+    }
+  },
+  "florin": {
+    "definition": "Moneda de oro acuñada en Florencia desde el siglo XIII.",
+    "synonyms": [
+      "moneda de oro"
+    ],
+    "example": {
+      "word": "florín",
+      "text": "Encontró un florín."
+    },
+    "exampleSynonym": {
+      "word": "moneda de oro",
+      "text": "Encontró una moneda de oro."
+    }
+  },
+  "flotilla": {
+    "definition": "Grupo pequeño de barcos que navegan juntos.",
+    "synonyms": [
+      "grupo de barcos"
+    ],
+    "example": {
+      "word": "flotilla",
+      "text": "Llegó una flotilla."
+    },
+    "exampleSynonym": {
+      "word": "grupo de barcos",
+      "text": "Llegó un grupo de barcos."
+    }
+  },
+  "fluctuar": {
+    "definition": "Cambiar de valor o intensidad de manera irregular.",
+    "synonyms": [
+      "variar"
+    ],
+    "example": {
+      "word": "fluctuar",
+      "text": "El precio empezó a fluctuar."
+    },
+    "exampleSynonym": {
+      "word": "variar",
+      "text": "El precio empezó a variar."
+    }
+  },
+  "fluor": {
+    "definition": "Gas amarillo pálido muy reactivo. Es un elemento químico.",
+    "synonyms": [
+      "elemento químico"
+    ],
+    "example": {
+      "word": "flúor",
+      "text": "Estudió el flúor."
+    },
+    "exampleSynonym": {
+      "word": "elemento químico",
+      "text": "Estudió ese elemento químico."
+    }
+  },
+  "fogosidad": {
+    "definition": "Energía y pasión intensas al hablar o actuar.",
+    "synonyms": [
+      "entusiasmo"
+    ],
+    "example": {
+      "word": "fogosidad",
+      "text": "Habló con fogosidad."
+    },
+    "exampleSynonym": {
+      "word": "entusiasmo",
+      "text": "Habló con entusiasmo."
+    }
+  },
+  "folga": {
+    "definition": "Huelga o interrupción colectiva del trabajo para reclamar mejoras.",
+    "synonyms": [
+      "huelga"
+    ],
+    "example": {
+      "word": "folga",
+      "text": "El texto menciona una folga."
+    },
+    "exampleSynonym": {
+      "word": "huelga",
+      "text": "El texto menciona una huelga."
+    }
+  },
+  "folicular": {
+    "definition": "Relacionado con los folículos, pequeñas cavidades del cuerpo.",
+    "synonyms": [
+      "de los folículos"
+    ],
+    "example": {
+      "word": "folicular",
+      "text": "El informe menciona una fase folicular."
+    },
+    "exampleSynonym": {
+      "word": "de los folículos",
+      "text": "El informe menciona una fase de los folículos."
+    }
+  },
+  "folletin": {
+    "definition": "Novela u otro texto publicado por partes en un periódico.",
+    "synonyms": [
+      "novela por entregas"
+    ],
+    "example": {
+      "word": "folletín",
+      "text": "Leyó el folletín."
+    },
+    "exampleSynonym": {
+      "word": "novela por entregas",
+      "text": "Leyó la novela por entregas."
+    }
+  },
+  "fonema": {
+    "definition": "Sonido de una lengua que permite distinguir unas palabras de otras.",
+    "synonyms": [
+      "sonido distintivo"
+    ],
+    "example": {
+      "word": "fonema",
+      "text": "Estudió un fonema."
+    },
+    "exampleSynonym": {
+      "word": "sonido distintivo",
+      "text": "Estudió un sonido distintivo."
+    }
+  },
+  "fonematica": {
+    "definition": "Estudio de los fonemas de una lengua.",
+    "synonyms": [
+      "estudio de los fonemas"
+    ],
+    "example": {
+      "word": "fonemática",
+      "text": "Estudió la fonemática."
+    },
+    "exampleSynonym": {
+      "word": "estudio de los fonemas",
+      "text": "Estudió el estudio de los fonemas."
+    }
+  },
+  "fonocaptor": {
+    "definition": "Pieza que recoge las vibraciones del surco de un disco.",
+    "synonyms": [
+      "captor de sonido"
+    ],
+    "example": {
+      "word": "fonocaptor",
+      "text": "Cambió el fonocaptor."
+    },
+    "exampleSynonym": {
+      "word": "captor de sonido",
+      "text": "Cambió el captor de sonido."
+    }
+  },
+  "fonografia": {
+    "definition": "Grabación de sonidos mediante un fonógrafo u otro aparato.",
+    "synonyms": [
+      "grabación de sonido"
+    ],
+    "example": {
+      "word": "fonografía",
+      "text": "Estudió fonografía."
+    },
+    "exampleSynonym": {
+      "word": "grabación de sonido",
+      "text": "Estudió la grabación de sonido."
+    }
+  },
+  "fonografico": {
+    "definition": "Relacionado con la grabación o reproducción de sonidos.",
+    "synonyms": [
+      "grabaciones sonoras"
+    ],
+    "example": {
+      "word": "fonográfico",
+      "text": "Visitó un archivo fonográfico."
+    },
+    "exampleSynonym": {
+      "word": "grabaciones sonoras",
+      "text": "Visitó un archivo de grabaciones sonoras."
+    }
+  },
+  "fonologico": {
+    "definition": "Relacionado con los sonidos que distinguen palabras en una lengua.",
+    "synonyms": [
+      "sonidos de la lengua"
+    ],
+    "example": {
+      "word": "fonológico",
+      "text": "Analizó el sistema fonológico."
+    },
+    "exampleSynonym": {
+      "word": "sonidos de la lengua",
+      "text": "Analizó el sistema de sonidos de la lengua."
+    }
+  },
+  "fonometria": {
+    "definition": "Medición de la intensidad y otras características del sonido.",
+    "synonyms": [
+      "medición del sonido"
+    ],
+    "example": {
+      "word": "fonometría",
+      "text": "Estudió fonometría."
+    },
+    "exampleSynonym": {
+      "word": "medición del sonido",
+      "text": "Estudió la medición del sonido."
+    }
+  },
+  "fonoteca": {
+    "definition": "Colección de grabaciones sonoras o lugar donde se guardan.",
+    "synonyms": [
+      "archivo sonoro"
+    ],
+    "example": {
+      "word": "fonoteca",
+      "text": "Visitó la fonoteca."
+    },
+    "exampleSynonym": {
+      "word": "archivo sonoro",
+      "text": "Visitó el archivo sonoro."
+    }
+  },
+  "fonotecnia": {
+    "definition": "Técnicas para grabar, transmitir y reproducir sonido.",
+    "synonyms": [
+      "técnicas de sonido"
+    ],
+    "example": {
+      "word": "fonotecnia",
+      "text": "Estudia fonotecnia."
+    },
+    "exampleSynonym": {
+      "word": "técnicas de sonido",
+      "text": "Estudia técnicas de sonido."
+    }
+  },
+  "foral": {
+    "definition": "Relacionado con las leyes o derechos propios de un territorio.",
+    "synonyms": [
+      "de los fueros"
+    ],
+    "example": {
+      "word": "foral",
+      "text": "Leyó una norma foral."
+    },
+    "exampleSynonym": {
+      "word": "de los fueros",
+      "text": "Leyó una norma de los fueros."
+    }
+  },
+  "foramen": {
+    "definition": "Abertura natural de un hueso u otra parte del cuerpo.",
+    "synonyms": [
+      "orificio"
+    ],
+    "example": {
+      "word": "foramen",
+      "text": "El dibujo señala un foramen."
+    },
+    "exampleSynonym": {
+      "word": "orificio",
+      "text": "El dibujo señala un orificio."
+    }
+  },
+  "forcejear": {
+    "definition": "Hacer fuerza para vencer una resistencia.",
+    "synonyms": [
+      "luchar"
+    ],
+    "example": {
+      "word": "forcejear",
+      "text": "Empezó a forcejear con la puerta."
+    },
+    "exampleSynonym": {
+      "word": "luchar",
+      "text": "Empezó a luchar con la puerta."
+    }
+  },
+  "forestar": {
+    "definition": "Plantar árboles en un terreno o recuperar un bosque.",
+    "synonyms": [
+      "reforestar"
+    ],
+    "example": {
+      "word": "forestar",
+      "text": "Quieren forestar la ladera."
+    },
+    "exampleSynonym": {
+      "word": "reforestar",
+      "text": "Quieren reforestar la ladera."
+    }
+  },
+  "formalismo": {
+    "definition": "Atención excesiva a las reglas y a la forma.",
+    "synonyms": [
+      "apego a las formas"
+    ],
+    "example": {
+      "word": "formalismo",
+      "text": "Criticó el formalismo del trámite."
+    },
+    "exampleSynonym": {
+      "word": "apego a las formas",
+      "text": "Criticó el apego a las formas del trámite."
+    }
+  },
+  "formante": {
+    "definition": "Zona de vibración del sonido de una vocal. Ayuda a distinguirla de otras.",
+    "synonyms": [
+      "zona de vibración"
+    ],
+    "example": {
+      "word": "formante",
+      "text": "Analizó un formante de la vocal."
+    },
+    "exampleSynonym": {
+      "word": "zona de vibración",
+      "text": "Analizó una zona de vibración de la vocal."
+    }
+  },
+  "formon": {
+    "definition": "Herramienta de carpintería con una hoja ancha para tallar madera.",
+    "synonyms": [
+      "herramienta de carpintería"
+    ],
+    "example": {
+      "word": "formón",
+      "text": "Usó un formón."
+    },
+    "exampleSynonym": {
+      "word": "herramienta de carpintería",
+      "text": "Usó una herramienta de carpintería."
+    }
+  },
+  "forrar": {
+    "definition": "Cubrir algo con un material que lo protege.",
+    "synonyms": [
+      "cubrir"
+    ],
+    "example": {
+      "word": "forrar",
+      "text": "Quiso forrar el libro."
+    },
+    "exampleSynonym": {
+      "word": "cubrir",
+      "text": "Quiso cubrir el libro."
+    }
+  },
+  "fosca": {
+    "definition": "Oscuridad que cubre el cielo.",
+    "synonyms": [
+      "oscuridad"
+    ],
+    "example": {
+      "word": "fosca",
+      "text": "La fosca cubrió el paisaje."
+    },
+    "exampleSynonym": {
+      "word": "oscuridad",
+      "text": "La oscuridad cubrió el paisaje."
+    }
+  },
+  "fosco": {
+    "definition": "De trato seco y poco amable.",
+    "synonyms": [
+      "huraño"
+    ],
+    "example": {
+      "word": "fosco",
+      "text": "Parecía un hombre fosco."
+    },
+    "exampleSynonym": {
+      "word": "huraño",
+      "text": "Parecía un hombre huraño."
+    }
+  },
+  "fosforecer": {
+    "definition": "Brillar con una luz propia y fría.",
+    "synonyms": [
+      "brillar"
+    ],
+    "example": {
+      "word": "fosforecer",
+      "text": "El material empezó a fosforecer."
+    },
+    "exampleSynonym": {
+      "word": "brillar",
+      "text": "El material empezó a brillar."
+    }
+  },
+  "fosforescer": {
+    "definition": "Seguir brillando un tiempo después de recibir energía.",
+    "synonyms": [
+      "brillar"
+    ],
+    "example": {
+      "word": "fosforescer",
+      "text": "La pintura empezó a fosforescer."
+    },
+    "exampleSynonym": {
+      "word": "brillar",
+      "text": "La pintura empezó a brillar."
+    }
+  },
+  "fotocopiador": {
+    "definition": "Máquina que hace copias en papel de documentos.",
+    "synonyms": [
+      "fotocopiadora"
+    ],
+    "example": {
+      "word": "fotocopiador",
+      "text": "Usó el fotocopiador."
+    },
+    "exampleSynonym": {
+      "word": "fotocopiadora",
+      "text": "Usó la fotocopiadora."
+    }
+  },
+  "fotocopiar": {
+    "definition": "Hacer una copia de un documento con una fotocopiadora.",
+    "synonyms": [
+      "hacer una copia"
+    ],
+    "example": {
+      "word": "fotocopiar",
+      "text": "Quiso fotocopiar el documento."
+    },
+    "exampleSynonym": {
+      "word": "hacer una copia",
+      "text": "Quiso hacer una copia del documento."
+    }
+  },
+  "fotograbado": {
+    "definition": "Técnica de impresión que usa fotografías para preparar una plancha.",
+    "synonyms": [
+      "técnica de impresión"
+    ],
+    "example": {
+      "word": "fotograbado",
+      "text": "Estudió el fotograbado."
+    },
+    "exampleSynonym": {
+      "word": "técnica de impresión",
+      "text": "Estudió esa técnica de impresión."
+    }
+  },
+  "fotolitografia": {
+    "definition": "Técnica que usa luz para copiar un diseño sobre una superficie.",
+    "synonyms": [
+      "técnica de copia"
+    ],
+    "example": {
+      "word": "fotolitografía",
+      "text": "Estudió fotolitografía."
+    },
+    "exampleSynonym": {
+      "word": "técnica de copia",
+      "text": "Estudió esa técnica de copia."
+    }
+  },
+  "fotomaton": {
+    "definition": "Cabina que hace e imprime fotos automáticamente.",
+    "synonyms": [
+      "cabina de fotos"
+    ],
+    "example": {
+      "word": "fotomatón",
+      "text": "Entró en el fotomatón."
+    },
+    "exampleSynonym": {
+      "word": "cabina de fotos",
+      "text": "Entró en la cabina de fotos."
+    }
+  },
+  "fotometro": {
+    "definition": "Aparato que mide la intensidad de la luz.",
+    "synonyms": [
+      "medidor de luz"
+    ],
+    "example": {
+      "word": "fotómetro",
+      "text": "Usó un fotómetro."
+    },
+    "exampleSynonym": {
+      "word": "medidor de luz",
+      "text": "Usó un medidor de luz."
+    }
+  },
+  "fotonovela": {
+    "definition": "Historia contada con fotografías y diálogos escritos.",
+    "synonyms": [
+      "historia en fotos"
+    ],
+    "example": {
+      "word": "fotonovela",
+      "text": "Leyó una fotonovela."
+    },
+    "exampleSynonym": {
+      "word": "historia en fotos",
+      "text": "Leyó una historia en fotos."
+    }
+  },
+  "fracturar": {
+    "definition": "Romper algo sólido.",
+    "synonyms": [
+      "romper"
+    ],
+    "example": {
+      "word": "fracturar",
+      "text": "El golpe pudo fracturar el hueso."
+    },
+    "exampleSynonym": {
+      "word": "romper",
+      "text": "El golpe pudo romper el hueso."
+    }
+  },
+  "fragmentar": {
+    "definition": "Dividir algo en trozos más pequeños.",
+    "synonyms": [
+      "dividir"
+    ],
+    "example": {
+      "word": "fragmentar",
+      "text": "Quiso fragmentar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "dividir",
+      "text": "Quiso dividir la pieza."
+    }
+  },
+  "fragor": {
+    "definition": "Ruido fuerte y continuo, como el de una tormenta.",
+    "synonyms": [
+      "estruendo"
+    ],
+    "example": {
+      "word": "fragor",
+      "text": "Se oyó el fragor de la tormenta."
+    },
+    "exampleSynonym": {
+      "word": "estruendo",
+      "text": "Se oyó el estruendo de la tormenta."
+    }
+  },
+  "fragoso": {
+    "definition": "Difícil de recorrer por sus rocas o desniveles.",
+    "synonyms": [
+      "abrupto"
+    ],
+    "example": {
+      "word": "fragoso",
+      "text": "Cruzaron un terreno fragoso."
+    },
+    "exampleSynonym": {
+      "word": "abrupto",
+      "text": "Cruzaron un terreno abrupto."
+    }
+  },
+  "fragua": {
+    "definition": "Horno donde el herrero calienta metales para trabajarlos.",
+    "synonyms": [
+      "horno de herrero"
+    ],
+    "example": {
+      "word": "fragua",
+      "text": "Encendió la fragua."
+    },
+    "exampleSynonym": {
+      "word": "horno de herrero",
+      "text": "Encendió el horno de herrero."
+    }
+  },
+  "frailuno": {
+    "definition": "Relacionado con los frailes. A veces se dice con desprecio.",
+    "synonyms": [
+      "de fraile"
+    ],
+    "example": {
+      "word": "frailuno",
+      "text": "Llevaba un hábito frailuno."
+    },
+    "exampleSynonym": {
+      "word": "de fraile",
+      "text": "Llevaba un hábito de fraile."
+    }
+  },
+  "francachela": {
+    "definition": "Reunión alegre para comer, beber y divertirse.",
+    "synonyms": [
+      "fiesta"
+    ],
+    "example": {
+      "word": "francachela",
+      "text": "Organizaron una francachela."
+    },
+    "exampleSynonym": {
+      "word": "fiesta",
+      "text": "Organizaron una fiesta."
+    }
+  },
+  "francio": {
+    "definition": "Metal radiactivo muy raro. Su número atómico es 87.",
+    "synonyms": [
+      "metal radiactivo"
+    ],
+    "example": {
+      "word": "francio",
+      "text": "Estudió el francio."
+    },
+    "exampleSynonym": {
+      "word": "metal radiactivo",
+      "text": "Estudió ese metal radiactivo."
+    }
+  },
+  "franciscano": {
+    "definition": "Miembro de una orden religiosa fundada por san Francisco de Asís.",
+    "synonyms": [
+      "religioso franciscano"
+    ],
+    "example": {
+      "word": "franciscano",
+      "text": "Habló con un franciscano."
+    },
+    "exampleSynonym": {
+      "word": "religioso franciscano",
+      "text": "Habló con un religioso franciscano."
+    }
+  },
+  "frangir": {
+    "definition": "Partir algo en pedazos.",
+    "synonyms": [
+      "romper"
+    ],
+    "example": {
+      "word": "frangir",
+      "text": "Quiso frangir la pieza."
+    },
+    "exampleSynonym": {
+      "word": "romper",
+      "text": "Quiso romper la pieza."
+    }
+  },
+  "franquear": {
+    "definition": "Quitar obstáculos para abrir un camino.",
+    "synonyms": [
+      "despejar"
+    ],
+    "example": {
+      "word": "franquear",
+      "text": "Logró franquear el paso."
+    },
+    "exampleSynonym": {
+      "word": "despejar",
+      "text": "Logró despejar el paso."
+    }
+  },
+  "franqueo": {
+    "definition": "Pago por enviar una carta o un paquete.",
+    "synonyms": [
+      "pago postal"
+    ],
+    "example": {
+      "word": "franqueo",
+      "text": "Pagó el franqueo."
+    },
+    "exampleSynonym": {
+      "word": "pago postal",
+      "text": "Pagó el pago postal."
+    }
+  },
+  "fraterna": {
+    "definition": "Reprimenda fuerte para corregir a alguien.",
+    "synonyms": [
+      "reprimenda"
+    ],
+    "example": {
+      "word": "fraterna",
+      "text": "Recibió una fraterna."
+    },
+    "exampleSynonym": {
+      "word": "reprimenda",
+      "text": "Recibió una reprimenda."
+    }
+  },
+  "fregajo": {
+    "definition": "Estropajo de esparto usado en antiguas galeras.",
+    "synonyms": [
+      "estropajo"
+    ],
+    "example": {
+      "word": "fregajo",
+      "text": "El libro menciona un fregajo."
+    },
+    "exampleSynonym": {
+      "word": "estropajo",
+      "text": "El libro menciona un estropajo."
+    }
+  },
+  "frenologia": {
+    "definition": "Creencia sin base científica que relacionaba el cráneo con el carácter.",
+    "synonyms": [
+      "creencia sobre el cráneo"
+    ],
+    "example": {
+      "word": "frenología",
+      "text": "Estudió la frenología."
+    },
+    "exampleSynonym": {
+      "word": "creencia sobre el cráneo",
+      "text": "Estudió esa creencia sobre el cráneo."
+    }
+  },
+  "frentazo": {
+    "definition": "Golpe dado con la frente.",
+    "synonyms": [
+      "golpe de frente"
+    ],
+    "example": {
+      "word": "frentazo",
+      "text": "Dio un frentazo al balón."
+    },
+    "exampleSynonym": {
+      "word": "golpe de frente",
+      "text": "Dio un golpe de frente al balón."
+    }
+  },
+  "fresquera": {
+    "definition": "Armario ventilado que mantiene frescos los alimentos.",
+    "synonyms": [
+      "armario ventilado"
+    ],
+    "example": {
+      "word": "fresquera",
+      "text": "Abrió la fresquera."
+    },
+    "exampleSynonym": {
+      "word": "armario ventilado",
+      "text": "Abrió el armario ventilado."
+    }
+  },
+  "frezada": {
+    "definition": "Manta para abrigarse.",
+    "synonyms": [
+      "manta"
+    ],
+    "example": {
+      "word": "frezada",
+      "text": "Se tapó con una frezada."
+    },
+    "exampleSynonym": {
+      "word": "manta",
+      "text": "Se tapó con una manta."
+    }
+  },
+  "friolera": {
+    "definition": "Cosa de poco valor o importancia.",
+    "synonyms": [
+      "bagatela"
+    ],
+    "example": {
+      "word": "friolera",
+      "text": "Lo consideró una friolera."
+    },
+    "exampleSynonym": {
+      "word": "bagatela",
+      "text": "Lo consideró una bagatela."
+    }
+  },
+  "frisar": {
+    "definition": "Estar cerca de una cantidad o una edad.",
+    "synonyms": [
+      "aproximarse"
+    ],
+    "example": {
+      "word": "frisar",
+      "text": "Su edad empezó a frisar los treinta años."
+    },
+    "exampleSynonym": {
+      "word": "aproximarse",
+      "text": "Su edad empezó a aproximarse a los treinta años."
+    }
+  },
+  "fronda": {
+    "definition": "Hoja grande de un helecho, a menudo dividida en partes.",
+    "synonyms": [
+      "hoja de helecho"
+    ],
+    "example": {
+      "word": "fronda",
+      "text": "Dibujó una fronda."
+    },
+    "exampleSynonym": {
+      "word": "hoja de helecho",
+      "text": "Dibujó una hoja de helecho."
+    }
+  },
+  "frondosidad": {
+    "definition": "Abundancia de hojas y ramas en una planta.",
+    "synonyms": [
+      "abundancia de hojas"
+    ],
+    "example": {
+      "word": "frondosidad",
+      "text": "Admiró la frondosidad del árbol."
+    },
+    "exampleSynonym": {
+      "word": "abundancia de hojas",
+      "text": "Admiró la abundancia de hojas del árbol."
+    }
+  },
+  "frugalidad": {
+    "definition": "Moderación al comer y beber.",
+    "synonyms": [
+      "moderación"
+    ],
+    "example": {
+      "word": "frugalidad",
+      "text": "Destacó su frugalidad."
+    },
+    "exampleSynonym": {
+      "word": "moderación",
+      "text": "Destacó su moderación al comer."
+    }
+  },
+  "frusleria": {
+    "definition": "Cosa de poco valor o importancia.",
+    "synonyms": [
+      "bagatela"
+    ],
+    "example": {
+      "word": "fruslería",
+      "text": "Compró una fruslería."
+    },
+    "exampleSynonym": {
+      "word": "bagatela",
+      "text": "Compró una bagatela."
+    }
+  },
+  "fuagras": {
+    "definition": "Paté hecho con hígado, normalmente de ave o cerdo.",
+    "synonyms": [
+      "paté de hígado"
+    ],
+    "example": {
+      "word": "fuagrás",
+      "text": "Sirvió fuagrás."
+    },
+    "exampleSynonym": {
+      "word": "paté de hígado",
+      "text": "Sirvió paté de hígado."
+    }
+  },
+  "fuco": {
+    "definition": "Alga parda que crece en la costa.",
+    "synonyms": [
+      "alga parda"
+    ],
+    "example": {
+      "word": "fuco",
+      "text": "Vio un fuco en la costa."
+    },
+    "exampleSynonym": {
+      "word": "alga parda",
+      "text": "Vio un alga parda en la costa."
+    }
+  },
+  "fueloil": {
+    "definition": "Combustible pesado obtenido del petróleo.",
+    "synonyms": [
+      "combustible de petróleo"
+    ],
+    "example": {
+      "word": "fueloil",
+      "text": "El depósito contiene fueloil."
+    },
+    "exampleSynonym": {
+      "word": "combustible de petróleo",
+      "text": "El depósito contiene combustible de petróleo."
+    }
+  },
+  "fulcro": {
+    "definition": "Punto de apoyo sobre el que gira una palanca.",
+    "synonyms": [
+      "punto de apoyo"
+    ],
+    "example": {
+      "word": "fulcro",
+      "text": "Marcó el fulcro."
+    },
+    "exampleSynonym": {
+      "word": "punto de apoyo",
+      "text": "Marcó el punto de apoyo."
+    }
+  },
+  "fulgir": {
+    "definition": "Brillar con luz intensa.",
+    "synonyms": [
+      "brillar"
+    ],
+    "example": {
+      "word": "fulgir",
+      "text": "La estrella empezó a fulgir."
+    },
+    "exampleSynonym": {
+      "word": "brillar",
+      "text": "La estrella empezó a brillar."
+    }
+  },
+  "fulgurar": {
+    "definition": "Brillar mucho o emitir destellos.",
+    "synonyms": [
+      "destellar"
+    ],
+    "example": {
+      "word": "fulgurar",
+      "text": "El metal empezó a fulgurar."
+    },
+    "exampleSynonym": {
+      "word": "destellar",
+      "text": "El metal empezó a destellar."
+    }
+  },
+  "fulleria": {
+    "definition": "Trampa o engaño durante un juego.",
+    "synonyms": [
+      "trampa"
+    ],
+    "example": {
+      "word": "fullería",
+      "text": "Descubrieron la fullería."
+    },
+    "exampleSynonym": {
+      "word": "trampa",
+      "text": "Descubrieron la trampa."
+    }
+  }
+}
