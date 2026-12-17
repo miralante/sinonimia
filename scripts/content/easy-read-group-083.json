@@ -1,0 +1,1402 @@
+{
+  "agresion": {
+    "definition": "Ataque o acción que busca hacer daño a alguien. También puede ser un ataque de un país contra otro.",
+    "synonyms": [
+      "ataque"
+    ],
+    "example": {
+      "word": "agresión",
+      "text": "La agresión ocurrió en la calle."
+    },
+    "exampleSynonym": {
+      "word": "ataque",
+      "text": "El ataque ocurrió en la calle."
+    }
+  },
+  "sabotaje": {
+    "definition": "Daño hecho a propósito para impedir que algo funcione.",
+    "synonyms": [
+      "daño deliberado"
+    ],
+    "example": {
+      "word": "sabotaje",
+      "text": "El sabotaje dejó la fábrica sin luz."
+    },
+    "exampleSynonym": {
+      "word": "daño deliberado",
+      "text": "El daño deliberado dejó la fábrica sin luz."
+    }
+  },
+  "orden-de-detencion": {
+    "definition": "Mandato oficial para detener a una persona.",
+    "synonyms": [
+      "orden de arresto"
+    ],
+    "example": {
+      "word": "orden de detención",
+      "text": "El juez emitió una orden de detención."
+    },
+    "exampleSynonym": {
+      "word": "orden de arresto",
+      "text": "El juez emitió una orden de arresto."
+    }
+  },
+  "agresor": {
+    "definition": "Persona que ataca o hace daño a otra. También puede ser un país que ataca a otro.",
+    "synonyms": [
+      "atacante"
+    ],
+    "example": {
+      "word": "agresor",
+      "text": "El agresor huyó del lugar."
+    },
+    "exampleSynonym": {
+      "word": "atacante",
+      "text": "El atacante huyó del lugar."
+    }
+  },
+  "alevosia": {
+    "definition": "Atacar de modo que la víctima no pueda defenderse.",
+    "synonyms": [
+      "a traición"
+    ],
+    "example": {
+      "word": "alevosía",
+      "text": "La sentencia tuvo en cuenta la alevosía."
+    },
+    "exampleSynonym": {
+      "word": "a traición",
+      "text": "La sentencia indicó que actuó a traición."
+    }
+  },
+  "atentar": {
+    "definition": "Atacar o poner en peligro algo. Puede referirse a la vida o los derechos.",
+    "synonyms": [
+      "Poner en peligro"
+    ],
+    "example": {
+      "word": "Atentar",
+      "text": "Atentar contra sus derechos es grave."
+    },
+    "exampleSynonym": {
+      "word": "Poner en peligro",
+      "text": "Poner en peligro sus derechos es grave."
+    }
+  },
+  "autoempleo": {
+    "definition": "Trabajo que una persona hace por cuenta propia.",
+    "synonyms": [
+      "trabajo por cuenta propia"
+    ],
+    "example": {
+      "word": "autoempleo",
+      "text": "El autoempleo le permite organizar su horario."
+    },
+    "exampleSynonym": {
+      "word": "trabajo por cuenta propia",
+      "text": "El trabajo por cuenta propia le permite organizar su horario."
+    }
+  },
+  "autolesion": {
+    "definition": "Daño que una persona se hace a sí misma a propósito.",
+    "synonyms": [
+      "lesión autoinfligida"
+    ],
+    "example": {
+      "word": "autolesión",
+      "text": "La médica atendió la autolesión con cuidado."
+    },
+    "exampleSynonym": {
+      "word": "lesión autoinfligida",
+      "text": "La médica atendió la lesión autoinfligida con cuidado."
+    }
+  },
+  "bancarrota": {
+    "definition": "Situación en la que alguien no puede pagar sus deudas.",
+    "synonyms": [
+      "insolvencia"
+    ],
+    "example": {
+      "word": "bancarrota",
+      "text": "La empresa cayó en bancarrota."
+    },
+    "exampleSynonym": {
+      "word": "insolvencia",
+      "text": "La empresa cayó en insolvencia."
+    }
+  },
+  "bigamia": {
+    "definition": "Situación de quien se casa mientras sigue casado con otra persona.",
+    "synonyms": [
+      "doble matrimonio"
+    ],
+    "example": {
+      "word": "bigamia",
+      "text": "La ley del país regula la bigamia."
+    },
+    "exampleSynonym": {
+      "word": "doble matrimonio",
+      "text": "La ley del país regula el doble matrimonio."
+    }
+  },
+  "bilinguismo": {
+    "definition": "Uso de dos idiomas por una persona o una comunidad.",
+    "synonyms": [
+      "uso de dos lenguas"
+    ],
+    "example": {
+      "word": "bilingüismo",
+      "text": "El bilingüismo es habitual en la región."
+    },
+    "exampleSynonym": {
+      "word": "uso de dos lenguas",
+      "text": "El uso de dos lenguas es habitual en la región."
+    }
+  },
+  "blindar": {
+    "definition": "Cubrir algo con material resistente para protegerlo. También puede ser proteger un derecho.",
+    "synonyms": [
+      "proteger"
+    ],
+    "example": {
+      "word": "blindar",
+      "text": "El acuerdo busca blindar sus derechos."
+    },
+    "exampleSynonym": {
+      "word": "proteger",
+      "text": "El acuerdo busca proteger sus derechos."
+    }
+  },
+  "bonificacion": {
+    "definition": "Beneficio extra sobre un pago o una cantidad. A veces es una rebaja.",
+    "synonyms": [
+      "beneficio adicional"
+    ],
+    "example": {
+      "word": "bonificación",
+      "text": "Recibió una bonificación en el pago."
+    },
+    "exampleSynonym": {
+      "word": "beneficio adicional",
+      "text": "Recibió un beneficio adicional en el pago."
+    }
+  },
+  "borrasca": {
+    "definition": "Zona de baja presión que puede traer viento y lluvia.",
+    "synonyms": [
+      "perturbación meteorológica"
+    ],
+    "example": {
+      "word": "borrasca",
+      "text": "La borrasca llegó por la noche."
+    },
+    "exampleSynonym": {
+      "word": "perturbación meteorológica",
+      "text": "La perturbación meteorológica llegó por la noche."
+    }
+  },
+  "botulismo": {
+    "definition": "Enfermedad grave causada por una toxina bacteriana.",
+    "synonyms": [
+      "enfermedad por toxina botulínica"
+    ],
+    "example": {
+      "word": "botulismo",
+      "text": "El hospital atendió un caso de botulismo."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad por toxina botulínica",
+      "text": "El hospital atendió un caso de enfermedad por toxina botulínica."
+    }
+  },
+  "bronquitis": {
+    "definition": "Inflamación de los conductos que llevan aire a los pulmones.",
+    "synonyms": [
+      "inflamación de los bronquios"
+    ],
+    "example": {
+      "word": "bronquitis",
+      "text": "La bronquitis le causó tos."
+    },
+    "exampleSynonym": {
+      "word": "inflamación de los bronquios",
+      "text": "La inflamación de los bronquios le causó tos."
+    }
+  },
+  "bruxismo": {
+    "definition": "Costumbre de apretar o rechinar los dientes, incluso al dormir.",
+    "synonyms": [
+      "rechinamiento dental"
+    ],
+    "example": {
+      "word": "bruxismo",
+      "text": "La dentista detectó el bruxismo."
+    },
+    "exampleSynonym": {
+      "word": "rechinamiento dental",
+      "text": "La dentista detectó el rechinamiento dental."
+    }
+  },
+  "bursatil": {
+    "definition": "Relacionado con la bolsa de valores.",
+    "synonyms": [
+      "del mercado de valores"
+    ],
+    "example": {
+      "word": "bursátil",
+      "text": "El curso explica qué es el mercado bursátil."
+    },
+    "exampleSynonym": {
+      "word": "del mercado de valores",
+      "text": "Es un curso del mercado de valores."
+    }
+  },
+  "calumniar": {
+    "definition": "Acusar falsamente a alguien de un delito o un hecho deshonroso.",
+    "synonyms": [
+      "difamar falsamente"
+    ],
+    "example": {
+      "word": "calumniar",
+      "text": "No debes calumniar a nadie."
+    },
+    "exampleSynonym": {
+      "word": "difamar falsamente",
+      "text": "No debes difamar falsamente a nadie."
+    }
+  },
+  "chantajear": {
+    "definition": "Amenazar a alguien para obligarlo a dar o hacer algo.",
+    "synonyms": [
+      "amenazar para obtener algo"
+    ],
+    "example": {
+      "word": "chantajear",
+      "text": "Intentó chantajear a su vecino."
+    },
+    "exampleSynonym": {
+      "word": "amenazar para obtener algo",
+      "text": "Intentó amenazar para obtener algo de su vecino."
+    }
+  },
+  "expropiar": {
+    "definition": "Quitar legalmente una propiedad para un fin de interés público.",
+    "synonyms": [
+      "adquirir forzosamente un bien privado"
+    ],
+    "example": {
+      "word": "expropiar",
+      "text": "El ayuntamiento decidió expropiar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "adquirir forzosamente un bien privado",
+      "text": "El ayuntamiento decidió adquirir forzosamente un bien privado."
+    }
+  },
+  "extraditar": {
+    "definition": "Entregar a alguien a otro país para juzgarlo o cumplir una condena.",
+    "synonyms": [
+      "conceder la extradición"
+    ],
+    "example": {
+      "word": "extraditar",
+      "text": "El país decidió extraditar al acusado."
+    },
+    "exampleSynonym": {
+      "word": "conceder la extradición",
+      "text": "El país decidió conceder la extradición del acusado."
+    }
+  },
+  "acreditar": {
+    "definition": "Demostrar que algo es cierto o que alguien cumple un requisito.",
+    "synonyms": [
+      "demostrar"
+    ],
+    "example": {
+      "word": "acreditar",
+      "text": "Debe acreditar su experiencia."
+    },
+    "exampleSynonym": {
+      "word": "demostrar",
+      "text": "Debe demostrar su experiencia."
+    }
+  },
+  "recidiva": {
+    "definition": "Vuelta de una enfermedad después de una mejoría.",
+    "synonyms": [
+      "recaída"
+    ],
+    "example": {
+      "word": "recidiva",
+      "text": "La médica descartó una recidiva."
+    },
+    "exampleSynonym": {
+      "word": "recaída",
+      "text": "La médica descartó una recaída."
+    }
+  },
+  "geriatrico": {
+    "definition": "Relacionado con la atención médica de personas mayores. También puede ser un centro para mayores.",
+    "synonyms": [
+      "relativo a la geriatría"
+    ],
+    "example": {
+      "word": "geriátrico",
+      "text": "Visitó el servicio geriátrico."
+    },
+    "exampleSynonym": {
+      "word": "relativo a la geriatría",
+      "text": "Visitó el servicio relativo a la geriatría."
+    }
+  },
+  "farmacodependencia": {
+    "definition": "Necesidad física o mental de consumir un medicamento u otra sustancia.",
+    "synonyms": [
+      "dependencia de fármacos"
+    ],
+    "example": {
+      "word": "farmacodependencia",
+      "text": "El centro atiende casos de farmacodependencia."
+    },
+    "exampleSynonym": {
+      "word": "dependencia de fármacos",
+      "text": "El centro atiende casos de dependencia de fármacos."
+    }
+  },
+  "incendiario": {
+    "definition": "Que causa o puede extender un incendio.",
+    "synonyms": [
+      "que puede causar un incendio"
+    ],
+    "example": {
+      "word": "incendiario",
+      "text": "El material incendiario era peligroso."
+    },
+    "exampleSynonym": {
+      "word": "que puede causar un incendio",
+      "text": "El material que puede causar un incendio era peligroso."
+    }
+  },
+  "googlear": {
+    "definition": "Buscar información en Google.",
+    "synonyms": [
+      "buscar en Google"
+    ],
+    "example": {
+      "word": "googlear",
+      "text": "Voy a googlear el nombre."
+    },
+    "exampleSynonym": {
+      "word": "buscar en Google",
+      "text": "Voy a buscar en Google el nombre."
+    }
+  },
+  "investigacion-de-antecedentes": {
+    "definition": "Revisión de la trayectoria de una persona para comprobar ciertos datos.",
+    "synonyms": [
+      "comprobación de antecedentes"
+    ],
+    "example": {
+      "word": "investigación de antecedentes",
+      "text": "La empresa pidió una investigación de antecedentes."
+    },
+    "exampleSynonym": {
+      "word": "comprobación de antecedentes",
+      "text": "La empresa pidió una comprobación de antecedentes."
+    }
+  },
+  "defensa-personal": {
+    "definition": "Acciones para protegerse ante una agresión.",
+    "synonyms": [
+      "autodefensa"
+    ],
+    "example": {
+      "word": "defensa personal",
+      "text": "El centro ofrece clases de defensa personal."
+    },
+    "exampleSynonym": {
+      "word": "autodefensa",
+      "text": "El centro ofrece clases de autodefensa."
+    }
+  },
+  "orientacion-educativa": {
+    "definition": "Ayuda para que el alumnado tome decisiones sobre sus estudios.",
+    "synonyms": [
+      "asesoramiento educativo"
+    ],
+    "example": {
+      "word": "orientación educativa",
+      "text": "El colegio ofrece orientación educativa."
+    },
+    "exampleSynonym": {
+      "word": "asesoramiento educativo",
+      "text": "El colegio ofrece asesoramiento educativo."
+    }
+  },
+  "funcion-publica": {
+    "definition": "Trabajo y servicios de las administraciones públicas.",
+    "synonyms": [
+      "servicio público"
+    ],
+    "example": {
+      "word": "función pública",
+      "text": "Trabaja en la función pública."
+    },
+    "exampleSynonym": {
+      "word": "servicio público",
+      "text": "Trabaja en el servicio público."
+    }
+  },
+  "derecho-de-superficie": {
+    "definition": "Derecho a construir en terreno ajeno. Permite conservar lo construido durante un plazo.",
+    "synonyms": [
+      "derecho real de superficie"
+    ],
+    "example": {
+      "word": "derecho de superficie",
+      "text": "Firmaron un derecho de superficie."
+    },
+    "exampleSynonym": {
+      "word": "derecho real de superficie",
+      "text": "Firmaron un derecho real de superficie."
+    }
+  },
+  "inmueble-de-renta": {
+    "definition": "Edificio o terreno que se alquila para obtener ingresos.",
+    "synonyms": [
+      "propiedad de alquiler"
+    ],
+    "example": {
+      "word": "inmueble de renta",
+      "text": "Compró un inmueble de renta."
+    },
+    "exampleSynonym": {
+      "word": "propiedad de alquiler",
+      "text": "Compró una propiedad de alquiler."
+    }
+  },
+  "aguinaldo": {
+    "definition": "Regalo que se da en Navidad. También puede ser un pago extra en ciertas fechas.",
+    "synonyms": [
+      "paga extraordinaria"
+    ],
+    "example": {
+      "word": "aguinaldo",
+      "text": "Este año cobró el aguinaldo en diciembre."
+    },
+    "exampleSynonym": {
+      "word": "paga extraordinaria",
+      "text": "Este año cobró la paga extraordinaria en diciembre."
+    }
+  },
+  "permiso-de-trabajo": {
+    "definition": "Autorización para trabajar legalmente en un país.",
+    "synonyms": [
+      "autorización de trabajo"
+    ],
+    "example": {
+      "word": "permiso de trabajo",
+      "text": "Solicitó el permiso de trabajo."
+    },
+    "exampleSynonym": {
+      "word": "autorización de trabajo",
+      "text": "Solicitó la autorización de trabajo."
+    }
+  },
+  "trabajo-nocturno": {
+    "definition": "Trabajo que se hace durante la noche.",
+    "synonyms": [
+      "jornada nocturna"
+    ],
+    "example": {
+      "word": "trabajo nocturno",
+      "text": "El trabajo nocturno exige descansar de día."
+    },
+    "exampleSynonym": {
+      "word": "jornada nocturna",
+      "text": "La jornada nocturna exige descansar de día."
+    }
+  },
+  "cierre-patronal": {
+    "definition": "Cierre de una empresa decidido por el empleador durante un conflicto laboral.",
+    "synonyms": [
+      "cierre empresarial por conflicto laboral"
+    ],
+    "example": {
+      "word": "cierre patronal",
+      "text": "La ley limita el cierre patronal."
+    },
+    "exampleSynonym": {
+      "word": "cierre empresarial por conflicto laboral",
+      "text": "La ley limita el cierre empresarial por conflicto laboral."
+    }
+  },
+  "cacheo": {
+    "definition": "Registro rápido de la ropa o el cuerpo para buscar objetos.",
+    "synonyms": [
+      "registro corporal"
+    ],
+    "example": {
+      "word": "cacheo",
+      "text": "La policía realizó un cacheo."
+    },
+    "exampleSynonym": {
+      "word": "registro corporal",
+      "text": "La policía realizó un registro corporal."
+    }
+  },
+  "confidencialidad": {
+    "definition": "Protección de información privada para que solo la conozcan quienes tienen permiso.",
+    "synonyms": [
+      "reserva de la información"
+    ],
+    "example": {
+      "word": "confidencialidad",
+      "text": "El centro garantiza la confidencialidad de los datos."
+    },
+    "exampleSynonym": {
+      "word": "reserva de la información",
+      "text": "El centro garantiza la reserva de la información."
+    }
+  },
+  "entrevista-entre-padres-y-maestros": {
+    "definition": "Reunión de la familia y los docentes para hablar del alumno.",
+    "synonyms": [
+      "reunión entre familia y docentes"
+    ],
+    "example": {
+      "word": "entrevista entre padres y maestros",
+      "text": "La entrevista entre padres y maestros será el lunes."
+    },
+    "exampleSynonym": {
+      "word": "reunión entre familia y docentes",
+      "text": "La reunión entre familia y docentes será el lunes."
+    }
+  },
+  "adaptacion-curricular": {
+    "definition": "Cambio en la enseñanza para atender las necesidades de un alumno.",
+    "synonyms": [
+      "ajuste curricular"
+    ],
+    "example": {
+      "word": "adaptación curricular",
+      "text": "La escuela preparó una adaptación curricular."
+    },
+    "exampleSynonym": {
+      "word": "ajuste curricular",
+      "text": "La escuela preparó un ajuste curricular."
+    }
+  },
+  "pignoracion": {
+    "definition": "Entrega de un bien como garantía de una deuda.",
+    "synonyms": [
+      "empeño"
+    ],
+    "example": {
+      "word": "pignoración",
+      "text": "La pignoración del reloj quedó registrada."
+    },
+    "exampleSynonym": {
+      "word": "empeño",
+      "text": "El empeño del reloj quedó registrado."
+    }
+  },
+  "sobregirar": {
+    "definition": "Gastar o retirar más dinero del que hay en una cuenta.",
+    "synonyms": [
+      "exceder el saldo"
+    ],
+    "example": {
+      "word": "sobregirar",
+      "text": "No conviene sobregirar la cuenta."
+    },
+    "exampleSynonym": {
+      "word": "exceder el saldo",
+      "text": "No conviene exceder el saldo de la cuenta."
+    }
+  },
+  "capitalizar": {
+    "definition": "Aumentar el capital o sumar intereses a él. También puede ser aprovechar algo en beneficio propio.",
+    "synonyms": [
+      "aprovechar"
+    ],
+    "example": {
+      "word": "capitalizar",
+      "text": "El equipo quiso capitalizar su éxito."
+    },
+    "exampleSynonym": {
+      "word": "aprovechar",
+      "text": "El equipo quiso aprovechar su éxito."
+    }
+  },
+  "pretensor": {
+    "definition": "Dispositivo que tensa el cinturón de seguridad durante un choque.",
+    "synonyms": [
+      "tensor del cinturón"
+    ],
+    "example": {
+      "word": "pretensor",
+      "text": "El coche tiene un pretensor."
+    },
+    "exampleSynonym": {
+      "word": "tensor del cinturón",
+      "text": "El coche tiene un tensor del cinturón."
+    }
+  },
+  "prerrequisito": {
+    "definition": "Condición que debe cumplirse antes de hacer algo.",
+    "synonyms": [
+      "requisito previo"
+    ],
+    "example": {
+      "word": "prerrequisito",
+      "text": "Aprobar lengua es un prerrequisito del curso."
+    },
+    "exampleSynonym": {
+      "word": "requisito previo",
+      "text": "Aprobar lengua es un requisito previo del curso."
+    }
+  },
+  "repesca": {
+    "definition": "Prueba adicional para quienes no aprobaron una anterior.",
+    "synonyms": [
+      "examen de recuperación"
+    ],
+    "example": {
+      "word": "repesca",
+      "text": "Ana se presentó a la repesca."
+    },
+    "exampleSynonym": {
+      "word": "examen de recuperación",
+      "text": "Ana se presentó al examen de recuperación."
+    }
+  },
+  "temario": {
+    "definition": "Lista de temas que se estudian en un curso o examen.",
+    "synonyms": [
+      "lista de temas"
+    ],
+    "example": {
+      "word": "temario",
+      "text": "Ya publicaron el temario del examen."
+    },
+    "exampleSynonym": {
+      "word": "lista de temas",
+      "text": "Ya publicaron la lista de temas del examen."
+    }
+  },
+  "arroba": {
+    "definition": "Signo @ que se usa en correos y menciones. También es una antigua unidad de peso.",
+    "synonyms": [
+      "signo @"
+    ],
+    "example": {
+      "word": "arroba",
+      "text": "Escribe la arroba de la dirección."
+    },
+    "exampleSynonym": {
+      "word": "signo @",
+      "text": "Escribe el signo @ de la dirección."
+    }
+  },
+  "dermatologia": {
+    "definition": "Parte de la medicina que estudia la piel y sus enfermedades.",
+    "synonyms": [
+      "especialidad de la piel"
+    ],
+    "example": {
+      "word": "dermatología",
+      "text": "Pidió cita en dermatología."
+    },
+    "exampleSynonym": {
+      "word": "especialidad de la piel",
+      "text": "Pidió cita en la especialidad de la piel."
+    }
+  },
+  "discapacidad-intelectual": {
+    "definition": "Condición del desarrollo que dificulta aprender y realizar algunas tareas diarias.",
+    "synonyms": [
+      "discapacidad del desarrollo intelectual"
+    ],
+    "example": {
+      "word": "discapacidad intelectual",
+      "text": "La escuela apoya a alumnos con discapacidad intelectual."
+    },
+    "exampleSynonym": {
+      "word": "discapacidad del desarrollo intelectual",
+      "text": "La escuela apoya a alumnos con discapacidad del desarrollo intelectual."
+    }
+  },
+  "efecto-secundario": {
+    "definition": "Efecto de un medicamento distinto del que se busca.",
+    "synonyms": [
+      "efecto adicional"
+    ],
+    "example": {
+      "word": "efecto secundario",
+      "text": "La sequedad fue un efecto secundario."
+    },
+    "exampleSynonym": {
+      "word": "efecto adicional",
+      "text": "La sequedad fue un efecto adicional."
+    }
+  },
+  "estres": {
+    "definition": "Respuesta del cuerpo y la mente ante una presión o dificultad.",
+    "synonyms": [
+      "tensión"
+    ],
+    "example": {
+      "word": "estrés",
+      "text": "El trabajo le produjo estrés."
+    },
+    "exampleSynonym": {
+      "word": "tensión",
+      "text": "El trabajo le produjo tensión."
+    }
+  },
+  "grupo-de-apoyo": {
+    "definition": "Grupo de personas que comparten experiencias y se ayudan.",
+    "synonyms": [
+      "grupo de ayuda mutua"
+    ],
+    "example": {
+      "word": "grupo de apoyo",
+      "text": "Se unió a un grupo de apoyo."
+    },
+    "exampleSynonym": {
+      "word": "grupo de ayuda mutua",
+      "text": "Se unió a un grupo de ayuda mutua."
+    }
+  },
+  "otorrino": {
+    "definition": "Médico que trata problemas del oído, la nariz y la garganta.",
+    "synonyms": [
+      "otorrinolaringólogo"
+    ],
+    "example": {
+      "word": "otorrino",
+      "text": "El otorrino revisó su oído."
+    },
+    "exampleSynonym": {
+      "word": "otorrinolaringólogo",
+      "text": "El otorrinolaringólogo revisó su oído."
+    }
+  },
+  "parche": {
+    "definition": "Pieza que se pega sobre algo para cubrirlo o repararlo.",
+    "synonyms": [
+      "remiendo"
+    ],
+    "example": {
+      "word": "parche",
+      "text": "Puso un parche en la chaqueta."
+    },
+    "exampleSynonym": {
+      "word": "remiendo",
+      "text": "Puso un remiendo en la chaqueta."
+    }
+  },
+  "pomada": {
+    "definition": "Medicamento espeso que se aplica sobre la piel.",
+    "synonyms": [
+      "ungüento"
+    ],
+    "example": {
+      "word": "pomada",
+      "text": "La médica recetó una pomada."
+    },
+    "exampleSynonym": {
+      "word": "ungüento",
+      "text": "La médica recetó un ungüento."
+    }
+  },
+  "remedio": {
+    "definition": "Recurso legal para pedir que se revise una decisión judicial.",
+    "synonyms": [
+      "recurso judicial"
+    ],
+    "example": {
+      "word": "remedio",
+      "text": "Presentó un remedio contra la decisión."
+    },
+    "exampleSynonym": {
+      "word": "recurso judicial",
+      "text": "Presentó un recurso judicial contra la decisión."
+    }
+  },
+  "resiliencia": {
+    "definition": "Capacidad de adaptarse o recuperarse ante las dificultades.",
+    "synonyms": [
+      "capacidad de recuperación"
+    ],
+    "example": {
+      "word": "resiliencia",
+      "text": "Mostró resiliencia tras el cambio."
+    },
+    "exampleSynonym": {
+      "word": "capacidad de recuperación",
+      "text": "Mostró capacidad de recuperación tras el cambio."
+    }
+  },
+  "traumatologia": {
+    "definition": "Parte de la medicina que trata lesiones de huesos, músculos y articulaciones.",
+    "synonyms": [
+      "traumatología y ortopedia"
+    ],
+    "example": {
+      "word": "traumatología",
+      "text": "Pidió cita en traumatología."
+    },
+    "exampleSynonym": {
+      "word": "traumatología y ortopedia",
+      "text": "Pidió cita en traumatología y ortopedia."
+    }
+  },
+  "autoctono": {
+    "definition": "Que es originario del lugar donde vive o se encuentra.",
+    "synonyms": [
+      "nativo"
+    ],
+    "example": {
+      "word": "autóctono",
+      "text": "Es un árbol autóctono de la isla."
+    },
+    "exampleSynonym": {
+      "word": "nativo",
+      "text": "Es un árbol nativo de la isla."
+    }
+  },
+  "biodiversidad": {
+    "definition": "Variedad de seres vivos y ecosistemas de un lugar.",
+    "synonyms": [
+      "diversidad biológica"
+    ],
+    "example": {
+      "word": "biodiversidad",
+      "text": "El parque protege la biodiversidad."
+    },
+    "exampleSynonym": {
+      "word": "diversidad biológica",
+      "text": "El parque protege la diversidad biológica."
+    }
+  },
+  "ciudad-capital": {
+    "definition": "Ciudad donde se encuentran las principales instituciones de gobierno.",
+    "synonyms": [
+      "capital"
+    ],
+    "example": {
+      "word": "ciudad capital",
+      "text": "Madrid es la ciudad capital de España."
+    },
+    "exampleSynonym": {
+      "word": "capital",
+      "text": "Madrid es la capital de España."
+    }
+  },
+  "civilizacion": {
+    "definition": "Sociedad humana con instituciones, conocimientos y formas de vida organizadas.",
+    "synonyms": [
+      "sociedad organizada"
+    ],
+    "example": {
+      "word": "civilización",
+      "text": "Estudió una antigua civilización."
+    },
+    "exampleSynonym": {
+      "word": "sociedad organizada",
+      "text": "Estudió una antigua sociedad organizada."
+    }
+  },
+  "clima": {
+    "definition": "Tiempo que suele hacer en un lugar durante muchos años.",
+    "synonyms": [
+      "tiempo habitual"
+    ],
+    "example": {
+      "word": "clima",
+      "text": "El clima de la costa es suave."
+    },
+    "exampleSynonym": {
+      "word": "tiempo habitual",
+      "text": "El tiempo habitual de la costa es suave."
+    }
+  },
+  "empirico": {
+    "definition": "Basado en la experiencia y la observación. También describe a quien defiende esa forma de conocer.",
+    "synonyms": [
+      "basado en la experiencia"
+    ],
+    "example": {
+      "word": "empírico",
+      "text": "El estudio es empírico."
+    },
+    "exampleSynonym": {
+      "word": "basado en la experiencia",
+      "text": "El estudio está basado en la experiencia."
+    }
+  },
+  "fenomeno": {
+    "definition": "Hecho o proceso que se puede observar.",
+    "synonyms": [
+      "suceso"
+    ],
+    "example": {
+      "word": "fenómeno",
+      "text": "Estudiaron el fenómeno durante meses."
+    },
+    "exampleSynonym": {
+      "word": "suceso",
+      "text": "Estudiaron el suceso durante meses."
+    }
+  },
+  "filosofia": {
+    "definition": "Disciplina que estudia preguntas sobre la realidad, el conocimiento y el bien.",
+    "synonyms": [
+      "pensamiento filosófico"
+    ],
+    "example": {
+      "word": "filosofía",
+      "text": "Estudia filosofía desde joven."
+    },
+    "exampleSynonym": {
+      "word": "pensamiento filosófico",
+      "text": "Estudia pensamiento filosófico desde joven."
+    }
+  },
+  "globalizacion": {
+    "definition": "Conexión creciente entre países en la economía, la cultura y otros ámbitos.",
+    "synonyms": [
+      "integración mundial"
+    ],
+    "example": {
+      "word": "globalización",
+      "text": "La globalización cambió el comercio."
+    },
+    "exampleSynonym": {
+      "word": "integración mundial",
+      "text": "La integración mundial cambió el comercio."
+    }
+  },
+  "hemisferio": {
+    "definition": "Cada mitad de la Tierra separada por el ecuador o un meridiano.",
+    "synonyms": [
+      "parte de la Tierra"
+    ],
+    "example": {
+      "word": "hemisferio",
+      "text": "Vive en el hemisferio norte."
+    },
+    "exampleSynonym": {
+      "word": "parte de la Tierra",
+      "text": "Vive en la parte de la Tierra situada al norte."
+    }
+  },
+  "hipotesis": {
+    "definition": "Explicación posible que se comprueba con datos.",
+    "synonyms": [
+      "explicación posible"
+    ],
+    "example": {
+      "word": "hipótesis",
+      "text": "El equipo puso a prueba la hipótesis."
+    },
+    "exampleSynonym": {
+      "word": "explicación posible",
+      "text": "El equipo puso a prueba la explicación posible."
+    }
+  },
+  "paradoja": {
+    "definition": "Hecho o idea que parece contrario a la lógica.",
+    "synonyms": [
+      "contradicción aparente"
+    ],
+    "example": {
+      "word": "paradoja",
+      "text": "La paradoja sorprendió al grupo."
+    },
+    "exampleSynonym": {
+      "word": "contradicción aparente",
+      "text": "La contradicción aparente sorprendió al grupo."
+    }
+  },
+  "selva-tropical": {
+    "definition": "Bosque denso de regiones cálidas y húmedas con muchas especies.",
+    "synonyms": [
+      "bosque tropical"
+    ],
+    "example": {
+      "word": "selva tropical",
+      "text": "Viajaron por la selva tropical."
+    },
+    "exampleSynonym": {
+      "word": "bosque tropical",
+      "text": "Viajaron por el bosque tropical."
+    }
+  },
+  "subjetivo": {
+    "definition": "Que depende del punto de vista o los sentimientos de una persona.",
+    "synonyms": [
+      "personal"
+    ],
+    "example": {
+      "word": "subjetivo",
+      "text": "Su juicio es subjetivo."
+    },
+    "exampleSynonym": {
+      "word": "personal",
+      "text": "Su juicio es personal."
+    }
+  },
+  "etica": {
+    "definition": "Parte de la filosofía que estudia lo bueno y lo malo.",
+    "synonyms": [
+      "filosofía moral"
+    ],
+    "example": {
+      "word": "ética",
+      "text": "Estudia ética en la universidad."
+    },
+    "exampleSynonym": {
+      "word": "filosofía moral",
+      "text": "Estudia filosofía moral en la universidad."
+    }
+  },
+  "genuino": {
+    "definition": "Que es auténtico y no una copia o imitación.",
+    "synonyms": [
+      "auténtico"
+    ],
+    "example": {
+      "word": "genuino",
+      "text": "El experto confirmó que era genuino."
+    },
+    "exampleSynonym": {
+      "word": "auténtico",
+      "text": "El experto confirmó que era auténtico."
+    }
+  },
+  "limite": {
+    "definition": "Línea real o imaginaria que separa terrenos o territorios.",
+    "synonyms": [
+      "linde"
+    ],
+    "example": {
+      "word": "límite",
+      "text": "Marcó el límite de la finca."
+    },
+    "exampleSynonym": {
+      "word": "linde",
+      "text": "Marcó el linde de la finca."
+    }
+  },
+  "frecuencia": {
+    "definition": "Número de veces que algo ocurre en un tiempo determinado.",
+    "synonyms": [
+      "tasa de ocurrencia"
+    ],
+    "example": {
+      "word": "frecuencia",
+      "text": "Midieron la frecuencia de los fallos."
+    },
+    "exampleSynonym": {
+      "word": "tasa de ocurrencia",
+      "text": "Midieron la tasa de ocurrencia de los fallos."
+    }
+  },
+  "asumir": {
+    "definition": "Hacerse cargo de algo o aceptar sus consecuencias. También puede ser suponer algo.",
+    "synonyms": [
+      "hacerse cargo de"
+    ],
+    "example": {
+      "word": "asumir",
+      "text": "Decidió asumir la tarea."
+    },
+    "exampleSynonym": {
+      "word": "hacerse cargo de",
+      "text": "Decidió hacerse cargo de la tarea."
+    }
+  },
+  "encargarse": {
+    "definition": "Aceptar la responsabilidad de una tarea o del cuidado de alguien.",
+    "synonyms": [
+      "ocuparse de"
+    ],
+    "example": {
+      "word": "encargarse",
+      "text": "Ana decidió encargarse del jardín."
+    },
+    "exampleSynonym": {
+      "word": "ocuparse de",
+      "text": "Ana decidió ocuparse del jardín."
+    }
+  },
+  "someterse": {
+    "definition": "Aceptar pasar por una prueba o tratamiento. También puede ser quedar bajo una autoridad.",
+    "synonyms": [
+      "pasar por"
+    ],
+    "example": {
+      "word": "someterse",
+      "text": "Tuvo que someterse a una prueba."
+    },
+    "exampleSynonym": {
+      "word": "pasar por",
+      "text": "Tuvo que pasar por una prueba."
+    }
+  },
+  "alimento-fresco": {
+    "definition": "Alimento que conserva sus características naturales. No está enlatado.",
+    "synonyms": [
+      "producto fresco"
+    ],
+    "example": {
+      "word": "alimento fresco",
+      "text": "Compró alimento fresco en el mercado."
+    },
+    "exampleSynonym": {
+      "word": "producto fresco",
+      "text": "Compró un producto fresco en el mercado."
+    }
+  },
+  "alergeno-alimentario": {
+    "definition": "Sustancia de un alimento que puede causar alergia en una persona sensible.",
+    "synonyms": [
+      "alérgeno de los alimentos"
+    ],
+    "example": {
+      "word": "alérgeno alimentario",
+      "text": "La etiqueta indica cada alérgeno alimentario."
+    },
+    "exampleSynonym": {
+      "word": "alérgeno de los alimentos",
+      "text": "La etiqueta indica cada alérgeno de los alimentos."
+    }
+  },
+  "anden": {
+    "definition": "Plataforma junto a la vía para esperar y subir al tren.",
+    "synonyms": [
+      "plataforma ferroviaria"
+    ],
+    "example": {
+      "word": "andén",
+      "text": "Esperó en el andén."
+    },
+    "exampleSynonym": {
+      "word": "plataforma ferroviaria",
+      "text": "Esperó en la plataforma ferroviaria."
+    }
+  },
+  "apoyo-emocional": {
+    "definition": "Ayuda para afrontar emociones difíciles mediante la escucha y la comprensión.",
+    "synonyms": [
+      "acompañamiento emocional"
+    ],
+    "example": {
+      "word": "apoyo emocional",
+      "text": "Su familia le dio apoyo emocional."
+    },
+    "exampleSynonym": {
+      "word": "acompañamiento emocional",
+      "text": "Su familia le dio acompañamiento emocional."
+    }
+  },
+  "colectivo-local": {
+    "definition": "Grupo de vecinos que se organiza por una causa o interés común.",
+    "synonyms": [
+      "grupo local"
+    ],
+    "example": {
+      "word": "colectivo local",
+      "text": "El colectivo local organizó la feria."
+    },
+    "exampleSynonym": {
+      "word": "grupo local",
+      "text": "El grupo local organizó la feria."
+    }
+  },
+  "espacio-personal": {
+    "definition": "Distancia que una persona necesita mantener con otras.",
+    "synonyms": [
+      "distancia personal"
+    ],
+    "example": {
+      "word": "espacio personal",
+      "text": "Respeta mi espacio personal."
+    },
+    "exampleSynonym": {
+      "word": "distancia personal",
+      "text": "Respeta mi distancia personal."
+    }
+  },
+  "hidratacion": {
+    "definition": "Aporte de agua que el cuerpo necesita.",
+    "synonyms": [
+      "aporte de líquidos"
+    ],
+    "example": {
+      "word": "hidratación",
+      "text": "La hidratación es importante al correr."
+    },
+    "exampleSynonym": {
+      "word": "aporte de líquidos",
+      "text": "El aporte de líquidos es importante al correr."
+    }
+  },
+  "itinerario": {
+    "definition": "Plan de un viaje con los lugares y su orden.",
+    "synonyms": [
+      "plan de viaje"
+    ],
+    "example": {
+      "word": "itinerario",
+      "text": "Preparó el itinerario del sábado."
+    },
+    "exampleSynonym": {
+      "word": "plan de viaje",
+      "text": "Preparó el plan de viaje del sábado."
+    }
+  },
+  "transbordo": {
+    "definition": "Cambio de vehículo para continuar un viaje.",
+    "synonyms": [
+      "trasbordo"
+    ],
+    "example": {
+      "word": "transbordo",
+      "text": "Hizo un transbordo en la estación."
+    },
+    "exampleSynonym": {
+      "word": "trasbordo",
+      "text": "Hizo un trasbordo en la estación."
+    }
+  },
+  "aislamiento": {
+    "definition": "Separación de alguien o algo. También puede proteger del ruido, el calor o los contagios.",
+    "synonyms": [
+      "separación"
+    ],
+    "example": {
+      "word": "aislamiento",
+      "text": "El aislamiento evitó más contagios."
+    },
+    "exampleSynonym": {
+      "word": "separación",
+      "text": "La separación evitó más contagios."
+    }
+  },
+  "aposito": {
+    "definition": "Material que se coloca sobre una herida para protegerla.",
+    "synonyms": [
+      "vendaje protector"
+    ],
+    "example": {
+      "word": "apósito",
+      "text": "La enfermera cambió el apósito."
+    },
+    "exampleSynonym": {
+      "word": "vendaje protector",
+      "text": "La enfermera cambió el vendaje protector."
+    }
+  },
+  "contractual": {
+    "definition": "Que se establece en un contrato.",
+    "synonyms": [
+      "pactado"
+    ],
+    "example": {
+      "word": "contractual",
+      "text": "El plazo contractual vence hoy."
+    },
+    "exampleSynonym": {
+      "word": "pactado",
+      "text": "El plazo pactado vence hoy."
+    }
+  },
+  "importe": {
+    "definition": "Cantidad de dinero que se paga por algo.",
+    "synonyms": [
+      "cantidad"
+    ],
+    "example": {
+      "word": "importe",
+      "text": "El importe figura en la factura."
+    },
+    "exampleSynonym": {
+      "word": "cantidad",
+      "text": "La cantidad figura en la factura."
+    }
+  },
+  "penalizacion": {
+    "definition": "Sanción por incumplir una regla o condición.",
+    "synonyms": [
+      "sanción"
+    ],
+    "example": {
+      "word": "penalización",
+      "text": "La empresa pagó una penalización."
+    },
+    "exampleSynonym": {
+      "word": "sanción",
+      "text": "La empresa pagó una sanción."
+    }
+  },
+  "permanencia": {
+    "definition": "Tiempo que alguien o algo se mantiene en un lugar o estado.",
+    "synonyms": [
+      "duración"
+    ],
+    "example": {
+      "word": "permanencia",
+      "text": "La permanencia máxima es de dos horas."
+    },
+    "exampleSynonym": {
+      "word": "duración",
+      "text": "La duración máxima es de dos horas."
+    }
+  },
+  "perjuicio": {
+    "definition": "Daño o pérdida que sufre alguien o algo.",
+    "synonyms": [
+      "daño"
+    ],
+    "example": {
+      "word": "perjuicio",
+      "text": "La demora causó un perjuicio."
+    },
+    "exampleSynonym": {
+      "word": "daño",
+      "text": "La demora causó un daño."
+    }
+  },
+  "otorgamiento": {
+    "definition": "Acto de conceder algo de manera formal.",
+    "synonyms": [
+      "concesión"
+    ],
+    "example": {
+      "word": "otorgamiento",
+      "text": "Anunciaron el otorgamiento de la beca."
+    },
+    "exampleSynonym": {
+      "word": "concesión",
+      "text": "Anunciaron la concesión de la beca."
+    }
+  },
+  "hacer-constar": {
+    "definition": "Dejar escrito un hecho o una declaración.",
+    "synonyms": [
+      "dejar constancia"
+    ],
+    "example": {
+      "word": "hacer constar",
+      "text": "Quiso hacer constar su opinión."
+    },
+    "exampleSynonym": {
+      "word": "dejar constancia",
+      "text": "Quiso dejar constancia de su opinión."
+    }
+  }
+}
