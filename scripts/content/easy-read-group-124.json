@@ -1,0 +1,1402 @@
+{
+  "estofa": {
+    "definition": "Tela decorada, hecha a menudo de seda.",
+    "synonyms": [
+      "tela decorada"
+    ],
+    "example": {
+      "word": "estofa",
+      "text": "Compró una estofa."
+    },
+    "exampleSynonym": {
+      "word": "tela decorada",
+      "text": "Compró una tela decorada."
+    }
+  },
+  "estofar": {
+    "definition": "Cocinar despacio en un recipiente tapado. También, acolchar una tela o pintar relieves dorados.",
+    "synonyms": [
+      "guisar"
+    ],
+    "example": {
+      "word": "estofar",
+      "text": "Quiso estofar las verduras."
+    },
+    "exampleSynonym": {
+      "word": "guisar",
+      "text": "Quiso guisar las verduras."
+    }
+  },
+  "estoicismo": {
+    "definition": "Filosofía que enseña a vivir con calma y actuar con virtud.",
+    "synonyms": [
+      "filosofía estoica"
+    ],
+    "example": {
+      "word": "estoicismo",
+      "text": "Estudió el estoicismo."
+    },
+    "exampleSynonym": {
+      "word": "filosofía estoica",
+      "text": "Estudió la filosofía estoica."
+    }
+  },
+  "estolon": {
+    "definition": "Tallo que crece sobre la tierra y puede formar otra planta.",
+    "synonyms": [
+      "tallo rastrero"
+    ],
+    "example": {
+      "word": "estolón",
+      "text": "La planta produjo un estolón."
+    },
+    "exampleSynonym": {
+      "word": "tallo rastrero",
+      "text": "La planta produjo un tallo rastrero."
+    }
+  },
+  "estomagar": {
+    "definition": "Causar pesadez o malestar en el estómago.",
+    "synonyms": [
+      "empachar"
+    ],
+    "example": {
+      "word": "estomagar",
+      "text": "La comida pudo estomagarlo."
+    },
+    "exampleSynonym": {
+      "word": "empachar",
+      "text": "La comida pudo empacharlo."
+    }
+  },
+  "estor": {
+    "definition": "Cortina que se recoge enrollándola o plegándola.",
+    "synonyms": [
+      "cortina enrollable"
+    ],
+    "example": {
+      "word": "estor",
+      "text": "Bajó el estor."
+    },
+    "exampleSynonym": {
+      "word": "cortina enrollable",
+      "text": "Bajó la cortina enrollable."
+    }
+  },
+  "estragar": {
+    "definition": "Dañar o arruinar algo.",
+    "synonyms": [
+      "estropear"
+    ],
+    "example": {
+      "word": "estragar",
+      "text": "La humedad pudo estragar la tela."
+    },
+    "exampleSynonym": {
+      "word": "estropear",
+      "text": "La humedad pudo estropear la tela."
+    }
+  },
+  "estrambote": {
+    "definition": "Versos que se añaden al final de un soneto. A veces sirven para hacer reír.",
+    "synonyms": [
+      "versos añadidos"
+    ],
+    "example": {
+      "word": "estrambote",
+      "text": "Leyó el estrambote del soneto."
+    },
+    "exampleSynonym": {
+      "word": "versos añadidos",
+      "text": "Leyó los versos añadidos al soneto."
+    }
+  },
+  "estrambotico": {
+    "definition": "Muy raro o fuera de lo común.",
+    "synonyms": [
+      "extravagante"
+    ],
+    "example": {
+      "word": "estrambótico",
+      "text": "Llevaba un traje estrambótico."
+    },
+    "exampleSynonym": {
+      "word": "extravagante",
+      "text": "Llevaba un traje extravagante."
+    }
+  },
+  "estraperlo": {
+    "definition": "Venta ilegal de productos escasos o prohibidos.",
+    "synonyms": [
+      "comercio ilegal"
+    ],
+    "example": {
+      "word": "estraperlo",
+      "text": "El libro habla del estraperlo."
+    },
+    "exampleSynonym": {
+      "word": "comercio ilegal",
+      "text": "El libro habla del comercio ilegal."
+    }
+  },
+  "estratificar": {
+    "definition": "Organizar algo en capas.",
+    "synonyms": [
+      "disponer en capas"
+    ],
+    "example": {
+      "word": "estratificar",
+      "text": "Quiso estratificar las muestras."
+    },
+    "exampleSynonym": {
+      "word": "disponer en capas",
+      "text": "Quiso disponer en capas las muestras."
+    }
+  },
+  "estratigrafia": {
+    "definition": "Estudio de las capas de roca. También estudia en qué orden se formaron.",
+    "synonyms": [
+      "capas de roca"
+    ],
+    "example": {
+      "word": "estratigrafía",
+      "text": "Estudia la estratigrafía."
+    },
+    "exampleSynonym": {
+      "word": "capas de roca",
+      "text": "Estudia las capas de roca."
+    }
+  },
+  "estratosfera": {
+    "definition": "Capa de la atmósfera situada sobre la troposfera.",
+    "synonyms": [
+      "capa de la atmósfera"
+    ],
+    "example": {
+      "word": "estratosfera",
+      "text": "El globo llegó a la estratosfera."
+    },
+    "exampleSynonym": {
+      "word": "capa de la atmósfera",
+      "text": "El globo llegó a esa capa de la atmósfera."
+    }
+  },
+  "estraza": {
+    "definition": "Papel grueso y áspero que suele usarse para envolver.",
+    "synonyms": [
+      "papel grueso"
+    ],
+    "example": {
+      "word": "estraza",
+      "text": "Envolvió el libro en estraza."
+    },
+    "exampleSynonym": {
+      "word": "papel grueso",
+      "text": "Envolvió el libro en papel grueso."
+    }
+  },
+  "estregar": {
+    "definition": "Frotar algo con fuerza o varias veces.",
+    "synonyms": [
+      "frotar"
+    ],
+    "example": {
+      "word": "estregar",
+      "text": "Empezó a estregar la mesa."
+    },
+    "exampleSynonym": {
+      "word": "frotar",
+      "text": "Empezó a frotar la mesa."
+    }
+  },
+  "estrellon": {
+    "definition": "Golpe o choque muy fuerte, especialmente el de un vehículo.",
+    "synonyms": [
+      "choque fuerte"
+    ],
+    "example": {
+      "word": "estrellón",
+      "text": "Se oyó un estrellón."
+    },
+    "exampleSynonym": {
+      "word": "choque fuerte",
+      "text": "Se oyó un choque fuerte."
+    }
+  },
+  "estremecer": {
+    "definition": "Hacer que algo o alguien tiemble. También, causar una emoción intensa.",
+    "synonyms": [
+      "temblar"
+    ],
+    "example": {
+      "word": "estremecer",
+      "text": "El ruido pudo estremecerlo."
+    },
+    "exampleSynonym": {
+      "word": "temblar",
+      "text": "El ruido pudo hacerlo temblar."
+    }
+  },
+  "estrenir": {
+    "definition": "Causar estreñimiento o hacer más difícil evacuar.",
+    "synonyms": [
+      "estreñir"
+    ],
+    "example": {
+      "word": "estrenir",
+      "text": "El texto usa estrenir."
+    },
+    "exampleSynonym": {
+      "word": "estreñir",
+      "text": "El texto usa estreñir."
+    }
+  },
+  "estresar": {
+    "definition": "Causar estrés o mucha presión a alguien.",
+    "synonyms": [
+      "agobiar"
+    ],
+    "example": {
+      "word": "estresar",
+      "text": "El trabajo pudo estresarlo."
+    },
+    "exampleSynonym": {
+      "word": "agobiar",
+      "text": "El trabajo pudo agobiarlo."
+    }
+  },
+  "estriar": {
+    "definition": "Hacer líneas o surcos estrechos en una superficie.",
+    "synonyms": [
+      "marcar surcos"
+    ],
+    "example": {
+      "word": "estriar",
+      "text": "Quiso estriar la superficie."
+    },
+    "exampleSynonym": {
+      "word": "marcar surcos",
+      "text": "Quiso marcar surcos en la superficie."
+    }
+  },
+  "estribar": {
+    "definition": "Apoyar algo sobre una base. También, consistir en algo.",
+    "synonyms": [
+      "apoya"
+    ],
+    "example": {
+      "word": "estriba",
+      "text": "El argumento estriba en esos datos."
+    },
+    "exampleSynonym": {
+      "word": "apoya",
+      "text": "El argumento se apoya en esos datos."
+    }
+  },
+  "estridor": {
+    "definition": "Sonido agudo y áspero, a veces al respirar.",
+    "synonyms": [
+      "sonido áspero"
+    ],
+    "example": {
+      "word": "estridor",
+      "text": "Se oyó un estridor."
+    },
+    "exampleSynonym": {
+      "word": "sonido áspero",
+      "text": "Se oyó un sonido áspero."
+    }
+  },
+  "estro": {
+    "definition": "Inspiración que impulsa a poetas y artistas a crear.",
+    "synonyms": [
+      "inspiración"
+    ],
+    "example": {
+      "word": "estro",
+      "text": "Buscaba su estro."
+    },
+    "exampleSynonym": {
+      "word": "inspiración",
+      "text": "Buscaba su inspiración."
+    }
+  },
+  "estroboscopico": {
+    "definition": "Relacionado con una luz que da destellos a intervalos regulares.",
+    "synonyms": [
+      "de luz intermitente"
+    ],
+    "example": {
+      "word": "estroboscópico",
+      "text": "Usó un efecto estroboscópico."
+    },
+    "exampleSynonym": {
+      "word": "de luz intermitente",
+      "text": "Usó un efecto de luz intermitente."
+    }
+  },
+  "estroboscopio": {
+    "definition": "Aparato que da destellos regulares para observar objetos en movimiento.",
+    "synonyms": [
+      "aparato de destellos"
+    ],
+    "example": {
+      "word": "estroboscopio",
+      "text": "Usó un estroboscopio."
+    },
+    "exampleSynonym": {
+      "word": "aparato de destellos",
+      "text": "Usó un aparato de destellos."
+    }
+  },
+  "estroncio": {
+    "definition": "Metal de símbolo Sr y número atómico 38.",
+    "synonyms": [
+      "metal"
+    ],
+    "example": {
+      "word": "estroncio",
+      "text": "La muestra contiene estroncio."
+    },
+    "exampleSynonym": {
+      "word": "metal",
+      "text": "La muestra contiene ese metal."
+    }
+  },
+  "estropajo": {
+    "definition": "Utensilio áspero para fregar y limpiar.",
+    "synonyms": [
+      "esponja áspera"
+    ],
+    "example": {
+      "word": "estropajo",
+      "text": "Cogió el estropajo."
+    },
+    "exampleSynonym": {
+      "word": "esponja áspera",
+      "text": "Cogió la esponja áspera."
+    }
+  },
+  "estropicio": {
+    "definition": "Daño o destrozo, a menudo causado por un accidente.",
+    "synonyms": [
+      "destrozo"
+    ],
+    "example": {
+      "word": "estropicio",
+      "text": "Vio el estropicio."
+    },
+    "exampleSynonym": {
+      "word": "destrozo",
+      "text": "Vio el destrozo."
+    }
+  },
+  "estropiezo": {
+    "definition": "Obstáculo o dificultad que impide avanzar.",
+    "synonyms": [
+      "obstáculo"
+    ],
+    "example": {
+      "word": "estropiezo",
+      "text": "Tuvo un estropiezo en el proyecto."
+    },
+    "exampleSynonym": {
+      "word": "obstáculo",
+      "text": "Tuvo un obstáculo en el proyecto."
+    }
+  },
+  "estructurar": {
+    "definition": "Organizar las partes de algo para darle una forma clara.",
+    "synonyms": [
+      "organizar"
+    ],
+    "example": {
+      "word": "estructurar",
+      "text": "Quiso estructurar el texto."
+    },
+    "exampleSynonym": {
+      "word": "organizar",
+      "text": "Quiso organizar el texto."
+    }
+  },
+  "estuco": {
+    "definition": "Material parecido al yeso para cubrir o decorar paredes.",
+    "synonyms": [
+      "material de revestimiento"
+    ],
+    "example": {
+      "word": "estuco",
+      "text": "La pared lleva estuco."
+    },
+    "exampleSynonym": {
+      "word": "material de revestimiento",
+      "text": "La pared lleva material de revestimiento."
+    }
+  },
+  "estudiantina": {
+    "definition": "Grupo de estudiantes que canta y toca instrumentos.",
+    "synonyms": [
+      "grupo musical estudiantil"
+    ],
+    "example": {
+      "word": "estudiantina",
+      "text": "Actuó una estudiantina."
+    },
+    "exampleSynonym": {
+      "word": "grupo musical estudiantil",
+      "text": "Actuó un grupo musical estudiantil."
+    }
+  },
+  "etarra": {
+    "definition": "Persona que perteneció a ETA, organización terrorista vasca.",
+    "synonyms": [
+      "miembro de ETA"
+    ],
+    "example": {
+      "word": "etarra",
+      "text": "El texto menciona a un etarra."
+    },
+    "exampleSynonym": {
+      "word": "miembro de ETA",
+      "text": "El texto menciona a un miembro de ETA."
+    }
+  },
+  "etereo": {
+    "definition": "Muy ligero, delicado o difícil de percibir.",
+    "synonyms": [
+      "sutil"
+    ],
+    "example": {
+      "word": "etérea",
+      "text": "Tenía una voz etérea."
+    },
+    "exampleSynonym": {
+      "word": "sutil",
+      "text": "Tenía una voz sutil."
+    }
+  },
+  "eternizar": {
+    "definition": "Hacer que algo o alguien perdure en la memoria.",
+    "synonyms": [
+      "perpetuar"
+    ],
+    "example": {
+      "word": "eternizar",
+      "text": "Quiso eternizar el recuerdo."
+    },
+    "exampleSynonym": {
+      "word": "perpetuar",
+      "text": "Quiso perpetuar el recuerdo."
+    }
+  },
+  "etilico": {
+    "definition": "Relacionado con el etanol, el alcohol de las bebidas.",
+    "synonyms": [
+      "del etanol"
+    ],
+    "example": {
+      "word": "etílico",
+      "text": "Leyó sobre el alcohol etílico."
+    },
+    "exampleSynonym": {
+      "word": "del etanol",
+      "text": "Leyó sobre el alcohol del etanol."
+    }
+  },
+  "etnia": {
+    "definition": "Grupo de personas que comparten cultura, historia u otros rasgos de identidad.",
+    "synonyms": [
+      "grupo cultural"
+    ],
+    "example": {
+      "word": "etnia",
+      "text": "El libro describe una etnia."
+    },
+    "exampleSynonym": {
+      "word": "grupo cultural",
+      "text": "El libro describe un grupo cultural."
+    }
+  },
+  "etnocentrismo": {
+    "definition": "Costumbre de juzgar otras culturas según las ideas de la propia.",
+    "synonyms": [
+      "juzgar otras culturas"
+    ],
+    "example": {
+      "word": "etnocentrismo",
+      "text": "Estudió el etnocentrismo."
+    },
+    "exampleSynonym": {
+      "word": "juzgar otras culturas",
+      "text": "Estudió ese modo de juzgar otras culturas."
+    }
+  },
+  "etnografia": {
+    "definition": "Estudio de la vida y las costumbres de un pueblo. Se basa en observarlas.",
+    "synonyms": [
+      "costumbres"
+    ],
+    "example": {
+      "word": "etnografía",
+      "text": "Estudió etnografía."
+    },
+    "exampleSynonym": {
+      "word": "costumbres",
+      "text": "Estudió las costumbres del grupo."
+    }
+  },
+  "etnologia": {
+    "definition": "Estudio que compara las culturas y formas de vida de distintos pueblos.",
+    "synonyms": [
+      "comparación de culturas"
+    ],
+    "example": {
+      "word": "etnología",
+      "text": "Estudia etnología."
+    },
+    "exampleSynonym": {
+      "word": "comparación de culturas",
+      "text": "Estudia la comparación de culturas."
+    }
+  },
+  "eucaristia": {
+    "definition": "Rito cristiano que recuerda a Jesús mediante el pan y el vino.",
+    "synonyms": [
+      "comunión"
+    ],
+    "example": {
+      "word": "eucaristía",
+      "text": "Celebraron la eucaristía."
+    },
+    "exampleSynonym": {
+      "word": "comunión",
+      "text": "Celebraron la comunión."
+    }
+  },
+  "euroescepticismo": {
+    "definition": "Postura crítica hacia la Unión Europea. Puede oponerse a una mayor unión entre sus países.",
+    "synonyms": [
+      "rechazo de la integración europea"
+    ],
+    "example": {
+      "word": "euroescepticismo",
+      "text": "Analizó el euroescepticismo."
+    },
+    "exampleSynonym": {
+      "word": "rechazo de la integración europea",
+      "text": "Analizó el rechazo de la integración europea."
+    }
+  },
+  "europeizar": {
+    "definition": "Dar a algo rasgos propios de Europa.",
+    "synonyms": [
+      "dar rasgos europeos"
+    ],
+    "example": {
+      "word": "europeizar",
+      "text": "Quiso europeizar la ciudad."
+    },
+    "exampleSynonym": {
+      "word": "dar rasgos europeos",
+      "text": "Quiso dar rasgos europeos a la ciudad."
+    }
+  },
+  "euskera": {
+    "definition": "Lengua hablada en el País Vasco y Navarra. También se habla en zonas de Francia.",
+    "synonyms": [
+      "vascuence"
+    ],
+    "example": {
+      "word": "euskera",
+      "text": "Aprende euskera."
+    },
+    "exampleSynonym": {
+      "word": "vascuence",
+      "text": "Aprende vascuence."
+    }
+  },
+  "evanescer": {
+    "definition": "Desaparecer poco a poco.",
+    "synonyms": [
+      "disiparse"
+    ],
+    "example": {
+      "word": "evanescer",
+      "text": "La niebla empezó a evanescer."
+    },
+    "exampleSynonym": {
+      "word": "disiparse",
+      "text": "La niebla empezó a disiparse."
+    }
+  },
+  "evangelico": {
+    "definition": "Relacionado con los evangelios o con ciertas iglesias cristianas protestantes.",
+    "synonyms": [
+      "de los evangelios"
+    ],
+    "example": {
+      "word": "evangélico",
+      "text": "Leyó un texto evangélico."
+    },
+    "exampleSynonym": {
+      "word": "de los evangelios",
+      "text": "Leyó un texto de los evangelios."
+    }
+  },
+  "evangelizar": {
+    "definition": "Difundir la fe cristiana o el mensaje de los evangelios.",
+    "synonyms": [
+      "predicar"
+    ],
+    "example": {
+      "word": "evangelizar",
+      "text": "Quiso evangelizar la región."
+    },
+    "exampleSynonym": {
+      "word": "predicar",
+      "text": "Quiso predicar la fe cristiana en la región."
+    }
+  },
+  "evaporar": {
+    "definition": "Convertir un líquido en vapor.",
+    "synonyms": [
+      "vaporizar"
+    ],
+    "example": {
+      "word": "evaporar",
+      "text": "El calor puede evaporar el agua."
+    },
+    "exampleSynonym": {
+      "word": "vaporizar",
+      "text": "El calor puede vaporizar el agua."
+    }
+  },
+  "exacerbar": {
+    "definition": "Hacer más intenso un problema, síntoma o sentimiento.",
+    "synonyms": [
+      "agravar"
+    ],
+    "example": {
+      "word": "exacerbar",
+      "text": "La noticia pudo exacerbar el conflicto."
+    },
+    "exampleSynonym": {
+      "word": "agravar",
+      "text": "La noticia pudo agravar el conflicto."
+    }
+  },
+  "exaltar": {
+    "definition": "Alabar con mucho entusiasmo. También, despertar emociones fuertes.",
+    "synonyms": [
+      "elogiar"
+    ],
+    "example": {
+      "word": "exaltar",
+      "text": "Quiso exaltar su trabajo."
+    },
+    "exampleSynonym": {
+      "word": "elogiar",
+      "text": "Quiso elogiar su trabajo."
+    }
+  },
+  "exasperar": {
+    "definition": "Hacer que alguien se enfade o se irrite mucho.",
+    "synonyms": [
+      "irritar"
+    ],
+    "example": {
+      "word": "exasperar",
+      "text": "La espera pudo exasperarlo."
+    },
+    "exampleSynonym": {
+      "word": "irritar",
+      "text": "La espera pudo irritarlo."
+    }
+  },
+  "exceder": {
+    "definition": "Pasar de un límite o una cantidad.",
+    "synonyms": [
+      "superar"
+    ],
+    "example": {
+      "word": "exceder",
+      "text": "El gasto puede exceder el límite."
+    },
+    "exampleSynonym": {
+      "word": "superar",
+      "text": "El gasto puede superar el límite."
+    }
+  },
+  "exceptuar": {
+    "definition": "Dejar a alguien o algo fuera de una regla u obligación.",
+    "synonyms": [
+      "excluir"
+    ],
+    "example": {
+      "word": "exceptuar",
+      "text": "Decidieron exceptuar al grupo."
+    },
+    "exampleSynonym": {
+      "word": "excluir",
+      "text": "Decidieron excluir al grupo."
+    }
+  },
+  "excipiente": {
+    "definition": "Sustancia que da forma o ayuda a conservar un medicamento. No es su principio activo.",
+    "synonyms": [
+      "sustancia auxiliar"
+    ],
+    "example": {
+      "word": "excipiente",
+      "text": "El envase indica el excipiente."
+    },
+    "exampleSynonym": {
+      "word": "sustancia auxiliar",
+      "text": "El envase indica la sustancia auxiliar."
+    }
+  },
+  "exclamar": {
+    "definition": "Decir algo en voz alta para expresar una emoción.",
+    "synonyms": [
+      "gritar"
+    ],
+    "example": {
+      "word": "exclamar",
+      "text": "Empezó a exclamar su sorpresa."
+    },
+    "exampleSynonym": {
+      "word": "gritar",
+      "text": "Empezó a gritar su sorpresa."
+    }
+  },
+  "excomulgar": {
+    "definition": "Excluir a alguien de la comunión y otros sacramentos de la Iglesia.",
+    "synonyms": [
+      "excomunión"
+    ],
+    "example": {
+      "word": "excomulgar",
+      "text": "El texto menciona que lo excomulgaron."
+    },
+    "exampleSynonym": {
+      "word": "excomunión",
+      "text": "El texto menciona su excomunión."
+    }
+  },
+  "excomunion": {
+    "definition": "Sanción de la Iglesia que excluye de la comunión y otros sacramentos.",
+    "synonyms": [
+      "sanción religiosa"
+    ],
+    "example": {
+      "word": "excomunión",
+      "text": "El libro menciona la excomunión."
+    },
+    "exampleSynonym": {
+      "word": "sanción religiosa",
+      "text": "El libro menciona la sanción religiosa."
+    }
+  },
+  "excoriar": {
+    "definition": "Lastimar o desgastar la piel hasta dejar expuesta la carne.",
+    "synonyms": [
+      "despellejar"
+    ],
+    "example": {
+      "word": "excoriar",
+      "text": "El roce pudo excoriarle la piel."
+    },
+    "exampleSynonym": {
+      "word": "despellejar",
+      "text": "El roce pudo despellejarle la piel."
+    }
+  },
+  "excusar": {
+    "definition": "Dar razones para disculpar a alguien o quitarle la culpa.",
+    "synonyms": [
+      "disculpar"
+    ],
+    "example": {
+      "word": "excusar",
+      "text": "Quiso excusar su ausencia."
+    },
+    "exampleSynonym": {
+      "word": "disculpar",
+      "text": "Quiso disculpar su ausencia."
+    }
+  },
+  "execrable": {
+    "definition": "Tan malo o injusto que merece un rechazo muy fuerte.",
+    "synonyms": [
+      "abominable"
+    ],
+    "example": {
+      "word": "execrable",
+      "text": "Fue un acto execrable."
+    },
+    "exampleSynonym": {
+      "word": "abominable",
+      "text": "Fue un acto abominable."
+    }
+  },
+  "execrar": {
+    "definition": "Condenar o maldecir algo, a veces en nombre de algo sagrado.",
+    "synonyms": [
+      "maldecir"
+    ],
+    "example": {
+      "word": "execrar",
+      "text": "El texto busca execrar la injusticia."
+    },
+    "exampleSynonym": {
+      "word": "maldecir",
+      "text": "El texto busca maldecir la injusticia."
+    }
+  },
+  "exegesis": {
+    "definition": "Explicación detallada del sentido de un texto.",
+    "synonyms": [
+      "interpretación"
+    ],
+    "example": {
+      "word": "exégesis",
+      "text": "Estudió la exégesis del texto."
+    },
+    "exampleSynonym": {
+      "word": "interpretación",
+      "text": "Estudió la interpretación del texto."
+    }
+  },
+  "exentar": {
+    "definition": "Dejar a alguien libre de una obligación.",
+    "synonyms": [
+      "eximir"
+    ],
+    "example": {
+      "word": "exentar",
+      "text": "Decidieron exentar al alumno."
+    },
+    "exampleSynonym": {
+      "word": "eximir",
+      "text": "Decidieron eximir al alumno."
+    }
+  },
+  "exequias": {
+    "definition": "Ceremonias para despedir a una persona fallecida.",
+    "synonyms": [
+      "funerales"
+    ],
+    "example": {
+      "word": "exequias",
+      "text": "Asistió a las exequias."
+    },
+    "exampleSynonym": {
+      "word": "funerales",
+      "text": "Asistió a los funerales."
+    }
+  },
+  "exfoliante": {
+    "definition": "Que ayuda a retirar células muertas de la piel.",
+    "synonyms": [
+      "que exfolia"
+    ],
+    "example": {
+      "word": "exfoliante",
+      "text": "Usó un producto exfoliante."
+    },
+    "exampleSynonym": {
+      "word": "que exfolia",
+      "text": "Usó un producto que exfolia."
+    }
+  },
+  "exfoliar": {
+    "definition": "Separar algo en láminas o capas finas.",
+    "synonyms": [
+      "laminar"
+    ],
+    "example": {
+      "word": "exfoliar",
+      "text": "Quiso exfoliar la superficie."
+    },
+    "exampleSynonym": {
+      "word": "laminar",
+      "text": "Quiso laminar la superficie."
+    }
+  },
+  "exhalar": {
+    "definition": "Dejar salir el aire de los pulmones.",
+    "synonyms": [
+      "espirar"
+    ],
+    "example": {
+      "word": "exhalar",
+      "text": "Empezó a exhalar el aire."
+    },
+    "exampleSynonym": {
+      "word": "espirar",
+      "text": "Empezó a espirar el aire."
+    }
+  },
+  "exhortar": {
+    "definition": "Pedir con firmeza a alguien que haga algo.",
+    "synonyms": [
+      "instar"
+    ],
+    "example": {
+      "word": "exhortar",
+      "text": "Quiso exhortar al grupo a participar."
+    },
+    "exampleSynonym": {
+      "word": "instar",
+      "text": "Quiso instar al grupo a participar."
+    }
+  },
+  "exiguo": {
+    "definition": "Muy pequeño o escaso.",
+    "synonyms": [
+      "escaso"
+    ],
+    "example": {
+      "word": "exiguo",
+      "text": "Tenía un presupuesto exiguo."
+    },
+    "exampleSynonym": {
+      "word": "escaso",
+      "text": "Tenía un presupuesto escaso."
+    }
+  },
+  "exiliar": {
+    "definition": "Expulsar a alguien de su país, a menudo por motivos políticos.",
+    "synonyms": [
+      "desterrar"
+    ],
+    "example": {
+      "word": "exiliar",
+      "text": "Decidieron exiliarlo."
+    },
+    "exampleSynonym": {
+      "word": "desterrar",
+      "text": "Decidieron desterrarlo."
+    }
+  },
+  "eximir": {
+    "definition": "Liberar a alguien de una obligación.",
+    "synonyms": [
+      "librar"
+    ],
+    "example": {
+      "word": "eximir",
+      "text": "Quiso eximirlo de la tarea."
+    },
+    "exampleSynonym": {
+      "word": "librar",
+      "text": "Quiso librarlo de la tarea."
+    }
+  },
+  "existencialismo": {
+    "definition": "Filosofía que destaca la vida y la libertad de cada persona. También estudia sus decisiones.",
+    "synonyms": [
+      "filosofía existencial"
+    ],
+    "example": {
+      "word": "existencialismo",
+      "text": "Estudió el existencialismo."
+    },
+    "exampleSynonym": {
+      "word": "filosofía existencial",
+      "text": "Estudió la filosofía existencial."
+    }
+  },
+  "exitismo": {
+    "definition": "Tendencia a valorar sobre todo el éxito o la victoria.",
+    "synonyms": [
+      "afán de éxito"
+    ],
+    "example": {
+      "word": "exitismo",
+      "text": "Criticó el exitismo del equipo."
+    },
+    "exampleSynonym": {
+      "word": "afán de éxito",
+      "text": "Criticó el afán de éxito del equipo."
+    }
+  },
+  "exorbitante": {
+    "definition": "Mucho mayor de lo razonable o habitual.",
+    "synonyms": [
+      "excesivo"
+    ],
+    "example": {
+      "word": "exorbitante",
+      "text": "Pidió un precio exorbitante."
+    },
+    "exampleSynonym": {
+      "word": "excesivo",
+      "text": "Pidió un precio excesivo."
+    }
+  },
+  "exordio": {
+    "definition": "Parte inicial de un discurso. Presenta el tema y busca la atención.",
+    "synonyms": [
+      "introducción"
+    ],
+    "example": {
+      "word": "exordio",
+      "text": "Preparó el exordio del discurso."
+    },
+    "exampleSynonym": {
+      "word": "introducción",
+      "text": "Preparó la introducción del discurso."
+    }
+  },
+  "exosfera": {
+    "definition": "Capa más externa de la atmósfera terrestre.",
+    "synonyms": [
+      "capa externa"
+    ],
+    "example": {
+      "word": "exosfera",
+      "text": "El libro describe la exosfera."
+    },
+    "exampleSynonym": {
+      "word": "capa externa",
+      "text": "El libro describe la capa externa de la atmósfera."
+    }
+  },
+  "exotismo": {
+    "definition": "Gusto por lo que se percibe como extranjero o poco común.",
+    "synonyms": [
+      "gusto por lo exótico"
+    ],
+    "example": {
+      "word": "exotismo",
+      "text": "Estudió el exotismo del arte."
+    },
+    "exampleSynonym": {
+      "word": "gusto por lo exótico",
+      "text": "Estudió el gusto por lo exótico en el arte."
+    }
+  },
+  "expatriar": {
+    "definition": "Hacer que una persona salga de su país.",
+    "synonyms": [
+      "desterrar"
+    ],
+    "example": {
+      "word": "expatriar",
+      "text": "Decidieron expatriarlo."
+    },
+    "exampleSynonym": {
+      "word": "desterrar",
+      "text": "Decidieron desterrarlo."
+    }
+  },
+  "expectorar": {
+    "definition": "Expulsar por la boca flemas de las vías respiratorias.",
+    "synonyms": [
+      "expulsar flemas"
+    ],
+    "example": {
+      "word": "expectorar",
+      "text": "Le costaba expectorar."
+    },
+    "exampleSynonym": {
+      "word": "expulsar flemas",
+      "text": "Le costaba expulsar flemas."
+    }
+  },
+  "expedir": {
+    "definition": "Dar curso a un trámite o gestionar un asunto oficial.",
+    "synonyms": [
+      "tramitar"
+    ],
+    "example": {
+      "word": "expedir",
+      "text": "Van a expedir el documento."
+    },
+    "exampleSynonym": {
+      "word": "tramitar",
+      "text": "Van a tramitar el documento."
+    }
+  },
+  "expedito": {
+    "definition": "Libre de obstáculos o impedimentos.",
+    "synonyms": [
+      "despejado"
+    ],
+    "example": {
+      "word": "expedito",
+      "text": "El camino quedó expedito."
+    },
+    "exampleSynonym": {
+      "word": "despejado",
+      "text": "El camino quedó despejado."
+    }
+  },
+  "expeler": {
+    "definition": "Hacer que algo salga de dentro hacia fuera.",
+    "synonyms": [
+      "expulsar"
+    ],
+    "example": {
+      "word": "expeler",
+      "text": "El aparato empezó a expeler aire."
+    },
+    "exampleSynonym": {
+      "word": "expulsar",
+      "text": "El aparato empezó a expulsar aire."
+    }
+  },
+  "experticia": {
+    "definition": "Conocimiento y habilidad adquiridos con la práctica.",
+    "synonyms": [
+      "experiencia"
+    ],
+    "example": {
+      "word": "experticia",
+      "text": "Mostró su experticia."
+    },
+    "exampleSynonym": {
+      "word": "experiencia",
+      "text": "Mostró su experiencia."
+    }
+  },
+  "expirar": {
+    "definition": "Morir o llegar al final de la vida. También, terminar un plazo.",
+    "synonyms": [
+      "morir"
+    ],
+    "example": {
+      "word": "expirar",
+      "text": "El relato dice que iba a expirar."
+    },
+    "exampleSynonym": {
+      "word": "morir",
+      "text": "El relato dice que iba a morir."
+    }
+  },
+  "explayar": {
+    "definition": "Extender algo o explicar un asunto con detalle.",
+    "synonyms": [
+      "desarrollar"
+    ],
+    "example": {
+      "word": "explayar",
+      "text": "Quiso explayar su idea."
+    },
+    "exampleSynonym": {
+      "word": "desarrollar",
+      "text": "Quiso desarrollar su idea."
+    }
+  },
+  "explotador": {
+    "definition": "Persona o empresa que obtiene beneficios de un recurso. También, quien se beneficia del trabajo ajeno.",
+    "synonyms": [
+      "quien explota"
+    ],
+    "example": {
+      "word": "explotador",
+      "text": "El texto describe al explotador."
+    },
+    "exampleSynonym": {
+      "word": "quien explota",
+      "text": "El texto describe a quien explota el recurso."
+    }
+  },
+  "expoliar": {
+    "definition": "Quitar a alguien sus bienes o derechos de forma injusta.",
+    "synonyms": [
+      "despojar"
+    ],
+    "example": {
+      "word": "expoliar",
+      "text": "Quisieron expoliar al pueblo."
+    },
+    "exampleSynonym": {
+      "word": "despojar",
+      "text": "Quisieron despojar al pueblo."
+    }
+  },
+  "exportador": {
+    "definition": "Persona o empresa que vende productos a otros países.",
+    "synonyms": [
+      "vendedor internacional"
+    ],
+    "example": {
+      "word": "exportador",
+      "text": "Habló con un exportador."
+    },
+    "exampleSynonym": {
+      "word": "vendedor internacional",
+      "text": "Habló con un vendedor internacional."
+    }
+  },
+  "expresionismo": {
+    "definition": "Movimiento artístico que expresa emociones con formas y colores intensos.",
+    "synonyms": [
+      "movimiento artístico"
+    ],
+    "example": {
+      "word": "expresionismo",
+      "text": "Estudió el expresionismo."
+    },
+    "exampleSynonym": {
+      "word": "movimiento artístico",
+      "text": "Estudió ese movimiento artístico."
+    }
+  },
+  "exprimidor": {
+    "definition": "Utensilio o aparato que extrae el jugo de una fruta al presionarla.",
+    "synonyms": [
+      "aparato para exprimir"
+    ],
+    "example": {
+      "word": "exprimidor",
+      "text": "Usó un exprimidor."
+    },
+    "exampleSynonym": {
+      "word": "aparato para exprimir",
+      "text": "Usó un aparato para exprimir."
+    }
+  },
+  "extasiar": {
+    "definition": "Causar gran admiración o placer a alguien.",
+    "synonyms": [
+      "embelesar"
+    ],
+    "example": {
+      "word": "extasiar",
+      "text": "La música logró extasiarlo."
+    },
+    "exampleSynonym": {
+      "word": "embelesar",
+      "text": "La música logró embelesarlo."
+    }
+  },
+  "extenuar": {
+    "definition": "Dejar a alguien sin fuerzas.",
+    "synonyms": [
+      "agotar"
+    ],
+    "example": {
+      "word": "extenuar",
+      "text": "El viaje pudo extenuarlo."
+    },
+    "exampleSynonym": {
+      "word": "agotar",
+      "text": "El viaje pudo agotarlo."
+    }
+  },
+  "extractor": {
+    "definition": "Aparato que saca aire, humo o líquido de un lugar.",
+    "synonyms": [
+      "aparato de extracción"
+    ],
+    "example": {
+      "word": "extractor",
+      "text": "Encendió el extractor."
+    },
+    "exampleSynonym": {
+      "word": "aparato de extracción",
+      "text": "Encendió el aparato de extracción."
+    }
+  },
+  "extralimitarse": {
+    "definition": "Ir más allá de las facultades o responsabilidades propias.",
+    "synonyms": [
+      "excederse"
+    ],
+    "example": {
+      "word": "extralimitarse",
+      "text": "No quiso extralimitarse."
+    },
+    "exampleSynonym": {
+      "word": "excederse",
+      "text": "No quiso excederse."
+    }
+  },
+  "extrarradio": {
+    "definition": "Zona de las afueras de una ciudad.",
+    "synonyms": [
+      "afueras"
+    ],
+    "example": {
+      "word": "extrarradio",
+      "text": "Vivía en el extrarradio."
+    },
+    "exampleSynonym": {
+      "word": "afueras",
+      "text": "Vivía en las afueras."
+    }
+  },
+  "extruir": {
+    "definition": "Dar forma a un material al pasarlo a presión por una abertura.",
+    "synonyms": [
+      "moldear a presión"
+    ],
+    "example": {
+      "word": "extruir",
+      "text": "El texto explica cómo extruir el material."
+    },
+    "exampleSynonym": {
+      "word": "moldear a presión",
+      "text": "El texto explica cómo moldear a presión el material."
+    }
+  },
+  "exultar": {
+    "definition": "Mostrar una alegría muy intensa.",
+    "synonyms": [
+      "alegrarse mucho"
+    ],
+    "example": {
+      "word": "exultar",
+      "text": "Empezó a exultar con la noticia."
+    },
+    "exampleSynonym": {
+      "word": "alegrarse mucho",
+      "text": "Empezó a alegrarse mucho con la noticia."
+    }
+  },
+  "fabada": {
+    "definition": "Guiso asturiano de alubias con tocino, chorizo y morcilla.",
+    "synonyms": [
+      "guiso de alubias"
+    ],
+    "example": {
+      "word": "fabada",
+      "text": "Preparó fabada."
+    },
+    "exampleSynonym": {
+      "word": "guiso de alubias",
+      "text": "Preparó un guiso de alubias."
+    }
+  },
+  "fabla": {
+    "definition": "Imitación del español antiguo usada en algunas obras.",
+    "synonyms": [
+      "habla antigua"
+    ],
+    "example": {
+      "word": "fabla",
+      "text": "El relato usa la fabla."
+    },
+    "exampleSynonym": {
+      "word": "habla antigua",
+      "text": "El relato imita el habla antigua."
+    }
+  },
+  "fabril": {
+    "definition": "Relacionado con las fábricas o la producción industrial.",
+    "synonyms": [
+      "industrial"
+    ],
+    "example": {
+      "word": "fabril",
+      "text": "Era una zona fabril."
+    },
+    "exampleSynonym": {
+      "word": "industrial",
+      "text": "Era una zona industrial."
+    }
+  }
+}
