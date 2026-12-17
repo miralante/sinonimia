@@ -6128,9 +6128,7 @@
   },
   {
     "entry": "castrismo",
-    "remove": [
-      "régimen de Fidel Castro"
-    ]
+    "remove": []
   },
   {
     "entry": "catafalco",
@@ -6140,9 +6138,7 @@
   },
   {
     "entry": "catalejo",
-    "remove": [
-      "largavista"
-    ],
+    "remove": [],
     "set": {
       "exampleSynonym": {
         "word": "telescopio portátil",
@@ -255835,9 +255831,7 @@
   },
   {
     "entry": "capar",
-    "remove": [
-      "caponear (regional)"
-    ]
+    "remove": []
   },
   {
     "entry": "acacharse",

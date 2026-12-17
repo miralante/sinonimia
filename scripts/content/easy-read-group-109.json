@@ -1,0 +1,1402 @@
+{
+  "cantonal": {
+    "definition": "Relacionado con un cantón o con los cantones. También describe a quien apoya el cantonalismo.",
+    "synonyms": [
+      "de un cantón"
+    ],
+    "example": {
+      "word": "cantonal",
+      "text": "Estudió el gobierno cantonal."
+    },
+    "exampleSynonym": {
+      "word": "de un cantón",
+      "text": "Estudió el gobierno de un cantón."
+    }
+  },
+  "cantonalismo": {
+    "definition": "Idea política que defiende dividir un Estado en cantones con mucha autonomía.",
+    "synonyms": [
+      "autonomía cantonal"
+    ],
+    "example": {
+      "word": "cantonalismo",
+      "text": "El libro estudia el cantonalismo."
+    },
+    "exampleSynonym": {
+      "word": "autonomía cantonal",
+      "text": "El libro estudia la autonomía cantonal."
+    }
+  },
+  "cantonear": {
+    "definition": "Andar de esquina en esquina sin hacer nada útil.",
+    "synonyms": [
+      "vagar"
+    ],
+    "example": {
+      "word": "cantonear",
+      "text": "Lo vieron cantonear por la plaza."
+    },
+    "exampleSynonym": {
+      "word": "vagar",
+      "text": "Lo vieron vagar por la plaza."
+    }
+  },
+  "cantoneo": {
+    "definition": "Movimiento exagerado del cuerpo al andar. Se dice de manera informal.",
+    "synonyms": [
+      "balanceo"
+    ],
+    "example": {
+      "word": "cantoneo",
+      "text": "Reconoció su cantoneo al andar."
+    },
+    "exampleSynonym": {
+      "word": "balanceo",
+      "text": "Reconoció su balanceo al andar."
+    }
+  },
+  "cantonera": {
+    "definition": "Pieza que protege o adorna la esquina de un objeto. También puede ser un mueble de rincón.",
+    "synonyms": [
+      "protector de esquina"
+    ],
+    "example": {
+      "word": "cantonera",
+      "text": "Puso una cantonera en el libro."
+    },
+    "exampleSynonym": {
+      "word": "protector de esquina",
+      "text": "Puso un protector de esquina en el libro."
+    }
+  },
+  "cantueso": {
+    "definition": "Planta parecida a la lavanda, de hojas estrechas y flores moradas.",
+    "synonyms": [
+      "lavanda silvestre"
+    ],
+    "example": {
+      "word": "cantueso",
+      "text": "Crecía cantueso en el monte."
+    },
+    "exampleSynonym": {
+      "word": "lavanda silvestre",
+      "text": "Crecía lavanda silvestre en el monte."
+    }
+  },
+  "canturrear": {
+    "definition": "Cantar en voz baja, a menudo sin decir las palabras.",
+    "synonyms": [
+      "tararear"
+    ],
+    "example": {
+      "word": "canturrear",
+      "text": "Empezó a canturrear la canción."
+    },
+    "exampleSynonym": {
+      "word": "tararear",
+      "text": "Empezó a tararear la canción."
+    }
+  },
+  "canado": {
+    "definition": "Medida antigua de líquidos usada en Galicia. Su tamaño variaba según el lugar.",
+    "synonyms": [
+      "medida de líquidos"
+    ],
+    "example": {
+      "word": "canado",
+      "text": "El texto menciona un canado."
+    },
+    "exampleSynonym": {
+      "word": "medida de líquidos",
+      "text": "El texto menciona una medida de líquidos."
+    }
+  },
+  "canamazo": {
+    "definition": "Tela áspera de cáñamo. También es una tela de trama abierta para bordar.",
+    "synonyms": [
+      "tela para bordar"
+    ],
+    "example": {
+      "word": "cañamazo",
+      "text": "Bordó sobre el cañamazo."
+    },
+    "exampleSynonym": {
+      "word": "tela para bordar",
+      "text": "Bordó sobre la tela para bordar."
+    }
+  },
+  "canavera": {
+    "definition": "Planta de tallos altos parecida a una caña. También se llama carrizo.",
+    "synonyms": [
+      "carrizo"
+    ],
+    "example": {
+      "word": "canavera",
+      "text": "Crecía canavera junto al río."
+    },
+    "exampleSynonym": {
+      "word": "carrizo",
+      "text": "Crecía carrizo junto al río."
+    }
+  },
+  "canear": {
+    "definition": "Beber cerveza o manzanilla en vasos pequeños.",
+    "synonyms": [
+      "beber cañas"
+    ],
+    "example": {
+      "word": "canear",
+      "text": "Salieron a canear por el barrio."
+    },
+    "exampleSynonym": {
+      "word": "beber cañas",
+      "text": "Salieron a beber cañas por el barrio."
+    }
+  },
+  "capar": {
+    "definition": "Quitar los órganos reproductores de un animal. También es cortar o inutilizar una parte de algo.",
+    "synonyms": [
+      "castrar"
+    ],
+    "example": {
+      "word": "capar",
+      "text": "El texto habla de capar al animal."
+    },
+    "exampleSynonym": {
+      "word": "castrar",
+      "text": "El texto habla de castrar al animal."
+    }
+  },
+  "capirote": {
+    "definition": "Gorro alto y puntiagudo usado en algunas procesiones. También es una caperuza para aves de cetrería.",
+    "synonyms": [
+      "gorro puntiagudo"
+    ],
+    "example": {
+      "word": "capirote",
+      "text": "Llevaba un capirote rojo."
+    },
+    "exampleSynonym": {
+      "word": "gorro puntiagudo",
+      "text": "Llevaba un gorro puntiagudo rojo."
+    }
+  },
+  "capitania": {
+    "definition": "Cargo de capitán. También es el grupo que dirige o, antiguamente, el territorio que gobernaba.",
+    "synonyms": [
+      "cargo de capitán"
+    ],
+    "example": {
+      "word": "capitanía",
+      "text": "Recibió la capitanía del barco."
+    },
+    "exampleSynonym": {
+      "word": "cargo de capitán",
+      "text": "Recibió el cargo de capitán del barco."
+    }
+  },
+  "capitolino": {
+    "definition": "Relacionado con el Capitolio de Roma. Antes también nombraba ciertas puntas de piedras de adorno.",
+    "synonyms": [
+      "del Capitolio"
+    ],
+    "example": {
+      "word": "capitolina",
+      "text": "Visitó la colina capitolina."
+    },
+    "exampleSynonym": {
+      "word": "del Capitolio",
+      "text": "Visitó la colina del Capitolio."
+    }
+  },
+  "capotear": {
+    "definition": "Torear con una capa. En lenguaje informal también es esquivar una dificultad o entretener con excusas.",
+    "synonyms": [
+      "esquivar"
+    ],
+    "example": {
+      "word": "capotear",
+      "text": "Tuvo que capotear la situación."
+    },
+    "exampleSynonym": {
+      "word": "esquivar",
+      "text": "Tuvo que esquivar la situación."
+    }
+  },
+  "captivar": {
+    "definition": "Atraer mucho la atención o el afecto de alguien. Antes también significaba hacer prisionero.",
+    "synonyms": [
+      "cautivar"
+    ],
+    "example": {
+      "word": "captivar",
+      "text": "El relato logró captivar al público."
+    },
+    "exampleSynonym": {
+      "word": "cautivar",
+      "text": "El relato logró cautivar al público."
+    }
+  },
+  "caracola": {
+    "definition": "Concha grande de un caracol marino. También es un bollo en espiral. En algunos lugares nombra otras cosas enrolladas.",
+    "synonyms": [
+      "concha marina"
+    ],
+    "example": {
+      "word": "caracola",
+      "text": "Recogió una caracola en la playa."
+    },
+    "exampleSynonym": {
+      "word": "concha marina",
+      "text": "Recogió una concha marina en la playa."
+    }
+  },
+  "caracterizar": {
+    "definition": "Mostrar los rasgos propios de alguien o algo. También es representar a un personaje o dar un cargo u honor.",
+    "synonyms": [
+      "describir los rasgos"
+    ],
+    "example": {
+      "word": "caracterizar",
+      "text": "Quiso caracterizar al personaje."
+    },
+    "exampleSynonym": {
+      "word": "describir los rasgos",
+      "text": "Quiso describir los rasgos del personaje."
+    }
+  },
+  "caracterologia": {
+    "definition": "Estudio de los distintos tipos de carácter de las personas. Se usa sobre todo en textos antiguos de psicología.",
+    "synonyms": [
+      "estudio del carácter"
+    ],
+    "example": {
+      "word": "caracterología",
+      "text": "El libro trata de caracterología."
+    },
+    "exampleSynonym": {
+      "word": "estudio del carácter",
+      "text": "El libro trata del estudio del carácter."
+    }
+  },
+  "caracterologico": {
+    "definition": "Relacionado con el estudio del carácter de las personas.",
+    "synonyms": [
+      "estudio del carácter"
+    ],
+    "example": {
+      "word": "caracterológico",
+      "text": "Leyó un estudio caracterológico."
+    },
+    "exampleSynonym": {
+      "word": "estudio del carácter",
+      "text": "Leyó un estudio del carácter."
+    }
+  },
+  "caraismo": {
+    "definition": "Religión judía que sigue la Biblia hebrea. No acepta el Talmud como ley obligatoria.",
+    "synonyms": [
+      "religión judía caraíta"
+    ],
+    "example": {
+      "word": "caraísmo",
+      "text": "El texto explica el caraísmo."
+    },
+    "exampleSynonym": {
+      "word": "religión judía caraíta",
+      "text": "El texto explica la religión judía caraíta."
+    }
+  },
+  "cardenalicio": {
+    "definition": "Relacionado con los cardenales de la Iglesia católica o sus cargos.",
+    "synonyms": [
+      "de los cardenales"
+    ],
+    "example": {
+      "word": "cardenalicio",
+      "text": "Estudió el consejo cardenalicio."
+    },
+    "exampleSynonym": {
+      "word": "de los cardenales",
+      "text": "Estudió el consejo de los cardenales."
+    }
+  },
+  "cardeno": {
+    "definition": "De color morado oscuro. El pelo de algunos toros es gris azulado. También mezcla blanco y negro.",
+    "synonyms": [
+      "amoratado"
+    ],
+    "example": {
+      "word": "cárdeno",
+      "text": "Tenía un tono cárdeno."
+    },
+    "exampleSynonym": {
+      "word": "amoratado",
+      "text": "Tenía un tono amoratado."
+    }
+  },
+  "cardial": {
+    "definition": "Relacionado con el corazón. También se refiere al cardias, la entrada del estómago.",
+    "synonyms": [
+      "del corazón"
+    ],
+    "example": {
+      "word": "cardial",
+      "text": "Estudió el dolor cardial."
+    },
+    "exampleSynonym": {
+      "word": "del corazón",
+      "text": "Estudió el dolor del corazón."
+    }
+  },
+  "cardialgico": {
+    "definition": "Relacionado con un dolor cerca del corazón. También puede referirse a la entrada del estómago.",
+    "synonyms": [
+      "dolor de la cardialgia"
+    ],
+    "example": {
+      "word": "cardiálgico",
+      "text": "El informe menciona dolor cardiálgico."
+    },
+    "exampleSynonym": {
+      "word": "dolor de la cardialgia",
+      "text": "El informe menciona dolor de la cardialgia."
+    }
+  },
+  "cardiocirujano": {
+    "definition": "Médico que opera el corazón.",
+    "synonyms": [
+      "médico del corazón"
+    ],
+    "example": {
+      "word": "cardiocirujano",
+      "text": "Consultó al cardiocirujano."
+    },
+    "exampleSynonym": {
+      "word": "médico del corazón",
+      "text": "Consultó al médico del corazón."
+    }
+  },
+  "cardiografo": {
+    "definition": "Aparato que dibuja un registro de la actividad del corazón.",
+    "synonyms": [
+      "aparato de registro cardíaco"
+    ],
+    "example": {
+      "word": "cardiógrafo",
+      "text": "Usaron un cardiógrafo."
+    },
+    "exampleSynonym": {
+      "word": "aparato de registro cardíaco",
+      "text": "Usaron un aparato de registro cardíaco."
+    }
+  },
+  "cardiorrespiratorio": {
+    "definition": "Relacionado con el corazón y la respiración.",
+    "synonyms": [
+      "del corazón y la respiración"
+    ],
+    "example": {
+      "word": "cardiorrespiratorio",
+      "text": "Estudió el sistema cardiorrespiratorio."
+    },
+    "exampleSynonym": {
+      "word": "del corazón y la respiración",
+      "text": "Estudió el sistema del corazón y la respiración."
+    }
+  },
+  "carditico": {
+    "definition": "Relacionado con la carditis, una inflamación del corazón.",
+    "synonyms": [
+      "de la carditis"
+    ],
+    "example": {
+      "word": "cardítico",
+      "text": "El informe menciona un proceso cardítico."
+    },
+    "exampleSynonym": {
+      "word": "de la carditis",
+      "text": "El informe menciona un proceso de la carditis."
+    }
+  },
+  "carear": {
+    "definition": "Poner frente a frente a personas para aclarar diferencias. También es enfrentar animales o comparar cosas.",
+    "synonyms": [
+      "confrontar"
+    ],
+    "example": {
+      "word": "carear",
+      "text": "Decidieron carear a los testigos."
+    },
+    "exampleSynonym": {
+      "word": "confrontar",
+      "text": "Decidieron confrontar a los testigos."
+    }
+  },
+  "carecer": {
+    "definition": "No tener algo necesario o esperado.",
+    "synonyms": [
+      "faltar"
+    ],
+    "example": {
+      "word": "carecer",
+      "text": "El local puede carecer de luz."
+    },
+    "exampleSynonym": {
+      "word": "faltar",
+      "text": "Al local le puede faltar luz."
+    }
+  },
+  "carenado": {
+    "definition": "Cubierta exterior de un vehículo. Protege sus piezas y facilita el paso del aire.",
+    "synonyms": [
+      "cubierta exterior"
+    ],
+    "example": {
+      "word": "carenado",
+      "text": "La moto tiene un carenado nuevo."
+    },
+    "exampleSynonym": {
+      "word": "cubierta exterior",
+      "text": "La moto tiene una cubierta exterior nueva."
+    }
+  },
+  "careo": {
+    "definition": "Encuentro entre personas para aclarar diferencias. También es una comparación cara a cara.",
+    "synonyms": [
+      "confrontación"
+    ],
+    "example": {
+      "word": "careo",
+      "text": "Pidieron un careo entre testigos."
+    },
+    "exampleSynonym": {
+      "word": "confrontación",
+      "text": "Pidieron una confrontación entre testigos."
+    }
+  },
+  "carestia": {
+    "definition": "Falta de productos, sobre todo alimentos. También es el precio muy alto de lo necesario para vivir.",
+    "synonyms": [
+      "escasez"
+    ],
+    "example": {
+      "word": "carestía",
+      "text": "Hubo carestía de alimentos."
+    },
+    "exampleSynonym": {
+      "word": "escasez",
+      "text": "Hubo escasez de alimentos."
+    }
+  },
+  "cariar": {
+    "definition": "Dañar poco a poco los dientes por la caries. También es deteriorar otros materiales.",
+    "synonyms": [
+      "causar caries"
+    ],
+    "example": {
+      "word": "cariar",
+      "text": "El daño empezó a cariar el diente."
+    },
+    "exampleSynonym": {
+      "word": "causar caries",
+      "text": "El daño empezó a causar caries en el diente."
+    }
+  },
+  "cariatide": {
+    "definition": "Figura de mujer tallada en piedra. Sostiene parte de un edificio como una columna.",
+    "synonyms": [
+      "columna con figura de mujer"
+    ],
+    "example": {
+      "word": "cariátide",
+      "text": "La fachada tiene una cariátide."
+    },
+    "exampleSynonym": {
+      "word": "columna con figura de mujer",
+      "text": "La fachada tiene una columna con figura de mujer."
+    }
+  },
+  "caribu": {
+    "definition": "Reno silvestre de América del Norte.",
+    "synonyms": [
+      "reno norteamericano"
+    ],
+    "example": {
+      "word": "caribú",
+      "text": "Vieron un caribú en Canadá."
+    },
+    "exampleSynonym": {
+      "word": "reno norteamericano",
+      "text": "Vieron un reno norteamericano en Canadá."
+    }
+  },
+  "caricaturar": {
+    "definition": "Dibujar o representar a alguien exagerando sus rasgos.",
+    "synonyms": [
+      "hacer una caricatura"
+    ],
+    "example": {
+      "word": "caricaturar",
+      "text": "Quiso caricaturar al político."
+    },
+    "exampleSynonym": {
+      "word": "hacer una caricatura",
+      "text": "Quiso hacer una caricatura del político."
+    }
+  },
+  "caricaturesco": {
+    "definition": "Parecido a una caricatura. También describe algo ridículo por su exageración.",
+    "synonyms": [
+      "exagerado"
+    ],
+    "example": {
+      "word": "caricaturesco",
+      "text": "El personaje era caricaturesco."
+    },
+    "exampleSynonym": {
+      "word": "exagerado",
+      "text": "El personaje era exagerado."
+    }
+  },
+  "carmenar": {
+    "definition": "Desenredar y limpiar lana u otras fibras antes de hilar.",
+    "synonyms": [
+      "desenredar la lana"
+    ],
+    "example": {
+      "word": "carmenar",
+      "text": "Van a carmenar la lana."
+    },
+    "exampleSynonym": {
+      "word": "desenredar la lana",
+      "text": "Van a desenredar la lana."
+    }
+  },
+  "carmineo": {
+    "definition": "De color rojo parecido al carmín.",
+    "synonyms": [
+      "rojo carmín"
+    ],
+    "example": {
+      "word": "carmíneo",
+      "text": "Tenía un tono carmíneo."
+    },
+    "exampleSynonym": {
+      "word": "rojo carmín",
+      "text": "Tenía un tono rojo carmín."
+    }
+  },
+  "carnavalico": {
+    "definition": "Relacionado con el carnaval. Se usa poco.",
+    "synonyms": [
+      "de carnaval"
+    ],
+    "example": {
+      "word": "carnaválica",
+      "text": "Era una fiesta carnaválica."
+    },
+    "exampleSynonym": {
+      "word": "de carnaval",
+      "text": "Era una fiesta de carnaval."
+    }
+  },
+  "carnestolendas": {
+    "definition": "Días de carnaval anteriores al miércoles de ceniza.",
+    "synonyms": [
+      "carnaval"
+    ],
+    "example": {
+      "word": "carnestolendas",
+      "text": "Celebraron las carnestolendas."
+    },
+    "exampleSynonym": {
+      "word": "carnaval",
+      "text": "Celebraron el carnaval."
+    }
+  },
+  "carnico": {
+    "definition": "Relacionado con la carne como alimento.",
+    "synonyms": [
+      "de la carne"
+    ],
+    "example": {
+      "word": "cárnico",
+      "text": "Estudió el sector cárnico."
+    },
+    "exampleSynonym": {
+      "word": "de la carne",
+      "text": "Estudió el sector de la carne."
+    }
+  },
+  "carnosidad": {
+    "definition": "Bulto de aspecto carnoso que crece en una herida. También es una parte carnosa del cuerpo.",
+    "synonyms": [
+      "bulto carnoso"
+    ],
+    "example": {
+      "word": "carnosidad",
+      "text": "El texto menciona una carnosidad."
+    },
+    "exampleSynonym": {
+      "word": "bulto carnoso",
+      "text": "El texto menciona un bulto carnoso."
+    }
+  },
+  "caroca": {
+    "definition": "Decoración pintada con figuras graciosas. Antes se exponía en calles durante fiestas.",
+    "synonyms": [
+      "decoración festiva"
+    ],
+    "example": {
+      "word": "caroca",
+      "text": "La plaza lucía una caroca."
+    },
+    "exampleSynonym": {
+      "word": "decoración festiva",
+      "text": "La plaza lucía una decoración festiva."
+    }
+  },
+  "carona": {
+    "definition": "Almohadilla que protege el lomo del caballo bajo la silla.",
+    "synonyms": [
+      "almohadilla de silla"
+    ],
+    "example": {
+      "word": "carona",
+      "text": "Puso la carona bajo la silla."
+    },
+    "exampleSynonym": {
+      "word": "almohadilla de silla",
+      "text": "Puso la almohadilla de silla bajo la silla."
+    }
+  },
+  "carotenoide": {
+    "definition": "Sustancia que da colores amarillos, naranjas o rojos a plantas y animales.",
+    "synonyms": [
+      "pigmento"
+    ],
+    "example": {
+      "word": "carotenoide",
+      "text": "La zanahoria contiene un carotenoide."
+    },
+    "exampleSynonym": {
+      "word": "pigmento",
+      "text": "La zanahoria contiene un pigmento."
+    }
+  },
+  "carozo": {
+    "definition": "Hueso duro de una fruta. También es la parte central de una mazorca.",
+    "synonyms": [
+      "hueso"
+    ],
+    "example": {
+      "word": "carozo",
+      "text": "Sacó el carozo de la fruta."
+    },
+    "exampleSynonym": {
+      "word": "hueso",
+      "text": "Sacó el hueso de la fruta."
+    }
+  },
+  "carpaccio": {
+    "definition": "Plato de láminas muy finas de carne o pescado crudos con aliño.",
+    "synonyms": [
+      "láminas de carne cruda"
+    ],
+    "example": {
+      "word": "carpaccio",
+      "text": "Pidió un carpaccio de carne."
+    },
+    "exampleSynonym": {
+      "word": "láminas de carne cruda",
+      "text": "Pidió láminas de carne cruda aliñadas."
+    }
+  },
+  "carpanta": {
+    "definition": "Hambre muy fuerte. Se dice de manera informal.",
+    "synonyms": [
+      "hambre intensa"
+    ],
+    "example": {
+      "word": "carpanta",
+      "text": "Tenía una carpanta enorme."
+    },
+    "exampleSynonym": {
+      "word": "hambre intensa",
+      "text": "Tenía un hambre intensa."
+    }
+  },
+  "carpetazo": {
+    "definition": "En Argentina, filtración de información comprometida. Dar carpetazo es cerrar un asunto sin resolverlo.",
+    "synonyms": [
+      "filtración"
+    ],
+    "example": {
+      "word": "carpetazo",
+      "text": "El diario publicó un carpetazo."
+    },
+    "exampleSynonym": {
+      "word": "filtración",
+      "text": "El diario publicó una filtración."
+    }
+  },
+  "carpinterear": {
+    "definition": "Trabajar la madera por gusto, sin ser carpintero de oficio. Se usa en algunos países americanos.",
+    "synonyms": [
+      "trabajar la madera"
+    ],
+    "example": {
+      "word": "carpinterear",
+      "text": "Le gusta carpinterear los domingos."
+    },
+    "exampleSynonym": {
+      "word": "trabajar la madera",
+      "text": "Le gusta trabajar la madera los domingos."
+    }
+  },
+  "carquesa": {
+    "definition": "Horno donde el vidrio trabajado se enfría poco a poco. También nombra algunas plantas.",
+    "synonyms": [
+      "horno de vidrio"
+    ],
+    "example": {
+      "word": "carquesa",
+      "text": "El texto menciona una carquesa."
+    },
+    "exampleSynonym": {
+      "word": "horno de vidrio",
+      "text": "El texto menciona un horno de vidrio."
+    }
+  },
+  "carral": {
+    "definition": "Tonel para llevar vino en un carro. Se usaba antiguamente.",
+    "synonyms": [
+      "tonel de vino"
+    ],
+    "example": {
+      "word": "carral",
+      "text": "El carro llevaba un carral."
+    },
+    "exampleSynonym": {
+      "word": "tonel de vino",
+      "text": "El carro llevaba un tonel de vino."
+    }
+  },
+  "carranoso": {
+    "definition": "Que regaña a otros con frecuencia y sin motivo suficiente.",
+    "synonyms": [
+      "regañón"
+    ],
+    "example": {
+      "word": "carranoso",
+      "text": "Era un vecino carranoso."
+    },
+    "exampleSynonym": {
+      "word": "regañón",
+      "text": "Era un vecino regañón."
+    }
+  },
+  "carrasca": {
+    "definition": "Encina de poca altura y hojas duras.",
+    "synonyms": [
+      "encina"
+    ],
+    "example": {
+      "word": "carrasca",
+      "text": "Crecía una carrasca en el campo."
+    },
+    "exampleSynonym": {
+      "word": "encina",
+      "text": "Crecía una encina en el campo."
+    }
+  },
+  "carteta": {
+    "definition": "Juego de cartas. Gana quien primero forma una pareja con las cartas que salen.",
+    "synonyms": [
+      "juego de cartas"
+    ],
+    "example": {
+      "word": "carteta",
+      "text": "Jugaban a la carteta."
+    },
+    "exampleSynonym": {
+      "word": "juego de cartas",
+      "text": "Jugaban a un juego de cartas."
+    }
+  },
+  "casamuro": {
+    "definition": "Muro de una fortificación sin tierra acumulada detrás.",
+    "synonyms": [
+      "muro sin terraplén"
+    ],
+    "example": {
+      "word": "casamuro",
+      "text": "El dibujo muestra un casamuro."
+    },
+    "exampleSynonym": {
+      "word": "muro sin terraplén",
+      "text": "El dibujo muestra un muro sin terraplén."
+    }
+  },
+  "cascaruleta": {
+    "definition": "Tipo de trigo de Andalucía. También es el ruido de dientes al golpear la barbilla.",
+    "synonyms": [
+      "trigo andaluz"
+    ],
+    "example": {
+      "word": "cascaruleta",
+      "text": "El texto menciona la cascaruleta."
+    },
+    "exampleSynonym": {
+      "word": "trigo andaluz",
+      "text": "El texto menciona ese trigo andaluz."
+    }
+  },
+  "casquijo": {
+    "definition": "Piedras pequeñas usadas para hacer hormigón o afirmar caminos.",
+    "synonyms": [
+      "grava"
+    ],
+    "example": {
+      "word": "casquijo",
+      "text": "Cubrieron el camino con casquijo."
+    },
+    "exampleSynonym": {
+      "word": "grava",
+      "text": "Cubrieron el camino con grava."
+    }
+  },
+  "castanazo": {
+    "definition": "Golpe fuerte.",
+    "synonyms": [
+      "porrazo"
+    ],
+    "example": {
+      "word": "castañazo",
+      "text": "Se dio un castañazo."
+    },
+    "exampleSynonym": {
+      "word": "porrazo",
+      "text": "Se dio un porrazo."
+    }
+  },
+  "castellania": {
+    "definition": "Territorio bajo el mando de un castellano. También es su cargo.",
+    "synonyms": [
+      "cargo de castellano"
+    ],
+    "example": {
+      "word": "castellanía",
+      "text": "El texto habla de la castellanía."
+    },
+    "exampleSynonym": {
+      "word": "cargo de castellano",
+      "text": "El texto habla del cargo de castellano."
+    }
+  },
+  "castellanizar": {
+    "definition": "Dar a algo una forma propia del castellano. También es enseñar o aprender esa lengua.",
+    "synonyms": [
+      "adaptar al castellano"
+    ],
+    "example": {
+      "word": "castellanizar",
+      "text": "Quieren castellanizar el nombre."
+    },
+    "exampleSynonym": {
+      "word": "adaptar al castellano",
+      "text": "Quieren adaptar al castellano el nombre."
+    }
+  },
+  "casticismo": {
+    "definition": "Preferencia por las costumbres o palabras consideradas propias de un lugar.",
+    "synonyms": [
+      "gusto por lo castizo"
+    ],
+    "example": {
+      "word": "casticismo",
+      "text": "El libro analiza el casticismo."
+    },
+    "exampleSynonym": {
+      "word": "gusto por lo castizo",
+      "text": "El libro analiza el gusto por lo castizo."
+    }
+  },
+  "castillejo": {
+    "definition": "Armazón para levantar mucho peso. También es una pieza del telar. Puede ser un apoyo para enseñar a andar.",
+    "synonyms": [
+      "armazón"
+    ],
+    "example": {
+      "word": "castillejo",
+      "text": "El dibujo muestra un castillejo."
+    },
+    "exampleSynonym": {
+      "word": "armazón",
+      "text": "El dibujo muestra un armazón."
+    }
+  },
+  "castorcillo": {
+    "definition": "Tela de lana tejida y con pelo, parecida al paño.",
+    "synonyms": [
+      "tela de lana"
+    ],
+    "example": {
+      "word": "castorcillo",
+      "text": "Compró castorcillo para el abrigo."
+    },
+    "exampleSynonym": {
+      "word": "tela de lana",
+      "text": "Compró tela de lana para el abrigo."
+    }
+  },
+  "castra": {
+    "definition": "Acción de castrar o época en que se hace. En apicultura es retirar panales.",
+    "synonyms": [
+      "retirada de panales"
+    ],
+    "example": {
+      "word": "castra",
+      "text": "El texto describe la castra de las colmenas."
+    },
+    "exampleSynonym": {
+      "word": "retirada de panales",
+      "text": "El texto describe la retirada de panales."
+    }
+  },
+  "castradera": {
+    "definition": "Herramienta de hierro para retirar panales de una colmena.",
+    "synonyms": [
+      "herramienta para retirar panales"
+    ],
+    "example": {
+      "word": "castradera",
+      "text": "El dibujo muestra una castradera."
+    },
+    "exampleSynonym": {
+      "word": "herramienta para retirar panales",
+      "text": "El dibujo muestra una herramienta para retirar panales."
+    }
+  },
+  "castradura": {
+    "definition": "Cicatriz que queda después de castrar. También es la acción de castrar.",
+    "synonyms": [
+      "cicatriz"
+    ],
+    "example": {
+      "word": "castradura",
+      "text": "El dibujo muestra la castradura."
+    },
+    "exampleSynonym": {
+      "word": "cicatriz",
+      "text": "El dibujo muestra la cicatriz."
+    }
+  },
+  "castrar": {
+    "definition": "Quitar los órganos reproductores. También es podar o retirar panales de una colmena. Puede significar debilitar.",
+    "synonyms": [
+      "podar"
+    ],
+    "example": {
+      "word": "castrar",
+      "text": "Van a castrar las plantas sobrantes."
+    },
+    "exampleSynonym": {
+      "word": "podar",
+      "text": "Van a podar las plantas sobrantes."
+    }
+  },
+  "castrismo": {
+    "definition": "Movimiento político nacido de la revolución cubana de Fidel Castro.",
+    "synonyms": [
+      "movimiento político"
+    ],
+    "example": {
+      "word": "castrismo",
+      "text": "El libro estudia el castrismo."
+    },
+    "exampleSynonym": {
+      "word": "movimiento político",
+      "text": "El libro estudia ese movimiento político."
+    }
+  },
+  "casualismo": {
+    "definition": "Idea de que los hechos ocurren por azar.",
+    "synonyms": [
+      "teoría del azar"
+    ],
+    "example": {
+      "word": "casualismo",
+      "text": "El texto explica el casualismo."
+    },
+    "exampleSynonym": {
+      "word": "teoría del azar",
+      "text": "El texto explica la teoría del azar."
+    }
+  },
+  "casuca": {
+    "definition": "Casa pequeña y mal construida. Se dice con desprecio.",
+    "synonyms": [
+      "casa pequeña"
+    ],
+    "example": {
+      "word": "casuca",
+      "text": "Vivía en una casuca."
+    },
+    "exampleSynonym": {
+      "word": "casa pequeña",
+      "text": "Vivía en una casa pequeña."
+    }
+  },
+  "casuistica": {
+    "definition": "Estudio de cómo aplicar principios morales a casos concretos. También es el conjunto de casos de una materia.",
+    "synonyms": [
+      "estudio de casos"
+    ],
+    "example": {
+      "word": "casuística",
+      "text": "El libro trata de casuística."
+    },
+    "exampleSynonym": {
+      "word": "estudio de casos",
+      "text": "El libro trata del estudio de casos."
+    }
+  },
+  "casullero": {
+    "definition": "Persona que fabrica casullas y otras prendas para el culto religioso.",
+    "synonyms": [
+      "fabricante de casullas"
+    ],
+    "example": {
+      "word": "casullero",
+      "text": "El casullero preparó la prenda."
+    },
+    "exampleSynonym": {
+      "word": "fabricante de casullas",
+      "text": "El fabricante de casullas preparó la prenda."
+    }
+  },
+  "catafalco": {
+    "definition": "Estructura adornada donde se coloca un ataúd durante un funeral.",
+    "synonyms": [
+      "soporte del ataúd"
+    ],
+    "example": {
+      "word": "catafalco",
+      "text": "Colocaron el ataúd en el catafalco."
+    },
+    "exampleSynonym": {
+      "word": "soporte del ataúd",
+      "text": "Colocaron el ataúd en el soporte del ataúd."
+    }
+  },
+  "catalanizar": {
+    "definition": "Dar a algo un carácter propio de Cataluña. También es adquirir ese carácter.",
+    "synonyms": [
+      "dar carácter catalán"
+    ],
+    "example": {
+      "word": "catalanizar",
+      "text": "Quiso catalanizar el nombre."
+    },
+    "exampleSynonym": {
+      "word": "dar carácter catalán",
+      "text": "Quiso dar carácter catalán al nombre."
+    }
+  },
+  "catalejo": {
+    "definition": "Instrumento portátil que permite ver objetos lejanos. Se puede extender.",
+    "synonyms": [
+      "anteojo de larga vista"
+    ],
+    "example": {
+      "word": "catalejo",
+      "text": "Miró el barco con un catalejo."
+    },
+    "exampleSynonym": {
+      "word": "anteojo de larga vista",
+      "text": "Miró el barco con un anteojo de larga vista."
+    }
+  },
+  "cataleptico": {
+    "definition": "Relacionado con la catalepsia, que causa rigidez y falta de movimiento.",
+    "synonyms": [
+      "de la catalepsia"
+    ],
+    "example": {
+      "word": "cataléptico",
+      "text": "El informe menciona un estado cataléptico."
+    },
+    "exampleSynonym": {
+      "word": "de la catalepsia",
+      "text": "El informe menciona un estado de la catalepsia."
+    }
+  },
+  "catalizar": {
+    "definition": "Acelerar una reacción química. También es ayudar a que algo avance más deprisa.",
+    "synonyms": [
+      "acelerar"
+    ],
+    "example": {
+      "word": "catalizar",
+      "text": "La medida logró catalizar el cambio."
+    },
+    "exampleSynonym": {
+      "word": "acelerar",
+      "text": "La medida logró acelerar el cambio."
+    }
+  },
+  "catar": {
+    "definition": "Probar algo para conocer su sabor. También es retirar panales o examinar algo.",
+    "synonyms": [
+      "probar"
+    ],
+    "example": {
+      "word": "catar",
+      "text": "Quiso catar el vino."
+    },
+    "exampleSynonym": {
+      "word": "probar",
+      "text": "Quiso probar el vino."
+    }
+  },
+  "catatipia": {
+    "definition": "Antiguo método para obtener fotos mediante una reacción química sin luz.",
+    "synonyms": [
+      "método fotográfico"
+    ],
+    "example": {
+      "word": "catatipia",
+      "text": "El libro explica la catatipia."
+    },
+    "exampleSynonym": {
+      "word": "método fotográfico",
+      "text": "El libro explica ese método fotográfico."
+    }
+  },
+  "catatonia": {
+    "definition": "Alteración que afecta al movimiento y la respuesta. Puede causar rigidez, inmovilidad o agitación.",
+    "synonyms": [
+      "alteración del movimiento"
+    ],
+    "example": {
+      "word": "catatonia",
+      "text": "El informe menciona la catatonia."
+    },
+    "exampleSynonym": {
+      "word": "alteración del movimiento",
+      "text": "El informe menciona esa alteración del movimiento."
+    }
+  },
+  "catavino": {
+    "definition": "Copa pequeña para probar vino. También puede ser un recipiente para sacarlo de una cuba.",
+    "synonyms": [
+      "copa de vino"
+    ],
+    "example": {
+      "word": "catavino",
+      "text": "Usó un catavino para probarlo."
+    },
+    "exampleSynonym": {
+      "word": "copa de vino",
+      "text": "Usó una copa de vino para probarlo."
+    }
+  },
+  "catecu": {
+    "definition": "Sustancia vegetal que contrae los tejidos. También se llama cachú.",
+    "synonyms": [
+      "cachú"
+    ],
+    "example": {
+      "word": "catecú",
+      "text": "El texto menciona el catecú."
+    },
+    "exampleSynonym": {
+      "word": "cachú",
+      "text": "El texto menciona el cachú."
+    }
+  },
+  "catedralicio": {
+    "definition": "Relacionado con una catedral o con su grupo de canónigos.",
+    "synonyms": [
+      "de la catedral"
+    ],
+    "example": {
+      "word": "catedralicio",
+      "text": "Visitó el archivo catedralicio."
+    },
+    "exampleSynonym": {
+      "word": "de la catedral",
+      "text": "Visitó el archivo de la catedral."
+    }
+  },
+  "catedralidad": {
+    "definition": "Condición de una iglesia que es catedral.",
+    "synonyms": [
+      "condición de catedral"
+    ],
+    "example": {
+      "word": "catedralidad",
+      "text": "El texto explica su catedralidad."
+    },
+    "exampleSynonym": {
+      "word": "condición de catedral",
+      "text": "El texto explica su condición de catedral."
+    }
+  },
+  "catela": {
+    "definition": "Cadenilla de oro o plata usada en joyas romanas antiguas.",
+    "synonyms": [
+      "cadenilla de oro"
+    ],
+    "example": {
+      "word": "catela",
+      "text": "El museo muestra una catela."
+    },
+    "exampleSynonym": {
+      "word": "cadenilla de oro",
+      "text": "El museo muestra una cadenilla de oro."
+    }
+  },
+  "catequesis": {
+    "definition": "Enseñanza de la fe cristiana. A veces se hace mediante preguntas y respuestas.",
+    "synonyms": [
+      "enseñanza religiosa"
+    ],
+    "example": {
+      "word": "catequesis",
+      "text": "Asistió a la catequesis."
+    },
+    "exampleSynonym": {
+      "word": "enseñanza religiosa",
+      "text": "Asistió a la enseñanza religiosa."
+    }
+  },
+  "catequismo": {
+    "definition": "Enseñanza de la religión, sobre todo cristiana. Antes también era un libro de esa enseñanza.",
+    "synonyms": [
+      "enseñanza religiosa"
+    ],
+    "example": {
+      "word": "catequismo",
+      "text": "El texto habla del catequismo."
+    },
+    "exampleSynonym": {
+      "word": "enseñanza religiosa",
+      "text": "El texto habla de la enseñanza religiosa."
+    }
+  },
+  "catequizar": {
+    "definition": "Enseñar la fe cristiana. También es insistir para convencer a alguien.",
+    "synonyms": [
+      "convencer"
+    ],
+    "example": {
+      "word": "catequizar",
+      "text": "Intentó catequizarlo sobre el asunto."
+    },
+    "exampleSynonym": {
+      "word": "convencer",
+      "text": "Intentó convencerlo sobre el asunto."
+    }
+  },
+  "caterva": {
+    "definition": "Grupo grande y desordenado de personas o cosas. Suele decirse con desprecio.",
+    "synonyms": [
+      "multitud"
+    ],
+    "example": {
+      "word": "caterva",
+      "text": "Llegó una caterva de curiosos."
+    },
+    "exampleSynonym": {
+      "word": "multitud",
+      "text": "Llegó una multitud de curiosos."
+    }
+  },
+  "cateto": {
+    "definition": "Cada lado que forma el ángulo recto en un triángulo rectángulo.",
+    "synonyms": [
+      "lado del triángulo"
+    ],
+    "example": {
+      "word": "cateto",
+      "text": "Señaló un cateto en el dibujo."
+    },
+    "exampleSynonym": {
+      "word": "lado del triángulo",
+      "text": "Señaló un lado del triángulo en el dibujo."
+    }
+  },
+  "catetometro": {
+    "definition": "Instrumento óptico que mide diferencias de altura entre puntos.",
+    "synonyms": [
+      "medidor de altura"
+    ],
+    "example": {
+      "word": "catetómetro",
+      "text": "Usaron un catetómetro."
+    },
+    "exampleSynonym": {
+      "word": "medidor de altura",
+      "text": "Usaron un medidor de altura."
+    }
+  },
+  "catimia": {
+    "definition": "Veta profunda de oro o plata. Es una palabra antigua de minería.",
+    "synonyms": [
+      "veta mineral"
+    ],
+    "example": {
+      "word": "catimia",
+      "text": "El texto menciona una catimia."
+    },
+    "exampleSynonym": {
+      "word": "veta mineral",
+      "text": "El texto menciona una veta mineral."
+    }
+  },
+  "catinga": {
+    "definition": "Olor desagradable del sudor de algunas personas.",
+    "synonyms": [
+      "olor a sudor"
+    ],
+    "example": {
+      "word": "catinga",
+      "text": "El texto describe una catinga fuerte."
+    },
+    "exampleSynonym": {
+      "word": "olor a sudor",
+      "text": "El texto describe un olor a sudor fuerte."
+    }
+  },
+  "catite": {
+    "definition": "Pequeño pilón de azúcar muy refinado. En algunos lugares también significa bofetada.",
+    "synonyms": [
+      "pilón de azúcar"
+    ],
+    "example": {
+      "word": "catite",
+      "text": "El texto menciona un catite."
+    },
+    "exampleSynonym": {
+      "word": "pilón de azúcar",
+      "text": "El texto menciona un pilón de azúcar."
+    }
+  },
+  "catodico": {
+    "definition": "Relacionado con el cátodo. También se dice de ciertos tubos de televisores antiguos.",
+    "synonyms": [
+      "del cátodo"
+    ],
+    "example": {
+      "word": "catódico",
+      "text": "Estudió el tubo catódico."
+    },
+    "exampleSynonym": {
+      "word": "del cátodo",
+      "text": "Estudió el tubo del cátodo."
+    }
+  }
+}
