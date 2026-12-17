@@ -1,0 +1,1402 @@
+{
+  "enfurecer-weather-2340": {
+    "definition": "Empezar a moverse con mucha fuerza, el mar o el viento.",
+    "synonyms": [
+      "alborotarse"
+    ],
+    "example": {
+      "word": "enfurecer",
+      "text": "El mar empezó a enfurecer."
+    },
+    "exampleSynonym": {
+      "word": "alborotarse",
+      "text": "El mar empezó a alborotarse."
+    }
+  },
+  "round2379-ensalmo-by-magic": {
+    "definition": "En la frase «por ensalmo», indica que algo ocurre sin explicación aparente.",
+    "synonyms": [
+      "por arte de magia"
+    ],
+    "example": {
+      "word": "ensalmo",
+      "text": "Todo cambió por ensalmo."
+    },
+    "exampleSynonym": {
+      "word": "por arte de magia",
+      "text": "Todo cambió por arte de magia."
+    }
+  },
+  "mollina-2": {
+    "definition": "Lluvia fina que cae suavemente.",
+    "synonyms": [
+      "llovizna"
+    ],
+    "example": {
+      "word": "mollina",
+      "text": "Cayó la mollina toda la tarde."
+    },
+    "exampleSynonym": {
+      "word": "llovizna",
+      "text": "Cayó la llovizna toda la tarde."
+    }
+  },
+  "montaraz-2": {
+    "definition": "De carácter áspero y poco amable.",
+    "synonyms": [
+      "arisco"
+    ],
+    "example": {
+      "word": "montaraz",
+      "text": "Tenía un carácter montaraz."
+    },
+    "exampleSynonym": {
+      "word": "arisco",
+      "text": "Tenía un carácter arisco."
+    }
+  },
+  "municipalismo-2": {
+    "definition": "Vida y organización de los municipios.",
+    "synonyms": [
+      "vida municipal"
+    ],
+    "example": {
+      "word": "municipalismo",
+      "text": "Estudió el municipalismo de la región."
+    },
+    "exampleSynonym": {
+      "word": "vida municipal",
+      "text": "Estudió la vida municipal de la región."
+    }
+  },
+  "nahuatl-person": {
+    "definition": "Que habla náhuatl y vive en México.",
+    "synonyms": [
+      "hablante de náhuatl"
+    ],
+    "example": {
+      "word": "náhuatl",
+      "text": "El texto menciona a una persona náhuatl."
+    },
+    "exampleSynonym": {
+      "word": "hablante de náhuatl",
+      "text": "El texto menciona a una hablante de náhuatl."
+    }
+  },
+  "naif-2": {
+    "definition": "Que practica un arte de formas sencillas y poco realistas.",
+    "synonyms": [
+      "artista naíf"
+    ],
+    "example": {
+      "word": "naíf",
+      "text": "El artista era naíf."
+    },
+    "exampleSynonym": {
+      "word": "artista naíf",
+      "text": "Era un artista naíf."
+    }
+  },
+  "naturalizar-adaptarse": {
+    "definition": "Adaptarse a la vida de otro país.",
+    "synonyms": [
+      "adaptarse"
+    ],
+    "example": {
+      "word": "naturalizar",
+      "text": "Quiso naturalizarse en su nuevo entorno."
+    },
+    "exampleSynonym": {
+      "word": "adaptarse",
+      "text": "Quiso adaptarse a su nuevo entorno."
+    }
+  },
+  "nevoso-temporal": {
+    "definition": "Que llega antes de que nieve, dicho de una tormenta.",
+    "synonyms": [
+      "anterior a la nieve"
+    ],
+    "example": {
+      "word": "nevosa",
+      "text": "Llegó una tormenta nevosa."
+    },
+    "exampleSynonym": {
+      "word": "anterior a la nieve",
+      "text": "Llegó una tormenta anterior a la nieve."
+    }
+  },
+  "opado-language": {
+    "definition": "Demasiado adornado y exagerado, al hablar o escribir.",
+    "synonyms": [
+      "ampuloso"
+    ],
+    "example": {
+      "word": "opado",
+      "text": "Usó un lenguaje opado."
+    },
+    "exampleSynonym": {
+      "word": "ampuloso",
+      "text": "Usó un lenguaje ampuloso."
+    }
+  },
+  "opalino-object": {
+    "definition": "Hecho de vidrio parecido a la piedra llamada ópalo.",
+    "synonyms": [
+      "de vidrio opalino"
+    ],
+    "example": {
+      "word": "opalino",
+      "text": "Compró un jarrón opalino."
+    },
+    "exampleSynonym": {
+      "word": "de vidrio opalino",
+      "text": "Compró un jarrón de vidrio opalino."
+    }
+  },
+  "pando-shallow-water": {
+    "definition": "De poca profundidad, dicho del agua.",
+    "synonyms": [
+      "de poco fondo"
+    ],
+    "example": {
+      "word": "panda",
+      "text": "El agua era panda."
+    },
+    "exampleSynonym": {
+      "word": "de poco fondo",
+      "text": "El agua era de poco fondo."
+    }
+  },
+  "paparrucha-2": {
+    "definition": "Idea absurda que no tiene sentido.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "paparrucha",
+      "text": "Eso es una paparrucha."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "Eso es una tontería."
+    }
+  },
+  "parlar-4": {
+    "definition": "Imitar algunas aves los sonidos de la voz humana.",
+    "synonyms": [
+      "imitar la voz"
+    ],
+    "example": {
+      "word": "parlar",
+      "text": "El ave empezó a parlar."
+    },
+    "exampleSynonym": {
+      "word": "imitar la voz",
+      "text": "El ave empezó a imitar la voz."
+    }
+  },
+  "pastear-2": {
+    "definition": "Comer hierba el ganado en el campo.",
+    "synonyms": [
+      "pacer"
+    ],
+    "example": {
+      "word": "pastear",
+      "text": "Las ovejas salieron a pastear."
+    },
+    "exampleSynonym": {
+      "word": "pacer",
+      "text": "Las ovejas salieron a pacer."
+    }
+  },
+  "patinar-2": {
+    "definition": "Girar las ruedas sin avanzar por falta de agarre.",
+    "synonyms": [
+      "girar sin avanzar"
+    ],
+    "example": {
+      "word": "patinar",
+      "text": "Las ruedas empezaron a patinar."
+    },
+    "exampleSynonym": {
+      "word": "girar sin avanzar",
+      "text": "Las ruedas empezaron a girar sin avanzar."
+    }
+  },
+  "patinar-3": {
+    "definition": "Deslizarse un vehículo sin que giren sus ruedas.",
+    "synonyms": [
+      "derrapar"
+    ],
+    "example": {
+      "word": "patinar",
+      "text": "El coche empezó a patinar."
+    },
+    "exampleSynonym": {
+      "word": "derrapar",
+      "text": "El coche empezó a derrapar."
+    }
+  },
+  "pedanteria-2": {
+    "definition": "Palabra o acto con que alguien presume de saber mucho.",
+    "synonyms": [
+      "presunción"
+    ],
+    "example": {
+      "word": "pedantería",
+      "text": "Su pedantería cansó al grupo."
+    },
+    "exampleSynonym": {
+      "word": "presunción",
+      "text": "Su presunción cansó al grupo."
+    }
+  },
+  "peinado-2": {
+    "definition": "Que se adorna demasiado, dicho de un hombre.",
+    "synonyms": [
+      "adornado"
+    ],
+    "example": {
+      "word": "peinado",
+      "text": "Lo llamaban peinado por su aspecto."
+    },
+    "exampleSynonym": {
+      "word": "adornado",
+      "text": "Lo llamaban adornado por su aspecto."
+    }
+  },
+  "penetrante-4": {
+    "definition": "Que critica con agudeza, dicho de una observación.",
+    "synonyms": [
+      "mordaz"
+    ],
+    "example": {
+      "word": "penetrante",
+      "text": "Hizo una observación penetrante."
+    },
+    "exampleSynonym": {
+      "word": "mordaz",
+      "text": "Hizo una observación mordaz."
+    }
+  },
+  "radial-4": {
+    "definition": "Que lleva cables de refuerzo a través de la banda del neumático.",
+    "synonyms": [
+      "de refuerzo transversal"
+    ],
+    "example": {
+      "word": "radial",
+      "text": "Compró un neumático radial."
+    },
+    "exampleSynonym": {
+      "word": "de refuerzo transversal",
+      "text": "Compró un neumático de refuerzo transversal."
+    }
+  },
+  "fatuidad-3": {
+    "definition": "Palabra o acción que muestra poca sensatez.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "fatuidad",
+      "text": "Reconoció su fatuidad."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "Reconoció su tontería."
+    }
+  },
+  "raso-2": {
+    "definition": "Sin nubes ni niebla, dicho del cielo.",
+    "synonyms": [
+      "despejado"
+    ],
+    "example": {
+      "word": "raso",
+      "text": "El cielo estaba raso."
+    },
+    "exampleSynonym": {
+      "word": "despejado",
+      "text": "El cielo estaba despejado."
+    }
+  },
+  "regar-3": {
+    "definition": "Atravesar una zona, dicho de un río o canal.",
+    "synonyms": [
+      "atravesar"
+    ],
+    "example": {
+      "word": "regar",
+      "text": "El río empezó a regar la comarca."
+    },
+    "exampleSynonym": {
+      "word": "atravesar",
+      "text": "El río empezó a atravesar la comarca."
+    }
+  },
+  "registrar-9": {
+    "definition": "Ocurrir o producirse un hecho que puede medirse.",
+    "synonyms": [
+      "sucedió"
+    ],
+    "example": {
+      "word": "registró",
+      "text": "El cambio se registró ayer."
+    },
+    "exampleSynonym": {
+      "word": "sucedió",
+      "text": "El cambio sucedió ayer."
+    }
+  },
+  "regolfar-2": {
+    "definition": "Cambiar de dirección el viento al chocar con algo.",
+    "synonyms": [
+      "desviarse"
+    ],
+    "example": {
+      "word": "regolfar",
+      "text": "El viento empezó a regolfar."
+    },
+    "exampleSynonym": {
+      "word": "desviarse",
+      "text": "El viento empezó a desviarse."
+    }
+  },
+  "remansar-2": {
+    "definition": "Moverse más despacio o detenerse una corriente.",
+    "synonyms": [
+      "aquietarse"
+    ],
+    "example": {
+      "word": "remansar",
+      "text": "La corriente empezó a remansar."
+    },
+    "exampleSynonym": {
+      "word": "aquietarse",
+      "text": "La corriente empezó a aquietarse."
+    }
+  },
+  "remiso-2": {
+    "definition": "De poca actividad, dicho de una cualidad física.",
+    "synonyms": [
+      "poco activo"
+    ],
+    "example": {
+      "word": "remiso",
+      "text": "El texto habla de un calor remiso."
+    },
+    "exampleSynonym": {
+      "word": "poco activo",
+      "text": "El texto habla de un calor poco activo."
+    }
+  },
+  "remitir-7": {
+    "definition": "Perder fuerza poco a poco algo intenso.",
+    "synonyms": [
+      "ceder"
+    ],
+    "example": {
+      "word": "remitir",
+      "text": "La lluvia empezó a remitir."
+    },
+    "exampleSynonym": {
+      "word": "ceder",
+      "text": "La lluvia empezó a ceder."
+    }
+  },
+  "consanguineo-half-sibling": {
+    "definition": "Que comparte solo uno de sus padres con otro hermano.",
+    "synonyms": [
+      "medio hermano"
+    ],
+    "example": {
+      "word": "consanguíneo",
+      "text": "Era su hermano consanguíneo."
+    },
+    "exampleSynonym": {
+      "word": "medio hermano",
+      "text": "Era su medio hermano."
+    }
+  },
+  "soflama-artifice-to-deceive": {
+    "definition": "Palabras falsas usadas para engañar o confundir.",
+    "synonyms": [
+      "engaño"
+    ],
+    "example": {
+      "word": "soflama",
+      "text": "No creyó su soflama."
+    },
+    "exampleSynonym": {
+      "word": "engaño",
+      "text": "No creyó su engaño."
+    }
+  },
+  "sabio-3": {
+    "definition": "Que enseña una idea valiosa, dicho de algo.",
+    "synonyms": [
+      "instructivo"
+    ],
+    "example": {
+      "word": "sabio",
+      "text": "Fue un consejo sabio."
+    },
+    "exampleSynonym": {
+      "word": "instructivo",
+      "text": "Fue un consejo instructivo."
+    }
+  },
+  "sabio-4": {
+    "definition": "Que ha aprendido muchas habilidades, dicho de un animal.",
+    "synonyms": [
+      "amaestrado"
+    ],
+    "example": {
+      "word": "sabio",
+      "text": "El animal era sabio."
+    },
+    "exampleSynonym": {
+      "word": "amaestrado",
+      "text": "El animal estaba amaestrado."
+    }
+  },
+  "salegar-2": {
+    "definition": "Tomar el ganado la sal que se le ofrece.",
+    "synonyms": [
+      "tomar sal"
+    ],
+    "example": {
+      "word": "salegar",
+      "text": "El ganado salió a salegar."
+    },
+    "exampleSynonym": {
+      "word": "tomar sal",
+      "text": "El ganado salió a tomar sal."
+    }
+  },
+  "amortizable-accounting-sense": {
+    "definition": "Que puede repartirse como coste durante varios años de uso.",
+    "synonyms": [
+      "puede amortizar"
+    ],
+    "example": {
+      "word": "amortizable",
+      "text": "El equipo es amortizable."
+    },
+    "exampleSynonym": {
+      "word": "puede amortizar",
+      "text": "El equipo se puede amortizar."
+    }
+  },
+  "simpleza-foolish-remark-or-action": {
+    "definition": "Palabra o acción que muestra poca inteligencia.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "simpleza",
+      "text": "Dijo una simpleza."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "Dijo una tontería."
+    }
+  },
+  "chis-call-someone": {
+    "definition": "Se usa para llamar la atención de alguien.",
+    "synonyms": [
+      "oye"
+    ],
+    "example": {
+      "word": "chis",
+      "text": "Dijo «chis» para llamar al vecino."
+    },
+    "exampleSynonym": {
+      "word": "oye",
+      "text": "Dijo «oye» para llamar al vecino."
+    }
+  },
+  "chis-ask-for-silence": {
+    "definition": "Se usa para pedir silencio.",
+    "synonyms": [
+      "silencio"
+    ],
+    "example": {
+      "word": "chis",
+      "text": "Dijo «chis» en la sala."
+    },
+    "exampleSynonym": {
+      "word": "silencio",
+      "text": "Pidió silencio en la sala."
+    }
+  },
+  "tramar-olive-tree-bloom": {
+    "definition": "Empezar a florecer el olivo.",
+    "synonyms": [
+      "florecer"
+    ],
+    "example": {
+      "word": "tramar",
+      "text": "Los olivos empezaron a tramar."
+    },
+    "exampleSynonym": {
+      "word": "florecer",
+      "text": "Los olivos empezaron a florecer."
+    }
+  },
+  "transparentar-person-become-too-thin": {
+    "definition": "Estar demasiado delgado, dicho de alguien.",
+    "synonyms": [
+      "estar muy delgado"
+    ],
+    "example": {
+      "word": "transparentar",
+      "text": "El relato dice que llegó a transparentar."
+    },
+    "exampleSynonym": {
+      "word": "estar muy delgado",
+      "text": "El relato dice que llegó a estar muy delgado."
+    }
+  },
+  "buido-grooved": {
+    "definition": "Que tiene canales o marcas alargadas.",
+    "synonyms": [
+      "acanalada"
+    ],
+    "example": {
+      "word": "buida",
+      "text": "La pieza era buida."
+    },
+    "exampleSynonym": {
+      "word": "acanalada",
+      "text": "La pieza estaba acanalada."
+    }
+  },
+  "conversacional-informal-language": {
+    "definition": "Propio de una conversación informal.",
+    "synonyms": [
+      "coloquial"
+    ],
+    "example": {
+      "word": "conversacional",
+      "text": "Usó un tono conversacional."
+    },
+    "exampleSynonym": {
+      "word": "coloquial",
+      "text": "Usó un tono coloquial."
+    }
+  },
+  "soberbio-excessive-or-very-strong-thing": {
+    "definition": "Muy alto o intenso, a veces en exceso.",
+    "synonyms": [
+      "excesivo"
+    ],
+    "example": {
+      "word": "soberbio",
+      "text": "El texto describe un calor soberbio."
+    },
+    "exampleSynonym": {
+      "word": "excesivo",
+      "text": "El texto describe un calor excesivo."
+    }
+  },
+  "florido-ornate-language-or-style": {
+    "definition": "Con muchos adornos o palabras llamativas, al hablar o escribir.",
+    "synonyms": [
+      "recargado"
+    ],
+    "example": {
+      "word": "florido",
+      "text": "Usó un lenguaje florido."
+    },
+    "exampleSynonym": {
+      "word": "recargado",
+      "text": "Usó un lenguaje recargado."
+    }
+  },
+  "vocear-manifestar-con-claridad": {
+    "definition": "Mostrar con claridad que algo existe o ha ocurrido.",
+    "synonyms": [
+      "revelaba"
+    ],
+    "example": {
+      "word": "voceaba",
+      "text": "Su gesto voceaba su sorpresa."
+    },
+    "exampleSynonym": {
+      "word": "revelaba",
+      "text": "Su gesto revelaba su sorpresa."
+    }
+  },
+  "bochornoso-tiempo-muy-caluroso-y-humedo": {
+    "definition": "Muy caluroso y húmedo, dicho del tiempo.",
+    "synonyms": [
+      "sofocante"
+    ],
+    "example": {
+      "word": "bochornoso",
+      "text": "Fue un día bochornoso."
+    },
+    "exampleSynonym": {
+      "word": "sofocante",
+      "text": "Fue un día sofocante."
+    }
+  },
+  "culto-musica-clasica": {
+    "definition": "De estilo clásico, dicho de la música.",
+    "synonyms": [
+      "clásica"
+    ],
+    "example": {
+      "word": "culta",
+      "text": "Escucha música culta."
+    },
+    "exampleSynonym": {
+      "word": "clásica",
+      "text": "Escucha música clásica."
+    }
+  },
+  "voladera-faint-or-passing-1384": {
+    "definition": "Que pasa o desaparece pronto.",
+    "synonyms": [
+      "fugaz"
+    ],
+    "example": {
+      "word": "voladera",
+      "text": "Sintió una alegría voladera."
+    },
+    "exampleSynonym": {
+      "word": "fugaz",
+      "text": "Sintió una alegría fugaz."
+    }
+  },
+  "retorica-vacuous-adjective-1393": {
+    "definition": "Muy elaborado al hablar, pero con poco contenido útil.",
+    "synonyms": [
+      "vacía"
+    ],
+    "example": {
+      "word": "retórica",
+      "text": "Pronunció una frase retórica."
+    },
+    "exampleSynonym": {
+      "word": "vacía",
+      "text": "Pronunció una frase vacía."
+    }
+  },
+  "chocolatero": {
+    "definition": "Persona que fabrica o vende chocolate. También, quien disfruta mucho tomándolo.",
+    "synonyms": [
+      "vendedor de chocolate"
+    ],
+    "example": {
+      "word": "chocolatero",
+      "text": "El chocolatero abrió la tienda."
+    },
+    "exampleSynonym": {
+      "word": "vendedor de chocolate",
+      "text": "El vendedor de chocolate abrió la tienda."
+    }
+  },
+  "temblar-1576-2": {
+    "definition": "Moverse la tierra durante un terremoto.",
+    "synonyms": [
+      "sacudirse"
+    ],
+    "example": {
+      "word": "temblar",
+      "text": "La tierra empezó a temblar."
+    },
+    "exampleSynonym": {
+      "word": "sacudirse",
+      "text": "La tierra empezó a sacudirse."
+    }
+  },
+  "condicional-modo-verbal": {
+    "definition": "Forma verbal para hablar de algo posible. También permite pedir algo con amabilidad.",
+    "synonyms": [
+      "modo condicional"
+    ],
+    "example": {
+      "word": "condicional",
+      "text": "El verbo está en condicional."
+    },
+    "exampleSynonym": {
+      "word": "modo condicional",
+      "text": "El verbo está en modo condicional."
+    }
+  },
+  "zafio-cosa-de-mal-gusto": {
+    "definition": "De mal gusto o poco refinado.",
+    "synonyms": [
+      "vulgar"
+    ],
+    "example": {
+      "word": "zafio",
+      "text": "Hizo un comentario zafio."
+    },
+    "exampleSynonym": {
+      "word": "vulgar",
+      "text": "Hizo un comentario vulgar."
+    }
+  },
+  "sedimentar-asentarse-en-el-fondo": {
+    "definition": "Quedar en el fondo las partículas sólidas de un líquido.",
+    "synonyms": [
+      "asentarse"
+    ],
+    "example": {
+      "word": "sedimentar",
+      "text": "Las partículas empezaron a sedimentar."
+    },
+    "exampleSynonym": {
+      "word": "asentarse",
+      "text": "Las partículas empezaron a asentarse."
+    }
+  },
+  "ciberataque": {
+    "definition": "Acción para entrar sin permiso en un sistema digital o dañarlo.",
+    "synonyms": [
+      "ataque informático"
+    ],
+    "example": {
+      "word": "ciberataque",
+      "text": "Detectaron un ciberataque."
+    },
+    "exampleSynonym": {
+      "word": "ataque informático",
+      "text": "Detectaron un ataque informático."
+    }
+  },
+  "defraudador": {
+    "definition": "Persona que consigue o intenta conseguir algo indebido mediante engaño.",
+    "synonyms": [
+      "estafador"
+    ],
+    "example": {
+      "word": "defraudador",
+      "text": "El defraudador engañó al cliente."
+    },
+    "exampleSynonym": {
+      "word": "estafador",
+      "text": "El estafador engañó al cliente."
+    }
+  },
+  "restitucion": {
+    "definition": "Devolución de algo a quien tiene derecho a ello. También, recuperación del estado anterior.",
+    "synonyms": [
+      "devolución"
+    ],
+    "example": {
+      "word": "restitución",
+      "text": "Solicitó la restitución del bien."
+    },
+    "exampleSynonym": {
+      "word": "devolución",
+      "text": "Solicitó la devolución del bien."
+    }
+  },
+  "retencion": {
+    "definition": "Acción de guardar o descontar algo. En el sueldo, puede ser un descuento para impuestos.",
+    "synonyms": [
+      "descuento"
+    ],
+    "example": {
+      "word": "retención",
+      "text": "Revisó la retención del sueldo."
+    },
+    "exampleSynonym": {
+      "word": "descuento",
+      "text": "Revisó el descuento del sueldo."
+    }
+  },
+  "saneamiento": {
+    "definition": "Mejora de las condiciones de higiene. En economía, mejora de una situación financiera.",
+    "synonyms": [
+      "mejora sanitaria"
+    ],
+    "example": {
+      "word": "saneamiento",
+      "text": "El barrio necesita saneamiento."
+    },
+    "exampleSynonym": {
+      "word": "mejora sanitaria",
+      "text": "El barrio necesita una mejora sanitaria."
+    }
+  },
+  "testaferro": {
+    "definition": "Persona que figura como dueña de bienes que controla otra.",
+    "synonyms": [
+      "persona interpuesta"
+    ],
+    "example": {
+      "word": "testaferro",
+      "text": "El documento menciona al testaferro."
+    },
+    "exampleSynonym": {
+      "word": "persona interpuesta",
+      "text": "El documento menciona a la persona interpuesta."
+    }
+  },
+  "sindrome": {
+    "definition": "Conjunto de señales y síntomas que suelen aparecer juntos.",
+    "synonyms": [
+      "conjunto de síntomas"
+    ],
+    "example": {
+      "word": "síndrome",
+      "text": "El médico explicó el síndrome."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de síntomas",
+      "text": "El médico explicó el conjunto de síntomas."
+    }
+  },
+  "subarrendatario": {
+    "definition": "Persona que alquila una vivienda a quien ya la tiene alquilada.",
+    "synonyms": [
+      "inquilino por subarriendo"
+    ],
+    "example": {
+      "word": "subarrendatario",
+      "text": "El subarrendatario pagó el alquiler."
+    },
+    "exampleSynonym": {
+      "word": "inquilino por subarriendo",
+      "text": "El inquilino por subarriendo pagó el alquiler."
+    }
+  },
+  "burocrata": {
+    "definition": "Persona que trabaja en una administración. A veces se usa con crítica por el exceso de trámites.",
+    "synonyms": [
+      "empleado administrativo"
+    ],
+    "example": {
+      "word": "burócrata",
+      "text": "El burócrata revisó el trámite."
+    },
+    "exampleSynonym": {
+      "word": "empleado administrativo",
+      "text": "El empleado administrativo revisó el trámite."
+    }
+  },
+  "bajista": {
+    "definition": "Persona que toca el bajo. En finanzas, que espera una bajada de precios.",
+    "synonyms": [
+      "músico de bajo"
+    ],
+    "example": {
+      "word": "bajista",
+      "text": "El bajista tocó con el grupo."
+    },
+    "exampleSynonym": {
+      "word": "músico de bajo",
+      "text": "El músico de bajo tocó con el grupo."
+    }
+  },
+  "fiscalidad": {
+    "definition": "Conjunto de impuestos y normas para cobrarlos.",
+    "synonyms": [
+      "sistema de impuestos"
+    ],
+    "example": {
+      "word": "fiscalidad",
+      "text": "Estudió la fiscalidad local."
+    },
+    "exampleSynonym": {
+      "word": "sistema de impuestos",
+      "text": "Estudió el sistema de impuestos local."
+    }
+  },
+  "maltratador": {
+    "definition": "Persona que trata a otra con violencia o crueldad.",
+    "synonyms": [
+      "persona que maltrata"
+    ],
+    "example": {
+      "word": "maltratador",
+      "text": "El relato describe al maltratador."
+    },
+    "exampleSynonym": {
+      "word": "persona que maltrata",
+      "text": "El relato describe a la persona que maltrata."
+    }
+  },
+  "cumplimentacion": {
+    "definition": "Acción de completar un documento o trámite con los datos pedidos.",
+    "synonyms": [
+      "relleno"
+    ],
+    "example": {
+      "word": "cumplimentación",
+      "text": "La cumplimentación del formulario fue rápida."
+    },
+    "exampleSynonym": {
+      "word": "relleno",
+      "text": "El relleno del formulario fue rápido."
+    }
+  },
+  "cualificacion": {
+    "definition": "Conocimientos y habilidades necesarios para un trabajo. También, su acreditación.",
+    "synonyms": [
+      "capacitación"
+    ],
+    "example": {
+      "word": "cualificación",
+      "text": "Pidieron su cualificación profesional."
+    },
+    "exampleSynonym": {
+      "word": "capacitación",
+      "text": "Pidieron su capacitación profesional."
+    }
+  },
+  "estilista": {
+    "definition": "Persona que asesora sobre la imagen, el pelo o la ropa.",
+    "synonyms": [
+      "asesor de imagen"
+    ],
+    "example": {
+      "word": "estilista",
+      "text": "Consultó a su estilista sobre la ropa."
+    },
+    "exampleSynonym": {
+      "word": "asesor de imagen",
+      "text": "Consultó a su asesor de imagen sobre la ropa."
+    }
+  },
+  "seguimiento": {
+    "definition": "Observación de cómo avanza algo a lo largo del tiempo.",
+    "synonyms": [
+      "supervisión"
+    ],
+    "example": {
+      "word": "seguimiento",
+      "text": "El equipo hizo el seguimiento del proyecto."
+    },
+    "exampleSynonym": {
+      "word": "supervisión",
+      "text": "El equipo hizo la supervisión del proyecto."
+    }
+  },
+  "coinquilino": {
+    "definition": "Persona que comparte una vivienda alquilada con otra.",
+    "synonyms": [
+      "compañero de piso"
+    ],
+    "example": {
+      "word": "coinquilino",
+      "text": "Habló con su coinquilino."
+    },
+    "exampleSynonym": {
+      "word": "compañero de piso",
+      "text": "Habló con su compañero de piso."
+    }
+  },
+  "alquilador": {
+    "definition": "Persona que ofrece algo en alquiler a otra.",
+    "synonyms": [
+      "arrendador"
+    ],
+    "example": {
+      "word": "alquilador",
+      "text": "El alquilador entregó las llaves."
+    },
+    "exampleSynonym": {
+      "word": "arrendador",
+      "text": "El arrendador entregó las llaves."
+    }
+  },
+  "arbitrador": {
+    "definition": "Persona que ayuda a resolver una disputa como árbitro.",
+    "synonyms": [
+      "árbitro"
+    ],
+    "example": {
+      "word": "arbitrador",
+      "text": "El arbitrador escuchó a ambas partes."
+    },
+    "exampleSynonym": {
+      "word": "árbitro",
+      "text": "El árbitro escuchó a ambas partes."
+    }
+  },
+  "aprendiente": {
+    "definition": "Persona que está aprendiendo algo.",
+    "synonyms": [
+      "aprendiz"
+    ],
+    "example": {
+      "word": "aprendiente",
+      "text": "El aprendiente practicó la lectura."
+    },
+    "exampleSynonym": {
+      "word": "aprendiz",
+      "text": "El aprendiz practicó la lectura."
+    }
+  },
+  "aprisco": {
+    "definition": "Lugar cerrado donde se guarda el ganado, sobre todo las ovejas.",
+    "synonyms": [
+      "redil"
+    ],
+    "example": {
+      "word": "aprisco",
+      "text": "Las ovejas volvieron al aprisco."
+    },
+    "exampleSynonym": {
+      "word": "redil",
+      "text": "Las ovejas volvieron al redil."
+    }
+  },
+  "argamandijo": {
+    "definition": "Conjunto de objetos pequeños para trabajar. Es informal y antiguo.",
+    "synonyms": [
+      "herramientas pequeñas"
+    ],
+    "example": {
+      "word": "argamandijo",
+      "text": "Recogió el argamandijo del taller."
+    },
+    "exampleSynonym": {
+      "word": "herramientas pequeñas",
+      "text": "Recogió las herramientas pequeñas del taller."
+    }
+  },
+  "arrabalero": {
+    "definition": "Persona que vive en las afueras. También, quien habla o actúa con grosería.",
+    "synonyms": [
+      "habitante de las afueras"
+    ],
+    "example": {
+      "word": "arrabalero",
+      "text": "El arrabalero volvió a casa."
+    },
+    "exampleSynonym": {
+      "word": "habitante de las afueras",
+      "text": "El habitante de las afueras volvió a casa."
+    }
+  },
+  "artifice": {
+    "definition": "Persona que crea algo con habilidad o es responsable de un resultado.",
+    "synonyms": [
+      "autor"
+    ],
+    "example": {
+      "word": "artífice",
+      "text": "Fue el artífice del proyecto."
+    },
+    "exampleSynonym": {
+      "word": "autor",
+      "text": "Fue el autor del proyecto."
+    }
+  },
+  "ascesis": {
+    "definition": "Prácticas para mejorar espiritualmente y dominar los deseos.",
+    "synonyms": [
+      "práctica espiritual"
+    ],
+    "example": {
+      "word": "ascesis",
+      "text": "Describió su ascesis diaria."
+    },
+    "exampleSynonym": {
+      "word": "práctica espiritual",
+      "text": "Describió su práctica espiritual diaria."
+    }
+  },
+  "asceta": {
+    "definition": "Persona que renuncia a comodidades para mejorar espiritualmente.",
+    "synonyms": [
+      "persona austera"
+    ],
+    "example": {
+      "word": "asceta",
+      "text": "El asceta vivía con poco."
+    },
+    "exampleSynonym": {
+      "word": "persona austera",
+      "text": "La persona austera vivía con poco."
+    }
+  },
+  "bentos": {
+    "definition": "Seres vivos que habitan el fondo del agua.",
+    "synonyms": [
+      "organismos del fondo"
+    ],
+    "example": {
+      "word": "bentos",
+      "text": "Estudiaron el bentos del lago."
+    },
+    "exampleSynonym": {
+      "word": "organismos del fondo",
+      "text": "Estudiaron los organismos del fondo del lago."
+    }
+  },
+  "brujuleo": {
+    "definition": "Búsqueda insistente de pistas. También, andar sin rumbo fijo.",
+    "synonyms": [
+      "indagación"
+    ],
+    "example": {
+      "word": "brujuleo",
+      "text": "Su brujuleo duró varios días."
+    },
+    "exampleSynonym": {
+      "word": "indagación",
+      "text": "Su indagación duró varios días."
+    }
+  },
+  "buhoneria": {
+    "definition": "Objetos pequeños y baratos que vende un vendedor ambulante.",
+    "synonyms": [
+      "baratijas"
+    ],
+    "example": {
+      "word": "buhonería",
+      "text": "Extendió la buhonería en el puesto."
+    },
+    "exampleSynonym": {
+      "word": "baratijas",
+      "text": "Extendió las baratijas en el puesto."
+    }
+  },
+  "buhonero": {
+    "definition": "Persona que vende objetos pequeños y baratos por las calles.",
+    "synonyms": [
+      "vendedor ambulante"
+    ],
+    "example": {
+      "word": "buhonero",
+      "text": "El buhonero abrió su puesto."
+    },
+    "exampleSynonym": {
+      "word": "vendedor ambulante",
+      "text": "El vendedor ambulante abrió su puesto."
+    }
+  },
+  "buzoneo": {
+    "definition": "Reparto de folletos en los buzones de las casas.",
+    "synonyms": [
+      "reparto en buzones"
+    ],
+    "example": {
+      "word": "buzoneo",
+      "text": "El buzoneo terminó ayer."
+    },
+    "exampleSynonym": {
+      "word": "reparto en buzones",
+      "text": "El reparto en buzones terminó ayer."
+    }
+  },
+  "cabrilleo": {
+    "definition": "Brillo y movimiento de las pequeñas olas en el mar.",
+    "synonyms": [
+      "brillo del mar"
+    ],
+    "example": {
+      "word": "cabrilleo",
+      "text": "Observó el cabrilleo desde la costa."
+    },
+    "exampleSynonym": {
+      "word": "brillo del mar",
+      "text": "Observó el brillo del mar desde la costa."
+    }
+  },
+  "camastron": {
+    "definition": "Persona que oculta sus intenciones para sacar ventaja.",
+    "synonyms": [
+      "astuto"
+    ],
+    "example": {
+      "word": "camastrón",
+      "text": "Lo consideraban un camastrón."
+    },
+    "exampleSynonym": {
+      "word": "astuto",
+      "text": "Lo consideraban un astuto."
+    }
+  },
+  "carcaman": {
+    "definition": "Persona que presume mucho sin merecerlo. En algunos países, persona muy vieja y débil.",
+    "synonyms": [
+      "presumido"
+    ],
+    "example": {
+      "word": "carcamán",
+      "text": "Lo llamaban carcamán."
+    },
+    "exampleSynonym": {
+      "word": "presumido",
+      "text": "Lo llamaban presumido."
+    }
+  },
+  "carrocero": {
+    "definition": "Persona que fabrica o repara carrocerías. También, lo relacionado con ellas.",
+    "synonyms": [
+      "fabricante de carrocerías"
+    ],
+    "example": {
+      "word": "carrocero",
+      "text": "El carrocero revisó el coche."
+    },
+    "exampleSynonym": {
+      "word": "fabricante de carrocerías",
+      "text": "El fabricante de carrocerías revisó el coche."
+    }
+  },
+  "cartomantico": {
+    "definition": "Persona que adivina el futuro con cartas. También, lo relacionado con esa práctica.",
+    "synonyms": [
+      "adivino con cartas"
+    ],
+    "example": {
+      "word": "cartomántico",
+      "text": "Consultó al cartomántico."
+    },
+    "exampleSynonym": {
+      "word": "adivino con cartas",
+      "text": "Consultó al adivino con cartas."
+    }
+  },
+  "cascajar": {
+    "definition": "Lugar donde abundan piedras pequeñas y sueltas.",
+    "synonyms": [
+      "cascajal"
+    ],
+    "example": {
+      "word": "cascajar",
+      "text": "Caminaron por el cascajar."
+    },
+    "exampleSynonym": {
+      "word": "cascajal",
+      "text": "Caminaron por el cascajal."
+    }
+  },
+  "caserio": {
+    "definition": "Grupo pequeño de casas. En el País Vasco y Navarra, casa de campo tradicional.",
+    "synonyms": [
+      "aldea"
+    ],
+    "example": {
+      "word": "caserío",
+      "text": "Llegaron al caserío."
+    },
+    "exampleSynonym": {
+      "word": "aldea",
+      "text": "Llegaron a la aldea."
+    }
+  },
+  "casquivano": {
+    "definition": "Que actúa sin pensar o cambia fácilmente de opinión.",
+    "synonyms": [
+      "irreflexivo"
+    ],
+    "example": {
+      "word": "casquivano",
+      "text": "Lo creían casquivano."
+    },
+    "exampleSynonym": {
+      "word": "irreflexivo",
+      "text": "Lo creían irreflexivo."
+    }
+  },
+  "castrazon": {
+    "definition": "Retirada de los panales con miel. También, época en que se hace.",
+    "synonyms": [
+      "cosecha de miel"
+    ],
+    "example": {
+      "word": "castrazón",
+      "text": "La castrazón empezó en otoño."
+    },
+    "exampleSynonym": {
+      "word": "cosecha de miel",
+      "text": "La cosecha de miel empezó en otoño."
+    }
+  },
+  "catador": {
+    "definition": "Persona que prueba un producto para valorar cómo es.",
+    "synonyms": [
+      "degustador"
+    ],
+    "example": {
+      "word": "catador",
+      "text": "El catador probó el vino."
+    },
+    "exampleSynonym": {
+      "word": "degustador",
+      "text": "El degustador probó el vino."
+    }
+  },
+  "catavinos": {
+    "definition": "Persona que prueba vinos. En lenguaje informal, quien bebe mucho de taberna en taberna.",
+    "synonyms": [
+      "probador de vinos"
+    ],
+    "example": {
+      "word": "catavinos",
+      "text": "El catavinos examinó la muestra."
+    },
+    "exampleSynonym": {
+      "word": "probador de vinos",
+      "text": "El probador de vinos examinó la muestra."
+    }
+  },
+  "cerero": {
+    "definition": "Persona que fabrica o vende objetos de cera.",
+    "synonyms": [
+      "fabricante de velas"
+    ],
+    "example": {
+      "word": "cerero",
+      "text": "El cerero preparó las velas."
+    },
+    "exampleSynonym": {
+      "word": "fabricante de velas",
+      "text": "El fabricante de velas preparó las velas."
+    }
+  },
+  "cerillero": {
+    "definition": "Persona que vende cerillas. En femenino, también puede ser una caja de cerillas.",
+    "synonyms": [
+      "vendedor de cerillas"
+    ],
+    "example": {
+      "word": "cerillero",
+      "text": "El cerillero abrió el puesto."
+    },
+    "exampleSynonym": {
+      "word": "vendedor de cerillas",
+      "text": "El vendedor de cerillas abrió el puesto."
+    }
+  },
+  "cesantia": {
+    "definition": "Situación de quien pierde su empleo. También, pago que recibe al perderlo.",
+    "synonyms": [
+      "pérdida de empleo"
+    ],
+    "example": {
+      "word": "cesantía",
+      "text": "El documento menciona su cesantía."
+    },
+    "exampleSynonym": {
+      "word": "pérdida de empleo",
+      "text": "El documento menciona su pérdida de empleo."
+    }
+  },
+  "chismorreo": {
+    "definition": "Acción de contar rumores sobre otras personas.",
+    "synonyms": [
+      "cotilleo"
+    ],
+    "example": {
+      "word": "chismorreo",
+      "text": "Se cansó del chismorreo."
+    },
+    "exampleSynonym": {
+      "word": "cotilleo",
+      "text": "Se cansó del cotilleo."
+    }
+  }
+}

@@ -125392,9 +125392,7 @@
   },
   {
     "entry": "nahuatl-person",
-    "remove": [
-      "nahua"
-    ],
+    "remove": [],
     "set": {
       "exampleSynonym": {
         "word": "hablante de náhuatl",
