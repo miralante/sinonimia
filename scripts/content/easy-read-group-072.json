@@ -1,0 +1,1402 @@
+{
+  "certificado-de-antecedentes-penales": {
+    "definition": "Documento que indica si constan condenas penales en el registro correspondiente.",
+    "synonyms": [
+      "certificado de penales"
+    ],
+    "example": {
+      "word": "certificado de antecedentes penales",
+      "text": "Pidió el certificado de antecedentes penales."
+    },
+    "exampleSynonym": {
+      "word": "certificado de penales",
+      "text": "Pidió el certificado de penales."
+    }
+  },
+  "solicitud-telematica": {
+    "definition": "Petición presentada por internet.",
+    "synonyms": [
+      "solicitud electrónica"
+    ],
+    "example": {
+      "word": "solicitud telemática",
+      "text": "Envió una solicitud telemática."
+    },
+    "exampleSynonym": {
+      "word": "solicitud electrónica",
+      "text": "Envió una solicitud electrónica."
+    }
+  },
+  "firma-electronica-avanzada": {
+    "definition": "Firma electrónica que identifica al firmante y permite detectar cambios posteriores.",
+    "synonyms": [
+      "firma avanzada"
+    ],
+    "example": {
+      "word": "firma electrónica avanzada",
+      "text": "Usó una firma electrónica avanzada."
+    },
+    "exampleSynonym": {
+      "word": "firma avanzada",
+      "text": "Usó una firma avanzada."
+    }
+  },
+  "tramite-presencial": {
+    "definition": "Gestión que requiere acudir en persona.",
+    "synonyms": [
+      "gestión en persona"
+    ],
+    "example": {
+      "word": "trámite presencial",
+      "text": "Pidió un trámite presencial."
+    },
+    "exampleSynonym": {
+      "word": "gestión en persona",
+      "text": "Pidió una gestión en persona."
+    }
+  },
+  "tramite-gratuito": {
+    "definition": "Gestión por la que no hay que pagar.",
+    "synonyms": [
+      "gestión sin coste"
+    ],
+    "example": {
+      "word": "trámite gratuito",
+      "text": "Hizo un trámite gratuito."
+    },
+    "exampleSynonym": {
+      "word": "gestión sin coste",
+      "text": "Hizo una gestión sin coste."
+    }
+  },
+  "datos-personales": {
+    "definition": "Información sobre una persona identificada o que puede identificarse.",
+    "synonyms": [
+      "información personal"
+    ],
+    "example": {
+      "word": "datos personales",
+      "text": "Protegió sus datos personales."
+    },
+    "exampleSynonym": {
+      "word": "información personal",
+      "text": "Protegió su información personal."
+    }
+  },
+  "proteccion-de-datos": {
+    "definition": "Medidas y normas para cuidar la información personal.",
+    "synonyms": [
+      "privacidad de datos"
+    ],
+    "example": {
+      "word": "protección de datos",
+      "text": "Consultó la protección de datos."
+    },
+    "exampleSynonym": {
+      "word": "privacidad de datos",
+      "text": "Consultó la privacidad de datos."
+    }
+  },
+  "consentimiento-del-interesado": {
+    "definition": "Permiso de una persona para una actuación que le afecta.",
+    "synonyms": [
+      "autorización del interesado"
+    ],
+    "example": {
+      "word": "consentimiento del interesado",
+      "text": "Pidieron el consentimiento del interesado."
+    },
+    "exampleSynonym": {
+      "word": "autorización del interesado",
+      "text": "Pidieron la autorización del interesado."
+    }
+  },
+  "descripcion-del-tramite": {
+    "definition": "Texto que explica cómo realizar una gestión.",
+    "synonyms": [
+      "instrucciones del trámite"
+    ],
+    "example": {
+      "word": "descripción del trámite",
+      "text": "Leyó la descripción del trámite."
+    },
+    "exampleSynonym": {
+      "word": "instrucciones del trámite",
+      "text": "Leyó las instrucciones del trámite."
+    }
+  },
+  "seguro-de-decesos": {
+    "definition": "Seguro que cubre servicios y gastos del fallecimiento según la póliza.",
+    "synonyms": [
+      "seguro de defunción"
+    ],
+    "example": {
+      "word": "seguro de decesos",
+      "text": "Contrató un seguro de decesos."
+    },
+    "exampleSynonym": {
+      "word": "seguro de defunción",
+      "text": "Contrató un seguro de defunción."
+    }
+  },
+  "cheque-bancario": {
+    "definition": "Cheque emitido por un banco para pagar una cantidad.",
+    "synonyms": [
+      "cheque del banco"
+    ],
+    "example": {
+      "word": "cheque bancario",
+      "text": "Cobró un cheque bancario."
+    },
+    "exampleSynonym": {
+      "word": "cheque del banco",
+      "text": "Cobró un cheque del banco."
+    }
+  },
+  "aval-de-alquiler": {
+    "definition": "Garantía del pago del alquiler ofrecida por otra persona o entidad.",
+    "synonyms": [
+      "garantía del alquiler"
+    ],
+    "example": {
+      "word": "aval de alquiler",
+      "text": "Pidieron un aval de alquiler."
+    },
+    "exampleSynonym": {
+      "word": "garantía del alquiler",
+      "text": "Pidieron una garantía del alquiler."
+    }
+  },
+  "companero-de-piso": {
+    "definition": "Persona con la que compartes una vivienda.",
+    "synonyms": [
+      "conviviente"
+    ],
+    "example": {
+      "word": "compañero de piso",
+      "text": "Habló con su compañero de piso."
+    },
+    "exampleSynonym": {
+      "word": "conviviente",
+      "text": "Habló con su conviviente."
+    }
+  },
+  "cita-de-seguimiento": {
+    "definition": "Consulta para revisar cómo evoluciona un tratamiento o problema.",
+    "synonyms": [
+      "revisión de control"
+    ],
+    "example": {
+      "word": "cita de seguimiento",
+      "text": "Pidió una cita de seguimiento."
+    },
+    "exampleSynonym": {
+      "word": "revisión de control",
+      "text": "Pidió una revisión de control."
+    }
+  },
+  "poliza-de-decesos": {
+    "definition": "Documento que recoge las condiciones de un seguro de decesos.",
+    "synonyms": [
+      "contrato de seguro de decesos"
+    ],
+    "example": {
+      "word": "póliza de decesos",
+      "text": "Leyó la póliza de decesos."
+    },
+    "exampleSynonym": {
+      "word": "contrato de seguro de decesos",
+      "text": "Leyó el contrato de seguro de decesos."
+    }
+  },
+  "interes-de-demora": {
+    "definition": "Interés que se cobra por pagar una deuda fuera de plazo.",
+    "synonyms": [
+      "interés por retraso"
+    ],
+    "example": {
+      "word": "interés de demora",
+      "text": "Calculó el interés de demora."
+    },
+    "exampleSynonym": {
+      "word": "interés por retraso",
+      "text": "Calculó el interés por retraso."
+    }
+  },
+  "aplazamiento-de-pago": {
+    "definition": "Cambio autorizado de la fecha de pago a una posterior.",
+    "synonyms": [
+      "pago diferido"
+    ],
+    "example": {
+      "word": "aplazamiento de pago",
+      "text": "Solicitó un aplazamiento de pago."
+    },
+    "exampleSynonym": {
+      "word": "pago diferido",
+      "text": "Solicitó un pago diferido."
+    }
+  },
+  "insolvencia": {
+    "definition": "Situación en que alguien no puede pagar sus deudas.",
+    "synonyms": [
+      "falta de solvencia"
+    ],
+    "example": {
+      "word": "insolvencia",
+      "text": "Declaró su insolvencia."
+    },
+    "exampleSynonym": {
+      "word": "falta de solvencia",
+      "text": "Declaró su falta de solvencia."
+    }
+  },
+  "comision-de-mantenimiento": {
+    "definition": "Cantidad que cobra el banco por mantener una cuenta.",
+    "synonyms": [
+      "cobro de mantenimiento"
+    ],
+    "example": {
+      "word": "comisión de mantenimiento",
+      "text": "Revisó la comisión de mantenimiento."
+    },
+    "exampleSynonym": {
+      "word": "cobro de mantenimiento",
+      "text": "Revisó el cobro de mantenimiento."
+    }
+  },
+  "comision-de-descubierto": {
+    "definition": "Cantidad que puede cobrar el banco por dejar la cuenta en negativo.",
+    "synonyms": [
+      "cobro por descubierto"
+    ],
+    "example": {
+      "word": "comisión de descubierto",
+      "text": "Pagó una comisión de descubierto."
+    },
+    "exampleSynonym": {
+      "word": "cobro por descubierto",
+      "text": "Pagó un cobro por descubierto."
+    }
+  },
+  "cotitular": {
+    "definition": "Persona que comparte la titularidad de una cuenta o bien.",
+    "synonyms": [
+      "titular compartido"
+    ],
+    "example": {
+      "word": "cotitular",
+      "text": "Era cotitular de la cuenta."
+    },
+    "exampleSynonym": {
+      "word": "titular compartido",
+      "text": "Era titular compartido de la cuenta."
+    }
+  },
+  "comision-de-cambio": {
+    "definition": "Cantidad que se cobra por cambiar una moneda por otra.",
+    "synonyms": [
+      "cobro por cambio"
+    ],
+    "example": {
+      "word": "comisión de cambio",
+      "text": "Revisó la comisión de cambio."
+    },
+    "exampleSynonym": {
+      "word": "cobro por cambio",
+      "text": "Revisó el cobro por cambio."
+    }
+  },
+  "impuesto-de-sucesiones": {
+    "definition": "Impuesto sobre los bienes y derechos recibidos por herencia.",
+    "synonyms": [
+      "impuesto de la herencia"
+    ],
+    "example": {
+      "word": "impuesto de sucesiones",
+      "text": "Pagó el impuesto de sucesiones."
+    },
+    "exampleSynonym": {
+      "word": "impuesto de la herencia",
+      "text": "Pagó el impuesto de la herencia."
+    }
+  },
+  "plusvalia": {
+    "definition": "Aumento del valor de un bien.",
+    "synonyms": [
+      "revalorización"
+    ],
+    "example": {
+      "word": "plusvalía",
+      "text": "Calculó la plusvalía del inmueble."
+    },
+    "exampleSynonym": {
+      "word": "revalorización",
+      "text": "Calculó la revalorización del inmueble."
+    }
+  },
+  "interes-compuesto": {
+    "definition": "Interés que también se calcula sobre intereses ya acumulados.",
+    "synonyms": [
+      "interés sobre intereses"
+    ],
+    "example": {
+      "word": "interés compuesto",
+      "text": "Estudió el interés compuesto."
+    },
+    "exampleSynonym": {
+      "word": "interés sobre intereses",
+      "text": "Estudió el interés sobre intereses."
+    }
+  },
+  "refinanciacion": {
+    "definition": "Cambio de la financiación de una deuda para establecer nuevas condiciones.",
+    "synonyms": [
+      "renegociación"
+    ],
+    "example": {
+      "word": "refinanciación",
+      "text": "Solicitó una refinanciación."
+    },
+    "exampleSynonym": {
+      "word": "renegociación",
+      "text": "Solicitó una renegociación."
+    }
+  },
+  "reunificacion-de-deudas": {
+    "definition": "Agrupación de varias deudas en una sola financiación.",
+    "synonyms": [
+      "agrupación de deudas"
+    ],
+    "example": {
+      "word": "reunificación de deudas",
+      "text": "Estudió la reunificación de deudas."
+    },
+    "exampleSynonym": {
+      "word": "agrupación de deudas",
+      "text": "Estudió la agrupación de deudas."
+    }
+  },
+  "cheque-sin-fondos": {
+    "definition": "Cheque que no puede pagarse por falta de dinero en la cuenta.",
+    "synonyms": [
+      "cheque impagado"
+    ],
+    "example": {
+      "word": "cheque sin fondos",
+      "text": "Recibió un cheque sin fondos."
+    },
+    "exampleSynonym": {
+      "word": "cheque impagado",
+      "text": "Recibió un cheque impagado."
+    }
+  },
+  "devolucion-de-recibo": {
+    "definition": "Rechazo de un recibo que devuelve el importe cobrado.",
+    "synonyms": [
+      "retorno del recibo"
+    ],
+    "example": {
+      "word": "devolución de recibo",
+      "text": "Comunicó la devolución de recibo."
+    },
+    "exampleSynonym": {
+      "word": "retorno del recibo",
+      "text": "Comunicó el retorno del recibo."
+    }
+  },
+  "cargo-en-cuenta": {
+    "definition": "Cantidad que se descuenta del saldo de una cuenta.",
+    "synonyms": [
+      "débito en cuenta"
+    ],
+    "example": {
+      "word": "cargo en cuenta",
+      "text": "Vio un cargo en cuenta."
+    },
+    "exampleSynonym": {
+      "word": "débito en cuenta",
+      "text": "Vio un débito en cuenta."
+    }
+  },
+  "renta-vitalicia": {
+    "definition": "Pago periódico que dura mientras vive quien lo recibe.",
+    "synonyms": [
+      "pensión de por vida"
+    ],
+    "example": {
+      "word": "renta vitalicia",
+      "text": "Recibe una renta vitalicia."
+    },
+    "exampleSynonym": {
+      "word": "pensión de por vida",
+      "text": "Recibe una pensión de por vida."
+    }
+  },
+  "capital-del-prestamo": {
+    "definition": "Dinero prestado sin contar los intereses.",
+    "synonyms": [
+      "importe prestado"
+    ],
+    "example": {
+      "word": "capital del préstamo",
+      "text": "Calculó el capital del préstamo."
+    },
+    "exampleSynonym": {
+      "word": "importe prestado",
+      "text": "Calculó el importe prestado."
+    }
+  },
+  "concurso-de-acreedores": {
+    "definition": "Proceso judicial para gestionar las deudas de quien no puede pagarlas.",
+    "synonyms": [
+      "proceso por insolvencia"
+    ],
+    "example": {
+      "word": "concurso de acreedores",
+      "text": "Solicitó el concurso de acreedores."
+    },
+    "exampleSynonym": {
+      "word": "proceso por insolvencia",
+      "text": "Solicitó el proceso por insolvencia."
+    }
+  },
+  "periodo-de-carencia": {
+    "definition": "Plazo para aplazar total o parcialmente una deuda.",
+    "synonyms": [
+      "plazo de carencia"
+    ],
+    "example": {
+      "word": "período de carencia",
+      "text": "Acordó un período de carencia."
+    },
+    "exampleSynonym": {
+      "word": "plazo de carencia",
+      "text": "Acordó un plazo de carencia."
+    }
+  },
+  "extension-de-navegador": {
+    "definition": "Programa que añade una función al navegador.",
+    "synonyms": [
+      "complemento del navegador"
+    ],
+    "example": {
+      "word": "extensión de navegador",
+      "text": "Instaló una extensión de navegador."
+    },
+    "exampleSynonym": {
+      "word": "complemento del navegador",
+      "text": "Instaló un complemento del navegador."
+    }
+  },
+  "estafa-por-sms": {
+    "definition": "Engaño enviado por mensaje de texto para obtener dinero o datos.",
+    "synonyms": [
+      "fraude por mensaje"
+    ],
+    "example": {
+      "word": "estafa por SMS",
+      "text": "Denunció una estafa por SMS."
+    },
+    "exampleSynonym": {
+      "word": "fraude por mensaje",
+      "text": "Denunció un fraude por mensaje."
+    }
+  },
+  "desbloqueo-por-huella": {
+    "definition": "Acceso a un dispositivo mediante la huella del dedo.",
+    "synonyms": [
+      "acceso por huella"
+    ],
+    "example": {
+      "word": "desbloqueo por huella",
+      "text": "Activó el desbloqueo por huella."
+    },
+    "exampleSynonym": {
+      "word": "acceso por huella",
+      "text": "Activó el acceso por huella."
+    }
+  },
+  "cache": {
+    "definition": "Datos temporales guardados para reutilizarlos más rápido.",
+    "synonyms": [
+      "memoria temporal"
+    ],
+    "example": {
+      "word": "caché",
+      "text": "Borró la caché."
+    },
+    "exampleSynonym": {
+      "word": "memoria temporal",
+      "text": "Borró la memoria temporal."
+    }
+  },
+  "tarjeta-sim": {
+    "definition": "Tarjeta que identifica al abonado en una red móvil.",
+    "synonyms": [
+      "SIM"
+    ],
+    "example": {
+      "word": "tarjeta SIM",
+      "text": "Insertó la tarjeta SIM."
+    },
+    "exampleSynonym": {
+      "word": "SIM",
+      "text": "Insertó la SIM."
+    }
+  },
+  "roaming": {
+    "definition": "Uso del móvil en una red distinta de la de su operador.",
+    "synonyms": [
+      "itinerancia"
+    ],
+    "example": {
+      "word": "roaming",
+      "text": "Activó el roaming."
+    },
+    "exampleSynonym": {
+      "word": "itinerancia",
+      "text": "Activó la itinerancia."
+    }
+  },
+  "agenda-de-contactos": {
+    "definition": "Lista de nombres y datos de contacto guardados.",
+    "synonyms": [
+      "lista de contactos"
+    ],
+    "example": {
+      "word": "agenda de contactos",
+      "text": "Abrió la agenda de contactos."
+    },
+    "exampleSynonym": {
+      "word": "lista de contactos",
+      "text": "Abrió la lista de contactos."
+    }
+  },
+  "en-directo": {
+    "definition": "Mientras algo está ocurriendo o se realiza.",
+    "synonyms": [
+      "en vivo"
+    ],
+    "example": {
+      "word": "en directo",
+      "text": "Vio la entrevista en directo."
+    },
+    "exampleSynonym": {
+      "word": "en vivo",
+      "text": "Vio la entrevista en vivo."
+    }
+  },
+  "teclado-virtual": {
+    "definition": "Teclado que aparece en una pantalla para escribir.",
+    "synonyms": [
+      "teclado en pantalla"
+    ],
+    "example": {
+      "word": "teclado virtual",
+      "text": "Usó el teclado virtual."
+    },
+    "exampleSynonym": {
+      "word": "teclado en pantalla",
+      "text": "Usó el teclado en pantalla."
+    }
+  },
+  "cuenta-verificada": {
+    "definition": "Cuenta cuya identidad o autenticidad ha comprobado el servicio.",
+    "synonyms": [
+      "cuenta confirmada"
+    ],
+    "example": {
+      "word": "cuenta verificada",
+      "text": "Visitó una cuenta verificada."
+    },
+    "exampleSynonym": {
+      "word": "cuenta confirmada",
+      "text": "Visitó una cuenta confirmada."
+    }
+  },
+  "control-parental": {
+    "definition": "Herramientas que permiten limitar o supervisar el uso infantil de dispositivos.",
+    "synonyms": [
+      "supervisión parental"
+    ],
+    "example": {
+      "word": "control parental",
+      "text": "Activó el control parental."
+    },
+    "exampleSynonym": {
+      "word": "supervisión parental",
+      "text": "Activó la supervisión parental."
+    }
+  },
+  "tarjeta-de-memoria": {
+    "definition": "Tarjeta pequeña para guardar archivos digitales.",
+    "synonyms": [
+      "tarjeta de almacenamiento"
+    ],
+    "example": {
+      "word": "tarjeta de memoria",
+      "text": "Guardó fotos en la tarjeta de memoria."
+    },
+    "exampleSynonym": {
+      "word": "tarjeta de almacenamiento",
+      "text": "Guardó fotos en la tarjeta de almacenamiento."
+    }
+  },
+  "tiempo-de-pantalla": {
+    "definition": "Tiempo que una persona usa dispositivos con pantalla.",
+    "synonyms": [
+      "tiempo de uso de pantalla"
+    ],
+    "example": {
+      "word": "tiempo de pantalla",
+      "text": "Revisó su tiempo de pantalla."
+    },
+    "exampleSynonym": {
+      "word": "tiempo de uso de pantalla",
+      "text": "Revisó su tiempo de uso de pantalla."
+    }
+  },
+  "restablecer-de-fabrica": {
+    "definition": "Devolver un dispositivo a sus ajustes iniciales y borrar los datos añadidos.",
+    "synonyms": [
+      "restaurar ajustes iniciales"
+    ],
+    "example": {
+      "word": "restablecer de fábrica",
+      "text": "Decidió restablecer de fábrica el móvil."
+    },
+    "exampleSynonym": {
+      "word": "restaurar ajustes iniciales",
+      "text": "Decidió restaurar ajustes iniciales del móvil."
+    }
+  },
+  "autocompletar": {
+    "definition": "Completar texto o datos automáticamente mientras se escriben.",
+    "synonyms": [
+      "rellenar automáticamente"
+    ],
+    "example": {
+      "word": "autocompletar",
+      "text": "El navegador puede autocompletar el formulario."
+    },
+    "exampleSynonym": {
+      "word": "rellenar automáticamente",
+      "text": "El navegador puede rellenar automáticamente el formulario."
+    }
+  },
+  "actualizacion-de-seguridad": {
+    "definition": "Actualización que corrige fallos de seguridad de un programa.",
+    "synonyms": [
+      "corrección de seguridad"
+    ],
+    "example": {
+      "word": "actualización de seguridad",
+      "text": "Instaló la actualización de seguridad."
+    },
+    "exampleSynonym": {
+      "word": "corrección de seguridad",
+      "text": "Instaló la corrección de seguridad."
+    }
+  },
+  "red-privada-virtual": {
+    "definition": "Conexión privada que funciona a través de otra red, como internet.",
+    "synonyms": [
+      "VPN"
+    ],
+    "example": {
+      "word": "red privada virtual",
+      "text": "Usó una red privada virtual."
+    },
+    "exampleSynonym": {
+      "word": "VPN",
+      "text": "Usó una VPN."
+    }
+  },
+  "notificacion-judicial": {
+    "definition": "Aviso oficial de una decisión o actuación judicial.",
+    "synonyms": [
+      "comunicación judicial"
+    ],
+    "example": {
+      "word": "notificación judicial",
+      "text": "Recibió una notificación judicial."
+    },
+    "exampleSynonym": {
+      "word": "comunicación judicial",
+      "text": "Recibió una comunicación judicial."
+    }
+  },
+  "prision-provisional": {
+    "definition": "Ingreso en prisión mientras se decide un proceso penal.",
+    "synonyms": [
+      "prisión preventiva"
+    ],
+    "example": {
+      "word": "prisión provisional",
+      "text": "El juez ordenó prisión provisional."
+    },
+    "exampleSynonym": {
+      "word": "prisión preventiva",
+      "text": "El juez ordenó prisión preventiva."
+    }
+  },
+  "legitima": {
+    "definition": "Parte de una herencia reservada por ley a ciertas personas.",
+    "synonyms": [
+      "parte obligatoria de la herencia"
+    ],
+    "example": {
+      "word": "legítima",
+      "text": "Revisó la legítima."
+    },
+    "exampleSynonym": {
+      "word": "parte obligatoria de la herencia",
+      "text": "Revisó la parte obligatoria de la herencia."
+    }
+  },
+  "desheredar": {
+    "definition": "Privar a alguien de su parte de una herencia por causas legales.",
+    "synonyms": [
+      "quitar la herencia"
+    ],
+    "example": {
+      "word": "desheredar",
+      "text": "Decidió desheredar a su hijo."
+    },
+    "exampleSynonym": {
+      "word": "quitar la herencia",
+      "text": "Decidió quitar la herencia a su hijo."
+    }
+  },
+  "separacion-de-bienes": {
+    "definition": "Régimen matrimonial en que cada cónyuge mantiene sus propios bienes.",
+    "synonyms": [
+      "propiedad separada"
+    ],
+    "example": {
+      "word": "separación de bienes",
+      "text": "Acordaron la separación de bienes."
+    },
+    "exampleSynonym": {
+      "word": "propiedad separada",
+      "text": "Acordaron la propiedad separada de sus bienes."
+    }
+  },
+  "filiacion": {
+    "definition": "Relación legal entre una persona y sus progenitores.",
+    "synonyms": [
+      "parentesco legal"
+    ],
+    "example": {
+      "word": "filiación",
+      "text": "Acreditó su filiación."
+    },
+    "exampleSynonym": {
+      "word": "parentesco legal",
+      "text": "Acreditó su parentesco legal."
+    }
+  },
+  "patria-potestad": {
+    "definition": "Derechos y deberes de los padres respecto a sus hijos menores.",
+    "synonyms": [
+      "autoridad parental"
+    ],
+    "example": {
+      "word": "patria potestad",
+      "text": "Compartían la patria potestad."
+    },
+    "exampleSynonym": {
+      "word": "autoridad parental",
+      "text": "Compartían la autoridad parental."
+    }
+  },
+  "reincidencia": {
+    "definition": "Repetición de una falta o delito después de haber cometido otro.",
+    "synonyms": [
+      "repetición"
+    ],
+    "example": {
+      "word": "reincidencia",
+      "text": "El juez valoró la reincidencia."
+    },
+    "exampleSynonym": {
+      "word": "repetición",
+      "text": "El juez valoró la repetición del delito."
+    }
+  },
+  "registro-de-entrada-hotel": {
+    "definition": "Trámite de identificación al llegar a un hotel.",
+    "synonyms": [
+      "entrada al hotel"
+    ],
+    "example": {
+      "word": "registro de entrada",
+      "text": "Hizo el registro de entrada al hotel."
+    },
+    "exampleSynonym": {
+      "word": "entrada al hotel",
+      "text": "Completó su entrada al hotel."
+    }
+  },
+  "registro-de-salida-hotel": {
+    "definition": "Trámite para finalizar la estancia en un hotel.",
+    "synonyms": [
+      "salida del hotel"
+    ],
+    "example": {
+      "word": "registro de salida",
+      "text": "Hizo el registro de salida del hotel."
+    },
+    "exampleSynonym": {
+      "word": "salida del hotel",
+      "text": "Completó su salida del hotel."
+    }
+  },
+  "cargo-por-cancelacion": {
+    "definition": "Cantidad que cobran por cancelar una reserva.",
+    "synonyms": [
+      "cobro por cancelar"
+    ],
+    "example": {
+      "word": "cargo por cancelación",
+      "text": "Pagó un cargo por cancelación."
+    },
+    "exampleSynonym": {
+      "word": "cobro por cancelar",
+      "text": "Pagó el cobro por cancelar."
+    }
+  },
+  "politica-de-cancelacion": {
+    "definition": "Reglas que indican cómo cancelar una reserva y qué gastos puede haber.",
+    "synonyms": [
+      "condiciones de cancelación"
+    ],
+    "example": {
+      "word": "política de cancelación",
+      "text": "Leyó la política de cancelación."
+    },
+    "exampleSynonym": {
+      "word": "condiciones de cancelación",
+      "text": "Leyó las condiciones de cancelación."
+    }
+  },
+  "codigo-promocional": {
+    "definition": "Código que permite obtener una oferta o descuento.",
+    "synonyms": [
+      "código de descuento"
+    ],
+    "example": {
+      "word": "código promocional",
+      "text": "Introdujo el código promocional."
+    },
+    "exampleSynonym": {
+      "word": "código de descuento",
+      "text": "Introdujo el código de descuento."
+    }
+  },
+  "letra-pequena": {
+    "definition": "Texto de tamaño pequeño que suele recoger condiciones de un contrato.",
+    "synonyms": [
+      "texto en letra pequeña"
+    ],
+    "example": {
+      "word": "letra pequeña",
+      "text": "Leyó la letra pequeña."
+    },
+    "exampleSynonym": {
+      "word": "texto en letra pequeña",
+      "text": "Leyó el texto en letra pequeña."
+    }
+  },
+  "prorroga-del-contrato-de-alquiler": {
+    "definition": "Ampliación del tiempo de un contrato de alquiler.",
+    "synonyms": [
+      "extensión del alquiler"
+    ],
+    "example": {
+      "word": "prórroga del contrato de alquiler",
+      "text": "Pidió una prórroga del contrato de alquiler."
+    },
+    "exampleSynonym": {
+      "word": "extensión del alquiler",
+      "text": "Pidió una extensión del alquiler."
+    }
+  },
+  "actualizacion-de-la-renta": {
+    "definition": "Cambio del importe del alquiler según las condiciones acordadas.",
+    "synonyms": [
+      "cambio del alquiler"
+    ],
+    "example": {
+      "word": "actualización de la renta",
+      "text": "Revisó la actualización de la renta."
+    },
+    "exampleSynonym": {
+      "word": "cambio del alquiler",
+      "text": "Revisó el cambio del alquiler."
+    }
+  },
+  "licencia-de-obras": {
+    "definition": "Permiso oficial para realizar ciertas obras.",
+    "synonyms": [
+      "permiso de obras"
+    ],
+    "example": {
+      "word": "licencia de obras",
+      "text": "Solicitó una licencia de obras."
+    },
+    "exampleSynonym": {
+      "word": "permiso de obras",
+      "text": "Solicitó un permiso de obras."
+    }
+  },
+  "boletin-electrico": {
+    "definition": "Documento que certifica las características de una instalación eléctrica.",
+    "synonyms": [
+      "certificado eléctrico"
+    ],
+    "example": {
+      "word": "boletín eléctrico",
+      "text": "Pidió el boletín eléctrico."
+    },
+    "exampleSynonym": {
+      "word": "certificado eléctrico",
+      "text": "Pidió el certificado eléctrico."
+    }
+  },
+  "contrato-de-suministro": {
+    "definition": "Acuerdo para recibir servicios como agua, luz o gas.",
+    "synonyms": [
+      "acuerdo de suministro"
+    ],
+    "example": {
+      "word": "contrato de suministros del hogar",
+      "text": "Firmó un contrato de suministros del hogar."
+    },
+    "exampleSynonym": {
+      "word": "acuerdo de suministro",
+      "text": "Firmó un acuerdo de suministro."
+    }
+  },
+  "bono-social": {
+    "definition": "Ayuda que reduce ciertos gastos de energía si se cumplen los requisitos.",
+    "synonyms": [
+      "descuento social"
+    ],
+    "example": {
+      "word": "bono social",
+      "text": "Solicitó el bono social."
+    },
+    "exampleSynonym": {
+      "word": "descuento social",
+      "text": "Solicitó el descuento social."
+    }
+  },
+  "corte-de-suministro": {
+    "definition": "Interrupción del servicio de agua, luz o gas.",
+    "synonyms": [
+      "interrupción del servicio"
+    ],
+    "example": {
+      "word": "corte de suministro",
+      "text": "Avisaron del corte de suministro."
+    },
+    "exampleSynonym": {
+      "word": "interrupción del servicio",
+      "text": "Avisaron de la interrupción del servicio."
+    }
+  },
+  "revision-de-la-caldera": {
+    "definition": "Comprobación del estado y funcionamiento de una caldera.",
+    "synonyms": [
+      "revisión de la caldera"
+    ],
+    "example": {
+      "word": "revisión de la caldera",
+      "text": "Programó la revisión de la caldera."
+    },
+    "exampleSynonym": {
+      "word": "revisión de la caldera",
+      "text": "Programó otra revisión de la caldera."
+    }
+  },
+  "inspeccion-tecnica-de-edificios": {
+    "definition": "Revisión del estado y la seguridad de un edificio.",
+    "synonyms": [
+      "ITE"
+    ],
+    "example": {
+      "word": "inspección técnica de edificios",
+      "text": "Solicitó la inspección técnica de edificios."
+    },
+    "exampleSynonym": {
+      "word": "ITE",
+      "text": "Solicitó la ITE."
+    }
+  },
+  "traspaso": {
+    "definition": "Cesión de un bien, contrato o negocio a otra persona. También puede nombrar el precio pagado.",
+    "synonyms": [
+      "cesión"
+    ],
+    "example": {
+      "word": "traspaso",
+      "text": "Negoció el traspaso del local."
+    },
+    "exampleSynonym": {
+      "word": "cesión",
+      "text": "Negoció la cesión del local."
+    }
+  },
+  "vivienda-habitual": {
+    "definition": "Casa donde una persona vive de forma estable.",
+    "synonyms": [
+      "residencia habitual"
+    ],
+    "example": {
+      "word": "vivienda habitual",
+      "text": "Declaró su vivienda habitual."
+    },
+    "exampleSynonym": {
+      "word": "residencia habitual",
+      "text": "Declaró su residencia habitual."
+    }
+  },
+  "segunda-residencia": {
+    "definition": "Vivienda adicional a la que se usa como residencia habitual.",
+    "synonyms": [
+      "segunda vivienda"
+    ],
+    "example": {
+      "word": "segunda residencia",
+      "text": "Compró una segunda residencia."
+    },
+    "exampleSynonym": {
+      "word": "segunda vivienda",
+      "text": "Compró una segunda vivienda."
+    }
+  },
+  "alquiler-de-temporada": {
+    "definition": "Alquiler de una vivienda durante un periodo limitado por un motivo temporal.",
+    "synonyms": [
+      "alquiler temporal"
+    ],
+    "example": {
+      "word": "alquiler de temporada",
+      "text": "Firmó un alquiler de temporada."
+    },
+    "exampleSynonym": {
+      "word": "alquiler temporal",
+      "text": "Firmó un alquiler temporal."
+    }
+  },
+  "contrato-de-arras": {
+    "definition": "Acuerdo de compraventa que recoge una entrega de dinero como señal.",
+    "synonyms": [
+      "acuerdo de arras"
+    ],
+    "example": {
+      "word": "contrato de arras",
+      "text": "Firmó el contrato de arras."
+    },
+    "exampleSynonym": {
+      "word": "acuerdo de arras",
+      "text": "Firmó el acuerdo de arras."
+    }
+  },
+  "comision-de-la-inmobiliaria": {
+    "definition": "Cantidad que cobra una agencia por sus servicios inmobiliarios.",
+    "synonyms": [
+      "comisión inmobiliaria"
+    ],
+    "example": {
+      "word": "comisión de la inmobiliaria",
+      "text": "Pagó la comisión de la inmobiliaria."
+    },
+    "exampleSynonym": {
+      "word": "comisión inmobiliaria",
+      "text": "Pagó la comisión inmobiliaria."
+    }
+  },
+  "portal-inmobiliario": {
+    "definition": "Sitio web con anuncios de viviendas en venta o alquiler.",
+    "synonyms": [
+      "web inmobiliaria"
+    ],
+    "example": {
+      "word": "portal inmobiliario",
+      "text": "Buscó pisos en un portal inmobiliario."
+    },
+    "exampleSynonym": {
+      "word": "web inmobiliaria",
+      "text": "Buscó pisos en una web inmobiliaria."
+    }
+  },
+  "cargas-de-la-vivienda": {
+    "definition": "Obligaciones o derechos inscritos que afectan a una vivienda, como una hipoteca.",
+    "synonyms": [
+      "cargas del inmueble"
+    ],
+    "example": {
+      "word": "cargas de la vivienda",
+      "text": "Consultó las cargas de la vivienda."
+    },
+    "exampleSynonym": {
+      "word": "cargas del inmueble",
+      "text": "Consultó las cargas del inmueble."
+    }
+  },
+  "copropiedad": {
+    "definition": "Propiedad de un bien que pertenece a varias personas.",
+    "synonyms": [
+      "propiedad compartida"
+    ],
+    "example": {
+      "word": "copropiedad",
+      "text": "Acordaron la copropiedad del terreno."
+    },
+    "exampleSynonym": {
+      "word": "propiedad compartida",
+      "text": "Acordaron la propiedad compartida del terreno."
+    }
+  },
+  "letra-de-cambio": {
+    "definition": "Documento que ordena pagar una cantidad a alguien.",
+    "synonyms": [
+      "orden de pago"
+    ],
+    "example": {
+      "word": "letra de cambio",
+      "text": "Firmó una letra de cambio."
+    },
+    "exampleSynonym": {
+      "word": "orden de pago",
+      "text": "Firmó una orden de pago."
+    }
+  },
+  "pagare": {
+    "definition": "Documento firmado que promete pagar una cantidad.",
+    "synonyms": [
+      "promesa de pago"
+    ],
+    "example": {
+      "word": "pagaré",
+      "text": "Firmó un pagaré."
+    },
+    "exampleSynonym": {
+      "word": "promesa de pago",
+      "text": "Firmó una promesa de pago."
+    }
+  },
+  "euribor": {
+    "definition": "Tipo de interés de referencia usado en algunos préstamos europeos.",
+    "synonyms": [
+      "tipo de interés de referencia"
+    ],
+    "example": {
+      "word": "euríbor",
+      "text": "Consultó el euríbor."
+    },
+    "exampleSynonym": {
+      "word": "tipo de interés de referencia",
+      "text": "Consultó el tipo de interés de referencia."
+    }
+  },
+  "hipoteca-a-tipo-fijo": {
+    "definition": "Hipoteca cuyo interés se mantiene fijo según lo acordado.",
+    "synonyms": [
+      "hipoteca con interés fijo"
+    ],
+    "example": {
+      "word": "hipoteca a tipo fijo",
+      "text": "Contrató una hipoteca a tipo fijo."
+    },
+    "exampleSynonym": {
+      "word": "hipoteca con interés fijo",
+      "text": "Contrató una hipoteca con interés fijo."
+    }
+  },
+  "hipoteca-a-tipo-variable": {
+    "definition": "Hipoteca cuyo interés cambia según un índice acordado.",
+    "synonyms": [
+      "hipoteca con interés variable"
+    ],
+    "example": {
+      "word": "hipoteca a tipo variable",
+      "text": "Contrató una hipoteca a tipo variable."
+    },
+    "exampleSynonym": {
+      "word": "hipoteca con interés variable",
+      "text": "Contrató una hipoteca con interés variable."
+    }
+  },
+  "comision-de-transferencia-internacional": {
+    "definition": "Cantidad que cobra el banco por enviar dinero al extranjero.",
+    "synonyms": [
+      "cobro por transferencia internacional"
+    ],
+    "example": {
+      "word": "comisión de transferencia internacional",
+      "text": "Revisó la comisión de transferencia internacional."
+    },
+    "exampleSynonym": {
+      "word": "cobro por transferencia internacional",
+      "text": "Revisó el cobro por transferencia internacional."
+    }
+  },
+  "codigo-swift": {
+    "definition": "Código que identifica una entidad bancaria en transferencias internacionales.",
+    "synonyms": [
+      "código bancario internacional"
+    ],
+    "example": {
+      "word": "código SWIFT",
+      "text": "Escribió el código SWIFT."
+    },
+    "exampleSynonym": {
+      "word": "código bancario internacional",
+      "text": "Escribió el código bancario internacional."
+    }
+  },
+  "cuenta-multidivisa": {
+    "definition": "Cuenta bancaria que permite mantener dinero en varias monedas.",
+    "synonyms": [
+      "cuenta con varias monedas"
+    ],
+    "example": {
+      "word": "cuenta multidivisa",
+      "text": "Abrió una cuenta multidivisa."
+    },
+    "exampleSynonym": {
+      "word": "cuenta con varias monedas",
+      "text": "Abrió una cuenta con varias monedas."
+    }
+  },
+  "contracargo": {
+    "definition": "Reversión de un cobro tras una reclamación, según las reglas del pago.",
+    "synonyms": [
+      "reversión del cobro"
+    ],
+    "example": {
+      "word": "contracargo",
+      "text": "Solicitó un contracargo."
+    },
+    "exampleSynonym": {
+      "word": "reversión del cobro",
+      "text": "Solicitó la reversión del cobro."
+    }
+  },
+  "historial-crediticio": {
+    "definition": "Registro de créditos y pagos anteriores de una persona.",
+    "synonyms": [
+      "registro de créditos"
+    ],
+    "example": {
+      "word": "historial crediticio",
+      "text": "Consultó su historial crediticio."
+    },
+    "exampleSynonym": {
+      "word": "registro de créditos",
+      "text": "Consultó su registro de créditos."
+    }
+  },
+  "central-de-riesgos": {
+    "definition": "Sistema que reúne información sobre riesgos de crédito declarados por entidades.",
+    "synonyms": [
+      "registro de riesgos crediticios"
+    ],
+    "example": {
+      "word": "central de riesgos",
+      "text": "Consultó la central de riesgos."
+    },
+    "exampleSynonym": {
+      "word": "registro de riesgos crediticios",
+      "text": "Consultó el registro de riesgos crediticios."
+    }
+  },
+  "cuenta-de-credito": {
+    "definition": "Cuenta que permite usar dinero prestado hasta un límite.",
+    "synonyms": [
+      "línea de crédito"
+    ],
+    "example": {
+      "word": "cuenta de crédito",
+      "text": "Abrió una cuenta de crédito."
+    },
+    "exampleSynonym": {
+      "word": "línea de crédito",
+      "text": "Abrió una línea de crédito."
+    }
+  },
+  "leasing": {
+    "definition": "Contrato para usar un bien mediante pagos y con opción de compra.",
+    "synonyms": [
+      "arrendamiento financiero"
+    ],
+    "example": {
+      "word": "leasing",
+      "text": "Contrató un leasing."
+    },
+    "exampleSynonym": {
+      "word": "arrendamiento financiero",
+      "text": "Contrató un arrendamiento financiero."
+    }
+  },
+  "renting": {
+    "definition": "Alquiler de un bien mediante pagos periódicos.",
+    "synonyms": [
+      "alquiler periódico"
+    ],
+    "example": {
+      "word": "renting",
+      "text": "Contrató un renting."
+    },
+    "exampleSynonym": {
+      "word": "alquiler periódico",
+      "text": "Contrató un alquiler periódico."
+    }
+  },
+  "comision-de-custodia": {
+    "definition": "Cantidad que se cobra por mantener ciertas inversiones depositadas.",
+    "synonyms": [
+      "cobro de custodia"
+    ],
+    "example": {
+      "word": "comisión de custodia",
+      "text": "Revisó la comisión de custodia."
+    },
+    "exampleSynonym": {
+      "word": "cobro de custodia",
+      "text": "Revisó el cobro de custodia."
+    }
+  },
+  "interes-legal-del-dinero": {
+    "definition": "Tipo de interés fijado por ley para determinados cálculos y deudas.",
+    "synonyms": [
+      "interés legal"
+    ],
+    "example": {
+      "word": "interés legal del dinero",
+      "text": "Consultó el interés legal del dinero."
+    },
+    "exampleSynonym": {
+      "word": "interés legal",
+      "text": "Consultó el interés legal."
+    }
+  },
+  "sensor-de-proximidad": {
+    "definition": "Dispositivo que detecta objetos cercanos sin tocarlos.",
+    "synonyms": [
+      "detector de cercanía"
+    ],
+    "example": {
+      "word": "sensor de proximidad",
+      "text": "Falló el sensor de proximidad."
+    },
+    "exampleSynonym": {
+      "word": "detector de cercanía",
+      "text": "Falló el detector de cercanía."
+    }
+  }
+}
