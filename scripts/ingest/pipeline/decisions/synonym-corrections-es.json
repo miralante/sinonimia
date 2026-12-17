@@ -9150,9 +9150,7 @@
   },
   {
     "entry": "cuesco",
-    "remove": [
-      "carozo"
-    ]
+    "remove": []
   },
   {
     "entry": "cuita",
@@ -254982,9 +254980,7 @@
   },
   {
     "entry": "currelar",
-    "remove": [
-      "laburar"
-    ],
+    "remove": [],
     "set": {}
   },
   {
@@ -255142,9 +255138,7 @@
   },
   {
     "entry": "cuin",
-    "remove": [
-      "cuis"
-    ],
+    "remove": [],
     "set": {}
   },
   {
@@ -258856,9 +258850,7 @@
   },
   {
     "entry": "cuezo",
-    "remove": [
-      "amasadera"
-    ],
+    "remove": [],
     "set": {}
   },
   {
