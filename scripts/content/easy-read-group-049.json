@@ -1,0 +1,1402 @@
+{
+  "ceroso": {
+    "definition": "Que contiene cera o parece cera.",
+    "synonyms": [
+      "parecido a la cera"
+    ],
+    "example": {
+      "word": "ceroso",
+      "text": "El material era ceroso."
+    },
+    "exampleSynonym": {
+      "word": "parecido a la cera",
+      "text": "El material era parecido a la cera."
+    }
+  },
+  "cerrador": {
+    "definition": "Que cierra algo. También es la pieza que permite cerrarlo.",
+    "synonyms": [
+      "que cierra"
+    ],
+    "example": {
+      "word": "cerrador",
+      "text": "Era un dispositivo cerrador."
+    },
+    "exampleSynonym": {
+      "word": "que cierra",
+      "text": "Era un dispositivo que cierra la puerta."
+    }
+  },
+  "chapurreo": {
+    "definition": "Habla de una lengua con errores. Se usa de manera informal.",
+    "synonyms": [
+      "habla con errores"
+    ],
+    "example": {
+      "word": "chapurreo",
+      "text": "Su chapurreo de italiano era difícil de seguir."
+    },
+    "exampleSynonym": {
+      "word": "habla con errores",
+      "text": "Su habla con errores dificultaba entender su italiano."
+    }
+  },
+  "chasqueador": {
+    "definition": "Que produce un ruido seco y breve.",
+    "synonyms": [
+      "que chasquea"
+    ],
+    "example": {
+      "word": "chasqueador",
+      "text": "Era un animal chasqueador."
+    },
+    "exampleSynonym": {
+      "word": "que chasquea",
+      "text": "Era un animal que chasquea."
+    }
+  },
+  "chillador": {
+    "definition": "Que emite chillidos.",
+    "synonyms": [
+      "chillón"
+    ],
+    "example": {
+      "word": "chillador",
+      "text": "Era un pájaro chillador."
+    },
+    "exampleSynonym": {
+      "word": "chillón",
+      "text": "Era un pájaro chillón."
+    }
+  },
+  "chinchoso": {
+    "definition": "Que molesta mucho.",
+    "synonyms": [
+      "pesado"
+    ],
+    "example": {
+      "word": "chinchoso",
+      "text": "El vecino era chinchoso."
+    },
+    "exampleSynonym": {
+      "word": "pesado",
+      "text": "El vecino era pesado."
+    }
+  },
+  "churriento": {
+    "definition": "Que está manchado de grasa o suciedad pegajosa.",
+    "synonyms": [
+      "grasiento"
+    ],
+    "example": {
+      "word": "churriento",
+      "text": "El delantal estaba churriento."
+    },
+    "exampleSynonym": {
+      "word": "grasiento",
+      "text": "El delantal estaba grasiento."
+    }
+  },
+  "ciente": {
+    "definition": "Que conoce algo o sabe que ha ocurrido. Hoy se usa poco.",
+    "synonyms": [
+      "informado"
+    ],
+    "example": {
+      "word": "ciente",
+      "text": "Estaba ciente del cambio."
+    },
+    "exampleSynonym": {
+      "word": "informado",
+      "text": "Estaba informado del cambio."
+    }
+  },
+  "cincoanal": {
+    "definition": "Que dura cinco años o se repite cada cinco años.",
+    "synonyms": [
+      "quinquenal"
+    ],
+    "example": {
+      "word": "cincoañal",
+      "text": "Era un plan cincoañal."
+    },
+    "exampleSynonym": {
+      "word": "quinquenal",
+      "text": "Era un plan quinquenal."
+    }
+  },
+  "cinqueno": {
+    "definition": "Que ocupa el quinto lugar. Es una forma antigua de decir quinto.",
+    "synonyms": [
+      "quinto"
+    ],
+    "example": {
+      "word": "cinqueno",
+      "text": "Era el libro cinqueno."
+    },
+    "exampleSynonym": {
+      "word": "quinto",
+      "text": "Era el quinto libro."
+    }
+  },
+  "circunspecto": {
+    "definition": "Que habla y actúa con cuidado y seriedad.",
+    "synonyms": [
+      "prudente"
+    ],
+    "example": {
+      "word": "circunspecto",
+      "text": "Era un hombre circunspecto."
+    },
+    "exampleSynonym": {
+      "word": "prudente",
+      "text": "Era un hombre prudente."
+    }
+  },
+  "circunstante": {
+    "definition": "Que está presente en un lugar. También nombra a quien está allí.",
+    "synonyms": [
+      "presente"
+    ],
+    "example": {
+      "word": "circunstante",
+      "text": "Era un testigo circunstante."
+    },
+    "exampleSynonym": {
+      "word": "presente",
+      "text": "Era un testigo presente."
+    }
+  },
+  "civilizador": {
+    "definition": "Que ayuda a educar y formar una sociedad.",
+    "synonyms": [
+      "formador"
+    ],
+    "example": {
+      "word": "civilizador",
+      "text": "Fue un impulso civilizador."
+    },
+    "exampleSynonym": {
+      "word": "formador",
+      "text": "Fue un impulso formador."
+    }
+  },
+  "cizanero": {
+    "definition": "Que enfrenta a unas personas con otras.",
+    "synonyms": [
+      "que enfrenta a otros"
+    ],
+    "example": {
+      "word": "cizañero",
+      "text": "Era un vecino cizañero."
+    },
+    "exampleSynonym": {
+      "word": "que enfrenta a otros",
+      "text": "Era un vecino que enfrenta a otros."
+    }
+  },
+  "clamoso": {
+    "definition": "Que grita o pide algo a voces. Es una palabra antigua.",
+    "synonyms": [
+      "que grita"
+    ],
+    "example": {
+      "word": "clamoso",
+      "text": "Era un hombre clamoso."
+    },
+    "exampleSynonym": {
+      "word": "que grita",
+      "text": "Era un hombre que grita."
+    }
+  },
+  "clarificador": {
+    "definition": "Que ayuda a entender algo o a hacerlo claro.",
+    "synonyms": [
+      "que aclara"
+    ],
+    "example": {
+      "word": "clarificador",
+      "text": "Fue un comentario clarificador."
+    },
+    "exampleSynonym": {
+      "word": "que aclara",
+      "text": "Fue un comentario que aclara la duda."
+    }
+  },
+  "clarifico": {
+    "definition": "Que brilla con mucha luz. Es una palabra antigua.",
+    "synonyms": [
+      "resplandeciente"
+    ],
+    "example": {
+      "word": "clarífico",
+      "text": "Era un cielo clarífico."
+    },
+    "exampleSynonym": {
+      "word": "resplandeciente",
+      "text": "Era un cielo resplandeciente."
+    }
+  },
+  "claudicante": {
+    "definition": "Que cede ante una presión. También describe a quien cojea.",
+    "synonyms": [
+      "vacilante"
+    ],
+    "example": {
+      "word": "claudicante",
+      "text": "Se mostró claudicante."
+    },
+    "exampleSynonym": {
+      "word": "vacilante",
+      "text": "Se mostró vacilante."
+    }
+  },
+  "climatizador": {
+    "definition": "Que regula la temperatura de un lugar. También es el aparato que lo hace.",
+    "synonyms": [
+      "que regula la temperatura"
+    ],
+    "example": {
+      "word": "climatizador",
+      "text": "Era un aparato climatizador."
+    },
+    "exampleSynonym": {
+      "word": "que regula la temperatura",
+      "text": "Era un aparato que regula la temperatura."
+    }
+  },
+  "clueco": {
+    "definition": "Que está empollando huevos, como algunas aves.",
+    "synonyms": [
+      "que empolla"
+    ],
+    "example": {
+      "word": "clueca",
+      "text": "La gallina estaba clueca."
+    },
+    "exampleSynonym": {
+      "word": "que empolla",
+      "text": "Era una gallina que empolla."
+    }
+  },
+  "coactivo": {
+    "definition": "Que obliga a alguien mediante presión.",
+    "synonyms": [
+      "que obliga"
+    ],
+    "example": {
+      "word": "coactivo",
+      "text": "Era un método coactivo."
+    },
+    "exampleSynonym": {
+      "word": "que obliga",
+      "text": "Era un método que obliga a actuar."
+    }
+  },
+  "coartador": {
+    "definition": "Que limita la libertad de alguien.",
+    "synonyms": [
+      "restrictivo"
+    ],
+    "example": {
+      "word": "coartador",
+      "text": "Era un control coartador."
+    },
+    "exampleSynonym": {
+      "word": "restrictivo",
+      "text": "Era un control restrictivo."
+    }
+  },
+  "coaxial": {
+    "definition": "Que comparte el mismo eje con otro objeto.",
+    "synonyms": [
+      "de eje común"
+    ],
+    "example": {
+      "word": "coaxial",
+      "text": "Era un cable coaxial."
+    },
+    "exampleSynonym": {
+      "word": "de eje común",
+      "text": "Era un cable de eje común."
+    }
+  },
+  "cobijador": {
+    "definition": "Que protege o da abrigo.",
+    "synonyms": [
+      "protector"
+    ],
+    "example": {
+      "word": "cobijador",
+      "text": "Era un gesto cobijador."
+    },
+    "exampleSynonym": {
+      "word": "protector",
+      "text": "Era un gesto protector."
+    }
+  },
+  "cocador": {
+    "definition": "Que halaga con gestos para agradar. Es una palabra antigua e informal.",
+    "synonyms": [
+      "adulador"
+    ],
+    "example": {
+      "word": "cocador",
+      "text": "Era un hombre cocador."
+    },
+    "exampleSynonym": {
+      "word": "adulador",
+      "text": "Era un hombre adulador."
+    }
+  },
+  "coexistente": {
+    "definition": "Que existe al mismo tiempo que otra cosa.",
+    "synonyms": [
+      "que existe a la vez"
+    ],
+    "example": {
+      "word": "coexistente",
+      "text": "Era una tradición coexistente con otra."
+    },
+    "exampleSynonym": {
+      "word": "que existe a la vez",
+      "text": "Era una tradición que existe a la vez que otra."
+    }
+  },
+  "cognocer": {
+    "definition": "Conocer algo. Es una forma antigua de decir conocer.",
+    "synonyms": [
+      "conocer"
+    ],
+    "example": {
+      "word": "cognocer",
+      "text": "Quería cognocer la verdad."
+    },
+    "exampleSynonym": {
+      "word": "conocer",
+      "text": "Quería conocer la verdad."
+    }
+  },
+  "cohesivo": {
+    "definition": "Que ayuda a mantener unidas varias partes.",
+    "synonyms": [
+      "que une"
+    ],
+    "example": {
+      "word": "cohesivo",
+      "text": "Era un material cohesivo."
+    },
+    "exampleSynonym": {
+      "word": "que une",
+      "text": "Era un material que une las partes."
+    }
+  },
+  "coincidente": {
+    "definition": "Que concuerda con otra cosa. También ocurre al mismo tiempo.",
+    "synonyms": [
+      "igual"
+    ],
+    "example": {
+      "word": "coincidente",
+      "text": "Era una opinión coincidente con la mía."
+    },
+    "exampleSynonym": {
+      "word": "igual",
+      "text": "Era una opinión igual a la mía."
+    }
+  },
+  "colegislador": {
+    "definition": "Que hace leyes junto con otra institución.",
+    "synonyms": [
+      "que hace leyes con otra institución"
+    ],
+    "example": {
+      "word": "colegislador",
+      "text": "Era un órgano colegislador."
+    },
+    "exampleSynonym": {
+      "word": "que hace leyes con otra institución",
+      "text": "Era un órgano que hace leyes con otra institución."
+    }
+  },
+  "colonizador": {
+    "definition": "Que establece una colonia en un territorio. También nombra a quien lo hace.",
+    "synonyms": [
+      "que funda una colonia"
+    ],
+    "example": {
+      "word": "colonizador",
+      "text": "Era un grupo colonizador."
+    },
+    "exampleSynonym": {
+      "word": "que funda una colonia",
+      "text": "Era un grupo que funda una colonia."
+    }
+  },
+  "coloridor": {
+    "definition": "Que destaca por el uso de colores. Se usa poco en pintura.",
+    "synonyms": [
+      "que usa colores vivos"
+    ],
+    "example": {
+      "word": "coloridor",
+      "text": "Era un pintor coloridor."
+    },
+    "exampleSynonym": {
+      "word": "que usa colores vivos",
+      "text": "Era un pintor que usa colores vivos."
+    }
+  },
+  "comedido": {
+    "definition": "Que actúa con prudencia y moderación.",
+    "synonyms": [
+      "prudente"
+    ],
+    "example": {
+      "word": "comedido",
+      "text": "Fue un comentario comedido."
+    },
+    "exampleSynonym": {
+      "word": "prudente",
+      "text": "Fue un comentario prudente."
+    }
+  },
+  "comendaticio": {
+    "definition": "Que sirve para recomendar a alguien. Antes se decía de ciertas cartas.",
+    "synonyms": [
+      "de recomendación"
+    ],
+    "example": {
+      "word": "comendaticia",
+      "text": "Llevaba una carta comendaticia."
+    },
+    "exampleSynonym": {
+      "word": "de recomendación",
+      "text": "Llevaba una carta de recomendación."
+    }
+  },
+  "compendiador": {
+    "definition": "Que reúne las ideas principales de un tema. También nombra a quien lo hace.",
+    "synonyms": [
+      "que resume"
+    ],
+    "example": {
+      "word": "compendiador",
+      "text": "Era un autor compendiador."
+    },
+    "exampleSynonym": {
+      "word": "que resume",
+      "text": "Era un autor que resume las ideas principales."
+    }
+  },
+  "compendioso": {
+    "definition": "Que reúne muchas ideas en poco espacio.",
+    "synonyms": [
+      "conciso"
+    ],
+    "example": {
+      "word": "compendioso",
+      "text": "Era un texto compendioso."
+    },
+    "exampleSynonym": {
+      "word": "conciso",
+      "text": "Era un texto conciso."
+    }
+  },
+  "complacedor": {
+    "definition": "Que agrada a alguien.",
+    "synonyms": [
+      "agradable"
+    ],
+    "example": {
+      "word": "complacedor",
+      "text": "Fue un gesto complacedor."
+    },
+    "exampleSynonym": {
+      "word": "agradable",
+      "text": "Fue un gesto agradable."
+    }
+  },
+  "comprendedor": {
+    "definition": "Que entiende a otras personas y acepta sus sentimientos.",
+    "synonyms": [
+      "comprensivo"
+    ],
+    "example": {
+      "word": "comprendedor",
+      "text": "Era un amigo comprendedor."
+    },
+    "exampleSynonym": {
+      "word": "comprensivo",
+      "text": "Era un amigo comprensivo."
+    }
+  },
+  "comprobante": {
+    "definition": "Que confirma algo. También es un papel que sirve de prueba.",
+    "synonyms": [
+      "justificante"
+    ],
+    "example": {
+      "word": "comprobante",
+      "text": "Pidió un comprobante del pago."
+    },
+    "exampleSynonym": {
+      "word": "justificante",
+      "text": "Pidió un justificante del pago."
+    }
+  },
+  "comunicante": {
+    "definition": "Que transmite algo. También nombra a quien comunica un mensaje.",
+    "synonyms": [
+      "emisor"
+    ],
+    "example": {
+      "word": "comunicante",
+      "text": "Era el comunicante del mensaje."
+    },
+    "exampleSynonym": {
+      "word": "emisor",
+      "text": "Era el emisor del mensaje."
+    }
+  },
+  "concavidad": {
+    "definition": "Curva o parte hundida hacia dentro.",
+    "synonyms": [
+      "cavidad"
+    ],
+    "example": {
+      "word": "concavidad",
+      "text": "Observó la concavidad de la superficie."
+    },
+    "exampleSynonym": {
+      "word": "cavidad",
+      "text": "Observó la cavidad de la superficie."
+    }
+  },
+  "concentrico": {
+    "definition": "Que tiene el mismo centro que otra figura.",
+    "synonyms": [
+      "con el mismo centro"
+    ],
+    "example": {
+      "word": "concéntrico",
+      "text": "Era un círculo concéntrico."
+    },
+    "exampleSynonym": {
+      "word": "con el mismo centro",
+      "text": "Era un círculo con el mismo centro."
+    }
+  },
+  "conceptualizar": {
+    "definition": "Formar una idea general sobre algo.",
+    "synonyms": [
+      "formar una idea"
+    ],
+    "example": {
+      "word": "conceptualizar",
+      "text": "Intentó conceptualizar el problema."
+    },
+    "exampleSynonym": {
+      "word": "formar una idea",
+      "text": "Intentó formar una idea del problema."
+    }
+  },
+  "conceptuar": {
+    "definition": "Formarse una opinión sobre alguien o algo.",
+    "synonyms": [
+      "juzgar"
+    ],
+    "example": {
+      "word": "conceptuar",
+      "text": "Prefirió conceptuar al autor más tarde."
+    },
+    "exampleSynonym": {
+      "word": "juzgar",
+      "text": "Prefirió juzgar al autor más tarde."
+    }
+  },
+  "conceptuoso": {
+    "definition": "Que expresa muchas ideas ingeniosas en pocas palabras.",
+    "synonyms": [
+      "ingenioso"
+    ],
+    "example": {
+      "word": "conceptuoso",
+      "text": "Era un estilo conceptuoso."
+    },
+    "exampleSynonym": {
+      "word": "ingenioso",
+      "text": "Era un estilo ingenioso."
+    }
+  },
+  "conciliador": {
+    "definition": "Que ayuda a resolver un conflicto y llegar a un acuerdo.",
+    "synonyms": [
+      "mediador"
+    ],
+    "example": {
+      "word": "conciliador",
+      "text": "Era un conciliador entre vecinos."
+    },
+    "exampleSynonym": {
+      "word": "mediador",
+      "text": "Era un mediador entre vecinos."
+    }
+  },
+  "conculcador": {
+    "definition": "Que incumple una norma o no respeta un derecho.",
+    "synonyms": [
+      "infractor"
+    ],
+    "example": {
+      "word": "conculcador",
+      "text": "Era un conculcador de derechos."
+    },
+    "exampleSynonym": {
+      "word": "infractor",
+      "text": "Era un infractor de derechos."
+    }
+  },
+  "condenable": {
+    "definition": "Que merece una crítica o un castigo.",
+    "synonyms": [
+      "inaceptable"
+    ],
+    "example": {
+      "word": "condenable",
+      "text": "Fue una conducta condenable."
+    },
+    "exampleSynonym": {
+      "word": "inaceptable",
+      "text": "Fue una conducta inaceptable."
+    }
+  },
+  "condenador": {
+    "definition": "Que critica o desaprueba algo. También nombra a quien lo hace.",
+    "synonyms": [
+      "crítico"
+    ],
+    "example": {
+      "word": "condenador",
+      "text": "Era un crítico condenador."
+    },
+    "exampleSynonym": {
+      "word": "crítico",
+      "text": "Era un crítico que desaprueba esa conducta."
+    }
+  },
+  "condicionado": {
+    "definition": "Que depende de una condición o recibe la influencia de algo.",
+    "synonyms": [
+      "sujeto a una condición"
+    ],
+    "example": {
+      "word": "condicionado",
+      "text": "El permiso era condicionado."
+    },
+    "exampleSynonym": {
+      "word": "sujeto a una condición",
+      "text": "El permiso estaba sujeto a una condición."
+    }
+  },
+  "condigno": {
+    "definition": "Que alguien merece por lo que ha hecho.",
+    "synonyms": [
+      "merecido"
+    ],
+    "example": {
+      "word": "condigno",
+      "text": "Recibió un premio condigno."
+    },
+    "exampleSynonym": {
+      "word": "merecido",
+      "text": "Recibió un premio merecido."
+    }
+  },
+  "conducente": {
+    "definition": "Que ayuda a conseguir un resultado.",
+    "synonyms": [
+      "que ayuda a lograr"
+    ],
+    "example": {
+      "word": "conducente",
+      "text": "Fue una medida conducente al acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "que ayuda a lograr",
+      "text": "Fue una medida que ayuda a lograr el acuerdo."
+    }
+  },
+  "conducidor": {
+    "definition": "Que guía a otras personas. Es una palabra antigua.",
+    "synonyms": [
+      "conductor"
+    ],
+    "example": {
+      "word": "conducidor",
+      "text": "Era un conducidor del grupo."
+    },
+    "exampleSynonym": {
+      "word": "conductor",
+      "text": "Era un conductor del grupo."
+    }
+  },
+  "confeccionador": {
+    "definition": "Que prepara o fabrica algo. También nombra a quien lo hace.",
+    "synonyms": [
+      "fabricante"
+    ],
+    "example": {
+      "word": "confeccionador",
+      "text": "Era el confeccionador de las prendas."
+    },
+    "exampleSynonym": {
+      "word": "fabricante",
+      "text": "Era el fabricante de las prendas."
+    }
+  },
+  "confin": {
+    "definition": "Límite entre territorios. También describe lo que está junto a otro territorio.",
+    "synonyms": [
+      "límite"
+    ],
+    "example": {
+      "word": "confín",
+      "text": "Llegó al confín del reino."
+    },
+    "exampleSynonym": {
+      "word": "límite",
+      "text": "Llegó al límite del reino."
+    }
+  },
+  "confirmador": {
+    "definition": "Que confirma algo.",
+    "synonyms": [
+      "que confirma"
+    ],
+    "example": {
+      "word": "confirmador",
+      "text": "Era un mensaje confirmador."
+    },
+    "exampleSynonym": {
+      "word": "que confirma",
+      "text": "Era un mensaje que confirma la reserva."
+    }
+  },
+  "conflictivo": {
+    "definition": "Que causa conflictos o muestra que los hay.",
+    "synonyms": [
+      "problemático"
+    ],
+    "example": {
+      "word": "conflictivo",
+      "text": "Era un asunto conflictivo."
+    },
+    "exampleSynonym": {
+      "word": "problemático",
+      "text": "Era un asunto problemático."
+    }
+  },
+  "conflictual": {
+    "definition": "Que implica o presenta un conflicto.",
+    "synonyms": [
+      "conflictiva"
+    ],
+    "example": {
+      "word": "conflictual",
+      "text": "Era una situación conflictual."
+    },
+    "exampleSynonym": {
+      "word": "conflictiva",
+      "text": "Era una situación conflictiva."
+    }
+  },
+  "confortador": {
+    "definition": "Que da ánimo o consuelo.",
+    "synonyms": [
+      "reconfortante"
+    ],
+    "example": {
+      "word": "confortador",
+      "text": "Fue un mensaje confortador."
+    },
+    "exampleSynonym": {
+      "word": "reconfortante",
+      "text": "Fue un mensaje reconfortante."
+    }
+  },
+  "confutador": {
+    "definition": "Que responde con razones para mostrar un error.",
+    "synonyms": [
+      "refutador"
+    ],
+    "example": {
+      "word": "confutador",
+      "text": "Era un autor confutador."
+    },
+    "exampleSynonym": {
+      "word": "refutador",
+      "text": "Era un autor refutador."
+    }
+  },
+  "congenere": {
+    "definition": "Que es del mismo tipo u origen que otro.",
+    "synonyms": [
+      "del mismo tipo"
+    ],
+    "example": {
+      "word": "congénere",
+      "text": "Era una especie congénere."
+    },
+    "exampleSynonym": {
+      "word": "del mismo tipo",
+      "text": "Era una especie del mismo tipo que aquella."
+    }
+  },
+  "conglutinoso": {
+    "definition": "Que sirve para pegar unas cosas a otras.",
+    "synonyms": [
+      "adhesivo"
+    ],
+    "example": {
+      "word": "conglutinoso",
+      "text": "Era un material conglutinoso."
+    },
+    "exampleSynonym": {
+      "word": "adhesivo",
+      "text": "Era un material adhesivo."
+    }
+  },
+  "congojoso": {
+    "definition": "Que causa angustia o tristeza. También describe a quien la siente.",
+    "synonyms": [
+      "angustioso"
+    ],
+    "example": {
+      "word": "congojoso",
+      "text": "Fue un momento congojoso."
+    },
+    "exampleSynonym": {
+      "word": "angustioso",
+      "text": "Fue un momento angustioso."
+    }
+  },
+  "congraciador": {
+    "definition": "Que intenta ganarse la simpatía de alguien.",
+    "synonyms": [
+      "que intenta agradar"
+    ],
+    "example": {
+      "word": "congraciador",
+      "text": "Era un vecino congraciador."
+    },
+    "exampleSynonym": {
+      "word": "que intenta agradar",
+      "text": "Era un vecino que intenta agradar."
+    }
+  },
+  "conjeturador": {
+    "definition": "Que hace suposiciones a partir de indicios.",
+    "synonyms": [
+      "que hace suposiciones"
+    ],
+    "example": {
+      "word": "conjeturador",
+      "text": "Era un autor conjeturador."
+    },
+    "exampleSynonym": {
+      "word": "que hace suposiciones",
+      "text": "Era un autor que hace suposiciones."
+    }
+  },
+  "conjeturar": {
+    "definition": "Formar una idea probable a partir de indicios.",
+    "synonyms": [
+      "suponer"
+    ],
+    "example": {
+      "word": "conjeturar",
+      "text": "Podemos conjeturar qué ocurrió."
+    },
+    "exampleSynonym": {
+      "word": "suponer",
+      "text": "Podemos suponer qué ocurrió."
+    }
+  },
+  "conllevador": {
+    "definition": "Que implica o trae consigo otra cosa.",
+    "synonyms": [
+      "que implica"
+    ],
+    "example": {
+      "word": "conllevador",
+      "text": "Era un cambio conllevador de gastos."
+    },
+    "exampleSynonym": {
+      "word": "que implica",
+      "text": "Era un cambio que implica gastos."
+    }
+  },
+  "conmiserativo": {
+    "definition": "Que siente o muestra compasión por alguien.",
+    "synonyms": [
+      "compasivo"
+    ],
+    "example": {
+      "word": "conmiserativo",
+      "text": "Tuvo un tono conmiserativo."
+    },
+    "exampleSynonym": {
+      "word": "compasivo",
+      "text": "Tuvo un tono compasivo."
+    }
+  },
+  "consabido": {
+    "definition": "Que ya conocen las personas que hablan.",
+    "synonyms": [
+      "conocido"
+    ],
+    "example": {
+      "word": "consabido",
+      "text": "Fue el consabido retraso."
+    },
+    "exampleSynonym": {
+      "word": "conocido",
+      "text": "Fue el conocido retraso."
+    }
+  },
+  "conservativo": {
+    "definition": "Que ayuda a mantener algo como está.",
+    "synonyms": [
+      "conservador"
+    ],
+    "example": {
+      "word": "conservativo",
+      "text": "Era un método conservativo."
+    },
+    "exampleSynonym": {
+      "word": "conservador",
+      "text": "Era un método conservador."
+    }
+  },
+  "considerador": {
+    "definition": "Que piensa con cuidado sobre algo.",
+    "synonyms": [
+      "reflexivo"
+    ],
+    "example": {
+      "word": "considerador",
+      "text": "Era un hombre considerador."
+    },
+    "exampleSynonym": {
+      "word": "reflexivo",
+      "text": "Era un hombre reflexivo."
+    }
+  },
+  "conspicuo": {
+    "definition": "Que destaca por su fama o importancia. También, fácil de ver.",
+    "synonyms": [
+      "destacado"
+    ],
+    "example": {
+      "word": "conspicuo",
+      "text": "Era un autor conspicuo."
+    },
+    "exampleSynonym": {
+      "word": "destacado",
+      "text": "Era un autor destacado."
+    }
+  },
+  "constituir": {
+    "definition": "Formar un conjunto o crear algo. También, establecer algo.",
+    "synonyms": [
+      "formar"
+    ],
+    "example": {
+      "word": "constituir",
+      "text": "Varias piezas pueden constituir un conjunto."
+    },
+    "exampleSynonym": {
+      "word": "formar",
+      "text": "Varias piezas pueden formar un conjunto."
+    }
+  },
+  "constitutivo": {
+    "definition": "Que forma parte esencial de algo.",
+    "synonyms": [
+      "esencial"
+    ],
+    "example": {
+      "word": "constitutivo",
+      "text": "Era un elemento constitutivo."
+    },
+    "exampleSynonym": {
+      "word": "esencial",
+      "text": "Era un elemento esencial."
+    }
+  },
+  "constrictivo": {
+    "definition": "Que aprieta o limita algo. En sonidos, estrecha el paso del aire.",
+    "synonyms": [
+      "limitador"
+    ],
+    "example": {
+      "word": "constrictivo",
+      "text": "Era un efecto constrictivo."
+    },
+    "exampleSynonym": {
+      "word": "limitador",
+      "text": "Era un efecto limitador."
+    }
+  },
+  "constrinir": {
+    "definition": "Obligar, limitar o apretar. Es una forma antigua de decir constreñir.",
+    "synonyms": [
+      "constreñir"
+    ],
+    "example": {
+      "word": "constriñir",
+      "text": "No quiero constriñir su decisión."
+    },
+    "exampleSynonym": {
+      "word": "constreñir",
+      "text": "No quiero constreñir su decisión."
+    }
+  },
+  "consustancial": {
+    "definition": "Que forma parte inseparable de algo. En la fe católica, comparte la misma naturaleza.",
+    "synonyms": [
+      "inherente"
+    ],
+    "example": {
+      "word": "consustancial",
+      "text": "Era un rasgo consustancial a su obra."
+    },
+    "exampleSynonym": {
+      "word": "inherente",
+      "text": "Era un rasgo inherente a su obra."
+    }
+  },
+  "contaminador": {
+    "definition": "Que contamina algo.",
+    "synonyms": [
+      "contaminante"
+    ],
+    "example": {
+      "word": "contaminador",
+      "text": "Era un producto contaminador."
+    },
+    "exampleSynonym": {
+      "word": "contaminante",
+      "text": "Era un producto contaminante."
+    }
+  },
+  "contentadizo": {
+    "definition": "Que acepta fácilmente lo que le ofrecen. Con «mal» significa difícil de contentar.",
+    "synonyms": [
+      "que acepta fácilmente"
+    ],
+    "example": {
+      "word": "contentadizo",
+      "text": "Era un niño contentadizo."
+    },
+    "exampleSynonym": {
+      "word": "que acepta fácilmente",
+      "text": "Era un niño que acepta fácilmente lo que le ofrecen."
+    }
+  },
+  "contextura": {
+    "definition": "Forma en que se unen las partes de algo. También, forma del cuerpo.",
+    "synonyms": [
+      "estructura"
+    ],
+    "example": {
+      "word": "contextura",
+      "text": "Observó la contextura del tejido."
+    },
+    "exampleSynonym": {
+      "word": "estructura",
+      "text": "Observó la estructura del tejido."
+    }
+  },
+  "contracultural": {
+    "definition": "Que rechaza ideas y costumbres dominantes en una sociedad.",
+    "synonyms": [
+      "alternativo"
+    ],
+    "example": {
+      "word": "contracultural",
+      "text": "Era un movimiento contracultural."
+    },
+    "exampleSynonym": {
+      "word": "alternativo",
+      "text": "Era un movimiento alternativo."
+    }
+  },
+  "contradictor": {
+    "definition": "Que contradice a otra persona. También nombra a quien lo hace.",
+    "synonyms": [
+      "oponente"
+    ],
+    "example": {
+      "word": "contradictor",
+      "text": "Era su contradictor en el debate."
+    },
+    "exampleSynonym": {
+      "word": "oponente",
+      "text": "Era su oponente en el debate."
+    }
+  },
+  "contrito": {
+    "definition": "Que siente arrepentimiento sincero por algo malo que hizo.",
+    "synonyms": [
+      "arrepentido"
+    ],
+    "example": {
+      "word": "contrito",
+      "text": "Se mostró contrito."
+    },
+    "exampleSynonym": {
+      "word": "arrepentido",
+      "text": "Se mostró arrepentido."
+    }
+  },
+  "contumelioso": {
+    "definition": "Que ofende o insulta.",
+    "synonyms": [
+      "ofensivo"
+    ],
+    "example": {
+      "word": "contumelioso",
+      "text": "Fue un comentario contumelioso."
+    },
+    "exampleSynonym": {
+      "word": "ofensivo",
+      "text": "Fue un comentario ofensivo."
+    }
+  },
+  "conventual": {
+    "definition": "Que pertenece a un convento o a quienes viven allí.",
+    "synonyms": [
+      "monástica"
+    ],
+    "example": {
+      "word": "conventual",
+      "text": "Era una vida conventual."
+    },
+    "exampleSynonym": {
+      "word": "monástica",
+      "text": "Era una vida monástica."
+    }
+  },
+  "conversable": {
+    "definition": "Que es amable y tiene gusto por conversar.",
+    "synonyms": [
+      "sociable"
+    ],
+    "example": {
+      "word": "conversable",
+      "text": "Era un vecino conversable."
+    },
+    "exampleSynonym": {
+      "word": "sociable",
+      "text": "Era un vecino sociable."
+    }
+  },
+  "copioso": {
+    "definition": "Que hay en gran cantidad.",
+    "synonyms": [
+      "abundante"
+    ],
+    "example": {
+      "word": "copiosa",
+      "text": "Fue una cosecha copiosa."
+    },
+    "exampleSynonym": {
+      "word": "abundante",
+      "text": "Fue una cosecha abundante."
+    }
+  },
+  "coriaceo": {
+    "definition": "Que parece cuero por su dureza y flexibilidad.",
+    "synonyms": [
+      "parecido al cuero"
+    ],
+    "example": {
+      "word": "coriáceo",
+      "text": "Era un material coriáceo."
+    },
+    "exampleSynonym": {
+      "word": "parecido al cuero",
+      "text": "Era un material parecido al cuero."
+    }
+  },
+  "corusco": {
+    "definition": "Que brilla con destellos. Se usa sobre todo en poesía.",
+    "synonyms": [
+      "brillante"
+    ],
+    "example": {
+      "word": "corusco",
+      "text": "Era un cielo corusco."
+    },
+    "exampleSynonym": {
+      "word": "brillante",
+      "text": "Era un cielo brillante."
+    }
+  },
+  "coyuntural": {
+    "definition": "Que depende de las circunstancias de un momento.",
+    "synonyms": [
+      "circunstancial"
+    ],
+    "example": {
+      "word": "coyuntural",
+      "text": "Fue un cambio coyuntural."
+    },
+    "exampleSynonym": {
+      "word": "circunstancial",
+      "text": "Fue un cambio circunstancial."
+    }
+  },
+  "cronologico": {
+    "definition": "Que sigue el orden en que ocurrieron las cosas.",
+    "synonyms": [
+      "ordenado por fechas"
+    ],
+    "example": {
+      "word": "cronológico",
+      "text": "Era un relato cronológico."
+    },
+    "exampleSynonym": {
+      "word": "ordenado por fechas",
+      "text": "Era un relato ordenado por fechas."
+    }
+  },
+  "cuantioso": {
+    "definition": "Que hay en gran cantidad.",
+    "synonyms": [
+      "abundante"
+    ],
+    "example": {
+      "word": "cuantiosa",
+      "text": "Fue una ayuda cuantiosa."
+    },
+    "exampleSynonym": {
+      "word": "abundante",
+      "text": "Fue una ayuda abundante."
+    }
+  },
+  "detersivo": {
+    "definition": "Que sirve para limpiar.",
+    "synonyms": [
+      "limpiador"
+    ],
+    "example": {
+      "word": "detersivo",
+      "text": "Era un producto detersivo."
+    },
+    "exampleSynonym": {
+      "word": "limpiador",
+      "text": "Era un producto limpiador."
+    }
+  },
+  "deliberativo": {
+    "definition": "Que sirve para hablar y decidir sobre un asunto.",
+    "synonyms": [
+      "que delibera"
+    ],
+    "example": {
+      "word": "deliberativo",
+      "text": "Era un órgano deliberativo."
+    },
+    "exampleSynonym": {
+      "word": "que delibera",
+      "text": "Era un órgano que delibera."
+    }
+  },
+  "disuasivo": {
+    "definition": "Que hace que alguien cambie de decisión.",
+    "synonyms": [
+      "que disuade"
+    ],
+    "example": {
+      "word": "disuasivo",
+      "text": "Fue un mensaje disuasivo."
+    },
+    "exampleSynonym": {
+      "word": "que disuade",
+      "text": "Fue un mensaje que disuade de hacerlo."
+    }
+  },
+  "demostrador": {
+    "definition": "Que muestra cómo funciona algo.",
+    "synonyms": [
+      "que muestra"
+    ],
+    "example": {
+      "word": "demostrador",
+      "text": "Era un modelo demostrador."
+    },
+    "exampleSynonym": {
+      "word": "que muestra",
+      "text": "Era un modelo que muestra su funcionamiento."
+    }
+  },
+  "dependiente": {
+    "definition": "Que necesita de otra persona o cosa.",
+    "synonyms": [
+      "que depende"
+    ],
+    "example": {
+      "word": "dependiente",
+      "text": "Era una empresa dependiente del grupo."
+    },
+    "exampleSynonym": {
+      "word": "que depende",
+      "text": "Era una empresa que depende del grupo."
+    }
+  },
+  "empobrecedor": {
+    "definition": "Que hace que algo tenga menos riqueza o calidad.",
+    "synonyms": [
+      "que empobrece"
+    ],
+    "example": {
+      "word": "empobrecedor",
+      "text": "Fue un cambio empobrecedor."
+    },
+    "exampleSynonym": {
+      "word": "que empobrece",
+      "text": "Fue un cambio que empobrece la calidad del texto."
+    }
+  },
+  "gesticulante": {
+    "definition": "Que hace gestos al hablar o expresarse.",
+    "synonyms": [
+      "que gesticula"
+    ],
+    "example": {
+      "word": "gesticulante",
+      "text": "Era un orador gesticulante."
+    },
+    "exampleSynonym": {
+      "word": "que gesticula",
+      "text": "Era un orador que gesticula."
+    }
+  },
+  "deslumbrador": {
+    "definition": "Que deslumbra por su luz o belleza.",
+    "synonyms": [
+      "deslumbrante"
+    ],
+    "example": {
+      "word": "deslumbrador",
+      "text": "Era una luz deslumbradora."
+    },
+    "exampleSynonym": {
+      "word": "deslumbrante",
+      "text": "Era una luz deslumbrante."
+    }
+  }
+}
