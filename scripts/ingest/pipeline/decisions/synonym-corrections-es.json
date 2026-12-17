@@ -54866,9 +54866,7 @@
   },
   {
     "entry": "homicidio",
-    "remove": [
-      "killing of one person by another (en inglés)"
-    ],
+    "remove": [],
     "set": {
       "definition": "Muerte de una persona causada por otra.",
       "synonyms": [

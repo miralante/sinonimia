@@ -1,0 +1,1402 @@
+{
+  "exhumar": {
+    "definition": "Sacar un cuerpo o restos humanos de su sepultura.",
+    "synonyms": [
+      "desenterrar"
+    ],
+    "example": {
+      "word": "exhumar",
+      "text": "Autorizaron exhumar los restos."
+    },
+    "exampleSynonym": {
+      "word": "desenterrar",
+      "text": "Autorizaron desenterrar los restos."
+    }
+  },
+  "feminicidio": {
+    "definition": "Asesinato de una mujer por razones de género.",
+    "synonyms": [
+      "asesinato por razones de género"
+    ],
+    "example": {
+      "word": "feminicidio",
+      "text": "Investigaron el feminicidio."
+    },
+    "exampleSynonym": {
+      "word": "asesinato por razones de género",
+      "text": "Investigaron el asesinato por razones de género."
+    }
+  },
+  "fideicomiso": {
+    "definition": "Acuerdo para que alguien administre bienes en beneficio de otra persona.",
+    "synonyms": [
+      "acuerdo para administrar bienes"
+    ],
+    "example": {
+      "word": "fideicomiso",
+      "text": "Firmaron un fideicomiso."
+    },
+    "exampleSynonym": {
+      "word": "acuerdo para administrar bienes",
+      "text": "Firmaron un acuerdo para administrar bienes."
+    }
+  },
+  "fibromialgia": {
+    "definition": "Afección crónica que causa dolor generalizado. Puede acompañarse de cansancio.",
+    "synonyms": [
+      "afección de dolor crónico generalizado"
+    ],
+    "example": {
+      "word": "fibromialgia",
+      "text": "Le diagnosticaron fibromialgia."
+    },
+    "exampleSynonym": {
+      "word": "afección de dolor crónico generalizado",
+      "text": "Le diagnosticaron una afección de dolor crónico generalizado."
+    }
+  },
+  "finiquitar": {
+    "definition": "Pagar lo pendiente y dar por terminada una cuenta u obligación.",
+    "synonyms": [
+      "saldar"
+    ],
+    "example": {
+      "word": "finiquitar",
+      "text": "Decidió finiquitar la cuenta."
+    },
+    "exampleSynonym": {
+      "word": "saldar",
+      "text": "Decidió saldar la cuenta."
+    }
+  },
+  "fiscalia": {
+    "definition": "Institución pública que puede presentar acusaciones ante los tribunales.",
+    "synonyms": [
+      "ministerio público"
+    ],
+    "example": {
+      "word": "fiscalía",
+      "text": "Consultó a la fiscalía."
+    },
+    "exampleSynonym": {
+      "word": "ministerio público",
+      "text": "Consultó al ministerio público."
+    }
+  },
+  "fisioterapia": {
+    "definition": "Atención que ayuda a recuperar el movimiento. También ayuda a mantener la función física.",
+    "synonyms": [
+      "terapia física"
+    ],
+    "example": {
+      "word": "fisioterapia",
+      "text": "Recibió fisioterapia."
+    },
+    "exampleSynonym": {
+      "word": "terapia física",
+      "text": "Recibió terapia física."
+    }
+  },
+  "flebitis": {
+    "definition": "Inflamación de una vena.",
+    "synonyms": [
+      "inflamación venosa"
+    ],
+    "example": {
+      "word": "flebitis",
+      "text": "Detectaron flebitis."
+    },
+    "exampleSynonym": {
+      "word": "inflamación venosa",
+      "text": "Detectaron una inflamación venosa."
+    }
+  },
+  "flemon": {
+    "definition": "Inflamación de tejidos por una infección. A menudo afecta a la zona dental.",
+    "synonyms": [
+      "inflamación infecciosa"
+    ],
+    "example": {
+      "word": "flemón",
+      "text": "Le diagnosticaron un flemón."
+    },
+    "exampleSynonym": {
+      "word": "inflamación infecciosa",
+      "text": "Le diagnosticaron una inflamación infecciosa."
+    }
+  },
+  "forense": {
+    "definition": "Relacionado con el examen de pruebas para un caso judicial. También nombra al especialista.",
+    "synonyms": [
+      "especialista en pruebas judiciales"
+    ],
+    "example": {
+      "word": "forense",
+      "text": "El forense revisó las pruebas."
+    },
+    "exampleSynonym": {
+      "word": "especialista en pruebas judiciales",
+      "text": "El especialista en pruebas judiciales revisó las pruebas."
+    }
+  },
+  "formalizar": {
+    "definition": "Hacer oficial un acuerdo o trámite.",
+    "synonyms": [
+      "hacer oficial"
+    ],
+    "example": {
+      "word": "formalizar",
+      "text": "Decidieron formalizar el acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "hacer oficial",
+      "text": "Decidieron hacer oficial el acuerdo."
+    }
+  },
+  "frotis": {
+    "definition": "Muestra extendida en una capa fina para examinarla.",
+    "synonyms": [
+      "muestra extendida"
+    ],
+    "example": {
+      "word": "frotis",
+      "text": "Examinaron el frotis."
+    },
+    "exampleSynonym": {
+      "word": "muestra extendida",
+      "text": "Examinaron la muestra extendida."
+    }
+  },
+  "funeraria": {
+    "definition": "Empresa que organiza servicios y trámites funerarios.",
+    "synonyms": [
+      "agencia funeraria"
+    ],
+    "example": {
+      "word": "funeraria",
+      "text": "Llamaron a la funeraria."
+    },
+    "exampleSynonym": {
+      "word": "agencia funeraria",
+      "text": "Llamaron a la agencia funeraria."
+    }
+  },
+  "fumigar": {
+    "definition": "Aplicar un tratamiento contra plagas o para desinfectar.",
+    "synonyms": [
+      "tratar contra plagas"
+    ],
+    "example": {
+      "word": "fumigar",
+      "text": "Van a fumigar el almacén."
+    },
+    "exampleSynonym": {
+      "word": "tratar contra plagas",
+      "text": "Van a tratar contra plagas el almacén."
+    }
+  },
+  "gabinete": {
+    "definition": "Despacho de un profesional. También puede nombrar al grupo de ministros de un gobierno.",
+    "synonyms": [
+      "despacho"
+    ],
+    "example": {
+      "word": "gabinete",
+      "text": "Visitó el gabinete del profesional."
+    },
+    "exampleSynonym": {
+      "word": "despacho",
+      "text": "Visitó el despacho del profesional."
+    }
+  },
+  "gangrena": {
+    "definition": "Muerte de tejido del cuerpo por falta de sangre o infección grave.",
+    "synonyms": [
+      "muerte de tejido corporal"
+    ],
+    "example": {
+      "word": "gangrena",
+      "text": "Detectaron gangrena."
+    },
+    "exampleSynonym": {
+      "word": "muerte de tejido corporal",
+      "text": "Detectaron muerte de tejido corporal."
+    }
+  },
+  "genocidio": {
+    "definition": "Delito cometido con intención de destruir total o parcialmente un grupo protegido. Puede ser nacional, étnico, racial o religioso.",
+    "synonyms": [
+      "destrucción intencional de un grupo protegido"
+    ],
+    "example": {
+      "word": "genocidio",
+      "text": "Investigaron el genocidio."
+    },
+    "exampleSynonym": {
+      "word": "destrucción intencional de un grupo protegido",
+      "text": "Investigaron la destrucción intencional de un grupo protegido."
+    }
+  },
+  "hernia": {
+    "definition": "Salida de parte de un órgano por una zona débil del cuerpo.",
+    "synonyms": [
+      "salida de un órgano por una zona débil"
+    ],
+    "example": {
+      "word": "hernia",
+      "text": "Le diagnosticaron una hernia."
+    },
+    "exampleSynonym": {
+      "word": "salida de un órgano por una zona débil",
+      "text": "Le diagnosticaron una salida de un órgano por una zona débil."
+    }
+  },
+  "herpes": {
+    "definition": "Infección viral que puede causar ampollas en la boca o genitales.",
+    "synonyms": [
+      "infección por herpesvirus"
+    ],
+    "example": {
+      "word": "herpes",
+      "text": "Consultó por el herpes."
+    },
+    "exampleSynonym": {
+      "word": "infección por herpesvirus",
+      "text": "Consultó por la infección por herpesvirus."
+    }
+  },
+  "homicidio": {
+    "definition": "Muerte de una persona causada por otra.",
+    "synonyms": [
+      "muerte causada por otra persona"
+    ],
+    "example": {
+      "word": "homicidio",
+      "text": "Investigaron el homicidio."
+    },
+    "exampleSynonym": {
+      "word": "muerte causada por otra persona",
+      "text": "Investigaron la muerte causada por otra persona."
+    }
+  },
+  "imputar": {
+    "definition": "Atribuir a alguien la responsabilidad de un hecho.",
+    "synonyms": [
+      "achacar"
+    ],
+    "example": {
+      "word": "imputar",
+      "text": "Intentaron imputar el error al empleado."
+    },
+    "exampleSynonym": {
+      "word": "achacar",
+      "text": "Intentaron achacar el error al empleado."
+    }
+  },
+  "incubadora": {
+    "definition": "Aparato que mantiene a un bebé prematuro en condiciones adecuadas.",
+    "synonyms": [
+      "cámara neonatal"
+    ],
+    "example": {
+      "word": "incubadora",
+      "text": "El bebé estuvo en la incubadora."
+    },
+    "exampleSynonym": {
+      "word": "cámara neonatal",
+      "text": "El bebé estuvo en la cámara neonatal."
+    }
+  },
+  "indemnizar": {
+    "definition": "Compensar a alguien por un daño o una pérdida.",
+    "synonyms": [
+      "compensar"
+    ],
+    "example": {
+      "word": "indemnizar",
+      "text": "Decidieron indemnizar al vecino."
+    },
+    "exampleSynonym": {
+      "word": "compensar",
+      "text": "Decidieron compensar al vecino."
+    }
+  },
+  "inhabilitar": {
+    "definition": "Prohibir a alguien ejercer un cargo o una profesión.",
+    "synonyms": [
+      "descalificar"
+    ],
+    "example": {
+      "word": "inhabilitar",
+      "text": "Decidieron inhabilitar al funcionario."
+    },
+    "exampleSynonym": {
+      "word": "descalificar",
+      "text": "Decidieron descalificar al funcionario."
+    }
+  },
+  "inmobiliaria": {
+    "definition": "Empresa que ayuda a comprar, vender o alquilar inmuebles.",
+    "synonyms": [
+      "agencia inmobiliaria"
+    ],
+    "example": {
+      "word": "inmobiliaria",
+      "text": "Llamó a la inmobiliaria."
+    },
+    "exampleSynonym": {
+      "word": "agencia inmobiliaria",
+      "text": "Llamó a la agencia inmobiliaria."
+    }
+  },
+  "intoxicacion": {
+    "definition": "Daño al cuerpo causado por una sustancia en cantidad perjudicial.",
+    "synonyms": [
+      "daño por una sustancia tóxica"
+    ],
+    "example": {
+      "word": "intoxicación",
+      "text": "Consultó por una intoxicación."
+    },
+    "exampleSynonym": {
+      "word": "daño por una sustancia tóxica",
+      "text": "Consultó por el daño por una sustancia tóxica."
+    }
+  },
+  "intubar": {
+    "definition": "Introducir un tubo en un conducto del cuerpo. Puede ayudar a respirar.",
+    "synonyms": [
+      "colocar un tubo respiratorio"
+    ],
+    "example": {
+      "word": "intubar",
+      "text": "Necesitaron intubar al paciente."
+    },
+    "exampleSynonym": {
+      "word": "colocar un tubo respiratorio",
+      "text": "Necesitaron colocar un tubo respiratorio al paciente."
+    }
+  },
+  "inseminacion": {
+    "definition": "Introducción de espermatozoides para facilitar la fecundación.",
+    "synonyms": [
+      "procedimiento de inseminar"
+    ],
+    "example": {
+      "word": "inseminación",
+      "text": "Consultó sobre la inseminación."
+    },
+    "exampleSynonym": {
+      "word": "procedimiento de inseminar",
+      "text": "Consultó sobre el procedimiento de inseminar."
+    }
+  },
+  "isquemia": {
+    "definition": "Llegada insuficiente de sangre a un órgano o tejido.",
+    "synonyms": [
+      "falta de riego sanguíneo"
+    ],
+    "example": {
+      "word": "isquemia",
+      "text": "Detectaron isquemia en el tejido."
+    },
+    "exampleSynonym": {
+      "word": "falta de riego sanguíneo",
+      "text": "Detectaron falta de riego sanguíneo en el tejido."
+    }
+  },
+  "islamofobia": {
+    "definition": "Prejuicio u hostilidad contra el islam o las personas musulmanas.",
+    "synonyms": [
+      "prejuicio antimusulmán"
+    ],
+    "example": {
+      "word": "islamofobia",
+      "text": "Denunció la islamofobia."
+    },
+    "exampleSynonym": {
+      "word": "prejuicio antimusulmán",
+      "text": "Denunció el prejuicio antimusulmán."
+    }
+  },
+  "judicializar": {
+    "definition": "Llevar un asunto ante los tribunales.",
+    "synonyms": [
+      "llevar a los tribunales"
+    ],
+    "example": {
+      "word": "judicializar",
+      "text": "Decidieron judicializar el asunto."
+    },
+    "exampleSynonym": {
+      "word": "llevar a los tribunales",
+      "text": "Decidieron llevar a los tribunales el asunto."
+    }
+  },
+  "jurisdiccion": {
+    "definition": "Autoridad para decidir sobre ciertos asuntos o en un territorio.",
+    "synonyms": [
+      "competencia"
+    ],
+    "example": {
+      "word": "jurisdicción",
+      "text": "Dudó de la jurisdicción del tribunal."
+    },
+    "exampleSynonym": {
+      "word": "competencia",
+      "text": "Dudó de la competencia del tribunal."
+    }
+  },
+  "laringitis": {
+    "definition": "Inflamación de la laringe que puede causar ronquera.",
+    "synonyms": [
+      "inflamación laríngea"
+    ],
+    "example": {
+      "word": "laringitis",
+      "text": "Le diagnosticaron laringitis."
+    },
+    "exampleSynonym": {
+      "word": "inflamación laríngea",
+      "text": "Le diagnosticaron una inflamación laríngea."
+    }
+  },
+  "laudo": {
+    "definition": "Decisión de un árbitro para resolver una disputa.",
+    "synonyms": [
+      "decisión arbitral"
+    ],
+    "example": {
+      "word": "laudo",
+      "text": "Leyó el laudo."
+    },
+    "exampleSynonym": {
+      "word": "decisión arbitral",
+      "text": "Leyó la decisión arbitral."
+    }
+  },
+  "laxante": {
+    "definition": "Sustancia que facilita evacuar el intestino.",
+    "synonyms": [
+      "medicamento para evacuar"
+    ],
+    "example": {
+      "word": "laxante",
+      "text": "Consultó sobre el laxante."
+    },
+    "exampleSynonym": {
+      "word": "medicamento para evacuar",
+      "text": "Consultó sobre el medicamento para evacuar."
+    }
+  },
+  "labio-leporino": {
+    "definition": "Abertura del labio superior presente desde el nacimiento. Hoy se prefiere decir fisura del labio.",
+    "synonyms": [
+      "fisura del labio"
+    ],
+    "example": {
+      "word": "fisura labial",
+      "text": "La fisura labial está presente desde el nacimiento."
+    },
+    "exampleSynonym": {
+      "word": "fisura del labio",
+      "text": "Nació con una fisura del labio."
+    }
+  },
+  "lepra": {
+    "definition": "Enfermedad infecciosa que afecta la piel y algunos nervios.",
+    "synonyms": [
+      "enfermedad de Hansen"
+    ],
+    "example": {
+      "word": "lepra",
+      "text": "Le diagnosticaron lepra."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad de Hansen",
+      "text": "Le diagnosticaron la enfermedad de Hansen."
+    }
+  },
+  "licitacion": {
+    "definition": "Proceso para elegir una oferta entre varias propuestas.",
+    "synonyms": [
+      "concurso de ofertas"
+    ],
+    "example": {
+      "word": "licitación",
+      "text": "Abrieron la licitación."
+    },
+    "exampleSynonym": {
+      "word": "concurso de ofertas",
+      "text": "Abrieron el concurso de ofertas."
+    }
+  },
+  "liquidez": {
+    "definition": "Facilidad para convertir un bien en dinero. También puede indicar dinero disponible.",
+    "synonyms": [
+      "disponibilidad de efectivo"
+    ],
+    "example": {
+      "word": "liquidez",
+      "text": "La empresa necesita liquidez."
+    },
+    "exampleSynonym": {
+      "word": "disponibilidad de efectivo",
+      "text": "La empresa necesita disponibilidad de efectivo."
+    }
+  },
+  "logopedia": {
+    "definition": "Disciplina que trata dificultades del habla y del lenguaje.",
+    "synonyms": [
+      "terapia del lenguaje"
+    ],
+    "example": {
+      "word": "logopedia",
+      "text": "Estudia logopedia."
+    },
+    "exampleSynonym": {
+      "word": "terapia del lenguaje",
+      "text": "Estudia terapia del lenguaje."
+    }
+  },
+  "lupus": {
+    "definition": "Enfermedad en que las defensas pueden dañar tejidos sanos.",
+    "synonyms": [
+      "enfermedad autoinmunitaria"
+    ],
+    "example": {
+      "word": "lupus",
+      "text": "Le diagnosticaron lupus."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad autoinmunitaria",
+      "text": "Le diagnosticaron una enfermedad autoinmunitaria."
+    }
+  },
+  "magistratura": {
+    "definition": "Cargo o carrera de quienes ejercen como jueces.",
+    "synonyms": [
+      "carrera judicial"
+    ],
+    "example": {
+      "word": "magistratura",
+      "text": "Estudió para la magistratura."
+    },
+    "exampleSynonym": {
+      "word": "carrera judicial",
+      "text": "Estudió para la carrera judicial."
+    }
+  },
+  "malversacion": {
+    "definition": "Uso indebido de dinero o bienes confiados a alguien.",
+    "synonyms": [
+      "desvío de fondos"
+    ],
+    "example": {
+      "word": "malversación",
+      "text": "Investigaron la malversación de fondos."
+    },
+    "exampleSynonym": {
+      "word": "desvío de fondos",
+      "text": "Investigaron el desvío de fondos."
+    }
+  },
+  "mamografia": {
+    "definition": "Radiografía de la mama para detectar o estudiar problemas.",
+    "synonyms": [
+      "radiografía mamaria"
+    ],
+    "example": {
+      "word": "mamografía",
+      "text": "Le hicieron una mamografía."
+    },
+    "exampleSynonym": {
+      "word": "radiografía mamaria",
+      "text": "Le hicieron una radiografía mamaria."
+    }
+  },
+  "manicomio": {
+    "definition": "Antiguo nombre de un hospital de salud mental. Hoy se suele evitar por su sentido despectivo.",
+    "synonyms": [
+      "hospital de salud mental"
+    ],
+    "example": {
+      "word": "hospital psiquiátrico",
+      "text": "El libro menciona un hospital psiquiátrico."
+    },
+    "exampleSynonym": {
+      "word": "hospital de salud mental",
+      "text": "El libro menciona un hospital de salud mental."
+    }
+  },
+  "mastectomia": {
+    "definition": "Operación que retira toda o parte de una mama.",
+    "synonyms": [
+      "extirpación de la mama"
+    ],
+    "example": {
+      "word": "mastectomía",
+      "text": "Necesitó una mastectomía."
+    },
+    "exampleSynonym": {
+      "word": "extirpación de la mama",
+      "text": "Necesitó la extirpación de la mama."
+    }
+  },
+  "matasellos": {
+    "definition": "Marca postal que anula un sello o indica la fecha.",
+    "synonyms": [
+      "marca postal"
+    ],
+    "example": {
+      "word": "matasellos",
+      "text": "Leyó la fecha del matasellos."
+    },
+    "exampleSynonym": {
+      "word": "marca postal",
+      "text": "Leyó la fecha de la marca postal."
+    }
+  },
+  "medicacion": {
+    "definition": "Uso de medicamentos para tratar una afección.",
+    "synonyms": [
+      "terapia con medicamentos"
+    ],
+    "example": {
+      "word": "medicación",
+      "text": "Revisó su medicación."
+    },
+    "exampleSynonym": {
+      "word": "terapia con medicamentos",
+      "text": "Revisó su terapia con medicamentos."
+    }
+  },
+  "menstruacion": {
+    "definition": "Salida periódica de sangre y tejido del útero.",
+    "synonyms": [
+      "regla"
+    ],
+    "example": {
+      "word": "menstruación",
+      "text": "Habló de la menstruación."
+    },
+    "exampleSynonym": {
+      "word": "regla",
+      "text": "Habló de la regla."
+    }
+  },
+  "metastasis": {
+    "definition": "Propagación del cáncer desde su lugar de origen a otra parte.",
+    "synonyms": [
+      "diseminación tumoral"
+    ],
+    "example": {
+      "word": "metástasis",
+      "text": "Detectaron una metástasis."
+    },
+    "exampleSynonym": {
+      "word": "diseminación tumoral",
+      "text": "Detectaron una diseminación tumoral."
+    }
+  },
+  "membresia": {
+    "definition": "Condición de pertenecer a una organización o grupo.",
+    "synonyms": [
+      "pertenencia"
+    ],
+    "example": {
+      "word": "membresía",
+      "text": "Confirmó su membresía en el grupo."
+    },
+    "exampleSynonym": {
+      "word": "pertenencia",
+      "text": "Confirmó su pertenencia al grupo."
+    }
+  },
+  "miocarditis": {
+    "definition": "Inflamación del músculo del corazón.",
+    "synonyms": [
+      "inflamación del miocardio"
+    ],
+    "example": {
+      "word": "miocarditis",
+      "text": "Le diagnosticaron miocarditis."
+    },
+    "exampleSynonym": {
+      "word": "inflamación del miocardio",
+      "text": "Le diagnosticaron una inflamación del miocardio."
+    }
+  },
+  "misoginia": {
+    "definition": "Aversión o prejuicio contra las mujeres.",
+    "synonyms": [
+      "prejuicio contra las mujeres"
+    ],
+    "example": {
+      "word": "misoginia",
+      "text": "Denunció la misoginia."
+    },
+    "exampleSynonym": {
+      "word": "prejuicio contra las mujeres",
+      "text": "Denunció el prejuicio contra las mujeres."
+    }
+  },
+  "moratoria": {
+    "definition": "Plazo adicional autorizado para cumplir una obligación.",
+    "synonyms": [
+      "prórroga de pago"
+    ],
+    "example": {
+      "word": "moratoria",
+      "text": "Solicitó una moratoria de pago."
+    },
+    "exampleSynonym": {
+      "word": "prórroga de pago",
+      "text": "Solicitó una prórroga de pago."
+    }
+  },
+  "morosidad": {
+    "definition": "Retraso en pagar una deuda vencida.",
+    "synonyms": [
+      "retraso en el pago"
+    ],
+    "example": {
+      "word": "morosidad",
+      "text": "Aumentó la morosidad."
+    },
+    "exampleSynonym": {
+      "word": "retraso en el pago",
+      "text": "Aumentó el retraso en el pago."
+    }
+  },
+  "mortalidad": {
+    "definition": "Número de muertes en un grupo durante un periodo.",
+    "synonyms": [
+      "número de muertes"
+    ],
+    "example": {
+      "word": "mortalidad",
+      "text": "Estudiaron la mortalidad."
+    },
+    "exampleSynonym": {
+      "word": "número de muertes",
+      "text": "Estudiaron el número de muertes."
+    }
+  },
+  "narcolepsia": {
+    "definition": "Trastorno del sueño que causa episodios repentinos de sueño durante el día.",
+    "synonyms": [
+      "trastorno del sueño"
+    ],
+    "example": {
+      "word": "narcolepsia",
+      "text": "Consultó por la narcolepsia."
+    },
+    "exampleSynonym": {
+      "word": "trastorno del sueño",
+      "text": "Consultó por el trastorno del sueño."
+    }
+  },
+  "patrullero": {
+    "definition": "Agente que vigila una zona en patrulla.",
+    "synonyms": [
+      "agente de patrulla"
+    ],
+    "example": {
+      "word": "patrullero",
+      "text": "Llegó el patrullero."
+    },
+    "exampleSynonym": {
+      "word": "agente de patrulla",
+      "text": "Llegó el agente de patrulla."
+    }
+  },
+  "reembolsar": {
+    "definition": "Devolver dinero pagado por una compra o servicio.",
+    "synonyms": [
+      "reintegrar"
+    ],
+    "example": {
+      "word": "reembolsar",
+      "text": "Decidieron reembolsar el dinero."
+    },
+    "exampleSynonym": {
+      "word": "reintegrar",
+      "text": "Decidieron reintegrar el dinero."
+    }
+  },
+  "rehen": {
+    "definition": "Persona retenida para obligar a otras a cumplir condiciones.",
+    "synonyms": [
+      "persona cautiva"
+    ],
+    "example": {
+      "word": "rehén",
+      "text": "Liberaron al rehén."
+    },
+    "exampleSynonym": {
+      "word": "persona cautiva",
+      "text": "Liberaron a la persona cautiva."
+    }
+  },
+  "reincidente": {
+    "definition": "Que vuelve a cometer una falta o delito.",
+    "synonyms": [
+      "quien repite una infracción"
+    ],
+    "example": {
+      "word": "reincidente",
+      "text": "El infractor reincidente volvió a cometer la falta."
+    },
+    "exampleSynonym": {
+      "word": "quien repite una infracción",
+      "text": "Es quien repite una infracción."
+    }
+  },
+  "rescision": {
+    "definition": "Fin de un contrato por una causa legal o acordada.",
+    "synonyms": [
+      "fin del contrato por causa legal"
+    ],
+    "example": {
+      "word": "rescisión",
+      "text": "Solicitó la rescisión del contrato."
+    },
+    "exampleSynonym": {
+      "word": "fin del contrato por causa legal",
+      "text": "Solicitó el fin del contrato por causa legal."
+    }
+  },
+  "represalia": {
+    "definition": "Castigo como respuesta a una ofensa o agresión.",
+    "synonyms": [
+      "castigo de respuesta"
+    ],
+    "example": {
+      "word": "represalia",
+      "text": "Temía una represalia."
+    },
+    "exampleSynonym": {
+      "word": "castigo de respuesta",
+      "text": "Temía un castigo de respuesta."
+    }
+  },
+  "remuneracion": {
+    "definition": "Pago que recibe alguien por su trabajo.",
+    "synonyms": [
+      "retribución"
+    ],
+    "example": {
+      "word": "remuneración",
+      "text": "Consultó su remuneración."
+    },
+    "exampleSynonym": {
+      "word": "retribución",
+      "text": "Consultó su retribución."
+    }
+  },
+  "revalidar": {
+    "definition": "Confirmar de nuevo la validez de algo.",
+    "synonyms": [
+      "confirmar la validez"
+    ],
+    "example": {
+      "word": "revalidar",
+      "text": "Necesita revalidar el permiso."
+    },
+    "exampleSynonym": {
+      "word": "confirmar la validez",
+      "text": "Necesita confirmar la validez del permiso."
+    }
+  },
+  "reumatismo": {
+    "definition": "Nombre general de varios problemas de articulaciones y músculos.",
+    "synonyms": [
+      "reuma"
+    ],
+    "example": {
+      "word": "reumatismo",
+      "text": "Consultó por el reumatismo."
+    },
+    "exampleSynonym": {
+      "word": "reuma",
+      "text": "Consultó por el reuma."
+    }
+  },
+  "rinitis": {
+    "definition": "Inflamación de la parte interior de la nariz.",
+    "synonyms": [
+      "inflamación de la mucosa nasal"
+    ],
+    "example": {
+      "word": "rinitis",
+      "text": "Le diagnosticaron rinitis."
+    },
+    "exampleSynonym": {
+      "word": "inflamación de la mucosa nasal",
+      "text": "Le diagnosticaron una inflamación de la mucosa nasal."
+    }
+  },
+  "revocar": {
+    "definition": "Dejar sin efecto una decisión o autorización.",
+    "synonyms": [
+      "retirar oficialmente"
+    ],
+    "example": {
+      "word": "revocar",
+      "text": "Decidieron revocar el permiso."
+    },
+    "exampleSynonym": {
+      "word": "retirar oficialmente",
+      "text": "Decidieron retirar oficialmente el permiso."
+    }
+  },
+  "rubeola": {
+    "definition": "Infección viral que suele causar fiebre y manchas en la piel.",
+    "synonyms": [
+      "infección por el virus de la rubéola"
+    ],
+    "example": {
+      "word": "rubéola",
+      "text": "Le diagnosticaron rubéola."
+    },
+    "exampleSynonym": {
+      "word": "infección por el virus de la rubéola",
+      "text": "Le diagnosticaron una infección por el virus de la rubéola."
+    }
+  },
+  "sarampion": {
+    "definition": "Infección viral muy contagiosa que causa fiebre y manchas en la piel.",
+    "synonyms": [
+      "infección por el virus del sarampión"
+    ],
+    "example": {
+      "word": "sarampión",
+      "text": "Le diagnosticaron sarampión."
+    },
+    "exampleSynonym": {
+      "word": "infección por el virus del sarampión",
+      "text": "Le diagnosticaron una infección por el virus del sarampión."
+    }
+  },
+  "salvaguardia": {
+    "definition": "Medida que protege a alguien o algo de un riesgo.",
+    "synonyms": [
+      "medida de protección"
+    ],
+    "example": {
+      "word": "salvaguardia",
+      "text": "Aplicaron una salvaguardia."
+    },
+    "exampleSynonym": {
+      "word": "medida de protección",
+      "text": "Aplicaron una medida de protección."
+    }
+  },
+  "sanatorio": {
+    "definition": "Centro donde se atiende a personas enfermas durante su recuperación.",
+    "synonyms": [
+      "centro de recuperación"
+    ],
+    "example": {
+      "word": "sanatorio",
+      "text": "Visitó el sanatorio."
+    },
+    "exampleSynonym": {
+      "word": "centro de recuperación",
+      "text": "Visitó el centro de recuperación."
+    }
+  },
+  "sarcopenia": {
+    "definition": "Pérdida de fuerza y masa muscular.",
+    "synonyms": [
+      "trastorno muscular"
+    ],
+    "example": {
+      "word": "sarcopenia",
+      "text": "Le diagnosticaron sarcopenia."
+    },
+    "exampleSynonym": {
+      "word": "trastorno muscular",
+      "text": "Le diagnosticaron un trastorno muscular."
+    }
+  },
+  "segregacion": {
+    "definition": "Separación de grupos de personas por su origen u otras características.",
+    "synonyms": [
+      "separación de grupos"
+    ],
+    "example": {
+      "word": "segregación",
+      "text": "Estudiaron la segregación racial."
+    },
+    "exampleSynonym": {
+      "word": "separación de grupos",
+      "text": "Estudiaron la separación de grupos por raza."
+    }
+  },
+  "sentenciar": {
+    "definition": "Dictar una decisión judicial. También puede significar resolver algo definitivamente.",
+    "synonyms": [
+      "dictar sentencia"
+    ],
+    "example": {
+      "word": "sentenciar",
+      "text": "El juez decidió sentenciar el caso."
+    },
+    "exampleSynonym": {
+      "word": "dictar sentencia",
+      "text": "El juez decidió dictar sentencia."
+    }
+  },
+  "sepsis": {
+    "definition": "Respuesta grave del cuerpo a una infección que daña sus órganos.",
+    "synonyms": [
+      "reacción grave a una infección"
+    ],
+    "example": {
+      "word": "sepsis",
+      "text": "Detectaron sepsis."
+    },
+    "exampleSynonym": {
+      "word": "reacción grave a una infección",
+      "text": "Detectaron una reacción grave a una infección."
+    }
+  },
+  "sextorsion": {
+    "definition": "Amenaza de divulgar imágenes íntimas para obtener algo de alguien.",
+    "synonyms": [
+      "chantaje con imágenes íntimas"
+    ],
+    "example": {
+      "word": "sextorsión",
+      "text": "Denunció la sextorsión."
+    },
+    "exampleSynonym": {
+      "word": "chantaje con imágenes íntimas",
+      "text": "Denunció el chantaje con imágenes íntimas."
+    }
+  },
+  "sinhogarismo": {
+    "definition": "Situación de quien carece de vivienda estable y adecuada.",
+    "synonyms": [
+      "falta de vivienda estable"
+    ],
+    "example": {
+      "word": "sinhogarismo",
+      "text": "Estudiaron el sinhogarismo."
+    },
+    "exampleSynonym": {
+      "word": "falta de vivienda estable",
+      "text": "Estudiaron la falta de vivienda estable."
+    }
+  },
+  "sinusitis": {
+    "definition": "Inflamación de las cavidades de aire alrededor de la nariz.",
+    "synonyms": [
+      "inflamación de los senos paranasales"
+    ],
+    "example": {
+      "word": "sinusitis",
+      "text": "Le diagnosticaron sinusitis."
+    },
+    "exampleSynonym": {
+      "word": "inflamación de los senos paranasales",
+      "text": "Le diagnosticaron una inflamación de los senos paranasales."
+    }
+  },
+  "vejacion": {
+    "definition": "Trato humillante que daña la dignidad de una persona.",
+    "synonyms": [
+      "humillación"
+    ],
+    "example": {
+      "word": "vejación",
+      "text": "Denunció la vejación."
+    },
+    "exampleSynonym": {
+      "word": "humillación",
+      "text": "Denunció la humillación."
+    }
+  },
+  "vitiligo": {
+    "definition": "Pérdida de color en zonas de la piel.",
+    "synonyms": [
+      "despigmentación de la piel"
+    ],
+    "example": {
+      "word": "vitiligo",
+      "text": "Consultó por el vitiligo."
+    },
+    "exampleSynonym": {
+      "word": "despigmentación de la piel",
+      "text": "Consultó por la despigmentación de la piel."
+    }
+  },
+  "zoonosis": {
+    "definition": "Enfermedad que puede pasar de animales a personas.",
+    "synonyms": [
+      "enfermedad zoonótica"
+    ],
+    "example": {
+      "word": "zoonosis",
+      "text": "Estudiaron la zoonosis."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad zoonótica",
+      "text": "Estudiaron la enfermedad zoonótica."
+    }
+  },
+  "ablacion": {
+    "definition": "Retirada o destrucción de un tejido u órgano.",
+    "synonyms": [
+      "extirpación"
+    ],
+    "example": {
+      "word": "ablación",
+      "text": "Se realizó una ablación del tejido."
+    },
+    "exampleSynonym": {
+      "word": "extirpación",
+      "text": "Se realizó una extirpación del tejido."
+    }
+  },
+  "abrasion": {
+    "definition": "Lesión superficial causada por roce. También puede indicar desgaste de una superficie.",
+    "synonyms": [
+      "raspadura"
+    ],
+    "example": {
+      "word": "abrasión",
+      "text": "Tenía una abrasión en la rodilla."
+    },
+    "exampleSynonym": {
+      "word": "raspadura",
+      "text": "Tenía una raspadura en la rodilla."
+    }
+  },
+  "absceso": {
+    "definition": "Acumulación de pus en un tejido. Suele deberse a una infección.",
+    "synonyms": [
+      "acumulación de pus"
+    ],
+    "example": {
+      "word": "absceso",
+      "text": "Detectaron un absceso."
+    },
+    "exampleSynonym": {
+      "word": "acumulación de pus",
+      "text": "Detectaron una acumulación de pus."
+    }
+  },
+  "abstencionismo": {
+    "definition": "Falta de participación en una votación, especialmente cuando es frecuente.",
+    "synonyms": [
+      "abstención electoral"
+    ],
+    "example": {
+      "word": "abstencionismo",
+      "text": "Estudiaron el abstencionismo electoral."
+    },
+    "exampleSynonym": {
+      "word": "abstención electoral",
+      "text": "Estudiaron la abstención electoral."
+    }
+  },
+  "abulia": {
+    "definition": "Falta de voluntad o iniciativa que dificulta actuar.",
+    "synonyms": [
+      "falta de iniciativa"
+    ],
+    "example": {
+      "word": "abulia",
+      "text": "Consultó por la abulia."
+    },
+    "exampleSynonym": {
+      "word": "falta de iniciativa",
+      "text": "Consultó por la falta de iniciativa."
+    }
+  },
+  "oftalmologo": {
+    "definition": "Médico que diagnostica y trata enfermedades de los ojos.",
+    "synonyms": [
+      "oculista"
+    ],
+    "example": {
+      "word": "oftalmólogo",
+      "text": "Visitó al oftalmólogo."
+    },
+    "exampleSynonym": {
+      "word": "oculista",
+      "text": "Visitó al oculista."
+    }
+  },
+  "ginecologo": {
+    "definition": "Médico que trata problemas del aparato reproductor femenino.",
+    "synonyms": [
+      "especialista en ginecología"
+    ],
+    "example": {
+      "word": "ginecólogo",
+      "text": "Consultó al ginecólogo."
+    },
+    "exampleSynonym": {
+      "word": "especialista en ginecología",
+      "text": "Consultó al especialista en ginecología."
+    }
+  },
+  "urologo": {
+    "definition": "Médico especializado en urología.",
+    "synonyms": [
+      "especialista en urología"
+    ],
+    "example": {
+      "word": "urólogo",
+      "text": "Consultó al urólogo."
+    },
+    "exampleSynonym": {
+      "word": "especialista en urología",
+      "text": "Consultó al especialista en urología."
+    }
+  },
+  "endocrinologo": {
+    "definition": "Médico que trata enfermedades relacionadas con las hormonas.",
+    "synonyms": [
+      "especialista en hormonas"
+    ],
+    "example": {
+      "word": "endocrinólogo",
+      "text": "Visitó al endocrinólogo."
+    },
+    "exampleSynonym": {
+      "word": "especialista en hormonas",
+      "text": "Visitó al especialista en hormonas."
+    }
+  },
+  "otorrinolaringologo": {
+    "definition": "Médico que trata enfermedades del oído, la nariz y la garganta.",
+    "synonyms": [
+      "otorrino"
+    ],
+    "example": {
+      "word": "otorrinolaringólogo",
+      "text": "Consultó al otorrinolaringólogo."
+    },
+    "exampleSynonym": {
+      "word": "otorrino",
+      "text": "Consultó al otorrino."
+    }
+  },
+  "gastroenterologo": {
+    "definition": "Médico que trata enfermedades del aparato digestivo.",
+    "synonyms": [
+      "especialista digestivo"
+    ],
+    "example": {
+      "word": "gastroenterólogo",
+      "text": "Visitó al gastroenterólogo."
+    },
+    "exampleSynonym": {
+      "word": "especialista digestivo",
+      "text": "Visitó al especialista digestivo."
+    }
+  },
+  "ginecologia": {
+    "definition": "Especialidad médica que atiende la salud del aparato reproductor femenino.",
+    "synonyms": [
+      "medicina ginecológica"
+    ],
+    "example": {
+      "word": "ginecología",
+      "text": "Estudió ginecología."
+    },
+    "exampleSynonym": {
+      "word": "medicina ginecológica",
+      "text": "Estudió medicina ginecológica."
+    }
+  },
+  "urologia": {
+    "definition": "Especialidad médica que trata enfermedades de las vías urinarias. También atiende el aparato reproductor masculino.",
+    "synonyms": [
+      "medicina urológica"
+    ],
+    "example": {
+      "word": "urología",
+      "text": "Estudió urología."
+    },
+    "exampleSynonym": {
+      "word": "medicina urológica",
+      "text": "Estudió medicina urológica."
+    }
+  },
+  "otorrinolaringologia": {
+    "definition": "Especialidad médica que trata el oído, la nariz y la garganta.",
+    "synonyms": [
+      "medicina de oído"
+    ],
+    "example": {
+      "word": "otorrinolaringología",
+      "text": "Estudió otorrinolaringología."
+    },
+    "exampleSynonym": {
+      "word": "medicina de oído",
+      "text": "Estudió medicina de oído, nariz y garganta."
+    }
+  },
+  "oftalmologia": {
+    "definition": "Rama de la medicina que previene y trata enfermedades de los ojos.",
+    "synonyms": [
+      "especialidad de los ojos"
+    ],
+    "example": {
+      "word": "oftalmología",
+      "text": "Estudió oftalmología."
+    },
+    "exampleSynonym": {
+      "word": "especialidad de los ojos",
+      "text": "Estudió la especialidad de los ojos."
+    }
+  },
+  "neumologia": {
+    "definition": "Especialidad médica que trata enfermedades de los pulmones.",
+    "synonyms": [
+      "medicina respiratoria"
+    ],
+    "example": {
+      "word": "neumología",
+      "text": "Estudió neumología."
+    },
+    "exampleSynonym": {
+      "word": "medicina respiratoria",
+      "text": "Estudió medicina respiratoria."
+    }
+  },
+  "nefrologia": {
+    "definition": "Rama de la medicina que estudia y trata enfermedades de los riñones.",
+    "synonyms": [
+      "medicina renal"
+    ],
+    "example": {
+      "word": "nefrología",
+      "text": "Estudió nefrología."
+    },
+    "exampleSynonym": {
+      "word": "medicina renal",
+      "text": "Estudió medicina renal."
+    }
+  },
+  "hematologia": {
+    "definition": "Rama de la medicina que estudia la sangre y sus enfermedades.",
+    "synonyms": [
+      "medicina de la sangre"
+    ],
+    "example": {
+      "word": "hematología",
+      "text": "Estudió hematología."
+    },
+    "exampleSynonym": {
+      "word": "medicina de la sangre",
+      "text": "Estudió medicina de la sangre."
+    }
+  }
+}
