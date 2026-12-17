@@ -1,0 +1,1402 @@
+{
+  "acelerometro": {
+    "definition": "Aparato que mide los cambios de velocidad de un objeto.",
+    "synonyms": [
+      "sensor de aceleración"
+    ],
+    "example": {
+      "word": "acelerómetro",
+      "text": "El coche lleva un acelerómetro."
+    },
+    "exampleSynonym": {
+      "word": "sensor de aceleración",
+      "text": "El coche lleva un sensor de aceleración."
+    }
+  },
+  "acerado": {
+    "definition": "Hecho de acero o parecido a él. También describe una crítica muy directa.",
+    "synonyms": [
+      "directo"
+    ],
+    "example": {
+      "word": "acerado",
+      "text": "El autor usó un tono acerado."
+    },
+    "exampleSynonym": {
+      "word": "directo",
+      "text": "El autor usó un tono directo."
+    }
+  },
+  "achacar": {
+    "definition": "Decir que alguien o algo es responsable de un problema.",
+    "synonyms": [
+      "culpar"
+    ],
+    "example": {
+      "word": "achacar",
+      "text": "No quiso achacar el error al equipo."
+    },
+    "exampleSynonym": {
+      "word": "culpar",
+      "text": "No quiso culpar al equipo del error."
+    }
+  },
+  "achantar": {
+    "definition": "Asustar a alguien para que se calle o se eche atrás. Se usa en lenguaje informal.",
+    "synonyms": [
+      "intimidar"
+    ],
+    "example": {
+      "word": "achantar",
+      "text": "No logró achantar al vecino."
+    },
+    "exampleSynonym": {
+      "word": "intimidar",
+      "text": "No logró intimidar al vecino."
+    }
+  },
+  "achaque": {
+    "definition": "Molestia de salud, a menudo repetida. También puede ser un defecto o una excusa.",
+    "synonyms": [
+      "dolencia"
+    ],
+    "example": {
+      "word": "achaque",
+      "text": "Sufre un achaque de espalda."
+    },
+    "exampleSynonym": {
+      "word": "dolencia",
+      "text": "Sufre una dolencia de espalda."
+    }
+  },
+  "achispar": {
+    "definition": "Hacer que alguien se emborrache un poco. También es empezar a estar algo borracho.",
+    "synonyms": [
+      "emborrachar"
+    ],
+    "example": {
+      "word": "achispar",
+      "text": "El vino puede achisparlo."
+    },
+    "exampleSynonym": {
+      "word": "emborrachar",
+      "text": "El vino puede emborrachar un poco a alguien."
+    }
+  },
+  "achuchar": {
+    "definition": "Empujar, apretar o presionar. En España también es dar un abrazo fuerte.",
+    "synonyms": [
+      "dar un abrazo fuerte"
+    ],
+    "example": {
+      "word": "achuchar",
+      "text": "Quiso achuchar a su nieta."
+    },
+    "exampleSynonym": {
+      "word": "dar un abrazo fuerte",
+      "text": "Quiso dar un abrazo fuerte a su nieta."
+    }
+  },
+  "achuchon": {
+    "definition": "Abrazo fuerte o empujón. También puede ser un malestar repentino.",
+    "synonyms": [
+      "abrazo fuerte"
+    ],
+    "example": {
+      "word": "achuchón",
+      "text": "Le dio un achuchón al despedirse."
+    },
+    "exampleSynonym": {
+      "word": "abrazo fuerte",
+      "text": "Le dio un abrazo fuerte al despedirse."
+    }
+  },
+  "acicate": {
+    "definition": "Algo que anima a actuar. También es una punta de la bota para guiar al caballo.",
+    "synonyms": [
+      "incentivo"
+    ],
+    "example": {
+      "word": "acicate",
+      "text": "El premio fue un acicate para seguir."
+    },
+    "exampleSynonym": {
+      "word": "incentivo",
+      "text": "El premio fue un incentivo para seguir."
+    }
+  },
+  "acicatear": {
+    "definition": "Animar a alguien a actuar o esforzarse.",
+    "synonyms": [
+      "estimular"
+    ],
+    "example": {
+      "word": "acicatear",
+      "text": "El éxito pudo acicatear al equipo."
+    },
+    "exampleSynonym": {
+      "word": "estimular",
+      "text": "El éxito pudo estimular al equipo."
+    }
+  },
+  "acimo": {
+    "definition": "Hecho sin levadura, como el pan. También nombra ese pan.",
+    "synonyms": [
+      "pan sin levadura"
+    ],
+    "example": {
+      "word": "ácimo",
+      "text": "Sirvieron pan ácimo en la mesa."
+    },
+    "exampleSynonym": {
+      "word": "pan sin levadura",
+      "text": "Sirvieron pan sin levadura en la mesa."
+    }
+  },
+  "acinesia": {
+    "definition": "Falta o pérdida de movimiento del cuerpo.",
+    "synonyms": [
+      "falta de movimiento"
+    ],
+    "example": {
+      "word": "acinesia",
+      "text": "La médica evaluó la acinesia."
+    },
+    "exampleSynonym": {
+      "word": "falta de movimiento",
+      "text": "La médica evaluó la falta de movimiento."
+    }
+  },
+  "aclamar": {
+    "definition": "Mostrar apoyo con gritos o aplausos.",
+    "synonyms": [
+      "celebrar con gritos"
+    ],
+    "example": {
+      "word": "aclamar",
+      "text": "El público salió a aclamar al equipo."
+    },
+    "exampleSynonym": {
+      "word": "celebrar con gritos",
+      "text": "El público salió a celebrar con gritos el triunfo."
+    }
+  },
+  "aclimatar": {
+    "definition": "Acostumbrar a un ser vivo a un clima o ambiente nuevo.",
+    "synonyms": [
+      "acostumbrar"
+    ],
+    "example": {
+      "word": "aclimatar",
+      "text": "Hay que aclimatar las plantas al frío."
+    },
+    "exampleSynonym": {
+      "word": "acostumbrar",
+      "text": "Hay que acostumbrar las plantas al frío."
+    }
+  },
+  "aclorhidria": {
+    "definition": "Falta de ácido en los jugos del estómago.",
+    "synonyms": [
+      "falta de ácido en el estómago"
+    ],
+    "example": {
+      "word": "aclorhidria",
+      "text": "La médica estudió la aclorhidria."
+    },
+    "exampleSynonym": {
+      "word": "falta de ácido en el estómago",
+      "text": "La médica estudió la falta de ácido en el estómago."
+    }
+  },
+  "acobardar": {
+    "definition": "Hacer que alguien tenga miedo o pierda el valor.",
+    "synonyms": [
+      "asustar"
+    ],
+    "example": {
+      "word": "acobardar",
+      "text": "Las críticas no lograron acobardarla."
+    },
+    "exampleSynonym": {
+      "word": "asustar",
+      "text": "Las críticas no lograron asustarla."
+    }
+  },
+  "acojonar": {
+    "definition": "Asustar mucho o impresionar a alguien. Es una palabra grosera.",
+    "synonyms": [
+      "asustar"
+    ],
+    "example": {
+      "word": "acojonar",
+      "text": "El ruido llegó a acojonarlo."
+    },
+    "exampleSynonym": {
+      "word": "asustar",
+      "text": "El ruido llegó a asustarlo."
+    }
+  },
+  "acolchonar": {
+    "definition": "Poner material blando sobre algo para protegerlo. También es coser telas con relleno.",
+    "synonyms": [
+      "poner relleno"
+    ],
+    "example": {
+      "word": "acolchonar",
+      "text": "Van a acolchonar la silla."
+    },
+    "exampleSynonym": {
+      "word": "poner relleno",
+      "text": "Van a poner relleno en la silla."
+    }
+  },
+  "acombar": {
+    "definition": "Doblar algo hasta que quede curvo. También es quedar curvo.",
+    "synonyms": [
+      "curvar"
+    ],
+    "example": {
+      "word": "acombar",
+      "text": "El peso puede acombar la tabla."
+    },
+    "exampleSynonym": {
+      "word": "curvar",
+      "text": "El peso puede curvar la tabla."
+    }
+  },
+  "acometer": {
+    "definition": "Atacar con fuerza. También es empezar una tarea o intentar resolver un problema.",
+    "synonyms": [
+      "emprender"
+    ],
+    "example": {
+      "word": "acometer",
+      "text": "Decidió acometer la reforma."
+    },
+    "exampleSynonym": {
+      "word": "emprender",
+      "text": "Decidió emprender la reforma."
+    }
+  },
+  "acompasar": {
+    "definition": "Hacer que un movimiento siga el ritmo de otro.",
+    "synonyms": [
+      "sincronizar"
+    ],
+    "example": {
+      "word": "acompasar",
+      "text": "Intentó acompasar sus pasos."
+    },
+    "exampleSynonym": {
+      "word": "sincronizar",
+      "text": "Intentó sincronizar sus pasos."
+    }
+  },
+  "acomplejar": {
+    "definition": "Hacer que alguien se sienta inferior o inseguro.",
+    "synonyms": [
+      "hacer sentir inseguro"
+    ],
+    "example": {
+      "word": "acomplejar",
+      "text": "La comparación puede acomplejar a cualquiera."
+    },
+    "exampleSynonym": {
+      "word": "hacer sentir inseguro",
+      "text": "La comparación puede hacer sentir inseguro a cualquiera."
+    }
+  },
+  "acondroplasia": {
+    "definition": "Enfermedad que afecta al crecimiento de los huesos largos.",
+    "synonyms": [
+      "problema del crecimiento de los huesos"
+    ],
+    "example": {
+      "word": "acondroplasia",
+      "text": "La médica explicó la acondroplasia."
+    },
+    "exampleSynonym": {
+      "word": "problema del crecimiento de los huesos",
+      "text": "La médica explicó el problema del crecimiento de los huesos."
+    }
+  },
+  "aconfesionalidad": {
+    "definition": "Ausencia de una religión oficial en un Estado o institución.",
+    "synonyms": [
+      "separación entre Estado y religión"
+    ],
+    "example": {
+      "word": "aconfesionalidad",
+      "text": "La norma reconoce la aconfesionalidad del Estado."
+    },
+    "exampleSynonym": {
+      "word": "separación entre Estado y religión",
+      "text": "La norma reconoce la separación entre Estado y religión."
+    }
+  },
+  "acongojar": {
+    "definition": "Causar tristeza, preocupación o miedo a alguien.",
+    "synonyms": [
+      "preocupar"
+    ],
+    "example": {
+      "word": "acongojar",
+      "text": "La noticia pudo acongojarla."
+    },
+    "exampleSynonym": {
+      "word": "preocupar",
+      "text": "La noticia pudo preocuparla."
+    }
+  },
+  "acontecer": {
+    "definition": "Pasar o suceder algo.",
+    "synonyms": [
+      "suceder"
+    ],
+    "example": {
+      "word": "acontecer",
+      "text": "Nadie sabía qué iba a acontecer."
+    },
+    "exampleSynonym": {
+      "word": "suceder",
+      "text": "Nadie sabía qué iba a suceder."
+    }
+  },
+  "acopiar": {
+    "definition": "Juntar y guardar productos en gran cantidad.",
+    "synonyms": [
+      "juntar"
+    ],
+    "example": {
+      "word": "acopiar",
+      "text": "La familia decidió acopiar alimentos."
+    },
+    "exampleSynonym": {
+      "word": "juntar",
+      "text": "La familia decidió juntar alimentos."
+    }
+  },
+  "acoplar": {
+    "definition": "Unir piezas para que encajen. También es adaptar algo a otro uso.",
+    "synonyms": [
+      "unir"
+    ],
+    "example": {
+      "word": "acoplar",
+      "text": "Hay que acoplar las piezas."
+    },
+    "exampleSynonym": {
+      "word": "unir",
+      "text": "Hay que unir las piezas."
+    }
+  },
+  "acoquinar": {
+    "definition": "Asustar a alguien hasta quitarle el ánimo. Se usa en lenguaje informal.",
+    "synonyms": [
+      "asustar"
+    ],
+    "example": {
+      "word": "acoquinar",
+      "text": "La dificultad no pudo acoquinarlo."
+    },
+    "exampleSynonym": {
+      "word": "asustar",
+      "text": "La dificultad no pudo asustarlo."
+    }
+  },
+  "acorazar": {
+    "definition": "Cubrir algo con una capa resistente para protegerlo.",
+    "synonyms": [
+      "proteger"
+    ],
+    "example": {
+      "word": "acorazar",
+      "text": "El diseño busca acorazar la estructura."
+    },
+    "exampleSynonym": {
+      "word": "proteger",
+      "text": "El diseño busca proteger la estructura."
+    }
+  },
+  "acorcharse": {
+    "definition": "Perder jugo o sabor y quedar seco. También es perder sensibilidad.",
+    "synonyms": [
+      "secarse"
+    ],
+    "example": {
+      "word": "acorcharse",
+      "text": "La fruta puede acorcharse."
+    },
+    "exampleSynonym": {
+      "word": "secarse",
+      "text": "La fruta puede secarse."
+    }
+  },
+  "acordonar": {
+    "definition": "Rodear una zona para impedir el paso. También es atar con un cordón.",
+    "synonyms": [
+      "cercar"
+    ],
+    "example": {
+      "word": "acordonar",
+      "text": "Van a acordonar la zona."
+    },
+    "exampleSynonym": {
+      "word": "cercar",
+      "text": "Van a cercar la zona."
+    }
+  },
+  "acorralar": {
+    "definition": "Meter ganado en un corral. También es dejar a alguien sin salida.",
+    "synonyms": [
+      "arrinconar"
+    ],
+    "example": {
+      "word": "acorralar",
+      "text": "Las preguntas lograron acorralar al portavoz."
+    },
+    "exampleSynonym": {
+      "word": "arrinconar",
+      "text": "Las preguntas lograron arrinconar al portavoz."
+    }
+  },
+  "acorrer": {
+    "definition": "Ayudar a alguien que lo necesita. Es una palabra poco usada.",
+    "synonyms": [
+      "socorrer"
+    ],
+    "example": {
+      "word": "acorrer",
+      "text": "Decidió acorrer al vecino."
+    },
+    "exampleSynonym": {
+      "word": "socorrer",
+      "text": "Decidió socorrer al vecino."
+    }
+  },
+  "acrecentar": {
+    "definition": "Hacer que algo aumente o crezca.",
+    "synonyms": [
+      "aumentar"
+    ],
+    "example": {
+      "word": "acrecentar",
+      "text": "El retraso puede acrecentar la preocupación."
+    },
+    "exampleSynonym": {
+      "word": "aumentar",
+      "text": "El retraso puede aumentar la preocupación."
+    }
+  },
+  "acribillar": {
+    "definition": "Llenar de heridas o agujeros. También es hacer muchas preguntas o molestar.",
+    "synonyms": [
+      "hacer muchas preguntas"
+    ],
+    "example": {
+      "word": "acribillar",
+      "text": "El grupo quiso acribillar al experto a preguntas."
+    },
+    "exampleSynonym": {
+      "word": "hacer muchas preguntas",
+      "text": "El grupo quiso hacer muchas preguntas al experto."
+    }
+  },
+  "acrimonia": {
+    "definition": "Dureza en las palabras o el trato. También puede ser un sabor áspero.",
+    "synonyms": [
+      "trato duro"
+    ],
+    "example": {
+      "word": "acrimonia",
+      "text": "Respondió con acrimonia."
+    },
+    "exampleSynonym": {
+      "word": "trato duro",
+      "text": "Respondió con un trato duro."
+    }
+  },
+  "acristalar": {
+    "definition": "Poner cristales en una ventana u otra abertura.",
+    "synonyms": [
+      "poner cristales"
+    ],
+    "example": {
+      "word": "acristalar",
+      "text": "Van a acristalar la terraza."
+    },
+    "exampleSynonym": {
+      "word": "poner cristales",
+      "text": "Van a poner cristales en la terraza."
+    }
+  },
+  "acritud": {
+    "definition": "Aspereza del olor o del sabor. También es dureza al hablar.",
+    "synonyms": [
+      "aspereza"
+    ],
+    "example": {
+      "word": "acritud",
+      "text": "Le sorprendió la acritud de la respuesta."
+    },
+    "exampleSynonym": {
+      "word": "aspereza",
+      "text": "Le sorprendió la aspereza de la respuesta."
+    }
+  },
+  "acrofobia": {
+    "definition": "Miedo muy intenso a las alturas.",
+    "synonyms": [
+      "fobia a las alturas"
+    ],
+    "example": {
+      "word": "acrofobia",
+      "text": "Siente acrofobia al subir."
+    },
+    "exampleSynonym": {
+      "word": "fobia a las alturas",
+      "text": "Siente una fobia a las alturas al subir."
+    }
+  },
+  "acromatopsia": {
+    "definition": "Problema de visión que impide distinguir algunos o todos los colores.",
+    "synonyms": [
+      "ceguera al color"
+    ],
+    "example": {
+      "word": "acromatopsia",
+      "text": "La médica explicó la acromatopsia."
+    },
+    "exampleSynonym": {
+      "word": "ceguera al color",
+      "text": "La médica explicó la ceguera al color."
+    }
+  },
+  "acromegalia": {
+    "definition": "Enfermedad por exceso de hormona del crecimiento en adultos.",
+    "synonyms": [
+      "enfermedad por exceso de hormona del crecimiento"
+    ],
+    "example": {
+      "word": "acromegalia",
+      "text": "El informe trata la acromegalia."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad por exceso de hormona del crecimiento",
+      "text": "El informe trata la enfermedad por exceso de hormona del crecimiento."
+    }
+  },
+  "acropolis": {
+    "definition": "Parte alta y protegida de una antigua ciudad griega.",
+    "synonyms": [
+      "ciudadela"
+    ],
+    "example": {
+      "word": "acrópolis",
+      "text": "Visitaron la acrópolis de Atenas."
+    },
+    "exampleSynonym": {
+      "word": "ciudadela",
+      "text": "Visitaron la ciudadela de Atenas."
+    }
+  },
+  "acrostico": {
+    "definition": "Texto cuyas letras iniciales forman otra palabra o mensaje.",
+    "synonyms": [
+      "poema con iniciales en vertical"
+    ],
+    "example": {
+      "word": "acróstico",
+      "text": "Leyó un acróstico en clase."
+    },
+    "exampleSynonym": {
+      "word": "poema con iniciales en vertical",
+      "text": "Leyó un poema con iniciales en vertical en clase."
+    }
+  },
+  "acuarela": {
+    "definition": "Pintura hecha con colores mezclados con agua. También es la técnica para pintar así.",
+    "synonyms": [
+      "pintura al agua"
+    ],
+    "example": {
+      "word": "acuarela",
+      "text": "Compró una acuarela del puerto."
+    },
+    "exampleSynonym": {
+      "word": "pintura al agua",
+      "text": "Compró una pintura al agua del puerto."
+    }
+  },
+  "acuchillar": {
+    "definition": "Herir con un cuchillo. También es hacer cortes en una superficie.",
+    "synonyms": [
+      "hacer cortes"
+    ],
+    "example": {
+      "word": "acuchillar",
+      "text": "El texto describe cómo acuchillar la madera."
+    },
+    "exampleSynonym": {
+      "word": "hacer cortes",
+      "text": "El texto describe cómo hacer cortes en la madera."
+    }
+  },
+  "acuciante": {
+    "definition": "Que necesita una solución urgente.",
+    "synonyms": [
+      "urgente"
+    ],
+    "example": {
+      "word": "acuciante",
+      "text": "El agua es una necesidad acuciante."
+    },
+    "exampleSynonym": {
+      "word": "urgente",
+      "text": "El agua es una necesidad urgente."
+    }
+  },
+  "acuciar": {
+    "definition": "Dar prisa o animar a actuar.",
+    "synonyms": [
+      "apresurar"
+    ],
+    "example": {
+      "word": "acuciar",
+      "text": "La fecha límite puede acuciar al equipo."
+    },
+    "exampleSynonym": {
+      "word": "apresurar",
+      "text": "La fecha límite puede apresurar al equipo."
+    }
+  },
+  "acuclillarse": {
+    "definition": "Bajar el cuerpo doblando las piernas.",
+    "synonyms": [
+      "agacharse"
+    ],
+    "example": {
+      "word": "acuclillarse",
+      "text": "Tuvo que acuclillarse para verlo."
+    },
+    "exampleSynonym": {
+      "word": "agacharse",
+      "text": "Tuvo que agacharse para verlo."
+    }
+  },
+  "acuicultura": {
+    "definition": "Cría de animales y cultivo de plantas que viven en el agua.",
+    "synonyms": [
+      "cultivo de especies acuáticas"
+    ],
+    "example": {
+      "word": "acuicultura",
+      "text": "El centro estudia la acuicultura."
+    },
+    "exampleSynonym": {
+      "word": "cultivo de especies acuáticas",
+      "text": "El centro estudia el cultivo de especies acuáticas."
+    }
+  },
+  "aculturar": {
+    "definition": "Hacer que un grupo adopte costumbres de otra cultura.",
+    "synonyms": [
+      "incorporar costumbres"
+    ],
+    "example": {
+      "word": "aculturar",
+      "text": "El texto estudia cómo aculturar a un grupo."
+    },
+    "exampleSynonym": {
+      "word": "incorporar costumbres",
+      "text": "El texto estudia cómo incorporar costumbres en un grupo."
+    }
+  },
+  "acunar": {
+    "definition": "Mecer a un niño para ayudarlo a dormir.",
+    "synonyms": [
+      "mecer"
+    ],
+    "example": {
+      "word": "acunar",
+      "text": "Le gustaba acunar al bebé."
+    },
+    "exampleSynonym": {
+      "word": "mecer",
+      "text": "Le gustaba mecer al bebé."
+    }
+  },
+  "acutangulo": {
+    "definition": "Que tiene sus tres ángulos menores de 90 grados.",
+    "synonyms": [
+      "de ángulos agudos"
+    ],
+    "example": {
+      "word": "acutángulo",
+      "text": "Dibujó un triángulo acutángulo."
+    },
+    "exampleSynonym": {
+      "word": "de ángulos agudos",
+      "text": "Dibujó un triángulo de ángulos agudos."
+    }
+  },
+  "adaptador": {
+    "definition": "Dispositivo que conecta aparatos distintos. También es quien adapta algo a otro uso.",
+    "synonyms": [
+      "convertidor"
+    ],
+    "example": {
+      "word": "adaptador",
+      "text": "Necesita un adaptador para el enchufe."
+    },
+    "exampleSynonym": {
+      "word": "convertidor",
+      "text": "Necesita un convertidor para el enchufe."
+    }
+  },
+  "adecentar": {
+    "definition": "Limpiar y ordenar algo para mejorar su aspecto.",
+    "synonyms": [
+      "limpiar"
+    ],
+    "example": {
+      "word": "adecentar",
+      "text": "Van a adecentar la sala."
+    },
+    "exampleSynonym": {
+      "word": "limpiar",
+      "text": "Van a limpiar la sala."
+    }
+  },
+  "adecuar": {
+    "definition": "Ajustar algo a una necesidad o situación.",
+    "synonyms": [
+      "adaptar"
+    ],
+    "example": {
+      "word": "adecuar",
+      "text": "Hay que adecuar el local a su uso."
+    },
+    "exampleSynonym": {
+      "word": "adaptar",
+      "text": "Hay que adaptar el local a su uso."
+    }
+  },
+  "ademan": {
+    "definition": "Gesto del cuerpo que muestra una intención o sentimiento.",
+    "synonyms": [
+      "gesto"
+    ],
+    "example": {
+      "word": "ademán",
+      "text": "Hizo un ademán de despedida."
+    },
+    "exampleSynonym": {
+      "word": "gesto",
+      "text": "Hizo un gesto de despedida."
+    }
+  },
+  "adenda": {
+    "definition": "Texto añadido a un escrito para incluir datos o correcciones.",
+    "synonyms": [
+      "anexo"
+    ],
+    "example": {
+      "word": "adenda",
+      "text": "El contrato incluye una adenda."
+    },
+    "exampleSynonym": {
+      "word": "anexo",
+      "text": "El contrato incluye un anexo."
+    }
+  },
+  "adenoideo": {
+    "definition": "Relacionado con el tejido situado detrás de la nariz.",
+    "synonyms": [
+      "adenoidal"
+    ],
+    "example": {
+      "word": "adenoideo",
+      "text": "La médica revisó el tejido adenoideo."
+    },
+    "exampleSynonym": {
+      "word": "adenoidal",
+      "text": "La médica revisó el tejido adenoidal."
+    }
+  },
+  "adenopatico": {
+    "definition": "Relacionado con ganglios hinchados o alterados.",
+    "synonyms": [
+      "relacionado con los ganglios"
+    ],
+    "example": {
+      "word": "adenopático",
+      "text": "El informe describe un cambio adenopático."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con los ganglios",
+      "text": "El informe describe un cambio relacionado con los ganglios."
+    }
+  },
+  "adensar": {
+    "definition": "Hacer algo más espeso o compacto.",
+    "synonyms": [
+      "espesar"
+    ],
+    "example": {
+      "word": "adensar",
+      "text": "Hay que adensar la mezcla."
+    },
+    "exampleSynonym": {
+      "word": "espesar",
+      "text": "Hay que espesar la mezcla."
+    }
+  },
+  "adentrarse": {
+    "definition": "Entrar hacia el interior de un lugar. También es profundizar en un tema.",
+    "synonyms": [
+      "entrar"
+    ],
+    "example": {
+      "word": "adentrarse",
+      "text": "Decidió adentrarse en el bosque."
+    },
+    "exampleSynonym": {
+      "word": "entrar",
+      "text": "Decidió entrar en el bosque."
+    }
+  },
+  "adherir": {
+    "definition": "Pegar algo a otra cosa. También es apoyar una idea o sumarse a ella.",
+    "synonyms": [
+      "pegar"
+    ],
+    "example": {
+      "word": "adherir",
+      "text": "Hay que adherir la etiqueta al bote."
+    },
+    "exampleSynonym": {
+      "word": "pegar",
+      "text": "Hay que pegar la etiqueta al bote."
+    }
+  },
+  "adicionar": {
+    "definition": "Añadir algo a un grupo o escrito.",
+    "synonyms": [
+      "añadir"
+    ],
+    "example": {
+      "word": "adicionar",
+      "text": "Decidió adicionar una nota al texto."
+    },
+    "exampleSynonym": {
+      "word": "añadir",
+      "text": "Decidió añadir una nota al texto."
+    }
+  },
+  "adiestrar": {
+    "definition": "Enseñar a alguien o a un animal a hacer algo.",
+    "synonyms": [
+      "entrenar"
+    ],
+    "example": {
+      "word": "adiestrar",
+      "text": "Van a adiestrar al perro."
+    },
+    "exampleSynonym": {
+      "word": "entrenar",
+      "text": "Van a entrenar al perro."
+    }
+  },
+  "adinamia": {
+    "definition": "Debilidad intensa que dificulta moverse.",
+    "synonyms": [
+      "falta de fuerzas"
+    ],
+    "example": {
+      "word": "adinamia",
+      "text": "La médica evaluó la adinamia."
+    },
+    "exampleSynonym": {
+      "word": "falta de fuerzas",
+      "text": "La médica evaluó la falta de fuerzas."
+    }
+  },
+  "adiposidad": {
+    "definition": "Grasa acumulada en el cuerpo.",
+    "synonyms": [
+      "acumulación de grasa"
+    ],
+    "example": {
+      "word": "adiposidad",
+      "text": "Estudiaron la adiposidad abdominal."
+    },
+    "exampleSynonym": {
+      "word": "acumulación de grasa",
+      "text": "Estudiaron la acumulación de grasa abdominal."
+    }
+  },
+  "adiposo": {
+    "definition": "Relacionado con la grasa o formado por ella.",
+    "synonyms": [
+      "graso"
+    ],
+    "example": {
+      "word": "adiposo",
+      "text": "El médico explicó qué es el tejido adiposo."
+    },
+    "exampleSynonym": {
+      "word": "graso",
+      "text": "El médico explicó qué es el tejido graso."
+    }
+  },
+  "aditamento": {
+    "definition": "Cosa que se añade a otra para completarla.",
+    "synonyms": [
+      "accesorio"
+    ],
+    "example": {
+      "word": "aditamento",
+      "text": "Compró un aditamento para la máquina."
+    },
+    "exampleSynonym": {
+      "word": "accesorio",
+      "text": "Compró un accesorio para la máquina."
+    }
+  },
+  "adjetivar": {
+    "definition": "Describir algo con adjetivos. También es dar a una palabra función de adjetivo.",
+    "synonyms": [
+      "describir con adjetivos"
+    ],
+    "example": {
+      "word": "adjetivar",
+      "text": "La tarea pide adjetivar el nombre."
+    },
+    "exampleSynonym": {
+      "word": "describir con adjetivos",
+      "text": "La tarea pide describir con adjetivos el nombre."
+    }
+  },
+  "adjuntar": {
+    "definition": "Enviar algo junto con un escrito o mensaje.",
+    "synonyms": [
+      "anexar"
+    ],
+    "example": {
+      "word": "adjuntar",
+      "text": "Debe adjuntar el documento al correo."
+    },
+    "exampleSynonym": {
+      "word": "anexar",
+      "text": "Debe anexar el documento al correo."
+    }
+  },
+  "adobar": {
+    "definition": "Sazonar alimentos con una mezcla. También es preparar pieles o arreglar algo.",
+    "synonyms": [
+      "sazonar"
+    ],
+    "example": {
+      "word": "adobar",
+      "text": "Va a adobar la carne."
+    },
+    "exampleSynonym": {
+      "word": "sazonar",
+      "text": "Va a sazonar la carne."
+    }
+  },
+  "adoctrinar": {
+    "definition": "Enseñar ideas a alguien para que las acepte.",
+    "synonyms": [
+      "inculcar"
+    ],
+    "example": {
+      "word": "adoctrinar",
+      "text": "El texto critica adoctrinar a los alumnos."
+    },
+    "exampleSynonym": {
+      "word": "inculcar",
+      "text": "El texto critica inculcar ideas a los alumnos."
+    }
+  },
+  "adolecer": {
+    "definition": "Tener una enfermedad o un defecto. También es carecer de algo.",
+    "synonyms": [
+      "padecer"
+    ],
+    "example": {
+      "word": "adolecer",
+      "text": "El informe puede adolecer de errores."
+    },
+    "exampleSynonym": {
+      "word": "padecer",
+      "text": "El informe puede padecer errores."
+    }
+  },
+  "adoquinar": {
+    "definition": "Cubrir una calle con piedras llamadas adoquines.",
+    "synonyms": [
+      "empedrar"
+    ],
+    "example": {
+      "word": "adoquinar",
+      "text": "Van a adoquinar la calle."
+    },
+    "exampleSynonym": {
+      "word": "empedrar",
+      "text": "Van a empedrar la calle."
+    }
+  },
+  "adormecer": {
+    "definition": "Causar sueño o reducir la sensibilidad.",
+    "synonyms": [
+      "aletargar"
+    ],
+    "example": {
+      "word": "adormecer",
+      "text": "La calma puede adormecer al niño."
+    },
+    "exampleSynonym": {
+      "word": "aletargar",
+      "text": "La calma puede aletargar al niño."
+    }
+  },
+  "adormilarse": {
+    "definition": "Quedarse medio dormido.",
+    "synonyms": [
+      "dormitar"
+    ],
+    "example": {
+      "word": "adormilarse",
+      "text": "Empezó a adormilarse en el sillón."
+    },
+    "exampleSynonym": {
+      "word": "dormitar",
+      "text": "Empezó a dormitar en el sillón."
+    }
+  },
+  "adosar": {
+    "definition": "Poner algo pegado o apoyado junto a otra cosa.",
+    "synonyms": [
+      "apoyar"
+    ],
+    "example": {
+      "word": "adosar",
+      "text": "Van a adosar la mesa a la pared."
+    },
+    "exampleSynonym": {
+      "word": "apoyar",
+      "text": "Van a apoyar la mesa contra la pared."
+    }
+  },
+  "adquisitivo": {
+    "definition": "Relacionado con comprar. El poder adquisitivo indica cuánto puede comprarse con cierto dinero.",
+    "synonyms": [
+      "de compra"
+    ],
+    "example": {
+      "word": "adquisitivo",
+      "text": "Bajó su poder adquisitivo."
+    },
+    "exampleSynonym": {
+      "word": "de compra",
+      "text": "Bajó su poder de compra."
+    }
+  },
+  "adscribir": {
+    "definition": "Asignar a alguien a un grupo o institución. También es atribuir algo a alguien.",
+    "synonyms": [
+      "asignar"
+    ],
+    "example": {
+      "word": "adscribir",
+      "text": "Decidieron adscribir al técnico al equipo."
+    },
+    "exampleSynonym": {
+      "word": "asignar",
+      "text": "Decidieron asignar al técnico al equipo."
+    }
+  },
+  "aducir": {
+    "definition": "Presentar razones o pruebas para apoyar una idea.",
+    "synonyms": [
+      "alegar"
+    ],
+    "example": {
+      "word": "aducir",
+      "text": "El vecino decidió aducir sus razones."
+    },
+    "exampleSynonym": {
+      "word": "alegar",
+      "text": "El vecino decidió alegar sus razones."
+    }
+  },
+  "aduenarse": {
+    "definition": "Quedarse con algo como si fuera propio. También es dominar por completo.",
+    "synonyms": [
+      "apoderarse"
+    ],
+    "example": {
+      "word": "adueñarse",
+      "text": "Intentó adueñarse del terreno."
+    },
+    "exampleSynonym": {
+      "word": "apoderarse",
+      "text": "Intentó apoderarse del terreno."
+    }
+  },
+  "adular": {
+    "definition": "Alabar a alguien para agradarle, a menudo en exceso.",
+    "synonyms": [
+      "halagar"
+    ],
+    "example": {
+      "word": "adular",
+      "text": "No quiso adular al jefe."
+    },
+    "exampleSynonym": {
+      "word": "halagar",
+      "text": "No quiso halagar al jefe."
+    }
+  },
+  "aduloneria": {
+    "definition": "Alabanza excesiva para agradar o conseguir algo.",
+    "synonyms": [
+      "lisonjería"
+    ],
+    "example": {
+      "word": "adulonería",
+      "text": "Le molestó tanta adulonería."
+    },
+    "exampleSynonym": {
+      "word": "lisonjería",
+      "text": "Le molestó tanta lisonjería."
+    }
+  },
+  "adulterar": {
+    "definition": "Alterar o falsificar algo para engañar sobre su calidad o composición.",
+    "synonyms": [
+      "falsificar"
+    ],
+    "example": {
+      "word": "adulterar",
+      "text": "No deben adulterar el producto."
+    },
+    "exampleSynonym": {
+      "word": "falsificar",
+      "text": "No deben falsificar el producto."
+    }
+  },
+  "adusto": {
+    "definition": "Serio o poco amable en el trato. También puede ser muy seco por el calor.",
+    "synonyms": [
+      "severo"
+    ],
+    "example": {
+      "word": "adusto",
+      "text": "Tenía un gesto adusto."
+    },
+    "exampleSynonym": {
+      "word": "severo",
+      "text": "Tenía un gesto severo."
+    }
+  },
+  "adverso": {
+    "definition": "Desfavorable o contrario a algo.",
+    "synonyms": [
+      "desfavorable"
+    ],
+    "example": {
+      "word": "adverso",
+      "text": "El tiempo fue adverso al viaje."
+    },
+    "exampleSynonym": {
+      "word": "desfavorable",
+      "text": "El tiempo fue desfavorable al viaje."
+    }
+  },
+  "aerofagia": {
+    "definition": "Entrada excesiva de aire al tragar. Puede causar molestias y eructos.",
+    "synonyms": [
+      "tragar demasiado aire"
+    ],
+    "example": {
+      "word": "aerofagia",
+      "text": "La médica explicó la aerofagia."
+    },
+    "exampleSynonym": {
+      "word": "tragar demasiado aire",
+      "text": "La médica explicó qué es tragar demasiado aire."
+    }
+  },
+  "aerografo": {
+    "definition": "Herramienta que rocía pintura con aire a presión.",
+    "synonyms": [
+      "herramienta para rociar pintura"
+    ],
+    "example": {
+      "word": "aerógrafo",
+      "text": "Pintó con un aerógrafo."
+    },
+    "exampleSynonym": {
+      "word": "herramienta para rociar pintura",
+      "text": "Pintó con una herramienta para rociar pintura."
+    }
+  },
+  "aeronautico": {
+    "definition": "Relacionado con los aviones o la aviación.",
+    "synonyms": [
+      "de aviación"
+    ],
+    "example": {
+      "word": "aeronáutica",
+      "text": "Estudia ingeniería aeronáutica."
+    },
+    "exampleSynonym": {
+      "word": "de aviación",
+      "text": "Estudia ingeniería de aviación."
+    }
+  },
+  "aerotaxi": {
+    "definition": "Avión pequeño que se alquila para un viaje.",
+    "synonyms": [
+      "taxi aéreo"
+    ],
+    "example": {
+      "word": "aerotaxi",
+      "text": "Llegaron en un aerotaxi."
+    },
+    "exampleSynonym": {
+      "word": "taxi aéreo",
+      "text": "Llegaron en un taxi aéreo."
+    }
+  },
+  "aerotransportar": {
+    "definition": "Llevar a alguien o algo en avión.",
+    "synonyms": [
+      "llevar en avión"
+    ],
+    "example": {
+      "word": "aerotransportar",
+      "text": "Decidieron aerotransportar la carga."
+    },
+    "exampleSynonym": {
+      "word": "llevar en avión",
+      "text": "Decidieron llevar en avión la carga."
+    }
+  },
+  "afabilidad": {
+    "definition": "Trato amable y agradable con los demás.",
+    "synonyms": [
+      "amabilidad"
+    ],
+    "example": {
+      "word": "afabilidad",
+      "text": "Agradeció su afabilidad."
+    },
+    "exampleSynonym": {
+      "word": "amabilidad",
+      "text": "Agradeció su amabilidad."
+    }
+  },
+  "afamar": {
+    "definition": "Hacer que alguien o algo se vuelva famoso.",
+    "synonyms": [
+      "dar fama"
+    ],
+    "example": {
+      "word": "afamar",
+      "text": "La novela pudo afamar al autor."
+    },
+    "exampleSynonym": {
+      "word": "dar fama",
+      "text": "La novela pudo dar fama al autor."
+    }
+  },
+  "afanar": {
+    "definition": "Trabajar con empeño para conseguir algo.",
+    "synonyms": [
+      "esforzó"
+    ],
+    "example": {
+      "word": "afanó",
+      "text": "Se afanó por terminar el trabajo."
+    },
+    "exampleSynonym": {
+      "word": "esforzó",
+      "text": "Se esforzó por terminar el trabajo."
+    }
+  },
+  "afear": {
+    "definition": "Hacer que algo se vea menos bonito. También es criticar una conducta.",
+    "synonyms": [
+      "criticar"
+    ],
+    "example": {
+      "word": "afear",
+      "text": "No quiso afearle su conducta."
+    },
+    "exampleSynonym": {
+      "word": "criticar",
+      "text": "No quiso criticar su conducta."
+    }
+  },
+  "afectivo": {
+    "definition": "Relacionado con los sentimientos y las emociones.",
+    "synonyms": [
+      "emocional"
+    ],
+    "example": {
+      "word": "afectivo",
+      "text": "El centro ofrece apoyo afectivo."
+    },
+    "exampleSynonym": {
+      "word": "emocional",
+      "text": "El centro ofrece apoyo emocional."
+    }
+  },
+  "afeminar": {
+    "definition": "Dar a alguien rasgos que suelen asociarse con lo femenino.",
+    "synonyms": [
+      "feminizó"
+    ],
+    "example": {
+      "word": "afeminó",
+      "text": "El personaje se afeminó con el paso del tiempo."
+    },
+    "exampleSynonym": {
+      "word": "feminizó",
+      "text": "El personaje se feminizó con el paso del tiempo."
+    }
+  },
+  "aficionar": {
+    "definition": "Hacer que alguien tome gusto por algo.",
+    "synonyms": [
+      "interesar"
+    ],
+    "example": {
+      "word": "aficionar",
+      "text": "Quiso aficionar al niño a la lectura."
+    },
+    "exampleSynonym": {
+      "word": "interesar",
+      "text": "Quiso interesar al niño por la lectura."
+    }
+  },
+  "afijo": {
+    "definition": "Parte añadida a una raíz para formar o cambiar palabras.",
+    "synonyms": [
+      "elemento añadido"
+    ],
+    "example": {
+      "word": "afijo",
+      "text": "La clase estudia el afijo de la palabra."
+    },
+    "exampleSynonym": {
+      "word": "elemento añadido",
+      "text": "La clase estudia el elemento añadido a la raíz."
+    }
+  }
+}
