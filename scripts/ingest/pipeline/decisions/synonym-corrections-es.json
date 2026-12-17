@@ -256467,9 +256467,7 @@
   },
   {
     "entry": "archidiocesis",
-    "remove": [
-      "arquidiócesis"
-    ],
+    "remove": [],
     "set": {
       "definition": "Provincia eclesiástica integrada por varias diócesis y presidida por un arzobispo metropolitano.",
       "synonyms": [
@@ -258115,9 +258113,7 @@
   },
   {
     "entry": "aprisionar",
-    "remove": [
-      "aherrojar"
-    ],
+    "remove": [],
     "set": {}
   },
   {
