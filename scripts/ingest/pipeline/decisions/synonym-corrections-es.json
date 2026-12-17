@@ -23080,9 +23080,7 @@
   },
   {
     "entry": "distintivo",
-    "remove": [
-      "emblemático"
-    ],
+    "remove": [],
     "set": {
       "definition": "Que permite reconocer a una persona o cosa y diferenciarla de otras.",
       "synonyms": [
