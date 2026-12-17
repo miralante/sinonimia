@@ -1,0 +1,1402 @@
+{
+  "cervical": {
+    "definition": "Relacionado con el cuello. En ginecología, puede referirse al cuello del útero.",
+    "synonyms": [
+      "del cuello"
+    ],
+    "example": {
+      "word": "cervical",
+      "text": "Estudió la región cervical."
+    },
+    "exampleSynonym": {
+      "word": "del cuello",
+      "text": "Estudió la región del cuello."
+    }
+  },
+  "faringitis": {
+    "definition": "Inflamación de la faringe, situada detrás de la nariz y la boca.",
+    "synonyms": [
+      "inflamación de la faringe"
+    ],
+    "example": {
+      "word": "faringitis",
+      "text": "Le diagnosticaron faringitis."
+    },
+    "exampleSynonym": {
+      "word": "inflamación de la faringe",
+      "text": "Le diagnosticaron una inflamación de la faringe."
+    }
+  },
+  "supositorio": {
+    "definition": "Medicamento sólido que se introduce en el cuerpo y se disuelve allí.",
+    "synonyms": [
+      "preparado medicinal"
+    ],
+    "example": {
+      "word": "supositorio",
+      "text": "Usó un supositorio."
+    },
+    "exampleSynonym": {
+      "word": "preparado medicinal",
+      "text": "Usó un preparado medicinal."
+    }
+  },
+  "talonario": {
+    "definition": "Cuaderno de recibos, cheques u otros documentos que se pueden separar.",
+    "synonyms": [
+      "libreta de vales"
+    ],
+    "example": {
+      "word": "talonario",
+      "text": "Pidió un talonario de vales."
+    },
+    "exampleSynonym": {
+      "word": "libreta de vales",
+      "text": "Pidió una libreta de vales."
+    }
+  },
+  "gastroenterologia": {
+    "definition": "Especialidad médica que trata enfermedades del aparato digestivo.",
+    "synonyms": [
+      "medicina digestiva"
+    ],
+    "example": {
+      "word": "gastroenterología",
+      "text": "Estudió gastroenterología."
+    },
+    "exampleSynonym": {
+      "word": "medicina digestiva",
+      "text": "Estudió medicina digestiva."
+    }
+  },
+  "infarto": {
+    "definition": "Daño en un tejido porque deja de recibir suficiente sangre.",
+    "synonyms": [
+      "lesión por falta de sangre"
+    ],
+    "example": {
+      "word": "infarto",
+      "text": "Sufrió un infarto cardíaco."
+    },
+    "exampleSynonym": {
+      "word": "lesión por falta de sangre",
+      "text": "Sufrió una lesión por falta de sangre en el corazón."
+    }
+  },
+  "angina-de-pecho": {
+    "definition": "Dolor o presión en el pecho cuando el corazón recibe poca sangre.",
+    "synonyms": [
+      "angina pectoris"
+    ],
+    "example": {
+      "word": "angina de pecho",
+      "text": "Sufrió una angina de pecho."
+    },
+    "exampleSynonym": {
+      "word": "angina pectoris",
+      "text": "Sufrió una angina pectoris."
+    }
+  },
+  "insuficiencia-cardiaca": {
+    "definition": "Problema en que el corazón no bombea sangre como el cuerpo necesita.",
+    "synonyms": [
+      "fallo cardíaco"
+    ],
+    "example": {
+      "word": "insuficiencia cardíaca",
+      "text": "Le diagnosticaron insuficiencia cardíaca."
+    },
+    "exampleSynonym": {
+      "word": "fallo cardíaco",
+      "text": "Le diagnosticaron un fallo cardíaco."
+    }
+  },
+  "insuficiencia-renal": {
+    "definition": "Pérdida de la capacidad de los riñones para filtrar la sangre.",
+    "synonyms": [
+      "fallo renal"
+    ],
+    "example": {
+      "word": "insuficiencia renal",
+      "text": "Le diagnosticaron insuficiencia renal."
+    },
+    "exampleSynonym": {
+      "word": "fallo renal",
+      "text": "Le diagnosticaron un fallo renal."
+    }
+  },
+  "migrana": {
+    "definition": "Trastorno que causa ataques de dolor de cabeza. Puede causar náuseas y molestia ante la luz.",
+    "synonyms": [
+      "jaqueca"
+    ],
+    "example": {
+      "word": "migraña",
+      "text": "Sufrió una migraña."
+    },
+    "exampleSynonym": {
+      "word": "jaqueca",
+      "text": "Sufrió una jaqueca."
+    }
+  },
+  "hipotiroidismo": {
+    "definition": "La tiroides produce menos hormonas de las que necesita el cuerpo.",
+    "synonyms": [
+      "producción baja de hormonas tiroideas"
+    ],
+    "example": {
+      "word": "hipotiroidismo",
+      "text": "Detectaron hipotiroidismo."
+    },
+    "exampleSynonym": {
+      "word": "producción baja de hormonas tiroideas",
+      "text": "Detectaron una producción baja de hormonas tiroideas."
+    }
+  },
+  "hipertiroidismo": {
+    "definition": "La tiroides produce demasiadas hormonas.",
+    "synonyms": [
+      "exceso de hormonas tiroideas"
+    ],
+    "example": {
+      "word": "hipertiroidismo",
+      "text": "Detectaron hipertiroidismo."
+    },
+    "exampleSynonym": {
+      "word": "exceso de hormonas tiroideas",
+      "text": "Detectaron un exceso de hormonas tiroideas."
+    }
+  },
+  "parkinson": {
+    "definition": "Trastorno del cerebro que afecta el movimiento y puede causar temblores.",
+    "synonyms": [
+      "enfermedad de Parkinson"
+    ],
+    "example": {
+      "word": "párkinson",
+      "text": "Habló del párkinson."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad de Parkinson",
+      "text": "Habló de la enfermedad de Parkinson."
+    }
+  },
+  "cataratas": {
+    "definition": "Pérdida de transparencia del cristalino que puede nublar la visión.",
+    "synonyms": [
+      "opacidad del cristalino"
+    ],
+    "example": {
+      "word": "cataratas",
+      "text": "Le detectaron cataratas."
+    },
+    "exampleSynonym": {
+      "word": "opacidad del cristalino",
+      "text": "Le detectaron opacidad del cristalino."
+    }
+  },
+  "conjuntivitis": {
+    "definition": "Inflamación de la conjuntiva. Esta capa cubre el blanco del ojo y los párpados por dentro.",
+    "synonyms": [
+      "inflamación de la conjuntiva"
+    ],
+    "example": {
+      "word": "conjuntivitis",
+      "text": "Le diagnosticaron conjuntivitis."
+    },
+    "exampleSynonym": {
+      "word": "inflamación de la conjuntiva",
+      "text": "Le diagnosticaron una inflamación de la conjuntiva."
+    }
+  },
+  "amigdalitis": {
+    "definition": "Inflamación de las amígdalas, a menudo causada por una infección.",
+    "synonyms": [
+      "inflamación de las amígdalas"
+    ],
+    "example": {
+      "word": "amigdalitis",
+      "text": "Le diagnosticaron amigdalitis."
+    },
+    "exampleSynonym": {
+      "word": "inflamación de las amígdalas",
+      "text": "Le diagnosticaron una inflamación de las amígdalas."
+    }
+  },
+  "sindrome-del-intestino-irritable": {
+    "definition": "Trastorno digestivo con dolor abdominal y cambios al evacuar.",
+    "synonyms": [
+      "colon irritable"
+    ],
+    "example": {
+      "word": "síndrome del intestino irritable",
+      "text": "Le diagnosticaron síndrome del intestino irritable."
+    },
+    "exampleSynonym": {
+      "word": "colon irritable",
+      "text": "Le diagnosticaron colon irritable."
+    }
+  },
+  "fibrilacion-auricular": {
+    "definition": "Ritmo desordenado de las cavidades superiores del corazón.",
+    "synonyms": [
+      "arritmia auricular"
+    ],
+    "example": {
+      "word": "fibrilación auricular",
+      "text": "Detectaron fibrilación auricular."
+    },
+    "exampleSynonym": {
+      "word": "arritmia auricular",
+      "text": "Detectaron una arritmia auricular."
+    }
+  },
+  "embolia": {
+    "definition": "Bloqueo de un vaso sanguíneo por algo que viaja por la sangre.",
+    "synonyms": [
+      "bloqueo vascular"
+    ],
+    "example": {
+      "word": "embolia",
+      "text": "Detectaron una embolia."
+    },
+    "exampleSynonym": {
+      "word": "bloqueo vascular",
+      "text": "Detectaron un bloqueo vascular."
+    }
+  },
+  "aneurisma": {
+    "definition": "Ensanchamiento anormal de una parte de un vaso sanguíneo o del corazón.",
+    "synonyms": [
+      "dilatación arterial"
+    ],
+    "example": {
+      "word": "aneurisma",
+      "text": "Detectaron un aneurisma arterial."
+    },
+    "exampleSynonym": {
+      "word": "dilatación arterial",
+      "text": "Detectaron una dilatación arterial."
+    }
+  },
+  "calculos-renales": {
+    "definition": "Depósitos duros de minerales y sales que se forman en los riñones.",
+    "synonyms": [
+      "piedras en los riñones"
+    ],
+    "example": {
+      "word": "cálculos renales",
+      "text": "Le detectaron cálculos renales."
+    },
+    "exampleSynonym": {
+      "word": "piedras en los riñones",
+      "text": "Le detectaron piedras en los riñones."
+    }
+  },
+  "bocio": {
+    "definition": "Aumento anormal del tamaño de la tiroides.",
+    "synonyms": [
+      "agrandamiento de la tiroides"
+    ],
+    "example": {
+      "word": "bocio",
+      "text": "Le diagnosticaron bocio."
+    },
+    "exampleSynonym": {
+      "word": "agrandamiento de la tiroides",
+      "text": "Le diagnosticaron un agrandamiento de la tiroides."
+    }
+  },
+  "gota": {
+    "definition": "Enfermedad causada por cristales de ácido úrico en las articulaciones.",
+    "synonyms": [
+      "artritis gotosa"
+    ],
+    "example": {
+      "word": "gota",
+      "text": "Le diagnosticaron gota."
+    },
+    "exampleSynonym": {
+      "word": "artritis gotosa",
+      "text": "Le diagnosticaron artritis gotosa."
+    }
+  },
+  "hipoglucemia": {
+    "definition": "Nivel de azúcar en la sangre más bajo de lo normal.",
+    "synonyms": [
+      "nivel bajo de azúcar en sangre"
+    ],
+    "example": {
+      "word": "hipoglucemia",
+      "text": "Sufrió hipoglucemia."
+    },
+    "exampleSynonym": {
+      "word": "nivel bajo de azúcar en sangre",
+      "text": "Sufrió un nivel bajo de azúcar en sangre."
+    }
+  },
+  "eccema": {
+    "definition": "Inflamación de la piel que puede causar sequedad y picor.",
+    "synonyms": [
+      "dermatitis"
+    ],
+    "example": {
+      "word": "eccema",
+      "text": "Consultó por el eccema."
+    },
+    "exampleSynonym": {
+      "word": "dermatitis",
+      "text": "Consultó por la dermatitis."
+    }
+  },
+  "acne": {
+    "definition": "Problema de la piel que causa granos y puntos negros.",
+    "synonyms": [
+      "granos en la piel"
+    ],
+    "example": {
+      "word": "acné",
+      "text": "Consultó por el acné."
+    },
+    "exampleSynonym": {
+      "word": "granos en la piel",
+      "text": "Consultó por los granos en la piel."
+    }
+  },
+  "endocrinologia": {
+    "definition": "Rama de la medicina que estudia las hormonas y sus trastornos.",
+    "synonyms": [
+      "estudio de las hormonas"
+    ],
+    "example": {
+      "word": "endocrinología",
+      "text": "Estudió endocrinología."
+    },
+    "exampleSynonym": {
+      "word": "estudio de las hormonas",
+      "text": "Estudió el estudio de las hormonas."
+    }
+  },
+  "reumatologia": {
+    "definition": "Especialidad médica que trata enfermedades de las articulaciones y otros tejidos.",
+    "synonyms": [
+      "medicina reumatológica"
+    ],
+    "example": {
+      "word": "reumatología",
+      "text": "Estudió reumatología."
+    },
+    "exampleSynonym": {
+      "word": "medicina reumatológica",
+      "text": "Estudió medicina reumatológica."
+    }
+  },
+  "comercializadora": {
+    "definition": "Empresa que vende electricidad y gestiona contratos con clientes.",
+    "synonyms": [
+      "empresa que vende electricidad"
+    ],
+    "example": {
+      "word": "comercializadora",
+      "text": "Llamó a la comercializadora."
+    },
+    "exampleSynonym": {
+      "word": "empresa que vende electricidad",
+      "text": "Llamó a la empresa que vende electricidad."
+    }
+  },
+  "distribuidora": {
+    "definition": "Empresa que lleva productos o servicios a quienes los usan.",
+    "synonyms": [
+      "compañía de distribución"
+    ],
+    "example": {
+      "word": "distribuidora",
+      "text": "Llamó a la distribuidora."
+    },
+    "exampleSynonym": {
+      "word": "compañía de distribución",
+      "text": "Llamó a la compañía de distribución."
+    }
+  },
+  "tributacion": {
+    "definition": "Actividad de pagar impuestos. También puede nombrar el sistema que los regula.",
+    "synonyms": [
+      "fiscalidad"
+    ],
+    "example": {
+      "word": "tributación",
+      "text": "Estudió la tributación."
+    },
+    "exampleSynonym": {
+      "word": "fiscalidad",
+      "text": "Estudió la fiscalidad."
+    }
+  },
+  "desinversion": {
+    "definition": "Reducción o retirada de una inversión.",
+    "synonyms": [
+      "retirada de inversiones"
+    ],
+    "example": {
+      "word": "desinversión",
+      "text": "Anunció la desinversión."
+    },
+    "exampleSynonym": {
+      "word": "retirada de inversiones",
+      "text": "Anunció la retirada de inversiones."
+    }
+  },
+  "geriatra": {
+    "definition": "Médico que atiende la salud de las personas mayores.",
+    "synonyms": [
+      "especialista en geriatría"
+    ],
+    "example": {
+      "word": "geriatra",
+      "text": "Visitó al geriatra."
+    },
+    "exampleSynonym": {
+      "word": "especialista en geriatría",
+      "text": "Visitó al especialista en geriatría."
+    }
+  },
+  "registrador-propiedad": {
+    "definition": "Funcionario que revisa e inscribe derechos sobre inmuebles.",
+    "synonyms": [
+      "registrador inmobiliario"
+    ],
+    "example": {
+      "word": "registrador de la propiedad",
+      "text": "Consultó al registrador de la propiedad."
+    },
+    "exampleSynonym": {
+      "word": "registrador inmobiliario",
+      "text": "Consultó al registrador inmobiliario."
+    }
+  },
+  "urbanizable": {
+    "definition": "Que puede convertirse en zona urbana según el plan vigente.",
+    "synonyms": [
+      "apto para urbanizar"
+    ],
+    "example": {
+      "word": "urbanizable",
+      "text": "El terreno es urbanizable."
+    },
+    "exampleSynonym": {
+      "word": "apto para urbanizar",
+      "text": "El terreno es apto para urbanizar."
+    }
+  },
+  "policlinica": {
+    "definition": "Centro médico con consultas de varias especialidades.",
+    "synonyms": [
+      "centro médico multiespecialidad"
+    ],
+    "example": {
+      "word": "policlínica",
+      "text": "Visitó la policlínica."
+    },
+    "exampleSynonym": {
+      "word": "centro médico multiespecialidad",
+      "text": "Visitó el centro médico multiespecialidad."
+    }
+  },
+  "microcredito": {
+    "definition": "Préstamo de una cantidad pequeña de dinero.",
+    "synonyms": [
+      "crédito de pequeña cuantía"
+    ],
+    "example": {
+      "word": "microcrédito",
+      "text": "Solicitó un microcrédito."
+    },
+    "exampleSynonym": {
+      "word": "crédito de pequeña cuantía",
+      "text": "Solicitó un crédito de pequeña cuantía."
+    }
+  },
+  "ferula": {
+    "definition": "Soporte rígido que mantiene estable una parte del cuerpo.",
+    "synonyms": [
+      "inmovilizador"
+    ],
+    "example": {
+      "word": "férula",
+      "text": "Le pusieron una férula."
+    },
+    "exampleSynonym": {
+      "word": "inmovilizador",
+      "text": "Le pusieron un inmovilizador."
+    }
+  },
+  "cervicalgia": {
+    "definition": "Dolor localizado en el cuello.",
+    "synonyms": [
+      "dolor cervical"
+    ],
+    "example": {
+      "word": "cervicalgia",
+      "text": "Consultó por la cervicalgia."
+    },
+    "exampleSynonym": {
+      "word": "dolor cervical",
+      "text": "Consultó por el dolor cervical."
+    }
+  },
+  "flutter-auricular": {
+    "definition": "Ritmo muy rápido de las cavidades superiores del corazón.",
+    "synonyms": [
+      "aleteo auricular"
+    ],
+    "example": {
+      "word": "flutter auricular",
+      "text": "Detectaron flutter auricular."
+    },
+    "exampleSynonym": {
+      "word": "aleteo auricular",
+      "text": "Detectaron aleteo auricular."
+    }
+  },
+  "rinorrea": {
+    "definition": "Salida de líquido por la nariz.",
+    "synonyms": [
+      "secreción nasal"
+    ],
+    "example": {
+      "word": "rinorrea",
+      "text": "Consultó por la rinorrea."
+    },
+    "exampleSynonym": {
+      "word": "secreción nasal",
+      "text": "Consultó por la secreción nasal."
+    }
+  },
+  "remitir": {
+    "definition": "Enviar algo o a alguien a otro lugar o persona.",
+    "synonyms": [
+      "enviar"
+    ],
+    "example": {
+      "word": "remitir",
+      "text": "Decidió remitir el documento."
+    },
+    "exampleSynonym": {
+      "word": "enviar",
+      "text": "Decidió enviar el documento."
+    }
+  },
+  "exploracion-clinica": {
+    "definition": "Revisión de la salud mediante preguntas y examen físico.",
+    "synonyms": [
+      "examen clínico"
+    ],
+    "example": {
+      "word": "exploración clínica",
+      "text": "Le hicieron una exploración clínica."
+    },
+    "exampleSynonym": {
+      "word": "examen clínico",
+      "text": "Le hicieron un examen clínico."
+    }
+  },
+  "desplazamiento-oseo": {
+    "definition": "Cambio de posición de un hueso o sus fragmentos.",
+    "synonyms": [
+      "desalineación ósea"
+    ],
+    "example": {
+      "word": "desplazamiento óseo",
+      "text": "Detectaron desplazamiento óseo."
+    },
+    "exampleSynonym": {
+      "word": "desalineación ósea",
+      "text": "Detectaron una desalineación ósea."
+    }
+  },
+  "atencion-primaria": {
+    "definition": "Atención de salud básica que suele ser el primer punto de contacto.",
+    "synonyms": [
+      "atención médica básica"
+    ],
+    "example": {
+      "word": "atención primaria",
+      "text": "Pidió cita en atención primaria."
+    },
+    "exampleSynonym": {
+      "word": "atención médica básica",
+      "text": "Pidió cita para recibir atención médica básica."
+    }
+  },
+  "sintomatologia": {
+    "definition": "Conjunto de síntomas de una enfermedad o persona.",
+    "synonyms": [
+      "conjunto de síntomas"
+    ],
+    "example": {
+      "word": "sintomatología",
+      "text": "Describió la sintomatología."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de síntomas",
+      "text": "Describió el conjunto de síntomas."
+    }
+  },
+  "medico-de-guardia": {
+    "definition": "Médico disponible para atender durante un turno.",
+    "synonyms": [
+      "médico de turno"
+    ],
+    "example": {
+      "word": "médico de guardia",
+      "text": "Consultó al médico de guardia."
+    },
+    "exampleSynonym": {
+      "word": "médico de turno",
+      "text": "Consultó al médico de turno."
+    }
+  },
+  "reaccion-adversa-a-un-medicamento": {
+    "definition": "Daño no deseado causado por un medicamento.",
+    "synonyms": [
+      "efecto no deseado de un medicamento"
+    ],
+    "example": {
+      "word": "reacción adversa a un medicamento",
+      "text": "Notificó una reacción adversa a un medicamento."
+    },
+    "exampleSynonym": {
+      "word": "efecto no deseado de un medicamento",
+      "text": "Notificó un efecto no deseado de un medicamento."
+    }
+  },
+  "perfusion": {
+    "definition": "Paso de sangre o líquido por los tejidos de un órgano.",
+    "synonyms": [
+      "circulación local"
+    ],
+    "example": {
+      "word": "perfusión",
+      "text": "Midieron la perfusión del tejido."
+    },
+    "exampleSynonym": {
+      "word": "circulación local",
+      "text": "Midieron la circulación local del tejido."
+    }
+  },
+  "orientacion-temporo-espacial": {
+    "definition": "Capacidad de reconocer dónde y cuándo se está.",
+    "synonyms": [
+      "orientación temporal y espacial"
+    ],
+    "example": {
+      "word": "orientación témporo-espacial",
+      "text": "Evaluó la orientación témporo-espacial."
+    },
+    "exampleSynonym": {
+      "word": "orientación temporal y espacial",
+      "text": "Evaluó la orientación temporal y espacial."
+    }
+  },
+  "artroscopia": {
+    "definition": "Exploración del interior de una articulación con una cámara pequeña.",
+    "synonyms": [
+      "procedimiento artroscópico"
+    ],
+    "example": {
+      "word": "artroscopia",
+      "text": "Le hicieron una artroscopia."
+    },
+    "exampleSynonym": {
+      "word": "procedimiento artroscópico",
+      "text": "Le hicieron un procedimiento artroscópico."
+    }
+  },
+  "extranjeria": {
+    "definition": "Condición de tener la nacionalidad de otro país.",
+    "synonyms": [
+      "condición de extranjero"
+    ],
+    "example": {
+      "word": "extranjería",
+      "text": "Consultó sobre extranjería."
+    },
+    "exampleSynonym": {
+      "word": "condición de extranjero",
+      "text": "Consultó sobre su condición de extranjero."
+    }
+  },
+  "apatridia": {
+    "definition": "Situación de quien no tiene ninguna nacionalidad reconocida por un país.",
+    "synonyms": [
+      "falta de nacionalidad reconocida"
+    ],
+    "example": {
+      "word": "apatridia",
+      "text": "Estudió la apatridia."
+    },
+    "exampleSynonym": {
+      "word": "falta de nacionalidad reconocida",
+      "text": "Estudió la falta de nacionalidad reconocida."
+    }
+  },
+  "estafa-piramidal": {
+    "definition": "Fraude que paga a participantes antiguos con dinero de nuevos participantes.",
+    "synonyms": [
+      "fraude piramidal"
+    ],
+    "example": {
+      "word": "estafa piramidal",
+      "text": "Investigaron la estafa piramidal."
+    },
+    "exampleSynonym": {
+      "word": "fraude piramidal",
+      "text": "Investigaron el fraude piramidal."
+    }
+  },
+  "condonacion-deuda": {
+    "definition": "Perdón de toda una deuda o de una parte.",
+    "synonyms": [
+      "perdón de la deuda"
+    ],
+    "example": {
+      "word": "condonación de deuda",
+      "text": "Solicitó la condonación de deuda."
+    },
+    "exampleSynonym": {
+      "word": "perdón de la deuda",
+      "text": "Solicitó el perdón de la deuda."
+    }
+  },
+  "reestructuracion-deuda": {
+    "definition": "Cambio de las condiciones de una deuda para facilitar su pago.",
+    "synonyms": [
+      "reorganización del pago de una deuda"
+    ],
+    "example": {
+      "word": "reestructuración de deuda",
+      "text": "Negoció la reestructuración de deuda."
+    },
+    "exampleSynonym": {
+      "word": "reorganización del pago de una deuda",
+      "text": "Negoció la reorganización del pago de una deuda."
+    }
+  },
+  "comanditario": {
+    "definition": "Socio que aporta capital y responde hasta un límite según la ley.",
+    "synonyms": [
+      "socio aportante"
+    ],
+    "example": {
+      "word": "comanditario",
+      "text": "El comanditario aportó capital."
+    },
+    "exampleSynonym": {
+      "word": "socio aportante",
+      "text": "El socio aportante aportó capital."
+    }
+  },
+  "conmutacion-de-pena": {
+    "definition": "Sustitución de una pena por otra mediante una decisión autorizada.",
+    "synonyms": [
+      "sustitución de una pena"
+    ],
+    "example": {
+      "word": "conmutación de pena",
+      "text": "Solicitó la conmutación de pena."
+    },
+    "exampleSynonym": {
+      "word": "sustitución de una pena",
+      "text": "Solicitó la sustitución de una pena."
+    }
+  },
+  "consignatario": {
+    "definition": "Persona que recibe o gestiona mercancías por encargo. También puede representar a un buque en puerto.",
+    "synonyms": [
+      "receptor de mercancías"
+    ],
+    "example": {
+      "word": "consignatario",
+      "text": "Avisó al consignatario de la carga."
+    },
+    "exampleSynonym": {
+      "word": "receptor de mercancías",
+      "text": "Avisó al receptor de mercancías."
+    }
+  },
+  "contumacia": {
+    "definition": "Situación de quien no comparece ante un tribunal pese a estar citado.",
+    "synonyms": [
+      "incomparecencia procesal"
+    ],
+    "example": {
+      "word": "contumacia",
+      "text": "Declararon la contumacia."
+    },
+    "exampleSynonym": {
+      "word": "incomparecencia procesal",
+      "text": "Declararon la incomparecencia procesal."
+    }
+  },
+  "cuantia": {
+    "definition": "Cantidad o importe de algo.",
+    "synonyms": [
+      "importe"
+    ],
+    "example": {
+      "word": "cuantía",
+      "text": "Consultó la cuantía de la deuda."
+    },
+    "exampleSynonym": {
+      "word": "importe",
+      "text": "Consultó el importe de la deuda."
+    }
+  },
+  "cuasidelito": {
+    "definition": "En algunos sistemas legales, daño causado sin intención por imprudencia.",
+    "synonyms": [
+      "daño por negligencia"
+    ],
+    "example": {
+      "word": "cuasidelito",
+      "text": "Estudiaron el cuasidelito."
+    },
+    "exampleSynonym": {
+      "word": "daño por negligencia",
+      "text": "Estudiaron el daño por negligencia."
+    }
+  },
+  "dactiloscopia": {
+    "definition": "Estudio de las huellas de los dedos para identificar personas.",
+    "synonyms": [
+      "identificación por huellas dactilares"
+    ],
+    "example": {
+      "word": "dactiloscopia",
+      "text": "Usaron la dactiloscopia."
+    },
+    "exampleSynonym": {
+      "word": "identificación por huellas dactilares",
+      "text": "Usaron la identificación por huellas dactilares."
+    }
+  },
+  "declaratoria-de-herederos": {
+    "definition": "Documento legal que identifica a los herederos cuando no hay testamento válido.",
+    "synonyms": [
+      "declaración de herederos"
+    ],
+    "example": {
+      "word": "declaratoria de herederos",
+      "text": "Solicitó la declaratoria de herederos."
+    },
+    "exampleSynonym": {
+      "word": "declaración de herederos",
+      "text": "Solicitó la declaración de herederos."
+    }
+  },
+  "declinatoria": {
+    "definition": "Solicitud para que un juez deje un caso que corresponde a otro.",
+    "synonyms": [
+      "solicitud de inhibición"
+    ],
+    "example": {
+      "word": "declinatoria",
+      "text": "Presentó una declinatoria."
+    },
+    "exampleSynonym": {
+      "word": "solicitud de inhibición",
+      "text": "Presentó una solicitud de inhibición."
+    }
+  },
+  "deficit-fiscal": {
+    "definition": "Situación en que el gasto público supera los ingresos públicos.",
+    "synonyms": [
+      "saldo negativo de las cuentas públicas"
+    ],
+    "example": {
+      "word": "déficit fiscal",
+      "text": "Analizaron el déficit fiscal."
+    },
+    "exampleSynonym": {
+      "word": "saldo negativo de las cuentas públicas",
+      "text": "Analizaron el saldo negativo de las cuentas públicas."
+    }
+  },
+  "deflacion": {
+    "definition": "Descenso general y sostenido de los precios.",
+    "synonyms": [
+      "caída general de los precios"
+    ],
+    "example": {
+      "word": "deflación",
+      "text": "Estudiaron la deflación."
+    },
+    "exampleSynonym": {
+      "word": "caída general de los precios",
+      "text": "Estudiaron la caída general de los precios."
+    }
+  },
+  "delirium-tremens": {
+    "definition": "Forma grave de abstinencia del alcohol. Es una urgencia médica.",
+    "synonyms": [
+      "delirio por abstinencia alcohólica"
+    ],
+    "example": {
+      "word": "delirium tremens",
+      "text": "El médico reconoció el delirium tremens."
+    },
+    "exampleSynonym": {
+      "word": "delirio por abstinencia alcohólica",
+      "text": "El médico reconoció el delirio por abstinencia alcohólica."
+    }
+  },
+  "credito-sindicado": {
+    "definition": "Préstamo concedido por varias entidades financieras juntas.",
+    "synonyms": [
+      "préstamo conjunto"
+    ],
+    "example": {
+      "word": "crédito sindicado",
+      "text": "Solicitó un crédito sindicado."
+    },
+    "exampleSynonym": {
+      "word": "préstamo conjunto",
+      "text": "Solicitó un préstamo conjunto."
+    }
+  },
+  "desembargo": {
+    "definition": "Decisión que libera bienes de un embargo.",
+    "synonyms": [
+      "levantamiento del embargo"
+    ],
+    "example": {
+      "word": "desembargo",
+      "text": "Solicitó el desembargo."
+    },
+    "exampleSynonym": {
+      "word": "levantamiento del embargo",
+      "text": "Solicitó el levantamiento del embargo."
+    }
+  },
+  "desestimacion": {
+    "definition": "Decisión de rechazar una solicitud, demanda o recurso.",
+    "synonyms": [
+      "rechazo"
+    ],
+    "example": {
+      "word": "desestimación",
+      "text": "Recibió la desestimación del recurso."
+    },
+    "exampleSynonym": {
+      "word": "rechazo",
+      "text": "Recibió el rechazo del recurso."
+    }
+  },
+  "desheredacion": {
+    "definition": "Privación de una herencia por una causa admitida por la ley.",
+    "synonyms": [
+      "privación de la herencia"
+    ],
+    "example": {
+      "word": "desheredación",
+      "text": "Estudió la desheredación."
+    },
+    "exampleSynonym": {
+      "word": "privación de la herencia",
+      "text": "Estudió la privación de la herencia."
+    }
+  },
+  "desinformacion": {
+    "definition": "Información falsa o engañosa difundida para inducir a error.",
+    "synonyms": [
+      "información engañosa deliberada"
+    ],
+    "example": {
+      "word": "desinformación",
+      "text": "Denunció la desinformación."
+    },
+    "exampleSynonym": {
+      "word": "información engañosa deliberada",
+      "text": "Denunció la información engañosa deliberada."
+    }
+  },
+  "deslocalizacion": {
+    "definition": "Traslado de una actividad empresarial a otro lugar.",
+    "synonyms": [
+      "traslado de actividad"
+    ],
+    "example": {
+      "word": "deslocalización",
+      "text": "Anunciaron la deslocalización de la fábrica."
+    },
+    "exampleSynonym": {
+      "word": "traslado de actividad",
+      "text": "Anunciaron el traslado de actividad de la fábrica."
+    }
+  },
+  "despenalizacion": {
+    "definition": "Eliminación o reducción de la pena prevista para una conducta.",
+    "synonyms": [
+      "eliminación de la pena"
+    ],
+    "example": {
+      "word": "despenalización",
+      "text": "Debatieron la despenalización."
+    },
+    "exampleSynonym": {
+      "word": "eliminación de la pena",
+      "text": "Debatieron la eliminación de la pena."
+    }
+  },
+  "despoblacion": {
+    "definition": "Reducción del número de habitantes de un lugar.",
+    "synonyms": [
+      "pérdida de población"
+    ],
+    "example": {
+      "word": "despoblación",
+      "text": "Estudiaron la despoblación rural."
+    },
+    "exampleSynonym": {
+      "word": "pérdida de población",
+      "text": "Estudiaron la pérdida de población rural."
+    }
+  },
+  "desregulacion": {
+    "definition": "Reducción de las normas y controles de una actividad.",
+    "synonyms": [
+      "reducción de controles"
+    ],
+    "example": {
+      "word": "desregulación",
+      "text": "Debatieron la desregulación del sector."
+    },
+    "exampleSynonym": {
+      "word": "reducción de controles",
+      "text": "Debatieron la reducción de controles del sector."
+    }
+  },
+  "devengar": {
+    "definition": "Adquirir el derecho a cobrar una cantidad.",
+    "synonyms": [
+      "generar el derecho a cobrar"
+    ],
+    "example": {
+      "word": "devengar",
+      "text": "El trabajo permite devengar intereses."
+    },
+    "exampleSynonym": {
+      "word": "generar el derecho a cobrar",
+      "text": "El trabajo permite generar el derecho a cobrar intereses."
+    }
+  },
+  "diputacion": {
+    "definition": "En España, institución que administra una provincia en ciertos territorios.",
+    "synonyms": [
+      "institución provincial"
+    ],
+    "example": {
+      "word": "diputación",
+      "text": "Acudió a la diputación."
+    },
+    "exampleSynonym": {
+      "word": "institución provincial",
+      "text": "Acudió a la institución provincial."
+    }
+  },
+  "discriminacion-positiva": {
+    "definition": "Medida que apoya a grupos desfavorecidos para reducir barreras.",
+    "synonyms": [
+      "acción afirmativa"
+    ],
+    "example": {
+      "word": "discriminación positiva",
+      "text": "Debatieron la discriminación positiva."
+    },
+    "exampleSynonym": {
+      "word": "acción afirmativa",
+      "text": "Debatieron la acción afirmativa."
+    }
+  },
+  "distopia": {
+    "definition": "Sociedad imaginaria donde la vida es opresiva o injusta.",
+    "synonyms": [
+      "antiutopía"
+    ],
+    "example": {
+      "word": "distopía",
+      "text": "Leyó una distopía."
+    },
+    "exampleSynonym": {
+      "word": "antiutopía",
+      "text": "Leyó una antiutopía."
+    }
+  },
+  "doble-ciego": {
+    "definition": "Ensayo donde participantes y evaluadores desconocen quién recibe cada tratamiento.",
+    "synonyms": [
+      "estudio doblemente enmascarado"
+    ],
+    "example": {
+      "word": "doble ciego",
+      "text": "Realizaron un ensayo doble ciego."
+    },
+    "exampleSynonym": {
+      "word": "estudio doblemente enmascarado",
+      "text": "Realizaron un estudio doblemente enmascarado."
+    }
+  },
+  "dolarizacion": {
+    "definition": "Uso del dólar para pagar o sustituir la moneda nacional.",
+    "synonyms": [
+      "adopción del dólar"
+    ],
+    "example": {
+      "word": "dolarización",
+      "text": "Estudiaron la dolarización."
+    },
+    "exampleSynonym": {
+      "word": "adopción del dólar",
+      "text": "Estudiaron la adopción del dólar."
+    }
+  },
+  "economia-de-escala": {
+    "definition": "Reducción del coste por unidad al producir más.",
+    "synonyms": [
+      "ahorro por producir más"
+    ],
+    "example": {
+      "word": "economía de escala",
+      "text": "Lograron una economía de escala."
+    },
+    "exampleSynonym": {
+      "word": "ahorro por producir más",
+      "text": "Lograron un ahorro por producir más."
+    }
+  },
+  "ejecutoria": {
+    "definition": "Sentencia firme que debe cumplirse.",
+    "synonyms": [
+      "sentencia firme"
+    ],
+    "example": {
+      "word": "ejecutoria",
+      "text": "Consultó la ejecutoria."
+    },
+    "exampleSynonym": {
+      "word": "sentencia firme",
+      "text": "Consultó la sentencia firme."
+    }
+  },
+  "eleccion-anticipada": {
+    "definition": "Votación convocada antes de terminar el mandato en curso.",
+    "synonyms": [
+      "votación anticipada"
+    ],
+    "example": {
+      "word": "elecciones anticipadas",
+      "text": "Anunciaron elecciones anticipadas."
+    },
+    "exampleSynonym": {
+      "word": "votación anticipada",
+      "text": "Anunciaron una votación anticipada."
+    }
+  },
+  "desamortizacion": {
+    "definition": "Proceso histórico de venta de bienes antes vinculados a instituciones o comunidades.",
+    "synonyms": [
+      "venta de bienes amortizados"
+    ],
+    "example": {
+      "word": "desamortización",
+      "text": "Estudió la desamortización."
+    },
+    "exampleSynonym": {
+      "word": "venta de bienes amortizados",
+      "text": "Estudió la venta de bienes amortizados."
+    }
+  },
+  "descentralizacion": {
+    "definition": "Reparto de funciones y poder de decisión entre distintas autoridades.",
+    "synonyms": [
+      "distribución territorial del poder"
+    ],
+    "example": {
+      "word": "descentralización",
+      "text": "Estudiaron la descentralización."
+    },
+    "exampleSynonym": {
+      "word": "distribución territorial del poder",
+      "text": "Estudiaron la distribución territorial del poder."
+    }
+  },
+  "emprestito": {
+    "definition": "Préstamo obtenido mediante la emisión de títulos de deuda.",
+    "synonyms": [
+      "préstamo público"
+    ],
+    "example": {
+      "word": "empréstito",
+      "text": "El Estado emitió un empréstito."
+    },
+    "exampleSynonym": {
+      "word": "préstamo público",
+      "text": "El Estado obtuvo un préstamo público."
+    }
+  },
+  "endoso": {
+    "definition": "Firma que permite transferir un documento de crédito.",
+    "synonyms": [
+      "firma de transferencia"
+    ],
+    "example": {
+      "word": "endoso",
+      "text": "Revisó el endoso del cheque."
+    },
+    "exampleSynonym": {
+      "word": "firma de transferencia",
+      "text": "Revisó la firma de transferencia del cheque."
+    }
+  },
+  "escision": {
+    "definition": "División de un grupo o empresa en partes distintas.",
+    "synonyms": [
+      "separación"
+    ],
+    "example": {
+      "word": "escisión",
+      "text": "Anunciaron la escisión de la empresa."
+    },
+    "exampleSynonym": {
+      "word": "separación",
+      "text": "Anunciaron la separación de la empresa."
+    }
+  },
+  "estanflacion": {
+    "definition": "Situación en que suben los precios y la economía apenas crece.",
+    "synonyms": [
+      "inflación con bajo crecimiento"
+    ],
+    "example": {
+      "word": "estanflación",
+      "text": "Analizaron la estanflación."
+    },
+    "exampleSynonym": {
+      "word": "inflación con bajo crecimiento",
+      "text": "Analizaron la inflación con bajo crecimiento."
+    }
+  },
+  "estenosis": {
+    "definition": "Estrechamiento anormal de un conducto o vaso del cuerpo.",
+    "synonyms": [
+      "estrechamiento"
+    ],
+    "example": {
+      "word": "estenosis",
+      "text": "Detectaron una estenosis."
+    },
+    "exampleSynonym": {
+      "word": "estrechamiento",
+      "text": "Detectaron un estrechamiento."
+    }
+  },
+  "estipulacion": {
+    "definition": "Condición que las partes acuerdan e incluyen en un contrato.",
+    "synonyms": [
+      "condición pactada"
+    ],
+    "example": {
+      "word": "estipulación",
+      "text": "Leyó la estipulación del contrato."
+    },
+    "exampleSynonym": {
+      "word": "condición pactada",
+      "text": "Leyó la condición pactada en el contrato."
+    }
+  },
+  "episiotomia": {
+    "definition": "Corte quirúrgico entre la vagina y el ano durante el parto.",
+    "synonyms": [
+      "corte durante el parto"
+    ],
+    "example": {
+      "word": "episiotomía",
+      "text": "El informe menciona la episiotomía."
+    },
+    "exampleSynonym": {
+      "word": "corte durante el parto",
+      "text": "El informe menciona el corte durante el parto."
+    }
+  },
+  "eurozona": {
+    "definition": "Países de la Unión Europea que usan el euro.",
+    "synonyms": [
+      "zona del euro"
+    ],
+    "example": {
+      "word": "eurozona",
+      "text": "Estudió la eurozona."
+    },
+    "exampleSynonym": {
+      "word": "zona del euro",
+      "text": "Estudió la zona del euro."
+    }
+  },
+  "epidemiologo": {
+    "definition": "Especialista que estudia cómo se distribuyen las enfermedades en la población.",
+    "synonyms": [
+      "especialista en epidemiología"
+    ],
+    "example": {
+      "word": "epidemiólogo",
+      "text": "Consultó al epidemiólogo."
+    },
+    "exampleSynonym": {
+      "word": "especialista en epidemiología",
+      "text": "Consultó al especialista en epidemiología."
+    }
+  },
+  "eviccion": {
+    "definition": "Pérdida de un bien comprado por el derecho anterior de otra persona.",
+    "synonyms": [
+      "privación del bien por derecho anterior"
+    ],
+    "example": {
+      "word": "evicción",
+      "text": "Reclamó por la evicción del inmueble."
+    },
+    "exampleSynonym": {
+      "word": "privación del bien por derecho anterior",
+      "text": "Reclamó por la privación del bien por derecho anterior."
+    }
+  },
+  "expatriacion": {
+    "definition": "Salida de una persona de su país para vivir en otro.",
+    "synonyms": [
+      "residencia en el extranjero"
+    ],
+    "example": {
+      "word": "expatriación",
+      "text": "Habló de su expatriación."
+    },
+    "exampleSynonym": {
+      "word": "residencia en el extranjero",
+      "text": "Habló de su residencia en el extranjero."
+    }
+  },
+  "fecundacion-in-vitro": {
+    "definition": "Unión de un óvulo y un espermatozoide en un laboratorio.",
+    "synonyms": [
+      "fecundación extracorpórea"
+    ],
+    "example": {
+      "word": "fecundación in vitro",
+      "text": "Recibió tratamiento de fecundación in vitro."
+    },
+    "exampleSynonym": {
+      "word": "fecundación extracorpórea",
+      "text": "Recibió tratamiento de fecundación extracorpórea."
+    }
+  }
+}
