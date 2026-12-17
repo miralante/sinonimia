@@ -6253,9 +6253,7 @@
   },
   {
     "entry": "cebadura",
-    "remove": [
-      "porción de yerba para el mate"
-    ],
+    "remove": [],
     "unset": [
       "exampleSynonym"
     ],
@@ -9995,9 +9993,7 @@
   },
   {
     "entry": "desmentido",
-    "remove": [
-      "desmentida"
-    ],
+    "remove": [],
     "set": {}
   },
   {
@@ -255087,9 +255083,7 @@
   },
   {
     "entry": "chapotear",
-    "remove": [
-      "chacualear"
-    ],
+    "remove": [],
     "set": {}
   },
   {
@@ -255416,11 +255410,7 @@
   },
   {
     "entry": "chapear",
-    "remove": [
-      "desbrozar",
-      "chacolear",
-      "prosperar"
-    ],
+    "remove": [],
     "set": {
       "definition": "Cubrir algo con una chapa fina. Dicho de una herradura, hacer ruido porque está floja o le faltan clavos.",
       "synonyms": [

@@ -1,0 +1,1402 @@
+{
+  "benignidad": {
+    "definition": "Bondad o amabilidad. También puede indicar que algo causa poco daño.",
+    "synonyms": [
+      "bondad"
+    ],
+    "example": {
+      "word": "benignidad",
+      "text": "Agradeció la benignidad de su trato."
+    },
+    "exampleSynonym": {
+      "word": "bondad",
+      "text": "Agradeció la bondad de su trato."
+    }
+  },
+  "bronceadura": {
+    "definition": "Color moreno que toma la piel con el sol.",
+    "synonyms": [
+      "bronceado"
+    ],
+    "example": {
+      "word": "bronceadura",
+      "text": "Notó la bronceadura de sus brazos."
+    },
+    "exampleSynonym": {
+      "word": "bronceado",
+      "text": "Notó el bronceado de sus brazos."
+    }
+  },
+  "broncear": {
+    "definition": "Dar color de bronce a algo o a la piel.",
+    "synonyms": [
+      "dar color moreno"
+    ],
+    "example": {
+      "word": "broncear",
+      "text": "El sol empezó a broncear su piel."
+    },
+    "exampleSynonym": {
+      "word": "dar color moreno",
+      "text": "El sol empezó a dar color moreno a su piel."
+    }
+  },
+  "candar": {
+    "definition": "Cerrar con llave. En algunas zonas también significa helarse el agua.",
+    "synonyms": [
+      "cerrar con llave"
+    ],
+    "example": {
+      "word": "candar",
+      "text": "Decidió candar la puerta."
+    },
+    "exampleSynonym": {
+      "word": "cerrar con llave",
+      "text": "Decidió cerrar con llave la puerta."
+    }
+  },
+  "candidez": {
+    "definition": "Sencillez y falta de malicia. También puede indicar que alguien cree demasiado.",
+    "synonyms": [
+      "ingenuidad"
+    ],
+    "example": {
+      "word": "candidez",
+      "text": "Habló con candidez."
+    },
+    "exampleSynonym": {
+      "word": "ingenuidad",
+      "text": "Habló con ingenuidad."
+    }
+  },
+  "canillado": {
+    "definition": "Que tiene rayas o zonas desiguales por fallos del tejido.",
+    "synonyms": [
+      "acanillado"
+    ],
+    "example": {
+      "word": "canillado",
+      "text": "Compró un tejido canillado."
+    },
+    "exampleSynonym": {
+      "word": "acanillado",
+      "text": "Compró un tejido acanillado."
+    }
+  },
+  "canonico": {
+    "definition": "Que sigue un modelo aceptado. También describe algo conforme a las normas de la Iglesia.",
+    "synonyms": [
+      "conforme al canon"
+    ],
+    "example": {
+      "word": "canónico",
+      "text": "Leyó un libro canónico."
+    },
+    "exampleSynonym": {
+      "word": "conforme al canon",
+      "text": "Leyó un libro conforme al canon."
+    }
+  },
+  "cantora": {
+    "definition": "Mujer que canta, especialmente como oficio. También describe aves de canto variado.",
+    "synonyms": [
+      "cantante"
+    ],
+    "example": {
+      "word": "cantora",
+      "text": "La cantora empezó su canción."
+    },
+    "exampleSynonym": {
+      "word": "cantante",
+      "text": "La cantante empezó su canción."
+    }
+  },
+  "cantoso": {
+    "definition": "Que tiene muchas piedras pequeñas, si se habla de un terreno.",
+    "synonyms": [
+      "pedregoso"
+    ],
+    "example": {
+      "word": "cantoso",
+      "text": "Cruzaron un suelo cantoso."
+    },
+    "exampleSynonym": {
+      "word": "pedregoso",
+      "text": "Cruzaron un suelo pedregoso."
+    }
+  },
+  "caramilloso": {
+    "definition": "Que se molesta por cosas pequeñas. Se usa en algunas regiones.",
+    "synonyms": [
+      "quisquilloso"
+    ],
+    "example": {
+      "word": "caramilloso",
+      "text": "Era un vecino caramilloso."
+    },
+    "exampleSynonym": {
+      "word": "quisquilloso",
+      "text": "Era un vecino quisquilloso."
+    }
+  },
+  "carboneo": {
+    "definition": "Fabricación de carbón vegetal a partir de madera.",
+    "synonyms": [
+      "producción de carbón vegetal"
+    ],
+    "example": {
+      "word": "carboneo",
+      "text": "Aprendió el carboneo."
+    },
+    "exampleSynonym": {
+      "word": "producción de carbón vegetal",
+      "text": "Aprendió la producción de carbón vegetal."
+    }
+  },
+  "carda": {
+    "definition": "Trabajo de desenredar fibras. También es la herramienta usada para hacerlo.",
+    "synonyms": [
+      "cardado"
+    ],
+    "example": {
+      "word": "carda",
+      "text": "Terminó la carda de la lana."
+    },
+    "exampleSynonym": {
+      "word": "cardado",
+      "text": "Terminó el cardado de la lana."
+    }
+  },
+  "cardado": {
+    "definition": "Trabajo de desenredar fibras para preparar el hilo.",
+    "synonyms": [
+      "cardadura"
+    ],
+    "example": {
+      "word": "cardado",
+      "text": "Empezó el cardado de la lana."
+    },
+    "exampleSynonym": {
+      "word": "cardadura",
+      "text": "Empezó la cardadura de la lana."
+    }
+  },
+  "carenadura": {
+    "definition": "Reparación del casco de un barco.",
+    "synonyms": [
+      "carenado"
+    ],
+    "example": {
+      "word": "carenadura",
+      "text": "Terminó la carenadura del barco."
+    },
+    "exampleSynonym": {
+      "word": "carenado",
+      "text": "Terminó el carenado del barco."
+    }
+  },
+  "cargoso": {
+    "definition": "Que resulta molesto o pesado. También describe algo que causa gastos.",
+    "synonyms": [
+      "pesado"
+    ],
+    "example": {
+      "word": "cargoso",
+      "text": "Era un asunto cargoso."
+    },
+    "exampleSynonym": {
+      "word": "pesado",
+      "text": "Era un asunto pesado."
+    }
+  },
+  "carochar": {
+    "definition": "Poner huevos, si se habla de ciertos insectos.",
+    "synonyms": [
+      "poner huevos"
+    ],
+    "example": {
+      "word": "carochar",
+      "text": "El insecto empezó a carochar."
+    },
+    "exampleSynonym": {
+      "word": "poner huevos",
+      "text": "El insecto empezó a poner huevos."
+    }
+  },
+  "caroncharse": {
+    "definition": "Llenarse la madera de carcoma. Se usa en Salamanca.",
+    "synonyms": [
+      "carcomerse"
+    ],
+    "example": {
+      "word": "caroncharse",
+      "text": "La madera empezó a caroncharse."
+    },
+    "exampleSynonym": {
+      "word": "carcomerse",
+      "text": "La madera empezó a carcomerse."
+    }
+  },
+  "carrochar": {
+    "definition": "Poner sus huevos, si se habla de un insecto.",
+    "synonyms": [
+      "poner huevos"
+    ],
+    "example": {
+      "word": "carrochar",
+      "text": "El insecto empezó a carrochar."
+    },
+    "exampleSynonym": {
+      "word": "poner huevos",
+      "text": "El insecto empezó a poner huevos."
+    }
+  },
+  "carrucar": {
+    "definition": "Moverse rápidamente, si se habla de una peonza. Se usa en Salamanca.",
+    "synonyms": [
+      "correr"
+    ],
+    "example": {
+      "word": "carrucar",
+      "text": "La peonza empezó a carrucar."
+    },
+    "exampleSynonym": {
+      "word": "correr",
+      "text": "La peonza empezó a correr."
+    }
+  },
+  "caseoso": {
+    "definition": "Parecido al queso o relacionado con él. En medicina describe tejidos de aspecto similar.",
+    "synonyms": [
+      "parecido al queso"
+    ],
+    "example": {
+      "word": "caseoso",
+      "text": "El tejido tenía aspecto caseoso."
+    },
+    "exampleSynonym": {
+      "word": "parecido al queso",
+      "text": "El tejido tenía un aspecto parecido al queso."
+    }
+  },
+  "castaneteo": {
+    "definition": "Golpeteo repetido, especialmente de los dientes.",
+    "synonyms": [
+      "castañeteo"
+    ],
+    "example": {
+      "word": "castañeteo",
+      "text": "Oyó el castañeteo de sus dientes."
+    },
+    "exampleSynonym": {
+      "word": "castañeteo",
+      "text": "Oyó el castañeteo de sus dientes."
+    }
+  },
+  "casto": {
+    "definition": "Que se abstiene de relaciones sexuales o evita lo sensual.",
+    "synonyms": [
+      "pudoroso"
+    ],
+    "example": {
+      "word": "casto",
+      "text": "Llevó un estilo casto."
+    },
+    "exampleSynonym": {
+      "word": "pudoroso",
+      "text": "Llevó un estilo pudoroso."
+    }
+  },
+  "casuistico": {
+    "definition": "Relacionado con el estudio de casos concretos. También describe normas muy detalladas.",
+    "synonyms": [
+      "muy detallado"
+    ],
+    "example": {
+      "word": "casuístico",
+      "text": "Era un reglamento casuístico."
+    },
+    "exampleSynonym": {
+      "word": "muy detallado",
+      "text": "Era un reglamento muy detallado."
+    }
+  },
+  "categorematico": {
+    "definition": "Dicho de una palabra, que tiene significado por sí sola. Se usa en lógica.",
+    "synonyms": [
+      "con significado propio"
+    ],
+    "example": {
+      "word": "categoremático",
+      "text": "Analizó un término categoremático."
+    },
+    "exampleSynonym": {
+      "word": "con significado propio",
+      "text": "Analizó un término con significado propio."
+    }
+  },
+  "cativo": {
+    "definition": "En Galicia, de poco valor o malas cualidades. También puede nombrar a un niño pequeño.",
+    "synonyms": [
+      "niño pequeño"
+    ],
+    "example": {
+      "word": "cativo",
+      "text": "Llamó al cativo."
+    },
+    "exampleSynonym": {
+      "word": "niño pequeño",
+      "text": "Llamó al niño pequeño."
+    }
+  },
+  "caudado": {
+    "definition": "En los escudos, describe una estrella o cometa con una cola distinta.",
+    "synonyms": [
+      "con cola"
+    ],
+    "example": {
+      "word": "caudado",
+      "text": "Dibujó un cometa caudado."
+    },
+    "exampleSynonym": {
+      "word": "con cola",
+      "text": "Dibujó un cometa con cola."
+    }
+  },
+  "caudato": {
+    "definition": "En los escudos, describe una estrella o cometa con una cola distinta.",
+    "synonyms": [
+      "caudado"
+    ],
+    "example": {
+      "word": "caudato",
+      "text": "Vio un cometa caudato."
+    },
+    "exampleSynonym": {
+      "word": "caudado",
+      "text": "Vio un cometa caudado."
+    }
+  },
+  "cavernoso": {
+    "definition": "Que tiene cavidades o se parece a una cueva. Una voz cavernosa suena grave y hueca.",
+    "synonyms": [
+      "hueco"
+    ],
+    "example": {
+      "word": "cavernoso",
+      "text": "Tenía un sonido cavernoso."
+    },
+    "exampleSynonym": {
+      "word": "hueco",
+      "text": "Tenía un sonido hueco."
+    }
+  },
+  "cebadura": {
+    "definition": "Acción de cebar o cebarse.",
+    "synonyms": [
+      "ceba"
+    ],
+    "example": {
+      "word": "cebadura",
+      "text": "Terminó la cebadura del animal."
+    },
+    "exampleSynonym": {
+      "word": "ceba",
+      "text": "Terminó la ceba del animal."
+    }
+  },
+  "cejar": {
+    "definition": "Retroceder o ceder en un empeño.",
+    "synonyms": [
+      "retroceder"
+    ],
+    "example": {
+      "word": "cejar",
+      "text": "No quiso cejar en su intento."
+    },
+    "exampleSynonym": {
+      "word": "retroceder",
+      "text": "No quiso retroceder en su intento."
+    }
+  },
+  "cementero": {
+    "definition": "Relacionado con el cemento o su fabricación.",
+    "synonyms": [
+      "del cemento"
+    ],
+    "example": {
+      "word": "cementero",
+      "text": "Visitó el sector cementero."
+    },
+    "exampleSynonym": {
+      "word": "del cemento",
+      "text": "Visitó el sector del cemento."
+    }
+  },
+  "centellear": {
+    "definition": "Emitir destellos breves de luz. También describe ojos que brillan intensamente.",
+    "synonyms": [
+      "destellar"
+    ],
+    "example": {
+      "word": "centellear",
+      "text": "Las luces empezaron a centellear."
+    },
+    "exampleSynonym": {
+      "word": "destellar",
+      "text": "Las luces empezaron a destellar."
+    }
+  },
+  "cerner": {
+    "definition": "Separar partículas finas con un tamiz. También describe un ave que se mantiene en el aire.",
+    "synonyms": [
+      "tamizar"
+    ],
+    "example": {
+      "word": "cerner",
+      "text": "Decidió cerner la harina."
+    },
+    "exampleSynonym": {
+      "word": "tamizar",
+      "text": "Decidió tamizar la harina."
+    }
+  },
+  "cerval": {
+    "definition": "Relacionado con el ciervo. En «miedo cerval», significa muy grande.",
+    "synonyms": [
+      "cervino"
+    ],
+    "example": {
+      "word": "cerval",
+      "text": "Describió un animal cerval."
+    },
+    "exampleSynonym": {
+      "word": "cervino",
+      "text": "Describió un animal cervino."
+    }
+  },
+  "cervuno": {
+    "definition": "Relacionado con el ciervo o parecido a él.",
+    "synonyms": [
+      "cerval"
+    ],
+    "example": {
+      "word": "cervuno",
+      "text": "Tenía un aspecto cervuno."
+    },
+    "exampleSynonym": {
+      "word": "cerval",
+      "text": "Tenía un aspecto cerval."
+    }
+  },
+  "cetrino": {
+    "definition": "De color amarillo verdoso. También describe una expresión pálida y triste.",
+    "synonyms": [
+      "amarillento"
+    ],
+    "example": {
+      "word": "cetrino",
+      "text": "Tenía el rostro cetrino."
+    },
+    "exampleSynonym": {
+      "word": "amarillento",
+      "text": "Tenía el rostro amarillento."
+    }
+  },
+  "chapear": {
+    "definition": "Cubrir algo con una chapa fina.",
+    "synonyms": [
+      "chapar"
+    ],
+    "example": {
+      "word": "chapear",
+      "text": "Decidió chapear la superficie."
+    },
+    "exampleSynonym": {
+      "word": "chapar",
+      "text": "Decidió chapar la superficie."
+    }
+  },
+  "chapotear": {
+    "definition": "Hacer ruido al mover manos o pies en agua o barro.",
+    "synonyms": [
+      "chapalear"
+    ],
+    "example": {
+      "word": "chapotear",
+      "text": "Los niños salieron a chapotear."
+    },
+    "exampleSynonym": {
+      "word": "chapalear",
+      "text": "Los niños salieron a chapalear."
+    }
+  },
+  "charlataneria": {
+    "definition": "Costumbre de hablar mucho y sin sustancia.",
+    "synonyms": [
+      "palabrería"
+    ],
+    "example": {
+      "word": "charlatanería",
+      "text": "Se cansó de su charlatanería."
+    },
+    "exampleSynonym": {
+      "word": "palabrería",
+      "text": "Se cansó de su palabrería."
+    }
+  },
+  "chifladura": {
+    "definition": "Manía o preocupación poco razonable.",
+    "synonyms": [
+      "manía"
+    ],
+    "example": {
+      "word": "chifladura",
+      "text": "Tenía una chifladura por los relojes."
+    },
+    "exampleSynonym": {
+      "word": "manía",
+      "text": "Tenía una manía por los relojes."
+    }
+  },
+  "chirreo": {
+    "definition": "Sonido agudo y repetido, como el de una pieza al rozar.",
+    "synonyms": [
+      "chirrido"
+    ],
+    "example": {
+      "word": "chirreo",
+      "text": "Oyó el chirreo de la puerta."
+    },
+    "exampleSynonym": {
+      "word": "chirrido",
+      "text": "Oyó el chirrido de la puerta."
+    }
+  },
+  "chirriar": {
+    "definition": "Hacer un sonido agudo y desagradable al rozar o moverse.",
+    "synonyms": [
+      "rechinar"
+    ],
+    "example": {
+      "word": "chirriar",
+      "text": "La puerta empezó a chirriar."
+    },
+    "exampleSynonym": {
+      "word": "rechinar",
+      "text": "La puerta empezó a rechinar."
+    }
+  },
+  "cimbreo": {
+    "definition": "Movimiento de un lado a otro de algo flexible.",
+    "synonyms": [
+      "oscilación"
+    ],
+    "example": {
+      "word": "cimbreo",
+      "text": "Notó el cimbreo de la rama."
+    },
+    "exampleSynonym": {
+      "word": "oscilación",
+      "text": "Notó la oscilación de la rama."
+    }
+  },
+  "cincelado": {
+    "definition": "Trabajo hecho con un cincel. También es la superficie trabajada así.",
+    "synonyms": [
+      "talla a cincel"
+    ],
+    "example": {
+      "word": "cincelado",
+      "text": "Admiró el cincelado de la piedra."
+    },
+    "exampleSynonym": {
+      "word": "talla a cincel",
+      "text": "Admiró la talla a cincel de la piedra."
+    }
+  },
+  "cinzolin": {
+    "definition": "De color violeta rojizo. Es una palabra poco usada.",
+    "synonyms": [
+      "violeta rojizo"
+    ],
+    "example": {
+      "word": "cinzolín",
+      "text": "Eligió un tono cinzolín."
+    },
+    "exampleSynonym": {
+      "word": "violeta rojizo",
+      "text": "Eligió un tono violeta rojizo."
+    }
+  },
+  "corporalidad": {
+    "definition": "Presencia física de una persona o algo que tiene cuerpo.",
+    "synonyms": [
+      "presencia física"
+    ],
+    "example": {
+      "word": "corporalidad",
+      "text": "Estudió la corporalidad del personaje."
+    },
+    "exampleSynonym": {
+      "word": "presencia física",
+      "text": "Estudió la presencia física del personaje."
+    }
+  },
+  "culebreo": {
+    "definition": "Movimiento que sigue curvas de un lado a otro.",
+    "synonyms": [
+      "serpenteo"
+    ],
+    "example": {
+      "word": "culebreo",
+      "text": "Observó el culebreo del camino."
+    },
+    "exampleSynonym": {
+      "word": "serpenteo",
+      "text": "Observó el serpenteo del camino."
+    }
+  },
+  "culeca": {
+    "definition": "Que está empollando, si se habla de un ave. Se usa en algunas regiones.",
+    "synonyms": [
+      "clueca"
+    ],
+    "example": {
+      "word": "culeca",
+      "text": "La gallina estaba culeca."
+    },
+    "exampleSynonym": {
+      "word": "clueca",
+      "text": "La gallina estaba clueca."
+    }
+  },
+  "cultedad": {
+    "definition": "Estilo que busca parecer muy culto y resulta poco natural. A veces se dice en broma.",
+    "synonyms": [
+      "cultería"
+    ],
+    "example": {
+      "word": "cultedad",
+      "text": "Criticó la cultedad del texto."
+    },
+    "exampleSynonym": {
+      "word": "cultería",
+      "text": "Criticó la cultería del texto."
+    }
+  },
+  "culterano": {
+    "definition": "Que usa un estilo literario lleno de adornos y palabras difíciles.",
+    "synonyms": [
+      "gongorino"
+    ],
+    "example": {
+      "word": "culterano",
+      "text": "Leyó un poema culterano."
+    },
+    "exampleSynonym": {
+      "word": "gongorino",
+      "text": "Leyó un poema gongorino."
+    }
+  },
+  "culteria": {
+    "definition": "Estilo literario que usa palabras difíciles y muchos adornos.",
+    "synonyms": [
+      "cultedad"
+    ],
+    "example": {
+      "word": "cultería",
+      "text": "Criticó la cultería del poema."
+    },
+    "exampleSynonym": {
+      "word": "cultedad",
+      "text": "Criticó la cultedad del poema."
+    }
+  },
+  "cundidor": {
+    "definition": "Que rinde mucho o permite aprovechar bien algo.",
+    "synonyms": [
+      "rendidor"
+    ],
+    "example": {
+      "word": "cundidor",
+      "text": "Era un material cundidor."
+    },
+    "exampleSynonym": {
+      "word": "rendidor",
+      "text": "Era un material rendidor."
+    }
+  },
+  "cursar": {
+    "definition": "Estudiar una materia o tramitar un documento. También significa recorrer un lugar o desarrollarse una enfermedad.",
+    "synonyms": [
+      "estudiar"
+    ],
+    "example": {
+      "word": "cursar",
+      "text": "Decidió cursar la materia."
+    },
+    "exampleSynonym": {
+      "word": "estudiar",
+      "text": "Decidió estudiar la materia."
+    }
+  },
+  "cursileria": {
+    "definition": "Manera de intentar parecer elegante que resulta poco natural.",
+    "synonyms": [
+      "afectación"
+    ],
+    "example": {
+      "word": "cursilería",
+      "text": "Le molestó su cursilería."
+    },
+    "exampleSynonym": {
+      "word": "afectación",
+      "text": "Le molestó su afectación."
+    }
+  },
+  "curtido": {
+    "definition": "Que tiene experiencia y está acostumbrado a las dificultades.",
+    "synonyms": [
+      "experimentado"
+    ],
+    "example": {
+      "word": "curtido",
+      "text": "Era un viajero curtido."
+    },
+    "exampleSynonym": {
+      "word": "experimentado",
+      "text": "Era un viajero experimentado."
+    }
+  },
+  "curtir": {
+    "definition": "Preparar la piel de un animal para usarla. También puede significar acostumbrar a alguien a las dificultades.",
+    "synonyms": [
+      "adobar"
+    ],
+    "example": {
+      "word": "curtir",
+      "text": "Aprendió a curtir la piel."
+    },
+    "exampleSynonym": {
+      "word": "adobar",
+      "text": "Aprendió a adobar la piel."
+    }
+  },
+  "dantesco": {
+    "definition": "Relacionado con Dante o su obra. También describe algo que causa mucho espanto.",
+    "synonyms": [
+      "espantosa"
+    ],
+    "example": {
+      "word": "dantesca",
+      "text": "Describió una escena dantesca."
+    },
+    "exampleSynonym": {
+      "word": "espantosa",
+      "text": "Describió una escena espantosa."
+    }
+  },
+  "datar": {
+    "definition": "Poner una fecha a algo o averiguar de cuándo es.",
+    "synonyms": [
+      "fechar"
+    ],
+    "example": {
+      "word": "datar",
+      "text": "Intentó datar el documento."
+    },
+    "exampleSynonym": {
+      "word": "fechar",
+      "text": "Intentó fechar el documento."
+    }
+  },
+  "decantador": {
+    "definition": "Recipiente que permite separar sustancias depositadas en el fondo.",
+    "synonyms": [
+      "recipiente de separación"
+    ],
+    "example": {
+      "word": "decantador",
+      "text": "Usó un decantador."
+    },
+    "exampleSynonym": {
+      "word": "recipiente de separación",
+      "text": "Usó un recipiente de separación."
+    }
+  },
+  "decapante": {
+    "definition": "Producto que sirve para quitar pintura u otras capas de una superficie.",
+    "synonyms": [
+      "removedor de pintura"
+    ],
+    "example": {
+      "word": "decapante",
+      "text": "Aplicó un decapante."
+    },
+    "exampleSynonym": {
+      "word": "removedor de pintura",
+      "text": "Aplicó un removedor de pintura."
+    }
+  },
+  "decumbente": {
+    "definition": "Que debe permanecer en cama por enfermedad.",
+    "synonyms": [
+      "postrado"
+    ],
+    "example": {
+      "word": "decumbente",
+      "text": "El paciente seguía decumbente."
+    },
+    "exampleSynonym": {
+      "word": "postrado",
+      "text": "El paciente seguía postrado."
+    }
+  },
+  "delgadez": {
+    "definition": "Poco grosor o volumen de una persona o cosa.",
+    "synonyms": [
+      "finura"
+    ],
+    "example": {
+      "word": "delgadez",
+      "text": "Observó la delgadez de la lámina."
+    },
+    "exampleSynonym": {
+      "word": "finura",
+      "text": "Observó la finura de la lámina."
+    }
+  },
+  "demudar": {
+    "definition": "Cambiar algo. También describe un cambio repentino en la cara o su expresión.",
+    "synonyms": [
+      "cambiar"
+    ],
+    "example": {
+      "word": "demudar",
+      "text": "El gesto empezó a demudar."
+    },
+    "exampleSynonym": {
+      "word": "cambiar",
+      "text": "El gesto empezó a cambiar."
+    }
+  },
+  "denegrido": {
+    "definition": "De color muy oscuro, casi negro.",
+    "synonyms": [
+      "negruzco"
+    ],
+    "example": {
+      "word": "denegrido",
+      "text": "Tenía un tono denegrido."
+    },
+    "exampleSynonym": {
+      "word": "negruzco",
+      "text": "Tenía un tono negruzco."
+    }
+  },
+  "denegrir": {
+    "definition": "Hacer que algo se vuelva negro u oscuro.",
+    "synonyms": [
+      "ennegrecer"
+    ],
+    "example": {
+      "word": "denegrir",
+      "text": "El humo puede denegrir la pared."
+    },
+    "exampleSynonym": {
+      "word": "ennegrecer",
+      "text": "El humo puede ennegrecer la pared."
+    }
+  },
+  "denticonejuno": {
+    "definition": "Dicho de un caballo, que tiene dientes pequeños, blancos e iguales.",
+    "synonyms": [
+      "de dientes pequeños"
+    ],
+    "example": {
+      "word": "denticonejuno",
+      "text": "Era un caballo denticonejuno."
+    },
+    "exampleSynonym": {
+      "word": "de dientes pequeños",
+      "text": "Era un caballo de dientes pequeños."
+    }
+  },
+  "depredar": {
+    "definition": "Robar o saquear causando daños. También describe a animales que cazan para alimentarse.",
+    "synonyms": [
+      "saquear"
+    ],
+    "example": {
+      "word": "depredar",
+      "text": "Decidieron depredar la zona."
+    },
+    "exampleSynonym": {
+      "word": "saquear",
+      "text": "Decidieron saquear la zona."
+    }
+  },
+  "depurativo": {
+    "definition": "Que ayuda a eliminar sustancias del organismo. Se usa para describir ciertos productos.",
+    "synonyms": [
+      "depurador"
+    ],
+    "example": {
+      "word": "depurativo",
+      "text": "Lo anunciaban como un producto depurativo."
+    },
+    "exampleSynonym": {
+      "word": "depurador",
+      "text": "Lo anunciaban como un producto depurador."
+    }
+  },
+  "derogable": {
+    "definition": "Que se puede dejar sin efecto, si se habla de una ley.",
+    "synonyms": [
+      "que se puede derogar"
+    ],
+    "example": {
+      "word": "derogable",
+      "text": "Era una ley derogable."
+    },
+    "exampleSynonym": {
+      "word": "que se puede derogar",
+      "text": "Era una ley que se puede derogar."
+    }
+  },
+  "desafinar": {
+    "definition": "Perder el tono correcto al cantar o tocar. También puede significar decir algo inoportuno.",
+    "synonyms": [
+      "desentonar"
+    ],
+    "example": {
+      "word": "desafinar",
+      "text": "La voz empezó a desafinar."
+    },
+    "exampleSynonym": {
+      "word": "desentonar",
+      "text": "La voz empezó a desentonar."
+    }
+  },
+  "desaforado": {
+    "definition": "Que se sale de lo normal por su tamaño o intensidad. También describe a quien actúa sin respetar las normas.",
+    "synonyms": [
+      "desmedido"
+    ],
+    "example": {
+      "word": "desaforado",
+      "text": "Se oyó un grito desaforado."
+    },
+    "exampleSynonym": {
+      "word": "desmedido",
+      "text": "Se oyó un grito desmedido."
+    }
+  },
+  "desapacible": {
+    "definition": "Que resulta desagradable. También describe un tiempo inestable o frío.",
+    "synonyms": [
+      "desagradable"
+    ],
+    "example": {
+      "word": "desapacible",
+      "text": "Hacía un tiempo desapacible."
+    },
+    "exampleSynonym": {
+      "word": "desagradable",
+      "text": "Hacía un tiempo desagradable."
+    }
+  },
+  "desarreglado": {
+    "definition": "Que vive con excesos o tiene sus cosas sin orden.",
+    "synonyms": [
+      "desordenado"
+    ],
+    "example": {
+      "word": "desarreglado",
+      "text": "Era muy desarreglado con sus cosas."
+    },
+    "exampleSynonym": {
+      "word": "desordenado",
+      "text": "Era muy desordenado con sus cosas."
+    }
+  },
+  "desarrugadura": {
+    "definition": "Acción de quitar las arrugas de algo.",
+    "synonyms": [
+      "desarrugamiento"
+    ],
+    "example": {
+      "word": "desarrugadura",
+      "text": "Terminó la desarrugadura de la tela."
+    },
+    "exampleSynonym": {
+      "word": "desarrugamiento",
+      "text": "Terminó el desarrugamiento de la tela."
+    }
+  },
+  "desarticular": {
+    "definition": "Separar piezas o partes unidas. También puede significar desorganizar algo.",
+    "synonyms": [
+      "dislocar"
+    ],
+    "example": {
+      "word": "desarticular",
+      "text": "El movimiento puede desarticular la unión."
+    },
+    "exampleSynonym": {
+      "word": "dislocar",
+      "text": "El movimiento puede dislocar la unión."
+    }
+  },
+  "desastrado": {
+    "definition": "Que viste con descuido o lleva ropa rota. También puede significar desgraciado.",
+    "synonyms": [
+      "desaliñado"
+    ],
+    "example": {
+      "word": "desastrado",
+      "text": "Llegó con aspecto desastrado."
+    },
+    "exampleSynonym": {
+      "word": "desaliñado",
+      "text": "Llegó con aspecto desaliñado."
+    }
+  },
+  "desatadura": {
+    "definition": "Acción de soltar algo que estaba atado.",
+    "synonyms": [
+      "desatamiento"
+    ],
+    "example": {
+      "word": "desatadura",
+      "text": "Terminó la desatadura de las cuerdas."
+    },
+    "exampleSynonym": {
+      "word": "desatamiento",
+      "text": "Terminó el desatamiento de las cuerdas."
+    }
+  },
+  "desatento": {
+    "definition": "Que no presta atención o trata a otros sin cortesía.",
+    "synonyms": [
+      "distraído"
+    ],
+    "example": {
+      "word": "desatento",
+      "text": "Estaba desatento durante la charla."
+    },
+    "exampleSynonym": {
+      "word": "distraído",
+      "text": "Estaba distraído durante la charla."
+    }
+  },
+  "desazonado": {
+    "definition": "Que siente inquietud. También describe una tierra poco preparada para cultivarla.",
+    "synonyms": [
+      "inquieto"
+    ],
+    "example": {
+      "word": "desazonado",
+      "text": "Parecía desazonado por la noticia."
+    },
+    "exampleSynonym": {
+      "word": "inquieto",
+      "text": "Parecía inquieto por la noticia."
+    }
+  },
+  "desbalagar": {
+    "definition": "Esparcir cosas o separar a personas de un grupo.",
+    "synonyms": [
+      "esparcir"
+    ],
+    "example": {
+      "word": "desbalagar",
+      "text": "Empezaron a desbalagar las hojas."
+    },
+    "exampleSynonym": {
+      "word": "esparcir",
+      "text": "Empezaron a esparcir las hojas."
+    }
+  },
+  "desbravar": {
+    "definition": "Calmar al ganado bravo. También puede significar perder fuerza una bebida.",
+    "synonyms": [
+      "amansar"
+    ],
+    "example": {
+      "word": "desbravar",
+      "text": "Intentó desbravar el ganado."
+    },
+    "exampleSynonym": {
+      "word": "amansar",
+      "text": "Intentó amansar el ganado."
+    }
+  },
+  "descamar": {
+    "definition": "Quitar las escamas de un pez. También se usa cuando la piel pierde pequeñas láminas.",
+    "synonyms": [
+      "quitar las escamas"
+    ],
+    "example": {
+      "word": "descamar",
+      "text": "Decidió descamar el pez."
+    },
+    "exampleSynonym": {
+      "word": "quitar las escamas",
+      "text": "Decidió quitar las escamas del pez."
+    }
+  },
+  "descarnado": {
+    "definition": "Sin carne. También describe algo desagradable que se cuenta sin suavizarlo.",
+    "synonyms": [
+      "crudo"
+    ],
+    "example": {
+      "word": "descarnado",
+      "text": "Hizo un relato descarnado."
+    },
+    "exampleSynonym": {
+      "word": "crudo",
+      "text": "Hizo un relato crudo."
+    }
+  },
+  "descarnadura": {
+    "definition": "Acción de separar la carne del hueso.",
+    "synonyms": [
+      "descarnamiento"
+    ],
+    "example": {
+      "word": "descarnadura",
+      "text": "Terminó la descarnadura."
+    },
+    "exampleSynonym": {
+      "word": "descarnamiento",
+      "text": "Terminó el descarnamiento."
+    }
+  },
+  "descarriar": {
+    "definition": "Apartar a alguien del camino o del grupo. También puede significar perder el rumbo.",
+    "synonyms": [
+      "extraviar"
+    ],
+    "example": {
+      "word": "descarriar",
+      "text": "No quiso descarriar al grupo."
+    },
+    "exampleSynonym": {
+      "word": "extraviar",
+      "text": "No quiso extraviar al grupo."
+    }
+  },
+  "descarrilar": {
+    "definition": "Salirse de los raíles un tren o un vehículo parecido.",
+    "synonyms": [
+      "salirse de los raíles"
+    ],
+    "example": {
+      "word": "descarrilar",
+      "text": "El tren pudo descarrilar."
+    },
+    "exampleSynonym": {
+      "word": "salirse de los raíles",
+      "text": "El tren pudo salirse de los raíles."
+    }
+  },
+  "descomponer": {
+    "definition": "Desordenar o separar las partes de algo. También puede significar estropear o perder la calma.",
+    "synonyms": [
+      "desordenar"
+    ],
+    "example": {
+      "word": "descomponer",
+      "text": "No quiso descomponer el montón."
+    },
+    "exampleSynonym": {
+      "word": "desordenar",
+      "text": "No quiso desordenar el montón."
+    }
+  },
+  "descorrer": {
+    "definition": "Quitar una cortina de delante de algo.",
+    "synonyms": [
+      "retirar"
+    ],
+    "example": {
+      "word": "descorrer",
+      "text": "Decidió descorrer la cortina."
+    },
+    "exampleSynonym": {
+      "word": "retirar",
+      "text": "Decidió retirar la cortina."
+    }
+  },
+  "descreido": {
+    "definition": "Que no cree algo o ha perdido la fe.",
+    "synonyms": [
+      "incrédulo"
+    ],
+    "example": {
+      "word": "descreído",
+      "text": "Se mostraba descreído."
+    },
+    "exampleSynonym": {
+      "word": "incrédulo",
+      "text": "Se mostraba incrédulo."
+    }
+  },
+  "desdecir": {
+    "definition": "Negar lo que se ha dicho. También puede significar no encajar con algo.",
+    "synonyms": [
+      "desmentir"
+    ],
+    "example": {
+      "word": "desdecir",
+      "text": "Quiso desdecir sus palabras."
+    },
+    "exampleSynonym": {
+      "word": "desmentir",
+      "text": "Quiso desmentir sus palabras."
+    }
+  },
+  "desembarazado": {
+    "definition": "Libre de obstáculos o preocupaciones. También describe a alguien que actúa con soltura.",
+    "synonyms": [
+      "libre"
+    ],
+    "example": {
+      "word": "desembarazado",
+      "text": "El camino estaba desembarazado."
+    },
+    "exampleSynonym": {
+      "word": "libre",
+      "text": "El camino estaba libre."
+    }
+  },
+  "desemejar": {
+    "definition": "Cambiar la forma de algo. También puede significar ser diferente de otra cosa.",
+    "synonyms": [
+      "desfigurar"
+    ],
+    "example": {
+      "word": "desemejar",
+      "text": "Intentó desemejar la figura."
+    },
+    "exampleSynonym": {
+      "word": "desfigurar",
+      "text": "Intentó desfigurar la figura."
+    }
+  },
+  "desencajar": {
+    "definition": "Sacar algo de la pieza donde estaba sujeto. También se usa al cambiar mucho la expresión.",
+    "synonyms": [
+      "destrabar"
+    ],
+    "example": {
+      "word": "desencajar",
+      "text": "Intentó desencajar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "destrabar",
+      "text": "Intentó destrabar la pieza."
+    }
+  },
+  "desencarecer": {
+    "definition": "Hacer que algo cueste menos. Es una palabra poco usada.",
+    "synonyms": [
+      "abaratar"
+    ],
+    "example": {
+      "word": "desencarecer",
+      "text": "Quiso desencarecer el producto."
+    },
+    "exampleSynonym": {
+      "word": "abaratar",
+      "text": "Quiso abaratar el producto."
+    }
+  },
+  "desencoger": {
+    "definition": "Estirar algo que estaba doblado o encogido.",
+    "synonyms": [
+      "estirar"
+    ],
+    "example": {
+      "word": "desencoger",
+      "text": "Intentó desencoger la tela."
+    },
+    "exampleSynonym": {
+      "word": "estirar",
+      "text": "Intentó estirar la tela."
+    }
+  },
+  "desmanar": {
+    "definition": "Separar al ganado de su grupo. Es una palabra antigua.",
+    "synonyms": [
+      "deshacer la manada"
+    ],
+    "example": {
+      "word": "desmanar",
+      "text": "El ruido podía desmanar el ganado."
+    },
+    "exampleSynonym": {
+      "word": "deshacer la manada",
+      "text": "El ruido podía deshacer la manada."
+    }
+  },
+  "desmanchar": {
+    "definition": "Salirse un animal de la manada. Se usa en Andalucía.",
+    "synonyms": [
+      "desmandarse"
+    ],
+    "example": {
+      "word": "desmanchar",
+      "text": "La oveja empezó a desmancharse."
+    },
+    "exampleSynonym": {
+      "word": "desmandarse",
+      "text": "La oveja empezó a desmandarse."
+    }
+  },
+  "desmarque": {
+    "definition": "Movimiento de un jugador para librarse de quien lo marca.",
+    "synonyms": [
+      "desmarcación"
+    ],
+    "example": {
+      "word": "desmarque",
+      "text": "Hizo un buen desmarque."
+    },
+    "exampleSynonym": {
+      "word": "desmarcación",
+      "text": "Hizo una buena desmarcación."
+    }
+  },
+  "desmentido": {
+    "definition": "Declaración que niega que algo sea verdad.",
+    "synonyms": [
+      "refutación"
+    ],
+    "example": {
+      "word": "desmentido",
+      "text": "Publicó un desmentido."
+    },
+    "exampleSynonym": {
+      "word": "refutación",
+      "text": "Publicó una refutación."
+    }
+  },
+  "despeadura": {
+    "definition": "Daño en los pies por caminar mucho.",
+    "synonyms": [
+      "despeamiento"
+    ],
+    "example": {
+      "word": "despeadura",
+      "text": "Sufrió una despeadura."
+    },
+    "exampleSynonym": {
+      "word": "despeamiento",
+      "text": "Sufrió un despeamiento."
+    }
+  }
+}
