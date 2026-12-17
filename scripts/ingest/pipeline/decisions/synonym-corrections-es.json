@@ -54295,11 +54295,7 @@
   },
   {
     "entry": "hemodialisis",
-    "remove": [
-      "depuración extracorpórea de la sangre",
-      "diálisis mediante un filtro externo",
-      "filtrado sanguíneo con una máquina"
-    ],
+    "remove": [],
     "set": {
       "definition": "Tratamiento que limpia la sangre cuando los riñones no funcionan bien.",
       "synonyms": [
@@ -54335,11 +54331,7 @@
   },
   {
     "entry": "hemorragia",
-    "remove": [
-      "bleeding (en inglés)",
-      "pérdida de sangre",
-      "sangrado"
-    ],
+    "remove": [],
     "set": {
       "definition": "Salida de sangre de un vaso sanguíneo, dentro o fuera del cuerpo.",
       "synonyms": [
@@ -54358,11 +54350,7 @@
   },
   {
     "entry": "hemorroides",
-    "remove": [
-      "almorranas (uso común)",
-      "cojinetes vasculares anales dilatados",
-      "venas hemorroidales inflamadas"
-    ],
+    "remove": [],
     "set": {
       "definition": "Venas hinchadas alrededor del ano o en la parte baja del recto.",
       "synonyms": [
