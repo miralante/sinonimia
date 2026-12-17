@@ -1,0 +1,1402 @@
+{
+  "unionist": {
+    "definition": "Someone who supports political union with another country or region.",
+    "synonyms": [
+      "supporter of political union"
+    ],
+    "example": {
+      "word": "unionist",
+      "text": "The unionist spoke at the meeting."
+    },
+    "exampleSynonym": {
+      "word": "supporter of political union",
+      "text": "The supporter of political union spoke at the meeting."
+    }
+  },
+  "co-tenant": {
+    "definition": "Someone who shares a rented home or lease with another.",
+    "synonyms": [
+      "fellow tenant"
+    ],
+    "example": {
+      "word": "co-tenant",
+      "text": "The co-tenant signed the lease."
+    },
+    "exampleSynonym": {
+      "word": "fellow tenant",
+      "text": "The fellow tenant signed the lease."
+    }
+  },
+  "cabinetmaker": {
+    "definition": "Someone who makes or repairs fine wooden furniture.",
+    "synonyms": [
+      "furniture maker"
+    ],
+    "example": {
+      "word": "cabinetmaker",
+      "text": "The cabinetmaker built a desk."
+    },
+    "exampleSynonym": {
+      "word": "furniture maker",
+      "text": "The furniture maker built a desk."
+    }
+  },
+  "stylist": {
+    "definition": "Someone who arranges hair, clothes, or appearance.",
+    "synonyms": [
+      "fashion consultant"
+    ],
+    "example": {
+      "word": "stylist",
+      "text": "The stylist chose her clothes."
+    },
+    "exampleSynonym": {
+      "word": "fashion consultant",
+      "text": "The fashion consultant chose her clothes."
+    }
+  },
+  "assistant": {
+    "definition": "Someone who helps another person with work.",
+    "synonyms": [
+      "helper"
+    ],
+    "example": {
+      "word": "assistant",
+      "text": "The assistant carried the files."
+    },
+    "exampleSynonym": {
+      "word": "helper",
+      "text": "The helper carried the files."
+    }
+  },
+  "confucian": {
+    "definition": "Someone who follows the teachings of Confucius.",
+    "synonyms": [
+      "follower of Confucius"
+    ],
+    "example": {
+      "word": "Confucian",
+      "text": "The Confucian spoke about the teachings."
+    },
+    "exampleSynonym": {
+      "word": "follower of Confucius",
+      "text": "The follower of Confucius spoke about the teachings."
+    }
+  },
+  "bell-ringer": {
+    "definition": "Someone who rings bells, often in a church.",
+    "synonyms": [
+      "bellringer"
+    ],
+    "example": {
+      "word": "bell ringer",
+      "text": "The bell ringer arrived early."
+    },
+    "exampleSynonym": {
+      "word": "bellringer",
+      "text": "The bellringer arrived early."
+    }
+  },
+  "adjudicator": {
+    "definition": "Someone who formally decides a dispute or claim.",
+    "synonyms": [
+      "decision maker"
+    ],
+    "example": {
+      "word": "adjudicator",
+      "text": "The adjudicator heard both sides."
+    },
+    "exampleSynonym": {
+      "word": "decision maker",
+      "text": "The decision maker heard both sides."
+    }
+  },
+  "town-crier": {
+    "definition": "Someone who once announced news in town streets.",
+    "synonyms": [
+      "public announcer"
+    ],
+    "example": {
+      "word": "town crier",
+      "text": "The town crier announced the news."
+    },
+    "exampleSynonym": {
+      "word": "public announcer",
+      "text": "The public announcer announced the news."
+    }
+  },
+  "subscriber": {
+    "definition": "Someone who pays or signs up to receive a publication or service.",
+    "synonyms": [
+      "registered reader"
+    ],
+    "example": {
+      "word": "subscriber",
+      "text": "The subscriber received the magazine."
+    },
+    "exampleSynonym": {
+      "word": "registered reader",
+      "text": "The registered reader received the magazine."
+    }
+  },
+  "technologist": {
+    "definition": "Someone who works with or develops technology.",
+    "synonyms": [
+      "technology specialist"
+    ],
+    "example": {
+      "word": "technologist",
+      "text": "The technologist explained the system."
+    },
+    "exampleSynonym": {
+      "word": "technology specialist",
+      "text": "The technology specialist explained the system."
+    }
+  },
+  "detractor": {
+    "definition": "Someone who criticizes someone or something.",
+    "synonyms": [
+      "critic"
+    ],
+    "example": {
+      "word": "detractor",
+      "text": "The detractor questioned the plan."
+    },
+    "exampleSynonym": {
+      "word": "critic",
+      "text": "The critic questioned the plan."
+    }
+  },
+  "rehabilitator": {
+    "definition": "Someone who helps people recover abilities after illness or injury.",
+    "synonyms": [
+      "rehabilitation specialist"
+    ],
+    "example": {
+      "word": "rehabilitator",
+      "text": "The rehabilitator helped her walk again."
+    },
+    "exampleSynonym": {
+      "word": "rehabilitation specialist",
+      "text": "The rehabilitation specialist helped her walk again."
+    }
+  },
+  "dispatcher": {
+    "definition": "Someone who sends workers or vehicles where needed.",
+    "synonyms": [
+      "coordinator"
+    ],
+    "example": {
+      "word": "dispatcher",
+      "text": "The dispatcher sent a van."
+    },
+    "exampleSynonym": {
+      "word": "coordinator",
+      "text": "The coordinator sent a van."
+    }
+  },
+  "bidder": {
+    "definition": "Someone who offers a price for something being sold.",
+    "synonyms": [
+      "person making an offer"
+    ],
+    "example": {
+      "word": "bidder",
+      "text": "The bidder raised her hand."
+    },
+    "exampleSynonym": {
+      "word": "person making an offer",
+      "text": "The person making an offer raised her hand."
+    }
+  },
+  "postulant": {
+    "definition": "Someone applying to join a group, often religious.",
+    "synonyms": [
+      "applicant"
+    ],
+    "example": {
+      "word": "postulant",
+      "text": "The postulant met the group."
+    },
+    "exampleSynonym": {
+      "word": "applicant",
+      "text": "The applicant met the group."
+    }
+  },
+  "co-administrator": {
+    "definition": "Someone who manages something with another person.",
+    "synonyms": [
+      "co-manager"
+    ],
+    "example": {
+      "word": "co-administrator",
+      "text": "The co-administrator reviewed the budget."
+    },
+    "exampleSynonym": {
+      "word": "co-manager",
+      "text": "The co-manager reviewed the budget."
+    }
+  },
+  "stretcher-bearer": {
+    "definition": "Someone who carries a patient on a stretcher.",
+    "synonyms": [
+      "stretcher attendant"
+    ],
+    "example": {
+      "word": "stretcher bearer",
+      "text": "The stretcher bearer arrived."
+    },
+    "exampleSynonym": {
+      "word": "stretcher attendant",
+      "text": "The stretcher attendant arrived."
+    }
+  },
+  "poser": {
+    "definition": "Someone who poses for an artist or photographer.",
+    "synonyms": [
+      "model"
+    ],
+    "example": {
+      "word": "poser",
+      "text": "The poser sat by the window."
+    },
+    "exampleSynonym": {
+      "word": "model",
+      "text": "The model sat by the window."
+    }
+  },
+  "cleric": {
+    "definition": "Someone who is a religious leader or clergy member.",
+    "synonyms": [
+      "clergy member"
+    ],
+    "example": {
+      "word": "cleric",
+      "text": "The cleric led the service."
+    },
+    "exampleSynonym": {
+      "word": "clergy member",
+      "text": "The clergy member led the service."
+    }
+  },
+  "hosier": {
+    "definition": "Someone who makes or sells stockings and socks.",
+    "synonyms": [
+      "hosiery seller"
+    ],
+    "example": {
+      "word": "hosier",
+      "text": "The hosier opened the shop."
+    },
+    "exampleSynonym": {
+      "word": "hosiery seller",
+      "text": "The hosiery seller opened the shop."
+    }
+  },
+  "standard-bearer": {
+    "definition": "Someone who carries a group's flag or represents its cause.",
+    "synonyms": [
+      "flag carrier"
+    ],
+    "example": {
+      "word": "standard bearer",
+      "text": "The standard bearer led the group."
+    },
+    "exampleSynonym": {
+      "word": "flag carrier",
+      "text": "The flag carrier led the group."
+    }
+  },
+  "furrier": {
+    "definition": "Someone who makes or sells clothes made from fur.",
+    "synonyms": [
+      "fur dealer"
+    ],
+    "example": {
+      "word": "furrier",
+      "text": "The furrier displayed a coat."
+    },
+    "exampleSynonym": {
+      "word": "fur dealer",
+      "text": "The fur dealer displayed a coat."
+    }
+  },
+  "missionary": {
+    "definition": "Someone who travels to teach or spread a religion.",
+    "synonyms": [
+      "religious worker"
+    ],
+    "example": {
+      "word": "missionary",
+      "text": "The missionary visited the village."
+    },
+    "exampleSynonym": {
+      "word": "religious worker",
+      "text": "The religious worker visited the village."
+    }
+  },
+  "co-offender": {
+    "definition": "Someone who commits a crime with others.",
+    "synonyms": [
+      "accomplice"
+    ],
+    "example": {
+      "word": "co-offender",
+      "text": "The story mentions a co-offender."
+    },
+    "exampleSynonym": {
+      "word": "accomplice",
+      "text": "The story mentions an accomplice."
+    }
+  },
+  "groomer": {
+    "definition": "Someone who cleans or trims pets' fur.",
+    "synonyms": [
+      "pet groomer"
+    ],
+    "example": {
+      "word": "groomer",
+      "text": "The groomer trimmed the dog's fur."
+    },
+    "exampleSynonym": {
+      "word": "pet groomer",
+      "text": "The pet groomer trimmed the dog's fur."
+    }
+  },
+  "coiner": {
+    "definition": "Someone who makes coins by stamping metal.",
+    "synonyms": [
+      "mint worker"
+    ],
+    "example": {
+      "word": "coiner",
+      "text": "The coiner examined the coins."
+    },
+    "exampleSynonym": {
+      "word": "mint worker",
+      "text": "The mint worker examined the coins."
+    }
+  },
+  "agitator": {
+    "definition": "Someone who urges people to support or oppose a cause.",
+    "synonyms": [
+      "campaigner"
+    ],
+    "example": {
+      "word": "agitator",
+      "text": "The agitator spoke to the crowd."
+    },
+    "exampleSynonym": {
+      "word": "campaigner",
+      "text": "The campaigner spoke to the crowd."
+    }
+  },
+  "doomsayer": {
+    "definition": "Someone who predicts disasters or the world's end.",
+    "synonyms": [
+      "prophet of doom"
+    ],
+    "example": {
+      "word": "doomsayer",
+      "text": "The doomsayer warned of disaster."
+    },
+    "exampleSynonym": {
+      "word": "prophet of doom",
+      "text": "The prophet of doom warned of disaster."
+    }
+  },
+  "praiser": {
+    "definition": "Someone who expresses praise or admiration.",
+    "synonyms": [
+      "admirer"
+    ],
+    "example": {
+      "word": "praiser",
+      "text": "The praiser spoke about her work."
+    },
+    "exampleSynonym": {
+      "word": "admirer",
+      "text": "The admirer spoke about her work."
+    }
+  },
+  "stroller": {
+    "definition": "Someone who walks slowly for pleasure.",
+    "synonyms": [
+      "walker"
+    ],
+    "example": {
+      "word": "stroller",
+      "text": "The stroller paused by the river."
+    },
+    "exampleSynonym": {
+      "word": "walker",
+      "text": "The walker paused by the river."
+    }
+  },
+  "spanish-speaker": {
+    "definition": "Someone who speaks Spanish.",
+    "synonyms": [
+      "Spanish-speaking person"
+    ],
+    "example": {
+      "word": "Spanish speaker",
+      "text": "The Spanish speaker joined us."
+    },
+    "exampleSynonym": {
+      "word": "Spanish-speaking person",
+      "text": "The Spanish-speaking person joined us."
+    }
+  },
+  "announcer": {
+    "definition": "Someone who presents information on radio or television.",
+    "synonyms": [
+      "presenter"
+    ],
+    "example": {
+      "word": "announcer",
+      "text": "The announcer read the news."
+    },
+    "exampleSynonym": {
+      "word": "presenter",
+      "text": "The presenter read the news."
+    }
+  },
+  "apologist": {
+    "definition": "Someone who publicly defends a belief or cause.",
+    "synonyms": [
+      "defender"
+    ],
+    "example": {
+      "word": "apologist",
+      "text": "The apologist defended the idea."
+    },
+    "exampleSynonym": {
+      "word": "defender",
+      "text": "The defender defended the idea."
+    }
+  },
+  "convener": {
+    "definition": "Someone who calls people together for a meeting.",
+    "synonyms": [
+      "meeting organizer"
+    ],
+    "example": {
+      "word": "convener",
+      "text": "The convener sent the invitations."
+    },
+    "exampleSynonym": {
+      "word": "meeting organizer",
+      "text": "The meeting organizer sent the invitations."
+    }
+  },
+  "hobbyist": {
+    "definition": "Someone who spends free time on an activity they enjoy.",
+    "synonyms": [
+      "enthusiast"
+    ],
+    "example": {
+      "word": "hobbyist",
+      "text": "The hobbyist collected stamps."
+    },
+    "exampleSynonym": {
+      "word": "enthusiast",
+      "text": "The enthusiast collected stamps."
+    }
+  },
+  "herdsman": {
+    "definition": "Someone who cares for a herd of animals.",
+    "synonyms": [
+      "herder"
+    ],
+    "example": {
+      "word": "herdsman",
+      "text": "The herdsman checked the cattle."
+    },
+    "exampleSynonym": {
+      "word": "herder",
+      "text": "The herder checked the cattle."
+    }
+  },
+  "depositor": {
+    "definition": "Someone who puts money into a bank account.",
+    "synonyms": [
+      "person making a deposit"
+    ],
+    "example": {
+      "word": "depositor",
+      "text": "The depositor visited the bank."
+    },
+    "exampleSynonym": {
+      "word": "person making a deposit",
+      "text": "The person making a deposit visited the bank."
+    }
+  },
+  "ascetic": {
+    "definition": "Someone who lives simply and avoids pleasures for religious reasons.",
+    "synonyms": [
+      "religious devotee"
+    ],
+    "example": {
+      "word": "ascetic",
+      "text": "The ascetic lived in a small house."
+    },
+    "exampleSynonym": {
+      "word": "religious devotee",
+      "text": "The religious devotee lived in a small house."
+    }
+  },
+  "discoverer": {
+    "definition": "Someone who finds something previously unknown.",
+    "synonyms": [
+      "finder"
+    ],
+    "example": {
+      "word": "discoverer",
+      "text": "The discoverer described the island."
+    },
+    "exampleSynonym": {
+      "word": "finder",
+      "text": "The finder described the island."
+    }
+  },
+  "helper": {
+    "definition": "Someone who helps another person with a task.",
+    "synonyms": [
+      "assistant"
+    ],
+    "example": {
+      "word": "helper",
+      "text": "The helper carried the boxes."
+    },
+    "exampleSynonym": {
+      "word": "assistant",
+      "text": "The assistant carried the boxes."
+    }
+  },
+  "peddler": {
+    "definition": "Someone who travels to sell small goods.",
+    "synonyms": [
+      "hawker"
+    ],
+    "example": {
+      "word": "peddler",
+      "text": "The peddler sold cloth in the village."
+    },
+    "exampleSynonym": {
+      "word": "hawker",
+      "text": "The hawker sold cloth in the village."
+    }
+  },
+  "decoder": {
+    "definition": "Someone who turns coded messages into readable words.",
+    "synonyms": [
+      "code breaker"
+    ],
+    "example": {
+      "word": "decoder",
+      "text": "The decoder read the message."
+    },
+    "exampleSynonym": {
+      "word": "code breaker",
+      "text": "The code breaker read the message."
+    }
+  },
+  "cartomancer": {
+    "definition": "Someone who tells fortunes using playing cards.",
+    "synonyms": [
+      "fortune-teller"
+    ],
+    "example": {
+      "word": "cartomancer",
+      "text": "The cartomancer read the cards."
+    },
+    "exampleSynonym": {
+      "word": "fortune-teller",
+      "text": "The fortune-teller read the cards."
+    }
+  },
+  "cinephile": {
+    "definition": "Someone who is very interested in films.",
+    "synonyms": [
+      "film enthusiast"
+    ],
+    "example": {
+      "word": "cinephile",
+      "text": "The cinephile watched the new film."
+    },
+    "exampleSynonym": {
+      "word": "film enthusiast",
+      "text": "The film enthusiast watched the new film."
+    }
+  },
+  "messenger": {
+    "definition": "Someone who carries messages to others.",
+    "synonyms": [
+      "courier"
+    ],
+    "example": {
+      "word": "messenger",
+      "text": "The messenger delivered the note."
+    },
+    "exampleSynonym": {
+      "word": "courier",
+      "text": "The courier delivered the note."
+    }
+  },
+  "compiler": {
+    "definition": "Someone who collects material into one work.",
+    "synonyms": [
+      "collector"
+    ],
+    "example": {
+      "word": "compiler",
+      "text": "The compiler gathered the poems."
+    },
+    "exampleSynonym": {
+      "word": "collector",
+      "text": "The collector gathered the poems."
+    }
+  },
+  "teleworker": {
+    "definition": "Someone who works from a distance using digital tools.",
+    "synonyms": [
+      "remote worker"
+    ],
+    "example": {
+      "word": "teleworker",
+      "text": "The teleworker joined the call."
+    },
+    "exampleSynonym": {
+      "word": "remote worker",
+      "text": "The remote worker joined the call."
+    }
+  },
+  "exam-invigilator": {
+    "definition": "Someone who watches students during an exam.",
+    "synonyms": [
+      "exam supervisor"
+    ],
+    "example": {
+      "word": "exam invigilator",
+      "text": "The exam invigilator handed out papers."
+    },
+    "exampleSynonym": {
+      "word": "exam supervisor",
+      "text": "The exam supervisor handed out papers."
+    }
+  },
+  "fish-farmer": {
+    "definition": "Someone who raises fish for sale.",
+    "synonyms": [
+      "fish grower"
+    ],
+    "example": {
+      "word": "fish farmer",
+      "text": "The fish farmer checked the pond."
+    },
+    "exampleSynonym": {
+      "word": "fish grower",
+      "text": "The fish grower checked the pond."
+    }
+  },
+  "set-designer": {
+    "definition": "Someone who designs scenery for performances.",
+    "synonyms": [
+      "scenery designer"
+    ],
+    "example": {
+      "word": "set designer",
+      "text": "The set designer drew the stage plan."
+    },
+    "exampleSynonym": {
+      "word": "scenery designer",
+      "text": "The scenery designer drew the stage plan."
+    }
+  },
+  "writer": {
+    "definition": "Someone who writes books, stories or other texts.",
+    "synonyms": [
+      "author"
+    ],
+    "example": {
+      "word": "writer",
+      "text": "The writer signed the book."
+    },
+    "exampleSynonym": {
+      "word": "author",
+      "text": "The author signed the book."
+    }
+  },
+  "clerk": {
+    "definition": "Someone who copies documents or writes down spoken words.",
+    "synonyms": [
+      "copyist"
+    ],
+    "example": {
+      "word": "clerk",
+      "text": "The clerk copied the letter."
+    },
+    "exampleSynonym": {
+      "word": "copyist",
+      "text": "The copyist copied the letter."
+    }
+  },
+  "weaver": {
+    "definition": "Someone who crosses threads on a loom to make cloth.",
+    "synonyms": [
+      "cloth maker"
+    ],
+    "example": {
+      "word": "weaver",
+      "text": "The weaver made a cloth."
+    },
+    "exampleSynonym": {
+      "word": "cloth maker",
+      "text": "The cloth maker made a cloth."
+    }
+  },
+  "griller": {
+    "definition": "Someone who cooks food on a grill.",
+    "synonyms": [
+      "grill cook"
+    ],
+    "example": {
+      "word": "griller",
+      "text": "The griller prepared lunch."
+    },
+    "exampleSynonym": {
+      "word": "grill cook",
+      "text": "The grill cook prepared lunch."
+    }
+  },
+  "logger": {
+    "definition": "Someone who cuts trees and prepares the wood for transport.",
+    "synonyms": [
+      "logging worker"
+    ],
+    "example": {
+      "word": "logger",
+      "text": "The logger moved the wood."
+    },
+    "exampleSynonym": {
+      "word": "logging worker",
+      "text": "The logging worker moved the wood."
+    }
+  },
+  "co-participant": {
+    "definition": "Someone who takes part in an activity with another person.",
+    "synonyms": [
+      "fellow participant"
+    ],
+    "example": {
+      "word": "co-participant",
+      "text": "The co-participant joined the discussion."
+    },
+    "exampleSynonym": {
+      "word": "fellow participant",
+      "text": "The fellow participant joined the discussion."
+    }
+  },
+  "musicologist": {
+    "definition": "Someone who studies music and its history.",
+    "synonyms": [
+      "music scholar"
+    ],
+    "example": {
+      "word": "musicologist",
+      "text": "The musicologist studied the score."
+    },
+    "exampleSynonym": {
+      "word": "music scholar",
+      "text": "The music scholar studied the score."
+    }
+  },
+  "lumberjack": {
+    "definition": "Someone who cuts down trees for wood.",
+    "synonyms": [
+      "logger"
+    ],
+    "example": {
+      "word": "lumberjack",
+      "text": "The lumberjack cleared the fallen branches."
+    },
+    "exampleSynonym": {
+      "word": "logger",
+      "text": "The logger cleared the fallen branches."
+    }
+  },
+  "coffee-grower": {
+    "definition": "Someone who grows coffee plants for their beans.",
+    "synonyms": [
+      "coffee farmer"
+    ],
+    "example": {
+      "word": "coffee grower",
+      "text": "The coffee grower checked the crop."
+    },
+    "exampleSynonym": {
+      "word": "coffee farmer",
+      "text": "The coffee farmer checked the crop."
+    }
+  },
+  "restaurateur": {
+    "definition": "Someone who owns or runs a restaurant.",
+    "synonyms": [
+      "restaurant owner"
+    ],
+    "example": {
+      "word": "restaurateur",
+      "text": "The restaurateur welcomed the guests."
+    },
+    "exampleSynonym": {
+      "word": "restaurant owner",
+      "text": "The restaurant owner welcomed the guests."
+    }
+  },
+  "mussel-farmer": {
+    "definition": "Someone who raises mussels for food.",
+    "synonyms": [
+      "mussel grower"
+    ],
+    "example": {
+      "word": "mussel farmer",
+      "text": "The mussel farmer checked the ropes."
+    },
+    "exampleSynonym": {
+      "word": "mussel grower",
+      "text": "The mussel grower checked the ropes."
+    }
+  },
+  "crocheter": {
+    "definition": "Someone who makes things with yarn and a crochet hook.",
+    "synonyms": [
+      "person who crochets"
+    ],
+    "example": {
+      "word": "crocheter",
+      "text": "The crocheter made a scarf."
+    },
+    "exampleSynonym": {
+      "word": "person who crochets",
+      "text": "The person who crochets made a scarf."
+    }
+  },
+  "graphologist": {
+    "definition": "Someone who uses handwriting to judge a person's character.",
+    "synonyms": [
+      "handwriting analyst"
+    ],
+    "example": {
+      "word": "graphologist",
+      "text": "The graphologist examined the writing."
+    },
+    "exampleSynonym": {
+      "word": "handwriting analyst",
+      "text": "The handwriting analyst examined the writing."
+    }
+  },
+  "venturer": {
+    "definition": "Someone who takes risks to start a business or project.",
+    "synonyms": [
+      "risk-taker"
+    ],
+    "example": {
+      "word": "venturer",
+      "text": "The venturer funded the project."
+    },
+    "exampleSynonym": {
+      "word": "risk-taker",
+      "text": "The risk-taker funded the project."
+    }
+  },
+  "school-dropout-2": {
+    "definition": "Someone who leaves school before finishing their studies.",
+    "synonyms": [
+      "early school-leaver"
+    ],
+    "example": {
+      "word": "school dropout",
+      "text": "The school dropout returned to study."
+    },
+    "exampleSynonym": {
+      "word": "early school-leaver",
+      "text": "The early school-leaver returned to study."
+    }
+  },
+  "lurker-3": {
+    "definition": "Someone who reads online discussions without posting.",
+    "synonyms": [
+      "silent reader"
+    ],
+    "example": {
+      "word": "lurker",
+      "text": "The lurker read the forum every day."
+    },
+    "exampleSynonym": {
+      "word": "silent reader",
+      "text": "The silent reader read the forum every day."
+    }
+  },
+  "weeder-2": {
+    "definition": "Someone who removes unwanted plants from a garden or field.",
+    "synonyms": [
+      "person who weeds"
+    ],
+    "example": {
+      "word": "weeder",
+      "text": "The weeder cleared the garden."
+    },
+    "exampleSynonym": {
+      "word": "person who weeds",
+      "text": "The person who weeds cleared the garden."
+    }
+  },
+  "gambler-2": {
+    "definition": "Someone who regularly bets money on games or events.",
+    "synonyms": [
+      "bettor"
+    ],
+    "example": {
+      "word": "gambler",
+      "text": "The gambler placed a bet."
+    },
+    "exampleSynonym": {
+      "word": "bettor",
+      "text": "The bettor placed a bet."
+    }
+  },
+  "gambler-3": {
+    "definition": "Someone who risks money on games of chance.",
+    "synonyms": [
+      "bettor"
+    ],
+    "example": {
+      "word": "gambler",
+      "text": "The gambler placed a bet."
+    },
+    "exampleSynonym": {
+      "word": "bettor",
+      "text": "The bettor placed a bet."
+    }
+  },
+  "fryer-3": {
+    "definition": "Someone who cooks food in hot oil.",
+    "synonyms": [
+      "cook"
+    ],
+    "example": {
+      "word": "fryer",
+      "text": "The fryer cooked the potatoes."
+    },
+    "exampleSynonym": {
+      "word": "cook",
+      "text": "The cook cooked the potatoes."
+    }
+  },
+  "christian-3": {
+    "definition": "Someone who believes in and follows the teachings of Jesus Christ.",
+    "synonyms": [
+      "follower of Christianity"
+    ],
+    "example": {
+      "word": "Christian",
+      "text": "The Christian attended church."
+    },
+    "exampleSynonym": {
+      "word": "follower of Christianity",
+      "text": "The follower of Christianity attended church."
+    }
+  },
+  "demonstrator-2": {
+    "definition": "Someone who takes part in a public protest.",
+    "synonyms": [
+      "protester"
+    ],
+    "example": {
+      "word": "demonstrator",
+      "text": "The demonstrator held a sign."
+    },
+    "exampleSynonym": {
+      "word": "protester",
+      "text": "The protester held a sign."
+    }
+  },
+  "busker": {
+    "definition": "Someone who performs in public, often for money.",
+    "synonyms": [
+      "street performer"
+    ],
+    "example": {
+      "word": "busker",
+      "text": "The busker played outside the station."
+    },
+    "exampleSynonym": {
+      "word": "street performer",
+      "text": "The street performer played outside the station."
+    }
+  },
+  "cart-driver": {
+    "definition": "Someone who drives a cart, often pulled by an animal.",
+    "synonyms": [
+      "carter"
+    ],
+    "example": {
+      "word": "cart driver",
+      "text": "The cart driver stopped at the farm."
+    },
+    "exampleSynonym": {
+      "word": "carter",
+      "text": "The carter stopped at the farm."
+    }
+  },
+  "diarist": {
+    "definition": "Someone who writes a diary.",
+    "synonyms": [
+      "diary writer"
+    ],
+    "example": {
+      "word": "diarist",
+      "text": "The diarist described the trip."
+    },
+    "exampleSynonym": {
+      "word": "diary writer",
+      "text": "The diary writer described the trip."
+    }
+  },
+  "taster": {
+    "definition": "Someone who tastes food or drink to judge its quality.",
+    "synonyms": [
+      "taste tester"
+    ],
+    "example": {
+      "word": "taster",
+      "text": "The taster tried the soup."
+    },
+    "exampleSynonym": {
+      "word": "taste tester",
+      "text": "The taste tester tried the soup."
+    }
+  },
+  "round2607-multilingual-person": {
+    "definition": "Someone who speaks several languages.",
+    "synonyms": [
+      "polyglot"
+    ],
+    "example": {
+      "word": "multilingual",
+      "text": "The multilingual visitor helped us."
+    },
+    "exampleSynonym": {
+      "word": "polyglot",
+      "text": "The polyglot helped us."
+    }
+  },
+  "round2694-official-sports": {
+    "definition": "Someone who checks that players follow the rules.",
+    "synonyms": [
+      "sports official"
+    ],
+    "example": {
+      "word": "official",
+      "text": "The official checked the score."
+    },
+    "exampleSynonym": {
+      "word": "sports official",
+      "text": "The sports official checked the score."
+    }
+  },
+  "round2848-player-musician": {
+    "definition": "Someone who plays a musical instrument.",
+    "synonyms": [
+      "musician"
+    ],
+    "example": {
+      "word": "player",
+      "text": "The player tuned the violin."
+    },
+    "exampleSynonym": {
+      "word": "musician",
+      "text": "The musician tuned the violin."
+    }
+  },
+  "director-2": {
+    "definition": "Someone who guides the making of a film or play.",
+    "synonyms": [
+      "film-maker"
+    ],
+    "example": {
+      "word": "director",
+      "text": "The director discussed the film."
+    },
+    "exampleSynonym": {
+      "word": "film-maker",
+      "text": "The film-maker discussed the film."
+    }
+  },
+  "round3347-adapter-agent": {
+    "definition": "Someone who changes a text for a new form.",
+    "synonyms": [
+      "person who adapts a text"
+    ],
+    "example": {
+      "word": "adapter",
+      "text": "The adapter rewrote the story."
+    },
+    "exampleSynonym": {
+      "word": "person who adapts a text",
+      "text": "The person who adapts a text rewrote the story."
+    }
+  },
+  "round3444-animator-leader": {
+    "definition": "Someone who leads activities and encourages people to join in.",
+    "synonyms": [
+      "activity leader"
+    ],
+    "example": {
+      "word": "animator",
+      "text": "The animator organized the games."
+    },
+    "exampleSynonym": {
+      "word": "activity leader",
+      "text": "The activity leader organized the games."
+    }
+  },
+  "biliterate-2": {
+    "definition": "Someone who reads and writes in two languages.",
+    "synonyms": [
+      "person literate in two languages"
+    ],
+    "example": {
+      "word": "biliterate",
+      "text": "The biliterate student wrote in both languages."
+    },
+    "exampleSynonym": {
+      "word": "person literate in two languages",
+      "text": "The person literate in two languages wrote in both languages."
+    }
+  },
+  "boarder-3": {
+    "definition": "Someone who rides a snowboard.",
+    "synonyms": [
+      "snowboarder"
+    ],
+    "example": {
+      "word": "boarder",
+      "text": "The boarder crossed the slope."
+    },
+    "exampleSynonym": {
+      "word": "snowboarder",
+      "text": "The snowboarder crossed the slope."
+    }
+  },
+  "superintendent-building-caretaker": {
+    "definition": "Someone who looks after a building and arranges repairs.",
+    "synonyms": [
+      "caretaker"
+    ],
+    "example": {
+      "word": "superintendent",
+      "text": "The superintendent called a repair worker."
+    },
+    "exampleSynonym": {
+      "word": "caretaker",
+      "text": "The caretaker called a repair worker."
+    }
+  },
+  "innkeeper": {
+    "definition": "Someone who runs a small place offering rooms to travellers.",
+    "synonyms": [
+      "hotelkeeper"
+    ],
+    "example": {
+      "word": "innkeeper",
+      "text": "The innkeeper offered us a room."
+    },
+    "exampleSynonym": {
+      "word": "hotelkeeper",
+      "text": "The hotelkeeper offered us a room."
+    }
+  },
+  "nutritionist": {
+    "definition": "Someone who advises people about food and healthy eating.",
+    "synonyms": [
+      "food adviser"
+    ],
+    "example": {
+      "word": "nutritionist",
+      "text": "The nutritionist discussed meals."
+    },
+    "exampleSynonym": {
+      "word": "food adviser",
+      "text": "The food adviser discussed meals."
+    }
+  },
+  "breeder": {
+    "definition": "Someone who raises animals or plants to produce young.",
+    "synonyms": [
+      "animal breeder"
+    ],
+    "example": {
+      "word": "breeder",
+      "text": "The breeder cared for the puppies."
+    },
+    "exampleSynonym": {
+      "word": "animal breeder",
+      "text": "The animal breeder cared for the puppies."
+    }
+  },
+  "gourmet": {
+    "definition": "Someone who knows and enjoys good food.",
+    "synonyms": [
+      "food expert"
+    ],
+    "example": {
+      "word": "gourmet",
+      "text": "The gourmet tasted the cheese."
+    },
+    "exampleSynonym": {
+      "word": "food expert",
+      "text": "The food expert tasted the cheese."
+    }
+  },
+  "round2674-nude-person": {
+    "definition": "Someone who is not wearing clothes.",
+    "synonyms": [
+      "naked person"
+    ],
+    "example": {
+      "word": "nude",
+      "text": "The nude posed for the artist."
+    },
+    "exampleSynonym": {
+      "word": "naked person",
+      "text": "The naked person posed for the artist."
+    }
+  },
+  "roaming-wanderer": {
+    "definition": "Someone who travels without settling in one home.",
+    "synonyms": [
+      "wanderer"
+    ],
+    "example": {
+      "word": "wandering person",
+      "text": "The wandering person stopped here."
+    },
+    "exampleSynonym": {
+      "word": "wanderer",
+      "text": "The wanderer stopped here."
+    }
+  },
+  "godfather-3": {
+    "definition": "Someone who starts or inspires a field or movement.",
+    "synonyms": [
+      "pioneer"
+    ],
+    "example": {
+      "word": "godfather",
+      "text": "The godfather of the movement spoke."
+    },
+    "exampleSynonym": {
+      "word": "pioneer",
+      "text": "The pioneer of the movement spoke."
+    }
+  },
+  "intellectual-noun": {
+    "definition": "Someone who studies and thinks about complex ideas.",
+    "synonyms": [
+      "thinker"
+    ],
+    "example": {
+      "word": "intellectual",
+      "text": "The intellectual wrote about society."
+    },
+    "exampleSynonym": {
+      "word": "thinker",
+      "text": "The thinker wrote about society."
+    }
+  },
+  "round2460-lurker-online": {
+    "definition": "Someone who reads online discussions without joining in.",
+    "synonyms": [
+      "silent reader"
+    ],
+    "example": {
+      "word": "lurker",
+      "text": "The lurker followed the discussion."
+    },
+    "exampleSynonym": {
+      "word": "silent reader",
+      "text": "The silent reader followed the discussion."
+    }
+  },
+  "round3029-toast-admired": {
+    "definition": "Someone who is admired in a particular place.",
+    "synonyms": [
+      "local celebrity"
+    ],
+    "example": {
+      "word": "toast",
+      "text": "The singer was the toast of the town."
+    },
+    "exampleSynonym": {
+      "word": "local celebrity",
+      "text": "The singer was the local celebrity of the town."
+    }
+  },
+  "caravanner": {
+    "definition": "Someone who travels with a caravan.",
+    "synonyms": [
+      "caravan traveller"
+    ],
+    "example": {
+      "word": "caravanner",
+      "text": "The caravanner parked overnight."
+    },
+    "exampleSynonym": {
+      "word": "caravan traveller",
+      "text": "The caravan traveller parked overnight."
+    }
+  },
+  "brechtian-person": {
+    "definition": "Someone who supports Brecht’s ideas about theatre.",
+    "synonyms": [
+      "supporter of Brecht"
+    ],
+    "example": {
+      "word": "Brechtian",
+      "text": "The Brechtian discussed the play."
+    },
+    "exampleSynonym": {
+      "word": "supporter of Brecht",
+      "text": "The supporter of Brecht discussed the play."
+    }
+  },
+  "instigator": {
+    "definition": "Someone who starts or encourages an action.",
+    "synonyms": [
+      "starter"
+    ],
+    "example": {
+      "word": "instigator",
+      "text": "The instigator proposed the project."
+    },
+    "exampleSynonym": {
+      "word": "starter",
+      "text": "The starter proposed the project."
+    }
+  },
+  "illiterate-person": {
+    "definition": "Someone who cannot read or write.",
+    "synonyms": [
+      "person without literacy skills"
+    ],
+    "example": {
+      "word": "illiterate",
+      "text": "The illiterate asked for help reading the letter."
+    },
+    "exampleSynonym": {
+      "word": "person without literacy skills",
+      "text": "The person without literacy skills asked for help reading the letter."
+    }
+  }
+}

@@ -52896,9 +52896,7 @@
   },
   {
     "entry": "caravanner",
-    "remove": [
-      "caravan traveler"
-    ]
+    "remove": []
   },
   {
     "entry": "carburetor",
@@ -78506,9 +78504,7 @@
   },
   {
     "entry": "director-2",
-    "remove": [
-      "movie director"
-    ]
+    "remove": []
   },
   {
     "entry": "directory",
