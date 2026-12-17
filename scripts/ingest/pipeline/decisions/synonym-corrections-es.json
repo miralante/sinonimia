@@ -2847,9 +2847,7 @@
   },
   {
     "entry": "arpillera",
-    "remove": [
-      "guangoche"
-    ]
+    "remove": []
   },
   {
     "entry": "arqueologia",
@@ -3292,9 +3290,7 @@
   },
   {
     "entry": "ataquizar",
-    "remove": [
-      "amugronar"
-    ],
+    "remove": [],
     "set": {
       "exampleSynonym": {
         "word": "ensarmentar",
@@ -256380,9 +256376,7 @@
   },
   {
     "entry": "ataharre",
-    "remove": [
-      "arristranco"
-    ],
+    "remove": [],
     "set": {}
   },
   {

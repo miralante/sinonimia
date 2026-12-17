@@ -1,0 +1,1402 @@
+{
+  "astrografo": {
+    "definition": "Telescopio preparado para fotografiar objetos del espacio.",
+    "synonyms": [
+      "telescopio astrofotográfico"
+    ],
+    "example": {
+      "word": "astrógrafo",
+      "text": "El museo muestra un astrógrafo."
+    },
+    "exampleSynonym": {
+      "word": "telescopio astrofotográfico",
+      "text": "El museo muestra un telescopio astrofotográfico."
+    }
+  },
+  "astrologico": {
+    "definition": "Relacionado con la astrología, que atribuye significado a los astros.",
+    "synonyms": [
+      "relativo a la astrología"
+    ],
+    "example": {
+      "word": "astrológico",
+      "text": "El libro describe un signo astrológico."
+    },
+    "exampleSynonym": {
+      "word": "relativo a la astrología",
+      "text": "El libro describe un signo relativo a la astrología."
+    }
+  },
+  "astronautico": {
+    "definition": "Relacionado con los viajes espaciales. También nombra la ciencia de esos viajes.",
+    "synonyms": [
+      "espacial"
+    ],
+    "example": {
+      "word": "astronáutica",
+      "text": "Estudia la técnica astronáutica."
+    },
+    "exampleSynonym": {
+      "word": "espacial",
+      "text": "Estudia la técnica espacial."
+    }
+  },
+  "astroso": {
+    "definition": "Sucio o vestido con ropa rota. También describe algo despreciable.",
+    "synonyms": [
+      "desaliñado"
+    ],
+    "example": {
+      "word": "astroso",
+      "text": "El personaje parecía astroso."
+    },
+    "exampleSynonym": {
+      "word": "desaliñado",
+      "text": "El personaje parecía desaliñado."
+    }
+  },
+  "astucioso": {
+    "definition": "Que sabe encontrar formas ingeniosas de lograr algo.",
+    "synonyms": [
+      "astuto"
+    ],
+    "example": {
+      "word": "astucioso",
+      "text": "Era un comerciante astucioso."
+    },
+    "exampleSynonym": {
+      "word": "astuto",
+      "text": "Era un comerciante astuto."
+    }
+  },
+  "asturleones": {
+    "definition": "Relacionado con Asturias, León o su lengua tradicional. También nombra esa lengua.",
+    "synonyms": [
+      "dialecto asturleonés"
+    ],
+    "example": {
+      "word": "asturleonés",
+      "text": "El curso estudia el asturleonés."
+    },
+    "exampleSynonym": {
+      "word": "dialecto asturleonés",
+      "text": "El curso estudia el dialecto asturleonés."
+    }
+  },
+  "asuntillo": {
+    "definition": "Asunto de poca importancia. Se usa a menudo con ironía.",
+    "synonyms": [
+      "asunto"
+    ],
+    "example": {
+      "word": "asuntillo",
+      "text": "Quería hablar de un asuntillo."
+    },
+    "exampleSynonym": {
+      "word": "asunto",
+      "text": "Quería hablar de un asunto."
+    }
+  },
+  "asurar": {
+    "definition": "Quemar la comida por falta de líquido. También es quemar los cultivos con calor.",
+    "synonyms": [
+      "requemar"
+    ],
+    "example": {
+      "word": "asurar",
+      "text": "La comida puede asurarse."
+    },
+    "exampleSynonym": {
+      "word": "requemar",
+      "text": "La comida puede requemarse."
+    }
+  },
+  "asurcar": {
+    "definition": "Abrir surcos o líneas en una superficie.",
+    "synonyms": [
+      "surcar"
+    ],
+    "example": {
+      "word": "asurcar",
+      "text": "Van a asurcar la tierra."
+    },
+    "exampleSynonym": {
+      "word": "surcar",
+      "text": "Van a surcar la tierra."
+    }
+  },
+  "asuso": {
+    "definition": "Arriba. Es una palabra poco usada.",
+    "synonyms": [
+      "arriba"
+    ],
+    "example": {
+      "word": "asuso",
+      "text": "El texto antiguo dice asuso."
+    },
+    "exampleSynonym": {
+      "word": "arriba",
+      "text": "El texto antiguo dice arriba."
+    }
+  },
+  "asutilar": {
+    "definition": "Hacer algo más fino o preciso.",
+    "synonyms": [
+      "afinar"
+    ],
+    "example": {
+      "word": "asutilar",
+      "text": "Quiere asutilar su explicación."
+    },
+    "exampleSynonym": {
+      "word": "afinar",
+      "text": "Quiere afinar su explicación."
+    }
+  },
+  "atabacado": {
+    "definition": "De color marrón parecido al tabaco seco.",
+    "synonyms": [
+      "marrón tabaco"
+    ],
+    "example": {
+      "word": "atabacada",
+      "text": "La tela era atabacada."
+    },
+    "exampleSynonym": {
+      "word": "marrón tabaco",
+      "text": "La tela era de color marrón tabaco."
+    }
+  },
+  "atabalear": {
+    "definition": "Golpear repetidamente y hacer ruido, como con los dedos sobre una mesa.",
+    "synonyms": [
+      "tamborilear"
+    ],
+    "example": {
+      "word": "atabalear",
+      "text": "Empezó a atabalear en la mesa."
+    },
+    "exampleSynonym": {
+      "word": "tamborilear",
+      "text": "Empezó a tamborilear en la mesa."
+    }
+  },
+  "atabanado": {
+    "definition": "Dicho de un caballo, de pelo oscuro con manchas blancas.",
+    "synonyms": [
+      "oscuro con manchas blancas"
+    ],
+    "example": {
+      "word": "atabanado",
+      "text": "El caballo era atabanado."
+    },
+    "exampleSynonym": {
+      "word": "oscuro con manchas blancas",
+      "text": "El caballo era oscuro con manchas blancas."
+    }
+  },
+  "atabladera": {
+    "definition": "Tabla grande usada para nivelar la tierra sembrada.",
+    "synonyms": [
+      "tabla de allanar"
+    ],
+    "example": {
+      "word": "atabladera",
+      "text": "El museo conserva una atabladera."
+    },
+    "exampleSynonym": {
+      "word": "tabla de allanar",
+      "text": "El museo conserva una tabla de allanar."
+    }
+  },
+  "atablar": {
+    "definition": "Allanar la tierra sembrada con una tabla.",
+    "synonyms": [
+      "nivelar"
+    ],
+    "example": {
+      "word": "atablar",
+      "text": "Van a atablar el campo."
+    },
+    "exampleSynonym": {
+      "word": "nivelar",
+      "text": "Van a nivelar el campo."
+    }
+  },
+  "atadijo": {
+    "definition": "Bulto pequeño envuelto y atado sin mucho cuidado.",
+    "synonyms": [
+      "envoltorio"
+    ],
+    "example": {
+      "word": "atadijo",
+      "text": "Llevaba un atadijo bajo el brazo."
+    },
+    "exampleSynonym": {
+      "word": "envoltorio",
+      "text": "Llevaba un envoltorio bajo el brazo."
+    }
+  },
+  "ataharre": {
+    "definition": "Banda que rodea la parte trasera de una caballería. Evita que la montura avance.",
+    "synonyms": [
+      "banda de la montura"
+    ],
+    "example": {
+      "word": "ataharre",
+      "text": "Revisó el ataharre de la mula."
+    },
+    "exampleSynonym": {
+      "word": "banda de la montura",
+      "text": "Revisó la banda de la montura de la mula."
+    }
+  },
+  "ataifor": {
+    "definition": "Mesa redonda pequeña usada antiguamente. También es un plato hondo.",
+    "synonyms": [
+      "plato hondo"
+    ],
+    "example": {
+      "word": "ataifor",
+      "text": "El museo muestra un ataifor."
+    },
+    "exampleSynonym": {
+      "word": "plato hondo",
+      "text": "El museo muestra un plato hondo."
+    }
+  },
+  "atalantar": {
+    "definition": "Calmar a alguien. En Extremadura se usa con ese sentido.",
+    "synonyms": [
+      "tranquilizar"
+    ],
+    "example": {
+      "word": "atalantar",
+      "text": "Intentó atalantar al niño."
+    },
+    "exampleSynonym": {
+      "word": "tranquilizar",
+      "text": "Intentó tranquilizar al niño."
+    }
+  },
+  "atalayar": {
+    "definition": "Observar desde un lugar alto para avisar de lo que se ve.",
+    "synonyms": [
+      "vigilar"
+    ],
+    "example": {
+      "word": "atalayar",
+      "text": "El guardia salió a atalayar el campo."
+    },
+    "exampleSynonym": {
+      "word": "vigilar",
+      "text": "El guardia salió a vigilar el campo."
+    }
+  },
+  "atancar": {
+    "definition": "Cerrar una puerta con una tranca. También es atascar un conducto.",
+    "synonyms": [
+      "atrancar"
+    ],
+    "example": {
+      "word": "atancar",
+      "text": "Van a atancar la puerta."
+    },
+    "exampleSynonym": {
+      "word": "atrancar",
+      "text": "Van a atrancar la puerta."
+    }
+  },
+  "atanedero": {
+    "definition": "Que tiene relación con un asunto.",
+    "synonyms": [
+      "pertinente"
+    ],
+    "example": {
+      "word": "atañedero",
+      "text": "El texto trata lo atañedero al contrato."
+    },
+    "exampleSynonym": {
+      "word": "pertinente",
+      "text": "El texto trata lo pertinente al contrato."
+    }
+  },
+  "ataner": {
+    "definition": "Ser asunto o responsabilidad de alguien.",
+    "synonyms": [
+      "concernir"
+    ],
+    "example": {
+      "word": "atañer",
+      "text": "Eso puede atañer al director."
+    },
+    "exampleSynonym": {
+      "word": "concernir",
+      "text": "Eso puede concernir al director."
+    }
+  },
+  "atapar": {
+    "definition": "Tapar o cubrir algo. Es una palabra antigua.",
+    "synonyms": [
+      "tapar"
+    ],
+    "example": {
+      "word": "atapar",
+      "text": "El texto usa atapar la olla."
+    },
+    "exampleSynonym": {
+      "word": "tapar",
+      "text": "El texto usa tapar la olla."
+    }
+  },
+  "ataquizar": {
+    "definition": "Enterrar parte de una rama sin separarla de la planta. Así echa raíces.",
+    "synonyms": [
+      "acodar"
+    ],
+    "example": {
+      "word": "ataquizar",
+      "text": "El libro explica cómo ataquizar la rama."
+    },
+    "exampleSynonym": {
+      "word": "acodar",
+      "text": "El libro explica cómo acodar la rama."
+    }
+  },
+  "atarantado": {
+    "definition": "Muy inquieto, aturdido o asustado. También describe a quien sufrió una picadura de tarántula.",
+    "synonyms": [
+      "aturdido"
+    ],
+    "example": {
+      "word": "atarantado",
+      "text": "Llegó atarantado a casa."
+    },
+    "exampleSynonym": {
+      "word": "aturdido",
+      "text": "Llegó aturdido a casa."
+    }
+  },
+  "atarantar": {
+    "definition": "Confundir o aturdir a alguien.",
+    "synonyms": [
+      "aturdir"
+    ],
+    "example": {
+      "word": "atarantar",
+      "text": "El ruido pudo atarantarlo."
+    },
+    "exampleSynonym": {
+      "word": "aturdir",
+      "text": "El ruido pudo aturdirlo."
+    }
+  },
+  "ataraxia": {
+    "definition": "Calma de quien no se deja perturbar. Es una idea de algunas filosofías.",
+    "synonyms": [
+      "serenidad"
+    ],
+    "example": {
+      "word": "ataraxia",
+      "text": "El filósofo buscaba la ataraxia."
+    },
+    "exampleSynonym": {
+      "word": "serenidad",
+      "text": "El filósofo buscaba la serenidad."
+    }
+  },
+  "atarjea": {
+    "definition": "Conducto por donde salen las aguas de una casa. También puede proteger las cañerías.",
+    "synonyms": [
+      "desagüe"
+    ],
+    "example": {
+      "word": "atarjea",
+      "text": "Limpiaron la atarjea de la casa."
+    },
+    "exampleSynonym": {
+      "word": "desagüe",
+      "text": "Limpiaron el desagüe de la casa."
+    }
+  },
+  "atarquinar": {
+    "definition": "Cubrir algo con el barro que dejan las aguas estancadas.",
+    "synonyms": [
+      "enlodar"
+    ],
+    "example": {
+      "word": "atarquinar",
+      "text": "El agua pudo atarquinar el suelo."
+    },
+    "exampleSynonym": {
+      "word": "enlodar",
+      "text": "El agua pudo enlodar el suelo."
+    }
+  },
+  "atarragar": {
+    "definition": "Comer demasiado en algunos países americanos. También es dar forma a una herradura.",
+    "synonyms": [
+      "atiborrar"
+    ],
+    "example": {
+      "word": "atarragar",
+      "text": "No quiso atarragarse en la cena."
+    },
+    "exampleSynonym": {
+      "word": "atiborrar",
+      "text": "No quiso atiborrarse en la cena."
+    }
+  },
+  "atarraya": {
+    "definition": "Red redonda que se lanza al agua para pescar.",
+    "synonyms": [
+      "red de pesca"
+    ],
+    "example": {
+      "word": "atarraya",
+      "text": "El pescador llevaba una atarraya."
+    },
+    "exampleSynonym": {
+      "word": "red de pesca",
+      "text": "El pescador llevaba una red de pesca."
+    }
+  },
+  "atarugar": {
+    "definition": "Unir piezas de madera con clavijas. También es tapar agujeros.",
+    "synonyms": [
+      "unir con clavijas"
+    ],
+    "example": {
+      "word": "atarugar",
+      "text": "Van a atarugar las piezas."
+    },
+    "exampleSynonym": {
+      "word": "unir con clavijas",
+      "text": "Van a unir con clavijas las piezas."
+    }
+  },
+  "atascadero": {
+    "definition": "Lugar donde algo queda atascado. También es una dificultad para avanzar.",
+    "synonyms": [
+      "obstáculo"
+    ],
+    "example": {
+      "word": "atascadero",
+      "text": "El proyecto llegó a un atascadero."
+    },
+    "exampleSynonym": {
+      "word": "obstáculo",
+      "text": "El proyecto encontró un obstáculo."
+    }
+  },
+  "atascar": {
+    "definition": "Bloquear un paso o conducto. También es impedir que algo avance.",
+    "synonyms": [
+      "obstruir"
+    ],
+    "example": {
+      "word": "atascar",
+      "text": "Las hojas pueden atascar el desagüe."
+    },
+    "exampleSynonym": {
+      "word": "obstruir",
+      "text": "Las hojas pueden obstruir el desagüe."
+    }
+  },
+  "ataujia": {
+    "definition": "Adorno hecho al incrustar metales en otros metales.",
+    "synonyms": [
+      "incrustación metálica"
+    ],
+    "example": {
+      "word": "ataujía",
+      "text": "El museo muestra una ataujía."
+    },
+    "exampleSynonym": {
+      "word": "incrustación metálica",
+      "text": "El museo muestra una incrustación metálica."
+    }
+  },
+  "ataviar": {
+    "definition": "Adornar o vestir a alguien con cuidado.",
+    "synonyms": [
+      "adornar"
+    ],
+    "example": {
+      "word": "ataviar",
+      "text": "Quiso ataviar al personaje."
+    },
+    "exampleSynonym": {
+      "word": "adornar",
+      "text": "Quiso adornar al personaje."
+    }
+  },
+  "atavico": {
+    "definition": "Relacionado con rasgos heredados de antepasados.",
+    "synonyms": [
+      "ancestral"
+    ],
+    "example": {
+      "word": "atávico",
+      "text": "El libro habla de un miedo atávico."
+    },
+    "exampleSynonym": {
+      "word": "ancestral",
+      "text": "El libro habla de un miedo ancestral."
+    }
+  },
+  "ateismo": {
+    "definition": "Postura de quien no cree que exista ningún dios.",
+    "synonyms": [
+      "no creencia en divinidades"
+    ],
+    "example": {
+      "word": "ateísmo",
+      "text": "El ensayo trata el ateísmo."
+    },
+    "exampleSynonym": {
+      "word": "no creencia en divinidades",
+      "text": "El ensayo trata la no creencia en divinidades."
+    }
+  },
+  "atemorizar": {
+    "definition": "Causar miedo a alguien.",
+    "synonyms": [
+      "asustar"
+    ],
+    "example": {
+      "word": "atemorizar",
+      "text": "No quiso atemorizar al niño."
+    },
+    "exampleSynonym": {
+      "word": "asustar",
+      "text": "No quiso asustar al niño."
+    }
+  },
+  "atemperar": {
+    "definition": "Hacer algo menos intenso. También es ajustar una cosa a otra.",
+    "synonyms": [
+      "moderar"
+    ],
+    "example": {
+      "word": "atemperar",
+      "text": "Intentó atemperar la discusión."
+    },
+    "exampleSynonym": {
+      "word": "moderar",
+      "text": "Intentó moderar la discusión."
+    }
+  },
+  "atenazador": {
+    "definition": "Que oprime o causa mucha angustia.",
+    "synonyms": [
+      "opresivo"
+    ],
+    "example": {
+      "word": "atenazador",
+      "text": "Sintió un miedo atenazador."
+    },
+    "exampleSynonym": {
+      "word": "opresivo",
+      "text": "Sintió un miedo opresivo."
+    }
+  },
+  "atendible": {
+    "definition": "Que merece atención porque resulta razonable.",
+    "synonyms": [
+      "razonable"
+    ],
+    "example": {
+      "word": "atendible",
+      "text": "La propuesta parecía atendible."
+    },
+    "exampleSynonym": {
+      "word": "razonable",
+      "text": "La propuesta parecía razonable."
+    }
+  },
+  "ateneo": {
+    "definition": "Asociación cultural dedicada a la ciencia o las letras. También es su local.",
+    "synonyms": [
+      "asociación cultural"
+    ],
+    "example": {
+      "word": "ateneo",
+      "text": "El ateneo organizó una charla."
+    },
+    "exampleSynonym": {
+      "word": "asociación cultural",
+      "text": "La asociación cultural organizó una charla."
+    }
+  },
+  "atener": {
+    "definition": "Seguir algo o apoyarse en ello. Se usa sobre todo como atenerse.",
+    "synonyms": [
+      "ajustarse"
+    ],
+    "example": {
+      "word": "atener",
+      "text": "Debe atenerse a las reglas."
+    },
+    "exampleSynonym": {
+      "word": "ajustarse",
+      "text": "Debe ajustarse a las reglas."
+    }
+  },
+  "atenuar": {
+    "definition": "Hacer algo menos intenso. También es perder intensidad.",
+    "synonyms": [
+      "reducir"
+    ],
+    "example": {
+      "word": "atenuar",
+      "text": "La sombra ayuda a atenuar el calor."
+    },
+    "exampleSynonym": {
+      "word": "reducir",
+      "text": "La sombra ayuda a reducir el calor."
+    }
+  },
+  "aterciopelado": {
+    "definition": "Muy suave al tacto, como el terciopelo.",
+    "synonyms": [
+      "suave"
+    ],
+    "example": {
+      "word": "aterciopelada",
+      "text": "La tela era aterciopelada."
+    },
+    "exampleSynonym": {
+      "word": "suave",
+      "text": "La tela era suave."
+    }
+  },
+  "aterosclerosis": {
+    "definition": "Enfermedad en que se acumulan placas en las paredes de las arterias.",
+    "synonyms": [
+      "endurecimiento de las arterias"
+    ],
+    "example": {
+      "word": "aterosclerosis",
+      "text": "El artículo explica la aterosclerosis."
+    },
+    "exampleSynonym": {
+      "word": "endurecimiento de las arterias",
+      "text": "El artículo explica el endurecimiento de las arterias."
+    }
+  },
+  "atiborrar": {
+    "definition": "Llenar algo demasiado. También es comer hasta quedar muy lleno.",
+    "synonyms": [
+      "llenar demasiado"
+    ],
+    "example": {
+      "word": "atiborrar",
+      "text": "No conviene atiborrar la maleta."
+    },
+    "exampleSynonym": {
+      "word": "llenar demasiado",
+      "text": "No conviene llenar demasiado la maleta."
+    }
+  },
+  "atiesar": {
+    "definition": "Poner algo rígido o tirante.",
+    "synonyms": [
+      "endurecer"
+    ],
+    "example": {
+      "word": "atiesar",
+      "text": "El frío puede atiesar la tela."
+    },
+    "exampleSynonym": {
+      "word": "endurecer",
+      "text": "El frío puede endurecer la tela."
+    }
+  },
+  "atigrado": {
+    "definition": "Que tiene rayas parecidas a las de un tigre.",
+    "synonyms": [
+      "rayado"
+    ],
+    "example": {
+      "word": "atigrado",
+      "text": "El gato era atigrado."
+    },
+    "exampleSynonym": {
+      "word": "rayado",
+      "text": "El gato era rayado."
+    }
+  },
+  "atiriciarse": {
+    "definition": "Enfermar de ictericia, que vuelve amarillos la piel y los ojos.",
+    "synonyms": [
+      "enfermar de ictericia"
+    ],
+    "example": {
+      "word": "atiriciarse",
+      "text": "El texto menciona que pudo atiriciarse."
+    },
+    "exampleSynonym": {
+      "word": "enfermar de ictericia",
+      "text": "El texto menciona que pudo enfermar de ictericia."
+    }
+  },
+  "atisbar": {
+    "definition": "Mirar con cuidado y discreción. También es ver algo apenas.",
+    "synonyms": [
+      "observar"
+    ],
+    "example": {
+      "word": "atisbar",
+      "text": "Intentó atisbar el paisaje."
+    },
+    "exampleSynonym": {
+      "word": "observar",
+      "text": "Intentó observar el paisaje."
+    }
+  },
+  "atmosferico": {
+    "definition": "Relacionado con la capa de gases que rodea la Tierra.",
+    "synonyms": [
+      "de la atmósfera"
+    ],
+    "example": {
+      "word": "atmosférica",
+      "text": "Midieron la presión atmosférica."
+    },
+    "exampleSynonym": {
+      "word": "de la atmósfera",
+      "text": "Midieron la presión de la atmósfera."
+    }
+  },
+  "atolladero": {
+    "definition": "Lugar donde algo queda atascado. También es una dificultad para avanzar.",
+    "synonyms": [
+      "obstáculo"
+    ],
+    "example": {
+      "word": "atolladero",
+      "text": "El proyecto llegó a un atolladero."
+    },
+    "exampleSynonym": {
+      "word": "obstáculo",
+      "text": "El proyecto encontró un obstáculo."
+    }
+  },
+  "argucia": {
+    "definition": "Truco o razonamiento usado para confundir o convencer.",
+    "synonyms": [
+      "artimaña"
+    ],
+    "example": {
+      "word": "argucia",
+      "text": "El juez reconoció la argucia."
+    },
+    "exampleSynonym": {
+      "word": "artimaña",
+      "text": "El juez reconoció la artimaña."
+    }
+  },
+  "arguir": {
+    "definition": "Dar razones a favor o en contra de algo. También es mostrar una señal.",
+    "synonyms": [
+      "argumentar"
+    ],
+    "example": {
+      "word": "argüir",
+      "text": "Quiso argüir en favor de la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "argumentar",
+      "text": "Quiso argumentar en favor de la propuesta."
+    }
+  },
+  "argumentativo": {
+    "definition": "Relacionado con las razones que apoyan una idea.",
+    "synonyms": [
+      "de argumentación"
+    ],
+    "example": {
+      "word": "argumentativo",
+      "text": "Estudió el texto argumentativo."
+    },
+    "exampleSynonym": {
+      "word": "de argumentación",
+      "text": "Estudió el texto de argumentación."
+    }
+  },
+  "aridecer": {
+    "definition": "Hacer que algo se seque o se vuelva árido.",
+    "synonyms": [
+      "secar"
+    ],
+    "example": {
+      "word": "aridecer",
+      "text": "El calor puede aridecer la tierra."
+    },
+    "exampleSynonym": {
+      "word": "secar",
+      "text": "El calor puede secar la tierra."
+    }
+  },
+  "arietino": {
+    "definition": "Con forma parecida a la cabeza de un carnero.",
+    "synonyms": [
+      "forma de cabeza de carnero"
+    ],
+    "example": {
+      "word": "arietina",
+      "text": "La figura era arietina."
+    },
+    "exampleSynonym": {
+      "word": "forma de cabeza de carnero",
+      "text": "La figura tenía forma de cabeza de carnero."
+    }
+  },
+  "ariscarse": {
+    "definition": "Enojarse o ponerse de trato difícil.",
+    "synonyms": [
+      "irritarse"
+    ],
+    "example": {
+      "word": "ariscarse",
+      "text": "No quiso ariscarse por la crítica."
+    },
+    "exampleSynonym": {
+      "word": "irritarse",
+      "text": "No quiso irritarse por la crítica."
+    }
+  },
+  "aromoso": {
+    "definition": "Que tiene un olor agradable.",
+    "synonyms": [
+      "fragante"
+    ],
+    "example": {
+      "word": "aromoso",
+      "text": "El jardín estaba aromoso."
+    },
+    "exampleSynonym": {
+      "word": "fragante",
+      "text": "El jardín estaba fragante."
+    }
+  },
+  "arpar": {
+    "definition": "Arañar o rasgar algo con las uñas. También es hacerlo pedazos.",
+    "synonyms": [
+      "rasgar"
+    ],
+    "example": {
+      "word": "arpar",
+      "text": "Podía arpar la tela."
+    },
+    "exampleSynonym": {
+      "word": "rasgar",
+      "text": "Podía rasgar la tela."
+    }
+  },
+  "arpende": {
+    "definition": "Medida antigua de superficie usada en Hispania.",
+    "synonyms": [
+      "medida antigua de superficie"
+    ],
+    "example": {
+      "word": "arpende",
+      "text": "El documento menciona un arpende."
+    },
+    "exampleSynonym": {
+      "word": "medida antigua de superficie",
+      "text": "El documento menciona una medida antigua de superficie."
+    }
+  },
+  "arpeo": {
+    "definition": "Instrumento de hierro con varios ganchos usado en barcos.",
+    "synonyms": [
+      "gancho de hierro"
+    ],
+    "example": {
+      "word": "arpeo",
+      "text": "El museo muestra un arpeo."
+    },
+    "exampleSynonym": {
+      "word": "gancho de hierro",
+      "text": "El museo muestra un gancho de hierro."
+    }
+  },
+  "arpillera": {
+    "definition": "Tela gruesa usada para cubrir cosas.",
+    "synonyms": [
+      "tela gruesa"
+    ],
+    "example": {
+      "word": "arpillera",
+      "text": "Cubrió la caja con arpillera."
+    },
+    "exampleSynonym": {
+      "word": "tela gruesa",
+      "text": "Cubrió la caja con tela gruesa."
+    }
+  },
+  "arponero": {
+    "definition": "Persona que fabrica arpones o los usa para pescar.",
+    "synonyms": [
+      "pescador con arpón"
+    ],
+    "example": {
+      "word": "arponero",
+      "text": "El relato menciona al arponero."
+    },
+    "exampleSynonym": {
+      "word": "pescador con arpón",
+      "text": "El relato menciona al pescador con arpón."
+    }
+  },
+  "arqueador": {
+    "definition": "Persona que mide la capacidad de un barco. También trabaja dando forma a la lana.",
+    "synonyms": [
+      "medidor de barcos"
+    ],
+    "example": {
+      "word": "arqueador",
+      "text": "El arqueador revisó el barco."
+    },
+    "exampleSynonym": {
+      "word": "medidor de barcos",
+      "text": "El medidor de barcos revisó el barco."
+    }
+  },
+  "arqueolitico": {
+    "definition": "Relacionado con la Edad de Piedra.",
+    "synonyms": [
+      "de la Edad de Piedra"
+    ],
+    "example": {
+      "word": "arqueolítico",
+      "text": "El museo muestra un objeto arqueolítico."
+    },
+    "exampleSynonym": {
+      "word": "de la Edad de Piedra",
+      "text": "El museo muestra un objeto de la Edad de Piedra."
+    }
+  },
+  "arqueta": {
+    "definition": "Caja pequeña para objetos valiosos. También es un depósito que distribuye agua.",
+    "synonyms": [
+      "cofre"
+    ],
+    "example": {
+      "word": "arqueta",
+      "text": "Guardó la joya en una arqueta."
+    },
+    "exampleSynonym": {
+      "word": "cofre",
+      "text": "Guardó la joya en un cofre."
+    }
+  },
+  "arquetipico": {
+    "definition": "Que representa un modelo típico o ejemplar.",
+    "synonyms": [
+      "prototípico"
+    ],
+    "example": {
+      "word": "arquetípico",
+      "text": "Es un personaje arquetípico."
+    },
+    "exampleSynonym": {
+      "word": "prototípico",
+      "text": "Es un personaje prototípico."
+    }
+  },
+  "arquetipo": {
+    "definition": "Modelo original o ejemplo que representa algo. En psicología, es una imagen simbólica colectiva.",
+    "synonyms": [
+      "modelo"
+    ],
+    "example": {
+      "word": "arquetipo",
+      "text": "El libro presenta un arquetipo."
+    },
+    "exampleSynonym": {
+      "word": "modelo",
+      "text": "El libro presenta un modelo."
+    }
+  },
+  "arquimesa": {
+    "definition": "Mueble con una tabla como mesa y varios cajones.",
+    "synonyms": [
+      "mueble con cajones"
+    ],
+    "example": {
+      "word": "arquimesa",
+      "text": "El museo conserva una arquimesa."
+    },
+    "exampleSynonym": {
+      "word": "mueble con cajones",
+      "text": "El museo conserva un mueble con cajones."
+    }
+  },
+  "arquisinagogo": {
+    "definition": "Persona principal encargada de una sinagoga.",
+    "synonyms": [
+      "jefe de la sinagoga"
+    ],
+    "example": {
+      "word": "arquisinagogo",
+      "text": "El texto menciona al arquisinagogo."
+    },
+    "exampleSynonym": {
+      "word": "jefe de la sinagoga",
+      "text": "El texto menciona al jefe de la sinagoga."
+    }
+  },
+  "arquitectonico": {
+    "definition": "Relacionado con el diseño y la construcción de edificios.",
+    "synonyms": [
+      "de arquitectura"
+    ],
+    "example": {
+      "word": "arquitectónico",
+      "text": "El curso estudia el diseño arquitectónico."
+    },
+    "exampleSynonym": {
+      "word": "de arquitectura",
+      "text": "El curso estudia el diseño de arquitectura."
+    }
+  },
+  "arquitectural": {
+    "definition": "Relacionado con la arquitectura.",
+    "synonyms": [
+      "arquitectónico"
+    ],
+    "example": {
+      "word": "arquitectural",
+      "text": "El libro describe el estilo arquitectural."
+    },
+    "exampleSynonym": {
+      "word": "arquitectónico",
+      "text": "El libro describe el estilo arquitectónico."
+    }
+  },
+  "arrabal": {
+    "definition": "Barrio situado en las afueras de una ciudad.",
+    "synonyms": [
+      "suburbio"
+    ],
+    "example": {
+      "word": "arrabal",
+      "text": "Vivía en un arrabal."
+    },
+    "exampleSynonym": {
+      "word": "suburbio",
+      "text": "Vivía en un suburbio."
+    }
+  },
+  "arrabio": {
+    "definition": "Hierro fundido de alto horno usado para fabricar acero.",
+    "synonyms": [
+      "hierro de alto horno"
+    ],
+    "example": {
+      "word": "arrabio",
+      "text": "La fábrica recibe arrabio."
+    },
+    "exampleSynonym": {
+      "word": "hierro de alto horno",
+      "text": "La fábrica recibe hierro de alto horno."
+    }
+  },
+  "arracada": {
+    "definition": "Pendiente que suele tener forma de aro.",
+    "synonyms": [
+      "arete"
+    ],
+    "example": {
+      "word": "arracada",
+      "text": "Llevaba una arracada."
+    },
+    "exampleSynonym": {
+      "word": "arete",
+      "text": "Llevaba un arete."
+    }
+  },
+  "arracimarse": {
+    "definition": "Juntarse formando un grupo parecido a un racimo.",
+    "synonyms": [
+      "agruparse"
+    ],
+    "example": {
+      "word": "arracimarse",
+      "text": "La gente empezó a arracimarse."
+    },
+    "exampleSynonym": {
+      "word": "agruparse",
+      "text": "La gente empezó a agruparse."
+    }
+  },
+  "arraclan": {
+    "definition": "Escorpión.",
+    "synonyms": [
+      "alacrán"
+    ],
+    "example": {
+      "word": "arraclán",
+      "text": "El texto menciona un arraclán."
+    },
+    "exampleSynonym": {
+      "word": "alacrán",
+      "text": "El texto menciona un alacrán."
+    }
+  },
+  "arranarse": {
+    "definition": "Caer con las piernas abiertas en Cantabria. En Salamanca, ponerse en cuclillas.",
+    "synonyms": [
+      "ponerse en cuclillas"
+    ],
+    "example": {
+      "word": "arranarse",
+      "text": "El relato dice que quiso arranarse."
+    },
+    "exampleSynonym": {
+      "word": "ponerse en cuclillas",
+      "text": "El relato dice que quiso ponerse en cuclillas."
+    }
+  },
+  "arrancador": {
+    "definition": "Que arranca algo. También puede ser una máquina para arrancar raíces.",
+    "synonyms": [
+      "motor de arranque"
+    ],
+    "example": {
+      "word": "arrancador",
+      "text": "El coche tiene un arrancador."
+    },
+    "exampleSynonym": {
+      "word": "motor de arranque",
+      "text": "El coche tiene un motor de arranque."
+    }
+  },
+  "arrancapinos": {
+    "definition": "Hombre de baja estatura. Se usa al hablar de manera informal.",
+    "synonyms": [
+      "hombre pequeño"
+    ],
+    "example": {
+      "word": "arrancapinos",
+      "text": "El personaje era un arrancapinos."
+    },
+    "exampleSynonym": {
+      "word": "hombre pequeño",
+      "text": "El personaje era un hombre pequeño."
+    }
+  },
+  "arranciarse": {
+    "definition": "Volverse rancio, como ocurre con algunos alimentos.",
+    "synonyms": [
+      "enranciarse"
+    ],
+    "example": {
+      "word": "arranciarse",
+      "text": "El aceite puede arranciarse."
+    },
+    "exampleSynonym": {
+      "word": "enranciarse",
+      "text": "El aceite puede enranciarse."
+    }
+  },
+  "arrapar": {
+    "definition": "Rapar o quitar algo de un golpe. Es una palabra antigua.",
+    "synonyms": [
+      "rapar"
+    ],
+    "example": {
+      "word": "arrapar",
+      "text": "El texto usa arrapar por rapar."
+    },
+    "exampleSynonym": {
+      "word": "rapar",
+      "text": "El texto usa rapar en vez de arrapar."
+    }
+  },
+  "arrasador": {
+    "definition": "Que destruye o vence por completo.",
+    "synonyms": [
+      "devastador"
+    ],
+    "example": {
+      "word": "arrasador",
+      "text": "Fue un resultado arrasador."
+    },
+    "exampleSynonym": {
+      "word": "devastador",
+      "text": "Fue un resultado devastador."
+    }
+  },
+  "arreador": {
+    "definition": "Persona que guía al ganado. En Andalucía también es capataz del campo.",
+    "synonyms": [
+      "jornalero del ganado"
+    ],
+    "example": {
+      "word": "arreador",
+      "text": "El texto menciona al arreador."
+    },
+    "exampleSynonym": {
+      "word": "jornalero del ganado",
+      "text": "El texto menciona al jornalero del ganado."
+    }
+  },
+  "arritmico": {
+    "definition": "Que no sigue un ritmo regular.",
+    "synonyms": [
+      "irregular"
+    ],
+    "example": {
+      "word": "arrítmico",
+      "text": "El pulso era arrítmico."
+    },
+    "exampleSynonym": {
+      "word": "irregular",
+      "text": "El pulso era irregular."
+    }
+  },
+  "arroaz": {
+    "definition": "Delfín.",
+    "synonyms": [
+      "delfín"
+    ],
+    "example": {
+      "word": "arroaz",
+      "text": "El barco vio un arroaz."
+    },
+    "exampleSynonym": {
+      "word": "delfín",
+      "text": "El barco vio un delfín."
+    }
+  },
+  "arrobadizo": {
+    "definition": "Que suele quedar muy admirado o absorto.",
+    "synonyms": [
+      "propenso a embelesarse"
+    ],
+    "example": {
+      "word": "arrobadizo",
+      "text": "El personaje era arrobadizo."
+    },
+    "exampleSynonym": {
+      "word": "propenso a embelesarse",
+      "text": "El personaje era propenso a embelesarse."
+    }
+  },
+  "arrobar": {
+    "definition": "Dejar a alguien tan admirado que olvida lo demás.",
+    "synonyms": [
+      "embelesar"
+    ],
+    "example": {
+      "word": "arrobar",
+      "text": "La música logró arrobar al público."
+    },
+    "exampleSynonym": {
+      "word": "embelesar",
+      "text": "La música logró embelesar al público."
+    }
+  },
+  "arrocabe": {
+    "definition": "Madera sobre los muros que los une y sostiene la cubierta. También es un adorno parecido a un friso.",
+    "synonyms": [
+      "maderamen de enlace"
+    ],
+    "example": {
+      "word": "arrocabe",
+      "text": "El estudio describe el arrocabe."
+    },
+    "exampleSynonym": {
+      "word": "maderamen de enlace",
+      "text": "El estudio describe el maderamen de enlace."
+    }
+  },
+  "aquillotrar": {
+    "definition": "Hacer algo cuyo nombre no se recuerda o no se quiere decir. Hoy se usa poco.",
+    "synonyms": [
+      "quillotrar"
+    ],
+    "example": {
+      "word": "aquillotrar",
+      "text": "El autor empleó aquillotrar en el texto antiguo."
+    },
+    "exampleSynonym": {
+      "word": "quillotrar",
+      "text": "El autor empleó quillotrar en el texto antiguo."
+    }
+  },
+  "arcada": {
+    "definition": "Serie de arcos unidos. También es un movimiento del estómago antes de vomitar.",
+    "synonyms": [
+      "arquería"
+    ],
+    "example": {
+      "word": "arcada",
+      "text": "La arcada cubría el patio."
+    },
+    "exampleSynonym": {
+      "word": "arquería",
+      "text": "La arquería cubría el patio."
+    }
+  },
+  "arcangelico": {
+    "definition": "Que tiene relación con los arcángeles. También significa angelical.",
+    "synonyms": [
+      "angelical"
+    ],
+    "example": {
+      "word": "arcangélico",
+      "text": "Describió un rostro arcangélico."
+    },
+    "exampleSynonym": {
+      "word": "angelical",
+      "text": "Describió un rostro angelical."
+    }
+  },
+  "arcano": {
+    "definition": "Que se mantiene oculto o en secreto. También puede ser un misterio importante.",
+    "synonyms": [
+      "secreto"
+    ],
+    "example": {
+      "word": "arcano",
+      "text": "Guardaron un mensaje arcano."
+    },
+    "exampleSynonym": {
+      "word": "secreto",
+      "text": "Guardaron un mensaje secreto."
+    }
+  },
+  "arcediano": {
+    "definition": "Sacerdote con un cargo importante en una catedral. Antes podía ejercer autoridad por el obispo.",
+    "synonyms": [
+      "archidiácono"
+    ],
+    "example": {
+      "word": "arcediano",
+      "text": "El arcediano visitó la catedral."
+    },
+    "exampleSynonym": {
+      "word": "archidiácono",
+      "text": "El archidiácono visitó la catedral."
+    }
+  },
+  "arcipreste": {
+    "definition": "Sacerdote encargado de varias iglesias de una zona por decisión del obispo.",
+    "synonyms": [
+      "presbítero delegado"
+    ],
+    "example": {
+      "word": "arcipreste",
+      "text": "El arcipreste visitó las parroquias."
+    },
+    "exampleSynonym": {
+      "word": "presbítero delegado",
+      "text": "El presbítero delegado visitó las parroquias."
+    }
+  }
+}
