@@ -1,0 +1,1402 @@
+{
+  "entuerto": {
+    "definition": "Ofensa o daño que se hace a alguien.",
+    "synonyms": [
+      "agravio"
+    ],
+    "example": {
+      "word": "entuerto",
+      "text": "Quiso reparar el entuerto."
+    },
+    "exampleSynonym": {
+      "word": "agravio",
+      "text": "Quiso reparar el agravio."
+    }
+  },
+  "entumecer": {
+    "definition": "Hacer que una parte del cuerpo pierda sensibilidad o se ponga rígida.",
+    "synonyms": [
+      "adormecer"
+    ],
+    "example": {
+      "word": "entumecer",
+      "text": "El frío pudo entumecerle las manos."
+    },
+    "exampleSynonym": {
+      "word": "adormecer",
+      "text": "El frío pudo adormecerle las manos."
+    }
+  },
+  "entumirse": {
+    "definition": "Perder sensibilidad o movimiento una parte del cuerpo.",
+    "synonyms": [
+      "adormecerse"
+    ],
+    "example": {
+      "word": "entumirse",
+      "text": "Empezó a entumirse el pie."
+    },
+    "exampleSynonym": {
+      "word": "adormecerse",
+      "text": "Empezó a adormecerse el pie."
+    }
+  },
+  "entunicar": {
+    "definition": "Cubrir una pared con cal y arena antes de pintarla al fresco.",
+    "synonyms": [
+      "recubrir"
+    ],
+    "example": {
+      "word": "entunicar",
+      "text": "Van a entunicar la pared."
+    },
+    "exampleSynonym": {
+      "word": "recubrir",
+      "text": "Van a recubrir la pared."
+    }
+  },
+  "entupir": {
+    "definition": "Cerrar un conducto al impedir el paso por él.",
+    "synonyms": [
+      "obstruir"
+    ],
+    "example": {
+      "word": "entupir",
+      "text": "Las hojas pueden entupir el tubo."
+    },
+    "exampleSynonym": {
+      "word": "obstruir",
+      "text": "Las hojas pueden obstruir el tubo."
+    }
+  },
+  "envaguecer": {
+    "definition": "Hacer que algo pierda claridad en sus contornos.",
+    "synonyms": [
+      "difuminar"
+    ],
+    "example": {
+      "word": "envaguecer",
+      "text": "La niebla pudo envaguecer las formas."
+    },
+    "exampleSynonym": {
+      "word": "difuminar",
+      "text": "La niebla pudo difuminar las formas."
+    }
+  },
+  "envalentonar": {
+    "definition": "Hacer que alguien gane valor o se vuelva arrogante.",
+    "synonyms": [
+      "darle valor"
+    ],
+    "example": {
+      "word": "envalentonar",
+      "text": "El éxito pudo envalentonarlo."
+    },
+    "exampleSynonym": {
+      "word": "darle valor",
+      "text": "El éxito pudo darle valor."
+    }
+  },
+  "envanecer": {
+    "definition": "Hacer que alguien sienta demasiado orgullo de sí mismo.",
+    "synonyms": [
+      "llenarlo de orgullo"
+    ],
+    "example": {
+      "word": "envanecer",
+      "text": "El premio pudo envanecerlo."
+    },
+    "exampleSynonym": {
+      "word": "llenarlo de orgullo",
+      "text": "El premio pudo llenarlo de orgullo."
+    }
+  },
+  "envarar": {
+    "definition": "Hacer que una parte del cuerpo se quede rígida.",
+    "synonyms": [
+      "entumecer"
+    ],
+    "example": {
+      "word": "envarar",
+      "text": "El frío empezó a envararle los dedos."
+    },
+    "exampleSynonym": {
+      "word": "entumecer",
+      "text": "El frío empezó a entumecerle los dedos."
+    }
+  },
+  "envero": {
+    "definition": "Cambio de color de las frutas al empezar a madurar.",
+    "synonyms": [
+      "inicio de maduración"
+    ],
+    "example": {
+      "word": "envero",
+      "text": "Observaron el envero de las uvas."
+    },
+    "exampleSynonym": {
+      "word": "inicio de maduración",
+      "text": "Observaron el inicio de maduración de las uvas."
+    }
+  },
+  "enviciar": {
+    "definition": "Hacer que alguien adquiera un hábito dañino.",
+    "synonyms": [
+      "corromper"
+    ],
+    "example": {
+      "word": "enviciar",
+      "text": "El ambiente pudo enviciarlo."
+    },
+    "exampleSynonym": {
+      "word": "corromper",
+      "text": "El ambiente pudo corromperlo."
+    }
+  },
+  "envidar": {
+    "definition": "Apostar o desafiar a otro jugador en ciertos juegos de cartas.",
+    "synonyms": [
+      "apostar"
+    ],
+    "example": {
+      "word": "envidar",
+      "text": "Decidió envidar."
+    },
+    "exampleSynonym": {
+      "word": "apostar",
+      "text": "Decidió apostar."
+    }
+  },
+  "envido": {
+    "definition": "Apuesta que se hace en un juego de cartas.",
+    "synonyms": [
+      "apuesta"
+    ],
+    "example": {
+      "word": "envido",
+      "text": "Aceptó el envido."
+    },
+    "exampleSynonym": {
+      "word": "apuesta",
+      "text": "Aceptó la apuesta."
+    }
+  },
+  "envilecer": {
+    "definition": "Hacer que alguien pierda dignidad o que algo parezca despreciable.",
+    "synonyms": [
+      "degradar"
+    ],
+    "example": {
+      "word": "envilecer",
+      "text": "El trato pudo envilecerlo."
+    },
+    "exampleSynonym": {
+      "word": "degradar",
+      "text": "El trato pudo degradarlo."
+    }
+  },
+  "envite": {
+    "definition": "Apuesta o desafío en algunos juegos de cartas.",
+    "synonyms": [
+      "apuesta"
+    ],
+    "example": {
+      "word": "envite",
+      "text": "Aceptó el envite."
+    },
+    "exampleSynonym": {
+      "word": "apuesta",
+      "text": "Aceptó la apuesta."
+    }
+  },
+  "enyugar": {
+    "definition": "Poner el yugo a bueyes o mulas para que tiren juntos.",
+    "synonyms": [
+      "poner el yugo"
+    ],
+    "example": {
+      "word": "enyugar",
+      "text": "Fueron a enyugar los bueyes."
+    },
+    "exampleSynonym": {
+      "word": "poner el yugo",
+      "text": "Fueron a poner el yugo a los bueyes."
+    }
+  },
+  "enzainarse": {
+    "definition": "Mirar a alguien de lado y con desconfianza.",
+    "synonyms": [
+      "mirar con desconfianza"
+    ],
+    "example": {
+      "word": "enzainarse",
+      "text": "Empezó a enzainarse."
+    },
+    "exampleSynonym": {
+      "word": "mirar con desconfianza",
+      "text": "Empezó a mirar con desconfianza."
+    }
+  },
+  "enzarzar": {
+    "definition": "Cubrir algo con zarzas.",
+    "synonyms": [
+      "cubrir de zarzas"
+    ],
+    "example": {
+      "word": "enzarzar",
+      "text": "Las plantas empezaron a enzarzar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "cubrir de zarzas",
+      "text": "Las plantas empezaron a cubrir de zarzas el terreno."
+    }
+  },
+  "enzimologia": {
+    "definition": "Estudio de las enzimas y de cómo actúan.",
+    "synonyms": [
+      "enzimas"
+    ],
+    "example": {
+      "word": "enzimología",
+      "text": "Estudia la enzimología."
+    },
+    "exampleSynonym": {
+      "word": "enzimas",
+      "text": "Estudia las enzimas y cómo actúan."
+    }
+  },
+  "enzurdecer": {
+    "definition": "Empezar a usar más la mano o el pie izquierdos.",
+    "synonyms": [
+      "volverse zurdo"
+    ],
+    "example": {
+      "word": "enzurdecer",
+      "text": "El texto usa enzurdecer."
+    },
+    "exampleSynonym": {
+      "word": "volverse zurdo",
+      "text": "El texto usa volverse zurdo."
+    }
+  },
+  "eocenico": {
+    "definition": "Relacionado con el Eoceno, una época geológica antigua.",
+    "synonyms": [
+      "del Eoceno"
+    ],
+    "example": {
+      "word": "eocénico",
+      "text": "Estudió un fósil eocénico."
+    },
+    "exampleSynonym": {
+      "word": "del Eoceno",
+      "text": "Estudió un fósil del Eoceno."
+    }
+  },
+  "eoceno": {
+    "definition": "Época geológica entre el Paleoceno y el Oligoceno.",
+    "synonyms": [
+      "época geológica"
+    ],
+    "example": {
+      "word": "Eoceno",
+      "text": "El libro describe el Eoceno."
+    },
+    "exampleSynonym": {
+      "word": "época geológica",
+      "text": "El libro describe esa época geológica."
+    }
+  },
+  "eon": {
+    "definition": "Una de las mayores divisiones del tiempo geológico.",
+    "synonyms": [
+      "división del tiempo geológico"
+    ],
+    "example": {
+      "word": "eón",
+      "text": "El texto menciona un eón."
+    },
+    "exampleSynonym": {
+      "word": "división del tiempo geológico",
+      "text": "El texto menciona una división del tiempo geológico."
+    }
+  },
+  "epatar": {
+    "definition": "Causar gran asombro, a menudo a propósito.",
+    "synonyms": [
+      "impresionar"
+    ],
+    "example": {
+      "word": "epatar",
+      "text": "Quiso epatar al público."
+    },
+    "exampleSynonym": {
+      "word": "impresionar",
+      "text": "Quiso impresionar al público."
+    }
+  },
+  "epentesis": {
+    "definition": "Añadir uno o más sonidos dentro de una palabra.",
+    "synonyms": [
+      "adición de sonidos"
+    ],
+    "example": {
+      "word": "epéntesis",
+      "text": "Estudió la epéntesis."
+    },
+    "exampleSynonym": {
+      "word": "adición de sonidos",
+      "text": "Estudió la adición de sonidos."
+    }
+  },
+  "epentetico": {
+    "definition": "Que se añade como sonido dentro de una palabra.",
+    "synonyms": [
+      "añadido"
+    ],
+    "example": {
+      "word": "epentético",
+      "text": "Analizó un sonido epentético."
+    },
+    "exampleSynonym": {
+      "word": "añadido",
+      "text": "Analizó un sonido añadido."
+    }
+  },
+  "epicureismo": {
+    "definition": "Ideas de Epicuro sobre una vida feliz con placer moderado. Buscan evitar el sufrimiento.",
+    "synonyms": [
+      "filosofía de Epicuro"
+    ],
+    "example": {
+      "word": "epicureísmo",
+      "text": "Estudió el epicureísmo."
+    },
+    "exampleSynonym": {
+      "word": "filosofía de Epicuro",
+      "text": "Estudió la filosofía de Epicuro."
+    }
+  },
+  "epidemico": {
+    "definition": "Relacionado con una enfermedad que se extiende mucho en una población.",
+    "synonyms": [
+      "de una epidemia"
+    ],
+    "example": {
+      "word": "epidémico",
+      "text": "Describió un brote epidémico."
+    },
+    "exampleSynonym": {
+      "word": "de una epidemia",
+      "text": "Describió un brote de una epidemia."
+    }
+  },
+  "epidemiologia": {
+    "definition": "Estudio de cómo se distribuyen las enfermedades en una población. También estudia qué factores influyen en ellas.",
+    "synonyms": [
+      "enfermedades"
+    ],
+    "example": {
+      "word": "epidemiología",
+      "text": "Estudia la epidemiología."
+    },
+    "exampleSynonym": {
+      "word": "enfermedades",
+      "text": "Estudia las enfermedades en las poblaciones."
+    }
+  },
+  "epifisis": {
+    "definition": "Extremo de un hueso largo. Durante el crecimiento lo separa del centro una zona de cartílago.",
+    "synonyms": [
+      "extremo del hueso"
+    ],
+    "example": {
+      "word": "epífisis",
+      "text": "El dibujo muestra la epífisis."
+    },
+    "exampleSynonym": {
+      "word": "extremo del hueso",
+      "text": "El dibujo muestra el extremo del hueso."
+    }
+  },
+  "epigenetico": {
+    "definition": "Relacionado con la formación de estructuras en un ser vivo.",
+    "synonyms": [
+      "del desarrollo"
+    ],
+    "example": {
+      "word": "epigenético",
+      "text": "El texto describe un proceso epigenético."
+    },
+    "exampleSynonym": {
+      "word": "del desarrollo",
+      "text": "El texto describe un proceso del desarrollo."
+    }
+  },
+  "epigrafiar": {
+    "definition": "Grabar una inscripción en piedra, metal u otro material.",
+    "synonyms": [
+      "grabar"
+    ],
+    "example": {
+      "word": "epigrafiar",
+      "text": "Quiso epigrafiar la piedra."
+    },
+    "exampleSynonym": {
+      "word": "grabar",
+      "text": "Quiso grabar la piedra."
+    }
+  },
+  "epimone": {
+    "definition": "Repetición de una palabra para darle más fuerza al mensaje.",
+    "synonyms": [
+      "repetición"
+    ],
+    "example": {
+      "word": "epímone",
+      "text": "El verso usa una epímone."
+    },
+    "exampleSynonym": {
+      "word": "repetición",
+      "text": "El verso usa una repetición."
+    }
+  },
+  "episcopado": {
+    "definition": "Cargo o dignidad de obispo.",
+    "synonyms": [
+      "cargo de obispo"
+    ],
+    "example": {
+      "word": "episcopado",
+      "text": "Llegó al episcopado."
+    },
+    "exampleSynonym": {
+      "word": "cargo de obispo",
+      "text": "Llegó al cargo de obispo."
+    }
+  },
+  "episcopal": {
+    "definition": "Relacionado con un obispo o su cargo.",
+    "synonyms": [
+      "del obispo"
+    ],
+    "example": {
+      "word": "episcopal",
+      "text": "Visitó la sede episcopal."
+    },
+    "exampleSynonym": {
+      "word": "del obispo",
+      "text": "Visitó la sede del obispo."
+    }
+  },
+  "epispastico": {
+    "definition": "Que causa dolor o inflamación al aplicarse sobre la piel.",
+    "synonyms": [
+      "irritante"
+    ],
+    "example": {
+      "word": "epispástico",
+      "text": "El texto describe un efecto epispástico."
+    },
+    "exampleSynonym": {
+      "word": "irritante",
+      "text": "El texto describe un efecto irritante."
+    }
+  },
+  "epistemologia": {
+    "definition": "Parte de la filosofía que estudia cómo se forma el conocimiento científico.",
+    "synonyms": [
+      "conocimiento científico"
+    ],
+    "example": {
+      "word": "epistemología",
+      "text": "Estudió epistemología."
+    },
+    "exampleSynonym": {
+      "word": "conocimiento científico",
+      "text": "Estudió el conocimiento científico."
+    }
+  },
+  "epistemologico": {
+    "definition": "Relacionado con el estudio del conocimiento científico.",
+    "synonyms": [
+      "sobre el conocimiento científico"
+    ],
+    "example": {
+      "word": "epistemológico",
+      "text": "Leyó un ensayo epistemológico."
+    },
+    "exampleSynonym": {
+      "word": "sobre el conocimiento científico",
+      "text": "Leyó un ensayo sobre el conocimiento científico."
+    }
+  },
+  "epistola": {
+    "definition": "Carta formal, literaria o religiosa.",
+    "synonyms": [
+      "carta"
+    ],
+    "example": {
+      "word": "epístola",
+      "text": "Leyó una epístola."
+    },
+    "exampleSynonym": {
+      "word": "carta",
+      "text": "Leyó una carta."
+    }
+  },
+  "epistolar": {
+    "definition": "Relacionado con las cartas o escrito en forma de carta.",
+    "synonyms": [
+      "en forma de carta"
+    ],
+    "example": {
+      "word": "epistolar",
+      "text": "Leyó una novela epistolar."
+    },
+    "exampleSynonym": {
+      "word": "en forma de carta",
+      "text": "Leyó una novela en forma de carta."
+    }
+  },
+  "epitome": {
+    "definition": "Resumen breve de las ideas principales de una obra.",
+    "synonyms": [
+      "resumen"
+    ],
+    "example": {
+      "word": "epítome",
+      "text": "Consultó el epítome de la obra."
+    },
+    "exampleSynonym": {
+      "word": "resumen",
+      "text": "Consultó el resumen de la obra."
+    }
+  },
+  "epizootia": {
+    "definition": "Enfermedad que afecta a muchos animales a la vez.",
+    "synonyms": [
+      "enfermedad animal extendida"
+    ],
+    "example": {
+      "word": "epizootia",
+      "text": "El informe menciona una epizootia."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad animal extendida",
+      "text": "El informe menciona una enfermedad animal extendida."
+    }
+  },
+  "epizootico": {
+    "definition": "Relacionado con una enfermedad que se extiende entre animales.",
+    "synonyms": [
+      "de una epizootia"
+    ],
+    "example": {
+      "word": "epizoótico",
+      "text": "Estudió un brote epizoótico."
+    },
+    "exampleSynonym": {
+      "word": "de una epizootia",
+      "text": "Estudió un brote de una epizootia."
+    }
+  },
+  "epizootiologia": {
+    "definition": "Estudio veterinario de las enfermedades que se propagan entre animales.",
+    "synonyms": [
+      "enfermedades"
+    ],
+    "example": {
+      "word": "epizootiología",
+      "text": "Estudia la epizootiología."
+    },
+    "exampleSynonym": {
+      "word": "enfermedades",
+      "text": "Estudia las enfermedades que se propagan entre animales."
+    }
+  },
+  "eponimo": {
+    "definition": "Persona o cosa que da su nombre a otra.",
+    "synonyms": [
+      "dio el nombre"
+    ],
+    "example": {
+      "word": "epónimo",
+      "text": "El relato identifica al epónimo."
+    },
+    "exampleSynonym": {
+      "word": "dio el nombre",
+      "text": "El relato identifica a quien dio el nombre."
+    }
+  },
+  "epopeya": {
+    "definition": "Poema largo que cuenta hazañas de un héroe o hechos grandiosos.",
+    "synonyms": [
+      "poema heroico"
+    ],
+    "example": {
+      "word": "epopeya",
+      "text": "Leyó una epopeya."
+    },
+    "exampleSynonym": {
+      "word": "poema heroico",
+      "text": "Leyó un poema heroico."
+    }
+  },
+  "epulon": {
+    "definition": "Hombre que disfruta mucho de comer y beber.",
+    "synonyms": [
+      "comilón"
+    ],
+    "example": {
+      "word": "epulón",
+      "text": "Lo llamaban epulón."
+    },
+    "exampleSynonym": {
+      "word": "comilón",
+      "text": "Lo llamaban comilón."
+    }
+  },
+  "equinoccial": {
+    "definition": "Relacionado con el equinoccio. Entonces el día y la noche duran casi igual.",
+    "synonyms": [
+      "del equinoccio"
+    ],
+    "example": {
+      "word": "equinoccial",
+      "text": "Observó el sol equinoccial."
+    },
+    "exampleSynonym": {
+      "word": "del equinoccio",
+      "text": "Observó el sol del equinoccio."
+    }
+  },
+  "erbio": {
+    "definition": "Metal de símbolo Er y número atómico 68.",
+    "synonyms": [
+      "metal"
+    ],
+    "example": {
+      "word": "erbio",
+      "text": "La muestra contiene erbio."
+    },
+    "exampleSynonym": {
+      "word": "metal",
+      "text": "La muestra contiene un metal."
+    }
+  },
+  "eremitico": {
+    "definition": "Relacionado con los ermitaños o su vida apartada.",
+    "synonyms": [
+      "vida de los ermitaños"
+    ],
+    "example": {
+      "word": "eremítica",
+      "text": "Estudió la vida eremítica."
+    },
+    "exampleSynonym": {
+      "word": "vida de los ermitaños",
+      "text": "Estudió la vida de los ermitaños."
+    }
+  },
+  "ergastulo": {
+    "definition": "Prisión de la antigua Roma para personas esclavizadas.",
+    "synonyms": [
+      "prisión romana"
+    ],
+    "example": {
+      "word": "ergástulo",
+      "text": "El libro menciona un ergástulo."
+    },
+    "exampleSynonym": {
+      "word": "prisión romana",
+      "text": "El libro menciona una prisión romana."
+    }
+  },
+  "ergio": {
+    "definition": "Unidad de energía usada en el sistema cegesimal.",
+    "synonyms": [
+      "unidad de energía"
+    ],
+    "example": {
+      "word": "ergio",
+      "text": "El texto menciona un ergio."
+    },
+    "exampleSynonym": {
+      "word": "unidad de energía",
+      "text": "El texto menciona una unidad de energía."
+    }
+  },
+  "ergonomia": {
+    "definition": "Estudio de cómo adaptar objetos y tareas a las personas. Busca mejorar la comodidad y la seguridad.",
+    "synonyms": [
+      "adaptar el trabajo a las personas"
+    ],
+    "example": {
+      "word": "ergonomía",
+      "text": "Estudia ergonomía."
+    },
+    "exampleSynonym": {
+      "word": "adaptar el trabajo a las personas",
+      "text": "Estudia cómo adaptar el trabajo a las personas."
+    }
+  },
+  "ergotismo": {
+    "definition": "Enfermedad causada por comer cereales contaminados con cornezuelo.",
+    "synonyms": [
+      "intoxicación por cornezuelo"
+    ],
+    "example": {
+      "word": "ergotismo",
+      "text": "El libro explica el ergotismo."
+    },
+    "exampleSynonym": {
+      "word": "intoxicación por cornezuelo",
+      "text": "El libro explica la intoxicación por cornezuelo."
+    }
+  },
+  "erguir": {
+    "definition": "Levantar y poner derecho algo o a alguien.",
+    "synonyms": [
+      "levantar"
+    ],
+    "example": {
+      "word": "erguir",
+      "text": "Quiso erguir la cabeza."
+    },
+    "exampleSynonym": {
+      "word": "levantar",
+      "text": "Quiso levantar la cabeza."
+    }
+  },
+  "erigir": {
+    "definition": "Levantar un edificio o monumento. También, fundar una institución.",
+    "synonyms": [
+      "construir"
+    ],
+    "example": {
+      "word": "erigir",
+      "text": "Quisieron erigir un monumento."
+    },
+    "exampleSynonym": {
+      "word": "construir",
+      "text": "Quisieron construir un monumento."
+    }
+  },
+  "eriotecnia": {
+    "definition": "Estudio de la lana y sus usos en la industria.",
+    "synonyms": [
+      "la lana y sus usos"
+    ],
+    "example": {
+      "word": "eriotecnia",
+      "text": "Estudia eriotecnia."
+    },
+    "exampleSynonym": {
+      "word": "la lana y sus usos",
+      "text": "Estudia la lana y sus usos."
+    }
+  },
+  "erisipelar": {
+    "definition": "Causar erisipela, una infección de la piel.",
+    "synonyms": [
+      "causar erisipela"
+    ],
+    "example": {
+      "word": "erisipelar",
+      "text": "El texto usa erisipelar."
+    },
+    "exampleSynonym": {
+      "word": "causar erisipela",
+      "text": "El texto usa causar erisipela."
+    }
+  },
+  "erogar": {
+    "definition": "Repartir bienes o fondos, sobre todo dinero.",
+    "synonyms": [
+      "distribuir"
+    ],
+    "example": {
+      "word": "erogar",
+      "text": "Decidieron erogar los fondos."
+    },
+    "exampleSynonym": {
+      "word": "distribuir",
+      "text": "Decidieron distribuir los fondos."
+    }
+  },
+  "erogeno": {
+    "definition": "Que puede provocar excitación sexual o responder a ella.",
+    "synonyms": [
+      "sensible a la excitación"
+    ],
+    "example": {
+      "word": "erógena",
+      "text": "El texto menciona una zona erógena."
+    },
+    "exampleSynonym": {
+      "word": "sensible a la excitación",
+      "text": "El texto menciona una zona sensible a la excitación."
+    }
+  },
+  "erosionar": {
+    "definition": "Desgastar poco a poco una superficie por el agua o el viento.",
+    "synonyms": [
+      "desgastar"
+    ],
+    "example": {
+      "word": "erosionar",
+      "text": "El río empezó a erosionar la orilla."
+    },
+    "exampleSynonym": {
+      "word": "desgastar",
+      "text": "El río empezó a desgastar la orilla."
+    }
+  },
+  "erotizar": {
+    "definition": "Producir excitación sexual.",
+    "synonyms": [
+      "excitar sexualmente"
+    ],
+    "example": {
+      "word": "erotizar",
+      "text": "El texto explica qué puede erotizar a alguien."
+    },
+    "exampleSynonym": {
+      "word": "excitar sexualmente",
+      "text": "El texto explica qué puede excitar sexualmente a alguien."
+    }
+  },
+  "erotomano": {
+    "definition": "Que cree, sin fundamento, que alguien está enamorado de él o ella.",
+    "synonyms": [
+      "persona con erotomanía"
+    ],
+    "example": {
+      "word": "erotómano",
+      "text": "El texto describe a un erotómano."
+    },
+    "exampleSynonym": {
+      "word": "persona con erotomanía",
+      "text": "El texto describe a una persona con erotomanía."
+    }
+  },
+  "erraj": {
+    "definition": "Carbón hecho con restos de huesos de aceituna tras extraer el aceite.",
+    "synonyms": [
+      "carbón de aceituna"
+    ],
+    "example": {
+      "word": "erraj",
+      "text": "El texto menciona el erraj."
+    },
+    "exampleSynonym": {
+      "word": "carbón de aceituna",
+      "text": "El texto menciona el carbón de aceituna."
+    }
+  },
+  "errata": {
+    "definition": "Error involuntario en un texto escrito o impreso.",
+    "synonyms": [
+      "error de escritura"
+    ],
+    "example": {
+      "word": "errata",
+      "text": "Encontró una errata."
+    },
+    "exampleSynonym": {
+      "word": "error de escritura",
+      "text": "Encontró un error de escritura."
+    }
+  },
+  "erratil": {
+    "definition": "Que cambia sin seguir un patrón estable.",
+    "synonyms": [
+      "variable"
+    ],
+    "example": {
+      "word": "errátil",
+      "text": "Era un movimiento errátil."
+    },
+    "exampleSynonym": {
+      "word": "variable",
+      "text": "Era un movimiento variable."
+    }
+  },
+  "esbatimento": {
+    "definition": "Sombra que un objeto proyecta sobre otro en una pintura.",
+    "synonyms": [
+      "sombra proyectada"
+    ],
+    "example": {
+      "word": "esbatimento",
+      "text": "Estudió el esbatimento del cuadro."
+    },
+    "exampleSynonym": {
+      "word": "sombra proyectada",
+      "text": "Estudió la sombra proyectada en el cuadro."
+    }
+  },
+  "esbozar": {
+    "definition": "Dibujar algo sin incluir todos sus detalles. También, explicar sus ideas principales.",
+    "synonyms": [
+      "bosquejar"
+    ],
+    "example": {
+      "word": "esbozar",
+      "text": "Quiso esbozar el paisaje."
+    },
+    "exampleSynonym": {
+      "word": "bosquejar",
+      "text": "Quiso bosquejar el paisaje."
+    }
+  },
+  "escabel": {
+    "definition": "Asiento bajo para apoyar los pies.",
+    "synonyms": [
+      "reposapiés"
+    ],
+    "example": {
+      "word": "escabel",
+      "text": "Apoyó los pies en el escabel."
+    },
+    "exampleSynonym": {
+      "word": "reposapiés",
+      "text": "Apoyó los pies en el reposapiés."
+    }
+  },
+  "escafoides": {
+    "definition": "Hueso de la muñeca situado cerca del pulgar.",
+    "synonyms": [
+      "hueso de la muñeca"
+    ],
+    "example": {
+      "word": "escafoides",
+      "text": "El dibujo señala el escafoides."
+    },
+    "exampleSynonym": {
+      "word": "hueso de la muñeca",
+      "text": "El dibujo señala el hueso de la muñeca."
+    }
+  },
+  "escalafon": {
+    "definition": "Lista ordenada de personas según su puesto o antigüedad.",
+    "synonyms": [
+      "lista de puestos"
+    ],
+    "example": {
+      "word": "escalafón",
+      "text": "Consultó el escalafón."
+    },
+    "exampleSynonym": {
+      "word": "lista de puestos",
+      "text": "Consultó la lista de puestos."
+    }
+  },
+  "escaldar": {
+    "definition": "Meter un alimento unos momentos en agua muy caliente.",
+    "synonyms": [
+      "sumergir"
+    ],
+    "example": {
+      "word": "escaldar",
+      "text": "Van a escaldar los tomates."
+    },
+    "exampleSynonym": {
+      "word": "sumergir",
+      "text": "Van a sumergir los tomates en agua caliente."
+    }
+  },
+  "escaldo": {
+    "definition": "Poeta de la antigua Escandinavia que escribía versos para reyes y héroes.",
+    "synonyms": [
+      "poeta antiguo"
+    ],
+    "example": {
+      "word": "escaldo",
+      "text": "El relato menciona a un escaldo."
+    },
+    "exampleSynonym": {
+      "word": "poeta antiguo",
+      "text": "El relato menciona a un poeta antiguo."
+    }
+  },
+  "escalfar": {
+    "definition": "Cocer un huevo sin cáscara en agua muy caliente.",
+    "synonyms": [
+      "cocer el huevo sin cáscara"
+    ],
+    "example": {
+      "word": "escalfar",
+      "text": "Quiso escalfar el huevo."
+    },
+    "exampleSynonym": {
+      "word": "cocer el huevo sin cáscara",
+      "text": "Quiso cocer el huevo sin cáscara."
+    }
+  },
+  "escalonado": {
+    "definition": "Dispuesto en niveles como los escalones.",
+    "synonyms": [
+      "por niveles"
+    ],
+    "example": {
+      "word": "escalonado",
+      "text": "El terreno estaba escalonado."
+    },
+    "exampleSynonym": {
+      "word": "por niveles",
+      "text": "El terreno estaba dispuesto por niveles."
+    }
+  },
+  "escalonar": {
+    "definition": "Colocar algo en distintos niveles o momentos.",
+    "synonyms": [
+      "distribuir"
+    ],
+    "example": {
+      "word": "escalonar",
+      "text": "Quiso escalonar las visitas."
+    },
+    "exampleSynonym": {
+      "word": "distribuir",
+      "text": "Quiso distribuir las visitas."
+    }
+  },
+  "escamar": {
+    "definition": "Quitar las escamas de un pez.",
+    "synonyms": [
+      "quitar las escamas"
+    ],
+    "example": {
+      "word": "escamar",
+      "text": "Van a escamar el pescado."
+    },
+    "exampleSynonym": {
+      "word": "quitar las escamas",
+      "text": "Van a quitar las escamas del pescado."
+    }
+  },
+  "escamotear": {
+    "definition": "Hacer desaparecer algo de la vista con habilidad.",
+    "synonyms": [
+      "ocultar"
+    ],
+    "example": {
+      "word": "escamotear",
+      "text": "Quiso escamotear la moneda."
+    },
+    "exampleSynonym": {
+      "word": "ocultar",
+      "text": "Quiso ocultar la moneda."
+    }
+  },
+  "escampada": {
+    "definition": "Pausa breve de la lluvia.",
+    "synonyms": [
+      "pausa de lluvia"
+    ],
+    "example": {
+      "word": "escampada",
+      "text": "Salieron durante la escampada."
+    },
+    "exampleSynonym": {
+      "word": "pausa de lluvia",
+      "text": "Salieron durante la pausa de lluvia."
+    }
+  },
+  "escampar": {
+    "definition": "Dejar de llover por un rato.",
+    "synonyms": [
+      "cesar"
+    ],
+    "example": {
+      "word": "escampar",
+      "text": "Esperaron a que escampara."
+    },
+    "exampleSynonym": {
+      "word": "cesar",
+      "text": "Esperaron a que cesara la lluvia."
+    }
+  },
+  "escanciar": {
+    "definition": "Servir una bebida en un vaso.",
+    "synonyms": [
+      "servir"
+    ],
+    "example": {
+      "word": "escanciar",
+      "text": "Quiso escanciar la sidra."
+    },
+    "exampleSynonym": {
+      "word": "servir",
+      "text": "Quiso servir la sidra."
+    }
+  },
+  "escandalera": {
+    "definition": "Alboroto grande y ruidoso.",
+    "synonyms": [
+      "alboroto"
+    ],
+    "example": {
+      "word": "escandalera",
+      "text": "Se oyó una escandalera."
+    },
+    "exampleSynonym": {
+      "word": "alboroto",
+      "text": "Se oyó un alboroto."
+    }
+  },
+  "escandalizar": {
+    "definition": "Causar indignación o sorpresa por una conducta o unas palabras.",
+    "synonyms": [
+      "indignar"
+    ],
+    "example": {
+      "word": "escandalizar",
+      "text": "La noticia pudo escandalizarlo."
+    },
+    "exampleSynonym": {
+      "word": "indignar",
+      "text": "La noticia pudo indignarlo."
+    }
+  },
+  "escapismo": {
+    "definition": "Arte de salir de encierros como espectáculo de ilusionismo.",
+    "synonyms": [
+      "ilusionismo de escape"
+    ],
+    "example": {
+      "word": "escapismo",
+      "text": "Estudió el escapismo."
+    },
+    "exampleSynonym": {
+      "word": "ilusionismo de escape",
+      "text": "Estudió el ilusionismo de escape."
+    }
+  },
+  "escapula": {
+    "definition": "Hueso plano de la parte posterior del hombro.",
+    "synonyms": [
+      "omóplato"
+    ],
+    "example": {
+      "word": "escápula",
+      "text": "El dibujo muestra la escápula."
+    },
+    "exampleSynonym": {
+      "word": "omóplato",
+      "text": "El dibujo muestra el omóplato."
+    }
+  },
+  "escaque": {
+    "definition": "Cada casilla de un tablero de ajedrez.",
+    "synonyms": [
+      "casilla"
+    ],
+    "example": {
+      "word": "escaque",
+      "text": "Marcó un escaque."
+    },
+    "exampleSynonym": {
+      "word": "casilla",
+      "text": "Marcó una casilla."
+    }
+  },
+  "escaqueado": {
+    "definition": "Dividido en cuadros como los de un tablero de ajedrez.",
+    "synonyms": [
+      "cuadriculado"
+    ],
+    "example": {
+      "word": "escaqueado",
+      "text": "Tenía un dibujo escaqueado."
+    },
+    "exampleSynonym": {
+      "word": "cuadriculado",
+      "text": "Tenía un dibujo cuadriculado."
+    }
+  },
+  "escaquear": {
+    "definition": "Dividir una superficie en cuadros o casillas.",
+    "synonyms": [
+      "cuadricular"
+    ],
+    "example": {
+      "word": "escaquear",
+      "text": "Quiso escaquear el tablero."
+    },
+    "exampleSynonym": {
+      "word": "cuadricular",
+      "text": "Quiso cuadricular el tablero."
+    }
+  },
+  "escarapela": {
+    "definition": "Distintivo de tela o cinta. Se lleva en la ropa o el sombrero.",
+    "synonyms": [
+      "distintivo"
+    ],
+    "example": {
+      "word": "escarapela",
+      "text": "Llevaba una escarapela."
+    },
+    "exampleSynonym": {
+      "word": "distintivo",
+      "text": "Llevaba un distintivo."
+    }
+  },
+  "escarapelar": {
+    "definition": "Reñir o discutir con alguien.",
+    "synonyms": [
+      "discutir"
+    ],
+    "example": {
+      "word": "escarapelar",
+      "text": "Empezaron a escarapelarse."
+    },
+    "exampleSynonym": {
+      "word": "discutir",
+      "text": "Empezaron a discutirse."
+    }
+  },
+  "escarbadientes": {
+    "definition": "Palillo para quitar restos de comida de entre los dientes.",
+    "synonyms": [
+      "palillo"
+    ],
+    "example": {
+      "word": "escarbadientes",
+      "text": "Cogió un escarbadientes."
+    },
+    "exampleSynonym": {
+      "word": "palillo",
+      "text": "Cogió un palillo."
+    }
+  },
+  "escarbaorejas": {
+    "definition": "Instrumento pequeño para retirar cera del oído.",
+    "synonyms": [
+      "limpioídos"
+    ],
+    "example": {
+      "word": "escarbaorejas",
+      "text": "El texto menciona un escarbaorejas."
+    },
+    "exampleSynonym": {
+      "word": "limpioídos",
+      "text": "El texto menciona un limpioídos."
+    }
+  },
+  "escarbillos": {
+    "definition": "Partículas encendidas que saltan de una hoguera.",
+    "synonyms": [
+      "chispas"
+    ],
+    "example": {
+      "word": "escarbillos",
+      "text": "Saltaron escarbillos de la hoguera."
+    },
+    "exampleSynonym": {
+      "word": "chispas",
+      "text": "Saltaron chispas de la hoguera."
+    }
+  },
+  "escarceo": {
+    "definition": "Movimiento breve y ligero de las olas.",
+    "synonyms": [
+      "movimiento de olas"
+    ],
+    "example": {
+      "word": "escarceo",
+      "text": "Vio un escarceo en el agua."
+    },
+    "exampleSynonym": {
+      "word": "movimiento de olas",
+      "text": "Vio un movimiento de olas en el agua."
+    }
+  },
+  "escarda": {
+    "definition": "Trabajo de quitar malas hierbas de un cultivo.",
+    "synonyms": [
+      "limpieza de malas hierbas"
+    ],
+    "example": {
+      "word": "escarda",
+      "text": "Empezó la escarda del campo."
+    },
+    "exampleSynonym": {
+      "word": "limpieza de malas hierbas",
+      "text": "Empezó la limpieza de malas hierbas del campo."
+    }
+  },
+  "escardar": {
+    "definition": "Quitar las malas hierbas de un cultivo.",
+    "synonyms": [
+      "quitar las malas hierbas"
+    ],
+    "example": {
+      "word": "escardar",
+      "text": "Fueron a escardar el huerto."
+    },
+    "exampleSynonym": {
+      "word": "quitar las malas hierbas",
+      "text": "Fueron a quitar las malas hierbas del huerto."
+    }
+  },
+  "escardillar": {
+    "definition": "Quitar malas hierbas para preparar el campo.",
+    "synonyms": [
+      "quitar las malas hierbas"
+    ],
+    "example": {
+      "word": "escardillar",
+      "text": "Tocaba escardillar el campo."
+    },
+    "exampleSynonym": {
+      "word": "quitar las malas hierbas",
+      "text": "Tocaba quitar las malas hierbas del campo."
+    }
+  },
+  "escarmenar": {
+    "definition": "Separar y desenredar las fibras de la lana antes de hilarla.",
+    "synonyms": [
+      "desenredar"
+    ],
+    "example": {
+      "word": "escarmenar",
+      "text": "Empezó a escarmenar la lana."
+    },
+    "exampleSynonym": {
+      "word": "desenredar",
+      "text": "Empezó a desenredar la lana."
+    }
+  },
+  "escarmentar": {
+    "definition": "Aprender de un error para no repetirlo. También, corregir a alguien por su error.",
+    "synonyms": [
+      "aprender"
+    ],
+    "example": {
+      "word": "escarmentar",
+      "text": "Esperaba escarmentar con la experiencia."
+    },
+    "exampleSynonym": {
+      "word": "aprender",
+      "text": "Esperaba aprender con la experiencia."
+    }
+  },
+  "escarnecer": {
+    "definition": "Burlarse de alguien para humillarlo.",
+    "synonyms": [
+      "humillar"
+    ],
+    "example": {
+      "word": "escarnecer",
+      "text": "No quiso escarnecerlo."
+    },
+    "exampleSynonym": {
+      "word": "humillar",
+      "text": "No quiso humillarlo."
+    }
+  }
+}
