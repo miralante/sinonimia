@@ -1,0 +1,1402 @@
+{
+  "abordaje": {
+    "definition": "Manera de tratar un asunto. En medicina, vía para llegar a la zona tratada.",
+    "synonyms": [
+      "enfoque"
+    ],
+    "example": {
+      "word": "abordaje",
+      "text": "Cambió el abordaje del problema."
+    },
+    "exampleSynonym": {
+      "word": "enfoque",
+      "text": "Cambió el enfoque del problema."
+    }
+  },
+  "wokismo": {
+    "definition": "Nombre polémico para ciertas ideas progresistas sobre las injusticias sociales.",
+    "synonyms": [
+      "ideas progresistas"
+    ],
+    "example": {
+      "word": "wokismo",
+      "text": "El artículo debatía el wokismo."
+    },
+    "exampleSynonym": {
+      "word": "ideas progresistas",
+      "text": "El artículo debatía las ideas progresistas."
+    }
+  },
+  "antedicho": {
+    "definition": "Que se ha mencionado antes.",
+    "synonyms": [
+      "mencionado antes"
+    ],
+    "example": {
+      "word": "antedicho",
+      "text": "Recordó lo antedicho en la reunión."
+    },
+    "exampleSynonym": {
+      "word": "mencionado antes",
+      "text": "Recordó lo mencionado antes en la reunión."
+    }
+  },
+  "apotegma": {
+    "definition": "Frase breve que expresa una enseñanza con ingenio.",
+    "synonyms": [
+      "aforismo"
+    ],
+    "example": {
+      "word": "apotegma",
+      "text": "Leyó un apotegma del escritor."
+    },
+    "exampleSynonym": {
+      "word": "aforismo",
+      "text": "Leyó un aforismo del escritor."
+    }
+  },
+  "asnada": {
+    "definition": "Palabra o acción propia de alguien que actúa sin pensar.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "asnada",
+      "text": "Lamentó aquella asnada."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "Lamentó aquella tontería."
+    }
+  },
+  "bajio": {
+    "definition": "Terreno bajo que suele inundarse. En el agua, es una zona poco profunda.",
+    "synonyms": [
+      "zona poco profunda"
+    ],
+    "example": {
+      "word": "bajío",
+      "text": "El barco quedó en el bajío."
+    },
+    "exampleSynonym": {
+      "word": "zona poco profunda",
+      "text": "El barco quedó en la zona poco profunda."
+    }
+  },
+  "bellaqueria": {
+    "definition": "Palabra o acción de alguien que actúa con maldad.",
+    "synonyms": [
+      "maldad"
+    ],
+    "example": {
+      "word": "bellaquería",
+      "text": "Nadie olvidó su bellaquería."
+    },
+    "exampleSynonym": {
+      "word": "maldad",
+      "text": "Nadie olvidó su maldad."
+    }
+  },
+  "bisonada": {
+    "definition": "Error que comete alguien por falta de experiencia.",
+    "synonyms": [
+      "error de principiante"
+    ],
+    "example": {
+      "word": "bisoñada",
+      "text": "Cometió una bisoñada al empezar."
+    },
+    "exampleSynonym": {
+      "word": "error de principiante",
+      "text": "Cometió un error de principiante al empezar."
+    }
+  },
+  "bisoneria": {
+    "definition": "Error o acción torpe por falta de experiencia.",
+    "synonyms": [
+      "bisoñada"
+    ],
+    "example": {
+      "word": "bisoñería",
+      "text": "Reconoció su bisoñería."
+    },
+    "exampleSynonym": {
+      "word": "bisoñada",
+      "text": "Reconoció su bisoñada."
+    }
+  },
+  "blasoneria": {
+    "definition": "Palabras o actos con que alguien presume de sus méritos.",
+    "synonyms": [
+      "fanfarronada"
+    ],
+    "example": {
+      "word": "blasonería",
+      "text": "Su blasonería cansó al grupo."
+    },
+    "exampleSynonym": {
+      "word": "fanfarronada",
+      "text": "Su fanfarronada cansó al grupo."
+    }
+  },
+  "bobedad": {
+    "definition": "Palabra o acción que demuestra poca sensatez.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "bobedad",
+      "text": "Dijo una bobedad."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "Dijo una tontería."
+    }
+  },
+  "bravuconada": {
+    "definition": "Palabras o actos con que alguien presume de su valor.",
+    "synonyms": [
+      "fanfarronada"
+    ],
+    "example": {
+      "word": "bravuconada",
+      "text": "Su bravuconada no convenció a nadie."
+    },
+    "exampleSynonym": {
+      "word": "fanfarronada",
+      "text": "Su fanfarronada no convenció a nadie."
+    }
+  },
+  "catapum": {
+    "definition": "Sonido fuerte parecido al de un golpe. También indica un tiempo muy lejano.",
+    "synonyms": [
+      "cataplum"
+    ],
+    "example": {
+      "word": "catapum",
+      "text": "Se oyó un catapum en la sala."
+    },
+    "exampleSynonym": {
+      "word": "cataplum",
+      "text": "Se oyó un cataplum en la sala."
+    }
+  },
+  "desplante": {
+    "definition": "Palabra o acto que muestra falta de respeto.",
+    "synonyms": [
+      "descaro"
+    ],
+    "example": {
+      "word": "desplante",
+      "text": "No esperaba aquel desplante."
+    },
+    "exampleSynonym": {
+      "word": "descaro",
+      "text": "No esperaba aquel descaro."
+    }
+  },
+  "desproposito": {
+    "definition": "Palabra o acción que carece de sentido.",
+    "synonyms": [
+      "disparate"
+    ],
+    "example": {
+      "word": "despropósito",
+      "text": "Aquello fue un despropósito."
+    },
+    "exampleSynonym": {
+      "word": "disparate",
+      "text": "Aquello fue un disparate."
+    }
+  },
+  "dislate": {
+    "definition": "Palabra o acción absurda.",
+    "synonyms": [
+      "disparate"
+    ],
+    "example": {
+      "word": "dislate",
+      "text": "Se rio del dislate."
+    },
+    "exampleSynonym": {
+      "word": "disparate",
+      "text": "Se rio del disparate."
+    }
+  },
+  "garzo": {
+    "definition": "De color azul claro, sobre todo los ojos.",
+    "synonyms": [
+      "azul claro"
+    ],
+    "example": {
+      "word": "garzo",
+      "text": "Tenía los ojos garzos."
+    },
+    "exampleSynonym": {
+      "word": "azul claro",
+      "text": "Tenía los ojos de color azul claro."
+    }
+  },
+  "lesera": {
+    "definition": "Palabra o acción tonta y poco importante.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "lesera",
+      "text": "No discutas por esa lesera."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "No discutas por esa tontería."
+    }
+  },
+  "majaderia": {
+    "definition": "Palabra o acción tonta que molesta a otros.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "majadería",
+      "text": "Se disculpó por su majadería."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "Se disculpó por su tontería."
+    }
+  },
+  "naderia": {
+    "definition": "Cosa o acción de muy poca importancia.",
+    "synonyms": [
+      "insignificancia"
+    ],
+    "example": {
+      "word": "nadería",
+      "text": "Discutieron por una nadería."
+    },
+    "exampleSynonym": {
+      "word": "insignificancia",
+      "text": "Discutieron por una insignificancia."
+    }
+  },
+  "ordinariez": {
+    "definition": "Palabra o acción grosera y de mal gusto.",
+    "synonyms": [
+      "grosería"
+    ],
+    "example": {
+      "word": "ordinariez",
+      "text": "No celebró la ordinariez."
+    },
+    "exampleSynonym": {
+      "word": "grosería",
+      "text": "No celebró la grosería."
+    }
+  },
+  "pasquinada": {
+    "definition": "Texto breve que se burla públicamente de alguien.",
+    "synonyms": [
+      "sátira"
+    ],
+    "example": {
+      "word": "pasquinada",
+      "text": "Publicaron una pasquinada."
+    },
+    "exampleSynonym": {
+      "word": "sátira",
+      "text": "Publicaron una sátira."
+    }
+  },
+  "sandez": {
+    "definition": "Palabra o acción poco sensata.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "sandez",
+      "text": "No repitas esa sandez."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "No repitas esa tontería."
+    }
+  },
+  "trabalenguas": {
+    "definition": "Frase difícil de decir deprisa por sus sonidos parecidos.",
+    "synonyms": [
+      "juego de palabras"
+    ],
+    "example": {
+      "word": "trabalenguas",
+      "text": "Practicó el trabalenguas."
+    },
+    "exampleSynonym": {
+      "word": "juego de palabras",
+      "text": "Practicó el juego de palabras."
+    }
+  },
+  "botaratada": {
+    "definition": "Palabra o acción propia de alguien imprudente.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "botaratada",
+      "text": "Lamentó su botaratada."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "Lamentó su tontería."
+    }
+  },
+  "fanfarronada": {
+    "definition": "Palabras o actos con que alguien presume mucho.",
+    "synonyms": [
+      "bravuconada"
+    ],
+    "example": {
+      "word": "fanfarronada",
+      "text": "Nadie creyó su fanfarronada."
+    },
+    "exampleSynonym": {
+      "word": "bravuconada",
+      "text": "Nadie creyó su bravuconada."
+    }
+  },
+  "farfantonada": {
+    "definition": "Palabras o actos con que alguien presume mucho.",
+    "synonyms": [
+      "fanfarronada"
+    ],
+    "example": {
+      "word": "farfantonada",
+      "text": "Su farfantonada causó risas."
+    },
+    "exampleSynonym": {
+      "word": "fanfarronada",
+      "text": "Su fanfarronada causó risas."
+    }
+  },
+  "melonada": {
+    "definition": "Palabra o acción muy tonta.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "melonada",
+      "text": "Reconoció su melonada."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "Reconoció su tontería."
+    }
+  },
+  "memada": {
+    "definition": "Palabra o acción tonta.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "memada",
+      "text": "No repitas esa memada."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "No repitas esa tontería."
+    }
+  },
+  "portuguesada": {
+    "definition": "Palabra o acción que exagera la importancia de algo.",
+    "synonyms": [
+      "exageración"
+    ],
+    "example": {
+      "word": "portuguesada",
+      "text": "Tomaron la historia por una portuguesada."
+    },
+    "exampleSynonym": {
+      "word": "exageración",
+      "text": "Tomaron la historia por una exageración."
+    }
+  },
+  "chocarreria": {
+    "definition": "Burla grosera o de mal gusto.",
+    "synonyms": [
+      "burla grosera"
+    ],
+    "example": {
+      "word": "chocarrería",
+      "text": "Se cansó de la chocarrería."
+    },
+    "exampleSynonym": {
+      "word": "burla grosera",
+      "text": "Se cansó de la burla grosera."
+    }
+  },
+  "remoque": {
+    "definition": "Comentario ingenioso que se burla de alguien o algo.",
+    "synonyms": [
+      "burla"
+    ],
+    "example": {
+      "word": "remoque",
+      "text": "Respondió al remoque con calma."
+    },
+    "exampleSynonym": {
+      "word": "burla",
+      "text": "Respondió a la burla con calma."
+    }
+  },
+  "grullada": {
+    "definition": "Frase que repite algo tan evidente que sobra.",
+    "synonyms": [
+      "obviedad"
+    ],
+    "example": {
+      "word": "grullada",
+      "text": "Señaló la grullada del discurso."
+    },
+    "exampleSynonym": {
+      "word": "obviedad",
+      "text": "Señaló la obviedad del discurso."
+    }
+  },
+  "donaire-joke": {
+    "definition": "Comentario breve e ingenioso que hace reír.",
+    "synonyms": [
+      "ocurrencia"
+    ],
+    "example": {
+      "word": "donaire",
+      "text": "Celebraron su donaire."
+    },
+    "exampleSynonym": {
+      "word": "ocurrencia",
+      "text": "Celebraron su ocurrencia."
+    }
+  },
+  "impertinencia-groseria": {
+    "definition": "Palabra o conducta que muestra falta de respeto.",
+    "synonyms": [
+      "grosería"
+    ],
+    "example": {
+      "word": "impertinencia",
+      "text": "Le molestó su impertinencia."
+    },
+    "exampleSynonym": {
+      "word": "grosería",
+      "text": "Le molestó su grosería."
+    }
+  },
+  "impertinencia-inoportunidad": {
+    "definition": "Palabra o acción que molesta por llegar en mal momento.",
+    "synonyms": [
+      "inoportunidad"
+    ],
+    "example": {
+      "word": "impertinencia",
+      "text": "Reconoció la impertinencia de su pregunta."
+    },
+    "exampleSynonym": {
+      "word": "inoportunidad",
+      "text": "Reconoció la inoportunidad de su pregunta."
+    }
+  },
+  "personalidad-6": {
+    "definition": "Palabra o escrito que ofende a alguien directamente.",
+    "synonyms": [
+      "ataque personal"
+    ],
+    "example": {
+      "word": "personalidad",
+      "text": "Evitó la personalidad en su escrito."
+    },
+    "exampleSynonym": {
+      "word": "ataque personal",
+      "text": "Evitó el ataque personal en su escrito."
+    }
+  },
+  "round2750-frusleria-trivial-act": {
+    "definition": "Cosa o acción de poca importancia.",
+    "synonyms": [
+      "trivialidad"
+    ],
+    "example": {
+      "word": "fruslería",
+      "text": "Se preocupó por una fruslería."
+    },
+    "exampleSynonym": {
+      "word": "trivialidad",
+      "text": "Se preocupó por una trivialidad."
+    }
+  },
+  "round3363-lindeza-witty": {
+    "definition": "Comentario gracioso o ingenioso.",
+    "synonyms": [
+      "ocurrencia"
+    ],
+    "example": {
+      "word": "lindeza",
+      "text": "Celebró su lindeza."
+    },
+    "exampleSynonym": {
+      "word": "ocurrencia",
+      "text": "Celebró su ocurrencia."
+    }
+  },
+  "round3370-literatura-verbosity": {
+    "definition": "Palabras largas o vacías que aportan poca información.",
+    "synonyms": [
+      "palabrería"
+    ],
+    "example": {
+      "word": "literatura",
+      "text": "Quitó la literatura del informe."
+    },
+    "exampleSynonym": {
+      "word": "palabrería",
+      "text": "Quitó la palabrería del informe."
+    }
+  },
+  "round3545-memez-acto": {
+    "definition": "Palabra o acción propia de alguien poco sensato.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "memez",
+      "text": "Reconoció su memez."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "Reconoció su tontería."
+    }
+  },
+  "round3555-mentecatez-act": {
+    "definition": "Palabra o acción propia de alguien poco sensato.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "mentecatez",
+      "text": "Dijo una mentecatez."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "Dijo una tontería."
+    }
+  },
+  "round3440-malevolo-act": {
+    "definition": "Que se dice o hace con mala intención.",
+    "synonyms": [
+      "malintencionado"
+    ],
+    "example": {
+      "word": "malévolo",
+      "text": "Fue un comentario malévolo."
+    },
+    "exampleSynonym": {
+      "word": "malintencionado",
+      "text": "Fue un comentario malintencionado."
+    }
+  },
+  "procacidad-2": {
+    "definition": "Palabra o acción obscena o poco respetuosa.",
+    "synonyms": [
+      "grosería"
+    ],
+    "example": {
+      "word": "procacidad",
+      "text": "Evitó la procacidad."
+    },
+    "exampleSynonym": {
+      "word": "grosería",
+      "text": "Evitó la grosería."
+    }
+  },
+  "pijoteria-2": {
+    "definition": "Petición o comentario que resulta desagradable.",
+    "synonyms": [
+      "petición molesta"
+    ],
+    "example": {
+      "word": "pijotería",
+      "text": "Le fastidió aquella pijotería."
+    },
+    "exampleSynonym": {
+      "word": "petición molesta",
+      "text": "Le fastidió aquella petición molesta."
+    }
+  },
+  "porrada-5": {
+    "definition": "Palabra o acción absurda y sin sentido.",
+    "synonyms": [
+      "disparate"
+    ],
+    "example": {
+      "word": "porrada",
+      "text": "Aquello fue una porrada."
+    },
+    "exampleSynonym": {
+      "word": "disparate",
+      "text": "Aquello fue un disparate."
+    }
+  },
+  "platonico-3": {
+    "definition": "Que se mantiene como ideal y carece de relación física.",
+    "synonyms": [
+      "amor ideal"
+    ],
+    "example": {
+      "word": "platónico",
+      "text": "Hablaban de su amor platónico."
+    },
+    "exampleSynonym": {
+      "word": "amor ideal",
+      "text": "Hablaban de su amor ideal."
+    }
+  },
+  "policiaco-2": {
+    "definition": "Que trata de investigar y resolver un delito.",
+    "synonyms": [
+      "de misterio"
+    ],
+    "example": {
+      "word": "policiaca",
+      "text": "Leyó una novela policiaca."
+    },
+    "exampleSynonym": {
+      "word": "de misterio",
+      "text": "Leyó una novela de misterio."
+    }
+  },
+  "psicosomatico-2": {
+    "definition": "Que afecta al cuerpo y recibe influencia de factores psicológicos.",
+    "synonyms": [
+      "de origen psicológico"
+    ],
+    "example": {
+      "word": "psicosomático",
+      "text": "El médico habló del síntoma psicosomático."
+    },
+    "exampleSynonym": {
+      "word": "de origen psicológico",
+      "text": "El médico habló del síntoma de origen psicológico."
+    }
+  },
+  "pucha-2": {
+    "definition": "Se usa para expresar sorpresa o disgusto. Es informal.",
+    "synonyms": [
+      "Caramba"
+    ],
+    "example": {
+      "word": "Pucha",
+      "text": "¡Pucha, olvidé las llaves!"
+    },
+    "exampleSynonym": {
+      "word": "Caramba",
+      "text": "¡Caramba, olvidé las llaves!"
+    }
+  },
+  "arramblar": {
+    "definition": "Arrastrar algo con fuerza. Un río también puede cubrir el suelo de arena.",
+    "synonyms": [
+      "arrasar"
+    ],
+    "example": {
+      "word": "arramblar",
+      "text": "La corriente pudo arramblar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "arrasar",
+      "text": "La corriente pudo arrasar el terreno."
+    }
+  },
+  "astringente": {
+    "definition": "Que hace que los tejidos se contraigan y reduce algunas secreciones.",
+    "synonyms": [
+      "contrayente"
+    ],
+    "example": {
+      "word": "astringente",
+      "text": "El producto es astringente."
+    },
+    "exampleSynonym": {
+      "word": "contrayente",
+      "text": "El producto es contrayente."
+    }
+  },
+  "lagartero": {
+    "definition": "Que caza lagartos, dicho de un animal.",
+    "synonyms": [
+      "cazador de lagartos"
+    ],
+    "example": {
+      "word": "lagartero",
+      "text": "El perro era lagartero."
+    },
+    "exampleSynonym": {
+      "word": "cazador de lagartos",
+      "text": "El perro era cazador de lagartos."
+    }
+  },
+  "malparir": {
+    "definition": "Perder una cría antes de que pueda nacer viva.",
+    "synonyms": [
+      "abortar"
+    ],
+    "example": {
+      "word": "malparir",
+      "text": "La vaca llegó a malparir."
+    },
+    "exampleSynonym": {
+      "word": "abortar",
+      "text": "La vaca llegó a abortar."
+    }
+  },
+  "meon": {
+    "definition": "Que se orina en la ropa, sobre todo un niño. Es informal.",
+    "synonyms": [
+      "que se orina en la ropa"
+    ],
+    "example": {
+      "word": "meón",
+      "text": "El niño era meón."
+    },
+    "exampleSynonym": {
+      "word": "que se orina en la ropa",
+      "text": "El niño era un niño que se orina en la ropa."
+    }
+  },
+  "paramilitar": {
+    "definition": "Dicho de un grupo civil organizado con disciplina militar.",
+    "synonyms": [
+      "de estructura militar"
+    ],
+    "example": {
+      "word": "paramilitar",
+      "text": "Era una organización paramilitar."
+    },
+    "exampleSynonym": {
+      "word": "de estructura militar",
+      "text": "Era una organización de estructura militar."
+    }
+  },
+  "expreso": {
+    "definition": "Que se dice de forma clara y directa.",
+    "synonyms": [
+      "explícito"
+    ],
+    "example": {
+      "word": "expreso",
+      "text": "Dio su consentimiento expreso."
+    },
+    "exampleSynonym": {
+      "word": "explícito",
+      "text": "Dio su consentimiento explícito."
+    }
+  },
+  "entrevenarse": {
+    "definition": "Pasar un líquido por las venas.",
+    "synonyms": [
+      "entrar en las venas"
+    ],
+    "example": {
+      "word": "entrevenarse",
+      "text": "El líquido llegó a entrevenarse."
+    },
+    "exampleSynonym": {
+      "word": "entrar en las venas",
+      "text": "El líquido llegó a entrar en las venas."
+    }
+  },
+  "militronche": {
+    "definition": "Hombre militar. Es una palabra usada en broma.",
+    "synonyms": [
+      "militar"
+    ],
+    "example": {
+      "word": "militronche",
+      "text": "Lo llamaban militronche en broma."
+    },
+    "exampleSynonym": {
+      "word": "militar",
+      "text": "Lo llamaban militar en broma."
+    }
+  },
+  "asobinarse": {
+    "definition": "Caer un animal y quedar sin poder levantarse. Una persona puede quedar hecha un ovillo.",
+    "synonyms": [
+      "quedar sin levantarse"
+    ],
+    "example": {
+      "word": "asobinarse",
+      "text": "El animal llegó a asobinarse."
+    },
+    "exampleSynonym": {
+      "word": "quedar sin levantarse",
+      "text": "El animal llegó a quedar sin levantarse."
+    }
+  },
+  "asturiense": {
+    "definition": "Relacionado con una cultura antigua de la costa cantábrica.",
+    "synonyms": [
+      "de la cultura asturiense"
+    ],
+    "example": {
+      "word": "asturiense",
+      "text": "Estudiaron el periodo asturiense."
+    },
+    "exampleSynonym": {
+      "word": "de la cultura asturiense",
+      "text": "Estudiaron el periodo de la cultura asturiense."
+    }
+  },
+  "asenoritado": {
+    "definition": "Que imita los modales de alguien que presume de clase social.",
+    "synonyms": [
+      "de señorito"
+    ],
+    "example": {
+      "word": "aseñoritado",
+      "text": "Tenía un aire aseñoritado."
+    },
+    "exampleSynonym": {
+      "word": "de señorito",
+      "text": "Tenía modales de señorito."
+    }
+  },
+  "mesocefalo": {
+    "definition": "Que tiene el cráneo de proporción media entre largo y ancho.",
+    "synonyms": [
+      "de cráneo mediano"
+    ],
+    "example": {
+      "word": "mesocéfalo",
+      "text": "El informe lo describe como mesocéfalo."
+    },
+    "exampleSynonym": {
+      "word": "de cráneo mediano",
+      "text": "El informe lo describe como de cráneo mediano."
+    }
+  },
+  "ureotelico": {
+    "definition": "Que elimina la mayor parte del nitrógeno como urea.",
+    "synonyms": [
+      "elimina urea"
+    ],
+    "example": {
+      "word": "ureotélico",
+      "text": "El animal es ureotélico."
+    },
+    "exampleSynonym": {
+      "word": "elimina urea",
+      "text": "El animal elimina urea."
+    }
+  },
+  "diastilo": {
+    "definition": "Dicho de un edificio cuyas columnas están separadas por seis módulos.",
+    "synonyms": [
+      "de columnas separadas"
+    ],
+    "example": {
+      "word": "diástilo",
+      "text": "El edificio es diástilo."
+    },
+    "exampleSynonym": {
+      "word": "de columnas separadas",
+      "text": "El edificio es de columnas separadas."
+    }
+  },
+  "autoguiado": {
+    "definition": "Que se puede seguir con instrucciones, sin un guía directo.",
+    "synonyms": [
+      "sin guía directo"
+    ],
+    "example": {
+      "word": "autoguiado",
+      "text": "Hicimos un recorrido autoguiado."
+    },
+    "exampleSynonym": {
+      "word": "sin guía directo",
+      "text": "Hicimos un recorrido sin guía directo."
+    }
+  },
+  "mineralizar-2": {
+    "definition": "Acumular minerales el agua al pasar por el suelo.",
+    "synonyms": [
+      "cargarse de minerales"
+    ],
+    "example": {
+      "word": "mineralizar",
+      "text": "El agua empezó a mineralizarse."
+    },
+    "exampleSynonym": {
+      "word": "cargarse de minerales",
+      "text": "El agua empezó a cargarse de minerales."
+    }
+  },
+  "batallador": {
+    "definition": "Que tiene disposición para luchar o esforzarse por algo.",
+    "synonyms": [
+      "luchador"
+    ],
+    "example": {
+      "word": "batallador",
+      "text": "Era una persona batalladora."
+    },
+    "exampleSynonym": {
+      "word": "luchador",
+      "text": "Era una persona luchadora."
+    }
+  },
+  "cebon": {
+    "definition": "Que se ha engordado para aprovechar su carne.",
+    "synonyms": [
+      "engordado"
+    ],
+    "example": {
+      "word": "cebón",
+      "text": "El animal era cebón."
+    },
+    "exampleSynonym": {
+      "word": "engordado",
+      "text": "El animal estaba engordado."
+    }
+  },
+  "efector": {
+    "definition": "Que provoca una respuesta en la parte del cuerpo donde actúa.",
+    "synonyms": [
+      "activador"
+    ],
+    "example": {
+      "word": "efector",
+      "text": "El impulso efector activó el músculo."
+    },
+    "exampleSynonym": {
+      "word": "activador",
+      "text": "El impulso activador movió el músculo."
+    }
+  },
+  "fumigeno": {
+    "definition": "Que produce humo, dicho de un aparato o sustancia.",
+    "synonyms": [
+      "productor de humo"
+    ],
+    "example": {
+      "word": "fumígeno",
+      "text": "El aparato era fumígeno."
+    },
+    "exampleSynonym": {
+      "word": "productor de humo",
+      "text": "El aparato era productor de humo."
+    }
+  },
+  "aporretado": {
+    "definition": "Dicho de los dedos, cortos y gruesos para su longitud.",
+    "synonyms": [
+      "corto y grueso"
+    ],
+    "example": {
+      "word": "aporretado",
+      "text": "Tenía los dedos aporretados."
+    },
+    "exampleSynonym": {
+      "word": "corto y grueso",
+      "text": "Tenía cada dedo corto y grueso."
+    }
+  },
+  "atabardillado": {
+    "definition": "Que tiene características del tabardillo, una enfermedad.",
+    "synonyms": [
+      "semejante al tabardillo"
+    ],
+    "example": {
+      "word": "atabardillado",
+      "text": "El médico describió un cuadro atabardillado."
+    },
+    "exampleSynonym": {
+      "word": "semejante al tabardillo",
+      "text": "El médico describió un cuadro semejante al tabardillo."
+    }
+  },
+  "lienterico": {
+    "definition": "Relacionado con la lientería, que hace expulsar alimentos sin digerir.",
+    "synonyms": [
+      "relacionado con la lientería"
+    ],
+    "example": {
+      "word": "lientérico",
+      "text": "El texto menciona un síntoma lientérico."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con la lientería",
+      "text": "El texto menciona un síntoma relacionado con la lientería."
+    }
+  },
+  "univitelino": {
+    "definition": "Dicho de gemelos que se forman al dividirse un mismo óvulo fecundado.",
+    "synonyms": [
+      "monocigótico"
+    ],
+    "example": {
+      "word": "univitelino",
+      "text": "Eran gemelos univitelinos."
+    },
+    "exampleSynonym": {
+      "word": "monocigótico",
+      "text": "Eran gemelos monocigóticos."
+    }
+  },
+  "hipertonico": {
+    "definition": "Dicho de una solución que tiene mayor presión osmótica que otra.",
+    "synonyms": [
+      "de presión osmótica alta"
+    ],
+    "example": {
+      "word": "hipertónica",
+      "text": "La solución era hipertónica."
+    },
+    "exampleSynonym": {
+      "word": "de presión osmótica alta",
+      "text": "La solución era de presión osmótica alta."
+    }
+  },
+  "quilifero": {
+    "definition": "Dicho de un vaso linfático que lleva el quilo del intestino.",
+    "synonyms": [
+      "que conduce quilo"
+    ],
+    "example": {
+      "word": "quilífero",
+      "text": "El dibujo muestra un vaso quilífero."
+    },
+    "exampleSynonym": {
+      "word": "que conduce quilo",
+      "text": "El dibujo muestra un vaso que conduce quilo."
+    }
+  },
+  "cachondas": {
+    "definition": "Dicho de hembras animales que están en celo.",
+    "synonyms": [
+      "en celo"
+    ],
+    "example": {
+      "word": "cachondas",
+      "text": "Las hembras estaban cachondas."
+    },
+    "exampleSynonym": {
+      "word": "en celo",
+      "text": "Las hembras estaban en celo."
+    }
+  },
+  "cachondo": {
+    "definition": "Que siente deseo sexual. Es informal al hablar de personas.",
+    "synonyms": [
+      "excitado"
+    ],
+    "example": {
+      "word": "cachondo",
+      "text": "La novela lo describe como cachondo."
+    },
+    "exampleSynonym": {
+      "word": "excitado",
+      "text": "La novela lo describe como excitado."
+    }
+  },
+  "teletrabajador": {
+    "definition": "Persona que trabaja a distancia con medios digitales.",
+    "synonyms": [
+      "trabajador a distancia"
+    ],
+    "example": {
+      "word": "teletrabajador",
+      "text": "El teletrabajador participó en la reunión."
+    },
+    "exampleSynonym": {
+      "word": "trabajador a distancia",
+      "text": "El trabajador a distancia participó en la reunión."
+    }
+  },
+  "terminos-y-condiciones": {
+    "definition": "Reglas que indican cómo se usa un servicio y qué obligaciones existen.",
+    "synonyms": [
+      "condiciones de uso"
+    ],
+    "example": {
+      "word": "términos y condiciones",
+      "text": "Leyó los términos y condiciones."
+    },
+    "exampleSynonym": {
+      "word": "condiciones de uso",
+      "text": "Leyó las condiciones de uso."
+    }
+  },
+  "tutor-legal": {
+    "definition": "Persona que representa legalmente a otra y protege sus intereses.",
+    "synonyms": [
+      "tutor"
+    ],
+    "example": {
+      "word": "tutor legal",
+      "text": "El tutor legal firmó el documento."
+    },
+    "exampleSynonym": {
+      "word": "tutor",
+      "text": "El tutor firmó el documento."
+    }
+  },
+  "demencia": {
+    "definition": "Conjunto de enfermedades que afectan la memoria y otras capacidades mentales. Dificultan la vida diaria.",
+    "synonyms": [
+      "deterioro cognitivo"
+    ],
+    "example": {
+      "word": "demencia",
+      "text": "El informe menciona la demencia."
+    },
+    "exampleSynonym": {
+      "word": "deterioro cognitivo",
+      "text": "El informe menciona el deterioro cognitivo."
+    }
+  },
+  "sistema-de-drenaje": {
+    "definition": "Conjunto de canales y tuberías que retiran el agua de un lugar.",
+    "synonyms": [
+      "red de drenaje"
+    ],
+    "example": {
+      "word": "sistema de drenaje",
+      "text": "Limpiaron el sistema de drenaje."
+    },
+    "exampleSynonym": {
+      "word": "red de drenaje",
+      "text": "Limpiaron la red de drenaje."
+    }
+  },
+  "acopio": {
+    "definition": "Reunión y acumulación de recursos para usarlos después.",
+    "synonyms": [
+      "acumulación"
+    ],
+    "example": {
+      "word": "acopio",
+      "text": "El acopio de agua terminó ayer."
+    },
+    "exampleSynonym": {
+      "word": "acumulación",
+      "text": "La acumulación de agua terminó ayer."
+    }
+  },
+  "almacenaje": {
+    "definition": "Acción de guardar productos durante un tiempo. También, su coste.",
+    "synonyms": [
+      "almacenamiento"
+    ],
+    "example": {
+      "word": "almacenaje",
+      "text": "Pagó el almacenaje del trigo."
+    },
+    "exampleSynonym": {
+      "word": "almacenamiento",
+      "text": "Pagó el almacenamiento del trigo."
+    }
+  },
+  "asalariado": {
+    "definition": "Persona que trabaja para alguien y cobra un salario.",
+    "synonyms": [
+      "trabajador por cuenta ajena"
+    ],
+    "example": {
+      "word": "asalariado",
+      "text": "El asalariado recibió su sueldo."
+    },
+    "exampleSynonym": {
+      "word": "trabajador por cuenta ajena",
+      "text": "El trabajador por cuenta ajena recibió su sueldo."
+    }
+  },
+  "atribucion": {
+    "definition": "Acción de asignar algo a alguien. También, función que le corresponde.",
+    "synonyms": [
+      "asignación"
+    ],
+    "example": {
+      "word": "atribución",
+      "text": "Se discutió la atribución de la obra."
+    },
+    "exampleSynonym": {
+      "word": "asignación",
+      "text": "Se discutió la asignación de la obra."
+    }
+  },
+  "baremo": {
+    "definition": "Conjunto de reglas para medir o valorar algo.",
+    "synonyms": [
+      "escala de valoración"
+    ],
+    "example": {
+      "word": "baremo",
+      "text": "Consultó el baremo del examen."
+    },
+    "exampleSynonym": {
+      "word": "escala de valoración",
+      "text": "Consultó la escala de valoración del examen."
+    }
+  },
+  "burocracia": {
+    "definition": "Conjunto de normas y trámites de una administración. A veces indica un exceso de trámites.",
+    "synonyms": [
+      "estructura administrativa"
+    ],
+    "example": {
+      "word": "burocracia",
+      "text": "Criticó la burocracia local."
+    },
+    "exampleSynonym": {
+      "word": "estructura administrativa",
+      "text": "Criticó la estructura administrativa local."
+    }
+  },
+  "convocacion": {
+    "definition": "Llamamiento para asistir a una reunión, examen u otro acto.",
+    "synonyms": [
+      "convocatoria"
+    ],
+    "example": {
+      "word": "convocación",
+      "text": "Publicaron la convocación del examen."
+    },
+    "exampleSynonym": {
+      "word": "convocatoria",
+      "text": "Publicaron la convocatoria del examen."
+    }
+  },
+  "infraestructura": {
+    "definition": "Obras y servicios básicos que necesita una comunidad.",
+    "synonyms": [
+      "servicios básicos"
+    ],
+    "example": {
+      "word": "infraestructura",
+      "text": "Mejoraron la infraestructura del barrio."
+    },
+    "exampleSynonym": {
+      "word": "servicios básicos",
+      "text": "Mejoraron los servicios básicos del barrio."
+    }
+  },
+  "asistente-personal": {
+    "definition": "Persona que ayuda a otra en sus actividades diarias según sus decisiones.",
+    "synonyms": [
+      "persona de apoyo"
+    ],
+    "example": {
+      "word": "asistente personal",
+      "text": "Contrató a un asistente personal."
+    },
+    "exampleSynonym": {
+      "word": "persona de apoyo",
+      "text": "Contrató a una persona de apoyo."
+    }
+  },
+  "residencia": {
+    "definition": "Lugar donde vive una persona. También aloja a grupos, como estudiantes.",
+    "synonyms": [
+      "alojamiento"
+    ],
+    "example": {
+      "word": "residencia",
+      "text": "Visitó la residencia de estudiantes."
+    },
+    "exampleSynonym": {
+      "word": "alojamiento",
+      "text": "Visitó el alojamiento de estudiantes."
+    }
+  },
+  "influencer": {
+    "definition": "Persona que influye en otros, sobre todo en redes sociales.",
+    "synonyms": [
+      "persona influyente"
+    ],
+    "example": {
+      "word": "influencer",
+      "text": "La influencer recomendó el libro."
+    },
+    "exampleSynonym": {
+      "word": "persona influyente",
+      "text": "La persona influyente recomendó el libro."
+    }
+  },
+  "alimentista": {
+    "definition": "Persona que tiene derecho a recibir ayuda para cubrir sus necesidades básicas.",
+    "synonyms": [
+      "persona con derecho a alimentos"
+    ],
+    "example": {
+      "word": "alimentista",
+      "text": "El alimentista recibió la ayuda."
+    },
+    "exampleSynonym": {
+      "word": "persona con derecho a alimentos",
+      "text": "La persona con derecho a alimentos recibió la ayuda."
+    }
+  },
+  "derechohabiente": {
+    "definition": "Persona que recibe un derecho que procede de otra persona.",
+    "synonyms": [
+      "titular de un derecho derivado"
+    ],
+    "example": {
+      "word": "derechohabiente",
+      "text": "El derechohabiente solicitó la prestación."
+    },
+    "exampleSynonym": {
+      "word": "titular de un derecho derivado",
+      "text": "El titular de un derecho derivado solicitó la prestación."
+    }
+  },
+  "mandatario": {
+    "definition": "Persona autorizada para actuar en nombre de otra. En algunos países, jefe de Estado.",
+    "synonyms": [
+      "representante"
+    ],
+    "example": {
+      "word": "mandatario",
+      "text": "El mandatario firmó el acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "representante",
+      "text": "El representante firmó el acuerdo."
+    }
+  },
+  "erario": {
+    "definition": "Dinero y bienes públicos de un Estado o administración.",
+    "synonyms": [
+      "hacienda pública"
+    ],
+    "example": {
+      "word": "erario",
+      "text": "El gasto salió del erario."
+    },
+    "exampleSynonym": {
+      "word": "hacienda pública",
+      "text": "El gasto salió de la hacienda pública."
+    }
+  },
+  "comodatario": {
+    "definition": "Persona que recibe algo prestado gratis y debe devolverlo.",
+    "synonyms": [
+      "persona que recibe el préstamo"
+    ],
+    "example": {
+      "word": "comodatario",
+      "text": "El comodatario devolvió el objeto."
+    },
+    "exampleSynonym": {
+      "word": "persona que recibe el préstamo",
+      "text": "La persona que recibe el préstamo devolvió el objeto."
+    }
+  }
+}
