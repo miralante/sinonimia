@@ -51,15 +51,13 @@ Cada objetivo está respaldado por una sección de [`doc/es/SPEC.md`](doc/es/SPE
 
 ## 👥 Audiencia y roles
 
-Sinonimia está pensada para el usuario/persona tipo: quien se encuentra con una palabra difícil y
-quiere una explicación en lenguaje llano en segundos, sin cuenta ni instalación. Los tres roles
-están definidos una sola vez, en [`doc/es/roles.md`](doc/es/roles.md). Sinonimia no tiene un rol de
-apoyo propio, porque el diccionario está pensado para consultarse solo. Para este repositorio:
+Sinonimia está pensada para el usuario/persona tipo: quien se encuentra con una palabra difícil y quiere una explicación en lenguaje llano en segundos, sin cuenta ni instalación. Los tres roles están definidos una sola vez, en [`doc/es/roles.md`](doc/es/roles.md). Para este repositorio:
 
 | Rol | Qué hace aquí |
 |---|---|
 | 👤 **Persona usuaria** | Busca una palabra en la web. Sin registro. |
-| 💻 **Persona colaboradora** | Propone una palabra, un idioma o un cambio de código. Sigue [`CONTRIBUTING.es.md`](CONTRIBUTING.es.md). |
+| ❤️ **Apoyo** | Elige la palabra o el contenido adecuado para una necesidad, y reporta problemas o redacción poco clara. Ver [`README.es.md`](README.es.md). |
+| 💻 **Construcción** | Edita el código, el contenido y las pruebas, siguiendo [`CLAUDE.md`](CLAUDE.md) y [`CONTRIBUTING.es.md`](CONTRIBUTING.es.md). |
 
 ---
 
@@ -130,44 +128,39 @@ También corre en cada pull request ([`.github/workflows/validate.yml`](.github/
 
 ## ☁️ Despliegue
 
-Sinonimia es un sitio estático en **Cloudflare Workers (static assets)**. La publicación, el rollback y la
-recuperación están descritos en [`CI-CD.md`](CI-CD.md).
+Este proyecto es un sitio totalmente estático (HTML/CSS/JS, sin necesidad de paso de build para ejecutarlo), por lo que se publica directamente en **[Cloudflare Workers (static assets)](https://developers.cloudflare.com/workers/static-assets/)** mediante su integración nativa con GitHub. Las cabeceras de seguridad HTTP están en [`_headers`](_headers) y los metadatos del proyecto en [`wrangler.toml`](wrangler.toml). Consulta [`CI-CD.md`](CI-CD.md) para el runbook completo (rebuild, rollback, dominio propio, rotación de credenciales).
 
 ---
 
 ## 🛡️ Seguridad
 
-Sinonimia es totalmente del lado del cliente: sin backend, sin base de datos, sin telemetría y sin servicios
-de terceros en tiempo de ejecución. Para reportar una sospecha de forma privada, consulta
-[`SECURITY.es.md`](SECURITY.es.md) (o [`SECURITY.md`](SECURITY.md)).
+Este proyecto es un sitio estático puramente del lado del cliente: sin backend, sin base de datos, sin telemetría y sin runtime de terceros. El modelo de amenaza es, esencialmente, «lo que una página maliciosa sin conexión podría hacer sobre el mismo origen», algo que el navegador ya aísla. Consulta [`SECURITY.es.md`](SECURITY.es.md) (o [`SECURITY.md`](SECURITY.md)) para saber cómo reportar de forma privada un posible problema.
 
 ---
 
 ## 📄 Licencia
 
+GNU AGPL v3.0 — ver [`LICENSE`](LICENSE).
+
 Sinonimia publica **tres** licencias, una por tipo de activo:
 
 - El **código** (HTML, CSS, JS) está bajo **GNU AGPL v3.0** (ver [`LICENSE`](LICENSE)).
 - El **contenido del diccionario** (definiciones, sinónimos, frases) está bajo **CC BY-SA 4.0**.
-- Los **pictogramas** de `img/` son de [ARASAAC](https://arasaac.org) (autor Sergio Palao, propiedad del
-  Gobierno de Aragón), bajo **CC BY-NC-SA**. Los pictogramas nuevos de ARASAAC deben mantener esa licencia
-  y la atribución del pie de página; no se pueden usar con fines comerciales sin permiso de ARASAAC.
+- Los **pictogramas** de `img/` son de [ARASAAC](https://arasaac.org) (autor Sergio Palao, propiedad del Gobierno de Aragón), bajo **CC BY-NC-SA**. Los pictogramas nuevos de ARASAAC deben mantener esa licencia y la atribución del pie de página; no se pueden usar con fines comerciales sin permiso de ARASAAC.
 
 ---
 
 ## 🤝 Contribuir
 
-Issues y pull requests son bienvenidos. Ver [`CONTRIBUTING.es.md`](CONTRIBUTING.es.md) (en inglés:
-[`CONTRIBUTING.md`](CONTRIBUTING.md)). Todas las personas participantes deben seguir el
-[`CODE_OF_CONDUCT.es.md`](CODE_OF_CONDUCT.es.md).
+Las issues y las pull requests son bienvenidas. Consulta [`CONTRIBUTING.es.md`](CONTRIBUTING.es.md) para el flujo de trabajo (y [`CONTRIBUTING.md`](CONTRIBUTING.md) para la versión en inglés). Se espera que todas las personas participantes sigan [`CODE_OF_CONDUCT.es.md`](CODE_OF_CONDUCT.es.md).
 
 ---
 
 ## 🧹 Mantenimiento
 
-Este repo no tiene `node_modules` ni artefactos de build. Para limpiar la caché local de la PWA durante el
-desarrollo, desregistra el service worker desde DevTools (`Application → Service workers → Unregister`) y
-borra los datos del sitio. Las descargas regenerables de `scripts/download/` se pueden vaciar con `node scripts/dev/clean-downloads.js`; el script conserva los volcados de fuentes que son lentos de rehacer. El pipeline de contenido está descrito en [`scripts/ingest/README.md`](scripts/ingest/README.md).
+`node_modules` y los artefactos de compilación están ignorados por git y nunca se suben al repositorio. Para limpiar la caché PWA local durante el desarrollo, desregistra el service worker desde DevTools (`Application → Service workers → Unregister`) y borra los datos del sitio.
+
+Las descargas regenerables de `scripts/download/` se pueden vaciar con `node scripts/dev/clean-downloads.js`; el script conserva los volcados de fuentes que son lentos de rehacer. El pipeline de contenido está descrito en [`scripts/ingest/README.md`](scripts/ingest/README.md).
 
 ---
 

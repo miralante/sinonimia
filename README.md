@@ -52,10 +52,7 @@ Each goal is backed by a section of [`doc/en/SPEC.md`](doc/en/SPEC.md).
 
 ## 👥 Audience & roles
 
-Sinonimia is designed for the **typical user profile** (usuario/persona tipo): anyone who
-meets a difficult word and wants a plain-language explanation in seconds, with no account
-and no install. The three roles are defined once, in [`doc/en/roles.md`](doc/en/roles.md).
-For this repository:
+Sinonimia is designed for the **typical user profile** (usuario/persona tipo): anyone who meets a difficult word and wants a plain-language explanation in seconds, with no account and no install. The three roles are defined once, in [`doc/en/roles.md`](doc/en/roles.md). For this repository:
 
 | Role | What they do here |
 |---|---|
