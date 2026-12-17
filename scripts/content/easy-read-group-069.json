@@ -1,0 +1,1402 @@
+{
+  "secretario-judicial": {
+    "definition": "En algunos países, persona que certifica actos judiciales. También ayuda al tribunal.",
+    "synonyms": [
+      "funcionario judicial"
+    ],
+    "example": {
+      "word": "secretario judicial",
+      "text": "Habló con el secretario judicial."
+    },
+    "exampleSynonym": {
+      "word": "funcionario judicial",
+      "text": "Habló con el funcionario judicial."
+    }
+  },
+  "avalista": {
+    "definition": "Persona que garantiza el pago de una deuda ajena.",
+    "synonyms": [
+      "garante"
+    ],
+    "example": {
+      "word": "avalista",
+      "text": "Buscó un avalista para el préstamo."
+    },
+    "exampleSynonym": {
+      "word": "garante",
+      "text": "Buscó un garante para el préstamo."
+    }
+  },
+  "tarjeta-coordenadas": {
+    "definition": "Tarjeta con códigos numéricos para confirmar algunas operaciones bancarias.",
+    "synonyms": [
+      "tarjeta de códigos"
+    ],
+    "example": {
+      "word": "tarjeta de coordenadas",
+      "text": "Consultó la tarjeta de coordenadas."
+    },
+    "exampleSynonym": {
+      "word": "tarjeta de códigos",
+      "text": "Consultó la tarjeta de códigos."
+    }
+  },
+  "seguro-vida": {
+    "definition": "Seguro que paga una cantidad si muere la persona asegurada.",
+    "synonyms": [
+      "póliza de vida"
+    ],
+    "example": {
+      "word": "seguro de vida",
+      "text": "Contrató un seguro de vida."
+    },
+    "exampleSynonym": {
+      "word": "póliza de vida",
+      "text": "Contrató una póliza de vida."
+    }
+  },
+  "seguro-coche": {
+    "definition": "Seguro que cubre ciertos daños relacionados con un coche.",
+    "synonyms": [
+      "seguro del vehículo"
+    ],
+    "example": {
+      "word": "seguro de coche",
+      "text": "Renovó su seguro de coche."
+    },
+    "exampleSynonym": {
+      "word": "seguro del vehículo",
+      "text": "Renovó su seguro del vehículo."
+    }
+  },
+  "recaudar": {
+    "definition": "Guardar algo para protegerlo. Es un uso poco frecuente.",
+    "synonyms": [
+      "custodiar"
+    ],
+    "example": {
+      "word": "recaudar",
+      "text": "Debía recaudar los bienes."
+    },
+    "exampleSynonym": {
+      "word": "custodiar",
+      "text": "Debía custodiar los bienes."
+    }
+  },
+  "contrato-temporal": {
+    "definition": "Contrato de trabajo con una duración limitada.",
+    "synonyms": [
+      "contrato de duración limitada"
+    ],
+    "example": {
+      "word": "contrato temporal",
+      "text": "Firmó un contrato temporal."
+    },
+    "exampleSynonym": {
+      "word": "contrato de duración limitada",
+      "text": "Firmó un contrato de duración limitada."
+    }
+  },
+  "contrato-indefinido": {
+    "definition": "Contrato de trabajo sin fecha prevista de finalización.",
+    "synonyms": [
+      "contrato fijo"
+    ],
+    "example": {
+      "word": "contrato indefinido",
+      "text": "Firmó un contrato indefinido."
+    },
+    "exampleSynonym": {
+      "word": "contrato fijo",
+      "text": "Firmó un contrato fijo."
+    }
+  },
+  "jornada-completa": {
+    "definition": "Horario que cubre todas las horas habituales de trabajo.",
+    "synonyms": [
+      "tiempo completo"
+    ],
+    "example": {
+      "word": "jornada completa",
+      "text": "Trabaja en jornada completa."
+    },
+    "exampleSynonym": {
+      "word": "tiempo completo",
+      "text": "Trabaja a tiempo completo."
+    }
+  },
+  "jornada-parcial": {
+    "definition": "Horario con menos horas que una jornada completa.",
+    "synonyms": [
+      "tiempo parcial"
+    ],
+    "example": {
+      "word": "jornada parcial",
+      "text": "Tiene jornada parcial."
+    },
+    "exampleSynonym": {
+      "word": "tiempo parcial",
+      "text": "Trabaja a tiempo parcial."
+    }
+  },
+  "fin-contrato": {
+    "definition": "Momento en que un contrato deja de estar vigente.",
+    "synonyms": [
+      "terminación del contrato"
+    ],
+    "example": {
+      "word": "fin del contrato",
+      "text": "Llegó el fin del contrato."
+    },
+    "exampleSynonym": {
+      "word": "terminación del contrato",
+      "text": "Llegó la terminación del contrato."
+    }
+  },
+  "periodo-prueba": {
+    "definition": "Tiempo inicial para comprobar si una relación de trabajo funciona.",
+    "synonyms": [
+      "etapa de prueba"
+    ],
+    "example": {
+      "word": "periodo de prueba",
+      "text": "Terminó el periodo de prueba."
+    },
+    "exampleSynonym": {
+      "word": "etapa de prueba",
+      "text": "Terminó la etapa de prueba."
+    }
+  },
+  "jubilacion-anticipada": {
+    "definition": "Jubilación antes de la edad ordinaria, según las condiciones legales.",
+    "synonyms": [
+      "retiro anticipado"
+    ],
+    "example": {
+      "word": "jubilación anticipada",
+      "text": "Solicitó la jubilación anticipada."
+    },
+    "exampleSynonym": {
+      "word": "retiro anticipado",
+      "text": "Solicitó el retiro anticipado."
+    }
+  },
+  "cl@ve": {
+    "definition": "Sistema español para identificarse al hacer trámites públicos por internet.",
+    "synonyms": [
+      "sistema de identificación"
+    ],
+    "example": {
+      "word": "Cl@ve",
+      "text": "Entró con Cl@ve."
+    },
+    "exampleSynonym": {
+      "word": "sistema de identificación",
+      "text": "Entró con el sistema de identificación."
+    }
+  },
+  "codigo-penal": {
+    "definition": "Conjunto de normas que define delitos y sus penas.",
+    "synonyms": [
+      "ley penal"
+    ],
+    "example": {
+      "word": "código penal",
+      "text": "Consultó el código penal."
+    },
+    "exampleSynonym": {
+      "word": "ley penal",
+      "text": "Consultó la ley penal."
+    }
+  },
+  "juzgado": {
+    "definition": "Órgano que resuelve asuntos legales. También es el lugar donde trabaja.",
+    "synonyms": [
+      "tribunal"
+    ],
+    "example": {
+      "word": "juzgado",
+      "text": "El juzgado recibió la demanda."
+    },
+    "exampleSynonym": {
+      "word": "tribunal",
+      "text": "El tribunal recibió la demanda."
+    }
+  },
+  "tribunal-supremo": {
+    "definition": "Tribunal de mayor rango en una jurisdicción, con funciones fijadas por ley.",
+    "synonyms": [
+      "máximo tribunal"
+    ],
+    "example": {
+      "word": "tribunal supremo",
+      "text": "El tribunal supremo publicó la decisión."
+    },
+    "exampleSynonym": {
+      "word": "máximo tribunal",
+      "text": "El máximo tribunal publicó la decisión."
+    }
+  },
+  "demanda-archivada": {
+    "definition": "Demanda cuyo procedimiento se ha cerrado sin seguir adelante.",
+    "synonyms": [
+      "demanda cerrada"
+    ],
+    "example": {
+      "word": "demanda archivada",
+      "text": "Consultó su demanda archivada."
+    },
+    "exampleSynonym": {
+      "word": "demanda cerrada",
+      "text": "Consultó su demanda cerrada."
+    }
+  },
+  "libertad-condicional": {
+    "definition": "Salida de prisión antes de terminar la condena, sujeta a condiciones.",
+    "synonyms": [
+      "libertad bajo condiciones"
+    ],
+    "example": {
+      "word": "libertad condicional",
+      "text": "Solicitó la libertad condicional."
+    },
+    "exampleSynonym": {
+      "word": "libertad bajo condiciones",
+      "text": "Solicitó la libertad bajo condiciones."
+    }
+  },
+  "cadena-perpetua": {
+    "definition": "Condena de prisión sin una fecha fija de salida.",
+    "synonyms": [
+      "prisión de por vida"
+    ],
+    "example": {
+      "word": "cadena perpetua",
+      "text": "La sentencia impuso cadena perpetua."
+    },
+    "exampleSynonym": {
+      "word": "prisión de por vida",
+      "text": "La sentencia impuso prisión de por vida."
+    }
+  },
+  "querella": {
+    "definition": "Escrito que acusa formalmente ante un juez de un posible delito.",
+    "synonyms": [
+      "acusación judicial"
+    ],
+    "example": {
+      "word": "querella",
+      "text": "Presentó una querella."
+    },
+    "exampleSynonym": {
+      "word": "acusación judicial",
+      "text": "Presentó una acusación judicial."
+    }
+  },
+  "plazo-caducidad": {
+    "definition": "Tiempo tras el cual un derecho o permiso deja de ser válido.",
+    "synonyms": [
+      "periodo de validez"
+    ],
+    "example": {
+      "word": "plazo de caducidad",
+      "text": "Revisó el plazo de caducidad."
+    },
+    "exampleSynonym": {
+      "word": "periodo de validez",
+      "text": "Revisó el periodo de validez."
+    }
+  },
+  "sello-oficial": {
+    "definition": "Marca oficial que identifica o autentica algo.",
+    "synonyms": [
+      "marca oficial"
+    ],
+    "example": {
+      "word": "sello oficial",
+      "text": "Puso el sello oficial en el documento."
+    },
+    "exampleSynonym": {
+      "word": "marca oficial",
+      "text": "Puso la marca oficial en el documento."
+    }
+  },
+  "acreditacion": {
+    "definition": "Documento que demuestra una identidad o función y puede permitir el acceso.",
+    "synonyms": [
+      "credencial"
+    ],
+    "example": {
+      "word": "acreditación",
+      "text": "Mostró su acreditación."
+    },
+    "exampleSynonym": {
+      "word": "credencial",
+      "text": "Mostró su credencial."
+    }
+  },
+  "licencia": {
+    "definition": "Permiso oficial para realizar una actividad.",
+    "synonyms": [
+      "autorización"
+    ],
+    "example": {
+      "word": "licencia",
+      "text": "Pidió una licencia de obras."
+    },
+    "exampleSynonym": {
+      "word": "autorización",
+      "text": "Pidió una autorización de obras."
+    }
+  },
+  "registrar": {
+    "definition": "Examinar algo con cuidado. También puede significar dejar constancia de ello.",
+    "synonyms": [
+      "inspeccionar"
+    ],
+    "example": {
+      "word": "registrar",
+      "text": "Decidieron registrar el local."
+    },
+    "exampleSynonym": {
+      "word": "inspeccionar",
+      "text": "Decidieron inspeccionar el local."
+    }
+  },
+  "cola-digital": {
+    "definition": "Sistema que asigna un turno por internet y avisa cuando llega.",
+    "synonyms": [
+      "turno por aplicación"
+    ],
+    "example": {
+      "word": "cola digital",
+      "text": "Esperó en la cola digital."
+    },
+    "exampleSynonym": {
+      "word": "turno por aplicación",
+      "text": "Esperó su turno por aplicación."
+    }
+  },
+  "procedimiento": {
+    "definition": "Pasos ordenados para hacer algo o resolver un asunto.",
+    "synonyms": [
+      "método"
+    ],
+    "example": {
+      "word": "procedimiento",
+      "text": "Explicó el procedimiento."
+    },
+    "exampleSynonym": {
+      "word": "método",
+      "text": "Explicó el método."
+    }
+  },
+  "sancion": {
+    "definition": "Consecuencia que se impone por incumplir una norma, como una multa.",
+    "synonyms": [
+      "penalización"
+    ],
+    "example": {
+      "word": "sanción",
+      "text": "Recibió una sanción."
+    },
+    "exampleSynonym": {
+      "word": "penalización",
+      "text": "Recibió una penalización."
+    }
+  },
+  "personarse": {
+    "definition": "Presentarse en un lugar en persona. Se usa también en procesos judiciales.",
+    "synonyms": [
+      "presentarse"
+    ],
+    "example": {
+      "word": "personarse",
+      "text": "Decidió personarse en el juzgado."
+    },
+    "exampleSynonym": {
+      "word": "presentarse",
+      "text": "Decidió presentarse en el juzgado."
+    }
+  },
+  "correo-electronico": {
+    "definition": "Mensaje que se envía por internet a una dirección electrónica.",
+    "synonyms": [
+      "email"
+    ],
+    "example": {
+      "word": "correo electrónico",
+      "text": "Envió un correo electrónico."
+    },
+    "exampleSynonym": {
+      "word": "email",
+      "text": "Envió un email."
+    }
+  },
+  "alarma-antirrobo": {
+    "definition": "Sistema que avisa cuando detecta una entrada o un movimiento no autorizado.",
+    "synonyms": [
+      "sistema antirrobo"
+    ],
+    "example": {
+      "word": "alarma antirrobo",
+      "text": "Saltó la alarma antirrobo."
+    },
+    "exampleSynonym": {
+      "word": "sistema antirrobo",
+      "text": "Saltó el sistema antirrobo."
+    }
+  },
+  "vigilante-seguridad": {
+    "definition": "Persona autorizada para vigilar lugares, bienes o personas.",
+    "synonyms": [
+      "guardia de seguridad"
+    ],
+    "example": {
+      "word": "vigilante de seguridad",
+      "text": "Habló con el vigilante de seguridad."
+    },
+    "exampleSynonym": {
+      "word": "guardia de seguridad",
+      "text": "Habló con el guardia de seguridad."
+    }
+  },
+  "camara-seguridad": {
+    "definition": "Cámara que permite observar o grabar lo que ocurre en un lugar.",
+    "synonyms": [
+      "cámara de vigilancia"
+    ],
+    "example": {
+      "word": "cámara de seguridad",
+      "text": "Revisaron la cámara de seguridad."
+    },
+    "exampleSynonym": {
+      "word": "cámara de vigilancia",
+      "text": "Revisaron la cámara de vigilancia."
+    }
+  },
+  "simulacro-incendio": {
+    "definition": "Ejercicio para practicar cómo actuar ante un incendio.",
+    "synonyms": [
+      "práctica de evacuación"
+    ],
+    "example": {
+      "word": "simulacro de incendio",
+      "text": "Hicieron un simulacro de incendio."
+    },
+    "exampleSynonym": {
+      "word": "práctica de evacuación",
+      "text": "Hicieron una práctica de evacuación."
+    }
+  },
+  "cerradura-seguridad": {
+    "definition": "Cerradura resistente diseñada para dificultar una apertura no autorizada.",
+    "synonyms": [
+      "cerradura reforzada"
+    ],
+    "example": {
+      "word": "cerradura de seguridad",
+      "text": "Instaló una cerradura de seguridad."
+    },
+    "exampleSynonym": {
+      "word": "cerradura reforzada",
+      "text": "Instaló una cerradura reforzada."
+    }
+  },
+  "teleasistencia": {
+    "definition": "Servicio que permite pedir ayuda a distancia mediante un dispositivo.",
+    "synonyms": [
+      "ayuda a distancia"
+    ],
+    "example": {
+      "word": "teleasistencia",
+      "text": "Solicitó teleasistencia."
+    },
+    "exampleSynonym": {
+      "word": "ayuda a distancia",
+      "text": "Solicitó ayuda a distancia."
+    }
+  },
+  "chaleco-reflectante": {
+    "definition": "Chaleco que refleja la luz. Ayuda a ver a quien lo lleva.",
+    "synonyms": [
+      "chaleco de alta visibilidad"
+    ],
+    "example": {
+      "word": "chaleco reflectante",
+      "text": "Llevaba un chaleco reflectante."
+    },
+    "exampleSynonym": {
+      "word": "chaleco de alta visibilidad",
+      "text": "Llevaba un chaleco de alta visibilidad."
+    }
+  },
+  "detector-humo": {
+    "definition": "Aparato que avisa cuando detecta humo.",
+    "synonyms": [
+      "sensor de humo"
+    ],
+    "example": {
+      "word": "detector de humo",
+      "text": "Instaló un detector de humo."
+    },
+    "exampleSynonym": {
+      "word": "sensor de humo",
+      "text": "Instaló un sensor de humo."
+    }
+  },
+  "boton-panico": {
+    "definition": "Botón que permite pedir ayuda rápidamente en una emergencia.",
+    "synonyms": [
+      "botón de emergencia"
+    ],
+    "example": {
+      "word": "botón de pánico",
+      "text": "Pulsó el botón de pánico."
+    },
+    "exampleSynonym": {
+      "word": "botón de emergencia",
+      "text": "Pulsó el botón de emergencia."
+    }
+  },
+  "gafas-seguridad": {
+    "definition": "Gafas que protegen los ojos frente a ciertos riesgos.",
+    "synonyms": [
+      "gafas protectoras"
+    ],
+    "example": {
+      "word": "gafas de seguridad",
+      "text": "Se puso las gafas de seguridad."
+    },
+    "exampleSynonym": {
+      "word": "gafas protectoras",
+      "text": "Se puso las gafas protectoras."
+    }
+  },
+  "codigo-qr": {
+    "definition": "Código de cuadros que un dispositivo puede leer para obtener información.",
+    "synonyms": [
+      "QR"
+    ],
+    "example": {
+      "word": "código QR",
+      "text": "Escaneó el código QR."
+    },
+    "exampleSynonym": {
+      "word": "QR",
+      "text": "Escaneó el QR."
+    }
+  },
+  "router": {
+    "definition": "Aparato que conecta redes y dirige los datos entre ellas.",
+    "synonyms": [
+      "enrutador"
+    ],
+    "example": {
+      "word": "router",
+      "text": "Reinició el router."
+    },
+    "exampleSynonym": {
+      "word": "enrutador",
+      "text": "Reinició el enrutador."
+    }
+  },
+  "conexion-internet": {
+    "definition": "Acceso a internet desde un dispositivo o una red.",
+    "synonyms": [
+      "acceso a internet"
+    ],
+    "example": {
+      "word": "conexión a internet",
+      "text": "Falló la conexión a internet."
+    },
+    "exampleSynonym": {
+      "word": "acceso a internet",
+      "text": "Falló el acceso a internet."
+    }
+  },
+  "perfil-digital": {
+    "definition": "Información que identifica o describe a alguien en un servicio digital.",
+    "synonyms": [
+      "perfil de usuario"
+    ],
+    "example": {
+      "word": "perfil digital",
+      "text": "Actualizó su perfil digital."
+    },
+    "exampleSynonym": {
+      "word": "perfil de usuario",
+      "text": "Actualizó su perfil de usuario."
+    }
+  },
+  "escaner": {
+    "definition": "Aparato que convierte documentos o imágenes en archivos digitales.",
+    "synonyms": [
+      "digitalizador"
+    ],
+    "example": {
+      "word": "escáner de documentos",
+      "text": "Usó un escáner de documentos."
+    },
+    "exampleSynonym": {
+      "word": "digitalizador",
+      "text": "Usó un digitalizador."
+    }
+  },
+  "lista-espera": {
+    "definition": "Relación de personas que esperan un turno o servicio.",
+    "synonyms": [
+      "cola de espera"
+    ],
+    "example": {
+      "word": "lista de espera",
+      "text": "Entró en la lista de espera."
+    },
+    "exampleSynonym": {
+      "word": "cola de espera",
+      "text": "Entró en la cola de espera."
+    }
+  },
+  "carrito-compra": {
+    "definition": "Carro con ruedas para llevar productos mientras compras.",
+    "synonyms": [
+      "carro de la compra"
+    ],
+    "example": {
+      "word": "carrito de la compra",
+      "text": "Llenó el carrito de la compra."
+    },
+    "exampleSynonym": {
+      "word": "carro de la compra",
+      "text": "Llenó el carro de la compra."
+    }
+  },
+  "paso-peatones": {
+    "definition": "Zona señalizada para que los peatones crucen la calzada.",
+    "synonyms": [
+      "paso de cebra"
+    ],
+    "example": {
+      "word": "paso de peatones",
+      "text": "Cruzó por el paso de peatones."
+    },
+    "exampleSynonym": {
+      "word": "paso de cebra",
+      "text": "Cruzó por el paso de cebra."
+    }
+  },
+  "portero-automatico": {
+    "definition": "Sistema para hablar con los residentes y abrir la puerta del edificio.",
+    "synonyms": [
+      "interfono"
+    ],
+    "example": {
+      "word": "portero automático",
+      "text": "Llamó al portero automático."
+    },
+    "exampleSynonym": {
+      "word": "interfono",
+      "text": "Llamó al interfono."
+    }
+  },
+  "contenedor-basura": {
+    "definition": "Recipiente grande donde se depositan residuos.",
+    "synonyms": [
+      "cubo de basura"
+    ],
+    "example": {
+      "word": "contenedor de basura",
+      "text": "Vació el contenedor de basura."
+    },
+    "exampleSynonym": {
+      "word": "cubo de basura",
+      "text": "Vació el cubo de basura."
+    }
+  },
+  "tendedero": {
+    "definition": "Cuerda o estructura donde se cuelga la ropa para secarla.",
+    "synonyms": [
+      "cuerda de tender"
+    ],
+    "example": {
+      "word": "tendedero",
+      "text": "Puso la ropa en el tendedero."
+    },
+    "exampleSynonym": {
+      "word": "cuerda de tender",
+      "text": "Puso la ropa en la cuerda de tender."
+    }
+  },
+  "caja-fuerte": {
+    "definition": "Caja resistente para guardar objetos de valor. Se cierra con llave o código.",
+    "synonyms": [
+      "caja de seguridad"
+    ],
+    "example": {
+      "word": "caja fuerte",
+      "text": "Guardó el dinero en la caja fuerte."
+    },
+    "exampleSynonym": {
+      "word": "caja de seguridad",
+      "text": "Guardó el dinero en la caja de seguridad."
+    }
+  },
+  "datafono": {
+    "definition": "Aparato que permite pagar con tarjeta.",
+    "synonyms": [
+      "terminal de pago"
+    ],
+    "example": {
+      "word": "datáfono",
+      "text": "Pagó en el datáfono."
+    },
+    "exampleSynonym": {
+      "word": "terminal de pago",
+      "text": "Pagó en el terminal de pago."
+    }
+  },
+  "libro-familia": {
+    "definition": "Documento oficial que recoge datos de una familia.",
+    "synonyms": [
+      "documento familiar"
+    ],
+    "example": {
+      "word": "libro de familia",
+      "text": "Consultó el libro de familia."
+    },
+    "exampleSynonym": {
+      "word": "documento familiar",
+      "text": "Consultó el documento familiar."
+    }
+  },
+  "alerta-meteorologica": {
+    "definition": "Aviso de que se espera un tiempo peligroso, como lluvia intensa.",
+    "synonyms": [
+      "aviso del tiempo"
+    ],
+    "example": {
+      "word": "alerta meteorológica",
+      "text": "Consultó la alerta meteorológica."
+    },
+    "exampleSynonym": {
+      "word": "aviso del tiempo",
+      "text": "Consultó el aviso del tiempo."
+    }
+  },
+  "desfibrilador": {
+    "definition": "Aparato que puede aplicar una descarga para corregir ciertos ritmos cardíacos.",
+    "synonyms": [
+      "desfibrilador cardíaco"
+    ],
+    "example": {
+      "word": "desfibrilador",
+      "text": "El centro tiene un desfibrilador."
+    },
+    "exampleSynonym": {
+      "word": "desfibrilador cardíaco",
+      "text": "El centro tiene un desfibrilador cardíaco."
+    }
+  },
+  "rcp": {
+    "definition": "Maniobras de emergencia para mantener la circulación cuando el corazón se detiene.",
+    "synonyms": [
+      "reanimación cardiopulmonar"
+    ],
+    "example": {
+      "word": "RCP",
+      "text": "Aprendió RCP en un curso."
+    },
+    "exampleSynonym": {
+      "word": "reanimación cardiopulmonar",
+      "text": "Aprendió reanimación cardiopulmonar en un curso."
+    }
+  },
+  "golpe-calor": {
+    "definition": "Problema grave causado por el aumento excesivo de la temperatura corporal.",
+    "synonyms": [
+      "sobrecalentamiento grave"
+    ],
+    "example": {
+      "word": "golpe de calor",
+      "text": "Sufrió un golpe de calor."
+    },
+    "exampleSynonym": {
+      "word": "sobrecalentamiento grave",
+      "text": "Sufrió un sobrecalentamiento grave."
+    }
+  },
+  "fuga-gas": {
+    "definition": "Escape de gas desde una tubería o aparato.",
+    "synonyms": [
+      "escape de gas"
+    ],
+    "example": {
+      "word": "fuga de gas",
+      "text": "Detectaron una fuga de gas."
+    },
+    "exampleSynonym": {
+      "word": "escape de gas",
+      "text": "Detectaron un escape de gas."
+    }
+  },
+  "protocolo-actuacion": {
+    "definition": "Pasos que se deben seguir en una situación concreta.",
+    "synonyms": [
+      "conjunto de pasos"
+    ],
+    "example": {
+      "word": "protocolo de actuación",
+      "text": "Leyó el protocolo de actuación."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de pasos",
+      "text": "Leyó el conjunto de pasos."
+    }
+  },
+  "aviso-poblacion": {
+    "definition": "Mensaje que informa a muchas personas de un peligro.",
+    "synonyms": [
+      "aviso colectivo"
+    ],
+    "example": {
+      "word": "aviso a la población",
+      "text": "Enviaron un aviso a la población."
+    },
+    "exampleSynonym": {
+      "word": "aviso colectivo",
+      "text": "Enviaron un aviso colectivo."
+    }
+  },
+  "suplantacion-identidad": {
+    "definition": "Hacerse pasar por otra persona usando sus datos.",
+    "synonyms": [
+      "usurpación de identidad"
+    ],
+    "example": {
+      "word": "suplantación de identidad",
+      "text": "Denunció la suplantación de identidad."
+    },
+    "exampleSynonym": {
+      "word": "usurpación de identidad",
+      "text": "Denunció la usurpación de identidad."
+    }
+  },
+  "verificacion-dos-pasos": {
+    "definition": "Comprobación de identidad mediante dos pasos al iniciar sesión.",
+    "synonyms": [
+      "autenticación en dos pasos"
+    ],
+    "example": {
+      "word": "verificación en dos pasos",
+      "text": "Activó la verificación en dos pasos."
+    },
+    "exampleSynonym": {
+      "word": "autenticación en dos pasos",
+      "text": "Activó la autenticación en dos pasos."
+    }
+  },
+  "enlace": {
+    "definition": "Unión o relación entre personas, cosas o ideas.",
+    "synonyms": [
+      "conexión"
+    ],
+    "example": {
+      "word": "enlace",
+      "text": "Encontró un enlace entre los temas."
+    },
+    "exampleSynonym": {
+      "word": "conexión",
+      "text": "Encontró una conexión entre los temas."
+    }
+  },
+  "archivo-adjunto": {
+    "definition": "Archivo que se envía junto con un mensaje.",
+    "synonyms": [
+      "adjunto"
+    ],
+    "example": {
+      "word": "archivo adjunto",
+      "text": "Abrió el archivo adjunto."
+    },
+    "exampleSynonym": {
+      "word": "adjunto",
+      "text": "Abrió el adjunto."
+    }
+  },
+  "copia-seguridad": {
+    "definition": "Copia de archivos guardada para recuperarlos si se pierden.",
+    "synonyms": [
+      "copia de respaldo"
+    ],
+    "example": {
+      "word": "copia de seguridad",
+      "text": "Hizo una copia de seguridad."
+    },
+    "exampleSynonym": {
+      "word": "copia de respaldo",
+      "text": "Hizo una copia de respaldo."
+    }
+  },
+  "notificacion-app": {
+    "definition": "Aviso que una aplicación envía al dispositivo.",
+    "synonyms": [
+      "aviso de aplicación"
+    ],
+    "example": {
+      "word": "notificación de una aplicación",
+      "text": "Recibió una notificación de una aplicación."
+    },
+    "exampleSynonym": {
+      "word": "aviso de aplicación",
+      "text": "Recibió un aviso de aplicación."
+    }
+  },
+  "datos-moviles": {
+    "definition": "Conexión a internet mediante la red de telefonía móvil.",
+    "synonyms": [
+      "internet móvil"
+    ],
+    "example": {
+      "word": "datos móviles",
+      "text": "Usó los datos móviles."
+    },
+    "exampleSynonym": {
+      "word": "internet móvil",
+      "text": "Usó el internet móvil."
+    }
+  },
+  "restablecer-contrasena": {
+    "definition": "Crear una contraseña nueva al perder el acceso a la anterior.",
+    "synonyms": [
+      "crear una contraseña"
+    ],
+    "example": {
+      "word": "restablecer contraseña",
+      "text": "Pidió restablecer contraseña."
+    },
+    "exampleSynonym": {
+      "word": "crear una contraseña",
+      "text": "Pidió crear una contraseña."
+    }
+  },
+  "configuracion-privacidad": {
+    "definition": "Opciones que permiten elegir quién ve tus datos.",
+    "synonyms": [
+      "ajustes de privacidad"
+    ],
+    "example": {
+      "word": "configuración de privacidad",
+      "text": "Revisó su configuración de privacidad."
+    },
+    "exampleSynonym": {
+      "word": "ajustes de privacidad",
+      "text": "Revisó sus ajustes de privacidad."
+    }
+  },
+  "tablon-anuncios": {
+    "definition": "Panel donde se colocan avisos para que otras personas los lean.",
+    "synonyms": [
+      "panel de avisos"
+    ],
+    "example": {
+      "word": "tablón de anuncios",
+      "text": "Miró el tablón de anuncios."
+    },
+    "exampleSynonym": {
+      "word": "panel de avisos",
+      "text": "Miró el panel de avisos."
+    }
+  },
+  "codigo-barras": {
+    "definition": "Dibujo de líneas que una máquina lee para identificar algo.",
+    "synonyms": [
+      "código de barras"
+    ],
+    "example": {
+      "word": "código de barras",
+      "text": "Escaneó el código de barras."
+    },
+    "exampleSynonym": {
+      "word": "código de barras",
+      "text": "Escaneó el código de barras del producto."
+    }
+  },
+  "caja-registradora": {
+    "definition": "Máquina que registra ventas y permite cobrar en una tienda.",
+    "synonyms": [
+      "caja de cobro"
+    ],
+    "example": {
+      "word": "caja registradora",
+      "text": "Abrió la caja registradora."
+    },
+    "exampleSynonym": {
+      "word": "caja de cobro",
+      "text": "Abrió la caja de cobro."
+    }
+  },
+  "taller-mecanico": {
+    "definition": "Lugar donde se reparan vehículos.",
+    "synonyms": [
+      "taller de reparación"
+    ],
+    "example": {
+      "word": "taller mecánico",
+      "text": "Llevó el coche al taller mecánico."
+    },
+    "exampleSynonym": {
+      "word": "taller de reparación",
+      "text": "Llevó el coche al taller de reparación."
+    }
+  },
+  "furgoneta-reparto": {
+    "definition": "Furgoneta que transporta mercancías para entregarlas.",
+    "synonyms": [
+      "camioneta de reparto"
+    ],
+    "example": {
+      "word": "furgoneta de reparto",
+      "text": "Llegó una furgoneta de reparto."
+    },
+    "exampleSynonym": {
+      "word": "camioneta de reparto",
+      "text": "Llegó una camioneta de reparto."
+    }
+  },
+  "pausa-almuerzo": {
+    "definition": "Descanso del trabajo para comer.",
+    "synonyms": [
+      "pausa para comer"
+    ],
+    "example": {
+      "word": "pausa para comer",
+      "text": "Empezó la pausa para comer."
+    },
+    "exampleSynonym": {
+      "word": "pausa para comer",
+      "text": "Empezó la pausa para comer."
+    }
+  },
+  "silla-ruedas": {
+    "definition": "Silla con ruedas que ayuda a una persona a desplazarse.",
+    "synonyms": [
+      "silla con ruedas"
+    ],
+    "example": {
+      "word": "silla de ruedas",
+      "text": "Usa una silla de ruedas."
+    },
+    "exampleSynonym": {
+      "word": "silla con ruedas",
+      "text": "Usa una silla con ruedas."
+    }
+  },
+  "tensiometro": {
+    "definition": "Aparato que mide la presión arterial.",
+    "synonyms": [
+      "medidor de tensión"
+    ],
+    "example": {
+      "word": "tensiómetro",
+      "text": "Usó un tensiómetro."
+    },
+    "exampleSynonym": {
+      "word": "medidor de tensión",
+      "text": "Usó un medidor de tensión."
+    }
+  },
+  "estetoscopio": {
+    "definition": "Instrumento para escuchar sonidos internos del cuerpo.",
+    "synonyms": [
+      "fonendoscopio"
+    ],
+    "example": {
+      "word": "estetoscopio",
+      "text": "El médico usó el estetoscopio."
+    },
+    "exampleSynonym": {
+      "word": "fonendoscopio",
+      "text": "El médico usó el fonendoscopio."
+    }
+  },
+  "tarjeta-sanitaria": {
+    "definition": "Documento que identifica a una persona en un servicio de salud.",
+    "synonyms": [
+      "tarjeta de salud"
+    ],
+    "example": {
+      "word": "tarjeta sanitaria",
+      "text": "Mostró su tarjeta sanitaria."
+    },
+    "exampleSynonym": {
+      "word": "tarjeta de salud",
+      "text": "Mostró su tarjeta de salud."
+    }
+  },
+  "quirofano": {
+    "definition": "Sala preparada para realizar operaciones médicas.",
+    "synonyms": [
+      "sala de operaciones"
+    ],
+    "example": {
+      "word": "quirófano",
+      "text": "Entró en el quirófano."
+    },
+    "exampleSynonym": {
+      "word": "sala de operaciones",
+      "text": "Entró en la sala de operaciones."
+    }
+  },
+  "cirujano": {
+    "definition": "Médico especializado en realizar operaciones.",
+    "synonyms": [
+      "médico cirujano"
+    ],
+    "example": {
+      "word": "cirujano",
+      "text": "Habló con el cirujano."
+    },
+    "exampleSynonym": {
+      "word": "médico cirujano",
+      "text": "Habló con el médico cirujano."
+    }
+  },
+  "fisioterapeuta": {
+    "definition": "Profesional que ayuda a recuperar o mejorar el movimiento del cuerpo.",
+    "synonyms": [
+      "especialista en fisioterapia"
+    ],
+    "example": {
+      "word": "fisioterapeuta",
+      "text": "Visitó al fisioterapeuta."
+    },
+    "exampleSynonym": {
+      "word": "especialista en fisioterapia",
+      "text": "Visitó al especialista en fisioterapia."
+    }
+  },
+  "audifono": {
+    "definition": "Aparato pequeño que ayuda a oír mejor.",
+    "synonyms": [
+      "aparato auditivo"
+    ],
+    "example": {
+      "word": "audífono",
+      "text": "Se puso el audífono."
+    },
+    "exampleSynonym": {
+      "word": "aparato auditivo",
+      "text": "Se puso el aparato auditivo."
+    }
+  },
+  "cinturon-seguridad": {
+    "definition": "Cinta que sujeta el cuerpo durante un viaje en vehículo.",
+    "synonyms": [
+      "cinturón de seguridad"
+    ],
+    "example": {
+      "word": "cinturón de seguridad",
+      "text": "Abrochó su cinturón de seguridad."
+    },
+    "exampleSynonym": {
+      "word": "cinturón de seguridad",
+      "text": "Abrochó su cinturón de seguridad del coche."
+    }
+  },
+  "casco-bicicleta": {
+    "definition": "Protección para la cabeza al montar en bicicleta.",
+    "synonyms": [
+      "casco protector"
+    ],
+    "example": {
+      "word": "casco de bicicleta",
+      "text": "Se puso el casco de bicicleta."
+    },
+    "exampleSynonym": {
+      "word": "casco protector",
+      "text": "Se puso el casco protector."
+    }
+  },
+  "chaleco-salvavidas": {
+    "definition": "Chaleco que ayuda a mantenerse a flote.",
+    "synonyms": [
+      "chaleco flotador"
+    ],
+    "example": {
+      "word": "chaleco salvavidas",
+      "text": "Se puso el chaleco salvavidas."
+    },
+    "exampleSynonym": {
+      "word": "chaleco flotador",
+      "text": "Se puso el chaleco flotador."
+    }
+  },
+  "socorrista": {
+    "definition": "Persona preparada para prestar ayuda en emergencias.",
+    "synonyms": [
+      "personal de salvamento"
+    ],
+    "example": {
+      "word": "socorrista",
+      "text": "Avisó al socorrista."
+    },
+    "exampleSynonym": {
+      "word": "personal de salvamento",
+      "text": "Avisó al personal de salvamento."
+    }
+  },
+  "camion-bomberos": {
+    "definition": "Camión que transporta a los bomberos y su equipo.",
+    "synonyms": [
+      "vehículo de bomberos"
+    ],
+    "example": {
+      "word": "camión de bomberos",
+      "text": "Llegó un camión de bomberos."
+    },
+    "exampleSynonym": {
+      "word": "vehículo de bomberos",
+      "text": "Llegó un vehículo de bomberos."
+    }
+  },
+  "manguera-bomberos": {
+    "definition": "Manguera que usan los bomberos para apagar incendios.",
+    "synonyms": [
+      "manguera contra incendios"
+    ],
+    "example": {
+      "word": "manguera de bomberos",
+      "text": "Extendieron la manguera de bomberos."
+    },
+    "exampleSynonym": {
+      "word": "manguera contra incendios",
+      "text": "Extendieron la manguera contra incendios."
+    }
+  },
+  "cono-trafico": {
+    "definition": "Cono que señala peligros o delimita una zona de circulación.",
+    "synonyms": [
+      "cono de señalización"
+    ],
+    "example": {
+      "word": "cono de tráfico",
+      "text": "Colocaron un cono de tráfico."
+    },
+    "exampleSynonym": {
+      "word": "cono de señalización",
+      "text": "Colocaron un cono de señalización."
+    }
+  },
+  "memoria-usb": {
+    "definition": "Dispositivo pequeño que guarda archivos y se conecta por USB.",
+    "synonyms": [
+      "pendrive"
+    ],
+    "example": {
+      "word": "memoria USB",
+      "text": "Guardó el archivo en la memoria USB."
+    },
+    "exampleSynonym": {
+      "word": "pendrive",
+      "text": "Guardó el archivo en el pendrive."
+    }
+  },
+  "disco-duro": {
+    "definition": "Dispositivo que almacena archivos y programas del ordenador.",
+    "synonyms": [
+      "unidad de disco duro"
+    ],
+    "example": {
+      "word": "disco duro",
+      "text": "Cambió el disco duro."
+    },
+    "exampleSynonym": {
+      "word": "unidad de disco duro",
+      "text": "Cambió la unidad de disco duro."
+    }
+  },
+  "camara-web": {
+    "definition": "Cámara que envía imágenes a un ordenador para compartirlas.",
+    "synonyms": [
+      "webcam"
+    ],
+    "example": {
+      "word": "cámara web",
+      "text": "Encendió la cámara web."
+    },
+    "exampleSynonym": {
+      "word": "webcam",
+      "text": "Encendió la webcam."
+    }
+  },
+  "mando-distancia": {
+    "definition": "Dispositivo para controlar otro aparato desde lejos.",
+    "synonyms": [
+      "control remoto"
+    ],
+    "example": {
+      "word": "mando a distancia",
+      "text": "Buscó el mando a distancia."
+    },
+    "exampleSynonym": {
+      "word": "control remoto",
+      "text": "Buscó el control remoto."
+    }
+  },
+  "fruteria": {
+    "definition": "Tienda donde se venden frutas y a menudo verduras.",
+    "synonyms": [
+      "tienda de frutas"
+    ],
+    "example": {
+      "word": "frutería",
+      "text": "Compró peras en la frutería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de frutas",
+      "text": "Compró peras en la tienda de frutas."
+    }
+  },
+  "oro": {
+    "definition": "Metal precioso de color amarillo, usado en joyas y otros objetos.",
+    "synonyms": [
+      "metal precioso"
+    ],
+    "example": {
+      "word": "oro",
+      "text": "La joya era de oro."
+    },
+    "exampleSynonym": {
+      "word": "metal precioso",
+      "text": "La joya era de metal precioso."
+    }
+  },
+  "funda-movil": {
+    "definition": "Cubierta que protege el teléfono móvil.",
+    "synonyms": [
+      "cubierta del móvil"
+    ],
+    "example": {
+      "word": "funda de móvil",
+      "text": "Cambió la funda de móvil."
+    },
+    "exampleSynonym": {
+      "word": "cubierta del móvil",
+      "text": "Cambió la cubierta del móvil."
+    }
+  },
+  "bascula": {
+    "definition": "Aparato que mide el peso de personas u objetos.",
+    "synonyms": [
+      "balanza"
+    ],
+    "example": {
+      "word": "báscula",
+      "text": "Se subió a la báscula."
+    },
+    "exampleSynonym": {
+      "word": "balanza",
+      "text": "Se subió a la balanza."
+    }
+  }
+}

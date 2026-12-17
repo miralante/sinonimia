@@ -1,0 +1,50 @@
+contenedor-basura|Recipiente grande donde se depositan residuos.|cubo de basura|Vació el contenedor de basura.|Vació el cubo de basura.
+tendedero|Cuerda o estructura donde se cuelga la ropa para secarla.|cuerda de tender|Puso la ropa en el tendedero.|Puso la ropa en la cuerda de tender.
+caja-fuerte|Caja resistente para guardar objetos de valor. Se cierra con llave o código.|caja de seguridad|Guardó el dinero en la caja fuerte.|Guardó el dinero en la caja de seguridad.
+datafono|Aparato que permite pagar con tarjeta.|terminal de pago|Pagó en el datáfono.|Pagó en el terminal de pago.
+libro-familia|Documento oficial que recoge datos de una familia.|documento familiar|Consultó el libro de familia.|Consultó el documento familiar.
+alerta-meteorologica|Aviso de que se espera un tiempo peligroso, como lluvia intensa.|aviso del tiempo|Consultó la alerta meteorológica.|Consultó el aviso del tiempo.
+desfibrilador|Aparato que puede aplicar una descarga para corregir ciertos ritmos cardíacos.|desfibrilador cardíaco|El centro tiene un desfibrilador.|El centro tiene un desfibrilador cardíaco.
+rcp|Maniobras de emergencia para mantener la circulación cuando el corazón se detiene.|reanimación cardiopulmonar|Aprendió RCP en un curso.|Aprendió reanimación cardiopulmonar en un curso.
+golpe-calor|Problema grave causado por el aumento excesivo de la temperatura corporal.|sobrecalentamiento grave|Sufrió un golpe de calor.|Sufrió un sobrecalentamiento grave.
+fuga-gas|Escape de gas desde una tubería o aparato.|escape de gas|Detectaron una fuga de gas.|Detectaron un escape de gas.
+protocolo-actuacion|Pasos que se deben seguir en una situación concreta.|conjunto de pasos|Leyó el protocolo de actuación.|Leyó el conjunto de pasos.
+aviso-poblacion|Mensaje que informa a muchas personas de un peligro.|aviso colectivo|Enviaron un aviso a la población.|Enviaron un aviso colectivo.
+suplantacion-identidad|Hacerse pasar por otra persona usando sus datos.|usurpación de identidad|Denunció la suplantación de identidad.|Denunció la usurpación de identidad.
+verificacion-dos-pasos|Comprobación de identidad mediante dos pasos al iniciar sesión.|autenticación en dos pasos|Activó la verificación en dos pasos.|Activó la autenticación en dos pasos.
+enlace|Unión o relación entre personas, cosas o ideas.|conexión|Encontró un enlace entre los temas.|Encontró una conexión entre los temas.
+archivo-adjunto|Archivo que se envía junto con un mensaje.|adjunto|Abrió el archivo adjunto.|Abrió el adjunto.
+copia-seguridad|Copia de archivos guardada para recuperarlos si se pierden.|copia de respaldo|Hizo una copia de seguridad.|Hizo una copia de respaldo.
+notificacion-app|Aviso que una aplicación envía al dispositivo.|aviso de aplicación|Recibió una notificación de una aplicación.|Recibió un aviso de aplicación.
+datos-moviles|Conexión a internet mediante la red de telefonía móvil.|internet móvil|Usó los datos móviles.|Usó el internet móvil.
+restablecer-contrasena|Crear una contraseña nueva al perder el acceso a la anterior.|crear una contraseña|Pidió restablecer contraseña.|Pidió crear una contraseña.
+configuracion-privacidad|Opciones que permiten elegir quién ve tus datos.|ajustes de privacidad|Revisó su configuración de privacidad.|Revisó sus ajustes de privacidad.
+tablon-anuncios|Panel donde se colocan avisos para que otras personas los lean.|panel de avisos|Miró el tablón de anuncios.|Miró el panel de avisos.
+codigo-barras|Dibujo de líneas que una máquina lee para identificar algo.|código de barras|Escaneó el código de barras.|Escaneó el código de barras del producto.
+caja-registradora|Máquina que registra ventas y permite cobrar en una tienda.|caja de cobro|Abrió la caja registradora.|Abrió la caja de cobro.
+taller-mecanico|Lugar donde se reparan vehículos.|taller de reparación|Llevó el coche al taller mecánico.|Llevó el coche al taller de reparación.
+furgoneta-reparto|Furgoneta que transporta mercancías para entregarlas.|camioneta de reparto|Llegó una furgoneta de reparto.|Llegó una camioneta de reparto.
+pausa-almuerzo|Descanso del trabajo para comer.|pausa para comer|Empezó la pausa para comer.|Empezó la pausa para comer.
+silla-ruedas|Silla con ruedas que ayuda a una persona a desplazarse.|silla con ruedas|Usa una silla de ruedas.|Usa una silla con ruedas.
+tensiometro|Aparato que mide la presión arterial.|medidor de tensión|Usó un tensiómetro.|Usó un medidor de tensión.
+estetoscopio|Instrumento para escuchar sonidos internos del cuerpo.|fonendoscopio|El médico usó el estetoscopio.|El médico usó el fonendoscopio.
+tarjeta-sanitaria|Documento que identifica a una persona en un servicio de salud.|tarjeta de salud|Mostró su tarjeta sanitaria.|Mostró su tarjeta de salud.
+quirofano|Sala preparada para realizar operaciones médicas.|sala de operaciones|Entró en el quirófano.|Entró en la sala de operaciones.
+cirujano|Médico especializado en realizar operaciones.|médico cirujano|Habló con el cirujano.|Habló con el médico cirujano.
+fisioterapeuta|Profesional que ayuda a recuperar o mejorar el movimiento del cuerpo.|especialista en fisioterapia|Visitó al fisioterapeuta.|Visitó al especialista en fisioterapia.
+audifono|Aparato pequeño que ayuda a oír mejor.|aparato auditivo|Se puso el audífono.|Se puso el aparato auditivo.
+cinturon-seguridad|Cinta que sujeta el cuerpo durante un viaje en vehículo.|cinturón de seguridad|Abrochó su cinturón de seguridad.|Abrochó su cinturón de seguridad del coche.
+casco-bicicleta|Protección para la cabeza al montar en bicicleta.|casco protector|Se puso el casco de bicicleta.|Se puso el casco protector.
+chaleco-salvavidas|Chaleco que ayuda a mantenerse a flote.|chaleco flotador|Se puso el chaleco salvavidas.|Se puso el chaleco flotador.
+socorrista|Persona preparada para prestar ayuda en emergencias.|personal de salvamento|Avisó al socorrista.|Avisó al personal de salvamento.
+camion-bomberos|Camión que transporta a los bomberos y su equipo.|vehículo de bomberos|Llegó un camión de bomberos.|Llegó un vehículo de bomberos.
+manguera-bomberos|Manguera que usan los bomberos para apagar incendios.|manguera contra incendios|Extendieron la manguera de bomberos.|Extendieron la manguera contra incendios.
+cono-trafico|Cono que señala peligros o delimita una zona de circulación.|cono de señalización|Colocaron un cono de tráfico.|Colocaron un cono de señalización.
+memoria-usb|Dispositivo pequeño que guarda archivos y se conecta por USB.|pendrive|Guardó el archivo en la memoria USB.|Guardó el archivo en el pendrive.
+disco-duro|Dispositivo que almacena archivos y programas del ordenador.|unidad de disco duro|Cambió el disco duro.|Cambió la unidad de disco duro.
+camara-web|Cámara que envía imágenes a un ordenador para compartirlas.|webcam|Encendió la cámara web.|Encendió la webcam.
+mando-distancia|Dispositivo para controlar otro aparato desde lejos.|control remoto|Buscó el mando a distancia.|Buscó el control remoto.
+fruteria|Tienda donde se venden frutas y a menudo verduras.|tienda de frutas|Compró peras en la frutería.|Compró peras en la tienda de frutas.
+oro|Metal precioso de color amarillo, usado en joyas y otros objetos.|metal precioso|La joya era de oro.|La joya era de metal precioso.
+funda-movil|Cubierta que protege el teléfono móvil.|cubierta del móvil|Cambió la funda de móvil.|Cambió la cubierta del móvil.
+bascula|Aparato que mide el peso de personas u objetos.|balanza|Se subió a la báscula.|Se subió a la balanza.

@@ -244311,9 +244311,7 @@
   },
   {
     "entry": "router",
-    "remove": [
-      "enrutador"
-    ],
+    "remove": [],
     "set": {
       "exampleSynonym": {
         "word": "aparato de wifi",
