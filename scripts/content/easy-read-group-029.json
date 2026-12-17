@@ -1,0 +1,1402 @@
+{
+  "folder-digital": {
+    "definition": "A place on a computer that holds files together.",
+    "synonyms": [
+      "directory"
+    ],
+    "example": {
+      "word": "folder",
+      "text": "I saved it in a folder."
+    },
+    "exampleSynonym": {
+      "word": "directory",
+      "text": "I saved it in a directory."
+    }
+  },
+  "doubt": {
+    "definition": "A feeling that something may not be true.",
+    "synonyms": [
+      "uncertainty"
+    ],
+    "example": {
+      "word": "doubt",
+      "text": "She felt doubt about the result."
+    },
+    "exampleSynonym": {
+      "word": "uncertainty",
+      "text": "She felt uncertainty about the result."
+    }
+  },
+  "appointee": {
+    "definition": "A person officially chosen for a job.",
+    "synonyms": [
+      "person appointed"
+    ],
+    "example": {
+      "word": "appointee",
+      "text": "The appointee began work today."
+    },
+    "exampleSynonym": {
+      "word": "person appointed",
+      "text": "The person appointed began work today."
+    }
+  },
+  "deputy": {
+    "definition": "A person who assists or replaces someone in charge.",
+    "synonyms": [
+      "substitute"
+    ],
+    "example": {
+      "word": "deputy",
+      "text": "The deputy led the meeting."
+    },
+    "exampleSynonym": {
+      "word": "substitute",
+      "text": "The substitute led the meeting."
+    }
+  },
+  "heir": {
+    "definition": "A person entitled to receive someone's property after their death.",
+    "synonyms": [
+      "inheritor"
+    ],
+    "example": {
+      "word": "heir",
+      "text": "The heir received the house."
+    },
+    "exampleSynonym": {
+      "word": "inheritor",
+      "text": "The inheritor received the house."
+    }
+  },
+  "day-centre": {
+    "definition": "A place offering support or activities during the day.",
+    "synonyms": [
+      "community day service"
+    ],
+    "example": {
+      "word": "day centre",
+      "text": "She visits the day centre."
+    },
+    "exampleSynonym": {
+      "word": "community day service",
+      "text": "She visits the community day service."
+    }
+  },
+  "island": {
+    "definition": "Land completely surrounded by water.",
+    "synonyms": [
+      "isle"
+    ],
+    "example": {
+      "word": "island",
+      "text": "They stayed on an island."
+    },
+    "exampleSynonym": {
+      "word": "isle",
+      "text": "They stayed on an isle."
+    }
+  },
+  "accommodation": {
+    "definition": "A place to live or stay.",
+    "synonyms": [
+      "lodging"
+    ],
+    "example": {
+      "word": "accommodation",
+      "text": "We found accommodation nearby."
+    },
+    "exampleSynonym": {
+      "word": "lodging",
+      "text": "We found lodging nearby."
+    }
+  },
+  "forum": {
+    "definition": "A place or group for public discussion.",
+    "synonyms": [
+      "discussion group"
+    ],
+    "example": {
+      "word": "forum",
+      "text": "The forum discussed the proposal."
+    },
+    "exampleSynonym": {
+      "word": "discussion group",
+      "text": "The discussion group discussed the proposal."
+    }
+  },
+  "traffic-congestion": {
+    "definition": "Slow or stopped traffic caused by many vehicles.",
+    "synonyms": [
+      "Road congestion"
+    ],
+    "example": {
+      "word": "Traffic congestion",
+      "text": "Traffic congestion delayed us."
+    },
+    "exampleSynonym": {
+      "word": "Road congestion",
+      "text": "Road congestion delayed us."
+    }
+  },
+  "fission": {
+    "definition": "The splitting of something into smaller parts.",
+    "synonyms": [
+      "splitting"
+    ],
+    "example": {
+      "word": "fission",
+      "text": "The lesson explains fission."
+    },
+    "exampleSynonym": {
+      "word": "splitting",
+      "text": "The lesson explains splitting."
+    }
+  },
+  "depositary": {
+    "definition": "A person or group trusted to keep property safe.",
+    "synonyms": [
+      "custodian"
+    ],
+    "example": {
+      "word": "depositary",
+      "text": "The depositary kept the documents."
+    },
+    "exampleSynonym": {
+      "word": "custodian",
+      "text": "The custodian kept the documents."
+    }
+  },
+  "judicial-writ": {
+    "definition": "A written court order telling someone what to do or avoid.",
+    "synonyms": [
+      "court order"
+    ],
+    "example": {
+      "word": "judicial writ",
+      "text": "The court issued a judicial writ."
+    },
+    "exampleSynonym": {
+      "word": "court order",
+      "text": "The court issued a court order."
+    }
+  },
+  "family-reunification": {
+    "definition": "A process allowing eligible relatives to join family abroad.",
+    "synonyms": [
+      "family reunion"
+    ],
+    "example": {
+      "word": "family reunification",
+      "text": "They applied for family reunification."
+    },
+    "exampleSynonym": {
+      "word": "family reunion",
+      "text": "They applied for a family reunion."
+    }
+  },
+  "alienation": {
+    "definition": "A feeling of being separated from others or society.",
+    "synonyms": [
+      "estrangement"
+    ],
+    "example": {
+      "word": "alienation",
+      "text": "The novel explores alienation."
+    },
+    "exampleSynonym": {
+      "word": "estrangement",
+      "text": "The novel explores estrangement."
+    }
+  },
+  "quadriplegic": {
+    "definition": "A person with paralysis affecting both arms and both legs.",
+    "synonyms": [
+      "person with quadriplegia"
+    ],
+    "example": {
+      "word": "quadriplegic",
+      "text": "The article interviewed a quadriplegic."
+    },
+    "exampleSynonym": {
+      "word": "person with quadriplegia",
+      "text": "The article interviewed a person with quadriplegia."
+    }
+  },
+  "presidentialism": {
+    "definition": "A system where a president leads the government separately from parliament.",
+    "synonyms": [
+      "presidential system"
+    ],
+    "example": {
+      "word": "presidentialism",
+      "text": "The course examines presidentialism."
+    },
+    "exampleSynonym": {
+      "word": "presidential system",
+      "text": "The course examines the presidential system."
+    }
+  },
+  "loudspeaker": {
+    "definition": "A device that turns electrical signals into audible sound.",
+    "synonyms": [
+      "speaker"
+    ],
+    "example": {
+      "word": "loudspeaker",
+      "text": "The loudspeaker played music."
+    },
+    "exampleSynonym": {
+      "word": "speaker",
+      "text": "The speaker played music."
+    }
+  },
+  "cabinet": {
+    "definition": "A group of senior ministers who help govern a country.",
+    "synonyms": [
+      "council of ministers"
+    ],
+    "example": {
+      "word": "cabinet",
+      "text": "The cabinet met today."
+    },
+    "exampleSynonym": {
+      "word": "council of ministers",
+      "text": "The council of ministers met today."
+    }
+  },
+  "kiln": {
+    "definition": "A very hot oven for hardening pottery or bricks.",
+    "synonyms": [
+      "firing oven"
+    ],
+    "example": {
+      "word": "kiln",
+      "text": "The pots went into the kiln."
+    },
+    "exampleSynonym": {
+      "word": "firing oven",
+      "text": "The pots went into the firing oven."
+    }
+  },
+  "vestibule": {
+    "definition": "A small room just inside a building's entrance.",
+    "synonyms": [
+      "entryway"
+    ],
+    "example": {
+      "word": "vestibule",
+      "text": "We waited in the vestibule."
+    },
+    "exampleSynonym": {
+      "word": "entryway",
+      "text": "We waited in the entryway."
+    }
+  },
+  "bureaucracy": {
+    "definition": "A system run through offices and rules.",
+    "synonyms": [
+      "administrative system"
+    ],
+    "example": {
+      "word": "bureaucracy",
+      "text": "The report describes the bureaucracy."
+    },
+    "exampleSynonym": {
+      "word": "administrative system",
+      "text": "The report describes the administrative system."
+    }
+  },
+  "recession": {
+    "definition": "A period when a country's economy shrinks.",
+    "synonyms": [
+      "economic downturn"
+    ],
+    "example": {
+      "word": "recession",
+      "text": "The recession lasted a year."
+    },
+    "exampleSynonym": {
+      "word": "economic downturn",
+      "text": "The economic downturn lasted a year."
+    }
+  },
+  "task": {
+    "definition": "A piece of work someone needs to do.",
+    "synonyms": [
+      "assignment"
+    ],
+    "example": {
+      "word": "task",
+      "text": "She finished the task."
+    },
+    "exampleSynonym": {
+      "word": "assignment",
+      "text": "She finished the assignment."
+    }
+  },
+  "fondness": {
+    "definition": "A feeling of affection for someone or something.",
+    "synonyms": [
+      "affection"
+    ],
+    "example": {
+      "word": "fondness",
+      "text": "He spoke with fondness of the town."
+    },
+    "exampleSynonym": {
+      "word": "affection",
+      "text": "He spoke with affection of the town."
+    }
+  },
+  "hitch": {
+    "definition": "A small problem or delay.",
+    "synonyms": [
+      "snag"
+    ],
+    "example": {
+      "word": "hitch",
+      "text": "The plan hit a hitch."
+    },
+    "exampleSynonym": {
+      "word": "snag",
+      "text": "The plan hit a snag."
+    }
+  },
+  "lineage": {
+    "definition": "A line of family descent from an ancestor.",
+    "synonyms": [
+      "ancestry"
+    ],
+    "example": {
+      "word": "lineage",
+      "text": "They traced their lineage."
+    },
+    "exampleSynonym": {
+      "word": "ancestry",
+      "text": "They traced their ancestry."
+    }
+  },
+  "attribute": {
+    "definition": "A quality or feature of someone or something.",
+    "synonyms": [
+      "characteristic"
+    ],
+    "example": {
+      "word": "attribute",
+      "text": "Patience is a useful attribute."
+    },
+    "exampleSynonym": {
+      "word": "characteristic",
+      "text": "Patience is a useful characteristic."
+    }
+  },
+  "feeder": {
+    "definition": "A device that supplies food to animals.",
+    "synonyms": [
+      "food dispenser"
+    ],
+    "example": {
+      "word": "feeder",
+      "text": "The feeder filled the bowl."
+    },
+    "exampleSynonym": {
+      "word": "food dispenser",
+      "text": "The food dispenser filled the bowl."
+    }
+  },
+  "antipode": {
+    "definition": "A person or thing that is the exact opposite.",
+    "synonyms": [
+      "opposite"
+    ],
+    "example": {
+      "word": "antipode",
+      "text": "His view was the antipode of mine."
+    },
+    "exampleSynonym": {
+      "word": "opposite",
+      "text": "His view was the opposite of mine."
+    }
+  },
+  "wrinkle": {
+    "definition": "A small fold or line in skin, cloth or paper.",
+    "synonyms": [
+      "crease"
+    ],
+    "example": {
+      "word": "wrinkle",
+      "text": "She smoothed a wrinkle in the shirt."
+    },
+    "exampleSynonym": {
+      "word": "crease",
+      "text": "She smoothed a crease in the shirt."
+    }
+  },
+  "ember": {
+    "definition": "A small piece of wood or coal still glowing after a fire.",
+    "synonyms": [
+      "glowing coal"
+    ],
+    "example": {
+      "word": "ember",
+      "text": "An ember glowed in the ashes."
+    },
+    "exampleSynonym": {
+      "word": "glowing coal",
+      "text": "A glowing coal lay in the ashes."
+    }
+  },
+  "feller": {
+    "definition": "A person or machine that cuts down trees.",
+    "synonyms": [
+      "logger"
+    ],
+    "example": {
+      "word": "feller",
+      "text": "The feller moved the timber."
+    },
+    "exampleSynonym": {
+      "word": "logger",
+      "text": "The logger moved the timber."
+    }
+  },
+  "atomizer": {
+    "definition": "A device that sprays liquid in tiny drops.",
+    "synonyms": [
+      "sprayer"
+    ],
+    "example": {
+      "word": "atomizer",
+      "text": "She filled the atomizer."
+    },
+    "exampleSynonym": {
+      "word": "sprayer",
+      "text": "She filled the sprayer."
+    }
+  },
+  "binge": {
+    "definition": "A short period of doing something excessively.",
+    "synonyms": [
+      "spree"
+    ],
+    "example": {
+      "word": "binge",
+      "text": "They went on a shopping binge."
+    },
+    "exampleSynonym": {
+      "word": "spree",
+      "text": "They went on a shopping spree."
+    }
+  },
+  "flytrap": {
+    "definition": "A device that catches flies.",
+    "synonyms": [
+      "fly trap"
+    ],
+    "example": {
+      "word": "flytrap",
+      "text": "The flytrap hung by the door."
+    },
+    "exampleSynonym": {
+      "word": "fly trap",
+      "text": "The fly trap hung by the door."
+    }
+  },
+  "autopilot": {
+    "definition": "A system that controls a vehicle with little human input.",
+    "synonyms": [
+      "automatic pilot"
+    ],
+    "example": {
+      "word": "autopilot",
+      "text": "The pilot switched on autopilot."
+    },
+    "exampleSynonym": {
+      "word": "automatic pilot",
+      "text": "The pilot switched on automatic pilot."
+    }
+  },
+  "blemish": {
+    "definition": "A small flaw or mark that spoils the appearance.",
+    "synonyms": [
+      "flaw"
+    ],
+    "example": {
+      "word": "blemish",
+      "text": "The paint had a blemish."
+    },
+    "exampleSynonym": {
+      "word": "flaw",
+      "text": "The paint had a flaw."
+    }
+  },
+  "bubble": {
+    "definition": "A small ball of gas in a liquid.",
+    "synonyms": [
+      "gas bubble"
+    ],
+    "example": {
+      "word": "bubble",
+      "text": "A bubble rose to the surface."
+    },
+    "exampleSynonym": {
+      "word": "gas bubble",
+      "text": "A gas bubble rose to the surface."
+    }
+  },
+  "cabal": {
+    "definition": "A small secret group trying to influence events.",
+    "synonyms": [
+      "secret group"
+    ],
+    "example": {
+      "word": "cabal",
+      "text": "The novel describes a cabal."
+    },
+    "exampleSynonym": {
+      "word": "secret group",
+      "text": "The novel describes a secret group."
+    }
+  },
+  "catechumen": {
+    "definition": "A person learning about Christianity before baptism.",
+    "synonyms": [
+      "person preparing for baptism"
+    ],
+    "example": {
+      "word": "catechumen",
+      "text": "The catechumen attended the lesson."
+    },
+    "exampleSynonym": {
+      "word": "person preparing for baptism",
+      "text": "The person preparing for baptism attended the lesson."
+    }
+  },
+  "chinchilla": {
+    "definition": "A small South American rodent with very soft fur.",
+    "synonyms": [
+      "Andean rodent"
+    ],
+    "example": {
+      "word": "chinchilla",
+      "text": "The chinchilla hid in its cage."
+    },
+    "exampleSynonym": {
+      "word": "Andean rodent",
+      "text": "The Andean rodent hid in its cage."
+    }
+  },
+  "chocolatier": {
+    "definition": "A person who makes or sells chocolate.",
+    "synonyms": [
+      "chocolate maker"
+    ],
+    "example": {
+      "word": "chocolatier",
+      "text": "The chocolatier prepared the sweets."
+    },
+    "exampleSynonym": {
+      "word": "chocolate maker",
+      "text": "The chocolate maker prepared the sweets."
+    }
+  },
+  "kleptomaniac": {
+    "definition": "A person with a strong, hard-to-control urge to steal.",
+    "synonyms": [
+      "person with kleptomania"
+    ],
+    "example": {
+      "word": "kleptomaniac",
+      "text": "The article describes a kleptomaniac."
+    },
+    "exampleSynonym": {
+      "word": "person with kleptomania",
+      "text": "The article describes a person with kleptomania."
+    }
+  },
+  "air-conditioner": {
+    "definition": "A device that cools the air in a room.",
+    "synonyms": [
+      "AC unit"
+    ],
+    "example": {
+      "word": "air conditioner",
+      "text": "The air conditioner stopped."
+    },
+    "exampleSynonym": {
+      "word": "AC unit",
+      "text": "The AC unit stopped."
+    }
+  },
+  "coypu": {
+    "definition": "A large South American rodent that spends time in water.",
+    "synonyms": [
+      "nutria"
+    ],
+    "example": {
+      "word": "coypu",
+      "text": "The coypu swam across the river."
+    },
+    "exampleSynonym": {
+      "word": "nutria",
+      "text": "The nutria swam across the river."
+    }
+  },
+  "cufflink": {
+    "definition": "A small fastener joining the sides of a shirt cuff.",
+    "synonyms": [
+      "cuff link"
+    ],
+    "example": {
+      "word": "cufflink",
+      "text": "He lost a cufflink."
+    },
+    "exampleSynonym": {
+      "word": "cuff link",
+      "text": "He lost a cuff link."
+    }
+  },
+  "colour": {
+    "definition": "A quality such as red or blue. Also, to add colour.",
+    "synonyms": [
+      "hue"
+    ],
+    "example": {
+      "word": "colour",
+      "text": "The colour was bright red."
+    },
+    "exampleSynonym": {
+      "word": "hue",
+      "text": "The hue was bright red."
+    }
+  },
+  "communicant": {
+    "definition": "A person who receives Communion in a Christian church.",
+    "synonyms": [
+      "recipient of Communion"
+    ],
+    "example": {
+      "word": "communicant",
+      "text": "The communicant approached the altar."
+    },
+    "exampleSynonym": {
+      "word": "recipient of Communion",
+      "text": "The recipient of Communion approached the altar."
+    }
+  },
+  "dropper": {
+    "definition": "A small tube that releases liquid in drops.",
+    "synonyms": [
+      "pipette"
+    ],
+    "example": {
+      "word": "dropper",
+      "text": "She used a dropper for the liquid."
+    },
+    "exampleSynonym": {
+      "word": "pipette",
+      "text": "She used a pipette for the liquid."
+    }
+  },
+  "breakdown": {
+    "definition": "A time when stress makes someone unable to cope.",
+    "synonyms": [
+      "emotional collapse"
+    ],
+    "example": {
+      "word": "breakdown",
+      "text": "She experienced a breakdown."
+    },
+    "exampleSynonym": {
+      "word": "emotional collapse",
+      "text": "She experienced an emotional collapse."
+    }
+  },
+  "dispensary": {
+    "definition": "A place where medicine is given out.",
+    "synonyms": [
+      "medicine distribution point"
+    ],
+    "example": {
+      "word": "dispensary",
+      "text": "They visited the dispensary."
+    },
+    "exampleSynonym": {
+      "word": "medicine distribution point",
+      "text": "They visited the medicine distribution point."
+    }
+  },
+  "dossier": {
+    "definition": "A collection of documents about a person or subject.",
+    "synonyms": [
+      "file"
+    ],
+    "example": {
+      "word": "dossier",
+      "text": "She read the dossier."
+    },
+    "exampleSynonym": {
+      "word": "file",
+      "text": "She read the file."
+    }
+  },
+  "drowsiness": {
+    "definition": "Feeling sleepy and less alert.",
+    "synonyms": [
+      "sleepiness"
+    ],
+    "example": {
+      "word": "drowsiness",
+      "text": "The medicine caused drowsiness."
+    },
+    "exampleSynonym": {
+      "word": "sleepiness",
+      "text": "The medicine caused sleepiness."
+    }
+  },
+  "encampment": {
+    "definition": "A group of tents or shelters in one place.",
+    "synonyms": [
+      "camp"
+    ],
+    "example": {
+      "word": "encampment",
+      "text": "They reached the encampment."
+    },
+    "exampleSynonym": {
+      "word": "camp",
+      "text": "They reached the camp."
+    }
+  },
+  "financier": {
+    "definition": "A person who funds a business or project.",
+    "synonyms": [
+      "project funder"
+    ],
+    "example": {
+      "word": "financier",
+      "text": "The financier backed the project."
+    },
+    "exampleSynonym": {
+      "word": "project funder",
+      "text": "The project funder backed the project."
+    }
+  },
+  "grantee": {
+    "definition": "A person or group that receives a grant.",
+    "synonyms": [
+      "grant recipient"
+    ],
+    "example": {
+      "word": "grantee",
+      "text": "The grantee reported the results."
+    },
+    "exampleSynonym": {
+      "word": "grant recipient",
+      "text": "The grant recipient reported the results."
+    }
+  },
+  "headhunter": {
+    "definition": "A person or company that recruits people for jobs.",
+    "synonyms": [
+      "recruiter"
+    ],
+    "example": {
+      "word": "headhunter",
+      "text": "The headhunter called about the job."
+    },
+    "exampleSynonym": {
+      "word": "recruiter",
+      "text": "The recruiter called about the job."
+    }
+  },
+  "litigant": {
+    "definition": "A person or group involved in a court case.",
+    "synonyms": [
+      "party to a lawsuit"
+    ],
+    "example": {
+      "word": "litigant",
+      "text": "The litigant filed a statement."
+    },
+    "exampleSynonym": {
+      "word": "party to a lawsuit",
+      "text": "The party to a lawsuit filed a statement."
+    }
+  },
+  "loanshark": {
+    "definition": "A person who lends money at very high interest, often illegally.",
+    "synonyms": [
+      "usurer"
+    ],
+    "example": {
+      "word": "loan shark",
+      "text": "The loan shark demanded repayment."
+    },
+    "exampleSynonym": {
+      "word": "usurer",
+      "text": "The usurer demanded repayment."
+    }
+  },
+  "paraplegic": {
+    "definition": "A person with paralysis affecting the lower body.",
+    "synonyms": [
+      "person with paraplegia"
+    ],
+    "example": {
+      "word": "paraplegic",
+      "text": "The paraplegic used a wheelchair."
+    },
+    "exampleSynonym": {
+      "word": "person with paraplegia",
+      "text": "The person with paraplegia used a wheelchair."
+    }
+  },
+  "purchaser": {
+    "definition": "A person or group that buys something.",
+    "synonyms": [
+      "buyer"
+    ],
+    "example": {
+      "word": "purchaser",
+      "text": "The purchaser signed the form."
+    },
+    "exampleSynonym": {
+      "word": "buyer",
+      "text": "The buyer signed the form."
+    }
+  },
+  "rationing": {
+    "definition": "Limiting how much of a scarce supply each person gets.",
+    "synonyms": [
+      "limited distribution"
+    ],
+    "example": {
+      "word": "rationing",
+      "text": "The town began rationing food."
+    },
+    "exampleSynonym": {
+      "word": "limited distribution",
+      "text": "The town began limited distribution of food."
+    }
+  },
+  "transcript": {
+    "definition": "A written record of spoken words.",
+    "synonyms": [
+      "written record"
+    ],
+    "example": {
+      "word": "transcript",
+      "text": "She read the transcript."
+    },
+    "exampleSynonym": {
+      "word": "written record",
+      "text": "She read the written record."
+    }
+  },
+  "affidavit": {
+    "definition": "A written statement someone swears is true.",
+    "synonyms": [
+      "sworn statement"
+    ],
+    "example": {
+      "word": "affidavit",
+      "text": "He signed the affidavit."
+    },
+    "exampleSynonym": {
+      "word": "sworn statement",
+      "text": "He signed the sworn statement."
+    }
+  },
+  "lender": {
+    "definition": "A person or company that lends money.",
+    "synonyms": [
+      "loan provider"
+    ],
+    "example": {
+      "word": "lender",
+      "text": "The lender approved the loan."
+    },
+    "exampleSynonym": {
+      "word": "loan provider",
+      "text": "The loan provider approved the loan."
+    }
+  },
+  "divorce-application": {
+    "definition": "A request sent to court for a divorce.",
+    "synonyms": [
+      "application for divorce"
+    ],
+    "example": {
+      "word": "divorce application",
+      "text": "She filed a divorce application."
+    },
+    "exampleSynonym": {
+      "word": "application for divorce",
+      "text": "She filed an application for divorce."
+    }
+  },
+  "insurance-broker": {
+    "definition": "Someone who helps clients find and arrange insurance.",
+    "synonyms": [
+      "insurance intermediary"
+    ],
+    "example": {
+      "word": "insurance broker",
+      "text": "The insurance broker compared policies."
+    },
+    "exampleSynonym": {
+      "word": "insurance intermediary",
+      "text": "The insurance intermediary compared policies."
+    }
+  },
+  "domestic-worker": {
+    "definition": "A person paid to work in someone else's home.",
+    "synonyms": [
+      "household worker"
+    ],
+    "example": {
+      "word": "domestic worker",
+      "text": "The domestic worker cleaned the house."
+    },
+    "exampleSynonym": {
+      "word": "household worker",
+      "text": "The household worker cleaned the house."
+    }
+  },
+  "zionist": {
+    "definition": "A person who supports Jewish self-determination and a homeland in Israel.",
+    "synonyms": [
+      "supporter of Zionism"
+    ],
+    "example": {
+      "word": "Zionist",
+      "text": "The speaker described himself as a Zionist."
+    },
+    "exampleSynonym": {
+      "word": "supporter of Zionism",
+      "text": "The speaker described himself as a supporter of Zionism."
+    }
+  },
+  "interstice": {
+    "definition": "A small gap between things. Also, a short pause between events.",
+    "synonyms": [
+      "gap"
+    ],
+    "example": {
+      "word": "interstice",
+      "text": "Water filled the interstice."
+    },
+    "exampleSynonym": {
+      "word": "gap",
+      "text": "Water filled the gap."
+    }
+  },
+  "soaper": {
+    "definition": "A person or company making soap. Informally, a soap opera.",
+    "synonyms": [
+      "soapmaker"
+    ],
+    "example": {
+      "word": "soaper",
+      "text": "The soaper sold handmade soap."
+    },
+    "exampleSynonym": {
+      "word": "soapmaker",
+      "text": "The soapmaker sold handmade soap."
+    }
+  },
+  "laureate": {
+    "definition": "A person honoured for an important achievement.",
+    "synonyms": [
+      "award winner"
+    ],
+    "example": {
+      "word": "laureate",
+      "text": "The laureate accepted the prize."
+    },
+    "exampleSynonym": {
+      "word": "award winner",
+      "text": "The award winner accepted the prize."
+    }
+  },
+  "window-cleaner": {
+    "definition": "A person paid to clean windows.",
+    "synonyms": [
+      "window washer"
+    ],
+    "example": {
+      "word": "window cleaner",
+      "text": "The window cleaner arrived early."
+    },
+    "exampleSynonym": {
+      "word": "window washer",
+      "text": "The window washer arrived early."
+    }
+  },
+  "master": {
+    "definition": "A person with authority over others.",
+    "synonyms": [
+      "person in authority"
+    ],
+    "example": {
+      "word": "master",
+      "text": "The master gave instructions."
+    },
+    "exampleSynonym": {
+      "word": "person in authority",
+      "text": "The person in authority gave instructions."
+    }
+  },
+  "mandrill": {
+    "definition": "A large African monkey with a brightly coloured face.",
+    "synonyms": [
+      "colourful African monkey"
+    ],
+    "example": {
+      "word": "mandrill",
+      "text": "The mandrill climbed a tree."
+    },
+    "exampleSynonym": {
+      "word": "colourful African monkey",
+      "text": "The colourful African monkey climbed a tree."
+    }
+  },
+  "marimba": {
+    "definition": "A musical instrument with wooden bars struck by mallets.",
+    "synonyms": [
+      "wooden percussion instrument"
+    ],
+    "example": {
+      "word": "marimba",
+      "text": "She played the marimba."
+    },
+    "exampleSynonym": {
+      "word": "wooden percussion instrument",
+      "text": "She played the wooden percussion instrument."
+    }
+  },
+  "marmite": {
+    "definition": "A large covered pot used for cooking or serving soup.",
+    "synonyms": [
+      "soup pot"
+    ],
+    "example": {
+      "word": "marmite",
+      "text": "The marmite held soup."
+    },
+    "exampleSynonym": {
+      "word": "soup pot",
+      "text": "The soup pot held soup."
+    }
+  },
+  "marquee": {
+    "definition": "A large tent for outdoor events.",
+    "synonyms": [
+      "event tent"
+    ],
+    "example": {
+      "word": "marquee",
+      "text": "The guests entered the marquee."
+    },
+    "exampleSynonym": {
+      "word": "event tent",
+      "text": "The guests entered the event tent."
+    }
+  },
+  "tract": {
+    "definition": "A large area of land.",
+    "synonyms": [
+      "piece of land"
+    ],
+    "example": {
+      "word": "tract",
+      "text": "They bought a tract of land."
+    },
+    "exampleSynonym": {
+      "word": "piece of land",
+      "text": "They bought a piece of land."
+    }
+  },
+  "truism": {
+    "definition": "A statement that is obviously true and adds little new.",
+    "synonyms": [
+      "obvious truth"
+    ],
+    "example": {
+      "word": "truism",
+      "text": "The essay begins with a truism."
+    },
+    "exampleSynonym": {
+      "word": "obvious truth",
+      "text": "The essay begins with an obvious truth."
+    }
+  },
+  "herd": {
+    "definition": "A large group of animals of one kind living together.",
+    "synonyms": [
+      "group of animals"
+    ],
+    "example": {
+      "word": "herd",
+      "text": "The herd crossed the field."
+    },
+    "exampleSynonym": {
+      "word": "group of animals",
+      "text": "The group of animals crossed the field."
+    }
+  },
+  "pyrometer": {
+    "definition": "A tool for measuring very high temperatures.",
+    "synonyms": [
+      "high-temperature thermometer"
+    ],
+    "example": {
+      "word": "pyrometer",
+      "text": "The pyrometer measured the heat."
+    },
+    "exampleSynonym": {
+      "word": "high-temperature thermometer",
+      "text": "The high-temperature thermometer measured the heat."
+    }
+  },
+  "punchbowl": {
+    "definition": "A large bowl for serving or mixing punch.",
+    "synonyms": [
+      "punch bowl"
+    ],
+    "example": {
+      "word": "punchbowl",
+      "text": "She filled the punchbowl."
+    },
+    "exampleSynonym": {
+      "word": "punch bowl",
+      "text": "She filled the punch bowl."
+    }
+  },
+  "pencil-holder": {
+    "definition": "A container or stand for pencils and pens.",
+    "synonyms": [
+      "pencil stand"
+    ],
+    "example": {
+      "word": "pencil holder",
+      "text": "The pencils stood in the pencil holder."
+    },
+    "exampleSynonym": {
+      "word": "pencil stand",
+      "text": "The pencils stood in the pencil stand."
+    }
+  },
+  "preface": {
+    "definition": "A short opening section of a book.",
+    "synonyms": [
+      "introduction"
+    ],
+    "example": {
+      "word": "preface",
+      "text": "She read the preface first."
+    },
+    "exampleSynonym": {
+      "word": "introduction",
+      "text": "She read the introduction first."
+    }
+  },
+  "quinquennium": {
+    "definition": "A period of five years.",
+    "synonyms": [
+      "five-year period"
+    ],
+    "example": {
+      "word": "quinquennium",
+      "text": "The report covers a quinquennium."
+    },
+    "exampleSynonym": {
+      "word": "five-year period",
+      "text": "The report covers a five-year period."
+    }
+  },
+  "puff": {
+    "definition": "A short burst of air, smoke or breath.",
+    "synonyms": [
+      "burst"
+    ],
+    "example": {
+      "word": "puff",
+      "text": "A puff of smoke rose."
+    },
+    "exampleSynonym": {
+      "word": "burst",
+      "text": "A burst of smoke rose."
+    }
+  },
+  "septennium": {
+    "definition": "A period of seven years. This word is rare.",
+    "synonyms": [
+      "seven-year period"
+    ],
+    "example": {
+      "word": "septennium",
+      "text": "The book covers a septennium."
+    },
+    "exampleSynonym": {
+      "word": "seven-year period",
+      "text": "The book covers a seven-year period."
+    }
+  },
+  "simplifier": {
+    "definition": "A person or tool that makes something simpler.",
+    "synonyms": [
+      "simplifying tool"
+    ],
+    "example": {
+      "word": "simplifier",
+      "text": "The program works as a simplifier."
+    },
+    "exampleSynonym": {
+      "word": "simplifying tool",
+      "text": "The program works as a simplifying tool."
+    }
+  },
+  "sleeptalker": {
+    "definition": "A person who talks while asleep.",
+    "synonyms": [
+      "sleep talker"
+    ],
+    "example": {
+      "word": "sleeptalker",
+      "text": "The sleeptalker woke the family."
+    },
+    "exampleSynonym": {
+      "word": "sleep talker",
+      "text": "The sleep talker woke the family."
+    }
+  },
+  "squinter": {
+    "definition": "A person who narrows their eyes to see.",
+    "synonyms": [
+      "person who squints"
+    ],
+    "example": {
+      "word": "squinter",
+      "text": "The squinter struggled to read."
+    },
+    "exampleSynonym": {
+      "word": "person who squints",
+      "text": "The person who squints struggled to read."
+    }
+  },
+  "hellenizer": {
+    "definition": "A person who promotes or adopts Greek culture.",
+    "synonyms": [
+      "Hellenist"
+    ],
+    "example": {
+      "word": "Hellenizer",
+      "text": "The Hellenizer promoted Greek customs."
+    },
+    "exampleSynonym": {
+      "word": "Hellenist",
+      "text": "The Hellenist promoted Greek customs."
+    }
+  },
+  "helleniser": {
+    "definition": "A person who adopts or promotes Greek customs.",
+    "synonyms": [
+      "Hellenizer"
+    ],
+    "example": {
+      "word": "Helleniser",
+      "text": "The Helleniser promoted Greek customs."
+    },
+    "exampleSynonym": {
+      "word": "Hellenizer",
+      "text": "The Hellenizer promoted Greek customs."
+    }
+  },
+  "hilarity": {
+    "definition": "Great amusement that causes laughter.",
+    "synonyms": [
+      "merriment"
+    ],
+    "example": {
+      "word": "hilarity",
+      "text": "The joke caused hilarity."
+    },
+    "exampleSynonym": {
+      "word": "merriment",
+      "text": "The joke caused merriment."
+    }
+  },
+  "landslide": {
+    "definition": "Rock and earth moving quickly down a slope.",
+    "synonyms": [
+      "earthslide"
+    ],
+    "example": {
+      "word": "landslide",
+      "text": "The landslide blocked the road."
+    },
+    "exampleSynonym": {
+      "word": "earthslide",
+      "text": "The earthslide blocked the road."
+    }
+  },
+  "breadwinner": {
+    "definition": "A person whose earnings support a household.",
+    "synonyms": [
+      "main earner"
+    ],
+    "example": {
+      "word": "breadwinner",
+      "text": "The breadwinner paid the rent."
+    },
+    "exampleSynonym": {
+      "word": "main earner",
+      "text": "The main earner paid the rent."
+    }
+  },
+  "seasonal-worker": {
+    "definition": "A person hired for work needed in a particular season.",
+    "synonyms": [
+      "seasonal employee"
+    ],
+    "example": {
+      "word": "seasonal worker",
+      "text": "The seasonal worker picked apples."
+    },
+    "exampleSynonym": {
+      "word": "seasonal employee",
+      "text": "The seasonal employee picked apples."
+    }
+  },
+  "thesaurus": {
+    "definition": "A book or tool that groups words with similar meanings.",
+    "synonyms": [
+      "synonym dictionary"
+    ],
+    "example": {
+      "word": "thesaurus",
+      "text": "She opened the thesaurus."
+    },
+    "exampleSynonym": {
+      "word": "synonym dictionary",
+      "text": "She opened the synonym dictionary."
+    }
+  },
+  "timbal": {
+    "definition": "A large drum played with sticks in an orchestra.",
+    "synonyms": [
+      "kettledrum"
+    ],
+    "example": {
+      "word": "timbal",
+      "text": "The musician played the timbal."
+    },
+    "exampleSynonym": {
+      "word": "kettledrum",
+      "text": "The musician played the kettledrum."
+    }
+  }
+}

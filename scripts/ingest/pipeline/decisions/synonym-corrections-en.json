@@ -54252,9 +54252,7 @@
   },
   {
     "entry": "colour",
-    "remove": [
-      "color"
-    ],
+    "remove": [],
     "set": {
       "exampleSynonym": {
         "word": "hue",
