@@ -1,0 +1,1402 @@
+{
+  "dieciseisavo": {
+    "definition": "En imprenta, se dice de un libro con dieciséis hojas por pliego.",
+    "synonyms": [
+      "dieciséis hojas"
+    ],
+    "example": {
+      "word": "dieciseisavo",
+      "text": "El libro es dieciseisavo."
+    },
+    "exampleSynonym": {
+      "word": "dieciséis hojas",
+      "text": "El libro tiene dieciséis hojas por pliego."
+    }
+  },
+  "diegesis": {
+    "definition": "Mundo donde ocurren los hechos de una obra literaria o una película.",
+    "synonyms": [
+      "mundo narrado"
+    ],
+    "example": {
+      "word": "diégesis",
+      "text": "Estudió la diégesis de la película."
+    },
+    "exampleSynonym": {
+      "word": "mundo narrado",
+      "text": "Estudió el mundo narrado en la película."
+    }
+  },
+  "diezmar": {
+    "definition": "Tomar una parte de cada diez.",
+    "synonyms": [
+      "tomar una décima parte"
+    ],
+    "example": {
+      "word": "diezmar",
+      "text": "El tributo podía diezmar la cosecha."
+    },
+    "exampleSynonym": {
+      "word": "tomar una décima parte",
+      "text": "El tributo podía tomar una décima parte de la cosecha."
+    }
+  },
+  "diezmo": {
+    "definition": "Tributo antiguo del diez por ciento sobre ciertos productos.",
+    "synonyms": [
+      "tributo"
+    ],
+    "example": {
+      "word": "diezmo",
+      "text": "Pagaban el diezmo del grano."
+    },
+    "exampleSynonym": {
+      "word": "tributo",
+      "text": "Pagaban el tributo del grano."
+    }
+  },
+  "difamar": {
+    "definition": "Decir o publicar algo que daña la buena fama de alguien.",
+    "synonyms": [
+      "desacreditar"
+    ],
+    "example": {
+      "word": "difamar",
+      "text": "No quiso difamar al vecino."
+    },
+    "exampleSynonym": {
+      "word": "desacreditar",
+      "text": "No quiso desacreditar al vecino."
+    }
+  },
+  "diferendo": {
+    "definition": "Desacuerdo entre instituciones o países.",
+    "synonyms": [
+      "desacuerdo"
+    ],
+    "example": {
+      "word": "diferendo",
+      "text": "Los países resolvieron el diferendo."
+    },
+    "exampleSynonym": {
+      "word": "desacuerdo",
+      "text": "Los países resolvieron el desacuerdo."
+    }
+  },
+  "diferir": {
+    "definition": "Dejar algo para más adelante.",
+    "synonyms": [
+      "aplazar"
+    ],
+    "example": {
+      "word": "diferir",
+      "text": "Decidieron diferir la reunión."
+    },
+    "exampleSynonym": {
+      "word": "aplazar",
+      "text": "Decidieron aplazar la reunión."
+    }
+  },
+  "dificultar": {
+    "definition": "Hacer que algo sea más difícil.",
+    "synonyms": [
+      "complicar"
+    ],
+    "example": {
+      "word": "dificultar",
+      "text": "La lluvia puede dificultar el viaje."
+    },
+    "exampleSynonym": {
+      "word": "complicar",
+      "text": "La lluvia puede complicar el viaje."
+    }
+  },
+  "difuminar": {
+    "definition": "Suavizar líneas o colores al extenderlos en un dibujo.",
+    "synonyms": [
+      "suavizar"
+    ],
+    "example": {
+      "word": "difuminar",
+      "text": "Quiso difuminar las líneas."
+    },
+    "exampleSynonym": {
+      "word": "suavizar",
+      "text": "Quiso suavizar las líneas."
+    }
+  },
+  "digito": {
+    "definition": "Cada cifra que forma un número escrito.",
+    "synonyms": [
+      "cifra"
+    ],
+    "example": {
+      "word": "dígito",
+      "text": "El 3 es un dígito de 37."
+    },
+    "exampleSynonym": {
+      "word": "cifra",
+      "text": "El 3 es una cifra de 37."
+    }
+  },
+  "dignarse": {
+    "definition": "Aceptar hacer algo, como si fuera un favor.",
+    "synonyms": [
+      "bondad"
+    ],
+    "example": {
+      "word": "dignó",
+      "text": "Se dignó responder."
+    },
+    "exampleSynonym": {
+      "word": "bondad",
+      "text": "Tuvo la bondad de responder."
+    }
+  },
+  "dignificar": {
+    "definition": "Tratar a alguien con respeto o reconocer su valor.",
+    "synonyms": [
+      "honrar"
+    ],
+    "example": {
+      "word": "dignificar",
+      "text": "Quiso dignificar su trabajo."
+    },
+    "exampleSynonym": {
+      "word": "honrar",
+      "text": "Quiso honrar su trabajo."
+    }
+  },
+  "digrafo": {
+    "definition": "Dos letras que representan un solo sonido.",
+    "synonyms": [
+      "dos letras"
+    ],
+    "example": {
+      "word": "dígrafo",
+      "text": "La ch es un dígrafo."
+    },
+    "exampleSynonym": {
+      "word": "dos letras",
+      "text": "La ch son dos letras para un sonido."
+    }
+  },
+  "dilapidar": {
+    "definition": "Gastar bienes propios o ajenos sin cuidado y en exceso.",
+    "synonyms": [
+      "malgastar"
+    ],
+    "example": {
+      "word": "dilapidar",
+      "text": "No quiso dilapidar su fortuna."
+    },
+    "exampleSynonym": {
+      "word": "malgastar",
+      "text": "No quiso malgastar su fortuna."
+    }
+  },
+  "dilatar": {
+    "definition": "Extender algo o hacer que dure más tiempo.",
+    "synonyms": [
+      "alargar"
+    ],
+    "example": {
+      "word": "dilatar",
+      "text": "Quiso dilatar la espera."
+    },
+    "exampleSynonym": {
+      "word": "alargar",
+      "text": "Quiso alargar la espera."
+    }
+  },
+  "dilecto": {
+    "definition": "Muy querido o apreciado.",
+    "synonyms": [
+      "querido"
+    ],
+    "example": {
+      "word": "dilecto",
+      "text": "Era su amigo dilecto."
+    },
+    "exampleSynonym": {
+      "word": "querido",
+      "text": "Era su amigo querido."
+    }
+  },
+  "dilogia": {
+    "definition": "Uso de una palabra con dos sentidos a la vez. Ambos aparecen en la misma frase.",
+    "synonyms": [
+      "doble sentido"
+    ],
+    "example": {
+      "word": "dilogía",
+      "text": "El verso contiene una dilogía."
+    },
+    "exampleSynonym": {
+      "word": "doble sentido",
+      "text": "El verso contiene un doble sentido."
+    }
+  },
+  "dilucidar": {
+    "definition": "Aclarar un asunto confuso.",
+    "synonyms": [
+      "aclarar"
+    ],
+    "example": {
+      "word": "dilucidar",
+      "text": "Intentaron dilucidar el asunto."
+    },
+    "exampleSynonym": {
+      "word": "aclarar",
+      "text": "Intentaron aclarar el asunto."
+    }
+  },
+  "diluyente": {
+    "definition": "Sustancia que hace otra menos concentrada o más líquida.",
+    "synonyms": [
+      "sustancia para diluir"
+    ],
+    "example": {
+      "word": "diluyente",
+      "text": "Añadió un diluyente."
+    },
+    "exampleSynonym": {
+      "word": "sustancia para diluir",
+      "text": "Añadió una sustancia para diluir la mezcla."
+    }
+  },
+  "dimidiar": {
+    "definition": "Dividir algo en dos partes iguales.",
+    "synonyms": [
+      "partir la pieza"
+    ],
+    "example": {
+      "word": "dimidiar",
+      "text": "Quiso dimidiar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "partir la pieza",
+      "text": "Quiso partir la pieza por la mitad."
+    }
+  },
+  "dinamismo": {
+    "definition": "Energía para actuar o moverse.",
+    "synonyms": [
+      "vitalidad"
+    ],
+    "example": {
+      "word": "dinamismo",
+      "text": "Mostró mucho dinamismo."
+    },
+    "exampleSynonym": {
+      "word": "vitalidad",
+      "text": "Mostró mucha vitalidad."
+    }
+  },
+  "dinamizar": {
+    "definition": "Dar más actividad o impulso a algo.",
+    "synonyms": [
+      "impulsar"
+    ],
+    "example": {
+      "word": "dinamizar",
+      "text": "Quieren dinamizar el barrio."
+    },
+    "exampleSynonym": {
+      "word": "impulsar",
+      "text": "Quieren impulsar el barrio."
+    }
+  },
+  "dinamo": {
+    "definition": "Máquina que convierte el movimiento en electricidad.",
+    "synonyms": [
+      "generador eléctrico"
+    ],
+    "example": {
+      "word": "dinamo",
+      "text": "La bicicleta tiene una dinamo."
+    },
+    "exampleSynonym": {
+      "word": "generador eléctrico",
+      "text": "La bicicleta tiene un generador eléctrico."
+    }
+  },
+  "dinar": {
+    "definition": "Moneda de varios países árabes.",
+    "synonyms": [
+      "moneda"
+    ],
+    "example": {
+      "word": "dinar",
+      "text": "Pagó un dinar."
+    },
+    "exampleSynonym": {
+      "word": "moneda",
+      "text": "Pagó una unidad de esa moneda."
+    }
+  },
+  "dinastico": {
+    "definition": "Relacionado con una familia que gobierna durante generaciones.",
+    "synonyms": [
+      "de una dinastía"
+    ],
+    "example": {
+      "word": "dinástico",
+      "text": "Fue un acuerdo dinástico."
+    },
+    "exampleSynonym": {
+      "word": "de una dinastía",
+      "text": "Fue un acuerdo de una dinastía."
+    }
+  },
+  "diodo": {
+    "definition": "Pieza electrónica que deja pasar corriente en una dirección.",
+    "synonyms": [
+      "componente electrónico"
+    ],
+    "example": {
+      "word": "diodo",
+      "text": "Revisó el diodo."
+    },
+    "exampleSynonym": {
+      "word": "componente electrónico",
+      "text": "Revisó el componente electrónico."
+    }
+  },
+  "dioptria": {
+    "definition": "Unidad que mide la potencia de una lente para enfocar la luz.",
+    "synonyms": [
+      "unidad de potencia óptica"
+    ],
+    "example": {
+      "word": "dioptría",
+      "text": "La receta indica una dioptría."
+    },
+    "exampleSynonym": {
+      "word": "unidad de potencia óptica",
+      "text": "La receta indica una unidad de potencia óptica."
+    }
+  },
+  "diorama": {
+    "definition": "Escena en miniatura con figuras y un fondo.",
+    "synonyms": [
+      "escena en miniatura"
+    ],
+    "example": {
+      "word": "diorama",
+      "text": "El museo muestra un diorama."
+    },
+    "exampleSynonym": {
+      "word": "escena en miniatura",
+      "text": "El museo muestra una escena en miniatura."
+    }
+  },
+  "dipsomania": {
+    "definition": "Deseo difícil de controlar de beber alcohol en exceso.",
+    "synonyms": [
+      "deseo compulsivo de beber"
+    ],
+    "example": {
+      "word": "dipsomanía",
+      "text": "El libro trata la dipsomanía."
+    },
+    "exampleSynonym": {
+      "word": "deseo compulsivo de beber",
+      "text": "El libro trata el deseo compulsivo de beber."
+    }
+  },
+  "diptico": {
+    "definition": "Obra artística formada por dos paneles unidos.",
+    "synonyms": [
+      "obra de dos paneles"
+    ],
+    "example": {
+      "word": "díptico",
+      "text": "Visitó la sala del díptico."
+    },
+    "exampleSynonym": {
+      "word": "obra de dos paneles",
+      "text": "Visitó la sala de la obra de dos paneles."
+    }
+  },
+  "diptongo": {
+    "definition": "Dos vocales que se pronuncian en una sola sílaba.",
+    "synonyms": [
+      "dos vocales en una sílaba"
+    ],
+    "example": {
+      "word": "diptongo",
+      "text": "Encontró un diptongo en aire."
+    },
+    "exampleSynonym": {
+      "word": "dos vocales en una sílaba",
+      "text": "Encontró dos vocales en una sílaba en aire."
+    }
+  },
+  "diputar": {
+    "definition": "Elegir a alguien para un cargo o una función.",
+    "synonyms": [
+      "designar"
+    ],
+    "example": {
+      "word": "diputar",
+      "text": "Quisieron diputar a un representante."
+    },
+    "exampleSynonym": {
+      "word": "designar",
+      "text": "Quisieron designar a un representante."
+    }
+  },
+  "directriz": {
+    "definition": "Regla que orienta una acción o un proyecto.",
+    "synonyms": [
+      "guía"
+    ],
+    "example": {
+      "word": "directriz",
+      "text": "Siguió la directriz del proyecto."
+    },
+    "exampleSynonym": {
+      "word": "guía",
+      "text": "Siguió la guía del proyecto."
+    }
+  },
+  "dirimir": {
+    "definition": "Resolver una disputa o un desacuerdo.",
+    "synonyms": [
+      "resolver"
+    ],
+    "example": {
+      "word": "dirimir",
+      "text": "Quiso dirimir la disputa."
+    },
+    "exampleSynonym": {
+      "word": "resolver",
+      "text": "Quiso resolver la disputa."
+    }
+  },
+  "disciplinar": {
+    "definition": "Enseñar a alguien una profesión o actividad.",
+    "synonyms": [
+      "instruir"
+    ],
+    "example": {
+      "word": "disciplinar",
+      "text": "Quiso disciplinar al aprendiz en su oficio."
+    },
+    "exampleSynonym": {
+      "word": "instruir",
+      "text": "Quiso instruir al aprendiz en su oficio."
+    }
+  },
+  "discipulado": {
+    "definition": "Relación de quien aprende de un maestro y sigue sus enseñanzas.",
+    "synonyms": [
+      "aprendizaje"
+    ],
+    "example": {
+      "word": "discipulado",
+      "text": "El libro habla del discipulado."
+    },
+    "exampleSynonym": {
+      "word": "aprendizaje",
+      "text": "El libro habla del aprendizaje."
+    }
+  },
+  "discolo": {
+    "definition": "Que suele desobedecer las reglas.",
+    "synonyms": [
+      "rebelde"
+    ],
+    "example": {
+      "word": "díscolo",
+      "text": "Era un alumno díscolo."
+    },
+    "exampleSynonym": {
+      "word": "rebelde",
+      "text": "Era un alumno rebelde."
+    }
+  },
+  "discrecionalidad": {
+    "definition": "Libertad para decidir dentro de ciertos límites.",
+    "synonyms": [
+      "libertad de decisión"
+    ],
+    "example": {
+      "word": "discrecionalidad",
+      "text": "Tenía discrecionalidad para elegir."
+    },
+    "exampleSynonym": {
+      "word": "libertad de decisión",
+      "text": "Tenía libertad de decisión para elegir."
+    }
+  },
+  "discurrir": {
+    "definition": "Avanzar o pasar, como el agua o el tiempo. También, desarrollarse una actividad.",
+    "synonyms": [
+      "transcurrir"
+    ],
+    "example": {
+      "word": "discurrir",
+      "text": "El tiempo parecía discurrir despacio."
+    },
+    "exampleSynonym": {
+      "word": "transcurrir",
+      "text": "El tiempo parecía transcurrir despacio."
+    }
+  },
+  "discursivo": {
+    "definition": "Relacionado con un discurso o con una serie de razonamientos.",
+    "synonyms": [
+      "del discurso"
+    ],
+    "example": {
+      "word": "discursivo",
+      "text": "Analizó el estilo discursivo."
+    },
+    "exampleSynonym": {
+      "word": "del discurso",
+      "text": "Analizó el estilo del discurso."
+    }
+  },
+  "discutidor": {
+    "definition": "Que discute con frecuencia.",
+    "synonyms": [
+      "discutía"
+    ],
+    "example": {
+      "word": "discutidor",
+      "text": "Era un discutidor habitual."
+    },
+    "exampleSynonym": {
+      "word": "discutía",
+      "text": "Era alguien que discutía con frecuencia."
+    }
+  },
+  "disecar": {
+    "definition": "Preparar un animal muerto para conservar su aspecto.",
+    "synonyms": [
+      "conservar"
+    ],
+    "example": {
+      "word": "disecar",
+      "text": "El museo decidió disecar el ave."
+    },
+    "exampleSynonym": {
+      "word": "conservar",
+      "text": "El museo decidió conservar el ave."
+    }
+  },
+  "diseminar": {
+    "definition": "Esparcir o difundir algo por muchos lugares.",
+    "synonyms": [
+      "difundir"
+    ],
+    "example": {
+      "word": "diseminar",
+      "text": "Quiso diseminar la noticia."
+    },
+    "exampleSynonym": {
+      "word": "difundir",
+      "text": "Quiso difundir la noticia."
+    }
+  },
+  "disfavor": {
+    "definition": "Falta de apoyo o trato poco favorable.",
+    "synonyms": [
+      "desfavor"
+    ],
+    "example": {
+      "word": "disfavor",
+      "text": "Actuó en disfavor del grupo."
+    },
+    "exampleSynonym": {
+      "word": "desfavor",
+      "text": "Actuó en desfavor del grupo."
+    }
+  },
+  "disgregar": {
+    "definition": "Separar las partes de un conjunto.",
+    "synonyms": [
+      "separar"
+    ],
+    "example": {
+      "word": "disgregar",
+      "text": "La fuerza pudo disgregar el grupo."
+    },
+    "exampleSynonym": {
+      "word": "separar",
+      "text": "La fuerza pudo separar el grupo."
+    }
+  },
+  "disgustar": {
+    "definition": "Causar enfado, tristeza o preocupación.",
+    "synonyms": [
+      "entristecer"
+    ],
+    "example": {
+      "word": "disgustar",
+      "text": "La noticia pudo disgustarla."
+    },
+    "exampleSynonym": {
+      "word": "entristecer",
+      "text": "La noticia pudo entristecerla."
+    }
+  },
+  "disgustoso": {
+    "definition": "Que causa desagrado o repugnancia.",
+    "synonyms": [
+      "desagradable"
+    ],
+    "example": {
+      "word": "disgustoso",
+      "text": "Fue un sabor disgustoso."
+    },
+    "exampleSynonym": {
+      "word": "desagradable",
+      "text": "Fue un sabor desagradable."
+    }
+  },
+  "disidir": {
+    "definition": "Apartarse de una opinión u organización por desacuerdo.",
+    "synonyms": [
+      "separarse"
+    ],
+    "example": {
+      "word": "disidir",
+      "text": "Decidió disidir del grupo."
+    },
+    "exampleSynonym": {
+      "word": "separarse",
+      "text": "Decidió separarse del grupo."
+    }
+  },
+  "disimilitud": {
+    "definition": "Diferencia entre cosas que no se parecen.",
+    "synonyms": [
+      "diferencia"
+    ],
+    "example": {
+      "word": "disimilitud",
+      "text": "Notó la disimilitud de los textos."
+    },
+    "exampleSynonym": {
+      "word": "diferencia",
+      "text": "Notó la diferencia entre los textos."
+    }
+  },
+  "disimulo": {
+    "definition": "Forma de ocultar con cuidado lo que se piensa o siente.",
+    "synonyms": [
+      "ocultación"
+    ],
+    "example": {
+      "word": "disimulo",
+      "text": "Actuó con disimulo."
+    },
+    "exampleSynonym": {
+      "word": "ocultación",
+      "text": "Hubo cierta ocultación de sus sentimientos."
+    }
+  },
+  "dislexico": {
+    "definition": "Que tiene dislexia o está relacionado con ella.",
+    "synonyms": [
+      "con dislexia"
+    ],
+    "example": {
+      "word": "disléxico",
+      "text": "Es un alumno disléxico."
+    },
+    "exampleSynonym": {
+      "word": "con dislexia",
+      "text": "Es un alumno con dislexia."
+    }
+  },
+  "dislocar": {
+    "definition": "Sacar algo de su lugar. Se usa mucho al hablar de una articulación.",
+    "synonyms": [
+      "desencajar"
+    ],
+    "example": {
+      "word": "dislocar",
+      "text": "Se pudo dislocar el hombro."
+    },
+    "exampleSynonym": {
+      "word": "desencajar",
+      "text": "Se pudo desencajar el hombro."
+    }
+  },
+  "disonante": {
+    "definition": "Que produce sonidos que no armonizan entre sí.",
+    "synonyms": [
+      "desentonado"
+    ],
+    "example": {
+      "word": "disonante",
+      "text": "Sonó un acorde disonante."
+    },
+    "exampleSynonym": {
+      "word": "desentonado",
+      "text": "Sonó un acorde desentonado."
+    }
+  },
+  "dispar": {
+    "definition": "Distinto o desigual respecto de otra cosa.",
+    "synonyms": [
+      "diferente"
+    ],
+    "example": {
+      "word": "dispar",
+      "text": "Tenían opiniones dispares."
+    },
+    "exampleSynonym": {
+      "word": "diferente",
+      "text": "Tenían opiniones diferentes."
+    }
+  },
+  "disparatar": {
+    "definition": "Decir o hacer cosas sin sentido.",
+    "synonyms": [
+      "desvariar"
+    ],
+    "example": {
+      "word": "disparatar",
+      "text": "Empezó a disparatar."
+    },
+    "exampleSynonym": {
+      "word": "desvariar",
+      "text": "Empezó a desvariar."
+    }
+  },
+  "disparejo": {
+    "definition": "Desigual o diferente. Se usa poco.",
+    "synonyms": [
+      "desigual"
+    ],
+    "example": {
+      "word": "disparejo",
+      "text": "Era un trabajo disparejo."
+    },
+    "exampleSynonym": {
+      "word": "desigual",
+      "text": "Era un trabajo desigual."
+    }
+  },
+  "dispendio": {
+    "definition": "Gasto excesivo o innecesario.",
+    "synonyms": [
+      "derroche"
+    ],
+    "example": {
+      "word": "dispendio",
+      "text": "Criticó el dispendio."
+    },
+    "exampleSynonym": {
+      "word": "derroche",
+      "text": "Criticó el derroche."
+    }
+  },
+  "dispendioso": {
+    "definition": "Que supone un gasto excesivo.",
+    "synonyms": [
+      "costoso"
+    ],
+    "example": {
+      "word": "dispendioso",
+      "text": "Fue un viaje dispendioso."
+    },
+    "exampleSynonym": {
+      "word": "costoso",
+      "text": "Fue un viaje costoso."
+    }
+  },
+  "dispensar": {
+    "definition": "Dar o conceder algo.",
+    "synonyms": [
+      "conceder"
+    ],
+    "example": {
+      "word": "dispensar",
+      "text": "Quiso dispensar su ayuda."
+    },
+    "exampleSynonym": {
+      "word": "conceder",
+      "text": "Quiso conceder su ayuda."
+    }
+  },
+  "dispepsia": {
+    "definition": "Molestias en la parte alta del abdomen relacionadas con la digestión.",
+    "synonyms": [
+      "indigestión"
+    ],
+    "example": {
+      "word": "dispepsia",
+      "text": "Consultó por la dispepsia."
+    },
+    "exampleSynonym": {
+      "word": "indigestión",
+      "text": "Consultó por la indigestión."
+    }
+  },
+  "displasia": {
+    "definition": "Desarrollo anormal de células, tejidos u órganos.",
+    "synonyms": [
+      "desarrollo anormal"
+    ],
+    "example": {
+      "word": "displasia",
+      "text": "El informe menciona una displasia."
+    },
+    "exampleSynonym": {
+      "word": "desarrollo anormal",
+      "text": "El informe menciona un desarrollo anormal."
+    }
+  },
+  "disputar": {
+    "definition": "Discutir o competir con alguien por algo.",
+    "synonyms": [
+      "discutir"
+    ],
+    "example": {
+      "word": "disputar",
+      "text": "No quiso disputar el asunto."
+    },
+    "exampleSynonym": {
+      "word": "discutir",
+      "text": "No quiso discutir el asunto."
+    }
+  },
+  "distanciar": {
+    "definition": "Separar o alejar algo o a alguien.",
+    "synonyms": [
+      "alejar"
+    ],
+    "example": {
+      "word": "distanciar",
+      "text": "Quiso distanciar las mesas."
+    },
+    "exampleSynonym": {
+      "word": "alejar",
+      "text": "Quiso alejar las mesas."
+    }
+  },
+  "distar": {
+    "definition": "Estar separado por una distancia o un tiempo.",
+    "synonyms": [
+      "estar separada"
+    ],
+    "example": {
+      "word": "distar",
+      "text": "La casa puede distar un kilómetro."
+    },
+    "exampleSynonym": {
+      "word": "estar separada",
+      "text": "La casa puede estar separada por un kilómetro."
+    }
+  },
+  "distico": {
+    "definition": "Estrofa de dos versos, especialmente en la poesía clásica.",
+    "synonyms": [
+      "estrofa de dos versos"
+    ],
+    "example": {
+      "word": "dístico",
+      "text": "Leyó un dístico."
+    },
+    "exampleSynonym": {
+      "word": "estrofa de dos versos",
+      "text": "Leyó una estrofa de dos versos."
+    }
+  },
+  "distorsionar": {
+    "definition": "Cambiar la forma, el sentido o la apariencia de algo.",
+    "synonyms": [
+      "deformar"
+    ],
+    "example": {
+      "word": "distorsionar",
+      "text": "El ruido pudo distorsionar la voz."
+    },
+    "exampleSynonym": {
+      "word": "deformar",
+      "text": "El ruido pudo deformar la voz."
+    }
+  },
+  "disyuntivo": {
+    "definition": "Que presenta opciones entre las que se elige.",
+    "synonyms": [
+      "alternativo"
+    ],
+    "example": {
+      "word": "disyuntivo",
+      "text": "Era un planteamiento disyuntivo."
+    },
+    "exampleSynonym": {
+      "word": "alternativo",
+      "text": "Era un planteamiento alternativo."
+    }
+  },
+  "disyuntor": {
+    "definition": "Interruptor que corta la corriente ante ciertos fallos eléctricos.",
+    "synonyms": [
+      "interruptor automático"
+    ],
+    "example": {
+      "word": "disyuntor",
+      "text": "Saltó el disyuntor."
+    },
+    "exampleSynonym": {
+      "word": "interruptor automático",
+      "text": "Saltó el interruptor automático."
+    }
+  },
+  "ditirambico": {
+    "definition": "Relacionado con el ditirambo, un antiguo canto griego.",
+    "synonyms": [
+      "del ditirambo"
+    ],
+    "example": {
+      "word": "ditirámbico",
+      "text": "Leyó un poema ditirámbico."
+    },
+    "exampleSynonym": {
+      "word": "del ditirambo",
+      "text": "Leyó un poema del ditirambo."
+    }
+  },
+  "ditirambo": {
+    "definition": "Canto de la antigua Grecia dedicado al dios Dioniso.",
+    "synonyms": [
+      "canto griego"
+    ],
+    "example": {
+      "word": "ditirambo",
+      "text": "Estudió un ditirambo."
+    },
+    "exampleSynonym": {
+      "word": "canto griego",
+      "text": "Estudió un canto griego."
+    }
+  },
+  "diuturno": {
+    "definition": "Que dura mucho tiempo.",
+    "synonyms": [
+      "prolongado"
+    ],
+    "example": {
+      "word": "diuturno",
+      "text": "Sufrió un dolor diuturno."
+    },
+    "exampleSynonym": {
+      "word": "prolongado",
+      "text": "Sufrió un dolor prolongado."
+    }
+  },
+  "divagar": {
+    "definition": "Apartarse del tema al hablar o escribir.",
+    "synonyms": [
+      "desviarse"
+    ],
+    "example": {
+      "word": "divagar",
+      "text": "Empezó a divagar."
+    },
+    "exampleSynonym": {
+      "word": "desviarse",
+      "text": "Empezó a desviarse del tema."
+    }
+  },
+  "diversificar": {
+    "definition": "Aumentar la variedad de algo.",
+    "synonyms": [
+      "variar"
+    ],
+    "example": {
+      "word": "diversificar",
+      "text": "Quieren diversificar la oferta."
+    },
+    "exampleSynonym": {
+      "word": "variar",
+      "text": "Quieren variar la oferta."
+    }
+  },
+  "diverso": {
+    "definition": "Distinto de otra persona o cosa.",
+    "synonyms": [
+      "diferente"
+    ],
+    "example": {
+      "word": "diversas",
+      "text": "Tenían ideas diversas."
+    },
+    "exampleSynonym": {
+      "word": "diferente",
+      "text": "Tenían ideas diferentes."
+    }
+  },
+  "divertimento": {
+    "definition": "Composición musical ligera, a menudo con varias partes.",
+    "synonyms": [
+      "composición musical"
+    ],
+    "example": {
+      "word": "divertimento",
+      "text": "Escuchó un divertimento."
+    },
+    "exampleSynonym": {
+      "word": "composición musical",
+      "text": "Escuchó una composición musical."
+    }
+  },
+  "divinizar": {
+    "definition": "Tratar a alguien o algo como si fuera un dios.",
+    "synonyms": [
+      "endiosar"
+    ],
+    "example": {
+      "word": "divinizar",
+      "text": "No quiso divinizar al artista."
+    },
+    "exampleSynonym": {
+      "word": "endiosar",
+      "text": "No quiso endiosar al artista."
+    }
+  },
+  "divisar": {
+    "definition": "Ver algo desde lejos, a veces con dificultad.",
+    "synonyms": [
+      "distinguir"
+    ],
+    "example": {
+      "word": "divisar",
+      "text": "Pudo divisar la costa."
+    },
+    "exampleSynonym": {
+      "word": "distinguir",
+      "text": "Pudo distinguir la costa."
+    }
+  },
+  "divismo": {
+    "definition": "Actitud de quien exige un trato especial como una estrella.",
+    "synonyms": [
+      "actitud de estrella"
+    ],
+    "example": {
+      "word": "divismo",
+      "text": "Criticó su divismo."
+    },
+    "exampleSynonym": {
+      "word": "actitud de estrella",
+      "text": "Criticó su actitud de estrella."
+    }
+  },
+  "divo": {
+    "definition": "Artista famoso y admirado, sobre todo cantante o actor.",
+    "synonyms": [
+      "estrella"
+    ],
+    "example": {
+      "word": "divo",
+      "text": "Era un divo de la ópera."
+    },
+    "exampleSynonym": {
+      "word": "estrella",
+      "text": "Era una estrella de la ópera."
+    }
+  },
+  "doberman": {
+    "definition": "Perro de raza alemana, fuerte y de pelo corto.",
+    "synonyms": [
+      "perro de raza dóberman"
+    ],
+    "example": {
+      "word": "dóberman",
+      "text": "Vio un dóberman."
+    },
+    "exampleSynonym": {
+      "word": "perro de raza dóberman",
+      "text": "Vio un perro de raza dóberman."
+    }
+  },
+  "dobladillar": {
+    "definition": "Coser hacia dentro el borde de una tela.",
+    "synonyms": [
+      "hacer un dobladillo"
+    ],
+    "example": {
+      "word": "dobladillar",
+      "text": "Quiso dobladillar la falda."
+    },
+    "exampleSynonym": {
+      "word": "hacer un dobladillo",
+      "text": "Quiso hacer un dobladillo a la falda."
+    }
+  },
+  "doblez": {
+    "definition": "Pliegue que queda al doblar un material.",
+    "synonyms": [
+      "pliegue"
+    ],
+    "example": {
+      "word": "doblez",
+      "text": "Marcó el doblez del papel."
+    },
+    "exampleSynonym": {
+      "word": "pliegue",
+      "text": "Marcó el pliegue del papel."
+    }
+  },
+  "doblon": {
+    "definition": "Antigua moneda española de oro.",
+    "synonyms": [
+      "moneda de oro"
+    ],
+    "example": {
+      "word": "doblón",
+      "text": "Encontró un doblón."
+    },
+    "exampleSynonym": {
+      "word": "moneda de oro",
+      "text": "Encontró una moneda de oro."
+    }
+  },
+  "doceavo": {
+    "definition": "Una de las doce partes iguales de algo.",
+    "synonyms": [
+      "doceava parte"
+    ],
+    "example": {
+      "word": "doceavo",
+      "text": "Tomó un doceavo del total."
+    },
+    "exampleSynonym": {
+      "word": "doceava parte",
+      "text": "Tomó una doceava parte del total."
+    }
+  },
+  "doceno": {
+    "definition": "Que ocupa el lugar número doce.",
+    "synonyms": [
+      "duodécimo"
+    ],
+    "example": {
+      "word": "doceno",
+      "text": "Llegó en el puesto doceno."
+    },
+    "exampleSynonym": {
+      "word": "duodécimo",
+      "text": "Llegó en el puesto duodécimo."
+    }
+  },
+  "docilidad": {
+    "definition": "Facilidad para obedecer o seguir indicaciones.",
+    "synonyms": [
+      "obediencia"
+    ],
+    "example": {
+      "word": "docilidad",
+      "text": "Mostró docilidad."
+    },
+    "exampleSynonym": {
+      "word": "obediencia",
+      "text": "Mostró obediencia."
+    }
+  },
+  "docto": {
+    "definition": "Que tiene muchos conocimientos por haber estudiado.",
+    "synonyms": [
+      "sabio"
+    ],
+    "example": {
+      "word": "docto",
+      "text": "Era un hombre docto."
+    },
+    "exampleSynonym": {
+      "word": "sabio",
+      "text": "Era un hombre sabio."
+    }
+  },
+  "doctoral": {
+    "definition": "Relacionado con un doctorado o con quien tiene ese grado.",
+    "synonyms": [
+      "del doctorado"
+    ],
+    "example": {
+      "word": "doctoral",
+      "text": "Presentó una tesis doctoral."
+    },
+    "exampleSynonym": {
+      "word": "del doctorado",
+      "text": "Presentó una tesis del doctorado."
+    }
+  },
+  "doctorar": {
+    "definition": "Conceder el grado académico de doctor. Doctorarse es obtenerlo.",
+    "synonyms": [
+      "dar el doctorado"
+    ],
+    "example": {
+      "word": "doctorar",
+      "text": "La universidad decidió doctorarlo."
+    },
+    "exampleSynonym": {
+      "word": "dar el doctorado",
+      "text": "La universidad decidió dar el doctorado al estudiante."
+    }
+  },
+  "doctrinal": {
+    "definition": "Relacionado con una doctrina.",
+    "synonyms": [
+      "de una doctrina"
+    ],
+    "example": {
+      "word": "doctrinal",
+      "text": "Leyó un texto doctrinal."
+    },
+    "exampleSynonym": {
+      "word": "de una doctrina",
+      "text": "Leyó un texto de una doctrina."
+    }
+  },
+  "dodecaedro": {
+    "definition": "Cuerpo geométrico con doce caras.",
+    "synonyms": [
+      "poliedro de doce caras"
+    ],
+    "example": {
+      "word": "dodecaedro",
+      "text": "Dibujó un dodecaedro."
+    },
+    "exampleSynonym": {
+      "word": "poliedro de doce caras",
+      "text": "Dibujó un poliedro de doce caras."
+    }
+  },
+  "dodecagono": {
+    "definition": "Figura plana con doce lados y doce ángulos.",
+    "synonyms": [
+      "polígono de doce lados"
+    ],
+    "example": {
+      "word": "dodecágono",
+      "text": "Dibujó un dodecágono."
+    },
+    "exampleSynonym": {
+      "word": "polígono de doce lados",
+      "text": "Dibujó un polígono de doce lados."
+    }
+  },
+  "dogmatismo": {
+    "definition": "Actitud de quien considera indiscutibles sus propias ideas.",
+    "synonyms": [
+      "rigidez de ideas"
+    ],
+    "example": {
+      "word": "dogmatismo",
+      "text": "Criticó su dogmatismo."
+    },
+    "exampleSynonym": {
+      "word": "rigidez de ideas",
+      "text": "Criticó su rigidez de ideas."
+    }
+  },
+  "dogo": {
+    "definition": "Perro grande y fuerte, de cabeza ancha.",
+    "synonyms": [
+      "perro grande"
+    ],
+    "example": {
+      "word": "dogo",
+      "text": "Vio un dogo."
+    },
+    "exampleSynonym": {
+      "word": "perro grande",
+      "text": "Vio un perro grande."
+    }
+  },
+  "dolarizarse": {
+    "definition": "Adoptar el dólar u otra moneda extranjera. Puede ser para uso habitual u oficial.",
+    "synonyms": [
+      "adoptar el dólar"
+    ],
+    "example": {
+      "word": "dolarizarse",
+      "text": "La economía decidió dolarizarse."
+    },
+    "exampleSynonym": {
+      "word": "adoptar el dólar",
+      "text": "La economía decidió adoptar el dólar."
+    }
+  },
+  "doliente": {
+    "definition": "Que siente dolor o está enfermo. También, persona enferma.",
+    "synonyms": [
+      "enfermo"
+    ],
+    "example": {
+      "word": "doliente",
+      "text": "Atendió al doliente."
+    },
+    "exampleSynonym": {
+      "word": "enfermo",
+      "text": "Atendió al enfermo."
+    }
+  },
+  "dolina": {
+    "definition": "Hundimiento profundo del terreno, frecuente en zonas de roca caliza.",
+    "synonyms": [
+      "hundimiento"
+    ],
+    "example": {
+      "word": "dolina",
+      "text": "Encontraron una dolina."
+    },
+    "exampleSynonym": {
+      "word": "hundimiento",
+      "text": "Encontraron un hundimiento."
+    }
+  },
+  "dolmen": {
+    "definition": "Monumento antiguo de grandes piedras verticales y una piedra que las cubre.",
+    "synonyms": [
+      "monumento de piedra"
+    ],
+    "example": {
+      "word": "dolmen",
+      "text": "Visitó un dolmen."
+    },
+    "exampleSynonym": {
+      "word": "monumento de piedra",
+      "text": "Visitó un monumento de piedra."
+    }
+  },
+  "dolomia": {
+    "definition": "Roca formada sobre todo por el mineral dolomita.",
+    "synonyms": [
+      "roca de dolomita"
+    ],
+    "example": {
+      "word": "dolomía",
+      "text": "Analizó la dolomía."
+    },
+    "exampleSynonym": {
+      "word": "roca de dolomita",
+      "text": "Analizó la roca de dolomita."
+    }
+  },
+  "doloso": {
+    "definition": "Que implica engaño o intención de cometer algo ilícito.",
+    "synonyms": [
+      "intencionado"
+    ],
+    "example": {
+      "word": "doloso",
+      "text": "Fue un acto doloso."
+    },
+    "exampleSynonym": {
+      "word": "intencionado",
+      "text": "Fue un acto ilícito intencionado."
+    }
+  }
+}
