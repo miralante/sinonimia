@@ -1,0 +1,1402 @@
+{
+  "regularizar": {
+    "definition": "Poner algo en orden o ajustarlo a las normas.",
+    "synonyms": [
+      "normalizar"
+    ],
+    "example": {
+      "word": "regularizar",
+      "text": "Decidió regularizar su situación."
+    },
+    "exampleSynonym": {
+      "word": "normalizar",
+      "text": "Decidió normalizar su situación."
+    }
+  },
+  "prescribir": {
+    "definition": "Ordenar o indicar lo que debe hacerse.",
+    "synonyms": [
+      "ordena"
+    ],
+    "example": {
+      "word": "prescribe",
+      "text": "La norma prescribe un plazo."
+    },
+    "exampleSynonym": {
+      "word": "ordena",
+      "text": "La norma ordena cumplir un plazo."
+    }
+  },
+  "acueducto": {
+    "definition": "Conducto construido para llevar agua de un lugar a otro.",
+    "synonyms": [
+      "conducción de agua"
+    ],
+    "example": {
+      "word": "acueducto",
+      "text": "El acueducto cruza el valle."
+    },
+    "exampleSynonym": {
+      "word": "conducción de agua",
+      "text": "La conducción de agua cruza el valle."
+    }
+  },
+  "asegurar": {
+    "definition": "Dejar algo firme o garantizarlo. También es protegerlo con un seguro.",
+    "synonyms": [
+      "garantizar"
+    ],
+    "example": {
+      "word": "asegurar",
+      "text": "Quiere asegurar el resultado."
+    },
+    "exampleSynonym": {
+      "word": "garantizar",
+      "text": "Quiere garantizar el resultado."
+    }
+  },
+  "beneficiado": {
+    "definition": "Clérigo que recibe ingresos por un cargo de la Iglesia.",
+    "synonyms": [
+      "clérigo beneficiado"
+    ],
+    "example": {
+      "word": "beneficiado",
+      "text": "El beneficiado recibió sus rentas."
+    },
+    "exampleSynonym": {
+      "word": "clérigo beneficiado",
+      "text": "El clérigo beneficiado recibió sus rentas."
+    }
+  },
+  "contrata": {
+    "definition": "Contrato para hacer una obra o prestar un servicio por un precio.",
+    "synonyms": [
+      "contrato"
+    ],
+    "example": {
+      "word": "contrata",
+      "text": "Firmaron la contrata de obras."
+    },
+    "exampleSynonym": {
+      "word": "contrato",
+      "text": "Firmaron el contrato de obras."
+    }
+  },
+  "subcontrata": {
+    "definition": "Contrato para que otra persona haga parte de un trabajo.",
+    "synonyms": [
+      "subcontrato"
+    ],
+    "example": {
+      "word": "subcontrata",
+      "text": "Revisaron la subcontrata de limpieza."
+    },
+    "exampleSynonym": {
+      "word": "subcontrato",
+      "text": "Revisaron el subcontrato de limpieza."
+    }
+  },
+  "documentado": {
+    "definition": "Apoyado en documentos. También describe a quien tiene información sobre algo.",
+    "synonyms": [
+      "respaldado"
+    ],
+    "example": {
+      "word": "documentado",
+      "text": "Presentó un informe documentado."
+    },
+    "exampleSynonym": {
+      "word": "respaldado",
+      "text": "Presentó un informe respaldado por pruebas."
+    }
+  },
+  "documental": {
+    "definition": "Relacionado con documentos o basado en hechos y documentos reales.",
+    "synonyms": [
+      "basado en documentos"
+    ],
+    "example": {
+      "word": "documental",
+      "text": "Prepararon un estudio documental."
+    },
+    "exampleSynonym": {
+      "word": "basado en documentos",
+      "text": "Prepararon un estudio basado en documentos."
+    }
+  },
+  "documentar": {
+    "definition": "Probar algo con documentos. También es dejarlo registrado.",
+    "synonyms": [
+      "acreditar"
+    ],
+    "example": {
+      "word": "documentar",
+      "text": "Debe documentar su experiencia."
+    },
+    "exampleSynonym": {
+      "word": "acreditar",
+      "text": "Debe acreditar su experiencia."
+    }
+  },
+  "educativo": {
+    "definition": "Que sirve para enseñar o está relacionado con la educación.",
+    "synonyms": [
+      "de enseñanza"
+    ],
+    "example": {
+      "word": "educativo",
+      "text": "El centro ofrece apoyo educativo."
+    },
+    "exampleSynonym": {
+      "word": "de enseñanza",
+      "text": "El centro ofrece apoyo de enseñanza."
+    }
+  },
+  "juzgar": {
+    "definition": "Examinar un caso y tomar una decisión sobre él.",
+    "synonyms": [
+      "enjuiciar"
+    ],
+    "example": {
+      "word": "juzgar",
+      "text": "El tribunal debe juzgar el caso."
+    },
+    "exampleSynonym": {
+      "word": "enjuiciar",
+      "text": "El tribunal debe enjuiciar el caso."
+    }
+  },
+  "maleducado": {
+    "definition": "Que se comporta sin respeto ni buenos modales.",
+    "synonyms": [
+      "descortés"
+    ],
+    "example": {
+      "word": "maleducado",
+      "text": "El niño maleducado gritó a todos."
+    },
+    "exampleSynonym": {
+      "word": "descortés",
+      "text": "El niño descortés gritó a todos."
+    }
+  },
+  "notar": {
+    "definition": "Darse cuenta de algo al percibirlo.",
+    "synonyms": [
+      "advertir"
+    ],
+    "example": {
+      "word": "notar",
+      "text": "Empezó a notar el cambio."
+    },
+    "exampleSynonym": {
+      "word": "advertir",
+      "text": "Empezó a advertir el cambio."
+    }
+  },
+  "recobrar": {
+    "definition": "Volver a tener algo que se había perdido.",
+    "synonyms": [
+      "recuperar"
+    ],
+    "example": {
+      "word": "recobrar",
+      "text": "Pudo recobrar las fuerzas."
+    },
+    "exampleSynonym": {
+      "word": "recuperar",
+      "text": "Pudo recuperar las fuerzas."
+    }
+  },
+  "reductor": {
+    "definition": "Mecanismo que reduce la velocidad de giro y aumenta la fuerza transmitida.",
+    "synonyms": [
+      "mecanismo reductor"
+    ],
+    "example": {
+      "word": "reductor",
+      "text": "El motor lleva un reductor."
+    },
+    "exampleSynonym": {
+      "word": "mecanismo reductor",
+      "text": "El motor lleva un mecanismo reductor."
+    }
+  },
+  "reeducar": {
+    "definition": "Enseñar de nuevo una habilidad o una conducta.",
+    "synonyms": [
+      "enseñar de nuevo"
+    ],
+    "example": {
+      "word": "reeducar",
+      "text": "El centro busca reeducar a los alumnos."
+    },
+    "exampleSynonym": {
+      "word": "enseñar de nuevo",
+      "text": "El centro busca enseñar de nuevo a los alumnos."
+    }
+  },
+  "reflexoterapia": {
+    "definition": "Práctica que aplica presión en pies o manos con fines terapéuticos.",
+    "synonyms": [
+      "terapia refleja"
+    ],
+    "example": {
+      "word": "reflexoterapia",
+      "text": "El centro ofrece reflexoterapia."
+    },
+    "exampleSynonym": {
+      "word": "terapia refleja",
+      "text": "El centro ofrece terapia refleja."
+    }
+  },
+  "seroterapia": {
+    "definition": "Tratamiento que usa suero con anticuerpos para dar protección.",
+    "synonyms": [
+      "tratamiento con antisuero"
+    ],
+    "example": {
+      "word": "seroterapia",
+      "text": "El médico explicó la seroterapia."
+    },
+    "exampleSynonym": {
+      "word": "tratamiento con antisuero",
+      "text": "El médico explicó el tratamiento con antisuero."
+    }
+  },
+  "sicoterapia": {
+    "definition": "Tratamiento de problemas mentales mediante métodos psicológicos.",
+    "synonyms": [
+      "psicoterapia"
+    ],
+    "example": {
+      "word": "sicoterapia",
+      "text": "Acude a sesiones de sicoterapia."
+    },
+    "exampleSynonym": {
+      "word": "psicoterapia",
+      "text": "Acude a sesiones de psicoterapia."
+    }
+  },
+  "sueroterapia": {
+    "definition": "Tratamiento mediante la administración de suero.",
+    "synonyms": [
+      "administración de suero"
+    ],
+    "example": {
+      "word": "sueroterapia",
+      "text": "Le indicaron sueroterapia."
+    },
+    "exampleSynonym": {
+      "word": "administración de suero",
+      "text": "Le indicaron la administración de suero."
+    }
+  },
+  "termoterapia": {
+    "definition": "Tratamiento que aplica calor al cuerpo.",
+    "synonyms": [
+      "terapia con calor"
+    ],
+    "example": {
+      "word": "termoterapia",
+      "text": "La clínica ofrece termoterapia."
+    },
+    "exampleSynonym": {
+      "word": "terapia con calor",
+      "text": "La clínica ofrece terapia con calor."
+    }
+  },
+  "asistenta": {
+    "definition": "Mujer que trabaja ayudando en las tareas de una casa.",
+    "synonyms": [
+      "empleada doméstica"
+    ],
+    "example": {
+      "word": "asistenta",
+      "text": "La asistenta llegó temprano."
+    },
+    "exampleSynonym": {
+      "word": "empleada doméstica",
+      "text": "La empleada doméstica llegó temprano."
+    }
+  },
+  "beneficio": {
+    "definition": "Ventaja que se obtiene de algo. También es una ganancia económica.",
+    "synonyms": [
+      "provecho"
+    ],
+    "example": {
+      "word": "beneficio",
+      "text": "Sacó beneficio del curso."
+    },
+    "exampleSynonym": {
+      "word": "provecho",
+      "text": "Sacó provecho del curso."
+    }
+  },
+  "consumar": {
+    "definition": "Completar una acción hasta el final.",
+    "synonyms": [
+      "completar"
+    ],
+    "example": {
+      "word": "consumar",
+      "text": "Lograron consumar el acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "completar",
+      "text": "Lograron completar el acuerdo."
+    }
+  },
+  "consumida": {
+    "definition": "Muy delgada y debilitada. También puede describir a alguien angustiado.",
+    "synonyms": [
+      "demacrada"
+    ],
+    "example": {
+      "word": "consumida",
+      "text": "Parecía consumida tras la enfermedad."
+    },
+    "exampleSynonym": {
+      "word": "demacrada",
+      "text": "Parecía demacrada tras la enfermedad."
+    }
+  },
+  "educar": {
+    "definition": "Guiar y enseñar a alguien.",
+    "synonyms": [
+      "enseñar"
+    ],
+    "example": {
+      "word": "educar",
+      "text": "Su tarea es educar a los niños."
+    },
+    "exampleSynonym": {
+      "word": "enseñar",
+      "text": "Su tarea es enseñar a los niños."
+    }
+  },
+  "elaborado": {
+    "definition": "Preparado o producido mediante un proceso.",
+    "synonyms": [
+      "preparado"
+    ],
+    "example": {
+      "word": "elaborado",
+      "text": "El pan fue elaborado aquí."
+    },
+    "exampleSynonym": {
+      "word": "preparado",
+      "text": "El pan fue preparado aquí."
+    }
+  },
+  "elaborar": {
+    "definition": "Preparar o producir algo a partir de materiales o ingredientes.",
+    "synonyms": [
+      "preparar"
+    ],
+    "example": {
+      "word": "elaborar",
+      "text": "Van a elaborar la comida."
+    },
+    "exampleSynonym": {
+      "word": "preparar",
+      "text": "Van a preparar la comida."
+    }
+  },
+  "emplear": {
+    "definition": "Dar trabajo a alguien. También es usar algo para un fin.",
+    "synonyms": [
+      "usar"
+    ],
+    "example": {
+      "word": "emplear",
+      "text": "Decidió emplear otro método."
+    },
+    "exampleSynonym": {
+      "word": "usar",
+      "text": "Decidió usar otro método."
+    }
+  },
+  "estampa": {
+    "definition": "Imagen impresa en papel u otra superficie.",
+    "synonyms": [
+      "imagen impresa"
+    ],
+    "example": {
+      "word": "estampa",
+      "text": "Guardó una estampa del pueblo."
+    },
+    "exampleSynonym": {
+      "word": "imagen impresa",
+      "text": "Guardó una imagen impresa del pueblo."
+    }
+  },
+  "estampar": {
+    "definition": "Imprimir o grabar una imagen sobre una superficie.",
+    "synonyms": [
+      "imprimir"
+    ],
+    "example": {
+      "word": "estampar",
+      "text": "Van a estampar el dibujo en tela."
+    },
+    "exampleSynonym": {
+      "word": "imprimir",
+      "text": "Van a imprimir el dibujo en tela."
+    }
+  },
+  "jubileo": {
+    "definition": "Aniversario o celebración de un hecho importante.",
+    "synonyms": [
+      "conmemoración"
+    ],
+    "example": {
+      "word": "jubileo",
+      "text": "Prepararon el jubileo de la ciudad."
+    },
+    "exampleSynonym": {
+      "word": "conmemoración",
+      "text": "Prepararon la conmemoración de la ciudad."
+    }
+  },
+  "laborar": {
+    "definition": "Trabajar la tierra para cultivarla.",
+    "synonyms": [
+      "labrar"
+    ],
+    "example": {
+      "word": "laborar",
+      "text": "Salieron a laborar la tierra."
+    },
+    "exampleSynonym": {
+      "word": "labrar",
+      "text": "Salieron a labrar la tierra."
+    }
+  },
+  "laboreo": {
+    "definition": "Trabajo de preparar y cultivar la tierra.",
+    "synonyms": [
+      "labranza"
+    ],
+    "example": {
+      "word": "laboreo",
+      "text": "El laboreo empezó en otoño."
+    },
+    "exampleSynonym": {
+      "word": "labranza",
+      "text": "La labranza empezó en otoño."
+    }
+  },
+  "alegron": {
+    "definition": "Alegría muy grande que llega de repente.",
+    "synonyms": [
+      "alegría repentina"
+    ],
+    "example": {
+      "word": "alegrón",
+      "text": "Se llevó un alegrón al verla."
+    },
+    "exampleSynonym": {
+      "word": "alegría repentina",
+      "text": "Se llevó una alegría repentina al verla."
+    }
+  },
+  "cobrizo": {
+    "definition": "De color parecido al cobre.",
+    "synonyms": [
+      "rojizo"
+    ],
+    "example": {
+      "word": "cobrizo",
+      "text": "El suelo tenía un tono cobrizo."
+    },
+    "exampleSynonym": {
+      "word": "rojizo",
+      "text": "El suelo tenía un tono rojizo."
+    }
+  },
+  "desaplicar": {
+    "definition": "Hacer que alguien pierda el interés por estudiar.",
+    "synonyms": [
+      "desmotivar"
+    ],
+    "example": {
+      "word": "desaplicar",
+      "text": "Las burlas pueden desaplicar al alumno."
+    },
+    "exampleSynonym": {
+      "word": "desmotivar",
+      "text": "Las burlas pueden desmotivar al alumno."
+    }
+  },
+  "campar": {
+    "definition": "Actuar con libertad. También es destacar sobre otros.",
+    "synonyms": [
+      "sobresalir"
+    ],
+    "example": {
+      "word": "campar",
+      "text": "Su talento le permitió campar entre los artistas."
+    },
+    "exampleSynonym": {
+      "word": "sobresalir",
+      "text": "Su talento le permitió sobresalir entre los artistas."
+    }
+  },
+  "champar": {
+    "definition": "Decir a alguien algo desagradable de frente. También es echarle un favor en cara.",
+    "synonyms": [
+      "reprochar"
+    ],
+    "example": {
+      "word": "champar",
+      "text": "No quiso champarle aquel favor."
+    },
+    "exampleSynonym": {
+      "word": "reprochar",
+      "text": "No quiso reprocharle aquel favor."
+    }
+  },
+  "combeneficiado": {
+    "definition": "Clérigo que comparte un cargo religioso y sus ingresos con otros.",
+    "synonyms": [
+      "clérigo que comparte un cargo religioso"
+    ],
+    "example": {
+      "word": "combeneficiado",
+      "text": "El libro menciona a un combeneficiado."
+    },
+    "exampleSynonym": {
+      "word": "clérigo que comparte un cargo religioso",
+      "text": "El libro menciona a un clérigo que comparte un cargo religioso."
+    }
+  },
+  "encobrado": {
+    "definition": "Cubierto con una capa de cobre.",
+    "synonyms": [
+      "recubierto de cobre"
+    ],
+    "example": {
+      "word": "encobrado",
+      "text": "El objeto estaba encobrado."
+    },
+    "exampleSynonym": {
+      "word": "recubierto de cobre",
+      "text": "El objeto estaba recubierto de cobre."
+    }
+  },
+  "entrampar": {
+    "definition": "Hacer que un animal caiga en una trampa.",
+    "synonyms": [
+      "atrapar"
+    ],
+    "example": {
+      "word": "entrampar",
+      "text": "El relato cuenta cómo entrampar al animal."
+    },
+    "exampleSynonym": {
+      "word": "atrapar",
+      "text": "El relato cuenta cómo atrapar al animal."
+    }
+  },
+  "medicastro": {
+    "definition": "Médico que ejerce mal. Se usa como insulto.",
+    "synonyms": [
+      "médico incompetente"
+    ],
+    "example": {
+      "word": "medicastro",
+      "text": "El personaje lo llamó medicastro."
+    },
+    "exampleSynonym": {
+      "word": "médico incompetente",
+      "text": "El personaje lo llamó médico incompetente."
+    }
+  },
+  "quinesioterapia": {
+    "definition": "Tratamiento con movimientos y ejercicios del cuerpo.",
+    "synonyms": [
+      "kinesioterapia"
+    ],
+    "example": {
+      "word": "quinesioterapia",
+      "text": "Le indicaron quinesioterapia."
+    },
+    "exampleSynonym": {
+      "word": "kinesioterapia",
+      "text": "Le indicaron kinesioterapia."
+    }
+  },
+  "realquilar": {
+    "definition": "Alquilar a otra persona una vivienda que ya se alquila.",
+    "synonyms": [
+      "subarrendar"
+    ],
+    "example": {
+      "word": "realquilar",
+      "text": "Decidió realquilar la vivienda."
+    },
+    "exampleSynonym": {
+      "word": "subarrendar",
+      "text": "Decidió subarrendar la vivienda."
+    }
+  },
+  "sojuzgador": {
+    "definition": "Persona que somete o domina a otra.",
+    "synonyms": [
+      "opresor"
+    ],
+    "example": {
+      "word": "sojuzgador",
+      "text": "El libro describe al sojuzgador."
+    },
+    "exampleSynonym": {
+      "word": "opresor",
+      "text": "El libro describe al opresor."
+    }
+  },
+  "sojuzgar": {
+    "definition": "Someter o dominar a alguien, especialmente por la fuerza.",
+    "synonyms": [
+      "someter"
+    ],
+    "example": {
+      "word": "sojuzgar",
+      "text": "El relato critica el intento de sojuzgar al pueblo."
+    },
+    "exampleSynonym": {
+      "word": "someter",
+      "text": "El relato critica el intento de someter al pueblo."
+    }
+  },
+  "talego": {
+    "definition": "Saco largo y estrecho de tela resistente.",
+    "synonyms": [
+      "saco"
+    ],
+    "example": {
+      "word": "talego",
+      "text": "Guardó el grano en un talego."
+    },
+    "exampleSynonym": {
+      "word": "saco",
+      "text": "Guardó el grano en un saco."
+    }
+  },
+  "vulnerar": {
+    "definition": "Quebrantar una norma o un derecho. También es causar daño.",
+    "synonyms": [
+      "quebrantar"
+    ],
+    "example": {
+      "word": "vulnerar",
+      "text": "La medida puede vulnerar sus derechos."
+    },
+    "exampleSynonym": {
+      "word": "quebrantar",
+      "text": "La medida puede quebrantar sus derechos."
+    }
+  },
+  "coeducar": {
+    "definition": "Enseñar juntos a alumnos de ambos sexos.",
+    "synonyms": [
+      "enseñar conjuntamente"
+    ],
+    "example": {
+      "word": "coeducar",
+      "text": "La escuela decidió coeducar al alumnado."
+    },
+    "exampleSynonym": {
+      "word": "enseñar conjuntamente",
+      "text": "La escuela decidió enseñar conjuntamente al alumnado."
+    }
+  },
+  "alegorico": {
+    "definition": "Relacionado con una historia o imagen que representa otra idea.",
+    "synonyms": [
+      "simbólico"
+    ],
+    "example": {
+      "word": "alegórico",
+      "text": "El cuadro tiene un sentido alegórico."
+    },
+    "exampleSynonym": {
+      "word": "simbólico",
+      "text": "El cuadro tiene un sentido simbólico."
+    }
+  },
+  "cobreado": {
+    "definition": "Capa de cobre que se aplica a una pieza.",
+    "synonyms": [
+      "recubrimiento de cobre"
+    ],
+    "example": {
+      "word": "cobreado",
+      "text": "Revisaron el cobreado de la pieza."
+    },
+    "exampleSynonym": {
+      "word": "recubrimiento de cobre",
+      "text": "Revisaron el recubrimiento de cobre de la pieza."
+    }
+  },
+  "cobrear": {
+    "definition": "Cubrir una pieza con una capa de cobre.",
+    "synonyms": [
+      "recubrir de cobre"
+    ],
+    "example": {
+      "word": "cobrear",
+      "text": "Van a cobrear la pieza."
+    },
+    "exampleSynonym": {
+      "word": "recubrir de cobre",
+      "text": "Van a recubrir de cobre la pieza."
+    }
+  },
+  "destemple": {
+    "definition": "Falta de armonía entre las cuerdas de un instrumento.",
+    "synonyms": [
+      "desafinación"
+    ],
+    "example": {
+      "word": "destemple",
+      "text": "Notó el destemple de la guitarra."
+    },
+    "exampleSynonym": {
+      "word": "desafinación",
+      "text": "Notó la desafinación de la guitarra."
+    }
+  },
+  "entalegar": {
+    "definition": "Ahorrar dinero poco a poco y guardarlo.",
+    "synonyms": [
+      "ahorrar"
+    ],
+    "example": {
+      "word": "entalegar",
+      "text": "Quería entalegar para el invierno."
+    },
+    "exampleSynonym": {
+      "word": "ahorrar",
+      "text": "Quería ahorrar para el invierno."
+    }
+  },
+  "desatrampar": {
+    "definition": "Limpiar un conducto que está obstruido.",
+    "synonyms": [
+      "desatascar"
+    ],
+    "example": {
+      "word": "desatrampar",
+      "text": "Hay que desatrampar el desagüe."
+    },
+    "exampleSynonym": {
+      "word": "desatascar",
+      "text": "Hay que desatascar el desagüe."
+    }
+  },
+  "desentrampar": {
+    "definition": "Recuperar algo dejado en una casa de empeños. También es librar de una deuda.",
+    "synonyms": [
+      "recuperar"
+    ],
+    "example": {
+      "word": "desentrampar",
+      "text": "Fue a desentrampar el reloj."
+    },
+    "exampleSynonym": {
+      "word": "recuperar",
+      "text": "Fue a recuperar el reloj."
+    }
+  },
+  "abalanzar": {
+    "definition": "Lanzar algo con fuerza. Al abalanzarse, alguien se arroja hacia algo.",
+    "synonyms": [
+      "lanzar"
+    ],
+    "example": {
+      "word": "abalanzar",
+      "text": "No debes abalanzar objetos al patio."
+    },
+    "exampleSynonym": {
+      "word": "lanzar",
+      "text": "No debes lanzar objetos al patio."
+    }
+  },
+  "abanderar": {
+    "definition": "Registrar un barco bajo la bandera de un país. También es defender una causa.",
+    "synonyms": [
+      "defender"
+    ],
+    "example": {
+      "word": "abanderar",
+      "text": "Quiso abanderar la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "defender",
+      "text": "Quiso defender la propuesta."
+    }
+  },
+  "abarquillar": {
+    "definition": "Dar a algo delgado una forma curva.",
+    "synonyms": [
+      "curvar"
+    ],
+    "example": {
+      "word": "abarquillar",
+      "text": "El calor puede abarquillar el papel."
+    },
+    "exampleSynonym": {
+      "word": "curvar",
+      "text": "El calor puede curvar el papel."
+    }
+  },
+  "abarrancar": {
+    "definition": "Abrir barrancos con la erosión. También es quedar atrapado en uno.",
+    "synonyms": [
+      "abrir barrancos"
+    ],
+    "example": {
+      "word": "abarrancar",
+      "text": "Las lluvias pueden abarrancar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "abrir barrancos",
+      "text": "Las lluvias pueden abrir barrancos en el terreno."
+    }
+  },
+  "abece": {
+    "definition": "Letras de una lengua. También son los primeros principios de una materia.",
+    "synonyms": [
+      "alfabeto"
+    ],
+    "example": {
+      "word": "abecé",
+      "text": "Aprendió el abecé de niño."
+    },
+    "exampleSynonym": {
+      "word": "alfabeto",
+      "text": "Aprendió el alfabeto de niño."
+    }
+  },
+  "abigarrado": {
+    "definition": "Que mezcla muchos colores sin orden. También puede reunir cosas muy distintas.",
+    "synonyms": [
+      "variopinto"
+    ],
+    "example": {
+      "word": "abigarrado",
+      "text": "Llevaba un traje abigarrado."
+    },
+    "exampleSynonym": {
+      "word": "variopinto",
+      "text": "Llevaba un traje variopinto."
+    }
+  },
+  "abiogenesis": {
+    "definition": "Origen de la vida a partir de materia sin vida.",
+    "synonyms": [
+      "abiogenia"
+    ],
+    "example": {
+      "word": "abiogénesis",
+      "text": "La clase estudia la abiogénesis."
+    },
+    "exampleSynonym": {
+      "word": "abiogenia",
+      "text": "La clase estudia la abiogenia."
+    }
+  },
+  "abiotico": {
+    "definition": "Sin vida, como el aire, el agua o la temperatura.",
+    "synonyms": [
+      "sin vida"
+    ],
+    "example": {
+      "word": "abiótico",
+      "text": "La luz es un factor abiótico."
+    },
+    "exampleSynonym": {
+      "word": "sin vida",
+      "text": "La luz es un factor sin vida."
+    }
+  },
+  "abismado": {
+    "definition": "Tan concentrado en algo que apenas se nota lo demás.",
+    "synonyms": [
+      "absorto"
+    ],
+    "example": {
+      "word": "abismado",
+      "text": "Quedó abismado en sus pensamientos."
+    },
+    "exampleSynonym": {
+      "word": "absorto",
+      "text": "Quedó absorto en sus pensamientos."
+    }
+  },
+  "abismar": {
+    "definition": "Hundirse en un abismo. También es sorprender mucho o concentrarse en algo.",
+    "synonyms": [
+      "sorprender mucho"
+    ],
+    "example": {
+      "word": "abismar",
+      "text": "El resultado puede abismar al público."
+    },
+    "exampleSynonym": {
+      "word": "sorprender mucho",
+      "text": "El resultado puede sorprender mucho al público."
+    }
+  },
+  "abjurar": {
+    "definition": "Renunciar a una creencia que antes se defendía.",
+    "synonyms": [
+      "renegar"
+    ],
+    "example": {
+      "word": "abjurar",
+      "text": "Decidió abjurar de sus creencias."
+    },
+    "exampleSynonym": {
+      "word": "renegar",
+      "text": "Decidió renegar de sus creencias."
+    }
+  },
+  "abocar": {
+    "definition": "Pasar un líquido a otro recipiente. También es llevar a un resultado.",
+    "synonyms": [
+      "trasvasar"
+    ],
+    "example": {
+      "word": "abocar",
+      "text": "Hay que abocar el agua al depósito."
+    },
+    "exampleSynonym": {
+      "word": "trasvasar",
+      "text": "Hay que trasvasar el agua al depósito."
+    }
+  },
+  "abocetar": {
+    "definition": "Hacer un primer dibujo o una descripción sin detalles.",
+    "synonyms": [
+      "esbozar"
+    ],
+    "example": {
+      "word": "abocetar",
+      "text": "Va a abocetar el paisaje."
+    },
+    "exampleSynonym": {
+      "word": "esbozar",
+      "text": "Va a esbozar el paisaje."
+    }
+  },
+  "abochornar": {
+    "definition": "Hacer sentir vergüenza. También puede ser dar mucho calor.",
+    "synonyms": [
+      "avergonzar"
+    ],
+    "example": {
+      "word": "abochornar",
+      "text": "No quiso abochornar a su amigo."
+    },
+    "exampleSynonym": {
+      "word": "avergonzar",
+      "text": "No quiso avergonzar a su amigo."
+    }
+  },
+  "abogar": {
+    "definition": "Defender a alguien o apoyar una causa.",
+    "synonyms": [
+      "defender"
+    ],
+    "example": {
+      "word": "abogar",
+      "text": "Decidió abogar por el cambio."
+    },
+    "exampleSynonym": {
+      "word": "defender",
+      "text": "Decidió defender el cambio."
+    }
+  },
+  "abolengo": {
+    "definition": "Familia de la que procede alguien. También puede ser una tradición antigua.",
+    "synonyms": [
+      "ascendencia"
+    ],
+    "example": {
+      "word": "abolengo",
+      "text": "Habló de su abolengo familiar."
+    },
+    "exampleSynonym": {
+      "word": "ascendencia",
+      "text": "Habló de su ascendencia familiar."
+    }
+  },
+  "abolicionismo": {
+    "definition": "Movimiento que busca eliminar una ley o práctica, como la esclavitud.",
+    "synonyms": [
+      "movimiento abolicionista"
+    ],
+    "example": {
+      "word": "abolicionismo",
+      "text": "El curso estudia el abolicionismo."
+    },
+    "exampleSynonym": {
+      "word": "movimiento abolicionista",
+      "text": "El curso estudia el movimiento abolicionista."
+    }
+  },
+  "abollar": {
+    "definition": "Deformar una superficie al golpearla o apretarla.",
+    "synonyms": [
+      "deformar"
+    ],
+    "example": {
+      "word": "abollar",
+      "text": "El golpe pudo abollar la puerta."
+    },
+    "exampleSynonym": {
+      "word": "deformar",
+      "text": "El golpe pudo deformar la puerta."
+    }
+  },
+  "abombar": {
+    "definition": "Dar forma curva a algo. También es aturdir o accionar una bomba.",
+    "synonyms": [
+      "curvar"
+    ],
+    "example": {
+      "word": "abombar",
+      "text": "El calor puede abombar la tabla."
+    },
+    "exampleSynonym": {
+      "word": "curvar",
+      "text": "El calor puede curvar la tabla."
+    }
+  },
+  "abonado": {
+    "definition": "Persona que paga por un servicio habitual. También describe tierra fertilizada o alguien de confianza.",
+    "synonyms": [
+      "suscriptor"
+    ],
+    "example": {
+      "word": "abonado",
+      "text": "Cada abonado tiene una tarjeta."
+    },
+    "exampleSynonym": {
+      "word": "suscriptor",
+      "text": "Cada suscriptor tiene una tarjeta."
+    }
+  },
+  "abonador": {
+    "definition": "Persona que garantiza el pago de una deuda. También puede ser quien abona la tierra o una herramienta para barriles.",
+    "synonyms": [
+      "garante"
+    ],
+    "example": {
+      "word": "abonador",
+      "text": "El abonador respondió por la deuda."
+    },
+    "exampleSynonym": {
+      "word": "garante",
+      "text": "El garante respondió por la deuda."
+    }
+  },
+  "abonar": {
+    "definition": "Pagar una cuenta, fertilizar la tierra o garantizar una deuda. También es registrar un importe a favor.",
+    "synonyms": [
+      "pagar"
+    ],
+    "example": {
+      "word": "abonar",
+      "text": "Debe abonar la factura hoy."
+    },
+    "exampleSynonym": {
+      "word": "pagar",
+      "text": "Debe pagar la factura hoy."
+    }
+  },
+  "abonare": {
+    "definition": "Documento que promete pagar una cantidad en una fecha acordada.",
+    "synonyms": [
+      "pagaré"
+    ],
+    "example": {
+      "word": "abonaré",
+      "text": "Firmó un abonaré por la deuda."
+    },
+    "exampleSynonym": {
+      "word": "pagaré",
+      "text": "Firmó un pagaré por la deuda."
+    }
+  },
+  "aborrecer": {
+    "definition": "Sentir odio o rechazo hacia alguien o algo. También es abandonar el nido o las crías.",
+    "synonyms": [
+      "detestar"
+    ],
+    "example": {
+      "word": "aborrecer",
+      "text": "Llegó a aborrecer el ruido."
+    },
+    "exampleSynonym": {
+      "word": "detestar",
+      "text": "Llegó a detestar el ruido."
+    }
+  },
+  "abortivo": {
+    "definition": "Que puede causar un aborto. También describe a quien nace antes de tiempo.",
+    "synonyms": [
+      "prematuro"
+    ],
+    "example": {
+      "word": "abortivo",
+      "text": "El texto antiguo habla de un nacimiento abortivo."
+    },
+    "exampleSynonym": {
+      "word": "prematuro",
+      "text": "El texto antiguo habla de un nacimiento prematuro."
+    }
+  },
+  "abotonador": {
+    "definition": "Utensilio con un gancho para pasar botones por los ojales.",
+    "synonyms": [
+      "abrochador"
+    ],
+    "example": {
+      "word": "abotonador",
+      "text": "Guardó el abotonador en el cajón."
+    },
+    "exampleSynonym": {
+      "word": "abrochador",
+      "text": "Guardó el abrochador en el cajón."
+    }
+  },
+  "abrasar": {
+    "definition": "Quemar o calentar mucho. También puede ser resecar o consumir algo.",
+    "synonyms": [
+      "quemar"
+    ],
+    "example": {
+      "word": "abrasar",
+      "text": "El sol puede abrasar las plantas."
+    },
+    "exampleSynonym": {
+      "word": "quemar",
+      "text": "El sol puede quemar las plantas."
+    }
+  },
+  "abrasivo": {
+    "definition": "Que desgasta o pule al frotar. También es el producto que se usa para pulir.",
+    "synonyms": [
+      "pulidor"
+    ],
+    "example": {
+      "word": "abrasivo",
+      "text": "Usó un abrasivo para limpiar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "pulidor",
+      "text": "Usó un pulidor para limpiar la pieza."
+    }
+  },
+  "abrogar": {
+    "definition": "Anular una ley u otra norma.",
+    "synonyms": [
+      "anular"
+    ],
+    "example": {
+      "word": "abrogar",
+      "text": "Decidieron abrogar la norma."
+    },
+    "exampleSynonym": {
+      "word": "anular",
+      "text": "Decidieron anular la norma."
+    }
+  },
+  "absolutismo": {
+    "definition": "Sistema en que una autoridad concentra casi todo el poder político.",
+    "synonyms": [
+      "gobierno absoluto"
+    ],
+    "example": {
+      "word": "absolutismo",
+      "text": "El libro analiza el absolutismo."
+    },
+    "exampleSynonym": {
+      "word": "gobierno absoluto",
+      "text": "El libro analiza el gobierno absoluto."
+    }
+  },
+  "abstraer": {
+    "definition": "Separar mentalmente una característica para estudiarla. También es concentrarse en los propios pensamientos.",
+    "synonyms": [
+      "separar mentalmente"
+    ],
+    "example": {
+      "word": "abstraer",
+      "text": "La tarea exige abstraer una idea del texto."
+    },
+    "exampleSynonym": {
+      "word": "separar mentalmente",
+      "text": "La tarea exige separar mentalmente una idea del texto."
+    }
+  },
+  "abuelastro": {
+    "definition": "Nuevo marido de la abuela o nueva esposa del abuelo. También es padre o madre del padrastro o la madrastra.",
+    "synonyms": [
+      "nuevo marido de la abuela"
+    ],
+    "example": {
+      "word": "abuelastro",
+      "text": "Su abuelastro vino a visitarla."
+    },
+    "exampleSynonym": {
+      "word": "nuevo marido de la abuela",
+      "text": "Su abuelastro, el nuevo marido de la abuela, vino a visitarla."
+    }
+  },
+  "aburguesarse": {
+    "definition": "Adoptar las costumbres de la clase media acomodada.",
+    "synonyms": [
+      "adoptar costumbres burguesas"
+    ],
+    "example": {
+      "word": "aburguesarse",
+      "text": "El personaje teme aburguesarse."
+    },
+    "exampleSynonym": {
+      "word": "adoptar costumbres burguesas",
+      "text": "El personaje teme adoptar costumbres burguesas."
+    }
+  },
+  "acabose": {
+    "definition": "Límite al que llega una situación. Se usa mucho en «ser el acabose».",
+    "synonyms": [
+      "colmo"
+    ],
+    "example": {
+      "word": "acabose",
+      "text": "Aquello fue el acabose."
+    },
+    "exampleSynonym": {
+      "word": "colmo",
+      "text": "Aquello fue el colmo."
+    }
+  },
+  "academicismo": {
+    "definition": "Uso de las reglas clásicas en el arte. También puede ser seguir demasiado las reglas.",
+    "synonyms": [
+      "estilo clásico"
+    ],
+    "example": {
+      "word": "academicismo",
+      "text": "El cuadro muestra academicismo."
+    },
+    "exampleSynonym": {
+      "word": "estilo clásico",
+      "text": "El cuadro muestra un estilo clásico."
+    }
+  },
+  "acaecer": {
+    "definition": "Suceder algo, a menudo de repente.",
+    "synonyms": [
+      "ocurrir"
+    ],
+    "example": {
+      "word": "acaecer",
+      "text": "Nadie esperaba que pudiera acaecer."
+    },
+    "exampleSynonym": {
+      "word": "ocurrir",
+      "text": "Nadie esperaba que pudiera ocurrir."
+    }
+  },
+  "acanaladura": {
+    "definition": "Ranura larga en una superficie. También puede llevar líquidos.",
+    "synonyms": [
+      "ranura"
+    ],
+    "example": {
+      "word": "acanaladura",
+      "text": "Limpiaron la acanaladura de la pieza."
+    },
+    "exampleSynonym": {
+      "word": "ranura",
+      "text": "Limpiaron la ranura de la pieza."
+    }
+  },
+  "acantocito": {
+    "definition": "Glóbulo rojo con puntas irregulares en su superficie.",
+    "synonyms": [
+      "glóbulo rojo con puntas irregulares"
+    ],
+    "example": {
+      "word": "acantocito",
+      "text": "El análisis detectó un acantocito."
+    },
+    "exampleSynonym": {
+      "word": "glóbulo rojo con puntas irregulares",
+      "text": "El análisis detectó un glóbulo rojo con puntas irregulares."
+    }
+  },
+  "acarear": {
+    "definition": "Poner frente a frente a dos personas para comparar sus versiones.",
+    "synonyms": [
+      "poner frente a frente"
+    ],
+    "example": {
+      "word": "acarear",
+      "text": "El juez decidió acarear a los testigos."
+    },
+    "exampleSynonym": {
+      "word": "poner frente a frente",
+      "text": "El juez decidió poner frente a frente a los testigos."
+    }
+  },
+  "accidentabilidad": {
+    "definition": "Cantidad de accidentes en una actividad durante cierto tiempo.",
+    "synonyms": [
+      "número de accidentes"
+    ],
+    "example": {
+      "word": "accidentabilidad",
+      "text": "El informe mide la accidentabilidad laboral."
+    },
+    "exampleSynonym": {
+      "word": "número de accidentes",
+      "text": "El informe mide el número de accidentes laborales."
+    }
+  },
+  "accionariado": {
+    "definition": "Grupo de personas o empresas que tienen acciones de una compañía.",
+    "synonyms": [
+      "accionistas"
+    ],
+    "example": {
+      "word": "accionariado",
+      "text": "El accionariado votó la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "accionistas",
+      "text": "Los accionistas votaron la propuesta."
+    }
+  },
+  "acecinar": {
+    "definition": "Salar y secar carne para conservarla como cecina.",
+    "synonyms": [
+      "hacer cecina"
+    ],
+    "example": {
+      "word": "acecinar",
+      "text": "Aprendió a acecinar la carne."
+    },
+    "exampleSynonym": {
+      "word": "hacer cecina",
+      "text": "Aprendió a hacer cecina con la carne."
+    }
+  }
+}
