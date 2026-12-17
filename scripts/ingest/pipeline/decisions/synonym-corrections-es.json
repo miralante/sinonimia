@@ -258995,10 +258995,7 @@
   },
   {
     "entry": "amarillear",
-    "remove": [
-      "amarillar",
-      "amarillecer"
-    ],
+    "remove": [],
     "set": {}
   },
   {
