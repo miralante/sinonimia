@@ -1421,10 +1421,7 @@
   },
   {
     "entry": "aljofaina",
-    "remove": [
-      "aljebana",
-      "aljébana"
-    ],
+    "remove": [],
     "set": {
       "synonyms": [
         "palangana",
@@ -258524,9 +258521,7 @@
   },
   {
     "entry": "alcahueteria",
-    "remove": [
-      "alcahotería"
-    ],
+    "remove": [],
     "set": {
       "definition": "Ayuda para que dos personas inicien una relación amorosa. También es ayudar a ocultar una falta.",
       "synonyms": [
@@ -258783,15 +258778,11 @@
   },
   {
     "entry": "alevoso",
-    "remove": [
-      "aleve"
-    ]
+    "remove": []
   },
   {
     "entry": "alfarero",
-    "remove": [
-      "alfaharero"
-    ]
+    "remove": []
   },
   {
     "entry": "alfarjia",
@@ -258956,10 +258947,7 @@
   },
   {
     "entry": "amarillento",
-    "remove": [
-      "amarilloso",
-      "amarillejo"
-    ],
+    "remove": [],
     "set": {}
   },
   {
@@ -259011,9 +258999,7 @@
   },
   {
     "entry": "alpechin",
-    "remove": [
-      "amurca"
-    ],
+    "remove": [],
     "set": {}
   },
   {
