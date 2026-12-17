@@ -255179,9 +255179,7 @@
   },
   {
     "entry": "pescozudo",
-    "remove": [
-      "pescuezudo"
-    ],
+    "remove": [],
     "set": {}
   },
   {
