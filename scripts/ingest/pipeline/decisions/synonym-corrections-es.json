@@ -98,9 +98,7 @@
   },
   {
     "entry": "abandono-escolar",
-    "remove": [
-      "deserción escolar (uso regional)"
-    ],
+    "remove": [],
     "set": {}
   },
   {
