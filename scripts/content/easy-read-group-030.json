@@ -1,0 +1,1402 @@
+{
+  "cabritero": {
+    "definition": "Persona que cuida cabras y cabritos.",
+    "synonyms": [
+      "pastor de cabras"
+    ],
+    "example": {
+      "word": "cabritero",
+      "text": "El cabritero abrió el corral."
+    },
+    "exampleSynonym": {
+      "word": "pastor de cabras",
+      "text": "El pastor de cabras abrió el corral."
+    }
+  },
+  "cauchicultor": {
+    "definition": "Persona que cultiva árboles de caucho.",
+    "synonyms": [
+      "cultivador de caucho"
+    ],
+    "example": {
+      "word": "cauchicultor",
+      "text": "El cauchicultor revisó los árboles."
+    },
+    "exampleSynonym": {
+      "word": "cultivador de caucho",
+      "text": "El cultivador de caucho revisó los árboles."
+    }
+  },
+  "chacinero": {
+    "definition": "Persona que prepara o vende embutidos.",
+    "synonyms": [
+      "charcutero"
+    ],
+    "example": {
+      "word": "chacinero",
+      "text": "El chacinero abrió la tienda."
+    },
+    "exampleSynonym": {
+      "word": "charcutero",
+      "text": "El charcutero abrió la tienda."
+    }
+  },
+  "colusor": {
+    "definition": "Persona que se pone de acuerdo en secreto para engañar.",
+    "synonyms": [
+      "participante en un fraude"
+    ],
+    "example": {
+      "word": "colusor",
+      "text": "El colusor ocultó el acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "participante en un fraude",
+      "text": "El participante en un fraude ocultó el acuerdo."
+    }
+  },
+  "contertuliano": {
+    "definition": "Persona que participa a menudo en una tertulia.",
+    "synonyms": [
+      "contertulio"
+    ],
+    "example": {
+      "word": "contertuliano",
+      "text": "El contertuliano comentó la noticia."
+    },
+    "exampleSynonym": {
+      "word": "contertulio",
+      "text": "El contertulio comentó la noticia."
+    }
+  },
+  "cotillero": {
+    "definition": "Persona que disfruta contando chismes. Es informal.",
+    "synonyms": [
+      "chismoso"
+    ],
+    "example": {
+      "word": "cotillero",
+      "text": "El cotillero contó la noticia."
+    },
+    "exampleSynonym": {
+      "word": "chismoso",
+      "text": "El chismoso contó la noticia."
+    }
+  },
+  "disparatero": {
+    "definition": "Persona que suele decir o hacer cosas absurdas.",
+    "synonyms": [
+      "desatinado"
+    ],
+    "example": {
+      "word": "disparatero",
+      "text": "El disparatero propuso algo absurdo."
+    },
+    "exampleSynonym": {
+      "word": "desatinado",
+      "text": "El desatinado propuso algo absurdo."
+    }
+  },
+  "engrasador": {
+    "definition": "Persona que pone grasa en las piezas de una máquina.",
+    "synonyms": [
+      "lubricador"
+    ],
+    "example": {
+      "word": "engrasador",
+      "text": "El engrasador revisó la máquina."
+    },
+    "exampleSynonym": {
+      "word": "lubricador",
+      "text": "El lubricador revisó la máquina."
+    }
+  },
+  "epitomador": {
+    "definition": "Persona que resume una obra extensa.",
+    "synonyms": [
+      "compendiador"
+    ],
+    "example": {
+      "word": "epitomador",
+      "text": "El epitomador resumió el libro."
+    },
+    "exampleSynonym": {
+      "word": "compendiador",
+      "text": "El compendiador resumió el libro."
+    }
+  },
+  "escardador": {
+    "definition": "Persona que quita las malas hierbas del terreno.",
+    "synonyms": [
+      "desherbador"
+    ],
+    "example": {
+      "word": "escardador",
+      "text": "El escardador limpió el huerto."
+    },
+    "exampleSynonym": {
+      "word": "desherbador",
+      "text": "El desherbador limpió el huerto."
+    }
+  },
+  "espejero": {
+    "definition": "Persona que fabrica, vende o limpia espejos.",
+    "synonyms": [
+      "fabricante de espejos"
+    ],
+    "example": {
+      "word": "espejero",
+      "text": "El espejero fabricó el espejo."
+    },
+    "exampleSynonym": {
+      "word": "fabricante de espejos",
+      "text": "El fabricante de espejos fabricó el espejo."
+    }
+  },
+  "estanquillero": {
+    "definition": "Persona que atiende un estanco.",
+    "synonyms": [
+      "estanquero"
+    ],
+    "example": {
+      "word": "estanquillero",
+      "text": "El estanquillero abrió el local."
+    },
+    "exampleSynonym": {
+      "word": "estanquero",
+      "text": "El estanquero abrió el local."
+    }
+  },
+  "experimentador": {
+    "definition": "Persona que realiza experimentos.",
+    "synonyms": [
+      "persona que experimenta"
+    ],
+    "example": {
+      "word": "experimentador",
+      "text": "El experimentador anotó el resultado."
+    },
+    "exampleSynonym": {
+      "word": "persona que experimenta",
+      "text": "La persona que experimenta anotó el resultado."
+    }
+  },
+  "fenomenologo": {
+    "definition": "Persona que estudia la fenomenología.",
+    "synonyms": [
+      "estudioso de la fenomenología"
+    ],
+    "example": {
+      "word": "fenomenólogo",
+      "text": "El fenomenólogo explicó su enfoque."
+    },
+    "exampleSynonym": {
+      "word": "estudioso de la fenomenología",
+      "text": "El estudioso de la fenomenología explicó su enfoque."
+    }
+  },
+  "fotograbador": {
+    "definition": "Persona que prepara planchas de impresión con fotografías.",
+    "synonyms": [
+      "grabador fotográfico"
+    ],
+    "example": {
+      "word": "fotograbador",
+      "text": "El fotograbador preparó la plancha."
+    },
+    "exampleSynonym": {
+      "word": "grabador fotográfico",
+      "text": "El grabador fotográfico preparó la plancha."
+    }
+  },
+  "lamparero": {
+    "definition": "Persona que fabrica, vende o repara lámparas.",
+    "synonyms": [
+      "fabricante de lámparas"
+    ],
+    "example": {
+      "word": "lamparero",
+      "text": "El lamparero fabricó la lámpara."
+    },
+    "exampleSynonym": {
+      "word": "fabricante de lámparas",
+      "text": "El fabricante de lámparas fabricó la lámpara."
+    }
+  },
+  "matutero": {
+    "definition": "Persona que introduce mercancías de contrabando.",
+    "synonyms": [
+      "contrabandista"
+    ],
+    "example": {
+      "word": "matutero",
+      "text": "El relato menciona al matutero."
+    },
+    "exampleSynonym": {
+      "word": "contrabandista",
+      "text": "El relato menciona al contrabandista."
+    }
+  },
+  "mitografo": {
+    "definition": "Persona que escribe sobre mitos.",
+    "synonyms": [
+      "escritor de mitos"
+    ],
+    "example": {
+      "word": "mitógrafo",
+      "text": "El mitógrafo publicó su libro."
+    },
+    "exampleSynonym": {
+      "word": "escritor de mitos",
+      "text": "El escritor de mitos publicó su libro."
+    }
+  },
+  "monterero": {
+    "definition": "Persona que fabrica o vende monteras.",
+    "synonyms": [
+      "fabricante de monteras"
+    ],
+    "example": {
+      "word": "monterero",
+      "text": "El monterero cosió una montera."
+    },
+    "exampleSynonym": {
+      "word": "fabricante de monteras",
+      "text": "El fabricante de monteras cosió una montera."
+    }
+  },
+  "navacero": {
+    "definition": "Persona que cultiva huertos en terrenos arenosos costeros.",
+    "synonyms": [
+      "hortelano costero"
+    ],
+    "example": {
+      "word": "navacero",
+      "text": "El navacero regó las plantas."
+    },
+    "exampleSynonym": {
+      "word": "hortelano costero",
+      "text": "El hortelano costero regó las plantas."
+    }
+  },
+  "pajolero": {
+    "definition": "Persona que molesta o se mete en asuntos ajenos. Es informal.",
+    "synonyms": [
+      "impertinente"
+    ],
+    "example": {
+      "word": "pajolero",
+      "text": "El pajolero preguntó otra vez."
+    },
+    "exampleSynonym": {
+      "word": "impertinente",
+      "text": "El impertinente preguntó otra vez."
+    }
+  },
+  "paleologo": {
+    "definition": "Persona que conoce las lenguas antiguas.",
+    "synonyms": [
+      "experto en lenguas antiguas"
+    ],
+    "example": {
+      "word": "paleólogo",
+      "text": "El paleólogo estudió el texto."
+    },
+    "exampleSynonym": {
+      "word": "experto en lenguas antiguas",
+      "text": "El experto en lenguas antiguas estudió el texto."
+    }
+  },
+  "pesquison": {
+    "definition": "Persona que pregunta mucho para averiguar algo.",
+    "synonyms": [
+      "preguntón"
+    ],
+    "example": {
+      "word": "pesquisón",
+      "text": "El pesquisón hizo más preguntas."
+    },
+    "exampleSynonym": {
+      "word": "preguntón",
+      "text": "El preguntón hizo más preguntas."
+    }
+  },
+  "platillero": {
+    "definition": "Persona que toca los platillos en una banda.",
+    "synonyms": [
+      "músico de platillos"
+    ],
+    "example": {
+      "word": "platillero",
+      "text": "El platillero marcó el ritmo."
+    },
+    "exampleSynonym": {
+      "word": "músico de platillos",
+      "text": "El músico de platillos marcó el ritmo."
+    }
+  },
+  "pontazguero": {
+    "definition": "Persona que cobraba por cruzar un puente.",
+    "synonyms": [
+      "cobrador del puente"
+    ],
+    "example": {
+      "word": "pontazguero",
+      "text": "El pontazguero cobró el paso."
+    },
+    "exampleSynonym": {
+      "word": "cobrador del puente",
+      "text": "El cobrador del puente cobró el paso."
+    }
+  },
+  "regatero": {
+    "definition": "Persona que suele discutir el precio de una compra.",
+    "synonyms": [
+      "regateador"
+    ],
+    "example": {
+      "word": "regatero",
+      "text": "El regatero pidió un descuento."
+    },
+    "exampleSynonym": {
+      "word": "regateador",
+      "text": "El regateador pidió un descuento."
+    }
+  },
+  "remecedor": {
+    "definition": "Persona que mueve las ramas para que caigan las aceitunas.",
+    "synonyms": [
+      "vareador de olivos"
+    ],
+    "example": {
+      "word": "remecedor",
+      "text": "El remecedor recogió las aceitunas."
+    },
+    "exampleSynonym": {
+      "word": "vareador de olivos",
+      "text": "El vareador de olivos recogió las aceitunas."
+    }
+  },
+  "repujador": {
+    "definition": "Persona que crea figuras en relieve sobre metal o cuero.",
+    "synonyms": [
+      "artesano del repujado"
+    ],
+    "example": {
+      "word": "repujador",
+      "text": "El repujador decoró el cuero."
+    },
+    "exampleSynonym": {
+      "word": "artesano del repujado",
+      "text": "El artesano del repujado decoró el cuero."
+    }
+  },
+  "saboreador": {
+    "definition": "Persona que prueba y disfruta el sabor de algo.",
+    "synonyms": [
+      "degustador"
+    ],
+    "example": {
+      "word": "saboreador",
+      "text": "El saboreador probó el queso."
+    },
+    "exampleSynonym": {
+      "word": "degustador",
+      "text": "El degustador probó el queso."
+    }
+  },
+  "santiguador": {
+    "definition": "Persona que hace la señal de la cruz sobre otra con oraciones.",
+    "synonyms": [
+      "persona que santigua"
+    ],
+    "example": {
+      "word": "santiguador",
+      "text": "El santiguador rezó en silencio."
+    },
+    "exampleSynonym": {
+      "word": "persona que santigua",
+      "text": "La persona que santigua rezó en silencio."
+    }
+  },
+  "timbrador": {
+    "definition": "Persona que marca documentos con un sello.",
+    "synonyms": [
+      "persona que sella"
+    ],
+    "example": {
+      "word": "timbrador",
+      "text": "El timbrador marcó los documentos."
+    },
+    "exampleSynonym": {
+      "word": "persona que sella",
+      "text": "La persona que sella marcó los documentos."
+    }
+  },
+  "trapalon": {
+    "definition": "Persona que habla mucho y dice cosas sin importancia.",
+    "synonyms": [
+      "charlatán"
+    ],
+    "example": {
+      "word": "trapalón",
+      "text": "El trapalón siguió hablando."
+    },
+    "exampleSynonym": {
+      "word": "charlatán",
+      "text": "El charlatán siguió hablando."
+    }
+  },
+  "espigador": {
+    "definition": "Persona que recoge las espigas tras la cosecha.",
+    "synonyms": [
+      "recolector de espigas"
+    ],
+    "example": {
+      "word": "espigador",
+      "text": "El espigador recorrió el campo."
+    },
+    "exampleSynonym": {
+      "word": "recolector de espigas",
+      "text": "El recolector de espigas recorrió el campo."
+    }
+  },
+  "bunuelera": {
+    "definition": "Persona que prepara o vende buñuelos.",
+    "synonyms": [
+      "vendedora de buñuelos"
+    ],
+    "example": {
+      "word": "buñuelera",
+      "text": "La buñuelera abrió el puesto."
+    },
+    "exampleSynonym": {
+      "word": "vendedora de buñuelos",
+      "text": "La vendedora de buñuelos abrió el puesto."
+    }
+  },
+  "marisabidilla": {
+    "definition": "Persona que presume de saber mucho. Es despectivo.",
+    "synonyms": [
+      "sabelotodo"
+    ],
+    "example": {
+      "word": "marisabidilla",
+      "text": "La llamaron marisabidilla por presumir."
+    },
+    "exampleSynonym": {
+      "word": "sabelotodo",
+      "text": "La llamaron sabelotodo por presumir."
+    }
+  },
+  "protutor": {
+    "definition": "Persona que vigila cómo actúa un tutor legal.",
+    "synonyms": [
+      "persona que supervisa al tutor"
+    ],
+    "example": {
+      "word": "protutor",
+      "text": "El protutor revisó las cuentas."
+    },
+    "exampleSynonym": {
+      "word": "persona que supervisa al tutor",
+      "text": "La persona que supervisa al tutor revisó las cuentas."
+    }
+  },
+  "ayayero": {
+    "definition": "Persona que elogia a otra para conseguir su favor.",
+    "synonyms": [
+      "adulador"
+    ],
+    "example": {
+      "word": "ayayero",
+      "text": "El ayayero elogió al jefe."
+    },
+    "exampleSynonym": {
+      "word": "adulador",
+      "text": "El adulador elogió al jefe."
+    }
+  },
+  "confiador": {
+    "definition": "Persona que garantiza una deuda junto con otra. Se usa poco.",
+    "synonyms": [
+      "avalista"
+    ],
+    "example": {
+      "word": "confiador",
+      "text": "El confiador firmó el acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "avalista",
+      "text": "El avalista firmó el acuerdo."
+    }
+  },
+  "demografo": {
+    "definition": "Persona que estudia la población y sus cambios.",
+    "synonyms": [
+      "experto en población"
+    ],
+    "example": {
+      "word": "demógrafo",
+      "text": "El demógrafo analizó los datos."
+    },
+    "exampleSynonym": {
+      "word": "experto en población",
+      "text": "El experto en población analizó los datos."
+    }
+  },
+  "despendedor": {
+    "definition": "Persona que gasta demasiado y sin cuidado. Se usa poco.",
+    "synonyms": [
+      "derrochador"
+    ],
+    "example": {
+      "word": "despendedor",
+      "text": "El despendedor gastó la herencia."
+    },
+    "exampleSynonym": {
+      "word": "derrochador",
+      "text": "El derrochador gastó la herencia."
+    }
+  },
+  "escamon": {
+    "definition": "Persona que desconfía con facilidad. Es informal.",
+    "synonyms": [
+      "desconfiado"
+    ],
+    "example": {
+      "word": "escamón",
+      "text": "El escamón dudó de la oferta."
+    },
+    "exampleSynonym": {
+      "word": "desconfiado",
+      "text": "El desconfiado dudó de la oferta."
+    }
+  },
+  "estereotipador": {
+    "definition": "Persona que atribuye los mismos rasgos a todo un grupo.",
+    "synonyms": [
+      "persona prejuiciosa"
+    ],
+    "example": {
+      "word": "estereotipador",
+      "text": "El estereotipador generalizó sobre el grupo."
+    },
+    "exampleSynonym": {
+      "word": "persona prejuiciosa",
+      "text": "La persona prejuiciosa generalizó sobre el grupo."
+    }
+  },
+  "estucador": {
+    "definition": "Persona que cubre paredes con una pasta decorativa.",
+    "synonyms": [
+      "decorador de paredes"
+    ],
+    "example": {
+      "word": "estucador",
+      "text": "El estucador terminó la pared."
+    },
+    "exampleSynonym": {
+      "word": "decorador de paredes",
+      "text": "El decorador de paredes terminó la pared."
+    }
+  },
+  "fideero": {
+    "definition": "Persona que hace fideos u otras pastas.",
+    "synonyms": [
+      "persona que hace fideos"
+    ],
+    "example": {
+      "word": "fideero",
+      "text": "El fideero preparó la masa."
+    },
+    "exampleSynonym": {
+      "word": "persona que hace fideos",
+      "text": "La persona que hace fideos preparó la masa."
+    }
+  },
+  "figonero": {
+    "definition": "Persona que lleva un local de comidas sencillas.",
+    "synonyms": [
+      "encargado de una casa de comidas"
+    ],
+    "example": {
+      "word": "figonero",
+      "text": "El figonero sirvió el almuerzo."
+    },
+    "exampleSynonym": {
+      "word": "encargado de una casa de comidas",
+      "text": "El encargado de una casa de comidas sirvió el almuerzo."
+    }
+  },
+  "filautero": {
+    "definition": "Persona que solo piensa en su propio beneficio. Se usa poco.",
+    "synonyms": [
+      "egoísta"
+    ],
+    "example": {
+      "word": "filautero",
+      "text": "El filautero buscó su ventaja."
+    },
+    "exampleSynonym": {
+      "word": "egoísta",
+      "text": "El egoísta buscó su ventaja."
+    }
+  },
+  "jismero": {
+    "definition": "Persona que difunde chismes o rumores.",
+    "synonyms": [
+      "chismoso"
+    ],
+    "example": {
+      "word": "jismero",
+      "text": "El jismero contó el rumor."
+    },
+    "exampleSynonym": {
+      "word": "chismoso",
+      "text": "El chismoso contó el rumor."
+    }
+  },
+  "marroquinero": {
+    "definition": "Persona que fabrica objetos de cuero.",
+    "synonyms": [
+      "artesano del cuero"
+    ],
+    "example": {
+      "word": "marroquinero",
+      "text": "El marroquinero cosió el bolso."
+    },
+    "exampleSynonym": {
+      "word": "artesano del cuero",
+      "text": "El artesano del cuero cosió el bolso."
+    }
+  },
+  "molletero": {
+    "definition": "Persona que prepara o vende molletes.",
+    "synonyms": [
+      "vendedor de molletes"
+    ],
+    "example": {
+      "word": "molletero",
+      "text": "El molletero abrió el puesto."
+    },
+    "exampleSynonym": {
+      "word": "vendedor de molletes",
+      "text": "El vendedor de molletes abrió el puesto."
+    }
+  },
+  "neolector": {
+    "definition": "Persona que ha aprendido a leer hace poco.",
+    "synonyms": [
+      "lector principiante"
+    ],
+    "example": {
+      "word": "neolector",
+      "text": "El neolector leyó el cuento."
+    },
+    "exampleSynonym": {
+      "word": "lector principiante",
+      "text": "El lector principiante leyó el cuento."
+    }
+  },
+  "recensor": {
+    "definition": "Persona que escribe una reseña crítica de una obra.",
+    "synonyms": [
+      "crítico"
+    ],
+    "example": {
+      "word": "recensor",
+      "text": "El recensor comentó la novela."
+    },
+    "exampleSynonym": {
+      "word": "crítico",
+      "text": "El crítico comentó la novela."
+    }
+  },
+  "refundidor": {
+    "definition": "Persona que vuelve a fundir metales.",
+    "synonyms": [
+      "fundidor"
+    ],
+    "example": {
+      "word": "refundidor",
+      "text": "El refundidor preparó el metal."
+    },
+    "exampleSynonym": {
+      "word": "fundidor",
+      "text": "El fundidor preparó el metal."
+    }
+  },
+  "reinador": {
+    "definition": "Persona que reina.",
+    "synonyms": [
+      "soberano"
+    ],
+    "example": {
+      "word": "reinador",
+      "text": "El reinador recibió al consejo."
+    },
+    "exampleSynonym": {
+      "word": "soberano",
+      "text": "El soberano recibió al consejo."
+    }
+  },
+  "temeron": {
+    "definition": "Persona que presume de valiente.",
+    "synonyms": [
+      "fanfarrón"
+    ],
+    "example": {
+      "word": "temerón",
+      "text": "El temerón habló de su valor."
+    },
+    "exampleSynonym": {
+      "word": "fanfarrón",
+      "text": "El fanfarrón habló de su valor."
+    }
+  },
+  "trafagon": {
+    "definition": "Persona que negocia con mucho empeño.",
+    "synonyms": [
+      "negociador activo"
+    ],
+    "example": {
+      "word": "trafagón",
+      "text": "El trafagón cerró el trato."
+    },
+    "exampleSynonym": {
+      "word": "negociador activo",
+      "text": "El negociador activo cerró el trato."
+    }
+  },
+  "afiliado": {
+    "definition": "Persona que pertenece a una asociación o sindicato.",
+    "synonyms": [
+      "miembro"
+    ],
+    "example": {
+      "word": "afiliado",
+      "text": "El afiliado asistió a la reunión."
+    },
+    "exampleSynonym": {
+      "word": "miembro",
+      "text": "El miembro asistió a la reunión."
+    }
+  },
+  "despota-2": {
+    "definition": "Persona que abusa de su autoridad y trata con dureza a otros.",
+    "synonyms": [
+      "tirano"
+    ],
+    "example": {
+      "word": "déspota",
+      "text": "El déspota impuso su voluntad."
+    },
+    "exampleSynonym": {
+      "word": "tirano",
+      "text": "El tirano impuso su voluntad."
+    }
+  },
+  "dezmero-3": {
+    "definition": "Persona que pagaba el diezmo.",
+    "synonyms": [
+      "contribuyente del diezmo"
+    ],
+    "example": {
+      "word": "dezmero",
+      "text": "El dezmero entregó su parte."
+    },
+    "exampleSynonym": {
+      "word": "contribuyente del diezmo",
+      "text": "El contribuyente del diezmo entregó su parte."
+    }
+  },
+  "dialogante-2": {
+    "definition": "Persona que participa en un diálogo.",
+    "synonyms": [
+      "participante en un diálogo"
+    ],
+    "example": {
+      "word": "dialogante",
+      "text": "El dialogante escuchó la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "participante en un diálogo",
+      "text": "El participante en un diálogo escuchó la propuesta."
+    }
+  },
+  "dictador-2": {
+    "definition": "Persona que gobierna sin límites legales.",
+    "synonyms": [
+      "autócrata"
+    ],
+    "example": {
+      "word": "dictador",
+      "text": "El dictador concentró el poder."
+    },
+    "exampleSynonym": {
+      "word": "autócrata",
+      "text": "El autócrata concentró el poder."
+    }
+  },
+  "dictador-3": {
+    "definition": "Persona que abusa de su autoridad y manda con dureza.",
+    "synonyms": [
+      "mandón"
+    ],
+    "example": {
+      "word": "dictador",
+      "text": "Lo llamaban dictador por su carácter."
+    },
+    "exampleSynonym": {
+      "word": "mandón",
+      "text": "Lo llamaban mandón por su carácter."
+    }
+  },
+  "diezmero-2": {
+    "definition": "Persona que pagaba el diezmo.",
+    "synonyms": [
+      "pagador del diezmo"
+    ],
+    "example": {
+      "word": "diezmero",
+      "text": "El diezmero entregó su parte."
+    },
+    "exampleSynonym": {
+      "word": "pagador del diezmo",
+      "text": "El pagador del diezmo entregó su parte."
+    }
+  },
+  "diletante-3": {
+    "definition": "Persona que se ocupa de algo de forma superficial.",
+    "synonyms": [
+      "aficionado ocasional"
+    ],
+    "example": {
+      "word": "diletante",
+      "text": "El diletante estudió pintura un tiempo."
+    },
+    "exampleSynonym": {
+      "word": "aficionado ocasional",
+      "text": "El aficionado ocasional estudió pintura un tiempo."
+    }
+  },
+  "directivo-2": {
+    "definition": "Persona que dirige una empresa u organización.",
+    "synonyms": [
+      "dirigente"
+    ],
+    "example": {
+      "word": "directivo",
+      "text": "El directivo presentó el plan."
+    },
+    "exampleSynonym": {
+      "word": "dirigente",
+      "text": "El dirigente presentó el plan."
+    }
+  },
+  "donante-art-patron": {
+    "definition": "Persona que pagó una obra artística y aparece en ella.",
+    "synonyms": [
+      "mecenas representado"
+    ],
+    "example": {
+      "word": "donante",
+      "text": "El donante aparece en el cuadro."
+    },
+    "exampleSynonym": {
+      "word": "mecenas representado",
+      "text": "El mecenas representado aparece en el cuadro."
+    }
+  },
+  "round3097-inconforme-politico": {
+    "definition": "Persona que rechaza el orden social establecido.",
+    "synonyms": [
+      "inconformista"
+    ],
+    "example": {
+      "word": "inconforme",
+      "text": "El inconforme criticó las normas."
+    },
+    "exampleSynonym": {
+      "word": "inconformista",
+      "text": "El inconformista criticó las normas."
+    }
+  },
+  "round3098-inconsiderado-persona": {
+    "definition": "Persona que actúa sin pensar en las consecuencias.",
+    "synonyms": [
+      "irreflexivo"
+    ],
+    "example": {
+      "word": "inconsiderado",
+      "text": "El inconsiderado decidió sin pensar."
+    },
+    "exampleSynonym": {
+      "word": "irreflexivo",
+      "text": "El irreflexivo decidió sin pensar."
+    }
+  },
+  "round3098-inconstante-persona": {
+    "definition": "Persona que cambia a menudo de opinión o aficiones.",
+    "synonyms": [
+      "voluble"
+    ],
+    "example": {
+      "word": "inconstante",
+      "text": "El inconstante cambió de afición."
+    },
+    "exampleSynonym": {
+      "word": "voluble",
+      "text": "El voluble cambió de afición."
+    }
+  },
+  "round3101-incorruptible-honest": {
+    "definition": "Persona que no acepta sobornos ni actúa sin honradez.",
+    "synonyms": [
+      "íntegro"
+    ],
+    "example": {
+      "word": "incorruptible",
+      "text": "El incorruptible rechazó el regalo."
+    },
+    "exampleSynonym": {
+      "word": "íntegro",
+      "text": "El íntegro rechazó el regalo."
+    }
+  },
+  "round3130-informatico-specialist": {
+    "definition": "Persona que trabaja o investiga en informática.",
+    "synonyms": [
+      "especialista en informática"
+    ],
+    "example": {
+      "word": "informático",
+      "text": "El informático revisó el sistema."
+    },
+    "exampleSynonym": {
+      "word": "especialista en informática",
+      "text": "El especialista en informática revisó el sistema."
+    }
+  },
+  "round3267-jurado-sworn": {
+    "definition": "Persona que ha prometido cumplir las obligaciones de su cargo.",
+    "synonyms": [
+      "persona bajo juramento"
+    ],
+    "example": {
+      "word": "jurado",
+      "text": "El jurado prometió cumplir su cargo."
+    },
+    "exampleSynonym": {
+      "word": "persona bajo juramento",
+      "text": "La persona bajo juramento prometió cumplir su cargo."
+    }
+  },
+  "round3272-kantiano-follower": {
+    "definition": "Persona que sigue la filosofía de Kant.",
+    "synonyms": [
+      "seguidor de Kant"
+    ],
+    "example": {
+      "word": "kantiano",
+      "text": "El kantiano explicó la idea."
+    },
+    "exampleSynonym": {
+      "word": "seguidor de Kant",
+      "text": "El seguidor de Kant explicó la idea."
+    }
+  },
+  "round3293-lambiscon-flattering": {
+    "definition": "Persona que halaga demasiado para conseguir el favor de alguien.",
+    "synonyms": [
+      "adulador"
+    ],
+    "example": {
+      "word": "lambiscón",
+      "text": "El lambiscón elogió al jefe."
+    },
+    "exampleSynonym": {
+      "word": "adulador",
+      "text": "El adulador elogió al jefe."
+    }
+  },
+  "round3323-lechera-person": {
+    "definition": "Persona que vende o reparte leche.",
+    "synonyms": [
+      "vendedora de leche"
+    ],
+    "example": {
+      "word": "lechera",
+      "text": "La lechera abrió el puesto."
+    },
+    "exampleSynonym": {
+      "word": "vendedora de leche",
+      "text": "La vendedora de leche abrió el puesto."
+    }
+  },
+  "round3335-lenero-firewood-seller": {
+    "definition": "Persona que vende o transporta leña.",
+    "synonyms": [
+      "vendedor de leña"
+    ],
+    "example": {
+      "word": "leñero",
+      "text": "El leñero entregó la carga."
+    },
+    "exampleSynonym": {
+      "word": "vendedor de leña",
+      "text": "El vendedor de leña entregó la carga."
+    }
+  },
+  "round3359-limonero-seller": {
+    "definition": "Persona que vende limones.",
+    "synonyms": [
+      "vendedor de limones"
+    ],
+    "example": {
+      "word": "limonero",
+      "text": "El limonero abrió el puesto."
+    },
+    "exampleSynonym": {
+      "word": "vendedor de limones",
+      "text": "El vendedor de limones abrió el puesto."
+    }
+  },
+  "round3360-limosnero-beggar": {
+    "definition": "Persona que pide dinero o ayuda por caridad.",
+    "synonyms": [
+      "mendigo"
+    ],
+    "example": {
+      "word": "limosnero",
+      "text": "El limosnero pidió ayuda."
+    },
+    "exampleSynonym": {
+      "word": "mendigo",
+      "text": "El mendigo pidió ayuda."
+    }
+  },
+  "round3368-liron-sleepy": {
+    "definition": "Persona que duerme mucho. Es informal.",
+    "synonyms": [
+      "dormilón"
+    ],
+    "example": {
+      "word": "lirón",
+      "text": "Lo llamaban lirón por dormir tanto."
+    },
+    "exampleSynonym": {
+      "word": "dormilón",
+      "text": "Lo llamaban dormilón por dormir tanto."
+    }
+  },
+  "round3454-mando-person": {
+    "definition": "Persona que ocupa un cargo de autoridad.",
+    "synonyms": [
+      "jefe"
+    ],
+    "example": {
+      "word": "mando",
+      "text": "El mando dio instrucciones."
+    },
+    "exampleSynonym": {
+      "word": "jefe",
+      "text": "El jefe dio instrucciones."
+    }
+  },
+  "round3464-maniqui-model": {
+    "definition": "Persona que muestra ropa para que otros la vean.",
+    "synonyms": [
+      "modelo"
+    ],
+    "example": {
+      "word": "maniquí",
+      "text": "El maniquí mostró el vestido."
+    },
+    "exampleSynonym": {
+      "word": "modelo",
+      "text": "El modelo mostró el vestido."
+    }
+  },
+  "round3471-mantequillero-maker": {
+    "definition": "Persona que fabrica o vende mantequilla o manteca.",
+    "synonyms": [
+      "fabricante de mantequilla"
+    ],
+    "example": {
+      "word": "mantequillero",
+      "text": "El mantequillero preparó la mantequilla."
+    },
+    "exampleSynonym": {
+      "word": "fabricante de mantequilla",
+      "text": "El fabricante de mantequilla preparó la mantequilla."
+    }
+  },
+  "round3471-mantero-street-vendor": {
+    "definition": "Persona que vende productos en la calle sobre una manta.",
+    "synonyms": [
+      "vendedor ambulante"
+    ],
+    "example": {
+      "word": "mantero",
+      "text": "El mantero recogió su mercancía."
+    },
+    "exampleSynonym": {
+      "word": "vendedor ambulante",
+      "text": "El vendedor ambulante recogió su mercancía."
+    }
+  },
+  "round3480-marchante-street-vendor": {
+    "definition": "Persona que vende productos de un lugar a otro.",
+    "synonyms": [
+      "vendedor ambulante"
+    ],
+    "example": {
+      "word": "marchante",
+      "text": "El marchante llegó al pueblo."
+    },
+    "exampleSynonym": {
+      "word": "vendedor ambulante",
+      "text": "El vendedor ambulante llegó al pueblo."
+    }
+  },
+  "round3488-marioneta-figurative": {
+    "definition": "Persona que actúa bajo el control de otra.",
+    "synonyms": [
+      "títere"
+    ],
+    "example": {
+      "word": "marioneta",
+      "text": "Lo consideraban una marioneta del jefe."
+    },
+    "exampleSynonym": {
+      "word": "títere",
+      "text": "Lo consideraban un títere del jefe."
+    }
+  },
+  "round3490-marisquero-fisher-seller": {
+    "definition": "Persona que pesca o vende mariscos.",
+    "synonyms": [
+      "vendedor de mariscos"
+    ],
+    "example": {
+      "word": "marisquero",
+      "text": "El marisquero abrió su puesto."
+    },
+    "exampleSynonym": {
+      "word": "vendedor de mariscos",
+      "text": "El vendedor de mariscos abrió su puesto."
+    }
+  },
+  "round3498-martir-duty": {
+    "definition": "Persona que se sacrifica mucho por sus obligaciones.",
+    "synonyms": [
+      "persona entregada al deber"
+    ],
+    "example": {
+      "word": "mártir",
+      "text": "La llamaban mártir por su esfuerzo."
+    },
+    "exampleSynonym": {
+      "word": "persona entregada al deber",
+      "text": "La llamaban persona entregada al deber por su esfuerzo."
+    }
+  },
+  "round3527-medianero-mediator": {
+    "definition": "Persona que ayuda a resolver un desacuerdo o cerrar un trato.",
+    "synonyms": [
+      "mediador"
+    ],
+    "example": {
+      "word": "medianero",
+      "text": "El medianero escuchó a ambas partes."
+    },
+    "exampleSynonym": {
+      "word": "mediador",
+      "text": "El mediador escuchó a ambas partes."
+    }
+  },
+  "round3529-medicastro-pretender": {
+    "definition": "Persona que ejerce de médico sin serlo. Es despectivo.",
+    "synonyms": [
+      "falso médico"
+    ],
+    "example": {
+      "word": "medicastro",
+      "text": "El relato menciona a un medicastro."
+    },
+    "exampleSynonym": {
+      "word": "falso médico",
+      "text": "El relato menciona a un falso médico."
+    }
+  },
+  "round3530-mediero-maker": {
+    "definition": "Persona que fabrica medias.",
+    "synonyms": [
+      "fabricante de medias"
+    ],
+    "example": {
+      "word": "mediero",
+      "text": "El mediero terminó el encargo."
+    },
+    "exampleSynonym": {
+      "word": "fabricante de medias",
+      "text": "El fabricante de medias terminó el encargo."
+    }
+  },
+  "round3530-mediero-seller": {
+    "definition": "Persona que vende medias.",
+    "synonyms": [
+      "vendedor de medias"
+    ],
+    "example": {
+      "word": "mediero",
+      "text": "El mediero abrió la tienda."
+    },
+    "exampleSynonym": {
+      "word": "vendedor de medias",
+      "text": "El vendedor de medias abrió la tienda."
+    }
+  },
+  "round3569-metalico-artisan": {
+    "definition": "Persona que trabaja metales como oficio.",
+    "synonyms": [
+      "trabajador de metales"
+    ],
+    "example": {
+      "word": "metálico",
+      "text": "El metálico pulió la pieza."
+    },
+    "exampleSynonym": {
+      "word": "trabajador de metales",
+      "text": "El trabajador de metales pulió la pieza."
+    }
+  },
+  "round3570-metalurgico-person": {
+    "definition": "Persona que trabaja o estudia cómo trabajar los metales.",
+    "synonyms": [
+      "trabajador de la metalurgia"
+    ],
+    "example": {
+      "word": "metalúrgico",
+      "text": "El metalúrgico revisó la pieza."
+    },
+    "exampleSynonym": {
+      "word": "trabajador de la metalurgia",
+      "text": "El trabajador de la metalurgia revisó la pieza."
+    }
+  },
+  "mitomano-2": {
+    "definition": "Persona que inventa o exagera historias habitualmente.",
+    "synonyms": [
+      "persona que inventa historias"
+    ],
+    "example": {
+      "word": "mitómano",
+      "text": "El relato describe al mitómano."
+    },
+    "exampleSynonym": {
+      "word": "persona que inventa historias",
+      "text": "El relato describe a la persona que inventa historias."
+    }
+  },
+  "molendero-2": {
+    "definition": "Persona que muele y trabaja el chocolate.",
+    "synonyms": [
+      "chocolatero"
+    ],
+    "example": {
+      "word": "molendero",
+      "text": "El molendero preparó el chocolate."
+    },
+    "exampleSynonym": {
+      "word": "chocolatero",
+      "text": "El chocolatero preparó el chocolate."
+    }
+  },
+  "monedero-2": {
+    "definition": "Persona que fabrica monedas.",
+    "synonyms": [
+      "acuñador"
+    ],
+    "example": {
+      "word": "monedero",
+      "text": "El monedero terminó las monedas."
+    },
+    "exampleSynonym": {
+      "word": "acuñador",
+      "text": "El acuñador terminó las monedas."
+    }
+  },
+  "montador-2": {
+    "definition": "Persona que ordena y corta las imágenes de una película.",
+    "synonyms": [
+      "editor de cine"
+    ],
+    "example": {
+      "word": "montador",
+      "text": "El montador revisó la película."
+    },
+    "exampleSynonym": {
+      "word": "editor de cine",
+      "text": "El editor de cine revisó la película."
+    }
+  },
+  "miron-2": {
+    "definition": "Persona que disfruta mirando en secreto a otras personas en situaciones íntimas.",
+    "synonyms": [
+      "voyerista"
+    ],
+    "example": {
+      "word": "mirón",
+      "text": "El relato describe al mirón."
+    },
+    "exampleSynonym": {
+      "word": "voyerista",
+      "text": "El relato describe al voyerista."
+    }
+  },
+  "observante-persona": {
+    "definition": "Persona que sigue con rigor una regla religiosa.",
+    "synonyms": [
+      "seguidor estricto"
+    ],
+    "example": {
+      "word": "observante",
+      "text": "El observante cumplió la regla."
+    },
+    "exampleSynonym": {
+      "word": "seguidor estricto",
+      "text": "El seguidor estricto cumplió la regla."
+    }
+  },
+  "opositor-exam": {
+    "definition": "Persona que se presenta a pruebas para obtener un empleo público.",
+    "synonyms": [
+      "aspirante"
+    ],
+    "example": {
+      "word": "opositor",
+      "text": "El opositor preparó el examen."
+    },
+    "exampleSynonym": {
+      "word": "aspirante",
+      "text": "El aspirante preparó el examen."
+    }
+  },
+  "palaciego-persona": {
+    "definition": "Persona que servía o vivía en el palacio de un rey.",
+    "synonyms": [
+      "cortesano"
+    ],
+    "example": {
+      "word": "palaciego",
+      "text": "El palaciego llegó al salón."
+    },
+    "exampleSynonym": {
+      "word": "cortesano",
+      "text": "El cortesano llegó al salón."
+    }
+  }
+}

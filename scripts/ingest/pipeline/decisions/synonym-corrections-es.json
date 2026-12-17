@@ -255202,9 +255202,7 @@
   },
   {
     "entry": "marroquinero",
-    "remove": [
-      "petaquero"
-    ],
+    "remove": [],
     "set": {}
   },
   {
