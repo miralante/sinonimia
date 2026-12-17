@@ -1,0 +1,1402 @@
+{
+  "aterecer": {
+    "definition": "Hacer temblar. También es quedar rígido por el frío. Se usa poco.",
+    "synonyms": [
+      "helarlo"
+    ],
+    "example": {
+      "word": "aterecer",
+      "text": "El frío pudo aterecerlo."
+    },
+    "exampleSynonym": {
+      "word": "helarlo",
+      "text": "El frío pudo helarlo."
+    }
+  },
+  "aterir": {
+    "definition": "Dejar a alguien rígido por el frío. También es quedar así.",
+    "synonyms": [
+      "entumecer"
+    ],
+    "example": {
+      "word": "aterir",
+      "text": "El frío pudo aterirle las manos."
+    },
+    "exampleSynonym": {
+      "word": "entumecer",
+      "text": "El frío pudo entumecerle las manos."
+    }
+  },
+  "atisbadura": {
+    "definition": "Mirada breve y cuidadosa. Es una palabra antigua.",
+    "synonyms": [
+      "ojeada"
+    ],
+    "example": {
+      "word": "atisbadura",
+      "text": "Le bastó una atisbadura."
+    },
+    "exampleSynonym": {
+      "word": "ojeada",
+      "text": "Le bastó una ojeada."
+    }
+  },
+  "atollar": {
+    "definition": "Quedar atascado o sin salida. En Costa Rica también es meter a alguien en un problema.",
+    "synonyms": [
+      "atascarse"
+    ],
+    "example": {
+      "word": "atollar",
+      "text": "El carro pudo atollarse."
+    },
+    "exampleSynonym": {
+      "word": "atascarse",
+      "text": "El carro pudo atascarse."
+    }
+  },
+  "bacin": {
+    "definition": "Recipiente pequeño, a menudo para orinar. También se decía de alguien despreciable.",
+    "synonyms": [
+      "orinal"
+    ],
+    "example": {
+      "word": "bacín",
+      "text": "El museo muestra un bacín."
+    },
+    "exampleSynonym": {
+      "word": "orinal",
+      "text": "El museo muestra un orinal."
+    }
+  },
+  "bacina": {
+    "definition": "Recipiente pequeño. Es una forma antigua de bacín.",
+    "synonyms": [
+      "bacín"
+    ],
+    "example": {
+      "word": "bacina",
+      "text": "El texto menciona una bacina."
+    },
+    "exampleSynonym": {
+      "word": "bacín",
+      "text": "El texto menciona un bacín."
+    }
+  },
+  "bacineta": {
+    "definition": "Recipiente pequeño usado como orinal. Se usa poco.",
+    "synonyms": [
+      "orinal pequeño"
+    ],
+    "example": {
+      "word": "bacineta",
+      "text": "El museo muestra una bacineta."
+    },
+    "exampleSynonym": {
+      "word": "orinal pequeño",
+      "text": "El museo muestra un orinal pequeño."
+    }
+  },
+  "bacinica": {
+    "definition": "Recipiente pequeño y portátil para orinar.",
+    "synonyms": [
+      "orinal"
+    ],
+    "example": {
+      "word": "bacinica",
+      "text": "El niño usó la bacinica."
+    },
+    "exampleSynonym": {
+      "word": "orinal",
+      "text": "El niño usó el orinal."
+    }
+  },
+  "bacteriano": {
+    "definition": "Relacionado con las bacterias o causado por ellas.",
+    "synonyms": [
+      "de las bacterias"
+    ],
+    "example": {
+      "word": "bacteriano",
+      "text": "Estudió el crecimiento bacteriano."
+    },
+    "exampleSynonym": {
+      "word": "de las bacterias",
+      "text": "Estudió el crecimiento de las bacterias."
+    }
+  },
+  "baculo": {
+    "definition": "Bastón que sirve de apoyo. También es el bastón que simboliza la autoridad de un obispo.",
+    "synonyms": [
+      "bastón"
+    ],
+    "example": {
+      "word": "báculo",
+      "text": "Se apoyó en el báculo."
+    },
+    "exampleSynonym": {
+      "word": "bastón",
+      "text": "Se apoyó en el bastón."
+    }
+  },
+  "badajear": {
+    "definition": "Hablar mucho sin decir nada importante.",
+    "synonyms": [
+      "decir necedades"
+    ],
+    "example": {
+      "word": "badajear",
+      "text": "Dejó de badajear."
+    },
+    "exampleSynonym": {
+      "word": "decir necedades",
+      "text": "Dejó de decir necedades."
+    }
+  },
+  "badajo": {
+    "definition": "Pieza que cuelga dentro de una campana. La hace sonar al golpearla.",
+    "synonyms": [
+      "pieza de la campana"
+    ],
+    "example": {
+      "word": "badajo",
+      "text": "El badajo hizo sonar la campana."
+    },
+    "exampleSynonym": {
+      "word": "pieza de la campana",
+      "text": "La pieza de la campana la hizo sonar."
+    }
+  },
+  "badana": {
+    "definition": "Piel fina y suave de oveja o carnero. También es una tira de cuero dentro de un sombrero.",
+    "synonyms": [
+      "piel de oveja"
+    ],
+    "example": {
+      "word": "badana",
+      "text": "El libro lleva una cubierta de badana."
+    },
+    "exampleSynonym": {
+      "word": "piel de oveja",
+      "text": "El libro lleva una cubierta de piel de oveja."
+    }
+  },
+  "badelico": {
+    "definition": "Paleta de metal para recoger brasas. Se usaba en el habla de germanía.",
+    "synonyms": [
+      "badil"
+    ],
+    "example": {
+      "word": "badelico",
+      "text": "El texto menciona un badelico."
+    },
+    "exampleSynonym": {
+      "word": "badil",
+      "text": "El texto menciona un badil."
+    }
+  },
+  "badil": {
+    "definition": "Paleta de metal para mover o recoger brasas.",
+    "synonyms": [
+      "paleta"
+    ],
+    "example": {
+      "word": "badil",
+      "text": "Recogió las brasas con el badil."
+    },
+    "exampleSynonym": {
+      "word": "paleta",
+      "text": "Recogió las brasas con la paleta."
+    }
+  },
+  "badila": {
+    "definition": "Pala pequeña de metal para recoger brasas.",
+    "synonyms": [
+      "pala pequeña"
+    ],
+    "example": {
+      "word": "badila",
+      "text": "Usó la badila para las brasas."
+    },
+    "exampleSynonym": {
+      "word": "pala pequeña",
+      "text": "Usó la pala pequeña para las brasas."
+    }
+  },
+  "badilazo": {
+    "definition": "Golpe dado con un badil.",
+    "synonyms": [
+      "golpe de badil"
+    ],
+    "example": {
+      "word": "badilazo",
+      "text": "El relato menciona un badilazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de badil",
+      "text": "El relato menciona un golpe de badil."
+    }
+  },
+  "badina": {
+    "definition": "Charco de agua quieta, especialmente en un camino.",
+    "synonyms": [
+      "charco"
+    ],
+    "example": {
+      "word": "badina",
+      "text": "Había una badina en el camino."
+    },
+    "exampleSynonym": {
+      "word": "charco",
+      "text": "Había un charco en el camino."
+    }
+  },
+  "bafle": {
+    "definition": "Caja con uno o varios altavoces que ayudan a difundir el sonido.",
+    "synonyms": [
+      "caja acústica"
+    ],
+    "example": {
+      "word": "bafle",
+      "text": "Pusieron el bafle junto a la mesa."
+    },
+    "exampleSynonym": {
+      "word": "caja acústica",
+      "text": "Pusieron la caja acústica junto a la mesa."
+    }
+  },
+  "baga": {
+    "definition": "Cápsula que contiene semillas de lino. En escalada también es un tramo de cuerda.",
+    "synonyms": [
+      "cápsula de lino"
+    ],
+    "example": {
+      "word": "baga",
+      "text": "El texto menciona una baga de lino."
+    },
+    "exampleSynonym": {
+      "word": "cápsula de lino",
+      "text": "El texto menciona una cápsula de lino."
+    }
+  },
+  "bagatela": {
+    "definition": "Cosa de poco valor o importancia.",
+    "synonyms": [
+      "nimiedad"
+    ],
+    "example": {
+      "word": "bagatela",
+      "text": "Le preocupaba una bagatela."
+    },
+    "exampleSynonym": {
+      "word": "nimiedad",
+      "text": "Le preocupaba una nimiedad."
+    }
+  },
+  "bagazo": {
+    "definition": "Parte fibrosa de una planta que queda después de sacar su jugo.",
+    "synonyms": [
+      "residuo fibroso"
+    ],
+    "example": {
+      "word": "bagazo",
+      "text": "Quedó bagazo de caña."
+    },
+    "exampleSynonym": {
+      "word": "residuo fibroso",
+      "text": "Quedó residuo fibroso de caña."
+    }
+  },
+  "baifo": {
+    "definition": "Cría de la cabra. Así se llama en Canarias.",
+    "synonyms": [
+      "cabrito"
+    ],
+    "example": {
+      "word": "baifo",
+      "text": "El baifo seguía a su madre."
+    },
+    "exampleSynonym": {
+      "word": "cabrito",
+      "text": "El cabrito seguía a su madre."
+    }
+  },
+  "bailon": {
+    "definition": "Que disfruta mucho bailando. También describe algo relacionado con el baile. Se usa de manera informal.",
+    "synonyms": [
+      "aficionado al baile"
+    ],
+    "example": {
+      "word": "bailón",
+      "text": "Era un joven bailón."
+    },
+    "exampleSynonym": {
+      "word": "aficionado al baile",
+      "text": "Era un joven aficionado al baile."
+    }
+  },
+  "bailotear": {
+    "definition": "Bailar mucho o sin cuidar demasiado los pasos.",
+    "synonyms": [
+      "bailar"
+    ],
+    "example": {
+      "word": "bailotear",
+      "text": "Se puso a bailotear en la sala."
+    },
+    "exampleSynonym": {
+      "word": "bailar",
+      "text": "Se puso a bailar en la sala."
+    }
+  },
+  "baivel": {
+    "definition": "Herramienta con dos brazos móviles para medir o marcar ángulos.",
+    "synonyms": [
+      "escuadra móvil"
+    ],
+    "example": {
+      "word": "baivel",
+      "text": "El carpintero usó un baivel."
+    },
+    "exampleSynonym": {
+      "word": "escuadra móvil",
+      "text": "El carpintero usó una escuadra móvil."
+    }
+  },
+  "bajel": {
+    "definition": "Barco, sobre todo grande. Se usa en textos antiguos o literarios.",
+    "synonyms": [
+      "barco"
+    ],
+    "example": {
+      "word": "bajel",
+      "text": "El poema menciona un bajel."
+    },
+    "exampleSynonym": {
+      "word": "barco",
+      "text": "El poema menciona un barco."
+    }
+  },
+  "bajoca": {
+    "definition": "Vaina tierna de la judía verde. Se usa en Valencia.",
+    "synonyms": [
+      "judías verdes"
+    ],
+    "example": {
+      "word": "bajoca",
+      "text": "Cocinó las bajocas."
+    },
+    "exampleSynonym": {
+      "word": "judías verdes",
+      "text": "Cocinó las judías verdes."
+    }
+  },
+  "bajorrelieve": {
+    "definition": "Escultura cuyas figuras sobresalen poco de la superficie.",
+    "synonyms": [
+      "relieve bajo"
+    ],
+    "example": {
+      "word": "bajorrelieve",
+      "text": "El muro tiene un bajorrelieve."
+    },
+    "exampleSynonym": {
+      "word": "relieve bajo",
+      "text": "El muro tiene un relieve bajo."
+    }
+  },
+  "baladi": {
+    "definition": "Que tiene poca importancia o valor.",
+    "synonyms": [
+      "insignificante"
+    ],
+    "example": {
+      "word": "baladí",
+      "text": "Parecía un asunto baladí."
+    },
+    "exampleSynonym": {
+      "word": "insignificante",
+      "text": "Parecía un asunto insignificante."
+    }
+  },
+  "balador": {
+    "definition": "Que emite el sonido propio de las ovejas.",
+    "synonyms": [
+      "que bala"
+    ],
+    "example": {
+      "word": "balador",
+      "text": "El animal balador se acercó."
+    },
+    "exampleSynonym": {
+      "word": "que bala",
+      "text": "El animal que bala se acercó."
+    }
+  },
+  "baladrar": {
+    "definition": "Gritar o dar voces. Es una forma antigua.",
+    "synonyms": [
+      "gritar"
+    ],
+    "example": {
+      "word": "baladrar",
+      "text": "El texto usa baladrar."
+    },
+    "exampleSynonym": {
+      "word": "gritar",
+      "text": "El texto usa gritar."
+    }
+  },
+  "baladro": {
+    "definition": "Grito fuerte.",
+    "synonyms": [
+      "alarido"
+    ],
+    "example": {
+      "word": "baladro",
+      "text": "Se oyó un baladro."
+    },
+    "exampleSynonym": {
+      "word": "alarido",
+      "text": "Se oyó un alarido."
+    }
+  },
+  "baladron": {
+    "definition": "Persona que presume mucho de valiente.",
+    "synonyms": [
+      "fanfarrón"
+    ],
+    "example": {
+      "word": "baladrón",
+      "text": "El personaje era un baladrón."
+    },
+    "exampleSynonym": {
+      "word": "fanfarrón",
+      "text": "El personaje era un fanfarrón."
+    }
+  },
+  "baladronada": {
+    "definition": "Dicho o hecho de quien presume de valiente sin motivo.",
+    "synonyms": [
+      "fanfarronada"
+    ],
+    "example": {
+      "word": "baladronada",
+      "text": "El cuento critica su baladronada."
+    },
+    "exampleSynonym": {
+      "word": "fanfarronada",
+      "text": "El cuento critica su fanfarronada."
+    }
+  },
+  "balago": {
+    "definition": "Paja larga de cereal usada para cubrir techos.",
+    "synonyms": [
+      "paja larga"
+    ],
+    "example": {
+      "word": "balago",
+      "text": "El techo era de balago."
+    },
+    "exampleSynonym": {
+      "word": "paja larga",
+      "text": "El techo era de paja larga."
+    }
+  },
+  "balaj": {
+    "definition": "Piedra de color rojo rosado, de un tipo de espinela.",
+    "synonyms": [
+      "espinela roja"
+    ],
+    "example": {
+      "word": "balaj",
+      "text": "El museo muestra un balaj."
+    },
+    "exampleSynonym": {
+      "word": "espinela roja",
+      "text": "El museo muestra una espinela roja."
+    }
+  },
+  "balalaica": {
+    "definition": "Instrumento ruso de cuerda con caja triangular y normalmente tres cuerdas.",
+    "synonyms": [
+      "instrumento de cuerda"
+    ],
+    "example": {
+      "word": "balalaica",
+      "text": "Tocaba la balalaica."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de cuerda",
+      "text": "Tocaba un instrumento de cuerda."
+    }
+  },
+  "balanzon": {
+    "definition": "Vasija con mango que usaban los plateros para limpiar metales.",
+    "synonyms": [
+      "vasija de platero"
+    ],
+    "example": {
+      "word": "balanzón",
+      "text": "El museo conserva un balanzón."
+    },
+    "exampleSynonym": {
+      "word": "vasija de platero",
+      "text": "El museo conserva una vasija de platero."
+    }
+  },
+  "balasto": {
+    "definition": "Capa de grava que sostiene las traviesas de una vía de tren.",
+    "synonyms": [
+      "capa de grava"
+    ],
+    "example": {
+      "word": "balasto",
+      "text": "Revisaron el balasto de la vía."
+    },
+    "exampleSynonym": {
+      "word": "capa de grava",
+      "text": "Revisaron la capa de grava de la vía."
+    }
+  },
+  "balate": {
+    "definition": "Borde del terreno. En algunas regiones también es un muro de piedra que lo sostiene.",
+    "synonyms": [
+      "borde del terreno"
+    ],
+    "example": {
+      "word": "balate",
+      "text": "Caminó por el balate."
+    },
+    "exampleSynonym": {
+      "word": "borde del terreno",
+      "text": "Caminó por el borde del terreno."
+    }
+  },
+  "balaustrada": {
+    "definition": "Barandilla formada por una fila de pequeñas columnas.",
+    "synonyms": [
+      "barandilla"
+    ],
+    "example": {
+      "word": "balaustrada",
+      "text": "La escalera tiene una balaustrada."
+    },
+    "exampleSynonym": {
+      "word": "barandilla",
+      "text": "La escalera tiene una barandilla."
+    }
+  },
+  "balbucir": {
+    "definition": "Hablar con dificultad y vacilar al pronunciar los sonidos.",
+    "synonyms": [
+      "titubear"
+    ],
+    "example": {
+      "word": "balbucir",
+      "text": "Empezó a balbucir una respuesta."
+    },
+    "exampleSynonym": {
+      "word": "titubear",
+      "text": "Empezó a titubear al responder."
+    }
+  },
+  "balcanizar": {
+    "definition": "Dividir un territorio en partes que suelen enfrentarse. También es dividir algo de forma conflictiva.",
+    "synonyms": [
+      "fragmentar"
+    ],
+    "example": {
+      "word": "balcanizar",
+      "text": "El conflicto pudo balcanizar la región."
+    },
+    "exampleSynonym": {
+      "word": "fragmentar",
+      "text": "El conflicto pudo fragmentar la región."
+    }
+  },
+  "balconcillo": {
+    "definition": "Balcón pequeño.",
+    "synonyms": [
+      "balcón pequeño"
+    ],
+    "example": {
+      "word": "balconcillo",
+      "text": "Salió al balconcillo."
+    },
+    "exampleSynonym": {
+      "word": "balcón pequeño",
+      "text": "Salió al balcón pequeño."
+    }
+  },
+  "balconeria": {
+    "definition": "Conjunto de balcones de un edificio.",
+    "synonyms": [
+      "conjunto de balcones"
+    ],
+    "example": {
+      "word": "balconería",
+      "text": "La balconería da a la plaza."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de balcones",
+      "text": "El conjunto de balcones da a la plaza."
+    }
+  },
+  "balda": {
+    "definition": "Tabla horizontal de un mueble donde se ponen objetos.",
+    "synonyms": [
+      "estante"
+    ],
+    "example": {
+      "word": "balda",
+      "text": "Puso el libro en la balda."
+    },
+    "exampleSynonym": {
+      "word": "estante",
+      "text": "Puso el libro en el estante."
+    }
+  },
+  "baldar": {
+    "definition": "Dejar a alguien sin poder mover una parte del cuerpo. También es cansarlo mucho.",
+    "synonyms": [
+      "agotar"
+    ],
+    "example": {
+      "word": "baldar",
+      "text": "El trabajo pudo baldarla."
+    },
+    "exampleSynonym": {
+      "word": "agotar",
+      "text": "El trabajo pudo agotarla."
+    }
+  },
+  "baldear": {
+    "definition": "Limpiar echando agua con un cubo.",
+    "synonyms": [
+      "enjuagar"
+    ],
+    "example": {
+      "word": "baldear",
+      "text": "Van a baldear la cubierta."
+    },
+    "exampleSynonym": {
+      "word": "enjuagar",
+      "text": "Van a enjuagar la cubierta."
+    }
+  },
+  "baldon": {
+    "definition": "Ofensa que causa deshonra.",
+    "synonyms": [
+      "afrenta"
+    ],
+    "example": {
+      "word": "baldón",
+      "text": "El texto habla de un baldón."
+    },
+    "exampleSynonym": {
+      "word": "afrenta",
+      "text": "El texto habla de una afrenta."
+    }
+  },
+  "baldonador": {
+    "definition": "Que ofende o deshonra. También nombra a quien lo hace.",
+    "synonyms": [
+      "ofensor"
+    ],
+    "example": {
+      "word": "baldonador",
+      "text": "El relato menciona al baldonador."
+    },
+    "exampleSynonym": {
+      "word": "ofensor",
+      "text": "El relato menciona al ofensor."
+    }
+  },
+  "baldosa": {
+    "definition": "Pieza plana que se usa para cubrir suelos o paredes.",
+    "synonyms": [
+      "pieza plana"
+    ],
+    "example": {
+      "word": "baldosa",
+      "text": "Cambió una baldosa del suelo."
+    },
+    "exampleSynonym": {
+      "word": "pieza plana",
+      "text": "Cambió una pieza plana del suelo."
+    }
+  },
+  "baldragas": {
+    "definition": "Persona floja o de poco carácter. Se usa de manera despectiva e informal.",
+    "synonyms": [
+      "persona floja"
+    ],
+    "example": {
+      "word": "baldragas",
+      "text": "El personaje era un baldragas."
+    },
+    "exampleSynonym": {
+      "word": "persona floja",
+      "text": "El personaje era una persona floja."
+    }
+  },
+  "balea": {
+    "definition": "Escoba rústica hecha de ramas para barrer las eras.",
+    "synonyms": [
+      "escoba de ramas"
+    ],
+    "example": {
+      "word": "balea",
+      "text": "Usó una balea en la era."
+    },
+    "exampleSynonym": {
+      "word": "escoba de ramas",
+      "text": "Usó una escoba de ramas en la era."
+    }
+  },
+  "balido": {
+    "definition": "Sonido que hacen las ovejas y las cabras.",
+    "synonyms": [
+      "sonido de una oveja"
+    ],
+    "example": {
+      "word": "balido",
+      "text": "Se oyó un balido."
+    },
+    "exampleSynonym": {
+      "word": "sonido de una oveja",
+      "text": "Se oyó el sonido de una oveja."
+    }
+  },
+  "ballenato": {
+    "definition": "Cría de la ballena.",
+    "synonyms": [
+      "cría de ballena"
+    ],
+    "example": {
+      "word": "ballenato",
+      "text": "Vieron un ballenato."
+    },
+    "exampleSynonym": {
+      "word": "cría de ballena",
+      "text": "Vieron una cría de ballena."
+    }
+  },
+  "balompedico": {
+    "definition": "Relacionado con el fútbol.",
+    "synonyms": [
+      "futbolístico"
+    ],
+    "example": {
+      "word": "balompédico",
+      "text": "El libro describe el juego balompédico."
+    },
+    "exampleSynonym": {
+      "word": "futbolístico",
+      "text": "El libro describe el juego futbolístico."
+    }
+  },
+  "balsadera": {
+    "definition": "Lugar donde se cruza un río en balsa.",
+    "synonyms": [
+      "paso de balsa"
+    ],
+    "example": {
+      "word": "balsadera",
+      "text": "Llegaron a la balsadera."
+    },
+    "exampleSynonym": {
+      "word": "paso de balsa",
+      "text": "Llegaron al paso de balsa."
+    }
+  },
+  "balsadero": {
+    "definition": "Lugar de un río donde se cruza en balsa o barca.",
+    "synonyms": [
+      "paso de barca"
+    ],
+    "example": {
+      "word": "balsadero",
+      "text": "Buscaron el balsadero."
+    },
+    "exampleSynonym": {
+      "word": "paso de barca",
+      "text": "Buscaron el paso de barca."
+    }
+  },
+  "balsamera": {
+    "definition": "Vasija pequeña y cerrada para guardar bálsamo.",
+    "synonyms": [
+      "vasija de bálsamo"
+    ],
+    "example": {
+      "word": "balsamera",
+      "text": "El museo muestra una balsamera."
+    },
+    "exampleSynonym": {
+      "word": "vasija de bálsamo",
+      "text": "El museo muestra una vasija de bálsamo."
+    }
+  },
+  "balsamerita": {
+    "definition": "Balsamera muy pequeña.",
+    "synonyms": [
+      "vasija pequeña de bálsamo"
+    ],
+    "example": {
+      "word": "balsamerita",
+      "text": "El museo conserva una balsamerita."
+    },
+    "exampleSynonym": {
+      "word": "vasija pequeña de bálsamo",
+      "text": "El museo conserva una vasija pequeña de bálsamo."
+    }
+  },
+  "balsar": {
+    "definition": "Terreno pantanoso o cubierto de maleza.",
+    "synonyms": [
+      "terreno pantanoso"
+    ],
+    "example": {
+      "word": "balsar",
+      "text": "Cruzaron un balsar."
+    },
+    "exampleSynonym": {
+      "word": "terreno pantanoso",
+      "text": "Cruzaron un terreno pantanoso."
+    }
+  },
+  "baluma": {
+    "definition": "Borde trasero de una vela de barco.",
+    "synonyms": [
+      "borde trasero"
+    ],
+    "example": {
+      "word": "baluma",
+      "text": "Revisaron la baluma de la vela."
+    },
+    "exampleSynonym": {
+      "word": "borde trasero",
+      "text": "Revisaron el borde trasero de la vela."
+    }
+  },
+  "balumba": {
+    "definition": "Conjunto de cosas que ocupa mucho espacio.",
+    "synonyms": [
+      "gran bulto"
+    ],
+    "example": {
+      "word": "balumba",
+      "text": "Movieron la balumba de cajas."
+    },
+    "exampleSynonym": {
+      "word": "gran bulto",
+      "text": "Movieron el gran bulto de cajas."
+    }
+  },
+  "balumbo": {
+    "definition": "Cosa que ocupa mucho espacio y estorba.",
+    "synonyms": [
+      "bulto"
+    ],
+    "example": {
+      "word": "balumbo",
+      "text": "Ese balumbo tapaba la puerta."
+    },
+    "exampleSynonym": {
+      "word": "bulto",
+      "text": "Ese bulto tapaba la puerta."
+    }
+  },
+  "bambalina": {
+    "definition": "Tela horizontal que oculta la parte alta del escenario.",
+    "synonyms": [
+      "tela del escenario"
+    ],
+    "example": {
+      "word": "bambalina",
+      "text": "Colgaron una bambalina."
+    },
+    "exampleSynonym": {
+      "word": "tela del escenario",
+      "text": "Colgaron una tela del escenario."
+    }
+  },
+  "bamboche": {
+    "definition": "Persona de baja estatura y cuerpo grueso. Se usa de forma despectiva e informal.",
+    "synonyms": [
+      "persona baja y gruesa"
+    ],
+    "example": {
+      "word": "bamboche",
+      "text": "El relato lo llama bamboche."
+    },
+    "exampleSynonym": {
+      "word": "persona baja y gruesa",
+      "text": "El relato lo llama persona baja y gruesa."
+    }
+  },
+  "bambolear": {
+    "definition": "Mover algo de un lado a otro sin estabilidad. También es moverse así.",
+    "synonyms": [
+      "balancear"
+    ],
+    "example": {
+      "word": "bambolear",
+      "text": "El viento hizo bambolear la lámpara."
+    },
+    "exampleSynonym": {
+      "word": "balancear",
+      "text": "El viento hizo balancear la lámpara."
+    }
+  },
+  "bambolla": {
+    "definition": "Burbuja o bulto blando. También es una apariencia exagerada y vacía.",
+    "synonyms": [
+      "burbuja"
+    ],
+    "example": {
+      "word": "bambolla",
+      "text": "La superficie tenía una bambolla."
+    },
+    "exampleSynonym": {
+      "word": "burbuja",
+      "text": "La superficie tenía una burbuja."
+    }
+  },
+  "banalizar": {
+    "definition": "Quitar importancia o interés a algo.",
+    "synonyms": [
+      "trivializar"
+    ],
+    "example": {
+      "word": "banalizar",
+      "text": "No conviene banalizar el problema."
+    },
+    "exampleSynonym": {
+      "word": "trivializar",
+      "text": "No conviene trivializar el problema."
+    }
+  },
+  "bancal": {
+    "definition": "Terreno llano preparado para cultivar en una pendiente.",
+    "synonyms": [
+      "terraza de cultivo"
+    ],
+    "example": {
+      "word": "bancal",
+      "text": "Plantaron tomates en el bancal."
+    },
+    "exampleSynonym": {
+      "word": "terraza de cultivo",
+      "text": "Plantaron tomates en la terraza de cultivo."
+    }
+  },
+  "bancocracia": {
+    "definition": "Dominio excesivo de los bancos sobre el gobierno.",
+    "synonyms": [
+      "poder de los bancos"
+    ],
+    "example": {
+      "word": "bancocracia",
+      "text": "El ensayo critica la bancocracia."
+    },
+    "exampleSynonym": {
+      "word": "poder de los bancos",
+      "text": "El ensayo critica el poder de los bancos."
+    }
+  },
+  "bandarra": {
+    "definition": "Persona sinvergüenza o poco honrada. Se usa de manera informal.",
+    "synonyms": [
+      "sinvergüenza"
+    ],
+    "example": {
+      "word": "bandarra",
+      "text": "El cuento lo llama bandarra."
+    },
+    "exampleSynonym": {
+      "word": "sinvergüenza",
+      "text": "El cuento lo llama sinvergüenza."
+    }
+  },
+  "bandejar": {
+    "definition": "Crear o mantener grupos enfrentados. Es una forma antigua.",
+    "synonyms": [
+      "formar bandos"
+    ],
+    "example": {
+      "word": "bandejar",
+      "text": "El texto usa bandejar."
+    },
+    "exampleSynonym": {
+      "word": "formar bandos",
+      "text": "El texto usa formar bandos."
+    }
+  },
+  "banderia": {
+    "definition": "Grupo de personas que siguen un bando.",
+    "synonyms": [
+      "facción"
+    ],
+    "example": {
+      "word": "bandería",
+      "text": "El relato menciona una bandería."
+    },
+    "exampleSynonym": {
+      "word": "facción",
+      "text": "El relato menciona una facción."
+    }
+  },
+  "banderizar": {
+    "definition": "Dividir una comunidad en grupos enfrentados.",
+    "synonyms": [
+      "dividir en bandos"
+    ],
+    "example": {
+      "word": "banderizar",
+      "text": "Quiso banderizar la comunidad."
+    },
+    "exampleSynonym": {
+      "word": "dividir en bandos",
+      "text": "Quiso dividir en bandos la comunidad."
+    }
+  },
+  "banderizo": {
+    "definition": "Que sigue a un bando o grupo enfrentado a otros.",
+    "synonyms": [
+      "partidista"
+    ],
+    "example": {
+      "word": "banderizo",
+      "text": "Era un vecino banderizo."
+    },
+    "exampleSynonym": {
+      "word": "partidista",
+      "text": "Era un vecino partidista."
+    }
+  },
+  "banderola": {
+    "definition": "Bandera pequeña usada como adorno o señal.",
+    "synonyms": [
+      "bandera pequeña"
+    ],
+    "example": {
+      "word": "banderola",
+      "text": "Colgaron una banderola."
+    },
+    "exampleSynonym": {
+      "word": "bandera pequeña",
+      "text": "Colgaron una bandera pequeña."
+    }
+  },
+  "bandir": {
+    "definition": "Publicar una orden que prohibía volver a alguien a un lugar. Es una forma antigua.",
+    "synonyms": [
+      "proscribir"
+    ],
+    "example": {
+      "word": "bandir",
+      "text": "El texto antiguo usa bandir."
+    },
+    "exampleSynonym": {
+      "word": "proscribir",
+      "text": "El texto antiguo usa proscribir."
+    }
+  },
+  "bandolera": {
+    "definition": "Correa que cruza el pecho desde un hombro. También nombraba a una mujer que robaba en lugares apartados.",
+    "synonyms": [
+      "correa cruzada"
+    ],
+    "example": {
+      "word": "bandolera",
+      "text": "Llevaba la bolsa en bandolera."
+    },
+    "exampleSynonym": {
+      "word": "correa cruzada",
+      "text": "Llevaba la bolsa con una correa cruzada."
+    }
+  },
+  "bandolerismo": {
+    "definition": "Actividad de grupos que roban en caminos o lugares apartados.",
+    "synonyms": [
+      "robo en caminos"
+    ],
+    "example": {
+      "word": "bandolerismo",
+      "text": "El libro estudia el bandolerismo."
+    },
+    "exampleSynonym": {
+      "word": "robo en caminos",
+      "text": "El libro estudia el robo en caminos."
+    }
+  },
+  "bandolero": {
+    "definition": "Persona que roba en caminos o lugares apartados.",
+    "synonyms": [
+      "ladrón de caminos"
+    ],
+    "example": {
+      "word": "bandolero",
+      "text": "El cuento menciona a un bandolero."
+    },
+    "exampleSynonym": {
+      "word": "ladrón de caminos",
+      "text": "El cuento menciona a un ladrón de caminos."
+    }
+  },
+  "bandoneon": {
+    "definition": "Instrumento de viento con fuelle y botones, típico del tango.",
+    "synonyms": [
+      "instrumento de fuelle"
+    ],
+    "example": {
+      "word": "bandoneón",
+      "text": "Sonaba un bandoneón."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de fuelle",
+      "text": "Sonaba un instrumento de fuelle."
+    }
+  },
+  "banir": {
+    "definition": "Publicar una orden que dejaba a alguien fuera de la ley. Es una forma antigua.",
+    "synonyms": [
+      "proscribir"
+    ],
+    "example": {
+      "word": "banir",
+      "text": "El texto antiguo usa banir."
+    },
+    "exampleSynonym": {
+      "word": "proscribir",
+      "text": "El texto antiguo usa proscribir."
+    }
+  },
+  "banquetear": {
+    "definition": "Dar o participar en una comida abundante de celebración.",
+    "synonyms": [
+      "celebrar con un banquete"
+    ],
+    "example": {
+      "word": "banquetear",
+      "text": "Se reunieron a banquetear."
+    },
+    "exampleSynonym": {
+      "word": "celebrar con un banquete",
+      "text": "Se reunieron a celebrar con un banquete."
+    }
+  },
+  "banquisa": {
+    "definition": "Masa de hielo que flota en el mar. Es común en las regiones polares.",
+    "synonyms": [
+      "hielo marino"
+    ],
+    "example": {
+      "word": "banquisa",
+      "text": "El barco vio la banquisa."
+    },
+    "exampleSynonym": {
+      "word": "hielo marino",
+      "text": "El barco vio el hielo marino."
+    }
+  },
+  "bantu": {
+    "definition": "Relacionado con los pueblos que hablan lenguas bantúes. También nombra esas lenguas.",
+    "synonyms": [
+      "de los pueblos bantúes"
+    ],
+    "example": {
+      "word": "bantú",
+      "text": "Estudió la cultura bantú."
+    },
+    "exampleSynonym": {
+      "word": "de los pueblos bantúes",
+      "text": "Estudió la cultura de los pueblos bantúes."
+    }
+  },
+  "banyo": {
+    "definition": "Instrumento de cuerda con caja redonda y mástil largo.",
+    "synonyms": [
+      "instrumento de cuerda"
+    ],
+    "example": {
+      "word": "banyo",
+      "text": "Tocaba el banyo."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de cuerda",
+      "text": "Tocaba un instrumento de cuerda."
+    }
+  },
+  "banzo": {
+    "definition": "Listón largo que refuerza un lado de una estructura, como una escalera.",
+    "synonyms": [
+      "larguero"
+    ],
+    "example": {
+      "word": "banzo",
+      "text": "Revisó el banzo de la escalera."
+    },
+    "exampleSynonym": {
+      "word": "larguero",
+      "text": "Revisó el larguero de la escalera."
+    }
+  },
+  "banero": {
+    "definition": "Persona que cuida los baños o atiende a quienes se bañan. En algunas regiones es socorrista.",
+    "synonyms": [
+      "socorrista"
+    ],
+    "example": {
+      "word": "bañero",
+      "text": "El bañero vigilaba la playa."
+    },
+    "exampleSynonym": {
+      "word": "socorrista",
+      "text": "El socorrista vigilaba la playa."
+    }
+  },
+  "baobab": {
+    "definition": "Árbol tropical de tronco muy grueso y ramas extendidas.",
+    "synonyms": [
+      "árbol tropical"
+    ],
+    "example": {
+      "word": "baobab",
+      "text": "El baobab crecía en la llanura."
+    },
+    "exampleSynonym": {
+      "word": "árbol tropical",
+      "text": "El árbol tropical crecía en la llanura."
+    }
+  },
+  "baptismo": {
+    "definition": "Bautismo. Es una forma antigua de nombrarlo.",
+    "synonyms": [
+      "bautismo"
+    ],
+    "example": {
+      "word": "baptismo",
+      "text": "El texto menciona el baptismo."
+    },
+    "exampleSynonym": {
+      "word": "bautismo",
+      "text": "El texto menciona el bautismo."
+    }
+  },
+  "baptizar": {
+    "definition": "Bautizar. Es una forma antigua.",
+    "synonyms": [
+      "bautizar"
+    ],
+    "example": {
+      "word": "baptizar",
+      "text": "El texto antiguo usa baptizar."
+    },
+    "exampleSynonym": {
+      "word": "bautizar",
+      "text": "El texto antiguo usa bautizar."
+    }
+  },
+  "baque": {
+    "definition": "Golpe fuerte al caer.",
+    "synonyms": [
+      "batacazo"
+    ],
+    "example": {
+      "word": "baque",
+      "text": "La caída dio un baque."
+    },
+    "exampleSynonym": {
+      "word": "batacazo",
+      "text": "La caída dio un batacazo."
+    }
+  },
+  "baquetazo": {
+    "definition": "Golpe dado con una baqueta.",
+    "synonyms": [
+      "golpe de baqueta"
+    ],
+    "example": {
+      "word": "baquetazo",
+      "text": "Se oyó un baquetazo en el tambor."
+    },
+    "exampleSynonym": {
+      "word": "golpe de baqueta",
+      "text": "Se oyó un golpe de baqueta en el tambor."
+    }
+  },
+  "baquetear": {
+    "definition": "Golpear algo varias veces o desgastarlo. También es tratar a alguien con dureza.",
+    "synonyms": [
+      "maltratar"
+    ],
+    "example": {
+      "word": "baquetear",
+      "text": "No quiso baquetear al aprendiz."
+    },
+    "exampleSynonym": {
+      "word": "maltratar",
+      "text": "No quiso maltratar al aprendiz."
+    }
+  },
+  "baqueton": {
+    "definition": "Adorno largo y redondo de columnas o paredes.",
+    "synonyms": [
+      "moldura redonda"
+    ],
+    "example": {
+      "word": "baquetón",
+      "text": "La columna tiene un baquetón."
+    },
+    "exampleSynonym": {
+      "word": "moldura redonda",
+      "text": "La columna tiene una moldura redonda."
+    }
+  },
+  "baquico": {
+    "definition": "Relacionado con Baco, dios del vino. También puede referirse a la embriaguez.",
+    "synonyms": [
+      "de Baco"
+    ],
+    "example": {
+      "word": "báquica",
+      "text": "El poema describe una fiesta báquica."
+    },
+    "exampleSynonym": {
+      "word": "de Baco",
+      "text": "El poema describe una fiesta de Baco."
+    }
+  },
+  "barahunda": {
+    "definition": "Gran ruido y desorden causado por muchas personas.",
+    "synonyms": [
+      "alboroto"
+    ],
+    "example": {
+      "word": "barahúnda",
+      "text": "Había una barahúnda en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "alboroto",
+      "text": "Había un alboroto en la plaza."
+    }
+  },
+  "barahustar": {
+    "definition": "Confundir o trastornar algo. Es una forma antigua.",
+    "synonyms": [
+      "confundir"
+    ],
+    "example": {
+      "word": "barahustar",
+      "text": "El texto antiguo usa barahustar."
+    },
+    "exampleSynonym": {
+      "word": "confundir",
+      "text": "El texto antiguo usa confundir."
+    }
+  }
+}
