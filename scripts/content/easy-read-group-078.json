@@ -1,0 +1,1402 @@
+{
+  "sobregiro": {
+    "definition": "Dinero gastado por encima del saldo disponible en una cuenta.",
+    "synonyms": [
+      "giro en descubierto"
+    ],
+    "example": {
+      "word": "sobregiro",
+      "text": "El banco cobró un sobregiro."
+    },
+    "exampleSynonym": {
+      "word": "giro en descubierto",
+      "text": "El banco cobró un giro en descubierto."
+    }
+  },
+  "sobreseer": {
+    "definition": "Cerrar total o parcialmente una causa judicial sin decidir el asunto principal.",
+    "synonyms": [
+      "decretar el sobreseimiento"
+    ],
+    "example": {
+      "word": "sobreseer",
+      "text": "El juez decidió sobreseer la causa."
+    },
+    "exampleSynonym": {
+      "word": "decretar el sobreseimiento",
+      "text": "El juez decidió decretar el sobreseimiento de la causa."
+    }
+  },
+  "solvencia": {
+    "definition": "Capacidad de pagar las deudas y cumplir otras obligaciones.",
+    "synonyms": [
+      "capacidad de pago"
+    ],
+    "example": {
+      "word": "solvencia",
+      "text": "Evaluaron su solvencia."
+    },
+    "exampleSynonym": {
+      "word": "capacidad de pago",
+      "text": "Evaluaron su capacidad de pago."
+    }
+  },
+  "subarriendo": {
+    "definition": "Alquiler que hace quien ya tiene un bien alquilado.",
+    "synonyms": [
+      "subarrendamiento"
+    ],
+    "example": {
+      "word": "subarriendo",
+      "text": "Firmó un subarriendo."
+    },
+    "exampleSynonym": {
+      "word": "subarrendamiento",
+      "text": "Firmó un subarrendamiento."
+    }
+  },
+  "subvencionar": {
+    "definition": "Dar dinero para apoyar una actividad o proyecto.",
+    "synonyms": [
+      "conceder una subvención"
+    ],
+    "example": {
+      "word": "subvencionar",
+      "text": "Decidieron subvencionar el proyecto."
+    },
+    "exampleSynonym": {
+      "word": "conceder una subvención",
+      "text": "Decidieron conceder una subvención al proyecto."
+    }
+  },
+  "sumario": {
+    "definition": "Resumen breve de un contenido. En derecho, investigación previa al juicio en ciertos sistemas.",
+    "synonyms": [
+      "resumen"
+    ],
+    "example": {
+      "word": "sumario",
+      "text": "Leyó el sumario del libro."
+    },
+    "exampleSynonym": {
+      "word": "resumen",
+      "text": "Leyó el resumen del libro."
+    }
+  },
+  "tasar": {
+    "definition": "Estimar o fijar el valor de un bien o unos daños.",
+    "synonyms": [
+      "valorar económicamente"
+    ],
+    "example": {
+      "word": "tasar",
+      "text": "Van a tasar la vivienda."
+    },
+    "exampleSynonym": {
+      "word": "valorar económicamente",
+      "text": "Van a valorar económicamente la vivienda."
+    }
+  },
+  "telemedicina": {
+    "definition": "Atención médica a distancia mediante medios de comunicación.",
+    "synonyms": [
+      "atención médica a distancia"
+    ],
+    "example": {
+      "word": "telemedicina",
+      "text": "Recibió atención por telemedicina."
+    },
+    "exampleSynonym": {
+      "word": "atención médica a distancia",
+      "text": "Recibió atención médica a distancia."
+    }
+  },
+  "tendinitis": {
+    "definition": "Afección de un tendón que puede causar dolor e inflamación.",
+    "synonyms": [
+      "inflamación de un tendón"
+    ],
+    "example": {
+      "word": "tendinitis",
+      "text": "Le diagnosticaron tendinitis."
+    },
+    "exampleSynonym": {
+      "word": "inflamación de un tendón",
+      "text": "Le diagnosticaron una inflamación de un tendón."
+    }
+  },
+  "tercerizar": {
+    "definition": "Encargar una tarea o servicio a una empresa externa.",
+    "synonyms": [
+      "externalizar"
+    ],
+    "example": {
+      "word": "tercerizar",
+      "text": "Decidieron tercerizar el servicio."
+    },
+    "exampleSynonym": {
+      "word": "externalizar",
+      "text": "Decidieron externalizar el servicio."
+    }
+  },
+  "tetanos": {
+    "definition": "Enfermedad grave que causa rigidez y espasmos musculares.",
+    "synonyms": [
+      "enfermedad por toxina tetánica"
+    ],
+    "example": {
+      "word": "tétanos",
+      "text": "Le diagnosticaron tétanos."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad por toxina tetánica",
+      "text": "Le diagnosticaron una enfermedad por toxina tetánica."
+    }
+  },
+  "titularidad": {
+    "definition": "Condición de ser titular de un bien, derecho o cargo.",
+    "synonyms": [
+      "condición de titular"
+    ],
+    "example": {
+      "word": "titularidad",
+      "text": "Confirmó la titularidad de la cuenta."
+    },
+    "exampleSynonym": {
+      "word": "condición de titular",
+      "text": "Confirmó su condición de titular de la cuenta."
+    }
+  },
+  "tomografia": {
+    "definition": "Técnica que obtiene imágenes de partes internas del cuerpo en cortes.",
+    "synonyms": [
+      "exploración tomográfica"
+    ],
+    "example": {
+      "word": "tomografía",
+      "text": "Le hicieron una tomografía."
+    },
+    "exampleSynonym": {
+      "word": "exploración tomográfica",
+      "text": "Le hicieron una exploración tomográfica."
+    }
+  },
+  "tiroides": {
+    "definition": "Glándula del cuello que produce hormonas y regula funciones del cuerpo.",
+    "synonyms": [
+      "glándula tiroidea"
+    ],
+    "example": {
+      "word": "tiroides",
+      "text": "Examinó la tiroides."
+    },
+    "exampleSynonym": {
+      "word": "glándula tiroidea",
+      "text": "Examinó la glándula tiroidea."
+    }
+  },
+  "tosferina": {
+    "definition": "Infección respiratoria contagiosa que causa fuertes ataques de tos.",
+    "synonyms": [
+      "tos convulsiva"
+    ],
+    "example": {
+      "word": "tosferina",
+      "text": "Le diagnosticaron tosferina."
+    },
+    "exampleSynonym": {
+      "word": "tos convulsiva",
+      "text": "Le diagnosticaron tos convulsiva."
+    }
+  },
+  "traumatismo": {
+    "definition": "Lesión corporal causada por un golpe u otra fuerza externa.",
+    "synonyms": [
+      "lesión traumática"
+    ],
+    "example": {
+      "word": "traumatismo",
+      "text": "Sufrió un traumatismo."
+    },
+    "exampleSynonym": {
+      "word": "lesión traumática",
+      "text": "Sufrió una lesión traumática."
+    }
+  },
+  "traumatologo": {
+    "definition": "Médico que trata lesiones de huesos y articulaciones.",
+    "synonyms": [
+      "especialista en traumatología"
+    ],
+    "example": {
+      "word": "traumatólogo",
+      "text": "Visitó al traumatólogo."
+    },
+    "exampleSynonym": {
+      "word": "especialista en traumatología",
+      "text": "Visitó al especialista en traumatología."
+    }
+  },
+  "trasplantar": {
+    "definition": "Trasladar un órgano o tejido a otro lugar del cuerpo. También, cambiar una planta de lugar.",
+    "synonyms": [
+      "realizar un trasplante"
+    ],
+    "example": {
+      "word": "trasplantar",
+      "text": "Decidieron trasplantar el órgano."
+    },
+    "exampleSynonym": {
+      "word": "realizar un trasplante",
+      "text": "Decidieron realizar un trasplante del órgano."
+    }
+  },
+  "transfobia": {
+    "definition": "Rechazo o discriminación hacia las personas trans.",
+    "synonyms": [
+      "prejuicio contra las personas trans"
+    ],
+    "example": {
+      "word": "transfobia",
+      "text": "Denunció la transfobia."
+    },
+    "exampleSynonym": {
+      "word": "prejuicio contra las personas trans",
+      "text": "Denunció el prejuicio contra las personas trans."
+    }
+  },
+  "tributario": {
+    "definition": "Relacionado con los impuestos y otros pagos exigidos por la administración.",
+    "synonyms": [
+      "relativo a los impuestos"
+    ],
+    "example": {
+      "word": "tributario",
+      "text": "Estudió el régimen tributario."
+    },
+    "exampleSynonym": {
+      "word": "relativo a los impuestos",
+      "text": "Estudió el régimen relativo a los impuestos."
+    }
+  },
+  "tuberculosis": {
+    "definition": "Enfermedad infecciosa que suele afectar a los pulmones.",
+    "synonyms": [
+      "TB"
+    ],
+    "example": {
+      "word": "tuberculosis",
+      "text": "Le diagnosticaron tuberculosis."
+    },
+    "exampleSynonym": {
+      "word": "TB",
+      "text": "Le diagnosticaron TB."
+    }
+  },
+  "tumor": {
+    "definition": "Masa de tejido causada por un crecimiento anormal de células. Puede ser benigno o maligno.",
+    "synonyms": [
+      "masa anormal de tejido"
+    ],
+    "example": {
+      "word": "tumor",
+      "text": "Examinaron el tumor."
+    },
+    "exampleSynonym": {
+      "word": "masa anormal de tejido",
+      "text": "Examinaron la masa anormal de tejido."
+    }
+  },
+  "tutelar": {
+    "definition": "Proteger o cuidar a alguien. También significa ejercer legalmente su tutela.",
+    "synonyms": [
+      "amparar"
+    ],
+    "example": {
+      "word": "tutelar",
+      "text": "Debía tutelar al menor."
+    },
+    "exampleSynonym": {
+      "word": "amparar",
+      "text": "Debía amparar al menor."
+    }
+  },
+  "ulcera": {
+    "definition": "Lesión abierta de la piel o de una parte interna del cuerpo.",
+    "synonyms": [
+      "llaga"
+    ],
+    "example": {
+      "word": "úlcera",
+      "text": "Le trataron una úlcera."
+    },
+    "exampleSynonym": {
+      "word": "llaga",
+      "text": "Le trataron una llaga."
+    }
+  },
+  "urticaria": {
+    "definition": "Afección de la piel que causa ronchas y a menudo picor.",
+    "synonyms": [
+      "ronchas en la piel"
+    ],
+    "example": {
+      "word": "urticaria",
+      "text": "Consultó por la urticaria."
+    },
+    "exampleSynonym": {
+      "word": "ronchas en la piel",
+      "text": "Consultó por las ronchas en la piel."
+    }
+  },
+  "usura": {
+    "definition": "Cobro de intereses excesivos por un préstamo.",
+    "synonyms": [
+      "interés abusivo"
+    ],
+    "example": {
+      "word": "usura",
+      "text": "Investigaron la usura."
+    },
+    "exampleSynonym": {
+      "word": "interés abusivo",
+      "text": "Investigaron el cobro de interés abusivo."
+    }
+  },
+  "varicela": {
+    "definition": "Enfermedad viral contagiosa que causa ampollas y picor.",
+    "synonyms": [
+      "infección por el virus varicela-zóster"
+    ],
+    "example": {
+      "word": "varicela",
+      "text": "Le diagnosticaron varicela."
+    },
+    "exampleSynonym": {
+      "word": "infección por el virus varicela-zóster",
+      "text": "Le diagnosticaron una infección por el virus varicela-zóster."
+    }
+  },
+  "vasectomia": {
+    "definition": "Operación que corta o bloquea los conductos por donde pasan los espermatozoides.",
+    "synonyms": [
+      "operación anticonceptiva masculina"
+    ],
+    "example": {
+      "word": "vasectomía",
+      "text": "Se sometió a una vasectomía."
+    },
+    "exampleSynonym": {
+      "word": "operación anticonceptiva masculina",
+      "text": "Se sometió a una operación anticonceptiva masculina."
+    }
+  },
+  "viruela": {
+    "definition": "Enfermedad viral grave que causaba fiebre y lesiones en la piel. Fue erradicada.",
+    "synonyms": [
+      "infección por el virus de la viruela"
+    ],
+    "example": {
+      "word": "viruela",
+      "text": "Estudiaron la viruela."
+    },
+    "exampleSynonym": {
+      "word": "infección por el virus de la viruela",
+      "text": "Estudiaron la infección por el virus de la viruela."
+    }
+  },
+  "abduccion": {
+    "definition": "Movimiento que separa una parte del cuerpo de su centro. También puede significar secuestro.",
+    "synonyms": [
+      "alejamiento"
+    ],
+    "example": {
+      "word": "abducción",
+      "text": "Estudió la abducción del brazo."
+    },
+    "exampleSynonym": {
+      "word": "alejamiento",
+      "text": "Estudió el alejamiento del brazo."
+    }
+  },
+  "candidiasis": {
+    "definition": "Infección causada por el crecimiento excesivo del hongo Candida.",
+    "synonyms": [
+      "infección por Candida"
+    ],
+    "example": {
+      "word": "candidiasis",
+      "text": "Consultó por la candidiasis."
+    },
+    "exampleSynonym": {
+      "word": "infección por Candida",
+      "text": "Consultó por la infección por Candida."
+    }
+  },
+  "canje": {
+    "definition": "Intercambio de una cosa por otra.",
+    "synonyms": [
+      "intercambio"
+    ],
+    "example": {
+      "word": "canje",
+      "text": "Solicitó el canje del vale."
+    },
+    "exampleSynonym": {
+      "word": "intercambio",
+      "text": "Solicitó el intercambio del vale."
+    }
+  },
+  "carencia": {
+    "definition": "Falta de algo necesario.",
+    "synonyms": [
+      "falta"
+    ],
+    "example": {
+      "word": "carencia",
+      "text": "Detectaron una carencia de hierro."
+    },
+    "exampleSynonym": {
+      "word": "falta",
+      "text": "Detectaron una falta de hierro."
+    }
+  },
+  "cardiopatia": {
+    "definition": "Enfermedad que afecta al corazón.",
+    "synonyms": [
+      "enfermedad cardíaca"
+    ],
+    "example": {
+      "word": "cardiopatía",
+      "text": "Le detectaron una cardiopatía."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad cardíaca",
+      "text": "Le detectaron una enfermedad cardíaca."
+    }
+  },
+  "caries": {
+    "definition": "Enfermedad que daña los dientes. Puede producir agujeros.",
+    "synonyms": [
+      "deterioro dental por caries"
+    ],
+    "example": {
+      "word": "caries",
+      "text": "El dentista trató las caries."
+    },
+    "exampleSynonym": {
+      "word": "deterioro dental por caries",
+      "text": "El dentista trató el deterioro dental por caries."
+    }
+  },
+  "casacion": {
+    "definition": "Recurso para que un tribunal superior revise ciertos errores de una resolución.",
+    "synonyms": [
+      "recurso de casación"
+    ],
+    "example": {
+      "word": "casación",
+      "text": "Presentó una casación."
+    },
+    "exampleSynonym": {
+      "word": "recurso de casación",
+      "text": "Presentó un recurso de casación."
+    }
+  },
+  "catastral": {
+    "definition": "Relacionado con el registro de parcelas y viviendas.",
+    "synonyms": [
+      "relativo al catastro"
+    ],
+    "example": {
+      "word": "catastral",
+      "text": "Consultó el plano catastral."
+    },
+    "exampleSynonym": {
+      "word": "relativo al catastro",
+      "text": "Consultó el plano relativo al catastro."
+    }
+  },
+  "celiaquia": {
+    "definition": "Enfermedad autoinmunitaria causada por el gluten. Daña el intestino delgado.",
+    "synonyms": [
+      "enfermedad celíaca"
+    ],
+    "example": {
+      "word": "celiaquía",
+      "text": "Le diagnosticaron celiaquía."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad celíaca",
+      "text": "Le diagnosticaron enfermedad celíaca."
+    }
+  },
+  "cesacion": {
+    "definition": "Fin de una actividad o un cargo.",
+    "synonyms": [
+      "fin"
+    ],
+    "example": {
+      "word": "cesación",
+      "text": "Anunciaron la cesación de la actividad."
+    },
+    "exampleSynonym": {
+      "word": "fin",
+      "text": "Anunciaron el fin de la actividad."
+    }
+  },
+  "cesarea": {
+    "definition": "Operación para extraer al bebé. Se hacen cortes en el abdomen y el útero.",
+    "synonyms": [
+      "parto por cesárea"
+    ],
+    "example": {
+      "word": "cesárea",
+      "text": "Tuvo una cesárea."
+    },
+    "exampleSynonym": {
+      "word": "parto por cesárea",
+      "text": "Tuvo un parto por cesárea."
+    }
+  },
+  "controlador": {
+    "definition": "Programa que permite al sistema usar un dispositivo.",
+    "synonyms": [
+      "software controlador"
+    ],
+    "example": {
+      "word": "controlador de dispositivo",
+      "text": "Actualizó el controlador de dispositivo de la impresora."
+    },
+    "exampleSynonym": {
+      "word": "software controlador",
+      "text": "Actualizó el software controlador de la impresora."
+    }
+  },
+  "formatear": {
+    "definition": "Preparar una unidad para guardar datos. Puede borrar los datos anteriores.",
+    "synonyms": [
+      "dar formato"
+    ],
+    "example": {
+      "word": "formatear",
+      "text": "Decidió formatear el disco."
+    },
+    "exampleSynonym": {
+      "word": "dar formato",
+      "text": "Decidió dar formato al disco."
+    }
+  },
+  "puerto": {
+    "definition": "Entrada de un equipo donde se conectan cables o aparatos.",
+    "synonyms": [
+      "entrada para un cable"
+    ],
+    "example": {
+      "word": "puerto",
+      "text": "Conectó el cable al puerto."
+    },
+    "exampleSynonym": {
+      "word": "entrada para un cable",
+      "text": "Conectó el cable a la entrada para un cable."
+    }
+  },
+  "acometida": {
+    "definition": "Conexión de un edificio a una red de servicios.",
+    "synonyms": [
+      "conexión de servicio"
+    ],
+    "example": {
+      "word": "acometida",
+      "text": "Revisaron la acometida de agua."
+    },
+    "exampleSynonym": {
+      "word": "conexión de servicio",
+      "text": "Revisaron la conexión de servicio de agua."
+    }
+  },
+  "cerramiento": {
+    "definition": "Elemento que cierra o delimita un espacio. También es la acción de cerrarlo.",
+    "synonyms": [
+      "estructura de cierre"
+    ],
+    "example": {
+      "word": "cerramiento",
+      "text": "Instalaron el cerramiento."
+    },
+    "exampleSynonym": {
+      "word": "estructura de cierre",
+      "text": "Instalaron la estructura de cierre."
+    }
+  },
+  "acristalamiento": {
+    "definition": "Colocación de cristales en ventanas o fachadas. También son los cristales instalados.",
+    "synonyms": [
+      "colocación de cristales"
+    ],
+    "example": {
+      "word": "acristalamiento",
+      "text": "Terminó el acristalamiento de la ventana."
+    },
+    "exampleSynonym": {
+      "word": "colocación de cristales",
+      "text": "Terminó la colocación de cristales en la ventana."
+    }
+  },
+  "atenuante-2": {
+    "definition": "Circunstancia que puede reducir la responsabilidad o la pena por una infracción.",
+    "synonyms": [
+      "circunstancia atenuante"
+    ],
+    "example": {
+      "word": "atenuante",
+      "text": "El juez consideró la atenuante."
+    },
+    "exampleSynonym": {
+      "word": "circunstancia atenuante",
+      "text": "El juez consideró la circunstancia atenuante."
+    }
+  },
+  "eximente": {
+    "definition": "Circunstancia que puede liberar de responsabilidad por un delito.",
+    "synonyms": [
+      "causa de exención"
+    ],
+    "example": {
+      "word": "eximente",
+      "text": "Alegó una eximente."
+    },
+    "exampleSynonym": {
+      "word": "causa de exención",
+      "text": "Alegó una causa de exención."
+    }
+  },
+  "dolo": {
+    "definition": "Engaño intencional. En derecho, voluntad consciente de cometer un delito o causar daño.",
+    "synonyms": [
+      "engaño"
+    ],
+    "example": {
+      "word": "dolo",
+      "text": "Actuó con dolo."
+    },
+    "exampleSynonym": {
+      "word": "engaño",
+      "text": "Actuó con engaño."
+    }
+  },
+  "mora": {
+    "definition": "Retraso culpable en cumplir una obligación, como pagar una deuda.",
+    "synonyms": [
+      "retraso en el pago"
+    ],
+    "example": {
+      "word": "mora",
+      "text": "La deuda está en mora."
+    },
+    "exampleSynonym": {
+      "word": "retraso en el pago",
+      "text": "Hay un retraso en el pago de la deuda."
+    }
+  },
+  "querellarse": {
+    "definition": "Presentar una querella ante un juez.",
+    "synonyms": [
+      "presentar una querella"
+    ],
+    "example": {
+      "word": "querellarse",
+      "text": "Decidió querellarse ante el juez."
+    },
+    "exampleSynonym": {
+      "word": "presentar una querella",
+      "text": "Decidió presentar una querella ante el juez."
+    }
+  },
+  "entablillar": {
+    "definition": "Impedir que una parte del cuerpo se mueva usando una tablilla.",
+    "synonyms": [
+      "inmovilizar con una férula"
+    ],
+    "example": {
+      "word": "entablillar",
+      "text": "Necesitaron entablillar el brazo."
+    },
+    "exampleSynonym": {
+      "word": "inmovilizar con una férula",
+      "text": "Necesitaron inmovilizar con una férula el brazo."
+    }
+  },
+  "escayolar": {
+    "definition": "Cubrir una parte del cuerpo con yeso para inmovilizarla.",
+    "synonyms": [
+      "enyesar"
+    ],
+    "example": {
+      "word": "escayolar",
+      "text": "Decidieron escayolar la pierna."
+    },
+    "exampleSynonym": {
+      "word": "enyesar",
+      "text": "Decidieron enyesar la pierna."
+    }
+  },
+  "facultativo": {
+    "definition": "Médico que atiende a una persona.",
+    "synonyms": [
+      "médico"
+    ],
+    "example": {
+      "word": "facultativo",
+      "text": "Consultó al facultativo."
+    },
+    "exampleSynonym": {
+      "word": "médico",
+      "text": "Consultó al médico."
+    }
+  },
+  "congelamiento": {
+    "definition": "Acción de congelar o estado de algo congelado. También puede indicar una lesión por frío.",
+    "synonyms": [
+      "congelación"
+    ],
+    "example": {
+      "word": "congelamiento",
+      "text": "Estudiaron el congelamiento del agua."
+    },
+    "exampleSynonym": {
+      "word": "congelación",
+      "text": "Estudiaron la congelación del agua."
+    }
+  },
+  "extirpar": {
+    "definition": "Quitar un órgano, tejido o lesión mediante una operación.",
+    "synonyms": [
+      "extraer"
+    ],
+    "example": {
+      "word": "extirpar",
+      "text": "Necesitaron extirpar el tejido."
+    },
+    "exampleSynonym": {
+      "word": "extraer",
+      "text": "Necesitaron extraer el tejido."
+    }
+  },
+  "injerto": {
+    "definition": "Tejido trasplantado para reparar una parte dañada. También puede ser un fragmento unido a una planta.",
+    "synonyms": [
+      "tejido trasplantado"
+    ],
+    "example": {
+      "word": "injerto",
+      "text": "Examinaron el injerto."
+    },
+    "exampleSynonym": {
+      "word": "tejido trasplantado",
+      "text": "Examinaron el tejido trasplantado."
+    }
+  },
+  "sutura": {
+    "definition": "Unión de tejidos mediante puntos. También son los puntos o el material usado.",
+    "synonyms": [
+      "puntos de sutura"
+    ],
+    "example": {
+      "word": "sutura",
+      "text": "Revisaron la sutura."
+    },
+    "exampleSynonym": {
+      "word": "puntos de sutura",
+      "text": "Revisaron los puntos de sutura."
+    }
+  },
+  "uci": {
+    "definition": "Área del hospital para pacientes que necesitan vigilancia y tratamiento intensivos.",
+    "synonyms": [
+      "unidad de cuidados intensivos"
+    ],
+    "example": {
+      "word": "UCI",
+      "text": "Ingresó en la UCI."
+    },
+    "exampleSynonym": {
+      "word": "unidad de cuidados intensivos",
+      "text": "Ingresó en la unidad de cuidados intensivos."
+    }
+  },
+  "taquicardia": {
+    "definition": "Ritmo del corazón más rápido de lo esperado en esa situación.",
+    "synonyms": [
+      "ritmo cardíaco acelerado"
+    ],
+    "example": {
+      "word": "taquicardia",
+      "text": "Detectaron taquicardia."
+    },
+    "exampleSynonym": {
+      "word": "ritmo cardíaco acelerado",
+      "text": "Detectaron un ritmo cardíaco acelerado."
+    }
+  },
+  "primeros-auxilios": {
+    "definition": "Ayuda básica e inmediata a alguien enfermo o herido.",
+    "synonyms": [
+      "asistencia inicial"
+    ],
+    "example": {
+      "word": "primeros auxilios",
+      "text": "Prestaron primeros auxilios."
+    },
+    "exampleSynonym": {
+      "word": "asistencia inicial",
+      "text": "Prestaron asistencia inicial."
+    }
+  },
+  "alquiler-compartido": {
+    "definition": "Acuerdo para alquilar una vivienda entre varias personas.",
+    "synonyms": [
+      "vivienda compartida en alquiler"
+    ],
+    "example": {
+      "word": "alquiler compartido",
+      "text": "Buscó un alquiler compartido."
+    },
+    "exampleSynonym": {
+      "word": "vivienda compartida en alquiler",
+      "text": "Buscó una vivienda compartida en alquiler."
+    }
+  },
+  "buscar-piso": {
+    "definition": "Buscar una vivienda para comprarla o alquilarla.",
+    "synonyms": [
+      "buscar vivienda"
+    ],
+    "example": {
+      "word": "buscar piso",
+      "text": "Va a buscar piso."
+    },
+    "exampleSynonym": {
+      "word": "buscar vivienda",
+      "text": "Va a buscar vivienda."
+    }
+  },
+  "tareas-del-hogar": {
+    "definition": "Trabajos para mantener una casa, como limpiar o cocinar.",
+    "synonyms": [
+      "quehaceres domésticos"
+    ],
+    "example": {
+      "word": "tareas del hogar",
+      "text": "Repartieron las tareas del hogar."
+    },
+    "exampleSynonym": {
+      "word": "quehaceres domésticos",
+      "text": "Repartieron los quehaceres domésticos."
+    }
+  },
+  "apoyo-escolar": {
+    "definition": "Ayuda adicional para que un estudiante avance en sus estudios.",
+    "synonyms": [
+      "refuerzo educativo"
+    ],
+    "example": {
+      "word": "apoyo escolar",
+      "text": "Recibió apoyo escolar."
+    },
+    "exampleSynonym": {
+      "word": "refuerzo educativo",
+      "text": "Recibió refuerzo educativo."
+    }
+  },
+  "curso-de-formacion": {
+    "definition": "Programa de clases o actividades para aprender conocimientos o habilidades.",
+    "synonyms": [
+      "curso formativo"
+    ],
+    "example": {
+      "word": "curso de formación",
+      "text": "Empezó un curso de formación."
+    },
+    "exampleSynonym": {
+      "word": "curso formativo",
+      "text": "Empezó un curso formativo."
+    }
+  },
+  "educacion-especial": {
+    "definition": "Apoyos y adaptaciones para que estudiantes con necesidades específicas aprendan y participen.",
+    "synonyms": [
+      "apoyo educativo especializado"
+    ],
+    "example": {
+      "word": "educación especial",
+      "text": "Habló de la educación especial."
+    },
+    "exampleSynonym": {
+      "word": "apoyo educativo especializado",
+      "text": "Habló del apoyo educativo especializado."
+    }
+  },
+  "expediente-academico": {
+    "definition": "Registro de los estudios y las notas de una persona.",
+    "synonyms": [
+      "historial académico"
+    ],
+    "example": {
+      "word": "expediente académico",
+      "text": "Consultó su expediente académico."
+    },
+    "exampleSynonym": {
+      "word": "historial académico",
+      "text": "Consultó su historial académico."
+    }
+  },
+  "logopeda": {
+    "definition": "Profesional que ayuda con dificultades del habla y del lenguaje.",
+    "synonyms": [
+      "terapeuta del habla"
+    ],
+    "example": {
+      "word": "logopeda",
+      "text": "Visitó a la logopeda."
+    },
+    "exampleSynonym": {
+      "word": "terapeuta del habla",
+      "text": "Visitó a la terapeuta del habla."
+    }
+  },
+  "ayuda-a-domicilio": {
+    "definition": "Servicio de apoyo en casa para las actividades diarias.",
+    "synonyms": [
+      "asistencia domiciliaria"
+    ],
+    "example": {
+      "word": "ayuda a domicilio",
+      "text": "Solicitó ayuda a domicilio."
+    },
+    "exampleSynonym": {
+      "word": "asistencia domiciliaria",
+      "text": "Solicitó asistencia domiciliaria."
+    }
+  },
+  "plazo-de-pago": {
+    "definition": "Tiempo disponible para pagar una factura o deuda.",
+    "synonyms": [
+      "tiempo para pagar"
+    ],
+    "example": {
+      "word": "plazo de pago",
+      "text": "Consultó el plazo de pago."
+    },
+    "exampleSynonym": {
+      "word": "tiempo para pagar",
+      "text": "Consultó el tiempo para pagar."
+    }
+  },
+  "rescindir": {
+    "definition": "Dar por terminado o dejar sin efecto un contrato.",
+    "synonyms": [
+      "terminar"
+    ],
+    "example": {
+      "word": "rescindir",
+      "text": "Decidió rescindir el contrato."
+    },
+    "exampleSynonym": {
+      "word": "terminar",
+      "text": "Decidió terminar el contrato."
+    }
+  },
+  "servicios-sociales": {
+    "definition": "Servicios y ayudas para personas o familias con necesidades sociales.",
+    "synonyms": [
+      "servicios de atención social"
+    ],
+    "example": {
+      "word": "servicios sociales",
+      "text": "Consultó a los servicios sociales."
+    },
+    "exampleSynonym": {
+      "word": "servicios de atención social",
+      "text": "Consultó a los servicios de atención social."
+    }
+  },
+  "condiciones-generales": {
+    "definition": "Reglas comunes de un contrato que indican derechos y obligaciones.",
+    "synonyms": [
+      "reglas del contrato"
+    ],
+    "example": {
+      "word": "condiciones generales",
+      "text": "Leyó las condiciones generales."
+    },
+    "exampleSynonym": {
+      "word": "reglas del contrato",
+      "text": "Leyó las reglas del contrato."
+    }
+  },
+  "dependencia": {
+    "definition": "Necesidad de algo o alguien. También puede indicar una relación de subordinación.",
+    "synonyms": [
+      "necesidad de apoyo"
+    ],
+    "example": {
+      "word": "dependencia",
+      "text": "Solicitó ayuda por su dependencia."
+    },
+    "exampleSynonym": {
+      "word": "necesidad de apoyo",
+      "text": "Solicitó ayuda por su necesidad de apoyo."
+    }
+  },
+  "bulo": {
+    "definition": "Noticia o mensaje falso que se difunde como verdadero.",
+    "synonyms": [
+      "rumor falso"
+    ],
+    "example": {
+      "word": "bulo",
+      "text": "Desmintieron el bulo."
+    },
+    "exampleSynonym": {
+      "word": "rumor falso",
+      "text": "Desmintieron el rumor falso."
+    }
+  },
+  "consentimiento-digital": {
+    "definition": "Acuerdo que una persona da o registra por medios digitales.",
+    "synonyms": [
+      "consentimiento electrónico"
+    ],
+    "example": {
+      "word": "consentimiento digital",
+      "text": "Pidieron su consentimiento digital."
+    },
+    "exampleSynonym": {
+      "word": "consentimiento electrónico",
+      "text": "Pidieron su consentimiento electrónico."
+    }
+  },
+  "contrasena-segura": {
+    "definition": "Contraseña difícil de adivinar. Conviene usar una distinta para cada cuenta.",
+    "synonyms": [
+      "clave difícil de adivinar"
+    ],
+    "example": {
+      "word": "contraseña segura",
+      "text": "Eligió una contraseña segura."
+    },
+    "exampleSynonym": {
+      "word": "clave difícil de adivinar",
+      "text": "Eligió una clave difícil de adivinar."
+    }
+  },
+  "noticia-falsa": {
+    "definition": "Información falsa presentada como noticia.",
+    "synonyms": [
+      "información falsa"
+    ],
+    "example": {
+      "word": "noticia falsa",
+      "text": "Compartió una noticia falsa."
+    },
+    "exampleSynonym": {
+      "word": "información falsa",
+      "text": "Compartió información falsa."
+    }
+  },
+  "aceptar-herencia": {
+    "definition": "Manifestar la voluntad de recibir una herencia. La ley establece sus efectos.",
+    "synonyms": [
+      "aceptar la sucesión"
+    ],
+    "example": {
+      "word": "Aceptar herencia",
+      "text": "Aceptar herencia tiene efectos legales."
+    },
+    "exampleSynonym": {
+      "word": "aceptar la sucesión",
+      "text": "Decidió aceptar la sucesión."
+    }
+  },
+  "derecho": {
+    "definition": "Facultad reconocida por la ley. También puede nombrar las normas jurídicas o el lado derecho.",
+    "synonyms": [
+      "facultad legal"
+    ],
+    "example": {
+      "word": "derecho",
+      "text": "Defendió su derecho a reclamar."
+    },
+    "exampleSynonym": {
+      "word": "facultad legal",
+      "text": "Defendió su facultad legal de reclamar."
+    }
+  },
+  "derechos-humanos": {
+    "definition": "Derechos básicos que pertenecen a todas las personas.",
+    "synonyms": [
+      "derechos básicos de las personas"
+    ],
+    "example": {
+      "word": "derechos humanos",
+      "text": "Defendió los derechos humanos."
+    },
+    "exampleSynonym": {
+      "word": "derechos básicos de las personas",
+      "text": "Defendió los derechos básicos de las personas."
+    }
+  },
+  "dignidad": {
+    "definition": "Valor propio de cada persona, que merece respeto.",
+    "synonyms": [
+      "valor propio"
+    ],
+    "example": {
+      "word": "dignidad",
+      "text": "Defendió su dignidad."
+    },
+    "exampleSynonym": {
+      "word": "valor propio",
+      "text": "Defendió su valor propio."
+    }
+  },
+  "igualdad": {
+    "definition": "Situación en que todas las personas tienen los mismos derechos.",
+    "synonyms": [
+      "mismos derechos"
+    ],
+    "example": {
+      "word": "igualdad",
+      "text": "Pidió igualdad."
+    },
+    "exampleSynonym": {
+      "word": "mismos derechos",
+      "text": "Pidió los mismos derechos."
+    }
+  },
+  "intimidad": {
+    "definition": "Parte privada de la vida de una persona.",
+    "synonyms": [
+      "vida privada"
+    ],
+    "example": {
+      "word": "intimidad",
+      "text": "Protegió su intimidad."
+    },
+    "exampleSynonym": {
+      "word": "vida privada",
+      "text": "Protegió su vida privada."
+    }
+  },
+  "respeto": {
+    "definition": "Consideración hacia los derechos o sentimientos de alguien. También implica cumplir una norma.",
+    "synonyms": [
+      "consideración"
+    ],
+    "example": {
+      "word": "respeto",
+      "text": "Mostró respeto por sus decisiones."
+    },
+    "exampleSynonym": {
+      "word": "consideración",
+      "text": "Mostró consideración por sus decisiones."
+    }
+  },
+  "deber-legal": {
+    "definition": "Obligación que establece una ley.",
+    "synonyms": [
+      "obligación legal"
+    ],
+    "example": {
+      "word": "deber legal",
+      "text": "Cumplió su deber legal."
+    },
+    "exampleSynonym": {
+      "word": "obligación legal",
+      "text": "Cumplió su obligación legal."
+    }
+  },
+  "contrato-de-trabajo": {
+    "definition": "Acuerdo para trabajar para otra persona a cambio de un salario.",
+    "synonyms": [
+      "contrato laboral"
+    ],
+    "example": {
+      "word": "contrato de trabajo",
+      "text": "Firmó un contrato de trabajo."
+    },
+    "exampleSynonym": {
+      "word": "contrato laboral",
+      "text": "Firmó un contrato laboral."
+    }
+  },
+  "entidad": {
+    "definition": "Organización que cumple una función propia.",
+    "synonyms": [
+      "organización"
+    ],
+    "example": {
+      "word": "entidad",
+      "text": "Consultó a la entidad."
+    },
+    "exampleSynonym": {
+      "word": "organización",
+      "text": "Consultó a la organización."
+    }
+  },
+  "preparador-laboral": {
+    "definition": "Profesional que ayuda a encontrar y mantener un empleo.",
+    "synonyms": [
+      "tutor de empleo"
+    ],
+    "example": {
+      "word": "preparador laboral",
+      "text": "Habló con su preparador laboral."
+    },
+    "exampleSynonym": {
+      "word": "tutor de empleo",
+      "text": "Habló con su tutor de empleo."
+    }
+  },
+  "taller-ocupacional": {
+    "definition": "Centro con actividades para desarrollar habilidades. Puede ofrecer apoyo para participar en la comunidad.",
+    "synonyms": [
+      "centro ocupacional"
+    ],
+    "example": {
+      "word": "taller ocupacional",
+      "text": "Asiste al taller ocupacional."
+    },
+    "exampleSynonym": {
+      "word": "centro ocupacional",
+      "text": "Asiste al centro ocupacional."
+    }
+  },
+  "convocatoria": {
+    "definition": "Anuncio que invita a participar en una reunión, concurso o selección.",
+    "synonyms": [
+      "llamamiento"
+    ],
+    "example": {
+      "word": "convocatoria",
+      "text": "Publicaron la convocatoria."
+    },
+    "exampleSynonym": {
+      "word": "llamamiento",
+      "text": "Publicaron el llamamiento."
+    }
+  },
+  "lectura-del-contador": {
+    "definition": "Valor que muestra un medidor de agua, gas o electricidad.",
+    "synonyms": [
+      "registro del medidor"
+    ],
+    "example": {
+      "word": "lectura del contador",
+      "text": "Anotó la lectura del contador."
+    },
+    "exampleSynonym": {
+      "word": "registro del medidor",
+      "text": "Anotó el registro del medidor."
+    }
+  },
+  "moneda-suelta": {
+    "definition": "Moneda de poco valor que se lleva para pagar compras pequeñas.",
+    "synonyms": [
+      "calderilla"
+    ],
+    "example": {
+      "word": "moneda suelta",
+      "text": "Pagó con moneda suelta."
+    },
+    "exampleSynonym": {
+      "word": "calderilla",
+      "text": "Pagó con calderilla."
+    }
+  },
+  "sueldo-neto": {
+    "definition": "Salario que se recibe después de las deducciones.",
+    "synonyms": [
+      "salario neto"
+    ],
+    "example": {
+      "word": "sueldo neto",
+      "text": "Calculó su sueldo neto."
+    },
+    "exampleSynonym": {
+      "word": "salario neto",
+      "text": "Calculó su salario neto."
+    }
+  },
+  "analisis": {
+    "definition": "Examen detallado de algo para comprenderlo. En medicina, puede ser una prueba de laboratorio.",
+    "synonyms": [
+      "examen"
+    ],
+    "example": {
+      "word": "análisis",
+      "text": "Hizo un análisis de los datos."
+    },
+    "exampleSynonym": {
+      "word": "examen",
+      "text": "Hizo un examen de los datos."
+    }
+  },
+  "apoyo-psicologico": {
+    "definition": "Ayuda para afrontar dificultades emocionales o cuidar la salud mental.",
+    "synonyms": [
+      "ayuda psicológica"
+    ],
+    "example": {
+      "word": "apoyo psicológico",
+      "text": "Pidió apoyo psicológico."
+    },
+    "exampleSynonym": {
+      "word": "ayuda psicológica",
+      "text": "Pidió ayuda psicológica."
+    }
+  },
+  "centro-de-dia": {
+    "definition": "Lugar que ofrece cuidados y actividades durante parte del día.",
+    "synonyms": [
+      "centro de atención diurna"
+    ],
+    "example": {
+      "word": "centro de día",
+      "text": "Visitó el centro de día."
+    },
+    "exampleSynonym": {
+      "word": "centro de atención diurna",
+      "text": "Visitó el centro de atención diurna."
+    }
+  },
+  "cita": {
+    "definition": "Encuentro acordado para una fecha y hora. También puede ser un texto tomado de una fuente.",
+    "synonyms": [
+      "encuentro concertado"
+    ],
+    "example": {
+      "word": "cita",
+      "text": "Canceló la cita con el médico."
+    },
+    "exampleSynonym": {
+      "word": "encuentro concertado",
+      "text": "Canceló el encuentro concertado con el médico."
+    }
+  },
+  "capsula": {
+    "definition": "Cubierta que contiene un medicamento y suele disolverse al tomarlo.",
+    "synonyms": [
+      "medicamento en cápsula"
+    ],
+    "example": {
+      "word": "cápsula",
+      "text": "Tomó una cápsula."
+    },
+    "exampleSynonym": {
+      "word": "medicamento en cápsula",
+      "text": "Tomó un medicamento en cápsula."
+    }
+  }
+}
