@@ -23967,9 +23967,7 @@
   },
   {
     "entry": "divulgador",
-    "remove": [
-      "que divulga"
-    ],
+    "remove": [],
     "set": {
       "definition": "Persona que explica y da a conocer temas o conocimientos al público.",
       "synonyms": [
