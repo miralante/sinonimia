@@ -1,0 +1,1402 @@
+{
+  "fumarola": {
+    "definition": "Salida de gases y vapor por una abertura de una zona volcánica.",
+    "synonyms": [
+      "emanación volcánica"
+    ],
+    "example": {
+      "word": "fumarola",
+      "text": "La fumarola sale de una grieta."
+    },
+    "exampleSynonym": {
+      "word": "emanación volcánica",
+      "text": "La emanación volcánica sale de una grieta."
+    }
+  },
+  "fumata": {
+    "definition": "Humo que sale de una chimenea durante la elección de un papa.",
+    "synonyms": [
+      "humo del cónclave"
+    ],
+    "example": {
+      "word": "fumata",
+      "text": "La fumata anunció el resultado."
+    },
+    "exampleSynonym": {
+      "word": "humo del cónclave",
+      "text": "El humo del cónclave anunció el resultado."
+    }
+  },
+  "funambulo": {
+    "definition": "Acróbata que mantiene el equilibrio sobre una cuerda.",
+    "synonyms": [
+      "equilibrista"
+    ],
+    "example": {
+      "word": "funámbulo",
+      "text": "El funámbulo cruzó la cuerda."
+    },
+    "exampleSynonym": {
+      "word": "equilibrista",
+      "text": "El equilibrista cruzó la cuerda."
+    }
+  },
+  "fundamentalismo": {
+    "definition": "Creencia religiosa que interpreta los textos sagrados de forma literal y estricta.",
+    "synonyms": [
+      "rigorismo religioso"
+    ],
+    "example": {
+      "word": "fundamentalismo",
+      "text": "El libro analiza el fundamentalismo."
+    },
+    "exampleSynonym": {
+      "word": "rigorismo religioso",
+      "text": "El libro analiza el rigorismo religioso."
+    }
+  },
+  "fundamentar": {
+    "definition": "Poner los cimientos de una construcción.",
+    "synonyms": [
+      "construir los cimientos de"
+    ],
+    "example": {
+      "word": "fundamentar",
+      "text": "Hay que fundamentar la casa."
+    },
+    "exampleSynonym": {
+      "word": "construir los cimientos de",
+      "text": "Hay que construir los cimientos de la casa."
+    }
+  },
+  "fungicida": {
+    "definition": "Sustancia que mata los hongos o impide que crezcan.",
+    "synonyms": [
+      "antifúngico"
+    ],
+    "example": {
+      "word": "fungicida",
+      "text": "Usaron un fungicida en las plantas."
+    },
+    "exampleSynonym": {
+      "word": "antifúngico",
+      "text": "Usaron un antifúngico en las plantas."
+    }
+  },
+  "fungir": {
+    "definition": "Cumplir una función o ejercer un cargo.",
+    "synonyms": [
+      "actuó"
+    ],
+    "example": {
+      "word": "fungió",
+      "text": "Ana fungió como portavoz."
+    },
+    "exampleSynonym": {
+      "word": "actuó",
+      "text": "Ana actuó como portavoz."
+    }
+  },
+  "furrusca": {
+    "definition": "Pelea ruidosa entre varias personas.",
+    "synonyms": [
+      "refriega"
+    ],
+    "example": {
+      "word": "furrusca",
+      "text": "Se armó una furrusca en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "refriega",
+      "text": "Se armó una refriega en la plaza."
+    }
+  },
+  "furtivismo": {
+    "definition": "Caza de animales sin permiso legal.",
+    "synonyms": [
+      "caza ilegal"
+    ],
+    "example": {
+      "word": "furtivismo",
+      "text": "La ley busca frenar el furtivismo."
+    },
+    "exampleSynonym": {
+      "word": "caza ilegal",
+      "text": "La ley busca frenar la caza ilegal."
+    }
+  },
+  "fusiforme": {
+    "definition": "Ancho en el centro y estrecho en los extremos.",
+    "synonyms": [
+      "con forma de huso"
+    ],
+    "example": {
+      "word": "fusiforme",
+      "text": "El dibujo muestra un cuerpo fusiforme."
+    },
+    "exampleSynonym": {
+      "word": "con forma de huso",
+      "text": "El dibujo muestra un cuerpo con forma de huso."
+    }
+  },
+  "futbolin": {
+    "definition": "Juego de mesa con figuras sujetas a barras. Estas mueven una pelota.",
+    "synonyms": [
+      "fútbol de mesa"
+    ],
+    "example": {
+      "word": "futbolín",
+      "text": "Jugamos al futbolín después de comer."
+    },
+    "exampleSynonym": {
+      "word": "fútbol de mesa",
+      "text": "Jugamos al fútbol de mesa después de comer."
+    }
+  },
+  "futurismo": {
+    "definition": "Movimiento artístico y literario que celebraba la velocidad y la vida moderna.",
+    "synonyms": [
+      "movimiento futurista"
+    ],
+    "example": {
+      "word": "futurismo",
+      "text": "Estudia el futurismo italiano."
+    },
+    "exampleSynonym": {
+      "word": "movimiento futurista",
+      "text": "Estudia el movimiento futurista italiano."
+    }
+  },
+  "gacetilla": {
+    "definition": "Noticia breve de un periódico o una revista.",
+    "synonyms": [
+      "nota breve"
+    ],
+    "example": {
+      "word": "gacetilla",
+      "text": "Leí una gacetilla sobre la feria."
+    },
+    "exampleSynonym": {
+      "word": "nota breve",
+      "text": "Leí una nota breve sobre la feria."
+    }
+  },
+  "gacetillero": {
+    "definition": "Periodista que escribe noticias breves.",
+    "synonyms": [
+      "reportero"
+    ],
+    "example": {
+      "word": "gacetillero",
+      "text": "El gacetillero escribió sobre la feria."
+    },
+    "exampleSynonym": {
+      "word": "reportero",
+      "text": "El reportero escribió sobre la feria."
+    }
+  },
+  "gadolinio": {
+    "definition": "Metal cuyo símbolo químico es Gd. Su número atómico es 64.",
+    "synonyms": [
+      "elemento químico 64"
+    ],
+    "example": {
+      "word": "gadolinio",
+      "text": "El libro menciona el gadolinio."
+    },
+    "exampleSynonym": {
+      "word": "elemento químico 64",
+      "text": "El libro menciona el elemento químico 64."
+    }
+  },
+  "gaelico": {
+    "definition": "Relacionado con las lenguas o culturas de los pueblos gaélicos.",
+    "synonyms": [
+      "goidélico"
+    ],
+    "example": {
+      "word": "gaélico",
+      "text": "Estudia el idioma gaélico."
+    },
+    "exampleSynonym": {
+      "word": "goidélico",
+      "text": "Estudia el idioma goidélico."
+    }
+  },
+  "gaje": {
+    "definition": "Pago que se recibe por un trabajo o servicio.",
+    "synonyms": [
+      "pago"
+    ],
+    "example": {
+      "word": "gaje",
+      "text": "Recibió un gaje por su trabajo."
+    },
+    "exampleSynonym": {
+      "word": "pago",
+      "text": "Recibió un pago por su trabajo."
+    }
+  },
+  "gajo": {
+    "definition": "Cada parte en que se divide naturalmente el interior de ciertos frutos.",
+    "synonyms": [
+      "segmento"
+    ],
+    "example": {
+      "word": "gajo",
+      "text": "Comió un gajo de naranja."
+    },
+    "exampleSynonym": {
+      "word": "segmento",
+      "text": "Comió un segmento de naranja."
+    }
+  },
+  "galantear": {
+    "definition": "Intentar enamorar a alguien con atenciones románticas.",
+    "synonyms": [
+      "cortejar"
+    ],
+    "example": {
+      "word": "galantear",
+      "text": "Él intentó galantear a su vecina."
+    },
+    "exampleSynonym": {
+      "word": "cortejar",
+      "text": "Él intentó cortejar a su vecina."
+    }
+  },
+  "galardon": {
+    "definition": "Premio que se da por un mérito.",
+    "synonyms": [
+      "premio"
+    ],
+    "example": {
+      "word": "galardón",
+      "text": "Recibió un galardón por su novela."
+    },
+    "exampleSynonym": {
+      "word": "premio",
+      "text": "Recibió un premio por su novela."
+    }
+  },
+  "galardonar": {
+    "definition": "Dar un premio a alguien por sus méritos.",
+    "synonyms": [
+      "premiar"
+    ],
+    "example": {
+      "word": "galardonar",
+      "text": "Decidieron galardonar a la escritora."
+    },
+    "exampleSynonym": {
+      "word": "premiar",
+      "text": "Decidieron premiar a la escritora."
+    }
+  },
+  "galeno": {
+    "definition": "Médico. Se usa a veces con humor.",
+    "synonyms": [
+      "doctor"
+    ],
+    "example": {
+      "word": "galeno",
+      "text": "El galeno atendió al paciente."
+    },
+    "exampleSynonym": {
+      "word": "doctor",
+      "text": "El doctor atendió al paciente."
+    }
+  },
+  "gallardia": {
+    "definition": "Elegancia al moverse o al presentarse ante otros.",
+    "synonyms": [
+      "elegancia"
+    ],
+    "example": {
+      "word": "gallardía",
+      "text": "Caminaba con gallardía."
+    },
+    "exampleSynonym": {
+      "word": "elegancia",
+      "text": "Caminaba con elegancia."
+    }
+  },
+  "galopada": {
+    "definition": "Carrera de un caballo al galope.",
+    "synonyms": [
+      "cabalgada"
+    ],
+    "example": {
+      "word": "galopada",
+      "text": "Dieron una galopada por el campo."
+    },
+    "exampleSynonym": {
+      "word": "cabalgada",
+      "text": "Dieron una cabalgada por el campo."
+    }
+  },
+  "galvanizado": {
+    "definition": "Capa de zinc que protege el acero de la corrosión.",
+    "synonyms": [
+      "revestimiento de zinc"
+    ],
+    "example": {
+      "word": "galvanizado",
+      "text": "El galvanizado protege el acero."
+    },
+    "exampleSynonym": {
+      "word": "revestimiento de zinc",
+      "text": "El revestimiento de zinc protege el acero."
+    }
+  },
+  "gambetear": {
+    "definition": "Esquivar a un rival con movimientos rápidos de la pelota.",
+    "synonyms": [
+      "regatear"
+    ],
+    "example": {
+      "word": "gambetear",
+      "text": "El jugador pudo gambetear al rival."
+    },
+    "exampleSynonym": {
+      "word": "regatear",
+      "text": "El jugador pudo regatear al rival."
+    }
+  },
+  "gambito": {
+    "definition": "En ajedrez, entrega de una pieza para conseguir ventaja.",
+    "synonyms": [
+      "sacrificio"
+    ],
+    "example": {
+      "word": "gambito",
+      "text": "El jugador preparó un gambito."
+    },
+    "exampleSynonym": {
+      "word": "sacrificio",
+      "text": "El jugador preparó un sacrificio."
+    }
+  },
+  "gamusino": {
+    "definition": "Animal inventado para gastar una broma a alguien.",
+    "synonyms": [
+      "animal imaginario"
+    ],
+    "example": {
+      "word": "gamusino",
+      "text": "Fingieron buscar un gamusino."
+    },
+    "exampleSynonym": {
+      "word": "animal imaginario",
+      "text": "Fingieron buscar un animal imaginario."
+    }
+  },
+  "gamuzado": {
+    "definition": "De color beige o marrón claro, como la gamuza.",
+    "synonyms": [
+      "beige"
+    ],
+    "example": {
+      "word": "gamuzado",
+      "text": "Eligió un tono gamuzado."
+    },
+    "exampleSynonym": {
+      "word": "beige",
+      "text": "Eligió un tono beige."
+    }
+  },
+  "ganaderia": {
+    "definition": "Cría de ganado para obtener alimentos u otros productos.",
+    "synonyms": [
+      "crianza de ganado"
+    ],
+    "example": {
+      "word": "ganadería",
+      "text": "La ganadería sostiene la economía local."
+    },
+    "exampleSynonym": {
+      "word": "crianza de ganado",
+      "text": "La crianza de ganado sostiene la economía local."
+    }
+  },
+  "ganapan": {
+    "definition": "Hombre que se gana la vida llevando cargas.",
+    "synonyms": [
+      "porteador"
+    ],
+    "example": {
+      "word": "ganapán",
+      "text": "El ganapán llevó los bultos."
+    },
+    "exampleSynonym": {
+      "word": "porteador",
+      "text": "El porteador llevó los bultos."
+    }
+  },
+  "gandul": {
+    "definition": "Persona que evita trabajar por pereza.",
+    "synonyms": [
+      "perezoso"
+    ],
+    "example": {
+      "word": "gandul",
+      "text": "Lo llamaron gandul por su falta de esfuerzo."
+    },
+    "exampleSynonym": {
+      "word": "perezoso",
+      "text": "Lo llamaron perezoso por su falta de esfuerzo."
+    }
+  },
+  "gandulear": {
+    "definition": "Pasar el tiempo sin trabajar por pereza.",
+    "synonyms": [
+      "holgazanear"
+    ],
+    "example": {
+      "word": "gandulear",
+      "text": "Prefiere gandulear durante la tarde."
+    },
+    "exampleSynonym": {
+      "word": "holgazanear",
+      "text": "Prefiere holgazanear durante la tarde."
+    }
+  },
+  "ganguear": {
+    "definition": "Hablar con un sonido nasal.",
+    "synonyms": [
+      "hablar con voz nasal"
+    ],
+    "example": {
+      "word": "ganguear",
+      "text": "Empezó a ganguear al hablar."
+    },
+    "exampleSynonym": {
+      "word": "hablar con voz nasal",
+      "text": "Empezó a hablar con voz nasal."
+    }
+  },
+  "ganir": {
+    "definition": "Dar un animal gritos agudos y repetidos, a menudo por dolor.",
+    "synonyms": [
+      "gemir"
+    ],
+    "example": {
+      "word": "gañir",
+      "text": "El perro empezó a gañir."
+    },
+    "exampleSynonym": {
+      "word": "gemir",
+      "text": "El perro empezó a gemir."
+    }
+  },
+  "garabatear": {
+    "definition": "Escribir o dibujar con trazos descuidados.",
+    "synonyms": [
+      "hacer garabatos"
+    ],
+    "example": {
+      "word": "garabatear",
+      "text": "Le gusta garabatear en su cuaderno."
+    },
+    "exampleSynonym": {
+      "word": "hacer garabatos",
+      "text": "Le gusta hacer garabatos en su cuaderno."
+    }
+  },
+  "garduna": {
+    "definition": "Mamífero nocturno parecido a la marta. Suele tener una mancha blanca en el cuello.",
+    "synonyms": [
+      "mamífero nocturno"
+    ],
+    "example": {
+      "word": "garduña",
+      "text": "Vieron una garduña cerca del bosque."
+    },
+    "exampleSynonym": {
+      "word": "mamífero nocturno",
+      "text": "Vieron un mamífero nocturno cerca del bosque."
+    }
+  },
+  "garrapatear": {
+    "definition": "Escribir deprisa y con trazos poco cuidados.",
+    "synonyms": [
+      "garabatear"
+    ],
+    "example": {
+      "word": "garrapatear",
+      "text": "Se puso a garrapatear unas notas."
+    },
+    "exampleSynonym": {
+      "word": "garabatear",
+      "text": "Se puso a garabatear unas notas."
+    }
+  },
+  "garrapinar": {
+    "definition": "Cubrir un alimento con azúcar caliente hasta formar una capa dura.",
+    "synonyms": [
+      "caramelizar"
+    ],
+    "example": {
+      "word": "garrapiñar",
+      "text": "Van a garrapiñar las almendras."
+    },
+    "exampleSynonym": {
+      "word": "caramelizar",
+      "text": "Van a caramelizar las almendras."
+    }
+  },
+  "gasear": {
+    "definition": "Añadir gas a un líquido.",
+    "synonyms": [
+      "carbonatar"
+    ],
+    "example": {
+      "word": "gasear",
+      "text": "Van a gasear el agua."
+    },
+    "exampleSynonym": {
+      "word": "carbonatar",
+      "text": "Van a carbonatar el agua."
+    }
+  },
+  "gasoducto": {
+    "definition": "Tubería grande que transporta gas de un lugar a otro.",
+    "synonyms": [
+      "conducto de gas"
+    ],
+    "example": {
+      "word": "gasoducto",
+      "text": "El gasoducto cruza el valle."
+    },
+    "exampleSynonym": {
+      "word": "conducto de gas",
+      "text": "El conducto de gas cruza el valle."
+    }
+  },
+  "gavilla": {
+    "definition": "Conjunto de ramas o hierbas atadas en un haz.",
+    "synonyms": [
+      "manojo"
+    ],
+    "example": {
+      "word": "gavilla",
+      "text": "Recogió una gavilla de hierbas."
+    },
+    "exampleSynonym": {
+      "word": "manojo",
+      "text": "Recogió un manojo de hierbas."
+    }
+  },
+  "gayola": {
+    "definition": "Cárcel. Se usa en lenguaje informal.",
+    "synonyms": [
+      "prisión"
+    ],
+    "example": {
+      "word": "gayola",
+      "text": "En el relato terminó en la gayola."
+    },
+    "exampleSynonym": {
+      "word": "prisión",
+      "text": "En el relato terminó en la prisión."
+    }
+  },
+  "gazapo": {
+    "definition": "Error involuntario al hablar o escribir.",
+    "synonyms": [
+      "error"
+    ],
+    "example": {
+      "word": "gazapo",
+      "text": "Encontró un gazapo en el texto."
+    },
+    "exampleSynonym": {
+      "word": "error",
+      "text": "Encontró un error en el texto."
+    }
+  },
+  "gazuza": {
+    "definition": "Hambre. Se usa en lenguaje informal.",
+    "synonyms": [
+      "hambre"
+    ],
+    "example": {
+      "word": "gazuza",
+      "text": "Después del paseo tenía gazuza."
+    },
+    "exampleSynonym": {
+      "word": "hambre",
+      "text": "Después del paseo tenía hambre."
+    }
+  },
+  "gehena": {
+    "definition": "Lugar de castigo después de la muerte según algunas religiones.",
+    "synonyms": [
+      "infierno"
+    ],
+    "example": {
+      "word": "gehena",
+      "text": "El texto menciona la gehena."
+    },
+    "exampleSynonym": {
+      "word": "infierno",
+      "text": "El texto menciona el infierno."
+    }
+  },
+  "geiser": {
+    "definition": "Manantial que lanza a veces agua caliente y vapor hacia arriba.",
+    "synonyms": [
+      "manantial caliente"
+    ],
+    "example": {
+      "word": "géiser",
+      "text": "El géiser lanzó agua al aire."
+    },
+    "exampleSynonym": {
+      "word": "manantial caliente",
+      "text": "El manantial caliente lanzó agua al aire."
+    }
+  },
+  "gemologia": {
+    "definition": "Estudio de las gemas o piedras preciosas.",
+    "synonyms": [
+      "estudio de las piedras preciosas"
+    ],
+    "example": {
+      "word": "gemología",
+      "text": "Se dedica a la gemología."
+    },
+    "exampleSynonym": {
+      "word": "estudio de las piedras preciosas",
+      "text": "Se dedica al estudio de las piedras preciosas."
+    }
+  },
+  "generalidad": {
+    "definition": "La mayoría o casi todos los miembros de un grupo.",
+    "synonyms": [
+      "mayoría"
+    ],
+    "example": {
+      "word": "generalidad",
+      "text": "La generalidad de los vecinos aceptó."
+    },
+    "exampleSynonym": {
+      "word": "mayoría",
+      "text": "La mayoría de los vecinos aceptó."
+    }
+  },
+  "geobotanica": {
+    "definition": "Estudio de dónde crecen las plantas y cómo influye su entorno.",
+    "synonyms": [
+      "estudio de la distribución de las plantas"
+    ],
+    "example": {
+      "word": "geobotánica",
+      "text": "Estudia geobotánica en la universidad."
+    },
+    "exampleSynonym": {
+      "word": "estudio de la distribución de las plantas",
+      "text": "Estudia el estudio de la distribución de las plantas."
+    }
+  },
+  "geocentrismo": {
+    "definition": "Teoría antigua que sitúa la Tierra en el centro del universo.",
+    "synonyms": [
+      "modelo geocéntrico"
+    ],
+    "example": {
+      "word": "geocentrismo",
+      "text": "El libro explica el geocentrismo."
+    },
+    "exampleSynonym": {
+      "word": "modelo geocéntrico",
+      "text": "El libro explica el modelo geocéntrico."
+    }
+  },
+  "geoda": {
+    "definition": "Roca con una cavidad que contiene cristales.",
+    "synonyms": [
+      "roca con cristales"
+    ],
+    "example": {
+      "word": "geoda",
+      "text": "Encontró una geoda en el museo."
+    },
+    "exampleSynonym": {
+      "word": "roca con cristales",
+      "text": "Encontró una roca con cristales en el museo."
+    }
+  },
+  "geodesia": {
+    "definition": "Ciencia que mide la forma y el tamaño de la Tierra.",
+    "synonyms": [
+      "medición de la Tierra"
+    ],
+    "example": {
+      "word": "geodesia",
+      "text": "Estudia geodesia."
+    },
+    "exampleSynonym": {
+      "word": "medición de la Tierra",
+      "text": "Estudia la medición de la Tierra."
+    }
+  },
+  "geodinamica": {
+    "definition": "Estudio de los cambios y movimientos de la Tierra.",
+    "synonyms": [
+      "cambios dentro de la Tierra"
+    ],
+    "example": {
+      "word": "geodinámica",
+      "text": "El curso incluye geodinámica."
+    },
+    "exampleSynonym": {
+      "word": "cambios dentro de la Tierra",
+      "text": "El curso estudia los cambios dentro de la Tierra."
+    }
+  },
+  "geofagia": {
+    "definition": "Costumbre de comer tierra o arcilla.",
+    "synonyms": [
+      "consumo de arcilla"
+    ],
+    "example": {
+      "word": "geofagia",
+      "text": "El estudio describe la geofagia."
+    },
+    "exampleSynonym": {
+      "word": "consumo de arcilla",
+      "text": "El estudio describe el consumo de arcilla."
+    }
+  },
+  "geofisica": {
+    "definition": "Ciencia que estudia los procesos físicos de la Tierra y su entorno.",
+    "synonyms": [
+      "ciencia de la Tierra"
+    ],
+    "example": {
+      "word": "geofísica",
+      "text": "Estudia geofísica en la universidad."
+    },
+    "exampleSynonym": {
+      "word": "ciencia de la Tierra",
+      "text": "Estudia esta ciencia de la Tierra en la universidad."
+    }
+  },
+  "geogenia": {
+    "definition": "Estudio de cómo se formó la Tierra.",
+    "synonyms": [
+      "origen de la Tierra"
+    ],
+    "example": {
+      "word": "geogenia",
+      "text": "El capítulo trata de geogenia."
+    },
+    "exampleSynonym": {
+      "word": "origen de la Tierra",
+      "text": "El capítulo trata del origen de la Tierra."
+    }
+  },
+  "geomorfologia": {
+    "definition": "Ciencia que estudia las formas del terreno y cómo se crean.",
+    "synonyms": [
+      "estudio del relieve"
+    ],
+    "example": {
+      "word": "geomorfología",
+      "text": "El curso incluye geomorfología."
+    },
+    "exampleSynonym": {
+      "word": "estudio del relieve",
+      "text": "El curso incluye el estudio del relieve."
+    }
+  },
+  "geoponia": {
+    "definition": "Conocimientos y técnicas para cultivar plantas en el suelo.",
+    "synonyms": [
+      "cultivo en el suelo"
+    ],
+    "example": {
+      "word": "geoponía",
+      "text": "El libro trata de geoponía."
+    },
+    "exampleSynonym": {
+      "word": "cultivo en el suelo",
+      "text": "El libro trata del cultivo en el suelo."
+    }
+  },
+  "geoquimica": {
+    "definition": "Ciencia que estudia los elementos químicos de la Tierra y su distribución.",
+    "synonyms": [
+      "química terrestre"
+    ],
+    "example": {
+      "word": "geoquímica",
+      "text": "Estudia geoquímica."
+    },
+    "exampleSynonym": {
+      "word": "química terrestre",
+      "text": "Estudia la química terrestre."
+    }
+  },
+  "germania": {
+    "definition": "Lenguaje usado antiguamente por grupos como los delincuentes.",
+    "synonyms": [
+      "jerga antigua"
+    ],
+    "example": {
+      "word": "germanía",
+      "text": "El texto recoge palabras de germanía."
+    },
+    "exampleSynonym": {
+      "word": "jerga antigua",
+      "text": "El texto recoge palabras de una jerga antigua."
+    }
+  },
+  "germicida": {
+    "definition": "Que mata gérmenes, como ciertas bacterias.",
+    "synonyms": [
+      "desinfectante"
+    ],
+    "example": {
+      "word": "germicida",
+      "text": "Usaron un producto germicida."
+    },
+    "exampleSynonym": {
+      "word": "desinfectante",
+      "text": "Usaron un desinfectante."
+    }
+  },
+  "germinador": {
+    "definition": "Recipiente o cámara preparada para que broten las semillas.",
+    "synonyms": [
+      "aparato de germinación"
+    ],
+    "example": {
+      "word": "germinador",
+      "text": "Pusieron las semillas en el germinador."
+    },
+    "exampleSynonym": {
+      "word": "aparato de germinación",
+      "text": "Pusieron las semillas en el aparato de germinación."
+    }
+  },
+  "germinal": {
+    "definition": "Relacionado con el comienzo de algo.",
+    "synonyms": [
+      "inicial"
+    ],
+    "example": {
+      "word": "germinal",
+      "text": "El proyecto está en su fase germinal."
+    },
+    "exampleSynonym": {
+      "word": "inicial",
+      "text": "El proyecto está en su fase inicial."
+    }
+  },
+  "germinar": {
+    "definition": "Empezar a crecer una planta desde una semilla. También puede decirse de una idea que empieza a surgir.",
+    "synonyms": [
+      "brotar"
+    ],
+    "example": {
+      "word": "germinar",
+      "text": "Las semillas empezaron a germinar."
+    },
+    "exampleSynonym": {
+      "word": "brotar",
+      "text": "Las semillas empezaron a brotar."
+    }
+  },
+  "gerontologo": {
+    "definition": "Especialista que estudia el envejecimiento y sus efectos en las personas.",
+    "synonyms": [
+      "especialista en envejecimiento"
+    ],
+    "example": {
+      "word": "gerontólogo",
+      "text": "El gerontólogo dio una charla."
+    },
+    "exampleSynonym": {
+      "word": "especialista en envejecimiento",
+      "text": "El especialista en envejecimiento dio una charla."
+    }
+  },
+  "gesta": {
+    "definition": "Hazaña importante que se recuerda por su mérito.",
+    "synonyms": [
+      "hazaña"
+    ],
+    "example": {
+      "word": "gesta",
+      "text": "El relato recuerda aquella gesta."
+    },
+    "exampleSynonym": {
+      "word": "hazaña",
+      "text": "El relato recuerda aquella hazaña."
+    }
+  },
+  "gesticular": {
+    "definition": "Mover la cara o las manos para expresar algo.",
+    "synonyms": [
+      "hacer gestos"
+    ],
+    "example": {
+      "word": "gesticular",
+      "text": "Empezó a gesticular mientras hablaba."
+    },
+    "exampleSynonym": {
+      "word": "hacer gestos",
+      "text": "Empezó a hacer gestos mientras hablaba."
+    }
+  },
+  "giba": {
+    "definition": "Bulto curvo. Puede aparecer en la espalda por la curvatura de la columna.",
+    "synonyms": [
+      "joroba"
+    ],
+    "example": {
+      "word": "giba",
+      "text": "El dibujo muestra una giba."
+    },
+    "exampleSynonym": {
+      "word": "joroba",
+      "text": "El dibujo muestra una joroba."
+    }
+  },
+  "gibon": {
+    "definition": "Simio pequeño de brazos largos que vive en Asia.",
+    "synonyms": [
+      "simio menor"
+    ],
+    "example": {
+      "word": "gibón",
+      "text": "Vimos un gibón en el documental."
+    },
+    "exampleSynonym": {
+      "word": "simio menor",
+      "text": "Vimos un simio menor en el documental."
+    }
+  },
+  "gigantea": {
+    "definition": "Flor grande y amarilla del girasol, que produce semillas comestibles.",
+    "synonyms": [
+      "flor de girasol"
+    ],
+    "example": {
+      "word": "gigantea",
+      "text": "El dibujo muestra una gigantea."
+    },
+    "exampleSynonym": {
+      "word": "flor de girasol",
+      "text": "El dibujo muestra una flor de girasol."
+    }
+  },
+  "gigantico": {
+    "definition": "De tamaño muy grande.",
+    "synonyms": [
+      "gigantesco"
+    ],
+    "example": {
+      "word": "gigántico",
+      "text": "Construyeron un edificio gigántico."
+    },
+    "exampleSynonym": {
+      "word": "gigantesco",
+      "text": "Construyeron un edificio gigantesco."
+    }
+  },
+  "giganton": {
+    "definition": "Figura muy grande que una persona lleva en fiestas o procesiones.",
+    "synonyms": [
+      "figura gigante"
+    ],
+    "example": {
+      "word": "gigantón",
+      "text": "El gigantón salió en la procesión."
+    },
+    "exampleSynonym": {
+      "word": "figura gigante",
+      "text": "La figura gigante salió en la procesión."
+    }
+  },
+  "gimnastico": {
+    "definition": "Relacionado con la gimnasia.",
+    "synonyms": [
+      "de gimnasia"
+    ],
+    "example": {
+      "word": "gimnástico",
+      "text": "Participó en un ejercicio gimnástico."
+    },
+    "exampleSynonym": {
+      "word": "de gimnasia",
+      "text": "Participó en un ejercicio de gimnasia."
+    }
+  },
+  "gimoteo": {
+    "definition": "Llanto débil y quejumbroso.",
+    "synonyms": [
+      "lloriqueo"
+    ],
+    "example": {
+      "word": "gimoteo",
+      "text": "Se oía un gimoteo en la habitación."
+    },
+    "exampleSynonym": {
+      "word": "lloriqueo",
+      "text": "Se oía un lloriqueo en la habitación."
+    }
+  },
+  "giroscopio": {
+    "definition": "Aparato que ayuda a mantener estable la orientación de un objeto.",
+    "synonyms": [
+      "giróscopo"
+    ],
+    "example": {
+      "word": "giroscopio",
+      "text": "El aparato lleva un giroscopio."
+    },
+    "exampleSynonym": {
+      "word": "giróscopo",
+      "text": "El aparato lleva un giróscopo."
+    }
+  },
+  "glauco": {
+    "definition": "De color verde grisáceo o azul verdoso.",
+    "synonyms": [
+      "verdeazulado"
+    ],
+    "example": {
+      "word": "glauco",
+      "text": "La piedra tiene un tono glauco."
+    },
+    "exampleSynonym": {
+      "word": "verdeazulado",
+      "text": "La piedra tiene un tono verdeazulado."
+    }
+  },
+  "gliptica": {
+    "definition": "Arte de grabar piedras duras.",
+    "synonyms": [
+      "práctica de grabar piedras duras"
+    ],
+    "example": {
+      "word": "glíptica",
+      "text": "Estudia la glíptica."
+    },
+    "exampleSynonym": {
+      "word": "práctica de grabar piedras duras",
+      "text": "Estudia la práctica de grabar piedras duras."
+    }
+  },
+  "gliptoteca": {
+    "definition": "Colección o museo de esculturas, especialmente de piedra.",
+    "synonyms": [
+      "colección escultórica"
+    ],
+    "example": {
+      "word": "gliptoteca",
+      "text": "Visitó la gliptoteca de la ciudad."
+    },
+    "exampleSynonym": {
+      "word": "colección escultórica",
+      "text": "Visitó la colección escultórica de la ciudad."
+    }
+  },
+  "glorieta": {
+    "definition": "Plaza redonda donde se cruzan varias calles.",
+    "synonyms": [
+      "rotonda"
+    ],
+    "example": {
+      "word": "glorieta",
+      "text": "Giró en la glorieta."
+    },
+    "exampleSynonym": {
+      "word": "rotonda",
+      "text": "Giró en la rotonda."
+    }
+  },
+  "glorificar": {
+    "definition": "Elogiar mucho a alguien por sus méritos.",
+    "synonyms": [
+      "ensalzar"
+    ],
+    "example": {
+      "word": "glorificar",
+      "text": "El poeta quiso glorificar al héroe."
+    },
+    "exampleSynonym": {
+      "word": "ensalzar",
+      "text": "El poeta quiso ensalzar al héroe."
+    }
+  },
+  "glosar": {
+    "definition": "Explicar un texto mediante notas o comentarios.",
+    "synonyms": [
+      "anotar y explicar"
+    ],
+    "example": {
+      "word": "glosar",
+      "text": "El profesor decidió glosar el poema."
+    },
+    "exampleSynonym": {
+      "word": "anotar y explicar",
+      "text": "El profesor decidió anotar y explicar el poema."
+    }
+  },
+  "glosolalia": {
+    "definition": "Habla religiosa con sonidos que parecen un idioma desconocido.",
+    "synonyms": [
+      "hablar en lenguas"
+    ],
+    "example": {
+      "word": "glosolalia",
+      "text": "El artículo estudia la glosolalia."
+    },
+    "exampleSynonym": {
+      "word": "hablar en lenguas",
+      "text": "El artículo estudia el hablar en lenguas."
+    }
+  },
+  "glotico": {
+    "definition": "Relacionado con la glotis, la abertura entre las cuerdas vocales.",
+    "synonyms": [
+      "de la glotis"
+    ],
+    "example": {
+      "word": "glótico",
+      "text": "El informe describe el cierre glótico."
+    },
+    "exampleSynonym": {
+      "word": "de la glotis",
+      "text": "El informe describe el cierre de la glotis."
+    }
+  },
+  "glucometro": {
+    "definition": "Aparato que mide la cantidad de glucosa en la sangre.",
+    "synonyms": [
+      "medidor de glucosa"
+    ],
+    "example": {
+      "word": "glucómetro",
+      "text": "El aparato es un glucómetro."
+    },
+    "exampleSynonym": {
+      "word": "medidor de glucosa",
+      "text": "El aparato es un medidor de glucosa."
+    }
+  },
+  "gluglu": {
+    "definition": "Sonido que hace un líquido al burbujear.",
+    "synonyms": [
+      "borboteo"
+    ],
+    "example": {
+      "word": "gluglú",
+      "text": "Se oía el gluglú del agua."
+    },
+    "exampleSynonym": {
+      "word": "borboteo",
+      "text": "Se oía el borboteo del agua."
+    }
+  },
+  "glutinoso": {
+    "definition": "Pegajoso y capaz de unir una cosa con otra.",
+    "synonyms": [
+      "pegajoso"
+    ],
+    "example": {
+      "word": "glutinoso",
+      "text": "El arroz quedó glutinoso."
+    },
+    "exampleSynonym": {
+      "word": "pegajoso",
+      "text": "El arroz quedó pegajoso."
+    }
+  },
+  "gneis": {
+    "definition": "Roca parecida al granito, con capas de distintos minerales.",
+    "synonyms": [
+      "neis"
+    ],
+    "example": {
+      "word": "gneis",
+      "text": "La muestra contiene gneis."
+    },
+    "exampleSynonym": {
+      "word": "neis",
+      "text": "La muestra contiene neis."
+    }
+  },
+  "gnomonica": {
+    "definition": "Arte y ciencia de construir y usar relojes de sol.",
+    "synonyms": [
+      "ciencia de los relojes de sol"
+    ],
+    "example": {
+      "word": "gnomónica",
+      "text": "Estudia gnomónica."
+    },
+    "exampleSynonym": {
+      "word": "ciencia de los relojes de sol",
+      "text": "Estudia la ciencia de los relojes de sol."
+    }
+  },
+  "gobelino": {
+    "definition": "Tapiz decorativo tejido en la antigua fábrica francesa de los Gobelinos.",
+    "synonyms": [
+      "tapiz de Gobelinos"
+    ],
+    "example": {
+      "word": "gobelino",
+      "text": "El museo exhibe un gobelino."
+    },
+    "exampleSynonym": {
+      "word": "tapiz de Gobelinos",
+      "text": "El museo exhibe un tapiz de Gobelinos."
+    }
+  },
+  "gobernativo": {
+    "definition": "Relacionado con el gobierno.",
+    "synonyms": [
+      "gubernativo"
+    ],
+    "example": {
+      "word": "gobernativo",
+      "text": "El texto menciona el poder gobernativo."
+    },
+    "exampleSynonym": {
+      "word": "gubernativo",
+      "text": "El texto menciona el poder gubernativo."
+    }
+  },
+  "godo": {
+    "definition": "Persona de un antiguo pueblo germánico que fundó varios reinos europeos.",
+    "synonyms": [
+      "miembro de un antiguo pueblo germánico"
+    ],
+    "example": {
+      "word": "godo",
+      "text": "El libro describe a un godo."
+    },
+    "exampleSynonym": {
+      "word": "miembro de un antiguo pueblo germánico",
+      "text": "El libro describe a un miembro de un antiguo pueblo germánico."
+    }
+  },
+  "gofio": {
+    "definition": "Harina gruesa de cereales tostados y molidos, como maíz o trigo.",
+    "synonyms": [
+      "harina tostada"
+    ],
+    "example": {
+      "word": "gofio",
+      "text": "Preparó una receta con gofio."
+    },
+    "exampleSynonym": {
+      "word": "harina tostada",
+      "text": "Preparó una receta con harina tostada."
+    }
+  },
+  "goleada": {
+    "definition": "Victoria o resultado con muchos goles de diferencia.",
+    "synonyms": [
+      "muchos goles"
+    ],
+    "example": {
+      "word": "goleada",
+      "text": "El equipo consiguió una goleada."
+    },
+    "exampleSynonym": {
+      "word": "muchos goles",
+      "text": "El equipo consiguió marcar muchos goles."
+    }
+  },
+  "goleador": {
+    "definition": "Jugador que marca goles, especialmente cuando marca muchos.",
+    "synonyms": [
+      "anotador"
+    ],
+    "example": {
+      "word": "goleador",
+      "text": "El goleador celebró su tanto."
+    },
+    "exampleSynonym": {
+      "word": "anotador",
+      "text": "El anotador celebró su tanto."
+    }
+  },
+  "gomaespuma": {
+    "definition": "Material blando y esponjoso usado en colchones y almohadas.",
+    "synonyms": [
+      "espuma blanda"
+    ],
+    "example": {
+      "word": "gomaespuma",
+      "text": "La almohada es de gomaespuma."
+    },
+    "exampleSynonym": {
+      "word": "espuma blanda",
+      "text": "La almohada es de espuma blanda."
+    }
+  },
+  "gordinflas": {
+    "definition": "Persona muy gorda. Puede usarse de forma despectiva.",
+    "synonyms": [
+      "gordinflón"
+    ],
+    "example": {
+      "word": "gordinflas",
+      "text": "El personaje recibió el apodo de gordinflas."
+    },
+    "exampleSynonym": {
+      "word": "gordinflón",
+      "text": "El personaje recibió el apodo de gordinflón."
+    }
+  },
+  "gorgojo": {
+    "definition": "Escarabajo pequeño que come granos y puede dañar los cultivos.",
+    "synonyms": [
+      "escarabajo de los granos"
+    ],
+    "example": {
+      "word": "gorgojo",
+      "text": "Encontraron un gorgojo en el grano."
+    },
+    "exampleSynonym": {
+      "word": "escarabajo de los granos",
+      "text": "Encontraron un escarabajo de los granos en el grano."
+    }
+  },
+  "gorgorito": {
+    "definition": "Quiebro o adorno de la voz al cantar.",
+    "synonyms": [
+      "gorjeo"
+    ],
+    "example": {
+      "word": "gorgorito",
+      "text": "La cantante hizo un gorgorito."
+    },
+    "exampleSynonym": {
+      "word": "gorjeo",
+      "text": "La cantante hizo un gorjeo."
+    }
+  },
+  "gorgotear": {
+    "definition": "Hacer un líquido un ruido de burbujas al pasar.",
+    "synonyms": [
+      "borbotear"
+    ],
+    "example": {
+      "word": "gorgotear",
+      "text": "El agua empezó a gorgotear."
+    },
+    "exampleSynonym": {
+      "word": "borbotear",
+      "text": "El agua empezó a borbotear."
+    }
+  }
+}
