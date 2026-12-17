@@ -259156,9 +259156,7 @@
   },
   {
     "entry": "aninado",
-    "remove": [
-      "aniñado"
-    ],
+    "remove": [],
     "set": {
       "definition": "Que tiene acciones, comportamiento o aspecto semejantes a los de un niño.",
       "synonyms": [
