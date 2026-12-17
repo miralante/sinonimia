@@ -1,0 +1,1402 @@
+{
+  "alfilerazo": {
+    "definition": "Pinchazo con un alfiler. También, comentario que molesta o hiere.",
+    "synonyms": [
+      "pullas"
+    ],
+    "example": {
+      "word": "alfilerazo",
+      "text": "Sus alfilerazos molestaron."
+    },
+    "exampleSynonym": {
+      "word": "pullas",
+      "text": "Sus pullas molestaron."
+    }
+  },
+  "dalmatica": {
+    "definition": "Prenda religiosa de mangas anchas que se lleva sobre el alba.",
+    "synonyms": [
+      "vestidura religiosa"
+    ],
+    "example": {
+      "word": "dalmática",
+      "text": "Llevaba una dalmática."
+    },
+    "exampleSynonym": {
+      "word": "vestidura religiosa",
+      "text": "Llevaba una vestidura religiosa."
+    }
+  },
+  "curtiduria": {
+    "definition": "Taller donde se preparan las pieles para conservarlas y trabajarlas.",
+    "synonyms": [
+      "tenería"
+    ],
+    "example": {
+      "word": "curtiduría",
+      "text": "Visitó la curtiduría."
+    },
+    "exampleSynonym": {
+      "word": "tenería",
+      "text": "Visitó la tenería."
+    }
+  },
+  "depravador": {
+    "definition": "Persona que lleva a otra a actuar de forma considerada inmoral.",
+    "synonyms": [
+      "corruptor"
+    ],
+    "example": {
+      "word": "depravador",
+      "text": "Lo llamó depravador."
+    },
+    "exampleSynonym": {
+      "word": "corruptor",
+      "text": "Lo llamó corruptor."
+    }
+  },
+  "depurador": {
+    "definition": "Persona o aparato que limpia algo, especialmente el agua.",
+    "synonyms": [
+      "limpiador"
+    ],
+    "example": {
+      "word": "depurador",
+      "text": "Revisó el depurador de agua."
+    },
+    "exampleSynonym": {
+      "word": "limpiador",
+      "text": "Revisó el limpiador de agua."
+    }
+  },
+  "desagravio": {
+    "definition": "Reparación de una ofensa o un daño al honor.",
+    "synonyms": [
+      "reparación"
+    ],
+    "example": {
+      "word": "desagravio",
+      "text": "Pidió un desagravio."
+    },
+    "exampleSynonym": {
+      "word": "reparación",
+      "text": "Pidió una reparación."
+    }
+  },
+  "desalabeo": {
+    "definition": "Acción de enderezar una pieza de madera torcida.",
+    "synonyms": [
+      "enderezado"
+    ],
+    "example": {
+      "word": "desalabeo",
+      "text": "Terminó el desalabeo de la tabla."
+    },
+    "exampleSynonym": {
+      "word": "enderezado",
+      "text": "Terminó el enderezado de la tabla."
+    }
+  },
+  "desapropio": {
+    "definition": "Acción de renunciar a algo que se posee. Es una palabra poco usada.",
+    "synonyms": [
+      "renuncia"
+    ],
+    "example": {
+      "word": "desapropio",
+      "text": "Habló del desapropio de sus bienes."
+    },
+    "exampleSynonym": {
+      "word": "renuncia",
+      "text": "Habló de la renuncia a sus bienes."
+    }
+  },
+  "desasosiego": {
+    "definition": "Falta de calma o tranquilidad.",
+    "synonyms": [
+      "intranquilidad"
+    ],
+    "example": {
+      "word": "desasosiego",
+      "text": "Sentía desasosiego."
+    },
+    "exampleSynonym": {
+      "word": "intranquilidad",
+      "text": "Sentía intranquilidad."
+    }
+  },
+  "desatador": {
+    "definition": "Persona o cosa que desata algo.",
+    "synonyms": [
+      "que desata"
+    ],
+    "example": {
+      "word": "desatador",
+      "text": "Buscó un útil desatador."
+    },
+    "exampleSynonym": {
+      "word": "que desata",
+      "text": "Buscó un útil que desata nudos."
+    }
+  },
+  "desatinado": {
+    "definition": "Que habla o actúa sin juicio.",
+    "synonyms": [
+      "disparatado"
+    ],
+    "example": {
+      "word": "desatinado",
+      "text": "Fue un consejo desatinado."
+    },
+    "exampleSynonym": {
+      "word": "disparatado",
+      "text": "Fue un consejo disparatado."
+    }
+  },
+  "desatino": {
+    "definition": "Error o acción sin sentido.",
+    "synonyms": [
+      "desacierto"
+    ],
+    "example": {
+      "word": "desatino",
+      "text": "Fue un desatino aceptar."
+    },
+    "exampleSynonym": {
+      "word": "desacierto",
+      "text": "Fue un desacierto aceptar."
+    }
+  },
+  "desazon": {
+    "definition": "Falta de sabor. También, disgusto o inquietud.",
+    "synonyms": [
+      "inquietud"
+    ],
+    "example": {
+      "word": "desazón",
+      "text": "Sintió desazón."
+    },
+    "exampleSynonym": {
+      "word": "inquietud",
+      "text": "Sintió inquietud."
+    }
+  },
+  "desbarajuste": {
+    "definition": "Desorden o confusión.",
+    "synonyms": [
+      "desorden"
+    ],
+    "example": {
+      "word": "desbarajuste",
+      "text": "Había un desbarajuste en casa."
+    },
+    "exampleSynonym": {
+      "word": "desorden",
+      "text": "Había un desorden en casa."
+    }
+  },
+  "desbarate": {
+    "definition": "Acción de deshacer algo. Antes también nombraba evacuaciones intestinales frecuentes.",
+    "synonyms": [
+      "destrucción"
+    ],
+    "example": {
+      "word": "desbarate",
+      "text": "Lamentó el desbarate del plan."
+    },
+    "exampleSynonym": {
+      "word": "destrucción",
+      "text": "Lamentó la destrucción del plan."
+    }
+  },
+  "desbastadura": {
+    "definition": "Acción de quitar las partes más bastas de una pieza.",
+    "synonyms": [
+      "desbaste"
+    ],
+    "example": {
+      "word": "desbastadura",
+      "text": "Terminó la desbastadura de la madera."
+    },
+    "exampleSynonym": {
+      "word": "desbaste",
+      "text": "Terminó el desbaste de la madera."
+    }
+  },
+  "descabalgadura": {
+    "definition": "Acción de bajarse de una cabalgadura.",
+    "synonyms": [
+      "desmontaje"
+    ],
+    "example": {
+      "word": "descabalgadura",
+      "text": "Observó la descabalgadura del jinete."
+    },
+    "exampleSynonym": {
+      "word": "desmontaje",
+      "text": "Observó el desmontaje del jinete."
+    }
+  },
+  "descalabro": {
+    "definition": "Contratiempo o pérdida importante.",
+    "synonyms": [
+      "contratiempo"
+    ],
+    "example": {
+      "word": "descalabro",
+      "text": "Fue un descalabro para el equipo."
+    },
+    "exampleSynonym": {
+      "word": "contratiempo",
+      "text": "Fue un contratiempo para el equipo."
+    }
+  },
+  "descansillo": {
+    "definition": "Parte plana entre dos tramos de una escalera.",
+    "synonyms": [
+      "rellano"
+    ],
+    "example": {
+      "word": "descansillo",
+      "text": "Esperó en el descansillo."
+    },
+    "exampleSynonym": {
+      "word": "rellano",
+      "text": "Esperó en el rellano."
+    }
+  },
+  "descarnada": {
+    "definition": "La muerte representada como un esqueleto.",
+    "synonyms": [
+      "muerte"
+    ],
+    "example": {
+      "word": "descarnada",
+      "text": "Dibujó a la descarnada."
+    },
+    "exampleSynonym": {
+      "word": "muerte",
+      "text": "Dibujó a la muerte."
+    }
+  },
+  "descarriladura": {
+    "definition": "Salida de un tren o vehículo de sus carriles.",
+    "synonyms": [
+      "descarrilamiento"
+    ],
+    "example": {
+      "word": "descarriladura",
+      "text": "Avisaron de la descarriladura del tren."
+    },
+    "exampleSynonym": {
+      "word": "descarrilamiento",
+      "text": "Avisaron del descarrilamiento del tren."
+    }
+  },
+  "descarrio": {
+    "definition": "Desvío de lo que se considera justo o razonable.",
+    "synonyms": [
+      "extravío"
+    ],
+    "example": {
+      "word": "descarrío",
+      "text": "Lamentó su descarrío."
+    },
+    "exampleSynonym": {
+      "word": "extravío",
+      "text": "Lamentó su extravío."
+    }
+  },
+  "descendida": {
+    "definition": "Bajada. Es una palabra poco usada. Antes también nombraba una expedición con desembarco.",
+    "synonyms": [
+      "descenso"
+    ],
+    "example": {
+      "word": "descendida",
+      "text": "Describió la descendida."
+    },
+    "exampleSynonym": {
+      "word": "descenso",
+      "text": "Describió el descenso."
+    }
+  },
+  "descifre": {
+    "definition": "Acción de entender un texto escrito en clave.",
+    "synonyms": [
+      "desciframiento"
+    ],
+    "example": {
+      "word": "descifre",
+      "text": "Terminó el descifre del mensaje."
+    },
+    "exampleSynonym": {
+      "word": "desciframiento",
+      "text": "Terminó el desciframiento del mensaje."
+    }
+  },
+  "desclasado": {
+    "definition": "Que no se integra en un grupo social.",
+    "synonyms": [
+      "fuera de su grupo social"
+    ],
+    "example": {
+      "word": "desclasado",
+      "text": "Se sentía desclasado."
+    },
+    "exampleSynonym": {
+      "word": "fuera de su grupo social",
+      "text": "Se sentía fuera de su grupo social."
+    }
+  },
+  "descolorido": {
+    "definition": "Que ha perdido la intensidad de su color.",
+    "synonyms": [
+      "desvaído"
+    ],
+    "example": {
+      "word": "descolorido",
+      "text": "Llevaba un abrigo descolorido."
+    },
+    "exampleSynonym": {
+      "word": "desvaído",
+      "text": "Llevaba un abrigo desvaído."
+    }
+  },
+  "descomedido": {
+    "definition": "Que actúa sin moderación o falta al respeto.",
+    "synonyms": [
+      "descortés"
+    ],
+    "example": {
+      "word": "descomedido",
+      "text": "Fue un comentario descomedido."
+    },
+    "exampleSynonym": {
+      "word": "descortés",
+      "text": "Fue un comentario descortés."
+    }
+  },
+  "descompostura": {
+    "definition": "Falta de limpieza o de respeto. También, pérdida del buen estado de algo.",
+    "synonyms": [
+      "desconsideración"
+    ],
+    "example": {
+      "word": "descompostura",
+      "text": "Criticó su descompostura."
+    },
+    "exampleSynonym": {
+      "word": "desconsideración",
+      "text": "Criticó su desconsideración."
+    }
+  },
+  "desconcertador": {
+    "definition": "Que causa sorpresa o confusión.",
+    "synonyms": [
+      "desconcertante"
+    ],
+    "example": {
+      "word": "desconcertador",
+      "text": "Fue un resultado desconcertador."
+    },
+    "exampleSynonym": {
+      "word": "desconcertante",
+      "text": "Fue un resultado desconcertante."
+    }
+  },
+  "desconcertadura": {
+    "definition": "Pérdida de la calma o confusión repentina.",
+    "synonyms": [
+      "desconcierto"
+    ],
+    "example": {
+      "word": "desconcertadura",
+      "text": "Notó su desconcertadura."
+    },
+    "exampleSynonym": {
+      "word": "desconcierto",
+      "text": "Notó su desconcierto."
+    }
+  },
+  "desconchon": {
+    "definition": "Pérdida de un trozo pequeño de pintura o yeso de una superficie.",
+    "synonyms": [
+      "desconchado"
+    ],
+    "example": {
+      "word": "desconchón",
+      "text": "Había un desconchón en la pared."
+    },
+    "exampleSynonym": {
+      "word": "desconchado",
+      "text": "Había un desconchado en la pared."
+    }
+  },
+  "descongestion": {
+    "definition": "Acción de quitar una obstrucción o reducir la congestión.",
+    "synonyms": [
+      "desobstrucción"
+    ],
+    "example": {
+      "word": "descongestión",
+      "text": "Buscó la descongestión de la zona."
+    },
+    "exampleSynonym": {
+      "word": "desobstrucción",
+      "text": "Buscó la desobstrucción de la zona."
+    }
+  },
+  "descongestivo": {
+    "definition": "Que ayuda a reducir la congestión.",
+    "synonyms": [
+      "descongestionante"
+    ],
+    "example": {
+      "word": "descongestivo",
+      "text": "Era un producto descongestivo."
+    },
+    "exampleSynonym": {
+      "word": "descongestionante",
+      "text": "Era un producto descongestionante."
+    }
+  },
+  "desconocedor": {
+    "definition": "Que no sabe algo.",
+    "synonyms": [
+      "ignorante"
+    ],
+    "example": {
+      "word": "desconocedor",
+      "text": "Era desconocedor del asunto."
+    },
+    "exampleSynonym": {
+      "word": "ignorante",
+      "text": "Era ignorante del asunto."
+    }
+  },
+  "desconsolador": {
+    "definition": "Que causa tristeza y deja sin consuelo.",
+    "synonyms": [
+      "desalentador"
+    ],
+    "example": {
+      "word": "desconsolador",
+      "text": "Fue un resultado desconsolador."
+    },
+    "exampleSynonym": {
+      "word": "desalentador",
+      "text": "Fue un resultado desalentador."
+    }
+  },
+  "desconsuelo": {
+    "definition": "Tristeza profunda que cuesta aliviar.",
+    "synonyms": [
+      "aflicción"
+    ],
+    "example": {
+      "word": "desconsuelo",
+      "text": "Sintió un gran desconsuelo."
+    },
+    "exampleSynonym": {
+      "word": "aflicción",
+      "text": "Sintió una gran aflicción."
+    }
+  },
+  "descontrol": {
+    "definition": "Falta de control u orden.",
+    "synonyms": [
+      "desorden"
+    ],
+    "example": {
+      "word": "descontrol",
+      "text": "Había descontrol en la sala."
+    },
+    "exampleSynonym": {
+      "word": "desorden",
+      "text": "Había desorden en la sala."
+    }
+  },
+  "descortesia": {
+    "definition": "Falta de respeto o amabilidad al tratar a alguien.",
+    "synonyms": [
+      "desconsideración"
+    ],
+    "example": {
+      "word": "descortesía",
+      "text": "Fue una descortesía."
+    },
+    "exampleSynonym": {
+      "word": "desconsideración",
+      "text": "Fue una desconsideración."
+    }
+  },
+  "descuernacabras": {
+    "definition": "Viento frío y fuerte que sopla del norte.",
+    "synonyms": [
+      "viento del norte"
+    ],
+    "example": {
+      "word": "descuernacabras",
+      "text": "Soplaba el descuernacabras."
+    },
+    "exampleSynonym": {
+      "word": "viento del norte",
+      "text": "Soplaba un viento del norte."
+    }
+  },
+  "desdenador": {
+    "definition": "Que muestra desprecio por alguien o algo.",
+    "synonyms": [
+      "despreciativo"
+    ],
+    "example": {
+      "word": "desdeñador",
+      "text": "Tuvo un gesto desdeñador."
+    },
+    "exampleSynonym": {
+      "word": "despreciativo",
+      "text": "Tuvo un gesto despreciativo."
+    }
+  },
+  "desdenoso": {
+    "definition": "Que muestra desprecio.",
+    "synonyms": [
+      "despectivo"
+    ],
+    "example": {
+      "word": "desdeñoso",
+      "text": "Respondió desdeñoso."
+    },
+    "exampleSynonym": {
+      "word": "despectivo",
+      "text": "Respondió despectivo."
+    }
+  },
+  "desdoro": {
+    "definition": "Pérdida de buena fama. También, lo que causa esa pérdida.",
+    "synonyms": [
+      "descrédito"
+    ],
+    "example": {
+      "word": "desdoro",
+      "text": "Fue un desdoro para su fama."
+    },
+    "exampleSynonym": {
+      "word": "descrédito",
+      "text": "Fue un descrédito para su fama."
+    }
+  },
+  "desecante": {
+    "definition": "Que absorbe la humedad. También, sustancia que sirve para secar.",
+    "synonyms": [
+      "desecador"
+    ],
+    "example": {
+      "word": "desecante",
+      "text": "Usó un producto desecante."
+    },
+    "exampleSynonym": {
+      "word": "desecador",
+      "text": "Usó un producto desecador."
+    }
+  },
+  "desembocadura": {
+    "definition": "Lugar donde un río o canal termina en otro río o mar.",
+    "synonyms": [
+      "lugar donde termina el río"
+    ],
+    "example": {
+      "word": "desembocadura",
+      "text": "Vieron la desembocadura del río."
+    },
+    "exampleSynonym": {
+      "word": "lugar donde termina el río",
+      "text": "Vieron el lugar donde termina el río."
+    }
+  },
+  "desembolso": {
+    "definition": "Dinero que se paga para cubrir un gasto.",
+    "synonyms": [
+      "pago"
+    ],
+    "example": {
+      "word": "desembolso",
+      "text": "Hizo un desembolso inicial."
+    },
+    "exampleSynonym": {
+      "word": "pago",
+      "text": "Hizo un pago inicial."
+    }
+  },
+  "desencanto": {
+    "definition": "Decepción al perder una ilusión.",
+    "synonyms": [
+      "desilusión"
+    ],
+    "example": {
+      "word": "desencanto",
+      "text": "Sintió desencanto."
+    },
+    "exampleSynonym": {
+      "word": "desilusión",
+      "text": "Sintió desilusión."
+    }
+  },
+  "desencofrado": {
+    "definition": "Acción de retirar los moldes usados en una construcción.",
+    "synonyms": [
+      "retirada de moldes"
+    ],
+    "example": {
+      "word": "desencofrado",
+      "text": "Terminó el desencofrado."
+    },
+    "exampleSynonym": {
+      "word": "retirada de moldes",
+      "text": "Terminó la retirada de moldes."
+    }
+  },
+  "desencuentro": {
+    "definition": "Encuentro que sale mal. También, desacuerdo entre personas o ideas.",
+    "synonyms": [
+      "desacuerdo"
+    ],
+    "example": {
+      "word": "desencuentro",
+      "text": "Hubo un desencuentro entre ellos."
+    },
+    "exampleSynonym": {
+      "word": "desacuerdo",
+      "text": "Hubo un desacuerdo entre ellos."
+    }
+  },
+  "desenfado": {
+    "definition": "Naturalidad al actuar. También, buen humor o alivio.",
+    "synonyms": [
+      "desenvoltura"
+    ],
+    "example": {
+      "word": "desenfado",
+      "text": "Habló con desenfado."
+    },
+    "exampleSynonym": {
+      "word": "desenvoltura",
+      "text": "Habló con desenvoltura."
+    }
+  },
+  "desenfoque": {
+    "definition": "Pérdida de nitidez de una imagen o claridad de un tema.",
+    "synonyms": [
+      "falta de enfoque"
+    ],
+    "example": {
+      "word": "desenfoque",
+      "text": "Notó el desenfoque de la imagen."
+    },
+    "exampleSynonym": {
+      "word": "falta de enfoque",
+      "text": "Notó la falta de enfoque de la imagen."
+    }
+  },
+  "desenfreno": {
+    "definition": "Falta de moderación o control. También, diarrea intensa.",
+    "synonyms": [
+      "falta de control"
+    ],
+    "example": {
+      "word": "desenfreno",
+      "text": "Criticó su desenfreno."
+    },
+    "exampleSynonym": {
+      "word": "falta de control",
+      "text": "Criticó su falta de control."
+    }
+  },
+  "desengano": {
+    "definition": "Comprensión de la verdad tras un error. También, pérdida de una ilusión.",
+    "synonyms": [
+      "desilusión"
+    ],
+    "example": {
+      "word": "desengaño",
+      "text": "Sintió un desengaño."
+    },
+    "exampleSynonym": {
+      "word": "desilusión",
+      "text": "Sintió una desilusión."
+    }
+  },
+  "desentendido": {
+    "definition": "Que no sabe algo. Este uso es antiguo.",
+    "synonyms": [
+      "ignorante"
+    ],
+    "example": {
+      "word": "desentendido",
+      "text": "Parecía desentendido del asunto."
+    },
+    "exampleSynonym": {
+      "word": "ignorante",
+      "text": "Parecía ignorante del asunto."
+    }
+  },
+  "desenvoltura": {
+    "definition": "Naturalidad y soltura al actuar o hablar.",
+    "synonyms": [
+      "soltura"
+    ],
+    "example": {
+      "word": "desenvoltura",
+      "text": "Habló con desenvoltura."
+    },
+    "exampleSynonym": {
+      "word": "soltura",
+      "text": "Habló con soltura."
+    }
+  },
+  "desfase": {
+    "definition": "Diferencia entre dos procesos o elementos que deberían coincidir.",
+    "synonyms": [
+      "desajuste"
+    ],
+    "example": {
+      "word": "desfase",
+      "text": "Había un desfase horario."
+    },
+    "exampleSynonym": {
+      "word": "desajuste",
+      "text": "Había un desajuste horario."
+    }
+  },
+  "desfibradora": {
+    "definition": "Máquina que separa las fibras de un material.",
+    "synonyms": [
+      "máquina que separa fibras"
+    ],
+    "example": {
+      "word": "desfibradora",
+      "text": "Usó una desfibradora."
+    },
+    "exampleSynonym": {
+      "word": "máquina que separa fibras",
+      "text": "Usó una máquina que separa fibras."
+    }
+  },
+  "desgana": {
+    "definition": "Falta de apetito o de ganas de hacer algo.",
+    "synonyms": [
+      "desgano"
+    ],
+    "example": {
+      "word": "desgana",
+      "text": "Comió con desgana."
+    },
+    "exampleSynonym": {
+      "word": "desgano",
+      "text": "Comió con desgano."
+    }
+  },
+  "desgarron": {
+    "definition": "Rotura grande en una tela u otro material.",
+    "synonyms": [
+      "rasgón"
+    ],
+    "example": {
+      "word": "desgarrón",
+      "text": "Tenía un desgarrón en la manga."
+    },
+    "exampleSynonym": {
+      "word": "rasgón",
+      "text": "Tenía un rasgón en la manga."
+    }
+  },
+  "desgrado": {
+    "definition": "Disgusto. Es una palabra antigua. «A desgrado» significa a disgusto.",
+    "synonyms": [
+      "disgusto"
+    ],
+    "example": {
+      "word": "desgrado",
+      "text": "Lo hizo a desgrado."
+    },
+    "exampleSynonym": {
+      "word": "disgusto",
+      "text": "Lo hizo con disgusto."
+    }
+  },
+  "desgranadora": {
+    "definition": "Máquina que separa el grano de la espiga o la vaina.",
+    "synonyms": [
+      "máquina para desgranar"
+    ],
+    "example": {
+      "word": "desgranadora",
+      "text": "Usó una desgranadora."
+    },
+    "exampleSynonym": {
+      "word": "máquina para desgranar",
+      "text": "Usó una máquina para desgranar."
+    }
+  },
+  "deshidratador": {
+    "definition": "Aparato que quita agua a una sustancia o alimento.",
+    "synonyms": [
+      "desecador"
+    ],
+    "example": {
+      "word": "deshidratador",
+      "text": "Compró un deshidratador."
+    },
+    "exampleSynonym": {
+      "word": "desecador",
+      "text": "Compró un desecador."
+    }
+  },
+  "deshollinador": {
+    "definition": "Persona que limpia el hollín de las chimeneas. También, utensilio para hacerlo.",
+    "synonyms": [
+      "limpiachimeneas"
+    ],
+    "example": {
+      "word": "deshollinador",
+      "text": "Llamó al deshollinador."
+    },
+    "exampleSynonym": {
+      "word": "limpiachimeneas",
+      "text": "Llamó al limpiachimeneas."
+    }
+  },
+  "deshora": {
+    "definition": "Momento inoportuno. Se usa sobre todo en «a deshora».",
+    "synonyms": [
+      "momento inoportuno"
+    ],
+    "example": {
+      "word": "deshora",
+      "text": "Llegó a deshora."
+    },
+    "exampleSynonym": {
+      "word": "momento inoportuno",
+      "text": "Llegó en un momento inoportuno."
+    }
+  },
+  "deshuesado": {
+    "definition": "Que no tiene huesos o carozos. También, alimento preparado sin ellos.",
+    "synonyms": [
+      "sin hueso"
+    ],
+    "example": {
+      "word": "deshuesado",
+      "text": "Compró pollo deshuesado."
+    },
+    "exampleSynonym": {
+      "word": "sin hueso",
+      "text": "Compró pollo sin hueso."
+    }
+  },
+  "deshuesadora": {
+    "definition": "Máquina o utensilio que quita huesos de carne o fruta.",
+    "synonyms": [
+      "máquina para quitar huesos"
+    ],
+    "example": {
+      "word": "deshuesadora",
+      "text": "Usó una deshuesadora."
+    },
+    "exampleSynonym": {
+      "word": "máquina para quitar huesos",
+      "text": "Usó una máquina para quitar huesos."
+    }
+  },
+  "deshumanizador": {
+    "definition": "Que hace perder el trato humano o rasgos propios de las personas.",
+    "synonyms": [
+      "deshumanizante"
+    ],
+    "example": {
+      "word": "deshumanizador",
+      "text": "Fue un trato deshumanizador."
+    },
+    "exampleSynonym": {
+      "word": "deshumanizante",
+      "text": "Fue un trato deshumanizante."
+    }
+  },
+  "desiderata": {
+    "definition": "Cosas que se desean o necesitan. Es el plural latino de «desiderátum».",
+    "synonyms": [
+      "aspiraciones"
+    ],
+    "example": {
+      "word": "desiderata",
+      "text": "Anotó sus desiderata."
+    },
+    "exampleSynonym": {
+      "word": "aspiraciones",
+      "text": "Anotó sus aspiraciones."
+    }
+  },
+  "desideratum": {
+    "definition": "Cosa que se desea o necesita.",
+    "synonyms": [
+      "aspiración"
+    ],
+    "example": {
+      "word": "desiderátum",
+      "text": "Expresó su desiderátum."
+    },
+    "exampleSynonym": {
+      "word": "aspiración",
+      "text": "Expresó su aspiración."
+    }
+  },
+  "desidia": {
+    "definition": "Falta de cuidado o interés al cumplir una tarea.",
+    "synonyms": [
+      "negligencia"
+    ],
+    "example": {
+      "word": "desidia",
+      "text": "Actuó con desidia."
+    },
+    "exampleSynonym": {
+      "word": "negligencia",
+      "text": "Actuó con negligencia."
+    }
+  },
+  "designio": {
+    "definition": "Plan o intención que alguien quiere cumplir.",
+    "synonyms": [
+      "intención"
+    ],
+    "example": {
+      "word": "designio",
+      "text": "Reveló su designio."
+    },
+    "exampleSynonym": {
+      "word": "intención",
+      "text": "Reveló su intención."
+    }
+  },
+  "desincentivador": {
+    "definition": "Que reduce las ganas de hacer algo.",
+    "synonyms": [
+      "desmotivador"
+    ],
+    "example": {
+      "word": "desincentivador",
+      "text": "Fue un resultado desincentivador."
+    },
+    "exampleSynonym": {
+      "word": "desmotivador",
+      "text": "Fue un resultado desmotivador."
+    }
+  },
+  "desincrustante": {
+    "definition": "Producto que quita depósitos pegados a una superficie.",
+    "synonyms": [
+      "descalcificante"
+    ],
+    "example": {
+      "word": "desincrustante",
+      "text": "Compró un desincrustante."
+    },
+    "exampleSynonym": {
+      "word": "descalcificante",
+      "text": "Compró un descalcificante."
+    }
+  },
+  "desinencial": {
+    "definition": "Relacionado con las terminaciones que cambian en las palabras.",
+    "synonyms": [
+      "flexivo"
+    ],
+    "example": {
+      "word": "desinencial",
+      "text": "Estudió el cambio desinencial."
+    },
+    "exampleSynonym": {
+      "word": "flexivo",
+      "text": "Estudió el cambio flexivo."
+    }
+  },
+  "desinsectador": {
+    "definition": "Persona, aparato o producto que elimina insectos perjudiciales.",
+    "synonyms": [
+      "insecticida"
+    ],
+    "example": {
+      "word": "desinsectador",
+      "text": "Usó un producto desinsectador."
+    },
+    "exampleSynonym": {
+      "word": "insecticida",
+      "text": "Usó un producto insecticida."
+    }
+  },
+  "desinteres": {
+    "definition": "Falta de interés o atención. También, falta de búsqueda de beneficio propio.",
+    "synonyms": [
+      "indiferencia"
+    ],
+    "example": {
+      "word": "desinterés",
+      "text": "Mostró desinterés."
+    },
+    "exampleSynonym": {
+      "word": "indiferencia",
+      "text": "Mostró indiferencia."
+    }
+  },
+  "desino": {
+    "definition": "Intención o plan. Es una palabra antigua.",
+    "synonyms": [
+      "designio"
+    ],
+    "example": {
+      "word": "desiño",
+      "text": "Explicó su desiño."
+    },
+    "exampleSynonym": {
+      "word": "designio",
+      "text": "Explicó su designio."
+    }
+  },
+  "deslenguado": {
+    "definition": "Que habla sin respeto o con demasiado descaro.",
+    "synonyms": [
+      "desbocado"
+    ],
+    "example": {
+      "word": "deslenguado",
+      "text": "Era muy deslenguado."
+    },
+    "exampleSynonym": {
+      "word": "desbocado",
+      "text": "Era muy desbocado."
+    }
+  },
+  "deslizadero": {
+    "definition": "Lugar por donde es fácil deslizarse.",
+    "synonyms": [
+      "lugar resbaladizo"
+    ],
+    "example": {
+      "word": "deslizadero",
+      "text": "Evitó el deslizadero."
+    },
+    "exampleSynonym": {
+      "word": "lugar resbaladizo",
+      "text": "Evitó el lugar resbaladizo."
+    }
+  },
+  "desmentidor": {
+    "definition": "Que dice que algo no es cierto. Es una palabra poco usada.",
+    "synonyms": [
+      "que desmiente"
+    ],
+    "example": {
+      "word": "desmentidor",
+      "text": "Fue un testigo desmentidor."
+    },
+    "exampleSynonym": {
+      "word": "que desmiente",
+      "text": "Fue un testigo que desmiente la versión."
+    }
+  },
+  "despagado": {
+    "definition": "Enemigo o adversario. Es una palabra antigua.",
+    "synonyms": [
+      "enemigo"
+    ],
+    "example": {
+      "word": "despagado",
+      "text": "Lo llamó despagado."
+    },
+    "exampleSynonym": {
+      "word": "enemigo",
+      "text": "Lo llamó enemigo."
+    }
+  },
+  "autocine": {
+    "definition": "Cine al aire libre donde se ven películas desde el coche.",
+    "synonyms": [
+      "cine al aire libre"
+    ],
+    "example": {
+      "word": "autocine",
+      "text": "Fueron al autocine."
+    },
+    "exampleSynonym": {
+      "word": "cine al aire libre",
+      "text": "Fueron al cine al aire libre."
+    }
+  },
+  "autocartera": {
+    "definition": "Acciones de una empresa que están en poder de ella misma.",
+    "synonyms": [
+      "acciones propias"
+    ],
+    "example": {
+      "word": "autocartera",
+      "text": "Revisó la autocartera."
+    },
+    "exampleSynonym": {
+      "word": "acciones propias",
+      "text": "Revisó las acciones propias de la empresa."
+    }
+  },
+  "autocaravana": {
+    "definition": "Vehículo con motor y espacio preparado para vivir dentro.",
+    "synonyms": [
+      "casa rodante"
+    ],
+    "example": {
+      "word": "autocaravana",
+      "text": "Viajaron en autocaravana."
+    },
+    "exampleSynonym": {
+      "word": "casa rodante",
+      "text": "Viajaron en una casa rodante."
+    }
+  },
+  "autobiografo": {
+    "definition": "Persona que escribe la historia de su propia vida.",
+    "synonyms": [
+      "autor de autobiografías"
+    ],
+    "example": {
+      "word": "autobiógrafo",
+      "text": "Era un autobiógrafo."
+    },
+    "exampleSynonym": {
+      "word": "autor de autobiografías",
+      "text": "Era un autor de autobiografías."
+    }
+  },
+  "autobusero": {
+    "definition": "Persona que conduce un autobús.",
+    "synonyms": [
+      "conductor de autobús"
+    ],
+    "example": {
+      "word": "autobusero",
+      "text": "Habló con el autobusero."
+    },
+    "exampleSynonym": {
+      "word": "conductor de autobús",
+      "text": "Habló con el conductor de autobús."
+    }
+  },
+  "austrino": {
+    "definition": "Del sur. También, relativo a la casa de Austria. Es una palabra poco usada.",
+    "synonyms": [
+      "austral"
+    ],
+    "example": {
+      "word": "austrino",
+      "text": "Leyó un texto sobre el cielo austrino."
+    },
+    "exampleSynonym": {
+      "word": "austral",
+      "text": "Leyó un texto sobre el cielo austral."
+    }
+  },
+  "epiteto": {
+    "definition": "Adjetivo que destaca una cualidad propia de lo que se nombra.",
+    "synonyms": [
+      "adjetivo característico"
+    ],
+    "example": {
+      "word": "epíteto",
+      "text": "Reconoció el epíteto."
+    },
+    "exampleSynonym": {
+      "word": "adjetivo característico",
+      "text": "Reconoció el adjetivo característico."
+    }
+  },
+  "autobiografia": {
+    "definition": "Historia de una vida escrita por la propia persona.",
+    "synonyms": [
+      "memorias"
+    ],
+    "example": {
+      "word": "autobiografía",
+      "text": "Publicó su autobiografía."
+    },
+    "exampleSynonym": {
+      "word": "memorias",
+      "text": "Publicó sus memorias."
+    }
+  },
+  "quebradizo-3": {
+    "definition": "Que tiene poco carácter o valor moral.",
+    "synonyms": [
+      "de carácter débil"
+    ],
+    "example": {
+      "word": "quebradizo",
+      "text": "Lo veía quebradizo ante la presión."
+    },
+    "exampleSynonym": {
+      "word": "de carácter débil",
+      "text": "Lo veía de carácter débil ante la presión."
+    }
+  },
+  "mollear-2": {
+    "definition": "Doblarse con facilidad por ser blando.",
+    "synonyms": [
+      "doblarse"
+    ],
+    "example": {
+      "word": "mollea",
+      "text": "La tela mollea al tocarla."
+    },
+    "exampleSynonym": {
+      "word": "doblarse",
+      "text": "La tela puede doblarse al tocarla."
+    }
+  },
+  "otonar-soil": {
+    "definition": "Mejorar el estado de la tierra con las lluvias de otoño.",
+    "synonyms": [
+      "recuperarse"
+    ],
+    "example": {
+      "word": "otoña",
+      "text": "La tierra otoña con las lluvias."
+    },
+    "exampleSynonym": {
+      "word": "recuperarse",
+      "text": "La tierra puede recuperarse con las lluvias."
+    }
+  },
+  "penitenciario-4": {
+    "definition": "Se dice del cargo religioso que requiere un sacerdote confesor.",
+    "synonyms": [
+      "que requiere un confesor"
+    ],
+    "example": {
+      "word": "penitenciario",
+      "text": "Era un beneficio penitenciario."
+    },
+    "exampleSynonym": {
+      "word": "que requiere un confesor",
+      "text": "Era un beneficio que requiere un confesor."
+    }
+  },
+  "vernaculo-esclavo-nacido-en-casa-del-amo": {
+    "definition": "Se decía de la persona esclavizada nacida en casa de su amo.",
+    "synonyms": [
+      "nacido en casa del amo"
+    ],
+    "example": {
+      "word": "vernáculo",
+      "text": "Lo llamaban vernáculo."
+    },
+    "exampleSynonym": {
+      "word": "nacido en casa del amo",
+      "text": "Lo llamaban nacido en casa del amo."
+    }
+  },
+  "ribeteado-eyes-with-irritated-eyelids": {
+    "definition": "Se dice de los ojos con los párpados rojos o irritados.",
+    "synonyms": [
+      "irritados"
+    ],
+    "example": {
+      "word": "ribeteado",
+      "text": "Tenía los ojos ribeteados."
+    },
+    "exampleSynonym": {
+      "word": "irritados",
+      "text": "Tenía los ojos irritados."
+    }
+  },
+  "evasor-impuestos": {
+    "definition": "Persona que evita pagar impuestos de forma ilegal.",
+    "synonyms": [
+      "defraudador fiscal"
+    ],
+    "example": {
+      "word": "evasor",
+      "text": "Investigaron al evasor."
+    },
+    "exampleSynonym": {
+      "word": "defraudador fiscal",
+      "text": "Investigaron al defraudador fiscal."
+    }
+  },
+  "requerimiento": {
+    "definition": "Petición formal para que alguien actúe o responda. Puede ser una orden legal.",
+    "synonyms": [
+      "petición formal"
+    ],
+    "example": {
+      "word": "requerimiento",
+      "text": "Recibió un requerimiento."
+    },
+    "exampleSynonym": {
+      "word": "petición formal",
+      "text": "Recibió una petición formal."
+    }
+  },
+  "apostilla": {
+    "definition": "Certificado que confirma una firma en un documento público. Permite usarlo en otro país.",
+    "synonyms": [
+      "certificación de firma"
+    ],
+    "example": {
+      "word": "apostilla",
+      "text": "Solicitó una apostilla."
+    },
+    "exampleSynonym": {
+      "word": "certificación de firma",
+      "text": "Solicitó una certificación de firma."
+    }
+  },
+  "silencio-administrativo": {
+    "definition": "Falta de respuesta oficial dentro del plazo legal. La ley determina sus efectos.",
+    "synonyms": [
+      "falta de respuesta oficial"
+    ],
+    "example": {
+      "word": "silencio administrativo",
+      "text": "Hubo silencio administrativo."
+    },
+    "exampleSynonym": {
+      "word": "falta de respuesta oficial",
+      "text": "Hubo falta de respuesta oficial."
+    }
+  },
+  "usufructo": {
+    "definition": "Derecho a usar un bien ajeno y obtener sus beneficios.",
+    "synonyms": [
+      "derecho de uso y disfrute"
+    ],
+    "example": {
+      "word": "usufructo",
+      "text": "Tenía el usufructo de la casa."
+    },
+    "exampleSynonym": {
+      "word": "derecho de uso y disfrute",
+      "text": "Tenía el derecho de uso y disfrute de la casa."
+    }
+  },
+  "empadronarse": {
+    "definition": "Inscribirse en el registro de habitantes del municipio donde se vive.",
+    "synonyms": [
+      "registrarse"
+    ],
+    "example": {
+      "word": "empadronarse",
+      "text": "Decidió empadronarse allí."
+    },
+    "exampleSynonym": {
+      "word": "registrarse",
+      "text": "Decidió registrarse allí."
+    }
+  }
+}

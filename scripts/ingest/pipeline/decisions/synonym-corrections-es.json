@@ -9291,9 +9291,7 @@
   },
   {
     "entry": "curtiduria",
-    "remove": [
-      "curtiembre"
-    ]
+    "remove": []
   },
   {
     "entry": "curtir",
