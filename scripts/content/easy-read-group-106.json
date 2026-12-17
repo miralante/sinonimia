@@ -1,0 +1,1402 @@
+{
+  "barajon": {
+    "definition": "Armazón de madera que se ata al calzado para andar sobre nieve. Se usa en Cantabria.",
+    "synonyms": [
+      "raqueta de nieve"
+    ],
+    "example": {
+      "word": "barajón",
+      "text": "Ató el barajón al calzado."
+    },
+    "exampleSynonym": {
+      "word": "raqueta de nieve",
+      "text": "Ató la raqueta de nieve al calzado."
+    }
+  },
+  "baratura": {
+    "definition": "Precio bajo de algo.",
+    "synonyms": [
+      "baratez"
+    ],
+    "example": {
+      "word": "baratura",
+      "text": "Sorprendía la baratura de la fruta."
+    },
+    "exampleSynonym": {
+      "word": "baratez",
+      "text": "Sorprendía la baratez de la fruta."
+    }
+  },
+  "baraunda": {
+    "definition": "Ruido y desorden de muchas personas. También se escribe barahúnda.",
+    "synonyms": [
+      "alboroto"
+    ],
+    "example": {
+      "word": "baraunda",
+      "text": "Se oyó una baraunda en la calle."
+    },
+    "exampleSynonym": {
+      "word": "alboroto",
+      "text": "Se oyó un alboroto en la calle."
+    }
+  },
+  "barbada": {
+    "definition": "Parte inferior de la mandíbula de una caballería. También es un apoyo para la barbilla en el violín.",
+    "synonyms": [
+      "mandíbula inferior"
+    ],
+    "example": {
+      "word": "barbada",
+      "text": "El dibujo muestra la barbada del caballo."
+    },
+    "exampleSynonym": {
+      "word": "mandíbula inferior",
+      "text": "El dibujo muestra la mandíbula inferior del caballo."
+    }
+  },
+  "barbarico": {
+    "definition": "Relacionado con los pueblos llamados bárbaros en la Antigüedad.",
+    "synonyms": [
+      "de los pueblos bárbaros"
+    ],
+    "example": {
+      "word": "barbárico",
+      "text": "Estudió el arte barbárico."
+    },
+    "exampleSynonym": {
+      "word": "de los pueblos bárbaros",
+      "text": "Estudió el arte de los pueblos bárbaros."
+    }
+  },
+  "barbarismo": {
+    "definition": "Error al hablar o escribir una palabra. También es una palabra extranjera sin adaptar. Puede ser una gran imprudencia.",
+    "synonyms": [
+      "error de lenguaje"
+    ],
+    "example": {
+      "word": "barbarismo",
+      "text": "El texto contiene un barbarismo."
+    },
+    "exampleSynonym": {
+      "word": "error de lenguaje",
+      "text": "El texto contiene un error de lenguaje."
+    }
+  },
+  "barbarizar": {
+    "definition": "Hacer que alguien sea más cruel o menos culto. También es cometer errores al hablar. Puede significar decir barbaridades.",
+    "synonyms": [
+      "embrutecer"
+    ],
+    "example": {
+      "word": "barbarizar",
+      "text": "El texto habla de barbarizar a un pueblo."
+    },
+    "exampleSynonym": {
+      "word": "embrutecer",
+      "text": "El texto habla de embrutecer a un pueblo."
+    }
+  },
+  "barbecho": {
+    "definition": "Tierra de cultivo que se deja sin sembrar para que descanse.",
+    "synonyms": [
+      "tierra en descanso"
+    ],
+    "example": {
+      "word": "barbecho",
+      "text": "Dejaron el campo en barbecho."
+    },
+    "exampleSynonym": {
+      "word": "tierra en descanso",
+      "text": "Dejaron la tierra en descanso."
+    }
+  },
+  "barbera": {
+    "definition": "Mujer que afeita o arregla la barba. También era la esposa del barbero o una navaja para afeitar.",
+    "synonyms": [
+      "mujer que afeita"
+    ],
+    "example": {
+      "word": "barbera",
+      "text": "La barbera le arregló la barba."
+    },
+    "exampleSynonym": {
+      "word": "mujer que afeita",
+      "text": "La mujer que afeita le arregló la barba."
+    }
+  },
+  "barbiturico": {
+    "definition": "Medicamento que puede calmar o provocar sueño. Pertenece a un grupo llamado barbitúricos.",
+    "synonyms": [
+      "medicamento sedante"
+    ],
+    "example": {
+      "word": "barbitúrico",
+      "text": "El médico recetó un barbitúrico."
+    },
+    "exampleSynonym": {
+      "word": "medicamento sedante",
+      "text": "El médico recetó un medicamento sedante."
+    }
+  },
+  "barboquejo": {
+    "definition": "Cinta que pasa bajo la barbilla para sujetar un casco o sombrero.",
+    "synonyms": [
+      "cinta bajo la barbilla"
+    ],
+    "example": {
+      "word": "barboquejo",
+      "text": "Ajustó el barboquejo del casco."
+    },
+    "exampleSynonym": {
+      "word": "cinta bajo la barbilla",
+      "text": "Ajustó la cinta bajo la barbilla."
+    }
+  },
+  "barbotina": {
+    "definition": "Mezcla líquida de arcilla y agua. Sirve para decorar o unir piezas de cerámica.",
+    "synonyms": [
+      "arcilla líquida"
+    ],
+    "example": {
+      "word": "barbotina",
+      "text": "Unió las piezas con barbotina."
+    },
+    "exampleSynonym": {
+      "word": "arcilla líquida",
+      "text": "Unió las piezas con arcilla líquida."
+    }
+  },
+  "barbulla": {
+    "definition": "Ruido confuso de varias personas que hablan o gritan a la vez.",
+    "synonyms": [
+      "griterío"
+    ],
+    "example": {
+      "word": "barbulla",
+      "text": "Se oyó una barbulla en el patio."
+    },
+    "exampleSynonym": {
+      "word": "griterío",
+      "text": "Se oyó un griterío en el patio."
+    }
+  },
+  "barcarola": {
+    "definition": "Canción de los gondoleros de Venecia. También es música inspirada en esas canciones.",
+    "synonyms": [
+      "canto de gondoleros"
+    ],
+    "example": {
+      "word": "barcarola",
+      "text": "Escuchó una barcarola veneciana."
+    },
+    "exampleSynonym": {
+      "word": "canto de gondoleros",
+      "text": "Escuchó un canto de gondoleros venecianos."
+    }
+  },
+  "barcina": {
+    "definition": "Saco o red para llevar paja. También es una carga grande de paja. Se usa en Andalucía.",
+    "synonyms": [
+      "saco de paja"
+    ],
+    "example": {
+      "word": "barcina",
+      "text": "Llevó una barcina al campo."
+    },
+    "exampleSynonym": {
+      "word": "saco de paja",
+      "text": "Llevó un saco de paja al campo."
+    }
+  },
+  "barda": {
+    "definition": "Cerca de ramas, plantas o paredes que separa un terreno. También es una cubierta para proteger una tapia.",
+    "synonyms": [
+      "cerca"
+    ],
+    "example": {
+      "word": "barda",
+      "text": "La barda rodea el huerto."
+    },
+    "exampleSynonym": {
+      "word": "cerca",
+      "text": "La cerca rodea el huerto."
+    }
+  },
+  "bardal": {
+    "definition": "Cubierta de espinos que protege la parte alta de una tapia.",
+    "synonyms": [
+      "cubierta de espinos"
+    ],
+    "example": {
+      "word": "bardal",
+      "text": "Puso un bardal sobre la tapia."
+    },
+    "exampleSynonym": {
+      "word": "cubierta de espinos",
+      "text": "Puso una cubierta de espinos sobre la tapia."
+    }
+  },
+  "bardar": {
+    "definition": "Cubrir una tapia o cerca con ramas o espinos.",
+    "synonyms": [
+      "cubrir con ramas"
+    ],
+    "example": {
+      "word": "bardar",
+      "text": "Van a bardar la tapia."
+    },
+    "exampleSynonym": {
+      "word": "cubrir con ramas",
+      "text": "Van a cubrir con ramas la tapia."
+    }
+  },
+  "bardero": {
+    "definition": "Persona que llevaba leña a los hornos.",
+    "synonyms": [
+      "leñador"
+    ],
+    "example": {
+      "word": "bardero",
+      "text": "El bardero llevó ramas al horno."
+    },
+    "exampleSynonym": {
+      "word": "leñador",
+      "text": "El leñador llevó ramas al horno."
+    }
+  },
+  "baria": {
+    "definition": "Unidad para medir la presión. Equivale a una dina por centímetro cuadrado.",
+    "synonyms": [
+      "unidad de presión"
+    ],
+    "example": {
+      "word": "baria",
+      "text": "El texto expresa la presión en barias."
+    },
+    "exampleSynonym": {
+      "word": "unidad de presión",
+      "text": "El texto usa una unidad de presión."
+    }
+  },
+  "barnizar": {
+    "definition": "Cubrir una superficie con barniz para protegerla o darle brillo.",
+    "synonyms": [
+      "dar barniz"
+    ],
+    "example": {
+      "word": "barnizar",
+      "text": "Va a barnizar la mesa."
+    },
+    "exampleSynonym": {
+      "word": "dar barniz",
+      "text": "Va a dar barniz a la mesa."
+    }
+  },
+  "baronia": {
+    "definition": "Título de barón o baronesa. También es el territorio que gobernaba un barón.",
+    "synonyms": [
+      "título nobiliario"
+    ],
+    "example": {
+      "word": "baronía",
+      "text": "Recibió una baronía."
+    },
+    "exampleSynonym": {
+      "word": "título nobiliario",
+      "text": "Recibió un título nobiliario."
+    }
+  },
+  "barquear": {
+    "definition": "Ir de un lugar a otro en una barca. También es cruzar un río o lago en ella.",
+    "synonyms": [
+      "ir en barca"
+    ],
+    "example": {
+      "word": "barquear",
+      "text": "Decidieron barquear por el río."
+    },
+    "exampleSynonym": {
+      "word": "ir en barca",
+      "text": "Decidieron ir en barca por el río."
+    }
+  },
+  "barquillera": {
+    "definition": "Lata redonda donde se llevan los barquillos. A veces tiene una ruleta para repartirlos al azar.",
+    "synonyms": [
+      "lata de barquillos"
+    ],
+    "example": {
+      "word": "barquillera",
+      "text": "Abrió la barquillera."
+    },
+    "exampleSynonym": {
+      "word": "lata de barquillos",
+      "text": "Abrió la lata de barquillos."
+    }
+  },
+  "barquillo": {
+    "definition": "Hoja fina y crujiente hecha con harina y azúcar o miel. Suele enrollarse como un tubo.",
+    "synonyms": [
+      "oblea enrollada"
+    ],
+    "example": {
+      "word": "barquillo",
+      "text": "Comió un barquillo."
+    },
+    "exampleSynonym": {
+      "word": "oblea enrollada",
+      "text": "Comió una oblea enrollada."
+    }
+  },
+  "barrabasada": {
+    "definition": "Acción muy mala o disparatada que causa daño.",
+    "synonyms": [
+      "barbaridad"
+    ],
+    "example": {
+      "word": "barrabasada",
+      "text": "Aquello fue una barrabasada."
+    },
+    "exampleSynonym": {
+      "word": "barbaridad",
+      "text": "Aquello fue una barbaridad."
+    }
+  },
+  "barragan": {
+    "definition": "Antes se decía de alguien fuerte o valiente. También nombraba a un compañero o joven soltero.",
+    "synonyms": [
+      "valiente"
+    ],
+    "example": {
+      "word": "barragán",
+      "text": "El relato lo llama barragán."
+    },
+    "exampleSynonym": {
+      "word": "valiente",
+      "text": "El relato lo llama valiente."
+    }
+  },
+  "barragana": {
+    "definition": "Antes nombraba a una mujer que vivía en pareja sin casarse. Podía tener reconocimiento como esposa.",
+    "synonyms": [
+      "compañera"
+    ],
+    "example": {
+      "word": "barragana",
+      "text": "El relato habla de su barragana."
+    },
+    "exampleSynonym": {
+      "word": "compañera",
+      "text": "El relato habla de su compañera."
+    }
+  },
+  "barragania": {
+    "definition": "Antigua relación de pareja entre personas que vivían juntas sin casarse.",
+    "synonyms": [
+      "convivencia sin matrimonio"
+    ],
+    "example": {
+      "word": "barraganía",
+      "text": "El texto explica la barraganía."
+    },
+    "exampleSynonym": {
+      "word": "convivencia sin matrimonio",
+      "text": "El texto explica la convivencia sin matrimonio."
+    }
+  },
+  "barral": {
+    "definition": "Vasija de barro con dos asas para guardar agua. Se usa en Cataluña.",
+    "synonyms": [
+      "vasija de barro"
+    ],
+    "example": {
+      "word": "barral",
+      "text": "Llenó el barral de agua."
+    },
+    "exampleSynonym": {
+      "word": "vasija de barro",
+      "text": "Llenó la vasija de barro de agua."
+    }
+  },
+  "barranca": {
+    "definition": "Corte profundo y empinado del terreno. También se dice barranco.",
+    "synonyms": [
+      "barranco"
+    ],
+    "example": {
+      "word": "barranca",
+      "text": "Cruzaron la barranca."
+    },
+    "exampleSynonym": {
+      "word": "barranco",
+      "text": "Cruzaron el barranco."
+    }
+  },
+  "barrancoso": {
+    "definition": "Que tiene muchos barrancos.",
+    "synonyms": [
+      "con muchos barrancos"
+    ],
+    "example": {
+      "word": "barrancoso",
+      "text": "Era un terreno barrancoso."
+    },
+    "exampleSynonym": {
+      "word": "con muchos barrancos",
+      "text": "Era un terreno con muchos barrancos."
+    }
+  },
+  "barrar": {
+    "definition": "Cubrir o manchar algo con barro.",
+    "synonyms": [
+      "embadurnar"
+    ],
+    "example": {
+      "word": "barrar",
+      "text": "El barro empezó a barrar las botas."
+    },
+    "exampleSynonym": {
+      "word": "embadurnar",
+      "text": "El barro empezó a embadurnar las botas."
+    }
+  },
+  "barrena": {
+    "definition": "Herramienta de punta en espiral para hacer agujeros. Se usa en materiales como la madera.",
+    "synonyms": [
+      "taladro manual"
+    ],
+    "example": {
+      "word": "barrena",
+      "text": "Hizo el agujero con una barrena."
+    },
+    "exampleSynonym": {
+      "word": "taladro manual",
+      "text": "Hizo el agujero con un taladro manual."
+    }
+  },
+  "barretear": {
+    "definition": "Asegurar un cofre o cajón con barras de madera o metal.",
+    "synonyms": [
+      "asegurar con barras"
+    ],
+    "example": {
+      "word": "barretear",
+      "text": "Quiso barretear el cofre."
+    },
+    "exampleSynonym": {
+      "word": "asegurar con barras",
+      "text": "Quiso asegurar con barras el cofre."
+    }
+  },
+  "barretina": {
+    "definition": "Gorro largo de lana que forma parte de la ropa tradicional catalana.",
+    "synonyms": [
+      "gorro catalán"
+    ],
+    "example": {
+      "word": "barretina",
+      "text": "Llevaba una barretina roja."
+    },
+    "exampleSynonym": {
+      "word": "gorro catalán",
+      "text": "Llevaba un gorro catalán rojo."
+    }
+  },
+  "barriada": {
+    "definition": "Barrio, a menudo situado en las afueras de una ciudad.",
+    "synonyms": [
+      "barrio periférico"
+    ],
+    "example": {
+      "word": "barriada",
+      "text": "Vivía en una barriada."
+    },
+    "exampleSynonym": {
+      "word": "barrio periférico",
+      "text": "Vivía en un barrio periférico."
+    }
+  },
+  "barrica": {
+    "definition": "Tonel de madera donde se prepara o guarda vino.",
+    "synonyms": [
+      "tonel"
+    ],
+    "example": {
+      "word": "barrica",
+      "text": "El vino está en la barrica."
+    },
+    "exampleSynonym": {
+      "word": "tonel",
+      "text": "El vino está en el tonel."
+    }
+  },
+  "barrito": {
+    "definition": "Sonido fuerte que hace el elefante.",
+    "synonyms": [
+      "voz del elefante"
+    ],
+    "example": {
+      "word": "barrito",
+      "text": "Se oyó un barrito lejano."
+    },
+    "exampleSynonym": {
+      "word": "voz del elefante",
+      "text": "Se oyó la voz del elefante a lo lejos."
+    }
+  },
+  "barroco": {
+    "definition": "Estilo artístico con formas complejas y mucha decoración. Fue muy importante en el siglo XVII.",
+    "synonyms": [
+      "estilo barroco"
+    ],
+    "example": {
+      "word": "barroco",
+      "text": "Estudió la música del barroco."
+    },
+    "exampleSynonym": {
+      "word": "estilo barroco",
+      "text": "Estudió la música del estilo barroco."
+    }
+  },
+  "barrote": {
+    "definition": "Barra gruesa de una reja o jaula. También es una pieza que refuerza una estructura de madera.",
+    "synonyms": [
+      "barra gruesa"
+    ],
+    "example": {
+      "word": "barrote",
+      "text": "La reja tiene un barrote roto."
+    },
+    "exampleSynonym": {
+      "word": "barra gruesa",
+      "text": "La reja tiene una barra gruesa rota."
+    }
+  },
+  "barrueco": {
+    "definition": "Perla de forma irregular. También se usa para nombrar una gran roca de granito.",
+    "synonyms": [
+      "perla irregular"
+    ],
+    "example": {
+      "word": "barrueco",
+      "text": "La joya lleva un barrueco."
+    },
+    "exampleSynonym": {
+      "word": "perla irregular",
+      "text": "La joya lleva una perla irregular."
+    }
+  },
+  "bastonazo": {
+    "definition": "Golpe dado con un bastón.",
+    "synonyms": [
+      "golpe de bastón"
+    ],
+    "example": {
+      "word": "bastonazo",
+      "text": "Se oyó un bastonazo en el suelo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de bastón",
+      "text": "Se oyó un golpe de bastón en el suelo."
+    }
+  },
+  "besalamano": {
+    "definition": "Nota formal sin firma que saluda a alguien. Suele llevar las letras b. l. m.",
+    "synonyms": [
+      "nota de saludo"
+    ],
+    "example": {
+      "word": "besalamano",
+      "text": "Recibió un besalamano del alcalde."
+    },
+    "exampleSynonym": {
+      "word": "nota de saludo",
+      "text": "Recibió una nota de saludo del alcalde."
+    }
+  },
+  "besana": {
+    "definition": "Surco o conjunto de surcos que deja el arado en la tierra.",
+    "synonyms": [
+      "surco de arado"
+    ],
+    "example": {
+      "word": "besana",
+      "text": "El dibujo muestra una besana."
+    },
+    "exampleSynonym": {
+      "word": "surco de arado",
+      "text": "El dibujo muestra un surco de arado."
+    }
+  },
+  "besante": {
+    "definition": "Moneda antigua de oro o plata usada en Bizancio y otros territorios.",
+    "synonyms": [
+      "moneda bizantina"
+    ],
+    "example": {
+      "word": "besante",
+      "text": "El museo guarda un besante."
+    },
+    "exampleSynonym": {
+      "word": "moneda bizantina",
+      "text": "El museo guarda una moneda bizantina."
+    }
+  },
+  "bestialidad": {
+    "definition": "Acción muy cruel o absurda. También nombra el sexo entre una persona y un animal.",
+    "synonyms": [
+      "brutalidad"
+    ],
+    "example": {
+      "word": "bestialidad",
+      "text": "Criticó aquella bestialidad."
+    },
+    "exampleSynonym": {
+      "word": "brutalidad",
+      "text": "Criticó aquella brutalidad."
+    }
+  },
+  "bestializarse": {
+    "definition": "Volverse muy cruel o perder el juicio.",
+    "synonyms": [
+      "embrutecerse"
+    ],
+    "example": {
+      "word": "bestializarse",
+      "text": "Temía bestializarse con el tiempo."
+    },
+    "exampleSynonym": {
+      "word": "embrutecerse",
+      "text": "Temía embrutecerse con el tiempo."
+    }
+  },
+  "besucar": {
+    "definition": "Dar muchos besos a alguien.",
+    "synonyms": [
+      "dar muchos besos"
+    ],
+    "example": {
+      "word": "besucar",
+      "text": "Le gustaba besucar al niño."
+    },
+    "exampleSynonym": {
+      "word": "dar muchos besos",
+      "text": "Le gustaba dar muchos besos al niño."
+    }
+  },
+  "besuquear": {
+    "definition": "Dar muchos besos seguidos, a veces de forma insistente.",
+    "synonyms": [
+      "besar repetidamente"
+    ],
+    "example": {
+      "word": "besuquear",
+      "text": "Se puso a besuquear al bebé."
+    },
+    "exampleSynonym": {
+      "word": "besar repetidamente",
+      "text": "Se puso a besar repetidamente al bebé."
+    }
+  },
+  "betunar": {
+    "definition": "Cubrir algo con betún, sobre todo los zapatos.",
+    "synonyms": [
+      "dar betún"
+    ],
+    "example": {
+      "word": "betunar",
+      "text": "Va a betunar los zapatos."
+    },
+    "exampleSynonym": {
+      "word": "dar betún",
+      "text": "Va a dar betún a los zapatos."
+    }
+  },
+  "bezar": {
+    "definition": "Forma antigua de besar.",
+    "synonyms": [
+      "besar"
+    ],
+    "example": {
+      "word": "bezar",
+      "text": "El texto antiguo usa bezar."
+    },
+    "exampleSynonym": {
+      "word": "besar",
+      "text": "El texto antiguo usa besar."
+    }
+  },
+  "bezo": {
+    "definition": "Labio grueso o que sobresale mucho.",
+    "synonyms": [
+      "labio prominente"
+    ],
+    "example": {
+      "word": "bezo",
+      "text": "El dibujo muestra un bezo."
+    },
+    "exampleSynonym": {
+      "word": "labio prominente",
+      "text": "El dibujo muestra un labio prominente."
+    }
+  },
+  "biaza": {
+    "definition": "Bolsa de cuero que se lleva sobre una caballería. También se dice bizaza.",
+    "synonyms": [
+      "alforja de cuero"
+    ],
+    "example": {
+      "word": "biaza",
+      "text": "Llevó una biaza en el caballo."
+    },
+    "exampleSynonym": {
+      "word": "alforja de cuero",
+      "text": "Llevó una alforja de cuero en el caballo."
+    }
+  },
+  "bibaro": {
+    "definition": "Nombre antiguo del castor.",
+    "synonyms": [
+      "castor"
+    ],
+    "example": {
+      "word": "bíbaro",
+      "text": "El texto menciona un bíbaro."
+    },
+    "exampleSynonym": {
+      "word": "castor",
+      "text": "El texto menciona un castor."
+    }
+  },
+  "bibelot": {
+    "definition": "Objeto pequeño que se usa como adorno.",
+    "synonyms": [
+      "adorno pequeño"
+    ],
+    "example": {
+      "word": "bibelot",
+      "text": "Puso un bibelot en la mesa."
+    },
+    "exampleSynonym": {
+      "word": "adorno pequeño",
+      "text": "Puso un adorno pequeño en la mesa."
+    }
+  },
+  "bibliofilia": {
+    "definition": "Afición a los libros, sobre todo a coleccionarlos y cuidarlos.",
+    "synonyms": [
+      "amor por los libros"
+    ],
+    "example": {
+      "word": "bibliofilia",
+      "text": "Compartían la bibliofilia."
+    },
+    "exampleSynonym": {
+      "word": "amor por los libros",
+      "text": "Compartían el amor por los libros."
+    }
+  },
+  "bibliografia": {
+    "definition": "Lista de libros y otras fuentes sobre un tema. También recoge fuentes usadas para escribir una obra.",
+    "synonyms": [
+      "lista de referencias"
+    ],
+    "example": {
+      "word": "bibliografía",
+      "text": "Consultó la bibliografía del libro."
+    },
+    "exampleSynonym": {
+      "word": "lista de referencias",
+      "text": "Consultó la lista de referencias del libro."
+    }
+  },
+  "bibliografico": {
+    "definition": "Relacionado con los libros y fuentes de una bibliografía.",
+    "synonyms": [
+      "de la bibliografía"
+    ],
+    "example": {
+      "word": "bibliográfico",
+      "text": "Revisó el listado bibliográfico."
+    },
+    "exampleSynonym": {
+      "word": "de la bibliografía",
+      "text": "Revisó el listado de la bibliografía."
+    }
+  },
+  "bibliomania": {
+    "definition": "Afición excesiva a coleccionar libros.",
+    "synonyms": [
+      "afán por los libros"
+    ],
+    "example": {
+      "word": "bibliomanía",
+      "text": "El relato describe su bibliomanía."
+    },
+    "exampleSynonym": {
+      "word": "afán por los libros",
+      "text": "El relato describe su afán por los libros."
+    }
+  },
+  "bibliotecologia": {
+    "definition": "Estudio de cómo se organizan y gestionan las bibliotecas.",
+    "synonyms": [
+      "ciencia de las bibliotecas"
+    ],
+    "example": {
+      "word": "bibliotecología",
+      "text": "Estudia bibliotecología."
+    },
+    "exampleSynonym": {
+      "word": "ciencia de las bibliotecas",
+      "text": "Estudia la ciencia de las bibliotecas."
+    }
+  },
+  "bical": {
+    "definition": "Salmón macho.",
+    "synonyms": [
+      "macho de salmón"
+    ],
+    "example": {
+      "word": "bical",
+      "text": "El pescador vio un bical."
+    },
+    "exampleSynonym": {
+      "word": "macho de salmón",
+      "text": "El pescador vio un macho de salmón."
+    }
+  },
+  "bicerra": {
+    "definition": "Animal de montaña parecido a una cabra. También se llama rebeco.",
+    "synonyms": [
+      "rebeco"
+    ],
+    "example": {
+      "word": "bicerra",
+      "text": "El relato menciona una bicerra."
+    },
+    "exampleSynonym": {
+      "word": "rebeco",
+      "text": "El relato menciona un rebeco."
+    }
+  },
+  "bicornio": {
+    "definition": "Sombrero con dos picos hacia arriba. Se usaba en algunos uniformes antiguos.",
+    "synonyms": [
+      "sombrero de dos picos"
+    ],
+    "example": {
+      "word": "bicornio",
+      "text": "Llevaba un bicornio negro."
+    },
+    "exampleSynonym": {
+      "word": "sombrero de dos picos",
+      "text": "Llevaba un sombrero de dos picos negro."
+    }
+  },
+  "bicuento": {
+    "definition": "Un millón de millones. Es una palabra antigua para billón.",
+    "synonyms": [
+      "billón"
+    ],
+    "example": {
+      "word": "bicuento",
+      "text": "El texto antiguo dice un bicuento."
+    },
+    "exampleSynonym": {
+      "word": "billón",
+      "text": "El texto antiguo dice un billón."
+    }
+  },
+  "bifaz": {
+    "definition": "Piedra prehistórica tallada por las dos caras. Se usaba como herramienta.",
+    "synonyms": [
+      "herramienta de piedra"
+    ],
+    "example": {
+      "word": "bifaz",
+      "text": "El museo muestra un bifaz."
+    },
+    "exampleSynonym": {
+      "word": "herramienta de piedra",
+      "text": "El museo muestra una herramienta de piedra."
+    }
+  },
+  "biga": {
+    "definition": "Carro antiguo de dos ruedas tirado por dos caballos.",
+    "synonyms": [
+      "carro de dos caballos"
+    ],
+    "example": {
+      "word": "biga",
+      "text": "El dibujo muestra una biga."
+    },
+    "exampleSynonym": {
+      "word": "carro de dos caballos",
+      "text": "El dibujo muestra un carro de dos caballos."
+    }
+  },
+  "bigornia": {
+    "definition": "Yunque de herrero con dos puntas en lados opuestos.",
+    "synonyms": [
+      "yunque de dos puntas"
+    ],
+    "example": {
+      "word": "bigornia",
+      "text": "El herrero usó la bigornia."
+    },
+    "exampleSynonym": {
+      "word": "yunque de dos puntas",
+      "text": "El herrero usó el yunque de dos puntas."
+    }
+  },
+  "bigotera": {
+    "definition": "Tira que se pone sobre el bigote para protegerlo y darle forma.",
+    "synonyms": [
+      "protector de bigote"
+    ],
+    "example": {
+      "word": "bigotera",
+      "text": "Guardó la bigotera."
+    },
+    "exampleSynonym": {
+      "word": "protector de bigote",
+      "text": "Guardó el protector de bigote."
+    }
+  },
+  "billamarquin": {
+    "definition": "Herramienta de carpintería con manivela para hacer agujeros. También se llama berbiquí.",
+    "synonyms": [
+      "berbiquí"
+    ],
+    "example": {
+      "word": "billamarquín",
+      "text": "El carpintero usó el billamarquín."
+    },
+    "exampleSynonym": {
+      "word": "berbiquí",
+      "text": "El carpintero usó el berbiquí."
+    }
+  },
+  "bipartito": {
+    "definition": "Dividido en dos partes.",
+    "synonyms": [
+      "dividido en dos"
+    ],
+    "example": {
+      "word": "bipartito",
+      "text": "El acuerdo es bipartito."
+    },
+    "exampleSynonym": {
+      "word": "dividido en dos",
+      "text": "El acuerdo está dividido en dos partes."
+    }
+  },
+  "biquini": {
+    "definition": "Traje de baño de dos piezas, una superior y otra inferior.",
+    "synonyms": [
+      "bañador de dos piezas"
+    ],
+    "example": {
+      "word": "biquini",
+      "text": "Compró un biquini azul."
+    },
+    "exampleSynonym": {
+      "word": "bañador de dos piezas",
+      "text": "Compró un bañador de dos piezas azul."
+    }
+  },
+  "birlador": {
+    "definition": "Persona que roba algo sin que se note.",
+    "synonyms": [
+      "ladrón"
+    ],
+    "example": {
+      "word": "birlador",
+      "text": "El relato habla de un birlador."
+    },
+    "exampleSynonym": {
+      "word": "ladrón",
+      "text": "El relato habla de un ladrón."
+    }
+  },
+  "birlar": {
+    "definition": "Quitar algo a alguien sin que se dé cuenta.",
+    "synonyms": [
+      "robar"
+    ],
+    "example": {
+      "word": "birlar",
+      "text": "Quiso birlarle la cartera."
+    },
+    "exampleSynonym": {
+      "word": "robar",
+      "text": "Quiso robarle la cartera."
+    }
+  },
+  "birli": {
+    "definition": "Espacio en blanco al pie de una página corta. Se usa en imprenta.",
+    "synonyms": [
+      "espacio en blanco"
+    ],
+    "example": {
+      "word": "birli",
+      "text": "El texto menciona un birli."
+    },
+    "exampleSynonym": {
+      "word": "espacio en blanco",
+      "text": "El texto menciona un espacio en blanco."
+    }
+  },
+  "birlocho": {
+    "definition": "Carruaje ligero de cuatro ruedas. Tenía cuatro asientos y no tenía techo ni puertas.",
+    "synonyms": [
+      "carruaje abierto"
+    ],
+    "example": {
+      "word": "birlocho",
+      "text": "Llegaron en un birlocho."
+    },
+    "exampleSynonym": {
+      "word": "carruaje abierto",
+      "text": "Llegaron en un carruaje abierto."
+    }
+  },
+  "birrete": {
+    "definition": "Gorro cuadrado con una borla. Se usa en algunas ceremonias académicas.",
+    "synonyms": [
+      "gorro de graduación"
+    ],
+    "example": {
+      "word": "birrete",
+      "text": "Se puso el birrete en la ceremonia."
+    },
+    "exampleSynonym": {
+      "word": "gorro de graduación",
+      "text": "Se puso el gorro de graduación en la ceremonia."
+    }
+  },
+  "birria": {
+    "definition": "Cosa de muy poca calidad. También se dice de una persona a la que se desprecia.",
+    "synonyms": [
+      "chapuza"
+    ],
+    "example": {
+      "word": "birria",
+      "text": "La película es una birria."
+    },
+    "exampleSynonym": {
+      "word": "chapuza",
+      "text": "La película es una chapuza."
+    }
+  },
+  "biruje": {
+    "definition": "Frío o viento frío. Se usa al hablar de manera informal en España.",
+    "synonyms": [
+      "frío"
+    ],
+    "example": {
+      "word": "biruje",
+      "text": "Hace un biruje terrible."
+    },
+    "exampleSynonym": {
+      "word": "frío",
+      "text": "Hace un frío terrible."
+    }
+  },
+  "bisagra": {
+    "definition": "Pieza que une dos partes. Permite que una gire sobre la otra.",
+    "synonyms": [
+      "gozne"
+    ],
+    "example": {
+      "word": "bisagra",
+      "text": "Cambió la bisagra de la puerta."
+    },
+    "exampleSynonym": {
+      "word": "gozne",
+      "text": "Cambió el gozne de la puerta."
+    }
+  },
+  "bisar": {
+    "definition": "Repetir una actuación porque lo pide el público.",
+    "synonyms": [
+      "repetir"
+    ],
+    "example": {
+      "word": "bisar",
+      "text": "La cantante tuvo que bisar su canción."
+    },
+    "exampleSynonym": {
+      "word": "repetir",
+      "text": "La cantante tuvo que repetir su canción."
+    }
+  },
+  "bisbis": {
+    "definition": "Sonido bajo y poco claro de alguien que habla entre dientes.",
+    "synonyms": [
+      "murmullo"
+    ],
+    "example": {
+      "word": "bisbis",
+      "text": "Se oyó un bisbis en la sala."
+    },
+    "exampleSynonym": {
+      "word": "murmullo",
+      "text": "Se oyó un murmullo en la sala."
+    }
+  },
+  "bisbisar": {
+    "definition": "Hablar muy bajo y casi entre dientes.",
+    "synonyms": [
+      "murmurar"
+    ],
+    "example": {
+      "word": "bisbisar",
+      "text": "Empezó a bisbisar unas palabras."
+    },
+    "exampleSynonym": {
+      "word": "murmurar",
+      "text": "Empezó a murmurar unas palabras."
+    }
+  },
+  "bisbisear": {
+    "definition": "Hablar tan bajo que apenas se entienden las palabras.",
+    "synonyms": [
+      "musitar"
+    ],
+    "example": {
+      "word": "bisbisear",
+      "text": "La niña empezó a bisbisear."
+    },
+    "exampleSynonym": {
+      "word": "musitar",
+      "text": "La niña empezó a musitar."
+    }
+  },
+  "bisbiseo": {
+    "definition": "Sonido de quien habla muy bajo y entre dientes.",
+    "synonyms": [
+      "murmullo"
+    ],
+    "example": {
+      "word": "bisbiseo",
+      "text": "Se oyó un bisbiseo al fondo."
+    },
+    "exampleSynonym": {
+      "word": "murmullo",
+      "text": "Se oyó un murmullo al fondo."
+    }
+  },
+  "bisecar": {
+    "definition": "Dividir algo en dos partes iguales.",
+    "synonyms": [
+      "partir por la mitad"
+    ],
+    "example": {
+      "word": "bisecar",
+      "text": "Van a bisecar el segmento."
+    },
+    "exampleSynonym": {
+      "word": "partir por la mitad",
+      "text": "Van a partir por la mitad el segmento."
+    }
+  },
+  "bisector": {
+    "definition": "Línea o plano que divide un ángulo en dos partes iguales.",
+    "synonyms": [
+      "línea que divide en dos"
+    ],
+    "example": {
+      "word": "bisector",
+      "text": "Dibujó el bisector del ángulo."
+    },
+    "exampleSynonym": {
+      "word": "línea que divide en dos",
+      "text": "Dibujó la línea que divide en dos el ángulo."
+    }
+  },
+  "biselador": {
+    "definition": "Herramienta que corta el borde de una pieza en diagonal. También es quien lo hace.",
+    "synonyms": [
+      "herramienta para biselar"
+    ],
+    "example": {
+      "word": "biselador",
+      "text": "Usó un biselador."
+    },
+    "exampleSynonym": {
+      "word": "herramienta para biselar",
+      "text": "Usó una herramienta para biselar."
+    }
+  },
+  "biselar": {
+    "definition": "Cortar en diagonal el borde de una pieza.",
+    "synonyms": [
+      "cortar en diagonal"
+    ],
+    "example": {
+      "word": "biselar",
+      "text": "Van a biselar el borde."
+    },
+    "exampleSynonym": {
+      "word": "cortar en diagonal",
+      "text": "Van a cortar en diagonal el borde."
+    }
+  },
+  "bisemanal": {
+    "definition": "Que ocurre dos veces por semana. También se usa para algo que ocurre cada dos semanas.",
+    "synonyms": [
+      "dos veces por semana"
+    ],
+    "example": {
+      "word": "bisemanal",
+      "text": "La reunión es bisemanal."
+    },
+    "exampleSynonym": {
+      "word": "dos veces por semana",
+      "text": "La reunión es dos veces por semana."
+    }
+  },
+  "bisexualidad": {
+    "definition": "Atracción afectiva o sexual hacia personas de más de un género.",
+    "synonyms": [
+      "atracción por más de un género"
+    ],
+    "example": {
+      "word": "bisexualidad",
+      "text": "El texto explica la bisexualidad."
+    },
+    "exampleSynonym": {
+      "word": "atracción por más de un género",
+      "text": "El texto explica la atracción por más de un género."
+    }
+  },
+  "bisiesto": {
+    "definition": "Se dice del año que tiene 366 días. Febrero tiene 29 días.",
+    "synonyms": [
+      "de 366 días"
+    ],
+    "example": {
+      "word": "bisiesto",
+      "text": "Fue un año bisiesto."
+    },
+    "exampleSynonym": {
+      "word": "de 366 días",
+      "text": "Fue un año de 366 días."
+    }
+  },
+  "bismuto": {
+    "definition": "Metal de color blanco plateado con un tono rosado. Su símbolo químico es Bi.",
+    "synonyms": [
+      "metal Bi"
+    ],
+    "example": {
+      "word": "bismuto",
+      "text": "La muestra contiene bismuto."
+    },
+    "exampleSynonym": {
+      "word": "metal Bi",
+      "text": "La muestra contiene el metal Bi."
+    }
+  },
+  "bisnieto": {
+    "definition": "Hijo o hija de un nieto o una nieta.",
+    "synonyms": [
+      "descendiente de tercera generación"
+    ],
+    "example": {
+      "word": "bisnieto",
+      "text": "Llegó con su bisnieto."
+    },
+    "exampleSynonym": {
+      "word": "descendiente de tercera generación",
+      "text": "Llegó con su descendiente de tercera generación."
+    }
+  },
+  "biso": {
+    "definition": "Hilos resistentes con los que algunos moluscos se sujetan a las rocas.",
+    "synonyms": [
+      "hilos de sujeción"
+    ],
+    "example": {
+      "word": "biso",
+      "text": "El dibujo muestra el biso del mejillón."
+    },
+    "exampleSynonym": {
+      "word": "hilos de sujeción",
+      "text": "El dibujo muestra los hilos de sujeción del mejillón."
+    }
+  },
+  "bisone": {
+    "definition": "Peluca que cubre solo la parte delantera de la cabeza.",
+    "synonyms": [
+      "postizo frontal"
+    ],
+    "example": {
+      "word": "bisoñé",
+      "text": "Llevaba un bisoñé."
+    },
+    "exampleSynonym": {
+      "word": "postizo frontal",
+      "text": "Llevaba un postizo frontal."
+    }
+  },
+  "bisono": {
+    "definition": "Que tiene poca experiencia en un oficio o actividad.",
+    "synonyms": [
+      "principiante"
+    ],
+    "example": {
+      "word": "bisoño",
+      "text": "Era un trabajador bisoño."
+    },
+    "exampleSynonym": {
+      "word": "principiante",
+      "text": "Era un trabajador principiante."
+    }
+  },
+  "bisunto": {
+    "definition": "Muy sucio y grasiento.",
+    "synonyms": [
+      "grasiento"
+    ],
+    "example": {
+      "word": "bisunto",
+      "text": "Llevaba un abrigo bisunto."
+    },
+    "exampleSynonym": {
+      "word": "grasiento",
+      "text": "Llevaba un abrigo grasiento."
+    }
+  },
+  "bisuteria": {
+    "definition": "Adornos parecidos a las joyas hechos con materiales baratos.",
+    "synonyms": [
+      "joyería de fantasía"
+    ],
+    "example": {
+      "word": "bisutería",
+      "text": "Vendía piezas de bisutería."
+    },
+    "exampleSynonym": {
+      "word": "joyería de fantasía",
+      "text": "Vendía piezas de joyería de fantasía."
+    }
+  },
+  "biter": {
+    "definition": "Bebida alcohólica amarga con hierbas u otros aromas.",
+    "synonyms": [
+      "bebida amarga"
+    ],
+    "example": {
+      "word": "bíter",
+      "text": "Pidió un bíter."
+    },
+    "exampleSynonym": {
+      "word": "bebida amarga",
+      "text": "Pidió una bebida amarga."
+    }
+  }
+}

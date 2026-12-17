@@ -255363,9 +255363,7 @@
   },
   {
     "entry": "baratura",
-    "remove": [
-      "baratía"
-    ],
+    "remove": [],
     "set": {}
   },
   {
