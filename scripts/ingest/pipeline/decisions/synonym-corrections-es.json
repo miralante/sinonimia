@@ -571,9 +571,7 @@
   },
   {
     "entry": "acusica",
-    "remove": [
-      "acuseta"
-    ]
+    "remove": []
   },
   {
     "entry": "adamarse",
@@ -7068,9 +7066,7 @@
   },
   {
     "entry": "chupoptero",
-    "remove": [
-      "ñoqui (Argentina, coloquial)"
-    ],
+    "remove": [],
     "set": {
       "definition": "Persona que se aprovecha de otras. También se usa como insulto para quien cobra un sueldo sin trabajar.",
       "synonyms": [
@@ -10412,9 +10408,7 @@
   },
   {
     "entry": "despeno",
-    "remove": [
-      "ruina"
-    ],
+    "remove": [],
     "set": {
       "definition": "Acción de caer por un precipicio o hacer caer a alguien.",
       "synonyms": [
