@@ -1,0 +1,1402 @@
+{
+  "clausula-abusiva": {
+    "definition": "Condición de un contrato que perjudica injustamente a una parte.",
+    "synonyms": [
+      "condición injusta del contrato"
+    ],
+    "example": {
+      "word": "cláusula abusiva",
+      "text": "Revisó la cláusula abusiva."
+    },
+    "exampleSynonym": {
+      "word": "condición injusta del contrato",
+      "text": "Revisó la condición injusta del contrato."
+    }
+  },
+  "copia-certificada": {
+    "definition": "Copia que una persona autorizada confirma que coincide con el original.",
+    "synonyms": [
+      "copia auténtica"
+    ],
+    "example": {
+      "word": "copia certificada",
+      "text": "Pidió una copia certificada."
+    },
+    "exampleSynonym": {
+      "word": "copia auténtica",
+      "text": "Pidió una copia auténtica."
+    }
+  },
+  "hipoteca-inversa": {
+    "definition": "Préstamo sobre una vivienda que permite recibir dinero y seguir viviendo allí.",
+    "synonyms": [
+      "préstamo sobre la vivienda"
+    ],
+    "example": {
+      "word": "hipoteca inversa",
+      "text": "Consultó sobre la hipoteca inversa."
+    },
+    "exampleSynonym": {
+      "word": "préstamo sobre la vivienda",
+      "text": "Consultó sobre el préstamo sobre la vivienda."
+    }
+  },
+  "naturalizacion": {
+    "definition": "Proceso por el que una persona extranjera obtiene la nacionalidad.",
+    "synonyms": [
+      "adquisición de la nacionalidad"
+    ],
+    "example": {
+      "word": "naturalización",
+      "text": "Solicitó la naturalización."
+    },
+    "exampleSynonym": {
+      "word": "adquisición de la nacionalidad",
+      "text": "Solicitó la adquisición de la nacionalidad."
+    }
+  },
+  "secreto-profesional": {
+    "definition": "Deber de guardar información privada conocida en el trabajo.",
+    "synonyms": [
+      "reserva profesional"
+    ],
+    "example": {
+      "word": "secreto profesional",
+      "text": "Respetó el secreto profesional."
+    },
+    "exampleSynonym": {
+      "word": "reserva profesional",
+      "text": "Respetó la reserva profesional."
+    }
+  },
+  "testigo-de-cargo": {
+    "definition": "Persona cuyo testimonio puede apoyar la acusación en un juicio penal.",
+    "synonyms": [
+      "testigo de la acusación"
+    ],
+    "example": {
+      "word": "testigo de cargo",
+      "text": "Llamaron al testigo de cargo."
+    },
+    "exampleSynonym": {
+      "word": "testigo de la acusación",
+      "text": "Llamaron al testigo de la acusación."
+    }
+  },
+  "precedente-judicial": {
+    "definition": "Decisión judicial anterior que orienta la resolución de casos parecidos.",
+    "synonyms": [
+      "decisión judicial anterior"
+    ],
+    "example": {
+      "word": "precedente judicial",
+      "text": "Citó un precedente judicial."
+    },
+    "exampleSynonym": {
+      "word": "decisión judicial anterior",
+      "text": "Citó una decisión judicial anterior."
+    }
+  },
+  "falsa-denuncia": {
+    "definition": "Denuncia que comunica hechos delictivos inventados a sabiendas.",
+    "synonyms": [
+      "denuncia falsa"
+    ],
+    "example": {
+      "word": "falsa denuncia",
+      "text": "Investigaron la falsa denuncia."
+    },
+    "exampleSynonym": {
+      "word": "denuncia falsa",
+      "text": "Investigaron la denuncia falsa."
+    }
+  },
+  "seguimiento-medico": {
+    "definition": "Revisiones para observar cómo evoluciona la salud de una persona.",
+    "synonyms": [
+      "control médico"
+    ],
+    "example": {
+      "word": "seguimiento médico",
+      "text": "Pidió seguimiento médico."
+    },
+    "exampleSynonym": {
+      "word": "control médico",
+      "text": "Pidió control médico."
+    }
+  },
+  "contrato-de-compraventa": {
+    "definition": "Acuerdo para entregar un bien a cambio de un precio.",
+    "synonyms": [
+      "contrato de venta"
+    ],
+    "example": {
+      "word": "contrato de compraventa",
+      "text": "Firmaron el contrato de compraventa."
+    },
+    "exampleSynonym": {
+      "word": "contrato de venta",
+      "text": "Firmaron el contrato de venta."
+    }
+  },
+  "clausula-de-rescision": {
+    "definition": "Condición que indica cuándo o cómo puede terminarse un contrato.",
+    "synonyms": [
+      "cláusula de terminación"
+    ],
+    "example": {
+      "word": "cláusula de rescisión",
+      "text": "Leyó la cláusula de rescisión."
+    },
+    "exampleSynonym": {
+      "word": "cláusula de terminación",
+      "text": "Leyó la cláusula de terminación."
+    }
+  },
+  "comodato": {
+    "definition": "Contrato para prestar algo gratis con la obligación de devolverlo.",
+    "synonyms": [
+      "préstamo de uso gratuito"
+    ],
+    "example": {
+      "word": "comodato",
+      "text": "Firmaron un comodato."
+    },
+    "exampleSynonym": {
+      "word": "préstamo de uso gratuito",
+      "text": "Firmaron un préstamo de uso gratuito."
+    }
+  },
+  "impuesto-sobre-bienes-inmuebles": {
+    "definition": "Impuesto municipal por tener una vivienda u otro inmueble.",
+    "synonyms": [
+      "impuesto municipal sobre inmuebles"
+    ],
+    "example": {
+      "word": "impuesto sobre bienes inmuebles",
+      "text": "Pagó el impuesto sobre bienes inmuebles."
+    },
+    "exampleSynonym": {
+      "word": "impuesto municipal sobre inmuebles",
+      "text": "Pagó el impuesto municipal sobre inmuebles."
+    }
+  },
+  "impuesto-sobre-sucesiones-y-donaciones": {
+    "definition": "Impuesto por recibir una herencia o donación.",
+    "synonyms": [
+      "tributo sobre herencias y donaciones"
+    ],
+    "example": {
+      "word": "impuesto sobre sucesiones y donaciones",
+      "text": "Consultó el impuesto sobre sucesiones y donaciones."
+    },
+    "exampleSynonym": {
+      "word": "tributo sobre herencias y donaciones",
+      "text": "Consultó el tributo sobre herencias y donaciones."
+    }
+  },
+  "corredor-de-seguros": {
+    "definition": "Profesional que asesora y ayuda a contratar seguros.",
+    "synonyms": [
+      "mediador de seguros"
+    ],
+    "example": {
+      "word": "corredor de seguros",
+      "text": "Consultó al corredor de seguros."
+    },
+    "exampleSynonym": {
+      "word": "mediador de seguros",
+      "text": "Consultó al mediador de seguros."
+    }
+  },
+  "deducible": {
+    "definition": "Parte del coste de un siniestro que paga el asegurado.",
+    "synonyms": [
+      "importe a cargo del asegurado"
+    ],
+    "example": {
+      "word": "deducible",
+      "text": "Consultó el deducible."
+    },
+    "exampleSynonym": {
+      "word": "importe a cargo del asegurado",
+      "text": "Consultó el importe a cargo del asegurado."
+    }
+  },
+  "copago": {
+    "definition": "Parte del coste sanitario que paga la persona. El seguro puede cubrir el resto.",
+    "synonyms": [
+      "pago compartido"
+    ],
+    "example": {
+      "word": "copago",
+      "text": "Pagó el copago."
+    },
+    "exampleSynonym": {
+      "word": "pago compartido",
+      "text": "Realizó el pago compartido."
+    }
+  },
+  "clausula-suelo": {
+    "definition": "Condición que fija un interés mínimo en una hipoteca variable.",
+    "synonyms": [
+      "cláusula de interés mínimo"
+    ],
+    "example": {
+      "word": "cláusula suelo",
+      "text": "Revisó la cláusula suelo."
+    },
+    "exampleSynonym": {
+      "word": "cláusula de interés mínimo",
+      "text": "Revisó la cláusula de interés mínimo."
+    }
+  },
+  "vencimiento-anticipado": {
+    "definition": "Fin del plazo de una deuda antes de la fecha acordada.",
+    "synonyms": [
+      "exigibilidad anticipada de la deuda"
+    ],
+    "example": {
+      "word": "vencimiento anticipado",
+      "text": "Notificaron el vencimiento anticipado."
+    },
+    "exampleSynonym": {
+      "word": "exigibilidad anticipada de la deuda",
+      "text": "Notificaron la exigibilidad anticipada de la deuda."
+    }
+  },
+  "prorrata": {
+    "definition": "Reparto de una cantidad según la proporción que corresponde a cada parte.",
+    "synonyms": [
+      "distribución proporcional"
+    ],
+    "example": {
+      "word": "prorrata",
+      "text": "Calcularon la prorrata del gasto."
+    },
+    "exampleSynonym": {
+      "word": "distribución proporcional",
+      "text": "Calcularon la distribución proporcional del gasto."
+    }
+  },
+  "catfishing": {
+    "definition": "Engaño por internet mediante una identidad falsa.",
+    "synonyms": [
+      "engaño con un perfil falso"
+    ],
+    "example": {
+      "word": "catfishing",
+      "text": "Detectó el catfishing."
+    },
+    "exampleSynonym": {
+      "word": "engaño con un perfil falso",
+      "text": "Detectó el engaño con un perfil falso."
+    }
+  },
+  "ghosting": {
+    "definition": "Corte repentino de la comunicación sin dar explicaciones.",
+    "synonyms": [
+      "desaparición sin explicación"
+    ],
+    "example": {
+      "word": "ghosting",
+      "text": "Habló del ghosting en su relación."
+    },
+    "exampleSynonym": {
+      "word": "desaparición sin explicación",
+      "text": "Habló de la desaparición sin explicación en su relación."
+    }
+  },
+  "riesgo-biologico": {
+    "definition": "Posibilidad de sufrir daño por exposición a agentes biológicos.",
+    "synonyms": [
+      "riesgo por exposición biológica"
+    ],
+    "example": {
+      "word": "riesgo biológico",
+      "text": "Evaluaron el riesgo biológico."
+    },
+    "exampleSynonym": {
+      "word": "riesgo por exposición biológica",
+      "text": "Evaluaron el riesgo por exposición biológica."
+    }
+  },
+  "ficha-de-datos-de-seguridad": {
+    "definition": "Documento que explica los peligros de una sustancia y su manejo seguro.",
+    "synonyms": [
+      "hoja de datos de seguridad"
+    ],
+    "example": {
+      "word": "ficha de datos de seguridad",
+      "text": "Consultó la ficha de datos de seguridad."
+    },
+    "exampleSynonym": {
+      "word": "hoja de datos de seguridad",
+      "text": "Consultó la hoja de datos de seguridad."
+    }
+  },
+  "pasarela-de-pago": {
+    "definition": "Servicio que transmite los datos del pago de una compra.",
+    "synonyms": [
+      "plataforma de pago"
+    ],
+    "example": {
+      "word": "pasarela de pago",
+      "text": "Usó la pasarela de pago."
+    },
+    "exampleSynonym": {
+      "word": "plataforma de pago",
+      "text": "Usó la plataforma de pago."
+    }
+  },
+  "muro-de-pago": {
+    "definition": "Límite que exige pagar o suscribirse para acceder a contenido digital.",
+    "synonyms": [
+      "acceso de pago"
+    ],
+    "example": {
+      "word": "muro de pago",
+      "text": "El artículo tiene un muro de pago."
+    },
+    "exampleSynonym": {
+      "word": "acceso de pago",
+      "text": "El artículo tiene acceso de pago."
+    }
+  },
+  "codigo-de-seguridad-de-tarjetas-de-credito": {
+    "definition": "Número de tres o cuatro cifras usado para verificar una tarjeta.",
+    "synonyms": [
+      "código de verificación de la tarjeta"
+    ],
+    "example": {
+      "word": "código de seguridad de tarjetas de crédito",
+      "text": "Consultó el código de seguridad de tarjetas de crédito."
+    },
+    "exampleSynonym": {
+      "word": "código de verificación de la tarjeta",
+      "text": "Consultó el código de verificación de la tarjeta."
+    }
+  },
+  "apostilla-de-la-haya": {
+    "definition": "Certificado de autenticidad de un documento público. Permite usarlo en países del convenio.",
+    "synonyms": [
+      "apostilla"
+    ],
+    "example": {
+      "word": "apostilla de La Haya",
+      "text": "Solicitó la apostilla de La Haya."
+    },
+    "exampleSynonym": {
+      "word": "apostilla",
+      "text": "Solicitó la apostilla."
+    }
+  },
+  "coartada": {
+    "definition": "Explicación de que alguien estaba en otro lugar cuando ocurrió un delito.",
+    "synonyms": [
+      "defensa basada en estar en otro lugar"
+    ],
+    "example": {
+      "word": "coartada",
+      "text": "Presentó una coartada."
+    },
+    "exampleSynonym": {
+      "word": "defensa basada en estar en otro lugar",
+      "text": "Presentó una defensa basada en estar en otro lugar."
+    }
+  },
+  "desfalco": {
+    "definition": "Uso indebido de dinero o bienes confiados a alguien.",
+    "synonyms": [
+      "apropiación indebida de fondos"
+    ],
+    "example": {
+      "word": "desfalco",
+      "text": "Investigaron el desfalco."
+    },
+    "exampleSynonym": {
+      "word": "apropiación indebida de fondos",
+      "text": "Investigaron la apropiación indebida de fondos."
+    }
+  },
+  "carta-poder": {
+    "definition": "Documento que autoriza a otra persona a actuar en tu nombre.",
+    "synonyms": [
+      "carta de autorización"
+    ],
+    "example": {
+      "word": "carta poder",
+      "text": "Firmó una carta poder."
+    },
+    "exampleSynonym": {
+      "word": "carta de autorización",
+      "text": "Firmó una carta de autorización."
+    }
+  },
+  "contrato-leonino": {
+    "definition": "Contrato con condiciones muy desiguales que favorecen a una parte.",
+    "synonyms": [
+      "contrato injusto"
+    ],
+    "example": {
+      "word": "contrato leonino",
+      "text": "Revisó el contrato leonino."
+    },
+    "exampleSynonym": {
+      "word": "contrato injusto",
+      "text": "Revisó el contrato injusto."
+    }
+  },
+  "fuero": {
+    "definition": "Autoridad legal para juzgar ciertos casos. También puede indicar reglas propias de un grupo.",
+    "synonyms": [
+      "jurisdicción"
+    ],
+    "example": {
+      "word": "fuero",
+      "text": "Estudió el fuero del tribunal."
+    },
+    "exampleSynonym": {
+      "word": "jurisdicción",
+      "text": "Estudió la jurisdicción del tribunal."
+    }
+  },
+  "vacio-legal": {
+    "definition": "Situación que una norma no regula de forma específica.",
+    "synonyms": [
+      "laguna jurídica"
+    ],
+    "example": {
+      "word": "vacío legal",
+      "text": "Detectaron un vacío legal."
+    },
+    "exampleSynonym": {
+      "word": "laguna jurídica",
+      "text": "Detectaron una laguna jurídica."
+    }
+  },
+  "desacato": {
+    "definition": "Desobediencia o falta grave de respeto a una autoridad.",
+    "synonyms": [
+      "desobediencia a la autoridad"
+    ],
+    "example": {
+      "word": "desacato",
+      "text": "Denunció el desacato."
+    },
+    "exampleSynonym": {
+      "word": "desobediencia a la autoridad",
+      "text": "Denunció la desobediencia a la autoridad."
+    }
+  },
+  "trabar": {
+    "definition": "Dificultar el movimiento o avance. También puede significar unir cosas o embargar bienes.",
+    "synonyms": [
+      "obstaculizar"
+    ],
+    "example": {
+      "word": "trabar",
+      "text": "Los obstáculos pueden trabar el avance."
+    },
+    "exampleSynonym": {
+      "word": "obstaculizar",
+      "text": "Los obstáculos pueden obstaculizar el avance."
+    }
+  },
+  "leyenda": {
+    "definition": "Relato tradicional que mezcla hechos posibles y elementos fantásticos.",
+    "synonyms": [
+      "relato tradicional"
+    ],
+    "example": {
+      "word": "leyenda",
+      "text": "Leyó una leyenda."
+    },
+    "exampleSynonym": {
+      "word": "relato tradicional",
+      "text": "Leyó un relato tradicional."
+    }
+  },
+  "leyenda-mapa": {
+    "definition": "Texto o cuadro que explica los símbolos de un mapa.",
+    "synonyms": [
+      "clave del mapa"
+    ],
+    "example": {
+      "word": "leyenda del mapa",
+      "text": "Consultó la leyenda del mapa."
+    },
+    "exampleSynonym": {
+      "word": "clave del mapa",
+      "text": "Consultó la clave del mapa."
+    }
+  },
+  "paraiso-fiscal": {
+    "definition": "Territorio con impuestos muy bajos y escasa información fiscal compartida.",
+    "synonyms": [
+      "territorio de baja tributación"
+    ],
+    "example": {
+      "word": "paraíso fiscal",
+      "text": "La empresa opera en un paraíso fiscal."
+    },
+    "exampleSynonym": {
+      "word": "territorio de baja tributación",
+      "text": "La empresa opera en un territorio de baja tributación."
+    }
+  },
+  "descubierto-bancario-2": {
+    "definition": "Saldo negativo de una cuenta bancaria.",
+    "synonyms": [
+      "saldo deudor en cuenta"
+    ],
+    "example": {
+      "word": "descubierto bancario",
+      "text": "El banco notificó el descubierto bancario."
+    },
+    "exampleSynonym": {
+      "word": "saldo deudor en cuenta",
+      "text": "El banco notificó el saldo deudor en cuenta."
+    }
+  },
+  "via-de-administracion": {
+    "definition": "Modo de introducir un medicamento en el cuerpo.",
+    "synonyms": [
+      "ruta de administración"
+    ],
+    "example": {
+      "word": "vía de administración",
+      "text": "Revisó la vía de administración."
+    },
+    "exampleSynonym": {
+      "word": "ruta de administración",
+      "text": "Revisó la ruta de administración."
+    }
+  },
+  "contraindicacion": {
+    "definition": "Razón para evitar o cambiar un tratamiento por su riesgo.",
+    "synonyms": [
+      "restricción médica"
+    ],
+    "example": {
+      "word": "contraindicación",
+      "text": "El médico comprobó la contraindicación."
+    },
+    "exampleSynonym": {
+      "word": "restricción médica",
+      "text": "El médico comprobó la restricción médica."
+    }
+  },
+  "interaccion-medicamentosa": {
+    "definition": "Cambio en el efecto de un medicamento por otra sustancia.",
+    "synonyms": [
+      "interacción entre medicamentos"
+    ],
+    "example": {
+      "word": "interacción medicamentosa",
+      "text": "Detectaron una interacción medicamentosa."
+    },
+    "exampleSynonym": {
+      "word": "interacción entre medicamentos",
+      "text": "Detectaron una interacción entre medicamentos."
+    }
+  },
+  "medicamento-generico": {
+    "definition": "Medicamento con el mismo principio activo y efecto equivalente a otro.",
+    "synonyms": [
+      "genérico"
+    ],
+    "example": {
+      "word": "medicamento genérico",
+      "text": "Le recetaron un medicamento genérico."
+    },
+    "exampleSynonym": {
+      "word": "genérico",
+      "text": "Le recetaron un genérico."
+    }
+  },
+  "prospecto": {
+    "definition": "Folleto con información sobre el uso de un medicamento.",
+    "synonyms": [
+      "folleto informativo"
+    ],
+    "example": {
+      "word": "prospecto",
+      "text": "Leyó el prospecto."
+    },
+    "exampleSynonym": {
+      "word": "folleto informativo",
+      "text": "Leyó el folleto informativo."
+    }
+  },
+  "revocar-pared": {
+    "definition": "Cubrir una pared con una capa de mortero o yeso.",
+    "synonyms": [
+      "enlucir"
+    ],
+    "example": {
+      "word": "Revocar una pared",
+      "text": "Revocar una pared requiere mortero."
+    },
+    "exampleSynonym": {
+      "word": "enlucir",
+      "text": "Van a enlucir la pared."
+    }
+  },
+  "paro-huelga": {
+    "definition": "Suspensión colectiva del trabajo para reclamar intereses laborales.",
+    "synonyms": [
+      "huelga"
+    ],
+    "example": {
+      "word": "paro",
+      "text": "Convocaron un paro."
+    },
+    "exampleSynonym": {
+      "word": "huelga",
+      "text": "Convocaron una huelga."
+    }
+  },
+  "suministro-contrato": {
+    "definition": "Contrato para entregar bienes o servicios según lo acordado.",
+    "synonyms": [
+      "contrato de suministro"
+    ],
+    "example": {
+      "word": "contrato de suministro periódico",
+      "text": "Firmaron el contrato de suministro periódico."
+    },
+    "exampleSynonym": {
+      "word": "contrato de suministro",
+      "text": "Firmaron el contrato de suministro."
+    }
+  },
+  "escaner-medico": {
+    "definition": "Aparato que obtiene imágenes del interior del cuerpo.",
+    "synonyms": [
+      "prueba de imagen médica"
+    ],
+    "example": {
+      "word": "escáner médico",
+      "text": "Le hicieron un escáner médico."
+    },
+    "exampleSynonym": {
+      "word": "prueba de imagen médica",
+      "text": "Le hicieron una prueba de imagen médica."
+    }
+  },
+  "menu-app": {
+    "definition": "Lista de opciones de una aplicación.",
+    "synonyms": [
+      "lista de opciones"
+    ],
+    "example": {
+      "word": "menú de aplicación",
+      "text": "Abrió el menú de aplicación."
+    },
+    "exampleSynonym": {
+      "word": "lista de opciones",
+      "text": "Abrió la lista de opciones de la aplicación."
+    }
+  },
+  "buzon-voz": {
+    "definition": "Servicio que guarda mensajes de voz cuando no puedes contestar.",
+    "synonyms": [
+      "correo de voz"
+    ],
+    "example": {
+      "word": "buzón de voz",
+      "text": "Revisó su buzón de voz."
+    },
+    "exampleSynonym": {
+      "word": "correo de voz",
+      "text": "Revisó su correo de voz."
+    }
+  },
+  "carpeta-digital": {
+    "definition": "Espacio del sistema que organiza archivos y otras carpetas.",
+    "synonyms": [
+      "directorio"
+    ],
+    "example": {
+      "word": "carpeta digital",
+      "text": "Abrió la carpeta digital."
+    },
+    "exampleSynonym": {
+      "word": "directorio",
+      "text": "Abrió el directorio."
+    }
+  },
+  "alicuota": {
+    "definition": "Parte proporcional que corresponde de una cantidad o un bien.",
+    "synonyms": [
+      "parte proporcional"
+    ],
+    "example": {
+      "word": "alícuota",
+      "text": "Calculó la alícuota."
+    },
+    "exampleSynonym": {
+      "word": "parte proporcional",
+      "text": "Calculó la parte proporcional."
+    }
+  },
+  "factoraje": {
+    "definition": "Cesión de facturas pendientes a otra entidad para cobrar antes.",
+    "synonyms": [
+      "cesión de facturas"
+    ],
+    "example": {
+      "word": "factoraje",
+      "text": "La empresa usó el factoraje."
+    },
+    "exampleSynonym": {
+      "word": "cesión de facturas",
+      "text": "La empresa usó la cesión de facturas."
+    }
+  },
+  "inmovilizado": {
+    "definition": "Bienes que una empresa conserva para usarlos durante varios años.",
+    "synonyms": [
+      "activo fijo"
+    ],
+    "example": {
+      "word": "inmovilizado",
+      "text": "Revisó el inmovilizado."
+    },
+    "exampleSynonym": {
+      "word": "activo fijo",
+      "text": "Revisó el activo fijo."
+    }
+  },
+  "diferencial": {
+    "definition": "Margen que se suma al interés de referencia de una hipoteca.",
+    "synonyms": [
+      "margen bancario"
+    ],
+    "example": {
+      "word": "diferencial",
+      "text": "Consultó el diferencial hipotecario."
+    },
+    "exampleSynonym": {
+      "word": "margen bancario",
+      "text": "Consultó el margen bancario."
+    }
+  },
+  "gravedad": {
+    "definition": "Atracción entre cuerpos con masa. La Tierra atrae así los objetos hacia ella.",
+    "synonyms": [
+      "fuerza de gravedad"
+    ],
+    "example": {
+      "word": "gravedad",
+      "text": "Estudió la gravedad."
+    },
+    "exampleSynonym": {
+      "word": "fuerza de gravedad",
+      "text": "Estudió la fuerza de gravedad."
+    }
+  },
+  "atmosfera": {
+    "definition": "Capa de gases que rodea un planeta. También puede nombrar el ambiente de un lugar.",
+    "synonyms": [
+      "envoltura gaseosa"
+    ],
+    "example": {
+      "word": "atmósfera",
+      "text": "Estudió la atmósfera terrestre."
+    },
+    "exampleSynonym": {
+      "word": "envoltura gaseosa",
+      "text": "Estudió la envoltura gaseosa terrestre."
+    }
+  },
+  "galaxia": {
+    "definition": "Conjunto de estrellas, gas y polvo unidos por la gravedad.",
+    "synonyms": [
+      "conjunto de estrellas"
+    ],
+    "example": {
+      "word": "galaxia",
+      "text": "Observó una galaxia."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de estrellas",
+      "text": "Observó un conjunto de estrellas."
+    }
+  },
+  "nucleo": {
+    "definition": "Parte central o esencial de algo.",
+    "synonyms": [
+      "centro"
+    ],
+    "example": {
+      "word": "núcleo",
+      "text": "Llegaron al núcleo de la cuestión."
+    },
+    "exampleSynonym": {
+      "word": "centro",
+      "text": "Llegaron al centro de la cuestión."
+    }
+  },
+  "dimension": {
+    "definition": "Medida del tamaño de algo, como su largo o su ancho.",
+    "synonyms": [
+      "medida"
+    ],
+    "example": {
+      "word": "dimensión",
+      "text": "Anotó cada dimensión de la mesa."
+    },
+    "exampleSynonym": {
+      "word": "medida",
+      "text": "Anotó cada medida de la mesa."
+    }
+  },
+  "evolucion": {
+    "definition": "Cambio de algo con el paso del tiempo.",
+    "synonyms": [
+      "cambio gradual"
+    ],
+    "example": {
+      "word": "evolución",
+      "text": "Estudió la evolución del clima."
+    },
+    "exampleSynonym": {
+      "word": "cambio gradual",
+      "text": "Estudió el cambio gradual del clima."
+    }
+  },
+  "genetica": {
+    "definition": "Ciencia que estudia los genes y cómo se heredan.",
+    "synonyms": [
+      "ciencia de la herencia"
+    ],
+    "example": {
+      "word": "genética",
+      "text": "Estudió genética."
+    },
+    "exampleSynonym": {
+      "word": "ciencia de la herencia",
+      "text": "Estudió la ciencia de la herencia."
+    }
+  },
+  "densidad": {
+    "definition": "Relación entre la masa y el volumen de algo. También puede indicar cantidad por superficie.",
+    "synonyms": [
+      "masa por unidad de volumen"
+    ],
+    "example": {
+      "word": "densidad",
+      "text": "Midió la densidad del agua."
+    },
+    "exampleSynonym": {
+      "word": "masa por unidad de volumen",
+      "text": "Midió la masa por unidad de volumen del agua."
+    }
+  },
+  "atomo": {
+    "definition": "Unidad más pequeña de un elemento químico que conserva sus propiedades químicas.",
+    "synonyms": [
+      "unidad de un elemento químico"
+    ],
+    "example": {
+      "word": "átomo",
+      "text": "Estudió el átomo."
+    },
+    "exampleSynonym": {
+      "word": "unidad de un elemento químico",
+      "text": "Estudió la unidad de un elemento químico."
+    }
+  },
+  "particula": {
+    "definition": "Porción muy pequeña de una sustancia.",
+    "synonyms": [
+      "corpúsculo"
+    ],
+    "example": {
+      "word": "partícula",
+      "text": "Observó una partícula."
+    },
+    "exampleSynonym": {
+      "word": "corpúsculo",
+      "text": "Observó un corpúsculo."
+    }
+  },
+  "asteroide": {
+    "definition": "Cuerpo de roca o metal que gira alrededor del Sol.",
+    "synonyms": [
+      "cuerpo menor del sistema solar"
+    ],
+    "example": {
+      "word": "asteroide",
+      "text": "Observó un asteroide."
+    },
+    "exampleSynonym": {
+      "word": "cuerpo menor del sistema solar",
+      "text": "Observó un cuerpo menor del sistema solar."
+    }
+  },
+  "glaciar": {
+    "definition": "Gran masa de hielo que se mueve lentamente sobre tierra.",
+    "synonyms": [
+      "masa de hielo en movimiento"
+    ],
+    "example": {
+      "word": "glaciar",
+      "text": "Estudió el glaciar."
+    },
+    "exampleSynonym": {
+      "word": "masa de hielo en movimiento",
+      "text": "Estudió la masa de hielo en movimiento."
+    }
+  },
+  "constelacion": {
+    "definition": "Región del cielo que contiene estrellas. Algunas forman figuras aparentes desde la Tierra.",
+    "synonyms": [
+      "región celeste"
+    ],
+    "example": {
+      "word": "constelación",
+      "text": "Localizó la constelación."
+    },
+    "exampleSynonym": {
+      "word": "región celeste",
+      "text": "Localizó la región celeste."
+    }
+  },
+  "parasito": {
+    "definition": "Organismo que vive en otro ser vivo y obtiene recursos de él.",
+    "synonyms": [
+      "organismo parásito"
+    ],
+    "example": {
+      "word": "parásito",
+      "text": "Detectaron un parásito."
+    },
+    "exampleSynonym": {
+      "word": "organismo parásito",
+      "text": "Detectaron un organismo parásito."
+    }
+  },
+  "anomalia": {
+    "definition": "Algo que se aparta de lo esperado o habitual.",
+    "synonyms": [
+      "irregularidad"
+    ],
+    "example": {
+      "word": "anomalía",
+      "text": "Detectaron una anomalía."
+    },
+    "exampleSynonym": {
+      "word": "irregularidad",
+      "text": "Detectaron una irregularidad."
+    }
+  },
+  "altitud": {
+    "definition": "Altura de un lugar respecto al nivel del mar u otra referencia.",
+    "synonyms": [
+      "altura sobre el nivel del mar"
+    ],
+    "example": {
+      "word": "altitud",
+      "text": "Midieron la altitud del pueblo."
+    },
+    "exampleSynonym": {
+      "word": "altura sobre el nivel del mar",
+      "text": "Midieron la altura sobre el nivel del mar del pueblo."
+    }
+  },
+  "magnetismo": {
+    "definition": "Atracción o repulsión producida por imanes y corrientes eléctricas.",
+    "synonyms": [
+      "fuerza magnética"
+    ],
+    "example": {
+      "word": "magnetismo",
+      "text": "Estudió el magnetismo del imán."
+    },
+    "exampleSynonym": {
+      "word": "fuerza magnética",
+      "text": "Estudió la fuerza magnética del imán."
+    }
+  },
+  "duplex": {
+    "definition": "En telecomunicaciones, permite enviar y recibir mensajes al mismo tiempo.",
+    "synonyms": [
+      "de transmisión en ambos sentidos"
+    ],
+    "example": {
+      "word": "dúplex",
+      "text": "Usaron un sistema dúplex."
+    },
+    "exampleSynonym": {
+      "word": "de transmisión en ambos sentidos",
+      "text": "Usaron un sistema de transmisión en ambos sentidos."
+    }
+  },
+  "enseres": {
+    "definition": "Objetos necesarios en una casa o un trabajo.",
+    "synonyms": [
+      "utensilios"
+    ],
+    "example": {
+      "word": "enseres",
+      "text": "Guardó los enseres de cocina."
+    },
+    "exampleSynonym": {
+      "word": "utensilios",
+      "text": "Guardó los utensilios de cocina."
+    }
+  },
+  "meme": {
+    "definition": "Imagen, vídeo o texto que se comparte por internet. Suele ser humorístico.",
+    "synonyms": [
+      "imagen viral"
+    ],
+    "example": {
+      "word": "meme",
+      "text": "Compartió un meme."
+    },
+    "exampleSynonym": {
+      "word": "imagen viral",
+      "text": "Compartió una imagen viral."
+    }
+  },
+  "stalkear": {
+    "definition": "Mirar repetidamente el perfil de alguien en redes sin hablarle. Se usa de manera informal.",
+    "synonyms": [
+      "fisgonear en redes"
+    ],
+    "example": {
+      "word": "stalkear",
+      "text": "Dejó de stalkear a su conocido."
+    },
+    "exampleSynonym": {
+      "word": "fisgonear en redes",
+      "text": "Dejó de fisgonear en redes sobre su conocido."
+    }
+  },
+  "chequera": {
+    "definition": "Libreta con formularios para emitir cheques.",
+    "synonyms": [
+      "talonario de cheques"
+    ],
+    "example": {
+      "word": "chequera",
+      "text": "Pidió una chequera."
+    },
+    "exampleSynonym": {
+      "word": "talonario de cheques",
+      "text": "Pidió un talonario de cheques."
+    }
+  },
+  "arcen": {
+    "definition": "Franja junto a los carriles principales de una carretera.",
+    "synonyms": [
+      "hombro de la carretera"
+    ],
+    "example": {
+      "word": "arcén",
+      "text": "Paró en el arcén."
+    },
+    "exampleSynonym": {
+      "word": "hombro de la carretera",
+      "text": "Paró en el hombro de la carretera."
+    }
+  },
+  "congestion": {
+    "definition": "Acumulación que dificulta el paso. Puede ocurrir con el tráfico o la sangre.",
+    "synonyms": [
+      "atasco"
+    ],
+    "example": {
+      "word": "congestión",
+      "text": "Había congestión en la carretera."
+    },
+    "exampleSynonym": {
+      "word": "atasco",
+      "text": "Había un atasco en la carretera."
+    }
+  },
+  "colirio": {
+    "definition": "Líquido medicinal que se aplica en el ojo, normalmente en gotas.",
+    "synonyms": [
+      "gotas oftálmicas"
+    ],
+    "example": {
+      "word": "colirio",
+      "text": "Usó el colirio."
+    },
+    "exampleSynonym": {
+      "word": "gotas oftálmicas",
+      "text": "Usó las gotas oftálmicas."
+    }
+  },
+  "estupefaciente": {
+    "definition": "Sustancia que afecta al cerebro y puede cambiar la percepción. Su clasificación legal varía según el país.",
+    "synonyms": [
+      "sustancia que altera la conciencia"
+    ],
+    "example": {
+      "word": "estupefaciente",
+      "text": "El informe menciona un estupefaciente."
+    },
+    "exampleSynonym": {
+      "word": "sustancia que altera la conciencia",
+      "text": "El informe menciona una sustancia que altera la conciencia."
+    }
+  },
+  "vademecum": {
+    "definition": "Libro de consulta con información práctica. En medicina, reúne datos sobre medicamentos.",
+    "synonyms": [
+      "manual"
+    ],
+    "example": {
+      "word": "vademécum",
+      "text": "Consultó el vademécum."
+    },
+    "exampleSynonym": {
+      "word": "manual",
+      "text": "Consultó el manual."
+    }
+  },
+  "dietista": {
+    "definition": "Especialista que asesora sobre alimentación y dietas.",
+    "synonyms": [
+      "especialista en alimentación"
+    ],
+    "example": {
+      "word": "dietista",
+      "text": "Consultó al dietista."
+    },
+    "exampleSynonym": {
+      "word": "especialista en alimentación",
+      "text": "Consultó al especialista en alimentación."
+    }
+  },
+  "corticoide": {
+    "definition": "Hormona o medicamento parecido a ciertas hormonas de las glándulas suprarrenales.",
+    "synonyms": [
+      "corticosteroide"
+    ],
+    "example": {
+      "word": "corticoide",
+      "text": "El médico mencionó un corticoide."
+    },
+    "exampleSynonym": {
+      "word": "corticosteroide",
+      "text": "El médico mencionó un corticosteroide."
+    }
+  },
+  "ortopedia": {
+    "definition": "Rama médica que trata problemas de huesos, músculos y articulaciones.",
+    "synonyms": [
+      "medicina ortopédica"
+    ],
+    "example": {
+      "word": "ortopedia",
+      "text": "Estudió ortopedia."
+    },
+    "exampleSynonym": {
+      "word": "medicina ortopédica",
+      "text": "Estudió medicina ortopédica."
+    }
+  },
+  "meteorito": {
+    "definition": "Fragmento de roca espacial que llega a la superficie terrestre.",
+    "synonyms": [
+      "roca caída del espacio"
+    ],
+    "example": {
+      "word": "meteorito",
+      "text": "Encontraron un meteorito."
+    },
+    "exampleSynonym": {
+      "word": "roca caída del espacio",
+      "text": "Encontraron una roca caída del espacio."
+    }
+  },
+  "supernova": {
+    "definition": "Explosión muy luminosa de una estrella.",
+    "synonyms": [
+      "explosión estelar"
+    ],
+    "example": {
+      "word": "supernova",
+      "text": "Observaron una supernova."
+    },
+    "exampleSynonym": {
+      "word": "explosión estelar",
+      "text": "Observaron una explosión estelar."
+    }
+  },
+  "mutacion": {
+    "definition": "Cambio en el material genético de un organismo.",
+    "synonyms": [
+      "cambio genético"
+    ],
+    "example": {
+      "word": "mutación",
+      "text": "Estudiaron la mutación."
+    },
+    "exampleSynonym": {
+      "word": "cambio genético",
+      "text": "Estudiaron el cambio genético."
+    }
+  },
+  "genoma": {
+    "definition": "Conjunto completo del material genético de un organismo.",
+    "synonyms": [
+      "material genético completo"
+    ],
+    "example": {
+      "word": "genoma",
+      "text": "Estudiaron el genoma."
+    },
+    "exampleSynonym": {
+      "word": "material genético completo",
+      "text": "Estudiaron el material genético completo."
+    }
+  },
+  "ozono": {
+    "definition": "Gas formado por moléculas de tres átomos de oxígeno.",
+    "synonyms": [
+      "trioxígeno"
+    ],
+    "example": {
+      "word": "ozono",
+      "text": "Midieron el ozono."
+    },
+    "exampleSynonym": {
+      "word": "trioxígeno",
+      "text": "Midieron el trioxígeno."
+    }
+  },
+  "cromosoma": {
+    "definition": "Estructura de ADN y proteínas que contiene genes.",
+    "synonyms": [
+      "estructura de ADN"
+    ],
+    "example": {
+      "word": "cromosoma",
+      "text": "Examinaron el cromosoma."
+    },
+    "exampleSynonym": {
+      "word": "estructura de ADN",
+      "text": "Examinaron la estructura de ADN."
+    }
+  },
+  "clonacion": {
+    "definition": "Proceso de crear copias genéticas de células u organismos.",
+    "synonyms": [
+      "creación de copias genéticas"
+    ],
+    "example": {
+      "word": "clonación",
+      "text": "Estudiaron la clonación."
+    },
+    "exampleSynonym": {
+      "word": "creación de copias genéticas",
+      "text": "Estudiaron la creación de copias genéticas."
+    }
+  },
+  "biotecnologia": {
+    "definition": "Uso de organismos vivos o sus partes para crear productos y procesos.",
+    "synonyms": [
+      "tecnología biológica"
+    ],
+    "example": {
+      "word": "biotecnología",
+      "text": "Estudió biotecnología."
+    },
+    "exampleSynonym": {
+      "word": "tecnología biológica",
+      "text": "Estudió tecnología biológica."
+    }
+  },
+  "radiactividad": {
+    "definition": "Propiedad de algunos átomos inestables que emiten radiación al desintegrarse.",
+    "synonyms": [
+      "radioactividad"
+    ],
+    "example": {
+      "word": "radiactividad",
+      "text": "Midieron la radiactividad."
+    },
+    "exampleSynonym": {
+      "word": "radioactividad",
+      "text": "Midieron la radioactividad."
+    }
+  },
+  "multiverso": {
+    "definition": "Conjunto de universos que podrían existir según algunas hipótesis.",
+    "synonyms": [
+      "pluralidad de universos"
+    ],
+    "example": {
+      "word": "multiverso",
+      "text": "Estudió el multiverso."
+    },
+    "exampleSynonym": {
+      "word": "pluralidad de universos",
+      "text": "Estudió la pluralidad de universos."
+    }
+  },
+  "enzima": {
+    "definition": "Molécula que acelera una reacción química sin consumirse en ella.",
+    "synonyms": [
+      "catalizador biológico"
+    ],
+    "example": {
+      "word": "enzima",
+      "text": "Estudiaron la enzima."
+    },
+    "exampleSynonym": {
+      "word": "catalizador biológico",
+      "text": "Estudiaron el catalizador biológico."
+    }
+  },
+  "arn": {
+    "definition": "Molécula que participa en el uso de la información genética.",
+    "synonyms": [
+      "ácido ribonucleico"
+    ],
+    "example": {
+      "word": "ARN",
+      "text": "Analizaron el ARN."
+    },
+    "exampleSynonym": {
+      "word": "ácido ribonucleico",
+      "text": "Analizaron el ácido ribonucleico."
+    }
+  },
+  "inercia": {
+    "definition": "Tendencia de un cuerpo a mantener su movimiento o reposo.",
+    "synonyms": [
+      "resistencia al cambio de movimiento"
+    ],
+    "example": {
+      "word": "inercia",
+      "text": "Estudió la inercia."
+    },
+    "exampleSynonym": {
+      "word": "resistencia al cambio de movimiento",
+      "text": "Estudió la resistencia al cambio de movimiento."
+    }
+  },
+  "plancton": {
+    "definition": "Organismos acuáticos que se desplazan principalmente con las corrientes.",
+    "synonyms": [
+      "organismos flotantes"
+    ],
+    "example": {
+      "word": "plancton",
+      "text": "Estudiaron el plancton."
+    },
+    "exampleSynonym": {
+      "word": "organismos flotantes",
+      "text": "Estudiaron los organismos flotantes."
+    }
+  }
+}

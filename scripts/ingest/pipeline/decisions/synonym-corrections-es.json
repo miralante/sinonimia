@@ -9839,9 +9839,7 @@
   },
   {
     "entry": "descubierto-bancario-2",
-    "remove": [
-      "sobregiro bancario (uso regional)"
-    ],
+    "remove": [],
     "set": {
       "definition": "Saldo negativo en una cuenta bancaria. Puede generar intereses o comisiones."
     }
