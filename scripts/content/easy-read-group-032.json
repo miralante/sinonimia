@@ -1,0 +1,1402 @@
+{
+  "acogido": {
+    "definition": "Persona que recibe ayuda o alojamiento de una institución.",
+    "synonyms": [
+      "persona atendida"
+    ],
+    "example": {
+      "word": "acogido",
+      "text": "El acogido recibió una habitación."
+    },
+    "exampleSynonym": {
+      "word": "persona atendida",
+      "text": "La persona atendida recibió una habitación."
+    }
+  },
+  "alcahuete": {
+    "definition": "Persona que ayuda a iniciar una relación amorosa entre otras dos.",
+    "synonyms": [
+      "intermediario amoroso"
+    ],
+    "example": {
+      "word": "alcahuete",
+      "text": "El relato menciona a un alcahuete."
+    },
+    "exampleSynonym": {
+      "word": "intermediario amoroso",
+      "text": "El relato menciona a un intermediario amoroso."
+    }
+  },
+  "animador": {
+    "definition": "Persona que presenta o dirige una actividad para entretener al público.",
+    "synonyms": [
+      "presentador"
+    ],
+    "example": {
+      "word": "animador",
+      "text": "El animador presentó el concurso."
+    },
+    "exampleSynonym": {
+      "word": "presentador",
+      "text": "El presentador presentó el concurso."
+    }
+  },
+  "astrologo": {
+    "definition": "Persona que interpreta la posición de los astros para hacer predicciones.",
+    "synonyms": [
+      "persona que practica la astrología"
+    ],
+    "example": {
+      "word": "astrólogo",
+      "text": "El astrólogo hizo una predicción."
+    },
+    "exampleSynonym": {
+      "word": "persona que practica la astrología",
+      "text": "La persona que practica la astrología hizo una predicción."
+    }
+  },
+  "banquero": {
+    "definition": "Persona que dirige un banco o trabaja en él.",
+    "synonyms": [
+      "profesional de banca"
+    ],
+    "example": {
+      "word": "banquero",
+      "text": "El banquero explicó el préstamo."
+    },
+    "exampleSynonym": {
+      "word": "profesional de banca",
+      "text": "El profesional de banca explicó el préstamo."
+    }
+  },
+  "barometro": {
+    "definition": "Instrumento que mide la presión del aire.",
+    "synonyms": [
+      "medidor de presión atmosférica"
+    ],
+    "example": {
+      "word": "barómetro",
+      "text": "El barómetro marcó una presión baja."
+    },
+    "exampleSynonym": {
+      "word": "medidor de presión atmosférica",
+      "text": "El medidor de presión atmosférica marcó una presión baja."
+    }
+  },
+  "camillero": {
+    "definition": "Persona que traslada pacientes en camilla.",
+    "synonyms": [
+      "auxiliar de traslado"
+    ],
+    "example": {
+      "word": "camillero",
+      "text": "El camillero llevó al paciente a la sala."
+    },
+    "exampleSynonym": {
+      "word": "auxiliar de traslado",
+      "text": "El auxiliar de traslado llevó al paciente a la sala."
+    }
+  },
+  "ciceron": {
+    "definition": "Persona que habla con facilidad y elegancia.",
+    "synonyms": [
+      "orador elocuente"
+    ],
+    "example": {
+      "word": "cicerón",
+      "text": "El cicerón cautivó al público."
+    },
+    "exampleSynonym": {
+      "word": "orador elocuente",
+      "text": "El orador elocuente cautivó al público."
+    }
+  },
+  "colono": {
+    "definition": "Persona que se establece en una colonia.",
+    "synonyms": [
+      "poblador"
+    ],
+    "example": {
+      "word": "colono",
+      "text": "El colono cultivó la tierra."
+    },
+    "exampleSynonym": {
+      "word": "poblador",
+      "text": "El poblador cultivó la tierra."
+    }
+  },
+  "conde": {
+    "definition": "Persona con un título de nobleza inferior al de marqués.",
+    "synonyms": [
+      "noble"
+    ],
+    "example": {
+      "word": "conde",
+      "text": "El conde recibió a los viajeros."
+    },
+    "exampleSynonym": {
+      "word": "noble",
+      "text": "El noble recibió a los viajeros."
+    }
+  },
+  "contestador": {
+    "definition": "Persona que responde con insolencia o demasiado a menudo.",
+    "synonyms": [
+      "respondón"
+    ],
+    "example": {
+      "word": "contestador",
+      "text": "El contestador protestó por la orden."
+    },
+    "exampleSynonym": {
+      "word": "respondón",
+      "text": "El respondón protestó por la orden."
+    }
+  },
+  "contrincante": {
+    "definition": "Persona que compite con otra para conseguir algo.",
+    "synonyms": [
+      "rival"
+    ],
+    "example": {
+      "word": "contrincante",
+      "text": "El contrincante felicitó al ganador."
+    },
+    "exampleSynonym": {
+      "word": "rival",
+      "text": "El rival felicitó al ganador."
+    }
+  },
+  "converso": {
+    "definition": "Persona que ha adoptado otra religión o idea.",
+    "synonyms": [
+      "convertido"
+    ],
+    "example": {
+      "word": "converso",
+      "text": "El converso habló de su nueva fe."
+    },
+    "exampleSynonym": {
+      "word": "convertido",
+      "text": "El convertido habló de su nueva fe."
+    }
+  },
+  "coordinador": {
+    "definition": "Persona que organiza tareas para que varias personas trabajen juntas.",
+    "synonyms": [
+      "organizador"
+    ],
+    "example": {
+      "word": "coordinador",
+      "text": "El coordinador repartió las tareas."
+    },
+    "exampleSynonym": {
+      "word": "organizador",
+      "text": "El organizador repartió las tareas."
+    }
+  },
+  "criadero": {
+    "definition": "Lugar donde se crían animales o se cultivan plantas.",
+    "synonyms": [
+      "vivero"
+    ],
+    "example": {
+      "word": "criadero",
+      "text": "El criadero de plantas abrió en mayo."
+    },
+    "exampleSynonym": {
+      "word": "vivero",
+      "text": "El vivero de plantas abrió en mayo."
+    }
+  },
+  "crupier": {
+    "definition": "Persona que dirige una mesa de juego en un casino.",
+    "synonyms": [
+      "empleado de mesa de juego"
+    ],
+    "example": {
+      "word": "crupier",
+      "text": "El crupier repartió las cartas."
+    },
+    "exampleSynonym": {
+      "word": "empleado de mesa de juego",
+      "text": "El empleado de mesa de juego repartió las cartas."
+    }
+  },
+  "delator": {
+    "definition": "Persona que acusa a otra o revela información sobre ella.",
+    "synonyms": [
+      "informante"
+    ],
+    "example": {
+      "word": "delator",
+      "text": "El relato menciona a un delator."
+    },
+    "exampleSynonym": {
+      "word": "informante",
+      "text": "El relato menciona a un informante."
+    }
+  },
+  "desocupado": {
+    "definition": "Persona que no tiene empleo.",
+    "synonyms": [
+      "desempleado"
+    ],
+    "example": {
+      "word": "desocupado",
+      "text": "El desocupado buscó trabajo."
+    },
+    "exampleSynonym": {
+      "word": "desempleado",
+      "text": "El desempleado buscó trabajo."
+    }
+  },
+  "desplazado": {
+    "definition": "Persona que se siente fuera de lugar en su entorno.",
+    "synonyms": [
+      "inadaptado"
+    ],
+    "example": {
+      "word": "desplazado",
+      "text": "Se sentía desplazado en la reunión."
+    },
+    "exampleSynonym": {
+      "word": "inadaptado",
+      "text": "Se sentía como un inadaptado en la reunión."
+    }
+  },
+  "difunto": {
+    "definition": "Persona que ha muerto.",
+    "synonyms": [
+      "fallecido"
+    ],
+    "example": {
+      "word": "difunto",
+      "text": "Recordaron al difunto en la ceremonia."
+    },
+    "exampleSynonym": {
+      "word": "fallecido",
+      "text": "Recordaron al fallecido en la ceremonia."
+    }
+  },
+  "dramaturgo": {
+    "definition": "Persona que escribe obras de teatro.",
+    "synonyms": [
+      "escritor de teatro"
+    ],
+    "example": {
+      "word": "dramaturgo",
+      "text": "El dramaturgo presentó su obra."
+    },
+    "exampleSynonym": {
+      "word": "escritor de teatro",
+      "text": "El escritor de teatro presentó su obra."
+    }
+  },
+  "ejecutivo": {
+    "definition": "Persona que ocupa un cargo de alta dirección en una empresa.",
+    "synonyms": [
+      "directivo"
+    ],
+    "example": {
+      "word": "ejecutivo",
+      "text": "El ejecutivo explicó el plan."
+    },
+    "exampleSynonym": {
+      "word": "directivo",
+      "text": "El directivo explicó el plan."
+    }
+  },
+  "ejecutor": {
+    "definition": "Persona que cumple una orden o realiza una acción.",
+    "synonyms": [
+      "persona encargada de realizarlo"
+    ],
+    "example": {
+      "word": "ejecutor",
+      "text": "El ejecutor cumplió el encargo."
+    },
+    "exampleSynonym": {
+      "word": "persona encargada de realizarlo",
+      "text": "La persona encargada de realizarlo cumplió el encargo."
+    }
+  },
+  "encrucijada": {
+    "definition": "Lugar donde se cruzan varios caminos o calles.",
+    "synonyms": [
+      "cruce"
+    ],
+    "example": {
+      "word": "encrucijada",
+      "text": "Llegamos a una encrucijada."
+    },
+    "exampleSynonym": {
+      "word": "cruce",
+      "text": "Llegamos a un cruce."
+    }
+  },
+  "filantropo": {
+    "definition": "Persona que ayuda a otras de forma desinteresada.",
+    "synonyms": [
+      "benefactor"
+    ],
+    "example": {
+      "word": "filántropo",
+      "text": "El filántropo donó libros."
+    },
+    "exampleSynonym": {
+      "word": "benefactor",
+      "text": "El benefactor donó libros."
+    }
+  },
+  "finado": {
+    "definition": "Persona que ha muerto. Se usa a veces con respeto.",
+    "synonyms": [
+      "difunto"
+    ],
+    "example": {
+      "word": "finado",
+      "text": "Recordaron al finado en la ceremonia."
+    },
+    "exampleSynonym": {
+      "word": "difunto",
+      "text": "Recordaron al difunto en la ceremonia."
+    }
+  },
+  "forja": {
+    "definition": "Lugar donde se calienta el metal para trabajarlo.",
+    "synonyms": [
+      "fragua"
+    ],
+    "example": {
+      "word": "forja",
+      "text": "El metal estaba en la forja."
+    },
+    "exampleSynonym": {
+      "word": "fragua",
+      "text": "El metal estaba en la fragua."
+    }
+  },
+  "fundador": {
+    "definition": "Persona que crea una empresa u organización.",
+    "synonyms": [
+      "creador"
+    ],
+    "example": {
+      "word": "fundador",
+      "text": "El fundador presentó la empresa."
+    },
+    "exampleSynonym": {
+      "word": "creador",
+      "text": "El creador presentó la empresa."
+    }
+  },
+  "graduado": {
+    "definition": "Persona que ha terminado sus estudios y obtenido un título.",
+    "synonyms": [
+      "titulado"
+    ],
+    "example": {
+      "word": "graduado",
+      "text": "El graduado recogió su título."
+    },
+    "exampleSynonym": {
+      "word": "titulado",
+      "text": "El titulado recogió su título."
+    }
+  },
+  "guarida": {
+    "definition": "Lugar donde un animal se refugia.",
+    "synonyms": [
+      "madriguera"
+    ],
+    "example": {
+      "word": "guarida",
+      "text": "El zorro volvió a su guarida."
+    },
+    "exampleSynonym": {
+      "word": "madriguera",
+      "text": "El zorro volvió a su madriguera."
+    }
+  },
+  "gueto": {
+    "definition": "Barrio donde una comunidad vive separada del resto de la población.",
+    "synonyms": [
+      "barrio segregado"
+    ],
+    "example": {
+      "word": "gueto",
+      "text": "El libro describe el gueto."
+    },
+    "exampleSynonym": {
+      "word": "barrio segregado",
+      "text": "El libro describe el barrio segregado."
+    }
+  },
+  "heraldo": {
+    "definition": "Persona que lleva un mensaje importante.",
+    "synonyms": [
+      "mensajero"
+    ],
+    "example": {
+      "word": "heraldo",
+      "text": "El heraldo anunció la noticia."
+    },
+    "exampleSynonym": {
+      "word": "mensajero",
+      "text": "El mensajero anunció la noticia."
+    }
+  },
+  "hereje": {
+    "definition": "Persona cuyas creencias contradicen las oficiales de su religión.",
+    "synonyms": [
+      "disidente religioso"
+    ],
+    "example": {
+      "word": "hereje",
+      "text": "El relato menciona a un hereje."
+    },
+    "exampleSynonym": {
+      "word": "disidente religioso",
+      "text": "El relato menciona a un disidente religioso."
+    }
+  },
+  "hindu": {
+    "definition": "Persona que sigue el hinduismo.",
+    "synonyms": [
+      "seguidor del hinduismo"
+    ],
+    "example": {
+      "word": "hindú",
+      "text": "El hindú visitó el templo."
+    },
+    "exampleSynonym": {
+      "word": "seguidor del hinduismo",
+      "text": "El seguidor del hinduismo visitó el templo."
+    }
+  },
+  "iniciado": {
+    "definition": "Persona que empieza a aprender una actividad.",
+    "synonyms": [
+      "principiante"
+    ],
+    "example": {
+      "word": "iniciado",
+      "text": "El iniciado pidió ayuda."
+    },
+    "exampleSynonym": {
+      "word": "principiante",
+      "text": "El principiante pidió ayuda."
+    }
+  },
+  "inmigrante": {
+    "definition": "Persona que llega a otro país para vivir allí.",
+    "synonyms": [
+      "persona inmigrada"
+    ],
+    "example": {
+      "word": "inmigrante",
+      "text": "El inmigrante buscó vivienda."
+    },
+    "exampleSynonym": {
+      "word": "persona inmigrada",
+      "text": "La persona inmigrada buscó vivienda."
+    }
+  },
+  "jeremias": {
+    "definition": "Persona que se queja continuamente. Es informal.",
+    "synonyms": [
+      "quejumbroso"
+    ],
+    "example": {
+      "word": "Jeremías",
+      "text": "Lo llamaban Jeremías por sus quejas."
+    },
+    "exampleSynonym": {
+      "word": "quejumbroso",
+      "text": "Lo llamaban quejumbroso por sus quejas."
+    }
+  },
+  "lapicero": {
+    "definition": "Instrumento que sujeta un lápiz para escribir.",
+    "synonyms": [
+      "sujetalápiz"
+    ],
+    "example": {
+      "word": "lapicero",
+      "text": "Guardó el lápiz en el lapicero."
+    },
+    "exampleSynonym": {
+      "word": "sujetalápiz",
+      "text": "Guardó el lápiz en el sujetalápiz."
+    }
+  },
+  "lavaplatos": {
+    "definition": "Persona que lava platos y utensilios.",
+    "synonyms": [
+      "persona que lava platos"
+    ],
+    "example": {
+      "word": "lavaplatos",
+      "text": "El lavaplatos limpió los vasos."
+    },
+    "exampleSynonym": {
+      "word": "persona que lava platos",
+      "text": "La persona que lava platos limpió los vasos."
+    }
+  },
+  "lector": {
+    "definition": "Persona que lee.",
+    "synonyms": [
+      "persona que lee"
+    ],
+    "example": {
+      "word": "lector",
+      "text": "El lector abrió el libro."
+    },
+    "exampleSynonym": {
+      "word": "persona que lee",
+      "text": "La persona que lee abrió el libro."
+    }
+  },
+  "lego": {
+    "definition": "Persona que no pertenece al clero.",
+    "synonyms": [
+      "laico"
+    ],
+    "example": {
+      "word": "lego",
+      "text": "El lego participó en la reunión."
+    },
+    "exampleSynonym": {
+      "word": "laico",
+      "text": "El laico participó en la reunión."
+    }
+  },
+  "maletero": {
+    "definition": "Persona que transporta equipajes.",
+    "synonyms": [
+      "mozo de equipajes"
+    ],
+    "example": {
+      "word": "maletero",
+      "text": "El maletero llevó las bolsas."
+    },
+    "exampleSynonym": {
+      "word": "mozo de equipajes",
+      "text": "El mozo de equipajes llevó las bolsas."
+    }
+  },
+  "marchante": {
+    "definition": "Persona que compra y vende obras de arte.",
+    "synonyms": [
+      "comerciante de arte"
+    ],
+    "example": {
+      "word": "marchante",
+      "text": "El marchante mostró el cuadro."
+    },
+    "exampleSynonym": {
+      "word": "comerciante de arte",
+      "text": "El comerciante de arte mostró el cuadro."
+    }
+  },
+  "marques": {
+    "definition": "Persona con un título de nobleza entre conde y duque.",
+    "synonyms": [
+      "noble"
+    ],
+    "example": {
+      "word": "marqués",
+      "text": "El marqués recibió a los viajeros."
+    },
+    "exampleSynonym": {
+      "word": "noble",
+      "text": "El noble recibió a los viajeros."
+    }
+  },
+  "mason": {
+    "definition": "Persona que pertenece a la masonería.",
+    "synonyms": [
+      "miembro de la masonería"
+    ],
+    "example": {
+      "word": "masón",
+      "text": "El masón asistió a la reunión."
+    },
+    "exampleSynonym": {
+      "word": "miembro de la masonería",
+      "text": "El miembro de la masonería asistió a la reunión."
+    }
+  },
+  "mayordomo": {
+    "definition": "Persona que organiza el servicio de una casa.",
+    "synonyms": [
+      "encargado del servicio"
+    ],
+    "example": {
+      "word": "mayordomo",
+      "text": "El mayordomo abrió la puerta."
+    },
+    "exampleSynonym": {
+      "word": "encargado del servicio",
+      "text": "El encargado del servicio abrió la puerta."
+    }
+  },
+  "misionero": {
+    "definition": "Persona que viaja para difundir una religión.",
+    "synonyms": [
+      "predicador religioso"
+    ],
+    "example": {
+      "word": "misionero",
+      "text": "El misionero visitó el pueblo."
+    },
+    "exampleSynonym": {
+      "word": "predicador religioso",
+      "text": "El predicador religioso visitó el pueblo."
+    }
+  },
+  "molde": {
+    "definition": "Persona que sirve de ejemplo para otras.",
+    "synonyms": [
+      "modelo a seguir"
+    ],
+    "example": {
+      "word": "molde",
+      "text": "Lo tomaron como molde para el grupo."
+    },
+    "exampleSynonym": {
+      "word": "modelo a seguir",
+      "text": "Lo tomaron como modelo a seguir para el grupo."
+    }
+  },
+  "orador": {
+    "definition": "Persona que pronuncia discursos en público.",
+    "synonyms": [
+      "conferenciante"
+    ],
+    "example": {
+      "word": "orador",
+      "text": "El orador habló ante el público."
+    },
+    "exampleSynonym": {
+      "word": "conferenciante",
+      "text": "El conferenciante habló ante el público."
+    }
+  },
+  "organizador": {
+    "definition": "Persona que prepara y coordina una actividad.",
+    "synonyms": [
+      "coordinador"
+    ],
+    "example": {
+      "word": "organizador",
+      "text": "El organizador preparó la reunión."
+    },
+    "exampleSynonym": {
+      "word": "coordinador",
+      "text": "El coordinador preparó la reunión."
+    }
+  },
+  "padrino": {
+    "definition": "Persona que acompaña y apoya a alguien en un sacramento.",
+    "synonyms": [
+      "padrino sacramental"
+    ],
+    "example": {
+      "word": "padrino",
+      "text": "El padrino acompañó al niño."
+    },
+    "exampleSynonym": {
+      "word": "padrino sacramental",
+      "text": "El padrino sacramental acompañó al niño."
+    }
+  },
+  "pedante": {
+    "definition": "Persona que presume demasiado de lo que sabe.",
+    "synonyms": [
+      "sabiondo"
+    ],
+    "example": {
+      "word": "pedante",
+      "text": "El pedante corrigió a todos."
+    },
+    "exampleSynonym": {
+      "word": "sabiondo",
+      "text": "El sabiondo corrigió a todos."
+    }
+  },
+  "pionero": {
+    "definition": "Persona que inicia una actividad o abre un camino.",
+    "synonyms": [
+      "precursor"
+    ],
+    "example": {
+      "word": "pionero",
+      "text": "Fue pionero en la investigación."
+    },
+    "exampleSynonym": {
+      "word": "precursor",
+      "text": "Fue precursor en la investigación."
+    }
+  },
+  "polizon": {
+    "definition": "Persona que viaja escondida en un transporte sin pagar.",
+    "synonyms": [
+      "viajero clandestino"
+    ],
+    "example": {
+      "word": "polizón",
+      "text": "El polizón apareció al llegar al puerto."
+    },
+    "exampleSynonym": {
+      "word": "viajero clandestino",
+      "text": "El viajero clandestino apareció al llegar al puerto."
+    }
+  },
+  "posadero": {
+    "definition": "Persona que atiende una posada para viajeros.",
+    "synonyms": [
+      "mesonero"
+    ],
+    "example": {
+      "word": "posadero",
+      "text": "El posadero ofreció una habitación."
+    },
+    "exampleSynonym": {
+      "word": "mesonero",
+      "text": "El mesonero ofreció una habitación."
+    }
+  },
+  "pretendiente": {
+    "definition": "Persona que aspira a conseguir algo o un cargo.",
+    "synonyms": [
+      "aspirante"
+    ],
+    "example": {
+      "word": "pretendiente",
+      "text": "El pretendiente al cargo presentó su propuesta."
+    },
+    "exampleSynonym": {
+      "word": "aspirante",
+      "text": "El aspirante al cargo presentó su propuesta."
+    }
+  },
+  "profeta": {
+    "definition": "Persona que comunica mensajes que atribuye a Dios.",
+    "synonyms": [
+      "portavoz divino"
+    ],
+    "example": {
+      "word": "profeta",
+      "text": "El profeta anunció el mensaje."
+    },
+    "exampleSynonym": {
+      "word": "portavoz divino",
+      "text": "El portavoz divino anunció el mensaje."
+    }
+  },
+  "prostituto": {
+    "definition": "Persona que ofrece servicios sexuales por dinero.",
+    "synonyms": [
+      "trabajador sexual"
+    ],
+    "example": {
+      "word": "prostituto",
+      "text": "La entrevista presenta a un prostituto."
+    },
+    "exampleSynonym": {
+      "word": "trabajador sexual",
+      "text": "La entrevista presenta a un trabajador sexual."
+    }
+  },
+  "cineteca": {
+    "definition": "Lugar donde se guardan y consultan películas.",
+    "synonyms": [
+      "filmoteca"
+    ],
+    "example": {
+      "word": "cineteca",
+      "text": "Visitamos la cineteca municipal."
+    },
+    "exampleSynonym": {
+      "word": "filmoteca",
+      "text": "Visitamos la filmoteca municipal."
+    }
+  },
+  "malqueda": {
+    "definition": "Persona que no cumple sus promesas. Es informal.",
+    "synonyms": [
+      "incumplidor"
+    ],
+    "example": {
+      "word": "malqueda",
+      "text": "Lo llamaron malqueda por faltar."
+    },
+    "exampleSynonym": {
+      "word": "incumplidor",
+      "text": "Lo llamaron incumplidor por faltar."
+    }
+  },
+  "fonometro": {
+    "definition": "Instrumento que mide la intensidad del sonido.",
+    "synonyms": [
+      "medidor de sonido"
+    ],
+    "example": {
+      "word": "fonómetro",
+      "text": "El fonómetro midió el ruido."
+    },
+    "exampleSynonym": {
+      "word": "medidor de sonido",
+      "text": "El medidor de sonido midió el ruido."
+    }
+  },
+  "mentidero": {
+    "definition": "Lugar donde la gente se reúne para conversar.",
+    "synonyms": [
+      "lugar de reunión"
+    ],
+    "example": {
+      "word": "mentidero",
+      "text": "Se encontraron en el mentidero."
+    },
+    "exampleSynonym": {
+      "word": "lugar de reunión",
+      "text": "Se encontraron en el lugar de reunión."
+    }
+  },
+  "portaestandarte": {
+    "definition": "Persona que lleva una bandera en una ceremonia.",
+    "synonyms": [
+      "abanderado"
+    ],
+    "example": {
+      "word": "portaestandarte",
+      "text": "El portaestandarte abrió el desfile."
+    },
+    "exampleSynonym": {
+      "word": "abanderado",
+      "text": "El abanderado abrió el desfile."
+    }
+  },
+  "llantero": {
+    "definition": "Persona que repara o cambia neumáticos.",
+    "synonyms": [
+      "reparador de neumáticos"
+    ],
+    "example": {
+      "word": "llantero",
+      "text": "El llantero cambió la rueda."
+    },
+    "exampleSynonym": {
+      "word": "reparador de neumáticos",
+      "text": "El reparador de neumáticos cambió la rueda."
+    }
+  },
+  "mimbrero": {
+    "definition": "Persona que fabrica objetos con mimbre.",
+    "synonyms": [
+      "artesano del mimbre"
+    ],
+    "example": {
+      "word": "mimbrero",
+      "text": "El mimbrero tejió la cesta."
+    },
+    "exampleSynonym": {
+      "word": "artesano del mimbre",
+      "text": "El artesano del mimbre tejió la cesta."
+    }
+  },
+  "potrera": {
+    "definition": "Persona que cuida potros en una dehesa.",
+    "synonyms": [
+      "persona que cuida potros"
+    ],
+    "example": {
+      "word": "potrera",
+      "text": "La potrera abrió el corral."
+    },
+    "exampleSynonym": {
+      "word": "persona que cuida potros",
+      "text": "La persona que cuida potros abrió el corral."
+    }
+  },
+  "cristalero": {
+    "definition": "Persona que fabrica, vende o coloca cristales.",
+    "synonyms": [
+      "vidriero"
+    ],
+    "example": {
+      "word": "cristalero",
+      "text": "El cristalero colocó la ventana."
+    },
+    "exampleSynonym": {
+      "word": "vidriero",
+      "text": "El vidriero colocó la ventana."
+    }
+  },
+  "palomero": {
+    "definition": "Persona que compra, vende o cría palomas.",
+    "synonyms": [
+      "criador de palomas"
+    ],
+    "example": {
+      "word": "palomero",
+      "text": "El palomero cuidó las aves."
+    },
+    "exampleSynonym": {
+      "word": "criador de palomas",
+      "text": "El criador de palomas cuidó las aves."
+    }
+  },
+  "santero": {
+    "definition": "Persona que cuida un santuario o una capilla.",
+    "synonyms": [
+      "cuidador del santuario"
+    ],
+    "example": {
+      "word": "santero",
+      "text": "El santero abrió la capilla."
+    },
+    "exampleSynonym": {
+      "word": "cuidador del santuario",
+      "text": "El cuidador del santuario abrió la capilla."
+    }
+  },
+  "tintorero": {
+    "definition": "Persona que tiñe o limpia tejidos y prendas.",
+    "synonyms": [
+      "limpiador de ropa"
+    ],
+    "example": {
+      "word": "tintorero",
+      "text": "El tintorero limpió el traje."
+    },
+    "exampleSynonym": {
+      "word": "limpiador de ropa",
+      "text": "El limpiador de ropa limpió el traje."
+    }
+  },
+  "tocinero": {
+    "definition": "Persona que vende tocino y otros productos de cerdo.",
+    "synonyms": [
+      "charcutero"
+    ],
+    "example": {
+      "word": "tocinero",
+      "text": "El tocinero abrió la tienda."
+    },
+    "exampleSynonym": {
+      "word": "charcutero",
+      "text": "El charcutero abrió la tienda."
+    }
+  },
+  "ninero": {
+    "definition": "Persona que cuida niños como trabajo.",
+    "synonyms": [
+      "cuidador infantil"
+    ],
+    "example": {
+      "word": "niñero",
+      "text": "El niñero preparó la merienda."
+    },
+    "exampleSynonym": {
+      "word": "cuidador infantil",
+      "text": "El cuidador infantil preparó la merienda."
+    }
+  },
+  "barnizador": {
+    "definition": "Persona que aplica barniz a una superficie.",
+    "synonyms": [
+      "persona que barniza"
+    ],
+    "example": {
+      "word": "barnizador",
+      "text": "El barnizador terminó la mesa."
+    },
+    "exampleSynonym": {
+      "word": "persona que barniza",
+      "text": "La persona que barniza terminó la mesa."
+    }
+  },
+  "charlador": {
+    "definition": "Persona que habla mucho y puede cansar a otros.",
+    "synonyms": [
+      "hablador"
+    ],
+    "example": {
+      "word": "charlador",
+      "text": "El charlador contó su viaje."
+    },
+    "exampleSynonym": {
+      "word": "hablador",
+      "text": "El hablador contó su viaje."
+    }
+  },
+  "consocio": {
+    "definition": "Persona que comparte un negocio con otro socio.",
+    "synonyms": [
+      "socio"
+    ],
+    "example": {
+      "word": "consocio",
+      "text": "El consocio revisó las cuentas."
+    },
+    "exampleSynonym": {
+      "word": "socio",
+      "text": "El socio revisó las cuentas."
+    }
+  },
+  "estimador": {
+    "definition": "Persona que calcula el valor probable de algo.",
+    "synonyms": [
+      "persona que calcula su valor"
+    ],
+    "example": {
+      "word": "estimador",
+      "text": "El estimador revisó el precio."
+    },
+    "exampleSynonym": {
+      "word": "persona que calcula su valor",
+      "text": "La persona que calcula su valor revisó el precio."
+    }
+  },
+  "ideologo": {
+    "definition": "Persona que desarrolla o defiende una ideología.",
+    "synonyms": [
+      "pensador político"
+    ],
+    "example": {
+      "word": "ideólogo",
+      "text": "El ideólogo explicó sus ideas."
+    },
+    "exampleSynonym": {
+      "word": "pensador político",
+      "text": "El pensador político explicó sus ideas."
+    }
+  },
+  "infractor": {
+    "definition": "Persona que incumple una ley o norma.",
+    "synonyms": [
+      "transgresor"
+    ],
+    "example": {
+      "word": "infractor",
+      "text": "El infractor recibió una multa."
+    },
+    "exampleSynonym": {
+      "word": "transgresor",
+      "text": "El transgresor recibió una multa."
+    }
+  },
+  "paleografo": {
+    "definition": "Persona que estudia la escritura antigua.",
+    "synonyms": [
+      "especialista en documentos antiguos"
+    ],
+    "example": {
+      "word": "paleógrafo",
+      "text": "El paleógrafo examinó el manuscrito."
+    },
+    "exampleSynonym": {
+      "word": "especialista en documentos antiguos",
+      "text": "El especialista en documentos antiguos examinó el manuscrito."
+    }
+  },
+  "suplantador": {
+    "definition": "Persona que se hace pasar por otra para engañar.",
+    "synonyms": [
+      "impostor"
+    ],
+    "example": {
+      "word": "suplantador",
+      "text": "El relato menciona al suplantador."
+    },
+    "exampleSynonym": {
+      "word": "impostor",
+      "text": "El relato menciona al impostor."
+    }
+  },
+  "viticultor": {
+    "definition": "Persona que cultiva plantas de uva.",
+    "synonyms": [
+      "cultivador de vid"
+    ],
+    "example": {
+      "word": "viticultor",
+      "text": "El viticultor revisó las uvas."
+    },
+    "exampleSynonym": {
+      "word": "cultivador de vid",
+      "text": "El cultivador de vid revisó las uvas."
+    }
+  },
+  "orientador": {
+    "definition": "Persona que aconseja y ayuda a encontrar soluciones.",
+    "synonyms": [
+      "asesor"
+    ],
+    "example": {
+      "word": "orientador",
+      "text": "El orientador explicó las opciones."
+    },
+    "exampleSynonym": {
+      "word": "asesor",
+      "text": "El asesor explicó las opciones."
+    }
+  },
+  "planificador": {
+    "definition": "Persona que organiza tareas con anticipación.",
+    "synonyms": [
+      "organizador"
+    ],
+    "example": {
+      "word": "planificador",
+      "text": "El planificador preparó el calendario."
+    },
+    "exampleSynonym": {
+      "word": "organizador",
+      "text": "El organizador preparó el calendario."
+    }
+  },
+  "revisor": {
+    "definition": "Persona que revisa un texto y señala errores.",
+    "synonyms": [
+      "corrector"
+    ],
+    "example": {
+      "word": "revisor",
+      "text": "El revisor corrigió el texto."
+    },
+    "exampleSynonym": {
+      "word": "corrector",
+      "text": "El corrector corrigió el texto."
+    }
+  },
+  "alfabetizador": {
+    "definition": "Persona que enseña a leer y escribir.",
+    "synonyms": [
+      "docente de alfabetización"
+    ],
+    "example": {
+      "word": "alfabetizador",
+      "text": "El alfabetizador preparó la clase."
+    },
+    "exampleSynonym": {
+      "word": "docente de alfabetización",
+      "text": "El docente de alfabetización preparó la clase."
+    }
+  },
+  "bibliotecologo": {
+    "definition": "Persona que organiza y ayuda a usar una biblioteca.",
+    "synonyms": [
+      "bibliotecario"
+    ],
+    "example": {
+      "word": "bibliotecólogo",
+      "text": "El bibliotecólogo ordenó los libros."
+    },
+    "exampleSynonym": {
+      "word": "bibliotecario",
+      "text": "El bibliotecario ordenó los libros."
+    }
+  },
+  "cirquero": {
+    "definition": "Persona que forma parte de una compañía de circo.",
+    "synonyms": [
+      "artista de circo"
+    ],
+    "example": {
+      "word": "cirquero",
+      "text": "El cirquero ensayó su número."
+    },
+    "exampleSynonym": {
+      "word": "artista de circo",
+      "text": "El artista de circo ensayó su número."
+    }
+  },
+  "colocutor": {
+    "definition": "Persona que conversa con otra.",
+    "synonyms": [
+      "interlocutor"
+    ],
+    "example": {
+      "word": "colocutor",
+      "text": "El colocutor escuchó la respuesta."
+    },
+    "exampleSynonym": {
+      "word": "interlocutor",
+      "text": "El interlocutor escuchó la respuesta."
+    }
+  },
+  "cooperador": {
+    "definition": "Persona que ayuda a realizar una tarea.",
+    "synonyms": [
+      "colaborador"
+    ],
+    "example": {
+      "word": "cooperador",
+      "text": "El cooperador preparó la sala."
+    },
+    "exampleSynonym": {
+      "word": "colaborador",
+      "text": "El colaborador preparó la sala."
+    }
+  },
+  "cooperante": {
+    "definition": "Persona que participa en tareas de ayuda o desarrollo.",
+    "synonyms": [
+      "trabajador humanitario"
+    ],
+    "example": {
+      "word": "cooperante",
+      "text": "El cooperante llegó al centro."
+    },
+    "exampleSynonym": {
+      "word": "trabajador humanitario",
+      "text": "El trabajador humanitario llegó al centro."
+    }
+  },
+  "delineante": {
+    "definition": "Persona que dibuja planos técnicos.",
+    "synonyms": [
+      "dibujante técnico"
+    ],
+    "example": {
+      "word": "delineante",
+      "text": "El delineante trazó el plano."
+    },
+    "exampleSynonym": {
+      "word": "dibujante técnico",
+      "text": "El dibujante técnico trazó el plano."
+    }
+  },
+  "descifrador": {
+    "definition": "Persona que entiende mensajes escritos en clave.",
+    "synonyms": [
+      "experto en códigos"
+    ],
+    "example": {
+      "word": "descifrador",
+      "text": "El descifrador leyó el mensaje."
+    },
+    "exampleSynonym": {
+      "word": "experto en códigos",
+      "text": "El experto en códigos leyó el mensaje."
+    }
+  },
+  "lanchero": {
+    "definition": "Persona que conduce una lancha.",
+    "synonyms": [
+      "patrón de lancha"
+    ],
+    "example": {
+      "word": "lanchero",
+      "text": "El lanchero llegó al puerto."
+    },
+    "exampleSynonym": {
+      "word": "patrón de lancha",
+      "text": "El patrón de lancha llegó al puerto."
+    }
+  },
+  "barografo": {
+    "definition": "Instrumento que registra los cambios de presión del aire.",
+    "synonyms": [
+      "registrador de presión atmosférica"
+    ],
+    "example": {
+      "word": "barógrafo",
+      "text": "El barógrafo registró la presión."
+    },
+    "exampleSynonym": {
+      "word": "registrador de presión atmosférica",
+      "text": "El registrador de presión atmosférica registró la presión."
+    }
+  },
+  "clitometro": {
+    "definition": "Instrumento que mide la inclinación del terreno.",
+    "synonyms": [
+      "medidor de pendientes"
+    ],
+    "example": {
+      "word": "clitómetro",
+      "text": "El clitómetro midió la pendiente."
+    },
+    "exampleSynonym": {
+      "word": "medidor de pendientes",
+      "text": "El medidor de pendientes midió la pendiente."
+    }
+  },
+  "dinamometro": {
+    "definition": "Instrumento que mide una fuerza.",
+    "synonyms": [
+      "medidor de fuerza"
+    ],
+    "example": {
+      "word": "dinamómetro",
+      "text": "El dinamómetro midió la fuerza."
+    },
+    "exampleSynonym": {
+      "word": "medidor de fuerza",
+      "text": "El medidor de fuerza midió la fuerza."
+    }
+  },
+  "oftalmoscopio": {
+    "definition": "Instrumento que permite examinar el interior del ojo.",
+    "synonyms": [
+      "instrumento óptico"
+    ],
+    "example": {
+      "word": "oftalmoscopio",
+      "text": "El médico usó el oftalmoscopio."
+    },
+    "exampleSynonym": {
+      "word": "instrumento óptico",
+      "text": "El médico usó el instrumento óptico."
+    }
+  },
+  "piezometro": {
+    "definition": "Instrumento que mide la presión del agua bajo tierra.",
+    "synonyms": [
+      "medidor de presión del agua"
+    ],
+    "example": {
+      "word": "piezómetro",
+      "text": "El piezómetro registró la presión."
+    },
+    "exampleSynonym": {
+      "word": "medidor de presión del agua",
+      "text": "El medidor de presión del agua registró el valor."
+    }
+  },
+  "psicrometro": {
+    "definition": "Instrumento que mide la humedad del aire con dos termómetros.",
+    "synonyms": [
+      "medidor de humedad del aire"
+    ],
+    "example": {
+      "word": "psicrómetro",
+      "text": "El psicrómetro midió la humedad."
+    },
+    "exampleSynonym": {
+      "word": "medidor de humedad del aire",
+      "text": "El medidor de humedad del aire midió la humedad."
+    }
+  },
+  "audiometro": {
+    "definition": "Instrumento que mide la capacidad de oír.",
+    "synonyms": [
+      "medidor de audición"
+    ],
+    "example": {
+      "word": "audiómetro",
+      "text": "El audiómetro registró la respuesta."
+    },
+    "exampleSynonym": {
+      "word": "medidor de audición",
+      "text": "El medidor de audición registró la respuesta."
+    }
+  }
+}
