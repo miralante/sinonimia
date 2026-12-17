@@ -1,0 +1,1402 @@
+{
+  "hipoteca": {
+    "definition": "Garantía de una deuda mediante una propiedad. También nombra el préstamo que tiene esa garantía.",
+    "synonyms": [
+      "préstamo hipotecario"
+    ],
+    "example": {
+      "word": "hipoteca",
+      "text": "Pidió una hipoteca para comprar la casa."
+    },
+    "exampleSynonym": {
+      "word": "préstamo hipotecario",
+      "text": "Pidió un préstamo hipotecario para comprar la casa."
+    }
+  },
+  "fianza": {
+    "definition": "Dinero o garantía que asegura el cumplimiento de una obligación.",
+    "synonyms": [
+      "garantía"
+    ],
+    "example": {
+      "word": "fianza",
+      "text": "Pagó la fianza del alquiler."
+    },
+    "exampleSynonym": {
+      "word": "garantía",
+      "text": "Pagó la garantía del alquiler."
+    }
+  },
+  "suministro": {
+    "definition": "Entrega de bienes o servicios necesarios. También puede nombrar lo que se entrega.",
+    "synonyms": [
+      "abastecimiento"
+    ],
+    "example": {
+      "word": "suministro",
+      "text": "Falló el suministro de agua."
+    },
+    "exampleSynonym": {
+      "word": "abastecimiento",
+      "text": "Falló el abastecimiento de agua."
+    }
+  },
+  "desahucio": {
+    "definition": "Desalojo legal de una vivienda. Puede ocurrir si no se paga el alquiler.",
+    "synonyms": [
+      "desalojo"
+    ],
+    "example": {
+      "word": "desahucio",
+      "text": "El juzgado ordenó el desahucio."
+    },
+    "exampleSynonym": {
+      "word": "desalojo",
+      "text": "El juzgado ordenó el desalojo."
+    }
+  },
+  "catastro": {
+    "definition": "Registro oficial de inmuebles y terrenos. Incluye datos sobre sus características y titulares.",
+    "synonyms": [
+      "registro de inmuebles"
+    ],
+    "example": {
+      "word": "catastro",
+      "text": "Consultó el catastro."
+    },
+    "exampleSynonym": {
+      "word": "registro de inmuebles",
+      "text": "Consultó el registro de inmuebles."
+    }
+  },
+  "cedula-habitabilidad": {
+    "definition": "Documento que acredita que una vivienda cumple los requisitos para habitarla.",
+    "synonyms": [
+      "certificado de habitabilidad"
+    ],
+    "example": {
+      "word": "cédula de habitabilidad",
+      "text": "Solicitó la cédula de habitabilidad."
+    },
+    "exampleSynonym": {
+      "word": "certificado de habitabilidad",
+      "text": "Solicitó el certificado de habitabilidad."
+    }
+  },
+  "nomina": {
+    "definition": "Documento que muestra el sueldo y los descuentos del trabajo.",
+    "synonyms": [
+      "recibo de sueldo"
+    ],
+    "example": {
+      "word": "nómina",
+      "text": "Revisó su nómina."
+    },
+    "exampleSynonym": {
+      "word": "recibo de sueldo",
+      "text": "Revisó su recibo de sueldo."
+    }
+  },
+  "poder-notarial": {
+    "definition": "Documento firmado ante notario que permite actuar en nombre de otra persona.",
+    "synonyms": [
+      "autorización notarial"
+    ],
+    "example": {
+      "word": "poder notarial",
+      "text": "Preparó un poder notarial."
+    },
+    "exampleSynonym": {
+      "word": "autorización notarial",
+      "text": "Preparó una autorización notarial."
+    }
+  },
+  "responsabilidad-civil": {
+    "definition": "Deber legal de reparar un daño causado a otra persona.",
+    "synonyms": [
+      "deber de reparar un daño"
+    ],
+    "example": {
+      "word": "responsabilidad civil",
+      "text": "Reconoció su responsabilidad civil."
+    },
+    "exampleSynonym": {
+      "word": "deber de reparar un daño",
+      "text": "Reconoció su deber de reparar un daño."
+    }
+  },
+  "responsabilidad-penal": {
+    "definition": "Deber de responder ante la ley por un delito cometido.",
+    "synonyms": [
+      "responsabilidad por un delito"
+    ],
+    "example": {
+      "word": "responsabilidad penal",
+      "text": "Analizaron su responsabilidad penal."
+    },
+    "exampleSynonym": {
+      "word": "responsabilidad por un delito",
+      "text": "Analizaron su responsabilidad por un delito."
+    }
+  },
+  "reclamacion": {
+    "definition": "Petición formal para resolver un problema o defender un derecho.",
+    "synonyms": [
+      "queja formal"
+    ],
+    "example": {
+      "word": "reclamación",
+      "text": "Presentó una reclamación."
+    },
+    "exampleSynonym": {
+      "word": "queja formal",
+      "text": "Presentó una queja formal."
+    }
+  },
+  "aforo": {
+    "definition": "Número máximo de personas que admite un lugar.",
+    "synonyms": [
+      "capacidad máxima"
+    ],
+    "example": {
+      "word": "aforo",
+      "text": "El local alcanzó su aforo."
+    },
+    "exampleSynonym": {
+      "word": "capacidad máxima",
+      "text": "El local alcanzó su capacidad máxima."
+    }
+  },
+  "extravio": {
+    "definition": "Pérdida de algo cuyo paradero se desconoce.",
+    "synonyms": [
+      "pérdida"
+    ],
+    "example": {
+      "word": "extravío",
+      "text": "Denunció el extravío del bolso."
+    },
+    "exampleSynonym": {
+      "word": "pérdida",
+      "text": "Denunció la pérdida del bolso."
+    }
+  },
+  "pension-alojamiento": {
+    "definition": "Casa de alojamiento que ofrece habitaciones. Algunas también dan comidas.",
+    "synonyms": [
+      "casa de huéspedes"
+    ],
+    "example": {
+      "word": "pensión de huéspedes",
+      "text": "Se alojó en una pensión de huéspedes."
+    },
+    "exampleSynonym": {
+      "word": "casa de huéspedes",
+      "text": "Se alojó en una casa de huéspedes."
+    }
+  },
+  "colonoscopia": {
+    "definition": "Prueba para mirar por dentro el intestino grueso con una cámara.",
+    "synonyms": [
+      "exploración del colon"
+    ],
+    "example": {
+      "word": "colonoscopia",
+      "text": "Le hicieron una colonoscopia."
+    },
+    "exampleSynonym": {
+      "word": "exploración del colon",
+      "text": "Le hicieron una exploración del colon."
+    }
+  },
+  "inyeccion": {
+    "definition": "Entrada de una sustancia en el cuerpo mediante una aguja.",
+    "synonyms": [
+      "administración con aguja"
+    ],
+    "example": {
+      "word": "inyección",
+      "text": "Recibió una inyección."
+    },
+    "exampleSynonym": {
+      "word": "administración con aguja",
+      "text": "Recibió una administración con aguja."
+    }
+  },
+  "radiografia": {
+    "definition": "Imagen del interior del cuerpo obtenida con rayos X.",
+    "synonyms": [
+      "imagen de rayos X"
+    ],
+    "example": {
+      "word": "radiografía",
+      "text": "Revisó la radiografía."
+    },
+    "exampleSynonym": {
+      "word": "imagen de rayos X",
+      "text": "Revisó la imagen de rayos X."
+    }
+  },
+  "heredar": {
+    "definition": "Recibir bienes de alguien que murió.",
+    "synonyms": [
+      "recibir una herencia"
+    ],
+    "example": {
+      "word": "heredar",
+      "text": "Esperaba heredar la casa."
+    },
+    "exampleSynonym": {
+      "word": "recibir una herencia",
+      "text": "Esperaba recibir una herencia."
+    }
+  },
+  "tutela": {
+    "definition": "Responsabilidad legal de cuidar a una persona que necesita protección.",
+    "synonyms": [
+      "guarda legal"
+    ],
+    "example": {
+      "word": "tutela",
+      "text": "Asumió la tutela del menor."
+    },
+    "exampleSynonym": {
+      "word": "guarda legal",
+      "text": "Asumió la guarda legal del menor."
+    }
+  },
+  "curatela": {
+    "definition": "Apoyo legal para que una persona tome decisiones sobre sus asuntos.",
+    "synonyms": [
+      "apoyo legal"
+    ],
+    "example": {
+      "word": "curatela",
+      "text": "Solicitó la curatela."
+    },
+    "exampleSynonym": {
+      "word": "apoyo legal",
+      "text": "Solicitó el apoyo legal."
+    }
+  },
+  "custodia": {
+    "definition": "Cuidado de un hijo que corresponde a una persona tras una separación.",
+    "synonyms": [
+      "guarda del hijo"
+    ],
+    "example": {
+      "word": "custodia",
+      "text": "Acordaron la custodia del hijo."
+    },
+    "exampleSynonym": {
+      "word": "guarda del hijo",
+      "text": "Acordaron la guarda del hijo."
+    }
+  },
+  "detencion": {
+    "definition": "Privación de libertad de una persona, normalmente por orden legal.",
+    "synonyms": [
+      "arresto"
+    ],
+    "example": {
+      "word": "detención",
+      "text": "Informaron de la detención."
+    },
+    "exampleSynonym": {
+      "word": "arresto",
+      "text": "Informaron del arresto."
+    }
+  },
+  "nota-simple": {
+    "definition": "Informe del registro sobre un inmueble y sus cargas.",
+    "synonyms": [
+      "informe registral"
+    ],
+    "example": {
+      "word": "nota simple",
+      "text": "Pidió una nota simple."
+    },
+    "exampleSynonym": {
+      "word": "informe registral",
+      "text": "Pidió un informe registral."
+    }
+  },
+  "registro-propiedad": {
+    "definition": "Oficina pública donde se inscriben derechos sobre inmuebles.",
+    "synonyms": [
+      "registro inmobiliario"
+    ],
+    "example": {
+      "word": "registro de la propiedad",
+      "text": "Acudió al registro de la propiedad."
+    },
+    "exampleSynonym": {
+      "word": "registro inmobiliario",
+      "text": "Acudió al registro inmobiliario."
+    }
+  },
+  "tasacion": {
+    "definition": "Cálculo del valor de un bien o servicio.",
+    "synonyms": [
+      "valoración"
+    ],
+    "example": {
+      "word": "tasación",
+      "text": "Pidió una tasación de la casa."
+    },
+    "exampleSynonym": {
+      "word": "valoración",
+      "text": "Pidió una valoración de la casa."
+    }
+  },
+  "vicios-ocultos": {
+    "definition": "Defectos importantes que no se ven al comprar un bien.",
+    "synonyms": [
+      "defectos ocultos"
+    ],
+    "example": {
+      "word": "vicios ocultos",
+      "text": "Encontró vicios ocultos en la casa."
+    },
+    "exampleSynonym": {
+      "word": "defectos ocultos",
+      "text": "Encontró defectos ocultos en la casa."
+    }
+  },
+  "reforma": {
+    "definition": "Cambio de una ley, norma o sistema.",
+    "synonyms": [
+      "modificación"
+    ],
+    "example": {
+      "word": "reforma",
+      "text": "Propuso una reforma de la ley."
+    },
+    "exampleSynonym": {
+      "word": "modificación",
+      "text": "Propuso una modificación de la ley."
+    }
+  },
+  "garantia": {
+    "definition": "Compromiso de responder si algo falla. Puede incluir reparar o cambiar un producto.",
+    "synonyms": [
+      "protección"
+    ],
+    "example": {
+      "word": "garantía",
+      "text": "El producto tiene garantía."
+    },
+    "exampleSynonym": {
+      "word": "protección",
+      "text": "El producto tiene protección."
+    }
+  },
+  "ingreso": {
+    "definition": "Dinero que una persona o entidad recibe en un periodo.",
+    "synonyms": [
+      "renta"
+    ],
+    "example": {
+      "word": "ingreso",
+      "text": "Declaró su ingreso mensual."
+    },
+    "exampleSynonym": {
+      "word": "renta",
+      "text": "Declaró su renta mensual."
+    }
+  },
+  "solicitud": {
+    "definition": "Petición a una persona o entidad. También es el escrito que la presenta.",
+    "synonyms": [
+      "petición"
+    ],
+    "example": {
+      "word": "solicitud",
+      "text": "Presentó una solicitud de ayuda."
+    },
+    "exampleSynonym": {
+      "word": "petición",
+      "text": "Presentó una petición de ayuda."
+    }
+  },
+  "carta-certificada": {
+    "definition": "Carta cuyo envío y entrega quedan registrados.",
+    "synonyms": [
+      "envío certificado"
+    ],
+    "example": {
+      "word": "carta certificada",
+      "text": "Mandó una carta certificada."
+    },
+    "exampleSynonym": {
+      "word": "envío certificado",
+      "text": "Mandó un envío certificado."
+    }
+  },
+  "certificado-empadronamiento": {
+    "definition": "Documento del ayuntamiento que acredita dónde estás empadronado.",
+    "synonyms": [
+      "justificante del padrón"
+    ],
+    "example": {
+      "word": "certificado de empadronamiento",
+      "text": "Pidió un certificado de empadronamiento."
+    },
+    "exampleSynonym": {
+      "word": "justificante del padrón",
+      "text": "Pidió un justificante del padrón."
+    }
+  },
+  "expediente": {
+    "definition": "Conjunto ordenado de documentos sobre un asunto o una persona.",
+    "synonyms": [
+      "archivo"
+    ],
+    "example": {
+      "word": "expediente",
+      "text": "Abrió el expediente del caso."
+    },
+    "exampleSynonym": {
+      "word": "archivo",
+      "text": "Abrió el archivo del caso."
+    }
+  },
+  "padron": {
+    "definition": "Registro oficial de las personas que viven en un municipio.",
+    "synonyms": [
+      "registro municipal"
+    ],
+    "example": {
+      "word": "padrón",
+      "text": "Consultó el padrón."
+    },
+    "exampleSynonym": {
+      "word": "registro municipal",
+      "text": "Consultó el registro municipal."
+    }
+  },
+  "seguridad-social": {
+    "definition": "Sistema público de protección que ofrece prestaciones como pensiones.",
+    "synonyms": [
+      "sistema público de protección social"
+    ],
+    "example": {
+      "word": "Seguridad Social",
+      "text": "Se inscribió en la Seguridad Social."
+    },
+    "exampleSynonym": {
+      "word": "sistema público de protección social",
+      "text": "Se inscribió en el sistema público de protección social."
+    }
+  },
+  "clausula": {
+    "definition": "Condición escrita en un contrato u otro documento.",
+    "synonyms": [
+      "condición"
+    ],
+    "example": {
+      "word": "cláusula",
+      "text": "Leyó la cláusula del contrato."
+    },
+    "exampleSynonym": {
+      "word": "condición",
+      "text": "Leyó la condición del contrato."
+    }
+  },
+  "renovar-contrato": {
+    "definition": "Hacer que un contrato siga vigente durante otro periodo.",
+    "synonyms": [
+      "prorrogar"
+    ],
+    "example": {
+      "word": "renovar el contrato",
+      "text": "Decidieron renovar el contrato."
+    },
+    "exampleSynonym": {
+      "word": "prorrogar",
+      "text": "Decidieron prorrogar el contrato."
+    }
+  },
+  "despido-improcedente": {
+    "definition": "Despido que un juez considera injustificado o que incumple requisitos legales.",
+    "synonyms": [
+      "despido injustificado"
+    ],
+    "example": {
+      "word": "despido improcedente",
+      "text": "Reclamó por su despido improcedente."
+    },
+    "exampleSynonym": {
+      "word": "despido injustificado",
+      "text": "Reclamó por su despido injustificado."
+    }
+  },
+  "despido-procedente": {
+    "definition": "Despido que se considera justificado y cumple los requisitos legales.",
+    "synonyms": [
+      "despido justificado"
+    ],
+    "example": {
+      "word": "despido procedente",
+      "text": "El juez declaró el despido procedente."
+    },
+    "exampleSynonym": {
+      "word": "despido justificado",
+      "text": "El juez confirmó el despido justificado."
+    }
+  },
+  "excedencia": {
+    "definition": "Periodo en que una persona deja temporalmente su trabajo. Las condiciones para volver dependen del tipo de excedencia.",
+    "synonyms": [
+      "permiso laboral"
+    ],
+    "example": {
+      "word": "excedencia",
+      "text": "Pidió una excedencia."
+    },
+    "exampleSynonym": {
+      "word": "permiso laboral",
+      "text": "Pidió un permiso laboral."
+    }
+  },
+  "cambio-turno": {
+    "definition": "Intercambio de horarios de trabajo entre personas.",
+    "synonyms": [
+      "intercambio de turno"
+    ],
+    "example": {
+      "word": "cambio de turno",
+      "text": "Acordaron un cambio de turno."
+    },
+    "exampleSynonym": {
+      "word": "intercambio de turno",
+      "text": "Acordaron un intercambio de turno."
+    }
+  },
+  "turno-noche": {
+    "definition": "Horario de trabajo que se realiza durante la noche.",
+    "synonyms": [
+      "turno nocturno"
+    ],
+    "example": {
+      "word": "turno de noche",
+      "text": "Le tocó el turno de noche."
+    },
+    "exampleSynonym": {
+      "word": "turno nocturno",
+      "text": "Le tocó el turno nocturno."
+    }
+  },
+  "cita-oficina": {
+    "definition": "Día y hora reservados para recibir atención en una oficina.",
+    "synonyms": [
+      "cita previa"
+    ],
+    "example": {
+      "word": "cita en la oficina",
+      "text": "Pidió una cita en la oficina."
+    },
+    "exampleSynonym": {
+      "word": "cita previa",
+      "text": "Pidió una cita previa en la oficina."
+    }
+  },
+  "comunicacion-oficial": {
+    "definition": "Aviso o mensaje emitido por una autoridad o entidad oficial.",
+    "synonyms": [
+      "aviso oficial"
+    ],
+    "example": {
+      "word": "comunicación oficial",
+      "text": "Recibió una comunicación oficial."
+    },
+    "exampleSynonym": {
+      "word": "aviso oficial",
+      "text": "Recibió un aviso oficial."
+    }
+  },
+  "domicilio-fiscal": {
+    "definition": "Dirección que alguien declara a Hacienda para sus asuntos fiscales.",
+    "synonyms": [
+      "dirección fiscal"
+    ],
+    "example": {
+      "word": "domicilio fiscal",
+      "text": "Cambió su domicilio fiscal."
+    },
+    "exampleSynonym": {
+      "word": "dirección fiscal",
+      "text": "Cambió su dirección fiscal."
+    }
+  },
+  "cif": {
+    "definition": "Código usado para identificar a una empresa ante Hacienda. Hoy se llama NIF.",
+    "synonyms": [
+      "identificación fiscal"
+    ],
+    "example": {
+      "word": "CIF",
+      "text": "Anotó el CIF de la empresa."
+    },
+    "exampleSynonym": {
+      "word": "identificación fiscal",
+      "text": "Anotó la identificación fiscal de la empresa."
+    }
+  },
+  "certificado-digital": {
+    "definition": "Archivo electrónico que acredita una identidad y permite realizar trámites por internet.",
+    "synonyms": [
+      "certificado electrónico"
+    ],
+    "example": {
+      "word": "certificado digital",
+      "text": "Usó su certificado digital."
+    },
+    "exampleSynonym": {
+      "word": "certificado electrónico",
+      "text": "Usó su certificado electrónico."
+    }
+  },
+  "codigo-sms": {
+    "definition": "Número enviado por mensaje para confirmar una operación.",
+    "synonyms": [
+      "número de confirmación"
+    ],
+    "example": {
+      "word": "código por SMS",
+      "text": "Introdujo el código por SMS."
+    },
+    "exampleSynonym": {
+      "word": "número de confirmación",
+      "text": "Introdujo el número de confirmación."
+    }
+  },
+  "renovar-dni": {
+    "definition": "Pedir un DNI nuevo cuando caduca o se dan otras circunstancias.",
+    "synonyms": [
+      "renovar el documento"
+    ],
+    "example": {
+      "word": "renovar el DNI",
+      "text": "Fue a renovar el DNI."
+    },
+    "exampleSynonym": {
+      "word": "renovar el documento",
+      "text": "Fue a renovar el documento."
+    }
+  },
+  "dni-electronico": {
+    "definition": "Documento español de identidad con un chip para identificarse y firmar electrónicamente.",
+    "synonyms": [
+      "DNIe"
+    ],
+    "example": {
+      "word": "DNI electrónico",
+      "text": "Usó el DNI electrónico."
+    },
+    "exampleSynonym": {
+      "word": "DNIe",
+      "text": "Usó el DNIe."
+    }
+  },
+  "nif": {
+    "definition": "Número que identifica a una persona o entidad ante Hacienda en España.",
+    "synonyms": [
+      "número de identificación fiscal"
+    ],
+    "example": {
+      "word": "NIF",
+      "text": "Escribió su NIF."
+    },
+    "exampleSynonym": {
+      "word": "número de identificación fiscal",
+      "text": "Escribió su número de identificación fiscal."
+    }
+  },
+  "justificar": {
+    "definition": "Dar razones o pruebas para mostrar que algo es válido.",
+    "synonyms": [
+      "fundamentar"
+    ],
+    "example": {
+      "word": "justificar",
+      "text": "Debe justificar su decisión."
+    },
+    "exampleSynonym": {
+      "word": "fundamentar",
+      "text": "Debe fundamentar su decisión."
+    }
+  },
+  "recurso-alzada": {
+    "definition": "Petición para que una autoridad superior revise una decisión administrativa.",
+    "synonyms": [
+      "revisión ante una autoridad superior"
+    ],
+    "example": {
+      "word": "recurso de alzada",
+      "text": "Presentó un recurso de alzada."
+    },
+    "exampleSynonym": {
+      "word": "revisión ante una autoridad superior",
+      "text": "Pidió una revisión ante una autoridad superior."
+    }
+  },
+  "copia-compulsada": {
+    "definition": "Copia cuya coincidencia con el original ha sido comprobada oficialmente.",
+    "synonyms": [
+      "copia cotejada"
+    ],
+    "example": {
+      "word": "copia compulsada",
+      "text": "Entregó una copia compulsada."
+    },
+    "exampleSynonym": {
+      "word": "copia cotejada",
+      "text": "Entregó una copia cotejada."
+    }
+  },
+  "covid": {
+    "definition": "Enfermedad causada por el coronavirus SARS-CoV-2. Puede causar fiebre y tos.",
+    "synonyms": [
+      "enfermedad por coronavirus"
+    ],
+    "example": {
+      "word": "COVID",
+      "text": "Tuvo COVID."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad por coronavirus",
+      "text": "Tuvo la enfermedad por coronavirus."
+    }
+  },
+  "gripe-a": {
+    "definition": "Gripe causada por un virus de tipo A.",
+    "synonyms": [
+      "influenza A"
+    ],
+    "example": {
+      "word": "gripe A",
+      "text": "Diagnosticaron gripe A."
+    },
+    "exampleSynonym": {
+      "word": "influenza A",
+      "text": "Diagnosticaron influenza A."
+    }
+  },
+  "neumonia": {
+    "definition": "Inflamación del pulmón, normalmente causada por una infección.",
+    "synonyms": [
+      "infección pulmonar"
+    ],
+    "example": {
+      "word": "neumonía",
+      "text": "Le diagnosticaron neumonía."
+    },
+    "exampleSynonym": {
+      "word": "infección pulmonar",
+      "text": "Le diagnosticaron una infección pulmonar."
+    }
+  },
+  "estrenimiento": {
+    "definition": "Dificultad para evacuar las heces o hacerlo con poca frecuencia.",
+    "synonyms": [
+      "dificultad para evacuar"
+    ],
+    "example": {
+      "word": "estreñimiento",
+      "text": "Consultó por el estreñimiento."
+    },
+    "exampleSynonym": {
+      "word": "dificultad para evacuar",
+      "text": "Consultó por su dificultad para evacuar."
+    }
+  },
+  "transplante": {
+    "definition": "Traslado de un órgano, tejido o planta a otro lugar. También se escribe «trasplante».",
+    "synonyms": [
+      "trasplante"
+    ],
+    "example": {
+      "word": "trasplante",
+      "text": "Esperaba un trasplante."
+    },
+    "exampleSynonym": {
+      "word": "trasplante",
+      "text": "Esperaba un trasplante."
+    }
+  },
+  "transfusion": {
+    "definition": "Paso de sangre o sus componentes por una vena.",
+    "synonyms": [
+      "transfusión sanguínea"
+    ],
+    "example": {
+      "word": "transfusión",
+      "text": "Recibió una transfusión."
+    },
+    "exampleSynonym": {
+      "word": "transfusión sanguínea",
+      "text": "Recibió una transfusión sanguínea."
+    }
+  },
+  "radioterapia": {
+    "definition": "Tratamiento que usa radiación para destruir células enfermas.",
+    "synonyms": [
+      "tratamiento con radiación"
+    ],
+    "example": {
+      "word": "radioterapia",
+      "text": "Recibió radioterapia."
+    },
+    "exampleSynonym": {
+      "word": "tratamiento con radiación",
+      "text": "Recibió tratamiento con radiación."
+    }
+  },
+  "quimioterapia": {
+    "definition": "Tratamiento con medicamentos que actúan contra células enfermas, especialmente en el cáncer.",
+    "synonyms": [
+      "tratamiento con medicamentos"
+    ],
+    "example": {
+      "word": "quimioterapia",
+      "text": "Recibió quimioterapia."
+    },
+    "exampleSynonym": {
+      "word": "tratamiento con medicamentos",
+      "text": "Recibió tratamiento con medicamentos."
+    }
+  },
+  "oncologo": {
+    "definition": "Médico especializado en el diagnóstico y tratamiento del cáncer.",
+    "synonyms": [
+      "cancerólogo"
+    ],
+    "example": {
+      "word": "oncólogo",
+      "text": "Consultó al oncólogo."
+    },
+    "exampleSynonym": {
+      "word": "cancerólogo",
+      "text": "Consultó al cancerólogo."
+    }
+  },
+  "alergia-alimentaria": {
+    "definition": "Reacción del sistema de defensas a un alimento.",
+    "synonyms": [
+      "alergia a un alimento"
+    ],
+    "example": {
+      "word": "alergia alimentaria",
+      "text": "Tiene una alergia alimentaria."
+    },
+    "exampleSynonym": {
+      "word": "alergia a un alimento",
+      "text": "Tiene alergia a un alimento."
+    }
+  },
+  "jornada-partida": {
+    "definition": "Horario de trabajo dividido por una pausa larga.",
+    "synonyms": [
+      "jornada con pausa larga"
+    ],
+    "example": {
+      "word": "jornada partida",
+      "text": "Tiene jornada partida."
+    },
+    "exampleSynonym": {
+      "word": "jornada con pausa larga",
+      "text": "Tiene una jornada con pausa larga."
+    }
+  },
+  "jornada-continua": {
+    "definition": "Horario de trabajo que se realiza seguido, sin una pausa larga.",
+    "synonyms": [
+      "jornada seguida"
+    ],
+    "example": {
+      "word": "jornada continua",
+      "text": "Tiene jornada continua."
+    },
+    "exampleSynonym": {
+      "word": "jornada seguida",
+      "text": "Tiene una jornada seguida."
+    }
+  },
+  "contrato-formacion": {
+    "definition": "Contrato que combina trabajo y formación para aprender una profesión.",
+    "synonyms": [
+      "contrato para aprender"
+    ],
+    "example": {
+      "word": "contrato de formación",
+      "text": "Firmó un contrato de formación."
+    },
+    "exampleSynonym": {
+      "word": "contrato para aprender",
+      "text": "Firmó un contrato para aprender."
+    }
+  },
+  "antiguedad": {
+    "definition": "Tiempo que alguien lleva en una empresa o puesto.",
+    "synonyms": [
+      "tiempo trabajado"
+    ],
+    "example": {
+      "word": "antigüedad",
+      "text": "Reconocieron su antigüedad."
+    },
+    "exampleSynonym": {
+      "word": "tiempo trabajado",
+      "text": "Reconocieron el tiempo trabajado."
+    }
+  },
+  "productividad": {
+    "definition": "Cantidad que se produce con los recursos y el tiempo disponibles.",
+    "synonyms": [
+      "rendimiento"
+    ],
+    "example": {
+      "word": "productividad",
+      "text": "Aumentó la productividad del equipo."
+    },
+    "exampleSynonym": {
+      "word": "rendimiento",
+      "text": "Aumentó el rendimiento del equipo."
+    }
+  },
+  "absentismo": {
+    "definition": "Faltas repetidas al trabajo o a otra actividad habitual.",
+    "synonyms": [
+      "faltas al trabajo"
+    ],
+    "example": {
+      "word": "absentismo",
+      "text": "Estudiaron el absentismo laboral."
+    },
+    "exampleSynonym": {
+      "word": "faltas al trabajo",
+      "text": "Estudiaron las faltas al trabajo."
+    }
+  },
+  "mobbing": {
+    "definition": "Acoso psicológico repetido contra alguien en su trabajo.",
+    "synonyms": [
+      "acoso laboral"
+    ],
+    "example": {
+      "word": "mobbing",
+      "text": "Denunció el mobbing."
+    },
+    "exampleSynonym": {
+      "word": "acoso laboral",
+      "text": "Denunció el acoso laboral."
+    }
+  },
+  "incorporarse": {
+    "definition": "Empezar a formar parte de un grupo o comenzar un trabajo.",
+    "synonyms": [
+      "integrarse"
+    ],
+    "example": {
+      "word": "incorporarse",
+      "text": "Decidió incorporarse al equipo."
+    },
+    "exampleSynonym": {
+      "word": "integrarse",
+      "text": "Decidió integrarse en el equipo."
+    }
+  },
+  "demanda-judicial": {
+    "definition": "Petición presentada a un juez para que resuelva un asunto.",
+    "synonyms": [
+      "petición judicial"
+    ],
+    "example": {
+      "word": "demanda judicial",
+      "text": "Presentó una demanda judicial."
+    },
+    "exampleSynonym": {
+      "word": "petición judicial",
+      "text": "Presentó una petición judicial."
+    }
+  },
+  "prescripcion": {
+    "definition": "Norma o indicación que establece qué debe hacerse. También puede indicar una receta médica.",
+    "synonyms": [
+      "indicación"
+    ],
+    "example": {
+      "word": "prescripción",
+      "text": "Siguió la prescripción médica."
+    },
+    "exampleSynonym": {
+      "word": "indicación",
+      "text": "Siguió la indicación médica."
+    }
+  },
+  "constitucion": {
+    "definition": "Ley principal de un país. Explica cómo se organiza el Estado y recoge derechos.",
+    "synonyms": [
+      "ley fundamental"
+    ],
+    "example": {
+      "word": "Constitución",
+      "text": "Leyó la Constitución."
+    },
+    "exampleSynonym": {
+      "word": "ley fundamental",
+      "text": "Leyó la ley fundamental."
+    }
+  },
+  "ley": {
+    "definition": "Regla oficial que ordena, permite o prohíbe algo.",
+    "synonyms": [
+      "norma jurídica"
+    ],
+    "example": {
+      "word": "ley",
+      "text": "Se aprobó una ley."
+    },
+    "exampleSynonym": {
+      "word": "norma jurídica",
+      "text": "Se aprobó una norma jurídica."
+    }
+  },
+  "categoria-profesional": {
+    "definition": "Clasificación de un puesto según sus tareas y responsabilidades.",
+    "synonyms": [
+      "nivel profesional"
+    ],
+    "example": {
+      "word": "categoría profesional",
+      "text": "Revisó su categoría profesional."
+    },
+    "exampleSynonym": {
+      "word": "nivel profesional",
+      "text": "Revisó su nivel profesional."
+    }
+  },
+  "comite-empresa": {
+    "definition": "Grupo elegido por los trabajadores para representar sus intereses ante la empresa.",
+    "synonyms": [
+      "representación de los trabajadores"
+    ],
+    "example": {
+      "word": "comité de empresa",
+      "text": "Consultó al comité de empresa."
+    },
+    "exampleSynonym": {
+      "word": "representación de los trabajadores",
+      "text": "Consultó a la representación de los trabajadores."
+    }
+  },
+  "tasa": {
+    "definition": "Pago que una administración cobra por ciertos servicios o trámites.",
+    "synonyms": [
+      "pago por un trámite"
+    ],
+    "example": {
+      "word": "tasa",
+      "text": "Pagó la tasa del trámite."
+    },
+    "exampleSynonym": {
+      "word": "pago por un trámite",
+      "text": "Hizo el pago por un trámite."
+    }
+  },
+  "modelo": {
+    "definition": "Ejemplo que sirve para imitar o reproducir algo.",
+    "synonyms": [
+      "prototipo"
+    ],
+    "example": {
+      "word": "modelo",
+      "text": "Presentó un modelo de la pieza."
+    },
+    "exampleSynonym": {
+      "word": "prototipo",
+      "text": "Presentó un prototipo de la pieza."
+    }
+  },
+  "presencial": {
+    "definition": "Que requiere estar físicamente en el lugar.",
+    "synonyms": [
+      "en persona"
+    ],
+    "example": {
+      "word": "presencial",
+      "text": "Asistió a una clase presencial."
+    },
+    "exampleSynonym": {
+      "word": "en persona",
+      "text": "Asistió a una clase en persona."
+    }
+  },
+  "telematico": {
+    "definition": "Que se realiza mediante redes informáticas o de comunicación.",
+    "synonyms": [
+      "por internet"
+    ],
+    "example": {
+      "word": "telemático",
+      "text": "Presentó un trámite telemático."
+    },
+    "exampleSynonym": {
+      "word": "por internet",
+      "text": "Presentó un trámite por internet."
+    }
+  },
+  "firma-digital": {
+    "definition": "Datos electrónicos que permiten comprobar quién firmó y si cambió el documento.",
+    "synonyms": [
+      "firma electrónica"
+    ],
+    "example": {
+      "word": "firma digital",
+      "text": "Usó una firma digital."
+    },
+    "exampleSynonym": {
+      "word": "firma electrónica",
+      "text": "Usó una firma electrónica."
+    }
+  },
+  "anexar": {
+    "definition": "Adjuntar algo a un documento principal.",
+    "synonyms": [
+      "adjuntar"
+    ],
+    "example": {
+      "word": "anexar",
+      "text": "Decidió anexar la copia."
+    },
+    "exampleSynonym": {
+      "word": "adjuntar",
+      "text": "Decidió adjuntar la copia."
+    }
+  },
+  "plazo-admin": {
+    "definition": "Tiempo disponible para completar un trámite ante una administración.",
+    "synonyms": [
+      "periodo para el trámite"
+    ],
+    "example": {
+      "word": "plazo administrativo",
+      "text": "Terminó el plazo administrativo."
+    },
+    "exampleSynonym": {
+      "word": "periodo para el trámite",
+      "text": "Terminó el periodo para el trámite."
+    }
+  },
+  "sede-electronica": {
+    "definition": "Sitio web oficial de una administración para realizar trámites y recibir comunicaciones.",
+    "synonyms": [
+      "portal oficial"
+    ],
+    "example": {
+      "word": "sede electrónica",
+      "text": "Entró en la sede electrónica."
+    },
+    "exampleSynonym": {
+      "word": "portal oficial",
+      "text": "Entró en el portal oficial."
+    }
+  },
+  "carnet-conducir": {
+    "definition": "Documento que acredita que puedes conducir ciertos vehículos.",
+    "synonyms": [
+      "permiso de conducir"
+    ],
+    "example": {
+      "word": "carnet de conducir",
+      "text": "Renovó su carnet de conducir."
+    },
+    "exampleSynonym": {
+      "word": "permiso de conducir",
+      "text": "Renovó su permiso de conducir."
+    }
+  },
+  "cefalea-tensional": {
+    "definition": "Dolor de cabeza que suele sentirse como presión o tensión.",
+    "synonyms": [
+      "dolor de cabeza por tensión"
+    ],
+    "example": {
+      "word": "cefalea tensional",
+      "text": "Consultó por la cefalea tensional."
+    },
+    "exampleSynonym": {
+      "word": "dolor de cabeza por tensión",
+      "text": "Consultó por el dolor de cabeza por tensión."
+    }
+  },
+  "pediatra": {
+    "definition": "Médico que atiende la salud de bebés, niños y adolescentes.",
+    "synonyms": [
+      "especialista en pediatría"
+    ],
+    "example": {
+      "word": "pediatra",
+      "text": "Visitó al pediatra."
+    },
+    "exampleSynonym": {
+      "word": "especialista en pediatría",
+      "text": "Visitó al especialista en pediatría."
+    }
+  },
+  "cardiologo": {
+    "definition": "Médico especializado en el corazón y sus enfermedades.",
+    "synonyms": [
+      "médico del corazón"
+    ],
+    "example": {
+      "word": "cardiólogo",
+      "text": "Consultó al cardiólogo."
+    },
+    "exampleSynonym": {
+      "word": "médico del corazón",
+      "text": "Consultó al médico del corazón."
+    }
+  },
+  "fiscal": {
+    "definition": "Persona que representa al interés público en un proceso judicial. En casos penales puede presentar acusaciones.",
+    "synonyms": [
+      "representante del interés público"
+    ],
+    "example": {
+      "word": "fiscal",
+      "text": "El fiscal presentó sus argumentos."
+    },
+    "exampleSynonym": {
+      "word": "representante del interés público",
+      "text": "El representante del interés público presentó sus argumentos."
+    }
+  },
+  "auto-judicial": {
+    "definition": "Decisión de un juez sobre una cuestión de un proceso.",
+    "synonyms": [
+      "resolución judicial"
+    ],
+    "example": {
+      "word": "auto judicial",
+      "text": "Leyó el auto judicial."
+    },
+    "exampleSynonym": {
+      "word": "resolución judicial",
+      "text": "Leyó la resolución judicial."
+    }
+  },
+  "testimonio": {
+    "definition": "Relato de alguien sobre lo que sabe o presenció. También puede servir como prueba.",
+    "synonyms": [
+      "declaración"
+    ],
+    "example": {
+      "word": "testimonio",
+      "text": "Escuchó el testimonio de Ana."
+    },
+    "exampleSynonym": {
+      "word": "declaración",
+      "text": "Escuchó la declaración de Ana."
+    }
+  },
+  "declaracion-jurada": {
+    "definition": "Declaración en la que alguien afirma bajo juramento que dice la verdad.",
+    "synonyms": [
+      "declaración bajo juramento"
+    ],
+    "example": {
+      "word": "declaración jurada",
+      "text": "Firmó una declaración jurada."
+    },
+    "exampleSynonym": {
+      "word": "declaración bajo juramento",
+      "text": "Firmó una declaración bajo juramento."
+    }
+  },
+  "conciliacion": {
+    "definition": "Proceso para que dos partes intenten resolver una disputa mediante un acuerdo.",
+    "synonyms": [
+      "acuerdo entre partes"
+    ],
+    "example": {
+      "word": "conciliación",
+      "text": "Intentaron la conciliación."
+    },
+    "exampleSynonym": {
+      "word": "acuerdo entre partes",
+      "text": "Intentaron llegar a un acuerdo entre partes."
+    }
+  },
+  "arbitraje": {
+    "definition": "Forma de resolver disputas con una persona elegida por las partes.",
+    "synonyms": [
+      "decisión arbitral"
+    ],
+    "example": {
+      "word": "arbitraje",
+      "text": "Aceptaron el arbitraje."
+    },
+    "exampleSynonym": {
+      "word": "decisión arbitral",
+      "text": "Aceptaron la decisión arbitral."
+    }
+  },
+  "apoderado": {
+    "definition": "Persona autorizada para actuar en nombre de otra.",
+    "synonyms": [
+      "representante autorizado"
+    ],
+    "example": {
+      "word": "apoderado",
+      "text": "Firmó el apoderado."
+    },
+    "exampleSynonym": {
+      "word": "representante autorizado",
+      "text": "Firmó el representante autorizado."
+    }
+  },
+  "tribunal": {
+    "definition": "Juez o grupo de jueces que decide asuntos legales. También puede nombrar el lugar donde actúan.",
+    "synonyms": [
+      "juzgado"
+    ],
+    "example": {
+      "word": "tribunal",
+      "text": "El tribunal tomó una decisión."
+    },
+    "exampleSynonym": {
+      "word": "juzgado",
+      "text": "El juzgado tomó una decisión."
+    }
+  },
+  "recibir": {
+    "definition": "Aceptar oficialmente una obra que se ha terminado.",
+    "synonyms": [
+      "aceptar oficialmente"
+    ],
+    "example": {
+      "word": "recibir",
+      "text": "Decidieron recibir la obra."
+    },
+    "exampleSynonym": {
+      "word": "aceptar oficialmente",
+      "text": "Decidieron aceptar oficialmente la obra."
+    }
+  },
+  "tarjeta-regalo": {
+    "definition": "Tarjeta con un valor que puede gastarse en productos o servicios.",
+    "synonyms": [
+      "tarjeta para compras"
+    ],
+    "example": {
+      "word": "tarjeta regalo",
+      "text": "Compró una tarjeta regalo."
+    },
+    "exampleSynonym": {
+      "word": "tarjeta para compras",
+      "text": "Compró una tarjeta para compras."
+    }
+  }
+}
