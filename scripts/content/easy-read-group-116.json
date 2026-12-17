@@ -1,0 +1,1402 @@
+{
+  "centon": {
+    "definition": "Texto hecho con partes de otras obras. También, manta hecha de retazos. Con desprecio, se dice de una obra sin ideas propias.",
+    "synonyms": [
+      "texto de fragmentos"
+    ],
+    "example": {
+      "word": "centón",
+      "text": "Escribió un centón."
+    },
+    "exampleSynonym": {
+      "word": "texto de fragmentos",
+      "text": "Escribió un texto de fragmentos."
+    }
+  },
+  "centrico": {
+    "definition": "Que está en el centro o cerca de él.",
+    "synonyms": [
+      "central"
+    ],
+    "example": {
+      "word": "céntrico",
+      "text": "Vive en un barrio céntrico."
+    },
+    "exampleSynonym": {
+      "word": "central",
+      "text": "Vive en un barrio central."
+    }
+  },
+  "centrifugador": {
+    "definition": "Que sirve para separar sustancias al hacerlas girar rápidamente.",
+    "synonyms": [
+      "que centrifuga"
+    ],
+    "example": {
+      "word": "centrifugador",
+      "text": "Usaron un aparato centrifugador."
+    },
+    "exampleSynonym": {
+      "word": "que centrifuga",
+      "text": "Usaron un aparato que centrifuga."
+    }
+  },
+  "centrifugadora": {
+    "definition": "Máquina que separa sustancias de distinta densidad al girar rápidamente.",
+    "synonyms": [
+      "máquina centrífuga"
+    ],
+    "example": {
+      "word": "centrifugadora",
+      "text": "La centrifugadora está encendida."
+    },
+    "exampleSynonym": {
+      "word": "máquina centrífuga",
+      "text": "La máquina centrífuga está encendida."
+    }
+  },
+  "cenutrio": {
+    "definition": "Persona torpe o poco lista. En España se usa como insulto informal.",
+    "synonyms": [
+      "persona torpe"
+    ],
+    "example": {
+      "word": "cenutrio",
+      "text": "Lo llamó cenutrio."
+    },
+    "exampleSynonym": {
+      "word": "persona torpe",
+      "text": "Lo llamó persona torpe."
+    }
+  },
+  "ceporro": {
+    "definition": "Tronco seco de una vid que se usa como leña. En el habla informal, persona torpe o poco lista.",
+    "synonyms": [
+      "tronco de vid"
+    ],
+    "example": {
+      "word": "ceporro",
+      "text": "Echó un ceporro al fuego."
+    },
+    "exampleSynonym": {
+      "word": "tronco de vid",
+      "text": "Echó un tronco de vid al fuego."
+    }
+  },
+  "cequi": {
+    "definition": "Moneda de oro usada en Europa, sobre todo en Venecia.",
+    "synonyms": [
+      "moneda de oro"
+    ],
+    "example": {
+      "word": "cequí",
+      "text": "Encontró un cequí."
+    },
+    "exampleSynonym": {
+      "word": "moneda de oro",
+      "text": "Encontró una moneda de oro."
+    }
+  },
+  "cequion": {
+    "definition": "En Murcia, canal de agua para un molino u otra máquina hidráulica.",
+    "synonyms": [
+      "canal de agua"
+    ],
+    "example": {
+      "word": "cequión",
+      "text": "El cequión lleva agua al molino."
+    },
+    "exampleSynonym": {
+      "word": "canal de agua",
+      "text": "El canal de agua lleva agua al molino."
+    }
+  },
+  "ceramico": {
+    "definition": "Hecho de barro cocido o relacionado con la cerámica. La cerámica es el arte de fabricar objetos de barro. También son los objetos hechos así.",
+    "synonyms": [
+      "de cerámica"
+    ],
+    "example": {
+      "word": "cerámico",
+      "text": "Compró un jarrón cerámico."
+    },
+    "exampleSynonym": {
+      "word": "de cerámica",
+      "text": "Compró un jarrón de cerámica."
+    }
+  },
+  "cercenar": {
+    "definition": "Cortar y separar una parte de algo. También, reducir o quitar una parte.",
+    "synonyms": [
+      "cortar"
+    ],
+    "example": {
+      "word": "cercenar",
+      "text": "Decidió cercenar una parte del texto."
+    },
+    "exampleSynonym": {
+      "word": "cortar",
+      "text": "Decidió cortar una parte del texto."
+    }
+  },
+  "cerciorar": {
+    "definition": "Asegurar a alguien que algo es verdad. Cerciorarse es comprobar que algo es cierto.",
+    "synonyms": [
+      "asegurar"
+    ],
+    "example": {
+      "word": "cerciorar",
+      "text": "Intentó cerciorar al grupo de la verdad."
+    },
+    "exampleSynonym": {
+      "word": "asegurar",
+      "text": "Intentó asegurar al grupo que era verdad."
+    }
+  },
+  "cerdamen": {
+    "definition": "Manojo de cerdas atadas para hacer brochas o cepillos.",
+    "synonyms": [
+      "manojo de cerdas"
+    ],
+    "example": {
+      "word": "cerdamen",
+      "text": "Preparó el cerdamen."
+    },
+    "exampleSynonym": {
+      "word": "manojo de cerdas",
+      "text": "Preparó el manojo de cerdas."
+    }
+  },
+  "cereo": {
+    "definition": "Hecho de cera o parecido a ella.",
+    "synonyms": [
+      "de cera"
+    ],
+    "example": {
+      "word": "céreo",
+      "text": "Tenía un aspecto céreo."
+    },
+    "exampleSynonym": {
+      "word": "de cera",
+      "text": "Tenía un aspecto de cera."
+    }
+  },
+  "cereria": {
+    "definition": "Tienda o taller donde venden o fabrican velas y objetos de cera.",
+    "synonyms": [
+      "tienda de velas"
+    ],
+    "example": {
+      "word": "cerería",
+      "text": "Entró en la cerería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de velas",
+      "text": "Entró en la tienda de velas."
+    }
+  },
+  "cerillera": {
+    "definition": "Caja pequeña para guardar cerillas. También, mujer que las vende.",
+    "synonyms": [
+      "caja de cerillas"
+    ],
+    "example": {
+      "word": "cerillera",
+      "text": "Abrió la cerillera."
+    },
+    "exampleSynonym": {
+      "word": "caja de cerillas",
+      "text": "Abrió la caja de cerillas."
+    }
+  },
+  "cerio": {
+    "definition": "Metal de símbolo Ce y número atómico 58. Es uno de los elementos llamados tierras raras.",
+    "synonyms": [
+      "metal cerio"
+    ],
+    "example": {
+      "word": "cerio",
+      "text": "La muestra contiene cerio."
+    },
+    "exampleSynonym": {
+      "word": "metal cerio",
+      "text": "La muestra contiene el metal cerio."
+    }
+  },
+  "cerita": {
+    "definition": "Mineral que contiene cerio y otros elementos. Suele tener brillo parecido al de la cera.",
+    "synonyms": [
+      "mineral de cerio"
+    ],
+    "example": {
+      "word": "cerita",
+      "text": "El museo muestra cerita."
+    },
+    "exampleSynonym": {
+      "word": "mineral de cerio",
+      "text": "El museo muestra un mineral de cerio."
+    }
+  },
+  "cernadero": {
+    "definition": "Tela gruesa que antes se ponía sobre la ropa al lavarla. También, tela para cuellos o para poner bajo un pañal.",
+    "synonyms": [
+      "tela gruesa"
+    ],
+    "example": {
+      "word": "cernadero",
+      "text": "Puso el cernadero sobre la ropa."
+    },
+    "exampleSynonym": {
+      "word": "tela gruesa",
+      "text": "Puso la tela gruesa sobre la ropa."
+    }
+  },
+  "cerne": {
+    "definition": "Fuerte y sólido, sobre todo si se habla de madera. También, parte más dura y sana del tronco.",
+    "synonyms": [
+      "madera dura"
+    ],
+    "example": {
+      "word": "cerne",
+      "text": "El texto describe el cerne del árbol."
+    },
+    "exampleSynonym": {
+      "word": "madera dura",
+      "text": "El texto describe la madera dura del árbol."
+    }
+  },
+  "cerneja": {
+    "definition": "Mechón de pelo en la parte baja de la pata del caballo.",
+    "synonyms": [
+      "mechón de pelo"
+    ],
+    "example": {
+      "word": "cerneja",
+      "text": "Dibujó la cerneja del caballo."
+    },
+    "exampleSynonym": {
+      "word": "mechón de pelo",
+      "text": "Dibujó el mechón de pelo del caballo."
+    }
+  },
+  "cernidillo": {
+    "definition": "Lluvia de gotas muy finas. También, forma de andar con pasos cortos y moviendo el cuerpo.",
+    "synonyms": [
+      "lluvia fina"
+    ],
+    "example": {
+      "word": "cernidillo",
+      "text": "Caía un cernidillo."
+    },
+    "exampleSynonym": {
+      "word": "lluvia fina",
+      "text": "Caía una lluvia fina."
+    }
+  },
+  "cernir": {
+    "definition": "Pasar polvo o grano por una malla para separar sus partes.",
+    "synonyms": [
+      "tamizar"
+    ],
+    "example": {
+      "word": "cernir",
+      "text": "Van a cernir la harina."
+    },
+    "exampleSynonym": {
+      "word": "tamizar",
+      "text": "Van a tamizar la harina."
+    }
+  },
+  "cerno": {
+    "definition": "Parte central, dura y sana de la madera. En Asturias también se usa para decir cerne.",
+    "synonyms": [
+      "centro de la madera"
+    ],
+    "example": {
+      "word": "cerno",
+      "text": "Observó el cerno del tronco."
+    },
+    "exampleSynonym": {
+      "word": "centro de la madera",
+      "text": "Observó el centro de la madera del tronco."
+    }
+  },
+  "cerote": {
+    "definition": "Mezcla de cera y pez, o de aceite y pez. Se usa para encerar los hilos del calzado.",
+    "synonyms": [
+      "mezcla para encerar"
+    ],
+    "example": {
+      "word": "cerote",
+      "text": "El texto explica qué es el cerote."
+    },
+    "exampleSynonym": {
+      "word": "mezcla para encerar",
+      "text": "El texto explica qué es la mezcla para encerar."
+    }
+  },
+  "cerquillo": {
+    "definition": "Círculo de pelo que queda al rapar parte de la cabeza. También, tira que refuerza el calzado.",
+    "synonyms": [
+      "círculo de pelo"
+    ],
+    "example": {
+      "word": "cerquillo",
+      "text": "Llevaba un cerquillo."
+    },
+    "exampleSynonym": {
+      "word": "círculo de pelo",
+      "text": "Llevaba un círculo de pelo."
+    }
+  },
+  "cerrajeria": {
+    "definition": "Oficio de hacer o reparar cerraduras. También, taller o tienda de cerraduras y herrajes. Puede nombrar el conjunto de estos objetos de un edificio.",
+    "synonyms": [
+      "taller de cerraduras"
+    ],
+    "example": {
+      "word": "cerrajería",
+      "text": "Fue a la cerrajería."
+    },
+    "exampleSynonym": {
+      "word": "taller de cerraduras",
+      "text": "Fue al taller de cerraduras."
+    }
+  },
+  "cerrebojar": {
+    "definition": "Recoger los restos de la cosecha, como granos o aceitunas. Se usa en Salamanca.",
+    "synonyms": [
+      "recoger restos"
+    ],
+    "example": {
+      "word": "cerrebojar",
+      "text": "Salieron a cerrebojar."
+    },
+    "exampleSynonym": {
+      "word": "recoger restos",
+      "text": "Salieron a recoger restos."
+    }
+  },
+  "cerril": {
+    "definition": "Áspero, si se habla de un terreno. También se dice de un animal sin domar. Una persona cerril es muy terca o grosera.",
+    "synonyms": [
+      "sin domar"
+    ],
+    "example": {
+      "word": "cerril",
+      "text": "Era un caballo cerril."
+    },
+    "exampleSynonym": {
+      "word": "sin domar",
+      "text": "Era un caballo sin domar."
+    }
+  },
+  "certeria": {
+    "definition": "Acierto y habilidad para dar en el blanco o hacer algo. Se usa poco.",
+    "synonyms": [
+      "acierto"
+    ],
+    "example": {
+      "word": "certería",
+      "text": "Demostró su certería."
+    },
+    "exampleSynonym": {
+      "word": "acierto",
+      "text": "Demostró su acierto."
+    }
+  },
+  "certidumbre": {
+    "definition": "Seguridad de que algo es verdad o va a ocurrir.",
+    "synonyms": [
+      "seguridad"
+    ],
+    "example": {
+      "word": "certidumbre",
+      "text": "Lo dijo con certidumbre."
+    },
+    "exampleSynonym": {
+      "word": "seguridad",
+      "text": "Lo dijo con seguridad."
+    }
+  },
+  "certinidad": {
+    "definition": "Certeza o seguridad. Es una palabra antigua.",
+    "synonyms": [
+      "certeza"
+    ],
+    "example": {
+      "word": "certinidad",
+      "text": "El texto usa certinidad."
+    },
+    "exampleSynonym": {
+      "word": "certeza",
+      "text": "El texto usa certeza."
+    }
+  },
+  "certisimo": {
+    "definition": "Completamente cierto. Se usa sobre todo en lenguaje cuidado.",
+    "synonyms": [
+      "muy cierto"
+    ],
+    "example": {
+      "word": "certísimo",
+      "text": "Es certísimo."
+    },
+    "exampleSynonym": {
+      "word": "muy cierto",
+      "text": "Es muy cierto."
+    }
+  },
+  "ceruleo": {
+    "definition": "Azul como el cielo despejado o el mar.",
+    "synonyms": [
+      "azul"
+    ],
+    "example": {
+      "word": "cerúleo",
+      "text": "Describió el cielo cerúleo."
+    },
+    "exampleSynonym": {
+      "word": "azul",
+      "text": "Describió el cielo azul."
+    }
+  },
+  "cervantesco": {
+    "definition": "Relacionado con Miguel de Cervantes o su obra. También se dice de algo que recuerda su manera de escribir.",
+    "synonyms": [
+      "de Cervantes"
+    ],
+    "example": {
+      "word": "cervantesco",
+      "text": "Leyó un texto cervantesco."
+    },
+    "exampleSynonym": {
+      "word": "de Cervantes",
+      "text": "Leyó un texto de Cervantes."
+    }
+  },
+  "cervantico": {
+    "definition": "Relacionado con Miguel de Cervantes o su obra.",
+    "synonyms": [
+      "de Cervantes"
+    ],
+    "example": {
+      "word": "cervántico",
+      "text": "Estudió un texto cervántico."
+    },
+    "exampleSynonym": {
+      "word": "de Cervantes",
+      "text": "Estudió un texto de Cervantes."
+    }
+  },
+  "cervantino": {
+    "definition": "Relacionado con Cervantes o su obra. También se dice de algo que tiene rasgos de su estilo.",
+    "synonyms": [
+      "de Cervantes"
+    ],
+    "example": {
+      "word": "cervantina",
+      "text": "Visitó una exposición cervantina."
+    },
+    "exampleSynonym": {
+      "word": "de Cervantes",
+      "text": "Visitó una exposición de Cervantes."
+    }
+  },
+  "cervatillo": {
+    "definition": "Cría del ciervo.",
+    "synonyms": [
+      "cría de ciervo"
+    ],
+    "example": {
+      "word": "cervatillo",
+      "text": "Vio un cervatillo."
+    },
+    "exampleSynonym": {
+      "word": "cría de ciervo",
+      "text": "Vio una cría de ciervo."
+    }
+  },
+  "cervato": {
+    "definition": "Cría del ciervo, sobre todo si tiene menos de seis meses.",
+    "synonyms": [
+      "cría de ciervo"
+    ],
+    "example": {
+      "word": "cervato",
+      "text": "Vio un cervato."
+    },
+    "exampleSynonym": {
+      "word": "cría de ciervo",
+      "text": "Vio una cría de ciervo."
+    }
+  },
+  "cervecero": {
+    "definition": "Relacionado con la cerveza. También, persona que la fabrica o disfruta bebiéndola.",
+    "synonyms": [
+      "aficionado a la cerveza"
+    ],
+    "example": {
+      "word": "cervecero",
+      "text": "Es un gran cervecero."
+    },
+    "exampleSynonym": {
+      "word": "aficionado a la cerveza",
+      "text": "Es un gran aficionado a la cerveza."
+    }
+  },
+  "cervicabra": {
+    "definition": "Antílope de Asia con cuernos largos y retorcidos.",
+    "synonyms": [
+      "antílope negro"
+    ],
+    "example": {
+      "word": "cervicabra",
+      "text": "El libro muestra una cervicabra."
+    },
+    "exampleSynonym": {
+      "word": "antílope negro",
+      "text": "El libro muestra un antílope negro."
+    }
+  },
+  "cervino": {
+    "definition": "Relacionado con el ciervo o parecido a él.",
+    "synonyms": [
+      "de ciervo"
+    ],
+    "example": {
+      "word": "cervino",
+      "text": "Tenía un aspecto cervino."
+    },
+    "exampleSynonym": {
+      "word": "de ciervo",
+      "text": "Tenía un aspecto de ciervo."
+    }
+  },
+  "cerviz": {
+    "definition": "Parte de atrás del cuello. Bajar la cerviz también significa humillarse o someterse.",
+    "synonyms": [
+      "nuca"
+    ],
+    "example": {
+      "word": "cerviz",
+      "text": "Le dolía la cerviz."
+    },
+    "exampleSynonym": {
+      "word": "nuca",
+      "text": "Le dolía la nuca."
+    }
+  },
+  "cesio": {
+    "definition": "Metal blando y plateado. Su símbolo es Cs y su número atómico es 55.",
+    "synonyms": [
+      "metal cesio"
+    ],
+    "example": {
+      "word": "cesio",
+      "text": "La muestra contiene cesio."
+    },
+    "exampleSynonym": {
+      "word": "metal cesio",
+      "text": "La muestra contiene el metal cesio."
+    }
+  },
+  "cesteria": {
+    "definition": "Arte de hacer cestas. También, taller o tienda donde se hacen o venden.",
+    "synonyms": [
+      "taller de cestas"
+    ],
+    "example": {
+      "word": "cestería",
+      "text": "Entró en la cestería."
+    },
+    "exampleSynonym": {
+      "word": "taller de cestas",
+      "text": "Entró en el taller de cestas."
+    }
+  },
+  "cesura": {
+    "definition": "Pausa dentro de un verso. En poesía clásica puede separar partes del ritmo de un verso.",
+    "synonyms": [
+      "pausa del verso"
+    ],
+    "example": {
+      "word": "cesura",
+      "text": "Marcó la cesura."
+    },
+    "exampleSynonym": {
+      "word": "pausa del verso",
+      "text": "Marcó la pausa del verso."
+    }
+  },
+  "cetreria": {
+    "definition": "Caza con halcones y otras aves entrenadas. También, arte de criarlas y cuidarlas para cazar.",
+    "synonyms": [
+      "caza con aves"
+    ],
+    "example": {
+      "word": "cetrería",
+      "text": "Estudió la cetrería."
+    },
+    "exampleSynonym": {
+      "word": "caza con aves",
+      "text": "Estudió la caza con aves."
+    }
+  },
+  "cetrero": {
+    "definition": "Persona que practica la cetrería. También describe lo relacionado con ella. Antes nombraba a un ministro de iglesia.",
+    "synonyms": [
+      "cuidador de aves de caza"
+    ],
+    "example": {
+      "word": "cetrero",
+      "text": "El cetrero cuidó al halcón."
+    },
+    "exampleSynonym": {
+      "word": "cuidador de aves de caza",
+      "text": "El cuidador de aves de caza cuidó al halcón."
+    }
+  },
+  "chabacaneria": {
+    "definition": "Falta de buen gusto. También, dicho o estilo grosero y sin interés.",
+    "synonyms": [
+      "grosería"
+    ],
+    "example": {
+      "word": "chabacanería",
+      "text": "Le molestó su chabacanería."
+    },
+    "exampleSynonym": {
+      "word": "grosería",
+      "text": "Le molestó su grosería."
+    }
+  },
+  "chabacano": {
+    "definition": "Grosero o de mal gusto. También describe la lengua criolla de base española hablada en Filipinas.",
+    "synonyms": [
+      "de mal gusto"
+    ],
+    "example": {
+      "word": "chabacano",
+      "text": "Fue un comentario chabacano."
+    },
+    "exampleSynonym": {
+      "word": "de mal gusto",
+      "text": "Fue un comentario de mal gusto."
+    }
+  },
+  "chabola": {
+    "definition": "Vivienda pequeña y frágil, hecha con materiales sencillos. También, cabaña rústica.",
+    "synonyms": [
+      "cabaña"
+    ],
+    "example": {
+      "word": "chabola",
+      "text": "Vivía en una chabola."
+    },
+    "exampleSynonym": {
+      "word": "cabaña",
+      "text": "Vivía en una cabaña."
+    }
+  },
+  "chacina": {
+    "definition": "Carne salada y seca. También, carne de cerdo adobada o los embutidos hechos con ella.",
+    "synonyms": [
+      "carne salada"
+    ],
+    "example": {
+      "word": "chacina",
+      "text": "Compró chacina."
+    },
+    "exampleSynonym": {
+      "word": "carne salada",
+      "text": "Compró carne salada."
+    }
+  },
+  "chacineria": {
+    "definition": "Actividad de preparar chacina. También, tienda donde se vende.",
+    "synonyms": [
+      "tienda de embutidos"
+    ],
+    "example": {
+      "word": "chacinería",
+      "text": "Entró en la chacinería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de embutidos",
+      "text": "Entró en la tienda de embutidos."
+    }
+  },
+  "chacoli": {
+    "definition": "Vino ligero y algo ácido del País Vasco, Cantabria o Chile.",
+    "synonyms": [
+      "vino ligero"
+    ],
+    "example": {
+      "word": "chacolí",
+      "text": "Probó el chacolí."
+    },
+    "exampleSynonym": {
+      "word": "vino ligero",
+      "text": "Probó el vino ligero."
+    }
+  },
+  "chacota": {
+    "definition": "Diversión con risas y mucho ruido. También, broma o burla hacia alguien o algo.",
+    "synonyms": [
+      "burla"
+    ],
+    "example": {
+      "word": "chacota",
+      "text": "Tomó el comentario a chacota."
+    },
+    "exampleSynonym": {
+      "word": "burla",
+      "text": "Tomó el comentario como burla."
+    }
+  },
+  "chacotear": {
+    "definition": "Bromear o burlarse. También, divertirse con ruido y risas.",
+    "synonyms": [
+      "bromear"
+    ],
+    "example": {
+      "word": "chacotear",
+      "text": "Empezaron a chacotear."
+    },
+    "exampleSynonym": {
+      "word": "bromear",
+      "text": "Empezaron a bromear."
+    }
+  },
+  "chafallo": {
+    "definition": "Borrón en un escrito. También, arreglo de tela mal hecho.",
+    "synonyms": [
+      "borrón"
+    ],
+    "example": {
+      "word": "chafallo",
+      "text": "Hizo un chafallo en el papel."
+    },
+    "exampleSynonym": {
+      "word": "borrón",
+      "text": "Hizo un borrón en el papel."
+    }
+  },
+  "chafar": {
+    "definition": "Aplastar o estropear algo. También, quitar a alguien la ilusión.",
+    "synonyms": [
+      "aplastar"
+    ],
+    "example": {
+      "word": "chafar",
+      "text": "La caja empezó a chafar el papel."
+    },
+    "exampleSynonym": {
+      "word": "aplastar",
+      "text": "La caja empezó a aplastar el papel."
+    }
+  },
+  "chalar": {
+    "definition": "Hacer que alguien pierda la razón o se enamore. Chalarse también es perder la razón o enamorarse.",
+    "synonyms": [
+      "enamorar"
+    ],
+    "example": {
+      "word": "chalar",
+      "text": "Quería chalarlo."
+    },
+    "exampleSynonym": {
+      "word": "enamorar",
+      "text": "Quería enamorarlo."
+    }
+  },
+  "chamanico": {
+    "definition": "Relacionado con los chamanes o sus prácticas religiosas.",
+    "synonyms": [
+      "de los chamanes"
+    ],
+    "example": {
+      "word": "chamánico",
+      "text": "Estudió un rito chamánico."
+    },
+    "exampleSynonym": {
+      "word": "de los chamanes",
+      "text": "Estudió un rito de los chamanes."
+    }
+  },
+  "chamanistico": {
+    "definition": "Relacionado con los chamanes o sus prácticas religiosas.",
+    "synonyms": [
+      "de los chamanes"
+    ],
+    "example": {
+      "word": "chamanístico",
+      "text": "Leyó un relato chamanístico."
+    },
+    "exampleSynonym": {
+      "word": "de los chamanes",
+      "text": "Leyó un relato de los chamanes."
+    }
+  },
+  "chamar": {
+    "definition": "Intercambiar una cosa por otra. Se usa poco entre vendedores de objetos usados.",
+    "synonyms": [
+      "intercambiar"
+    ],
+    "example": {
+      "word": "chamar",
+      "text": "Quiso chamar sus objetos."
+    },
+    "exampleSynonym": {
+      "word": "intercambiar",
+      "text": "Quiso intercambiar sus objetos."
+    }
+  },
+  "chamarreta": {
+    "definition": "Chaqueta suelta y abierta por delante. Llega un poco más abajo de la cintura.",
+    "synonyms": [
+      "chaqueta suelta"
+    ],
+    "example": {
+      "word": "chamarreta",
+      "text": "Se puso la chamarreta."
+    },
+    "exampleSynonym": {
+      "word": "chaqueta suelta",
+      "text": "Se puso la chaqueta suelta."
+    }
+  },
+  "chambergo": {
+    "definition": "Relacionado con una antigua guardia de Madrid. También, prenda parecida a las que usaba esa guardia. Puede nombrar un sombrero, moneda, baile o cinta de seda.",
+    "synonyms": [
+      "sombrero"
+    ],
+    "example": {
+      "word": "chambergo",
+      "text": "Se puso el chambergo."
+    },
+    "exampleSynonym": {
+      "word": "sombrero",
+      "text": "Se puso el sombrero."
+    }
+  },
+  "chambon": {
+    "definition": "Persona poco hábil. También, quien logra algo por suerte. Se usa de manera informal.",
+    "synonyms": [
+      "persona poco hábil"
+    ],
+    "example": {
+      "word": "chambón",
+      "text": "Lo llamaron chambón."
+    },
+    "exampleSynonym": {
+      "word": "persona poco hábil",
+      "text": "Lo llamaron persona poco hábil."
+    }
+  },
+  "chambonear": {
+    "definition": "Hacer algo con poca habilidad. También, conseguir algo por suerte.",
+    "synonyms": [
+      "hacer las cosas mal"
+    ],
+    "example": {
+      "word": "chambonear",
+      "text": "Dejó de chambonear."
+    },
+    "exampleSynonym": {
+      "word": "hacer las cosas mal",
+      "text": "Dejó de hacer las cosas mal."
+    }
+  },
+  "chamerluco": {
+    "definition": "Vestido antiguo de mujer, ajustado al cuerpo. Se cerraba por delante y tenía una especie de cuello alto.",
+    "synonyms": [
+      "vestido antiguo"
+    ],
+    "example": {
+      "word": "chamerluco",
+      "text": "El museo muestra un chamerluco."
+    },
+    "exampleSynonym": {
+      "word": "vestido antiguo",
+      "text": "El museo muestra un vestido antiguo."
+    }
+  },
+  "chamizo": {
+    "definition": "Cabaña pobre hecha con ramas y materiales sencillos. También, ramas secas usadas como leña.",
+    "synonyms": [
+      "cabaña"
+    ],
+    "example": {
+      "word": "chamizo",
+      "text": "Se refugió en un chamizo."
+    },
+    "exampleSynonym": {
+      "word": "cabaña",
+      "text": "Se refugió en una cabaña."
+    }
+  },
+  "chamorra": {
+    "definition": "Cabeza con el pelo rapado. Se usa de manera informal.",
+    "synonyms": [
+      "cabeza rapada"
+    ],
+    "example": {
+      "word": "chamorra",
+      "text": "Le vieron la chamorra."
+    },
+    "exampleSynonym": {
+      "word": "cabeza rapada",
+      "text": "Le vieron la cabeza rapada."
+    }
+  },
+  "chamorrar": {
+    "definition": "Cortar el pelo o la lana de un animal. Es una palabra antigua.",
+    "synonyms": [
+      "esquilar"
+    ],
+    "example": {
+      "word": "chamorrar",
+      "text": "Fueron a chamorrar las ovejas."
+    },
+    "exampleSynonym": {
+      "word": "esquilar",
+      "text": "Fueron a esquilar las ovejas."
+    }
+  },
+  "chamorro": {
+    "definition": "Lengua de las islas Marianas, hablada sobre todo en Guam. El español influyó mucho en ella.",
+    "synonyms": [
+      "lengua chamorra"
+    ],
+    "example": {
+      "word": "chamorro",
+      "text": "Aprende chamorro."
+    },
+    "exampleSynonym": {
+      "word": "lengua chamorra",
+      "text": "Aprende la lengua chamorra."
+    }
+  },
+  "chamuscar": {
+    "definition": "Quemar solo la parte de fuera de algo.",
+    "synonyms": [
+      "quemar por fuera"
+    ],
+    "example": {
+      "word": "chamuscar",
+      "text": "Se puede chamuscar el papel."
+    },
+    "exampleSynonym": {
+      "word": "quemar por fuera",
+      "text": "Se puede quemar por fuera el papel."
+    }
+  },
+  "chancear": {
+    "definition": "Bromear o burlarse. Se usa mucho en la forma chancearse.",
+    "synonyms": [
+      "bromear"
+    ],
+    "example": {
+      "word": "chancear",
+      "text": "Empezó a chancear."
+    },
+    "exampleSynonym": {
+      "word": "bromear",
+      "text": "Empezó a bromear."
+    }
+  },
+  "chancilleria": {
+    "definition": "Cada uno de los antiguos tribunales altos de Valladolid y Granada. También, pago por el cargo de canciller.",
+    "synonyms": [
+      "tribunal antiguo"
+    ],
+    "example": {
+      "word": "chancillería",
+      "text": "El texto menciona la chancillería."
+    },
+    "exampleSynonym": {
+      "word": "tribunal antiguo",
+      "text": "El texto menciona el tribunal antiguo."
+    }
+  },
+  "chancleta": {
+    "definition": "Zapatilla sin talón o con la parte del talón doblada hacia dentro.",
+    "synonyms": [
+      "zapatilla"
+    ],
+    "example": {
+      "word": "chancleta",
+      "text": "Perdió una chancleta."
+    },
+    "exampleSynonym": {
+      "word": "zapatilla",
+      "text": "Perdió una zapatilla."
+    }
+  },
+  "chancleteo": {
+    "definition": "Ruido que hacen las chancletas al caminar.",
+    "synonyms": [
+      "ruido de chancletas"
+    ],
+    "example": {
+      "word": "chancleteo",
+      "text": "Oyó el chancleteo."
+    },
+    "exampleSynonym": {
+      "word": "ruido de chancletas",
+      "text": "Oyó el ruido de chancletas."
+    }
+  },
+  "chanclo": {
+    "definition": "Calzado que protege del agua y el barro. También, zapato grande de goma o parte inferior de cierto calzado.",
+    "synonyms": [
+      "zapato de goma"
+    ],
+    "example": {
+      "word": "chanclo",
+      "text": "Se puso el chanclo."
+    },
+    "exampleSynonym": {
+      "word": "zapato de goma",
+      "text": "Se puso el zapato de goma."
+    }
+  },
+  "chanfaina": {
+    "definition": "Guiso de vísceras picadas. En Málaga también puede llevar carne, morcilla o asadura de cerdo.",
+    "synonyms": [
+      "guiso de vísceras"
+    ],
+    "example": {
+      "word": "chanfaina",
+      "text": "Preparó chanfaina."
+    },
+    "exampleSynonym": {
+      "word": "guiso de vísceras",
+      "text": "Preparó un guiso de vísceras."
+    }
+  },
+  "chapalear": {
+    "definition": "Mover el agua dando golpes con los pies u otro objeto.",
+    "synonyms": [
+      "chapotear"
+    ],
+    "example": {
+      "word": "chapalear",
+      "text": "Los niños empezaron a chapalear."
+    },
+    "exampleSynonym": {
+      "word": "chapotear",
+      "text": "Los niños empezaron a chapotear."
+    }
+  },
+  "chapapote": {
+    "definition": "Asfalto. En Cantabria y Galicia también se usa para el alquitrán.",
+    "synonyms": [
+      "asfalto"
+    ],
+    "example": {
+      "word": "chapapote",
+      "text": "Había chapapote en el suelo."
+    },
+    "exampleSynonym": {
+      "word": "asfalto",
+      "text": "Había asfalto en el suelo."
+    }
+  },
+  "chapar": {
+    "definition": "Cubrir algo con una lámina. También, estudiar mucho o encerrar a alguien. En España, cerrar un local. Antes, poner herraduras.",
+    "synonyms": [
+      "cerrar"
+    ],
+    "example": {
+      "word": "chapar",
+      "text": "Van a chapar el local."
+    },
+    "exampleSynonym": {
+      "word": "cerrar",
+      "text": "Van a cerrar el local."
+    }
+  },
+  "chaparra": {
+    "definition": "Encina pequeña y de muchas ramas. También, cierto arbusto. Antes nombraba un coche de caja ancha y baja.",
+    "synonyms": [
+      "encina pequeña"
+    ],
+    "example": {
+      "word": "chaparra",
+      "text": "Vio una chaparra."
+    },
+    "exampleSynonym": {
+      "word": "encina pequeña",
+      "text": "Vio una encina pequeña."
+    }
+  },
+  "chaparral": {
+    "definition": "Terreno con encinas o robles bajos y de muchas ramas.",
+    "synonyms": [
+      "encinar bajo"
+    ],
+    "example": {
+      "word": "chaparral",
+      "text": "Cruzó el chaparral."
+    },
+    "exampleSynonym": {
+      "word": "encinar bajo",
+      "text": "Cruzó el encinar bajo."
+    }
+  },
+  "chaparrear": {
+    "definition": "Llover con mucha fuerza.",
+    "synonyms": [
+      "llover fuerte"
+    ],
+    "example": {
+      "word": "chaparrear",
+      "text": "Empezó a chaparrear."
+    },
+    "exampleSynonym": {
+      "word": "llover fuerte",
+      "text": "Empezó a llover fuerte."
+    }
+  },
+  "chaparron": {
+    "definition": "Lluvia fuerte y breve. También, gran cantidad de algo que llega de repente.",
+    "synonyms": [
+      "lluvia fuerte"
+    ],
+    "example": {
+      "word": "chaparrón",
+      "text": "Nos sorprendió un chaparrón."
+    },
+    "exampleSynonym": {
+      "word": "lluvia fuerte",
+      "text": "Nos sorprendió una lluvia fuerte."
+    }
+  },
+  "chapela": {
+    "definition": "Boina de ala ancha.",
+    "synonyms": [
+      "boina"
+    ],
+    "example": {
+      "word": "chapela",
+      "text": "Llevaba una chapela."
+    },
+    "exampleSynonym": {
+      "word": "boina",
+      "text": "Llevaba una boina."
+    }
+  },
+  "chapero": {
+    "definition": "Hombre que ofrece servicios sexuales por dinero. Se usa en lenguaje informal.",
+    "synonyms": [
+      "trabajador sexual"
+    ],
+    "example": {
+      "word": "chapero",
+      "text": "La novela menciona a un chapero."
+    },
+    "exampleSynonym": {
+      "word": "trabajador sexual",
+      "text": "La novela menciona a un trabajador sexual."
+    }
+  },
+  "cojon": {
+    "definition": "Testículo. Es una palabra vulgar.",
+    "synonyms": [
+      "testículo"
+    ],
+    "example": {
+      "word": "cojón",
+      "text": "Usó la palabra cojón."
+    },
+    "exampleSynonym": {
+      "word": "testículo",
+      "text": "Usó la palabra testículo."
+    }
+  },
+  "collazo": {
+    "definition": "Niño al que amamantó la misma mujer que a otro. También, sirviente de casa. En Andalucía, palo para cargar gavillas. Otra acepción es golpe en la nuca.",
+    "synonyms": [
+      "hermano de leche"
+    ],
+    "example": {
+      "word": "collazo",
+      "text": "El relato menciona a su collazo."
+    },
+    "exampleSynonym": {
+      "word": "hermano de leche",
+      "text": "El relato menciona a su hermano de leche."
+    }
+  },
+  "compatricio": {
+    "definition": "Persona del mismo país que otra.",
+    "synonyms": [
+      "compatriota"
+    ],
+    "example": {
+      "word": "compatricio",
+      "text": "Saludó a su compatricio."
+    },
+    "exampleSynonym": {
+      "word": "compatriota",
+      "text": "Saludó a su compatriota."
+    }
+  },
+  "compeler": {
+    "definition": "Obligar a alguien a hacer algo contra su voluntad.",
+    "synonyms": [
+      "obligar"
+    ],
+    "example": {
+      "word": "compeler",
+      "text": "Intentaron compelerlo a hablar."
+    },
+    "exampleSynonym": {
+      "word": "obligar",
+      "text": "Intentaron obligarlo a hablar."
+    }
+  },
+  "compelir": {
+    "definition": "Obligar a alguien a hacer algo contra su voluntad. Se usa poco.",
+    "synonyms": [
+      "obligar"
+    ],
+    "example": {
+      "word": "compelir",
+      "text": "No pudieron compelirlo a ir."
+    },
+    "exampleSynonym": {
+      "word": "obligar",
+      "text": "No pudieron obligarlo a ir."
+    }
+  },
+  "compendiar": {
+    "definition": "Resumir un tema y reunir sus ideas principales.",
+    "synonyms": [
+      "resumir"
+    ],
+    "example": {
+      "word": "compendiar",
+      "text": "Quiso compendiar el libro."
+    },
+    "exampleSynonym": {
+      "word": "resumir",
+      "text": "Quiso resumir el libro."
+    }
+  },
+  "compendio": {
+    "definition": "Resumen de las ideas principales de un tema.",
+    "synonyms": [
+      "resumen"
+    ],
+    "example": {
+      "word": "compendio",
+      "text": "Leyó un compendio de historia."
+    },
+    "exampleSynonym": {
+      "word": "resumen",
+      "text": "Leyó un resumen de historia."
+    }
+  },
+  "compenetrarse": {
+    "definition": "Entenderse muy bien con otra persona. También, mezclarse o influirse dos cosas entre sí.",
+    "synonyms": [
+      "entenderse"
+    ],
+    "example": {
+      "word": "compenetrarse",
+      "text": "Los dos lograron compenetrarse."
+    },
+    "exampleSynonym": {
+      "word": "entenderse",
+      "text": "Los dos lograron entenderse."
+    }
+  },
+  "competer": {
+    "definition": "Ser responsabilidad de alguien o corresponderle algo.",
+    "synonyms": [
+      "corresponde"
+    ],
+    "example": {
+      "word": "compete",
+      "text": "Eso no me compete."
+    },
+    "exampleSynonym": {
+      "word": "corresponde",
+      "text": "Eso no me corresponde."
+    }
+  },
+  "compincharse": {
+    "definition": "Ponerse de acuerdo con alguien para hacer algo malo o a escondidas.",
+    "synonyms": [
+      "aliarse"
+    ],
+    "example": {
+      "word": "compincharse",
+      "text": "Decidieron compincharse."
+    },
+    "exampleSynonym": {
+      "word": "aliarse",
+      "text": "Decidieron aliarse."
+    }
+  },
+  "complementar": {
+    "definition": "Añadir algo que completa otra cosa. En una oración, completar el sentido de otra palabra.",
+    "synonyms": [
+      "completar"
+    ],
+    "example": {
+      "word": "complementar",
+      "text": "Quiso complementar el texto."
+    },
+    "exampleSynonym": {
+      "word": "completar",
+      "text": "Quiso completar el texto."
+    }
+  },
+  "complexionado": {
+    "definition": "Bien complexionado significa de cuerpo fuerte. Mal complexionado significa de cuerpo débil.",
+    "synonyms": [
+      "de cuerpo fuerte"
+    ],
+    "example": {
+      "word": "complexionado",
+      "text": "Era un hombre bien complexionado."
+    },
+    "exampleSynonym": {
+      "word": "de cuerpo fuerte",
+      "text": "Era un hombre de cuerpo fuerte."
+    }
+  },
+  "componenda": {
+    "definition": "Acuerdo deshonesto. También, arreglo informal para evitar un daño. Antes nombraba un pago por ciertos permisos de la Iglesia.",
+    "synonyms": [
+      "acuerdo deshonesto"
+    ],
+    "example": {
+      "word": "componenda",
+      "text": "Criticó aquella componenda."
+    },
+    "exampleSynonym": {
+      "word": "acuerdo deshonesto",
+      "text": "Criticó aquel acuerdo deshonesto."
+    }
+  },
+  "compost": {
+    "definition": "Abono hecho con restos de comida y plantas descompuestos.",
+    "synonyms": [
+      "abono orgánico"
+    ],
+    "example": {
+      "word": "compost",
+      "text": "Añadió compost al huerto."
+    },
+    "exampleSynonym": {
+      "word": "abono orgánico",
+      "text": "Añadió abono orgánico al huerto."
+    }
+  }
+}

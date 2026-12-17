@@ -6582,9 +6582,7 @@
   },
   {
     "entry": "chancear",
-    "remove": [
-      "guasearse"
-    ]
+    "remove": []
   },
   {
     "entry": "chancleta",
@@ -6617,9 +6615,7 @@
   },
   {
     "entry": "chapapote",
-    "remove": [
-      "chapopote"
-    ],
+    "remove": [],
     "set": {
       "definition": "Asfalto; en Cantabria y Galicia, alquitrán.",
       "synonyms": [
@@ -6630,9 +6626,7 @@
   },
   {
     "entry": "chaparrear",
-    "remove": [
-      "jarrear"
-    ]
+    "remove": []
   },
   {
     "entry": "chaparro",
@@ -7933,9 +7927,7 @@
   },
   {
     "entry": "compendio",
-    "remove": [
-      "dificultad (uso de El Salvador)"
-    ],
+    "remove": [],
     "set": {
       "definition": "Resumen breve, oral o escrito, con las ideas principales de un tema.",
       "synonyms": [
@@ -7948,9 +7940,7 @@
   },
   {
     "entry": "compenetrarse",
-    "remove": [
-      "comprender por completo (uso de México)"
-    ],
+    "remove": [],
     "set": {
       "definition": "Entenderse con otras personas porque comparten ideas y sentimientos. También, mezclarse dos sustancias o influirse dos cosas entre sí.",
       "synonyms": [
@@ -7980,9 +7970,7 @@
   },
   {
     "entry": "compost",
-    "remove": [
-      "composta (variante regional)"
-    ],
+    "remove": [],
     "set": {
       "definition": "Abono hecho con restos de comida, plantas y otros residuos naturales descompuestos.",
       "synonyms": [
@@ -254976,9 +254964,7 @@
   },
   {
     "entry": "chapalear",
-    "remove": [
-      "chacualear"
-    ],
+    "remove": [],
     "set": {}
   },
   {
@@ -258687,9 +258673,7 @@
   },
   {
     "entry": "chalar",
-    "remove": [
-      "alelar"
-    ]
+    "remove": []
   },
   {
     "entry": "alevoso",
