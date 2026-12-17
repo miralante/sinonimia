@@ -1,0 +1,1402 @@
+{
+  "aforismo": {
+    "definition": "Frase breve que expresa una idea o enseñanza.",
+    "synonyms": [
+      "máxima"
+    ],
+    "example": {
+      "word": "aforismo",
+      "text": "El aforismo invita a pensar."
+    },
+    "exampleSynonym": {
+      "word": "máxima",
+      "text": "La máxima invita a pensar."
+    }
+  },
+  "atiplado": {
+    "definition": "Dicho de un sonido o una voz: muy agudo.",
+    "synonyms": [
+      "agudo"
+    ],
+    "example": {
+      "word": "atiplado",
+      "text": "Tenía un tono atiplado."
+    },
+    "exampleSynonym": {
+      "word": "agudo",
+      "text": "Tenía un tono agudo."
+    }
+  },
+  "berrido": {
+    "definition": "Grito fuerte y áspero de algunos animales. También, grito humano estridente.",
+    "synonyms": [
+      "chillido"
+    ],
+    "example": {
+      "word": "berrido",
+      "text": "Se oyó un berrido en el patio."
+    },
+    "exampleSynonym": {
+      "word": "chillido",
+      "text": "Se oyó un chillido en el patio."
+    }
+  },
+  "bordoncillo": {
+    "definition": "Palabra o frase que alguien repite por costumbre.",
+    "synonyms": [
+      "muletilla"
+    ],
+    "example": {
+      "word": "bordoncillo",
+      "text": "Su bordoncillo era «ya sabes»."
+    },
+    "exampleSynonym": {
+      "word": "muletilla",
+      "text": "Su muletilla era «ya sabes»."
+    }
+  },
+  "bramido": {
+    "definition": "Voz fuerte y grave de animales como el toro. También, ruido intenso y grave.",
+    "synonyms": [
+      "rugido"
+    ],
+    "example": {
+      "word": "bramido",
+      "text": "Se oyó un bramido en el monte."
+    },
+    "exampleSynonym": {
+      "word": "rugido",
+      "text": "Se oyó un rugido en el monte."
+    }
+  },
+  "cadira": {
+    "definition": "Silla con respaldo. También, olla pequeña. Es una palabra antigua.",
+    "synonyms": [
+      "silla"
+    ],
+    "example": {
+      "word": "cadira",
+      "text": "El museo conservaba una cadira de madera."
+    },
+    "exampleSynonym": {
+      "word": "silla",
+      "text": "El museo conservaba una silla de madera."
+    }
+  },
+  "chapaleteo": {
+    "definition": "Ruido de algo que se mueve o golpea en el agua. También, ruido de la lluvia.",
+    "synonyms": [
+      "chapoteo"
+    ],
+    "example": {
+      "word": "chapaleteo",
+      "text": "Se oía el chapaleteo en el charco."
+    },
+    "exampleSynonym": {
+      "word": "chapoteo",
+      "text": "Se oía el chapoteo en el charco."
+    }
+  },
+  "chapatal": {
+    "definition": "Terreno lleno de barro.",
+    "synonyms": [
+      "lodazal"
+    ],
+    "example": {
+      "word": "chapatal",
+      "text": "El camino se convirtió en un chapatal."
+    },
+    "exampleSynonym": {
+      "word": "lodazal",
+      "text": "El camino se convirtió en un lodazal."
+    }
+  },
+  "dicharacho": {
+    "definition": "Frase grosera. Se usa en conversaciones informales.",
+    "synonyms": [
+      "grosería"
+    ],
+    "example": {
+      "word": "dicharacho",
+      "text": "No repitas ese dicharacho."
+    },
+    "exampleSynonym": {
+      "word": "grosería",
+      "text": "No repitas esa grosería."
+    }
+  },
+  "epigrama": {
+    "definition": "Composición breve que expresa una idea ingeniosa, a menudo con ironía.",
+    "synonyms": [
+      "frase ingeniosa"
+    ],
+    "example": {
+      "word": "epigrama",
+      "text": "El autor escribió un epigrama."
+    },
+    "exampleSynonym": {
+      "word": "frase ingeniosa",
+      "text": "El autor escribió una frase ingeniosa."
+    }
+  },
+  "chis": {
+    "definition": "Orina. Se usa al hablar con niños.",
+    "synonyms": [
+      "pipí"
+    ],
+    "example": {
+      "word": "chis",
+      "text": "El niño pidió hacer chis."
+    },
+    "exampleSynonym": {
+      "word": "pipí",
+      "text": "El niño pidió hacer pipí."
+    }
+  },
+  "mantra": {
+    "definition": "Palabra o frase sagrada que se repite al orar o meditar.",
+    "synonyms": [
+      "frase sagrada"
+    ],
+    "example": {
+      "word": "mantra",
+      "text": "Repitió el mantra durante la meditación."
+    },
+    "exampleSynonym": {
+      "word": "frase sagrada",
+      "text": "Repitió la frase sagrada durante la meditación."
+    }
+  },
+  "marimacho": {
+    "definition": "Insulto dirigido a una mujer por parecer masculina.",
+    "synonyms": [
+      "insulto despectivo"
+    ],
+    "example": {
+      "word": "marimacho",
+      "text": "El personaje gritó «marimacho» para ofenderla."
+    },
+    "exampleSynonym": {
+      "word": "insulto despectivo",
+      "text": "El personaje gritó un insulto despectivo para ofenderla."
+    }
+  },
+  "dialectalismo": {
+    "definition": "Palabra o giro propio de un dialecto.",
+    "synonyms": [
+      "regionalismo"
+    ],
+    "example": {
+      "word": "dialectalismo",
+      "text": "El texto incluye un dialectalismo local."
+    },
+    "exampleSynonym": {
+      "word": "regionalismo",
+      "text": "El texto incluye un regionalismo local."
+    }
+  },
+  "marramao": {
+    "definition": "Maullido fuerte de un gato en celo.",
+    "synonyms": [
+      "maullido de celo"
+    ],
+    "example": {
+      "word": "marramao",
+      "text": "Se oyó un marramao en el jardín."
+    },
+    "exampleSynonym": {
+      "word": "maullido de celo",
+      "text": "Se oyó un maullido de celo en el jardín."
+    }
+  },
+  "quiragra": {
+    "definition": "Gota que afecta a las articulaciones de las manos.",
+    "synonyms": [
+      "gota en las manos"
+    ],
+    "example": {
+      "word": "quiragra",
+      "text": "El médico le diagnosticó quiragra."
+    },
+    "exampleSynonym": {
+      "word": "gota en las manos",
+      "text": "El médico le diagnosticó gota en las manos."
+    }
+  },
+  "geoide": {
+    "definition": "Forma de la Tierra definida por su gravedad. Sigue el nivel medio del mar.",
+    "synonyms": [
+      "forma de la Tierra"
+    ],
+    "example": {
+      "word": "geoide",
+      "text": "El mapa muestra el geoide."
+    },
+    "exampleSynonym": {
+      "word": "forma de la Tierra",
+      "text": "El mapa muestra la forma de la Tierra."
+    }
+  },
+  "papismo": {
+    "definition": "Doctrina que defiende la autoridad del papa. Se usa con desprecio.",
+    "synonyms": [
+      "catolicismo papista"
+    ],
+    "example": {
+      "word": "papismo",
+      "text": "El autor atacó el papismo."
+    },
+    "exampleSynonym": {
+      "word": "catolicismo papista",
+      "text": "El autor atacó el catolicismo papista."
+    }
+  },
+  "revolera": {
+    "definition": "Manera rápida de salir de un apuro.",
+    "synonyms": [
+      "salida del paso"
+    ],
+    "example": {
+      "word": "revolera",
+      "text": "Buscó una revolera ante la pregunta."
+    },
+    "exampleSynonym": {
+      "word": "salida del paso",
+      "text": "Buscó una salida del paso ante la pregunta."
+    }
+  },
+  "dramaturgia-stage": {
+    "definition": "Preparación de cómo se representará una obra de teatro.",
+    "synonyms": [
+      "puesta en escena"
+    ],
+    "example": {
+      "word": "dramaturgia",
+      "text": "El equipo revisó la dramaturgia de la obra."
+    },
+    "exampleSynonym": {
+      "word": "puesta en escena",
+      "text": "El equipo revisó la puesta en escena de la obra."
+    }
+  },
+  "round2943-hampa-criminal-life": {
+    "definition": "Forma de vida dedicada al delito.",
+    "synonyms": [
+      "vida criminal"
+    ],
+    "example": {
+      "word": "hampa",
+      "text": "El libro describe el hampa de la ciudad."
+    },
+    "exampleSynonym": {
+      "word": "vida criminal",
+      "text": "El libro describe la vida criminal de la ciudad."
+    }
+  },
+  "round3009-hispanismo-regional": {
+    "definition": "Palabra propia de España que se usa en otro país hispanohablante.",
+    "synonyms": [
+      "palabra propia de España"
+    ],
+    "example": {
+      "word": "hispanismo",
+      "text": "El artículo explica ese hispanismo."
+    },
+    "exampleSynonym": {
+      "word": "palabra propia de España",
+      "text": "El artículo explica esa palabra propia de España."
+    }
+  },
+  "round3572-meteco-derogatory": {
+    "definition": "Persona extranjera. Se usaba como insulto.",
+    "synonyms": [
+      "extranjero"
+    ],
+    "example": {
+      "word": "meteco",
+      "text": "El personaje lo llamó meteco."
+    },
+    "exampleSynonym": {
+      "word": "extranjero",
+      "text": "El personaje lo llamó extranjero."
+    }
+  },
+  "militarismo-2": {
+    "definition": "Idea que defiende el predominio de los militares.",
+    "synonyms": [
+      "ideología militarista"
+    ],
+    "example": {
+      "word": "militarismo",
+      "text": "El ensayo critica el militarismo."
+    },
+    "exampleSynonym": {
+      "word": "ideología militarista",
+      "text": "El ensayo critica la ideología militarista."
+    }
+  },
+  "nahuatlismo-2": {
+    "definition": "Palabra o rasgo del náhuatl usado en otra lengua.",
+    "synonyms": [
+      "préstamo del náhuatl"
+    ],
+    "example": {
+      "word": "nahuatlismo",
+      "text": "El diccionario recoge un nahuatlismo."
+    },
+    "exampleSynonym": {
+      "word": "préstamo del náhuatl",
+      "text": "El diccionario recoge un préstamo del náhuatl."
+    }
+  },
+  "nimiedad-minuciosidad": {
+    "definition": "Atención excesiva a los detalles pequeños.",
+    "synonyms": [
+      "minuciosidad"
+    ],
+    "example": {
+      "word": "nimiedad",
+      "text": "Revisó el texto con nimiedad."
+    },
+    "exampleSynonym": {
+      "word": "minuciosidad",
+      "text": "Revisó el texto con minuciosidad."
+    }
+  },
+  "parafrasis-3": {
+    "definition": "Explicación de una idea con otras palabras.",
+    "synonyms": [
+      "reformulación"
+    ],
+    "example": {
+      "word": "paráfrasis",
+      "text": "La paráfrasis aclara el sentido."
+    },
+    "exampleSynonym": {
+      "word": "reformulación",
+      "text": "La reformulación aclara el sentido."
+    }
+  },
+  "particula-3": {
+    "definition": "Palabra que no cambia de forma y cumple una función gramatical.",
+    "synonyms": [
+      "elemento gramatical"
+    ],
+    "example": {
+      "word": "partícula",
+      "text": "El profesor señaló la partícula."
+    },
+    "exampleSynonym": {
+      "word": "elemento gramatical",
+      "text": "El profesor señaló el elemento gramatical."
+    }
+  },
+  "rasgo-5": {
+    "definition": "Ocurrencia breve e ingeniosa, a menudo humorística.",
+    "synonyms": [
+      "ocurrencia"
+    ],
+    "example": {
+      "word": "rasgo",
+      "text": "Su rasgo hizo reír al grupo."
+    },
+    "exampleSynonym": {
+      "word": "ocurrencia",
+      "text": "Su ocurrencia hizo reír al grupo."
+    }
+  },
+  "regionalismo-3": {
+    "definition": "Palabra o expresión propia de una región.",
+    "synonyms": [
+      "localismo"
+    ],
+    "example": {
+      "word": "regionalismo",
+      "text": "El cuento contiene un regionalismo."
+    },
+    "exampleSynonym": {
+      "word": "localismo",
+      "text": "El cuento contiene un localismo."
+    }
+  },
+  "remoque-2": {
+    "definition": "Palabra atrevida o con doble sentido.",
+    "synonyms": [
+      "palabra picante"
+    ],
+    "example": {
+      "word": "remoque",
+      "text": "Lanzó un remoque al pasar."
+    },
+    "exampleSynonym": {
+      "word": "palabra picante",
+      "text": "Lanzó una palabra picante al pasar."
+    }
+  },
+  "rostro-3": {
+    "definition": "Expresión de ánimo que muestra la cara.",
+    "synonyms": [
+      "semblante"
+    ],
+    "example": {
+      "word": "rostro",
+      "text": "Su rostro mostraba tristeza."
+    },
+    "exampleSynonym": {
+      "word": "semblante",
+      "text": "Su semblante mostraba tristeza."
+    }
+  },
+  "villania-indecent-expression": {
+    "definition": "Palabra grosera o indecente.",
+    "synonyms": [
+      "grosería"
+    ],
+    "example": {
+      "word": "villanía",
+      "text": "El personaje soltó una villanía."
+    },
+    "exampleSynonym": {
+      "word": "grosería",
+      "text": "El personaje soltó una grosería."
+    }
+  },
+  "ganote-very-loud-voice-venezuela": {
+    "definition": "Voz muy fuerte y sonora. Se usa en Venezuela.",
+    "synonyms": [
+      "vozarrón"
+    ],
+    "example": {
+      "word": "gañote",
+      "text": "Se oyó su gañote desde fuera."
+    },
+    "exampleSynonym": {
+      "word": "vozarrón",
+      "text": "Se oyó su vozarrón desde fuera."
+    }
+  },
+  "torrente-strong-full-sounding-voice": {
+    "definition": "Voz fuerte y sonora.",
+    "synonyms": [
+      "caudal vocal"
+    ],
+    "example": {
+      "word": "torrente",
+      "text": "Su torrente llenó la sala."
+    },
+    "exampleSynonym": {
+      "word": "caudal vocal",
+      "text": "Su caudal vocal llenó la sala."
+    }
+  },
+  "viveza-witty-remark": {
+    "definition": "Frase rápida e ingeniosa.",
+    "synonyms": [
+      "ocurrencia ingeniosa"
+    ],
+    "example": {
+      "word": "viveza",
+      "text": "Su viveza animó la charla."
+    },
+    "exampleSynonym": {
+      "word": "ocurrencia ingeniosa",
+      "text": "Su ocurrencia ingeniosa animó la charla."
+    }
+  },
+  "ripio-palabra-superflua-en-verso": {
+    "definition": "Palabra añadida solo para completar una rima o un verso.",
+    "synonyms": [
+      "relleno"
+    ],
+    "example": {
+      "word": "ripio",
+      "text": "El poeta quitó un ripio."
+    },
+    "exampleSynonym": {
+      "word": "relleno",
+      "text": "El poeta quitó un relleno."
+    }
+  },
+  "silbo-animal-call-1386": {
+    "definition": "Voz aguda de algunos animales.",
+    "synonyms": [
+      "silbido animal"
+    ],
+    "example": {
+      "word": "silbo",
+      "text": "Se oyó un silbo entre los árboles."
+    },
+    "exampleSynonym": {
+      "word": "silbido animal",
+      "text": "Se oyó un silbido animal entre los árboles."
+    }
+  },
+  "subsanacion": {
+    "definition": "Corrección de un error o defecto.",
+    "synonyms": [
+      "corrección"
+    ],
+    "example": {
+      "word": "subsanación",
+      "text": "La subsanación del error llevó una hora."
+    },
+    "exampleSynonym": {
+      "word": "corrección",
+      "text": "La corrección del error llevó una hora."
+    }
+  },
+  "punto-de-recogida": {
+    "definition": "Lugar donde se recoge un pedido o paquete.",
+    "synonyms": [
+      "lugar para recoger paquetes"
+    ],
+    "example": {
+      "word": "punto de recogida",
+      "text": "El punto de recogida está aquí."
+    },
+    "exampleSynonym": {
+      "word": "lugar para recoger paquetes",
+      "text": "El lugar para recoger paquetes está aquí."
+    }
+  },
+  "punto-de-agua": {
+    "definition": "Lugar donde se puede conseguir agua.",
+    "synonyms": [
+      "fuente pública"
+    ],
+    "example": {
+      "word": "punto de agua",
+      "text": "El punto de agua está en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "fuente pública",
+      "text": "La fuente pública está en la plaza."
+    }
+  },
+  "diagnostico": {
+    "definition": "Resultado de analizar un problema o una enfermedad.",
+    "synonyms": [
+      "evaluación"
+    ],
+    "example": {
+      "word": "diagnóstico",
+      "text": "El diagnóstico aclaró la causa."
+    },
+    "exampleSynonym": {
+      "word": "evaluación",
+      "text": "La evaluación aclaró la causa."
+    }
+  },
+  "foro": {
+    "definition": "Lugar donde un tribunal trata y resuelve casos.",
+    "synonyms": [
+      "tribunal"
+    ],
+    "example": {
+      "word": "foro",
+      "text": "El foro escuchó a las partes."
+    },
+    "exampleSynonym": {
+      "word": "tribunal",
+      "text": "El tribunal escuchó a las partes."
+    }
+  },
+  "estuario": {
+    "definition": "Desembocadura amplia donde se mezclan agua dulce y salada.",
+    "synonyms": [
+      "desembocadura"
+    ],
+    "example": {
+      "word": "estuario",
+      "text": "El estuario recibe agua del río."
+    },
+    "exampleSynonym": {
+      "word": "desembocadura",
+      "text": "La desembocadura recibe agua del río."
+    }
+  },
+  "alcornocal": {
+    "definition": "Bosque donde crecen muchos alcornoques.",
+    "synonyms": [
+      "bosque de alcornoques"
+    ],
+    "example": {
+      "word": "alcornocal",
+      "text": "Paseamos por el alcornocal."
+    },
+    "exampleSynonym": {
+      "word": "bosque de alcornoques",
+      "text": "Paseamos por el bosque de alcornoques."
+    }
+  },
+  "alisado": {
+    "definition": "Acción de dejar lisa una superficie.",
+    "synonyms": [
+      "alisamiento"
+    ],
+    "example": {
+      "word": "alisado",
+      "text": "El alisado de la pared terminó ayer."
+    },
+    "exampleSynonym": {
+      "word": "alisamiento",
+      "text": "El alisamiento de la pared terminó ayer."
+    }
+  },
+  "aserrado": {
+    "definition": "Corte de madera con una sierra.",
+    "synonyms": [
+      "corte con sierra"
+    ],
+    "example": {
+      "word": "aserrado",
+      "text": "El aserrado produjo tablas iguales."
+    },
+    "exampleSynonym": {
+      "word": "corte con sierra",
+      "text": "El corte con sierra produjo tablas iguales."
+    }
+  },
+  "baboseo": {
+    "definition": "Acción de soltar mucha saliva o de hacerla caer.",
+    "synonyms": [
+      "babeo"
+    ],
+    "example": {
+      "word": "baboseo",
+      "text": "El baboseo del bebé mojó la camisa."
+    },
+    "exampleSynonym": {
+      "word": "babeo",
+      "text": "El babeo del bebé mojó la camisa."
+    }
+  },
+  "bordadura": {
+    "definition": "Trabajo de bordar o adorno hecho con hilo.",
+    "synonyms": [
+      "bordado"
+    ],
+    "example": {
+      "word": "bordadura",
+      "text": "La bordadura adornaba el mantel."
+    },
+    "exampleSynonym": {
+      "word": "bordado",
+      "text": "El bordado adornaba el mantel."
+    }
+  },
+  "callejeo": {
+    "definition": "Paseo por varias calles sin rumbo fijo.",
+    "synonyms": [
+      "paseo por las calles"
+    ],
+    "example": {
+      "word": "callejeo",
+      "text": "El callejeo duró una hora."
+    },
+    "exampleSynonym": {
+      "word": "paseo por las calles",
+      "text": "El paseo por las calles duró una hora."
+    }
+  },
+  "centelleo": {
+    "definition": "Luz que brilla brevemente y se apaga varias veces.",
+    "synonyms": [
+      "destello"
+    ],
+    "example": {
+      "word": "centelleo",
+      "text": "Vimos un centelleo en el cielo."
+    },
+    "exampleSynonym": {
+      "word": "destello",
+      "text": "Vimos un destello en el cielo."
+    }
+  },
+  "chacoteo": {
+    "definition": "Bromas y risas ruidosas entre varias personas.",
+    "synonyms": [
+      "broma"
+    ],
+    "example": {
+      "word": "chacoteo",
+      "text": "El chacoteo interrumpió la charla."
+    },
+    "exampleSynonym": {
+      "word": "broma",
+      "text": "La broma interrumpió la charla."
+    }
+  },
+  "chapaleo": {
+    "definition": "Movimiento en el agua que produce ruido y salpicaduras.",
+    "synonyms": [
+      "chapoteo"
+    ],
+    "example": {
+      "word": "chapaleo",
+      "text": "Se oía el chapaleo de los niños."
+    },
+    "exampleSynonym": {
+      "word": "chapoteo",
+      "text": "Se oía el chapoteo de los niños."
+    }
+  },
+  "chapoteo": {
+    "definition": "Movimiento en el agua que produce ruido y salpicaduras.",
+    "synonyms": [
+      "chapaleo"
+    ],
+    "example": {
+      "word": "chapoteo",
+      "text": "El chapoteo despertó al perro."
+    },
+    "exampleSynonym": {
+      "word": "chapaleo",
+      "text": "El chapaleo despertó al perro."
+    }
+  },
+  "chifla": {
+    "definition": "Silbido. También, instrumento para silbar.",
+    "synonyms": [
+      "silbato"
+    ],
+    "example": {
+      "word": "chifla",
+      "text": "Guardó la chifla en el bolso."
+    },
+    "exampleSynonym": {
+      "word": "silbato",
+      "text": "Guardó el silbato en el bolso."
+    }
+  },
+  "cochiquera": {
+    "definition": "Corral donde se guardan los cerdos.",
+    "synonyms": [
+      "pocilga"
+    ],
+    "example": {
+      "word": "cochiquera",
+      "text": "Limpiaron la cochiquera."
+    },
+    "exampleSynonym": {
+      "word": "pocilga",
+      "text": "Limpiaron la pocilga."
+    }
+  },
+  "conejal": {
+    "definition": "Lugar donde se crían conejos.",
+    "synonyms": [
+      "criadero de conejos"
+    ],
+    "example": {
+      "word": "conejal",
+      "text": "Visitaron el conejal."
+    },
+    "exampleSynonym": {
+      "word": "criadero de conejos",
+      "text": "Visitaron el criadero de conejos."
+    }
+  },
+  "copisteria": {
+    "definition": "Tienda donde hacen copias de documentos.",
+    "synonyms": [
+      "tienda de fotocopias"
+    ],
+    "example": {
+      "word": "copistería",
+      "text": "Imprimí el plano en la copistería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de fotocopias",
+      "text": "Imprimí el plano en la tienda de fotocopias."
+    }
+  },
+  "desbandada": {
+    "definition": "Dispersión rápida y desordenada de un grupo.",
+    "synonyms": [
+      "estampida"
+    ],
+    "example": {
+      "word": "desbandada",
+      "text": "La desbandada vació la plaza."
+    },
+    "exampleSynonym": {
+      "word": "estampida",
+      "text": "La estampida vació la plaza."
+    }
+  },
+  "desove": {
+    "definition": "Puesta de huevos, especialmente en peces.",
+    "synonyms": [
+      "puesta de huevos"
+    ],
+    "example": {
+      "word": "desove",
+      "text": "El desove ocurre en primavera."
+    },
+    "exampleSynonym": {
+      "word": "puesta de huevos",
+      "text": "La puesta de huevos ocurre en primavera."
+    }
+  },
+  "enjaguadura": {
+    "definition": "Lavado con agua para quitar el jabón.",
+    "synonyms": [
+      "enjuague"
+    ],
+    "example": {
+      "word": "enjaguadura",
+      "text": "La enjaguadura quitó el jabón."
+    },
+    "exampleSynonym": {
+      "word": "enjuague",
+      "text": "El enjuague quitó el jabón."
+    }
+  },
+  "henil": {
+    "definition": "Lugar donde se guarda el heno.",
+    "synonyms": [
+      "almacén de heno"
+    ],
+    "example": {
+      "word": "henil",
+      "text": "Guardaron la paja en el henil."
+    },
+    "exampleSynonym": {
+      "word": "almacén de heno",
+      "text": "Guardaron la paja en el almacén de heno."
+    }
+  },
+  "juncal": {
+    "definition": "Terreno donde crecen muchos juncos.",
+    "synonyms": [
+      "juncar"
+    ],
+    "example": {
+      "word": "juncal",
+      "text": "El sendero cruza el juncal."
+    },
+    "exampleSynonym": {
+      "word": "juncar",
+      "text": "El sendero cruza el juncar."
+    }
+  },
+  "lupanar": {
+    "definition": "Lugar donde se ejerce la prostitución.",
+    "synonyms": [
+      "burdel"
+    ],
+    "example": {
+      "word": "lupanar",
+      "text": "El relato transcurre en un lupanar."
+    },
+    "exampleSynonym": {
+      "word": "burdel",
+      "text": "El relato transcurre en un burdel."
+    }
+  },
+  "majada": {
+    "definition": "Lugar donde descansan el ganado y sus pastores.",
+    "synonyms": [
+      "redil"
+    ],
+    "example": {
+      "word": "majada",
+      "text": "El rebaño volvió a la majada."
+    },
+    "exampleSynonym": {
+      "word": "redil",
+      "text": "El rebaño volvió al redil."
+    }
+  },
+  "mascada": {
+    "definition": "Acción de masticar algo.",
+    "synonyms": [
+      "masticación"
+    ],
+    "example": {
+      "word": "mascada",
+      "text": "Dio una mascada al pan."
+    },
+    "exampleSynonym": {
+      "word": "masticación",
+      "text": "La masticación del pan fue lenta."
+    }
+  },
+  "muladar": {
+    "definition": "Lugar donde se echan estiércol o basura.",
+    "synonyms": [
+      "basurero"
+    ],
+    "example": {
+      "word": "muladar",
+      "text": "El carro llegó al muladar."
+    },
+    "exampleSynonym": {
+      "word": "basurero",
+      "text": "El carro llegó al basurero."
+    }
+  },
+  "nacedero": {
+    "definition": "Lugar donde brota agua de la tierra.",
+    "synonyms": [
+      "manantial"
+    ],
+    "example": {
+      "word": "nacedero",
+      "text": "El nacedero alimenta el río."
+    },
+    "exampleSynonym": {
+      "word": "manantial",
+      "text": "El manantial alimenta el río."
+    }
+  },
+  "pellejeria": {
+    "definition": "Tienda donde se preparan o venden pieles.",
+    "synonyms": [
+      "peletería"
+    ],
+    "example": {
+      "word": "pellejería",
+      "text": "Entró en la pellejería."
+    },
+    "exampleSynonym": {
+      "word": "peletería",
+      "text": "Entró en la peletería."
+    }
+  },
+  "pesquera": {
+    "definition": "Lugar donde se pesca con frecuencia.",
+    "synonyms": [
+      "zona pesquera"
+    ],
+    "example": {
+      "word": "pesquera",
+      "text": "La pesquera está cerca del puerto."
+    },
+    "exampleSynonym": {
+      "word": "zona pesquera",
+      "text": "La zona pesquera está cerca del puerto."
+    }
+  },
+  "rosaleda": {
+    "definition": "Lugar donde crecen muchos rosales.",
+    "synonyms": [
+      "rosedal"
+    ],
+    "example": {
+      "word": "rosaleda",
+      "text": "Paseamos por la rosaleda."
+    },
+    "exampleSynonym": {
+      "word": "rosedal",
+      "text": "Paseamos por el rosedal."
+    }
+  },
+  "secadero": {
+    "definition": "Lugar donde se dejan productos para secarlos.",
+    "synonyms": [
+      "tendedero"
+    ],
+    "example": {
+      "word": "secadero",
+      "text": "Llevaron la ropa al secadero."
+    },
+    "exampleSynonym": {
+      "word": "tendedero",
+      "text": "Llevaron la ropa al tendedero."
+    }
+  },
+  "semillero": {
+    "definition": "Lugar donde se siembran semillas para que broten.",
+    "synonyms": [
+      "sitio donde se siembran semillas"
+    ],
+    "example": {
+      "word": "semillero",
+      "text": "Regó el semillero esta mañana."
+    },
+    "exampleSynonym": {
+      "word": "sitio donde se siembran semillas",
+      "text": "Regó el sitio donde se siembran semillas."
+    }
+  },
+  "resbaladero": {
+    "definition": "Lugar donde es fácil resbalar.",
+    "synonyms": [
+      "sitio resbaladizo"
+    ],
+    "example": {
+      "word": "resbaladero",
+      "text": "El camino era un resbaladero."
+    },
+    "exampleSynonym": {
+      "word": "sitio resbaladizo",
+      "text": "El camino era un sitio resbaladizo."
+    }
+  },
+  "azufrera": {
+    "definition": "Lugar donde se extrae azufre.",
+    "synonyms": [
+      "mina de azufre"
+    ],
+    "example": {
+      "word": "azufrera",
+      "text": "La azufrera cerró hace años."
+    },
+    "exampleSynonym": {
+      "word": "mina de azufre",
+      "text": "La mina de azufre cerró hace años."
+    }
+  },
+  "henal": {
+    "definition": "Lugar donde se guarda el heno.",
+    "synonyms": [
+      "almacén de heno"
+    ],
+    "example": {
+      "word": "henal",
+      "text": "Dejaron el carro en el henal."
+    },
+    "exampleSynonym": {
+      "word": "almacén de heno",
+      "text": "Dejaron el carro en el almacén de heno."
+    }
+  },
+  "biotipo": {
+    "definition": "Conjunto de rasgos físicos de un grupo de seres vivos.",
+    "synonyms": [
+      "tipo biológico"
+    ],
+    "example": {
+      "word": "biotipo",
+      "text": "El estudio describe su biotipo."
+    },
+    "exampleSynonym": {
+      "word": "tipo biológico",
+      "text": "El estudio describe su tipo biológico."
+    }
+  },
+  "lechigada": {
+    "definition": "Crías nacidas en un mismo parto.",
+    "synonyms": [
+      "camada"
+    ],
+    "example": {
+      "word": "lechigada",
+      "text": "La lechigada dormía en el nido."
+    },
+    "exampleSynonym": {
+      "word": "camada",
+      "text": "La camada dormía en el nido."
+    }
+  },
+  "dial-4": {
+    "definition": "Conjunto de emisoras de radio que se reciben en un lugar.",
+    "synonyms": [
+      "banda de emisoras"
+    ],
+    "example": {
+      "word": "dial",
+      "text": "Buscó música en el dial."
+    },
+    "exampleSynonym": {
+      "word": "banda de emisoras",
+      "text": "Buscó música en la banda de emisoras."
+    }
+  },
+  "diorama-3": {
+    "definition": "Lugar donde se muestra un diorama al público.",
+    "synonyms": [
+      "espacio de exposición"
+    ],
+    "example": {
+      "word": "diorama",
+      "text": "El diorama abrió a las diez."
+    },
+    "exampleSynonym": {
+      "word": "espacio de exposición",
+      "text": "El espacio de exposición abrió a las diez."
+    }
+  },
+  "diputacion-2": {
+    "definition": "Grupo de personas elegidas para representar una provincia.",
+    "synonyms": [
+      "corporación provincial"
+    ],
+    "example": {
+      "word": "diputación",
+      "text": "La diputación aprobó el plan."
+    },
+    "exampleSynonym": {
+      "word": "corporación provincial",
+      "text": "La corporación provincial aprobó el plan."
+    }
+  },
+  "iconografia-coleccion": {
+    "definition": "Conjunto de imágenes sobre una persona o tema.",
+    "synonyms": [
+      "colección de imágenes"
+    ],
+    "example": {
+      "word": "iconografía",
+      "text": "Estudió la iconografía del artista."
+    },
+    "exampleSynonym": {
+      "word": "colección de imágenes",
+      "text": "Estudió la colección de imágenes del artista."
+    }
+  },
+  "empalme-cruce": {
+    "definition": "Lugar donde se unen dos caminos, vías o líneas.",
+    "synonyms": [
+      "cruce"
+    ],
+    "example": {
+      "word": "empalme",
+      "text": "Llegamos al empalme de las vías."
+    },
+    "exampleSynonym": {
+      "word": "cruce",
+      "text": "Llegamos al cruce de las vías."
+    }
+  },
+  "emplazamiento-lugar": {
+    "definition": "Lugar donde se sitúa algo.",
+    "synonyms": [
+      "ubicación"
+    ],
+    "example": {
+      "word": "emplazamiento",
+      "text": "Eligieron el emplazamiento del edificio."
+    },
+    "exampleSynonym": {
+      "word": "ubicación",
+      "text": "Eligieron la ubicación del edificio."
+    }
+  },
+  "empréstito-titulos": {
+    "definition": "Conjunto de títulos de deuda emitidos para obtener dinero prestado.",
+    "synonyms": [
+      "emisión de deuda"
+    ],
+    "example": {
+      "word": "empréstito",
+      "text": "La ciudad anunció un empréstito."
+    },
+    "exampleSynonym": {
+      "word": "emisión de deuda",
+      "text": "La ciudad anunció una emisión de deuda."
+    }
+  },
+  "round2424-episcopado-body": {
+    "definition": "Conjunto de obispos de un país o de la Iglesia católica.",
+    "synonyms": [
+      "grupo de obispos"
+    ],
+    "example": {
+      "word": "episcopado",
+      "text": "El episcopado publicó un mensaje."
+    },
+    "exampleSynonym": {
+      "word": "grupo de obispos",
+      "text": "El grupo de obispos publicó un mensaje."
+    }
+  },
+  "round2428-epopeya-epic-tradition": {
+    "definition": "Conjunto de poemas heroicos de un pueblo.",
+    "synonyms": [
+      "tradición épica"
+    ],
+    "example": {
+      "word": "epopeya",
+      "text": "Estudió la epopeya del pueblo."
+    },
+    "exampleSynonym": {
+      "word": "tradición épica",
+      "text": "Estudió la tradición épica del pueblo."
+    }
+  },
+  "round2432-erario-place": {
+    "definition": "Lugar donde se guarda el dinero público.",
+    "synonyms": [
+      "tesoro público"
+    ],
+    "example": {
+      "word": "erario",
+      "text": "El dinero pasó al erario."
+    },
+    "exampleSynonym": {
+      "word": "tesoro público",
+      "text": "El dinero pasó al tesoro público."
+    }
+  },
+  "round2468-escombrera-waste": {
+    "definition": "Montón de restos de obras.",
+    "synonyms": [
+      "acumulación de escombros"
+    ],
+    "example": {
+      "word": "escombrera",
+      "text": "La escombrera ocupaba el terreno."
+    },
+    "exampleSynonym": {
+      "word": "acumulación de escombros",
+      "text": "La acumulación de escombros ocupaba el terreno."
+    }
+  },
+  "round2468-escombrera-site": {
+    "definition": "Lugar donde se depositan restos de obras.",
+    "synonyms": [
+      "depósito de escombros"
+    ],
+    "example": {
+      "word": "escombrera",
+      "text": "Llevaron los restos a la escombrera."
+    },
+    "exampleSynonym": {
+      "word": "depósito de escombros",
+      "text": "Llevaron los restos al depósito de escombros."
+    }
+  },
+  "round2468-escondedero": {
+    "definition": "Lugar donde se guarda o esconde algo.",
+    "synonyms": [
+      "escondite"
+    ],
+    "example": {
+      "word": "escondedero",
+      "text": "Encontró el escondedero del mapa."
+    },
+    "exampleSynonym": {
+      "word": "escondite",
+      "text": "Encontró el escondite del mapa."
+    }
+  },
+  "round2497-esparraguera-lugar": {
+    "definition": "Lugar donde crecen muchos espárragos.",
+    "synonyms": [
+      "campo de espárragos"
+    ],
+    "example": {
+      "word": "esparraguera",
+      "text": "Visitamos la esparraguera."
+    },
+    "exampleSynonym": {
+      "word": "campo de espárragos",
+      "text": "Visitamos el campo de espárragos."
+    }
+  },
+  "round2508-espetera-kitchen-utensils": {
+    "definition": "Conjunto de utensilios metálicos colgados en la cocina.",
+    "synonyms": [
+      "utensilios de cocina colgados"
+    ],
+    "example": {
+      "word": "espetera",
+      "text": "La espetera brillaba junto al fuego."
+    },
+    "exampleSynonym": {
+      "word": "utensilios de cocina colgados",
+      "text": "Los utensilios de cocina colgados brillaban junto al fuego."
+    }
+  },
+  "round2670-figureria-gestures": {
+    "definition": "Conjunto de gestos exagerados o afectados.",
+    "synonyms": [
+      "gesticulación"
+    ],
+    "example": {
+      "word": "figurería",
+      "text": "Su figurería distrajo al público."
+    },
+    "exampleSynonym": {
+      "word": "gesticulación",
+      "text": "Su gesticulación distrajo al público."
+    }
+  },
+  "round2805-garito-illegal-gambling": {
+    "definition": "Lugar donde se juega por dinero sin permiso legal.",
+    "synonyms": [
+      "casa de juego clandestina"
+    ],
+    "example": {
+      "word": "garito",
+      "text": "El relato menciona un garito."
+    },
+    "exampleSynonym": {
+      "word": "casa de juego clandestina",
+      "text": "El relato menciona una casa de juego clandestina."
+    }
+  },
+  "pesada-2": {
+    "definition": "Acción de medir cuánto pesa algo.",
+    "synonyms": [
+      "pesaje"
+    ],
+    "example": {
+      "word": "pesada",
+      "text": "La pesada de las cajas terminó ayer."
+    },
+    "exampleSynonym": {
+      "word": "pesaje",
+      "text": "El pesaje de las cajas terminó ayer."
+    }
+  },
+  "plantel-2": {
+    "definition": "Lugar donde crecen plantas jóvenes antes de trasplantarlas.",
+    "synonyms": [
+      "vivero"
+    ],
+    "example": {
+      "word": "plantel",
+      "text": "Las plantas crecieron en el plantel."
+    },
+    "exampleSynonym": {
+      "word": "vivero",
+      "text": "Las plantas crecieron en el vivero."
+    }
+  },
+  "potajeria-almacen": {
+    "definition": "Lugar donde se guardan y reparten semillas o potajes.",
+    "synonyms": [
+      "almacén de semillas"
+    ],
+    "example": {
+      "word": "potajería",
+      "text": "El grano estaba en la potajería."
+    },
+    "exampleSynonym": {
+      "word": "almacén de semillas",
+      "text": "El grano estaba en el almacén de semillas."
+    }
+  },
+  "puesto-trabajo-2": {
+    "definition": "Lugar donde una persona trabaja.",
+    "synonyms": [
+      "espacio de trabajo"
+    ],
+    "example": {
+      "word": "puesto de trabajo",
+      "text": "Dejó limpio su puesto de trabajo."
+    },
+    "exampleSynonym": {
+      "word": "espacio de trabajo",
+      "text": "Dejó limpio su espacio de trabajo."
+    }
+  },
+  "punto-encuentro-2": {
+    "definition": "Lugar donde se reúne la gente tras una evacuación.",
+    "synonyms": [
+      "zona de reunión de emergencia"
+    ],
+    "example": {
+      "word": "punto de encuentro",
+      "text": "Todos llegaron al punto de encuentro."
+    },
+    "exampleSynonym": {
+      "word": "zona de reunión de emergencia",
+      "text": "Todos llegaron a la zona de reunión de emergencia."
+    }
+  }
+}

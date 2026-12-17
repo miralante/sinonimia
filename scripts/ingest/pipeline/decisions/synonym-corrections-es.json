@@ -6856,11 +6856,7 @@
   },
   {
     "entry": "chifla",
-    "remove": [
-      "chifladera",
-      "chifle",
-      "chiflete"
-    ]
+    "remove": []
   },
   {
     "entry": "chiflato",
@@ -256652,9 +256648,7 @@
   },
   {
     "entry": "semillero",
-    "remove": [
-      "almácigo"
-    ],
+    "remove": [],
     "set": {
       "synonyms": [
         "sitio donde se siembran semillas"
@@ -258955,9 +258949,7 @@
   },
   {
     "entry": "alisado",
-    "remove": [
-      "alisadura"
-    ]
+    "remove": []
   },
   {
     "entry": "alisar",
