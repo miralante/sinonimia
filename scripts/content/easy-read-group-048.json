@@ -1,0 +1,1402 @@
+{
+  "abyecto": {
+    "definition": "Que provoca rechazo por ser muy malo. Antes también significaba humillado.",
+    "synonyms": [
+      "despreciable"
+    ],
+    "example": {
+      "word": "abyecta",
+      "text": "Su conducta fue abyecta."
+    },
+    "exampleSynonym": {
+      "word": "despreciable",
+      "text": "Su conducta fue despreciable."
+    }
+  },
+  "acartonado": {
+    "definition": "Que parece cartón o resulta duro y rígido. También describe algo poco natural.",
+    "synonyms": [
+      "rígido"
+    ],
+    "example": {
+      "word": "acartonado",
+      "text": "Su gesto era acartonado."
+    },
+    "exampleSynonym": {
+      "word": "rígido",
+      "text": "Su gesto era rígido."
+    }
+  },
+  "actuante": {
+    "definition": "Que interviene en un asunto. En derecho, también hace un trámite oficial.",
+    "synonyms": [
+      "que interviene"
+    ],
+    "example": {
+      "word": "actuante",
+      "text": "Era un participante actuante."
+    },
+    "exampleSynonym": {
+      "word": "que interviene",
+      "text": "Era un participante que interviene."
+    }
+  },
+  "acumulador": {
+    "definition": "Que junta cosas. También es un aparato que guarda energía.",
+    "synonyms": [
+      "que guarda energía"
+    ],
+    "example": {
+      "word": "acumulador",
+      "text": "Era un aparato acumulador."
+    },
+    "exampleSynonym": {
+      "word": "que guarda energía",
+      "text": "Era un aparato que guarda energía."
+    }
+  },
+  "adyuvante": {
+    "definition": "Que ayuda a mejorar un resultado. En medicina, ayuda a otro tratamiento.",
+    "synonyms": [
+      "que ayuda"
+    ],
+    "example": {
+      "word": "adyuvante",
+      "text": "Era un tratamiento adyuvante."
+    },
+    "exampleSynonym": {
+      "word": "que ayuda",
+      "text": "Era un tratamiento que ayuda."
+    }
+  },
+  "aglutinante": {
+    "definition": "Que une partículas o partes. En gramática, describe lenguas que unen partes de palabras.",
+    "synonyms": [
+      "adhesivo"
+    ],
+    "example": {
+      "word": "aglutinante",
+      "text": "Usaron un material aglutinante."
+    },
+    "exampleSynonym": {
+      "word": "adhesivo",
+      "text": "Usaron un material adhesivo."
+    }
+  },
+  "agorero": {
+    "definition": "Que anuncia algo malo. También se llama así a quien predice el futuro.",
+    "synonyms": [
+      "que anuncia algo malo"
+    ],
+    "example": {
+      "word": "agorero",
+      "text": "Tenía un tono agorero."
+    },
+    "exampleSynonym": {
+      "word": "que anuncia algo malo",
+      "text": "Tenía un tono que anuncia algo malo."
+    }
+  },
+  "alargador": {
+    "definition": "Que hace algo más largo. También puede ser un cable que prolonga otro.",
+    "synonyms": [
+      "extensor"
+    ],
+    "example": {
+      "word": "alargador",
+      "text": "Usó un cable alargador."
+    },
+    "exampleSynonym": {
+      "word": "extensor",
+      "text": "Usó un cable extensor."
+    }
+  },
+  "aleccionador": {
+    "definition": "Que enseña algo útil.",
+    "synonyms": [
+      "instructivo"
+    ],
+    "example": {
+      "word": "aleccionador",
+      "text": "Fue un ejemplo aleccionador."
+    },
+    "exampleSynonym": {
+      "word": "instructivo",
+      "text": "Fue un ejemplo instructivo."
+    }
+  },
+  "alharaquiento": {
+    "definition": "Que muestra sus emociones con mucho ruido y exageración.",
+    "synonyms": [
+      "exagerado"
+    ],
+    "example": {
+      "word": "alharaquiento",
+      "text": "Era un hombre alharaquiento."
+    },
+    "exampleSynonym": {
+      "word": "exagerado",
+      "text": "Era un hombre exagerado."
+    }
+  },
+  "alimentador": {
+    "definition": "Que da alimento. También es una pieza que suministra energía o materiales.",
+    "synonyms": [
+      "que alimenta"
+    ],
+    "example": {
+      "word": "alimentador",
+      "text": "Era un dispositivo alimentador."
+    },
+    "exampleSynonym": {
+      "word": "que alimenta",
+      "text": "Era un dispositivo que alimenta la máquina."
+    }
+  },
+  "alinador": {
+    "definition": "Que añade aliño a la comida. También puede ser quien lo hace.",
+    "synonyms": [
+      "que aliña"
+    ],
+    "example": {
+      "word": "aliñador",
+      "text": "Era un cocinero aliñador."
+    },
+    "exampleSynonym": {
+      "word": "que aliña",
+      "text": "Era un cocinero que aliña la comida."
+    }
+  },
+  "alisador": {
+    "definition": "Que quita asperezas y deja una superficie lisa.",
+    "synonyms": [
+      "que alisa"
+    ],
+    "example": {
+      "word": "alisador",
+      "text": "Era un producto alisador."
+    },
+    "exampleSynonym": {
+      "word": "que alisa",
+      "text": "Era un producto que alisa la superficie."
+    }
+  },
+  "anglofilo": {
+    "definition": "Que admira Inglaterra o su cultura.",
+    "synonyms": [
+      "admirador de Inglaterra"
+    ],
+    "example": {
+      "word": "anglófilo",
+      "text": "Era un escritor anglófilo."
+    },
+    "exampleSynonym": {
+      "word": "admirador de Inglaterra",
+      "text": "Era un escritor admirador de Inglaterra."
+    }
+  },
+  "anglofono": {
+    "definition": "Que habla inglés o pertenece a una comunidad que lo habla.",
+    "synonyms": [
+      "de habla inglesa"
+    ],
+    "example": {
+      "word": "anglófona",
+      "text": "Era una región anglófona."
+    },
+    "exampleSynonym": {
+      "word": "de habla inglesa",
+      "text": "Era una región de habla inglesa."
+    }
+  },
+  "anhelante": {
+    "definition": "Que desea algo con mucha fuerza. También describe una respiración agitada.",
+    "synonyms": [
+      "deseoso"
+    ],
+    "example": {
+      "word": "anhelante",
+      "text": "Estaba anhelante por volver."
+    },
+    "exampleSynonym": {
+      "word": "deseoso",
+      "text": "Estaba deseoso de volver."
+    }
+  },
+  "anisado": {
+    "definition": "Que contiene anís o sabe a anís. También es una bebida con ese sabor.",
+    "synonyms": [
+      "con sabor a anís"
+    ],
+    "example": {
+      "word": "anisado",
+      "text": "Era un licor anisado."
+    },
+    "exampleSynonym": {
+      "word": "con sabor a anís",
+      "text": "Era un licor con sabor a anís."
+    }
+  },
+  "antecesor": {
+    "definition": "Que estuvo antes que otra persona en un cargo o una serie.",
+    "synonyms": [
+      "predecesor"
+    ],
+    "example": {
+      "word": "antecesor",
+      "text": "Fue su antecesor en el cargo."
+    },
+    "exampleSynonym": {
+      "word": "predecesor",
+      "text": "Fue su predecesor en el cargo."
+    }
+  },
+  "antiadherente": {
+    "definition": "Que evita que otras cosas se peguen a una superficie.",
+    "synonyms": [
+      "no adherente"
+    ],
+    "example": {
+      "word": "antiadherente",
+      "text": "La sartén era antiadherente."
+    },
+    "exampleSynonym": {
+      "word": "no adherente",
+      "text": "La sartén era de material no adherente."
+    }
+  },
+  "anticorrosivo": {
+    "definition": "Que evita o reduce el desgaste de un material por corrosión.",
+    "synonyms": [
+      "que evita la corrosión"
+    ],
+    "example": {
+      "word": "anticorrosivo",
+      "text": "Usó un producto anticorrosivo."
+    },
+    "exampleSynonym": {
+      "word": "que evita la corrosión",
+      "text": "Usó un producto que evita la corrosión."
+    }
+  },
+  "antideslizante": {
+    "definition": "Que evita que algo resbale sobre una superficie.",
+    "synonyms": [
+      "antiderrapante"
+    ],
+    "example": {
+      "word": "antideslizante",
+      "text": "Era una superficie antideslizante."
+    },
+    "exampleSynonym": {
+      "word": "antiderrapante",
+      "text": "Era una superficie antiderrapante."
+    }
+  },
+  "antiespasmodico": {
+    "definition": "Que alivia los espasmos. También se llama así al medicamento que lo hace.",
+    "synonyms": [
+      "que alivia los espasmos"
+    ],
+    "example": {
+      "word": "antiespasmódico",
+      "text": "Tomó un medicamento antiespasmódico."
+    },
+    "exampleSynonym": {
+      "word": "que alivia los espasmos",
+      "text": "Tomó un medicamento que alivia los espasmos."
+    }
+  },
+  "antiquisimo": {
+    "definition": "Que es muy antiguo.",
+    "synonyms": [
+      "muy antiguo"
+    ],
+    "example": {
+      "word": "antiquísimo",
+      "text": "Era un libro antiquísimo."
+    },
+    "exampleSynonym": {
+      "word": "muy antiguo",
+      "text": "Era un libro muy antiguo."
+    }
+  },
+  "antitetico": {
+    "definition": "Que es contrario a otra cosa.",
+    "synonyms": [
+      "opuestas"
+    ],
+    "example": {
+      "word": "antitéticas",
+      "text": "Eran dos ideas antitéticas."
+    },
+    "exampleSynonym": {
+      "word": "opuestas",
+      "text": "Eran dos ideas opuestas."
+    }
+  },
+  "antropocentrico": {
+    "definition": "Que sitúa al ser humano en el centro del mundo.",
+    "synonyms": [
+      "centrado en el ser humano"
+    ],
+    "example": {
+      "word": "antropocéntrico",
+      "text": "Era un enfoque antropocéntrico."
+    },
+    "exampleSynonym": {
+      "word": "centrado en el ser humano",
+      "text": "Era un enfoque centrado en el ser humano."
+    }
+  },
+  "antropologico": {
+    "definition": "Que se relaciona con el estudio de las sociedades humanas.",
+    "synonyms": [
+      "relacionado con la antropología"
+    ],
+    "example": {
+      "word": "antropológico",
+      "text": "Era un estudio antropológico."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con la antropología",
+      "text": "Era un estudio relacionado con la antropología."
+    }
+  },
+  "antropometrico": {
+    "definition": "Que se relaciona con medir las partes del cuerpo humano.",
+    "synonyms": [
+      "relativo a las medidas del cuerpo"
+    ],
+    "example": {
+      "word": "antropométrico",
+      "text": "Era un dato antropométrico."
+    },
+    "exampleSynonym": {
+      "word": "relativo a las medidas del cuerpo",
+      "text": "Era un dato relativo a las medidas del cuerpo."
+    }
+  },
+  "antropomorfico": {
+    "definition": "Que tiene forma o aspecto humano.",
+    "synonyms": [
+      "con forma humana"
+    ],
+    "example": {
+      "word": "antropomórfica",
+      "text": "Era una figura antropomórfica."
+    },
+    "exampleSynonym": {
+      "word": "con forma humana",
+      "text": "Era una figura con forma humana."
+    }
+  },
+  "anulador": {
+    "definition": "Que deja algo sin efecto. También puede ser quien lo hace.",
+    "synonyms": [
+      "que anula"
+    ],
+    "example": {
+      "word": "anulador",
+      "text": "Era un efecto anulador."
+    },
+    "exampleSynonym": {
+      "word": "que anula",
+      "text": "Fue un efecto que anula la decisión anterior."
+    }
+  },
+  "anunciador": {
+    "definition": "Que anuncia algo. También puede ser quien hace el anuncio.",
+    "synonyms": [
+      "anunciante"
+    ],
+    "example": {
+      "word": "anunciador",
+      "text": "Era un gesto anunciador."
+    },
+    "exampleSynonym": {
+      "word": "anunciante",
+      "text": "Era un gesto anunciante."
+    }
+  },
+  "apabullante": {
+    "definition": "Que abruma por su fuerza o intensidad.",
+    "synonyms": [
+      "abrumador"
+    ],
+    "example": {
+      "word": "apabullante",
+      "text": "Fue una respuesta apabullante."
+    },
+    "exampleSynonym": {
+      "word": "abrumador",
+      "text": "Fue una respuesta abrumadora."
+    }
+  },
+  "apaciguador": {
+    "definition": "Que calma una discusión o un enfado.",
+    "synonyms": [
+      "conciliador"
+    ],
+    "example": {
+      "word": "apaciguador",
+      "text": "Tuvo un tono apaciguador."
+    },
+    "exampleSynonym": {
+      "word": "conciliador",
+      "text": "Tuvo un tono conciliador."
+    }
+  },
+  "apesadumbrado": {
+    "definition": "Que siente tristeza o pena.",
+    "synonyms": [
+      "apenado"
+    ],
+    "example": {
+      "word": "apesadumbrado",
+      "text": "Se veía apesadumbrado."
+    },
+    "exampleSynonym": {
+      "word": "apenado",
+      "text": "Se veía apenado."
+    }
+  },
+  "apetecedor": {
+    "definition": "Que despierta ganas de comer o de tener algo.",
+    "synonyms": [
+      "atractivo"
+    ],
+    "example": {
+      "word": "apetecedor",
+      "text": "El plato era apetecedor."
+    },
+    "exampleSynonym": {
+      "word": "atractivo",
+      "text": "El plato era atractivo."
+    }
+  },
+  "apilador": {
+    "definition": "Que coloca cosas unas encima de otras. También puede ser una máquina.",
+    "synonyms": [
+      "que apila"
+    ],
+    "example": {
+      "word": "apilador",
+      "text": "Era una máquina apiladora."
+    },
+    "exampleSynonym": {
+      "word": "que apila",
+      "text": "Era una máquina que apila cajas."
+    }
+  },
+  "aplacador": {
+    "definition": "Que calma un enfado o una inquietud.",
+    "synonyms": [
+      "que calma"
+    ],
+    "example": {
+      "word": "aplacador",
+      "text": "Tuvo un efecto aplacador."
+    },
+    "exampleSynonym": {
+      "word": "que calma",
+      "text": "Tuvo un efecto que calma el ánimo."
+    }
+  },
+  "apodador": {
+    "definition": "Que suele poner apodos a otras personas.",
+    "synonyms": [
+      "que pone apodos"
+    ],
+    "example": {
+      "word": "apodador",
+      "text": "Era un vecino apodador."
+    },
+    "exampleSynonym": {
+      "word": "que pone apodos",
+      "text": "Era un vecino que pone apodos."
+    }
+  },
+  "aporcador": {
+    "definition": "Que amontona tierra alrededor de una planta. También puede ser un instrumento.",
+    "synonyms": [
+      "que amontona tierra"
+    ],
+    "example": {
+      "word": "aporcador",
+      "text": "Era un instrumento aporcador."
+    },
+    "exampleSynonym": {
+      "word": "que amontona tierra",
+      "text": "Era un instrumento que amontona tierra."
+    }
+  },
+  "apreciador": {
+    "definition": "Que reconoce el valor de algo o alguien.",
+    "synonyms": [
+      "que valora"
+    ],
+    "example": {
+      "word": "apreciador",
+      "text": "Era un apreciador del arte."
+    },
+    "exampleSynonym": {
+      "word": "que valora",
+      "text": "Era alguien que valora el arte."
+    }
+  },
+  "apremiador": {
+    "definition": "Que insiste en que alguien actúe pronto.",
+    "synonyms": [
+      "que apremia"
+    ],
+    "example": {
+      "word": "apremiador",
+      "text": "Tenía un tono apremiador."
+    },
+    "exampleSynonym": {
+      "word": "que apremia",
+      "text": "Tenía un tono que apremia."
+    }
+  },
+  "aprendedor": {
+    "definition": "Que aprende algo.",
+    "synonyms": [
+      "aprendiz"
+    ],
+    "example": {
+      "word": "aprendedor",
+      "text": "Era un joven aprendedor."
+    },
+    "exampleSynonym": {
+      "word": "aprendiz",
+      "text": "Era un joven aprendiz."
+    }
+  },
+  "aprensador": {
+    "definition": "Que aprieta algo con una prensa. También puede ser la máquina que lo hace.",
+    "synonyms": [
+      "que prensa"
+    ],
+    "example": {
+      "word": "aprensador",
+      "text": "Era un aparato aprensador."
+    },
+    "exampleSynonym": {
+      "word": "que prensa",
+      "text": "Era un aparato que prensa materiales."
+    }
+  },
+  "apriesa": {
+    "definition": "Que se hace con rapidez. Es una forma antigua de decir aprisa.",
+    "synonyms": [
+      "aprisa"
+    ],
+    "example": {
+      "word": "apriesa",
+      "text": "Caminaba apriesa."
+    },
+    "exampleSynonym": {
+      "word": "aprisa",
+      "text": "Caminaba aprisa."
+    }
+  },
+  "aprobador": {
+    "definition": "Que da su aprobación. También puede ser quien aprueba algo.",
+    "synonyms": [
+      "que aprueba"
+    ],
+    "example": {
+      "word": "aprobador",
+      "text": "Era un gesto aprobador."
+    },
+    "exampleSynonym": {
+      "word": "que aprueba",
+      "text": "Era un gesto que aprueba la propuesta."
+    }
+  },
+  "aprobativo": {
+    "definition": "Que muestra o da aprobación.",
+    "synonyms": [
+      "aprobador"
+    ],
+    "example": {
+      "word": "aprobativo",
+      "text": "Fue un gesto aprobativo."
+    },
+    "exampleSynonym": {
+      "word": "aprobador",
+      "text": "Fue un gesto aprobador."
+    }
+  },
+  "apropiador": {
+    "definition": "Que toma algo como propio. También puede ser quien lo hace.",
+    "synonyms": [
+      "que se apropia"
+    ],
+    "example": {
+      "word": "apropiador",
+      "text": "Era un personaje apropiador."
+    },
+    "exampleSynonym": {
+      "word": "que se apropia",
+      "text": "Era un personaje que se apropia de bienes ajenos."
+    }
+  },
+  "aprovechador": {
+    "definition": "Que saca partido de algo. También puede ser quien lo hace.",
+    "synonyms": [
+      "que aprovecha"
+    ],
+    "example": {
+      "word": "aprovechador",
+      "text": "Era un joven aprovechador."
+    },
+    "exampleSynonym": {
+      "word": "que aprovecha",
+      "text": "Era un joven que aprovecha las oportunidades."
+    }
+  },
+  "aquejador": {
+    "definition": "Que causa molestias o tristeza.",
+    "synonyms": [
+      "que aflige"
+    ],
+    "example": {
+      "word": "aquejador",
+      "text": "Era un dolor aquejador."
+    },
+    "exampleSynonym": {
+      "word": "que aflige",
+      "text": "Era un dolor que aflige."
+    }
+  },
+  "aquiescente": {
+    "definition": "Que acepta algo o muestra su acuerdo.",
+    "synonyms": [
+      "conforme"
+    ],
+    "example": {
+      "word": "aquiescente",
+      "text": "Se mostró aquiescente."
+    },
+    "exampleSynonym": {
+      "word": "conforme",
+      "text": "Se mostró conforme."
+    }
+  },
+  "aquietador": {
+    "definition": "Que calma a alguien o algo.",
+    "synonyms": [
+      "calmante"
+    ],
+    "example": {
+      "word": "aquietador",
+      "text": "Fue un efecto aquietador."
+    },
+    "exampleSynonym": {
+      "word": "calmante",
+      "text": "Fue un efecto calmante."
+    }
+  },
+  "arcaizante": {
+    "definition": "Que usa palabras o estilos antiguos.",
+    "synonyms": [
+      "que usa formas antiguas"
+    ],
+    "example": {
+      "word": "arcaizante",
+      "text": "Su estilo era arcaizante."
+    },
+    "exampleSynonym": {
+      "word": "que usa formas antiguas",
+      "text": "Era un estilo que usa formas antiguas."
+    }
+  },
+  "arcilloso": {
+    "definition": "Que contiene mucha arcilla o tiene sus características.",
+    "synonyms": [
+      "con arcilla"
+    ],
+    "example": {
+      "word": "arcilloso",
+      "text": "El suelo era arcilloso."
+    },
+    "exampleSynonym": {
+      "word": "con arcilla",
+      "text": "El suelo era de tierra con arcilla."
+    }
+  },
+  "arengador": {
+    "definition": "Que habla para animar a un grupo. También puede ser quien lo hace.",
+    "synonyms": [
+      "que anima al grupo"
+    ],
+    "example": {
+      "word": "arengador",
+      "text": "Era un hábil arengador."
+    },
+    "exampleSynonym": {
+      "word": "que anima al grupo",
+      "text": "Era un orador que anima al grupo."
+    }
+  },
+  "arenoso": {
+    "definition": "Que contiene mucha arena.",
+    "synonyms": [
+      "con arena"
+    ],
+    "example": {
+      "word": "arenoso",
+      "text": "El suelo era arenoso."
+    },
+    "exampleSynonym": {
+      "word": "con arena",
+      "text": "El suelo era de tierra con arena."
+    }
+  },
+  "argentador": {
+    "definition": "Que cubre algo con plata o le da su brillo.",
+    "synonyms": [
+      "plateador"
+    ],
+    "example": {
+      "word": "argentador",
+      "text": "Era un producto argentador."
+    },
+    "exampleSynonym": {
+      "word": "plateador",
+      "text": "Era un producto plateador."
+    }
+  },
+  "argentoso": {
+    "definition": "Que contiene plata.",
+    "synonyms": [
+      "con plata"
+    ],
+    "example": {
+      "word": "argentoso",
+      "text": "Era un mineral argentoso."
+    },
+    "exampleSynonym": {
+      "word": "con plata",
+      "text": "Era un mineral con plata."
+    }
+  },
+  "arrebanador": {
+    "definition": "Que recoge lo que queda en un plato o recipiente.",
+    "synonyms": [
+      "que recoge"
+    ],
+    "example": {
+      "word": "arrebañador",
+      "text": "Era un gesto arrebañador."
+    },
+    "exampleSynonym": {
+      "word": "que recoge",
+      "text": "Era un utensilio que recoge los restos."
+    }
+  },
+  "arrebatador": {
+    "definition": "Que cautiva o despierta una emoción fuerte.",
+    "synonyms": [
+      "cautivador"
+    ],
+    "example": {
+      "word": "arrebatador",
+      "text": "Tenía un encanto arrebatador."
+    },
+    "exampleSynonym": {
+      "word": "cautivador",
+      "text": "Tenía un encanto cautivador."
+    }
+  },
+  "arrullador": {
+    "definition": "Que arrulla con sonidos suaves.",
+    "synonyms": [
+      "suave"
+    ],
+    "example": {
+      "word": "arrullador",
+      "text": "Era un canto arrullador."
+    },
+    "exampleSynonym": {
+      "word": "suave",
+      "text": "Era un canto suave."
+    }
+  },
+  "articulador": {
+    "definition": "Que une o conecta partes. También puede ser quien las une.",
+    "synonyms": [
+      "conector"
+    ],
+    "example": {
+      "word": "articulador",
+      "text": "Era un elemento articulador."
+    },
+    "exampleSynonym": {
+      "word": "conector",
+      "text": "Era un elemento conector."
+    }
+  },
+  "ascoroso": {
+    "definition": "Que da asco. Es una forma antigua de decir asqueroso.",
+    "synonyms": [
+      "asqueroso"
+    ],
+    "example": {
+      "word": "ascoroso",
+      "text": "Era un olor ascoroso."
+    },
+    "exampleSynonym": {
+      "word": "asqueroso",
+      "text": "Era un olor asqueroso."
+    }
+  },
+  "ascetico": {
+    "definition": "Que busca una vida muy sencilla y evita comodidades. También describe esa forma de vida.",
+    "synonyms": [
+      "austera"
+    ],
+    "example": {
+      "word": "ascética",
+      "text": "Llevaba una vida ascética."
+    },
+    "exampleSynonym": {
+      "word": "austera",
+      "text": "Llevaba una vida austera."
+    }
+  },
+  "asechador": {
+    "definition": "Que observa a escondidas esperando el momento de actuar.",
+    "synonyms": [
+      "acechante"
+    ],
+    "example": {
+      "word": "asechador",
+      "text": "Era un observador asechador."
+    },
+    "exampleSynonym": {
+      "word": "acechante",
+      "text": "Era un observador acechante."
+    }
+  },
+  "fibrosis": {
+    "definition": "Aumento de tejido parecido a una cicatriz en un órgano.",
+    "synonyms": [
+      "formación de tejido cicatricial"
+    ],
+    "example": {
+      "word": "fibrosis",
+      "text": "El informe menciona fibrosis."
+    },
+    "exampleSynonym": {
+      "word": "formación de tejido cicatricial",
+      "text": "El informe menciona formación de tejido cicatricial."
+    }
+  },
+  "anemico": {
+    "definition": "Que tiene pocos glóbulos rojos sanos o poca hemoglobina.",
+    "synonyms": [
+      "con anemia"
+    ],
+    "example": {
+      "word": "anémico",
+      "text": "El paciente estaba anémico."
+    },
+    "exampleSynonym": {
+      "word": "con anemia",
+      "text": "El paciente estaba con anemia."
+    }
+  },
+  "colegiado": {
+    "definition": "Que pertenece a un colegio profesional.",
+    "synonyms": [
+      "inscrito en un colegio profesional"
+    ],
+    "example": {
+      "word": "colegiado",
+      "text": "Era un médico colegiado."
+    },
+    "exampleSynonym": {
+      "word": "inscrito en un colegio profesional",
+      "text": "Era un médico inscrito en un colegio profesional."
+    }
+  },
+  "fraudulento": {
+    "definition": "Que usa el engaño para conseguir un beneficio indebido.",
+    "synonyms": [
+      "engañoso"
+    ],
+    "example": {
+      "word": "fraudulento",
+      "text": "El anuncio era fraudulento."
+    },
+    "exampleSynonym": {
+      "word": "engañoso",
+      "text": "El anuncio era engañoso."
+    }
+  },
+  "malformacion": {
+    "definition": "Forma o estructura diferente de la habitual en una parte del cuerpo.",
+    "synonyms": [
+      "anomalía"
+    ],
+    "example": {
+      "word": "malformación",
+      "text": "Detectaron una malformación."
+    },
+    "exampleSynonym": {
+      "word": "anomalía",
+      "text": "Detectaron una anomalía."
+    }
+  },
+  "racista": {
+    "definition": "Que cree que un grupo racial es superior a otro.",
+    "synonyms": [
+      "partidario del racismo"
+    ],
+    "example": {
+      "word": "racista",
+      "text": "Hizo un comentario racista."
+    },
+    "exampleSynonym": {
+      "word": "partidario del racismo",
+      "text": "Era partidario del racismo."
+    }
+  },
+  "trombosis": {
+    "definition": "Formación de un coágulo dentro de un vaso sanguíneo o del corazón.",
+    "synonyms": [
+      "formación de un coágulo"
+    ],
+    "example": {
+      "word": "trombosis",
+      "text": "El médico explicó la trombosis."
+    },
+    "exampleSynonym": {
+      "word": "formación de un coágulo",
+      "text": "El médico explicó la formación de un coágulo."
+    }
+  },
+  "desactualizado": {
+    "definition": "Que ya no tiene información reciente.",
+    "synonyms": [
+      "anticuado"
+    ],
+    "example": {
+      "word": "desactualizado",
+      "text": "El manual estaba desactualizado."
+    },
+    "exampleSynonym": {
+      "word": "anticuado",
+      "text": "El manual estaba anticuado."
+    }
+  },
+  "interanual": {
+    "definition": "Que compara un periodo con el mismo del año anterior.",
+    "synonyms": [
+      "respecto al año anterior"
+    ],
+    "example": {
+      "word": "interanual",
+      "text": "Fue una subida interanual."
+    },
+    "exampleSynonym": {
+      "word": "respecto al año anterior",
+      "text": "Fue una subida respecto al año anterior."
+    }
+  },
+  "altruista": {
+    "definition": "Que ayuda a otras personas sin buscar su propio beneficio.",
+    "synonyms": [
+      "desinteresada"
+    ],
+    "example": {
+      "word": "altruista",
+      "text": "Era una persona altruista."
+    },
+    "exampleSynonym": {
+      "word": "desinteresada",
+      "text": "Era una persona desinteresada."
+    }
+  },
+  "asertivo": {
+    "definition": "Que expresa sus ideas con claridad y respeta a los demás.",
+    "synonyms": [
+      "firme y respetuoso"
+    ],
+    "example": {
+      "word": "asertiva",
+      "text": "Su respuesta fue asertiva."
+    },
+    "exampleSynonym": {
+      "word": "firme y respetuoso",
+      "text": "Su tono fue firme y respetuoso."
+    }
+  },
+  "eventual": {
+    "definition": "Que puede ocurrir, aunque no es seguro. En el trabajo, también puede ser temporal.",
+    "synonyms": [
+      "posible"
+    ],
+    "example": {
+      "word": "eventual",
+      "text": "Previó un cambio eventual."
+    },
+    "exampleSynonym": {
+      "word": "posible",
+      "text": "Previó un cambio posible."
+    }
+  },
+  "competente": {
+    "definition": "Que sabe hacer una tarea. En derecho, describe a quien puede atender un caso.",
+    "synonyms": [
+      "capacitado"
+    ],
+    "example": {
+      "word": "competente",
+      "text": "Era un técnico competente."
+    },
+    "exampleSynonym": {
+      "word": "capacitado",
+      "text": "Era un técnico capacitado."
+    }
+  },
+  "insaturado": {
+    "definition": "Que tiene enlaces dobles o triples entre sus átomos.",
+    "synonyms": [
+      "no saturado"
+    ],
+    "example": {
+      "word": "insaturado",
+      "text": "Era un ácido insaturado."
+    },
+    "exampleSynonym": {
+      "word": "no saturado",
+      "text": "Era un ácido no saturado."
+    }
+  },
+  "diuretico": {
+    "definition": "Que hace que el cuerpo produzca más orina.",
+    "synonyms": [
+      "que aumenta la producción de orina"
+    ],
+    "example": {
+      "word": "diurético",
+      "text": "Era un efecto diurético."
+    },
+    "exampleSynonym": {
+      "word": "que aumenta la producción de orina",
+      "text": "Era un efecto que aumenta la producción de orina."
+    }
+  },
+  "segregacionista": {
+    "definition": "Que defiende separar a personas por su origen u otras características.",
+    "synonyms": [
+      "partidario de la segregación"
+    ],
+    "example": {
+      "word": "segregacionista",
+      "text": "Defendía una política segregacionista."
+    },
+    "exampleSynonym": {
+      "word": "partidario de la segregación",
+      "text": "Era partidario de la segregación."
+    }
+  },
+  "inflamatorio": {
+    "definition": "Que causa inflamación o se relaciona con ella.",
+    "synonyms": [
+      "relativo a la inflamación"
+    ],
+    "example": {
+      "word": "inflamatorio",
+      "text": "Era un proceso inflamatorio."
+    },
+    "exampleSynonym": {
+      "word": "relativo a la inflamación",
+      "text": "Era un proceso relativo a la inflamación."
+    }
+  },
+  "originario": {
+    "definition": "Que procede de un lugar, una familia o una tradición.",
+    "synonyms": [
+      "procedente de"
+    ],
+    "example": {
+      "word": "originario",
+      "text": "Era originario de Cádiz."
+    },
+    "exampleSynonym": {
+      "word": "procedente de",
+      "text": "Era procedente de Cádiz."
+    }
+  },
+  "solidario": {
+    "definition": "Que apoya a otra persona. En derecho, describe una responsabilidad compartida por todos.",
+    "synonyms": [
+      "que presta apoyo"
+    ],
+    "example": {
+      "word": "solidario",
+      "text": "Era un vecino solidario."
+    },
+    "exampleSynonym": {
+      "word": "que presta apoyo",
+      "text": "Era un vecino que presta apoyo."
+    }
+  },
+  "comprehension": {
+    "definition": "Capacidad de entender algo. Es una forma antigua y poco usada de comprensión.",
+    "synonyms": [
+      "comprensión"
+    ],
+    "example": {
+      "word": "comprehensión",
+      "text": "Usó la palabra comprehensión."
+    },
+    "exampleSynonym": {
+      "word": "comprensión",
+      "text": "Usó la palabra comprensión."
+    }
+  },
+  "alegal": {
+    "definition": "Que no tiene una norma específica que lo regule.",
+    "synonyms": [
+      "sin regulación específica"
+    ],
+    "example": {
+      "word": "alegal",
+      "text": "Era una actividad alegal."
+    },
+    "exampleSynonym": {
+      "word": "sin regulación específica",
+      "text": "Era una actividad sin regulación específica."
+    }
+  },
+  "colaborativo": {
+    "definition": "Que se hace con la ayuda coordinada de varias personas.",
+    "synonyms": [
+      "cooperativo"
+    ],
+    "example": {
+      "word": "colaborativo",
+      "text": "Fue un trabajo colaborativo."
+    },
+    "exampleSynonym": {
+      "word": "cooperativo",
+      "text": "Fue un trabajo cooperativo."
+    }
+  },
+  "consumador": {
+    "definition": "Que lleva algo hasta su final.",
+    "synonyms": [
+      "quien completa"
+    ],
+    "example": {
+      "word": "consumador",
+      "text": "Era el consumador del proyecto."
+    },
+    "exampleSynonym": {
+      "word": "quien completa",
+      "text": "Era quien completa el proyecto."
+    }
+  },
+  "desamparador": {
+    "definition": "Que deja a alguien sin ayuda o protección.",
+    "synonyms": [
+      "que deja sin ayuda"
+    ],
+    "example": {
+      "word": "desamparador",
+      "text": "Fue un gesto desamparador."
+    },
+    "exampleSynonym": {
+      "word": "que deja sin ayuda",
+      "text": "Fue un gesto que deja sin ayuda a otros."
+    }
+  },
+  "abductor": {
+    "definition": "Que aleja una parte del cuerpo de su centro. También es el músculo que lo hace.",
+    "synonyms": [
+      "que separa"
+    ],
+    "example": {
+      "word": "abductor",
+      "text": "Era un músculo abductor."
+    },
+    "exampleSynonym": {
+      "word": "que separa",
+      "text": "Era un músculo que separa esa parte del cuerpo."
+    }
+  },
+  "abisal": {
+    "definition": "Que se parece a un abismo. En el mar, describe zonas muy profundas.",
+    "synonyms": [
+      "muy profundo"
+    ],
+    "example": {
+      "word": "abisal",
+      "text": "Era un fondo abisal."
+    },
+    "exampleSynonym": {
+      "word": "muy profundo",
+      "text": "Era un fondo muy profundo."
+    }
+  },
+  "incontaminado": {
+    "definition": "Que no contiene sustancias que lo contaminan.",
+    "synonyms": [
+      "limpio"
+    ],
+    "example": {
+      "word": "incontaminado",
+      "text": "El suelo seguía incontaminado."
+    },
+    "exampleSynonym": {
+      "word": "limpio",
+      "text": "El suelo seguía limpio."
+    }
+  },
+  "indomito": {
+    "definition": "Que no ha sido domado.",
+    "synonyms": [
+      "sin domar"
+    ],
+    "example": {
+      "word": "indómito",
+      "text": "Era un caballo indómito."
+    },
+    "exampleSynonym": {
+      "word": "sin domar",
+      "text": "Era un caballo sin domar."
+    }
+  },
+  "inmisericorde": {
+    "definition": "Que no siente compasión por quien sufre.",
+    "synonyms": [
+      "sin compasión"
+    ],
+    "example": {
+      "word": "inmisericorde",
+      "text": "Su trato fue inmisericorde."
+    },
+    "exampleSynonym": {
+      "word": "sin compasión",
+      "text": "Actuó sin compasión."
+    }
+  },
+  "inviolable": {
+    "definition": "Que no se debe quebrantar ni vulnerar.",
+    "synonyms": [
+      "intocable"
+    ],
+    "example": {
+      "word": "inviolable",
+      "text": "Era un derecho inviolable."
+    },
+    "exampleSynonym": {
+      "word": "intocable",
+      "text": "Era un derecho intocable."
+    }
+  },
+  "bifloro": {
+    "definition": "Que tiene dos flores.",
+    "synonyms": [
+      "con dos flores"
+    ],
+    "example": {
+      "word": "bífloro",
+      "text": "Era un tallo bífloro."
+    },
+    "exampleSynonym": {
+      "word": "con dos flores",
+      "text": "Era un tallo con dos flores."
+    }
+  },
+  "brozoso": {
+    "definition": "Que tiene mucha maleza o restos de plantas.",
+    "synonyms": [
+      "con mucha maleza"
+    ],
+    "example": {
+      "word": "brozoso",
+      "text": "El terreno estaba brozoso."
+    },
+    "exampleSynonym": {
+      "word": "con mucha maleza",
+      "text": "Era un terreno con mucha maleza."
+    }
+  },
+  "deserrado": {
+    "definition": "Que no tiene errores.",
+    "synonyms": [
+      "sin errores"
+    ],
+    "example": {
+      "word": "deserrado",
+      "text": "El texto estaba deserrado."
+    },
+    "exampleSynonym": {
+      "word": "sin errores",
+      "text": "El texto estaba sin errores."
+    }
+  },
+  "bermejizo": {
+    "definition": "Que tiene un color parecido al rojo.",
+    "synonyms": [
+      "rojizo"
+    ],
+    "example": {
+      "word": "bermejizo",
+      "text": "El suelo era bermejizo."
+    },
+    "exampleSynonym": {
+      "word": "rojizo",
+      "text": "El suelo era rojizo."
+    }
+  },
+  "oral-ingested": {
+    "definition": "Que se toma por la boca.",
+    "synonyms": [
+      "por vía oral"
+    ],
+    "example": {
+      "word": "oral",
+      "text": "Era una medicina oral."
+    },
+    "exampleSynonym": {
+      "word": "por vía oral",
+      "text": "Era una medicina por vía oral."
+    }
+  },
+  "orondo-proud": {
+    "definition": "Que se muestra muy satisfecho de sí mismo.",
+    "synonyms": [
+      "presumido"
+    ],
+    "example": {
+      "word": "orondo",
+      "text": "Se veía orondo."
+    },
+    "exampleSynonym": {
+      "word": "presumido",
+      "text": "Se veía presumido."
+    }
+  },
+  "pagadero-easy": {
+    "definition": "Que puede pagarse con facilidad.",
+    "synonyms": [
+      "fácil de pagar"
+    ],
+    "example": {
+      "word": "pagadero",
+      "text": "Era un préstamo pagadero."
+    },
+    "exampleSynonym": {
+      "word": "fácil de pagar",
+      "text": "Era un préstamo fácil de pagar."
+    }
+  }
+}
