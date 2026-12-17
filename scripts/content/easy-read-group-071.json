@@ -1,0 +1,1402 @@
+{
+  "guarda-y-custodia": {
+    "definition": "Decisión sobre el cuidado diario de un hijo tras una separación.",
+    "synonyms": [
+      "custodia del hijo"
+    ],
+    "example": {
+      "word": "guarda y custodia",
+      "text": "Acordaron la guarda y custodia."
+    },
+    "exampleSynonym": {
+      "word": "custodia del hijo",
+      "text": "Acordaron la custodia del hijo."
+    }
+  },
+  "pareja-de-hecho": {
+    "definition": "Pareja que convive sin estar casada. Su reconocimiento legal depende del lugar.",
+    "synonyms": [
+      "unión de hecho"
+    ],
+    "example": {
+      "word": "pareja de hecho",
+      "text": "Registraron su pareja de hecho."
+    },
+    "exampleSynonym": {
+      "word": "unión de hecho",
+      "text": "Registraron su unión de hecho."
+    }
+  },
+  "acogimiento-familiar": {
+    "definition": "Cuidado de un menor por una familia distinta de la suya.",
+    "synonyms": [
+      "cuidado familiar temporal"
+    ],
+    "example": {
+      "word": "acogimiento familiar",
+      "text": "Solicitaron un acogimiento familiar."
+    },
+    "exampleSynonym": {
+      "word": "cuidado familiar temporal",
+      "text": "Solicitaron un cuidado familiar temporal."
+    }
+  },
+  "reclamacion-previa": {
+    "definition": "Petición que se presenta antes de iniciar ciertos procesos judiciales.",
+    "synonyms": [
+      "solicitud previa"
+    ],
+    "example": {
+      "word": "reclamación previa",
+      "text": "Presentó una reclamación previa."
+    },
+    "exampleSynonym": {
+      "word": "solicitud previa",
+      "text": "Presentó una solicitud previa."
+    }
+  },
+  "asistencia-juridica-gratuita": {
+    "definition": "Ayuda para pagar servicios legales cuando faltan recursos económicos.",
+    "synonyms": [
+      "ayuda legal gratuita"
+    ],
+    "example": {
+      "word": "asistencia jurídica gratuita",
+      "text": "Pidió asistencia jurídica gratuita."
+    },
+    "exampleSynonym": {
+      "word": "ayuda legal gratuita",
+      "text": "Pidió ayuda legal gratuita."
+    }
+  },
+  "procurador": {
+    "definition": "Profesional que representa a una parte ante un tribunal.",
+    "synonyms": [
+      "representante procesal"
+    ],
+    "example": {
+      "word": "procurador",
+      "text": "Habló con su procurador."
+    },
+    "exampleSynonym": {
+      "word": "representante procesal",
+      "text": "Habló con su representante procesal."
+    }
+  },
+  "vista-oral": {
+    "definition": "Acto en que las partes exponen sus argumentos ante un tribunal.",
+    "synonyms": [
+      "audiencia oral"
+    ],
+    "example": {
+      "word": "vista oral",
+      "text": "Asistió a la vista oral."
+    },
+    "exampleSynonym": {
+      "word": "audiencia oral",
+      "text": "Asistió a la audiencia oral."
+    }
+  },
+  "costas-judiciales": {
+    "definition": "Gastos de un proceso judicial que la ley permite reclamar.",
+    "synonyms": [
+      "gastos judiciales"
+    ],
+    "example": {
+      "word": "costas judiciales",
+      "text": "El juez decidió sobre las costas judiciales."
+    },
+    "exampleSynonym": {
+      "word": "gastos judiciales",
+      "text": "El juez decidió sobre los gastos judiciales."
+    }
+  },
+  "contencioso": {
+    "definition": "Conflicto que se lleva ante un tribunal para resolverlo.",
+    "synonyms": [
+      "conflicto judicial"
+    ],
+    "example": {
+      "word": "contencioso",
+      "text": "El asunto terminó en contencioso."
+    },
+    "exampleSynonym": {
+      "word": "conflicto judicial",
+      "text": "El asunto terminó en un conflicto judicial."
+    }
+  },
+  "almacenamiento-en-la-nube": {
+    "definition": "Guardar archivos en servidores accesibles por internet.",
+    "synonyms": [
+      "guardar en la nube"
+    ],
+    "example": {
+      "word": "almacenamiento en la nube",
+      "text": "Activó el almacenamiento en la nube."
+    },
+    "exampleSynonym": {
+      "word": "guardar en la nube",
+      "text": "Decidió guardar en la nube."
+    }
+  },
+  "actualizacion-automatica": {
+    "definition": "Cambio a una versión nueva sin tener que hacerlo manualmente.",
+    "synonyms": [
+      "actualización sin intervención"
+    ],
+    "example": {
+      "word": "actualización automática",
+      "text": "Activó la actualización automática."
+    },
+    "exampleSynonym": {
+      "word": "actualización sin intervención",
+      "text": "Activó la actualización sin intervención."
+    }
+  },
+  "cortafuegos-digital": {
+    "definition": "Sistema que controla las conexiones de red para proteger un dispositivo.",
+    "synonyms": [
+      "firewall"
+    ],
+    "example": {
+      "word": "cortafuegos digital",
+      "text": "Activó el cortafuegos digital."
+    },
+    "exampleSynonym": {
+      "word": "firewall",
+      "text": "Activó el firewall."
+    }
+  },
+  "enlace-acortado": {
+    "definition": "Dirección web breve que lleva a otra dirección.",
+    "synonyms": [
+      "enlace corto"
+    ],
+    "example": {
+      "word": "enlace acortado",
+      "text": "Compartió un enlace acortado."
+    },
+    "exampleSynonym": {
+      "word": "enlace corto",
+      "text": "Compartió un enlace corto."
+    }
+  },
+  "widget": {
+    "definition": "Pequeño elemento de una pantalla que muestra información o permite una acción.",
+    "synonyms": [
+      "módulo"
+    ],
+    "example": {
+      "word": "widget",
+      "text": "Añadió un widget al inicio."
+    },
+    "exampleSynonym": {
+      "word": "módulo",
+      "text": "Añadió un módulo al inicio."
+    }
+  },
+  "realidad-aumentada": {
+    "definition": "Tecnología que añade imágenes digitales a la vista del mundo real.",
+    "synonyms": [
+      "imágenes digitales superpuestas"
+    ],
+    "example": {
+      "word": "realidad aumentada",
+      "text": "Usó realidad aumentada en la visita."
+    },
+    "exampleSynonym": {
+      "word": "imágenes digitales superpuestas",
+      "text": "Usó imágenes digitales superpuestas en la visita."
+    }
+  },
+  "impresora-3d": {
+    "definition": "Máquina que crea objetos sólidos añadiendo material por capas.",
+    "synonyms": [
+      "impresora en tres dimensiones"
+    ],
+    "example": {
+      "word": "impresora 3D",
+      "text": "Usó una impresora 3D."
+    },
+    "exampleSynonym": {
+      "word": "impresora en tres dimensiones",
+      "text": "Usó una impresora en tres dimensiones."
+    }
+  },
+  "enchufe-inteligente": {
+    "definition": "Enchufe que se puede controlar a distancia mediante una conexión digital.",
+    "synonyms": [
+      "enchufe conectado"
+    ],
+    "example": {
+      "word": "enchufe inteligente",
+      "text": "Instaló un enchufe inteligente."
+    },
+    "exampleSynonym": {
+      "word": "enchufe conectado",
+      "text": "Instaló un enchufe conectado."
+    }
+  },
+  "termostato-inteligente": {
+    "definition": "Termostato que permite controlar la temperatura a distancia o programarla.",
+    "synonyms": [
+      "termostato conectado"
+    ],
+    "example": {
+      "word": "termostato inteligente",
+      "text": "Compró un termostato inteligente."
+    },
+    "exampleSynonym": {
+      "word": "termostato conectado",
+      "text": "Compró un termostato conectado."
+    }
+  },
+  "nombre-de-dominio": {
+    "definition": "Nombre que identifica un sitio web, como ejemplo.com.",
+    "synonyms": [
+      "dirección de dominio"
+    ],
+    "example": {
+      "word": "nombre de dominio",
+      "text": "Registró un nombre de dominio."
+    },
+    "exampleSynonym": {
+      "word": "dirección de dominio",
+      "text": "Registró una dirección de dominio."
+    }
+  },
+  "correo-basura": {
+    "definition": "Correo electrónico no deseado, a menudo publicitario.",
+    "synonyms": [
+      "correo no deseado"
+    ],
+    "example": {
+      "word": "correo basura",
+      "text": "Borró el correo basura."
+    },
+    "exampleSynonym": {
+      "word": "correo no deseado",
+      "text": "Borró el correo no deseado."
+    }
+  },
+  "camara-frontal": {
+    "definition": "Cámara situada en la parte delantera de un dispositivo.",
+    "synonyms": [
+      "cámara delantera"
+    ],
+    "example": {
+      "word": "cámara frontal",
+      "text": "Usó la cámara frontal."
+    },
+    "exampleSynonym": {
+      "word": "cámara delantera",
+      "text": "Usó la cámara delantera."
+    }
+  },
+  "grabar-pantalla": {
+    "definition": "Crear un vídeo de lo que aparece en la pantalla.",
+    "synonyms": [
+      "registrar la pantalla"
+    ],
+    "example": {
+      "word": "grabar pantalla",
+      "text": "Quiso grabar pantalla durante la reunión."
+    },
+    "exampleSynonym": {
+      "word": "registrar la pantalla",
+      "text": "Decidió registrar la pantalla."
+    }
+  },
+  "extintor-de-co2": {
+    "definition": "Extintor que usa dióxido de carbono para apagar incendios.",
+    "synonyms": [
+      "extintor de dióxido de carbono"
+    ],
+    "example": {
+      "word": "extintor de CO2",
+      "text": "Revisó el extintor de CO2."
+    },
+    "exampleSynonym": {
+      "word": "extintor de dióxido de carbono",
+      "text": "Revisó el extintor de dióxido de carbono."
+    }
+  },
+  "boca-de-incendio": {
+    "definition": "Toma de agua conectada a una manguera para combatir incendios.",
+    "synonyms": [
+      "boca de incendio equipada"
+    ],
+    "example": {
+      "word": "boca de incendio",
+      "text": "Revisaron la boca de incendio."
+    },
+    "exampleSynonym": {
+      "word": "boca de incendio equipada",
+      "text": "Revisaron la boca de incendio equipada."
+    }
+  },
+  "barandilla-de-seguridad": {
+    "definition": "Barrera que ayuda a evitar caídas desde un borde o escalera.",
+    "synonyms": [
+      "barandilla protectora"
+    ],
+    "example": {
+      "word": "barandilla de seguridad",
+      "text": "Instalaron una barandilla de seguridad."
+    },
+    "exampleSynonym": {
+      "word": "barandilla protectora",
+      "text": "Instalaron una barandilla protectora."
+    }
+  },
+  "suelo-antideslizante": {
+    "definition": "Suelo que reduce el riesgo de resbalar.",
+    "synonyms": [
+      "pavimento antideslizante"
+    ],
+    "example": {
+      "word": "suelo antideslizante",
+      "text": "Pusieron un suelo antideslizante."
+    },
+    "exampleSynonym": {
+      "word": "pavimento antideslizante",
+      "text": "Pusieron un pavimento antideslizante."
+    }
+  },
+  "aviso-de-suelo-mojado": {
+    "definition": "Señal que advierte de que el suelo está mojado.",
+    "synonyms": [
+      "señal de suelo mojado"
+    ],
+    "example": {
+      "word": "aviso de suelo mojado",
+      "text": "Colocaron un aviso de suelo mojado."
+    },
+    "exampleSynonym": {
+      "word": "señal de suelo mojado",
+      "text": "Colocaron una señal de suelo mojado."
+    }
+  },
+  "aviso-de-hielo": {
+    "definition": "Aviso de que puede haber hielo y resbalones.",
+    "synonyms": [
+      "alerta por hielo"
+    ],
+    "example": {
+      "word": "aviso de hielo",
+      "text": "Recibió un aviso de hielo."
+    },
+    "exampleSynonym": {
+      "word": "alerta por hielo",
+      "text": "Recibió una alerta por hielo."
+    }
+  },
+  "cadena-para-la-nieve": {
+    "definition": "Cadena que mejora el agarre de las ruedas sobre la nieve.",
+    "synonyms": [
+      "cadena de nieve"
+    ],
+    "example": {
+      "word": "cadena para la nieve",
+      "text": "Guardó la cadena para la nieve."
+    },
+    "exampleSynonym": {
+      "word": "cadena de nieve",
+      "text": "Guardó la cadena de nieve."
+    }
+  },
+  "detector-de-radon": {
+    "definition": "Aparato que mide el gas radón en un lugar.",
+    "synonyms": [
+      "medidor de radón"
+    ],
+    "example": {
+      "word": "detector de radón",
+      "text": "Instaló un detector de radón."
+    },
+    "exampleSynonym": {
+      "word": "medidor de radón",
+      "text": "Instaló un medidor de radón."
+    }
+  },
+  "valvula-de-seguridad-del-gas": {
+    "definition": "Válvula que corta o limita el gas cuando detecta un riesgo.",
+    "synonyms": [
+      "válvula de corte de gas"
+    ],
+    "example": {
+      "word": "válvula de seguridad del gas",
+      "text": "Revisó la válvula de seguridad del gas."
+    },
+    "exampleSynonym": {
+      "word": "válvula de corte de gas",
+      "text": "Revisó la válvula de corte de gas."
+    }
+  },
+  "aviso-de-gas": {
+    "definition": "Alerta que informa de una posible fuga de gas.",
+    "synonyms": [
+      "alerta de gas"
+    ],
+    "example": {
+      "word": "aviso de gas",
+      "text": "Recibió un aviso de gas."
+    },
+    "exampleSynonym": {
+      "word": "alerta de gas",
+      "text": "Recibió una alerta de gas."
+    }
+  },
+  "grupo-electrogeno": {
+    "definition": "Máquina que genera electricidad, por ejemplo, si falla la red.",
+    "synonyms": [
+      "generador eléctrico"
+    ],
+    "example": {
+      "word": "grupo electrógeno",
+      "text": "Arrancó el grupo electrógeno."
+    },
+    "exampleSynonym": {
+      "word": "generador eléctrico",
+      "text": "Arrancó el generador eléctrico."
+    }
+  },
+  "bateria-de-emergencia": {
+    "definition": "Batería que aporta energía cuando falla la fuente habitual.",
+    "synonyms": [
+      "batería de respaldo"
+    ],
+    "example": {
+      "word": "batería de emergencia",
+      "text": "Cargó la batería de emergencia."
+    },
+    "exampleSynonym": {
+      "word": "batería de respaldo",
+      "text": "Cargó la batería de respaldo."
+    }
+  },
+  "alarma-social": {
+    "definition": "Preocupación extendida entre muchas personas por un hecho.",
+    "synonyms": [
+      "preocupación pública"
+    ],
+    "example": {
+      "word": "alarma social",
+      "text": "La noticia causó alarma social."
+    },
+    "exampleSynonym": {
+      "word": "preocupación pública",
+      "text": "La noticia causó preocupación pública."
+    }
+  },
+  "reconocimiento-de-voz-de-emergencia": {
+    "definition": "Función que reconoce una orden de voz para pedir ayuda urgente.",
+    "synonyms": [
+      "activación por voz"
+    ],
+    "example": {
+      "word": "reconocimiento de voz de emergencia",
+      "text": "Usó el reconocimiento de voz de emergencia."
+    },
+    "exampleSynonym": {
+      "word": "activación por voz",
+      "text": "Usó la activación por voz."
+    }
+  },
+  "maniobra-de-heimlich": {
+    "definition": "Técnica de primeros auxilios ante ciertos atragantamientos graves.",
+    "synonyms": [
+      "maniobra de desobstrucción"
+    ],
+    "example": {
+      "word": "maniobra de Heimlich",
+      "text": "Mencionó la maniobra de Heimlich."
+    },
+    "exampleSynonym": {
+      "word": "maniobra de desobstrucción",
+      "text": "Mencionó la maniobra de desobstrucción."
+    }
+  },
+  "curso-de-primeros-auxilios": {
+    "definition": "Formación para prestar ayuda inmediata ante lesiones o emergencias.",
+    "synonyms": [
+      "formación en primeros auxilios"
+    ],
+    "example": {
+      "word": "curso de primeros auxilios",
+      "text": "Hizo un curso de primeros auxilios."
+    },
+    "exampleSynonym": {
+      "word": "formación en primeros auxilios",
+      "text": "Hizo una formación en primeros auxilios."
+    }
+  },
+  "guante-de-seguridad": {
+    "definition": "Guante que protege la mano durante una tarea.",
+    "synonyms": [
+      "guante protector"
+    ],
+    "example": {
+      "word": "guante de seguridad",
+      "text": "Usó un guante de seguridad."
+    },
+    "exampleSynonym": {
+      "word": "guante protector",
+      "text": "Usó un guante protector."
+    }
+  },
+  "certificado-de-ultimas-voluntades": {
+    "definition": "Documento que informa de si alguien otorgó testamento y ante qué notario.",
+    "synonyms": [
+      "certificado de testamentos"
+    ],
+    "example": {
+      "word": "certificado de últimas voluntades",
+      "text": "Solicitó el certificado de últimas voluntades."
+    },
+    "exampleSynonym": {
+      "word": "certificado de testamentos",
+      "text": "Solicitó el certificado de testamentos."
+    }
+  },
+  "atenuante": {
+    "definition": "Circunstancia que puede reducir una pena.",
+    "synonyms": [
+      "circunstancia que reduce la pena"
+    ],
+    "example": {
+      "word": "circunstancia atenuante",
+      "text": "El juez consideró la circunstancia atenuante."
+    },
+    "exampleSynonym": {
+      "word": "circunstancia que reduce la pena",
+      "text": "El juez consideró una circunstancia que reduce la pena."
+    }
+  },
+  "agravante": {
+    "definition": "Circunstancia que puede aumentar una pena.",
+    "synonyms": [
+      "circunstancia que aumenta la pena"
+    ],
+    "example": {
+      "word": "circunstancia agravante",
+      "text": "El juez consideró la circunstancia agravante."
+    },
+    "exampleSynonym": {
+      "word": "circunstancia que aumenta la pena",
+      "text": "El juez consideró una circunstancia que aumenta la pena."
+    }
+  },
+  "impugnar": {
+    "definition": "Cuestionar formalmente una decisión, un dato o una prueba.",
+    "synonyms": [
+      "cuestionar"
+    ],
+    "example": {
+      "word": "impugnar",
+      "text": "Decidió impugnar la decisión."
+    },
+    "exampleSynonym": {
+      "word": "cuestionar",
+      "text": "Decidió cuestionar la decisión."
+    }
+  },
+  "caducidad-legal": {
+    "definition": "Fin del plazo legal para ejercer un derecho o realizar una acción.",
+    "synonyms": [
+      "fin del plazo legal"
+    ],
+    "example": {
+      "word": "caducidad de un derecho",
+      "text": "Consultó la caducidad de un derecho."
+    },
+    "exampleSynonym": {
+      "word": "fin del plazo legal",
+      "text": "Consultó el fin del plazo legal."
+    }
+  },
+  "habeas-corpus": {
+    "definition": "Derecho a pedir que un juez revise la legalidad de una detención.",
+    "synonyms": [
+      "revisión de una detención"
+    ],
+    "example": {
+      "word": "habeas corpus",
+      "text": "Solicitó el habeas corpus."
+    },
+    "exampleSynonym": {
+      "word": "revisión de una detención",
+      "text": "Solicitó la revisión de una detención."
+    }
+  },
+  "poder-preventivo": {
+    "definition": "Autorización para que alguien te represente si más adelante necesitas apoyo.",
+    "synonyms": [
+      "autorización preventiva"
+    ],
+    "example": {
+      "word": "poder preventivo",
+      "text": "Preparó un poder preventivo."
+    },
+    "exampleSynonym": {
+      "word": "autorización preventiva",
+      "text": "Preparó una autorización preventiva."
+    }
+  },
+  "modificacion-judicial-de-la-capacidad": {
+    "definition": "Antiguo procedimiento judicial que limitaba la capacidad de decidir de una persona.",
+    "synonyms": [
+      "procedimiento judicial antiguo"
+    ],
+    "example": {
+      "word": "modificación judicial de la capacidad",
+      "text": "Revisó la modificación judicial de la capacidad."
+    },
+    "exampleSynonym": {
+      "word": "procedimiento judicial antiguo",
+      "text": "Revisó el procedimiento judicial antiguo."
+    }
+  },
+  "guarda-de-hecho": {
+    "definition": "Cuidado de una persona sin nombramiento judicial formal.",
+    "synonyms": [
+      "cuidado de hecho"
+    ],
+    "example": {
+      "word": "guarda de hecho",
+      "text": "Asumió la guarda de hecho de su familiar."
+    },
+    "exampleSynonym": {
+      "word": "cuidado de hecho",
+      "text": "Asumió el cuidado de hecho de su familiar."
+    }
+  },
+  "violencia-de-genero": {
+    "definition": "Violencia contra alguien por razón de su género. Su definición legal varía según el lugar.",
+    "synonyms": [
+      "violencia por género"
+    ],
+    "example": {
+      "word": "violencia de género",
+      "text": "Denunció la violencia de género."
+    },
+    "exampleSynonym": {
+      "word": "violencia por género",
+      "text": "Denunció la violencia por género."
+    }
+  },
+  "toma-de-tierra": {
+    "definition": "Conexión que conduce corrientes eléctricas de fallo hacia tierra.",
+    "synonyms": [
+      "conexión a tierra"
+    ],
+    "example": {
+      "word": "toma de tierra",
+      "text": "Revisaron la toma de tierra."
+    },
+    "exampleSynonym": {
+      "word": "conexión a tierra",
+      "text": "Revisaron la conexión a tierra."
+    }
+  },
+  "diferencial-electrico": {
+    "definition": "Dispositivo que corta la corriente si detecta ciertas fugas eléctricas.",
+    "synonyms": [
+      "interruptor diferencial"
+    ],
+    "example": {
+      "word": "diferencial eléctrico",
+      "text": "Saltó el diferencial eléctrico."
+    },
+    "exampleSynonym": {
+      "word": "interruptor diferencial",
+      "text": "Saltó el interruptor diferencial."
+    }
+  },
+  "barrera-de-seguridad-para-escaleras": {
+    "definition": "Barrera que dificulta el paso de niños a una escalera.",
+    "synonyms": [
+      "puerta protectora"
+    ],
+    "example": {
+      "word": "barrera de seguridad para escaleras",
+      "text": "Puso una barrera de seguridad para escaleras."
+    },
+    "exampleSynonym": {
+      "word": "puerta protectora",
+      "text": "Puso una puerta protectora."
+    }
+  },
+  "cubre-enchufes": {
+    "definition": "Pieza que tapa un enchufe para evitar contactos accidentales.",
+    "synonyms": [
+      "tapa de enchufe"
+    ],
+    "example": {
+      "word": "cubre enchufes",
+      "text": "Compró cubre enchufes."
+    },
+    "exampleSynonym": {
+      "word": "tapa de enchufe",
+      "text": "Compró una tapa de enchufe."
+    }
+  },
+  "ruta-de-evacuacion": {
+    "definition": "Camino señalado para salir de un lugar durante una emergencia.",
+    "synonyms": [
+      "vía de evacuación"
+    ],
+    "example": {
+      "word": "ruta de evacuación",
+      "text": "Localizó la ruta de evacuación."
+    },
+    "exampleSynonym": {
+      "word": "vía de evacuación",
+      "text": "Localizó la vía de evacuación."
+    }
+  },
+  "botiquin-de-coche": {
+    "definition": "Conjunto de materiales de primeros auxilios para llevar en el coche.",
+    "synonyms": [
+      "botiquín del coche"
+    ],
+    "example": {
+      "word": "botiquín de coche",
+      "text": "Revisó el botiquín de coche."
+    },
+    "exampleSynonym": {
+      "word": "botiquín del coche",
+      "text": "Revisó el botiquín del coche."
+    }
+  },
+  "airbag": {
+    "definition": "Bolsa que se infla durante ciertos choques para proteger a los ocupantes.",
+    "synonyms": [
+      "bolsa de aire"
+    ],
+    "example": {
+      "word": "airbag",
+      "text": "Se activó el airbag."
+    },
+    "exampleSynonym": {
+      "word": "bolsa de aire",
+      "text": "Se activó la bolsa de aire."
+    }
+  },
+  "alcoholimetro": {
+    "definition": "Aparato que mide el alcohol en el aire espirado.",
+    "synonyms": [
+      "medidor de alcohol"
+    ],
+    "example": {
+      "word": "alcoholímetro",
+      "text": "Usaron un alcoholímetro."
+    },
+    "exampleSynonym": {
+      "word": "medidor de alcohol",
+      "text": "Usaron un medidor de alcohol."
+    }
+  },
+  "detector-de-metales": {
+    "definition": "Aparato que detecta objetos de metal.",
+    "synonyms": [
+      "detector metálico"
+    ],
+    "example": {
+      "word": "detector de metales",
+      "text": "Pasó por un detector de metales."
+    },
+    "exampleSynonym": {
+      "word": "detector metálico",
+      "text": "Pasó por un detector metálico."
+    }
+  },
+  "punto-ciego": {
+    "definition": "Zona que queda fuera de la vista de una persona.",
+    "synonyms": [
+      "zona sin visibilidad"
+    ],
+    "example": {
+      "word": "punto ciego",
+      "text": "Comprobó el punto ciego."
+    },
+    "exampleSynonym": {
+      "word": "zona sin visibilidad",
+      "text": "Comprobó la zona sin visibilidad."
+    }
+  },
+  "distancia-de-seguridad": {
+    "definition": "Separación que ayuda a evitar un choque entre vehículos.",
+    "synonyms": [
+      "separación de seguridad"
+    ],
+    "example": {
+      "word": "distancia de seguridad",
+      "text": "Mantuvo la distancia de seguridad."
+    },
+    "exampleSynonym": {
+      "word": "separación de seguridad",
+      "text": "Mantuvo la separación de seguridad."
+    }
+  },
+  "fatiga-al-volante": {
+    "definition": "Cansancio al conducir que puede reducir la atención.",
+    "synonyms": [
+      "cansancio al conducir"
+    ],
+    "example": {
+      "word": "fatiga al volante",
+      "text": "Notó fatiga al volante."
+    },
+    "exampleSynonym": {
+      "word": "cansancio al conducir",
+      "text": "Notó cansancio al conducir."
+    }
+  },
+  "camara-trasera": {
+    "definition": "Cámara del coche que muestra la zona de atrás al retroceder.",
+    "synonyms": [
+      "cámara de marcha atrás"
+    ],
+    "example": {
+      "word": "cámara trasera",
+      "text": "Miró la cámara trasera."
+    },
+    "exampleSynonym": {
+      "word": "cámara de marcha atrás",
+      "text": "Miró la cámara de marcha atrás."
+    }
+  },
+  "detector-de-caidas": {
+    "definition": "Aparato que avisa cuando una persona se cae.",
+    "synonyms": [
+      "sensor de caídas"
+    ],
+    "example": {
+      "word": "detector de caídas",
+      "text": "Llevaba un detector de caídas."
+    },
+    "exampleSynonym": {
+      "word": "sensor de caídas",
+      "text": "Llevaba un sensor de caídas."
+    }
+  },
+  "certificado-de-defuncion": {
+    "definition": "Documento oficial que acredita la muerte de una persona.",
+    "synonyms": [
+      "partida de defunción"
+    ],
+    "example": {
+      "word": "certificado de defunción",
+      "text": "Pidió el certificado de defunción."
+    },
+    "exampleSynonym": {
+      "word": "partida de defunción",
+      "text": "Pidió la partida de defunción."
+    }
+  },
+  "certificado-de-convivencia": {
+    "definition": "Documento que acredita que varias personas viven juntas.",
+    "synonyms": [
+      "justificante de convivencia"
+    ],
+    "example": {
+      "word": "certificado de convivencia",
+      "text": "Solicitó el certificado de convivencia."
+    },
+    "exampleSynonym": {
+      "word": "justificante de convivencia",
+      "text": "Solicitó el justificante de convivencia."
+    }
+  },
+  "tramite-urgente": {
+    "definition": "Gestión que recibe prioridad para resolverse pronto.",
+    "synonyms": [
+      "gestión prioritaria"
+    ],
+    "example": {
+      "word": "trámite urgente",
+      "text": "Pidió un trámite urgente."
+    },
+    "exampleSynonym": {
+      "word": "gestión prioritaria",
+      "text": "Pidió una gestión prioritaria."
+    }
+  },
+  "legalizacion-de-documentos": {
+    "definition": "Certificación de un documento para que pueda usarse oficialmente en otro país.",
+    "synonyms": [
+      "certificación de documentos"
+    ],
+    "example": {
+      "word": "legalización de documentos",
+      "text": "Solicitó la legalización de documentos."
+    },
+    "exampleSynonym": {
+      "word": "certificación de documentos",
+      "text": "Solicitó la certificación de documentos."
+    }
+  },
+  "traduccion-jurada": {
+    "definition": "Traducción certificada por una persona habilitada para ello.",
+    "synonyms": [
+      "traducción certificada"
+    ],
+    "example": {
+      "word": "traducción jurada",
+      "text": "Entregó la traducción jurada."
+    },
+    "exampleSynonym": {
+      "word": "traducción certificada",
+      "text": "Entregó la traducción certificada."
+    }
+  },
+  "domicilio-social": {
+    "definition": "Dirección legal registrada de una empresa.",
+    "synonyms": [
+      "sede legal"
+    ],
+    "example": {
+      "word": "domicilio social",
+      "text": "Cambió el domicilio social."
+    },
+    "exampleSynonym": {
+      "word": "sede legal",
+      "text": "Cambió la sede legal."
+    }
+  },
+  "recurso-de-reposicion": {
+    "definition": "Petición para que el mismo órgano revise su decisión.",
+    "synonyms": [
+      "solicitud de revisión"
+    ],
+    "example": {
+      "word": "recurso de reposición",
+      "text": "Presentó un recurso de reposición."
+    },
+    "exampleSynonym": {
+      "word": "solicitud de revisión",
+      "text": "Presentó una solicitud de revisión."
+    }
+  },
+  "preinscripcion": {
+    "definition": "Inscripción previa a la definitiva.",
+    "synonyms": [
+      "registro previo"
+    ],
+    "example": {
+      "word": "preinscripción",
+      "text": "Hizo la preinscripción al curso."
+    },
+    "exampleSynonym": {
+      "word": "registro previo",
+      "text": "Hizo el registro previo al curso."
+    }
+  },
+  "matriculacion": {
+    "definition": "Inscripción oficial en un curso o registro.",
+    "synonyms": [
+      "inscripción oficial"
+    ],
+    "example": {
+      "word": "matriculación",
+      "text": "Terminó la matriculación."
+    },
+    "exampleSynonym": {
+      "word": "inscripción oficial",
+      "text": "Terminó la inscripción oficial."
+    }
+  },
+  "baja-administrativa": {
+    "definition": "Cancelación de una inscripción en un registro o servicio.",
+    "synonyms": [
+      "cancelación del registro"
+    ],
+    "example": {
+      "word": "baja administrativa",
+      "text": "Solicitó la baja administrativa."
+    },
+    "exampleSynonym": {
+      "word": "cancelación del registro",
+      "text": "Solicitó la cancelación del registro."
+    }
+  },
+  "certificado-negativo": {
+    "definition": "Documento oficial que acredita la ausencia de un dato o hecho.",
+    "synonyms": [
+      "certificación de ausencia"
+    ],
+    "example": {
+      "word": "certificado negativo",
+      "text": "Pidió un certificado negativo."
+    },
+    "exampleSynonym": {
+      "word": "certificación de ausencia",
+      "text": "Pidió una certificación de ausencia."
+    }
+  },
+  "homologacion": {
+    "definition": "Aprobación oficial de que algo cumple ciertos requisitos.",
+    "synonyms": [
+      "reconocimiento oficial"
+    ],
+    "example": {
+      "word": "homologación",
+      "text": "Solicitó la homologación del título."
+    },
+    "exampleSynonym": {
+      "word": "reconocimiento oficial",
+      "text": "Solicitó el reconocimiento oficial del título."
+    }
+  },
+  "certificado-de-estudios": {
+    "definition": "Documento oficial que acredita estudios realizados.",
+    "synonyms": [
+      "justificante de estudios"
+    ],
+    "example": {
+      "word": "certificado de estudios",
+      "text": "Pidió el certificado de estudios."
+    },
+    "exampleSynonym": {
+      "word": "justificante de estudios",
+      "text": "Pidió el justificante de estudios."
+    }
+  },
+  "firma-a-ruego": {
+    "definition": "Firma puesta por encargo de alguien que no puede firmar.",
+    "synonyms": [
+      "firma por encargo"
+    ],
+    "example": {
+      "word": "firma a ruego",
+      "text": "Necesitó una firma a ruego."
+    },
+    "exampleSynonym": {
+      "word": "firma por encargo",
+      "text": "Necesitó una firma por encargo."
+    }
+  },
+  "tramite-de-oficio": {
+    "definition": "Gestión iniciada por una administración sin petición de alguien interesado.",
+    "synonyms": [
+      "actuación de oficio"
+    ],
+    "example": {
+      "word": "trámite de oficio",
+      "text": "Abrieron un trámite de oficio."
+    },
+    "exampleSynonym": {
+      "word": "actuación de oficio",
+      "text": "Abrieron una actuación de oficio."
+    }
+  },
+  "baja-en-la-seguridad-social": {
+    "definition": "Fin de la inscripción de alguien como trabajador en la Seguridad Social.",
+    "synonyms": [
+      "cancelación del registro laboral"
+    ],
+    "example": {
+      "word": "baja en la Seguridad Social",
+      "text": "Comunicaron la baja en la Seguridad Social."
+    },
+    "exampleSynonym": {
+      "word": "cancelación del registro laboral",
+      "text": "Comunicaron la cancelación del registro laboral."
+    }
+  },
+  "ere": {
+    "definition": "Procedimiento para despedir a parte de una plantilla por causas justificadas.",
+    "synonyms": [
+      "expediente de regulación de empleo"
+    ],
+    "example": {
+      "word": "ERE",
+      "text": "La empresa anunció un ERE."
+    },
+    "exampleSynonym": {
+      "word": "expediente de regulación de empleo",
+      "text": "La empresa anunció un expediente de regulación de empleo."
+    }
+  },
+  "erte": {
+    "definition": "Medida temporal para suspender contratos o reducir jornadas por ciertas causas.",
+    "synonyms": [
+      "expediente de regulación temporal de empleo"
+    ],
+    "example": {
+      "word": "ERTE",
+      "text": "La empresa anunció un ERTE."
+    },
+    "exampleSynonym": {
+      "word": "expediente de regulación temporal de empleo",
+      "text": "La empresa anunció un expediente de regulación temporal de empleo."
+    }
+  },
+  "salario-neto": {
+    "definition": "Sueldo que queda después de descontar impuestos y cotizaciones.",
+    "synonyms": [
+      "sueldo tras descuentos"
+    ],
+    "example": {
+      "word": "salario neto",
+      "text": "Revisó su salario neto."
+    },
+    "exampleSynonym": {
+      "word": "sueldo tras descuentos",
+      "text": "Revisó su sueldo tras descuentos."
+    }
+  },
+  "retencion-irpf": {
+    "definition": "Cantidad descontada de ciertos ingresos como adelanto del impuesto sobre la renta.",
+    "synonyms": [
+      "retención del impuesto"
+    ],
+    "example": {
+      "word": "retención de IRPF",
+      "text": "Revisó la retención de IRPF."
+    },
+    "exampleSynonym": {
+      "word": "retención del impuesto",
+      "text": "Revisó la retención del impuesto."
+    }
+  },
+  "base-de-cotizacion": {
+    "definition": "Cantidad usada para calcular las cotizaciones a la Seguridad Social.",
+    "synonyms": [
+      "base para cotizar"
+    ],
+    "example": {
+      "word": "base de cotización",
+      "text": "Consultó su base de cotización."
+    },
+    "exampleSynonym": {
+      "word": "base para cotizar",
+      "text": "Consultó su base para cotizar."
+    }
+  },
+  "cese-de-actividad": {
+    "definition": "Fin de la actividad de una persona autónoma. Puede dar acceso a una ayuda.",
+    "synonyms": [
+      "fin de actividad"
+    ],
+    "example": {
+      "word": "cese de actividad",
+      "text": "Solicitó la prestación por cese de actividad."
+    },
+    "exampleSynonym": {
+      "word": "fin de actividad",
+      "text": "Solicitó la prestación por fin de actividad."
+    }
+  },
+  "clausula-de-confidencialidad": {
+    "definition": "Condición de un contrato que exige guardar cierta información en secreto.",
+    "synonyms": [
+      "cláusula de reserva"
+    ],
+    "example": {
+      "word": "cláusula de confidencialidad",
+      "text": "Leyó la cláusula de confidencialidad."
+    },
+    "exampleSynonym": {
+      "word": "cláusula de reserva",
+      "text": "Leyó la cláusula de reserva."
+    }
+  },
+  "clausula-de-no-competencia": {
+    "definition": "Condición que limita trabajar para competidores durante un periodo.",
+    "synonyms": [
+      "cláusula de no competencia"
+    ],
+    "example": {
+      "word": "cláusula de no competencia",
+      "text": "Aceptó la cláusula de no competencia."
+    },
+    "exampleSynonym": {
+      "word": "cláusula de no competencia",
+      "text": "Aceptó la cláusula de no competencia."
+    }
+  },
+  "comision-por-ventas": {
+    "definition": "Cantidad que se cobra según las ventas realizadas.",
+    "synonyms": [
+      "comisión de ventas"
+    ],
+    "example": {
+      "word": "comisión por ventas",
+      "text": "Recibió una comisión por ventas."
+    },
+    "exampleSynonym": {
+      "word": "comisión de ventas",
+      "text": "Recibió una comisión de ventas."
+    }
+  },
+  "salario-por-horas": {
+    "definition": "Sueldo calculado según las horas trabajadas.",
+    "synonyms": [
+      "pago por horas"
+    ],
+    "example": {
+      "word": "salario por horas",
+      "text": "Acordó un salario por horas."
+    },
+    "exampleSynonym": {
+      "word": "pago por horas",
+      "text": "Acordó un pago por horas."
+    }
+  },
+  "prorroga-de-garantia": {
+    "definition": "Ampliación del tiempo de garantía de un producto.",
+    "synonyms": [
+      "garantía extendida"
+    ],
+    "example": {
+      "word": "prórroga de garantía",
+      "text": "Contrató una prórroga de garantía."
+    },
+    "exampleSynonym": {
+      "word": "garantía extendida",
+      "text": "Contrató una garantía extendida."
+    }
+  },
+  "fecha-de-consumo-preferente": {
+    "definition": "Fecha hasta la que un alimento bien conservado mantiene su calidad.",
+    "synonyms": [
+      "fecha de calidad preferente"
+    ],
+    "example": {
+      "word": "fecha de consumo preferente",
+      "text": "Miró la fecha de consumo preferente."
+    },
+    "exampleSynonym": {
+      "word": "fecha de calidad preferente",
+      "text": "Miró la fecha de calidad preferente."
+    }
+  },
+  "denominacion-de-origen": {
+    "definition": "Nombre protegido que vincula un producto con una zona y sus características.",
+    "synonyms": [
+      "denominación protegida"
+    ],
+    "example": {
+      "word": "denominación de origen",
+      "text": "Compró queso con denominación de origen."
+    },
+    "exampleSynonym": {
+      "word": "denominación protegida",
+      "text": "Compró queso con denominación protegida."
+    }
+  },
+  "plazo-de-desistimiento": {
+    "definition": "Tiempo legal para cancelar ciertos contratos sin justificar la decisión.",
+    "synonyms": [
+      "plazo para desistir"
+    ],
+    "example": {
+      "word": "plazo de desistimiento",
+      "text": "Consultó el plazo de desistimiento."
+    },
+    "exampleSynonym": {
+      "word": "plazo para desistir",
+      "text": "Consultó el plazo para desistir."
+    }
+  },
+  "talon-de-equipaje": {
+    "definition": "Resguardo que identifica el equipaje facturado.",
+    "synonyms": [
+      "resguardo de equipaje"
+    ],
+    "example": {
+      "word": "talón de equipaje",
+      "text": "Guardó el talón de equipaje."
+    },
+    "exampleSynonym": {
+      "word": "resguardo de equipaje",
+      "text": "Guardó el resguardo de equipaje."
+    }
+  },
+  "facturacion-de-equipaje": {
+    "definition": "Entrega del equipaje a la compañía para transportarlo.",
+    "synonyms": [
+      "registro de equipaje"
+    ],
+    "example": {
+      "word": "facturación de equipaje",
+      "text": "Terminó la facturación de equipaje."
+    },
+    "exampleSynonym": {
+      "word": "registro de equipaje",
+      "text": "Terminó el registro de equipaje."
+    }
+  },
+  "tarjeta-de-embarque": {
+    "definition": "Documento que permite embarcar en un vuelo u otro transporte.",
+    "synonyms": [
+      "pase de embarque"
+    ],
+    "example": {
+      "word": "tarjeta de embarque",
+      "text": "Mostró su tarjeta de embarque."
+    },
+    "exampleSynonym": {
+      "word": "pase de embarque",
+      "text": "Mostró su pase de embarque."
+    }
+  },
+  "overbooking": {
+    "definition": "Venta de más plazas de las disponibles.",
+    "synonyms": [
+      "sobreventa"
+    ],
+    "example": {
+      "word": "overbooking",
+      "text": "Hubo overbooking en el vuelo."
+    },
+    "exampleSynonym": {
+      "word": "sobreventa",
+      "text": "Hubo sobreventa en el vuelo."
+    }
+  },
+  "exceso-de-equipaje": {
+    "definition": "Equipaje que supera el peso o tamaño permitido.",
+    "synonyms": [
+      "equipaje con sobrepeso"
+    ],
+    "example": {
+      "word": "exceso de equipaje",
+      "text": "Pagó por el exceso de equipaje."
+    },
+    "exampleSynonym": {
+      "word": "equipaje con sobrepeso",
+      "text": "Pagó por el equipaje con sobrepeso."
+    }
+  },
+  "escala-de-vuelo": {
+    "definition": "Parada de un vuelo antes de llegar al destino final.",
+    "synonyms": [
+      "parada intermedia"
+    ],
+    "example": {
+      "word": "escala",
+      "text": "Hicimos una escala de vuelo."
+    },
+    "exampleSynonym": {
+      "word": "parada intermedia",
+      "text": "Hicimos una parada intermedia."
+    }
+  },
+  "pension-completa": {
+    "definition": "Alojamiento que incluye las comidas principales del día.",
+    "synonyms": [
+      "estancia con comidas"
+    ],
+    "example": {
+      "word": "pensión completa",
+      "text": "Reservó pensión completa."
+    },
+    "exampleSynonym": {
+      "word": "estancia con comidas",
+      "text": "Reservó una estancia con comidas."
+    }
+  }
+}
