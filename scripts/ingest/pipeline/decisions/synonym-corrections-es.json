@@ -255563,9 +255563,7 @@
   },
   {
     "entry": "babosear",
-    "remove": [
-      "adular (regional)"
-    ],
+    "remove": [],
     "set": {
       "definition": "Llenar de babas algo o a alguien; comportarse como un baboso.",
       "synonyms": [
@@ -256415,9 +256413,7 @@
   },
   {
     "entry": "babilla",
-    "remove": [
-      "babada"
-    ]
+    "remove": []
   },
   {
     "entry": "tunal",
