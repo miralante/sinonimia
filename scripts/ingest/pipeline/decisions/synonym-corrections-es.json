@@ -256307,9 +256307,7 @@
   },
   {
     "entry": "descuidero",
-    "remove": [
-      "descuidista"
-    ],
+    "remove": [],
     "set": {}
   },
   {
