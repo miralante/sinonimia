@@ -225543,9 +225543,7 @@
   },
   {
     "entry": "queue",
-    "remove": [
-      "waiting line"
-    ],
+    "remove": [],
     "set": {
       "definition": "A line of people or vehicles waiting for their turn.",
       "synonyms": [
@@ -234280,9 +234278,7 @@
   },
   {
     "entry": "split-payment",
-    "remove": [
-      "payment in installments"
-    ]
+    "remove": []
   },
   {
     "entry": "sponsorship",

@@ -1,0 +1,1402 @@
+{
+  "watchword": {
+    "definition": "A short saying that expresses an important principle.",
+    "synonyms": [
+      "motto"
+    ],
+    "example": {
+      "word": "watchword",
+      "text": "Their watchword was fairness."
+    },
+    "exampleSynonym": {
+      "word": "motto",
+      "text": "Their motto was fairness."
+    }
+  },
+  "affix": {
+    "definition": "A part added to a word to change its meaning or form.",
+    "synonyms": [
+      "word part"
+    ],
+    "example": {
+      "word": "affix",
+      "text": "The teacher circled the affix."
+    },
+    "exampleSynonym": {
+      "word": "word part",
+      "text": "The teacher circled the word part."
+    }
+  },
+  "anglicism": {
+    "definition": "A word or expression taken from English into another language.",
+    "synonyms": [
+      "English loanword"
+    ],
+    "example": {
+      "word": "anglicism",
+      "text": "The editor noted an anglicism."
+    },
+    "exampleSynonym": {
+      "word": "English loanword",
+      "text": "The editor noted an English loanword."
+    }
+  },
+  "burg": {
+    "definition": "A town, especially a small one. This is informal.",
+    "synonyms": [
+      "town"
+    ],
+    "example": {
+      "word": "burg",
+      "text": "They settled in a quiet burg."
+    },
+    "exampleSynonym": {
+      "word": "town",
+      "text": "They settled in a quiet town."
+    }
+  },
+  "keyword": {
+    "definition": "A word that identifies a topic or helps you search.",
+    "synonyms": [
+      "search term"
+    ],
+    "example": {
+      "word": "keyword",
+      "text": "Enter a keyword to find the article."
+    },
+    "exampleSynonym": {
+      "word": "search term",
+      "text": "Enter a search term to find the article."
+    }
+  },
+  "epithet": {
+    "definition": "A descriptive name for someone or something.",
+    "synonyms": [
+      "descriptive name"
+    ],
+    "example": {
+      "word": "epithet",
+      "text": "The poet used an epithet for the king."
+    },
+    "exampleSynonym": {
+      "word": "descriptive name",
+      "text": "The poet used a descriptive name for the king."
+    }
+  },
+  "hydroponics": {
+    "definition": "Growing plants in water with nutrients instead of soil.",
+    "synonyms": [
+      "soil-free growing"
+    ],
+    "example": {
+      "word": "hydroponics",
+      "text": "The farm uses hydroponics."
+    },
+    "exampleSynonym": {
+      "word": "soil-free growing",
+      "text": "The farm uses soil-free growing."
+    }
+  },
+  "understatement": {
+    "definition": "Words that make something seem less important or serious than it is.",
+    "synonyms": [
+      "downplaying"
+    ],
+    "example": {
+      "word": "understatement",
+      "text": "Calling the flood a puddle was an understatement."
+    },
+    "exampleSynonym": {
+      "word": "downplaying",
+      "text": "Calling the flood a puddle was downplaying it."
+    }
+  },
+  "onomatopoeia": {
+    "definition": "A word that sounds like the noise it names, such as buzz.",
+    "synonyms": [
+      "sound imitation"
+    ],
+    "example": {
+      "word": "onomatopoeia",
+      "text": "The poem uses onomatopoeia."
+    },
+    "exampleSynonym": {
+      "word": "sound imitation",
+      "text": "The poem uses sound imitation."
+    }
+  },
+  "thingamabob": {
+    "definition": "A thing whose name you forget or do not know. It is informal.",
+    "synonyms": [
+      "thingamajig"
+    ],
+    "example": {
+      "word": "thingamabob",
+      "text": "Pass me that thingamabob."
+    },
+    "exampleSynonym": {
+      "word": "thingamajig",
+      "text": "Pass me that thingamajig."
+    }
+  },
+  "lament": {
+    "definition": "Words or music that express sadness about a loss.",
+    "synonyms": [
+      "song of mourning"
+    ],
+    "example": {
+      "word": "lament",
+      "text": "The choir sang a lament."
+    },
+    "exampleSynonym": {
+      "word": "song of mourning",
+      "text": "The choir sang a song of mourning."
+    }
+  },
+  "yadda-yadda-yadda": {
+    "definition": "An informal way to skip details you think are familiar or unimportant.",
+    "synonyms": [
+      "blah blah blah"
+    ],
+    "example": {
+      "word": "yadda yadda yadda",
+      "text": "He said yadda yadda yadda and changed the subject."
+    },
+    "exampleSynonym": {
+      "word": "blah blah blah",
+      "text": "He said blah blah blah and changed the subject."
+    }
+  },
+  "synesthesia": {
+    "definition": "A condition where one sense triggers another. Sounds may bring colors to mind.",
+    "synonyms": [
+      "cross-sensory perception"
+    ],
+    "example": {
+      "word": "synesthesia",
+      "text": "She experiences synesthesia when hearing music."
+    },
+    "exampleSynonym": {
+      "word": "cross-sensory perception",
+      "text": "She experiences cross-sensory perception when hearing music."
+    }
+  },
+  "hallelujah": {
+    "definition": "An expression of praise to God.",
+    "synonyms": [
+      "praise the Lord"
+    ],
+    "example": {
+      "word": "hallelujah",
+      "text": "The choir sang hallelujah."
+    },
+    "exampleSynonym": {
+      "word": "praise the Lord",
+      "text": "The choir sang praise the Lord."
+    }
+  },
+  "amen": {
+    "definition": "A word meaning so be it, often said after a prayer.",
+    "synonyms": [
+      "so be it"
+    ],
+    "example": {
+      "word": "amen",
+      "text": "They said amen together."
+    },
+    "exampleSynonym": {
+      "word": "so be it",
+      "text": "They said so be it together."
+    }
+  },
+  "chum": {
+    "definition": "A close friend. This is informal. Also, fish parts used as bait.",
+    "synonyms": [
+      "buddy"
+    ],
+    "example": {
+      "word": "chum",
+      "text": "My chum came to visit."
+    },
+    "exampleSynonym": {
+      "word": "buddy",
+      "text": "My buddy came to visit."
+    }
+  },
+  "let-out": {
+    "definition": "A way to escape a duty or responsibility.",
+    "synonyms": [
+      "loophole"
+    ],
+    "example": {
+      "word": "let out",
+      "text": "The contract offered no let out."
+    },
+    "exampleSynonym": {
+      "word": "loophole",
+      "text": "The contract offered no loophole."
+    }
+  },
+  "whirlybird": {
+    "definition": "A helicopter. This is an informal name.",
+    "synonyms": [
+      "helicopter"
+    ],
+    "example": {
+      "word": "whirlybird",
+      "text": "The whirlybird landed nearby."
+    },
+    "exampleSynonym": {
+      "word": "helicopter",
+      "text": "The helicopter landed nearby."
+    }
+  },
+  "mantra": {
+    "definition": "A word or sound repeated during prayer or meditation.",
+    "synonyms": [
+      "prayer"
+    ],
+    "example": {
+      "word": "mantra",
+      "text": "She repeated a mantra quietly."
+    },
+    "exampleSynonym": {
+      "word": "prayer",
+      "text": "She repeated a prayer quietly."
+    }
+  },
+  "metaphor": {
+    "definition": "A comparison that describes one thing as another.",
+    "synonyms": [
+      "figurative expression"
+    ],
+    "example": {
+      "word": "metaphor",
+      "text": "The poem opens with a metaphor."
+    },
+    "exampleSynonym": {
+      "word": "figurative expression",
+      "text": "The poem opens with a figurative expression."
+    }
+  },
+  "split-payment": {
+    "definition": "Paying for something in several smaller amounts over time.",
+    "synonyms": [
+      "payment in installments"
+    ],
+    "example": {
+      "word": "split payment",
+      "text": "They chose split payment for the bike."
+    },
+    "exampleSynonym": {
+      "word": "payment in installments",
+      "text": "They chose payment in installments for the bike."
+    }
+  },
+  "cloud-storage": {
+    "definition": "Saving files on internet servers so you can access them online.",
+    "synonyms": [
+      "online file storage"
+    ],
+    "example": {
+      "word": "cloud storage",
+      "text": "We use cloud storage for photos."
+    },
+    "exampleSynonym": {
+      "word": "online file storage",
+      "text": "We use online file storage for photos."
+    }
+  },
+  "quantifier": {
+    "definition": "A word or symbol that shows how much or how many.",
+    "synonyms": [
+      "quantity word"
+    ],
+    "example": {
+      "word": "quantifier",
+      "text": "The teacher underlined the quantifier."
+    },
+    "exampleSynonym": {
+      "word": "quantity word",
+      "text": "The teacher underlined the quantity word."
+    }
+  },
+  "lisp": {
+    "definition": "Pronouncing s and z like the th in thin.",
+    "synonyms": [
+      "lisping speech"
+    ],
+    "example": {
+      "word": "lisp",
+      "text": "His lisp was noticeable."
+    },
+    "exampleSynonym": {
+      "word": "lisping speech",
+      "text": "His lisping speech was noticeable."
+    }
+  },
+  "cosmopolitanism": {
+    "definition": "An outlook open to people and ideas from many cultures.",
+    "synonyms": [
+      "international outlook"
+    ],
+    "example": {
+      "word": "cosmopolitanism",
+      "text": "The city reflects cosmopolitanism."
+    },
+    "exampleSynonym": {
+      "word": "international outlook",
+      "text": "The city reflects an international outlook."
+    }
+  },
+  "disyllable": {
+    "definition": "A word with two syllables.",
+    "synonyms": [
+      "two-syllable word"
+    ],
+    "example": {
+      "word": "disyllable",
+      "text": "The poet chose a disyllable."
+    },
+    "exampleSynonym": {
+      "word": "two-syllable word",
+      "text": "The poet chose a two-syllable word."
+    }
+  },
+  "hendecasyllable": {
+    "definition": "A verse line or word with eleven syllables.",
+    "synonyms": [
+      "eleven-syllable line"
+    ],
+    "example": {
+      "word": "hendecasyllable",
+      "text": "The poem uses a hendecasyllable."
+    },
+    "exampleSynonym": {
+      "word": "eleven-syllable line",
+      "text": "The poem uses an eleven-syllable line."
+    }
+  },
+  "hebraism": {
+    "definition": "A word or grammar pattern borrowed from Hebrew.",
+    "synonyms": [
+      "Hebrew expression"
+    ],
+    "example": {
+      "word": "Hebraism",
+      "text": "The translator noticed a Hebraism."
+    },
+    "exampleSynonym": {
+      "word": "Hebrew expression",
+      "text": "The translator noticed a Hebrew expression."
+    }
+  },
+  "polysyllable": {
+    "definition": "A word with three or more syllables.",
+    "synonyms": [
+      "multisyllabic word"
+    ],
+    "example": {
+      "word": "polysyllable",
+      "text": "She found a polysyllable in the text."
+    },
+    "exampleSynonym": {
+      "word": "multisyllabic word",
+      "text": "She found a multisyllabic word in the text."
+    }
+  },
+  "preposition": {
+    "definition": "A word showing relationships, such as in or on.",
+    "synonyms": [
+      "relation word"
+    ],
+    "example": {
+      "word": "preposition",
+      "text": "The teacher circled the preposition."
+    },
+    "exampleSynonym": {
+      "word": "relation word",
+      "text": "The teacher circled the relation word."
+    }
+  },
+  "brachygraphy": {
+    "definition": "Writing with short signs to record speech quickly. This name is old.",
+    "synonyms": [
+      "shorthand"
+    ],
+    "example": {
+      "word": "brachygraphy",
+      "text": "The clerk studied brachygraphy."
+    },
+    "exampleSynonym": {
+      "word": "shorthand",
+      "text": "The clerk studied shorthand."
+    }
+  },
+  "invite-2": {
+    "definition": "An invitation to an event. This is informal.",
+    "synonyms": [
+      "invitation"
+    ],
+    "example": {
+      "word": "invite",
+      "text": "I got an invite to the party."
+    },
+    "exampleSynonym": {
+      "word": "invitation",
+      "text": "I got an invitation to the party."
+    }
+  },
+  "mnemonic-3": {
+    "definition": "A word or phrase that helps you remember something.",
+    "synonyms": [
+      "memory aid"
+    ],
+    "example": {
+      "word": "mnemonic",
+      "text": "The teacher shared a mnemonic."
+    },
+    "exampleSynonym": {
+      "word": "memory aid",
+      "text": "The teacher shared a memory aid."
+    }
+  },
+  "label-3": {
+    "definition": "A word or phrase that names a section of text.",
+    "synonyms": [
+      "heading"
+    ],
+    "example": {
+      "word": "label",
+      "text": "The editor changed the label."
+    },
+    "exampleSynonym": {
+      "word": "heading",
+      "text": "The editor changed the heading."
+    }
+  },
+  "loon-2": {
+    "definition": "A foolish or strange person. This is informal.",
+    "synonyms": [
+      "fool"
+    ],
+    "example": {
+      "word": "loon",
+      "text": "The character called him a loon."
+    },
+    "exampleSynonym": {
+      "word": "fool",
+      "text": "The character called him a fool."
+    }
+  },
+  "swear-5": {
+    "definition": "A word considered rude or offensive.",
+    "synonyms": [
+      "curse word"
+    ],
+    "example": {
+      "word": "swear",
+      "text": "He wrote a swear on the board."
+    },
+    "exampleSynonym": {
+      "word": "curse word",
+      "text": "He wrote a curse word on the board."
+    }
+  },
+  "verbal-tic": {
+    "definition": "A word or phrase someone repeats without noticing.",
+    "synonyms": [
+      "filler phrase"
+    ],
+    "example": {
+      "word": "verbal tic",
+      "text": "His verbal tic was saying right."
+    },
+    "exampleSynonym": {
+      "word": "filler phrase",
+      "text": "His filler phrase was saying right."
+    }
+  },
+  "qualifier": {
+    "definition": "A word or phrase that limits or changes another word or phrase.",
+    "synonyms": [
+      "modifying word"
+    ],
+    "example": {
+      "word": "qualifier",
+      "text": "The editor removed the qualifier."
+    },
+    "exampleSynonym": {
+      "word": "modifying word",
+      "text": "The editor removed the modifying word."
+    }
+  },
+  "jam-situation": {
+    "definition": "A difficult situation. This is informal.",
+    "synonyms": [
+      "predicament"
+    ],
+    "example": {
+      "word": "jam",
+      "text": "We were in a jam."
+    },
+    "exampleSynonym": {
+      "word": "predicament",
+      "text": "We were in a predicament."
+    }
+  },
+  "hedonism-2": {
+    "definition": "A way of life focused on seeking pleasure.",
+    "synonyms": [
+      "pursuit of pleasure"
+    ],
+    "example": {
+      "word": "hedonism",
+      "text": "The novel explores hedonism."
+    },
+    "exampleSynonym": {
+      "word": "pursuit of pleasure",
+      "text": "The novel explores the pursuit of pleasure."
+    }
+  },
+  "heptasyllabic-2": {
+    "definition": "Having seven syllables, as a word or verse line.",
+    "synonyms": [
+      "seven-syllable"
+    ],
+    "example": {
+      "word": "heptasyllabic",
+      "text": "The poem uses a heptasyllabic line."
+    },
+    "exampleSynonym": {
+      "word": "seven-syllable",
+      "text": "The poem uses a seven-syllable line."
+    }
+  },
+  "hierarchy-3": {
+    "definition": "An arrangement of ideas or beliefs by importance.",
+    "synonyms": [
+      "ranked order"
+    ],
+    "example": {
+      "word": "hierarchy",
+      "text": "The essay describes a hierarchy of values."
+    },
+    "exampleSynonym": {
+      "word": "ranked order",
+      "text": "The essay describes a ranked order of values."
+    }
+  },
+  "round2385-latinism-style": {
+    "definition": "A way of speaking or writing that copies Latin phrasing.",
+    "synonyms": [
+      "Latin-like phrasing"
+    ],
+    "example": {
+      "word": "Latinism",
+      "text": "The translator noticed a Latinism."
+    },
+    "exampleSynonym": {
+      "word": "Latin-like phrasing",
+      "text": "The translator noticed Latin-like phrasing."
+    }
+  },
+  "round2490-mantra-phrase": {
+    "definition": "A phrase repeated to express a guiding belief.",
+    "synonyms": [
+      "guiding phrase"
+    ],
+    "example": {
+      "word": "mantra",
+      "text": "Her mantra was to keep learning."
+    },
+    "exampleSynonym": {
+      "word": "guiding phrase",
+      "text": "Her guiding phrase was to keep learning."
+    }
+  },
+  "round2513-mechanism-process": {
+    "definition": "The way a process or system produces a result.",
+    "synonyms": [
+      "process"
+    ],
+    "example": {
+      "word": "mechanism",
+      "text": "The study explains the mechanism."
+    },
+    "exampleSynonym": {
+      "word": "process",
+      "text": "The study explains the process."
+    }
+  },
+  "round2541-metric-noun": {
+    "definition": "A measure used to judge something.",
+    "synonyms": [
+      "measure"
+    ],
+    "example": {
+      "word": "metric",
+      "text": "The team chose a metric for success."
+    },
+    "exampleSynonym": {
+      "word": "measure",
+      "text": "The team chose a measure for success."
+    }
+  },
+  "round2553-minimalism-lifestyle": {
+    "definition": "A way of living with few possessions.",
+    "synonyms": [
+      "simple way of life"
+    ],
+    "example": {
+      "word": "minimalism",
+      "text": "He adopted minimalism after moving."
+    },
+    "exampleSynonym": {
+      "word": "simple way of life",
+      "text": "He adopted a simple way of life after moving."
+    }
+  },
+  "round2698-old-lady-informal": {
+    "definition": "An informal name for someone's wife, girlfriend or mother.",
+    "synonyms": [
+      "mother"
+    ],
+    "example": {
+      "word": "old lady",
+      "text": "He called his old lady every Sunday."
+    },
+    "exampleSynonym": {
+      "word": "mother",
+      "text": "He called his mother every Sunday."
+    }
+  },
+  "round2698-old-man-informal": {
+    "definition": "An informal name for someone's father, husband or boyfriend.",
+    "synonyms": [
+      "father"
+    ],
+    "example": {
+      "word": "old man",
+      "text": "He visited his old man on Sunday."
+    },
+    "exampleSynonym": {
+      "word": "father",
+      "text": "He visited his father on Sunday."
+    }
+  },
+  "round2698-old-man-authority": {
+    "definition": "An informal name for the person in charge.",
+    "synonyms": [
+      "boss"
+    ],
+    "example": {
+      "word": "old man",
+      "text": "The old man called a meeting."
+    },
+    "exampleSynonym": {
+      "word": "boss",
+      "text": "The boss called a meeting."
+    }
+  },
+  "round2717-orientalism-theory": {
+    "definition": "A Western portrayal of Asian societies as exotic or unchanging.",
+    "synonyms": [
+      "stereotyped portrayal of Asia"
+    ],
+    "example": {
+      "word": "Orientalism",
+      "text": "The essay examines Orientalism."
+    },
+    "exampleSynonym": {
+      "word": "stereotyped portrayal of Asia",
+      "text": "The essay examines a stereotyped portrayal of Asia."
+    }
+  },
+  "round2770-partition-math": {
+    "definition": "Writing a whole number as a sum of smaller whole numbers.",
+    "synonyms": [
+      "number partition"
+    ],
+    "example": {
+      "word": "partition",
+      "text": "The class studied partition."
+    },
+    "exampleSynonym": {
+      "word": "number partition",
+      "text": "The class studied number partition."
+    }
+  },
+  "round2776-path-life-course": {
+    "definition": "A course of life or action.",
+    "synonyms": [
+      "direction"
+    ],
+    "example": {
+      "word": "path",
+      "text": "She chose a new path."
+    },
+    "exampleSynonym": {
+      "word": "direction",
+      "text": "She chose a new direction."
+    }
+  },
+  "round2789-pejorative-noun": {
+    "definition": "A word or phrase that expresses disrespect.",
+    "synonyms": [
+      "derogatory word"
+    ],
+    "example": {
+      "word": "pejorative",
+      "text": "The editor removed the pejorative."
+    },
+    "exampleSynonym": {
+      "word": "derogatory word",
+      "text": "The editor removed the derogatory word."
+    }
+  },
+  "round2833-pile-money": {
+    "definition": "A large amount of money. This is informal.",
+    "synonyms": [
+      "fortune"
+    ],
+    "example": {
+      "word": "pile",
+      "text": "He spent a pile on repairs."
+    },
+    "exampleSynonym": {
+      "word": "fortune",
+      "text": "He spent a fortune on repairs."
+    }
+  },
+  "round2850-pleonasm-example": {
+    "definition": "A word or phrase that repeats an idea unnecessarily.",
+    "synonyms": [
+      "redundant phrase"
+    ],
+    "example": {
+      "word": "pleonasm",
+      "text": "The editor spotted a pleonasm."
+    },
+    "exampleSynonym": {
+      "word": "redundant phrase",
+      "text": "The editor spotted a redundant phrase."
+    }
+  },
+  "round2880-postpositive-noun": {
+    "definition": "A word placed after the word it describes.",
+    "synonyms": [
+      "modifier after a noun"
+    ],
+    "example": {
+      "word": "postpositive",
+      "text": "The lesson explains the postpositive."
+    },
+    "exampleSynonym": {
+      "word": "modifier after a noun",
+      "text": "The lesson explains the modifier after a noun."
+    }
+  },
+  "round2881-posture-opinion": {
+    "definition": "A group's attitude or position on an issue.",
+    "synonyms": [
+      "stance"
+    ],
+    "example": {
+      "word": "posture",
+      "text": "The group changed its posture."
+    },
+    "exampleSynonym": {
+      "word": "stance",
+      "text": "The group changed its stance."
+    }
+  },
+  "epithet-2": {
+    "definition": "A word or phrase used to insult someone.",
+    "synonyms": [
+      "insult"
+    ],
+    "example": {
+      "word": "epithet",
+      "text": "He shouted an epithet."
+    },
+    "exampleSynonym": {
+      "word": "insult",
+      "text": "He shouted an insult."
+    }
+  },
+  "eponym-2": {
+    "definition": "A name or word taken from a person's name.",
+    "synonyms": [
+      "derived name"
+    ],
+    "example": {
+      "word": "eponym",
+      "text": "The class discussed the eponym."
+    },
+    "exampleSynonym": {
+      "word": "derived name",
+      "text": "The class discussed the derived name."
+    }
+  },
+  "round2934-provincialism-language": {
+    "definition": "A word or way of speaking used in one region.",
+    "synonyms": [
+      "regional expression"
+    ],
+    "example": {
+      "word": "provincialism",
+      "text": "The novel includes a provincialism."
+    },
+    "exampleSynonym": {
+      "word": "regional expression",
+      "text": "The novel includes a regional expression."
+    }
+  },
+  "round2968-quickie-sex": {
+    "definition": "A brief sexual encounter. This is informal.",
+    "synonyms": [
+      "brief sexual encounter"
+    ],
+    "example": {
+      "word": "quickie",
+      "text": "The story mentions a quickie."
+    },
+    "exampleSynonym": {
+      "word": "brief sexual encounter",
+      "text": "The story mentions a brief sexual encounter."
+    }
+  },
+  "round3031-tone-attitude": {
+    "definition": "The way someone speaks that shows their attitude.",
+    "synonyms": [
+      "manner"
+    ],
+    "example": {
+      "word": "tone",
+      "text": "Her tone sounded friendly."
+    },
+    "exampleSynonym": {
+      "word": "manner",
+      "text": "Her manner sounded friendly."
+    }
+  },
+  "round3059-tribalism-organization": {
+    "definition": "Organizing society into tribes.",
+    "synonyms": [
+      "tribal organization"
+    ],
+    "example": {
+      "word": "tribalism",
+      "text": "The book discusses tribalism."
+    },
+    "exampleSynonym": {
+      "word": "tribal organization",
+      "text": "The book discusses tribal organization."
+    }
+  },
+  "round3153-use-noun-language": {
+    "definition": "The way a word or phrase is understood or used.",
+    "synonyms": [
+      "usage"
+    ],
+    "example": {
+      "word": "use",
+      "text": "The dictionary explains this use."
+    },
+    "exampleSynonym": {
+      "word": "usage",
+      "text": "The dictionary explains this usage."
+    }
+  },
+  "round3197-virtual-office-workstyle": {
+    "definition": "Working remotely through phones, email or the internet.",
+    "synonyms": [
+      "remote workplace"
+    ],
+    "example": {
+      "word": "virtual office",
+      "text": "The team shares a virtual office."
+    },
+    "exampleSynonym": {
+      "word": "remote workplace",
+      "text": "The team shares a remote workplace."
+    }
+  },
+  "round3261-widget-device": {
+    "definition": "A small device whose name you do not know. This is informal.",
+    "synonyms": [
+      "gadget"
+    ],
+    "example": {
+      "word": "widget",
+      "text": "He fixed the widget."
+    },
+    "exampleSynonym": {
+      "word": "gadget",
+      "text": "He fixed the gadget."
+    }
+  },
+  "round3294-yadda-imitate": {
+    "definition": "An informal way to imitate a long, boring explanation.",
+    "synonyms": [
+      "blah blah blah"
+    ],
+    "example": {
+      "word": "yadda yadda yadda",
+      "text": "He went on with yadda yadda yadda."
+    },
+    "exampleSynonym": {
+      "word": "blah blah blah",
+      "text": "He went on with blah blah blah."
+    }
+  },
+  "round3431-analysis-method": {
+    "definition": "Examining parts or evidence to reach a conclusion.",
+    "synonyms": [
+      "systematic reasoning"
+    ],
+    "example": {
+      "word": "analysis",
+      "text": "Her analysis used the survey results."
+    },
+    "exampleSynonym": {
+      "word": "systematic reasoning",
+      "text": "Her systematic reasoning used the survey results."
+    }
+  },
+  "round3441-angle-viewpoint": {
+    "definition": "A way of looking at or thinking about something.",
+    "synonyms": [
+      "viewpoint"
+    ],
+    "example": {
+      "word": "angle",
+      "text": "Consider the problem from another angle."
+    },
+    "exampleSynonym": {
+      "word": "viewpoint",
+      "text": "Consider the problem from another viewpoint."
+    }
+  },
+  "round3489-approach-method": {
+    "definition": "A way of dealing with a task or problem.",
+    "synonyms": [
+      "method"
+    ],
+    "example": {
+      "word": "approach",
+      "text": "We tried a different approach."
+    },
+    "exampleSynonym": {
+      "word": "method",
+      "text": "We tried a different method."
+    }
+  },
+  "round3519-article-grammar": {
+    "definition": "A word such as a, an or the used with a noun.",
+    "synonyms": [
+      "determiner"
+    ],
+    "example": {
+      "word": "article",
+      "text": "The teacher underlined the article."
+    },
+    "exampleSynonym": {
+      "word": "determiner",
+      "text": "The teacher underlined the determiner."
+    }
+  },
+  "round3555-austerity-ascetic": {
+    "definition": "Living with few comforts or pleasures.",
+    "synonyms": [
+      "self-denial"
+    ],
+    "example": {
+      "word": "austerity",
+      "text": "The diary describes his austerity."
+    },
+    "exampleSynonym": {
+      "word": "self-denial",
+      "text": "The diary describes his self-denial."
+    }
+  },
+  "dyspnea": {
+    "definition": "Difficulty breathing or feeling short of breath.",
+    "synonyms": [
+      "shortness of breath"
+    ],
+    "example": {
+      "word": "dyspnea",
+      "text": "She reported dyspnea after walking."
+    },
+    "exampleSynonym": {
+      "word": "shortness of breath",
+      "text": "She reported shortness of breath after walking."
+    }
+  },
+  "prescription": {
+    "definition": "A written order from a health professional for medicine.",
+    "synonyms": [
+      "medicine order"
+    ],
+    "example": {
+      "word": "prescription",
+      "text": "The doctor wrote a prescription."
+    },
+    "exampleSynonym": {
+      "word": "medicine order",
+      "text": "The doctor wrote a medicine order."
+    }
+  },
+  "inhaler": {
+    "definition": "A small device that lets someone breathe in medicine.",
+    "synonyms": [
+      "medication inhalator"
+    ],
+    "example": {
+      "word": "inhaler",
+      "text": "She carried her inhaler."
+    },
+    "exampleSynonym": {
+      "word": "medication inhalator",
+      "text": "She carried her medication inhalator."
+    }
+  },
+  "queue": {
+    "definition": "A line of people or vehicles waiting for a turn.",
+    "synonyms": [
+      "waiting line"
+    ],
+    "example": {
+      "word": "queue",
+      "text": "We joined the queue."
+    },
+    "exampleSynonym": {
+      "word": "waiting line",
+      "text": "We joined the waiting line."
+    }
+  },
+  "glaucoma-en": {
+    "definition": "A group of eye diseases that can damage sight.",
+    "synonyms": [
+      "eye disease"
+    ],
+    "example": {
+      "word": "glaucoma",
+      "text": "The doctor diagnosed glaucoma."
+    },
+    "exampleSynonym": {
+      "word": "eye disease",
+      "text": "The doctor diagnosed an eye disease."
+    }
+  },
+  "vertigo-en": {
+    "definition": "A feeling that you or your surroundings are spinning.",
+    "synonyms": [
+      "spinning sensation"
+    ],
+    "example": {
+      "word": "vertigo",
+      "text": "She felt vertigo on standing."
+    },
+    "exampleSynonym": {
+      "word": "spinning sensation",
+      "text": "She felt a spinning sensation on standing."
+    }
+  },
+  "plaintiff": {
+    "definition": "A person or group that starts a civil lawsuit.",
+    "synonyms": [
+      "claimant"
+    ],
+    "example": {
+      "word": "plaintiff",
+      "text": "The plaintiff filed the claim."
+    },
+    "exampleSynonym": {
+      "word": "claimant",
+      "text": "The claimant filed the claim."
+    }
+  },
+  "creditor": {
+    "definition": "A person or group that is owed money.",
+    "synonyms": [
+      "person owed money"
+    ],
+    "example": {
+      "word": "creditor",
+      "text": "The creditor requested payment."
+    },
+    "exampleSynonym": {
+      "word": "person owed money",
+      "text": "The person owed money requested payment."
+    }
+  },
+  "rental-contract": {
+    "definition": "An agreement stating the terms for renting a property.",
+    "synonyms": [
+      "rental agreement"
+    ],
+    "example": {
+      "word": "rental contract",
+      "text": "We signed the rental contract."
+    },
+    "exampleSynonym": {
+      "word": "rental agreement",
+      "text": "We signed the rental agreement."
+    }
+  },
+  "air-conditioning": {
+    "definition": "A system that cools and controls indoor air.",
+    "synonyms": [
+      "AC"
+    ],
+    "example": {
+      "word": "air conditioning",
+      "text": "The air conditioning stopped working."
+    },
+    "exampleSynonym": {
+      "word": "AC",
+      "text": "The AC stopped working."
+    }
+  },
+  "works-council": {
+    "definition": "A group chosen by workers to discuss issues with management.",
+    "synonyms": [
+      "employee council"
+    ],
+    "example": {
+      "word": "works council",
+      "text": "The works council met on Monday."
+    },
+    "exampleSynonym": {
+      "word": "employee council",
+      "text": "The employee council met on Monday."
+    }
+  },
+  "mountain": {
+    "definition": "A high natural area of land above its surroundings.",
+    "synonyms": [
+      "mount"
+    ],
+    "example": {
+      "word": "mountain",
+      "text": "They climbed the mountain."
+    },
+    "exampleSynonym": {
+      "word": "mount",
+      "text": "They climbed the mount."
+    }
+  },
+  "village": {
+    "definition": "A small settlement, often in the countryside.",
+    "synonyms": [
+      "rural community"
+    ],
+    "example": {
+      "word": "village",
+      "text": "They live in a village."
+    },
+    "exampleSynonym": {
+      "word": "rural community",
+      "text": "They live in a rural community."
+    }
+  },
+  "dentist": {
+    "definition": "A professional who examines and treats teeth.",
+    "synonyms": [
+      "dental practitioner"
+    ],
+    "example": {
+      "word": "dentist",
+      "text": "The dentist checked my teeth."
+    },
+    "exampleSynonym": {
+      "word": "dental practitioner",
+      "text": "The dental practitioner checked my teeth."
+    }
+  },
+  "leave": {
+    "definition": "Time away from work with permission.",
+    "synonyms": [
+      "time off"
+    ],
+    "example": {
+      "word": "leave",
+      "text": "She is on leave this week."
+    },
+    "exampleSynonym": {
+      "word": "time off",
+      "text": "She has time off this week."
+    }
+  },
+  "shirt": {
+    "definition": "A piece of clothing worn on the upper body.",
+    "synonyms": [
+      "top"
+    ],
+    "example": {
+      "word": "shirt",
+      "text": "He chose a blue shirt."
+    },
+    "exampleSynonym": {
+      "word": "top",
+      "text": "He chose a blue top."
+    }
+  },
+  "airport": {
+    "definition": "A place where aircraft take off and land.",
+    "synonyms": [
+      "air terminal"
+    ],
+    "example": {
+      "word": "airport",
+      "text": "We met at the airport."
+    },
+    "exampleSynonym": {
+      "word": "air terminal",
+      "text": "We met at the air terminal."
+    }
+  },
+  "donor": {
+    "definition": "A person or group that gives money or goods to help.",
+    "synonyms": [
+      "contributor"
+    ],
+    "example": {
+      "word": "donor",
+      "text": "The donor gave books to the school."
+    },
+    "exampleSynonym": {
+      "word": "contributor",
+      "text": "The contributor gave books to the school."
+    }
+  },
+  "prisoner": {
+    "definition": "A person held in prison before trial or as punishment.",
+    "synonyms": [
+      "inmate"
+    ],
+    "example": {
+      "word": "prisoner",
+      "text": "The prisoner received a letter."
+    },
+    "exampleSynonym": {
+      "word": "inmate",
+      "text": "The inmate received a letter."
+    }
+  },
+  "router": {
+    "definition": "A device that directs data between networks.",
+    "synonyms": [
+      "network router"
+    ],
+    "example": {
+      "word": "router",
+      "text": "The router connects the two networks."
+    },
+    "exampleSynonym": {
+      "word": "network router",
+      "text": "The network router connects the two networks."
+    }
+  },
+  "battery": {
+    "definition": "A device that stores and supplies electrical energy.",
+    "synonyms": [
+      "power source"
+    ],
+    "example": {
+      "word": "battery",
+      "text": "The battery needs charging."
+    },
+    "exampleSynonym": {
+      "word": "power source",
+      "text": "The power source needs charging."
+    }
+  },
+  "boiler": {
+    "definition": "A device that heats water for heating or washing.",
+    "synonyms": [
+      "water heater"
+    ],
+    "example": {
+      "word": "boiler",
+      "text": "The boiler heated the water."
+    },
+    "exampleSynonym": {
+      "word": "water heater",
+      "text": "The water heater heated the water."
+    }
+  },
+  "radiator": {
+    "definition": "A device that gives off heat to warm a room.",
+    "synonyms": [
+      "room heater"
+    ],
+    "example": {
+      "word": "radiator",
+      "text": "The radiator warmed the room."
+    },
+    "exampleSynonym": {
+      "word": "room heater",
+      "text": "The room heater warmed the room."
+    }
+  },
+  "civil-servant": {
+    "definition": "A person employed by a government department.",
+    "synonyms": [
+      "government employee"
+    ],
+    "example": {
+      "word": "civil servant",
+      "text": "The civil servant read the report."
+    },
+    "exampleSynonym": {
+      "word": "government employee",
+      "text": "The government employee read the report."
+    }
+  },
+  "car-workshop": {
+    "definition": "A place where cars are inspected and repaired.",
+    "synonyms": [
+      "garage"
+    ],
+    "example": {
+      "word": "car workshop",
+      "text": "We took the car to the car workshop."
+    },
+    "exampleSynonym": {
+      "word": "garage",
+      "text": "We took the car to the garage."
+    }
+  },
+  "blood-pressure-monitor": {
+    "definition": "A device that measures blood pressure.",
+    "synonyms": [
+      "pressure monitor"
+    ],
+    "example": {
+      "word": "blood pressure monitor",
+      "text": "The blood pressure monitor showed a reading."
+    },
+    "exampleSynonym": {
+      "word": "pressure monitor",
+      "text": "The pressure monitor showed a reading."
+    }
+  },
+  "hearing-aid": {
+    "definition": "A small device that helps someone hear sounds.",
+    "synonyms": [
+      "hearing device"
+    ],
+    "example": {
+      "word": "hearing aid",
+      "text": "He wore a hearing aid."
+    },
+    "exampleSynonym": {
+      "word": "hearing device",
+      "text": "He wore a hearing device."
+    }
+  }
+}
