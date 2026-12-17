@@ -1,0 +1,1402 @@
+{
+  "boneteria": {
+    "definition": "Oficio de fabricar o vender bonetes y prendas de punto. También es la tienda donde se venden.",
+    "synonyms": [
+      "tienda de artículos de punto"
+    ],
+    "example": {
+      "word": "bonetería",
+      "text": "Visitó una bonetería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de artículos de punto",
+      "text": "Visitó una tienda de artículos de punto."
+    }
+  },
+  "bonificar": {
+    "definition": "Dar un descuento, un crédito u otra ventaja económica.",
+    "synonyms": [
+      "descontar"
+    ],
+    "example": {
+      "word": "bonificar",
+      "text": "Van a bonificar el precio."
+    },
+    "exampleSynonym": {
+      "word": "descontar",
+      "text": "Van a descontar parte del precio."
+    }
+  },
+  "bonisimo": {
+    "definition": "Que es muy bueno.",
+    "synonyms": [
+      "excelente"
+    ],
+    "example": {
+      "word": "bonísimo",
+      "text": "Era un resultado bonísimo."
+    },
+    "exampleSynonym": {
+      "word": "excelente",
+      "text": "Era un resultado excelente."
+    }
+  },
+  "boniga": {
+    "definition": "Excremento de animales, sobre todo de vacas y otros rumiantes.",
+    "synonyms": [
+      "excremento"
+    ],
+    "example": {
+      "word": "boñiga",
+      "text": "Había boñiga en el campo."
+    },
+    "exampleSynonym": {
+      "word": "excremento",
+      "text": "Había excremento en el campo."
+    }
+  },
+  "boquear": {
+    "definition": "Abrir la boca para respirar con dificultad. También es estar a punto de morir.",
+    "synonyms": [
+      "respirar con dificultad"
+    ],
+    "example": {
+      "word": "boquear",
+      "text": "El pez empezó a boquear."
+    },
+    "exampleSynonym": {
+      "word": "respirar con dificultad",
+      "text": "El pez empezó a respirar con dificultad."
+    }
+  },
+  "boquete": {
+    "definition": "Agujero grande en una pared o en el terreno.",
+    "synonyms": [
+      "abertura"
+    ],
+    "example": {
+      "word": "boquete",
+      "text": "La pared tenía un boquete."
+    },
+    "exampleSynonym": {
+      "word": "abertura",
+      "text": "La pared tenía una abertura."
+    }
+  },
+  "borax": {
+    "definition": "Mineral con sodio y boro. Se usa para limpiar y tratar el agua.",
+    "synonyms": [
+      "mineral de boro"
+    ],
+    "example": {
+      "word": "bórax",
+      "text": "El texto menciona el bórax."
+    },
+    "exampleSynonym": {
+      "word": "mineral de boro",
+      "text": "El texto menciona un mineral de boro."
+    }
+  },
+  "borbolla": {
+    "definition": "Burbuja que se forma en un líquido, sobre todo al hervir.",
+    "synonyms": [
+      "burbuja"
+    ],
+    "example": {
+      "word": "borbolla",
+      "text": "Se formó una borbolla."
+    },
+    "exampleSynonym": {
+      "word": "burbuja",
+      "text": "Se formó una burbuja."
+    }
+  },
+  "borbollar": {
+    "definition": "Formar burbujas un líquido y hacer ruido al salir o hervir.",
+    "synonyms": [
+      "burbujear"
+    ],
+    "example": {
+      "word": "borbollar",
+      "text": "El agua empezó a borbollar."
+    },
+    "exampleSynonym": {
+      "word": "burbujear",
+      "text": "El agua empezó a burbujear."
+    }
+  },
+  "borbollon": {
+    "definition": "Burbuja grande. También es una salida fuerte y ruidosa de líquido.",
+    "synonyms": [
+      "burbuja grande"
+    ],
+    "example": {
+      "word": "borbollón",
+      "text": "Salió un borbollón de agua."
+    },
+    "exampleSynonym": {
+      "word": "burbuja grande",
+      "text": "Salió una burbuja grande de agua."
+    }
+  },
+  "borbor": {
+    "definition": "Ruido de un líquido al salir formando burbujas.",
+    "synonyms": [
+      "borboteo"
+    ],
+    "example": {
+      "word": "borbor",
+      "text": "Se oía el borbor del agua."
+    },
+    "exampleSynonym": {
+      "word": "borboteo",
+      "text": "Se oía el borboteo del agua."
+    }
+  },
+  "borborigmo": {
+    "definition": "Ruido del intestino causado por gases y líquidos.",
+    "synonyms": [
+      "ruido intestinal"
+    ],
+    "example": {
+      "word": "borborigmo",
+      "text": "Se oyó un borborigmo."
+    },
+    "exampleSynonym": {
+      "word": "ruido intestinal",
+      "text": "Se oyó un ruido intestinal."
+    }
+  },
+  "borbotear": {
+    "definition": "Salir un líquido formando burbujas y ruido.",
+    "synonyms": [
+      "burbujear"
+    ],
+    "example": {
+      "word": "borbotear",
+      "text": "El agua empezó a borbotear."
+    },
+    "exampleSynonym": {
+      "word": "burbujear",
+      "text": "El agua empezó a burbujear."
+    }
+  },
+  "borcellar": {
+    "definition": "Borde de una vasija o de un vaso.",
+    "synonyms": [
+      "borde"
+    ],
+    "example": {
+      "word": "borcellar",
+      "text": "El vaso tenía roto el borcellar."
+    },
+    "exampleSynonym": {
+      "word": "borde",
+      "text": "El vaso tenía roto el borde."
+    }
+  },
+  "bordadillo": {
+    "definition": "Tela doble de tafetán con dibujos tejidos.",
+    "synonyms": [
+      "tela doble"
+    ],
+    "example": {
+      "word": "bordadillo",
+      "text": "El museo muestra un bordadillo."
+    },
+    "exampleSynonym": {
+      "word": "tela doble",
+      "text": "El museo muestra una tela doble."
+    }
+  },
+  "bordelesa": {
+    "definition": "Barrica de roble para vino. Suele tener unos 225 litros.",
+    "synonyms": [
+      "barrica de roble"
+    ],
+    "example": {
+      "word": "bordelesa",
+      "text": "Guardaron el vino en una bordelesa."
+    },
+    "exampleSynonym": {
+      "word": "barrica de roble",
+      "text": "Guardaron el vino en una barrica de roble."
+    }
+  },
+  "bordiona": {
+    "definition": "Mujer que ejercía la prostitución. Es una palabra antigua.",
+    "synonyms": [
+      "mujer que ejercía la prostitución"
+    ],
+    "example": {
+      "word": "bordiona",
+      "text": "El relato menciona a una bordiona."
+    },
+    "exampleSynonym": {
+      "word": "mujer que ejercía la prostitución",
+      "text": "El relato menciona a una mujer que ejercía la prostitución."
+    }
+  },
+  "bordona": {
+    "definition": "Cuerda de sonido grave de una guitarra.",
+    "synonyms": [
+      "cuerda grave"
+    ],
+    "example": {
+      "word": "bordona",
+      "text": "Sonó la bordona de la guitarra."
+    },
+    "exampleSynonym": {
+      "word": "cuerda grave",
+      "text": "Sonó la cuerda grave de la guitarra."
+    }
+  },
+  "bordoneria": {
+    "definition": "Vida de quien vagaba como peregrino sin trabajar. Es una voz antigua.",
+    "synonyms": [
+      "vida de vagabundo"
+    ],
+    "example": {
+      "word": "bordonería",
+      "text": "El texto critica la bordonería."
+    },
+    "exampleSynonym": {
+      "word": "vida de vagabundo",
+      "text": "El texto critica la vida de vagabundo."
+    }
+  },
+  "bordura": {
+    "definition": "Franja que rodea el interior de un escudo.",
+    "synonyms": [
+      "franja del escudo"
+    ],
+    "example": {
+      "word": "bordura",
+      "text": "El dibujo muestra la bordura."
+    },
+    "exampleSynonym": {
+      "word": "franja del escudo",
+      "text": "El dibujo muestra la franja del escudo."
+    }
+  },
+  "boreas": {
+    "definition": "Dios del viento del norte en la antigua Grecia.",
+    "synonyms": [
+      "dios del viento del norte"
+    ],
+    "example": {
+      "word": "Bóreas",
+      "text": "El poema menciona a Bóreas."
+    },
+    "exampleSynonym": {
+      "word": "dios del viento del norte",
+      "text": "El poema menciona al dios del viento del norte."
+    }
+  },
+  "borgiano": {
+    "definition": "Relacionado con el escritor Jorge Luis Borges o su obra.",
+    "synonyms": [
+      "de Borges"
+    ],
+    "example": {
+      "word": "borgiano",
+      "text": "Comentó un relato borgiano."
+    },
+    "exampleSynonym": {
+      "word": "de Borges",
+      "text": "Comentó un relato de Borges."
+    }
+  },
+  "borlon": {
+    "definition": "Tela de lino y algodón con pequeñas borlas en la superficie.",
+    "synonyms": [
+      "tela con borlas"
+    ],
+    "example": {
+      "word": "borlón",
+      "text": "El museo conserva un borlón."
+    },
+    "exampleSynonym": {
+      "word": "tela con borlas",
+      "text": "El museo conserva una tela con borlas."
+    }
+  },
+  "boro": {
+    "definition": "Elemento químico de símbolo B y número atómico 5.",
+    "synonyms": [
+      "elemento químico"
+    ],
+    "example": {
+      "word": "boro",
+      "text": "El libro describe el boro."
+    },
+    "exampleSynonym": {
+      "word": "elemento químico",
+      "text": "El libro describe este elemento químico."
+    }
+  },
+  "borona": {
+    "definition": "Maíz o mijo. También es un pan hecho con harina de maíz.",
+    "synonyms": [
+      "pan de maíz"
+    ],
+    "example": {
+      "word": "borona",
+      "text": "Comió una rebanada de borona."
+    },
+    "exampleSynonym": {
+      "word": "pan de maíz",
+      "text": "Comió una rebanada de pan de maíz."
+    }
+  },
+  "borondanga": {
+    "definition": "Cosa inútil o de poca importancia. También es un enredo. Se usa de manera informal.",
+    "synonyms": [
+      "nimiedad"
+    ],
+    "example": {
+      "word": "borondanga",
+      "text": "No quería hablar de borondangas."
+    },
+    "exampleSynonym": {
+      "word": "nimiedad",
+      "text": "No quería hablar de nimiedades."
+    }
+  },
+  "borrajear": {
+    "definition": "Escribir o dibujar sin un plan claro.",
+    "synonyms": [
+      "garabatear"
+    ],
+    "example": {
+      "word": "borrajear",
+      "text": "Se puso a borrajear en el papel."
+    },
+    "exampleSynonym": {
+      "word": "garabatear",
+      "text": "Se puso a garabatear en el papel."
+    }
+  },
+  "borregada": {
+    "definition": "Grupo numeroso de borregos o corderos.",
+    "synonyms": [
+      "rebaño"
+    ],
+    "example": {
+      "word": "borregada",
+      "text": "Pasó una borregada."
+    },
+    "exampleSynonym": {
+      "word": "rebaño",
+      "text": "Pasó un rebaño."
+    }
+  },
+  "borreguil": {
+    "definition": "Relacionado con los borregos o las ovejas.",
+    "synonyms": [
+      "de ovejas"
+    ],
+    "example": {
+      "word": "borreguil",
+      "text": "El texto describe un rebaño borreguil."
+    },
+    "exampleSynonym": {
+      "word": "de ovejas",
+      "text": "El texto describe un rebaño de ovejas."
+    }
+  },
+  "borren": {
+    "definition": "Parte acolchada o elevada de una silla de montar, delante o detrás.",
+    "synonyms": [
+      "parte de la silla de montar"
+    ],
+    "example": {
+      "word": "borrén",
+      "text": "Revisó el borrén de la silla."
+    },
+    "exampleSynonym": {
+      "word": "parte de la silla de montar",
+      "text": "Revisó la parte de la silla de montar."
+    }
+  },
+  "borricada": {
+    "definition": "Grupo de burros.",
+    "synonyms": [
+      "grupo de burros"
+    ],
+    "example": {
+      "word": "borricada",
+      "text": "Pasó una borricada."
+    },
+    "exampleSynonym": {
+      "word": "grupo de burros",
+      "text": "Pasó un grupo de burros."
+    }
+  },
+  "borriqueta": {
+    "definition": "Soporte bajo de tablas cruzadas que usan los carpinteros.",
+    "synonyms": [
+      "soporte de madera"
+    ],
+    "example": {
+      "word": "borriqueta",
+      "text": "Puso la tabla en la borriqueta."
+    },
+    "exampleSynonym": {
+      "word": "soporte de madera",
+      "text": "Puso la tabla en el soporte de madera."
+    }
+  },
+  "borriquete": {
+    "definition": "Soporte de tablas cruzadas usado en carpintería. También sirve para apoyar barcos al trabajar.",
+    "synonyms": [
+      "caballete"
+    ],
+    "example": {
+      "word": "borriquete",
+      "text": "Usó un borriquete para la tabla."
+    },
+    "exampleSynonym": {
+      "word": "caballete",
+      "text": "Usó un caballete para la tabla."
+    }
+  },
+  "borronear": {
+    "definition": "Escribir o dibujar con trazos descuidados.",
+    "synonyms": [
+      "garabatear"
+    ],
+    "example": {
+      "word": "borronear",
+      "text": "Empezó a borronear el cuaderno."
+    },
+    "exampleSynonym": {
+      "word": "garabatear",
+      "text": "Empezó a garabatear el cuaderno."
+    }
+  },
+  "bortal": {
+    "definition": "Terreno donde crecen muchos madroños.",
+    "synonyms": [
+      "terreno de madroños"
+    ],
+    "example": {
+      "word": "bortal",
+      "text": "Cruzaron un bortal."
+    },
+    "exampleSynonym": {
+      "word": "terreno de madroños",
+      "text": "Cruzaron un terreno de madroños."
+    }
+  },
+  "borujo": {
+    "definition": "Masa de fibras o granos pegados. También es el resto de la aceituna tras prensarla.",
+    "synonyms": [
+      "masa apelmazada"
+    ],
+    "example": {
+      "word": "borujo",
+      "text": "Había un borujo de lana."
+    },
+    "exampleSynonym": {
+      "word": "masa apelmazada",
+      "text": "Había una masa apelmazada de lana."
+    }
+  },
+  "boruro": {
+    "definition": "Compuesto formado por boro y otro elemento, a menudo un metal.",
+    "synonyms": [
+      "compuesto de boro"
+    ],
+    "example": {
+      "word": "boruro",
+      "text": "El estudio describe un boruro."
+    },
+    "exampleSynonym": {
+      "word": "compuesto de boro",
+      "text": "El estudio describe un compuesto de boro."
+    }
+  },
+  "bosquete": {
+    "definition": "Bosque pequeño, a menudo creado en un jardín.",
+    "synonyms": [
+      "bosque pequeño"
+    ],
+    "example": {
+      "word": "bosquete",
+      "text": "Pasearon por el bosquete."
+    },
+    "exampleSynonym": {
+      "word": "bosque pequeño",
+      "text": "Pasearon por el bosque pequeño."
+    }
+  },
+  "bostear": {
+    "definition": "Expulsar excrementos el ganado, sobre todo las vacas.",
+    "synonyms": [
+      "defecan"
+    ],
+    "example": {
+      "word": "bostean",
+      "text": "El texto dice que las vacas bostean."
+    },
+    "exampleSynonym": {
+      "word": "defecan",
+      "text": "El texto dice que las vacas defecan."
+    }
+  },
+  "bostezar": {
+    "definition": "Abrir mucho la boca y tomar aire sin querer. Suele ocurrir por sueño.",
+    "synonyms": [
+      "abrir la boca por sueño"
+    ],
+    "example": {
+      "word": "bostezar",
+      "text": "Empezó a bostezar."
+    },
+    "exampleSynonym": {
+      "word": "abrir la boca por sueño",
+      "text": "Empezó a abrir la boca por sueño."
+    }
+  },
+  "botarate": {
+    "definition": "Persona de poco juicio que actúa o gasta sin prudencia.",
+    "synonyms": [
+      "irresponsable"
+    ],
+    "example": {
+      "word": "botarate",
+      "text": "Lo tenían por un botarate."
+    },
+    "exampleSynonym": {
+      "word": "irresponsable",
+      "text": "Lo tenían por un irresponsable."
+    }
+  },
+  "botear": {
+    "definition": "Recoger donativos en un recipiente para una colecta.",
+    "synonyms": [
+      "recoger donativos"
+    ],
+    "example": {
+      "word": "botear",
+      "text": "Salieron a botear para la colecta."
+    },
+    "exampleSynonym": {
+      "word": "recoger donativos",
+      "text": "Salieron a recoger donativos para la colecta."
+    }
+  },
+  "botellin": {
+    "definition": "Botella pequeña, a menudo de cerveza.",
+    "synonyms": [
+      "botella pequeña"
+    ],
+    "example": {
+      "word": "botellín",
+      "text": "Pidió un botellín de agua."
+    },
+    "exampleSynonym": {
+      "word": "botella pequeña",
+      "text": "Pidió una botella pequeña de agua."
+    }
+  },
+  "botellon": {
+    "definition": "Reunión para beber en un lugar público, a menudo entre jóvenes.",
+    "synonyms": [
+      "reunión para beber"
+    ],
+    "example": {
+      "word": "botellón",
+      "text": "Se habló del botellón."
+    },
+    "exampleSynonym": {
+      "word": "reunión para beber",
+      "text": "Se habló de la reunión para beber."
+    }
+  },
+  "botica": {
+    "definition": "Lugar donde se preparan y venden medicamentos.",
+    "synonyms": [
+      "farmacia"
+    ],
+    "example": {
+      "word": "botica",
+      "text": "Entró en la botica."
+    },
+    "exampleSynonym": {
+      "word": "farmacia",
+      "text": "Entró en la farmacia."
+    }
+  },
+  "botija": {
+    "definition": "Vasija de barro con cuello corto y estrecho para guardar líquidos.",
+    "synonyms": [
+      "vasija de barro"
+    ],
+    "example": {
+      "word": "botija",
+      "text": "Llenó la botija de agua."
+    },
+    "exampleSynonym": {
+      "word": "vasija de barro",
+      "text": "Llenó la vasija de barro de agua."
+    }
+  },
+  "botijo": {
+    "definition": "Vasija de barro con asa y pitorro que mantiene fresca el agua.",
+    "synonyms": [
+      "vasija de barro"
+    ],
+    "example": {
+      "word": "botijo",
+      "text": "Bebió del botijo."
+    },
+    "exampleSynonym": {
+      "word": "vasija de barro",
+      "text": "Bebió de la vasija de barro."
+    }
+  },
+  "botoneria": {
+    "definition": "Fábrica o tienda donde se hacen o venden botones.",
+    "synonyms": [
+      "tienda de botones"
+    ],
+    "example": {
+      "word": "botonería",
+      "text": "Visitó la botonería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de botones",
+      "text": "Visitó la tienda de botones."
+    }
+  },
+  "bou": {
+    "definition": "Pesca en la que dos barcos arrastran una red. También es cada barco que participa.",
+    "synonyms": [
+      "pesca de arrastre"
+    ],
+    "example": {
+      "word": "bou",
+      "text": "El relato describe el bou."
+    },
+    "exampleSynonym": {
+      "word": "pesca de arrastre",
+      "text": "El relato describe la pesca de arrastre."
+    }
+  },
+  "bovino": {
+    "definition": "Relacionado con las vacas, los toros y los bueyes.",
+    "synonyms": [
+      "vacuno"
+    ],
+    "example": {
+      "word": "bovino",
+      "text": "El campo tiene ganado bovino."
+    },
+    "exampleSynonym": {
+      "word": "vacuno",
+      "text": "El campo tiene ganado vacuno."
+    }
+  },
+  "boyante": {
+    "definition": "Que flota. También describe una situación próspera.",
+    "synonyms": [
+      "próspero"
+    ],
+    "example": {
+      "word": "boyante",
+      "text": "El negocio estaba boyante."
+    },
+    "exampleSynonym": {
+      "word": "próspero",
+      "text": "El negocio estaba próspero."
+    }
+  },
+  "boyardo": {
+    "definition": "Noble de alto rango de algunos países de Europa oriental.",
+    "synonyms": [
+      "noble"
+    ],
+    "example": {
+      "word": "boyardo",
+      "text": "El relato menciona a un boyardo."
+    },
+    "exampleSynonym": {
+      "word": "noble",
+      "text": "El relato menciona a un noble."
+    }
+  },
+  "brabante": {
+    "definition": "Tela que se hacía antiguamente en la región de Brabante.",
+    "synonyms": [
+      "lienzo de Brabante"
+    ],
+    "example": {
+      "word": "brabante",
+      "text": "El museo conserva un brabante."
+    },
+    "exampleSynonym": {
+      "word": "lienzo de Brabante",
+      "text": "El museo conserva un lienzo de Brabante."
+    }
+  },
+  "braceada": {
+    "definition": "Movimiento de los brazos al nadar o remar. También es lo que abarcan los brazos.",
+    "synonyms": [
+      "brazada"
+    ],
+    "example": {
+      "word": "braceada",
+      "text": "Dio una braceada larga."
+    },
+    "exampleSynonym": {
+      "word": "brazada",
+      "text": "Dio una brazada larga."
+    }
+  },
+  "brazado": {
+    "definition": "Cantidad de algo que cabe entre los brazos.",
+    "synonyms": [
+      "brazada"
+    ],
+    "example": {
+      "word": "brazado",
+      "text": "Llevó un brazado de leña."
+    },
+    "exampleSynonym": {
+      "word": "brazada",
+      "text": "Llevó una brazada de leña."
+    }
+  },
+  "bracete": {
+    "definition": "Forma pequeña de brazo. Se usa sobre todo en «del bracete».",
+    "synonyms": [
+      "brazo"
+    ],
+    "example": {
+      "word": "bracete",
+      "text": "Pasearon del bracete."
+    },
+    "exampleSynonym": {
+      "word": "brazo",
+      "text": "Pasearon del brazo."
+    }
+  },
+  "braznar": {
+    "definition": "Apretar algo con fuerza. Es una forma antigua.",
+    "synonyms": [
+      "estrujar"
+    ],
+    "example": {
+      "word": "braznar",
+      "text": "El texto antiguo usa braznar."
+    },
+    "exampleSynonym": {
+      "word": "estrujar",
+      "text": "El texto antiguo usa estrujar."
+    }
+  },
+  "brear": {
+    "definition": "Cubrir algo con brea. También es tratar a alguien con dureza.",
+    "synonyms": [
+      "maltratar"
+    ],
+    "example": {
+      "word": "brear",
+      "text": "No quiso brear al aprendiz."
+    },
+    "exampleSynonym": {
+      "word": "maltratar",
+      "text": "No quiso maltratar al aprendiz."
+    }
+  },
+  "bregar": {
+    "definition": "Esforzarse para superar dificultades. Antes también era amasar pan con una máquina.",
+    "synonyms": [
+      "esforzarse"
+    ],
+    "example": {
+      "word": "bregar",
+      "text": "Tuvo que bregar mucho."
+    },
+    "exampleSynonym": {
+      "word": "esforzarse",
+      "text": "Tuvo que esforzarse mucho."
+    }
+  },
+  "brena": {
+    "definition": "Terreno irregular, a menudo rocoso y cubierto de maleza.",
+    "synonyms": [
+      "terreno de maleza"
+    ],
+    "example": {
+      "word": "brena",
+      "text": "Cruzaron una brena."
+    },
+    "exampleSynonym": {
+      "word": "terreno de maleza",
+      "text": "Cruzaron un terreno de maleza."
+    }
+  },
+  "brenal": {
+    "definition": "Terreno irregular cubierto de maleza.",
+    "synonyms": [
+      "terreno de maleza"
+    ],
+    "example": {
+      "word": "brenal",
+      "text": "Atravesaron un brenal."
+    },
+    "exampleSynonym": {
+      "word": "terreno de maleza",
+      "text": "Atravesaron un terreno de maleza."
+    }
+  },
+  "brenoso": {
+    "definition": "Que está cubierto de maleza.",
+    "synonyms": [
+      "lleno de maleza"
+    ],
+    "example": {
+      "word": "brenoso",
+      "text": "El camino era brenoso."
+    },
+    "exampleSynonym": {
+      "word": "lleno de maleza",
+      "text": "El camino estaba lleno de maleza."
+    }
+  },
+  "brete": {
+    "definition": "Antigua pieza que sujetaba los pies de los presos. También es una situación difícil.",
+    "synonyms": [
+      "apuro"
+    ],
+    "example": {
+      "word": "brete",
+      "text": "Se vio en un brete."
+    },
+    "exampleSynonym": {
+      "word": "apuro",
+      "text": "Se vio en un apuro."
+    }
+  },
+  "brezar": {
+    "definition": "Mecer a un niño para que duerma.",
+    "synonyms": [
+      "acunar"
+    ],
+    "example": {
+      "word": "brezar",
+      "text": "Quiso brezar al niño."
+    },
+    "exampleSynonym": {
+      "word": "acunar",
+      "text": "Quiso acunar al niño."
+    }
+  },
+  "briba": {
+    "definition": "Vida de quien vagaba y evitaba trabajar. Es una palabra antigua.",
+    "synonyms": [
+      "holgazanería"
+    ],
+    "example": {
+      "word": "briba",
+      "text": "El texto critica la briba."
+    },
+    "exampleSynonym": {
+      "word": "holgazanería",
+      "text": "El texto critica la holgazanería."
+    }
+  },
+  "bribar": {
+    "definition": "Vagar sin trabajar de forma estable. Es una voz antigua.",
+    "synonyms": [
+      "holgazanear"
+    ],
+    "example": {
+      "word": "bribar",
+      "text": "El texto antiguo usa bribar."
+    },
+    "exampleSynonym": {
+      "word": "holgazanear",
+      "text": "El texto antiguo usa holgazanear."
+    }
+  },
+  "brida": {
+    "definition": "Conjunto de correas y riendas para dirigir un caballo.",
+    "synonyms": [
+      "correas del caballo"
+    ],
+    "example": {
+      "word": "brida",
+      "text": "Revisó la brida."
+    },
+    "exampleSynonym": {
+      "word": "correas del caballo",
+      "text": "Revisó las correas del caballo."
+    }
+  },
+  "brinquillo": {
+    "definition": "Joya pequeña. Es una palabra poco usada.",
+    "synonyms": [
+      "joya pequeña"
+    ],
+    "example": {
+      "word": "brinquillo",
+      "text": "El museo muestra un brinquillo."
+    },
+    "exampleSynonym": {
+      "word": "joya pequeña",
+      "text": "El museo muestra una joya pequeña."
+    }
+  },
+  "brinquino": {
+    "definition": "Joya pequeña. También es un dulce delicado que se hace en Portugal.",
+    "synonyms": [
+      "joya pequeña"
+    ],
+    "example": {
+      "word": "brinquino",
+      "text": "El museo muestra un brinquino."
+    },
+    "exampleSynonym": {
+      "word": "joya pequeña",
+      "text": "El museo muestra una joya pequeña."
+    }
+  },
+  "brizar": {
+    "definition": "Mecer suavemente, sobre todo a un niño.",
+    "synonyms": [
+      "acunar"
+    ],
+    "example": {
+      "word": "brizar",
+      "text": "Quiso brizar al bebé."
+    },
+    "exampleSynonym": {
+      "word": "acunar",
+      "text": "Quiso acunar al bebé."
+    }
+  },
+  "brizna": {
+    "definition": "Hebra fina, sobre todo de una planta. También es una parte muy pequeña.",
+    "synonyms": [
+      "hebra"
+    ],
+    "example": {
+      "word": "brizna",
+      "text": "Había una brizna de hierba."
+    },
+    "exampleSynonym": {
+      "word": "hebra",
+      "text": "Había una hebra de hierba."
+    }
+  },
+  "brochada": {
+    "definition": "Cada pasada de una brocha sobre una superficie.",
+    "synonyms": [
+      "pasada de brocha"
+    ],
+    "example": {
+      "word": "brochada",
+      "text": "Dio una brochada al muro."
+    },
+    "exampleSynonym": {
+      "word": "pasada de brocha",
+      "text": "Dio una pasada de brocha al muro."
+    }
+  },
+  "broncineo": {
+    "definition": "De bronce o parecido al bronce.",
+    "synonyms": [
+      "de bronce"
+    ],
+    "example": {
+      "word": "broncíneo",
+      "text": "Tenía un brillo broncíneo."
+    },
+    "exampleSynonym": {
+      "word": "de bronce",
+      "text": "Tenía un brillo de bronce."
+    }
+  },
+  "bronconeumonia": {
+    "definition": "Inflamación de los bronquios y del tejido pulmonar.",
+    "synonyms": [
+      "inflamación pulmonar"
+    ],
+    "example": {
+      "word": "bronconeumonía",
+      "text": "El texto explica la bronconeumonía."
+    },
+    "exampleSynonym": {
+      "word": "inflamación pulmonar",
+      "text": "El texto explica la inflamación pulmonar."
+    }
+  },
+  "broncorragia": {
+    "definition": "Sangrado de la capa interior de los bronquios.",
+    "synonyms": [
+      "sangrado bronquial"
+    ],
+    "example": {
+      "word": "broncorragia",
+      "text": "El informe menciona la broncorragia."
+    },
+    "exampleSynonym": {
+      "word": "sangrado bronquial",
+      "text": "El informe menciona el sangrado bronquial."
+    }
+  },
+  "broncorrea": {
+    "definition": "Producción y expulsión de mucho moco de los bronquios.",
+    "synonyms": [
+      "exceso de moco bronquial"
+    ],
+    "example": {
+      "word": "broncorrea",
+      "text": "El texto menciona la broncorrea."
+    },
+    "exampleSynonym": {
+      "word": "exceso de moco bronquial",
+      "text": "El texto menciona el exceso de moco bronquial."
+    }
+  },
+  "bronquial": {
+    "definition": "Relacionado con los bronquios.",
+    "synonyms": [
+      "de los bronquios"
+    ],
+    "example": {
+      "word": "bronquial",
+      "text": "Estudió el árbol bronquial."
+    },
+    "exampleSynonym": {
+      "word": "de los bronquios",
+      "text": "Estudió el árbol de los bronquios."
+    }
+  },
+  "bronquiectasia": {
+    "definition": "Enfermedad crónica en que se ensanchan los bronquios. Puede causar tos con mucho moco.",
+    "synonyms": [
+      "ensanchamiento de los bronquios"
+    ],
+    "example": {
+      "word": "bronquiectasia",
+      "text": "El informe menciona la bronquiectasia."
+    },
+    "exampleSynonym": {
+      "word": "ensanchamiento de los bronquios",
+      "text": "El informe menciona el ensanchamiento de los bronquios."
+    }
+  },
+  "bronzo": {
+    "definition": "Bronce. Es una forma antigua.",
+    "synonyms": [
+      "bronce"
+    ],
+    "example": {
+      "word": "bronzo",
+      "text": "El texto usa bronzo."
+    },
+    "exampleSynonym": {
+      "word": "bronce",
+      "text": "El texto usa bronce."
+    }
+  },
+  "broquelillo": {
+    "definition": "Botón pequeño que se llevaba como adorno en la oreja. Es una voz antigua.",
+    "synonyms": [
+      "adorno de oreja"
+    ],
+    "example": {
+      "word": "broquelillo",
+      "text": "El museo muestra un broquelillo."
+    },
+    "exampleSynonym": {
+      "word": "adorno de oreja",
+      "text": "El museo muestra un adorno de oreja."
+    }
+  },
+  "broslar": {
+    "definition": "Bordar. Es una palabra antigua.",
+    "synonyms": [
+      "bordar"
+    ],
+    "example": {
+      "word": "broslar",
+      "text": "El texto usa broslar."
+    },
+    "exampleSynonym": {
+      "word": "bordar",
+      "text": "El texto usa bordar."
+    }
+  },
+  "broton": {
+    "definition": "Botón de una prenda. También es un brote de árbol. Es una voz antigua.",
+    "synonyms": [
+      "botón"
+    ],
+    "example": {
+      "word": "brotón",
+      "text": "El texto menciona un brotón."
+    },
+    "exampleSynonym": {
+      "word": "botón",
+      "text": "El texto menciona un botón."
+    }
+  },
+  "brozar": {
+    "definition": "Limpiar la tinta y la suciedad de los tipos de imprenta.",
+    "synonyms": [
+      "limpiar"
+    ],
+    "example": {
+      "word": "brozar",
+      "text": "Van a brozar los tipos."
+    },
+    "exampleSynonym": {
+      "word": "limpiar",
+      "text": "Van a limpiar los tipos."
+    }
+  },
+  "brugo": {
+    "definition": "Larva de ciertos insectos que viven en plantas.",
+    "synonyms": [
+      "larva"
+    ],
+    "example": {
+      "word": "brugo",
+      "text": "El estudio menciona el brugo."
+    },
+    "exampleSynonym": {
+      "word": "larva",
+      "text": "El estudio menciona la larva."
+    }
+  },
+  "brujear": {
+    "definition": "Hacer brujerías.",
+    "synonyms": [
+      "hacer magia"
+    ],
+    "example": {
+      "word": "brujear",
+      "text": "El cuento habla de brujear."
+    },
+    "exampleSynonym": {
+      "word": "hacer magia",
+      "text": "El cuento habla de hacer magia."
+    }
+  },
+  "brujidor": {
+    "definition": "Herramienta de vidriero para igualar los bordes del vidrio.",
+    "synonyms": [
+      "herramienta de vidriero"
+    ],
+    "example": {
+      "word": "brujidor",
+      "text": "El museo muestra un brujidor."
+    },
+    "exampleSynonym": {
+      "word": "herramienta de vidriero",
+      "text": "El museo muestra una herramienta de vidriero."
+    }
+  },
+  "brujir": {
+    "definition": "Igualar los bordes del vidrio cortado.",
+    "synonyms": [
+      "igualar"
+    ],
+    "example": {
+      "word": "brujir",
+      "text": "Van a brujir el vidrio."
+    },
+    "exampleSynonym": {
+      "word": "igualar",
+      "text": "Van a igualar el vidrio."
+    }
+  },
+  "brujulear": {
+    "definition": "Buscar indicios para averiguar algo. También es andar sin rumbo.",
+    "synonyms": [
+      "indagar"
+    ],
+    "example": {
+      "word": "brujulear",
+      "text": "Quiso brujulear el asunto."
+    },
+    "exampleSynonym": {
+      "word": "indagar",
+      "text": "Quiso indagar en el asunto."
+    }
+  },
+  "brumazon": {
+    "definition": "Niebla muy espesa y extensa.",
+    "synonyms": [
+      "niebla espesa"
+    ],
+    "example": {
+      "word": "brumazón",
+      "text": "Había una brumazón."
+    },
+    "exampleSynonym": {
+      "word": "niebla espesa",
+      "text": "Había una niebla espesa."
+    }
+  },
+  "brunir": {
+    "definition": "Frotar una superficie para darle brillo.",
+    "synonyms": [
+      "pulir"
+    ],
+    "example": {
+      "word": "brunir",
+      "text": "Van a brunir el metal."
+    },
+    "exampleSynonym": {
+      "word": "pulir",
+      "text": "Van a pulir el metal."
+    }
+  },
+  "bruzador": {
+    "definition": "Tablero inclinado donde se limpiaban los tipos de imprenta.",
+    "synonyms": [
+      "tablero de imprenta"
+    ],
+    "example": {
+      "word": "bruzador",
+      "text": "El museo muestra un bruzador."
+    },
+    "exampleSynonym": {
+      "word": "tablero de imprenta",
+      "text": "El museo muestra un tablero de imprenta."
+    }
+  },
+  "bruzar": {
+    "definition": "Limpiar algo con una cepilla llamada bruza.",
+    "synonyms": [
+      "cepillar"
+    ],
+    "example": {
+      "word": "bruzar",
+      "text": "Van a bruzar la superficie."
+    },
+    "exampleSynonym": {
+      "word": "cepillar",
+      "text": "Van a cepillar la superficie."
+    }
+  },
+  "bucanero": {
+    "definition": "Pirata que actuaba en las colonias españolas de ultramar. Era común en los siglos XVII y XVIII.",
+    "synonyms": [
+      "pirata"
+    ],
+    "example": {
+      "word": "bucanero",
+      "text": "El relato menciona a un bucanero."
+    },
+    "exampleSynonym": {
+      "word": "pirata",
+      "text": "El relato menciona a un pirata."
+    }
+  },
+  "bucardo": {
+    "definition": "Macho de la cabra montés. Así se llama en Aragón.",
+    "synonyms": [
+      "macho de cabra montés"
+    ],
+    "example": {
+      "word": "bucardo",
+      "text": "El texto menciona un bucardo."
+    },
+    "exampleSynonym": {
+      "word": "macho de cabra montés",
+      "text": "El texto menciona un macho de cabra montés."
+    }
+  },
+  "bucefalo": {
+    "definition": "Hombre muy torpe o bruto. Se usa como insulto informal.",
+    "synonyms": [
+      "bruto"
+    ],
+    "example": {
+      "word": "bucéfalo",
+      "text": "Lo llamó bucéfalo."
+    },
+    "exampleSynonym": {
+      "word": "bruto",
+      "text": "Lo llamó bruto."
+    }
+  },
+  "bucio": {
+    "definition": "Caracol marino. También es su concha.",
+    "synonyms": [
+      "caracol marino"
+    ],
+    "example": {
+      "word": "bucio",
+      "text": "Encontró un bucio."
+    },
+    "exampleSynonym": {
+      "word": "caracol marino",
+      "text": "Encontró un caracol marino."
+    }
+  },
+  "bucolico": {
+    "definition": "Relacionado con la vida del campo o la poesía que la idealiza.",
+    "synonyms": [
+      "campestre"
+    ],
+    "example": {
+      "word": "bucólico",
+      "text": "El poema tenía un tono bucólico."
+    },
+    "exampleSynonym": {
+      "word": "campestre",
+      "text": "El poema tenía un tono campestre."
+    }
+  },
+  "budico": {
+    "definition": "Relacionado con el budismo.",
+    "synonyms": [
+      "budista"
+    ],
+    "example": {
+      "word": "búdica",
+      "text": "Estudió la tradición búdica."
+    },
+    "exampleSynonym": {
+      "word": "budista",
+      "text": "Estudió la tradición budista."
+    }
+  },
+  "buega": {
+    "definition": "Señal que marca el límite entre terrenos. Se usa en Huesca y Zaragoza.",
+    "synonyms": [
+      "mojón"
+    ],
+    "example": {
+      "word": "buega",
+      "text": "Encontraron una buega."
+    },
+    "exampleSynonym": {
+      "word": "mojón",
+      "text": "Encontraron un mojón."
+    }
+  },
+  "buenaventura": {
+    "definition": "Buena suerte. Echar la buenaventura es intentar adivinar el futuro.",
+    "synonyms": [
+      "buena suerte"
+    ],
+    "example": {
+      "word": "buenaventura",
+      "text": "Deseó la buenaventura."
+    },
+    "exampleSynonym": {
+      "word": "buena suerte",
+      "text": "Deseó la buena suerte."
+    }
+  }
+}
