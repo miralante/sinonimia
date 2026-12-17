@@ -23728,10 +23728,7 @@
   },
   {
     "entry": "divisa",
-    "remove": [
-      "insignia",
-      "lema"
-    ],
+    "remove": [],
     "set": {
       "definition": "Moneda extranjera o unidad monetaria de otro país.",
       "synonyms": [
