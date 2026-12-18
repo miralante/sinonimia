@@ -1,0 +1,1402 @@
+{
+  "tachadura": {
+    "definition": "Marca que borra o corrige algo escrito.",
+    "synonyms": [
+      "borrón"
+    ],
+    "example": {
+      "word": "tachadura",
+      "text": "Vio una tachadura en la nota."
+    },
+    "exampleSynonym": {
+      "word": "borrón",
+      "text": "Vio un borrón en la nota."
+    }
+  },
+  "tachonar": {
+    "definition": "Adornar una superficie con tachuelas.",
+    "synonyms": [
+      "adornar"
+    ],
+    "example": {
+      "word": "tachonar",
+      "text": "Decidió tachonar la tela."
+    },
+    "exampleSynonym": {
+      "word": "adornar",
+      "text": "Decidió adornar la tela."
+    }
+  },
+  "tachuela": {
+    "definition": "Clavo corto con cabeza ancha.",
+    "synonyms": [
+      "clavo"
+    ],
+    "example": {
+      "word": "tachuela",
+      "text": "Puso una tachuela en la tabla."
+    },
+    "exampleSynonym": {
+      "word": "clavo",
+      "text": "Puso un clavo en la tabla."
+    }
+  },
+  "tajadera": {
+    "definition": "Plancha que regula el paso del agua en un canal.",
+    "synonyms": [
+      "compuerta"
+    ],
+    "example": {
+      "word": "tajadera",
+      "text": "Abrió la tajadera del canal."
+    },
+    "exampleSynonym": {
+      "word": "compuerta",
+      "text": "Abrió la compuerta del canal."
+    }
+  },
+  "tajante": {
+    "definition": "Claro y definitivo, sin dejar lugar a dudas.",
+    "synonyms": [
+      "categórica"
+    ],
+    "example": {
+      "word": "tajante",
+      "text": "Dio una respuesta tajante."
+    },
+    "exampleSynonym": {
+      "word": "categórica",
+      "text": "Dio una respuesta categórica."
+    }
+  },
+  "taladradora": {
+    "definition": "Máquina que hace agujeros.",
+    "synonyms": [
+      "perforadora"
+    ],
+    "example": {
+      "word": "taladradora",
+      "text": "Usó una taladradora en la pared."
+    },
+    "exampleSynonym": {
+      "word": "perforadora",
+      "text": "Usó una perforadora en la pared."
+    }
+  },
+  "talanquera": {
+    "definition": "Valla que cierra o protege un lugar.",
+    "synonyms": [
+      "barrera"
+    ],
+    "example": {
+      "word": "talanquera",
+      "text": "Pusieron una talanquera en el camino."
+    },
+    "exampleSynonym": {
+      "word": "barrera",
+      "text": "Pusieron una barrera en el camino."
+    }
+  },
+  "talante": {
+    "definition": "Actitud con que alguien afronta una situación.",
+    "synonyms": [
+      "disposición"
+    ],
+    "example": {
+      "word": "talante",
+      "text": "Mostró buen talante."
+    },
+    "exampleSynonym": {
+      "word": "disposición",
+      "text": "Mostró buena disposición."
+    }
+  },
+  "talar": {
+    "definition": "Cortar un árbol desde la base del tronco.",
+    "synonyms": [
+      "cortar"
+    ],
+    "example": {
+      "word": "talar",
+      "text": "Decidieron talar el árbol."
+    },
+    "exampleSynonym": {
+      "word": "cortar",
+      "text": "Decidieron cortar el árbol."
+    }
+  },
+  "talladura": {
+    "definition": "Trabajo de dar forma a un material cortándolo.",
+    "synonyms": [
+      "talla"
+    ],
+    "example": {
+      "word": "talladura",
+      "text": "Observó la talladura de la madera."
+    },
+    "exampleSynonym": {
+      "word": "talla",
+      "text": "Observó la talla de la madera."
+    }
+  },
+  "talud": {
+    "definition": "Pendiente de un terreno o un muro.",
+    "synonyms": [
+      "declive"
+    ],
+    "example": {
+      "word": "talud",
+      "text": "El camino bordea el talud."
+    },
+    "exampleSynonym": {
+      "word": "declive",
+      "text": "El camino bordea el declive."
+    }
+  },
+  "talvina": {
+    "definition": "Gachas hechas con leche de almendras.",
+    "synonyms": [
+      "gachas de almendra"
+    ],
+    "example": {
+      "word": "talvina",
+      "text": "Preparó una talvina."
+    },
+    "exampleSynonym": {
+      "word": "gachas de almendra",
+      "text": "Preparó unas gachas de almendra."
+    }
+  },
+  "tambalear": {
+    "definition": "Moverse de lado a lado como si fuera a caer.",
+    "synonyms": [
+      "balancearse"
+    ],
+    "example": {
+      "word": "tambalear",
+      "text": "La mesa empezó a tambalearse."
+    },
+    "exampleSynonym": {
+      "word": "balancearse",
+      "text": "La mesa empezó a balancearse."
+    }
+  },
+  "tamborada": {
+    "definition": "Toque de tambores en grupo.",
+    "synonyms": [
+      "tamborrada"
+    ],
+    "example": {
+      "word": "tamborada",
+      "text": "Celebraron una tamborada."
+    },
+    "exampleSynonym": {
+      "word": "tamborrada",
+      "text": "Celebraron una tamborrada."
+    }
+  },
+  "tamborin": {
+    "definition": "Tambor pequeño que suele tocarse con una baqueta.",
+    "synonyms": [
+      "tambor pequeño"
+    ],
+    "example": {
+      "word": "tamborín",
+      "text": "Sonó el tamborín."
+    },
+    "exampleSynonym": {
+      "word": "tambor pequeño",
+      "text": "Sonó el tambor pequeño."
+    }
+  },
+  "tamborino": {
+    "definition": "Tambor pequeño que acompaña música o danzas.",
+    "synonyms": [
+      "tamboril"
+    ],
+    "example": {
+      "word": "tamborino",
+      "text": "Tocó el tamborino."
+    },
+    "exampleSynonym": {
+      "word": "tamboril",
+      "text": "Tocó el tamboril."
+    }
+  },
+  "tamborrada": {
+    "definition": "Fiesta en que se tocan tambores y bombos.",
+    "synonyms": [
+      "tamborada"
+    ],
+    "example": {
+      "word": "tamborrada",
+      "text": "Asistió a la tamborrada."
+    },
+    "exampleSynonym": {
+      "word": "tamborada",
+      "text": "Asistió a la tamborada."
+    }
+  },
+  "tamo": {
+    "definition": "Restos muy finos de paja y polvo al separar el grano.",
+    "synonyms": [
+      "restos de paja"
+    ],
+    "example": {
+      "word": "tamo",
+      "text": "El tamo quedó junto al grano."
+    },
+    "exampleSynonym": {
+      "word": "restos de paja",
+      "text": "Los restos de paja quedaron junto al grano."
+    }
+  },
+  "tamuja": {
+    "definition": "Hojas secas caídas de los pinos.",
+    "synonyms": [
+      "hojarasca"
+    ],
+    "example": {
+      "word": "tamuja",
+      "text": "El suelo tenía tamuja."
+    },
+    "exampleSynonym": {
+      "word": "hojarasca",
+      "text": "El suelo tenía hojarasca."
+    }
+  },
+  "tandear": {
+    "definition": "Repartir algo en turnos o grupos.",
+    "synonyms": [
+      "distribuir"
+    ],
+    "example": {
+      "word": "tandear",
+      "text": "Hay que tandear el riego."
+    },
+    "exampleSynonym": {
+      "word": "distribuir",
+      "text": "Hay que distribuir el riego."
+    }
+  },
+  "tandeo": {
+    "definition": "Reparto del agua de riego por turnos.",
+    "synonyms": [
+      "reparto"
+    ],
+    "example": {
+      "word": "tandeo",
+      "text": "Organizaron el tandeo del agua."
+    },
+    "exampleSynonym": {
+      "word": "reparto",
+      "text": "Organizaron el reparto del agua por turnos."
+    }
+  },
+  "tantan": {
+    "definition": "Instrumento metálico de percusión parecido a un gong.",
+    "synonyms": [
+      "gong"
+    ],
+    "example": {
+      "word": "tantán",
+      "text": "Sonó el tantán."
+    },
+    "exampleSynonym": {
+      "word": "gong",
+      "text": "Sonó el gong."
+    }
+  },
+  "tanteo": {
+    "definition": "Prueba o cálculo aproximado para conocer algo.",
+    "synonyms": [
+      "estimación"
+    ],
+    "example": {
+      "word": "tanteo",
+      "text": "Hizo un tanteo del coste."
+    },
+    "exampleSynonym": {
+      "word": "estimación",
+      "text": "Hizo una estimación del coste."
+    }
+  },
+  "tanza": {
+    "definition": "Hilo fino y resistente usado para pescar.",
+    "synonyms": [
+      "hilo de pescar"
+    ],
+    "example": {
+      "word": "tanza",
+      "text": "Compró una tanza."
+    },
+    "exampleSynonym": {
+      "word": "hilo de pescar",
+      "text": "Compró un hilo de pescar."
+    }
+  },
+  "tanar": {
+    "definition": "Reconocer cómo es alguien o qué pretende.",
+    "synonyms": [
+      "calar"
+    ],
+    "example": {
+      "word": "tanar",
+      "text": "Intentó tanar al visitante."
+    },
+    "exampleSynonym": {
+      "word": "calar",
+      "text": "Intentó calar al visitante."
+    }
+  },
+  "taoismo": {
+    "definition": "Tradición religiosa y filosófica de China ligada a Lao-Tse.",
+    "synonyms": [
+      "doctrina taoísta"
+    ],
+    "example": {
+      "word": "taoísmo",
+      "text": "Estudió taoísmo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina taoísta",
+      "text": "Estudió la doctrina taoísta."
+    }
+  },
+  "tapiar": {
+    "definition": "Cerrar un espacio con una pared de ladrillos.",
+    "synonyms": [
+      "tabicar"
+    ],
+    "example": {
+      "word": "tapiar",
+      "text": "Decidieron tapiar la abertura."
+    },
+    "exampleSynonym": {
+      "word": "tabicar",
+      "text": "Decidieron tabicar la abertura."
+    }
+  },
+  "tapujo": {
+    "definition": "Tela o prenda para cubrirse la cara.",
+    "synonyms": [
+      "embozo"
+    ],
+    "example": {
+      "word": "tapujo",
+      "text": "Se cubrió con un tapujo."
+    },
+    "exampleSynonym": {
+      "word": "embozo",
+      "text": "Se cubrió con un embozo."
+    }
+  },
+  "taracear": {
+    "definition": "Decorar un objeto con pequeñas piezas de madera incrustadas.",
+    "synonyms": [
+      "decorar"
+    ],
+    "example": {
+      "word": "taracear",
+      "text": "Aprendió a taracear la caja."
+    },
+    "exampleSynonym": {
+      "word": "decorar",
+      "text": "Aprendió a decorar la caja."
+    }
+  },
+  "tarambana": {
+    "definition": "Persona irresponsable que actúa sin pensar.",
+    "synonyms": [
+      "irresponsable"
+    ],
+    "example": {
+      "word": "tarambana",
+      "text": "Lo llamaban tarambana."
+    },
+    "exampleSynonym": {
+      "word": "irresponsable",
+      "text": "Lo llamaban irresponsable."
+    }
+  },
+  "tarantela": {
+    "definition": "Baile de ritmo vivo nacido en Nápoles.",
+    "synonyms": [
+      "danza napolitana"
+    ],
+    "example": {
+      "word": "tarantela",
+      "text": "Bailaron una tarantela."
+    },
+    "exampleSynonym": {
+      "word": "danza napolitana",
+      "text": "Bailaron una danza napolitana."
+    }
+  },
+  "tarifar": {
+    "definition": "Fijar el precio de un servicio o producto.",
+    "synonyms": [
+      "asignar precios"
+    ],
+    "example": {
+      "word": "tarifar",
+      "text": "Van a tarifar los servicios."
+    },
+    "exampleSynonym": {
+      "word": "asignar precios",
+      "text": "Van a asignar precios a los servicios."
+    }
+  },
+  "tarificar": {
+    "definition": "Poner precio a un servicio o producto.",
+    "synonyms": [
+      "poner precio"
+    ],
+    "example": {
+      "word": "tarificar",
+      "text": "Decidieron tarificar el servicio."
+    },
+    "exampleSynonym": {
+      "word": "poner precio",
+      "text": "Decidieron poner precio al servicio."
+    }
+  },
+  "tarjar": {
+    "definition": "Anotar una compra que queda pendiente de pago.",
+    "synonyms": [
+      "apuntar"
+    ],
+    "example": {
+      "word": "tarjar",
+      "text": "Tuvo que tarjar la compra."
+    },
+    "exampleSynonym": {
+      "word": "apuntar",
+      "text": "Tuvo que apuntar la compra."
+    }
+  },
+  "tarjetearse": {
+    "definition": "Escribirse dos o más personas por medio de tarjetas.",
+    "synonyms": [
+      "intercambiar tarjetas"
+    ],
+    "example": {
+      "word": "tarjetearse",
+      "text": "Solían tarjetearse en verano."
+    },
+    "exampleSynonym": {
+      "word": "intercambiar tarjetas",
+      "text": "Solían intercambiar tarjetas en verano."
+    }
+  },
+  "tarrina": {
+    "definition": "Envase pequeño para guardar comida.",
+    "synonyms": [
+      "vasija pequeña"
+    ],
+    "example": {
+      "word": "tarrina",
+      "text": "Compró una tarrina de helado."
+    },
+    "exampleSynonym": {
+      "word": "vasija pequeña",
+      "text": "Compró una vasija pequeña de helado."
+    }
+  },
+  "tartajeo": {
+    "definition": "Habla entrecortada con repetición de sonidos.",
+    "synonyms": [
+      "tartamudeo"
+    ],
+    "example": {
+      "word": "tartajeo",
+      "text": "Notó su tartajeo al hablar."
+    },
+    "exampleSynonym": {
+      "word": "tartamudeo",
+      "text": "Notó su tartamudeo al hablar."
+    }
+  },
+  "tartalear": {
+    "definition": "Moverse sin mantener el equilibrio.",
+    "synonyms": [
+      "tambalearse"
+    ],
+    "example": {
+      "word": "tartalear",
+      "text": "Empezó a tartalear al levantarse."
+    },
+    "exampleSynonym": {
+      "word": "tambalearse",
+      "text": "Empezó a tambalearse al levantarse."
+    }
+  },
+  "tartan": {
+    "definition": "Tela escocesa con cuadros de colores cruzados.",
+    "synonyms": [
+      "tejido escocés"
+    ],
+    "example": {
+      "word": "tartán",
+      "text": "La falda es de tartán."
+    },
+    "exampleSynonym": {
+      "word": "tejido escocés",
+      "text": "La falda es de tejido escocés."
+    }
+  },
+  "tartera": {
+    "definition": "Molde o bandeja para hornear tartas.",
+    "synonyms": [
+      "bandeja de horno"
+    ],
+    "example": {
+      "word": "tartera",
+      "text": "Preparó la tartera para la masa."
+    },
+    "exampleSynonym": {
+      "word": "bandeja de horno",
+      "text": "Preparó la bandeja de horno para la masa."
+    }
+  },
+  "tartufo": {
+    "definition": "Persona que finge virtud o devoción para engañar.",
+    "synonyms": [
+      "hipócrita"
+    ],
+    "example": {
+      "word": "tartufo",
+      "text": "El personaje era un tartufo."
+    },
+    "exampleSynonym": {
+      "word": "hipócrita",
+      "text": "El personaje era un hipócrita."
+    }
+  },
+  "tastar": {
+    "definition": "Tocar algo para reconocer su forma o textura. Se usa en algunas regiones.",
+    "synonyms": [
+      "palpar"
+    ],
+    "example": {
+      "word": "tastar",
+      "text": "Intentó tastar la tela."
+    },
+    "exampleSynonym": {
+      "word": "palpar",
+      "text": "Intentó palpar la tela."
+    }
+  },
+  "taula": {
+    "definition": "Monumento antiguo de Menorca con dos piedras en forma de T.",
+    "synonyms": [
+      "monumento de piedra"
+    ],
+    "example": {
+      "word": "taula",
+      "text": "Visitaron una taula."
+    },
+    "exampleSynonym": {
+      "word": "monumento de piedra",
+      "text": "Visitaron un monumento de piedra."
+    }
+  },
+  "taxidermia": {
+    "definition": "Preparación de animales muertos para conservar su aspecto.",
+    "synonyms": [
+      "conservación de animales disecados"
+    ],
+    "example": {
+      "word": "taxidermia",
+      "text": "Estudió taxidermia."
+    },
+    "exampleSynonym": {
+      "word": "conservación de animales disecados",
+      "text": "Estudió la conservación de animales disecados."
+    }
+  },
+  "teatina": {
+    "definition": "Mujer de la orden religiosa de los teatinos.",
+    "synonyms": [
+      "mujer de la orden teatina"
+    ],
+    "example": {
+      "word": "teatina",
+      "text": "El relato habla de una teatina."
+    },
+    "exampleSynonym": {
+      "word": "mujer de la orden teatina",
+      "text": "El relato habla de una mujer de la orden teatina."
+    }
+  },
+  "teatralizar": {
+    "definition": "Adaptar un tema para representarlo en el teatro.",
+    "synonyms": [
+      "adaptar al teatro"
+    ],
+    "example": {
+      "word": "teatralizar",
+      "text": "Quieren teatralizar el cuento."
+    },
+    "exampleSynonym": {
+      "word": "adaptar al teatro",
+      "text": "Quieren adaptar al teatro el cuento."
+    }
+  },
+  "tebeo": {
+    "definition": "Publicación que cuenta historias con dibujos.",
+    "synonyms": [
+      "cómic"
+    ],
+    "example": {
+      "word": "tebeo",
+      "text": "Leyó un tebeo."
+    },
+    "exampleSynonym": {
+      "word": "cómic",
+      "text": "Leyó un cómic."
+    }
+  },
+  "teclear": {
+    "definition": "Pulsar teclas para escribir.",
+    "synonyms": [
+      "escribir"
+    ],
+    "example": {
+      "word": "teclear",
+      "text": "Prefiere teclear la nota."
+    },
+    "exampleSynonym": {
+      "word": "escribir",
+      "text": "Prefiere escribir la nota con el teclado."
+    }
+  },
+  "tecnocrata": {
+    "definition": "Especialista técnico que influye en decisiones de gobierno.",
+    "synonyms": [
+      "experto técnico"
+    ],
+    "example": {
+      "word": "tecnócrata",
+      "text": "El tecnócrata presentó el plan."
+    },
+    "exampleSynonym": {
+      "word": "experto técnico",
+      "text": "El experto técnico presentó el plan."
+    }
+  },
+  "tecnocratico": {
+    "definition": "Relacionado con un gobierno dirigido por especialistas técnicos.",
+    "synonyms": [
+      "dirigido por expertos"
+    ],
+    "example": {
+      "word": "tecnocrático",
+      "text": "Describió el gobierno tecnocrático."
+    },
+    "exampleSynonym": {
+      "word": "dirigido por expertos",
+      "text": "Describió el gobierno dirigido por expertos."
+    }
+  },
+  "tectonica": {
+    "definition": "Parte de la geología que estudia los cambios de la corteza terrestre.",
+    "synonyms": [
+      "geología estructural"
+    ],
+    "example": {
+      "word": "tectónica",
+      "text": "Estudió tectónica."
+    },
+    "exampleSynonym": {
+      "word": "geología estructural",
+      "text": "Estudió geología estructural."
+    }
+  },
+  "tectonico": {
+    "definition": "Relacionado con los movimientos de las placas terrestres.",
+    "synonyms": [
+      "de las placas terrestres"
+    ],
+    "example": {
+      "word": "tectónico",
+      "text": "El texto explica el movimiento tectónico."
+    },
+    "exampleSynonym": {
+      "word": "de las placas terrestres",
+      "text": "El texto explica el movimiento de las placas terrestres."
+    }
+  },
+  "tedeum": {
+    "definition": "Himno cristiano de agradecimiento que empieza en latín con «Te Deum laudamus».",
+    "synonyms": [
+      "canto de acción de gracias"
+    ],
+    "example": {
+      "word": "tedeum",
+      "text": "Cantaron un tedeum."
+    },
+    "exampleSynonym": {
+      "word": "canto de acción de gracias",
+      "text": "Cantaron un canto de acción de gracias."
+    }
+  },
+  "tedio": {
+    "definition": "Aburrimiento profundo y prolongado.",
+    "synonyms": [
+      "hastío"
+    ],
+    "example": {
+      "word": "tedio",
+      "text": "Sintió tedio durante la charla."
+    },
+    "exampleSynonym": {
+      "word": "hastío",
+      "text": "Sintió hastío durante la charla."
+    }
+  },
+  "tegumento": {
+    "definition": "Capa externa que protege el cuerpo de personas y animales.",
+    "synonyms": [
+      "recubrimiento externo"
+    ],
+    "example": {
+      "word": "tegumento",
+      "text": "El dibujo muestra el tegumento."
+    },
+    "exampleSynonym": {
+      "word": "recubrimiento externo",
+      "text": "El dibujo muestra el recubrimiento externo."
+    }
+  },
+  "teismo": {
+    "definition": "Creencia en dioses personales que gobiernan el universo.",
+    "synonyms": [
+      "sistema de creencias"
+    ],
+    "example": {
+      "word": "teísmo",
+      "text": "Estudió el teísmo."
+    },
+    "exampleSynonym": {
+      "word": "sistema de creencias",
+      "text": "Estudió ese sistema de creencias."
+    }
+  },
+  "tejeringo": {
+    "definition": "Masa frita andaluza, estriada y parecida al churro.",
+    "synonyms": [
+      "churro andaluz"
+    ],
+    "example": {
+      "word": "tejeringo",
+      "text": "Comió un tejeringo."
+    },
+    "exampleSynonym": {
+      "word": "churro andaluz",
+      "text": "Comió un churro andaluz."
+    }
+  },
+  "tejuelo": {
+    "definition": "Etiqueta del lomo de un libro que indica su referencia.",
+    "synonyms": [
+      "rótulo del lomo"
+    ],
+    "example": {
+      "word": "tejuelo",
+      "text": "Leyó el tejuelo del libro."
+    },
+    "exampleSynonym": {
+      "word": "rótulo del lomo",
+      "text": "Leyó el rótulo del lomo del libro."
+    }
+  },
+  "telefonema": {
+    "definition": "Mensaje enviado o dicho por teléfono.",
+    "synonyms": [
+      "mensaje telefónico"
+    ],
+    "example": {
+      "word": "telefonema",
+      "text": "Recibió un telefonema."
+    },
+    "exampleSynonym": {
+      "word": "mensaje telefónico",
+      "text": "Recibió un mensaje telefónico."
+    }
+  },
+  "telegrafia": {
+    "definition": "Sistema para transmitir mensajes a distancia mediante señales.",
+    "synonyms": [
+      "transmisión de mensajes"
+    ],
+    "example": {
+      "word": "telegrafía",
+      "text": "Estudió telegrafía."
+    },
+    "exampleSynonym": {
+      "word": "transmisión de mensajes",
+      "text": "Estudió la transmisión de mensajes."
+    }
+  },
+  "telegrafiar": {
+    "definition": "Enviar un mensaje por telégrafo.",
+    "synonyms": [
+      "mandar un telegrama"
+    ],
+    "example": {
+      "word": "telegrafiar",
+      "text": "Decidió telegrafiar la noticia."
+    },
+    "exampleSynonym": {
+      "word": "mandar un telegrama",
+      "text": "Decidió mandar un telegrama con la noticia."
+    }
+  },
+  "telemando": {
+    "definition": "Dispositivo para controlar un aparato a distancia.",
+    "synonyms": [
+      "mando a distancia"
+    ],
+    "example": {
+      "word": "telemando",
+      "text": "Usó el telemando del aparato."
+    },
+    "exampleSynonym": {
+      "word": "mando a distancia",
+      "text": "Usó el mando a distancia del aparato."
+    }
+  },
+  "telematica": {
+    "definition": "Uso conjunto de la informática y las telecomunicaciones para compartir información.",
+    "synonyms": [
+      "tecnología de comunicación informática"
+    ],
+    "example": {
+      "word": "telemática",
+      "text": "Estudió telemática."
+    },
+    "exampleSynonym": {
+      "word": "tecnología de comunicación informática",
+      "text": "Estudió tecnología de comunicación informática."
+    }
+  },
+  "telepatico": {
+    "definition": "Relacionado con la supuesta comunicación mental a distancia.",
+    "synonyms": [
+      "de la telepatía"
+    ],
+    "example": {
+      "word": "telepático",
+      "text": "El relato describe un mensaje telepático."
+    },
+    "exampleSynonym": {
+      "word": "de la telepatía",
+      "text": "El relato describe un mensaje de la telepatía."
+    }
+  },
+  "telesilla": {
+    "definition": "Asiento colgado de un cable que lleva pasajeros montaña arriba.",
+    "synonyms": [
+      "remonte por cable"
+    ],
+    "example": {
+      "word": "telesilla",
+      "text": "Subieron en el telesilla."
+    },
+    "exampleSynonym": {
+      "word": "remonte por cable",
+      "text": "Subieron en el remonte por cable."
+    }
+  },
+  "televisar": {
+    "definition": "Transmitir algo por televisión.",
+    "synonyms": [
+      "emitir por televisión"
+    ],
+    "example": {
+      "word": "televisar",
+      "text": "Van a televisar la final."
+    },
+    "exampleSynonym": {
+      "word": "emitir por televisión",
+      "text": "Van a emitir por televisión la final."
+    }
+  },
+  "tembleque": {
+    "definition": "Temblor del cuerpo, a menudo por frío o nervios.",
+    "synonyms": [
+      "temblor"
+    ],
+    "example": {
+      "word": "tembleque",
+      "text": "Le entró un tembleque."
+    },
+    "exampleSynonym": {
+      "word": "temblor",
+      "text": "Le entró un temblor."
+    }
+  },
+  "temblequear": {
+    "definition": "Temblar con sacudidas pequeñas y repetidas.",
+    "synonyms": [
+      "tiritar"
+    ],
+    "example": {
+      "word": "temblequear",
+      "text": "Empezó a temblequear de frío."
+    },
+    "exampleSynonym": {
+      "word": "tiritar",
+      "text": "Empezó a tiritar de frío."
+    }
+  },
+  "temblequera": {
+    "definition": "Temblor que aparece por frío, miedo o nervios.",
+    "synonyms": [
+      "tiritera"
+    ],
+    "example": {
+      "word": "temblequera",
+      "text": "Tenía una temblequera de frío."
+    },
+    "exampleSynonym": {
+      "word": "tiritera",
+      "text": "Tenía una tiritera de frío."
+    }
+  },
+  "tembletear": {
+    "definition": "Temblar de forma ligera o continua.",
+    "synonyms": [
+      "vibrar"
+    ],
+    "example": {
+      "word": "tembletear",
+      "text": "La ventana empezó a tembletear."
+    },
+    "exampleSynonym": {
+      "word": "vibrar",
+      "text": "La ventana empezó a vibrar."
+    }
+  },
+  "temeridad": {
+    "definition": "Conducta muy arriesgada que puede causar daño.",
+    "synonyms": [
+      "imprudencia"
+    ],
+    "example": {
+      "word": "temeridad",
+      "text": "Criticó su temeridad."
+    },
+    "exampleSynonym": {
+      "word": "imprudencia",
+      "text": "Criticó su imprudencia."
+    }
+  },
+  "temoso": {
+    "definition": "Terco al mantener una opinión o conducta.",
+    "synonyms": [
+      "terco"
+    ],
+    "example": {
+      "word": "temoso",
+      "text": "Era un hombre temoso."
+    },
+    "exampleSynonym": {
+      "word": "terco",
+      "text": "Era un hombre terco."
+    }
+  },
+  "tempera": {
+    "definition": "Pintura hecha con colores en polvo, agua y un aglutinante.",
+    "synonyms": [
+      "pintura al temple"
+    ],
+    "example": {
+      "word": "témpera",
+      "text": "Pintó con témpera."
+    },
+    "exampleSynonym": {
+      "word": "pintura al temple",
+      "text": "Pintó con pintura al temple."
+    }
+  },
+  "tempestuoso": {
+    "definition": "Relacionado con una tormenta fuerte.",
+    "synonyms": [
+      "tormentoso"
+    ],
+    "example": {
+      "word": "tempestuoso",
+      "text": "Fue un día tempestuoso."
+    },
+    "exampleSynonym": {
+      "word": "tormentoso",
+      "text": "Fue un día tormentoso."
+    }
+  },
+  "tempora": {
+    "definition": "Días de ayuno que la Iglesia celebra cuatro veces al año.",
+    "synonyms": [
+      "ayuno estacional"
+    ],
+    "example": {
+      "word": "témpora",
+      "text": "El libro menciona las témporas."
+    },
+    "exampleSynonym": {
+      "word": "ayuno estacional",
+      "text": "El libro menciona el ayuno estacional."
+    }
+  },
+  "temporizar": {
+    "definition": "Adaptar las acciones propias a las de otra persona.",
+    "synonyms": [
+      "acomodarse"
+    ],
+    "example": {
+      "word": "temporizar",
+      "text": "Prefirió temporizar con sus compañeros."
+    },
+    "exampleSynonym": {
+      "word": "acomodarse",
+      "text": "Prefirió acomodarse a sus compañeros."
+    }
+  },
+  "tendal": {
+    "definition": "Cubierta de tela que protege del sol.",
+    "synonyms": [
+      "toldo"
+    ],
+    "example": {
+      "word": "tendal",
+      "text": "Se sentaron bajo el tendal."
+    },
+    "exampleSynonym": {
+      "word": "toldo",
+      "text": "Se sentaron bajo el toldo."
+    }
+  },
+  "tenderete": {
+    "definition": "Puesto pequeño de venta al aire libre.",
+    "synonyms": [
+      "puesto callejero"
+    ],
+    "example": {
+      "word": "tenderete",
+      "text": "Compró fruta en el tenderete."
+    },
+    "exampleSynonym": {
+      "word": "puesto callejero",
+      "text": "Compró fruta en el puesto callejero."
+    }
+  },
+  "tenebrosidad": {
+    "definition": "Oscuridad o ambiente triste y sombrío.",
+    "synonyms": [
+      "oscuridad"
+    ],
+    "example": {
+      "word": "tenebrosidad",
+      "text": "Le inquietó la tenebrosidad del lugar."
+    },
+    "exampleSynonym": {
+      "word": "oscuridad",
+      "text": "Le inquietó la oscuridad del lugar."
+    }
+  },
+  "tentetieso": {
+    "definition": "Muñeco que vuelve a quedar de pie al empujarlo.",
+    "synonyms": [
+      "muñeco basculante"
+    ],
+    "example": {
+      "word": "tentetieso",
+      "text": "Jugó con el tentetieso."
+    },
+    "exampleSynonym": {
+      "word": "muñeco basculante",
+      "text": "Jugó con el muñeco basculante."
+    }
+  },
+  "tenir": {
+    "definition": "Cambiar el color de algo con un tinte.",
+    "synonyms": [
+      "colorear"
+    ],
+    "example": {
+      "word": "teñir",
+      "text": "Decidió teñir la tela."
+    },
+    "exampleSynonym": {
+      "word": "colorear",
+      "text": "Decidió colorear la tela."
+    }
+  },
+  "teocracia": {
+    "definition": "Gobierno dirigido por autoridades religiosas.",
+    "synonyms": [
+      "gobierno religioso"
+    ],
+    "example": {
+      "word": "teocracia",
+      "text": "El libro describe una teocracia."
+    },
+    "exampleSynonym": {
+      "word": "gobierno religioso",
+      "text": "El libro describe un gobierno religioso."
+    }
+  },
+  "teogonia": {
+    "definition": "Relato mítico sobre el origen y parentesco de los dioses.",
+    "synonyms": [
+      "narración"
+    ],
+    "example": {
+      "word": "teogonía",
+      "text": "Estudió la teogonía griega."
+    },
+    "exampleSynonym": {
+      "word": "narración",
+      "text": "Estudió la narración sobre los dioses griegos."
+    }
+  },
+  "tepe": {
+    "definition": "Trozo de tierra con césped y raíces.",
+    "synonyms": [
+      "pan de césped"
+    ],
+    "example": {
+      "word": "tepe",
+      "text": "Colocaron un tepe en el jardín."
+    },
+    "exampleSynonym": {
+      "word": "pan de césped",
+      "text": "Colocaron un pan de césped en el jardín."
+    }
+  },
+  "teratologico": {
+    "definition": "Relacionado con alteraciones del desarrollo antes del nacimiento.",
+    "synonyms": [
+      "malformaciones"
+    ],
+    "example": {
+      "word": "teratológico",
+      "text": "Leyó un estudio teratológico."
+    },
+    "exampleSynonym": {
+      "word": "malformaciones",
+      "text": "Leyó un estudio sobre malformaciones."
+    }
+  },
+  "terbio": {
+    "definition": "Metal cuyo símbolo químico es Tb y su número atómico es 65.",
+    "synonyms": [
+      "elemento químico Tb"
+    ],
+    "example": {
+      "word": "terbio",
+      "text": "El texto menciona el terbio."
+    },
+    "exampleSynonym": {
+      "word": "elemento químico Tb",
+      "text": "El texto menciona el elemento químico Tb."
+    }
+  },
+  "terebintina": {
+    "definition": "Resina líquida de algunos árboles usada en barnices.",
+    "synonyms": [
+      "trementina"
+    ],
+    "example": {
+      "word": "terebintina",
+      "text": "El bote contiene terebintina."
+    },
+    "exampleSynonym": {
+      "word": "trementina",
+      "text": "El bote contiene trementina."
+    }
+  },
+  "tergiversar": {
+    "definition": "Dar una interpretación falsa o forzada a algo.",
+    "synonyms": [
+      "interpretar mal"
+    ],
+    "example": {
+      "word": "tergiversar",
+      "text": "No quiso tergiversar sus palabras."
+    },
+    "exampleSynonym": {
+      "word": "interpretar mal",
+      "text": "No quiso interpretar mal sus palabras."
+    }
+  },
+  "termitero": {
+    "definition": "Nido donde viven las termitas.",
+    "synonyms": [
+      "nido de termitas"
+    ],
+    "example": {
+      "word": "termitero",
+      "text": "Vieron un termitero."
+    },
+    "exampleSynonym": {
+      "word": "nido de termitas",
+      "text": "Vieron un nido de termitas."
+    }
+  },
+  "termopar": {
+    "definition": "Sensor que mide la temperatura con dos metales unidos.",
+    "synonyms": [
+      "sensor de temperatura"
+    ],
+    "example": {
+      "word": "termopar",
+      "text": "Cambió el termopar del horno."
+    },
+    "exampleSynonym": {
+      "word": "sensor de temperatura",
+      "text": "Cambió el sensor de temperatura del horno."
+    }
+  },
+  "terna": {
+    "definition": "Grupo de tres personas propuestas para un cargo.",
+    "synonyms": [
+      "grupo de tres candidatos"
+    ],
+    "example": {
+      "word": "terna",
+      "text": "Presentaron una terna."
+    },
+    "exampleSynonym": {
+      "word": "grupo de tres candidatos",
+      "text": "Presentaron un grupo de tres candidatos."
+    }
+  },
+  "terracota": {
+    "definition": "Arcilla cocida sin esmalte.",
+    "synonyms": [
+      "barro cocido"
+    ],
+    "example": {
+      "word": "terracota",
+      "text": "La figura es de terracota."
+    },
+    "exampleSynonym": {
+      "word": "barro cocido",
+      "text": "La figura es de barro cocido."
+    }
+  },
+  "terrero": {
+    "definition": "Relacionado con la tierra.",
+    "synonyms": [
+      "terrestre"
+    ],
+    "example": {
+      "word": "terrero",
+      "text": "Estudió el origen terrero."
+    },
+    "exampleSynonym": {
+      "word": "terrestre",
+      "text": "Estudió el origen terrestre."
+    }
+  },
+  "terruno": {
+    "definition": "Parcela de tierra que pertenece a alguien.",
+    "synonyms": [
+      "terreno"
+    ],
+    "example": {
+      "word": "terruno",
+      "text": "Trabajaba su terruno."
+    },
+    "exampleSynonym": {
+      "word": "terreno",
+      "text": "Trabajaba su terreno."
+    }
+  },
+  "terso": {
+    "definition": "Liso, sin asperezas ni arrugas.",
+    "synonyms": [
+      "liso"
+    ],
+    "example": {
+      "word": "terso",
+      "text": "Tenía un rostro terso."
+    },
+    "exampleSynonym": {
+      "word": "liso",
+      "text": "Tenía un rostro liso."
+    }
+  },
+  "tertulia": {
+    "definition": "Reunión habitual de personas para conversar.",
+    "synonyms": [
+      "reunión"
+    ],
+    "example": {
+      "word": "tertulia",
+      "text": "Asistió a la tertulia."
+    },
+    "exampleSynonym": {
+      "word": "reunión",
+      "text": "Asistió a la reunión."
+    }
+  },
+  "tesauro": {
+    "definition": "Repertorio que agrupa palabras por su significado y relación.",
+    "synonyms": [
+      "repertorio de sinónimos"
+    ],
+    "example": {
+      "word": "tesauro",
+      "text": "Consultó un tesauro."
+    },
+    "exampleSynonym": {
+      "word": "repertorio de sinónimos",
+      "text": "Consultó un repertorio de sinónimos."
+    }
+  },
+  "tesela": {
+    "definition": "Pieza pequeña que se usa para formar un mosaico.",
+    "synonyms": [
+      "pieza de mosaico"
+    ],
+    "example": {
+      "word": "tesela",
+      "text": "Pegó una tesela azul."
+    },
+    "exampleSynonym": {
+      "word": "pieza de mosaico",
+      "text": "Pegó una pieza de mosaico azul."
+    }
+  },
+  "teson": {
+    "definition": "Firmeza para seguir adelante pese a las dificultades.",
+    "synonyms": [
+      "empeño"
+    ],
+    "example": {
+      "word": "tesón",
+      "text": "Trabajó con tesón."
+    },
+    "exampleSynonym": {
+      "word": "empeño",
+      "text": "Trabajó con empeño."
+    }
+  },
+  "testuz": {
+    "definition": "Frente de animales como caballos o vacas.",
+    "synonyms": [
+      "frente"
+    ],
+    "example": {
+      "word": "testuz",
+      "text": "El caballo tenía una mancha en la testuz."
+    },
+    "exampleSynonym": {
+      "word": "frente",
+      "text": "El caballo tenía una mancha en la frente."
+    }
+  }
+}
