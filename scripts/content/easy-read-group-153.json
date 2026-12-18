@@ -1,0 +1,1402 @@
+{
+  "bizcochar": {
+    "definition": "Cocer otra vez el pan para secarlo y conservarlo más tiempo.",
+    "synonyms": [
+      "cocer por segunda vez"
+    ],
+    "example": {
+      "word": "bizcochar",
+      "text": "Van a bizcochar el pan."
+    },
+    "exampleSynonym": {
+      "word": "cocer por segunda vez",
+      "text": "Van a cocer por segunda vez el pan."
+    }
+  },
+  "bizquera": {
+    "definition": "Desviación de uno o ambos ojos al mirar.",
+    "synonyms": [
+      "estrabismo"
+    ],
+    "example": {
+      "word": "bizquera",
+      "text": "Tiene bizquera desde niño."
+    },
+    "exampleSynonym": {
+      "word": "estrabismo",
+      "text": "Tiene estrabismo desde niño."
+    }
+  },
+  "cabriolear": {
+    "definition": "Dar saltos como los de una cabra.",
+    "synonyms": [
+      "saltar"
+    ],
+    "example": {
+      "word": "cabriolear",
+      "text": "El cabrito empezó a cabriolear."
+    },
+    "exampleSynonym": {
+      "word": "saltar",
+      "text": "El cabrito empezó a saltar."
+    }
+  },
+  "cahiz": {
+    "definition": "Medida antigua para cereales. Su tamaño variaba según la región.",
+    "synonyms": [
+      "medida para cereales"
+    ],
+    "example": {
+      "word": "cahíz",
+      "text": "Compró un cahíz de trigo."
+    },
+    "exampleSynonym": {
+      "word": "medida para cereales",
+      "text": "Compró una medida para cereales llena de trigo."
+    }
+  },
+  "cahizada": {
+    "definition": "Tierra que se podía sembrar con un cahíz de grano. En Zaragoza equivalía a unos 3814 metros cuadrados.",
+    "synonyms": [
+      "medida de terreno"
+    ],
+    "example": {
+      "word": "cahizada",
+      "text": "Tenía una cahizada de tierra."
+    },
+    "exampleSynonym": {
+      "word": "medida de terreno",
+      "text": "Tenía una medida de terreno para sembrar."
+    }
+  },
+  "caid": {
+    "definition": "En otros tiempos, juez o gobernador de ciertas regiones musulmanas.",
+    "synonyms": [
+      "gobernador"
+    ],
+    "example": {
+      "word": "caíd",
+      "text": "El caíd gobernaba la región."
+    },
+    "exampleSynonym": {
+      "word": "gobernador",
+      "text": "El gobernador dirigía la región."
+    }
+  },
+  "cairelar": {
+    "definition": "Adornar la ropa con flecos o adornos colgantes.",
+    "synonyms": [
+      "adornar con flecos"
+    ],
+    "example": {
+      "word": "cairelar",
+      "text": "Va a cairelar el vestido."
+    },
+    "exampleSynonym": {
+      "word": "adornar con flecos",
+      "text": "Va a adornar con flecos el vestido."
+    }
+  },
+  "cajo": {
+    "definition": "Borde del lomo de un libro. Sirve para ajustar las tapas.",
+    "synonyms": [
+      "borde del lomo"
+    ],
+    "example": {
+      "word": "cajo",
+      "text": "El encuadernador formó el cajo."
+    },
+    "exampleSynonym": {
+      "word": "borde del lomo",
+      "text": "El encuadernador formó el borde del lomo."
+    }
+  },
+  "calaluz": {
+    "definition": "Barco que se usaba antiguamente en las Indias orientales.",
+    "synonyms": [
+      "barco"
+    ],
+    "example": {
+      "word": "calaluz",
+      "text": "El dibujo muestra un calaluz."
+    },
+    "exampleSynonym": {
+      "word": "barco",
+      "text": "El dibujo muestra un barco."
+    }
+  },
+  "calcorrear": {
+    "definition": "Correr. Era una palabra usada en la jerga antigua.",
+    "synonyms": [
+      "correr"
+    ],
+    "example": {
+      "word": "calcorrear",
+      "text": "El personaje salió a calcorrear."
+    },
+    "exampleSynonym": {
+      "word": "correr",
+      "text": "El personaje salió a correr."
+    }
+  },
+  "calejo": {
+    "definition": "En Salamanca, piedra lisa y redondeada.",
+    "synonyms": [
+      "canto rodado"
+    ],
+    "example": {
+      "word": "calejo",
+      "text": "Recogió un calejo del suelo."
+    },
+    "exampleSynonym": {
+      "word": "canto rodado",
+      "text": "Recogió un canto rodado del suelo."
+    }
+  },
+  "calo": {
+    "definition": "En Cantabria, profundidad del agua. Hacer calo es tocar fondo con la cabeza fuera.",
+    "synonyms": [
+      "profundidad del agua"
+    ],
+    "example": {
+      "word": "calo",
+      "text": "Aquí hay poco calo."
+    },
+    "exampleSynonym": {
+      "word": "profundidad del agua",
+      "text": "Aquí hay poca profundidad del agua."
+    }
+  },
+  "calona": {
+    "definition": "Palabra antigua para una calumnia o una censura. También nombraba una multa.",
+    "synonyms": [
+      "calumnia"
+    ],
+    "example": {
+      "word": "calona",
+      "text": "El texto habla de una calona."
+    },
+    "exampleSynonym": {
+      "word": "calumnia",
+      "text": "El texto habla de una calumnia."
+    }
+  },
+  "cambalud": {
+    "definition": "En zonas rurales de Salamanca, tropiezo fuerte sin llegar a caer.",
+    "synonyms": [
+      "traspié"
+    ],
+    "example": {
+      "word": "cambalud",
+      "text": "Dio un cambalud en el camino."
+    },
+    "exampleSynonym": {
+      "word": "traspié",
+      "text": "Dio un traspié en el camino."
+    }
+  },
+  "cambizar": {
+    "definition": "Recoger el grano ya trillado con una herramienta llamada cambiza.",
+    "synonyms": [
+      "recoger el grano"
+    ],
+    "example": {
+      "word": "cambizar",
+      "text": "Salieron a cambizar la parva."
+    },
+    "exampleSynonym": {
+      "word": "recoger el grano",
+      "text": "Salieron a recoger el grano de la parva."
+    }
+  },
+  "camellon": {
+    "definition": "Montículo de tierra entre dos surcos. También, recipiente donde bebe el ganado.",
+    "synonyms": [
+      "caballón"
+    ],
+    "example": {
+      "word": "camellón",
+      "text": "Sembró sobre el camellón."
+    },
+    "exampleSynonym": {
+      "word": "caballón",
+      "text": "Sembró sobre el caballón."
+    }
+  },
+  "canijo": {
+    "definition": "Muy pequeño o de poca estatura. También puede decirse de alguien débil.",
+    "synonyms": [
+      "pequeño"
+    ],
+    "example": {
+      "word": "canijo",
+      "text": "El cachorro era canijo."
+    },
+    "exampleSynonym": {
+      "word": "pequeño",
+      "text": "El cachorro era pequeño."
+    }
+  },
+  "canistro": {
+    "definition": "Cesta de junco que se usaba en fiestas antiguas para llevar ofrendas.",
+    "synonyms": [
+      "cesta de junco"
+    ],
+    "example": {
+      "word": "canistro",
+      "text": "Llevaban las ofrendas en un canistro."
+    },
+    "exampleSynonym": {
+      "word": "cesta de junco",
+      "text": "Llevaban las ofrendas en una cesta de junco."
+    }
+  },
+  "canonjia": {
+    "definition": "Cargo de un canónigo en una catedral. También, empleo con poco trabajo y mucho beneficio.",
+    "synonyms": [
+      "canonicato"
+    ],
+    "example": {
+      "word": "canonjía",
+      "text": "Consiguió una canonjía en la catedral."
+    },
+    "exampleSynonym": {
+      "word": "canonicato",
+      "text": "Consiguió un canonicato en la catedral."
+    }
+  },
+  "cansera": {
+    "definition": "Cansancio. También, molestia por la insistencia de alguien.",
+    "synonyms": [
+      "cansancio"
+    ],
+    "example": {
+      "word": "cansera",
+      "text": "Sentía una gran cansera."
+    },
+    "exampleSynonym": {
+      "word": "cansancio",
+      "text": "Sentía un gran cansancio."
+    }
+  },
+  "cansio": {
+    "definition": "En Salamanca, cansado.",
+    "synonyms": [
+      "cansado"
+    ],
+    "example": {
+      "word": "cansío",
+      "text": "Llegó cansío a casa."
+    },
+    "exampleSynonym": {
+      "word": "cansado",
+      "text": "Llegó cansado a casa."
+    }
+  },
+  "cantal": {
+    "definition": "Trozo de piedra. También, terreno lleno de piedras.",
+    "synonyms": [
+      "pedazo de piedra"
+    ],
+    "example": {
+      "word": "cantal",
+      "text": "Recogió un cantal del suelo."
+    },
+    "exampleSynonym": {
+      "word": "pedazo de piedra",
+      "text": "Recogió un pedazo de piedra del suelo."
+    }
+  },
+  "cantaletear": {
+    "definition": "Repetir algo tantas veces que acaba molestando.",
+    "synonyms": [
+      "insistir"
+    ],
+    "example": {
+      "word": "cantaletear",
+      "text": "Dejó de cantaletear con lo mismo."
+    },
+    "exampleSynonym": {
+      "word": "insistir",
+      "text": "Dejó de insistir con lo mismo."
+    }
+  },
+  "cantarela": {
+    "definition": "Cuerda más delgada del violín o de la guitarra.",
+    "synonyms": [
+      "cuerda más delgada"
+    ],
+    "example": {
+      "word": "cantarela",
+      "text": "Cambió la cantarela de la guitarra."
+    },
+    "exampleSynonym": {
+      "word": "cuerda más delgada",
+      "text": "Cambió la cuerda más delgada de la guitarra."
+    }
+  },
+  "cantareria": {
+    "definition": "Taller o tienda donde se hacen o venden vasijas de barro.",
+    "synonyms": [
+      "alfarería"
+    ],
+    "example": {
+      "word": "cantarería",
+      "text": "Entró en la cantarería."
+    },
+    "exampleSynonym": {
+      "word": "alfarería",
+      "text": "Entró en la alfarería."
+    }
+  },
+  "cantarilla": {
+    "definition": "Jarra pequeña de barro sin vidriar.",
+    "synonyms": [
+      "jarra de barro"
+    ],
+    "example": {
+      "word": "cantarilla",
+      "text": "Llenó la cantarilla de agua."
+    },
+    "exampleSynonym": {
+      "word": "jarra de barro",
+      "text": "Llenó la jarra de barro con agua."
+    }
+  },
+  "compotera": {
+    "definition": "Recipiente con tapa para servir compota u otros postres.",
+    "synonyms": [
+      "recipiente con tapa"
+    ],
+    "example": {
+      "word": "compotera",
+      "text": "Sirvió la compota en la compotera."
+    },
+    "exampleSynonym": {
+      "word": "recipiente con tapa",
+      "text": "Sirvió la compota en el recipiente con tapa."
+    }
+  },
+  "comprensibilidad": {
+    "definition": "Facilidad con que se entiende algo.",
+    "synonyms": [
+      "claridad"
+    ],
+    "example": {
+      "word": "comprensibilidad",
+      "text": "Valoraron la comprensibilidad del texto."
+    },
+    "exampleSynonym": {
+      "word": "claridad",
+      "text": "Valoraron la claridad del texto."
+    }
+  },
+  "compresibilidad": {
+    "definition": "Capacidad de un material para ocupar menos espacio al apretarlo.",
+    "synonyms": [
+      "capacidad de compresión"
+    ],
+    "example": {
+      "word": "compresibilidad",
+      "text": "Estudió la compresibilidad del material."
+    },
+    "exampleSynonym": {
+      "word": "capacidad de compresión",
+      "text": "Estudió la capacidad de compresión del material."
+    }
+  },
+  "compungido": {
+    "definition": "Muy triste o arrepentido por algo. También, apenado por el dolor ajeno.",
+    "synonyms": [
+      "apenado"
+    ],
+    "example": {
+      "word": "compungido",
+      "text": "Se mostró compungido por lo ocurrido."
+    },
+    "exampleSynonym": {
+      "word": "apenado",
+      "text": "Se mostró apenado por lo ocurrido."
+    }
+  },
+  "compungir": {
+    "definition": "Causar tristeza o arrepentimiento. También, sentir pena por algo.",
+    "synonyms": [
+      "entristecer"
+    ],
+    "example": {
+      "word": "compungir",
+      "text": "La noticia pudo compungirlo."
+    },
+    "exampleSynonym": {
+      "word": "entristecer",
+      "text": "La noticia pudo entristecerlo."
+    }
+  },
+  "computar": {
+    "definition": "Contar o calcular una cantidad. También, incluir algo en la cuenta.",
+    "synonyms": [
+      "contar"
+    ],
+    "example": {
+      "word": "computar",
+      "text": "Van a computar las horas."
+    },
+    "exampleSynonym": {
+      "word": "contar",
+      "text": "Van a contar las horas."
+    }
+  },
+  "computarizar": {
+    "definition": "Usar una computadora para tratar datos o hacer tareas.",
+    "synonyms": [
+      "informatizar"
+    ],
+    "example": {
+      "word": "computarizar",
+      "text": "Quieren computarizar el archivo."
+    },
+    "exampleSynonym": {
+      "word": "informatizar",
+      "text": "Quieren informatizar el archivo."
+    }
+  },
+  "computo": {
+    "definition": "Cuenta o cálculo de una cantidad.",
+    "synonyms": [
+      "recuento"
+    ],
+    "example": {
+      "word": "cómputo",
+      "text": "Terminó el cómputo de votos."
+    },
+    "exampleSynonym": {
+      "word": "recuento",
+      "text": "Terminó el recuento de votos."
+    }
+  },
+  "comulgar": {
+    "definition": "Recibir o dar la comunión. También, compartir una idea.",
+    "synonyms": [
+      "compartir"
+    ],
+    "example": {
+      "word": "comulgar",
+      "text": "Prefiere comulgar con esas ideas."
+    },
+    "exampleSynonym": {
+      "word": "compartir",
+      "text": "Prefiere compartir esas ideas."
+    }
+  },
+  "comunicacional": {
+    "definition": "Relacionado con la comunicación o sus medios.",
+    "synonyms": [
+      "de comunicación"
+    ],
+    "example": {
+      "word": "comunicacional",
+      "text": "Estudió el proceso comunicacional."
+    },
+    "exampleSynonym": {
+      "word": "de comunicación",
+      "text": "Estudió el proceso de comunicación."
+    }
+  },
+  "comunicativo": {
+    "definition": "Que habla con facilidad con otras personas. También, relacionado con la comunicación.",
+    "synonyms": [
+      "sociable"
+    ],
+    "example": {
+      "word": "comunicativo",
+      "text": "Es un niño comunicativo."
+    },
+    "exampleSynonym": {
+      "word": "sociable",
+      "text": "Es un niño sociable."
+    }
+  },
+  "concanonigo": {
+    "definition": "Canónigo que comparte cargo en una iglesia con otro.",
+    "synonyms": [
+      "canónigo colega"
+    ],
+    "example": {
+      "word": "concanónigo",
+      "text": "Habló con su concanónigo."
+    },
+    "exampleSynonym": {
+      "word": "canónigo colega",
+      "text": "Habló con su canónigo colega."
+    }
+  },
+  "concatenar": {
+    "definition": "Unir varias cosas para formar una serie.",
+    "synonyms": [
+      "encadenar"
+    ],
+    "example": {
+      "word": "concatenar",
+      "text": "Hay que concatenar las frases."
+    },
+    "exampleSynonym": {
+      "word": "encadenar",
+      "text": "Hay que encadenar las frases."
+    }
+  },
+  "concausa": {
+    "definition": "Una de varias causas de un resultado.",
+    "synonyms": [
+      "factor que también influye"
+    ],
+    "example": {
+      "word": "concausa",
+      "text": "Fue una concausa del problema."
+    },
+    "exampleSynonym": {
+      "word": "factor que también influye",
+      "text": "Fue un factor que también influye en el problema."
+    }
+  },
+  "concavo": {
+    "definition": "Curvado hacia dentro, como el interior de un cuenco.",
+    "synonyms": [
+      "curvado hacia dentro"
+    ],
+    "example": {
+      "word": "cóncavo",
+      "text": "El espejo es cóncavo."
+    },
+    "exampleSynonym": {
+      "word": "curvado hacia dentro",
+      "text": "El espejo está curvado hacia dentro."
+    }
+  },
+  "conceptismo": {
+    "definition": "Estilo del Barroco español que expresa ideas ingeniosas con pocas palabras.",
+    "synonyms": [
+      "estilo breve e ingenioso"
+    ],
+    "example": {
+      "word": "conceptismo",
+      "text": "Estudió el conceptismo."
+    },
+    "exampleSynonym": {
+      "word": "estilo breve e ingenioso",
+      "text": "Estudió ese estilo breve e ingenioso."
+    }
+  },
+  "conceptuosidad": {
+    "definition": "Uso de ideas ingeniosas y breves al escribir.",
+    "synonyms": [
+      "ingenio"
+    ],
+    "example": {
+      "word": "conceptuosidad",
+      "text": "Destaca la conceptuosidad del poema."
+    },
+    "exampleSynonym": {
+      "word": "ingenio",
+      "text": "Destaca el ingenio del poema."
+    }
+  },
+  "concernir": {
+    "definition": "Tener relación con alguien o algo. Se usa a menudo como «concierne».",
+    "synonyms": [
+      "afectar"
+    ],
+    "example": {
+      "word": "concernir",
+      "text": "Esto puede concernir a todos."
+    },
+    "exampleSynonym": {
+      "word": "afectar",
+      "text": "Esto puede afectar a todos."
+    }
+  },
+  "conceto": {
+    "definition": "Forma antigua de «concepto». Significa idea o pensamiento.",
+    "synonyms": [
+      "concepto"
+    ],
+    "example": {
+      "word": "conceto",
+      "text": "El autor escribió «conceto»."
+    },
+    "exampleSynonym": {
+      "word": "concepto",
+      "text": "El autor escribió «concepto»."
+    }
+  },
+  "concienciar": {
+    "definition": "Hacer que alguien entienda la importancia de algo.",
+    "synonyms": [
+      "sensibilizar"
+    ],
+    "example": {
+      "word": "concienciar",
+      "text": "La campaña busca concienciar al público."
+    },
+    "exampleSynonym": {
+      "word": "sensibilizar",
+      "text": "La campaña busca sensibilizar al público."
+    }
+  },
+  "conciliabulo": {
+    "definition": "Reunión secreta. También, reunión religiosa sin autorización.",
+    "synonyms": [
+      "reunión secreta"
+    ],
+    "example": {
+      "word": "conciliábulo",
+      "text": "Celebraron un conciliábulo."
+    },
+    "exampleSynonym": {
+      "word": "reunión secreta",
+      "text": "Celebraron una reunión secreta."
+    }
+  },
+  "concitar": {
+    "definition": "Provocar una reacción o reunir a personas. También, poner a alguien en contra de otro.",
+    "synonyms": [
+      "provocar"
+    ],
+    "example": {
+      "word": "concitar",
+      "text": "La propuesta logró concitar interés."
+    },
+    "exampleSynonym": {
+      "word": "provocar",
+      "text": "La propuesta logró provocar interés."
+    }
+  },
+  "conciudadano": {
+    "definition": "Persona de la misma ciudad o país que otra.",
+    "synonyms": [
+      "compatriota"
+    ],
+    "example": {
+      "word": "conciudadano",
+      "text": "Saludó a un conciudadano de su país."
+    },
+    "exampleSynonym": {
+      "word": "compatriota",
+      "text": "Saludó a un compatriota."
+    }
+  },
+  "concomerse": {
+    "definition": "Preocuparse mucho por algo.",
+    "synonyms": [
+      "inquietarse"
+    ],
+    "example": {
+      "word": "concomerse",
+      "text": "No debe concomerse por eso."
+    },
+    "exampleSynonym": {
+      "word": "inquietarse",
+      "text": "No debe inquietarse por eso."
+    }
+  },
+  "concomio": {
+    "definition": "Preocupación que no deja estar tranquilo. Se usa en lenguaje informal.",
+    "synonyms": [
+      "inquietud"
+    ],
+    "example": {
+      "word": "concomio",
+      "text": "Tenía un concomio por el viaje."
+    },
+    "exampleSynonym": {
+      "word": "inquietud",
+      "text": "Tenía una inquietud por el viaje."
+    }
+  },
+  "concubio": {
+    "definition": "Hora de la noche en que la gente suele dormir. Es una palabra antigua.",
+    "synonyms": [
+      "hora de dormir"
+    ],
+    "example": {
+      "word": "concubio",
+      "text": "Llegó a la hora del concubio."
+    },
+    "exampleSynonym": {
+      "word": "hora de dormir",
+      "text": "Llegó a la hora de dormir."
+    }
+  },
+  "conculcar": {
+    "definition": "No respetar una ley, obligación o principio. También, pisar algo con fuerza.",
+    "synonyms": [
+      "incumplir"
+    ],
+    "example": {
+      "word": "conculcar",
+      "text": "No pueden conculcar la norma."
+    },
+    "exampleSynonym": {
+      "word": "incumplir",
+      "text": "No pueden incumplir la norma."
+    }
+  },
+  "concunado": {
+    "definition": "Persona casada con el cuñado de alguien. También, hermano de su cuñado.",
+    "synonyms": [
+      "concuñado"
+    ],
+    "example": {
+      "word": "concuñado",
+      "text": "Llegó con su concuñado."
+    },
+    "exampleSynonym": {
+      "word": "concuñado",
+      "text": "Llegó con su concuñado."
+    }
+  },
+  "concuno": {
+    "definition": "En Canarias y varios países de América, concuñado o concuñada.",
+    "synonyms": [
+      "concuñado"
+    ],
+    "example": {
+      "word": "concuño",
+      "text": "Habló con su concuño."
+    },
+    "exampleSynonym": {
+      "word": "concuñado",
+      "text": "Habló con su concuñado."
+    }
+  },
+  "concurrir": {
+    "definition": "Reunirse o coincidir en un lugar, momento o idea. También, aportar dinero o competir.",
+    "synonyms": [
+      "coincidir"
+    ],
+    "example": {
+      "word": "concurrir",
+      "text": "Los horarios pueden concurrir."
+    },
+    "exampleSynonym": {
+      "word": "coincidir",
+      "text": "Los horarios pueden coincidir."
+    }
+  },
+  "condecente": {
+    "definition": "Adecuado o apropiado. Es una palabra antigua.",
+    "synonyms": [
+      "adecuado"
+    ],
+    "example": {
+      "word": "condecente",
+      "text": "Buscó un traje condecente."
+    },
+    "exampleSynonym": {
+      "word": "adecuado",
+      "text": "Buscó un traje adecuado."
+    }
+  },
+  "condecir": {
+    "definition": "Combinar bien una cosa con otra. Se usa poco.",
+    "synonyms": [
+      "encajaba"
+    ],
+    "example": {
+      "word": "condecía",
+      "text": "El color no condecía con la sala."
+    },
+    "exampleSynonym": {
+      "word": "encajaba",
+      "text": "El color no encajaba con la sala."
+    }
+  },
+  "condecorar": {
+    "definition": "Dar una medalla o un honor por algo que alguien hizo. También puede significar dibujar a alguien.",
+    "synonyms": [
+      "premiar"
+    ],
+    "example": {
+      "word": "condecorar",
+      "text": "Decidieron condecorar al artista."
+    },
+    "exampleSynonym": {
+      "word": "premiar",
+      "text": "Decidieron premiar al artista."
+    }
+  },
+  "condescender": {
+    "definition": "Aceptar lo que otro quiere para complacerlo o evitar problemas. También, aceptar algo con desprecio.",
+    "synonyms": [
+      "acceder"
+    ],
+    "example": {
+      "word": "condescender",
+      "text": "No quiso condescender a su petición."
+    },
+    "exampleSynonym": {
+      "word": "acceder",
+      "text": "No quiso acceder a su petición."
+    }
+  },
+  "condesil": {
+    "definition": "Relacionado con un conde o un condado. Se usa en tono humorístico.",
+    "synonyms": [
+      "condal"
+    ],
+    "example": {
+      "word": "condesil",
+      "text": "Describió la casa condesil."
+    },
+    "exampleSynonym": {
+      "word": "condal",
+      "text": "Describió la casa condal."
+    }
+  },
+  "condoler": {
+    "definition": "Sentir pena por alguien que sufre. Es una forma antigua.",
+    "synonyms": [
+      "compadecer"
+    ],
+    "example": {
+      "word": "condoler",
+      "text": "Se quiso condoler de su pena."
+    },
+    "exampleSynonym": {
+      "word": "compadecer",
+      "text": "Se quiso compadecer de su pena."
+    }
+  },
+  "conturbado": {
+    "definition": "Muy inquieto o confuso.",
+    "synonyms": [
+      "alterado"
+    ],
+    "example": {
+      "word": "conturbado",
+      "text": "Parecía conturbado por la noticia."
+    },
+    "exampleSynonym": {
+      "word": "alterado",
+      "text": "Parecía alterado por la noticia."
+    }
+  },
+  "copelar": {
+    "definition": "Fundir minerales o metales en una copela para conocer su composición.",
+    "synonyms": [
+      "fundir"
+    ],
+    "example": {
+      "word": "copelar",
+      "text": "Van a copelar la muestra."
+    },
+    "exampleSynonym": {
+      "word": "fundir",
+      "text": "Van a fundir la muestra en una copela."
+    }
+  },
+  "coralina": {
+    "definition": "Tela de punto suave y cálida, hecha normalmente de microfibra.",
+    "synonyms": [
+      "tela de microfibra"
+    ],
+    "example": {
+      "word": "coralina",
+      "text": "Compró una manta de coralina."
+    },
+    "exampleSynonym": {
+      "word": "tela de microfibra",
+      "text": "Compró una manta de tela de microfibra."
+    }
+  },
+  "corladura": {
+    "definition": "Barniz que da aspecto de oro a la plata pulida. También, forma de aplicar ese barniz.",
+    "synonyms": [
+      "barniz sobre plata"
+    ],
+    "example": {
+      "word": "corladura",
+      "text": "La pieza tiene una corladura."
+    },
+    "exampleSynonym": {
+      "word": "barniz sobre plata",
+      "text": "La pieza tiene un barniz sobre plata."
+    }
+  },
+  "cornaca": {
+    "definition": "Persona que guía y cuida elefantes en Asia.",
+    "synonyms": [
+      "cuidador de elefantes"
+    ],
+    "example": {
+      "word": "cornaca",
+      "text": "El cornaca cuidaba al elefante."
+    },
+    "exampleSynonym": {
+      "word": "cuidador de elefantes",
+      "text": "El cuidador de elefantes atendía al animal."
+    }
+  },
+  "correveras": {
+    "definition": "Juguete que se mueve gracias a un resorte oculto.",
+    "synonyms": [
+      "juguete de resorte"
+    ],
+    "example": {
+      "word": "correveras",
+      "text": "El niño miró el correveras."
+    },
+    "exampleSynonym": {
+      "word": "juguete de resorte",
+      "text": "El niño miró el juguete de resorte."
+    }
+  },
+  "corrillo": {
+    "definition": "Grupo pequeño de personas que se reúne aparte para hablar.",
+    "synonyms": [
+      "grupo"
+    ],
+    "example": {
+      "word": "corrillo",
+      "text": "Se formó un corrillo en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "grupo",
+      "text": "Se formó un grupo en la plaza."
+    }
+  },
+  "corriveras": {
+    "definition": "En Asturias, juguete que se mueve con un resorte oculto.",
+    "synonyms": [
+      "juguete de resorte"
+    ],
+    "example": {
+      "word": "corriveras",
+      "text": "Le regalaron un corriveras."
+    },
+    "exampleSynonym": {
+      "word": "juguete de resorte",
+      "text": "Le regalaron un juguete de resorte."
+    }
+  },
+  "corveta": {
+    "definition": "Movimiento de un caballo al avanzar con las patas delanteras levantadas.",
+    "synonyms": [
+      "movimiento del caballo"
+    ],
+    "example": {
+      "word": "corveta",
+      "text": "Observó la corveta del caballo."
+    },
+    "exampleSynonym": {
+      "word": "movimiento del caballo",
+      "text": "Observó el movimiento del caballo con las patas delanteras levantadas."
+    }
+  },
+  "corvetear": {
+    "definition": "Avanzar el caballo con las patas delanteras levantadas.",
+    "synonyms": [
+      "avanzar con las patas delanteras levantadas"
+    ],
+    "example": {
+      "word": "corvetear",
+      "text": "El caballo empezó a corvetear."
+    },
+    "exampleSynonym": {
+      "word": "avanzar con las patas delanteras levantadas",
+      "text": "El caballo empezó a avanzar con las patas delanteras levantadas."
+    }
+  },
+  "coyunda": {
+    "definition": "Correa fuerte para sujetar los bueyes al yugo. También, cuerda para sujetar cosas.",
+    "synonyms": [
+      "correa"
+    ],
+    "example": {
+      "word": "coyunda",
+      "text": "Ajustó la coyunda al yugo."
+    },
+    "exampleSynonym": {
+      "word": "correa",
+      "text": "Ajustó la correa al yugo."
+    }
+  },
+  "creendero": {
+    "definition": "Hombre recomendado o apoyado por alguien. Es una palabra antigua.",
+    "synonyms": [
+      "protegido"
+    ],
+    "example": {
+      "word": "creendero",
+      "text": "El relato menciona al creendero."
+    },
+    "exampleSynonym": {
+      "word": "protegido",
+      "text": "El relato menciona al protegido."
+    }
+  },
+  "crinado": {
+    "definition": "Que tiene el pelo largo. Se usa en literatura.",
+    "synonyms": [
+      "de pelo largo"
+    ],
+    "example": {
+      "word": "crinado",
+      "text": "El poeta describe un animal crinado."
+    },
+    "exampleSynonym": {
+      "word": "de pelo largo",
+      "text": "El poeta describe un animal de pelo largo."
+    }
+  },
+  "crinar": {
+    "definition": "Peinar. También, desenredar o limpiar el pelo o la lana de animales.",
+    "synonyms": [
+      "peinar"
+    ],
+    "example": {
+      "word": "crinar",
+      "text": "Se dedicaba a crinar la lana."
+    },
+    "exampleSynonym": {
+      "word": "peinar",
+      "text": "Se dedicaba a peinar la lana."
+    }
+  },
+  "croscitar": {
+    "definition": "Hacer el sonido propio del cuervo.",
+    "synonyms": [
+      "graznar"
+    ],
+    "example": {
+      "word": "croscitar",
+      "text": "Oímos croscitar al cuervo."
+    },
+    "exampleSynonym": {
+      "word": "graznar",
+      "text": "Oímos graznar al cuervo."
+    }
+  },
+  "crudeza": {
+    "definition": "Falta de cocción. También, dureza de una situación o sinceridad muy directa.",
+    "synonyms": [
+      "dureza"
+    ],
+    "example": {
+      "word": "crudeza",
+      "text": "Sufrieron la crudeza del invierno."
+    },
+    "exampleSynonym": {
+      "word": "dureza",
+      "text": "Sufrieron la dureza del invierno."
+    }
+  },
+  "crudillo": {
+    "definition": "Tela fuerte y áspera que se usaba para reforzar ropa.",
+    "synonyms": [
+      "tela áspera"
+    ],
+    "example": {
+      "word": "crudillo",
+      "text": "Reforzó la ropa con crudillo."
+    },
+    "exampleSynonym": {
+      "word": "tela áspera",
+      "text": "Reforzó la ropa con tela áspera."
+    }
+  },
+  "cuadranura": {
+    "definition": "Grietas que van del centro del tronco hacia fuera. Pueden hacer que el árbol se pudra.",
+    "synonyms": [
+      "grietas del tronco"
+    ],
+    "example": {
+      "word": "cuadranura",
+      "text": "El árbol tenía cuadranura."
+    },
+    "exampleSynonym": {
+      "word": "grietas del tronco",
+      "text": "El árbol tenía grietas del tronco."
+    }
+  },
+  "cuadrienio": {
+    "definition": "Periodo de cuatro años.",
+    "synonyms": [
+      "periodo de cuatro años"
+    ],
+    "example": {
+      "word": "cuadrienio",
+      "text": "Terminó el cuadrienio."
+    },
+    "exampleSynonym": {
+      "word": "periodo de cuatro años",
+      "text": "Terminó el periodo de cuatro años."
+    }
+  },
+  "cuadriga": {
+    "definition": "Carro tirado por cuatro caballos. También, los cuatro caballos que lo tiran.",
+    "synonyms": [
+      "carro de cuatro caballos"
+    ],
+    "example": {
+      "word": "cuadriga",
+      "text": "Dibujó una cuadriga."
+    },
+    "exampleSynonym": {
+      "word": "carro de cuatro caballos",
+      "text": "Dibujó un carro de cuatro caballos."
+    }
+  },
+  "cuadrimestre": {
+    "definition": "Periodo de cuatro meses. También, relativo a ese periodo.",
+    "synonyms": [
+      "cuatrimestre"
+    ],
+    "example": {
+      "word": "cuadrimestre",
+      "text": "Acabó el cuadrimestre."
+    },
+    "exampleSynonym": {
+      "word": "cuatrimestre",
+      "text": "Acabó el cuatrimestre."
+    }
+  },
+  "cuadriplicar": {
+    "definition": "Multiplicar por cuatro. También, hacerse cuatro veces mayor.",
+    "synonyms": [
+      "multiplicar por cuatro"
+    ],
+    "example": {
+      "word": "cuadriplicar",
+      "text": "Quieren cuadriplicar la producción."
+    },
+    "exampleSynonym": {
+      "word": "multiplicar por cuatro",
+      "text": "Quieren multiplicar por cuatro la producción."
+    }
+  },
+  "cuadriyugo": {
+    "definition": "Carro antiguo tirado por cuatro caballos u otros animales.",
+    "synonyms": [
+      "carro de cuatro caballos"
+    ],
+    "example": {
+      "word": "cuadriyugo",
+      "text": "La imagen muestra un cuadriyugo."
+    },
+    "exampleSynonym": {
+      "word": "carro de cuatro caballos",
+      "text": "La imagen muestra un carro de cuatro caballos."
+    }
+  },
+  "cuadruplicar": {
+    "definition": "Multiplicar por cuatro. También, hacerse cuatro veces mayor.",
+    "synonyms": [
+      "multiplicar por cuatro"
+    ],
+    "example": {
+      "word": "cuadruplicar",
+      "text": "Logró cuadruplicar la venta."
+    },
+    "exampleSynonym": {
+      "word": "multiplicar por cuatro",
+      "text": "Logró multiplicar por cuatro la venta."
+    }
+  },
+  "cualificar": {
+    "definition": "Describir las cualidades de alguien o algo. También, preparar a alguien para un trabajo.",
+    "synonyms": [
+      "capacitar"
+    ],
+    "example": {
+      "word": "cualificar",
+      "text": "El curso busca cualificar al personal."
+    },
+    "exampleSynonym": {
+      "word": "capacitar",
+      "text": "El curso busca capacitar al personal."
+    }
+  },
+  "cualitativo": {
+    "definition": "Relacionado con las características de algo y su descripción.",
+    "synonyms": [
+      "descriptivo"
+    ],
+    "example": {
+      "word": "cualitativo",
+      "text": "Hizo un estudio cualitativo."
+    },
+    "exampleSynonym": {
+      "word": "descriptivo",
+      "text": "Hizo un estudio descriptivo."
+    }
+  },
+  "cuantiar": {
+    "definition": "Calcular la cantidad, el tamaño o el número de algo.",
+    "synonyms": [
+      "calcular"
+    ],
+    "example": {
+      "word": "cuantiar",
+      "text": "Hay que cuantiar los resultados."
+    },
+    "exampleSynonym": {
+      "word": "calcular",
+      "text": "Hay que calcular los resultados."
+    }
+  },
+  "cuantidad": {
+    "definition": "Cantidad. Se usa sobre todo en matemáticas.",
+    "synonyms": [
+      "cantidad"
+    ],
+    "example": {
+      "word": "cuantidad",
+      "text": "Calculó la cuantidad de agua."
+    },
+    "exampleSynonym": {
+      "word": "cantidad",
+      "text": "Calculó la cantidad de agua."
+    }
+  },
+  "cuarcita": {
+    "definition": "Roca formada por cuarzo.",
+    "synonyms": [
+      "roca de cuarzo"
+    ],
+    "example": {
+      "word": "cuarcita",
+      "text": "Encontró cuarcita en el camino."
+    },
+    "exampleSynonym": {
+      "word": "roca de cuarzo",
+      "text": "Encontró una roca de cuarzo en el camino."
+    }
+  },
+  "cuarentavo": {
+    "definition": "Cada una de las cuarenta partes iguales de algo.",
+    "synonyms": [
+      "una de las 40 partes"
+    ],
+    "example": {
+      "word": "cuarentavo",
+      "text": "Tomó un cuarentavo del total."
+    },
+    "exampleSynonym": {
+      "word": "una de las 40 partes",
+      "text": "Tomó una de las 40 partes del total."
+    }
+  },
+  "cuarentenal": {
+    "definition": "Relacionado con el número cuarenta.",
+    "synonyms": [
+      "relacionado con el número 40"
+    ],
+    "example": {
+      "word": "cuarentenal",
+      "text": "El texto usa un término cuarentenal."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con el número 40",
+      "text": "El texto usa un término relacionado con el número 40."
+    }
+  },
+  "cuarteta": {
+    "definition": "Estrofa de cuatro versos de ocho sílabas. Suelen rimar el segundo y el cuarto.",
+    "synonyms": [
+      "estrofa de cuatro versos"
+    ],
+    "example": {
+      "word": "cuarteta",
+      "text": "Escribió una cuarteta."
+    },
+    "exampleSynonym": {
+      "word": "estrofa de cuatro versos",
+      "text": "Escribió una estrofa de cuatro versos."
+    }
+  },
+  "cuartucho": {
+    "definition": "Cuarto o vivienda pequeña y en mal estado. La palabra expresa desprecio.",
+    "synonyms": [
+      "cuarto pequeño"
+    ],
+    "example": {
+      "word": "cuartucho",
+      "text": "Se quejó del cuartucho."
+    },
+    "exampleSynonym": {
+      "word": "cuarto pequeño",
+      "text": "Se quejó del cuarto pequeño."
+    }
+  },
+  "cuatricromia": {
+    "definition": "Impresión de imágenes con cuatro colores.",
+    "synonyms": [
+      "impresión en cuatro colores"
+    ],
+    "example": {
+      "word": "cuatricromía",
+      "text": "Aprendió a usar la cuatricromía."
+    },
+    "exampleSynonym": {
+      "word": "impresión en cuatro colores",
+      "text": "Aprendió sobre la impresión en cuatro colores."
+    }
+  },
+  "cuatrienio": {
+    "definition": "Periodo de cuatro años. También, aumento de sueldo por cada cuatro años de servicio.",
+    "synonyms": [
+      "periodo de cuatro años"
+    ],
+    "example": {
+      "word": "cuatrienio",
+      "text": "Terminó el cuatrienio."
+    },
+    "exampleSynonym": {
+      "word": "periodo de cuatro años",
+      "text": "Terminó el periodo de cuatro años."
+    }
+  },
+  "cuatrillizo": {
+    "definition": "Persona o animal que nace junto con otros tres en un parto.",
+    "synonyms": [
+      "uno de cuatro hermanos"
+    ],
+    "example": {
+      "word": "cuatrillizo",
+      "text": "Es un cuatrillizo."
+    },
+    "exampleSynonym": {
+      "word": "uno de cuatro hermanos",
+      "text": "Es uno de cuatro hermanos."
+    }
+  },
+  "cuatrin": {
+    "definition": "Moneda antigua de poco valor usada en España.",
+    "synonyms": [
+      "moneda antigua"
+    ],
+    "example": {
+      "word": "cuatrín",
+      "text": "Conserva un cuatrín."
+    },
+    "exampleSynonym": {
+      "word": "moneda antigua",
+      "text": "Conserva una moneda antigua."
+    }
+  },
+  "cubalibre": {
+    "definition": "Bebida de ron con refresco de cola.",
+    "synonyms": [
+      "ron con cola"
+    ],
+    "example": {
+      "word": "cubalibre",
+      "text": "Pidió un cubalibre."
+    },
+    "exampleSynonym": {
+      "word": "ron con cola",
+      "text": "Pidió un ron con cola."
+    }
+  }
+}
