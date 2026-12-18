@@ -78941,10 +78941,7 @@
   },
   {
     "entry": "jofaina",
-    "remove": [
-      "aljebana",
-      "aljébana"
-    ],
+    "remove": [],
     "set": {
       "definition": "Vasija ancha y poco profunda para lavarse.",
       "synonyms": [

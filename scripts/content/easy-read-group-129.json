@@ -1,0 +1,1402 @@
+{
+  "ingravidez": {
+    "definition": "Estado en que un cuerpo parece no tener peso.",
+    "synonyms": [
+      "falta de peso"
+    ],
+    "example": {
+      "word": "ingravidez",
+      "text": "Los astronautas sienten ingravidez."
+    },
+    "exampleSynonym": {
+      "word": "falta de peso",
+      "text": "Los astronautas sienten falta de peso."
+    }
+  },
+  "inhibir": {
+    "definition": "Frenar o contener una reacción o actividad.",
+    "synonyms": [
+      "contener"
+    ],
+    "example": {
+      "word": "inhibir",
+      "text": "Intentó inhibir su reacción."
+    },
+    "exampleSynonym": {
+      "word": "contener",
+      "text": "Intentó contener su reacción."
+    }
+  },
+  "inhumar": {
+    "definition": "Enterrar a una persona fallecida.",
+    "synonyms": [
+      "sepultar"
+    ],
+    "example": {
+      "word": "inhumar",
+      "text": "La familia decidió inhumar los restos allí."
+    },
+    "exampleSynonym": {
+      "word": "sepultar",
+      "text": "La familia decidió sepultar los restos allí."
+    }
+  },
+  "iniciador": {
+    "definition": "Persona o cosa que da comienzo a algo.",
+    "synonyms": [
+      "promotor"
+    ],
+    "example": {
+      "word": "iniciador",
+      "text": "Fue el iniciador del proyecto."
+    },
+    "exampleSynonym": {
+      "word": "promotor",
+      "text": "Fue el promotor del proyecto."
+    }
+  },
+  "inicialar": {
+    "definition": "Firmar un documento con las iniciales del nombre y apellido.",
+    "synonyms": [
+      "poner las iniciales"
+    ],
+    "example": {
+      "word": "inicialar",
+      "text": "Hay que inicialar cada página."
+    },
+    "exampleSynonym": {
+      "word": "poner las iniciales",
+      "text": "Hay que poner las iniciales en cada página."
+    }
+  },
+  "iniciatico": {
+    "definition": "Relacionado con un rito de entrada en un grupo.",
+    "synonyms": [
+      "de iniciación"
+    ],
+    "example": {
+      "word": "iniciático",
+      "text": "El texto describe un rito iniciático."
+    },
+    "exampleSynonym": {
+      "word": "de iniciación",
+      "text": "El texto describe un rito de iniciación."
+    }
+  },
+  "inicuo": {
+    "definition": "Muy injusto o contrario a la justicia.",
+    "synonyms": [
+      "injusto"
+    ],
+    "example": {
+      "word": "inicuo",
+      "text": "Consideró inicuo aquel reparto."
+    },
+    "exampleSynonym": {
+      "word": "injusto",
+      "text": "Consideró injusto aquel reparto."
+    }
+  },
+  "inimitable": {
+    "definition": "Tan especial que nadie puede imitarlo.",
+    "synonyms": [
+      "inigualable"
+    ],
+    "example": {
+      "word": "inimitable",
+      "text": "Tiene un estilo inimitable."
+    },
+    "exampleSynonym": {
+      "word": "inigualable",
+      "text": "Tiene un estilo inigualable."
+    }
+  },
+  "iniquidad": {
+    "definition": "Maldad o injusticia grave.",
+    "synonyms": [
+      "injusticia"
+    ],
+    "example": {
+      "word": "iniquidad",
+      "text": "Denunció la iniquidad del sistema."
+    },
+    "exampleSynonym": {
+      "word": "injusticia",
+      "text": "Denunció la injusticia del sistema."
+    }
+  },
+  "injertar": {
+    "definition": "Unir una parte de una planta a otra para que crezcan juntas.",
+    "synonyms": [
+      "hacer un injerto"
+    ],
+    "example": {
+      "word": "injertar",
+      "text": "Aprendió a injertar el manzano."
+    },
+    "exampleSynonym": {
+      "word": "hacer un injerto",
+      "text": "Aprendió a hacer un injerto en el manzano."
+    }
+  },
+  "injuriar": {
+    "definition": "Ofender a alguien y dañar su reputación.",
+    "synonyms": [
+      "ofender"
+    ],
+    "example": {
+      "word": "injuriar",
+      "text": "Lo acusaron de injuriar al vecino."
+    },
+    "exampleSynonym": {
+      "word": "ofender",
+      "text": "Lo acusaron de ofender al vecino."
+    }
+  },
+  "inllevable": {
+    "definition": "Tan difícil que no se puede soportar.",
+    "synonyms": [
+      "inaguantable"
+    ],
+    "example": {
+      "word": "inllevable",
+      "text": "El calor era inllevable."
+    },
+    "exampleSynonym": {
+      "word": "inaguantable",
+      "text": "El calor era inaguantable."
+    }
+  },
+  "inmemorial": {
+    "definition": "Tan antiguo que nadie recuerda cuándo empezó.",
+    "synonyms": [
+      "ancestral"
+    ],
+    "example": {
+      "word": "inmemorial",
+      "text": "Es una costumbre inmemorial."
+    },
+    "exampleSynonym": {
+      "word": "ancestral",
+      "text": "Es una costumbre ancestral."
+    }
+  },
+  "inmigrar": {
+    "definition": "Llegar a otro país para vivir allí.",
+    "synonyms": [
+      "establecerse en otro país"
+    ],
+    "example": {
+      "word": "inmigrar",
+      "text": "Decidió inmigrar a Francia."
+    },
+    "exampleSynonym": {
+      "word": "establecerse en otro país",
+      "text": "Decidió establecerse en otro país, Francia."
+    }
+  },
+  "inmiscuir": {
+    "definition": "Mezclar una sustancia con otra.",
+    "synonyms": [
+      "mezclar"
+    ],
+    "example": {
+      "word": "inmiscuir",
+      "text": "El proceso permite inmiscuir las sustancias."
+    },
+    "exampleSynonym": {
+      "word": "mezclar",
+      "text": "El proceso permite mezclar las sustancias."
+    }
+  },
+  "inmutar": {
+    "definition": "Cambiar el estado o las características de algo.",
+    "synonyms": [
+      "alterar"
+    ],
+    "example": {
+      "word": "inmutar",
+      "text": "La noticia no logró inmutar su ánimo."
+    },
+    "exampleSynonym": {
+      "word": "alterar",
+      "text": "La noticia no logró alterar su ánimo."
+    }
+  },
+  "innovar": {
+    "definition": "Crear o aplicar ideas y métodos nuevos.",
+    "synonyms": [
+      "introducir novedades"
+    ],
+    "example": {
+      "word": "innovar",
+      "text": "La empresa quiere innovar."
+    },
+    "exampleSynonym": {
+      "word": "introducir novedades",
+      "text": "La empresa quiere introducir novedades."
+    }
+  },
+  "innumerable": {
+    "definition": "Tan numeroso que resulta difícil contarlo.",
+    "synonyms": [
+      "incontable"
+    ],
+    "example": {
+      "word": "innumerable",
+      "text": "Se veían estrellas innumerables."
+    },
+    "exampleSynonym": {
+      "word": "incontable",
+      "text": "Se veían estrellas incontables."
+    }
+  },
+  "inocenton": {
+    "definition": "Ingenuo y fácil de engañar por falta de experiencia.",
+    "synonyms": [
+      "ingenuo"
+    ],
+    "example": {
+      "word": "inocentón",
+      "text": "Parecía un hombre inocentón."
+    },
+    "exampleSynonym": {
+      "word": "ingenuo",
+      "text": "Parecía un hombre ingenuo."
+    }
+  },
+  "inocuo": {
+    "definition": "Que no causa daño.",
+    "synonyms": [
+      "inofensivo"
+    ],
+    "example": {
+      "word": "inocuo",
+      "text": "El producto es inocuo."
+    },
+    "exampleSynonym": {
+      "word": "inofensivo",
+      "text": "El producto es inofensivo."
+    }
+  },
+  "inopia": {
+    "definition": "Pobreza extrema o falta casi total de recursos.",
+    "synonyms": [
+      "indigencia"
+    ],
+    "example": {
+      "word": "inopia",
+      "text": "La familia vivía en la inopia."
+    },
+    "exampleSynonym": {
+      "word": "indigencia",
+      "text": "La familia vivía en la indigencia."
+    }
+  },
+  "inopinable": {
+    "definition": "Tan claro que no admite discusión.",
+    "synonyms": [
+      "indiscutible"
+    ],
+    "example": {
+      "word": "inopinable",
+      "text": "Es un hecho inopinable."
+    },
+    "exampleSynonym": {
+      "word": "indiscutible",
+      "text": "Es un hecho indiscutible."
+    }
+  },
+  "inquina": {
+    "definition": "Rencor persistente hacia alguien o algo.",
+    "synonyms": [
+      "rencor"
+    ],
+    "example": {
+      "word": "inquina",
+      "text": "Sentía inquina hacia su rival."
+    },
+    "exampleSynonym": {
+      "word": "rencor",
+      "text": "Sentía rencor hacia su rival."
+    }
+  },
+  "inquinar": {
+    "definition": "Ensuciar o contaminar algo.",
+    "synonyms": [
+      "contaminar"
+    ],
+    "example": {
+      "word": "inquinar",
+      "text": "El vertido puede inquinar el agua."
+    },
+    "exampleSynonym": {
+      "word": "contaminar",
+      "text": "El vertido puede contaminar el agua."
+    }
+  },
+  "inquirir": {
+    "definition": "Investigar algo haciendo preguntas.",
+    "synonyms": [
+      "averiguar"
+    ],
+    "example": {
+      "word": "inquirir",
+      "text": "Quiso inquirir la causa del cambio."
+    },
+    "exampleSynonym": {
+      "word": "averiguar",
+      "text": "Quiso averiguar la causa del cambio."
+    }
+  },
+  "insidioso": {
+    "definition": "Que causa daño de forma difícil de detectar.",
+    "synonyms": [
+      "traicionero"
+    ],
+    "example": {
+      "word": "insidioso",
+      "text": "Era un problema insidioso."
+    },
+    "exampleSynonym": {
+      "word": "traicionero",
+      "text": "Era un problema traicionero."
+    }
+  },
+  "instar": {
+    "definition": "Pedir algo con insistencia, a menudo de manera formal.",
+    "synonyms": [
+      "insistió"
+    ],
+    "example": {
+      "word": "instó",
+      "text": "El director instó a revisar el texto."
+    },
+    "exampleSynonym": {
+      "word": "insistió",
+      "text": "El director insistió en revisar el texto."
+    }
+  },
+  "instaurar": {
+    "definition": "Establecer oficialmente una norma o institución.",
+    "synonyms": [
+      "establecer"
+    ],
+    "example": {
+      "word": "instaurar",
+      "text": "Decidieron instaurar una nueva norma."
+    },
+    "exampleSynonym": {
+      "word": "establecer",
+      "text": "Decidieron establecer una nueva norma."
+    }
+  },
+  "instigar": {
+    "definition": "Animar a alguien a hacer algo, a menudo dañino.",
+    "synonyms": [
+      "incitar"
+    ],
+    "example": {
+      "word": "instigar",
+      "text": "Lo acusaron de instigar la protesta."
+    },
+    "exampleSynonym": {
+      "word": "incitar",
+      "text": "Lo acusaron de incitar a la protesta."
+    }
+  },
+  "instilar": {
+    "definition": "Echar un líquido gota a gota.",
+    "synonyms": [
+      "administrar gota a gota"
+    ],
+    "example": {
+      "word": "instilar",
+      "text": "El médico indicó instilar el líquido."
+    },
+    "exampleSynonym": {
+      "word": "administrar gota a gota",
+      "text": "El médico indicó administrar gota a gota el líquido."
+    }
+  },
+  "institucionalidad": {
+    "definition": "Solidez de las instituciones y respeto a sus normas.",
+    "synonyms": [
+      "solidez institucional"
+    ],
+    "example": {
+      "word": "institucionalidad",
+      "text": "El informe analiza la institucionalidad."
+    },
+    "exampleSynonym": {
+      "word": "solidez institucional",
+      "text": "El informe analiza la solidez institucional."
+    }
+  },
+  "instruir": {
+    "definition": "Enseñar a alguien una materia o habilidad.",
+    "synonyms": [
+      "enseñar"
+    ],
+    "example": {
+      "word": "instruir",
+      "text": "Le toca instruir al grupo."
+    },
+    "exampleSynonym": {
+      "word": "enseñar",
+      "text": "Le toca enseñar al grupo."
+    }
+  },
+  "instrumentalizar": {
+    "definition": "Usar algo como medio para conseguir un fin.",
+    "synonyms": [
+      "usar como medio"
+    ],
+    "example": {
+      "word": "instrumentalizar",
+      "text": "No quiso instrumentalizar la ayuda."
+    },
+    "exampleSynonym": {
+      "word": "usar como medio",
+      "text": "No quiso usar como medio la ayuda."
+    }
+  },
+  "insular": {
+    "definition": "De una isla o relacionado con ella.",
+    "synonyms": [
+      "isleña"
+    ],
+    "example": {
+      "word": "insular",
+      "text": "El relato describe la vida insular."
+    },
+    "exampleSynonym": {
+      "word": "isleña",
+      "text": "El relato describe la vida isleña."
+    }
+  },
+  "insurgente": {
+    "definition": "Que se rebela contra una autoridad.",
+    "synonyms": [
+      "rebelde"
+    ],
+    "example": {
+      "word": "insurgente",
+      "text": "El relato menciona al insurgente."
+    },
+    "exampleSynonym": {
+      "word": "rebelde",
+      "text": "El relato menciona al rebelde."
+    }
+  },
+  "integrismo": {
+    "definition": "Actitud que exige seguir una doctrina sin aceptar cambios.",
+    "synonyms": [
+      "dogmatismo"
+    ],
+    "example": {
+      "word": "integrismo",
+      "text": "El ensayo critica el integrismo."
+    },
+    "exampleSynonym": {
+      "word": "dogmatismo",
+      "text": "El ensayo critica el dogmatismo."
+    }
+  },
+  "intelectualidad": {
+    "definition": "Capacidad o actividad de pensar y razonar.",
+    "synonyms": [
+      "capacidad intelectual"
+    ],
+    "example": {
+      "word": "intelectualidad",
+      "text": "El autor reflexiona sobre la intelectualidad."
+    },
+    "exampleSynonym": {
+      "word": "capacidad intelectual",
+      "text": "El autor reflexiona sobre la capacidad intelectual."
+    }
+  },
+  "intencionalidad": {
+    "definition": "Intención que guía una acción.",
+    "synonyms": [
+      "propósito"
+    ],
+    "example": {
+      "word": "intencionalidad",
+      "text": "Analizaron la intencionalidad del gesto."
+    },
+    "exampleSynonym": {
+      "word": "propósito",
+      "text": "Analizaron el propósito del gesto."
+    }
+  },
+  "intentona": {
+    "definition": "Intento atrevido, a menudo de tomar el poder.",
+    "synonyms": [
+      "conato"
+    ],
+    "example": {
+      "word": "intentona",
+      "text": "La intentona fracasó."
+    },
+    "exampleSynonym": {
+      "word": "conato",
+      "text": "El conato fracasó."
+    }
+  },
+  "interaccionar": {
+    "definition": "Influirse o comunicarse mutuamente personas o elementos.",
+    "synonyms": [
+      "relacionarse"
+    ],
+    "example": {
+      "word": "interaccionar",
+      "text": "Los grupos pueden interaccionar entre sí."
+    },
+    "exampleSynonym": {
+      "word": "relacionarse",
+      "text": "Los grupos pueden relacionarse entre sí."
+    }
+  },
+  "interamericano": {
+    "definition": "Relacionado con varios países de América.",
+    "synonyms": [
+      "de las Américas"
+    ],
+    "example": {
+      "word": "interamericano",
+      "text": "Celebraron un encuentro interamericano."
+    },
+    "exampleSynonym": {
+      "word": "de las Américas",
+      "text": "Celebraron un encuentro de las Américas."
+    }
+  },
+  "interconectar": {
+    "definition": "Conectar dos o más cosas entre sí.",
+    "synonyms": [
+      "enlazar"
+    ],
+    "example": {
+      "word": "interconectar",
+      "text": "Quieren interconectar las redes."
+    },
+    "exampleSynonym": {
+      "word": "enlazar",
+      "text": "Quieren enlazar las redes."
+    }
+  },
+  "interconexion": {
+    "definition": "Conexión entre dos o más sistemas o lugares.",
+    "synonyms": [
+      "enlace"
+    ],
+    "example": {
+      "word": "interconexión",
+      "text": "Estudiaron la interconexión de las redes."
+    },
+    "exampleSynonym": {
+      "word": "enlace",
+      "text": "Estudiaron el enlace de las redes."
+    }
+  },
+  "interfono": {
+    "definition": "Aparato para hablar a distancia entre lugares cercanos.",
+    "synonyms": [
+      "intercomunicador"
+    ],
+    "example": {
+      "word": "interfono",
+      "text": "Habló por el interfono."
+    },
+    "exampleSynonym": {
+      "word": "intercomunicador",
+      "text": "Habló por el intercomunicador."
+    }
+  },
+  "interiorizar": {
+    "definition": "Hacer propia una idea o norma y actuar según ella.",
+    "synonyms": [
+      "asimilar"
+    ],
+    "example": {
+      "word": "interiorizar",
+      "text": "Cuesta interiorizar la norma."
+    },
+    "exampleSynonym": {
+      "word": "asimilar",
+      "text": "Cuesta asimilar la norma."
+    }
+  },
+  "interlocutor": {
+    "definition": "Persona que participa en una conversación.",
+    "synonyms": [
+      "conversador"
+    ],
+    "example": {
+      "word": "interlocutor",
+      "text": "Escuchó a su interlocutor."
+    },
+    "exampleSynonym": {
+      "word": "conversador",
+      "text": "Escuchó a su conversador."
+    }
+  },
+  "internacionalizacion": {
+    "definition": "Proceso por el que una actividad empieza a extenderse a otros países.",
+    "synonyms": [
+      "expansión internacional"
+    ],
+    "example": {
+      "word": "internacionalización",
+      "text": "Estudian la internacionalización de la empresa."
+    },
+    "exampleSynonym": {
+      "word": "expansión internacional",
+      "text": "Estudian la expansión internacional de la empresa."
+    }
+  },
+  "internar": {
+    "definition": "Llevar hacia el interior de un territorio.",
+    "synonyms": [
+      "adentrar"
+    ],
+    "example": {
+      "word": "internar",
+      "text": "Decidieron internar la expedición en la región."
+    },
+    "exampleSynonym": {
+      "word": "adentrar",
+      "text": "Decidieron adentrar la expedición en la región."
+    }
+  },
+  "intersexual": {
+    "definition": "Relacionado con personas que nacen con características sexuales diversas.",
+    "synonyms": [
+      "de la intersexualidad"
+    ],
+    "example": {
+      "word": "intersexual",
+      "text": "El artículo aborda la realidad intersexual."
+    },
+    "exampleSynonym": {
+      "word": "de la intersexualidad",
+      "text": "El artículo aborda la realidad de la intersexualidad."
+    }
+  },
+  "intersexualidad": {
+    "definition": "Variación natural de las características sexuales del cuerpo. Estas no encajan en las definiciones típicas de masculino o femenino.",
+    "synonyms": [
+      "variación de las características sexuales"
+    ],
+    "example": {
+      "word": "intersexualidad",
+      "text": "El texto explica la intersexualidad."
+    },
+    "exampleSynonym": {
+      "word": "variación de las características sexuales",
+      "text": "El texto explica la variación de las características sexuales."
+    }
+  },
+  "intersticial": {
+    "definition": "Situado en los pequeños espacios entre partes de un tejido u órgano.",
+    "synonyms": [
+      "entre los tejidos"
+    ],
+    "example": {
+      "word": "intersticial",
+      "text": "El informe describe el espacio intersticial."
+    },
+    "exampleSynonym": {
+      "word": "entre los tejidos",
+      "text": "El informe describe el espacio entre los tejidos."
+    }
+  },
+  "intersticio": {
+    "definition": "Espacio pequeño entre dos partes.",
+    "synonyms": [
+      "hueco"
+    ],
+    "example": {
+      "word": "intersticio",
+      "text": "Quedó un intersticio entre las piezas."
+    },
+    "exampleSynonym": {
+      "word": "hueco",
+      "text": "Quedó un hueco entre las piezas."
+    }
+  },
+  "intraducibilidad": {
+    "definition": "Dificultad de traducir algo sin perder parte de su sentido.",
+    "synonyms": [
+      "dificultad de traducción"
+    ],
+    "example": {
+      "word": "intraducibilidad",
+      "text": "Estudian la intraducibilidad del poema."
+    },
+    "exampleSynonym": {
+      "word": "dificultad de traducción",
+      "text": "Estudian la dificultad de traducción del poema."
+    }
+  },
+  "intranquilidad": {
+    "definition": "Falta de calma por preocupación.",
+    "synonyms": [
+      "inquietud"
+    ],
+    "example": {
+      "word": "intranquilidad",
+      "text": "Notó su intranquilidad."
+    },
+    "exampleSynonym": {
+      "word": "inquietud",
+      "text": "Notó su inquietud."
+    }
+  },
+  "intransitable": {
+    "definition": "Por donde no se puede pasar.",
+    "synonyms": [
+      "impracticable"
+    ],
+    "example": {
+      "word": "intransitable",
+      "text": "El camino quedó intransitable."
+    },
+    "exampleSynonym": {
+      "word": "impracticable",
+      "text": "El camino quedó impracticable."
+    }
+  },
+  "intraocular": {
+    "definition": "Situado dentro del ojo.",
+    "synonyms": [
+      "dentro del ojo"
+    ],
+    "example": {
+      "word": "intraocular",
+      "text": "La lente es intraocular."
+    },
+    "exampleSynonym": {
+      "word": "dentro del ojo",
+      "text": "La lente está dentro del ojo."
+    }
+  },
+  "intrepidez": {
+    "definition": "Valor para afrontar un peligro sin dejarse vencer por el miedo.",
+    "synonyms": [
+      "valentía"
+    ],
+    "example": {
+      "word": "intrepidez",
+      "text": "Actuó con intrepidez."
+    },
+    "exampleSynonym": {
+      "word": "valentía",
+      "text": "Actuó con valentía."
+    }
+  },
+  "intrigar": {
+    "definition": "Despertar curiosidad por saber algo.",
+    "synonyms": [
+      "interesar"
+    ],
+    "example": {
+      "word": "intrigar",
+      "text": "El misterio puede intrigar al lector."
+    },
+    "exampleSynonym": {
+      "word": "interesar",
+      "text": "El misterio puede interesar al lector."
+    }
+  },
+  "intrincado": {
+    "definition": "Tan complicado que cuesta entenderlo o resolverlo.",
+    "synonyms": [
+      "complejo"
+    ],
+    "example": {
+      "word": "intrincado",
+      "text": "Era un problema intrincado."
+    },
+    "exampleSynonym": {
+      "word": "complejo",
+      "text": "Era un problema complejo."
+    }
+  },
+  "intrincar": {
+    "definition": "Enredar o complicar algo.",
+    "synonyms": [
+      "complicar"
+    ],
+    "example": {
+      "word": "intrincar",
+      "text": "No conviene intrincar el asunto."
+    },
+    "exampleSynonym": {
+      "word": "complicar",
+      "text": "No conviene complicar el asunto."
+    }
+  },
+  "intringulis": {
+    "definition": "Razón oculta o complicada que explica algo.",
+    "synonyms": [
+      "intriga"
+    ],
+    "example": {
+      "word": "intringulis",
+      "text": "No entendía el intringulis del asunto."
+    },
+    "exampleSynonym": {
+      "word": "intriga",
+      "text": "No entendía la intriga del asunto."
+    }
+  },
+  "introito": {
+    "definition": "Comienzo de un escrito o una oración.",
+    "synonyms": [
+      "inicio"
+    ],
+    "example": {
+      "word": "introito",
+      "text": "Leyó el introito del texto."
+    },
+    "exampleSynonym": {
+      "word": "inicio",
+      "text": "Leyó el inicio del texto."
+    }
+  },
+  "introspectivo": {
+    "definition": "Relacionado con examinar los propios pensamientos y sentimientos.",
+    "synonyms": [
+      "reflexivo"
+    ],
+    "example": {
+      "word": "introspectivo",
+      "text": "Es un relato introspectivo."
+    },
+    "exampleSynonym": {
+      "word": "reflexivo",
+      "text": "Es un relato reflexivo."
+    }
+  },
+  "intuir": {
+    "definition": "Comprender algo de inmediato sin razonarlo de forma consciente.",
+    "synonyms": [
+      "presentir"
+    ],
+    "example": {
+      "word": "intuir",
+      "text": "Pudo intuir lo que pasaba."
+    },
+    "exampleSynonym": {
+      "word": "presentir",
+      "text": "Pudo presentir lo que pasaba."
+    }
+  },
+  "inusitado": {
+    "definition": "Poco habitual y sorprendente.",
+    "synonyms": [
+      "insólito"
+    ],
+    "example": {
+      "word": "inusitado",
+      "text": "Hubo un cambio inusitado."
+    },
+    "exampleSynonym": {
+      "word": "insólito",
+      "text": "Hubo un cambio insólito."
+    }
+  },
+  "invalidar": {
+    "definition": "Quitar validez o efecto a algo.",
+    "synonyms": [
+      "anular"
+    ],
+    "example": {
+      "word": "invalidar",
+      "text": "La falta puede invalidar el documento."
+    },
+    "exampleSynonym": {
+      "word": "anular",
+      "text": "La falta puede anular el documento."
+    }
+  },
+  "invalidez": {
+    "definition": "Limitación física o mental que reduce la capacidad para ciertas actividades.",
+    "synonyms": [
+      "discapacidad"
+    ],
+    "example": {
+      "word": "invalidez",
+      "text": "El informe menciona su invalidez."
+    },
+    "exampleSynonym": {
+      "word": "discapacidad",
+      "text": "El informe menciona su discapacidad."
+    }
+  },
+  "invar": {
+    "definition": "Aleación de hierro y níquel que apenas se dilata con la temperatura.",
+    "synonyms": [
+      "aleación de hierro y níquel"
+    ],
+    "example": {
+      "word": "invar",
+      "text": "La pieza contiene invar."
+    },
+    "exampleSynonym": {
+      "word": "aleación de hierro y níquel",
+      "text": "La pieza contiene una aleación de hierro y níquel."
+    }
+  },
+  "invectiva": {
+    "definition": "Insulto hablado o escrito contra alguien o algo.",
+    "synonyms": [
+      "insulto"
+    ],
+    "example": {
+      "word": "invectiva",
+      "text": "Respondió a la invectiva."
+    },
+    "exampleSynonym": {
+      "word": "insulto",
+      "text": "Respondió al insulto."
+    }
+  },
+  "inventariar": {
+    "definition": "Hacer una lista de los bienes u objetos de un lugar.",
+    "synonyms": [
+      "hacer un inventario"
+    ],
+    "example": {
+      "word": "inventariar",
+      "text": "Van a inventariar los muebles."
+    },
+    "exampleSynonym": {
+      "word": "hacer un inventario",
+      "text": "Van a hacer un inventario de los muebles."
+    }
+  },
+  "inventiva": {
+    "definition": "Capacidad para crear ideas o soluciones nuevas.",
+    "synonyms": [
+      "creatividad"
+    ],
+    "example": {
+      "word": "inventiva",
+      "text": "Mostró su inventiva en el proyecto."
+    },
+    "exampleSynonym": {
+      "word": "creatividad",
+      "text": "Mostró su creatividad en el proyecto."
+    }
+  },
+  "invernada": {
+    "definition": "Período que se pasa en un lugar durante el invierno.",
+    "synonyms": [
+      "temporada de invierno"
+    ],
+    "example": {
+      "word": "invernada",
+      "text": "Pasaron allí la invernada."
+    },
+    "exampleSynonym": {
+      "word": "temporada de invierno",
+      "text": "Pasaron allí la temporada de invierno."
+    }
+  },
+  "invernar": {
+    "definition": "Engordar el ganado durante el invierno.",
+    "synonyms": [
+      "engordar el ganado"
+    ],
+    "example": {
+      "word": "invernar",
+      "text": "La finca permite invernar."
+    },
+    "exampleSynonym": {
+      "word": "engordar el ganado",
+      "text": "La finca permite engordar el ganado."
+    }
+  },
+  "investir": {
+    "definition": "Dar a alguien un cargo o autoridad.",
+    "synonyms": [
+      "otorgar autoridad"
+    ],
+    "example": {
+      "word": "investir",
+      "text": "Decidieron investir al nuevo presidente."
+    },
+    "exampleSynonym": {
+      "word": "otorgar autoridad",
+      "text": "Decidieron otorgar autoridad al nuevo presidente."
+    }
+  },
+  "inviabilidad": {
+    "definition": "Imposibilidad de llevar a cabo o mantener algo.",
+    "synonyms": [
+      "falta de viabilidad"
+    ],
+    "example": {
+      "word": "inviabilidad",
+      "text": "Señalaron la inviabilidad del plan."
+    },
+    "exampleSynonym": {
+      "word": "falta de viabilidad",
+      "text": "Señalaron la falta de viabilidad del plan."
+    }
+  },
+  "inviolabilidad": {
+    "definition": "Protección de algo que no debe ser vulnerado.",
+    "synonyms": [
+      "condición de intocable"
+    ],
+    "example": {
+      "word": "inviolabilidad",
+      "text": "El texto explica la inviolabilidad del recinto."
+    },
+    "exampleSynonym": {
+      "word": "condición de intocable",
+      "text": "El texto explica la condición de intocable del recinto."
+    }
+  },
+  "inviolado": {
+    "definition": "Que permanece intacto y sin daño.",
+    "synonyms": [
+      "intacto"
+    ],
+    "example": {
+      "word": "inviolado",
+      "text": "El lugar quedó inviolado."
+    },
+    "exampleSynonym": {
+      "word": "intacto",
+      "text": "El lugar quedó intacto."
+    }
+  },
+  "involucionar": {
+    "definition": "Retroceder a un estado menos desarrollado.",
+    "synonyms": [
+      "retroceder"
+    ],
+    "example": {
+      "word": "involucionar",
+      "text": "El proceso puede involucionar."
+    },
+    "exampleSynonym": {
+      "word": "retroceder",
+      "text": "El proceso puede retroceder."
+    }
+  },
+  "ionico": {
+    "definition": "Relacionado con los iones o sus compuestos.",
+    "synonyms": [
+      "de naturaleza iónica"
+    ],
+    "example": {
+      "word": "iónico",
+      "text": "Estudiaron el enlace iónico."
+    },
+    "exampleSynonym": {
+      "word": "de naturaleza iónica",
+      "text": "Estudiaron el enlace de naturaleza iónica."
+    }
+  },
+  "ionosfera": {
+    "definition": "Capa alta de la atmósfera con partículas cargadas.",
+    "synonyms": [
+      "capa ionizada"
+    ],
+    "example": {
+      "word": "ionosfera",
+      "text": "La señal atraviesa la ionosfera."
+    },
+    "exampleSynonym": {
+      "word": "capa ionizada",
+      "text": "La señal atraviesa la capa ionizada."
+    }
+  },
+  "iota": {
+    "definition": "Letra del alfabeto griego.",
+    "synonyms": [
+      "letra griega"
+    ],
+    "example": {
+      "word": "iota",
+      "text": "Escribió una iota."
+    },
+    "exampleSynonym": {
+      "word": "letra griega",
+      "text": "Escribió una letra griega."
+    }
+  },
+  "irascibilidad": {
+    "definition": "Tendencia a enfadarse con facilidad.",
+    "synonyms": [
+      "irritabilidad"
+    ],
+    "example": {
+      "word": "irascibilidad",
+      "text": "Le preocupaba su irascibilidad."
+    },
+    "exampleSynonym": {
+      "word": "irritabilidad",
+      "text": "Le preocupaba su irritabilidad."
+    }
+  },
+  "irisar": {
+    "definition": "Separar la luz en los colores del arco iris.",
+    "synonyms": [
+      "formar un arco iris"
+    ],
+    "example": {
+      "word": "irisar",
+      "text": "El cristal pudo irisar la luz."
+    },
+    "exampleSynonym": {
+      "word": "formar un arco iris",
+      "text": "El cristal pudo formar un arco iris con la luz."
+    }
+  },
+  "ironizar": {
+    "definition": "Hablar con ironía para criticar o burlarse.",
+    "synonyms": [
+      "usar la ironía"
+    ],
+    "example": {
+      "word": "ironizar",
+      "text": "Prefirió ironizar sobre el asunto."
+    },
+    "exampleSynonym": {
+      "word": "usar la ironía",
+      "text": "Prefirió usar la ironía sobre el asunto."
+    }
+  },
+  "irrebatible": {
+    "definition": "Tan sólido que no se puede refutar.",
+    "synonyms": [
+      "inatacable"
+    ],
+    "example": {
+      "word": "irrebatible",
+      "text": "Presentó una prueba irrebatible."
+    },
+    "exampleSynonym": {
+      "word": "inatacable",
+      "text": "Presentó una prueba inatacable."
+    }
+  },
+  "irrepetible": {
+    "definition": "Que no puede repetirse.",
+    "synonyms": [
+      "único"
+    ],
+    "example": {
+      "word": "irrepetible",
+      "text": "Fue un momento irrepetible."
+    },
+    "exampleSynonym": {
+      "word": "único",
+      "text": "Fue un momento único."
+    }
+  },
+  "irrespetar": {
+    "definition": "Tratar a alguien sin respeto.",
+    "synonyms": [
+      "faltar al respeto"
+    ],
+    "example": {
+      "word": "irrespetar",
+      "text": "No debes irrespetar a nadie."
+    },
+    "exampleSynonym": {
+      "word": "faltar al respeto",
+      "text": "No debes faltar al respeto a nadie."
+    }
+  },
+  "islamizar": {
+    "definition": "Convertir a una persona o grupo al islam.",
+    "synonyms": [
+      "convertir al islam"
+    ],
+    "example": {
+      "word": "islamizar",
+      "text": "El texto menciona el proceso de islamizar la región."
+    },
+    "exampleSynonym": {
+      "word": "convertir al islam",
+      "text": "El texto menciona el proceso de convertir al islam la región."
+    }
+  },
+  "islote": {
+    "definition": "Isla pequeña, a veces formada por una roca.",
+    "synonyms": [
+      "isla pequeña"
+    ],
+    "example": {
+      "word": "islote",
+      "text": "Vieron un islote desde el barco."
+    },
+    "exampleSynonym": {
+      "word": "isla pequeña",
+      "text": "Vieron una isla pequeña desde el barco."
+    }
+  },
+  "isoca": {
+    "definition": "Larva de ciertas mariposas que daña los cultivos.",
+    "synonyms": [
+      "gusano de los cultivos"
+    ],
+    "example": {
+      "word": "isoca",
+      "text": "Encontraron una isoca en el campo."
+    },
+    "exampleSynonym": {
+      "word": "gusano de los cultivos",
+      "text": "Encontraron un gusano de los cultivos en el campo."
+    }
+  },
+  "isquemico": {
+    "definition": "Relacionado con la falta de sangre suficiente en un tejido.",
+    "synonyms": [
+      "relativo a la isquemia"
+    ],
+    "example": {
+      "word": "isquémico",
+      "text": "El informe describe un cambio isquémico."
+    },
+    "exampleSynonym": {
+      "word": "relativo a la isquemia",
+      "text": "El informe describe un cambio relativo a la isquemia."
+    }
+  },
+  "istmo": {
+    "definition": "Franja estrecha de tierra que une dos áreas mayores.",
+    "synonyms": [
+      "paso de tierra"
+    ],
+    "example": {
+      "word": "istmo",
+      "text": "El mapa muestra un istmo."
+    },
+    "exampleSynonym": {
+      "word": "paso de tierra",
+      "text": "El mapa muestra un paso de tierra."
+    }
+  },
+  "italica": {
+    "definition": "Letra inclinada hacia la derecha.",
+    "synonyms": [
+      "letra cursiva"
+    ],
+    "example": {
+      "word": "itálica",
+      "text": "El título está en itálica."
+    },
+    "exampleSynonym": {
+      "word": "letra cursiva",
+      "text": "El título está en letra cursiva."
+    }
+  },
+  "iterar": {
+    "definition": "Repetir un proceso o una acción.",
+    "synonyms": [
+      "repetir"
+    ],
+    "example": {
+      "word": "iterar",
+      "text": "Hay que iterar el proceso."
+    },
+    "exampleSynonym": {
+      "word": "repetir",
+      "text": "Hay que repetir el proceso."
+    }
+  },
+  "iterbio": {
+    "definition": "Metal de símbolo Yb y número atómico 70.",
+    "synonyms": [
+      "elemento químico Yb"
+    ],
+    "example": {
+      "word": "iterbio",
+      "text": "La muestra contiene iterbio."
+    },
+    "exampleSynonym": {
+      "word": "elemento químico Yb",
+      "text": "La muestra contiene el elemento químico Yb."
+    }
+  },
+  "itrio": {
+    "definition": "Metal de símbolo Y y número atómico 39.",
+    "synonyms": [
+      "elemento químico Y"
+    ],
+    "example": {
+      "word": "itrio",
+      "text": "La muestra contiene itrio."
+    },
+    "exampleSynonym": {
+      "word": "elemento químico Y",
+      "text": "La muestra contiene el elemento químico Y."
+    }
+  },
+  "jabato": {
+    "definition": "Cría del jabalí.",
+    "synonyms": [
+      "cachorro de jabalí"
+    ],
+    "example": {
+      "word": "jabato",
+      "text": "Vieron un jabato en el bosque."
+    },
+    "exampleSynonym": {
+      "word": "cachorro de jabalí",
+      "text": "Vieron un cachorro de jabalí en el bosque."
+    }
+  },
+  "jactarse": {
+    "definition": "Presumir de los propios logros o cualidades.",
+    "synonyms": [
+      "alardear"
+    ],
+    "example": {
+      "word": "jactarse",
+      "text": "No le gusta jactarse de sus logros."
+    },
+    "exampleSynonym": {
+      "word": "alardear",
+      "text": "No le gusta alardear de sus logros."
+    }
+  },
+  "jadear": {
+    "definition": "Respirar rápido y con dificultad.",
+    "synonyms": [
+      "resollar"
+    ],
+    "example": {
+      "word": "jadear",
+      "text": "Empezó a jadear tras la carrera."
+    },
+    "exampleSynonym": {
+      "word": "resollar",
+      "text": "Empezó a resollar tras la carrera."
+    }
+  },
+  "jaima": {
+    "definition": "Tienda grande de pueblos nómadas del norte de África.",
+    "synonyms": [
+      "tienda de campaña"
+    ],
+    "example": {
+      "word": "jaima",
+      "text": "Descansaron en una jaima."
+    },
+    "exampleSynonym": {
+      "word": "tienda de campaña",
+      "text": "Descansaron en una tienda de campaña."
+    }
+  }
+}

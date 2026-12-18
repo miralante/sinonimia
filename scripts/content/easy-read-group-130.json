@@ -1,0 +1,1402 @@
+{
+  "jalon": {
+    "definition": "Vara que marca un punto al medir un terreno.",
+    "synonyms": [
+      "vara de medición"
+    ],
+    "example": {
+      "word": "jalón",
+      "text": "Colocaron un jalón en el terreno."
+    },
+    "exampleSynonym": {
+      "word": "vara de medición",
+      "text": "Colocaron una vara de medición en el terreno."
+    }
+  },
+  "jarapa": {
+    "definition": "Alfombra hecha con tiras de tela usada.",
+    "synonyms": [
+      "alfombra de trapos"
+    ],
+    "example": {
+      "word": "jarapa",
+      "text": "La jarapa cubría el suelo."
+    },
+    "exampleSynonym": {
+      "word": "alfombra de trapos",
+      "text": "La alfombra de trapos cubría el suelo."
+    }
+  },
+  "jarcha": {
+    "definition": "Versos breves que cierran algunos poemas de Al-Ándalus.",
+    "synonyms": [
+      "canción breve"
+    ],
+    "example": {
+      "word": "jarcha",
+      "text": "Leyó la jarcha del poema."
+    },
+    "exampleSynonym": {
+      "word": "canción breve",
+      "text": "Leyó la canción breve del poema."
+    }
+  },
+  "jarrear": {
+    "definition": "Llover con mucha fuerza.",
+    "synonyms": [
+      "llover a cántaros"
+    ],
+    "example": {
+      "word": "jarrear",
+      "text": "Empezó a jarrear al salir."
+    },
+    "exampleSynonym": {
+      "word": "llover a cántaros",
+      "text": "Empezó a llover a cántaros al salir."
+    }
+  },
+  "jaspe": {
+    "definition": "Piedra dura y opaca con vetas de varios colores.",
+    "synonyms": [
+      "piedra veteada"
+    ],
+    "example": {
+      "word": "jaspe",
+      "text": "La caja es de jaspe."
+    },
+    "exampleSynonym": {
+      "word": "piedra veteada",
+      "text": "La caja es de piedra veteada."
+    }
+  },
+  "jata": {
+    "definition": "Cría hembra de una vaca.",
+    "synonyms": [
+      "becerra"
+    ],
+    "example": {
+      "word": "jata",
+      "text": "La jata seguía a su madre."
+    },
+    "exampleSynonym": {
+      "word": "becerra",
+      "text": "La becerra seguía a su madre."
+    }
+  },
+  "jauja": {
+    "definition": "Lugar imaginario donde todo abunda y se consigue fácilmente.",
+    "synonyms": [
+      "abundancia imaginaria"
+    ],
+    "example": {
+      "word": "jauja",
+      "text": "Creía que aquello era jauja."
+    },
+    "exampleSynonym": {
+      "word": "abundancia imaginaria",
+      "text": "Creía que aquello era una abundancia imaginaria."
+    }
+  },
+  "jeme": {
+    "definition": "Distancia entre el pulgar y el índice separados.",
+    "synonyms": [
+      "medida de la mano"
+    ],
+    "example": {
+      "word": "jeme",
+      "text": "Midió la tabla con un jeme."
+    },
+    "exampleSynonym": {
+      "word": "medida de la mano",
+      "text": "Midió la tabla con una medida de la mano."
+    }
+  },
+  "jerarquizar": {
+    "definition": "Ordenar personas o tareas según su nivel de importancia.",
+    "synonyms": [
+      "ordenar por niveles"
+    ],
+    "example": {
+      "word": "jerarquizar",
+      "text": "Hay que jerarquizar las tareas."
+    },
+    "exampleSynonym": {
+      "word": "ordenar por niveles",
+      "text": "Hay que ordenar por niveles las tareas."
+    }
+  },
+  "jerbo": {
+    "definition": "Roedor pequeño con patas traseras largas.",
+    "synonyms": [
+      "roedor saltador"
+    ],
+    "example": {
+      "word": "jerbo",
+      "text": "El jerbo saltó sobre la arena."
+    },
+    "exampleSynonym": {
+      "word": "roedor saltador",
+      "text": "El roedor saltador saltó sobre la arena."
+    }
+  },
+  "jeremiada": {
+    "definition": "Queja larga y exagerada.",
+    "synonyms": [
+      "lamentación"
+    ],
+    "example": {
+      "word": "jeremiada",
+      "text": "Escuchamos su jeremiada."
+    },
+    "exampleSynonym": {
+      "word": "lamentación",
+      "text": "Escuchamos su lamentación."
+    }
+  },
+  "jergon": {
+    "definition": "Colchón relleno de paja o hierba.",
+    "synonyms": [
+      "colchón de paja"
+    ],
+    "example": {
+      "word": "jergón",
+      "text": "Dormía sobre un jergón."
+    },
+    "exampleSynonym": {
+      "word": "colchón de paja",
+      "text": "Dormía sobre un colchón de paja."
+    }
+  },
+  "jeribeque": {
+    "definition": "Mueca exagerada hecha con la cara.",
+    "synonyms": [
+      "mueca"
+    ],
+    "example": {
+      "word": "jeribeque",
+      "text": "Hizo un jeribeque para divertirnos."
+    },
+    "exampleSynonym": {
+      "word": "mueca",
+      "text": "Hizo una mueca para divertirnos."
+    }
+  },
+  "jerife": {
+    "definition": "Título de respeto para ciertos descendientes de Mahoma y Fátima.",
+    "synonyms": [
+      "sharif"
+    ],
+    "example": {
+      "word": "jerife",
+      "text": "El texto menciona al jerife."
+    },
+    "exampleSynonym": {
+      "word": "sharif",
+      "text": "El texto menciona al sharif."
+    }
+  },
+  "jerigonza": {
+    "definition": "Lenguaje difícil de entender o propio de un grupo.",
+    "synonyms": [
+      "lenguaje difícil de entender"
+    ],
+    "example": {
+      "word": "jerigonza",
+      "text": "Su explicación parecía jerigonza."
+    },
+    "exampleSynonym": {
+      "word": "lenguaje difícil de entender",
+      "text": "Su explicación parecía un lenguaje difícil de entender."
+    }
+  },
+  "jicara": {
+    "definition": "Vasija pequeña, a menudo hecha con una calabaza seca.",
+    "synonyms": [
+      "taza pequeña"
+    ],
+    "example": {
+      "word": "jícara",
+      "text": "Bebió chocolate en una jícara."
+    },
+    "exampleSynonym": {
+      "word": "taza pequeña",
+      "text": "Bebió chocolate en una taza pequeña."
+    }
+  },
+  "jindama": {
+    "definition": "Miedo ante un posible peligro. Se usa de manera informal.",
+    "synonyms": [
+      "miedo"
+    ],
+    "example": {
+      "word": "jindama",
+      "text": "Le entró jindama al oírlo."
+    },
+    "exampleSynonym": {
+      "word": "miedo",
+      "text": "Le entró miedo al oírlo."
+    }
+  },
+  "jineta": {
+    "definition": "Mamífero de cuerpo alargado y aspecto parecido al de un gato.",
+    "synonyms": [
+      "gineta"
+    ],
+    "example": {
+      "word": "jineta",
+      "text": "Vieron una jineta de noche."
+    },
+    "exampleSynonym": {
+      "word": "gineta",
+      "text": "Vieron una gineta de noche."
+    }
+  },
+  "jiron": {
+    "definition": "Pedazo desgarrado de una tela o prenda.",
+    "synonyms": [
+      "harapo"
+    ],
+    "example": {
+      "word": "jirón",
+      "text": "La tela quedó hecha un jirón."
+    },
+    "exampleSynonym": {
+      "word": "harapo",
+      "text": "La tela quedó hecha un harapo."
+    }
+  },
+  "jochar": {
+    "definition": "Molestar o perseguir a alguien de forma insistente.",
+    "synonyms": [
+      "hostigar"
+    ],
+    "example": {
+      "word": "jochar",
+      "text": "Dejó de jochar a su vecino."
+    },
+    "exampleSynonym": {
+      "word": "hostigar",
+      "text": "Dejó de hostigar a su vecino."
+    }
+  },
+  "jofaina": {
+    "definition": "Vasija ancha y poco profunda para lavarse.",
+    "synonyms": [
+      "palangana"
+    ],
+    "example": {
+      "word": "jofaina",
+      "text": "Llenó la jofaina de agua."
+    },
+    "exampleSynonym": {
+      "word": "palangana",
+      "text": "Llenó la palangana de agua."
+    }
+  },
+  "jolines": {
+    "definition": "Se dice para expresar sorpresa o enfado de forma suave. Es informal en España.",
+    "synonyms": [
+      "Caramba"
+    ],
+    "example": {
+      "word": "Jolines",
+      "text": "¡Jolines, qué tarde es!"
+    },
+    "exampleSynonym": {
+      "word": "Caramba",
+      "text": "¡Caramba, qué tarde es!"
+    }
+  },
+  "joparse": {
+    "definition": "Irse o escapar de un lugar.",
+    "synonyms": [
+      "marcharse"
+    ],
+    "example": {
+      "word": "joparse",
+      "text": "Decidió joparse antes de la lluvia."
+    },
+    "exampleSynonym": {
+      "word": "marcharse",
+      "text": "Decidió marcharse antes de la lluvia."
+    }
+  },
+  "jornal": {
+    "definition": "Dinero que se cobra por un día de trabajo.",
+    "synonyms": [
+      "salario diario"
+    ],
+    "example": {
+      "word": "jornal",
+      "text": "Recibió su jornal al terminar."
+    },
+    "exampleSynonym": {
+      "word": "salario diario",
+      "text": "Recibió su salario diario al terminar."
+    }
+  },
+  "jorobar": {
+    "definition": "Molestar a alguien con actos o palabras.",
+    "synonyms": [
+      "fastidiar"
+    ],
+    "example": {
+      "word": "jorobar",
+      "text": "No quiero jorobar a nadie."
+    },
+    "exampleSynonym": {
+      "word": "fastidiar",
+      "text": "No quiero fastidiar a nadie."
+    }
+  },
+  "jorobeta": {
+    "definition": "Persona con la espalda curvada. Puede sonar despectivo.",
+    "synonyms": [
+      "jorobado"
+    ],
+    "example": {
+      "word": "jorobeta",
+      "text": "El cuento llama jorobeta al personaje."
+    },
+    "exampleSynonym": {
+      "word": "jorobado",
+      "text": "El cuento llama jorobado al personaje."
+    }
+  },
+  "jorrar": {
+    "definition": "Arrastrar algo pesado, sobre todo una embarcación.",
+    "synonyms": [
+      "remolcar"
+    ],
+    "example": {
+      "word": "jorrar",
+      "text": "Ayudaron a jorrar la embarcación."
+    },
+    "exampleSynonym": {
+      "word": "remolcar",
+      "text": "Ayudaron a remolcar la embarcación."
+    }
+  },
+  "jorro": {
+    "definition": "Camino usado para arrastrar madera en Andalucía.",
+    "synonyms": [
+      "arrastradero"
+    ],
+    "example": {
+      "word": "jorro",
+      "text": "La madera bajó por el jorro."
+    },
+    "exampleSynonym": {
+      "word": "arrastradero",
+      "text": "La madera bajó por el arrastradero."
+    }
+  },
+  "jovialidad": {
+    "definition": "Buen humor y alegría que muestra alguien.",
+    "synonyms": [
+      "alegría"
+    ],
+    "example": {
+      "word": "jovialidad",
+      "text": "Nos recibió con jovialidad."
+    },
+    "exampleSynonym": {
+      "word": "alegría",
+      "text": "Nos recibió con alegría."
+    }
+  },
+  "joyel": {
+    "definition": "Joya pequeña.",
+    "synonyms": [
+      "joya pequeña"
+    ],
+    "example": {
+      "word": "joyel",
+      "text": "Guardó el joyel en una caja."
+    },
+    "exampleSynonym": {
+      "word": "joya pequeña",
+      "text": "Guardó la joya pequeña en una caja."
+    }
+  },
+  "judaizar": {
+    "definition": "Practicar la religión judía, a veces en secreto.",
+    "synonyms": [
+      "seguir el judaísmo"
+    ],
+    "example": {
+      "word": "judaizar",
+      "text": "El libro habla de quienes decidieron judaizar."
+    },
+    "exampleSynonym": {
+      "word": "seguir el judaísmo",
+      "text": "El libro habla de quienes decidieron seguir el judaísmo."
+    }
+  },
+  "judeocristiano": {
+    "definition": "Relacionado con el judaísmo y el cristianismo.",
+    "synonyms": [
+      "judío y cristiano"
+    ],
+    "example": {
+      "word": "judeocristiana",
+      "text": "Estudia la tradición judeocristiana."
+    },
+    "exampleSynonym": {
+      "word": "judío y cristiano",
+      "text": "Estudia el legado judío y cristiano."
+    }
+  },
+  "judeoespanol": {
+    "definition": "Lengua de origen español conservada por comunidades judías sefardíes.",
+    "synonyms": [
+      "ladino"
+    ],
+    "example": {
+      "word": "judeoespañol",
+      "text": "Su abuela hablaba judeoespañol."
+    },
+    "exampleSynonym": {
+      "word": "ladino",
+      "text": "Su abuela hablaba ladino."
+    }
+  },
+  "juderia": {
+    "definition": "Barrio donde vivían los judíos, sobre todo en la Edad Media.",
+    "synonyms": [
+      "barrio judío"
+    ],
+    "example": {
+      "word": "judería",
+      "text": "Visitamos la antigua judería."
+    },
+    "exampleSynonym": {
+      "word": "barrio judío",
+      "text": "Visitamos el antiguo barrio judío."
+    }
+  },
+  "juglar": {
+    "definition": "Artista medieval que cantaba o recitaba ante el público.",
+    "synonyms": [
+      "artista ambulante"
+    ],
+    "example": {
+      "word": "juglar",
+      "text": "El juglar cantó en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "artista ambulante",
+      "text": "El artista ambulante cantó en la plaza."
+    }
+  },
+  "juglaresco": {
+    "definition": "Relacionado con los juglares.",
+    "synonyms": [
+      "propio de los juglares"
+    ],
+    "example": {
+      "word": "juglaresco",
+      "text": "Leyó un poema juglaresco."
+    },
+    "exampleSynonym": {
+      "word": "propio de los juglares",
+      "text": "Leyó un poema propio de los juglares."
+    }
+  },
+  "julepear": {
+    "definition": "Jugar al julepe, un juego de cartas.",
+    "synonyms": [
+      "jugar a las cartas"
+    ],
+    "example": {
+      "word": "julepear",
+      "text": "Se reunieron para julepear."
+    },
+    "exampleSynonym": {
+      "word": "jugar a las cartas",
+      "text": "Se reunieron para jugar a las cartas."
+    }
+  },
+  "jumento": {
+    "definition": "Asno o burro.",
+    "synonyms": [
+      "burro"
+    ],
+    "example": {
+      "word": "jumento",
+      "text": "El jumento llevaba la carga."
+    },
+    "exampleSynonym": {
+      "word": "burro",
+      "text": "El burro llevaba la carga."
+    }
+  },
+  "juncino": {
+    "definition": "Hecho de junco o formado por juncos.",
+    "synonyms": [
+      "de junco"
+    ],
+    "example": {
+      "word": "juncino",
+      "text": "Llevaba un cesto juncino."
+    },
+    "exampleSynonym": {
+      "word": "de junco",
+      "text": "Llevaba un cesto de junco."
+    }
+  },
+  "juntera": {
+    "definition": "Cepillo de carpintería para alisar bordes de tablas.",
+    "synonyms": [
+      "cepillo de carpintero"
+    ],
+    "example": {
+      "word": "juntera",
+      "text": "Usó la juntera en la tabla."
+    },
+    "exampleSynonym": {
+      "word": "cepillo de carpintero",
+      "text": "Usó el cepillo de carpintero en la tabla."
+    }
+  },
+  "juraduria": {
+    "definition": "Cargo u oficio de jurado.",
+    "synonyms": [
+      "juradería"
+    ],
+    "example": {
+      "word": "juraduría",
+      "text": "El texto menciona la juraduría."
+    },
+    "exampleSynonym": {
+      "word": "juradería",
+      "text": "El texto menciona la juradería."
+    }
+  },
+  "juramentar": {
+    "definition": "Hacer que alguien prometa algo bajo juramento.",
+    "synonyms": [
+      "hacer jurar"
+    ],
+    "example": {
+      "word": "juramentar",
+      "text": "Van a juramentar al cargo electo."
+    },
+    "exampleSynonym": {
+      "word": "hacer jurar",
+      "text": "Van a hacer jurar al cargo electo."
+    }
+  },
+  "justipreciar": {
+    "definition": "Calcular el valor o precio de algo.",
+    "synonyms": [
+      "tasar"
+    ],
+    "example": {
+      "word": "justipreciar",
+      "text": "Pidió justipreciar la finca."
+    },
+    "exampleSynonym": {
+      "word": "tasar",
+      "text": "Pidió tasar la finca."
+    }
+  },
+  "kafkiano": {
+    "definition": "Relacionado con Franz Kafka o su obra.",
+    "synonyms": [
+      "de Kafka"
+    ],
+    "example": {
+      "word": "kafkiano",
+      "text": "Analiza un relato kafkiano."
+    },
+    "exampleSynonym": {
+      "word": "de Kafka",
+      "text": "Analiza un relato de Kafka."
+    }
+  },
+  "kantiano": {
+    "definition": "Relacionado con Immanuel Kant o su filosofía.",
+    "synonyms": [
+      "de Kant"
+    ],
+    "example": {
+      "word": "kantiano",
+      "text": "Estudia el pensamiento kantiano."
+    },
+    "exampleSynonym": {
+      "word": "de Kant",
+      "text": "Estudia el pensamiento de Kant."
+    }
+  },
+  "kantismo": {
+    "definition": "Filosofía de Kant sobre el conocimiento y el pensamiento.",
+    "synonyms": [
+      "filosofía de Kant"
+    ],
+    "example": {
+      "word": "kantismo",
+      "text": "El curso incluye el kantismo."
+    },
+    "exampleSynonym": {
+      "word": "filosofía de Kant",
+      "text": "El curso incluye la filosofía de Kant."
+    }
+  },
+  "karst": {
+    "definition": "Paisaje de roca caliza con grietas creadas por el agua.",
+    "synonyms": [
+      "relieve calizo"
+    ],
+    "example": {
+      "word": "karst",
+      "text": "El mapa muestra un karst."
+    },
+    "exampleSynonym": {
+      "word": "relieve calizo",
+      "text": "El mapa muestra un relieve calizo."
+    }
+  },
+  "kefir": {
+    "definition": "Leche fermentada de sabor ácido.",
+    "synonyms": [
+      "bebida láctea fermentada"
+    ],
+    "example": {
+      "word": "kéfir",
+      "text": "Tomó un vaso de kéfir."
+    },
+    "exampleSynonym": {
+      "word": "bebida láctea fermentada",
+      "text": "Tomó un vaso de bebida láctea fermentada."
+    }
+  },
+  "kibutz": {
+    "definition": "Comunidad agrícola de Israel con bienes compartidos.",
+    "synonyms": [
+      "comunidad agrícola israelí"
+    ],
+    "example": {
+      "word": "kibutz",
+      "text": "Vivió en un kibutz."
+    },
+    "exampleSynonym": {
+      "word": "comunidad agrícola israelí",
+      "text": "Vivió en una comunidad agrícola israelí."
+    }
+  },
+  "kilohercio": {
+    "definition": "Unidad de frecuencia igual a mil hercios.",
+    "synonyms": [
+      "mil hercios"
+    ],
+    "example": {
+      "word": "kilohercio",
+      "text": "La señal mide un kilohercio."
+    },
+    "exampleSynonym": {
+      "word": "mil hercios",
+      "text": "La señal mide mil hercios."
+    }
+  },
+  "kilometrar": {
+    "definition": "Marcar distancias en kilómetros.",
+    "synonyms": [
+      "señalizar kilómetros"
+    ],
+    "example": {
+      "word": "kilometrar",
+      "text": "Van a kilometrar la carretera."
+    },
+    "exampleSynonym": {
+      "word": "señalizar kilómetros",
+      "text": "Van a señalizar kilómetros en la carretera."
+    }
+  },
+  "kinesiologo": {
+    "definition": "Especialista en el movimiento y la función del cuerpo.",
+    "synonyms": [
+      "experto en movimiento corporal"
+    ],
+    "example": {
+      "word": "kinesiólogo",
+      "text": "Consultó al kinesiólogo."
+    },
+    "exampleSynonym": {
+      "word": "experto en movimiento corporal",
+      "text": "Consultó al experto en movimiento corporal."
+    }
+  },
+  "kipa": {
+    "definition": "Gorro redondo que algunos judíos usan en actos religiosos.",
+    "synonyms": [
+      "casquete judío"
+    ],
+    "example": {
+      "word": "kipá",
+      "text": "Llevaba una kipá."
+    },
+    "exampleSynonym": {
+      "word": "casquete judío",
+      "text": "Llevaba un casquete judío."
+    }
+  },
+  "kirie": {
+    "definition": "Oración que pide piedad a Dios al comienzo de la misa.",
+    "synonyms": [
+      "kirieleisón"
+    ],
+    "example": {
+      "word": "kirie",
+      "text": "La misa comenzó con el kirie."
+    },
+    "exampleSynonym": {
+      "word": "kirieleisón",
+      "text": "La misa comenzó con el kirieleisón."
+    }
+  },
+  "kitsch": {
+    "definition": "Estilo muy adornado que se considera de mal gusto.",
+    "synonyms": [
+      "estética cursi"
+    ],
+    "example": {
+      "word": "kitsch",
+      "text": "El salón tiene una decoración kitsch."
+    },
+    "exampleSynonym": {
+      "word": "estética cursi",
+      "text": "El salón tiene una estética cursi."
+    }
+  },
+  "koine": {
+    "definition": "Forma común del griego usada en el mundo helenístico.",
+    "synonyms": [
+      "griego común"
+    ],
+    "example": {
+      "word": "koiné",
+      "text": "El texto está escrito en koiné."
+    },
+    "exampleSynonym": {
+      "word": "griego común",
+      "text": "El texto está escrito en griego común."
+    }
+  },
+  "krausismo": {
+    "definition": "Filosofía de Friedrich Krause, del siglo XIX.",
+    "synonyms": [
+      "filosofía de Krause"
+    ],
+    "example": {
+      "word": "krausismo",
+      "text": "Estudia el krausismo."
+    },
+    "exampleSynonym": {
+      "word": "filosofía de Krause",
+      "text": "Estudia la filosofía de Krause."
+    }
+  },
+  "kripton": {
+    "definition": "Gas noble de símbolo Kr.",
+    "synonyms": [
+      "elemento químico Kr"
+    ],
+    "example": {
+      "word": "kriptón",
+      "text": "El libro menciona el kriptón."
+    },
+    "exampleSynonym": {
+      "word": "elemento químico Kr",
+      "text": "El libro menciona el elemento químico Kr."
+    }
+  },
+  "labaro": {
+    "definition": "Estandarte usado por los romanos.",
+    "synonyms": [
+      "estandarte romano"
+    ],
+    "example": {
+      "word": "lábaro",
+      "text": "El museo muestra un lábaro."
+    },
+    "exampleSynonym": {
+      "word": "estandarte romano",
+      "text": "El museo muestra un estandarte romano."
+    }
+  },
+  "labrada": {
+    "definition": "Tierra arada y preparada para sembrar.",
+    "synonyms": [
+      "tierra arada"
+    ],
+    "example": {
+      "word": "labrada",
+      "text": "La labrada espera la siembra."
+    },
+    "exampleSynonym": {
+      "word": "tierra arada",
+      "text": "La tierra arada espera la siembra."
+    }
+  },
+  "labrar": {
+    "definition": "Trabajar un material para darle forma.",
+    "synonyms": [
+      "tallar"
+    ],
+    "example": {
+      "word": "labrar",
+      "text": "Aprendió a labrar la madera."
+    },
+    "exampleSynonym": {
+      "word": "tallar",
+      "text": "Aprendió a tallar la madera."
+    }
+  },
+  "lacerado": {
+    "definition": "Muy desdichado o infeliz.",
+    "synonyms": [
+      "desdichado"
+    ],
+    "example": {
+      "word": "lacerado",
+      "text": "El personaje se sentía lacerado."
+    },
+    "exampleSynonym": {
+      "word": "desdichado",
+      "text": "El personaje se sentía desdichado."
+    }
+  },
+  "lacerante": {
+    "definition": "Que causa un dolor físico intenso.",
+    "synonyms": [
+      "punzante"
+    ],
+    "example": {
+      "word": "lacerante",
+      "text": "Sentía un dolor lacerante."
+    },
+    "exampleSynonym": {
+      "word": "punzante",
+      "text": "Sentía un dolor punzante."
+    }
+  },
+  "lacha": {
+    "definition": "Vergüenza. Se usa de manera informal.",
+    "synonyms": [
+      "vergüenza"
+    ],
+    "example": {
+      "word": "lacha",
+      "text": "Le dio lacha preguntar."
+    },
+    "exampleSynonym": {
+      "word": "vergüenza",
+      "text": "Le dio vergüenza preguntar."
+    }
+  },
+  "laconico": {
+    "definition": "Que habla poco o usa pocas palabras.",
+    "synonyms": [
+      "conciso"
+    ],
+    "example": {
+      "word": "lacónico",
+      "text": "Respondió con un mensaje lacónico."
+    },
+    "exampleSynonym": {
+      "word": "conciso",
+      "text": "Respondió con un mensaje conciso."
+    }
+  },
+  "lacra": {
+    "definition": "Marca que queda después de una enfermedad.",
+    "synonyms": [
+      "secuela"
+    ],
+    "example": {
+      "word": "lacra",
+      "text": "La enfermedad dejó una lacra."
+    },
+    "exampleSynonym": {
+      "word": "secuela",
+      "text": "La enfermedad dejó una secuela."
+    }
+  },
+  "lacre": {
+    "definition": "Pasta que se derrite para sellar cartas o paquetes.",
+    "synonyms": [
+      "cera selladora"
+    ],
+    "example": {
+      "word": "lacre",
+      "text": "Selló la carta con lacre."
+    },
+    "exampleSynonym": {
+      "word": "cera selladora",
+      "text": "Selló la carta con cera selladora."
+    }
+  },
+  "lactar": {
+    "definition": "Dar leche del pecho a una cría.",
+    "synonyms": [
+      "amamantar"
+    ],
+    "example": {
+      "word": "lactar",
+      "text": "La madre empezó a lactar a su cría."
+    },
+    "exampleSynonym": {
+      "word": "amamantar",
+      "text": "La madre empezó a amamantar a su cría."
+    }
+  },
+  "lacteo": {
+    "definition": "Relacionado con la leche.",
+    "synonyms": [
+      "de la leche"
+    ],
+    "example": {
+      "word": "lácteo",
+      "text": "El libro explica el proceso lácteo."
+    },
+    "exampleSynonym": {
+      "word": "de la leche",
+      "text": "El libro explica el proceso de la leche."
+    }
+  },
+  "lacustre": {
+    "definition": "Relacionado con los lagos.",
+    "synonyms": [
+      "de los lagos"
+    ],
+    "example": {
+      "word": "lacustre",
+      "text": "Estudia el paisaje lacustre."
+    },
+    "exampleSynonym": {
+      "word": "de los lagos",
+      "text": "Estudia el paisaje de los lagos."
+    }
+  },
+  "ladear": {
+    "definition": "Inclinar algo hacia un lado.",
+    "synonyms": [
+      "inclinar"
+    ],
+    "example": {
+      "word": "ladear",
+      "text": "Se puso a ladear la cabeza."
+    },
+    "exampleSynonym": {
+      "word": "inclinar",
+      "text": "Se puso a inclinar la cabeza."
+    }
+  },
+  "ladino": {
+    "definition": "Astuto y hábil para conseguir lo que quiere.",
+    "synonyms": [
+      "astuto"
+    ],
+    "example": {
+      "word": "ladino",
+      "text": "Era un personaje ladino."
+    },
+    "exampleSynonym": {
+      "word": "astuto",
+      "text": "Era un personaje astuto."
+    }
+  },
+  "lagana": {
+    "definition": "Secreción seca que se acumula en los párpados.",
+    "synonyms": [
+      "legáña"
+    ],
+    "example": {
+      "word": "lagaña",
+      "text": "Se limpió una lagaña del ojo."
+    },
+    "exampleSynonym": {
+      "word": "legáña",
+      "text": "Se limpió una legáña del ojo."
+    }
+  },
+  "lagar": {
+    "definition": "Recipiente donde se pisan uvas para sacar su jugo.",
+    "synonyms": [
+      "trullo"
+    ],
+    "example": {
+      "word": "lagar",
+      "text": "Las uvas estaban en el lagar."
+    },
+    "exampleSynonym": {
+      "word": "trullo",
+      "text": "Las uvas estaban en el trullo."
+    }
+  },
+  "lagarta": {
+    "definition": "Insulto dirigido a una mujer que ofrece sexo por dinero.",
+    "synonyms": [
+      "prostituta"
+    ],
+    "example": {
+      "word": "lagarta",
+      "text": "El personaje la insultó llamándola lagarta."
+    },
+    "exampleSynonym": {
+      "word": "prostituta",
+      "text": "El personaje la insultó llamándola prostituta."
+    }
+  },
+  "lagarton": {
+    "definition": "Persona astuta que busca sacar ventaja. Es informal.",
+    "synonyms": [
+      "pícaro"
+    ],
+    "example": {
+      "word": "lagartón",
+      "text": "El relato lo llama lagartón."
+    },
+    "exampleSynonym": {
+      "word": "pícaro",
+      "text": "El relato lo llama pícaro."
+    }
+  },
+  "lagoteria": {
+    "definition": "Halagos para ganarse el favor de alguien.",
+    "synonyms": [
+      "adulación"
+    ],
+    "example": {
+      "word": "lagotería",
+      "text": "Reconoció la lagotería del vecino."
+    },
+    "exampleSynonym": {
+      "word": "adulación",
+      "text": "Reconoció la adulación del vecino."
+    }
+  },
+  "lagrimear": {
+    "definition": "Soltar lágrimas, a menudo por irritación.",
+    "synonyms": [
+      "echar lágrimas"
+    ],
+    "example": {
+      "word": "lagrimear",
+      "text": "Empezó a lagrimear por el humo."
+    },
+    "exampleSynonym": {
+      "word": "echar lágrimas",
+      "text": "Empezó a echar lágrimas por el humo."
+    }
+  },
+  "lagrimeo": {
+    "definition": "Salida de lágrimas de los ojos.",
+    "synonyms": [
+      "secreción lagrimal"
+    ],
+    "example": {
+      "word": "lagrimeo",
+      "text": "El humo causó lagrimeo."
+    },
+    "exampleSynonym": {
+      "word": "secreción lagrimal",
+      "text": "El humo causó secreción lagrimal."
+    }
+  },
+  "lagrimon": {
+    "definition": "Lágrima muy grande.",
+    "synonyms": [
+      "lágrima grande"
+    ],
+    "example": {
+      "word": "lagrimón",
+      "text": "Una lagrimón cayó al suelo."
+    },
+    "exampleSynonym": {
+      "word": "lágrima grande",
+      "text": "Una lágrima grande cayó al suelo."
+    }
+  },
+  "laicizar": {
+    "definition": "Hacer que algo deje de depender de la religión.",
+    "synonyms": [
+      "secularizar"
+    ],
+    "example": {
+      "word": "laicizar",
+      "text": "Buscan laicizar la enseñanza."
+    },
+    "exampleSynonym": {
+      "word": "secularizar",
+      "text": "Buscan secularizar la enseñanza."
+    }
+  },
+  "laja": {
+    "definition": "Piedra plana y generalmente poco gruesa.",
+    "synonyms": [
+      "piedra plana"
+    ],
+    "example": {
+      "word": "laja",
+      "text": "Puso una laja en el suelo."
+    },
+    "exampleSynonym": {
+      "word": "piedra plana",
+      "text": "Puso una piedra plana en el suelo."
+    }
+  },
+  "lametear": {
+    "definition": "Lamer algo repetidamente.",
+    "synonyms": [
+      "lamer con insistencia"
+    ],
+    "example": {
+      "word": "lametear",
+      "text": "El perro empezó a lametear el plato."
+    },
+    "exampleSynonym": {
+      "word": "lamer con insistencia",
+      "text": "El perro empezó a lamer con insistencia el plato."
+    }
+  },
+  "lamia": {
+    "definition": "Ser mitológico con rostro de mujer y cuerpo de dragón.",
+    "synonyms": [
+      "ser fabuloso"
+    ],
+    "example": {
+      "word": "lamia",
+      "text": "El cuento describe una lamia."
+    },
+    "exampleSynonym": {
+      "word": "ser fabuloso",
+      "text": "El cuento describe un ser fabuloso."
+    }
+  },
+  "laminadora": {
+    "definition": "Máquina que pone una capa protectora sobre un material.",
+    "synonyms": [
+      "máquina laminadora"
+    ],
+    "example": {
+      "word": "laminadora",
+      "text": "Usó la laminadora para el papel."
+    },
+    "exampleSynonym": {
+      "word": "máquina laminadora",
+      "text": "Usó la máquina laminadora para el papel."
+    }
+  },
+  "laminar": {
+    "definition": "Reducir un material a láminas mediante presión.",
+    "synonyms": [
+      "aplanar en láminas"
+    ],
+    "example": {
+      "word": "laminar",
+      "text": "La máquina puede laminar el metal."
+    },
+    "exampleSynonym": {
+      "word": "aplanar en láminas",
+      "text": "La máquina puede aplanar en láminas el metal."
+    }
+  },
+  "lamparilla": {
+    "definition": "Álamo cuyas hojas tiemblan con el viento.",
+    "synonyms": [
+      "álamo temblón"
+    ],
+    "example": {
+      "word": "lamparilla",
+      "text": "Vimos una lamparilla en el bosque."
+    },
+    "exampleSynonym": {
+      "word": "álamo temblón",
+      "text": "Vimos un álamo temblón en el bosque."
+    }
+  },
+  "lancinante": {
+    "definition": "Que causa un dolor intenso y punzante.",
+    "synonyms": [
+      "punzante"
+    ],
+    "example": {
+      "word": "lancinante",
+      "text": "Sintió un dolor lancinante."
+    },
+    "exampleSynonym": {
+      "word": "punzante",
+      "text": "Sintió un dolor punzante."
+    }
+  },
+  "landa": {
+    "definition": "Terreno llano y abierto con plantas silvestres.",
+    "synonyms": [
+      "terreno abierto"
+    ],
+    "example": {
+      "word": "landa",
+      "text": "Caminaron por la landa."
+    },
+    "exampleSynonym": {
+      "word": "terreno abierto",
+      "text": "Caminaron por el terreno abierto."
+    }
+  },
+  "laneria": {
+    "definition": "Tienda donde se vende lana.",
+    "synonyms": [
+      "tienda de lana"
+    ],
+    "example": {
+      "word": "lanería",
+      "text": "Compró hilo en la lanería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de lana",
+      "text": "Compró hilo en la tienda de lana."
+    }
+  },
+  "langostino": {
+    "definition": "Animal marino comestible de cuerpo alargado y caparazón duro.",
+    "synonyms": [
+      "crustáceo comestible"
+    ],
+    "example": {
+      "word": "langostino",
+      "text": "Sirvieron un langostino."
+    },
+    "exampleSynonym": {
+      "word": "crustáceo comestible",
+      "text": "Sirvieron un crustáceo comestible."
+    }
+  },
+  "languetear": {
+    "definition": "Pasar la lengua varias veces sobre algo.",
+    "synonyms": [
+      "lamer"
+    ],
+    "example": {
+      "word": "languetear",
+      "text": "El gato empezó a languetear la leche."
+    },
+    "exampleSynonym": {
+      "word": "lamer",
+      "text": "El gato empezó a lamer la leche."
+    }
+  },
+  "languidecer": {
+    "definition": "Perder fuerza o energía poco a poco.",
+    "synonyms": [
+      "debilitarse"
+    ],
+    "example": {
+      "word": "languidecer",
+      "text": "La planta empezó a languidecer."
+    },
+    "exampleSynonym": {
+      "word": "debilitarse",
+      "text": "La planta empezó a debilitarse."
+    }
+  },
+  "lapislazuli": {
+    "definition": "Piedra semipreciosa de color azul intenso.",
+    "synonyms": [
+      "gema azul"
+    ],
+    "example": {
+      "word": "lapislázuli",
+      "text": "La joya contiene lapislázuli."
+    },
+    "exampleSynonym": {
+      "word": "gema azul",
+      "text": "La joya contiene una gema azul."
+    }
+  },
+  "larguirucho": {
+    "definition": "Muy alto o largo y delgado.",
+    "synonyms": [
+      "muy alto y delgado"
+    ],
+    "example": {
+      "word": "larguirucho",
+      "text": "Era un muchacho larguirucho."
+    },
+    "exampleSynonym": {
+      "word": "muy alto y delgado",
+      "text": "Era un muchacho muy alto y delgado."
+    }
+  },
+  "lascivia": {
+    "definition": "Deseo sexual intenso que se considera indecoroso.",
+    "synonyms": [
+      "lujuria"
+    ],
+    "example": {
+      "word": "lascivia",
+      "text": "El relato habla de lascivia."
+    },
+    "exampleSynonym": {
+      "word": "lujuria",
+      "text": "El relato habla de lujuria."
+    }
+  },
+  "latear": {
+    "definition": "Aburrir o molestar con algo monótono.",
+    "synonyms": [
+      "aburrir"
+    ],
+    "example": {
+      "word": "latear",
+      "text": "No quiero latear al público."
+    },
+    "exampleSynonym": {
+      "word": "aburrir",
+      "text": "No quiero aburrir al público."
+    }
+  },
+  "latifundio": {
+    "definition": "Finca rural de gran extensión.",
+    "synonyms": [
+      "gran finca"
+    ],
+    "example": {
+      "word": "latifundio",
+      "text": "El pueblo creció junto al latifundio."
+    },
+    "exampleSynonym": {
+      "word": "gran finca",
+      "text": "El pueblo creció junto a la gran finca."
+    }
+  },
+  "latinajo": {
+    "definition": "Uso incorrecto o afectado del latín.",
+    "synonyms": [
+      "latín incorrecto"
+    ],
+    "example": {
+      "word": "latinajo",
+      "text": "Se burló del latinajo."
+    },
+    "exampleSynonym": {
+      "word": "latín incorrecto",
+      "text": "Se burló del latín incorrecto."
+    }
+  },
+  "lato": {
+    "definition": "Amplio o extenso.",
+    "synonyms": [
+      "amplio"
+    ],
+    "example": {
+      "word": "lato",
+      "text": "Usó la palabra en sentido lato."
+    },
+    "exampleSynonym": {
+      "word": "amplio",
+      "text": "Usó la palabra en sentido amplio."
+    }
+  }
+}
