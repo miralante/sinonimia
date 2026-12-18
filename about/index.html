@@ -47,6 +47,8 @@
       <a href="#tecnologia" data-lang-block="en">How it is built</a>
       <a href="#especifico" data-lang-block="es">Esta aplicación</a>
       <a href="#especifico" data-lang-block="en">This app</a>
+      <a href="#logros" data-lang-block="es">Tus logros</a>
+      <a href="#logros" data-lang-block="en">Your achievements</a>
       <a href="#colaborar" data-lang-block="es">Cómo ayudar</a>
       <a href="#colaborar" data-lang-block="en">How to help</a>
     </nav>
@@ -147,9 +149,9 @@
       <h3 data-lang-block="es">Cómo se usa</h3>
       <h3 data-lang-block="en">How to use it</h3>
       <ol data-lang-block="es">
-        <li>Escribe la palabra que no entiendes en el buscador.</li>
+        <li>Escribe la palabra que no entiendes en el search.</li>
         <li>Lee la explicación en lectura fácil y mira el pictograma.</li>
-        <li>Fíjate en el ejemplo: la palabra difícil aparece cambiada por su sinónimo.</li>
+        <li>Fíjate en el example: la palabra difícil aparece cambiada por su sinónimo.</li>
       </ol>
       <ol data-lang-block="en">
         <li>Type the word you do not understand in the search box.</li>
@@ -177,6 +179,16 @@
     </section>
 
 
+
+    <section id="logros" class="card" aria-labelledby="logros-title">
+      <h2 id="logros-title" data-lang-block="es">⭐ Logros</h2><h2 data-lang-block="en">⭐ Achievements</h2>
+      <p data-lang-block="es">Los logros llegan solos cuando usas el diccionario y los juegos.</p>
+      <p data-lang-block="en">Achievements arrive on their own when you use the dictionary and the games.</p>
+      <p class="achievements-count" id="achievements-count" aria-live="polite"></p>
+      <ul class="achievements-grid" id="achievements-grid"></ul>
+      <p class="footer-note" data-lang-block="es">Tus logros se guardan solo en este dispositivo.</p>
+      <p class="footer-note" data-lang-block="en">Your achievements are saved only on this device.</p>
+    </section>
 
     <section id="colaborar" class="card">
         <h2  data-lang-block="es">Cómo ayudar</h2><h2  data-lang-block="en">How to help</h2>
@@ -210,6 +222,12 @@
 <p class="footer-note" data-lang-block="en">Sinonimia — about the app.</p>
 
 <script src="about.js"></script>
+<script src="../js/i18n.js"></script>
+<script src="../js/strings.es.js"></script>
+<script src="../js/strings.en.js"></script>
+<script src="../js/achievements-engine.js"></script>
+<script src="../js/achievements.js"></script>
+<script src="achievements-grid.js"></script>
 
 <!-- Controles compartidos con la pantalla principal: el desplegable de idioma
      y el ⚙️ de la header, con su cajón de accesibilidad. Mismos ficheros que la

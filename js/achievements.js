@@ -10,7 +10,7 @@
  * they are drawn.
  *
  * Used by js/app.js (unlocks them at the natural progress events) and by
- * about-app/ ("About the app", which shows them).
+ * about/ ("About the app", which shows them).
  *
  * Storage: one localStorage key, `sinonimia-logros`, holding
  * { <achievement id>: <unlock timestamp in ms> }. Same key and shape as before

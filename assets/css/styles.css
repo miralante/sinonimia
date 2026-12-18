@@ -213,6 +213,10 @@ main {
   transform: translateY(1px);
   box-shadow: 0 1px 0 rgba(0,0,0,0.2);
 }
+/* The hidden attribute must win over the button's display ("Show more" is hidden on short lists). */
+.boton-cta[hidden] {
+  display: none;
+}
 
 .secondary-button {
   background: var(--color-primario);
@@ -1024,7 +1028,7 @@ body.high-contrast .game-hint-sentence .highlighted {
  *
  * All selectors are scoped to a wrapper class on <body>:
  *   .page-about       — about/index.html (project presentation)
- *   .page-legal  — legal/ (privacy policy)
+ *   .page-privacy  — legal/ (privacy policy)
  *   .page-404         — 404.html (Cloudflare Pages not-found response)
  *
  * Layout is the same on both /about/ pages (hero header with language
@@ -1035,7 +1039,7 @@ body.high-contrast .game-hint-sentence .highlighted {
  * ========================================================================== */
 
 .page-about,
-.page-legal,
+.page-privacy,
 .page-config,
 .page-404 {
   --color-fondo: #fbfaf7;
@@ -1060,15 +1064,15 @@ body.high-contrast .game-hint-sentence .highlighted {
   line-height: 1.6;
 }
 .page-about a,
-.page-legal a,
+.page-privacy a,
 .page-config a,
 .page-404 a { color: var(--color-primario-oscuro); }
 .page-about :focus-visible,
-.page-legal :focus-visible,
+.page-privacy :focus-visible,
 .page-config :focus-visible,
 .page-404 :focus-visible { outline: 3px solid var(--color-foco); outline-offset: 2px; }
 .page-about html,
-.page-legal html,
+.page-privacy html,
 .page-config html,
 .page-404 html { scroll-behavior: smooth; }
 
@@ -1137,7 +1141,7 @@ body.high-contrast .game-hint-sentence .highlighted {
 .page-config header.header .wrapper { padding: 0 1.25rem; }
 
 .page-about .idioma-selector { margin-bottom: 1.5rem; }
-.page-legal .idioma-selector { margin-bottom: 1.25rem; }
+.page-privacy .idioma-selector { margin-bottom: 1.25rem; }
 .page-config .idioma-selector { margin-bottom: 1.25rem; }
 .page-about .lang-btn,
 .page-legal .lang-btn,
@@ -1172,7 +1176,7 @@ body.high-contrast .game-hint-sentence .highlighted {
   margin: 0 auto 1.5rem;
 }
 .page-about .logo-about { font-size: 3rem; line-height: 1; margin-bottom: 0.25rem; }
-.page-legal .logo-about { font-size: 2.5rem; line-height: 1; margin-bottom: 0.25rem; }
+.page-privacy .logo-about { font-size: 2.5rem; line-height: 1; margin-bottom: 0.25rem; }
 .page-config .logo-about { font-size: 2.5rem; line-height: 1; margin-bottom: 0.25rem; }
 .page-about header.header h1 { margin: 0 0 0.25rem; font-size: 2.2rem; }
 .page-legal header.header h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
@@ -1213,7 +1217,7 @@ body.high-contrast .game-hint-sentence .highlighted {
 .page-config nav.index a:focus-visible { border-color: #ffd7a8; }
 
 .page-about main section,
-.page-legal main section,
+.page-privacy main section,
 .page-config main section {
   background: var(--color-tarjeta);
   border: 1px solid var(--color-borde);
@@ -1222,7 +1226,7 @@ body.high-contrast .game-hint-sentence .highlighted {
   margin: 2rem 0;
   scroll-margin-top: 1rem;
 }
-.page-legal main section,
+.page-privacy main section,
 .page-config main section {
   background: var(--color-tarjeta);
   border: 1px solid var(--color-borde);
@@ -1232,7 +1236,7 @@ body.high-contrast .game-hint-sentence .highlighted {
   scroll-margin-top: 1rem;
 }
 .page-about main h2,
-.page-legal main h2,
+.page-privacy main h2,
 .page-config main h2 {
   color: var(--color-primario-oscuro);
   margin-top: 0;
@@ -1240,18 +1244,18 @@ body.high-contrast .game-hint-sentence .highlighted {
   padding-bottom: 0.5rem;
 }
 .page-about main h2 { font-size: 1.4rem; }
-.page-legal main h2 { font-size: 1.25rem; }
+.page-privacy main h2 { font-size: 1.25rem; }
 .page-config main h2 { font-size: 1.25rem; }
 .page-about main h3 { margin-top: 0; }
-.page-legal main h3 { margin-top: 0; font-size: 1.05rem; }
+.page-privacy main h3 { margin-top: 0; font-size: 1.05rem; }
 .page-config main h3 { margin-top: 0; font-size: 1.05rem; }
-.page-legal main p,
-.page-legal main li { font-size: 1rem; }
+.page-privacy main p,
+.page-privacy main li { font-size: 1rem; }
 .page-config main p,
 .page-config main li { font-size: 1rem; }
-.page-legal main ul { padding-left: 1.25rem; }
+.page-privacy main ul { padding-left: 1.25rem; }
 .page-config main ul { padding-left: 1.25rem; }
-.page-legal main li { margin-bottom: 0.5rem; }
+.page-privacy main li { margin-bottom: 0.5rem; }
 .page-config main li { margin-bottom: 0.5rem; }
 
 .page-about .grid-principios,
@@ -1369,7 +1373,7 @@ body.high-contrast .game-hint-sentence .highlighted {
  * the attribute.
  */
 .page-about [data-lang-block],
-.page-legal [data-lang-block],
+.page-privacy [data-lang-block],
 .page-config [data-lang-block] { display: none; }
 /* <html> is the ancestor of <body class="page-…">, so the language comes first. */
 html[data-lang="es"] .page-about [data-lang-block="es"],
@@ -1503,7 +1507,7 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
   .page-config header.header h1 span { color: var(--color-acento); }
   .page-about .idioma-selector,
   .page-about .idioma-selector,
-  .page-legal .idioma-selector,
+  .page-privacy .idioma-selector,
   .page-config .idioma-selector,
   .page-about .route-notice,
   .page-about nav.index,
@@ -1515,7 +1519,7 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
   .page-config .footer-about { display: none; }
   .page-about main section,
   .page-about main section,
-  .page-legal main section,
+  .page-privacy main section,
   .page-config main section { break-inside: avoid; border: none; padding: 0; }
 }
 
@@ -1664,6 +1668,19 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
   display: inline-flex;
   align-items: center;
   font-size: var(--text-large, 1.5rem);
+  line-height: 1.2;
+  white-space: nowrap;
+  font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
+}
+
+.suite-chrome-title-icon > * { width: 1.4em; height: 1.4em; }
+
+/* The title's icon (data-suite-icon): one size in every app, beside the heading. */
+.suite-chrome-title-icon {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  font-size: var(--texto-grande, 1.5rem);
   line-height: 1.2;
   white-space: nowrap;
   font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
@@ -2034,33 +2051,13 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
   color: var(--color-text-soft, inherit);
 }
 
-/* about-app/index.html — the achievements of this browser. Its own wrapper, its
-   motto and the grid of badges; the rest comes from the shared header and footer. */
-.page-about-app .wrapper {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 0 1.25rem;
-}
-/* The motto of the achievements page is a whole sentence: it goes under the header's
-   row, on its own line, the way the old page had it. The app writes the words. */
-.page-about-app .motto {
-  margin: 0.25rem 0 0;
-  font-size: 1rem;
-  color: var(--color-text-soft);
-}
-.page-about-app .footer-about-app {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.75rem;
-  padding: 1rem 1.25rem 2rem;
-}
-.page-about-app .achievements-count {
+/* about/index.html — the achievements of this browser: the grid of badges. */
+.page-about .achievements-count {
   font-weight: 700;
   color: var(--color-primario-oscuro);
   margin: 0.75rem 0 0;
 }
-.page-about-app main ul.achievements-grid {
+.page-about main ul.achievements-grid {
   list-style: none;
   padding: 0;
   margin: 1rem 0 0;
@@ -2068,7 +2065,7 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr));
   gap: 0.75rem;
 }
-.page-about-app main li.achievement-badge {
+.page-about main li.achievement-badge {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -2080,16 +2077,16 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
   border: 2px solid var(--color-border);
   background: var(--color-bg);
 }
-.page-about-app .achievement-badge.unlocked {
+.page-about .achievement-badge.unlocked {
   border-color: var(--color-acento);
   background: #fff7ed;
 }
-.page-about-app .achievement-badge.locked .achievement-badge-icon { filter: grayscale(1); opacity: 0.5; }
-.page-about-app .achievement-badge-icon { font-size: 2rem; }
-.page-about-app .achievement-badge-name { font-weight: 700; color: var(--color-text); }
-.page-about-app .achievement-badge-desc { font-size: 0.95rem; color: #444; line-height: 1.35; }
-.page-about-app .achievement-badge-status { font-size: 0.9rem; font-weight: 700; color: #555; }
-.page-about-app .achievement-badge.unlocked .achievement-badge-status { color: #8a3c00; }
+.page-about .achievement-badge.locked .achievement-badge-icon { filter: grayscale(1); opacity: 0.5; }
+.page-about .achievement-badge-icon { font-size: 2rem; }
+.page-about .achievement-badge-name { font-weight: 700; color: var(--color-text); }
+.page-about .achievement-badge-desc { font-size: 0.95rem; color: #444; line-height: 1.35; }
+.page-about .achievement-badge-status { font-size: 0.9rem; font-weight: 700; color: #555; }
+.page-about .achievement-badge.unlocked .achievement-badge-status { color: #8a3c00; }
 
 /* The home has the dark teal band: its tagline and subtitle take the band's white ink.
    Scoped to the home (data-suite-kind="home"), because the inner pages have a light header. */

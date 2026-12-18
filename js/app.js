@@ -138,8 +138,7 @@
     var alphabet = "abcdefghijklmnopqrstuvwxyz".split("");
     alphabetNav.innerHTML = "";
     alphabet.forEach(function (letter) {
-      var btn = document.createElement("button");
-      btn.type = "button";
+      var btn = App.buttons.create("letter-key");
       btn.textContent = letter.toUpperCase();
       var exists = !!available[letter];
       btn.disabled = !exists;
@@ -182,7 +181,7 @@
 
   function buildCard(entry) {
     var li = document.createElement("li");
-    li.className = "card";
+    li.className = "card-item";
     var a = document.createElement("a");
     var searchAlias = searchTools.displayedSearchForm(entry, normalize(searchInput.value || ""));
     a.href = wordLink(entry.id, searchAlias);
@@ -584,9 +583,8 @@
     field.placeholder = t("sentencePlaceholder");
     field.value = mySentences()[entry.id] || "";
 
-    var saveBtn = document.createElement("button");
+    var saveBtn = App.buttons.create("cta-button secondary-button");
     saveBtn.type = "submit";
-    saveBtn.className = "cta-button secondary-button";
     saveBtn.textContent = t("saveSentence");
 
     var notice = document.createElement("p");
@@ -1179,9 +1177,7 @@
     var missedThisRound = false;
 
     optionList.forEach(function (option) {
-      var btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "game-option";
+      var btn = App.buttons.create('game-option');
       btn.textContent = option.word;
 
       btn.addEventListener("click", function () {
@@ -1199,9 +1195,7 @@
           markScoreEarned(scoreEl);
           registerGameAnswer(!missedThisRound);
 
-          var nextBtn = document.createElement("button");
-          nextBtn.type = "button";
-          nextBtn.className = "cta-button";
+          var nextBtn = App.buttons.create('cta-button');
           nextBtn.textContent = t("gameNext");
           nextBtn.addEventListener("click", renderWordGame);
           gameView.appendChild(nextBtn);
@@ -1280,9 +1274,7 @@
     meaningsBox.className = "game-options";
 
     pairs.forEach(function (pair) {
-      var btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "game-option";
+      var btn = App.buttons.create('game-option');
       btn.textContent = pair.entry.word;
       btn.addEventListener("click", function () {
         if (pair.done) return;
@@ -1297,9 +1289,7 @@
     });
 
     shuffle(pairs.slice()).forEach(function (pair) {
-      var btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "game-option";
+      var btn = App.buttons.create('game-option');
       btn.textContent = pair.entry.definition;
       btn.addEventListener("click", function () {
         if (!selected || pair.done) return;
@@ -1320,9 +1310,7 @@
             message.textContent = t("matchGameDone");
             scoreEl.textContent = t("gameScore", { n: addPoint() });
             markScoreEarned(scoreEl);
-            var nextBtn = document.createElement("button");
-            nextBtn.type = "button";
-            nextBtn.className = "cta-button";
+            var nextBtn = App.buttons.create('cta-button');
             nextBtn.textContent = t("gameNext");
             nextBtn.addEventListener("click", renderMatchGame);
             gameView.appendChild(nextBtn);
@@ -1425,9 +1413,7 @@
       var missedThisRound = false;
 
       optionList.forEach(function (optionWord) {
-        var btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "game-option";
+        var btn = App.buttons.create('game-option');
         btn.textContent = optionWord;
 
         btn.addEventListener("click", function () {
@@ -1447,9 +1433,7 @@
             markScoreEarned(scoreEl);
             registerGameAnswer(!missedThisRound);
 
-            var nextBtn = document.createElement("button");
-            nextBtn.type = "button";
-            nextBtn.className = "cta-button";
+            var nextBtn = App.buttons.create('cta-button');
             nextBtn.textContent = t("gameNext");
             nextBtn.addEventListener("click", renderSentenceGame);
             gameView.appendChild(nextBtn);

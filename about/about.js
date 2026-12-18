@@ -35,6 +35,7 @@
   /* <html data-lang> drives the [data-lang-block] rules; <html lang> is what a screen
      reader announces, so both follow the language. */
   function setLang(lang) {
+    root.setAttribute("lang", lang);
     root.setAttribute("data-lang", lang);
     root.setAttribute("lang", lang);
   }
