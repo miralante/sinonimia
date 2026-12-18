@@ -1,0 +1,1402 @@
+{
+  "temporal": {
+    "definition": "Que dura un tiempo limitado.",
+    "synonyms": [
+      "provisional"
+    ],
+    "example": {
+      "word": "temporal",
+      "text": "Ana tiene un empleo temporal."
+    },
+    "exampleSynonym": {
+      "word": "provisional",
+      "text": "Ana tiene un empleo provisional."
+    }
+  },
+  "justificativo": {
+    "definition": "Que explica la razón de una acción.",
+    "synonyms": [
+      "explicativo"
+    ],
+    "example": {
+      "word": "justificativo",
+      "text": "Adjuntó un documento justificativo."
+    },
+    "exampleSynonym": {
+      "word": "explicativo",
+      "text": "Adjuntó un documento explicativo."
+    }
+  },
+  "balbuceante": {
+    "definition": "Que habla con dificultad y repite sonidos.",
+    "synonyms": [
+      "que balbucea"
+    ],
+    "example": {
+      "word": "balbuceante",
+      "text": "Respondió con voz balbuceante."
+    },
+    "exampleSynonym": {
+      "word": "que balbucea",
+      "text": "Respondió con una voz que balbuceaba."
+    }
+  },
+  "desmontable": {
+    "definition": "Que se puede separar en varias piezas.",
+    "synonyms": [
+      "que se desmonta"
+    ],
+    "example": {
+      "word": "desmontable",
+      "text": "Compraron una mesa desmontable."
+    },
+    "exampleSynonym": {
+      "word": "que se desmonta",
+      "text": "Compraron una mesa que se desmonta."
+    }
+  },
+  "impostergable": {
+    "definition": "Que debe hacerse sin dejarlo para después.",
+    "synonyms": [
+      "urgente"
+    ],
+    "example": {
+      "word": "impostergable",
+      "text": "Tenemos una tarea impostergable."
+    },
+    "exampleSynonym": {
+      "word": "urgente",
+      "text": "Tenemos una tarea urgente."
+    }
+  },
+  "interterritorial": {
+    "definition": "Que ocurre entre varios territorios.",
+    "synonyms": [
+      "entre territorios"
+    ],
+    "example": {
+      "word": "interterritorial",
+      "text": "Firmaron un acuerdo interterritorial."
+    },
+    "exampleSynonym": {
+      "word": "entre territorios",
+      "text": "Firmaron un acuerdo entre territorios."
+    }
+  },
+  "irrenunciable": {
+    "definition": "Que no se puede o debe abandonar.",
+    "synonyms": [
+      "que no se puede abandonar"
+    ],
+    "example": {
+      "word": "irrenunciable",
+      "text": "El texto reconoce un derecho irrenunciable."
+    },
+    "exampleSynonym": {
+      "word": "que no se puede abandonar",
+      "text": "El texto reconoce un derecho que no se puede abandonar."
+    }
+  },
+  "radicular": {
+    "definition": "Relacionado con las raíces de una planta.",
+    "synonyms": [
+      "de las raíces"
+    ],
+    "example": {
+      "word": "radicular",
+      "text": "El dibujo muestra el sistema radicular."
+    },
+    "exampleSynonym": {
+      "word": "de las raíces",
+      "text": "El dibujo muestra el sistema de las raíces."
+    }
+  },
+  "anticrisis": {
+    "definition": "Que sirve para responder a una crisis.",
+    "synonyms": [
+      "contra la crisis"
+    ],
+    "example": {
+      "word": "anticrisis",
+      "text": "El gobierno anunció medidas anticrisis."
+    },
+    "exampleSynonym": {
+      "word": "contra la crisis",
+      "text": "El gobierno anunció medidas contra la crisis."
+    }
+  },
+  "intercurrente": {
+    "definition": "Que aparece durante otro proceso o enfermedad.",
+    "synonyms": [
+      "que se añade"
+    ],
+    "example": {
+      "word": "intercurrente",
+      "text": "El informe menciona una enfermedad intercurrente."
+    },
+    "exampleSynonym": {
+      "word": "que se añade",
+      "text": "El informe menciona una enfermedad que se añade."
+    }
+  },
+  "balaguero": {
+    "definition": "Que habla mucho. Es una palabra poco usada.",
+    "synonyms": [
+      "hablador"
+    ],
+    "example": {
+      "word": "balaguero",
+      "text": "El cuento presenta a un balaguero."
+    },
+    "exampleSynonym": {
+      "word": "hablador",
+      "text": "El cuento presenta a un hablador."
+    }
+  },
+  "preservador": {
+    "definition": "Que protege algo para evitar daños.",
+    "synonyms": [
+      "protector"
+    ],
+    "example": {
+      "word": "preservador",
+      "text": "El aceite actúa como preservador."
+    },
+    "exampleSynonym": {
+      "word": "protector",
+      "text": "El aceite actúa como protector."
+    }
+  },
+  "restaurador": {
+    "definition": "Que devuelve algo a su estado anterior.",
+    "synonyms": [
+      "que restaura"
+    ],
+    "example": {
+      "word": "restaurador",
+      "text": "El museo contrató a un restaurador."
+    },
+    "exampleSynonym": {
+      "word": "que restaura",
+      "text": "El museo contrató a alguien que restaura obras."
+    }
+  },
+  "sabidillo": {
+    "definition": "Que presume de saber más de lo que sabe.",
+    "synonyms": [
+      "presumido"
+    ],
+    "example": {
+      "word": "sabidillo",
+      "text": "El personaje parece un sabidillo."
+    },
+    "exampleSynonym": {
+      "word": "presumido",
+      "text": "El personaje parece un presumido."
+    }
+  },
+  "tanico": {
+    "definition": "Relacionado con el tanino o que lo contiene.",
+    "synonyms": [
+      "con tanino"
+    ],
+    "example": {
+      "word": "tánico",
+      "text": "La clase estudia el ácido tánico."
+    },
+    "exampleSynonym": {
+      "word": "con tanino",
+      "text": "La clase estudia el ácido con tanino."
+    }
+  },
+  "prematuro": {
+    "definition": "Que ocurre antes del momento esperado.",
+    "synonyms": [
+      "adelantado"
+    ],
+    "example": {
+      "word": "prematuro",
+      "text": "El nacimiento fue prematuro."
+    },
+    "exampleSynonym": {
+      "word": "adelantado",
+      "text": "El nacimiento fue adelantado."
+    }
+  },
+  "agravante-lexical1": {
+    "definition": "Que hace más grave un problema.",
+    "synonyms": [
+      "que agravó"
+    ],
+    "example": {
+      "word": "agravante",
+      "text": "El retraso fue un factor agravante."
+    },
+    "exampleSynonym": {
+      "word": "que agravó",
+      "text": "El retraso fue un factor que agravó el problema."
+    }
+  },
+  "prejudicial-lexical1": {
+    "definition": "Que debe resolverse antes del asunto principal.",
+    "synonyms": [
+      "previa"
+    ],
+    "example": {
+      "word": "prejudicial",
+      "text": "El juez examinó una cuestión prejudicial."
+    },
+    "exampleSynonym": {
+      "word": "previa",
+      "text": "El juez examinó una cuestión previa."
+    }
+  },
+  "androcentrico": {
+    "definition": "Que considera a los hombres el centro o modelo social.",
+    "synonyms": [
+      "centrado en los hombres"
+    ],
+    "example": {
+      "word": "androcéntrico",
+      "text": "El ensayo critica un enfoque androcéntrico."
+    },
+    "exampleSynonym": {
+      "word": "centrado en los hombres",
+      "text": "El ensayo critica un enfoque centrado en los hombres."
+    }
+  },
+  "autocratico": {
+    "definition": "Que concentra todo el poder en una persona.",
+    "synonyms": [
+      "autoritario"
+    ],
+    "example": {
+      "word": "autocrático",
+      "text": "El libro describe un gobierno autocrático."
+    },
+    "exampleSynonym": {
+      "word": "autoritario",
+      "text": "El libro describe un gobierno autoritario."
+    }
+  },
+  "calcico": {
+    "definition": "Que contiene calcio o se relaciona con él.",
+    "synonyms": [
+      "con calcio"
+    ],
+    "example": {
+      "word": "cálcico",
+      "text": "El análisis detectó un depósito cálcico."
+    },
+    "exampleSynonym": {
+      "word": "con calcio",
+      "text": "El análisis detectó un depósito con calcio."
+    }
+  },
+  "conexo": {
+    "definition": "Que está unido o relacionado con algo.",
+    "synonyms": [
+      "relacionado"
+    ],
+    "example": {
+      "word": "conexo",
+      "text": "Los dos asuntos son conexos."
+    },
+    "exampleSynonym": {
+      "word": "relacionado",
+      "text": "Los dos asuntos están relacionados."
+    }
+  },
+  "dicotomico": {
+    "definition": "Que divide algo en dos partes opuestas.",
+    "synonyms": [
+      "de dos partes"
+    ],
+    "example": {
+      "word": "dicotómico",
+      "text": "El autor usa un esquema dicotómico."
+    },
+    "exampleSynonym": {
+      "word": "de dos partes",
+      "text": "El autor usa un esquema de dos partes."
+    }
+  },
+  "elusivo": {
+    "definition": "Que evita responder o que resulta difícil de encontrar.",
+    "synonyms": [
+      "esquiva"
+    ],
+    "example": {
+      "word": "elusiva",
+      "text": "Su respuesta fue elusiva."
+    },
+    "exampleSynonym": {
+      "word": "esquiva",
+      "text": "Su respuesta fue esquiva."
+    }
+  },
+  "filamentoso": {
+    "definition": "Que tiene forma de hilos finos.",
+    "synonyms": [
+      "en forma de hilos"
+    ],
+    "example": {
+      "word": "filamentoso",
+      "text": "El dibujo muestra un tejido filamentoso."
+    },
+    "exampleSynonym": {
+      "word": "en forma de hilos",
+      "text": "El dibujo muestra un tejido en forma de hilos."
+    }
+  },
+  "hipoalergenico": {
+    "definition": "Que tiene menos probabilidades de causar alergia.",
+    "synonyms": [
+      "de bajo riesgo de alergia"
+    ],
+    "example": {
+      "word": "hipoalergénico",
+      "text": "Eligió un producto hipoalergénico."
+    },
+    "exampleSynonym": {
+      "word": "de bajo riesgo de alergia",
+      "text": "Eligió un producto de bajo riesgo de alergia."
+    }
+  },
+  "ilusivo": {
+    "definition": "Que parece real aunque sea engañoso.",
+    "synonyms": [
+      "engañoso"
+    ],
+    "example": {
+      "word": "ilusivo",
+      "text": "El texto describe un efecto ilusivo."
+    },
+    "exampleSynonym": {
+      "word": "engañoso",
+      "text": "El texto describe un efecto engañoso."
+    }
+  },
+  "potasico": {
+    "definition": "Que contiene potasio o se relaciona con él.",
+    "synonyms": [
+      "con potasio"
+    ],
+    "example": {
+      "word": "potásico",
+      "text": "La etiqueta indica un compuesto potásico."
+    },
+    "exampleSynonym": {
+      "word": "con potasio",
+      "text": "La etiqueta indica un compuesto con potasio."
+    }
+  },
+  "rompedor": {
+    "definition": "Que cambia mucho la forma habitual de hacer algo.",
+    "synonyms": [
+      "innovador"
+    ],
+    "example": {
+      "word": "rompedor",
+      "text": "Presentaron un diseño rompedor."
+    },
+    "exampleSynonym": {
+      "word": "innovador",
+      "text": "Presentaron un diseño innovador."
+    }
+  },
+  "seccionador": {
+    "definition": "Que divide algo en partes.",
+    "synonyms": [
+      "que divide"
+    ],
+    "example": {
+      "word": "seccionador",
+      "text": "El dibujo muestra un elemento seccionador."
+    },
+    "exampleSynonym": {
+      "word": "que divide",
+      "text": "El dibujo muestra un elemento que divide la figura."
+    }
+  },
+  "sobredicho": {
+    "definition": "Que ya se ha mencionado antes.",
+    "synonyms": [
+      "antes citado"
+    ],
+    "example": {
+      "word": "sobredicho",
+      "text": "El texto vuelve al asunto sobredicho."
+    },
+    "exampleSynonym": {
+      "word": "antes citado",
+      "text": "El texto vuelve al asunto antes citado."
+    }
+  },
+  "transiberiano": {
+    "definition": "Que cruza Siberia o se relaciona con ella.",
+    "synonyms": [
+      "de Siberia"
+    ],
+    "example": {
+      "word": "transiberiana",
+      "text": "El tren sigue la ruta transiberiana."
+    },
+    "exampleSynonym": {
+      "word": "de Siberia",
+      "text": "El tren sigue la ruta de Siberia."
+    }
+  },
+  "triston": {
+    "definition": "Que está algo triste o suele parecer triste.",
+    "synonyms": [
+      "algo triste"
+    ],
+    "example": {
+      "word": "tristón",
+      "text": "El niño parecía tristón esta mañana."
+    },
+    "exampleSynonym": {
+      "word": "algo triste",
+      "text": "El niño parecía algo triste esta mañana."
+    }
+  },
+  "localizador": {
+    "definition": "Que permite encontrar dónde está algo.",
+    "synonyms": [
+      "que permite encontrar"
+    ],
+    "example": {
+      "word": "localizador",
+      "text": "El aparato localizador funciona bien."
+    },
+    "exampleSynonym": {
+      "word": "que permite encontrar",
+      "text": "El aparato que permite encontrar objetos funciona bien."
+    }
+  },
+  "provocativo": {
+    "definition": "Que busca causar una reacción en alguien.",
+    "synonyms": [
+      "provocador"
+    ],
+    "example": {
+      "word": "provocativo",
+      "text": "El autor usó un tono provocativo."
+    },
+    "exampleSynonym": {
+      "word": "provocador",
+      "text": "El autor usó un tono provocador."
+    }
+  },
+  "bombastico": {
+    "definition": "Que usa palabras exageradas para impresionar.",
+    "synonyms": [
+      "grandilocuente"
+    ],
+    "example": {
+      "word": "bombástico",
+      "text": "El discurso resultó bombástico."
+    },
+    "exampleSynonym": {
+      "word": "grandilocuente",
+      "text": "El discurso resultó grandilocuente."
+    }
+  },
+  "bufonesco": {
+    "definition": "Que parece propio de un bufón por ser cómico.",
+    "synonyms": [
+      "cómico"
+    ],
+    "example": {
+      "word": "bufonesco",
+      "text": "El actor hizo un gesto bufonesco."
+    },
+    "exampleSynonym": {
+      "word": "cómico",
+      "text": "El actor hizo un gesto cómico."
+    }
+  },
+  "caracterizador": {
+    "definition": "Que ayuda a distinguir a alguien o algo.",
+    "synonyms": [
+      "distintivo"
+    ],
+    "example": {
+      "word": "caracterizador",
+      "text": "El texto señala un rasgo caracterizador."
+    },
+    "exampleSynonym": {
+      "word": "distintivo",
+      "text": "El texto señala un rasgo distintivo."
+    }
+  },
+  "chacotero": {
+    "definition": "Que suele hacer bromas alegres.",
+    "synonyms": [
+      "bromista"
+    ],
+    "example": {
+      "word": "chacotero",
+      "text": "El vecino es muy chacotero."
+    },
+    "exampleSynonym": {
+      "word": "bromista",
+      "text": "El vecino es muy bromista."
+    }
+  },
+  "chafardero": {
+    "definition": "Que suele contar asuntos privados de otros.",
+    "synonyms": [
+      "chismoso"
+    ],
+    "example": {
+      "word": "chafardero",
+      "text": "El personaje era un chafardero."
+    },
+    "exampleSynonym": {
+      "word": "chismoso",
+      "text": "El personaje era un chismoso."
+    }
+  },
+  "chancero": {
+    "definition": "Que suele hacer bromas.",
+    "synonyms": [
+      "bromista"
+    ],
+    "example": {
+      "word": "chancero",
+      "text": "Era un compañero chancero."
+    },
+    "exampleSynonym": {
+      "word": "bromista",
+      "text": "Era un compañero bromista."
+    }
+  },
+  "chocarrero": {
+    "definition": "Que hace bromas groseras o de mal gusto.",
+    "synonyms": [
+      "grosero"
+    ],
+    "example": {
+      "word": "chocarrero",
+      "text": "El autor evitó un tono chocarrero."
+    },
+    "exampleSynonym": {
+      "word": "grosero",
+      "text": "El autor evitó un tono grosero."
+    }
+  },
+  "contraventor": {
+    "definition": "Que incumple una norma o una ley.",
+    "synonyms": [
+      "infractor"
+    ],
+    "example": {
+      "word": "contraventor",
+      "text": "El aviso señala al contraventor."
+    },
+    "exampleSynonym": {
+      "word": "infractor",
+      "text": "El aviso señala al infractor."
+    }
+  },
+  "coqueton": {
+    "definition": "Que busca agradar o llamar la atención.",
+    "synonyms": [
+      "coqueto"
+    ],
+    "example": {
+      "word": "coquetón",
+      "text": "El personaje era muy coquetón."
+    },
+    "exampleSynonym": {
+      "word": "coqueto",
+      "text": "El personaje era muy coqueto."
+    }
+  },
+  "delimitador": {
+    "definition": "Que marca los límites de algo.",
+    "synonyms": [
+      "que fija límites"
+    ],
+    "example": {
+      "word": "delimitador",
+      "text": "El mapa muestra un elemento delimitador."
+    },
+    "exampleSynonym": {
+      "word": "que fija límites",
+      "text": "El mapa muestra un elemento que fija límites."
+    }
+  },
+  "demagogico": {
+    "definition": "Que busca apoyo con promesas engañosas.",
+    "synonyms": [
+      "manipulador"
+    ],
+    "example": {
+      "word": "demagógico",
+      "text": "El debate rechazó aquel discurso demagógico."
+    },
+    "exampleSynonym": {
+      "word": "manipulador",
+      "text": "El debate rechazó aquel discurso manipulador."
+    }
+  },
+  "democratizador": {
+    "definition": "Que facilita la participación de más personas.",
+    "synonyms": [
+      "que amplía la participación"
+    ],
+    "example": {
+      "word": "democratizador",
+      "text": "El proyecto tiene un efecto democratizador."
+    },
+    "exampleSynonym": {
+      "word": "que amplía la participación",
+      "text": "El proyecto tiene un efecto que amplía la participación."
+    }
+  },
+  "desaprensivo": {
+    "definition": "Que actúa sin pensar en el daño a otros.",
+    "synonyms": [
+      "sin escrúpulos"
+    ],
+    "example": {
+      "word": "desaprensivo",
+      "text": "El relato presenta a un hombre desaprensivo."
+    },
+    "exampleSynonym": {
+      "word": "sin escrúpulos",
+      "text": "El relato presenta a un hombre sin escrúpulos."
+    }
+  },
+  "desolador": {
+    "definition": "Que causa mucha tristeza.",
+    "synonyms": [
+      "triste"
+    ],
+    "example": {
+      "word": "desolador",
+      "text": "El paisaje resultaba desolador."
+    },
+    "exampleSynonym": {
+      "word": "triste",
+      "text": "El paisaje resultaba muy triste."
+    }
+  },
+  "despenalizador": {
+    "definition": "Que reduce o elimina una pena legal.",
+    "synonyms": [
+      "que elimina penas"
+    ],
+    "example": {
+      "word": "despenalizador",
+      "text": "El proyecto incluye un cambio despenalizador."
+    },
+    "exampleSynonym": {
+      "word": "que elimina penas",
+      "text": "El proyecto incluye un cambio que elimina penas."
+    }
+  },
+  "dinamizador": {
+    "definition": "Que da impulso a una actividad.",
+    "synonyms": [
+      "estimulante"
+    ],
+    "example": {
+      "word": "dinamizador",
+      "text": "El centro busca un efecto dinamizador."
+    },
+    "exampleSynonym": {
+      "word": "estimulante",
+      "text": "El centro busca un efecto estimulante."
+    }
+  },
+  "distorsionador": {
+    "definition": "Que cambia el sentido o la forma de algo.",
+    "synonyms": [
+      "deformante"
+    ],
+    "example": {
+      "word": "distorsionador",
+      "text": "El dibujo usa un efecto distorsionador."
+    },
+    "exampleSynonym": {
+      "word": "deformante",
+      "text": "El dibujo usa un efecto deformante."
+    }
+  },
+  "encandilador": {
+    "definition": "Que deslumbra con su luz.",
+    "synonyms": [
+      "deslumbrante"
+    ],
+    "example": {
+      "word": "encandilador",
+      "text": "El texto describe un brillo encandilador."
+    },
+    "exampleSynonym": {
+      "word": "deslumbrante",
+      "text": "El texto describe un brillo deslumbrante."
+    }
+  },
+  "erector": {
+    "definition": "Que levanta algo o lo mantiene derecho.",
+    "synonyms": [
+      "que levanta"
+    ],
+    "example": {
+      "word": "erector",
+      "text": "El esquema muestra el músculo erector."
+    },
+    "exampleSynonym": {
+      "word": "que levanta",
+      "text": "El esquema muestra el músculo que levanta."
+    }
+  },
+  "especioso": {
+    "definition": "Que parece cierto aunque puede engañar.",
+    "synonyms": [
+      "engañoso"
+    ],
+    "example": {
+      "word": "especioso",
+      "text": "Presentó un argumento especioso."
+    },
+    "exampleSynonym": {
+      "word": "engañoso",
+      "text": "Presentó un argumento engañoso."
+    }
+  },
+  "estigmatizador": {
+    "definition": "Que hace que alguien sea rechazado socialmente.",
+    "synonyms": [
+      "descalificador"
+    ],
+    "example": {
+      "word": "estigmatizador",
+      "text": "El artículo critica un lenguaje estigmatizador."
+    },
+    "exampleSynonym": {
+      "word": "descalificador",
+      "text": "El artículo critica un lenguaje descalificador."
+    }
+  },
+  "expositivo": {
+    "definition": "Que explica información sobre un tema.",
+    "synonyms": [
+      "explicativo"
+    ],
+    "example": {
+      "word": "expositivo",
+      "text": "La clase leyó un texto expositivo."
+    },
+    "exampleSynonym": {
+      "word": "explicativo",
+      "text": "La clase leyó un texto explicativo."
+    }
+  },
+  "follonero": {
+    "definition": "Que suele causar alborotos o discusiones.",
+    "synonyms": [
+      "alborotador"
+    ],
+    "example": {
+      "word": "follonero",
+      "text": "El cuento presenta a un vecino follonero."
+    },
+    "exampleSynonym": {
+      "word": "alborotador",
+      "text": "El cuento presenta a un vecino alborotador."
+    }
+  },
+  "fosforado": {
+    "definition": "Que contiene fósforo o lleva un producto con fósforo.",
+    "synonyms": [
+      "con fósforo"
+    ],
+    "example": {
+      "word": "fosforado",
+      "text": "La etiqueta indica un abono fosforado."
+    },
+    "exampleSynonym": {
+      "word": "con fósforo",
+      "text": "La etiqueta indica un abono con fósforo."
+    }
+  },
+  "girador": {
+    "definition": "Que gira o hace girar algo.",
+    "synonyms": [
+      "que gira"
+    ],
+    "example": {
+      "word": "girador",
+      "text": "El dibujo muestra el eje girador."
+    },
+    "exampleSynonym": {
+      "word": "que gira",
+      "text": "El dibujo muestra el eje que gira."
+    }
+  },
+  "hervoroso": {
+    "definition": "Que muestra mucha pasión o energía.",
+    "synonyms": [
+      "apasionado"
+    ],
+    "example": {
+      "word": "hervoroso",
+      "text": "Pronunció un discurso hervoroso."
+    },
+    "exampleSynonym": {
+      "word": "apasionado",
+      "text": "Pronunció un discurso apasionado."
+    }
+  },
+  "heteronomo": {
+    "definition": "Que depende de reglas impuestas desde fuera.",
+    "synonyms": [
+      "sin autonomía"
+    ],
+    "example": {
+      "word": "heterónoma",
+      "text": "El texto describe una decisión heterónoma."
+    },
+    "exampleSynonym": {
+      "word": "sin autonomía",
+      "text": "El texto describe una decisión sin autonomía."
+    }
+  },
+  "homeostatico": {
+    "definition": "Que ayuda al cuerpo a mantener sus condiciones estables.",
+    "synonyms": [
+      "control del equilibrio interno"
+    ],
+    "example": {
+      "word": "homeostático",
+      "text": "La clase estudia el control homeostático."
+    },
+    "exampleSynonym": {
+      "word": "control del equilibrio interno",
+      "text": "La clase estudia el control del equilibrio interno."
+    }
+  },
+  "industrioso": {
+    "definition": "Que trabaja con constancia y dedicación.",
+    "synonyms": [
+      "trabajador"
+    ],
+    "example": {
+      "word": "industrioso",
+      "text": "El vecino es muy industrioso."
+    },
+    "exampleSynonym": {
+      "word": "trabajador",
+      "text": "El vecino es muy trabajador."
+    }
+  },
+  "inexplicado": {
+    "definition": "Que todavía no tiene explicación.",
+    "synonyms": [
+      "sin explicar"
+    ],
+    "example": {
+      "word": "inexplicado",
+      "text": "El informe menciona un cambio inexplicado."
+    },
+    "exampleSynonym": {
+      "word": "sin explicar",
+      "text": "El informe menciona un cambio sin explicar."
+    }
+  },
+  "infrascrito": {
+    "definition": "Que firma al final de un escrito.",
+    "synonyms": [
+      "firmante"
+    ],
+    "example": {
+      "word": "infrascrito",
+      "text": "El infrascrito confirma los datos."
+    },
+    "exampleSynonym": {
+      "word": "firmante",
+      "text": "El firmante confirma los datos."
+    }
+  },
+  "interurbano": {
+    "definition": "Que ocurre entre dos o más ciudades.",
+    "synonyms": [
+      "entre ciudades"
+    ],
+    "example": {
+      "word": "interurbano",
+      "text": "Tomó un autobús interurbano."
+    },
+    "exampleSynonym": {
+      "word": "entre ciudades",
+      "text": "Tomó un autobús entre ciudades."
+    }
+  },
+  "languideciente": {
+    "definition": "Que pierde fuerza o energía poco a poco.",
+    "synonyms": [
+      "debilitado"
+    ],
+    "example": {
+      "word": "languideciente",
+      "text": "El texto describe un comercio languideciente."
+    },
+    "exampleSynonym": {
+      "word": "debilitado",
+      "text": "El texto describe un comercio debilitado."
+    }
+  },
+  "linajudo": {
+    "definition": "Que presume de pertenecer a una familia noble.",
+    "synonyms": [
+      "orgulloso de su linaje"
+    ],
+    "example": {
+      "word": "linajudo",
+      "text": "El cuento presenta a un hombre linajudo."
+    },
+    "exampleSynonym": {
+      "word": "orgulloso de su linaje",
+      "text": "El cuento presenta a un hombre orgulloso de su linaje."
+    }
+  },
+  "malcontento": {
+    "definition": "Que siente disgusto o descontento.",
+    "synonyms": [
+      "descontento"
+    ],
+    "example": {
+      "word": "malcontento",
+      "text": "El vecino parecía malcontento."
+    },
+    "exampleSynonym": {
+      "word": "descontento",
+      "text": "El vecino parecía descontento."
+    }
+  },
+  "medrador": {
+    "definition": "Que mejora su situación económica.",
+    "synonyms": [
+      "próspero"
+    ],
+    "example": {
+      "word": "medrador",
+      "text": "El relato presenta a un comerciante medrador."
+    },
+    "exampleSynonym": {
+      "word": "próspero",
+      "text": "El relato presenta a un comerciante próspero."
+    }
+  },
+  "neolatino": {
+    "definition": "Que procede del latín o se relaciona con él.",
+    "synonyms": [
+      "de origen latino"
+    ],
+    "example": {
+      "word": "neolatino",
+      "text": "La clase estudia un texto neolatino."
+    },
+    "exampleSynonym": {
+      "word": "de origen latino",
+      "text": "La clase estudia un texto de origen latino."
+    }
+  },
+  "nitrogenado": {
+    "definition": "Que contiene nitrógeno.",
+    "synonyms": [
+      "con nitrógeno"
+    ],
+    "example": {
+      "word": "nitrogenado",
+      "text": "La etiqueta indica un abono nitrogenado."
+    },
+    "exampleSynonym": {
+      "word": "con nitrógeno",
+      "text": "La etiqueta indica un abono con nitrógeno."
+    }
+  },
+  "oprobioso": {
+    "definition": "Que causa vergüenza o deshonra.",
+    "synonyms": [
+      "vergonzoso"
+    ],
+    "example": {
+      "word": "oprobioso",
+      "text": "El autor recuerda aquel trato oprobioso."
+    },
+    "exampleSynonym": {
+      "word": "vergonzoso",
+      "text": "El autor recuerda aquel trato vergonzoso."
+    }
+  },
+  "patitieso": {
+    "definition": "Que queda sin poder mover las piernas o los pies.",
+    "synonyms": [
+      "paralizado"
+    ],
+    "example": {
+      "word": "patitieso",
+      "text": "El relato describe al personaje patitieso."
+    },
+    "exampleSynonym": {
+      "word": "paralizado",
+      "text": "El relato describe al personaje paralizado."
+    }
+  },
+  "irrespirable": {
+    "definition": "Que resulta difícil o imposible de respirar.",
+    "synonyms": [
+      "aire de la sala no era apto para respirar"
+    ],
+    "example": {
+      "word": "irrespirable",
+      "text": "El aire de la sala era irrespirable."
+    },
+    "exampleSynonym": {
+      "word": "aire de la sala no era apto para respirar",
+      "text": "El aire de la sala no era apto para respirar."
+    }
+  },
+  "preliminar": {
+    "definition": "Que prepara o introduce un tema.",
+    "synonyms": [
+      "preparatorio"
+    ],
+    "example": {
+      "word": "preliminar",
+      "text": "Leyó el capítulo preliminar."
+    },
+    "exampleSynonym": {
+      "word": "preparatorio",
+      "text": "Leyó el capítulo preparatorio."
+    }
+  },
+  "propicio": {
+    "definition": "Que ofrece buenas condiciones para algo.",
+    "synonyms": [
+      "favorable"
+    ],
+    "example": {
+      "word": "propicio",
+      "text": "Era un momento propicio para hablar."
+    },
+    "exampleSynonym": {
+      "word": "favorable",
+      "text": "Era un momento favorable para hablar."
+    }
+  },
+  "sustancial": {
+    "definition": "Que se refiere a lo más básico o importante.",
+    "synonyms": [
+      "esencial"
+    ],
+    "example": {
+      "word": "sustancial",
+      "text": "Hubo un cambio sustancial en el plan."
+    },
+    "exampleSynonym": {
+      "word": "esencial",
+      "text": "Hubo un cambio esencial en el plan."
+    }
+  },
+  "momentaneo": {
+    "definition": "Que dura muy poco tiempo.",
+    "synonyms": [
+      "breve"
+    ],
+    "example": {
+      "word": "momentánea",
+      "text": "Sufrió una duda momentánea."
+    },
+    "exampleSynonym": {
+      "word": "breve",
+      "text": "Sufrió una duda breve."
+    }
+  },
+  "ironico": {
+    "definition": "Que usa palabras con sentido contrario para burlarse o criticar.",
+    "synonyms": [
+      "burlón"
+    ],
+    "example": {
+      "word": "irónico",
+      "text": "Respondió con un tono irónico."
+    },
+    "exampleSynonym": {
+      "word": "burlón",
+      "text": "Respondió con un tono burlón."
+    }
+  },
+  "flacido": {
+    "definition": "Que está blando y ha perdido firmeza.",
+    "synonyms": [
+      "blanda"
+    ],
+    "example": {
+      "word": "flácida",
+      "text": "La tela quedó flácida."
+    },
+    "exampleSynonym": {
+      "word": "blanda",
+      "text": "La tela quedó blanda."
+    }
+  },
+  "inaudito": {
+    "definition": "Que nunca se había oído antes.",
+    "synonyms": [
+      "insólita"
+    ],
+    "example": {
+      "word": "inaudita",
+      "text": "La noticia parecía inaudita."
+    },
+    "exampleSynonym": {
+      "word": "insólita",
+      "text": "La noticia parecía insólita."
+    }
+  },
+  "limitado": {
+    "definition": "Que tiene poca cantidad o poco alcance.",
+    "synonyms": [
+      "reducido"
+    ],
+    "example": {
+      "word": "limitado",
+      "text": "El espacio es limitado."
+    },
+    "exampleSynonym": {
+      "word": "reducido",
+      "text": "El espacio es reducido."
+    }
+  },
+  "previsor": {
+    "definition": "Que piensa en posibles problemas y se prepara.",
+    "synonyms": [
+      "preparado"
+    ],
+    "example": {
+      "word": "previsor",
+      "text": "El vecino fue previsor y llevó un paraguas."
+    },
+    "exampleSynonym": {
+      "word": "preparado",
+      "text": "El vecino estaba preparado y llevó un paraguas."
+    }
+  },
+  "prono": {
+    "definition": "Que suele inclinarse a algo.",
+    "synonyms": [
+      "inclinado"
+    ],
+    "example": {
+      "word": "prono",
+      "text": "Era prono a olvidar las citas."
+    },
+    "exampleSynonym": {
+      "word": "inclinado",
+      "text": "Era inclinado a olvidar las citas."
+    }
+  },
+  "rectilineo": {
+    "definition": "Que sigue una línea recta.",
+    "synonyms": [
+      "recto"
+    ],
+    "example": {
+      "word": "rectilíneo",
+      "text": "El dibujo muestra un camino rectilíneo."
+    },
+    "exampleSynonym": {
+      "word": "recto",
+      "text": "El dibujo muestra un camino recto."
+    }
+  },
+  "regulativo": {
+    "definition": "Que dirige o establece cómo funciona algo.",
+    "synonyms": [
+      "regulador"
+    ],
+    "example": {
+      "word": "regulativo",
+      "text": "El texto explica el papel regulativo de la norma."
+    },
+    "exampleSynonym": {
+      "word": "regulador",
+      "text": "El texto explica el papel regulador de la norma."
+    }
+  },
+  "reservon": {
+    "definition": "Que suele guardar para sí sus pensamientos.",
+    "synonyms": [
+      "reservado"
+    ],
+    "example": {
+      "word": "reservón",
+      "text": "El vecino es algo reservón."
+    },
+    "exampleSynonym": {
+      "word": "reservado",
+      "text": "El vecino es algo reservado."
+    }
+  },
+  "resoluto": {
+    "definition": "Que decide con seguridad y se mantiene firme.",
+    "synonyms": [
+      "decidido"
+    ],
+    "example": {
+      "word": "resoluto",
+      "text": "Contestó con un gesto resoluto."
+    },
+    "exampleSynonym": {
+      "word": "decidido",
+      "text": "Contestó con un gesto decidido."
+    }
+  },
+  "rutinero": {
+    "definition": "Que actúa siguiendo siempre la misma costumbre.",
+    "synonyms": [
+      "rutinario"
+    ],
+    "example": {
+      "word": "rutinero",
+      "text": "Era un trabajador rutinero."
+    },
+    "exampleSynonym": {
+      "word": "rutinario",
+      "text": "Era un trabajador rutinario."
+    }
+  },
+  "semivacio": {
+    "definition": "Que tiene poca cosa dentro.",
+    "synonyms": [
+      "casi vacío"
+    ],
+    "example": {
+      "word": "semivacío",
+      "text": "El autobús iba semivacío."
+    },
+    "exampleSynonym": {
+      "word": "casi vacío",
+      "text": "El autobús iba casi vacío."
+    }
+  },
+  "sudoriento": {
+    "definition": "Que tiene mucho sudor en la piel o ropa.",
+    "synonyms": [
+      "sudado"
+    ],
+    "example": {
+      "word": "sudoriento",
+      "text": "Llegó sudoriento del paseo."
+    },
+    "exampleSynonym": {
+      "word": "sudado",
+      "text": "Llegó sudado del paseo."
+    }
+  },
+  "teatrero": {
+    "definition": "Que exagera sus gestos para llamar la atención.",
+    "synonyms": [
+      "exagerado"
+    ],
+    "example": {
+      "word": "teatrero",
+      "text": "El personaje tiene un gesto teatrero."
+    },
+    "exampleSynonym": {
+      "word": "exagerado",
+      "text": "El personaje tiene un gesto exagerado."
+    }
+  },
+  "transandino": {
+    "definition": "Que cruza los Andes o está al otro lado.",
+    "synonyms": [
+      "de los Andes"
+    ],
+    "example": {
+      "word": "transandino",
+      "text": "El mapa muestra un paso transandino."
+    },
+    "exampleSynonym": {
+      "word": "de los Andes",
+      "text": "El mapa muestra un paso de los Andes."
+    }
+  },
+  "tronchante": {
+    "definition": "Que hace reír mucho.",
+    "synonyms": [
+      "divertido"
+    ],
+    "example": {
+      "word": "tronchante",
+      "text": "El cuento resultó tronchante."
+    },
+    "exampleSynonym": {
+      "word": "divertido",
+      "text": "El cuento resultó muy divertido."
+    }
+  },
+  "vertebrador": {
+    "definition": "Que organiza las partes de un conjunto.",
+    "synonyms": [
+      "organizador"
+    ],
+    "example": {
+      "word": "vertebrador",
+      "text": "El proyecto tiene un papel vertebrador."
+    },
+    "exampleSynonym": {
+      "word": "organizador",
+      "text": "El proyecto tiene un papel organizador."
+    }
+  },
+  "inquisitivo": {
+    "definition": "Que muestra mucho interés por conocer algo.",
+    "synonyms": [
+      "curioso"
+    ],
+    "example": {
+      "word": "inquisitivo",
+      "text": "Hizo un gesto inquisitivo."
+    },
+    "exampleSynonym": {
+      "word": "curioso",
+      "text": "Hizo un gesto curioso."
+    }
+  },
+  "obsequioso": {
+    "definition": "Que muestra mucha amabilidad y atención a otros.",
+    "synonyms": [
+      "atento"
+    ],
+    "example": {
+      "word": "obsequioso",
+      "text": "El anfitrión fue obsequioso con todos."
+    },
+    "exampleSynonym": {
+      "word": "atento",
+      "text": "El anfitrión fue atento con todos."
+    }
+  },
+  "vanaglorioso": {
+    "definition": "Que presume demasiado de sus logros.",
+    "synonyms": [
+      "presumido"
+    ],
+    "example": {
+      "word": "vanaglorioso",
+      "text": "El personaje era vanaglorioso."
+    },
+    "exampleSynonym": {
+      "word": "presumido",
+      "text": "El personaje era presumido."
+    }
+  }
+}
