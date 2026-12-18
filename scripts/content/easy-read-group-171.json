@@ -1,0 +1,1402 @@
+{
+  "pinza": {
+    "definition": "Herramienta con dos partes que se juntan para sujetar algo.",
+    "synonyms": [
+      "tenaza pequeña"
+    ],
+    "example": {
+      "word": "pinza",
+      "text": "Sujetó el papel con una pinza."
+    },
+    "exampleSynonym": {
+      "word": "tenaza pequeña",
+      "text": "Sujetó el papel con una tenaza pequeña."
+    }
+  },
+  "pio": {
+    "definition": "Que siente y muestra devoción religiosa.",
+    "synonyms": [
+      "devoto"
+    ],
+    "example": {
+      "word": "pío",
+      "text": "Era un hombre pío."
+    },
+    "exampleSynonym": {
+      "word": "devoto",
+      "text": "Era un hombre devoto."
+    }
+  },
+  "pira": {
+    "definition": "Montón de leña que se quemaba en ciertas ceremonias.",
+    "synonyms": [
+      "hoguera funeraria"
+    ],
+    "example": {
+      "word": "pira",
+      "text": "El relato describe una pira."
+    },
+    "exampleSynonym": {
+      "word": "hoguera funeraria",
+      "text": "El relato describe una hoguera funeraria."
+    }
+  },
+  "pirueta": {
+    "definition": "Giro rápido y hábil del cuerpo.",
+    "synonyms": [
+      "giro"
+    ],
+    "example": {
+      "word": "pirueta",
+      "text": "La bailarina hizo una pirueta."
+    },
+    "exampleSynonym": {
+      "word": "giro",
+      "text": "La bailarina hizo un giro."
+    }
+  },
+  "pisar": {
+    "definition": "Poner el pie sobre algo y apoyarlo.",
+    "synonyms": [
+      "poner el pie sobre"
+    ],
+    "example": {
+      "word": "pisar",
+      "text": "Vamos a pisar la hierba."
+    },
+    "exampleSynonym": {
+      "word": "poner el pie sobre",
+      "text": "Vamos a poner el pie sobre la hierba."
+    }
+  },
+  "pitillera": {
+    "definition": "Mujer que prepara cigarrillos enrollando tabaco en papel.",
+    "synonyms": [
+      "fabricante de cigarrillos"
+    ],
+    "example": {
+      "word": "pitillera",
+      "text": "La pitillera trabajaba en el taller."
+    },
+    "exampleSynonym": {
+      "word": "fabricante de cigarrillos",
+      "text": "La fabricante de cigarrillos trabajaba en el taller."
+    }
+  },
+  "placa": {
+    "definition": "Lámina plana de metal, plástico u otro material.",
+    "synonyms": [
+      "lámina"
+    ],
+    "example": {
+      "word": "placa",
+      "text": "Colocaron una placa de metal."
+    },
+    "exampleSynonym": {
+      "word": "lámina",
+      "text": "Colocaron una lámina de metal."
+    }
+  },
+  "planeador": {
+    "definition": "Aeronave sin motor que aprovecha las corrientes de aire.",
+    "synonyms": [
+      "aeronave sin motor"
+    ],
+    "example": {
+      "word": "planeador",
+      "text": "El planeador cruzó el valle."
+    },
+    "exampleSynonym": {
+      "word": "aeronave sin motor",
+      "text": "La aeronave sin motor cruzó el valle."
+    }
+  },
+  "planear": {
+    "definition": "Preparar con tiempo lo que se quiere hacer.",
+    "synonyms": [
+      "planificar"
+    ],
+    "example": {
+      "word": "planear",
+      "text": "Vamos a planear el viaje."
+    },
+    "exampleSynonym": {
+      "word": "planificar",
+      "text": "Vamos a planificar el viaje."
+    }
+  },
+  "planicie": {
+    "definition": "Terreno amplio y llano.",
+    "synonyms": [
+      "llanura"
+    ],
+    "example": {
+      "word": "planicie",
+      "text": "Cruzaron una planicie."
+    },
+    "exampleSynonym": {
+      "word": "llanura",
+      "text": "Cruzaron una llanura."
+    }
+  },
+  "planilla": {
+    "definition": "Formulario con espacios para escribir datos.",
+    "synonyms": [
+      "formulario"
+    ],
+    "example": {
+      "word": "planilla",
+      "text": "Rellenó la planilla."
+    },
+    "exampleSynonym": {
+      "word": "formulario",
+      "text": "Rellenó el formulario."
+    }
+  },
+  "plantear": {
+    "definition": "Presentar un tema, problema o pregunta para tratarlo.",
+    "synonyms": [
+      "formular"
+    ],
+    "example": {
+      "word": "plantear",
+      "text": "Quiso plantear una pregunta."
+    },
+    "exampleSynonym": {
+      "word": "formular",
+      "text": "Quiso formular una pregunta."
+    }
+  },
+  "plasta": {
+    "definition": "Masa blanda y pegajosa.",
+    "synonyms": [
+      "masa pegajosa"
+    ],
+    "example": {
+      "word": "plasta",
+      "text": "Quedó una plasta en el fondo."
+    },
+    "exampleSynonym": {
+      "word": "masa pegajosa",
+      "text": "Quedó una masa pegajosa en el fondo."
+    }
+  },
+  "plastica": {
+    "definition": "Arte de crear formas con barro, yeso u otros materiales.",
+    "synonyms": [
+      "arte de modelar"
+    ],
+    "example": {
+      "word": "plástica",
+      "text": "Estudia plástica."
+    },
+    "exampleSynonym": {
+      "word": "arte de modelar",
+      "text": "Estudia el arte de modelar."
+    }
+  },
+  "plastico": {
+    "definition": "Material que se puede moldear para fabricar objetos.",
+    "synonyms": [
+      "material sintético"
+    ],
+    "example": {
+      "word": "plástico",
+      "text": "La caja es de plástico."
+    },
+    "exampleSynonym": {
+      "word": "material sintético",
+      "text": "La caja es de material sintético."
+    }
+  },
+  "plataforma": {
+    "definition": "Superficie plana y elevada para colocar algo o a alguien.",
+    "synonyms": [
+      "tarima"
+    ],
+    "example": {
+      "word": "plataforma",
+      "text": "Subió a la plataforma."
+    },
+    "exampleSynonym": {
+      "word": "tarima",
+      "text": "Subió a la tarima."
+    }
+  },
+  "plateria": {
+    "definition": "Oficio de hacer objetos de plata.",
+    "synonyms": [
+      "orfebrería de plata"
+    ],
+    "example": {
+      "word": "platería",
+      "text": "Aprendió platería."
+    },
+    "exampleSynonym": {
+      "word": "orfebrería de plata",
+      "text": "Aprendió orfebrería de plata."
+    }
+  },
+  "platica": {
+    "definition": "Conversación entre dos o más personas.",
+    "synonyms": [
+      "charla"
+    ],
+    "example": {
+      "word": "plática",
+      "text": "Tuvieron una plática larga."
+    },
+    "exampleSynonym": {
+      "word": "charla",
+      "text": "Tuvieron una charla larga."
+    }
+  },
+  "platino": {
+    "definition": "Metal gris y brillante usado en joyas y otros objetos.",
+    "synonyms": [
+      "metal precioso"
+    ],
+    "example": {
+      "word": "platino",
+      "text": "La joya es de platino."
+    },
+    "exampleSynonym": {
+      "word": "metal precioso",
+      "text": "La joya es de metal precioso."
+    }
+  },
+  "platonico": {
+    "definition": "Relacionado con Platón o su filosofía.",
+    "synonyms": [
+      "de Platón"
+    ],
+    "example": {
+      "word": "platónico",
+      "text": "Estudió el pensamiento platónico."
+    },
+    "exampleSynonym": {
+      "word": "de Platón",
+      "text": "Estudió el pensamiento de Platón."
+    }
+  },
+  "plausible": {
+    "definition": "Que parece verdadero o razonable.",
+    "synonyms": [
+      "creíble"
+    ],
+    "example": {
+      "word": "plausible",
+      "text": "Dio una explicación plausible."
+    },
+    "exampleSynonym": {
+      "word": "creíble",
+      "text": "Dio una explicación creíble."
+    }
+  },
+  "plebe": {
+    "definition": "Personas de las clases sociales más bajas en ciertas sociedades antiguas.",
+    "synonyms": [
+      "pueblo llano"
+    ],
+    "example": {
+      "word": "plebe",
+      "text": "El texto menciona a la plebe."
+    },
+    "exampleSynonym": {
+      "word": "pueblo llano",
+      "text": "El texto menciona al pueblo llano."
+    }
+  },
+  "pleno": {
+    "definition": "Reunión de todos los miembros de una asamblea.",
+    "synonyms": [
+      "reunión general"
+    ],
+    "example": {
+      "word": "pleno",
+      "text": "El pleno aprobó la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "reunión general",
+      "text": "La reunión general aprobó la propuesta."
+    }
+  },
+  "pliegue": {
+    "definition": "Curva que se forma en las rocas por la presión.",
+    "synonyms": [
+      "plegamiento"
+    ],
+    "example": {
+      "word": "pliegue",
+      "text": "Estudiaron el pliegue de la roca."
+    },
+    "exampleSynonym": {
+      "word": "plegamiento",
+      "text": "Estudiaron el plegamiento de la roca."
+    }
+  },
+  "plus": {
+    "definition": "Cantidad de dinero que se añade a un sueldo o precio.",
+    "synonyms": [
+      "suplemento"
+    ],
+    "example": {
+      "word": "plus",
+      "text": "Recibió un plus mensual."
+    },
+    "exampleSynonym": {
+      "word": "suplemento",
+      "text": "Recibió un suplemento mensual."
+    }
+  },
+  "pocilga": {
+    "definition": "Lugar donde se crían o guardan cerdos.",
+    "synonyms": [
+      "chiquero"
+    ],
+    "example": {
+      "word": "pocilga",
+      "text": "Limpiaron la pocilga."
+    },
+    "exampleSynonym": {
+      "word": "chiquero",
+      "text": "Limpiaron el chiquero."
+    }
+  },
+  "poetica": {
+    "definition": "Estudio de cómo se crean los poemas y otras obras literarias.",
+    "synonyms": [
+      "estudio de la poesía"
+    ],
+    "example": {
+      "word": "poética",
+      "text": "La poética estudia los poemas."
+    },
+    "exampleSynonym": {
+      "word": "estudio de la poesía",
+      "text": "El estudio de la poesía incluye los poemas."
+    }
+  },
+  "policiaco": {
+    "definition": "Relacionado con la policía o sus investigaciones.",
+    "synonyms": [
+      "policial"
+    ],
+    "example": {
+      "word": "policiaco",
+      "text": "Leyó un relato policiaco."
+    },
+    "exampleSynonym": {
+      "word": "policial",
+      "text": "Leyó un relato policial."
+    }
+  },
+  "poligono": {
+    "definition": "Figura plana cerrada con lados rectos.",
+    "synonyms": [
+      "figura plana"
+    ],
+    "example": {
+      "word": "polígono",
+      "text": "Dibujó un polígono."
+    },
+    "exampleSynonym": {
+      "word": "figura plana",
+      "text": "Dibujó una figura plana."
+    }
+  },
+  "polio": {
+    "definition": "Enfermedad llamada poliomielitis.",
+    "synonyms": [
+      "poliomielitis"
+    ],
+    "example": {
+      "word": "polio",
+      "text": "El libro habla de la polio."
+    },
+    "exampleSynonym": {
+      "word": "poliomielitis",
+      "text": "El libro habla de la poliomielitis."
+    }
+  },
+  "politica": {
+    "definition": "Actividad de gobernar y organizar los asuntos públicos.",
+    "synonyms": [
+      "gestión pública"
+    ],
+    "example": {
+      "word": "política",
+      "text": "Estudió política."
+    },
+    "exampleSynonym": {
+      "word": "gestión pública",
+      "text": "Estudió la gestión pública."
+    }
+  },
+  "pope": {
+    "definition": "Sacerdote de la Iglesia ortodoxa rusa.",
+    "synonyms": [
+      "sacerdote ortodoxo"
+    ],
+    "example": {
+      "word": "pope",
+      "text": "El pope visitó la iglesia."
+    },
+    "exampleSynonym": {
+      "word": "sacerdote ortodoxo",
+      "text": "El sacerdote ortodoxo visitó la iglesia."
+    }
+  },
+  "porno": {
+    "definition": "Relacionado con la pornografía. Se usa a menudo al hablar.",
+    "synonyms": [
+      "pornográfica"
+    ],
+    "example": {
+      "word": "porno",
+      "text": "La película es porno."
+    },
+    "exampleSynonym": {
+      "word": "pornográfica",
+      "text": "La película es pornográfica."
+    }
+  },
+  "pornografico": {
+    "definition": "Que muestra o describe actos sexuales de forma explícita.",
+    "synonyms": [
+      "relacionado con la pornografía"
+    ],
+    "example": {
+      "word": "pornográfico",
+      "text": "Leyó un texto pornográfico."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con la pornografía",
+      "text": "Leyó un texto relacionado con la pornografía."
+    }
+  },
+  "porqueria": {
+    "definition": "Cosa sucia o de muy mala calidad.",
+    "synonyms": [
+      "basura"
+    ],
+    "example": {
+      "word": "porquería",
+      "text": "Dijo que era una porquería."
+    },
+    "exampleSynonym": {
+      "word": "basura",
+      "text": "Dijo que era basura."
+    }
+  },
+  "porton": {
+    "definition": "Puerta grande situada en una entrada.",
+    "synonyms": [
+      "puerta grande"
+    ],
+    "example": {
+      "word": "portón",
+      "text": "Abrieron el portón."
+    },
+    "exampleSynonym": {
+      "word": "puerta grande",
+      "text": "Abrieron la puerta grande."
+    }
+  },
+  "porvenir": {
+    "definition": "Tiempo que todavía no ha llegado.",
+    "synonyms": [
+      "futuro"
+    ],
+    "example": {
+      "word": "porvenir",
+      "text": "Pensó en su porvenir."
+    },
+    "exampleSynonym": {
+      "word": "futuro",
+      "text": "Pensó en su futuro."
+    }
+  },
+  "posada": {
+    "definition": "Lugar donde se alojan viajeros, a menudo junto a un camino.",
+    "synonyms": [
+      "albergue"
+    ],
+    "example": {
+      "word": "posada",
+      "text": "Durmieron en una posada."
+    },
+    "exampleSynonym": {
+      "word": "albergue",
+      "text": "Durmieron en un albergue."
+    }
+  },
+  "posar": {
+    "definition": "Alojarse durante un tiempo en una casa ajena.",
+    "synonyms": [
+      "alojarse"
+    ],
+    "example": {
+      "word": "posar",
+      "text": "Decidió posar en casa de su amigo."
+    },
+    "exampleSynonym": {
+      "word": "alojarse",
+      "text": "Decidió alojarse en casa de su amigo."
+    }
+  },
+  "poseido": {
+    "definition": "Persona que, según algunas creencias, está dominada por un espíritu.",
+    "synonyms": [
+      "dominado por un espíritu"
+    ],
+    "example": {
+      "word": "poseído",
+      "text": "El cuento habla de un poseído."
+    },
+    "exampleSynonym": {
+      "word": "dominado por un espíritu",
+      "text": "El cuento habla de alguien dominado por un espíritu."
+    }
+  },
+  "posgrado": {
+    "definition": "Estudios que se hacen después de terminar una carrera universitaria.",
+    "synonyms": [
+      "estudios avanzados"
+    ],
+    "example": {
+      "word": "posgrado",
+      "text": "Cursó un posgrado."
+    },
+    "exampleSynonym": {
+      "word": "estudios avanzados",
+      "text": "Cursó estudios avanzados."
+    }
+  },
+  "poso": {
+    "definition": "Material que queda en el fondo de un líquido.",
+    "synonyms": [
+      "sedimento"
+    ],
+    "example": {
+      "word": "poso",
+      "text": "Quedó poso en la taza."
+    },
+    "exampleSynonym": {
+      "word": "sedimento",
+      "text": "Quedó sedimento en la taza."
+    }
+  },
+  "postal": {
+    "definition": "Relacionado con el servicio de correos.",
+    "synonyms": [
+      "del correo"
+    ],
+    "example": {
+      "word": "postal",
+      "text": "Revisó el servicio postal."
+    },
+    "exampleSynonym": {
+      "word": "del correo",
+      "text": "Revisó el servicio del correo."
+    }
+  },
+  "posterior": {
+    "definition": "Que ocurre después de otra cosa.",
+    "synonyms": [
+      "siguiente"
+    ],
+    "example": {
+      "word": "posterior",
+      "text": "En una reunión posterior hablaron del tema."
+    },
+    "exampleSynonym": {
+      "word": "siguiente",
+      "text": "En la siguiente reunión hablaron del tema."
+    }
+  },
+  "postura": {
+    "definition": "Actitud u opinión ante un asunto.",
+    "synonyms": [
+      "posición"
+    ],
+    "example": {
+      "word": "postura",
+      "text": "Explicó su postura."
+    },
+    "exampleSynonym": {
+      "word": "posición",
+      "text": "Explicó su posición."
+    }
+  },
+  "potasio": {
+    "definition": "Elemento químico que el cuerpo necesita para que sus células funcionen.",
+    "synonyms": [
+      "elemento químico"
+    ],
+    "example": {
+      "word": "potasio",
+      "text": "El alimento contiene potasio."
+    },
+    "exampleSynonym": {
+      "word": "elemento químico",
+      "text": "El alimento contiene ese elemento químico."
+    }
+  },
+  "practicar": {
+    "definition": "Repetir una actividad para aprenderla o hacerla mejor.",
+    "synonyms": [
+      "ensayar"
+    ],
+    "example": {
+      "word": "practicar",
+      "text": "Quiere practicar la canción."
+    },
+    "exampleSynonym": {
+      "word": "ensayar",
+      "text": "Quiere ensayar la canción."
+    }
+  },
+  "praxis": {
+    "definition": "Uso de una idea en la vida real.",
+    "synonyms": [
+      "puesta en práctica"
+    ],
+    "example": {
+      "word": "praxis",
+      "text": "Habló de la praxis del proyecto."
+    },
+    "exampleSynonym": {
+      "word": "puesta en práctica",
+      "text": "Habló de la puesta en práctica del proyecto."
+    }
+  },
+  "precinto": {
+    "definition": "Sello que cierra algo y permite ver si se ha abierto.",
+    "synonyms": [
+      "sello de seguridad"
+    ],
+    "example": {
+      "word": "precinto",
+      "text": "Rompió el precinto del paquete."
+    },
+    "exampleSynonym": {
+      "word": "sello de seguridad",
+      "text": "Rompió el sello de seguridad del paquete."
+    }
+  },
+  "precipicio": {
+    "definition": "Lugar con una caída muy profunda y casi vertical.",
+    "synonyms": [
+      "despeñadero"
+    ],
+    "example": {
+      "word": "precipicio",
+      "text": "Se detuvo ante el precipicio."
+    },
+    "exampleSynonym": {
+      "word": "despeñadero",
+      "text": "Se detuvo ante el despeñadero."
+    }
+  },
+  "precipitado": {
+    "definition": "Sólido que se forma en un líquido durante una reacción química.",
+    "synonyms": [
+      "sólido separado"
+    ],
+    "example": {
+      "word": "precipitado",
+      "text": "Observó el precipitado."
+    },
+    "exampleSynonym": {
+      "word": "sólido separado",
+      "text": "Observó el sólido separado."
+    }
+  },
+  "precisar": {
+    "definition": "Decir algo con claridad y exactitud.",
+    "synonyms": [
+      "especificar"
+    ],
+    "example": {
+      "word": "precisar",
+      "text": "Debe precisar la fecha."
+    },
+    "exampleSynonym": {
+      "word": "especificar",
+      "text": "Debe especificar la fecha."
+    }
+  },
+  "predica": {
+    "definition": "Discurso que explica una enseñanza religiosa.",
+    "synonyms": [
+      "sermón"
+    ],
+    "example": {
+      "word": "prédica",
+      "text": "Escuchó la prédica."
+    },
+    "exampleSynonym": {
+      "word": "sermón",
+      "text": "Escuchó el sermón."
+    }
+  },
+  "prefectura": {
+    "definition": "Cargo o función de un prefecto.",
+    "synonyms": [
+      "puesto de prefecto"
+    ],
+    "example": {
+      "word": "prefectura",
+      "text": "Aceptó la prefectura."
+    },
+    "exampleSynonym": {
+      "word": "puesto de prefecto",
+      "text": "Aceptó el puesto de prefecto."
+    }
+  },
+  "prefijo": {
+    "definition": "Parte que se añade al principio de una palabra para formar otra.",
+    "synonyms": [
+      "partícula inicial"
+    ],
+    "example": {
+      "word": "prefijo",
+      "text": "Identificó el prefijo."
+    },
+    "exampleSynonym": {
+      "word": "partícula inicial",
+      "text": "Identificó la partícula inicial."
+    }
+  },
+  "prehistorico": {
+    "definition": "Relacionado con el tiempo anterior a los documentos escritos.",
+    "synonyms": [
+      "de la prehistoria"
+    ],
+    "example": {
+      "word": "prehistórica",
+      "text": "Estudió la época prehistórica."
+    },
+    "exampleSynonym": {
+      "word": "de la prehistoria",
+      "text": "Estudió la época de la prehistoria."
+    }
+  },
+  "prejuicio": {
+    "definition": "Opinión formada antes de conocer bien algo o a alguien.",
+    "synonyms": [
+      "opinión previa"
+    ],
+    "example": {
+      "word": "prejuicio",
+      "text": "Reconoció su prejuicio."
+    },
+    "exampleSynonym": {
+      "word": "opinión previa",
+      "text": "Reconoció su opinión previa."
+    }
+  },
+  "premisa": {
+    "definition": "Idea que sirve de base para llegar a una conclusión.",
+    "synonyms": [
+      "supuesto"
+    ],
+    "example": {
+      "word": "premisa",
+      "text": "Revisó la premisa del argumento."
+    },
+    "exampleSynonym": {
+      "word": "supuesto",
+      "text": "Revisó el supuesto del argumento."
+    }
+  },
+  "prendedor": {
+    "definition": "Broche que adorna o sujeta una prenda.",
+    "synonyms": [
+      "broche"
+    ],
+    "example": {
+      "word": "prendedor",
+      "text": "Se puso un prendedor."
+    },
+    "exampleSynonym": {
+      "word": "broche",
+      "text": "Se puso un broche."
+    }
+  },
+  "prescindir": {
+    "definition": "Dejar de usar algo o renunciar a ello.",
+    "synonyms": [
+      "renunciar a"
+    ],
+    "example": {
+      "word": "prescindir",
+      "text": "Decidió prescindir del coche."
+    },
+    "exampleSynonym": {
+      "word": "renunciar a",
+      "text": "Decidió renunciar al coche."
+    }
+  },
+  "presidio": {
+    "definition": "Prisión donde se cumple una condena.",
+    "synonyms": [
+      "cárcel"
+    ],
+    "example": {
+      "word": "presidio",
+      "text": "El relato menciona el presidio."
+    },
+    "exampleSynonym": {
+      "word": "cárcel",
+      "text": "El relato menciona la cárcel."
+    }
+  },
+  "presidir": {
+    "definition": "Dirigir una reunión, organización o acto.",
+    "synonyms": [
+      "dirigir"
+    ],
+    "example": {
+      "word": "presidir",
+      "text": "Va a presidir la reunión."
+    },
+    "exampleSynonym": {
+      "word": "dirigir",
+      "text": "Va a dirigir la reunión."
+    }
+  },
+  "presionar": {
+    "definition": "Apretar algo o ejercer fuerza sobre ello.",
+    "synonyms": [
+      "apretar"
+    ],
+    "example": {
+      "word": "presionar",
+      "text": "Hay que presionar el botón."
+    },
+    "exampleSynonym": {
+      "word": "apretar",
+      "text": "Hay que apretar el botón."
+    }
+  },
+  "prestar": {
+    "definition": "Dejar que alguien use algo y lo devuelva después.",
+    "synonyms": [
+      "dejar"
+    ],
+    "example": {
+      "word": "prestar",
+      "text": "Voy a prestar mi libro."
+    },
+    "exampleSynonym": {
+      "word": "dejar",
+      "text": "Voy a dejar mi libro."
+    }
+  },
+  "presto": {
+    "definition": "Que actúa o responde con rapidez.",
+    "synonyms": [
+      "rápido"
+    ],
+    "example": {
+      "word": "presto",
+      "text": "Fue presto en responder."
+    },
+    "exampleSynonym": {
+      "word": "rápido",
+      "text": "Fue rápido en responder."
+    }
+  },
+  "presumir": {
+    "definition": "Suponer algo a partir de señales.",
+    "synonyms": [
+      "suponer"
+    ],
+    "example": {
+      "word": "presumir",
+      "text": "Podemos presumir que vendrá."
+    },
+    "exampleSynonym": {
+      "word": "suponer",
+      "text": "Podemos suponer que vendrá."
+    }
+  },
+  "prevalecer": {
+    "definition": "Tener más fuerza o importancia que otra cosa.",
+    "synonyms": [
+      "predominar"
+    ],
+    "example": {
+      "word": "prevalecer",
+      "text": "El criterio común debe prevalecer."
+    },
+    "exampleSynonym": {
+      "word": "predominar",
+      "text": "El criterio común debe predominar."
+    }
+  },
+  "prever": {
+    "definition": "Pensar de antemano lo que podría ocurrir.",
+    "synonyms": [
+      "anticipar"
+    ],
+    "example": {
+      "word": "prever",
+      "text": "Es difícil prever el cambio."
+    },
+    "exampleSynonym": {
+      "word": "anticipar",
+      "text": "Es difícil anticipar el cambio."
+    }
+  },
+  "prieto": {
+    "definition": "Muy apretado o ajustado.",
+    "synonyms": [
+      "ceñido"
+    ],
+    "example": {
+      "word": "prieto",
+      "text": "Llevaba un abrigo prieto."
+    },
+    "exampleSynonym": {
+      "word": "ceñido",
+      "text": "Llevaba un abrigo ceñido."
+    }
+  },
+  "primate": {
+    "definition": "Mamífero del grupo que incluye monos y seres humanos.",
+    "synonyms": [
+      "mamífero primate"
+    ],
+    "example": {
+      "word": "primate",
+      "text": "Vieron un primate."
+    },
+    "exampleSynonym": {
+      "word": "mamífero primate",
+      "text": "Vieron un mamífero primate."
+    }
+  },
+  "primicia": {
+    "definition": "Primer resultado de una cosecha o trabajo.",
+    "synonyms": [
+      "primer fruto"
+    ],
+    "example": {
+      "word": "primicia",
+      "text": "Celebraron la primicia de la cosecha."
+    },
+    "exampleSynonym": {
+      "word": "primer fruto",
+      "text": "Celebraron el primer fruto de la cosecha."
+    }
+  },
+  "pringado": {
+    "definition": "Persona a quien engañan o encargan tareas desagradables. Se usa informalmente.",
+    "synonyms": [
+      "incauto"
+    ],
+    "example": {
+      "word": "pringado",
+      "text": "Lo trataban como a un pringado."
+    },
+    "exampleSynonym": {
+      "word": "incauto",
+      "text": "Lo trataban como a un incauto."
+    }
+  },
+  "prior": {
+    "definition": "Que va antes en el tiempo o el orden.",
+    "synonyms": [
+      "anterior"
+    ],
+    "example": {
+      "word": "prior",
+      "text": "Pidió una cita prior."
+    },
+    "exampleSynonym": {
+      "word": "anterior",
+      "text": "Pidió una cita anterior."
+    }
+  },
+  "priorato": {
+    "definition": "Monasterio dirigido por un prior.",
+    "synonyms": [
+      "casa religiosa"
+    ],
+    "example": {
+      "word": "priorato",
+      "text": "Visitó el priorato."
+    },
+    "exampleSynonym": {
+      "word": "casa religiosa",
+      "text": "Visitó la casa religiosa."
+    }
+  },
+  "prioridad": {
+    "definition": "Importancia que se da a algo frente a otras cosas.",
+    "synonyms": [
+      "preferencia"
+    ],
+    "example": {
+      "word": "prioridad",
+      "text": "La salud tiene prioridad."
+    },
+    "exampleSynonym": {
+      "word": "preferencia",
+      "text": "La salud tiene preferencia."
+    }
+  },
+  "priorizar": {
+    "definition": "Dar más importancia a una cosa que a las demás.",
+    "synonyms": [
+      "dar preferencia"
+    ],
+    "example": {
+      "word": "priorizar",
+      "text": "Debemos priorizar la seguridad."
+    },
+    "exampleSynonym": {
+      "word": "dar preferencia",
+      "text": "Debemos dar preferencia a la seguridad."
+    }
+  },
+  "prisma": {
+    "definition": "Cuerpo con dos bases iguales y paralelas. Sus caras laterales son planas.",
+    "synonyms": [
+      "cuerpo geométrico"
+    ],
+    "example": {
+      "word": "prisma",
+      "text": "Dibujó un prisma."
+    },
+    "exampleSynonym": {
+      "word": "cuerpo geométrico",
+      "text": "Dibujó un cuerpo geométrico."
+    }
+  },
+  "privilegio": {
+    "definition": "Ventaja especial de una persona o grupo.",
+    "synonyms": [
+      "ventaja"
+    ],
+    "example": {
+      "word": "privilegio",
+      "text": "Tenía ese privilegio."
+    },
+    "exampleSynonym": {
+      "word": "ventaja",
+      "text": "Tenía esa ventaja."
+    }
+  },
+  "probabilidad": {
+    "definition": "Posibilidad de que algo ocurra.",
+    "synonyms": [
+      "posibilidad"
+    ],
+    "example": {
+      "word": "probabilidad",
+      "text": "Hay probabilidad de lluvia."
+    },
+    "exampleSynonym": {
+      "word": "posibilidad",
+      "text": "Hay posibilidad de lluvia."
+    }
+  },
+  "proclamar": {
+    "definition": "Anunciar algo públicamente.",
+    "synonyms": [
+      "anunciar"
+    ],
+    "example": {
+      "word": "proclamar",
+      "text": "Van a proclamar el resultado."
+    },
+    "exampleSynonym": {
+      "word": "anunciar",
+      "text": "Van a anunciar el resultado."
+    }
+  },
+  "procurar": {
+    "definition": "Hacer esfuerzos para lograr algo.",
+    "synonyms": [
+      "intentar"
+    ],
+    "example": {
+      "word": "procurar",
+      "text": "Voy a procurar llegar temprano."
+    },
+    "exampleSynonym": {
+      "word": "intentar",
+      "text": "Voy a intentar llegar temprano."
+    }
+  },
+  "prodigio": {
+    "definition": "Hecho extraño que parece superar las leyes de la naturaleza.",
+    "synonyms": [
+      "maravilla"
+    ],
+    "example": {
+      "word": "prodigio",
+      "text": "Lo consideraron un prodigio."
+    },
+    "exampleSynonym": {
+      "word": "maravilla",
+      "text": "Lo consideraron una maravilla."
+    }
+  },
+  "prodigioso": {
+    "definition": "Que resulta extraordinario o sorprendente.",
+    "synonyms": [
+      "extraordinaria"
+    ],
+    "example": {
+      "word": "prodigiosa",
+      "text": "Tenía una memoria prodigiosa."
+    },
+    "exampleSynonym": {
+      "word": "extraordinaria",
+      "text": "Tenía una memoria extraordinaria."
+    }
+  },
+  "profanar": {
+    "definition": "Tratar algo sagrado sin el respeto que merece.",
+    "synonyms": [
+      "deshonrar"
+    ],
+    "example": {
+      "word": "profanar",
+      "text": "El relato habla de profanar el templo."
+    },
+    "exampleSynonym": {
+      "word": "deshonrar",
+      "text": "El relato habla de deshonrar el templo."
+    }
+  },
+  "profesionalismo": {
+    "definition": "Trabajo en un deporte o arte como profesión pagada.",
+    "synonyms": [
+      "dedicación profesional"
+    ],
+    "example": {
+      "word": "profesionalismo",
+      "text": "Habló del profesionalismo del equipo."
+    },
+    "exampleSynonym": {
+      "word": "dedicación profesional",
+      "text": "Habló de la dedicación profesional del equipo."
+    }
+  },
+  "profundidad": {
+    "definition": "Distancia desde la superficie hasta el fondo.",
+    "synonyms": [
+      "hondura"
+    ],
+    "example": {
+      "word": "profundidad",
+      "text": "Midió la profundidad del pozo."
+    },
+    "exampleSynonym": {
+      "word": "hondura",
+      "text": "Midió la hondura del pozo."
+    }
+  },
+  "projimo": {
+    "definition": "Otra persona, especialmente cuando se piensa en ayudarla.",
+    "synonyms": [
+      "semejante"
+    ],
+    "example": {
+      "word": "prójimo",
+      "text": "Ayudó a su prójimo."
+    },
+    "exampleSynonym": {
+      "word": "semejante",
+      "text": "Ayudó a su semejante."
+    }
+  },
+  "prolongado": {
+    "definition": "Que dura mucho o más de lo previsto.",
+    "synonyms": [
+      "duradero"
+    ],
+    "example": {
+      "word": "prolongado",
+      "text": "Hubo un silencio prolongado."
+    },
+    "exampleSynonym": {
+      "word": "duradero",
+      "text": "Hubo un silencio duradero."
+    }
+  },
+  "prominente": {
+    "definition": "Que sobresale de la superficie cercana.",
+    "synonyms": [
+      "saliente"
+    ],
+    "example": {
+      "word": "prominente",
+      "text": "La roca tiene una parte prominente."
+    },
+    "exampleSynonym": {
+      "word": "saliente",
+      "text": "La roca tiene una parte saliente."
+    }
+  },
+  "promover": {
+    "definition": "Ayudar a que algo avance o se realice.",
+    "synonyms": [
+      "impulsar"
+    ],
+    "example": {
+      "word": "promover",
+      "text": "Quieren promover el proyecto."
+    },
+    "exampleSynonym": {
+      "word": "impulsar",
+      "text": "Quieren impulsar el proyecto."
+    }
+  },
+  "propagar": {
+    "definition": "Hacer que algo llegue a más lugares o personas.",
+    "synonyms": [
+      "difundir"
+    ],
+    "example": {
+      "word": "propagar",
+      "text": "Buscan propagar la noticia."
+    },
+    "exampleSynonym": {
+      "word": "difundir",
+      "text": "Buscan difundir la noticia."
+    }
+  },
+  "proporcionado": {
+    "definition": "Que guarda una relación adecuada con otra cosa.",
+    "synonyms": [
+      "proporcional"
+    ],
+    "example": {
+      "word": "proporcionado",
+      "text": "El gasto fue proporcionado al beneficio."
+    },
+    "exampleSynonym": {
+      "word": "proporcional",
+      "text": "El gasto fue proporcional al beneficio."
+    }
+  },
+  "proporcionar": {
+    "definition": "Dar a alguien algo que necesita.",
+    "synonyms": [
+      "facilitar"
+    ],
+    "example": {
+      "word": "proporcionar",
+      "text": "Van a proporcionar los datos."
+    },
+    "exampleSynonym": {
+      "word": "facilitar",
+      "text": "Van a facilitar los datos."
+    }
+  },
+  "proscrito": {
+    "definition": "Obligado a vivir fuera de su país por una condena.",
+    "synonyms": [
+      "desterrado"
+    ],
+    "example": {
+      "word": "proscrito",
+      "text": "El relato habla de un proscrito."
+    },
+    "exampleSynonym": {
+      "word": "desterrado",
+      "text": "El relato habla de un desterrado."
+    }
+  },
+  "prosperar": {
+    "definition": "Mejorar la situación económica de alguien o un negocio.",
+    "synonyms": [
+      "progresar económicamente"
+    ],
+    "example": {
+      "word": "prosperar",
+      "text": "El negocio empezó a prosperar."
+    },
+    "exampleSynonym": {
+      "word": "progresar económicamente",
+      "text": "El negocio empezó a progresar económicamente."
+    }
+  },
+  "protagonismo": {
+    "definition": "Papel principal que alguien tiene en una obra o un hecho.",
+    "synonyms": [
+      "papel principal"
+    ],
+    "example": {
+      "word": "protagonismo",
+      "text": "Tuvo protagonismo en el proyecto."
+    },
+    "exampleSynonym": {
+      "word": "papel principal",
+      "text": "Tuvo el papel principal en el proyecto."
+    }
+  },
+  "protector": {
+    "definition": "Que evita daños o peligros a alguien o algo.",
+    "synonyms": [
+      "defensor"
+    ],
+    "example": {
+      "word": "protector",
+      "text": "Fue protector de las artes."
+    },
+    "exampleSynonym": {
+      "word": "defensor",
+      "text": "Fue defensor de las artes."
+    }
+  },
+  "proteina": {
+    "definition": "Sustancia que ayuda a formar y mantener partes del cuerpo.",
+    "synonyms": [
+      "sustancia nutritiva"
+    ],
+    "example": {
+      "word": "proteína",
+      "text": "El alimento contiene proteína."
+    },
+    "exampleSynonym": {
+      "word": "sustancia nutritiva",
+      "text": "El alimento contiene una sustancia nutritiva."
+    }
+  },
+  "plutonio": {
+    "definition": "Metal radiactivo cuyo símbolo es Pu.",
+    "synonyms": [
+      "metal radiactivo"
+    ],
+    "example": {
+      "word": "plutonio",
+      "text": "El libro menciona el plutonio."
+    },
+    "exampleSynonym": {
+      "word": "metal radiactivo",
+      "text": "El libro menciona ese metal radiactivo."
+    }
+  },
+  "polonio": {
+    "definition": "Elemento radiactivo cuyo símbolo es Po.",
+    "synonyms": [
+      "elemento radiactivo"
+    ],
+    "example": {
+      "word": "polonio",
+      "text": "La tabla incluye el polonio."
+    },
+    "exampleSynonym": {
+      "word": "elemento radiactivo",
+      "text": "La tabla incluye ese elemento radiactivo."
+    }
+  }
+}
