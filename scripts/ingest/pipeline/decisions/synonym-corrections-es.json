@@ -254979,9 +254979,7 @@
   },
   {
     "entry": "dentellar",
-    "remove": [
-      "carraquear"
-    ],
+    "remove": [],
     "set": {}
   },
   {
@@ -257977,9 +257975,7 @@
   },
   {
     "entry": "amoldar",
-    "remove": [
-      "ahormar"
-    ],
+    "remove": [],
     "set": {
       "synonyms": [
         "ajustar"
