@@ -1,0 +1,1402 @@
+{
+  "mazmorra": {
+    "definition": "Prisión oscura, a menudo bajo tierra.",
+    "synonyms": [
+      "calabozo"
+    ],
+    "example": {
+      "word": "mazmorra",
+      "text": "El preso estaba en la mazmorra."
+    },
+    "exampleSynonym": {
+      "word": "calabozo",
+      "text": "El preso estaba en el calabozo."
+    }
+  },
+  "meada": {
+    "definition": "Cantidad de orina que se expulsa de una vez. Es una palabra vulgar.",
+    "synonyms": [
+      "orina"
+    ],
+    "example": {
+      "word": "meada",
+      "text": "El texto menciona una meada."
+    },
+    "exampleSynonym": {
+      "word": "orina",
+      "text": "El texto menciona la orina."
+    }
+  },
+  "mecanografia": {
+    "definition": "Forma de escribir con una máquina de escribir o un teclado.",
+    "synonyms": [
+      "escritura a máquina"
+    ],
+    "example": {
+      "word": "mecanografía",
+      "text": "Aprendió mecanografía."
+    },
+    "exampleSynonym": {
+      "word": "escritura a máquina",
+      "text": "Aprendió escritura a máquina."
+    }
+  },
+  "mecenas": {
+    "definition": "Persona que ayuda con dinero a artistas o científicos.",
+    "synonyms": [
+      "patrocinador"
+    ],
+    "example": {
+      "word": "mecenas",
+      "text": "El mecenas apoyó al pintor."
+    },
+    "exampleSynonym": {
+      "word": "patrocinador",
+      "text": "El patrocinador apoyó al pintor."
+    }
+  },
+  "mechero": {
+    "definition": "Encendedor pequeño que se lleva en el bolsillo.",
+    "synonyms": [
+      "encendedor"
+    ],
+    "example": {
+      "word": "mechero",
+      "text": "Guardó el mechero."
+    },
+    "exampleSynonym": {
+      "word": "encendedor",
+      "text": "Guardó el encendedor."
+    }
+  },
+  "mediana": {
+    "definition": "En estadística, valor central de los datos ordenados. Queda igual cantidad de datos a cada lado.",
+    "synonyms": [
+      "valor central"
+    ],
+    "example": {
+      "word": "mediana",
+      "text": "Calculó la mediana de las edades."
+    },
+    "exampleSynonym": {
+      "word": "valor central",
+      "text": "Calculó el valor central de las edades."
+    }
+  },
+  "mediar": {
+    "definition": "Ayudar a dos partes a llegar a un acuerdo.",
+    "synonyms": [
+      "intermediar"
+    ],
+    "example": {
+      "word": "mediar",
+      "text": "Decidió mediar entre ambos."
+    },
+    "exampleSynonym": {
+      "word": "intermediar",
+      "text": "Decidió intermediar entre ambos."
+    }
+  },
+  "mediatico": {
+    "definition": "Relacionado con los medios de comunicación.",
+    "synonyms": [
+      "relacionado con los medios"
+    ],
+    "example": {
+      "word": "mediático",
+      "text": "El debate fue mediático."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con los medios",
+      "text": "El debate estuvo relacionado con los medios."
+    }
+  },
+  "mediodia": {
+    "definition": "Momento en que el Sol alcanza su mayor altura. También se usa para la hora cercana a las doce.",
+    "synonyms": [
+      "hora del mediodía"
+    ],
+    "example": {
+      "word": "mediodía",
+      "text": "Llegó al mediodía."
+    },
+    "exampleSynonym": {
+      "word": "hora del mediodía",
+      "text": "Llegó a la hora del mediodía."
+    }
+  },
+  "medir": {
+    "definition": "Comparar una cantidad con una unidad para conocer su valor.",
+    "synonyms": [
+      "tomar la medida"
+    ],
+    "example": {
+      "word": "medir",
+      "text": "Vamos a medir la mesa."
+    },
+    "exampleSynonym": {
+      "word": "tomar la medida",
+      "text": "Vamos a tomar la medida de la mesa."
+    }
+  },
+  "meditar": {
+    "definition": "Pensar con atención y calma sobre algo.",
+    "synonyms": [
+      "reflexionar"
+    ],
+    "example": {
+      "word": "meditar",
+      "text": "Necesita meditar sobre la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "reflexionar",
+      "text": "Necesita reflexionar sobre la propuesta."
+    }
+  },
+  "mejora": {
+    "definition": "Cambio que hace que algo esté mejor.",
+    "synonyms": [
+      "avance"
+    ],
+    "example": {
+      "word": "mejora",
+      "text": "Notó una mejora en el trabajo."
+    },
+    "exampleSynonym": {
+      "word": "avance",
+      "text": "Notó un avance en el trabajo."
+    }
+  },
+  "melancolia": {
+    "definition": "Tristeza que suele durar mucho tiempo.",
+    "synonyms": [
+      "tristeza profunda"
+    ],
+    "example": {
+      "word": "melancolía",
+      "text": "Sintió melancolía al recordarlo."
+    },
+    "exampleSynonym": {
+      "word": "tristeza profunda",
+      "text": "Sintió tristeza profunda al recordarlo."
+    }
+  },
+  "mella": {
+    "definition": "Pequeña rotura o marca en un borde.",
+    "synonyms": [
+      "muesca"
+    ],
+    "example": {
+      "word": "mella",
+      "text": "La taza tiene una mella."
+    },
+    "exampleSynonym": {
+      "word": "muesca",
+      "text": "La taza tiene una muesca."
+    }
+  },
+  "melodramatico": {
+    "definition": "Relacionado con un melodrama. También indica emociones exageradas.",
+    "synonyms": [
+      "dramático"
+    ],
+    "example": {
+      "word": "melodramático",
+      "text": "Hizo un gesto melodramático."
+    },
+    "exampleSynonym": {
+      "word": "dramático",
+      "text": "Hizo un gesto dramático."
+    }
+  },
+  "memo": {
+    "definition": "Persona que actúa sin pensar. Se usa como insulto informal.",
+    "synonyms": [
+      "tonto"
+    ],
+    "example": {
+      "word": "memo",
+      "text": "Lo llamó memo."
+    },
+    "exampleSynonym": {
+      "word": "tonto",
+      "text": "Lo llamó tonto."
+    }
+  },
+  "memorial": {
+    "definition": "Cuaderno donde se anotan asuntos que se quieren recordar.",
+    "synonyms": [
+      "registro"
+    ],
+    "example": {
+      "word": "memorial",
+      "text": "Anotó los datos en el memorial."
+    },
+    "exampleSynonym": {
+      "word": "registro",
+      "text": "Anotó los datos en el registro."
+    }
+  },
+  "mendigar": {
+    "definition": "Pedir dinero o ayuda porque se necesita.",
+    "synonyms": [
+      "pedir limosna"
+    ],
+    "example": {
+      "word": "mendigar",
+      "text": "Tuvo que mendigar en la calle."
+    },
+    "exampleSynonym": {
+      "word": "pedir limosna",
+      "text": "Tuvo que pedir limosna en la calle."
+    }
+  },
+  "menear": {
+    "definition": "Mover algo de un lado a otro.",
+    "synonyms": [
+      "agitar"
+    ],
+    "example": {
+      "word": "menear",
+      "text": "Empezó a menear la mezcla."
+    },
+    "exampleSynonym": {
+      "word": "agitar",
+      "text": "Empezó a agitar la mezcla."
+    }
+  },
+  "meneo": {
+    "definition": "Movimiento de un lado a otro.",
+    "synonyms": [
+      "sacudida"
+    ],
+    "example": {
+      "word": "meneo",
+      "text": "Notó un meneo en la caja."
+    },
+    "exampleSynonym": {
+      "word": "sacudida",
+      "text": "Notó una sacudida en la caja."
+    }
+  },
+  "menospreciar": {
+    "definition": "Dar a alguien o algo menos valor del que merece.",
+    "synonyms": [
+      "infravalorar"
+    ],
+    "example": {
+      "word": "menospreciar",
+      "text": "No debes menospreciar su trabajo."
+    },
+    "exampleSynonym": {
+      "word": "infravalorar",
+      "text": "No debes infravalorar su trabajo."
+    }
+  },
+  "mensajeria": {
+    "definition": "Servicio que entrega cartas y paquetes.",
+    "synonyms": [
+      "servicio de reparto"
+    ],
+    "example": {
+      "word": "mensajería",
+      "text": "Lo envió por mensajería."
+    },
+    "exampleSynonym": {
+      "word": "servicio de reparto",
+      "text": "Lo envió por el servicio de reparto."
+    }
+  },
+  "menstrual": {
+    "definition": "Relacionado con la menstruación o regla.",
+    "synonyms": [
+      "de la regla"
+    ],
+    "example": {
+      "word": "menstrual",
+      "text": "Anotó su ciclo menstrual."
+    },
+    "exampleSynonym": {
+      "word": "de la regla",
+      "text": "Anotó su ciclo de la regla."
+    }
+  },
+  "mensualidad": {
+    "definition": "Dinero que se paga o recibe cada mes.",
+    "synonyms": [
+      "paga mensual"
+    ],
+    "example": {
+      "word": "mensualidad",
+      "text": "Cobró la mensualidad."
+    },
+    "exampleSynonym": {
+      "word": "paga mensual",
+      "text": "Cobró la paga mensual."
+    }
+  },
+  "mequetrefe": {
+    "definition": "Persona que se mete en asuntos ajenos. Se comporta con poca seriedad. Se usa como insulto.",
+    "synonyms": [
+      "entrometido"
+    ],
+    "example": {
+      "word": "mequetrefe",
+      "text": "El personaje parece un mequetrefe."
+    },
+    "exampleSynonym": {
+      "word": "entrometido",
+      "text": "El personaje parece un entrometido."
+    }
+  },
+  "mercantil": {
+    "definition": "Relacionado con el comercio o los negocios.",
+    "synonyms": [
+      "comercial"
+    ],
+    "example": {
+      "word": "mercantil",
+      "text": "Estudia el derecho mercantil."
+    },
+    "exampleSynonym": {
+      "word": "comercial",
+      "text": "Estudia el derecho comercial."
+    }
+  },
+  "merced": {
+    "definition": "Favor o ayuda que se concede a alguien.",
+    "synonyms": [
+      "favor"
+    ],
+    "example": {
+      "word": "merced",
+      "text": "Pidió una merced."
+    },
+    "exampleSynonym": {
+      "word": "favor",
+      "text": "Pidió un favor."
+    }
+  },
+  "metafisica": {
+    "definition": "Parte de la filosofía que estudia qué existe y qué significa existir.",
+    "synonyms": [
+      "filosofía primera"
+    ],
+    "example": {
+      "word": "metafísica",
+      "text": "Estudia metafísica."
+    },
+    "exampleSynonym": {
+      "word": "filosofía primera",
+      "text": "Estudia filosofía primera."
+    }
+  },
+  "metalico": {
+    "definition": "Relacionado con las medallas.",
+    "synonyms": [
+      "medallístico"
+    ],
+    "example": {
+      "word": "metálico",
+      "text": "Estudió el arte metálico de las medallas."
+    },
+    "exampleSynonym": {
+      "word": "medallístico",
+      "text": "Estudió el arte medallístico de las medallas."
+    }
+  },
+  "meticuloso": {
+    "definition": "Que hace las cosas con mucho cuidado y atención.",
+    "synonyms": [
+      "minucioso"
+    ],
+    "example": {
+      "word": "meticuloso",
+      "text": "Fue meticuloso al revisar los datos."
+    },
+    "exampleSynonym": {
+      "word": "minucioso",
+      "text": "Fue minucioso al revisar los datos."
+    }
+  },
+  "metodologia": {
+    "definition": "Estudio de los métodos que se usan para hacer algo.",
+    "synonyms": [
+      "estudio de métodos"
+    ],
+    "example": {
+      "word": "metodología",
+      "text": "Aprendió metodología."
+    },
+    "exampleSynonym": {
+      "word": "estudio de métodos",
+      "text": "Aprendió el estudio de métodos."
+    }
+  },
+  "metrica": {
+    "definition": "Estudio de la medida y la estructura de los versos.",
+    "synonyms": [
+      "estudio de los versos"
+    ],
+    "example": {
+      "word": "métrica",
+      "text": "Aprendió métrica en clase."
+    },
+    "exampleSynonym": {
+      "word": "estudio de los versos",
+      "text": "Aprendió el estudio de los versos en clase."
+    }
+  },
+  "metropolis": {
+    "definition": "Ciudad principal de una región o un país.",
+    "synonyms": [
+      "gran ciudad"
+    ],
+    "example": {
+      "word": "metrópolis",
+      "text": "Viajó a la metrópolis."
+    },
+    "exampleSynonym": {
+      "word": "gran ciudad",
+      "text": "Viajó a la gran ciudad."
+    }
+  },
+  "microscopico": {
+    "definition": "Relacionado con el microscopio. También indica un tamaño muy pequeño.",
+    "synonyms": [
+      "muy pequeño"
+    ],
+    "example": {
+      "word": "microscópico",
+      "text": "Observó un detalle microscópico."
+    },
+    "exampleSynonym": {
+      "word": "muy pequeño",
+      "text": "Observó un detalle muy pequeño."
+    }
+  },
+  "mida": {
+    "definition": "Larva de una mariposa o polilla.",
+    "synonyms": [
+      "brugo"
+    ],
+    "example": {
+      "word": "mida",
+      "text": "El libro describe una mida."
+    },
+    "exampleSynonym": {
+      "word": "brugo",
+      "text": "El libro describe un brugo."
+    }
+  },
+  "miga": {
+    "definition": "Lo más importante de algo.",
+    "synonyms": [
+      "esencia"
+    ],
+    "example": {
+      "word": "miga",
+      "text": "Entendió la miga del asunto."
+    },
+    "exampleSynonym": {
+      "word": "esencia",
+      "text": "Entendió la esencia del asunto."
+    }
+  },
+  "minera": {
+    "definition": "Cante flamenco lento y triste relacionado con los mineros.",
+    "synonyms": [
+      "cante de las minas"
+    ],
+    "example": {
+      "word": "minera",
+      "text": "Cantó una minera."
+    },
+    "exampleSynonym": {
+      "word": "cante de las minas",
+      "text": "Cantó un cante de las minas."
+    }
+  },
+  "mineral": {
+    "definition": "Sustancia natural que forma parte de las rocas.",
+    "synonyms": [
+      "sustancia mineral"
+    ],
+    "example": {
+      "word": "mineral",
+      "text": "Encontraron un mineral en la roca."
+    },
+    "exampleSynonym": {
+      "word": "sustancia mineral",
+      "text": "Encontraron una sustancia mineral en la roca."
+    }
+  },
+  "mingo": {
+    "definition": "Bola que se coloca al inicio de una partida de billar.",
+    "synonyms": [
+      "bola de salida"
+    ],
+    "example": {
+      "word": "mingo",
+      "text": "Colocó el mingo en la mesa."
+    },
+    "exampleSynonym": {
+      "word": "bola de salida",
+      "text": "Colocó la bola de salida en la mesa."
+    }
+  },
+  "minimo": {
+    "definition": "Valor más bajo que puede tener algo.",
+    "synonyms": [
+      "límite inferior"
+    ],
+    "example": {
+      "word": "mínimo",
+      "text": "Llegó al mínimo permitido."
+    },
+    "exampleSynonym": {
+      "word": "límite inferior",
+      "text": "Llegó al límite inferior permitido."
+    }
+  },
+  "mir": {
+    "definition": "Médico que se forma como especialista en un hospital de España.",
+    "synonyms": [
+      "médico residente"
+    ],
+    "example": {
+      "word": "mir",
+      "text": "El mir atendió al paciente."
+    },
+    "exampleSynonym": {
+      "word": "médico residente",
+      "text": "El médico residente atendió al paciente."
+    }
+  },
+  "mirador": {
+    "definition": "Balcón cerrado con cristales y un pequeño tejado.",
+    "synonyms": [
+      "balcón acristalado"
+    ],
+    "example": {
+      "word": "mirador",
+      "text": "Se sentó en el mirador."
+    },
+    "exampleSynonym": {
+      "word": "balcón acristalado",
+      "text": "Se sentó en el balcón acristalado."
+    }
+  },
+  "misogino": {
+    "definition": "Que siente o muestra rechazo hacia las mujeres.",
+    "synonyms": [
+      "que desprecia a las mujeres"
+    ],
+    "example": {
+      "word": "misógino",
+      "text": "Criticó su discurso misógino."
+    },
+    "exampleSynonym": {
+      "word": "que desprecia a las mujeres",
+      "text": "Criticó su discurso que desprecia a las mujeres."
+    }
+  },
+  "miss": {
+    "definition": "Mujer elegida ganadora de un concurso de belleza.",
+    "synonyms": [
+      "reina de belleza"
+    ],
+    "example": {
+      "word": "miss",
+      "text": "La miss recibió la banda."
+    },
+    "exampleSynonym": {
+      "word": "reina de belleza",
+      "text": "La reina de belleza recibió la banda."
+    }
+  },
+  "mister": {
+    "definition": "Hombre elegido ganador de un concurso de belleza.",
+    "synonyms": [
+      "ganador de un certamen"
+    ],
+    "example": {
+      "word": "míster",
+      "text": "El míster recibió la banda."
+    },
+    "exampleSynonym": {
+      "word": "ganador de un certamen",
+      "text": "El ganador de un certamen recibió la banda."
+    }
+  },
+  "misterio": {
+    "definition": "Algo que cuesta comprender o explicar.",
+    "synonyms": [
+      "enigma"
+    ],
+    "example": {
+      "word": "misterio",
+      "text": "El origen sigue siendo un misterio."
+    },
+    "exampleSynonym": {
+      "word": "enigma",
+      "text": "El origen sigue siendo un enigma."
+    }
+  },
+  "misterioso": {
+    "definition": "Que parece ocultar algo o resulta difícil de explicar.",
+    "synonyms": [
+      "enigmático"
+    ],
+    "example": {
+      "word": "misterioso",
+      "text": "Oyó un ruido misterioso."
+    },
+    "exampleSynonym": {
+      "word": "enigmático",
+      "text": "Oyó un ruido enigmático."
+    }
+  },
+  "mistica": {
+    "definition": "Parte de la teología que estudia la vida espiritual.",
+    "synonyms": [
+      "teología espiritual"
+    ],
+    "example": {
+      "word": "mística",
+      "text": "Estudió la mística medieval."
+    },
+    "exampleSynonym": {
+      "word": "teología espiritual",
+      "text": "Estudió la teología espiritual medieval."
+    }
+  },
+  "misticismo": {
+    "definition": "Dedicación intensa a la relación con Dios o a la vida espiritual.",
+    "synonyms": [
+      "vida contemplativa"
+    ],
+    "example": {
+      "word": "misticismo",
+      "text": "Estudió el misticismo."
+    },
+    "exampleSynonym": {
+      "word": "vida contemplativa",
+      "text": "Estudió la vida contemplativa."
+    }
+  },
+  "mito": {
+    "definition": "Relato antiguo sobre dioses o héroes que explica el mundo.",
+    "synonyms": [
+      "leyenda antigua"
+    ],
+    "example": {
+      "word": "mito",
+      "text": "Leyó un mito griego."
+    },
+    "exampleSynonym": {
+      "word": "leyenda antigua",
+      "text": "Leyó una leyenda antigua griega."
+    }
+  },
+  "moca": {
+    "definition": "Café cuyo nombre viene de una ciudad de Yemen.",
+    "synonyms": [
+      "moka"
+    ],
+    "example": {
+      "word": "moca",
+      "text": "Pidió un café de moca."
+    },
+    "exampleSynonym": {
+      "word": "moka",
+      "text": "Pidió un café moka."
+    }
+  },
+  "modernidad": {
+    "definition": "Cualidad de lo que es moderno.",
+    "synonyms": [
+      "carácter moderno"
+    ],
+    "example": {
+      "word": "modernidad",
+      "text": "Destacó la modernidad del edificio."
+    },
+    "exampleSynonym": {
+      "word": "carácter moderno",
+      "text": "Destacó el carácter moderno del edificio."
+    }
+  },
+  "modificar": {
+    "definition": "En gramática, cambiar o precisar el sentido de otra palabra.",
+    "synonyms": [
+      "determinar"
+    ],
+    "example": {
+      "word": "modificar",
+      "text": "El adjetivo puede modificar al nombre."
+    },
+    "exampleSynonym": {
+      "word": "determinar",
+      "text": "El adjetivo puede determinar el nombre."
+    }
+  },
+  "mojada": {
+    "definition": "Medida antigua de terreno usada en Cataluña.",
+    "synonyms": [
+      "medida agraria catalana"
+    ],
+    "example": {
+      "word": "mojada",
+      "text": "El documento menciona una mojada."
+    },
+    "exampleSynonym": {
+      "word": "medida agraria catalana",
+      "text": "El documento menciona una medida agraria catalana."
+    }
+  },
+  "mojigato": {
+    "definition": "Que aparenta tener más cuidado moral o religioso del que siente.",
+    "synonyms": [
+      "santurrón"
+    ],
+    "example": {
+      "word": "mojigato",
+      "text": "Se mostró mojigato."
+    },
+    "exampleSynonym": {
+      "word": "santurrón",
+      "text": "Se mostró santurrón."
+    }
+  },
+  "mojo": {
+    "definition": "Salsa canaria con aceite, ajo y especias. Puede ser picante.",
+    "synonyms": [
+      "salsa canaria"
+    ],
+    "example": {
+      "word": "mojo",
+      "text": "Sirvió las papas con mojo."
+    },
+    "exampleSynonym": {
+      "word": "salsa canaria",
+      "text": "Sirvió las papas con salsa canaria."
+    }
+  },
+  "molino": {
+    "definition": "Máquina que muele granos mediante un movimiento giratorio.",
+    "synonyms": [
+      "máquina de moler"
+    ],
+    "example": {
+      "word": "molino",
+      "text": "Pusieron en marcha el molino."
+    },
+    "exampleSynonym": {
+      "word": "máquina de moler",
+      "text": "Pusieron en marcha la máquina de moler."
+    }
+  },
+  "monasterio": {
+    "definition": "Edificio donde vive una comunidad religiosa siguiendo reglas comunes.",
+    "synonyms": [
+      "convento"
+    ],
+    "example": {
+      "word": "monasterio",
+      "text": "Visitó el monasterio."
+    },
+    "exampleSynonym": {
+      "word": "convento",
+      "text": "Visitó el convento."
+    }
+  },
+  "monedero": {
+    "definition": "Bolsa pequeña para guardar monedas.",
+    "synonyms": [
+      "portamonedas"
+    ],
+    "example": {
+      "word": "monedero",
+      "text": "Buscó el monedero."
+    },
+    "exampleSynonym": {
+      "word": "portamonedas",
+      "text": "Buscó el portamonedas."
+    }
+  },
+  "monitorizar": {
+    "definition": "Observar o medir cómo cambia algo durante un tiempo.",
+    "synonyms": [
+      "supervisar"
+    ],
+    "example": {
+      "word": "monitorizar",
+      "text": "Van a monitorizar el proceso."
+    },
+    "exampleSynonym": {
+      "word": "supervisar",
+      "text": "Van a supervisar el proceso."
+    }
+  },
+  "monologo": {
+    "definition": "Discurso en el que habla una sola persona.",
+    "synonyms": [
+      "soliloquio"
+    ],
+    "example": {
+      "word": "monólogo",
+      "text": "El actor recitó el monólogo."
+    },
+    "exampleSynonym": {
+      "word": "soliloquio",
+      "text": "El actor recitó el soliloquio."
+    }
+  },
+  "monsenor": {
+    "definition": "Título de honor que el papa da a ciertos sacerdotes.",
+    "synonyms": [
+      "título eclesiástico"
+    ],
+    "example": {
+      "word": "monseñor",
+      "text": "El texto menciona a monseñor Ruiz."
+    },
+    "exampleSynonym": {
+      "word": "título eclesiástico",
+      "text": "El texto menciona el título eclesiástico de Ruiz."
+    }
+  },
+  "monstruosidad": {
+    "definition": "Gran diferencia o desproporción en la forma de algo.",
+    "synonyms": [
+      "desproporción"
+    ],
+    "example": {
+      "word": "monstruosidad",
+      "text": "Describió la monstruosidad de la figura."
+    },
+    "exampleSynonym": {
+      "word": "desproporción",
+      "text": "Describió la desproporción de la figura."
+    }
+  },
+  "montada": {
+    "definition": "Pieza curva del freno que apoya la lengua del caballo.",
+    "synonyms": [
+      "pieza del freno"
+    ],
+    "example": {
+      "word": "montada",
+      "text": "Revisó la montada."
+    },
+    "exampleSynonym": {
+      "word": "pieza del freno",
+      "text": "Revisó la pieza del freno."
+    }
+  },
+  "monte": {
+    "definition": "Dificultad muy grande para resolver un asunto.",
+    "synonyms": [
+      "montaña"
+    ],
+    "example": {
+      "word": "monte",
+      "text": "La deuda era un monte de problemas."
+    },
+    "exampleSynonym": {
+      "word": "montaña",
+      "text": "La deuda era una montaña de problemas."
+    }
+  },
+  "monzon": {
+    "definition": "Viento que cambia de dirección según la estación del año.",
+    "synonyms": [
+      "viento estacional"
+    ],
+    "example": {
+      "word": "monzón",
+      "text": "Llegó el monzón."
+    },
+    "exampleSynonym": {
+      "word": "viento estacional",
+      "text": "Llegó el viento estacional."
+    }
+  },
+  "moqueta": {
+    "definition": "Tela gruesa usada para hacer alfombras y tapices.",
+    "synonyms": [
+      "tejido de alfombra"
+    ],
+    "example": {
+      "word": "moqueta",
+      "text": "La sala tiene moqueta."
+    },
+    "exampleSynonym": {
+      "word": "tejido de alfombra",
+      "text": "La sala tiene tejido de alfombra."
+    }
+  },
+  "morboso": {
+    "definition": "Relacionado con una enfermedad o capaz de causarla.",
+    "synonyms": [
+      "patológico"
+    ],
+    "example": {
+      "word": "morboso",
+      "text": "Estudió el proceso morboso."
+    },
+    "exampleSynonym": {
+      "word": "patológico",
+      "text": "Estudió el proceso patológico."
+    }
+  },
+  "mordaz": {
+    "definition": "Que corroe o desgasta una superficie.",
+    "synonyms": [
+      "corrosivo"
+    ],
+    "example": {
+      "word": "mordaz",
+      "text": "El texto describe un líquido mordaz."
+    },
+    "exampleSynonym": {
+      "word": "corrosivo",
+      "text": "El texto describe un líquido corrosivo."
+    }
+  },
+  "morena": {
+    "definition": "Pan integral con salvado, a menudo redondo.",
+    "synonyms": [
+      "pan integral"
+    ],
+    "example": {
+      "word": "morena",
+      "text": "Compró una morena."
+    },
+    "exampleSynonym": {
+      "word": "pan integral",
+      "text": "Compró un pan integral."
+    }
+  },
+  "morro": {
+    "definition": "Parte saliente de la cara de un animal. Incluye la nariz y la boca.",
+    "synonyms": [
+      "hocico"
+    ],
+    "example": {
+      "word": "morro",
+      "text": "El perro levantó el morro."
+    },
+    "exampleSynonym": {
+      "word": "hocico",
+      "text": "El perro levantó el hocico."
+    }
+  },
+  "mortaja": {
+    "definition": "Tela que envuelve el cuerpo de una persona muerta antes del entierro.",
+    "synonyms": [
+      "sudario"
+    ],
+    "example": {
+      "word": "mortaja",
+      "text": "Prepararon la mortaja."
+    },
+    "exampleSynonym": {
+      "word": "sudario",
+      "text": "Prepararon el sudario."
+    }
+  },
+  "movilizar": {
+    "definition": "Poner personas o recursos en marcha para una tarea.",
+    "synonyms": [
+      "activar"
+    ],
+    "example": {
+      "word": "movilizar",
+      "text": "Decidieron movilizar al equipo."
+    },
+    "exampleSynonym": {
+      "word": "activar",
+      "text": "Decidieron activar al equipo."
+    }
+  },
+  "mudar": {
+    "definition": "Cambiar algo de lugar, estado o aspecto.",
+    "synonyms": [
+      "cambiar"
+    ],
+    "example": {
+      "word": "mudar",
+      "text": "Decidieron mudar la fecha."
+    },
+    "exampleSynonym": {
+      "word": "cambiar",
+      "text": "Decidieron cambiar la fecha."
+    }
+  },
+  "mundano": {
+    "definition": "Relacionado con la vida diaria y sus placeres o relaciones sociales.",
+    "synonyms": [
+      "terrenal"
+    ],
+    "example": {
+      "word": "mundano",
+      "text": "Habló de asuntos mundanos."
+    },
+    "exampleSynonym": {
+      "word": "terrenal",
+      "text": "Habló de asuntos terrenales."
+    }
+  },
+  "mural": {
+    "definition": "Relacionado con un muro o una pared.",
+    "synonyms": [
+      "de pared"
+    ],
+    "example": {
+      "word": "mural",
+      "text": "Preparó una pintura mural."
+    },
+    "exampleSynonym": {
+      "word": "de pared",
+      "text": "Preparó una pintura de pared."
+    }
+  },
+  "musa": {
+    "definition": "Una de las nueve diosas griegas que inspiraban las artes y ciencias.",
+    "synonyms": [
+      "divinidad inspiradora"
+    ],
+    "example": {
+      "word": "musa",
+      "text": "El poeta invocó a la musa."
+    },
+    "exampleSynonym": {
+      "word": "divinidad inspiradora",
+      "text": "El poeta invocó a la divinidad inspiradora."
+    }
+  },
+  "nacer": {
+    "definition": "Empezar a vivir al salir del vientre o del huevo.",
+    "synonyms": [
+      "venir al mundo"
+    ],
+    "example": {
+      "word": "nacer",
+      "text": "La cría va a nacer."
+    },
+    "exampleSynonym": {
+      "word": "venir al mundo",
+      "text": "La cría va a venir al mundo."
+    }
+  },
+  "naciente": {
+    "definition": "Que empieza a existir o a mostrarse.",
+    "synonyms": [
+      "incipiente"
+    ],
+    "example": {
+      "word": "naciente",
+      "text": "Apoyaron la industria naciente."
+    },
+    "exampleSynonym": {
+      "word": "incipiente",
+      "text": "Apoyaron la industria incipiente."
+    }
+  },
+  "nacionalismo": {
+    "definition": "Identificación intensa con una nación y su historia.",
+    "synonyms": [
+      "identidad nacional"
+    ],
+    "example": {
+      "word": "nacionalismo",
+      "text": "Estudió el nacionalismo."
+    },
+    "exampleSynonym": {
+      "word": "identidad nacional",
+      "text": "Estudió la identidad nacional."
+    }
+  },
+  "nanotecnologia": {
+    "definition": "Tecnología que trabaja con materiales de tamaño extremadamente pequeño.",
+    "synonyms": [
+      "tecnología a nanoescala"
+    ],
+    "example": {
+      "word": "nanotecnología",
+      "text": "Estudia nanotecnología."
+    },
+    "exampleSynonym": {
+      "word": "tecnología a nanoescala",
+      "text": "Estudia tecnología a nanoescala."
+    }
+  },
+  "nao": {
+    "definition": "Embarcación antigua de gran tamaño.",
+    "synonyms": [
+      "nave antigua"
+    ],
+    "example": {
+      "word": "nao",
+      "text": "El dibujo muestra una nao."
+    },
+    "exampleSynonym": {
+      "word": "nave antigua",
+      "text": "El dibujo muestra una nave antigua."
+    }
+  },
+  "napa": {
+    "definition": "Capa uniforme de fibras textiles agrupadas.",
+    "synonyms": [
+      "capa de fibras"
+    ],
+    "example": {
+      "word": "napa",
+      "text": "Colocó una napa de algodón."
+    },
+    "exampleSynonym": {
+      "word": "capa de fibras",
+      "text": "Colocó una capa de fibras de algodón."
+    }
+  },
+  "narcisismo": {
+    "definition": "Satisfacción excesiva con las propias cualidades o logros.",
+    "synonyms": [
+      "vanidad"
+    ],
+    "example": {
+      "word": "narcisismo",
+      "text": "Criticó su narcisismo."
+    },
+    "exampleSynonym": {
+      "word": "vanidad",
+      "text": "Criticó su vanidad."
+    }
+  },
+  "nativo": {
+    "definition": "En minerales, que aparece libre sin mezclarse con otras sustancias.",
+    "synonyms": [
+      "sin combinar"
+    ],
+    "example": {
+      "word": "nativo",
+      "text": "Encontraron oro nativo."
+    },
+    "exampleSynonym": {
+      "word": "sin combinar",
+      "text": "Encontraron oro sin combinar."
+    }
+  },
+  "nato": {
+    "definition": "Que corresponde a alguien por el cargo que ocupa.",
+    "synonyms": [
+      "por su cargo"
+    ],
+    "example": {
+      "word": "nato",
+      "text": "Es miembro nato del consejo."
+    },
+    "exampleSynonym": {
+      "word": "por su cargo",
+      "text": "Es miembro del consejo por su cargo."
+    }
+  },
+  "naufragio": {
+    "definition": "Pérdida o hundimiento de una embarcación.",
+    "synonyms": [
+      "hundimiento"
+    ],
+    "example": {
+      "word": "naufragio",
+      "text": "La noticia habló del naufragio."
+    },
+    "exampleSynonym": {
+      "word": "hundimiento",
+      "text": "La noticia habló del hundimiento."
+    }
+  },
+  "negligente": {
+    "definition": "Que actúa sin prestar el cuidado necesario.",
+    "synonyms": [
+      "descuidado"
+    ],
+    "example": {
+      "word": "negligente",
+      "text": "Fue negligente al revisar el trabajo."
+    },
+    "exampleSynonym": {
+      "word": "descuidado",
+      "text": "Fue descuidado al revisar el trabajo."
+    }
+  },
+  "neumatico": {
+    "definition": "Cubierta de caucho con aire que se coloca en una rueda.",
+    "synonyms": [
+      "cubierta"
+    ],
+    "example": {
+      "word": "neumático",
+      "text": "Cambió el neumático."
+    },
+    "exampleSynonym": {
+      "word": "cubierta",
+      "text": "Cambió la cubierta."
+    }
+  },
+  "neural": {
+    "definition": "Relacionado con las neuronas y el sistema nervioso.",
+    "synonyms": [
+      "del sistema nervioso"
+    ],
+    "example": {
+      "word": "neural",
+      "text": "Estudió la actividad neural."
+    },
+    "exampleSynonym": {
+      "word": "del sistema nervioso",
+      "text": "Estudió la actividad del sistema nervioso."
+    }
+  },
+  "neurocirugia": {
+    "definition": "Parte de la medicina que opera el sistema nervioso.",
+    "synonyms": [
+      "cirugía del sistema nervioso"
+    ],
+    "example": {
+      "word": "neurocirugía",
+      "text": "Estudia neurocirugía."
+    },
+    "exampleSynonym": {
+      "word": "cirugía del sistema nervioso",
+      "text": "Estudia cirugía del sistema nervioso."
+    }
+  },
+  "neurotico": {
+    "definition": "Que siente ansiedad o preocupación de forma intensa.",
+    "synonyms": [
+      "ansioso"
+    ],
+    "example": {
+      "word": "neurótico",
+      "text": "Se mostró neurótico ante el cambio."
+    },
+    "exampleSynonym": {
+      "word": "ansioso",
+      "text": "Se mostró ansioso ante el cambio."
+    }
+  },
+  "nevado": {
+    "definition": "Cubierto de nieve.",
+    "synonyms": [
+      "cubierto de nieve"
+    ],
+    "example": {
+      "word": "nevado",
+      "text": "Vimos el monte nevado."
+    },
+    "exampleSynonym": {
+      "word": "cubierto de nieve",
+      "text": "Vimos el monte cubierto de nieve."
+    }
+  },
+  "nicho": {
+    "definition": "Hueco en un muro para colocar algo.",
+    "synonyms": [
+      "hornacina"
+    ],
+    "example": {
+      "word": "nicho",
+      "text": "La estatua está en un nicho."
+    },
+    "exampleSynonym": {
+      "word": "hornacina",
+      "text": "La estatua está en una hornacina."
+    }
+  },
+  "ninato": {
+    "definition": "Persona joven que se muestra presumida e inmadura.",
+    "synonyms": [
+      "mocoso"
+    ],
+    "example": {
+      "word": "ninato",
+      "text": "El personaje es un ninato."
+    },
+    "exampleSynonym": {
+      "word": "mocoso",
+      "text": "El personaje es un mocoso."
+    }
+  },
+  "ninez": {
+    "definition": "Etapa de la vida desde el nacimiento hasta la pubertad.",
+    "synonyms": [
+      "infancia"
+    ],
+    "example": {
+      "word": "niñez",
+      "text": "Recordó su niñez."
+    },
+    "exampleSynonym": {
+      "word": "infancia",
+      "text": "Recordó su infancia."
+    }
+  },
+  "niquel": {
+    "definition": "Metal plateado que se usa para fabricar algunas mezclas de metales.",
+    "synonyms": [
+      "metal plateado"
+    ],
+    "example": {
+      "word": "níquel",
+      "text": "La pieza contiene níquel."
+    },
+    "exampleSynonym": {
+      "word": "metal plateado",
+      "text": "La pieza contiene metal plateado."
+    }
+  },
+  "nitrogeno": {
+    "definition": "Elemento químico gaseoso cuyo símbolo es N.",
+    "synonyms": [
+      "nitrógeno elemental"
+    ],
+    "example": {
+      "word": "nitrógeno",
+      "text": "El aire contiene nitrógeno."
+    },
+    "exampleSynonym": {
+      "word": "nitrógeno elemental",
+      "text": "El aire contiene nitrógeno elemental."
+    }
+  },
+  "nomada": {
+    "definition": "Persona o pueblo que cambia de lugar donde vive.",
+    "synonyms": [
+      "nómade"
+    ],
+    "example": {
+      "word": "nómada",
+      "text": "El relato habla de un pueblo nómada."
+    },
+    "exampleSynonym": {
+      "word": "nómade",
+      "text": "El relato habla de un pueblo nómade."
+    }
+  },
+  "non": {
+    "definition": "Número que no se divide exactamente entre dos.",
+    "synonyms": [
+      "impar"
+    ],
+    "example": {
+      "word": "non",
+      "text": "El siete es non."
+    },
+    "exampleSynonym": {
+      "word": "impar",
+      "text": "El siete es impar."
+    }
+  }
+}
