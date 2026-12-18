@@ -255118,9 +255118,7 @@
   },
   {
     "entry": "timar-deceive-with-promises",
-    "remove": [
-      "embolatar"
-    ],
+    "remove": [],
     "set": {}
   },
   {
@@ -256100,9 +256098,7 @@
   },
   {
     "entry": "tifo-estadio",
-    "remove": [
-      "pancarta gigante"
-    ],
+    "remove": [],
     "set": {
       "definition": "En fútbol español, imagen de gran superficie que los hinchas componen en la grada con cartulinas de colores, globos, pancartas y otros elementos.",
       "synonyms": [
