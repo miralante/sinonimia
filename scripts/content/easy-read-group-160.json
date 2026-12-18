@@ -1,0 +1,1402 @@
+{
+  "rococo": {
+    "definition": "Estilo artístico del siglo XVIII, con curvas y decoración abundante.",
+    "synonyms": [
+      "estilo ornamental del siglo XVIII"
+    ],
+    "example": {
+      "word": "rococó",
+      "text": "Estudió el rococó."
+    },
+    "exampleSynonym": {
+      "word": "estilo ornamental del siglo XVIII",
+      "text": "Estudió el estilo ornamental del siglo XVIII."
+    }
+  },
+  "trasvasar": {
+    "definition": "Pasar un líquido de un recipiente a otro.",
+    "synonyms": [
+      "pasar el agua a otro recipiente"
+    ],
+    "example": {
+      "word": "trasvasar",
+      "text": "Va a trasvasar el agua."
+    },
+    "exampleSynonym": {
+      "word": "pasar el agua a otro recipiente",
+      "text": "Va a pasar el agua a otro recipiente."
+    }
+  },
+  "traumatizar": {
+    "definition": "Causar un daño emocional que puede durar mucho tiempo.",
+    "synonyms": [
+      "afectarlo profundamente"
+    ],
+    "example": {
+      "word": "traumatizar",
+      "text": "La experiencia pudo traumatizarlo."
+    },
+    "exampleSynonym": {
+      "word": "afectarlo profundamente",
+      "text": "La experiencia pudo afectarlo profundamente."
+    }
+  },
+  "traumatologico": {
+    "definition": "Relacionado con la medicina que trata lesiones de huesos y articulaciones.",
+    "synonyms": [
+      "de traumatología"
+    ],
+    "example": {
+      "word": "traumatológico",
+      "text": "Visitó el centro traumatológico."
+    },
+    "exampleSynonym": {
+      "word": "de traumatología",
+      "text": "Visitó el centro de traumatología."
+    }
+  },
+  "travestir": {
+    "definition": "Vestir a alguien con ropa asociada a otro género.",
+    "synonyms": [
+      "vestir al personaje con ropa de otro género"
+    ],
+    "example": {
+      "word": "travestir",
+      "text": "El texto habla de travestir al personaje."
+    },
+    "exampleSynonym": {
+      "word": "vestir al personaje con ropa de otro género",
+      "text": "El texto habla de vestir al personaje con ropa de otro género."
+    }
+  },
+  "trazabilidad": {
+    "definition": "Posibilidad de seguir el origen y recorrido de un producto o proceso.",
+    "synonyms": [
+      "capacidad de rastreo"
+    ],
+    "example": {
+      "word": "trazabilidad",
+      "text": "Estudió la trazabilidad del producto."
+    },
+    "exampleSynonym": {
+      "word": "capacidad de rastreo",
+      "text": "Estudió la capacidad de rastreo del producto."
+    }
+  },
+  "trebejar": {
+    "definition": "Moverse mientras se juega.",
+    "synonyms": [
+      "juguetear"
+    ],
+    "example": {
+      "word": "trebejar",
+      "text": "Los niños salieron a trebejar."
+    },
+    "exampleSynonym": {
+      "word": "juguetear",
+      "text": "Los niños salieron a juguetear."
+    }
+  },
+  "trebejo": {
+    "definition": "Instrumento sencillo para realizar un trabajo.",
+    "synonyms": [
+      "utensilio"
+    ],
+    "example": {
+      "word": "trebejo",
+      "text": "Guardó el trebejo."
+    },
+    "exampleSynonym": {
+      "word": "utensilio",
+      "text": "Guardó el utensilio."
+    }
+  },
+  "treceavo": {
+    "definition": "Cada una de las trece partes iguales de un todo.",
+    "synonyms": [
+      "treceava parte"
+    ],
+    "example": {
+      "word": "treceavo",
+      "text": "Tomó un treceavo del total."
+    },
+    "exampleSynonym": {
+      "word": "treceava parte",
+      "text": "Tomó una treceava parte del total."
+    }
+  },
+  "treintavo": {
+    "definition": "Cada una de las treinta partes iguales de un todo.",
+    "synonyms": [
+      "trigésima parte"
+    ],
+    "example": {
+      "word": "treintavo",
+      "text": "Tomó un treintavo del total."
+    },
+    "exampleSynonym": {
+      "word": "trigésima parte",
+      "text": "Tomó una trigésima parte del total."
+    }
+  },
+  "tremedal": {
+    "definition": "Terreno húmedo y blando que tiembla al pisarlo.",
+    "synonyms": [
+      "suelo pantanoso"
+    ],
+    "example": {
+      "word": "tremedal",
+      "text": "Cruzaron el tremedal."
+    },
+    "exampleSynonym": {
+      "word": "suelo pantanoso",
+      "text": "Cruzaron el suelo pantanoso."
+    }
+  },
+  "trementina": {
+    "definition": "Líquido resinoso que sirve para diluir pintura.",
+    "synonyms": [
+      "aguarrás"
+    ],
+    "example": {
+      "word": "trementina",
+      "text": "Compró trementina para pintar."
+    },
+    "exampleSynonym": {
+      "word": "aguarrás",
+      "text": "Compró aguarrás para pintar."
+    }
+  },
+  "tremolar": {
+    "definition": "Hacer que una bandera ondee en el aire.",
+    "synonyms": [
+      "ondear"
+    ],
+    "example": {
+      "word": "tremolar",
+      "text": "Vieron tremolar la bandera."
+    },
+    "exampleSynonym": {
+      "word": "ondear",
+      "text": "Vieron ondear la bandera."
+    }
+  },
+  "tremolina": {
+    "definition": "Movimiento fuerte y ruidoso del aire.",
+    "synonyms": [
+      "ventolera"
+    ],
+    "example": {
+      "word": "tremolina",
+      "text": "Llegó una tremolina."
+    },
+    "exampleSynonym": {
+      "word": "ventolera",
+      "text": "Llegó una ventolera."
+    }
+  },
+  "tremor": {
+    "definition": "Movimiento pequeño y repetido de una parte del cuerpo.",
+    "synonyms": [
+      "temblor"
+    ],
+    "example": {
+      "word": "tremor",
+      "text": "Notó un tremor en la mano."
+    },
+    "exampleSynonym": {
+      "word": "temblor",
+      "text": "Notó un temblor en la mano."
+    }
+  },
+  "trepidar": {
+    "definition": "Temblar con fuerza por una vibración.",
+    "synonyms": [
+      "vibrar"
+    ],
+    "example": {
+      "word": "trepidar",
+      "text": "El suelo empezó a trepidar."
+    },
+    "exampleSynonym": {
+      "word": "vibrar",
+      "text": "El suelo empezó a vibrar."
+    }
+  },
+  "tresbolillo": {
+    "definition": "Colocación alternada de elementos que forman triángulos.",
+    "synonyms": [
+      "patrón triangular"
+    ],
+    "example": {
+      "word": "tresbolillo",
+      "text": "Plantaron los árboles al tresbolillo."
+    },
+    "exampleSynonym": {
+      "word": "patrón triangular",
+      "text": "Plantaron los árboles en un patrón triangular."
+    }
+  },
+  "tresna": {
+    "definition": "Rastro que deja alguien o algo al pasar.",
+    "synonyms": [
+      "rastro"
+    ],
+    "example": {
+      "word": "tresna",
+      "text": "Buscó la tresna en el camino."
+    },
+    "exampleSynonym": {
+      "word": "rastro",
+      "text": "Buscó el rastro en el camino."
+    }
+  },
+  "tresnar": {
+    "definition": "Antiguamente, arrastrar. En Asturias, arreglar algo con cuidado.",
+    "synonyms": [
+      "arrastrar"
+    ],
+    "example": {
+      "word": "tresnar",
+      "text": "El texto usa tresnar por arrastrar."
+    },
+    "exampleSynonym": {
+      "word": "arrastrar",
+      "text": "El texto usa arrastrar en ese sentido."
+    }
+  },
+  "tricromia": {
+    "definition": "Impresión en color hecha con tres tintas básicas.",
+    "synonyms": [
+      "impresión a tres colores"
+    ],
+    "example": {
+      "word": "tricromía",
+      "text": "Aprendió sobre tricromía."
+    },
+    "exampleSynonym": {
+      "word": "impresión a tres colores",
+      "text": "Aprendió sobre la impresión a tres colores."
+    }
+  },
+  "triduo": {
+    "definition": "Tres días dedicados a una celebración o práctica religiosa.",
+    "synonyms": [
+      "devoción de tres días"
+    ],
+    "example": {
+      "word": "triduo",
+      "text": "Participó en el triduo."
+    },
+    "exampleSynonym": {
+      "word": "devoción de tres días",
+      "text": "Participó en la devoción de tres días."
+    }
+  },
+  "trigueno": {
+    "definition": "De color parecido al trigo maduro.",
+    "synonyms": [
+      "dorado oscuro"
+    ],
+    "example": {
+      "word": "trigueño",
+      "text": "Tenía un tono trigueño."
+    },
+    "exampleSynonym": {
+      "word": "dorado oscuro",
+      "text": "Tenía un tono dorado oscuro."
+    }
+  },
+  "trilito": {
+    "definition": "Monumento de dos piedras verticales y una horizontal encima.",
+    "synonyms": [
+      "monumento de tres piedras"
+    ],
+    "example": {
+      "word": "trilito",
+      "text": "Dibujó un trilito."
+    },
+    "exampleSynonym": {
+      "word": "monumento de tres piedras",
+      "text": "Dibujó un monumento de tres piedras."
+    }
+  },
+  "trilladora": {
+    "definition": "Máquina que separa el grano de la paja.",
+    "synonyms": [
+      "máquina trilladora"
+    ],
+    "example": {
+      "word": "trilladora",
+      "text": "Llegó la trilladora al campo."
+    },
+    "exampleSynonym": {
+      "word": "máquina trilladora",
+      "text": "Llegó la máquina trilladora al campo."
+    }
+  },
+  "trillar": {
+    "definition": "Separar el grano del cereal de la paja.",
+    "synonyms": [
+      "separar el grano de la paja"
+    ],
+    "example": {
+      "word": "trillar",
+      "text": "Empezaron a trillar el cereal."
+    },
+    "exampleSynonym": {
+      "word": "separar el grano de la paja",
+      "text": "Empezaron a separar el grano de la paja."
+    }
+  },
+  "trillo": {
+    "definition": "Herramienta para separar el grano de la paja.",
+    "synonyms": [
+      "instrumento de trilla"
+    ],
+    "example": {
+      "word": "trillo",
+      "text": "Guardó el trillo."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de trilla",
+      "text": "Guardó el instrumento de trilla."
+    }
+  },
+  "tripartir": {
+    "definition": "Dividir algo en tres partes.",
+    "synonyms": [
+      "dividir en tres"
+    ],
+    "example": {
+      "word": "tripartir",
+      "text": "Decidieron tripartir el terreno."
+    },
+    "exampleSynonym": {
+      "word": "dividir en tres",
+      "text": "Decidieron dividir en tres el terreno."
+    }
+  },
+  "triptico": {
+    "definition": "Obra formada por tres paneles unidos.",
+    "synonyms": [
+      "obra de tres paneles"
+    ],
+    "example": {
+      "word": "tríptico",
+      "text": "Vieron un tríptico."
+    },
+    "exampleSynonym": {
+      "word": "obra de tres paneles",
+      "text": "Vieron una obra de tres paneles."
+    }
+  },
+  "triptongar": {
+    "definition": "Pronunciar tres vocales en una misma sílaba.",
+    "synonyms": [
+      "formar un triptongo"
+    ],
+    "example": {
+      "word": "triptongar",
+      "text": "Aprendió a triptongar."
+    },
+    "exampleSynonym": {
+      "word": "formar un triptongo",
+      "text": "Aprendió a formar un triptongo."
+    }
+  },
+  "triptongo": {
+    "definition": "Tres vocales que se pronuncian en una misma sílaba.",
+    "synonyms": [
+      "grupo de tres vocales"
+    ],
+    "example": {
+      "word": "triptongo",
+      "text": "Buscó un triptongo en la palabra."
+    },
+    "exampleSynonym": {
+      "word": "grupo de tres vocales",
+      "text": "Buscó un grupo de tres vocales en la palabra."
+    }
+  },
+  "triquinuela": {
+    "definition": "Truco para conseguir algo o evitar una dificultad.",
+    "synonyms": [
+      "artimaña"
+    ],
+    "example": {
+      "word": "triquiñuela",
+      "text": "Usó una triquiñuela."
+    },
+    "exampleSynonym": {
+      "word": "artimaña",
+      "text": "Usó una artimaña."
+    }
+  },
+  "triunfalismo": {
+    "definition": "Forma exageradamente optimista de presentar los propios éxitos.",
+    "synonyms": [
+      "optimismo exagerado"
+    ],
+    "example": {
+      "word": "triunfalismo",
+      "text": "Criticó el triunfalismo del equipo."
+    },
+    "exampleSynonym": {
+      "word": "optimismo exagerado",
+      "text": "Criticó el optimismo exagerado del equipo."
+    }
+  },
+  "triunvirato": {
+    "definition": "En la antigua Roma, gobierno compartido por tres personas.",
+    "synonyms": [
+      "gobierno de tres personas"
+    ],
+    "example": {
+      "word": "triunvirato",
+      "text": "Estudió el triunvirato."
+    },
+    "exampleSynonym": {
+      "word": "gobierno de tres personas",
+      "text": "Estudió el gobierno de tres personas."
+    }
+  },
+  "trivialidad": {
+    "definition": "Cosa de poca importancia.",
+    "synonyms": [
+      "nimiedad"
+    ],
+    "example": {
+      "word": "trivialidad",
+      "text": "Discutieron por una trivialidad."
+    },
+    "exampleSynonym": {
+      "word": "nimiedad",
+      "text": "Discutieron por una nimiedad."
+    }
+  },
+  "troj": {
+    "definition": "Compartimento para guardar granos y otros frutos.",
+    "synonyms": [
+      "troje"
+    ],
+    "example": {
+      "word": "troj",
+      "text": "Guardó el grano en la troj."
+    },
+    "exampleSynonym": {
+      "word": "troje",
+      "text": "Guardó el grano en la troje."
+    }
+  },
+  "troje": {
+    "definition": "Espacio dividido para guardar cereales y otros frutos.",
+    "synonyms": [
+      "bodega"
+    ],
+    "example": {
+      "word": "troje",
+      "text": "Llenó la troje de grano."
+    },
+    "exampleSynonym": {
+      "word": "bodega",
+      "text": "Llenó la bodega de grano."
+    }
+  },
+  "tromba": {
+    "definition": "Columna de agua que gira y se eleva desde el mar.",
+    "synonyms": [
+      "manga marina"
+    ],
+    "example": {
+      "word": "tromba",
+      "text": "Vieron una tromba."
+    },
+    "exampleSynonym": {
+      "word": "manga marina",
+      "text": "Vieron una manga marina."
+    }
+  },
+  "trompicon": {
+    "definition": "Tropezón o pérdida breve del equilibrio al caminar.",
+    "synonyms": [
+      "traspié"
+    ],
+    "example": {
+      "word": "trompicón",
+      "text": "Dio un trompicón en el camino."
+    },
+    "exampleSynonym": {
+      "word": "traspié",
+      "text": "Dio un traspié en el camino."
+    }
+  },
+  "tronada": {
+    "definition": "Tormenta con truenos.",
+    "synonyms": [
+      "tormenta"
+    ],
+    "example": {
+      "word": "tronada",
+      "text": "Llegó una tronada."
+    },
+    "exampleSynonym": {
+      "word": "tormenta",
+      "text": "Llegó una tormenta."
+    }
+  },
+  "troposfera": {
+    "definition": "Capa baja de la atmósfera donde ocurre la mayoría del tiempo meteorológico.",
+    "synonyms": [
+      "capa inferior de la atmósfera"
+    ],
+    "example": {
+      "word": "troposfera",
+      "text": "Estudió la troposfera."
+    },
+    "exampleSynonym": {
+      "word": "capa inferior de la atmósfera",
+      "text": "Estudió la capa inferior de la atmósfera."
+    }
+  },
+  "trucar": {
+    "definition": "Cambiar algo para que parezca distinto o engañe.",
+    "synonyms": [
+      "manipular"
+    ],
+    "example": {
+      "word": "trucar",
+      "text": "Intentó trucar la imagen."
+    },
+    "exampleSynonym": {
+      "word": "manipular",
+      "text": "Intentó manipular la imagen."
+    }
+  },
+  "truhan": {
+    "definition": "Persona sin vergüenza que engaña para sacar provecho.",
+    "synonyms": [
+      "pícaro"
+    ],
+    "example": {
+      "word": "truhán",
+      "text": "El cuento presenta a un truhán."
+    },
+    "exampleSynonym": {
+      "word": "pícaro",
+      "text": "El cuento presenta a un pícaro."
+    }
+  },
+  "truhaneria": {
+    "definition": "Engaño o picardía propios de un truhán.",
+    "synonyms": [
+      "picardía"
+    ],
+    "example": {
+      "word": "truhanería",
+      "text": "Descubrió su truhanería."
+    },
+    "exampleSynonym": {
+      "word": "picardía",
+      "text": "Descubrió su picardía."
+    }
+  },
+  "truismo": {
+    "definition": "Verdad tan evidente que apenas hace falta decirla.",
+    "synonyms": [
+      "verdad evidente"
+    ],
+    "example": {
+      "word": "truismo",
+      "text": "El texto repite un truismo."
+    },
+    "exampleSynonym": {
+      "word": "verdad evidente",
+      "text": "El texto repite una verdad evidente."
+    }
+  },
+  "tufarada": {
+    "definition": "Olor fuerte y desagradable que aparece de repente.",
+    "synonyms": [
+      "hedor repentino"
+    ],
+    "example": {
+      "word": "tufarada",
+      "text": "Percibió una tufarada."
+    },
+    "exampleSynonym": {
+      "word": "hedor repentino",
+      "text": "Percibió un hedor repentino."
+    }
+  },
+  "tufo": {
+    "definition": "Gas que sale al fermentar o quemarse mal un combustible.",
+    "synonyms": [
+      "emanación"
+    ],
+    "example": {
+      "word": "tufo",
+      "text": "Notó el tufo del combustible."
+    },
+    "exampleSynonym": {
+      "word": "emanación",
+      "text": "Notó la emanación del combustible."
+    }
+  },
+  "tul": {
+    "definition": "Tela muy fina y transparente, usada en velos y adornos.",
+    "synonyms": [
+      "tela de malla fina"
+    ],
+    "example": {
+      "word": "tul",
+      "text": "Compró tul para el velo."
+    },
+    "exampleSynonym": {
+      "word": "tela de malla fina",
+      "text": "Compró tela de malla fina para el velo."
+    }
+  },
+  "tulio": {
+    "definition": "Metal de símbolo Tm y número atómico 69.",
+    "synonyms": [
+      "elemento Tm"
+    ],
+    "example": {
+      "word": "tulio",
+      "text": "Leyó sobre el tulio."
+    },
+    "exampleSynonym": {
+      "word": "elemento Tm",
+      "text": "Leyó sobre el elemento Tm."
+    }
+  },
+  "tulipa": {
+    "definition": "Pantalla de vidrio con forma de tulipán que cubre una lámpara.",
+    "synonyms": [
+      "pantalla de vidrio"
+    ],
+    "example": {
+      "word": "tulipa",
+      "text": "Cambió la tulipa de la lámpara."
+    },
+    "exampleSynonym": {
+      "word": "pantalla de vidrio",
+      "text": "Cambió la pantalla de vidrio de la lámpara."
+    }
+  },
+  "tullidez": {
+    "definition": "Dificultad para mover el cuerpo o una de sus partes.",
+    "synonyms": [
+      "movilidad reducida"
+    ],
+    "example": {
+      "word": "tullidez",
+      "text": "El relato menciona su tullidez."
+    },
+    "exampleSynonym": {
+      "word": "movilidad reducida",
+      "text": "El relato menciona su movilidad reducida."
+    }
+  },
+  "tumbona": {
+    "definition": "Silla que se puede reclinar para descansar.",
+    "synonyms": [
+      "silla reclinable"
+    ],
+    "example": {
+      "word": "tumbona",
+      "text": "Se sentó en la tumbona."
+    },
+    "exampleSynonym": {
+      "word": "silla reclinable",
+      "text": "Se sentó en la silla reclinable."
+    }
+  },
+  "tumefacto": {
+    "definition": "Hinchado por una lesión u otra causa.",
+    "synonyms": [
+      "hinchado"
+    ],
+    "example": {
+      "word": "tumefacto",
+      "text": "Tenía el tobillo tumefacto."
+    },
+    "exampleSynonym": {
+      "word": "hinchado",
+      "text": "Tenía el tobillo hinchado."
+    }
+  },
+  "tumulo": {
+    "definition": "Sepulcro que sobresale del suelo.",
+    "synonyms": [
+      "sepulcro elevado"
+    ],
+    "example": {
+      "word": "túmulo",
+      "text": "Visitaron el túmulo."
+    },
+    "exampleSynonym": {
+      "word": "sepulcro elevado",
+      "text": "Visitaron el sepulcro elevado."
+    }
+  },
+  "tun": {
+    "definition": "Periodo de 360 días en el calendario maya.",
+    "synonyms": [
+      "periodo de 360 días"
+    ],
+    "example": {
+      "word": "tun",
+      "text": "El texto menciona un tun."
+    },
+    "exampleSynonym": {
+      "word": "periodo de 360 días",
+      "text": "El texto menciona un periodo de 360 días."
+    }
+  },
+  "tunante": {
+    "definition": "Persona astuta que engaña para sacar provecho.",
+    "synonyms": [
+      "pícaro"
+    ],
+    "example": {
+      "word": "tunante",
+      "text": "Lo llamó tunante."
+    },
+    "exampleSynonym": {
+      "word": "pícaro",
+      "text": "Lo llamó pícaro."
+    }
+  },
+  "tuneladora": {
+    "definition": "Máquina que excava túneles bajo tierra.",
+    "synonyms": [
+      "máquina excavadora de túneles"
+    ],
+    "example": {
+      "word": "tuneladora",
+      "text": "Llegó la tuneladora."
+    },
+    "exampleSynonym": {
+      "word": "máquina excavadora de túneles",
+      "text": "Llegó la máquina excavadora de túneles."
+    }
+  },
+  "tunicado": {
+    "definition": "Cubierto por una capa que envuelve el cuerpo, en plantas o animales.",
+    "synonyms": [
+      "envuelto en una túnica"
+    ],
+    "example": {
+      "word": "tunicado",
+      "text": "Observó un animal tunicado."
+    },
+    "exampleSynonym": {
+      "word": "envuelto en una túnica",
+      "text": "Observó un animal envuelto en una túnica."
+    }
+  },
+  "tupe": {
+    "definition": "Mechón de pelo levantado sobre la frente.",
+    "synonyms": [
+      "copete"
+    ],
+    "example": {
+      "word": "tupé",
+      "text": "Se peinó el tupé."
+    },
+    "exampleSynonym": {
+      "word": "copete",
+      "text": "Se peinó el copete."
+    }
+  },
+  "tupir": {
+    "definition": "Rellenar espacios juntando las partes de algo.",
+    "synonyms": [
+      "compactar"
+    ],
+    "example": {
+      "word": "tupir",
+      "text": "Van a tupir la tierra."
+    },
+    "exampleSynonym": {
+      "word": "compactar",
+      "text": "Van a compactar la tierra."
+    }
+  },
+  "turbamulta": {
+    "definition": "Grupo grande de personas que se mueve sin orden.",
+    "synonyms": [
+      "tropel"
+    ],
+    "example": {
+      "word": "turbamulta",
+      "text": "Pasó una turbamulta."
+    },
+    "exampleSynonym": {
+      "word": "tropel",
+      "text": "Pasó un tropel."
+    }
+  },
+  "turbion": {
+    "definition": "Lluvia fuerte y repentina que dura poco.",
+    "synonyms": [
+      "aguacero"
+    ],
+    "example": {
+      "word": "turbión",
+      "text": "Llegó un turbión."
+    },
+    "exampleSynonym": {
+      "word": "aguacero",
+      "text": "Llegó un aguacero."
+    }
+  },
+  "turibulo": {
+    "definition": "Recipiente para quemar incienso en ceremonias.",
+    "synonyms": [
+      "incensario"
+    ],
+    "example": {
+      "word": "turíbulo",
+      "text": "El texto menciona el turíbulo."
+    },
+    "exampleSynonym": {
+      "word": "incensario",
+      "text": "El texto menciona el incensario."
+    }
+  },
+  "turqui": {
+    "definition": "De color azul oscuro.",
+    "synonyms": [
+      "azul marino"
+    ],
+    "example": {
+      "word": "turquí",
+      "text": "Eligió un tono turquí."
+    },
+    "exampleSynonym": {
+      "word": "azul marino",
+      "text": "Eligió un tono azul marino."
+    }
+  },
+  "turrar": {
+    "definition": "Tostar o asar algo sobre brasas.",
+    "synonyms": [
+      "asar"
+    ],
+    "example": {
+      "word": "turrar",
+      "text": "Quiso turrar el alimento."
+    },
+    "exampleSynonym": {
+      "word": "asar",
+      "text": "Quiso asar el alimento."
+    }
+  },
+  "turron": {
+    "definition": "Dulce hecho con azúcar y frutos secos, a menudo con miel.",
+    "synonyms": [
+      "dulce de almendra"
+    ],
+    "example": {
+      "word": "turrón",
+      "text": "Compró turrón de almendra."
+    },
+    "exampleSynonym": {
+      "word": "dulce de almendra",
+      "text": "Compró un dulce de almendra."
+    }
+  },
+  "turulato": {
+    "definition": "Muy aturdido o sorprendido.",
+    "synonyms": [
+      "atónito"
+    ],
+    "example": {
+      "word": "turulato",
+      "text": "Se quedó turulato."
+    },
+    "exampleSynonym": {
+      "word": "atónito",
+      "text": "Se quedó atónito."
+    }
+  },
+  "tutorar": {
+    "definition": "Poner un soporte a una planta para mantenerla erguida.",
+    "synonyms": [
+      "apuntalar"
+    ],
+    "example": {
+      "word": "tutorar",
+      "text": "Van a tutorar la planta."
+    },
+    "exampleSynonym": {
+      "word": "apuntalar",
+      "text": "Van a apuntalar la planta."
+    }
+  },
+  "ubicuidad": {
+    "definition": "Presencia en todas partes al mismo tiempo.",
+    "synonyms": [
+      "presencia generalizada"
+    ],
+    "example": {
+      "word": "ubicuidad",
+      "text": "Habló de la ubicuidad del personaje."
+    },
+    "exampleSynonym": {
+      "word": "presencia generalizada",
+      "text": "Habló de la presencia generalizada del personaje."
+    }
+  },
+  "ucronia": {
+    "definition": "Relato que imagina una historia distinta a partir de otro hecho.",
+    "synonyms": [
+      "historia alternativa"
+    ],
+    "example": {
+      "word": "ucronía",
+      "text": "Leyó una ucronía."
+    },
+    "exampleSynonym": {
+      "word": "historia alternativa",
+      "text": "Leyó una historia alternativa."
+    }
+  },
+  "ufania": {
+    "definition": "Orgullo o presunción por uno mismo.",
+    "synonyms": [
+      "presunción"
+    ],
+    "example": {
+      "word": "ufanía",
+      "text": "Le molestó su ufanía."
+    },
+    "exampleSynonym": {
+      "word": "presunción",
+      "text": "Le molestó su presunción."
+    }
+  },
+  "ufologia": {
+    "definition": "Estudio de relatos sobre objetos voladores no identificados.",
+    "synonyms": [
+      "investigación de ovnis"
+    ],
+    "example": {
+      "word": "ufología",
+      "text": "Leyó sobre ufología."
+    },
+    "exampleSynonym": {
+      "word": "investigación de ovnis",
+      "text": "Leyó sobre la investigación de ovnis."
+    }
+  },
+  "ulema": {
+    "definition": "Especialista musulmán en religión y derecho.",
+    "synonyms": [
+      "erudito islámico"
+    ],
+    "example": {
+      "word": "ulema",
+      "text": "El relato cita a un ulema."
+    },
+    "exampleSynonym": {
+      "word": "erudito islámico",
+      "text": "El relato cita a un erudito islámico."
+    }
+  },
+  "ultraismo": {
+    "definition": "Movimiento literario que buscó renovar la poesía con imágenes nuevas.",
+    "synonyms": [
+      "vanguardismo literario"
+    ],
+    "example": {
+      "word": "ultraísmo",
+      "text": "Estudió el ultraísmo."
+    },
+    "exampleSynonym": {
+      "word": "vanguardismo literario",
+      "text": "Estudió ese movimiento de vanguardismo literario."
+    }
+  },
+  "ulular": {
+    "definition": "Emitir sonidos largos parecidos a aullidos.",
+    "synonyms": [
+      "aullar"
+    ],
+    "example": {
+      "word": "ulular",
+      "text": "Se oyó ulular al viento."
+    },
+    "exampleSynonym": {
+      "word": "aullar",
+      "text": "Se oyó aullar al viento."
+    }
+  },
+  "umbra": {
+    "definition": "Parte más oscura de una sombra.",
+    "synonyms": [
+      "sombra central"
+    ],
+    "example": {
+      "word": "umbra",
+      "text": "Estudió la umbra del eclipse."
+    },
+    "exampleSynonym": {
+      "word": "sombra central",
+      "text": "Estudió la sombra central del eclipse."
+    }
+  },
+  "umbria": {
+    "definition": "Parte del terreno que permanece casi siempre en sombra.",
+    "synonyms": [
+      "zona sombreada"
+    ],
+    "example": {
+      "word": "umbría",
+      "text": "Cruzaron la umbría."
+    },
+    "exampleSynonym": {
+      "word": "zona sombreada",
+      "text": "Cruzaron la zona sombreada."
+    }
+  },
+  "undecagono": {
+    "definition": "Figura plana de once lados.",
+    "synonyms": [
+      "endecágono"
+    ],
+    "example": {
+      "word": "undecágono",
+      "text": "Dibujó un undecágono."
+    },
+    "exampleSynonym": {
+      "word": "endecágono",
+      "text": "Dibujó un endecágono."
+    }
+  },
+  "unguis": {
+    "definition": "Hueso pequeño de la órbita del ojo, junto al conducto lagrimal.",
+    "synonyms": [
+      "hueso lagrimal"
+    ],
+    "example": {
+      "word": "unguis",
+      "text": "Señaló el unguis."
+    },
+    "exampleSynonym": {
+      "word": "hueso lagrimal",
+      "text": "Señaló el hueso lagrimal."
+    }
+  },
+  "uniformidad": {
+    "definition": "Igualdad o semejanza entre varias cosas.",
+    "synonyms": [
+      "semejanza"
+    ],
+    "example": {
+      "word": "uniformidad",
+      "text": "Observó la uniformidad del color."
+    },
+    "exampleSynonym": {
+      "word": "semejanza",
+      "text": "Observó la semejanza del color."
+    }
+  },
+  "unero": {
+    "definition": "Inflamación de la piel junto a la raíz de una uña.",
+    "synonyms": [
+      "paroniquia"
+    ],
+    "example": {
+      "word": "unero",
+      "text": "El médico observó un unero."
+    },
+    "exampleSynonym": {
+      "word": "paroniquia",
+      "text": "El médico observó una paroniquia."
+    }
+  },
+  "urdimbre": {
+    "definition": "Hilos largos que se cruzan con otros al tejer una tela.",
+    "synonyms": [
+      "hilos longitudinales"
+    ],
+    "example": {
+      "word": "urdimbre",
+      "text": "Señaló la urdimbre de la tela."
+    },
+    "exampleSynonym": {
+      "word": "hilos longitudinales",
+      "text": "Señaló los hilos longitudinales de la tela."
+    }
+  },
+  "urdir": {
+    "definition": "Preparar los hilos largos de una tela antes de tejerla.",
+    "synonyms": [
+      "preparar los hilos"
+    ],
+    "example": {
+      "word": "urdir",
+      "text": "Va a urdir la tela."
+    },
+    "exampleSynonym": {
+      "word": "preparar los hilos",
+      "text": "Va a preparar los hilos de la tela."
+    }
+  },
+  "usurpar": {
+    "definition": "Tomar sin derecho una propiedad, un cargo o una función ajenos.",
+    "synonyms": [
+      "apropiarse"
+    ],
+    "example": {
+      "word": "usurpar",
+      "text": "Intentó usurpar el cargo."
+    },
+    "exampleSynonym": {
+      "word": "apropiarse",
+      "text": "Intentó apropiarse del cargo."
+    }
+  },
+  "uvular": {
+    "definition": "Relacionado con la úvula, parte del fondo de la boca.",
+    "synonyms": [
+      "de la úvula"
+    ],
+    "example": {
+      "word": "uvular",
+      "text": "Estudió el sonido uvular."
+    },
+    "exampleSynonym": {
+      "word": "de la úvula",
+      "text": "Estudió el sonido de la úvula."
+    }
+  },
+  "vadeador": {
+    "definition": "Prenda impermeable que cubre las piernas para entrar en el agua.",
+    "synonyms": [
+      "ropa impermeable para vadear"
+    ],
+    "example": {
+      "word": "vadeador",
+      "text": "Se puso el vadeador."
+    },
+    "exampleSynonym": {
+      "word": "ropa impermeable para vadear",
+      "text": "Se puso la ropa impermeable para vadear."
+    }
+  },
+  "vaguada": {
+    "definition": "Parte más baja de un valle, por donde suele correr el agua.",
+    "synonyms": [
+      "zona baja del valle"
+    ],
+    "example": {
+      "word": "vaguada",
+      "text": "Cruzaron la vaguada."
+    },
+    "exampleSynonym": {
+      "word": "zona baja del valle",
+      "text": "Cruzaron la zona baja del valle."
+    }
+  },
+  "vaharada": {
+    "definition": "Cantidad de vapor o aliento que sale de una vez.",
+    "synonyms": [
+      "bocanada"
+    ],
+    "example": {
+      "word": "vaharada",
+      "text": "Sintió una vaharada de aire."
+    },
+    "exampleSynonym": {
+      "word": "bocanada",
+      "text": "Sintió una bocanada de aire."
+    }
+  },
+  "vahido": {
+    "definition": "Mareo repentino que puede acabar en desmayo.",
+    "synonyms": [
+      "mareo"
+    ],
+    "example": {
+      "word": "vahído",
+      "text": "Sintió un vahído."
+    },
+    "exampleSynonym": {
+      "word": "mareo",
+      "text": "Sintió un mareo."
+    }
+  },
+  "vanagloriarse": {
+    "definition": "Presumir demasiado de las propias cualidades o acciones.",
+    "synonyms": [
+      "jactarse"
+    ],
+    "example": {
+      "word": "vanagloriarse",
+      "text": "No quiso vanagloriarse del éxito."
+    },
+    "exampleSynonym": {
+      "word": "jactarse",
+      "text": "No quiso jactarse del éxito."
+    }
+  },
+  "variabilidad": {
+    "definition": "Posibilidad de cambiar o presentar diferencias.",
+    "synonyms": [
+      "capacidad de variar"
+    ],
+    "example": {
+      "word": "variabilidad",
+      "text": "Estudió la variabilidad del clima."
+    },
+    "exampleSynonym": {
+      "word": "capacidad de variar",
+      "text": "Estudió la capacidad de variar del clima."
+    }
+  },
+  "varietes": {
+    "definition": "Espectáculo ligero con números de canto, baile o humor.",
+    "synonyms": [
+      "espectáculo de variedades"
+    ],
+    "example": {
+      "word": "varietés",
+      "text": "Asistió a unas varietés."
+    },
+    "exampleSynonym": {
+      "word": "espectáculo de variedades",
+      "text": "Asistió a un espectáculo de variedades."
+    }
+  },
+  "vasar": {
+    "definition": "Estante de cocina donde se coloca la vajilla.",
+    "synonyms": [
+      "anaquel"
+    ],
+    "example": {
+      "word": "vasar",
+      "text": "Puso los platos en el vasar."
+    },
+    "exampleSynonym": {
+      "word": "anaquel",
+      "text": "Puso los platos en el anaquel."
+    }
+  },
+  "vascuence": {
+    "definition": "Lengua hablada en el País Vasco y zonas cercanas.",
+    "synonyms": [
+      "euskera"
+    ],
+    "example": {
+      "word": "vascuence",
+      "text": "Aprendió vascuence."
+    },
+    "exampleSynonym": {
+      "word": "euskera",
+      "text": "Aprendió euskera."
+    }
+  },
+  "vastago": {
+    "definition": "Brote joven que nace de una planta.",
+    "synonyms": [
+      "retoño"
+    ],
+    "example": {
+      "word": "vástago",
+      "text": "Creció un vástago."
+    },
+    "exampleSynonym": {
+      "word": "retoño",
+      "text": "Creció un retoño."
+    }
+  },
+  "vastedad": {
+    "definition": "Gran tamaño o amplitud de algo.",
+    "synonyms": [
+      "inmensidad"
+    ],
+    "example": {
+      "word": "vastedad",
+      "text": "Observó la vastedad del mar."
+    },
+    "exampleSynonym": {
+      "word": "inmensidad",
+      "text": "Observó la inmensidad del mar."
+    }
+  },
+  "vaticinar": {
+    "definition": "Anunciar algo que se cree que ocurrirá.",
+    "synonyms": [
+      "predecir"
+    ],
+    "example": {
+      "word": "vaticinar",
+      "text": "Quiso vaticinar el resultado."
+    },
+    "exampleSynonym": {
+      "word": "predecir",
+      "text": "Quiso predecir el resultado."
+    }
+  },
+  "vaticinio": {
+    "definition": "Anuncio de algo que se cree que ocurrirá.",
+    "synonyms": [
+      "pronóstico"
+    ],
+    "example": {
+      "word": "vaticinio",
+      "text": "Recordó el vaticinio."
+    },
+    "exampleSynonym": {
+      "word": "pronóstico",
+      "text": "Recordó el pronóstico."
+    }
+  },
+  "trapisonda": {
+    "definition": "Riña, alboroto o situación muy enredada.",
+    "synonyms": [
+      "alboroto"
+    ],
+    "example": {
+      "word": "trapisonda",
+      "text": "Hubo una trapisonda en la fiesta."
+    },
+    "exampleSynonym": {
+      "word": "alboroto",
+      "text": "Hubo un alboroto en la fiesta."
+    }
+  },
+  "trastada": {
+    "definition": "Acción que perjudica a alguien y suele hacerse como travesura.",
+    "synonyms": [
+      "mala jugada"
+    ],
+    "example": {
+      "word": "trastada",
+      "text": "Le hizo una trastada a su amigo."
+    },
+    "exampleSynonym": {
+      "word": "mala jugada",
+      "text": "Le hizo una mala jugada a su amigo."
+    }
+  },
+  "trastocar": {
+    "definition": "Cambiar el orden o funcionamiento de algo.",
+    "synonyms": [
+      "alterar"
+    ],
+    "example": {
+      "word": "trastocar",
+      "text": "La demora puede trastocar el plan."
+    },
+    "exampleSynonym": {
+      "word": "alterar",
+      "text": "La demora puede alterar el plan."
+    }
+  }
+}

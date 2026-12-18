@@ -2,15 +2,15 @@
   "hidrogeologia": {
     "definition": "Estudio del agua que se encuentra bajo la tierra.",
     "synonyms": [
-      "aguas subterráneas"
+      "estudio de aguas subterráneas"
     ],
     "example": {
       "word": "hidrogeología",
-      "text": "Estudia hidrogeología."
+      "text": "Leyó sobre hidrogeología."
     },
     "exampleSynonym": {
-      "word": "aguas subterráneas",
-      "text": "Estudia las aguas subterráneas."
+      "word": "estudio de aguas subterráneas",
+      "text": "Leyó sobre el estudio de aguas subterráneas."
     }
   },
   "hidrografia": {
@@ -30,15 +30,15 @@
   "hidrologia": {
     "definition": "Estudio de las aguas de la Tierra y de cómo se mueven.",
     "synonyms": [
-      "agua"
+      "estudio del agua"
     ],
     "example": {
       "word": "hidrología",
-      "text": "Estudia hidrología."
+      "text": "Leyó sobre hidrología."
     },
     "exampleSynonym": {
-      "word": "agua",
-      "text": "Estudia el agua."
+      "word": "estudio del agua",
+      "text": "Leyó sobre el estudio del agua."
     }
   },
   "hidrologico": {
@@ -76,11 +76,11 @@
     ],
     "example": {
       "word": "hidroponía",
-      "text": "Aprendió hidroponía."
+      "text": "Leyó sobre hidroponía."
     },
     "exampleSynonym": {
       "word": "cultivo sin suelo",
-      "text": "Aprendió el cultivo sin suelo."
+      "text": "Leyó sobre el cultivo sin suelo."
     }
   },
   "hiel": {
@@ -506,15 +506,15 @@
   "histologia": {
     "definition": "Rama de la biología que estudia los tejidos del cuerpo.",
     "synonyms": [
-      "tejidos"
+      "estudio de tejidos"
     ],
     "example": {
       "word": "histología",
-      "text": "Estudió histología."
+      "text": "Leyó sobre histología."
     },
     "exampleSynonym": {
-      "word": "tejidos",
-      "text": "Estudió los tejidos del cuerpo."
+      "word": "estudio de tejidos",
+      "text": "Leyó sobre el estudio de tejidos."
     }
   },
   "histologico": {
@@ -604,15 +604,15 @@
   "hitleriano": {
     "definition": "Relacionado con Hitler o con el régimen nazi alemán.",
     "synonyms": [
-      "régimen nazi"
+      "de Hitler"
     ],
     "example": {
       "word": "hitleriano",
       "text": "El texto describe el régimen hitleriano."
     },
     "exampleSynonym": {
-      "word": "régimen nazi",
-      "text": "El texto describe el régimen nazi."
+      "word": "de Hitler",
+      "text": "El texto describe el régimen de Hitler."
     }
   },
   "hocicon": {
@@ -1150,15 +1150,15 @@
   "mesozoico": {
     "definition": "Relacionado con la era geológica del Triásico, Jurásico y Cretácico.",
     "synonyms": [
-      "Mesozoico"
+      "del Mesozoico"
     ],
     "example": {
       "word": "mesozoica",
       "text": "Estudió la era mesozoica."
     },
     "exampleSynonym": {
-      "word": "Mesozoico",
-      "text": "Estudió el Mesozoico."
+      "word": "del Mesozoico",
+      "text": "Estudió la era del Mesozoico."
     }
   },
   "montazgar": {
@@ -1290,14 +1290,14 @@
   "petrificar": {
     "definition": "Convertir algo en piedra.",
     "synonyms": [
-      "convertir"
+      "convertir objetos en piedra"
     ],
     "example": {
       "word": "petrificar",
       "text": "El cuento habla de petrificar objetos."
     },
     "exampleSynonym": {
-      "word": "convertir",
+      "word": "convertir objetos en piedra",
       "text": "El cuento habla de convertir objetos en piedra."
     }
   },
@@ -1346,15 +1346,15 @@
   "prevaricador": {
     "definition": "Persona que dicta a sabiendas una resolución injusta. Se aplica a ciertas autoridades.",
     "synonyms": [
-      "autoridad injusta"
+      "autoridad que dicta resoluciones injustas a sabiendas"
     ],
     "example": {
       "word": "prevaricador",
       "text": "El texto cita a un prevaricador."
     },
     "exampleSynonym": {
-      "word": "autoridad injusta",
-      "text": "El texto cita a una autoridad injusta."
+      "word": "autoridad que dicta resoluciones injustas a sabiendas",
+      "text": "El texto cita a una autoridad que dicta resoluciones injustas a sabiendas."
     }
   },
   "protozoo": {
