@@ -1,0 +1,1402 @@
+{
+  "familiarizar": {
+    "definition": "Hacer que alguien conozca algo y se acostumbre a ello.",
+    "synonyms": [
+      "acostumbrar"
+    ],
+    "example": {
+      "word": "familiarizar",
+      "text": "El curso busca familiarizar al alumno con el programa."
+    },
+    "exampleSynonym": {
+      "word": "acostumbrar",
+      "text": "El curso busca acostumbrar al alumno al programa."
+    }
+  },
+  "fanal": {
+    "definition": "Farol grande que sirve de señal durante la noche.",
+    "synonyms": [
+      "farol"
+    ],
+    "example": {
+      "word": "fanal",
+      "text": "Brillaba el fanal del puerto."
+    },
+    "exampleSynonym": {
+      "word": "farol",
+      "text": "Brillaba el farol del puerto."
+    }
+  },
+  "fanega": {
+    "definition": "Medida tradicional para granos y otros productos secos. Su tamaño varía según la región.",
+    "synonyms": [
+      "medida para granos"
+    ],
+    "example": {
+      "word": "fanega",
+      "text": "Compró una fanega de trigo."
+    },
+    "exampleSynonym": {
+      "word": "medida para granos",
+      "text": "Compró una medida para granos llena de trigo."
+    }
+  },
+  "fanfarroneria": {
+    "definition": "Costumbre de presumir mucho con palabras o acciones.",
+    "synonyms": [
+      "presunción"
+    ],
+    "example": {
+      "word": "fanfarronería",
+      "text": "Le molestó su fanfarronería."
+    },
+    "exampleSynonym": {
+      "word": "presunción",
+      "text": "Le molestó su presunción."
+    }
+  },
+  "fangoso": {
+    "definition": "Cubierto o lleno de barro.",
+    "synonyms": [
+      "lodoso"
+    ],
+    "example": {
+      "word": "fangoso",
+      "text": "El camino estaba fangoso."
+    },
+    "exampleSynonym": {
+      "word": "lodoso",
+      "text": "El camino estaba lodoso."
+    }
+  },
+  "fantochada": {
+    "definition": "Acción ridícula de quien quiere parecer importante.",
+    "synonyms": [
+      "payasada"
+    ],
+    "example": {
+      "word": "fantochada",
+      "text": "No celebró su fantochada."
+    },
+    "exampleSynonym": {
+      "word": "payasada",
+      "text": "No celebró su payasada."
+    }
+  },
+  "fantoche": {
+    "definition": "Muñeco articulado que se mueve con hilos.",
+    "synonyms": [
+      "marioneta"
+    ],
+    "example": {
+      "word": "fantoche",
+      "text": "Movió el fantoche con hilos."
+    },
+    "exampleSynonym": {
+      "word": "marioneta",
+      "text": "Movió la marioneta con hilos."
+    }
+  },
+  "fanzine": {
+    "definition": "Revista pequeña que hacen aficionados sin buscar ganancias.",
+    "synonyms": [
+      "revista independiente"
+    ],
+    "example": {
+      "word": "fanzine",
+      "text": "Publicó dibujos en un fanzine."
+    },
+    "exampleSynonym": {
+      "word": "revista independiente",
+      "text": "Publicó dibujos en una revista independiente."
+    }
+  },
+  "faquir": {
+    "definition": "Religioso musulmán que renuncia a los bienes materiales.",
+    "synonyms": [
+      "religioso sufí"
+    ],
+    "example": {
+      "word": "faquir",
+      "text": "El relato habla de un faquir."
+    },
+    "exampleSynonym": {
+      "word": "religioso sufí",
+      "text": "El relato habla de un religioso sufí."
+    }
+  },
+  "farala": {
+    "definition": "Tira de tela plegada que adorna faldas, vestidos o cortinas.",
+    "synonyms": [
+      "volante"
+    ],
+    "example": {
+      "word": "farala",
+      "text": "Cosió una farala al vestido."
+    },
+    "exampleSynonym": {
+      "word": "volante",
+      "text": "Cosió un volante al vestido."
+    }
+  },
+  "farallon": {
+    "definition": "Roca alta y escarpada que sobresale del mar.",
+    "synonyms": [
+      "peñón marino"
+    ],
+    "example": {
+      "word": "farallón",
+      "text": "Vieron un farallón desde la costa."
+    },
+    "exampleSynonym": {
+      "word": "peñón marino",
+      "text": "Vieron un peñón marino desde la costa."
+    }
+  },
+  "farandulero": {
+    "definition": "Relacionado con el mundo del teatro y otros espectáculos.",
+    "synonyms": [
+      "del espectáculo"
+    ],
+    "example": {
+      "word": "farandulero",
+      "text": "Leyó sobre el ambiente farandulero."
+    },
+    "exampleSynonym": {
+      "word": "del espectáculo",
+      "text": "Leyó sobre el ambiente del espectáculo."
+    }
+  },
+  "faraonico": {
+    "definition": "Relacionado con los faraones o el antiguo Egipto.",
+    "synonyms": [
+      "del antiguo Egipto"
+    ],
+    "example": {
+      "word": "faraónico",
+      "text": "Visitó un templo faraónico."
+    },
+    "exampleSynonym": {
+      "word": "del antiguo Egipto",
+      "text": "Visitó un templo del antiguo Egipto."
+    }
+  },
+  "fardar": {
+    "definition": "Presumir de algo. Se usa de manera informal en España.",
+    "synonyms": [
+      "presumir"
+    ],
+    "example": {
+      "word": "fardar",
+      "text": "Le gusta fardar de su coche."
+    },
+    "exampleSynonym": {
+      "word": "presumir",
+      "text": "Le gusta presumir de su coche."
+    }
+  },
+  "farfolla": {
+    "definition": "Hoja que envuelve la mazorca del maíz y otros cereales.",
+    "synonyms": [
+      "hoja de la mazorca"
+    ],
+    "example": {
+      "word": "farfolla",
+      "text": "Quitó la farfolla del maíz."
+    },
+    "exampleSynonym": {
+      "word": "hoja de la mazorca",
+      "text": "Quitó la hoja de la mazorca de maíz."
+    }
+  },
+  "farfullar": {
+    "definition": "Hablar deprisa y sin pronunciar con claridad.",
+    "synonyms": [
+      "mascullar"
+    ],
+    "example": {
+      "word": "farfullar",
+      "text": "Empezó a farfullar la respuesta."
+    },
+    "exampleSynonym": {
+      "word": "mascullar",
+      "text": "Empezó a mascullar la respuesta."
+    }
+  },
+  "faringeo": {
+    "definition": "Relacionado con la faringe, parte de la garganta.",
+    "synonyms": [
+      "de la garganta"
+    ],
+    "example": {
+      "word": "faríngea",
+      "text": "Sintió una molestia faríngea."
+    },
+    "exampleSynonym": {
+      "word": "de la garganta",
+      "text": "Sintió una molestia de la garganta."
+    }
+  },
+  "farisaico": {
+    "definition": "Relacionado con los fariseos, grupo religioso judío antiguo.",
+    "synonyms": [
+      "de los fariseos"
+    ],
+    "example": {
+      "word": "farisaica",
+      "text": "Leyó sobre la tradición farisaica."
+    },
+    "exampleSynonym": {
+      "word": "de los fariseos",
+      "text": "Leyó sobre la tradición de los fariseos."
+    }
+  },
+  "fariseismo": {
+    "definition": "Doctrina y prácticas religiosas de los fariseos.",
+    "synonyms": [
+      "doctrina de los fariseos"
+    ],
+    "example": {
+      "word": "fariseísmo",
+      "text": "Estudió el fariseísmo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina de los fariseos",
+      "text": "Estudió la doctrina de los fariseos."
+    }
+  },
+  "fariseo": {
+    "definition": "Miembro de un grupo religioso judío de la Antigüedad.",
+    "synonyms": [
+      "miembro de los fariseos"
+    ],
+    "example": {
+      "word": "fariseo",
+      "text": "El relato menciona a un fariseo."
+    },
+    "exampleSynonym": {
+      "word": "miembro de los fariseos",
+      "text": "El relato menciona a un miembro de los fariseos."
+    }
+  },
+  "farolear": {
+    "definition": "Presumir para impresionar o engañar a alguien.",
+    "synonyms": [
+      "fanfarronear"
+    ],
+    "example": {
+      "word": "farolear",
+      "text": "Se puso a farolear ante todos."
+    },
+    "exampleSynonym": {
+      "word": "fanfarronear",
+      "text": "Se puso a fanfarronear ante todos."
+    }
+  },
+  "farragoso": {
+    "definition": "Desordenado y confuso. Por eso cuesta entenderlo.",
+    "synonyms": [
+      "confuso"
+    ],
+    "example": {
+      "word": "farragoso",
+      "text": "Era un texto farragoso."
+    },
+    "exampleSynonym": {
+      "word": "confuso",
+      "text": "Era un texto confuso."
+    }
+  },
+  "farro": {
+    "definition": "Cereal parecido al trigo que se come en grano.",
+    "synonyms": [
+      "cereal integral"
+    ],
+    "example": {
+      "word": "farro",
+      "text": "Cocinó el farro para cenar."
+    },
+    "exampleSynonym": {
+      "word": "cereal integral",
+      "text": "Cocinó el cereal integral para cenar."
+    }
+  },
+  "farruca": {
+    "definition": "Estilo de baile y música del flamenco.",
+    "synonyms": [
+      "estilo flamenco"
+    ],
+    "example": {
+      "word": "farruca",
+      "text": "Bailó una farruca."
+    },
+    "exampleSynonym": {
+      "word": "estilo flamenco",
+      "text": "Bailó un estilo flamenco."
+    }
+  },
+  "fasces": {
+    "definition": "Haz de varas que llevaban ciertos magistrados de la antigua Roma.",
+    "synonyms": [
+      "haz de varas romano"
+    ],
+    "example": {
+      "word": "fasces",
+      "text": "El dibujo muestra los fasces."
+    },
+    "exampleSynonym": {
+      "word": "haz de varas romano",
+      "text": "El dibujo muestra el haz de varas romano."
+    }
+  },
+  "fastos": {
+    "definition": "Calendario romano que indicaba los días para tratar asuntos públicos.",
+    "synonyms": [
+      "calendario romano"
+    ],
+    "example": {
+      "word": "fastos",
+      "text": "Consultó los fastos antiguos."
+    },
+    "exampleSynonym": {
+      "word": "calendario romano",
+      "text": "Consultó el calendario romano antiguo."
+    }
+  },
+  "fastuoso": {
+    "definition": "Muy lujoso y espléndido.",
+    "synonyms": [
+      "lujoso"
+    ],
+    "example": {
+      "word": "fastuoso",
+      "text": "Celebraron un banquete fastuoso."
+    },
+    "exampleSynonym": {
+      "word": "lujoso",
+      "text": "Celebraron un banquete lujoso."
+    }
+  },
+  "fatalismo": {
+    "definition": "Creencia de que nadie puede cambiar lo que decide el destino.",
+    "synonyms": [
+      "creencia en el destino"
+    ],
+    "example": {
+      "word": "fatalismo",
+      "text": "Estudió el fatalismo."
+    },
+    "exampleSynonym": {
+      "word": "creencia en el destino",
+      "text": "Estudió esa creencia en el destino."
+    }
+  },
+  "fenecer": {
+    "definition": "Morir. También, llegar algo a su fin.",
+    "synonyms": [
+      "terminar"
+    ],
+    "example": {
+      "word": "fenecer",
+      "text": "La reunión iba a fenecer."
+    },
+    "exampleSynonym": {
+      "word": "terminar",
+      "text": "La reunión iba a terminar."
+    }
+  },
+  "fatuidad": {
+    "definition": "Vanidad exagerada que resulta ridícula.",
+    "synonyms": [
+      "presunción"
+    ],
+    "example": {
+      "word": "fatuidad",
+      "text": "Le molestó su fatuidad."
+    },
+    "exampleSynonym": {
+      "word": "presunción",
+      "text": "Le molestó su presunción."
+    }
+  },
+  "fatuo": {
+    "definition": "Poco sensato o necio.",
+    "synonyms": [
+      "insensato"
+    ],
+    "example": {
+      "word": "fatuo",
+      "text": "Parecía un hombre fatuo."
+    },
+    "exampleSynonym": {
+      "word": "insensato",
+      "text": "Parecía un hombre insensato."
+    }
+  },
+  "faxear": {
+    "definition": "Enviar un documento por fax.",
+    "synonyms": [
+      "enviar por fax"
+    ],
+    "example": {
+      "word": "faxear",
+      "text": "Va a faxear el documento."
+    },
+    "exampleSynonym": {
+      "word": "enviar por fax",
+      "text": "Va a enviar por fax el documento."
+    }
+  },
+  "fechar": {
+    "definition": "Poner una fecha a un documento.",
+    "synonyms": [
+      "poner fecha"
+    ],
+    "example": {
+      "word": "fechar",
+      "text": "Debe fechar la carta."
+    },
+    "exampleSynonym": {
+      "word": "poner fecha",
+      "text": "Debe poner fecha a la carta."
+    }
+  },
+  "fecula": {
+    "definition": "Almidón que se obtiene de raíces, tallos o frutos.",
+    "synonyms": [
+      "almidón"
+    ],
+    "example": {
+      "word": "fécula",
+      "text": "Añadió fécula a la mezcla."
+    },
+    "exampleSynonym": {
+      "word": "almidón",
+      "text": "Añadió almidón a la mezcla."
+    }
+  },
+  "federar": {
+    "definition": "Unir estados o grupos en una federación.",
+    "synonyms": [
+      "federación"
+    ],
+    "example": {
+      "word": "federar",
+      "text": "Quieren formar una federación al federar los grupos."
+    },
+    "exampleSynonym": {
+      "word": "federación",
+      "text": "Quieren formar una federación con los grupos."
+    }
+  },
+  "feerico": {
+    "definition": "Relacionado con las hadas.",
+    "synonyms": [
+      "de las hadas"
+    ],
+    "example": {
+      "word": "feérico",
+      "text": "Describió un mundo feérico."
+    },
+    "exampleSynonym": {
+      "word": "de las hadas",
+      "text": "Describió un mundo de las hadas."
+    }
+  },
+  "feldespato": {
+    "definition": "Mineral común en muchas rocas. Se usa para fabricar vidrio y cerámica.",
+    "synonyms": [
+      "mineral de feldespato"
+    ],
+    "example": {
+      "word": "feldespato",
+      "text": "Encontró feldespato en la roca."
+    },
+    "exampleSynonym": {
+      "word": "mineral de feldespato",
+      "text": "Encontró ese mineral de feldespato en la roca."
+    }
+  },
+  "felon": {
+    "definition": "Que es desleal o traiciona a alguien.",
+    "synonyms": [
+      "desleal"
+    ],
+    "example": {
+      "word": "felón",
+      "text": "Lo llamó felón."
+    },
+    "exampleSynonym": {
+      "word": "desleal",
+      "text": "Lo llamó desleal."
+    }
+  },
+  "felonia": {
+    "definition": "Traición o deslealtad grave.",
+    "synonyms": [
+      "deslealtad"
+    ],
+    "example": {
+      "word": "felonía",
+      "text": "Reprochó su felonía."
+    },
+    "exampleSynonym": {
+      "word": "deslealtad",
+      "text": "Reprochó su deslealtad."
+    }
+  },
+  "felpa": {
+    "definition": "Tejido suave con pelo corto y espeso.",
+    "synonyms": [
+      "tejido afelpado"
+    ],
+    "example": {
+      "word": "felpa",
+      "text": "La manta es de felpa."
+    },
+    "exampleSynonym": {
+      "word": "tejido afelpado",
+      "text": "La manta es de tejido afelpado."
+    }
+  },
+  "felpo": {
+    "definition": "Estera gruesa que se pone en la entrada para limpiarse los zapatos.",
+    "synonyms": [
+      "felpudo"
+    ],
+    "example": {
+      "word": "felpo",
+      "text": "Dejó los zapatos sobre el felpo."
+    },
+    "exampleSynonym": {
+      "word": "felpudo",
+      "text": "Dejó los zapatos sobre el felpudo."
+    }
+  },
+  "felposo": {
+    "definition": "Cubierto de pelo suave o de una capa parecida a la felpa.",
+    "synonyms": [
+      "afelpado"
+    ],
+    "example": {
+      "word": "felposo",
+      "text": "Tocó el tejido felposo."
+    },
+    "exampleSynonym": {
+      "word": "afelpado",
+      "text": "Tocó el tejido afelpado."
+    }
+  },
+  "femenil": {
+    "definition": "Relacionado con las mujeres.",
+    "synonyms": [
+      "femenino"
+    ],
+    "example": {
+      "word": "femenil",
+      "text": "Leyó sobre el arte femenil."
+    },
+    "exampleSynonym": {
+      "word": "femenino",
+      "text": "Leyó sobre el arte femenino."
+    }
+  },
+  "femina": {
+    "definition": "Mujer. Es una palabra de uso formal.",
+    "synonyms": [
+      "mujer"
+    ],
+    "example": {
+      "word": "fémina",
+      "text": "El poema menciona a una fémina."
+    },
+    "exampleSynonym": {
+      "word": "mujer",
+      "text": "El poema menciona a una mujer."
+    }
+  },
+  "femineidad": {
+    "definition": "Rasgos que una cultura relaciona con lo femenino.",
+    "synonyms": [
+      "feminidad"
+    ],
+    "example": {
+      "word": "femineidad",
+      "text": "Habló de la femineidad."
+    },
+    "exampleSynonym": {
+      "word": "feminidad",
+      "text": "Habló de la feminidad."
+    }
+  },
+  "femtogramo": {
+    "definition": "Unidad de masa igual a una billonésima de miligramo.",
+    "synonyms": [
+      "unidad de masa"
+    ],
+    "example": {
+      "word": "femtogramo",
+      "text": "Midió un femtogramo."
+    },
+    "exampleSynonym": {
+      "word": "unidad de masa",
+      "text": "Midió esa unidad de masa."
+    }
+  },
+  "fatigar": {
+    "definition": "Causar cansancio o quitar energía.",
+    "synonyms": [
+      "cansar"
+    ],
+    "example": {
+      "word": "fatigar",
+      "text": "El viaje puede fatigar al grupo."
+    },
+    "exampleSynonym": {
+      "word": "cansar",
+      "text": "El viaje puede cansar al grupo."
+    }
+  },
+  "ferreria": {
+    "definition": "Instalación donde se obtiene hierro a partir del mineral.",
+    "synonyms": [
+      "fábrica de hierro"
+    ],
+    "example": {
+      "word": "ferrería",
+      "text": "Visitó la ferrería."
+    },
+    "exampleSynonym": {
+      "word": "fábrica de hierro",
+      "text": "Visitó la fábrica de hierro."
+    }
+  },
+  "ferreo": {
+    "definition": "Hecho de hierro o que contiene hierro.",
+    "synonyms": [
+      "de hierro"
+    ],
+    "example": {
+      "word": "férreo",
+      "text": "Vio un objeto férreo."
+    },
+    "exampleSynonym": {
+      "word": "de hierro",
+      "text": "Vio un objeto de hierro."
+    }
+  },
+  "ferrizo": {
+    "definition": "Hecho de hierro o que contiene hierro.",
+    "synonyms": [
+      "de hierro"
+    ],
+    "example": {
+      "word": "ferrizo",
+      "text": "Encontró un objeto ferrizo."
+    },
+    "exampleSynonym": {
+      "word": "de hierro",
+      "text": "Encontró un objeto de hierro."
+    }
+  },
+  "ferro": {
+    "definition": "Hierro. Se usa sobre todo en nombres técnicos.",
+    "synonyms": [
+      "hierro"
+    ],
+    "example": {
+      "word": "ferro",
+      "text": "El texto menciona el ferro."
+    },
+    "exampleSynonym": {
+      "word": "hierro",
+      "text": "El texto menciona el hierro."
+    }
+  },
+  "ferrovial": {
+    "definition": "Relacionado con los ferrocarriles o sus vías.",
+    "synonyms": [
+      "ferroviaria"
+    ],
+    "example": {
+      "word": "ferrovial",
+      "text": "Estudió la red ferrovial."
+    },
+    "exampleSynonym": {
+      "word": "ferroviaria",
+      "text": "Estudió la red ferroviaria."
+    }
+  },
+  "fetidez": {
+    "definition": "Olor muy fuerte y desagradable.",
+    "synonyms": [
+      "peste"
+    ],
+    "example": {
+      "word": "fetidez",
+      "text": "Notó la fetidez del agua."
+    },
+    "exampleSynonym": {
+      "word": "peste",
+      "text": "Notó la peste del agua."
+    }
+  },
+  "feudalismo": {
+    "definition": "Sistema medieval basado en tierras y servicios. Los señores daban tierras a cambio de fidelidad.",
+    "synonyms": [
+      "sistema feudal"
+    ],
+    "example": {
+      "word": "feudalismo",
+      "text": "Estudió el feudalismo."
+    },
+    "exampleSynonym": {
+      "word": "sistema feudal",
+      "text": "Estudió el sistema feudal."
+    }
+  },
+  "fiador": {
+    "definition": "Persona que se compromete a pagar una deuda ajena si hace falta.",
+    "synonyms": [
+      "garante"
+    ],
+    "example": {
+      "word": "fiador",
+      "text": "Buscó un fiador para el préstamo."
+    },
+    "exampleSynonym": {
+      "word": "garante",
+      "text": "Buscó un garante para el préstamo."
+    }
+  },
+  "fiambrera": {
+    "definition": "Recipiente para llevar comida.",
+    "synonyms": [
+      "tartera"
+    ],
+    "example": {
+      "word": "fiambrera",
+      "text": "Guardó la comida en la fiambrera."
+    },
+    "exampleSynonym": {
+      "word": "tartera",
+      "text": "Guardó la comida en la tartera."
+    }
+  },
+  "ficcional": {
+    "definition": "Creado como parte de una historia imaginada.",
+    "synonyms": [
+      "ficticio"
+    ],
+    "example": {
+      "word": "ficcional",
+      "text": "Es un personaje ficcional."
+    },
+    "exampleSynonym": {
+      "word": "ficticio",
+      "text": "Es un personaje ficticio."
+    }
+  },
+  "figle": {
+    "definition": "Instrumento de viento de metal y forma curva. Sus llaves cambian las notas.",
+    "synonyms": [
+      "instrumento de viento de metal"
+    ],
+    "example": {
+      "word": "figle",
+      "text": "Toca el figle."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de viento de metal",
+      "text": "Toca el instrumento de viento de metal."
+    }
+  },
+  "figulina": {
+    "definition": "Figura pequeña de barro cocido.",
+    "synonyms": [
+      "figurilla de barro"
+    ],
+    "example": {
+      "word": "figulina",
+      "text": "Encontró una figulina."
+    },
+    "exampleSynonym": {
+      "word": "figurilla de barro",
+      "text": "Encontró una figurilla de barro."
+    }
+  },
+  "figulino": {
+    "definition": "Hecho de barro cocido o relacionado con la alfarería.",
+    "synonyms": [
+      "cerámico"
+    ],
+    "example": {
+      "word": "figulino",
+      "text": "Vio un objeto figulino."
+    },
+    "exampleSynonym": {
+      "word": "cerámico",
+      "text": "Vio un objeto cerámico."
+    }
+  },
+  "figurita": {
+    "definition": "Estampa pequeña de papel o cartón que se colecciona.",
+    "synonyms": [
+      "estampita"
+    ],
+    "example": {
+      "word": "figurita",
+      "text": "Pegó la figurita en el álbum."
+    },
+    "exampleSynonym": {
+      "word": "estampita",
+      "text": "Pegó la estampita en el álbum."
+    }
+  },
+  "fijeza": {
+    "definition": "Firmeza o estabilidad. También, atención que se mantiene.",
+    "synonyms": [
+      "firmeza"
+    ],
+    "example": {
+      "word": "fijeza",
+      "text": "Miró con fijeza la pantalla."
+    },
+    "exampleSynonym": {
+      "word": "firmeza",
+      "text": "Miró con firmeza la pantalla."
+    }
+  },
+  "gorgoteo": {
+    "definition": "Ruido de burbujas que hace un líquido al pasar por un tubo.",
+    "synonyms": [
+      "borboteo"
+    ],
+    "example": {
+      "word": "gorgoteo",
+      "text": "Oyó el gorgoteo del agua."
+    },
+    "exampleSynonym": {
+      "word": "borboteo",
+      "text": "Oyó el borboteo del agua."
+    }
+  },
+  "gorjear": {
+    "definition": "Producir los pájaros sonidos breves y repetidos.",
+    "synonyms": [
+      "trinar"
+    ],
+    "example": {
+      "word": "gorjear",
+      "text": "Los pájaros empezaron a gorjear."
+    },
+    "exampleSynonym": {
+      "word": "trinar",
+      "text": "Los pájaros empezaron a trinar."
+    }
+  },
+  "guaira": {
+    "definition": "Vela triangular sujeta al palo de un barco.",
+    "synonyms": [
+      "vela triangular"
+    ],
+    "example": {
+      "word": "guaira",
+      "text": "El barco desplegó la guaira."
+    },
+    "exampleSynonym": {
+      "word": "vela triangular",
+      "text": "El barco desplegó la vela triangular."
+    }
+  },
+  "guardacabo": {
+    "definition": "Anillo de metal que protege una cuerda al formar un lazo.",
+    "synonyms": [
+      "protector de cuerda"
+    ],
+    "example": {
+      "word": "guardacabo",
+      "text": "Revisó el guardacabo."
+    },
+    "exampleSynonym": {
+      "word": "protector de cuerda",
+      "text": "Revisó el protector de cuerda."
+    }
+  },
+  "guillame": {
+    "definition": "Cepillo de carpintero para alisar madera y hacer rebajes.",
+    "synonyms": [
+      "cepillo de carpintero"
+    ],
+    "example": {
+      "word": "guillame",
+      "text": "Usó el guillame en la tabla."
+    },
+    "exampleSynonym": {
+      "word": "cepillo de carpintero",
+      "text": "Usó el cepillo de carpintero en la tabla."
+    }
+  },
+  "hambrear": {
+    "definition": "Dejar a alguien sin comida para que sufra hambre.",
+    "synonyms": [
+      "privar de alimento"
+    ],
+    "example": {
+      "word": "hambrear",
+      "text": "El relato habla de hambrear a la población."
+    },
+    "exampleSynonym": {
+      "word": "privar de alimento",
+      "text": "El relato habla de privar de alimento a la población."
+    }
+  },
+  "hermeneutico": {
+    "definition": "Relacionado con la interpretación de textos.",
+    "synonyms": [
+      "interpretación"
+    ],
+    "example": {
+      "word": "hermenéutico",
+      "text": "Aplicó un método hermenéutico."
+    },
+    "exampleSynonym": {
+      "word": "interpretación",
+      "text": "Aplicó un método de interpretación."
+    }
+  },
+  "hermeticidad": {
+    "definition": "Capacidad de un cierre para impedir el paso del aire o líquidos.",
+    "synonyms": [
+      "cierre impermeable"
+    ],
+    "example": {
+      "word": "hermeticidad",
+      "text": "Comprobó la hermeticidad del envase."
+    },
+    "exampleSynonym": {
+      "word": "cierre impermeable",
+      "text": "Comprobó el cierre impermeable del envase."
+    }
+  },
+  "hermetismo": {
+    "definition": "Falta de claridad que dificulta entender algo.",
+    "synonyms": [
+      "falta de claridad"
+    ],
+    "example": {
+      "word": "hermetismo",
+      "text": "Criticó el hermetismo del texto."
+    },
+    "exampleSynonym": {
+      "word": "falta de claridad",
+      "text": "Criticó la falta de claridad del texto."
+    }
+  },
+  "heroicidad": {
+    "definition": "Valor para afrontar un peligro o una dificultad.",
+    "synonyms": [
+      "valentía"
+    ],
+    "example": {
+      "word": "heroicidad",
+      "text": "Reconocieron su heroicidad."
+    },
+    "exampleSynonym": {
+      "word": "valentía",
+      "text": "Reconocieron su valentía."
+    }
+  },
+  "herramental": {
+    "definition": "Bolsa o estuche para guardar herramientas.",
+    "synonyms": [
+      "bolsa de herramientas"
+    ],
+    "example": {
+      "word": "herramental",
+      "text": "Abrió el herramental."
+    },
+    "exampleSynonym": {
+      "word": "bolsa de herramientas",
+      "text": "Abrió la bolsa de herramientas."
+    }
+  },
+  "herrar": {
+    "definition": "Poner herraduras en los cascos de un caballo.",
+    "synonyms": [
+      "poner herraduras"
+    ],
+    "example": {
+      "word": "herrar",
+      "text": "Van a herrar el caballo."
+    },
+    "exampleSynonym": {
+      "word": "poner herraduras",
+      "text": "Van a poner herraduras al caballo."
+    }
+  },
+  "herrete": {
+    "definition": "Pieza en la punta de un cordón que evita que se deshilache.",
+    "synonyms": [
+      "pieza del cordón"
+    ],
+    "example": {
+      "word": "herrete",
+      "text": "Se soltó el herrete del zapato."
+    },
+    "exampleSynonym": {
+      "word": "pieza del cordón",
+      "text": "Se soltó la pieza del cordón del zapato."
+    }
+  },
+  "herrumbrar": {
+    "definition": "Hacer que algo de hierro se oxide.",
+    "synonyms": [
+      "oxidar"
+    ],
+    "example": {
+      "word": "herrumbrar",
+      "text": "La humedad puede herrumbrar la reja."
+    },
+    "exampleSynonym": {
+      "word": "oxidar",
+      "text": "La humedad puede oxidar la reja."
+    }
+  },
+  "herrumbre": {
+    "definition": "Capa rojiza de óxido que se forma en el hierro.",
+    "synonyms": [
+      "capa de óxido"
+    ],
+    "example": {
+      "word": "herrumbre",
+      "text": "Quitó la herrumbre de la reja."
+    },
+    "exampleSynonym": {
+      "word": "capa de óxido",
+      "text": "Quitó la capa de óxido de la reja."
+    }
+  },
+  "herrumbroso": {
+    "definition": "Cubierto de una capa rojiza de óxido.",
+    "synonyms": [
+      "cubierto de óxido"
+    ],
+    "example": {
+      "word": "herrumbroso",
+      "text": "Encontró un clavo herrumbroso."
+    },
+    "exampleSynonym": {
+      "word": "cubierto de óxido",
+      "text": "Encontró un clavo cubierto de óxido."
+    }
+  },
+  "hervidor": {
+    "definition": "Utensilio para hervir agua u otros líquidos.",
+    "synonyms": [
+      "utensilio para hervir agua"
+    ],
+    "example": {
+      "word": "hervidor",
+      "text": "Llenó el hervidor."
+    },
+    "exampleSynonym": {
+      "word": "utensilio para hervir agua",
+      "text": "Llenó el utensilio para hervir agua."
+    }
+  },
+  "hervor": {
+    "definition": "Momento en que un líquido hierve.",
+    "synonyms": [
+      "ebullición"
+    ],
+    "example": {
+      "word": "hervor",
+      "text": "El agua llegó al hervor."
+    },
+    "exampleSynonym": {
+      "word": "ebullición",
+      "text": "El agua llegó a la ebullición."
+    }
+  },
+  "heterodoxia": {
+    "definition": "Ideas que se apartan de las creencias aceptadas.",
+    "synonyms": [
+      "pensamiento disidente"
+    ],
+    "example": {
+      "word": "heterodoxia",
+      "text": "Estudió la heterodoxia del autor."
+    },
+    "exampleSynonym": {
+      "word": "pensamiento disidente",
+      "text": "Estudió el pensamiento disidente del autor."
+    }
+  },
+  "heterogeneidad": {
+    "definition": "Cualidad de un conjunto formado por partes diferentes.",
+    "synonyms": [
+      "diversidad"
+    ],
+    "example": {
+      "word": "heterogeneidad",
+      "text": "Observó la heterogeneidad del grupo."
+    },
+    "exampleSynonym": {
+      "word": "diversidad",
+      "text": "Observó la diversidad del grupo."
+    }
+  },
+  "hevea": {
+    "definition": "Árbol tropical del que se obtiene látex para fabricar caucho.",
+    "synonyms": [
+      "árbol del caucho"
+    ],
+    "example": {
+      "word": "hevea",
+      "text": "Dibujó una hevea."
+    },
+    "exampleSynonym": {
+      "word": "árbol del caucho",
+      "text": "Dibujó un árbol del caucho."
+    }
+  },
+  "hexaedro": {
+    "definition": "Figura sólida con seis caras planas.",
+    "synonyms": [
+      "sólido de seis caras"
+    ],
+    "example": {
+      "word": "hexaedro",
+      "text": "Dibujó un hexaedro."
+    },
+    "exampleSynonym": {
+      "word": "sólido de seis caras",
+      "text": "Dibujó un sólido de seis caras."
+    }
+  },
+  "hexagono": {
+    "definition": "Figura plana con seis lados.",
+    "synonyms": [
+      "figura de seis lados"
+    ],
+    "example": {
+      "word": "hexágono",
+      "text": "Dibujó un hexágono."
+    },
+    "exampleSynonym": {
+      "word": "figura de seis lados",
+      "text": "Dibujó una figura de seis lados."
+    }
+  },
+  "hibernar": {
+    "definition": "Pasar el invierno con poca actividad y usando poca energía.",
+    "synonyms": [
+      "reposo"
+    ],
+    "example": {
+      "word": "hibernan",
+      "text": "Algunos animales hibernan."
+    },
+    "exampleSynonym": {
+      "word": "reposo",
+      "text": "Algunos animales pasan el invierno en reposo."
+    }
+  },
+  "hidalguia": {
+    "definition": "Condición de pertenecer a la antigua nobleza española.",
+    "synonyms": [
+      "ascendencia noble"
+    ],
+    "example": {
+      "word": "hidalguía",
+      "text": "El relato habla de su hidalguía."
+    },
+    "exampleSynonym": {
+      "word": "ascendencia noble",
+      "text": "El relato habla de su ascendencia noble."
+    }
+  },
+  "hidratar": {
+    "definition": "Dar agua al cuerpo para que funcione bien.",
+    "synonyms": [
+      "aportar agua"
+    ],
+    "example": {
+      "word": "hidratar",
+      "text": "Debe hidratar el cuerpo."
+    },
+    "exampleSynonym": {
+      "word": "aportar agua",
+      "text": "Debe aportar agua al cuerpo."
+    }
+  },
+  "hidrico": {
+    "definition": "Relacionado con el agua y sus recursos.",
+    "synonyms": [
+      "del agua"
+    ],
+    "example": {
+      "word": "hídrico",
+      "text": "Estudió el balance hídrico."
+    },
+    "exampleSynonym": {
+      "word": "del agua",
+      "text": "Estudió el balance del agua."
+    }
+  },
+  "hidroelectrico": {
+    "definition": "Relacionado con la electricidad producida por la fuerza del agua.",
+    "synonyms": [
+      "de energía hidráulica"
+    ],
+    "example": {
+      "word": "hidroeléctrica",
+      "text": "Visitó la central hidroeléctrica."
+    },
+    "exampleSynonym": {
+      "word": "de energía hidráulica",
+      "text": "Visitó la central de energía hidráulica."
+    }
+  },
+  "hidrofobo": {
+    "definition": "Que padece hidrofobia, un síntoma que puede aparecer con la rabia.",
+    "synonyms": [
+      "con hidrofobia"
+    ],
+    "example": {
+      "word": "hidrófobo",
+      "text": "El texto describe al paciente hidrófobo."
+    },
+    "exampleSynonym": {
+      "word": "con hidrofobia",
+      "text": "El texto describe al paciente con hidrofobia."
+    }
+  },
+  "fenicio": {
+    "definition": "Relacionado con Fenicia, antiguo territorio del Mediterráneo oriental.",
+    "synonyms": [
+      "de Fenicia"
+    ],
+    "example": {
+      "word": "fenicio",
+      "text": "Leyó un texto fenicio."
+    },
+    "exampleSynonym": {
+      "word": "de Fenicia",
+      "text": "Leyó un texto de Fenicia."
+    }
+  },
+  "fenomenologia": {
+    "definition": "Método filosófico que estudia cómo vivimos y percibimos las cosas.",
+    "synonyms": [
+      "método filosófico"
+    ],
+    "example": {
+      "word": "fenomenología",
+      "text": "Estudió fenomenología."
+    },
+    "exampleSynonym": {
+      "word": "método filosófico",
+      "text": "Estudió ese método filosófico."
+    }
+  },
+  "fenomenologico": {
+    "definition": "Relacionado con la fenomenología, estudio filosófico de la experiencia.",
+    "synonyms": [
+      "de la fenomenología"
+    ],
+    "example": {
+      "word": "fenomenológico",
+      "text": "Aplicó un método fenomenológico."
+    },
+    "exampleSynonym": {
+      "word": "de la fenomenología",
+      "text": "Aplicó un método de la fenomenología."
+    }
+  },
+  "fermata": {
+    "definition": "Signo musical que prolonga una nota o un silencio.",
+    "synonyms": [
+      "calderón"
+    ],
+    "example": {
+      "word": "fermata",
+      "text": "Vio una fermata en la partitura."
+    },
+    "exampleSynonym": {
+      "word": "calderón",
+      "text": "Vio un calderón en la partitura."
+    }
+  },
+  "fermento": {
+    "definition": "Sustancia o microorganismo que ayuda a iniciar la fermentación.",
+    "synonyms": [
+      "levadura"
+    ],
+    "example": {
+      "word": "fermento",
+      "text": "Añadió fermento a la masa."
+    },
+    "exampleSynonym": {
+      "word": "levadura",
+      "text": "Añadió levadura a la masa."
+    }
+  },
+  "fermio": {
+    "definition": "Elemento químico radiactivo. Su símbolo es Fm y su número atómico es 100.",
+    "synonyms": [
+      "elemento Fm"
+    ],
+    "example": {
+      "word": "fermio",
+      "text": "Leyó sobre el fermio."
+    },
+    "exampleSynonym": {
+      "word": "elemento Fm",
+      "text": "Leyó sobre el elemento Fm."
+    }
+  },
+  "ferrar": {
+    "definition": "Cubrir o reforzar algo con hierro.",
+    "synonyms": [
+      "cubrir con hierro"
+    ],
+    "example": {
+      "word": "ferrar",
+      "text": "Van a ferrar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "cubrir con hierro",
+      "text": "Van a cubrir con hierro la pieza."
+    }
+  },
+  "ferrete": {
+    "definition": "Sulfato de cobre que se usaba para teñir telas.",
+    "synonyms": [
+      "sulfato de cobre"
+    ],
+    "example": {
+      "word": "ferrete",
+      "text": "El texto menciona el ferrete."
+    },
+    "exampleSynonym": {
+      "word": "sulfato de cobre",
+      "text": "El texto menciona el sulfato de cobre."
+    }
+  },
+  "fierabras": {
+    "definition": "Persona muy fuerte o que presume de valiente y busca peleas.",
+    "synonyms": [
+      "bravucón"
+    ],
+    "example": {
+      "word": "fierabrás",
+      "text": "Lo llamó fierabrás."
+    },
+    "exampleSynonym": {
+      "word": "bravucón",
+      "text": "Lo llamó bravucón."
+    }
+  }
+}
