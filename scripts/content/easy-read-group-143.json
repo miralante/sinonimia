@@ -1,0 +1,1402 @@
+{
+  "presurizar": {
+    "definition": "Aumentar o mantener la presión dentro de un espacio cerrado.",
+    "synonyms": [
+      "regular la presión"
+    ],
+    "example": {
+      "word": "presurizar",
+      "text": "Hay que presurizar la cabina."
+    },
+    "exampleSynonym": {
+      "word": "regular la presión",
+      "text": "Hay que regular la presión de la cabina."
+    }
+  },
+  "pretal": {
+    "definition": "Correa que rodea el pecho del caballo y sujeta la silla.",
+    "synonyms": [
+      "pechera"
+    ],
+    "example": {
+      "word": "pretal",
+      "text": "Ajustó el pretal del caballo."
+    },
+    "exampleSynonym": {
+      "word": "pechera",
+      "text": "Ajustó la pechera del caballo."
+    }
+  },
+  "pretemporada": {
+    "definition": "Periodo de preparación antes de la temporada oficial.",
+    "synonyms": [
+      "preparación previa"
+    ],
+    "example": {
+      "word": "pretemporada",
+      "text": "El equipo volvió a la pretemporada."
+    },
+    "exampleSynonym": {
+      "word": "preparación previa",
+      "text": "El equipo volvió a la preparación previa."
+    }
+  },
+  "pretextar": {
+    "definition": "Dar una razón como excusa para justificar algo.",
+    "synonyms": [
+      "alegar"
+    ],
+    "example": {
+      "word": "pretextar",
+      "text": "No quiso pretextar falta de tiempo."
+    },
+    "exampleSynonym": {
+      "word": "alegar",
+      "text": "No quiso alegar falta de tiempo."
+    }
+  },
+  "pretor": {
+    "definition": "Juez de la antigua Roma que administraba justicia.",
+    "synonyms": [
+      "juez romano"
+    ],
+    "example": {
+      "word": "pretor",
+      "text": "El pretor resolvió el caso."
+    },
+    "exampleSynonym": {
+      "word": "juez romano",
+      "text": "El juez romano resolvió el caso."
+    }
+  },
+  "previsibilidad": {
+    "definition": "Posibilidad de saber de antemano qué puede ocurrir.",
+    "synonyms": [
+      "predictibilidad"
+    ],
+    "example": {
+      "word": "previsibilidad",
+      "text": "Analizó la previsibilidad del cambio."
+    },
+    "exampleSynonym": {
+      "word": "predictibilidad",
+      "text": "Analizó la predictibilidad del cambio."
+    }
+  },
+  "primada": {
+    "definition": "Broma o engaño hecho a alguien que se fía fácilmente.",
+    "synonyms": [
+      "broma pesada"
+    ],
+    "example": {
+      "word": "primada",
+      "text": "Le hicieron una primada."
+    },
+    "exampleSynonym": {
+      "word": "broma pesada",
+      "text": "Le hicieron una broma pesada."
+    }
+  },
+  "primado": {
+    "definition": "Máxima autoridad o dignidad dentro de un grupo.",
+    "synonyms": [
+      "autoridad principal"
+    ],
+    "example": {
+      "word": "primado",
+      "text": "El primado presidió la reunión."
+    },
+    "exampleSynonym": {
+      "word": "autoridad principal",
+      "text": "La autoridad principal presidió la reunión."
+    }
+  },
+  "primatologia": {
+    "definition": "Ciencia que estudia los primates, como los monos.",
+    "synonyms": [
+      "estudio de los primates"
+    ],
+    "example": {
+      "word": "primatología",
+      "text": "El curso incluye primatología."
+    },
+    "exampleSynonym": {
+      "word": "estudio de los primates",
+      "text": "El curso incluye el estudio de los primates."
+    }
+  },
+  "primor": {
+    "definition": "Habilidad y cuidado al hacer algo.",
+    "synonyms": [
+      "esmero"
+    ],
+    "example": {
+      "word": "primor",
+      "text": "Bordó la tela con primor."
+    },
+    "exampleSynonym": {
+      "word": "esmero",
+      "text": "Bordó la tela con esmero."
+    }
+  },
+  "principada": {
+    "definition": "Abuso de poder cometido por una autoridad.",
+    "synonyms": [
+      "arbitrariedad"
+    ],
+    "example": {
+      "word": "principada",
+      "text": "Criticó aquella principada."
+    },
+    "exampleSynonym": {
+      "word": "arbitrariedad",
+      "text": "Criticó aquella arbitrariedad."
+    }
+  },
+  "principiar": {
+    "definition": "Dar comienzo a algo.",
+    "synonyms": [
+      "empezar"
+    ],
+    "example": {
+      "word": "principiar",
+      "text": "Van a principiar la reunión."
+    },
+    "exampleSynonym": {
+      "word": "empezar",
+      "text": "Van a empezar la reunión."
+    }
+  },
+  "pringada": {
+    "definition": "Persona ingenua a quien suelen engañar. Se usa de manera informal.",
+    "synonyms": [
+      "incauta"
+    ],
+    "example": {
+      "word": "pringada",
+      "text": "La trataron de pringada."
+    },
+    "exampleSynonym": {
+      "word": "incauta",
+      "text": "La trataron de incauta."
+    }
+  },
+  "pringar": {
+    "definition": "Manchar algo con grasa o una sustancia pegajosa.",
+    "synonyms": [
+      "embadurnar"
+    ],
+    "example": {
+      "word": "pringar",
+      "text": "No quiso pringar la mesa."
+    },
+    "exampleSynonym": {
+      "word": "embadurnar",
+      "text": "No quiso embadurnar la mesa."
+    }
+  },
+  "priora": {
+    "definition": "Religiosa que dirige un convento o una comunidad.",
+    "synonyms": [
+      "superiora del convento"
+    ],
+    "example": {
+      "word": "priora",
+      "text": "La priora recibió a las visitas."
+    },
+    "exampleSynonym": {
+      "word": "superiora del convento",
+      "text": "La superiora del convento recibió a las visitas."
+    }
+  },
+  "prisco": {
+    "definition": "Melocotón cuya carne se separa fácilmente del hueso.",
+    "synonyms": [
+      "melocotón de carne suelta"
+    ],
+    "example": {
+      "word": "prisco",
+      "text": "Compró un prisco."
+    },
+    "exampleSynonym": {
+      "word": "melocotón de carne suelta",
+      "text": "Compró un melocotón de carne suelta."
+    }
+  },
+  "privilegiar": {
+    "definition": "Dar una ventaja o un trato especial a alguien.",
+    "synonyms": [
+      "favorecer"
+    ],
+    "example": {
+      "word": "privilegiar",
+      "text": "No quiso privilegiar a nadie."
+    },
+    "exampleSynonym": {
+      "word": "favorecer",
+      "text": "No quiso favorecer a nadie."
+    }
+  },
+  "probidad": {
+    "definition": "Honradez al actuar y cumplir las obligaciones.",
+    "synonyms": [
+      "honradez"
+    ],
+    "example": {
+      "word": "probidad",
+      "text": "Valoraron su probidad."
+    },
+    "exampleSynonym": {
+      "word": "honradez",
+      "text": "Valoraron su honradez."
+    }
+  },
+  "problematizar": {
+    "definition": "Examinar una idea como un problema que merece análisis.",
+    "synonyms": [
+      "cuestionar"
+    ],
+    "example": {
+      "word": "problematizar",
+      "text": "El ensayo busca problematizar esa idea."
+    },
+    "exampleSynonym": {
+      "word": "cuestionar",
+      "text": "El ensayo busca cuestionar esa idea."
+    }
+  },
+  "proboscide": {
+    "definition": "Parte tubular de la boca que ciertos insectos usan para alimentarse.",
+    "synonyms": [
+      "trompa"
+    ],
+    "example": {
+      "word": "probóscide",
+      "text": "El dibujo muestra la probóscide."
+    },
+    "exampleSynonym": {
+      "word": "trompa",
+      "text": "El dibujo muestra la trompa."
+    }
+  },
+  "procer": {
+    "definition": "Persona destacada por su posición o importancia.",
+    "synonyms": [
+      "figura destacada"
+    ],
+    "example": {
+      "word": "prócer",
+      "text": "Recordaron al prócer local."
+    },
+    "exampleSynonym": {
+      "word": "figura destacada",
+      "text": "Recordaron a la figura destacada local."
+    }
+  },
+  "proconsul": {
+    "definition": "Gobernador romano que dirigía una provincia.",
+    "synonyms": [
+      "gobernador romano"
+    ],
+    "example": {
+      "word": "procónsul",
+      "text": "El relato menciona al procónsul."
+    },
+    "exampleSynonym": {
+      "word": "gobernador romano",
+      "text": "El relato menciona al gobernador romano."
+    }
+  },
+  "procrastinar": {
+    "definition": "Dejar para más tarde algo que se debería hacer ahora.",
+    "synonyms": [
+      "posponer"
+    ],
+    "example": {
+      "word": "procrastinar",
+      "text": "No quiso procrastinar el trabajo."
+    },
+    "exampleSynonym": {
+      "word": "posponer",
+      "text": "No quiso posponer el trabajo."
+    }
+  },
+  "prodigar": {
+    "definition": "Dar algo en gran cantidad.",
+    "synonyms": [
+      "ofrecer"
+    ],
+    "example": {
+      "word": "prodigar",
+      "text": "Le gustaba prodigar elogios."
+    },
+    "exampleSynonym": {
+      "word": "ofrecer",
+      "text": "Le gustaba ofrecer elogios."
+    }
+  },
+  "proferir": {
+    "definition": "Decir algo en voz alta.",
+    "synonyms": [
+      "pronunciar"
+    ],
+    "example": {
+      "word": "proferir",
+      "text": "No quiso proferir insultos."
+    },
+    "exampleSynonym": {
+      "word": "pronunciar",
+      "text": "No quiso pronunciar insultos."
+    }
+  },
+  "profesar": {
+    "definition": "Seguir una idea, religión o creencia.",
+    "synonyms": [
+      "seguir"
+    ],
+    "example": {
+      "word": "profesar",
+      "text": "Decidió profesar esa religión."
+    },
+    "exampleSynonym": {
+      "word": "seguir",
+      "text": "Decidió seguir esa religión."
+    }
+  },
+  "profetizar": {
+    "definition": "Anunciar hechos futuros por inspiración divina.",
+    "synonyms": [
+      "vaticinar"
+    ],
+    "example": {
+      "word": "profetizar",
+      "text": "El relato le atribuye la capacidad de profetizar."
+    },
+    "exampleSynonym": {
+      "word": "vaticinar",
+      "text": "El relato le atribuye la capacidad de vaticinar."
+    }
+  },
+  "profilactica": {
+    "definition": "Parte de la medicina que busca evitar enfermedades.",
+    "synonyms": [
+      "medicina preventiva"
+    ],
+    "example": {
+      "word": "profiláctica",
+      "text": "Estudió profiláctica."
+    },
+    "exampleSynonym": {
+      "word": "medicina preventiva",
+      "text": "Estudió medicina preventiva."
+    }
+  },
+  "profilactico": {
+    "definition": "Que ayuda a evitar una enfermedad.",
+    "synonyms": [
+      "preventivo"
+    ],
+    "example": {
+      "word": "profiláctico",
+      "text": "Revisó el tratamiento profiláctico."
+    },
+    "exampleSynonym": {
+      "word": "preventivo",
+      "text": "Revisó el tratamiento preventivo."
+    }
+  },
+  "prohijar": {
+    "definition": "Adoptar a alguien como hijo o hija.",
+    "synonyms": [
+      "adoptar"
+    ],
+    "example": {
+      "word": "prohijar",
+      "text": "Decidieron prohijar al niño."
+    },
+    "exampleSynonym": {
+      "word": "adoptar",
+      "text": "Decidieron adoptar al niño."
+    }
+  },
+  "prole": {
+    "definition": "Hijos o descendientes de una persona.",
+    "synonyms": [
+      "descendencia"
+    ],
+    "example": {
+      "word": "prole",
+      "text": "Cuidaba de su prole."
+    },
+    "exampleSynonym": {
+      "word": "descendencia",
+      "text": "Cuidaba de su descendencia."
+    }
+  },
+  "prolegomeno": {
+    "definition": "Texto que presenta las ideas básicas antes de una obra.",
+    "synonyms": [
+      "introducción"
+    ],
+    "example": {
+      "word": "prolegómeno",
+      "text": "Leyó el prolegómeno del libro."
+    },
+    "exampleSynonym": {
+      "word": "introducción",
+      "text": "Leyó la introducción del libro."
+    }
+  },
+  "pronosticar": {
+    "definition": "Anunciar lo que probablemente ocurrirá según algunos indicios.",
+    "synonyms": [
+      "predecir"
+    ],
+    "example": {
+      "word": "pronosticar",
+      "text": "El informe intenta pronosticar el cambio."
+    },
+    "exampleSynonym": {
+      "word": "predecir",
+      "text": "El informe intenta predecir el cambio."
+    }
+  },
+  "propalar": {
+    "definition": "Divulgar información oculta, a menudo perjudicial.",
+    "synonyms": [
+      "revelar"
+    ],
+    "example": {
+      "word": "propalar",
+      "text": "No quiso propalar el secreto."
+    },
+    "exampleSynonym": {
+      "word": "revelar",
+      "text": "No quiso revelar el secreto."
+    }
+  },
+  "propasar": {
+    "definition": "Excederse en lo que se hace o se dice. Se usa en «propasarse».",
+    "synonyms": [
+      "extralimitarse"
+    ],
+    "example": {
+      "word": "propasar",
+      "text": "No quiso propasarse con sus palabras."
+    },
+    "exampleSynonym": {
+      "word": "extralimitarse",
+      "text": "No quiso extralimitarse con sus palabras."
+    }
+  },
+  "propender": {
+    "definition": "Tener tendencia a actuar o pensar de cierta manera.",
+    "synonyms": [
+      "tender"
+    ],
+    "example": {
+      "word": "propender",
+      "text": "Suele propender a la calma."
+    },
+    "exampleSynonym": {
+      "word": "tender",
+      "text": "Suele tender a la calma."
+    }
+  },
+  "propiciar": {
+    "definition": "Ayudar a que algo ocurra o se desarrolle.",
+    "synonyms": [
+      "favorecer"
+    ],
+    "example": {
+      "word": "propiciar",
+      "text": "La charla busca propiciar el diálogo."
+    },
+    "exampleSynonym": {
+      "word": "favorecer",
+      "text": "La charla busca favorecer el diálogo."
+    }
+  },
+  "propoleos": {
+    "definition": "Resina que las abejas usan para proteger la colmena.",
+    "synonyms": [
+      "propóleo"
+    ],
+    "example": {
+      "word": "propóleos",
+      "text": "El texto menciona los propóleos."
+    },
+    "exampleSynonym": {
+      "word": "propóleo",
+      "text": "El texto menciona el propóleo."
+    }
+  },
+  "propugnar": {
+    "definition": "Defender una idea o apoyar que se lleve a cabo.",
+    "synonyms": [
+      "respaldar"
+    ],
+    "example": {
+      "word": "propugnar",
+      "text": "Decidió propugnar la reforma."
+    },
+    "exampleSynonym": {
+      "word": "respaldar",
+      "text": "Decidió respaldar la reforma."
+    }
+  },
+  "propulsar": {
+    "definition": "Empujar algo hacia delante para que avance.",
+    "synonyms": [
+      "impulsar"
+    ],
+    "example": {
+      "word": "propulsar",
+      "text": "El motor puede propulsar la embarcación."
+    },
+    "exampleSynonym": {
+      "word": "impulsar",
+      "text": "El motor puede impulsar la embarcación."
+    }
+  },
+  "prorratear": {
+    "definition": "Repartir una cantidad según la parte que corresponde a cada uno.",
+    "synonyms": [
+      "repartir"
+    ],
+    "example": {
+      "word": "prorratear",
+      "text": "Van a prorratear el gasto."
+    },
+    "exampleSynonym": {
+      "word": "repartir",
+      "text": "Van a repartir el gasto."
+    }
+  },
+  "prorrumpir": {
+    "definition": "Empezar de repente a expresar una emoción o hacer un sonido.",
+    "synonyms": [
+      "estallar"
+    ],
+    "example": {
+      "word": "prorrumpir",
+      "text": "La sala empezó a prorrumpir en aplausos."
+    },
+    "exampleSynonym": {
+      "word": "estallar",
+      "text": "La sala empezó a estallar en aplausos."
+    }
+  },
+  "prosapia": {
+    "definition": "Origen familiar y antepasados de una persona.",
+    "synonyms": [
+      "ascendencia"
+    ],
+    "example": {
+      "word": "prosapia",
+      "text": "El libro habla de su prosapia."
+    },
+    "exampleSynonym": {
+      "word": "ascendencia",
+      "text": "El libro habla de su ascendencia."
+    }
+  },
+  "proscribir": {
+    "definition": "Obligar a alguien a vivir fuera de su país por motivos políticos.",
+    "synonyms": [
+      "desterrar"
+    ],
+    "example": {
+      "word": "proscribir",
+      "text": "Decidieron proscribir al dirigente."
+    },
+    "exampleSynonym": {
+      "word": "desterrar",
+      "text": "Decidieron desterrar al dirigente."
+    }
+  },
+  "proselitismo": {
+    "definition": "Esfuerzo por atraer seguidores a una idea o religión.",
+    "synonyms": [
+      "captación de seguidores"
+    ],
+    "example": {
+      "word": "proselitismo",
+      "text": "El ensayo estudia el proselitismo religioso."
+    },
+    "exampleSynonym": {
+      "word": "captación de seguidores",
+      "text": "El ensayo estudia la captación de seguidores religiosos."
+    }
+  },
+  "prospectiva": {
+    "definition": "Estudio de futuros posibles para prever cambios.",
+    "synonyms": [
+      "previsión del futuro"
+    ],
+    "example": {
+      "word": "prospectiva",
+      "text": "El equipo trabaja en prospectiva."
+    },
+    "exampleSynonym": {
+      "word": "previsión del futuro",
+      "text": "El equipo trabaja en la previsión del futuro."
+    }
+  },
+  "prosternarse": {
+    "definition": "Arrodillarse o inclinarse para mostrar respeto.",
+    "synonyms": [
+      "postrarse"
+    ],
+    "example": {
+      "word": "prosternarse",
+      "text": "Se dispuso a prosternarse ante la imagen."
+    },
+    "exampleSynonym": {
+      "word": "postrarse",
+      "text": "Se dispuso a postrarse ante la imagen."
+    }
+  },
+  "protagonizar": {
+    "definition": "Actuar como personaje principal en una obra.",
+    "synonyms": [
+      "interpretar el papel principal"
+    ],
+    "example": {
+      "word": "protagonizar",
+      "text": "Va a protagonizar la película."
+    },
+    "exampleSynonym": {
+      "word": "interpretar el papel principal",
+      "text": "Va a interpretar el papel principal en la película."
+    }
+  },
+  "protectorado": {
+    "definition": "Territorio que otro Estado controla en asuntos exteriores y defensa.",
+    "synonyms": [
+      "territorio protegido"
+    ],
+    "example": {
+      "word": "protectorado",
+      "text": "El libro estudia el protectorado."
+    },
+    "exampleSynonym": {
+      "word": "territorio protegido",
+      "text": "El libro estudia el territorio protegido."
+    }
+  },
+  "protestantismo": {
+    "definition": "Conjunto de iglesias cristianas surgidas de la Reforma del siglo XVI.",
+    "synonyms": [
+      "cristianismo reformado"
+    ],
+    "example": {
+      "word": "protestantismo",
+      "text": "Estudió el protestantismo."
+    },
+    "exampleSynonym": {
+      "word": "cristianismo reformado",
+      "text": "Estudió el cristianismo reformado."
+    }
+  },
+  "protocolar": {
+    "definition": "Incorporar un documento a un registro oficial.",
+    "synonyms": [
+      "protocolizar"
+    ],
+    "example": {
+      "word": "protocolar",
+      "text": "Fueron a protocolar el documento."
+    },
+    "exampleSynonym": {
+      "word": "protocolizar",
+      "text": "Fueron a protocolizar el documento."
+    }
+  },
+  "protoplaneta": {
+    "definition": "Planeta que todavía se está formando.",
+    "synonyms": [
+      "planeta en formación"
+    ],
+    "example": {
+      "word": "protoplaneta",
+      "text": "Observaron un protoplaneta."
+    },
+    "exampleSynonym": {
+      "word": "planeta en formación",
+      "text": "Observaron un planeta en formación."
+    }
+  },
+  "protoplasma": {
+    "definition": "Material vivo que forma el interior de una célula.",
+    "synonyms": [
+      "material celular"
+    ],
+    "example": {
+      "word": "protoplasma",
+      "text": "El dibujo señala el protoplasma."
+    },
+    "exampleSynonym": {
+      "word": "material celular",
+      "text": "El dibujo señala el material celular."
+    }
+  },
+  "proverbial": {
+    "definition": "Muy conocido o típico de alguien o algo.",
+    "synonyms": [
+      "famosa"
+    ],
+    "example": {
+      "word": "proverbial",
+      "text": "Recordó su proverbial paciencia."
+    },
+    "exampleSynonym": {
+      "word": "famosa",
+      "text": "Recordó su famosa paciencia."
+    }
+  },
+  "pruina": {
+    "definition": "Capa fina de cera que cubre algunas hojas y frutos.",
+    "synonyms": [
+      "capa cerosa"
+    ],
+    "example": {
+      "word": "pruina",
+      "text": "La uva conserva su pruina."
+    },
+    "exampleSynonym": {
+      "word": "capa cerosa",
+      "text": "La uva conserva su capa cerosa."
+    }
+  },
+  "psicoactivo": {
+    "definition": "Que afecta la forma de pensar, sentir o actuar.",
+    "synonyms": [
+      "psicotrópica"
+    ],
+    "example": {
+      "word": "psicoactiva",
+      "text": "El texto menciona una sustancia psicoactiva."
+    },
+    "exampleSynonym": {
+      "word": "psicotrópica",
+      "text": "El texto menciona una sustancia psicotrópica."
+    }
+  },
+  "psicoanalizar": {
+    "definition": "Estudiar o tratar a alguien mediante el psicoanálisis.",
+    "synonyms": [
+      "analizar"
+    ],
+    "example": {
+      "word": "psicoanalizar",
+      "text": "El relato intenta psicoanalizar al personaje."
+    },
+    "exampleSynonym": {
+      "word": "analizar",
+      "text": "El relato intenta analizar al personaje."
+    }
+  },
+  "psicodelia": {
+    "definition": "Movimiento artístico que usa colores y formas muy intensos.",
+    "synonyms": [
+      "cultura psicodélica"
+    ],
+    "example": {
+      "word": "psicodelia",
+      "text": "El museo estudia la psicodelia."
+    },
+    "exampleSynonym": {
+      "word": "cultura psicodélica",
+      "text": "El museo estudia la cultura psicodélica."
+    }
+  },
+  "psicofisica": {
+    "definition": "Estudio de cómo los estímulos físicos afectan los sentidos.",
+    "synonyms": [
+      "ciencia de la percepción"
+    ],
+    "example": {
+      "word": "psicofísica",
+      "text": "El curso incluye psicofísica."
+    },
+    "exampleSynonym": {
+      "word": "ciencia de la percepción",
+      "text": "El curso incluye la ciencia de la percepción."
+    }
+  },
+  "psicofisico": {
+    "definition": "Relacionado con el cuerpo y la mente.",
+    "synonyms": [
+      "corporal y mental"
+    ],
+    "example": {
+      "word": "psicofísico",
+      "text": "Evaluaron su estado psicofísico."
+    },
+    "exampleSynonym": {
+      "word": "corporal y mental",
+      "text": "Evaluaron su estado corporal y mental."
+    }
+  },
+  "psicofonia": {
+    "definition": "Grabación de sonidos que algunas personas atribuyen a espíritus.",
+    "synonyms": [
+      "grabación paranormal"
+    ],
+    "example": {
+      "word": "psicofonía",
+      "text": "El programa menciona una psicofonía."
+    },
+    "exampleSynonym": {
+      "word": "grabación paranormal",
+      "text": "El programa menciona una grabación paranormal."
+    }
+  },
+  "psicolinguistica": {
+    "definition": "Estudio de cómo aprendemos, entendemos y usamos el lenguaje.",
+    "synonyms": [
+      "estudio del lenguaje y la mente"
+    ],
+    "example": {
+      "word": "psicolingüística",
+      "text": "Estudia psicolingüística."
+    },
+    "exampleSynonym": {
+      "word": "estudio del lenguaje y la mente",
+      "text": "Sigue el estudio del lenguaje y la mente."
+    }
+  },
+  "psicometria": {
+    "definition": "Medición de capacidades o características psicológicas.",
+    "synonyms": [
+      "medición psicológica"
+    ],
+    "example": {
+      "word": "psicometría",
+      "text": "El informe trata de psicometría."
+    },
+    "exampleSynonym": {
+      "word": "medición psicológica",
+      "text": "El informe trata de medición psicológica."
+    }
+  },
+  "psiquis": {
+    "definition": "Mente o vida mental de una persona.",
+    "synonyms": [
+      "mente"
+    ],
+    "example": {
+      "word": "psiquis",
+      "text": "El libro estudia la psiquis humana."
+    },
+    "exampleSynonym": {
+      "word": "mente",
+      "text": "El libro estudia la mente humana."
+    }
+  },
+  "psitacismo": {
+    "definition": "Repetición de palabras sin comprender su significado.",
+    "synonyms": [
+      "memorización mecánica"
+    ],
+    "example": {
+      "word": "psitacismo",
+      "text": "Criticó el psitacismo en las clases."
+    },
+    "exampleSynonym": {
+      "word": "memorización mecánica",
+      "text": "Criticó la memorización mecánica en las clases."
+    }
+  },
+  "ptolemaico": {
+    "definition": "Relacionado con Ptolomeo o su modelo del universo.",
+    "synonyms": [
+      "relativo a Ptolomeo"
+    ],
+    "example": {
+      "word": "ptolemaico",
+      "text": "Estudió el modelo ptolemaico."
+    },
+    "exampleSynonym": {
+      "word": "relativo a Ptolomeo",
+      "text": "Estudió el modelo relativo a Ptolomeo."
+    }
+  },
+  "puar": {
+    "definition": "Hacer púas en un peine u otro objeto.",
+    "synonyms": [
+      "poner púas"
+    ],
+    "example": {
+      "word": "puar",
+      "text": "Aprendió a puar el peine."
+    },
+    "exampleSynonym": {
+      "word": "poner púas",
+      "text": "Aprendió a poner púas al peine."
+    }
+  },
+  "publicano": {
+    "definition": "En la antigua Roma, persona que cobraba impuestos públicos.",
+    "synonyms": [
+      "recaudador romano"
+    ],
+    "example": {
+      "word": "publicano",
+      "text": "El relato menciona a un publicano."
+    },
+    "exampleSynonym": {
+      "word": "recaudador romano",
+      "text": "El relato menciona a un recaudador romano."
+    }
+  },
+  "puches": {
+    "definition": "Plato de harina cocida en agua, a veces con leche.",
+    "synonyms": [
+      "gachas"
+    ],
+    "example": {
+      "word": "puches",
+      "text": "Preparó puches para desayunar."
+    },
+    "exampleSynonym": {
+      "word": "gachas",
+      "text": "Preparó gachas para desayunar."
+    }
+  },
+  "pudibundo": {
+    "definition": "Que muestra mucho pudor o se avergüenza fácilmente.",
+    "synonyms": [
+      "puritano"
+    ],
+    "example": {
+      "word": "pudibundo",
+      "text": "Parecía pudibundo ante el tema."
+    },
+    "exampleSynonym": {
+      "word": "puritano",
+      "text": "Parecía puritano ante el tema."
+    }
+  },
+  "pudico": {
+    "definition": "Que muestra modestia y pudor, especialmente en asuntos sexuales.",
+    "synonyms": [
+      "recatado"
+    ],
+    "example": {
+      "word": "púdico",
+      "text": "Mantuvo un gesto púdico."
+    },
+    "exampleSynonym": {
+      "word": "recatado",
+      "text": "Mantuvo un gesto recatado."
+    }
+  },
+  "puericultura": {
+    "definition": "Cuidado de los niños durante sus primeros años.",
+    "synonyms": [
+      "cuidado infantil"
+    ],
+    "example": {
+      "word": "puericultura",
+      "text": "Estudió puericultura."
+    },
+    "exampleSynonym": {
+      "word": "cuidado infantil",
+      "text": "Estudió cuidado infantil."
+    }
+  },
+  "pueril": {
+    "definition": "Relacionado con los niños o propio de su edad.",
+    "synonyms": [
+      "infantil"
+    ],
+    "example": {
+      "word": "pueril",
+      "text": "Era una reacción pueril."
+    },
+    "exampleSynonym": {
+      "word": "infantil",
+      "text": "Era una reacción infantil."
+    }
+  },
+  "puerilidad": {
+    "definition": "Actitud propia de un niño.",
+    "synonyms": [
+      "inocencia"
+    ],
+    "example": {
+      "word": "puerilidad",
+      "text": "Respondió con puerilidad."
+    },
+    "exampleSynonym": {
+      "word": "inocencia",
+      "text": "Respondió con inocencia."
+    }
+  },
+  "puerpera": {
+    "definition": "Mujer que ha dado a luz hace poco.",
+    "synonyms": [
+      "madre reciente"
+    ],
+    "example": {
+      "word": "puérpera",
+      "text": "La atendieron como puérpera."
+    },
+    "exampleSynonym": {
+      "word": "madre reciente",
+      "text": "La atendieron como madre reciente."
+    }
+  },
+  "pujo": {
+    "definition": "Ganas frecuentes y dolorosas de ir al baño, con dificultad para hacerlo.",
+    "synonyms": [
+      "tenesmo"
+    ],
+    "example": {
+      "word": "pujo",
+      "text": "El médico preguntó por el pujo."
+    },
+    "exampleSynonym": {
+      "word": "tenesmo",
+      "text": "El médico preguntó por el tenesmo."
+    }
+  },
+  "pulcritud": {
+    "definition": "Cuidado al mantener algo limpio y ordenado.",
+    "synonyms": [
+      "aseo"
+    ],
+    "example": {
+      "word": "pulcritud",
+      "text": "Mantuvo la sala con pulcritud."
+    },
+    "exampleSynonym": {
+      "word": "aseo",
+      "text": "Mantuvo la sala con aseo."
+    }
+  },
+  "pulsada": {
+    "definition": "Movimiento que se nota al tocar una arteria.",
+    "synonyms": [
+      "latido arterial"
+    ],
+    "example": {
+      "word": "pulsada",
+      "text": "Notó una pulsada regular."
+    },
+    "exampleSynonym": {
+      "word": "latido arterial",
+      "text": "Notó un latido arterial regular."
+    }
+  },
+  "pulsador": {
+    "definition": "Botón que se presiona para activar un aparato.",
+    "synonyms": [
+      "botón de activación"
+    ],
+    "example": {
+      "word": "pulsador",
+      "text": "Pulsó el pulsador verde."
+    },
+    "exampleSynonym": {
+      "word": "botón de activación",
+      "text": "Pulsó el botón de activación verde."
+    }
+  },
+  "pulseada": {
+    "definition": "Competencia para bajar el brazo de otra persona.",
+    "synonyms": [
+      "lucha de brazos"
+    ],
+    "example": {
+      "word": "pulseada",
+      "text": "Ganó la pulseada."
+    },
+    "exampleSynonym": {
+      "word": "lucha de brazos",
+      "text": "Ganó la lucha de brazos."
+    }
+  },
+  "pulsimetro": {
+    "definition": "Aparato que mide cuántas veces late el corazón por minuto.",
+    "synonyms": [
+      "medidor del ritmo cardíaco"
+    ],
+    "example": {
+      "word": "pulsímetro",
+      "text": "Consultó el pulsímetro."
+    },
+    "exampleSynonym": {
+      "word": "medidor del ritmo cardíaco",
+      "text": "Consultó el medidor del ritmo cardíaco."
+    }
+  },
+  "pulverizador": {
+    "definition": "Aparato que convierte un líquido en gotas muy finas.",
+    "synonyms": [
+      "rociador"
+    ],
+    "example": {
+      "word": "pulverizador",
+      "text": "Usó un pulverizador para humedecer la planta."
+    },
+    "exampleSynonym": {
+      "word": "rociador",
+      "text": "Usó un rociador para humedecer la planta."
+    }
+  },
+  "pulverulento": {
+    "definition": "Cubierto de polvo o formado por partículas de polvo.",
+    "synonyms": [
+      "polvoriento"
+    ],
+    "example": {
+      "word": "pulverulento",
+      "text": "El camino estaba pulverulento."
+    },
+    "exampleSynonym": {
+      "word": "polvoriento",
+      "text": "El camino estaba polvoriento."
+    }
+  },
+  "pumita": {
+    "definition": "Piedra volcánica muy ligera y llena de pequeños huecos.",
+    "synonyms": [
+      "piedra pómez"
+    ],
+    "example": {
+      "word": "pumita",
+      "text": "Encontró una pumita en la playa."
+    },
+    "exampleSynonym": {
+      "word": "piedra pómez",
+      "text": "Encontró una piedra pómez en la playa."
+    }
+  },
+  "pundonor": {
+    "definition": "Deseo de cuidar el buen nombre y hacer bien las cosas.",
+    "synonyms": [
+      "sentido del honor"
+    ],
+    "example": {
+      "word": "pundonor",
+      "text": "Actuó con pundonor."
+    },
+    "exampleSynonym": {
+      "word": "sentido del honor",
+      "text": "Actuó con sentido del honor."
+    }
+  },
+  "punible": {
+    "definition": "Que merece un castigo según la ley.",
+    "synonyms": [
+      "castigable por ley"
+    ],
+    "example": {
+      "word": "punible",
+      "text": "El texto describe una falta punible."
+    },
+    "exampleSynonym": {
+      "word": "castigable por ley",
+      "text": "El texto describe una falta castigable por ley."
+    }
+  },
+  "punitivo": {
+    "definition": "Que busca castigar una conducta.",
+    "synonyms": [
+      "de castigo"
+    ],
+    "example": {
+      "word": "punitiva",
+      "text": "Criticó la medida punitiva."
+    },
+    "exampleSynonym": {
+      "word": "de castigo",
+      "text": "Criticó la medida de castigo."
+    }
+  },
+  "puntillismo": {
+    "definition": "Estilo de pintura que forma imágenes con puntos de color.",
+    "synonyms": [
+      "pintura con puntos"
+    ],
+    "example": {
+      "word": "puntillismo",
+      "text": "Estudió el puntillismo."
+    },
+    "exampleSynonym": {
+      "word": "pintura con puntos",
+      "text": "Estudió la pintura con puntos."
+    }
+  },
+  "puntillo": {
+    "definition": "Amor propio exagerado por asuntos de poca importancia.",
+    "synonyms": [
+      "orgullo exagerado"
+    ],
+    "example": {
+      "word": "puntillo",
+      "text": "Se ofendió por puntillo."
+    },
+    "exampleSynonym": {
+      "word": "orgullo exagerado",
+      "text": "Se ofendió por orgullo exagerado."
+    }
+  },
+  "punzar": {
+    "definition": "Pinchar con un objeto puntiagudo.",
+    "synonyms": [
+      "pinchar"
+    ],
+    "example": {
+      "word": "punzar",
+      "text": "Podía punzar la tela."
+    },
+    "exampleSynonym": {
+      "word": "pinchar",
+      "text": "Podía pinchar la tela."
+    }
+  },
+  "puposo": {
+    "definition": "Que tiene pupas o lesiones en la piel.",
+    "synonyms": [
+      "con pupas"
+    ],
+    "example": {
+      "word": "puposo",
+      "text": "El animal estaba puposo."
+    },
+    "exampleSynonym": {
+      "word": "con pupas",
+      "text": "El animal estaba con pupas."
+    }
+  },
+  "purgador": {
+    "definition": "Pieza que deja salir aire de un aparato.",
+    "synonyms": [
+      "válvula de aire"
+    ],
+    "example": {
+      "word": "purgador",
+      "text": "Revisó el purgador."
+    },
+    "exampleSynonym": {
+      "word": "válvula de aire",
+      "text": "Revisó la válvula de aire."
+    }
+  },
+  "purgante": {
+    "definition": "Medicamento que ayuda a evacuar el intestino.",
+    "synonyms": [
+      "laxante"
+    ],
+    "example": {
+      "word": "purgante",
+      "text": "El médico mencionó un purgante."
+    },
+    "exampleSynonym": {
+      "word": "laxante",
+      "text": "El médico mencionó un laxante."
+    }
+  },
+  "purificador": {
+    "definition": "Aparato que quita impurezas del agua o del aire.",
+    "synonyms": [
+      "filtro de agua"
+    ],
+    "example": {
+      "word": "purificador",
+      "text": "Instalaron un purificador de agua."
+    },
+    "exampleSynonym": {
+      "word": "filtro de agua",
+      "text": "Instalaron un filtro de agua."
+    }
+  },
+  "purin": {
+    "definition": "Líquido de estiércol que puede usarse como abono.",
+    "synonyms": [
+      "abono líquido"
+    ],
+    "example": {
+      "word": "purín",
+      "text": "El campo recibió purín."
+    },
+    "exampleSynonym": {
+      "word": "abono líquido",
+      "text": "El campo recibió abono líquido."
+    }
+  },
+  "purina": {
+    "definition": "Sustancia química presente en el ADN y el ARN.",
+    "synonyms": [
+      "base nitrogenada"
+    ],
+    "example": {
+      "word": "purina",
+      "text": "El texto menciona una purina."
+    },
+    "exampleSynonym": {
+      "word": "base nitrogenada",
+      "text": "El texto menciona una base nitrogenada."
+    }
+  },
+  "purismo": {
+    "definition": "Preferencia por conservar las formas tradicionales de un idioma.",
+    "synonyms": [
+      "cuidado estricto del idioma"
+    ],
+    "example": {
+      "word": "purismo",
+      "text": "El ensayo critica el purismo."
+    },
+    "exampleSynonym": {
+      "word": "cuidado estricto del idioma",
+      "text": "El ensayo critica el cuidado estricto del idioma."
+    }
+  },
+  "pustuloso": {
+    "definition": "Que tiene pústulas, pequeños granos con pus.",
+    "synonyms": [
+      "con pústulas"
+    ],
+    "example": {
+      "word": "pustulosa",
+      "text": "La piel estaba pustulosa."
+    },
+    "exampleSynonym": {
+      "word": "con pústulas",
+      "text": "La zona quedó con pústulas."
+    }
+  },
+  "puya": {
+    "definition": "Punta metálica fijada a una vara.",
+    "synonyms": [
+      "punta metálica"
+    ],
+    "example": {
+      "word": "puya",
+      "text": "El dibujo muestra la puya."
+    },
+    "exampleSynonym": {
+      "word": "punta metálica",
+      "text": "El dibujo muestra la punta metálica."
+    }
+  },
+  "puzolana": {
+    "definition": "Roca volcánica molida que se mezcla con cal para hacer mortero.",
+    "synonyms": [
+      "roca volcánica molida"
+    ],
+    "example": {
+      "word": "puzolana",
+      "text": "El texto menciona la puzolana."
+    },
+    "exampleSynonym": {
+      "word": "roca volcánica molida",
+      "text": "El texto menciona la roca volcánica molida."
+    }
+  }
+}
