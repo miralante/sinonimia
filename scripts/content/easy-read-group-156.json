@@ -1,0 +1,1402 @@
+{
+  "dula": {
+    "definition": "Terreno que recibe agua de riego cuando llega su turno.",
+    "synonyms": [
+      "terreno de riego"
+    ],
+    "example": {
+      "word": "dula",
+      "text": "Llegó el agua a la dula."
+    },
+    "exampleSynonym": {
+      "word": "terreno de riego",
+      "text": "Llegó el agua al terreno de riego."
+    }
+  },
+  "dulcificar": {
+    "definition": "Hacer que algo sepa más dulce.",
+    "synonyms": [
+      "endulzar"
+    ],
+    "example": {
+      "word": "dulcificar",
+      "text": "Va a dulcificar el té."
+    },
+    "exampleSynonym": {
+      "word": "endulzar",
+      "text": "Va a endulzar el té."
+    }
+  },
+  "dulzaina": {
+    "definition": "Instrumento de viento de madera y sonido agudo. Tiene una lengüeta doble.",
+    "synonyms": [
+      "instrumento de viento"
+    ],
+    "example": {
+      "word": "dulzaina",
+      "text": "Toca la dulzaina."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de viento",
+      "text": "Toca el instrumento de viento."
+    }
+  },
+  "duma": {
+    "definition": "Cámara del parlamento ruso donde se debaten y aprueban leyes.",
+    "synonyms": [
+      "cámara parlamentaria"
+    ],
+    "example": {
+      "word": "duma",
+      "text": "La duma debatió la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "cámara parlamentaria",
+      "text": "La cámara parlamentaria debatió la propuesta."
+    }
+  },
+  "duplicidad": {
+    "definition": "Engaño que consiste en ocultar lo que se piensa o se quiere.",
+    "synonyms": [
+      "falta de sinceridad"
+    ],
+    "example": {
+      "word": "duplicidad",
+      "text": "Le molestó su duplicidad."
+    },
+    "exampleSynonym": {
+      "word": "falta de sinceridad",
+      "text": "Le molestó su falta de sinceridad."
+    }
+  },
+  "ebanisteria": {
+    "definition": "Oficio de fabricar y reparar muebles de madera fina.",
+    "synonyms": [
+      "carpintería de muebles"
+    ],
+    "example": {
+      "word": "ebanistería",
+      "text": "Estudia ebanistería."
+    },
+    "exampleSynonym": {
+      "word": "carpintería de muebles",
+      "text": "Estudia carpintería de muebles."
+    }
+  },
+  "echadero": {
+    "definition": "Lugar preparado para dormir o descansar.",
+    "synonyms": [
+      "lugar de descanso"
+    ],
+    "example": {
+      "word": "echadero",
+      "text": "Buscó un echadero tranquilo."
+    },
+    "exampleSynonym": {
+      "word": "lugar de descanso",
+      "text": "Buscó un lugar de descanso tranquilo."
+    }
+  },
+  "eclectico": {
+    "definition": "Que combina ideas o estilos de distintos orígenes.",
+    "synonyms": [
+      "de estilos variados"
+    ],
+    "example": {
+      "word": "ecléctico",
+      "text": "Tiene un gusto ecléctico."
+    },
+    "exampleSynonym": {
+      "word": "de estilos variados",
+      "text": "Tiene un gusto de estilos variados."
+    }
+  },
+  "eclesiastico": {
+    "definition": "Relacionado con la Iglesia o sus sacerdotes.",
+    "synonyms": [
+      "de la Iglesia"
+    ],
+    "example": {
+      "word": "eclesiástico",
+      "text": "Estudió el arte eclesiástico."
+    },
+    "exampleSynonym": {
+      "word": "de la Iglesia",
+      "text": "Estudió el arte de la Iglesia."
+    }
+  },
+  "ecologismo": {
+    "definition": "Movimiento social y político que busca proteger la naturaleza.",
+    "synonyms": [
+      "movimiento ecologista"
+    ],
+    "example": {
+      "word": "ecologismo",
+      "text": "El libro trata del ecologismo."
+    },
+    "exampleSynonym": {
+      "word": "movimiento ecologista",
+      "text": "El libro trata del movimiento ecologista."
+    }
+  },
+  "economato": {
+    "definition": "Tienda donde los miembros de una institución compran más barato.",
+    "synonyms": [
+      "tienda para miembros"
+    ],
+    "example": {
+      "word": "economato",
+      "text": "Compró pan en el economato."
+    },
+    "exampleSynonym": {
+      "word": "tienda para miembros",
+      "text": "Compró pan en la tienda para miembros."
+    }
+  },
+  "econometrico": {
+    "definition": "Relacionado con el estudio de la economía mediante cálculos y estadísticas.",
+    "synonyms": [
+      "de la econometría"
+    ],
+    "example": {
+      "word": "econométrico",
+      "text": "Preparó un modelo econométrico."
+    },
+    "exampleSynonym": {
+      "word": "de la econometría",
+      "text": "Preparó un modelo de la econometría."
+    }
+  },
+  "ecuanime": {
+    "definition": "Que mantiene la calma y juzga sin favoritismos.",
+    "synonyms": [
+      "imparcial"
+    ],
+    "example": {
+      "word": "ecuánime",
+      "text": "Fue ecuánime al decidir."
+    },
+    "exampleSynonym": {
+      "word": "imparcial",
+      "text": "Fue imparcial al decidir."
+    }
+  },
+  "ecuanimidad": {
+    "definition": "Calma y equilibrio de ánimo ante las dificultades.",
+    "synonyms": [
+      "serenidad"
+    ],
+    "example": {
+      "word": "ecuanimidad",
+      "text": "Respondió con ecuanimidad."
+    },
+    "exampleSynonym": {
+      "word": "serenidad",
+      "text": "Respondió con serenidad."
+    }
+  },
+  "ecumenico": {
+    "definition": "Que abarca todo el mundo.",
+    "synonyms": [
+      "universal"
+    ],
+    "example": {
+      "word": "ecuménico",
+      "text": "El autor defendía un enfoque ecuménico."
+    },
+    "exampleSynonym": {
+      "word": "universal",
+      "text": "El autor defendía un enfoque universal."
+    }
+  },
+  "ecumenismo": {
+    "definition": "Movimiento que busca unir a las distintas iglesias cristianas.",
+    "synonyms": [
+      "movimiento por la unidad cristiana"
+    ],
+    "example": {
+      "word": "ecumenismo",
+      "text": "Estudió el ecumenismo."
+    },
+    "exampleSynonym": {
+      "word": "movimiento por la unidad cristiana",
+      "text": "Estudió el movimiento por la unidad cristiana."
+    }
+  },
+  "edificante": {
+    "definition": "Que enseña algo valioso o anima a actuar bien.",
+    "synonyms": [
+      "ejemplar"
+    ],
+    "example": {
+      "word": "edificante",
+      "text": "Contó una historia edificante."
+    },
+    "exampleSynonym": {
+      "word": "ejemplar",
+      "text": "Contó una historia ejemplar."
+    }
+  },
+  "edificar": {
+    "definition": "Construir un edificio.",
+    "synonyms": [
+      "construir"
+    ],
+    "example": {
+      "word": "edificar",
+      "text": "Quieren edificar una casa."
+    },
+    "exampleSynonym": {
+      "word": "construir",
+      "text": "Quieren construir una casa."
+    }
+  },
+  "efelide": {
+    "definition": "Mancha pequeña y parda de la piel. Suele aparecer con el sol.",
+    "synonyms": [
+      "peca"
+    ],
+    "example": {
+      "word": "efélide",
+      "text": "Tiene una efélide en la mejilla."
+    },
+    "exampleSynonym": {
+      "word": "peca",
+      "text": "Tiene una peca en la mejilla."
+    }
+  },
+  "efemeride": {
+    "definition": "Hecho importante que se recuerda al llegar su aniversario.",
+    "synonyms": [
+      "hecho conmemorado"
+    ],
+    "example": {
+      "word": "efeméride",
+      "text": "Hoy recuerdan una efeméride."
+    },
+    "exampleSynonym": {
+      "word": "hecho conmemorado",
+      "text": "Hoy recuerdan un hecho conmemorado."
+    }
+  },
+  "efervescente": {
+    "definition": "Que forma burbujas de gas en un líquido.",
+    "synonyms": [
+      "burbujeante"
+    ],
+    "example": {
+      "word": "efervescente",
+      "text": "El agua está efervescente."
+    },
+    "exampleSynonym": {
+      "word": "burbujeante",
+      "text": "El agua está burbujeante."
+    }
+  },
+  "efluvio": {
+    "definition": "Partículas que salen de una sustancia y a menudo desprenden olor.",
+    "synonyms": [
+      "emanación"
+    ],
+    "example": {
+      "word": "efluvio",
+      "text": "Percibió un efluvio de perfume."
+    },
+    "exampleSynonym": {
+      "word": "emanación",
+      "text": "Percibió una emanación de perfume."
+    }
+  },
+  "efugio": {
+    "definition": "Excusa para evitar una obligación o una dificultad.",
+    "synonyms": [
+      "pretexto"
+    ],
+    "example": {
+      "word": "efugio",
+      "text": "Buscó un efugio para marcharse."
+    },
+    "exampleSynonym": {
+      "word": "pretexto",
+      "text": "Buscó un pretexto para marcharse."
+    }
+  },
+  "efusividad": {
+    "definition": "Forma intensa y cariñosa de expresar lo que se siente.",
+    "synonyms": [
+      "calidez"
+    ],
+    "example": {
+      "word": "efusividad",
+      "text": "Lo recibió con efusividad."
+    },
+    "exampleSynonym": {
+      "word": "calidez",
+      "text": "Lo recibió con calidez."
+    }
+  },
+  "egiptologia": {
+    "definition": "Estudio de la historia y la cultura del antiguo Egipto.",
+    "synonyms": [
+      "estudio del antiguo Egipto"
+    ],
+    "example": {
+      "word": "egiptología",
+      "text": "Estudia egiptología."
+    },
+    "exampleSynonym": {
+      "word": "estudio del antiguo Egipto",
+      "text": "Se dedica al estudio del antiguo Egipto."
+    }
+  },
+  "egocentrismo": {
+    "definition": "Tendencia a valorar más la propia visión que la de otros.",
+    "synonyms": [
+      "centrarse"
+    ],
+    "example": {
+      "word": "egocentrismo",
+      "text": "Criticó su egocentrismo."
+    },
+    "exampleSynonym": {
+      "word": "centrarse",
+      "text": "Criticó su manera de centrarse en sí mismo."
+    }
+  },
+  "egotismo": {
+    "definition": "Costumbre de hablar demasiado de uno mismo.",
+    "synonyms": [
+      "vanidad"
+    ],
+    "example": {
+      "word": "egotismo",
+      "text": "Su egotismo cansaba al grupo."
+    },
+    "exampleSynonym": {
+      "word": "vanidad",
+      "text": "Su vanidad cansaba al grupo."
+    }
+  },
+  "egresar": {
+    "definition": "Salir de un lugar.",
+    "synonyms": [
+      "salir"
+    ],
+    "example": {
+      "word": "egresar",
+      "text": "Va a egresar del edificio."
+    },
+    "exampleSynonym": {
+      "word": "salir",
+      "text": "Va a salir del edificio."
+    }
+  },
+  "egreso": {
+    "definition": "Salida de un lugar.",
+    "synonyms": [
+      "salida"
+    ],
+    "example": {
+      "word": "egreso",
+      "text": "Registraron su egreso."
+    },
+    "exampleSynonym": {
+      "word": "salida",
+      "text": "Registraron su salida."
+    }
+  },
+  "ejemplarizar": {
+    "definition": "Enseñar a actuar bien mediante el ejemplo.",
+    "synonyms": [
+      "dar ejemplo"
+    ],
+    "example": {
+      "word": "ejemplarizar",
+      "text": "Quiso ejemplarizar con su conducta."
+    },
+    "exampleSynonym": {
+      "word": "dar ejemplo",
+      "text": "Quiso dar ejemplo con su conducta."
+    }
+  },
+  "ejemplificar": {
+    "definition": "Aclarar algo mediante uno o varios ejemplos.",
+    "synonyms": [
+      "ilustrar"
+    ],
+    "example": {
+      "word": "ejemplificar",
+      "text": "Usó un dibujo para ejemplificar la idea."
+    },
+    "exampleSynonym": {
+      "word": "ilustrar",
+      "text": "Usó un dibujo para ilustrar la idea."
+    }
+  },
+  "electoralismo": {
+    "definition": "Buscar votos como objetivo principal de la actividad política.",
+    "synonyms": [
+      "búsqueda de votos"
+    ],
+    "example": {
+      "word": "electoralismo",
+      "text": "Criticó el electoralismo del partido."
+    },
+    "exampleSynonym": {
+      "word": "búsqueda de votos",
+      "text": "Criticó la búsqueda de votos del partido."
+    }
+  },
+  "electrificar": {
+    "definition": "Adaptar una máquina o vehículo para que funcione con electricidad.",
+    "synonyms": [
+      "hacer funcionar con electricidad"
+    ],
+    "example": {
+      "word": "electrificar",
+      "text": "Van a electrificar el tren."
+    },
+    "exampleSynonym": {
+      "word": "hacer funcionar con electricidad",
+      "text": "Van a hacer funcionar con electricidad el tren."
+    }
+  },
+  "electroiman": {
+    "definition": "Imán que funciona cuando pasa corriente eléctrica por una bobina.",
+    "synonyms": [
+      "imán eléctrico"
+    ],
+    "example": {
+      "word": "electroimán",
+      "text": "El aparato usa un electroimán."
+    },
+    "exampleSynonym": {
+      "word": "imán eléctrico",
+      "text": "El aparato usa un imán eléctrico."
+    }
+  },
+  "electrotipico": {
+    "definition": "Relacionado con la técnica de copiar relieves mediante electricidad.",
+    "synonyms": [
+      "de la electrotipia"
+    ],
+    "example": {
+      "word": "electrotípico",
+      "text": "Leyó sobre el proceso electrotípico."
+    },
+    "exampleSynonym": {
+      "word": "de la electrotipia",
+      "text": "Leyó sobre el proceso de la electrotipia."
+    }
+  },
+  "elegiaco": {
+    "definition": "Relacionado con una elegía, poema que expresa tristeza.",
+    "synonyms": [
+      "de elegía"
+    ],
+    "example": {
+      "word": "elegíaco",
+      "text": "Escribió un poema elegíaco."
+    },
+    "exampleSynonym": {
+      "word": "de elegía",
+      "text": "Escribió un poema en forma de elegía."
+    }
+  },
+  "elipse": {
+    "definition": "Curva cerrada parecida a un óvalo. Las distancias desde ella a dos puntos fijos suman siempre lo mismo.",
+    "synonyms": [
+      "curva ovalada"
+    ],
+    "example": {
+      "word": "elipse",
+      "text": "Dibujó una elipse."
+    },
+    "exampleSynonym": {
+      "word": "curva ovalada",
+      "text": "Dibujó una curva ovalada."
+    }
+  },
+  "elitismo": {
+    "definition": "Actitud que da preferencia a un grupo selecto. Limita el acceso a otros.",
+    "synonyms": [
+      "exclusivismo"
+    ],
+    "example": {
+      "word": "elitismo",
+      "text": "Criticó el elitismo del club."
+    },
+    "exampleSynonym": {
+      "word": "exclusivismo",
+      "text": "Criticó el exclusivismo del club."
+    }
+  },
+  "elongar": {
+    "definition": "Alargar algo tirando de ello.",
+    "synonyms": [
+      "estirar"
+    ],
+    "example": {
+      "word": "elongar",
+      "text": "Intentó elongar el material."
+    },
+    "exampleSynonym": {
+      "word": "estirar",
+      "text": "Intentó estirar el material."
+    }
+  },
+  "elucidar": {
+    "definition": "Aclarar algo difícil de entender.",
+    "synonyms": [
+      "aclarar"
+    ],
+    "example": {
+      "word": "elucidar",
+      "text": "Buscan elucidar la duda."
+    },
+    "exampleSynonym": {
+      "word": "aclarar",
+      "text": "Buscan aclarar la duda."
+    }
+  },
+  "elucubrar": {
+    "definition": "Pensar mucho en ideas complicadas, a veces poco claras.",
+    "synonyms": [
+      "darle vueltas"
+    ],
+    "example": {
+      "word": "elucubrar",
+      "text": "Se puso a elucubrar sobre el asunto."
+    },
+    "exampleSynonym": {
+      "word": "darle vueltas",
+      "text": "Se puso a darle vueltas al asunto."
+    }
+  },
+  "emancipar": {
+    "definition": "Liberar a alguien de una autoridad o situación de sometimiento.",
+    "synonyms": [
+      "liberar"
+    ],
+    "example": {
+      "word": "emancipar",
+      "text": "La ley permitió emancipar a los jóvenes."
+    },
+    "exampleSynonym": {
+      "word": "liberar",
+      "text": "La ley permitió liberar a los jóvenes de esa autoridad."
+    }
+  },
+  "embalsar": {
+    "definition": "Retener agua en una balsa o un embalse.",
+    "synonyms": [
+      "almacenar"
+    ],
+    "example": {
+      "word": "embalsar",
+      "text": "Van a embalsar el agua."
+    },
+    "exampleSynonym": {
+      "word": "almacenar",
+      "text": "Van a almacenar el agua."
+    }
+  },
+  "embarbecer": {
+    "definition": "Empezar a crecerle la barba a un hombre.",
+    "synonyms": [
+      "echar barba"
+    ],
+    "example": {
+      "word": "embarbecer",
+      "text": "El joven comenzó a embarbecer."
+    },
+    "exampleSynonym": {
+      "word": "echar barba",
+      "text": "El joven empezó a echar barba."
+    }
+  },
+  "embarrar": {
+    "definition": "Cubrir o manchar algo con barro.",
+    "synonyms": [
+      "manchar de barro"
+    ],
+    "example": {
+      "word": "embarrar",
+      "text": "No quiso embarrar los zapatos."
+    },
+    "exampleSynonym": {
+      "word": "manchar de barro",
+      "text": "No quiso manchar de barro los zapatos."
+    }
+  },
+  "embarullar": {
+    "definition": "Mezclar o desordenar cosas hasta causar confusión.",
+    "synonyms": [
+      "enredar"
+    ],
+    "example": {
+      "word": "embarullar",
+      "text": "No debes embarullar los datos."
+    },
+    "exampleSynonym": {
+      "word": "enredar",
+      "text": "No debes enredar los datos."
+    }
+  },
+  "embaucar": {
+    "definition": "Engañar a alguien aprovechando su confianza.",
+    "synonyms": [
+      "engañar"
+    ],
+    "example": {
+      "word": "embaucar",
+      "text": "Intentó embaucar al cliente."
+    },
+    "exampleSynonym": {
+      "word": "engañar",
+      "text": "Intentó engañar al cliente."
+    }
+  },
+  "embazar": {
+    "definition": "Bloquear algo con barro u otra sustancia blanda.",
+    "synonyms": [
+      "atascar"
+    ],
+    "example": {
+      "word": "embazar",
+      "text": "El barro pudo embazar el conducto."
+    },
+    "exampleSynonym": {
+      "word": "atascar",
+      "text": "El barro pudo atascar el conducto."
+    }
+  },
+  "embazarse": {
+    "definition": "En juegos de cartas, entrar en una baza.",
+    "synonyms": [
+      "participar en una baza"
+    ],
+    "example": {
+      "word": "embazarse",
+      "text": "Decidió embazarse."
+    },
+    "exampleSynonym": {
+      "word": "participar en una baza",
+      "text": "Decidió participar en una baza."
+    }
+  },
+  "embebecer": {
+    "definition": "Entretener o deleitar mucho a alguien.",
+    "synonyms": [
+      "encantar"
+    ],
+    "example": {
+      "word": "embebecer",
+      "text": "El relato pudo embebecer al público."
+    },
+    "exampleSynonym": {
+      "word": "encantar",
+      "text": "El relato pudo encantar al público."
+    }
+  },
+  "embeber": {
+    "definition": "Hacer que un sólido absorba un líquido.",
+    "synonyms": [
+      "empapar"
+    ],
+    "example": {
+      "word": "embeber",
+      "text": "Hay que embeber la tela en agua."
+    },
+    "exampleSynonym": {
+      "word": "empapar",
+      "text": "Hay que empapar la tela en agua."
+    }
+  },
+  "embelecar": {
+    "definition": "Engañar a alguien con apariencias falsas.",
+    "synonyms": [
+      "engañar"
+    ],
+    "example": {
+      "word": "embelecar",
+      "text": "Quiso embelecar al público."
+    },
+    "exampleSynonym": {
+      "word": "engañar",
+      "text": "Quiso engañar al público."
+    }
+  },
+  "embeleco": {
+    "definition": "Engaño que busca ganarse la confianza de alguien.",
+    "synonyms": [
+      "engaño"
+    ],
+    "example": {
+      "word": "embeleco",
+      "text": "Descubrió el embeleco."
+    },
+    "exampleSynonym": {
+      "word": "engaño",
+      "text": "Descubrió el engaño."
+    }
+  },
+  "embermejecer": {
+    "definition": "Teñir algo de color rojizo.",
+    "synonyms": [
+      "enrojecer"
+    ],
+    "example": {
+      "word": "embermejecer",
+      "text": "El sol pareció embermejecer el cielo."
+    },
+    "exampleSynonym": {
+      "word": "enrojecer",
+      "text": "El sol pareció enrojecer el cielo."
+    }
+  },
+  "emblandecer": {
+    "definition": "Hacer que algo quede más blando.",
+    "synonyms": [
+      "ablandar"
+    ],
+    "example": {
+      "word": "emblandecer",
+      "text": "El agua puede emblandecer la masa."
+    },
+    "exampleSynonym": {
+      "word": "ablandar",
+      "text": "El agua puede ablandar la masa."
+    }
+  },
+  "embocadura": {
+    "definition": "Abertura de entrada de un conducto, canal o recipiente.",
+    "synonyms": [
+      "entrada"
+    ],
+    "example": {
+      "word": "embocadura",
+      "text": "Limpió la embocadura del tubo."
+    },
+    "exampleSynonym": {
+      "word": "entrada",
+      "text": "Limpió la entrada del tubo."
+    }
+  },
+  "embolismo": {
+    "definition": "Días añadidos a un calendario para ajustar sus ciclos.",
+    "synonyms": [
+      "ajuste del calendario"
+    ],
+    "example": {
+      "word": "embolismo",
+      "text": "Estudió el embolismo del calendario."
+    },
+    "exampleSynonym": {
+      "word": "ajuste del calendario",
+      "text": "Estudió el ajuste del calendario."
+    }
+  },
+  "emborronar": {
+    "definition": "Manchar el papel con tinta o trazos.",
+    "synonyms": [
+      "manchar"
+    ],
+    "example": {
+      "word": "emborronar",
+      "text": "Puede emborronar la hoja."
+    },
+    "exampleSynonym": {
+      "word": "manchar",
+      "text": "Puede manchar la hoja."
+    }
+  },
+  "embotarse": {
+    "definition": "Ponerse las botas.",
+    "synonyms": [
+      "ponerse las botas"
+    ],
+    "example": {
+      "word": "embotarse",
+      "text": "Tardó en embotarse."
+    },
+    "exampleSynonym": {
+      "word": "ponerse las botas",
+      "text": "Tardó en ponerse las botas."
+    }
+  },
+  "embotelladora": {
+    "definition": "Máquina o empresa que pone líquidos en botellas.",
+    "synonyms": [
+      "envasadora"
+    ],
+    "example": {
+      "word": "embotelladora",
+      "text": "Llegó la embotelladora."
+    },
+    "exampleSynonym": {
+      "word": "envasadora",
+      "text": "Llegó la envasadora."
+    }
+  },
+  "embotellar": {
+    "definition": "Poner un líquido en botellas. En el habla informal, impedir que alguien avance.",
+    "synonyms": [
+      "envasar"
+    ],
+    "example": {
+      "word": "embotellar",
+      "text": "Van a embotellar el zumo."
+    },
+    "exampleSynonym": {
+      "word": "envasar",
+      "text": "Van a envasar el zumo."
+    }
+  },
+  "embozar": {
+    "definition": "Cubrir la parte baja de la cara con una prenda.",
+    "synonyms": [
+      "cubrió"
+    ],
+    "example": {
+      "word": "embozó",
+      "text": "Se embozó con la bufanda."
+    },
+    "exampleSynonym": {
+      "word": "cubrió",
+      "text": "Se cubrió la cara con la bufanda."
+    }
+  },
+  "embozo": {
+    "definition": "Parte de la sábana doblada junto a la cara.",
+    "synonyms": [
+      "doblez de la sábana"
+    ],
+    "example": {
+      "word": "embozo",
+      "text": "Ajustó el embozo."
+    },
+    "exampleSynonym": {
+      "word": "doblez de la sábana",
+      "text": "Ajustó el doblez de la sábana."
+    }
+  },
+  "embragar": {
+    "definition": "Unir dos ejes de una máquina mediante un mecanismo.",
+    "synonyms": [
+      "acoplar"
+    ],
+    "example": {
+      "word": "embragar",
+      "text": "Hay que embragar los ejes."
+    },
+    "exampleSynonym": {
+      "word": "acoplar",
+      "text": "Hay que acoplar los ejes."
+    }
+  },
+  "embravecer": {
+    "definition": "Hacer que alguien se enfade o se vuelva más feroz.",
+    "synonyms": [
+      "enfurecer"
+    ],
+    "example": {
+      "word": "embravecer",
+      "text": "La noticia pudo embravecerlo."
+    },
+    "exampleSynonym": {
+      "word": "enfurecer",
+      "text": "La noticia pudo enfurecerlo."
+    }
+  },
+  "embrocar": {
+    "definition": "Vaciar el contenido de una vasija en otra.",
+    "synonyms": [
+      "verter"
+    ],
+    "example": {
+      "word": "embrocar",
+      "text": "Va a embrocar el líquido."
+    },
+    "exampleSynonym": {
+      "word": "verter",
+      "text": "Va a verter el líquido."
+    }
+  },
+  "embrollar": {
+    "definition": "Confundir o complicar un asunto.",
+    "synonyms": [
+      "enredar"
+    ],
+    "example": {
+      "word": "embrollar",
+      "text": "No quieras embrollar el asunto."
+    },
+    "exampleSynonym": {
+      "word": "enredar",
+      "text": "No quieras enredar el asunto."
+    }
+  },
+  "embromar": {
+    "definition": "Hacer bromas a alguien para divertirse.",
+    "synonyms": [
+      "bromear"
+    ],
+    "example": {
+      "word": "embromar",
+      "text": "Se puso a embromar a su amigo."
+    },
+    "exampleSynonym": {
+      "word": "bromear",
+      "text": "Se puso a bromear con su amigo."
+    }
+  },
+  "embrujar": {
+    "definition": "Hacer algo a alguien mediante un supuesto hechizo.",
+    "synonyms": [
+      "hechizar"
+    ],
+    "example": {
+      "word": "embrujar",
+      "text": "El cuento habla de embrujar al personaje."
+    },
+    "exampleSynonym": {
+      "word": "hechizar",
+      "text": "El cuento habla de hechizar al personaje."
+    }
+  },
+  "embrujo": {
+    "definition": "Supuesto hechizo. También, atracción muy fuerte.",
+    "synonyms": [
+      "hechizo"
+    ],
+    "example": {
+      "word": "embrujo",
+      "text": "El personaje cayó bajo un embrujo."
+    },
+    "exampleSynonym": {
+      "word": "hechizo",
+      "text": "El personaje cayó bajo un hechizo."
+    }
+  },
+  "embrutecer": {
+    "definition": "Hacer que alguien pierda capacidad de razonar. También, hacer que actúe peor.",
+    "synonyms": [
+      "atontar"
+    ],
+    "example": {
+      "word": "embrutecer",
+      "text": "El ruido parecía embrutecerlo."
+    },
+    "exampleSynonym": {
+      "word": "atontar",
+      "text": "El ruido parecía atontarlo."
+    }
+  },
+  "embuste": {
+    "definition": "Mentira inventada para engañar.",
+    "synonyms": [
+      "mentira"
+    ],
+    "example": {
+      "word": "embuste",
+      "text": "No creyó el embuste."
+    },
+    "exampleSynonym": {
+      "word": "mentira",
+      "text": "No creyó la mentira."
+    }
+  },
+  "embustear": {
+    "definition": "Mentir a menudo para engañar a otros.",
+    "synonyms": [
+      "mentir"
+    ],
+    "example": {
+      "word": "embustear",
+      "text": "Se cansó de embustear."
+    },
+    "exampleSynonym": {
+      "word": "mentir",
+      "text": "Se cansó de mentir."
+    }
+  },
+  "emirato": {
+    "definition": "Cargo o dignidad de un emir.",
+    "synonyms": [
+      "cargo de emir"
+    ],
+    "example": {
+      "word": "emirato",
+      "text": "Recibió el emirato."
+    },
+    "exampleSynonym": {
+      "word": "cargo de emir",
+      "text": "Recibió el cargo de emir."
+    }
+  },
+  "emocionalidad": {
+    "definition": "Tendencia a reaccionar con emociones intensas.",
+    "synonyms": [
+      "emotividad"
+    ],
+    "example": {
+      "word": "emocionalidad",
+      "text": "Mostró su emocionalidad."
+    },
+    "exampleSynonym": {
+      "word": "emotividad",
+      "text": "Mostró su emotividad."
+    }
+  },
+  "emocionar": {
+    "definition": "Causar una emoción a alguien.",
+    "synonyms": [
+      "conmover"
+    ],
+    "example": {
+      "word": "emocionar",
+      "text": "La historia pudo emocionar al público."
+    },
+    "exampleSynonym": {
+      "word": "conmover",
+      "text": "La historia pudo conmover al público."
+    }
+  },
+  "emoticono": {
+    "definition": "Signos del teclado que representan una cara o emoción, como :-).",
+    "synonyms": [
+      "símbolo de teclado"
+    ],
+    "example": {
+      "word": "emoticono",
+      "text": "Añadió un emoticono al mensaje."
+    },
+    "exampleSynonym": {
+      "word": "símbolo de teclado",
+      "text": "Añadió un símbolo de teclado al mensaje."
+    }
+  },
+  "empacadora": {
+    "definition": "Máquina que recoge y comprime heno o paja en paquetes.",
+    "synonyms": [
+      "máquina para hacer pacas"
+    ],
+    "example": {
+      "word": "empacadora",
+      "text": "Llegó la empacadora al campo."
+    },
+    "exampleSynonym": {
+      "word": "máquina para hacer pacas",
+      "text": "Llegó la máquina para hacer pacas al campo."
+    }
+  },
+  "empalagar": {
+    "definition": "Causar hartazgo por exceso de dulzor o de algo repetido. También, encharcar un terreno.",
+    "synonyms": [
+      "hartar"
+    ],
+    "example": {
+      "word": "empalagar",
+      "text": "El pastel puede empalagar."
+    },
+    "exampleSynonym": {
+      "word": "hartar",
+      "text": "El pastel puede hartar."
+    }
+  },
+  "empalago": {
+    "definition": "Hartazgo causado por algo demasiado dulce o repetido. También, agua acumulada en un terreno.",
+    "synonyms": [
+      "hartazgo"
+    ],
+    "example": {
+      "word": "empalago",
+      "text": "Sintió empalago tras el postre."
+    },
+    "exampleSynonym": {
+      "word": "hartazgo",
+      "text": "Sintió hartazgo tras el postre."
+    }
+  },
+  "empantanar": {
+    "definition": "Llenar de agua un terreno. También, dificultar el avance de un asunto.",
+    "synonyms": [
+      "encharcar"
+    ],
+    "example": {
+      "word": "empantanar",
+      "text": "La lluvia puede empantanar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "encharcar",
+      "text": "La lluvia puede encharcar el terreno."
+    }
+  },
+  "empapar": {
+    "definition": "Mojar por completo. También, absorber un líquido o aprender mucho sobre algo.",
+    "synonyms": [
+      "mojar"
+    ],
+    "example": {
+      "word": "empapar",
+      "text": "La lluvia pudo empapar la ropa."
+    },
+    "exampleSynonym": {
+      "word": "mojar",
+      "text": "La lluvia pudo mojar la ropa."
+    }
+  },
+  "empapelar": {
+    "definition": "Envolver con papel o cubrir una pared. En el habla informal, iniciar un proceso legal contra alguien.",
+    "synonyms": [
+      "forrar"
+    ],
+    "example": {
+      "word": "empapelar",
+      "text": "Van a empapelar la pared."
+    },
+    "exampleSynonym": {
+      "word": "forrar",
+      "text": "Van a forrar la pared con papel."
+    }
+  },
+  "emparchar": {
+    "definition": "Poner un parche para reparar algo. También, arreglarlo de forma provisional.",
+    "synonyms": [
+      "remendar"
+    ],
+    "example": {
+      "word": "emparchar",
+      "text": "Va a emparchar la tela."
+    },
+    "exampleSynonym": {
+      "word": "remendar",
+      "text": "Va a remendar la tela."
+    }
+  },
+  "emparentar": {
+    "definition": "Establecer un parentesco. También, mostrar que dos cosas tienen algo en común.",
+    "synonyms": [
+      "relacionar"
+    ],
+    "example": {
+      "word": "emparentar",
+      "text": "El estudio busca emparentar ambas ideas."
+    },
+    "exampleSynonym": {
+      "word": "relacionar",
+      "text": "El estudio busca relacionar ambas ideas."
+    }
+  },
+  "empastar": {
+    "definition": "Cubrir algo con pasta. También, rellenar una caries o encuadernar un libro en pasta. En pintura, aplicar pasta de color.",
+    "synonyms": [
+      "rellenar"
+    ],
+    "example": {
+      "word": "empastar",
+      "text": "El dentista va a empastar la caries."
+    },
+    "exampleSynonym": {
+      "word": "rellenar",
+      "text": "El dentista va a rellenar la caries."
+    }
+  },
+  "empecinarse": {
+    "definition": "Insistir sin ceder en una idea o acción.",
+    "synonyms": [
+      "obstinarse"
+    ],
+    "example": {
+      "word": "empecinarse",
+      "text": "Se empeñó en empecinarse en su idea."
+    },
+    "exampleSynonym": {
+      "word": "obstinarse",
+      "text": "Se empeñó en obstinarse en su idea."
+    }
+  },
+  "enfrenar": {
+    "definition": "Poner el freno a un caballo. También, contener o moderar algo.",
+    "synonyms": [
+      "contener"
+    ],
+    "example": {
+      "word": "enfrenar",
+      "text": "Intentó enfrenar su enojo."
+    },
+    "exampleSynonym": {
+      "word": "contener",
+      "text": "Intentó contener su enojo."
+    }
+  },
+  "engastar": {
+    "definition": "Fijar una cosa dentro de otra. En joyería, colocar una piedra en su soporte.",
+    "synonyms": [
+      "incrustar"
+    ],
+    "example": {
+      "word": "engastar",
+      "text": "Quiso engastar la piedra en el metal."
+    },
+    "exampleSynonym": {
+      "word": "incrustar",
+      "text": "Quiso incrustar la piedra en el metal."
+    }
+  },
+  "enhebrar": {
+    "definition": "Pasar hilo por el ojo de una aguja. También, pasarlo por unas cuentas.",
+    "synonyms": [
+      "ensartar"
+    ],
+    "example": {
+      "word": "enhebrar",
+      "text": "Va a enhebrar las cuentas."
+    },
+    "exampleSynonym": {
+      "word": "ensartar",
+      "text": "Va a ensartar las cuentas."
+    }
+  },
+  "ensartar": {
+    "definition": "Pasar un hilo o alambre por los agujeros de varias cosas.",
+    "synonyms": [
+      "enhebrar"
+    ],
+    "example": {
+      "word": "ensartar",
+      "text": "Empezó a ensartar las cuentas."
+    },
+    "exampleSynonym": {
+      "word": "enhebrar",
+      "text": "Empezó a enhebrar las cuentas."
+    }
+  },
+  "entrometer": {
+    "definition": "Introducir algo entre otras cosas.",
+    "synonyms": [
+      "intercalar"
+    ],
+    "example": {
+      "word": "entrometer",
+      "text": "Quiso entrometer una hoja en el libro."
+    },
+    "exampleSynonym": {
+      "word": "intercalar",
+      "text": "Quiso intercalar una hoja en el libro."
+    }
+  },
+  "entroncar": {
+    "definition": "Relacionar una persona o cosa con otra.",
+    "synonyms": [
+      "vincular"
+    ],
+    "example": {
+      "word": "entroncar",
+      "text": "Busca entroncar las dos historias."
+    },
+    "exampleSynonym": {
+      "word": "vincular",
+      "text": "Busca vincular las dos historias."
+    }
+  },
+  "entronizar": {
+    "definition": "Poner a alguien en el trono como rey o reina.",
+    "synonyms": [
+      "coronar"
+    ],
+    "example": {
+      "word": "entronizar",
+      "text": "Decidieron entronizar a la reina."
+    },
+    "exampleSynonym": {
+      "word": "coronar",
+      "text": "Decidieron coronar a la reina."
+    }
+  },
+  "entropico": {
+    "definition": "Relacionado con la entropía, una medida del desorden de un sistema.",
+    "synonyms": [
+      "de la entropía"
+    ],
+    "example": {
+      "word": "entrópico",
+      "text": "Estudió el cambio entrópico."
+    },
+    "exampleSynonym": {
+      "word": "de la entropía",
+      "text": "Estudió el cambio de la entropía."
+    }
+  },
+  "escafandra": {
+    "definition": "Equipo para respirar y protegerse bajo el agua.",
+    "synonyms": [
+      "equipo de buceo"
+    ],
+    "example": {
+      "word": "escafandra",
+      "text": "Se puso la escafandra."
+    },
+    "exampleSynonym": {
+      "word": "equipo de buceo",
+      "text": "Se puso el equipo de buceo."
+    }
+  },
+  "escarpadura": {
+    "definition": "Pendiente o borde muy inclinado de un terreno.",
+    "synonyms": [
+      "escarpa"
+    ],
+    "example": {
+      "word": "escarpadura",
+      "text": "Vieron la escarpadura del terreno."
+    },
+    "exampleSynonym": {
+      "word": "escarpa",
+      "text": "Vieron la escarpa del terreno."
+    }
+  },
+  "escarpar": {
+    "definition": "Raspar o alisar madera o piedra con una herramienta de talla.",
+    "synonyms": [
+      "raspar"
+    ],
+    "example": {
+      "word": "escarpar",
+      "text": "Va a escarpar la madera."
+    },
+    "exampleSynonym": {
+      "word": "raspar",
+      "text": "Va a raspar la madera."
+    }
+  },
+  "escarrancharse": {
+    "definition": "Sentarse con las piernas muy separadas.",
+    "synonyms": [
+      "despatarrarse"
+    ],
+    "example": {
+      "word": "escarrancharse",
+      "text": "Se sentó a escarrancharse en el banco."
+    },
+    "exampleSynonym": {
+      "word": "despatarrarse",
+      "text": "Se sentó a despatarrarse en el banco."
+    }
+  },
+  "escartivana": {
+    "definition": "Tira de papel o tela. Sirve para unir una hoja suelta a un libro.",
+    "synonyms": [
+      "tira de encuadernación"
+    ],
+    "example": {
+      "word": "escartivana",
+      "text": "Pegó la escartivana a la hoja."
+    },
+    "exampleSynonym": {
+      "word": "tira de encuadernación",
+      "text": "Pegó la tira de encuadernación a la hoja."
+    }
+  }
+}
