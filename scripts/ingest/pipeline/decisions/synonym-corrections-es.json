@@ -254953,9 +254953,7 @@
   },
   {
     "entry": "elegantizar",
-    "remove": [
-      "elegantear"
-    ],
+    "remove": [],
     "set": {}
   },
   {
