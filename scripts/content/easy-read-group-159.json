@@ -1,0 +1,1402 @@
+{
+  "hidrogeologia": {
+    "definition": "Estudio del agua que se encuentra bajo la tierra.",
+    "synonyms": [
+      "aguas subterráneas"
+    ],
+    "example": {
+      "word": "hidrogeología",
+      "text": "Estudia hidrogeología."
+    },
+    "exampleSynonym": {
+      "word": "aguas subterráneas",
+      "text": "Estudia las aguas subterráneas."
+    }
+  },
+  "hidrografia": {
+    "definition": "Estudio y descripción de las aguas de la Tierra.",
+    "synonyms": [
+      "descripción de las aguas"
+    ],
+    "example": {
+      "word": "hidrografía",
+      "text": "Leyó sobre hidrografía."
+    },
+    "exampleSynonym": {
+      "word": "descripción de las aguas",
+      "text": "Leyó sobre la descripción de las aguas."
+    }
+  },
+  "hidrologia": {
+    "definition": "Estudio de las aguas de la Tierra y de cómo se mueven.",
+    "synonyms": [
+      "agua"
+    ],
+    "example": {
+      "word": "hidrología",
+      "text": "Estudia hidrología."
+    },
+    "exampleSynonym": {
+      "word": "agua",
+      "text": "Estudia el agua."
+    }
+  },
+  "hidrologico": {
+    "definition": "Relacionado con el estudio de las aguas.",
+    "synonyms": [
+      "de la hidrología"
+    ],
+    "example": {
+      "word": "hidrológico",
+      "text": "Analizó el ciclo hidrológico."
+    },
+    "exampleSynonym": {
+      "word": "de la hidrología",
+      "text": "Analizó el ciclo de la hidrología."
+    }
+  },
+  "hidromiel": {
+    "definition": "Bebida de agua y miel que puede fermentar.",
+    "synonyms": [
+      "bebida de miel"
+    ],
+    "example": {
+      "word": "hidromiel",
+      "text": "Preparó hidromiel."
+    },
+    "exampleSynonym": {
+      "word": "bebida de miel",
+      "text": "Preparó una bebida de miel."
+    }
+  },
+  "hidroponia": {
+    "definition": "Cultivo de plantas en agua con nutrientes, sin tierra.",
+    "synonyms": [
+      "cultivo sin suelo"
+    ],
+    "example": {
+      "word": "hidroponía",
+      "text": "Aprendió hidroponía."
+    },
+    "exampleSynonym": {
+      "word": "cultivo sin suelo",
+      "text": "Aprendió el cultivo sin suelo."
+    }
+  },
+  "hiel": {
+    "definition": "Líquido amargo del hígado que ayuda a digerir grasas.",
+    "synonyms": [
+      "bilis"
+    ],
+    "example": {
+      "word": "hiel",
+      "text": "El texto menciona la hiel."
+    },
+    "exampleSynonym": {
+      "word": "bilis",
+      "text": "El texto menciona la bilis."
+    }
+  },
+  "hieratico": {
+    "definition": "Relacionado con dioses o sacerdotes de antiguas religiones paganas.",
+    "synonyms": [
+      "sagrado"
+    ],
+    "example": {
+      "word": "hierático",
+      "text": "Estudió el arte hierático."
+    },
+    "exampleSynonym": {
+      "word": "sagrado",
+      "text": "Estudió el arte sagrado."
+    }
+  },
+  "hierofante": {
+    "definition": "Sacerdote griego que dirigía ceremonias religiosas secretas.",
+    "synonyms": [
+      "sacerdote de los misterios"
+    ],
+    "example": {
+      "word": "hierofante",
+      "text": "El relato menciona al hierofante."
+    },
+    "exampleSynonym": {
+      "word": "sacerdote de los misterios",
+      "text": "El relato menciona al sacerdote de los misterios."
+    }
+  },
+  "higa": {
+    "definition": "Amuleto con forma de puño para proteger del mal de ojo.",
+    "synonyms": [
+      "amuleto"
+    ],
+    "example": {
+      "word": "higa",
+      "text": "Conservó una higa."
+    },
+    "exampleSynonym": {
+      "word": "amuleto",
+      "text": "Conservó un amuleto."
+    }
+  },
+  "higienizar": {
+    "definition": "Limpiar algo para que cumpla las normas de higiene.",
+    "synonyms": [
+      "limpiar"
+    ],
+    "example": {
+      "word": "higienizar",
+      "text": "Deben higienizar la mesa."
+    },
+    "exampleSynonym": {
+      "word": "limpiar",
+      "text": "Deben limpiar la mesa."
+    }
+  },
+  "hijuela": {
+    "definition": "Documento que indica qué bienes recibe cada heredero.",
+    "synonyms": [
+      "documento de reparto"
+    ],
+    "example": {
+      "word": "hijuela",
+      "text": "Leyó la hijuela."
+    },
+    "exampleSynonym": {
+      "word": "documento de reparto",
+      "text": "Leyó el documento de reparto."
+    }
+  },
+  "hilacha": {
+    "definition": "Hilo corto que se desprende de una tela.",
+    "synonyms": [
+      "hilo suelto"
+    ],
+    "example": {
+      "word": "hilacha",
+      "text": "Quitó una hilacha."
+    },
+    "exampleSynonym": {
+      "word": "hilo suelto",
+      "text": "Quitó un hilo suelto."
+    }
+  },
+  "hilar": {
+    "definition": "Hacer hilo al retorcer fibras.",
+    "synonyms": [
+      "hacer hilo"
+    ],
+    "example": {
+      "word": "hilar",
+      "text": "Aprendió a hilar lana."
+    },
+    "exampleSynonym": {
+      "word": "hacer hilo",
+      "text": "Aprendió a hacer hilo de lana."
+    }
+  },
+  "hilaridad": {
+    "definition": "Alegría que una persona siente y muestra.",
+    "synonyms": [
+      "alegría"
+    ],
+    "example": {
+      "word": "hilaridad",
+      "text": "La escena causó hilaridad."
+    },
+    "exampleSynonym": {
+      "word": "alegría",
+      "text": "La escena causó alegría."
+    }
+  },
+  "hilvanar": {
+    "definition": "Unir telas con puntadas largas antes de coserlas del todo.",
+    "synonyms": [
+      "coser temporalmente"
+    ],
+    "example": {
+      "word": "hilvanar",
+      "text": "Va a hilvanar las telas."
+    },
+    "exampleSynonym": {
+      "word": "coser temporalmente",
+      "text": "Va a coser temporalmente las telas."
+    }
+  },
+  "hinduismo": {
+    "definition": "Religión nacida en India con diversas creencias y prácticas.",
+    "synonyms": [
+      "religión de la India"
+    ],
+    "example": {
+      "word": "hinduismo",
+      "text": "Estudió el hinduismo."
+    },
+    "exampleSynonym": {
+      "word": "religión de la India",
+      "text": "Estudió la religión de la India."
+    }
+  },
+  "hioideo": {
+    "definition": "Relacionado con el hueso hioides del cuello.",
+    "synonyms": [
+      "del hioides"
+    ],
+    "example": {
+      "word": "hioideo",
+      "text": "Estudió el músculo hioideo."
+    },
+    "exampleSynonym": {
+      "word": "del hioides",
+      "text": "Estudió el músculo del hioides."
+    }
+  },
+  "hioides": {
+    "definition": "Hueso pequeño en forma de herradura situado en el cuello.",
+    "synonyms": [
+      "hueso hioides"
+    ],
+    "example": {
+      "word": "hioides",
+      "text": "Señaló el hioides."
+    },
+    "exampleSynonym": {
+      "word": "hueso hioides",
+      "text": "Señaló el hueso hioides."
+    }
+  },
+  "hiperbato": {
+    "definition": "Cambio del orden habitual de las palabras en una oración.",
+    "synonyms": [
+      "cambio del orden de palabras"
+    ],
+    "example": {
+      "word": "hipérbato",
+      "text": "Encontró un hipérbato en el verso."
+    },
+    "exampleSynonym": {
+      "word": "cambio del orden de palabras",
+      "text": "Encontró un cambio del orden de palabras en el verso."
+    }
+  },
+  "hiperbole": {
+    "definition": "Exageración intencional para dar fuerza a una idea.",
+    "synonyms": [
+      "exageración"
+    ],
+    "example": {
+      "word": "hipérbole",
+      "text": "Reconoció la hipérbole."
+    },
+    "exampleSynonym": {
+      "word": "exageración",
+      "text": "Reconoció la exageración."
+    }
+  },
+  "hiperbolico": {
+    "definition": "Relacionado con la hipérbola, una curva con dos ramas.",
+    "synonyms": [
+      "de la hipérbola"
+    ],
+    "example": {
+      "word": "hiperbólica",
+      "text": "Dibujó una curva hiperbólica."
+    },
+    "exampleSynonym": {
+      "word": "de la hipérbola",
+      "text": "Dibujó una curva de la hipérbola."
+    }
+  },
+  "hiperboloide": {
+    "definition": "Superficie curva que se forma al girar una hipérbola.",
+    "synonyms": [
+      "superficie de revolución"
+    ],
+    "example": {
+      "word": "hiperboloide",
+      "text": "Dibujó un hiperboloide."
+    },
+    "exampleSynonym": {
+      "word": "superficie de revolución",
+      "text": "Dibujó una superficie de revolución."
+    }
+  },
+  "hiperclorhidria": {
+    "definition": "Exceso de ácido clorhídrico en los jugos del estómago.",
+    "synonyms": [
+      "exceso de ácido gástrico"
+    ],
+    "example": {
+      "word": "hiperclorhidria",
+      "text": "El informe menciona hiperclorhidria."
+    },
+    "exampleSynonym": {
+      "word": "exceso de ácido gástrico",
+      "text": "El informe menciona exceso de ácido gástrico."
+    }
+  },
+  "hiperrealismo": {
+    "definition": "Estilo artístico que representa las cosas con detalle casi fotográfico.",
+    "synonyms": [
+      "fotorrealismo"
+    ],
+    "example": {
+      "word": "hiperrealismo",
+      "text": "Estudia hiperrealismo."
+    },
+    "exampleSynonym": {
+      "word": "fotorrealismo",
+      "text": "Estudia fotorrealismo."
+    }
+  },
+  "hipertexto": {
+    "definition": "Texto digital con enlaces a otros textos.",
+    "synonyms": [
+      "texto enlazado"
+    ],
+    "example": {
+      "word": "hipertexto",
+      "text": "Leyó un hipertexto."
+    },
+    "exampleSynonym": {
+      "word": "texto enlazado",
+      "text": "Leyó un texto enlazado."
+    }
+  },
+  "hipertonia": {
+    "definition": "Tensión muscular excesiva.",
+    "synonyms": [
+      "aumento del tono muscular"
+    ],
+    "example": {
+      "word": "hipertonia",
+      "text": "El informe describe hipertonia."
+    },
+    "exampleSynonym": {
+      "word": "aumento del tono muscular",
+      "text": "El informe describe un aumento del tono muscular."
+    }
+  },
+  "hipnotismo": {
+    "definition": "Práctica que utiliza la hipnosis para concentrar la atención.",
+    "synonyms": [
+      "uso de la hipnosis"
+    ],
+    "example": {
+      "word": "hipnotismo",
+      "text": "Leyó sobre hipnotismo."
+    },
+    "exampleSynonym": {
+      "word": "uso de la hipnosis",
+      "text": "Leyó sobre el uso de la hipnosis."
+    }
+  },
+  "hipocausto": {
+    "definition": "Sistema antiguo que calentaba habitaciones con aire bajo el suelo.",
+    "synonyms": [
+      "calefacción bajo el suelo"
+    ],
+    "example": {
+      "word": "hipocausto",
+      "text": "Vieron un hipocausto."
+    },
+    "exampleSynonym": {
+      "word": "calefacción bajo el suelo",
+      "text": "Vieron un sistema de calefacción bajo el suelo."
+    }
+  },
+  "hipoclorhidria": {
+    "definition": "Cantidad insuficiente de ácido clorhídrico en el estómago.",
+    "synonyms": [
+      "bajo nivel de ácido gástrico"
+    ],
+    "example": {
+      "word": "hipoclorhidria",
+      "text": "El texto cita hipoclorhidria."
+    },
+    "exampleSynonym": {
+      "word": "bajo nivel de ácido gástrico",
+      "text": "El texto cita un bajo nivel de ácido gástrico."
+    }
+  },
+  "hipocondria": {
+    "definition": "Preocupación persistente por creer que se tiene una enfermedad grave.",
+    "synonyms": [
+      "ansiedad por la salud"
+    ],
+    "example": {
+      "word": "hipocondría",
+      "text": "El libro trata de la hipocondría."
+    },
+    "exampleSynonym": {
+      "word": "ansiedad por la salud",
+      "text": "El libro trata de la ansiedad por la salud."
+    }
+  },
+  "hipocoristico": {
+    "definition": "Nombre familiar o cariñoso, como Paco por Francisco.",
+    "synonyms": [
+      "forma familiar"
+    ],
+    "example": {
+      "word": "hipocorístico",
+      "text": "Paco es un hipocorístico."
+    },
+    "exampleSynonym": {
+      "word": "forma familiar",
+      "text": "Paco es una forma familiar de Francisco."
+    }
+  },
+  "hipocratico": {
+    "definition": "Relacionado con Hipócrates, médico de la antigua Grecia.",
+    "synonyms": [
+      "de Hipócrates"
+    ],
+    "example": {
+      "word": "hipocrático",
+      "text": "Leyó un texto hipocrático."
+    },
+    "exampleSynonym": {
+      "word": "de Hipócrates",
+      "text": "Leyó un texto de Hipócrates."
+    }
+  },
+  "hipotenusa": {
+    "definition": "Lado de un triángulo rectángulo frente al ángulo de 90 grados.",
+    "synonyms": [
+      "lado mayor del triángulo rectángulo"
+    ],
+    "example": {
+      "word": "hipotenusa",
+      "text": "Calculó la hipotenusa."
+    },
+    "exampleSynonym": {
+      "word": "lado mayor del triángulo rectángulo",
+      "text": "Calculó el lado mayor del triángulo rectángulo."
+    }
+  },
+  "hispanico": {
+    "definition": "Relacionado con Hispania, nombre romano de la península ibérica.",
+    "synonyms": [
+      "de la Hispania antigua"
+    ],
+    "example": {
+      "word": "hispánica",
+      "text": "Estudió una ciudad hispánica."
+    },
+    "exampleSynonym": {
+      "word": "de la Hispania antigua",
+      "text": "Estudió una ciudad de la Hispania antigua."
+    }
+  },
+  "histamina": {
+    "definition": "Sustancia del cuerpo que interviene en las alergias. También transmite señales en el cerebro.",
+    "synonyms": [
+      "sustancia que interviene en alergias"
+    ],
+    "example": {
+      "word": "histamina",
+      "text": "Leyó sobre la histamina."
+    },
+    "exampleSynonym": {
+      "word": "sustancia que interviene en alergias",
+      "text": "Leyó sobre esa sustancia que interviene en alergias."
+    }
+  },
+  "histologia": {
+    "definition": "Rama de la biología que estudia los tejidos del cuerpo.",
+    "synonyms": [
+      "tejidos"
+    ],
+    "example": {
+      "word": "histología",
+      "text": "Estudió histología."
+    },
+    "exampleSynonym": {
+      "word": "tejidos",
+      "text": "Estudió los tejidos del cuerpo."
+    }
+  },
+  "histologico": {
+    "definition": "Relacionado con el estudio de los tejidos del cuerpo.",
+    "synonyms": [
+      "de los tejidos"
+    ],
+    "example": {
+      "word": "histológico",
+      "text": "Observó un corte histológico."
+    },
+    "exampleSynonym": {
+      "word": "de los tejidos",
+      "text": "Observó un corte de los tejidos."
+    }
+  },
+  "historiar": {
+    "definition": "Contar la historia de alguien o algo.",
+    "synonyms": [
+      "contar la historia"
+    ],
+    "example": {
+      "word": "historiar",
+      "text": "Quiso historiar el pueblo."
+    },
+    "exampleSynonym": {
+      "word": "contar la historia",
+      "text": "Quiso contar la historia del pueblo."
+    }
+  },
+  "historicidad": {
+    "definition": "Hecho de que algo haya ocurrido realmente.",
+    "synonyms": [
+      "realidad histórica"
+    ],
+    "example": {
+      "word": "historicidad",
+      "text": "Debatieron la historicidad del relato."
+    },
+    "exampleSynonym": {
+      "word": "realidad histórica",
+      "text": "Debatieron la realidad histórica del relato."
+    }
+  },
+  "historicismo": {
+    "definition": "Forma de explicar ideas y hechos teniendo en cuenta su época.",
+    "synonyms": [
+      "enfoque histórico"
+    ],
+    "example": {
+      "word": "historicismo",
+      "text": "Estudió el historicismo."
+    },
+    "exampleSynonym": {
+      "word": "enfoque histórico",
+      "text": "Estudió ese enfoque histórico."
+    }
+  },
+  "historiografia": {
+    "definition": "Estudio de cómo se cuenta y se escribe la historia.",
+    "synonyms": [
+      "estudio de la escritura histórica"
+    ],
+    "example": {
+      "word": "historiografía",
+      "text": "Leyó sobre historiografía."
+    },
+    "exampleSynonym": {
+      "word": "estudio de la escritura histórica",
+      "text": "Leyó sobre el estudio de la escritura histórica."
+    }
+  },
+  "histrion": {
+    "definition": "Actor de teatro en la antigua Roma.",
+    "synonyms": [
+      "actor romano"
+    ],
+    "example": {
+      "word": "histrión",
+      "text": "El relato menciona a un histrión."
+    },
+    "exampleSynonym": {
+      "word": "actor romano",
+      "text": "El relato menciona a un actor romano."
+    }
+  },
+  "hitleriano": {
+    "definition": "Relacionado con Hitler o con el régimen nazi alemán.",
+    "synonyms": [
+      "régimen nazi"
+    ],
+    "example": {
+      "word": "hitleriano",
+      "text": "El texto describe el régimen hitleriano."
+    },
+    "exampleSynonym": {
+      "word": "régimen nazi",
+      "text": "El texto describe el régimen nazi."
+    }
+  },
+  "hocicon": {
+    "definition": "Que tiene el hocico grande o saliente.",
+    "synonyms": [
+      "hocicudo"
+    ],
+    "example": {
+      "word": "hocicón",
+      "text": "Era un animal hocicón."
+    },
+    "exampleSynonym": {
+      "word": "hocicudo",
+      "text": "Era un animal hocicudo."
+    }
+  },
+  "hogaza": {
+    "definition": "Pan grande que suele pesar cerca de un kilo.",
+    "synonyms": [
+      "pan grande"
+    ],
+    "example": {
+      "word": "hogaza",
+      "text": "Compró una hogaza."
+    },
+    "exampleSynonym": {
+      "word": "pan grande",
+      "text": "Compró un pan grande."
+    }
+  },
+  "hojalateria": {
+    "definition": "Taller donde se hacen piezas de hojalata.",
+    "synonyms": [
+      "taller de hojalata"
+    ],
+    "example": {
+      "word": "hojalatería",
+      "text": "Visitó la hojalatería."
+    },
+    "exampleSynonym": {
+      "word": "taller de hojalata",
+      "text": "Visitó el taller de hojalata."
+    }
+  },
+  "hojaldrado": {
+    "definition": "Hecho con una masa formada por capas finas.",
+    "synonyms": [
+      "de hojaldre"
+    ],
+    "example": {
+      "word": "hojaldrado",
+      "text": "Compró un pastel hojaldrado."
+    },
+    "exampleSynonym": {
+      "word": "de hojaldre",
+      "text": "Compró un pastel de hojaldre."
+    }
+  },
+  "hojaldrar": {
+    "definition": "Preparar una masa para formar capas finas.",
+    "synonyms": [
+      "hacer hojaldre"
+    ],
+    "example": {
+      "word": "hojaldrar",
+      "text": "Aprendió a hojaldrar la masa."
+    },
+    "exampleSynonym": {
+      "word": "hacer hojaldre",
+      "text": "Aprendió a hacer hojaldre con la masa."
+    }
+  },
+  "hojarasca": {
+    "definition": "Hojas secas que caen de los árboles y cubren el suelo.",
+    "synonyms": [
+      "hojas caídas"
+    ],
+    "example": {
+      "word": "hojarasca",
+      "text": "Pisó la hojarasca."
+    },
+    "exampleSynonym": {
+      "word": "hojas caídas",
+      "text": "Pisó las hojas caídas."
+    }
+  },
+  "hojear": {
+    "definition": "Pasar las páginas de un libro sin leerlo con detalle.",
+    "synonyms": [
+      "pasar las páginas"
+    ],
+    "example": {
+      "word": "hojear",
+      "text": "Se puso a hojear el libro."
+    },
+    "exampleSynonym": {
+      "word": "pasar las páginas",
+      "text": "Se puso a pasar las páginas del libro."
+    }
+  },
+  "holgar": {
+    "definition": "Descansar después de un esfuerzo.",
+    "synonyms": [
+      "reposar"
+    ],
+    "example": {
+      "word": "holgar",
+      "text": "Quiso holgar un rato."
+    },
+    "exampleSynonym": {
+      "word": "reposar",
+      "text": "Quiso reposar un rato."
+    }
+  },
+  "holgura": {
+    "definition": "Espacio suficiente para que algo quepa o se mueva.",
+    "synonyms": [
+      "espacio"
+    ],
+    "example": {
+      "word": "holgura",
+      "text": "La pieza tiene holgura."
+    },
+    "exampleSynonym": {
+      "word": "espacio",
+      "text": "La pieza tiene espacio para moverse."
+    }
+  },
+  "holismo": {
+    "definition": "Idea de que un conjunto es más que sus partes por separado.",
+    "synonyms": [
+      "visión global"
+    ],
+    "example": {
+      "word": "holismo",
+      "text": "Estudió el holismo."
+    },
+    "exampleSynonym": {
+      "word": "visión global",
+      "text": "Estudió esa visión global."
+    }
+  },
+  "hollejo": {
+    "definition": "Piel fina que cubre una fruta, como la uva.",
+    "synonyms": [
+      "piel"
+    ],
+    "example": {
+      "word": "hollejo",
+      "text": "Quitó el hollejo de la uva."
+    },
+    "exampleSynonym": {
+      "word": "piel",
+      "text": "Quitó la piel de la uva."
+    }
+  },
+  "holoceno": {
+    "definition": "Época geológica actual. Empezó después de la última glaciación.",
+    "synonyms": [
+      "época geológica actual"
+    ],
+    "example": {
+      "word": "Holoceno",
+      "text": "Estudió el Holoceno."
+    },
+    "exampleSynonym": {
+      "word": "época geológica actual",
+      "text": "Estudió la época geológica actual."
+    }
+  },
+  "homerico": {
+    "definition": "Relacionado con Homero, poeta griego, o con sus poemas.",
+    "synonyms": [
+      "de Homero"
+    ],
+    "example": {
+      "word": "homérico",
+      "text": "Leyó un poema homérico."
+    },
+    "exampleSynonym": {
+      "word": "de Homero",
+      "text": "Leyó un poema de Homero."
+    }
+  },
+  "homilia": {
+    "definition": "Charla religiosa que explica un tema o texto sagrado.",
+    "synonyms": [
+      "sermón"
+    ],
+    "example": {
+      "word": "homilía",
+      "text": "Escuchó la homilía."
+    },
+    "exampleSynonym": {
+      "word": "sermón",
+      "text": "Escuchó el sermón."
+    }
+  },
+  "homogeneizar": {
+    "definition": "Hacer que una mezcla tenga la misma composición en todas sus partes.",
+    "synonyms": [
+      "hacer uniforme"
+    ],
+    "example": {
+      "word": "homogeneizar",
+      "text": "Hay que homogeneizar la mezcla."
+    },
+    "exampleSynonym": {
+      "word": "hacer uniforme",
+      "text": "Hay que hacer uniforme la mezcla."
+    }
+  },
+  "hondonada": {
+    "definition": "Parte del terreno más baja que lo que la rodea.",
+    "synonyms": [
+      "depresión"
+    ],
+    "example": {
+      "word": "hondonada",
+      "text": "Vieron una hondonada."
+    },
+    "exampleSynonym": {
+      "word": "depresión",
+      "text": "Vieron una depresión del terreno."
+    }
+  },
+  "hondura": {
+    "definition": "Profundidad de una parte hueca, como un pozo o una cueva.",
+    "synonyms": [
+      "profundidad"
+    ],
+    "example": {
+      "word": "hondura",
+      "text": "Midió la hondura del pozo."
+    },
+    "exampleSynonym": {
+      "word": "profundidad",
+      "text": "Midió la profundidad del pozo."
+    }
+  },
+  "horadable": {
+    "definition": "Que puede atravesarse haciendo un agujero.",
+    "synonyms": [
+      "perforable"
+    ],
+    "example": {
+      "word": "horadable",
+      "text": "Era un material horadable."
+    },
+    "exampleSynonym": {
+      "word": "perforable",
+      "text": "Era un material perforable."
+    }
+  },
+  "horadar": {
+    "definition": "Agujerear algo de parte a parte.",
+    "synonyms": [
+      "perforar"
+    ],
+    "example": {
+      "word": "horadar",
+      "text": "Van a horadar la pared."
+    },
+    "exampleSynonym": {
+      "word": "perforar",
+      "text": "Van a perforar la pared."
+    }
+  },
+  "horma": {
+    "definition": "Molde firme que da forma a un zapato.",
+    "synonyms": [
+      "molde para zapatos"
+    ],
+    "example": {
+      "word": "horma",
+      "text": "Usó una horma."
+    },
+    "exampleSynonym": {
+      "word": "molde para zapatos",
+      "text": "Usó un molde para zapatos."
+    }
+  },
+  "hornillo": {
+    "definition": "Utensilio pequeño y portátil para cocinar o calentar comida.",
+    "synonyms": [
+      "cocina portátil"
+    ],
+    "example": {
+      "word": "hornillo",
+      "text": "Usó el hornillo para cocinar."
+    },
+    "exampleSynonym": {
+      "word": "cocina portátil",
+      "text": "Usó la cocina portátil para cocinar."
+    }
+  },
+  "hosteleria": {
+    "definition": "Sector que ofrece alojamiento y comida a sus clientes.",
+    "synonyms": [
+      "sector hotelero"
+    ],
+    "example": {
+      "word": "hostelería",
+      "text": "Trabaja en hostelería."
+    },
+    "exampleSynonym": {
+      "word": "sector hotelero",
+      "text": "Trabaja en el sector hotelero."
+    }
+  },
+  "hoya": {
+    "definition": "Depresión grande y honda del terreno.",
+    "synonyms": [
+      "hondonada"
+    ],
+    "example": {
+      "word": "hoya",
+      "text": "Cruzaron la hoya."
+    },
+    "exampleSynonym": {
+      "word": "hondonada",
+      "text": "Cruzaron la hondonada."
+    }
+  },
+  "hozar": {
+    "definition": "Remover la tierra con el hocico, como hacen los cerdos.",
+    "synonyms": [
+      "escarbar"
+    ],
+    "example": {
+      "word": "hozar",
+      "text": "Los cerdos empezaron a hozar."
+    },
+    "exampleSynonym": {
+      "word": "escarbar",
+      "text": "Los cerdos empezaron a escarbar."
+    }
+  },
+  "huecograbado": {
+    "definition": "Técnica de impresión con imágenes grabadas en planchas o cilindros.",
+    "synonyms": [
+      "impresión en hueco"
+    ],
+    "example": {
+      "word": "huecograbado",
+      "text": "Estudió el huecograbado."
+    },
+    "exampleSynonym": {
+      "word": "impresión en hueco",
+      "text": "Estudió la impresión en hueco."
+    }
+  },
+  "huelgo": {
+    "definition": "Aliento o respiración, sobre todo tras un esfuerzo.",
+    "synonyms": [
+      "resuello"
+    ],
+    "example": {
+      "word": "huelgo",
+      "text": "Recuperó el huelgo."
+    },
+    "exampleSynonym": {
+      "word": "resuello",
+      "text": "Recuperó el resuello."
+    }
+  },
+  "hulla": {
+    "definition": "Carbón mineral negro formado a partir de restos vegetales.",
+    "synonyms": [
+      "carbón mineral"
+    ],
+    "example": {
+      "word": "hulla",
+      "text": "La mina produce hulla."
+    },
+    "exampleSynonym": {
+      "word": "carbón mineral",
+      "text": "La mina produce carbón mineral."
+    }
+  },
+  "humanal": {
+    "definition": "Humano.",
+    "synonyms": [
+      "humano"
+    ],
+    "example": {
+      "word": "humanal",
+      "text": "El texto usa humanal."
+    },
+    "exampleSynonym": {
+      "word": "humano",
+      "text": "El texto usa humano."
+    }
+  },
+  "humedal": {
+    "definition": "Terreno que permanece inundado o se inunda por temporadas.",
+    "synonyms": [
+      "terreno inundado"
+    ],
+    "example": {
+      "word": "humedal",
+      "text": "Visitó el humedal."
+    },
+    "exampleSynonym": {
+      "word": "terreno inundado",
+      "text": "Visitó el terreno inundado."
+    }
+  },
+  "huri": {
+    "definition": "Mujer que, según el islam, acompaña a los creyentes en el paraíso.",
+    "synonyms": [
+      "mujer del paraíso"
+    ],
+    "example": {
+      "word": "hurí",
+      "text": "El relato menciona una hurí."
+    },
+    "exampleSynonym": {
+      "word": "mujer del paraíso",
+      "text": "El relato menciona una mujer del paraíso."
+    }
+  },
+  "ibidem": {
+    "definition": "En una cita, indica que se usa la misma fuente que antes.",
+    "synonyms": [
+      "allí mismo"
+    ],
+    "example": {
+      "word": "ibidem",
+      "text": "La nota dice ibidem."
+    },
+    "exampleSynonym": {
+      "word": "allí mismo",
+      "text": "La nota dice «allí mismo»."
+    }
+  },
+  "implosionar": {
+    "definition": "Caer hacia dentro cuando una fuerza aplasta un objeto.",
+    "synonyms": [
+      "colapsar"
+    ],
+    "example": {
+      "word": "implosionar",
+      "text": "La estructura pudo implosionar."
+    },
+    "exampleSynonym": {
+      "word": "colapsar",
+      "text": "La estructura pudo colapsar."
+    }
+  },
+  "inmunizador": {
+    "definition": "Que ayuda a producir inmunidad frente a una enfermedad.",
+    "synonyms": [
+      "inmunizante"
+    ],
+    "example": {
+      "word": "inmunizador",
+      "text": "Estudió el efecto inmunizador."
+    },
+    "exampleSynonym": {
+      "word": "inmunizante",
+      "text": "Estudió el efecto inmunizante."
+    }
+  },
+  "irrogar": {
+    "definition": "Causar daños o perjuicios.",
+    "synonyms": [
+      "ocasionar"
+    ],
+    "example": {
+      "word": "irrogar",
+      "text": "El cambio puede irrogar perjuicios."
+    },
+    "exampleSynonym": {
+      "word": "ocasionar",
+      "text": "El cambio puede ocasionar perjuicios."
+    }
+  },
+  "majadero": {
+    "definition": "Barra pesada para machacar sustancias en un mortero.",
+    "synonyms": [
+      "mano de mortero"
+    ],
+    "example": {
+      "word": "majadero",
+      "text": "Usó el majadero."
+    },
+    "exampleSynonym": {
+      "word": "mano de mortero",
+      "text": "Usó la mano de mortero."
+    }
+  },
+  "mayal": {
+    "definition": "Herramienta de dos palos unidos por una cuerda. Sirve para desgranar cereales.",
+    "synonyms": [
+      "herramienta para desgranar"
+    ],
+    "example": {
+      "word": "mayal",
+      "text": "Usó el mayal."
+    },
+    "exampleSynonym": {
+      "word": "herramienta para desgranar",
+      "text": "Usó la herramienta para desgranar."
+    }
+  },
+  "mefitico": {
+    "definition": "Que puede hacer daño al respirarlo. A menudo tiene mal olor.",
+    "synonyms": [
+      "irrespirable"
+    ],
+    "example": {
+      "word": "mefítico",
+      "text": "El texto describe un aire mefítico."
+    },
+    "exampleSynonym": {
+      "word": "irrespirable",
+      "text": "El texto describe un aire irrespirable."
+    }
+  },
+  "mesotorax": {
+    "definition": "Parte central del tórax de los insectos.",
+    "synonyms": [
+      "parte central del tórax"
+    ],
+    "example": {
+      "word": "mesotórax",
+      "text": "Señaló el mesotórax."
+    },
+    "exampleSynonym": {
+      "word": "parte central del tórax",
+      "text": "Señaló la parte central del tórax."
+    }
+  },
+  "mesozoico": {
+    "definition": "Relacionado con la era geológica del Triásico, Jurásico y Cretácico.",
+    "synonyms": [
+      "Mesozoico"
+    ],
+    "example": {
+      "word": "mesozoica",
+      "text": "Estudió la era mesozoica."
+    },
+    "exampleSynonym": {
+      "word": "Mesozoico",
+      "text": "Estudió el Mesozoico."
+    }
+  },
+  "montazgar": {
+    "definition": "Cobrar un impuesto cuando el ganado pasa por un monte.",
+    "synonyms": [
+      "cobrar el montazgo"
+    ],
+    "example": {
+      "word": "montazgar",
+      "text": "El texto explica cómo montazgar."
+    },
+    "exampleSynonym": {
+      "word": "cobrar el montazgo",
+      "text": "El texto explica cómo cobrar el montazgo."
+    }
+  },
+  "neurotransmisor": {
+    "definition": "Sustancia que transmite señales entre las neuronas.",
+    "synonyms": [
+      "neuromediador"
+    ],
+    "example": {
+      "word": "neurotransmisor",
+      "text": "Estudió un neurotransmisor."
+    },
+    "exampleSynonym": {
+      "word": "neuromediador",
+      "text": "Estudió un neuromediador."
+    }
+  },
+  "obsidiana": {
+    "definition": "Vidrio volcánico duro, generalmente negro.",
+    "synonyms": [
+      "vidrio volcánico"
+    ],
+    "example": {
+      "word": "obsidiana",
+      "text": "Encontró obsidiana."
+    },
+    "exampleSynonym": {
+      "word": "vidrio volcánico",
+      "text": "Encontró vidrio volcánico."
+    }
+  },
+  "oxear": {
+    "definition": "Ahuyentar aves con gritos o movimientos.",
+    "synonyms": [
+      "espantar"
+    ],
+    "example": {
+      "word": "oxear",
+      "text": "Salió a oxear las aves."
+    },
+    "exampleSynonym": {
+      "word": "espantar",
+      "text": "Salió a espantar las aves."
+    }
+  },
+  "oxidante": {
+    "definition": "Sustancia que hace que otra se oxide.",
+    "synonyms": [
+      "agente oxidante"
+    ],
+    "example": {
+      "word": "oxidante",
+      "text": "Identificó el oxidante."
+    },
+    "exampleSynonym": {
+      "word": "agente oxidante",
+      "text": "Identificó el agente oxidante."
+    }
+  },
+  "pasteurizar": {
+    "definition": "Calentar y enfriar un alimento para reducir sus microbios.",
+    "synonyms": [
+      "tratar con calor"
+    ],
+    "example": {
+      "word": "pasteurizar",
+      "text": "Van a pasteurizar la leche."
+    },
+    "exampleSynonym": {
+      "word": "tratar con calor",
+      "text": "Van a tratar con calor la leche."
+    }
+  },
+  "pedrada": {
+    "definition": "Indirecta para que una persona concreta se dé por aludida.",
+    "synonyms": [
+      "indirecta"
+    ],
+    "example": {
+      "word": "pedrada",
+      "text": "Entendió la pedrada."
+    },
+    "exampleSynonym": {
+      "word": "indirecta",
+      "text": "Entendió la indirecta."
+    }
+  },
+  "pentatlon": {
+    "definition": "Competición deportiva de cinco pruebas.",
+    "synonyms": [
+      "competición de cinco pruebas"
+    ],
+    "example": {
+      "word": "pentatlón",
+      "text": "Participó en el pentatlón."
+    },
+    "exampleSynonym": {
+      "word": "competición de cinco pruebas",
+      "text": "Participó en la competición de cinco pruebas."
+    }
+  },
+  "perjurar": {
+    "definition": "Jurar algo que no es verdad.",
+    "synonyms": [
+      "jurar en falso"
+    ],
+    "example": {
+      "word": "perjurar",
+      "text": "No quiso perjurar."
+    },
+    "exampleSynonym": {
+      "word": "jurar en falso",
+      "text": "No quiso jurar en falso."
+    }
+  },
+  "petrificar": {
+    "definition": "Convertir algo en piedra.",
+    "synonyms": [
+      "convertir"
+    ],
+    "example": {
+      "word": "petrificar",
+      "text": "El cuento habla de petrificar objetos."
+    },
+    "exampleSynonym": {
+      "word": "convertir",
+      "text": "El cuento habla de convertir objetos en piedra."
+    }
+  },
+  "plaguicida": {
+    "definition": "Producto que previene o elimina organismos que dañan cultivos.",
+    "synonyms": [
+      "pesticida"
+    ],
+    "example": {
+      "word": "plaguicida",
+      "text": "El texto menciona un plaguicida."
+    },
+    "exampleSynonym": {
+      "word": "pesticida",
+      "text": "El texto menciona un pesticida."
+    }
+  },
+  "poda": {
+    "definition": "Corte de ramas para ayudar al crecimiento de una planta.",
+    "synonyms": [
+      "recorte de ramas"
+    ],
+    "example": {
+      "word": "poda",
+      "text": "Terminó la poda del árbol."
+    },
+    "exampleSynonym": {
+      "word": "recorte de ramas",
+      "text": "Terminó el recorte de ramas del árbol."
+    }
+  },
+  "praseodimio": {
+    "definition": "Metal de símbolo Pr que se usa en vidrio y cerámica.",
+    "synonyms": [
+      "elemento Pr"
+    ],
+    "example": {
+      "word": "praseodimio",
+      "text": "Leyó sobre el praseodimio."
+    },
+    "exampleSynonym": {
+      "word": "elemento Pr",
+      "text": "Leyó sobre el elemento Pr."
+    }
+  },
+  "prevaricador": {
+    "definition": "Persona que dicta a sabiendas una resolución injusta. Se aplica a ciertas autoridades.",
+    "synonyms": [
+      "autoridad injusta"
+    ],
+    "example": {
+      "word": "prevaricador",
+      "text": "El texto cita a un prevaricador."
+    },
+    "exampleSynonym": {
+      "word": "autoridad injusta",
+      "text": "El texto cita a una autoridad injusta."
+    }
+  },
+  "protozoo": {
+    "definition": "Organismo de una sola célula, casi siempre invisible sin microscopio.",
+    "synonyms": [
+      "organismo unicelular"
+    ],
+    "example": {
+      "word": "protozoo",
+      "text": "Observó un protozoo."
+    },
+    "exampleSynonym": {
+      "word": "organismo unicelular",
+      "text": "Observó un organismo unicelular."
+    }
+  },
+  "sanctus": {
+    "definition": "Canto de la misa que empieza con la palabra latina «sanctus».",
+    "synonyms": [
+      "canto de la misa"
+    ],
+    "example": {
+      "word": "sanctus",
+      "text": "Escuchó el sanctus."
+    },
+    "exampleSynonym": {
+      "word": "canto de la misa",
+      "text": "Escuchó el canto de la misa."
+    }
+  },
+  "seborrea": {
+    "definition": "Producción excesiva de grasa en la piel.",
+    "synonyms": [
+      "exceso de grasa"
+    ],
+    "example": {
+      "word": "seborrea",
+      "text": "El médico observó seborrea."
+    },
+    "exampleSynonym": {
+      "word": "exceso de grasa",
+      "text": "El médico observó un exceso de grasa."
+    }
+  }
+}
