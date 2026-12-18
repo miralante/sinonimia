@@ -1,0 +1,1402 @@
+{
+  "dirigible": {
+    "definition": "Aeronave con motor que flota en el aire. Puede cambiar de dirección.",
+    "synonyms": [
+      "aeronave"
+    ],
+    "example": {
+      "word": "dirigible",
+      "text": "El dirigible cruzó la ciudad."
+    },
+    "exampleSynonym": {
+      "word": "aeronave",
+      "text": "La aeronave cruzó la ciudad."
+    }
+  },
+  "discernir": {
+    "definition": "Reconocer la diferencia entre dos cosas.",
+    "synonyms": [
+      "distinguir"
+    ],
+    "example": {
+      "word": "discernir",
+      "text": "Le cuesta discernir lo real de lo imaginado."
+    },
+    "exampleSynonym": {
+      "word": "distinguir",
+      "text": "Le cuesta distinguir lo real de lo imaginado."
+    }
+  },
+  "discoteca": {
+    "definition": "Local donde se baila al ritmo de la música.",
+    "synonyms": [
+      "sala de baile"
+    ],
+    "example": {
+      "word": "discoteca",
+      "text": "Fuimos a la discoteca a bailar."
+    },
+    "exampleSynonym": {
+      "word": "sala de baile",
+      "text": "Fuimos a la sala de baile."
+    }
+  },
+  "discrepar": {
+    "definition": "Tener una opinión distinta de la de otra persona.",
+    "synonyms": [
+      "disentir"
+    ],
+    "example": {
+      "word": "discrepar",
+      "text": "No quiero discrepar sin escucharte."
+    },
+    "exampleSynonym": {
+      "word": "disentir",
+      "text": "No quiero disentir sin escucharte."
+    }
+  },
+  "discurso": {
+    "definition": "Conjunto de ideas que alguien expone en voz alta o por escrito.",
+    "synonyms": [
+      "exposición"
+    ],
+    "example": {
+      "word": "discurso",
+      "text": "Su discurso sobre el viaje fue breve."
+    },
+    "exampleSynonym": {
+      "word": "exposición",
+      "text": "Su exposición sobre el viaje fue breve."
+    }
+  },
+  "disentir": {
+    "definition": "No estar de acuerdo con la opinión de alguien.",
+    "synonyms": [
+      "discrepar"
+    ],
+    "example": {
+      "word": "disentir",
+      "text": "Es normal disentir en una reunión."
+    },
+    "exampleSynonym": {
+      "word": "discrepar",
+      "text": "Es normal discrepar en una reunión."
+    }
+  },
+  "disenar": {
+    "definition": "Pensar cómo será algo antes de hacerlo.",
+    "synonyms": [
+      "planear"
+    ],
+    "example": {
+      "word": "diseñar",
+      "text": "Vamos a diseñar la nueva sala."
+    },
+    "exampleSynonym": {
+      "word": "planear",
+      "text": "Vamos a planear la nueva sala."
+    }
+  },
+  "diseno": {
+    "definition": "Plan que muestra cómo será algo antes de hacerlo.",
+    "synonyms": [
+      "proyecto"
+    ],
+    "example": {
+      "word": "diseño",
+      "text": "Aprobamos el diseño de la casa."
+    },
+    "exampleSynonym": {
+      "word": "proyecto",
+      "text": "Aprobamos el proyecto de la casa."
+    }
+  },
+  "disgusto": {
+    "definition": "Pena o malestar por algo que ha pasado.",
+    "synonyms": [
+      "pena"
+    ],
+    "example": {
+      "word": "disgusto",
+      "text": "Me dio un disgusto la noticia."
+    },
+    "exampleSynonym": {
+      "word": "pena",
+      "text": "Me dio pena la noticia."
+    }
+  },
+  "disimular": {
+    "definition": "Hacer que otras personas no noten lo que uno siente o piensa.",
+    "synonyms": [
+      "ocultar"
+    ],
+    "example": {
+      "word": "disimular",
+      "text": "Intentó disimular su sorpresa."
+    },
+    "exampleSynonym": {
+      "word": "ocultar",
+      "text": "Intentó ocultar su sorpresa."
+    }
+  },
+  "disipar": {
+    "definition": "Hacer que algo se vaya extendiendo hasta desaparecer.",
+    "synonyms": [
+      "esparcir"
+    ],
+    "example": {
+      "word": "disipar",
+      "text": "El viento logró disipar el humo."
+    },
+    "exampleSynonym": {
+      "word": "esparcir",
+      "text": "El viento logró esparcir el humo."
+    }
+  },
+  "disolver": {
+    "definition": "Mezclar una sustancia con un líquido. La sustancia deja de verse por separado.",
+    "synonyms": [
+      "deshacer"
+    ],
+    "example": {
+      "word": "disolver",
+      "text": "Vamos a disolver el azúcar en el agua."
+    },
+    "exampleSynonym": {
+      "word": "deshacer",
+      "text": "Vamos a deshacer el azúcar en el agua."
+    }
+  },
+  "dispensa": {
+    "definition": "Permiso especial para no cumplir una obligación.",
+    "synonyms": [
+      "exención"
+    ],
+    "example": {
+      "word": "dispensa",
+      "text": "Pidió una dispensa de la obligación."
+    },
+    "exampleSynonym": {
+      "word": "exención",
+      "text": "Pidió una exención de la obligación."
+    }
+  },
+  "disponer": {
+    "definition": "Poner las cosas en un orden determinado.",
+    "synonyms": [
+      "ordenar"
+    ],
+    "example": {
+      "word": "disponer",
+      "text": "Vamos a disponer las sillas en círculo."
+    },
+    "exampleSynonym": {
+      "word": "ordenar",
+      "text": "Vamos a ordenar las sillas en círculo."
+    }
+  },
+  "disuadir": {
+    "definition": "Convencer a alguien para que no haga algo.",
+    "synonyms": [
+      "desaconsejar"
+    ],
+    "example": {
+      "word": "disuadir",
+      "text": "Intentó disuadir a Ana de hacer el viaje."
+    },
+    "exampleSynonym": {
+      "word": "desaconsejar",
+      "text": "Intentó desaconsejar a Ana ese viaje."
+    }
+  },
+  "diva": {
+    "definition": "Cantante de ópera muy famosa.",
+    "synonyms": [
+      "cantante de ópera"
+    ],
+    "example": {
+      "word": "diva",
+      "text": "La diva saludó al público."
+    },
+    "exampleSynonym": {
+      "word": "cantante de ópera",
+      "text": "La cantante de ópera saludó al público."
+    }
+  },
+  "divino": {
+    "definition": "Que tiene relación con Dios o con un dios.",
+    "synonyms": [
+      "sagrado"
+    ],
+    "example": {
+      "word": "divino",
+      "text": "El relato habla del poder divino."
+    },
+    "exampleSynonym": {
+      "word": "sagrado",
+      "text": "El relato habla del poder sagrado."
+    }
+  },
+  "doblegar": {
+    "definition": "Doblar algo que ofrece resistencia.",
+    "synonyms": [
+      "torcer"
+    ],
+    "example": {
+      "word": "doblegar",
+      "text": "Consiguió doblegar la rama."
+    },
+    "exampleSynonym": {
+      "word": "torcer",
+      "text": "Consiguió torcer la rama."
+    }
+  },
+  "doctorado": {
+    "definition": "Grado universitario de estudios avanzados. Se obtiene al defender una investigación.",
+    "synonyms": [
+      "grado de doctor"
+    ],
+    "example": {
+      "word": "doctorado",
+      "text": "Terminó el doctorado en historia."
+    },
+    "exampleSynonym": {
+      "word": "grado de doctor",
+      "text": "Obtuvo el grado de doctor en historia."
+    }
+  },
+  "dolorido": {
+    "definition": "Que siente dolor en el cuerpo.",
+    "synonyms": [
+      "adolorido"
+    ],
+    "example": {
+      "word": "dolorido",
+      "text": "Tenía los brazos doloridos."
+    },
+    "exampleSynonym": {
+      "word": "adolorido",
+      "text": "Tenía los brazos adoloridos."
+    }
+  },
+  "domar": {
+    "definition": "Enseñar a un animal a obedecer.",
+    "synonyms": [
+      "amaestrar"
+    ],
+    "example": {
+      "word": "domar",
+      "text": "Aprendió a domar caballos."
+    },
+    "exampleSynonym": {
+      "word": "amaestrar",
+      "text": "Aprendió a amaestrar caballos."
+    }
+  },
+  "dorso": {
+    "definition": "Parte de atrás de algo.",
+    "synonyms": [
+      "reverso"
+    ],
+    "example": {
+      "word": "dorso",
+      "text": "Escribe tu nombre en el dorso de la hoja."
+    },
+    "exampleSynonym": {
+      "word": "reverso",
+      "text": "Escribe tu nombre en el reverso de la hoja."
+    }
+  },
+  "dramatica": {
+    "definition": "Conjunto de obras escritas para ser representadas ante un público.",
+    "synonyms": [
+      "teatro"
+    ],
+    "example": {
+      "word": "dramática",
+      "text": "Estudia la dramática del siglo XVII."
+    },
+    "exampleSynonym": {
+      "word": "teatro",
+      "text": "Estudia el teatro del siglo XVII."
+    }
+  },
+  "droga": {
+    "definition": "Sustancia que se usa como medicamento para tratar una enfermedad.",
+    "synonyms": [
+      "medicamento"
+    ],
+    "example": {
+      "word": "droga",
+      "text": "En este texto se estudia la droga usada como tratamiento."
+    },
+    "exampleSynonym": {
+      "word": "medicamento",
+      "text": "En este texto se estudia el medicamento usado como tratamiento."
+    }
+  },
+  "duende": {
+    "definition": "Ser pequeño y fantástico que aparece en cuentos y leyendas.",
+    "synonyms": [
+      "espíritu fantástico"
+    ],
+    "example": {
+      "word": "duende",
+      "text": "El cuento habla de un duende."
+    },
+    "exampleSynonym": {
+      "word": "espíritu fantástico",
+      "text": "El cuento habla de un espíritu fantástico."
+    }
+  },
+  "durmiente": {
+    "definition": "Pieza que cruza por debajo de los rieles del tren. Los sostiene.",
+    "synonyms": [
+      "traviesa"
+    ],
+    "example": {
+      "word": "durmiente",
+      "text": "Cambió un durmiente de la vía."
+    },
+    "exampleSynonym": {
+      "word": "traviesa",
+      "text": "Cambió una traviesa de la vía."
+    }
+  },
+  "eden": {
+    "definition": "Jardín donde vivieron Adán y Eva según la Biblia. También se usa para hablar de un lugar muy hermoso.",
+    "synonyms": [
+      "paraíso"
+    ],
+    "example": {
+      "word": "edén",
+      "text": "El jardín parecía un edén."
+    },
+    "exampleSynonym": {
+      "word": "paraíso",
+      "text": "El jardín parecía un paraíso."
+    }
+  },
+  "editorial": {
+    "definition": "Relacionado con la edición o publicación de libros y otros textos.",
+    "synonyms": [
+      "de edición"
+    ],
+    "example": {
+      "word": "editorial",
+      "text": "El equipo editorial revisó el libro."
+    },
+    "exampleSynonym": {
+      "word": "de edición",
+      "text": "El equipo de edición revisó el libro."
+    }
+  },
+  "efigie": {
+    "definition": "Imagen o figura que representa a una persona.",
+    "synonyms": [
+      "retrato"
+    ],
+    "example": {
+      "word": "efigie",
+      "text": "La moneda lleva la efigie del rey."
+    },
+    "exampleSynonym": {
+      "word": "retrato",
+      "text": "La moneda lleva el retrato del rey."
+    }
+  },
+  "ego": {
+    "definition": "En la teoría de Freud, parte de la mente. Intenta equilibrar deseos, realidad y normas.",
+    "synonyms": [
+      "yo"
+    ],
+    "example": {
+      "word": "ego",
+      "text": "Freud llamó ego a esa parte de la mente."
+    },
+    "exampleSynonym": {
+      "word": "yo",
+      "text": "Freud llamó yo a esa parte de la mente."
+    }
+  },
+  "egoismo": {
+    "definition": "Buscar el propio interés sin pensar en las necesidades de los demás.",
+    "synonyms": [
+      "egocentrismo"
+    ],
+    "example": {
+      "word": "egoísmo",
+      "text": "Su egoísmo molestó al grupo."
+    },
+    "exampleSynonym": {
+      "word": "egocentrismo",
+      "text": "Su egocentrismo molestó al grupo."
+    }
+  },
+  "ejecutiva": {
+    "definition": "Mujer que dirige una empresa o parte de ella.",
+    "synonyms": [
+      "directiva"
+    ],
+    "example": {
+      "word": "ejecutiva",
+      "text": "La ejecutiva presentó el proyecto."
+    },
+    "exampleSynonym": {
+      "word": "directiva",
+      "text": "La directiva presentó el proyecto."
+    }
+  },
+  "ejemplar": {
+    "definition": "Ser vivo o muestra que pertenece a una especie o grupo.",
+    "synonyms": [
+      "muestra"
+    ],
+    "example": {
+      "word": "ejemplar",
+      "text": "El museo conserva un ejemplar de esa planta."
+    },
+    "exampleSynonym": {
+      "word": "muestra",
+      "text": "El museo conserva una muestra de esa planta."
+    }
+  },
+  "ejercer": {
+    "definition": "Realizar las tareas de una profesión o un cargo.",
+    "synonyms": [
+      "desempeñar"
+    ],
+    "example": {
+      "word": "ejercer",
+      "text": "Decidió ejercer el cargo de directora."
+    },
+    "exampleSynonym": {
+      "word": "desempeñar",
+      "text": "Decidió desempeñar el cargo de directora."
+    }
+  },
+  "electronico": {
+    "definition": "Relacionado con la electrónica o los electrones.",
+    "synonyms": [
+      "relacionado con la electrónica"
+    ],
+    "example": {
+      "word": "electrónico",
+      "text": "El curso trata del diseño electrónico."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con la electrónica",
+      "text": "El curso trata del diseño relacionado con la electrónica."
+    }
+  },
+  "elemental": {
+    "definition": "Que sirve de base para aprender o entender algo.",
+    "synonyms": [
+      "básico"
+    ],
+    "example": {
+      "word": "elemental",
+      "text": "Conoce las reglas elementales."
+    },
+    "exampleSynonym": {
+      "word": "básico",
+      "text": "Conoce los principios básicos."
+    }
+  },
+  "elle": {
+    "definition": "Nombre de las dos letras «l» juntas y del sonido que representan.",
+    "synonyms": [
+      "doble ele"
+    ],
+    "example": {
+      "word": "elle",
+      "text": "Aprendió a escribir la elle."
+    },
+    "exampleSynonym": {
+      "word": "doble ele",
+      "text": "Aprendió a escribir la doble ele."
+    }
+  },
+  "eludir": {
+    "definition": "Evitar una dificultad o una obligación.",
+    "synonyms": [
+      "evitar"
+    ],
+    "example": {
+      "word": "eludir",
+      "text": "Intentó eludir la pregunta."
+    },
+    "exampleSynonym": {
+      "word": "evitar",
+      "text": "Intentó evitar la pregunta."
+    }
+  },
+  "embalse": {
+    "definition": "Gran cantidad de agua que se guarda detrás de una presa.",
+    "synonyms": [
+      "depósito de agua"
+    ],
+    "example": {
+      "word": "embalse",
+      "text": "El embalse está lleno."
+    },
+    "exampleSynonym": {
+      "word": "depósito de agua",
+      "text": "El depósito de agua está lleno."
+    }
+  },
+  "embrollo": {
+    "definition": "Situación tan confusa que cuesta entenderla.",
+    "synonyms": [
+      "lío"
+    ],
+    "example": {
+      "word": "embrollo",
+      "text": "La explicación dejó un embrollo."
+    },
+    "exampleSynonym": {
+      "word": "lío",
+      "text": "La explicación dejó un lío."
+    }
+  },
+  "emisora": {
+    "definition": "Estación que transmite programas de radio o televisión.",
+    "synonyms": [
+      "estación de radio"
+    ],
+    "example": {
+      "word": "emisora",
+      "text": "La emisora transmite noticias locales."
+    },
+    "exampleSynonym": {
+      "word": "estación de radio",
+      "text": "La estación de radio transmite noticias locales."
+    }
+  },
+  "emitir": {
+    "definition": "Producir y lanzar luz, sonido u otra cosa al exterior.",
+    "synonyms": [
+      "despedir"
+    ],
+    "example": {
+      "word": "emitir",
+      "text": "La lámpara puede emitir luz azul."
+    },
+    "exampleSynonym": {
+      "word": "despedir",
+      "text": "La lámpara puede despedir luz azul."
+    }
+  },
+  "empacar": {
+    "definition": "Poner algo en un paquete o una caja para guardarlo o transportarlo.",
+    "synonyms": [
+      "empaquetar"
+    ],
+    "example": {
+      "word": "empacar",
+      "text": "Vamos a empacar los libros."
+    },
+    "exampleSynonym": {
+      "word": "empaquetar",
+      "text": "Vamos a empaquetar los libros."
+    }
+  },
+  "empalme": {
+    "definition": "Unión entre dos piezas, líneas o caminos.",
+    "synonyms": [
+      "conexión"
+    ],
+    "example": {
+      "word": "empalme",
+      "text": "Revisaron el empalme de las líneas."
+    },
+    "exampleSynonym": {
+      "word": "conexión",
+      "text": "Revisaron la conexión de las líneas."
+    }
+  },
+  "empeorar": {
+    "definition": "Hacer que algo esté peor o pasar a estar peor.",
+    "synonyms": [
+      "ir a peor"
+    ],
+    "example": {
+      "word": "empeorar",
+      "text": "Su estado empezó a empeorar."
+    },
+    "exampleSynonym": {
+      "word": "ir a peor",
+      "text": "Su estado empezó a ir a peor."
+    }
+  },
+  "emperatriz": {
+    "definition": "Mujer que gobierna un imperio o esposa de un emperador.",
+    "synonyms": [
+      "soberana"
+    ],
+    "example": {
+      "word": "emperatriz",
+      "text": "La emperatriz gobernó el imperio."
+    },
+    "exampleSynonym": {
+      "word": "soberana",
+      "text": "La soberana gobernó el imperio."
+    }
+  },
+  "empinado": {
+    "definition": "Que tiene una pendiente muy pronunciada.",
+    "synonyms": [
+      "escarpado"
+    ],
+    "example": {
+      "word": "empinado",
+      "text": "Subimos por un camino empinado."
+    },
+    "exampleSynonym": {
+      "word": "escarpado",
+      "text": "Subimos por un camino escarpado."
+    }
+  },
+  "emprender": {
+    "definition": "Empezar una tarea, un viaje o un negocio.",
+    "synonyms": [
+      "iniciar"
+    ],
+    "example": {
+      "word": "emprender",
+      "text": "Vamos a emprender el viaje mañana."
+    },
+    "exampleSynonym": {
+      "word": "iniciar",
+      "text": "Vamos a iniciar el viaje mañana."
+    }
+  },
+  "empresarial": {
+    "definition": "Relacionado con una empresa o con las empresas en general.",
+    "synonyms": [
+      "de empresa"
+    ],
+    "example": {
+      "word": "empresarial",
+      "text": "Asistió a una reunión empresarial."
+    },
+    "exampleSynonym": {
+      "word": "de empresa",
+      "text": "Asistió a una reunión de empresa."
+    }
+  },
+  "empujar": {
+    "definition": "Hacer fuerza sobre algo o alguien para moverlo.",
+    "synonyms": [
+      "impulsar"
+    ],
+    "example": {
+      "word": "empujar",
+      "text": "Ayúdame a empujar el carro."
+    },
+    "exampleSynonym": {
+      "word": "impulsar",
+      "text": "Ayúdame a impulsar el carro."
+    }
+  },
+  "empujon": {
+    "definition": "Fuerza que mueve a alguien o algo de repente.",
+    "synonyms": [
+      "impulso"
+    ],
+    "example": {
+      "word": "empujón",
+      "text": "Me dio un empujón y perdí el equilibrio."
+    },
+    "exampleSynonym": {
+      "word": "impulso",
+      "text": "Me dio un impulso y perdí el equilibrio."
+    }
+  },
+  "enano": {
+    "definition": "Persona que tiene una estatura muy baja por una condición del crecimiento.",
+    "synonyms": [
+      "persona con enanismo"
+    ],
+    "example": {
+      "word": "enano",
+      "text": "El personaje del cuento es un enano."
+    },
+    "exampleSynonym": {
+      "word": "persona con enanismo",
+      "text": "El personaje del cuento es una persona con enanismo."
+    }
+  },
+  "encabezado": {
+    "definition": "Texto que aparece al principio de una página o sección.",
+    "synonyms": [
+      "cabecera"
+    ],
+    "example": {
+      "word": "encabezado",
+      "text": "La página tiene un encabezado con la fecha."
+    },
+    "exampleSynonym": {
+      "word": "cabecera",
+      "text": "La página tiene una cabecera con la fecha."
+    }
+  },
+  "encajar": {
+    "definition": "Ajustar una cosa dentro de otra para que quede firme.",
+    "synonyms": [
+      "acoplar"
+    ],
+    "example": {
+      "word": "encajar",
+      "text": "Hay que encajar las dos piezas."
+    },
+    "exampleSynonym": {
+      "word": "acoplar",
+      "text": "Hay que acoplar las dos piezas."
+    }
+  },
+  "encarar": {
+    "definition": "Ponerse frente a una situación difícil y tratar de resolverla.",
+    "synonyms": [
+      "afrontar"
+    ],
+    "example": {
+      "word": "encarar",
+      "text": "Decidió encarar el problema."
+    },
+    "exampleSynonym": {
+      "word": "afrontar",
+      "text": "Decidió afrontar el problema."
+    }
+  },
+  "encargar": {
+    "definition": "Pedir a alguien que haga una tarea.",
+    "synonyms": [
+      "encomendar"
+    ],
+    "example": {
+      "word": "encargar",
+      "text": "Me van a encargar la revisión."
+    },
+    "exampleSynonym": {
+      "word": "encomendar",
+      "text": "Me van a encomendar la revisión."
+    }
+  },
+  "encender": {
+    "definition": "Hacer que un aparato empiece a funcionar. También puede significar hacer que algo arda.",
+    "synonyms": [
+      "activar"
+    ],
+    "example": {
+      "word": "encender",
+      "text": "Voy a encender el dispositivo."
+    },
+    "exampleSynonym": {
+      "word": "activar",
+      "text": "Voy a activar el dispositivo."
+    }
+  },
+  "encomienda": {
+    "definition": "Tarea que se pide a alguien que haga.",
+    "synonyms": [
+      "encargo"
+    ],
+    "example": {
+      "word": "encomienda",
+      "text": "Aceptó la encomienda del director."
+    },
+    "exampleSynonym": {
+      "word": "encargo",
+      "text": "Aceptó el encargo del director."
+    }
+  },
+  "energico": {
+    "definition": "Que actúa con fuerza y decisión.",
+    "synonyms": [
+      "firme"
+    ],
+    "example": {
+      "word": "enérgico",
+      "text": "Respondió con un tono enérgico."
+    },
+    "exampleSynonym": {
+      "word": "firme",
+      "text": "Respondió con un tono firme."
+    }
+  },
+  "enfocar": {
+    "definition": "Ajustar una lente para que la imagen se vea clara.",
+    "synonyms": [
+      "ajustar la lente"
+    ],
+    "example": {
+      "word": "enfocar",
+      "text": "Aprende a enfocar la imagen."
+    },
+    "exampleSynonym": {
+      "word": "ajustar la lente",
+      "text": "Aprende a ajustar la lente para ver la imagen."
+    }
+  },
+  "enfriar": {
+    "definition": "Hacer que algo pierda calor.",
+    "synonyms": [
+      "refrescar"
+    ],
+    "example": {
+      "word": "enfriar",
+      "text": "Deja enfriar la bebida."
+    },
+    "exampleSynonym": {
+      "word": "refrescar",
+      "text": "Deja refrescar la bebida."
+    }
+  },
+  "enganchar": {
+    "definition": "Sujetar algo con un gancho. También puede significar atraer el interés de alguien.",
+    "synonyms": [
+      "atraer"
+    ],
+    "example": {
+      "word": "enganchar",
+      "text": "La historia logró enganchar al público."
+    },
+    "exampleSynonym": {
+      "word": "atraer",
+      "text": "La historia logró atraer al público."
+    }
+  },
+  "enigmatico": {
+    "definition": "Que resulta difícil de entender o explicar.",
+    "synonyms": [
+      "misterioso"
+    ],
+    "example": {
+      "word": "enigmático",
+      "text": "Dejó un mensaje enigmático."
+    },
+    "exampleSynonym": {
+      "word": "misterioso",
+      "text": "Dejó un mensaje misterioso."
+    }
+  },
+  "enlazar": {
+    "definition": "Unir una cosa con otra.",
+    "synonyms": [
+      "conectar"
+    ],
+    "example": {
+      "word": "enlazar",
+      "text": "Vamos a enlazar las dos páginas."
+    },
+    "exampleSynonym": {
+      "word": "conectar",
+      "text": "Vamos a conectar las dos páginas."
+    }
+  },
+  "enloquecer": {
+    "definition": "Hacer que alguien pierda la razón o actuar de forma descontrolada.",
+    "synonyms": [
+      "desquiciarse"
+    ],
+    "example": {
+      "word": "enloquecer",
+      "text": "Parecía enloquecer de rabia."
+    },
+    "exampleSynonym": {
+      "word": "desquiciarse",
+      "text": "Parecía desquiciarse de rabia."
+    }
+  },
+  "enmienda": {
+    "definition": "Cambio que corrige un error o modifica un texto.",
+    "synonyms": [
+      "corrección"
+    ],
+    "example": {
+      "word": "enmienda",
+      "text": "Propuso una enmienda al texto."
+    },
+    "exampleSynonym": {
+      "word": "corrección",
+      "text": "Propuso una corrección al texto."
+    }
+  },
+  "enojo": {
+    "definition": "Malestar que sentimos cuando algo nos molesta.",
+    "synonyms": [
+      "enfado"
+    ],
+    "example": {
+      "word": "enojo",
+      "text": "Mostró su enojo por la demora."
+    },
+    "exampleSynonym": {
+      "word": "enfado",
+      "text": "Mostró su enfado por la demora."
+    }
+  },
+  "enredo": {
+    "definition": "Situación complicada que cuesta resolver.",
+    "synonyms": [
+      "lío"
+    ],
+    "example": {
+      "word": "enredo",
+      "text": "Nos metimos en un enredo."
+    },
+    "exampleSynonym": {
+      "word": "lío",
+      "text": "Nos metimos en un lío."
+    }
+  },
+  "enriquecer": {
+    "definition": "Hacer que alguien tenga más riqueza.",
+    "synonyms": [
+      "hacer más rico"
+    ],
+    "example": {
+      "word": "enriquecer",
+      "text": "El negocio puede enriquecer al pueblo."
+    },
+    "exampleSynonym": {
+      "word": "hacer más rico",
+      "text": "El negocio puede hacer más rico al pueblo."
+    }
+  },
+  "enrollar": {
+    "definition": "Dar vueltas a algo hasta formar un rollo.",
+    "synonyms": [
+      "arrollar"
+    ],
+    "example": {
+      "word": "enrollar",
+      "text": "Vamos a enrollar la alfombra."
+    },
+    "exampleSynonym": {
+      "word": "arrollar",
+      "text": "Vamos a arrollar la alfombra."
+    }
+  },
+  "ensenada": {
+    "definition": "Curva de la costa donde entra el mar.",
+    "synonyms": [
+      "bahía pequeña"
+    ],
+    "example": {
+      "word": "ensenada",
+      "text": "El pueblo está junto a una ensenada."
+    },
+    "exampleSynonym": {
+      "word": "bahía pequeña",
+      "text": "El pueblo está junto a una bahía pequeña."
+    }
+  },
+  "ente": {
+    "definition": "Ser o cosa que existe.",
+    "synonyms": [
+      "entidad"
+    ],
+    "example": {
+      "word": "ente",
+      "text": "La ley reconoce al ente como persona jurídica."
+    },
+    "exampleSynonym": {
+      "word": "entidad",
+      "text": "La ley reconoce a la entidad como persona jurídica."
+    }
+  },
+  "epicentro": {
+    "definition": "Punto de la superficie terrestre. Está justo encima del lugar donde empieza un terremoto.",
+    "synonyms": [
+      "punto sobre el foco sísmico"
+    ],
+    "example": {
+      "word": "epicentro",
+      "text": "El mapa señala el epicentro."
+    },
+    "exampleSynonym": {
+      "word": "punto sobre el foco sísmico",
+      "text": "El mapa señala el punto sobre el foco sísmico."
+    }
+  },
+  "epifania": {
+    "definition": "Revelación de una divinidad. También puede ser una comprensión repentina de algo.",
+    "synonyms": [
+      "revelación"
+    ],
+    "example": {
+      "word": "epifanía",
+      "text": "La historia narra una epifanía."
+    },
+    "exampleSynonym": {
+      "word": "revelación",
+      "text": "La historia narra una revelación."
+    }
+  },
+  "errar": {
+    "definition": "Cometer un error o no acertar.",
+    "synonyms": [
+      "equivocarse"
+    ],
+    "example": {
+      "word": "errar",
+      "text": "Es fácil errar al calcular sin datos."
+    },
+    "exampleSynonym": {
+      "word": "equivocarse",
+      "text": "Es fácil equivocarse al calcular sin datos."
+    }
+  },
+  "erudito": {
+    "definition": "Persona que sabe mucho sobre una materia.",
+    "synonyms": [
+      "sabio"
+    ],
+    "example": {
+      "word": "erudito",
+      "text": "El erudito estudió los textos antiguos."
+    },
+    "exampleSynonym": {
+      "word": "sabio",
+      "text": "El sabio estudió los textos antiguos."
+    }
+  },
+  "escalofrio": {
+    "definition": "Sensación repentina de frío que puede hacer temblar.",
+    "synonyms": [
+      "estremecimiento"
+    ],
+    "example": {
+      "word": "escalofrío",
+      "text": "Sintió un escalofrío al oírlo."
+    },
+    "exampleSynonym": {
+      "word": "estremecimiento",
+      "text": "Sintió un estremecimiento al oírlo."
+    }
+  },
+  "escandalo": {
+    "definition": "Hecho que causa indignación y se hace muy conocido.",
+    "synonyms": [
+      "caso polémico"
+    ],
+    "example": {
+      "word": "escándalo",
+      "text": "El escándalo recibió mucha atención."
+    },
+    "exampleSynonym": {
+      "word": "caso polémico",
+      "text": "El escándalo se convirtió en un caso polémico."
+    }
+  },
+  "escandaloso": {
+    "definition": "Que causa indignación o llama mucho la atención.",
+    "synonyms": [
+      "indignante"
+    ],
+    "example": {
+      "word": "escandaloso",
+      "text": "Criticaron el precio escandaloso."
+    },
+    "exampleSynonym": {
+      "word": "indignante",
+      "text": "Criticaron el precio indignante."
+    }
+  },
+  "escapada": {
+    "definition": "Viaje corto que se hace para descansar o divertirse.",
+    "synonyms": [
+      "viaje corto"
+    ],
+    "example": {
+      "word": "escapada",
+      "text": "Hicimos una escapada al pueblo."
+    },
+    "exampleSynonym": {
+      "word": "viaje corto",
+      "text": "Hicimos un viaje corto al pueblo."
+    }
+  },
+  "escarcha": {
+    "definition": "Capa fina de hielo que se forma sobre superficies muy frías.",
+    "synonyms": [
+      "hielo fino"
+    ],
+    "example": {
+      "word": "escarcha",
+      "text": "La hierba amaneció cubierta de escarcha."
+    },
+    "exampleSynonym": {
+      "word": "hielo fino",
+      "text": "La hierba amaneció cubierta de hielo fino."
+    }
+  },
+  "escarlata": {
+    "definition": "De color rojo muy vivo.",
+    "synonyms": [
+      "rojo intenso"
+    ],
+    "example": {
+      "word": "escarlata",
+      "text": "Llevaba un abrigo escarlata."
+    },
+    "exampleSynonym": {
+      "word": "rojo intenso",
+      "text": "Llevaba un abrigo rojo intenso."
+    }
+  },
+  "escasez": {
+    "definition": "Falta de algo que se necesita.",
+    "synonyms": [
+      "falta"
+    ],
+    "example": {
+      "word": "escasez",
+      "text": "Hay escasez de agua."
+    },
+    "exampleSynonym": {
+      "word": "falta",
+      "text": "Hay falta de agua."
+    }
+  },
+  "escenico": {
+    "definition": "Relacionado con el teatro o con lo que ocurre en escena.",
+    "synonyms": [
+      "teatral"
+    ],
+    "example": {
+      "word": "escénico",
+      "text": "Estudia el espacio escénico."
+    },
+    "exampleSynonym": {
+      "word": "teatral",
+      "text": "Estudia el espacio teatral."
+    }
+  },
+  "escenografia": {
+    "definition": "Elementos y decoración que muestran el lugar de una obra de teatro.",
+    "synonyms": [
+      "decorado"
+    ],
+    "example": {
+      "word": "escenografía",
+      "text": "La escenografía mostraba un jardín."
+    },
+    "exampleSynonym": {
+      "word": "decorado",
+      "text": "El decorado mostraba un jardín."
+    }
+  },
+  "esceptico": {
+    "definition": "Que duda de algo hasta tener pruebas.",
+    "synonyms": [
+      "incrédulo"
+    ],
+    "example": {
+      "word": "escéptico",
+      "text": "Se mostró escéptico ante la noticia."
+    },
+    "exampleSynonym": {
+      "word": "incrédulo",
+      "text": "Se mostró incrédulo ante la noticia."
+    }
+  },
+  "eslabon": {
+    "definition": "Cada una de las piezas unidas que forman una cadena.",
+    "synonyms": [
+      "pieza de la cadena"
+    ],
+    "example": {
+      "word": "eslabón",
+      "text": "Se rompió un eslabón."
+    },
+    "exampleSynonym": {
+      "word": "pieza de la cadena",
+      "text": "Se rompió una pieza de la cadena."
+    }
+  },
+  "esmero": {
+    "definition": "Mucho cuidado al hacer algo.",
+    "synonyms": [
+      "cuidado"
+    ],
+    "example": {
+      "word": "esmero",
+      "text": "Preparó la mesa con esmero."
+    },
+    "exampleSynonym": {
+      "word": "cuidado",
+      "text": "Preparó la mesa con cuidado."
+    }
+  },
+  "espanto": {
+    "definition": "Miedo muy intenso.",
+    "synonyms": [
+      "terror"
+    ],
+    "example": {
+      "word": "espanto",
+      "text": "Sintió espanto al ver el humo."
+    },
+    "exampleSynonym": {
+      "word": "terror",
+      "text": "Sintió terror al ver el humo."
+    }
+  },
+  "espectral": {
+    "definition": "Relacionado con un espectro de colores o de valores medidos.",
+    "synonyms": [
+      "del espectro"
+    ],
+    "example": {
+      "word": "espectral",
+      "text": "Analizaron la banda espectral."
+    },
+    "exampleSynonym": {
+      "word": "del espectro",
+      "text": "Analizaron la banda del espectro."
+    }
+  },
+  "espectro": {
+    "definition": "Figura de alguien muerto que se cree ver.",
+    "synonyms": [
+      "fantasma"
+    ],
+    "example": {
+      "word": "espectro",
+      "text": "En el cuento aparece un espectro."
+    },
+    "exampleSynonym": {
+      "word": "fantasma",
+      "text": "En el cuento aparece un fantasma."
+    }
+  },
+  "especular": {
+    "definition": "Hacer suposiciones sin tener pruebas suficientes.",
+    "synonyms": [
+      "suponer"
+    ],
+    "example": {
+      "word": "especular",
+      "text": "No conviene especular sobre sus motivos."
+    },
+    "exampleSynonym": {
+      "word": "suponer",
+      "text": "No conviene suponer cuáles fueron sus motivos."
+    }
+  },
+  "espejismo": {
+    "definition": "Imagen que parece real y se produce por cómo viaja la luz.",
+    "synonyms": [
+      "imagen engañosa"
+    ],
+    "example": {
+      "word": "espejismo",
+      "text": "Vieron un espejismo en la carretera."
+    },
+    "exampleSynonym": {
+      "word": "imagen engañosa",
+      "text": "Vieron una imagen engañosa en la carretera."
+    }
+  },
+  "espesor": {
+    "definition": "Medida del grosor de algo.",
+    "synonyms": [
+      "grosor"
+    ],
+    "example": {
+      "word": "espesor",
+      "text": "Midió el espesor de la tabla."
+    },
+    "exampleSynonym": {
+      "word": "grosor",
+      "text": "Midió el grosor de la tabla."
+    }
+  },
+  "espiritismo": {
+    "definition": "Creencia de que se puede hablar con los muertos. Se hace mediante un médium.",
+    "synonyms": [
+      "creencia en la comunicación con espíritus"
+    ],
+    "example": {
+      "word": "espiritismo",
+      "text": "Estudió el espiritismo."
+    },
+    "exampleSynonym": {
+      "word": "creencia en la comunicación con espíritus",
+      "text": "Estudió la creencia en la comunicación con espíritus."
+    }
+  },
+  "esplendor": {
+    "definition": "Brillo muy intenso. También puede indicar una época de gran éxito.",
+    "synonyms": [
+      "resplandor"
+    ],
+    "example": {
+      "word": "esplendor",
+      "text": "Admiraron el esplendor de la luz."
+    },
+    "exampleSynonym": {
+      "word": "resplandor",
+      "text": "Admiraron el resplandor de la luz."
+    }
+  },
+  "estabilizador": {
+    "definition": "Que ayuda a mantener algo firme o equilibrado.",
+    "synonyms": [
+      "que estabiliza"
+    ],
+    "example": {
+      "word": "estabilizador",
+      "text": "Usó un soporte estabilizador."
+    },
+    "exampleSynonym": {
+      "word": "que estabiliza",
+      "text": "Usó un soporte que estabiliza."
+    }
+  },
+  "estano": {
+    "definition": "Metal blando y plateado que resiste la corrosión.",
+    "synonyms": [
+      "metal plateado"
+    ],
+    "example": {
+      "word": "estaño",
+      "text": "El estaño es blando."
+    },
+    "exampleSynonym": {
+      "word": "metal plateado",
+      "text": "El metal plateado es blando."
+    }
+  },
+  "estatal": {
+    "definition": "Que pertenece al Estado o depende de él.",
+    "synonyms": [
+      "público"
+    ],
+    "example": {
+      "word": "estatal",
+      "text": "Trabaja en un centro estatal."
+    },
+    "exampleSynonym": {
+      "word": "público",
+      "text": "Trabaja en un centro público."
+    }
+  },
+  "estatus": {
+    "definition": "Posición que tiene una persona dentro de un grupo o sociedad.",
+    "synonyms": [
+      "posición social"
+    ],
+    "example": {
+      "word": "estatus",
+      "text": "Su estatus social cambió."
+    },
+    "exampleSynonym": {
+      "word": "posición social",
+      "text": "Su posición social cambió."
+    }
+  }
+}

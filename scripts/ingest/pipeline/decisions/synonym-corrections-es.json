@@ -23617,9 +23617,7 @@
   },
   {
     "entry": "divino",
-    "remove": [
-      "excelente"
-    ],
+    "remove": [],
     "set": {
       "definition": "Perteneciente o relativo a Dios o a una divinidad.",
       "synonyms": [
@@ -24109,10 +24107,7 @@
   },
   {
     "entry": "doblegar",
-    "remove": [
-      "hacer desistir",
-      "vencer"
-    ],
+    "remove": [],
     "set": {
       "definition": "Doblar o torcer algo que ofrece resistencia.",
       "synonyms": [
@@ -24991,9 +24986,7 @@
   },
   {
     "entry": "domar",
-    "remove": [
-      "amansar"
-    ],
+    "remove": [],
     "set": {
       "definition": "Amansar a un animal y acostumbrarlo a obedecer mediante ejercicio y enseñanza.",
       "synonyms": [
