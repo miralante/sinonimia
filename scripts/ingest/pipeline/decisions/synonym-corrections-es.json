@@ -212020,9 +212020,7 @@
   },
   {
     "entry": "radionovela",
-    "remove": [
-      "radioteatro"
-    ],
+    "remove": [],
     "unset": [
       "translation"
     ],

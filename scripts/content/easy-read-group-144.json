@@ -1,0 +1,1402 @@
+{
+  "pyme": {
+    "definition": "Empresa pequeña o mediana.",
+    "synonyms": [
+      "empresa pequeña o mediana"
+    ],
+    "example": {
+      "word": "pyme",
+      "text": "Trabaja en una pyme."
+    },
+    "exampleSynonym": {
+      "word": "empresa pequeña o mediana",
+      "text": "Trabaja en una empresa pequeña o mediana."
+    }
+  },
+  "quebradero": {
+    "definition": "Problema que causa mucha preocupación.",
+    "synonyms": [
+      "preocupación"
+    ],
+    "example": {
+      "word": "quebradero",
+      "text": "El viaje fue un quebradero de cabeza."
+    },
+    "exampleSynonym": {
+      "word": "preocupación",
+      "text": "El viaje fue una preocupación constante."
+    }
+  },
+  "quebradora": {
+    "definition": "Máquina que rompe materiales en trozos pequeños.",
+    "synonyms": [
+      "trituradora"
+    ],
+    "example": {
+      "word": "quebradora",
+      "text": "La fábrica instaló una quebradora."
+    },
+    "exampleSynonym": {
+      "word": "trituradora",
+      "text": "La fábrica instaló una trituradora."
+    }
+  },
+  "quebradura": {
+    "definition": "Rotura o grieta en algo.",
+    "synonyms": [
+      "grieta"
+    ],
+    "example": {
+      "word": "quebradura",
+      "text": "La tabla tiene una quebradura."
+    },
+    "exampleSynonym": {
+      "word": "grieta",
+      "text": "La tabla tiene una grieta."
+    }
+  },
+  "quedito": {
+    "definition": "Con cuidado y sin hacer ruido.",
+    "synonyms": [
+      "despacio y con cuidado"
+    ],
+    "example": {
+      "word": "quedito",
+      "text": "Habló quedito."
+    },
+    "exampleSynonym": {
+      "word": "despacio y con cuidado",
+      "text": "Habló despacio y con cuidado."
+    }
+  },
+  "queratina": {
+    "definition": "Proteína que hay en el pelo, las uñas y la piel.",
+    "synonyms": [
+      "proteína"
+    ],
+    "example": {
+      "word": "queratina",
+      "text": "El pelo contiene queratina."
+    },
+    "exampleSynonym": {
+      "word": "proteína",
+      "text": "El pelo contiene proteína."
+    }
+  },
+  "querubin": {
+    "definition": "Ángel que, según la Biblia, está cerca de Dios.",
+    "synonyms": [
+      "ángel celestial"
+    ],
+    "example": {
+      "word": "querubín",
+      "text": "El cuadro muestra un querubín."
+    },
+    "exampleSynonym": {
+      "word": "ángel celestial",
+      "text": "El cuadro muestra un ángel celestial."
+    }
+  },
+  "quevedesco": {
+    "definition": "Relacionado con Quevedo o su estilo de humor.",
+    "synonyms": [
+      "de Quevedo"
+    ],
+    "example": {
+      "word": "quevedesco",
+      "text": "Leía un poema quevedesco."
+    },
+    "exampleSynonym": {
+      "word": "de Quevedo",
+      "text": "Leía un poema de Quevedo."
+    }
+  },
+  "quiasmo": {
+    "definition": "Orden cruzado de palabras en dos frases.",
+    "synonyms": [
+      "estructura cruzada"
+    ],
+    "example": {
+      "word": "quiasmo",
+      "text": "El poema contiene un quiasmo."
+    },
+    "exampleSynonym": {
+      "word": "estructura cruzada",
+      "text": "El poema contiene una estructura cruzada."
+    }
+  },
+  "quiescente": {
+    "definition": "Que está en reposo y sin movimiento.",
+    "synonyms": [
+      "inactivo"
+    ],
+    "example": {
+      "word": "quiescente",
+      "text": "El objeto permanecía quiescente."
+    },
+    "exampleSynonym": {
+      "word": "inactivo",
+      "text": "El objeto permanecía inactivo."
+    }
+  },
+  "quietismo": {
+    "definition": "Falta de acción ante una situación que requiere intervenir.",
+    "synonyms": [
+      "pasividad"
+    ],
+    "example": {
+      "word": "quietismo",
+      "text": "Criticó el quietismo del grupo."
+    },
+    "exampleSynonym": {
+      "word": "pasividad",
+      "text": "Criticó la pasividad del grupo."
+    }
+  },
+  "quijero": {
+    "definition": "Lado inclinado de una acequia o canal.",
+    "synonyms": [
+      "banzo"
+    ],
+    "example": {
+      "word": "quijero",
+      "text": "Caminó por el quijero de la acequia."
+    },
+    "exampleSynonym": {
+      "word": "banzo",
+      "text": "Caminó por el banzo de la acequia."
+    }
+  },
+  "quilate": {
+    "definition": "Unidad de peso de las piedras preciosas. Equivale a 200 miligramos.",
+    "synonyms": [
+      "unidad de peso para gemas"
+    ],
+    "example": {
+      "word": "quilate",
+      "text": "La gema pesa un quilate."
+    },
+    "exampleSynonym": {
+      "word": "unidad de peso para gemas",
+      "text": "La gema pesa una unidad de peso para gemas."
+    }
+  },
+  "quimerico": {
+    "definition": "Imaginario o imposible de realizar.",
+    "synonyms": [
+      "irreal"
+    ],
+    "example": {
+      "word": "quimérico",
+      "text": "Parecía un proyecto quimérico."
+    },
+    "exampleSynonym": {
+      "word": "irreal",
+      "text": "Parecía un proyecto irreal."
+    }
+  },
+  "quimificar": {
+    "definition": "Transformar la comida en la mezcla que sale del estómago.",
+    "synonyms": [
+      "digerir"
+    ],
+    "example": {
+      "word": "quimificar",
+      "text": "El texto explica cómo se logra quimificar la comida."
+    },
+    "exampleSynonym": {
+      "word": "digerir",
+      "text": "El texto explica cómo se logra digerir la comida."
+    }
+  },
+  "quimo": {
+    "definition": "Mezcla de comida y jugos del estómago que pasa al intestino.",
+    "synonyms": [
+      "comida digerida"
+    ],
+    "example": {
+      "word": "quimo",
+      "text": "El dibujo muestra el quimo."
+    },
+    "exampleSynonym": {
+      "word": "comida digerida",
+      "text": "El dibujo muestra la comida digerida."
+    }
+  },
+  "quina": {
+    "definition": "Corteza del quino, un árbol que contiene quinina.",
+    "synonyms": [
+      "corteza de quino"
+    ],
+    "example": {
+      "word": "quina",
+      "text": "El libro menciona la quina."
+    },
+    "exampleSynonym": {
+      "word": "corteza de quino",
+      "text": "El libro menciona la corteza de quino."
+    }
+  },
+  "quinceavo": {
+    "definition": "Cada una de las quince partes iguales de un todo.",
+    "synonyms": [
+      "una parte de quince"
+    ],
+    "example": {
+      "word": "quinceavo",
+      "text": "Tomó un quinceavo del total."
+    },
+    "exampleSynonym": {
+      "word": "una parte de quince",
+      "text": "Tomó una parte de quince del total."
+    }
+  },
+  "quindenio": {
+    "definition": "Periodo de quince años.",
+    "synonyms": [
+      "periodo de quince años"
+    ],
+    "example": {
+      "word": "quindenio",
+      "text": "El informe abarca un quindenio."
+    },
+    "exampleSynonym": {
+      "word": "periodo de quince años",
+      "text": "El informe abarca un periodo de quince años."
+    }
+  },
+  "quinesiologo": {
+    "definition": "Profesional que trata problemas de movimiento con ejercicios.",
+    "synonyms": [
+      "kinesiólogo"
+    ],
+    "example": {
+      "word": "quinesiólogo",
+      "text": "Consultó al quinesiólogo."
+    },
+    "exampleSynonym": {
+      "word": "kinesiólogo",
+      "text": "Consultó al kinesiólogo."
+    }
+  },
+  "quinque": {
+    "definition": "Lámpara de petróleo con un vidrio que protege la llama.",
+    "synonyms": [
+      "lámpara de petróleo"
+    ],
+    "example": {
+      "word": "quinqué",
+      "text": "Encendió el quinqué."
+    },
+    "exampleSynonym": {
+      "word": "lámpara de petróleo",
+      "text": "Encendió la lámpara de petróleo."
+    }
+  },
+  "quinqui": {
+    "definition": "Nombre despectivo para una persona de ciertos grupos marginados, como los mercheros.",
+    "synonyms": [
+      "merchero"
+    ],
+    "example": {
+      "word": "quinqui",
+      "text": "El personaje usa la palabra quinqui."
+    },
+    "exampleSynonym": {
+      "word": "merchero",
+      "text": "El personaje usa la palabra merchero."
+    }
+  },
+  "quintada": {
+    "definition": "Broma humillante que se hace a quien acaba de llegar.",
+    "synonyms": [
+      "novatada"
+    ],
+    "example": {
+      "word": "quintada",
+      "text": "La broma fue una quintada."
+    },
+    "exampleSynonym": {
+      "word": "novatada",
+      "text": "La broma fue una novatada."
+    }
+  },
+  "quintilla": {
+    "definition": "Estrofa de cinco versos de ocho sílabas con dos rimas.",
+    "synonyms": [
+      "estrofa de cinco versos"
+    ],
+    "example": {
+      "word": "quintilla",
+      "text": "Escribió una quintilla."
+    },
+    "exampleSynonym": {
+      "word": "estrofa de cinco versos",
+      "text": "Escribió una estrofa de cinco versos."
+    }
+  },
+  "quintuplicar": {
+    "definition": "Hacer que algo sea cinco veces mayor.",
+    "synonyms": [
+      "multiplicar por cinco"
+    ],
+    "example": {
+      "word": "quintuplicar",
+      "text": "Logró quintuplicar las ventas."
+    },
+    "exampleSynonym": {
+      "word": "multiplicar por cinco",
+      "text": "Logró multiplicar por cinco las ventas."
+    }
+  },
+  "quipu": {
+    "definition": "Cuerdas con nudos que los incas usaban para contar y registrar datos.",
+    "synonyms": [
+      "registro con cuerdas y nudos"
+    ],
+    "example": {
+      "word": "quipu",
+      "text": "El museo muestra un quipu."
+    },
+    "exampleSynonym": {
+      "word": "registro con cuerdas y nudos",
+      "text": "El museo muestra un registro con cuerdas y nudos."
+    }
+  },
+  "quisicosa": {
+    "definition": "Misterio o pregunta difícil de resolver. Se usa de manera informal.",
+    "synonyms": [
+      "enigma"
+    ],
+    "example": {
+      "word": "quisicosa",
+      "text": "La pregunta era una quisicosa."
+    },
+    "exampleSynonym": {
+      "word": "enigma",
+      "text": "La pregunta era un enigma."
+    }
+  },
+  "quitamiedos": {
+    "definition": "Barrera que evita salidas de la carretera.",
+    "synonyms": [
+      "barrera de carretera"
+    ],
+    "example": {
+      "word": "quitamiedos",
+      "text": "El coche rozó el quitamiedos."
+    },
+    "exampleSynonym": {
+      "word": "barrera de carretera",
+      "text": "El coche rozó la barrera de carretera."
+    }
+  },
+  "rabadan": {
+    "definition": "Pastor que dirige a los demás pastores.",
+    "synonyms": [
+      "jefe de pastores"
+    ],
+    "example": {
+      "word": "rabadán",
+      "text": "El rabadán reunió al grupo."
+    },
+    "exampleSynonym": {
+      "word": "jefe de pastores",
+      "text": "El jefe de pastores reunió al grupo."
+    }
+  },
+  "rabadilla": {
+    "definition": "Parte baja de la espalda, al final de la columna.",
+    "synonyms": [
+      "final de la columna"
+    ],
+    "example": {
+      "word": "rabadilla",
+      "text": "Le dolía la rabadilla."
+    },
+    "exampleSynonym": {
+      "word": "final de la columna",
+      "text": "Le dolía el final de la columna."
+    }
+  },
+  "rabeo": {
+    "definition": "Movimiento de la cola de un lado a otro.",
+    "synonyms": [
+      "movimiento de cola"
+    ],
+    "example": {
+      "word": "rabeo",
+      "text": "Notó el rabeo del perro."
+    },
+    "exampleSynonym": {
+      "word": "movimiento de cola",
+      "text": "Notó el movimiento de cola del perro."
+    }
+  },
+  "rabi": {
+    "definition": "Título de respeto para un sabio judío.",
+    "synonyms": [
+      "título religioso judío"
+    ],
+    "example": {
+      "word": "rabí",
+      "text": "El texto menciona al rabí."
+    },
+    "exampleSynonym": {
+      "word": "título religioso judío",
+      "text": "El texto menciona el título religioso judío."
+    }
+  },
+  "rabinico": {
+    "definition": "Relacionado con los rabinos o sus enseñanzas.",
+    "synonyms": [
+      "de los rabinos"
+    ],
+    "example": {
+      "word": "rabínica",
+      "text": "Estudió la tradición rabínica."
+    },
+    "exampleSynonym": {
+      "word": "de los rabinos",
+      "text": "Estudió la tradición de los rabinos."
+    }
+  },
+  "rabita": {
+    "definition": "Convento o ermita musulmana en Marruecos.",
+    "synonyms": [
+      "convento musulmán"
+    ],
+    "example": {
+      "word": "rábita",
+      "text": "Visitó una rábita."
+    },
+    "exampleSynonym": {
+      "word": "convento musulmán",
+      "text": "Visitó un convento musulmán."
+    }
+  },
+  "racima": {
+    "definition": "Grupo de cencerros grandes que lleva el ganado.",
+    "synonyms": [
+      "grupo de cencerros"
+    ],
+    "example": {
+      "word": "racima",
+      "text": "Sonaba la racima del ganado."
+    },
+    "exampleSynonym": {
+      "word": "grupo de cencerros",
+      "text": "Sonaba el grupo de cencerros del ganado."
+    }
+  },
+  "racionalidad": {
+    "definition": "Capacidad de pensar con lógica.",
+    "synonyms": [
+      "pensamiento lógico"
+    ],
+    "example": {
+      "word": "racionalidad",
+      "text": "Valoró su racionalidad."
+    },
+    "exampleSynonym": {
+      "word": "pensamiento lógico",
+      "text": "Valoró su pensamiento lógico."
+    }
+  },
+  "racionero": {
+    "definition": "Persona que reparte raciones en una comunidad.",
+    "synonyms": [
+      "encargado del reparto"
+    ],
+    "example": {
+      "word": "racionero",
+      "text": "El racionero repartió la comida."
+    },
+    "exampleSynonym": {
+      "word": "encargado del reparto",
+      "text": "El encargado del reparto entregó la comida."
+    }
+  },
+  "racor": {
+    "definition": "Pieza roscada que une dos tubos.",
+    "synonyms": [
+      "unión de tubos con rosca"
+    ],
+    "example": {
+      "word": "racor",
+      "text": "Cambió el racor del tubo."
+    },
+    "exampleSynonym": {
+      "word": "unión de tubos con rosca",
+      "text": "Cambió la unión de tubos con rosca."
+    }
+  },
+  "rada": {
+    "definition": "Bahía protegida del viento donde pueden anclar barcos.",
+    "synonyms": [
+      "bahía protegida"
+    ],
+    "example": {
+      "word": "rada",
+      "text": "El barco entró en la rada."
+    },
+    "exampleSynonym": {
+      "word": "bahía protegida",
+      "text": "El barco entró en la bahía protegida."
+    }
+  },
+  "radian": {
+    "definition": "Unidad para medir ángulos. El arco correspondiente mide lo mismo que el radio.",
+    "synonyms": [
+      "unidad de ángulo plano"
+    ],
+    "example": {
+      "word": "radián",
+      "text": "El ángulo mide un radián."
+    },
+    "exampleSynonym": {
+      "word": "unidad de ángulo plano",
+      "text": "El ángulo mide una unidad de ángulo plano."
+    }
+  },
+  "radiestesia": {
+    "definition": "Práctica sin base científica para buscar agua o minerales. Usa varillas o péndulos.",
+    "synonyms": [
+      "rabdomancia"
+    ],
+    "example": {
+      "word": "radiestesia",
+      "text": "El libro describe la radiestesia."
+    },
+    "exampleSynonym": {
+      "word": "rabdomancia",
+      "text": "El libro describe la rabdomancia."
+    }
+  },
+  "radiografiar": {
+    "definition": "Obtener imágenes del interior mediante rayos X.",
+    "synonyms": [
+      "hacer una radiografía"
+    ],
+    "example": {
+      "word": "radiografiar",
+      "text": "Van a radiografiar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "hacer una radiografía",
+      "text": "Van a hacer una radiografía de la pieza."
+    }
+  },
+  "radiografico": {
+    "definition": "Relacionado con las imágenes obtenidas mediante rayos X.",
+    "synonyms": [
+      "de radiografía"
+    ],
+    "example": {
+      "word": "radiográfico",
+      "text": "El informe radiográfico llegó hoy."
+    },
+    "exampleSynonym": {
+      "word": "de radiografía",
+      "text": "El informe de radiografía llegó hoy."
+    }
+  },
+  "radiologico": {
+    "definition": "Relacionado con la radiología y sus técnicas de imagen.",
+    "synonyms": [
+      "de radiología"
+    ],
+    "example": {
+      "word": "radiológico",
+      "text": "Pidió un informe radiológico."
+    },
+    "exampleSynonym": {
+      "word": "de radiología",
+      "text": "Pidió un informe de radiología."
+    }
+  },
+  "radionovela": {
+    "definition": "Historia dramática que se emite por radio en episodios.",
+    "synonyms": [
+      "serial radiofónico"
+    ],
+    "example": {
+      "word": "radionovela",
+      "text": "Escuchó una radionovela."
+    },
+    "exampleSynonym": {
+      "word": "serial radiofónico",
+      "text": "Escuchó un serial radiofónico."
+    }
+  },
+  "radiotelegrafia": {
+    "definition": "Envío de mensajes telegráficos por radio.",
+    "synonyms": [
+      "telegrafía por radio"
+    ],
+    "example": {
+      "word": "radiotelegrafía",
+      "text": "Estudió radiotelegrafía."
+    },
+    "exampleSynonym": {
+      "word": "telegrafía por radio",
+      "text": "Estudió telegrafía por radio."
+    }
+  },
+  "radiotelegrafiar": {
+    "definition": "Enviar un mensaje telegráfico por radio.",
+    "synonyms": [
+      "transmitir por radio"
+    ],
+    "example": {
+      "word": "radiotelegrafiar",
+      "text": "Decidió radiotelegrafiar el mensaje."
+    },
+    "exampleSynonym": {
+      "word": "transmitir por radio",
+      "text": "Decidió transmitir por radio el mensaje."
+    }
+  },
+  "radiotelegrafico": {
+    "definition": "Relacionado con los mensajes telegráficos por radio.",
+    "synonyms": [
+      "de telegrafía por radio"
+    ],
+    "example": {
+      "word": "radiotelegráfico",
+      "text": "Leyó el mensaje radiotelegráfico."
+    },
+    "exampleSynonym": {
+      "word": "de telegrafía por radio",
+      "text": "Leyó el mensaje de telegrafía por radio."
+    }
+  },
+  "radiotelegrama": {
+    "definition": "Mensaje telegráfico enviado por radio.",
+    "synonyms": [
+      "mensaje telegráfico por radio"
+    ],
+    "example": {
+      "word": "radiotelegrama",
+      "text": "Recibió un radiotelegrama."
+    },
+    "exampleSynonym": {
+      "word": "mensaje telegráfico por radio",
+      "text": "Recibió un mensaje telegráfico por radio."
+    }
+  },
+  "radon": {
+    "definition": "Gas radiactivo natural que puede acumularse en edificios.",
+    "synonyms": [
+      "gas radiactivo"
+    ],
+    "example": {
+      "word": "radón",
+      "text": "Midieron el radón de la casa."
+    },
+    "exampleSynonym": {
+      "word": "gas radiactivo",
+      "text": "Midieron el gas radiactivo de la casa."
+    }
+  },
+  "raedera": {
+    "definition": "Herramienta que raspa una superficie.",
+    "synonyms": [
+      "raspador"
+    ],
+    "example": {
+      "word": "raedera",
+      "text": "Usó una raedera en la tabla."
+    },
+    "exampleSynonym": {
+      "word": "raspador",
+      "text": "Usó un raspador en la tabla."
+    }
+  },
+  "raedura": {
+    "definition": "Fragmento que se desprende al raspar algo.",
+    "synonyms": [
+      "raspadura"
+    ],
+    "example": {
+      "word": "raedura",
+      "text": "Quedó una raedura en la mesa."
+    },
+    "exampleSynonym": {
+      "word": "raspadura",
+      "text": "Quedó una raspadura en la mesa."
+    }
+  },
+  "raer": {
+    "definition": "Raspar una superficie para quitar algo pegado.",
+    "synonyms": [
+      "raspar"
+    ],
+    "example": {
+      "word": "raer",
+      "text": "Tuvo que raer la pintura."
+    },
+    "exampleSynonym": {
+      "word": "raspar",
+      "text": "Tuvo que raspar la pintura."
+    }
+  },
+  "ragu": {
+    "definition": "Guiso de carne o pescado en trozos con salsa.",
+    "synonyms": [
+      "guiso"
+    ],
+    "example": {
+      "word": "ragú",
+      "text": "Preparó un ragú de carne."
+    },
+    "exampleSynonym": {
+      "word": "guiso",
+      "text": "Preparó un guiso de carne."
+    }
+  },
+  "raido": {
+    "definition": "Muy gastado por el uso.",
+    "synonyms": [
+      "gastado"
+    ],
+    "example": {
+      "word": "raído",
+      "text": "Llevaba un abrigo raído."
+    },
+    "exampleSynonym": {
+      "word": "gastado",
+      "text": "Llevaba un abrigo gastado."
+    }
+  },
+  "raigon": {
+    "definition": "Raíz de un diente o una muela.",
+    "synonyms": [
+      "raíz dental"
+    ],
+    "example": {
+      "word": "raigón",
+      "text": "El dibujo muestra el raigón."
+    },
+    "exampleSynonym": {
+      "word": "raíz dental",
+      "text": "El dibujo muestra la raíz dental."
+    }
+  },
+  "ralea": {
+    "definition": "Clase o tipo de persona o cosa.",
+    "synonyms": [
+      "clase"
+    ],
+    "example": {
+      "word": "ralea",
+      "text": "No era de su ralea."
+    },
+    "exampleSynonym": {
+      "word": "clase",
+      "text": "No era de su clase."
+    }
+  },
+  "ralenti": {
+    "definition": "Marcha mínima de un motor encendido sin acelerar.",
+    "synonyms": [
+      "marcha mínima"
+    ],
+    "example": {
+      "word": "ralentí",
+      "text": "El motor quedó al ralentí."
+    },
+    "exampleSynonym": {
+      "word": "marcha mínima",
+      "text": "El motor quedó en marcha mínima."
+    }
+  },
+  "ramada": {
+    "definition": "Cobertizo de ramas que da sombra.",
+    "synonyms": [
+      "enramada"
+    ],
+    "example": {
+      "word": "ramada",
+      "text": "Descansaron bajo la ramada."
+    },
+    "exampleSynonym": {
+      "word": "enramada",
+      "text": "Descansaron bajo la enramada."
+    }
+  },
+  "ramadan": {
+    "definition": "Noveno mes del calendario musulmán. Muchas personas ayunan durante sus días.",
+    "synonyms": [
+      "mes musulmán de ayuno"
+    ],
+    "example": {
+      "word": "ramadán",
+      "text": "El calendario marca el ramadán."
+    },
+    "exampleSynonym": {
+      "word": "mes musulmán de ayuno",
+      "text": "El calendario marca el mes musulmán de ayuno."
+    }
+  },
+  "ramal": {
+    "definition": "Parte que sale de una vía o conducto principal.",
+    "synonyms": [
+      "desvío"
+    ],
+    "example": {
+      "word": "ramal",
+      "text": "Tomaron el ramal de la carretera."
+    },
+    "exampleSynonym": {
+      "word": "desvío",
+      "text": "Tomaron el desvío de la carretera."
+    }
+  },
+  "rambla": {
+    "definition": "Cauce que lleva agua cuando llueve mucho.",
+    "synonyms": [
+      "cauce torrencial"
+    ],
+    "example": {
+      "word": "rambla",
+      "text": "La lluvia llenó la rambla."
+    },
+    "exampleSynonym": {
+      "word": "cauce torrencial",
+      "text": "La lluvia llenó el cauce torrencial."
+    }
+  },
+  "ramonear": {
+    "definition": "Comer hojas y brotes de árboles o arbustos.",
+    "synonyms": [
+      "comer brotes y hojas"
+    ],
+    "example": {
+      "word": "ramonear",
+      "text": "Las cabras salieron a ramonear."
+    },
+    "exampleSynonym": {
+      "word": "comer brotes y hojas",
+      "text": "Las cabras salieron a comer brotes y hojas."
+    }
+  },
+  "ramplon": {
+    "definition": "De mal gusto o sin elegancia.",
+    "synonyms": [
+      "chabacano"
+    ],
+    "example": {
+      "word": "ramplón",
+      "text": "Criticó su estilo ramplón."
+    },
+    "exampleSynonym": {
+      "word": "chabacano",
+      "text": "Criticó su estilo chabacano."
+    }
+  },
+  "rancheria": {
+    "definition": "Grupo de casas sencillas, generalmente en el campo.",
+    "synonyms": [
+      "caserío"
+    ],
+    "example": {
+      "word": "ranchería",
+      "text": "Llegaron a una ranchería."
+    },
+    "exampleSynonym": {
+      "word": "caserío",
+      "text": "Llegaron a un caserío."
+    }
+  },
+  "rapado": {
+    "definition": "Corte de pelo muy corto.",
+    "synonyms": [
+      "corte al ras"
+    ],
+    "example": {
+      "word": "rapado",
+      "text": "Pidió un rapado."
+    },
+    "exampleSynonym": {
+      "word": "corte al ras",
+      "text": "Pidió un corte al ras."
+    }
+  },
+  "rapapolvo": {
+    "definition": "Regaño fuerte.",
+    "synonyms": [
+      "regaño"
+    ],
+    "example": {
+      "word": "rapapolvo",
+      "text": "Recibió un rapapolvo."
+    },
+    "exampleSynonym": {
+      "word": "regaño",
+      "text": "Recibió un regaño."
+    }
+  },
+  "rapar": {
+    "definition": "Cortar el pelo muy cerca de la piel.",
+    "synonyms": [
+      "cortar el pelo al rape"
+    ],
+    "example": {
+      "word": "rapar",
+      "text": "Decidió raparse el pelo."
+    },
+    "exampleSynonym": {
+      "word": "cortar el pelo al rape",
+      "text": "Decidió cortar el pelo al rape."
+    }
+  },
+  "raposo": {
+    "definition": "Zorro.",
+    "synonyms": [
+      "zorro"
+    ],
+    "example": {
+      "word": "raposo",
+      "text": "El raposo cruzó el camino."
+    },
+    "exampleSynonym": {
+      "word": "zorro",
+      "text": "El zorro cruzó el camino."
+    }
+  },
+  "rapsoda": {
+    "definition": "Persona que recitaba poemas épicos en la antigua Grecia.",
+    "synonyms": [
+      "recitador épico"
+    ],
+    "example": {
+      "word": "rapsoda",
+      "text": "El relato menciona a un rapsoda."
+    },
+    "exampleSynonym": {
+      "word": "recitador épico",
+      "text": "El relato menciona a un recitador épico."
+    }
+  },
+  "rasa": {
+    "definition": "Abertura en un tejido sin romper sus hilos.",
+    "synonyms": [
+      "carrera"
+    ],
+    "example": {
+      "word": "rasa",
+      "text": "La media tiene una rasa."
+    },
+    "exampleSynonym": {
+      "word": "carrera",
+      "text": "La media tiene una carrera."
+    }
+  },
+  "rasar": {
+    "definition": "Igualar el nivel de algo con una regla.",
+    "synonyms": [
+      "nivelar"
+    ],
+    "example": {
+      "word": "rasar",
+      "text": "Hay que rasar la harina."
+    },
+    "exampleSynonym": {
+      "word": "nivelar",
+      "text": "Hay que nivelar la harina."
+    }
+  },
+  "rascadera": {
+    "definition": "Herramienta para raspar superficies.",
+    "synonyms": [
+      "raspador"
+    ],
+    "example": {
+      "word": "rascadera",
+      "text": "Limpió la tabla con una rascadera."
+    },
+    "exampleSynonym": {
+      "word": "raspador",
+      "text": "Limpió la tabla con un raspador."
+    }
+  },
+  "rascador": {
+    "definition": "Herramienta para raspar una superficie.",
+    "synonyms": [
+      "raspador"
+    ],
+    "example": {
+      "word": "rascador",
+      "text": "Usó un rascador en la tabla."
+    },
+    "exampleSynonym": {
+      "word": "raspador",
+      "text": "Usó un raspador en la tabla."
+    }
+  },
+  "rasero": {
+    "definition": "Palo que nivela el contenido de una medida.",
+    "synonyms": [
+      "nivelador"
+    ],
+    "example": {
+      "word": "rasero",
+      "text": "Pasó el rasero sobre el grano."
+    },
+    "exampleSynonym": {
+      "word": "nivelador",
+      "text": "Pasó el nivelador sobre el grano."
+    }
+  },
+  "rasgon": {
+    "definition": "Rotura alargada en una tela.",
+    "synonyms": [
+      "desgarrón"
+    ],
+    "example": {
+      "word": "rasgón",
+      "text": "La falda tenía un rasgón."
+    },
+    "exampleSynonym": {
+      "word": "desgarrón",
+      "text": "La falda tenía un desgarrón."
+    }
+  },
+  "raspajo": {
+    "definition": "Parte dura del racimo de uvas que queda sin frutos.",
+    "synonyms": [
+      "tallo del racimo"
+    ],
+    "example": {
+      "word": "raspajo",
+      "text": "Quedó el raspajo sobre la mesa."
+    },
+    "exampleSynonym": {
+      "word": "tallo del racimo",
+      "text": "Quedó el tallo del racimo sobre la mesa."
+    }
+  },
+  "rasqueta": {
+    "definition": "Lámina de hierro con mango para limpiar superficies.",
+    "synonyms": [
+      "rascador de barco"
+    ],
+    "example": {
+      "word": "rasqueta",
+      "text": "Limpiaron la cubierta con una rasqueta."
+    },
+    "exampleSynonym": {
+      "word": "rascador de barco",
+      "text": "Limpiaron la cubierta con un rascador de barco."
+    }
+  },
+  "rastrillar": {
+    "definition": "Recoger hierba o heno con un rastrillo.",
+    "synonyms": [
+      "recoger"
+    ],
+    "example": {
+      "word": "rastrillar",
+      "text": "Salieron a rastrillar el heno."
+    },
+    "exampleSynonym": {
+      "word": "recoger",
+      "text": "Salieron a recoger el heno con un rastrillo."
+    }
+  },
+  "rastrojal": {
+    "definition": "Terreno con tallos secos tras cosechar el cereal.",
+    "synonyms": [
+      "campo de rastrojo"
+    ],
+    "example": {
+      "word": "rastrojal",
+      "text": "Cruzaron el rastrojal."
+    },
+    "exampleSynonym": {
+      "word": "campo de rastrojo",
+      "text": "Cruzaron el campo de rastrojo."
+    }
+  },
+  "rastrojo": {
+    "definition": "Tallos de cereal que quedan tras la cosecha.",
+    "synonyms": [
+      "restos de cultivo"
+    ],
+    "example": {
+      "word": "rastrojo",
+      "text": "El campo quedó cubierto de rastrojo."
+    },
+    "exampleSynonym": {
+      "word": "restos de cultivo",
+      "text": "El campo quedó cubierto de restos de cultivo."
+    }
+  },
+  "ratear": {
+    "definition": "Repartir una cantidad entre varias personas según su parte.",
+    "synonyms": [
+      "repartir"
+    ],
+    "example": {
+      "word": "ratear",
+      "text": "Van a ratear el gasto."
+    },
+    "exampleSynonym": {
+      "word": "repartir",
+      "text": "Van a repartir el gasto."
+    }
+  },
+  "rateo": {
+    "definition": "Reducción de una cantidad en la proporción que corresponde.",
+    "synonyms": [
+      "reducción proporcional"
+    ],
+    "example": {
+      "word": "rateo",
+      "text": "Calcularon el rateo del pago."
+    },
+    "exampleSynonym": {
+      "word": "reducción proporcional",
+      "text": "Calcularon la reducción proporcional del pago."
+    }
+  },
+  "raudal": {
+    "definition": "Corriente de agua muy fuerte.",
+    "synonyms": [
+      "torrente de agua"
+    ],
+    "example": {
+      "word": "raudal",
+      "text": "Bajó un raudal por la ladera."
+    },
+    "exampleSynonym": {
+      "word": "torrente de agua",
+      "text": "Bajó un torrente de agua por la ladera."
+    }
+  },
+  "rayon": {
+    "definition": "Fibra artificial suave y parecida a la seda.",
+    "synonyms": [
+      "viscosa"
+    ],
+    "example": {
+      "word": "rayón",
+      "text": "La tela es de rayón."
+    },
+    "exampleSynonym": {
+      "word": "viscosa",
+      "text": "La tela es de viscosa."
+    }
+  },
+  "reactante": {
+    "definition": "Sustancia que se transforma durante una reacción química.",
+    "synonyms": [
+      "sustancia reaccionante"
+    ],
+    "example": {
+      "word": "reactante",
+      "text": "El texto identifica cada reactante."
+    },
+    "exampleSynonym": {
+      "word": "sustancia reaccionante",
+      "text": "El texto identifica cada sustancia reaccionante."
+    }
+  },
+  "reacunar": {
+    "definition": "Sellar una moneda otra vez.",
+    "synonyms": [
+      "resellar"
+    ],
+    "example": {
+      "word": "reacunar",
+      "text": "Decidieron reacunar la moneda."
+    },
+    "exampleSynonym": {
+      "word": "resellar",
+      "text": "Decidieron resellar la moneda."
+    }
+  },
+  "reajustar": {
+    "definition": "Ajustar de nuevo algo para adaptarlo.",
+    "synonyms": [
+      "ajustar de nuevo"
+    ],
+    "example": {
+      "word": "reajustar",
+      "text": "Hay que reajustar el plan."
+    },
+    "exampleSynonym": {
+      "word": "ajustar de nuevo",
+      "text": "Hay que ajustar de nuevo el plan."
+    }
+  },
+  "reajuste": {
+    "definition": "Cambio que adapta algo a nuevas condiciones.",
+    "synonyms": [
+      "actualización"
+    ],
+    "example": {
+      "word": "reajuste",
+      "text": "Anunciaron un reajuste del plan."
+    },
+    "exampleSynonym": {
+      "word": "actualización",
+      "text": "Anunciaron una actualización del plan."
+    }
+  },
+  "rearguir": {
+    "definition": "Volver a defender una idea con argumentos.",
+    "synonyms": [
+      "argumentar de nuevo"
+    ],
+    "example": {
+      "word": "reargüir",
+      "text": "Intentó reargüir su postura."
+    },
+    "exampleSynonym": {
+      "word": "argumentar de nuevo",
+      "text": "Intentó argumentar de nuevo su postura."
+    }
+  },
+  "reata": {
+    "definition": "Cuerda que une varios caballos para que avancen en fila.",
+    "synonyms": [
+      "cuerda para caballerías"
+    ],
+    "example": {
+      "word": "reata",
+      "text": "Los caballos iban en reata."
+    },
+    "exampleSynonym": {
+      "word": "cuerda para caballerías",
+      "text": "Los caballos iban unidos por una cuerda para caballerías."
+    }
+  },
+  "rebaba": {
+    "definition": "Material sobrante que sobresale del borde de una pieza.",
+    "synonyms": [
+      "saliente irregular"
+    ],
+    "example": {
+      "word": "rebaba",
+      "text": "La pieza tiene una rebaba."
+    },
+    "exampleSynonym": {
+      "word": "saliente irregular",
+      "text": "La pieza tiene un saliente irregular."
+    }
+  },
+  "rebatir": {
+    "definition": "Contradecir una idea con razones.",
+    "synonyms": [
+      "refutar"
+    ],
+    "example": {
+      "word": "rebatir",
+      "text": "Intentó rebatir el argumento."
+    },
+    "exampleSynonym": {
+      "word": "refutar",
+      "text": "Intentó refutar el argumento."
+    }
+  },
+  "rebollo": {
+    "definition": "Árbol de hoja caduca, también llamado melojo.",
+    "synonyms": [
+      "melojo"
+    ],
+    "example": {
+      "word": "rebollo",
+      "text": "Vimos un rebollo."
+    },
+    "exampleSynonym": {
+      "word": "melojo",
+      "text": "Vimos un melojo."
+    }
+  },
+  "rebozo": {
+    "definition": "Pretexto o simulación para ocultar la verdad.",
+    "synonyms": [
+      "pretexto"
+    ],
+    "example": {
+      "word": "rebozo",
+      "text": "Actuó sin rebozo."
+    },
+    "exampleSynonym": {
+      "word": "pretexto",
+      "text": "Actuó sin pretexto."
+    }
+  },
+  "rebujina": {
+    "definition": "Alboroto ruidoso de varias personas.",
+    "synonyms": [
+      "alboroto"
+    ],
+    "example": {
+      "word": "rebujina",
+      "text": "Se oyó una rebujina en la calle."
+    },
+    "exampleSynonym": {
+      "word": "alboroto",
+      "text": "Se oyó un alboroto en la calle."
+    }
+  },
+  "rebujo": {
+    "definition": "Envoltorio hecho sin cuidado.",
+    "synonyms": [
+      "envoltorio mal hecho"
+    ],
+    "example": {
+      "word": "rebujo",
+      "text": "Dejó un rebujo sobre la mesa."
+    },
+    "exampleSynonym": {
+      "word": "envoltorio mal hecho",
+      "text": "Dejó un envoltorio mal hecho sobre la mesa."
+    }
+  },
+  "rebusca": {
+    "definition": "Uvas que quedan tras la vendimia.",
+    "synonyms": [
+      "uva olvidada"
+    ],
+    "example": {
+      "word": "rebusca",
+      "text": "Recogieron la rebusca."
+    },
+    "exampleSynonym": {
+      "word": "uva olvidada",
+      "text": "Recogieron la uva olvidada."
+    }
+  },
+  "rebuscar": {
+    "definition": "Recoger los frutos que quedan tras la cosecha.",
+    "synonyms": [
+      "recoger frutos sobrantes"
+    ],
+    "example": {
+      "word": "rebuscar",
+      "text": "Salieron a rebuscar en el campo."
+    },
+    "exampleSynonym": {
+      "word": "recoger frutos sobrantes",
+      "text": "Salieron a recoger frutos sobrantes en el campo."
+    }
+  },
+  "rebeco": {
+    "definition": "Antílope de montaña conocido también como gamuza.",
+    "synonyms": [
+      "gamuza"
+    ],
+    "example": {
+      "word": "rebeco",
+      "text": "Vimos un rebeco en la montaña."
+    },
+    "exampleSynonym": {
+      "word": "gamuza",
+      "text": "Vimos una gamuza en la montaña."
+    }
+  }
+}
