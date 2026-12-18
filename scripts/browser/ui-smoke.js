@@ -219,7 +219,7 @@ async function languageLocator(page, language) {
     'button[data-locale="' + language + '"]:visible',
     'button[data-lang="' + language + '"]:visible',
     'button[data-locale-switch="' + language + '"]:visible',
-    'button.idioma-btn[data-lang="' + language + '"]:visible',
+    'button.lang-btn[data-lang="' + language + '"]:visible',
     'button.lang-btn[data-lang="' + language + '"]:visible',
   ].join(', ')).first();
 }
@@ -1028,7 +1028,7 @@ async function exerciseSinonimia(page, route) {
     await search.fill('a');
     // The app debounces the search, so wait for the result state instead of
     // sleeping a fixed time.
-    await page.waitForSelector('#word-list .card, #no-results:not([hidden])',
+    await page.waitForSelector('#word-list .card-item, #no-results:not([hidden])',
       { state: 'attached', timeout: NAV_TIMEOUT })
       .catch(() => assert.fail('The Sinonimia search does not produce a visible state'));
     // A search with no match offers to look the text up elsewhere: two links
@@ -1056,7 +1056,7 @@ async function exerciseSinonimia(page, route) {
         'External links must be https, open in a new tab and carry noopener: ' + link.href);
     });
     await search.fill('a');
-    await page.waitForSelector('#word-list .card', { state: 'attached', timeout: NAV_TIMEOUT });
+    await page.waitForSelector('#word-list .card-item', { state: 'attached', timeout: NAV_TIMEOUT });
     actions += 1;
     const filter = page.locator('.filter-btn').nth(1);
     if (await filter.isVisible().catch(() => false)) { await filter.click(); actions += 1; }
@@ -1116,7 +1116,7 @@ async function exerciseOkeymoney(page) {
   const startSelectors = [
     '#nextStepAction', '#activityCatalog button', '#didacticLessons button',
     '#simulationCatalog button', '#financialCycle button',
-    '.tarjeta button', '.btn-option', '#btnStartActivity',
+    '.card-item button', '.btn-option', '#btnStartActivity',
   ].join(', ');
   if (await clickFirstVisible(page, startSelectors)) actions += 1;
   actions += await answerVisibleQuestions(page, 32);
@@ -1149,7 +1149,7 @@ async function exerciseActivityApp(page) {
     return 1;
   }
   if (APP === 'routime' && route.includes('/tools/whats-missing/')) {
-    await page.locator('#objetos .objeto:visible').first().waitFor({ state: 'visible', timeout: NAV_TIMEOUT });
+    await page.locator('#objetos .object:visible').first().waitFor({ state: 'visible', timeout: NAV_TIMEOUT });
     await page.locator('#btnListo:visible').waitFor({ state: 'visible', timeout: NAV_TIMEOUT });
     return 1;
   }
@@ -1158,7 +1158,7 @@ async function exerciseActivityApp(page) {
     '.btn-level', '[data-activity]', '.activity-card button',
     '.card-activity button', '#startButton', '#btnStart',
     '#btnStartActivity', '.btn-play', '.btn-activity', '.btn-mode',
-    '.btn-jugar', '.menu-grid button', '#optionsGrid .option-btn',
+    '.btn-play', '.menu-grid button', '#optionsGrid .option-btn',
     '#btnConfirmSet',
   ].join(', ');
   if (await clickFirstVisible(page, starter)) actions += 1;
@@ -1180,7 +1180,7 @@ async function exerciseActivityApp(page) {
 const SIMPLE_STARTS = {
   '/tools/patterns/': { options: '#options .option-btn', accepted: 'correct' },
   '/tools/odd-one-out/': { options: '#group .option-btn', accepted: 'correct' },
-  '/tools/stories/': { options: '#available .vineta', accepted: 'colocada' },
+  '/tools/stories/': { options: '#available .bullet', accepted: 'colocada' },
 };
 
 async function exerciseSimpleStart(page, baseUrl, route) {
@@ -2114,7 +2114,7 @@ async function exerciseRoutimeRound(page, menuPicks, slug) {
      (`main.is-celebrating > :not(.celebration) { display: none }`), so the
      round ends in the celebration layer and nowhere else. */
   const END = [
-    '#endScreen:not(.hidden)', '#reglaFinal:not(.hidden)', '.titulo-celebracion', '.celebration-title',
+    '#endScreen:not(.hidden)', '#reglaFinal:not(.hidden)', '.celebration-title', '.celebration-title',
     '#app-celebration:not(.hidden)', '.celebration:not(.hidden)',
   ].join(', ');
   /* EndVisible checks whether ANY of the final screens is visible, not just the

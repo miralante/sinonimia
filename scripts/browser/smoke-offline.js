@@ -76,7 +76,7 @@ async function main() {
   try {
     // 1. Cold visit: only the Spanish index.
     await page.goto(base + '/#/es/', { waitUntil: 'domcontentloaded' });
-    await page.waitForSelector('#word-list .card', { timeout: 60000 });
+    await page.waitForSelector('#word-list .card-item', { timeout: 60000 });
     const initial = served.slice();
     assert.ok(initial.length > 0 && initial.every((f) => /^dict\.es\.idx\.\d+\.js$/.test(f)),
       'La primera carga solo debe pedir el índice del idioma activo, pidió: ' + initial.join(', '));
@@ -126,7 +126,7 @@ async function main() {
     await context.setOffline(true);
     const requestsBeforeCut = everything.length;
     await page.goto(base + '/#/es/', { waitUntil: 'domcontentloaded' });
-    await page.waitForSelector('#word-list .card', { timeout: 30000 });
+    await page.waitForSelector('#word-list .card-item', { timeout: 30000 });
     await page.goto(base + '/#/es/word/' + encodeURIComponent(offlineSpanishEntry.id));
     await page.waitForSelector('#detail-view:not([hidden]) h2', { timeout: 30000 });
     assert.equal((await page.locator('#detail-view h2').first().textContent()).trim(), offlineSpanishEntry.word);
@@ -138,7 +138,7 @@ async function main() {
 
     await page.goto(base + '/#/en/');
     await page.waitForFunction(() => document.documentElement.lang === 'en' &&
-      document.querySelectorAll('#word-list .card').length > 0, null, { timeout: 30000 });
+      document.querySelectorAll('#word-list .card-item').length > 0, null, { timeout: 30000 });
     const offlineEnglishEntry = await page.evaluate(() => {
       const entry = window.SinonimiaDictionary.entries('en').find((item) =>
         item.id && item.word && item.image && item.image.id);
@@ -162,7 +162,7 @@ async function main() {
     await context.setOffline(false);
     const before = served.length;
     await page.goto(base + '/#/es/', { waitUntil: 'domcontentloaded' });
-    await page.waitForSelector('#word-list .card', { timeout: 30000 });
+    await page.waitForSelector('#word-list .card-item', { timeout: 30000 });
     await page.waitForTimeout(6000); // past the 3 s delay of the offline-copy request
     assert.equal(served.length, before, 'Con la copia offline completa no debe volver a descargarse el diccionario');
     // The choice is remembered, and nothing is left to download.

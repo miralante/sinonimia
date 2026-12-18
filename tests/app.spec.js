@@ -32,11 +32,11 @@ async function openAppAtListView(browser) {
   return page;
 }
 
-/** Wait for the word-list to contain at least one .card element.
+/** Wait for the word-list to contain at least one .card-item element.
     Uses polling so we don't depend on a fixed timeout being "long enough". */
 async function waitForCards(page, timeout = 30000) {
   await page.waitForFunction(
-    () => document.querySelectorAll('#word-list .card').length > 0,
+    () => document.querySelectorAll('#word-list .card-item').length > 0,
     { timeout }
   );
   // Give the DOM a moment to finish rendering.
@@ -48,7 +48,7 @@ async function waitForCards(page, timeout = 30000) {
     more" appends the next page, so this is NOT the number of matches.  Use
     readResultsInfo() when the question is "how many words matched?". */
 async function readCardCount(page) {
-  return page.locator('#word-list .card').count();
+  return page.locator('#word-list .card-item').count();
 }
 
 /** The text of #results-info, which carries the real number of matches
@@ -107,7 +107,7 @@ async function waitForAnswerDone(page) {
 async function openWordWithTranslation(page, maxCards = 180) {
   let seen = 0;
   while (seen < maxCards) {
-    const cards = page.locator('#word-list .card a');
+    const cards = page.locator('#word-list .card-item a');
     const total = await cards.count();
     if (total === 0) break;
     for (let i = 0; i < total; i += 1) {
@@ -183,7 +183,7 @@ test('2 — word cards link to detail view', async ({ browser }) => {
   const page = await openAppAtListView(browser);
   await waitForCards(page);
 
-  const firstCard = page.locator('#word-list .card a').first();
+  const firstCard = page.locator('#word-list .card-item a').first();
   const href = await firstCard.getAttribute('href');
   expect(href).toMatch(/#\//);
 
@@ -227,12 +227,12 @@ test('search accepts keyboard input while the dictionary is loading', async ({ b
   await expect(search).toHaveValue('cefalea');
   await page.waitForFunction(
     () => {
-      const count = document.querySelectorAll('#word-list .card').length;
+      const count = document.querySelectorAll('#word-list .card-item').length;
       return count > 0 && count < 60;
     },
     { timeout: 30000 }
   );
-  await expect(page.locator('#word-list .card')).toContainText(/cefalea/i);
+  await expect(page.locator('#word-list .card-item')).toContainText(/cefalea/i);
 });
 
 test('3 — typing in search filters the word list', async ({ browser }) => {
@@ -240,7 +240,7 @@ test('3 — typing in search filters the word list', async ({ browser }) => {
   await waitForCards(page);
 
   // The list is PAGINATED (PAGE_SIZE cards in the DOM, "show more" appends the
-  // next page), so counting .card elements can never prove that a search
+  // next page), so counting .card-item elements can never prove that a search
   // narrowed anything: a term matching 63 000 entries still renders a full
   // page, and 60 < 60 is false. #results-info holds the real number of
   // matches, so that is what this test compares — plus a term with fewer
@@ -252,7 +252,7 @@ test('3 — typing in search filters the word list', async ({ browser }) => {
   // 'cefalea' matches 2 entries: fewer than one page.
   await setSearch(page, 'cefalea');
   await page.waitForFunction(
-    (minCount) => document.querySelectorAll('#word-list .card').length < minCount,
+    (minCount) => document.querySelectorAll('#word-list .card-item').length < minCount,
     initialCount,
     { timeout: 15000 }
   );
@@ -272,7 +272,7 @@ test('3 — typing in search filters the word list', async ({ browser }) => {
   // Clearing the box restores the full list.
   await setSearch(page, '');
   await page.waitForFunction(
-    (minCount) => document.querySelectorAll('#word-list .card').length >= minCount,
+    (minCount) => document.querySelectorAll('#word-list .card-item').length >= minCount,
     initialCount,
     { timeout: 15000 }
   );
@@ -285,7 +285,7 @@ test('3b — searching during initial list rendering cancels stale cards', async
   // The first chunk proves that the initial render has started, while the
   // rest of the 69k-entry list is still being appended asynchronously.
   await page.waitForFunction(
-    () => document.querySelectorAll('#word-list .card').length > 0,
+    () => document.querySelectorAll('#word-list .card-item').length > 0,
     { timeout: 30000 }
   );
 
@@ -307,7 +307,7 @@ test('3b — searching during initial list rendering cancels stale cards', async
   // Let any render that was incorrectly left in flight try to append more
   // cards. The result must remain the matching entries.
   await page.waitForTimeout(250);
-  await expect(page.locator('#word-list .card')).toHaveCount(matches);
+  await expect(page.locator('#word-list .card-item')).toHaveCount(matches);
 
   await page.close();
   await _lastCtx.close();
@@ -340,7 +340,7 @@ test('5 — alphabet buttons filter words by starting letter', async ({ browser 
   await alphabetBtn.click();
   await page.waitForTimeout(SETTLE_MS);
 
-  const cards = page.locator('#word-list .card');
+  const cards = page.locator('#word-list .card-item');
   const count = await cards.count();
   const noResultsVisible = await page.locator('#no-results').isVisible().catch(() => false);
   if (!noResultsVisible) {
@@ -363,10 +363,10 @@ test('6 — clicking the same alphabet button twice deselects it', async ({ brow
   // are appended. Poll until at least one card is visible (proves #no-results
   // is hidden and the full list is restoring).
   await page.waitForFunction(
-    () => document.querySelectorAll('#word-list .card').length > 0,
+    () => document.querySelectorAll('#word-list .card-item').length > 0,
     { timeout: 30000 }
   );
-  await expect(page.locator('#word-list .card').first()).toBeVisible();
+  await expect(page.locator('#word-list .card-item').first()).toBeVisible();
 });
 
 // ===========================================================================
@@ -406,7 +406,7 @@ test('8 — detail view shows word, definition, synonyms and navigation',
     let errors = [];
     page.on('pageerror', err => errors.push(err.message));
 
-    await page.locator('#word-list .card a').first().click();
+    await page.locator('#word-list .card-item a').first().click();
     await expect(page.locator('#detail-view')).toBeVisible({ timeout: NAV_TIMEOUT });
 
     try {
@@ -432,7 +432,7 @@ test('9 — clicking a synonym navigates to its detail view', async ({ browser }
   const page = await openAppAtListView(browser);
   await waitForCards(page);
 
-  await page.locator('#word-list .card a').first().click();
+  await page.locator('#word-list .card-item a').first().click();
   await expect(page.locator('#detail-view')).toBeVisible({ timeout: NAV_TIMEOUT });
 
   const synonymLink = page.locator('#detail-view .synonyms-list li a').first();
@@ -449,7 +449,7 @@ test('10 — back link returns to the word list', async ({ browser }) => {
   const page = await openAppAtListView(browser);
   await waitForCards(page);
 
-  await page.locator('#word-list .card a').first().click();
+  await page.locator('#word-list .card-item a').first().click();
   await expect(page.locator('#detail-view')).toBeVisible({ timeout: NAV_TIMEOUT });
 
   await page.locator('[data-suite-flow-block] .suite-chrome-menu').click();
@@ -957,10 +957,10 @@ test('24 — search: shows matching words for a real letter', async ({ browser }
 
   // Wait for cards to appear after the filter runs.
   await page.waitForFunction(() => {
-    return document.querySelectorAll('#word-list .card').length > 0;
+    return document.querySelectorAll('#word-list .card-item').length > 0;
   }, { timeout: 10000 });
 
-  const cards = page.locator('#word-list .card');
+  const cards = page.locator('#word-list .card-item');
   const count = await cards.count();
   expect(count).toBeGreaterThan(0);
   // The no-results message should be hidden when there are matches.
@@ -980,7 +980,7 @@ test('25 — search: shows no-results message for non-existent word', async ({ b
 
   // Wait for all cards to disappear and no-results to appear.
   await expect(page.locator('#no-results')).toBeVisible({ timeout: 30000 });
-  await expect(page.locator('#word-list .card')).toHaveCount(0);
+  await expect(page.locator('#word-list .card-item')).toHaveCount(0);
 });
 
 test('26 — play: game menu is reachable and shows game options', async ({ browser }) => {
@@ -1042,12 +1042,12 @@ test('29 — opening a word unlocks an achievement shown on "About the app"', as
   expect(footerLinks.indexOf('about/')).toBeGreaterThanOrEqual(0);
   expect(footerLinks.indexOf('legal/')).toBe(footerLinks.indexOf('about/') + 1);
 
-  await page.locator('#word-list .card a').first().click();
+  await page.locator('#word-list .card-item a').first().click();
   await expect(page.locator('#detail-view')).toBeVisible({ timeout: NAV_TIMEOUT });
   const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('sinonimia-logros') || '{}'));
   expect(stored.firstWord).toBeTruthy();
 
-  await page.goto(BASE + 'about-app/?lang=es');
+  await page.goto(BASE + 'about/?lang=es');
   await expect(page.locator('.achievement-badge')).toHaveCount(6);
   await expect(page.locator('.achievement-badge.unlocked')).toContainText('Primera palabra');
   await expect(page.locator('#achievements-count')).toContainText('de 6 logros');

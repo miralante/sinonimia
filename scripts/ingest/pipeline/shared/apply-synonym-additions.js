@@ -23,12 +23,23 @@ function rejectedHeadwordForEntryId(entryId, rejectedSet) {
 }
 
 /** Apply reviewed synonym additions after historical corrections and overlays. */
-function applySynonymAdditions(dictionaries) {
+function applySynonymAdditions(dictionaries, options = {}) {
   const added = {};
+  const processedEntries = {};
   for (const lang of Object.keys(dictionaries)) {
+    if (options.onlyLanguages && !options.onlyLanguages.includes(lang)) continue;
     const file = path.join(ROOT, 'scripts', 'ingest', 'pipeline', 'decisions', `synonym-additions-${lang}.json`);
     if (!fs.existsSync(file)) continue;
     const decisions = JSON.parse(fs.readFileSync(file, 'utf8'));
+    const synonymExclusionFile = path.join(ROOT, 'scripts', 'ingest', 'pipeline', 'decisions', `synonym-exclusions-${lang}.json`);
+    const excludedRoutes = new Map();
+    if (fs.existsSync(synonymExclusionFile)) {
+      for (const exclusion of JSON.parse(fs.readFileSync(synonymExclusionFile, 'utf8'))) {
+        if (!exclusion.entry || !exclusion.candidate) continue;
+        if (!excludedRoutes.has(exclusion.entry)) excludedRoutes.set(exclusion.entry, new Set());
+        excludedRoutes.get(exclusion.entry).add(normalize(exclusion.candidate));
+      }
+    }
     const byId = new Map((dictionaries[lang] || []).map(entry => [entry.id, entry]));
     const rejected = loadRejectedWords(lang);
     const exclusionsFile = path.join(ROOT, 'scripts', 'ingest', 'pipeline', 'decisions', `editorial-exclusions-${lang}.json`);
@@ -39,10 +50,13 @@ function applySynonymAdditions(dictionaries) {
     const pendingIds = fs.existsSync(reviewFile)
       ? new Set((JSON.parse(fs.readFileSync(reviewFile, 'utf8')).pending?.[lang] || []).map(entry => entry.id))
       : new Set();
+    processedEntries[lang] = new Set();
     added[lang] = 0;
     for (const decision of decisions) {
       const entry = byId.get(decision.entry);
       if (!entry) {
+        const alreadyApplied = options.skipMissingEntriesByLanguage?.[lang];
+        if (alreadyApplied && alreadyApplied.has(decision.entry)) continue;
         const rejectedHeadword = rejected.available
           ? rejectedHeadwordForEntryId(decision.entry, rejected.set)
           : null;
@@ -60,6 +74,7 @@ function applySynonymAdditions(dictionaries) {
         }
         throw new Error(`${lang}: synonym addition references missing entry ${decision.entry}`);
       }
+      processedEntries[lang].add(decision.entry);
       if (!Array.isArray(decision.add)) {
         throw new Error(`${lang}/${decision.entry}: synonym addition must be an array`);
       }
@@ -76,6 +91,7 @@ function applySynonymAdditions(dictionaries) {
           throw new Error(`${lang}/${decision.entry}: synonym additions must be non-empty strings`);
         }
         const key = normalize(word);
+        if (excludedRoutes.get(decision.entry)?.has(key)) continue;
         if (!existing.has(key)) {
           entry.synonyms.push(word);
           existing.add(key);
@@ -84,7 +100,7 @@ function applySynonymAdditions(dictionaries) {
       }
     }
   }
-  return { dictionaries, added };
+  return { dictionaries, added, processedEntries };
 }
 
 module.exports = { applySynonymAdditions, rejectedHeadwordForEntryId };

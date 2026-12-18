@@ -12,16 +12,37 @@ function normalize(value) {
     .toLowerCase().replace(/\s+/g, ' ').trim();
 }
 
-function applySynonymMerges(dictionaries) {
+function reapplyMergedHeadwords(dictionaries, mergedHeadwords) {
+  for (const [lang, canonicalMap] of Object.entries(mergedHeadwords || {})) {
+    const byId = new Map((dictionaries[lang] || []).map(entry => [entry.id, entry]));
+    for (const [canonicalId, words] of canonicalMap) {
+      const canonical = byId.get(canonicalId);
+      if (!canonical) continue;
+      canonical.synonyms = canonical.synonyms || [];
+      const existing = new Set(canonical.synonyms.map(normalize));
+      for (const word of words) {
+        const key = normalize(word);
+        if (key && key !== normalize(canonical.word) && !existing.has(key)) {
+          canonical.synonyms.push(word);
+          existing.add(key);
+        }
+      }
+    }
+  }
+}
+
+function applySynonymMerges(dictionaries, beforeLanguageMerge) {
   const redirects = {};
   const premergedCorrections = {};
   const mergedHeadwords = {};
   const searchAliasDecisions = {};
+  const editoriallyExcludedIds = {};
   for (const lang of Object.keys(dictionaries)) {
     const file = MERGE_FILE + lang + '.json';
     const decisions = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : [];
     const aliasFile = SEARCH_ALIAS_FILE + lang + '.json';
     searchAliasDecisions[lang] = fs.existsSync(aliasFile) ? JSON.parse(fs.readFileSync(aliasFile, 'utf8')) : [];
+    editoriallyExcludedIds[lang] = new Set(loadEditorialExclusions(lang).decisions.map(exclusion => exclusion.id));
     redirects[lang] = new Map();
     premergedCorrections[lang] = new Set();
     mergedHeadwords[lang] = new Map();
@@ -67,6 +88,8 @@ function applySynonymMerges(dictionaries) {
         if (correction.set) Object.assign(entry, correction.set);
       }
     }
+
+    if (typeof beforeLanguageMerge === 'function') beforeLanguageMerge(lang, dictionaries);
 
     for (const decision of decisions) {
       const canonical = byId.get(decision.canonical);
@@ -134,7 +157,7 @@ function applySynonymMerges(dictionaries) {
           const key = normalize(form);
           if (!key || key === normalize(canonical.word)) continue;
           const wordCollision = entries.find(entry => normalize(entry.word) === key &&
-            entry.id !== canonical.id && !aliasIds.has(entry.id));
+            entry.id !== canonical.id && !aliasIds.has(entry.id) && !editoriallyExcludedIds[lang].has(entry.id));
           if (wordCollision) {
             throw new Error(`${lang}/${canonical.id}: search alias "${form}" is also a headword (${wordCollision.id})`);
           }
@@ -177,17 +200,21 @@ function applySynonymMerges(dictionaries) {
     // A canonical correction may replace its synonym list after merges. Keep
     // every merged headword searchable even when that correction rewrites the
     // canonical's other synonyms.
-    for (const [canonicalId, words] of mergedHeadwords[lang]) {
-      const canonical = survivingById.get(canonicalId);
-      if (!canonical) continue;
-      canonical.synonyms = canonical.synonyms || [];
-      const existing = new Set(canonical.synonyms.map(normalize));
-      for (const word of words) {
-        const key = normalize(word);
-        if (key && key !== normalize(canonical.word) && !existing.has(key)) {
-          canonical.synonyms.push(word);
-          existing.add(key);
-        }
+    reapplyMergedHeadwords(dictionaries, mergedHeadwords);
+
+    // Apply specific route exclusions after corrections and merged-headword
+    // restoration so no earlier layer can reintroduce a removed synonym.
+    const synonymExclusionFile = path.join(ROOT, 'scripts', 'ingest', 'pipeline', 'decisions', `synonym-exclusions-${lang}.json`);
+    if (fs.existsSync(synonymExclusionFile)) {
+      const exclusionsByEntry = new Map();
+      for (const exclusion of JSON.parse(fs.readFileSync(synonymExclusionFile, 'utf8'))) {
+        if (!exclusion.entry || !exclusion.candidate) continue;
+        if (!exclusionsByEntry.has(exclusion.entry)) exclusionsByEntry.set(exclusion.entry, new Set());
+        exclusionsByEntry.get(exclusion.entry).add(normalize(exclusion.candidate));
+      }
+      for (const entry of dictionaries[lang]) {
+        const excluded = exclusionsByEntry.get(entry.id);
+        if (excluded && entry.synonyms) entry.synonyms = entry.synonyms.filter(word => !excluded.has(normalize(word)));
       }
     }
 
@@ -238,8 +265,8 @@ function applySynonymMerges(dictionaries) {
       }
     }
   }
-  return dictionaries;
+  return { dictionaries, redirects, mergedHeadwords };
 }
 
-module.exports = { applySynonymMerges, normalize };
+module.exports = { applySynonymMerges, normalize, reapplyMergedHeadwords };
 

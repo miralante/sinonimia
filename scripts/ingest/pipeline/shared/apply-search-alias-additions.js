@@ -9,7 +9,7 @@ function normalize(value) {
     .toLowerCase().replace(/\s+/g, ' ').trim();
 }
 
-function applySearchAliasAdditions(dictionaries) {
+function applySearchAliasAdditions(dictionaries, options = {}) {
   const added = {};
   for (const lang of Object.keys(dictionaries)) {
     const decisionsPath = path.join(ROOT, 'scripts', 'ingest', 'pipeline', 'decisions', `search-alias-additions-${lang}.json`);
@@ -40,7 +40,11 @@ function applySearchAliasAdditions(dictionaries) {
     const decisions = JSON.parse(fs.readFileSync(decisionsPath, 'utf8'));
     for (const decision of decisions) {
       const entry = byId.get(decision.entry);
-      if (!entry) throw new Error(`${lang}: search-alias addition references missing entry ${decision.entry}`);
+      if (!entry) {
+        const mergedEntries = options.skipMissingEntriesByLanguage?.[lang];
+        if (mergedEntries?.has(decision.entry)) continue;
+        throw new Error(`${lang}: search-alias addition references missing entry ${decision.entry}`);
+      }
       if (typeof decision.reason !== 'string' || !decision.reason.trim() ||
           !decision.evidence || typeof decision.evidence !== 'object') {
         throw new Error(`${lang}/${decision.entry}: search-alias addition requires a reason and evidence`);
