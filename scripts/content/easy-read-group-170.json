@@ -1,0 +1,1402 @@
+{
+  "noria": {
+    "definition": "Máquina con recipientes que suben agua desde un pozo o río.",
+    "synonyms": [
+      "máquina elevadora de agua"
+    ],
+    "example": {
+      "word": "noria",
+      "text": "La noria sacaba agua del pozo."
+    },
+    "exampleSynonym": {
+      "word": "máquina elevadora de agua",
+      "text": "La máquina elevadora de agua sacaba agua del pozo."
+    }
+  },
+  "noticiero": {
+    "definition": "Programa de radio o televisión que da noticias.",
+    "synonyms": [
+      "informativo"
+    ],
+    "example": {
+      "word": "noticiero",
+      "text": "Vimos el noticiero local."
+    },
+    "exampleSynonym": {
+      "word": "informativo",
+      "text": "Vimos el informativo local."
+    }
+  },
+  "nutria": {
+    "definition": "Mamífero que vive cerca del agua y nada con facilidad.",
+    "synonyms": [
+      "mamífero acuático"
+    ],
+    "example": {
+      "word": "nutria",
+      "text": "La nutria nadó hasta la orilla."
+    },
+    "exampleSynonym": {
+      "word": "mamífero acuático",
+      "text": "El mamífero acuático nadó hasta la orilla."
+    }
+  },
+  "oasis": {
+    "definition": "Lugar del desierto donde hay agua y crecen plantas.",
+    "synonyms": [
+      "zona fértil"
+    ],
+    "example": {
+      "word": "oasis",
+      "text": "Descansaron en un oasis."
+    },
+    "exampleSynonym": {
+      "word": "zona fértil",
+      "text": "Descansaron en una zona fértil."
+    }
+  },
+  "obstaculizar": {
+    "definition": "Hacer difícil que algo avance o se consiga.",
+    "synonyms": [
+      "dificultar"
+    ],
+    "example": {
+      "word": "obstaculizar",
+      "text": "La lluvia puede obstaculizar el viaje."
+    },
+    "exampleSynonym": {
+      "word": "dificultar",
+      "text": "La lluvia puede dificultar el viaje."
+    }
+  },
+  "oficio": {
+    "definition": "Trabajo habitual que se aprende con la práctica.",
+    "synonyms": [
+      "ocupación"
+    ],
+    "example": {
+      "word": "oficio",
+      "text": "Aprendió el oficio de carpintero."
+    },
+    "exampleSynonym": {
+      "word": "ocupación",
+      "text": "Su ocupación era la carpintería."
+    }
+  },
+  "ofrenda": {
+    "definition": "Regalo que se entrega a un dios o santo.",
+    "synonyms": [
+      "don"
+    ],
+    "example": {
+      "word": "ofrenda",
+      "text": "Dejó una ofrenda en el templo."
+    },
+    "exampleSynonym": {
+      "word": "don",
+      "text": "Dejó un don en el templo."
+    }
+  },
+  "oleoducto": {
+    "definition": "Conjunto de tuberías que transportan petróleo a grandes distancias.",
+    "synonyms": [
+      "tubería de petróleo"
+    ],
+    "example": {
+      "word": "oleoducto",
+      "text": "El mapa muestra el oleoducto."
+    },
+    "exampleSynonym": {
+      "word": "tubería de petróleo",
+      "text": "El mapa muestra la tubería de petróleo."
+    }
+  },
+  "omnipresente": {
+    "definition": "Que parece estar en todas partes a la vez.",
+    "synonyms": [
+      "presente en todo lugar"
+    ],
+    "example": {
+      "word": "omnipresente",
+      "text": "Su imagen era omnipresente en la ciudad."
+    },
+    "exampleSynonym": {
+      "word": "presente en todo lugar",
+      "text": "Su imagen estaba presente en todo lugar de la ciudad."
+    }
+  },
+  "onza": {
+    "definition": "Unidad de peso cuyo valor depende del lugar y del sistema usado.",
+    "synonyms": [
+      "unidad de peso"
+    ],
+    "example": {
+      "word": "onza",
+      "text": "El paquete pesa una onza."
+    },
+    "exampleSynonym": {
+      "word": "unidad de peso",
+      "text": "La onza es una unidad de peso."
+    }
+  },
+  "opinion": {
+    "definition": "Lo que una persona piensa sobre algo.",
+    "synonyms": [
+      "parecer"
+    ],
+    "example": {
+      "word": "opinión",
+      "text": "Pidió mi opinión sobre el plan."
+    },
+    "exampleSynonym": {
+      "word": "parecer",
+      "text": "Pidió mi parecer sobre el plan."
+    }
+  },
+  "oprimir": {
+    "definition": "Hacer presión sobre algo.",
+    "synonyms": [
+      "apretar"
+    ],
+    "example": {
+      "word": "oprimir",
+      "text": "No debes oprimir el botón con fuerza."
+    },
+    "exampleSynonym": {
+      "word": "apretar",
+      "text": "No debes apretar el botón con fuerza."
+    }
+  },
+  "optimismo": {
+    "definition": "Actitud de esperar que las cosas salgan bien.",
+    "synonyms": [
+      "esperanza"
+    ],
+    "example": {
+      "word": "optimismo",
+      "text": "Miró el futuro con optimismo."
+    },
+    "exampleSynonym": {
+      "word": "esperanza",
+      "text": "Miró el futuro con esperanza."
+    }
+  },
+  "opus": {
+    "definition": "Número que identifica una obra musical en la lista de un compositor.",
+    "synonyms": [
+      "número de obra"
+    ],
+    "example": {
+      "word": "opus",
+      "text": "La partitura indica el opus de la pieza."
+    },
+    "exampleSynonym": {
+      "word": "número de obra",
+      "text": "La partitura indica el número de obra de la pieza."
+    }
+  },
+  "ora": {
+    "definition": "Se usa para alternar dos posibilidades. Equivale a «unas veces».",
+    "synonyms": [
+      "Unas veces"
+    ],
+    "example": {
+      "word": "Ora",
+      "text": "Ora ríe, ora llora."
+    },
+    "exampleSynonym": {
+      "word": "Unas veces",
+      "text": "Unas veces ríe, otras llora."
+    }
+  },
+  "orangutan": {
+    "definition": "Simio grande de pelo rojizo que vive en Borneo y Sumatra.",
+    "synonyms": [
+      "simio"
+    ],
+    "example": {
+      "word": "orangután",
+      "text": "Vieron un orangután en el documental."
+    },
+    "exampleSynonym": {
+      "word": "simio",
+      "text": "Vieron un simio en el documental."
+    }
+  },
+  "orar": {
+    "definition": "Hablar con un dios para pedir, agradecer o alabar.",
+    "synonyms": [
+      "rezar"
+    ],
+    "example": {
+      "word": "orar",
+      "text": "Fue al templo a orar."
+    },
+    "exampleSynonym": {
+      "word": "rezar",
+      "text": "Fue al templo a rezar."
+    }
+  },
+  "orca": {
+    "definition": "Mamífero marino grande de color blanco y negro.",
+    "synonyms": [
+      "cetáceo"
+    ],
+    "example": {
+      "word": "orca",
+      "text": "Vieron una orca desde el barco."
+    },
+    "exampleSynonym": {
+      "word": "cetáceo",
+      "text": "Vieron un cetáceo desde el barco."
+    }
+  },
+  "orden": {
+    "definition": "Forma de colocar cosas siguiendo una secuencia.",
+    "synonyms": [
+      "organización"
+    ],
+    "example": {
+      "word": "orden",
+      "text": "Cambió el orden de las fotos."
+    },
+    "exampleSynonym": {
+      "word": "organización",
+      "text": "Cambió la organización de las fotos."
+    }
+  },
+  "orgia": {
+    "definition": "Fiesta en la que hay excesos de comida, bebida u otros placeres.",
+    "synonyms": [
+      "festín"
+    ],
+    "example": {
+      "word": "orgía",
+      "text": "La novela describe una orgía."
+    },
+    "exampleSynonym": {
+      "word": "festín",
+      "text": "La novela describe un festín."
+    }
+  },
+  "oriente": {
+    "definition": "Este, dirección por donde sale el Sol.",
+    "synonyms": [
+      "este"
+    ],
+    "example": {
+      "word": "oriente",
+      "text": "El pueblo queda al oriente."
+    },
+    "exampleSynonym": {
+      "word": "este",
+      "text": "El pueblo queda al este."
+    }
+  },
+  "oscurecer": {
+    "definition": "Hacer que un lugar tenga menos luz.",
+    "synonyms": [
+      "ensombrecer"
+    ],
+    "example": {
+      "word": "oscurecer",
+      "text": "Las nubes empezaron a oscurecer el cielo."
+    },
+    "exampleSynonym": {
+      "word": "ensombrecer",
+      "text": "Las nubes empezaron a ensombrecer el cielo."
+    }
+  },
+  "ovni": {
+    "definition": "Objeto visto en el cielo que no se ha podido identificar.",
+    "synonyms": [
+      "objeto volador no identificado"
+    ],
+    "example": {
+      "word": "ovni",
+      "text": "La noticia hablaba de un ovni."
+    },
+    "exampleSynonym": {
+      "word": "objeto volador no identificado",
+      "text": "La noticia hablaba de un objeto volador no identificado."
+    }
+  },
+  "oxigeno": {
+    "definition": "Gas del aire que necesitamos para respirar.",
+    "synonyms": [
+      "gas para respirar"
+    ],
+    "example": {
+      "word": "oxígeno",
+      "text": "El aire contiene oxígeno."
+    },
+    "exampleSynonym": {
+      "word": "gas para respirar",
+      "text": "El aire contiene un gas para respirar."
+    }
+  },
+  "padrastro": {
+    "definition": "Marido de la madre de una persona, si no es su padre.",
+    "synonyms": [
+      "esposo de su madre"
+    ],
+    "example": {
+      "word": "padrastro",
+      "text": "Visitó a su padrastro."
+    },
+    "exampleSynonym": {
+      "word": "esposo de su madre",
+      "text": "Visitó al esposo de su madre."
+    }
+  },
+  "pagado": {
+    "definition": "Satisfecho y orgulloso de algo conseguido.",
+    "synonyms": [
+      "satisfecho"
+    ],
+    "example": {
+      "word": "pagado",
+      "text": "Se mostró pagado de su éxito."
+    },
+    "exampleSynonym": {
+      "word": "satisfecho",
+      "text": "Se mostró satisfecho de su éxito."
+    }
+  },
+  "pagano": {
+    "definition": "Que sigue una religión distinta de las principales religiones monoteístas. El sentido depende de la tradición.",
+    "synonyms": [
+      "fiel de otra religión"
+    ],
+    "example": {
+      "word": "pagano",
+      "text": "El relato habla de un pagano."
+    },
+    "exampleSynonym": {
+      "word": "fiel de otra religión",
+      "text": "El relato habla de un fiel de otra religión."
+    }
+  },
+  "palco": {
+    "definition": "Espacio con varios asientos reservado para ver un espectáculo.",
+    "synonyms": [
+      "balcón del teatro"
+    ],
+    "example": {
+      "word": "palco",
+      "text": "Se sentaron en el palco."
+    },
+    "exampleSynonym": {
+      "word": "balcón del teatro",
+      "text": "Se sentaron en el balcón del teatro."
+    }
+  },
+  "palido": {
+    "definition": "Que tiene menos color en la piel de lo habitual.",
+    "synonyms": [
+      "descolorido"
+    ],
+    "example": {
+      "word": "pálido",
+      "text": "Se quedó pálido al verlo."
+    },
+    "exampleSynonym": {
+      "word": "descolorido",
+      "text": "Se quedó descolorido al verlo."
+    }
+  },
+  "palillo": {
+    "definition": "Varilla fina que sirve para limpiar entre los dientes.",
+    "synonyms": [
+      "mondadientes"
+    ],
+    "example": {
+      "word": "palillo",
+      "text": "Usó un palillo."
+    },
+    "exampleSynonym": {
+      "word": "mondadientes",
+      "text": "Usó un mondadientes."
+    }
+  },
+  "palmo": {
+    "definition": "Distancia entre el pulgar y el meñique con la mano abierta.",
+    "synonyms": [
+      "distancia de una mano abierta"
+    ],
+    "example": {
+      "word": "palmo",
+      "text": "La caja mide un palmo."
+    },
+    "exampleSynonym": {
+      "word": "distancia de una mano abierta",
+      "text": "La caja mide un palmo, la distancia de una mano abierta."
+    }
+  },
+  "palomar": {
+    "definition": "Lugar donde se crían o viven palomas.",
+    "synonyms": [
+      "casa de palomas"
+    ],
+    "example": {
+      "word": "palomar",
+      "text": "Las aves volvieron al palomar."
+    },
+    "exampleSynonym": {
+      "word": "casa de palomas",
+      "text": "Las aves volvieron a la casa de palomas."
+    }
+  },
+  "palpitante": {
+    "definition": "Que despierta mucho interés en ese momento.",
+    "synonyms": [
+      "de actualidad"
+    ],
+    "example": {
+      "word": "palpitante",
+      "text": "Debatieron un tema palpitante."
+    },
+    "exampleSynonym": {
+      "word": "de actualidad",
+      "text": "Debatieron un tema de actualidad."
+    }
+  },
+  "palurdo": {
+    "definition": "Persona de modales poco refinados. Se usa como insulto.",
+    "synonyms": [
+      "persona rústica"
+    ],
+    "example": {
+      "word": "palurdo",
+      "text": "El personaje era un palurdo."
+    },
+    "exampleSynonym": {
+      "word": "persona rústica",
+      "text": "El personaje era una persona rústica."
+    }
+  },
+  "panteon": {
+    "definition": "Monumento donde se entierra a varias personas.",
+    "synonyms": [
+      "sepulcro"
+    ],
+    "example": {
+      "word": "panteón",
+      "text": "Visitaron el panteón familiar."
+    },
+    "exampleSynonym": {
+      "word": "sepulcro",
+      "text": "Visitaron el sepulcro familiar."
+    }
+  },
+  "papeleta": {
+    "definition": "Papel pequeño donde se escribe un dato o se deja constancia.",
+    "synonyms": [
+      "ficha"
+    ],
+    "example": {
+      "word": "papeleta",
+      "text": "Rellenó la papeleta."
+    },
+    "exampleSynonym": {
+      "word": "ficha",
+      "text": "Rellenó la ficha."
+    }
+  },
+  "paraiso": {
+    "definition": "Lugar donde Dios puso a Adán y Eva, según la Biblia. También indica un lugar hermoso.",
+    "synonyms": [
+      "Edén"
+    ],
+    "example": {
+      "word": "paraíso",
+      "text": "El relato describe el paraíso."
+    },
+    "exampleSynonym": {
+      "word": "Edén",
+      "text": "El relato describe el Edén."
+    }
+  },
+  "paralizar": {
+    "definition": "Hacer que algo o alguien deje de moverse o funcionar.",
+    "synonyms": [
+      "inmovilizar"
+    ],
+    "example": {
+      "word": "paralizar",
+      "text": "El frío puede paralizar el cuerpo."
+    },
+    "exampleSynonym": {
+      "word": "inmovilizar",
+      "text": "El frío puede inmovilizar el cuerpo."
+    }
+  },
+  "paramo": {
+    "definition": "Terreno alto y abierto, con poca vegetación y mucho viento.",
+    "synonyms": [
+      "terreno desolado"
+    ],
+    "example": {
+      "word": "páramo",
+      "text": "Cruzaron el páramo."
+    },
+    "exampleSynonym": {
+      "word": "terreno desolado",
+      "text": "Cruzaron aquel terreno desolado."
+    }
+  },
+  "pardillo": {
+    "definition": "Persona ingenua a quien es fácil engañar. Se usa informalmente.",
+    "synonyms": [
+      "ingenuo"
+    ],
+    "example": {
+      "word": "pardillo",
+      "text": "Lo tomó por un pardillo."
+    },
+    "exampleSynonym": {
+      "word": "ingenuo",
+      "text": "Lo tomó por un ingenuo."
+    }
+  },
+  "parejo": {
+    "definition": "Que es igual o semejante a otra cosa.",
+    "synonyms": [
+      "similar"
+    ],
+    "example": {
+      "word": "parejo",
+      "text": "Los resultados fueron parejos."
+    },
+    "exampleSynonym": {
+      "word": "similar",
+      "text": "Los resultados fueron similares."
+    }
+  },
+  "parental": {
+    "definition": "Relacionado con los padres o su relación con los hijos.",
+    "synonyms": [
+      "de los padres"
+    ],
+    "example": {
+      "word": "parental",
+      "text": "Hablaron del apoyo parental."
+    },
+    "exampleSynonym": {
+      "word": "de los padres",
+      "text": "Hablaron del apoyo de los padres."
+    }
+  },
+  "parentesco": {
+    "definition": "Relación entre familiares por nacimiento, matrimonio o adopción.",
+    "synonyms": [
+      "vínculo familiar"
+    ],
+    "example": {
+      "word": "parentesco",
+      "text": "Explicó su parentesco con Ana."
+    },
+    "exampleSynonym": {
+      "word": "vínculo familiar",
+      "text": "Explicó su vínculo familiar con Ana."
+    }
+  },
+  "paria": {
+    "definition": "Persona a la que los demás excluyen de la sociedad.",
+    "synonyms": [
+      "marginado"
+    ],
+    "example": {
+      "word": "paria",
+      "text": "Se sentía un paria."
+    },
+    "exampleSynonym": {
+      "word": "marginado",
+      "text": "Se sentía un marginado."
+    }
+  },
+  "parlanchin": {
+    "definition": "Que habla mucho, a veces más de lo necesario.",
+    "synonyms": [
+      "hablador"
+    ],
+    "example": {
+      "word": "parlanchín",
+      "text": "Es un niño parlanchín."
+    },
+    "exampleSynonym": {
+      "word": "hablador",
+      "text": "Es un niño hablador."
+    }
+  },
+  "parlante": {
+    "definition": "Que habla o puede emitir palabras.",
+    "synonyms": [
+      "hablador"
+    ],
+    "example": {
+      "word": "parlante",
+      "text": "El cuento presenta un loro parlante."
+    },
+    "exampleSynonym": {
+      "word": "hablador",
+      "text": "El cuento presenta un loro hablador."
+    }
+  },
+  "parpadear": {
+    "definition": "Abrir y cerrar los ojos rápidamente.",
+    "synonyms": [
+      "pestañear"
+    ],
+    "example": {
+      "word": "parpadear",
+      "text": "Empezó a parpadear."
+    },
+    "exampleSynonym": {
+      "word": "pestañear",
+      "text": "Empezó a pestañear."
+    }
+  },
+  "parpadeo": {
+    "definition": "Movimiento de cerrar y abrir los ojos.",
+    "synonyms": [
+      "pestañeo"
+    ],
+    "example": {
+      "word": "parpadeo",
+      "text": "Notó un parpadeo rápido."
+    },
+    "exampleSynonym": {
+      "word": "pestañeo",
+      "text": "Notó un pestañeo rápido."
+    }
+  },
+  "parrafo": {
+    "definition": "Parte de un texto que desarrolla una idea.",
+    "synonyms": [
+      "fragmento"
+    ],
+    "example": {
+      "word": "párrafo",
+      "text": "Leyó el primer párrafo."
+    },
+    "exampleSynonym": {
+      "word": "fragmento",
+      "text": "Leyó el primer fragmento."
+    }
+  },
+  "parroco": {
+    "definition": "Sacerdote que dirige una parroquia.",
+    "synonyms": [
+      "cura"
+    ],
+    "example": {
+      "word": "párroco",
+      "text": "Habló con el párroco."
+    },
+    "exampleSynonym": {
+      "word": "cura",
+      "text": "Habló con el cura."
+    }
+  },
+  "parroquia": {
+    "definition": "Comunidad de fieles atendida por un sacerdote.",
+    "synonyms": [
+      "comunidad parroquial"
+    ],
+    "example": {
+      "word": "parroquia",
+      "text": "Ayudó a la parroquia."
+    },
+    "exampleSynonym": {
+      "word": "comunidad parroquial",
+      "text": "Ayudó a la comunidad parroquial."
+    }
+  },
+  "parroquial": {
+    "definition": "Relacionado con una parroquia.",
+    "synonyms": [
+      "de la parroquia"
+    ],
+    "example": {
+      "word": "parroquial",
+      "text": "Visitó el salón parroquial."
+    },
+    "exampleSynonym": {
+      "word": "de la parroquia",
+      "text": "Visitó el salón de la parroquia."
+    }
+  },
+  "participar": {
+    "definition": "Tomar parte en una actividad.",
+    "synonyms": [
+      "intervenir"
+    ],
+    "example": {
+      "word": "participar",
+      "text": "Quiso participar en el debate."
+    },
+    "exampleSynonym": {
+      "word": "intervenir",
+      "text": "Quiso intervenir en el debate."
+    }
+  },
+  "pasamanos": {
+    "definition": "Barra donde una persona puede apoyarse al subir o bajar.",
+    "synonyms": [
+      "barandilla"
+    ],
+    "example": {
+      "word": "pasamanos",
+      "text": "Se agarró al pasamanos."
+    },
+    "exampleSynonym": {
+      "word": "barandilla",
+      "text": "Se agarró a la barandilla."
+    }
+  },
+  "pasma": {
+    "definition": "Policía o conjunto de sus agentes. Se usa al hablar informalmente.",
+    "synonyms": [
+      "policía"
+    ],
+    "example": {
+      "word": "pasma",
+      "text": "El personaje temía a la pasma."
+    },
+    "exampleSynonym": {
+      "word": "policía",
+      "text": "El personaje temía a la policía."
+    }
+  },
+  "pasteleria": {
+    "definition": "Tienda donde se preparan o venden pasteles y dulces.",
+    "synonyms": [
+      "confitería"
+    ],
+    "example": {
+      "word": "pastelería",
+      "text": "Compró pan en la pastelería."
+    },
+    "exampleSynonym": {
+      "word": "confitería",
+      "text": "Compró dulces en la confitería."
+    }
+  },
+  "pastelero": {
+    "definition": "Relacionado con la preparación o venta de pasteles.",
+    "synonyms": [
+      "de repostería"
+    ],
+    "example": {
+      "word": "pastelero",
+      "text": "Visitó el taller pastelero."
+    },
+    "exampleSynonym": {
+      "word": "de repostería",
+      "text": "Visitó el taller de repostería."
+    }
+  },
+  "patan": {
+    "definition": "Persona de modales groseros. Se usa como insulto.",
+    "synonyms": [
+      "bruto"
+    ],
+    "example": {
+      "word": "patán",
+      "text": "Lo llamó patán."
+    },
+    "exampleSynonym": {
+      "word": "bruto",
+      "text": "Lo llamó bruto."
+    }
+  },
+  "paterno": {
+    "definition": "Relacionado con el padre.",
+    "synonyms": [
+      "paternal"
+    ],
+    "example": {
+      "word": "paterno",
+      "text": "Recibió apoyo paterno."
+    },
+    "exampleSynonym": {
+      "word": "paternal",
+      "text": "Recibió apoyo paternal."
+    }
+  },
+  "patetico": {
+    "definition": "Que causa tristeza o conmueve mucho.",
+    "synonyms": [
+      "conmovedor"
+    ],
+    "example": {
+      "word": "patética",
+      "text": "La escena resultó patética."
+    },
+    "exampleSynonym": {
+      "word": "conmovedor",
+      "text": "La escena resultó conmovedora."
+    }
+  },
+  "patina": {
+    "definition": "Capa que se forma sobre una superficie con el tiempo.",
+    "synonyms": [
+      "capa verdosa"
+    ],
+    "example": {
+      "word": "pátina",
+      "text": "El bronce tenía una pátina verde."
+    },
+    "exampleSynonym": {
+      "word": "capa verdosa",
+      "text": "El bronce tenía una capa verdosa."
+    }
+  },
+  "patinar": {
+    "definition": "Deslizarse sobre hielo o suelo usando patines.",
+    "synonyms": [
+      "andar en patines"
+    ],
+    "example": {
+      "word": "patinar",
+      "text": "Le gusta patinar en la pista."
+    },
+    "exampleSynonym": {
+      "word": "andar en patines",
+      "text": "Le gusta andar en patines en la pista."
+    }
+  },
+  "patria": {
+    "definition": "País con el que alguien siente un vínculo especial.",
+    "synonyms": [
+      "nación"
+    ],
+    "example": {
+      "word": "patria",
+      "text": "Habló de su patria."
+    },
+    "exampleSynonym": {
+      "word": "nación",
+      "text": "Habló de su nación."
+    }
+  },
+  "pauta": {
+    "definition": "Regla o modelo que sirve de guía.",
+    "synonyms": [
+      "norma"
+    ],
+    "example": {
+      "word": "pauta",
+      "text": "Siguió la pauta indicada."
+    },
+    "exampleSynonym": {
+      "word": "norma",
+      "text": "Siguió la norma indicada."
+    }
+  },
+  "pedestal": {
+    "definition": "Base sobre la que se coloca una estatua o columna.",
+    "synonyms": [
+      "soporte"
+    ],
+    "example": {
+      "word": "pedestal",
+      "text": "La estatua está en un pedestal."
+    },
+    "exampleSynonym": {
+      "word": "soporte",
+      "text": "La estatua está en un soporte."
+    }
+  },
+  "pedida": {
+    "definition": "Petición formal de matrimonio.",
+    "synonyms": [
+      "petición de mano"
+    ],
+    "example": {
+      "word": "pedida",
+      "text": "Celebraron la pedida."
+    },
+    "exampleSynonym": {
+      "word": "petición de mano",
+      "text": "Celebraron la petición de mano."
+    }
+  },
+  "pelele": {
+    "definition": "Muñeco con forma humana hecho de trapos o paja.",
+    "synonyms": [
+      "monigote"
+    ],
+    "example": {
+      "word": "pelele",
+      "text": "Colgaron un pelele de tela."
+    },
+    "exampleSynonym": {
+      "word": "monigote",
+      "text": "Colgaron un monigote de tela."
+    }
+  },
+  "pellejo": {
+    "definition": "Piel de un animal, sobre todo cuando se separa del cuerpo.",
+    "synonyms": [
+      "cuero"
+    ],
+    "example": {
+      "word": "pellejo",
+      "text": "El recipiente era de pellejo."
+    },
+    "exampleSynonym": {
+      "word": "cuero",
+      "text": "El recipiente era de cuero."
+    }
+  },
+  "peluca": {
+    "definition": "Cabello postizo que cubre la cabeza.",
+    "synonyms": [
+      "cabellera postiza"
+    ],
+    "example": {
+      "word": "peluca",
+      "text": "Llevaba una peluca rubia."
+    },
+    "exampleSynonym": {
+      "word": "cabellera postiza",
+      "text": "Llevaba una cabellera postiza rubia."
+    }
+  },
+  "peluquin": {
+    "definition": "Peluca pequeña que cubre parte de la cabeza.",
+    "synonyms": [
+      "peluca parcial"
+    ],
+    "example": {
+      "word": "peluquín",
+      "text": "Llevaba un peluquín rubio."
+    },
+    "exampleSynonym": {
+      "word": "peluca parcial",
+      "text": "Llevaba una peluca parcial rubia."
+    }
+  },
+  "pelusa": {
+    "definition": "Pequeño conjunto de fibras o polvo acumulado.",
+    "synonyms": [
+      "borra"
+    ],
+    "example": {
+      "word": "pelusa",
+      "text": "Quitó la pelusa de la mesa."
+    },
+    "exampleSynonym": {
+      "word": "borra",
+      "text": "Quitó la borra de la mesa."
+    }
+  },
+  "pendiente": {
+    "definition": "Que cuelga de un soporte.",
+    "synonyms": [
+      "colgante"
+    ],
+    "example": {
+      "word": "pendiente",
+      "text": "Había una lámpara pendiente del techo."
+    },
+    "exampleSynonym": {
+      "word": "colgante",
+      "text": "Había una lámpara colgante del techo."
+    }
+  },
+  "penetrante": {
+    "definition": "Que entra muy adentro o se nota con fuerza.",
+    "synonyms": [
+      "intenso"
+    ],
+    "example": {
+      "word": "penetrante",
+      "text": "Había un olor penetrante."
+    },
+    "exampleSynonym": {
+      "word": "intenso",
+      "text": "Había un olor intenso."
+    }
+  },
+  "penique": {
+    "definition": "Moneda británica que vale una centésima de libra.",
+    "synonyms": [
+      "moneda británica"
+    ],
+    "example": {
+      "word": "penique",
+      "text": "Encontró un penique."
+    },
+    "exampleSynonym": {
+      "word": "moneda británica",
+      "text": "Encontró una moneda británica."
+    }
+  },
+  "pentagono": {
+    "definition": "Figura plana de cinco lados.",
+    "synonyms": [
+      "polígono de cinco lados"
+    ],
+    "example": {
+      "word": "pentágono",
+      "text": "Dibujó un pentágono."
+    },
+    "exampleSynonym": {
+      "word": "polígono de cinco lados",
+      "text": "Dibujó un polígono de cinco lados."
+    }
+  },
+  "perezoso": {
+    "definition": "Que evita hacer tareas por falta de ganas.",
+    "synonyms": [
+      "vago"
+    ],
+    "example": {
+      "word": "perezoso",
+      "text": "Se mostró perezoso esa mañana."
+    },
+    "exampleSynonym": {
+      "word": "vago",
+      "text": "Se mostró vago esa mañana."
+    }
+  },
+  "pergamino": {
+    "definition": "Piel preparada para escribir o cubrir libros.",
+    "synonyms": [
+      "piel para escribir"
+    ],
+    "example": {
+      "word": "pergamino",
+      "text": "El texto estaba en pergamino."
+    },
+    "exampleSynonym": {
+      "word": "piel para escribir",
+      "text": "El texto estaba en piel para escribir."
+    }
+  },
+  "pericia": {
+    "definition": "Habilidad y experiencia para hacer algo bien.",
+    "synonyms": [
+      "habilidad"
+    ],
+    "example": {
+      "word": "pericia",
+      "text": "Trabajó con pericia."
+    },
+    "exampleSynonym": {
+      "word": "habilidad",
+      "text": "Trabajó con habilidad."
+    }
+  },
+  "periferia": {
+    "definition": "Zona que queda lejos del centro de una ciudad.",
+    "synonyms": [
+      "afueras"
+    ],
+    "example": {
+      "word": "periferia",
+      "text": "Vive en la periferia."
+    },
+    "exampleSynonym": {
+      "word": "afueras",
+      "text": "Vive en las afueras."
+    }
+  },
+  "periodismo": {
+    "definition": "Actividad de buscar y difundir noticias e información.",
+    "synonyms": [
+      "actividad periodística"
+    ],
+    "example": {
+      "word": "periodismo",
+      "text": "Estudia periodismo."
+    },
+    "exampleSynonym": {
+      "word": "actividad periodística",
+      "text": "Estudia la actividad periodística."
+    }
+  },
+  "periodistico": {
+    "definition": "Relacionado con las noticias o la prensa.",
+    "synonyms": [
+      "de prensa"
+    ],
+    "example": {
+      "word": "periodístico",
+      "text": "Leyó un artículo periodístico."
+    },
+    "exampleSynonym": {
+      "word": "de prensa",
+      "text": "Leyó un artículo de prensa."
+    }
+  },
+  "perjurio": {
+    "definition": "Mentira dicha después de jurar que se diría la verdad.",
+    "synonyms": [
+      "juramento falso"
+    ],
+    "example": {
+      "word": "perjurio",
+      "text": "El juez examinó el perjurio."
+    },
+    "exampleSynonym": {
+      "word": "juramento falso",
+      "text": "El juez examinó el juramento falso."
+    }
+  },
+  "perno": {
+    "definition": "Pieza cilíndrica de metal que une otras piezas.",
+    "synonyms": [
+      "pasador"
+    ],
+    "example": {
+      "word": "perno",
+      "text": "Cambió el perno de la mesa."
+    },
+    "exampleSynonym": {
+      "word": "pasador",
+      "text": "Cambió el pasador de la mesa."
+    }
+  },
+  "perpetuo": {
+    "definition": "Que dura para siempre.",
+    "synonyms": [
+      "eterno"
+    ],
+    "example": {
+      "word": "perpetuo",
+      "text": "Habló del silencio perpetuo."
+    },
+    "exampleSynonym": {
+      "word": "eterno",
+      "text": "Habló del silencio eterno."
+    }
+  },
+  "perseguir": {
+    "definition": "Seguir a alguien que huye para alcanzarlo.",
+    "synonyms": [
+      "seguir"
+    ],
+    "example": {
+      "word": "perseguir",
+      "text": "El personaje empezó a perseguirlo."
+    },
+    "exampleSynonym": {
+      "word": "seguir",
+      "text": "El personaje empezó a seguirlo."
+    }
+  },
+  "personalidad": {
+    "definition": "Conjunto de rasgos que distinguen a una persona.",
+    "synonyms": [
+      "carácter"
+    ],
+    "example": {
+      "word": "personalidad",
+      "text": "Le gustó su personalidad."
+    },
+    "exampleSynonym": {
+      "word": "carácter",
+      "text": "Le gustó su carácter."
+    }
+  },
+  "perspectiva": {
+    "definition": "Punto de vista desde el que se analiza algo.",
+    "synonyms": [
+      "punto de vista"
+    ],
+    "example": {
+      "word": "perspectiva",
+      "text": "Cambió su perspectiva del problema."
+    },
+    "exampleSynonym": {
+      "word": "punto de vista",
+      "text": "Cambió su punto de vista sobre el problema."
+    }
+  },
+  "persuasiva": {
+    "definition": "Capacidad para convencer a alguien.",
+    "synonyms": [
+      "poder de convicción"
+    ],
+    "example": {
+      "word": "persuasiva",
+      "text": "Su persuasiva convenció al público."
+    },
+    "exampleSynonym": {
+      "word": "poder de convicción",
+      "text": "Su poder de convicción convenció al público."
+    }
+  },
+  "perturbar": {
+    "definition": "Alterar la tranquilidad o el orden de algo.",
+    "synonyms": [
+      "inquietar"
+    ],
+    "example": {
+      "word": "perturbar",
+      "text": "El ruido empezó a perturbarlo."
+    },
+    "exampleSynonym": {
+      "word": "inquietar",
+      "text": "El ruido empezó a inquietarlo."
+    }
+  },
+  "pesada": {
+    "definition": "Cantidad de algo que se pesa de una vez.",
+    "synonyms": [
+      "lote pesado"
+    ],
+    "example": {
+      "word": "pesada",
+      "text": "Anotó cada pesada de harina."
+    },
+    "exampleSynonym": {
+      "word": "lote pesado",
+      "text": "Anotó cada lote pesado de harina."
+    }
+  },
+  "pesimismo": {
+    "definition": "Tendencia a esperar que las cosas salgan mal.",
+    "synonyms": [
+      "negatividad"
+    ],
+    "example": {
+      "word": "pesimismo",
+      "text": "Habló con pesimismo."
+    },
+    "exampleSynonym": {
+      "word": "negatividad",
+      "text": "Habló con negatividad."
+    }
+  },
+  "pestanear": {
+    "definition": "Mover los párpados al abrir y cerrar los ojos.",
+    "synonyms": [
+      "parpadear"
+    ],
+    "example": {
+      "word": "pestañear",
+      "text": "Empezó a pestañear."
+    },
+    "exampleSynonym": {
+      "word": "parpadear",
+      "text": "Empezó a parpadear."
+    }
+  },
+  "pestillo": {
+    "definition": "Pasador que se mueve para cerrar una puerta.",
+    "synonyms": [
+      "cerrojo"
+    ],
+    "example": {
+      "word": "pestillo",
+      "text": "Cerró el pestillo de la puerta."
+    },
+    "exampleSynonym": {
+      "word": "cerrojo",
+      "text": "Cerró el cerrojo de la puerta."
+    }
+  },
+  "petaca": {
+    "definition": "Caja de cuero o madera para llevar carga sobre un animal.",
+    "synonyms": [
+      "caja de carga"
+    ],
+    "example": {
+      "word": "petaca",
+      "text": "Preparó la petaca para el viaje."
+    },
+    "exampleSynonym": {
+      "word": "caja de carga",
+      "text": "Preparó la caja de carga para el viaje."
+    }
+  },
+  "petulante": {
+    "definition": "Que presume de sus cualidades y se cree superior.",
+    "synonyms": [
+      "engreído"
+    ],
+    "example": {
+      "word": "petulante",
+      "text": "Se mostró petulante al hablar."
+    },
+    "exampleSynonym": {
+      "word": "engreído",
+      "text": "Se mostró engreído al hablar."
+    }
+  },
+  "piadoso": {
+    "definition": "Que siente compasión por quienes sufren.",
+    "synonyms": [
+      "compasivo"
+    ],
+    "example": {
+      "word": "piadoso",
+      "text": "Fue piadoso con ellos."
+    },
+    "exampleSynonym": {
+      "word": "compasivo",
+      "text": "Fue compasivo con ellos."
+    }
+  },
+  "picadillo": {
+    "definition": "Plato de ingredientes cortados en trozos pequeños.",
+    "synonyms": [
+      "mezcla de ingredientes picados"
+    ],
+    "example": {
+      "word": "picadillo",
+      "text": "Preparó un picadillo."
+    },
+    "exampleSynonym": {
+      "word": "mezcla de ingredientes picados",
+      "text": "Preparó una mezcla de ingredientes picados."
+    }
+  },
+  "picante": {
+    "definition": "Que produce ardor en la boca al comerlo.",
+    "synonyms": [
+      "que pica"
+    ],
+    "example": {
+      "word": "picante",
+      "text": "Es una salsa picante."
+    },
+    "exampleSynonym": {
+      "word": "que pica",
+      "text": "Es una salsa que pica."
+    }
+  },
+  "picor": {
+    "definition": "Sensación que provoca ganas de rascarse.",
+    "synonyms": [
+      "comezón"
+    ],
+    "example": {
+      "word": "picor",
+      "text": "Sintió picor en la piel."
+    },
+    "exampleSynonym": {
+      "word": "comezón",
+      "text": "Sintió comezón en la piel."
+    }
+  },
+  "piedad": {
+    "definition": "Compasión por alguien que sufre o necesita ayuda.",
+    "synonyms": [
+      "compasión"
+    ],
+    "example": {
+      "word": "piedad",
+      "text": "Mostró piedad por el personaje."
+    },
+    "exampleSynonym": {
+      "word": "compasión",
+      "text": "Mostró compasión por el personaje."
+    }
+  }
+}
