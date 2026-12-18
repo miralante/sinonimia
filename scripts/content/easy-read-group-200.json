@@ -1,0 +1,1402 @@
+{
+  "sustentar-defend-an-opinion": {
+    "definition": "Defender una idea con razones o pruebas.",
+    "synonyms": [
+      "argumentar"
+    ],
+    "example": {
+      "word": "sustentar",
+      "text": "Quiso sustentar su opinión."
+    },
+    "exampleSynonym": {
+      "word": "argumentar",
+      "text": "Quiso argumentar a favor de su opinión."
+    }
+  },
+  "santiguar-cross-oneself": {
+    "definition": "Hacer la señal de la cruz sobre uno mismo.",
+    "synonyms": [
+      "persignarse"
+    ],
+    "example": {
+      "word": "santiguar",
+      "text": "Se paró a santiguar al entrar."
+    },
+    "exampleSynonym": {
+      "word": "persignarse",
+      "text": "Se paró a persignarse al entrar."
+    }
+  },
+  "subproducto-indirect-or-unintended-result": {
+    "definition": "Resultado secundario de una acción.",
+    "synonyms": [
+      "efecto secundario"
+    ],
+    "example": {
+      "word": "subproducto",
+      "text": "El ruido fue un subproducto del trabajo."
+    },
+    "exampleSynonym": {
+      "word": "efecto secundario",
+      "text": "El ruido fue un efecto secundario del trabajo."
+    }
+  },
+  "susurrante-soft-steady-sound": {
+    "definition": "Que produce un sonido suave y continuo.",
+    "synonyms": [
+      "tenue"
+    ],
+    "example": {
+      "word": "susurrante",
+      "text": "Se oía un sonido susurrante."
+    },
+    "exampleSynonym": {
+      "word": "tenue",
+      "text": "Se oía un sonido tenue."
+    }
+  },
+  "chillante-shrill-or-piercing-sound": {
+    "definition": "Que produce un sonido fuerte y agudo.",
+    "synonyms": [
+      "estridente"
+    ],
+    "example": {
+      "word": "chillante",
+      "text": "Sonó una alarma chillante."
+    },
+    "exampleSynonym": {
+      "word": "estridente",
+      "text": "Sonó una alarma estridente."
+    }
+  },
+  "sepulcral-sad-or-gloomy": {
+    "definition": "Muy triste y sombrío.",
+    "synonyms": [
+      "lúgubre"
+    ],
+    "example": {
+      "word": "sepulcral",
+      "text": "Tenía una voz sepulcral."
+    },
+    "exampleSynonym": {
+      "word": "lúgubre",
+      "text": "Tenía una voz lúgubre."
+    }
+  },
+  "sepulcral-completely-silent": {
+    "definition": "Completamente silencioso.",
+    "synonyms": [
+      "silencioso"
+    ],
+    "example": {
+      "word": "sepulcral",
+      "text": "El patio quedó en silencio sepulcral."
+    },
+    "exampleSynonym": {
+      "word": "silencioso",
+      "text": "El patio quedó completamente silencioso."
+    }
+  },
+  "sinuosidad-single-curve-or-bend": {
+    "definition": "Curva de un camino o un río.",
+    "synonyms": [
+      "curva"
+    ],
+    "example": {
+      "word": "sinuosidad",
+      "text": "El camino tenía una sinuosidad."
+    },
+    "exampleSynonym": {
+      "word": "curva",
+      "text": "El camino tenía una curva."
+    }
+  },
+  "calorifico-related-to-heat": {
+    "definition": "Relacionado con el calor o sus efectos.",
+    "synonyms": [
+      "del calor"
+    ],
+    "example": {
+      "word": "calorífico",
+      "text": "Estudió el efecto calorífico."
+    },
+    "exampleSynonym": {
+      "word": "del calor",
+      "text": "Estudió el efecto del calor."
+    }
+  },
+  "pedestre-vulgar-or-low-quality": {
+    "definition": "De poca calidad artística o intelectual.",
+    "synonyms": [
+      "vulgar"
+    ],
+    "example": {
+      "word": "pedestre",
+      "text": "El crítico consideró pedestre el estilo."
+    },
+    "exampleSynonym": {
+      "word": "vulgar",
+      "text": "El crítico consideró vulgar el estilo."
+    }
+  },
+  "costar-require-effort": {
+    "definition": "Requerir esfuerzo para hacer algo.",
+    "synonyms": [
+      "requerir"
+    ],
+    "example": {
+      "word": "costar",
+      "text": "La tarea puede costar mucho esfuerzo."
+    },
+    "exampleSynonym": {
+      "word": "requerir",
+      "text": "La tarea puede requerir mucho esfuerzo."
+    }
+  },
+  "costar-cause-sorrow": {
+    "definition": "Causar pena o dolor emocional.",
+    "synonyms": [
+      "causar pena"
+    ],
+    "example": {
+      "word": "costar",
+      "text": "La despedida le pudo costar lágrimas."
+    },
+    "exampleSynonym": {
+      "word": "causar pena",
+      "text": "La despedida le pudo causar pena."
+    }
+  },
+  "sumidero-natural-hole": {
+    "definition": "Hueco del terreno donde desaparece un arroyo.",
+    "synonyms": [
+      "hueco"
+    ],
+    "example": {
+      "word": "sumidero",
+      "text": "El arroyo entró en un sumidero."
+    },
+    "exampleSynonym": {
+      "word": "hueco",
+      "text": "El arroyo entró en un hueco."
+    }
+  },
+  "teja-thin-almond-sweet": {
+    "definition": "Dulce fino y crujiente hecho con almendras.",
+    "synonyms": [
+      "galleta de almendra"
+    ],
+    "example": {
+      "word": "teja",
+      "text": "Comió una teja con el café."
+    },
+    "exampleSynonym": {
+      "word": "galleta de almendra",
+      "text": "Comió una galleta de almendra con el café."
+    }
+  },
+  "tematica-related-to-theme": {
+    "definition": "Que se relaciona con el tema de una obra.",
+    "synonyms": [
+      "relacionada con el tema"
+    ],
+    "example": {
+      "word": "temática",
+      "text": "Estudió la estructura temática."
+    },
+    "exampleSynonym": {
+      "word": "relacionada con el tema",
+      "text": "Estudió la estructura relacionada con el tema."
+    }
+  },
+  "retransmitir-relay-signal": {
+    "definition": "Enviar a otro lugar una señal recibida.",
+    "synonyms": [
+      "reenviar"
+    ],
+    "example": {
+      "word": "retransmitir",
+      "text": "La emisora va a retransmitir la señal."
+    },
+    "exampleSynonym": {
+      "word": "reenviar",
+      "text": "La emisora va a reenviar la señal."
+    }
+  },
+  "urdidura-secret-plot": {
+    "definition": "Plan secreto para engañar a alguien.",
+    "synonyms": [
+      "trama"
+    ],
+    "example": {
+      "word": "urdidura",
+      "text": "Descubrieron la urdidura."
+    },
+    "exampleSynonym": {
+      "word": "trama",
+      "text": "Descubrieron la trama."
+    }
+  },
+  "necear-insist-stubbornly-1280": {
+    "definition": "Insistir con terquedad en algo.",
+    "synonyms": [
+      "obstinarse"
+    ],
+    "example": {
+      "word": "necear",
+      "text": "No quiso necear con la idea."
+    },
+    "exampleSynonym": {
+      "word": "obstinarse",
+      "text": "No quiso obstinarse con la idea."
+    }
+  },
+  "glacial-unfriendly-or-emotionally-cold-1295": {
+    "definition": "Que muestra muy poca amabilidad.",
+    "synonyms": [
+      "frío"
+    ],
+    "example": {
+      "word": "glacial",
+      "text": "Le dio un saludo glacial."
+    },
+    "exampleSynonym": {
+      "word": "frío",
+      "text": "Le dio un saludo frío."
+    }
+  },
+  "borrosidad-lack-of-clarity-in-ideas-1298": {
+    "definition": "Falta de claridad en una idea o recuerdo.",
+    "synonyms": [
+      "confusión"
+    ],
+    "example": {
+      "word": "borrosidad",
+      "text": "Notó borrosidad en su recuerdo."
+    },
+    "exampleSynonym": {
+      "word": "confusión",
+      "text": "Notó confusión en su recuerdo."
+    }
+  },
+  "soniquete-distinctive-tone-of-voice-1301": {
+    "definition": "Tono particular que alguien usa al hablar.",
+    "synonyms": [
+      "tonillo"
+    ],
+    "example": {
+      "word": "soniquete",
+      "text": "Reconoció su soniquete al hablar."
+    },
+    "exampleSynonym": {
+      "word": "tonillo",
+      "text": "Reconoció su tonillo al hablar."
+    }
+  },
+  "hidrofobo-does-not-absorb-water-1313": {
+    "definition": "Que repele el agua.",
+    "synonyms": [
+      "repelente al agua"
+    ],
+    "example": {
+      "word": "hidrófobo",
+      "text": "Usaron un material hidrófobo."
+    },
+    "exampleSynonym": {
+      "word": "repelente al agua",
+      "text": "Usaron un material repelente al agua."
+    }
+  },
+  "cataclismo-social-political-disorder-1317": {
+    "definition": "Gran cambio que altera el orden social o político.",
+    "synonyms": [
+      "grave trastorno"
+    ],
+    "example": {
+      "word": "cataclismo",
+      "text": "La crisis fue un cataclismo social."
+    },
+    "exampleSynonym": {
+      "word": "grave trastorno",
+      "text": "La crisis fue un grave trastorno social."
+    }
+  },
+  "cinismo-brazen-obscenity-1317": {
+    "definition": "Descaro al decir o hacer algo obsceno.",
+    "synonyms": [
+      "descaro"
+    ],
+    "example": {
+      "word": "cinismo",
+      "text": "Criticó su cinismo al hablar."
+    },
+    "exampleSynonym": {
+      "word": "descaro",
+      "text": "Criticó su descaro al hablar."
+    }
+  },
+  "soberania-supreme-state-power-1319": {
+    "definition": "Poder más alto de un Estado independiente.",
+    "synonyms": [
+      "autoridad máxima"
+    ],
+    "example": {
+      "word": "soberanía",
+      "text": "Defendieron la soberanía del Estado."
+    },
+    "exampleSynonym": {
+      "word": "autoridad máxima",
+      "text": "Defendieron la autoridad máxima del Estado."
+    }
+  },
+  "suscribir-agree-with-opinion-1364": {
+    "definition": "Mostrar acuerdo con una opinión.",
+    "synonyms": [
+      "apoyar"
+    ],
+    "example": {
+      "word": "suscribir",
+      "text": "Quiso suscribir la opinión."
+    },
+    "exampleSynonym": {
+      "word": "apoyar",
+      "text": "Quiso apoyar la opinión."
+    }
+  },
+  "utilitarismo-ethical-theory-1365": {
+    "definition": "Teoría que juzga las acciones por el bienestar que causan.",
+    "synonyms": [
+      "ética de la utilidad"
+    ],
+    "example": {
+      "word": "utilitarismo",
+      "text": "Estudió el utilitarismo en clase."
+    },
+    "exampleSynonym": {
+      "word": "ética de la utilidad",
+      "text": "Estudió la ética de la utilidad en clase."
+    }
+  },
+  "comitente-person-or-entity-ordering-a-work-1377": {
+    "definition": "Persona que encarga una obra artística.",
+    "synonyms": [
+      "persona que encarga la obra"
+    ],
+    "example": {
+      "word": "comitente",
+      "text": "El comitente aprobó el cuadro."
+    },
+    "exampleSynonym": {
+      "word": "persona que encarga la obra",
+      "text": "La persona que encarga la obra aprobó el cuadro."
+    }
+  },
+  "silbo-human-whistling-1386": {
+    "definition": "Sonido agudo hecho con los labios.",
+    "synonyms": [
+      "silbido"
+    ],
+    "example": {
+      "word": "silbo",
+      "text": "Oyó un silbo en el patio."
+    },
+    "exampleSynonym": {
+      "word": "silbido",
+      "text": "Oyó un silbido en el patio."
+    }
+  },
+  "silbo-hollow-object-sound-1386": {
+    "definition": "Sonido agudo al soplar en un objeto hueco.",
+    "synonyms": [
+      "pitido"
+    ],
+    "example": {
+      "word": "silbo",
+      "text": "Se oyó el silbo del tubo."
+    },
+    "exampleSynonym": {
+      "word": "pitido",
+      "text": "Se oyó el pitido del tubo."
+    }
+  },
+  "silbo-whistle-instrument-1386": {
+    "definition": "Instrumento pequeño que suena al soplar.",
+    "synonyms": [
+      "silbato"
+    ],
+    "example": {
+      "word": "silbo",
+      "text": "Guardó el silbo en la bolsa."
+    },
+    "exampleSynonym": {
+      "word": "silbato",
+      "text": "Guardó el silbato en la bolsa."
+    }
+  },
+  "tiesura-affected-formality-1388": {
+    "definition": "Seriedad excesiva al comportarse.",
+    "synonyms": [
+      "envaramiento"
+    ],
+    "example": {
+      "word": "tiesura",
+      "text": "Habló con tiesura."
+    },
+    "exampleSynonym": {
+      "word": "envaramiento",
+      "text": "Habló con envaramiento."
+    }
+  },
+  "volquearse-turn-over-1389": {
+    "definition": "Dar vueltas hasta quedar en otra posición.",
+    "synonyms": [
+      "volcarse"
+    ],
+    "example": {
+      "word": "volquearse",
+      "text": "El carro empezó a volquearse."
+    },
+    "exampleSynonym": {
+      "word": "volcarse",
+      "text": "El carro empezó a volcarse."
+    }
+  },
+  "zunido-ear-ringing-1390": {
+    "definition": "Zumbido que se oye en los oídos.",
+    "synonyms": [
+      "zumbido"
+    ],
+    "example": {
+      "word": "zúnido",
+      "text": "Notó un zúnido en el oído."
+    },
+    "exampleSynonym": {
+      "word": "zumbido",
+      "text": "Notó un zumbido en el oído."
+    }
+  },
+  "bocanada-smoke-puff-1390": {
+    "definition": "Cantidad de humo que se expulsa de una vez.",
+    "synonyms": [
+      "fumarada"
+    ],
+    "example": {
+      "word": "bocanada",
+      "text": "Soltó una bocanada de humo."
+    },
+    "exampleSynonym": {
+      "word": "fumarada",
+      "text": "Soltó una fumarada de humo."
+    }
+  },
+  "bocanada-sudden-gust-1390": {
+    "definition": "Ráfaga repentina de aire, olor o calor.",
+    "synonyms": [
+      "ráfaga"
+    ],
+    "example": {
+      "word": "bocanada",
+      "text": "Entró una bocanada de aire."
+    },
+    "exampleSynonym": {
+      "word": "ráfaga",
+      "text": "Entró una ráfaga de aire."
+    }
+  },
+  "zorrear-animal-escape-sense-1446": {
+    "definition": "Alejarse despacio un animal para ocultarse del cazador.",
+    "synonyms": [
+      "escabullirse"
+    ],
+    "example": {
+      "word": "zorrear",
+      "text": "El animal intentó zorrear."
+    },
+    "exampleSynonym": {
+      "word": "escabullirse",
+      "text": "El animal intentó escabullirse."
+    }
+  },
+  "vapuleo-1554-2": {
+    "definition": "Crítica muy dura contra alguien o algo.",
+    "synonyms": [
+      "crítica dura"
+    ],
+    "example": {
+      "word": "vapuleo",
+      "text": "El artículo fue un vapuleo al proyecto."
+    },
+    "exampleSynonym": {
+      "word": "crítica dura",
+      "text": "El artículo fue una crítica dura al proyecto."
+    }
+  },
+  "funambulesco-1559-2": {
+    "definition": "Que se mueve con habilidad entre opiniones opuestas.",
+    "synonyms": [
+      "versátil"
+    ],
+    "example": {
+      "word": "funambulesco",
+      "text": "Su papel fue funambulesco."
+    },
+    "exampleSynonym": {
+      "word": "versátil",
+      "text": "Su papel fue versátil."
+    }
+  },
+  "resaltar-1571-2": {
+    "definition": "Sobresalir una parte de una superficie.",
+    "synonyms": [
+      "sobresalir"
+    ],
+    "example": {
+      "word": "resaltar",
+      "text": "La piedra pudo resaltar del muro."
+    },
+    "exampleSynonym": {
+      "word": "sobresalir",
+      "text": "La piedra pudo sobresalir del muro."
+    }
+  },
+  "resaltar-1571-3": {
+    "definition": "Botar varias veces un cuerpo elástico.",
+    "synonyms": [
+      "rebotar"
+    ],
+    "example": {
+      "word": "resaltar",
+      "text": "La pelota empezó a resaltar."
+    },
+    "exampleSynonym": {
+      "word": "rebotar",
+      "text": "La pelota empezó a rebotar."
+    }
+  },
+  "armeria-heraldica": {
+    "definition": "Estudio y descripción de escudos de armas.",
+    "synonyms": [
+      "heráldica"
+    ],
+    "example": {
+      "word": "armería",
+      "text": "Estudió armería en clase."
+    },
+    "exampleSynonym": {
+      "word": "heráldica",
+      "text": "Estudió heráldica en clase."
+    }
+  },
+  "reticente-muestra-reserva": {
+    "definition": "Que muestra dudas o poca disposición.",
+    "synonyms": [
+      "reacio"
+    ],
+    "example": {
+      "word": "reticente",
+      "text": "Se mostró reticente a hablar."
+    },
+    "exampleSynonym": {
+      "word": "reacio",
+      "text": "Se mostró reacio a hablar."
+    }
+  },
+  "someter-proponer-consideracion": {
+    "definition": "Presentar algo para que otros lo consideren.",
+    "synonyms": [
+      "presentar"
+    ],
+    "example": {
+      "word": "someter",
+      "text": "Quiso someter la propuesta al grupo."
+    },
+    "exampleSynonym": {
+      "word": "presentar",
+      "text": "Quiso presentar la propuesta al grupo."
+    }
+  },
+  "desnudar-dejar-al-descubierto": {
+    "definition": "Dejar al descubierto una verdad.",
+    "synonyms": [
+      "revelar"
+    ],
+    "example": {
+      "word": "desnudar",
+      "text": "El informe quiso desnudar la verdad."
+    },
+    "exampleSynonym": {
+      "word": "revelar",
+      "text": "El informe quiso revelar la verdad."
+    }
+  },
+  "round3480-marchamo-products": {
+    "definition": "Marca que se pone a algunos productos.",
+    "synonyms": [
+      "sello"
+    ],
+    "example": {
+      "word": "marchamo",
+      "text": "El producto lleva un marchamo."
+    },
+    "exampleSynonym": {
+      "word": "sello",
+      "text": "El producto lleva un sello."
+    }
+  },
+  "round3481-marchitar-metaphorical": {
+    "definition": "Debilitar a alguien o quitarle las fuerzas.",
+    "synonyms": [
+      "debilitar"
+    ],
+    "example": {
+      "word": "marchitar",
+      "text": "El cansancio puede marchitar su ánimo."
+    },
+    "exampleSynonym": {
+      "word": "debilitar",
+      "text": "El cansancio puede debilitar su ánimo."
+    }
+  },
+  "round3482-marea-coast": {
+    "definition": "Zona de costa que cubre el mar cuando sube.",
+    "synonyms": [
+      "zona intermareal"
+    ],
+    "example": {
+      "word": "marea",
+      "text": "Pasearon por la marea."
+    },
+    "exampleSynonym": {
+      "word": "zona intermareal",
+      "text": "Pasearon por la zona intermareal."
+    }
+  },
+  "round3482-maremágnum-crowd": {
+    "definition": "Gran cantidad de personas o cosas mezcladas sin orden.",
+    "synonyms": [
+      "confusión"
+    ],
+    "example": {
+      "word": "maremágnum",
+      "text": "Había un maremágnum de papeles."
+    },
+    "exampleSynonym": {
+      "word": "confusión",
+      "text": "Había una confusión de papeles."
+    }
+  },
+  "round3482-marengo-fabric": {
+    "definition": "Tela de lana con hilos de varios colores.",
+    "synonyms": [
+      "tela de lana jaspeada"
+    ],
+    "example": {
+      "word": "marengo",
+      "text": "El abrigo era de marengo."
+    },
+    "exampleSynonym": {
+      "word": "tela de lana jaspeada",
+      "text": "El abrigo era de tela de lana jaspeada."
+    }
+  },
+  "round3483-mareta-crowd": {
+    "definition": "Agitación de una multitud que empieza a moverse.",
+    "synonyms": [
+      "alboroto"
+    ],
+    "example": {
+      "word": "mareta",
+      "text": "Se oyó la mareta de la gente."
+    },
+    "exampleSynonym": {
+      "word": "alboroto",
+      "text": "Se oyó el alboroto de la gente."
+    }
+  },
+  "round3483-mareta-emotion": {
+    "definition": "Agitación que queda tras una emoción fuerte.",
+    "synonyms": [
+      "desasosiego"
+    ],
+    "example": {
+      "word": "mareta",
+      "text": "Sentía una mareta tras la noticia."
+    },
+    "exampleSynonym": {
+      "word": "desasosiego",
+      "text": "Sentía desasosiego tras la noticia."
+    }
+  },
+  "round3483-marfil-object": {
+    "definition": "Objeto tallado en marfil.",
+    "synonyms": [
+      "talla de marfil"
+    ],
+    "example": {
+      "word": "marfil",
+      "text": "El museo mostraba un marfil."
+    },
+    "exampleSynonym": {
+      "word": "talla de marfil",
+      "text": "El museo mostraba una talla de marfil."
+    }
+  },
+  "round3483-marga-cloth": {
+    "definition": "Tela áspera usada para hacer sacos o colchones.",
+    "synonyms": [
+      "tela basta"
+    ],
+    "example": {
+      "word": "marga",
+      "text": "El saco era de marga."
+    },
+    "exampleSynonym": {
+      "word": "tela basta",
+      "text": "El saco era de tela basta."
+    }
+  },
+  "round3484-margenar-margin": {
+    "definition": "Dejar espacio vacío alrededor de un texto.",
+    "synonyms": [
+      "dejar márgenes"
+    ],
+    "example": {
+      "word": "margenar",
+      "text": "Hay que margenar la página."
+    },
+    "exampleSynonym": {
+      "word": "dejar márgenes",
+      "text": "Hay que dejar márgenes en la página."
+    }
+  },
+  "round3484-marginal-location": {
+    "definition": "Situado en el borde de una página o zona.",
+    "synonyms": [
+      "del borde"
+    ],
+    "example": {
+      "word": "marginal",
+      "text": "Leyó la nota marginal."
+    },
+    "exampleSynonym": {
+      "word": "del borde",
+      "text": "Leyó la nota del borde."
+    }
+  },
+  "round3484-marginalidad-relation": {
+    "definition": "Falta de relación con el tema que se trata.",
+    "synonyms": [
+      "falta de relación"
+    ],
+    "example": {
+      "word": "marginalidad",
+      "text": "Señaló la marginalidad del comentario."
+    },
+    "exampleSynonym": {
+      "word": "falta de relación",
+      "text": "Señaló la falta de relación del comentario."
+    }
+  },
+  "round3485-marginar-annotate": {
+    "definition": "Añadir notas junto al texto, en el margen.",
+    "synonyms": [
+      "anotar al margen"
+    ],
+    "example": {
+      "word": "marginar",
+      "text": "Quiso marginar el texto."
+    },
+    "exampleSynonym": {
+      "word": "anotar al margen",
+      "text": "Quiso anotar al margen del texto."
+    }
+  },
+  "round3485-marginar-margins": {
+    "definition": "Dejar espacio vacío en los bordes de una página.",
+    "synonyms": [
+      "dejar márgenes"
+    ],
+    "example": {
+      "word": "marginar",
+      "text": "Debes marginar la hoja."
+    },
+    "exampleSynonym": {
+      "word": "dejar márgenes",
+      "text": "Debes dejar márgenes en la hoja."
+    }
+  },
+  "round3485-marginar-matter": {
+    "definition": "Dejar un asunto sin tratar.",
+    "synonyms": [
+      "dejar de lado"
+    ],
+    "example": {
+      "word": "marginar",
+      "text": "Decidieron marginar el tema."
+    },
+    "exampleSynonym": {
+      "word": "dejar de lado",
+      "text": "Decidieron dejar de lado el tema."
+    }
+  },
+  "round3486-maridar-link": {
+    "definition": "Unir dos cosas.",
+    "synonyms": [
+      "enlazar"
+    ],
+    "example": {
+      "word": "maridar",
+      "text": "Quiso maridar las dos ideas."
+    },
+    "exampleSynonym": {
+      "word": "enlazar",
+      "text": "Quiso enlazar las dos ideas."
+    }
+  },
+  "round3486-maridar-pairing": {
+    "definition": "Combinar comidas y bebidas que saben bien juntas.",
+    "synonyms": [
+      "combinar"
+    ],
+    "example": {
+      "word": "maridar",
+      "text": "El chef quiso maridar el queso y el vino."
+    },
+    "exampleSynonym": {
+      "word": "combinar",
+      "text": "El chef quiso combinar el queso y el vino."
+    }
+  },
+  "round3487-marimba-glass": {
+    "definition": "Instrumento que se toca golpeando láminas de vidrio.",
+    "synonyms": [
+      "instrumento de vidrio"
+    ],
+    "example": {
+      "word": "marimba",
+      "text": "Sonó la marimba de vidrio."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de vidrio",
+      "text": "Sonó el instrumento de vidrio."
+    }
+  },
+  "round3487-marina-coast": {
+    "definition": "Zona de terreno junto al mar.",
+    "synonyms": [
+      "costa"
+    ],
+    "example": {
+      "word": "marina",
+      "text": "Pintó la marina del pueblo."
+    },
+    "exampleSynonym": {
+      "word": "costa",
+      "text": "Pintó la costa del pueblo."
+    }
+  },
+  "round3487-marina-seascape": {
+    "definition": "Cuadro que representa el mar.",
+    "synonyms": [
+      "paisaje marino"
+    ],
+    "example": {
+      "word": "marina",
+      "text": "El museo compró una marina."
+    },
+    "exampleSynonym": {
+      "word": "paisaje marino",
+      "text": "El museo compró un paisaje marino."
+    }
+  },
+  "round3489-mariposear-flirt": {
+    "definition": "Ir de un grupo a otro coqueteando.",
+    "synonyms": [
+      "coquetear"
+    ],
+    "example": {
+      "word": "mariposear",
+      "text": "Dejó de mariposear en la fiesta."
+    },
+    "exampleSynonym": {
+      "word": "coquetear",
+      "text": "Dejó de coquetear en la fiesta."
+    }
+  },
+  "round3489-mariposear-wander": {
+    "definition": "Pasar de un lugar a otro sin rumbo fijo.",
+    "synonyms": [
+      "vagar"
+    ],
+    "example": {
+      "word": "mariposear",
+      "text": "Le gusta mariposear por el barrio."
+    },
+    "exampleSynonym": {
+      "word": "vagar",
+      "text": "Le gusta vagar por el barrio."
+    }
+  },
+  "round3490-marisqueria-restaurant": {
+    "definition": "Restaurante donde sirven mariscos.",
+    "synonyms": [
+      "restaurante de mariscos"
+    ],
+    "example": {
+      "word": "marisquería",
+      "text": "Comieron en la marisquería."
+    },
+    "exampleSynonym": {
+      "word": "restaurante de mariscos",
+      "text": "Comieron en el restaurante de mariscos."
+    }
+  },
+  "round3491-marmol-artwork": {
+    "definition": "Obra artística hecha de mármol.",
+    "synonyms": [
+      "escultura de mármol"
+    ],
+    "example": {
+      "word": "mármol",
+      "text": "El museo expone un mármol antiguo."
+    },
+    "exampleSynonym": {
+      "word": "escultura de mármol",
+      "text": "El museo expone una escultura de mármol antigua."
+    }
+  },
+  "round3492-marmoleria-artwork": {
+    "definition": "Adorno u obra hecha de mármol.",
+    "synonyms": [
+      "obra de mármol"
+    ],
+    "example": {
+      "word": "marmolería",
+      "text": "Restauraron la marmolería del salón."
+    },
+    "exampleSynonym": {
+      "word": "obra de mármol",
+      "text": "Restauraron la obra de mármol del salón."
+    }
+  },
+  "round3492-marmoleria-workshop": {
+    "definition": "Taller donde trabajan el mármol.",
+    "synonyms": [
+      "taller de mármol"
+    ],
+    "example": {
+      "word": "marmolería",
+      "text": "Pidió precio en la marmolería."
+    },
+    "exampleSynonym": {
+      "word": "taller de mármol",
+      "text": "Pidió precio en el taller de mármol."
+    }
+  },
+  "round3493-marques-title": {
+    "definition": "Título de nobleza entre conde y duque.",
+    "synonyms": [
+      "título nobiliario"
+    ],
+    "example": {
+      "word": "marqués",
+      "text": "Recibió el título de marqués."
+    },
+    "exampleSynonym": {
+      "word": "título nobiliario",
+      "text": "Recibió ese título nobiliario."
+    }
+  },
+  "round3493-marques-consort": {
+    "definition": "Pareja de una persona con título de marqués o marquesa.",
+    "synonyms": [
+      "consorte"
+    ],
+    "example": {
+      "word": "marqués",
+      "text": "El relato menciona al marqués."
+    },
+    "exampleSynonym": {
+      "word": "consorte",
+      "text": "El relato menciona al consorte."
+    }
+  },
+  "round3493-marquesa-consort": {
+    "definition": "Pareja de una persona con título de marqués o marquesa.",
+    "synonyms": [
+      "consorte"
+    ],
+    "example": {
+      "word": "marquesa",
+      "text": "El relato menciona a la marquesa."
+    },
+    "exampleSynonym": {
+      "word": "consorte",
+      "text": "El relato menciona a la consorte."
+    }
+  },
+  "round3493-marquesado-territory": {
+    "definition": "Territorio que gobernaba un marqués.",
+    "synonyms": [
+      "señorío"
+    ],
+    "example": {
+      "word": "marquesado",
+      "text": "El mapa muestra el marquesado."
+    },
+    "exampleSynonym": {
+      "word": "señorío",
+      "text": "El mapa muestra el señorío."
+    }
+  },
+  "round3493-marqueteria-inlay": {
+    "definition": "Decoración hecha con pequeñas chapas de madera.",
+    "synonyms": [
+      "taracea"
+    ],
+    "example": {
+      "word": "marquetería",
+      "text": "La mesa tiene marquetería."
+    },
+    "exampleSynonym": {
+      "word": "taracea",
+      "text": "La mesa tiene taracea."
+    }
+  },
+  "round3494-marra-hammer": {
+    "definition": "Herramienta pesada de hierro para golpear.",
+    "synonyms": [
+      "mazo"
+    ],
+    "example": {
+      "word": "marra",
+      "text": "Usó una marra en el taller."
+    },
+    "exampleSynonym": {
+      "word": "mazo",
+      "text": "Usó un mazo en el taller."
+    }
+  },
+  "round3494-marrajo-shark": {
+    "definition": "Tiburón grande y rápido de varios océanos.",
+    "synonyms": [
+      "tiburón mako"
+    ],
+    "example": {
+      "word": "marrajo",
+      "text": "Vieron un marrajo en el mar."
+    },
+    "exampleSynonym": {
+      "word": "tiburón mako",
+      "text": "Vieron un tiburón mako en el mar."
+    }
+  },
+  "round3495-marrar-deviate": {
+    "definition": "Desviarse de una línea o camino.",
+    "synonyms": [
+      "torcerse"
+    ],
+    "example": {
+      "word": "marrar",
+      "text": "El camino empezó a marrar."
+    },
+    "exampleSynonym": {
+      "word": "torcerse",
+      "text": "El camino empezó a torcerse."
+    }
+  },
+  "round3495-marro-game-bolo": {
+    "definition": "Juego de acercar una ficha a un bolo.",
+    "synonyms": [
+      "juego del bolo"
+    ],
+    "example": {
+      "word": "marro",
+      "text": "Jugaron al marro."
+    },
+    "exampleSynonym": {
+      "word": "juego del bolo",
+      "text": "Jugaron al juego del bolo."
+    }
+  },
+  "round3495-marro-game-chase": {
+    "definition": "Juego en que dos grupos intentan tocarse.",
+    "synonyms": [
+      "juego de persecución"
+    ],
+    "example": {
+      "word": "marro",
+      "text": "Los niños jugaron al marro."
+    },
+    "exampleSynonym": {
+      "word": "juego de persecución",
+      "text": "Los niños jugaron al juego de persecución."
+    }
+  },
+  "round3495-marro-dodge": {
+    "definition": "Movimiento para esquivar a quien persigue.",
+    "synonyms": [
+      "finta"
+    ],
+    "example": {
+      "word": "marro",
+      "text": "Hizo un marro al correr."
+    },
+    "exampleSynonym": {
+      "word": "finta",
+      "text": "Hizo una finta al correr."
+    }
+  },
+  "round3496-marroquineria-shop": {
+    "definition": "Taller o tienda de objetos de cuero.",
+    "synonyms": [
+      "tienda de artículos de cuero"
+    ],
+    "example": {
+      "word": "marroquinería",
+      "text": "Compró la bolsa en la marroquinería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de artículos de cuero",
+      "text": "Compró la bolsa en la tienda de artículos de cuero."
+    }
+  },
+  "round3497-marta-pelt": {
+    "definition": "Piel de marta usada para prendas de abrigo.",
+    "synonyms": [
+      "piel de marta"
+    ],
+    "example": {
+      "word": "marta",
+      "text": "El abrigo era de marta."
+    },
+    "exampleSynonym": {
+      "word": "piel de marta",
+      "text": "El abrigo era de piel de marta."
+    }
+  },
+  "round3498-martillear-insist": {
+    "definition": "Repetir una idea muchas veces para convencer.",
+    "synonyms": [
+      "insistir"
+    ],
+    "example": {
+      "word": "martillear",
+      "text": "Quiso martillear con la misma idea."
+    },
+    "exampleSynonym": {
+      "word": "insistir",
+      "text": "Quiso insistir con la misma idea."
+    }
+  },
+  "round3498-martilleo-noise": {
+    "definition": "Ruido repetido parecido al de un martillo.",
+    "synonyms": [
+      "golpeteo"
+    ],
+    "example": {
+      "word": "martilleo",
+      "text": "Se oía un martilleo en el taller."
+    },
+    "exampleSynonym": {
+      "word": "golpeteo",
+      "text": "Se oía un golpeteo en el taller."
+    }
+  },
+  "round3498-martinete-flamenco": {
+    "definition": "Cante flamenco que se canta sin guitarra.",
+    "synonyms": [
+      "cante sin guitarra"
+    ],
+    "example": {
+      "word": "martinete",
+      "text": "Cantó un martinete en la sala."
+    },
+    "exampleSynonym": {
+      "word": "cante sin guitarra",
+      "text": "Cantó un cante sin guitarra en la sala."
+    }
+  },
+  "round3499-martirologio-saints": {
+    "definition": "Libro que recoge los nombres de santos.",
+    "synonyms": [
+      "libro de los santos"
+    ],
+    "example": {
+      "word": "martirologio",
+      "text": "Consultó el martirologio en la iglesia."
+    },
+    "exampleSynonym": {
+      "word": "libro de los santos",
+      "text": "Consultó el libro de los santos en la iglesia."
+    }
+  },
+  "round3499-martirologio-victims": {
+    "definition": "Lista de personas que murieron por una causa.",
+    "synonyms": [
+      "registro de víctimas"
+    ],
+    "example": {
+      "word": "martirologio",
+      "text": "Leyó el martirologio en el acto."
+    },
+    "exampleSynonym": {
+      "word": "registro de víctimas",
+      "text": "Leyó el registro de víctimas en el acto."
+    }
+  },
+  "round3501-mascarada-masked-group": {
+    "definition": "Grupo de personas que llevan máscaras.",
+    "synonyms": [
+      "grupo enmascarado"
+    ],
+    "example": {
+      "word": "mascarada",
+      "text": "Llegó una mascarada a la plaza."
+    },
+    "exampleSynonym": {
+      "word": "grupo enmascarado",
+      "text": "Llegó un grupo enmascarado a la plaza."
+    }
+  },
+  "round3501-mascarada-farce": {
+    "definition": "Fingimiento para ocultar la verdad.",
+    "synonyms": [
+      "farsa"
+    ],
+    "example": {
+      "word": "mascarada",
+      "text": "Todo fue una mascarada."
+    },
+    "exampleSynonym": {
+      "word": "farsa",
+      "text": "Todo fue una farsa."
+    }
+  },
+  "round3501-mascarilla-upper-face": {
+    "definition": "Máscara pequeña que cubre parte del rostro.",
+    "synonyms": [
+      "antifaz"
+    ],
+    "example": {
+      "word": "mascarilla",
+      "text": "Llevaba una mascarilla en la fiesta."
+    },
+    "exampleSynonym": {
+      "word": "antifaz",
+      "text": "Llevaba un antifaz en la fiesta."
+    }
+  },
+  "round3501-mascarilla-cast": {
+    "definition": "Molde que reproduce una cara.",
+    "synonyms": [
+      "molde facial"
+    ],
+    "example": {
+      "word": "mascarilla",
+      "text": "El museo muestra una mascarilla."
+    },
+    "exampleSynonym": {
+      "word": "molde facial",
+      "text": "El museo muestra un molde facial."
+    }
+  },
+  "round3501-mascarilla-cosmetic": {
+    "definition": "Producto que se deja unos minutos sobre la cara.",
+    "synonyms": [
+      "mascarilla facial"
+    ],
+    "example": {
+      "word": "mascarilla",
+      "text": "Compró una mascarilla de cuidado facial."
+    },
+    "exampleSynonym": {
+      "word": "mascarilla facial",
+      "text": "Compró una mascarilla facial para cuidarse."
+    }
+  },
+  "round3501-mascarilla-hair": {
+    "definition": "Producto para suavizar el pelo y darle brillo.",
+    "synonyms": [
+      "tratamiento para el pelo"
+    ],
+    "example": {
+      "word": "mascarilla",
+      "text": "Se puso una mascarilla en el pelo."
+    },
+    "exampleSynonym": {
+      "word": "tratamiento para el pelo",
+      "text": "Se puso un tratamiento para el pelo."
+    }
+  },
+  "round3505-masticar-reflect": {
+    "definition": "Pensar con calma en algo antes de decidir.",
+    "synonyms": [
+      "meditar"
+    ],
+    "example": {
+      "word": "masticar",
+      "text": "Quiso masticar la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "meditar",
+      "text": "Quiso meditar la propuesta."
+    }
+  },
+  "round3507-matadero-hard-work": {
+    "definition": "Trabajo muy duro o desagradable.",
+    "synonyms": [
+      "tarea muy dura"
+    ],
+    "example": {
+      "word": "matadero",
+      "text": "Aquello era un matadero."
+    },
+    "exampleSynonym": {
+      "word": "tarea muy dura",
+      "text": "Aquello era una tarea muy dura."
+    }
+  },
+  "round3510-materializar-consider": {
+    "definition": "Hacer realidad una idea o un plan.",
+    "synonyms": [
+      "hacer realidad"
+    ],
+    "example": {
+      "word": "materializar",
+      "text": "Quiso materializar su plan."
+    },
+    "exampleSynonym": {
+      "word": "hacer realidad",
+      "text": "Quiso hacer realidad su plan."
+    }
+  },
+  "round3511-maternidad-hospital": {
+    "definition": "Hospital o zona donde se atienden los partos.",
+    "synonyms": [
+      "sala de partos"
+    ],
+    "example": {
+      "word": "maternidad",
+      "text": "La visita fue a la maternidad."
+    },
+    "exampleSynonym": {
+      "word": "sala de partos",
+      "text": "La visita fue a la sala de partos."
+    }
+  },
+  "round3512-matorral-vegetation": {
+    "definition": "Grupo espeso de arbustos y matas.",
+    "synonyms": [
+      "espesura"
+    ],
+    "example": {
+      "word": "matorral",
+      "text": "El camino cruzaba el matorral."
+    },
+    "exampleSynonym": {
+      "word": "espesura",
+      "text": "El camino cruzaba la espesura."
+    }
+  }
+}
