@@ -210777,18 +210777,17 @@
     ],
     "set": {
       "word": "radial",
-      "definition": "Dispuesto como radios desde el centro de una circunferencia.",
+      "definition": "Colocado como los radios que salen de un centro.",
       "synonyms": [
-        "dispuesto desde un centro",
-        "radiado"
+        "que parten de un centro"
       ],
       "example": {
         "word": "radial",
-        "text": "El diseño radial parte del centro de la sala."
+        "text": "El diseño es radial."
       },
       "exampleSynonym": {
-        "word": "dispuesto desde un centro",
-        "text": "El diseño dispuesto desde un centro parte de la sala."
+        "word": "que parten de un centro",
+        "text": "El diseño tiene líneas que parten de un centro."
       },
       "situacion": "conocimiento",
       "image": {
@@ -235566,17 +235565,17 @@
     "entry": "religion",
     "set": {
       "word": "Religión",
-      "definition": "Orden o grupo de personas que viven según reglas religiosas.",
+      "definition": "Conjunto de creencias y prácticas sobre lo sagrado.",
       "synonyms": [
-        "orden religiosa"
+        "creencia religiosa"
       ],
       "example": {
         "word": "religión",
-        "text": "Ana decidió entrar en religión y vivir en el convento."
+        "text": "Estudió la religión de aquel pueblo."
       },
       "exampleSynonym": {
-        "word": "orden religiosa",
-        "text": "Ana decidió ingresar en una orden religiosa y vivir en el convento."
+        "word": "creencia religiosa",
+        "text": "Estudió la creencia religiosa de aquel pueblo."
       },
       "situacion": "sociedad",
       "image": {
