@@ -1,0 +1,1402 @@
+{
+  "petrodolar": {
+    "definition": "Dólar que obtiene un país por vender petróleo al exterior.",
+    "synonyms": [
+      "dólar petrolero"
+    ],
+    "example": {
+      "word": "petrodólar",
+      "text": "El informe menciona el petrodólar."
+    },
+    "exampleSynonym": {
+      "word": "dólar petrolero",
+      "text": "El informe menciona el dólar petrolero."
+    }
+  },
+  "petrografia": {
+    "definition": "Estudio que describe y clasifica las rocas.",
+    "synonyms": [
+      "estudio de las rocas"
+    ],
+    "example": {
+      "word": "petrografía",
+      "text": "El curso incluye petrografía."
+    },
+    "exampleSynonym": {
+      "word": "estudio de las rocas",
+      "text": "El curso incluye el estudio de las rocas."
+    }
+  },
+  "petrologia": {
+    "definition": "Ciencia que estudia el origen y la composición de las rocas.",
+    "synonyms": [
+      "estudio de las rocas"
+    ],
+    "example": {
+      "word": "petrología",
+      "text": "El curso incluye petrología."
+    },
+    "exampleSynonym": {
+      "word": "estudio de las rocas",
+      "text": "El curso incluye el estudio de las rocas."
+    }
+  },
+  "piara": {
+    "definition": "Grupo de cerdos.",
+    "synonyms": [
+      "manada de cerdos"
+    ],
+    "example": {
+      "word": "piara",
+      "text": "Pasó una piara por el camino."
+    },
+    "exampleSynonym": {
+      "word": "manada de cerdos",
+      "text": "Pasó una manada de cerdos por el camino."
+    }
+  },
+  "piastra": {
+    "definition": "Moneda cuyo valor cambia según el país.",
+    "synonyms": [
+      "moneda"
+    ],
+    "example": {
+      "word": "piastra",
+      "text": "El museo muestra una piastra."
+    },
+    "exampleSynonym": {
+      "word": "moneda",
+      "text": "El museo muestra una moneda."
+    }
+  },
+  "picacho": {
+    "definition": "Punta alta y aguda de una montaña.",
+    "synonyms": [
+      "cumbre"
+    ],
+    "example": {
+      "word": "picacho",
+      "text": "Vimos el picacho desde el valle."
+    },
+    "exampleSynonym": {
+      "word": "cumbre",
+      "text": "Vimos la cumbre desde el valle."
+    }
+  },
+  "picapleitos": {
+    "definition": "Abogado que busca pleitos para sacar provecho de ellos.",
+    "synonyms": [
+      "buscapleitos"
+    ],
+    "example": {
+      "word": "picapleitos",
+      "text": "Lo acusaron de ser un picapleitos."
+    },
+    "exampleSynonym": {
+      "word": "buscapleitos",
+      "text": "Lo acusaron de ser un buscapleitos."
+    }
+  },
+  "picardia": {
+    "definition": "Habilidad para conseguir algo mediante engaños.",
+    "synonyms": [
+      "astucia"
+    ],
+    "example": {
+      "word": "picardía",
+      "text": "Usó su picardía para convencerlo."
+    },
+    "exampleSynonym": {
+      "word": "astucia",
+      "text": "Usó su astucia para convencerlo."
+    }
+  },
+  "picaresco": {
+    "definition": "Relacionado con personas que viven de engaños.",
+    "synonyms": [
+      "de pícaros"
+    ],
+    "example": {
+      "word": "picaresco",
+      "text": "Leyó un relato picaresco."
+    },
+    "exampleSynonym": {
+      "word": "de pícaros",
+      "text": "Leyó un relato de pícaros."
+    }
+  },
+  "pictograma": {
+    "definition": "Dibujo sencillo que representa una idea o una instrucción.",
+    "synonyms": [
+      "icono"
+    ],
+    "example": {
+      "word": "pictograma",
+      "text": "El pictograma indica la salida."
+    },
+    "exampleSynonym": {
+      "word": "icono",
+      "text": "El icono indica la salida."
+    }
+  },
+  "pictorico": {
+    "definition": "Relacionado con la pintura.",
+    "synonyms": [
+      "de pintura"
+    ],
+    "example": {
+      "word": "pictórico",
+      "text": "Estudió el lenguaje pictórico de la obra."
+    },
+    "exampleSynonym": {
+      "word": "de pintura",
+      "text": "Estudió el lenguaje de pintura de la obra."
+    }
+  },
+  "pielago": {
+    "definition": "Parte del mar alejada de la costa.",
+    "synonyms": [
+      "mar abierto"
+    ],
+    "example": {
+      "word": "piélago",
+      "text": "El barco navegaba por el piélago."
+    },
+    "exampleSynonym": {
+      "word": "mar abierto",
+      "text": "El barco navegaba por el mar abierto."
+    }
+  },
+  "pifiar": {
+    "definition": "Cometer un error. Se usa de manera informal.",
+    "synonyms": [
+      "equivocarse"
+    ],
+    "example": {
+      "word": "pifiar",
+      "text": "Pudo pifiar al calcular."
+    },
+    "exampleSynonym": {
+      "word": "equivocarse",
+      "text": "Pudo equivocarse al calcular."
+    }
+  },
+  "pijotero": {
+    "definition": "Que molesta porque pone pegas a todo. Se usa de manera informal.",
+    "synonyms": [
+      "quisquilloso"
+    ],
+    "example": {
+      "word": "pijotero",
+      "text": "Era un cliente pijotero."
+    },
+    "exampleSynonym": {
+      "word": "quisquilloso",
+      "text": "Era un cliente quisquilloso."
+    }
+  },
+  "piltrafa": {
+    "definition": "Pedazo delgado y pobre de carne.",
+    "synonyms": [
+      "parte magra"
+    ],
+    "example": {
+      "word": "piltrafa",
+      "text": "Quedó una piltrafa de carne."
+    },
+    "exampleSynonym": {
+      "word": "parte magra",
+      "text": "Quedó una parte magra de carne."
+    }
+  },
+  "pimpante": {
+    "definition": "Bien arreglado y con buen aspecto.",
+    "synonyms": [
+      "elegante"
+    ],
+    "example": {
+      "word": "pimpante",
+      "text": "Llegó pimpante a la fiesta."
+    },
+    "exampleSynonym": {
+      "word": "elegante",
+      "text": "Llegó elegante a la fiesta."
+    }
+  },
+  "pinacoteca": {
+    "definition": "Lugar donde se guardan y muestran pinturas.",
+    "synonyms": [
+      "museo de pintura"
+    ],
+    "example": {
+      "word": "pinacoteca",
+      "text": "Visitamos la pinacoteca."
+    },
+    "exampleSynonym": {
+      "word": "museo de pintura",
+      "text": "Visitamos el museo de pintura."
+    }
+  },
+  "pincelada": {
+    "definition": "Trazo de pintura hecho con un pincel.",
+    "synonyms": [
+      "trazo"
+    ],
+    "example": {
+      "word": "pincelada",
+      "text": "Una pincelada azul destaca en el cuadro."
+    },
+    "exampleSynonym": {
+      "word": "trazo",
+      "text": "Un trazo azul destaca en el cuadro."
+    }
+  },
+  "pingajo": {
+    "definition": "Pedazo de tela vieja y rota que cuelga.",
+    "synonyms": [
+      "harapo"
+    ],
+    "example": {
+      "word": "pingajo",
+      "text": "De la manga colgaba un pingajo."
+    },
+    "exampleSynonym": {
+      "word": "harapo",
+      "text": "De la manga colgaba un harapo."
+    }
+  },
+  "pinganillo": {
+    "definition": "Auricular pequeño que se coloca en el oído.",
+    "synonyms": [
+      "auricular pequeño"
+    ],
+    "example": {
+      "word": "pinganillo",
+      "text": "Escuchó la traducción por el pinganillo."
+    },
+    "exampleSynonym": {
+      "word": "auricular pequeño",
+      "text": "Escuchó la traducción por el auricular pequeño."
+    }
+  },
+  "pinjante": {
+    "definition": "Adorno que cuelga de una joya u otro objeto.",
+    "synonyms": [
+      "colgante"
+    ],
+    "example": {
+      "word": "pinjante",
+      "text": "La joya llevaba un pinjante."
+    },
+    "exampleSynonym": {
+      "word": "colgante",
+      "text": "La joya llevaba un colgante."
+    }
+  },
+  "pintarrajear": {
+    "definition": "Pintar algo sin cuidado.",
+    "synonyms": [
+      "pintorrear"
+    ],
+    "example": {
+      "word": "pintarrajear",
+      "text": "Se puso a pintarrajear el papel."
+    },
+    "exampleSynonym": {
+      "word": "pintorrear",
+      "text": "Se puso a pintorrear el papel."
+    }
+  },
+  "pinzar": {
+    "definition": "Sujetar algo apretándolo con una pinza.",
+    "synonyms": [
+      "apretar"
+    ],
+    "example": {
+      "word": "pinzar",
+      "text": "Hay que pinzar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "apretar",
+      "text": "Hay que apretar la pieza con la pinza."
+    }
+  },
+  "pipiolo": {
+    "definition": "Persona nueva y sin experiencia en una actividad. Se usa de manera informal.",
+    "synonyms": [
+      "novato"
+    ],
+    "example": {
+      "word": "pipiolo",
+      "text": "Era un pipiolo en el equipo."
+    },
+    "exampleSynonym": {
+      "word": "novato",
+      "text": "Era un novato en el equipo."
+    }
+  },
+  "pipote": {
+    "definition": "Recipiente pequeño, parecido a un barril.",
+    "synonyms": [
+      "barril pequeño"
+    ],
+    "example": {
+      "word": "pipote",
+      "text": "Guardó el líquido en un pipote."
+    },
+    "exampleSynonym": {
+      "word": "barril pequeño",
+      "text": "Guardó el líquido en un barril pequeño."
+    }
+  },
+  "pirar": {
+    "definition": "Marcharse de un lugar. Se usa de manera informal.",
+    "synonyms": [
+      "largarse"
+    ],
+    "example": {
+      "word": "pirar",
+      "text": "Decidió pirar temprano."
+    },
+    "exampleSynonym": {
+      "word": "largarse",
+      "text": "Decidió largarse temprano."
+    }
+  },
+  "pirinola": {
+    "definition": "Juguete pequeño que gira al impulsarlo con los dedos.",
+    "synonyms": [
+      "peonza"
+    ],
+    "example": {
+      "word": "pirinola",
+      "text": "Hizo girar la pirinola."
+    },
+    "exampleSynonym": {
+      "word": "peonza",
+      "text": "Hizo girar la peonza."
+    }
+  },
+  "piripi": {
+    "definition": "Un poco borracho. Se usa de manera informal.",
+    "synonyms": [
+      "achispado"
+    ],
+    "example": {
+      "word": "piripi",
+      "text": "Volvió algo piripi."
+    },
+    "exampleSynonym": {
+      "word": "achispado",
+      "text": "Volvió algo achispado."
+    }
+  },
+  "pirita": {
+    "definition": "Mineral de hierro que brilla y parece oro.",
+    "synonyms": [
+      "oro de los tontos"
+    ],
+    "example": {
+      "word": "pirita",
+      "text": "El museo muestra una pirita."
+    },
+    "exampleSynonym": {
+      "word": "oro de los tontos",
+      "text": "El museo muestra el llamado oro de los tontos."
+    }
+  },
+  "pirograbado": {
+    "definition": "Dibujo hecho al quemar una superficie con una punta caliente.",
+    "synonyms": [
+      "grabado al fuego"
+    ],
+    "example": {
+      "word": "pirograbado",
+      "text": "El marco tiene un pirograbado."
+    },
+    "exampleSynonym": {
+      "word": "grabado al fuego",
+      "text": "El marco tiene un grabado al fuego."
+    }
+  },
+  "piropear": {
+    "definition": "Decir un cumplido a alguien, a menudo sobre su aspecto.",
+    "synonyms": [
+      "decir un cumplido"
+    ],
+    "example": {
+      "word": "piropear",
+      "text": "Quiso piropear a su amiga."
+    },
+    "exampleSynonym": {
+      "word": "decir un cumplido",
+      "text": "Quiso decir un cumplido a su amiga."
+    }
+  },
+  "piropo": {
+    "definition": "Cumplido que se dice a una persona.",
+    "synonyms": [
+      "cumplido"
+    ],
+    "example": {
+      "word": "piropo",
+      "text": "Le dedicó un piropo."
+    },
+    "exampleSynonym": {
+      "word": "cumplido",
+      "text": "Le dedicó un cumplido."
+    }
+  },
+  "pirrar": {
+    "definition": "Gustar mucho algo a alguien. Se usa en «pirrarse por».",
+    "synonyms": [
+      "encanta"
+    ],
+    "example": {
+      "word": "pirra",
+      "text": "Se pirra por el chocolate."
+    },
+    "exampleSynonym": {
+      "word": "encanta",
+      "text": "Le encanta el chocolate."
+    }
+  },
+  "pisonear": {
+    "definition": "Apretar la tierra u otro material con presiones repetidas.",
+    "synonyms": [
+      "apisonar"
+    ],
+    "example": {
+      "word": "pisonear",
+      "text": "Empezaron a pisonear la tierra."
+    },
+    "exampleSynonym": {
+      "word": "apisonar",
+      "text": "Empezaron a apisonar la tierra."
+    }
+  },
+  "pispear": {
+    "definition": "Mirar algo a escondidas. Se usa de manera informal.",
+    "synonyms": [
+      "mirar a escondidas"
+    ],
+    "example": {
+      "word": "pispear",
+      "text": "Intentó pispear la conversación."
+    },
+    "exampleSynonym": {
+      "word": "mirar a escondidas",
+      "text": "Intentó mirar a escondidas lo que ocurría."
+    }
+  },
+  "pistar": {
+    "definition": "Machacar algo apretándolo con fuerza.",
+    "synonyms": [
+      "machacar"
+    ],
+    "example": {
+      "word": "pistar",
+      "text": "Hay que pistar los granos."
+    },
+    "exampleSynonym": {
+      "word": "machacar",
+      "text": "Hay que machacar los granos."
+    }
+  },
+  "pitagorico": {
+    "definition": "Relacionado con Pitágoras o sus enseñanzas.",
+    "synonyms": [
+      "de Pitágoras"
+    ],
+    "example": {
+      "word": "pitagórico",
+      "text": "Estudió el pensamiento pitagórico."
+    },
+    "exampleSynonym": {
+      "word": "de Pitágoras",
+      "text": "Estudió el pensamiento de Pitágoras."
+    }
+  },
+  "pitagorismo": {
+    "definition": "Ideas de Pitágoras y sus seguidores sobre los números y el universo.",
+    "synonyms": [
+      "escuela pitagórica"
+    ],
+    "example": {
+      "word": "pitagorismo",
+      "text": "El curso explica el pitagorismo."
+    },
+    "exampleSynonym": {
+      "word": "escuela pitagórica",
+      "text": "El curso explica la escuela pitagórica."
+    }
+  },
+  "pitar": {
+    "definition": "Silbar para mostrar desagrado hacia alguien.",
+    "synonyms": [
+      "abuchear"
+    ],
+    "example": {
+      "word": "pitar",
+      "text": "El público empezó a pitar al actor."
+    },
+    "exampleSynonym": {
+      "word": "abuchear",
+      "text": "El público empezó a abuchear al actor."
+    }
+  },
+  "pitico": {
+    "definition": "Relacionado con Apolo, dios de la antigua Grecia.",
+    "synonyms": [
+      "de Apolo"
+    ],
+    "example": {
+      "word": "pítico",
+      "text": "El texto menciona un rito pítico."
+    },
+    "exampleSynonym": {
+      "word": "de Apolo",
+      "text": "El texto menciona un rito de Apolo."
+    }
+  },
+  "pitipie": {
+    "definition": "Escala que indica la relación entre un mapa y la distancia real.",
+    "synonyms": [
+      "escala cartográfica"
+    ],
+    "example": {
+      "word": "pitipié",
+      "text": "Consultó el pitipié del mapa."
+    },
+    "exampleSynonym": {
+      "word": "escala cartográfica",
+      "text": "Consultó la escala cartográfica del mapa."
+    }
+  },
+  "pitonisa": {
+    "definition": "Mujer que transmitía los mensajes del dios Apolo en la antigua Grecia.",
+    "synonyms": [
+      "sacerdotisa de Apolo"
+    ],
+    "example": {
+      "word": "pitonisa",
+      "text": "El relato habla de una pitonisa."
+    },
+    "exampleSynonym": {
+      "word": "sacerdotisa de Apolo",
+      "text": "El relato habla de una sacerdotisa de Apolo."
+    }
+  },
+  "pitorrearse": {
+    "definition": "Burlarse de alguien. Se usa de manera informal.",
+    "synonyms": [
+      "burlarse"
+    ],
+    "example": {
+      "word": "pitorrearse",
+      "text": "No quiso pitorrearse de nadie."
+    },
+    "exampleSynonym": {
+      "word": "burlarse",
+      "text": "No quiso burlarse de nadie."
+    }
+  },
+  "pitorreo": {
+    "definition": "Burla que se hace de alguien. Se usa de manera informal.",
+    "synonyms": [
+      "burla"
+    ],
+    "example": {
+      "word": "pitorreo",
+      "text": "Aquello fue un pitorreo."
+    },
+    "exampleSynonym": {
+      "word": "burla",
+      "text": "Aquello fue una burla."
+    }
+  },
+  "pivot": {
+    "definition": "Jugador de baloncesto que juega cerca del tablero.",
+    "synonyms": [
+      "jugador central"
+    ],
+    "example": {
+      "word": "pívot",
+      "text": "El pívot pidió el balón."
+    },
+    "exampleSynonym": {
+      "word": "jugador central",
+      "text": "El jugador central pidió el balón."
+    }
+  },
+  "pivotar": {
+    "definition": "Girar sobre un punto fijo.",
+    "synonyms": [
+      "girar"
+    ],
+    "example": {
+      "word": "pivotar",
+      "text": "La pieza puede pivotar sobre el eje."
+    },
+    "exampleSynonym": {
+      "word": "girar",
+      "text": "La pieza puede girar sobre el eje."
+    }
+  },
+  "pivote": {
+    "definition": "Punta o eje que sostiene una pieza al girar.",
+    "synonyms": [
+      "eje"
+    ],
+    "example": {
+      "word": "pivote",
+      "text": "La pieza gira sobre el pivote."
+    },
+    "exampleSynonym": {
+      "word": "eje",
+      "text": "La pieza gira sobre el eje."
+    }
+  },
+  "pixel": {
+    "definition": "Punto de color más pequeño de una imagen digital.",
+    "synonyms": [
+      "elemento de imagen"
+    ],
+    "example": {
+      "word": "píxel",
+      "text": "La pantalla muestra cada píxel."
+    },
+    "exampleSynonym": {
+      "word": "elemento de imagen",
+      "text": "La pantalla muestra cada elemento de imagen."
+    }
+  },
+  "pizpirigana": {
+    "definition": "Juego infantil en que se pellizcan suavemente las manos.",
+    "synonyms": [
+      "juego de pellizcos"
+    ],
+    "example": {
+      "word": "pizpirigana",
+      "text": "Los niños jugaban a la pizpirigana."
+    },
+    "exampleSynonym": {
+      "word": "juego de pellizcos",
+      "text": "Los niños jugaban al juego de pellizcos."
+    }
+  },
+  "placidez": {
+    "definition": "Calma y tranquilidad.",
+    "synonyms": [
+      "tranquilidad"
+    ],
+    "example": {
+      "word": "placidez",
+      "text": "Disfrutó de la placidez del campo."
+    },
+    "exampleSynonym": {
+      "word": "tranquilidad",
+      "text": "Disfrutó de la tranquilidad del campo."
+    }
+  },
+  "placido": {
+    "definition": "Quieto y tranquilo.",
+    "synonyms": [
+      "sosegado"
+    ],
+    "example": {
+      "word": "plácido",
+      "text": "Fue un día plácido."
+    },
+    "exampleSynonym": {
+      "word": "sosegado",
+      "text": "Fue un día sosegado."
+    }
+  },
+  "plantel": {
+    "definition": "Grupo de personas que trabajan o participan juntas en algo.",
+    "synonyms": [
+      "equipo"
+    ],
+    "example": {
+      "word": "plantel",
+      "text": "El plantel entrenó temprano."
+    },
+    "exampleSynonym": {
+      "word": "equipo",
+      "text": "El equipo entrenó temprano."
+    }
+  },
+  "planidero": {
+    "definition": "Que expresa tristeza o ganas de llorar.",
+    "synonyms": [
+      "lastimero"
+    ],
+    "example": {
+      "word": "plañidero",
+      "text": "Habló con tono plañidero."
+    },
+    "exampleSynonym": {
+      "word": "lastimero",
+      "text": "Habló con tono lastimero."
+    }
+  },
+  "plasmar": {
+    "definition": "Dar una forma concreta a una materia.",
+    "synonyms": [
+      "modelar"
+    ],
+    "example": {
+      "word": "plasmar",
+      "text": "El artista quiso plasmar el barro."
+    },
+    "exampleSynonym": {
+      "word": "modelar",
+      "text": "El artista quiso modelar el barro."
+    }
+  },
+  "plastificar": {
+    "definition": "Cubrir algo con una lámina de plástico.",
+    "synonyms": [
+      "recubrir de plástico"
+    ],
+    "example": {
+      "word": "plastificar",
+      "text": "Van a plastificar el documento."
+    },
+    "exampleSynonym": {
+      "word": "recubrir de plástico",
+      "text": "Van a recubrir de plástico el documento."
+    }
+  },
+  "plastilina": {
+    "definition": "Masa de colores que se puede moldear con las manos.",
+    "synonyms": [
+      "pasta de modelar"
+    ],
+    "example": {
+      "word": "plastilina",
+      "text": "Hizo una figura de plastilina."
+    },
+    "exampleSynonym": {
+      "word": "pasta de modelar",
+      "text": "Hizo una figura de pasta de modelar."
+    }
+  },
+  "platanar": {
+    "definition": "Terreno donde crecen plátanos.",
+    "synonyms": [
+      "terreno de plátanos"
+    ],
+    "example": {
+      "word": "platanar",
+      "text": "Cruzaron el platanar."
+    },
+    "exampleSynonym": {
+      "word": "terreno de plátanos",
+      "text": "Cruzaron el terreno de plátanos."
+    }
+  },
+  "platelminto": {
+    "definition": "Gusano de cuerpo plano.",
+    "synonyms": [
+      "gusano plano"
+    ],
+    "example": {
+      "word": "platelminto",
+      "text": "El dibujo muestra un platelminto."
+    },
+    "exampleSynonym": {
+      "word": "gusano plano",
+      "text": "El dibujo muestra un gusano plano."
+    }
+  },
+  "platonismo": {
+    "definition": "Filosofía basada en las ideas de Platón.",
+    "synonyms": [
+      "filosofía de Platón"
+    ],
+    "example": {
+      "word": "platonismo",
+      "text": "El curso estudia el platonismo."
+    },
+    "exampleSynonym": {
+      "word": "filosofía de Platón",
+      "text": "El curso estudia la filosofía de Platón."
+    }
+  },
+  "plausibilidad": {
+    "definition": "Posibilidad de que algo parezca verdadero o razonable.",
+    "synonyms": [
+      "credibilidad"
+    ],
+    "example": {
+      "word": "plausibilidad",
+      "text": "Dudó de la plausibilidad del relato."
+    },
+    "exampleSynonym": {
+      "word": "credibilidad",
+      "text": "Dudó de la credibilidad del relato."
+    }
+  },
+  "plazoleta": {
+    "definition": "Plaza pequeña.",
+    "synonyms": [
+      "plazuela"
+    ],
+    "example": {
+      "word": "plazoleta",
+      "text": "Se sentaron en la plazoleta."
+    },
+    "exampleSynonym": {
+      "word": "plazuela",
+      "text": "Se sentaron en la plazuela."
+    }
+  },
+  "pleca": {
+    "definition": "Signo en forma de raya vertical.",
+    "synonyms": [
+      "barra vertical"
+    ],
+    "example": {
+      "word": "pleca",
+      "text": "Separó las palabras con una pleca."
+    },
+    "exampleSynonym": {
+      "word": "barra vertical",
+      "text": "Separó las palabras con una barra vertical."
+    }
+  },
+  "plegar": {
+    "definition": "Doblar algo sobre sí mismo.",
+    "synonyms": [
+      "doblar"
+    ],
+    "example": {
+      "word": "plegar",
+      "text": "Hay que plegar el papel."
+    },
+    "exampleSynonym": {
+      "word": "doblar",
+      "text": "Hay que doblar el papel."
+    }
+  },
+  "pleistoceno": {
+    "definition": "Época geológica que terminó hace unos 11 700 años.",
+    "synonyms": [
+      "época geológica"
+    ],
+    "example": {
+      "word": "pleistoceno",
+      "text": "El museo estudia el pleistoceno."
+    },
+    "exampleSynonym": {
+      "word": "época geológica",
+      "text": "El museo estudia esa época geológica."
+    }
+  },
+  "pleita": {
+    "definition": "Tira trenzada de esparto o palma para hacer cestos.",
+    "synonyms": [
+      "trenza de esparto"
+    ],
+    "example": {
+      "word": "pleita",
+      "text": "Tejió el cesto con pleita."
+    },
+    "exampleSynonym": {
+      "word": "trenza de esparto",
+      "text": "Tejió el cesto con trenza de esparto."
+    }
+  },
+  "pleitesia": {
+    "definition": "Muestra de mucho respeto o sumisión.",
+    "synonyms": [
+      "reverencia"
+    ],
+    "example": {
+      "word": "pleitesía",
+      "text": "Le rindió pleitesía."
+    },
+    "exampleSynonym": {
+      "word": "reverencia",
+      "text": "Le hizo una reverencia."
+    }
+  },
+  "pleonasmo": {
+    "definition": "Uso de palabras que repiten una idea ya expresada.",
+    "synonyms": [
+      "repetición expresiva"
+    ],
+    "example": {
+      "word": "pleonasmo",
+      "text": "«Subir arriba» es un pleonasmo."
+    },
+    "exampleSynonym": {
+      "word": "repetición expresiva",
+      "text": "«Subir arriba» es una repetición expresiva."
+    }
+  },
+  "pleurodinia": {
+    "definition": "Dolor en los músculos entre las costillas.",
+    "synonyms": [
+      "dolor intercostal"
+    ],
+    "example": {
+      "word": "pleurodinia",
+      "text": "El médico explicó la pleurodinia."
+    },
+    "exampleSynonym": {
+      "word": "dolor intercostal",
+      "text": "El médico explicó el dolor intercostal."
+    }
+  },
+  "pliego": {
+    "definition": "Documento que reúne las condiciones de un contrato o una subasta.",
+    "synonyms": [
+      "pliego de condiciones"
+    ],
+    "example": {
+      "word": "pliego",
+      "text": "Leyó el pliego de la subasta."
+    },
+    "exampleSynonym": {
+      "word": "pliego de condiciones",
+      "text": "Leyó el pliego de condiciones de la subasta."
+    }
+  },
+  "plomazo": {
+    "definition": "Persona o cosa muy pesada y molesta. Se usa de manera informal.",
+    "synonyms": [
+      "tostón"
+    ],
+    "example": {
+      "word": "plomazo",
+      "text": "La charla fue un plomazo."
+    },
+    "exampleSynonym": {
+      "word": "tostón",
+      "text": "La charla fue un tostón."
+    }
+  },
+  "plumazo": {
+    "definition": "Trazo fuerte hecho con una pluma para tachar algo.",
+    "synonyms": [
+      "raya"
+    ],
+    "example": {
+      "word": "plumazo",
+      "text": "Lo borró de un plumazo."
+    },
+    "exampleSynonym": {
+      "word": "raya",
+      "text": "Lo borró con una raya."
+    }
+  },
+  "plumin": {
+    "definition": "Punta metálica de una pluma por donde sale la tinta.",
+    "synonyms": [
+      "plumilla"
+    ],
+    "example": {
+      "word": "plumín",
+      "text": "Cambió el plumín de la pluma."
+    },
+    "exampleSynonym": {
+      "word": "plumilla",
+      "text": "Cambió la plumilla de la pluma."
+    }
+  },
+  "pluralidad": {
+    "definition": "Gran número de personas o cosas.",
+    "synonyms": [
+      "abundancia"
+    ],
+    "example": {
+      "word": "pluralidad",
+      "text": "Hay una pluralidad de opiniones."
+    },
+    "exampleSynonym": {
+      "word": "abundancia",
+      "text": "Hay una abundancia de opiniones."
+    }
+  },
+  "plurilinguismo": {
+    "definition": "Uso de varias lenguas por una persona o comunidad.",
+    "synonyms": [
+      "multilingüismo"
+    ],
+    "example": {
+      "word": "plurilingüismo",
+      "text": "El estudio trata del plurilingüismo."
+    },
+    "exampleSynonym": {
+      "word": "multilingüismo",
+      "text": "El estudio trata del multilingüismo."
+    }
+  },
+  "plutocrata": {
+    "definition": "Persona rica que influye en el gobierno gracias a su dinero.",
+    "synonyms": [
+      "persona poderosa y rica"
+    ],
+    "example": {
+      "word": "plutócrata",
+      "text": "El texto describe a un plutócrata."
+    },
+    "exampleSynonym": {
+      "word": "persona poderosa y rica",
+      "text": "El texto describe a una persona poderosa y rica."
+    }
+  },
+  "pocillo": {
+    "definition": "Taza pequeña de loza, usada a menudo para beber chocolate.",
+    "synonyms": [
+      "taza pequeña"
+    ],
+    "example": {
+      "word": "pocillo",
+      "text": "Tomó chocolate en un pocillo."
+    },
+    "exampleSynonym": {
+      "word": "taza pequeña",
+      "text": "Tomó chocolate en una taza pequeña."
+    }
+  },
+  "podenco": {
+    "definition": "Perro de hocico puntiagudo y olfato muy desarrollado.",
+    "synonyms": [
+      "perro de caza"
+    ],
+    "example": {
+      "word": "podenco",
+      "text": "El podenco olfateó el camino."
+    },
+    "exampleSynonym": {
+      "word": "perro de caza",
+      "text": "El perro de caza olfateó el camino."
+    }
+  },
+  "podologo": {
+    "definition": "Profesional de salud que trata problemas de los pies.",
+    "synonyms": [
+      "especialista de los pies"
+    ],
+    "example": {
+      "word": "podólogo",
+      "text": "Pidió cita con el podólogo."
+    },
+    "exampleSynonym": {
+      "word": "especialista de los pies",
+      "text": "Pidió cita con el especialista de los pies."
+    }
+  },
+  "polca": {
+    "definition": "Baile de pasos rápidos nacido en Europa central.",
+    "synonyms": [
+      "danza centroeuropea"
+    ],
+    "example": {
+      "word": "polca",
+      "text": "Bailaron una polca."
+    },
+    "exampleSynonym": {
+      "word": "danza centroeuropea",
+      "text": "Bailaron una danza centroeuropea."
+    }
+  },
+  "polder": {
+    "definition": "Terreno bajo protegido del agua por diques y canales.",
+    "synonyms": [
+      "terreno desecado"
+    ],
+    "example": {
+      "word": "pólder",
+      "text": "El pueblo creció en un pólder."
+    },
+    "exampleSynonym": {
+      "word": "terreno desecado",
+      "text": "El pueblo creció en un terreno desecado."
+    }
+  },
+  "policromia": {
+    "definition": "Uso de varios colores en una obra o decoración.",
+    "synonyms": [
+      "uso de varios colores"
+    ],
+    "example": {
+      "word": "policromía",
+      "text": "Destaca la policromía del mural."
+    },
+    "exampleSynonym": {
+      "word": "uso de varios colores",
+      "text": "Destaca el uso de varios colores del mural."
+    }
+  },
+  "polideportivo": {
+    "definition": "Lugar donde se practican varios deportes.",
+    "synonyms": [
+      "centro deportivo"
+    ],
+    "example": {
+      "word": "polideportivo",
+      "text": "Abrieron un polideportivo."
+    },
+    "exampleSynonym": {
+      "word": "centro deportivo",
+      "text": "Abrieron un centro deportivo."
+    }
+  },
+  "polifonico": {
+    "definition": "Dicho de la música que combina varias voces distintas.",
+    "synonyms": [
+      "a varias voces"
+    ],
+    "example": {
+      "word": "polifónico",
+      "text": "Escuchó un coro polifónico."
+    },
+    "exampleSynonym": {
+      "word": "a varias voces",
+      "text": "Escuchó un coro a varias voces."
+    }
+  },
+  "poligenismo": {
+    "definition": "Teoría que propone varios orígenes para la humanidad.",
+    "synonyms": [
+      "teoría de varios orígenes"
+    ],
+    "example": {
+      "word": "poligenismo",
+      "text": "El libro analiza el poligenismo."
+    },
+    "exampleSynonym": {
+      "word": "teoría de varios orígenes",
+      "text": "El libro analiza la teoría de varios orígenes."
+    }
+  },
+  "poligrafia": {
+    "definition": "Registro de varias señales del cuerpo mediante un aparato.",
+    "synonyms": [
+      "registro fisiológico múltiple"
+    ],
+    "example": {
+      "word": "poligrafía",
+      "text": "El informe describe la poligrafía."
+    },
+    "exampleSynonym": {
+      "word": "registro fisiológico múltiple",
+      "text": "El informe describe el registro fisiológico múltiple."
+    }
+  },
+  "polimatia": {
+    "definition": "Conocimiento de muchas materias distintas.",
+    "synonyms": [
+      "erudición"
+    ],
+    "example": {
+      "word": "polimatía",
+      "text": "El autor destacó por su polimatía."
+    },
+    "exampleSynonym": {
+      "word": "erudición",
+      "text": "El autor destacó por su erudición."
+    }
+  },
+  "polinizador": {
+    "definition": "Ser vivo que lleva polen entre flores y ayuda a formar semillas.",
+    "synonyms": [
+      "transportador de polen"
+    ],
+    "example": {
+      "word": "polinizador",
+      "text": "La abeja es un polinizador."
+    },
+    "exampleSynonym": {
+      "word": "transportador de polen",
+      "text": "La abeja es un transportador de polen."
+    }
+  },
+  "polipasto": {
+    "definition": "Sistema de poleas que permite levantar cargas con menos fuerza.",
+    "synonyms": [
+      "aparejo de poleas"
+    ],
+    "example": {
+      "word": "polipasto",
+      "text": "Usaron un polipasto para elevar la carga."
+    },
+    "exampleSynonym": {
+      "word": "aparejo de poleas",
+      "text": "Usaron un aparejo de poleas para elevar la carga."
+    }
+  },
+  "poliptico": {
+    "definition": "Obra de arte formada por varios paneles.",
+    "synonyms": [
+      "retablo de varios paneles"
+    ],
+    "example": {
+      "word": "políptico",
+      "text": "El museo expone un políptico."
+    },
+    "exampleSynonym": {
+      "word": "retablo de varios paneles",
+      "text": "El museo expone un retablo de varios paneles."
+    }
+  },
+  "polisindeton": {
+    "definition": "Repetición intencional de conjunciones para dar énfasis.",
+    "synonyms": [
+      "repetición de conjunciones"
+    ],
+    "example": {
+      "word": "polisíndeton",
+      "text": "El poema usa un polisíndeton."
+    },
+    "exampleSynonym": {
+      "word": "repetición de conjunciones",
+      "text": "El poema usa una repetición de conjunciones."
+    }
+  },
+  "politecnico": {
+    "definition": "Relacionado con varias áreas técnicas.",
+    "synonyms": [
+      "de varias áreas técnicas"
+    ],
+    "example": {
+      "word": "politécnico",
+      "text": "Estudia en un centro politécnico."
+    },
+    "exampleSynonym": {
+      "word": "de varias áreas técnicas",
+      "text": "Estudia en un centro de varias áreas técnicas."
+    }
+  },
+  "politeismo": {
+    "definition": "Creencia en la existencia de varios dioses.",
+    "synonyms": [
+      "creencia en muchos dioses"
+    ],
+    "example": {
+      "word": "politeísmo",
+      "text": "El libro estudia el politeísmo."
+    },
+    "exampleSynonym": {
+      "word": "creencia en muchos dioses",
+      "text": "El libro estudia la creencia en muchos dioses."
+    }
+  },
+  "politiquear": {
+    "definition": "Hacer maniobras políticas por interés propio. Se usa de manera informal.",
+    "synonyms": [
+      "maniobrar en política"
+    ],
+    "example": {
+      "word": "politiquear",
+      "text": "Dejó de politiquear."
+    },
+    "exampleSynonym": {
+      "word": "maniobrar en política",
+      "text": "Dejó de maniobrar en política."
+    }
+  },
+  "politiqueo": {
+    "definition": "Maniobras políticas hechas por interés propio. Se usa de manera informal.",
+    "synonyms": [
+      "intriga política"
+    ],
+    "example": {
+      "word": "politiqueo",
+      "text": "Criticó el politiqueo local."
+    },
+    "exampleSynonym": {
+      "word": "intriga política",
+      "text": "Criticó la intriga política local."
+    }
+  },
+  "politologo": {
+    "definition": "Persona que estudia la política y sus sistemas.",
+    "synonyms": [
+      "experto en política"
+    ],
+    "example": {
+      "word": "politólogo",
+      "text": "El politólogo presentó el estudio."
+    },
+    "exampleSynonym": {
+      "word": "experto en política",
+      "text": "El experto en política presentó el estudio."
+    }
+  },
+  "polucionar": {
+    "definition": "Contaminar el aire, el agua o el suelo.",
+    "synonyms": [
+      "contaminar"
+    ],
+    "example": {
+      "word": "polucionar",
+      "text": "El humo puede polucionar el aire."
+    },
+    "exampleSynonym": {
+      "word": "contaminar",
+      "text": "El humo puede contaminar el aire."
+    }
+  },
+  "polvillo": {
+    "definition": "Polvo muy fino o poca cantidad de polvo.",
+    "synonyms": [
+      "polvo fino"
+    ],
+    "example": {
+      "word": "polvillo",
+      "text": "Quedó un polvillo en la mesa."
+    },
+    "exampleSynonym": {
+      "word": "polvo fino",
+      "text": "Quedó un polvo fino en la mesa."
+    }
+  },
+  "polvorizar": {
+    "definition": "Convertir algo en polvo muy fino.",
+    "synonyms": [
+      "pulverizar"
+    ],
+    "example": {
+      "word": "polvorizar",
+      "text": "La máquina puede polvorizar la piedra."
+    },
+    "exampleSynonym": {
+      "word": "pulverizar",
+      "text": "La máquina puede pulverizar la piedra."
+    }
+  },
+  "pomez": {
+    "definition": "Piedra volcánica ligera y llena de pequeños huecos.",
+    "synonyms": [
+      "piedra pómez"
+    ],
+    "example": {
+      "word": "pómez",
+      "text": "Encontró una piedra de pómez."
+    },
+    "exampleSynonym": {
+      "word": "piedra pómez",
+      "text": "Encontró una piedra pómez."
+    }
+  },
+  "ponchada": {
+    "definition": "Pinchazo que hace perder aire a un objeto inflable.",
+    "synonyms": [
+      "pinchazo"
+    ],
+    "example": {
+      "word": "ponchada",
+      "text": "La rueda sufrió una ponchada."
+    },
+    "exampleSynonym": {
+      "word": "pinchazo",
+      "text": "La rueda sufrió un pinchazo."
+    }
+  }
+}
