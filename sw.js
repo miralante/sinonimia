@@ -27,7 +27,7 @@
    ============================================================ */
 importScripts('./js/dictionary-data.js');
 
-var VERSION = 'sinonimia-v7071';
+var VERSION = 'sinonimia-v7072';
 
 var FILES = [
   './',

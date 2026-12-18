@@ -1,0 +1,1402 @@
+{
+  "mineralogia": {
+    "definition": "Ciencia que estudia los minerales y sus propiedades.",
+    "synonyms": [
+      "estudio de los minerales"
+    ],
+    "example": {
+      "word": "mineralogía",
+      "text": "Estudia mineralogía."
+    },
+    "exampleSynonym": {
+      "word": "estudio de los minerales",
+      "text": "Estudia el estudio de los minerales."
+    }
+  },
+  "miniar": {
+    "definition": "Decorar un texto con dibujos pequeños.",
+    "synonyms": [
+      "ilustrar con miniaturas"
+    ],
+    "example": {
+      "word": "miniar",
+      "text": "Aprendió a miniar manuscritos."
+    },
+    "exampleSynonym": {
+      "word": "ilustrar con miniaturas",
+      "text": "Aprendió a ilustrar con miniaturas los manuscritos."
+    }
+  },
+  "ministrar": {
+    "definition": "Ejercer un oficio o una función.",
+    "synonyms": [
+      "ejercer"
+    ],
+    "example": {
+      "word": "ministrar",
+      "text": "Le tocaba ministrar justicia."
+    },
+    "exampleSynonym": {
+      "word": "ejercer",
+      "text": "Le tocaba ejercer la justicia."
+    }
+  },
+  "minoico": {
+    "definition": "Relacionado con el antiguo pueblo de Creta.",
+    "synonyms": [
+      "de la antigua Creta"
+    ],
+    "example": {
+      "word": "minoico",
+      "text": "Visitó un palacio minoico."
+    },
+    "exampleSynonym": {
+      "word": "de la antigua Creta",
+      "text": "Visitó un palacio de la antigua Creta."
+    }
+  },
+  "minucia": {
+    "definition": "Detalle muy pequeño y poco importante.",
+    "synonyms": [
+      "nimiedad"
+    ],
+    "example": {
+      "word": "minucia",
+      "text": "Discutieron por una minucia."
+    },
+    "exampleSynonym": {
+      "word": "nimiedad",
+      "text": "Discutieron por una nimiedad."
+    }
+  },
+  "minuciosidad": {
+    "definition": "Cuidado al prestar atención a detalles pequeños.",
+    "synonyms": [
+      "esmero"
+    ],
+    "example": {
+      "word": "minuciosidad",
+      "text": "Trabajó con minuciosidad."
+    },
+    "exampleSynonym": {
+      "word": "esmero",
+      "text": "Trabajó con esmero."
+    }
+  },
+  "minuta": {
+    "definition": "Borrador de un contrato u otro documento legal.",
+    "synonyms": [
+      "borrador"
+    ],
+    "example": {
+      "word": "minuta",
+      "text": "Revisó la minuta del contrato."
+    },
+    "exampleSynonym": {
+      "word": "borrador",
+      "text": "Revisó el borrador del contrato."
+    }
+  },
+  "minutero": {
+    "definition": "Aguja del reloj que señala los minutos.",
+    "synonyms": [
+      "indicador de minutos"
+    ],
+    "example": {
+      "word": "minutero",
+      "text": "El minutero avanzó despacio."
+    },
+    "exampleSynonym": {
+      "word": "indicador de minutos",
+      "text": "El indicador de minutos avanzó despacio."
+    }
+  },
+  "mioceno": {
+    "definition": "Época geológica que terminó hace unos cinco millones de años.",
+    "synonyms": [
+      "época miocena"
+    ],
+    "example": {
+      "word": "mioceno",
+      "text": "El libro describe el mioceno."
+    },
+    "exampleSynonym": {
+      "word": "época miocena",
+      "text": "El libro describe la época miocena."
+    }
+  },
+  "miriada": {
+    "definition": "Cantidad enorme de algo.",
+    "synonyms": [
+      "multitud"
+    ],
+    "example": {
+      "word": "miríada",
+      "text": "Vieron una miríada de estrellas."
+    },
+    "exampleSynonym": {
+      "word": "multitud",
+      "text": "Vieron una multitud de estrellas."
+    }
+  },
+  "mirificar": {
+    "definition": "Ensalzar algo o hacerlo parecer admirable.",
+    "synonyms": [
+      "ensalzar"
+    ],
+    "example": {
+      "word": "mirificar",
+      "text": "El poeta quiso mirificar al héroe."
+    },
+    "exampleSynonym": {
+      "word": "ensalzar",
+      "text": "El poeta quiso ensalzar al héroe."
+    }
+  },
+  "mirinaque": {
+    "definition": "Armazón interior que daba volumen a las faldas.",
+    "synonyms": [
+      "crinolina"
+    ],
+    "example": {
+      "word": "mirinaque",
+      "text": "La falda llevaba un mirinaque."
+    },
+    "exampleSynonym": {
+      "word": "crinolina",
+      "text": "La falda llevaba una crinolina."
+    }
+  },
+  "mirtidano": {
+    "definition": "Brote que nace al pie de un mirto.",
+    "synonyms": [
+      "brote de mirto"
+    ],
+    "example": {
+      "word": "mirtidano",
+      "text": "Creció un mirtidano junto al tronco."
+    },
+    "exampleSynonym": {
+      "word": "brote de mirto",
+      "text": "Creció un brote de mirto junto al tronco."
+    }
+  },
+  "misal": {
+    "definition": "Libro con las oraciones y textos de la misa.",
+    "synonyms": [
+      "libro de misa"
+    ],
+    "example": {
+      "word": "misal",
+      "text": "Abrió el misal."
+    },
+    "exampleSynonym": {
+      "word": "libro de misa",
+      "text": "Abrió el libro de misa."
+    }
+  },
+  "misantropia": {
+    "definition": "Rechazo al trato con otras personas.",
+    "synonyms": [
+      "insociabilidad"
+    ],
+    "example": {
+      "word": "misantropía",
+      "text": "El relato describe su misantropía."
+    },
+    "exampleSynonym": {
+      "word": "insociabilidad",
+      "text": "El relato describe su insociabilidad."
+    }
+  },
+  "miscelanea": {
+    "definition": "Mezcla de cosas distintas.",
+    "synonyms": [
+      "mezcla variada"
+    ],
+    "example": {
+      "word": "miscelánea",
+      "text": "El libro es una miscelánea."
+    },
+    "exampleSynonym": {
+      "word": "mezcla variada",
+      "text": "El libro es una mezcla variada."
+    }
+  },
+  "miserear": {
+    "definition": "Gastar con poca generosidad.",
+    "synonyms": [
+      "ser mezquino"
+    ],
+    "example": {
+      "word": "miserear",
+      "text": "No quería miserear con sus amigos."
+    },
+    "exampleSynonym": {
+      "word": "ser mezquino",
+      "text": "No quería ser mezquino con sus amigos."
+    }
+  },
+  "misionar": {
+    "definition": "Predicar durante una misión religiosa.",
+    "synonyms": [
+      "predicar"
+    ],
+    "example": {
+      "word": "misionar",
+      "text": "Salieron a misionar por la región."
+    },
+    "exampleSynonym": {
+      "word": "predicar",
+      "text": "Salieron a predicar por la región."
+    }
+  },
+  "mismidad": {
+    "definition": "Condición de ser uno mismo.",
+    "synonyms": [
+      "identidad propia"
+    ],
+    "example": {
+      "word": "mismidad",
+      "text": "El ensayo trata de la mismidad."
+    },
+    "exampleSynonym": {
+      "word": "identidad propia",
+      "text": "El ensayo trata de la identidad propia."
+    }
+  },
+  "misoneismo": {
+    "definition": "Rechazo a las novedades.",
+    "synonyms": [
+      "rechazo a lo nuevo"
+    ],
+    "example": {
+      "word": "misoneísmo",
+      "text": "El libro critica el misoneísmo."
+    },
+    "exampleSynonym": {
+      "word": "rechazo a lo nuevo",
+      "text": "El libro critica el rechazo a lo nuevo."
+    }
+  },
+  "mistificar": {
+    "definition": "Engañar a alguien.",
+    "synonyms": [
+      "engañar"
+    ],
+    "example": {
+      "word": "mistificar",
+      "text": "Intentó mistificar al lector."
+    },
+    "exampleSynonym": {
+      "word": "engañar",
+      "text": "Intentó engañar al lector."
+    }
+  },
+  "mitificar": {
+    "definition": "Convertir algo en mito o idealizarlo.",
+    "synonyms": [
+      "idealizar"
+    ],
+    "example": {
+      "word": "mitificar",
+      "text": "La novela pudo mitificar al personaje."
+    },
+    "exampleSynonym": {
+      "word": "idealizar",
+      "text": "La novela pudo idealizar al personaje."
+    }
+  },
+  "mitocondria": {
+    "definition": "Parte de la célula que ayuda a producir energía.",
+    "synonyms": [
+      "parte de la célula"
+    ],
+    "example": {
+      "word": "mitocondria",
+      "text": "El dibujo muestra una mitocondria."
+    },
+    "exampleSynonym": {
+      "word": "parte de la célula",
+      "text": "El dibujo muestra una parte de la célula."
+    }
+  },
+  "mitomania": {
+    "definition": "Tendencia a inventar o exagerar lo que se cuenta.",
+    "synonyms": [
+      "tendencia a mentir"
+    ],
+    "example": {
+      "word": "mitomanía",
+      "text": "El texto habla de la mitomanía."
+    },
+    "exampleSynonym": {
+      "word": "tendencia a mentir",
+      "text": "El texto habla de la tendencia a mentir."
+    }
+  },
+  "mitomano": {
+    "definition": "Que tiende a inventar historias o exagerarlas.",
+    "synonyms": [
+      "mentiroso"
+    ],
+    "example": {
+      "word": "mitómano",
+      "text": "El relato describe a un mitómano."
+    },
+    "exampleSynonym": {
+      "word": "mentiroso",
+      "text": "El relato describe a un mentiroso."
+    }
+  },
+  "mitral": {
+    "definition": "Relacionado con la mitra de un obispo.",
+    "synonyms": [
+      "de la mitra"
+    ],
+    "example": {
+      "word": "mitral",
+      "text": "El dibujo muestra un adorno mitral."
+    },
+    "exampleSynonym": {
+      "word": "de la mitra",
+      "text": "El dibujo muestra un adorno de la mitra."
+    }
+  },
+  "mixtion": {
+    "definition": "Color violeta usado en algunos escudos.",
+    "synonyms": [
+      "color violeta"
+    ],
+    "example": {
+      "word": "mixtión",
+      "text": "El escudo lleva mixtión."
+    },
+    "exampleSynonym": {
+      "word": "color violeta",
+      "text": "El escudo lleva color violeta."
+    }
+  },
+  "mnemotecnia": {
+    "definition": "Técnica que ayuda a recordar información.",
+    "synonyms": [
+      "técnica para recordar"
+    ],
+    "example": {
+      "word": "mnemotecnia",
+      "text": "Aprendió una mnemotecnia."
+    },
+    "exampleSynonym": {
+      "word": "técnica para recordar",
+      "text": "Aprendió una técnica para recordar."
+    }
+  },
+  "mnemotecnica": {
+    "definition": "Técnica que ayuda a recordar mediante asociaciones.",
+    "synonyms": [
+      "mnemotecnia"
+    ],
+    "example": {
+      "word": "mnemotécnica",
+      "text": "Usó una mnemotécnica en clase."
+    },
+    "exampleSynonym": {
+      "word": "mnemotecnia",
+      "text": "Usó una mnemotecnia en clase."
+    }
+  },
+  "mnemotecnico": {
+    "definition": "Relacionado con las técnicas para recordar.",
+    "synonyms": [
+      "de memoria"
+    ],
+    "example": {
+      "word": "mnemotécnico",
+      "text": "Aprendió un recurso mnemotécnico."
+    },
+    "exampleSynonym": {
+      "word": "de memoria",
+      "text": "Aprendió un recurso de memoria."
+    }
+  },
+  "mocarabe": {
+    "definition": "Adorno de una bóveda con piezas colgantes.",
+    "synonyms": [
+      "adorno de bóveda"
+    ],
+    "example": {
+      "word": "mocárabe",
+      "text": "El techo tiene un mocárabe."
+    },
+    "exampleSynonym": {
+      "word": "adorno de bóveda",
+      "text": "El techo tiene un adorno de bóveda."
+    }
+  },
+  "mocear": {
+    "definition": "Hacer vida de joven, a menudo con aventuras amorosas.",
+    "synonyms": [
+      "vivir aventuras amorosas"
+    ],
+    "example": {
+      "word": "mocear",
+      "text": "El relato habla de mocear."
+    },
+    "exampleSynonym": {
+      "word": "vivir aventuras amorosas",
+      "text": "El relato habla de vivir aventuras amorosas."
+    }
+  },
+  "mocedad": {
+    "definition": "Etapa de la juventud.",
+    "synonyms": [
+      "juventud"
+    ],
+    "example": {
+      "word": "mocedad",
+      "text": "Recordó su mocedad."
+    },
+    "exampleSynonym": {
+      "word": "juventud",
+      "text": "Recordó su juventud."
+    }
+  },
+  "moceton": {
+    "definition": "Joven alto y corpulento.",
+    "synonyms": [
+      "joven corpulento"
+    ],
+    "example": {
+      "word": "mocetón",
+      "text": "El mocetón llevaba la cesta."
+    },
+    "exampleSynonym": {
+      "word": "joven corpulento",
+      "text": "El joven corpulento llevaba la cesta."
+    }
+  },
+  "mocosuena": {
+    "definition": "Atendiendo solo al sonido de las palabras.",
+    "synonyms": [
+      "por el sonido"
+    ],
+    "example": {
+      "word": "mocosuena",
+      "text": "El texto juega con palabras a mocosuena."
+    },
+    "exampleSynonym": {
+      "word": "por el sonido",
+      "text": "El texto juega con palabras por el sonido."
+    }
+  },
+  "modal": {
+    "definition": "Relacionado con el modo de algo.",
+    "synonyms": [
+      "del modo"
+    ],
+    "example": {
+      "word": "modal",
+      "text": "Estudia el valor modal del verbo."
+    },
+    "exampleSynonym": {
+      "word": "del modo",
+      "text": "Estudia el valor del modo del verbo."
+    }
+  },
+  "modalidad": {
+    "definition": "Modo particular en que se presenta algo.",
+    "synonyms": [
+      "tipo"
+    ],
+    "example": {
+      "word": "modalidad",
+      "text": "Eligió la modalidad presencial."
+    },
+    "exampleSynonym": {
+      "word": "tipo",
+      "text": "Eligió el tipo presencial."
+    }
+  },
+  "moderar": {
+    "definition": "Reducir la intensidad o evitar un exceso.",
+    "synonyms": [
+      "contener"
+    ],
+    "example": {
+      "word": "moderar",
+      "text": "Intentó moderar su entusiasmo."
+    },
+    "exampleSynonym": {
+      "word": "contener",
+      "text": "Intentó contener su entusiasmo."
+    }
+  },
+  "modernizador": {
+    "definition": "Que impulsa cambios para hacer algo más moderno.",
+    "synonyms": [
+      "renovador"
+    ],
+    "example": {
+      "word": "modernizador",
+      "text": "Fue un político modernizador."
+    },
+    "exampleSynonym": {
+      "word": "renovador",
+      "text": "Fue un político renovador."
+    }
+  },
+  "modernizar": {
+    "definition": "Hacer que algo sea más moderno.",
+    "synonyms": [
+      "actualizar"
+    ],
+    "example": {
+      "word": "modernizar",
+      "text": "Quieren modernizar el edificio."
+    },
+    "exampleSynonym": {
+      "word": "actualizar",
+      "text": "Quieren actualizar el edificio."
+    }
+  },
+  "modisto": {
+    "definition": "Hombre que diseña prendas de vestir.",
+    "synonyms": [
+      "diseñador de moda"
+    ],
+    "example": {
+      "word": "modisto",
+      "text": "El modisto presentó su colección."
+    },
+    "exampleSynonym": {
+      "word": "diseñador de moda",
+      "text": "El diseñador de moda presentó su colección."
+    }
+  },
+  "modular": {
+    "definition": "Ajustar partes de algo para cambiar el resultado.",
+    "synonyms": [
+      "ajustar"
+    ],
+    "example": {
+      "word": "modular",
+      "text": "Quiso modular su voz."
+    },
+    "exampleSynonym": {
+      "word": "ajustar",
+      "text": "Quiso ajustar su voz."
+    }
+  },
+  "moer": {
+    "definition": "Tela brillante con dibujos ondulados.",
+    "synonyms": [
+      "muaré"
+    ],
+    "example": {
+      "word": "moer",
+      "text": "El vestido es de moer."
+    },
+    "exampleSynonym": {
+      "word": "muaré",
+      "text": "El vestido es de muaré."
+    }
+  },
+  "mofa": {
+    "definition": "Burla dirigida a alguien o algo.",
+    "synonyms": [
+      "burla"
+    ],
+    "example": {
+      "word": "mofa",
+      "text": "Se rio de aquella mofa."
+    },
+    "exampleSynonym": {
+      "word": "burla",
+      "text": "Se rio de aquella burla."
+    }
+  },
+  "moheda": {
+    "definition": "Monte con muchas jaras y matorrales.",
+    "synonyms": [
+      "jaral"
+    ],
+    "example": {
+      "word": "moheda",
+      "text": "Cruzaron la moheda."
+    },
+    "exampleSynonym": {
+      "word": "jaral",
+      "text": "Cruzaron el jaral."
+    }
+  },
+  "mohin": {
+    "definition": "Gesto de disgusto o tristeza en la cara.",
+    "synonyms": [
+      "mueca"
+    ],
+    "example": {
+      "word": "mohín",
+      "text": "Hizo un mohín al probarlo."
+    },
+    "exampleSynonym": {
+      "word": "mueca",
+      "text": "Hizo una mueca al probarlo."
+    }
+  },
+  "mojicon": {
+    "definition": "Bollo dulce que suele tomarse con chocolate.",
+    "synonyms": [
+      "bizcocho"
+    ],
+    "example": {
+      "word": "mojicón",
+      "text": "Comió un mojicón con chocolate."
+    },
+    "exampleSynonym": {
+      "word": "bizcocho",
+      "text": "Comió un bizcocho con chocolate."
+    }
+  },
+  "mojiganga": {
+    "definition": "Obra teatral breve y cómica con personajes extravagantes.",
+    "synonyms": [
+      "farsa teatral"
+    ],
+    "example": {
+      "word": "mojiganga",
+      "text": "Representaron una mojiganga."
+    },
+    "exampleSynonym": {
+      "word": "farsa teatral",
+      "text": "Representaron una farsa teatral."
+    }
+  },
+  "mojigateria": {
+    "definition": "Actitud de quien aparenta una moral muy estricta.",
+    "synonyms": [
+      "falsa rectitud"
+    ],
+    "example": {
+      "word": "mojigatería",
+      "text": "Criticó su mojigatería."
+    },
+    "exampleSynonym": {
+      "word": "falsa rectitud",
+      "text": "Criticó su falsa rectitud."
+    }
+  },
+  "moldeo": {
+    "definition": "Proceso de dar forma a un material con un molde.",
+    "synonyms": [
+      "uso de moldes"
+    ],
+    "example": {
+      "word": "moldeo",
+      "text": "El taller domina el moldeo."
+    },
+    "exampleSynonym": {
+      "word": "uso de moldes",
+      "text": "El taller domina el uso de moldes."
+    }
+  },
+  "molejon": {
+    "definition": "Piedra giratoria que sirve para afilar.",
+    "synonyms": [
+      "piedra de amolar"
+    ],
+    "example": {
+      "word": "molejón",
+      "text": "El taller conserva un molejón."
+    },
+    "exampleSynonym": {
+      "word": "piedra de amolar",
+      "text": "El taller conserva una piedra de amolar."
+    }
+  },
+  "molibdeno": {
+    "definition": "Metal de símbolo Mo usado en algunas aleaciones.",
+    "synonyms": [
+      "metal Mo"
+    ],
+    "example": {
+      "word": "molibdeno",
+      "text": "La muestra contiene molibdeno."
+    },
+    "exampleSynonym": {
+      "word": "metal Mo",
+      "text": "La muestra contiene el metal Mo."
+    }
+  },
+  "molicie": {
+    "definition": "Gusto excesivo por la comodidad y la pereza.",
+    "synonyms": [
+      "indolencia"
+    ],
+    "example": {
+      "word": "molicie",
+      "text": "El texto critica la molicie."
+    },
+    "exampleSynonym": {
+      "word": "indolencia",
+      "text": "El texto critica la indolencia."
+    }
+  },
+  "molla": {
+    "definition": "Parte blanda y carnosa de la carne.",
+    "synonyms": [
+      "pulpa"
+    ],
+    "example": {
+      "word": "molla",
+      "text": "Separó la molla del hueso."
+    },
+    "exampleSynonym": {
+      "word": "pulpa",
+      "text": "Separó la pulpa del hueso."
+    }
+  },
+  "molledo": {
+    "definition": "Parte carnosa y redonda de un brazo o una pierna.",
+    "synonyms": [
+      "parte carnosa"
+    ],
+    "example": {
+      "word": "molledo",
+      "text": "Le dolía el molledo del brazo."
+    },
+    "exampleSynonym": {
+      "word": "parte carnosa",
+      "text": "Le dolía la parte carnosa del brazo."
+    }
+  },
+  "molleta": {
+    "definition": "Torta de pan hecha con harina fina.",
+    "synonyms": [
+      "torta de pan"
+    ],
+    "example": {
+      "word": "molleta",
+      "text": "Compró una molleta."
+    },
+    "exampleSynonym": {
+      "word": "torta de pan",
+      "text": "Compró una torta de pan."
+    }
+  },
+  "mollete": {
+    "definition": "Panecillo blanco, blando y poco cocido.",
+    "synonyms": [
+      "panecillo"
+    ],
+    "example": {
+      "word": "mollete",
+      "text": "Desayunó un mollete."
+    },
+    "exampleSynonym": {
+      "word": "panecillo",
+      "text": "Desayunó un panecillo."
+    }
+  },
+  "molletudo": {
+    "definition": "De carrillos grandes y carnosos.",
+    "synonyms": [
+      "cachetón"
+    ],
+    "example": {
+      "word": "molletudo",
+      "text": "El dibujo muestra un rostro molletudo."
+    },
+    "exampleSynonym": {
+      "word": "cachetón",
+      "text": "El dibujo muestra un rostro cachetón."
+    }
+  },
+  "mollina": {
+    "definition": "Lluvia muy fina.",
+    "synonyms": [
+      "llovizna"
+    ],
+    "example": {
+      "word": "mollina",
+      "text": "Cayó una mollina al amanecer."
+    },
+    "exampleSynonym": {
+      "word": "llovizna",
+      "text": "Cayó una llovizna al amanecer."
+    }
+  },
+  "mollizna": {
+    "definition": "Lluvia muy fina y ligera.",
+    "synonyms": [
+      "llovizna"
+    ],
+    "example": {
+      "word": "mollizna",
+      "text": "Empezó una mollizna."
+    },
+    "exampleSynonym": {
+      "word": "llovizna",
+      "text": "Empezó una llovizna."
+    }
+  },
+  "molliznear": {
+    "definition": "Llover con gotas muy finas.",
+    "synonyms": [
+      "lloviznar"
+    ],
+    "example": {
+      "word": "molliznear",
+      "text": "Empezó a molliznear al salir."
+    },
+    "exampleSynonym": {
+      "word": "lloviznar",
+      "text": "Empezó a lloviznar al salir."
+    }
+  },
+  "momeador": {
+    "definition": "Persona que hace gestos o muecas.",
+    "synonyms": [
+      "gesticulador"
+    ],
+    "example": {
+      "word": "momeador",
+      "text": "El relato presenta a un momeador."
+    },
+    "exampleSynonym": {
+      "word": "gesticulador",
+      "text": "El relato presenta a un gesticulador."
+    }
+  },
+  "momear": {
+    "definition": "Hacer gestos o muecas, a menudo para burlarse.",
+    "synonyms": [
+      "hacer muecas"
+    ],
+    "example": {
+      "word": "momear",
+      "text": "Empezó a momear ante el espejo."
+    },
+    "exampleSynonym": {
+      "word": "hacer muecas",
+      "text": "Empezó a hacer muecas ante el espejo."
+    }
+  },
+  "momificar": {
+    "definition": "Convertir un cuerpo muerto en momia.",
+    "synonyms": [
+      "convertir en momia"
+    ],
+    "example": {
+      "word": "momificar",
+      "text": "El museo explica cómo se puede momificar un cuerpo."
+    },
+    "exampleSynonym": {
+      "word": "convertir en momia",
+      "text": "El museo explica cómo convertir en momia un cuerpo."
+    }
+  },
+  "monacal": {
+    "definition": "Relacionado con los monjes.",
+    "synonyms": [
+      "de los monjes"
+    ],
+    "example": {
+      "word": "monacal",
+      "text": "Visitó la comunidad monacal."
+    },
+    "exampleSynonym": {
+      "word": "de los monjes",
+      "text": "Visitó la comunidad de los monjes."
+    }
+  },
+  "monarquico": {
+    "definition": "Relacionado con un monarca o la monarquía.",
+    "synonyms": [
+      "de la monarquía"
+    ],
+    "example": {
+      "word": "monárquico",
+      "text": "Estudia el sistema monárquico."
+    },
+    "exampleSynonym": {
+      "word": "de la monarquía",
+      "text": "Estudia el sistema de la monarquía."
+    }
+  },
+  "monastico": {
+    "definition": "Relacionado con los monjes o su vida religiosa.",
+    "synonyms": [
+      "de los monjes"
+    ],
+    "example": {
+      "word": "monástico",
+      "text": "Visitó un edificio monástico."
+    },
+    "exampleSynonym": {
+      "word": "de los monjes",
+      "text": "Visitó un edificio de los monjes."
+    }
+  },
+  "mondadientes": {
+    "definition": "Palillo para quitar restos de comida entre los dientes.",
+    "synonyms": [
+      "palillo"
+    ],
+    "example": {
+      "word": "mondadientes",
+      "text": "Pidió un mondadientes."
+    },
+    "exampleSynonym": {
+      "word": "palillo",
+      "text": "Pidió un palillo."
+    }
+  },
+  "mondar": {
+    "definition": "Quitar la piel o las partes sobrantes de algo.",
+    "synonyms": [
+      "pelar"
+    ],
+    "example": {
+      "word": "mondar",
+      "text": "Hay que mondar las patatas."
+    },
+    "exampleSynonym": {
+      "word": "pelar",
+      "text": "Hay que pelar las patatas."
+    }
+  },
+  "mondrigo": {
+    "definition": "Persona despreciable. Se usa como insulto.",
+    "synonyms": [
+      "mala persona"
+    ],
+    "example": {
+      "word": "mondrigo",
+      "text": "El personaje lo llamó mondrigo."
+    },
+    "exampleSynonym": {
+      "word": "mala persona",
+      "text": "El personaje lo llamó mala persona."
+    }
+  },
+  "monigote": {
+    "definition": "Figura pequeña de aspecto ridículo.",
+    "synonyms": [
+      "muñeco"
+    ],
+    "example": {
+      "word": "monigote",
+      "text": "Dibujó un monigote en la hoja."
+    },
+    "exampleSynonym": {
+      "word": "muñeco",
+      "text": "Dibujó un muñeco en la hoja."
+    }
+  },
+  "monipodio": {
+    "definition": "Asociación de personas que cometen delitos.",
+    "synonyms": [
+      "asociación delictiva"
+    ],
+    "example": {
+      "word": "monipodio",
+      "text": "El relato menciona un monipodio."
+    },
+    "exampleSynonym": {
+      "word": "asociación delictiva",
+      "text": "El relato menciona una asociación delictiva."
+    }
+  },
+  "monoaural": {
+    "definition": "Que reproduce sonido por un solo canal.",
+    "synonyms": [
+      "de un solo canal"
+    ],
+    "example": {
+      "word": "monoaural",
+      "text": "El equipo es monoaural."
+    },
+    "exampleSynonym": {
+      "word": "de un solo canal",
+      "text": "El equipo es de un solo canal."
+    }
+  },
+  "monociclo": {
+    "definition": "Vehículo de una rueda que se mueve con pedales.",
+    "synonyms": [
+      "uniciclo"
+    ],
+    "example": {
+      "word": "monociclo",
+      "text": "Circulaba en monociclo."
+    },
+    "exampleSynonym": {
+      "word": "uniciclo",
+      "text": "Circulaba en uniciclo."
+    }
+  },
+  "monocromatico": {
+    "definition": "Que presenta tonos de un solo color.",
+    "synonyms": [
+      "monocromo"
+    ],
+    "example": {
+      "word": "monocromático",
+      "text": "Eligió un diseño monocromático."
+    },
+    "exampleSynonym": {
+      "word": "monocromo",
+      "text": "Eligió un diseño monocromo."
+    }
+  },
+  "monoculo": {
+    "definition": "Lente que se coloca delante de un solo ojo.",
+    "synonyms": [
+      "lente para un ojo"
+    ],
+    "example": {
+      "word": "monóculo",
+      "text": "Llevaba un monóculo."
+    },
+    "exampleSynonym": {
+      "word": "lente para un ojo",
+      "text": "Llevaba una lente para un ojo."
+    }
+  },
+  "monocultivo": {
+    "definition": "Cultivo continuado de una sola especie vegetal.",
+    "synonyms": [
+      "cultivo único"
+    ],
+    "example": {
+      "word": "monocultivo",
+      "text": "El campo se dedica al monocultivo."
+    },
+    "exampleSynonym": {
+      "word": "cultivo único",
+      "text": "El campo se dedica a un cultivo único."
+    }
+  },
+  "monodico": {
+    "definition": "Relacionado con el canto para una sola voz.",
+    "synonyms": [
+      "de una sola voz"
+    ],
+    "example": {
+      "word": "monódico",
+      "text": "Escuchó un canto monódico."
+    },
+    "exampleSynonym": {
+      "word": "de una sola voz",
+      "text": "Escuchó un canto de una sola voz."
+    }
+  },
+  "monofisismo": {
+    "definition": "Doctrina cristiana que atribuye a Cristo una sola naturaleza.",
+    "synonyms": [
+      "doctrina monofisita"
+    ],
+    "example": {
+      "word": "monofisismo",
+      "text": "El libro explica el monofisismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina monofisita",
+      "text": "El libro explica la doctrina monofisita."
+    }
+  },
+  "monogenismo": {
+    "definition": "Teoría que sostiene que la humanidad tiene un origen común.",
+    "synonyms": [
+      "doctrina del origen común"
+    ],
+    "example": {
+      "word": "monogenismo",
+      "text": "El curso estudia el monogenismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina del origen común",
+      "text": "El curso estudia la doctrina del origen común."
+    }
+  },
+  "monografia": {
+    "definition": "Estudio detallado sobre un tema concreto.",
+    "synonyms": [
+      "estudio monográfico"
+    ],
+    "example": {
+      "word": "monografía",
+      "text": "Publicó una monografía sobre la ciudad."
+    },
+    "exampleSynonym": {
+      "word": "estudio monográfico",
+      "text": "Publicó un estudio monográfico sobre la ciudad."
+    }
+  },
+  "monograma": {
+    "definition": "Diseño que combina varias letras, normalmente iniciales.",
+    "synonyms": [
+      "iniciales enlazadas"
+    ],
+    "example": {
+      "word": "monograma",
+      "text": "La caja lleva un monograma."
+    },
+    "exampleSynonym": {
+      "word": "iniciales enlazadas",
+      "text": "La caja lleva unas iniciales enlazadas."
+    }
+  },
+  "monolitico": {
+    "definition": "Hecho de una sola piedra.",
+    "synonyms": [
+      "de una sola piedra"
+    ],
+    "example": {
+      "word": "monolítico",
+      "text": "El monumento es monolítico."
+    },
+    "exampleSynonym": {
+      "word": "de una sola piedra",
+      "text": "El monumento es de una sola piedra."
+    }
+  },
+  "monolito": {
+    "definition": "Bloque grande de piedra, a menudo usado como monumento.",
+    "synonyms": [
+      "bloque de piedra"
+    ],
+    "example": {
+      "word": "monolito",
+      "text": "El parque conserva un monolito."
+    },
+    "exampleSynonym": {
+      "word": "bloque de piedra",
+      "text": "El parque conserva un bloque de piedra."
+    }
+  },
+  "monomania": {
+    "definition": "Obsesión por una sola idea. Se usaba como término médico antiguo.",
+    "synonyms": [
+      "fijación"
+    ],
+    "example": {
+      "word": "monomanía",
+      "text": "El texto describe su monomanía."
+    },
+    "exampleSynonym": {
+      "word": "fijación",
+      "text": "El texto describe su fijación."
+    }
+  },
+  "mononucleosis": {
+    "definition": "Infección viral que puede causar fiebre y dolor de garganta.",
+    "synonyms": [
+      "enfermedad del beso"
+    ],
+    "example": {
+      "word": "mononucleosis",
+      "text": "El informe menciona la mononucleosis."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad del beso",
+      "text": "El informe menciona la enfermedad del beso."
+    }
+  },
+  "monoplano": {
+    "definition": "Avión con un solo par de alas en un mismo plano.",
+    "synonyms": [
+      "avión de un solo plano alar"
+    ],
+    "example": {
+      "word": "monoplano",
+      "text": "El museo exhibe un monoplano."
+    },
+    "exampleSynonym": {
+      "word": "avión de un solo plano alar",
+      "text": "El museo exhibe un avión de un solo plano alar."
+    }
+  },
+  "monoptongo": {
+    "definition": "Vocal que resulta de reducir un diptongo.",
+    "synonyms": [
+      "vocal simple"
+    ],
+    "example": {
+      "word": "monoptongo",
+      "text": "El curso explica el monoptongo."
+    },
+    "exampleSynonym": {
+      "word": "vocal simple",
+      "text": "El curso explica la vocal simple."
+    }
+  },
+  "monorriel": {
+    "definition": "Tren que circula sobre un solo riel o viga.",
+    "synonyms": [
+      "monorraíl"
+    ],
+    "example": {
+      "word": "monorriel",
+      "text": "Llegaron en monorriel."
+    },
+    "exampleSynonym": {
+      "word": "monorraíl",
+      "text": "Llegaron en monorraíl."
+    }
+  },
+  "monostrofe": {
+    "definition": "Poema formado por una sola estrofa.",
+    "synonyms": [
+      "poema de una estrofa"
+    ],
+    "example": {
+      "word": "monostrofe",
+      "text": "Leyó un monostrofe."
+    },
+    "exampleSynonym": {
+      "word": "poema de una estrofa",
+      "text": "Leyó un poema de una estrofa."
+    }
+  },
+  "monote": {
+    "definition": "Riña o alboroto.",
+    "synonyms": [
+      "alboroto"
+    ],
+    "example": {
+      "word": "monote",
+      "text": "Se armó un monote en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "alboroto",
+      "text": "Se armó un alboroto en la plaza."
+    }
+  },
+  "monoteismo": {
+    "definition": "Creencia en un solo dios.",
+    "synonyms": [
+      "creencia en un solo dios"
+    ],
+    "example": {
+      "word": "monoteísmo",
+      "text": "Estudia el monoteísmo."
+    },
+    "exampleSynonym": {
+      "word": "creencia en un solo dios",
+      "text": "Estudia la creencia en un solo dios."
+    }
+  },
+  "monotelismo": {
+    "definition": "Doctrina cristiana que atribuye a Cristo una sola voluntad.",
+    "synonyms": [
+      "doctrina de una sola voluntad"
+    ],
+    "example": {
+      "word": "monotelismo",
+      "text": "El texto explica el monotelismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina de una sola voluntad",
+      "text": "El texto explica la doctrina de una sola voluntad."
+    }
+  },
+  "monotelita": {
+    "definition": "Persona que sigue el monotelismo.",
+    "synonyms": [
+      "partidario del monotelismo"
+    ],
+    "example": {
+      "word": "monotelita",
+      "text": "El texto menciona a un monotelita."
+    },
+    "exampleSynonym": {
+      "word": "partidario del monotelismo",
+      "text": "El texto menciona a un partidario del monotelismo."
+    }
+  },
+  "monserga": {
+    "definition": "Discurso o regaño largo y molesto.",
+    "synonyms": [
+      "discurso pesado"
+    ],
+    "example": {
+      "word": "monserga",
+      "text": "No quería oír otra monserga."
+    },
+    "exampleSynonym": {
+      "word": "discurso pesado",
+      "text": "No quería oír otro discurso pesado."
+    }
+  },
+  "montanero": {
+    "definition": "Guarda que cuida un monte o una dehesa.",
+    "synonyms": [
+      "guarda forestal"
+    ],
+    "example": {
+      "word": "montanero",
+      "text": "El montanero recorrió el bosque."
+    },
+    "exampleSynonym": {
+      "word": "guarda forestal",
+      "text": "El guarda forestal recorrió el bosque."
+    }
+  },
+  "montaplatos": {
+    "definition": "Elevador pequeño que lleva platos entre plantas.",
+    "synonyms": [
+      "elevador de platos"
+    ],
+    "example": {
+      "word": "montaplatos",
+      "text": "La cocina tiene un montaplatos."
+    },
+    "exampleSynonym": {
+      "word": "elevador de platos",
+      "text": "La cocina tiene un elevador de platos."
+    }
+  },
+  "montaraz": {
+    "definition": "Que vive o crece en el monte.",
+    "synonyms": [
+      "silvestre"
+    ],
+    "example": {
+      "word": "montaraz",
+      "text": "Encontró una planta montaraz."
+    },
+    "exampleSynonym": {
+      "word": "silvestre",
+      "text": "Encontró una planta silvestre."
+    }
+  },
+  "moquillo": {
+    "definition": "Enfermedad contagiosa de perros y otros animales.",
+    "synonyms": [
+      "enfermedad canina contagiosa"
+    ],
+    "example": {
+      "word": "moquillo",
+      "text": "El veterinario explicó el moquillo."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad canina contagiosa",
+      "text": "El veterinario explicó esta enfermedad canina contagiosa."
+    }
+  },
+  "morabito": {
+    "definition": "Musulmán dedicado a una vida religiosa retirada.",
+    "synonyms": [
+      "ermitaño musulmán"
+    ],
+    "example": {
+      "word": "morabito",
+      "text": "El relato menciona a un morabito."
+    },
+    "exampleSynonym": {
+      "word": "ermitaño musulmán",
+      "text": "El relato menciona a un ermitaño musulmán."
+    }
+  }
+}
