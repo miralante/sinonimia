@@ -23123,9 +23123,7 @@
   },
   {
     "entry": "distribuidor",
-    "remove": [
-      "difusor"
-    ],
+    "remove": [],
     "set": {
       "definition": "Persona o empresa que entrega productos a tiendas o clientes.",
       "synonyms": [
@@ -23576,9 +23574,7 @@
   },
   {
     "entry": "divinidad",
-    "remove": [
-      "esencia divina"
-    ],
+    "remove": [],
     "set": {
       "definition": "Dios, diosa o ser al que una religión atribuye naturaleza divina.",
       "synonyms": [
