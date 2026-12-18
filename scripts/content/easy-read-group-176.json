@@ -1,0 +1,1402 @@
+{
+  "eral": {
+    "definition": "Res joven de ganado vacuno de dos años.",
+    "synonyms": [
+      "novillo"
+    ],
+    "example": {
+      "word": "eral",
+      "text": "El ganadero vendió un eral."
+    },
+    "exampleSynonym": {
+      "word": "novillo",
+      "text": "El ganadero vendió un novillo."
+    }
+  },
+  "escabioso": {
+    "definition": "Relacionado con la sarna, una enfermedad que causa picor.",
+    "synonyms": [
+      "relacionado con la sarna"
+    ],
+    "example": {
+      "word": "escabioso",
+      "text": "El texto menciona un problema escabioso."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con la sarna",
+      "text": "El texto menciona un problema relacionado con la sarna."
+    }
+  },
+  "especulativo": {
+    "definition": "Basado en ideas que aún no tienen pruebas suficientes.",
+    "synonyms": [
+      "no confirmado"
+    ],
+    "example": {
+      "word": "especulativo",
+      "text": "El informe presenta un resultado especulativo."
+    },
+    "exampleSynonym": {
+      "word": "no confirmado",
+      "text": "El informe presenta un resultado no confirmado."
+    }
+  },
+  "estimable": {
+    "definition": "Que merece aprecio o respeto.",
+    "synonyms": [
+      "digna de aprecio"
+    ],
+    "example": {
+      "word": "estimable",
+      "text": "Fue una labor estimable."
+    },
+    "exampleSynonym": {
+      "word": "digna de aprecio",
+      "text": "Fue una labor digna de aprecio."
+    }
+  },
+  "fisiognomico": {
+    "definition": "Relacionado con la antigua creencia de que el rostro revela el carácter.",
+    "synonyms": [
+      "de la fisiognomía"
+    ],
+    "example": {
+      "word": "fisiognómico",
+      "text": "Estudió el análisis fisiognómico."
+    },
+    "exampleSynonym": {
+      "word": "de la fisiognomía",
+      "text": "Estudió el análisis de la fisiognomía."
+    }
+  },
+  "fosar": {
+    "definition": "Hacer un foso alrededor de un lugar.",
+    "synonyms": [
+      "hacer un foso"
+    ],
+    "example": {
+      "word": "fosar",
+      "text": "El texto habla de fosar el lugar."
+    },
+    "exampleSynonym": {
+      "word": "hacer un foso",
+      "text": "El texto habla de hacer un foso alrededor del lugar."
+    }
+  },
+  "fosforera": {
+    "definition": "Estuche pequeño para guardar cerillas.",
+    "synonyms": [
+      "cerillera"
+    ],
+    "example": {
+      "word": "fosforera",
+      "text": "Guardó la fosforera."
+    },
+    "exampleSynonym": {
+      "word": "cerillera",
+      "text": "Guardó la cerillera."
+    }
+  },
+  "garguero": {
+    "definition": "Parte de la garganta por donde pasa el aire.",
+    "synonyms": [
+      "garganta"
+    ],
+    "example": {
+      "word": "garguero",
+      "text": "Notó sequedad en el garguero."
+    },
+    "exampleSynonym": {
+      "word": "garganta",
+      "text": "Notó sequedad en la garganta."
+    }
+  },
+  "geoquimico": {
+    "definition": "Relacionado con los elementos químicos de la Tierra.",
+    "synonyms": [
+      "de la geoquímica"
+    ],
+    "example": {
+      "word": "geoquímico",
+      "text": "Estudió el análisis geoquímico."
+    },
+    "exampleSynonym": {
+      "word": "de la geoquímica",
+      "text": "Estudió el análisis de la geoquímica."
+    }
+  },
+  "georgico": {
+    "definition": "Relacionado con el campo o la agricultura.",
+    "synonyms": [
+      "agrícola"
+    ],
+    "example": {
+      "word": "geórgico",
+      "text": "Leyó un poema geórgico."
+    },
+    "exampleSynonym": {
+      "word": "agrícola",
+      "text": "Leyó un poema agrícola."
+    }
+  },
+  "geotecnico": {
+    "definition": "Relacionado con el estudio del suelo para construir.",
+    "synonyms": [
+      "de la geotecnia"
+    ],
+    "example": {
+      "word": "geotécnico",
+      "text": "Leyó el informe geotécnico."
+    },
+    "exampleSynonym": {
+      "word": "de la geotecnia",
+      "text": "Leyó el informe de la geotecnia."
+    }
+  },
+  "golosinear": {
+    "definition": "Comer golosinas o pequeñas cantidades de comida por gusto.",
+    "synonyms": [
+      "gulusmear"
+    ],
+    "example": {
+      "word": "golosinear",
+      "text": "Le gusta golosinear entre comidas."
+    },
+    "exampleSynonym": {
+      "word": "gulusmear",
+      "text": "Le gusta gulusmear entre comidas."
+    }
+  },
+  "gresca": {
+    "definition": "Alboroto de muchas personas que gritan o discuten.",
+    "synonyms": [
+      "alboroto"
+    ],
+    "example": {
+      "word": "gresca",
+      "text": "Se oyó una gresca en la calle."
+    },
+    "exampleSynonym": {
+      "word": "alboroto",
+      "text": "Se oyó un alboroto en la calle."
+    }
+  },
+  "griseta": {
+    "definition": "Paso de agua a gotas por el techo de un edificio.",
+    "synonyms": [
+      "gotera"
+    ],
+    "example": {
+      "word": "griseta",
+      "text": "Encontraron una griseta en el techo."
+    },
+    "exampleSynonym": {
+      "word": "gotera",
+      "text": "Encontraron una gotera en el techo."
+    }
+  },
+  "grosura": {
+    "definition": "Medida del grosor de algo.",
+    "synonyms": [
+      "grosor"
+    ],
+    "example": {
+      "word": "grosura",
+      "text": "Midió la grosura de la tabla."
+    },
+    "exampleSynonym": {
+      "word": "grosor",
+      "text": "Midió el grosor de la tabla."
+    }
+  },
+  "herventar": {
+    "definition": "Poner un alimento en agua hirviendo durante poco tiempo.",
+    "synonyms": [
+      "dar un hervor"
+    ],
+    "example": {
+      "word": "herventar",
+      "text": "Hay que herventar las verduras."
+    },
+    "exampleSynonym": {
+      "word": "dar un hervor",
+      "text": "Hay que dar un hervor a las verduras."
+    }
+  },
+  "hipercritico": {
+    "definition": "Que critica demasiado o se fija en exceso en los defectos.",
+    "synonyms": [
+      "muy crítico"
+    ],
+    "example": {
+      "word": "hipercrítico",
+      "text": "Se mostró hipercrítico con el texto."
+    },
+    "exampleSynonym": {
+      "word": "muy crítico",
+      "text": "Se mostró muy crítico con el texto."
+    }
+  },
+  "humorismo": {
+    "definition": "Habilidad para expresarse con gracia y divertir.",
+    "synonyms": [
+      "sentido del humor"
+    ],
+    "example": {
+      "word": "humorismo",
+      "text": "Destacó su humorismo."
+    },
+    "exampleSynonym": {
+      "word": "sentido del humor",
+      "text": "Destacó su sentido del humor."
+    }
+  },
+  "imantar": {
+    "definition": "Hacer que un objeto adquiera propiedades de un imán.",
+    "synonyms": [
+      "magnetizar"
+    ],
+    "example": {
+      "word": "imantar",
+      "text": "Van a imantar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "magnetizar",
+      "text": "Van a magnetizar la pieza."
+    }
+  },
+  "incumplir": {
+    "definition": "No cumplir una obligación, norma o acuerdo.",
+    "synonyms": [
+      "quebrantar"
+    ],
+    "example": {
+      "word": "incumplir",
+      "text": "No quiso incumplir el acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "quebrantar",
+      "text": "No quiso quebrantar el acuerdo."
+    }
+  },
+  "indescifrable": {
+    "definition": "Que es muy difícil o imposible de entender.",
+    "synonyms": [
+      "incomprensible"
+    ],
+    "example": {
+      "word": "indescifrable",
+      "text": "Su letra era indescifrable."
+    },
+    "exampleSynonym": {
+      "word": "incomprensible",
+      "text": "Su letra era incomprensible."
+    }
+  },
+  "inmortalizar": {
+    "definition": "Hacer que algo o alguien se recuerde durante mucho tiempo.",
+    "synonyms": [
+      "perpetuar"
+    ],
+    "example": {
+      "word": "inmortalizar",
+      "text": "La foto quiso inmortalizar el momento."
+    },
+    "exampleSynonym": {
+      "word": "perpetuar",
+      "text": "La foto quiso perpetuar el momento."
+    }
+  },
+  "innatural": {
+    "definition": "Que va contra lo que se considera natural.",
+    "synonyms": [
+      "antinatural"
+    ],
+    "example": {
+      "word": "innatural",
+      "text": "Le pareció una postura innatural."
+    },
+    "exampleSynonym": {
+      "word": "antinatural",
+      "text": "Le pareció una postura antinatural."
+    }
+  },
+  "intermediar": {
+    "definition": "Ayudar a dos o más personas a llegar a un acuerdo.",
+    "synonyms": [
+      "mediar"
+    ],
+    "example": {
+      "word": "intermediar",
+      "text": "Decidió intermediar entre las partes."
+    },
+    "exampleSynonym": {
+      "word": "mediar",
+      "text": "Decidió mediar entre las partes."
+    }
+  },
+  "jabardillo": {
+    "definition": "Grupo pequeño de abejas que sale de una colmena.",
+    "synonyms": [
+      "enjambre pequeño"
+    ],
+    "example": {
+      "word": "jabardillo",
+      "text": "Vieron un jabardillo."
+    },
+    "exampleSynonym": {
+      "word": "enjambre pequeño",
+      "text": "Vieron un enjambre pequeño."
+    }
+  },
+  "jadeante": {
+    "definition": "Que respira rápido después de hacer un esfuerzo.",
+    "synonyms": [
+      "sin aliento"
+    ],
+    "example": {
+      "word": "jadeante",
+      "text": "Llegó jadeante a casa."
+    },
+    "exampleSynonym": {
+      "word": "sin aliento",
+      "text": "Llegó sin aliento a casa."
+    }
+  },
+  "jarretera": {
+    "definition": "Adorno con flecos que se lleva sobre el hombro del uniforme.",
+    "synonyms": [
+      "charretera"
+    ],
+    "example": {
+      "word": "jarretera",
+      "text": "El uniforme tenía una jarretera."
+    },
+    "exampleSynonym": {
+      "word": "charretera",
+      "text": "El uniforme tenía una charretera."
+    }
+  },
+  "judiar": {
+    "definition": "Terreno donde se cultivan judías.",
+    "synonyms": [
+      "sembrado de judías"
+    ],
+    "example": {
+      "word": "judiar",
+      "text": "Cruzaron el judiar."
+    },
+    "exampleSynonym": {
+      "word": "sembrado de judías",
+      "text": "Cruzaron el sembrado de judías."
+    }
+  },
+  "lamprear": {
+    "definition": "Freír o asar un alimento y cocerlo después con vino o especias.",
+    "synonyms": [
+      "guisar con vino"
+    ],
+    "example": {
+      "word": "lamprear",
+      "text": "Decidieron lamprear el pescado."
+    },
+    "exampleSynonym": {
+      "word": "guisar con vino",
+      "text": "Decidieron guisar con vino el pescado."
+    }
+  },
+  "lechin": {
+    "definition": "Variedad de aceituna conocida como zorzaleña.",
+    "synonyms": [
+      "aceituna zorzaleña"
+    ],
+    "example": {
+      "word": "lechín",
+      "text": "El libro menciona la aceituna lechín."
+    },
+    "exampleSynonym": {
+      "word": "aceituna zorzaleña",
+      "text": "El libro menciona la aceituna zorzaleña."
+    }
+  },
+  "limoncillo": {
+    "definition": "Árbol con hojas que huelen a limón y madera amarilla.",
+    "synonyms": [
+      "árbol de hojas olorosas"
+    ],
+    "example": {
+      "word": "limoncillo",
+      "text": "Vieron un limoncillo."
+    },
+    "exampleSynonym": {
+      "word": "árbol de hojas olorosas",
+      "text": "Vieron un árbol de hojas olorosas."
+    }
+  },
+  "lindante": {
+    "definition": "Que comparte un límite con otro terreno.",
+    "synonyms": [
+      "colindante"
+    ],
+    "example": {
+      "word": "lindante",
+      "text": "Visitó el terreno lindante."
+    },
+    "exampleSynonym": {
+      "word": "colindante",
+      "text": "Visitó el terreno colindante."
+    }
+  },
+  "llagador": {
+    "definition": "Que produce llagas en la piel.",
+    "synonyms": [
+      "que produce llagas"
+    ],
+    "example": {
+      "word": "llagador",
+      "text": "El texto describe un efecto llagador."
+    },
+    "exampleSynonym": {
+      "word": "que produce llagas",
+      "text": "El texto describe un efecto que produce llagas."
+    }
+  },
+  "macizar": {
+    "definition": "Rellenar algo para que quede sólido y sin huecos.",
+    "synonyms": [
+      "rellenar"
+    ],
+    "example": {
+      "word": "macizar",
+      "text": "Hay que macizar el hueco."
+    },
+    "exampleSynonym": {
+      "word": "rellenar",
+      "text": "Hay que rellenar el hueco."
+    }
+  },
+  "macrobiotico": {
+    "definition": "Relacionado con la macrobiótica o su forma de alimentación.",
+    "synonyms": [
+      "de la macrobiótica"
+    ],
+    "example": {
+      "word": "macrobiótico",
+      "text": "Probó un menú macrobiótico."
+    },
+    "exampleSynonym": {
+      "word": "de la macrobiótica",
+      "text": "Probó un menú de la macrobiótica."
+    }
+  },
+  "malear": {
+    "definition": "Dañar o estropear algo.",
+    "synonyms": [
+      "estropear"
+    ],
+    "example": {
+      "word": "malear",
+      "text": "La humedad puede malear la madera."
+    },
+    "exampleSynonym": {
+      "word": "estropear",
+      "text": "La humedad puede estropear la madera."
+    }
+  },
+  "mampesada": {
+    "definition": "Sueño angustioso y desagradable.",
+    "synonyms": [
+      "pesadilla"
+    ],
+    "example": {
+      "word": "mampesada",
+      "text": "Tuvo una mampesada."
+    },
+    "exampleSynonym": {
+      "word": "pesadilla",
+      "text": "Tuvo una pesadilla."
+    }
+  },
+  "manejabilidad": {
+    "definition": "Facilidad para manejar o controlar algo.",
+    "synonyms": [
+      "facilidad de manejo"
+    ],
+    "example": {
+      "word": "manejabilidad",
+      "text": "Valoró la manejabilidad del coche."
+    },
+    "exampleSynonym": {
+      "word": "facilidad de manejo",
+      "text": "Valoró la facilidad de manejo del coche."
+    }
+  },
+  "maniego": {
+    "definition": "Que usa con igual facilidad ambas manos.",
+    "synonyms": [
+      "ambidiestro"
+    ],
+    "example": {
+      "word": "maniego",
+      "text": "Era un niño maniego."
+    },
+    "exampleSynonym": {
+      "word": "ambidiestro",
+      "text": "Era un niño ambidiestro."
+    }
+  },
+  "mareador": {
+    "definition": "Que causa mareo.",
+    "synonyms": [
+      "mareoso"
+    ],
+    "example": {
+      "word": "mareador",
+      "text": "El viaje fue mareador."
+    },
+    "exampleSynonym": {
+      "word": "mareoso",
+      "text": "El viaje fue mareoso."
+    }
+  },
+  "marinar": {
+    "definition": "Dejar un alimento en un líquido con condimentos para darle sabor.",
+    "synonyms": [
+      "adobar"
+    ],
+    "example": {
+      "word": "marinar",
+      "text": "Vamos a marinar las verduras."
+    },
+    "exampleSynonym": {
+      "word": "adobar",
+      "text": "Vamos a adobar las verduras."
+    }
+  },
+  "mascujar": {
+    "definition": "Hablar entre dientes sin que se entienda bien.",
+    "synonyms": [
+      "mascullar"
+    ],
+    "example": {
+      "word": "mascujar",
+      "text": "Empezó a mascujar una respuesta."
+    },
+    "exampleSynonym": {
+      "word": "mascullar",
+      "text": "Empezó a mascullar una respuesta."
+    }
+  },
+  "mazar": {
+    "definition": "Batir la leche para separar la manteca.",
+    "synonyms": [
+      "batir la leche"
+    ],
+    "example": {
+      "word": "mazar",
+      "text": "Aprendió a mazar la leche."
+    },
+    "exampleSynonym": {
+      "word": "batir la leche",
+      "text": "Aprendió a batir la leche."
+    }
+  },
+  "memorismo": {
+    "definition": "Forma de enseñar que da más importancia a memorizar que a comprender.",
+    "synonyms": [
+      "memorización mecánica"
+    ],
+    "example": {
+      "word": "memorismo",
+      "text": "Criticó el memorismo en clase."
+    },
+    "exampleSynonym": {
+      "word": "memorización mecánica",
+      "text": "Criticó la memorización mecánica en clase."
+    }
+  },
+  "metastatizar": {
+    "definition": "Extenderse el cáncer a otra parte del cuerpo.",
+    "synonyms": [
+      "extenderse"
+    ],
+    "example": {
+      "word": "metastatizar",
+      "text": "El texto explica que el cáncer puede metastatizar."
+    },
+    "exampleSynonym": {
+      "word": "extenderse",
+      "text": "El texto explica que el cáncer puede extenderse."
+    }
+  },
+  "monologar": {
+    "definition": "Hablar a solas durante un rato, sin diálogo.",
+    "synonyms": [
+      "hablar sin diálogo"
+    ],
+    "example": {
+      "word": "monologar",
+      "text": "El personaje empezó a monologar."
+    },
+    "exampleSynonym": {
+      "word": "hablar sin diálogo",
+      "text": "El personaje empezó a hablar sin diálogo."
+    }
+  },
+  "monosacarido": {
+    "definition": "Azúcar simple que no se puede dividir en azúcares más sencillos.",
+    "synonyms": [
+      "azúcar simple"
+    ],
+    "example": {
+      "word": "monosacárido",
+      "text": "La glucosa es un monosacárido."
+    },
+    "exampleSynonym": {
+      "word": "azúcar simple",
+      "text": "La glucosa es un azúcar simple."
+    }
+  },
+  "orquidaceo": {
+    "definition": "Relacionado con la familia de plantas de las orquídeas.",
+    "synonyms": [
+      "de las orquídeas"
+    ],
+    "example": {
+      "word": "orquidácea",
+      "text": "El libro describe una planta orquidácea."
+    },
+    "exampleSynonym": {
+      "word": "de las orquídeas",
+      "text": "El libro describe una planta de la familia de las orquídeas."
+    }
+  },
+  "otonar": {
+    "definition": "Pasar el otoño en un lugar.",
+    "synonyms": [
+      "pasar el otoño"
+    ],
+    "example": {
+      "word": "otonar",
+      "text": "Decidieron otonar en el pueblo."
+    },
+    "exampleSynonym": {
+      "word": "pasar el otoño",
+      "text": "Decidieron pasar el otoño en el pueblo."
+    }
+  },
+  "parterre": {
+    "definition": "Parte de un jardín con flores o césped.",
+    "synonyms": [
+      "arriate"
+    ],
+    "example": {
+      "word": "parterre",
+      "text": "Paseó junto al parterre."
+    },
+    "exampleSynonym": {
+      "word": "arriate",
+      "text": "Paseó junto al arriate."
+    }
+  },
+  "pastear": {
+    "definition": "Llevar el ganado a comer hierba.",
+    "synonyms": [
+      "pastorear"
+    ],
+    "example": {
+      "word": "pastear",
+      "text": "Salió a pastear las ovejas."
+    },
+    "exampleSynonym": {
+      "word": "pastorear",
+      "text": "Salió a pastorear las ovejas."
+    }
+  },
+  "pechero": {
+    "definition": "Babero que se pone a un niño para evitar manchas.",
+    "synonyms": [
+      "babero"
+    ],
+    "example": {
+      "word": "pechero",
+      "text": "Le puso el pechero al niño."
+    },
+    "exampleSynonym": {
+      "word": "babero",
+      "text": "Le puso el babero al niño."
+    }
+  },
+  "peinador": {
+    "definition": "Prenda que cubre la ropa mientras se peina a alguien.",
+    "synonyms": [
+      "capa de peluquería"
+    ],
+    "example": {
+      "word": "peinador",
+      "text": "Se puso el peinador."
+    },
+    "exampleSynonym": {
+      "word": "capa de peluquería",
+      "text": "Se puso la capa de peluquería."
+    }
+  },
+  "pistache": {
+    "definition": "Dulce o helado hecho con pistachos.",
+    "synonyms": [
+      "postre de pistacho"
+    ],
+    "example": {
+      "word": "pistache",
+      "text": "Pidió un pistache."
+    },
+    "exampleSynonym": {
+      "word": "postre de pistacho",
+      "text": "Pidió un postre de pistacho."
+    }
+  },
+  "pitorro": {
+    "definition": "Abertura estrecha por donde sale el líquido de un recipiente.",
+    "synonyms": [
+      "boquilla"
+    ],
+    "example": {
+      "word": "pitorro",
+      "text": "El agua salió por el pitorro."
+    },
+    "exampleSynonym": {
+      "word": "boquilla",
+      "text": "El agua salió por la boquilla."
+    }
+  },
+  "presagiar": {
+    "definition": "Ser señal de que algo puede ocurrir.",
+    "synonyms": [
+      "augurar"
+    ],
+    "example": {
+      "word": "presagiar",
+      "text": "Las nubes parecen presagiar lluvia."
+    },
+    "exampleSynonym": {
+      "word": "augurar",
+      "text": "Las nubes parecen augurar lluvia."
+    }
+  },
+  "primar": {
+    "definition": "Dar más importancia a algo que a otras cosas.",
+    "synonyms": [
+      "priorizar"
+    ],
+    "example": {
+      "word": "primar",
+      "text": "Decidieron primar la calidad."
+    },
+    "exampleSynonym": {
+      "word": "priorizar",
+      "text": "Decidieron priorizar la calidad."
+    }
+  },
+  "pringoso": {
+    "definition": "Que está cubierto de grasa o resulta pegajoso.",
+    "synonyms": [
+      "pegajoso"
+    ],
+    "example": {
+      "word": "pringoso",
+      "text": "El mantel estaba pringoso."
+    },
+    "exampleSynonym": {
+      "word": "pegajoso",
+      "text": "El mantel estaba pegajoso."
+    }
+  },
+  "pulverizar": {
+    "definition": "Convertir algo en polvo o partes muy pequeñas.",
+    "synonyms": [
+      "moler"
+    ],
+    "example": {
+      "word": "pulverizar",
+      "text": "Van a pulverizar el grano."
+    },
+    "exampleSynonym": {
+      "word": "moler",
+      "text": "Van a moler el grano."
+    }
+  },
+  "rabosear": {
+    "definition": "Rozar una superficie y desgastarla un poco.",
+    "synonyms": [
+      "rozar"
+    ],
+    "example": {
+      "word": "rabosear",
+      "text": "La cuerda empezó a rabosear la superficie."
+    },
+    "exampleSynonym": {
+      "word": "rozar",
+      "text": "La cuerda empezó a rozar la superficie."
+    }
+  },
+  "reestrenar": {
+    "definition": "Volver a presentar una película u obra ya estrenada.",
+    "synonyms": [
+      "reponer"
+    ],
+    "example": {
+      "word": "reestrenar",
+      "text": "Van a reestrenar la obra."
+    },
+    "exampleSynonym": {
+      "word": "reponer",
+      "text": "Van a reponer la obra."
+    }
+  },
+  "refregon": {
+    "definition": "Roce fuerte de una cosa contra otra.",
+    "synonyms": [
+      "fricción"
+    ],
+    "example": {
+      "word": "refregón",
+      "text": "Notó un refregón en la mesa."
+    },
+    "exampleSynonym": {
+      "word": "fricción",
+      "text": "Notó una fricción en la mesa."
+    }
+  },
+  "regusto": {
+    "definition": "Sabor que queda después de comer o beber.",
+    "synonyms": [
+      "retrogusto"
+    ],
+    "example": {
+      "word": "regusto",
+      "text": "El café dejó un regusto amargo."
+    },
+    "exampleSynonym": {
+      "word": "retrogusto",
+      "text": "El café dejó un retrogusto amargo."
+    }
+  },
+  "relente": {
+    "definition": "Humedad fría que se nota en el aire de noche.",
+    "synonyms": [
+      "sereno"
+    ],
+    "example": {
+      "word": "relente",
+      "text": "La ropa quedó al relente."
+    },
+    "exampleSynonym": {
+      "word": "sereno",
+      "text": "La ropa quedó al sereno."
+    }
+  },
+  "remorder": {
+    "definition": "Inquietar a alguien por una culpa o un recuerdo.",
+    "synonyms": [
+      "atormentar"
+    ],
+    "example": {
+      "word": "remorder",
+      "text": "La culpa empezó a remorderlo."
+    },
+    "exampleSynonym": {
+      "word": "atormentar",
+      "text": "La culpa empezó a atormentarlo."
+    }
+  },
+  "respondon": {
+    "definition": "Que suele contestar sin respeto.",
+    "synonyms": [
+      "contestón"
+    ],
+    "example": {
+      "word": "respondón",
+      "text": "Se mostró respondón."
+    },
+    "exampleSynonym": {
+      "word": "contestón",
+      "text": "Se mostró contestón."
+    }
+  },
+  "restituir": {
+    "definition": "Devolver algo a quien tiene derecho a recibirlo.",
+    "synonyms": [
+      "devolver"
+    ],
+    "example": {
+      "word": "restituir",
+      "text": "Deben restituir los libros."
+    },
+    "exampleSynonym": {
+      "word": "devolver",
+      "text": "Deben devolver los libros."
+    }
+  },
+  "rezador": {
+    "definition": "Que reza con frecuencia.",
+    "synonyms": [
+      "devoto"
+    ],
+    "example": {
+      "word": "rezador",
+      "text": "Era un vecino rezador."
+    },
+    "exampleSynonym": {
+      "word": "devoto",
+      "text": "Era un vecino devoto."
+    }
+  },
+  "rivalizar": {
+    "definition": "Competir con alguien para igualarlo o superarlo.",
+    "synonyms": [
+      "competir"
+    ],
+    "example": {
+      "word": "rivalizar",
+      "text": "Ambos quieren rivalizar por el premio."
+    },
+    "exampleSynonym": {
+      "word": "competir",
+      "text": "Ambos quieren competir por el premio."
+    }
+  },
+  "rosmaro": {
+    "definition": "Mamífero marino del Ártico con dos colmillos largos.",
+    "synonyms": [
+      "morsa"
+    ],
+    "example": {
+      "word": "rosmaro",
+      "text": "Vieron un rosmaro."
+    },
+    "exampleSynonym": {
+      "word": "morsa",
+      "text": "Vieron una morsa."
+    }
+  },
+  "rumbon": {
+    "definition": "Generoso al dar o gastar.",
+    "synonyms": [
+      "dadivoso"
+    ],
+    "example": {
+      "word": "rumbón",
+      "text": "Era un hombre rumbón."
+    },
+    "exampleSynonym": {
+      "word": "dadivoso",
+      "text": "Era un hombre dadivoso."
+    }
+  },
+  "sacaleches": {
+    "definition": "Aparato que extrae leche del pecho.",
+    "synonyms": [
+      "extractor de leche"
+    ],
+    "example": {
+      "word": "sacaleches",
+      "text": "Compró un sacaleches."
+    },
+    "exampleSynonym": {
+      "word": "extractor de leche",
+      "text": "Compró un extractor de leche."
+    }
+  },
+  "salce": {
+    "definition": "Árbol también conocido como sauce.",
+    "synonyms": [
+      "sauce"
+    ],
+    "example": {
+      "word": "salce",
+      "text": "Había un salce junto al río."
+    },
+    "exampleSynonym": {
+      "word": "sauce",
+      "text": "Había un sauce junto al río."
+    }
+  },
+  "salvilla": {
+    "definition": "Bandeja pequeña para servir tazas o copas.",
+    "synonyms": [
+      "bandeja con pie"
+    ],
+    "example": {
+      "word": "salvilla",
+      "text": "Puso las tazas en la salvilla."
+    },
+    "exampleSynonym": {
+      "word": "bandeja con pie",
+      "text": "Puso las tazas en la bandeja con pie."
+    }
+  },
+  "sensualismo": {
+    "definition": "Idea filosófica según la cual conocemos mediante las sensaciones.",
+    "synonyms": [
+      "pensamiento sensorial"
+    ],
+    "example": {
+      "word": "sensualismo",
+      "text": "Estudió el sensualismo."
+    },
+    "exampleSynonym": {
+      "word": "pensamiento sensorial",
+      "text": "Estudió ese pensamiento sensorial."
+    }
+  },
+  "serreria": {
+    "definition": "Taller donde se corta y prepara madera.",
+    "synonyms": [
+      "aserradero"
+    ],
+    "example": {
+      "word": "serrería",
+      "text": "Visitó la serrería."
+    },
+    "exampleSynonym": {
+      "word": "aserradero",
+      "text": "Visitó el aserradero."
+    }
+  },
+  "sonochar": {
+    "definition": "Permanecer despierto durante las primeras horas de la noche.",
+    "synonyms": [
+      "trasnochar"
+    ],
+    "example": {
+      "word": "sonochar",
+      "text": "Tuvo que sonochar."
+    },
+    "exampleSynonym": {
+      "word": "trasnochar",
+      "text": "Tuvo que trasnochar."
+    }
+  },
+  "tangar": {
+    "definition": "Engañar a alguien. También puede significar evitar una responsabilidad.",
+    "synonyms": [
+      "engañar"
+    ],
+    "example": {
+      "word": "tangar",
+      "text": "No quiso tangar a nadie."
+    },
+    "exampleSynonym": {
+      "word": "engañar",
+      "text": "No quiso engañar a nadie."
+    }
+  },
+  "tapear": {
+    "definition": "Salir a tomar pequeñas porciones de comida en bares.",
+    "synonyms": [
+      "ir de tapas"
+    ],
+    "example": {
+      "word": "tapear",
+      "text": "Decidieron tapear por el centro."
+    },
+    "exampleSynonym": {
+      "word": "ir de tapas",
+      "text": "Decidieron ir de tapas por el centro."
+    }
+  },
+  "tonificante": {
+    "definition": "Que ayuda a fortalecer algo o a recuperar energía.",
+    "synonyms": [
+      "fortalecedor"
+    ],
+    "example": {
+      "word": "tonificante",
+      "text": "Buscó una bebida tonificante."
+    },
+    "exampleSynonym": {
+      "word": "fortalecedor",
+      "text": "Buscó una bebida fortalecedora."
+    }
+  },
+  "trabajoso": {
+    "definition": "Que requiere mucho esfuerzo.",
+    "synonyms": [
+      "arduo"
+    ],
+    "example": {
+      "word": "trabajoso",
+      "text": "Fue un viaje trabajoso."
+    },
+    "exampleSynonym": {
+      "word": "arduo",
+      "text": "Fue un viaje arduo."
+    }
+  },
+  "ultratumba": {
+    "definition": "Lugar donde, según algunas creencias, existen los muertos.",
+    "synonyms": [
+      "más allá"
+    ],
+    "example": {
+      "word": "ultratumba",
+      "text": "El cuento habla del ultratumba."
+    },
+    "exampleSynonym": {
+      "word": "más allá",
+      "text": "El cuento habla del más allá."
+    }
+  },
+  "verdin": {
+    "definition": "Capa verde que crece en el agua o en lugares húmedos.",
+    "synonyms": [
+      "moho verde"
+    ],
+    "example": {
+      "word": "verdín",
+      "text": "Había verdín en la pared."
+    },
+    "exampleSynonym": {
+      "word": "moho verde",
+      "text": "Había moho verde en la pared."
+    }
+  },
+  "versalilla": {
+    "definition": "Letra mayúscula del tamaño aproximado de las minúsculas.",
+    "synonyms": [
+      "versalita"
+    ],
+    "example": {
+      "word": "versalilla",
+      "text": "Escribió el título en versalilla."
+    },
+    "exampleSynonym": {
+      "word": "versalita",
+      "text": "Escribió el título en versalita."
+    }
+  },
+  "virtuosismo": {
+    "definition": "Gran habilidad para realizar un arte, como la música.",
+    "synonyms": [
+      "destreza"
+    ],
+    "example": {
+      "word": "virtuosismo",
+      "text": "Tocó con virtuosismo."
+    },
+    "exampleSynonym": {
+      "word": "destreza",
+      "text": "Tocó con destreza."
+    }
+  },
+  "encabezar": {
+    "definition": "Estar al frente de un grupo o una actividad.",
+    "synonyms": [
+      "liderar"
+    ],
+    "example": {
+      "word": "encabezar",
+      "text": "Va a encabezar el equipo."
+    },
+    "exampleSynonym": {
+      "word": "liderar",
+      "text": "Va a liderar el equipo."
+    }
+  },
+  "endulzar": {
+    "definition": "Hacer que algo tenga sabor dulce.",
+    "synonyms": [
+      "azucarar"
+    ],
+    "example": {
+      "word": "endulzar",
+      "text": "Quiso endulzar el café."
+    },
+    "exampleSynonym": {
+      "word": "azucarar",
+      "text": "Quiso azucarar el café."
+    }
+  },
+  "implantar": {
+    "definition": "Poner en práctica una idea, costumbre o sistema.",
+    "synonyms": [
+      "establecer"
+    ],
+    "example": {
+      "word": "implantar",
+      "text": "Quieren implantar un nuevo sistema."
+    },
+    "exampleSynonym": {
+      "word": "establecer",
+      "text": "Quieren establecer un nuevo sistema."
+    }
+  },
+  "insertar": {
+    "definition": "Poner algo dentro de otra cosa o un texto.",
+    "synonyms": [
+      "introducir"
+    ],
+    "example": {
+      "word": "insertar",
+      "text": "Va a insertar una imagen."
+    },
+    "exampleSynonym": {
+      "word": "introducir",
+      "text": "Va a introducir una imagen."
+    }
+  },
+  "integrar": {
+    "definition": "Unir varias partes para formar un conjunto.",
+    "synonyms": [
+      "unir"
+    ],
+    "example": {
+      "word": "integrar",
+      "text": "Quieren integrar los grupos."
+    },
+    "exampleSynonym": {
+      "word": "unir",
+      "text": "Quieren unir los grupos."
+    }
+  },
+  "refrigerante": {
+    "definition": "Que enfría algo o ayuda a mantenerlo frío.",
+    "synonyms": [
+      "enfriador"
+    ],
+    "example": {
+      "word": "refrigerante",
+      "text": "Usaron un líquido refrigerante."
+    },
+    "exampleSynonym": {
+      "word": "enfriador",
+      "text": "Usaron un líquido enfriador."
+    }
+  },
+  "reprimir": {
+    "definition": "Contener una emoción para que no se note.",
+    "synonyms": [
+      "frenar"
+    ],
+    "example": {
+      "word": "reprimir",
+      "text": "Intentó reprimir su alegría."
+    },
+    "exampleSynonym": {
+      "word": "frenar",
+      "text": "Intentó frenar su alegría."
+    }
+  },
+  "restaurar": {
+    "definition": "Devolver algo al estado que tenía antes.",
+    "synonyms": [
+      "restablecer"
+    ],
+    "example": {
+      "word": "restaurar",
+      "text": "Van a restaurar el servicio."
+    },
+    "exampleSynonym": {
+      "word": "restablecer",
+      "text": "Van a restablecer el servicio."
+    }
+  },
+  "traficar": {
+    "definition": "Comerciar con mercancías. A menudo se refiere al comercio ilegal.",
+    "synonyms": [
+      "comerciar"
+    ],
+    "example": {
+      "word": "traficar",
+      "text": "El texto habla de traficar con mercancías."
+    },
+    "exampleSynonym": {
+      "word": "comerciar",
+      "text": "El texto habla de comerciar con mercancías."
+    }
+  },
+  "tranquilizante": {
+    "definition": "Medicamento que reduce la ansiedad o la agitación.",
+    "synonyms": [
+      "sedante"
+    ],
+    "example": {
+      "word": "tranquilizante",
+      "text": "El médico mencionó un tranquilizante."
+    },
+    "exampleSynonym": {
+      "word": "sedante",
+      "text": "El médico mencionó un sedante."
+    }
+  },
+  "angostura": {
+    "definition": "Cualidad de ser estrecho.",
+    "synonyms": [
+      "estrechez"
+    ],
+    "example": {
+      "word": "angostura",
+      "text": "Sorprendió la angostura del paso."
+    },
+    "exampleSynonym": {
+      "word": "estrechez",
+      "text": "Sorprendió la estrechez del paso."
+    }
+  },
+  "antecama": {
+    "definition": "Alfombra pequeña que se coloca delante de una cama.",
+    "synonyms": [
+      "alfombrilla"
+    ],
+    "example": {
+      "word": "antecama",
+      "text": "Puso una antecama junto al lecho."
+    },
+    "exampleSynonym": {
+      "word": "alfombrilla",
+      "text": "Puso una alfombrilla junto al lecho."
+    }
+  },
+  "antipatriota": {
+    "definition": "Persona acusada de actuar contra los intereses de su país.",
+    "synonyms": [
+      "desleal"
+    ],
+    "example": {
+      "word": "antipatriota",
+      "text": "Lo acusaron de antipatriota."
+    },
+    "exampleSynonym": {
+      "word": "desleal",
+      "text": "Lo acusaron de ser desleal a su país."
+    }
+  },
+  "antisudoral": {
+    "definition": "Sustancia que reduce el sudor.",
+    "synonyms": [
+      "antitranspirante"
+    ],
+    "example": {
+      "word": "antisudoral",
+      "text": "Usó un antisudoral."
+    },
+    "exampleSynonym": {
+      "word": "antitranspirante",
+      "text": "Usó un antitranspirante."
+    }
+  },
+  "delirante": {
+    "definition": "Que tiene ideas alejadas de la realidad. También puede indicar algo absurdo.",
+    "synonyms": [
+      "absurdo"
+    ],
+    "example": {
+      "word": "delirante",
+      "text": "Propuso un plan delirante."
+    },
+    "exampleSynonym": {
+      "word": "absurdo",
+      "text": "Propuso un plan absurdo."
+    }
+  }
+}
