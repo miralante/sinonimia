@@ -1,0 +1,1402 @@
+{
+  "teca-discoteca-acortamiento": {
+    "definition": "Discoteca. Se usa de manera informal.",
+    "synonyms": [
+      "discoteca"
+    ],
+    "example": {
+      "word": "teca",
+      "text": "Nos vimos en la teca."
+    },
+    "exampleSynonym": {
+      "word": "discoteca",
+      "text": "Nos vimos en la discoteca."
+    }
+  },
+  "tururu-tres-cartas-iguales": {
+    "definition": "Tres cartas del mismo valor en algunos juegos.",
+    "synonyms": [
+      "trío"
+    ],
+    "example": {
+      "word": "tururú",
+      "text": "Tenía un tururú en la mano."
+    },
+    "exampleSynonym": {
+      "word": "trío",
+      "text": "Tenía un trío en la mano."
+    }
+  },
+  "vocingleria-ruido-de-muchas-voces": {
+    "definition": "Ruido de muchas personas que hablan o gritan.",
+    "synonyms": [
+      "griterío"
+    ],
+    "example": {
+      "word": "vocinglería",
+      "text": "Había mucha vocinglería en el patio."
+    },
+    "exampleSynonym": {
+      "word": "griterío",
+      "text": "Había mucho griterío en el patio."
+    }
+  },
+  "voluntarioso-caprichoso-y-obstinado": {
+    "definition": "Que insiste en hacer siempre su voluntad.",
+    "synonyms": [
+      "obstinado"
+    ],
+    "example": {
+      "word": "voluntarioso",
+      "text": "Era un niño voluntarioso."
+    },
+    "exampleSynonym": {
+      "word": "obstinado",
+      "text": "Era un niño obstinado."
+    }
+  },
+  "culto-homenaje-religioso": {
+    "definition": "Respeto y amor que se muestran a Dios o a un santo.",
+    "synonyms": [
+      "devoción"
+    ],
+    "example": {
+      "word": "culto",
+      "text": "Mostró su culto a la Virgen."
+    },
+    "exampleSynonym": {
+      "word": "devoción",
+      "text": "Mostró su devoción a la Virgen."
+    }
+  },
+  "culto-honor-a-lo-sagrado": {
+    "definition": "Honor que se da a algo considerado sagrado.",
+    "synonyms": [
+      "veneración"
+    ],
+    "example": {
+      "word": "culto",
+      "text": "El texto describe el culto al lugar."
+    },
+    "exampleSynonym": {
+      "word": "veneración",
+      "text": "El texto describe la veneración del lugar."
+    }
+  },
+  "desechar-menospreciar": {
+    "definition": "Tratar algo o a alguien como si valiera poco.",
+    "synonyms": [
+      "menospreciar"
+    ],
+    "example": {
+      "word": "desechar",
+      "text": "No quiso desechar sus ideas."
+    },
+    "exampleSynonym": {
+      "word": "menospreciar",
+      "text": "No quiso menospreciar sus ideas."
+    }
+  },
+  "desechar-renunciar-o-no-admitir": {
+    "definition": "Decidir no aceptar algo.",
+    "synonyms": [
+      "rechazar"
+    ],
+    "example": {
+      "word": "desechar",
+      "text": "Decidió desechar la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "rechazar",
+      "text": "Decidió rechazar la propuesta."
+    }
+  },
+  "desechar-dejar-de-usar": {
+    "definition": "Apartar algo para no volver a usarlo.",
+    "synonyms": [
+      "descartar"
+    ],
+    "example": {
+      "word": "desechar",
+      "text": "Debemos desechar el papel roto."
+    },
+    "exampleSynonym": {
+      "word": "descartar",
+      "text": "Debemos descartar el papel roto."
+    }
+  },
+  "desechar-apartar-un-temor": {
+    "definition": "Dejar de lado un temor o pensamiento.",
+    "synonyms": [
+      "apartar"
+    ],
+    "example": {
+      "word": "desechar",
+      "text": "Intentó desechar sus temores."
+    },
+    "exampleSynonym": {
+      "word": "apartar",
+      "text": "Intentó apartar sus temores."
+    }
+  },
+  "desechar-expulsar-o-arrojar": {
+    "definition": "Lanzar algo fuera.",
+    "synonyms": [
+      "arrojar"
+    ],
+    "example": {
+      "word": "desechar",
+      "text": "El aparato puede desechar agua."
+    },
+    "exampleSynonym": {
+      "word": "arrojar",
+      "text": "El aparato puede arrojar agua."
+    }
+  },
+  "silva-combinacion-metrica": {
+    "definition": "Forma de poesía con versos de siete y once sílabas.",
+    "synonyms": [
+      "forma poética"
+    ],
+    "example": {
+      "word": "silva",
+      "text": "Estudió la silva en clase."
+    },
+    "exampleSynonym": {
+      "word": "forma poética",
+      "text": "Estudió esa forma poética en clase."
+    }
+  },
+  "silva-poema-en-esa-forma": {
+    "definition": "Poema con versos de siete y once sílabas.",
+    "synonyms": [
+      "poema de versos variados"
+    ],
+    "example": {
+      "word": "silva",
+      "text": "Leyó una silva del autor."
+    },
+    "exampleSynonym": {
+      "word": "poema de versos variados",
+      "text": "Leyó un poema de versos variados del autor."
+    }
+  },
+  "totem-emblema-tallado-o-pintado": {
+    "definition": "Figura que representa a un ser protector de un grupo.",
+    "synonyms": [
+      "emblema protector"
+    ],
+    "example": {
+      "word": "tótem",
+      "text": "El museo mostraba un tótem."
+    },
+    "exampleSynonym": {
+      "word": "emblema protector",
+      "text": "El museo mostraba un emblema protector."
+    }
+  },
+  "totem-simbolo-casi-sagrado": {
+    "definition": "Persona o cosa que un grupo considera casi sagrada.",
+    "synonyms": [
+      "símbolo"
+    ],
+    "example": {
+      "word": "tótem",
+      "text": "El poeta era un tótem para el grupo."
+    },
+    "exampleSynonym": {
+      "word": "símbolo",
+      "text": "El poeta era un símbolo para el grupo."
+    }
+  },
+  "totem-estructura-vertical-informativa": {
+    "definition": "Estructura vertical que muestra información o publicidad.",
+    "synonyms": [
+      "panel informativo"
+    ],
+    "example": {
+      "word": "tótem",
+      "text": "Consultó el tótem de la entrada."
+    },
+    "exampleSynonym": {
+      "word": "panel informativo",
+      "text": "Consultó el panel informativo de la entrada."
+    }
+  },
+  "vigilia-oficio-religioso-en-la-vispera": {
+    "definition": "Celebración religiosa antes de una festividad.",
+    "synonyms": [
+      "celebración religiosa"
+    ],
+    "example": {
+      "word": "vigilia",
+      "text": "Asistió a la vigilia del sábado."
+    },
+    "exampleSynonym": {
+      "word": "celebración religiosa",
+      "text": "Asistió a la celebración religiosa del sábado."
+    }
+  },
+  "vigilia-oficio-por-los-difuntos": {
+    "definition": "Oraciones por los difuntos en una iglesia.",
+    "synonyms": [
+      "oración por los difuntos"
+    ],
+    "example": {
+      "word": "vigilia",
+      "text": "Participó en la vigilia por los difuntos."
+    },
+    "exampleSynonym": {
+      "word": "oración por los difuntos",
+      "text": "Participó en la oración por los difuntos."
+    }
+  },
+  "vigilia-abstinencia-religiosa-de-carne": {
+    "definition": "Costumbre religiosa de no comer carne en ciertos días.",
+    "synonyms": [
+      "abstinencia de carne"
+    ],
+    "example": {
+      "word": "vigilia",
+      "text": "Guardó la vigilia del viernes."
+    },
+    "exampleSynonym": {
+      "word": "abstinencia de carne",
+      "text": "Guardó la abstinencia de carne del viernes."
+    }
+  },
+  "vigilia-dia-de-abstinencia-religiosa": {
+    "definition": "Día en que una norma religiosa pide no comer carne.",
+    "synonyms": [
+      "día de abstinencia"
+    ],
+    "example": {
+      "word": "vigilia",
+      "text": "El viernes era día de vigilia."
+    },
+    "exampleSynonym": {
+      "word": "día de abstinencia",
+      "text": "El viernes era día de abstinencia."
+    }
+  },
+  "funcionalismo-architecture-form-follows-function": {
+    "definition": "Diseño que adapta la forma de un edificio a su uso.",
+    "synonyms": [
+      "diseño funcional"
+    ],
+    "example": {
+      "word": "funcionalismo",
+      "text": "El edificio sigue el funcionalismo."
+    },
+    "exampleSynonym": {
+      "word": "diseño funcional",
+      "text": "El edificio sigue el diseño funcional."
+    }
+  },
+  "fulminar-dismiss-from-office-or-position": {
+    "definition": "Quitar a alguien de su cargo de repente.",
+    "synonyms": [
+      "destituir"
+    ],
+    "example": {
+      "word": "fulminar",
+      "text": "Decidieron fulminar al director."
+    },
+    "exampleSynonym": {
+      "word": "destituir",
+      "text": "Decidieron destituir al director."
+    }
+  },
+  "fulminar-attack-with-harsh-criticism": {
+    "definition": "Criticar a alguien con mucha dureza.",
+    "synonyms": [
+      "criticar duramente"
+    ],
+    "example": {
+      "word": "fulminar",
+      "text": "El artículo quiso fulminar al ministro."
+    },
+    "exampleSynonym": {
+      "word": "criticar duramente",
+      "text": "El artículo quiso criticar duramente al ministro."
+    }
+  },
+  "galopar-move-or-progress-quickly": {
+    "definition": "Avanzar muy deprisa.",
+    "synonyms": [
+      "correr"
+    ],
+    "example": {
+      "word": "galopar",
+      "text": "El tiempo parecía galopar."
+    },
+    "exampleSynonym": {
+      "word": "correr",
+      "text": "El tiempo parecía correr."
+    }
+  },
+  "pispear-investigate-or-snoop": {
+    "definition": "Averiguar qué ocurre observando o preguntando.",
+    "synonyms": [
+      "investigar"
+    ],
+    "example": {
+      "word": "pispear",
+      "text": "Quiso pispear lo que pasaba."
+    },
+    "exampleSynonym": {
+      "word": "investigar",
+      "text": "Quiso investigar lo que pasaba."
+    }
+  },
+  "segregar-produce-and-release-substance": {
+    "definition": "Producir y liberar una sustancia en el cuerpo.",
+    "synonyms": [
+      "secretar"
+    ],
+    "example": {
+      "word": "segregar",
+      "text": "Las glándulas pueden segregar saliva."
+    },
+    "exampleSynonym": {
+      "word": "secretar",
+      "text": "Las glándulas pueden secretar saliva."
+    }
+  },
+  "serafico-figuratively-pure-or-angelic": {
+    "definition": "Muy puro o bueno.",
+    "synonyms": [
+      "inocente"
+    ],
+    "example": {
+      "word": "seráfico",
+      "text": "Tenía un rostro seráfico."
+    },
+    "exampleSynonym": {
+      "word": "inocente",
+      "text": "Tenía un rostro inocente."
+    }
+  },
+  "trasmigrar-soul-pass-from-body-to-body": {
+    "definition": "Pasar el alma de un cuerpo a otro, según ciertas creencias.",
+    "synonyms": [
+      "reencarnarse"
+    ],
+    "example": {
+      "word": "trasmigrar",
+      "text": "Creía que el alma podía trasmigrar."
+    },
+    "exampleSynonym": {
+      "word": "reencarnarse",
+      "text": "Creía que el alma podía reencarnarse."
+    }
+  },
+  "troquel-engraved-die-for-marking-metal": {
+    "definition": "Molde grabado para marcar metal.",
+    "synonyms": [
+      "molde"
+    ],
+    "example": {
+      "word": "troquel",
+      "text": "El taller conserva un troquel."
+    },
+    "exampleSynonym": {
+      "word": "molde",
+      "text": "El taller conserva un molde."
+    }
+  },
+  "ulterior-located-farther-beyond-a-place": {
+    "definition": "Que está más lejos de un lugar.",
+    "synonyms": [
+      "lejos"
+    ],
+    "example": {
+      "word": "ulterior",
+      "text": "El texto habla de una región ulterior."
+    },
+    "exampleSynonym": {
+      "word": "lejos",
+      "text": "El texto habla de una región lejos de aquí."
+    }
+  },
+  "copiar-imitate-person-or-behavior": {
+    "definition": "Imitar la manera de actuar de alguien.",
+    "synonyms": [
+      "imitar"
+    ],
+    "example": {
+      "word": "copiar",
+      "text": "No quiso copiar sus gestos."
+    },
+    "exampleSynonym": {
+      "word": "imitar",
+      "text": "No quiso imitar sus gestos."
+    }
+  },
+  "senalar-show-or-indicate-a-place": {
+    "definition": "Mostrar dónde está algo.",
+    "synonyms": [
+      "indicar"
+    ],
+    "example": {
+      "word": "señalar",
+      "text": "Puede señalar la calle en el mapa."
+    },
+    "exampleSynonym": {
+      "word": "indicar",
+      "text": "Puede indicar la calle en el mapa."
+    }
+  },
+  "senalar-set-a-date-or-time": {
+    "definition": "Elegir una fecha o un momento.",
+    "synonyms": [
+      "fijar"
+    ],
+    "example": {
+      "word": "señalar",
+      "text": "Van a señalar la fecha de reunión."
+    },
+    "exampleSynonym": {
+      "word": "fijar",
+      "text": "Van a fijar la fecha de reunión."
+    }
+  },
+  "senalar-assign-blame-or-responsibility": {
+    "definition": "Decir quién tiene la culpa de algo.",
+    "synonyms": [
+      "culpar"
+    ],
+    "example": {
+      "word": "señalar",
+      "text": "No quiso señalar al responsable."
+    },
+    "exampleSynonym": {
+      "word": "culpar",
+      "text": "No quiso culpar al responsable."
+    }
+  },
+  "trastorno-physical-or-mental-health-condition": {
+    "definition": "Problema que afecta la salud física o mental.",
+    "synonyms": [
+      "problema de salud"
+    ],
+    "example": {
+      "word": "trastorno",
+      "text": "El médico explicó el trastorno."
+    },
+    "exampleSynonym": {
+      "word": "problema de salud",
+      "text": "El médico explicó el problema de salud."
+    }
+  },
+  "trazar-plan-project-or-route": {
+    "definition": "Planear los detalles de un proyecto o recorrido.",
+    "synonyms": [
+      "planear"
+    ],
+    "example": {
+      "word": "trazar",
+      "text": "Quiso trazar la ruta."
+    },
+    "exampleSynonym": {
+      "word": "planear",
+      "text": "Quiso planear la ruta."
+    }
+  },
+  "chichonera-crib-head-protector": {
+    "definition": "Almohadilla de una cuna que evita golpes.",
+    "synonyms": [
+      "almohadilla protectora"
+    ],
+    "example": {
+      "word": "chichonera",
+      "text": "La foto muestra una chichonera."
+    },
+    "exampleSynonym": {
+      "word": "almohadilla protectora",
+      "text": "La foto muestra una almohadilla protectora."
+    }
+  },
+  "repujador-tool-for-making-relief-designs": {
+    "definition": "Herramienta para marcar dibujos en relieve.",
+    "synonyms": [
+      "punzón de repujar"
+    ],
+    "example": {
+      "word": "repujador",
+      "text": "Usó un repujador sobre el cuero."
+    },
+    "exampleSynonym": {
+      "word": "punzón de repujar",
+      "text": "Usó un punzón de repujar sobre el cuero."
+    }
+  },
+  "fructifero-producing-good-results": {
+    "definition": "Que da buenos resultados.",
+    "synonyms": [
+      "provechoso"
+    ],
+    "example": {
+      "word": "fructífero",
+      "text": "Fue un encuentro fructífero."
+    },
+    "exampleSynonym": {
+      "word": "provechoso",
+      "text": "Fue un encuentro provechoso."
+    }
+  },
+  "sazonador-tool-for-adding-seasoning": {
+    "definition": "Utensilio para añadir condimentos a la comida.",
+    "synonyms": [
+      "dispensador de especias"
+    ],
+    "example": {
+      "word": "sazonador",
+      "text": "Llenó el sazonador de pimienta."
+    },
+    "exampleSynonym": {
+      "word": "dispensador de especias",
+      "text": "Llenó el dispensador de especias de pimienta."
+    }
+  },
+  "sincope-sound-loss-inside-word": {
+    "definition": "Pérdida de un sonido dentro de una palabra.",
+    "synonyms": [
+      "síncopa"
+    ],
+    "example": {
+      "word": "síncope",
+      "text": "El ejemplo muestra una síncope."
+    },
+    "exampleSynonym": {
+      "word": "síncopa",
+      "text": "El ejemplo muestra una síncopa."
+    }
+  },
+  "terracota-clay-like-color": {
+    "definition": "Color parecido al de la arcilla cocida.",
+    "synonyms": [
+      "color teja"
+    ],
+    "example": {
+      "word": "terracota",
+      "text": "Pintó la pared de terracota."
+    },
+    "exampleSynonym": {
+      "word": "color teja",
+      "text": "Pintó la pared de color teja."
+    }
+  },
+  "consciente-aware-of-fact": {
+    "definition": "Que sabe o nota algo con claridad.",
+    "synonyms": [
+      "enterado"
+    ],
+    "example": {
+      "word": "consciente",
+      "text": "Estaba consciente del cambio."
+    },
+    "exampleSynonym": {
+      "word": "enterado",
+      "text": "Estaba enterado del cambio."
+    }
+  },
+  "vampiresa-seductora-que-se-aprovecha": {
+    "definition": "Mujer que atrae a otros para aprovecharse de ellos.",
+    "synonyms": [
+      "seductora manipuladora"
+    ],
+    "example": {
+      "word": "vampiresa",
+      "text": "El relato describe a una vampiresa."
+    },
+    "exampleSynonym": {
+      "word": "seductora manipuladora",
+      "text": "El relato describe a una seductora manipuladora."
+    }
+  },
+  "alcahuete-persona-o-cosa-que-encubre": {
+    "definition": "Persona o cosa que oculta una acción.",
+    "synonyms": [
+      "encubridor"
+    ],
+    "example": {
+      "word": "alcahuete",
+      "text": "Lo llamaron alcahuete por ocultar el hecho."
+    },
+    "exampleSynonym": {
+      "word": "encubridor",
+      "text": "Lo llamaron encubridor por ocultar el hecho."
+    }
+  },
+  "avellana-semilla-comestible": {
+    "definition": "Semilla comestible dentro de la cáscara.",
+    "synonyms": [
+      "semilla de avellana"
+    ],
+    "example": {
+      "word": "avellana",
+      "text": "Partió una avellana."
+    },
+    "exampleSynonym": {
+      "word": "semilla de avellana",
+      "text": "Partió una semilla de avellana."
+    }
+  },
+  "brutalidad-accion-torpe-o-cruel": {
+    "definition": "Acción grosera o cruel.",
+    "synonyms": [
+      "salvajada"
+    ],
+    "example": {
+      "word": "brutalidad",
+      "text": "Denunció aquella brutalidad."
+    },
+    "exampleSynonym": {
+      "word": "salvajada",
+      "text": "Denunció aquella salvajada."
+    }
+  },
+  "brutalidad-descontrol-de-pasiones": {
+    "definition": "Falta de control de los sentimientos.",
+    "synonyms": [
+      "descontrol"
+    ],
+    "example": {
+      "word": "brutalidad",
+      "text": "Criticó su brutalidad."
+    },
+    "exampleSynonym": {
+      "word": "descontrol",
+      "text": "Criticó su descontrol."
+    }
+  },
+  "calada-corte-para-probar-fruta": {
+    "definition": "Corte en una fruta para probarla.",
+    "synonyms": [
+      "corte de prueba"
+    ],
+    "example": {
+      "word": "calada",
+      "text": "Hizo una calada en el melón."
+    },
+    "exampleSynonym": {
+      "word": "corte de prueba",
+      "text": "Hizo un corte de prueba en el melón."
+    }
+  },
+  "cortejar-acompanar-para-agradar": {
+    "definition": "Acompañar a alguien para agradarle.",
+    "synonyms": [
+      "acompañar"
+    ],
+    "example": {
+      "word": "cortejar",
+      "text": "Quiso cortejar a su invitado."
+    },
+    "exampleSynonym": {
+      "word": "acompañar",
+      "text": "Quiso acompañar a su invitado."
+    }
+  },
+  "deslizar-resbalar": {
+    "definition": "Moverse sin control sobre una superficie lisa.",
+    "synonyms": [
+      "resbalar"
+    ],
+    "example": {
+      "word": "deslizar",
+      "text": "El pie pudo deslizarse en el hielo."
+    },
+    "exampleSynonym": {
+      "word": "resbalar",
+      "text": "El pie pudo resbalar en el hielo."
+    }
+  },
+  "deslizar-insinuar-una-idea": {
+    "definition": "Mencionar algo de forma indirecta.",
+    "synonyms": [
+      "insinuar"
+    ],
+    "example": {
+      "word": "deslizar",
+      "text": "Quiso deslizar una crítica."
+    },
+    "exampleSynonym": {
+      "word": "insinuar",
+      "text": "Quiso insinuar una crítica."
+    }
+  },
+  "transmisor-aparato-que-emite-senales": {
+    "definition": "Aparato que envía señales a distancia.",
+    "synonyms": [
+      "emisor de señales"
+    ],
+    "example": {
+      "word": "transmisor",
+      "text": "Revisó el transmisor de radio."
+    },
+    "exampleSynonym": {
+      "word": "emisor de señales",
+      "text": "Revisó el emisor de señales de radio."
+    }
+  },
+  "vocear-jactarse-publicamente": {
+    "definition": "Alabarse en público.",
+    "synonyms": [
+      "jactarse"
+    ],
+    "example": {
+      "word": "vocear",
+      "text": "Solía vocear sus logros."
+    },
+    "exampleSynonym": {
+      "word": "jactarse",
+      "text": "Solía jactarse de sus logros."
+    }
+  },
+  "retorcer-deform-object": {
+    "definition": "Cambiar la forma de algo al doblarlo con fuerza.",
+    "synonyms": [
+      "deformar"
+    ],
+    "example": {
+      "word": "retorcer",
+      "text": "No quiso retorcer el alambre."
+    },
+    "exampleSynonym": {
+      "word": "deformar",
+      "text": "No quiso deformar el alambre."
+    }
+  },
+  "retorcer-distort-the-meaning": {
+    "definition": "Cambiar el sentido de algo al explicarlo.",
+    "synonyms": [
+      "tergiversar"
+    ],
+    "example": {
+      "word": "retorcer",
+      "text": "Intentó retorcer sus palabras."
+    },
+    "exampleSynonym": {
+      "word": "tergiversar",
+      "text": "Intentó tergiversar sus palabras."
+    }
+  },
+  "tirilla-pieza-del-cuello-de-camisa": {
+    "definition": "Tira de tela que forma parte del cuello de una camisa.",
+    "synonyms": [
+      "banda del cuello"
+    ],
+    "example": {
+      "word": "tirilla",
+      "text": "Arregló la tirilla de la camisa."
+    },
+    "exampleSynonym": {
+      "word": "banda del cuello",
+      "text": "Arregló la banda del cuello de la camisa."
+    }
+  },
+  "transversal-que-abarca-varias-areas": {
+    "definition": "Que afecta a varias áreas o disciplinas.",
+    "synonyms": [
+      "común a varias áreas"
+    ],
+    "example": {
+      "word": "transversal",
+      "text": "Es un tema transversal."
+    },
+    "exampleSynonym": {
+      "word": "común a varias áreas",
+      "text": "Es un tema común a varias áreas."
+    }
+  },
+  "desorbitar-exceder-lo-razonable": {
+    "definition": "Hacer que algo supere mucho lo razonable.",
+    "synonyms": [
+      "disparar"
+    ],
+    "example": {
+      "word": "desorbitar",
+      "text": "La demanda puede desorbitar el precio."
+    },
+    "exampleSynonym": {
+      "word": "disparar",
+      "text": "La demanda puede disparar el precio."
+    }
+  },
+  "respingar-salpicar-un-liquido": {
+    "definition": "Salpicar un líquido en pequeñas gotas.",
+    "synonyms": [
+      "salpicar"
+    ],
+    "example": {
+      "word": "respingar",
+      "text": "El agua empezó a respingar."
+    },
+    "exampleSynonym": {
+      "word": "salpicar",
+      "text": "El agua empezó a salpicar."
+    }
+  },
+  "glorificar-rendir-honor-divino": {
+    "definition": "Dar honor religioso a alguien o algo.",
+    "synonyms": [
+      "venerar"
+    ],
+    "example": {
+      "word": "glorificar",
+      "text": "El canto busca glorificar a Dios."
+    },
+    "exampleSynonym": {
+      "word": "venerar",
+      "text": "El canto busca venerar a Dios."
+    }
+  },
+  "solapar-ocultar-o-disimular": {
+    "definition": "Ocultar algo para que no se note.",
+    "synonyms": [
+      "encubrir"
+    ],
+    "example": {
+      "word": "solapar",
+      "text": "Quiso solapar el error."
+    },
+    "exampleSynonym": {
+      "word": "encubrir",
+      "text": "Quiso encubrir el error."
+    }
+  },
+  "trinar-cantar-con-voz-aguda": {
+    "definition": "Cantar con voz aguda y melodiosa.",
+    "synonyms": [
+      "gorjear"
+    ],
+    "example": {
+      "word": "trinar",
+      "text": "El pájaro empezó a trinar."
+    },
+    "exampleSynonym": {
+      "word": "gorjear",
+      "text": "El pájaro empezó a gorjear."
+    }
+  },
+  "triptico-folleto-de-tres-partes": {
+    "definition": "Folleto dividido en tres partes.",
+    "synonyms": [
+      "folleto de tres partes"
+    ],
+    "example": {
+      "word": "tríptico",
+      "text": "Leyó el tríptico del museo."
+    },
+    "exampleSynonym": {
+      "word": "folleto de tres partes",
+      "text": "Leyó el folleto de tres partes del museo."
+    }
+  },
+  "charada-juego-de-adivinar-con-gestos": {
+    "definition": "Juego de adivinar palabras mediante gestos.",
+    "synonyms": [
+      "juego de mímica"
+    ],
+    "example": {
+      "word": "charada",
+      "text": "Jugamos a la charada."
+    },
+    "exampleSynonym": {
+      "word": "juego de mímica",
+      "text": "Jugamos al juego de mímica."
+    }
+  },
+  "tarumba-que-siente-mareo": {
+    "definition": "Que siente mareo o pierde el equilibrio.",
+    "synonyms": [
+      "mareado"
+    ],
+    "example": {
+      "word": "tarumba",
+      "text": "Se quedó tarumba al levantarse."
+    },
+    "exampleSynonym": {
+      "word": "mareado",
+      "text": "Se quedó mareado al levantarse."
+    }
+  },
+  "retenedor-aparato-para-mantener-los-dientes": {
+    "definition": "Aparato dental que mantiene los dientes en su posición.",
+    "synonyms": [
+      "aparato de retención"
+    ],
+    "example": {
+      "word": "retenedor",
+      "text": "Lleva un retenedor dental."
+    },
+    "exampleSynonym": {
+      "word": "aparato de retención",
+      "text": "Lleva un aparato de retención dental."
+    }
+  },
+  "gambito-maniobra-para-obtener-ventaja": {
+    "definition": "Decisión arriesgada para conseguir una ventaja.",
+    "synonyms": [
+      "táctica"
+    ],
+    "example": {
+      "word": "gambito",
+      "text": "Su gambito sorprendió al equipo."
+    },
+    "exampleSynonym": {
+      "word": "táctica",
+      "text": "Su táctica sorprendió al equipo."
+    }
+  },
+  "garrapinar-quitar-algo-agarrandolo-con-rapidez": {
+    "definition": "Quitar algo a alguien con rapidez.",
+    "synonyms": [
+      "arrebatar"
+    ],
+    "example": {
+      "word": "garrapinarle",
+      "text": "Intentó garrapinarle el papel."
+    },
+    "exampleSynonym": {
+      "word": "arrebatar",
+      "text": "Intentó arrebatarle el papel."
+    }
+  },
+  "sazon-sabor-que-da-el-condimento": {
+    "definition": "Sabor que los condimentos dan a la comida.",
+    "synonyms": [
+      "sabor"
+    ],
+    "example": {
+      "word": "sazón",
+      "text": "La sopa tenía buena sazón."
+    },
+    "exampleSynonym": {
+      "word": "sabor",
+      "text": "La sopa tenía buen sabor."
+    }
+  },
+  "desestimar-restar-importancia-a-algo": {
+    "definition": "Considerar que algo tiene poca importancia.",
+    "synonyms": [
+      "menospreciar"
+    ],
+    "example": {
+      "word": "desestimar",
+      "text": "No quiso desestimar la ayuda."
+    },
+    "exampleSynonym": {
+      "word": "menospreciar",
+      "text": "No quiso menospreciar la ayuda."
+    }
+  },
+  "secular-lasting-or-recurring-over-centuries": {
+    "definition": "Que dura muchos siglos o se repite cada siglo.",
+    "synonyms": [
+      "centenaria"
+    ],
+    "example": {
+      "word": "secular",
+      "text": "Era una tradición secular."
+    },
+    "exampleSynonym": {
+      "word": "centenaria",
+      "text": "Era una tradición centenaria."
+    }
+  },
+  "tratado-obra-ordenada-sobre-una-materia": {
+    "definition": "Libro que explica una materia de forma detallada.",
+    "synonyms": [
+      "manual"
+    ],
+    "example": {
+      "word": "tratado",
+      "text": "Consultó un tratado de historia."
+    },
+    "exampleSynonym": {
+      "word": "manual",
+      "text": "Consultó un manual de historia."
+    }
+  },
+  "ultramarino-producto-traido-de-otro-pais": {
+    "definition": "Producto traído de un país al otro lado del mar.",
+    "synonyms": [
+      "producto importado"
+    ],
+    "example": {
+      "word": "ultramarino",
+      "text": "Compró un ultramarino en la tienda."
+    },
+    "exampleSynonym": {
+      "word": "producto importado",
+      "text": "Compró un producto importado en la tienda."
+    }
+  },
+  "ultramarino-tienda-de-comestibles": {
+    "definition": "Tienda de alimentos y otros productos diarios.",
+    "synonyms": [
+      "tienda de comestibles"
+    ],
+    "example": {
+      "word": "ultramarino",
+      "text": "Entró en un ultramarino."
+    },
+    "exampleSynonym": {
+      "word": "tienda de comestibles",
+      "text": "Entró en una tienda de comestibles."
+    }
+  },
+  "deslindar-separar-o-distinguir-ideas": {
+    "definition": "Distinguir una idea de otra.",
+    "synonyms": [
+      "distinguir"
+    ],
+    "example": {
+      "word": "deslindar",
+      "text": "Conviene deslindar ambos conceptos."
+    },
+    "exampleSynonym": {
+      "word": "distinguir",
+      "text": "Conviene distinguir ambos conceptos."
+    }
+  },
+  "opacar-hacer-que-alguien-destaque-menos": {
+    "definition": "Hacer que algo destaque menos.",
+    "synonyms": [
+      "eclipsar"
+    ],
+    "example": {
+      "word": "opacar",
+      "text": "El éxito pudo opacar su trabajo."
+    },
+    "exampleSynonym": {
+      "word": "eclipsar",
+      "text": "El éxito pudo eclipsar su trabajo."
+    }
+  },
+  "sombrerera-mueble-para-guardar-sombreros": {
+    "definition": "Caja o mueble para guardar sombreros.",
+    "synonyms": [
+      "caja para sombreros"
+    ],
+    "example": {
+      "word": "sombrerera",
+      "text": "Dejó el sombrero en la sombrerera."
+    },
+    "exampleSynonym": {
+      "word": "caja para sombreros",
+      "text": "Dejó el sombrero en la caja para sombreros."
+    }
+  },
+  "respingo-gesto-de-desagrado": {
+    "definition": "Gesto que muestra enfado o rechazo.",
+    "synonyms": [
+      "gesto de rechazo"
+    ],
+    "example": {
+      "word": "respingo",
+      "text": "Respondió con un respingo."
+    },
+    "exampleSynonym": {
+      "word": "gesto de rechazo",
+      "text": "Respondió con un gesto de rechazo."
+    }
+  },
+  "ristra-serie-de-cosas": {
+    "definition": "Serie de cosas colocadas una tras otra.",
+    "synonyms": [
+      "hilera"
+    ],
+    "example": {
+      "word": "ristra",
+      "text": "Había una ristra de luces."
+    },
+    "exampleSynonym": {
+      "word": "hilera",
+      "text": "Había una hilera de luces."
+    }
+  },
+  "solariego-descendiente-de-linaje-noble": {
+    "definition": "Que viene de una familia antigua y noble.",
+    "synonyms": [
+      "hidalgo"
+    ],
+    "example": {
+      "word": "solariego",
+      "text": "El relato menciona a un solariego."
+    },
+    "exampleSynonym": {
+      "word": "hidalgo",
+      "text": "El relato menciona a un hidalgo."
+    }
+  },
+  "solariego-antiguo-y-noble": {
+    "definition": "Antiguo y perteneciente a la nobleza.",
+    "synonyms": [
+      "aristocrático"
+    ],
+    "example": {
+      "word": "solariego",
+      "text": "Visitó el palacio solariego."
+    },
+    "exampleSynonym": {
+      "word": "aristocrático",
+      "text": "Visitó el palacio aristocrático."
+    }
+  },
+  "solariego-vasallo-medieval": {
+    "definition": "Persona sometida a un señor en la Edad Media.",
+    "synonyms": [
+      "vasallo"
+    ],
+    "example": {
+      "word": "solariego",
+      "text": "El texto describe al solariego."
+    },
+    "exampleSynonym": {
+      "word": "vasallo",
+      "text": "El texto describe al vasallo."
+    }
+  },
+  "tramar-plan-complicated-task": {
+    "definition": "Organizar con habilidad una tarea difícil.",
+    "synonyms": [
+      "organizar"
+    ],
+    "example": {
+      "word": "tramar",
+      "text": "Quiso tramar el plan en secreto."
+    },
+    "exampleSynonym": {
+      "word": "organizar",
+      "text": "Quiso organizar el plan en secreto."
+    }
+  },
+  "tramar-weave-fabric": {
+    "definition": "Pasar unos hilos entre otros para formar tela.",
+    "synonyms": [
+      "tejer"
+    ],
+    "example": {
+      "word": "tramar",
+      "text": "Aprendió a tramar la tela."
+    },
+    "exampleSynonym": {
+      "word": "tejer",
+      "text": "Aprendió a tejer la tela."
+    }
+  },
+  "trapicheo-shady-scheming": {
+    "definition": "Tratos para conseguir algo, a veces de forma ilegal.",
+    "synonyms": [
+      "chanchullo"
+    ],
+    "example": {
+      "word": "trapicheo",
+      "text": "Sospecharon un trapicheo."
+    },
+    "exampleSynonym": {
+      "word": "chanchullo",
+      "text": "Sospecharon un chanchullo."
+    }
+  },
+  "cronologia-science-of-dating-events": {
+    "definition": "Estudio de las fechas y el orden de los hechos históricos.",
+    "synonyms": [
+      "datación histórica"
+    ],
+    "example": {
+      "word": "cronología",
+      "text": "Estudió cronología histórica."
+    },
+    "exampleSynonym": {
+      "word": "datación histórica",
+      "text": "Estudió la datación histórica."
+    }
+  },
+  "debito-personal-obligation": {
+    "definition": "Compromiso que alguien tiene con otra persona.",
+    "synonyms": [
+      "compromiso"
+    ],
+    "example": {
+      "word": "débito",
+      "text": "Sentía un débito con su maestro."
+    },
+    "exampleSynonym": {
+      "word": "compromiso",
+      "text": "Sentía un compromiso con su maestro."
+    }
+  },
+  "todoterreno-adaptable-to-any-place": {
+    "definition": "Que se adapta bien a distintos lugares.",
+    "synonyms": [
+      "adaptable"
+    ],
+    "example": {
+      "word": "todoterreno",
+      "text": "Buscan un equipo todoterreno."
+    },
+    "exampleSynonym": {
+      "word": "adaptable",
+      "text": "Buscan un equipo adaptable."
+    }
+  },
+  "tumbo-fall-or-rollover": {
+    "definition": "Caída fuerte o voltereta.",
+    "synonyms": [
+      "vuelco"
+    ],
+    "example": {
+      "word": "tumbo",
+      "text": "El carro dio un tumbo."
+    },
+    "exampleSynonym": {
+      "word": "vuelco",
+      "text": "El carro dio un vuelco."
+    }
+  },
+  "tumbo-large-wave-undulation": {
+    "definition": "Gran movimiento de una ola del mar.",
+    "synonyms": [
+      "oleaje"
+    ],
+    "example": {
+      "word": "tumbo",
+      "text": "Se veía el tumbo del mar."
+    },
+    "exampleSynonym": {
+      "word": "oleaje",
+      "text": "Se veía el oleaje del mar."
+    }
+  },
+  "tumbo-land-undulation": {
+    "definition": "Subida y bajada suave del terreno.",
+    "synonyms": [
+      "ondulación"
+    ],
+    "example": {
+      "word": "tumbo",
+      "text": "El camino seguía el tumbo del terreno."
+    },
+    "exampleSynonym": {
+      "word": "ondulación",
+      "text": "El camino seguía la ondulación del terreno."
+    }
+  },
+  "tumbo-rumbling-noise": {
+    "definition": "Ruido fuerte y prolongado que resuena.",
+    "synonyms": [
+      "estruendo"
+    ],
+    "example": {
+      "word": "tumbo",
+      "text": "Se oyó un tumbo lejano."
+    },
+    "exampleSynonym": {
+      "word": "estruendo",
+      "text": "Se oyó un estruendo lejano."
+    }
+  },
+  "chorlo-tourmaline": {
+    "definition": "Mineral conocido también como turmalina.",
+    "synonyms": [
+      "turmalina"
+    ],
+    "example": {
+      "word": "chorlo",
+      "text": "La muestra era de chorlo."
+    },
+    "exampleSynonym": {
+      "word": "turmalina",
+      "text": "La muestra era de turmalina."
+    }
+  },
+  "desmallar-remove-fish-from-net": {
+    "definition": "Sacar los peces atrapados en una red.",
+    "synonyms": [
+      "sacar de la red"
+    ],
+    "example": {
+      "word": "desmallar",
+      "text": "Empezaron a desmallar los peces."
+    },
+    "exampleSynonym": {
+      "word": "sacar de la red",
+      "text": "Empezaron a sacar de la red los peces."
+    }
+  },
+  "tarantela-dance-music": {
+    "definition": "Música rápida que acompaña a la tarantela.",
+    "synonyms": [
+      "melodía napolitana"
+    ],
+    "example": {
+      "word": "tarantela",
+      "text": "Sonó una tarantela en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "melodía napolitana",
+      "text": "Sonó una melodía napolitana en la plaza."
+    }
+  },
+  "decoro-respect-or-honor": {
+    "definition": "Respeto que merece alguien por su cargo.",
+    "synonyms": [
+      "respeto"
+    ],
+    "example": {
+      "word": "decoro",
+      "text": "Lo trató con decoro."
+    },
+    "exampleSynonym": {
+      "word": "respeto",
+      "text": "Lo trató con respeto."
+    }
+  },
+  "decoro-decency-or-modesty": {
+    "definition": "Decencia al comportarse.",
+    "synonyms": [
+      "decencia"
+    ],
+    "example": {
+      "word": "decoro",
+      "text": "Actuó con decoro."
+    },
+    "exampleSynonym": {
+      "word": "decencia",
+      "text": "Actuó con decencia."
+    }
+  },
+  "desenlace-resolution-of-story": {
+    "definition": "Final de una historia donde se resuelve lo ocurrido.",
+    "synonyms": [
+      "final"
+    ],
+    "example": {
+      "word": "desenlace",
+      "text": "Le gustó el desenlace del libro."
+    },
+    "exampleSynonym": {
+      "word": "final",
+      "text": "Le gustó el final del libro."
+    }
+  },
+  "esplendor-prestige-or-luster": {
+    "definition": "Brillo o fama que da prestigio.",
+    "synonyms": [
+      "lustre"
+    ],
+    "example": {
+      "word": "esplendor",
+      "text": "La ciudad recuperó su esplendor."
+    },
+    "exampleSynonym": {
+      "word": "lustre",
+      "text": "La ciudad recuperó su lustre."
+    }
+  }
+}
