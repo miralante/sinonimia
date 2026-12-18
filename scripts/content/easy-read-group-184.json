@@ -1,0 +1,1402 @@
+{
+  "portacincha": {
+    "definition": "Correa bajo la silla que sujeta la cincha.",
+    "synonyms": [
+      "correa de cincha"
+    ],
+    "example": {
+      "word": "portacincha",
+      "text": "El cuidador revisó el portacincha."
+    },
+    "exampleSynonym": {
+      "word": "correa de cincha",
+      "text": "El cuidador revisó la correa de cincha."
+    }
+  },
+  "portaherramientas": {
+    "definition": "Parte de una máquina que sujeta una herramienta.",
+    "synonyms": [
+      "soporte de herramienta"
+    ],
+    "example": {
+      "word": "portaherramientas",
+      "text": "La máquina tiene un portaherramientas."
+    },
+    "exampleSynonym": {
+      "word": "soporte de herramienta",
+      "text": "La máquina tiene un soporte de herramienta."
+    }
+  },
+  "portamaletas": {
+    "definition": "Soporte donde se sujetan las maletas de un vehículo.",
+    "synonyms": [
+      "portaequipajes"
+    ],
+    "example": {
+      "word": "portamaletas",
+      "text": "Pusieron las maletas en el portamaletas."
+    },
+    "exampleSynonym": {
+      "word": "portaequipajes",
+      "text": "Pusieron las maletas en el portaequipajes."
+    }
+  },
+  "portamira": {
+    "definition": "Persona que sostiene una regla para medir alturas en terrenos.",
+    "synonyms": [
+      "ayudante de topografía"
+    ],
+    "example": {
+      "word": "portamira",
+      "text": "El portamira sostuvo la regla vertical."
+    },
+    "exampleSynonym": {
+      "word": "ayudante de topografía",
+      "text": "El ayudante de topografía sostuvo la regla vertical."
+    }
+  },
+  "portapaz": {
+    "definition": "Placa que se besa en una ceremonia de la misa.",
+    "synonyms": [
+      "placa de la paz"
+    ],
+    "example": {
+      "word": "portapaz",
+      "text": "La ceremonia incluía un portapaz."
+    },
+    "exampleSynonym": {
+      "word": "placa de la paz",
+      "text": "La ceremonia incluía una placa de la paz."
+    }
+  },
+  "portaviandas": {
+    "definition": "Recipiente para llevar comida en uno o varios compartimentos.",
+    "synonyms": [
+      "fiambrera"
+    ],
+    "example": {
+      "word": "portaviandas",
+      "text": "Guardó la comida en el portaviandas."
+    },
+    "exampleSynonym": {
+      "word": "fiambrera",
+      "text": "Guardó la comida en la fiambrera."
+    }
+  },
+  "portavocia": {
+    "definition": "Cargo de quien habla oficialmente por un grupo.",
+    "synonyms": [
+      "función de portavoz"
+    ],
+    "example": {
+      "word": "portavocía",
+      "text": "Ana asumió la portavocía del grupo."
+    },
+    "exampleSynonym": {
+      "word": "función de portavoz",
+      "text": "Ana asumió la función de portavoz del grupo."
+    }
+  },
+  "portillera": {
+    "definition": "Entrada pequeña en la cerca de una finca.",
+    "synonyms": [
+      "puerta rural"
+    ],
+    "example": {
+      "word": "portillera",
+      "text": "Cruzaron la portillera al salir."
+    },
+    "exampleSynonym": {
+      "word": "puerta rural",
+      "text": "Cruzaron la puerta rural al salir."
+    }
+  },
+  "posicionar": {
+    "definition": "Colocar algo o a alguien en un lugar concreto.",
+    "synonyms": [
+      "situar"
+    ],
+    "example": {
+      "word": "posicionar",
+      "text": "Hay que posicionar la mesa junto a la ventana."
+    },
+    "exampleSynonym": {
+      "word": "situar",
+      "text": "Hay que situar la mesa junto a la ventana."
+    }
+  },
+  "posma": {
+    "definition": "Lentitud excesiva al hacer algo.",
+    "synonyms": [
+      "pachorra"
+    ],
+    "example": {
+      "word": "posma",
+      "text": "Su posma retrasó la salida."
+    },
+    "exampleSynonym": {
+      "word": "pachorra",
+      "text": "Su pachorra retrasó la salida."
+    }
+  },
+  "postdata": {
+    "definition": "Nota añadida al final de una carta, después de la firma.",
+    "synonyms": [
+      "posdata"
+    ],
+    "example": {
+      "word": "postdata",
+      "text": "Añadió una postdata a la carta."
+    },
+    "exampleSynonym": {
+      "word": "posdata",
+      "text": "Añadió una posdata a la carta."
+    }
+  },
+  "postinear": {
+    "definition": "Presumir o darse importancia. Es una palabra informal.",
+    "synonyms": [
+      "presumir"
+    ],
+    "example": {
+      "word": "postinear",
+      "text": "Le gusta postinear delante de sus amigos."
+    },
+    "exampleSynonym": {
+      "word": "presumir",
+      "text": "Le gusta presumir delante de sus amigos."
+    }
+  },
+  "potrada": {
+    "definition": "Grupo de potros de una misma finca o dueño.",
+    "synonyms": [
+      "grupo de potros"
+    ],
+    "example": {
+      "word": "potrada",
+      "text": "La potrada salió al campo."
+    },
+    "exampleSynonym": {
+      "word": "grupo de potros",
+      "text": "El grupo de potros salió al campo."
+    }
+  },
+  "poyal": {
+    "definition": "Paño a rayas que cubre un asiento de piedra.",
+    "synonyms": [
+      "paño listado"
+    ],
+    "example": {
+      "word": "poyal",
+      "text": "El poyal cubría el asiento de piedra."
+    },
+    "exampleSynonym": {
+      "word": "paño listado",
+      "text": "El paño listado cubría el asiento de piedra."
+    }
+  },
+  "pozal": {
+    "definition": "Cubo que se usa para sacar agua de un pozo.",
+    "synonyms": [
+      "cubo de pozo"
+    ],
+    "example": {
+      "word": "pozal",
+      "text": "Bajó el pozal para sacar agua."
+    },
+    "exampleSynonym": {
+      "word": "cubo de pozo",
+      "text": "Bajó el cubo de pozo para sacar agua."
+    }
+  },
+  "pradal": {
+    "definition": "Terreno cubierto de hierba.",
+    "synonyms": [
+      "pradera"
+    ],
+    "example": {
+      "word": "pradal",
+      "text": "Las vacas pastaban en el pradal."
+    },
+    "exampleSynonym": {
+      "word": "pradera",
+      "text": "Las vacas pastaban en la pradera."
+    }
+  },
+  "preciosismo": {
+    "definition": "Cuidado exagerado al escribir o hablar.",
+    "synonyms": [
+      "estilo demasiado adornado"
+    ],
+    "example": {
+      "word": "preciosismo",
+      "text": "El crítico señaló el preciosismo del texto."
+    },
+    "exampleSynonym": {
+      "word": "estilo demasiado adornado",
+      "text": "El crítico señaló el estilo demasiado adornado del texto."
+    }
+  },
+  "predial": {
+    "definition": "Relacionado con una finca o terreno.",
+    "synonyms": [
+      "de una propiedad"
+    ],
+    "example": {
+      "word": "predial",
+      "text": "El registro incluye el impuesto predial."
+    },
+    "exampleSynonym": {
+      "word": "de una propiedad",
+      "text": "El registro incluye el impuesto de una propiedad."
+    }
+  },
+  "predorsal": {
+    "definition": "Situado delante de la parte dorsal de la columna.",
+    "synonyms": [
+      "anterior a la región dorsal"
+    ],
+    "example": {
+      "word": "predorsal",
+      "text": "El dibujo señala la zona predorsal."
+    },
+    "exampleSynonym": {
+      "word": "anterior a la región dorsal",
+      "text": "El dibujo señala la zona anterior a la región dorsal."
+    }
+  },
+  "prerrafaelita": {
+    "definition": "Relacionado con un movimiento artístico inglés del siglo XIX.",
+    "synonyms": [
+      "del prerrafaelismo"
+    ],
+    "example": {
+      "word": "prerrafaelita",
+      "text": "El museo muestra pintura prerrafaelita."
+    },
+    "exampleSynonym": {
+      "word": "del prerrafaelismo",
+      "text": "El museo muestra pintura del prerrafaelismo."
+    }
+  },
+  "prerromance": {
+    "definition": "Relacionado con las lenguas anteriores a las romances.",
+    "synonyms": [
+      "lengua anterior a las romances"
+    ],
+    "example": {
+      "word": "prerromance",
+      "text": "El libro estudia la lengua prerromance."
+    },
+    "exampleSynonym": {
+      "word": "lengua anterior a las romances",
+      "text": "El libro estudia la lengua anterior a las romances."
+    }
+  },
+  "preseleccionar": {
+    "definition": "Elegir primero a quienes pasarán a la selección final.",
+    "synonyms": [
+      "seleccionar de antemano"
+    ],
+    "example": {
+      "word": "preseleccionar",
+      "text": "Van a preseleccionar a los candidatos."
+    },
+    "exampleSynonym": {
+      "word": "seleccionar de antemano",
+      "text": "Van a seleccionar de antemano a los candidatos."
+    }
+  },
+  "pretenciosidad": {
+    "definition": "Actitud de quien quiere parecer más importante.",
+    "synonyms": [
+      "vanidad"
+    ],
+    "example": {
+      "word": "pretenciosidad",
+      "text": "Su pretenciosidad molestó al grupo."
+    },
+    "exampleSynonym": {
+      "word": "vanidad",
+      "text": "Su vanidad molestó al grupo."
+    }
+  },
+  "pretendienta": {
+    "definition": "Mujer que aspira a conseguir algo.",
+    "synonyms": [
+      "aspirante"
+    ],
+    "example": {
+      "word": "pretendienta",
+      "text": "La pretendienta presentó su solicitud."
+    },
+    "exampleSynonym": {
+      "word": "aspirante",
+      "text": "La aspirante presentó su solicitud."
+    }
+  },
+  "preterintencional": {
+    "definition": "Que causa un daño mayor del que se quería causar.",
+    "synonyms": [
+      "daño mayor al previsto"
+    ],
+    "example": {
+      "word": "preterintencional",
+      "text": "El texto menciona un daño preterintencional."
+    },
+    "exampleSynonym": {
+      "word": "daño mayor al previsto",
+      "text": "El texto menciona un daño mayor al previsto."
+    }
+  },
+  "primitivismo": {
+    "definition": "Estilo artístico que imita formas simples o antiguas.",
+    "synonyms": [
+      "arte primitivo"
+    ],
+    "example": {
+      "word": "primitivismo",
+      "text": "La exposición estudia el primitivismo."
+    },
+    "exampleSynonym": {
+      "word": "arte primitivo",
+      "text": "La exposición estudia el arte primitivo."
+    }
+  },
+  "primogenitura": {
+    "definition": "Derecho o condición de ser el hijo mayor.",
+    "synonyms": [
+      "derecho del primogénito"
+    ],
+    "example": {
+      "word": "primogenitura",
+      "text": "El libro explica la primogenitura."
+    },
+    "exampleSynonym": {
+      "word": "derecho del primogénito",
+      "text": "El libro explica el derecho del primogénito."
+    }
+  },
+  "profesionalizar": {
+    "definition": "Hacer que una actividad se ejerza como profesión.",
+    "synonyms": [
+      "hacer profesional"
+    ],
+    "example": {
+      "word": "profesionalizar",
+      "text": "Quieren profesionalizar el servicio."
+    },
+    "exampleSynonym": {
+      "word": "hacer profesional",
+      "text": "Quieren hacer profesional el servicio."
+    }
+  },
+  "proliferar": {
+    "definition": "Aumentar mucho en número en poco tiempo.",
+    "synonyms": [
+      "multiplicarse"
+    ],
+    "example": {
+      "word": "proliferar",
+      "text": "Las dudas empezaron a proliferar."
+    },
+    "exampleSynonym": {
+      "word": "multiplicarse",
+      "text": "Las dudas empezaron a multiplicarse."
+    }
+  },
+  "prologar": {
+    "definition": "Escribir la presentación de una obra.",
+    "synonyms": [
+      "escribir el prólogo"
+    ],
+    "example": {
+      "word": "prologar",
+      "text": "La autora va a prologar el libro."
+    },
+    "exampleSynonym": {
+      "word": "escribir el prólogo",
+      "text": "La autora va a escribir el prólogo del libro."
+    }
+  },
+  "proveeduria": {
+    "definition": "Cargo de quien abastece de productos a una institución.",
+    "synonyms": [
+      "función de proveedor"
+    ],
+    "example": {
+      "word": "proveeduría",
+      "text": "El documento menciona la proveeduría."
+    },
+    "exampleSynonym": {
+      "word": "función de proveedor",
+      "text": "El documento menciona la función de proveedor."
+    }
+  },
+  "providenciar": {
+    "definition": "Preparar lo necesario para algo que puede ocurrir.",
+    "synonyms": [
+      "preparar lo necesario"
+    ],
+    "example": {
+      "word": "providenciar",
+      "text": "Decidió providenciar la ayuda para el viaje."
+    },
+    "exampleSynonym": {
+      "word": "preparar lo necesario",
+      "text": "Decidió preparar lo necesario para el viaje."
+    }
+  },
+  "provisionalidad": {
+    "definition": "Cualidad de lo que solo dura un tiempo.",
+    "synonyms": [
+      "carácter temporal"
+    ],
+    "example": {
+      "word": "provisionalidad",
+      "text": "El informe destaca la provisionalidad del acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "carácter temporal",
+      "text": "El informe destaca el carácter temporal del acuerdo."
+    }
+  },
+  "proximal": {
+    "definition": "Situado cerca del inicio de una parte del cuerpo.",
+    "synonyms": [
+      "zona próxima al origen"
+    ],
+    "example": {
+      "word": "proximal",
+      "text": "El dibujo señala la zona proximal."
+    },
+    "exampleSynonym": {
+      "word": "zona próxima al origen",
+      "text": "El dibujo señala la zona próxima al origen."
+    }
+  },
+  "psicofisiologia": {
+    "definition": "Estudio de la relación entre el cuerpo y la mente.",
+    "synonyms": [
+      "relación entre cuerpo y mente"
+    ],
+    "example": {
+      "word": "psicofisiología",
+      "text": "La clase estudia psicofisiología."
+    },
+    "exampleSynonym": {
+      "word": "relación entre cuerpo y mente",
+      "text": "La clase estudia la relación entre cuerpo y mente."
+    }
+  },
+  "pucherazo": {
+    "definition": "Fraude que cambia el resultado de una elección.",
+    "synonyms": [
+      "fraude electoral"
+    ],
+    "example": {
+      "word": "pucherazo",
+      "text": "El diario denunció un pucherazo."
+    },
+    "exampleSynonym": {
+      "word": "fraude electoral",
+      "text": "El diario denunció un fraude electoral."
+    }
+  },
+  "pudinga": {
+    "definition": "Roca formada por piedras redondas unidas entre sí.",
+    "synonyms": [
+      "roca sedimentaria"
+    ],
+    "example": {
+      "word": "pudinga",
+      "text": "El museo muestra una pudinga."
+    },
+    "exampleSynonym": {
+      "word": "roca sedimentaria",
+      "text": "El museo muestra una roca sedimentaria."
+    }
+  },
+  "puerperal": {
+    "definition": "Relacionado con el periodo después del parto.",
+    "synonyms": [
+      "del posparto"
+    ],
+    "example": {
+      "word": "puerperal",
+      "text": "El informe habla de la etapa puerperal."
+    },
+    "exampleSynonym": {
+      "word": "del posparto",
+      "text": "El informe habla de la etapa del posparto."
+    }
+  },
+  "pujame": {
+    "definition": "Borde inferior de una vela de barco.",
+    "synonyms": [
+      "borde bajo de la vela"
+    ],
+    "example": {
+      "word": "pujame",
+      "text": "La imagen señala el pujame."
+    },
+    "exampleSynonym": {
+      "word": "borde bajo de la vela",
+      "text": "La imagen señala el borde bajo de la vela."
+    }
+  },
+  "pupilar": {
+    "definition": "Relacionado con la pupila del ojo.",
+    "synonyms": [
+      "de la pupila"
+    ],
+    "example": {
+      "word": "pupilar",
+      "text": "El médico observó la respuesta pupilar."
+    },
+    "exampleSynonym": {
+      "word": "de la pupila",
+      "text": "El médico observó la respuesta de la pupila."
+    }
+  },
+  "puritanismo": {
+    "definition": "Corriente protestante inglesa que defendía normas religiosas muy estrictas.",
+    "synonyms": [
+      "corriente protestante estricta"
+    ],
+    "example": {
+      "word": "puritanismo",
+      "text": "El libro estudia el puritanismo."
+    },
+    "exampleSynonym": {
+      "word": "corriente protestante estricta",
+      "text": "El libro estudia la corriente protestante estricta."
+    }
+  },
+  "quadrivium": {
+    "definition": "Cuatro materias estudiadas en la Edad Media. Incluían música y astronomía.",
+    "synonyms": [
+      "cuatro artes medievales"
+    ],
+    "example": {
+      "word": "quadrivium",
+      "text": "La clase estudió el quadrivium."
+    },
+    "exampleSynonym": {
+      "word": "cuatro artes medievales",
+      "text": "La clase estudió las cuatro artes medievales."
+    }
+  },
+  "queismo": {
+    "definition": "Uso de «que» cuando corresponde decir «de que».",
+    "synonyms": [
+      "omisión de la preposición «de»"
+    ],
+    "example": {
+      "word": "queísmo",
+      "text": "El profesor explicó el queísmo."
+    },
+    "exampleSynonym": {
+      "word": "omisión de la preposición «de»",
+      "text": "El profesor explicó la omisión de la preposición «de»."
+    }
+  },
+  "quilatador": {
+    "definition": "Persona que mide la pureza de metales preciosos.",
+    "synonyms": [
+      "ensayador de metales"
+    ],
+    "example": {
+      "word": "quilatador",
+      "text": "El quilatador examinó la muestra."
+    },
+    "exampleSynonym": {
+      "word": "ensayador de metales",
+      "text": "El ensayador de metales examinó la muestra."
+    }
+  },
+  "quiliarea": {
+    "definition": "Unidad de superficie igual a cien mil metros cuadrados.",
+    "synonyms": [
+      "cien mil metros cuadrados"
+    ],
+    "example": {
+      "word": "quiliárea",
+      "text": "El terreno mide una quiliárea."
+    },
+    "exampleSynonym": {
+      "word": "cien mil metros cuadrados",
+      "text": "El terreno mide cien mil metros cuadrados."
+    }
+  },
+  "quintaesenciar": {
+    "definition": "Expresar lo más importante de algo.",
+    "synonyms": [
+      "resumir"
+    ],
+    "example": {
+      "word": "quintaesenciar",
+      "text": "Intentó quintaesenciar las ideas del libro."
+    },
+    "exampleSynonym": {
+      "word": "resumir",
+      "text": "Intentó resumir las ideas del libro."
+    }
+  },
+  "quisquillosidad": {
+    "definition": "Atención excesiva a detalles sin importancia.",
+    "synonyms": [
+      "Fijarse demasiado en detalles"
+    ],
+    "example": {
+      "word": "quisquillosidad",
+      "text": "Su quisquillosidad retrasó el trabajo."
+    },
+    "exampleSynonym": {
+      "word": "Fijarse demasiado en detalles",
+      "text": "Fijarse demasiado en detalles retrasó el trabajo."
+    }
+  },
+  "quitapenas": {
+    "definition": "Licor. Es una palabra informal.",
+    "synonyms": [
+      "licor"
+    ],
+    "example": {
+      "word": "quitapenas",
+      "text": "El personaje pidió un quitapenas."
+    },
+    "exampleSynonym": {
+      "word": "licor",
+      "text": "El personaje pidió un licor."
+    }
+  },
+  "rabera": {
+    "definition": "Extremo de una herramienta donde se fija el mango.",
+    "synonyms": [
+      "parte que entra en el mango"
+    ],
+    "example": {
+      "word": "rabera",
+      "text": "El dibujo señala la rabera."
+    },
+    "exampleSynonym": {
+      "word": "parte que entra en el mango",
+      "text": "El dibujo señala la parte que entra en el mango."
+    }
+  },
+  "rabiazorras": {
+    "definition": "Viento que sopla desde el este.",
+    "synonyms": [
+      "solano"
+    ],
+    "example": {
+      "word": "rabiazorras",
+      "text": "El rabiazorras soplaba desde el este."
+    },
+    "exampleSynonym": {
+      "word": "solano",
+      "text": "El solano soplaba desde el este."
+    }
+  },
+  "rabinismo": {
+    "definition": "Enseñanzas religiosas que siguen los rabinos.",
+    "synonyms": [
+      "doctrina rabínica"
+    ],
+    "example": {
+      "word": "rabinismo",
+      "text": "El libro explica el rabinismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina rabínica",
+      "text": "El libro explica la doctrina rabínica."
+    }
+  },
+  "rabotazo": {
+    "definition": "Insulto acompañado de gestos groseros.",
+    "synonyms": [
+      "insulto con gestos groseros"
+    ],
+    "example": {
+      "word": "rabotazo",
+      "text": "El personaje lanzó un rabotazo."
+    },
+    "exampleSynonym": {
+      "word": "insulto con gestos groseros",
+      "text": "El personaje lanzó un insulto con gestos groseros."
+    }
+  },
+  "racamenta": {
+    "definition": "Conjunto de aros que sujetan barras a los mástiles.",
+    "synonyms": [
+      "aparejos del mástil"
+    ],
+    "example": {
+      "word": "racamenta",
+      "text": "El dibujo muestra la racamenta."
+    },
+    "exampleSynonym": {
+      "word": "aparejos del mástil",
+      "text": "El dibujo muestra los aparejos del mástil."
+    }
+  },
+  "racanear": {
+    "definition": "Dar o gastar menos de lo necesario para ahorrar.",
+    "synonyms": [
+      "escatimar"
+    ],
+    "example": {
+      "word": "racanear",
+      "text": "No conviene racanear el dinero del equipo."
+    },
+    "exampleSynonym": {
+      "word": "escatimar",
+      "text": "No conviene escatimar el dinero del equipo."
+    }
+  },
+  "racaneria": {
+    "definition": "Falta de generosidad al dar o gastar.",
+    "synonyms": [
+      "tacañería"
+    ],
+    "example": {
+      "word": "racanería",
+      "text": "Su racanería sorprendió a todos."
+    },
+    "exampleSynonym": {
+      "word": "tacañería",
+      "text": "Su tacañería sorprendió a todos."
+    }
+  },
+  "rachear": {
+    "definition": "Soplar el viento con fuerza por momentos.",
+    "synonyms": [
+      "soplar a rachas"
+    ],
+    "example": {
+      "word": "rachear",
+      "text": "El viento empezó a rachear al anochecer."
+    },
+    "exampleSynonym": {
+      "word": "soplar a rachas",
+      "text": "El viento empezó a soplar a rachas al anochecer."
+    }
+  },
+  "radicalidad": {
+    "definition": "Cualidad de lo que afecta a la raíz de algo.",
+    "synonyms": [
+      "carácter esencial"
+    ],
+    "example": {
+      "word": "radicalidad",
+      "text": "El ensayo destaca la radicalidad del cambio."
+    },
+    "exampleSynonym": {
+      "word": "carácter esencial",
+      "text": "El ensayo destaca el carácter esencial del cambio."
+    }
+  },
+  "radiodifundir": {
+    "definition": "Emitir programas o noticias por radio.",
+    "synonyms": [
+      "emitir por radio"
+    ],
+    "example": {
+      "word": "radiodifundir",
+      "text": "La emisora va a radiodifundir el concierto."
+    },
+    "exampleSynonym": {
+      "word": "emitir por radio",
+      "text": "La emisora va a emitir por radio el concierto."
+    }
+  },
+  "radiofonia": {
+    "definition": "Transmisión de sonidos a distancia por radio.",
+    "synonyms": [
+      "transmisión de sonido por radio"
+    ],
+    "example": {
+      "word": "radiofonía",
+      "text": "El curso estudia la radiofonía."
+    },
+    "exampleSynonym": {
+      "word": "transmisión de sonido por radio",
+      "text": "El curso estudia la transmisión de sonido por radio."
+    }
+  },
+  "radiosonda": {
+    "definition": "Instrumento que mide el tiempo atmosférico y envía datos por radio.",
+    "synonyms": [
+      "sonda meteorológica"
+    ],
+    "example": {
+      "word": "radiosonda",
+      "text": "La radiosonda envió datos desde el globo."
+    },
+    "exampleSynonym": {
+      "word": "sonda meteorológica",
+      "text": "La sonda meteorológica envió datos desde el globo."
+    }
+  },
+  "radiotaxi": {
+    "definition": "Taxi que recibe encargos por radio.",
+    "synonyms": [
+      "taxi con radio"
+    ],
+    "example": {
+      "word": "radiotaxi",
+      "text": "Pidió un radiotaxi para volver a casa."
+    },
+    "exampleSynonym": {
+      "word": "taxi con radio",
+      "text": "Pidió un taxi con radio para volver a casa."
+    }
+  },
+  "radiotelefonia": {
+    "definition": "Comunicación de voz mediante ondas de radio.",
+    "synonyms": [
+      "telefonía por radio"
+    ],
+    "example": {
+      "word": "radiotelefonía",
+      "text": "El curso incluye radiotelefonía."
+    },
+    "exampleSynonym": {
+      "word": "telefonía por radio",
+      "text": "El curso incluye telefonía por radio."
+    }
+  },
+  "ranchear": {
+    "definition": "Instalarse en ranchos o formar grupos en ellos.",
+    "synonyms": [
+      "instalarse en ranchos"
+    ],
+    "example": {
+      "word": "ranchear",
+      "text": "El relato habla de ranchear en el campo."
+    },
+    "exampleSynonym": {
+      "word": "instalarse en ranchos",
+      "text": "El relato habla de instalarse en ranchos en el campo."
+    }
+  },
+  "ranciedad": {
+    "definition": "Olor o sabor desagradable de un alimento rancio.",
+    "synonyms": [
+      "estado rancio"
+    ],
+    "example": {
+      "word": "ranciedad",
+      "text": "Notó la ranciedad del aceite."
+    },
+    "exampleSynonym": {
+      "word": "estado rancio",
+      "text": "Notó que el aceite estaba en estado rancio."
+    }
+  },
+  "rapinar": {
+    "definition": "Quitar algo de manera deshonesta.",
+    "synonyms": [
+      "arrebatar"
+    ],
+    "example": {
+      "word": "rapinar",
+      "text": "El relato habla de rapinar las pertenencias ajenas."
+    },
+    "exampleSynonym": {
+      "word": "arrebatar",
+      "text": "El relato habla de arrebatar las pertenencias ajenas."
+    }
+  },
+  "raposear": {
+    "definition": "Actuar con astucia para engañar.",
+    "synonyms": [
+      "usar engaños"
+    ],
+    "example": {
+      "word": "raposear",
+      "text": "El personaje solía raposear para conseguir favores."
+    },
+    "exampleSynonym": {
+      "word": "usar engaños",
+      "text": "El personaje solía usar engaños para conseguir favores."
+    }
+  },
+  "rarear": {
+    "definition": "Hacer algo menos frecuente o más separado.",
+    "synonyms": [
+      "espaciar"
+    ],
+    "example": {
+      "word": "rarear",
+      "text": "Decidió rarear sus visitas."
+    },
+    "exampleSynonym": {
+      "word": "espaciar",
+      "text": "Decidió espaciar sus visitas."
+    }
+  },
+  "rarificar": {
+    "definition": "Hacer que un gas sea menos denso.",
+    "synonyms": [
+      "enrarecer"
+    ],
+    "example": {
+      "word": "rarificar",
+      "text": "El calor puede rarificar el aire."
+    },
+    "exampleSynonym": {
+      "word": "enrarecer",
+      "text": "El calor puede enrarecer el aire."
+    }
+  },
+  "rastrojar": {
+    "definition": "Quitar del campo los tallos que quedan tras cosechar.",
+    "synonyms": [
+      "retirar el rastrojo"
+    ],
+    "example": {
+      "word": "rastrojar",
+      "text": "Los vecinos salieron a rastrojar el campo."
+    },
+    "exampleSynonym": {
+      "word": "retirar el rastrojo",
+      "text": "Los vecinos salieron a retirar el rastrojo del campo."
+    }
+  },
+  "reagravar": {
+    "definition": "Hacer que un problema vuelva a ser más grave.",
+    "synonyms": [
+      "agravar de nuevo"
+    ],
+    "example": {
+      "word": "reagravar",
+      "text": "La demora puede reagravar el problema."
+    },
+    "exampleSynonym": {
+      "word": "agravar de nuevo",
+      "text": "La demora puede agravar de nuevo el problema."
+    }
+  },
+  "rebosadero": {
+    "definition": "Abertura por donde sale el líquido que sobra.",
+    "synonyms": [
+      "aliviadero"
+    ],
+    "example": {
+      "word": "rebosadero",
+      "text": "El agua salió por el rebosadero."
+    },
+    "exampleSynonym": {
+      "word": "aliviadero",
+      "text": "El agua salió por el aliviadero."
+    }
+  },
+  "recalificar": {
+    "definition": "Cambiar el uso permitido de un terreno según las normas.",
+    "synonyms": [
+      "cambiar la categoría del terreno"
+    ],
+    "example": {
+      "word": "recalificar",
+      "text": "El ayuntamiento decidió recalificar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "cambiar la categoría del terreno",
+      "text": "El ayuntamiento decidió cambiar la categoría del terreno."
+    }
+  },
+  "recalmon": {
+    "definition": "Calma repentina del viento o del oleaje.",
+    "synonyms": [
+      "calma repentina"
+    ],
+    "example": {
+      "word": "recalmon",
+      "text": "Tras el viento llegó un recalmon."
+    },
+    "exampleSynonym": {
+      "word": "calma repentina",
+      "text": "Tras el viento llegó una calma repentina."
+    }
+  },
+  "recancamusa": {
+    "definition": "Truco que sirve para esconder un engaño.",
+    "synonyms": [
+      "artimaña"
+    ],
+    "example": {
+      "word": "recancamusa",
+      "text": "El personaje inventó una recancamusa."
+    },
+    "exampleSynonym": {
+      "word": "artimaña",
+      "text": "El personaje inventó una artimaña."
+    }
+  },
+  "recauchar": {
+    "definition": "Cubrir de nuevo algo con una capa de caucho.",
+    "synonyms": [
+      "recauchutar"
+    ],
+    "example": {
+      "word": "recauchar",
+      "text": "El taller va a recauchar el neumático."
+    },
+    "exampleSynonym": {
+      "word": "recauchutar",
+      "text": "El taller va a recauchutar el neumático."
+    }
+  },
+  "recebar": {
+    "definition": "Echar arena o piedras pequeñas para nivelar un camino.",
+    "synonyms": [
+      "extender grava"
+    ],
+    "example": {
+      "word": "recebar",
+      "text": "Van a recebar el camino."
+    },
+    "exampleSynonym": {
+      "word": "extender grava",
+      "text": "Van a extender grava en el camino."
+    }
+  },
+  "recentadura": {
+    "definition": "Parte de masa fermentada que se guarda para otra masa.",
+    "synonyms": [
+      "masa madre reservada"
+    ],
+    "example": {
+      "word": "recentadura",
+      "text": "Guardó la recentadura para mañana."
+    },
+    "exampleSynonym": {
+      "word": "masa madre reservada",
+      "text": "Guardó la masa madre reservada para mañana."
+    }
+  },
+  "reconfortar": {
+    "definition": "Dar ánimo o consuelo a alguien.",
+    "synonyms": [
+      "dar ánimo"
+    ],
+    "example": {
+      "word": "reconfortar",
+      "text": "Las palabras lograron reconfortar a Ana."
+    },
+    "exampleSynonym": {
+      "word": "dar ánimo",
+      "text": "Las palabras lograron dar ánimo a Ana."
+    }
+  },
+  "recontar": {
+    "definition": "Contar otra vez cuántas personas o cosas hay.",
+    "synonyms": [
+      "volver a contar"
+    ],
+    "example": {
+      "word": "recontar",
+      "text": "Decidieron recontar los votos."
+    },
+    "exampleSynonym": {
+      "word": "volver a contar",
+      "text": "Decidieron volver a contar los votos."
+    }
+  },
+  "reconvertir": {
+    "definition": "Hacer que algo vuelva a su estado anterior.",
+    "synonyms": [
+      "restaurar"
+    ],
+    "example": {
+      "word": "reconvertir",
+      "text": "El proyecto busca reconvertir el edificio."
+    },
+    "exampleSynonym": {
+      "word": "restaurar",
+      "text": "El proyecto busca restaurar el edificio."
+    }
+  },
+  "recovar": {
+    "definition": "Comprar huevos o gallinas para venderlos después.",
+    "synonyms": [
+      "comprar para revender"
+    ],
+    "example": {
+      "word": "recovar",
+      "text": "Antes solían recovar en los pueblos."
+    },
+    "exampleSynonym": {
+      "word": "comprar para revender",
+      "text": "Antes solían comprar para revender en los pueblos."
+    }
+  },
+  "redena": {
+    "definition": "Red pequeña que sirve para recoger peces.",
+    "synonyms": [
+      "salabardo"
+    ],
+    "example": {
+      "word": "redena",
+      "text": "El dibujo muestra una redena."
+    },
+    "exampleSynonym": {
+      "word": "salabardo",
+      "text": "El dibujo muestra un salabardo."
+    }
+  },
+  "redorar": {
+    "definition": "Cubrir otra vez algo con una capa de oro.",
+    "synonyms": [
+      "volver a dorar"
+    ],
+    "example": {
+      "word": "redorar",
+      "text": "El artesano va a redorar el marco."
+    },
+    "exampleSynonym": {
+      "word": "volver a dorar",
+      "text": "El artesano va a volver a dorar el marco."
+    }
+  },
+  "redova": {
+    "definition": "Danza polaca de ritmo parecido al de la mazurca.",
+    "synonyms": [
+      "danza polaca"
+    ],
+    "example": {
+      "word": "redova",
+      "text": "La orquesta tocó una redova."
+    },
+    "exampleSynonym": {
+      "word": "danza polaca",
+      "text": "La orquesta tocó una danza polaca."
+    }
+  },
+  "reembolsable": {
+    "definition": "Que permite recuperar el dinero pagado.",
+    "synonyms": [
+      "con derecho a devolución"
+    ],
+    "example": {
+      "word": "reembolsable",
+      "text": "El billete es reembolsable."
+    },
+    "exampleSynonym": {
+      "word": "con derecho a devolución",
+      "text": "El billete es con derecho a devolución."
+    }
+  },
+  "reemprender": {
+    "definition": "Volver a empezar una actividad interrumpida.",
+    "synonyms": [
+      "reanudar"
+    ],
+    "example": {
+      "word": "reemprender",
+      "text": "Decidieron reemprender el viaje."
+    },
+    "exampleSynonym": {
+      "word": "reanudar",
+      "text": "Decidieron reanudar el viaje."
+    }
+  },
+  "reencontrar": {
+    "definition": "Encontrar otra vez a alguien o algo perdido.",
+    "synonyms": [
+      "volver a encontrar"
+    ],
+    "example": {
+      "word": "reencontrar",
+      "text": "Esperaba reencontrar a su amiga."
+    },
+    "exampleSynonym": {
+      "word": "volver a encontrar",
+      "text": "Esperaba volver a encontrar a su amiga."
+    }
+  },
+  "reenvite": {
+    "definition": "Apuesta mayor hecha como respuesta a otra en el truco.",
+    "synonyms": [
+      "nueva apuesta mayor"
+    ],
+    "example": {
+      "word": "reenvite",
+      "text": "El jugador hizo un reenvite."
+    },
+    "exampleSynonym": {
+      "word": "nueva apuesta mayor",
+      "text": "El jugador hizo una nueva apuesta mayor."
+    }
+  },
+  "reexpedir": {
+    "definition": "Enviar de nuevo algo que ya se recibió.",
+    "synonyms": [
+      "reenviar"
+    ],
+    "example": {
+      "word": "reexpedir",
+      "text": "La oficina debe reexpedir la carta."
+    },
+    "exampleSynonym": {
+      "word": "reenviar",
+      "text": "La oficina debe reenviar la carta."
+    }
+  },
+  "refractante": {
+    "definition": "Que cambia la dirección de la luz al atravesar un material.",
+    "synonyms": [
+      "que desvía la luz"
+    ],
+    "example": {
+      "word": "refractante",
+      "text": "El dibujo muestra una superficie refractante."
+    },
+    "exampleSynonym": {
+      "word": "que desvía la luz",
+      "text": "El dibujo muestra una superficie que desvía la luz."
+    }
+  },
+  "refringente": {
+    "definition": "Que desvía la luz cuando pasa por un material.",
+    "synonyms": [
+      "que desvía la luz"
+    ],
+    "example": {
+      "word": "refringente",
+      "text": "El cristal tiene una propiedad refringente."
+    },
+    "exampleSynonym": {
+      "word": "que desvía la luz",
+      "text": "El cristal tiene una propiedad que desvía la luz."
+    }
+  },
+  "regadero": {
+    "definition": "Canal que lleva agua para regar.",
+    "synonyms": [
+      "acequia"
+    ],
+    "example": {
+      "word": "regadero",
+      "text": "El agua corría por el regadero."
+    },
+    "exampleSynonym": {
+      "word": "acequia",
+      "text": "El agua corría por la acequia."
+    }
+  },
+  "regalismo": {
+    "definition": "Idea que defiende los derechos del Estado sobre la Iglesia.",
+    "synonyms": [
+      "doctrina regalista"
+    ],
+    "example": {
+      "word": "regalismo",
+      "text": "El libro estudia el regalismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina regalista",
+      "text": "El libro estudia la doctrina regalista."
+    }
+  },
+  "regentear": {
+    "definition": "Dirigir un negocio o ejercer autoridad en un cargo.",
+    "synonyms": [
+      "dirigir"
+    ],
+    "example": {
+      "word": "regentear",
+      "text": "Ana empezó a regentear la tienda."
+    },
+    "exampleSynonym": {
+      "word": "dirigir",
+      "text": "Ana empezó a dirigir la tienda."
+    }
+  },
+  "reglamentar": {
+    "definition": "Establecer reglas oficiales para una actividad.",
+    "synonyms": [
+      "regular"
+    ],
+    "example": {
+      "word": "reglamentar",
+      "text": "El municipio quiere reglamentar la actividad."
+    },
+    "exampleSynonym": {
+      "word": "regular",
+      "text": "El municipio quiere regular la actividad."
+    }
+  },
+  "regona": {
+    "definition": "Canal grande que lleva agua para regar.",
+    "synonyms": [
+      "canal de riego"
+    ],
+    "example": {
+      "word": "regona",
+      "text": "La regona lleva agua al campo."
+    },
+    "exampleSynonym": {
+      "word": "canal de riego",
+      "text": "El canal de riego lleva agua al campo."
+    }
+  },
+  "reguilete": {
+    "definition": "Juguete de papel que gira con el viento.",
+    "synonyms": [
+      "molinete"
+    ],
+    "example": {
+      "word": "reguilete",
+      "text": "El niño hizo un reguilete."
+    },
+    "exampleSynonym": {
+      "word": "molinete",
+      "text": "El niño hizo un molinete."
+    }
+  },
+  "rehartar": {
+    "definition": "Hartar mucho a alguien.",
+    "synonyms": [
+      "hartar en exceso"
+    ],
+    "example": {
+      "word": "rehartar",
+      "text": "La comida logró rehartar a todos."
+    },
+    "exampleSynonym": {
+      "word": "hartar en exceso",
+      "text": "La comida logró hartar en exceso a todos."
+    }
+  },
+  "rehiladillo": {
+    "definition": "Cinta estrecha hecha de hilo o seda.",
+    "synonyms": [
+      "cinta estrecha"
+    ],
+    "example": {
+      "word": "rehiladillo",
+      "text": "Cosió un rehiladillo al borde."
+    },
+    "exampleSynonym": {
+      "word": "cinta estrecha",
+      "text": "Cosió una cinta estrecha al borde."
+    }
+  },
+  "rehoyar": {
+    "definition": "Volver a cavar un hoyo para plantar un árbol.",
+    "synonyms": [
+      "cavar de nuevo"
+    ],
+    "example": {
+      "word": "rehoyar",
+      "text": "El jardinero va a rehoyar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "cavar de nuevo",
+      "text": "El jardinero va a cavar de nuevo el terreno."
+    }
+  }
+}
