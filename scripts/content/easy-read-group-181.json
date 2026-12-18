@@ -1,0 +1,1402 @@
+{
+  "fuguillas": {
+    "definition": "Persona que pierde la paciencia con facilidad.",
+    "synonyms": [
+      "impaciente"
+    ],
+    "example": {
+      "word": "fuguillas",
+      "text": "El fuguillas quería salir enseguida."
+    },
+    "exampleSynonym": {
+      "word": "impaciente",
+      "text": "El impaciente quería salir enseguida."
+    }
+  },
+  "fundidora": {
+    "definition": "Mujer que trabaja fundiendo metales.",
+    "synonyms": [
+      "trabajadora de fundición"
+    ],
+    "example": {
+      "word": "fundidora",
+      "text": "La fundidora trabaja en el taller."
+    },
+    "exampleSynonym": {
+      "word": "trabajadora de fundición",
+      "text": "La trabajadora de fundición trabaja en el taller."
+    }
+  },
+  "galactosa": {
+    "definition": "Azúcar simple que forma parte del azúcar de la leche.",
+    "synonyms": [
+      "azúcar simple"
+    ],
+    "example": {
+      "word": "galactosa",
+      "text": "La galactosa forma parte de la lactosa."
+    },
+    "exampleSynonym": {
+      "word": "azúcar simple",
+      "text": "El azúcar simple forma parte de la lactosa."
+    }
+  },
+  "gamberrear": {
+    "definition": "Portarse mal y molestar a otras personas.",
+    "synonyms": [
+      "alborotar"
+    ],
+    "example": {
+      "word": "gamberrear",
+      "text": "Los jóvenes dejaron de gamberrear en la calle."
+    },
+    "exampleSynonym": {
+      "word": "alborotar",
+      "text": "Los jóvenes dejaron de alborotar en la calle."
+    }
+  },
+  "gansear": {
+    "definition": "Hacer o decir tonterías. Es una palabra informal.",
+    "synonyms": [
+      "hacer tonterías"
+    ],
+    "example": {
+      "word": "gansear",
+      "text": "Deja de gansear y escucha un momento."
+    },
+    "exampleSynonym": {
+      "word": "hacer tonterías",
+      "text": "Deja de hacer tonterías y escucha un momento."
+    }
+  },
+  "garrotin": {
+    "definition": "Baile español de ritmo vivo y popular.",
+    "synonyms": [
+      "baile popular"
+    ],
+    "example": {
+      "word": "garrotín",
+      "text": "Aprendió a bailar el garrotín en clase."
+    },
+    "exampleSynonym": {
+      "word": "baile popular",
+      "text": "Aprendió a bailar el baile popular en clase."
+    }
+  },
+  "gastrectomia": {
+    "definition": "Operación para quitar parte o todo el estómago.",
+    "synonyms": [
+      "extirpación del estómago"
+    ],
+    "example": {
+      "word": "gastrectomía",
+      "text": "El informe menciona una gastrectomía."
+    },
+    "exampleSynonym": {
+      "word": "extirpación del estómago",
+      "text": "El informe menciona una extirpación del estómago."
+    }
+  },
+  "gastrointestinal": {
+    "definition": "Relacionado con el estómago y los intestinos.",
+    "synonyms": [
+      "del estómago y los intestinos"
+    ],
+    "example": {
+      "word": "gastrointestinal",
+      "text": "El médico preguntó por los problemas gastrointestinales."
+    },
+    "exampleSynonym": {
+      "word": "del estómago y los intestinos",
+      "text": "El médico preguntó por los problemas del estómago y los intestinos."
+    }
+  },
+  "gastropatia": {
+    "definition": "Enfermedad que afecta al estómago.",
+    "synonyms": [
+      "enfermedad del estómago"
+    ],
+    "example": {
+      "word": "gastropatía",
+      "text": "El informe describe una gastropatía."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad del estómago",
+      "text": "El informe describe una enfermedad del estómago."
+    }
+  },
+  "gelidez": {
+    "definition": "Frío muy intenso.",
+    "synonyms": [
+      "frío intenso"
+    ],
+    "example": {
+      "word": "gelidez",
+      "text": "La gelidez del aire nos sorprendió."
+    },
+    "exampleSynonym": {
+      "word": "frío intenso",
+      "text": "El frío intenso del aire nos sorprendió."
+    }
+  },
+  "gendarmeria": {
+    "definition": "Cuerpo de policía que existe en algunos países.",
+    "synonyms": [
+      "cuerpo de policía"
+    ],
+    "example": {
+      "word": "gendarmería",
+      "text": "La gendarmería informó del cierre de la carretera."
+    },
+    "exampleSynonym": {
+      "word": "cuerpo de policía",
+      "text": "El cuerpo de policía informó del cierre de la carretera."
+    }
+  },
+  "germanofilia": {
+    "definition": "Admiración por Alemania o su cultura.",
+    "synonyms": [
+      "simpatía por Alemania"
+    ],
+    "example": {
+      "word": "germanofilia",
+      "text": "Su germanofilia le animó a estudiar alemán."
+    },
+    "exampleSynonym": {
+      "word": "simpatía por Alemania",
+      "text": "Su simpatía por Alemania le animó a estudiar alemán."
+    }
+  },
+  "gigantismo": {
+    "definition": "Crecimiento excesivo causado por un exceso de hormona del crecimiento.",
+    "synonyms": [
+      "crecimiento excesivo"
+    ],
+    "example": {
+      "word": "gigantismo",
+      "text": "El médico estudió el caso de gigantismo."
+    },
+    "exampleSynonym": {
+      "word": "crecimiento excesivo",
+      "text": "El médico estudió el caso de crecimiento excesivo."
+    }
+  },
+  "glia": {
+    "definition": "Conjunto de células que ayudan a cuidar las neuronas.",
+    "synonyms": [
+      "células gliales"
+    ],
+    "example": {
+      "word": "glía",
+      "text": "El dibujo muestra la glía del cerebro."
+    },
+    "exampleSynonym": {
+      "word": "células gliales",
+      "text": "El dibujo muestra las células gliales del cerebro."
+    }
+  },
+  "glial": {
+    "definition": "Relacionado con las células que ayudan a cuidar las neuronas.",
+    "synonyms": [
+      "de la glía"
+    ],
+    "example": {
+      "word": "glial",
+      "text": "La imagen muestra una célula glial."
+    },
+    "exampleSynonym": {
+      "word": "de la glía",
+      "text": "La imagen muestra una célula de la glía."
+    }
+  },
+  "golfear": {
+    "definition": "Pasar el tiempo sin trabajar o portarse mal.",
+    "synonyms": [
+      "holgazanear"
+    ],
+    "example": {
+      "word": "golfear",
+      "text": "Prefiere golfear a terminar sus tareas."
+    },
+    "exampleSynonym": {
+      "word": "holgazanear",
+      "text": "Prefiere holgazanear a terminar sus tareas."
+    }
+  },
+  "golferia": {
+    "definition": "Grupo de personas que se comportan de forma poco honrada.",
+    "synonyms": [
+      "grupo de pillos"
+    ],
+    "example": {
+      "word": "golfería",
+      "text": "El cuento habla de una golfería del barrio."
+    },
+    "exampleSynonym": {
+      "word": "grupo de pillos",
+      "text": "El cuento habla de un grupo de pillos del barrio."
+    }
+  },
+  "golpismo": {
+    "definition": "Apoyo a tomar el poder por la fuerza.",
+    "synonyms": [
+      "apoyo a golpes de Estado"
+    ],
+    "example": {
+      "word": "golpismo",
+      "text": "El libro analiza el golpismo del periodo."
+    },
+    "exampleSynonym": {
+      "word": "apoyo a golpes de Estado",
+      "text": "El libro analiza el apoyo a golpes de Estado del periodo."
+    }
+  },
+  "gonadal": {
+    "definition": "Relacionado con las glándulas que producen células sexuales.",
+    "synonyms": [
+      "de las gónadas"
+    ],
+    "example": {
+      "word": "gonadal",
+      "text": "El esquema muestra el tejido gonadal."
+    },
+    "exampleSynonym": {
+      "word": "de las gónadas",
+      "text": "El esquema muestra el tejido de las gónadas."
+    }
+  },
+  "gongorizar": {
+    "definition": "Hablar o escribir con frases muy complicadas.",
+    "synonyms": [
+      "hablar de forma rebuscada"
+    ],
+    "example": {
+      "word": "gongorizar",
+      "text": "El autor solía gongorizar en sus discursos."
+    },
+    "exampleSynonym": {
+      "word": "hablar de forma rebuscada",
+      "text": "El autor solía hablar de forma rebuscada en sus discursos."
+    }
+  },
+  "gorigori": {
+    "definition": "Canto triste que se escucha en un entierro.",
+    "synonyms": [
+      "canto de entierro"
+    ],
+    "example": {
+      "word": "gorigori",
+      "text": "El gorigori acompañó la despedida."
+    },
+    "exampleSynonym": {
+      "word": "canto de entierro",
+      "text": "El canto de entierro acompañó la despedida."
+    }
+  },
+  "gorrineria": {
+    "definition": "Suciedad o cosa muy sucia.",
+    "synonyms": [
+      "porquería"
+    ],
+    "example": {
+      "word": "gorrinería",
+      "text": "Quitó la gorrinería de la mesa."
+    },
+    "exampleSynonym": {
+      "word": "porquería",
+      "text": "Quitó la porquería de la mesa."
+    }
+  },
+  "graduador": {
+    "definition": "Instrumento que mide el grado o nivel de algo.",
+    "synonyms": [
+      "medidor"
+    ],
+    "example": {
+      "word": "graduador",
+      "text": "El técnico consultó el graduador."
+    },
+    "exampleSynonym": {
+      "word": "medidor",
+      "text": "El técnico consultó el medidor."
+    }
+  },
+  "grifon": {
+    "definition": "Llave que abre o cierra el paso de un líquido.",
+    "synonyms": [
+      "llave de paso"
+    ],
+    "example": {
+      "word": "grifón",
+      "text": "Cerró el grifón antes de salir."
+    },
+    "exampleSynonym": {
+      "word": "llave de paso",
+      "text": "Cerró la llave de paso antes de salir."
+    }
+  },
+  "guardagujas": {
+    "definition": "Trabajador que cambia la vía por donde pasan los trenes.",
+    "synonyms": [
+      "empleado de cambios de vía"
+    ],
+    "example": {
+      "word": "guardagujas",
+      "text": "El guardagujas revisó el cambio de vía."
+    },
+    "exampleSynonym": {
+      "word": "empleado de cambios de vía",
+      "text": "El empleado de cambios de vía revisó el cambio."
+    }
+  },
+  "guardavia": {
+    "definition": "Trabajador que vigila un tramo de vía ferroviaria.",
+    "synonyms": [
+      "vigilante de la vía"
+    ],
+    "example": {
+      "word": "guardavía",
+      "text": "El guardavía recorrió su tramo."
+    },
+    "exampleSynonym": {
+      "word": "vigilante de la vía",
+      "text": "El vigilante de la vía recorrió su tramo."
+    }
+  },
+  "habitualidad": {
+    "definition": "Costumbre de hacer algo con frecuencia.",
+    "synonyms": [
+      "frecuencia"
+    ],
+    "example": {
+      "word": "habitualidad",
+      "text": "El informe señala la habitualidad de esas visitas."
+    },
+    "exampleSynonym": {
+      "word": "frecuencia",
+      "text": "El informe señala la frecuencia de esas visitas."
+    }
+  },
+  "hachemita": {
+    "definition": "Relacionado con la familia real hachemita de Jordania.",
+    "synonyms": [
+      "hachemí"
+    ],
+    "example": {
+      "word": "hachemita",
+      "text": "El texto menciona al reino hachemita."
+    },
+    "exampleSynonym": {
+      "word": "hachemí",
+      "text": "El texto menciona al reino hachemí."
+    }
+  },
+  "haquitia": {
+    "definition": "Variedad del español de comunidades judías de Marruecos.",
+    "synonyms": [
+      "judeoespañol marroquí"
+    ],
+    "example": {
+      "word": "haquitía",
+      "text": "El libro recoge palabras de la haquitía."
+    },
+    "exampleSynonym": {
+      "word": "judeoespañol marroquí",
+      "text": "El libro recoge palabras del judeoespañol marroquí."
+    }
+  },
+  "hayal": {
+    "definition": "Bosque donde crecen hayas.",
+    "synonyms": [
+      "hayedo"
+    ],
+    "example": {
+      "word": "hayal",
+      "text": "Paseamos por el hayal en otoño."
+    },
+    "exampleSynonym": {
+      "word": "hayedo",
+      "text": "Paseamos por el hayedo en otoño."
+    }
+  },
+  "hermetizar": {
+    "definition": "Cerrar algo para impedir el paso del aire y líquidos.",
+    "synonyms": [
+      "sellar"
+    ],
+    "example": {
+      "word": "hermetizar",
+      "text": "Hay que hermetizar el recipiente."
+    },
+    "exampleSynonym": {
+      "word": "sellar",
+      "text": "Hay que sellar el recipiente."
+    }
+  },
+  "hidruro": {
+    "definition": "Compuesto de hidrógeno con otro elemento.",
+    "synonyms": [
+      "compuesto de hidrógeno"
+    ],
+    "example": {
+      "word": "hidruro",
+      "text": "La fórmula indica que es un hidruro."
+    },
+    "exampleSynonym": {
+      "word": "compuesto de hidrógeno",
+      "text": "La fórmula indica que es un compuesto de hidrógeno."
+    }
+  },
+  "hiperactividad": {
+    "definition": "Actividad o movimiento excesivos y difíciles de controlar.",
+    "synonyms": [
+      "exceso de actividad"
+    ],
+    "example": {
+      "word": "hiperactividad",
+      "text": "El informe describe su hiperactividad."
+    },
+    "exampleSynonym": {
+      "word": "exceso de actividad",
+      "text": "El informe describe su exceso de actividad."
+    }
+  },
+  "hiperonimia": {
+    "definition": "Relación entre una palabra general y otras más concretas.",
+    "synonyms": [
+      "relación de palabra general"
+    ],
+    "example": {
+      "word": "hiperonimia",
+      "text": "La clase estudia la hiperonimia de estas palabras."
+    },
+    "exampleSynonym": {
+      "word": "relación de palabra general",
+      "text": "La clase estudia su relación de palabra general."
+    }
+  },
+  "hipersensibilidad": {
+    "definition": "Reacción demasiado intensa ante algo que se siente.",
+    "synonyms": [
+      "sensibilidad excesiva"
+    ],
+    "example": {
+      "word": "hipersensibilidad",
+      "text": "El médico anotó su hipersensibilidad al ruido."
+    },
+    "exampleSynonym": {
+      "word": "sensibilidad excesiva",
+      "text": "El médico anotó su sensibilidad excesiva al ruido."
+    }
+  },
+  "hipervitaminosis": {
+    "definition": "Exceso de una o varias vitaminas en el cuerpo.",
+    "synonyms": [
+      "exceso de vitaminas"
+    ],
+    "example": {
+      "word": "hipervitaminosis",
+      "text": "El análisis ayudó a detectar la hipervitaminosis."
+    },
+    "exampleSynonym": {
+      "word": "exceso de vitaminas",
+      "text": "El análisis ayudó a detectar el exceso de vitaminas."
+    }
+  },
+  "hipomania": {
+    "definition": "Periodo de ánimo elevado y mucha energía. Es menos intenso que la manía.",
+    "synonyms": [
+      "episodio de ánimo elevado"
+    ],
+    "example": {
+      "word": "hipomanía",
+      "text": "El médico habló de un episodio de hipomanía."
+    },
+    "exampleSynonym": {
+      "word": "episodio de ánimo elevado",
+      "text": "El médico habló de un episodio de ánimo elevado."
+    }
+  },
+  "hiponimia": {
+    "definition": "Relación de una palabra concreta con otra más general.",
+    "synonyms": [
+      "relación de palabra específica"
+    ],
+    "example": {
+      "word": "hiponimia",
+      "text": "La clase estudió la hiponimia de estos términos."
+    },
+    "exampleSynonym": {
+      "word": "relación de palabra específica",
+      "text": "La clase estudió la relación de palabra específica de estos términos."
+    }
+  },
+  "hipotaxis": {
+    "definition": "Relación entre oraciones donde una depende de otra.",
+    "synonyms": [
+      "dependencia entre oraciones"
+    ],
+    "example": {
+      "word": "hipotaxis",
+      "text": "El profesor explicó la hipotaxis del texto."
+    },
+    "exampleSynonym": {
+      "word": "dependencia entre oraciones",
+      "text": "El profesor explicó la dependencia entre oraciones del texto."
+    }
+  },
+  "histocompatibilidad": {
+    "definition": "Grado en que el cuerpo acepta tejidos de otra persona.",
+    "synonyms": [
+      "compatibilidad de tejidos"
+    ],
+    "example": {
+      "word": "histocompatibilidad",
+      "text": "Los análisis muestran la histocompatibilidad."
+    },
+    "exampleSynonym": {
+      "word": "compatibilidad de tejidos",
+      "text": "Los análisis muestran la compatibilidad de tejidos."
+    }
+  },
+  "hornaza": {
+    "definition": "Horno pequeño usado para trabajar metales.",
+    "synonyms": [
+      "horno pequeño"
+    ],
+    "example": {
+      "word": "hornaza",
+      "text": "El taller conserva una hornaza antigua."
+    },
+    "exampleSynonym": {
+      "word": "horno pequeño",
+      "text": "El taller conserva un horno pequeño antiguo."
+    }
+  },
+  "horoptero": {
+    "definition": "Línea de puntos que ambos ojos ven en el mismo lugar.",
+    "synonyms": [
+      "línea de visión binocular"
+    ],
+    "example": {
+      "word": "horóptero",
+      "text": "El dibujo representa el horóptero."
+    },
+    "exampleSynonym": {
+      "word": "línea de visión binocular",
+      "text": "El dibujo representa la línea de visión binocular."
+    }
+  },
+  "hospederia": {
+    "definition": "Lugar donde una comunidad religiosa aloja a visitantes.",
+    "synonyms": [
+      "alojamiento para visitantes"
+    ],
+    "example": {
+      "word": "hospedería",
+      "text": "Los viajeros durmieron en la hospedería."
+    },
+    "exampleSynonym": {
+      "word": "alojamiento para visitantes",
+      "text": "Los viajeros durmieron en el alojamiento para visitantes."
+    }
+  },
+  "hoyada": {
+    "definition": "Terreno hundido respecto a lo que lo rodea.",
+    "synonyms": [
+      "depresión del terreno"
+    ],
+    "example": {
+      "word": "hoyada",
+      "text": "El camino baja hacia la hoyada."
+    },
+    "exampleSynonym": {
+      "word": "depresión del terreno",
+      "text": "El camino baja hacia la depresión del terreno."
+    }
+  },
+  "huevazos": {
+    "definition": "Persona muy perezosa. Es una palabra vulgar.",
+    "synonyms": [
+      "perezoso"
+    ],
+    "example": {
+      "word": "huevazos",
+      "text": "Lo llamaban huevazos por su falta de ganas."
+    },
+    "exampleSynonym": {
+      "word": "perezoso",
+      "text": "Lo llamaban perezoso por su falta de ganas."
+    }
+  },
+  "iconoclasia": {
+    "definition": "Rechazo de las imágenes sagradas por motivos religiosos.",
+    "synonyms": [
+      "rechazo de imágenes sagradas"
+    ],
+    "example": {
+      "word": "iconoclasia",
+      "text": "El libro estudia la iconoclasia religiosa."
+    },
+    "exampleSynonym": {
+      "word": "rechazo de imágenes sagradas",
+      "text": "El libro estudia el rechazo de imágenes sagradas."
+    }
+  },
+  "ilegitimar": {
+    "definition": "Quitar validez o autoridad a algo o alguien.",
+    "synonyms": [
+      "desautorizar"
+    ],
+    "example": {
+      "word": "ilegitimar",
+      "text": "La decisión intentó ilegitimar al representante."
+    },
+    "exampleSynonym": {
+      "word": "desautorizar",
+      "text": "La decisión intentó desautorizar al representante."
+    }
+  },
+  "ileocecal": {
+    "definition": "Relacionado con la unión de dos partes del intestino.",
+    "synonyms": [
+      "de la unión intestinal"
+    ],
+    "example": {
+      "word": "ileocecal",
+      "text": "El médico señaló la zona ileocecal."
+    },
+    "exampleSynonym": {
+      "word": "de la unión intestinal",
+      "text": "El médico señaló la zona de la unión intestinal."
+    }
+  },
+  "ilicitud": {
+    "definition": "Cualidad de algo que no permiten la ley o la moral.",
+    "synonyms": [
+      "ilegalidad"
+    ],
+    "example": {
+      "word": "ilicitud",
+      "text": "El juez examinó la ilicitud del acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "ilegalidad",
+      "text": "El juez examinó la ilegalidad del acuerdo."
+    }
+  },
+  "indisciplinarse": {
+    "definition": "Dejar de respetar las normas de un grupo.",
+    "synonyms": [
+      "desobedecer"
+    ],
+    "example": {
+      "word": "indisciplinarse",
+      "text": "El alumno empezó a indisciplinarse en clase."
+    },
+    "exampleSynonym": {
+      "word": "desobedecer",
+      "text": "El alumno empezó a desobedecer en clase."
+    }
+  },
+  "industrializar": {
+    "definition": "Empezar a fabricar productos a gran escala con máquinas.",
+    "synonyms": [
+      "producir en serie"
+    ],
+    "example": {
+      "word": "industrializar",
+      "text": "El proyecto busca industrializar la producción."
+    },
+    "exampleSynonym": {
+      "word": "producir en serie",
+      "text": "El proyecto busca producir en serie."
+    }
+  },
+  "ineficiente": {
+    "definition": "Que logra pocos resultados con los recursos que usa.",
+    "synonyms": [
+      "poco eficiente"
+    ],
+    "example": {
+      "word": "ineficiente",
+      "text": "El sistema resulta ineficiente."
+    },
+    "exampleSynonym": {
+      "word": "poco eficiente",
+      "text": "El sistema resulta poco eficiente."
+    }
+  },
+  "infeudar": {
+    "definition": "Dar tierras a alguien a cambio de su servicio a un señor.",
+    "synonyms": [
+      "dar un feudo"
+    ],
+    "example": {
+      "word": "infeudar",
+      "text": "El relato explica por qué decidió infeudar aquellas tierras."
+    },
+    "exampleSynonym": {
+      "word": "dar un feudo",
+      "text": "El relato explica por qué decidió dar un feudo con aquellas tierras."
+    }
+  },
+  "infrasonido": {
+    "definition": "Sonido tan grave que las personas no suelen oírlo.",
+    "synonyms": [
+      "sonido de baja frecuencia"
+    ],
+    "example": {
+      "word": "infrasonido",
+      "text": "El aparato detectó un infrasonido."
+    },
+    "exampleSynonym": {
+      "word": "sonido de baja frecuencia",
+      "text": "El aparato detectó un sonido de baja frecuencia."
+    }
+  },
+  "ingobernabilidad": {
+    "definition": "Dificultad para gobernar un país o una organización.",
+    "synonyms": [
+      "falta de gobernabilidad"
+    ],
+    "example": {
+      "word": "ingobernabilidad",
+      "text": "El informe analiza la ingobernabilidad del país."
+    },
+    "exampleSynonym": {
+      "word": "falta de gobernabilidad",
+      "text": "El informe analiza la falta de gobernabilidad del país."
+    }
+  },
+  "inimputabilidad": {
+    "definition": "Situación legal en que alguien no responde penalmente por sus actos.",
+    "synonyms": [
+      "exención de responsabilidad penal"
+    ],
+    "example": {
+      "word": "inimputabilidad",
+      "text": "La sentencia explica la inimputabilidad del acusado."
+    },
+    "exampleSynonym": {
+      "word": "exención de responsabilidad penal",
+      "text": "La sentencia explica la exención de responsabilidad penal del acusado."
+    }
+  },
+  "inmunizar": {
+    "definition": "Hacer que alguien quede protegido frente a una enfermedad.",
+    "synonyms": [
+      "proteger"
+    ],
+    "example": {
+      "word": "inmunizar",
+      "text": "La vacuna ayuda a inmunizar a la población."
+    },
+    "exampleSynonym": {
+      "word": "proteger",
+      "text": "La vacuna ayuda a proteger a la población."
+    }
+  },
+  "inobjetable": {
+    "definition": "Tan claro o correcto que resulta difícil discutirlo.",
+    "synonyms": [
+      "indiscutible"
+    ],
+    "example": {
+      "word": "inobjetable",
+      "text": "Presentó una razón inobjetable."
+    },
+    "exampleSynonym": {
+      "word": "indiscutible",
+      "text": "Presentó una razón indiscutible."
+    }
+  },
+  "inscribible": {
+    "definition": "Que se puede anotar en un registro oficial.",
+    "synonyms": [
+      "registrable"
+    ],
+    "example": {
+      "word": "inscribible",
+      "text": "El documento es inscribible en ese registro."
+    },
+    "exampleSynonym": {
+      "word": "registrable",
+      "text": "El documento es registrable en ese registro."
+    }
+  },
+  "insolentar": {
+    "definition": "Hacer que alguien falte al respeto.",
+    "synonyms": [
+      "envalentonar"
+    ],
+    "example": {
+      "word": "insolentar",
+      "text": "Los elogios parecían insolentar al joven."
+    },
+    "exampleSynonym": {
+      "word": "envalentonar",
+      "text": "Los elogios parecían envalentonar al joven."
+    }
+  },
+  "insonorizar": {
+    "definition": "Evitar que el sonido pase entre un lugar y el exterior.",
+    "synonyms": [
+      "aislar del ruido"
+    ],
+    "example": {
+      "word": "insonorizar",
+      "text": "Quieren insonorizar la sala."
+    },
+    "exampleSynonym": {
+      "word": "aislar del ruido",
+      "text": "Quieren aislar del ruido la sala."
+    }
+  },
+  "institucionalizacion": {
+    "definition": "Proceso de convertir una práctica en algo estable de una institución.",
+    "synonyms": [
+      "establecimiento"
+    ],
+    "example": {
+      "word": "institucionalización",
+      "text": "El informe trata de la institucionalización del servicio."
+    },
+    "exampleSynonym": {
+      "word": "establecimiento",
+      "text": "El informe trata del establecimiento del servicio."
+    }
+  },
+  "institucionalizar": {
+    "definition": "Hacer que algo forme parte estable de una institución.",
+    "synonyms": [
+      "establecer"
+    ],
+    "example": {
+      "word": "institucionalizar",
+      "text": "Quieren institucionalizar el servicio."
+    },
+    "exampleSynonym": {
+      "word": "establecer",
+      "text": "Quieren establecer el servicio de forma permanente."
+    }
+  },
+  "instrumentalizacion": {
+    "definition": "Uso de alguien o algo para otro fin.",
+    "synonyms": [
+      "uso de datos"
+    ],
+    "example": {
+      "word": "instrumentalización",
+      "text": "El artículo critica la instrumentalización de los datos."
+    },
+    "exampleSynonym": {
+      "word": "uso de datos",
+      "text": "El artículo critica el uso de datos para otros fines."
+    }
+  },
+  "insularidad": {
+    "definition": "Condición de estar en una isla o pertenecer a ella.",
+    "synonyms": [
+      "condición isleña"
+    ],
+    "example": {
+      "word": "insularidad",
+      "text": "El estudio analiza la insularidad de la región."
+    },
+    "exampleSynonym": {
+      "word": "condición isleña",
+      "text": "El estudio analiza la condición isleña de la región."
+    }
+  },
+  "intelectualismo": {
+    "definition": "Idea que da prioridad a la razón frente a las emociones.",
+    "synonyms": [
+      "primacía de la razón"
+    ],
+    "example": {
+      "word": "intelectualismo",
+      "text": "El libro estudia el intelectualismo."
+    },
+    "exampleSynonym": {
+      "word": "primacía de la razón",
+      "text": "El libro estudia la primacía de la razón."
+    }
+  },
+  "intercalar": {
+    "definition": "Poner algo entre otras cosas.",
+    "synonyms": [
+      "insertar"
+    ],
+    "example": {
+      "word": "intercalar",
+      "text": "Decidió intercalar fotos entre las páginas."
+    },
+    "exampleSynonym": {
+      "word": "insertar",
+      "text": "Decidió insertar fotos entre las páginas."
+    }
+  },
+  "interdisciplinariedad": {
+    "definition": "Trabajo que une conocimientos de distintas áreas de estudio.",
+    "synonyms": [
+      "colaboración entre disciplinas"
+    ],
+    "example": {
+      "word": "interdisciplinariedad",
+      "text": "El curso fomenta la interdisciplinariedad."
+    },
+    "exampleSynonym": {
+      "word": "colaboración entre disciplinas",
+      "text": "El curso fomenta la colaboración entre disciplinas."
+    }
+  },
+  "interinidad": {
+    "definition": "Tiempo en que alguien ocupa un cargo de forma temporal.",
+    "synonyms": [
+      "periodo provisional"
+    ],
+    "example": {
+      "word": "interinidad",
+      "text": "Durante su interinidad dirigió el centro."
+    },
+    "exampleSynonym": {
+      "word": "periodo provisional",
+      "text": "Durante su periodo provisional dirigió el centro."
+    }
+  },
+  "interinsular": {
+    "definition": "Que ocurre entre dos o más islas.",
+    "synonyms": [
+      "entre islas"
+    ],
+    "example": {
+      "word": "interinsular",
+      "text": "Abrieron una ruta interinsular."
+    },
+    "exampleSynonym": {
+      "word": "entre islas",
+      "text": "Abrieron una ruta entre islas."
+    }
+  },
+  "interioridad": {
+    "definition": "Conjunto de pensamientos y sentimientos de una persona.",
+    "synonyms": [
+      "vida interior"
+    ],
+    "example": {
+      "word": "interioridad",
+      "text": "La novela explora su interioridad."
+    },
+    "exampleSynonym": {
+      "word": "vida interior",
+      "text": "La novela explora su vida interior."
+    }
+  },
+  "interlinea": {
+    "definition": "Espacio que queda entre dos líneas de un texto.",
+    "synonyms": [
+      "espacio entre líneas"
+    ],
+    "example": {
+      "word": "interlínea",
+      "text": "Aumentó la interlínea del documento."
+    },
+    "exampleSynonym": {
+      "word": "espacio entre líneas",
+      "text": "Aumentó el espacio entre líneas del documento."
+    }
+  },
+  "intermareal": {
+    "definition": "Situado entre los niveles de marea alta y baja.",
+    "synonyms": [
+      "entre mareas"
+    ],
+    "example": {
+      "word": "intermareal",
+      "text": "Estudiaron la zona intermareal de la costa."
+    },
+    "exampleSynonym": {
+      "word": "entre mareas",
+      "text": "Estudiaron la zona entre mareas de la costa."
+    }
+  },
+  "interpersonal": {
+    "definition": "Que ocurre entre dos o más personas.",
+    "synonyms": [
+      "entre personas"
+    ],
+    "example": {
+      "word": "interpersonal",
+      "text": "El taller mejora la comunicación interpersonal."
+    },
+    "exampleSynonym": {
+      "word": "entre personas",
+      "text": "El taller mejora la comunicación entre personas."
+    }
+  },
+  "interprofesional": {
+    "definition": "Que reúne a personas de distintas profesiones.",
+    "synonyms": [
+      "entre profesiones"
+    ],
+    "example": {
+      "word": "interprofesional",
+      "text": "Organizaron una reunión interprofesional."
+    },
+    "exampleSynonym": {
+      "word": "entre profesiones",
+      "text": "Organizaron una reunión entre profesiones."
+    }
+  },
+  "interprovincial": {
+    "definition": "Que ocurre entre dos o más provincias.",
+    "synonyms": [
+      "entre provincias"
+    ],
+    "example": {
+      "word": "interprovincial",
+      "text": "La línea presta un servicio interprovincial."
+    },
+    "exampleSynonym": {
+      "word": "entre provincias",
+      "text": "La línea presta un servicio entre provincias."
+    }
+  },
+  "interregional": {
+    "definition": "Que ocurre entre varias regiones.",
+    "synonyms": [
+      "entre regiones"
+    ],
+    "example": {
+      "word": "interregional",
+      "text": "Firmaron un acuerdo interregional."
+    },
+    "exampleSynonym": {
+      "word": "entre regiones",
+      "text": "Firmaron un acuerdo entre regiones."
+    }
+  },
+  "intersubjetividad": {
+    "definition": "Comprensión que varias personas comparten sobre algo.",
+    "synonyms": [
+      "entendimiento mutuo"
+    ],
+    "example": {
+      "word": "intersubjetividad",
+      "text": "La clase habló de intersubjetividad."
+    },
+    "exampleSynonym": {
+      "word": "entendimiento mutuo",
+      "text": "La clase habló del entendimiento mutuo."
+    }
+  },
+  "intervertebral": {
+    "definition": "Situado entre dos vértebras.",
+    "synonyms": [
+      "entre vértebras"
+    ],
+    "example": {
+      "word": "intervertebral",
+      "text": "El dibujo muestra un disco intervertebral."
+    },
+    "exampleSynonym": {
+      "word": "entre vértebras",
+      "text": "El dibujo muestra un disco entre vértebras."
+    }
+  },
+  "intimismo": {
+    "definition": "Estilo artístico que muestra sentimientos y escenas de la vida privada.",
+    "synonyms": [
+      "expresión de la vida interior"
+    ],
+    "example": {
+      "word": "intimismo",
+      "text": "La exposición estudia el intimismo."
+    },
+    "exampleSynonym": {
+      "word": "expresión de la vida interior",
+      "text": "La exposición estudia la expresión de la vida interior."
+    }
+  },
+  "intramuscular": {
+    "definition": "Situado o aplicado dentro de un músculo.",
+    "synonyms": [
+      "dentro del músculo"
+    ],
+    "example": {
+      "word": "intramuscular",
+      "text": "El médico anotó la vía intramuscular."
+    },
+    "exampleSynonym": {
+      "word": "dentro del músculo",
+      "text": "El médico anotó la vía dentro del músculo."
+    }
+  },
+  "intranquilizar": {
+    "definition": "Quitar la calma o causar preocupación a alguien.",
+    "synonyms": [
+      "inquietar"
+    ],
+    "example": {
+      "word": "intranquilizar",
+      "text": "La noticia pudo intranquilizar a Ana."
+    },
+    "exampleSynonym": {
+      "word": "inquietar",
+      "text": "La noticia pudo inquietar a Ana."
+    }
+  },
+  "inutilizar": {
+    "definition": "Hacer que algo deje de funcionar o servir.",
+    "synonyms": [
+      "dejar inservible"
+    ],
+    "example": {
+      "word": "inutilizar",
+      "text": "La humedad puede inutilizar el aparato."
+    },
+    "exampleSynonym": {
+      "word": "dejar inservible",
+      "text": "La humedad puede dejar inservible el aparato."
+    }
+  },
+  "irretroactividad": {
+    "definition": "Regla que impide aplicar una norma a ciertos hechos anteriores.",
+    "synonyms": [
+      "no aplicación a hechos anteriores"
+    ],
+    "example": {
+      "word": "irretroactividad",
+      "text": "El juez explicó la irretroactividad de la norma."
+    },
+    "exampleSynonym": {
+      "word": "no aplicación a hechos anteriores",
+      "text": "El juez explicó su no aplicación a hechos anteriores."
+    }
+  },
+  "irreversibilidad": {
+    "definition": "Imposibilidad de deshacer un cambio.",
+    "synonyms": [
+      "carácter irreversible"
+    ],
+    "example": {
+      "word": "irreversibilidad",
+      "text": "El informe explica la irreversibilidad del cambio."
+    },
+    "exampleSynonym": {
+      "word": "carácter irreversible",
+      "text": "El informe explica el carácter irreversible del cambio."
+    }
+  },
+  "irrevocabilidad": {
+    "definition": "Imposibilidad de anular una decisión.",
+    "synonyms": [
+      "carácter irrevocable"
+    ],
+    "example": {
+      "word": "irrevocabilidad",
+      "text": "El documento indica la irrevocabilidad de la decisión."
+    },
+    "exampleSynonym": {
+      "word": "carácter irrevocable",
+      "text": "El documento indica el carácter irrevocable de la decisión."
+    }
+  },
+  "isomeria": {
+    "definition": "Relación entre sustancias con igual fórmula y distinta estructura.",
+    "synonyms": [
+      "isomerismo"
+    ],
+    "example": {
+      "word": "isomería",
+      "text": "La clase estudia la isomería de estos compuestos."
+    },
+    "exampleSynonym": {
+      "word": "isomerismo",
+      "text": "La clase estudia el isomerismo de estos compuestos."
+    }
+  },
+  "isosilabismo": {
+    "definition": "Uso de versos con igual número de sílabas.",
+    "synonyms": [
+      "igualdad silábica"
+    ],
+    "example": {
+      "word": "isosilabismo",
+      "text": "El poema muestra isosilabismo."
+    },
+    "exampleSynonym": {
+      "word": "igualdad silábica",
+      "text": "El poema muestra igualdad silábica."
+    }
+  },
+  "jabalconar": {
+    "definition": "Sostener una estructura con soportes inclinados.",
+    "synonyms": [
+      "sostener"
+    ],
+    "example": {
+      "word": "jabalconar",
+      "text": "El carpintero decidió jabalconar el tejado."
+    },
+    "exampleSynonym": {
+      "word": "sostener",
+      "text": "El carpintero decidió sostener el tejado con soportes."
+    }
+  },
+  "jable": {
+    "definition": "Ranura de una barrica donde encaja la tapa.",
+    "synonyms": [
+      "ranura de la barrica"
+    ],
+    "example": {
+      "word": "jable",
+      "text": "La tapa encaja en el jable."
+    },
+    "exampleSynonym": {
+      "word": "ranura de la barrica",
+      "text": "La tapa encaja en la ranura de la barrica."
+    }
+  },
+  "jacobinismo": {
+    "definition": "Ideas políticas de los jacobinos en la Revolución francesa.",
+    "synonyms": [
+      "doctrina jacobina"
+    ],
+    "example": {
+      "word": "jacobinismo",
+      "text": "El libro explica el jacobinismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina jacobina",
+      "text": "El libro explica la doctrina jacobina."
+    }
+  },
+  "jacobita": {
+    "definition": "Cristiano de la Iglesia ortodoxa siríaca, según el nombre histórico.",
+    "synonyms": [
+      "cristiano siríaco ortodoxo"
+    ],
+    "example": {
+      "word": "jacobita",
+      "text": "El texto menciona a un jacobita."
+    },
+    "exampleSynonym": {
+      "word": "cristiano siríaco ortodoxo",
+      "text": "El texto menciona a un cristiano siríaco ortodoxo."
+    }
+  },
+  "jalonar": {
+    "definition": "Marcar un terreno con señales para medirlo.",
+    "synonyms": [
+      "señalar"
+    ],
+    "example": {
+      "word": "jalonar",
+      "text": "El equipo va a jalonar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "señalar",
+      "text": "El equipo va a señalar el terreno."
+    }
+  },
+  "javera": {
+    "definition": "Cante flamenco tradicional de Andalucía.",
+    "synonyms": [
+      "cante flamenco"
+    ],
+    "example": {
+      "word": "javera",
+      "text": "El grupo interpretó una javera."
+    },
+    "exampleSynonym": {
+      "word": "cante flamenco",
+      "text": "El grupo interpretó un cante flamenco."
+    }
+  },
+  "juerguearse": {
+    "definition": "Divertirse en una fiesta animada. Es una palabra informal.",
+    "synonyms": [
+      "divertirse"
+    ],
+    "example": {
+      "word": "juerguearse",
+      "text": "Salieron a juerguearse después del concierto."
+    },
+    "exampleSynonym": {
+      "word": "divertirse",
+      "text": "Salieron a divertirse después del concierto."
+    }
+  },
+  "jumilla": {
+    "definition": "Vino de la región de Jumilla, en Murcia.",
+    "synonyms": [
+      "vino de Jumilla"
+    ],
+    "example": {
+      "word": "jumilla",
+      "text": "Pidió un jumilla para la cena."
+    },
+    "exampleSynonym": {
+      "word": "vino de Jumilla",
+      "text": "Pidió un vino de Jumilla para la cena."
+    }
+  },
+  "juncada": {
+    "definition": "Leche cuajada que se sirve fresca.",
+    "synonyms": [
+      "leche cuajada"
+    ],
+    "example": {
+      "word": "juncada",
+      "text": "Tomó una juncada de postre."
+    },
+    "exampleSynonym": {
+      "word": "leche cuajada",
+      "text": "Tomó leche cuajada de postre."
+    }
+  },
+  "jurco": {
+    "definition": "Surco que deja el arado en la tierra.",
+    "synonyms": [
+      "surco"
+    ],
+    "example": {
+      "word": "jurco",
+      "text": "La lluvia llenó el jurco de agua."
+    },
+    "exampleSynonym": {
+      "word": "surco",
+      "text": "La lluvia llenó el surco de agua."
+    }
+  },
+  "lacar": {
+    "definition": "Cubrir algo con laca para darle una capa brillante.",
+    "synonyms": [
+      "laquear"
+    ],
+    "example": {
+      "word": "lacar",
+      "text": "El artesano va a lacar la caja."
+    },
+    "exampleSynonym": {
+      "word": "laquear",
+      "text": "El artesano va a laquear la caja."
+    }
+  },
+  "lacrimal": {
+    "definition": "Relacionado con las lágrimas.",
+    "synonyms": [
+      "lagrimal"
+    ],
+    "example": {
+      "word": "lacrimal",
+      "text": "El dibujo muestra el conducto lacrimal."
+    },
+    "exampleSynonym": {
+      "word": "lagrimal",
+      "text": "El dibujo muestra el conducto lagrimal."
+    }
+  }
+}
