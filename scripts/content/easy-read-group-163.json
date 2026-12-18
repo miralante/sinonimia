@@ -1,0 +1,1402 @@
+{
+  "clarinete": {
+    "definition": "Instrumento de viento que se toca soplando y tiene llaves.",
+    "synonyms": [
+      "instrumento de viento"
+    ],
+    "example": {
+      "word": "clarinete",
+      "text": "Toca el clarinete."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de viento",
+      "text": "Toca el instrumento de viento."
+    }
+  },
+  "colonia": {
+    "definition": "Grupo de personas de un país que vive en otro.",
+    "synonyms": [
+      "comunidad de residentes"
+    ],
+    "example": {
+      "word": "colonia",
+      "text": "Visitó la colonia italiana."
+    },
+    "exampleSynonym": {
+      "word": "comunidad de residentes",
+      "text": "Visitó la comunidad de residentes italianos."
+    }
+  },
+  "colonial": {
+    "definition": "Relacionado con una colonia o con el dominio de otro país.",
+    "synonyms": [
+      "de la colonia"
+    ],
+    "example": {
+      "word": "colonial",
+      "text": "Estudió la economía colonial."
+    },
+    "exampleSynonym": {
+      "word": "de la colonia",
+      "text": "Estudió la economía de la colonia."
+    }
+  },
+  "colorete": {
+    "definition": "Maquillaje que da color a las mejillas.",
+    "synonyms": [
+      "rubor"
+    ],
+    "example": {
+      "word": "colorete",
+      "text": "Se puso colorete."
+    },
+    "exampleSynonym": {
+      "word": "rubor",
+      "text": "Se puso rubor."
+    }
+  },
+  "comanda": {
+    "definition": "Pedido que el camarero anota en un restaurante.",
+    "synonyms": [
+      "pedido"
+    ],
+    "example": {
+      "word": "comanda",
+      "text": "Anotó la comanda."
+    },
+    "exampleSynonym": {
+      "word": "pedido",
+      "text": "Anotó el pedido."
+    }
+  },
+  "cometido": {
+    "definition": "Tarea que una persona debe realizar.",
+    "synonyms": [
+      "encargo"
+    ],
+    "example": {
+      "word": "cometido",
+      "text": "Cumplió su cometido."
+    },
+    "exampleSynonym": {
+      "word": "encargo",
+      "text": "Cumplió su encargo."
+    }
+  },
+  "compadre": {
+    "definition": "Padrino de alguien en relación con sus padres o su madrina.",
+    "synonyms": [
+      "padrino"
+    ],
+    "example": {
+      "word": "compadre",
+      "text": "Saludó a su compadre."
+    },
+    "exampleSynonym": {
+      "word": "padrino",
+      "text": "Saludó al padrino de su hijo."
+    }
+  },
+  "comportar": {
+    "definition": "Incluir algo como parte o consecuencia.",
+    "synonyms": [
+      "suponer"
+    ],
+    "example": {
+      "word": "comportar",
+      "text": "El cambio puede comportar gastos."
+    },
+    "exampleSynonym": {
+      "word": "suponer",
+      "text": "El cambio puede suponer gastos."
+    }
+  },
+  "compostura": {
+    "definition": "Reparación de algo roto o gastado.",
+    "synonyms": [
+      "reparación"
+    ],
+    "example": {
+      "word": "compostura",
+      "text": "Pagó la compostura del reloj."
+    },
+    "exampleSynonym": {
+      "word": "reparación",
+      "text": "Pagó la reparación del reloj."
+    }
+  },
+  "comunion": {
+    "definition": "Ceremonia cristiana en que se recibe el pan consagrado.",
+    "synonyms": [
+      "eucaristía"
+    ],
+    "example": {
+      "word": "comunión",
+      "text": "Asistió a la comunión."
+    },
+    "exampleSynonym": {
+      "word": "eucaristía",
+      "text": "Asistió a la eucaristía."
+    }
+  },
+  "concilio": {
+    "definition": "Reunión de autoridades de una Iglesia para tratar asuntos religiosos.",
+    "synonyms": [
+      "sínodo"
+    ],
+    "example": {
+      "word": "concilio",
+      "text": "El concilio trató el asunto."
+    },
+    "exampleSynonym": {
+      "word": "sínodo",
+      "text": "El sínodo trató el asunto."
+    }
+  },
+  "condado": {
+    "definition": "Título de nobleza de un conde.",
+    "synonyms": [
+      "título de conde"
+    ],
+    "example": {
+      "word": "condado",
+      "text": "Recibió un condado."
+    },
+    "exampleSynonym": {
+      "word": "título de conde",
+      "text": "Recibió un título de conde."
+    }
+  },
+  "conectar": {
+    "definition": "Unir dos cosas para que funcionen o se comuniquen.",
+    "synonyms": [
+      "unir"
+    ],
+    "example": {
+      "word": "conectar",
+      "text": "Hay que conectar las piezas."
+    },
+    "exampleSynonym": {
+      "word": "unir",
+      "text": "Hay que unir las piezas."
+    }
+  },
+  "confidente": {
+    "definition": "Persona de confianza a quien se cuentan secretos. También, quien informa en secreto a una autoridad.",
+    "synonyms": [
+      "persona de confianza"
+    ],
+    "example": {
+      "word": "confidente",
+      "text": "Habló con su confidente."
+    },
+    "exampleSynonym": {
+      "word": "persona de confianza",
+      "text": "Habló con su persona de confianza."
+    }
+  },
+  "confundir": {
+    "definition": "Creer por error que algo o alguien es otra cosa o persona.",
+    "synonyms": [
+      "tomar el ruido por música"
+    ],
+    "example": {
+      "word": "confundir",
+      "text": "Pudo confundir el ruido con música."
+    },
+    "exampleSynonym": {
+      "word": "tomar el ruido por música",
+      "text": "Pudo tomar el ruido por música."
+    }
+  },
+  "confuso": {
+    "definition": "Difícil de entender.",
+    "synonyms": [
+      "poco claro"
+    ],
+    "example": {
+      "word": "confuso",
+      "text": "El mensaje era confuso."
+    },
+    "exampleSynonym": {
+      "word": "poco claro",
+      "text": "El mensaje era poco claro."
+    }
+  },
+  "conglomerado": {
+    "definition": "Grupo de empresas bajo una misma dirección.",
+    "synonyms": [
+      "grupo empresarial"
+    ],
+    "example": {
+      "word": "conglomerado",
+      "text": "Trabaja en un conglomerado."
+    },
+    "exampleSynonym": {
+      "word": "grupo empresarial",
+      "text": "Trabaja en un grupo empresarial."
+    }
+  },
+  "consciente": {
+    "definition": "Despierto y capaz de percibir lo que ocurre.",
+    "synonyms": [
+      "despierto"
+    ],
+    "example": {
+      "word": "consciente",
+      "text": "El paciente estaba consciente."
+    },
+    "exampleSynonym": {
+      "word": "despierto",
+      "text": "El paciente estaba despierto."
+    }
+  },
+  "conservar": {
+    "definition": "Mantener algo sin que cambie o se pierda.",
+    "synonyms": [
+      "preservar"
+    ],
+    "example": {
+      "word": "conservar",
+      "text": "Quieren conservar el recuerdo."
+    },
+    "exampleSynonym": {
+      "word": "preservar",
+      "text": "Quieren preservar el recuerdo."
+    }
+  },
+  "consolidar": {
+    "definition": "Hacer que algo sea más firme o estable.",
+    "synonyms": [
+      "afianzar"
+    ],
+    "example": {
+      "word": "consolidar",
+      "text": "Buscan consolidar el acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "afianzar",
+      "text": "Buscan afianzar el acuerdo."
+    }
+  },
+  "constitucional": {
+    "definition": "Relacionado con la Constitución de un país.",
+    "synonyms": [
+      "de la Constitución"
+    ],
+    "example": {
+      "word": "constitucional",
+      "text": "Estudió el texto constitucional."
+    },
+    "exampleSynonym": {
+      "word": "de la Constitución",
+      "text": "Estudió el texto de la Constitución."
+    }
+  },
+  "contaminar": {
+    "definition": "Ensuciar el aire, el agua o el suelo con sustancias dañinas.",
+    "synonyms": [
+      "ensuciar"
+    ],
+    "example": {
+      "word": "contaminar",
+      "text": "El humo puede contaminar el aire."
+    },
+    "exampleSynonym": {
+      "word": "ensuciar",
+      "text": "El humo puede ensuciar el aire."
+    }
+  },
+  "contener": {
+    "definition": "Tener algo dentro o incluirlo como parte.",
+    "synonyms": [
+      "incluir"
+    ],
+    "example": {
+      "word": "contener",
+      "text": "El libro puede contener mapas."
+    },
+    "exampleSynonym": {
+      "word": "incluir",
+      "text": "El libro puede incluir mapas."
+    }
+  },
+  "contiguo": {
+    "definition": "Situado al lado y en contacto con otra cosa.",
+    "synonyms": [
+      "pegado"
+    ],
+    "example": {
+      "word": "contiguo",
+      "text": "Entró en el cuarto contiguo."
+    },
+    "exampleSynonym": {
+      "word": "pegado",
+      "text": "Entró en el cuarto pegado al suyo."
+    }
+  },
+  "contorno": {
+    "definition": "Línea que marca el borde de una figura.",
+    "synonyms": [
+      "borde"
+    ],
+    "example": {
+      "word": "contorno",
+      "text": "Dibujó el contorno de la figura."
+    },
+    "exampleSynonym": {
+      "word": "borde",
+      "text": "Dibujó el borde de la figura."
+    }
+  },
+  "contraste": {
+    "definition": "Comprobación de si algo es cierto o exacto.",
+    "synonyms": [
+      "comprobación"
+    ],
+    "example": {
+      "word": "contraste",
+      "text": "Hizo un contraste de los datos."
+    },
+    "exampleSynonym": {
+      "word": "comprobación",
+      "text": "Hizo una comprobación de los datos."
+    }
+  },
+  "controversia": {
+    "definition": "Discusión entre personas con opiniones enfrentadas.",
+    "synonyms": [
+      "polémica"
+    ],
+    "example": {
+      "word": "controversia",
+      "text": "Surgió una controversia."
+    },
+    "exampleSynonym": {
+      "word": "polémica",
+      "text": "Surgió una polémica."
+    }
+  },
+  "convivir": {
+    "definition": "Vivir en el mismo lugar que otras personas.",
+    "synonyms": [
+      "cohabitar"
+    ],
+    "example": {
+      "word": "convivir",
+      "text": "Decidieron convivir."
+    },
+    "exampleSynonym": {
+      "word": "cohabitar",
+      "text": "Decidieron cohabitar."
+    }
+  },
+  "coordinado": {
+    "definition": "Organizado junto con otros para funcionar en orden.",
+    "synonyms": [
+      "concertado"
+    ],
+    "example": {
+      "word": "coordinado",
+      "text": "Fue un esfuerzo coordinado."
+    },
+    "exampleSynonym": {
+      "word": "concertado",
+      "text": "Fue un esfuerzo concertado."
+    }
+  },
+  "cordel": {
+    "definition": "Cuerda delgada.",
+    "synonyms": [
+      "cuerda fina"
+    ],
+    "example": {
+      "word": "cordel",
+      "text": "Ató el paquete con un cordel."
+    },
+    "exampleSynonym": {
+      "word": "cuerda fina",
+      "text": "Ató el paquete con una cuerda fina."
+    }
+  },
+  "coronilla": {
+    "definition": "Parte más alta de la cabeza.",
+    "synonyms": [
+      "parte alta de la cabeza"
+    ],
+    "example": {
+      "word": "coronilla",
+      "text": "Se tocó la coronilla."
+    },
+    "exampleSynonym": {
+      "word": "parte alta de la cabeza",
+      "text": "Se tocó la parte alta de la cabeza."
+    }
+  },
+  "corporal": {
+    "definition": "Relacionado con el cuerpo.",
+    "synonyms": [
+      "físico"
+    ],
+    "example": {
+      "word": "corporal",
+      "text": "Notó un cambio corporal."
+    },
+    "exampleSynonym": {
+      "word": "físico",
+      "text": "Notó un cambio físico."
+    }
+  },
+  "corpus": {
+    "definition": "Colección de textos o datos reunidos para investigar.",
+    "synonyms": [
+      "colección de textos"
+    ],
+    "example": {
+      "word": "corpus",
+      "text": "Revisó el corpus de textos."
+    },
+    "exampleSynonym": {
+      "word": "colección de textos",
+      "text": "Revisó la colección de textos."
+    }
+  },
+  "corral": {
+    "definition": "Terreno cercado donde se guardan animales domésticos.",
+    "synonyms": [
+      "recinto para animales"
+    ],
+    "example": {
+      "word": "corral",
+      "text": "Entraron en el corral."
+    },
+    "exampleSynonym": {
+      "word": "recinto para animales",
+      "text": "Entraron en el recinto para animales."
+    }
+  },
+  "corregir": {
+    "definition": "Cambiar algo para quitar un error.",
+    "synonyms": [
+      "enmendar"
+    ],
+    "example": {
+      "word": "corregir",
+      "text": "Quiere corregir el texto."
+    },
+    "exampleSynonym": {
+      "word": "enmendar",
+      "text": "Quiere enmendar el texto."
+    }
+  },
+  "correspondiente": {
+    "definition": "Adecuado para una situación.",
+    "synonyms": [
+      "apropiado"
+    ],
+    "example": {
+      "word": "correspondiente",
+      "text": "Usó el tono correspondiente."
+    },
+    "exampleSynonym": {
+      "word": "apropiado",
+      "text": "Usó el tono apropiado."
+    }
+  },
+  "cortesia": {
+    "definition": "Trato respetuoso y amable hacia otros.",
+    "synonyms": [
+      "amabilidad"
+    ],
+    "example": {
+      "word": "cortesía",
+      "text": "Agradeció su cortesía."
+    },
+    "exampleSynonym": {
+      "word": "amabilidad",
+      "text": "Agradeció su amabilidad."
+    }
+  },
+  "cosmologia": {
+    "definition": "Estudio del origen y la evolución del universo.",
+    "synonyms": [
+      "estudio del universo"
+    ],
+    "example": {
+      "word": "cosmología",
+      "text": "Leyó sobre cosmología."
+    },
+    "exampleSynonym": {
+      "word": "estudio del universo",
+      "text": "Leyó sobre el estudio del universo."
+    }
+  },
+  "costal": {
+    "definition": "Saco grande y resistente para guardar cosas.",
+    "synonyms": [
+      "saco grande"
+    ],
+    "example": {
+      "word": "costal",
+      "text": "Llenó el costal."
+    },
+    "exampleSynonym": {
+      "word": "saco grande",
+      "text": "Llenó el saco grande."
+    }
+  },
+  "costar": {
+    "definition": "Tener un precio determinado.",
+    "synonyms": [
+      "valer"
+    ],
+    "example": {
+      "word": "costar",
+      "text": "El libro puede costar diez euros."
+    },
+    "exampleSynonym": {
+      "word": "valer",
+      "text": "El libro puede valer diez euros."
+    }
+  },
+  "costo": {
+    "definition": "Precio de un producto o servicio.",
+    "synonyms": [
+      "precio"
+    ],
+    "example": {
+      "word": "costo",
+      "text": "Calculó el costo del viaje."
+    },
+    "exampleSynonym": {
+      "word": "precio",
+      "text": "Calculó el precio del viaje."
+    }
+  },
+  "crater": {
+    "definition": "Abertura volcánica por donde pueden salir gases, ceniza o lava.",
+    "synonyms": [
+      "boca volcánica"
+    ],
+    "example": {
+      "word": "cráter",
+      "text": "Vieron el cráter."
+    },
+    "exampleSynonym": {
+      "word": "boca volcánica",
+      "text": "Vieron la boca volcánica."
+    }
+  },
+  "credencial": {
+    "definition": "Documento que acredita una identidad o autoridad.",
+    "synonyms": [
+      "documento de identificación"
+    ],
+    "example": {
+      "word": "credencial",
+      "text": "Mostró su credencial de acceso."
+    },
+    "exampleSynonym": {
+      "word": "documento de identificación",
+      "text": "Mostró su documento de identificación."
+    }
+  },
+  "crepusculo": {
+    "definition": "Luz tenue antes de salir el sol o después de ponerse.",
+    "synonyms": [
+      "luz del amanecer"
+    ],
+    "example": {
+      "word": "crepúsculo",
+      "text": "Observó el crepúsculo matutino."
+    },
+    "exampleSynonym": {
+      "word": "luz del amanecer",
+      "text": "Observó la luz del amanecer."
+    }
+  },
+  "crisis": {
+    "definition": "Cambio repentino en una enfermedad. Puede mejorar o empeorar la salud.",
+    "synonyms": [
+      "cambio brusco"
+    ],
+    "example": {
+      "word": "crisis",
+      "text": "El informe menciona una crisis."
+    },
+    "exampleSynonym": {
+      "word": "cambio brusco",
+      "text": "El informe menciona un cambio brusco."
+    }
+  },
+  "cristianismo": {
+    "definition": "Religión basada en las enseñanzas de Jesús.",
+    "synonyms": [
+      "religión cristiana"
+    ],
+    "example": {
+      "word": "cristianismo",
+      "text": "Estudió el cristianismo."
+    },
+    "exampleSynonym": {
+      "word": "religión cristiana",
+      "text": "Estudió la religión cristiana."
+    }
+  },
+  "critica": {
+    "definition": "Opinión o juicio sobre algo o alguien.",
+    "synonyms": [
+      "valoración"
+    ],
+    "example": {
+      "word": "crítica",
+      "text": "Publicó una crítica del libro."
+    },
+    "exampleSynonym": {
+      "word": "valoración",
+      "text": "Publicó una valoración del libro."
+    }
+  },
+  "cronologia": {
+    "definition": "Serie de hechos ordenados por fecha.",
+    "synonyms": [
+      "secuencia temporal"
+    ],
+    "example": {
+      "word": "cronología",
+      "text": "Preparó la cronología de los hechos."
+    },
+    "exampleSynonym": {
+      "word": "secuencia temporal",
+      "text": "Preparó la secuencia temporal de los hechos."
+    }
+  },
+  "cronometro": {
+    "definition": "Reloj que mide con precisión el tiempo transcurrido.",
+    "synonyms": [
+      "reloj de precisión"
+    ],
+    "example": {
+      "word": "cronómetro",
+      "text": "Activó el cronómetro."
+    },
+    "exampleSynonym": {
+      "word": "reloj de precisión",
+      "text": "Activó el reloj de precisión."
+    }
+  },
+  "crujir": {
+    "definition": "Producir un ruido seco al rozarse o romperse algo.",
+    "synonyms": [
+      "rechinar"
+    ],
+    "example": {
+      "word": "crujir",
+      "text": "La madera empezó a crujir."
+    },
+    "exampleSynonym": {
+      "word": "rechinar",
+      "text": "La madera empezó a rechinar."
+    }
+  },
+  "cuaresma": {
+    "definition": "Periodo cristiano de preparación para la Pascua.",
+    "synonyms": [
+      "temporada previa a la Pascua"
+    ],
+    "example": {
+      "word": "Cuaresma",
+      "text": "Llegó la Cuaresma."
+    },
+    "exampleSynonym": {
+      "word": "temporada previa a la Pascua",
+      "text": "Llegó la temporada previa a la Pascua."
+    }
+  },
+  "cuenca": {
+    "definition": "Hueco del cráneo donde se encuentra el ojo.",
+    "synonyms": [
+      "hueco del ojo"
+    ],
+    "example": {
+      "word": "cuenca",
+      "text": "Señaló la cuenca del ojo."
+    },
+    "exampleSynonym": {
+      "word": "hueco del ojo",
+      "text": "Señaló el hueco del ojo."
+    }
+  },
+  "cuota": {
+    "definition": "Parte fija de un total que corresponde a alguien.",
+    "synonyms": [
+      "parte"
+    ],
+    "example": {
+      "word": "cuota",
+      "text": "Pagó su cuota."
+    },
+    "exampleSynonym": {
+      "word": "parte",
+      "text": "Pagó su parte."
+    }
+  },
+  "curvatura": {
+    "definition": "Forma curva de una línea o superficie.",
+    "synonyms": [
+      "curva"
+    ],
+    "example": {
+      "word": "curvatura",
+      "text": "Midió la curvatura del arco."
+    },
+    "exampleSynonym": {
+      "word": "curva",
+      "text": "Midió la curva del arco."
+    }
+  },
+  "debacle": {
+    "definition": "Desastre muy grande.",
+    "synonyms": [
+      "catástrofe"
+    ],
+    "example": {
+      "word": "debacle",
+      "text": "El plan acabó en una debacle."
+    },
+    "exampleSynonym": {
+      "word": "catástrofe",
+      "text": "El plan acabó en una catástrofe."
+    }
+  },
+  "debito": {
+    "definition": "Dinero que una persona debe a otra o a un banco.",
+    "synonyms": [
+      "adeudo"
+    ],
+    "example": {
+      "word": "débito",
+      "text": "Anotó el débito."
+    },
+    "exampleSynonym": {
+      "word": "adeudo",
+      "text": "Anotó el adeudo."
+    }
+  },
+  "declive": {
+    "definition": "Pendiente de un terreno o superficie.",
+    "synonyms": [
+      "pendiente"
+    ],
+    "example": {
+      "word": "declive",
+      "text": "Bajó por el declive."
+    },
+    "exampleSynonym": {
+      "word": "pendiente",
+      "text": "Bajó por la pendiente."
+    }
+  },
+  "decodificador": {
+    "definition": "Aparato que convierte una señal en sonido o imagen comprensible.",
+    "synonyms": [
+      "convertidor de señal"
+    ],
+    "example": {
+      "word": "decodificador",
+      "text": "Conectó el decodificador."
+    },
+    "exampleSynonym": {
+      "word": "convertidor de señal",
+      "text": "Conectó el convertidor de señal."
+    }
+  },
+  "decodificar": {
+    "definition": "Convertir un texto codificado en uno que se pueda leer.",
+    "synonyms": [
+      "descifrar"
+    ],
+    "example": {
+      "word": "decodificar",
+      "text": "Intentó decodificar el texto."
+    },
+    "exampleSynonym": {
+      "word": "descifrar",
+      "text": "Intentó descifrar el texto."
+    }
+  },
+  "decoro": {
+    "definition": "Seriedad y cuidado al hablar o actuar.",
+    "synonyms": [
+      "dignidad"
+    ],
+    "example": {
+      "word": "decoro",
+      "text": "Actuó con decoro."
+    },
+    "exampleSynonym": {
+      "word": "dignidad",
+      "text": "Actuó con dignidad."
+    }
+  },
+  "dedicar": {
+    "definition": "Destinar tiempo, esfuerzo o recursos a un fin.",
+    "synonyms": [
+      "destinar"
+    ],
+    "example": {
+      "word": "dedicar",
+      "text": "Quiso dedicar tiempo al estudio."
+    },
+    "exampleSynonym": {
+      "word": "destinar",
+      "text": "Quiso destinar tiempo al estudio."
+    }
+  },
+  "defecto": {
+    "definition": "Falta o error en un procedimiento judicial que puede invalidarlo.",
+    "synonyms": [
+      "irregularidad judicial"
+    ],
+    "example": {
+      "word": "defecto",
+      "text": "Detectaron un defecto en el proceso."
+    },
+    "exampleSynonym": {
+      "word": "irregularidad judicial",
+      "text": "Detectaron una irregularidad judicial en el proceso."
+    }
+  },
+  "deflector": {
+    "definition": "Pieza que desvía el aire o un líquido en movimiento.",
+    "synonyms": [
+      "desviador"
+    ],
+    "example": {
+      "word": "deflector",
+      "text": "Instaló el deflector."
+    },
+    "exampleSynonym": {
+      "word": "desviador",
+      "text": "Instaló el desviador."
+    }
+  },
+  "deformidad": {
+    "definition": "Cambio que altera la forma habitual de algo.",
+    "synonyms": [
+      "deformación"
+    ],
+    "example": {
+      "word": "deformidad",
+      "text": "Observó una deformidad en la pieza."
+    },
+    "exampleSynonym": {
+      "word": "deformación",
+      "text": "Observó una deformación en la pieza."
+    }
+  },
+  "delegar": {
+    "definition": "Confiar una tarea o responsabilidad a otra persona.",
+    "synonyms": [
+      "encargar"
+    ],
+    "example": {
+      "word": "delegar",
+      "text": "Va a delegar la tarea."
+    },
+    "exampleSynonym": {
+      "word": "encargar",
+      "text": "Va a encargar la tarea."
+    }
+  },
+  "delicado": {
+    "definition": "Suave y agradable al tacto.",
+    "synonyms": [
+      "suave"
+    ],
+    "example": {
+      "word": "delicada",
+      "text": "La tela era delicada."
+    },
+    "exampleSynonym": {
+      "word": "suave",
+      "text": "La tela era suave."
+    }
+  },
+  "dependienta": {
+    "definition": "Empleada de una tienda que atiende a los clientes.",
+    "synonyms": [
+      "vendedora"
+    ],
+    "example": {
+      "word": "dependienta",
+      "text": "Preguntó a la dependienta."
+    },
+    "exampleSynonym": {
+      "word": "vendedora",
+      "text": "Preguntó a la vendedora."
+    }
+  },
+  "derrape": {
+    "definition": "Deslizamiento lateral de un vehículo.",
+    "synonyms": [
+      "deslizamiento lateral"
+    ],
+    "example": {
+      "word": "derrape",
+      "text": "El coche sufrió un derrape."
+    },
+    "exampleSynonym": {
+      "word": "deslizamiento lateral",
+      "text": "El coche sufrió un deslizamiento lateral."
+    }
+  },
+  "derrochador": {
+    "definition": "Que gasta dinero o recursos sin cuidado.",
+    "synonyms": [
+      "malgastador"
+    ],
+    "example": {
+      "word": "derrochador",
+      "text": "Era un derrochador."
+    },
+    "exampleSynonym": {
+      "word": "malgastador",
+      "text": "Era un malgastador."
+    }
+  },
+  "derrumbar": {
+    "definition": "Derribar una construcción o parte de ella.",
+    "synonyms": [
+      "demoler"
+    ],
+    "example": {
+      "word": "derrumbar",
+      "text": "Van a derrumbar el muro."
+    },
+    "exampleSynonym": {
+      "word": "demoler",
+      "text": "Van a demoler el muro."
+    }
+  },
+  "desagrado": {
+    "definition": "Disgusto ante algo que molesta o no gusta.",
+    "synonyms": [
+      "disgusto"
+    ],
+    "example": {
+      "word": "desagrado",
+      "text": "Mostró su desagrado."
+    },
+    "exampleSynonym": {
+      "word": "disgusto",
+      "text": "Mostró su disgusto."
+    }
+  },
+  "descafeinado": {
+    "definition": "Al que se le ha quitado la cafeína. También, falto de fuerza o interés.",
+    "synonyms": [
+      "sin cafeína"
+    ],
+    "example": {
+      "word": "descafeinado",
+      "text": "Pidió café descafeinado."
+    },
+    "exampleSynonym": {
+      "word": "sin cafeína",
+      "text": "Pidió café sin cafeína."
+    }
+  },
+  "descartar": {
+    "definition": "Apartar algo porque no se considera útil o adecuado.",
+    "synonyms": [
+      "rechazar"
+    ],
+    "example": {
+      "word": "descartar",
+      "text": "Decidió descartar la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "rechazar",
+      "text": "Decidió rechazar la propuesta."
+    }
+  },
+  "describir": {
+    "definition": "Explicar con palabras cómo es algo o alguien.",
+    "synonyms": [
+      "detallar"
+    ],
+    "example": {
+      "word": "describir",
+      "text": "Quiso describir la escena."
+    },
+    "exampleSynonym": {
+      "word": "detallar",
+      "text": "Quiso detallar la escena."
+    }
+  },
+  "descuidar": {
+    "definition": "No prestar la atención o el cuidado necesarios.",
+    "synonyms": [
+      "desatender"
+    ],
+    "example": {
+      "word": "descuidar",
+      "text": "No debe descuidar el trabajo."
+    },
+    "exampleSynonym": {
+      "word": "desatender",
+      "text": "No debe desatender el trabajo."
+    }
+  },
+  "desden": {
+    "definition": "Frialdad o falta de estima al tratar a alguien.",
+    "synonyms": [
+      "desprecio"
+    ],
+    "example": {
+      "word": "desdén",
+      "text": "Respondió con desdén."
+    },
+    "exampleSynonym": {
+      "word": "desprecio",
+      "text": "Respondió con desprecio."
+    }
+  },
+  "desechar": {
+    "definition": "No aceptar algo o dejarlo fuera de una decisión.",
+    "synonyms": [
+      "rechazar"
+    ],
+    "example": {
+      "word": "desechar",
+      "text": "Decidieron desechar la idea."
+    },
+    "exampleSynonym": {
+      "word": "rechazar",
+      "text": "Decidieron rechazar la idea."
+    }
+  },
+  "desenlace": {
+    "definition": "Final de una acción o suceso.",
+    "synonyms": [
+      "final"
+    ],
+    "example": {
+      "word": "desenlace",
+      "text": "Esperó el desenlace."
+    },
+    "exampleSynonym": {
+      "word": "final",
+      "text": "Esperó el final."
+    }
+  },
+  "desenmascarar": {
+    "definition": "Quitar la máscara que cubre la cara de alguien.",
+    "synonyms": [
+      "descubrir"
+    ],
+    "example": {
+      "word": "desenmascarar",
+      "text": "El cuento habla de desenmascarar al personaje."
+    },
+    "exampleSynonym": {
+      "word": "descubrir",
+      "text": "El cuento habla de descubrir al personaje."
+    }
+  },
+  "deseo": {
+    "definition": "Ganas de tener o alcanzar algo.",
+    "synonyms": [
+      "anhelo"
+    ],
+    "example": {
+      "word": "deseo",
+      "text": "Expresó su deseo."
+    },
+    "exampleSynonym": {
+      "word": "anhelo",
+      "text": "Expresó su anhelo."
+    }
+  },
+  "desestimar": {
+    "definition": "Rechazar una petición o propuesta.",
+    "synonyms": [
+      "rechazar"
+    ],
+    "example": {
+      "word": "desestimar",
+      "text": "Decidieron desestimar la petición."
+    },
+    "exampleSynonym": {
+      "word": "rechazar",
+      "text": "Decidieron rechazar la petición."
+    }
+  },
+  "designar": {
+    "definition": "Formar un plan o una intención.",
+    "synonyms": [
+      "planear"
+    ],
+    "example": {
+      "word": "designar",
+      "text": "Quiso designar un plan."
+    },
+    "exampleSynonym": {
+      "word": "planear",
+      "text": "Quiso planear un plan."
+    }
+  },
+  "desliz": {
+    "definition": "Resbalón al perder el apoyo.",
+    "synonyms": [
+      "resbalón"
+    ],
+    "example": {
+      "word": "desliz",
+      "text": "Un desliz le hizo perder el equilibrio."
+    },
+    "exampleSynonym": {
+      "word": "resbalón",
+      "text": "Un resbalón le hizo perder el equilibrio."
+    }
+  },
+  "deslizar": {
+    "definition": "Mover algo suavemente sobre una superficie.",
+    "synonyms": [
+      "desplazar"
+    ],
+    "example": {
+      "word": "deslizar",
+      "text": "Va a deslizar la caja."
+    },
+    "exampleSynonym": {
+      "word": "desplazar",
+      "text": "Va a desplazar la caja."
+    }
+  },
+  "despilfarro": {
+    "definition": "Gasto excesivo sin beneficio útil.",
+    "synonyms": [
+      "derroche"
+    ],
+    "example": {
+      "word": "despilfarro",
+      "text": "Criticó el despilfarro."
+    },
+    "exampleSynonym": {
+      "word": "derroche",
+      "text": "Criticó el derroche."
+    }
+  },
+  "desvelar": {
+    "definition": "Impedir que alguien duerma.",
+    "synonyms": [
+      "quitarle el sueño"
+    ],
+    "example": {
+      "word": "desvelar",
+      "text": "El ruido puede desvelarlo."
+    },
+    "exampleSynonym": {
+      "word": "quitarle el sueño",
+      "text": "El ruido puede quitarle el sueño."
+    }
+  },
+  "determinado": {
+    "definition": "Algo o alguien concreto cuyo nombre no se indica.",
+    "synonyms": [
+      "concreto"
+    ],
+    "example": {
+      "word": "determinado",
+      "text": "Buscó un lugar determinado."
+    },
+    "exampleSynonym": {
+      "word": "concreto",
+      "text": "Buscó un lugar concreto."
+    }
+  },
+  "determinar": {
+    "definition": "Identificar algo al estudiar sus características.",
+    "synonyms": [
+      "identificar"
+    ],
+    "example": {
+      "word": "determinar",
+      "text": "Buscan determinar la causa."
+    },
+    "exampleSynonym": {
+      "word": "identificar",
+      "text": "Buscan identificar la causa."
+    }
+  },
+  "diablillo": {
+    "definition": "Persona disfrazada de diablo en procesiones o carnavales.",
+    "synonyms": [
+      "persona disfrazada de diablo"
+    ],
+    "example": {
+      "word": "diablillo",
+      "text": "El relato menciona a un diablillo."
+    },
+    "exampleSynonym": {
+      "word": "persona disfrazada de diablo",
+      "text": "El relato menciona a una persona disfrazada de diablo."
+    }
+  },
+  "diagonal": {
+    "definition": "Línea que une dos vértices no vecinos de una figura.",
+    "synonyms": [
+      "línea entre vértices no vecinos"
+    ],
+    "example": {
+      "word": "diagonal",
+      "text": "Dibujó una diagonal."
+    },
+    "exampleSynonym": {
+      "word": "línea entre vértices no vecinos",
+      "text": "Dibujó una línea entre vértices no vecinos."
+    }
+  },
+  "dial": {
+    "definition": "Relacionado con un día.",
+    "synonyms": [
+      "diario"
+    ],
+    "example": {
+      "word": "dial",
+      "text": "El texto usa dial."
+    },
+    "exampleSynonym": {
+      "word": "diario",
+      "text": "El texto usa diario."
+    }
+  },
+  "dialogar": {
+    "definition": "Conversar para intercambiar ideas o llegar a un acuerdo.",
+    "synonyms": [
+      "conversar"
+    ],
+    "example": {
+      "word": "dialogar",
+      "text": "Quieren dialogar."
+    },
+    "exampleSynonym": {
+      "word": "conversar",
+      "text": "Quieren conversar."
+    }
+  },
+  "diametro": {
+    "definition": "Línea que une dos puntos del borde de un círculo. Pasa por el centro.",
+    "synonyms": [
+      "línea central"
+    ],
+    "example": {
+      "word": "diámetro",
+      "text": "Midió el diámetro."
+    },
+    "exampleSynonym": {
+      "word": "línea central",
+      "text": "Midió la línea central del círculo."
+    }
+  },
+  "diestra": {
+    "definition": "La mano derecha.",
+    "synonyms": [
+      "mano derecha"
+    ],
+    "example": {
+      "word": "diestra",
+      "text": "Levantó la diestra."
+    },
+    "exampleSynonym": {
+      "word": "mano derecha",
+      "text": "Levantó la mano derecha."
+    }
+  },
+  "difundir": {
+    "definition": "Dar a conocer algo a muchas personas.",
+    "synonyms": [
+      "divulgar"
+    ],
+    "example": {
+      "word": "difundir",
+      "text": "Van a difundir la noticia."
+    },
+    "exampleSynonym": {
+      "word": "divulgar",
+      "text": "Van a divulgar la noticia."
+    }
+  },
+  "dinastia": {
+    "definition": "Familia que transmite el poder de gobernar entre generaciones.",
+    "synonyms": [
+      "familia reinante"
+    ],
+    "example": {
+      "word": "dinastía",
+      "text": "Estudió la dinastía."
+    },
+    "exampleSynonym": {
+      "word": "familia reinante",
+      "text": "Estudió la familia reinante."
+    }
+  },
+  "dineral": {
+    "definition": "Cantidad muy grande de dinero.",
+    "synonyms": [
+      "fortuna"
+    ],
+    "example": {
+      "word": "dineral",
+      "text": "Costó un dineral."
+    },
+    "exampleSynonym": {
+      "word": "fortuna",
+      "text": "Costó una fortuna."
+    }
+  },
+  "diplomatico": {
+    "definition": "Relacionado con las relaciones oficiales entre países.",
+    "synonyms": [
+      "de diplomacia"
+    ],
+    "example": {
+      "word": "diplomático",
+      "text": "Leyó un informe diplomático."
+    },
+    "exampleSynonym": {
+      "word": "de diplomacia",
+      "text": "Leyó un informe de diplomacia."
+    }
+  },
+  "directa": {
+    "definition": "En un vehículo, marcha que transmite el movimiento sin reducción.",
+    "synonyms": [
+      "marcha directa"
+    ],
+    "example": {
+      "word": "directa",
+      "text": "Puso la directa."
+    },
+    "exampleSynonym": {
+      "word": "marcha directa",
+      "text": "Puso la marcha directa."
+    }
+  },
+  "corner": {
+    "definition": "Saque de esquina en el fútbol.",
+    "synonyms": [
+      "saque de esquina"
+    ],
+    "example": {
+      "word": "córner",
+      "text": "El equipo lanzó un córner."
+    },
+    "exampleSynonym": {
+      "word": "saque de esquina",
+      "text": "El equipo lanzó un saque de esquina."
+    }
+  }
+}
