@@ -574,11 +574,11 @@ keeps only Sinonimia's six rules, the progress they read (`check`) and the badge
 calls `checkAchievements` at every progress event, and `registerGameAnswer` passes the answer streak
 on every game answer. Most achievements are derived from progress already saved, so earlier progress
 counts too. The key `sinonimia-logros` keeps the `{ id: timestamp }` shape it had before the
-migration. The grid is shown on `about-app/` ("About the app"), linked from the footer right before
+migration. The grid is shown on `about/` ("About the app"), linked from the footer right before
 "Settings", and "Clear my data" erases the achievements with the rest of the `sinonimia-` prefix.
 
-Known deviations, open for a decision: the grid appears on `about-app/`, which the suite policy
-(`apptonomia/doc/en/spec.md` §2.6, item 5) does not allow, and a new achievement is not announced
+The grid on `about/` is allowed by the suite policy (`apptonomia/doc/en/spec.md` §2.6, item 5, as
+amended: a read-only list on the About page). Known deviation: a new achievement is not announced
 when it is earned, as that policy asks.
 
 ## Validation (`scripts/checks/check.js`)

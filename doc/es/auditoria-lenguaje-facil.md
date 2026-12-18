@@ -4601,6 +4601,417 @@ No se registran exclusiones nuevas en este lote.
 
 No se registran exclusiones nuevas en este lote.
 
+## Revisión de lenguaje fácil · prioridad 408
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | desaire | Se define como un acto poco cortés. Se retiran rutas más fuertes o bloqueadas. |
+| ES | desalar | Se explica como quitar sal a un alimento o al agua; el ejemplo usa bacalao. |
+| ES | descafeinar | Se explican el sentido del café y el figurado con frases sencillas. Se corrige una forma mal escrita. |
+| ES | descatalogar | Se explica directamente como retirar algo de un catálogo. |
+| EN | compass | Se describen por separado el instrumento que muestra dirección y el que dibuja círculos. |
+| EN | competent-authority | Se explica quién puede decidir o actuar por ley. |
+| EN | confess | Se explican el reconocimiento de una falta y el hecho de compartir algo privado. Se omite admit porque esa entrada ya está excluida. |
+| EN | confirm | Se explican la comprobación, los planes y la aprobación con frases breves. |
+
+No se excluyen entradas ni sentidos nuevos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las decisiones de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 411
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | deshilachar | Se explican quitar los hilos sueltos y perderlos por el uso. |
+| ES | desinformacion | Se simplifican la difusión intencional de datos falsos y la falta de información. |
+| ES | deslomar | Se conservan el daño en la espalda, el cansancio y el esfuerzo intenso. |
+| ES | desmembrar | Se conservan separar los miembros de un cuerpo y dividir algo en partes. La ruta dividir está bloqueada por el filtro local. |
+| EN | cooler | Se explican el recipiente, la bebida fría y la celda de prisión; se conserva la nota de uso informal. |
+| EN | cork | Se explican la corteza, el tapón y el verbo cerrar con un tapón. |
+| EN | counterbalance | Se explican los usos de equilibrar un efecto y el de algo que produce ese efecto. La ruta offset está bloqueada por el filtro local. |
+| EN | counterexample | Se explica como un ejemplo que muestra que una afirmación no siempre es cierta. |
+
+No hay nuevas exclusiones de entradas ni de sentidos. Se actualizaron fuentes canónicas, correcciones editoriales y rutas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 410
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | desencuentro | Se explican el encuentro fallido y la falta de acuerdo con frases directas. Se documenta que desacuerdo ya está excluida. |
+| ES | desequilibrar | Se describen los usos de hacer perder y perder el equilibrio; el ejemplo muestra una caída en bicicleta. |
+| ES | desgarbado | Se sustituye garbo por gracia y elegancia, con un ejemplo de una persona que camina encorvada. |
+| ES | deshidratador | Se explica el aparato para secar alimentos y el uso como adjetivo. Las rutas secador y desecador siguen excluidas. |
+| EN | consonant | Se explican el sonido y la letra con palabras sencillas. |
+| EN | constellation | Se mantienen el patrón de estrellas y la zona nombrada del cielo. |
+| EN | contempt | Se conservan el sentimiento y el uso legal referido a un tribunal. |
+| EN | contract-termination | Se explica el fin de un contrato y se conserva la nota sobre derechos y deberes que pueden seguir vigentes. |
+
+No hay exclusiones nuevas de entradas ni de sentidos. Se actualizaron las fuentes canónicas, las correcciones editoriales y las rutas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 409
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | desconcertar | Se resumen los sentidos más habituales con palabras sencillas. Se excluye el uso pronominal abstracto de perder la concordia, documentado con su fuente. |
+| ES | descongestionante | Se explica el medicamento para la nariz tapada y el uso como adjetivo. Se evita descongestivo, que ya está excluida. |
+| ES | descuartizar | Se explican las dos acciones como cortar un cuerpo o una cosa en partes. |
+| ES | desdoblar | Se mantienen los sentidos de extender, dividir y moverse a la zona de otro jugador. |
+| EN | confront | Se explican el trato directo con alguien y el manejo de un problema. |
+| EN | connote | Se explica la idea o sensación que una palabra hace pensar. |
+| EN | conscientious-objection | Se explica la negativa por creencias y que la ley puede aceptarla según el caso. |
+| EN | consolidate | Se explican los sentidos de juntar cosas y hacer algo más fuerte. |
+
+No se excluyen entradas completas. Se documenta una exclusión de sentido con el motivo y la fuente. Se actualizaron fuentes base, capas editoriales y decisiones de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 407
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | demora | Se define como retraso y tardar más de lo previsto; se reemplaza `dilación` por términos comunes. |
+| ES | denegar | Se explica como no conceder algo que se pide. |
+| ES | deprimir | Se conservan los sentidos de aplastar, humillar y entristecer con palabras sencillas. |
+| ES | dequeismo | Se explica directamente cuándo sobra la preposición `de` antes de `que`. |
+| EN | coagulate-2 | Se explican los sentidos de espesar o formar coágulos y de espesarse. |
+| EN | cocaine | Se conservan su origen, efecto estimulante, capacidad de adormecer y uso médico, en frases cortas. |
+| EN | commander | Se explican la persona al mando y el rango militar. |
+| EN | communication | Se explican el acto, el mensaje y el medio de compartir información. |
+
+No se excluyen entradas ni sentidos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 406
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | debatirse | Se explican la lucha ante una dificultad y la indecisión entre opciones. |
+| ES | decimetro | Se expresa la medida como una décima parte del metro; se conserva el símbolo dm. |
+| ES | deflacion | Se define el sentido económico activo en una frase corta. No se añade el sentido geológico inactivo. |
+| ES | deificar | Se explican el trato como dios, el elogio excesivo y el uso de teología mística. |
+| EN | city-council | Se describe el consejo municipal como el grupo que decide para una ciudad. |
+| EN | claustrophobia | Se conserva el miedo a espacios cerrados y el uso para sentirse atrapado. |
+| EN | cloning | Se explica como una copia casi exacta y se indica que puede surgir de forma natural o en laboratorio. |
+| EN | co-opt | Se explica que los miembros de un grupo eligen a alguien para sumarse. |
+
+No se excluyen entradas ni sentidos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 405
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | criminalizar | Se explican directamente la conducta delictiva y el trato como delincuente. |
+| ES | cristalino | Se conservan el sentido del cristal, la transparencia y la lente del ojo; se quitan las etiquetas gramaticales. |
+| ES | cuadro-electrico | Se explica como una caja con interruptores que controla la luz de la casa. |
+| ES | damnificado | Se nombra a la persona o grupo que ha sufrido daños o pérdidas. |
+| EN | chronology | Se explican el orden de los hechos y la lista ordenada de fechas. |
+| EN | cigarette-case | Se conserva el sentido de estuche portátil y se elimina una nota sobre el término español `cigarrera`. |
+| EN | circumstantial | Se explican los detalles de una situación y el sentido de las pruebas indirectas. |
+| EN | citation | Se explica el aviso oficial de comparecencia o multa. |
+
+No se excluyen entradas ni sentidos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 404
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | cheque-bancario | Se aclara que el banco emite y paga el cheque; se elimina la equivalencia incorrecta con cheque conformado. |
+| ES | chupeton | Se explica la marca que deja un beso o una succión fuerte. |
+| ES | contencioso | Se nombra directamente el conflicto que se resuelve ante un juez. |
+| ES | cordon-policial | Se explica el cordón como cinta o fila de policías que impide el paso. |
+| EN | cherub | Se explican el ángel, su representación como niño con alas y el uso informal. |
+| EN | chi | Se explican por separado la letra griega y el término de filosofía china. |
+| EN | chief | Se explican los sentidos de líder y de principal con palabras comunes. |
+| EN | christianity | Se explican la religión y las personas que la siguen. |
+
+No se excluyen entradas ni sentidos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 403
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | cerrajeria | Se explican el oficio, la tienda, los herrajes y la antigua calle de cerrajeros. |
+| ES | cesteria | Se explica el trabajo de hacer cestas y el lugar donde se hacen o venden. |
+| ES | chafar | Se explican el sentido físico y el uso de decepcionar. |
+| ES | chatear | Se explica la conversación escrita por internet y se adapta el ejemplo. |
+| EN | carabiner | Se explica como un clip metálico que se usa para sujetar cuerdas al escalar. |
+| EN | catheterization | Se describe el uso de un tubo fino para drenar, dar medicina o revisar un problema. |
+| EN | chaff | Se explican los restos del grano y el sentido de cosas sin importancia. |
+| EN | chamber-pot | Se explica como un orinal que se guardaba junto a la cama. |
+
+No se excluyen entradas ni sentidos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 402
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | cavilar | Se explica como pensar mucho; la preocupación o desconfianza se conserva como posible matiz. |
+| ES | cedula | Se distinguen el papel para escribir y el papel oficial con palabras comunes. |
+| ES | celofan | Se describe el material por su aspecto y uso cotidiano. |
+| ES | cercenar | Se explican cortar una parte y reducir o quitar otra. |
+| EN | airman | Se explica quién sirve en una fuerza aérea y se conserva el uso antiguo. |
+| EN | airway | Se explican el paso del aire a los pulmones y la ruta de aviones. |
+| EN | akinesia | Se describe la dificultad para empezar a moverse o moverse muy poco. |
+| EN | cancellation-policy | Se explica qué indican las reglas y qué pueden decir sobre cargos o devoluciones. |
+
+No se excluyen entradas ni sentidos. «Reducir» y «recortar» no se añadieron a «cercenar»: el filtro editorial los bloquea. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 401
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | carretada | Se explican la carga de una carreta y el uso de «cantidad muy grande» en algunos países. |
+| ES | catador | Se explican los usos de probar vino y revisar colmenas con palabras comunes. |
+| ES | categoria-profesional | Se simplifica el nivel del puesto y se conservan tareas, responsabilidad y formación. |
+| ES | cateto | Se conserva el sentido geométrico y se nombra el ángulo recto directamente. |
+| EN | technocracy | Se explica la influencia de expertos y se aclara que puede haber políticos electos. |
+| EN | teleology | Se explica la creencia de que la naturaleza tiene un propósito. |
+| EN | tempera | Se nombra la mezcla de pintura y se conserva el sentido de obra pintada. |
+| EN | toast-2 | Se explica el breve discurso y se corrige la capa de rebase que lo sobrescribía. |
+
+No se excluyen entradas ni sentidos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 400
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | carcomer | Se describen el daño gradual a la madera y el efecto sobre la salud. |
+| ES | carencia | Se explica como falta y se conserva la diferencia entre falta y derecho. |
+| ES | carraspear | Se explica la tos breve para aclarar la garganta y la irritación. |
+| ES | carraspeo | Se describen la tos y el sonido con palabras comunes. |
+| EN | surrogate | Se explican el uso como reemplazo y el sentido relacionado con el embarazo. |
+| EN | swath | Se explica la franja amplia y el corte de hierba. |
+| EN | symphonic | Se explica la relación con una sinfonía o una orquesta y el sonido musical. |
+| EN | syphilis | Se explica cómo se transmite y el daño que puede causar sin tratamiento. |
+
+No se excluyen entradas ni sentidos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 399
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | camarilla | Se explica directamente que es un grupo que influye en las decisiones de una autoridad. |
+| ES | cancerigeno | Se conserva que puede causar cáncer y se explica el efecto del tiempo de contacto. |
+| ES | capacitar | Se cambia la etiqueta gramatical por una explicación directa de enseñar una tarea. |
+| ES | carcinoma | Se explica el tipo de cáncer con las células donde empieza. |
+| EN | speculation | Se acortan los sentidos de conjetura y de compra con riesgo para obtener ganancias. |
+| EN | spindle | Se describen por separado la pieza mecánica y la varilla para hilar. |
+| EN | spokesman | Se explica el sentido masculino y el uso de la palabra para cualquier portavoz. |
+| EN | storm | Se resumen el mal tiempo, la reacción fuerte y los usos de ataque o entrada brusca. |
+
+No se excluyen entradas ni sentidos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 398
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | caducar | Se explica que algo deja de valer al llegar la fecha límite o cumplirse otra condición; la ley determina los efectos en derechos y trámites. |
+| ES | califal | Se elimina «perteneciente o relativo» y se nombra directamente a los califas y su época. |
+| ES | calizo | Se explica que contiene cal y se dan ejemplos de dónde se encuentra. |
+| ES | camara-frontal | Se conserva el uso del móvil y se acorta la explicación de la cámara. |
+| EN | slow-motion | Se explica el efecto de vídeo y se conserva el sentido de movimiento lento. |
+| EN | soak | Se explican por separado mojar algo y dejarlo en líquido. |
+| EN | soap | Se explican el producto de limpieza y el uso como verbo. |
+| EN | speculate | Se conservan el sentido de formar una idea con pocos datos y el financiero. |
+
+No se excluyen entradas ni sentidos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 397
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | boyante | Se conserva el sentido de flotar y el figurado de prosperar con frases breves. |
+| ES | caballon | Se explican el montículo entre surcos, el que dirige el riego y el de una tumba. |
+| ES | cabare | Se conserva que es un local nocturno con bebida, baile y espectáculos. |
+| ES | cabestro | Se explican por separado el animal, la cuerda, la cadena ornamental y el insulto coloquial en España. |
+| EN | sensitive | Se explican con palabras comunes los sentidos físicos, emocionales, de reacción y de privacidad. |
+| EN | significant | Se separan el sentido general y el estadístico con frases sencillas. |
+| EN | silver | Se explican el metal, los objetos hechos de él y su color. |
+| EN | singsong | Se aclaran la voz con subidas y bajadas, el canto y el uso adjetival. |
+
+No se excluyen entradas ni sentidos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 396
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | blister | Se explica directamente el envase y sus huecos. Se cambian rutas técnicas por frases sencillas. |
+| ES | boca-de-incendio | Se define el armario por la manguera que contiene y para qué sirve. |
+| ES | bollera | Se mantiene que es un insulto vulgar y se explica que algunas mujeres lo reapropian. El ejemplo muestra su uso ofensivo. |
+| ES | boton-sos-del-movil | Se explica directamente que permite pedir ayuda durante una emergencia. |
+| EN | segregate | Se separan el sentido general de mantener aparte y el sentido de separar y tratar injustamente a un grupo. |
+| EN | self-regulatory | Se explica que una organización hace cumplir sus propias reglas y que un sistema puede controlarse solo. |
+| EN | senate | Se conservan el sentido político y el de órgano que gobierna o aconseja. |
+| EN | sensation | Se simplifican los sentidos de sensación física y de persona o hecho que atrae mucha atención. |
+
+No se excluyen entradas ni sentidos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 395
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | bienes-gananciales | Se explica quién comparte el dinero y las cosas y se conserva que suelen adquirirse durante el matrimonio. [Código Civil](https://www.boe.es/eli/es/rd/1889/07/24/%281%29/con/20250103) |
+| ES | bisagra | Se explica directamente qué une la pieza y para qué sirve. Se cambian dos sinónimos poco conocidos por rutas descriptivas. [DLE](https://dle.rae.es/bisagra) |
+| ES | bisemanal | Se explican sus dos sentidos, sin la nota metalingüística. El ejemplo aclara el sentido de dos veces por semana. [DLE](https://dle.rae.es/bisemanal) |
+| ES | blasonar | Se separan describir un escudo y presumir de algo. Se cambia «jactarse» por «presumir». [DLE](https://dle.rae.es/blasonar) |
+| EN | run-into | Se explican entrar o chocar al correr, encontrarse con alguien y tener un problema. «Hit something» queda bloqueado por el filtro global; se usa «bump into». [Cambridge](https://dictionary.cambridge.org/dictionary/english/run-into) |
+| EN | rupture | Se describe una rotura repentina en el cuerpo o en otra cosa. [Cambridge](https://dictionary.cambridge.org/dictionary/english/rupture) |
+| EN | sacrifice | Se explica dejar algo importante por una persona o meta y el sentido de ofrenda religiosa. [Cambridge](https://dictionary.cambridge.org/us/dictionary/learner-english/sacrifice) |
+| EN | seam | Se explican la costura y la capa de carbón o minerales en la roca. Se retiran dos rutas ambiguas o técnicas. [Cambridge](https://dictionary.cambridge.org/dictionary/english/seam) |
+
+No se excluyen entradas ni sentidos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 394
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | barman | Se explica quién sirve o prepara bebidas. Se cambia la ruta larga por expresiones cortas. [DLE](https://dle.rae.es/barman) |
+| ES | barriada | Se aclara que suele estar en las afueras y se habla de las casas, sin etiquetar a quienes viven allí. [DLE](https://dle.rae.es/barriada) |
+| ES | bauxita | Se identifica como una roca con aluminio y se explica su uso para fabricar ese metal. [DLE](https://dle.rae.es/bauxita); [USGS](https://www.usgs.gov/centers/national-minerals-information-center/bauxite-and-alumina-statistics-and-information) |
+| ES | bibliografia | Se separan la lista de fuentes sobre un tema y las fuentes usadas en un trabajo. [DLE](https://dle.rae.es/bibliograf%C3%ADa) |
+| EN | rightful-beneficiary | Se explica directamente quién tiene derecho a recibir algo y de dónde viene ese derecho. [Cornell Law](https://www.law.cornell.edu/wex/beneficiary) |
+| EN | roll-up | Se conservan el sentido de doblar algo sobre sí mismo y el de llegar a un lugar. Se añade «show up». [Cambridge](https://dictionary.cambridge.org/dictionary/english/roll-up) |
+| EN | roof | Se explican la cubierta de edificios o vehículos y la parte alta del interior de la boca. Se retira la nota entre paréntesis. [Cambridge](https://dictionary.cambridge.org/us/dictionary/learner-english/roof) |
+| EN | root | Se explican la raíz de una planta y los sentidos de origen, arraigo, escarbar, arrancar plantas y resolver ecuaciones. Se retira «rootage». [Cambridge](https://dictionary.cambridge.org/dictionary/english/root); [Merriam-Webster](https://www.merriam-webster.com/dictionary/root) |
+
+No se excluyen entradas ni sentidos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 393
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | bagazo | Se define como la fibra que queda al sacar el jugo de una planta. Se retira «orujo» con una nota poco clara. [DLE](https://dle.rae.es/bagazo) |
+| ES | balbucear | Se cambia «tarda», «vacilante» y «trastrocando» por palabras corrientes. Se explica el uso al hablar y al leer. [DLE](https://dle.rae.es/balbucear) |
+| ES | baldear | Se explica lavar echando agua y se conserva el uso para la cubierta de un barco. El ejemplo usa un patio. [DLE](https://dle.rae.es/baldear) |
+| ES | bandolera | Se conservan el sentido de correa y el de mujer que roba en caminos. Se simplifica «salteadora». [DLE](https://dle.rae.es/bandolera); [bandolero y bandolera](https://dle.rae.es/bandolero) |
+| EN | rest-area | Se explica dónde se detienen los conductores y qué servicios puede haber. Se cambia el término británico menos conocido. [Cambridge](https://dictionary.cambridge.org/dictionary/english/rest-area) |
+| EN | revenge | Se explican el deseo de devolver un daño y la acción de hacerlo. Se cambian rutas formales por frases corrientes. [Cambridge](https://dictionary.cambridge.org/dictionary/english/revenge) |
+| EN | rheumatism | Se conserva que es un nombre antiguo y amplio para dolores de articulaciones o músculos, no una enfermedad única. [Cambridge](https://dictionary.cambridge.org/dictionary/english/rheumatism); [Medical Dictionary](https://www.rlmc.edu.pk/themes/images/gallery/library/books/Medical%20Education/Medical%20Dictionary.pdf) |
+| EN | rhinitis | Se explica la hinchazón dentro de la nariz, con alergia o sin ella, y se nombran síntomas comunes. [Cambridge](https://dictionary.cambridge.org/dictionary/english/rhinitis) |
+
+No se excluyen entradas ni sentidos. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 392
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | autolesion | Se explica el daño físico que la persona se causa a propósito y se conserva la aclaración de que no siempre implica querer morir. El ejemplo ofrece apoyo sin juzgar. [DLE](https://dle.rae.es/autolesi%C3%B3n); [MedlinePlus](https://medlineplus.gov/spanish/selfharm.html) |
+| ES | automatismo | Se explican el acto que se hace sin pensar y el mecanismo que funciona por sí solo. Se simplifica el ejemplo. [DLE](https://dle.rae.es/automatismo) |
+| ES | aval-de-alquiler | Se explica cuándo se usa la garantía: si el inquilino no paga. Se retira una frase larga. [DLE](https://dle.rae.es/aval); [Banco de España](https://clientebancario.bde.es/pcb/es/blog/aval-bancario-para-alquilar-una-vivienda.html) |
+| ES | azucarado | Se describe el sabor dulce o que el alimento lleva azúcar. «Dulce» no se activa porque el filtro global la rechaza; se usa «con azúcar». [DLE](https://dle.rae.es/azucarado) |
+| EN | reprieve | Se conservan el retraso de un castigo y el descanso breve de una situación difícil. Se sustituyen rutas menos conocidas. [Cambridge](https://dictionary.cambridge.org/dictionary/english/reprieve) |
+| EN | rescue | Se explican la acción de salvar y el resultado de llevar a alguien a un lugar seguro. [Cambridge](https://dictionary.cambridge.org/dictionary/english/rescue) |
+| EN | resource | Se describe como una persona, cosa o suministro útil. Se retiran expresiones largas y abstractas. [Cambridge](https://dictionary.cambridge.org/dictionary/english/resource) |
+| EN | responsible | Se conservan los sentidos de tener una tarea, causar algo y ser sensato y fiable. [Cambridge](https://dictionary.cambridge.org/dictionary/english/responsible) |
+
+No se excluyen entradas ni sentidos. Una ruta («dulce») no se activa porque aparece en la lista global de palabras rechazadas. La evidencia queda registrada en el audit del lote. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 391
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | atropar | Se conservan las dos acepciones: juntar personas sin orden y reunir la cosecha o el heno. El ejemplo usa la acepción de juntar personas. [DLE](https://dle.rae.es/atropar) |
+| ES | auspicio | Se explican con palabras conocidas la ayuda o protección y la señal que anuncia cómo irá algo. El ejemplo muestra el apoyo de una universidad. [DLE](https://dle.rae.es/auspicio) |
+| ES | autocomplaciente | Se explica directamente que una persona está muy satisfecha consigo misma y se critica poco. Se elimina una ruta no habitual. [DLE](https://dle.rae.es/autocomplaciente) |
+| ES | autogol | Se conserva el sentido deportivo y se limita al fútbol, como indica la fuente. [DLE](https://dle.rae.es/autogol) |
+| EN | pile | Se explican la pila de cosas, la cantidad grande y la acción de poner cosas unas sobre otras. Se quitan notas entre paréntesis de las rutas. [Cambridge](https://dictionary.cambridge.org/dictionary/english/pile) |
+| EN | pilgrimage | Se conserva el viaje religioso y el viaje especial a otro lugar. Se retiran rutas repetidas o menos claras. [Cambridge](https://dictionary.cambridge.org/dictionary/english/pilgrimage) |
+| EN | planning | Se explica decidir qué hacer y preparar una actividad. Se retiran rutas ambiguas o poco precisas. [Cambridge](https://dictionary.cambridge.org/dictionary/english/planning) |
+| EN | pluck | Se conservan la acción de tirar para sacar algo y el sentido de valentía. [Cambridge](https://dictionary.cambridge.org/dictionary/english/pluck) |
+
+No se excluyen entradas ni sentidos. Tres rutas («protección», «heap» y «preparation») no se activan porque aparecen en las listas globales de palabras rechazadas. La evidencia queda registrada en el audit del lote. Se actualizaron las fuentes base, las capas editoriales coincidentes y las correcciones y altas de sinónimos.
+
+## Revisión de lenguaje fácil · prioridad 390
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | asignacion-economica | Se explica directamente el dinero que recibe una persona o grupo y se conservan los usos como sueldo, ayuda o cantidad para un fin. Se retiran expresiones más formales. [DLE](https://dle.rae.es/asignaci%C3%B3n) |
+| ES | asolar | Se distinguen destruir o causar daños y secar plantas o estropear frutos por calor o sequía. Se corrige la ruta «dañar por el sol», que limitaba demasiado el sentido. [DLE](https://dle.rae.es/asolar) |
+| ES | asumible | Se cambia la explicación circular por poder pagar o aceptar algo sin mucha dificultad. Se conserva el ejemplo del coste comunitario. [DLE](https://dle.rae.es/asumible); [FundéuRAE](https://www.fundeu.es/consulta/asumible-234/) |
+| ES | atascar | Se conservan los sentidos de bloquear un conducto, impedir que algo avance y quedarse sin poder seguir. Se quitan términos menos comunes y la ruta circular. «Bloquear» no se activa porque el filtro global la rechaza. [DLE](https://dle.rae.es/atascar) |
+| EN | paste | Se explica la mezcla adhesiva o de comida y la acción de pegar una cosa a otra. Se quitan una etiqueta técnica y rutas poco precisas. [Cambridge](https://dictionary.cambridge.org/dictionary/english/paste) |
+| EN | patch | Se explica la pieza que cubre o repara algo y se conservan los usos de área, etapa difícil y actualización informática con frases simples. [Cambridge](https://dictionary.cambridge.org/dictionary/english/patch) |
+| EN | perfume | Se explican directamente el olor agradable, el líquido perfumado y la acción de dar buen olor. [Cambridge](https://dictionary.cambridge.org/dictionary/english/perfume) |
+| EN | piece | Se explica la parte de un todo y se conserva el uso para un objeto o una obra. Se cambian rutas formales o menos conocidas por palabras corrientes. «Item» no se activa porque el filtro global la rechaza; «single thing» queda como ruta sencilla. [Cambridge](https://dictionary.cambridge.org/dictionary/english/piece) |
+
+No se excluyen entradas ni sentidos. Capas fuente revisadas: `data.en.2.js`, `data.en.306.js`, `data.en.314.js`, `data.en.369.js`, `data.es.2.js`, `data.es.2b.js`. Se actualizaron también las correcciones y altas de sinónimos.
+
+
+## Revisión de lenguaje fácil · prioridad 389
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | arcaico | Se mantienen el sentido de muy antiguo o pasado de moda y el uso geológico. Se quita «vetusto» por ser menos conocido y la ruta circular sobre el eón. [DLE](https://dle.rae.es/arcaico) |
+| ES | arnes-de-seguridad | Se cambia «cintas fuertes» por «correas» y se explica directamente que el arnés protege de caídas. Se retira «cinturón para trabajar en altura», que no siempre significa lo mismo. [DLE](https://dle.rae.es/arn%C3%A9s) |
+| ES | arreciar | Se separan con frases cortas dar fuerza, aumentar de intensidad y ponerse rígido por el frío. Se retiran verbos menos claros o redundantes. [DLE](https://dle.rae.es/arreciar), [DLE](https://dle.rae.es/arrecir) |
+| ES | asalariado | Se acorta la explicación y se mantiene que el pago no tiene que ser fijo ni mensual. Se reemplazan rutas formales por frases directas. [DLE](https://dle.rae.es/asalariado) |
+| EN | oath | Se explica la promesa de decir la verdad o cumplir un deber. Se conserva el sentido de las palabras que forman la promesa y se quitan frases más formales. [Cambridge](https://dictionary.cambridge.org/dictionary/english/oath) |
+| EN | occupational-health-insurer | Se explica en palabras sencillas quién cubre los costos y se conserva la nota de que las reglas dependen del lugar y del empleador. [Virginia Workers’ Compensation Commission](https://workcomp.virginia.gov/documents/vwc-glossary-terms) |
+| EN | oppose | Se explican directamente no estar de acuerdo, actuar contra algo y poner una cosa frente a otra. [Cambridge](https://dictionary.cambridge.org/dictionary/english/oppose) |
+| EN | overlook | Se explican en frases separadas no notar algo, perdonar un fallo, dar una vista de un lugar y el nombre del sitio desde donde se ve. «Forgive» y «neglect» están bloqueadas por el filtro global; «ignore a fault» queda como ruta sencilla. [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/overlook) |
+
+No se excluyen entradas ni sentidos. Se actualizan `data.es.2b.js`, `data.en.2.js` y las capas de corrección para que no restauren las definiciones, sinónimos o ejemplos anteriores.
+
+
+## Revisión de lenguaje fácil · prioridad 388
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | apisonar | Se cambia la explicación del pisón por una frase directa y se retira «prensar», que no explica bien alisar el terreno. [DLE](https://dle.rae.es/apisonar) |
+| ES | apostata | Se explica quién abandona una religión o doctrina. Se quita «hereje», que no significa necesariamente dejar una religión. [DLE](https://dle.rae.es/ap%C3%B3stata), [DLE](https://dle.rae.es/apostatar) |
+| ES | apoteosico | Se explica primero el sentido de algo muy impresionante y después el de un gran homenaje o celebración. Se quitan «glorioso» y «triunfal» por ser menos exactos. [DLE](https://dle.rae.es/apote%C3%B3sico), [DLE](https://dle.rae.es/apoteosis) |
+| ES | apresar | Se explican por separado detener a una persona, tomar algo por la fuerza y sujetar. También se modifica la corrección del rebase para que no recupere la definición anterior. [DLE](https://dle.rae.es/apresar) |
+| EN | metropolis | Se aclaran la ciudad grande e importante y el sentido histórico de la ciudad que fundaba una colonia. Se retiran «capital», «mother city» y «metropole» por ser inexactas o menos claras. [Cambridge](https://dictionary.cambridge.org/us/dictionary/learner-english/metropolis) |
+| EN | motion | Se explican el movimiento o gesto y la propuesta que se debate y vota. «Movement» y «proposal» están bloqueadas por el filtro global; «formal suggestion» queda como ruta sencilla y el ejemplo usa «gesture». [Cambridge](https://dictionary.cambridge.org/dictionary/english/motion) |
+| EN | multi-user | Se acorta la definición a quiénes pueden usar el sistema y cuándo. Se evitan frases que podrían sugerir una cuenta compartida. [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/multiuser) |
+| EN | nation | Se expresa de forma directa el grupo de personas unidas por su historia, cultura o idioma, y el sentido de país. Se retiran rutas amplias o menos claras. [Cambridge](https://dictionary.cambridge.org/dictionary/english/nation) |
+
+No se excluyen entradas ni sentidos. Se actualizan `data.es.2b.js`, `data.en.2.js` y el rebase editorial para que no restauren definiciones, sinónimos o ejemplos anteriores.
+
+
+## Revisión de lenguaje fácil · prioridad 387
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | antigas | Se cambia la frase sobre dónde se aplica por una explicación directa de lo que protege. Se añade una ruta fácil de entender. [DLE](https://dle.rae.es/antig%C3%A1s) |
+| ES | antologizar | Se explican por separado reunir obras y añadir una obra a una colección. Se evita definir la palabra con «antología». [DLE](https://dle.rae.es/antologizar) |
+| ES | anudar | Se acorta la explicación del nudo y se expresan directamente los usos de continuar algo y dejar de crecer. El ejemplo se centra en atar una cuerda. «Amarrar» y «reanudar» no se añaden porque el filtro global ya bloquea esas rutas; se conservan «atar», «enlazar» y «unir». [DLE](https://dle.rae.es/anudar) |
+| ES | apabullar | Se separan la confusión o el miedo de la sorpresa o admiración. Se quita «aturdir» por ser menos común. «Confundir» describe parte del sentido, pero el filtro global de palabras rechazadas impide usarlo como ruta; se conserva «intimidar». [DLE](https://dle.rae.es/apabullar) |
+| EN | inflation | Se explican la subida general de precios y el sentido de llenar algo de aire o gas. Se sustituyen rutas amplias por frases directas. [Cambridge](https://dictionary.cambridge.org/dictionary/english/inflation) |
+| EN | ingredient | Se explica el sentido de comida y el de parte importante. Se sustituyen rutas técnicas o demasiado amplias por frases más sencillas. [Cambridge](https://dictionary.cambridge.org/dictionary/english/ingredient) |
+| EN | initial | Se reúnen con frases breves el sentido de «primero», la primera letra de un nombre y la acción de firmar con esas letras. «Opening» está bloqueada por el filtro global, así que se conserva «first». [Cambridge](https://dictionary.cambridge.org/dictionary/english/initial) |
+| EN | initiate | Se explican directamente iniciar, enseñar los primeros pasos y admitir a alguien en un grupo. Se retira «induct» por ser menos común. «Admit» está bloqueada por el filtro global; «let someone into a group» conserva el sentido. [Cambridge](https://dictionary.cambridge.org/dictionary/english/initiate) |
+
+No se excluyen entradas ni sentidos. Las capas `data.es.2b.js` y `data.es.example-rewrite-v5223.js` se actualizan para que no restauren definiciones o ejemplos anteriores.
+
+
+## Revisión de lenguaje fácil · prioridad 386
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | amplificar | Se explican directamente el aumento de fuerza, volumen, tamaño o alcance y el uso de una señal. Se quitan «potenciar» e «intensificar» como rutas menos claras o más limitadas. [DLE](https://dle.rae.es/amplificar) |
+| ES | analisis-de-sangre | Se cambia «estudia» por «analiza» y se separa qué prueba es de para qué sirve. Se añade la ruta breve «prueba de sangre». [MedlinePlus](https://medlineplus.gov/spanish/bloodcounttests.html) |
+| ES | antecesor | Se explica como algo o alguien que va antes en el tiempo, el espacio o una serie. Se conserva el uso para cargos. [DLE](https://dle.rae.es/antecesor) |
+| ES | antidroga | Se sustituye la explicación larga por la acción que describe la palabra. La definición incluye consumo y tráfico. [DLE](https://dle.rae.es/antidroga) |
+| EN | draw | Se resumen los sentidos activos de verbo y sustantivo con palabras sencillas. Se reemplaza «selection by lot» por «random choice» y se mantiene el ejemplo del empate. [Cambridge](https://dictionary.cambridge.org/dictionary/english/draw) |
+| EN | furniture | Se quita la nota gramatical y se muestran objetos comunes. Se sustituye «household furnishings» por ejemplos más concretos. [Cambridge](https://dictionary.cambridge.org/dictionary/english/furniture) |
+| EN | genetic | Se explican por separado la relación con los genes y el sentido de origen o desarrollo. Se retiran rutas que significan solo herencia o presencia en una familia. [Cambridge](https://dictionary.cambridge.org/dictionary/english/genetic) |
+| EN | inflate | Se explican con frases cortas los sentidos de llenar con aire, aumentar, exagerar y aumentar el orgullo de alguien. [Cambridge](https://dictionary.cambridge.org/dictionary/english/inflate) |
+
+No se excluyen entradas ni sentidos; solo se ajustan rutas de búsqueda y ejemplos.
+
+
+## Revisión de lenguaje fácil · prioridad 385
+
+| Idioma | ID | Decisión |
+|---|---|---|
+| ES | alquilable | Se explica que algo puede alquilarse y que eso no significa que esté libre ahora ni que dé beneficios. [DLE](https://dle.rae.es/alquilable) |
+| ES | altorrelieve | Se explica directamente la forma de las figuras y se conserva la medida de más de la mitad del volumen. Se quita «relieve escultórico» porque es más amplio. [DLE](https://dle.rae.es/altorrelieve) |
+| ES | altruista | Se cambia la frase abstracta por una descripción directa de ayudar sin buscar un beneficio propio. [DLE](https://dle.rae.es/altruista) |
+| ES | amonestacion | Se acorta la definición y se conserva que no siempre lleva a un castigo mayor. El aviso religioso del DLE no forma parte de esta ficha activa y no se añade como sentido. [DLE](https://dle.rae.es/amonestaci%C3%B3n) |
+| EN | confine | Se explican el uso actual de limitar o mantener en un lugar y el uso antiguo de compartir frontera. Se retiran «bound» y «trammel» como rutas poco claras o raras. La ruta «limit» está bloqueada por la lista general de palabras rechazadas; se mantienen «restrict» y «enclose». [Cambridge](https://dictionary.cambridge.org/dictionary/english/confine), [Merriam-Webster](https://www.merriam-webster.com/dictionary/confine) |
+| EN | conquer | Se separan la conquista por la fuerza y el uso de superar un miedo o problema. Se cambia el ejemplo para mostrar un solo sentido. [Cambridge](https://dictionary.cambridge.org/us/dictionary/english/conquer) |
+| EN | consumerism | Se explican por separado la protección de quienes compran y el exceso de atención a comprar. Se quitan etiquetas entre paréntesis. [Cambridge](https://dictionary.cambridge.org/dictionary/english/consumerism) |
+| EN | court | Se explica el grupo de jueces y el lugar donde se hacen los juicios. Se acorta el ejemplo. [Cambridge](https://dictionary.cambridge.org/dictionary/english/court) |
+
+No se excluyen entradas ni sentidos. Se conservan las exclusiones previas de rutas para `confine`, `conquer` y `court`; no se añaden sentidos del DLE que no están en las fichas activas.
+
+
 ## Lote 385
 
 | Idioma | ID | Decisión |

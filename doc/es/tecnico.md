@@ -436,13 +436,13 @@ de Sinonimia, el progreso que leen (`check`) y la rejilla de insignias. `js/app.
 `checkAchievements` en cada evento de progreso, y `registerGameAnswer` pasa la racha de aciertos en
 cada respuesta de juego. Casi todos se deducen del progreso ya guardado, así que cuentan también el
 progreso anterior. La clave `sinonimia-logros` mantiene la forma `{ id: marca de tiempo }` que tenía
-antes de la migración. La rejilla se muestra en `about-app/` ("Sobre la app"), enlazada en el footer
+antes de la migración. La rejilla se muestra en `about/` ("Sobre la app"), enlazada en el footer
 justo antes de "Configuración", y "Borrar mis datos" borra los logros con el resto del prefijo
 `sinonimia-`.
 
-Desviaciones conocidas, pendientes de decisión: la rejilla aparece en `about-app/`, que la política
-de la suite (`apptonomia/doc/es/spec.md` §2.6, punto 5) no permite, y un logro nuevo no se anuncia
-al conseguirlo, como pide esa política.
+La rejilla en `about/` la permite la política de la suite (`apptonomia/doc/es/spec.md` §2.6, punto 5,
+tras la enmienda: una lista de solo lectura en la página Sobre la app). Desviación conocida: un logro
+nuevo no se anuncia al conseguirlo, como pide esa política.
 
 ## 10. Validación
 

@@ -453,7 +453,7 @@ The canonical source for UNE 153101 / easy-read, the WCAG AA + AAA baseline and 
 
 **Rewards (B.7)**: the common policy is in [`apptonomia/doc/en/spec.md` §2.6](../apptonomia/doc/en/spec.md#26-rewards-one-common-policy-per-app-particularities). In this app, achievements are milestones from saved progress, defined in the catalogue (`js/achievements.js`). The shared engine is `js/achievements-engine.js` (`window.ApptonomiaAchievements`), a byte-identical copy of `apptonomia/scripts/suite/achievements-engine.js`. Sync it with `node apptonomia/scripts/suite/sync-achievements-engine.js --apply`.
 
-Known deviations, see `doc/en/technical.md` §9: the badge grid is on `about-app/`, and a new achievement is not announced yet.
+Known deviations, see `doc/en/technical.md` §9: the badge grid is on `about/`, and a new achievement is not announced yet.
 
 ### File-shard contract
 
