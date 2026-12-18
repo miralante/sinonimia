@@ -33,14 +33,7 @@ function loadDict(fileRel) {
       vm.runInContext(fs.readFileSync(shardPath, 'utf8'), ctx, { filename: shard.file });
     }
   }
-  const additionsBeforeMerge = {};
-  const merged = applySynonymMerges(ctx.DICCIONARIOS || {}, function (lang, dictionaries) {
-    const result = applySynonymAdditions(dictionaries, { onlyLanguages: [lang] });
-    additionsBeforeMerge[lang] = result.processedEntries[lang] || new Set();
-  }).dictionaries;
-  return applySynonymAdditions(merged, {
-    skipMissingEntriesByLanguage: additionsBeforeMerge,
-  }).dictionaries;
+  return applySynonymAdditions(applySynonymMerges(ctx.DICCIONARIOS || {})).dictionaries;
 }
 
 module.exports = { loadDict };
