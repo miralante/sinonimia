@@ -258845,9 +258845,7 @@
   },
   {
     "entry": "flashback",
-    "remove": [
-      "analepsis"
-    ],
+    "remove": [],
     "set": {}
   },
   {
