@@ -57974,9 +57974,7 @@
   },
   {
     "entry": "impactar",
-    "remove": [
-      "impresionar"
-    ],
+    "remove": [],
     "set": {
       "definition": "Chocar físicamente contra algo.",
       "synonyms": [
@@ -254970,9 +254968,7 @@
   },
   {
     "entry": "guardabarros",
-    "remove": [
-      "Lodera"
-    ],
+    "remove": [],
     "set": {}
   },
   {

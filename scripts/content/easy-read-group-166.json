@@ -1,0 +1,1402 @@
+{
+  "fundamento": {
+    "definition": "Base que sostiene un edificio u otra estructura.",
+    "synonyms": [
+      "base"
+    ],
+    "example": {
+      "word": "fundamento",
+      "text": "Reforzaron el fundamento del edificio."
+    },
+    "exampleSynonym": {
+      "word": "base",
+      "text": "Reforzaron la base del edificio."
+    }
+  },
+  "fundir": {
+    "definition": "Convertir un sólido en líquido mediante calor.",
+    "synonyms": [
+      "derretir"
+    ],
+    "example": {
+      "word": "fundir",
+      "text": "El calor puede fundir el hielo."
+    },
+    "exampleSynonym": {
+      "word": "derretir",
+      "text": "El calor puede derretir el hielo."
+    }
+  },
+  "funebre": {
+    "definition": "Relacionado con los funerales o la muerte.",
+    "synonyms": [
+      "funeraria"
+    ],
+    "example": {
+      "word": "fúnebre",
+      "text": "Sonó una marcha fúnebre."
+    },
+    "exampleSynonym": {
+      "word": "funeraria",
+      "text": "Sonó una marcha funeraria."
+    }
+  },
+  "furia": {
+    "definition": "Enfado muy intenso y difícil de controlar.",
+    "synonyms": [
+      "rabia"
+    ],
+    "example": {
+      "word": "furia",
+      "text": "Sintió furia al oírlo."
+    },
+    "exampleSynonym": {
+      "word": "rabia",
+      "text": "Sintió rabia al oírlo."
+    }
+  },
+  "furtivo": {
+    "definition": "Hecho en secreto para que nadie lo note.",
+    "synonyms": [
+      "a escondidas"
+    ],
+    "example": {
+      "word": "furtivo",
+      "text": "Dio un vistazo furtivo."
+    },
+    "exampleSynonym": {
+      "word": "a escondidas",
+      "text": "Dio un vistazo a escondidas."
+    }
+  },
+  "gaceta": {
+    "definition": "Publicación que informa sobre noticias o asuntos de interés.",
+    "synonyms": [
+      "publicación"
+    ],
+    "example": {
+      "word": "gaceta",
+      "text": "Leyó la gaceta local."
+    },
+    "exampleSynonym": {
+      "word": "publicación",
+      "text": "Leyó la publicación local."
+    }
+  },
+  "gacha": {
+    "definition": "Masa de harina y líquido cocida hasta quedar espesa.",
+    "synonyms": [
+      "papilla"
+    ],
+    "example": {
+      "word": "gacha",
+      "text": "Preparó unas gachas de avena."
+    },
+    "exampleSynonym": {
+      "word": "papilla",
+      "text": "Preparó una papilla de avena."
+    }
+  },
+  "gaita": {
+    "definition": "Instrumento musical con tubos que suenan gracias al aire de una bolsa.",
+    "synonyms": [
+      "cornamusa"
+    ],
+    "example": {
+      "word": "gaita",
+      "text": "Tocó la gaita en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "cornamusa",
+      "text": "Tocó la cornamusa en la plaza."
+    }
+  },
+  "gala": {
+    "definition": "Ropa elegante que se usa en ocasiones solemnes.",
+    "synonyms": [
+      "vestido de fiesta"
+    ],
+    "example": {
+      "word": "gala",
+      "text": "Se puso sus galas para la fiesta."
+    },
+    "exampleSynonym": {
+      "word": "vestido de fiesta",
+      "text": "Se puso su vestido de fiesta."
+    }
+  },
+  "gallinero": {
+    "definition": "Lugar cerrado donde se crían o guardan gallinas.",
+    "synonyms": [
+      "corral"
+    ],
+    "example": {
+      "word": "gallinero",
+      "text": "Las gallinas volvieron al gallinero."
+    },
+    "exampleSynonym": {
+      "word": "corral",
+      "text": "Las gallinas volvieron al corral."
+    }
+  },
+  "ganadero": {
+    "definition": "Relacionado con la cría de animales de ganado.",
+    "synonyms": [
+      "pecuario"
+    ],
+    "example": {
+      "word": "ganadero",
+      "text": "Visitó el sector ganadero."
+    },
+    "exampleSynonym": {
+      "word": "pecuario",
+      "text": "Visitó el sector pecuario."
+    }
+  },
+  "garito": {
+    "definition": "Local de diversión que suele tener mala fama. Se usa al hablar informalmente.",
+    "synonyms": [
+      "antro"
+    ],
+    "example": {
+      "word": "garito",
+      "text": "Se reunían en aquel garito."
+    },
+    "exampleSynonym": {
+      "word": "antro",
+      "text": "Se reunían en aquel antro."
+    }
+  },
+  "gastrico": {
+    "definition": "Relacionado con el estómago.",
+    "synonyms": [
+      "estomacal"
+    ],
+    "example": {
+      "word": "gástricas",
+      "text": "Notó molestias gástricas."
+    },
+    "exampleSynonym": {
+      "word": "estomacal",
+      "text": "Notó molestias estomacales."
+    }
+  },
+  "geisha": {
+    "definition": "Artista japonesa que se forma en música, danza y otras artes tradicionales.",
+    "synonyms": [
+      "artista japonesa"
+    ],
+    "example": {
+      "word": "geisha",
+      "text": "La geisha bailó ante los invitados."
+    },
+    "exampleSynonym": {
+      "word": "artista japonesa",
+      "text": "La artista japonesa bailó ante los invitados."
+    }
+  },
+  "gendarme": {
+    "definition": "Agente de policía de Francia y de algunos otros países.",
+    "synonyms": [
+      "agente de policía"
+    ],
+    "example": {
+      "word": "gendarme",
+      "text": "El gendarme dio indicaciones."
+    },
+    "exampleSynonym": {
+      "word": "agente de policía",
+      "text": "El agente de policía dio indicaciones."
+    }
+  },
+  "generosidad": {
+    "definition": "Ganas de compartir o ayudar sin esperar nada a cambio.",
+    "synonyms": [
+      "desprendimiento"
+    ],
+    "example": {
+      "word": "generosidad",
+      "text": "Agradeció su generosidad."
+    },
+    "exampleSynonym": {
+      "word": "desprendimiento",
+      "text": "Agradeció su desprendimiento."
+    }
+  },
+  "genesis": {
+    "definition": "Comienzo u origen de algo.",
+    "synonyms": [
+      "origen"
+    ],
+    "example": {
+      "word": "génesis",
+      "text": "Investigó la génesis del proyecto."
+    },
+    "exampleSynonym": {
+      "word": "origen",
+      "text": "Investigó el origen del proyecto."
+    }
+  },
+  "genetico": {
+    "definition": "Relacionado con los genes, que transmiten características de padres a hijos.",
+    "synonyms": [
+      "relativo a los genes"
+    ],
+    "example": {
+      "word": "genético",
+      "text": "Estudió el código genético."
+    },
+    "exampleSynonym": {
+      "word": "relativo a los genes",
+      "text": "Estudió el código relativo a los genes."
+    }
+  },
+  "genialidad": {
+    "definition": "Talento o inteligencia fuera de lo común.",
+    "synonyms": [
+      "ingenio"
+    ],
+    "example": {
+      "word": "genialidad",
+      "text": "Todos admiraron su genialidad."
+    },
+    "exampleSynonym": {
+      "word": "ingenio",
+      "text": "Todos admiraron su ingenio."
+    }
+  },
+  "genio": {
+    "definition": "Forma habitual de reaccionar y comportarse de una persona.",
+    "synonyms": [
+      "carácter"
+    ],
+    "example": {
+      "word": "genio",
+      "text": "Tiene un genio tranquilo."
+    },
+    "exampleSynonym": {
+      "word": "carácter",
+      "text": "Tiene un carácter tranquilo."
+    }
+  },
+  "gentil": {
+    "definition": "Amable y atento con otras personas.",
+    "synonyms": [
+      "amable"
+    ],
+    "example": {
+      "word": "gentil",
+      "text": "Fue gentil con nosotros."
+    },
+    "exampleSynonym": {
+      "word": "amable",
+      "text": "Fue amable con nosotros."
+    }
+  },
+  "gentileza": {
+    "definition": "Amabilidad que alguien muestra hacia otra persona.",
+    "synonyms": [
+      "cortesía"
+    ],
+    "example": {
+      "word": "gentileza",
+      "text": "Agradeció su gentileza."
+    },
+    "exampleSynonym": {
+      "word": "cortesía",
+      "text": "Agradeció su cortesía."
+    }
+  },
+  "gentio": {
+    "definition": "Grupo grande de personas reunidas en un lugar.",
+    "synonyms": [
+      "multitud"
+    ],
+    "example": {
+      "word": "gentío",
+      "text": "Había un gentío en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "multitud",
+      "text": "Había una multitud en la plaza."
+    }
+  },
+  "geologia": {
+    "definition": "Ciencia que estudia la Tierra, sus rocas y su historia.",
+    "synonyms": [
+      "estudio de las rocas"
+    ],
+    "example": {
+      "word": "geología",
+      "text": "Le interesa la geología."
+    },
+    "exampleSynonym": {
+      "word": "estudio de las rocas",
+      "text": "Le interesa el estudio de las rocas."
+    }
+  },
+  "germanico": {
+    "definition": "Relacionado con los pueblos germánicos de Europa.",
+    "synonyms": [
+      "germano"
+    ],
+    "example": {
+      "word": "germánico",
+      "text": "Estudió el mundo germánico."
+    },
+    "exampleSynonym": {
+      "word": "germano",
+      "text": "Estudió el mundo germano."
+    }
+  },
+  "ginebra": {
+    "definition": "Bebida alcohólica con sabor a bayas de enebro.",
+    "synonyms": [
+      "gin"
+    ],
+    "example": {
+      "word": "ginebra",
+      "text": "Pidió una ginebra."
+    },
+    "exampleSynonym": {
+      "word": "gin",
+      "text": "Pidió un gin."
+    }
+  },
+  "glacial": {
+    "definition": "Muy frío, como el hielo.",
+    "synonyms": [
+      "helado"
+    ],
+    "example": {
+      "word": "glacial",
+      "text": "Soplaba un viento glacial."
+    },
+    "exampleSynonym": {
+      "word": "helado",
+      "text": "Soplaba un viento helado."
+    }
+  },
+  "gnomo": {
+    "definition": "Ser pequeño de los cuentos que suele vivir bajo tierra.",
+    "synonyms": [
+      "ser fantástico"
+    ],
+    "example": {
+      "word": "gnomo",
+      "text": "El cuento habla de un gnomo."
+    },
+    "exampleSynonym": {
+      "word": "ser fantástico",
+      "text": "El cuento habla de un ser fantástico."
+    }
+  },
+  "golfo": {
+    "definition": "Parte amplia del mar rodeada en parte por tierra.",
+    "synonyms": [
+      "entrada del mar en la costa"
+    ],
+    "example": {
+      "word": "golfo",
+      "text": "El barco entró en el golfo."
+    },
+    "exampleSynonym": {
+      "word": "entrada del mar en la costa",
+      "text": "El barco entró en esa entrada del mar en la costa."
+    }
+  },
+  "gordinflon": {
+    "definition": "Muy gordo. Puede sonar ofensivo al hablar de una persona.",
+    "synonyms": [
+      "gordiflón"
+    ],
+    "example": {
+      "word": "gordinflón",
+      "text": "El cuento usa la palabra gordinflón."
+    },
+    "exampleSynonym": {
+      "word": "gordiflón",
+      "text": "El cuento usa la palabra gordiflón."
+    }
+  },
+  "gotero": {
+    "definition": "Utensilio que deja caer un líquido gota a gota.",
+    "synonyms": [
+      "cuentagotas"
+    ],
+    "example": {
+      "word": "gotero",
+      "text": "Usó un gotero para añadir agua."
+    },
+    "exampleSynonym": {
+      "word": "cuentagotas",
+      "text": "Usó un cuentagotas para añadir agua."
+    }
+  },
+  "gozar": {
+    "definition": "Sentir placer o alegría al vivir algo.",
+    "synonyms": [
+      "disfrutar"
+    ],
+    "example": {
+      "word": "gozar",
+      "text": "Quiere gozar del descanso."
+    },
+    "exampleSynonym": {
+      "word": "disfrutar",
+      "text": "Quiere disfrutar del descanso."
+    }
+  },
+  "grabado": {
+    "definition": "Técnica para crear imágenes en una plancha e imprimirlas.",
+    "synonyms": [
+      "técnica de impresión"
+    ],
+    "example": {
+      "word": "grabado",
+      "text": "Aprendió grabado en el taller."
+    },
+    "exampleSynonym": {
+      "word": "técnica de impresión",
+      "text": "Aprendió esa técnica de impresión en el taller."
+    }
+  },
+  "grafica": {
+    "definition": "Dibujo que muestra datos mediante líneas, barras o puntos.",
+    "synonyms": [
+      "diagrama"
+    ],
+    "example": {
+      "word": "gráfica",
+      "text": "La gráfica muestra las ventas."
+    },
+    "exampleSynonym": {
+      "word": "diagrama",
+      "text": "El diagrama muestra las ventas."
+    }
+  },
+  "grandeza": {
+    "definition": "Gran tamaño o importancia de algo.",
+    "synonyms": [
+      "magnitud"
+    ],
+    "example": {
+      "word": "grandeza",
+      "text": "Se sorprendió por la grandeza del paisaje."
+    },
+    "exampleSynonym": {
+      "word": "magnitud",
+      "text": "Se sorprendió por la magnitud del paisaje."
+    }
+  },
+  "grata": {
+    "definition": "Cepillo de metal para limpiar o pulir objetos.",
+    "synonyms": [
+      "cepillo de metal"
+    ],
+    "example": {
+      "word": "grata",
+      "text": "Limpió la pieza con una grata."
+    },
+    "exampleSynonym": {
+      "word": "cepillo de metal",
+      "text": "Limpió la pieza con un cepillo de metal."
+    }
+  },
+  "grey": {
+    "definition": "Grupo de animales de ganado, como ovejas.",
+    "synonyms": [
+      "rebaño"
+    ],
+    "example": {
+      "word": "grey",
+      "text": "La grey cruzó el campo."
+    },
+    "exampleSynonym": {
+      "word": "rebaño",
+      "text": "El rebaño cruzó el campo."
+    }
+  },
+  "grial": {
+    "definition": "Copa sagrada de las leyendas medievales sobre la última cena.",
+    "synonyms": [
+      "copa sagrada"
+    ],
+    "example": {
+      "word": "grial",
+      "text": "La leyenda habla del grial."
+    },
+    "exampleSynonym": {
+      "word": "copa sagrada",
+      "text": "La leyenda habla de la copa sagrada."
+    }
+  },
+  "gruesa": {
+    "definition": "Cantidad de 144 objetos, es decir, doce docenas.",
+    "synonyms": [
+      "doce docenas"
+    ],
+    "example": {
+      "word": "gruesa",
+      "text": "Compró una gruesa de lápices."
+    },
+    "exampleSynonym": {
+      "word": "doce docenas",
+      "text": "Compró doce docenas de lápices."
+    }
+  },
+  "guardabarros": {
+    "definition": "Pieza sobre una rueda que evita las salpicaduras de barro.",
+    "synonyms": [
+      "protector de rueda"
+    ],
+    "example": {
+      "word": "guardabarros",
+      "text": "Cambió el guardabarros de la bicicleta."
+    },
+    "exampleSynonym": {
+      "word": "protector de rueda",
+      "text": "Cambió el protector de rueda de la bicicleta."
+    }
+  },
+  "halo": {
+    "definition": "Anillo de luz que parece rodear el Sol o la Luna.",
+    "synonyms": [
+      "anillo luminoso"
+    ],
+    "example": {
+      "word": "halo",
+      "text": "Vimos un halo alrededor de la Luna."
+    },
+    "exampleSynonym": {
+      "word": "anillo luminoso",
+      "text": "Vimos un anillo luminoso alrededor de la Luna."
+    }
+  },
+  "hampa": {
+    "definition": "Conjunto de personas dedicadas a actividades delictivas.",
+    "synonyms": [
+      "mundo delictivo"
+    ],
+    "example": {
+      "word": "hampa",
+      "text": "La novela retrata el hampa."
+    },
+    "exampleSynonym": {
+      "word": "mundo delictivo",
+      "text": "La novela retrata el mundo delictivo."
+    }
+  },
+  "hebra": {
+    "definition": "Hilo fino que forma parte de una tela u otro material.",
+    "synonyms": [
+      "fibra"
+    ],
+    "example": {
+      "word": "hebra",
+      "text": "Se soltó una hebra de lana."
+    },
+    "exampleSynonym": {
+      "word": "fibra",
+      "text": "Se soltó una fibra de lana."
+    }
+  },
+  "helio": {
+    "definition": "Gas muy ligero que se usa para llenar algunos globos.",
+    "synonyms": [
+      "gas ligero"
+    ],
+    "example": {
+      "word": "helio",
+      "text": "El globo contiene helio."
+    },
+    "exampleSynonym": {
+      "word": "gas ligero",
+      "text": "El globo contiene un gas ligero."
+    }
+  },
+  "henna": {
+    "definition": "Tinte vegetal de color rojizo para el pelo o la piel.",
+    "synonyms": [
+      "alheña"
+    ],
+    "example": {
+      "word": "henna",
+      "text": "Se tiñó el pelo con henna."
+    },
+    "exampleSynonym": {
+      "word": "alheña",
+      "text": "Se tiñó el pelo con alheña."
+    }
+  },
+  "hermandad": {
+    "definition": "Relación de parentesco o afecto entre hermanos.",
+    "synonyms": [
+      "vínculo fraternal"
+    ],
+    "example": {
+      "word": "hermandad",
+      "text": "Celebraron su hermandad."
+    },
+    "exampleSynonym": {
+      "word": "vínculo fraternal",
+      "text": "Celebraron su vínculo fraternal."
+    }
+  },
+  "heroismo": {
+    "definition": "Valentía al afrontar una dificultad o un peligro.",
+    "synonyms": [
+      "valentía"
+    ],
+    "example": {
+      "word": "heroísmo",
+      "text": "Admiraron su heroísmo."
+    },
+    "exampleSynonym": {
+      "word": "valentía",
+      "text": "Admiraron su valentía."
+    }
+  },
+  "herradura": {
+    "definition": "Pieza curva que protege la pezuña de un caballo.",
+    "synonyms": [
+      "protección para la pezuña"
+    ],
+    "example": {
+      "word": "herradura",
+      "text": "Revisó la herradura del caballo."
+    },
+    "exampleSynonym": {
+      "word": "protección para la pezuña",
+      "text": "Revisó la protección para la pezuña del caballo."
+    }
+  },
+  "herreria": {
+    "definition": "Taller donde se trabaja el hierro.",
+    "synonyms": [
+      "taller de herrero"
+    ],
+    "example": {
+      "word": "herrería",
+      "text": "Visitó la herrería del pueblo."
+    },
+    "exampleSynonym": {
+      "word": "taller de herrero",
+      "text": "Visitó el taller de herrero del pueblo."
+    }
+  },
+  "hidalgo": {
+    "definition": "Persona de un grupo de rango bajo dentro de la nobleza española.",
+    "synonyms": [
+      "noble"
+    ],
+    "example": {
+      "word": "hidalgo",
+      "text": "El personaje era un hidalgo."
+    },
+    "exampleSynonym": {
+      "word": "noble",
+      "text": "El personaje era un noble."
+    }
+  },
+  "hidra": {
+    "definition": "Monstruo de la mitología griega cuyas cabezas volvían a crecer.",
+    "synonyms": [
+      "monstruo de muchas cabezas"
+    ],
+    "example": {
+      "word": "hidra",
+      "text": "El relato describe a la hidra."
+    },
+    "exampleSynonym": {
+      "word": "monstruo de muchas cabezas",
+      "text": "El relato describe al monstruo de muchas cabezas."
+    }
+  },
+  "hidratante": {
+    "definition": "Que aporta agua a la piel. Ayuda a evitar que se reseque.",
+    "synonyms": [
+      "que humedece la piel"
+    ],
+    "example": {
+      "word": "hidratante",
+      "text": "Usó una crema hidratante."
+    },
+    "exampleSynonym": {
+      "word": "que humedece la piel",
+      "text": "Usó una crema que humedece la piel."
+    }
+  },
+  "hinchazon": {
+    "definition": "Aumento del tamaño de una parte del cuerpo.",
+    "synonyms": [
+      "inflamación"
+    ],
+    "example": {
+      "word": "hinchazón",
+      "text": "Observó la hinchazón del tobillo."
+    },
+    "exampleSynonym": {
+      "word": "inflamación",
+      "text": "Observó la inflamación del tobillo."
+    }
+  },
+  "hipnotico": {
+    "definition": "Relacionado con la hipnosis.",
+    "synonyms": [
+      "de hipnosis"
+    ],
+    "example": {
+      "word": "hipnótico",
+      "text": "Estudió el estado hipnótico."
+    },
+    "exampleSynonym": {
+      "word": "de hipnosis",
+      "text": "Estudió el estado de hipnosis."
+    }
+  },
+  "hipotermia": {
+    "definition": "Temperatura del cuerpo mucho más baja de lo normal.",
+    "synonyms": [
+      "bajada de la temperatura del cuerpo"
+    ],
+    "example": {
+      "word": "hipotermia",
+      "text": "El médico detectó hipotermia."
+    },
+    "exampleSynonym": {
+      "word": "bajada de la temperatura del cuerpo",
+      "text": "El médico detectó una bajada de la temperatura del cuerpo."
+    }
+  },
+  "hito": {
+    "definition": "Señal fija que marca una distancia o un límite.",
+    "synonyms": [
+      "mojón"
+    ],
+    "example": {
+      "word": "hito",
+      "text": "Encontraron un hito junto al límite."
+    },
+    "exampleSynonym": {
+      "word": "mojón",
+      "text": "Encontraron un mojón junto al límite."
+    }
+  },
+  "holding": {
+    "definition": "Empresa que posee o controla varias empresas.",
+    "synonyms": [
+      "empresa matriz"
+    ],
+    "example": {
+      "word": "holding",
+      "text": "El holding controla tres empresas."
+    },
+    "exampleSynonym": {
+      "word": "empresa matriz",
+      "text": "La empresa matriz controla tres empresas."
+    }
+  },
+  "hombria": {
+    "definition": "Rasgos que tradicionalmente se asocian con ser hombre.",
+    "synonyms": [
+      "masculinidad"
+    ],
+    "example": {
+      "word": "hombría",
+      "text": "La novela cuestiona esa idea de hombría."
+    },
+    "exampleSynonym": {
+      "word": "masculinidad",
+      "text": "La novela cuestiona esa idea de masculinidad."
+    }
+  },
+  "honra": {
+    "definition": "Respeto y valor que una persona reconoce en sí misma.",
+    "synonyms": [
+      "dignidad"
+    ],
+    "example": {
+      "word": "honra",
+      "text": "Defendió su honra."
+    },
+    "exampleSynonym": {
+      "word": "dignidad",
+      "text": "Defendió su dignidad."
+    }
+  },
+  "honrar": {
+    "definition": "Mostrar respeto a alguien por sus méritos.",
+    "synonyms": [
+      "respetar"
+    ],
+    "example": {
+      "word": "honrar",
+      "text": "Quieren honrar a la profesora."
+    },
+    "exampleSynonym": {
+      "word": "respetar",
+      "text": "Quieren respetar a la profesora."
+    }
+  },
+  "horda": {
+    "definition": "Grupo numeroso que se desplaza junto. A veces se usa con desprecio.",
+    "synonyms": [
+      "grupo numeroso"
+    ],
+    "example": {
+      "word": "horda",
+      "text": "Llegó una horda de visitantes."
+    },
+    "exampleSynonym": {
+      "word": "grupo numeroso",
+      "text": "Llegó un grupo numeroso de visitantes."
+    }
+  },
+  "horizonte": {
+    "definition": "Tiempo previsto para realizar un plan o estudio.",
+    "synonyms": [
+      "plazo previsto"
+    ],
+    "example": {
+      "word": "horizonte",
+      "text": "El plan tiene un horizonte de cinco años."
+    },
+    "exampleSynonym": {
+      "word": "plazo previsto",
+      "text": "El plan tiene un plazo previsto de cinco años."
+    }
+  },
+  "horquilla": {
+    "definition": "Pieza delantera de una bicicleta que sujeta la rueda.",
+    "synonyms": [
+      "horquilla delantera"
+    ],
+    "example": {
+      "word": "horquilla",
+      "text": "Revisó la horquilla de la bicicleta."
+    },
+    "exampleSynonym": {
+      "word": "horquilla delantera",
+      "text": "Revisó la horquilla delantera de la bicicleta."
+    }
+  },
+  "hostilidad": {
+    "definition": "Antipatía o rechazo hacia alguien.",
+    "synonyms": [
+      "enemistad"
+    ],
+    "example": {
+      "word": "hostilidad",
+      "text": "Notó su hostilidad en la reunión."
+    },
+    "exampleSynonym": {
+      "word": "enemistad",
+      "text": "Notó su enemistad en la reunión."
+    }
+  },
+  "huerto": {
+    "definition": "Terreno pequeño donde se cultivan verduras y otras plantas.",
+    "synonyms": [
+      "huerta"
+    ],
+    "example": {
+      "word": "huerto",
+      "text": "Cultivan tomates en el huerto."
+    },
+    "exampleSynonym": {
+      "word": "huerta",
+      "text": "Cultivan tomates en la huerta."
+    }
+  },
+  "ida": {
+    "definition": "Trayecto desde el lugar de salida hasta el destino.",
+    "synonyms": [
+      "viaje de ida"
+    ],
+    "example": {
+      "word": "ida",
+      "text": "El billete es solo de ida."
+    },
+    "exampleSynonym": {
+      "word": "viaje de ida",
+      "text": "El billete es solo para el viaje de ida."
+    }
+  },
+  "idealismo": {
+    "definition": "Tendencia a imaginar las cosas mejores de lo que son.",
+    "synonyms": [
+      "tendencia a idealizar"
+    ],
+    "example": {
+      "word": "idealismo",
+      "text": "Su idealismo se nota en el relato."
+    },
+    "exampleSynonym": {
+      "word": "tendencia a idealizar",
+      "text": "Su tendencia a idealizar se nota en el relato."
+    }
+  },
+  "idear": {
+    "definition": "Pensar y crear un plan o una idea.",
+    "synonyms": [
+      "imaginar"
+    ],
+    "example": {
+      "word": "idear",
+      "text": "Logró idear una solución."
+    },
+    "exampleSynonym": {
+      "word": "imaginar",
+      "text": "Logró imaginar una solución."
+    }
+  },
+  "identificador": {
+    "definition": "Dato o señal que permite reconocer algo o a alguien.",
+    "synonyms": [
+      "código de identificación"
+    ],
+    "example": {
+      "word": "identificador",
+      "text": "Escribió su identificador en el formulario."
+    },
+    "exampleSynonym": {
+      "word": "código de identificación",
+      "text": "Escribió su código de identificación en el formulario."
+    }
+  },
+  "ignorar": {
+    "definition": "No saber algo o no tener información sobre ello.",
+    "synonyms": [
+      "Desconocía"
+    ],
+    "example": {
+      "word": "Ignoraba",
+      "text": "Ignoraba la respuesta."
+    },
+    "exampleSynonym": {
+      "word": "Desconocía",
+      "text": "Desconocía la respuesta."
+    }
+  },
+  "igualado": {
+    "definition": "En aves, que ya perdió el plumón y tiene las plumas parejas.",
+    "synonyms": [
+      "con el plumaje igualado"
+    ],
+    "example": {
+      "word": "igualada",
+      "text": "El ave está igualada."
+    },
+    "exampleSynonym": {
+      "word": "con el plumaje igualado",
+      "text": "El ave está con el plumaje igualado."
+    }
+  },
+  "igualar": {
+    "definition": "Hacer que dos cosas tengan el mismo valor o las mismas características.",
+    "synonyms": [
+      "equiparar"
+    ],
+    "example": {
+      "word": "igualar",
+      "text": "Buscan igualar las condiciones."
+    },
+    "exampleSynonym": {
+      "word": "equiparar",
+      "text": "Buscan equiparar las condiciones."
+    }
+  },
+  "ilicito": {
+    "definition": "Que la ley o las normas no permiten.",
+    "synonyms": [
+      "ilegal"
+    ],
+    "example": {
+      "word": "ilícito",
+      "text": "Denunciaron el negocio ilícito."
+    },
+    "exampleSynonym": {
+      "word": "ilegal",
+      "text": "Denunciaron el negocio ilegal."
+    }
+  },
+  "ilustrar": {
+    "definition": "Aclarar algo con palabras, imágenes o ejemplos.",
+    "synonyms": [
+      "explicar"
+    ],
+    "example": {
+      "word": "ilustrar",
+      "text": "Usó un dibujo para ilustrar la idea."
+    },
+    "exampleSynonym": {
+      "word": "explicar",
+      "text": "Usó un dibujo para explicar la idea."
+    }
+  },
+  "ilustre": {
+    "definition": "Famoso por sus méritos o acciones.",
+    "synonyms": [
+      "célebre"
+    ],
+    "example": {
+      "word": "ilustre",
+      "text": "Recibieron a una ilustre escritora."
+    },
+    "exampleSynonym": {
+      "word": "célebre",
+      "text": "Recibieron a una célebre escritora."
+    }
+  },
+  "impactar": {
+    "definition": "Chocar contra algo. También puede significar causar una gran sorpresa.",
+    "synonyms": [
+      "chocó"
+    ],
+    "example": {
+      "word": "impactó",
+      "text": "El coche impactó contra el muro."
+    },
+    "exampleSynonym": {
+      "word": "chocó",
+      "text": "El coche chocó contra el muro."
+    }
+  },
+  "impedimento": {
+    "definition": "Dificultad que impide o retrasa algo.",
+    "synonyms": [
+      "obstáculo"
+    ],
+    "example": {
+      "word": "impedimento",
+      "text": "No hay impedimento para entrar."
+    },
+    "exampleSynonym": {
+      "word": "obstáculo",
+      "text": "No hay obstáculo para entrar."
+    }
+  },
+  "impertinente": {
+    "definition": "Que habla o actúa sin respeto.",
+    "synonyms": [
+      "maleducado"
+    ],
+    "example": {
+      "word": "impertinente",
+      "text": "Su comentario fue impertinente."
+    },
+    "exampleSynonym": {
+      "word": "maleducado",
+      "text": "Su comentario fue maleducado."
+    }
+  },
+  "implicar": {
+    "definition": "Involucrar a alguien en un asunto.",
+    "synonyms": [
+      "involucrar"
+    ],
+    "example": {
+      "word": "implicar",
+      "text": "No quiero implicar a nadie."
+    },
+    "exampleSynonym": {
+      "word": "involucrar",
+      "text": "No quiero involucrar a nadie."
+    }
+  },
+  "implicito": {
+    "definition": "Que se entiende aunque no se diga directamente.",
+    "synonyms": [
+      "sobreentendido"
+    ],
+    "example": {
+      "word": "implícito",
+      "text": "El acuerdo era implícito."
+    },
+    "exampleSynonym": {
+      "word": "sobreentendido",
+      "text": "El acuerdo estaba sobreentendido."
+    }
+  },
+  "implorar": {
+    "definition": "Pedir algo con mucha insistencia.",
+    "synonyms": [
+      "suplicar"
+    ],
+    "example": {
+      "word": "implorar",
+      "text": "Se puso a implorar ayuda."
+    },
+    "exampleSynonym": {
+      "word": "suplicar",
+      "text": "Se puso a suplicar ayuda."
+    }
+  },
+  "imponente": {
+    "definition": "Que impresiona por su tamaño, aspecto o autoridad.",
+    "synonyms": [
+      "impresionante"
+    ],
+    "example": {
+      "word": "imponente",
+      "text": "El edificio era imponente."
+    },
+    "exampleSynonym": {
+      "word": "impresionante",
+      "text": "El edificio era impresionante."
+    }
+  },
+  "imponer": {
+    "definition": "Obligar a alguien a aceptar una condición o tarea.",
+    "synonyms": [
+      "obligar"
+    ],
+    "example": {
+      "word": "imponer",
+      "text": "No quiso imponer su decisión al grupo."
+    },
+    "exampleSynonym": {
+      "word": "obligar",
+      "text": "No quiso obligar al grupo a aceptar su decisión."
+    }
+  },
+  "imprenta": {
+    "definition": "Taller donde se imprimen textos e imágenes. También puede nombrar la técnica de impresión.",
+    "synonyms": [
+      "taller de impresión"
+    ],
+    "example": {
+      "word": "imprenta",
+      "text": "Llevaron el libro a la imprenta."
+    },
+    "exampleSynonym": {
+      "word": "taller de impresión",
+      "text": "Llevaron el libro al taller de impresión."
+    }
+  },
+  "imprescindible": {
+    "definition": "Tan necesario que no se puede prescindir de ello.",
+    "synonyms": [
+      "indispensable"
+    ],
+    "example": {
+      "word": "imprescindible",
+      "text": "Es un dato imprescindible."
+    },
+    "exampleSynonym": {
+      "word": "indispensable",
+      "text": "Es un dato indispensable."
+    }
+  },
+  "impresionar": {
+    "definition": "Sorprender o emocionar mucho a alguien.",
+    "synonyms": [
+      "sorprender"
+    ],
+    "example": {
+      "word": "impresionar",
+      "text": "La noticia logró impresionar al público."
+    },
+    "exampleSynonym": {
+      "word": "sorprender",
+      "text": "La noticia logró sorprender al público."
+    }
+  },
+  "imprevisto": {
+    "definition": "Que ocurre sin que se haya planeado.",
+    "synonyms": [
+      "inesperado"
+    ],
+    "example": {
+      "word": "imprevisto",
+      "text": "Fue un cambio imprevisto."
+    },
+    "exampleSynonym": {
+      "word": "inesperado",
+      "text": "Fue un cambio inesperado."
+    }
+  },
+  "impulsar": {
+    "definition": "Dar un empuje para que algo se mueva. También puede significar ayudar a que avance.",
+    "synonyms": [
+      "empujar"
+    ],
+    "example": {
+      "word": "impulsar",
+      "text": "El viento empezó a impulsar la barca."
+    },
+    "exampleSynonym": {
+      "word": "empujar",
+      "text": "El viento empezó a empujar la barca."
+    }
+  },
+  "inadvertido": {
+    "definition": "Que nadie ha visto o notado.",
+    "synonyms": [
+      "desapercibido"
+    ],
+    "example": {
+      "word": "inadvertido",
+      "text": "El cambio pasó inadvertido."
+    },
+    "exampleSynonym": {
+      "word": "desapercibido",
+      "text": "El cambio pasó desapercibido."
+    }
+  },
+  "inalambrico": {
+    "definition": "Que funciona sin cables.",
+    "synonyms": [
+      "sin cables"
+    ],
+    "example": {
+      "word": "inalámbrico",
+      "text": "Compró un teclado inalámbrico."
+    },
+    "exampleSynonym": {
+      "word": "sin cables",
+      "text": "Compró un teclado sin cables."
+    }
+  },
+  "incentivo": {
+    "definition": "Algo que anima a alguien a hacer una cosa.",
+    "synonyms": [
+      "estímulo"
+    ],
+    "example": {
+      "word": "incentivo",
+      "text": "El premio fue un incentivo."
+    },
+    "exampleSynonym": {
+      "word": "estímulo",
+      "text": "El premio fue un estímulo."
+    }
+  },
+  "incienso": {
+    "definition": "Sustancia aromática que se quema, a menudo en ceremonias religiosas.",
+    "synonyms": [
+      "resina aromática"
+    ],
+    "example": {
+      "word": "incienso",
+      "text": "Olía a incienso."
+    },
+    "exampleSynonym": {
+      "word": "resina aromática",
+      "text": "Olía a resina aromática."
+    }
+  },
+  "incipiente": {
+    "definition": "Que acaba de empezar.",
+    "synonyms": [
+      "inicial"
+    ],
+    "example": {
+      "word": "incipiente",
+      "text": "El proyecto era incipiente."
+    },
+    "exampleSynonym": {
+      "word": "inicial",
+      "text": "El proyecto estaba en su fase inicial."
+    }
+  },
+  "inclinar": {
+    "definition": "Mover algo para que deje de estar vertical.",
+    "synonyms": [
+      "ladear"
+    ],
+    "example": {
+      "word": "inclinar",
+      "text": "Tuvo que inclinar la cabeza."
+    },
+    "exampleSynonym": {
+      "word": "ladear",
+      "text": "Tuvo que ladear la cabeza."
+    }
+  },
+  "incluir": {
+    "definition": "Poner algo o a alguien dentro de un grupo.",
+    "synonyms": [
+      "incorporar"
+    ],
+    "example": {
+      "word": "incluir",
+      "text": "Van a incluir otra página."
+    },
+    "exampleSynonym": {
+      "word": "incorporar",
+      "text": "Van a incorporar otra página."
+    }
+  },
+  "incomprendido": {
+    "definition": "Que otras personas no han entendido bien.",
+    "synonyms": [
+      "mal entendido"
+    ],
+    "example": {
+      "word": "incomprendido",
+      "text": "Se sintió incomprendido."
+    },
+    "exampleSynonym": {
+      "word": "mal entendido",
+      "text": "Se sintió mal entendido."
+    }
+  },
+  "inconveniente": {
+    "definition": "Que causa una dificultad o resulta poco adecuado.",
+    "synonyms": [
+      "inoportuno"
+    ],
+    "example": {
+      "word": "inconveniente",
+      "text": "El retraso fue inconveniente."
+    },
+    "exampleSynonym": {
+      "word": "inoportuno",
+      "text": "El retraso fue inoportuno."
+    }
+  },
+  "incorporar": {
+    "definition": "Añadir alguien o algo a un grupo.",
+    "synonyms": [
+      "añadir"
+    ],
+    "example": {
+      "word": "incorporar",
+      "text": "Vamos a incorporar otro dato."
+    },
+    "exampleSynonym": {
+      "word": "añadir",
+      "text": "Vamos a añadir otro dato."
+    }
+  },
+  "incriminar": {
+    "definition": "Acusar a alguien de un delito.",
+    "synonyms": [
+      "acusar"
+    ],
+    "example": {
+      "word": "incriminar",
+      "text": "No quiso incriminar a nadie."
+    },
+    "exampleSynonym": {
+      "word": "acusar",
+      "text": "No quiso acusar a nadie."
+    }
+  },
+  "inculpado": {
+    "definition": "Persona a la que se acusa de un posible delito.",
+    "synonyms": [
+      "acusado"
+    ],
+    "example": {
+      "word": "inculpado",
+      "text": "El inculpado declaró ayer."
+    },
+    "exampleSynonym": {
+      "word": "acusado",
+      "text": "El acusado declaró ayer."
+    }
+  }
+}
