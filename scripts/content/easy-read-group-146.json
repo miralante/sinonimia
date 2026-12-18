@@ -1,0 +1,1402 @@
+{
+  "remedar": {
+    "definition": "Hacer algo parecido a otra cosa.",
+    "synonyms": [
+      "imitar"
+    ],
+    "example": {
+      "word": "remedar",
+      "text": "Quiso remedar su voz."
+    },
+    "exampleSynonym": {
+      "word": "imitar",
+      "text": "Quiso imitar su voz."
+    }
+  },
+  "remedo": {
+    "definition": "Copia imperfecta de algo.",
+    "synonyms": [
+      "copia imperfecta"
+    ],
+    "example": {
+      "word": "remedo",
+      "text": "La obra era un remedo del original."
+    },
+    "exampleSynonym": {
+      "word": "copia imperfecta",
+      "text": "La obra era una copia imperfecta del original."
+    }
+  },
+  "remendar": {
+    "definition": "Reparar una tela cosiendo un trozo encima.",
+    "synonyms": [
+      "zurcir"
+    ],
+    "example": {
+      "word": "remendar",
+      "text": "Aprendió a remendar la ropa."
+    },
+    "exampleSynonym": {
+      "word": "zurcir",
+      "text": "Aprendió a zurcir la ropa."
+    }
+  },
+  "remeter": {
+    "definition": "Meter hacia dentro los bordes de algo.",
+    "synonyms": [
+      "meter los bordes"
+    ],
+    "example": {
+      "word": "remeter",
+      "text": "Hay que remeter la sábana."
+    },
+    "exampleSynonym": {
+      "word": "meter los bordes",
+      "text": "Hay que meter los bordes de la sábana."
+    }
+  },
+  "remiendo": {
+    "definition": "Arreglo provisional para resolver una urgencia.",
+    "synonyms": [
+      "apaño"
+    ],
+    "example": {
+      "word": "remiendo",
+      "text": "Pusieron un remiendo al problema."
+    },
+    "exampleSynonym": {
+      "word": "apaño",
+      "text": "Pusieron un apaño al problema."
+    }
+  },
+  "remilgarse": {
+    "definition": "Hacer gestos de delicadeza exagerada.",
+    "synonyms": [
+      "amanerarse"
+    ],
+    "example": {
+      "word": "remilgarse",
+      "text": "No dejó de remilgarse."
+    },
+    "exampleSynonym": {
+      "word": "amanerarse",
+      "text": "No dejó de amanerarse."
+    }
+  },
+  "remilgo": {
+    "definition": "Gesto de delicadeza exagerada o poco natural.",
+    "synonyms": [
+      "afectación"
+    ],
+    "example": {
+      "word": "remilgo",
+      "text": "Habló sin remilgos."
+    },
+    "exampleSynonym": {
+      "word": "afectación",
+      "text": "Habló sin afectación."
+    }
+  },
+  "remolonear": {
+    "definition": "Retrasar algo por pereza o duda.",
+    "synonyms": [
+      "retrasar"
+    ],
+    "example": {
+      "word": "remolonear",
+      "text": "No quiso remolonear antes de salir."
+    },
+    "exampleSynonym": {
+      "word": "retrasar",
+      "text": "No quiso retrasar la salida."
+    }
+  },
+  "remontada": {
+    "definition": "Recuperación tras ir perdiendo en una competición.",
+    "synonyms": [
+      "recuperación"
+    ],
+    "example": {
+      "word": "remontada",
+      "text": "El equipo logró una remontada."
+    },
+    "exampleSynonym": {
+      "word": "recuperación",
+      "text": "El equipo logró una recuperación."
+    }
+  },
+  "remozar": {
+    "definition": "Dar un aspecto más nuevo a alguien o algo.",
+    "synonyms": [
+      "renovar"
+    ],
+    "example": {
+      "word": "remozar",
+      "text": "Quieren remozar la casa."
+    },
+    "exampleSynonym": {
+      "word": "renovar",
+      "text": "Quieren renovar la casa."
+    }
+  },
+  "renco": {
+    "definition": "Que camina con dificultad porque cojea.",
+    "synonyms": [
+      "cojo"
+    ],
+    "example": {
+      "word": "renco",
+      "text": "El animal estaba renco."
+    },
+    "exampleSynonym": {
+      "word": "cojo",
+      "text": "El animal estaba cojo."
+    }
+  },
+  "rendibu": {
+    "definition": "Halago para ganarse el favor de alguien.",
+    "synonyms": [
+      "adulación"
+    ],
+    "example": {
+      "word": "rendibú",
+      "text": "No creyó aquel rendibú."
+    },
+    "exampleSynonym": {
+      "word": "adulación",
+      "text": "No creyó aquella adulación."
+    }
+  },
+  "rendija": {
+    "definition": "Abertura larga y estrecha en una superficie.",
+    "synonyms": [
+      "grieta"
+    ],
+    "example": {
+      "word": "rendija",
+      "text": "Entró luz por la rendija."
+    },
+    "exampleSynonym": {
+      "word": "grieta",
+      "text": "Entró luz por la grieta."
+    }
+  },
+  "renguear": {
+    "definition": "Caminar cojeando.",
+    "synonyms": [
+      "cojear"
+    ],
+    "example": {
+      "word": "renguear",
+      "text": "El perro empezó a renguear."
+    },
+    "exampleSynonym": {
+      "word": "cojear",
+      "text": "El perro empezó a cojear."
+    }
+  },
+  "reniego": {
+    "definition": "Maldición o insulto contra algo sagrado.",
+    "synonyms": [
+      "blasfemia"
+    ],
+    "example": {
+      "word": "reniego",
+      "text": "El relato menciona un reniego."
+    },
+    "exampleSynonym": {
+      "word": "blasfemia",
+      "text": "El relato menciona una blasfemia."
+    }
+  },
+  "renquear": {
+    "definition": "Caminar con dificultad o balanceándose.",
+    "synonyms": [
+      "renguear"
+    ],
+    "example": {
+      "word": "renquear",
+      "text": "El animal empezó a renquear."
+    },
+    "exampleSynonym": {
+      "word": "renguear",
+      "text": "El animal empezó a renguear."
+    }
+  },
+  "rentistico": {
+    "definition": "Relacionado con los ingresos que recibe el Estado.",
+    "synonyms": [
+      "ingresos públicos"
+    ],
+    "example": {
+      "word": "rentístico",
+      "text": "El texto analiza el sistema rentístico."
+    },
+    "exampleSynonym": {
+      "word": "ingresos públicos",
+      "text": "El texto analiza los ingresos públicos del sistema."
+    }
+  },
+  "renir": {
+    "definition": "Regañar a alguien por lo que hizo.",
+    "synonyms": [
+      "regañar"
+    ],
+    "example": {
+      "word": "reñir",
+      "text": "No quiso reñir al niño."
+    },
+    "exampleSynonym": {
+      "word": "regañar",
+      "text": "No quiso regañar al niño."
+    }
+  },
+  "repantigarse": {
+    "definition": "Sentarse con demasiada comodidad.",
+    "synonyms": [
+      "arrellanarse"
+    ],
+    "example": {
+      "word": "repantigarse",
+      "text": "Se fue a repantigarse en el sofá."
+    },
+    "exampleSynonym": {
+      "word": "arrellanarse",
+      "text": "Se fue a arrellanarse en el sofá."
+    }
+  },
+  "reparon": {
+    "definition": "Que se fija demasiado en errores o defectos.",
+    "synonyms": [
+      "criticón"
+    ],
+    "example": {
+      "word": "reparón",
+      "text": "Lo llamaban reparón."
+    },
+    "exampleSynonym": {
+      "word": "criticón",
+      "text": "Lo llamaban criticón."
+    }
+  },
+  "repartija": {
+    "definition": "Reparto desordenado o injusto de algo.",
+    "synonyms": [
+      "reparto desigual"
+    ],
+    "example": {
+      "word": "repartija",
+      "text": "Criticaron la repartija del dinero."
+    },
+    "exampleSynonym": {
+      "word": "reparto desigual",
+      "text": "Criticaron el reparto desigual del dinero."
+    }
+  },
+  "repasador": {
+    "definition": "Paño para secar platos y utensilios. ",
+    "synonyms": [
+      "paño de cocina"
+    ],
+    "example": {
+      "word": "repasador",
+      "text": "Secó el plato con un repasador."
+    },
+    "exampleSynonym": {
+      "word": "paño de cocina",
+      "text": "Secó el plato con un paño de cocina."
+    }
+  },
+  "repatriar": {
+    "definition": "Hacer que alguien o algo vuelva a su país de origen.",
+    "synonyms": [
+      "devolver"
+    ],
+    "example": {
+      "word": "repatriar",
+      "text": "Decidieron repatriar al viajero."
+    },
+    "exampleSynonym": {
+      "word": "devolver",
+      "text": "Decidieron devolver al viajero a su país."
+    }
+  },
+  "repecho": {
+    "definition": "Cuesta corta y bastante empinada.",
+    "synonyms": [
+      "cuesta"
+    ],
+    "example": {
+      "word": "repecho",
+      "text": "Subieron el repecho."
+    },
+    "exampleSynonym": {
+      "word": "cuesta",
+      "text": "Subieron la cuesta."
+    }
+  },
+  "repescar": {
+    "definition": "Admitir de nuevo a alguien eliminado de una competición.",
+    "synonyms": [
+      "readmitir"
+    ],
+    "example": {
+      "word": "repescar",
+      "text": "Decidieron repescar al equipo."
+    },
+    "exampleSynonym": {
+      "word": "readmitir",
+      "text": "Decidieron readmitir al equipo."
+    }
+  },
+  "repicar": {
+    "definition": "Hacer sonar una campana repetidamente.",
+    "synonyms": [
+      "tañer"
+    ],
+    "example": {
+      "word": "repicar",
+      "text": "Empezaron a repicar las campanas."
+    },
+    "exampleSynonym": {
+      "word": "tañer",
+      "text": "Empezaron a tañer las campanas."
+    }
+  },
+  "repique": {
+    "definition": "Sonido repetido de una campana.",
+    "synonyms": [
+      "tañido"
+    ],
+    "example": {
+      "word": "repique",
+      "text": "Oyó el repique de las campanas."
+    },
+    "exampleSynonym": {
+      "word": "tañido",
+      "text": "Oyó el tañido de las campanas."
+    }
+  },
+  "replantear": {
+    "definition": "Volver a pensar un asunto para buscar otra solución.",
+    "synonyms": [
+      "reconsiderar"
+    ],
+    "example": {
+      "word": "replantear",
+      "text": "Tuvieron que replantear el plan."
+    },
+    "exampleSynonym": {
+      "word": "reconsiderar",
+      "text": "Tuvieron que reconsiderar el plan."
+    }
+  },
+  "repoblar": {
+    "definition": "Volver a establecer habitantes en un lugar.",
+    "synonyms": [
+      "asentar habitantes"
+    ],
+    "example": {
+      "word": "repoblar",
+      "text": "Quieren repoblar el pueblo."
+    },
+    "exampleSynonym": {
+      "word": "asentar habitantes",
+      "text": "Quieren asentar habitantes en el pueblo."
+    }
+  },
+  "reposacabezas": {
+    "definition": "Apoyo de un asiento para la cabeza.",
+    "synonyms": [
+      "apoyacabezas"
+    ],
+    "example": {
+      "word": "reposacabezas",
+      "text": "Ajustó el reposacabezas del coche."
+    },
+    "exampleSynonym": {
+      "word": "apoyacabezas",
+      "text": "Ajustó el apoyacabezas del coche."
+    }
+  },
+  "representatividad": {
+    "definition": "Grado en que alguien o algo representa a un grupo.",
+    "synonyms": [
+      "grado de representación"
+    ],
+    "example": {
+      "word": "representatividad",
+      "text": "Estudió la representatividad del grupo."
+    },
+    "exampleSynonym": {
+      "word": "grado de representación",
+      "text": "Estudió el grado de representación del grupo."
+    }
+  },
+  "reprochar": {
+    "definition": "Decir a alguien que se desaprueba algo que hizo.",
+    "synonyms": [
+      "reprobar"
+    ],
+    "example": {
+      "word": "reprochar",
+      "text": "No quiso reprocharle su error."
+    },
+    "exampleSynonym": {
+      "word": "reprobar",
+      "text": "No quiso reprobar su error."
+    }
+  },
+  "reproductivo": {
+    "definition": "Relacionado con la reproducción de seres vivos.",
+    "synonyms": [
+      "de la reproducción"
+    ],
+    "example": {
+      "word": "reproductivo",
+      "text": "Estudió el ciclo reproductivo."
+    },
+    "exampleSynonym": {
+      "word": "de la reproducción",
+      "text": "Estudió el ciclo de la reproducción."
+    }
+  },
+  "repudrir": {
+    "definition": "Pudrir algo por completo.",
+    "synonyms": [
+      "pudrir"
+    ],
+    "example": {
+      "word": "repudrir",
+      "text": "La humedad pudo repudrir la madera."
+    },
+    "exampleSynonym": {
+      "word": "pudrir",
+      "text": "La humedad pudo pudrir la madera."
+    }
+  },
+  "repugnar": {
+    "definition": "Provocar rechazo o asco muy fuertes.",
+    "synonyms": [
+      "causar aversión"
+    ],
+    "example": {
+      "word": "repugnar",
+      "text": "La idea podía repugnarle."
+    },
+    "exampleSynonym": {
+      "word": "causar aversión",
+      "text": "La idea podía causar aversión."
+    }
+  },
+  "reputar": {
+    "definition": "Considerar que algo o alguien tiene cierto valor.",
+    "synonyms": [
+      "considerar"
+    ],
+    "example": {
+      "word": "reputar",
+      "text": "Lo quiso reputar valioso."
+    },
+    "exampleSynonym": {
+      "word": "considerar",
+      "text": "Lo quiso considerar valioso."
+    }
+  },
+  "requebrar": {
+    "definition": "Decir palabras de admiración o galantería a alguien.",
+    "synonyms": [
+      "cortejar"
+    ],
+    "example": {
+      "word": "requebrar",
+      "text": "Quiso requebrar a su amada."
+    },
+    "exampleSynonym": {
+      "word": "cortejar",
+      "text": "Quiso cortejar a su amada."
+    }
+  },
+  "requetebien": {
+    "definition": "Muy bien. Se usa de manera informal.",
+    "synonyms": [
+      "estupendamente"
+    ],
+    "example": {
+      "word": "requetebién",
+      "text": "Le fue requetebién."
+    },
+    "exampleSynonym": {
+      "word": "estupendamente",
+      "text": "Le fue estupendamente."
+    }
+  },
+  "requiebro": {
+    "definition": "Cumplido que expresa admiración o amor.",
+    "synonyms": [
+      "piropo"
+    ],
+    "example": {
+      "word": "requiebro",
+      "text": "Le dedicó un requiebro."
+    },
+    "exampleSynonym": {
+      "word": "piropo",
+      "text": "Le dedicó un piropo."
+    }
+  },
+  "resabio": {
+    "definition": "Sabor que queda después de comer o beber.",
+    "synonyms": [
+      "regusto"
+    ],
+    "example": {
+      "word": "resabio",
+      "text": "El té dejó un resabio amargo."
+    },
+    "exampleSynonym": {
+      "word": "regusto",
+      "text": "El té dejó un regusto amargo."
+    }
+  },
+  "resalto": {
+    "definition": "Parte elevada que sobresale de una superficie.",
+    "synonyms": [
+      "saliente"
+    ],
+    "example": {
+      "word": "resalto",
+      "text": "Había un resalto en la pared."
+    },
+    "exampleSynonym": {
+      "word": "saliente",
+      "text": "Había un saliente en la pared."
+    }
+  },
+  "resarcir": {
+    "definition": "Compensar a alguien por un daño o pérdida.",
+    "synonyms": [
+      "compensar"
+    ],
+    "example": {
+      "word": "resarcir",
+      "text": "Quiso resarcir a la familia."
+    },
+    "exampleSynonym": {
+      "word": "compensar",
+      "text": "Quiso compensar a la familia."
+    }
+  },
+  "rescoldo": {
+    "definition": "Trozo de carbón o madera que arde bajo la ceniza.",
+    "synonyms": [
+      "carbón encendido"
+    ],
+    "example": {
+      "word": "rescoldo",
+      "text": "Quedaba un rescoldo en el hogar."
+    },
+    "exampleSynonym": {
+      "word": "carbón encendido",
+      "text": "Quedaba carbón encendido en el hogar."
+    }
+  },
+  "resentirse": {
+    "definition": "Sentir enfado duradero por una ofensa.",
+    "synonyms": [
+      "guardar rencor"
+    ],
+    "example": {
+      "word": "resentirse",
+      "text": "No quiso resentirse por el comentario."
+    },
+    "exampleSynonym": {
+      "word": "guardar rencor",
+      "text": "No quiso guardar rencor por el comentario."
+    }
+  },
+  "resignar": {
+    "definition": "Renunciar a un cargo, derecho o beneficio.",
+    "synonyms": [
+      "renunciar"
+    ],
+    "example": {
+      "word": "resignar",
+      "text": "Decidió resignar el cargo."
+    },
+    "exampleSynonym": {
+      "word": "renunciar",
+      "text": "Decidió renunciar al cargo."
+    }
+  },
+  "resma": {
+    "definition": "Paquete de quinientas hojas de papel.",
+    "synonyms": [
+      "paquete de papel"
+    ],
+    "example": {
+      "word": "resma",
+      "text": "Compró una resma."
+    },
+    "exampleSynonym": {
+      "word": "paquete de papel",
+      "text": "Compró un paquete de papel."
+    }
+  },
+  "resobrino": {
+    "definition": "Hijo o hija de un sobrino o una sobrina.",
+    "synonyms": [
+      "sobrino nieto"
+    ],
+    "example": {
+      "word": "resobrino",
+      "text": "Llegó su resobrino."
+    },
+    "exampleSynonym": {
+      "word": "sobrino nieto",
+      "text": "Llegó su sobrino nieto."
+    }
+  },
+  "resollar": {
+    "definition": "Respirar con fuerza y hacer ruido al expulsar el aire.",
+    "synonyms": [
+      "jadear"
+    ],
+    "example": {
+      "word": "resollar",
+      "text": "El perro empezó a resollar."
+    },
+    "exampleSynonym": {
+      "word": "jadear",
+      "text": "El perro empezó a jadear."
+    }
+  },
+  "respective": {
+    "definition": "Que corresponde a cada persona o cosa por separado.",
+    "synonyms": [
+      "respectivo"
+    ],
+    "example": {
+      "word": "respective",
+      "text": "Volvieron a sus respective hogares."
+    },
+    "exampleSynonym": {
+      "word": "respectivo",
+      "text": "Volvieron a sus respectivos hogares."
+    }
+  },
+  "respeluzar": {
+    "definition": "Hacer que el pelo se erice.",
+    "synonyms": [
+      "erizar"
+    ],
+    "example": {
+      "word": "respeluzar",
+      "text": "El frío pudo respeluzar el pelo."
+    },
+    "exampleSynonym": {
+      "word": "erizar",
+      "text": "El frío pudo erizar el pelo."
+    }
+  },
+  "respingo": {
+    "definition": "Movimiento brusco del cuerpo por sorpresa o miedo.",
+    "synonyms": [
+      "sobresalto"
+    ],
+    "example": {
+      "word": "respingo",
+      "text": "Dio un respingo al oírlo."
+    },
+    "exampleSynonym": {
+      "word": "sobresalto",
+      "text": "Dio un sobresalto al oírlo."
+    }
+  },
+  "resplandecer": {
+    "definition": "Brillar con intensidad.",
+    "synonyms": [
+      "brillar"
+    ],
+    "example": {
+      "word": "resplandecer",
+      "text": "Las luces empezaron a resplandecer."
+    },
+    "exampleSynonym": {
+      "word": "brillar",
+      "text": "Las luces empezaron a brillar."
+    }
+  },
+  "responso": {
+    "definition": "Oración breve por una persona fallecida.",
+    "synonyms": [
+      "rezo por un difunto"
+    ],
+    "example": {
+      "word": "responso",
+      "text": "Dijeron un responso."
+    },
+    "exampleSynonym": {
+      "word": "rezo por un difunto",
+      "text": "Dijeron un rezo por un difunto."
+    }
+  },
+  "resquebrajar": {
+    "definition": "Hacer que una superficie tenga grietas.",
+    "synonyms": [
+      "agrietar"
+    ],
+    "example": {
+      "word": "resquebrajar",
+      "text": "La sequía pudo resquebrajar el suelo."
+    },
+    "exampleSynonym": {
+      "word": "agrietar",
+      "text": "La sequía pudo agrietar el suelo."
+    }
+  },
+  "resquebrar": {
+    "definition": "Romperse o agrietarse por la superficie.",
+    "synonyms": [
+      "agrietarse"
+    ],
+    "example": {
+      "word": "resquebrar",
+      "text": "La pared empezó a resquebrarse."
+    },
+    "exampleSynonym": {
+      "word": "agrietarse",
+      "text": "La pared empezó a agrietarse."
+    }
+  },
+  "resquemar": {
+    "definition": "Causar ardor en la lengua o el paladar.",
+    "synonyms": [
+      "picar"
+    ],
+    "example": {
+      "word": "resquemar",
+      "text": "La salsa empezó a resquemar."
+    },
+    "exampleSynonym": {
+      "word": "picar",
+      "text": "La salsa empezó a picar."
+    }
+  },
+  "resquemor": {
+    "definition": "Malestar que queda por algo triste o doloroso.",
+    "synonyms": [
+      "malestar"
+    ],
+    "example": {
+      "word": "resquemor",
+      "text": "Le quedó un resquemor por la discusión."
+    },
+    "exampleSynonym": {
+      "word": "malestar",
+      "text": "Le quedó un malestar por la discusión."
+    }
+  },
+  "resquicio": {
+    "definition": "Abertura estrecha por donde pasan aire o luz.",
+    "synonyms": [
+      "hueco estrecho"
+    ],
+    "example": {
+      "word": "resquicio",
+      "text": "Entró luz por el resquicio."
+    },
+    "exampleSynonym": {
+      "word": "hueco estrecho",
+      "text": "Entró luz por el hueco estrecho."
+    }
+  },
+  "restinga": {
+    "definition": "Banco de arena o roca poco profundo cerca de la costa.",
+    "synonyms": [
+      "barra de arena o roca"
+    ],
+    "example": {
+      "word": "restinga",
+      "text": "El mapa muestra una restinga."
+    },
+    "exampleSynonym": {
+      "word": "barra de arena o roca",
+      "text": "El mapa muestra una barra de arena o roca."
+    }
+  },
+  "resuello": {
+    "definition": "Respiración fuerte, a veces ruidosa.",
+    "synonyms": [
+      "jadeo"
+    ],
+    "example": {
+      "word": "resuello",
+      "text": "Se oía su resuello."
+    },
+    "exampleSynonym": {
+      "word": "jadeo",
+      "text": "Se oía su jadeo."
+    }
+  },
+  "resurtida": {
+    "definition": "Rebote o retroceso después de un choque.",
+    "synonyms": [
+      "rebote"
+    ],
+    "example": {
+      "word": "resurtida",
+      "text": "La pelota dio una resurtida."
+    },
+    "exampleSynonym": {
+      "word": "rebote",
+      "text": "La pelota dio un rebote."
+    }
+  },
+  "retacear": {
+    "definition": "Cortar algo en trozos.",
+    "synonyms": [
+      "trocear"
+    ],
+    "example": {
+      "word": "retacear",
+      "text": "Empezó a retacear la tela."
+    },
+    "exampleSynonym": {
+      "word": "trocear",
+      "text": "Empezó a trocear la tela."
+    }
+  },
+  "retahila": {
+    "definition": "Lista larga de palabras o cosas dichas una tras otra.",
+    "synonyms": [
+      "ristra"
+    ],
+    "example": {
+      "word": "retahíla",
+      "text": "Dijo una retahíla de nombres."
+    },
+    "exampleSynonym": {
+      "word": "ristra",
+      "text": "Dijo una ristra de nombres."
+    }
+  },
+  "retal": {
+    "definition": "Trozo que sobra al cortar una tela u otro material.",
+    "synonyms": [
+      "recorte"
+    ],
+    "example": {
+      "word": "retal",
+      "text": "Guardó un retal de tela."
+    },
+    "exampleSynonym": {
+      "word": "recorte",
+      "text": "Guardó un recorte de tela."
+    }
+  },
+  "retallecer": {
+    "definition": "Volver una planta a echar tallos.",
+    "synonyms": [
+      "rebrotar"
+    ],
+    "example": {
+      "word": "retallecer",
+      "text": "El árbol empezó a retallecer."
+    },
+    "exampleSynonym": {
+      "word": "rebrotar",
+      "text": "El árbol empezó a rebrotar."
+    }
+  },
+  "retardo": {
+    "definition": "Retraso respecto al momento previsto.",
+    "synonyms": [
+      "demora"
+    ],
+    "example": {
+      "word": "retardo",
+      "text": "Avisó del retardo del tren."
+    },
+    "exampleSynonym": {
+      "word": "demora",
+      "text": "Avisó de la demora del tren."
+    }
+  },
+  "retazar": {
+    "definition": "Cortar o rasgar algo en varios pedazos.",
+    "synonyms": [
+      "trocear"
+    ],
+    "example": {
+      "word": "retazar",
+      "text": "Empezó a retazar el papel."
+    },
+    "exampleSynonym": {
+      "word": "trocear",
+      "text": "Empezó a trocear el papel."
+    }
+  },
+  "retazo": {
+    "definition": "Trozo de tela que sobra tras cortarla.",
+    "synonyms": [
+      "retal"
+    ],
+    "example": {
+      "word": "retazo",
+      "text": "Guardó un retazo de tela."
+    },
+    "exampleSynonym": {
+      "word": "retal",
+      "text": "Guardó un retal de tela."
+    }
+  },
+  "retemblar": {
+    "definition": "Temblar repetidamente con sacudidas.",
+    "synonyms": [
+      "vibrar"
+    ],
+    "example": {
+      "word": "retemblar",
+      "text": "El suelo empezó a retemblar."
+    },
+    "exampleSynonym": {
+      "word": "vibrar",
+      "text": "El suelo empezó a vibrar."
+    }
+  },
+  "retonar": {
+    "definition": "Volver una planta a producir brotes.",
+    "synonyms": [
+      "echar brotes"
+    ],
+    "example": {
+      "word": "retoñar",
+      "text": "El árbol empezó a retoñar."
+    },
+    "exampleSynonym": {
+      "word": "echar brotes",
+      "text": "El árbol empezó a echar brotes."
+    }
+  },
+  "retonecer": {
+    "definition": "Volver una planta a producir brotes.",
+    "synonyms": [
+      "retoñar"
+    ],
+    "example": {
+      "word": "retoñecer",
+      "text": "El árbol empezó a retoñecer."
+    },
+    "exampleSynonym": {
+      "word": "retoñar",
+      "text": "El árbol empezó a retoñar."
+    }
+  },
+  "retostar": {
+    "definition": "Tostar algo otra vez.",
+    "synonyms": [
+      "volver a tostar"
+    ],
+    "example": {
+      "word": "retostar",
+      "text": "Hay que retostar el pan."
+    },
+    "exampleSynonym": {
+      "word": "volver a tostar",
+      "text": "Hay que volver a tostar el pan."
+    }
+  },
+  "retozar": {
+    "definition": "Jugar dando brincos con alegría.",
+    "synonyms": [
+      "juguetear"
+    ],
+    "example": {
+      "word": "retozar",
+      "text": "Los perros salieron a retozar."
+    },
+    "exampleSynonym": {
+      "word": "juguetear",
+      "text": "Los perros salieron a juguetear."
+    }
+  },
+  "retozon": {
+    "definition": "Que juega o da brincos con frecuencia.",
+    "synonyms": [
+      "juguetón"
+    ],
+    "example": {
+      "word": "retozón",
+      "text": "Era un perro retozón."
+    },
+    "exampleSynonym": {
+      "word": "juguetón",
+      "text": "Era un perro juguetón."
+    }
+  },
+  "retractar": {
+    "definition": "Retirar o desmentir algo que se había dicho.",
+    "synonyms": [
+      "desdecirse"
+    ],
+    "example": {
+      "word": "retractar",
+      "text": "Decidió retractarse de sus palabras."
+    },
+    "exampleSynonym": {
+      "word": "desdecirse",
+      "text": "Decidió desdecirse de sus palabras."
+    }
+  },
+  "retreparse": {
+    "definition": "Recostarse en una silla inclinándola hacia atrás.",
+    "synonyms": [
+      "reclinar"
+    ],
+    "example": {
+      "word": "retreparse",
+      "text": "Se fue a retreparse en la silla."
+    },
+    "exampleSynonym": {
+      "word": "reclinar",
+      "text": "Se fue a reclinar en la silla."
+    }
+  },
+  "retribuir": {
+    "definition": "Dar una recompensa por un trabajo o favor.",
+    "synonyms": [
+      "recompensar"
+    ],
+    "example": {
+      "word": "retribuir",
+      "text": "Quiso retribuir su esfuerzo."
+    },
+    "exampleSynonym": {
+      "word": "recompensar",
+      "text": "Quiso recompensar su esfuerzo."
+    }
+  },
+  "retrucar": {
+    "definition": "Hacer rebotar una bola para que choque con otra.",
+    "synonyms": [
+      "devolver"
+    ],
+    "example": {
+      "word": "retrucar",
+      "text": "El jugador pudo retrucar la bola."
+    },
+    "exampleSynonym": {
+      "word": "devolver",
+      "text": "El jugador pudo devolver la bola."
+    }
+  },
+  "reumatico": {
+    "definition": "Relacionado con el reumatismo.",
+    "synonyms": [
+      "de reumatismo"
+    ],
+    "example": {
+      "word": "reumático",
+      "text": "Sentía dolor reumático."
+    },
+    "exampleSynonym": {
+      "word": "de reumatismo",
+      "text": "Sentía dolor de reumatismo."
+    }
+  },
+  "revalorizar": {
+    "definition": "Aumentar el valor o la importancia de algo.",
+    "synonyms": [
+      "aumentar"
+    ],
+    "example": {
+      "word": "revalorizar",
+      "text": "La obra puede revalorizar el barrio."
+    },
+    "exampleSynonym": {
+      "word": "aumentar",
+      "text": "La obra puede aumentar el valor del barrio."
+    }
+  },
+  "revaluar": {
+    "definition": "Volver a valorar algo tras revisar la información.",
+    "synonyms": [
+      "evaluar de nuevo"
+    ],
+    "example": {
+      "word": "revaluar",
+      "text": "Decidieron revaluar el plan."
+    },
+    "exampleSynonym": {
+      "word": "evaluar de nuevo",
+      "text": "Decidieron evaluar de nuevo el plan."
+    }
+  },
+  "revanchismo": {
+    "definition": "Deseo de vengarse por un daño recibido.",
+    "synonyms": [
+      "deseo de revancha"
+    ],
+    "example": {
+      "word": "revanchismo",
+      "text": "El ensayo critica el revanchismo."
+    },
+    "exampleSynonym": {
+      "word": "deseo de revancha",
+      "text": "El ensayo critica el deseo de revancha."
+    }
+  },
+  "revejecer": {
+    "definition": "Envejecer o parecer viejo antes de tiempo.",
+    "synonyms": [
+      "avejentarse"
+    ],
+    "example": {
+      "word": "revejecer",
+      "text": "El personaje empezó a revejecer."
+    },
+    "exampleSynonym": {
+      "word": "avejentarse",
+      "text": "El personaje empezó a avejentarse."
+    }
+  },
+  "reverenciar": {
+    "definition": "Mostrar profundo respeto por alguien o algo.",
+    "synonyms": [
+      "venerar"
+    ],
+    "example": {
+      "word": "reverenciar",
+      "text": "El pueblo solía reverenciar la imagen."
+    },
+    "exampleSynonym": {
+      "word": "venerar",
+      "text": "El pueblo solía venerar la imagen."
+    }
+  },
+  "reversibilidad": {
+    "definition": "Posibilidad de volver al estado anterior.",
+    "synonyms": [
+      "capacidad de retorno"
+    ],
+    "example": {
+      "word": "reversibilidad",
+      "text": "Estudiaron la reversibilidad del cambio."
+    },
+    "exampleSynonym": {
+      "word": "capacidad de retorno",
+      "text": "Estudiaron la capacidad de retorno del cambio."
+    }
+  },
+  "revesado": {
+    "definition": "Difícil de entender o hacer.",
+    "synonyms": [
+      "complicado"
+    ],
+    "example": {
+      "word": "revesado",
+      "text": "El texto era revesado."
+    },
+    "exampleSynonym": {
+      "word": "complicado",
+      "text": "El texto era complicado."
+    }
+  },
+  "revestir": {
+    "definition": "Cubrir algo con una capa de otro material.",
+    "synonyms": [
+      "recubrir"
+    ],
+    "example": {
+      "word": "revestir",
+      "text": "Van a revestir la pared."
+    },
+    "exampleSynonym": {
+      "word": "recubrir",
+      "text": "Van a recubrir la pared."
+    }
+  },
+  "revidada": {
+    "definition": "Nueva subida de la apuesta en un juego.",
+    "synonyms": [
+      "contraapuesta"
+    ],
+    "example": {
+      "word": "revidada",
+      "text": "Respondió con una revidada."
+    },
+    "exampleSynonym": {
+      "word": "contraapuesta",
+      "text": "Respondió con una contraapuesta."
+    }
+  },
+  "revitalizar": {
+    "definition": "Devolver energía o actividad a alguien o algo.",
+    "synonyms": [
+      "reactivar"
+    ],
+    "example": {
+      "word": "revitalizar",
+      "text": "La idea puede revitalizar el proyecto."
+    },
+    "exampleSynonym": {
+      "word": "reactivar",
+      "text": "La idea puede reactivar el proyecto."
+    }
+  },
+  "revoltijo": {
+    "definition": "Mezcla desordenada de cosas distintas.",
+    "synonyms": [
+      "enredo"
+    ],
+    "example": {
+      "word": "revoltijo",
+      "text": "Había un revoltijo de cables."
+    },
+    "exampleSynonym": {
+      "word": "enredo",
+      "text": "Había un enredo de cables."
+    }
+  },
+  "revolvedora": {
+    "definition": "Máquina que mezcla materiales o ingredientes.",
+    "synonyms": [
+      "mezcladora"
+    ],
+    "example": {
+      "word": "revolvedora",
+      "text": "Usaron una revolvedora para la mezcla."
+    },
+    "exampleSynonym": {
+      "word": "mezcladora",
+      "text": "Usaron una mezcladora para la mezcla."
+    }
+  },
+  "rezagar": {
+    "definition": "Dejar a alguien o algo más atrás que los demás.",
+    "synonyms": [
+      "atrasar"
+    ],
+    "example": {
+      "word": "rezagar",
+      "text": "No quiso rezagar al grupo."
+    },
+    "exampleSynonym": {
+      "word": "atrasar",
+      "text": "No quiso atrasar al grupo."
+    }
+  },
+  "rezago": {
+    "definition": "Parte que queda después de usar lo demás.",
+    "synonyms": [
+      "remanente"
+    ],
+    "example": {
+      "word": "rezago",
+      "text": "Guardó el rezago de material."
+    },
+    "exampleSynonym": {
+      "word": "remanente",
+      "text": "Guardó el remanente de material."
+    }
+  },
+  "rezumar": {
+    "definition": "Salir un líquido poco a poco por grietas o poros.",
+    "synonyms": [
+      "filtrarse"
+    ],
+    "example": {
+      "word": "rezumar",
+      "text": "El agua empezó a rezumar por la pared."
+    },
+    "exampleSynonym": {
+      "word": "filtrarse",
+      "text": "El agua empezó a filtrarse por la pared."
+    }
+  },
+  "riacho": {
+    "definition": "Arroyo pequeño con poca agua.",
+    "synonyms": [
+      "arroyo"
+    ],
+    "example": {
+      "word": "riacho",
+      "text": "Cruzaron el riacho."
+    },
+    "exampleSynonym": {
+      "word": "arroyo",
+      "text": "Cruzaron el arroyo."
+    }
+  },
+  "riada": {
+    "definition": "Crecida repentina y abundante de un río.",
+    "synonyms": [
+      "inundación"
+    ],
+    "example": {
+      "word": "riada",
+      "text": "La riada afectó al pueblo."
+    },
+    "exampleSynonym": {
+      "word": "inundación",
+      "text": "La inundación afectó al pueblo."
+    }
+  },
+  "rial": {
+    "definition": "Moneda usada en Irán y algunos países árabes.",
+    "synonyms": [
+      "moneda nacional"
+    ],
+    "example": {
+      "word": "rial",
+      "text": "Pagó en riales."
+    },
+    "exampleSynonym": {
+      "word": "moneda nacional",
+      "text": "Pagó en moneda nacional."
+    }
+  },
+  "riba": {
+    "definition": "Franja de tierra junto a un río o lago.",
+    "synonyms": [
+      "orilla"
+    ],
+    "example": {
+      "word": "riba",
+      "text": "Descansó en la riba del río."
+    },
+    "exampleSynonym": {
+      "word": "orilla",
+      "text": "Descansó en la orilla del río."
+    }
+  },
+  "ribazo": {
+    "definition": "Borde elevado y en pendiente entre terrenos.",
+    "synonyms": [
+      "talud"
+    ],
+    "example": {
+      "word": "ribazo",
+      "text": "Cruzó el ribazo del campo."
+    },
+    "exampleSynonym": {
+      "word": "talud",
+      "text": "Cruzó el talud del campo."
+    }
+  },
+  "ribereno": {
+    "definition": "Relacionado con la orilla de un río, lago o mar.",
+    "synonyms": [
+      "de la ribera"
+    ],
+    "example": {
+      "word": "ribereño",
+      "text": "Visitó el paisaje ribereño."
+    },
+    "exampleSynonym": {
+      "word": "de la ribera",
+      "text": "Visitó el paisaje de la ribera."
+    }
+  }
+}
