@@ -1,0 +1,1402 @@
+{
+  "frescor-painterly-rosy-skin-tone": {
+    "definition": "Color rosado de la piel sana en una pintura.",
+    "synonyms": [
+      "tono rosado"
+    ],
+    "example": {
+      "word": "frescor",
+      "text": "El pintor dio frescor al rostro."
+    },
+    "exampleSynonym": {
+      "word": "tono rosado",
+      "text": "El pintor dio un tono rosado al rostro."
+    }
+  },
+  "truhanear-joke-and-mock": {
+    "definition": "Decir bromas y burlas como un pícaro.",
+    "synonyms": [
+      "bromear"
+    ],
+    "example": {
+      "word": "truhanear",
+      "text": "Se puso a truhanear con sus amigos."
+    },
+    "exampleSynonym": {
+      "word": "bromear",
+      "text": "Se puso a bromear con sus amigos."
+    }
+  },
+  "cocobolo-valuable-hard-wood": {
+    "definition": "Madera roja, dura y pesada. Se usa para hacer muebles.",
+    "synonyms": [
+      "madera rojiza"
+    ],
+    "example": {
+      "word": "cocobolo",
+      "text": "La mesa es de cocobolo."
+    },
+    "exampleSynonym": {
+      "word": "madera rojiza",
+      "text": "La mesa es de madera rojiza."
+    }
+  },
+  "desmelenarse-let-loose": {
+    "definition": "Dejar de contenerse y actuar con libertad.",
+    "synonyms": [
+      "soltó"
+    ],
+    "example": {
+      "word": "desmelenó",
+      "text": "Se desmelenó durante la fiesta."
+    },
+    "exampleSynonym": {
+      "word": "soltó",
+      "text": "Se soltó durante la fiesta."
+    }
+  },
+  "desmelenarse-become-enraged": {
+    "definition": "Enfadarse mucho y perder la calma.",
+    "synonyms": [
+      "enfureció"
+    ],
+    "example": {
+      "word": "desmelenó",
+      "text": "Se desmelenó al oír la noticia."
+    },
+    "exampleSynonym": {
+      "word": "enfureció",
+      "text": "Se enfureció al oír la noticia."
+    }
+  },
+  "barriobajero-associated-with-low-income-neighborhood": {
+    "definition": "Propio de barrios pobres de una ciudad.",
+    "synonyms": [
+      "arrabalero"
+    ],
+    "example": {
+      "word": "barriobajero",
+      "text": "El relato describe un ambiente barriobajero."
+    },
+    "exampleSynonym": {
+      "word": "arrabalero",
+      "text": "El relato describe un ambiente arrabalero."
+    }
+  },
+  "barriobajero-vulgar-manners-or-speech": {
+    "definition": "Que habla o actúa de forma vulgar.",
+    "synonyms": [
+      "mal educado"
+    ],
+    "example": {
+      "word": "barriobajero",
+      "text": "Su modo de hablar era barriobajero."
+    },
+    "exampleSynonym": {
+      "word": "mal educado",
+      "text": "Su modo de hablar era mal educado."
+    }
+  },
+  "caracterizador-actor-makeup-professional": {
+    "definition": "Persona que cambia el aspecto de un actor para crear un personaje.",
+    "synonyms": [
+      "maquillador"
+    ],
+    "example": {
+      "word": "caracterizador",
+      "text": "El caracterizador preparó al actor."
+    },
+    "exampleSynonym": {
+      "word": "maquillador",
+      "text": "El maquillador preparó al actor."
+    }
+  },
+  "vascofilo-expert-in-basque-culture": {
+    "definition": "Persona que conoce y aprecia la lengua y cultura vascas.",
+    "synonyms": [
+      "conocedor de la cultura vasca"
+    ],
+    "example": {
+      "word": "vascófilo",
+      "text": "El vascófilo habló de sus estudios."
+    },
+    "exampleSynonym": {
+      "word": "conocedor de la cultura vasca",
+      "text": "El conocedor de la cultura vasca habló de sus estudios."
+    }
+  },
+  "soledoso-feels-nostalgia": {
+    "definition": "Que siente tristeza al recordar algo que extraña.",
+    "synonyms": [
+      "nostálgico"
+    ],
+    "example": {
+      "word": "soledoso",
+      "text": "Se mostró soledoso al recordar su pueblo."
+    },
+    "exampleSynonym": {
+      "word": "nostálgico",
+      "text": "Se mostró nostálgico al recordar su pueblo."
+    }
+  },
+  "espolear-encourage-someone": {
+    "definition": "Animar a alguien a hacer algo.",
+    "synonyms": [
+      "animar"
+    ],
+    "example": {
+      "word": "espolear",
+      "text": "El premio puede espolear al equipo."
+    },
+    "exampleSynonym": {
+      "word": "animar",
+      "text": "El premio puede animar al equipo."
+    }
+  },
+  "garronear-get-money-without-repaying": {
+    "definition": "Pedir dinero con insistencia sin intención de devolverlo.",
+    "synonyms": [
+      "sablear"
+    ],
+    "example": {
+      "word": "garronear",
+      "text": "Intentó garronear dinero a sus amigos."
+    },
+    "exampleSynonym": {
+      "word": "sablear",
+      "text": "Intentó sablear dinero a sus amigos."
+    }
+  },
+  "resquemor-cantabrian-resentment": {
+    "definition": "Resentimiento que dura por algo ocurrido. Se usa en Cantabria.",
+    "synonyms": [
+      "resentimiento"
+    ],
+    "example": {
+      "word": "resquemor",
+      "text": "Guardaba resquemor por la discusión."
+    },
+    "exampleSynonym": {
+      "word": "resentimiento",
+      "text": "Guardaba resentimiento por la discusión."
+    }
+  },
+  "sobar-work-to-soften": {
+    "definition": "Trabajar algo con las manos para ablandarlo.",
+    "synonyms": [
+      "amasar"
+    ],
+    "example": {
+      "word": "sobar",
+      "text": "Hay que sobar la masa."
+    },
+    "exampleSynonym": {
+      "word": "amasar",
+      "text": "Hay que amasar la masa."
+    }
+  },
+  "sobar-touch-person-repeatedly": {
+    "definition": "Tocar a alguien repetidamente, a menudo sin permiso.",
+    "synonyms": [
+      "toquetear"
+    ],
+    "example": {
+      "word": "sobar",
+      "text": "Le molestó que intentaran sobarla."
+    },
+    "exampleSynonym": {
+      "word": "toquetear",
+      "text": "Le molestó que intentaran toquetearla."
+    }
+  },
+  "sobar-damage-through-use": {
+    "definition": "Deteriorar algo por tocarlo o usarlo demasiado.",
+    "synonyms": [
+      "desgastar"
+    ],
+    "example": {
+      "word": "sobar",
+      "text": "El uso puede sobar la tela."
+    },
+    "exampleSynonym": {
+      "word": "desgastar",
+      "text": "El uso puede desgastar la tela."
+    }
+  },
+  "sobar-sleep-colloquial": {
+    "definition": "Dormir. Se usa en conversaciones informales.",
+    "synonyms": [
+      "dormir"
+    ],
+    "example": {
+      "word": "sobar",
+      "text": "Se fue a sobar temprano."
+    },
+    "exampleSynonym": {
+      "word": "dormir",
+      "text": "Se fue a dormir temprano."
+    }
+  },
+  "subrayar-emphasize-an-idea": {
+    "definition": "Destacar algo que se considera importante.",
+    "synonyms": [
+      "resaltar"
+    ],
+    "example": {
+      "word": "subrayar",
+      "text": "Quiso subrayar ese punto."
+    },
+    "exampleSynonym": {
+      "word": "resaltar",
+      "text": "Quiso resaltar ese punto."
+    }
+  },
+  "subrayar-speak-with-emphasis": {
+    "definition": "Decir algo con fuerza para llamar la atención.",
+    "synonyms": [
+      "recalcar"
+    ],
+    "example": {
+      "word": "subrayar",
+      "text": "Quiso subrayar cada palabra."
+    },
+    "exampleSynonym": {
+      "word": "recalcar",
+      "text": "Quiso recalcar cada palabra."
+    }
+  },
+  "tocho-stack-of-papers": {
+    "definition": "Montón grande de papeles escritos.",
+    "synonyms": [
+      "fajo"
+    ],
+    "example": {
+      "word": "tocho",
+      "text": "Dejó un tocho sobre la mesa."
+    },
+    "exampleSynonym": {
+      "word": "fajo",
+      "text": "Dejó un fajo sobre la mesa."
+    }
+  },
+  "tocho-long-book": {
+    "definition": "Libro muy largo y difícil de leer. Se usa de manera informal.",
+    "synonyms": [
+      "mamotreto"
+    ],
+    "example": {
+      "word": "tocho",
+      "text": "Terminó aquel tocho en verano."
+    },
+    "exampleSynonym": {
+      "word": "mamotreto",
+      "text": "Terminó aquel mamotreto en verano."
+    }
+  },
+  "tocho-iron-ingot": {
+    "definition": "Bloque de hierro.",
+    "synonyms": [
+      "lingote"
+    ],
+    "example": {
+      "word": "tocho",
+      "text": "El dibujo muestra un tocho de hierro."
+    },
+    "exampleSynonym": {
+      "word": "lingote",
+      "text": "El dibujo muestra un lingote de hierro."
+    }
+  },
+  "transcribir-speech-into-text": {
+    "definition": "Pasar a texto las palabras que alguien dice.",
+    "synonyms": [
+      "poner por escrito"
+    ],
+    "example": {
+      "word": "transcribir",
+      "text": "Pidió transcribir la entrevista."
+    },
+    "exampleSynonym": {
+      "word": "poner por escrito",
+      "text": "Pidió poner por escrito la entrevista."
+    }
+  },
+  "condenado-wicked-or-harmful": {
+    "definition": "Muy malo o perjudicial.",
+    "synonyms": [
+      "perverso"
+    ],
+    "example": {
+      "word": "condenado",
+      "text": "Describió un plan condenado."
+    },
+    "exampleSynonym": {
+      "word": "perverso",
+      "text": "Describió un plan perverso."
+    }
+  },
+  "desgarro-bold-or-shameless-behavior": {
+    "definition": "Falta de vergüenza al actuar o hablar.",
+    "synonyms": [
+      "descaro"
+    ],
+    "example": {
+      "word": "desgarro",
+      "text": "Respondió con desgarro."
+    },
+    "exampleSynonym": {
+      "word": "descaro",
+      "text": "Respondió con descaro."
+    }
+  },
+  "retratar-describe-person": {
+    "definition": "Describir el aspecto o carácter de alguien.",
+    "synonyms": [
+      "describe"
+    ],
+    "example": {
+      "word": "retrata",
+      "text": "El texto retrata al vecino."
+    },
+    "exampleSynonym": {
+      "word": "describe",
+      "text": "El texto describe al vecino."
+    }
+  },
+  "retratar-describe-something-faithfully": {
+    "definition": "Describir algo con mucha exactitud.",
+    "synonyms": [
+      "describir fielmente"
+    ],
+    "example": {
+      "word": "retratar",
+      "text": "El libro quiso retratar la época."
+    },
+    "exampleSynonym": {
+      "word": "describir fielmente",
+      "text": "El libro quiso describir fielmente la época."
+    }
+  },
+  "retratar-expose-someone": {
+    "definition": "Mostrar los defectos de alguien y dejarlo en evidencia.",
+    "synonyms": [
+      "dejar en evidencia"
+    ],
+    "example": {
+      "word": "retratar",
+      "text": "Sus palabras pueden retratar sus defectos."
+    },
+    "exampleSynonym": {
+      "word": "dejar en evidencia",
+      "text": "Sus palabras pueden dejar en evidencia sus defectos."
+    }
+  },
+  "sangrante-causing-outrage": {
+    "definition": "Que provoca mucha indignación.",
+    "synonyms": [
+      "indignante"
+    ],
+    "example": {
+      "word": "sangrante",
+      "text": "Fue una injusticia sangrante."
+    },
+    "exampleSynonym": {
+      "word": "indignante",
+      "text": "Fue una injusticia indignante."
+    }
+  },
+  "termo-water-heater": {
+    "definition": "Aparato que calienta agua mediante su circulación natural.",
+    "synonyms": [
+      "termosifón"
+    ],
+    "example": {
+      "word": "termo",
+      "text": "Instalaron un termo de circulación natural."
+    },
+    "exampleSynonym": {
+      "word": "termosifón",
+      "text": "Instalaron un termosifón."
+    }
+  },
+  "textura-structure-of-parts": {
+    "definition": "Orden y unión de las partes de algo.",
+    "synonyms": [
+      "estructura"
+    ],
+    "example": {
+      "word": "textura",
+      "text": "Estudió la textura del tejido."
+    },
+    "exampleSynonym": {
+      "word": "estructura",
+      "text": "Estudió la estructura del tejido."
+    }
+  },
+  "tolerar-respect-differences": {
+    "definition": "Respetar ideas o costumbres distintas de las propias.",
+    "synonyms": [
+      "respetar"
+    ],
+    "example": {
+      "word": "tolerar",
+      "text": "Debemos tolerar otras creencias."
+    },
+    "exampleSynonym": {
+      "word": "respetar",
+      "text": "Debemos respetar otras creencias."
+    }
+  },
+  "tolerar-endure-patiently": {
+    "definition": "Soportar con paciencia algo molesto.",
+    "synonyms": [
+      "aguantar"
+    ],
+    "example": {
+      "word": "tolerar",
+      "text": "No pudo tolerar el ruido."
+    },
+    "exampleSynonym": {
+      "word": "aguantar",
+      "text": "No pudo aguantar el ruido."
+    }
+  },
+  "concejalia-municipal-department": {
+    "definition": "Departamento del ayuntamiento encargado de un área.",
+    "synonyms": [
+      "oficina municipal"
+    ],
+    "example": {
+      "word": "concejalía",
+      "text": "Preguntó en la concejalía de cultura."
+    },
+    "exampleSynonym": {
+      "word": "oficina municipal",
+      "text": "Preguntó en la oficina municipal de cultura."
+    }
+  },
+  "desaconsejable-inadvisable": {
+    "definition": "Que no conviene hacer o elegir.",
+    "synonyms": [
+      "poco conveniente"
+    ],
+    "example": {
+      "word": "desaconsejable",
+      "text": "Era una decisión desaconsejable."
+    },
+    "exampleSynonym": {
+      "word": "poco conveniente",
+      "text": "Era una decisión poco conveniente."
+    }
+  },
+  "torniscon-twisted-pinch": {
+    "definition": "Pellizco que se da torciendo la piel.",
+    "synonyms": [
+      "pellizco retorcido"
+    ],
+    "example": {
+      "word": "torniscón",
+      "text": "Le dio un torniscón en el brazo."
+    },
+    "exampleSynonym": {
+      "word": "pellizco retorcido",
+      "text": "Le dio un pellizco retorcido en el brazo."
+    }
+  },
+  "cerrojazo-abrupt-end": {
+    "definition": "Final brusco de una actividad o reunión.",
+    "synonyms": [
+      "final abrupto"
+    ],
+    "example": {
+      "word": "cerrojazo",
+      "text": "La reunión tuvo un cerrojazo."
+    },
+    "exampleSynonym": {
+      "word": "final abrupto",
+      "text": "La reunión tuvo un final abrupto."
+    }
+  },
+  "criminalidad-commission-of-crimes": {
+    "definition": "Hecho de cometer delitos.",
+    "synonyms": [
+      "delincuencia"
+    ],
+    "example": {
+      "word": "criminalidad",
+      "text": "Estudiaron la criminalidad del barrio."
+    },
+    "exampleSynonym": {
+      "word": "delincuencia",
+      "text": "Estudiaron la delincuencia del barrio."
+    }
+  },
+  "criminalidad-crime-rate": {
+    "definition": "Cantidad de delitos en un lugar durante cierto tiempo.",
+    "synonyms": [
+      "tasa de delitos"
+    ],
+    "example": {
+      "word": "criminalidad",
+      "text": "Bajó la criminalidad este año."
+    },
+    "exampleSynonym": {
+      "word": "tasa de delitos",
+      "text": "Bajó la tasa de delitos este año."
+    }
+  },
+  "resurgir-recuperar-fuerza": {
+    "definition": "Recuperar fuerza o actividad tras un periodo difícil.",
+    "synonyms": [
+      "recuperarse"
+    ],
+    "example": {
+      "word": "resurgir",
+      "text": "El pueblo pudo resurgir tras la crisis."
+    },
+    "exampleSynonym": {
+      "word": "recuperarse",
+      "text": "El pueblo pudo recuperarse tras la crisis."
+    }
+  },
+  "estiron-crecimiento-rapido": {
+    "definition": "Aumento rápido de estatura.",
+    "synonyms": [
+      "crecimiento rápido"
+    ],
+    "example": {
+      "word": "estirón",
+      "text": "El niño dio un estirón este año."
+    },
+    "exampleSynonym": {
+      "word": "crecimiento rápido",
+      "text": "El niño tuvo un crecimiento rápido este año."
+    }
+  },
+  "simil-semejanza-entre-cosas": {
+    "definition": "Parecido entre dos cosas.",
+    "synonyms": [
+      "semejanza"
+    ],
+    "example": {
+      "word": "símil",
+      "text": "Encontró un símil entre las historias."
+    },
+    "exampleSynonym": {
+      "word": "semejanza",
+      "text": "Encontró una semejanza entre las historias."
+    }
+  },
+  "hebra-fibra-delgada-de-carne": {
+    "definition": "Fibra delgada que se separa de la carne.",
+    "synonyms": [
+      "fibra"
+    ],
+    "example": {
+      "word": "hebra",
+      "text": "La carne se separa en hebras."
+    },
+    "exampleSynonym": {
+      "word": "fibra",
+      "text": "La carne se separa en fibras."
+    }
+  },
+  "temporizar-retrasar-una-decision-para-ganar-tiempo": {
+    "definition": "Retrasar una decisión para ganar tiempo.",
+    "synonyms": [
+      "dar largas"
+    ],
+    "example": {
+      "word": "temporizar",
+      "text": "Decidió temporizar con la respuesta."
+    },
+    "exampleSynonym": {
+      "word": "dar largas",
+      "text": "Decidió dar largas a la respuesta."
+    }
+  },
+  "trascender-llegar-a-ser-conocido-o-producir-efectos": {
+    "definition": "Llegar a conocerse o tener efectos fuera del lugar inicial.",
+    "synonyms": [
+      "difundirse"
+    ],
+    "example": {
+      "word": "trascender",
+      "text": "La noticia pudo trascender la región."
+    },
+    "exampleSynonym": {
+      "word": "difundirse",
+      "text": "La noticia pudo difundirse fuera de la región."
+    }
+  },
+  "trastabillar-vacilar-o-equivocarse-al-hablar": {
+    "definition": "Vacilar o equivocarse al hablar.",
+    "synonyms": [
+      "titubear"
+    ],
+    "example": {
+      "word": "trastabillar",
+      "text": "Empezó a trastabillar al leer."
+    },
+    "exampleSynonym": {
+      "word": "titubear",
+      "text": "Empezó a titubear al leer."
+    }
+  },
+  "venero-origen-o-fuente-de-algo": {
+    "definition": "Origen de una idea o un recurso.",
+    "synonyms": [
+      "fuente"
+    ],
+    "example": {
+      "word": "venero",
+      "text": "El libro fue un venero de ideas."
+    },
+    "exampleSynonym": {
+      "word": "fuente",
+      "text": "El libro fue una fuente de ideas."
+    }
+  },
+  "sustitutivo-producto-que-sirve-de-reemplazo": {
+    "definition": "Producto que se usa en lugar de otro.",
+    "synonyms": [
+      "sustituto"
+    ],
+    "example": {
+      "word": "sustitutivo",
+      "text": "Buscó un sustitutivo del azúcar."
+    },
+    "exampleSynonym": {
+      "word": "sustituto",
+      "text": "Buscó un sustituto del azúcar."
+    }
+  },
+  "fisco-organismo-que-recauda-impuestos": {
+    "definition": "Organismo público que recauda impuestos.",
+    "synonyms": [
+      "administración tributaria"
+    ],
+    "example": {
+      "word": "fisco",
+      "text": "El fisco envió una carta."
+    },
+    "exampleSynonym": {
+      "word": "administración tributaria",
+      "text": "La administración tributaria envió una carta."
+    }
+  },
+  "sinrazon-accion-contraria-a-la-justicia": {
+    "definition": "Acción injusta.",
+    "synonyms": [
+      "injusticia"
+    ],
+    "example": {
+      "word": "sinrazón",
+      "text": "Denunció aquella sinrazón."
+    },
+    "exampleSynonym": {
+      "word": "injusticia",
+      "text": "Denunció aquella injusticia."
+    }
+  },
+  "temporal-tormenta-fuerte-con-mal-tiempo": {
+    "definition": "Tormenta fuerte con lluvia y viento.",
+    "synonyms": [
+      "borrasca"
+    ],
+    "example": {
+      "word": "temporal",
+      "text": "El temporal llegó al puerto."
+    },
+    "exampleSynonym": {
+      "word": "borrasca",
+      "text": "La borrasca llegó al puerto."
+    }
+  },
+  "resobar-insistir-demasiado-en-un-asunto": {
+    "definition": "Insistir demasiado en un asunto.",
+    "synonyms": [
+      "repetir"
+    ],
+    "example": {
+      "word": "resobar",
+      "text": "No quiso resobar el tema."
+    },
+    "exampleSynonym": {
+      "word": "repetir",
+      "text": "No quiso repetir el tema."
+    }
+  },
+  "trompazo-golpe-fuerte-al-chocar-o-caer": {
+    "definition": "Golpe fuerte al chocar o caer.",
+    "synonyms": [
+      "golpe"
+    ],
+    "example": {
+      "word": "trompazo",
+      "text": "Se dio un trompazo al caer."
+    },
+    "exampleSynonym": {
+      "word": "golpe",
+      "text": "Se dio un golpe al caer."
+    }
+  },
+  "serpentin-curva-que-forma-varias-vueltas": {
+    "definition": "Curva que forma varias vueltas.",
+    "synonyms": [
+      "recorrido sinuoso"
+    ],
+    "example": {
+      "word": "serpentín",
+      "text": "El camino hace un serpentín."
+    },
+    "exampleSynonym": {
+      "word": "recorrido sinuoso",
+      "text": "El camino hace un recorrido sinuoso."
+    }
+  },
+  "retacear-repartir-o-reducir-en-porciones-pequenas": {
+    "definition": "Repartir algo en porciones pequeñas.",
+    "synonyms": [
+      "dosificar"
+    ],
+    "example": {
+      "word": "retacear",
+      "text": "Hay que retacear la comida."
+    },
+    "exampleSynonym": {
+      "word": "dosificar",
+      "text": "Hay que dosificar la comida."
+    }
+  },
+  "soflamar-enganar-con-palabras-artificiosas": {
+    "definition": "Engañar a alguien con palabras bonitas o falsas.",
+    "synonyms": [
+      "embaucar"
+    ],
+    "example": {
+      "word": "soflamar",
+      "text": "Intentó soflamar al cliente."
+    },
+    "exampleSynonym": {
+      "word": "embaucar",
+      "text": "Intentó embaucar al cliente."
+    }
+  },
+  "trasegar-revolver-o-desordenar-cosas": {
+    "definition": "Revolver cosas hasta desordenarlas.",
+    "synonyms": [
+      "revolver"
+    ],
+    "example": {
+      "word": "trasegar",
+      "text": "Se puso a trasegar los papeles."
+    },
+    "exampleSynonym": {
+      "word": "revolver",
+      "text": "Se puso a revolver los papeles."
+    }
+  },
+  "trasegar-beber-mucho-alcohol": {
+    "definition": "Beber mucho alcohol, sobre todo vino.",
+    "synonyms": [
+      "beber mucho"
+    ],
+    "example": {
+      "word": "trasegar",
+      "text": "Solía trasegar vino en las fiestas."
+    },
+    "exampleSynonym": {
+      "word": "beber mucho",
+      "text": "Solía beber mucho vino en las fiestas."
+    }
+  },
+  "vaguada-zona-alargada-de-bajas-presiones": {
+    "definition": "Zona alargada de baja presión atmosférica.",
+    "synonyms": [
+      "depresión atmosférica"
+    ],
+    "example": {
+      "word": "vaguada",
+      "text": "El mapa muestra una vaguada."
+    },
+    "exampleSynonym": {
+      "word": "depresión atmosférica",
+      "text": "El mapa muestra una depresión atmosférica."
+    }
+  },
+  "tenacidad-resistencia-de-un-material-a-romperse": {
+    "definition": "Resistencia de un material a romperse.",
+    "synonyms": [
+      "resistencia"
+    ],
+    "example": {
+      "word": "tenacidad",
+      "text": "Midieron la tenacidad del metal."
+    },
+    "exampleSynonym": {
+      "word": "resistencia",
+      "text": "Midieron la resistencia del metal."
+    }
+  },
+  "capuera-propiedad-rural-de-cultivo": {
+    "definition": "Finca con vivienda para cultivar y criar animales.",
+    "synonyms": [
+      "finca rural"
+    ],
+    "example": {
+      "word": "capuera",
+      "text": "Vivía en una capuera."
+    },
+    "exampleSynonym": {
+      "word": "finca rural",
+      "text": "Vivía en una finca rural."
+    }
+  },
+  "cigarron-abejorro-regional": {
+    "definition": "Abejorro grande. Recibe este nombre en algunas regiones.",
+    "synonyms": [
+      "abejorro"
+    ],
+    "example": {
+      "word": "cigarrón",
+      "text": "Vio un cigarrón en el jardín."
+    },
+    "exampleSynonym": {
+      "word": "abejorro",
+      "text": "Vio un abejorro en el jardín."
+    }
+  },
+  "traslumbrar-aparecer-y-desaparecer": {
+    "definition": "Aparecer y desaparecer de repente.",
+    "synonyms": [
+      "aparecer fugazmente"
+    ],
+    "example": {
+      "word": "traslumbrar",
+      "text": "La luz empezó a traslumbrar."
+    },
+    "exampleSynonym": {
+      "word": "aparecer fugazmente",
+      "text": "La luz empezó a aparecer fugazmente."
+    }
+  },
+  "bronquitico-persona-que-padece-bronquitis": {
+    "definition": "Que tiene bronquitis.",
+    "synonyms": [
+      "enfermo de bronquitis"
+    ],
+    "example": {
+      "word": "bronquítico",
+      "text": "El niño bronquítico descansó en casa."
+    },
+    "exampleSynonym": {
+      "word": "enfermo de bronquitis",
+      "text": "El niño enfermo de bronquitis descansó en casa."
+    }
+  },
+  "minuta-lista-de-honorarios": {
+    "definition": "Lista de los pagos que cobra un profesional.",
+    "synonyms": [
+      "cuenta de honorarios"
+    ],
+    "example": {
+      "word": "minuta",
+      "text": "Recibió la minuta del abogado."
+    },
+    "exampleSynonym": {
+      "word": "cuenta de honorarios",
+      "text": "Recibió la cuenta de honorarios del abogado."
+    }
+  },
+  "minuta-nota-breve-para-recordar": {
+    "definition": "Nota breve que ayuda a recordar algo.",
+    "synonyms": [
+      "apunte"
+    ],
+    "example": {
+      "word": "minuta",
+      "text": "Preparó una minuta de la reunión."
+    },
+    "exampleSynonym": {
+      "word": "apunte",
+      "text": "Preparó un apunte de la reunión."
+    }
+  },
+  "tijerilla-zarcillo-de-la-vid": {
+    "definition": "Parte de la vid que se agarra a otras plantas.",
+    "synonyms": [
+      "zarcillo"
+    ],
+    "example": {
+      "word": "tijerilla",
+      "text": "La tijerilla se agarró a la rama."
+    },
+    "exampleSynonym": {
+      "word": "zarcillo",
+      "text": "El zarcillo se agarró a la rama."
+    }
+  },
+  "comanche-relativo-al-pueblo-o-su-lengua": {
+    "definition": "Relacionado con el pueblo comanche o su lengua.",
+    "synonyms": [
+      "de los comanches"
+    ],
+    "example": {
+      "word": "comanche",
+      "text": "Leyó un texto comanche."
+    },
+    "exampleSynonym": {
+      "word": "de los comanches",
+      "text": "Leyó un texto de los comanches."
+    }
+  },
+  "debilidad-preferencia-especial-por-algo": {
+    "definition": "Afición especial por alguien o algo.",
+    "synonyms": [
+      "predilección"
+    ],
+    "example": {
+      "word": "debilidad",
+      "text": "Tiene debilidad por la música."
+    },
+    "exampleSynonym": {
+      "word": "predilección",
+      "text": "Tiene predilección por la música."
+    }
+  },
+  "debilidad-punto-vulnerable": {
+    "definition": "Parte débil de alguien o algo.",
+    "synonyms": [
+      "falla"
+    ],
+    "example": {
+      "word": "debilidad",
+      "text": "La falta de tiempo era su debilidad."
+    },
+    "exampleSynonym": {
+      "word": "falla",
+      "text": "La falta de tiempo era su falla."
+    }
+  },
+  "volcanico-de-temperamento-intenso": {
+    "definition": "Que tiene un carácter muy apasionado.",
+    "synonyms": [
+      "apasionado"
+    ],
+    "example": {
+      "word": "volcánico",
+      "text": "Tenía un carácter volcánico."
+    },
+    "exampleSynonym": {
+      "word": "apasionado",
+      "text": "Tenía un carácter apasionado."
+    }
+  },
+  "estimable-que-puede-calcularse": {
+    "definition": "Que se puede calcular o valorar.",
+    "synonyms": [
+      "calculable"
+    ],
+    "example": {
+      "word": "estimable",
+      "text": "El coste es estimable."
+    },
+    "exampleSynonym": {
+      "word": "calculable",
+      "text": "El coste es calculable."
+    }
+  },
+  "apostolado-labor-de-difundir-una-creencia": {
+    "definition": "Trabajo de dar a conocer una religión o creencia.",
+    "synonyms": [
+      "misión evangelizadora"
+    ],
+    "example": {
+      "word": "apostolado",
+      "text": "Dedicó su vida al apostolado."
+    },
+    "exampleSynonym": {
+      "word": "misión evangelizadora",
+      "text": "Dedicó su vida a la misión evangelizadora."
+    }
+  },
+  "comecandela-persona-que-presume-de-valentia": {
+    "definition": "Persona que presume de valiente. Se usa en Cuba.",
+    "synonyms": [
+      "fanfarrón"
+    ],
+    "example": {
+      "word": "comecandela",
+      "text": "Lo llamaban comecandela."
+    },
+    "exampleSynonym": {
+      "word": "fanfarrón",
+      "text": "Lo llamaban fanfarrón."
+    }
+  },
+  "desembrollar-aclarar-un-asunto-confuso": {
+    "definition": "Aclarar un asunto confuso.",
+    "synonyms": [
+      "aclarar"
+    ],
+    "example": {
+      "word": "desembrollar",
+      "text": "Intentó desembrollar el asunto."
+    },
+    "exampleSynonym": {
+      "word": "aclarar",
+      "text": "Intentó aclarar el asunto."
+    }
+  },
+  "televenta-venta-de-productos-por-telefono": {
+    "definition": "Venta de productos por teléfono.",
+    "synonyms": [
+      "venta telefónica"
+    ],
+    "example": {
+      "word": "televenta",
+      "text": "Trabaja en televenta."
+    },
+    "exampleSynonym": {
+      "word": "venta telefónica",
+      "text": "Trabaja en venta telefónica."
+    }
+  },
+  "ricura-cosa-deliciosa-o-agradable": {
+    "definition": "Cosa deliciosa o muy agradable.",
+    "synonyms": [
+      "delicia"
+    ],
+    "example": {
+      "word": "ricura",
+      "text": "El postre era una ricura."
+    },
+    "exampleSynonym": {
+      "word": "delicia",
+      "text": "El postre era una delicia."
+    }
+  },
+  "tripudiar-manifestar-jubilo": {
+    "definition": "Mostrar una alegría intensa.",
+    "synonyms": [
+      "regocijarse"
+    ],
+    "example": {
+      "word": "tripudiar",
+      "text": "Los vecinos empezaron a tripudiar."
+    },
+    "exampleSynonym": {
+      "word": "regocijarse",
+      "text": "Los vecinos empezaron a regocijarse."
+    }
+  },
+  "gajo-small-branch-or-shoot": {
+    "definition": "Rama pequeña que nace de otra o del tronco.",
+    "synonyms": [
+      "ramita"
+    ],
+    "example": {
+      "word": "gajo",
+      "text": "Cortó un gajo del árbol."
+    },
+    "exampleSynonym": {
+      "word": "ramita",
+      "text": "Cortó una ramita del árbol."
+    }
+  },
+  "resignar-transfer-a-right-or-benefit": {
+    "definition": "Ceder un derecho a otra persona.",
+    "synonyms": [
+      "ceder"
+    ],
+    "example": {
+      "word": "resignar",
+      "text": "Decidió resignar su derecho."
+    },
+    "exampleSynonym": {
+      "word": "ceder",
+      "text": "Decidió ceder su derecho."
+    }
+  },
+  "resquemar-cause-stinging-or-irritation": {
+    "definition": "Causar escozor en una parte del cuerpo.",
+    "synonyms": [
+      "irritar"
+    ],
+    "example": {
+      "word": "resquemar",
+      "text": "El jabón puede resquemar la piel."
+    },
+    "exampleSynonym": {
+      "word": "irritar",
+      "text": "El jabón puede irritar la piel."
+    }
+  },
+  "tastar-try-the-flavor-of-food-or-drink": {
+    "definition": "Probar algo para conocer su sabor.",
+    "synonyms": [
+      "probar"
+    ],
+    "example": {
+      "word": "tastar",
+      "text": "Quiso tastar el caldo."
+    },
+    "exampleSynonym": {
+      "word": "probar",
+      "text": "Quiso probar el caldo."
+    }
+  },
+  "virreinato-territory-ruled-by-a-viceroy": {
+    "definition": "Territorio gobernado por un virrey.",
+    "synonyms": [
+      "territorio virreinal"
+    ],
+    "example": {
+      "word": "virreinato",
+      "text": "El mapa muestra el virreinato."
+    },
+    "exampleSynonym": {
+      "word": "territorio virreinal",
+      "text": "El mapa muestra el territorio virreinal."
+    }
+  },
+  "crater-depression-made-by-meteorite-impact": {
+    "definition": "Hoyo grande que deja un meteorito al chocar.",
+    "synonyms": [
+      "depresión de impacto"
+    ],
+    "example": {
+      "word": "cráter",
+      "text": "Observaron el cráter."
+    },
+    "exampleSynonym": {
+      "word": "depresión de impacto",
+      "text": "Observaron la depresión de impacto."
+    }
+  },
+  "desguace-place-where-vehicles-are-dismantled": {
+    "definition": "Lugar donde se desmontan vehículos para aprovechar sus piezas.",
+    "synonyms": [
+      "deshuesadero"
+    ],
+    "example": {
+      "word": "desguace",
+      "text": "Llevaron el coche al desguace."
+    },
+    "exampleSynonym": {
+      "word": "deshuesadero",
+      "text": "Llevaron el coche al deshuesadero."
+    }
+  },
+  "transmitir-broadcast-sound-or-image": {
+    "definition": "Enviar señales de radio o televisión.",
+    "synonyms": [
+      "emitir"
+    ],
+    "example": {
+      "word": "transmitir",
+      "text": "La radio va a transmitir el concierto."
+    },
+    "exampleSynonym": {
+      "word": "emitir",
+      "text": "La radio va a emitir el concierto."
+    }
+  },
+  "transmitir-spread-a-disease-to-another-person": {
+    "definition": "Pasar una enfermedad a otra persona.",
+    "synonyms": [
+      "contagiar"
+    ],
+    "example": {
+      "word": "transmitir",
+      "text": "La persona puede transmitir la enfermedad."
+    },
+    "exampleSynonym": {
+      "word": "contagiar",
+      "text": "La persona puede contagiar la enfermedad."
+    }
+  },
+  "transmitir-pass-traits-or-knowledge-to-others": {
+    "definition": "Hacer que otros aprendan una costumbre o conocimiento.",
+    "synonyms": [
+      "legar"
+    ],
+    "example": {
+      "word": "transmitir",
+      "text": "Quiso transmitir sus conocimientos."
+    },
+    "exampleSynonym": {
+      "word": "legar",
+      "text": "Quiso legar sus conocimientos."
+    }
+  },
+  "telecontrol-system-for-operating-equipment-remotely": {
+    "definition": "Sistema para manejar un aparato desde lejos.",
+    "synonyms": [
+      "mando remoto"
+    ],
+    "example": {
+      "word": "telecontrol",
+      "text": "Usó el telecontrol del aparato."
+    },
+    "exampleSynonym": {
+      "word": "mando remoto",
+      "text": "Usó el mando remoto del aparato."
+    }
+  },
+  "tijeruela-tendril-of-a-grapevine": {
+    "definition": "Parte de la vid que se agarra a otras plantas.",
+    "synonyms": [
+      "zarcillo"
+    ],
+    "example": {
+      "word": "tijeruela",
+      "text": "La tijeruela se agarró a la rama."
+    },
+    "exampleSynonym": {
+      "word": "zarcillo",
+      "text": "El zarcillo se agarró a la rama."
+    }
+  },
+  "restanar-close-or-heal-a-wound": {
+    "definition": "Cerrar una herida y ayudar a que sane.",
+    "synonyms": [
+      "cicatrizar"
+    ],
+    "example": {
+      "word": "restañar",
+      "text": "La herida empezó a restañar."
+    },
+    "exampleSynonym": {
+      "word": "cicatrizar",
+      "text": "La herida empezó a cicatrizar."
+    }
+  },
+  "rispido-unpleasant-or-bitter-taste": {
+    "definition": "De sabor desagradable o difícil de aceptar.",
+    "synonyms": [
+      "desabrido"
+    ],
+    "example": {
+      "word": "ríspido",
+      "text": "El caldo estaba ríspido."
+    },
+    "exampleSynonym": {
+      "word": "desabrido",
+      "text": "El caldo estaba desabrido."
+    }
+  },
+  "rispido-harsh-or-difficult-person": {
+    "definition": "Que trata a otros de forma seca y áspera.",
+    "synonyms": [
+      "hosco"
+    ],
+    "example": {
+      "word": "ríspido",
+      "text": "Era un hombre ríspido."
+    },
+    "exampleSynonym": {
+      "word": "hosco",
+      "text": "Era un hombre hosco."
+    }
+  },
+  "sonsonete-distinctive-tone-or-rhythm-when-speaking": {
+    "definition": "Tono o ritmo particular al hablar.",
+    "synonyms": [
+      "tonillo"
+    ],
+    "example": {
+      "word": "sonsonete",
+      "text": "Reconoció su sonsonete."
+    },
+    "exampleSynonym": {
+      "word": "tonillo",
+      "text": "Reconoció su tonillo."
+    }
+  },
+  "talanquera-gate-at-a-farm-or-field": {
+    "definition": "Puerta o cerca para entrar en una finca.",
+    "synonyms": [
+      "cancela"
+    ],
+    "example": {
+      "word": "talanquera",
+      "text": "Cerró la talanquera de la finca."
+    },
+    "exampleSynonym": {
+      "word": "cancela",
+      "text": "Cerró la cancela de la finca."
+    }
+  },
+  "bocado-small-piece-or-portion-of-something": {
+    "definition": "Parte pequeña que se toma de algo.",
+    "synonyms": [
+      "porción"
+    ],
+    "example": {
+      "word": "bocado",
+      "text": "Tomó un bocado de pan."
+    },
+    "exampleSynonym": {
+      "word": "porción",
+      "text": "Tomó una porción de pan."
+    }
+  },
+  "tosco-person-with-coarse-or-rude-manners": {
+    "definition": "Que tiene modales bruscos o poco cuidados.",
+    "synonyms": [
+      "brusco"
+    ],
+    "example": {
+      "word": "tosco",
+      "text": "Su trato era tosco."
+    },
+    "exampleSynonym": {
+      "word": "brusco",
+      "text": "Su trato era brusco."
+    }
+  },
+  "tapabocas-scarf-or-cloth-used-to-cover-the-neck": {
+    "definition": "Pañuelo que cubre el cuello del frío.",
+    "synonyms": [
+      "bufanda"
+    ],
+    "example": {
+      "word": "tapabocas",
+      "text": "Se puso el tapabocas antes de salir."
+    },
+    "exampleSynonym": {
+      "word": "bufanda",
+      "text": "Se puso la bufanda antes de salir."
+    }
+  },
+  "socarrina-smell-or-taste-of-something-burnt": {
+    "definition": "Olor o sabor que deja algo quemado al cocinar.",
+    "synonyms": [
+      "olor a quemado"
+    ],
+    "example": {
+      "word": "socarrina",
+      "text": "Notó la socarrina en la cocina."
+    },
+    "exampleSynonym": {
+      "word": "olor a quemado",
+      "text": "Notó el olor a quemado en la cocina."
+    }
+  },
+  "resplendor-great-beauty-or-magnificence": {
+    "definition": "Gran belleza o riqueza que impresiona.",
+    "synonyms": [
+      "esplendor"
+    ],
+    "example": {
+      "word": "resplendor",
+      "text": "Admiró el resplendor del palacio."
+    },
+    "exampleSynonym": {
+      "word": "esplendor",
+      "text": "Admiró el esplendor del palacio."
+    }
+  }
+}
