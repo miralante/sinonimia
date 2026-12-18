@@ -254057,9 +254057,7 @@
   },
   {
     "entry": "vinicultura",
-    "remove": [
-      "viticultura"
-    ],
+    "remove": [],
     "set": {
       "definition": "Producción de vino a partir de uvas.",
       "synonyms": [
