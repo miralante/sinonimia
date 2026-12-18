@@ -1,0 +1,1402 @@
+{
+  "medrana": {
+    "definition": "Miedo o angustia ante un riesgo.",
+    "synonyms": [
+      "miedo"
+    ],
+    "example": {
+      "word": "medrana",
+      "text": "Sintió medrana al entrar."
+    },
+    "exampleSynonym": {
+      "word": "miedo",
+      "text": "Sintió miedo al entrar."
+    }
+  },
+  "medular": {
+    "definition": "Relacionado con la médula.",
+    "synonyms": [
+      "de la médula"
+    ],
+    "example": {
+      "word": "medular",
+      "text": "El informe describe el tejido medular."
+    },
+    "exampleSynonym": {
+      "word": "de la médula",
+      "text": "El informe describe el tejido de la médula."
+    }
+  },
+  "megalitico": {
+    "definition": "Relacionado con monumentos hechos de grandes piedras.",
+    "synonyms": [
+      "de grandes piedras"
+    ],
+    "example": {
+      "word": "megalítico",
+      "text": "Visitó un monumento megalítico."
+    },
+    "exampleSynonym": {
+      "word": "de grandes piedras",
+      "text": "Visitó un monumento de grandes piedras."
+    }
+  },
+  "megalito": {
+    "definition": "Monumento prehistórico hecho con grandes piedras.",
+    "synonyms": [
+      "monumento de piedra"
+    ],
+    "example": {
+      "word": "megalito",
+      "text": "El mapa señala un megalito."
+    },
+    "exampleSynonym": {
+      "word": "monumento de piedra",
+      "text": "El mapa señala un monumento de piedra."
+    }
+  },
+  "megalomania": {
+    "definition": "Creencia exagerada en el propio poder o importancia.",
+    "synonyms": [
+      "delirio de grandeza"
+    ],
+    "example": {
+      "word": "megalomanía",
+      "text": "El texto describe su megalomanía."
+    },
+    "exampleSynonym": {
+      "word": "delirio de grandeza",
+      "text": "El texto describe su delirio de grandeza."
+    }
+  },
+  "megalomano": {
+    "definition": "Que cree tener mucho más poder del que tiene.",
+    "synonyms": [
+      "jactancioso"
+    ],
+    "example": {
+      "word": "megalómano",
+      "text": "El personaje era megalómano."
+    },
+    "exampleSynonym": {
+      "word": "jactancioso",
+      "text": "El personaje era jactancioso."
+    }
+  },
+  "megavatio": {
+    "definition": "Unidad de potencia igual a un millón de vatios.",
+    "synonyms": [
+      "millón de vatios"
+    ],
+    "example": {
+      "word": "megavatio",
+      "text": "La planta produce un megavatio."
+    },
+    "exampleSynonym": {
+      "word": "millón de vatios",
+      "text": "La planta produce un millón de vatios."
+    }
+  },
+  "melado": {
+    "definition": "De color amarillo parecido al de la miel.",
+    "synonyms": [
+      "color miel"
+    ],
+    "example": {
+      "word": "melado",
+      "text": "La tela es de tono melado."
+    },
+    "exampleSynonym": {
+      "word": "color miel",
+      "text": "La tela es de color miel."
+    }
+  },
+  "melanina": {
+    "definition": "Pigmento que da color a la piel, el pelo y los ojos.",
+    "synonyms": [
+      "pigmento de la piel"
+    ],
+    "example": {
+      "word": "melanina",
+      "text": "La piel contiene melanina."
+    },
+    "exampleSynonym": {
+      "word": "pigmento de la piel",
+      "text": "La piel contiene este pigmento de la piel."
+    }
+  },
+  "melcocha": {
+    "definition": "Dulce de miel que queda blando y pegajoso.",
+    "synonyms": [
+      "dulce de miel"
+    ],
+    "example": {
+      "word": "melcocha",
+      "text": "Preparó una melcocha."
+    },
+    "exampleSynonym": {
+      "word": "dulce de miel",
+      "text": "Preparó un dulce de miel."
+    }
+  },
+  "melifero": {
+    "definition": "Que contiene miel.",
+    "synonyms": [
+      "que lleva miel"
+    ],
+    "example": {
+      "word": "melífera",
+      "text": "El libro describe una planta melífera."
+    },
+    "exampleSynonym": {
+      "word": "que lleva miel",
+      "text": "El libro describe una planta que lleva miel."
+    }
+  },
+  "melifluo": {
+    "definition": "Que contiene miel o tiene su dulzura.",
+    "synonyms": [
+      "meloso"
+    ],
+    "example": {
+      "word": "melifluo",
+      "text": "El postre tiene un sabor melifluo."
+    },
+    "exampleSynonym": {
+      "word": "meloso",
+      "text": "El postre tiene un sabor meloso."
+    }
+  },
+  "melindre": {
+    "definition": "Delicadeza exagerada en palabras o gestos.",
+    "synonyms": [
+      "remilgo"
+    ],
+    "example": {
+      "word": "melindre",
+      "text": "Hablaba con melindres."
+    },
+    "exampleSynonym": {
+      "word": "remilgo",
+      "text": "Hablaba con remilgos."
+    }
+  },
+  "melisma": {
+    "definition": "Varias notas musicales cantadas sobre una sola sílaba.",
+    "synonyms": [
+      "adorno vocal"
+    ],
+    "example": {
+      "word": "melisma",
+      "text": "La cantante hizo un melisma."
+    },
+    "exampleSynonym": {
+      "word": "adorno vocal",
+      "text": "La cantante hizo un adorno vocal."
+    }
+  },
+  "mellado": {
+    "definition": "Que ha perdido uno o más dientes.",
+    "synonyms": [
+      "desdentado"
+    ],
+    "example": {
+      "word": "mellado",
+      "text": "El niño estaba mellado."
+    },
+    "exampleSynonym": {
+      "word": "desdentado",
+      "text": "El niño estaba desdentado."
+    }
+  },
+  "mellar": {
+    "definition": "Hacer una muesca en el borde de algo.",
+    "synonyms": [
+      "hacer una mella"
+    ],
+    "example": {
+      "word": "mellar",
+      "text": "El golpe pudo mellar el borde."
+    },
+    "exampleSynonym": {
+      "word": "hacer una mella",
+      "text": "El golpe pudo hacer una mella en el borde."
+    }
+  },
+  "melliza": {
+    "definition": "Una de dos hermanas nacidas en el mismo parto.",
+    "synonyms": [
+      "gemela"
+    ],
+    "example": {
+      "word": "melliza",
+      "text": "Su hermana es melliza."
+    },
+    "exampleSynonym": {
+      "word": "gemela",
+      "text": "Su hermana es gemela."
+    }
+  },
+  "mellizo": {
+    "definition": "Uno de dos hermanos nacidos en el mismo parto.",
+    "synonyms": [
+      "gemelo"
+    ],
+    "example": {
+      "word": "mellizo",
+      "text": "Son hermanos mellizos."
+    },
+    "exampleSynonym": {
+      "word": "gemelo",
+      "text": "Son hermanos gemelos."
+    }
+  },
+  "meloncete": {
+    "definition": "Muchacho poco avispado. Se usa a veces con ironía.",
+    "synonyms": [
+      "muchacho ingenuo"
+    ],
+    "example": {
+      "word": "meloncete",
+      "text": "El cuento lo llama meloncete."
+    },
+    "exampleSynonym": {
+      "word": "muchacho ingenuo",
+      "text": "El cuento lo llama muchacho ingenuo."
+    }
+  },
+  "meloso": {
+    "definition": "De sabor o aspecto parecido al de la miel.",
+    "synonyms": [
+      "dulce"
+    ],
+    "example": {
+      "word": "meloso",
+      "text": "El postre quedó meloso."
+    },
+    "exampleSynonym": {
+      "word": "dulce",
+      "text": "El postre quedó dulce."
+    }
+  },
+  "membranoso": {
+    "definition": "Formado por membranas, unas capas finas de tejido.",
+    "synonyms": [
+      "con membranas"
+    ],
+    "example": {
+      "word": "membranoso",
+      "text": "El dibujo muestra un tejido membranoso."
+    },
+    "exampleSynonym": {
+      "word": "con membranas",
+      "text": "El dibujo muestra un tejido con membranas."
+    }
+  },
+  "membrete": {
+    "definition": "Nombre o símbolo impreso al inicio de un documento.",
+    "synonyms": [
+      "cabecera impresa"
+    ],
+    "example": {
+      "word": "membrete",
+      "text": "La carta lleva un membrete."
+    },
+    "exampleSynonym": {
+      "word": "cabecera impresa",
+      "text": "La carta lleva una cabecera impresa."
+    }
+  },
+  "menar": {
+    "definition": "Hacer girar la cuerda mientras otros saltan a la comba.",
+    "synonyms": [
+      "dar vueltas a la cuerda"
+    ],
+    "example": {
+      "word": "menar",
+      "text": "Le tocaba menar la cuerda."
+    },
+    "exampleSynonym": {
+      "word": "dar vueltas a la cuerda",
+      "text": "Le tocaba dar vueltas a la cuerda."
+    }
+  },
+  "mendicante": {
+    "definition": "Que pide dinero o ayuda por caridad.",
+    "synonyms": [
+      "pordiosero"
+    ],
+    "example": {
+      "word": "mendicante",
+      "text": "El relato habla de un mendicante."
+    },
+    "exampleSynonym": {
+      "word": "pordiosero",
+      "text": "El relato habla de un pordiosero."
+    }
+  },
+  "mendigante": {
+    "definition": "Que pide dinero o ayuda por caridad.",
+    "synonyms": [
+      "mendigo"
+    ],
+    "example": {
+      "word": "mendigante",
+      "text": "Vieron a un mendigante."
+    },
+    "exampleSynonym": {
+      "word": "mendigo",
+      "text": "Vieron a un mendigo."
+    }
+  },
+  "mendrugo": {
+    "definition": "Pedazo de pan duro o sobrante.",
+    "synonyms": [
+      "trozo de pan duro"
+    ],
+    "example": {
+      "word": "mendrugo",
+      "text": "Quedó un mendrugo en la mesa."
+    },
+    "exampleSynonym": {
+      "word": "trozo de pan duro",
+      "text": "Quedó un trozo de pan duro en la mesa."
+    }
+  },
+  "menester": {
+    "definition": "Necesidad o falta de algo.",
+    "synonyms": [
+      "necesidad"
+    ],
+    "example": {
+      "word": "menester",
+      "text": "El texto habla del menester de ayuda."
+    },
+    "exampleSynonym": {
+      "word": "necesidad",
+      "text": "El texto habla de la necesidad de ayuda."
+    }
+  },
+  "menesteroso": {
+    "definition": "Que tiene pocos recursos para vivir.",
+    "synonyms": [
+      "necesitado"
+    ],
+    "example": {
+      "word": "menesteroso",
+      "text": "La casa acogía a un hombre menesteroso."
+    },
+    "exampleSynonym": {
+      "word": "necesitado",
+      "text": "La casa acogía a un hombre necesitado."
+    }
+  },
+  "mengua": {
+    "definition": "Disminución o pérdida de algo.",
+    "synonyms": [
+      "merma"
+    ],
+    "example": {
+      "word": "mengua",
+      "text": "Hubo una mengua de ingresos."
+    },
+    "exampleSynonym": {
+      "word": "merma",
+      "text": "Hubo una merma de ingresos."
+    }
+  },
+  "menguante": {
+    "definition": "Que disminuye poco a poco.",
+    "synonyms": [
+      "decreciente"
+    ],
+    "example": {
+      "word": "menguante",
+      "text": "La luna está menguante."
+    },
+    "exampleSynonym": {
+      "word": "decreciente",
+      "text": "La luna está decreciente."
+    }
+  },
+  "menguar": {
+    "definition": "Hacerse menor en cantidad, tamaño o fuerza.",
+    "synonyms": [
+      "disminuir"
+    ],
+    "example": {
+      "word": "menguar",
+      "text": "El caudal empezó a menguar."
+    },
+    "exampleSynonym": {
+      "word": "disminuir",
+      "text": "El caudal empezó a disminuir."
+    }
+  },
+  "menhir": {
+    "definition": "Piedra grande colocada de pie en tiempos prehistóricos.",
+    "synonyms": [
+      "piedra erguida"
+    ],
+    "example": {
+      "word": "menhir",
+      "text": "El mapa señala un menhir."
+    },
+    "exampleSynonym": {
+      "word": "piedra erguida",
+      "text": "El mapa señala una piedra erguida."
+    }
+  },
+  "menina": {
+    "definition": "Niña noble que servía en el palacio de una reina.",
+    "synonyms": [
+      "servidora de palacio"
+    ],
+    "example": {
+      "word": "menina",
+      "text": "El cuadro muestra una menina."
+    },
+    "exampleSynonym": {
+      "word": "servidora de palacio",
+      "text": "El cuadro muestra una servidora de palacio."
+    }
+  },
+  "menjunje": {
+    "definition": "Mezcla de cosas que parece poco apetecible.",
+    "synonyms": [
+      "mejunje"
+    ],
+    "example": {
+      "word": "menjunje",
+      "text": "Preparó un menjunje en la cocina."
+    },
+    "exampleSynonym": {
+      "word": "mejunje",
+      "text": "Preparó un mejunje en la cocina."
+    }
+  },
+  "menoscabar": {
+    "definition": "Reducir el valor o la importancia de algo.",
+    "synonyms": [
+      "disminuir"
+    ],
+    "example": {
+      "word": "menoscabar",
+      "text": "La crítica no pudo menoscabar su prestigio."
+    },
+    "exampleSynonym": {
+      "word": "disminuir",
+      "text": "La crítica no pudo disminuir su prestigio."
+    }
+  },
+  "menoscabo": {
+    "definition": "Reducción del valor o la importancia de algo.",
+    "synonyms": [
+      "disminución"
+    ],
+    "example": {
+      "word": "menoscabo",
+      "text": "La decisión causó un menoscabo de su prestigio."
+    },
+    "exampleSynonym": {
+      "word": "disminución",
+      "text": "La decisión causó una disminución de su prestigio."
+    }
+  },
+  "menosprecio": {
+    "definition": "Falta de aprecio por alguien o algo.",
+    "synonyms": [
+      "desprecio"
+    ],
+    "example": {
+      "word": "menosprecio",
+      "text": "Respondió con menosprecio."
+    },
+    "exampleSynonym": {
+      "word": "desprecio",
+      "text": "Respondió con desprecio."
+    }
+  },
+  "mensafono": {
+    "definition": "Aparato pequeño que recibe mensajes a distancia.",
+    "synonyms": [
+      "buscapersonas"
+    ],
+    "example": {
+      "word": "mensáfono",
+      "text": "Llevaba un mensáfono en el bolsillo."
+    },
+    "exampleSynonym": {
+      "word": "buscapersonas",
+      "text": "Llevaba un buscapersonas en el bolsillo."
+    }
+  },
+  "mensurar": {
+    "definition": "Medir algo con una unidad de medida.",
+    "synonyms": [
+      "medir"
+    ],
+    "example": {
+      "word": "mensurar",
+      "text": "Hay que mensurar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "medir",
+      "text": "Hay que medir el terreno."
+    }
+  },
+  "mentalizar": {
+    "definition": "Preparar a alguien para afrontar una situación.",
+    "synonyms": [
+      "preparar mentalmente"
+    ],
+    "example": {
+      "word": "mentalizar",
+      "text": "Intentó mentalizar al grupo."
+    },
+    "exampleSynonym": {
+      "word": "preparar mentalmente",
+      "text": "Intentó preparar mentalmente al grupo."
+    }
+  },
+  "mentar": {
+    "definition": "Nombrar o mencionar a alguien o algo.",
+    "synonyms": [
+      "mencionar"
+    ],
+    "example": {
+      "word": "mentar",
+      "text": "No quiso mentar el asunto."
+    },
+    "exampleSynonym": {
+      "word": "mencionar",
+      "text": "No quiso mencionar el asunto."
+    }
+  },
+  "mentis": {
+    "definition": "Afirmación enérgica de que alguien miente.",
+    "synonyms": [
+      "desmentido"
+    ],
+    "example": {
+      "word": "mentís",
+      "text": "La carta fue un mentís a la acusación."
+    },
+    "exampleSynonym": {
+      "word": "desmentido",
+      "text": "La carta fue un desmentido de la acusación."
+    }
+  },
+  "mercadear": {
+    "definition": "Comerciar con mercancías.",
+    "synonyms": [
+      "comerciar"
+    ],
+    "example": {
+      "word": "mercadear",
+      "text": "Se dedicaba a mercadear con telas."
+    },
+    "exampleSynonym": {
+      "word": "comerciar",
+      "text": "Se dedicaba a comerciar con telas."
+    }
+  },
+  "mercantilismo": {
+    "definition": "Sistema económico que buscaba acumular riqueza mediante el comercio.",
+    "synonyms": [
+      "sistema mercantilista"
+    ],
+    "example": {
+      "word": "mercantilismo",
+      "text": "El curso estudia el mercantilismo."
+    },
+    "exampleSynonym": {
+      "word": "sistema mercantilista",
+      "text": "El curso estudia el sistema mercantilista."
+    }
+  },
+  "mercantilizar": {
+    "definition": "Tratar algo como un producto que se compra y vende.",
+    "synonyms": [
+      "comercializar"
+    ],
+    "example": {
+      "word": "mercantilizar",
+      "text": "Criticó el intento de mercantilizar la cultura."
+    },
+    "exampleSynonym": {
+      "word": "comercializar",
+      "text": "Criticó el intento de comercializar la cultura."
+    }
+  },
+  "merceria": {
+    "definition": "Tienda de hilos, botones y otros artículos de costura.",
+    "synonyms": [
+      "tienda de costura"
+    ],
+    "example": {
+      "word": "mercería",
+      "text": "Compró hilo en la mercería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de costura",
+      "text": "Compró hilo en la tienda de costura."
+    }
+  },
+  "merendona": {
+    "definition": "Merienda abundante o festiva.",
+    "synonyms": [
+      "merendola"
+    ],
+    "example": {
+      "word": "merendona",
+      "text": "Organizaron una merendona."
+    },
+    "exampleSynonym": {
+      "word": "merendola",
+      "text": "Organizaron una merendola."
+    }
+  },
+  "meretriz": {
+    "definition": "Mujer que tiene relaciones sexuales a cambio de dinero.",
+    "synonyms": [
+      "prostituta"
+    ],
+    "example": {
+      "word": "meretriz",
+      "text": "El relato habla de una meretriz."
+    },
+    "exampleSynonym": {
+      "word": "prostituta",
+      "text": "El relato habla de una prostituta."
+    }
+  },
+  "meridiana": {
+    "definition": "Línea que marca la dirección norte-sur desde un lugar.",
+    "synonyms": [
+      "línea norte-sur"
+    ],
+    "example": {
+      "word": "meridiana",
+      "text": "El mapa muestra la meridiana."
+    },
+    "exampleSynonym": {
+      "word": "línea norte-sur",
+      "text": "El mapa muestra la línea norte-sur."
+    }
+  },
+  "meridiano": {
+    "definition": "Línea imaginaria que une los polos de la Tierra.",
+    "synonyms": [
+      "línea de longitud"
+    ],
+    "example": {
+      "word": "meridiano",
+      "text": "El mapa marca un meridiano."
+    },
+    "exampleSynonym": {
+      "word": "línea de longitud",
+      "text": "El mapa marca una línea de longitud."
+    }
+  },
+  "meridional": {
+    "definition": "Que está al sur.",
+    "synonyms": [
+      "del sur"
+    ],
+    "example": {
+      "word": "meridional",
+      "text": "Visitó la región meridional."
+    },
+    "exampleSynonym": {
+      "word": "del sur",
+      "text": "Visitó la región del sur."
+    }
+  },
+  "merindad": {
+    "definition": "Territorio bajo la autoridad de un juez llamado merino.",
+    "synonyms": [
+      "demarcación del merino"
+    ],
+    "example": {
+      "word": "merindad",
+      "text": "El libro describe la merindad."
+    },
+    "exampleSynonym": {
+      "word": "demarcación del merino",
+      "text": "El libro describe la demarcación del merino."
+    }
+  },
+  "merino": {
+    "definition": "Oveja de una raza de lana fina y rizada.",
+    "synonyms": [
+      "oveja merina"
+    ],
+    "example": {
+      "word": "merino",
+      "text": "Cuidaban un merino en la finca."
+    },
+    "exampleSynonym": {
+      "word": "oveja merina",
+      "text": "Cuidaban una oveja merina en la finca."
+    }
+  },
+  "meristemo": {
+    "definition": "Tejido de las plantas donde se forman nuevas células.",
+    "synonyms": [
+      "tejido de crecimiento"
+    ],
+    "example": {
+      "word": "meristemo",
+      "text": "El dibujo señala el meristemo."
+    },
+    "exampleSynonym": {
+      "word": "tejido de crecimiento",
+      "text": "El dibujo señala el tejido de crecimiento."
+    }
+  },
+  "meritar": {
+    "definition": "Mencionar una norma o un hecho en un escrito jurídico.",
+    "synonyms": [
+      "citar"
+    ],
+    "example": {
+      "word": "meritar",
+      "text": "El documento debe meritar la norma."
+    },
+    "exampleSynonym": {
+      "word": "citar",
+      "text": "El documento debe citar la norma."
+    }
+  },
+  "merma": {
+    "definition": "Disminución de la cantidad, el tamaño o el valor.",
+    "synonyms": [
+      "disminución"
+    ],
+    "example": {
+      "word": "merma",
+      "text": "Hubo una merma de ingresos."
+    },
+    "exampleSynonym": {
+      "word": "disminución",
+      "text": "Hubo una disminución de ingresos."
+    }
+  },
+  "mesar": {
+    "definition": "Arrancar con las manos el pelo o la barba.",
+    "synonyms": [
+      "tirarse del pelo"
+    ],
+    "example": {
+      "word": "mesar",
+      "text": "El personaje se puso a mesar sus cabellos."
+    },
+    "exampleSynonym": {
+      "word": "tirarse del pelo",
+      "text": "El personaje se puso a tirarse del pelo."
+    }
+  },
+  "mesmerismo": {
+    "definition": "Antigua creencia en una fuerza natural capaz de curar.",
+    "synonyms": [
+      "doctrina de Mesmer"
+    ],
+    "example": {
+      "word": "mesmerismo",
+      "text": "El libro estudia el mesmerismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina de Mesmer",
+      "text": "El libro estudia la doctrina de Mesmer."
+    }
+  },
+  "mesosfera": {
+    "definition": "Capa de la atmósfera situada entre unos 50 y 80 kilómetros.",
+    "synonyms": [
+      "capa alta de la atmósfera"
+    ],
+    "example": {
+      "word": "mesosfera",
+      "text": "El dibujo muestra la mesosfera."
+    },
+    "exampleSynonym": {
+      "word": "capa alta de la atmósfera",
+      "text": "El dibujo muestra esta capa alta de la atmósfera."
+    }
+  },
+  "mesta": {
+    "definition": "Organización medieval de ganaderos de León y Castilla.",
+    "synonyms": [
+      "organización ganadera medieval"
+    ],
+    "example": {
+      "word": "Mesta",
+      "text": "El libro estudia la Mesta."
+    },
+    "exampleSynonym": {
+      "word": "organización ganadera medieval",
+      "text": "El libro estudia esta organización ganadera medieval."
+    }
+  },
+  "mesto": {
+    "definition": "Árbol nacido del cruce de una encina y un alcornoque.",
+    "synonyms": [
+      "árbol híbrido"
+    ],
+    "example": {
+      "word": "mesto",
+      "text": "Encontraron un mesto en el bosque."
+    },
+    "exampleSynonym": {
+      "word": "árbol híbrido",
+      "text": "Encontraron un árbol híbrido en el bosque."
+    }
+  },
+  "mesura": {
+    "definition": "Capacidad para actuar con moderación.",
+    "synonyms": [
+      "moderación"
+    ],
+    "example": {
+      "word": "mesura",
+      "text": "Respondió con mesura."
+    },
+    "exampleSynonym": {
+      "word": "moderación",
+      "text": "Respondió con moderación."
+    }
+  },
+  "metafisico": {
+    "definition": "Relacionado con el estudio filosófico de la realidad y la existencia.",
+    "synonyms": [
+      "sobre la existencia"
+    ],
+    "example": {
+      "word": "metafísica",
+      "text": "El texto plantea una cuestión metafísica."
+    },
+    "exampleSynonym": {
+      "word": "sobre la existencia",
+      "text": "El texto plantea una cuestión sobre la existencia."
+    }
+  },
+  "metafonia": {
+    "definition": "Cambio de una vocal por influencia de otra cercana.",
+    "synonyms": [
+      "cambio vocálico"
+    ],
+    "example": {
+      "word": "metafonía",
+      "text": "El curso explica la metafonía."
+    },
+    "exampleSynonym": {
+      "word": "cambio vocálico",
+      "text": "El curso explica el cambio vocálico."
+    }
+  },
+  "metaforico": {
+    "definition": "Que expresa algo mediante una comparación sin usar como.",
+    "synonyms": [
+      "figurado"
+    ],
+    "example": {
+      "word": "metafórico",
+      "text": "La frase tiene un sentido metafórico."
+    },
+    "exampleSynonym": {
+      "word": "figurado",
+      "text": "La frase tiene un sentido figurado."
+    }
+  },
+  "metagoge": {
+    "definition": "Dar a objetos acciones o sensaciones propias de seres vivos.",
+    "synonyms": [
+      "personificación parcial"
+    ],
+    "example": {
+      "word": "metagoge",
+      "text": "El poema contiene una metagoge."
+    },
+    "exampleSynonym": {
+      "word": "personificación parcial",
+      "text": "El poema contiene una personificación parcial."
+    }
+  },
+  "metalifero": {
+    "definition": "Que contiene metal.",
+    "synonyms": [
+      "rica en metal"
+    ],
+    "example": {
+      "word": "metalífera",
+      "text": "La roca es metalífera."
+    },
+    "exampleSynonym": {
+      "word": "rica en metal",
+      "text": "La roca es rica en metal."
+    }
+  },
+  "metalinguistico": {
+    "definition": "Relacionado con usar el lenguaje para hablar del propio lenguaje.",
+    "synonyms": [
+      "sobre el lenguaje mismo"
+    ],
+    "example": {
+      "word": "metalingüística",
+      "text": "El texto incluye una reflexión metalingüística."
+    },
+    "exampleSynonym": {
+      "word": "sobre el lenguaje mismo",
+      "text": "El texto incluye una reflexión sobre el lenguaje mismo."
+    }
+  },
+  "metalisteria": {
+    "definition": "Arte de trabajar metales para hacer objetos.",
+    "synonyms": [
+      "trabajo artístico con metal"
+    ],
+    "example": {
+      "word": "metalistería",
+      "text": "Aprende metalistería en el taller."
+    },
+    "exampleSynonym": {
+      "word": "trabajo artístico con metal",
+      "text": "Aprende trabajo artístico con metal en el taller."
+    }
+  },
+  "metalla": {
+    "definition": "Trocitos de oro usados para reparar un dorado.",
+    "synonyms": [
+      "pequeños trozos de oro"
+    ],
+    "example": {
+      "word": "metalla",
+      "text": "El artesano usó metalla."
+    },
+    "exampleSynonym": {
+      "word": "pequeños trozos de oro",
+      "text": "El artesano usó pequeños trozos de oro."
+    }
+  },
+  "metalurgia": {
+    "definition": "Técnicas para extraer y preparar metales.",
+    "synonyms": [
+      "extracción y tratamiento de metales"
+    ],
+    "example": {
+      "word": "metalurgia",
+      "text": "Estudia metalurgia."
+    },
+    "exampleSynonym": {
+      "word": "extracción y tratamiento de metales",
+      "text": "Estudia la extracción y tratamiento de metales."
+    }
+  },
+  "metalurgico": {
+    "definition": "Relacionado con la extracción y el tratamiento de metales.",
+    "synonyms": [
+      "de la metalurgia"
+    ],
+    "example": {
+      "word": "metalúrgica",
+      "text": "Visitó una planta metalúrgica."
+    },
+    "exampleSynonym": {
+      "word": "de la metalurgia",
+      "text": "Visitó una planta de la metalurgia."
+    }
+  },
+  "metamorfismo": {
+    "definition": "Cambio que sufre una roca después de formarse.",
+    "synonyms": [
+      "transformación de rocas"
+    ],
+    "example": {
+      "word": "metamorfismo",
+      "text": "El curso explica el metamorfismo."
+    },
+    "exampleSynonym": {
+      "word": "transformación de rocas",
+      "text": "El curso explica la transformación de rocas."
+    }
+  },
+  "metaplasmo": {
+    "definition": "Cambio de los sonidos de una palabra.",
+    "synonyms": [
+      "cambio de sonidos"
+    ],
+    "example": {
+      "word": "metaplasmo",
+      "text": "El ejemplo muestra un metaplasmo."
+    },
+    "exampleSynonym": {
+      "word": "cambio de sonidos",
+      "text": "El ejemplo muestra un cambio de sonidos."
+    }
+  },
+  "metapsiquica": {
+    "definition": "Estudio de supuestos fenómenos mentales o físicos extraordinarios.",
+    "synonyms": [
+      "estudio de fenómenos inexplicados"
+    ],
+    "example": {
+      "word": "metapsíquica",
+      "text": "El libro trata de metapsíquica."
+    },
+    "exampleSynonym": {
+      "word": "estudio de fenómenos inexplicados",
+      "text": "El libro trata del estudio de fenómenos inexplicados."
+    }
+  },
+  "metastasico": {
+    "definition": "Relacionado con la extensión del cáncer a otros órganos.",
+    "synonyms": [
+      "de la metástasis"
+    ],
+    "example": {
+      "word": "metastásico",
+      "text": "El informe describe un cambio metastásico."
+    },
+    "exampleSynonym": {
+      "word": "de la metástasis",
+      "text": "El informe describe un cambio de la metástasis."
+    }
+  },
+  "metatarso": {
+    "definition": "Parte del pie entre el tobillo y los dedos.",
+    "synonyms": [
+      "parte media del pie"
+    ],
+    "example": {
+      "word": "metatarso",
+      "text": "El dibujo señala el metatarso."
+    },
+    "exampleSynonym": {
+      "word": "parte media del pie",
+      "text": "El dibujo señala la parte media del pie."
+    }
+  },
+  "meteco": {
+    "definition": "Extranjero residente en la antigua Atenas sin ciudadanía.",
+    "synonyms": [
+      "residente sin ciudadanía"
+    ],
+    "example": {
+      "word": "meteco",
+      "text": "El texto habla de un meteco."
+    },
+    "exampleSynonym": {
+      "word": "residente sin ciudadanía",
+      "text": "El texto habla de un residente sin ciudadanía."
+    }
+  },
+  "meticulosidad": {
+    "definition": "Atención cuidadosa a cada detalle.",
+    "synonyms": [
+      "atención minuciosa"
+    ],
+    "example": {
+      "word": "meticulosidad",
+      "text": "Trabajó con meticulosidad."
+    },
+    "exampleSynonym": {
+      "word": "atención minuciosa",
+      "text": "Trabajó con atención minuciosa."
+    }
+  },
+  "metodologico": {
+    "definition": "Relacionado con los métodos de un estudio.",
+    "synonyms": [
+      "de los métodos"
+    ],
+    "example": {
+      "word": "metodológico",
+      "text": "Revisó el apartado metodológico."
+    },
+    "exampleSynonym": {
+      "word": "de los métodos",
+      "text": "Revisó el apartado de los métodos."
+    }
+  },
+  "metonimia": {
+    "definition": "Nombrar algo con el nombre de otra cosa relacionada.",
+    "synonyms": [
+      "nombre relacionado"
+    ],
+    "example": {
+      "word": "metonimia",
+      "text": "El poema usa una metonimia."
+    },
+    "exampleSynonym": {
+      "word": "nombre relacionado",
+      "text": "El poema usa un nombre relacionado."
+    }
+  },
+  "metonimico": {
+    "definition": "Relacionado con nombrar algo mediante otra cosa vinculada.",
+    "synonyms": [
+      "de la metonimia"
+    ],
+    "example": {
+      "word": "metonímico",
+      "text": "Analizó el recurso metonímico."
+    },
+    "exampleSynonym": {
+      "word": "de la metonimia",
+      "text": "Analizó el recurso de la metonimia."
+    }
+  },
+  "metrologia": {
+    "definition": "Estudio de las medidas y de cómo se realizan.",
+    "synonyms": [
+      "ciencia de las medidas"
+    ],
+    "example": {
+      "word": "metrología",
+      "text": "Estudia metrología."
+    },
+    "exampleSynonym": {
+      "word": "ciencia de las medidas",
+      "text": "Estudia la ciencia de las medidas."
+    }
+  },
+  "mezclilla": {
+    "definition": "Tela resistente usada para hacer pantalones vaqueros.",
+    "synonyms": [
+      "tela vaquera"
+    ],
+    "example": {
+      "word": "mezclilla",
+      "text": "Compró una chaqueta de mezclilla."
+    },
+    "exampleSynonym": {
+      "word": "tela vaquera",
+      "text": "Compró una chaqueta de tela vaquera."
+    }
+  },
+  "mezzo": {
+    "definition": "Cantante cuya voz queda entre las graves y las agudas.",
+    "synonyms": [
+      "cantante de voz media"
+    ],
+    "example": {
+      "word": "mezzo",
+      "text": "La mezzo cantó el aria."
+    },
+    "exampleSynonym": {
+      "word": "cantante de voz media",
+      "text": "La cantante de voz media cantó el aria."
+    }
+  },
+  "miaja": {
+    "definition": "Pedacito de pan que se desprende.",
+    "synonyms": [
+      "miga pequeña"
+    ],
+    "example": {
+      "word": "miaja",
+      "text": "Quedó una miaja en la mesa."
+    },
+    "exampleSynonym": {
+      "word": "miga pequeña",
+      "text": "Quedó una miga pequeña en la mesa."
+    }
+  },
+  "miasma": {
+    "definition": "Aire que antiguamente se creía dañino para la salud.",
+    "synonyms": [
+      "emanación malsana"
+    ],
+    "example": {
+      "word": "miasma",
+      "text": "El texto antiguo menciona un miasma."
+    },
+    "exampleSynonym": {
+      "word": "emanación malsana",
+      "text": "El texto antiguo menciona una emanación malsana."
+    }
+  },
+  "miccionar": {
+    "definition": "Expulsar la orina del cuerpo.",
+    "synonyms": [
+      "orinar"
+    ],
+    "example": {
+      "word": "miccionar",
+      "text": "Necesitaba miccionar."
+    },
+    "exampleSynonym": {
+      "word": "orinar",
+      "text": "Necesitaba orinar."
+    }
+  },
+  "microcefalia": {
+    "definition": "Tamaño de cabeza mucho menor de lo esperado para la edad.",
+    "synonyms": [
+      "cabeza de tamaño reducido"
+    ],
+    "example": {
+      "word": "microcefalia",
+      "text": "El informe menciona la microcefalia."
+    },
+    "exampleSynonym": {
+      "word": "cabeza de tamaño reducido",
+      "text": "El informe describe una cabeza de tamaño reducido."
+    }
+  },
+  "microfaradio": {
+    "definition": "Unidad de capacidad eléctrica igual a una millonésima de faradio.",
+    "synonyms": [
+      "una millonésima de faradio"
+    ],
+    "example": {
+      "word": "microfaradio",
+      "text": "La medida es un microfaradio."
+    },
+    "exampleSynonym": {
+      "word": "una millonésima de faradio",
+      "text": "La medida es una millonésima de faradio."
+    }
+  },
+  "mies": {
+    "definition": "Cereal del que se obtiene grano para hacer pan.",
+    "synonyms": [
+      "cereal para hacer pan"
+    ],
+    "example": {
+      "word": "mies",
+      "text": "La mies crecía en el campo."
+    },
+    "exampleSynonym": {
+      "word": "cereal para hacer pan",
+      "text": "El cereal para hacer pan crecía en el campo."
+    }
+  },
+  "migar": {
+    "definition": "Partir el pan en trozos muy pequeños.",
+    "synonyms": [
+      "hacer migas"
+    ],
+    "example": {
+      "word": "migar",
+      "text": "Va a migar el pan."
+    },
+    "exampleSynonym": {
+      "word": "hacer migas",
+      "text": "Va a hacer migas con el pan."
+    }
+  },
+  "milagrero": {
+    "definition": "Que cree que hechos naturales son milagros.",
+    "synonyms": [
+      "crédulo ante los milagros"
+    ],
+    "example": {
+      "word": "milagrero",
+      "text": "Lo consideraban milagrero."
+    },
+    "exampleSynonym": {
+      "word": "crédulo ante los milagros",
+      "text": "Lo consideraban crédulo ante los milagros."
+    }
+  },
+  "miliamperio": {
+    "definition": "Unidad de corriente eléctrica igual a una milésima de amperio.",
+    "synonyms": [
+      "una milésima de amperio"
+    ],
+    "example": {
+      "word": "miliamperio",
+      "text": "La medida es un miliamperio."
+    },
+    "exampleSynonym": {
+      "word": "una milésima de amperio",
+      "text": "La medida es una milésima de amperio."
+    }
+  },
+  "milimetrico": {
+    "definition": "Hecho con mucha precisión y atención a los detalles.",
+    "synonyms": [
+      "minucioso"
+    ],
+    "example": {
+      "word": "milimétrico",
+      "text": "Hizo un trabajo milimétrico."
+    },
+    "exampleSynonym": {
+      "word": "minucioso",
+      "text": "Hizo un trabajo minucioso."
+    }
+  },
+  "mimar": {
+    "definition": "Tratar a alguien con mucho cariño y atención.",
+    "synonyms": [
+      "favorecer"
+    ],
+    "example": {
+      "word": "mimar",
+      "text": "Le gusta mimar a sus nietos."
+    },
+    "exampleSynonym": {
+      "word": "favorecer",
+      "text": "Le gusta favorecer a sus nietos."
+    }
+  },
+  "mimbrera": {
+    "definition": "Sauce de ramas flexibles usadas para tejer cestos.",
+    "synonyms": [
+      "sauce"
+    ],
+    "example": {
+      "word": "mimbrera",
+      "text": "La mimbrera crece junto al río."
+    },
+    "exampleSynonym": {
+      "word": "sauce",
+      "text": "El sauce crece junto al río."
+    }
+  },
+  "mimeografiar": {
+    "definition": "Hacer copias de un texto con un mimeógrafo.",
+    "synonyms": [
+      "multicopiar textos"
+    ],
+    "example": {
+      "word": "mimeografiar",
+      "text": "Aprendió a mimeografiar textos."
+    },
+    "exampleSynonym": {
+      "word": "multicopiar textos",
+      "text": "Aprendió a multicopiar textos."
+    }
+  },
+  "mimeografo": {
+    "definition": "Máquina que hace copias mediante una plantilla entintada.",
+    "synonyms": [
+      "multicopista"
+    ],
+    "example": {
+      "word": "mimeógrafo",
+      "text": "El museo muestra un mimeógrafo."
+    },
+    "exampleSynonym": {
+      "word": "multicopista",
+      "text": "El museo muestra un multicopista."
+    }
+  },
+  "mimesis": {
+    "definition": "Imitación de la naturaleza en el arte.",
+    "synonyms": [
+      "imitación artística"
+    ],
+    "example": {
+      "word": "mímesis",
+      "text": "El curso estudia la mímesis."
+    },
+    "exampleSynonym": {
+      "word": "imitación artística",
+      "text": "El curso estudia la imitación artística."
+    }
+  }
+}
