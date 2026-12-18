@@ -255162,9 +255162,7 @@
   },
   {
     "entry": "parne",
-    "remove": [
-      "plata"
-    ],
+    "remove": [],
     "set": {
       "definition": "Dinero. Se usa en conversaciones informales.",
       "synonyms": [
