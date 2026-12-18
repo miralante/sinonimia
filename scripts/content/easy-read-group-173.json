@@ -1,0 +1,1402 @@
+{
+  "reponer": {
+    "definition": "Volver a poner algo en su lugar o estado anterior.",
+    "synonyms": [
+      "restablecer"
+    ],
+    "example": {
+      "word": "reponer",
+      "text": "Hay que reponer las existencias."
+    },
+    "exampleSynonym": {
+      "word": "restablecer",
+      "text": "Hay que restablecer las existencias."
+    }
+  },
+  "reportar": {
+    "definition": "Producir una ventaja o una pérdida.",
+    "synonyms": [
+      "producir"
+    ],
+    "example": {
+      "word": "reportar",
+      "text": "El cambio puede reportar beneficios."
+    },
+    "exampleSynonym": {
+      "word": "producir",
+      "text": "El cambio puede producir beneficios."
+    }
+  },
+  "reporte": {
+    "definition": "Noticia o informe que comunica información sobre algo.",
+    "synonyms": [
+      "informe"
+    ],
+    "example": {
+      "word": "reporte",
+      "text": "Leyó el reporte del día."
+    },
+    "exampleSynonym": {
+      "word": "informe",
+      "text": "Leyó el informe del día."
+    }
+  },
+  "representar": {
+    "definition": "Formar en la mente una imagen de algo.",
+    "synonyms": [
+      "imaginar"
+    ],
+    "example": {
+      "word": "representar",
+      "text": "Intentó representar la escena."
+    },
+    "exampleSynonym": {
+      "word": "imaginar",
+      "text": "Intentó imaginar la escena."
+    }
+  },
+  "repuesto": {
+    "definition": "Que ha recuperado las fuerzas.",
+    "synonyms": [
+      "recuperado"
+    ],
+    "example": {
+      "word": "repuesto",
+      "text": "Se sintió repuesto tras descansar."
+    },
+    "exampleSynonym": {
+      "word": "recuperado",
+      "text": "Se sintió recuperado tras descansar."
+    }
+  },
+  "resbaladizo": {
+    "definition": "Que hace resbalar con facilidad.",
+    "synonyms": [
+      "deslizante"
+    ],
+    "example": {
+      "word": "resbaladizo",
+      "text": "El suelo está resbaladizo."
+    },
+    "exampleSynonym": {
+      "word": "deslizante",
+      "text": "El suelo está deslizante."
+    }
+  },
+  "residual": {
+    "definition": "Relacionado con lo que queda de un proceso.",
+    "synonyms": [
+      "sobrante"
+    ],
+    "example": {
+      "word": "residual",
+      "text": "Aprovecharon el calor residual."
+    },
+    "exampleSynonym": {
+      "word": "sobrante",
+      "text": "Aprovecharon el calor sobrante."
+    }
+  },
+  "resistente": {
+    "definition": "Que soporta bien un esfuerzo o una dificultad.",
+    "synonyms": [
+      "tenaz"
+    ],
+    "example": {
+      "word": "resistente",
+      "text": "Es una persona resistente."
+    },
+    "exampleSynonym": {
+      "word": "tenaz",
+      "text": "Es una persona tenaz."
+    }
+  },
+  "respaldo": {
+    "definition": "Parte del asiento que sostiene la espalda.",
+    "synonyms": [
+      "apoyo para la espalda"
+    ],
+    "example": {
+      "word": "respaldo",
+      "text": "Ajustó el respaldo de la silla."
+    },
+    "exampleSynonym": {
+      "word": "apoyo para la espalda",
+      "text": "Ajustó el apoyo para la espalda de la silla."
+    }
+  },
+  "respetar": {
+    "definition": "Tratar a alguien con consideración.",
+    "synonyms": [
+      "valorar"
+    ],
+    "example": {
+      "word": "respetar",
+      "text": "Debemos respetar sus opiniones."
+    },
+    "exampleSynonym": {
+      "word": "valorar",
+      "text": "Debemos valorar sus opiniones."
+    }
+  },
+  "resplandeciente": {
+    "definition": "Que brilla con mucha luz.",
+    "synonyms": [
+      "brillante"
+    ],
+    "example": {
+      "word": "resplandeciente",
+      "text": "El cielo estaba resplandeciente."
+    },
+    "exampleSynonym": {
+      "word": "brillante",
+      "text": "El cielo estaba brillante."
+    }
+  },
+  "restablecer": {
+    "definition": "Volver a poner algo en su estado anterior.",
+    "synonyms": [
+      "restaurar"
+    ],
+    "example": {
+      "word": "restablecer",
+      "text": "Van a restablecer el servicio."
+    },
+    "exampleSynonym": {
+      "word": "restaurar",
+      "text": "Van a restaurar el servicio."
+    }
+  },
+  "restringir": {
+    "definition": "Limitar la cantidad o el alcance de algo.",
+    "synonyms": [
+      "limitar"
+    ],
+    "example": {
+      "word": "restringir",
+      "text": "Decidieron restringir el acceso."
+    },
+    "exampleSynonym": {
+      "word": "limitar",
+      "text": "Decidieron limitar el acceso."
+    }
+  },
+  "resumen": {
+    "definition": "Texto breve que recoge las ideas principales de otro.",
+    "synonyms": [
+      "síntesis"
+    ],
+    "example": {
+      "word": "resumen",
+      "text": "Escribió un resumen del libro."
+    },
+    "exampleSynonym": {
+      "word": "síntesis",
+      "text": "Escribió una síntesis del libro."
+    }
+  },
+  "retar": {
+    "definition": "Invitar a alguien a competir o enfrentarse.",
+    "synonyms": [
+      "desafiar"
+    ],
+    "example": {
+      "word": "retar",
+      "text": "Quiso retar a su rival."
+    },
+    "exampleSynonym": {
+      "word": "desafiar",
+      "text": "Quiso desafiar a su rival."
+    }
+  },
+  "retener": {
+    "definition": "Impedir que algo salga o se mueva.",
+    "synonyms": [
+      "contener"
+    ],
+    "example": {
+      "word": "retener",
+      "text": "La pared ayuda a retener el agua."
+    },
+    "exampleSynonym": {
+      "word": "contener",
+      "text": "La pared ayuda a contener el agua."
+    }
+  },
+  "reticente": {
+    "definition": "Que evita decir algo que podría comunicar.",
+    "synonyms": [
+      "reservado"
+    ],
+    "example": {
+      "word": "reticente",
+      "text": "Se mostró reticente al hablar."
+    },
+    "exampleSynonym": {
+      "word": "reservado",
+      "text": "Se mostró reservado al hablar."
+    }
+  },
+  "retrasar": {
+    "definition": "Hacer que algo ocurra más tarde.",
+    "synonyms": [
+      "demorar"
+    ],
+    "example": {
+      "word": "retrasar",
+      "text": "La lluvia puede retrasar la salida."
+    },
+    "exampleSynonym": {
+      "word": "demorar",
+      "text": "La lluvia puede demorar la salida."
+    }
+  },
+  "reuma": {
+    "definition": "Nombre común de varias dolencias que afectan las articulaciones.",
+    "synonyms": [
+      "reumatismo"
+    ],
+    "example": {
+      "word": "reuma",
+      "text": "Se queja del reuma."
+    },
+    "exampleSynonym": {
+      "word": "reumatismo",
+      "text": "Se queja del reumatismo."
+    }
+  },
+  "reverso": {
+    "definition": "Lado de algo opuesto a su cara principal.",
+    "synonyms": [
+      "lado opuesto"
+    ],
+    "example": {
+      "word": "reverso",
+      "text": "Escribió en el reverso de la hoja."
+    },
+    "exampleSynonym": {
+      "word": "lado opuesto",
+      "text": "Escribió en el lado opuesto de la hoja."
+    }
+  },
+  "ribera": {
+    "definition": "Orilla o terreno junto a un río o lago.",
+    "synonyms": [
+      "orilla"
+    ],
+    "example": {
+      "word": "ribera",
+      "text": "Pasearon por la ribera del río."
+    },
+    "exampleSynonym": {
+      "word": "orilla",
+      "text": "Pasearon por la orilla del río."
+    }
+  },
+  "rigidez": {
+    "definition": "Dificultad para doblarse o cambiar de forma.",
+    "synonyms": [
+      "inflexibilidad"
+    ],
+    "example": {
+      "word": "rigidez",
+      "text": "Notó la rigidez del material."
+    },
+    "exampleSynonym": {
+      "word": "inflexibilidad",
+      "text": "Notó la inflexibilidad del material."
+    }
+  },
+  "rigor": {
+    "definition": "Exigencia de cumplir normas de manera estricta.",
+    "synonyms": [
+      "severidad"
+    ],
+    "example": {
+      "word": "rigor",
+      "text": "Aplicó la norma con rigor."
+    },
+    "exampleSynonym": {
+      "word": "severidad",
+      "text": "Aplicó la norma con severidad."
+    }
+  },
+  "rimel": {
+    "definition": "Producto que se aplica a las pestañas para oscurecerlas.",
+    "synonyms": [
+      "máscara de pestañas"
+    ],
+    "example": {
+      "word": "rímel",
+      "text": "Se puso rímel."
+    },
+    "exampleSynonym": {
+      "word": "máscara de pestañas",
+      "text": "Se puso máscara de pestañas."
+    }
+  },
+  "rival": {
+    "definition": "Que compite con otra persona o grupo.",
+    "synonyms": [
+      "adversario"
+    ],
+    "example": {
+      "word": "rival",
+      "text": "Ganó a su rival."
+    },
+    "exampleSynonym": {
+      "word": "adversario",
+      "text": "Ganó a su adversario."
+    }
+  },
+  "rivera": {
+    "definition": "Arroyo pequeño.",
+    "synonyms": [
+      "arroyo"
+    ],
+    "example": {
+      "word": "rivera",
+      "text": "La rivera cruza el valle."
+    },
+    "exampleSynonym": {
+      "word": "arroyo",
+      "text": "El arroyo cruza el valle."
+    }
+  },
+  "roce": {
+    "definition": "Contacto entre superficies que se frotan.",
+    "synonyms": [
+      "fricción"
+    ],
+    "example": {
+      "word": "roce",
+      "text": "El roce produjo calor."
+    },
+    "exampleSynonym": {
+      "word": "fricción",
+      "text": "La fricción produjo calor."
+    }
+  },
+  "rocha": {
+    "definition": "Cautela o sospecha al tratar algo.",
+    "synonyms": [
+      "recelo"
+    ],
+    "example": {
+      "word": "rocha",
+      "text": "Miró la propuesta con rocha."
+    },
+    "exampleSynonym": {
+      "word": "recelo",
+      "text": "Miró la propuesta con recelo."
+    }
+  },
+  "rocio": {
+    "definition": "Gotas de agua que se forman de noche sobre superficies frías.",
+    "synonyms": [
+      "gotas de rocío"
+    ],
+    "example": {
+      "word": "rocío",
+      "text": "La hierba amaneció con rocío."
+    },
+    "exampleSynonym": {
+      "word": "gotas de rocío",
+      "text": "La hierba amaneció cubierta de gotas de rocío."
+    }
+  },
+  "rodaja": {
+    "definition": "Pieza plana y redonda que se corta de algo.",
+    "synonyms": [
+      "pieza circular"
+    ],
+    "example": {
+      "word": "rodaja",
+      "text": "Cortó una rodaja de limón."
+    },
+    "exampleSynonym": {
+      "word": "pieza circular",
+      "text": "Cortó una pieza circular de limón."
+    }
+  },
+  "rodar": {
+    "definition": "Girar sobre una superficie mientras se avanza.",
+    "synonyms": [
+      "dar vueltas"
+    ],
+    "example": {
+      "word": "rodar",
+      "text": "La pelota empezó a rodar."
+    },
+    "exampleSynonym": {
+      "word": "dar vueltas",
+      "text": "La pelota empezó a dar vueltas."
+    }
+  },
+  "rodear": {
+    "definition": "Estar situado alrededor de algo.",
+    "synonyms": [
+      "circundan"
+    ],
+    "example": {
+      "word": "rodean",
+      "text": "Los árboles rodean la casa."
+    },
+    "exampleSynonym": {
+      "word": "circundan",
+      "text": "Los árboles circundan la casa."
+    }
+  },
+  "rodillo": {
+    "definition": "Cilindro que gira para mover o apretar materiales.",
+    "synonyms": [
+      "cilindro"
+    ],
+    "example": {
+      "word": "rodillo",
+      "text": "La máquina usa un rodillo."
+    },
+    "exampleSynonym": {
+      "word": "cilindro",
+      "text": "La máquina usa un cilindro."
+    }
+  },
+  "rol": {
+    "definition": "Función que alguien cumple en una situación.",
+    "synonyms": [
+      "papel"
+    ],
+    "example": {
+      "word": "rol",
+      "text": "Tuvo un rol importante."
+    },
+    "exampleSynonym": {
+      "word": "papel",
+      "text": "Tuvo un papel importante."
+    }
+  },
+  "ronoso": {
+    "definition": "Muy sucio o cubierto de mugre.",
+    "synonyms": [
+      "mugriento"
+    ],
+    "example": {
+      "word": "roñoso",
+      "text": "El suelo estaba roñoso."
+    },
+    "exampleSynonym": {
+      "word": "mugriento",
+      "text": "El suelo estaba mugriento."
+    }
+  },
+  "roque": {
+    "definition": "Pieza de ajedrez que se mueve en línea recta.",
+    "synonyms": [
+      "torre de ajedrez"
+    ],
+    "example": {
+      "word": "roque",
+      "text": "El texto menciona el roque."
+    },
+    "exampleSynonym": {
+      "word": "torre de ajedrez",
+      "text": "El texto menciona la torre de ajedrez."
+    }
+  },
+  "rosada": {
+    "definition": "Capa de rocío congelado sobre una superficie.",
+    "synonyms": [
+      "escarcha"
+    ],
+    "example": {
+      "word": "rosada",
+      "text": "La rosada cubría la hierba."
+    },
+    "exampleSynonym": {
+      "word": "escarcha",
+      "text": "La escarcha cubría la hierba."
+    }
+  },
+  "rositas": {
+    "definition": "Granos de maíz que se abren al calentarse.",
+    "synonyms": [
+      "palomitas"
+    ],
+    "example": {
+      "word": "rositas",
+      "text": "Preparó rositas para la película."
+    },
+    "exampleSynonym": {
+      "word": "palomitas",
+      "text": "Preparó palomitas para la película."
+    }
+  },
+  "rostro": {
+    "definition": "Parte delantera de la cabeza, desde la frente hasta la barbilla.",
+    "synonyms": [
+      "cara"
+    ],
+    "example": {
+      "word": "rostro",
+      "text": "Le cambió el rostro."
+    },
+    "exampleSynonym": {
+      "word": "cara",
+      "text": "Le cambió la cara."
+    }
+  },
+  "rotar": {
+    "definition": "Girar alrededor de un eje.",
+    "synonyms": [
+      "girar"
+    ],
+    "example": {
+      "word": "rotar",
+      "text": "La rueda empezó a rotar."
+    },
+    "exampleSynonym": {
+      "word": "girar",
+      "text": "La rueda empezó a girar."
+    }
+  },
+  "rotundo": {
+    "definition": "Que expresa algo con firmeza y sin dudas.",
+    "synonyms": [
+      "tajante"
+    ],
+    "example": {
+      "word": "rotundo",
+      "text": "Dio un no rotundo."
+    },
+    "exampleSynonym": {
+      "word": "tajante",
+      "text": "Dio un no tajante."
+    }
+  },
+  "rotura": {
+    "definition": "Daño que aparece cuando algo se rompe.",
+    "synonyms": [
+      "ruptura"
+    ],
+    "example": {
+      "word": "rotura",
+      "text": "La rotura del tubo causó una fuga."
+    },
+    "exampleSynonym": {
+      "word": "ruptura",
+      "text": "La ruptura del tubo causó una fuga."
+    }
+  },
+  "rubio": {
+    "definition": "De color amarillo dorado, sobre todo el cabello.",
+    "synonyms": [
+      "de cabello claro"
+    ],
+    "example": {
+      "word": "rubio",
+      "text": "Era un niño rubio."
+    },
+    "exampleSynonym": {
+      "word": "de cabello claro",
+      "text": "Era un niño de cabello claro."
+    }
+  },
+  "rubor": {
+    "definition": "Enrojecimiento de la cara por emoción o calor.",
+    "synonyms": [
+      "sonrojo"
+    ],
+    "example": {
+      "word": "rubor",
+      "text": "Sintió un rubor en la cara."
+    },
+    "exampleSynonym": {
+      "word": "sonrojo",
+      "text": "Sintió un sonrojo en la cara."
+    }
+  },
+  "rudo": {
+    "definition": "Tosco o poco delicado.",
+    "synonyms": [
+      "tosco"
+    ],
+    "example": {
+      "word": "rudo",
+      "text": "Tenía un trato rudo."
+    },
+    "exampleSynonym": {
+      "word": "tosco",
+      "text": "Tenía un trato tosco."
+    }
+  },
+  "ruedo": {
+    "definition": "Espacio circular que rodea algo.",
+    "synonyms": [
+      "espacio circular"
+    ],
+    "example": {
+      "word": "ruedo",
+      "text": "Entró en el ruedo."
+    },
+    "exampleSynonym": {
+      "word": "espacio circular",
+      "text": "Entró en el espacio circular."
+    }
+  },
+  "ruego": {
+    "definition": "Petición insistente para conseguir algo.",
+    "synonyms": [
+      "súplica"
+    ],
+    "example": {
+      "word": "ruego",
+      "text": "Atendió su ruego."
+    },
+    "exampleSynonym": {
+      "word": "súplica",
+      "text": "Atendió su súplica."
+    }
+  },
+  "rugido": {
+    "definition": "Sonido fuerte y áspero de algunos animales.",
+    "synonyms": [
+      "bramido"
+    ],
+    "example": {
+      "word": "rugido",
+      "text": "Oyó el rugido a lo lejos."
+    },
+    "exampleSynonym": {
+      "word": "bramido",
+      "text": "Oyó el bramido a lo lejos."
+    }
+  },
+  "rugir": {
+    "definition": "Emitir un sonido fuerte y áspero.",
+    "synonyms": [
+      "bramar"
+    ],
+    "example": {
+      "word": "rugir",
+      "text": "El animal empezó a rugir."
+    },
+    "exampleSynonym": {
+      "word": "bramar",
+      "text": "El animal empezó a bramar."
+    }
+  },
+  "ruina": {
+    "definition": "Destrucción o deterioro grave de algo.",
+    "synonyms": [
+      "destrucción"
+    ],
+    "example": {
+      "word": "ruina",
+      "text": "El incendio causó la ruina del edificio."
+    },
+    "exampleSynonym": {
+      "word": "destrucción",
+      "text": "El incendio causó la destrucción del edificio."
+    }
+  },
+  "rural": {
+    "definition": "Relacionado con el campo y sus habitantes.",
+    "synonyms": [
+      "campestre"
+    ],
+    "example": {
+      "word": "rural",
+      "text": "Visitó una zona rural."
+    },
+    "exampleSynonym": {
+      "word": "campestre",
+      "text": "Visitó una zona campestre."
+    }
+  },
+  "sabatico": {
+    "definition": "Relacionado con el sábado o el sabbat.",
+    "synonyms": [
+      "sabatino"
+    ],
+    "example": {
+      "word": "sabático",
+      "text": "El texto menciona el descanso sabático."
+    },
+    "exampleSynonym": {
+      "word": "sabatino",
+      "text": "El texto menciona el descanso sabatino."
+    }
+  },
+  "sacerdocio": {
+    "definition": "Cargo de quien es sacerdote.",
+    "synonyms": [
+      "cargo de sacerdote"
+    ],
+    "example": {
+      "word": "sacerdocio",
+      "text": "Decidió dedicar su vida al sacerdocio."
+    },
+    "exampleSynonym": {
+      "word": "cargo de sacerdote",
+      "text": "Decidió dedicar su vida al cargo de sacerdote."
+    }
+  },
+  "sacrilegio": {
+    "definition": "Falta de respeto hacia algo sagrado.",
+    "synonyms": [
+      "profanación"
+    ],
+    "example": {
+      "word": "sacrilegio",
+      "text": "El relato habla de un sacrilegio."
+    },
+    "exampleSynonym": {
+      "word": "profanación",
+      "text": "El relato habla de una profanación."
+    }
+  },
+  "sacristia": {
+    "definition": "Cuarto de una iglesia donde se guardan objetos religiosos.",
+    "synonyms": [
+      "cuarto de la iglesia"
+    ],
+    "example": {
+      "word": "sacristía",
+      "text": "Entró en la sacristía."
+    },
+    "exampleSynonym": {
+      "word": "cuarto de la iglesia",
+      "text": "Entró en el cuarto de la iglesia."
+    }
+  },
+  "sadico": {
+    "definition": "Relacionado con el placer que alguien siente al causar sufrimiento.",
+    "synonyms": [
+      "cruel"
+    ],
+    "example": {
+      "word": "sádica",
+      "text": "Describió una actitud sádica."
+    },
+    "exampleSynonym": {
+      "word": "cruel",
+      "text": "Describió una actitud cruel."
+    }
+  },
+  "sagaz": {
+    "definition": "Que entiende pronto una situación y prevé lo que puede pasar.",
+    "synonyms": [
+      "perspicaz"
+    ],
+    "example": {
+      "word": "sagaz",
+      "text": "Hizo una observación sagaz."
+    },
+    "exampleSynonym": {
+      "word": "perspicaz",
+      "text": "Hizo una observación perspicaz."
+    }
+  },
+  "sake": {
+    "definition": "Bebida japonesa que se elabora al fermentar arroz.",
+    "synonyms": [
+      "bebida de arroz fermentado"
+    ],
+    "example": {
+      "word": "sake",
+      "text": "Sirvieron sake en la cena."
+    },
+    "exampleSynonym": {
+      "word": "bebida de arroz fermentado",
+      "text": "Sirvieron una bebida de arroz fermentado en la cena."
+    }
+  },
+  "salero": {
+    "definition": "Gracia y soltura al hablar, bailar o actuar.",
+    "synonyms": [
+      "gracia"
+    ],
+    "example": {
+      "word": "salero",
+      "text": "Bailó con salero."
+    },
+    "exampleSynonym": {
+      "word": "gracia",
+      "text": "Bailó con gracia."
+    }
+  },
+  "salmo": {
+    "definition": "Canto de alabanza a Dios que aparece en la Biblia.",
+    "synonyms": [
+      "canto de alabanza"
+    ],
+    "example": {
+      "word": "salmo",
+      "text": "Leyó un salmo."
+    },
+    "exampleSynonym": {
+      "word": "canto de alabanza",
+      "text": "Leyó un canto de alabanza."
+    }
+  },
+  "salve": {
+    "definition": "Saludo que se usa sobre todo en textos literarios.",
+    "synonyms": [
+      "Hola"
+    ],
+    "example": {
+      "word": "Salve",
+      "text": "El personaje dijo: «¡Salve!»."
+    },
+    "exampleSynonym": {
+      "word": "Hola",
+      "text": "El personaje dijo: «¡Hola!»."
+    }
+  },
+  "sanar": {
+    "definition": "Recuperar la salud o hacer que alguien la recupere.",
+    "synonyms": [
+      "curar"
+    ],
+    "example": {
+      "word": "sanar",
+      "text": "La herida empezó a sanar."
+    },
+    "exampleSynonym": {
+      "word": "curar",
+      "text": "La herida empezó a curar."
+    }
+  },
+  "sangrado": {
+    "definition": "Espacio que se deja al inicio de una línea o párrafo.",
+    "synonyms": [
+      "sangría"
+    ],
+    "example": {
+      "word": "sangrado",
+      "text": "El párrafo tiene sangrado."
+    },
+    "exampleSynonym": {
+      "word": "sangría",
+      "text": "El párrafo tiene sangría."
+    }
+  },
+  "sangrante": {
+    "definition": "Que pierde sangre.",
+    "synonyms": [
+      "que sangra"
+    ],
+    "example": {
+      "word": "sangrante",
+      "text": "Atendieron la herida sangrante."
+    },
+    "exampleSynonym": {
+      "word": "que sangra",
+      "text": "Atendieron la herida que sangra."
+    }
+  },
+  "sanidad": {
+    "definition": "Estado de quien está sano.",
+    "synonyms": [
+      "salud"
+    ],
+    "example": {
+      "word": "sanidad",
+      "text": "Recuperó la sanidad."
+    },
+    "exampleSynonym": {
+      "word": "salud",
+      "text": "Recuperó la salud."
+    }
+  },
+  "saqueador": {
+    "definition": "Persona que roba bienes durante un saqueo.",
+    "synonyms": [
+      "ladrón"
+    ],
+    "example": {
+      "word": "saqueador",
+      "text": "El relato menciona a un saqueador."
+    },
+    "exampleSynonym": {
+      "word": "ladrón",
+      "text": "El relato menciona a un ladrón."
+    }
+  },
+  "sarnoso": {
+    "definition": "Que tiene sarna, una enfermedad de la piel.",
+    "synonyms": [
+      "con sarna"
+    ],
+    "example": {
+      "word": "sarnoso",
+      "text": "El perro estaba sarnoso."
+    },
+    "exampleSynonym": {
+      "word": "con sarna",
+      "text": "El perro estaba con sarna."
+    }
+  },
+  "sarpullido": {
+    "definition": "Erupción de la piel que suele formar granitos o ronchas.",
+    "synonyms": [
+      "erupción en la piel"
+    ],
+    "example": {
+      "word": "sarpullido",
+      "text": "Le salió un sarpullido."
+    },
+    "exampleSynonym": {
+      "word": "erupción en la piel",
+      "text": "Le salió una erupción en la piel."
+    }
+  },
+  "sarta": {
+    "definition": "Serie de cosas unidas al pasar un hilo por ellas.",
+    "synonyms": [
+      "ristra"
+    ],
+    "example": {
+      "word": "sarta",
+      "text": "Colgó una sarta de ajos."
+    },
+    "exampleSynonym": {
+      "word": "ristra",
+      "text": "Colgó una ristra de ajos."
+    }
+  },
+  "sastreria": {
+    "definition": "Trabajo de coser ropa a medida o lugar donde se hace.",
+    "synonyms": [
+      "taller de confección"
+    ],
+    "example": {
+      "word": "sastrería",
+      "text": "Llevó el traje a la sastrería."
+    },
+    "exampleSynonym": {
+      "word": "taller de confección",
+      "text": "Llevó el traje al taller de confección."
+    }
+  },
+  "saten": {
+    "definition": "Tela lisa y brillante hecha de seda u otras fibras.",
+    "synonyms": [
+      "tela brillante"
+    ],
+    "example": {
+      "word": "satén",
+      "text": "El vestido es de satén."
+    },
+    "exampleSynonym": {
+      "word": "tela brillante",
+      "text": "El vestido es de tela brillante."
+    }
+  },
+  "savia": {
+    "definition": "Líquido que circula por las plantas y les aporta nutrientes.",
+    "synonyms": [
+      "líquido nutritivo"
+    ],
+    "example": {
+      "word": "savia",
+      "text": "La savia circula por el árbol."
+    },
+    "exampleSynonym": {
+      "word": "líquido nutritivo",
+      "text": "El líquido nutritivo circula por el árbol."
+    }
+  },
+  "saxofon": {
+    "definition": "Instrumento de viento metálico que suena mediante una lengüeta.",
+    "synonyms": [
+      "instrumento de viento"
+    ],
+    "example": {
+      "word": "saxofón",
+      "text": "Toca el saxofón en la banda."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de viento",
+      "text": "Toca un instrumento de viento en la banda."
+    }
+  },
+  "secta": {
+    "definition": "Grupo religioso que se separa de una religión establecida.",
+    "synonyms": [
+      "grupo religioso"
+    ],
+    "example": {
+      "word": "secta",
+      "text": "El libro describe una secta."
+    },
+    "exampleSynonym": {
+      "word": "grupo religioso",
+      "text": "El libro describe un grupo religioso."
+    }
+  },
+  "secuaz": {
+    "definition": "Persona que sigue a otra, a menudo en acciones dañinas.",
+    "synonyms": [
+      "seguidor"
+    ],
+    "example": {
+      "word": "secuaz",
+      "text": "El relato menciona a un secuaz."
+    },
+    "exampleSynonym": {
+      "word": "seguidor",
+      "text": "El relato menciona a un seguidor."
+    }
+  },
+  "secular": {
+    "definition": "Relacionado con la vida civil y ajeno a la religión.",
+    "synonyms": [
+      "civil"
+    ],
+    "example": {
+      "word": "secular",
+      "text": "Estudió el poder secular."
+    },
+    "exampleSynonym": {
+      "word": "civil",
+      "text": "Estudió el poder civil."
+    }
+  },
+  "seda": {
+    "definition": "Fibra fina y resistente que produce el gusano de seda.",
+    "synonyms": [
+      "fibra de seda"
+    ],
+    "example": {
+      "word": "seda",
+      "text": "El pañuelo es de seda."
+    },
+    "exampleSynonym": {
+      "word": "fibra de seda",
+      "text": "El pañuelo está hecho de fibra de seda."
+    }
+  },
+  "segmento": {
+    "definition": "Parte de una línea recta entre dos puntos.",
+    "synonyms": [
+      "tramo"
+    ],
+    "example": {
+      "word": "segmento",
+      "text": "Dibujó un segmento."
+    },
+    "exampleSynonym": {
+      "word": "tramo",
+      "text": "Dibujó un tramo de recta."
+    }
+  },
+  "semanal": {
+    "definition": "Que sucede o se repite cada semana.",
+    "synonyms": [
+      "que ocurre cada semana"
+    ],
+    "example": {
+      "word": "semanal",
+      "text": "Asiste a una reunión semanal."
+    },
+    "exampleSynonym": {
+      "word": "que ocurre cada semana",
+      "text": "Asiste a una reunión que ocurre cada semana."
+    }
+  },
+  "sembrar": {
+    "definition": "Poner semillas en la tierra para que crezcan.",
+    "synonyms": [
+      "plantar"
+    ],
+    "example": {
+      "word": "sembrar",
+      "text": "Van a sembrar tomates."
+    },
+    "exampleSynonym": {
+      "word": "plantar",
+      "text": "Van a plantar tomates."
+    }
+  },
+  "senado": {
+    "definition": "Cámara cuyos miembros participan en la creación de leyes.",
+    "synonyms": [
+      "cámara legislativa"
+    ],
+    "example": {
+      "word": "senado",
+      "text": "El senado debatió la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "cámara legislativa",
+      "text": "La cámara legislativa debatió la propuesta."
+    }
+  },
+  "sensible": {
+    "definition": "Capaz de sentir o percibir estímulos.",
+    "synonyms": [
+      "capaz de sentir"
+    ],
+    "example": {
+      "word": "sensible",
+      "text": "Es sensible al ruido."
+    },
+    "exampleSynonym": {
+      "word": "capaz de sentir",
+      "text": "Es capaz de sentir el ruido."
+    }
+  },
+  "sentar": {
+    "definition": "Hacer que alguien tome asiento.",
+    "synonyms": [
+      "acomodar"
+    ],
+    "example": {
+      "word": "sentar",
+      "text": "Va a sentar al invitado aquí."
+    },
+    "exampleSynonym": {
+      "word": "acomodar",
+      "text": "Va a acomodar al invitado aquí."
+    }
+  },
+  "senalar": {
+    "definition": "Hacer una marca o señal sobre algo.",
+    "synonyms": [
+      "marcar"
+    ],
+    "example": {
+      "word": "señalar",
+      "text": "Debes señalar la página."
+    },
+    "exampleSynonym": {
+      "word": "marcar",
+      "text": "Debes marcar la página."
+    }
+  },
+  "sida": {
+    "definition": "Fase avanzada de la infección por VIH. Debilita mucho las defensas del cuerpo.",
+    "synonyms": [
+      "síndrome de inmunodeficiencia adquirida"
+    ],
+    "example": {
+      "word": "sida",
+      "text": "El folleto explica el sida."
+    },
+    "exampleSynonym": {
+      "word": "síndrome de inmunodeficiencia adquirida",
+      "text": "El folleto explica el síndrome de inmunodeficiencia adquirida."
+    }
+  },
+  "sigiloso": {
+    "definition": "Que actúa sin llamar la atención.",
+    "synonyms": [
+      "discreto"
+    ],
+    "example": {
+      "word": "sigiloso",
+      "text": "Entró con paso sigiloso."
+    },
+    "exampleSynonym": {
+      "word": "discreto",
+      "text": "Entró con paso discreto."
+    }
+  },
+  "silenciar": {
+    "definition": "Hacer que alguien deje de hablar o de hacer ruido.",
+    "synonyms": [
+      "callar"
+    ],
+    "example": {
+      "word": "silenciar",
+      "text": "Quiso silenciar el aparato."
+    },
+    "exampleSynonym": {
+      "word": "callar",
+      "text": "Quiso callar el aparato."
+    }
+  },
+  "silicona": {
+    "definition": "Material flexible que se usa para sellar juntas.",
+    "synonyms": [
+      "masa selladora"
+    ],
+    "example": {
+      "word": "silicona",
+      "text": "Puso silicona en la junta."
+    },
+    "exampleSynonym": {
+      "word": "masa selladora",
+      "text": "Puso masa selladora en la junta."
+    }
+  },
+  "silo": {
+    "definition": "Depósito cerrado para guardar grano.",
+    "synonyms": [
+      "depósito agrícola"
+    ],
+    "example": {
+      "word": "silo",
+      "text": "El grano está en el silo."
+    },
+    "exampleSynonym": {
+      "word": "depósito agrícola",
+      "text": "El grano está en el depósito agrícola."
+    }
+  },
+  "silva": {
+    "definition": "Colección de temas diversos sin un orden claro.",
+    "synonyms": [
+      "miscelánea"
+    ],
+    "example": {
+      "word": "silva",
+      "text": "El libro reúne una silva de temas."
+    },
+    "exampleSynonym": {
+      "word": "miscelánea",
+      "text": "El libro reúne una miscelánea de temas."
+    }
+  },
+  "simbolico": {
+    "definition": "Relacionado con algo que representa otra cosa.",
+    "synonyms": [
+      "de símbolos"
+    ],
+    "example": {
+      "word": "simbólico",
+      "text": "El gesto fue simbólico."
+    },
+    "exampleSynonym": {
+      "word": "de símbolos",
+      "text": "El gesto fue de símbolos."
+    }
+  },
+  "simposio": {
+    "definition": "Reunión donde especialistas presentan y debaten un tema.",
+    "synonyms": [
+      "encuentro académico"
+    ],
+    "example": {
+      "word": "simposio",
+      "text": "Asistió a un simposio."
+    },
+    "exampleSynonym": {
+      "word": "encuentro académico",
+      "text": "Asistió a un encuentro académico."
+    }
+  },
+  "simular": {
+    "definition": "Fingir algo para que parezca verdadero.",
+    "synonyms": [
+      "fingir"
+    ],
+    "example": {
+      "word": "simular",
+      "text": "Intentó simular sorpresa."
+    },
+    "exampleSynonym": {
+      "word": "fingir",
+      "text": "Intentó fingir sorpresa."
+    }
+  },
+  "sinagoga": {
+    "definition": "Edificio donde la comunidad judía reza y estudia.",
+    "synonyms": [
+      "templo judío"
+    ],
+    "example": {
+      "word": "sinagoga",
+      "text": "Visitó la sinagoga."
+    },
+    "exampleSynonym": {
+      "word": "templo judío",
+      "text": "Visitó el templo judío."
+    }
+  },
+  "siniestro": {
+    "definition": "Que anuncia algo malo o causa tristeza.",
+    "synonyms": [
+      "funesto"
+    ],
+    "example": {
+      "word": "siniestro",
+      "text": "Recibió un aviso siniestro."
+    },
+    "exampleSynonym": {
+      "word": "funesto",
+      "text": "Recibió un aviso funesto."
+    }
+  },
+  "sintonizar": {
+    "definition": "Ajustar una radio o televisión para recibir una emisión.",
+    "synonyms": [
+      "ajustar"
+    ],
+    "example": {
+      "word": "sintonizar",
+      "text": "Quiso sintonizar la emisora."
+    },
+    "exampleSynonym": {
+      "word": "ajustar",
+      "text": "Quiso ajustar la radio a la emisora."
+    }
+  },
+  "sirena": {
+    "definition": "Ser de las leyendas que atraía a navegantes con su canto.",
+    "synonyms": [
+      "mujer pez legendaria"
+    ],
+    "example": {
+      "word": "sirena",
+      "text": "El cuento habla de una sirena."
+    },
+    "exampleSynonym": {
+      "word": "mujer pez legendaria",
+      "text": "El cuento habla de una mujer pez legendaria."
+    }
+  },
+  "sistematico": {
+    "definition": "Que sigue un sistema o método organizado.",
+    "synonyms": [
+      "metódico"
+    ],
+    "example": {
+      "word": "sistemático",
+      "text": "Hizo un estudio sistemático."
+    },
+    "exampleSynonym": {
+      "word": "metódico",
+      "text": "Hizo un estudio metódico."
+    }
+  },
+  "soberbia": {
+    "definition": "Actitud de quien se cree mejor que los demás.",
+    "synonyms": [
+      "arrogancia"
+    ],
+    "example": {
+      "word": "soberbia",
+      "text": "Respondió con soberbia."
+    },
+    "exampleSynonym": {
+      "word": "arrogancia",
+      "text": "Respondió con arrogancia."
+    }
+  },
+  "sobrante": {
+    "definition": "Que queda después de cubrir lo necesario.",
+    "synonyms": [
+      "restante"
+    ],
+    "example": {
+      "word": "sobrante",
+      "text": "Guardó el material sobrante."
+    },
+    "exampleSynonym": {
+      "word": "restante",
+      "text": "Guardó el material restante."
+    }
+  }
+}
