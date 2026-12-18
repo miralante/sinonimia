@@ -12820,9 +12820,7 @@
   },
   {
     "entry": "desvainar",
-    "remove": [
-      "desvainar"
-    ],
+    "remove": [],
     "set": {
       "definition": "Sacar de una vaina los granos de guisantes, habas u otras semillas.",
       "synonyms": [
@@ -25035,9 +25033,7 @@
   },
   {
     "entry": "domesticar",
-    "remove": [
-      "amansar"
-    ],
+    "remove": [],
     "set": {
       "definition": "Acostumbrar a un animal salvaje a vivir bajo el cuidado y control de las personas.",
       "synonyms": [
@@ -26330,9 +26326,7 @@
   },
   {
     "entry": "ductilidad",
-    "remove": [
-      "capacidad de deformación"
-    ],
+    "remove": [],
     "set": {
       "definition": "Capacidad de un material, en especial de un metal, para cambiar de forma sin romperse.",
       "synonyms": [
