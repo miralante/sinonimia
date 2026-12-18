@@ -1,0 +1,1402 @@
+{
+  "somatizar": {
+    "definition": "Mostrar un malestar emocional mediante síntomas físicos involuntarios.",
+    "synonyms": [
+      "expresar físicamente"
+    ],
+    "example": {
+      "word": "somatizar",
+      "text": "El texto explica cómo se puede somatizar el malestar."
+    },
+    "exampleSynonym": {
+      "word": "expresar físicamente",
+      "text": "El texto explica cómo se puede expresar físicamente el malestar."
+    }
+  },
+  "sombrajo": {
+    "definition": "Techo ligero que protege del sol.",
+    "synonyms": [
+      "cobertizo"
+    ],
+    "example": {
+      "word": "sombrajo",
+      "text": "Descansaron bajo el sombrajo."
+    },
+    "exampleSynonym": {
+      "word": "cobertizo",
+      "text": "Descansaron bajo el cobertizo."
+    }
+  },
+  "sombrear": {
+    "definition": "Dar sombra a una superficie.",
+    "synonyms": [
+      "dar sombra"
+    ],
+    "example": {
+      "word": "sombrear",
+      "text": "El árbol empezó a sombrear el patio."
+    },
+    "exampleSynonym": {
+      "word": "dar sombra",
+      "text": "El árbol empezó a dar sombra al patio."
+    }
+  },
+  "sombrereria": {
+    "definition": "Trabajo de hacer sombreros.",
+    "synonyms": [
+      "confección de sombreros"
+    ],
+    "example": {
+      "word": "sombrerería",
+      "text": "Aprendió sombrerería."
+    },
+    "exampleSynonym": {
+      "word": "confección de sombreros",
+      "text": "Aprendió confección de sombreros."
+    }
+  },
+  "somero": {
+    "definition": "Poco profundo o hecho sin mucho detalle.",
+    "synonyms": [
+      "superficial"
+    ],
+    "example": {
+      "word": "somero",
+      "text": "Hizo un examen somero."
+    },
+    "exampleSynonym": {
+      "word": "superficial",
+      "text": "Hizo un examen superficial."
+    }
+  },
+  "somier": {
+    "definition": "Estructura que sostiene el colchón de una cama.",
+    "synonyms": [
+      "soporte del colchón"
+    ],
+    "example": {
+      "word": "somier",
+      "text": "Cambió el somier de la cama."
+    },
+    "exampleSynonym": {
+      "word": "soporte del colchón",
+      "text": "Cambió el soporte del colchón de la cama."
+    }
+  },
+  "somnambulismo": {
+    "definition": "Trastorno del sueño en que alguien camina o actúa dormido.",
+    "synonyms": [
+      "sonambulismo"
+    ],
+    "example": {
+      "word": "somnambulismo",
+      "text": "El texto habla del somnambulismo."
+    },
+    "exampleSynonym": {
+      "word": "sonambulismo",
+      "text": "El texto habla del sonambulismo."
+    }
+  },
+  "sonometro": {
+    "definition": "Aparato que mide la intensidad del sonido.",
+    "synonyms": [
+      "medidor de sonido"
+    ],
+    "example": {
+      "word": "sonómetro",
+      "text": "Usó un sonómetro en la sala."
+    },
+    "exampleSynonym": {
+      "word": "medidor de sonido",
+      "text": "Usó un medidor de sonido en la sala."
+    }
+  },
+  "sonrojar": {
+    "definition": "Hacer que la cara se ponga roja.",
+    "synonyms": [
+      "ruborizar"
+    ],
+    "example": {
+      "word": "sonrojar",
+      "text": "El elogio pudo sonrojarla."
+    },
+    "exampleSynonym": {
+      "word": "ruborizar",
+      "text": "El elogio pudo ruborizarla."
+    }
+  },
+  "sonrojear": {
+    "definition": "Hacer que alguien se ponga rojo de vergüenza o emoción.",
+    "synonyms": [
+      "avergonzar"
+    ],
+    "example": {
+      "word": "sonrojear",
+      "text": "No quiso sonrojear al alumno."
+    },
+    "exampleSynonym": {
+      "word": "avergonzar",
+      "text": "No quiso avergonzar al alumno."
+    }
+  },
+  "sonrojo": {
+    "definition": "Enrojecimiento de la cara por vergüenza u otra emoción.",
+    "synonyms": [
+      "rubor"
+    ],
+    "example": {
+      "word": "sonrojo",
+      "text": "Sintió un sonrojo al oírlo."
+    },
+    "exampleSynonym": {
+      "word": "rubor",
+      "text": "Sintió un rubor al oírlo."
+    }
+  },
+  "sonsacar": {
+    "definition": "Conseguir información de alguien con habilidad o disimulo.",
+    "synonyms": [
+      "sacar"
+    ],
+    "example": {
+      "word": "sonsacar",
+      "text": "Intentó sonsacar la noticia."
+    },
+    "exampleSynonym": {
+      "word": "sacar",
+      "text": "Intentó sacar la noticia."
+    }
+  },
+  "sonsonete": {
+    "definition": "Sonido repetido y monótono que puede molestar.",
+    "synonyms": [
+      "tono monótono"
+    ],
+    "example": {
+      "word": "sonsonete",
+      "text": "Le molestó su sonsonete."
+    },
+    "exampleSynonym": {
+      "word": "tono monótono",
+      "text": "Le molestó su tono monótono."
+    }
+  },
+  "sonera": {
+    "definition": "Ganas de dormir.",
+    "synonyms": [
+      "somnolencia"
+    ],
+    "example": {
+      "word": "sonera",
+      "text": "Sintió sonera después de comer."
+    },
+    "exampleSynonym": {
+      "word": "somnolencia",
+      "text": "Sintió somnolencia después de comer."
+    }
+  },
+  "sopar": {
+    "definition": "Mojar pan en caldo u otro líquido para hacer sopa.",
+    "synonyms": [
+      "sopear"
+    ],
+    "example": {
+      "word": "sopar",
+      "text": "Se puso a sopar el pan."
+    },
+    "exampleSynonym": {
+      "word": "sopear",
+      "text": "Se puso a sopear el pan."
+    }
+  },
+  "sopera": {
+    "definition": "Recipiente hondo para servir o guardar sopa.",
+    "synonyms": [
+      "recipiente para sopa"
+    ],
+    "example": {
+      "word": "sopera",
+      "text": "Llenó la sopera de caldo."
+    },
+    "exampleSynonym": {
+      "word": "recipiente para sopa",
+      "text": "Llenó el recipiente para sopa de caldo."
+    }
+  },
+  "sopetear": {
+    "definition": "Mojar varias veces el pan en el caldo de un guiso.",
+    "synonyms": [
+      "remojar"
+    ],
+    "example": {
+      "word": "sopetear",
+      "text": "Se puso a sopetear el pan en el caldo."
+    },
+    "exampleSynonym": {
+      "word": "remojar",
+      "text": "Se puso a remojar el pan en el caldo."
+    }
+  },
+  "soplagaitas": {
+    "definition": "Persona a quien se considera tonta. Se usa de forma despectiva.",
+    "synonyms": [
+      "tonto"
+    ],
+    "example": {
+      "word": "soplagaitas",
+      "text": "Lo llamó soplagaitas."
+    },
+    "exampleSynonym": {
+      "word": "tonto",
+      "text": "Lo llamó tonto."
+    }
+  },
+  "soplido": {
+    "definition": "Aire que sale de la boca al soplar.",
+    "synonyms": [
+      "soplo"
+    ],
+    "example": {
+      "word": "soplido",
+      "text": "Sintió un soplido en la cara."
+    },
+    "exampleSynonym": {
+      "word": "soplo",
+      "text": "Sintió un soplo en la cara."
+    }
+  },
+  "soponcio": {
+    "definition": "Desmayo repentino. Se usa de manera informal.",
+    "synonyms": [
+      "desmayo"
+    ],
+    "example": {
+      "word": "soponcio",
+      "text": "Casi le da un soponcio."
+    },
+    "exampleSynonym": {
+      "word": "desmayo",
+      "text": "Casi le da un desmayo."
+    }
+  },
+  "sopor": {
+    "definition": "Sueño profundo o mucha somnolencia.",
+    "synonyms": [
+      "somnolencia"
+    ],
+    "example": {
+      "word": "sopor",
+      "text": "La charla le produjo sopor."
+    },
+    "exampleSynonym": {
+      "word": "somnolencia",
+      "text": "La charla le produjo somnolencia."
+    }
+  },
+  "sordidez": {
+    "definition": "Suciedad, pobreza o abandono desagradables.",
+    "synonyms": [
+      "miseria"
+    ],
+    "example": {
+      "word": "sordidez",
+      "text": "El relato describe la sordidez del lugar."
+    },
+    "exampleSynonym": {
+      "word": "miseria",
+      "text": "El relato describe la miseria del lugar."
+    }
+  },
+  "sorna": {
+    "definition": "Ironía expresada con calma y cierto tono burlón.",
+    "synonyms": [
+      "sarcasmo"
+    ],
+    "example": {
+      "word": "sorna",
+      "text": "Respondió con sorna."
+    },
+    "exampleSynonym": {
+      "word": "sarcasmo",
+      "text": "Respondió con sarcasmo."
+    }
+  },
+  "sorra": {
+    "definition": "Arena gruesa usada como peso para dar estabilidad a un barco.",
+    "synonyms": [
+      "arena gruesa"
+    ],
+    "example": {
+      "word": "sorra",
+      "text": "El barco llevaba sorra como lastre."
+    },
+    "exampleSynonym": {
+      "word": "arena gruesa",
+      "text": "El barco llevaba arena gruesa como lastre."
+    }
+  },
+  "sortilegio": {
+    "definition": "Práctica mágica que busca adivinar o influir en algo.",
+    "synonyms": [
+      "ritual mágico"
+    ],
+    "example": {
+      "word": "sortilegio",
+      "text": "El cuento menciona un sortilegio."
+    },
+    "exampleSynonym": {
+      "word": "ritual mágico",
+      "text": "El cuento menciona un ritual mágico."
+    }
+  },
+  "sosegado": {
+    "definition": "Tranquilo y sin agitación.",
+    "synonyms": [
+      "tranquilo"
+    ],
+    "example": {
+      "word": "sosegado",
+      "text": "Tuvo un día sosegado."
+    },
+    "exampleSynonym": {
+      "word": "tranquilo",
+      "text": "Tuvo un día tranquilo."
+    }
+  },
+  "sosegar": {
+    "definition": "Calmar a alguien o reducir su inquietud.",
+    "synonyms": [
+      "tranquilizar"
+    ],
+    "example": {
+      "word": "sosegar",
+      "text": "Intentó sosegar al niño."
+    },
+    "exampleSynonym": {
+      "word": "tranquilizar",
+      "text": "Intentó tranquilizar al niño."
+    }
+  },
+  "sosiega": {
+    "definition": "Descanso después de terminar una tarea.",
+    "synonyms": [
+      "pausa"
+    ],
+    "example": {
+      "word": "sosiega",
+      "text": "Hicieron una sosiega tras el trabajo."
+    },
+    "exampleSynonym": {
+      "word": "pausa",
+      "text": "Hicieron una pausa tras el trabajo."
+    }
+  },
+  "soslayar": {
+    "definition": "Evitar una dificultad o un asunto incómodo.",
+    "synonyms": [
+      "eludir"
+    ],
+    "example": {
+      "word": "soslayar",
+      "text": "Quiso soslayar la pregunta."
+    },
+    "exampleSynonym": {
+      "word": "eludir",
+      "text": "Quiso eludir la pregunta."
+    }
+  },
+  "soviet": {
+    "definition": "Consejo político de trabajadores, soldados o campesinos en la antigua Unión Soviética.",
+    "synonyms": [
+      "consejo soviético"
+    ],
+    "example": {
+      "word": "soviet",
+      "text": "El libro menciona un soviet."
+    },
+    "exampleSynonym": {
+      "word": "consejo soviético",
+      "text": "El libro menciona un consejo soviético."
+    }
+  },
+  "sovietizar": {
+    "definition": "Imponer el sistema político soviético en un país.",
+    "synonyms": [
+      "imponer"
+    ],
+    "example": {
+      "word": "sovietizar",
+      "text": "El texto habla de sovietizar el país."
+    },
+    "exampleSynonym": {
+      "word": "imponer",
+      "text": "El texto habla de imponer el sistema soviético en el país."
+    }
+  },
+  "suajili": {
+    "definition": "Lengua hablada en varios países del este de África.",
+    "synonyms": [
+      "swahili"
+    ],
+    "example": {
+      "word": "suajili",
+      "text": "Aprendió suajili."
+    },
+    "exampleSynonym": {
+      "word": "swahili",
+      "text": "Aprendió swahili."
+    }
+  },
+  "subacuatico": {
+    "definition": "Que está o sucede bajo el agua.",
+    "synonyms": [
+      "bajo el agua"
+    ],
+    "example": {
+      "word": "subacuática",
+      "text": "Hizo una visita subacuática."
+    },
+    "exampleSynonym": {
+      "word": "bajo el agua",
+      "text": "Hizo una visita bajo el agua."
+    }
+  },
+  "subentender": {
+    "definition": "Entender algo que no se dice de forma directa.",
+    "synonyms": [
+      "inferir"
+    ],
+    "example": {
+      "word": "subentender",
+      "text": "Pudo subentender la intención."
+    },
+    "exampleSynonym": {
+      "word": "inferir",
+      "text": "Pudo inferir la intención."
+    }
+  },
+  "subgrupo": {
+    "definition": "Parte de un grupo mayor.",
+    "synonyms": [
+      "parte del grupo"
+    ],
+    "example": {
+      "word": "subgrupo",
+      "text": "Formaron un subgrupo."
+    },
+    "exampleSynonym": {
+      "word": "parte del grupo",
+      "text": "Formaron una parte del grupo."
+    }
+  },
+  "subindice": {
+    "definition": "Número o letra pequeña escrita abajo a la derecha de otro símbolo.",
+    "synonyms": [
+      "índice inferior"
+    ],
+    "example": {
+      "word": "subíndice",
+      "text": "El dibujo lleva un subíndice."
+    },
+    "exampleSynonym": {
+      "word": "índice inferior",
+      "text": "El dibujo lleva un índice inferior."
+    }
+  },
+  "subjetividad": {
+    "definition": "Influencia de las opiniones o sentimientos personales al juzgar algo.",
+    "synonyms": [
+      "sesgo personal"
+    ],
+    "example": {
+      "word": "subjetividad",
+      "text": "Reconoció su subjetividad al opinar."
+    },
+    "exampleSynonym": {
+      "word": "sesgo personal",
+      "text": "Reconoció su sesgo personal al opinar."
+    }
+  },
+  "subrayar": {
+    "definition": "Trazar una línea debajo de un texto para destacarlo.",
+    "synonyms": [
+      "marcar"
+    ],
+    "example": {
+      "word": "subrayar",
+      "text": "Quiso subrayar la frase."
+    },
+    "exampleSynonym": {
+      "word": "marcar",
+      "text": "Quiso marcar la frase."
+    }
+  },
+  "subrepticio": {
+    "definition": "Hecho a escondidas y con engaño.",
+    "synonyms": [
+      "encubierto"
+    ],
+    "example": {
+      "word": "subrepticio",
+      "text": "Fue un cambio subrepticio."
+    },
+    "exampleSynonym": {
+      "word": "encubierto",
+      "text": "Fue un cambio encubierto."
+    }
+  },
+  "subrogar": {
+    "definition": "Sustituir a alguien en un derecho u obligación legal.",
+    "synonyms": [
+      "sustituir"
+    ],
+    "example": {
+      "word": "subrogar",
+      "text": "El contrato permite subrogar al titular."
+    },
+    "exampleSynonym": {
+      "word": "sustituir",
+      "text": "El contrato permite sustituir al titular."
+    }
+  },
+  "subsiguiente": {
+    "definition": "Que viene después de otra cosa.",
+    "synonyms": [
+      "siguiente"
+    ],
+    "example": {
+      "word": "subsiguiente",
+      "text": "Leyó el capítulo subsiguiente."
+    },
+    "exampleSynonym": {
+      "word": "siguiente",
+      "text": "Leyó el capítulo siguiente."
+    }
+  },
+  "subsumir": {
+    "definition": "Incluir un caso concreto en un grupo más amplio.",
+    "synonyms": [
+      "encuadrar"
+    ],
+    "example": {
+      "word": "subsumir",
+      "text": "El texto intenta subsumir el caso en esa categoría."
+    },
+    "exampleSynonym": {
+      "word": "encuadrar",
+      "text": "El texto intenta encuadrar el caso en esa categoría."
+    }
+  },
+  "subterfugio": {
+    "definition": "Excusa o truco para evitar una obligación o dificultad.",
+    "synonyms": [
+      "pretexto"
+    ],
+    "example": {
+      "word": "subterfugio",
+      "text": "Buscó un subterfugio para salir."
+    },
+    "exampleSynonym": {
+      "word": "pretexto",
+      "text": "Buscó un pretexto para salir."
+    }
+  },
+  "suburbano": {
+    "definition": "De las afueras de una ciudad o relacionado con ellas.",
+    "synonyms": [
+      "de las afueras"
+    ],
+    "example": {
+      "word": "suburbano",
+      "text": "Visitó un barrio suburbano."
+    },
+    "exampleSynonym": {
+      "word": "de las afueras",
+      "text": "Visitó un barrio de las afueras."
+    }
+  },
+  "subvenir": {
+    "definition": "Ayudar a cubrir una necesidad.",
+    "synonyms": [
+      "atender"
+    ],
+    "example": {
+      "word": "subvenir",
+      "text": "La ayuda pudo subvenir a sus necesidades."
+    },
+    "exampleSynonym": {
+      "word": "atender",
+      "text": "La ayuda pudo atender sus necesidades."
+    }
+  },
+  "subvertir": {
+    "definition": "Alterar el orden establecido.",
+    "synonyms": [
+      "trastornar"
+    ],
+    "example": {
+      "word": "subvertir",
+      "text": "El grupo quiso subvertir el orden."
+    },
+    "exampleSynonym": {
+      "word": "trastornar",
+      "text": "El grupo quiso trastornar el orden."
+    }
+  },
+  "subyacer": {
+    "definition": "Estar debajo de algo o ser su causa oculta.",
+    "synonyms": [
+      "estar de fondo"
+    ],
+    "example": {
+      "word": "subyacer",
+      "text": "La duda puede subyacer al conflicto."
+    },
+    "exampleSynonym": {
+      "word": "estar de fondo",
+      "text": "La duda puede estar de fondo en el conflicto."
+    }
+  },
+  "sucesivo": {
+    "definition": "Que viene después de otra cosa en un orden.",
+    "synonyms": [
+      "siguiente"
+    ],
+    "example": {
+      "word": "sucesivo",
+      "text": "Leyó los capítulos sucesivos."
+    },
+    "exampleSynonym": {
+      "word": "siguiente",
+      "text": "Leyó los capítulos siguientes."
+    }
+  },
+  "sudadero": {
+    "definition": "Manta que absorbe el sudor del caballo bajo la silla.",
+    "synonyms": [
+      "manta para montar"
+    ],
+    "example": {
+      "word": "sudadero",
+      "text": "Cambió el sudadero del caballo."
+    },
+    "exampleSynonym": {
+      "word": "manta para montar",
+      "text": "Cambió la manta para montar del caballo."
+    }
+  },
+  "sufismo": {
+    "definition": "Corriente del islam que busca una experiencia cercana de Dios.",
+    "synonyms": [
+      "mística islámica"
+    ],
+    "example": {
+      "word": "sufismo",
+      "text": "El curso estudia el sufismo."
+    },
+    "exampleSynonym": {
+      "word": "mística islámica",
+      "text": "El curso estudia la mística islámica."
+    }
+  },
+  "sufocador": {
+    "definition": "Que dificulta respirar o produce sensación de ahogo.",
+    "synonyms": [
+      "sofocante"
+    ],
+    "example": {
+      "word": "sufocador",
+      "text": "El calor era sufocador."
+    },
+    "exampleSynonym": {
+      "word": "sofocante",
+      "text": "El calor era sofocante."
+    }
+  },
+  "sufragio": {
+    "definition": "Voto que una persona emite en una elección.",
+    "synonyms": [
+      "voto"
+    ],
+    "example": {
+      "word": "sufragio",
+      "text": "Ejerció su sufragio."
+    },
+    "exampleSynonym": {
+      "word": "voto",
+      "text": "Ejerció su voto."
+    }
+  },
+  "sufragismo": {
+    "definition": "Movimiento que reclamó el derecho al voto, especialmente para las mujeres.",
+    "synonyms": [
+      "movimiento sufragista"
+    ],
+    "example": {
+      "word": "sufragismo",
+      "text": "Estudió el sufragismo."
+    },
+    "exampleSynonym": {
+      "word": "movimiento sufragista",
+      "text": "Estudió el movimiento sufragista."
+    }
+  },
+  "sugerente": {
+    "definition": "Que hace pensar en una idea o imagen.",
+    "synonyms": [
+      "evocador"
+    ],
+    "example": {
+      "word": "sugerente",
+      "text": "Era un título sugerente."
+    },
+    "exampleSynonym": {
+      "word": "evocador",
+      "text": "Era un título evocador."
+    }
+  },
+  "sugeridor": {
+    "definition": "Que despierta ideas o hace pensar en algo.",
+    "synonyms": [
+      "sugerente"
+    ],
+    "example": {
+      "word": "sugeridor",
+      "text": "El texto era sugeridor."
+    },
+    "exampleSynonym": {
+      "word": "sugerente",
+      "text": "El texto era sugerente."
+    }
+  },
+  "sugestionar": {
+    "definition": "Influir en alguien con ideas o sensaciones que acepta fácilmente.",
+    "synonyms": [
+      "influir"
+    ],
+    "example": {
+      "word": "sugestionar",
+      "text": "No quiso sugestionar al grupo."
+    },
+    "exampleSynonym": {
+      "word": "influir",
+      "text": "No quiso influir en el grupo."
+    }
+  },
+  "sulfureo": {
+    "definition": "Que contiene azufre o se relaciona con él.",
+    "synonyms": [
+      "azufrado"
+    ],
+    "example": {
+      "word": "sulfúreo",
+      "text": "Notó un olor sulfúreo."
+    },
+    "exampleSynonym": {
+      "word": "azufrado",
+      "text": "Notó un olor azufrado."
+    }
+  },
+  "sultanato": {
+    "definition": "Territorio gobernado por un sultán.",
+    "synonyms": [
+      "dominio del sultán"
+    ],
+    "example": {
+      "word": "sultanato",
+      "text": "El mapa muestra el sultanato."
+    },
+    "exampleSynonym": {
+      "word": "dominio del sultán",
+      "text": "El mapa muestra el dominio del sultán."
+    }
+  },
+  "sumir": {
+    "definition": "Meter algo por completo dentro de otra cosa.",
+    "synonyms": [
+      "sumergir"
+    ],
+    "example": {
+      "word": "sumir",
+      "text": "La tierra pudo sumir la piedra."
+    },
+    "exampleSynonym": {
+      "word": "sumergir",
+      "text": "La tierra pudo sumergir la piedra."
+    }
+  },
+  "summum": {
+    "definition": "Punto más alto o perfecto que algo alcanza.",
+    "synonyms": [
+      "punto culminante"
+    ],
+    "example": {
+      "word": "summum",
+      "text": "Llegó al summum de su carrera."
+    },
+    "exampleSynonym": {
+      "word": "punto culminante",
+      "text": "Llegó al punto culminante de su carrera."
+    }
+  },
+  "sunita": {
+    "definition": "Que pertenece al sunismo, una rama del islam.",
+    "synonyms": [
+      "musulmán suní"
+    ],
+    "example": {
+      "word": "sunita",
+      "text": "El relato menciona a un sunita."
+    },
+    "exampleSynonym": {
+      "word": "musulmán suní",
+      "text": "El relato menciona a un musulmán suní."
+    }
+  },
+  "sunna": {
+    "definition": "Tradición islámica basada en dichos y hechos atribuidos a Mahoma.",
+    "synonyms": [
+      "tradición islámica"
+    ],
+    "example": {
+      "word": "sunna",
+      "text": "El texto explica la sunna."
+    },
+    "exampleSynonym": {
+      "word": "tradición islámica",
+      "text": "El texto explica esa tradición islámica."
+    }
+  },
+  "supeditar": {
+    "definition": "Hacer que algo dependa de otra cosa.",
+    "synonyms": [
+      "condicionar"
+    ],
+    "example": {
+      "word": "supeditar",
+      "text": "No quiso supeditar el viaje al pago."
+    },
+    "exampleSynonym": {
+      "word": "condicionar",
+      "text": "No quiso condicionar el viaje al pago."
+    }
+  },
+  "superabundar": {
+    "definition": "Haber mucho más de lo necesario.",
+    "synonyms": [
+      "sobreabundar"
+    ],
+    "example": {
+      "word": "superabundar",
+      "text": "En la región puede superabundar el agua."
+    },
+    "exampleSynonym": {
+      "word": "sobreabundar",
+      "text": "En la región puede sobreabundar el agua."
+    }
+  },
+  "supercheria": {
+    "definition": "Engaño que hace pasar algo falso por verdadero.",
+    "synonyms": [
+      "farsa"
+    ],
+    "example": {
+      "word": "superchería",
+      "text": "Descubrieron la superchería."
+    },
+    "exampleSynonym": {
+      "word": "farsa",
+      "text": "Descubrieron la farsa."
+    }
+  },
+  "superdotado": {
+    "definition": "Que tiene una capacidad intelectual muy superior a la media.",
+    "synonyms": [
+      "de altas capacidades"
+    ],
+    "example": {
+      "word": "superdotado",
+      "text": "El informe describe a un alumno superdotado."
+    },
+    "exampleSynonym": {
+      "word": "de altas capacidades",
+      "text": "El informe describe a un alumno de altas capacidades."
+    }
+  },
+  "superentender": {
+    "definition": "Supervisar y dirigir una actividad.",
+    "synonyms": [
+      "supervisar"
+    ],
+    "example": {
+      "word": "superentender",
+      "text": "Le tocó superentender la obra."
+    },
+    "exampleSynonym": {
+      "word": "supervisar",
+      "text": "Le tocó supervisar la obra."
+    }
+  },
+  "superindice": {
+    "definition": "Letra o número escrito arriba a la derecha de otro símbolo.",
+    "synonyms": [
+      "signo elevado"
+    ],
+    "example": {
+      "word": "superíndice",
+      "text": "La fórmula lleva un superíndice."
+    },
+    "exampleSynonym": {
+      "word": "signo elevado",
+      "text": "La fórmula lleva un signo elevado."
+    }
+  },
+  "superrealismo": {
+    "definition": "Movimiento artístico que expresa sueños e ideas del inconsciente.",
+    "synonyms": [
+      "surrealismo"
+    ],
+    "example": {
+      "word": "superrealismo",
+      "text": "El museo estudia el superrealismo."
+    },
+    "exampleSynonym": {
+      "word": "surrealismo",
+      "text": "El museo estudia el surrealismo."
+    }
+  },
+  "supersonico": {
+    "definition": "Que va más rápido que el sonido.",
+    "synonyms": [
+      "más rápido que el sonido"
+    ],
+    "example": {
+      "word": "supersónico",
+      "text": "El avión era supersónico."
+    },
+    "exampleSynonym": {
+      "word": "más rápido que el sonido",
+      "text": "El avión iba más rápido que el sonido."
+    }
+  },
+  "supervalorar": {
+    "definition": "Dar a algo más valor del que tiene.",
+    "synonyms": [
+      "sobrevalorar"
+    ],
+    "example": {
+      "word": "supervalorar",
+      "text": "No quiso supervalorar el éxito."
+    },
+    "exampleSynonym": {
+      "word": "sobrevalorar",
+      "text": "No quiso sobrevalorar el éxito."
+    }
+  },
+  "suplantar": {
+    "definition": "Ocupar el lugar de otra persona en su nombre.",
+    "synonyms": [
+      "reemplazar"
+    ],
+    "example": {
+      "word": "suplantar",
+      "text": "Intentó suplantar al dueño."
+    },
+    "exampleSynonym": {
+      "word": "reemplazar",
+      "text": "Intentó reemplazar al dueño en su nombre."
+    }
+  },
+  "suplicante": {
+    "definition": "Que ruega con insistencia.",
+    "synonyms": [
+      "implorante"
+    ],
+    "example": {
+      "word": "suplicante",
+      "text": "Habló con tono suplicante."
+    },
+    "exampleSynonym": {
+      "word": "implorante",
+      "text": "Habló con tono implorante."
+    }
+  },
+  "supositicio": {
+    "definition": "Fingido o dado por cierto sin serlo.",
+    "synonyms": [
+      "falso"
+    ],
+    "example": {
+      "word": "supositicio",
+      "text": "El texto menciona un dato supositicio."
+    },
+    "exampleSynonym": {
+      "word": "falso",
+      "text": "El texto menciona un dato falso."
+    }
+  },
+  "supra": {
+    "definition": "En un texto, indica que algo aparece más arriba.",
+    "synonyms": [
+      "más arriba"
+    ],
+    "example": {
+      "word": "supra",
+      "text": "La nota dice «véase supra»."
+    },
+    "exampleSynonym": {
+      "word": "más arriba",
+      "text": "La nota dice «véase más arriba»."
+    }
+  },
+  "supranacional": {
+    "definition": "Que abarca varios países y está por encima de sus gobiernos.",
+    "synonyms": [
+      "que supera las fronteras nacionales"
+    ],
+    "example": {
+      "word": "supranacional",
+      "text": "Estudió una institución supranacional."
+    },
+    "exampleSynonym": {
+      "word": "que supera las fronteras nacionales",
+      "text": "Estudió una institución que supera las fronteras nacionales."
+    }
+  },
+  "sura": {
+    "definition": "Cada capítulo del Corán.",
+    "synonyms": [
+      "azora"
+    ],
+    "example": {
+      "word": "sura",
+      "text": "Leyó una sura del Corán."
+    },
+    "exampleSynonym": {
+      "word": "azora",
+      "text": "Leyó una azora del Corán."
+    }
+  },
+  "surcar": {
+    "definition": "Abrir surcos en la tierra al ararla.",
+    "synonyms": [
+      "abrir surcos"
+    ],
+    "example": {
+      "word": "surcar",
+      "text": "Salieron a surcar la tierra."
+    },
+    "exampleSynonym": {
+      "word": "abrir surcos",
+      "text": "Salieron a abrir surcos en la tierra."
+    }
+  },
+  "surrealismo": {
+    "definition": "Movimiento artístico que explora los sueños y el inconsciente.",
+    "synonyms": [
+      "movimiento surrealista"
+    ],
+    "example": {
+      "word": "surrealismo",
+      "text": "Estudió el surrealismo."
+    },
+    "exampleSynonym": {
+      "word": "movimiento surrealista",
+      "text": "Estudió el movimiento surrealista."
+    }
+  },
+  "surtir": {
+    "definition": "Dar a alguien o algo lo que necesita.",
+    "synonyms": [
+      "abastecer"
+    ],
+    "example": {
+      "word": "surtir",
+      "text": "Hay que surtir la tienda."
+    },
+    "exampleSynonym": {
+      "word": "abastecer",
+      "text": "Hay que abastecer la tienda."
+    }
+  },
+  "susceptibilidad": {
+    "definition": "Facilidad para recibir una impresión o un cambio.",
+    "synonyms": [
+      "sensibilidad"
+    ],
+    "example": {
+      "word": "susceptibilidad",
+      "text": "Estudió la susceptibilidad del material."
+    },
+    "exampleSynonym": {
+      "word": "sensibilidad",
+      "text": "Estudió la sensibilidad del material."
+    }
+  },
+  "suscitar": {
+    "definition": "Hacer que aparezca una reacción o sentimiento.",
+    "synonyms": [
+      "provocar"
+    ],
+    "example": {
+      "word": "suscitar",
+      "text": "La noticia pudo suscitar dudas."
+    },
+    "exampleSynonym": {
+      "word": "provocar",
+      "text": "La noticia pudo provocar dudas."
+    }
+  },
+  "suscribir": {
+    "definition": "Firmar un escrito para mostrar que se aprueba.",
+    "synonyms": [
+      "firmar"
+    ],
+    "example": {
+      "word": "suscribir",
+      "text": "Decidió suscribir el acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "firmar",
+      "text": "Decidió firmar el acuerdo."
+    }
+  },
+  "susodicho": {
+    "definition": "Que ya se mencionó antes.",
+    "synonyms": [
+      "citado"
+    ],
+    "example": {
+      "word": "susodicho",
+      "text": "El susodicho autor volvió al tema."
+    },
+    "exampleSynonym": {
+      "word": "citado",
+      "text": "El citado autor volvió al tema."
+    }
+  },
+  "suspicacia": {
+    "definition": "Tendencia a desconfiar de las intenciones ajenas.",
+    "synonyms": [
+      "desconfianza"
+    ],
+    "example": {
+      "word": "suspicacia",
+      "text": "Escuchó la oferta con suspicacia."
+    },
+    "exampleSynonym": {
+      "word": "desconfianza",
+      "text": "Escuchó la oferta con desconfianza."
+    }
+  },
+  "sustancioso": {
+    "definition": "Que alimenta mucho y aporta nutrientes.",
+    "synonyms": [
+      "nutritivo"
+    ],
+    "example": {
+      "word": "sustancioso",
+      "text": "Preparó un caldo sustancioso."
+    },
+    "exampleSynonym": {
+      "word": "nutritivo",
+      "text": "Preparó un caldo nutritivo."
+    }
+  },
+  "sustentador": {
+    "definition": "Que sostiene o mantiene algo.",
+    "synonyms": [
+      "que sostiene"
+    ],
+    "example": {
+      "word": "sustentador",
+      "text": "Revisó el muro sustentador."
+    },
+    "exampleSynonym": {
+      "word": "que sostiene",
+      "text": "Revisó el muro que sostiene la estructura."
+    }
+  },
+  "sustituidor": {
+    "definition": "Que sustituye a otra persona o cosa.",
+    "synonyms": [
+      "que reemplaza"
+    ],
+    "example": {
+      "word": "sustituidor",
+      "text": "El técnico sustituidor llegó hoy."
+    },
+    "exampleSynonym": {
+      "word": "que reemplaza",
+      "text": "El técnico que reemplaza al anterior llegó hoy."
+    }
+  },
+  "susurrante": {
+    "definition": "Que habla muy bajo.",
+    "synonyms": [
+      "cuchicheante"
+    ],
+    "example": {
+      "word": "susurrante",
+      "text": "Oyó una voz susurrante."
+    },
+    "exampleSynonym": {
+      "word": "cuchicheante",
+      "text": "Oyó una voz cuchicheante."
+    }
+  },
+  "susurrido": {
+    "definition": "Sonido bajo y suave, como el de hojas al moverse.",
+    "synonyms": [
+      "murmullo"
+    ],
+    "example": {
+      "word": "susurrido",
+      "text": "Oyó el susurrido de las hojas."
+    },
+    "exampleSynonym": {
+      "word": "murmullo",
+      "text": "Oyó el murmullo de las hojas."
+    }
+  },
+  "tabacalero": {
+    "definition": "Relacionado con el cultivo o comercio del tabaco.",
+    "synonyms": [
+      "del tabaco"
+    ],
+    "example": {
+      "word": "tabacalera",
+      "text": "Visitó una finca tabacalera."
+    },
+    "exampleSynonym": {
+      "word": "del tabaco",
+      "text": "Visitó una finca del tabaco."
+    }
+  },
+  "tabanco": {
+    "definition": "Puesto o tienda pequeña en una calle o mercado.",
+    "synonyms": [
+      "puesto"
+    ],
+    "example": {
+      "word": "tabanco",
+      "text": "Compró fruta en el tabanco."
+    },
+    "exampleSynonym": {
+      "word": "puesto",
+      "text": "Compró fruta en el puesto."
+    }
+  },
+  "tabaqueria": {
+    "definition": "Tienda donde se vende tabaco y productos relacionados.",
+    "synonyms": [
+      "tienda de tabaco"
+    ],
+    "example": {
+      "word": "tabaquería",
+      "text": "Pasó por la tabaquería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de tabaco",
+      "text": "Pasó por la tienda de tabaco."
+    }
+  },
+  "tabarra": {
+    "definition": "Molestia causada por algo o alguien insistente.",
+    "synonyms": [
+      "fastidio"
+    ],
+    "example": {
+      "word": "tabarra",
+      "text": "No quiso dar la tabarra."
+    },
+    "exampleSynonym": {
+      "word": "fastidio",
+      "text": "No quiso causar fastidio."
+    }
+  },
+  "tabernaculo": {
+    "definition": "Lugar de la iglesia donde se guarda el pan consagrado.",
+    "synonyms": [
+      "sagrario"
+    ],
+    "example": {
+      "word": "tabernáculo",
+      "text": "El texto describe el tabernáculo."
+    },
+    "exampleSynonym": {
+      "word": "sagrario",
+      "text": "El texto describe el sagrario."
+    }
+  },
+  "tablear": {
+    "definition": "Cortar madera para hacer tablas.",
+    "synonyms": [
+      "cortar en tablas"
+    ],
+    "example": {
+      "word": "tablear",
+      "text": "Aprendió a tablear la madera."
+    },
+    "exampleSynonym": {
+      "word": "cortar en tablas",
+      "text": "Aprendió a cortar en tablas la madera."
+    }
+  },
+  "tabletear": {
+    "definition": "Hacer un ruido repetido al chocar tablas.",
+    "synonyms": [
+      "repiquetear"
+    ],
+    "example": {
+      "word": "tabletear",
+      "text": "Las tablas empezaron a tabletear."
+    },
+    "exampleSynonym": {
+      "word": "repiquetear",
+      "text": "Las tablas empezaron a repiquetear."
+    }
+  },
+  "tabloide": {
+    "definition": "Periódico de tamaño menor que el habitual.",
+    "synonyms": [
+      "periódico pequeño"
+    ],
+    "example": {
+      "word": "tabloide",
+      "text": "Leyó un tabloide."
+    },
+    "exampleSynonym": {
+      "word": "periódico pequeño",
+      "text": "Leyó un periódico pequeño."
+    }
+  },
+  "tabuco": {
+    "definition": "Habitación pequeña y estrecha.",
+    "synonyms": [
+      "cuartucho"
+    ],
+    "example": {
+      "word": "tabuco",
+      "text": "Vivía en un tabuco."
+    },
+    "exampleSynonym": {
+      "word": "cuartucho",
+      "text": "Vivía en un cuartucho."
+    }
+  },
+  "tabular": {
+    "definition": "Ordenar datos en una tabla.",
+    "synonyms": [
+      "organizar"
+    ],
+    "example": {
+      "word": "tabular",
+      "text": "Hay que tabular los datos."
+    },
+    "exampleSynonym": {
+      "word": "organizar",
+      "text": "Hay que organizar los datos."
+    }
+  }
+}
