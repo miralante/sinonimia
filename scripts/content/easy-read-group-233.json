@@ -1,0 +1,1402 @@
+{
+  "round2512-espiritismo-kardec-doctrine": {
+    "definition": "Doctrina de Allan Kardec que sostiene que es posible comunicarse con espíritus.",
+    "synonyms": [
+      "doctrina de Kardec"
+    ],
+    "example": {
+      "word": "espiritismo",
+      "text": "Leyó sobre el espiritismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina de Kardec",
+      "text": "Leyó sobre la doctrina de Kardec."
+    }
+  },
+  "round2512-espiritualismo-philosophy": {
+    "definition": "Doctrina que sostiene que el alma es espiritual y no muere.",
+    "synonyms": [
+      "doctrina espiritualista"
+    ],
+    "example": {
+      "word": "espiritualismo",
+      "text": "Estudió el espiritualismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina espiritualista",
+      "text": "Estudió la doctrina espiritualista."
+    }
+  },
+  "round2512-espiritualidad-immaterial-quality": {
+    "definition": "Carácter de lo que no es material.",
+    "synonyms": [
+      "carácter espiritual"
+    ],
+    "example": {
+      "word": "espiritualidad",
+      "text": "Debatieron la espiritualidad del alma."
+    },
+    "exampleSynonym": {
+      "word": "carácter espiritual",
+      "text": "Debatieron el carácter espiritual del alma."
+    }
+  },
+  "round2513-espita-container-device": {
+    "definition": "Pieza que controla la salida de líquido o gas de un recipiente.",
+    "synonyms": [
+      "llave de salida"
+    ],
+    "example": {
+      "word": "espita",
+      "text": "Cerró la espita del depósito."
+    },
+    "exampleSynonym": {
+      "word": "llave de salida",
+      "text": "Cerró la llave de salida del depósito."
+    }
+  },
+  "round2513-esplendidez-generosity": {
+    "definition": "Generosidad al dar o compartir.",
+    "synonyms": [
+      "generosidad"
+    ],
+    "example": {
+      "word": "esplendidez",
+      "text": "Agradeció su esplendidez."
+    },
+    "exampleSynonym": {
+      "word": "generosidad",
+      "text": "Agradeció su generosidad."
+    }
+  },
+  "round2514-esplendor-prestige": {
+    "definition": "Prestigio y reconocimiento que alcanza alguien o algo.",
+    "synonyms": [
+      "gloria"
+    ],
+    "example": {
+      "word": "esplendor",
+      "text": "Recordó el esplendor de su carrera."
+    },
+    "exampleSynonym": {
+      "word": "gloria",
+      "text": "Recordó la gloria de su carrera."
+    }
+  },
+  "round2514-esplendor-peak": {
+    "definition": "Momento de mayor desarrollo o éxito.",
+    "synonyms": [
+      "auge"
+    ],
+    "example": {
+      "word": "esplendor",
+      "text": "La ciudad vivió su esplendor."
+    },
+    "exampleSynonym": {
+      "word": "auge",
+      "text": "La ciudad vivió su auge."
+    }
+  },
+  "round2514-espolada-wine": {
+    "definition": "Trago de vino.",
+    "synonyms": [
+      "trago"
+    ],
+    "example": {
+      "word": "espolada de vino",
+      "text": "Tomó una espolada de vino."
+    },
+    "exampleSynonym": {
+      "word": "trago",
+      "text": "Tomó un trago de vino."
+    }
+  },
+  "round2514-espolear-incite": {
+    "definition": "Animar o presionar a alguien para que actúe.",
+    "synonyms": [
+      "estimular"
+    ],
+    "example": {
+      "word": "espolear",
+      "text": "Quiso espolear al grupo."
+    },
+    "exampleSynonym": {
+      "word": "estimular",
+      "text": "Quiso estimular al grupo."
+    }
+  },
+  "round2519-espulgar-examine": {
+    "definition": "Examinar algo con cuidado, parte por parte.",
+    "synonyms": [
+      "revisar"
+    ],
+    "example": {
+      "word": "espulgar",
+      "text": "Quiso espulgar el texto."
+    },
+    "exampleSynonym": {
+      "word": "revisar",
+      "text": "Quiso revisar el texto."
+    }
+  },
+  "round2519-espumarajo-anger": {
+    "definition": "Estar muy furioso y mostrarlo con fuerza.",
+    "synonyms": [
+      "estar furioso"
+    ],
+    "example": {
+      "word": "echar espumarajos por la boca",
+      "text": "Parecía echar espumarajos por la boca."
+    },
+    "exampleSynonym": {
+      "word": "estar furioso",
+      "text": "Parecía estar furioso."
+    }
+  },
+  "round2524-esquirol-nonstriker": {
+    "definition": "Trabajador que no participa en una huelga.",
+    "synonyms": [
+      "no huelguista"
+    ],
+    "example": {
+      "word": "esquirol",
+      "text": "Lo llamaron esquirol."
+    },
+    "exampleSynonym": {
+      "word": "no huelguista",
+      "text": "Lo llamaron trabajador no huelguista."
+    }
+  },
+  "fenotipo": {
+    "definition": "Rasgos observables de un ser vivo. Dependen de sus genes y del ambiente.",
+    "synonyms": [
+      "rasgos observables"
+    ],
+    "example": {
+      "word": "fenotipo",
+      "text": "Estudió el fenotipo del animal."
+    },
+    "exampleSynonym": {
+      "word": "rasgos observables",
+      "text": "Estudió los rasgos observables del animal."
+    }
+  },
+  "trauma": {
+    "definition": "Daño emocional que puede quedar tras vivir algo muy difícil.",
+    "synonyms": [
+      "daño emocional"
+    ],
+    "example": {
+      "word": "trauma",
+      "text": "Habló de su trauma."
+    },
+    "exampleSynonym": {
+      "word": "daño emocional",
+      "text": "Habló de su daño emocional."
+    }
+  },
+  "trauma-fisico": {
+    "definition": "Lesión del cuerpo causada por un golpe o accidente.",
+    "synonyms": [
+      "lesión física"
+    ],
+    "example": {
+      "word": "trauma físico",
+      "text": "El informe menciona un trauma físico."
+    },
+    "exampleSynonym": {
+      "word": "lesión física",
+      "text": "El informe menciona una lesión física."
+    }
+  },
+  "round2529-estallar-noise": {
+    "definition": "Producir un ruido fuerte y seco.",
+    "synonyms": [
+      "retumbar"
+    ],
+    "example": {
+      "word": "estallar",
+      "text": "Se oyó estallar el trueno."
+    },
+    "exampleSynonym": {
+      "word": "retumbar",
+      "text": "Se oyó retumbar el trueno."
+    }
+  },
+  "round2529-estallar-event": {
+    "definition": "Comenzar de repente un conflicto o una crisis.",
+    "synonyms": [
+      "surgir"
+    ],
+    "example": {
+      "word": "estallar",
+      "text": "La crisis pudo estallar pronto."
+    },
+    "exampleSynonym": {
+      "word": "surgir",
+      "text": "La crisis pudo surgir pronto."
+    }
+  },
+  "round2530-estampar-mark": {
+    "definition": "Dejar una marca en una superficie.",
+    "synonyms": [
+      "imprimir"
+    ],
+    "example": {
+      "word": "estampar",
+      "text": "Quiso estampar su firma."
+    },
+    "exampleSynonym": {
+      "word": "imprimir",
+      "text": "Quiso imprimir su firma."
+    }
+  },
+  "round2530-estampar-throw": {
+    "definition": "Lanzar algo con fuerza contra una superficie.",
+    "synonyms": [
+      "arrojar"
+    ],
+    "example": {
+      "word": "estampar",
+      "text": "Pudo estampar el vaso contra el suelo."
+    },
+    "exampleSynonym": {
+      "word": "arrojar",
+      "text": "Pudo arrojar el vaso contra el suelo."
+    }
+  },
+  "round2531-estancar-activity": {
+    "definition": "Detener o frenar el avance de una actividad.",
+    "synonyms": [
+      "frenar"
+    ],
+    "example": {
+      "word": "estancar",
+      "text": "El retraso pudo estancar el proyecto."
+    },
+    "exampleSynonym": {
+      "word": "frenar",
+      "text": "El retraso pudo frenar el proyecto."
+    }
+  },
+  "round2535-estatus-legal": {
+    "definition": "Situación de una persona o entidad reconocida por la ley.",
+    "synonyms": [
+      "situación legal"
+    ],
+    "example": {
+      "word": "estatus",
+      "text": "Revisó su estatus legal."
+    },
+    "exampleSynonym": {
+      "word": "situación legal",
+      "text": "Revisó su situación legal."
+    }
+  },
+  "peregrinar-2": {
+    "definition": "Viajar a un lugar sagrado por motivos religiosos.",
+    "synonyms": [
+      "ir en peregrinación"
+    ],
+    "example": {
+      "word": "peregrinar",
+      "text": "Decidió peregrinar a la ciudad."
+    },
+    "exampleSynonym": {
+      "word": "ir en peregrinación",
+      "text": "Decidió ir en peregrinación a la ciudad."
+    }
+  },
+  "perendengue-3": {
+    "definition": "Adornos o accesorios que alguien lleva puestos.",
+    "synonyms": [
+      "adornos"
+    ],
+    "example": {
+      "word": "perendengue",
+      "text": "Lucía sus perendengues."
+    },
+    "exampleSynonym": {
+      "word": "adornos",
+      "text": "Lucía sus adornos."
+    }
+  },
+  "perendengue-4": {
+    "definition": "Dificultades que complican una situación.",
+    "synonyms": [
+      "trabas"
+    ],
+    "example": {
+      "word": "perendengue",
+      "text": "Surgieron varios perendengues."
+    },
+    "exampleSynonym": {
+      "word": "trabas",
+      "text": "Surgieron varias trabas."
+    }
+  },
+  "perentoriedad-2": {
+    "definition": "Urgencia de algo que no puede esperar.",
+    "synonyms": [
+      "urgencia"
+    ],
+    "example": {
+      "word": "perentoriedad",
+      "text": "Explicó la perentoriedad del plazo."
+    },
+    "exampleSynonym": {
+      "word": "urgencia",
+      "text": "Explicó la urgencia del plazo."
+    }
+  },
+  "perfilar-2": {
+    "definition": "Describir los rasgos principales de alguien.",
+    "synonyms": [
+      "describir"
+    ],
+    "example": {
+      "word": "perfilar",
+      "text": "Quiso perfilar al personaje."
+    },
+    "exampleSynonym": {
+      "word": "describir",
+      "text": "Quiso describir al personaje."
+    }
+  },
+  "perfilar-3": {
+    "definition": "Terminar algo con cuidado en sus detalles.",
+    "synonyms": [
+      "pulir"
+    ],
+    "example": {
+      "word": "perfilar",
+      "text": "Quiso perfilar el trabajo."
+    },
+    "exampleSynonym": {
+      "word": "pulir",
+      "text": "Quiso pulir el trabajo."
+    }
+  },
+  "perfilar-4": {
+    "definition": "Dar a una pieza una forma determinada de perfil.",
+    "synonyms": [
+      "dar forma"
+    ],
+    "example": {
+      "word": "perfilar",
+      "text": "Quiso perfilar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "dar forma",
+      "text": "Quiso dar forma a la pieza."
+    }
+  },
+  "perfilar-5": {
+    "definition": "Colocarse de lado para mostrar el perfil.",
+    "synonyms": [
+      "de lado"
+    ],
+    "example": {
+      "word": "perfilar",
+      "text": "Se pudo perfilar ante la cámara."
+    },
+    "exampleSynonym": {
+      "word": "de lado",
+      "text": "Se pudo poner de lado ante la cámara."
+    }
+  },
+  "perfilar-6": {
+    "definition": "Mostrarse con claridad o verse nítidamente.",
+    "synonyms": [
+      "distinguir"
+    ],
+    "example": {
+      "word": "perfilar",
+      "text": "La silueta se pudo perfilar."
+    },
+    "exampleSynonym": {
+      "word": "distinguir",
+      "text": "La silueta se pudo distinguir."
+    }
+  },
+  "perfilar-7": {
+    "definition": "Arreglarse y adornarse para un acto.",
+    "synonyms": [
+      "arreglarse"
+    ],
+    "example": {
+      "word": "perfilar",
+      "text": "Quiso perfilarse para la fiesta."
+    },
+    "exampleSynonym": {
+      "word": "arreglarse",
+      "text": "Quiso arreglarse para la fiesta."
+    }
+  },
+  "perfusion-2": {
+    "definition": "Baño o aplicación de una sustancia sobre la piel.",
+    "synonyms": [
+      "baño de la piel"
+    ],
+    "example": {
+      "word": "perfusión",
+      "text": "El texto cita una perfusión."
+    },
+    "exampleSynonym": {
+      "word": "baño de la piel",
+      "text": "El texto cita un baño de la piel."
+    }
+  },
+  "pergamino-2": {
+    "definition": "Documento antiguo escrito sobre pergamino.",
+    "synonyms": [
+      "documento antiguo"
+    ],
+    "example": {
+      "word": "pergamino",
+      "text": "Leyó un pergamino."
+    },
+    "exampleSynonym": {
+      "word": "documento antiguo",
+      "text": "Leyó un documento antiguo."
+    }
+  },
+  "pergamino-3": {
+    "definition": "Origen noble de una familia probado con documentos.",
+    "synonyms": [
+      "linaje noble"
+    ],
+    "example": {
+      "word": "pergamino",
+      "text": "El libro cita su pergamino."
+    },
+    "exampleSynonym": {
+      "word": "linaje noble",
+      "text": "El libro cita su linaje noble."
+    }
+  },
+  "pericial-2": {
+    "definition": "Empleado de aduanas que revisa equipajes y mercancías.",
+    "synonyms": [
+      "revisor de aduanas"
+    ],
+    "example": {
+      "word": "pericial",
+      "text": "El pericial revisó el equipaje."
+    },
+    "exampleSynonym": {
+      "word": "revisor de aduanas",
+      "text": "El revisor de aduanas revisó el equipaje."
+    }
+  },
+  "periferia-2": {
+    "definition": "Borde exterior de un círculo.",
+    "synonyms": [
+      "circunferencia"
+    ],
+    "example": {
+      "word": "periferia",
+      "text": "Marcó la periferia del círculo."
+    },
+    "exampleSynonym": {
+      "word": "circunferencia",
+      "text": "Marcó la circunferencia del círculo."
+    }
+  },
+  "periferia-3": {
+    "definition": "Borde exterior de una figura curva.",
+    "synonyms": [
+      "borde"
+    ],
+    "example": {
+      "word": "periferia",
+      "text": "Dibujó la periferia de la figura."
+    },
+    "exampleSynonym": {
+      "word": "borde",
+      "text": "Dibujó el borde de la figura."
+    }
+  },
+  "periferico-2": {
+    "definition": "Aparato conectado a un ordenador para añadir funciones.",
+    "synonyms": [
+      "dispositivo externo"
+    ],
+    "example": {
+      "word": "periférico",
+      "text": "Conectó un periférico."
+    },
+    "exampleSynonym": {
+      "word": "dispositivo externo",
+      "text": "Conectó un dispositivo externo."
+    }
+  },
+  "perifollo-2": {
+    "definition": "Adornos excesivos en la ropa o el peinado.",
+    "synonyms": [
+      "adornos excesivos"
+    ],
+    "example": {
+      "word": "perifollo",
+      "text": "No le gustaban sus perifollos."
+    },
+    "exampleSynonym": {
+      "word": "adornos excesivos",
+      "text": "No le gustaban sus adornos excesivos."
+    }
+  },
+  "perimetral-2": {
+    "definition": "Situado en el contorno exterior de una superficie.",
+    "synonyms": [
+      "del perímetro"
+    ],
+    "example": {
+      "word": "perimetral",
+      "text": "Revisó la línea perimetral."
+    },
+    "exampleSynonym": {
+      "word": "del perímetro",
+      "text": "Revisó la línea del perímetro."
+    }
+  },
+  "perifrasi-2": {
+    "definition": "Grupo de palabras que expresa una idea de forma indirecta.",
+    "synonyms": [
+      "rodeo verbal"
+    ],
+    "example": {
+      "word": "perífrasis",
+      "text": "Usó una perífrasis."
+    },
+    "exampleSynonym": {
+      "word": "rodeo verbal",
+      "text": "Usó un rodeo verbal."
+    }
+  },
+  "perifrasi-3": {
+    "definition": "Grupo de verbos que juntos expresan una sola acción.",
+    "synonyms": [
+      "grupo verbal"
+    ],
+    "example": {
+      "word": "perífrasis",
+      "text": "Analizó una perífrasis verbal."
+    },
+    "exampleSynonym": {
+      "word": "grupo verbal",
+      "text": "Analizó un grupo verbal."
+    }
+  },
+  "perinola-2": {
+    "definition": "Adorno con forma de peonza pequeña.",
+    "synonyms": [
+      "adorno de peonza"
+    ],
+    "example": {
+      "word": "perinola",
+      "text": "Vio una perinola en la caja."
+    },
+    "exampleSynonym": {
+      "word": "adorno de peonza",
+      "text": "Vio un adorno de peonza en la caja."
+    }
+  },
+  "periodismo-2": {
+    "definition": "Estudios para aprender a trabajar como periodista.",
+    "synonyms": [
+      "periodista"
+    ],
+    "example": {
+      "word": "periodismo",
+      "text": "Estudia periodismo."
+    },
+    "exampleSynonym": {
+      "word": "periodista",
+      "text": "Estudia para ser periodista."
+    }
+  },
+  "peripatetico-2": {
+    "definition": "Relacionado con la filosofía de Aristóteles.",
+    "synonyms": [
+      "de Aristóteles"
+    ],
+    "example": {
+      "word": "peripatético",
+      "text": "Leyó un texto peripatético."
+    },
+    "exampleSynonym": {
+      "word": "de Aristóteles",
+      "text": "Leyó un texto de Aristóteles."
+    }
+  },
+  "peripato-2": {
+    "definition": "Doctrina filosófica de Aristóteles.",
+    "synonyms": [
+      "filosofía aristotélica"
+    ],
+    "example": {
+      "word": "peripato",
+      "text": "Estudió el peripato."
+    },
+    "exampleSynonym": {
+      "word": "filosofía aristotélica",
+      "text": "Estudió la filosofía aristotélica."
+    }
+  },
+  "peripecia-2": {
+    "definition": "Cambio repentino en la acción de una obra.",
+    "synonyms": [
+      "giro"
+    ],
+    "example": {
+      "word": "peripecia",
+      "text": "Analizó la peripecia de la obra."
+    },
+    "exampleSynonym": {
+      "word": "giro",
+      "text": "Analizó el giro de la obra."
+    }
+  },
+  "periplo-2": {
+    "definition": "Trayectoria de las ideas o creencias de alguien.",
+    "synonyms": [
+      "recorrido intelectual"
+    ],
+    "example": {
+      "word": "periplo",
+      "text": "Estudió su periplo intelectual."
+    },
+    "exampleSynonym": {
+      "word": "recorrido intelectual",
+      "text": "Estudió su recorrido intelectual."
+    }
+  },
+  "periplo-3": {
+    "definition": "Viaje por mar que rodea una costa o región.",
+    "synonyms": [
+      "viaje marítimo"
+    ],
+    "example": {
+      "word": "periplo",
+      "text": "Relató su periplo."
+    },
+    "exampleSynonym": {
+      "word": "viaje marítimo",
+      "text": "Relató su viaje marítimo."
+    }
+  },
+  "periplo-4": {
+    "definition": "Relato antiguo de un viaje alrededor de una costa.",
+    "synonyms": [
+      "relato de viaje"
+    ],
+    "example": {
+      "word": "periplo",
+      "text": "Leyó un periplo."
+    },
+    "exampleSynonym": {
+      "word": "relato de viaje",
+      "text": "Leyó un relato de viaje."
+    }
+  },
+  "round2585-excusar-decline": {
+    "definition": "Rechazar hacer algo o dar una razón para no hacerlo.",
+    "synonyms": [
+      "declinar"
+    ],
+    "example": {
+      "word": "excusar",
+      "text": "Quiso excusar su asistencia."
+    },
+    "exampleSynonym": {
+      "word": "declinar",
+      "text": "Quiso declinar la invitación."
+    }
+  },
+  "round2585-execrar-reprove": {
+    "definition": "Condenar algo con mucha dureza.",
+    "synonyms": [
+      "condenar"
+    ],
+    "example": {
+      "word": "execrar",
+      "text": "Quiso execrar aquella conducta."
+    },
+    "exampleSynonym": {
+      "word": "condenar",
+      "text": "Quiso condenar aquella conducta."
+    }
+  },
+  "round2585-execrar-hate": {
+    "definition": "Sentir un rechazo muy fuerte hacia alguien o algo.",
+    "synonyms": [
+      "aborrecer"
+    ],
+    "example": {
+      "word": "execrar",
+      "text": "Llegó a execrar la mentira."
+    },
+    "exampleSynonym": {
+      "word": "aborrecer",
+      "text": "Llegó a aborrecer la mentira."
+    }
+  },
+  "round2586-exfoliador-product": {
+    "definition": "Producto o herramienta que retira células muertas de la piel.",
+    "synonyms": [
+      "producto exfoliante"
+    ],
+    "example": {
+      "word": "exfoliador",
+      "text": "Compró un exfoliador."
+    },
+    "exampleSynonym": {
+      "word": "producto exfoliante",
+      "text": "Compró un producto exfoliante."
+    }
+  },
+  "round2587-exfoliante-product": {
+    "definition": "Producto que retira células muertas de la piel.",
+    "synonyms": [
+      "producto exfoliante"
+    ],
+    "example": {
+      "word": "exfoliante",
+      "text": "Usó un exfoliante suave."
+    },
+    "exampleSynonym": {
+      "word": "producto exfoliante",
+      "text": "Usó un producto exfoliante suave."
+    }
+  },
+  "round2587-exfoliar-skin": {
+    "definition": "Retirar las células muertas de la superficie de la piel.",
+    "synonyms": [
+      "retirar células muertas"
+    ],
+    "example": {
+      "word": "exfoliar",
+      "text": "Quiso exfoliar la piel."
+    },
+    "exampleSynonym": {
+      "word": "retirar células muertas",
+      "text": "Quiso retirar células muertas de la piel."
+    }
+  },
+  "round2590-exoneracion-dismissal": {
+    "definition": "Separación de alguien de su cargo.",
+    "synonyms": [
+      "destitución"
+    ],
+    "example": {
+      "word": "exoneración",
+      "text": "Anunció su exoneración."
+    },
+    "exampleSynonym": {
+      "word": "destitución",
+      "text": "Anunció su destitución."
+    }
+  },
+  "round2591-exonerar-dismissal": {
+    "definition": "Apartar a alguien del cargo que ocupaba.",
+    "synonyms": [
+      "destituir"
+    ],
+    "example": {
+      "word": "exonerar",
+      "text": "Decidieron exonerar al director."
+    },
+    "exampleSynonym": {
+      "word": "destituir",
+      "text": "Decidieron destituir al director."
+    }
+  },
+  "round2593-expatriacion-voluntary": {
+    "definition": "Salida del propio país para vivir en otro.",
+    "synonyms": [
+      "emigración"
+    ],
+    "example": {
+      "word": "expatriación",
+      "text": "Estudió su expatriación."
+    },
+    "exampleSynonym": {
+      "word": "emigración",
+      "text": "Estudió su emigración."
+    }
+  },
+  "round2593-expatriar-pronominal": {
+    "definition": "Salir del propio país para vivir en otro.",
+    "synonyms": [
+      "emigrar"
+    ],
+    "example": {
+      "word": "expatriar",
+      "text": "Decidió expatriarse."
+    },
+    "exampleSynonym": {
+      "word": "emigrar",
+      "text": "Decidió emigrar."
+    }
+  },
+  "round2594-expedir-document": {
+    "definition": "Entregar oficialmente un documento o permiso.",
+    "synonyms": [
+      "emitir"
+    ],
+    "example": {
+      "word": "expedir",
+      "text": "Pidió expedir el permiso."
+    },
+    "exampleSynonym": {
+      "word": "emitir",
+      "text": "Pidió emitir el permiso."
+    }
+  },
+  "round2594-expedir-send": {
+    "definition": "Enviar cartas o paquetes a su destino.",
+    "synonyms": [
+      "remitir"
+    ],
+    "example": {
+      "word": "expedir",
+      "text": "Quiso expedir el paquete."
+    },
+    "exampleSynonym": {
+      "word": "remitir",
+      "text": "Quiso remitir el paquete."
+    }
+  },
+  "round2594-expedir-decree": {
+    "definition": "Dictar oficialmente una orden o resolución.",
+    "synonyms": [
+      "dictar"
+    ],
+    "example": {
+      "word": "expedir",
+      "text": "El juez decidió expedir la orden."
+    },
+    "exampleSynonym": {
+      "word": "dictar",
+      "text": "El juez decidió dictar la orden."
+    }
+  },
+  "round2595-expirar-exhale": {
+    "definition": "Sacar el aire de los pulmones.",
+    "synonyms": [
+      "espirar"
+    ],
+    "example": {
+      "word": "expirar",
+      "text": "Debía expirar lentamente."
+    },
+    "exampleSynonym": {
+      "word": "espirar",
+      "text": "Debía espirar lentamente."
+    }
+  },
+  "round2595-explayar-pronominal": {
+    "definition": "Hablar o escribir con detalle sobre algo.",
+    "synonyms": [
+      "extenderse"
+    ],
+    "example": {
+      "word": "explayar",
+      "text": "Quiso explayarse sobre el tema."
+    },
+    "exampleSynonym": {
+      "word": "extenderse",
+      "text": "Quiso extenderse sobre el tema."
+    }
+  },
+  "round2597-exponer-explain": {
+    "definition": "Explicar una idea de forma ordenada.",
+    "synonyms": [
+      "presentar"
+    ],
+    "example": {
+      "word": "exponer",
+      "text": "Quiso exponer su idea."
+    },
+    "exampleSynonym": {
+      "word": "presentar",
+      "text": "Quiso presentar su idea."
+    }
+  },
+  "round2597-exponer-risk": {
+    "definition": "Poner a alguien o algo en peligro de sufrir daño.",
+    "synonyms": [
+      "arriesgar"
+    ],
+    "example": {
+      "word": "exponer",
+      "text": "No quiso exponer al grupo al peligro."
+    },
+    "exampleSynonym": {
+      "word": "arriesgar",
+      "text": "No quiso arriesgar la seguridad del grupo."
+    }
+  },
+  "round2597-expositor-display": {
+    "definition": "Mueble o vitrina donde se muestran productos.",
+    "synonyms": [
+      "vitrina"
+    ],
+    "example": {
+      "word": "expositor",
+      "text": "Miró los libros del expositor."
+    },
+    "exampleSynonym": {
+      "word": "vitrina",
+      "text": "Miró los libros de la vitrina."
+    }
+  },
+  "round2599-expurgar-purify": {
+    "definition": "Limpiar algo quitando lo que se considera dañino o impuro.",
+    "synonyms": [
+      "depurar"
+    ],
+    "example": {
+      "word": "expurgar",
+      "text": "Quiso expurgar el texto."
+    },
+    "exampleSynonym": {
+      "word": "depurar",
+      "text": "Quiso depurar el texto."
+    }
+  },
+  "round2600-exquisitez-overdelicacy": {
+    "definition": "Delicadeza exagerada al comportarse.",
+    "synonyms": [
+      "remilgo"
+    ],
+    "example": {
+      "word": "exquisitez",
+      "text": "Criticó su exquisitez al comer."
+    },
+    "exampleSynonym": {
+      "word": "remilgo",
+      "text": "Criticó su remilgo al comer."
+    }
+  },
+  "round2600-extender-unfold": {
+    "definition": "Abrir algo que estaba doblado o enrollado.",
+    "synonyms": [
+      "desplegar"
+    ],
+    "example": {
+      "word": "extender",
+      "text": "Quiso extender el mapa."
+    },
+    "exampleSynonym": {
+      "word": "desplegar",
+      "text": "Quiso desplegar el mapa."
+    }
+  },
+  "round2601-extensor-muscle": {
+    "definition": "Músculo que ayuda a estirar una parte del cuerpo.",
+    "synonyms": [
+      "músculo extensor"
+    ],
+    "example": {
+      "word": "extensor",
+      "text": "Estudió el extensor del brazo."
+    },
+    "exampleSynonym": {
+      "word": "músculo extensor",
+      "text": "Estudió ese músculo extensor del brazo."
+    }
+  },
+  "round2602-extirpar-uproot": {
+    "definition": "Arrancar algo de raíz.",
+    "synonyms": [
+      "arrancar"
+    ],
+    "example": {
+      "word": "extirpar",
+      "text": "Quiso extirpar la planta."
+    },
+    "exampleSynonym": {
+      "word": "arrancar",
+      "text": "Quiso arrancar la planta."
+    }
+  },
+  "round2602-extirpar-eradicate": {
+    "definition": "Eliminar por completo una práctica o problema.",
+    "synonyms": [
+      "erradicar"
+    ],
+    "example": {
+      "word": "extirpar",
+      "text": "Quiso extirpar la costumbre."
+    },
+    "exampleSynonym": {
+      "word": "erradicar",
+      "text": "Quiso erradicar la costumbre."
+    }
+  },
+  "round2603-extracto-passage": {
+    "definition": "Parte breve tomada de una obra más extensa.",
+    "synonyms": [
+      "fragmento"
+    ],
+    "example": {
+      "word": "extracto",
+      "text": "Leyó un extracto del libro."
+    },
+    "exampleSynonym": {
+      "word": "fragmento",
+      "text": "Leyó un fragmento del libro."
+    }
+  },
+  "round2604-extraer-chemical": {
+    "definition": "Separar y obtener una sustancia de una mezcla.",
+    "synonyms": [
+      "separar"
+    ],
+    "example": {
+      "word": "extraer",
+      "text": "Quiso extraer la sustancia."
+    },
+    "exampleSynonym": {
+      "word": "separar",
+      "text": "Quiso separar la sustancia."
+    }
+  },
+  "round2604-extraer-infer": {
+    "definition": "Obtener información o conclusiones de unos datos.",
+    "synonyms": [
+      "deducir"
+    ],
+    "example": {
+      "word": "extraer",
+      "text": "Quiso extraer una conclusión."
+    },
+    "exampleSynonym": {
+      "word": "deducir",
+      "text": "Quiso deducir una conclusión."
+    }
+  },
+  "round2604-extralimitarse-abuse": {
+    "definition": "Aprovecharse demasiado de la paciencia de alguien.",
+    "synonyms": [
+      "abusar"
+    ],
+    "example": {
+      "word": "extralimitarse",
+      "text": "No quiso extralimitarse con su amigo."
+    },
+    "exampleSynonym": {
+      "word": "abusar",
+      "text": "No quiso abusar de su amigo."
+    }
+  },
+  "round2604-extranjerismo-customs": {
+    "definition": "Afición excesiva a las costumbres de otros países.",
+    "synonyms": [
+      "afición a lo extranjero"
+    ],
+    "example": {
+      "word": "extranjerismo",
+      "text": "Criticó su extranjerismo."
+    },
+    "exampleSynonym": {
+      "word": "afición a lo extranjero",
+      "text": "Criticó su afición a lo extranjero."
+    }
+  },
+  "round2605-extranjerizar-pronominal": {
+    "definition": "Adoptar costumbres o palabras de otros países.",
+    "synonyms": [
+      "adoptar costumbres extranjeras"
+    ],
+    "example": {
+      "word": "extranjerizar",
+      "text": "Podía extranjerizarse al viajar."
+    },
+    "exampleSynonym": {
+      "word": "adoptar costumbres extranjeras",
+      "text": "Podía adoptar costumbres extranjeras al viajar."
+    }
+  },
+  "round2605-extraneza-surprise": {
+    "definition": "Sorpresa ante algo poco habitual.",
+    "synonyms": [
+      "asombro"
+    ],
+    "example": {
+      "word": "extrañeza",
+      "text": "Sintió extrañeza al verlo."
+    },
+    "exampleSynonym": {
+      "word": "asombro",
+      "text": "Sintió asombro al verlo."
+    }
+  },
+  "round2606-extravio-disorientation": {
+    "definition": "Pérdida del rumbo.",
+    "synonyms": [
+      "desorientación"
+    ],
+    "example": {
+      "word": "extravío",
+      "text": "Sufrió un extravío en el camino."
+    },
+    "exampleSynonym": {
+      "word": "desorientación",
+      "text": "Sufrió una desorientación en el camino."
+    }
+  },
+  "round2606-extravio-misconduct": {
+    "definition": "Desviación de la conducta que se considera correcta.",
+    "synonyms": [
+      "mala conducta"
+    ],
+    "example": {
+      "word": "extravío",
+      "text": "El texto critica su extravío."
+    },
+    "exampleSynonym": {
+      "word": "mala conducta",
+      "text": "El texto critica su mala conducta."
+    }
+  },
+  "round2608-eyacular-semen": {
+    "definition": "Expulsar semen del cuerpo, generalmente durante el orgasmo.",
+    "synonyms": [
+      "expulsión de semen"
+    ],
+    "example": {
+      "word": "eyacular",
+      "text": "El texto explica qué es eyacular."
+    },
+    "exampleSynonym": {
+      "word": "expulsión de semen",
+      "text": "El texto explica la expulsión de semen."
+    }
+  },
+  "round2611-faccioso-disruptive": {
+    "definition": "Que altera la tranquilidad pública con rebeldía.",
+    "synonyms": [
+      "rebelde"
+    ],
+    "example": {
+      "word": "faccioso",
+      "text": "El relato describe a un faccioso."
+    },
+    "exampleSynonym": {
+      "word": "rebelde",
+      "text": "El relato describe a un rebelde."
+    }
+  },
+  "round2612-faceta-aspect": {
+    "definition": "Uno de los aspectos de una persona o cosa.",
+    "synonyms": [
+      "aspecto"
+    ],
+    "example": {
+      "word": "faceta",
+      "text": "Mostró otra faceta de su trabajo."
+    },
+    "exampleSynonym": {
+      "word": "aspecto",
+      "text": "Mostró otro aspecto de su trabajo."
+    }
+  },
+  "round2612-facha-ridiculous": {
+    "definition": "Persona o cosa de aspecto ridículo. Se usa como insulto.",
+    "synonyms": [
+      "figura ridícula"
+    ],
+    "example": {
+      "word": "facha",
+      "text": "Lo llamó facha por su aspecto."
+    },
+    "exampleSynonym": {
+      "word": "figura ridícula",
+      "text": "Lo llamó figura ridícula por su aspecto."
+    }
+  },
+  "round2612-fachenda-person": {
+    "definition": "Hombre vanidoso que presume mucho.",
+    "synonyms": [
+      "presumido"
+    ],
+    "example": {
+      "word": "fachenda",
+      "text": "Era un fachenda."
+    },
+    "exampleSynonym": {
+      "word": "presumido",
+      "text": "Era un presumido."
+    }
+  },
+  "round2615-factico-evidence": {
+    "definition": "Basado en hechos comprobables.",
+    "synonyms": [
+      "basado en hechos"
+    ],
+    "example": {
+      "word": "fáctico",
+      "text": "Examinó el dato fáctico."
+    },
+    "exampleSynonym": {
+      "word": "basado en hechos",
+      "text": "Examinó el dato basado en hechos."
+    }
+  },
+  "round2616-facultad-ability": {
+    "definition": "Capacidad natural o aprendida para hacer algo.",
+    "synonyms": [
+      "aptitud"
+    ],
+    "example": {
+      "word": "facultad",
+      "text": "Mostró su facultad para aprender."
+    },
+    "exampleSynonym": {
+      "word": "aptitud",
+      "text": "Mostró su aptitud para aprender."
+    }
+  },
+  "round2618-fajar-wrap": {
+    "definition": "Envolver o sujetar algo con una faja.",
+    "synonyms": [
+      "envolver"
+    ],
+    "example": {
+      "word": "fajar",
+      "text": "Quiso fajar la caja."
+    },
+    "exampleSynonym": {
+      "word": "envolver",
+      "text": "Quiso envolver la caja."
+    }
+  },
+  "round2619-falacia-deceit": {
+    "definition": "Engaño que hace creer algo falso.",
+    "synonyms": [
+      "engaño"
+    ],
+    "example": {
+      "word": "falacia",
+      "text": "Descubrió la falacia."
+    },
+    "exampleSynonym": {
+      "word": "engaño",
+      "text": "Descubrió el engaño."
+    }
+  },
+  "round2624-fallo-error": {
+    "definition": "Error o equivocación.",
+    "synonyms": [
+      "equivocación"
+    ],
+    "example": {
+      "word": "fallo",
+      "text": "Detectó un fallo."
+    },
+    "exampleSynonym": {
+      "word": "equivocación",
+      "text": "Detectó una equivocación."
+    }
+  },
+  "round2626-falsedad-documental": {
+    "definition": "Alteración o fabricación de un documento falso.",
+    "synonyms": [
+      "falsificación del documento"
+    ],
+    "example": {
+      "word": "falsedad",
+      "text": "Investigaron la falsedad del documento."
+    },
+    "exampleSynonym": {
+      "word": "falsificación del documento",
+      "text": "Investigaron la falsificación del documento."
+    }
+  },
+  "round2639-farruca-dance": {
+    "definition": "Baile flamenco que sigue el ritmo de la farruca.",
+    "synonyms": [
+      "baile flamenco"
+    ],
+    "example": {
+      "word": "farruca",
+      "text": "Bailó una farruca."
+    },
+    "exampleSynonym": {
+      "word": "baile flamenco",
+      "text": "Bailó un baile flamenco."
+    }
+  },
+  "round2641-fasto-splendor": {
+    "definition": "Lujo con que se celebra algo.",
+    "synonyms": [
+      "esplendor"
+    ],
+    "example": {
+      "word": "fasto",
+      "text": "Celebraron la fiesta con fasto."
+    },
+    "exampleSynonym": {
+      "word": "esplendor",
+      "text": "Celebraron la fiesta con esplendor."
+    }
+  },
+  "round2643-fatuo-conceited": {
+    "definition": "Que presume sin motivo suficiente.",
+    "synonyms": [
+      "vanidoso"
+    ],
+    "example": {
+      "word": "fatuo",
+      "text": "Era un hombre fatuo."
+    },
+    "exampleSynonym": {
+      "word": "vanidoso",
+      "text": "Era un hombre vanidoso."
+    }
+  },
+  "round2646-fe-religious": {
+    "definition": "Creencia en una religión o realidad espiritual.",
+    "synonyms": [
+      "creencia religiosa"
+    ],
+    "example": {
+      "word": "fe",
+      "text": "Habló de su fe."
+    },
+    "exampleSynonym": {
+      "word": "creencia religiosa",
+      "text": "Habló de su creencia religiosa."
+    }
+  },
+  "round2651-felpudo-adjective": {
+    "definition": "Cubierto de pelo corto y suave.",
+    "synonyms": [
+      "aterciopelado"
+    ],
+    "example": {
+      "word": "felpudo",
+      "text": "Tenía un tacto felpudo."
+    },
+    "exampleSynonym": {
+      "word": "aterciopelado",
+      "text": "Tenía un tacto aterciopelado."
+    }
+  },
+  "round2655-feriar-barter": {
+    "definition": "Intercambiar una cosa por otra.",
+    "synonyms": [
+      "trocar"
+    ],
+    "example": {
+      "word": "feriar",
+      "text": "Quiso feriar el objeto."
+    },
+    "exampleSynonym": {
+      "word": "trocar",
+      "text": "Quiso trocar el objeto."
+    }
+  }
+}
