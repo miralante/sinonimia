@@ -256228,9 +256228,7 @@
   },
   {
     "entry": "paletada-blow",
-    "remove": [
-      "paletazo"
-    ],
+    "remove": [],
     "set": {
       "exampleSynonym": {
         "word": "golpe con la paleta",

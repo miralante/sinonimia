@@ -1,0 +1,1402 @@
+{
+  "orden-religious": {
+    "definition": "Comunidad religiosa que sigue unas reglas comunes.",
+    "synonyms": [
+      "comunidad religiosa"
+    ],
+    "example": {
+      "word": "orden",
+      "text": "Entró en una orden religiosa."
+    },
+    "exampleSynonym": {
+      "word": "comunidad religiosa",
+      "text": "Entró en una comunidad religiosa."
+    }
+  },
+  "orden-ranking": {
+    "definition": "Lugar que ocupa alguien o algo en una lista ordenada.",
+    "synonyms": [
+      "posición"
+    ],
+    "example": {
+      "word": "orden",
+      "text": "Decidieron el orden de los participantes."
+    },
+    "exampleSynonym": {
+      "word": "posición",
+      "text": "Decidieron la posición de los participantes."
+    }
+  },
+  "orfismo-art": {
+    "definition": "Arte del siglo XX que usa colores vivos y formas geométricas.",
+    "synonyms": [
+      "arte de colores y formas"
+    ],
+    "example": {
+      "word": "orfismo",
+      "text": "Estudió el orfismo en clase."
+    },
+    "exampleSynonym": {
+      "word": "arte de colores y formas",
+      "text": "Estudió el arte de colores y formas en clase."
+    }
+  },
+  "organizacion-group": {
+    "definition": "Grupo de personas que trabaja para lograr algo en común.",
+    "synonyms": [
+      "grupo"
+    ],
+    "example": {
+      "word": "organización",
+      "text": "La organización ayudó al barrio."
+    },
+    "exampleSynonym": {
+      "word": "grupo",
+      "text": "El grupo ayudó al barrio."
+    }
+  },
+  "organizacion-structure": {
+    "definition": "Forma en que se colocan y relacionan las partes de algo.",
+    "synonyms": [
+      "estructura"
+    ],
+    "example": {
+      "word": "organización",
+      "text": "Revisó la organización del sistema."
+    },
+    "exampleSynonym": {
+      "word": "estructura",
+      "text": "Revisó la estructura del sistema."
+    }
+  },
+  "organo-instrument": {
+    "definition": "Instrumento de teclado que produce sonidos con tubos o electricidad.",
+    "synonyms": [
+      "instrumento de teclado"
+    ],
+    "example": {
+      "word": "órgano",
+      "text": "Tocó el órgano en la iglesia."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de teclado",
+      "text": "Tocó el instrumento de teclado en la iglesia."
+    }
+  },
+  "organo-institution": {
+    "definition": "Parte de una institución que cumple una función concreta.",
+    "synonyms": [
+      "unidad"
+    ],
+    "example": {
+      "word": "órgano",
+      "text": "El órgano tomó la decisión."
+    },
+    "exampleSynonym": {
+      "word": "unidad",
+      "text": "La unidad tomó la decisión."
+    }
+  },
+  "organo-publication": {
+    "definition": "Medio que informa oficialmente en nombre de un grupo.",
+    "synonyms": [
+      "medio oficial"
+    ],
+    "example": {
+      "word": "órgano",
+      "text": "El periódico era órgano del partido."
+    },
+    "exampleSynonym": {
+      "word": "medio oficial",
+      "text": "El periódico era medio oficial del partido."
+    }
+  },
+  "organologia-music": {
+    "definition": "Estudio de los instrumentos musicales y su historia.",
+    "synonyms": [
+      "estudio de instrumentos musicales"
+    ],
+    "example": {
+      "word": "organología",
+      "text": "Estudió organología en la universidad."
+    },
+    "exampleSynonym": {
+      "word": "estudio de instrumentos musicales",
+      "text": "Hizo un estudio de instrumentos musicales en la universidad."
+    }
+  },
+  "orgia-sexual": {
+    "definition": "Encuentro sexual entre varias personas.",
+    "synonyms": [
+      "encuentro sexual en grupo"
+    ],
+    "example": {
+      "word": "orgía",
+      "text": "El relato describe una orgía."
+    },
+    "exampleSynonym": {
+      "word": "encuentro sexual en grupo",
+      "text": "El relato describe un encuentro sexual en grupo."
+    }
+  },
+  "orgullo-arrogance": {
+    "definition": "Sentimiento de ser superior a los demás.",
+    "synonyms": [
+      "arrogancia"
+    ],
+    "example": {
+      "word": "orgullo",
+      "text": "Respondió con orgullo a la crítica."
+    },
+    "exampleSynonym": {
+      "word": "arrogancia",
+      "text": "Respondió con arrogancia a la crítica."
+    }
+  },
+  "orgulloso-arrogant": {
+    "definition": "Que se cree superior a los demás.",
+    "synonyms": [
+      "arrogante"
+    ],
+    "example": {
+      "word": "orgulloso",
+      "text": "Se mostró orgulloso con sus compañeros."
+    },
+    "exampleSynonym": {
+      "word": "arrogante",
+      "text": "Se mostró arrogante con sus compañeros."
+    }
+  },
+  "original-creative": {
+    "definition": "Que es nuevo o diferente de lo habitual.",
+    "synonyms": [
+      "creativo"
+    ],
+    "example": {
+      "word": "original",
+      "text": "Propuso un diseño original."
+    },
+    "exampleSynonym": {
+      "word": "creativo",
+      "text": "Propuso un diseño creativo."
+    }
+  },
+  "orla-graduates": {
+    "definition": "Lámina con fotos de quienes terminan juntos sus estudios.",
+    "synonyms": [
+      "foto de graduación"
+    ],
+    "example": {
+      "word": "orla",
+      "text": "Colgaron la orla en el pasillo."
+    },
+    "exampleSynonym": {
+      "word": "foto de graduación",
+      "text": "Colgaron la foto de graduación en el pasillo."
+    }
+  },
+  "orquestar-coordinate": {
+    "definition": "Coordinar personas o acciones para lograr algo.",
+    "synonyms": [
+      "coordinar"
+    ],
+    "example": {
+      "word": "orquestar",
+      "text": "Ana decidió orquestar la campaña."
+    },
+    "exampleSynonym": {
+      "word": "coordinar",
+      "text": "Ana decidió coordinar la campaña."
+    }
+  },
+  "ortopedia-store": {
+    "definition": "Tienda donde venden o adaptan aparatos para ayudar al cuerpo.",
+    "synonyms": [
+      "tienda de aparatos ortopédicos"
+    ],
+    "example": {
+      "word": "ortopedia",
+      "text": "Visitó la ortopedia del barrio."
+    },
+    "exampleSynonym": {
+      "word": "tienda de aparatos ortopédicos",
+      "text": "Visitó la tienda de aparatos ortopédicos del barrio."
+    }
+  },
+  "orujo-liquor": {
+    "definition": "Bebida fuerte hecha con los restos de prensar uvas.",
+    "synonyms": [
+      "aguardiente de orujo"
+    ],
+    "example": {
+      "word": "orujo",
+      "text": "Sirvió una copa de orujo."
+    },
+    "exampleSynonym": {
+      "word": "aguardiente de orujo",
+      "text": "Sirvió una copa de aguardiente de orujo."
+    }
+  },
+  "oscilar-values": {
+    "definition": "Subir y bajar repetidamente entre ciertos valores.",
+    "synonyms": [
+      "variar"
+    ],
+    "example": {
+      "word": "oscilar",
+      "text": "La temperatura empezó a oscilar."
+    },
+    "exampleSynonym": {
+      "word": "variar",
+      "text": "La temperatura empezó a variar."
+    }
+  },
+  "ostensible-apparent": {
+    "definition": "Que parece cierto aunque puede ser distinto.",
+    "synonyms": [
+      "aparente"
+    ],
+    "example": {
+      "word": "ostensible",
+      "text": "Explicó su motivo ostensible."
+    },
+    "exampleSynonym": {
+      "word": "aparente",
+      "text": "Explicó su motivo aparente."
+    }
+  },
+  "ostracismo-figurative": {
+    "definition": "Exclusión de alguien de un grupo o comunidad.",
+    "synonyms": [
+      "rechazo social"
+    ],
+    "example": {
+      "word": "ostracismo",
+      "text": "Sufrió el ostracismo del grupo."
+    },
+    "exampleSynonym": {
+      "word": "rechazo social",
+      "text": "Sufrió el rechazo social del grupo."
+    }
+  },
+  "otavaleno-adjective": {
+    "definition": "De Otavalo o relacionado con sus habitantes.",
+    "synonyms": [
+      "de Otavalo"
+    ],
+    "example": {
+      "word": "otavaleña",
+      "text": "Estudió la música otavaleña."
+    },
+    "exampleSynonym": {
+      "word": "de Otavalo",
+      "text": "Estudió la música de Otavalo."
+    }
+  },
+  "otonada-pasture": {
+    "definition": "Abundancia de hierba que brota en otoño.",
+    "synonyms": [
+      "hierba de otoño"
+    ],
+    "example": {
+      "word": "otoñada",
+      "text": "El ganado aprovechó la otoñada."
+    },
+    "exampleSynonym": {
+      "word": "hierba de otoño",
+      "text": "El ganado aprovechó la hierba de otoño."
+    }
+  },
+  "otonar-grass": {
+    "definition": "Brotar la hierba durante el otoño.",
+    "synonyms": [
+      "brotar en otoño"
+    ],
+    "example": {
+      "word": "otoñar",
+      "text": "La hierba empezó a otoñar."
+    },
+    "exampleSynonym": {
+      "word": "brotar en otoño",
+      "text": "La hierba empezó a brotar en otoño."
+    }
+  },
+  "otorgamiento-legal": {
+    "definition": "Acto de formalizar un documento ante notario.",
+    "synonyms": [
+      "firma ante notario"
+    ],
+    "example": {
+      "word": "otorgamiento",
+      "text": "Asistió al otorgamiento del documento."
+    },
+    "exampleSynonym": {
+      "word": "firma ante notario",
+      "text": "Asistió a la firma ante notario del documento."
+    }
+  },
+  "otorgar-legal": {
+    "definition": "Formalizar un documento ante notario.",
+    "synonyms": [
+      "firmar"
+    ],
+    "example": {
+      "word": "otorgar",
+      "text": "Fue a otorgar la escritura."
+    },
+    "exampleSynonym": {
+      "word": "firmar",
+      "text": "Fue a firmar la escritura."
+    }
+  },
+  "otrosi-legal": {
+    "definition": "Petición adicional dentro de un escrito legal.",
+    "synonyms": [
+      "petición adicional"
+    ],
+    "example": {
+      "word": "otrosí",
+      "text": "Añadió un otrosí al escrito."
+    },
+    "exampleSynonym": {
+      "word": "petición adicional",
+      "text": "Añadió una petición adicional al escrito."
+    }
+  },
+  "ovejero-dog": {
+    "definition": "Perro que aprende a cuidar o guiar ovejas.",
+    "synonyms": [
+      "perro pastor"
+    ],
+    "example": {
+      "word": "ovejero",
+      "text": "El ovejero reunió al rebaño."
+    },
+    "exampleSynonym": {
+      "word": "perro pastor",
+      "text": "El perro pastor reunió al rebaño."
+    }
+  },
+  "ovni-extraterrestrial": {
+    "definition": "Nave que algunas personas creen llegada del espacio.",
+    "synonyms": [
+      "nave extraterrestre"
+    ],
+    "example": {
+      "word": "ovni",
+      "text": "La historia habla de un ovni."
+    },
+    "exampleSynonym": {
+      "word": "nave extraterrestre",
+      "text": "La historia habla de una nave extraterrestre."
+    }
+  },
+  "ovoide-noun": {
+    "definition": "Cuerpo redondeado y alargado como un huevo.",
+    "synonyms": [
+      "cuerpo con forma de huevo"
+    ],
+    "example": {
+      "word": "ovoide",
+      "text": "Dibujó un ovoide en papel."
+    },
+    "exampleSynonym": {
+      "word": "cuerpo con forma de huevo",
+      "text": "Dibujó un cuerpo con forma de huevo en papel."
+    }
+  },
+  "ozono-contaminante": {
+    "definition": "Gas que cerca del suelo puede dañar la salud.",
+    "synonyms": [
+      "gas contaminante"
+    ],
+    "example": {
+      "word": "ozono",
+      "text": "Midieron el ozono del aire."
+    },
+    "exampleSynonym": {
+      "word": "gas contaminante",
+      "text": "Midieron el gas contaminante del aire."
+    }
+  },
+  "pabulo-figurado": {
+    "definition": "Algo que mantiene viva una idea o discusión.",
+    "synonyms": [
+      "alimento"
+    ],
+    "example": {
+      "word": "pábulo",
+      "text": "La noticia dio pábulo a los rumores."
+    },
+    "exampleSynonym": {
+      "word": "alimento",
+      "text": "La noticia dio alimento a los rumores."
+    }
+  },
+  "pacato-2": {
+    "definition": "Que se preocupa demasiado por lo que considera correcto.",
+    "synonyms": [
+      "mojigato"
+    ],
+    "example": {
+      "word": "pacato",
+      "text": "Lo veían como un hombre pacato."
+    },
+    "exampleSynonym": {
+      "word": "mojigato",
+      "text": "Lo veían como un hombre mojigato."
+    }
+  },
+  "pachocha-pachorra": {
+    "definition": "Calma excesiva al hacer algo.",
+    "synonyms": [
+      "lentitud"
+    ],
+    "example": {
+      "word": "pachocha",
+      "text": "Trabajaba con pachocha aquella tarde."
+    },
+    "exampleSynonym": {
+      "word": "lentitud",
+      "text": "Trabajaba con lentitud aquella tarde."
+    }
+  },
+  "pacifismo-attitude": {
+    "definition": "Idea de resolver los conflictos sin violencia.",
+    "synonyms": [
+      "defensa de la paz"
+    ],
+    "example": {
+      "word": "pacifismo",
+      "text": "Habló del pacifismo en su discurso."
+    },
+    "exampleSynonym": {
+      "word": "defensa de la paz",
+      "text": "Habló de la defensa de la paz en su discurso."
+    }
+  },
+  "de-pacotilla": {
+    "definition": "De poca calidad o hecho sin cuidado.",
+    "synonyms": [
+      "de mala calidad"
+    ],
+    "example": {
+      "word": "de pacotilla",
+      "text": "Compró un reloj de pacotilla."
+    },
+    "exampleSynonym": {
+      "word": "de mala calidad",
+      "text": "Compró un reloj de mala calidad."
+    }
+  },
+  "padecer-injuries": {
+    "definition": "Soportar insultos u otras ofensas.",
+    "synonyms": [
+      "sufrir"
+    ],
+    "example": {
+      "word": "padecer",
+      "text": "Tuvo que padecer insultos."
+    },
+    "exampleSynonym": {
+      "word": "sufrir",
+      "text": "Tuvo que sufrir insultos."
+    }
+  },
+  "padecer-disadvantage": {
+    "definition": "Sufrir una situación que causa daño o desventaja.",
+    "synonyms": [
+      "sufrir"
+    ],
+    "example": {
+      "word": "padecer",
+      "text": "Puede padecer una desventaja."
+    },
+    "exampleSynonym": {
+      "word": "sufrir",
+      "text": "Puede sufrir una desventaja."
+    }
+  },
+  "padecer-tolerate": {
+    "definition": "Soportar algo desagradable.",
+    "synonyms": [
+      "sobrellevar"
+    ],
+    "example": {
+      "word": "padecer",
+      "text": "Le tocó padecer aquella espera."
+    },
+    "exampleSynonym": {
+      "word": "sobrellevar",
+      "text": "Le tocó sobrellevar aquella espera."
+    }
+  },
+  "padecimiento-suffering": {
+    "definition": "Dolor o sufrimiento físico o emocional.",
+    "synonyms": [
+      "sufrimiento"
+    ],
+    "example": {
+      "word": "padecimiento",
+      "text": "Habló de su padecimiento."
+    },
+    "exampleSynonym": {
+      "word": "sufrimiento",
+      "text": "Habló de su sufrimiento."
+    }
+  },
+  "padrastro-abusive": {
+    "definition": "Padre que trata mal a sus hijos.",
+    "synonyms": [
+      "padre cruel"
+    ],
+    "example": {
+      "word": "padrastro",
+      "text": "El cuento presenta a un padrastro."
+    },
+    "exampleSynonym": {
+      "word": "padre cruel",
+      "text": "El cuento presenta a un padre cruel."
+    }
+  },
+  "padrastro-hangnail": {
+    "definition": "Piel levantada junto a una uña.",
+    "synonyms": [
+      "piel levantada"
+    ],
+    "example": {
+      "word": "padrastro",
+      "text": "Le dolía un padrastro en el dedo."
+    },
+    "exampleSynonym": {
+      "word": "piel levantada",
+      "text": "Le dolía la piel levantada en el dedo."
+    }
+  },
+  "padrastro-obstacle": {
+    "definition": "Obstáculo que causa problemas.",
+    "synonyms": [
+      "estorbo"
+    ],
+    "example": {
+      "word": "padrastro",
+      "text": "El retraso fue un padrastro para el plan."
+    },
+    "exampleSynonym": {
+      "word": "estorbo",
+      "text": "El retraso fue un estorbo para el plan."
+    }
+  },
+  "padrino-honor": {
+    "definition": "Persona que presenta a alguien al recibir un honor.",
+    "synonyms": [
+      "presentador"
+    ],
+    "example": {
+      "word": "padrino",
+      "text": "Su padrino lo acompañó al recibir el premio."
+    },
+    "exampleSynonym": {
+      "word": "presentador",
+      "text": "Su presentador lo acompañó al recibir el premio."
+    }
+  },
+  "padrino-contest": {
+    "definition": "Persona que defiende a otra en un certamen.",
+    "synonyms": [
+      "defensor"
+    ],
+    "example": {
+      "word": "padrino",
+      "text": "Eligió un padrino para el certamen."
+    },
+    "exampleSynonym": {
+      "word": "defensor",
+      "text": "Eligió un defensor para el certamen."
+    }
+  },
+  "padrino-protector": {
+    "definition": "Persona influyente que ayuda a otra a progresar.",
+    "synonyms": [
+      "protector"
+    ],
+    "example": {
+      "word": "padrino",
+      "text": "Su padrino le facilitó el trabajo."
+    },
+    "exampleSynonym": {
+      "word": "protector",
+      "text": "Su protector le facilitó el trabajo."
+    }
+  },
+  "padron-pattern": {
+    "definition": "Modelo que sirve de ejemplo.",
+    "synonyms": [
+      "ejemplo"
+    ],
+    "example": {
+      "word": "padrón",
+      "text": "Usaron aquel padrón como guía."
+    },
+    "exampleSynonym": {
+      "word": "ejemplo",
+      "text": "Usaron aquel ejemplo como guía."
+    }
+  },
+  "padron-memorial": {
+    "definition": "Columna con una inscripción que recuerda un hecho.",
+    "synonyms": [
+      "columna conmemorativa"
+    ],
+    "example": {
+      "word": "padrón",
+      "text": "Visitaron el padrón de la plaza."
+    },
+    "exampleSynonym": {
+      "word": "columna conmemorativa",
+      "text": "Visitaron la columna conmemorativa de la plaza."
+    }
+  },
+  "padron-infamy": {
+    "definition": "Recuerdo deshonroso de una mala acción.",
+    "synonyms": [
+      "deshonra"
+    ],
+    "example": {
+      "word": "padrón",
+      "text": "El relato habla del padrón de su traición."
+    },
+    "exampleSynonym": {
+      "word": "deshonra",
+      "text": "El relato habla de la deshonra de su traición."
+    }
+  },
+  "pagadero-time": {
+    "definition": "Que debe pagarse en una fecha determinada.",
+    "synonyms": [
+      "debe pagarse"
+    ],
+    "example": {
+      "word": "pagadero",
+      "text": "El préstamo es pagadero en junio."
+    },
+    "exampleSynonym": {
+      "word": "debe pagarse",
+      "text": "El préstamo debe pagarse en junio."
+    }
+  },
+  "pagador-adjective": {
+    "definition": "Que paga lo que debe.",
+    "synonyms": [
+      "cumplidor"
+    ],
+    "example": {
+      "word": "pagador",
+      "text": "Era un buen pagador."
+    },
+    "exampleSynonym": {
+      "word": "cumplidor",
+      "text": "Era un buen cumplidor."
+    }
+  },
+  "paganizar-reflexive": {
+    "definition": "Adoptar creencias o costumbres paganas.",
+    "synonyms": [
+      "adoptar costumbres paganas"
+    ],
+    "example": {
+      "word": "paganizar",
+      "text": "El relato cuenta cómo quiso paganizarse."
+    },
+    "exampleSynonym": {
+      "word": "adoptar costumbres paganas",
+      "text": "El relato cuenta cómo quiso adoptar costumbres paganas."
+    }
+  },
+  "pagare-order": {
+    "definition": "Documento de pago que puede pasar a otra persona mediante firma.",
+    "synonyms": [
+      "documento transferible"
+    ],
+    "example": {
+      "word": "pagaré",
+      "text": "Firmó un pagaré a la orden."
+    },
+    "exampleSynonym": {
+      "word": "documento transferible",
+      "text": "Firmó un documento transferible a la orden."
+    }
+  },
+  "paisajismo-art": {
+    "definition": "Arte de pintar paisajes naturales.",
+    "synonyms": [
+      "pintura de paisajes"
+    ],
+    "example": {
+      "word": "paisajismo",
+      "text": "Estudió el paisajismo del siglo XIX."
+    },
+    "exampleSynonym": {
+      "word": "pintura de paisajes",
+      "text": "Estudió la pintura de paisajes del siglo XIX."
+    }
+  },
+  "pajarear-wandering": {
+    "definition": "Andar de un lugar a otro sin hacer algo útil.",
+    "synonyms": [
+      "vagar"
+    ],
+    "example": {
+      "word": "pajarear",
+      "text": "Salió a pajarear por el pueblo."
+    },
+    "exampleSynonym": {
+      "word": "vagar",
+      "text": "Salió a vagar por el pueblo."
+    }
+  },
+  "pajarraco-person": {
+    "definition": "Persona astuta que oculta sus intenciones.",
+    "synonyms": [
+      "persona astuta"
+    ],
+    "example": {
+      "word": "pajarraco",
+      "text": "Lo llamaban pajarraco por su astucia."
+    },
+    "exampleSynonym": {
+      "word": "persona astuta",
+      "text": "Lo llamaban persona astuta por su manera de actuar."
+    }
+  },
+  "pajolero-thing": {
+    "definition": "Que resulta molesto para quien habla. Uso informal.",
+    "synonyms": [
+      "molesto"
+    ],
+    "example": {
+      "word": "pajolero",
+      "text": "El pajolero ruido no cesaba."
+    },
+    "exampleSynonym": {
+      "word": "molesto",
+      "text": "El molesto ruido no cesaba."
+    }
+  },
+  "pajolero-intensifier": {
+    "definition": "Se usa para expresar enfado o cariño. Uso informal.",
+    "synonyms": [
+      "dichoso"
+    ],
+    "example": {
+      "word": "pajolero",
+      "text": "El pajolero niño nos hizo reír."
+    },
+    "exampleSynonym": {
+      "word": "dichoso",
+      "text": "El dichoso niño nos hizo reír."
+    }
+  },
+  "palaciego-corte": {
+    "definition": "Relacionado con la vida en una corte real.",
+    "synonyms": [
+      "de la corte"
+    ],
+    "example": {
+      "word": "palaciega",
+      "text": "Describió la vida palaciega."
+    },
+    "exampleSynonym": {
+      "word": "de la corte",
+      "text": "Describió la vida de la corte."
+    }
+  },
+  "palada-propeller": {
+    "definition": "Cada vuelta de la hélice de un barco.",
+    "synonyms": [
+      "vueltas de hélice"
+    ],
+    "example": {
+      "word": "palada",
+      "text": "Contaron las paladas del barco."
+    },
+    "exampleSynonym": {
+      "word": "vueltas de hélice",
+      "text": "Contaron las vueltas de hélice del barco."
+    }
+  },
+  "paladear-figurative": {
+    "definition": "Disfrutar poco a poco algo agradable.",
+    "synonyms": [
+      "saborear"
+    ],
+    "example": {
+      "word": "paladear",
+      "text": "Quiso paladear la noticia."
+    },
+    "exampleSynonym": {
+      "word": "saborear",
+      "text": "Quiso saborear la noticia."
+    }
+  },
+  "paladin-defender": {
+    "definition": "Persona que defiende con firmeza una causa.",
+    "synonyms": [
+      "defensor"
+    ],
+    "example": {
+      "word": "paladín",
+      "text": "Fue un paladín de la justicia."
+    },
+    "exampleSynonym": {
+      "word": "defensor",
+      "text": "Fue un defensor de la justicia."
+    }
+  },
+  "palanquear-influence": {
+    "definition": "Usar la influencia para ayudar a alguien a conseguir algo.",
+    "synonyms": [
+      "interceder"
+    ],
+    "example": {
+      "word": "palanquear",
+      "text": "Intentó palanquear por su amigo."
+    },
+    "exampleSynonym": {
+      "word": "interceder",
+      "text": "Intentó interceder por su amigo."
+    }
+  },
+  "palastro-lock": {
+    "definition": "Placa pequeña situada bajo el cierre de una cerradura.",
+    "synonyms": [
+      "placa de cerradura"
+    ],
+    "example": {
+      "word": "palastro",
+      "text": "Revisó el palastro de la puerta."
+    },
+    "exampleSynonym": {
+      "word": "placa de cerradura",
+      "text": "Revisó la placa de cerradura de la puerta."
+    }
+  },
+  "paleocristiano-noun": {
+    "definition": "Arte de los primeros cristianos, anterior al siglo VI.",
+    "synonyms": [
+      "arte cristiano antiguo"
+    ],
+    "example": {
+      "word": "paleocristiano",
+      "text": "Estudió el paleocristiano en clase."
+    },
+    "exampleSynonym": {
+      "word": "arte cristiano antiguo",
+      "text": "Estudió el arte cristiano antiguo en clase."
+    }
+  },
+  "paleogeno-adjective": {
+    "definition": "Relacionado con el período anterior al Neógeno.",
+    "synonyms": [
+      "del Paleógeno"
+    ],
+    "example": {
+      "word": "paleógeno",
+      "text": "Hallaron restos paleógenos."
+    },
+    "exampleSynonym": {
+      "word": "del Paleógeno",
+      "text": "Hallaron restos del Paleógeno."
+    }
+  },
+  "paleolitico-adjective": {
+    "definition": "Relacionado con la primera etapa de la Edad de Piedra.",
+    "synonyms": [
+      "de la primera Edad de Piedra"
+    ],
+    "example": {
+      "word": "paleolítica",
+      "text": "Visitó una cueva paleolítica."
+    },
+    "exampleSynonym": {
+      "word": "de la primera Edad de Piedra",
+      "text": "Visitó una cueva de la primera Edad de Piedra."
+    }
+  },
+  "paleozoico-adjective": {
+    "definition": "Relacionado con la era geológica llamada Paleozoico.",
+    "synonyms": [
+      "del Paleozoico"
+    ],
+    "example": {
+      "word": "paleozoico",
+      "text": "Encontraron fósiles paleozoicos."
+    },
+    "exampleSynonym": {
+      "word": "del Paleozoico",
+      "text": "Encontraron fósiles del Paleozoico."
+    }
+  },
+  "palero-stoker": {
+    "definition": "Aprendiz que movía carbón para alimentar una caldera naval.",
+    "synonyms": [
+      "ayudante de caldera"
+    ],
+    "example": {
+      "word": "palero",
+      "text": "El palero trabajaba en el barco."
+    },
+    "exampleSynonym": {
+      "word": "ayudante de caldera",
+      "text": "El ayudante de caldera trabajaba en el barco."
+    }
+  },
+  "palero-engine-cleaner": {
+    "definition": "Persona que limpiaba las salas de máquinas de un barco mercante.",
+    "synonyms": [
+      "limpiador de máquinas"
+    ],
+    "example": {
+      "word": "palero",
+      "text": "El palero terminó su turno."
+    },
+    "exampleSynonym": {
+      "word": "limpiador de máquinas",
+      "text": "El limpiador de máquinas terminó su turno."
+    }
+  },
+  "paletada-blow": {
+    "definition": "Golpe dado con una paleta.",
+    "synonyms": [
+      "golpe de paleta"
+    ],
+    "example": {
+      "word": "paletada",
+      "text": "Sonó una paletada en la pared."
+    },
+    "exampleSynonym": {
+      "word": "golpe de paleta",
+      "text": "Sonó un golpe de paleta en la pared."
+    }
+  },
+  "paletada-masonry": {
+    "definition": "Trabajo de aplicar material con una paleta.",
+    "synonyms": [
+      "aplicación con paleta"
+    ],
+    "example": {
+      "word": "paletada",
+      "text": "Terminó la paletada de la pared."
+    },
+    "exampleSynonym": {
+      "word": "aplicación con paleta",
+      "text": "Terminó la aplicación con paleta en la pared."
+    }
+  },
+  "pali-adjective": {
+    "definition": "Relacionado con la lengua pali.",
+    "synonyms": [
+      "de la lengua pali"
+    ],
+    "example": {
+      "word": "pali",
+      "text": "Leyó un texto pali."
+    },
+    "exampleSynonym": {
+      "word": "de la lengua pali",
+      "text": "Leyó un texto de la lengua pali."
+    }
+  },
+  "paliativo-remedy": {
+    "definition": "Tratamiento que alivia síntomas sin curar la enfermedad.",
+    "synonyms": [
+      "alivio de síntomas"
+    ],
+    "example": {
+      "word": "paliativo",
+      "text": "El médico explicó el paliativo."
+    },
+    "exampleSynonym": {
+      "word": "alivio de síntomas",
+      "text": "El médico explicó el alivio de síntomas."
+    }
+  },
+  "paliar-distress": {
+    "definition": "Hacer menos intenso un disgusto o malestar.",
+    "synonyms": [
+      "suavizar"
+    ],
+    "example": {
+      "word": "paliar",
+      "text": "La visita ayudó a paliar su pena."
+    },
+    "exampleSynonym": {
+      "word": "suavizar",
+      "text": "La visita ayudó a suavizar su pena."
+    }
+  },
+  "paliar-excuse": {
+    "definition": "Disculpar o justificar una acción.",
+    "synonyms": [
+      "justificar"
+    ],
+    "example": {
+      "word": "paliar",
+      "text": "Intentó paliar su falta."
+    },
+    "exampleSynonym": {
+      "word": "justificar",
+      "text": "Intentó justificar su falta."
+    }
+  },
+  "palidecer-figurative": {
+    "definition": "Perder importancia al compararse con algo mayor.",
+    "synonyms": [
+      "perder importancia"
+    ],
+    "example": {
+      "word": "palidecer",
+      "text": "Su logro empezó a palidecer frente al suyo."
+    },
+    "exampleSynonym": {
+      "word": "perder importancia",
+      "text": "Su logro empezó a perder importancia frente al suyo."
+    }
+  },
+  "palido-figurative": {
+    "definition": "Que tiene poca fuerza o claridad al expresarse.",
+    "synonyms": [
+      "débil"
+    ],
+    "example": {
+      "word": "pálido",
+      "text": "Dio un recuerdo pálido de aquello."
+    },
+    "exampleSynonym": {
+      "word": "débil",
+      "text": "Dio un recuerdo débil de aquello."
+    }
+  },
+  "palillero-table-holder": {
+    "definition": "Soporte para guardar palillos de dientes en la mesa.",
+    "synonyms": [
+      "soporte para palillos"
+    ],
+    "example": {
+      "word": "palillero",
+      "text": "Dejó el palillero en la mesa."
+    },
+    "exampleSynonym": {
+      "word": "soporte para palillos",
+      "text": "Dejó el soporte para palillos en la mesa."
+    }
+  },
+  "palillo-knitting-needle": {
+    "definition": "Varilla hueca donde se encaja una aguja de tejer.",
+    "synonyms": [
+      "soporte de aguja"
+    ],
+    "example": {
+      "word": "palillo",
+      "text": "Usó el palillo para sujetar la aguja."
+    },
+    "exampleSynonym": {
+      "word": "soporte de aguja",
+      "text": "Usó el soporte de aguja para sujetarla."
+    }
+  },
+  "palillo-drumstick": {
+    "definition": "Palo delgado que se usa para tocar un tambor.",
+    "synonyms": [
+      "baqueta"
+    ],
+    "example": {
+      "word": "palillo",
+      "text": "Cayó un palillo del tambor."
+    },
+    "exampleSynonym": {
+      "word": "baqueta",
+      "text": "Cayó una baqueta del tambor."
+    }
+  },
+  "palillo-flamenco": {
+    "definition": "Varita que marca el ritmo al golpear una silla.",
+    "synonyms": [
+      "varita de ritmo"
+    ],
+    "example": {
+      "word": "palillo",
+      "text": "Marcó el ritmo con un palillo."
+    },
+    "exampleSynonym": {
+      "word": "varita de ritmo",
+      "text": "Marcó el ritmo con una varita de ritmo."
+    }
+  },
+  "palillo-chopsticks": {
+    "definition": "Cada uno de los dos palos finos para comer.",
+    "synonyms": [
+      "palo fino"
+    ],
+    "example": {
+      "word": "palillo",
+      "text": "Sujetó el palillo con la mano."
+    },
+    "exampleSynonym": {
+      "word": "palo fino",
+      "text": "Sujetó el palo fino con la mano."
+    }
+  },
+  "palique-article": {
+    "definition": "Texto breve que critica algo con humor.",
+    "synonyms": [
+      "artículo humorístico"
+    ],
+    "example": {
+      "word": "palique",
+      "text": "Publicó un palique en el periódico."
+    },
+    "exampleSynonym": {
+      "word": "artículo humorístico",
+      "text": "Publicó un artículo humorístico en el periódico."
+    }
+  },
+  "palio-greek-garment": {
+    "definition": "Manto que se llevaba sobre la túnica en la antigua Grecia.",
+    "synonyms": [
+      "manto griego"
+    ],
+    "example": {
+      "word": "palio",
+      "text": "El personaje llevaba un palio."
+    },
+    "exampleSynonym": {
+      "word": "manto griego",
+      "text": "El personaje llevaba un manto griego."
+    }
+  },
+  "paliza-exhaustion": {
+    "definition": "Esfuerzo que deja a alguien muy cansado.",
+    "synonyms": [
+      "gran esfuerzo"
+    ],
+    "example": {
+      "word": "paliza",
+      "text": "Se dio una paliza trabajando."
+    },
+    "exampleSynonym": {
+      "word": "gran esfuerzo",
+      "text": "Hizo un gran esfuerzo trabajando."
+    }
+  },
+  "paliza-defeat": {
+    "definition": "Derrota muy amplia en un juego o competición.",
+    "synonyms": [
+      "derrota amplia"
+    ],
+    "example": {
+      "word": "paliza",
+      "text": "El equipo sufrió una paliza."
+    },
+    "exampleSynonym": {
+      "word": "derrota amplia",
+      "text": "El equipo sufrió una derrota amplia."
+    }
+  },
+  "paliza-annoying-person": {
+    "definition": "Persona que molesta por insistir mucho. Uso informal.",
+    "synonyms": [
+      "persona pesada"
+    ],
+    "example": {
+      "word": "paliza",
+      "text": "Es un paliza cuando pregunta tanto."
+    },
+    "exampleSynonym": {
+      "word": "persona pesada",
+      "text": "Es una persona pesada cuando pregunta tanto."
+    }
+  },
+  "palmar-hand": {
+    "definition": "Relacionado con la palma de la mano.",
+    "synonyms": [
+      "de la palma"
+    ],
+    "example": {
+      "word": "palmar",
+      "text": "Notó dolor en la zona palmar."
+    },
+    "exampleSynonym": {
+      "word": "de la palma",
+      "text": "Notó dolor en la zona de la palma."
+    }
+  },
+  "palmar-obvious": {
+    "definition": "Tan claro que se reconoce sin dificultad.",
+    "synonyms": [
+      "evidente"
+    ],
+    "example": {
+      "word": "palmar",
+      "text": "Era un error palmar."
+    },
+    "exampleSynonym": {
+      "word": "evidente",
+      "text": "Era un error evidente."
+    }
+  },
+  "palmar-grove": {
+    "definition": "Terreno donde crecen muchas palmeras.",
+    "synonyms": [
+      "grupo de palmeras"
+    ],
+    "example": {
+      "word": "palmar",
+      "text": "Cruzaron el palmar al salir."
+    },
+    "exampleSynonym": {
+      "word": "grupo de palmeras",
+      "text": "Cruzaron el grupo de palmeras al salir."
+    }
+  },
+  "palmar-die": {
+    "definition": "Morir. Se usa al hablar informalmente.",
+    "synonyms": [
+      "morir"
+    ],
+    "example": {
+      "word": "palmar",
+      "text": "Temía palmar allí solo."
+    },
+    "exampleSynonym": {
+      "word": "morir",
+      "text": "Temía morir allí solo."
+    }
+  },
+  "palmar-lose": {
+    "definition": "Perder en un juego o una apuesta. Uso informal.",
+    "synonyms": [
+      "perder"
+    ],
+    "example": {
+      "word": "palmar",
+      "text": "Volvió a palmar en las cartas."
+    },
+    "exampleSynonym": {
+      "word": "perder",
+      "text": "Volvió a perder en las cartas."
+    }
+  },
+  "palmetazo-rebuke": {
+    "definition": "Reprimenda dicha con poca cortesía.",
+    "synonyms": [
+      "reprimenda"
+    ],
+    "example": {
+      "word": "palmetazo",
+      "text": "Recibió un palmetazo por llegar tarde."
+    },
+    "exampleSynonym": {
+      "word": "reprimenda",
+      "text": "Recibió una reprimenda por llegar tarde."
+    }
+  },
+  "palmo-old-unit": {
+    "definition": "Medida antigua de longitud de unos veinte centímetros.",
+    "synonyms": [
+      "medida antigua"
+    ],
+    "example": {
+      "word": "palmo",
+      "text": "La tela medía un palmo."
+    },
+    "exampleSynonym": {
+      "word": "medida antigua",
+      "text": "La tela medía una medida antigua de unos veinte centímetros."
+    }
+  },
+  "palomera-paramo": {
+    "definition": "Terreno pequeño que no se cultiva.",
+    "synonyms": [
+      "terreno sin cultivar"
+    ],
+    "example": {
+      "word": "palomera",
+      "text": "Cruzaron la palomera al volver."
+    },
+    "exampleSynonym": {
+      "word": "terreno sin cultivar",
+      "text": "Cruzaron el terreno sin cultivar al volver."
+    }
+  },
+  "palote-calligraphy": {
+    "definition": "Trazo recto que practican los niños al escribir.",
+    "synonyms": [
+      "trazo recto"
+    ],
+    "example": {
+      "word": "palote",
+      "text": "La niña dibujó un palote."
+    },
+    "exampleSynonym": {
+      "word": "trazo recto",
+      "text": "La niña dibujó un trazo recto."
+    }
+  },
+  "palpitante-heartbeat": {
+    "definition": "Que late o se mueve con golpes repetidos.",
+    "synonyms": [
+      "que late"
+    ],
+    "example": {
+      "word": "palpitante",
+      "text": "Vio una luz palpitante."
+    },
+    "exampleSynonym": {
+      "word": "que late",
+      "text": "Vio una luz que late."
+    }
+  },
+  "pamema-affectation": {
+    "definition": "Delicadeza exagerada que parece poco natural.",
+    "synonyms": [
+      "afectación"
+    ],
+    "example": {
+      "word": "pamema",
+      "text": "Hablaba con mucha pamema."
+    },
+    "exampleSynonym": {
+      "word": "afectación",
+      "text": "Hablaba con mucha afectación."
+    }
+  },
+  "pamema-pretense": {
+    "definition": "Simulación para ocultar la verdad.",
+    "synonyms": [
+      "engaño"
+    ],
+    "example": {
+      "word": "pamema",
+      "text": "Todo aquello era una pamema."
+    },
+    "exampleSynonym": {
+      "word": "engaño",
+      "text": "Todo aquello era un engaño."
+    }
+  },
+  "pampirolada-nonsense": {
+    "definition": "Tontería o cosa poco importante. Uso informal.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "pampirolada",
+      "text": "No discutas por esa pampirolada."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "No discutas por esa tontería."
+    }
+  }
+}
