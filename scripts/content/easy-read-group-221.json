@@ -1,0 +1,1402 @@
+{
+  "efectismo-efecto": {
+    "definition": "Uso de efectos llamativos para impresionar al público.",
+    "synonyms": [
+      "espectacularidad"
+    ],
+    "example": {
+      "word": "efectismo",
+      "text": "Criticó el efectismo de la escena."
+    },
+    "exampleSynonym": {
+      "word": "espectacularidad",
+      "text": "Criticó la espectacularidad de la escena."
+    }
+  },
+  "efectividad-validez": {
+    "definition": "Validez de un acuerdo cuando empieza a tener efecto.",
+    "synonyms": [
+      "validez"
+    ],
+    "example": {
+      "word": "efectividad",
+      "text": "Comprobaron la efectividad del acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "validez",
+      "text": "Comprobaron la validez del acuerdo."
+    }
+  },
+  "ideograma-palabra": {
+    "definition": "Símbolo escrito que representa una idea o palabra.",
+    "synonyms": [
+      "signo de idea"
+    ],
+    "example": {
+      "word": "ideograma",
+      "text": "Reconoció el ideograma."
+    },
+    "exampleSynonym": {
+      "word": "signo de idea",
+      "text": "Reconoció el signo de idea."
+    }
+  },
+  "ideologo-seguidor": {
+    "definition": "Persona que defiende una ideología.",
+    "synonyms": [
+      "defensor de una ideología"
+    ],
+    "example": {
+      "word": "ideólogo",
+      "text": "Escuchó al ideólogo del grupo."
+    },
+    "exampleSynonym": {
+      "word": "defensor de una ideología",
+      "text": "Escuchó al defensor de una ideología del grupo."
+    }
+  },
+  "ideologo-filosofia": {
+    "definition": "Persona que estudia el origen y la naturaleza de las ideas.",
+    "synonyms": [
+      "estudioso de las ideas"
+    ],
+    "example": {
+      "word": "ideólogo",
+      "text": "El libro cita a un ideólogo."
+    },
+    "exampleSynonym": {
+      "word": "estudioso de las ideas",
+      "text": "El libro cita a un estudioso de las ideas."
+    }
+  },
+  "identificar-igualar": {
+    "definition": "Tratar dos cosas distintas como si fueran iguales.",
+    "synonyms": [
+      "igualar"
+    ],
+    "example": {
+      "word": "identificar",
+      "text": "No quiso identificar ambas ideas."
+    },
+    "exampleSynonym": {
+      "word": "igualar",
+      "text": "No quiso igualar ambas ideas."
+    }
+  },
+  "identificar-detectar": {
+    "definition": "Descubrir que existe algo.",
+    "synonyms": [
+      "detectar"
+    ],
+    "example": {
+      "word": "identificar",
+      "text": "Logró identificar el problema."
+    },
+    "exampleSynonym": {
+      "word": "detectar",
+      "text": "Logró detectar el problema."
+    }
+  },
+  "identificar-marca": {
+    "definition": "Servir como señal para reconocer algo.",
+    "synonyms": [
+      "distinguir"
+    ],
+    "example": {
+      "word": "identificar",
+      "text": "El sello permite identificar la caja."
+    },
+    "exampleSynonym": {
+      "word": "distinguir",
+      "text": "El sello permite distinguir la caja."
+    }
+  },
+  "identificarse-con": {
+    "definition": "Sentir que se comparten ideas o sentimientos de alguien.",
+    "synonyms": [
+      "sentirse afín"
+    ],
+    "example": {
+      "word": "identificarse",
+      "text": "Podía identificarse con el personaje."
+    },
+    "exampleSynonym": {
+      "word": "sentirse afín",
+      "text": "Podía sentirse afín al personaje."
+    }
+  },
+  "identificarse-como": {
+    "definition": "Decir quién es uno o a qué grupo pertenece.",
+    "synonyms": [
+      "presentó"
+    ],
+    "example": {
+      "word": "identificó",
+      "text": "Se identificó como portavoz."
+    },
+    "exampleSynonym": {
+      "word": "presentó",
+      "text": "Se presentó como portavoz."
+    }
+  },
+  "identificar-clasificar": {
+    "definition": "Averiguar a qué tipo pertenece algo.",
+    "synonyms": [
+      "clasificar"
+    ],
+    "example": {
+      "word": "identificar",
+      "text": "Intentó identificar la planta."
+    },
+    "exampleSynonym": {
+      "word": "clasificar",
+      "text": "Intentó clasificar la planta."
+    }
+  },
+  "identificarse-datos": {
+    "definition": "Dar los datos necesarios para que sepan quién es uno.",
+    "synonyms": [
+      "dar sus datos"
+    ],
+    "example": {
+      "word": "identificarse",
+      "text": "Pidieron identificarse al entrar."
+    },
+    "exampleSynonym": {
+      "word": "dar sus datos",
+      "text": "Pidieron dar sus datos al entrar."
+    }
+  },
+  "idiosincrasia-reaccion": {
+    "definition": "Reacción poco común de alguien a un medicamento o alimento.",
+    "synonyms": [
+      "reacción particular"
+    ],
+    "example": {
+      "word": "idiosincrasia",
+      "text": "El informe menciona su idiosincrasia al fármaco."
+    },
+    "exampleSynonym": {
+      "word": "reacción particular",
+      "text": "El informe menciona su reacción particular al fármaco."
+    }
+  },
+  "ideologizar-representar": {
+    "definition": "Dar a un asunto el enfoque de una ideología.",
+    "synonyms": [
+      "dar un enfoque ideológico"
+    ],
+    "example": {
+      "word": "ideologizar",
+      "text": "Intentó ideologizar el debate."
+    },
+    "exampleSynonym": {
+      "word": "dar un enfoque ideológico",
+      "text": "Intentó dar un enfoque ideológico al debate."
+    }
+  },
+  "efeméride-conmemoracion": {
+    "definition": "Celebración que recuerda un hecho en su aniversario.",
+    "synonyms": [
+      "conmemoración"
+    ],
+    "example": {
+      "word": "efeméride",
+      "text": "Celebraron la efeméride del museo."
+    },
+    "exampleSynonym": {
+      "word": "conmemoración",
+      "text": "Celebraron la conmemoración del museo."
+    }
+  },
+  "efemérides-registro": {
+    "definition": "Registro de hechos ocurridos en cada fecha del año.",
+    "synonyms": [
+      "registro de fechas"
+    ],
+    "example": {
+      "word": "efemérides",
+      "text": "Consultó las efemérides del año."
+    },
+    "exampleSynonym": {
+      "word": "registro de fechas",
+      "text": "Consultó el registro de fechas del año."
+    }
+  },
+  "efectuarse": {
+    "definition": "Llegar a realizarse algo previsto.",
+    "synonyms": [
+      "realizarse"
+    ],
+    "example": {
+      "word": "efectuarse",
+      "text": "La reunión pudo efectuarse ayer."
+    },
+    "exampleSynonym": {
+      "word": "realizarse",
+      "text": "La reunión pudo realizarse ayer."
+    }
+  },
+  "idle-funds-es": {
+    "definition": "Dinero que no se usa para obtener ganancias.",
+    "synonyms": [
+      "fondos sin invertir"
+    ],
+    "example": {
+      "word": "dinero sin invertir",
+      "text": "La empresa conserva dinero sin invertir."
+    },
+    "exampleSynonym": {
+      "word": "fondos sin invertir",
+      "text": "La empresa conserva fondos sin invertir."
+    }
+  },
+  "idyll-scene-es": {
+    "definition": "Escena de vida tranquila y agradable.",
+    "synonyms": [
+      "escena tranquila"
+    ],
+    "example": {
+      "word": "escena idílica",
+      "text": "Era una escena idílica en el campo."
+    },
+    "exampleSynonym": {
+      "word": "escena tranquila",
+      "text": "Era una escena tranquila en el campo."
+    }
+  },
+  "idyll-narrative-es": {
+    "definition": "Poema o relato breve sobre una vida idealizada en el campo.",
+    "synonyms": [
+      "poema pastoril"
+    ],
+    "example": {
+      "word": "égloga",
+      "text": "Leyó una égloga sobre el campo."
+    },
+    "exampleSynonym": {
+      "word": "poema pastoril",
+      "text": "Leyó un poema pastoril sobre el campo."
+    }
+  },
+  "idolatrous-figurative-es": {
+    "definition": "Que admira a alguien de forma excesiva.",
+    "synonyms": [
+      "admirador excesivo"
+    ],
+    "example": {
+      "word": "idólatra",
+      "text": "Era un idólatra del artista."
+    },
+    "exampleSynonym": {
+      "word": "admirador excesivo",
+      "text": "Era un admirador excesivo del artista."
+    }
+  },
+  "idolatrous-literal-es": {
+    "definition": "Relacionado con la adoración de ídolos.",
+    "synonyms": [
+      "culto a ídolos"
+    ],
+    "example": {
+      "word": "idolátrico",
+      "text": "Describió el culto idolátrico."
+    },
+    "exampleSynonym": {
+      "word": "culto a ídolos",
+      "text": "Describió el culto a ídolos."
+    }
+  },
+  "idolatry-figurative-es": {
+    "definition": "Amor o admiración excesivos hacia alguien o algo.",
+    "synonyms": [
+      "adoración"
+    ],
+    "example": {
+      "word": "idolatría",
+      "text": "Criticó su idolatría por el actor."
+    },
+    "exampleSynonym": {
+      "word": "adoración",
+      "text": "Criticó su adoración por el actor."
+    }
+  },
+  "idolize-figurative-es": {
+    "definition": "Amar o admirar mucho a alguien.",
+    "synonyms": [
+      "adorar"
+    ],
+    "example": {
+      "word": "idolatrar",
+      "text": "Solía idolatrar a su maestro."
+    },
+    "exampleSynonym": {
+      "word": "adorar",
+      "text": "Solía adorar a su maestro."
+    }
+  },
+  "efluvio-inmaterial": {
+    "definition": "Impresión que parece transmitir una persona o un lugar.",
+    "synonyms": [
+      "ambiente"
+    ],
+    "example": {
+      "word": "efluvio",
+      "text": "Sintió el efluvio de aquella casa."
+    },
+    "exampleSynonym": {
+      "word": "ambiente",
+      "text": "Sintió el ambiente de aquella casa."
+    }
+  },
+  "ignorar-desatender": {
+    "definition": "No hacer caso a alguien o algo.",
+    "synonyms": [
+      "desatender"
+    ],
+    "example": {
+      "word": "ignorar",
+      "text": "No quiso ignorar la petición."
+    },
+    "exampleSynonym": {
+      "word": "desatender",
+      "text": "No quiso desatender la petición."
+    }
+  },
+  "egoismo-acto": {
+    "definition": "Acción que busca solo el propio interés.",
+    "synonyms": [
+      "falta de generosidad"
+    ],
+    "example": {
+      "word": "egoísmo",
+      "text": "Le dolió aquel egoísmo."
+    },
+    "exampleSynonym": {
+      "word": "falta de generosidad",
+      "text": "Le dolió aquella falta de generosidad."
+    }
+  },
+  "egotismo-psicologico": {
+    "definition": "Sentimiento exagerado de la propia importancia.",
+    "synonyms": [
+      "vanidad"
+    ],
+    "example": {
+      "word": "egotismo",
+      "text": "Criticó su egotismo."
+    },
+    "exampleSynonym": {
+      "word": "vanidad",
+      "text": "Criticó su vanidad."
+    }
+  },
+  "egresar-educacion": {
+    "definition": "Terminar los estudios en un centro educativo.",
+    "synonyms": [
+      "graduarse"
+    ],
+    "example": {
+      "word": "egresar",
+      "text": "Decidió egresar de la universidad."
+    },
+    "exampleSynonym": {
+      "word": "graduarse",
+      "text": "Decidió graduarse en la universidad."
+    }
+  },
+  "ejecutiva-junta": {
+    "definition": "Junta que dirige una empresa o asociación.",
+    "synonyms": [
+      "junta directiva"
+    ],
+    "example": {
+      "word": "ejecutiva",
+      "text": "La ejecutiva aprobó el plan."
+    },
+    "exampleSynonym": {
+      "word": "junta directiva",
+      "text": "La junta directiva aprobó el plan."
+    }
+  },
+  "ejecutivo-gobierno": {
+    "definition": "Órgano que dirige la administración pública y aplica las leyes.",
+    "synonyms": [
+      "poder ejecutivo"
+    ],
+    "example": {
+      "word": "ejecutivo",
+      "text": "El ejecutivo anunció la medida."
+    },
+    "exampleSynonym": {
+      "word": "poder ejecutivo",
+      "text": "El poder ejecutivo anunció la medida."
+    }
+  },
+  "ejecutivo-empresa": {
+    "definition": "Relacionado con la dirección de una empresa.",
+    "synonyms": [
+      "directivo"
+    ],
+    "example": {
+      "word": "ejecutivo",
+      "text": "Reunió al equipo ejecutivo."
+    },
+    "exampleSynonym": {
+      "word": "directivo",
+      "text": "Reunió al equipo directivo."
+    }
+  },
+  "ejecutoria-documento": {
+    "definition": "Documento que acredita una sentencia firme.",
+    "synonyms": [
+      "documento judicial"
+    ],
+    "example": {
+      "word": "ejecutoria",
+      "text": "Conservó la ejecutoria del juicio."
+    },
+    "exampleSynonym": {
+      "word": "documento judicial",
+      "text": "Conservó el documento judicial del juicio."
+    }
+  },
+  "ejercer-derecho": {
+    "definition": "Usar un derecho o una facultad.",
+    "synonyms": [
+      "hacer uso de"
+    ],
+    "example": {
+      "word": "ejercer",
+      "text": "Decidió ejercer su derecho."
+    },
+    "exampleSynonym": {
+      "word": "hacer uso de",
+      "text": "Decidió hacer uso de su derecho."
+    }
+  },
+  "ejercer-influencia": {
+    "definition": "Influir sobre una persona o situación.",
+    "synonyms": [
+      "influir"
+    ],
+    "example": {
+      "word": "ejercer",
+      "text": "Pudo ejercer presión sobre ellos."
+    },
+    "exampleSynonym": {
+      "word": "influir",
+      "text": "Pudo influir sobre ellos."
+    }
+  },
+  "ejercer-de": {
+    "definition": "Hacer el papel de alguien en una situación.",
+    "synonyms": [
+      "hacer de"
+    ],
+    "example": {
+      "word": "ejercer",
+      "text": "Le tocó ejercer de portavoz."
+    },
+    "exampleSynonym": {
+      "word": "hacer de",
+      "text": "Le tocó hacer de portavoz."
+    }
+  },
+  "ejercitar-practica": {
+    "definition": "Repetir una actividad para mejorar al hacerla.",
+    "synonyms": [
+      "practicar"
+    ],
+    "example": {
+      "word": "ejercitar",
+      "text": "Decidió ejercitar la memoria."
+    },
+    "exampleSynonym": {
+      "word": "practicar",
+      "text": "Decidió practicar con ejercicios de memoria."
+    }
+  },
+  "eleccion-opcion": {
+    "definition": "Opción que se escoge entre varias posibilidades.",
+    "synonyms": [
+      "opción"
+    ],
+    "example": {
+      "word": "elección",
+      "text": "Me gustó su elección."
+    },
+    "exampleSynonym": {
+      "word": "opción",
+      "text": "Me gustó su opción."
+    }
+  },
+  "eleccion-designacion": {
+    "definition": "Designación de alguien para un cargo, normalmente por votos.",
+    "synonyms": [
+      "nombramiento"
+    ],
+    "example": {
+      "word": "elección",
+      "text": "Anunciaron su elección para el cargo."
+    },
+    "exampleSynonym": {
+      "word": "nombramiento",
+      "text": "Anunciaron su nombramiento para el cargo."
+    }
+  },
+  "eleccion-libertad": {
+    "definition": "Libertad para decidir cómo actuar.",
+    "synonyms": [
+      "libertad de decidir"
+    ],
+    "example": {
+      "word": "elección",
+      "text": "Defendió su elección."
+    },
+    "exampleSynonym": {
+      "word": "libertad de decidir",
+      "text": "Defendió su libertad de decidir."
+    }
+  },
+  "eleccion-votacion": {
+    "definition": "Votación para escoger a quienes ocuparán ciertos cargos.",
+    "synonyms": [
+      "comicios"
+    ],
+    "example": {
+      "word": "elecciones",
+      "text": "Convocaron elecciones municipales."
+    },
+    "exampleSynonym": {
+      "word": "comicios",
+      "text": "Convocaron comicios municipales."
+    }
+  },
+  "electrificar-lugar": {
+    "definition": "Llevar electricidad a un lugar o una red.",
+    "synonyms": [
+      "dotar de electricidad"
+    ],
+    "example": {
+      "word": "electrificar",
+      "text": "Quieren electrificar la zona."
+    },
+    "exampleSynonym": {
+      "word": "dotar de electricidad",
+      "text": "Quieren dotar de electricidad a la zona."
+    }
+  },
+  "electrizar-figurado": {
+    "definition": "Causar mucho entusiasmo o emoción.",
+    "synonyms": [
+      "entusiasmar"
+    ],
+    "example": {
+      "word": "electrizar",
+      "text": "La noticia logró electrizar al público."
+    },
+    "exampleSynonym": {
+      "word": "entusiasmar",
+      "text": "La noticia logró entusiasmar al público."
+    }
+  },
+  "electrocardiograma-registro": {
+    "definition": "Gráfico que muestra la actividad eléctrica del corazón.",
+    "synonyms": [
+      "registro cardíaco"
+    ],
+    "example": {
+      "word": "electrocardiograma",
+      "text": "El médico leyó el electrocardiograma."
+    },
+    "exampleSynonym": {
+      "word": "registro cardíaco",
+      "text": "El médico leyó el registro cardíaco."
+    }
+  },
+  "electrogeno-generador": {
+    "definition": "Máquina que produce electricidad.",
+    "synonyms": [
+      "generador eléctrico"
+    ],
+    "example": {
+      "word": "electrógeno",
+      "text": "Encendieron el electrógeno."
+    },
+    "exampleSynonym": {
+      "word": "generador eléctrico",
+      "text": "Encendieron el generador eléctrico."
+    }
+  },
+  "inmoralidad-acto": {
+    "definition": "Acción que va contra las normas morales.",
+    "synonyms": [
+      "acto inmoral"
+    ],
+    "example": {
+      "word": "inmoralidad",
+      "text": "Criticó aquella inmoralidad."
+    },
+    "exampleSynonym": {
+      "word": "acto inmoral",
+      "text": "Criticó aquel acto inmoral."
+    }
+  },
+  "inmortalidad-fama": {
+    "definition": "Duración de algo en la memoria de las personas.",
+    "synonyms": [
+      "permanencia"
+    ],
+    "example": {
+      "word": "inmortalidad",
+      "text": "Buscó la inmortalidad de su obra."
+    },
+    "exampleSynonym": {
+      "word": "permanencia",
+      "text": "Buscó la permanencia de su obra."
+    }
+  },
+  "inmunidad-legal": {
+    "definition": "Exención de una obligación o responsabilidad legal.",
+    "synonyms": [
+      "exención"
+    ],
+    "example": {
+      "word": "inmunidad",
+      "text": "Acreditó su inmunidad legal."
+    },
+    "exampleSynonym": {
+      "word": "exención",
+      "text": "Acreditó su exención legal."
+    }
+  },
+  "electromecanico-relativo": {
+    "definition": "Relacionado con la electricidad y la mecánica.",
+    "synonyms": [
+      "eléctrico y mecánico"
+    ],
+    "example": {
+      "word": "electromecánico",
+      "text": "Estudió el sistema electromecánico."
+    },
+    "exampleSynonym": {
+      "word": "eléctrico y mecánico",
+      "text": "Estudió el sistema eléctrico y mecánico."
+    }
+  },
+  "impacto-fuerza": {
+    "definition": "Efecto de una fuerza que actúa bruscamente.",
+    "synonyms": [
+      "golpe"
+    ],
+    "example": {
+      "word": "impacto",
+      "text": "Resistió el impacto de la caída."
+    },
+    "exampleSynonym": {
+      "word": "golpe",
+      "text": "Resistió el golpe de la caída."
+    }
+  },
+  "impacto-emocional": {
+    "definition": "Emoción intensa causada por una noticia o un hecho.",
+    "synonyms": [
+      "conmoción"
+    ],
+    "example": {
+      "word": "impacto",
+      "text": "Sintió el impacto de la noticia."
+    },
+    "exampleSynonym": {
+      "word": "conmoción",
+      "text": "Sintió la conmoción de la noticia."
+    }
+  },
+  "impacto-publico": {
+    "definition": "Efecto de un hecho en la opinión pública.",
+    "synonyms": [
+      "repercusión"
+    ],
+    "example": {
+      "word": "impacto",
+      "text": "Analizó el impacto de la noticia."
+    },
+    "exampleSynonym": {
+      "word": "repercusión",
+      "text": "Analizó la repercusión de la noticia."
+    }
+  },
+  "impalpable-figurativo": {
+    "definition": "Tan leve que apenas se nota.",
+    "synonyms": [
+      "imperceptible"
+    ],
+    "example": {
+      "word": "impalpable",
+      "text": "Notó un cambio impalpable."
+    },
+    "exampleSynonym": {
+      "word": "imperceptible",
+      "text": "Notó un cambio imperceptible."
+    }
+  },
+  "impenetrable-figurado": {
+    "definition": "Tan difícil de entender que parece imposible comprenderlo.",
+    "synonyms": [
+      "incomprensible"
+    ],
+    "example": {
+      "word": "impenetrable",
+      "text": "El texto parecía impenetrable."
+    },
+    "exampleSynonym": {
+      "word": "incomprensible",
+      "text": "El texto parecía incomprensible."
+    }
+  },
+  "elemental-principios": {
+    "definition": "Relacionado con los conocimientos básicos de una materia.",
+    "synonyms": [
+      "básica"
+    ],
+    "example": {
+      "word": "elemental",
+      "text": "Estudió la geometría elemental."
+    },
+    "exampleSynonym": {
+      "word": "básica",
+      "text": "Estudió la geometría básica."
+    }
+  },
+  "elenco-catalogo": {
+    "definition": "Lista ordenada de personas o cosas.",
+    "synonyms": [
+      "lista"
+    ],
+    "example": {
+      "word": "elenco",
+      "text": "Consultó el elenco de nombres."
+    },
+    "exampleSynonym": {
+      "word": "lista",
+      "text": "Consultó la lista de nombres."
+    }
+  },
+  "elenco-grupo": {
+    "definition": "Grupo de personas que trabajan en una misma tarea.",
+    "synonyms": [
+      "grupo"
+    ],
+    "example": {
+      "word": "elenco",
+      "text": "El elenco de actores ensayó."
+    },
+    "exampleSynonym": {
+      "word": "grupo",
+      "text": "El grupo de actores ensayó."
+    }
+  },
+  "elevacion-dignidad": {
+    "definition": "Grandeza moral de una persona o sus ideas.",
+    "synonyms": [
+      "nobleza"
+    ],
+    "example": {
+      "word": "elevación",
+      "text": "Admiró la elevación de sus ideas."
+    },
+    "exampleSynonym": {
+      "word": "nobleza",
+      "text": "Admiró la nobleza de sus ideas."
+    }
+  },
+  "elevacion-cargo": {
+    "definition": "Ascenso a un cargo más importante.",
+    "synonyms": [
+      "ascenso"
+    ],
+    "example": {
+      "word": "elevación",
+      "text": "Celebraron su elevación al cargo."
+    },
+    "exampleSynonym": {
+      "word": "ascenso",
+      "text": "Celebraron su ascenso al cargo."
+    }
+  },
+  "elucubrar-especular": {
+    "definition": "Imaginar algo sin pruebas suficientes.",
+    "synonyms": [
+      "especular"
+    ],
+    "example": {
+      "word": "elucubrar",
+      "text": "No quiso elucubrar sobre el motivo."
+    },
+    "exampleSynonym": {
+      "word": "especular",
+      "text": "No quiso especular sobre el motivo."
+    }
+  },
+  "emanar-sustancia": {
+    "definition": "Desprender vapor, olor u otra sustancia.",
+    "synonyms": [
+      "desprender"
+    ],
+    "example": {
+      "word": "emanar",
+      "text": "La planta empezó a emanar un olor."
+    },
+    "exampleSynonym": {
+      "word": "desprender",
+      "text": "La planta empezó a desprender un olor."
+    }
+  },
+  "emanar-cualidad": {
+    "definition": "Transmitir una cualidad o sensación.",
+    "synonyms": [
+      "transmitía"
+    ],
+    "example": {
+      "word": "emanaba",
+      "text": "Su voz emanaba calma."
+    },
+    "exampleSynonym": {
+      "word": "transmitía",
+      "text": "Su voz transmitía calma."
+    }
+  },
+  "disponer-2": {
+    "definition": "Decidir lo que debe hacerse.",
+    "synonyms": [
+      "ordenar"
+    ],
+    "example": {
+      "word": "disponer",
+      "text": "El director quiso disponer un cambio."
+    },
+    "exampleSynonym": {
+      "word": "ordenar",
+      "text": "El director quiso ordenar un cambio."
+    }
+  },
+  "disponer-3": {
+    "definition": "Preparar algo para que pueda usarse.",
+    "synonyms": [
+      "preparar"
+    ],
+    "example": {
+      "word": "disponer",
+      "text": "Ayudó a disponer la mesa."
+    },
+    "exampleSynonym": {
+      "word": "preparar",
+      "text": "Ayudó a preparar la mesa."
+    }
+  },
+  "dispositivo-2": {
+    "definition": "Plan preparado para realizar una acción.",
+    "synonyms": [
+      "plan"
+    ],
+    "example": {
+      "word": "dispositivo",
+      "text": "Activaron el dispositivo de emergencia."
+    },
+    "exampleSynonym": {
+      "word": "plan",
+      "text": "Activaron el plan de emergencia."
+    }
+  },
+  "disputar-2": {
+    "definition": "Competir con alguien para conseguir algo.",
+    "synonyms": [
+      "competir"
+    ],
+    "example": {
+      "word": "disputar",
+      "text": "Van a disputar el premio."
+    },
+    "exampleSynonym": {
+      "word": "competir",
+      "text": "Van a competir por el premio."
+    }
+  },
+  "disputar-3": {
+    "definition": "Poner en duda una afirmación o un derecho.",
+    "synonyms": [
+      "cuestionar"
+    ],
+    "example": {
+      "word": "disputar",
+      "text": "Decidió disputar aquel derecho."
+    },
+    "exampleSynonym": {
+      "word": "cuestionar",
+      "text": "Decidió cuestionar aquel derecho."
+    }
+  },
+  "distanciar-2": {
+    "definition": "Alejar emocionalmente a unas personas de otras.",
+    "synonyms": [
+      "separar"
+    ],
+    "example": {
+      "word": "distanciar",
+      "text": "La discusión pudo distanciarlos."
+    },
+    "exampleSynonym": {
+      "word": "separar",
+      "text": "La discusión pudo separarlos."
+    }
+  },
+  "distopía-2": {
+    "definition": "Obra que imagina una sociedad injusta y opresiva.",
+    "synonyms": [
+      "relato distópico"
+    ],
+    "example": {
+      "word": "distopía",
+      "text": "Leyó una distopía sobre el futuro."
+    },
+    "exampleSynonym": {
+      "word": "relato distópico",
+      "text": "Leyó un relato distópico sobre el futuro."
+    }
+  },
+  "distorsionador-2": {
+    "definition": "Aparato que cambia la forma de una señal.",
+    "synonyms": [
+      "alterador de señal"
+    ],
+    "example": {
+      "word": "distorsionador",
+      "text": "Conectó un distorsionador de sonido."
+    },
+    "exampleSynonym": {
+      "word": "alterador de señal",
+      "text": "Conectó un alterador de señal de sonido."
+    }
+  },
+  "distribuir-2": {
+    "definition": "Colocar personas o cosas en distintos lugares.",
+    "synonyms": [
+      "repartir"
+    ],
+    "example": {
+      "word": "distribuir",
+      "text": "Decidieron distribuir las sillas por la sala."
+    },
+    "exampleSynonym": {
+      "word": "repartir",
+      "text": "Decidieron repartir las sillas por la sala."
+    }
+  },
+  "ditirambo-2": {
+    "definition": "Elogio muy exagerado y entusiasta.",
+    "synonyms": [
+      "elogio exagerado"
+    ],
+    "example": {
+      "word": "ditirambo",
+      "text": "Dedicó un ditirambo al autor."
+    },
+    "exampleSynonym": {
+      "word": "elogio exagerado",
+      "text": "Dedicó un elogio exagerado al autor."
+    }
+  },
+  "diuretico-2": {
+    "definition": "Sustancia que aumenta la producción de orina.",
+    "synonyms": [
+      "medicamento diurético"
+    ],
+    "example": {
+      "word": "diurético",
+      "text": "El médico indicó un diurético."
+    },
+    "exampleSynonym": {
+      "word": "medicamento diurético",
+      "text": "El médico indicó un medicamento diurético."
+    }
+  },
+  "diva-2": {
+    "definition": "Mujer famosa y muy admirada en el espectáculo.",
+    "synonyms": [
+      "estrella"
+    ],
+    "example": {
+      "word": "diva",
+      "text": "Entrevistaron a la diva del cine."
+    },
+    "exampleSynonym": {
+      "word": "estrella",
+      "text": "Entrevistaron a la estrella del cine."
+    }
+  },
+  "diverso-2": {
+    "definition": "Formado por elementos diferentes entre sí.",
+    "synonyms": [
+      "variado"
+    ],
+    "example": {
+      "word": "diverso",
+      "text": "El grupo era diverso."
+    },
+    "exampleSynonym": {
+      "word": "variado",
+      "text": "El grupo era variado."
+    }
+  },
+  "divertimento-2": {
+    "definition": "Actividad que sirve para divertir.",
+    "synonyms": [
+      "entretenimiento"
+    ],
+    "example": {
+      "word": "divertimento",
+      "text": "El juego fue un divertimento."
+    },
+    "exampleSynonym": {
+      "word": "entretenimiento",
+      "text": "El juego fue un entretenimiento."
+    }
+  },
+  "dividendo-finanzas": {
+    "definition": "Parte de las ganancias de una empresa para sus accionistas.",
+    "synonyms": [
+      "reparto de ganancias"
+    ],
+    "example": {
+      "word": "dividendo",
+      "text": "Anunciaron el dividendo de la empresa."
+    },
+    "exampleSynonym": {
+      "word": "reparto de ganancias",
+      "text": "Anunciaron el reparto de ganancias de la empresa."
+    }
+  },
+  "divinidad-cualidad": {
+    "definition": "Cualidad que se atribuye a un dios.",
+    "synonyms": [
+      "naturaleza divina"
+    ],
+    "example": {
+      "word": "divinidad",
+      "text": "El texto describe su divinidad."
+    },
+    "exampleSynonym": {
+      "word": "naturaleza divina",
+      "text": "El texto describe su naturaleza divina."
+    }
+  },
+  "divinizar-atribuir-cualidades": {
+    "definition": "Dar cualidades de dios a alguien o algo.",
+    "synonyms": [
+      "endiosar"
+    ],
+    "example": {
+      "word": "divinizar",
+      "text": "El relato llegó a divinizar al héroe."
+    },
+    "exampleSynonym": {
+      "word": "endiosar",
+      "text": "El relato llegó a endiosar al héroe."
+    }
+  },
+  "dizque-adjective": {
+    "definition": "Que se presenta como verdadero, aunque se duda de ello. Uso regional.",
+    "synonyms": [
+      "supuesto"
+    ],
+    "example": {
+      "word": "dizque",
+      "text": "Habló del dizque experto."
+    },
+    "exampleSynonym": {
+      "word": "supuesto",
+      "text": "Habló del supuesto experto."
+    }
+  },
+  "doblegar-figurado": {
+    "definition": "Hacer que alguien abandone su propósito.",
+    "synonyms": [
+      "someter"
+    ],
+    "example": {
+      "word": "doblegar",
+      "text": "Intentaron doblegar su voluntad."
+    },
+    "exampleSynonym": {
+      "word": "someter",
+      "text": "Intentaron someter su voluntad."
+    }
+  },
+  "doctorado-studies": {
+    "definition": "Estudios que permiten obtener el grado de doctor.",
+    "synonyms": [
+      "estudios de doctorado"
+    ],
+    "example": {
+      "word": "doctorado",
+      "text": "Terminó el doctorado en historia."
+    },
+    "exampleSynonym": {
+      "word": "estudios de doctorado",
+      "text": "Terminó los estudios de doctorado en historia."
+    }
+  },
+  "doctorado-knowledge": {
+    "definition": "Conocimiento muy amplio sobre una materia.",
+    "synonyms": [
+      "dominio"
+    ],
+    "example": {
+      "word": "doctorado",
+      "text": "Demostró su doctorado en la materia."
+    },
+    "exampleSynonym": {
+      "word": "dominio",
+      "text": "Demostró su dominio de la materia."
+    }
+  },
+  "documentacion-discipline": {
+    "definition": "Disciplina que organiza documentos y datos informativos.",
+    "synonyms": [
+      "gestión documental"
+    ],
+    "example": {
+      "word": "documentación",
+      "text": "Estudió documentación."
+    },
+    "exampleSynonym": {
+      "word": "gestión documental",
+      "text": "Estudió gestión documental."
+    }
+  },
+  "documental-film": {
+    "definition": "Película o programa sobre hechos reales.",
+    "synonyms": [
+      "película documental"
+    ],
+    "example": {
+      "word": "documental",
+      "text": "Vimos un documental sobre aves."
+    },
+    "exampleSynonym": {
+      "word": "película documental",
+      "text": "Vimos una película documental sobre aves."
+    }
+  },
+  "dogma-assertion": {
+    "definition": "Afirmación que se presenta como imposible de discutir.",
+    "synonyms": [
+      "verdad indiscutible"
+    ],
+    "example": {
+      "word": "dogma",
+      "text": "Trató aquella idea como un dogma."
+    },
+    "exampleSynonym": {
+      "word": "verdad indiscutible",
+      "text": "Trató aquella idea como una verdad indiscutible."
+    }
+  },
+  "dolorosa-bill": {
+    "definition": "Cuenta que hay que pagar. Se dice en broma.",
+    "synonyms": [
+      "cuenta"
+    ],
+    "example": {
+      "word": "la dolorosa",
+      "text": "Pidió la dolorosa al camarero."
+    },
+    "exampleSynonym": {
+      "word": "cuenta",
+      "text": "Pidió la cuenta al camarero."
+    }
+  },
+  "domiciliar-address": {
+    "definition": "Indicar el domicilio legal de alguien o una empresa.",
+    "synonyms": [
+      "fijar el domicilio"
+    ],
+    "example": {
+      "word": "domiciliar",
+      "text": "Decidieron domiciliar la empresa en Madrid."
+    },
+    "exampleSynonym": {
+      "word": "fijar el domicilio",
+      "text": "Decidieron fijar el domicilio de la empresa en Madrid."
+    }
+  },
+  "domiciliar-banking": {
+    "definition": "Autorizar cobros periódicos en una cuenta bancaria.",
+    "synonyms": [
+      "autorizar cobros"
+    ],
+    "example": {
+      "word": "domiciliar",
+      "text": "Quiso domiciliar el recibo."
+    },
+    "exampleSynonym": {
+      "word": "autorizar cobros",
+      "text": "Quiso autorizar cobros en su cuenta."
+    }
+  },
+  "dominio-mastery": {
+    "definition": "Gran habilidad en una materia o técnica.",
+    "synonyms": [
+      "manejo experto"
+    ],
+    "example": {
+      "word": "dominio",
+      "text": "Demostró su dominio del francés."
+    },
+    "exampleSynonym": {
+      "word": "manejo experto",
+      "text": "Demostró su manejo experto del francés."
+    }
+  },
+  "dominio-internet": {
+    "definition": "Nombre que identifica un sitio en internet.",
+    "synonyms": [
+      "nombre de dominio"
+    ],
+    "example": {
+      "word": "dominio",
+      "text": "Registró un dominio nuevo."
+    },
+    "exampleSynonym": {
+      "word": "nombre de dominio",
+      "text": "Registró un nombre de dominio nuevo."
+    }
+  },
+  "dominio-territory": {
+    "definition": "Territorio bajo el control de un país o señor.",
+    "synonyms": [
+      "territorio del reino"
+    ],
+    "example": {
+      "word": "dominio",
+      "text": "Visitó un dominio del reino."
+    },
+    "exampleSynonym": {
+      "word": "territorio del reino",
+      "text": "Visitó un territorio del reino."
+    }
+  },
+  "donaire-movement": {
+    "definition": "Elegancia y soltura al moverse.",
+    "synonyms": [
+      "gracia"
+    ],
+    "example": {
+      "word": "donaire",
+      "text": "Bailó con donaire."
+    },
+    "exampleSynonym": {
+      "word": "gracia",
+      "text": "Bailó con gracia."
+    }
+  },
+  "donquijotesco-idealistic": {
+    "definition": "Muy idealista y generoso, como Don Quijote.",
+    "synonyms": [
+      "idealista"
+    ],
+    "example": {
+      "word": "donquijotesco",
+      "text": "Fue un gesto donquijotesco."
+    },
+    "exampleSynonym": {
+      "word": "idealista",
+      "text": "Fue un gesto idealista."
+    }
+  },
+  "dosis-amount": {
+    "definition": "Cantidad de algo, también de una cualidad.",
+    "synonyms": [
+      "porción"
+    ],
+    "example": {
+      "word": "dosis",
+      "text": "Su respuesta tenía una dosis de humor."
+    },
+    "exampleSynonym": {
+      "word": "porción",
+      "text": "Su respuesta tenía una porción de humor."
+    }
+  },
+  "dotar-qualities": {
+    "definition": "Dar a alguien una cualidad o capacidad.",
+    "synonyms": [
+      "proveer"
+    ],
+    "example": {
+      "word": "dotar",
+      "text": "La experiencia pudo dotarlo de paciencia."
+    },
+    "exampleSynonym": {
+      "word": "proveer",
+      "text": "La experiencia pudo proveerlo de paciencia."
+    }
+  },
+  "dramatizar-exaggerate": {
+    "definition": "Dar demasiada importancia a un problema.",
+    "synonyms": [
+      "exagerar"
+    ],
+    "example": {
+      "word": "dramatizar",
+      "text": "No quiso dramatizar el retraso."
+    },
+    "exampleSynonym": {
+      "word": "exagerar",
+      "text": "No quiso exagerar el retraso."
+    }
+  },
+  "droga-figurative": {
+    "definition": "Afición tan intensa que cuesta dejarla.",
+    "synonyms": [
+      "adicción"
+    ],
+    "example": {
+      "word": "droga",
+      "text": "El juego era su droga."
+    },
+    "exampleSynonym": {
+      "word": "adicción",
+      "text": "El juego era su adicción."
+    }
+  },
+  "ductilidad-adaptability": {
+    "definition": "Facilidad para adaptarse a otras ideas.",
+    "synonyms": [
+      "flexibilidad"
+    ],
+    "example": {
+      "word": "ductilidad",
+      "text": "Mostró ductilidad al negociar."
+    },
+    "exampleSynonym": {
+      "word": "flexibilidad",
+      "text": "Mostró flexibilidad al negociar."
+    }
+  },
+  "duelo-enfrentamiento": {
+    "definition": "Competición o enfrentamiento entre dos partes.",
+    "synonyms": [
+      "enfrentamiento"
+    ],
+    "example": {
+      "word": "duelo",
+      "text": "El partido fue un duelo igualado."
+    },
+    "exampleSynonym": {
+      "word": "enfrentamiento",
+      "text": "El partido fue un enfrentamiento igualado."
+    }
+  }
+}
