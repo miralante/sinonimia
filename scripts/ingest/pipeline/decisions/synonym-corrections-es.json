@@ -255105,9 +255105,7 @@
   },
   {
     "entry": "restaurador-restaurant",
-    "remove": [
-      "restaurantero"
-    ],
+    "remove": [],
     "set": {}
   },
   {
