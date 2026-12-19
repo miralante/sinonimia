@@ -1,0 +1,1402 @@
+{
+  "round3511-matidez-sound": {
+    "definition": "Falta de fuerza o claridad en un sonido.",
+    "synonyms": [
+      "sonido apagado"
+    ],
+    "example": {
+      "word": "matidez",
+      "text": "Notó la matidez del sonido."
+    },
+    "exampleSynonym": {
+      "word": "sonido apagado",
+      "text": "Notó el sonido apagado."
+    }
+  },
+  "round3512-matiz-colour": {
+    "definition": "Pequeño cambio de un color.",
+    "synonyms": [
+      "tono de color"
+    ],
+    "example": {
+      "word": "matiz",
+      "text": "Eligió un matiz de azul."
+    },
+    "exampleSynonym": {
+      "word": "tono de color",
+      "text": "Eligió un tono de color azul."
+    }
+  },
+  "round3512-matiz-mix": {
+    "definition": "Mezcla equilibrada de varios colores.",
+    "synonyms": [
+      "combinación de colores"
+    ],
+    "example": {
+      "word": "matiz",
+      "text": "El cuadro tiene un matiz de colores cálidos."
+    },
+    "exampleSynonym": {
+      "word": "combinación de colores",
+      "text": "El cuadro tiene una combinación de colores cálidos."
+    }
+  },
+  "round3512-matizar-colours": {
+    "definition": "Combinar colores para que queden bien juntos.",
+    "synonyms": [
+      "combinar"
+    ],
+    "example": {
+      "word": "matizar",
+      "text": "Quiso matizar los colores del dibujo."
+    },
+    "exampleSynonym": {
+      "word": "combinar",
+      "text": "Quiso combinar los colores del dibujo."
+    }
+  },
+  "round3512-matizar-shade": {
+    "definition": "Dar un tono concreto a un color.",
+    "synonyms": [
+      "dar tono"
+    ],
+    "example": {
+      "word": "matizar",
+      "text": "Van a matizar el azul de la pared."
+    },
+    "exampleSynonym": {
+      "word": "dar tono",
+      "text": "Van a dar tono al azul de la pared."
+    }
+  },
+  "round3513-matriarcado-social-order": {
+    "definition": "Sociedad donde las mujeres tienen el poder principal.",
+    "synonyms": [
+      "sociedad gobernada por mujeres"
+    ],
+    "example": {
+      "word": "matriarcado",
+      "text": "Estudió el matriarcado en clase."
+    },
+    "exampleSynonym": {
+      "word": "sociedad gobernada por mujeres",
+      "text": "Estudió la sociedad gobernada por mujeres en clase."
+    }
+  },
+  "round3514-matricula-register": {
+    "definition": "Lista oficial de personas o vehículos inscritos.",
+    "synonyms": [
+      "registro"
+    ],
+    "example": {
+      "word": "matrícula",
+      "text": "Consultó la matrícula de alumnos."
+    },
+    "exampleSynonym": {
+      "word": "registro",
+      "text": "Consultó el registro de alumnos."
+    }
+  },
+  "round3514-matricula-document": {
+    "definition": "Papel que confirma la inscripción de alguien.",
+    "synonyms": [
+      "comprobante de inscripción"
+    ],
+    "example": {
+      "word": "matrícula",
+      "text": "Guardó su matrícula del curso."
+    },
+    "exampleSynonym": {
+      "word": "comprobante de inscripción",
+      "text": "Guardó su comprobante de inscripción del curso."
+    }
+  },
+  "round3514-matricula-group": {
+    "definition": "Grupo de personas inscritas en un centro.",
+    "synonyms": [
+      "alumnado"
+    ],
+    "example": {
+      "word": "matrícula",
+      "text": "La matrícula aumentó este año."
+    },
+    "exampleSynonym": {
+      "word": "alumnado",
+      "text": "El alumnado aumentó este año."
+    }
+  },
+  "round3514-matricula-fee": {
+    "definition": "Dinero que se paga para inscribirse en un curso.",
+    "synonyms": [
+      "cuota de inscripción"
+    ],
+    "example": {
+      "word": "matrícula",
+      "text": "Pagó la matrícula del curso."
+    },
+    "exampleSynonym": {
+      "word": "cuota de inscripción",
+      "text": "Pagó la cuota de inscripción del curso."
+    }
+  },
+  "round3514-matricula-plate": {
+    "definition": "Placa que identifica un vehículo.",
+    "synonyms": [
+      "placa"
+    ],
+    "example": {
+      "word": "matrícula",
+      "text": "Limpió la matrícula del coche."
+    },
+    "exampleSynonym": {
+      "word": "placa",
+      "text": "Limpió la placa del coche."
+    }
+  },
+  "round3514-matricula-number": {
+    "definition": "Letras y números que identifican un vehículo.",
+    "synonyms": [
+      "código del vehículo"
+    ],
+    "example": {
+      "word": "matrícula",
+      "text": "Anotó la matrícula del coche."
+    },
+    "exampleSynonym": {
+      "word": "código del vehículo",
+      "text": "Anotó el código del vehículo."
+    }
+  },
+  "round3514-matricular-vehicle": {
+    "definition": "Inscribir un vehículo en el registro oficial.",
+    "synonyms": [
+      "registrar"
+    ],
+    "example": {
+      "word": "matricular",
+      "text": "Quiso matricular el coche."
+    },
+    "exampleSynonym": {
+      "word": "registrar",
+      "text": "Quiso registrar el coche."
+    }
+  },
+  "round3514-matricular-reflexive": {
+    "definition": "Inscribirse en un curso o centro.",
+    "synonyms": [
+      "inscribirse"
+    ],
+    "example": {
+      "word": "matricular",
+      "text": "Decidió matricularse en el curso."
+    },
+    "exampleSynonym": {
+      "word": "inscribirse",
+      "text": "Decidió inscribirse en el curso."
+    }
+  },
+  "round3516-maula-low-value": {
+    "definition": "Cosa de poco valor o utilidad.",
+    "synonyms": [
+      "objeto poco útil"
+    ],
+    "example": {
+      "word": "maula",
+      "text": "Compró una maula en la feria."
+    },
+    "exampleSynonym": {
+      "word": "objeto poco útil",
+      "text": "Compró un objeto poco útil en la feria."
+    }
+  },
+  "round3516-maula-trick": {
+    "definition": "Engaño que se usa para confundir a alguien.",
+    "synonyms": [
+      "artimaña"
+    ],
+    "example": {
+      "word": "maula",
+      "text": "Descubrió la maula."
+    },
+    "exampleSynonym": {
+      "word": "artimaña",
+      "text": "Descubrió la artimaña."
+    }
+  },
+  "round3519-mayoral-overseer": {
+    "definition": "Persona que dirige a los trabajadores de una finca.",
+    "synonyms": [
+      "jefe de trabajadores"
+    ],
+    "example": {
+      "word": "mayoral",
+      "text": "El mayoral reunió al equipo."
+    },
+    "exampleSynonym": {
+      "word": "jefe de trabajadores",
+      "text": "El jefe de trabajadores reunió al equipo."
+    }
+  },
+  "round3519-mayordomia-office": {
+    "definition": "Oficina del mayordomo o administrador.",
+    "synonyms": [
+      "despacho del mayordomo"
+    ],
+    "example": {
+      "word": "mayordomía",
+      "text": "Entró en la mayordomía."
+    },
+    "exampleSynonym": {
+      "word": "despacho del mayordomo",
+      "text": "Entró en el despacho del mayordomo."
+    }
+  },
+  "round3520-mayusculo-intensifier": {
+    "definition": "Muy grande o enorme.",
+    "synonyms": [
+      "enorme"
+    ],
+    "example": {
+      "word": "mayúsculo",
+      "text": "Fue un error mayúsculo."
+    },
+    "exampleSynonym": {
+      "word": "enorme",
+      "text": "Fue un error enorme."
+    }
+  },
+  "round3520-maza-drum": {
+    "definition": "Palo con una bola para tocar el bombo.",
+    "synonyms": [
+      "baqueta de bombo"
+    ],
+    "example": {
+      "word": "maza",
+      "text": "Tomó la maza del bombo."
+    },
+    "exampleSynonym": {
+      "word": "baqueta de bombo",
+      "text": "Tomó la baqueta de bombo."
+    }
+  },
+  "round3520-maza-person": {
+    "definition": "Persona pesada que molesta al hablar.",
+    "synonyms": [
+      "persona pesada"
+    ],
+    "example": {
+      "word": "maza",
+      "text": "Lo llamaban maza por insistir."
+    },
+    "exampleSynonym": {
+      "word": "persona pesada",
+      "text": "Lo llamaban persona pesada por insistir."
+    }
+  },
+  "round3520-maza-gym-apparatus": {
+    "definition": "Aparato de gimnasia con forma de botella.",
+    "synonyms": [
+      "maza gimnástica"
+    ],
+    "example": {
+      "word": "maza",
+      "text": "La atleta levantó la maza."
+    },
+    "exampleSynonym": {
+      "word": "maza gimnástica",
+      "text": "La atleta levantó la maza gimnástica."
+    }
+  },
+  "round3520-mazacote-food": {
+    "definition": "Comida seca o pegajosa, difícil de comer.",
+    "synonyms": [
+      "masa pegajosa"
+    ],
+    "example": {
+      "word": "mazacote",
+      "text": "El arroz era un mazacote."
+    },
+    "exampleSynonym": {
+      "word": "masa pegajosa",
+      "text": "El arroz era una masa pegajosa."
+    }
+  },
+  "round3520-mazacote-person": {
+    "definition": "Persona pesada que molesta. Se usa de manera informal.",
+    "synonyms": [
+      "persona pesada"
+    ],
+    "example": {
+      "word": "mazacote",
+      "text": "Lo llamó mazacote por insistir."
+    },
+    "exampleSynonym": {
+      "word": "persona pesada",
+      "text": "Lo llamó persona pesada por insistir."
+    }
+  },
+  "round3521-mazazo-figurative": {
+    "definition": "Suceso que causa una impresión muy fuerte.",
+    "synonyms": [
+      "golpe inesperado"
+    ],
+    "example": {
+      "word": "mazazo",
+      "text": "La noticia fue un mazazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe inesperado",
+      "text": "La noticia fue un golpe inesperado."
+    }
+  },
+  "round3522-mazurca-music": {
+    "definition": "Música para bailar la mazurca.",
+    "synonyms": [
+      "música de mazurca"
+    ],
+    "example": {
+      "word": "mazurca",
+      "text": "Sonó una mazurca en la sala."
+    },
+    "exampleSynonym": {
+      "word": "música de mazurca",
+      "text": "Sonó música de mazurca en la sala."
+    }
+  },
+  "round3523-meandro-road": {
+    "definition": "Curva pronunciada de un camino.",
+    "synonyms": [
+      "curva del camino"
+    ],
+    "example": {
+      "word": "meandro",
+      "text": "El coche tomó un meandro del camino."
+    },
+    "exampleSynonym": {
+      "word": "curva del camino",
+      "text": "El coche tomó una curva del camino."
+    }
+  },
+  "round3523-mecanismo-process": {
+    "definition": "Modo en que ocurre algo.",
+    "synonyms": [
+      "proceso"
+    ],
+    "example": {
+      "word": "mecanismo",
+      "text": "Explicó el mecanismo del cambio."
+    },
+    "exampleSynonym": {
+      "word": "proceso",
+      "text": "Explicó el proceso del cambio."
+    }
+  },
+  "round3525-mecedor-swing": {
+    "definition": "Asiento que se balancea.",
+    "synonyms": [
+      "columpio"
+    ],
+    "example": {
+      "word": "mecedor",
+      "text": "El niño se sentó en el mecedor."
+    },
+    "exampleSynonym": {
+      "word": "columpio",
+      "text": "El niño se sentó en el columpio."
+    }
+  },
+  "round3525-mecer-liquid": {
+    "definition": "Mover un líquido para mezclarlo con otra sustancia.",
+    "synonyms": [
+      "agitar"
+    ],
+    "example": {
+      "word": "mecer",
+      "text": "Hay que mecer la mezcla."
+    },
+    "exampleSynonym": {
+      "word": "agitar",
+      "text": "Hay que agitar la mezcla."
+    }
+  },
+  "round3525-mecer-milk": {
+    "definition": "Sacar la leche de un animal. Se usa en Asturias.",
+    "synonyms": [
+      "ordeñar"
+    ],
+    "example": {
+      "word": "mecer",
+      "text": "Fue a mecer la vaca."
+    },
+    "exampleSynonym": {
+      "word": "ordeñar",
+      "text": "Fue a ordeñar la vaca."
+    }
+  },
+  "round3525-mecha-bacon": {
+    "definition": "Tira de tocino que se pone en la carne al cocinarla.",
+    "synonyms": [
+      "tira de tocino"
+    ],
+    "example": {
+      "word": "mecha",
+      "text": "Añadió una mecha a la carne."
+    },
+    "exampleSynonym": {
+      "word": "tira de tocino",
+      "text": "Añadió una tira de tocino a la carne."
+    }
+  },
+  "round3525-mechero-lamp": {
+    "definition": "Parte de una lámpara que sostiene la mecha.",
+    "synonyms": [
+      "soporte de la mecha"
+    ],
+    "example": {
+      "word": "mechero",
+      "text": "Limpió el mechero de la lámpara."
+    },
+    "exampleSynonym": {
+      "word": "soporte de la mecha",
+      "text": "Limpió el soporte de la mecha de la lámpara."
+    }
+  },
+  "round3525-mechero-thief": {
+    "definition": "Persona que roba en tiendas. Se usa en España.",
+    "synonyms": [
+      "ladrón de tiendas"
+    ],
+    "example": {
+      "word": "mechero",
+      "text": "El mechero salió de la tienda."
+    },
+    "exampleSynonym": {
+      "word": "ladrón de tiendas",
+      "text": "El ladrón de tiendas salió de la tienda."
+    }
+  },
+  "round3525-a-toda-mecha": {
+    "definition": "Con mucha rapidez.",
+    "synonyms": [
+      "a toda velocidad"
+    ],
+    "example": {
+      "word": "a toda mecha",
+      "text": "Llegó a toda mecha."
+    },
+    "exampleSynonym": {
+      "word": "a toda velocidad",
+      "text": "Llegó a toda velocidad."
+    }
+  },
+  "round3527-mediation-legal": {
+    "definition": "Ayuda de una persona neutral para resolver un conflicto.",
+    "synonyms": [
+      "mediación judicial"
+    ],
+    "example": {
+      "word": "mediación",
+      "text": "Solicitaron una mediación."
+    },
+    "exampleSynonym": {
+      "word": "mediación judicial",
+      "text": "Solicitaron una mediación judicial."
+    }
+  },
+  "round3527-mediana-road": {
+    "definition": "Franja que separa los sentidos de una autopista.",
+    "synonyms": [
+      "separador central"
+    ],
+    "example": {
+      "word": "mediana",
+      "text": "La mediana tenía plantas."
+    },
+    "exampleSynonym": {
+      "word": "separador central",
+      "text": "El separador central tenía plantas."
+    }
+  },
+  "round3527-mediana-geometry": {
+    "definition": "Línea de un vértice al centro del lado opuesto.",
+    "synonyms": [
+      "línea mediana"
+    ],
+    "example": {
+      "word": "mediana",
+      "text": "Dibujó la mediana del triángulo."
+    },
+    "exampleSynonym": {
+      "word": "línea mediana",
+      "text": "Dibujó la línea mediana del triángulo."
+    }
+  },
+  "round3527-medianeria-fence": {
+    "definition": "Cerca compartida que separa dos fincas.",
+    "synonyms": [
+      "cerca divisoria"
+    ],
+    "example": {
+      "word": "medianería",
+      "text": "Repararon la medianería."
+    },
+    "exampleSynonym": {
+      "word": "cerca divisoria",
+      "text": "Repararon la cerca divisoria."
+    }
+  },
+  "round3528-mediar-middle": {
+    "definition": "Llegar aproximadamente a la mitad.",
+    "synonyms": [
+      "llegar a la mitad"
+    ],
+    "example": {
+      "word": "mediar",
+      "text": "El mes empezó a mediar."
+    },
+    "exampleSynonym": {
+      "word": "llegar a la mitad",
+      "text": "El mes empezó a llegar a la mitad."
+    }
+  },
+  "round3528-mediar-intercede": {
+    "definition": "Pedir por alguien para ayudarle.",
+    "synonyms": [
+      "interceder"
+    ],
+    "example": {
+      "word": "mediar",
+      "text": "Quiso mediar por su vecino."
+    },
+    "exampleSynonym": {
+      "word": "interceder",
+      "text": "Quiso interceder por su vecino."
+    }
+  },
+  "round3528-mediar-participate": {
+    "definition": "Intervenir en una situación.",
+    "synonyms": [
+      "participar"
+    ],
+    "example": {
+      "word": "mediar",
+      "text": "Decidió mediar en la discusión."
+    },
+    "exampleSynonym": {
+      "word": "participar",
+      "text": "Decidió participar en la discusión."
+    }
+  },
+  "round3528-mediar-exist-between": {
+    "definition": "Estar situado entre dos cosas.",
+    "synonyms": [
+      "separa"
+    ],
+    "example": {
+      "word": "media",
+      "text": "Un río media entre los pueblos."
+    },
+    "exampleSynonym": {
+      "word": "separa",
+      "text": "Un río separa los pueblos."
+    }
+  },
+  "round3528-mediar-occur": {
+    "definition": "Ocurrir entre dos hechos.",
+    "synonyms": [
+      "suceder"
+    ],
+    "example": {
+      "word": "mediar",
+      "text": "Pudo mediar un cambio entre las visitas."
+    },
+    "exampleSynonym": {
+      "word": "suceder",
+      "text": "Pudo suceder un cambio entre las visitas."
+    }
+  },
+  "round3528-mediar-elapse": {
+    "definition": "Pasar tiempo entre dos hechos.",
+    "synonyms": [
+      "transcurrir"
+    ],
+    "example": {
+      "word": "mediar",
+      "text": "Pueden mediar días entre las citas."
+    },
+    "exampleSynonym": {
+      "word": "transcurrir",
+      "text": "Pueden transcurrir días entre las citas."
+    }
+  },
+  "round3529-medicamentar-administer": {
+    "definition": "Dar medicamentos a alguien o a un animal.",
+    "synonyms": [
+      "medicar"
+    ],
+    "example": {
+      "word": "medicamentar",
+      "text": "Hay que medicamentar al animal."
+    },
+    "exampleSynonym": {
+      "word": "medicar",
+      "text": "Hay que medicar al animal."
+    }
+  },
+  "round3529-medicinal-medicine": {
+    "definition": "Relacionado con la medicina.",
+    "synonyms": [
+      "médico"
+    ],
+    "example": {
+      "word": "medicinal",
+      "text": "Leyó un texto medicinal."
+    },
+    "exampleSynonym": {
+      "word": "médico",
+      "text": "Leyó un texto médico."
+    }
+  },
+  "round3529-medicinal-healing": {
+    "definition": "Que ayuda a aliviar o curar una enfermedad.",
+    "synonyms": [
+      "curativa"
+    ],
+    "example": {
+      "word": "medicinal",
+      "text": "Usaron una planta medicinal."
+    },
+    "exampleSynonym": {
+      "word": "curativa",
+      "text": "Usaron una planta curativa."
+    }
+  },
+  "round3531-mediodia-south-direction": {
+    "definition": "Punto cardinal situado al sur.",
+    "synonyms": [
+      "sur"
+    ],
+    "example": {
+      "word": "mediodía",
+      "text": "Miró hacia el mediodía."
+    },
+    "exampleSynonym": {
+      "word": "sur",
+      "text": "Miró hacia el sur."
+    }
+  },
+  "round3531-mediodia-south-place": {
+    "definition": "Lugar situado al sur de otro.",
+    "synonyms": [
+      "zona sur"
+    ],
+    "example": {
+      "word": "mediodía",
+      "text": "Vivía en el mediodía del país."
+    },
+    "exampleSynonym": {
+      "word": "zona sur",
+      "text": "Vivía en la zona sur del país."
+    }
+  },
+  "round3531-medir-verse": {
+    "definition": "Comprobar cuántas sílabas tiene un verso.",
+    "synonyms": [
+      "contar las sílabas"
+    ],
+    "example": {
+      "word": "medir",
+      "text": "Quiso medir el verso."
+    },
+    "exampleSynonym": {
+      "word": "contar las sílabas",
+      "text": "Quiso contar las sílabas del verso."
+    }
+  },
+  "round3531-medir-compare": {
+    "definition": "Comparar una fuerza o cualidad con otra.",
+    "synonyms": [
+      "sopesar"
+    ],
+    "example": {
+      "word": "medir",
+      "text": "Quiso medir sus fuerzas con el rival."
+    },
+    "exampleSynonym": {
+      "word": "sopesar",
+      "text": "Quiso sopesar sus fuerzas frente al rival."
+    }
+  },
+  "round3531-medir-moderate": {
+    "definition": "Controlar las propias palabras o acciones.",
+    "synonyms": [
+      "contenerse"
+    ],
+    "example": {
+      "word": "medir",
+      "text": "Debía medirse al hablar."
+    },
+    "exampleSynonym": {
+      "word": "contenerse",
+      "text": "Debía contenerse al hablar."
+    }
+  },
+  "round3532-medular-central": {
+    "definition": "Muy importante dentro de un asunto.",
+    "synonyms": [
+      "fundamental"
+    ],
+    "example": {
+      "word": "medular",
+      "text": "Era el punto medular del debate."
+    },
+    "exampleSynonym": {
+      "word": "fundamental",
+      "text": "Era el punto fundamental del debate."
+    }
+  },
+  "round3533-megalitico-built": {
+    "definition": "Construido con grandes piedras sin tallar.",
+    "synonyms": [
+      "de piedra sin tallar"
+    ],
+    "example": {
+      "word": "megalítico",
+      "text": "Visitó un monumento megalítico."
+    },
+    "exampleSynonym": {
+      "word": "de piedra sin tallar",
+      "text": "Visitó un monumento de piedra sin tallar."
+    }
+  },
+  "round3535-mejora-auction": {
+    "definition": "Oferta que supera la anterior en una subasta.",
+    "synonyms": [
+      "puja superior"
+    ],
+    "example": {
+      "word": "mejora",
+      "text": "Presentó una mejora en la subasta."
+    },
+    "exampleSynonym": {
+      "word": "puja superior",
+      "text": "Presentó una puja superior en la subasta."
+    }
+  },
+  "round3536-melado-syrup": {
+    "definition": "Jarabe espeso y dulce de jugo de caña.",
+    "synonyms": [
+      "jarabe de caña"
+    ],
+    "example": {
+      "word": "melado",
+      "text": "Añadió melado al postre."
+    },
+    "exampleSynonym": {
+      "word": "jarabe de caña",
+      "text": "Añadió jarabe de caña al postre."
+    }
+  },
+  "round3536-melancolico-related": {
+    "definition": "Relacionado con una tristeza profunda.",
+    "synonyms": [
+      "triste"
+    ],
+    "example": {
+      "word": "melancólico",
+      "text": "Tenía un tono melancólico."
+    },
+    "exampleSynonym": {
+      "word": "triste",
+      "text": "Tenía un tono triste."
+    }
+  },
+  "round3537-melcocha-sweet": {
+    "definition": "Dulce blando hecho con azúcar cocida o miel.",
+    "synonyms": [
+      "caramelo blando"
+    ],
+    "example": {
+      "word": "melcocha",
+      "text": "Comió una melcocha."
+    },
+    "exampleSynonym": {
+      "word": "caramelo blando",
+      "text": "Comió un caramelo blando."
+    }
+  },
+  "round3539-melifluo-speech": {
+    "definition": "Que habla con una dulzura a veces exagerada.",
+    "synonyms": [
+      "meloso"
+    ],
+    "example": {
+      "word": "melifluo",
+      "text": "Su tono era melifluo."
+    },
+    "exampleSynonym": {
+      "word": "meloso",
+      "text": "Su tono era meloso."
+    }
+  },
+  "round3539-melindre-pastry": {
+    "definition": "Dulce pequeño hecho con harina y miel.",
+    "synonyms": [
+      "dulce de miel"
+    ],
+    "example": {
+      "word": "melindre",
+      "text": "Tomó un melindre con el café."
+    },
+    "exampleSynonym": {
+      "word": "dulce de miel",
+      "text": "Tomó un dulce de miel con el café."
+    }
+  },
+  "round3540-melisma-notes": {
+    "definition": "Varias notas cantadas sobre una sola sílaba.",
+    "synonyms": [
+      "adorno vocal"
+    ],
+    "example": {
+      "word": "melisma",
+      "text": "El cantante hizo un melisma."
+    },
+    "exampleSynonym": {
+      "word": "adorno vocal",
+      "text": "El cantante hizo un adorno vocal."
+    }
+  },
+  "round3540-mella-damage": {
+    "definition": "Daño que reduce el valor de algo.",
+    "synonyms": [
+      "daño"
+    ],
+    "example": {
+      "word": "mella",
+      "text": "La crítica hizo mella en su ánimo."
+    },
+    "exampleSynonym": {
+      "word": "daño",
+      "text": "La crítica causó daño a su ánimo."
+    }
+  },
+  "round3541-mellar-diminish": {
+    "definition": "Reducir la fuerza o el valor de algo.",
+    "synonyms": [
+      "debilitar"
+    ],
+    "example": {
+      "word": "mellar",
+      "text": "Las dudas pueden mellar su confianza."
+    },
+    "exampleSynonym": {
+      "word": "debilitar",
+      "text": "Las dudas pueden debilitar su confianza."
+    }
+  },
+  "round3541-mellizo-equal": {
+    "definition": "Igual a otra cosa.",
+    "synonyms": [
+      "idéntico"
+    ],
+    "example": {
+      "word": "mellizo",
+      "text": "El diseño era mellizo del anterior."
+    },
+    "exampleSynonym": {
+      "word": "idéntico",
+      "text": "El diseño era idéntico al anterior."
+    }
+  },
+  "round3543-meloso-sentimental": {
+    "definition": "Que muestra demasiado cariño al hablar o actuar.",
+    "synonyms": [
+      "empalagoso"
+    ],
+    "example": {
+      "word": "meloso",
+      "text": "Su mensaje era meloso."
+    },
+    "exampleSynonym": {
+      "word": "empalagoso",
+      "text": "Su mensaje era empalagoso."
+    }
+  },
+  "round3543-membranoso-similar": {
+    "definition": "Que se parece a una membrana.",
+    "synonyms": [
+      "parecido a una membrana"
+    ],
+    "example": {
+      "word": "membranoso",
+      "text": "El tejido era membranoso."
+    },
+    "exampleSynonym": {
+      "word": "parecido a una membrana",
+      "text": "El tejido era parecido a una membrana."
+    }
+  },
+  "round3544-membrete-destinatario": {
+    "definition": "Parte de una carta que indica a quién va dirigida.",
+    "synonyms": [
+      "dirección del destinatario"
+    ],
+    "example": {
+      "word": "membrete",
+      "text": "Leyó el membrete de la carta."
+    },
+    "exampleSynonym": {
+      "word": "dirección del destinatario",
+      "text": "Leyó la dirección del destinatario de la carta."
+    }
+  },
+  "round3544-meme-cultural": {
+    "definition": "Rasgo cultural que las personas aprenden al imitarse.",
+    "synonyms": [
+      "rasgo cultural transmitido"
+    ],
+    "example": {
+      "word": "meme",
+      "text": "Estudió un meme cultural."
+    },
+    "exampleSynonym": {
+      "word": "rasgo cultural transmitido",
+      "text": "Estudió un rasgo cultural transmitido."
+    }
+  },
+  "round3545-memento-misa": {
+    "definition": "Parte de la misa que recuerda a personas vivas o fallecidas.",
+    "synonyms": [
+      "oración por los fieles"
+    ],
+    "example": {
+      "word": "memento",
+      "text": "Escuchó el memento de la misa."
+    },
+    "exampleSynonym": {
+      "word": "oración por los fieles",
+      "text": "Escuchó la oración por los fieles de la misa."
+    }
+  },
+  "round3545-memorando-informe": {
+    "definition": "Informe breve sobre datos que conviene recordar.",
+    "synonyms": [
+      "informe breve"
+    ],
+    "example": {
+      "word": "memorando",
+      "text": "Envió un memorando al equipo."
+    },
+    "exampleSynonym": {
+      "word": "informe breve",
+      "text": "Envió un informe breve al equipo."
+    }
+  },
+  "round3545-memorando-diplomatico": {
+    "definition": "Nota diplomática que resume hechos y razones.",
+    "synonyms": [
+      "nota diplomática"
+    ],
+    "example": {
+      "word": "memorando",
+      "text": "Prepararon un memorando oficial."
+    },
+    "exampleSynonym": {
+      "word": "nota diplomática",
+      "text": "Prepararon una nota diplomática oficial."
+    }
+  },
+  "round3545-memorando-cuaderno": {
+    "definition": "Cuaderno donde se anotan cosas pendientes.",
+    "synonyms": [
+      "libreta de notas"
+    ],
+    "example": {
+      "word": "memorando",
+      "text": "Anotó la cita en el memorando."
+    },
+    "exampleSynonym": {
+      "word": "libreta de notas",
+      "text": "Anotó la cita en la libreta de notas."
+    }
+  },
+  "round3545-memorial-solicitud": {
+    "definition": "Escrito formal que pide algo y explica los motivos.",
+    "synonyms": [
+      "solicitud"
+    ],
+    "example": {
+      "word": "memorial",
+      "text": "Presentó un memorial al ayuntamiento."
+    },
+    "exampleSynonym": {
+      "word": "solicitud",
+      "text": "Presentó una solicitud al ayuntamiento."
+    }
+  },
+  "round3545-memorial-boletin": {
+    "definition": "Publicación oficial que informa sobre una organización.",
+    "synonyms": [
+      "boletín"
+    ],
+    "example": {
+      "word": "memorial",
+      "text": "Leyó el memorial de la institución."
+    },
+    "exampleSynonym": {
+      "word": "boletín",
+      "text": "Leyó el boletín de la institución."
+    }
+  },
+  "round3548-menear-prisa": {
+    "definition": "Moverse rápidamente para terminar algo.",
+    "synonyms": [
+      "apresurarse"
+    ],
+    "example": {
+      "word": "menear",
+      "text": "Hay que menearse para llegar a tiempo."
+    },
+    "exampleSynonym": {
+      "word": "apresurarse",
+      "text": "Hay que apresurarse para llegar a tiempo."
+    }
+  },
+  "round3548-menester-oficio": {
+    "definition": "Trabajo que alguien realiza habitualmente.",
+    "synonyms": [
+      "oficio"
+    ],
+    "example": {
+      "word": "menester",
+      "text": "Aprendió el menester de carpintero."
+    },
+    "exampleSynonym": {
+      "word": "oficio",
+      "text": "Aprendió el oficio de carpintero."
+    }
+  },
+  "round3548-menestral-adjetivo": {
+    "definition": "Relacionado con un oficio manual.",
+    "synonyms": [
+      "de artesano"
+    ],
+    "example": {
+      "word": "menestral",
+      "text": "El texto describe una labor menestral."
+    },
+    "exampleSynonym": {
+      "word": "de artesano",
+      "text": "El texto describe una labor de artesano."
+    }
+  },
+  "round3549-mengua-falta": {
+    "definition": "Falta que deja algo incompleto.",
+    "synonyms": [
+      "defecto"
+    ],
+    "example": {
+      "word": "mengua",
+      "text": "Notó una mengua en el plan."
+    },
+    "exampleSynonym": {
+      "word": "defecto",
+      "text": "Notó un defecto en el plan."
+    }
+  },
+  "round3549-mengua-escasez": {
+    "definition": "Cantidad insuficiente de algo necesario.",
+    "synonyms": [
+      "escasez"
+    ],
+    "example": {
+      "word": "mengua",
+      "text": "Hubo mengua de agua en verano."
+    },
+    "exampleSynonym": {
+      "word": "escasez",
+      "text": "Hubo escasez de agua en verano."
+    }
+  },
+  "round3549-mengua-descredito": {
+    "definition": "Pérdida de respeto o buena fama.",
+    "synonyms": [
+      "descrédito"
+    ],
+    "example": {
+      "word": "mengua",
+      "text": "Su conducta fue una mengua para su fama."
+    },
+    "exampleSynonym": {
+      "word": "descrédito",
+      "text": "Su conducta fue un descrédito para su fama."
+    }
+  },
+  "round3549-menguante-rio": {
+    "definition": "Bajada del agua de un río en época seca.",
+    "synonyms": [
+      "descenso del río"
+    ],
+    "example": {
+      "word": "menguante",
+      "text": "Se observó el menguante del río."
+    },
+    "exampleSynonym": {
+      "word": "descenso del río",
+      "text": "Se observó el descenso del río."
+    }
+  },
+  "round3549-menguante-marea": {
+    "definition": "Bajada del nivel del mar.",
+    "synonyms": [
+      "bajada de la marea"
+    ],
+    "example": {
+      "word": "menguante",
+      "text": "Salieron durante el menguante."
+    },
+    "exampleSynonym": {
+      "word": "bajada de la marea",
+      "text": "Salieron durante la bajada de la marea."
+    }
+  },
+  "round3549-menguante-tiempo": {
+    "definition": "Tiempo durante el que baja el nivel del mar.",
+    "synonyms": [
+      "bajada de la marea"
+    ],
+    "example": {
+      "word": "menguante",
+      "text": "Esperaron al menguante."
+    },
+    "exampleSynonym": {
+      "word": "bajada de la marea",
+      "text": "Esperaron a la bajada de la marea."
+    }
+  },
+  "round3549-menguante-decadencia": {
+    "definition": "Pérdida gradual de fuerza o importancia.",
+    "synonyms": [
+      "declive"
+    ],
+    "example": {
+      "word": "menguante",
+      "text": "El negocio estaba en menguante."
+    },
+    "exampleSynonym": {
+      "word": "declive",
+      "text": "El negocio estaba en declive."
+    }
+  },
+  "round3549-menguante-luna": {
+    "definition": "Fase en que vemos menos parte iluminada de la Luna cada noche.",
+    "synonyms": [
+      "luna menguante"
+    ],
+    "example": {
+      "word": "menguante",
+      "text": "Miró el menguante desde casa."
+    },
+    "exampleSynonym": {
+      "word": "luna menguante",
+      "text": "Miró la luna menguante desde casa."
+    }
+  },
+  "round3549-menguar-punto": {
+    "definition": "Quitar puntos para estrechar una labor de punto.",
+    "synonyms": [
+      "quitar puntos"
+    ],
+    "example": {
+      "word": "menguar",
+      "text": "Hay que menguar la manga."
+    },
+    "exampleSynonym": {
+      "word": "quitar puntos",
+      "text": "Hay que quitar puntos en la manga."
+    }
+  },
+  "round3551-menopausia-period": {
+    "definition": "Etapa en que termina la menstruación de forma permanente.",
+    "synonyms": [
+      "fin de la menstruación"
+    ],
+    "example": {
+      "word": "menopausia",
+      "text": "Habló de la menopausia en consulta."
+    },
+    "exampleSynonym": {
+      "word": "fin de la menstruación",
+      "text": "Habló del fin de la menstruación en consulta."
+    }
+  },
+  "round3551-menoscabar-damage": {
+    "definition": "Dañar algo y hacer que pierda valor.",
+    "synonyms": [
+      "deteriorar"
+    ],
+    "example": {
+      "word": "menoscabar",
+      "text": "La humedad puede menoscabar la madera."
+    },
+    "exampleSynonym": {
+      "word": "deteriorar",
+      "text": "La humedad puede deteriorar la madera."
+    }
+  },
+  "round3551-menoscabar-reputation": {
+    "definition": "Dañar la fama de alguien.",
+    "synonyms": [
+      "desacreditar"
+    ],
+    "example": {
+      "word": "menoscabar",
+      "text": "El rumor quiso menoscabar su fama."
+    },
+    "exampleSynonym": {
+      "word": "desacreditar",
+      "text": "El rumor quiso desacreditarlo."
+    }
+  },
+  "round3551-menoscabo-damage": {
+    "definition": "Daño que reduce el valor de algo.",
+    "synonyms": [
+      "deterioro"
+    ],
+    "example": {
+      "word": "menoscabo",
+      "text": "La lluvia causó un menoscabo en la casa."
+    },
+    "exampleSynonym": {
+      "word": "deterioro",
+      "text": "La lluvia causó un deterioro en la casa."
+    }
+  },
+  "round3551-menoscabo-reputation": {
+    "definition": "Daño a la fama de alguien.",
+    "synonyms": [
+      "descrédito"
+    ],
+    "example": {
+      "word": "menoscabo",
+      "text": "El informe causó un menoscabo a su fama."
+    },
+    "exampleSynonym": {
+      "word": "descrédito",
+      "text": "El informe causó descrédito a su fama."
+    }
+  },
+  "round3552-menosprecio-slight": {
+    "definition": "Trato sin respeto hacia alguien.",
+    "synonyms": [
+      "desprecio"
+    ],
+    "example": {
+      "word": "menosprecio",
+      "text": "Le molestó aquel menosprecio."
+    },
+    "exampleSynonym": {
+      "word": "desprecio",
+      "text": "Le molestó aquel desprecio."
+    }
+  },
+  "round3552-mensajeria-company": {
+    "definition": "Empresa que entrega cartas y paquetes.",
+    "synonyms": [
+      "empresa de reparto"
+    ],
+    "example": {
+      "word": "mensajería",
+      "text": "Llamó a la mensajería."
+    },
+    "exampleSynonym": {
+      "word": "empresa de reparto",
+      "text": "Llamó a la empresa de reparto."
+    }
+  },
+  "round3553-mensualidad-installment": {
+    "definition": "Cantidad que se paga cada mes.",
+    "synonyms": [
+      "pago mensual"
+    ],
+    "example": {
+      "word": "mensualidad",
+      "text": "Pagó la mensualidad del curso."
+    },
+    "exampleSynonym": {
+      "word": "pago mensual",
+      "text": "Pagó el pago mensual del curso."
+    }
+  },
+  "round3554-mentalismo-performance": {
+    "definition": "Espectáculo con trucos que parecen leer la mente.",
+    "synonyms": [
+      "magia mental"
+    ],
+    "example": {
+      "word": "mentalismo",
+      "text": "Vieron un espectáculo de mentalismo."
+    },
+    "exampleSynonym": {
+      "word": "magia mental",
+      "text": "Vieron un espectáculo de magia mental."
+    }
+  },
+  "round3555-mentidero-social": {
+    "definition": "Lugar donde se comentan noticias y rumores.",
+    "synonyms": [
+      "lugar de rumores"
+    ],
+    "example": {
+      "word": "mentidero",
+      "text": "El café era un mentidero."
+    },
+    "exampleSynonym": {
+      "word": "lugar de rumores",
+      "text": "El café era un lugar de rumores."
+    }
+  },
+  "round3555-mentis-insult": {
+    "definition": "Afirmación que niega lo dicho por alguien.",
+    "synonyms": [
+      "desmentido"
+    ],
+    "example": {
+      "word": "mentís",
+      "text": "Recibió un mentís a su noticia."
+    },
+    "exampleSynonym": {
+      "word": "desmentido",
+      "text": "Recibió un desmentido a su noticia."
+    }
+  },
+  "round3555-mentor-teacher": {
+    "definition": "Persona que enseña o aconseja a otra.",
+    "synonyms": [
+      "consejero"
+    ],
+    "example": {
+      "word": "mentor",
+      "text": "Buscó el consejo de su mentor."
+    },
+    "exampleSynonym": {
+      "word": "consejero",
+      "text": "Buscó el consejo de su consejero."
+    }
+  },
+  "round3556-menudear-frequency": {
+    "definition": "Ocurrir con frecuencia.",
+    "synonyms": [
+      "abundar"
+    ],
+    "example": {
+      "word": "menudear",
+      "text": "Las visitas empezaron a menudear."
+    },
+    "exampleSynonym": {
+      "word": "abundar",
+      "text": "Las visitas empezaron a abundar."
+    }
+  }
+}
