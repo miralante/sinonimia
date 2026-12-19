@@ -1,0 +1,1402 @@
+{
+  "relumbrar": {
+    "definition": "Brillar con mucha fuerza.",
+    "synonyms": [
+      "resplandecer"
+    ],
+    "example": {
+      "word": "relumbrar",
+      "text": "Las estrellas parecen relumbrar esta noche."
+    },
+    "exampleSynonym": {
+      "word": "resplandecer",
+      "text": "Las estrellas parecen resplandecer esta noche."
+    }
+  },
+  "relvar": {
+    "definition": "Arar de nuevo una tierra que descansó sin cultivarse.",
+    "synonyms": [
+      "arar el barbecho"
+    ],
+    "example": {
+      "word": "relvar",
+      "text": "Van a relvar el campo mañana."
+    },
+    "exampleSynonym": {
+      "word": "arar el barbecho",
+      "text": "Van a arar el barbecho mañana."
+    }
+  },
+  "remasa": {
+    "definition": "Recogida de la resina que sueltan los pinos.",
+    "synonyms": [
+      "recogida de resina"
+    ],
+    "example": {
+      "word": "remasa",
+      "text": "La remasa empieza en verano."
+    },
+    "exampleSynonym": {
+      "word": "recogida de resina",
+      "text": "La recogida de resina empieza en verano."
+    }
+  },
+  "remembrar": {
+    "definition": "Traer algo a la memoria.",
+    "synonyms": [
+      "recordar"
+    ],
+    "example": {
+      "word": "remembrar",
+      "text": "Quiso remembrar aquellos días."
+    },
+    "exampleSynonym": {
+      "word": "recordar",
+      "text": "Quiso recordar aquellos días."
+    }
+  },
+  "remirar": {
+    "definition": "Mirar otra vez algo con cuidado.",
+    "synonyms": [
+      "examinar de nuevo"
+    ],
+    "example": {
+      "word": "remirar",
+      "text": "Voy a remirar las fotos."
+    },
+    "exampleSynonym": {
+      "word": "examinar de nuevo",
+      "text": "Voy a examinar de nuevo las fotos."
+    }
+  },
+  "reneta": {
+    "definition": "Manzana algo plana y de pulpa aromática.",
+    "synonyms": [
+      "manzana reineta"
+    ],
+    "example": {
+      "word": "reneta",
+      "text": "Compré una reneta para el postre."
+    },
+    "exampleSynonym": {
+      "word": "manzana reineta",
+      "text": "Compré una manzana reineta para el postre."
+    }
+  },
+  "reorientar": {
+    "definition": "Cambiar la dirección o el propósito de algo.",
+    "synonyms": [
+      "cambiar el rumbo"
+    ],
+    "example": {
+      "word": "reorientar",
+      "text": "Hay que reorientar el proyecto."
+    },
+    "exampleSynonym": {
+      "word": "cambiar el rumbo",
+      "text": "Hay que cambiar el rumbo del proyecto."
+    }
+  },
+  "reprografia": {
+    "definition": "Copia de documentos mediante fotografía u otros medios.",
+    "synonyms": [
+      "reproducción de documentos"
+    ],
+    "example": {
+      "word": "reprografía",
+      "text": "Estudia reprografía en el centro."
+    },
+    "exampleSynonym": {
+      "word": "reproducción de documentos",
+      "text": "Estudia la reproducción de documentos en el centro."
+    }
+  },
+  "repuchar": {
+    "definition": "Perder el valor y echarse atrás.",
+    "synonyms": [
+      "acobardarse"
+    ],
+    "example": {
+      "word": "repuchar",
+      "text": "No quiso repuchar ante el reto."
+    },
+    "exampleSynonym": {
+      "word": "acobardarse",
+      "text": "No quiso acobardarse ante el reto."
+    }
+  },
+  "repujar": {
+    "definition": "Hacer dibujos en relieve al presionar metal o cuero.",
+    "synonyms": [
+      "grabar en relieve"
+    ],
+    "example": {
+      "word": "repujar",
+      "text": "Aprendió a repujar el cuero."
+    },
+    "exampleSynonym": {
+      "word": "grabar en relieve",
+      "text": "Aprendió a grabar en relieve el cuero."
+    }
+  },
+  "requemar": {
+    "definition": "Quemar otra vez algo ya quemado.",
+    "synonyms": [
+      "quemar de nuevo"
+    ],
+    "example": {
+      "word": "requemar",
+      "text": "El calor puede requemar la madera."
+    },
+    "exampleSynonym": {
+      "word": "quemar de nuevo",
+      "text": "El calor puede quemar de nuevo la madera."
+    }
+  },
+  "resanar": {
+    "definition": "Reparar pequeños daños de una superficie.",
+    "synonyms": [
+      "parchear"
+    ],
+    "example": {
+      "word": "resanar",
+      "text": "Hay que resanar la pared."
+    },
+    "exampleSynonym": {
+      "word": "parchear",
+      "text": "Hay que parchear la pared."
+    }
+  },
+  "reseguir": {
+    "definition": "Seguir el rastro o recorrido de algo.",
+    "synonyms": [
+      "seguir"
+    ],
+    "example": {
+      "word": "reseguir",
+      "text": "Pudo reseguir el camino del río."
+    },
+    "exampleSynonym": {
+      "word": "seguir",
+      "text": "Pudo seguir el camino del río."
+    }
+  },
+  "resoli": {
+    "definition": "Licor dulce que suele llevar café o especias.",
+    "synonyms": [
+      "licor dulce"
+    ],
+    "example": {
+      "word": "resoli",
+      "text": "Sirvieron resoli después de comer."
+    },
+    "exampleSynonym": {
+      "word": "licor dulce",
+      "text": "Sirvieron licor dulce después de comer."
+    }
+  },
+  "resondrar": {
+    "definition": "Reñir a alguien por lo que ha hecho.",
+    "synonyms": [
+      "reprender"
+    ],
+    "example": {
+      "word": "resondrar",
+      "text": "No quiso resondrar al niño."
+    },
+    "exampleSynonym": {
+      "word": "reprender",
+      "text": "No quiso reprender al niño."
+    }
+  },
+  "respingar": {
+    "definition": "Dar un salto brusco por sorpresa, miedo o dolor.",
+    "synonyms": [
+      "brincar"
+    ],
+    "example": {
+      "word": "respingar",
+      "text": "El caballo empezó a respingar."
+    },
+    "exampleSynonym": {
+      "word": "brincar",
+      "text": "El caballo empezó a brincar."
+    }
+  },
+  "resplendor": {
+    "definition": "Luz intensa que sale de algo.",
+    "synonyms": [
+      "brillo"
+    ],
+    "example": {
+      "word": "resplendor",
+      "text": "Vimos el resplendor del sol."
+    },
+    "exampleSynonym": {
+      "word": "brillo",
+      "text": "Vimos el brillo del sol."
+    }
+  },
+  "resuave": {
+    "definition": "Muy suave al tacto o al oído.",
+    "synonyms": [
+      "muy suave"
+    ],
+    "example": {
+      "word": "resuave",
+      "text": "La tela es resuave."
+    },
+    "exampleSynonym": {
+      "word": "muy suave",
+      "text": "La tela es muy suave."
+    }
+  },
+  "resumidero": {
+    "definition": "Abertura por donde sale el agua u otro líquido.",
+    "synonyms": [
+      "desagüe"
+    ],
+    "example": {
+      "word": "resumidero",
+      "text": "El resumidero está atascado."
+    },
+    "exampleSynonym": {
+      "word": "desagüe",
+      "text": "El desagüe está atascado."
+    }
+  },
+  "retorcijon": {
+    "definition": "Dolor fuerte por una contracción del vientre.",
+    "synonyms": [
+      "calambre abdominal"
+    ],
+    "example": {
+      "word": "retorcijón",
+      "text": "Sintió un retorcijón después de comer."
+    },
+    "exampleSynonym": {
+      "word": "calambre abdominal",
+      "text": "Sintió un calambre abdominal después de comer."
+    }
+  },
+  "retortero": {
+    "definition": "Alrededor de algo. Se usa en la frase «al retortero».",
+    "synonyms": [
+      "en torno"
+    ],
+    "example": {
+      "word": "retortero",
+      "text": "Andaba al retortero de sus amigos."
+    },
+    "exampleSynonym": {
+      "word": "en torno",
+      "text": "Andaba en torno a sus amigos."
+    }
+  },
+  "retraducir": {
+    "definition": "Traducir otra vez un texto.",
+    "synonyms": [
+      "traducir de nuevo"
+    ],
+    "example": {
+      "word": "retraducir",
+      "text": "Decidió retraducir el poema."
+    },
+    "exampleSynonym": {
+      "word": "traducir de nuevo",
+      "text": "Decidió traducir de nuevo el poema."
+    }
+  },
+  "revender": {
+    "definition": "Vender algo que antes se compró.",
+    "synonyms": [
+      "volver a vender"
+    ],
+    "example": {
+      "word": "revender",
+      "text": "Quiere revender la bicicleta."
+    },
+    "exampleSynonym": {
+      "word": "volver a vender",
+      "text": "Quiere volver a vender la bicicleta."
+    }
+  },
+  "reverter": {
+    "definition": "Volver una propiedad a quien tiene derecho a ella.",
+    "synonyms": [
+      "volver"
+    ],
+    "example": {
+      "word": "reverter",
+      "text": "La finca puede reverter al municipio."
+    },
+    "exampleSynonym": {
+      "word": "volver",
+      "text": "La finca puede volver al municipio."
+    }
+  },
+  "revistar": {
+    "definition": "Inspeccionar personas, tropas o un lugar.",
+    "synonyms": [
+      "inspeccionar"
+    ],
+    "example": {
+      "word": "revistar",
+      "text": "El jefe fue a revistar las tropas."
+    },
+    "exampleSynonym": {
+      "word": "inspeccionar",
+      "text": "El jefe fue a inspeccionar las tropas."
+    }
+  },
+  "revolar": {
+    "definition": "Volver a levantar el vuelo.",
+    "synonyms": [
+      "volar de nuevo"
+    ],
+    "example": {
+      "word": "revolar",
+      "text": "Vimos al ave revolar tras descansar."
+    },
+    "exampleSynonym": {
+      "word": "volar de nuevo",
+      "text": "Vimos al ave volar de nuevo tras descansar."
+    }
+  },
+  "rifar": {
+    "definition": "Sortear algo entre varias personas.",
+    "synonyms": [
+      "sortear"
+    ],
+    "example": {
+      "word": "rifar",
+      "text": "Van a rifar una cesta."
+    },
+    "exampleSynonym": {
+      "word": "sortear",
+      "text": "Van a sortear una cesta."
+    }
+  },
+  "rigorismo": {
+    "definition": "Aplicación muy estricta de las normas.",
+    "synonyms": [
+      "severidad"
+    ],
+    "example": {
+      "word": "rigorismo",
+      "text": "Su rigorismo dificultaba los acuerdos."
+    },
+    "exampleSynonym": {
+      "word": "severidad",
+      "text": "Su severidad dificultaba los acuerdos."
+    }
+  },
+  "rimbombar": {
+    "definition": "Sonar muy fuerte y producir eco.",
+    "synonyms": [
+      "retumbar"
+    ],
+    "example": {
+      "word": "rimbombar",
+      "text": "Oímos rimbombar el trueno."
+    },
+    "exampleSynonym": {
+      "word": "retumbar",
+      "text": "Oímos retumbar el trueno."
+    }
+  },
+  "rimero": {
+    "definition": "Montón de cosas puestas unas sobre otras.",
+    "synonyms": [
+      "montón"
+    ],
+    "example": {
+      "word": "rimero",
+      "text": "Había un rimero de libros."
+    },
+    "exampleSynonym": {
+      "word": "montón",
+      "text": "Había un montón de libros."
+    }
+  },
+  "riolada": {
+    "definition": "Llegada de muchas personas o cosas a la vez.",
+    "synonyms": [
+      "avalancha"
+    ],
+    "example": {
+      "word": "riolada",
+      "text": "Llegó una riolada de visitantes."
+    },
+    "exampleSynonym": {
+      "word": "avalancha",
+      "text": "Llegó una avalancha de visitantes."
+    }
+  },
+  "ritornelo": {
+    "definition": "Parte breve de una pieza musical que se repite.",
+    "synonyms": [
+      "estribillo musical"
+    ],
+    "example": {
+      "word": "ritornelo",
+      "text": "El ritornelo vuelve al final."
+    },
+    "exampleSynonym": {
+      "word": "estribillo musical",
+      "text": "El estribillo musical vuelve al final."
+    }
+  },
+  "ritualismo": {
+    "definition": "Importancia excesiva que se da a cumplir ceremonias.",
+    "synonyms": [
+      "formalismo"
+    ],
+    "example": {
+      "word": "ritualismo",
+      "text": "Criticó el ritualismo de la ceremonia."
+    },
+    "exampleSynonym": {
+      "word": "formalismo",
+      "text": "Criticó el formalismo de la ceremonia."
+    }
+  },
+  "ritualizar": {
+    "definition": "Convertir una acción en parte de un rito.",
+    "synonyms": [
+      "hacer un rito de"
+    ],
+    "example": {
+      "word": "ritualizar",
+      "text": "Decidieron ritualizar la despedida."
+    },
+    "exampleSynonym": {
+      "word": "hacer un rito de",
+      "text": "Decidieron hacer un rito de la despedida."
+    }
+  },
+  "romadizarse": {
+    "definition": "Empezar a tener un resfriado con la nariz tapada.",
+    "synonyms": [
+      "resfriarse"
+    ],
+    "example": {
+      "word": "romadizarse",
+      "text": "Es fácil romadizarse con estos cambios de tiempo."
+    },
+    "exampleSynonym": {
+      "word": "resfriarse",
+      "text": "Es fácil resfriarse con estos cambios de tiempo."
+    }
+  },
+  "romanizar": {
+    "definition": "Difundir la lengua o las costumbres de la antigua Roma.",
+    "synonyms": [
+      "difundir la cultura romana"
+    ],
+    "example": {
+      "word": "romanizar",
+      "text": "Roma buscó romanizar la región."
+    },
+    "exampleSynonym": {
+      "word": "difundir la cultura romana",
+      "text": "Roma buscó difundir la cultura romana en la región."
+    }
+  },
+  "ronceria": {
+    "definition": "Demora o falta de ganas al hacer algo que se pide.",
+    "synonyms": [
+      "tardanza"
+    ],
+    "example": {
+      "word": "roncería",
+      "text": "Se fue sin roncería."
+    },
+    "exampleSynonym": {
+      "word": "tardanza",
+      "text": "Se fue sin tardanza."
+    }
+  },
+  "rostir": {
+    "definition": "Asar o tostar un alimento.",
+    "synonyms": [
+      "asar"
+    ],
+    "example": {
+      "word": "rostir",
+      "text": "Quiso rostir el pollo."
+    },
+    "exampleSynonym": {
+      "word": "asar",
+      "text": "Quiso asar el pollo."
+    }
+  },
+  "roturar": {
+    "definition": "Preparar una tierra para cultivarla por primera vez.",
+    "synonyms": [
+      "labrar"
+    ],
+    "example": {
+      "word": "roturar",
+      "text": "Van a roturar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "labrar",
+      "text": "Van a labrar el terreno."
+    }
+  },
+  "rumorologia": {
+    "definition": "Difusión de rumores entre la gente.",
+    "synonyms": [
+      "difusión de rumores"
+    ],
+    "example": {
+      "word": "rumorología",
+      "text": "La rumorología creció durante la espera."
+    },
+    "exampleSynonym": {
+      "word": "difusión de rumores",
+      "text": "La difusión de rumores creció durante la espera."
+    }
+  },
+  "sabbat": {
+    "definition": "Día de descanso semanal en el judaísmo.",
+    "synonyms": [
+      "sábado"
+    ],
+    "example": {
+      "word": "sabbat",
+      "text": "El sabbat comienza el viernes al anochecer."
+    },
+    "exampleSynonym": {
+      "word": "sábado",
+      "text": "El sábado comienza el viernes al anochecer."
+    }
+  },
+  "salbanda": {
+    "definition": "Capa de arcilla entre una veta mineral y otra roca.",
+    "synonyms": [
+      "capa arcillosa"
+    ],
+    "example": {
+      "word": "salbanda",
+      "text": "El minero observó la salbanda."
+    },
+    "exampleSynonym": {
+      "word": "capa arcillosa",
+      "text": "El minero observó la capa arcillosa."
+    }
+  },
+  "salera": {
+    "definition": "Piedra o recipiente donde se pone sal para el ganado.",
+    "synonyms": [
+      "comedero de sal"
+    ],
+    "example": {
+      "word": "salera",
+      "text": "Pusieron sal en la salera."
+    },
+    "exampleSynonym": {
+      "word": "comedero de sal",
+      "text": "Pusieron sal en el comedero de sal."
+    }
+  },
+  "salin": {
+    "definition": "Almacén donde se guarda sal.",
+    "synonyms": [
+      "depósito de sal"
+    ],
+    "example": {
+      "word": "salín",
+      "text": "Abrieron el salín del puerto."
+    },
+    "exampleSynonym": {
+      "word": "depósito de sal",
+      "text": "Abrieron el depósito de sal del puerto."
+    }
+  },
+  "salinizar": {
+    "definition": "Aumentar la cantidad de sal del agua o del suelo.",
+    "synonyms": [
+      "aumentar la salinidad"
+    ],
+    "example": {
+      "word": "salinizar",
+      "text": "El riego puede salinizar el suelo."
+    },
+    "exampleSynonym": {
+      "word": "aumentar la salinidad",
+      "text": "El riego puede aumentar la salinidad del suelo."
+    }
+  },
+  "salubridad": {
+    "definition": "Condiciones de un lugar que favorecen la salud.",
+    "synonyms": [
+      "higiene"
+    ],
+    "example": {
+      "word": "salubridad",
+      "text": "Mejoraron la salubridad del barrio."
+    },
+    "exampleSynonym": {
+      "word": "higiene",
+      "text": "Mejoraron la higiene del barrio."
+    }
+  },
+  "samarugo": {
+    "definition": "Persona muy astuta y difícil de engañar.",
+    "synonyms": [
+      "avispado"
+    ],
+    "example": {
+      "word": "samarugo",
+      "text": "Es un samarugo y lo sabe todo."
+    },
+    "exampleSynonym": {
+      "word": "avispado",
+      "text": "Es un avispado y lo sabe todo."
+    }
+  },
+  "samuga": {
+    "definition": "Cesto hecho con mimbre u otras fibras vegetales.",
+    "synonyms": [
+      "cesta"
+    ],
+    "example": {
+      "word": "samuga",
+      "text": "Llevó fruta en la samuga."
+    },
+    "exampleSynonym": {
+      "word": "cesta",
+      "text": "Llevó fruta en la cesta."
+    }
+  },
+  "sandunga": {
+    "definition": "Gracia para moverse o agradar.",
+    "synonyms": [
+      "gracia"
+    ],
+    "example": {
+      "word": "sandunga",
+      "text": "Baila con mucha sandunga."
+    },
+    "exampleSynonym": {
+      "word": "gracia",
+      "text": "Baila con mucha gracia."
+    }
+  },
+  "saquete": {
+    "definition": "Saco pequeño para guardar o llevar cosas.",
+    "synonyms": [
+      "saco pequeño"
+    ],
+    "example": {
+      "word": "saquete",
+      "text": "Guardó el pan en un saquete."
+    },
+    "exampleSynonym": {
+      "word": "saco pequeño",
+      "text": "Guardó el pan en un saco pequeño."
+    }
+  },
+  "sartorial": {
+    "definition": "Relacionado con el trabajo de un sastre.",
+    "synonyms": [
+      "de sastrería"
+    ],
+    "example": {
+      "word": "sartorial",
+      "text": "Estudió el corte sartorial de la chaqueta."
+    },
+    "exampleSynonym": {
+      "word": "de sastrería",
+      "text": "Estudió el corte de sastrería de la chaqueta."
+    }
+  },
+  "saucera": {
+    "definition": "Terreno donde crecen muchos sauces.",
+    "synonyms": [
+      "saucedal"
+    ],
+    "example": {
+      "word": "saucera",
+      "text": "Paseamos por la saucera."
+    },
+    "exampleSynonym": {
+      "word": "saucedal",
+      "text": "Paseamos por el saucedal."
+    }
+  },
+  "sebe": {
+    "definition": "Cerca hecha con estacas y ramas entrelazadas.",
+    "synonyms": [
+      "cerca de ramas"
+    ],
+    "example": {
+      "word": "sebe",
+      "text": "La sebe rodea el huerto."
+    },
+    "exampleSynonym": {
+      "word": "cerca de ramas",
+      "text": "La cerca de ramas rodea el huerto."
+    }
+  },
+  "sedosidad": {
+    "definition": "Suavidad parecida a la de la seda.",
+    "synonyms": [
+      "suavidad"
+    ],
+    "example": {
+      "word": "sedosidad",
+      "text": "Notó la sedosidad del pelo."
+    },
+    "exampleSynonym": {
+      "word": "suavidad",
+      "text": "Notó la suavidad del pelo."
+    }
+  },
+  "senderuela": {
+    "definition": "Camino pequeño y estrecho.",
+    "synonyms": [
+      "senda pequeña"
+    ],
+    "example": {
+      "word": "senderuela",
+      "text": "Seguimos la senderuela del bosque."
+    },
+    "exampleSynonym": {
+      "word": "senda pequeña",
+      "text": "Seguimos la senda pequeña del bosque."
+    }
+  },
+  "senescal": {
+    "definition": "Persona que administraba la casa o las tierras de un señor medieval.",
+    "synonyms": [
+      "administrador medieval"
+    ],
+    "example": {
+      "word": "senescal",
+      "text": "El senescal cuidaba las tierras del señor."
+    },
+    "exampleSynonym": {
+      "word": "administrador medieval",
+      "text": "El administrador medieval cuidaba las tierras del señor."
+    }
+  },
+  "senalizar": {
+    "definition": "Poner señales para orientar o advertir.",
+    "synonyms": [
+      "colocar señales"
+    ],
+    "example": {
+      "word": "señalizar",
+      "text": "Van a señalizar el sendero."
+    },
+    "exampleSynonym": {
+      "word": "colocar señales",
+      "text": "Van a colocar señales en el sendero."
+    }
+  },
+  "senoritismo": {
+    "definition": "Actitud arrogante de quien presume de no trabajar.",
+    "synonyms": [
+      "arrogancia de señorito"
+    ],
+    "example": {
+      "word": "señoritismo",
+      "text": "Criticaron su señoritismo."
+    },
+    "exampleSynonym": {
+      "word": "arrogancia de señorito",
+      "text": "Criticaron su arrogancia de señorito."
+    }
+  },
+  "sequero": {
+    "definition": "Tierra de cultivo que no recibe riego.",
+    "synonyms": [
+      "secano"
+    ],
+    "example": {
+      "word": "sequero",
+      "text": "Cultivan olivos en el sequero."
+    },
+    "exampleSynonym": {
+      "word": "secano",
+      "text": "Cultivan olivos en el secano."
+    }
+  },
+  "sericicultura": {
+    "definition": "Cría de gusanos de seda para obtener seda.",
+    "synonyms": [
+      "sericultura"
+    ],
+    "example": {
+      "word": "sericicultura",
+      "text": "Aprendió sericicultura de su familia."
+    },
+    "exampleSynonym": {
+      "word": "sericultura",
+      "text": "Aprendió sericultura de su familia."
+    }
+  },
+  "sermonar": {
+    "definition": "Reñir a alguien durante mucho tiempo.",
+    "synonyms": [
+      "sermonear"
+    ],
+    "example": {
+      "word": "sermonar",
+      "text": "Dejó de sermonar al vecino."
+    },
+    "exampleSynonym": {
+      "word": "sermonear",
+      "text": "Dejó de sermonear al vecino."
+    }
+  },
+  "serpentin": {
+    "definition": "Tubo enrollado que sirve para enfriar líquidos o vapores.",
+    "synonyms": [
+      "tubo en espiral"
+    ],
+    "example": {
+      "word": "serpentín",
+      "text": "El vapor pasa por el serpentín."
+    },
+    "exampleSynonym": {
+      "word": "tubo en espiral",
+      "text": "El vapor pasa por el tubo en espiral."
+    }
+  },
+  "sextilla": {
+    "definition": "Estrofa de seis versos cortos.",
+    "synonyms": [
+      "estrofa de seis versos"
+    ],
+    "example": {
+      "word": "sextilla",
+      "text": "El poema empieza con una sextilla."
+    },
+    "exampleSynonym": {
+      "word": "estrofa de seis versos",
+      "text": "El poema empieza con una estrofa de seis versos."
+    }
+  },
+  "sextillo": {
+    "definition": "Grupo de seis notas que ocupa el tiempo de cuatro.",
+    "synonyms": [
+      "grupo de seis notas"
+    ],
+    "example": {
+      "word": "sextillo",
+      "text": "La partitura incluye un sextillo."
+    },
+    "exampleSynonym": {
+      "word": "grupo de seis notas",
+      "text": "La partitura incluye un grupo de seis notas."
+    }
+  },
+  "sextina": {
+    "definition": "Poema de seis estrofas que repite las palabras finales en distinto orden.",
+    "synonyms": [
+      "composición poética"
+    ],
+    "example": {
+      "word": "sextina",
+      "text": "Escribió una sextina."
+    },
+    "exampleSynonym": {
+      "word": "composición poética",
+      "text": "Escribió una composición poética."
+    }
+  },
+  "sexualizar": {
+    "definition": "Dar un sentido sexual a algo o a alguien.",
+    "synonyms": [
+      "erotizar"
+    ],
+    "example": {
+      "word": "sexualizar",
+      "text": "No hay que sexualizar la imagen."
+    },
+    "exampleSynonym": {
+      "word": "erotizar",
+      "text": "No hay que erotizar la imagen."
+    }
+  },
+  "sibilante": {
+    "definition": "Que suena como un silbido.",
+    "synonyms": [
+      "silbante"
+    ],
+    "example": {
+      "word": "sibilante",
+      "text": "Pronunció una ese sibilante."
+    },
+    "exampleSynonym": {
+      "word": "silbante",
+      "text": "Pronunció una ese silbante."
+    }
+  },
+  "sigilar": {
+    "definition": "Cerrar algo con un sello.",
+    "synonyms": [
+      "sellar"
+    ],
+    "example": {
+      "word": "sigilar",
+      "text": "Debía sigilar la carta."
+    },
+    "exampleSynonym": {
+      "word": "sellar",
+      "text": "Debía sellar la carta."
+    }
+  },
+  "signaculo": {
+    "definition": "Marca que sirve para identificar algo.",
+    "synonyms": [
+      "distintivo"
+    ],
+    "example": {
+      "word": "signáculo",
+      "text": "El escudo era su signáculo."
+    },
+    "exampleSynonym": {
+      "word": "distintivo",
+      "text": "El escudo era su distintivo."
+    }
+  },
+  "silogizar": {
+    "definition": "Razonar mediante dos ideas que llevan a una conclusión.",
+    "synonyms": [
+      "razonar con silogismos"
+    ],
+    "example": {
+      "word": "silogizar",
+      "text": "Aprendió a silogizar en clase."
+    },
+    "exampleSynonym": {
+      "word": "razonar con silogismos",
+      "text": "Aprendió a razonar con silogismos en clase."
+    }
+  },
+  "simultanear": {
+    "definition": "Hacer varias cosas al mismo tiempo.",
+    "synonyms": [
+      "hacer a la vez"
+    ],
+    "example": {
+      "word": "simultanear",
+      "text": "Quiere simultanear trabajo y estudios."
+    },
+    "exampleSynonym": {
+      "word": "hacer a la vez",
+      "text": "Quiere hacer a la vez trabajo y estudios."
+    }
+  },
+  "sincerar": {
+    "definition": "Hablar con franqueza sobre algo oculto.",
+    "synonyms": [
+      "confesar"
+    ],
+    "example": {
+      "word": "sincerar",
+      "text": "Decidió sincerar sus intenciones."
+    },
+    "exampleSynonym": {
+      "word": "confesar",
+      "text": "Decidió confesar sus intenciones."
+    }
+  },
+  "sincretizar": {
+    "definition": "Unir ideas o elementos de distintas tradiciones.",
+    "synonyms": [
+      "combinar"
+    ],
+    "example": {
+      "word": "sincretizar",
+      "text": "El autor busca sincretizar dos tradiciones."
+    },
+    "exampleSynonym": {
+      "word": "combinar",
+      "text": "El autor busca combinar dos tradiciones."
+    }
+  },
+  "sinfonismo": {
+    "definition": "Estilo musical que da gran importancia a la sinfonía.",
+    "synonyms": [
+      "estilo sinfónico"
+    ],
+    "example": {
+      "word": "sinfonismo",
+      "text": "Estudia el sinfonismo del siglo XIX."
+    },
+    "exampleSynonym": {
+      "word": "estilo sinfónico",
+      "text": "Estudia el estilo sinfónico del siglo XIX."
+    }
+  },
+  "siroco": {
+    "definition": "Viento cálido que llega del Sahara al Mediterráneo.",
+    "synonyms": [
+      "viento sahariano"
+    ],
+    "example": {
+      "word": "siroco",
+      "text": "El siroco trajo aire caliente."
+    },
+    "exampleSynonym": {
+      "word": "viento sahariano",
+      "text": "El viento sahariano trajo aire caliente."
+    }
+  },
+  "sobajar": {
+    "definition": "Tocar o frotar algo repetidamente con las manos.",
+    "synonyms": [
+      "manosear"
+    ],
+    "example": {
+      "word": "sobajar",
+      "text": "No debes sobajar la fruta."
+    },
+    "exampleSynonym": {
+      "word": "manosear",
+      "text": "No debes manosear la fruta."
+    }
+  },
+  "sobrebota": {
+    "definition": "Calzado que cubre otro zapato para protegerlo del agua.",
+    "synonyms": [
+      "funda impermeable para el zapato"
+    ],
+    "example": {
+      "word": "sobrebota",
+      "text": "Se puso una sobrebota."
+    },
+    "exampleSynonym": {
+      "word": "funda impermeable para el zapato",
+      "text": "Se puso una funda impermeable para el zapato."
+    }
+  },
+  "sobreexcitar": {
+    "definition": "Estimular más de lo debido.",
+    "synonyms": [
+      "estimular en exceso"
+    ],
+    "example": {
+      "word": "sobreexcitar",
+      "text": "El ruido puede sobreexcitar al perro."
+    },
+    "exampleSynonym": {
+      "word": "estimular en exceso",
+      "text": "El ruido puede estimular en exceso al perro."
+    }
+  },
+  "sobrepelliz": {
+    "definition": "Prenda blanca de mangas anchas que se lleva sobre la sotana.",
+    "synonyms": [
+      "túnica blanca"
+    ],
+    "example": {
+      "word": "sobrepelliz",
+      "text": "El sacerdote vestía una sobrepelliz."
+    },
+    "exampleSynonym": {
+      "word": "túnica blanca",
+      "text": "El sacerdote vestía una túnica blanca."
+    }
+  },
+  "sobretitulo": {
+    "definition": "Texto que traduce lo que se dice durante una obra.",
+    "synonyms": [
+      "texto proyectado"
+    ],
+    "example": {
+      "word": "sobretítulo",
+      "text": "Leí el sobretítulo de la escena."
+    },
+    "exampleSynonym": {
+      "word": "texto proyectado",
+      "text": "Leí el texto proyectado de la escena."
+    }
+  },
+  "socaire": {
+    "definition": "Lugar protegido del viento o del oleaje.",
+    "synonyms": [
+      "resguardo"
+    ],
+    "example": {
+      "word": "socaire",
+      "text": "Se sentaron al socaire del muro."
+    },
+    "exampleSynonym": {
+      "word": "resguardo",
+      "text": "Se sentaron al resguardo del muro."
+    }
+  },
+  "socalzar": {
+    "definition": "Poner algo debajo de un objeto para sostenerlo.",
+    "synonyms": [
+      "apuntalar"
+    ],
+    "example": {
+      "word": "socalzar",
+      "text": "Hay que socalzar la mesa."
+    },
+    "exampleSynonym": {
+      "word": "apuntalar",
+      "text": "Hay que apuntalar la mesa."
+    }
+  },
+  "socarrar": {
+    "definition": "Tostar o quemar un poco la superficie de algo.",
+    "synonyms": [
+      "chamuscar"
+    ],
+    "example": {
+      "word": "socarrar",
+      "text": "El fuego llegó a socarrar el pan."
+    },
+    "exampleSynonym": {
+      "word": "chamuscar",
+      "text": "El fuego llegó a chamuscar el pan."
+    }
+  },
+  "sochantre": {
+    "definition": "Persona que ayuda al director del canto en una iglesia.",
+    "synonyms": [
+      "ayudante del director del coro"
+    ],
+    "example": {
+      "word": "sochantre",
+      "text": "El sochantre dirigió el canto."
+    },
+    "exampleSynonym": {
+      "word": "ayudante del director del coro",
+      "text": "El ayudante del director del coro dirigió el canto."
+    }
+  },
+  "socucho": {
+    "definition": "Cuarto o casa pequeña y poco cuidada.",
+    "synonyms": [
+      "cuchitril"
+    ],
+    "example": {
+      "word": "socucho",
+      "text": "Vivía en un socucho oscuro."
+    },
+    "exampleSynonym": {
+      "word": "cuchitril",
+      "text": "Vivía en un cuchitril oscuro."
+    }
+  },
+  "sofrologia": {
+    "definition": "Método de relajación que combina respiración y ejercicios mentales.",
+    "synonyms": [
+      "técnica de relajación"
+    ],
+    "example": {
+      "word": "sofrología",
+      "text": "Practica sofrología los lunes."
+    },
+    "exampleSynonym": {
+      "word": "técnica de relajación",
+      "text": "Practica una técnica de relajación los lunes."
+    }
+  },
+  "solanera": {
+    "definition": "Exposición prolongada al sol.",
+    "synonyms": [
+      "insolación"
+    ],
+    "example": {
+      "word": "solanera",
+      "text": "La solanera le hizo daño."
+    },
+    "exampleSynonym": {
+      "word": "insolación",
+      "text": "La insolación le hizo daño."
+    }
+  },
+  "solemnizar": {
+    "definition": "Dar carácter formal a un acto con una ceremonia.",
+    "synonyms": [
+      "celebrar"
+    ],
+    "example": {
+      "word": "solemnizar",
+      "text": "Quieren solemnizar la boda."
+    },
+    "exampleSynonym": {
+      "word": "celebrar",
+      "text": "Quieren celebrar la boda con una ceremonia."
+    }
+  },
+  "solfa": {
+    "definition": "Sistema para leer y escribir notas musicales.",
+    "synonyms": [
+      "notación musical"
+    ],
+    "example": {
+      "word": "solfa",
+      "text": "Aprendió solfa en la escuela."
+    },
+    "exampleSynonym": {
+      "word": "notación musical",
+      "text": "Aprendió notación musical en la escuela."
+    }
+  },
+  "solomo": {
+    "definition": "Carne de la parte del lomo de una res.",
+    "synonyms": [
+      "lomo"
+    ],
+    "example": {
+      "word": "solomo",
+      "text": "Cocinó solomo para la cena."
+    },
+    "exampleSynonym": {
+      "word": "lomo",
+      "text": "Cocinó lomo para la cena."
+    }
+  },
+  "somonte": {
+    "definition": "Terreno situado al pie de una montaña.",
+    "synonyms": [
+      "falda de montaña"
+    ],
+    "example": {
+      "word": "somonte",
+      "text": "El pueblo está en el somonte."
+    },
+    "exampleSynonym": {
+      "word": "falda de montaña",
+      "text": "El pueblo está en la falda de montaña."
+    }
+  },
+  "soneria": {
+    "definition": "Mecanismo de un reloj que hace sonar las horas.",
+    "synonyms": [
+      "mecanismo de campanas"
+    ],
+    "example": {
+      "word": "sonería",
+      "text": "Se averió la sonería del reloj."
+    },
+    "exampleSynonym": {
+      "word": "mecanismo de campanas",
+      "text": "Se averió el mecanismo de campanas del reloj."
+    }
+  },
+  "sonrosar": {
+    "definition": "Dar un color rosado a algo.",
+    "synonyms": [
+      "dar color rosado a"
+    ],
+    "example": {
+      "word": "sonrosar",
+      "text": "El frío puede sonrosar las mejillas."
+    },
+    "exampleSynonym": {
+      "word": "dar color rosado a",
+      "text": "El frío puede dar color rosado a las mejillas."
+    }
+  },
+  "sopalancar": {
+    "definition": "Meter una palanca bajo algo para moverlo o levantarlo.",
+    "synonyms": [
+      "mover con una palanca"
+    ],
+    "example": {
+      "word": "sopalancar",
+      "text": "Intentaron sopalancar la piedra."
+    },
+    "exampleSynonym": {
+      "word": "mover con una palanca",
+      "text": "Intentaron mover con una palanca la piedra."
+    }
+  },
+  "sorrapar": {
+    "definition": "En Cantabria, raspar la tierra para quitar la hierba.",
+    "synonyms": [
+      "limpiar la tierra"
+    ],
+    "example": {
+      "word": "sorrapar",
+      "text": "Salieron a sorrapar el sendero."
+    },
+    "exampleSynonym": {
+      "word": "limpiar la tierra",
+      "text": "Salieron a limpiar la tierra del sendero."
+    }
+  },
+  "sotabarba": {
+    "definition": "Barba que crece debajo de la barbilla.",
+    "synonyms": [
+      "barba bajo la barbilla"
+    ],
+    "example": {
+      "word": "sotabarba",
+      "text": "Se recortó la sotabarba."
+    },
+    "exampleSynonym": {
+      "word": "barba bajo la barbilla",
+      "text": "Se recortó la barba bajo la barbilla."
+    }
+  },
+  "sottovoce": {
+    "definition": "En voz tan baja que casi no se oye.",
+    "synonyms": [
+      "en voz baja"
+    ],
+    "example": {
+      "word": "sottovoce",
+      "text": "Lo dijo sottovoce."
+    },
+    "exampleSynonym": {
+      "word": "en voz baja",
+      "text": "Lo dijo en voz baja."
+    }
+  },
+  "subdesarrollo": {
+    "definition": "Situación en que una comunidad tiene pocos recursos y dificultades económicas.",
+    "synonyms": [
+      "desarrollo insuficiente"
+    ],
+    "example": {
+      "word": "subdesarrollo",
+      "text": "El informe trata del subdesarrollo."
+    },
+    "exampleSynonym": {
+      "word": "desarrollo insuficiente",
+      "text": "El informe trata del desarrollo insuficiente."
+    }
+  },
+  "submarinismo": {
+    "definition": "Actividad de bucear bajo el agua.",
+    "synonyms": [
+      "buceo"
+    ],
+    "example": {
+      "word": "submarinismo",
+      "text": "Le gusta el submarinismo."
+    },
+    "exampleSynonym": {
+      "word": "buceo",
+      "text": "Le gusta el buceo."
+    }
+  },
+  "subsolano": {
+    "definition": "Viento que sopla desde el este.",
+    "synonyms": [
+      "viento del este"
+    ],
+    "example": {
+      "word": "subsolano",
+      "text": "Soplaba el subsolano."
+    },
+    "exampleSynonym": {
+      "word": "viento del este",
+      "text": "Soplaba el viento del este."
+    }
+  }
+}
