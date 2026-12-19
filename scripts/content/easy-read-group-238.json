@@ -1,0 +1,1402 @@
+{
+  "round2994-hilada-masonry": {
+    "definition": "Fila horizontal de ladrillos o piedras en una pared.",
+    "synonyms": [
+      "fila de ladrillos"
+    ],
+    "example": {
+      "word": "hilada",
+      "text": "Terminó la hilada de ladrillos."
+    },
+    "exampleSynonym": {
+      "word": "fila de ladrillos",
+      "text": "Terminó la fila de ladrillos."
+    }
+  },
+  "round2994-hilada-nautical": {
+    "definition": "Fila de tablones o planchas colocados juntos en un barco.",
+    "synonyms": [
+      "fila de planchas"
+    ],
+    "example": {
+      "word": "hilada",
+      "text": "Revisó la hilada del barco."
+    },
+    "exampleSynonym": {
+      "word": "fila de planchas",
+      "text": "Revisó la fila de planchas del barco."
+    }
+  },
+  "round2994-hilar-animals": {
+    "definition": "Producir hilos finos, como hacen las arañas.",
+    "synonyms": [
+      "producir hilos"
+    ],
+    "example": {
+      "word": "hilar",
+      "text": "La araña empezó a hilar."
+    },
+    "exampleSynonym": {
+      "word": "producir hilos",
+      "text": "La araña empezó a producir hilos."
+    }
+  },
+  "round2994-hilar-ideas": {
+    "definition": "Relacionar ideas o hechos para explicarlos.",
+    "synonyms": [
+      "conectar"
+    ],
+    "example": {
+      "word": "hilar",
+      "text": "Quiso hilar las ideas."
+    },
+    "exampleSynonym": {
+      "word": "conectar",
+      "text": "Quiso conectar las ideas."
+    }
+  },
+  "round2995-hilaridad-risa": {
+    "definition": "Risa alegre que provoca algo gracioso.",
+    "synonyms": [
+      "risas"
+    ],
+    "example": {
+      "word": "hilaridad",
+      "text": "La broma causó hilaridad."
+    },
+    "exampleSynonym": {
+      "word": "risas",
+      "text": "La broma causó risas."
+    }
+  },
+  "round2995-hilvanar-ideas": {
+    "definition": "Unir ideas o palabras al hablar o escribir.",
+    "synonyms": [
+      "enlazar"
+    ],
+    "example": {
+      "word": "hilvanar",
+      "text": "Quiso hilvanar sus ideas."
+    },
+    "exampleSynonym": {
+      "word": "enlazar",
+      "text": "Quiso enlazar sus ideas."
+    }
+  },
+  "round2995-hilvanar-plan": {
+    "definition": "Preparar algo deprisa y con poco cuidado.",
+    "synonyms": [
+      "esbozar"
+    ],
+    "example": {
+      "word": "hilvanar",
+      "text": "Quiso hilvanar un plan."
+    },
+    "exampleSynonym": {
+      "word": "esbozar",
+      "text": "Quiso esbozar un plan."
+    }
+  },
+  "round2996-hincar-apoyar": {
+    "definition": "Apoyar algo con fuerza contra otra cosa.",
+    "synonyms": [
+      "apretar"
+    ],
+    "example": {
+      "word": "hincar",
+      "text": "Pudo hincar el pie en el suelo."
+    },
+    "exampleSynonym": {
+      "word": "apretar",
+      "text": "Pudo apretar el pie contra el suelo."
+    }
+  },
+  "round2996-hincar-arrodillarse": {
+    "definition": "Ponerse de rodillas.",
+    "synonyms": [
+      "arrodillarse"
+    ],
+    "example": {
+      "word": "hincar",
+      "text": "Quiso hincarse ante el altar."
+    },
+    "exampleSynonym": {
+      "word": "arrodillarse",
+      "text": "Quiso arrodillarse ante el altar."
+    }
+  },
+  "round2997-hinchazon-vanidad": {
+    "definition": "Orgullo exagerado por los propios logros.",
+    "synonyms": [
+      "engreimiento"
+    ],
+    "example": {
+      "word": "hinchazón",
+      "text": "Criticó su hinchazón."
+    },
+    "exampleSynonym": {
+      "word": "engreimiento",
+      "text": "Criticó su engreimiento."
+    }
+  },
+  "round2997-hinchazon-estilo": {
+    "definition": "Estilo de escritura lleno de exageraciones.",
+    "synonyms": [
+      "grandilocuencia"
+    ],
+    "example": {
+      "word": "hinchazón",
+      "text": "Criticó la hinchazón del texto."
+    },
+    "exampleSynonym": {
+      "word": "grandilocuencia",
+      "text": "Criticó la grandilocuencia del texto."
+    }
+  },
+  "round3000-hipersensibilidad-emocional": {
+    "definition": "Sensibilidad que provoca reacciones emocionales muy intensas.",
+    "synonyms": [
+      "sensibilidad extrema"
+    ],
+    "example": {
+      "word": "hipersensibilidad",
+      "text": "Habló de su hipersensibilidad."
+    },
+    "exampleSynonym": {
+      "word": "sensibilidad extrema",
+      "text": "Habló de su sensibilidad extrema."
+    }
+  },
+  "round3001-hipertiroideo-related": {
+    "definition": "Relacionado con el exceso de hormonas tiroideas.",
+    "synonyms": [
+      "de hipertiroidismo"
+    ],
+    "example": {
+      "word": "hipertiroideo",
+      "text": "Describió un estado hipertiroideo."
+    },
+    "exampleSynonym": {
+      "word": "de hipertiroidismo",
+      "text": "Describió un estado de hipertiroidismo."
+    }
+  },
+  "round3001-hipertonico-muscular": {
+    "definition": "Relacionado con una tensión muscular excesiva.",
+    "synonyms": [
+      "con tensión muscular elevada"
+    ],
+    "example": {
+      "word": "hipertónico",
+      "text": "Observó un músculo hipertónico."
+    },
+    "exampleSynonym": {
+      "word": "con tensión muscular elevada",
+      "text": "Observó un músculo con tensión muscular elevada."
+    }
+  },
+  "round3006-hipoteca-loan": {
+    "definition": "Préstamo respaldado por una propiedad, como una casa.",
+    "synonyms": [
+      "préstamo hipotecario"
+    ],
+    "example": {
+      "word": "hipoteca",
+      "text": "Pidió una hipoteca."
+    },
+    "exampleSynonym": {
+      "word": "préstamo hipotecario",
+      "text": "Pidió un préstamo hipotecario."
+    }
+  },
+  "round3007-hipotiroideo-adjective": {
+    "definition": "Relacionado con una tiroides que produce pocas hormonas.",
+    "synonyms": [
+      "de hipotiroidismo"
+    ],
+    "example": {
+      "word": "hipotiroideo",
+      "text": "Describió un estado hipotiroideo."
+    },
+    "exampleSynonym": {
+      "word": "de hipotiroidismo",
+      "text": "Describió un estado de hipotiroidismo."
+    }
+  },
+  "round3009-hispanico-cultura": {
+    "definition": "Relacionado con los pueblos o culturas de habla española.",
+    "synonyms": [
+      "de cultura hispana"
+    ],
+    "example": {
+      "word": "hispánico",
+      "text": "Estudió el mundo hispánico."
+    },
+    "exampleSynonym": {
+      "word": "de cultura hispana",
+      "text": "Estudió el mundo de cultura hispana."
+    }
+  },
+  "round3009-hispanidad-herencia": {
+    "definition": "Herencia cultural compartida por los pueblos hispanos.",
+    "synonyms": [
+      "cultura hispana"
+    ],
+    "example": {
+      "word": "hispanidad",
+      "text": "Estudió la hispanidad."
+    },
+    "exampleSynonym": {
+      "word": "cultura hispana",
+      "text": "Estudió la cultura hispana."
+    }
+  },
+  "round3009-hispanismo-study": {
+    "definition": "Estudio de la lengua y cultura de los pueblos hispanos.",
+    "synonyms": [
+      "estudio de la cultura hispana"
+    ],
+    "example": {
+      "word": "hispanismo",
+      "text": "Estudió hispanismo."
+    },
+    "exampleSynonym": {
+      "word": "estudio de la cultura hispana",
+      "text": "Estudió el estudio de la cultura hispana."
+    }
+  },
+  "round3010-historicidad-contexto": {
+    "definition": "Relación de algo con su época y sus cambios históricos.",
+    "synonyms": [
+      "carácter histórico"
+    ],
+    "example": {
+      "word": "historicidad",
+      "text": "Estudió la historicidad del relato."
+    },
+    "exampleSynonym": {
+      "word": "carácter histórico",
+      "text": "Estudió el carácter histórico del relato."
+    }
+  },
+  "round3010-historicismo-art": {
+    "definition": "Uso de estilos artísticos antiguos en obras posteriores.",
+    "synonyms": [
+      "recuperación de estilos antiguos"
+    ],
+    "example": {
+      "word": "historicismo",
+      "text": "Estudió el historicismo del edificio."
+    },
+    "exampleSynonym": {
+      "word": "recuperación de estilos antiguos",
+      "text": "Estudió la recuperación de estilos antiguos en el edificio."
+    }
+  },
+  "round3010-historiografia-metodos": {
+    "definition": "Métodos para investigar y escribir la historia.",
+    "synonyms": [
+      "escritura histórica"
+    ],
+    "example": {
+      "word": "historiografía",
+      "text": "Estudió historiografía."
+    },
+    "exampleSynonym": {
+      "word": "escritura histórica",
+      "text": "Estudió la escritura histórica."
+    }
+  },
+  "round3013-hogaza-bran": {
+    "definition": "Pan hecho con harina que conserva parte de la cáscara del trigo.",
+    "synonyms": [
+      "pan con salvado"
+    ],
+    "example": {
+      "word": "hogaza",
+      "text": "Compró una hogaza de trigo."
+    },
+    "exampleSynonym": {
+      "word": "pan con salvado",
+      "text": "Compró un pan con salvado."
+    }
+  },
+  "round3013-hojalateria-store": {
+    "definition": "Tienda donde se venden piezas de hojalata.",
+    "synonyms": [
+      "tienda de hojalata"
+    ],
+    "example": {
+      "word": "hojalatería",
+      "text": "Entró en la hojalatería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de hojalata",
+      "text": "Entró en la tienda de hojalata."
+    }
+  },
+  "round3015-holding-group": {
+    "definition": "Grupo de empresas controlado por una empresa matriz.",
+    "synonyms": [
+      "grupo empresarial"
+    ],
+    "example": {
+      "word": "holding",
+      "text": "Trabaja en un holding."
+    },
+    "exampleSynonym": {
+      "word": "grupo empresarial",
+      "text": "Trabaja en un grupo empresarial."
+    }
+  },
+  "round3016-hollar-press": {
+    "definition": "Comprimir algo con los pies.",
+    "synonyms": [
+      "pisar"
+    ],
+    "example": {
+      "word": "hollar",
+      "text": "Quiso hollar la tierra."
+    },
+    "exampleSynonym": {
+      "word": "pisar",
+      "text": "Quiso pisar la tierra."
+    }
+  },
+  "round3017-holocausto-nazi": {
+    "definition": "Exterminio sistemático de judíos y otros grupos por el régimen nazi.",
+    "synonyms": [
+      "exterminio nazi"
+    ],
+    "example": {
+      "word": "Holocausto",
+      "text": "Estudió el Holocausto."
+    },
+    "exampleSynonym": {
+      "word": "exterminio nazi",
+      "text": "Estudió el exterminio nazi."
+    }
+  },
+  "round3019-homilia-liturgy": {
+    "definition": "Textos de antiguos líderes religiosos leídos en un oficio católico.",
+    "synonyms": [
+      "lecturas religiosas"
+    ],
+    "example": {
+      "word": "homilías",
+      "text": "Escuchó las homilías del oficio."
+    },
+    "exampleSynonym": {
+      "word": "lecturas religiosas",
+      "text": "Escuchó las lecturas religiosas del oficio."
+    }
+  },
+  "round3022-hongo-skin-infection": {
+    "definition": "Infección de la piel causada por un hongo.",
+    "synonyms": [
+      "infección por hongos"
+    ],
+    "example": {
+      "word": "hongo",
+      "text": "El médico trató el hongo."
+    },
+    "exampleSynonym": {
+      "word": "infección por hongos",
+      "text": "El médico trató la infección por hongos."
+    }
+  },
+  "round3026-hosanna-hymn": {
+    "definition": "Himno que se canta el Domingo de Ramos.",
+    "synonyms": [
+      "canto de ramos"
+    ],
+    "example": {
+      "word": "hosanna",
+      "text": "Escuchó el hosanna."
+    },
+    "exampleSynonym": {
+      "word": "canto de ramos",
+      "text": "Escuchó el canto de ramos."
+    }
+  },
+  "round3028-hoya-grave-pit": {
+    "definition": "Hoyo profundo donde se entierra un cadáver.",
+    "synonyms": [
+      "fosa"
+    ],
+    "example": {
+      "word": "hoya",
+      "text": "El texto cita una hoya."
+    },
+    "exampleSynonym": {
+      "word": "fosa",
+      "text": "El texto cita una fosa."
+    }
+  },
+  "round3028-hoz-river": {
+    "definition": "Paso estrecho que forma un río entre dos sierras.",
+    "synonyms": [
+      "desfiladero del río"
+    ],
+    "example": {
+      "word": "hoz",
+      "text": "Cruzó la hoz del río."
+    },
+    "exampleSynonym": {
+      "word": "desfiladero del río",
+      "text": "Cruzó el desfiladero del río."
+    }
+  },
+  "round3029-hozada-cut-crop": {
+    "definition": "Cantidad de hierba o cereal cortada de una vez.",
+    "synonyms": [
+      "hierba cortada"
+    ],
+    "example": {
+      "word": "hozada",
+      "text": "Recogió una hozada de hierba."
+    },
+    "exampleSynonym": {
+      "word": "hierba cortada",
+      "text": "Recogió la hierba cortada."
+    }
+  },
+  "round3065-imperialismo-regimen": {
+    "definition": "Sistema político en que gobierna un emperador.",
+    "synonyms": [
+      "gobierno imperial"
+    ],
+    "example": {
+      "word": "imperialismo",
+      "text": "El libro describe el imperialismo."
+    },
+    "exampleSynonym": {
+      "word": "gobierno imperial",
+      "text": "El libro describe el gobierno imperial."
+    }
+  },
+  "round3065-imperio-gobierno": {
+    "definition": "Organización política gobernada por un emperador.",
+    "synonyms": [
+      "gobierno imperial"
+    ],
+    "example": {
+      "word": "imperio",
+      "text": "Estudió el imperio romano."
+    },
+    "exampleSynonym": {
+      "word": "gobierno imperial",
+      "text": "Estudió el gobierno imperial romano."
+    }
+  },
+  "round3065-imperio-estado": {
+    "definition": "Estado gobernado por un emperador.",
+    "synonyms": [
+      "estado imperial"
+    ],
+    "example": {
+      "word": "imperio",
+      "text": "Visitó el antiguo imperio."
+    },
+    "exampleSynonym": {
+      "word": "estado imperial",
+      "text": "Visitó el antiguo estado imperial."
+    }
+  },
+  "round3065-imperio-hegemonia-internacional": {
+    "definition": "Potencia dominante y territorios bajo su influencia.",
+    "synonyms": [
+      "potencia dominante"
+    ],
+    "example": {
+      "word": "imperio",
+      "text": "Estudió aquel imperio."
+    },
+    "exampleSynonym": {
+      "word": "potencia dominante",
+      "text": "Estudió aquella potencia dominante."
+    }
+  },
+  "round3067-implantar-fisico": {
+    "definition": "Colocar tejido en otra parte del cuerpo.",
+    "synonyms": [
+      "injertar"
+    ],
+    "example": {
+      "word": "implantar",
+      "text": "El médico decidió implantar el tejido."
+    },
+    "exampleSynonym": {
+      "word": "injertar",
+      "text": "El médico decidió injertar el tejido."
+    }
+  },
+  "round3067-implantar-medico": {
+    "definition": "Colocar una prótesis en el cuerpo mediante una operación.",
+    "synonyms": [
+      "colocar la prótesis"
+    ],
+    "example": {
+      "word": "implantar",
+      "text": "Decidieron implantar la prótesis."
+    },
+    "exampleSynonym": {
+      "word": "colocar la prótesis",
+      "text": "Decidieron colocar la prótesis."
+    }
+  },
+  "round3071-impotente-sexual": {
+    "definition": "Que no puede mantener relaciones sexuales por una dificultad física.",
+    "synonyms": [
+      "con disfunción eréctil"
+    ],
+    "example": {
+      "word": "impotente",
+      "text": "El texto habla de un hombre impotente."
+    },
+    "exampleSynonym": {
+      "word": "con disfunción eréctil",
+      "text": "El texto habla de un hombre con disfunción eréctil."
+    }
+  },
+  "round3072-impresionar-fotografia": {
+    "definition": "Fijar una imagen en una superficie sensible a la luz.",
+    "synonyms": [
+      "grabar una imagen"
+    ],
+    "example": {
+      "word": "impresionar",
+      "text": "La luz pudo impresionar la placa."
+    },
+    "exampleSynonym": {
+      "word": "grabar una imagen",
+      "text": "La luz pudo grabar una imagen en la placa."
+    }
+  },
+  "round3072-impresionar-conmover": {
+    "definition": "Afectar mucho los sentimientos de alguien.",
+    "synonyms": [
+      "conmover"
+    ],
+    "example": {
+      "word": "impresionar",
+      "text": "La noticia pudo impresionar al público."
+    },
+    "exampleSynonym": {
+      "word": "conmover",
+      "text": "La noticia pudo conmover al público."
+    }
+  },
+  "round3054-ijada-pain": {
+    "definition": "Dolor o molestia en el costado, cerca de las caderas.",
+    "synonyms": [
+      "dolor de costado"
+    ],
+    "example": {
+      "word": "ijada",
+      "text": "Sintió una ijada."
+    },
+    "exampleSynonym": {
+      "word": "dolor de costado",
+      "text": "Sintió un dolor de costado."
+    }
+  },
+  "round3057-iluminado-xvi": {
+    "definition": "Seguidor de ciertas doctrinas religiosas españolas del siglo XVI.",
+    "synonyms": [
+      "seguidor de los alumbrados"
+    ],
+    "example": {
+      "word": "iluminado",
+      "text": "El libro cita a un iluminado."
+    },
+    "exampleSynonym": {
+      "word": "seguidor de los alumbrados",
+      "text": "El libro cita a un seguidor de los alumbrados."
+    }
+  },
+  "round3057-iluminado-sect": {
+    "definition": "Miembro de una secta del siglo XVIII que desafiaba normas sociales.",
+    "synonyms": [
+      "miembro de la secta"
+    ],
+    "example": {
+      "word": "iluminado",
+      "text": "El texto menciona a un iluminado."
+    },
+    "exampleSynonym": {
+      "word": "miembro de la secta",
+      "text": "El texto menciona a un miembro de la secta."
+    }
+  },
+  "round3058-ilustre-title": {
+    "definition": "Tratamiento de honor que se antepone a un nombre.",
+    "synonyms": [
+      "tratamiento honorífico"
+    ],
+    "example": {
+      "word": "ilustre",
+      "text": "Usó el título ilustre."
+    },
+    "exampleSynonym": {
+      "word": "tratamiento honorífico",
+      "text": "Usó el tratamiento honorífico."
+    }
+  },
+  "round3092-incognita-math": {
+    "definition": "Cantidad desconocida que se busca en un cálculo.",
+    "synonyms": [
+      "valor desconocido"
+    ],
+    "example": {
+      "word": "incógnita",
+      "text": "Calculó la incógnita."
+    },
+    "exampleSynonym": {
+      "word": "valor desconocido",
+      "text": "Calculó el valor desconocido."
+    }
+  },
+  "round3094-incompatibilidad-legal": {
+    "definition": "Impedimento legal para ejercer un cargo junto con otro.",
+    "synonyms": [
+      "impedimento legal"
+    ],
+    "example": {
+      "word": "incompatibilidad",
+      "text": "Revisó la incompatibilidad de los cargos."
+    },
+    "exampleSynonym": {
+      "word": "impedimento legal",
+      "text": "Revisó el impedimento legal de los cargos."
+    }
+  },
+  "round3098-inconsciente-mente": {
+    "definition": "Parte de la mente con deseos e ideas que no conocemos.",
+    "synonyms": [
+      "mente inconsciente"
+    ],
+    "example": {
+      "word": "inconsciente",
+      "text": "Estudió el inconsciente."
+    },
+    "exampleSynonym": {
+      "word": "mente inconsciente",
+      "text": "Estudió la mente inconsciente."
+    }
+  },
+  "round3099-incontable-numerous": {
+    "definition": "Tan numeroso que cuesta contarlo.",
+    "synonyms": [
+      "innumerable"
+    ],
+    "example": {
+      "word": "incontable",
+      "text": "Vio una cantidad incontable."
+    },
+    "exampleSynonym": {
+      "word": "innumerable",
+      "text": "Vio una cantidad innumerable."
+    }
+  },
+  "round3101-incorporar-rise": {
+    "definition": "Poner sentado o reclinado un cuerpo que estaba echado.",
+    "synonyms": [
+      "levantar"
+    ],
+    "example": {
+      "word": "incorporar",
+      "text": "Quiso incorporar al paciente."
+    },
+    "exampleSynonym": {
+      "word": "levantar",
+      "text": "Quiso levantar al paciente."
+    }
+  },
+  "round3101-incorporarse-rise": {
+    "definition": "Sentarse o levantarse después de estar acostado.",
+    "synonyms": [
+      "levantarse"
+    ],
+    "example": {
+      "word": "incorporarse",
+      "text": "Quiso incorporarse de la cama."
+    },
+    "exampleSynonym": {
+      "word": "levantarse",
+      "text": "Quiso levantarse de la cama."
+    }
+  },
+  "round3102-incriminar-evidence": {
+    "definition": "Relacionar a alguien con un delito mediante pruebas.",
+    "synonyms": [
+      "acusar"
+    ],
+    "example": {
+      "word": "incriminar",
+      "text": "Las pruebas pudieron incriminarlo."
+    },
+    "exampleSynonym": {
+      "word": "acusar",
+      "text": "Las pruebas pudieron acusarlo."
+    }
+  },
+  "round3103-incrustar-embed": {
+    "definition": "Hacer que algo penetre en otra cosa o quede adherido.",
+    "synonyms": [
+      "empotrar"
+    ],
+    "example": {
+      "word": "incrustar",
+      "text": "Quiso incrustar la piedra."
+    },
+    "exampleSynonym": {
+      "word": "empotrar",
+      "text": "Quiso empotrar la piedra."
+    }
+  },
+  "round3103-incrustar-coat": {
+    "definition": "Cubrir una superficie con una capa dura.",
+    "synonyms": [
+      "recubrir"
+    ],
+    "example": {
+      "word": "incrustar",
+      "text": "Quiso incrustar la superficie de sal."
+    },
+    "exampleSynonym": {
+      "word": "recubrir",
+      "text": "Quiso recubrir la superficie de sal."
+    }
+  },
+  "round3103-incubadora-eggs": {
+    "definition": "Aparato que mantiene calientes los huevos hasta que nacen las crías.",
+    "synonyms": [
+      "aparato de incubación"
+    ],
+    "example": {
+      "word": "incubadora",
+      "text": "Revisó la incubadora de huevos."
+    },
+    "exampleSynonym": {
+      "word": "aparato de incubación",
+      "text": "Revisó el aparato de incubación de huevos."
+    }
+  },
+  "round3103-incubadora-business": {
+    "definition": "Lugar que ayuda a nuevas empresas a crecer.",
+    "synonyms": [
+      "centro de apoyo empresarial"
+    ],
+    "example": {
+      "word": "incubadora",
+      "text": "Visitó una incubadora de empresas."
+    },
+    "exampleSynonym": {
+      "word": "centro de apoyo empresarial",
+      "text": "Visitó un centro de apoyo empresarial."
+    }
+  },
+  "round3103-incubar-disease": {
+    "definition": "Desarrollar una enfermedad antes de que aparezcan los síntomas.",
+    "synonyms": [
+      "tener en incubación"
+    ],
+    "example": {
+      "word": "incubar",
+      "text": "Podía incubar la enfermedad."
+    },
+    "exampleSynonym": {
+      "word": "tener en incubación",
+      "text": "Podía tener en incubación la enfermedad."
+    }
+  },
+  "round3103-incubar-idea": {
+    "definition": "Preparar una idea o plan antes de presentarlo.",
+    "synonyms": [
+      "gestar"
+    ],
+    "example": {
+      "word": "incubar",
+      "text": "Quiso incubar su idea."
+    },
+    "exampleSynonym": {
+      "word": "gestar",
+      "text": "Quiso gestar su idea."
+    }
+  },
+  "round3103-inculcar-press": {
+    "definition": "Apretar una cosa con fuerza contra otra.",
+    "synonyms": [
+      "presionar"
+    ],
+    "example": {
+      "word": "inculcar",
+      "text": "Quiso inculcar la pieza contra el borde."
+    },
+    "exampleSynonym": {
+      "word": "presionar",
+      "text": "Quiso presionar la pieza contra el borde."
+    }
+  },
+  "round3103-inculcar-repeat": {
+    "definition": "Repetir algo a alguien con insistencia para que lo aprenda.",
+    "synonyms": [
+      "imprimir"
+    ],
+    "example": {
+      "word": "inculcar",
+      "text": "Quiso inculcarle aquella idea."
+    },
+    "exampleSynonym": {
+      "word": "imprimir",
+      "text": "Quiso imprimirle aquella idea."
+    }
+  },
+  "round3104-incurrir-negative-feeling": {
+    "definition": "Provocar un sentimiento desfavorable hacia alguien.",
+    "synonyms": [
+      "suscitar"
+    ],
+    "example": {
+      "word": "incurrir",
+      "text": "Pudo incurrir en el odio del grupo."
+    },
+    "exampleSynonym": {
+      "word": "suscitar",
+      "text": "Pudo suscitar el odio del grupo."
+    }
+  },
+  "round3104-incunable-early-activity": {
+    "definition": "Muy antiguo y valioso por pertenecer a los inicios de algo.",
+    "synonyms": [
+      "de los primeros tiempos"
+    ],
+    "example": {
+      "word": "incunable",
+      "text": "El texto cita un libro incunable."
+    },
+    "exampleSynonym": {
+      "word": "de los primeros tiempos",
+      "text": "El texto cita un libro de los primeros tiempos."
+    }
+  },
+  "round3106-indefension-general": {
+    "definition": "Falta de medios para protegerse o cambiar una situación.",
+    "synonyms": [
+      "desamparo"
+    ],
+    "example": {
+      "word": "indefensión",
+      "text": "Sintió indefensión."
+    },
+    "exampleSynonym": {
+      "word": "desamparo",
+      "text": "Sintió desamparo."
+    }
+  },
+  "round3109-indexar-price": {
+    "definition": "Ajustar una cantidad según cambia un índice.",
+    "synonyms": [
+      "ajustar los precios al índice"
+    ],
+    "example": {
+      "word": "indexar",
+      "text": "Quiso indexar los precios."
+    },
+    "exampleSynonym": {
+      "word": "ajustar los precios al índice",
+      "text": "Quiso ajustar los precios al índice."
+    }
+  },
+  "round3110-indigerible-figurative": {
+    "definition": "Muy difícil de entender o aceptar.",
+    "synonyms": [
+      "inaceptable"
+    ],
+    "example": {
+      "word": "indigerible",
+      "text": "El texto resultó indigerible."
+    },
+    "exampleSynonym": {
+      "word": "inaceptable",
+      "text": "El texto resultó inaceptable."
+    }
+  },
+  "round3111-indigesto-figurative": {
+    "definition": "Difícil de entender o pesado de leer.",
+    "synonyms": [
+      "farragoso"
+    ],
+    "example": {
+      "word": "indigesto",
+      "text": "Era un libro indigesto."
+    },
+    "exampleSynonym": {
+      "word": "farragoso",
+      "text": "Era un libro farragoso."
+    }
+  },
+  "round3113-indisponer-alienate": {
+    "definition": "Hacer que alguien se distancie de otra persona.",
+    "synonyms": [
+      "enemistar"
+    ],
+    "example": {
+      "word": "indisponer",
+      "text": "Quiso indisponerlo con su amigo."
+    },
+    "exampleSynonym": {
+      "word": "enemistar",
+      "text": "Quiso enemistarlo con su amigo."
+    }
+  },
+  "round3113-individualismo-doctrine": {
+    "definition": "Doctrina que da prioridad a los derechos y autonomía de cada persona.",
+    "synonyms": [
+      "defensa de la autonomía individual"
+    ],
+    "example": {
+      "word": "individualismo",
+      "text": "Estudió el individualismo."
+    },
+    "exampleSynonym": {
+      "word": "defensa de la autonomía individual",
+      "text": "Estudió esa defensa de la autonomía individual."
+    }
+  },
+  "round3116-induccion-razonamiento": {
+    "definition": "Razonamiento que parte de casos concretos para llegar a una regla general.",
+    "synonyms": [
+      "razonamiento inductivo"
+    ],
+    "example": {
+      "word": "inducción",
+      "text": "Usó la inducción."
+    },
+    "exampleSynonym": {
+      "word": "razonamiento inductivo",
+      "text": "Usó el razonamiento inductivo."
+    }
+  },
+  "round3116-induccion-electromagnetica": {
+    "definition": "Producción de corriente por un campo magnético cambiante.",
+    "synonyms": [
+      "inducción electromagnética"
+    ],
+    "example": {
+      "word": "inducción",
+      "text": "Estudió la inducción."
+    },
+    "exampleSynonym": {
+      "word": "inducción electromagnética",
+      "text": "Estudió la inducción electromagnética."
+    }
+  },
+  "round3116-induccion-laboral": {
+    "definition": "Orientación inicial al incorporarse a un trabajo.",
+    "synonyms": [
+      "orientación inicial"
+    ],
+    "example": {
+      "word": "inducción",
+      "text": "Recibió la inducción laboral."
+    },
+    "exampleSynonym": {
+      "word": "orientación inicial",
+      "text": "Recibió la orientación inicial."
+    }
+  },
+  "round3116-inductor-electrico": {
+    "definition": "Componente que almacena energía en un campo magnético.",
+    "synonyms": [
+      "bobina"
+    ],
+    "example": {
+      "word": "inductor",
+      "text": "Revisó el inductor."
+    },
+    "exampleSynonym": {
+      "word": "bobina",
+      "text": "Revisó la bobina."
+    }
+  },
+  "round3117-industrializar-industrial-development": {
+    "definition": "Desarrollar una región mediante la instalación de industrias.",
+    "synonyms": [
+      "desarrollar la industria"
+    ],
+    "example": {
+      "word": "industrializar",
+      "text": "Quiso industrializar la región."
+    },
+    "exampleSynonym": {
+      "word": "desarrollar la industria",
+      "text": "Quiso desarrollar la industria de la región."
+    }
+  },
+  "round3117-inedito-novel": {
+    "definition": "Nuevo y nunca presentado antes.",
+    "synonyms": [
+      "novedoso"
+    ],
+    "example": {
+      "word": "inédito",
+      "text": "Propuso un método inédito."
+    },
+    "exampleSynonym": {
+      "word": "novedoso",
+      "text": "Propuso un método novedoso."
+    }
+  },
+  "round3122-inextricable-trapped": {
+    "definition": "Del que no se puede salir o escapar.",
+    "synonyms": [
+      "insalvable"
+    ],
+    "example": {
+      "word": "inextricable",
+      "text": "Se vio en un laberinto inextricable."
+    },
+    "exampleSynonym": {
+      "word": "insalvable",
+      "text": "Se vio en un laberinto insalvable."
+    }
+  },
+  "round3123-infame-poor-quality": {
+    "definition": "De muy mala calidad o que causa rechazo.",
+    "synonyms": [
+      "pésimo"
+    ],
+    "example": {
+      "word": "infame",
+      "text": "Era un servicio infame."
+    },
+    "exampleSynonym": {
+      "word": "pésimo",
+      "text": "Era un servicio pésimo."
+    }
+  },
+  "round3125-infarto-enlargement": {
+    "definition": "Aumento del tamaño de un órgano enfermo. Es un uso antiguo.",
+    "synonyms": [
+      "agrandamiento"
+    ],
+    "example": {
+      "word": "infarto",
+      "text": "El texto cita un infarto del órgano."
+    },
+    "exampleSynonym": {
+      "word": "agrandamiento",
+      "text": "El texto cita un agrandamiento del órgano."
+    }
+  },
+  "round3125-infarto-miocardio": {
+    "definition": "Infarto que afecta una parte del músculo del corazón.",
+    "synonyms": [
+      "infarto de miocardio"
+    ],
+    "example": {
+      "word": "infarto",
+      "text": "El informe menciona un infarto."
+    },
+    "exampleSynonym": {
+      "word": "infarto de miocardio",
+      "text": "El informe menciona un infarto de miocardio."
+    }
+  },
+  "round3126-inferir-damage": {
+    "definition": "Causar un daño físico o moral.",
+    "synonyms": [
+      "ocasionar"
+    ],
+    "example": {
+      "word": "inferir",
+      "text": "Quiso inferirle un daño."
+    },
+    "exampleSynonym": {
+      "word": "ocasionar",
+      "text": "Quiso ocasionarle un daño."
+    }
+  },
+  "round3126-infernal-harmful": {
+    "definition": "Muy malo o perjudicial.",
+    "synonyms": [
+      "terrible"
+    ],
+    "example": {
+      "word": "infernal",
+      "text": "Hacía un calor infernal."
+    },
+    "exampleSynonym": {
+      "word": "terrible",
+      "text": "Hacía un calor terrible."
+    }
+  },
+  "round3126-infernar-annoy": {
+    "definition": "Inquietar o irritar a alguien.",
+    "synonyms": [
+      "irritar"
+    ],
+    "example": {
+      "word": "infernar",
+      "text": "El ruido pudo infernarlo."
+    },
+    "exampleSynonym": {
+      "word": "irritar",
+      "text": "El ruido pudo irritarlo."
+    }
+  },
+  "round3126-infernillo-alcohol": {
+    "definition": "Hornillo con una lamparilla de alcohol para calentar comida.",
+    "synonyms": [
+      "hornillo de alcohol"
+    ],
+    "example": {
+      "word": "infernillo",
+      "text": "Usó un infernillo."
+    },
+    "exampleSynonym": {
+      "word": "hornillo de alcohol",
+      "text": "Usó un hornillo de alcohol."
+    }
+  },
+  "round3127-infestar-pronominal": {
+    "definition": "Quedar un ser vivo invadido por organismos que causan daño.",
+    "synonyms": [
+      "quedar infectado"
+    ],
+    "example": {
+      "word": "infestar",
+      "text": "El organismo pudo infestarse."
+    },
+    "exampleSynonym": {
+      "word": "quedar infectado",
+      "text": "El organismo pudo quedar infectado."
+    }
+  },
+  "round3127-infiernillo-alcohol": {
+    "definition": "Aparato con una llama de alcohol para calentar agua o cocinar.",
+    "synonyms": [
+      "hornillo de alcohol"
+    ],
+    "example": {
+      "word": "infiernillo",
+      "text": "Guardó el infiernillo."
+    },
+    "exampleSynonym": {
+      "word": "hornillo de alcohol",
+      "text": "Guardó el hornillo de alcohol."
+    }
+  },
+  "round3128-inflacion-vanity": {
+    "definition": "Engreimiento o exceso de orgullo.",
+    "synonyms": [
+      "vanidad"
+    ],
+    "example": {
+      "word": "inflación",
+      "text": "Criticó su inflación."
+    },
+    "exampleSynonym": {
+      "word": "vanidad",
+      "text": "Criticó su vanidad."
+    }
+  },
+  "round3128-inflacion-abundance": {
+    "definition": "Abundancia excesiva de personas o cosas.",
+    "synonyms": [
+      "exceso"
+    ],
+    "example": {
+      "word": "inflación",
+      "text": "Señaló la inflación de anuncios."
+    },
+    "exampleSynonym": {
+      "word": "exceso",
+      "text": "Señaló el exceso de anuncios."
+    }
+  },
+  "round3128-inflamar-fire": {
+    "definition": "Encender algo que arde con facilidad.",
+    "synonyms": [
+      "prender"
+    ],
+    "example": {
+      "word": "inflamar",
+      "text": "El calor pudo inflamar el papel."
+    },
+    "exampleSynonym": {
+      "word": "prender",
+      "text": "El calor pudo prender el papel."
+    }
+  },
+  "round3128-inflamar-emotions": {
+    "definition": "Intensificar una pasión o emoción.",
+    "synonyms": [
+      "avivar"
+    ],
+    "example": {
+      "word": "inflamar",
+      "text": "La noticia pudo inflamar su entusiasmo."
+    },
+    "exampleSynonym": {
+      "word": "avivar",
+      "text": "La noticia pudo avivar su entusiasmo."
+    }
+  },
+  "round3129-inflar-exaggerate": {
+    "definition": "Exagerar la cantidad o importancia de algo.",
+    "synonyms": [
+      "exagerar"
+    ],
+    "example": {
+      "word": "inflar",
+      "text": "Quiso inflar las cifras."
+    },
+    "exampleSynonym": {
+      "word": "exagerar",
+      "text": "Quiso exagerar las cifras."
+    }
+  },
+  "round3129-inflar-vanity": {
+    "definition": "Hacer que alguien se vuelva presuntuoso.",
+    "synonyms": [
+      "engreír"
+    ],
+    "example": {
+      "word": "inflar",
+      "text": "El éxito pudo inflarlo."
+    },
+    "exampleSynonym": {
+      "word": "engreír",
+      "text": "El éxito pudo engreírlo."
+    }
+  },
+  "round3129-inflexibilidad-person": {
+    "definition": "Firmeza de quien no cambia de opinión ni cede.",
+    "synonyms": [
+      "rigidez"
+    ],
+    "example": {
+      "word": "inflexibilidad",
+      "text": "Criticó su inflexibilidad."
+    },
+    "exampleSynonym": {
+      "word": "rigidez",
+      "text": "Criticó su rigidez."
+    }
+  },
+  "round3129-influir-moral": {
+    "definition": "Ejercer fuerza moral sobre una persona.",
+    "synonyms": [
+      "tener influencia"
+    ],
+    "example": {
+      "word": "influir",
+      "text": "Quiso influir en él."
+    },
+    "exampleSynonym": {
+      "word": "tener influencia",
+      "text": "Quiso tener influencia sobre él."
+    }
+  },
+  "round3129-influjo-tide": {
+    "definition": "Flujo de la marea hacia la costa.",
+    "synonyms": [
+      "marea entrante"
+    ],
+    "example": {
+      "word": "influjo",
+      "text": "Observó el influjo del mar."
+    },
+    "exampleSynonym": {
+      "word": "marea entrante",
+      "text": "Observó la marea entrante."
+    }
+  },
+  "round3129-infligir-punishment": {
+    "definition": "Imponer un castigo o una pena a alguien.",
+    "synonyms": [
+      "aplicar un castigo"
+    ],
+    "example": {
+      "word": "infligir",
+      "text": "El juez decidió infligir una pena."
+    },
+    "exampleSynonym": {
+      "word": "aplicar un castigo",
+      "text": "El juez decidió aplicar un castigo."
+    }
+  },
+  "round3143-inmerso-absorbed": {
+    "definition": "Muy concentrado en una actividad.",
+    "synonyms": [
+      "absorto"
+    ],
+    "example": {
+      "word": "inmerso",
+      "text": "Estaba inmerso en la lectura."
+    },
+    "exampleSynonym": {
+      "word": "absorto",
+      "text": "Estaba absorto en la lectura."
+    }
+  },
+  "round3143-inmiscuir-pronominal": {
+    "definition": "Intervenir en asuntos ajenos sin que se lo pidan.",
+    "synonyms": [
+      "entrometerse"
+    ],
+    "example": {
+      "word": "inmiscuirse",
+      "text": "No quiso inmiscuirse en el asunto."
+    },
+    "exampleSynonym": {
+      "word": "entrometerse",
+      "text": "No quiso entrometerse en el asunto."
+    }
+  },
+  "round3144-inmortalidad-legacy": {
+    "definition": "Fama o recuerdo que perdura después de la muerte.",
+    "synonyms": [
+      "fama perdurable"
+    ],
+    "example": {
+      "word": "inmortalidad",
+      "text": "Buscó la inmortalidad con su obra."
+    },
+    "exampleSynonym": {
+      "word": "fama perdurable",
+      "text": "Buscó la fama perdurable con su obra."
+    }
+  },
+  "round3147-inmutarse": {
+    "definition": "Sentir una alteración o impresión ante algo.",
+    "synonyms": [
+      "alterarse"
+    ],
+    "example": {
+      "word": "inmutarse",
+      "text": "No quiso inmutarse ante la noticia."
+    },
+    "exampleSynonym": {
+      "word": "alterarse",
+      "text": "No quiso alterarse ante la noticia."
+    }
+  },
+  "round3158-insoluble-problem": {
+    "definition": "Que no tiene solución.",
+    "synonyms": [
+      "irresoluble"
+    ],
+    "example": {
+      "word": "insoluble",
+      "text": "Parecía un problema insoluble."
+    },
+    "exampleSynonym": {
+      "word": "irresoluble",
+      "text": "Parecía un problema irresoluble."
+    }
+  }
+}
