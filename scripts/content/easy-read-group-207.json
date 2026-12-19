@@ -1,0 +1,1402 @@
+{
+  "refrigerante-2": {
+    "definition": "Líquido o gas que absorbe calor en un sistema de frío.",
+    "synonyms": [
+      "fluido de refrigeración"
+    ],
+    "example": {
+      "word": "refrigerante",
+      "text": "El técnico revisó el refrigerante."
+    },
+    "exampleSynonym": {
+      "word": "fluido de refrigeración",
+      "text": "El técnico revisó el fluido de refrigeración."
+    }
+  },
+  "refrigerante-3": {
+    "definition": "Recipiente con agua fría que enfría el serpentín de un alambique.",
+    "synonyms": [
+      "recipiente de agua fría"
+    ],
+    "example": {
+      "word": "refrigerante",
+      "text": "Limpió el refrigerante del alambique."
+    },
+    "exampleSynonym": {
+      "word": "recipiente de agua fría",
+      "text": "Limpió el recipiente de agua fría del alambique."
+    }
+  },
+  "refrigerante-4": {
+    "definition": "Tubo doble que enfría un líquido con agua alrededor.",
+    "synonyms": [
+      "tubo de enfriamiento"
+    ],
+    "example": {
+      "word": "refrigerante",
+      "text": "Revisó el refrigerante del aparato."
+    },
+    "exampleSynonym": {
+      "word": "tubo de enfriamiento",
+      "text": "Revisó el tubo de enfriamiento del aparato."
+    }
+  },
+  "refrigerar-2": {
+    "definition": "Enfriar alimentos para conservarlos.",
+    "synonyms": [
+      "enfriar"
+    ],
+    "example": {
+      "word": "refrigerar",
+      "text": "Van a refrigerar la comida."
+    },
+    "exampleSynonym": {
+      "word": "enfriar",
+      "text": "Van a enfriar la comida."
+    }
+  },
+  "refrigerio-2": {
+    "definition": "Sensación agradable de frescor.",
+    "synonyms": [
+      "frescor"
+    ],
+    "example": {
+      "word": "refrigerio",
+      "text": "La brisa trajo un refrigerio."
+    },
+    "exampleSynonym": {
+      "word": "frescor",
+      "text": "La brisa trajo un frescor agradable."
+    }
+  },
+  "refrigerio-3": {
+    "definition": "Alivio durante un problema o una dificultad.",
+    "synonyms": [
+      "consuelo"
+    ],
+    "example": {
+      "word": "refrigerio",
+      "text": "La visita fue un refrigerio para ella."
+    },
+    "exampleSynonym": {
+      "word": "consuelo",
+      "text": "La visita fue un consuelo para ella."
+    }
+  },
+  "refrito-2": {
+    "definition": "Obra hecha a partir de otra anterior.",
+    "synonyms": [
+      "obra rehecha"
+    ],
+    "example": {
+      "word": "refrito",
+      "text": "Criticó el libro por ser un refrito."
+    },
+    "exampleSynonym": {
+      "word": "obra rehecha",
+      "text": "Criticó el libro por ser una obra rehecha."
+    }
+  },
+  "refugiar-2": {
+    "definition": "Buscar protección en un lugar o junto a alguien.",
+    "synonyms": [
+      "protegerse"
+    ],
+    "example": {
+      "word": "refugiar",
+      "text": "Decidieron refugiarse en la casa."
+    },
+    "exampleSynonym": {
+      "word": "protegerse",
+      "text": "Decidieron protegerse en la casa."
+    }
+  },
+  "refundir-2": {
+    "definition": "Rehacer una obra para mejorarla o adaptarla.",
+    "synonyms": [
+      "rehacer"
+    ],
+    "example": {
+      "word": "refundir",
+      "text": "Quiso refundir su novela."
+    },
+    "exampleSynonym": {
+      "word": "rehacer",
+      "text": "Quiso rehacer su novela."
+    }
+  },
+  "regadera-2": {
+    "definition": "Canal pequeño que lleva agua para regar.",
+    "synonyms": [
+      "canal de riego"
+    ],
+    "example": {
+      "word": "regadera",
+      "text": "Limpiaron la regadera del huerto."
+    },
+    "exampleSynonym": {
+      "word": "canal de riego",
+      "text": "Limpiaron el canal de riego del huerto."
+    }
+  },
+  "regadio-2": {
+    "definition": "Terreno de cultivo que recibe agua mediante riego.",
+    "synonyms": [
+      "terreno irrigado"
+    ],
+    "example": {
+      "word": "regadío",
+      "text": "Sembraron en el regadío."
+    },
+    "exampleSynonym": {
+      "word": "terreno irrigado",
+      "text": "Sembraron en el terreno irrigado."
+    }
+  },
+  "regajo-2": {
+    "definition": "Arroyo pequeño con poca agua.",
+    "synonyms": [
+      "arroyo pequeño"
+    ],
+    "example": {
+      "word": "regajo",
+      "text": "Cruzaron el regajo a pie."
+    },
+    "exampleSynonym": {
+      "word": "arroyo pequeño",
+      "text": "Cruzaron el arroyo pequeño a pie."
+    }
+  },
+  "regalada-2": {
+    "definition": "Suave o delicada al tacto.",
+    "synonyms": [
+      "suave"
+    ],
+    "example": {
+      "word": "regalada",
+      "text": "La tela era regalada al tacto."
+    },
+    "exampleSynonym": {
+      "word": "suave",
+      "text": "La tela era suave al tacto."
+    }
+  },
+  "regalia-2": {
+    "definition": "Ventaja especial que tiene alguien por su cargo o actividad.",
+    "synonyms": [
+      "privilegio"
+    ],
+    "example": {
+      "word": "regalía",
+      "text": "El cargo tenía una regalía."
+    },
+    "exampleSynonym": {
+      "word": "privilegio",
+      "text": "El cargo tenía un privilegio."
+    }
+  },
+  "regalia-3": {
+    "definition": "Derecho que el papa concedía al rey sobre asuntos de la Iglesia.",
+    "synonyms": [
+      "derecho del rey"
+    ],
+    "example": {
+      "word": "regalía",
+      "text": "El libro explica aquella regalía."
+    },
+    "exampleSynonym": {
+      "word": "derecho del rey",
+      "text": "El libro explica aquel derecho del rey."
+    }
+  },
+  "regalia-4": {
+    "definition": "Beneficio que algunos empleados reciben además del sueldo.",
+    "synonyms": [
+      "beneficio adicional"
+    ],
+    "example": {
+      "word": "regalía",
+      "text": "El contrato incluía una regalía."
+    },
+    "exampleSynonym": {
+      "word": "beneficio adicional",
+      "text": "El contrato incluía un beneficio adicional."
+    }
+  },
+  "regalia-5": {
+    "definition": "Pago por usar algo cuyo derecho pertenece a otra persona.",
+    "synonyms": [
+      "pago por derechos"
+    ],
+    "example": {
+      "word": "regalía",
+      "text": "El autor recibió una regalía."
+    },
+    "exampleSynonym": {
+      "word": "pago por derechos",
+      "text": "El autor recibió un pago por derechos."
+    }
+  },
+  "reganar-2": {
+    "definition": "Discutir con alguien mostrando enfado.",
+    "synonyms": [
+      "reñir"
+    ],
+    "example": {
+      "word": "regañar",
+      "text": "No quiso regañar al niño."
+    },
+    "exampleSynonym": {
+      "word": "reñir",
+      "text": "No quiso reñir al niño."
+    }
+  },
+  "regano-2": {
+    "definition": "Gesto de enfado, a veces acompañado de palabras duras.",
+    "synonyms": [
+      "gesto de enfado"
+    ],
+    "example": {
+      "word": "regaño",
+      "text": "Le dirigió un regaño."
+    },
+    "exampleSynonym": {
+      "word": "gesto de enfado",
+      "text": "Le dirigió un gesto de enfado."
+    }
+  },
+  "regano-3": {
+    "definition": "Parte tostada del pan que queda sin corteza al abrirse.",
+    "synonyms": [
+      "parte tostada"
+    ],
+    "example": {
+      "word": "regaño",
+      "text": "El regaño quedó crujiente."
+    },
+    "exampleSynonym": {
+      "word": "parte tostada",
+      "text": "La parte tostada quedó crujiente."
+    }
+  },
+  "regar-2": {
+    "definition": "Esparcir algo sobre una superficie.",
+    "synonyms": [
+      "esparcir"
+    ],
+    "example": {
+      "word": "regar",
+      "text": "Empezó a regar las semillas por el suelo."
+    },
+    "exampleSynonym": {
+      "word": "esparcir",
+      "text": "Empezó a esparcir las semillas por el suelo."
+    }
+  },
+  "regar-4": {
+    "definition": "Acompañar una comida con bebida, sobre todo vino.",
+    "synonyms": [
+      "Acompañaron la comida con vino"
+    ],
+    "example": {
+      "word": "Regar",
+      "text": "Regaron la comida con vino."
+    },
+    "exampleSynonym": {
+      "word": "Acompañaron la comida con vino",
+      "text": "Acompañaron la comida con vino."
+    }
+  },
+  "regate-2": {
+    "definition": "Movimiento para superar a un rival sin perder el balón.",
+    "synonyms": [
+      "finta"
+    ],
+    "example": {
+      "word": "regate",
+      "text": "El jugador hizo un regate."
+    },
+    "exampleSynonym": {
+      "word": "finta",
+      "text": "El jugador hizo una finta."
+    }
+  },
+  "regato-2": {
+    "definition": "Parte poco profunda donde el agua queda casi quieta.",
+    "synonyms": [
+      "remanso"
+    ],
+    "example": {
+      "word": "regato",
+      "text": "Descansaron junto al regato."
+    },
+    "exampleSynonym": {
+      "word": "remanso",
+      "text": "Descansaron junto al remanso."
+    }
+  },
+  "regato-3": {
+    "definition": "Canal pequeño que lleva agua para regar.",
+    "synonyms": [
+      "canal de riego"
+    ],
+    "example": {
+      "word": "regato",
+      "text": "Abrieron el regato del huerto."
+    },
+    "exampleSynonym": {
+      "word": "canal de riego",
+      "text": "Abrieron el canal de riego del huerto."
+    }
+  },
+  "regaton-2": {
+    "definition": "Gancho de hierro con forma de ancla en una pértiga.",
+    "synonyms": [
+      "gancho de hierro"
+    ],
+    "example": {
+      "word": "regatón",
+      "text": "La pértiga tenía un regatón."
+    },
+    "exampleSynonym": {
+      "word": "gancho de hierro",
+      "text": "La pértiga tenía un gancho de hierro."
+    }
+  },
+  "regazo-2": {
+    "definition": "Hueco que se forma sobre las piernas al sentarse.",
+    "synonyms": [
+      "falda"
+    ],
+    "example": {
+      "word": "regazo",
+      "text": "El niño dormía en su regazo."
+    },
+    "exampleSynonym": {
+      "word": "falda",
+      "text": "El niño dormía en su falda."
+    }
+  },
+  "regazo-3": {
+    "definition": "Lugar donde alguien recibe cuidado y consuelo.",
+    "synonyms": [
+      "protección"
+    ],
+    "example": {
+      "word": "regazo",
+      "text": "Buscó el regazo de su familia."
+    },
+    "exampleSynonym": {
+      "word": "protección",
+      "text": "Buscó la protección de su familia."
+    }
+  },
+  "regenerar-2": {
+    "definition": "Tratar materiales usados para volver a utilizarlos.",
+    "synonyms": [
+      "recuperar"
+    ],
+    "example": {
+      "word": "regenerar",
+      "text": "La fábrica quiere regenerar el aceite usado."
+    },
+    "exampleSynonym": {
+      "word": "recuperar",
+      "text": "La fábrica quiere recuperar el aceite usado."
+    }
+  },
+  "regenerar-3": {
+    "definition": "Ayudar a alguien a cambiar su conducta y llevar otra vida.",
+    "synonyms": [
+      "cambiar la conducta"
+    ],
+    "example": {
+      "word": "regenerar",
+      "text": "Buscaban regenerar a los jóvenes."
+    },
+    "exampleSynonym": {
+      "word": "cambiar la conducta",
+      "text": "Buscaban cambiar la conducta de los jóvenes."
+    }
+  },
+  "regeneracionismo-2": {
+    "definition": "Movimiento español que buscó reformas para mejorar el país.",
+    "synonyms": [
+      "movimiento reformista español"
+    ],
+    "example": {
+      "word": "regeneracionismo",
+      "text": "Estudió el regeneracionismo en clase."
+    },
+    "exampleSynonym": {
+      "word": "movimiento reformista español",
+      "text": "Estudió el movimiento reformista español en clase."
+    }
+  },
+  "regentar-2": {
+    "definition": "Ocupar un cargo con autoridad sobre otras personas.",
+    "synonyms": [
+      "dirigir"
+    ],
+    "example": {
+      "word": "regentar",
+      "text": "Le tocó regentar la institución."
+    },
+    "exampleSynonym": {
+      "word": "dirigir",
+      "text": "Le tocó dirigir la institución."
+    }
+  },
+  "regentar-3": {
+    "definition": "Ocupar un cargo honorífico.",
+    "synonyms": [
+      "desempeñar"
+    ],
+    "example": {
+      "word": "regentar",
+      "text": "Aceptó regentar aquel cargo."
+    },
+    "exampleSynonym": {
+      "word": "desempeñar",
+      "text": "Aceptó desempeñar aquel cargo."
+    }
+  },
+  "regimen-general-2": {
+    "definition": "Sistema español de Seguridad Social para muchos trabajadores asalariados.",
+    "synonyms": [
+      "sistema general de cotización"
+    ],
+    "example": {
+      "word": "régimen general",
+      "text": "Cotiza en el régimen general."
+    },
+    "exampleSynonym": {
+      "word": "sistema general de cotización",
+      "text": "Cotiza en el sistema general de cotización."
+    }
+  },
+  "regio-2": {
+    "definition": "Muy grande, lujoso o magnífico.",
+    "synonyms": [
+      "espléndido"
+    ],
+    "example": {
+      "word": "regio",
+      "text": "Prepararon un recibimiento regio."
+    },
+    "exampleSynonym": {
+      "word": "espléndido",
+      "text": "Prepararon un recibimiento espléndido."
+    }
+  },
+  "region-2": {
+    "definition": "Zona extensa de un país con características comunes.",
+    "synonyms": [
+      "zona"
+    ],
+    "example": {
+      "word": "región",
+      "text": "Visitó una región del norte."
+    },
+    "exampleSynonym": {
+      "word": "zona",
+      "text": "Visitó una zona del norte."
+    }
+  },
+  "region-3": {
+    "definition": "Espacio que se imagina muy amplio.",
+    "synonyms": [
+      "espacio amplio"
+    ],
+    "example": {
+      "word": "región",
+      "text": "El relato habla de una región celestial."
+    },
+    "exampleSynonym": {
+      "word": "espacio amplio",
+      "text": "El relato habla de un espacio amplio celestial."
+    }
+  },
+  "region-4": {
+    "definition": "Parte exterior del cuerpo donde se encuentran ciertos órganos.",
+    "synonyms": [
+      "zona del cuerpo"
+    ],
+    "example": {
+      "word": "región",
+      "text": "Le dolía la región abdominal."
+    },
+    "exampleSynonym": {
+      "word": "zona del cuerpo",
+      "text": "Le dolía la zona del cuerpo llamada abdomen."
+    }
+  },
+  "regionalismo-2": {
+    "definition": "Idea política que defiende las necesidades propias de cada región.",
+    "synonyms": [
+      "defensa de intereses regionales"
+    ],
+    "example": {
+      "word": "regionalismo",
+      "text": "Estudió el regionalismo español."
+    },
+    "exampleSynonym": {
+      "word": "defensa de intereses regionales",
+      "text": "Estudió la defensa de intereses regionales en España."
+    }
+  },
+  "registrador-2": {
+    "definition": "Aparato que anota datos automáticamente.",
+    "synonyms": [
+      "aparato de registro"
+    ],
+    "example": {
+      "word": "registrador",
+      "text": "El registrador anotó la temperatura."
+    },
+    "exampleSynonym": {
+      "word": "aparato de registro",
+      "text": "El aparato de registro anotó la temperatura."
+    }
+  },
+  "registrar-2": {
+    "definition": "Examinar un lugar o persona para encontrar algo oculto.",
+    "synonyms": [
+      "examinar"
+    ],
+    "example": {
+      "word": "registrar",
+      "text": "Decidieron registrar la habitación."
+    },
+    "exampleSynonym": {
+      "word": "examinar",
+      "text": "Decidieron examinar la habitación."
+    }
+  },
+  "registrar-3": {
+    "definition": "Declarar bienes para que una autoridad los anote.",
+    "synonyms": [
+      "declarar"
+    ],
+    "example": {
+      "word": "registrar",
+      "text": "Tuvo que registrar sus bienes."
+    },
+    "exampleSynonym": {
+      "word": "declarar",
+      "text": "Tuvo que declarar sus bienes."
+    }
+  },
+  "registrar-4": {
+    "definition": "Anotar un dato para dejar constancia.",
+    "synonyms": [
+      "anotar"
+    ],
+    "example": {
+      "word": "registrar",
+      "text": "Voy a registrar la hora."
+    },
+    "exampleSynonym": {
+      "word": "anotar",
+      "text": "Voy a anotar la hora."
+    }
+  },
+  "registrar-5": {
+    "definition": "Inscribir algo o a alguien en una oficina oficial.",
+    "synonyms": [
+      "inscribir"
+    ],
+    "example": {
+      "word": "registrar",
+      "text": "Quiso registrar su marca."
+    },
+    "exampleSynonym": {
+      "word": "inscribir",
+      "text": "Quiso inscribir su marca."
+    }
+  },
+  "registrar-6": {
+    "definition": "Presentarse en un lugar para quedar anotado.",
+    "synonyms": [
+      "inscribirse"
+    ],
+    "example": {
+      "word": "registrar",
+      "text": "Debía registrarse al llegar."
+    },
+    "exampleSynonym": {
+      "word": "inscribirse",
+      "text": "Debía inscribirse al llegar."
+    }
+  },
+  "registrar-7": {
+    "definition": "Grabar imágenes, sonidos o etapas de un hecho.",
+    "synonyms": [
+      "grabar"
+    ],
+    "example": {
+      "word": "registrar",
+      "text": "Pudieron registrar el sonido."
+    },
+    "exampleSynonym": {
+      "word": "grabar",
+      "text": "Pudieron grabar el sonido."
+    }
+  },
+  "registrar-8": {
+    "definition": "Marcar automáticamente un valor medido.",
+    "synonyms": [
+      "anotar automáticamente"
+    ],
+    "example": {
+      "word": "registrar",
+      "text": "El aparato empezó a registrar la velocidad."
+    },
+    "exampleSynonym": {
+      "word": "anotar automáticamente",
+      "text": "El aparato empezó a anotar automáticamente la velocidad."
+    }
+  },
+  "registro-2": {
+    "definition": "Lista de personas o cosas anotadas para un fin.",
+    "synonyms": [
+      "lista"
+    ],
+    "example": {
+      "word": "registro",
+      "text": "Consultó el registro de asistentes."
+    },
+    "exampleSynonym": {
+      "word": "lista",
+      "text": "Consultó la lista de asistentes."
+    }
+  },
+  "registro-3": {
+    "definition": "Libro donde se apuntan datos.",
+    "synonyms": [
+      "libro de datos"
+    ],
+    "example": {
+      "word": "registro",
+      "text": "Abrió el registro de visitas."
+    },
+    "exampleSynonym": {
+      "word": "libro de datos",
+      "text": "Abrió el libro de datos de visitas."
+    }
+  },
+  "registro-4": {
+    "definition": "Oficina pública donde se presentan documentos.",
+    "synonyms": [
+      "oficina de registro"
+    ],
+    "example": {
+      "word": "registro",
+      "text": "Llevó el escrito al registro."
+    },
+    "exampleSynonym": {
+      "word": "oficina de registro",
+      "text": "Llevó el escrito a la oficina de registro."
+    }
+  },
+  "registro-5": {
+    "definition": "Documento o anotación que deja constancia de algo.",
+    "synonyms": [
+      "constancia"
+    ],
+    "example": {
+      "word": "registro",
+      "text": "Guardó el registro de la compra."
+    },
+    "exampleSynonym": {
+      "word": "constancia",
+      "text": "Guardó la constancia de la compra."
+    }
+  },
+  "registro-7": {
+    "definition": "Parte grave, media o aguda de una voz o escala.",
+    "synonyms": [
+      "zona grave"
+    ],
+    "example": {
+      "word": "registro",
+      "text": "Cantó en un registro grave."
+    },
+    "exampleSynonym": {
+      "word": "zona grave",
+      "text": "Cantó en una zona grave de la voz."
+    }
+  },
+  "reglar-2": {
+    "definition": "Someter algo a reglas.",
+    "synonyms": [
+      "regular"
+    ],
+    "example": {
+      "word": "reglar",
+      "text": "Quiso reglar la actividad."
+    },
+    "exampleSynonym": {
+      "word": "regular",
+      "text": "Quiso regular la actividad."
+    }
+  },
+  "reglar-3": {
+    "definition": "Ajustar piezas de un mecanismo para que funcione bien.",
+    "synonyms": [
+      "ajustar"
+    ],
+    "example": {
+      "word": "reglar",
+      "text": "Necesita reglar el mecanismo."
+    },
+    "exampleSynonym": {
+      "word": "ajustar",
+      "text": "Necesita ajustar el mecanismo."
+    }
+  },
+  "reglar-5": {
+    "definition": "Ajustar las acciones a una norma o medida.",
+    "synonyms": [
+      "ajustar"
+    ],
+    "example": {
+      "word": "reglar",
+      "text": "Intentó reglar sus acciones a la norma."
+    },
+    "exampleSynonym": {
+      "word": "ajustar",
+      "text": "Intentó ajustar sus acciones a la norma."
+    }
+  },
+  "regleta-2": {
+    "definition": "Lámina pequeña de metal que separa líneas impresas.",
+    "synonyms": [
+      "lámina separadora"
+    ],
+    "example": {
+      "word": "regleta",
+      "text": "Colocó una regleta en la composición."
+    },
+    "exampleSynonym": {
+      "word": "lámina separadora",
+      "text": "Colocó una lámina separadora en la composición."
+    }
+  },
+  "regodearse-2": {
+    "definition": "Disfrutar del problema ajeno con malicia.",
+    "synonyms": [
+      "alegrarte con malicia"
+    ],
+    "example": {
+      "word": "regodearte",
+      "text": "No debes regodearte en su problema."
+    },
+    "exampleSynonym": {
+      "word": "alegrarte con malicia",
+      "text": "No debes alegrarte con malicia de su problema."
+    }
+  },
+  "regodearse-3": {
+    "definition": "Hablar o estar de broma.",
+    "synonyms": [
+      "bromear"
+    ],
+    "example": {
+      "word": "regodearse",
+      "text": "Se quedaron a regodearse un rato."
+    },
+    "exampleSynonym": {
+      "word": "bromear",
+      "text": "Se quedaron a bromear un rato."
+    }
+  },
+  "regodeo-2": {
+    "definition": "Diversión o fiesta. Uso informal.",
+    "synonyms": [
+      "diversión"
+    ],
+    "example": {
+      "word": "regodeo",
+      "text": "La tarde fue de regodeo."
+    },
+    "exampleSynonym": {
+      "word": "diversión",
+      "text": "La tarde fue de diversión."
+    }
+  },
+  "regomeyo-2": {
+    "definition": "Disgusto que alguien guarda sin mostrarlo.",
+    "synonyms": [
+      "disgusto oculto"
+    ],
+    "example": {
+      "word": "regomeyo",
+      "text": "Sentía un regomeyo por aquello."
+    },
+    "exampleSynonym": {
+      "word": "disgusto oculto",
+      "text": "Sentía un disgusto oculto por aquello."
+    }
+  },
+  "reguero-2": {
+    "definition": "Canal estrecho que lleva agua para regar.",
+    "synonyms": [
+      "canal de riego"
+    ],
+    "example": {
+      "word": "reguero",
+      "text": "Limpiaron el reguero del campo."
+    },
+    "exampleSynonym": {
+      "word": "canal de riego",
+      "text": "Limpiaron el canal de riego del campo."
+    }
+  },
+  "remirar-2": {
+    "definition": "Mirar algo con gusto y atención.",
+    "synonyms": [
+      "contemplar"
+    ],
+    "example": {
+      "word": "remirar",
+      "text": "Se quedó a remirar el cuadro."
+    },
+    "exampleSynonym": {
+      "word": "contemplar",
+      "text": "Se quedó a contemplar el cuadro."
+    }
+  },
+  "remirar-3": {
+    "definition": "Cuidar mucho lo que se hace o decide.",
+    "synonyms": [
+      "considerar con cuidado"
+    ],
+    "example": {
+      "word": "remirar",
+      "text": "Conviene remirar la decisión."
+    },
+    "exampleSynonym": {
+      "word": "considerar con cuidado",
+      "text": "Conviene considerar con cuidado la decisión."
+    }
+  },
+  "renovable-2": {
+    "definition": "Que viene de una fuente natural que se repone.",
+    "synonyms": [
+      "de fuentes que se reponen"
+    ],
+    "example": {
+      "word": "renovable",
+      "text": "Usaron energía renovable."
+    },
+    "exampleSynonym": {
+      "word": "de fuentes que se reponen",
+      "text": "Usaron energía de fuentes que se reponen."
+    }
+  },
+  "reparador-2": {
+    "definition": "Que encuentra defectos con demasiada facilidad.",
+    "synonyms": [
+      "crítico"
+    ],
+    "example": {
+      "word": "reparador",
+      "text": "Era un observador reparador."
+    },
+    "exampleSynonym": {
+      "word": "crítico",
+      "text": "Era un observador crítico."
+    }
+  },
+  "reparador-3": {
+    "definition": "Que compensa un daño o una falta.",
+    "synonyms": [
+      "compensador"
+    ],
+    "example": {
+      "word": "reparador",
+      "text": "Buscó un gesto reparador."
+    },
+    "exampleSynonym": {
+      "word": "compensador",
+      "text": "Buscó un gesto compensador."
+    }
+  },
+  "repatriacion-2": {
+    "definition": "Regreso de dinero o bienes al país de origen.",
+    "synonyms": [
+      "retorno del dinero"
+    ],
+    "example": {
+      "word": "repatriación",
+      "text": "La noticia anunció la repatriación del dinero."
+    },
+    "exampleSynonym": {
+      "word": "retorno del dinero",
+      "text": "La noticia anunció el retorno del dinero al país."
+    }
+  },
+  "repeler-2": {
+    "definition": "Hacer que alguien o algo se aleje.",
+    "synonyms": [
+      "rechazar"
+    ],
+    "example": {
+      "word": "repeler",
+      "text": "La barrera logró repeler el agua."
+    },
+    "exampleSynonym": {
+      "word": "rechazar",
+      "text": "La barrera logró rechazar el agua."
+    }
+  },
+  "repeler-3": {
+    "definition": "Rechazar una idea con razones.",
+    "synonyms": [
+      "refutar"
+    ],
+    "example": {
+      "word": "repeler",
+      "text": "Intentó repeler la objeción."
+    },
+    "exampleSynonym": {
+      "word": "refutar",
+      "text": "Intentó refutar la objeción."
+    }
+  },
+  "repelon-2": {
+    "definition": "Porción pequeña que se arranca de algo.",
+    "synonyms": [
+      "trozo arrancado"
+    ],
+    "example": {
+      "word": "repelón",
+      "text": "Quedó un repelón en la tela."
+    },
+    "exampleSynonym": {
+      "word": "trozo arrancado",
+      "text": "Quedó un trozo arrancado en la tela."
+    }
+  },
+  "repesca-2": {
+    "definition": "Ronda extra para seguir en una competición.",
+    "synonyms": [
+      "ronda extra"
+    ],
+    "example": {
+      "word": "repesca",
+      "text": "El equipo pasó a la repesca."
+    },
+    "exampleSynonym": {
+      "word": "ronda extra",
+      "text": "El equipo pasó a la ronda extra."
+    }
+  },
+  "repicar-2": {
+    "definition": "Golpear varias veces para producir un sonido.",
+    "synonyms": [
+      "sonar repetidamente"
+    ],
+    "example": {
+      "word": "repicar",
+      "text": "Las campanas empezaron a repicar."
+    },
+    "exampleSynonym": {
+      "word": "sonar repetidamente",
+      "text": "Las campanas empezaron a sonar repetidamente."
+    }
+  },
+  "repicar-3": {
+    "definition": "Cortar algo en trozos muy pequeños.",
+    "synonyms": [
+      "picar fino"
+    ],
+    "example": {
+      "word": "repicar",
+      "text": "Hay que repicar la verdura."
+    },
+    "exampleSynonym": {
+      "word": "picar fino",
+      "text": "Hay que picar fino la verdura."
+    }
+  },
+  "repique-2": {
+    "definition": "Discusión breve entre dos personas.",
+    "synonyms": [
+      "desacuerdo"
+    ],
+    "example": {
+      "word": "repique",
+      "text": "Tuvieron un pequeño repique."
+    },
+    "exampleSynonym": {
+      "word": "desacuerdo",
+      "text": "Tuvieron un pequeño desacuerdo."
+    }
+  },
+  "replantear-2": {
+    "definition": "Marcar en el terreno las líneas de una construcción.",
+    "synonyms": [
+      "marcar las líneas"
+    ],
+    "example": {
+      "word": "replantear",
+      "text": "Van a replantear los cimientos."
+    },
+    "exampleSynonym": {
+      "word": "marcar las líneas",
+      "text": "Van a marcar las líneas de los cimientos."
+    }
+  },
+  "repletar-2": {
+    "definition": "Comer o beber hasta quedar demasiado lleno.",
+    "synonyms": [
+      "atiborrarse"
+    ],
+    "example": {
+      "word": "repletar",
+      "text": "No conviene repletarse de comida."
+    },
+    "exampleSynonym": {
+      "word": "atiborrarse",
+      "text": "No conviene atiborrarse de comida."
+    }
+  },
+  "repliegue-2": {
+    "definition": "Doblez irregular que aparece en una superficie.",
+    "synonyms": [
+      "doblez"
+    ],
+    "example": {
+      "word": "repliegue",
+      "text": "La tela tenía un repliegue."
+    },
+    "exampleSynonym": {
+      "word": "doblez",
+      "text": "La tela tenía un doblez."
+    }
+  },
+  "repoblar-2": {
+    "definition": "Volver a introducir plantas o animales en un lugar.",
+    "synonyms": [
+      "reintroducir"
+    ],
+    "example": {
+      "word": "repoblar",
+      "text": "Quieren repoblar el bosque con árboles."
+    },
+    "exampleSynonym": {
+      "word": "reintroducir",
+      "text": "Quieren reintroducir árboles en el bosque."
+    }
+  },
+  "reponer-2": {
+    "definition": "Sustituir lo que falta o se ha usado.",
+    "synonyms": [
+      "sustituir"
+    ],
+    "example": {
+      "word": "reponer",
+      "text": "Hay que reponer las existencias."
+    },
+    "exampleSynonym": {
+      "word": "sustituir",
+      "text": "Hay que sustituir las existencias gastadas."
+    }
+  },
+  "reponer-3": {
+    "definition": "Presentar otra vez una obra ya estrenada.",
+    "synonyms": [
+      "volver a presentar"
+    ],
+    "example": {
+      "word": "reponer",
+      "text": "El teatro va a reponer la obra."
+    },
+    "exampleSynonym": {
+      "word": "volver a presentar",
+      "text": "El teatro va a volver a presentar la obra."
+    }
+  },
+  "reponer-4": {
+    "definition": "Recuperar fuerzas o salud después de un esfuerzo.",
+    "synonyms": [
+      "recuperarse"
+    ],
+    "example": {
+      "word": "reponer",
+      "text": "Necesita reponerse del esfuerzo."
+    },
+    "exampleSynonym": {
+      "word": "recuperarse",
+      "text": "Necesita recuperarse del esfuerzo."
+    }
+  },
+  "reportar-2": {
+    "definition": "Comunicar información a alguien, sobre todo a una autoridad.",
+    "synonyms": [
+      "informar"
+    ],
+    "example": {
+      "word": "reportar",
+      "text": "Debía reportar el incidente."
+    },
+    "exampleSynonym": {
+      "word": "informar",
+      "text": "Debía informar del incidente."
+    }
+  },
+  "reportar-3": {
+    "definition": "Controlar una pasión o un sentimiento intenso.",
+    "synonyms": [
+      "refrenar"
+    ],
+    "example": {
+      "word": "reportar",
+      "text": "Intentó reportar su enfado."
+    },
+    "exampleSynonym": {
+      "word": "refrenar",
+      "text": "Intentó refrenar su enfado."
+    }
+  },
+  "reporte-2": {
+    "definition": "Información no confirmada sobre alguien.",
+    "synonyms": [
+      "rumor"
+    ],
+    "example": {
+      "word": "reporte",
+      "text": "Oyó un reporte sobre el vecino."
+    },
+    "exampleSynonym": {
+      "word": "rumor",
+      "text": "Oyó un rumor sobre el vecino."
+    }
+  },
+  "repositorio-2": {
+    "definition": "Lugar digital donde se guardan archivos o programas.",
+    "synonyms": [
+      "archivo digital"
+    ],
+    "example": {
+      "word": "repositorio",
+      "text": "Guardó el código en un repositorio."
+    },
+    "exampleSynonym": {
+      "word": "archivo digital",
+      "text": "Guardó el código en un archivo digital."
+    }
+  },
+  "represalia-2": {
+    "definition": "Retención de bienes de un grupo durante un conflicto.",
+    "synonyms": [
+      "retención de bienes"
+    ],
+    "example": {
+      "word": "represalia",
+      "text": "El texto menciona una represalia."
+    },
+    "exampleSynonym": {
+      "word": "retención de bienes",
+      "text": "El texto menciona una retención de bienes."
+    }
+  },
+  "represar-2": {
+    "definition": "Contener una emoción o reacción fuerte.",
+    "synonyms": [
+      "contener"
+    ],
+    "example": {
+      "word": "represar",
+      "text": "Intentó represar su enfado."
+    },
+    "exampleSynonym": {
+      "word": "contener",
+      "text": "Intentó contener su enfado."
+    }
+  },
+  "tematizar-organize-around-themes": {
+    "definition": "Organizar una obra alrededor de uno o varios temas.",
+    "synonyms": [
+      "organizar por temas"
+    ],
+    "example": {
+      "word": "tematizar",
+      "text": "Decidió tematizar la exposición."
+    },
+    "exampleSynonym": {
+      "word": "organizar por temas",
+      "text": "Decidió organizar por temas la exposición."
+    }
+  },
+  "territorialidad-animal-behavior": {
+    "definition": "Conducta de un animal que ocupa y defiende una zona.",
+    "synonyms": [
+      "defensa del territorio"
+    ],
+    "example": {
+      "word": "territorialidad",
+      "text": "Estudiaron la territorialidad de las aves."
+    },
+    "exampleSynonym": {
+      "word": "defensa del territorio",
+      "text": "Estudiaron la defensa del territorio de las aves."
+    }
+  },
+  "transfundir-give-blood": {
+    "definition": "Pasar sangre o sus componentes a un paciente.",
+    "synonyms": [
+      "dar sangre"
+    ],
+    "example": {
+      "word": "transfundir",
+      "text": "El informe menciona que pudieron transfundir sangre."
+    },
+    "exampleSynonym": {
+      "word": "dar sangre",
+      "text": "El informe menciona que pudieron dar sangre."
+    }
+  },
+  "bocajarro-without-warning": {
+    "definition": "De repente y sin avisar.",
+    "synonyms": [
+      "sin aviso"
+    ],
+    "example": {
+      "word": "a bocajarro",
+      "text": "Le hizo la pregunta a bocajarro."
+    },
+    "exampleSynonym": {
+      "word": "sin aviso",
+      "text": "Le hizo la pregunta sin aviso."
+    }
+  },
+  "esterilizar-prevent-reproduction": {
+    "definition": "Impedir que una persona o animal tenga crías.",
+    "synonyms": [
+      "impedir la reproducción"
+    ],
+    "example": {
+      "word": "esterilizar",
+      "text": "Hablaron de esterilizar al animal."
+    },
+    "exampleSynonym": {
+      "word": "impedir la reproducción",
+      "text": "Hablaron de impedir la reproducción del animal."
+    }
+  },
+  "soflama-faint-flame": {
+    "definition": "Llama débil o reflejo del fuego.",
+    "synonyms": [
+      "llama débil"
+    ],
+    "example": {
+      "word": "soflama",
+      "text": "Vio una soflama entre las brasas."
+    },
+    "exampleSynonym": {
+      "word": "llama débil",
+      "text": "Vio una llama débil entre las brasas."
+    }
+  },
+  "soflama-facial-heat": {
+    "definition": "Calor o color rojo que sube al rostro.",
+    "synonyms": [
+      "rubor"
+    ],
+    "example": {
+      "word": "soflama",
+      "text": "Sintió una soflama en la cara."
+    },
+    "exampleSynonym": {
+      "word": "rubor",
+      "text": "Sintió un rubor en la cara."
+    }
+  },
+  "soflama-flattery": {
+    "definition": "Muestra exagerada de cariño o elogio.",
+    "synonyms": [
+      "halago exagerado"
+    ],
+    "example": {
+      "word": "soflama",
+      "text": "No creyó aquella soflama."
+    },
+    "exampleSynonym": {
+      "word": "halago exagerado",
+      "text": "No creyó aquel halago exagerado."
+    }
+  },
+  "vislumbrar-perceive-vaguely": {
+    "definition": "Ver o prever algo de forma poco clara.",
+    "synonyms": [
+      "distinguir apenas"
+    ],
+    "example": {
+      "word": "vislumbrar",
+      "text": "Pudo vislumbrar la costa."
+    },
+    "exampleSynonym": {
+      "word": "distinguir apenas",
+      "text": "Pudo distinguir apenas la costa."
+    }
+  },
+  "zaina-false-or-traitorous": {
+    "definition": "Que engaña o traiciona. Uso antiguo.",
+    "synonyms": [
+      "traicionero"
+    ],
+    "example": {
+      "word": "zaina",
+      "text": "El relato lo llama zaina."
+    },
+    "exampleSynonym": {
+      "word": "traicionero",
+      "text": "El relato lo llama traicionero."
+    }
+  },
+  "senorito-idle-young-man": {
+    "definition": "Joven acomodado que lleva una vida sin trabajar.",
+    "synonyms": [
+      "joven ocioso"
+    ],
+    "example": {
+      "word": "señorito",
+      "text": "Lo describió como un señorito."
+    },
+    "exampleSynonym": {
+      "word": "joven ocioso",
+      "text": "Lo describió como un joven ocioso."
+    }
+  },
+  "soldadesca-undisciplined-troops": {
+    "definition": "Grupo de soldados con poca disciplina.",
+    "synonyms": [
+      "tropa indisciplinada"
+    ],
+    "example": {
+      "word": "soldadesca",
+      "text": "El relato critica a la soldadesca."
+    },
+    "exampleSynonym": {
+      "word": "tropa indisciplinada",
+      "text": "El relato critica a la tropa indisciplinada."
+    }
+  },
+  "soldadesca-military-profession": {
+    "definition": "Trabajo o profesión de soldado.",
+    "synonyms": [
+      "vida de soldado"
+    ],
+    "example": {
+      "word": "soldadesca",
+      "text": "Recordó su soldadesca."
+    },
+    "exampleSynonym": {
+      "word": "vida de soldado",
+      "text": "Recordó su vida de soldado."
+    }
+  }
+}
