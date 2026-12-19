@@ -1,0 +1,1402 @@
+{
+  "round3291-laico-secular": {
+    "definition": "Que no depende de una religión o su organización.",
+    "synonyms": [
+      "secular"
+    ],
+    "example": {
+      "word": "laica",
+      "text": "Era una escuela laica."
+    },
+    "exampleSynonym": {
+      "word": "secular",
+      "text": "Era una escuela secular."
+    }
+  },
+  "round3292-lama-mud": {
+    "definition": "Barro blando y pegajoso.",
+    "synonyms": [
+      "barro"
+    ],
+    "example": {
+      "word": "lama",
+      "text": "Se hundió en la lama."
+    },
+    "exampleSynonym": {
+      "word": "barro",
+      "text": "Se hundió en el barro."
+    }
+  },
+  "round3295-lamentar-express": {
+    "definition": "Sentir o expresar tristeza por algo ocurrido.",
+    "synonyms": [
+      "sentir"
+    ],
+    "example": {
+      "word": "lamentar",
+      "text": "Decidió lamentar su error."
+    },
+    "exampleSynonym": {
+      "word": "sentir",
+      "text": "Decidió sentir su error."
+    }
+  },
+  "round3297-lampar-crave": {
+    "definition": "Desear algo con mucha intensidad.",
+    "synonyms": [
+      "ansiar"
+    ],
+    "example": {
+      "word": "lampar",
+      "text": "Empezó a lampar por el descanso."
+    },
+    "exampleSynonym": {
+      "word": "ansiar",
+      "text": "Empezó a ansiar el descanso."
+    }
+  },
+  "round3297-lamparilla-lamp": {
+    "definition": "Lámpara pequeña, a menudo fácil de llevar.",
+    "synonyms": [
+      "lámpara pequeña"
+    ],
+    "example": {
+      "word": "lamparilla",
+      "text": "Encendió la lamparilla."
+    },
+    "exampleSynonym": {
+      "word": "lámpara pequeña",
+      "text": "Encendió la lámpara pequeña."
+    }
+  },
+  "round3299-lance-sport": {
+    "definition": "Jugada o acción concreta en un deporte.",
+    "synonyms": [
+      "jugada"
+    ],
+    "example": {
+      "word": "lance",
+      "text": "Falló el último lance."
+    },
+    "exampleSynonym": {
+      "word": "jugada",
+      "text": "Falló la última jugada."
+    }
+  },
+  "round3300-lance-sport": {
+    "definition": "Acción que forma parte de una competición.",
+    "synonyms": [
+      "jugada"
+    ],
+    "example": {
+      "word": "lance",
+      "text": "Fue un lance difícil."
+    },
+    "exampleSynonym": {
+      "word": "jugada",
+      "text": "Fue una jugada difícil."
+    }
+  },
+  "round3301-lanero-adjective": {
+    "definition": "Relacionado con la lana o su producción.",
+    "synonyms": [
+      "de la lana"
+    ],
+    "example": {
+      "word": "lanero",
+      "text": "Estudió el comercio lanero."
+    },
+    "exampleSynonym": {
+      "word": "de la lana",
+      "text": "Estudió el comercio de la lana."
+    }
+  },
+  "round3305-lanzador-athlete": {
+    "definition": "Deportista que participa en una prueba de lanzamiento.",
+    "synonyms": [
+      "atleta lanzador"
+    ],
+    "example": {
+      "word": "lanzador",
+      "text": "El lanzador ganó la prueba."
+    },
+    "exampleSynonym": {
+      "word": "atleta lanzador",
+      "text": "El atleta lanzador ganó la prueba."
+    }
+  },
+  "round3305-lanzador-baseball": {
+    "definition": "Jugador que lanza la pelota al bateador.",
+    "synonyms": [
+      "pícher"
+    ],
+    "example": {
+      "word": "lanzador",
+      "text": "El lanzador inició la entrada."
+    },
+    "exampleSynonym": {
+      "word": "pícher",
+      "text": "El pícher inició la entrada."
+    }
+  },
+  "round3306-lapicero-pencil": {
+    "definition": "Lápiz que se usa para escribir.",
+    "synonyms": [
+      "lápiz"
+    ],
+    "example": {
+      "word": "lapicero",
+      "text": "Buscó su lapicero."
+    },
+    "exampleSynonym": {
+      "word": "lápiz",
+      "text": "Buscó su lápiz."
+    }
+  },
+  "round3308-largueza-length": {
+    "definition": "Dimensión mayor de una superficie plana.",
+    "synonyms": [
+      "longitud"
+    ],
+    "example": {
+      "word": "largueza",
+      "text": "Midió la largueza de la mesa."
+    },
+    "exampleSynonym": {
+      "word": "longitud",
+      "text": "Midió la longitud de la mesa."
+    }
+  },
+  "round3309-lasana-sheet": {
+    "definition": "Lámina de pasta usada para preparar lasaña.",
+    "synonyms": [
+      "lámina de pasta"
+    ],
+    "example": {
+      "word": "lasaña",
+      "text": "Coció una lasaña antes de rellenarla."
+    },
+    "exampleSynonym": {
+      "word": "lámina de pasta",
+      "text": "Coció una lámina de pasta antes de rellenarla."
+    }
+  },
+  "round3310-lascivo-provoking": {
+    "definition": "Que despierta o muestra un deseo sexual intenso.",
+    "synonyms": [
+      "sensual"
+    ],
+    "example": {
+      "word": "lasciva",
+      "text": "Tenía una mirada lasciva."
+    },
+    "exampleSynonym": {
+      "word": "sensual",
+      "text": "Tenía una mirada sensual."
+    }
+  },
+  "round3312-latigazo-sudden": {
+    "definition": "Dolor o movimiento brusco que aparece de repente.",
+    "synonyms": [
+      "dolor brusco"
+    ],
+    "example": {
+      "word": "latigazo",
+      "text": "Sintió un latigazo en la espalda."
+    },
+    "exampleSynonym": {
+      "word": "dolor brusco",
+      "text": "Sintió un dolor brusco en la espalda."
+    }
+  },
+  "round3313-latinidad-language": {
+    "definition": "La lengua latina.",
+    "synonyms": [
+      "lengua latina"
+    ],
+    "example": {
+      "word": "latinidad",
+      "text": "Estudió la latinidad del texto."
+    },
+    "exampleSynonym": {
+      "word": "lengua latina",
+      "text": "Estudió la lengua latina del texto."
+    }
+  },
+  "round3313-latinidad-tradition": {
+    "definition": "Tradición cultural de los pueblos latinos.",
+    "synonyms": [
+      "cultura latina"
+    ],
+    "example": {
+      "word": "latinidad",
+      "text": "Celebraron la latinidad de la región."
+    },
+    "exampleSynonym": {
+      "word": "cultura latina",
+      "text": "Celebraron la cultura latina de la región."
+    }
+  },
+  "round3314-latinizar-culture": {
+    "definition": "Introducir la cultura latina en un lugar.",
+    "synonyms": [
+      "difundir la cultura latina"
+    ],
+    "example": {
+      "word": "latinizar",
+      "text": "Intentaron latinizar la región."
+    },
+    "exampleSynonym": {
+      "word": "difundir la cultura latina",
+      "text": "Intentaron difundir la cultura latina en la región."
+    }
+  },
+  "round3315-laudo-expert-report": {
+    "definition": "Informe donde un especialista explica su evaluación.",
+    "synonyms": [
+      "informe pericial"
+    ],
+    "example": {
+      "word": "laudo",
+      "text": "Leyó el laudo del especialista."
+    },
+    "exampleSynonym": {
+      "word": "informe pericial",
+      "text": "Leyó el informe pericial del especialista."
+    }
+  },
+  "round3316-laurel-honor": {
+    "definition": "Honor o elogio que se gana con un éxito.",
+    "synonyms": [
+      "gloria"
+    ],
+    "example": {
+      "word": "laurel",
+      "text": "Buscaba el laurel del triunfo."
+    },
+    "exampleSynonym": {
+      "word": "gloria",
+      "text": "Buscaba la gloria del triunfo."
+    }
+  },
+  "round3316-laureola-halo": {
+    "definition": "Círculo de luz alrededor de la cabeza de una figura sagrada.",
+    "synonyms": [
+      "aureola"
+    ],
+    "example": {
+      "word": "laureola",
+      "text": "Pintó una laureola sobre su cabeza."
+    },
+    "exampleSynonym": {
+      "word": "aureola",
+      "text": "Pintó una aureola sobre su cabeza."
+    }
+  },
+  "round3318-lavaojos-device": {
+    "definition": "Aparato que echa agua limpia para enjuagar los ojos.",
+    "synonyms": [
+      "equipo de lavado ocular"
+    ],
+    "example": {
+      "word": "lavaojos",
+      "text": "Instalaron un lavaojos."
+    },
+    "exampleSynonym": {
+      "word": "equipo de lavado ocular",
+      "text": "Instalaron un equipo de lavado ocular."
+    }
+  },
+  "round3320-laxitud-strictness": {
+    "definition": "Falta de firmeza al aplicar una regla.",
+    "synonyms": [
+      "indulgencia"
+    ],
+    "example": {
+      "word": "laxitud",
+      "text": "Criticó la laxitud de las normas."
+    },
+    "exampleSynonym": {
+      "word": "indulgencia",
+      "text": "Criticó la indulgencia de las normas."
+    }
+  },
+  "round3320-lazarillo-dog": {
+    "definition": "Perro entrenado para guiar a una persona ciega.",
+    "synonyms": [
+      "perro guía"
+    ],
+    "example": {
+      "word": "lazarillo",
+      "text": "Llegó con su lazarillo."
+    },
+    "exampleSynonym": {
+      "word": "perro guía",
+      "text": "Llegó con su perro guía."
+    }
+  },
+  "round3321-lazo-loop": {
+    "definition": "Nudo que se hace con los extremos de una cinta.",
+    "synonyms": [
+      "lazada"
+    ],
+    "example": {
+      "word": "lazo",
+      "text": "Ató un lazo a la cinta."
+    },
+    "exampleSynonym": {
+      "word": "lazada",
+      "text": "Ató una lazada a la cinta."
+    }
+  },
+  "round3322-lebrillo-food": {
+    "definition": "Recipiente ancho y bajo para preparar alimentos.",
+    "synonyms": [
+      "cuenco ancho"
+    ],
+    "example": {
+      "word": "lebrillo",
+      "text": "Mezcló la masa en el lebrillo."
+    },
+    "exampleSynonym": {
+      "word": "cuenco ancho",
+      "text": "Mezcló la masa en el cuenco ancho."
+    }
+  },
+  "round3323-lechazo-dish": {
+    "definition": "Plato de carne de cordero que aún mama.",
+    "synonyms": [
+      "cordero lechal asado"
+    ],
+    "example": {
+      "word": "lechazo",
+      "text": "Sirvieron lechazo para cenar."
+    },
+    "exampleSynonym": {
+      "word": "cordero lechal asado",
+      "text": "Sirvieron cordero lechal asado para cenar."
+    }
+  },
+  "round3323-lechera-cow": {
+    "definition": "Vaca criada para producir leche.",
+    "synonyms": [
+      "vaca de leche"
+    ],
+    "example": {
+      "word": "lechera",
+      "text": "Cuidaba una lechera."
+    },
+    "exampleSynonym": {
+      "word": "vaca de leche",
+      "text": "Cuidaba una vaca de leche."
+    }
+  },
+  "round3323-lecheria-farm": {
+    "definition": "Granja donde se crían vacas para producir leche.",
+    "synonyms": [
+      "granja lechera"
+    ],
+    "example": {
+      "word": "lechería",
+      "text": "Visitó la lechería."
+    },
+    "exampleSynonym": {
+      "word": "granja lechera",
+      "text": "Visitó la granja lechera."
+    }
+  },
+  "round3323-lecho-riverbed": {
+    "definition": "Fondo por donde corre un río o arroyo.",
+    "synonyms": [
+      "cauce"
+    ],
+    "example": {
+      "word": "lecho",
+      "text": "Se secó el lecho del río."
+    },
+    "exampleSynonym": {
+      "word": "cauce",
+      "text": "Se secó el cauce del río."
+    }
+  },
+  "round3323-lechona-dish": {
+    "definition": "Cerdo entero relleno y asado como plato.",
+    "synonyms": [
+      "cerdo asado"
+    ],
+    "example": {
+      "word": "lechona",
+      "text": "Prepararon una lechona para la fiesta."
+    },
+    "exampleSynonym": {
+      "word": "cerdo asado",
+      "text": "Prepararon un cerdo asado para la fiesta."
+    }
+  },
+  "round3324-lector-professor": {
+    "definition": "Profesor que enseña en una universidad, a menudo una lengua.",
+    "synonyms": [
+      "profesor universitario"
+    ],
+    "example": {
+      "word": "lector",
+      "text": "Conoció al lector de francés."
+    },
+    "exampleSynonym": {
+      "word": "profesor universitario",
+      "text": "Conoció al profesor universitario de francés."
+    }
+  },
+  "round3325-legacion-office": {
+    "definition": "Oficina o residencia de una misión diplomática.",
+    "synonyms": [
+      "oficina diplomática"
+    ],
+    "example": {
+      "word": "legación",
+      "text": "Visitó la legación del país."
+    },
+    "exampleSynonym": {
+      "word": "oficina diplomática",
+      "text": "Visitó la oficina diplomática del país."
+    }
+  },
+  "round3326-legalizar-document": {
+    "definition": "Certificar la autenticidad de un documento o firma.",
+    "synonyms": [
+      "certificar"
+    ],
+    "example": {
+      "word": "legalizar",
+      "text": "Pidió legalizar la firma."
+    },
+    "exampleSynonym": {
+      "word": "certificar",
+      "text": "Pidió certificar la firma."
+    }
+  },
+  "round3327-legar-generations": {
+    "definition": "Transmitir algo a otras personas o generaciones.",
+    "synonyms": [
+      "dejar"
+    ],
+    "example": {
+      "word": "legar",
+      "text": "Quiso legar su biblioteca al pueblo."
+    },
+    "exampleSynonym": {
+      "word": "dejar",
+      "text": "Quiso dejar su biblioteca al pueblo."
+    }
+  },
+  "round3328-legitimo-authentic": {
+    "definition": "Auténtico, sin ser falso ni imitado.",
+    "synonyms": [
+      "verdadero"
+    ],
+    "example": {
+      "word": "legítimo",
+      "text": "Era un documento legítimo."
+    },
+    "exampleSynonym": {
+      "word": "verdadero",
+      "text": "Era un documento verdadero."
+    }
+  },
+  "round3328-legitimo-justified": {
+    "definition": "Que tiene una razón válida.",
+    "synonyms": [
+      "justificado"
+    ],
+    "example": {
+      "word": "legítimo",
+      "text": "Era un temor legítimo."
+    },
+    "exampleSynonym": {
+      "word": "justificado",
+      "text": "Era un temor justificado."
+    }
+  },
+  "round3328-legitimar-justify": {
+    "definition": "Dar razones para que una acción parezca justa.",
+    "synonyms": [
+      "justificar"
+    ],
+    "example": {
+      "word": "legitimar",
+      "text": "Intentó legitimar su decisión."
+    },
+    "exampleSynonym": {
+      "word": "justificar",
+      "text": "Intentó justificar su decisión."
+    }
+  },
+  "round3332-lenguado-food": {
+    "definition": "Plato preparado con la carne del lenguado.",
+    "synonyms": [
+      "plato de lenguado"
+    ],
+    "example": {
+      "word": "lenguado",
+      "text": "Pidió un lenguado para comer."
+    },
+    "exampleSynonym": {
+      "word": "plato de lenguado",
+      "text": "Pidió un plato de lenguado para comer."
+    }
+  },
+  "round3333-lenificar-intransitive": {
+    "definition": "Volverse menos intenso o doloroso.",
+    "synonyms": [
+      "suavizarse"
+    ],
+    "example": {
+      "word": "lenificar",
+      "text": "El dolor empezó a lenificarse."
+    },
+    "exampleSynonym": {
+      "word": "suavizarse",
+      "text": "El dolor empezó a suavizarse."
+    }
+  },
+  "round3333-lentecer-intransitive": {
+    "definition": "Volverse más lento.",
+    "synonyms": [
+      "ralentizarse"
+    ],
+    "example": {
+      "word": "lentecer",
+      "text": "El paso empezó a lentecerse."
+    },
+    "exampleSynonym": {
+      "word": "ralentizarse",
+      "text": "El paso empezó a ralentizarse."
+    }
+  },
+  "round3334-lentisco-resin": {
+    "definition": "Resina aromática que se obtiene del lentisco.",
+    "synonyms": [
+      "resina de lentisco"
+    ],
+    "example": {
+      "word": "lentisco",
+      "text": "Compró lentisco para perfumar."
+    },
+    "exampleSynonym": {
+      "word": "resina de lentisco",
+      "text": "Compró resina de lentisco para perfumar."
+    }
+  },
+  "round3336-lepidoptero-adjective": {
+    "definition": "Relacionado con las mariposas y polillas.",
+    "synonyms": [
+      "de mariposas y polillas"
+    ],
+    "example": {
+      "word": "lepidóptero",
+      "text": "Estudió un grupo lepidóptero."
+    },
+    "exampleSynonym": {
+      "word": "de mariposas y polillas",
+      "text": "Estudió un grupo de mariposas y polillas."
+    }
+  },
+  "round3338-lesionar-rights": {
+    "definition": "Perjudicar un derecho o interés.",
+    "synonyms": [
+      "dañar"
+    ],
+    "example": {
+      "word": "lesionar",
+      "text": "La medida puede lesionar sus derechos."
+    },
+    "exampleSynonym": {
+      "word": "dañar",
+      "text": "La medida puede dañar sus derechos."
+    }
+  },
+  "round3339-letania-figurative": {
+    "definition": "Lista larga y repetitiva de quejas o peticiones.",
+    "synonyms": [
+      "lista repetitiva"
+    ],
+    "example": {
+      "word": "letanía",
+      "text": "Escuchó una letanía de quejas."
+    },
+    "exampleSynonym": {
+      "word": "lista repetitiva",
+      "text": "Escuchó una lista repetitiva de quejas."
+    }
+  },
+  "round3340-letrado-lawyer": {
+    "definition": "Abogado o persona experta en leyes.",
+    "synonyms": [
+      "abogado"
+    ],
+    "example": {
+      "word": "letrado",
+      "text": "Consultó al letrado."
+    },
+    "exampleSynonym": {
+      "word": "abogado",
+      "text": "Consultó al abogado."
+    }
+  },
+  "round3340-letra-pequena-hidden-terms": {
+    "definition": "Condiciones importantes de un acuerdo que pasan desapercibidas.",
+    "synonyms": [
+      "condiciones poco visibles"
+    ],
+    "example": {
+      "word": "letra pequeña",
+      "text": "Leyó la letra pequeña del contrato."
+    },
+    "exampleSynonym": {
+      "word": "condiciones poco visibles",
+      "text": "Leyó las condiciones poco visibles del contrato."
+    }
+  },
+  "round3342-levantada-recovery": {
+    "definition": "Vuelta a la actividad después de una enfermedad.",
+    "synonyms": [
+      "recuperación"
+    ],
+    "example": {
+      "word": "levantada",
+      "text": "Celebraron su levantada tras la enfermedad."
+    },
+    "exampleSynonym": {
+      "word": "recuperación",
+      "text": "Celebraron su recuperación tras la enfermedad."
+    }
+  },
+  "round3342-levante-region": {
+    "definition": "Región situada al este de un país o territorio.",
+    "synonyms": [
+      "zona oriental"
+    ],
+    "example": {
+      "word": "levante",
+      "text": "Viajó al levante del país."
+    },
+    "exampleSynonym": {
+      "word": "zona oriental",
+      "text": "Viajó a la zona oriental del país."
+    }
+  },
+  "round3342-levedad-importance": {
+    "definition": "Falta de importancia o gravedad.",
+    "synonyms": [
+      "poca gravedad"
+    ],
+    "example": {
+      "word": "levedad",
+      "text": "Destacó la levedad del problema."
+    },
+    "exampleSynonym": {
+      "word": "poca gravedad",
+      "text": "Destacó la poca gravedad del problema."
+    }
+  },
+  "round3343-lexico-dictionary": {
+    "definition": "Diccionario breve de palabras de una materia.",
+    "synonyms": [
+      "glosario"
+    ],
+    "example": {
+      "word": "léxico",
+      "text": "Consultó el léxico del libro."
+    },
+    "exampleSynonym": {
+      "word": "glosario",
+      "text": "Consultó el glosario del libro."
+    }
+  },
+  "round3344-lia-wine-lees": {
+    "definition": "Residuo que queda en el fondo del vino.",
+    "synonyms": [
+      "poso"
+    ],
+    "example": {
+      "word": "lía",
+      "text": "Retiró la lía del vino."
+    },
+    "exampleSynonym": {
+      "word": "poso",
+      "text": "Retiró el poso del vino."
+    }
+  },
+  "round3344-liar-wrap": {
+    "definition": "Envolver algo con papel u otro material.",
+    "synonyms": [
+      "envolver"
+    ],
+    "example": {
+      "word": "liar",
+      "text": "Decidió liar el paquete."
+    },
+    "exampleSynonym": {
+      "word": "envolver",
+      "text": "Decidió envolver el paquete."
+    }
+  },
+  "round3344-ley-natural": {
+    "definition": "Regla que describe cómo ocurre un fenómeno natural.",
+    "synonyms": [
+      "principio natural"
+    ],
+    "example": {
+      "word": "ley",
+      "text": "Estudió una ley natural."
+    },
+    "exampleSynonym": {
+      "word": "principio natural",
+      "text": "Estudió un principio natural."
+    }
+  },
+  "round3345-libar-sip": {
+    "definition": "Beber algo a pequeños sorbos.",
+    "synonyms": [
+      "sorber"
+    ],
+    "example": {
+      "word": "libar",
+      "text": "Empezó a libar el agua."
+    },
+    "exampleSynonym": {
+      "word": "sorber",
+      "text": "Empezó a sorber el agua."
+    }
+  },
+  "round3345-liberalidad-gift": {
+    "definition": "Acto de dar algo con generosidad.",
+    "synonyms": [
+      "generosidad"
+    ],
+    "example": {
+      "word": "liberalidad",
+      "text": "Agradeció su liberalidad."
+    },
+    "exampleSynonym": {
+      "word": "generosidad",
+      "text": "Agradeció su generosidad."
+    }
+  },
+  "round3346-libertar-moral": {
+    "definition": "Liberar a alguien de una carga moral.",
+    "synonyms": [
+      "liberar"
+    ],
+    "example": {
+      "word": "libertar",
+      "text": "Quiso libertarlo de su culpa."
+    },
+    "exampleSynonym": {
+      "word": "liberar",
+      "text": "Quiso liberarlo de su culpa."
+    }
+  },
+  "round3346-libra-zodiac": {
+    "definition": "Signo del zodiaco representado por una balanza.",
+    "synonyms": [
+      "signo de la balanza"
+    ],
+    "example": {
+      "word": "Libra",
+      "text": "Es del signo Libra."
+    },
+    "exampleSynonym": {
+      "word": "signo de la balanza",
+      "text": "Es del signo de la balanza."
+    }
+  },
+  "round3346-libra-currency": {
+    "definition": "Unidad de moneda usada en varios países.",
+    "synonyms": [
+      "divisa"
+    ],
+    "example": {
+      "word": "libra",
+      "text": "Pagó diez libras."
+    },
+    "exampleSynonym": {
+      "word": "divisa",
+      "text": "Pagó diez unidades monetarias de esa divisa."
+    }
+  },
+  "round3347-librea-animal": {
+    "definition": "Color y aspecto del pelo de un animal.",
+    "synonyms": [
+      "pelaje"
+    ],
+    "example": {
+      "word": "librea",
+      "text": "Observó la librea del ciervo."
+    },
+    "exampleSynonym": {
+      "word": "pelaje",
+      "text": "Observó el pelaje del ciervo."
+    }
+  },
+  "round3347-librepensador-adjective": {
+    "definition": "Que piensa sin seguir una autoridad o doctrina.",
+    "synonyms": [
+      "de pensamiento libre"
+    ],
+    "example": {
+      "word": "librepensador",
+      "text": "Era un autor librepensador."
+    },
+    "exampleSynonym": {
+      "word": "de pensamiento libre",
+      "text": "Era un autor de pensamiento libre."
+    }
+  },
+  "round3347-libresco-author": {
+    "definition": "Que toma sus ideas sobre todo de los libros.",
+    "synonyms": [
+      "muy leído"
+    ],
+    "example": {
+      "word": "libresco",
+      "text": "Era un autor libresco."
+    },
+    "exampleSynonym": {
+      "word": "muy leído",
+      "text": "Era un autor muy leído."
+    }
+  },
+  "round3348-licantropia-medical": {
+    "definition": "Trastorno en que alguien cree haberse convertido en lobo.",
+    "synonyms": [
+      "creencia de ser un lobo"
+    ],
+    "example": {
+      "word": "licantropía",
+      "text": "El libro describe la licantropía."
+    },
+    "exampleSynonym": {
+      "word": "creencia de ser un lobo",
+      "text": "El libro describe la creencia de ser un lobo."
+    }
+  },
+  "round3348-licantropo-adjective": {
+    "definition": "Relacionado con un ser que se convierte en lobo según una leyenda.",
+    "synonyms": [
+      "de hombre lobo"
+    ],
+    "example": {
+      "word": "licántropo",
+      "text": "Leyó un relato licántropo."
+    },
+    "exampleSynonym": {
+      "word": "de hombre lobo",
+      "text": "Leyó un relato de hombre lobo."
+    }
+  },
+  "round3348-licencia-commercial": {
+    "definition": "Permiso para usar una marca o patente con fines comerciales.",
+    "synonyms": [
+      "permiso comercial"
+    ],
+    "example": {
+      "word": "licencia",
+      "text": "Solicitó una licencia comercial."
+    },
+    "exampleSynonym": {
+      "word": "permiso comercial",
+      "text": "Solicitó un permiso comercial."
+    }
+  },
+  "round3348-licencia-abuse": {
+    "definition": "Libertad excesiva para decir o hacer algo.",
+    "synonyms": [
+      "exceso de libertad"
+    ],
+    "example": {
+      "word": "licencia",
+      "text": "Se tomó una licencia excesiva."
+    },
+    "exampleSynonym": {
+      "word": "exceso de libertad",
+      "text": "Se tomó un exceso de libertad."
+    }
+  },
+  "round3348-licencia-degree": {
+    "definition": "Título universitario obtenido al terminar ciertos estudios superiores.",
+    "synonyms": [
+      "título universitario"
+    ],
+    "example": {
+      "word": "licencia",
+      "text": "Obtuvo la licencia de leyes."
+    },
+    "exampleSynonym": {
+      "word": "título universitario",
+      "text": "Obtuvo el título universitario de leyes."
+    }
+  },
+  "round3348-licencia-clergy": {
+    "definition": "Permiso para que un sacerdote celebre misa o predique.",
+    "synonyms": [
+      "permiso religioso"
+    ],
+    "example": {
+      "word": "licencia",
+      "text": "Pidió licencia para predicar."
+    },
+    "exampleSynonym": {
+      "word": "permiso religioso",
+      "text": "Pidió permiso religioso para predicar."
+    }
+  },
+  "round3348-licencia-poetic": {
+    "definition": "Libertad para cambiar reglas del lenguaje en un poema.",
+    "synonyms": [
+      "libertad poética"
+    ],
+    "example": {
+      "word": "licencia",
+      "text": "Usó una licencia poética."
+    },
+    "exampleSynonym": {
+      "word": "libertad poética",
+      "text": "Usó su libertad poética."
+    }
+  },
+  "round3349-licenciado-title": {
+    "definition": "Tratamiento formal de quien tiene una licenciatura.",
+    "synonyms": [
+      "titulado"
+    ],
+    "example": {
+      "word": "licenciado",
+      "text": "Presentaron al licenciado en derecho."
+    },
+    "exampleSynonym": {
+      "word": "titulado",
+      "text": "Presentaron al titulado en derecho."
+    }
+  },
+  "round3349-licenciatura-studies": {
+    "definition": "Estudios universitarios para obtener el grado de licenciado.",
+    "synonyms": [
+      "estudios de licenciatura"
+    ],
+    "example": {
+      "word": "licenciatura",
+      "text": "Terminó la licenciatura en historia."
+    },
+    "exampleSynonym": {
+      "word": "estudios de licenciatura",
+      "text": "Terminó los estudios de licenciatura en historia."
+    }
+  },
+  "round3349-licenciatura-ceremony": {
+    "definition": "Acto en que alguien recibe el grado de licenciado.",
+    "synonyms": [
+      "ceremonia de graduación"
+    ],
+    "example": {
+      "word": "licenciatura",
+      "text": "Asistió a la licenciatura."
+    },
+    "exampleSynonym": {
+      "word": "ceremonia de graduación",
+      "text": "Asistió a la ceremonia de graduación."
+    }
+  },
+  "round3349-licitar-call": {
+    "definition": "Pedir ofertas públicas para contratar una obra o servicio.",
+    "synonyms": [
+      "convocar una licitación"
+    ],
+    "example": {
+      "word": "licitar",
+      "text": "Decidieron licitar la obra."
+    },
+    "exampleSynonym": {
+      "word": "convocar una licitación",
+      "text": "Decidieron convocar una licitación para la obra."
+    }
+  },
+  "round3349-licitar-bid": {
+    "definition": "Presentar una oferta para conseguir un contrato público.",
+    "synonyms": [
+      "presentar una oferta"
+    ],
+    "example": {
+      "word": "licitar",
+      "text": "La empresa quiso licitar la obra."
+    },
+    "exampleSynonym": {
+      "word": "presentar una oferta",
+      "text": "La empresa quiso presentar una oferta para la obra."
+    }
+  },
+  "round3351-liderato-activity": {
+    "definition": "Función de quien dirige un grupo.",
+    "synonyms": [
+      "dirección"
+    ],
+    "example": {
+      "word": "liderato",
+      "text": "Asumió el liderato del grupo."
+    },
+    "exampleSynonym": {
+      "word": "dirección",
+      "text": "Asumió la dirección del grupo."
+    }
+  },
+  "round3351-liderazgo-activity": {
+    "definition": "Capacidad o función de dirigir un grupo.",
+    "synonyms": [
+      "dirección"
+    ],
+    "example": {
+      "word": "liderazgo",
+      "text": "Asumió el liderazgo del equipo."
+    },
+    "exampleSynonym": {
+      "word": "dirección",
+      "text": "Asumió la dirección del equipo."
+    }
+  },
+  "round3351-liderazgo-superiority": {
+    "definition": "Posición superior de una empresa o producto en su sector.",
+    "synonyms": [
+      "posición de cabeza"
+    ],
+    "example": {
+      "word": "liderazgo",
+      "text": "Logró el liderazgo del mercado."
+    },
+    "exampleSynonym": {
+      "word": "posición de cabeza",
+      "text": "Logró la posición de cabeza del mercado."
+    }
+  },
+  "round3353-ligado-writing": {
+    "definition": "Unión de varias letras al escribir.",
+    "synonyms": [
+      "letras unidas"
+    ],
+    "example": {
+      "word": "ligado",
+      "text": "Reconoció el ligado de las letras."
+    },
+    "exampleSynonym": {
+      "word": "letras unidas",
+      "text": "Reconoció las letras unidas."
+    }
+  },
+  "round3353-ligado-music-tie": {
+    "definition": "En música, unión que prolonga una nota sin tocarla otra vez.",
+    "synonyms": [
+      "ligadura"
+    ],
+    "example": {
+      "word": "ligado",
+      "text": "Marcó el ligado en la partitura."
+    },
+    "exampleSynonym": {
+      "word": "ligadura",
+      "text": "Marcó la ligadura en la partitura."
+    }
+  },
+  "round3353-ligado-legato": {
+    "definition": "Modo de tocar notas sin pausas entre ellas.",
+    "synonyms": [
+      "legato"
+    ],
+    "example": {
+      "word": "ligado",
+      "text": "Tocó el pasaje ligado."
+    },
+    "exampleSynonym": {
+      "word": "legato",
+      "text": "Tocó el pasaje en legato."
+    }
+  },
+  "round3354-ligereza-agility": {
+    "definition": "Rapidez y facilidad al moverse.",
+    "synonyms": [
+      "agilidad"
+    ],
+    "example": {
+      "word": "ligereza",
+      "text": "Saltó con ligereza."
+    },
+    "exampleSynonym": {
+      "word": "agilidad",
+      "text": "Saltó con agilidad."
+    }
+  },
+  "round3354-ligereza-fickleness": {
+    "definition": "Cambio frecuente de ideas o conducta.",
+    "synonyms": [
+      "inconstancia"
+    ],
+    "example": {
+      "word": "ligereza",
+      "text": "Criticó su ligereza de carácter."
+    },
+    "exampleSynonym": {
+      "word": "inconstancia",
+      "text": "Criticó su inconstancia de carácter."
+    }
+  },
+  "round3354-ligereza-thoughtless-act": {
+    "definition": "Acto o comentario hecho sin pensarlo bien.",
+    "synonyms": [
+      "imprudencia"
+    ],
+    "example": {
+      "word": "ligereza",
+      "text": "Fue una ligereza decirlo."
+    },
+    "exampleSynonym": {
+      "word": "imprudencia",
+      "text": "Fue una imprudencia decirlo."
+    }
+  },
+  "round3355-ligula-grass": {
+    "definition": "Parte fina que une la hoja al tallo de algunos pastos.",
+    "synonyms": [
+      "unión de la hoja"
+    ],
+    "example": {
+      "word": "lígula",
+      "text": "Observó la lígula del pasto."
+    },
+    "exampleSynonym": {
+      "word": "unión de la hoja",
+      "text": "Observó la unión de la hoja del pasto."
+    }
+  },
+  "round3356-lila-flower": {
+    "definition": "Flor de la planta llamada lila.",
+    "synonyms": [
+      "flor de lila"
+    ],
+    "example": {
+      "word": "lila",
+      "text": "Cortó una lila."
+    },
+    "exampleSynonym": {
+      "word": "flor de lila",
+      "text": "Cortó una flor de lila."
+    }
+  },
+  "round3356-lila-color": {
+    "definition": "Color morado claro parecido al de la flor de lila.",
+    "synonyms": [
+      "morado claro"
+    ],
+    "example": {
+      "word": "lila",
+      "text": "Eligió un vestido lila."
+    },
+    "exampleSynonym": {
+      "word": "morado claro",
+      "text": "Eligió un vestido morado claro."
+    }
+  },
+  "round3356-lilaila-trick": {
+    "definition": "Engaño o truco hecho con astucia.",
+    "synonyms": [
+      "engaño"
+    ],
+    "example": {
+      "word": "lilaila",
+      "text": "Descubrió la lilaila."
+    },
+    "exampleSynonym": {
+      "word": "engaño",
+      "text": "Descubrió el engaño."
+    }
+  },
+  "round3357-limen-knowledge": {
+    "definition": "Primer paso para aprender una materia.",
+    "synonyms": [
+      "inicio"
+    ],
+    "example": {
+      "word": "limen",
+      "text": "Estudió el limen de la materia."
+    },
+    "exampleSynonym": {
+      "word": "inicio",
+      "text": "Estudió el inicio de la materia."
+    }
+  },
+  "round3358-limero-tree": {
+    "definition": "Árbol cítrico que produce limas.",
+    "synonyms": [
+      "árbol de lima"
+    ],
+    "example": {
+      "word": "limero",
+      "text": "Plantó un limero."
+    },
+    "exampleSynonym": {
+      "word": "árbol de lima",
+      "text": "Plantó un árbol de lima."
+    }
+  },
+  "round3358-liminar-threshold": {
+    "definition": "Relacionado con el umbral o la entrada de un lugar.",
+    "synonyms": [
+      "de entrada"
+    ],
+    "example": {
+      "word": "liminar",
+      "text": "Observó la zona liminar."
+    },
+    "exampleSynonym": {
+      "word": "de entrada",
+      "text": "Observó la zona de entrada."
+    }
+  },
+  "round3358-limitador-device": {
+    "definition": "Dispositivo que impide superar un valor fijado.",
+    "synonyms": [
+      "dispositivo limitador"
+    ],
+    "example": {
+      "word": "limitador",
+      "text": "Instaló un limitador de velocidad."
+    },
+    "exampleSynonym": {
+      "word": "dispositivo limitador",
+      "text": "Instaló un dispositivo limitador de velocidad."
+    }
+  },
+  "round3359-limite-end": {
+    "definition": "Fin o término de algo.",
+    "synonyms": [
+      "fin"
+    ],
+    "example": {
+      "word": "límite",
+      "text": "Llegó al límite del terreno."
+    },
+    "exampleSynonym": {
+      "word": "fin",
+      "text": "Llegó al fin del terreno."
+    }
+  },
+  "round3359-limite-deadline": {
+    "definition": "Último momento para cumplir un plazo.",
+    "synonyms": [
+      "fecha límite"
+    ],
+    "example": {
+      "word": "límite",
+      "text": "Se acerca el límite del plazo."
+    },
+    "exampleSynonym": {
+      "word": "fecha límite",
+      "text": "Se acerca la fecha límite del plazo."
+    }
+  },
+  "round3359-limite-extent": {
+    "definition": "Punto máximo de las fuerzas físicas o emocionales.",
+    "synonyms": [
+      "máximo"
+    ],
+    "example": {
+      "word": "límite",
+      "text": "Llegó al límite de sus fuerzas."
+    },
+    "exampleSynonym": {
+      "word": "máximo",
+      "text": "Llegó al máximo de sus fuerzas."
+    }
+  },
+  "round3359-limite-math": {
+    "definition": "Valor al que se acerca una secuencia matemática.",
+    "synonyms": [
+      "valor límite"
+    ],
+    "example": {
+      "word": "límite",
+      "text": "Calculó el límite de la secuencia."
+    },
+    "exampleSynonym": {
+      "word": "valor límite",
+      "text": "Calculó el valor límite de la secuencia."
+    }
+  },
+  "round3359-limon-color": {
+    "definition": "Color amarillo claro parecido al de un limón.",
+    "synonyms": [
+      "amarillo limón"
+    ],
+    "example": {
+      "word": "limón",
+      "text": "Pintó la pared de limón."
+    },
+    "exampleSynonym": {
+      "word": "amarillo limón",
+      "text": "Pintó la pared de amarillo limón."
+    }
+  },
+  "round3359-limon-adjective": {
+    "definition": "De color amarillo claro, como la fruta.",
+    "synonyms": [
+      "amarillo claro"
+    ],
+    "example": {
+      "word": "limón",
+      "text": "Eligió un tono limón."
+    },
+    "exampleSynonym": {
+      "word": "amarillo claro",
+      "text": "Eligió un tono amarillo claro."
+    }
+  },
+  "round3359-limonado-drink": {
+    "definition": "Bebida de agua, azúcar y zumo de limón.",
+    "synonyms": [
+      "limonada"
+    ],
+    "example": {
+      "word": "limonado",
+      "text": "Pidió un limonado."
+    },
+    "exampleSynonym": {
+      "word": "limonada",
+      "text": "Pidió una limonada."
+    }
+  },
+  "round3359-limonero-adjective": {
+    "definition": "Relacionado con el limón o su árbol.",
+    "synonyms": [
+      "del limón"
+    ],
+    "example": {
+      "word": "limonero",
+      "text": "Sintió un aroma limonero."
+    },
+    "exampleSynonym": {
+      "word": "del limón",
+      "text": "Sintió un aroma del limón."
+    }
+  },
+  "round3360-limosidad-teeth": {
+    "definition": "Sarro duro que se forma en los dientes.",
+    "synonyms": [
+      "sarro dental"
+    ],
+    "example": {
+      "word": "limosidad",
+      "text": "El dentista retiró la limosidad."
+    },
+    "exampleSynonym": {
+      "word": "sarro dental",
+      "text": "El dentista retiró el sarro dental."
+    }
+  }
+}

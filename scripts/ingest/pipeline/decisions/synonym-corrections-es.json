@@ -243194,9 +243194,7 @@
   },
   {
     "entry": "round3305-lanzador-baseball",
-    "remove": [
-      "pícher"
-    ],
+    "remove": [],
     "set": {
       "exampleSynonym": {
         "word": "pitcher",
