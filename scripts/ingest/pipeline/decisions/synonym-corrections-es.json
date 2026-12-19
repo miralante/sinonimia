@@ -121428,9 +121428,7 @@
   },
   {
     "entry": "mordida-2",
-    "remove": [
-      "coima"
-    ]
+    "remove": []
   },
   {
     "entry": "mordiente",
@@ -125240,9 +125238,7 @@
   },
   {
     "entry": "nahuatl-related",
-    "remove": [
-      "nahua"
-    ],
+    "remove": [],
     "set": {
       "exampleSynonym": {
         "word": "propio de los pueblos nahuas",
