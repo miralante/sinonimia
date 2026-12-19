@@ -243292,9 +243292,7 @@
   },
   {
     "entry": "round3383-localizacion-film",
-    "remove": [
-      "locación"
-    ]
+    "remove": []
   },
   {
     "entry": "round3385-logica-connection",
