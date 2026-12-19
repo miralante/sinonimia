@@ -258731,9 +258731,7 @@
   },
   {
     "entry": "domador",
-    "remove": [
-      "amansador"
-    ],
+    "remove": [],
     "set": {}
   },
   {
