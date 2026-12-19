@@ -1,0 +1,1402 @@
+{
+  "pulverizar-3": {
+    "definition": "Extender un líquido en gotas muy finas.",
+    "synonyms": [
+      "rociar"
+    ],
+    "example": {
+      "word": "pulverizar",
+      "text": "Quiso pulverizar el agua."
+    },
+    "exampleSynonym": {
+      "word": "rociar",
+      "text": "Quiso rociar el agua."
+    }
+  },
+  "punk-2": {
+    "definition": "Relacionado con el movimiento musical y cultural punk.",
+    "synonyms": [
+      "del punk"
+    ],
+    "example": {
+      "word": "punk",
+      "text": "Escuchó música punk."
+    },
+    "exampleSynonym": {
+      "word": "del punk",
+      "text": "Escuchó música del punk."
+    }
+  },
+  "puntazo-2": {
+    "definition": "Herida causada por el cuerno de un toro.",
+    "synonyms": [
+      "cornada"
+    ],
+    "example": {
+      "word": "puntazo",
+      "text": "El relato menciona un puntazo."
+    },
+    "exampleSynonym": {
+      "word": "cornada",
+      "text": "El relato menciona una cornada."
+    }
+  },
+  "puntazo-3": {
+    "definition": "Comentario indirecto que busca ofender a alguien.",
+    "synonyms": [
+      "insinuación hiriente"
+    ],
+    "example": {
+      "word": "puntazo",
+      "text": "Lanzó un puntazo al rival."
+    },
+    "exampleSynonym": {
+      "word": "insinuación hiriente",
+      "text": "Lanzó una insinuación hiriente al rival."
+    }
+  },
+  "puntazo-4": {
+    "definition": "Golpe dado con la punta del pie.",
+    "synonyms": [
+      "puntapié"
+    ],
+    "example": {
+      "word": "puntazo",
+      "text": "Dio un puntazo al balón."
+    },
+    "exampleSynonym": {
+      "word": "puntapié",
+      "text": "Dio un puntapié al balón."
+    }
+  },
+  "puntillo-2": {
+    "definition": "Signo musical que alarga una nota la mitad de su duración.",
+    "synonyms": [
+      "punto de prolongación"
+    ],
+    "example": {
+      "word": "puntillo",
+      "text": "Estudió el puntillo de la nota."
+    },
+    "exampleSynonym": {
+      "word": "punto de prolongación",
+      "text": "Estudió el punto de prolongación de la nota."
+    }
+  },
+  "puntillosidad-2": {
+    "definition": "Cuidado excesivo por los detalles.",
+    "synonyms": [
+      "minuciosidad"
+    ],
+    "example": {
+      "word": "puntillosidad",
+      "text": "Revisó el texto con puntillosidad."
+    },
+    "exampleSynonym": {
+      "word": "minuciosidad",
+      "text": "Revisó el texto con minuciosidad."
+    }
+  },
+  "punto-ciego-2": {
+    "definition": "Zona alrededor de un vehículo que el conductor no ve.",
+    "synonyms": [
+      "zona sin visibilidad"
+    ],
+    "example": {
+      "word": "punto ciego",
+      "text": "Miró su punto ciego."
+    },
+    "exampleSynonym": {
+      "word": "zona sin visibilidad",
+      "text": "Miró la zona sin visibilidad."
+    }
+  },
+  "punto-de-referencia-2": {
+    "definition": "Dato o regla que permite comparar un resultado.",
+    "synonyms": [
+      "referencia"
+    ],
+    "example": {
+      "word": "punto de referencia",
+      "text": "Usó la cifra como punto de referencia."
+    },
+    "exampleSynonym": {
+      "word": "referencia",
+      "text": "Usó la cifra como referencia."
+    }
+  },
+  "punzante-2": {
+    "definition": "Que causa un dolor agudo y breve.",
+    "synonyms": [
+      "agudo"
+    ],
+    "example": {
+      "word": "punzante",
+      "text": "Sintió un dolor punzante."
+    },
+    "exampleSynonym": {
+      "word": "agudo",
+      "text": "Sintió un dolor agudo."
+    }
+  },
+  "punzar-2": {
+    "definition": "Ofender a alguien con palabras hirientes.",
+    "synonyms": [
+      "herir"
+    ],
+    "example": {
+      "word": "punzar",
+      "text": "Quiso punzar al rival con sus palabras."
+    },
+    "exampleSynonym": {
+      "word": "herir",
+      "text": "Quiso herir al rival con sus palabras."
+    }
+  },
+  "punzar-3": {
+    "definition": "Volver el dolor de forma aguda por momentos.",
+    "synonyms": [
+      "doler intensamente"
+    ],
+    "example": {
+      "word": "punzar",
+      "text": "El dolor podía punzar de nuevo."
+    },
+    "exampleSynonym": {
+      "word": "doler intensamente",
+      "text": "Podía doler intensamente de nuevo."
+    }
+  },
+  "punzar-4": {
+    "definition": "Hacer sentir dolor o tristeza por dentro.",
+    "synonyms": [
+      "atormentar"
+    ],
+    "example": {
+      "word": "punzar",
+      "text": "El recuerdo pudo punzarlo."
+    },
+    "exampleSynonym": {
+      "word": "atormentar",
+      "text": "El recuerdo pudo atormentarlo."
+    }
+  },
+  "punalada-3": {
+    "definition": "Pena muy grande que aparece de repente.",
+    "synonyms": [
+      "dolor repentino"
+    ],
+    "example": {
+      "word": "puñalada",
+      "text": "Sintió una puñalada al oírlo."
+    },
+    "exampleSynonym": {
+      "word": "dolor repentino",
+      "text": "Sintió un dolor repentino al oírlo."
+    }
+  },
+  "pupilar-2": {
+    "definition": "Relacionado con una persona menor bajo tutela.",
+    "synonyms": [
+      "de tutela"
+    ],
+    "example": {
+      "word": "pupilar",
+      "text": "Revisó el asunto pupilar."
+    },
+    "exampleSynonym": {
+      "word": "de tutela",
+      "text": "Revisó el asunto de tutela."
+    }
+  },
+  "purgante-2": {
+    "definition": "Dicho de un medicamento, que ayuda a evacuar el intestino.",
+    "synonyms": [
+      "laxante"
+    ],
+    "example": {
+      "word": "purgante",
+      "text": "El texto cita un purgante."
+    },
+    "exampleSynonym": {
+      "word": "laxante",
+      "text": "El texto cita un laxante."
+    }
+  },
+  "purificador-2": {
+    "definition": "Que elimina impurezas de una sustancia.",
+    "synonyms": [
+      "que limpia"
+    ],
+    "example": {
+      "word": "purificador",
+      "text": "Usó un filtro purificador."
+    },
+    "exampleSynonym": {
+      "word": "que limpia",
+      "text": "Usó un filtro que limpia el agua."
+    }
+  },
+  "purificar-2": {
+    "definition": "Quitar lo que se considera malo de una persona o idea.",
+    "synonyms": [
+      "depurar"
+    ],
+    "example": {
+      "word": "purificar",
+      "text": "Quiso purificar sus ideas."
+    },
+    "exampleSynonym": {
+      "word": "depurar",
+      "text": "Quiso depurar sus ideas."
+    }
+  },
+  "purismo-2": {
+    "definition": "Estilo artístico que usa formas simples y claras.",
+    "synonyms": [
+      "estilo de formas simples"
+    ],
+    "example": {
+      "word": "purismo",
+      "text": "Estudió el purismo."
+    },
+    "exampleSynonym": {
+      "word": "estilo de formas simples",
+      "text": "Estudió ese estilo de formas simples."
+    }
+  },
+  "puritano-2": {
+    "definition": "Seguidor del puritanismo inglés de los siglos XVI y XVII.",
+    "synonyms": [
+      "puritano inglés"
+    ],
+    "example": {
+      "word": "puritano",
+      "text": "El libro cita a un puritano."
+    },
+    "exampleSynonym": {
+      "word": "puritano inglés",
+      "text": "El libro cita a un puritano inglés."
+    }
+  },
+  "purpura-2": {
+    "definition": "Tinte antiguo extraído de ciertos caracoles marinos.",
+    "synonyms": [
+      "tinte de caracoles marinos"
+    ],
+    "example": {
+      "word": "púrpura",
+      "text": "Estudió la púrpura antigua."
+    },
+    "exampleSynonym": {
+      "word": "tinte de caracoles marinos",
+      "text": "Estudió el tinte de caracoles marinos antiguo."
+    }
+  },
+  "purpura-3": {
+    "definition": "Dignidad o cargo de cardenal en la Iglesia católica.",
+    "synonyms": [
+      "cardenalato"
+    ],
+    "example": {
+      "word": "púrpura",
+      "text": "Recibió la púrpura."
+    },
+    "exampleSynonym": {
+      "word": "cardenalato",
+      "text": "Recibió el cardenalato."
+    }
+  },
+  "cardenal-2": {
+    "definition": "Mancha oscura que queda en la piel tras un golpe.",
+    "synonyms": [
+      "moretón"
+    ],
+    "example": {
+      "word": "cardenal",
+      "text": "Tenía un cardenal en el brazo."
+    },
+    "exampleSynonym": {
+      "word": "moretón",
+      "text": "Tenía un moretón en el brazo."
+    }
+  },
+  "purpura-4": {
+    "definition": "Trastorno que causa manchas bajo la piel por sangrado.",
+    "synonyms": [
+      "trastorno de sangrado"
+    ],
+    "example": {
+      "word": "púrpura",
+      "text": "El informe menciona la púrpura."
+    },
+    "exampleSynonym": {
+      "word": "trastorno de sangrado",
+      "text": "El informe menciona ese trastorno de sangrado."
+    }
+  },
+  "puyazo-2": {
+    "definition": "Comentario hiriente dirigido contra otra persona.",
+    "synonyms": [
+      "indirecta hiriente"
+    ],
+    "example": {
+      "word": "puyazo",
+      "text": "Lanzó un puyazo al vecino."
+    },
+    "exampleSynonym": {
+      "word": "indirecta hiriente",
+      "text": "Lanzó una indirecta hiriente al vecino."
+    }
+  },
+  "resquebrajar-2": {
+    "definition": "Abrirse grietas en una superficie.",
+    "synonyms": [
+      "agrietarse"
+    ],
+    "example": {
+      "word": "resquebrajar",
+      "text": "La pared empezó a resquebrajarse."
+    },
+    "exampleSynonym": {
+      "word": "agrietarse",
+      "text": "La pared empezó a agrietarse."
+    }
+  },
+  "quebrantar-2": {
+    "definition": "Debilitar la fuerza, la salud o el ánimo.",
+    "synonyms": [
+      "debilitar"
+    ],
+    "example": {
+      "word": "quebrantar",
+      "text": "La enfermedad pudo quebrantarlo."
+    },
+    "exampleSynonym": {
+      "word": "debilitar",
+      "text": "La enfermedad pudo debilitarlo."
+    }
+  },
+  "quebrantar-3": {
+    "definition": "Vencer la resistencia de una persona.",
+    "synonyms": [
+      "vencer"
+    ],
+    "example": {
+      "word": "quebrantar",
+      "text": "Quiso quebrantar su resistencia."
+    },
+    "exampleSynonym": {
+      "word": "vencer",
+      "text": "Quiso vencer su resistencia."
+    }
+  },
+  "quebrar-2": {
+    "definition": "Interrumpir o arruinar una actividad o plan.",
+    "synonyms": [
+      "arruinar"
+    ],
+    "example": {
+      "word": "quebrar",
+      "text": "La crisis pudo quebrar el proyecto."
+    },
+    "exampleSynonym": {
+      "word": "arruinar",
+      "text": "La crisis pudo arruinar el proyecto."
+    }
+  },
+  "quemado-2": {
+    "definition": "Muy cansado tras mucho trabajo o esfuerzo.",
+    "synonyms": [
+      "agotado"
+    ],
+    "example": {
+      "word": "quemado",
+      "text": "Terminó quemado tras la jornada."
+    },
+    "exampleSynonym": {
+      "word": "agotado",
+      "text": "Terminó agotado tras la jornada."
+    }
+  },
+  "quemado-3": {
+    "definition": "Desacreditado por una actuación pasada.",
+    "synonyms": [
+      "desprestigiado"
+    ],
+    "example": {
+      "word": "quemado",
+      "text": "El candidato quedó quemado."
+    },
+    "exampleSynonym": {
+      "word": "desprestigiado",
+      "text": "El candidato quedó desprestigiado."
+    }
+  },
+  "quemarropa-2": {
+    "definition": "De forma directa y brusca al hablar. Se usa en «a quemarropa».",
+    "synonyms": [
+      "sin rodeos"
+    ],
+    "example": {
+      "word": "quemarropa",
+      "text": "Preguntó a quemarropa."
+    },
+    "exampleSynonym": {
+      "word": "sin rodeos",
+      "text": "Preguntó sin rodeos."
+    }
+  },
+  "querubin-2": {
+    "definition": "Persona de gran belleza, comparada con un ángel.",
+    "synonyms": [
+      "ángel"
+    ],
+    "example": {
+      "word": "querubín",
+      "text": "El poema lo llama querubín."
+    },
+    "exampleSynonym": {
+      "word": "ángel",
+      "text": "El poema lo llama ángel."
+    }
+  },
+  "quiebra-2": {
+    "definition": "Situación de una empresa que no puede pagar sus deudas.",
+    "synonyms": [
+      "insolvencia"
+    ],
+    "example": {
+      "word": "quiebra",
+      "text": "La empresa sufrió una quiebra."
+    },
+    "exampleSynonym": {
+      "word": "insolvencia",
+      "text": "La empresa sufrió una insolvencia."
+    }
+  },
+  "quiebra-3": {
+    "definition": "Proceso judicial para repartir los bienes de un deudor.",
+    "synonyms": [
+      "proceso de insolvencia"
+    ],
+    "example": {
+      "word": "quiebra",
+      "text": "El juez examinó la quiebra."
+    },
+    "exampleSynonym": {
+      "word": "proceso de insolvencia",
+      "text": "El juez examinó el proceso de insolvencia."
+    }
+  },
+  "quietismo-2": {
+    "definition": "Doctrina religiosa que busca la unión con Dios mediante la contemplación pasiva.",
+    "synonyms": [
+      "doctrina contemplativa"
+    ],
+    "example": {
+      "word": "quietismo",
+      "text": "Estudió el quietismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina contemplativa",
+      "text": "Estudió esa doctrina contemplativa."
+    }
+  },
+  "quilatar-2": {
+    "definition": "Examinar con rigor el mérito o la verdad de algo.",
+    "synonyms": [
+      "valorar"
+    ],
+    "example": {
+      "word": "quilatar",
+      "text": "Quiso quilatar sus méritos."
+    },
+    "exampleSynonym": {
+      "word": "valorar",
+      "text": "Quiso valorar sus méritos."
+    }
+  },
+  "quilatar-3": {
+    "definition": "Analizar algo con detalle y precisión.",
+    "synonyms": [
+      "examinar"
+    ],
+    "example": {
+      "word": "quilatar",
+      "text": "Quiso quilatar la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "examinar",
+      "text": "Quiso examinar la propuesta."
+    }
+  },
+  "quilatar-4": {
+    "definition": "Separar impurezas para purificar una sustancia.",
+    "synonyms": [
+      "purificar"
+    ],
+    "example": {
+      "word": "quilatar",
+      "text": "Quiso quilatar el metal."
+    },
+    "exampleSynonym": {
+      "word": "purificar",
+      "text": "Quiso purificar el metal."
+    }
+  },
+  "quilate-2": {
+    "definition": "Medida de la cantidad de oro puro en una aleación.",
+    "synonyms": [
+      "medida de pureza del oro"
+    ],
+    "example": {
+      "word": "quilate",
+      "text": "Midió los quilates del oro."
+    },
+    "exampleSynonym": {
+      "word": "medida de pureza del oro",
+      "text": "Estudió la medida de pureza del oro."
+    }
+  },
+  "quilate-3": {
+    "definition": "Grado de perfección o valor de algo no material.",
+    "synonyms": [
+      "valor"
+    ],
+    "example": {
+      "word": "quilate",
+      "text": "Reconoció sus quilates como artista."
+    },
+    "exampleSynonym": {
+      "word": "valor",
+      "text": "Reconoció su valor como artista."
+    }
+  },
+  "quimioterapia-2": {
+    "definition": "Tratamiento del cáncer mediante medicamentos.",
+    "synonyms": [
+      "tratamiento con medicamentos"
+    ],
+    "example": {
+      "word": "quimioterapia",
+      "text": "Recibió quimioterapia."
+    },
+    "exampleSynonym": {
+      "word": "tratamiento con medicamentos",
+      "text": "Recibió tratamiento con medicamentos contra el cáncer."
+    }
+  },
+  "quina-2": {
+    "definition": "Bebida hecha con corteza de quino y otras sustancias.",
+    "synonyms": [
+      "bebida de quina"
+    ],
+    "example": {
+      "word": "quina",
+      "text": "Sirvió una quina."
+    },
+    "exampleSynonym": {
+      "word": "bebida de quina",
+      "text": "Sirvió una bebida de quina."
+    }
+  },
+  "quincalleria-2": {
+    "definition": "Comercio de pequeños objetos de metal y poco valor.",
+    "synonyms": [
+      "tienda de objetos de metal"
+    ],
+    "example": {
+      "word": "quincallería",
+      "text": "Abrió una quincallería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de objetos de metal",
+      "text": "Abrió una tienda de objetos de metal."
+    }
+  },
+  "quindenial-2": {
+    "definition": "Que dura quince años.",
+    "synonyms": [
+      "de quince años"
+    ],
+    "example": {
+      "word": "quindenial",
+      "text": "Habló de un periodo quindenial."
+    },
+    "exampleSynonym": {
+      "word": "de quince años",
+      "text": "Habló de un periodo de quince años."
+    }
+  },
+  "quinquenal-2": {
+    "definition": "Que dura cinco años.",
+    "synonyms": [
+      "de cinco años"
+    ],
+    "example": {
+      "word": "quinquenal",
+      "text": "Aprobó un plan quinquenal."
+    },
+    "exampleSynonym": {
+      "word": "de cinco años",
+      "text": "Aprobó un plan de cinco años."
+    }
+  },
+  "quinquenio-2": {
+    "definition": "Aumento salarial por cada cinco años de servicio.",
+    "synonyms": [
+      "aumento por antigüedad"
+    ],
+    "example": {
+      "word": "quinquenio",
+      "text": "Recibió un quinquenio."
+    },
+    "exampleSynonym": {
+      "word": "aumento por antigüedad",
+      "text": "Recibió un aumento por antigüedad."
+    }
+  },
+  "quintilla-2": {
+    "definition": "Poema de cinco versos con dos rimas distintas.",
+    "synonyms": [
+      "poema de cinco versos"
+    ],
+    "example": {
+      "word": "quintilla",
+      "text": "Leyó una quintilla."
+    },
+    "exampleSynonym": {
+      "word": "poema de cinco versos",
+      "text": "Leyó un poema de cinco versos."
+    }
+  },
+  "quintuplicar-2": {
+    "definition": "Tener cinco veces la cantidad de otra cosa.",
+    "synonyms": [
+      "multiplicar por cinco"
+    ],
+    "example": {
+      "word": "quintuplicar",
+      "text": "El gasto pudo quintuplicar la cifra inicial."
+    },
+    "exampleSynonym": {
+      "word": "multiplicar por cinco",
+      "text": "El gasto pudo multiplicar por cinco la cifra inicial."
+    }
+  },
+  "quinon-2": {
+    "definition": "Porción de tierra de cultivo asignada a alguien.",
+    "synonyms": [
+      "parcela"
+    ],
+    "example": {
+      "word": "quiñón",
+      "text": "Recibió un quiñón."
+    },
+    "exampleSynonym": {
+      "word": "parcela",
+      "text": "Recibió una parcela."
+    }
+  },
+  "quisquilla-2": {
+    "definition": "Crustáceo marino pequeño que se come.",
+    "synonyms": [
+      "camarón pequeño"
+    ],
+    "example": {
+      "word": "quisquilla",
+      "text": "Comió una quisquilla."
+    },
+    "exampleSynonym": {
+      "word": "camarón pequeño",
+      "text": "Comió un camarón pequeño."
+    }
+  },
+  "quistarse-2": {
+    "definition": "Llevarse bien con otras personas.",
+    "synonyms": [
+      "entenderse"
+    ],
+    "example": {
+      "word": "quistarse",
+      "text": "Pudo quistarse con sus vecinos."
+    },
+    "exampleSynonym": {
+      "word": "entenderse",
+      "text": "Pudo entenderse con sus vecinos."
+    }
+  },
+  "quiste-2": {
+    "definition": "Cubierta cerrada que aísla un organismo diminuto.",
+    "synonyms": [
+      "cubierta protectora"
+    ],
+    "example": {
+      "word": "quiste",
+      "text": "Estudió el quiste del organismo."
+    },
+    "exampleSynonym": {
+      "word": "cubierta protectora",
+      "text": "Estudió su cubierta protectora."
+    }
+  },
+  "quiste-3": {
+    "definition": "Organismo diminuto encerrado en una cubierta protectora.",
+    "synonyms": [
+      "organismo enquistado"
+    ],
+    "example": {
+      "word": "quiste",
+      "text": "Observó un quiste."
+    },
+    "exampleSynonym": {
+      "word": "organismo enquistado",
+      "text": "Observó un organismo enquistado."
+    }
+  },
+  "quitamiedos-2": {
+    "definition": "Barandilla que ayuda a evitar caídas en lugares altos.",
+    "synonyms": [
+      "barrera protectora"
+    ],
+    "example": {
+      "word": "quitamiedos",
+      "text": "Revisó el quitamiedos del puente."
+    },
+    "exampleSynonym": {
+      "word": "barrera protectora",
+      "text": "Revisó la barrera protectora del puente."
+    }
+  },
+  "round2905-guardarropia-theater": {
+    "definition": "Sala donde se guardan los trajes de teatro.",
+    "synonyms": [
+      "sala de vestuario"
+    ],
+    "example": {
+      "word": "guardarropía",
+      "text": "Entró en la guardarropía."
+    },
+    "exampleSynonym": {
+      "word": "sala de vestuario",
+      "text": "Entró en la sala de vestuario."
+    }
+  },
+  "round2907-guarida-hidden": {
+    "definition": "Lugar oculto donde alguien se refugia.",
+    "synonyms": [
+      "escondite"
+    ],
+    "example": {
+      "word": "guarida",
+      "text": "Volvió a su guarida."
+    },
+    "exampleSynonym": {
+      "word": "escondite",
+      "text": "Volvió a su escondite."
+    }
+  },
+  "round2911-guatazo-failure": {
+    "definition": "Fracaso o resultado muy malo.",
+    "synonyms": [
+      "fracaso"
+    ],
+    "example": {
+      "word": "guatazo",
+      "text": "La película fue un guatazo."
+    },
+    "exampleSynonym": {
+      "word": "fracaso",
+      "text": "La película fue un fracaso."
+    }
+  },
+  "round2916-gueto-social": {
+    "definition": "Zona donde se obliga a vivir separada a una comunidad.",
+    "synonyms": [
+      "barrio segregado"
+    ],
+    "example": {
+      "word": "gueto",
+      "text": "El libro describe el gueto."
+    },
+    "exampleSynonym": {
+      "word": "barrio segregado",
+      "text": "El libro describe el barrio segregado."
+    }
+  },
+  "round2930-gutural-speech-sound": {
+    "definition": "Sonido que se forma en la parte posterior de la boca.",
+    "synonyms": [
+      "sonido de garganta"
+    ],
+    "example": {
+      "word": "gutural",
+      "text": "Pronunció un gutural."
+    },
+    "exampleSynonym": {
+      "word": "sonido de garganta",
+      "text": "Pronunció un sonido de garganta."
+    }
+  },
+  "round2930-gutural-speech-letter": {
+    "definition": "Letra que representa un sonido formado atrás en la boca.",
+    "synonyms": [
+      "letra de sonido gutural"
+    ],
+    "example": {
+      "word": "gutural",
+      "text": "Estudió una gutural."
+    },
+    "exampleSynonym": {
+      "word": "letra de sonido gutural",
+      "text": "Estudió una letra de sonido gutural."
+    }
+  },
+  "round2931-habeas-corpus-proceeding": {
+    "definition": "Procedimiento para que un juez revise si una detención es legal.",
+    "synonyms": [
+      "revisión judicial de la detención"
+    ],
+    "example": {
+      "word": "habeas corpus",
+      "text": "Solicitó el habeas corpus."
+    },
+    "exampleSynonym": {
+      "word": "revisión judicial de la detención",
+      "text": "Solicitó la revisión judicial de la detención."
+    }
+  },
+  "round2932-habilitacion-adaptation": {
+    "definition": "Preparación de un espacio para darle un uso concreto.",
+    "synonyms": [
+      "adaptación"
+    ],
+    "example": {
+      "word": "habilitación",
+      "text": "Terminó la habilitación del local."
+    },
+    "exampleSynonym": {
+      "word": "adaptación",
+      "text": "Terminó la adaptación del local."
+    }
+  },
+  "round2932-habilitar-authorize": {
+    "definition": "Dar permiso oficial para realizar una actividad.",
+    "synonyms": [
+      "autorizar"
+    ],
+    "example": {
+      "word": "habilitar",
+      "text": "Decidieron habilitar el servicio."
+    },
+    "exampleSynonym": {
+      "word": "autorizar",
+      "text": "Decidieron autorizar el servicio."
+    }
+  },
+  "round2932-habilitar-activate": {
+    "definition": "Poner un servicio en funcionamiento.",
+    "synonyms": [
+      "activar"
+    ],
+    "example": {
+      "word": "habilitar",
+      "text": "Quiso habilitar la cuenta."
+    },
+    "exampleSynonym": {
+      "word": "activar",
+      "text": "Quiso activar la cuenta."
+    }
+  },
+  "round2933-habitualidad-legal": {
+    "definition": "Repetición de conductas delictivas con posibles efectos legales.",
+    "synonyms": [
+      "repetición de delitos"
+    ],
+    "example": {
+      "word": "habitualidad",
+      "text": "El juez examinó la habitualidad."
+    },
+    "exampleSynonym": {
+      "word": "repetición de delitos",
+      "text": "El juez examinó la repetición de delitos."
+    }
+  },
+  "round2937-hacinado-piled": {
+    "definition": "Colocado en un montón, apretado con otras cosas.",
+    "synonyms": [
+      "amontonado"
+    ],
+    "example": {
+      "word": "hacinado",
+      "text": "El material estaba hacinado."
+    },
+    "exampleSynonym": {
+      "word": "amontonado",
+      "text": "El material estaba amontonado."
+    }
+  },
+  "round2937-hacinar-people": {
+    "definition": "Meter a muchas personas en un espacio demasiado pequeño.",
+    "synonyms": [
+      "apiñar"
+    ],
+    "example": {
+      "word": "hacinar",
+      "text": "No debían hacinar a los viajeros."
+    },
+    "exampleSynonym": {
+      "word": "apiñar",
+      "text": "No debían apiñar a los viajeros."
+    }
+  },
+  "round2938-hagiografia-biography": {
+    "definition": "Relato de la vida de una persona santa.",
+    "synonyms": [
+      "vida de un santo"
+    ],
+    "example": {
+      "word": "hagiografía",
+      "text": "Leyó una hagiografía."
+    },
+    "exampleSynonym": {
+      "word": "vida de un santo",
+      "text": "Leyó la vida de un santo."
+    }
+  },
+  "round2938-haiga-car": {
+    "definition": "Automóvil grande, lujoso y ostentoso. Se usa de manera despectiva.",
+    "synonyms": [
+      "coche ostentoso"
+    ],
+    "example": {
+      "word": "haiga",
+      "text": "Llegó en un haiga."
+    },
+    "exampleSynonym": {
+      "word": "coche ostentoso",
+      "text": "Llegó en un coche ostentoso."
+    }
+  },
+  "round2941-halo-sacred-art": {
+    "definition": "Anillo de luz alrededor de la cabeza de una figura sagrada.",
+    "synonyms": [
+      "aureola"
+    ],
+    "example": {
+      "word": "halo",
+      "text": "El cuadro muestra un halo."
+    },
+    "exampleSynonym": {
+      "word": "aureola",
+      "text": "El cuadro muestra una aureola."
+    }
+  },
+  "round2953-hechizar-fascinate": {
+    "definition": "Atraer mucho la atención o el interés de alguien.",
+    "synonyms": [
+      "fascinar"
+    ],
+    "example": {
+      "word": "hechizar",
+      "text": "La música pudo hechizarlo."
+    },
+    "exampleSynonym": {
+      "word": "fascinar",
+      "text": "La música pudo fascinarlo."
+    }
+  },
+  "round2955-hegira-era": {
+    "definition": "Huida de Mahoma de La Meca a Medina. Marca el inicio del calendario islámico.",
+    "synonyms": [
+      "inicio del calendario islámico"
+    ],
+    "example": {
+      "word": "hégira",
+      "text": "Estudió la hégira."
+    },
+    "exampleSynonym": {
+      "word": "inicio del calendario islámico",
+      "text": "Estudió el inicio del calendario islámico."
+    }
+  },
+  "round2958-heliography-photo": {
+    "definition": "Antiguo proceso para crear imágenes con la luz del sol.",
+    "synonyms": [
+      "proceso fotográfico solar"
+    ],
+    "example": {
+      "word": "heliografía",
+      "text": "Estudió la heliografía."
+    },
+    "exampleSynonym": {
+      "word": "proceso fotográfico solar",
+      "text": "Estudió ese proceso fotográfico solar."
+    }
+  },
+  "round2961-hemiciclo-room": {
+    "definition": "Sala semicircular con filas de asientos.",
+    "synonyms": [
+      "sala semicircular"
+    ],
+    "example": {
+      "word": "hemiciclo",
+      "text": "Entró en el hemiciclo."
+    },
+    "exampleSynonym": {
+      "word": "sala semicircular",
+      "text": "Entró en la sala semicircular."
+    }
+  },
+  "round2961-hemisferio-geometry": {
+    "definition": "Cada mitad de una esfera.",
+    "synonyms": [
+      "mitad de esfera"
+    ],
+    "example": {
+      "word": "hemisferio",
+      "text": "Dibujó un hemisferio."
+    },
+    "exampleSynonym": {
+      "word": "mitad de esfera",
+      "text": "Dibujó una mitad de esfera."
+    }
+  },
+  "round2961-hemisferio-brain": {
+    "definition": "Cada mitad del cerebro.",
+    "synonyms": [
+      "mitad cerebral"
+    ],
+    "example": {
+      "word": "hemisferio",
+      "text": "Estudió el hemisferio izquierdo."
+    },
+    "exampleSynonym": {
+      "word": "mitad cerebral",
+      "text": "Estudió la mitad cerebral izquierda."
+    }
+  },
+  "round2963-hemorroides-normal": {
+    "definition": "Vasos sanguíneos normales del recto y alrededor del ano.",
+    "synonyms": [
+      "vasos sanguíneos rectales"
+    ],
+    "example": {
+      "word": "hemorroides",
+      "text": "El médico explicó las hemorroides."
+    },
+    "exampleSynonym": {
+      "word": "vasos sanguíneos rectales",
+      "text": "El médico explicó esos vasos sanguíneos rectales."
+    }
+  },
+  "round2969-herculeo-strength": {
+    "definition": "Muy fuerte y musculoso.",
+    "synonyms": [
+      "fornido"
+    ],
+    "example": {
+      "word": "hercúleo",
+      "text": "Describió un hombre hercúleo."
+    },
+    "exampleSynonym": {
+      "word": "fornido",
+      "text": "Describió un hombre fornido."
+    }
+  },
+  "round2971-hermanar-people": {
+    "definition": "Crear amistad y cooperación entre personas.",
+    "synonyms": [
+      "unir"
+    ],
+    "example": {
+      "word": "hermanar",
+      "text": "Quiso hermanar a los vecinos."
+    },
+    "exampleSynonym": {
+      "word": "unir",
+      "text": "Quiso unir a los vecinos."
+    }
+  },
+  "round2971-hermanar-towns": {
+    "definition": "Establecer una relación de cooperación entre municipios.",
+    "synonyms": [
+      "vincular"
+    ],
+    "example": {
+      "word": "hermanar",
+      "text": "Decidieron hermanar las ciudades."
+    },
+    "exampleSynonym": {
+      "word": "vincular",
+      "text": "Decidieron vincular las ciudades."
+    }
+  },
+  "round2971-hermandad-bond": {
+    "definition": "Unión cercana entre personas que se apoyan.",
+    "synonyms": [
+      "fraternidad"
+    ],
+    "example": {
+      "word": "hermandad",
+      "text": "Celebró la hermandad del grupo."
+    },
+    "exampleSynonym": {
+      "word": "fraternidad",
+      "text": "Celebró la fraternidad del grupo."
+    }
+  },
+  "round2972-hermeneutica-theory": {
+    "definition": "Estudio de cómo interpretar los textos.",
+    "synonyms": [
+      "interpretación de textos"
+    ],
+    "example": {
+      "word": "hermenéutica",
+      "text": "Estudió hermenéutica."
+    },
+    "exampleSynonym": {
+      "word": "interpretación de textos",
+      "text": "Estudió la interpretación de textos."
+    }
+  },
+  "round2972-hermetico-figurative": {
+    "definition": "Difícil de entender por la forma oscura de expresarse.",
+    "synonyms": [
+      "incomprensible"
+    ],
+    "example": {
+      "word": "hermético",
+      "text": "Escribió un texto hermético."
+    },
+    "exampleSynonym": {
+      "word": "incomprensible",
+      "text": "Escribió un texto incomprensible."
+    }
+  },
+  "round2972-hermetico-doctrine": {
+    "definition": "Relacionado con la doctrina atribuida a Hermes Trismegisto.",
+    "synonyms": [
+      "del hermetismo"
+    ],
+    "example": {
+      "word": "hermético",
+      "text": "Leyó un texto hermético."
+    },
+    "exampleSynonym": {
+      "word": "del hermetismo",
+      "text": "Leyó un texto del hermetismo."
+    }
+  },
+  "round2972-hermetismo-doctrine": {
+    "definition": "Doctrina religiosa y filosófica atribuida a Hermes Trismegisto.",
+    "synonyms": [
+      "doctrina de Hermes"
+    ],
+    "example": {
+      "word": "hermetismo",
+      "text": "Estudió el hermetismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina de Hermes",
+      "text": "Estudió la doctrina de Hermes."
+    }
+  },
+  "round2972-hermetizar-figurative": {
+    "definition": "Hacer que un texto o una idea resulte difícil de entender.",
+    "synonyms": [
+      "oscurecer"
+    ],
+    "example": {
+      "word": "hermetizar",
+      "text": "Quiso hermetizar el texto."
+    },
+    "exampleSynonym": {
+      "word": "oscurecer",
+      "text": "Quiso oscurecer el texto."
+    }
+  },
+  "round2973-heroina-person": {
+    "definition": "Mujer admirada por su valentía o sus logros.",
+    "synonyms": [
+      "mujer heroica"
+    ],
+    "example": {
+      "word": "heroína",
+      "text": "El libro presenta a una heroína."
+    },
+    "exampleSynonym": {
+      "word": "mujer heroica",
+      "text": "El libro presenta a una mujer heroica."
+    }
+  },
+  "round2975-herreria-trade": {
+    "definition": "Oficio de trabajar y dar forma al hierro.",
+    "synonyms": [
+      "oficio de herrero"
+    ],
+    "example": {
+      "word": "herrería",
+      "text": "Aprendió herrería."
+    },
+    "exampleSynonym": {
+      "word": "oficio de herrero",
+      "text": "Aprendió el oficio de herrero."
+    }
+  },
+  "round2975-herreria-store": {
+    "definition": "Tienda de herramientas y objetos de hierro.",
+    "synonyms": [
+      "tienda de herramientas"
+    ],
+    "example": {
+      "word": "herrería",
+      "text": "Entró en la herrería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de herramientas",
+      "text": "Entró en la tienda de herramientas."
+    }
+  },
+  "round2977-herrumbre-taste": {
+    "definition": "Sabor a hierro que puede adquirir el agua.",
+    "synonyms": [
+      "sabor metálico"
+    ],
+    "example": {
+      "word": "herrumbre",
+      "text": "Notó herrumbre en el agua."
+    },
+    "exampleSynonym": {
+      "word": "sabor metálico",
+      "text": "Notó un sabor metálico en el agua."
+    }
+  },
+  "round2977-herrumbroso-color": {
+    "definition": "Amarillo rojizo, parecido al óxido.",
+    "synonyms": [
+      "de color óxido"
+    ],
+    "example": {
+      "word": "herrumbroso",
+      "text": "Vio un tono herrumbroso."
+    },
+    "exampleSynonym": {
+      "word": "de color óxido",
+      "text": "Vio un tono de color óxido."
+    }
+  },
+  "round2977-hervidero-crowd": {
+    "definition": "Lugar lleno de personas o animales en movimiento.",
+    "synonyms": [
+      "lugar bullicioso"
+    ],
+    "example": {
+      "word": "hervidero",
+      "text": "La plaza era un hervidero."
+    },
+    "exampleSynonym": {
+      "word": "lugar bullicioso",
+      "text": "La plaza era un lugar bullicioso."
+    }
+  },
+  "round2977-hervor-youth": {
+    "definition": "Entusiasmo y energía, especialmente de los jóvenes.",
+    "synonyms": [
+      "entusiasmo"
+    ],
+    "example": {
+      "word": "hervor",
+      "text": "Recordó el hervor de su juventud."
+    },
+    "exampleSynonym": {
+      "word": "entusiasmo",
+      "text": "Recordó el entusiasmo de su juventud."
+    }
+  },
+  "round2979-heterogeneidad-mixture": {
+    "definition": "Presencia de partes de distinta naturaleza en un conjunto.",
+    "synonyms": [
+      "diversidad"
+    ],
+    "example": {
+      "word": "heterogeneidad",
+      "text": "Estudió la heterogeneidad del grupo."
+    },
+    "exampleSynonym": {
+      "word": "diversidad",
+      "text": "Estudió la diversidad del grupo."
+    }
+  },
+  "round2980-heuristica-discovery": {
+    "definition": "Técnica para descubrir respuestas mediante pruebas y preguntas.",
+    "synonyms": [
+      "método de búsqueda"
+    ],
+    "example": {
+      "word": "heurística",
+      "text": "Aplicó una heurística."
+    },
+    "exampleSynonym": {
+      "word": "método de búsqueda",
+      "text": "Aplicó un método de búsqueda."
+    }
+  },
+  "round2980-heuristica-historical": {
+    "definition": "Búsqueda de documentos para estudiar hechos pasados.",
+    "synonyms": [
+      "búsqueda de fuentes"
+    ],
+    "example": {
+      "word": "heurística",
+      "text": "Aprendió heurística histórica."
+    },
+    "exampleSynonym": {
+      "word": "búsqueda de fuentes",
+      "text": "Aprendió la búsqueda de fuentes históricas."
+    }
+  },
+  "round2983-hidalgo-adjective": {
+    "definition": "Relacionado con un hidalgo o su familia.",
+    "synonyms": [
+      "de un hidalgo"
+    ],
+    "example": {
+      "word": "hidalga",
+      "text": "Visitó una casa hidalga."
+    },
+    "exampleSynonym": {
+      "word": "de un hidalgo",
+      "text": "Visitó una casa de un hidalgo."
+    }
+  },
+  "round2983-hidalgo-generous": {
+    "definition": "Generoso y noble en sus acciones.",
+    "synonyms": [
+      "generoso"
+    ],
+    "example": {
+      "word": "hidalgo",
+      "text": "Tuvo un gesto hidalgo."
+    },
+    "exampleSynonym": {
+      "word": "generoso",
+      "text": "Tuvo un gesto generoso."
+    }
+  },
+  "round2983-hidalguia-generosity": {
+    "definition": "Generosidad y bondad al tratar a otros.",
+    "synonyms": [
+      "generosidad"
+    ],
+    "example": {
+      "word": "hidalguía",
+      "text": "Agradeció su hidalguía."
+    },
+    "exampleSynonym": {
+      "word": "generosidad",
+      "text": "Agradeció su generosidad."
+    }
+  }
+}
