@@ -158844,9 +158844,7 @@
   },
   {
     "entry": "peruanismo-2",
-    "remove": [
-      "carácter peruano"
-    ]
+    "remove": []
   },
   {
     "entry": "perversidad",
@@ -159613,9 +159611,7 @@
   },
   {
     "entry": "pesquera-2",
-    "remove": [
-      "represa"
-    ]
+    "remove": []
   },
   {
     "entry": "pesqueria",
@@ -160115,9 +160111,7 @@
   },
   {
     "entry": "peto-2",
-    "remove": [
-      "overol"
-    ]
+    "remove": []
   },
   {
     "entry": "petrificar",

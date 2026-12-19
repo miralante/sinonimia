@@ -1,0 +1,1402 @@
+{
+  "round2875-gravamen-tax": {
+    "definition": "Impuesto o cobro obligatorio sobre una persona o un bien.",
+    "synonyms": [
+      "impuesto"
+    ],
+    "example": {
+      "word": "gravamen",
+      "text": "Pagó el gravamen sobre la vivienda."
+    },
+    "exampleSynonym": {
+      "word": "impuesto",
+      "text": "Pagó el impuesto sobre la vivienda."
+    }
+  },
+  "round2875-gravar-tax": {
+    "definition": "Aplicar un impuesto a una persona o un bien.",
+    "synonyms": [
+      "tributar"
+    ],
+    "example": {
+      "word": "gravar",
+      "text": "Decidieron gravar las ventas."
+    },
+    "exampleSynonym": {
+      "word": "tributar",
+      "text": "Decidieron hacer tributar las ventas."
+    }
+  },
+  "round2875-gravedad-seriousness": {
+    "definition": "Importancia o peligro de una situación.",
+    "synonyms": [
+      "seriedad"
+    ],
+    "example": {
+      "word": "gravedad",
+      "text": "Evaluaron la gravedad del problema."
+    },
+    "exampleSynonym": {
+      "word": "seriedad",
+      "text": "Evaluaron la seriedad del problema."
+    }
+  },
+  "round2875-gravedad-universal-attraction": {
+    "definition": "Atracción entre los cuerpos que tienen masa.",
+    "synonyms": [
+      "atracción gravitatoria"
+    ],
+    "example": {
+      "word": "gravedad",
+      "text": "Estudió la gravedad terrestre."
+    },
+    "exampleSynonym": {
+      "word": "atracción gravitatoria",
+      "text": "Estudió la atracción gravitatoria terrestre."
+    }
+  },
+  "round2876-gravimetria-analysis": {
+    "definition": "Análisis de una sustancia mediante su peso.",
+    "synonyms": [
+      "análisis por peso"
+    ],
+    "example": {
+      "word": "gravimetría",
+      "text": "Usó gravimetría para medir la muestra."
+    },
+    "exampleSynonym": {
+      "word": "análisis por peso",
+      "text": "Usó análisis por peso para medir la muestra."
+    }
+  },
+  "round2876-gravitacion-action": {
+    "definition": "Movimiento de un cuerpo por la atracción de la gravedad.",
+    "synonyms": [
+      "movimiento gravitatorio"
+    ],
+    "example": {
+      "word": "gravitación",
+      "text": "Estudió la gravitación de los cuerpos."
+    },
+    "exampleSynonym": {
+      "word": "movimiento gravitatorio",
+      "text": "Estudió el movimiento gravitatorio de los cuerpos."
+    }
+  },
+  "round2877-grecolatino-language-roots": {
+    "definition": "Relacionado con el latín y el griego.",
+    "synonyms": [
+      "latino y griego"
+    ],
+    "example": {
+      "word": "grecolatino",
+      "text": "Estudió el origen grecolatino de la palabra."
+    },
+    "exampleSynonym": {
+      "word": "latino y griego",
+      "text": "Estudió el origen latino y griego de la palabra."
+    }
+  },
+  "round2878-gregoriano-calendar": {
+    "definition": "Relacionado con el calendario del papa Gregorio XIII.",
+    "synonyms": [
+      "del calendario gregoriano"
+    ],
+    "example": {
+      "word": "gregoriano",
+      "text": "Consultó el año gregoriano."
+    },
+    "exampleSynonym": {
+      "word": "del calendario gregoriano",
+      "text": "Consultó el año del calendario gregoriano."
+    }
+  },
+  "round2878-gregueria-noise": {
+    "definition": "Gritería o ruido de muchas voces.",
+    "synonyms": [
+      "griterío"
+    ],
+    "example": {
+      "word": "greguería",
+      "text": "Se oyó una greguería en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "griterío",
+      "text": "Se oyó un griterío en la plaza."
+    }
+  },
+  "round2879-gresca-fight": {
+    "definition": "Pelea o discusión fuerte entre varias personas.",
+    "synonyms": [
+      "riña"
+    ],
+    "example": {
+      "word": "gresca",
+      "text": "Se armó una gresca en el local."
+    },
+    "exampleSynonym": {
+      "word": "riña",
+      "text": "Se armó una riña en el local."
+    }
+  },
+  "round2879-grey-cattle": {
+    "definition": "Ganado grande, como vacas o bueyes.",
+    "synonyms": [
+      "ganado"
+    ],
+    "example": {
+      "word": "grey",
+      "text": "La grey pastaba en el campo."
+    },
+    "exampleSynonym": {
+      "word": "ganado",
+      "text": "El ganado pastaba en el campo."
+    }
+  },
+  "round2879-grey-faithful": {
+    "definition": "Grupo de fieles que sigue a sus pastores religiosos.",
+    "synonyms": [
+      "comunidad de fieles"
+    ],
+    "example": {
+      "word": "grey",
+      "text": "El pastor habló a su grey."
+    },
+    "exampleSynonym": {
+      "word": "comunidad de fieles",
+      "text": "El pastor habló a su comunidad de fieles."
+    }
+  },
+  "round2879-grieta-skin": {
+    "definition": "Hendidura pequeña en la piel.",
+    "synonyms": [
+      "cortadura"
+    ],
+    "example": {
+      "word": "grieta",
+      "text": "Tenía una grieta en la mano."
+    },
+    "exampleSynonym": {
+      "word": "cortadura",
+      "text": "Tenía una cortadura en la mano."
+    }
+  },
+  "round2879-grieta-disagreement": {
+    "definition": "Desacuerdo que amenaza la unión de un grupo.",
+    "synonyms": [
+      "división"
+    ],
+    "example": {
+      "word": "grieta",
+      "text": "Surgió una grieta en el grupo."
+    },
+    "exampleSynonym": {
+      "word": "división",
+      "text": "Surgió una división en el grupo."
+    }
+  },
+  "round2880-griferia-shop": {
+    "definition": "Tienda que vende grifos y piezas para instalaciones de agua.",
+    "synonyms": [
+      "tienda de grifos"
+    ],
+    "example": {
+      "word": "grifería",
+      "text": "Compró la pieza en la grifería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de grifos",
+      "text": "Compró la pieza en la tienda de grifos."
+    }
+  },
+  "pertenecer-2": {
+    "definition": "Ser responsabilidad u obligación de alguien.",
+    "synonyms": [
+      "corresponde"
+    ],
+    "example": {
+      "word": "pertenece",
+      "text": "Eso no me pertenece decidirlo."
+    },
+    "exampleSynonym": {
+      "word": "corresponde",
+      "text": "Eso no me corresponde decidirlo."
+    }
+  },
+  "pertenecer-3": {
+    "definition": "Formar parte de algo o estar relacionado con ello.",
+    "synonyms": [
+      "integra"
+    ],
+    "example": {
+      "word": "pertenece",
+      "text": "El árbol pertenece a la familia de los sauces."
+    },
+    "exampleSynonym": {
+      "word": "integra",
+      "text": "El árbol integra la familia de los sauces."
+    }
+  },
+  "pertinacia-2": {
+    "definition": "Persistencia de algo durante mucho tiempo.",
+    "synonyms": [
+      "duración"
+    ],
+    "example": {
+      "word": "pertinacia",
+      "text": "Le sorprendió la pertinacia de la lluvia."
+    },
+    "exampleSynonym": {
+      "word": "duración",
+      "text": "Le sorprendió la duración de la lluvia."
+    }
+  },
+  "pertrechar-2": {
+    "definition": "Preparar a alguien con lo necesario para una actividad.",
+    "synonyms": [
+      "equipar"
+    ],
+    "example": {
+      "word": "pertrechar",
+      "text": "Decidieron pertrechar al equipo."
+    },
+    "exampleSynonym": {
+      "word": "equipar",
+      "text": "Decidieron equipar al equipo."
+    }
+  },
+  "peruanismo-2": {
+    "definition": "Condición de ser peruano.",
+    "synonyms": [
+      "identidad peruana"
+    ],
+    "example": {
+      "word": "peruanismo",
+      "text": "El ensayo habla del peruanismo."
+    },
+    "exampleSynonym": {
+      "word": "identidad peruana",
+      "text": "El ensayo habla de la identidad peruana."
+    }
+  },
+  "peruanismo-3": {
+    "definition": "Apego a la cultura y las costumbres peruanas.",
+    "synonyms": [
+      "apego a lo peruano"
+    ],
+    "example": {
+      "word": "peruanismo",
+      "text": "Celebró su peruanismo."
+    },
+    "exampleSynonym": {
+      "word": "apego a lo peruano",
+      "text": "Celebró su apego a lo peruano."
+    }
+  },
+  "pervertir-2": {
+    "definition": "Alterar el orden o estado habitual de algo.",
+    "synonyms": [
+      "alterar"
+    ],
+    "example": {
+      "word": "pervertir",
+      "text": "No quiso pervertir el sentido de la norma."
+    },
+    "exampleSynonym": {
+      "word": "alterar",
+      "text": "No quiso alterar el sentido de la norma."
+    }
+  },
+  "round2881-grima-dentera": {
+    "definition": "Sensación física desagradable que provoca rechazo.",
+    "synonyms": [
+      "dentera"
+    ],
+    "example": {
+      "word": "grima",
+      "text": "El ruido le daba grima."
+    },
+    "exampleSynonym": {
+      "word": "dentera",
+      "text": "El ruido le daba dentera."
+    }
+  },
+  "pesadez-2": {
+    "definition": "Aburrimiento causado por algo lento o repetitivo.",
+    "synonyms": [
+      "tedio"
+    ],
+    "example": {
+      "word": "pesadez",
+      "text": "Le cansó la pesadez del discurso."
+    },
+    "exampleSynonym": {
+      "word": "tedio",
+      "text": "Le cansó el tedio del discurso."
+    }
+  },
+  "pesador-2": {
+    "definition": "Aparato que sirve para pesar objetos.",
+    "synonyms": [
+      "balanza"
+    ],
+    "example": {
+      "word": "pesador",
+      "text": "Usó el pesador de la tienda."
+    },
+    "exampleSynonym": {
+      "word": "balanza",
+      "text": "Usó la balanza de la tienda."
+    }
+  },
+  "pesadumbre-2": {
+    "definition": "Peso o gravedad de una situación.",
+    "synonyms": [
+      "gravedad"
+    ],
+    "example": {
+      "word": "pesadumbre",
+      "text": "Sintió la pesadumbre de lo ocurrido."
+    },
+    "exampleSynonym": {
+      "word": "gravedad",
+      "text": "Sintió la gravedad de lo ocurrido."
+    }
+  },
+  "pesaroso-2": {
+    "definition": "Que siente tristeza o pesar.",
+    "synonyms": [
+      "triste"
+    ],
+    "example": {
+      "word": "pesaroso",
+      "text": "Se mostró pesaroso por la noticia."
+    },
+    "exampleSynonym": {
+      "word": "triste",
+      "text": "Se mostró triste por la noticia."
+    }
+  },
+  "pescadilla-2": {
+    "definition": "Razonamiento circular que vuelve al punto inicial.",
+    "synonyms": [
+      "círculo vicioso"
+    ],
+    "example": {
+      "word": "pescadilla",
+      "text": "Su explicación era una pescadilla que se mordía la cola."
+    },
+    "exampleSynonym": {
+      "word": "círculo vicioso",
+      "text": "Su explicación era un círculo vicioso."
+    }
+  },
+  "pescar-2": {
+    "definition": "Sacar algo del fondo del agua.",
+    "synonyms": [
+      "extraer"
+    ],
+    "example": {
+      "word": "pescar",
+      "text": "Intentó pescar la moneda del agua."
+    },
+    "exampleSynonym": {
+      "word": "extraer",
+      "text": "Intentó extraer la moneda del agua."
+    }
+  },
+  "pescar-3": {
+    "definition": "Agarrar algo rápidamente.",
+    "synonyms": [
+      "atrapar"
+    ],
+    "example": {
+      "word": "pescar",
+      "text": "Logró pescar la pelota al vuelo."
+    },
+    "exampleSynonym": {
+      "word": "atrapar",
+      "text": "Logró atrapar la pelota al vuelo."
+    }
+  },
+  "pescar-4": {
+    "definition": "Contraer una enfermedad. Uso informal.",
+    "synonyms": [
+      "coger"
+    ],
+    "example": {
+      "word": "pescar",
+      "text": "Se puede pescar un resfriado."
+    },
+    "exampleSynonym": {
+      "word": "coger",
+      "text": "Se puede coger un resfriado."
+    }
+  },
+  "pescar-5": {
+    "definition": "Descubrir a alguien haciendo algo indebido.",
+    "synonyms": [
+      "sorprendieron"
+    ],
+    "example": {
+      "word": "pescar",
+      "text": "Lo pescaron copiando el examen."
+    },
+    "exampleSynonym": {
+      "word": "sorprendieron",
+      "text": "Lo sorprendieron copiando el examen."
+    }
+  },
+  "pescar-6": {
+    "definition": "Conseguir algo deseado con habilidad.",
+    "synonyms": [
+      "conseguir"
+    ],
+    "example": {
+      "word": "pescar",
+      "text": "Logró pescar una buena oferta."
+    },
+    "exampleSynonym": {
+      "word": "conseguir",
+      "text": "Logró conseguir una buena oferta."
+    }
+  },
+  "pescar-7": {
+    "definition": "Entender algo rápidamente. Uso informal.",
+    "synonyms": [
+      "captar"
+    ],
+    "example": {
+      "word": "pescar",
+      "text": "No pude pescar la idea."
+    },
+    "exampleSynonym": {
+      "word": "captar",
+      "text": "No pude captar la idea."
+    }
+  },
+  "peseta-3": {
+    "definition": "Dinero o riqueza. Uso informal.",
+    "synonyms": [
+      "dinero"
+    ],
+    "example": {
+      "word": "peseta",
+      "text": "Tiene muchas pesetas."
+    },
+    "exampleSynonym": {
+      "word": "dinero",
+      "text": "Tiene mucho dinero."
+    }
+  },
+  "pesimismo-2": {
+    "definition": "Manera de ver que destaca lo negativo de la realidad.",
+    "synonyms": [
+      "visión negativa"
+    ],
+    "example": {
+      "word": "pesimismo",
+      "text": "Criticó su pesimismo."
+    },
+    "exampleSynonym": {
+      "word": "visión negativa",
+      "text": "Criticó su visión negativa."
+    }
+  },
+  "pesquera-2": {
+    "definition": "Muro que retiene el agua de un río.",
+    "synonyms": [
+      "presa"
+    ],
+    "example": {
+      "word": "pesquera",
+      "text": "El agua llegó a la pesquera."
+    },
+    "exampleSynonym": {
+      "word": "presa",
+      "text": "El agua llegó a la presa."
+    }
+  },
+  "pesqueria-2": {
+    "definition": "Oficio o actividad de los pescadores.",
+    "synonyms": [
+      "pesca"
+    ],
+    "example": {
+      "word": "pesquería",
+      "text": "Vivía de la pesquería."
+    },
+    "exampleSynonym": {
+      "word": "pesca",
+      "text": "Vivía de la pesca."
+    }
+  },
+  "pestana-2": {
+    "definition": "Borde estrecho que sobresale de una pieza.",
+    "synonyms": [
+      "borde saliente"
+    ],
+    "example": {
+      "word": "pestaña",
+      "text": "Dobló la pestaña de la caja."
+    },
+    "exampleSynonym": {
+      "word": "borde saliente",
+      "text": "Dobló el borde saliente de la caja."
+    }
+  },
+  "peste-2": {
+    "definition": "Cosa que puede causar un daño grave.",
+    "synonyms": [
+      "azote"
+    ],
+    "example": {
+      "word": "peste",
+      "text": "La ignorancia era una peste para él."
+    },
+    "exampleSynonym": {
+      "word": "azote",
+      "text": "La ignorancia era un azote para él."
+    }
+  },
+  "peste-3": {
+    "definition": "Cosa mala o de poca calidad. Uso informal.",
+    "synonyms": [
+      "porquería"
+    ],
+    "example": {
+      "word": "peste",
+      "text": "La película es una peste."
+    },
+    "exampleSynonym": {
+      "word": "porquería",
+      "text": "La película es una porquería."
+    }
+  },
+  "peste-4": {
+    "definition": "Abundancia excesiva de algo malo.",
+    "synonyms": [
+      "plaga"
+    ],
+    "example": {
+      "word": "peste",
+      "text": "Había una peste de moscas."
+    },
+    "exampleSynonym": {
+      "word": "plaga",
+      "text": "Había una plaga de moscas."
+    }
+  },
+  "peste-5": {
+    "definition": "Olor muy desagradable.",
+    "synonyms": [
+      "hedor"
+    ],
+    "example": {
+      "word": "peste",
+      "text": "Salía una peste del cubo."
+    },
+    "exampleSynonym": {
+      "word": "hedor",
+      "text": "Salía un hedor del cubo."
+    }
+  },
+  "pestino-2": {
+    "definition": "Persona o cosa muy pesada o aburrida.",
+    "synonyms": [
+      "fastidio"
+    ],
+    "example": {
+      "word": "pestiño",
+      "text": "La charla fue un pestiño."
+    },
+    "exampleSynonym": {
+      "word": "fastidio",
+      "text": "La charla fue un fastidio."
+    }
+  },
+  "petaca-2": {
+    "definition": "Estuche para guardar cigarros o tabaco.",
+    "synonyms": [
+      "estuche de tabaco"
+    ],
+    "example": {
+      "word": "petaca",
+      "text": "Guardó los cigarros en la petaca."
+    },
+    "exampleSynonym": {
+      "word": "estuche de tabaco",
+      "text": "Guardó los cigarros en el estuche de tabaco."
+    }
+  },
+  "petaca-3": {
+    "definition": "Botella pequeña y plana para llevar bebidas.",
+    "synonyms": [
+      "frasco plano"
+    ],
+    "example": {
+      "word": "petaca",
+      "text": "Sacó una petaca del bolso."
+    },
+    "exampleSynonym": {
+      "word": "frasco plano",
+      "text": "Sacó un frasco plano del bolso."
+    }
+  },
+  "petate-2": {
+    "definition": "Estera de palma usada para dormir.",
+    "synonyms": [
+      "esterilla"
+    ],
+    "example": {
+      "word": "petate",
+      "text": "Durmió sobre el petate."
+    },
+    "exampleSynonym": {
+      "word": "esterilla",
+      "text": "Durmió sobre la esterilla."
+    }
+  },
+  "peticion-2": {
+    "definition": "Escrito en el que se pide algo a alguien.",
+    "synonyms": [
+      "solicitud"
+    ],
+    "example": {
+      "word": "petición",
+      "text": "Presentó una petición al ayuntamiento."
+    },
+    "exampleSynonym": {
+      "word": "solicitud",
+      "text": "Presentó una solicitud al ayuntamiento."
+    }
+  },
+  "peticion-4": {
+    "definition": "En derecho, escrito formal presentado ante un juez.",
+    "synonyms": [
+      "escrito judicial"
+    ],
+    "example": {
+      "word": "petición",
+      "text": "El abogado presentó la petición."
+    },
+    "exampleSynonym": {
+      "word": "escrito judicial",
+      "text": "El abogado presentó el escrito judicial."
+    }
+  },
+  "peto-2": {
+    "definition": "Pantalón con una pieza de tela que cubre el pecho.",
+    "synonyms": [
+      "pantalón con peto"
+    ],
+    "example": {
+      "word": "peto",
+      "text": "Llevaba un peto azul."
+    },
+    "exampleSynonym": {
+      "word": "pantalón con peto",
+      "text": "Llevaba un pantalón con peto azul."
+    }
+  },
+  "petreo-2": {
+    "definition": "Cubierto de muchas piedras.",
+    "synonyms": [
+      "pedregoso"
+    ],
+    "example": {
+      "word": "pétreo",
+      "text": "Cruzaron un terreno pétreo."
+    },
+    "exampleSynonym": {
+      "word": "pedregoso",
+      "text": "Cruzaron un terreno pedregoso."
+    }
+  },
+  "petrificar-2": {
+    "definition": "Hacer que algo se endurezca como piedra.",
+    "synonyms": [
+      "convertir en piedra"
+    ],
+    "example": {
+      "word": "petrificar",
+      "text": "El proceso puede petrificar la madera."
+    },
+    "exampleSynonym": {
+      "word": "convertir en piedra",
+      "text": "El proceso puede convertir en piedra la madera."
+    }
+  },
+  "petrificar-3": {
+    "definition": "Dejar a alguien inmóvil por miedo o asombro.",
+    "synonyms": [
+      "paralizar"
+    ],
+    "example": {
+      "word": "petrificar",
+      "text": "La noticia pudo petrificarlo."
+    },
+    "exampleSynonym": {
+      "word": "paralizar",
+      "text": "La noticia pudo paralizarlo."
+    }
+  },
+  "petrolero-3": {
+    "definition": "Empresa que extrae o vende petróleo.",
+    "synonyms": [
+      "empresa petrolera"
+    ],
+    "example": {
+      "word": "petrolera",
+      "text": "Trabaja para una petrolera."
+    },
+    "exampleSynonym": {
+      "word": "empresa petrolera",
+      "text": "Trabaja para una empresa petrolera."
+    }
+  },
+  "petroquimico-2": {
+    "definition": "Industria que fabrica productos químicos del petróleo o gas.",
+    "synonyms": [
+      "industria petroquímica"
+    ],
+    "example": {
+      "word": "petroquímica",
+      "text": "Estudió la petroquímica."
+    },
+    "exampleSynonym": {
+      "word": "industria petroquímica",
+      "text": "Estudió la industria petroquímica."
+    }
+  },
+  "piadoso-3": {
+    "definition": "Que muestra devoción religiosa.",
+    "synonyms": [
+      "devota"
+    ],
+    "example": {
+      "word": "piadosa",
+      "text": "Era una persona piadosa."
+    },
+    "exampleSynonym": {
+      "word": "devota",
+      "text": "Era una persona devota."
+    }
+  },
+  "piara-2": {
+    "definition": "Grupo de yeguas, mulas u otros animales similares.",
+    "synonyms": [
+      "grupo de yeguas"
+    ],
+    "example": {
+      "word": "piara",
+      "text": "Vio una piara de yeguas."
+    },
+    "exampleSynonym": {
+      "word": "grupo de yeguas",
+      "text": "Vio un grupo de yeguas."
+    }
+  },
+  "picadillo-2": {
+    "definition": "Carne de cerdo picada y adobada.",
+    "synonyms": [
+      "carne picada"
+    ],
+    "example": {
+      "word": "picadillo",
+      "text": "Preparó picadillo para el chorizo."
+    },
+    "exampleSynonym": {
+      "word": "carne picada",
+      "text": "Preparó carne picada y adobada para el chorizo."
+    }
+  },
+  "picador-4": {
+    "definition": "Tabla gruesa de cocina para cortar alimentos.",
+    "synonyms": [
+      "tabla de cortar"
+    ],
+    "example": {
+      "word": "picador",
+      "text": "Puso el pan en el picador."
+    },
+    "exampleSynonym": {
+      "word": "tabla de cortar",
+      "text": "Puso el pan en la tabla de cortar."
+    }
+  },
+  "picapleitos-2": {
+    "definition": "Abogado que complica los casos con trámites innecesarios. Uso despectivo.",
+    "synonyms": [
+      "abogado enredador"
+    ],
+    "example": {
+      "word": "picapleitos",
+      "text": "Lo llamaban picapleitos."
+    },
+    "exampleSynonym": {
+      "word": "abogado enredador",
+      "text": "Lo llamaban abogado enredador."
+    }
+  },
+  "picardia-2": {
+    "definition": "Travesura o broma inocente.",
+    "synonyms": [
+      "travesura"
+    ],
+    "example": {
+      "word": "picardía",
+      "text": "Recordó aquella picardía."
+    },
+    "exampleSynonym": {
+      "word": "travesura",
+      "text": "Recordó aquella travesura."
+    }
+  },
+  "picardia-3": {
+    "definition": "Acción para engañar o sacar ventaja.",
+    "synonyms": [
+      "astucia"
+    ],
+    "example": {
+      "word": "picardía",
+      "text": "Usó su picardía para ganar."
+    },
+    "exampleSynonym": {
+      "word": "astucia",
+      "text": "Usó su astucia para ganar."
+    }
+  },
+  "piedad-2": {
+    "definition": "Devoción religiosa y amor hacia los demás.",
+    "synonyms": [
+      "devoción"
+    ],
+    "example": {
+      "word": "piedad",
+      "text": "Actuó con piedad."
+    },
+    "exampleSynonym": {
+      "word": "devoción",
+      "text": "Actuó con devoción."
+    }
+  },
+  "piedad-3": {
+    "definition": "Obra que muestra a María sosteniendo a Jesús muerto.",
+    "synonyms": [
+      "escena de María con Jesús"
+    ],
+    "example": {
+      "word": "Piedad",
+      "text": "El museo expone una Piedad."
+    },
+    "exampleSynonym": {
+      "word": "escena de María con Jesús",
+      "text": "El museo expone una escena de María con Jesús."
+    }
+  },
+  "piltrafa-3": {
+    "definition": "Restos de comida u otras cosas.",
+    "synonyms": [
+      "restos"
+    ],
+    "example": {
+      "word": "piltrafa",
+      "text": "Quedaron piltrafas de comida."
+    },
+    "exampleSynonym": {
+      "word": "restos",
+      "text": "Quedaron restos de comida."
+    }
+  },
+  "pincelada-2": {
+    "definition": "Descripción breve de una idea o rasgo.",
+    "synonyms": [
+      "apunte"
+    ],
+    "example": {
+      "word": "pincelada",
+      "text": "Dio una pincelada sobre el tema."
+    },
+    "exampleSynonym": {
+      "word": "apunte",
+      "text": "Dio un apunte sobre el tema."
+    }
+  },
+  "pinchazo-2": {
+    "definition": "Dolor breve y agudo en el cuerpo.",
+    "synonyms": [
+      "dolor agudo"
+    ],
+    "example": {
+      "word": "pinchazo",
+      "text": "Sintió un pinchazo en el brazo."
+    },
+    "exampleSynonym": {
+      "word": "dolor agudo",
+      "text": "Sintió un dolor agudo en el brazo."
+    }
+  },
+  "pingajo-2": {
+    "definition": "Persona o cosa en muy mal estado.",
+    "synonyms": [
+      "desecho"
+    ],
+    "example": {
+      "word": "pingajo",
+      "text": "El abrigo era un pingajo."
+    },
+    "exampleSynonym": {
+      "word": "desecho",
+      "text": "El abrigo era un desecho."
+    }
+  },
+  "pinganillo-2": {
+    "definition": "Trozo largo de hielo que cuelga de un tejado.",
+    "synonyms": [
+      "carámbano"
+    ],
+    "example": {
+      "word": "pinganillo",
+      "text": "Colgaba un pinganillo del tejado."
+    },
+    "exampleSynonym": {
+      "word": "carámbano",
+      "text": "Colgaba un carámbano del tejado."
+    }
+  },
+  "pininos-2": {
+    "definition": "Primeros intentos en una actividad.",
+    "synonyms": [
+      "inicios"
+    ],
+    "example": {
+      "word": "pininos",
+      "text": "Hizo sus pininos en el teatro."
+    },
+    "exampleSynonym": {
+      "word": "inicios",
+      "text": "Hizo sus inicios en el teatro."
+    }
+  },
+  "pinjante-2": {
+    "definition": "Adorno que cuelga de un techo.",
+    "synonyms": [
+      "colgante"
+    ],
+    "example": {
+      "word": "pinjante",
+      "text": "El techo tenía un pinjante."
+    },
+    "exampleSynonym": {
+      "word": "colgante",
+      "text": "El techo tenía un colgante."
+    }
+  },
+  "pintarrajear-2": {
+    "definition": "Maquillar con demasiados colores. Uso informal.",
+    "synonyms": [
+      "maquillar en exceso"
+    ],
+    "example": {
+      "word": "pintarrajear",
+      "text": "No quería pintarrajearla para la función."
+    },
+    "exampleSynonym": {
+      "word": "maquillar en exceso",
+      "text": "No quería maquillar en exceso a la actriz."
+    }
+  },
+  "pinza-2": {
+    "definition": "Parte de la pata de algunos animales que sirve para agarrar.",
+    "synonyms": [
+      "tenaza"
+    ],
+    "example": {
+      "word": "pinza",
+      "text": "El cangrejo movió la pinza."
+    },
+    "exampleSynonym": {
+      "word": "tenaza",
+      "text": "El cangrejo movió la tenaza."
+    }
+  },
+  "pinza-3": {
+    "definition": "Pliegue cosido en una tela para darle forma.",
+    "synonyms": [
+      "pliegue cosido"
+    ],
+    "example": {
+      "word": "pinza",
+      "text": "La falda lleva una pinza."
+    },
+    "exampleSynonym": {
+      "word": "pliegue cosido",
+      "text": "La falda lleva un pliegue cosido."
+    }
+  },
+  "pinzar-2": {
+    "definition": "Hacer un pliegue en una tela apretándola.",
+    "synonyms": [
+      "plegar"
+    ],
+    "example": {
+      "word": "pinzar",
+      "text": "Decidió pinzar la tela."
+    },
+    "exampleSynonym": {
+      "word": "plegar",
+      "text": "Decidió plegar la tela."
+    }
+  },
+  "piojera-2": {
+    "definition": "Pobreza o falta de cosas necesarias. Uso informal.",
+    "synonyms": [
+      "pobreza"
+    ],
+    "example": {
+      "word": "piojera",
+      "text": "Vivían en la piojera."
+    },
+    "exampleSynonym": {
+      "word": "pobreza",
+      "text": "Vivían en la pobreza."
+    }
+  },
+  "pionero-3": {
+    "definition": "Planta o animal que aparece primero en una zona sin vida.",
+    "synonyms": [
+      "especie pionera"
+    ],
+    "example": {
+      "word": "pionero",
+      "text": "Estudió un pionero del terreno."
+    },
+    "exampleSynonym": {
+      "word": "especie pionera",
+      "text": "Estudió una especie pionera del terreno."
+    }
+  },
+  "docilidad-2": {
+    "definition": "Facilidad para aprender o aceptar enseñanzas.",
+    "synonyms": [
+      "obediencia"
+    ],
+    "example": {
+      "word": "docilidad",
+      "text": "Mostró docilidad al aprender."
+    },
+    "exampleSynonym": {
+      "word": "obediencia",
+      "text": "Mostró obediencia al aprender."
+    }
+  },
+  "pipiolo-2": {
+    "definition": "Niño o muchacho. Uso informal.",
+    "synonyms": [
+      "muchacho"
+    ],
+    "example": {
+      "word": "pipiolo",
+      "text": "Era un pipiolo cuando llegó."
+    },
+    "exampleSynonym": {
+      "word": "muchacho",
+      "text": "Era un muchacho cuando llegó."
+    }
+  },
+  "piquera-2": {
+    "definition": "Abertura de un barril por donde sale el líquido.",
+    "synonyms": [
+      "abertura"
+    ],
+    "example": {
+      "word": "piquera",
+      "text": "Limpió la piquera del barril."
+    },
+    "exampleSynonym": {
+      "word": "abertura",
+      "text": "Limpió la abertura del barril."
+    }
+  },
+  "piquera-3": {
+    "definition": "Abertura inferior de un horno por donde sale el metal fundido.",
+    "synonyms": [
+      "salida"
+    ],
+    "example": {
+      "word": "piquera",
+      "text": "Revisó la piquera del horno."
+    },
+    "exampleSynonym": {
+      "word": "salida",
+      "text": "Revisó la salida del horno."
+    }
+  },
+  "piquera-5": {
+    "definition": "Abertura de un lagar por donde entran las uvas.",
+    "synonyms": [
+      "abertura"
+    ],
+    "example": {
+      "word": "piquera",
+      "text": "Echaron uvas por la piquera."
+    },
+    "exampleSynonym": {
+      "word": "abertura",
+      "text": "Echaron uvas por la abertura."
+    }
+  },
+  "round2776-galanteria-amorous": {
+    "definition": "Cumplido o gesto amable para mostrar interés amoroso.",
+    "synonyms": [
+      "cumplido"
+    ],
+    "example": {
+      "word": "galantería",
+      "text": "Le dedicó una galantería."
+    },
+    "exampleSynonym": {
+      "word": "cumplido",
+      "text": "Le dedicó un cumplido."
+    }
+  },
+  "round2783-galleguismo-cultural": {
+    "definition": "Apego a Galicia y a su cultura.",
+    "synonyms": [
+      "apego a Galicia"
+    ],
+    "example": {
+      "word": "galleguismo",
+      "text": "El ensayo celebra el galleguismo."
+    },
+    "exampleSynonym": {
+      "word": "apego a Galicia",
+      "text": "El ensayo celebra el apego a Galicia."
+    }
+  },
+  "round2792-ganancial-property": {
+    "definition": "Bien compartido por los cónyuges según su régimen matrimonial.",
+    "synonyms": [
+      "bien ganancial"
+    ],
+    "example": {
+      "word": "ganancial",
+      "text": "Declaró el ganancial."
+    },
+    "exampleSynonym": {
+      "word": "bien ganancial",
+      "text": "Declaró el bien ganancial."
+    }
+  },
+  "round2798-garantia-assurance": {
+    "definition": "Seguridad de que se cumplirá un derecho u obligación.",
+    "synonyms": [
+      "respaldo"
+    ],
+    "example": {
+      "word": "garantía",
+      "text": "Pidió una garantía del pago."
+    },
+    "exampleSynonym": {
+      "word": "respaldo",
+      "text": "Pidió un respaldo del pago."
+    }
+  },
+  "round2798-garantizar-obligation": {
+    "definition": "Comprometerse a responder por una deuda u obligación.",
+    "synonyms": [
+      "avalar"
+    ],
+    "example": {
+      "word": "garantizar",
+      "text": "Decidió garantizar la deuda."
+    },
+    "exampleSynonym": {
+      "word": "avalar",
+      "text": "Decidió avalar la deuda."
+    }
+  },
+  "round2816-gastronomia-traditions": {
+    "definition": "Cocina y tradiciones de comida de un lugar.",
+    "synonyms": [
+      "arte culinario"
+    ],
+    "example": {
+      "word": "gastronomía",
+      "text": "Estudió la gastronomía local."
+    },
+    "exampleSynonym": {
+      "word": "arte culinario",
+      "text": "Estudió el arte culinario local."
+    }
+  },
+  "round2819-gay-adjective": {
+    "definition": "Relacionado con personas homosexuales o su comunidad.",
+    "synonyms": [
+      "homosexual"
+    ],
+    "example": {
+      "word": "gay",
+      "text": "La película muestra la cultura gay."
+    },
+    "exampleSynonym": {
+      "word": "homosexual",
+      "text": "La película muestra la cultura homosexual."
+    }
+  },
+  "round2820-gazapo-rabbit": {
+    "definition": "Conejo joven que aún no es adulto.",
+    "synonyms": [
+      "conejo joven"
+    ],
+    "example": {
+      "word": "gazapo",
+      "text": "Vio un gazapo en el campo."
+    },
+    "exampleSynonym": {
+      "word": "conejo joven",
+      "text": "Vio un conejo joven en el campo."
+    }
+  },
+  "round2825-generador-machine": {
+    "definition": "Máquina que transforma energía en electricidad.",
+    "synonyms": [
+      "generador eléctrico"
+    ],
+    "example": {
+      "word": "generador",
+      "text": "Encendió el generador."
+    },
+    "exampleSynonym": {
+      "word": "generador eléctrico",
+      "text": "Encendió el generador eléctrico."
+    }
+  },
+  "round2825-generalidad-afirmacion": {
+    "definition": "Idea expresada sin detalles precisos.",
+    "synonyms": [
+      "afirmación general"
+    ],
+    "example": {
+      "word": "generalidad",
+      "text": "Respondió con una generalidad."
+    },
+    "exampleSynonym": {
+      "word": "afirmación general",
+      "text": "Respondió con una afirmación general."
+    }
+  },
+  "round2826-genetico-origin": {
+    "definition": "Relacionado con el origen o la formación de algo.",
+    "synonyms": [
+      "de origen"
+    ],
+    "example": {
+      "word": "genético",
+      "text": "Estudió el sentido genético del término."
+    },
+    "exampleSynonym": {
+      "word": "de origen",
+      "text": "Estudió el sentido de origen del término."
+    }
+  },
+  "round2827-genio-talent": {
+    "definition": "Talento extraordinario para crear o inventar.",
+    "synonyms": [
+      "talento"
+    ],
+    "example": {
+      "word": "genio",
+      "text": "Mostró su genio musical."
+    },
+    "exampleSynonym": {
+      "word": "talento",
+      "text": "Mostró su talento musical."
+    }
+  },
+  "round2827-genio-spirit": {
+    "definition": "Ser fantástico de cuentos, a menudo con poderes mágicos.",
+    "synonyms": [
+      "ser mágico"
+    ],
+    "example": {
+      "word": "genio",
+      "text": "El genio concedió un deseo."
+    },
+    "exampleSynonym": {
+      "word": "ser mágico",
+      "text": "El ser mágico concedió un deseo."
+    }
+  },
+  "round2828-gentileza-grace": {
+    "definition": "Elegancia natural en el aspecto o los movimientos.",
+    "synonyms": [
+      "elegancia"
+    ],
+    "example": {
+      "word": "gentileza",
+      "text": "Se movía con gentileza."
+    },
+    "exampleSynonym": {
+      "word": "elegancia",
+      "text": "Se movía con elegancia."
+    }
+  },
+  "round2829-genuino-sincere": {
+    "definition": "Que muestra lo que realmente piensa o siente.",
+    "synonyms": [
+      "sincero"
+    ],
+    "example": {
+      "word": "genuino",
+      "text": "Parecía genuino en su alegría."
+    },
+    "exampleSynonym": {
+      "word": "sincero",
+      "text": "Parecía sincero en su alegría."
+    }
+  },
+  "round2860-gorjeo-voice": {
+    "definition": "Adorno de la voz al cantar.",
+    "synonyms": [
+      "trino"
+    ],
+    "example": {
+      "word": "gorjeo",
+      "text": "Se oyó su gorjeo al cantar."
+    },
+    "exampleSynonym": {
+      "word": "trino",
+      "text": "Se oyó su trino al cantar."
+    }
+  },
+  "round2862-gozar-possess": {
+    "definition": "Tener o disfrutar de algo valioso.",
+    "synonyms": [
+      "Disfruta"
+    ],
+    "example": {
+      "word": "Goza",
+      "text": "Goza de buena salud."
+    },
+    "exampleSynonym": {
+      "word": "Disfruta",
+      "text": "Disfruta de buena salud."
+    }
+  },
+  "round2863-graduacion-alcohol": {
+    "definition": "Cantidad de alcohol puro en una bebida.",
+    "synonyms": [
+      "contenido alcohólico"
+    ],
+    "example": {
+      "word": "graduación",
+      "text": "Leyó la graduación del vino."
+    },
+    "exampleSynonym": {
+      "word": "contenido alcohólico",
+      "text": "Leyó el contenido alcohólico del vino."
+    }
+  }
+}
