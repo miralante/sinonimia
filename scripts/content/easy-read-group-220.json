@@ -1,0 +1,1402 @@
+{
+  "perjurar-2": {
+    "definition": "Jurar con insistencia para dar fuerza a lo dicho.",
+    "synonyms": [
+      "jurar insistentemente"
+    ],
+    "example": {
+      "word": "perjurar",
+      "text": "Se puso a perjurar que era cierto."
+    },
+    "exampleSynonym": {
+      "word": "jurar insistentemente",
+      "text": "Se puso a jurar insistentemente que era cierto."
+    }
+  },
+  "perjurar-3": {
+    "definition": "Incumplir una promesa hecha bajo juramento.",
+    "synonyms": [
+      "romper el juramento"
+    ],
+    "example": {
+      "word": "perjurar",
+      "text": "No quiso perjurar ante todos."
+    },
+    "exampleSynonym": {
+      "word": "romper el juramento",
+      "text": "No quiso romper el juramento ante todos."
+    }
+  },
+  "perjurio-2": {
+    "definition": "Incumplimiento de una promesa hecha bajo juramento.",
+    "synonyms": [
+      "juramento falso"
+    ],
+    "example": {
+      "word": "perjurio",
+      "text": "Lo acusaron de perjurio."
+    },
+    "exampleSynonym": {
+      "word": "juramento falso",
+      "text": "Lo acusaron de hacer un juramento falso."
+    }
+  },
+  "perlado-3": {
+    "definition": "Adornado con perlas o motivos parecidos.",
+    "synonyms": [
+      "adornado con perlas"
+    ],
+    "example": {
+      "word": "perlado",
+      "text": "Llevaba un vestido perlado."
+    },
+    "exampleSynonym": {
+      "word": "adornado con perlas",
+      "text": "Llevaba un vestido adornado con perlas."
+    }
+  },
+  "permear-2": {
+    "definition": "Influir poco a poco en alguien o algo.",
+    "synonyms": [
+      "influir"
+    ],
+    "example": {
+      "word": "permear",
+      "text": "La idea logró permear el debate."
+    },
+    "exampleSynonym": {
+      "word": "influir",
+      "text": "La idea logró influir en el debate."
+    }
+  },
+  "permico-2": {
+    "definition": "Relacionado con el período geológico Pérmico.",
+    "synonyms": [
+      "del Pérmico"
+    ],
+    "example": {
+      "word": "pérmico",
+      "text": "Estudió fósiles pérmicos."
+    },
+    "exampleSynonym": {
+      "word": "del Pérmico",
+      "text": "Estudió fósiles del Pérmico."
+    }
+  },
+  "permisividad-2": {
+    "definition": "Tolerancia excesiva ante ciertas conductas.",
+    "synonyms": [
+      "tolerancia excesiva"
+    ],
+    "example": {
+      "word": "permisividad",
+      "text": "Criticó la permisividad del centro."
+    },
+    "exampleSynonym": {
+      "word": "tolerancia excesiva",
+      "text": "Criticó la tolerancia excesiva del centro."
+    }
+  },
+  "permiso-2": {
+    "definition": "Tiempo autorizado para faltar al trabajo u otra obligación.",
+    "synonyms": [
+      "licencia"
+    ],
+    "example": {
+      "word": "permiso",
+      "text": "Pidió un permiso de dos días."
+    },
+    "exampleSynonym": {
+      "word": "licencia",
+      "text": "Pidió una licencia de dos días."
+    }
+  },
+  "permuta-2": {
+    "definition": "Intercambio de puestos entre dos funcionarios.",
+    "synonyms": [
+      "intercambio"
+    ],
+    "example": {
+      "word": "permuta",
+      "text": "Solicitaron una permuta de puestos."
+    },
+    "exampleSynonym": {
+      "word": "intercambio",
+      "text": "Solicitaron un intercambio de puestos."
+    }
+  },
+  "permutar-2": {
+    "definition": "Intercambiar sus puestos dos funcionarios.",
+    "synonyms": [
+      "intercambiar"
+    ],
+    "example": {
+      "word": "permutar",
+      "text": "Decidieron permutar sus puestos."
+    },
+    "exampleSynonym": {
+      "word": "intercambiar",
+      "text": "Decidieron intercambiar sus puestos."
+    }
+  },
+  "permutar-3": {
+    "definition": "Cambiar el orden o la posición de varias cosas.",
+    "synonyms": [
+      "intercambiar"
+    ],
+    "example": {
+      "word": "permutar",
+      "text": "Quiso permutar las piezas."
+    },
+    "exampleSynonym": {
+      "word": "intercambiar",
+      "text": "Quiso intercambiar las piezas."
+    }
+  },
+  "pernear-2": {
+    "definition": "Andar mucho para resolver un asunto.",
+    "synonyms": [
+      "trajinar"
+    ],
+    "example": {
+      "word": "pernear",
+      "text": "Tuvo que pernear por las oficinas."
+    },
+    "exampleSynonym": {
+      "word": "trajinar",
+      "text": "Tuvo que trajinar por las oficinas."
+    }
+  },
+  "pernear-3": {
+    "definition": "Impacientarse por no conseguir algo.",
+    "synonyms": [
+      "impacientarse"
+    ],
+    "example": {
+      "word": "pernear",
+      "text": "Empezó a pernear por la espera."
+    },
+    "exampleSynonym": {
+      "word": "impacientarse",
+      "text": "Empezó a impacientarse por la espera."
+    }
+  },
+  "pernil-2": {
+    "definition": "Anca y muslo del cerdo preparados como alimento.",
+    "synonyms": [
+      "jamón"
+    ],
+    "example": {
+      "word": "pernil",
+      "text": "Sirvieron el pernil al horno."
+    },
+    "exampleSynonym": {
+      "word": "jamón",
+      "text": "Sirvieron el jamón al horno."
+    }
+  },
+  "pernil-3": {
+    "definition": "Parte del pantalón que cubre una pierna.",
+    "synonyms": [
+      "pernera"
+    ],
+    "example": {
+      "word": "pernil",
+      "text": "Se manchó el pernil del pantalón."
+    },
+    "exampleSynonym": {
+      "word": "pernera",
+      "text": "Se manchó la pernera del pantalón."
+    }
+  },
+  "perorar-2": {
+    "definition": "Hablar como si se diera un discurso.",
+    "synonyms": [
+      "discursear"
+    ],
+    "example": {
+      "word": "perorar",
+      "text": "Se puso a perorar en la mesa."
+    },
+    "exampleSynonym": {
+      "word": "discursear",
+      "text": "Se puso a discursear en la mesa."
+    }
+  },
+  "perorar-3": {
+    "definition": "Pedir algo con mucha insistencia.",
+    "synonyms": [
+      "suplicar"
+    ],
+    "example": {
+      "word": "perorar",
+      "text": "Siguió a perorar por ayuda."
+    },
+    "exampleSynonym": {
+      "word": "suplicar",
+      "text": "Siguió a suplicar por ayuda."
+    }
+  },
+  "perpetuar-2": {
+    "definition": "Hacer que algo dure mucho tiempo.",
+    "synonyms": [
+      "eternizar"
+    ],
+    "example": {
+      "word": "perpetuar",
+      "text": "Quiso perpetuar el recuerdo."
+    },
+    "exampleSynonym": {
+      "word": "eternizar",
+      "text": "Quiso eternizar el recuerdo."
+    }
+  },
+  "perpetuidad-2": {
+    "definition": "Duración que no parece tener fin.",
+    "synonyms": [
+      "eternidad"
+    ],
+    "example": {
+      "word": "perpetuidad",
+      "text": "Aquello duró una perpetuidad."
+    },
+    "exampleSynonym": {
+      "word": "eternidad",
+      "text": "Aquello duró una eternidad."
+    }
+  },
+  "perpetuo-2": {
+    "definition": "Cargo que dura hasta la muerte de quien lo ocupa.",
+    "synonyms": [
+      "cargo vitalicio"
+    ],
+    "example": {
+      "word": "perpetuo",
+      "text": "Recibió el título de perpetuo."
+    },
+    "exampleSynonym": {
+      "word": "cargo vitalicio",
+      "text": "Recibió el título de cargo vitalicio."
+    }
+  },
+  "perrada-2": {
+    "definition": "Acción desleal contra alguien.",
+    "synonyms": [
+      "deslealtad"
+    ],
+    "example": {
+      "word": "perrada",
+      "text": "Le hizo una perrada."
+    },
+    "exampleSynonym": {
+      "word": "deslealtad",
+      "text": "Le hizo una deslealtad."
+    }
+  },
+  "perrera-2": {
+    "definition": "Vehículo preparado para transportar perros.",
+    "synonyms": [
+      "vehículo para perros"
+    ],
+    "example": {
+      "word": "perrera",
+      "text": "Llegó la perrera al refugio."
+    },
+    "exampleSynonym": {
+      "word": "vehículo para perros",
+      "text": "Llegó el vehículo para perros al refugio."
+    }
+  },
+  "perreria-3": {
+    "definition": "Enfado que alguien muestra con palabras o acciones.",
+    "synonyms": [
+      "rabieta"
+    ],
+    "example": {
+      "word": "perrería",
+      "text": "Le entró una perrería."
+    },
+    "exampleSynonym": {
+      "word": "rabieta",
+      "text": "Le entró una rabieta."
+    }
+  },
+  "perreria-4": {
+    "definition": "Acción mala o inesperada contra alguien.",
+    "synonyms": [
+      "mala pasada"
+    ],
+    "example": {
+      "word": "perrería",
+      "text": "Le hicieron una perrería."
+    },
+    "exampleSynonym": {
+      "word": "mala pasada",
+      "text": "Le hicieron una mala pasada."
+    }
+  },
+  "perrero-2": {
+    "definition": "Persona muy aficionada a criar perros.",
+    "synonyms": [
+      "aficionado a los perros"
+    ],
+    "example": {
+      "word": "perrero",
+      "text": "Era un perrero conocido."
+    },
+    "exampleSynonym": {
+      "word": "aficionado a los perros",
+      "text": "Era un aficionado a los perros conocido."
+    }
+  },
+  "perrero-3": {
+    "definition": "Persona que cuida perros de caza.",
+    "synonyms": [
+      "cuidador de perros"
+    ],
+    "example": {
+      "word": "perrero",
+      "text": "El perrero atendía a los animales."
+    },
+    "exampleSynonym": {
+      "word": "cuidador de perros",
+      "text": "El cuidador de perros atendía a los animales."
+    }
+  },
+  "perruna-2": {
+    "definition": "Pan oscuro que antiguamente se daba a los perros.",
+    "synonyms": [
+      "pan para perros"
+    ],
+    "example": {
+      "word": "perruna",
+      "text": "Preparaban perruna para los perros."
+    },
+    "exampleSynonym": {
+      "word": "pan para perros",
+      "text": "Preparaban pan para perros."
+    }
+  },
+  "perseguir-2": {
+    "definition": "Buscar a alguien con mucha insistencia.",
+    "synonyms": [
+      "acosar"
+    ],
+    "example": {
+      "word": "perseguir",
+      "text": "No dejó de perseguir al vecino."
+    },
+    "exampleSynonym": {
+      "word": "acosar",
+      "text": "No dejó de acosar al vecino."
+    }
+  },
+  "perseguidor-2": {
+    "definition": "Que molesta o hace sufrir a alguien.",
+    "synonyms": [
+      "acosador"
+    ],
+    "example": {
+      "word": "perseguidor",
+      "text": "Se alejó de su perseguidor."
+    },
+    "exampleSynonym": {
+      "word": "acosador",
+      "text": "Se alejó de su acosador."
+    }
+  },
+  "persignar-3": {
+    "definition": "Asombrarse o escandalizarse mucho. Uso informal.",
+    "synonyms": [
+      "escandalizar"
+    ],
+    "example": {
+      "word": "persignar",
+      "text": "Se fue a persignar al oírlo."
+    },
+    "exampleSynonym": {
+      "word": "escandalizar",
+      "text": "Se fue a escandalizar al oírlo."
+    }
+  },
+  "persistir-2": {
+    "definition": "Durar durante mucho tiempo.",
+    "synonyms": [
+      "continuar"
+    ],
+    "example": {
+      "word": "persistir",
+      "text": "La lluvia puede persistir."
+    },
+    "exampleSynonym": {
+      "word": "continuar",
+      "text": "La lluvia puede continuar."
+    }
+  },
+  "personalidad-2": {
+    "definition": "Persona conocida que destaca en una actividad.",
+    "synonyms": [
+      "figura"
+    ],
+    "example": {
+      "word": "personalidad",
+      "text": "Llegó una personalidad del teatro."
+    },
+    "exampleSynonym": {
+      "word": "figura",
+      "text": "Llegó una figura del teatro."
+    }
+  },
+  "personalidad-3": {
+    "definition": "Capacidad legal para intervenir en un juicio.",
+    "synonyms": [
+      "capacidad legal"
+    ],
+    "example": {
+      "word": "personalidad",
+      "text": "Acreditó su personalidad ante el juez."
+    },
+    "exampleSynonym": {
+      "word": "capacidad legal",
+      "text": "Acreditó su capacidad legal ante el juez."
+    }
+  },
+  "personalidad-5": {
+    "definition": "Preferencia o rechazo hacia alguien en particular.",
+    "synonyms": [
+      "trato preferente"
+    ],
+    "example": {
+      "word": "personalidad",
+      "text": "Negó toda personalidad en su decisión."
+    },
+    "exampleSynonym": {
+      "word": "trato preferente",
+      "text": "Negó todo trato preferente en su decisión."
+    }
+  },
+  "personarse-3": {
+    "definition": "Comparecer como parte interesada en un juicio.",
+    "synonyms": [
+      "comparecer"
+    ],
+    "example": {
+      "word": "personarse",
+      "text": "Decidió personarse en el juicio."
+    },
+    "exampleSynonym": {
+      "word": "comparecer",
+      "text": "Decidió comparecer en el juicio."
+    }
+  },
+  "personificar-2": {
+    "definition": "Representar una cualidad o idea en una persona.",
+    "synonyms": [
+      "encarnar"
+    ],
+    "example": {
+      "word": "personificar",
+      "text": "El personaje quiso personificar la justicia."
+    },
+    "exampleSynonym": {
+      "word": "encarnar",
+      "text": "El personaje quiso encarnar la justicia."
+    }
+  },
+  "personificar-3": {
+    "definition": "Dar forma de persona a una idea o suceso.",
+    "synonyms": [
+      "humanizar"
+    ],
+    "example": {
+      "word": "personificar",
+      "text": "El poeta quiso personificar la muerte."
+    },
+    "exampleSynonym": {
+      "word": "humanizar",
+      "text": "El poeta quiso humanizar la muerte."
+    }
+  },
+  "perspectiva-2": {
+    "definition": "Técnica para mostrar profundidad en una superficie plana.",
+    "synonyms": [
+      "representación de profundidad"
+    ],
+    "example": {
+      "word": "perspectiva",
+      "text": "Estudió la perspectiva en dibujo."
+    },
+    "exampleSynonym": {
+      "word": "representación de profundidad",
+      "text": "Estudió la representación de profundidad en dibujo."
+    }
+  },
+  "perspectiva-3": {
+    "definition": "Dibujo que muestra profundidad en una superficie plana.",
+    "synonyms": [
+      "dibujo en profundidad"
+    ],
+    "example": {
+      "word": "perspectiva",
+      "text": "Preparó una perspectiva del edificio."
+    },
+    "exampleSynonym": {
+      "word": "dibujo en profundidad",
+      "text": "Preparó un dibujo en profundidad del edificio."
+    }
+  },
+  "perspectiva-4": {
+    "definition": "Panorama que se ve desde un lugar.",
+    "synonyms": [
+      "vista"
+    ],
+    "example": {
+      "word": "perspectiva",
+      "text": "Disfrutó de la perspectiva del valle."
+    },
+    "exampleSynonym": {
+      "word": "vista",
+      "text": "Disfrutó de la vista del valle."
+    }
+  },
+  "perspectiva-5": {
+    "definition": "Posibilidad de que algo ocurra en el futuro.",
+    "synonyms": [
+      "expectativa"
+    ],
+    "example": {
+      "word": "perspectiva",
+      "text": "Le alegró la perspectiva del viaje."
+    },
+    "exampleSynonym": {
+      "word": "expectativa",
+      "text": "Le alegró la expectativa del viaje."
+    }
+  },
+  "round2458-escatimar-praise": {
+    "definition": "Dar menos ayuda o elogios de lo esperado.",
+    "synonyms": [
+      "regatear"
+    ],
+    "example": {
+      "word": "escatimar",
+      "text": "No quiso escatimar elogios."
+    },
+    "exampleSynonym": {
+      "word": "regatear",
+      "text": "No quiso regatear elogios."
+    }
+  },
+  "round2458-escatimar-effort": {
+    "definition": "Evitar dedicar el esfuerzo necesario a algo.",
+    "synonyms": [
+      "ahorrar"
+    ],
+    "example": {
+      "word": "escatimar",
+      "text": "No quiso escatimar esfuerzos."
+    },
+    "exampleSynonym": {
+      "word": "ahorrar",
+      "text": "No quiso ahorrar esfuerzos."
+    }
+  },
+  "round2459-escayolar-cast": {
+    "definition": "Cubrir una parte lesionada del cuerpo con yeso.",
+    "synonyms": [
+      "enyesar"
+    ],
+    "example": {
+      "word": "escayolar",
+      "text": "Decidieron escayolarle el brazo."
+    },
+    "exampleSynonym": {
+      "word": "enyesar",
+      "text": "Decidieron enyesarle el brazo."
+    }
+  },
+  "round2460-escenificar-stage": {
+    "definition": "Representar una obra ante el público.",
+    "synonyms": [
+      "representar"
+    ],
+    "example": {
+      "word": "escenificar",
+      "text": "Van a escenificar la obra."
+    },
+    "exampleSynonym": {
+      "word": "representar",
+      "text": "Van a representar la obra."
+    }
+  },
+  "round2460-escenografia-setting": {
+    "definition": "Decorado que representa el lugar de una obra.",
+    "synonyms": [
+      "decorado"
+    ],
+    "example": {
+      "word": "escenografía",
+      "text": "Prepararon la escenografía del teatro."
+    },
+    "exampleSynonym": {
+      "word": "decorado",
+      "text": "Prepararon el decorado del teatro."
+    }
+  },
+  "round2461-esclarecer-brighten": {
+    "definition": "Dar brillo o claridad a algo.",
+    "synonyms": [
+      "iluminar"
+    ],
+    "example": {
+      "word": "esclarecer",
+      "text": "La luz empezó a esclarecer la sala."
+    },
+    "exampleSynonym": {
+      "word": "iluminar",
+      "text": "La luz empezó a iluminar la sala."
+    }
+  },
+  "round2462-esclavitud-passions": {
+    "definition": "Dependencia intensa de una pasión o deseo.",
+    "synonyms": [
+      "dependencia"
+    ],
+    "example": {
+      "word": "esclavitud",
+      "text": "Sufría la esclavitud de sus deseos."
+    },
+    "exampleSynonym": {
+      "word": "dependencia",
+      "text": "Sufría la dependencia de sus deseos."
+    }
+  },
+  "round2462-esclavitud-obligation": {
+    "definition": "Sometimiento excesivo a una obligación o trabajo.",
+    "synonyms": [
+      "sometimiento"
+    ],
+    "example": {
+      "word": "esclavitud",
+      "text": "Sentía el trabajo como una esclavitud."
+    },
+    "exampleSynonym": {
+      "word": "sometimiento",
+      "text": "Sentía el trabajo como un sometimiento."
+    }
+  },
+  "round2462-esclavizar-busy": {
+    "definition": "Mantener a alguien sujeto a un trabajo agotador.",
+    "synonyms": [
+      "someter"
+    ],
+    "example": {
+      "word": "esclavizar",
+      "text": "El trabajo llegó a esclavizarlo."
+    },
+    "exampleSynonym": {
+      "word": "someter",
+      "text": "El trabajo llegó a someterlo."
+    }
+  },
+  "round2462-esclerosis-figurative": {
+    "definition": "Rigidez que impide cambiar ideas o costumbres.",
+    "synonyms": [
+      "rigidez"
+    ],
+    "example": {
+      "word": "esclerosis",
+      "text": "Criticó la esclerosis del grupo."
+    },
+    "exampleSynonym": {
+      "word": "rigidez",
+      "text": "Criticó la rigidez del grupo."
+    }
+  },
+  "round2463-esclerotizar-tissue": {
+    "definition": "Endurecer un tejido del cuerpo.",
+    "synonyms": [
+      "endurecer"
+    ],
+    "example": {
+      "word": "esclerotizar",
+      "text": "La enfermedad puede esclerotizar el tejido."
+    },
+    "exampleSynonym": {
+      "word": "endurecer",
+      "text": "La enfermedad puede endurecer el tejido."
+    }
+  },
+  "round2463-esclerotizar-progress": {
+    "definition": "Impedir que algo siga cambiando o avanzando.",
+    "synonyms": [
+      "paralizar"
+    ],
+    "example": {
+      "word": "esclerotizar",
+      "text": "La rutina puede esclerotizar el progreso."
+    },
+    "exampleSynonym": {
+      "word": "paralizar",
+      "text": "La rutina puede paralizar el progreso."
+    }
+  },
+  "round2463-escobajo-grape-stem": {
+    "definition": "Parte del racimo que queda sin las uvas.",
+    "synonyms": [
+      "raspa"
+    ],
+    "example": {
+      "word": "escobajo",
+      "text": "Separó las uvas del escobajo."
+    },
+    "exampleSynonym": {
+      "word": "raspa",
+      "text": "Separó las uvas de la raspa."
+    }
+  },
+  "round2463-escobeta-clothes-brush": {
+    "definition": "Cepillo pequeño para limpiar la ropa.",
+    "synonyms": [
+      "cepillo pequeño"
+    ],
+    "example": {
+      "word": "escobeta",
+      "text": "Limpió la manga con la escobeta."
+    },
+    "exampleSynonym": {
+      "word": "cepillo pequeño",
+      "text": "Limpió la manga con el cepillo pequeño."
+    }
+  },
+  "round2463-escobeta-bristle-brush": {
+    "definition": "Cepillo pequeño de cerdas o alambre.",
+    "synonyms": [
+      "cepillo"
+    ],
+    "example": {
+      "word": "escobeta",
+      "text": "Frotó la superficie con la escobeta."
+    },
+    "exampleSynonym": {
+      "word": "cepillo",
+      "text": "Frotó la superficie con el cepillo."
+    }
+  },
+  "round2464-escobina-drilling": {
+    "definition": "Polvo de madera que queda al perforarla.",
+    "synonyms": [
+      "polvo de madera"
+    ],
+    "example": {
+      "word": "escobina",
+      "text": "Recogió la escobina del suelo."
+    },
+    "exampleSynonym": {
+      "word": "polvo de madera",
+      "text": "Recogió el polvo de madera del suelo."
+    }
+  },
+  "round2464-escobina-metal": {
+    "definition": "Partículas de metal que salen al limarlo.",
+    "synonyms": [
+      "limaduras"
+    ],
+    "example": {
+      "word": "escobina",
+      "text": "Recogió la escobina del banco."
+    },
+    "exampleSynonym": {
+      "word": "limaduras",
+      "text": "Recogió las limaduras del banco."
+    }
+  },
+  "round2464-escocedura": {
+    "definition": "Irritación o ardor causado por el roce.",
+    "synonyms": [
+      "irritación"
+    ],
+    "example": {
+      "word": "escocedura",
+      "text": "Tenía una escocedura en el pie."
+    },
+    "exampleSynonym": {
+      "word": "irritación",
+      "text": "Tenía una irritación en el pie."
+    }
+  },
+  "round2464-escocer-burn": {
+    "definition": "Causar ardor o picor en la piel.",
+    "synonyms": [
+      "arder"
+    ],
+    "example": {
+      "word": "escocer",
+      "text": "La crema empezó a escocer."
+    },
+    "exampleSynonym": {
+      "word": "arder",
+      "text": "La piel empezó a arder con la crema."
+    }
+  },
+  "round2464-escocer-emotional": {
+    "definition": "Causar una molestia profunda en el ánimo.",
+    "synonyms": [
+      "doler"
+    ],
+    "example": {
+      "word": "escocer",
+      "text": "La crítica podía escocerle."
+    },
+    "exampleSynonym": {
+      "word": "doler",
+      "text": "La crítica podía dolerle."
+    }
+  },
+  "round2464-escocer-feel-hurt": {
+    "definition": "Sentirse dolido por algo.",
+    "synonyms": [
+      "dolió"
+    ],
+    "example": {
+      "word": "escoció",
+      "text": "Le escoció el comentario."
+    },
+    "exampleSynonym": {
+      "word": "dolió",
+      "text": "Le dolió el comentario."
+    }
+  },
+  "round2465-escofieta": {
+    "definition": "Tocado ligero que las mujeres usaban antiguamente.",
+    "synonyms": [
+      "tocado"
+    ],
+    "example": {
+      "word": "escofieta",
+      "text": "El retrato muestra una escofieta."
+    },
+    "exampleSynonym": {
+      "word": "tocado",
+      "text": "El retrato muestra un tocado."
+    }
+  },
+  "round2465-escofina": {
+    "definition": "Herramienta áspera que sirve para dar forma a la madera.",
+    "synonyms": [
+      "lima gruesa"
+    ],
+    "example": {
+      "word": "escofina",
+      "text": "Dio forma a la madera con la escofina."
+    },
+    "exampleSynonym": {
+      "word": "lima gruesa",
+      "text": "Dio forma a la madera con la lima gruesa."
+    }
+  },
+  "round2465-escolan": {
+    "definition": "Niño que canta en un coro religioso.",
+    "synonyms": [
+      "niño cantor"
+    ],
+    "example": {
+      "word": "escolán",
+      "text": "El escolán cantó en la iglesia."
+    },
+    "exampleSynonym": {
+      "word": "niño cantor",
+      "text": "El niño cantor cantó en la iglesia."
+    }
+  },
+  "round2465-escolania": {
+    "definition": "Coro formado por niños, a menudo de una iglesia.",
+    "synonyms": [
+      "coro infantil"
+    ],
+    "example": {
+      "word": "escolanía",
+      "text": "Escucharon la escolanía."
+    },
+    "exampleSynonym": {
+      "word": "coro infantil",
+      "text": "Escucharon el coro infantil."
+    }
+  },
+  "round2467-escombrar-rubble": {
+    "definition": "Quitar los restos de una construcción caída.",
+    "synonyms": [
+      "retirar escombros"
+    ],
+    "example": {
+      "word": "escombrar",
+      "text": "Empezaron a escombrar la casa."
+    },
+    "exampleSynonym": {
+      "word": "retirar escombros",
+      "text": "Empezaron a retirar escombros de la casa."
+    }
+  },
+  "round2467-escombrar-clear": {
+    "definition": "Quitar lo que estorba en un lugar.",
+    "synonyms": [
+      "despejar"
+    ],
+    "example": {
+      "word": "escombrar",
+      "text": "Hay que escombrar el paso."
+    },
+    "exampleSynonym": {
+      "word": "despejar",
+      "text": "Hay que despejar el paso."
+    }
+  },
+  "round2468-escomerse": {
+    "definition": "Desgastarse poco a poco por el uso.",
+    "synonyms": [
+      "gastarse"
+    ],
+    "example": {
+      "word": "escomerse",
+      "text": "La tela empezó a escomerse."
+    },
+    "exampleSynonym": {
+      "word": "gastarse",
+      "text": "La tela empezó a gastarse."
+    }
+  },
+  "round2470-escorchar-peel": {
+    "definition": "Quitar la piel o corteza de algo.",
+    "synonyms": [
+      "pelar"
+    ],
+    "example": {
+      "word": "escorchar",
+      "text": "Empezó a escorchar el árbol."
+    },
+    "exampleSynonym": {
+      "word": "pelar",
+      "text": "Empezó a pelar el árbol."
+    }
+  },
+  "round2471-escorial-heap": {
+    "definition": "Montón de residuos que quedan al fabricar metales.",
+    "synonyms": [
+      "montón de escoria"
+    ],
+    "example": {
+      "word": "escorial",
+      "text": "El escorial creció junto a la fábrica."
+    },
+    "exampleSynonym": {
+      "word": "montón de escoria",
+      "text": "El montón de escoria creció junto a la fábrica."
+    }
+  },
+  "round2471-escorrentia-rain": {
+    "definition": "Agua de lluvia que corre sobre el terreno.",
+    "synonyms": [
+      "agua superficial"
+    ],
+    "example": {
+      "word": "escorrentía",
+      "text": "La escorrentía arrastró tierra."
+    },
+    "exampleSynonym": {
+      "word": "agua superficial",
+      "text": "El agua superficial arrastró tierra."
+    }
+  },
+  "round2471-escorrentia-overflow": {
+    "definition": "Agua que sale de un río o depósito al desbordarse.",
+    "synonyms": [
+      "desbordamiento"
+    ],
+    "example": {
+      "word": "escorrentía",
+      "text": "La escorrentía inundó el campo."
+    },
+    "exampleSynonym": {
+      "word": "desbordamiento",
+      "text": "El desbordamiento inundó el campo."
+    }
+  },
+  "round2472-escorzo-action": {
+    "definition": "Figura representada como si se dirigiera hacia quien mira.",
+    "synonyms": [
+      "vista en escorzo"
+    ],
+    "example": {
+      "word": "escorzo",
+      "text": "Estudió el escorzo de la figura."
+    },
+    "exampleSynonym": {
+      "word": "vista en escorzo",
+      "text": "Estudió la vista en escorzo de la figura."
+    }
+  },
+  "round2472-escotismo": {
+    "definition": "Doctrina filosófica basada en las ideas de Duns Escoto.",
+    "synonyms": [
+      "filosofía de Duns Escoto"
+    ],
+    "example": {
+      "word": "escotismo",
+      "text": "Estudió el escotismo medieval."
+    },
+    "exampleSynonym": {
+      "word": "filosofía de Duns Escoto",
+      "text": "Estudió la filosofía de Duns Escoto medieval."
+    }
+  },
+  "round2472-escozor-body": {
+    "definition": "Sensación de dolor o picor parecida a una quemadura.",
+    "synonyms": [
+      "ardor"
+    ],
+    "example": {
+      "word": "escozor",
+      "text": "Sintió escozor en la piel."
+    },
+    "exampleSynonym": {
+      "word": "ardor",
+      "text": "Sintió ardor en la piel."
+    }
+  },
+  "round2472-escozor-emotional": {
+    "definition": "Dolor causado por una pena o una ofensa.",
+    "synonyms": [
+      "dolor"
+    ],
+    "example": {
+      "word": "escozor",
+      "text": "La crítica le produjo escozor."
+    },
+    "exampleSynonym": {
+      "word": "dolor",
+      "text": "La crítica le produjo dolor."
+    }
+  },
+  "round2473-escribania-office": {
+    "definition": "Oficina donde trabaja un escribano o notario.",
+    "synonyms": [
+      "oficina notarial"
+    ],
+    "example": {
+      "word": "escribanía",
+      "text": "Acudió a la escribanía."
+    },
+    "exampleSynonym": {
+      "word": "oficina notarial",
+      "text": "Acudió a la oficina notarial."
+    }
+  },
+  "round2473-caoba-tree": {
+    "definition": "Árbol tropical americano de madera muy apreciada.",
+    "synonyms": [
+      "árbol de caoba"
+    ],
+    "example": {
+      "word": "caoba",
+      "text": "Plantaron una caoba."
+    },
+    "exampleSynonym": {
+      "word": "árbol de caoba",
+      "text": "Plantaron un árbol de caoba."
+    }
+  },
+  "round2473-caoba-color": {
+    "definition": "Color rojizo oscuro de la madera de caoba.",
+    "synonyms": [
+      "rojo oscuro"
+    ],
+    "example": {
+      "word": "caoba",
+      "text": "Eligió un tono caoba."
+    },
+    "exampleSynonym": {
+      "word": "rojo oscuro",
+      "text": "Eligió un tono rojo oscuro."
+    }
+  },
+  "round2473-maharaja": {
+    "definition": "Rey o príncipe de la India.",
+    "synonyms": [
+      "soberano indio"
+    ],
+    "example": {
+      "word": "maharajá",
+      "text": "El relato habla de un maharajá."
+    },
+    "exampleSynonym": {
+      "word": "soberano indio",
+      "text": "El relato habla de un soberano indio."
+    }
+  },
+  "round2473-maharani-wife": {
+    "definition": "Mujer casada con un maharajá.",
+    "synonyms": [
+      "esposa del maharajá"
+    ],
+    "example": {
+      "word": "maharaní",
+      "text": "El retrato muestra a la maharaní."
+    },
+    "exampleSynonym": {
+      "word": "esposa del maharajá",
+      "text": "El retrato muestra a la esposa del maharajá."
+    }
+  },
+  "round2475-escroto": {
+    "definition": "Bolsa de piel que rodea los testículos.",
+    "synonyms": [
+      "bolsa escrotal"
+    ],
+    "example": {
+      "word": "escroto",
+      "text": "El dibujo señala el escroto."
+    },
+    "exampleSynonym": {
+      "word": "bolsa escrotal",
+      "text": "El dibujo señala la bolsa escrotal."
+    }
+  },
+  "round2475-escrupulo-moral": {
+    "definition": "Duda sobre si una acción está bien o mal.",
+    "synonyms": [
+      "duda moral"
+    ],
+    "example": {
+      "word": "escrúpulo",
+      "text": "Tuvo un escrúpulo al decidir."
+    },
+    "exampleSynonym": {
+      "word": "duda moral",
+      "text": "Tuvo una duda moral al decidir."
+    }
+  },
+  "round2475-escrupulo-aversion": {
+    "definition": "Rechazo o asco hacia algo, especialmente comida.",
+    "synonyms": [
+      "asco"
+    ],
+    "example": {
+      "word": "escrúpulo",
+      "text": "Sentía escrúpulo ante aquel alimento."
+    },
+    "exampleSynonym": {
+      "word": "asco",
+      "text": "Sentía asco ante aquel alimento."
+    }
+  },
+  "round2475-escrupulo-cuidado": {
+    "definition": "Cuidado y exactitud al cumplir una tarea.",
+    "synonyms": [
+      "esmero"
+    ],
+    "example": {
+      "word": "escrúpulo",
+      "text": "Trabajó con escrúpulo."
+    },
+    "exampleSynonym": {
+      "word": "esmero",
+      "text": "Trabajó con esmero."
+    }
+  },
+  "round2475-escrutar-examine": {
+    "definition": "Examinar algo con mucha atención.",
+    "synonyms": [
+      "examinar"
+    ],
+    "example": {
+      "word": "escrutar",
+      "text": "Quiso escrutar el rostro del niño."
+    },
+    "exampleSynonym": {
+      "word": "examinar",
+      "text": "Quiso examinar el rostro del niño."
+    }
+  },
+  "round2475-escrutar-votes": {
+    "definition": "Contar los votos de una elección.",
+    "synonyms": [
+      "contar"
+    ],
+    "example": {
+      "word": "escrutar",
+      "text": "Empezaron a escrutar los votos."
+    },
+    "exampleSynonym": {
+      "word": "contar",
+      "text": "Empezaron a contar los votos."
+    }
+  },
+  "round2476-escrutinio-examen": {
+    "definition": "Revisión atenta de algo para comprobarlo.",
+    "synonyms": [
+      "examen"
+    ],
+    "example": {
+      "word": "escrutinio",
+      "text": "El plan pasó un escrutinio detallado."
+    },
+    "exampleSynonym": {
+      "word": "examen",
+      "text": "El plan pasó un examen detallado."
+    }
+  },
+  "round2476-escrutinio-elecciones": {
+    "definition": "Recuento y comprobación de los votos de una elección.",
+    "synonyms": [
+      "recuento"
+    ],
+    "example": {
+      "word": "escrutinio",
+      "text": "Terminó el escrutinio de votos."
+    },
+    "exampleSynonym": {
+      "word": "recuento",
+      "text": "Terminó el recuento de votos."
+    }
+  },
+  "round2476-escuadrar": {
+    "definition": "Dar a una pieza caras que formen ángulos rectos.",
+    "synonyms": [
+      "dar forma rectangular"
+    ],
+    "example": {
+      "word": "escuadrar",
+      "text": "Necesitaba escuadrar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "dar forma rectangular",
+      "text": "Necesitaba dar forma rectangular a la pieza."
+    }
+  },
+  "round2476-escuadreo": {
+    "definition": "Medición de una superficie en unidades cuadradas.",
+    "synonyms": [
+      "medición de superficie"
+    ],
+    "example": {
+      "word": "escuadreo",
+      "text": "Hizo el escuadreo del terreno."
+    },
+    "exampleSynonym": {
+      "word": "medición de superficie",
+      "text": "Hizo la medición de superficie del terreno."
+    }
+  },
+  "round2476-escualidez": {
+    "definition": "Delgadez extrema que da aspecto de debilidad.",
+    "synonyms": [
+      "delgadez"
+    ],
+    "example": {
+      "word": "escualidez",
+      "text": "Le preocupó su escualidez."
+    },
+    "exampleSynonym": {
+      "word": "delgadez",
+      "text": "Le preocupó su delgadez."
+    }
+  },
+  "round2476-escualido-delgadez": {
+    "definition": "Muy delgado y con aspecto débil.",
+    "synonyms": [
+      "delgadísimo"
+    ],
+    "example": {
+      "word": "escuálido",
+      "text": "Se veía escuálido tras la enfermedad."
+    },
+    "exampleSynonym": {
+      "word": "delgadísimo",
+      "text": "Se veía delgadísimo tras la enfermedad."
+    }
+  },
+  "round2476-escualido-escaso": {
+    "definition": "Muy escaso o pequeño.",
+    "synonyms": [
+      "exiguo"
+    ],
+    "example": {
+      "word": "escuálido",
+      "text": "Tenían un presupuesto escuálido."
+    },
+    "exampleSynonym": {
+      "word": "exiguo",
+      "text": "Tenían un presupuesto exiguo."
+    }
+  },
+  "round2477-escudar-proteger": {
+    "definition": "Proteger a alguien de un peligro.",
+    "synonyms": [
+      "proteger"
+    ],
+    "example": {
+      "word": "escudar",
+      "text": "Intentó escudar a su compañero."
+    },
+    "exampleSynonym": {
+      "word": "proteger",
+      "text": "Intentó proteger a su compañero."
+    }
+  },
+  "round2477-escudella": {
+    "definition": "Guiso catalán con verduras, arroz y fideos.",
+    "synonyms": [
+      "guiso catalán"
+    ],
+    "example": {
+      "word": "escudella",
+      "text": "Sirvieron escudella para comer."
+    },
+    "exampleSynonym": {
+      "word": "guiso catalán",
+      "text": "Sirvieron un guiso catalán para comer."
+    }
+  },
+  "round2477-escuderear": {
+    "definition": "Servir y acompañar a una persona importante.",
+    "synonyms": [
+      "acompañar"
+    ],
+    "example": {
+      "word": "escuderear",
+      "text": "Le tocaba escuderear al señor."
+    },
+    "exampleSynonym": {
+      "word": "acompañar",
+      "text": "Le tocaba acompañar al señor."
+    }
+  },
+  "round2477-escudero-paje": {
+    "definition": "Ayudante de un caballero en la Edad Media.",
+    "synonyms": [
+      "paje"
+    ],
+    "example": {
+      "word": "escudero",
+      "text": "El escudero acompañó al caballero."
+    },
+    "exampleSynonym": {
+      "word": "paje",
+      "text": "El paje acompañó al caballero."
+    }
+  },
+  "round2477-escudero-servidor": {
+    "definition": "Persona que antiguamente servía y acompañaba a un señor.",
+    "synonyms": [
+      "servidor"
+    ],
+    "example": {
+      "word": "escudero",
+      "text": "El escudero seguía al señor."
+    },
+    "exampleSynonym": {
+      "word": "servidor",
+      "text": "El servidor seguía al señor."
+    }
+  }
+}
