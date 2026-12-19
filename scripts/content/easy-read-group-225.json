@@ -1,0 +1,1402 @@
+{
+  "penumbroso": {
+    "definition": "Que está a medio iluminar.",
+    "synonyms": [
+      "poco iluminado"
+    ],
+    "example": {
+      "word": "penumbroso",
+      "text": "Entró en un cuarto penumbroso."
+    },
+    "exampleSynonym": {
+      "word": "poco iluminado",
+      "text": "Entró en un cuarto poco iluminado."
+    }
+  },
+  "piquillo": {
+    "definition": "Pimiento pequeño y rojo que suele comerse asado.",
+    "synonyms": [
+      "pimiento de piquillo"
+    ],
+    "example": {
+      "word": "piquillo",
+      "text": "Preparó un piquillo relleno."
+    },
+    "exampleSynonym": {
+      "word": "pimiento de piquillo",
+      "text": "Preparó un pimiento de piquillo relleno."
+    }
+  },
+  "posventa": {
+    "definition": "Atención que recibe el cliente después de comprar algo.",
+    "synonyms": [
+      "servicio posterior a la venta"
+    ],
+    "example": {
+      "word": "posventa",
+      "text": "Llamó al servicio de posventa."
+    },
+    "exampleSynonym": {
+      "word": "servicio posterior a la venta",
+      "text": "Llamó al servicio posterior a la venta."
+    }
+  },
+  "prolapso": {
+    "definition": "Descenso de un órgano de su posición habitual.",
+    "synonyms": [
+      "descenso de un órgano"
+    ],
+    "example": {
+      "word": "prolapso",
+      "text": "El médico explicó el prolapso."
+    },
+    "exampleSynonym": {
+      "word": "descenso de un órgano",
+      "text": "El médico explicó el descenso de un órgano."
+    }
+  },
+  "radioenlace": {
+    "definition": "Conexión entre dos puntos mediante ondas de radio.",
+    "synonyms": [
+      "enlace por radio"
+    ],
+    "example": {
+      "word": "radioenlace",
+      "text": "Instalaron un radioenlace."
+    },
+    "exampleSynonym": {
+      "word": "enlace por radio",
+      "text": "Instalaron un enlace por radio."
+    }
+  },
+  "ulcerativo": {
+    "definition": "Que causa úlceras o presenta úlceras.",
+    "synonyms": [
+      "que causa úlceras"
+    ],
+    "example": {
+      "word": "ulcerativo",
+      "text": "Describió un proceso ulcerativo."
+    },
+    "exampleSynonym": {
+      "word": "que causa úlceras",
+      "text": "Describió un proceso que causa úlceras."
+    }
+  },
+  "videomarcador": {
+    "definition": "Pantalla que muestra el resultado y el tiempo de un partido.",
+    "synonyms": [
+      "marcador de pantalla"
+    ],
+    "example": {
+      "word": "videomarcador",
+      "text": "Miró el videomarcador."
+    },
+    "exampleSynonym": {
+      "word": "marcador de pantalla",
+      "text": "Miró el marcador de pantalla."
+    }
+  },
+  "zaguera": {
+    "definition": "Parte posterior de algo.",
+    "synonyms": [
+      "parte de atrás"
+    ],
+    "example": {
+      "word": "zaguera",
+      "text": "Pasó a la zaguera de la casa."
+    },
+    "exampleSynonym": {
+      "word": "parte de atrás",
+      "text": "Pasó a la parte de atrás de la casa."
+    }
+  },
+  "revistera": {
+    "definition": "Mueble o soporte para colocar revistas.",
+    "synonyms": [
+      "soporte para revistas"
+    ],
+    "example": {
+      "word": "revistera",
+      "text": "Dejó la revista en la revistera."
+    },
+    "exampleSynonym": {
+      "word": "soporte para revistas",
+      "text": "Dejó la revista en el soporte para revistas."
+    }
+  },
+  "andorrero": {
+    "definition": "Que suele andar mucho por las calles.",
+    "synonyms": [
+      "callejero"
+    ],
+    "example": {
+      "word": "andorrero",
+      "text": "Era un muchacho andorrero."
+    },
+    "exampleSynonym": {
+      "word": "callejero",
+      "text": "Era un muchacho callejero."
+    }
+  },
+  "anglofilia": {
+    "definition": "Simpatía por Inglaterra y su cultura.",
+    "synonyms": [
+      "admiración por Inglaterra"
+    ],
+    "example": {
+      "word": "anglofilia",
+      "text": "Escribió sobre su anglofilia."
+    },
+    "exampleSynonym": {
+      "word": "admiración por Inglaterra",
+      "text": "Escribió sobre su admiración por Inglaterra."
+    }
+  },
+  "antidemocracia": {
+    "definition": "Actitud contraria a la democracia.",
+    "synonyms": [
+      "rechazo de la democracia"
+    ],
+    "example": {
+      "word": "antidemocracia",
+      "text": "Denunció la antidemocracia del grupo."
+    },
+    "exampleSynonym": {
+      "word": "rechazo de la democracia",
+      "text": "Denunció el rechazo de la democracia en el grupo."
+    }
+  },
+  "antiflatulento": {
+    "definition": "Que ayuda a reducir los gases intestinales.",
+    "synonyms": [
+      "contra los gases"
+    ],
+    "example": {
+      "word": "antiflatulento",
+      "text": "Consultó por un remedio antiflatulento."
+    },
+    "exampleSynonym": {
+      "word": "contra los gases",
+      "text": "Consultó por un remedio contra los gases."
+    }
+  },
+  "antipoetico": {
+    "definition": "Que se opone a la poesía o a sus formas habituales.",
+    "synonyms": [
+      "contrario a la poesía"
+    ],
+    "example": {
+      "word": "antipoético",
+      "text": "Buscó un estilo antipoético."
+    },
+    "exampleSynonym": {
+      "word": "contrario a la poesía",
+      "text": "Buscó un estilo contrario a la poesía."
+    }
+  },
+  "anginoso": {
+    "definition": "Relacionado con la angina o acompañado de ella.",
+    "synonyms": [
+      "de angina"
+    ],
+    "example": {
+      "word": "anginoso",
+      "text": "Describió un dolor anginoso."
+    },
+    "exampleSynonym": {
+      "word": "de angina",
+      "text": "Describió un dolor de angina."
+    }
+  },
+  "anglicano": {
+    "definition": "Que sigue la Iglesia anglicana o pertenece a ella.",
+    "synonyms": [
+      "de la Iglesia anglicana"
+    ],
+    "example": {
+      "word": "anglicano",
+      "text": "Visitó un templo anglicano."
+    },
+    "exampleSynonym": {
+      "word": "de la Iglesia anglicana",
+      "text": "Visitó un templo de la Iglesia anglicana."
+    }
+  },
+  "antelina": {
+    "definition": "Tejido que imita la piel de ante.",
+    "synonyms": [
+      "tejido de imitación de ante"
+    ],
+    "example": {
+      "word": "antelina",
+      "text": "Compró una chaqueta de antelina."
+    },
+    "exampleSynonym": {
+      "word": "tejido de imitación de ante",
+      "text": "Compró una chaqueta de tejido de imitación de ante."
+    }
+  },
+  "anticiclonico": {
+    "definition": "Relacionado con un anticiclón, una zona de alta presión del aire.",
+    "synonyms": [
+      "de anticiclón"
+    ],
+    "example": {
+      "word": "anticiclónico",
+      "text": "Llegó una masa de aire anticiclónico."
+    },
+    "exampleSynonym": {
+      "word": "de anticiclón",
+      "text": "Llegó una masa de aire de anticiclón."
+    }
+  },
+  "aracnologia": {
+    "definition": "Estudio de los arácnidos, como las arañas.",
+    "synonyms": [
+      "estudio de los arácnidos"
+    ],
+    "example": {
+      "word": "aracnología",
+      "text": "Se interesó por la aracnología."
+    },
+    "exampleSynonym": {
+      "word": "estudio de los arácnidos",
+      "text": "Se interesó por el estudio de los arácnidos."
+    }
+  },
+  "archivologo": {
+    "definition": "Persona que estudia y organiza archivos.",
+    "synonyms": [
+      "especialista en archivos"
+    ],
+    "example": {
+      "word": "archivólogo",
+      "text": "Consultó al archivólogo."
+    },
+    "exampleSynonym": {
+      "word": "especialista en archivos",
+      "text": "Consultó al especialista en archivos."
+    }
+  },
+  "ardiloso": {
+    "definition": "Que actúa con astucia. Se usa en algunas regiones.",
+    "synonyms": [
+      "astuto"
+    ],
+    "example": {
+      "word": "ardiloso",
+      "text": "Era un vecino ardiloso."
+    },
+    "exampleSynonym": {
+      "word": "astuto",
+      "text": "Era un vecino astuto."
+    }
+  },
+  "ardorada": {
+    "definition": "Rubor que enrojece la cara. Se usa en Cuenca.",
+    "synonyms": [
+      "oleada de rubor"
+    ],
+    "example": {
+      "word": "ardorada",
+      "text": "Sintió una ardorada."
+    },
+    "exampleSynonym": {
+      "word": "oleada de rubor",
+      "text": "Sintió una oleada de rubor."
+    }
+  },
+  "argamula": {
+    "definition": "Planta de hojas ásperas, llamada también lengua de buey. Se usa en Andalucía.",
+    "synonyms": [
+      "lengua de buey"
+    ],
+    "example": {
+      "word": "argamula",
+      "text": "Encontró una argamula en el campo."
+    },
+    "exampleSynonym": {
+      "word": "lengua de buey",
+      "text": "Encontró una lengua de buey en el campo."
+    }
+  },
+  "arrastradizo": {
+    "definition": "Que se puede llevar arrastrando. También se dice de algo muy repetido.",
+    "synonyms": [
+      "fácil de arrastrar"
+    ],
+    "example": {
+      "word": "arrastradizo",
+      "text": "Era un objeto arrastradizo."
+    },
+    "exampleSynonym": {
+      "word": "fácil de arrastrar",
+      "text": "Era un objeto fácil de arrastrar."
+    }
+  },
+  "arrebatoso": {
+    "definition": "Que actúa de pronto y con mucho ímpetu.",
+    "synonyms": [
+      "impetuoso"
+    ],
+    "example": {
+      "word": "arrebatoso",
+      "text": "Era un joven arrebatoso."
+    },
+    "exampleSynonym": {
+      "word": "impetuoso",
+      "text": "Era un joven impetuoso."
+    }
+  },
+  "arredomado": {
+    "definition": "Muy astuto, a menudo con mala intención.",
+    "synonyms": [
+      "astuto"
+    ],
+    "example": {
+      "word": "arredomado",
+      "text": "Lo creían un pícaro arredomado."
+    },
+    "exampleSynonym": {
+      "word": "astuto",
+      "text": "Lo creían un pícaro astuto."
+    }
+  },
+  "arrocado": {
+    "definition": "Que tiene forma de rueca.",
+    "synonyms": [
+      "con forma de rueca"
+    ],
+    "example": {
+      "word": "arrocado",
+      "text": "Vio un adorno arrocado."
+    },
+    "exampleSynonym": {
+      "word": "con forma de rueca",
+      "text": "Vio un adorno con forma de rueca."
+    }
+  },
+  "arundineo": {
+    "definition": "Relacionado con las cañas.",
+    "synonyms": [
+      "de cañas"
+    ],
+    "example": {
+      "word": "arundíneo",
+      "text": "Estudió un tejido arundíneo."
+    },
+    "exampleSynonym": {
+      "word": "de cañas",
+      "text": "Estudió un tejido de cañas."
+    }
+  },
+  "asacristanado": {
+    "definition": "Que se parece a un sacristán en su aspecto o conducta.",
+    "synonyms": [
+      "parecido a un sacristán"
+    ],
+    "example": {
+      "word": "asacristanado",
+      "text": "Tenía un aire asacristanado."
+    },
+    "exampleSynonym": {
+      "word": "parecido a un sacristán",
+      "text": "Tenía un aire parecido a un sacristán."
+    }
+  },
+  "asbestino": {
+    "definition": "Relacionado con el asbesto, también llamado amianto.",
+    "synonyms": [
+      "de amianto"
+    ],
+    "example": {
+      "word": "asbestino",
+      "text": "Encontraron material asbestino."
+    },
+    "exampleSynonym": {
+      "word": "de amianto",
+      "text": "Encontraron material de amianto."
+    }
+  },
+  "asceterio": {
+    "definition": "Comunidad religiosa de personas que viven retiradas.",
+    "synonyms": [
+      "comunidad religiosa"
+    ],
+    "example": {
+      "word": "asceterio",
+      "text": "Visitó un asceterio."
+    },
+    "exampleSynonym": {
+      "word": "comunidad religiosa",
+      "text": "Visitó una comunidad religiosa."
+    }
+  },
+  "ascitico": {
+    "definition": "Que padece ascitis, una acumulación de líquido en el abdomen.",
+    "synonyms": [
+      "con ascitis"
+    ],
+    "example": {
+      "word": "ascítico",
+      "text": "El médico describió un paciente ascítico."
+    },
+    "exampleSynonym": {
+      "word": "con ascitis",
+      "text": "El médico describió un paciente con ascitis."
+    }
+  },
+  "aseverativo": {
+    "definition": "Que afirma algo con seguridad.",
+    "synonyms": [
+      "afirmativo"
+    ],
+    "example": {
+      "word": "aseverativo",
+      "text": "Usó un tono aseverativo."
+    },
+    "exampleSynonym": {
+      "word": "afirmativo",
+      "text": "Usó un tono afirmativo."
+    }
+  },
+  "asimilativo": {
+    "definition": "Que ayuda a incorporar o comprender algo.",
+    "synonyms": [
+      "que facilita la asimilación"
+    ],
+    "example": {
+      "word": "asimilativo",
+      "text": "Describió un proceso asimilativo."
+    },
+    "exampleSynonym": {
+      "word": "que facilita la asimilación",
+      "text": "Describió un proceso que facilita la asimilación."
+    }
+  },
+  "asiriologo": {
+    "definition": "Persona que estudia la lengua y cultura de la antigua Asiria.",
+    "synonyms": [
+      "especialista en Asiria"
+    ],
+    "example": {
+      "word": "asiriólogo",
+      "text": "Entrevistaron al asiriólogo."
+    },
+    "exampleSynonym": {
+      "word": "especialista en Asiria",
+      "text": "Entrevistaron al especialista en Asiria."
+    }
+  },
+  "asonantico": {
+    "definition": "Relacionado con la rima asonante. Las vocales coinciden desde la sílaba tónica.",
+    "synonyms": [
+      "de rima asonante"
+    ],
+    "example": {
+      "word": "asonántico",
+      "text": "Leyó un verso asonántico."
+    },
+    "exampleSynonym": {
+      "word": "de rima asonante",
+      "text": "Leyó un verso de rima asonante."
+    }
+  },
+  "aspador": {
+    "definition": "Instrumento para recoger hilo en vueltas. También, quien lo usa.",
+    "synonyms": [
+      "instrumento para devanar"
+    ],
+    "example": {
+      "word": "aspador",
+      "text": "Usó un aspador."
+    },
+    "exampleSynonym": {
+      "word": "instrumento para devanar",
+      "text": "Usó un instrumento para devanar."
+    }
+  },
+  "astenico": {
+    "definition": "Que tiene poca fuerza o padece debilidad.",
+    "synonyms": [
+      "débil"
+    ],
+    "example": {
+      "word": "asténico",
+      "text": "Se sentía asténico."
+    },
+    "exampleSynonym": {
+      "word": "débil",
+      "text": "Se sentía débil."
+    }
+  },
+  "asuntivo": {
+    "definition": "Relacionado con la acción de asumir algo.",
+    "synonyms": [
+      "de asunción"
+    ],
+    "example": {
+      "word": "asuntivo",
+      "text": "Estudió el acto asuntivo."
+    },
+    "exampleSynonym": {
+      "word": "de asunción",
+      "text": "Estudió el acto de asunción."
+    }
+  },
+  "atador": {
+    "definition": "Que ata algo. También, quien ata los haces de cereal.",
+    "synonyms": [
+      "que ata"
+    ],
+    "example": {
+      "word": "atador",
+      "text": "Era el atador de los haces."
+    },
+    "exampleSynonym": {
+      "word": "que ata",
+      "text": "Era un trabajador que ata los haces."
+    }
+  },
+  "atafetanado": {
+    "definition": "Que se parece al tafetán, un tejido fino y ligero.",
+    "synonyms": [
+      "parecido al tafetán"
+    ],
+    "example": {
+      "word": "atafetanado",
+      "text": "Llevaba un tejido atafetanado."
+    },
+    "exampleSynonym": {
+      "word": "parecido al tafetán",
+      "text": "Llevaba un tejido parecido al tafetán."
+    }
+  },
+  "atajador": {
+    "definition": "Que detiene algo.",
+    "synonyms": [
+      "quien frena"
+    ],
+    "example": {
+      "word": "atajador",
+      "text": "Actuó como atajador del avance."
+    },
+    "exampleSynonym": {
+      "word": "quien frena",
+      "text": "Fue quien frena el avance."
+    }
+  },
+  "atalayador": {
+    "definition": "Persona que vigila desde un lugar alto. También, quien intenta saberlo todo.",
+    "synonyms": [
+      "vigilante"
+    ],
+    "example": {
+      "word": "atalayador",
+      "text": "El atalayador miró desde la torre."
+    },
+    "exampleSynonym": {
+      "word": "vigilante",
+      "text": "El vigilante miró desde la torre."
+    }
+  },
+  "uralaltaico": {
+    "definition": "Relacionado con una antigua hipótesis sobre el origen común de ciertas lenguas.",
+    "synonyms": [
+      "de la hipótesis uralo-altaica"
+    ],
+    "example": {
+      "word": "uralaltaico",
+      "text": "Leyó un estudio uralaltaico."
+    },
+    "exampleSynonym": {
+      "word": "de la hipótesis uralo-altaica",
+      "text": "Leyó un estudio de la hipótesis uralo-altaica."
+    }
+  },
+  "zamborondon": {
+    "definition": "Grueso y de forma poco cuidada.",
+    "synonyms": [
+      "tosco"
+    ],
+    "example": {
+      "word": "zamborondón",
+      "text": "Hizo un objeto zamborondón."
+    },
+    "exampleSynonym": {
+      "word": "tosco",
+      "text": "Hizo un objeto tosco."
+    }
+  },
+  "parietal": {
+    "definition": "Relacionado con una pared o con los huesos superiores del cráneo.",
+    "synonyms": [
+      "de la pared"
+    ],
+    "example": {
+      "word": "parietal",
+      "text": "Estudió la zona parietal del cráneo."
+    },
+    "exampleSynonym": {
+      "word": "de la pared",
+      "text": "Estudió la zona de la pared del cráneo."
+    }
+  },
+  "exotermico": {
+    "definition": "Que libera calor durante una reacción.",
+    "synonyms": [
+      "que desprende calor"
+    ],
+    "example": {
+      "word": "exotérmica",
+      "text": "Observaron una reacción exotérmica."
+    },
+    "exampleSynonym": {
+      "word": "que desprende calor",
+      "text": "Observaron una reacción que desprende calor."
+    }
+  },
+  "milbillonesima": {
+    "definition": "Una de las mil billones de partes iguales de un todo.",
+    "synonyms": [
+      "parte entre mil billones"
+    ],
+    "example": {
+      "word": "milbillonésima",
+      "text": "Calculó una milbillonésima del total."
+    },
+    "exampleSynonym": {
+      "word": "parte entre mil billones",
+      "text": "Calculó una parte entre mil billones del total."
+    }
+  },
+  "barrisco": {
+    "definition": "En conjunto y sin distinguir unas cosas de otras.",
+    "synonyms": [
+      "en conjunto"
+    ],
+    "example": {
+      "word": "barrisco",
+      "text": "Compró la mercancía al barrisco."
+    },
+    "exampleSynonym": {
+      "word": "en conjunto",
+      "text": "Compró la mercancía en conjunto."
+    }
+  },
+  "batihoja": {
+    "definition": "Persona que golpea el oro para formar láminas finas.",
+    "synonyms": [
+      "batidor de oro"
+    ],
+    "example": {
+      "word": "batihoja",
+      "text": "El batihoja preparó las láminas."
+    },
+    "exampleSynonym": {
+      "word": "batidor de oro",
+      "text": "El batidor de oro preparó las láminas."
+    }
+  },
+  "batua": {
+    "definition": "Variedad unificada y oficial del euskera.",
+    "synonyms": [
+      "euskera unificado"
+    ],
+    "example": {
+      "word": "batúa",
+      "text": "Estudia el batúa."
+    },
+    "exampleSynonym": {
+      "word": "euskera unificado",
+      "text": "Estudia el euskera unificado."
+    }
+  },
+  "begum": {
+    "definition": "Título de honor dado a princesas de la India musulmana.",
+    "synonyms": [
+      "título de princesa"
+    ],
+    "example": {
+      "word": "begum",
+      "text": "La llamaban begum."
+    },
+    "exampleSynonym": {
+      "word": "título de princesa",
+      "text": "Le daban el título de princesa."
+    }
+  },
+  "borrina": {
+    "definition": "Niebla espesa y húmeda. Se usa en Asturias y León.",
+    "synonyms": [
+      "niebla espesa"
+    ],
+    "example": {
+      "word": "borrina",
+      "text": "La borrina cubrió el camino."
+    },
+    "exampleSynonym": {
+      "word": "niebla espesa",
+      "text": "La niebla espesa cubrió el camino."
+    }
+  },
+  "buchete": {
+    "definition": "Mejilla hinchada.",
+    "synonyms": [
+      "mejilla inflada"
+    ],
+    "example": {
+      "word": "buchete",
+      "text": "Tenía un buchete hinchado."
+    },
+    "exampleSynonym": {
+      "word": "mejilla inflada",
+      "text": "Tenía una mejilla inflada."
+    }
+  },
+  "butaque": {
+    "definition": "Silla de madera y cuero con el respaldo inclinado.",
+    "synonyms": [
+      "silla reclinada"
+    ],
+    "example": {
+      "word": "butaque",
+      "text": "Se sentó en el butaque."
+    },
+    "exampleSynonym": {
+      "word": "silla reclinada",
+      "text": "Se sentó en la silla reclinada."
+    }
+  },
+  "canope": {
+    "definition": "Recipiente egipcio donde se guardaban órganos de un cuerpo momificado.",
+    "synonyms": [
+      "vaso canopo"
+    ],
+    "example": {
+      "word": "canope",
+      "text": "Vio un canope en el museo."
+    },
+    "exampleSynonym": {
+      "word": "vaso canopo",
+      "text": "Vio un vaso canopo en el museo."
+    }
+  },
+  "cepellon": {
+    "definition": "Tierra que queda pegada a las raíces al sacar una planta.",
+    "synonyms": [
+      "bola de tierra y raíces"
+    ],
+    "example": {
+      "word": "cepellón",
+      "text": "Conservó el cepellón al trasplantar."
+    },
+    "exampleSynonym": {
+      "word": "bola de tierra y raíces",
+      "text": "Conservó la bola de tierra y raíces al trasplantar."
+    }
+  },
+  "chichinabo": {
+    "definition": "De poca importancia o valor.",
+    "synonyms": [
+      "insignificante"
+    ],
+    "example": {
+      "word": "chichinabo",
+      "text": "Era un asunto de chichinabo."
+    },
+    "exampleSynonym": {
+      "word": "insignificante",
+      "text": "Era un asunto insignificante."
+    }
+  },
+  "contracarril": {
+    "definition": "Carril auxiliar situado junto a otro para guiar las ruedas.",
+    "synonyms": [
+      "carril auxiliar"
+    ],
+    "example": {
+      "word": "contracarril",
+      "text": "Revisaron el contracarril."
+    },
+    "exampleSynonym": {
+      "word": "carril auxiliar",
+      "text": "Revisaron el carril auxiliar."
+    }
+  },
+  "craticula": {
+    "definition": "Ventana pequeña por donde se daba la comunión a las monjas.",
+    "synonyms": [
+      "ventana de comunión"
+    ],
+    "example": {
+      "word": "cratícula",
+      "text": "Vieron la cratícula del convento."
+    },
+    "exampleSynonym": {
+      "word": "ventana de comunión",
+      "text": "Vieron la ventana de comunión del convento."
+    }
+  },
+  "cuesquiza": {
+    "definition": "Serie de golpes que recibe una persona.",
+    "synonyms": [
+      "paliza"
+    ],
+    "example": {
+      "word": "cuesquiza",
+      "text": "El relato menciona una cuesquiza."
+    },
+    "exampleSynonym": {
+      "word": "paliza",
+      "text": "El relato menciona una paliza."
+    }
+  },
+  "dactilologia": {
+    "definition": "Comunicación mediante letras representadas con los dedos.",
+    "synonyms": [
+      "alfabeto manual"
+    ],
+    "example": {
+      "word": "dactilología",
+      "text": "Aprendió dactilología."
+    },
+    "exampleSynonym": {
+      "word": "alfabeto manual",
+      "text": "Aprendió el alfabeto manual."
+    }
+  },
+  "dendrometro": {
+    "definition": "Aparato que mide las dimensiones de los árboles.",
+    "synonyms": [
+      "medidor de árboles"
+    ],
+    "example": {
+      "word": "dendrómetro",
+      "text": "Usó un dendrómetro en el bosque."
+    },
+    "exampleSynonym": {
+      "word": "medidor de árboles",
+      "text": "Usó un medidor de árboles en el bosque."
+    }
+  },
+  "despitorrado": {
+    "definition": "Que tiene las astas rotas, aunque conserva la punta.",
+    "synonyms": [
+      "de astas rotas"
+    ],
+    "example": {
+      "word": "despitorrado",
+      "text": "El toro estaba despitorrado."
+    },
+    "exampleSynonym": {
+      "word": "de astas rotas",
+      "text": "El toro era de astas rotas."
+    }
+  },
+  "destazador": {
+    "definition": "Persona que corta en piezas las reses muertas.",
+    "synonyms": [
+      "descuartizador"
+    ],
+    "example": {
+      "word": "destazador",
+      "text": "El destazador trabajaba en la carnicería."
+    },
+    "exampleSynonym": {
+      "word": "descuartizador",
+      "text": "El descuartizador trabajaba en la carnicería."
+    }
+  },
+  "destripaterrones": {
+    "definition": "Jornalero que cava o ara la tierra.",
+    "synonyms": [
+      "trabajador del campo"
+    ],
+    "example": {
+      "word": "destripaterrones",
+      "text": "El destripaterrones llegó temprano."
+    },
+    "exampleSynonym": {
+      "word": "trabajador del campo",
+      "text": "El trabajador del campo llegó temprano."
+    }
+  },
+  "desuellacaras": {
+    "definition": "Barbero que afeita mal.",
+    "synonyms": [
+      "mal barbero"
+    ],
+    "example": {
+      "word": "desuellacaras",
+      "text": "Lo llamaban desuellacaras."
+    },
+    "exampleSynonym": {
+      "word": "mal barbero",
+      "text": "Lo llamaban mal barbero."
+    }
+  },
+  "dexiocardia": {
+    "definition": "Posición del corazón hacia el lado derecho del pecho.",
+    "synonyms": [
+      "posición derecha del corazón"
+    ],
+    "example": {
+      "word": "dexiocardia",
+      "text": "El informe menciona dexiocardia."
+    },
+    "exampleSynonym": {
+      "word": "posición derecha del corazón",
+      "text": "El informe menciona la posición derecha del corazón."
+    }
+  },
+  "diabolin": {
+    "definition": "Caramelo de chocolate cubierto de azúcar.",
+    "synonyms": [
+      "caramelo de chocolate"
+    ],
+    "example": {
+      "word": "diabolín",
+      "text": "Compró un diabolín."
+    },
+    "exampleSynonym": {
+      "word": "caramelo de chocolate",
+      "text": "Compró un caramelo de chocolate."
+    }
+  },
+  "diacodion": {
+    "definition": "Antiguo jarabe medicinal hecho con adormidera.",
+    "synonyms": [
+      "jarabe de adormidera"
+    ],
+    "example": {
+      "word": "diacodión",
+      "text": "El libro cita el diacodión."
+    },
+    "exampleSynonym": {
+      "word": "jarabe de adormidera",
+      "text": "El libro cita el jarabe de adormidera."
+    }
+  },
+  "diamela": {
+    "definition": "Mujer que nació en el mismo parto que otra persona.",
+    "synonyms": [
+      "gemela"
+    ],
+    "example": {
+      "word": "diamela",
+      "text": "Era su diamela."
+    },
+    "exampleSynonym": {
+      "word": "gemela",
+      "text": "Era su gemela."
+    }
+  },
+  "diaprea": {
+    "definition": "Ciruela pequeña, redonda y sabrosa.",
+    "synonyms": [
+      "ciruela pequeña"
+    ],
+    "example": {
+      "word": "diaprea",
+      "text": "Probó una diaprea."
+    },
+    "exampleSynonym": {
+      "word": "ciruela pequeña",
+      "text": "Probó una ciruela pequeña."
+    }
+  },
+  "dominatriz": {
+    "definition": "Mujer que ejerce dominio o autoridad. También se usa en prácticas eróticas consentidas.",
+    "synonyms": [
+      "mujer dominante"
+    ],
+    "example": {
+      "word": "dominatriz",
+      "text": "El personaje era una dominatriz."
+    },
+    "exampleSynonym": {
+      "word": "mujer dominante",
+      "text": "El personaje era una mujer dominante."
+    }
+  },
+  "electrotipia": {
+    "definition": "Reproducción de textos o imágenes mediante moldes metálicos y electricidad.",
+    "synonyms": [
+      "reproducción electrolítica"
+    ],
+    "example": {
+      "word": "electrotipia",
+      "text": "Estudió la electrotipia."
+    },
+    "exampleSynonym": {
+      "word": "reproducción electrolítica",
+      "text": "Estudió la reproducción electrolítica."
+    }
+  },
+  "epilogismo": {
+    "definition": "Cálculo usado en astronomía.",
+    "synonyms": [
+      "cálculo astronómico"
+    ],
+    "example": {
+      "word": "epilogismo",
+      "text": "El texto cita un epilogismo."
+    },
+    "exampleSynonym": {
+      "word": "cálculo astronómico",
+      "text": "El texto cita un cálculo astronómico."
+    }
+  },
+  "epiquerema": {
+    "definition": "Razonamiento en que una o más afirmaciones incluyen su prueba.",
+    "synonyms": [
+      "razonamiento con prueba"
+    ],
+    "example": {
+      "word": "epiquerema",
+      "text": "Analizó un epiquerema."
+    },
+    "exampleSynonym": {
+      "word": "razonamiento con prueba",
+      "text": "Analizó un razonamiento con prueba."
+    }
+  },
+  "epistrofe": {
+    "definition": "Repetición de palabras al final de frases o versos seguidos.",
+    "synonyms": [
+      "repetición final"
+    ],
+    "example": {
+      "word": "epístrofe",
+      "text": "El poema usa epístrofe."
+    },
+    "exampleSynonym": {
+      "word": "repetición final",
+      "text": "El poema usa repetición final."
+    }
+  },
+  "epitasis": {
+    "definition": "Parte central de una obra dramática donde se desarrolla el conflicto.",
+    "synonyms": [
+      "desarrollo del conflicto"
+    ],
+    "example": {
+      "word": "epítasis",
+      "text": "Estudió la epítasis de la obra."
+    },
+    "exampleSynonym": {
+      "word": "desarrollo del conflicto",
+      "text": "Estudió el desarrollo del conflicto de la obra."
+    }
+  },
+  "epitrope": {
+    "definition": "Forma de hablar que concede algo a otra persona. A veces es solo una apariencia.",
+    "synonyms": [
+      "concesión retórica"
+    ],
+    "example": {
+      "word": "epítrope",
+      "text": "Encontró una epítrope en el discurso."
+    },
+    "exampleSynonym": {
+      "word": "concesión retórica",
+      "text": "Encontró una concesión retórica en el discurso."
+    }
+  },
+  "erostratismo": {
+    "definition": "Deseo obsesivo de ganar fama mediante delitos.",
+    "synonyms": [
+      "afán de fama delictiva"
+    ],
+    "example": {
+      "word": "erostratismo",
+      "text": "El ensayo analiza el erostratismo."
+    },
+    "exampleSynonym": {
+      "word": "afán de fama delictiva",
+      "text": "El ensayo analiza el afán de fama delictiva."
+    }
+  },
+  "esperpentismo": {
+    "definition": "Estilo artístico que deforma la realidad de manera grotesca.",
+    "synonyms": [
+      "estilo grotesco"
+    ],
+    "example": {
+      "word": "esperpentismo",
+      "text": "Estudió el esperpentismo de la obra."
+    },
+    "exampleSynonym": {
+      "word": "estilo grotesco",
+      "text": "Estudió el estilo grotesco de la obra."
+    }
+  },
+  "estricote": {
+    "definition": "En desorden o de mala manera. Se usa en la frase «al estricote».",
+    "synonyms": [
+      "de mala manera"
+    ],
+    "example": {
+      "word": "estricote",
+      "text": "Lo llevaban al estricote."
+    },
+    "exampleSynonym": {
+      "word": "de mala manera",
+      "text": "Lo llevaban de mala manera."
+    }
+  },
+  "fabianismo": {
+    "definition": "Movimiento socialista británico que buscaba cambios mediante reformas graduales.",
+    "synonyms": [
+      "socialismo gradualista"
+    ],
+    "example": {
+      "word": "fabianismo",
+      "text": "Leyó sobre el fabianismo."
+    },
+    "exampleSynonym": {
+      "word": "socialismo gradualista",
+      "text": "Leyó sobre el socialismo gradualista."
+    }
+  },
+  "figural": {
+    "definition": "Relacionado con figuras o con la representación de formas.",
+    "synonyms": [
+      "de figuras"
+    ],
+    "example": {
+      "word": "figural",
+      "text": "Estudió el arte figural."
+    },
+    "exampleSynonym": {
+      "word": "de figuras",
+      "text": "Estudió el arte de figuras."
+    }
+  },
+  "filmografia": {
+    "definition": "Lista de películas realizadas por una persona.",
+    "synonyms": [
+      "lista de películas"
+    ],
+    "example": {
+      "word": "filmografía",
+      "text": "Consultó la filmografía del director."
+    },
+    "exampleSynonym": {
+      "word": "lista de películas",
+      "text": "Consultó la lista de películas del director."
+    }
+  },
+  "foniatra": {
+    "definition": "Médico que trata problemas de la voz y el habla.",
+    "synonyms": [
+      "especialista en voz y habla"
+    ],
+    "example": {
+      "word": "foniatra",
+      "text": "Acudió al foniatra."
+    },
+    "exampleSynonym": {
+      "word": "especialista en voz y habla",
+      "text": "Acudió al especialista en voz y habla."
+    }
+  },
+  "formaleta": {
+    "definition": "Estructura temporal que sostiene un arco mientras se construye.",
+    "synonyms": [
+      "soporte del arco"
+    ],
+    "example": {
+      "word": "formaleta",
+      "text": "Retiraron la formaleta."
+    },
+    "exampleSynonym": {
+      "word": "soporte del arco",
+      "text": "Retiraron el soporte del arco."
+    }
+  },
+  "geotecnia": {
+    "definition": "Estudio del suelo y las rocas para construir con seguridad.",
+    "synonyms": [
+      "estudio geotécnico"
+    ],
+    "example": {
+      "word": "geotecnia",
+      "text": "Consultó la geotecnia del terreno."
+    },
+    "exampleSynonym": {
+      "word": "estudio geotécnico",
+      "text": "Consultó el estudio geotécnico del terreno."
+    }
+  },
+  "gongorismo": {
+    "definition": "Estilo literario que imita la poesía de Luis de Góngora.",
+    "synonyms": [
+      "estilo gongorino"
+    ],
+    "example": {
+      "word": "gongorismo",
+      "text": "Reconoció el gongorismo del poema."
+    },
+    "exampleSynonym": {
+      "word": "estilo gongorino",
+      "text": "Reconoció el estilo gongorino del poema."
+    }
+  },
+  "imperscrutable": {
+    "definition": "Que no se puede conocer o averiguar.",
+    "synonyms": [
+      "inescrutable"
+    ],
+    "example": {
+      "word": "imperscrutable",
+      "text": "Mantuvo un gesto imperscrutable."
+    },
+    "exampleSynonym": {
+      "word": "inescrutable",
+      "text": "Mantuvo un gesto inescrutable."
+    }
+  },
+  "isodinama": {
+    "definition": "Línea que une puntos de igual intensidad magnética.",
+    "synonyms": [
+      "línea de igual intensidad magnética"
+    ],
+    "example": {
+      "word": "isodínama",
+      "text": "Dibujó una isodínama."
+    },
+    "exampleSynonym": {
+      "word": "línea de igual intensidad magnética",
+      "text": "Dibujó una línea de igual intensidad magnética."
+    }
+  },
+  "isofena": {
+    "definition": "Línea que une lugares donde un fenómeno ocurre al mismo tiempo.",
+    "synonyms": [
+      "línea de simultaneidad"
+    ],
+    "example": {
+      "word": "isofena",
+      "text": "Trazó una isofena."
+    },
+    "exampleSynonym": {
+      "word": "línea de simultaneidad",
+      "text": "Trazó una línea de simultaneidad."
+    }
+  },
+  "jorfe": {
+    "definition": "Muro de piedra seca que sostiene un terreno.",
+    "synonyms": [
+      "muro de piedra seca"
+    ],
+    "example": {
+      "word": "jorfe",
+      "text": "Repararon el jorfe."
+    },
+    "exampleSynonym": {
+      "word": "muro de piedra seca",
+      "text": "Repararon el muro de piedra seca."
+    }
+  },
+  "jumentil": {
+    "definition": "Relacionado con los asnos.",
+    "synonyms": [
+      "de asnos"
+    ],
+    "example": {
+      "word": "jumentil",
+      "text": "Estudió el ganado jumentil."
+    },
+    "exampleSynonym": {
+      "word": "de asnos",
+      "text": "Estudió el ganado de asnos."
+    }
+  },
+  "labradoril": {
+    "definition": "Propio de los labradores o del campo.",
+    "synonyms": [
+      "campesina"
+    ],
+    "example": {
+      "word": "labradoril",
+      "text": "Describió la vida labradoril."
+    },
+    "exampleSynonym": {
+      "word": "campesina",
+      "text": "Describió la vida campesina."
+    }
+  },
+  "lilao": {
+    "definition": "Presumir de la ropa, las palabras o la conducta.",
+    "synonyms": [
+      "hacer alarde"
+    ],
+    "example": {
+      "word": "lilao",
+      "text": "Se puso a lilao con su ropa."
+    },
+    "exampleSynonym": {
+      "word": "hacer alarde",
+      "text": "Se puso a hacer alarde de su ropa."
+    }
+  },
+  "longuera": {
+    "definition": "Franja larga y estrecha de terreno.",
+    "synonyms": [
+      "franja de terreno"
+    ],
+    "example": {
+      "word": "longuera",
+      "text": "Cruzó una longuera."
+    },
+    "exampleSynonym": {
+      "word": "franja de terreno",
+      "text": "Cruzó una franja de terreno."
+    }
+  },
+  "marqueteria": {
+    "definition": "Trabajo de decorar con pequeñas piezas de madera.",
+    "synonyms": [
+      "decoración de madera"
+    ],
+    "example": {
+      "word": "marquetería",
+      "text": "Aprendió marquetería."
+    },
+    "exampleSynonym": {
+      "word": "decoración de madera",
+      "text": "Aprendió decoración de madera."
+    }
+  },
+  "metamatematica": {
+    "definition": "Estudio de los métodos y fundamentos de las matemáticas.",
+    "synonyms": [
+      "estudio de los fundamentos matemáticos"
+    ],
+    "example": {
+      "word": "metamatemática",
+      "text": "Leyó sobre metamatemática."
+    },
+    "exampleSynonym": {
+      "word": "estudio de los fundamentos matemáticos",
+      "text": "Leyó sobre el estudio de los fundamentos matemáticos."
+    }
+  },
+  "microcinta": {
+    "definition": "Cinta de película mucho más estrecha de lo normal.",
+    "synonyms": [
+      "película estrecha"
+    ],
+    "example": {
+      "word": "microcinta",
+      "text": "Guardó la microcinta."
+    },
+    "exampleSynonym": {
+      "word": "película estrecha",
+      "text": "Guardó la película estrecha."
+    }
+  }
+}
