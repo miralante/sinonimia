@@ -1,0 +1,1402 @@
+{
+  "round3224-jalon-milestone": {
+    "definition": "Hecho importante que marca una etapa.",
+    "synonyms": [
+      "hito"
+    ],
+    "example": {
+      "word": "jalón",
+      "text": "La apertura fue un jalón del proyecto."
+    },
+    "exampleSynonym": {
+      "word": "hito",
+      "text": "La apertura fue un hito del proyecto."
+    }
+  },
+  "round3224-jalonar-figurative": {
+    "definition": "Marcar las etapas importantes de algo.",
+    "synonyms": [
+      "señalan"
+    ],
+    "example": {
+      "word": "jalonan",
+      "text": "Varias fechas jalonan su carrera."
+    },
+    "exampleSynonym": {
+      "word": "señalan",
+      "text": "Varias fechas señalan su carrera."
+    }
+  },
+  "round3239-jeroglifico-puzzle": {
+    "definition": "Acertijo que usa imágenes o símbolos para ocultar palabras.",
+    "synonyms": [
+      "acertijo visual"
+    ],
+    "example": {
+      "word": "jeroglífico",
+      "text": "Resolvió el jeroglífico del periódico."
+    },
+    "exampleSynonym": {
+      "word": "acertijo visual",
+      "text": "Resolvió el acertijo visual del periódico."
+    }
+  },
+  "round3247-jiron-garment": {
+    "definition": "Faja que reforzaba el borde de algunas prendas antiguas.",
+    "synonyms": [
+      "faja de refuerzo"
+    ],
+    "example": {
+      "word": "jirón",
+      "text": "La prenda llevaba un jirón en el borde."
+    },
+    "exampleSynonym": {
+      "word": "faja de refuerzo",
+      "text": "La prenda llevaba una faja de refuerzo en el borde."
+    }
+  },
+  "round3252-jopear-street": {
+    "definition": "Andar de una calle a otra.",
+    "synonyms": [
+      "paseando"
+    ],
+    "example": {
+      "word": "jopeando",
+      "text": "Se pasó la tarde jopeando."
+    },
+    "exampleSynonym": {
+      "word": "paseando",
+      "text": "Se pasó la tarde paseando de calle en calle."
+    }
+  },
+  "round3252-jorfe-cliff": {
+    "definition": "Roca cortada a pico sobre un lugar profundo.",
+    "synonyms": [
+      "precipicio"
+    ],
+    "example": {
+      "word": "jorfe",
+      "text": "Se detuvo ante el jorfe."
+    },
+    "exampleSynonym": {
+      "word": "precipicio",
+      "text": "Se detuvo ante el precipicio."
+    }
+  },
+  "round3253-jornada-day": {
+    "definition": "Periodo de veinticuatro horas.",
+    "synonyms": [
+      "día"
+    ],
+    "example": {
+      "word": "jornada",
+      "text": "Pasaron dos jornadas de viaje."
+    },
+    "exampleSynonym": {
+      "word": "día",
+      "text": "Pasaron dos días de viaje."
+    }
+  },
+  "round3253-jornada-distance": {
+    "definition": "Distancia que se recorre en un día de viaje.",
+    "synonyms": [
+      "etapa"
+    ],
+    "example": {
+      "word": "jornada",
+      "text": "La próxima jornada era larga."
+    },
+    "exampleSynonym": {
+      "word": "etapa",
+      "text": "La próxima etapa era larga."
+    }
+  },
+  "round3253-jornada-trip": {
+    "definition": "Viaje que puede durar varios días.",
+    "synonyms": [
+      "trayecto"
+    ],
+    "example": {
+      "word": "jornada",
+      "text": "Contó su jornada por la región."
+    },
+    "exampleSynonym": {
+      "word": "trayecto",
+      "text": "Contó su trayecto por la región."
+    }
+  },
+  "round3253-jornada-play": {
+    "definition": "Cada acto de una obra de teatro.",
+    "synonyms": [
+      "acto"
+    ],
+    "example": {
+      "word": "jornada",
+      "text": "Terminó la primera jornada de la obra."
+    },
+    "exampleSynonym": {
+      "word": "acto",
+      "text": "Terminó el primer acto de la obra."
+    }
+  },
+  "round3253-jornal-work": {
+    "definition": "Trabajo que se hace en un día.",
+    "synonyms": [
+      "trabajo diario"
+    ],
+    "example": {
+      "word": "jornal",
+      "text": "Terminó su jornal al anochecer."
+    },
+    "exampleSynonym": {
+      "word": "trabajo diario",
+      "text": "Terminó su trabajo diario al anochecer."
+    }
+  },
+  "round3254-jostra-old-sole": {
+    "definition": "Suela de un zapato. Se usaba antiguamente esta palabra.",
+    "synonyms": [
+      "suela"
+    ],
+    "example": {
+      "word": "jostra",
+      "text": "El zapatero cambió la jostra."
+    },
+    "exampleSynonym": {
+      "word": "suela",
+      "text": "El zapatero cambió la suela."
+    }
+  },
+  "round3255-joyeria-craft": {
+    "definition": "Oficio de diseñar y fabricar joyas.",
+    "synonyms": [
+      "fabricación de joyas"
+    ],
+    "example": {
+      "word": "joyería",
+      "text": "Aprendió joyería en el taller."
+    },
+    "exampleSynonym": {
+      "word": "fabricación de joyas",
+      "text": "Aprendió la fabricación de joyas en el taller."
+    }
+  },
+  "round3257-jubilarse-retiro": {
+    "definition": "Dejar de trabajar al llegar a la edad de jubilación.",
+    "synonyms": [
+      "retirarse"
+    ],
+    "example": {
+      "word": "jubilarse",
+      "text": "Decidió jubilarse este año."
+    },
+    "exampleSynonym": {
+      "word": "retirarse",
+      "text": "Decidió retirarse este año."
+    }
+  },
+  "round3257-jubilar-dispensar": {
+    "definition": "Liberar a alguien de una tarea por su edad avanzada.",
+    "synonyms": [
+      "dispensar"
+    ],
+    "example": {
+      "word": "jubilar",
+      "text": "Decidieron jubilarlo de aquella tarea."
+    },
+    "exampleSynonym": {
+      "word": "dispensar",
+      "text": "Decidieron dispensarlo de aquella tarea."
+    }
+  },
+  "round3257-jubilar-desechar": {
+    "definition": "Dejar de usar algo porque ya no sirve.",
+    "synonyms": [
+      "desechar"
+    ],
+    "example": {
+      "word": "jubilar",
+      "text": "Tocaba jubilar la vieja máquina."
+    },
+    "exampleSynonym": {
+      "word": "desechar",
+      "text": "Tocaba desechar la vieja máquina."
+    }
+  },
+  "round3257-jubileo-indulgencia": {
+    "definition": "Perdón solemne que el papa concede en ciertas ocasiones.",
+    "synonyms": [
+      "indulgencia plenaria"
+    ],
+    "example": {
+      "word": "jubileo",
+      "text": "El papa anunció el jubileo."
+    },
+    "exampleSynonym": {
+      "word": "indulgencia plenaria",
+      "text": "El papa anunció la indulgencia plenaria."
+    }
+  },
+  "round3257-jubileo-entrada-salida": {
+    "definition": "Entrada y salida frecuente de muchas personas.",
+    "synonyms": [
+      "trasiego"
+    ],
+    "example": {
+      "word": "jubileo",
+      "text": "Había un jubileo de visitas en la casa."
+    },
+    "exampleSynonym": {
+      "word": "trasiego",
+      "text": "Había un trasiego de visitas en la casa."
+    }
+  },
+  "round3257-jubileo-fiesta-israelita": {
+    "definition": "Fiesta que los israelitas celebraban cada cincuenta años.",
+    "synonyms": [
+      "fiesta del jubileo"
+    ],
+    "example": {
+      "word": "jubileo",
+      "text": "El texto describe el jubileo israelita."
+    },
+    "exampleSynonym": {
+      "word": "fiesta del jubileo",
+      "text": "El texto describe la fiesta del jubileo israelita."
+    }
+  },
+  "round3257-jubileo-periodo": {
+    "definition": "Tiempo entre dos fiestas del jubileo judío.",
+    "synonyms": [
+      "periodo del jubileo"
+    ],
+    "example": {
+      "word": "jubileo",
+      "text": "Pasó un jubileo entero."
+    },
+    "exampleSynonym": {
+      "word": "periodo del jubileo",
+      "text": "Pasó un periodo del jubileo entero."
+    }
+  },
+  "round3258-judaizar-give-jewish-character": {
+    "definition": "Dar a algo rasgos de la cultura judía.",
+    "synonyms": [
+      "dar carácter judío"
+    ],
+    "example": {
+      "word": "judaizar",
+      "text": "El autor quiso judaizar el relato."
+    },
+    "exampleSynonym": {
+      "word": "dar carácter judío",
+      "text": "El autor quiso dar carácter judío al relato."
+    }
+  },
+  "round3260-jugada-situacion": {
+    "definition": "Situación que surge durante una partida.",
+    "synonyms": [
+      "lance del juego"
+    ],
+    "example": {
+      "word": "jugada",
+      "text": "Esa jugada cambió el partido."
+    },
+    "exampleSynonym": {
+      "word": "lance del juego",
+      "text": "Ese lance del juego cambió el partido."
+    }
+  },
+  "round3260-juglar-poet": {
+    "definition": "Poeta o cantante que actuaba ante el público en la Edad Media.",
+    "synonyms": [
+      "trovador"
+    ],
+    "example": {
+      "word": "juglar",
+      "text": "El juglar cantó en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "trovador",
+      "text": "El trovador cantó en la plaza."
+    }
+  },
+  "round3265-juniorado-group": {
+    "definition": "Grupo de personas que están en la etapa de juniorado.",
+    "synonyms": [
+      "grupo de juniores"
+    ],
+    "example": {
+      "word": "juniorado",
+      "text": "Se reunió el juniorado."
+    },
+    "exampleSynonym": {
+      "word": "grupo de juniores",
+      "text": "Se reunió el grupo de juniores."
+    }
+  },
+  "round3267-juramentar-pronominal": {
+    "definition": "Prometer algo bajo juramento.",
+    "synonyms": [
+      "Jurar"
+    ],
+    "example": {
+      "word": "juramentaron",
+      "text": "Se juramentaron para cumplir la promesa."
+    },
+    "exampleSynonym": {
+      "word": "Jurar",
+      "text": "Juraron cumplir la promesa."
+    }
+  },
+  "round3267-jurar-sovereign": {
+    "definition": "Reconocer por juramento la autoridad de un monarca.",
+    "synonyms": [
+      "acatar"
+    ],
+    "example": {
+      "word": "jurar",
+      "text": "Los nobles juraron al nuevo rey."
+    },
+    "exampleSynonym": {
+      "word": "acatar",
+      "text": "Los nobles acataron al nuevo rey."
+    }
+  },
+  "round3267-jurar-office": {
+    "definition": "Prometer cumplir las obligaciones de un cargo o una ley.",
+    "synonyms": [
+      "prestar juramento"
+    ],
+    "example": {
+      "word": "jurar",
+      "text": "La alcaldesa va a jurar su cargo."
+    },
+    "exampleSynonym": {
+      "word": "prestar juramento",
+      "text": "La alcaldesa va a prestar juramento para su cargo."
+    }
+  },
+  "round3268-jurisdiccion-court": {
+    "definition": "Poder legal de un tribunal para juzgar y hacer cumplir sus decisiones.",
+    "synonyms": [
+      "competencia judicial"
+    ],
+    "example": {
+      "word": "jurisdicción",
+      "text": "El caso está bajo su jurisdicción."
+    },
+    "exampleSynonym": {
+      "word": "competencia judicial",
+      "text": "El caso está bajo su competencia judicial."
+    }
+  },
+  "round3268-jurisdiccion-territory": {
+    "definition": "Territorio que forma una división administrativa.",
+    "synonyms": [
+      "demarcación"
+    ],
+    "example": {
+      "word": "jurisdicción",
+      "text": "El pueblo pertenece a otra jurisdicción."
+    },
+    "exampleSynonym": {
+      "word": "demarcación",
+      "text": "El pueblo pertenece a otra demarcación."
+    }
+  },
+  "round3268-jurisdiccion-court-territory": {
+    "definition": "Territorio donde un juez puede ejercer su autoridad.",
+    "synonyms": [
+      "distrito judicial"
+    ],
+    "example": {
+      "word": "jurisdicción",
+      "text": "La ciudad está en su jurisdicción."
+    },
+    "exampleSynonym": {
+      "word": "distrito judicial",
+      "text": "La ciudad está en su distrito judicial."
+    }
+  },
+  "round3268-jurisdiccion-authority-territory": {
+    "definition": "Territorio bajo la autoridad de una persona o institución.",
+    "synonyms": [
+      "territorio sujeto a su autoridad"
+    ],
+    "example": {
+      "word": "jurisdicción",
+      "text": "El lugar quedó bajo su jurisdicción."
+    },
+    "exampleSynonym": {
+      "word": "territorio sujeto a su autoridad",
+      "text": "El territorio sujeto a su autoridad quedó libre."
+    }
+  },
+  "round3268-jurisdiccion-control": {
+    "definition": "Poder que se ejerce sobre otras personas.",
+    "synonyms": [
+      "autoridad"
+    ],
+    "example": {
+      "word": "jurisdicción",
+      "text": "No tiene jurisdicción sobre ellos."
+    },
+    "exampleSynonym": {
+      "word": "autoridad",
+      "text": "No tiene autoridad sobre ellos."
+    }
+  },
+  "round3268-jurisprudencia-criterion": {
+    "definition": "Criterio que fijan varias sentencias coincidentes.",
+    "synonyms": [
+      "criterio judicial"
+    ],
+    "example": {
+      "word": "jurisprudencia",
+      "text": "La sentencia sigue la jurisprudencia actual."
+    },
+    "exampleSynonym": {
+      "word": "criterio judicial",
+      "text": "La sentencia sigue el criterio judicial actual."
+    }
+  },
+  "round3269-justedad-exactness": {
+    "definition": "Correspondencia precisa entre dos cosas.",
+    "synonyms": [
+      "exactitud"
+    ],
+    "example": {
+      "word": "justedad",
+      "text": "Comprobó la justedad de las medidas."
+    },
+    "exampleSynonym": {
+      "word": "exactitud",
+      "text": "Comprobó la exactitud de las medidas."
+    }
+  },
+  "round3269-justeza-exactness": {
+    "definition": "Precisión con que una cosa corresponde a otra.",
+    "synonyms": [
+      "precisión"
+    ],
+    "example": {
+      "word": "justeza",
+      "text": "Destacó la justeza de la respuesta."
+    },
+    "exampleSynonym": {
+      "word": "precisión",
+      "text": "Destacó la precisión de la respuesta."
+    }
+  },
+  "round3270-justicia-right": {
+    "definition": "Lo que le corresponde a alguien por sus derechos.",
+    "synonyms": [
+      "derecho"
+    ],
+    "example": {
+      "word": "justicia",
+      "text": "Reclamó su justicia ante el juez."
+    },
+    "exampleSynonym": {
+      "word": "derecho",
+      "text": "Reclamó su derecho ante el juez."
+    }
+  },
+  "round3270-justicia-demand": {
+    "definition": "Lo que alguien pide porque considera que tiene razón.",
+    "synonyms": [
+      "lo justo"
+    ],
+    "example": {
+      "word": "justicia",
+      "text": "Pidió justicia por el daño."
+    },
+    "exampleSynonym": {
+      "word": "lo justo",
+      "text": "Pidió lo justo por el daño."
+    }
+  },
+  "round3270-justicia-punishment": {
+    "definition": "Castigo que recibe alguien por una falta o delito.",
+    "synonyms": [
+      "pena"
+    ],
+    "example": {
+      "word": "justicia",
+      "text": "El juez impuso justicia al culpable."
+    },
+    "exampleSynonym": {
+      "word": "pena",
+      "text": "El juez impuso una pena al culpable."
+    }
+  },
+  "round3270-justicia-virtue": {
+    "definition": "Virtud de dar a cada cual lo que le corresponde.",
+    "synonyms": [
+      "rectitud"
+    ],
+    "example": {
+      "word": "justicia",
+      "text": "La justicia guiaba sus decisiones."
+    },
+    "exampleSynonym": {
+      "word": "rectitud",
+      "text": "La rectitud guiaba sus decisiones."
+    }
+  },
+  "round3270-justificar-fair": {
+    "definition": "Hacer que una decisión parezca justa o aceptable.",
+    "synonyms": [
+      "legitimar"
+    ],
+    "example": {
+      "word": "justificar",
+      "text": "Intentó justificar la decisión."
+    },
+    "exampleSynonym": {
+      "word": "legitimar",
+      "text": "Intentó legitimar la decisión."
+    }
+  },
+  "round3270-justificar-innocence": {
+    "definition": "Probar que alguien no es culpable de un delito.",
+    "synonyms": [
+      "exculpar"
+    ],
+    "example": {
+      "word": "justificar",
+      "text": "Quiso justificar al acusado."
+    },
+    "exampleSynonym": {
+      "word": "exculpar",
+      "text": "Quiso exculpar al acusado."
+    }
+  },
+  "round3270-justificar-printing": {
+    "definition": "Ajustar los espacios de una línea hasta llegar al margen.",
+    "synonyms": [
+      "alinear el texto"
+    ],
+    "example": {
+      "word": "justificar",
+      "text": "Hay que justificar el texto."
+    },
+    "exampleSynonym": {
+      "word": "alinear el texto",
+      "text": "Hay que alinear el texto."
+    }
+  },
+  "round3271-juzgado-single-judge": {
+    "definition": "Tribunal donde un solo juez decide los casos.",
+    "synonyms": [
+      "tribunal de un juez"
+    ],
+    "example": {
+      "word": "juzgado",
+      "text": "Acudió al juzgado para declarar."
+    },
+    "exampleSynonym": {
+      "word": "tribunal de un juez",
+      "text": "Acudió al tribunal de un juez para declarar."
+    }
+  },
+  "round3271-juzgado-territory": {
+    "definition": "Territorio donde un juzgado ejerce su autoridad.",
+    "synonyms": [
+      "demarcación judicial"
+    ],
+    "example": {
+      "word": "juzgado",
+      "text": "El pueblo está dentro del juzgado."
+    },
+    "exampleSynonym": {
+      "word": "demarcación judicial",
+      "text": "El pueblo está dentro de la demarcación judicial."
+    }
+  },
+  "round3271-juzgado-office": {
+    "definition": "Trabajo que ejerce un juez o magistrado.",
+    "synonyms": [
+      "judicatura"
+    ],
+    "example": {
+      "word": "juzgado",
+      "text": "Asumió el juzgado durante un año."
+    },
+    "exampleSynonym": {
+      "word": "judicatura",
+      "text": "Asumió la judicatura durante un año."
+    }
+  },
+  "round3272-kabuki-adjective": {
+    "definition": "Relacionado con este género de teatro japonés.",
+    "synonyms": [
+      "de teatro kabuki"
+    ],
+    "example": {
+      "word": "kabuki",
+      "text": "Vio una obra kabuki."
+    },
+    "exampleSynonym": {
+      "word": "de teatro kabuki",
+      "text": "Vio una obra de teatro kabuki."
+    }
+  },
+  "round3273-karma-spiritual-force": {
+    "definition": "Fuerza que, según algunas creencias, une los actos con sus consecuencias.",
+    "synonyms": [
+      "efecto de las acciones"
+    ],
+    "example": {
+      "word": "karma",
+      "text": "Habló del karma y sus efectos."
+    },
+    "exampleSynonym": {
+      "word": "efecto de las acciones",
+      "text": "Habló del efecto de las acciones."
+    }
+  },
+  "round3276-kitsch-adjective": {
+    "definition": "Demasiado sentimental o adornado, con un estilo de mal gusto.",
+    "synonyms": [
+      "cursi"
+    ],
+    "example": {
+      "word": "kitsch",
+      "text": "El salón tiene un estilo kitsch."
+    },
+    "exampleSynonym": {
+      "word": "cursi",
+      "text": "El salón tiene un estilo cursi."
+    }
+  },
+  "round3278-labor-textile": {
+    "definition": "Adorno hecho a mano sobre una tela u otro material.",
+    "synonyms": [
+      "bordado"
+    ],
+    "example": {
+      "word": "labor",
+      "text": "Mostró su labor de flores."
+    },
+    "exampleSynonym": {
+      "word": "bordado",
+      "text": "Mostró su bordado de flores."
+    }
+  },
+  "round3278-labor-sewing": {
+    "definition": "Trabajo de coser o bordar una tela.",
+    "synonyms": [
+      "costura"
+    ],
+    "example": {
+      "word": "labor",
+      "text": "Dejó la labor sobre la mesa."
+    },
+    "exampleSynonym": {
+      "word": "costura",
+      "text": "Dejó la costura sobre la mesa."
+    }
+  },
+  "round3278-labor-agriculture": {
+    "definition": "Trabajo de arar o cultivar la tierra.",
+    "synonyms": [
+      "trabajo agrícola"
+    ],
+    "example": {
+      "word": "labor",
+      "text": "Empezó la labor del campo."
+    },
+    "exampleSynonym": {
+      "word": "trabajo agrícola",
+      "text": "Empezó el trabajo agrícola."
+    }
+  },
+  "round3279-laborar-intrigue": {
+    "definition": "Hacer gestiones o intrigas para lograr algo.",
+    "synonyms": [
+      "Intrigó"
+    ],
+    "example": {
+      "word": "Laboró",
+      "text": "Laboró para conseguir el puesto."
+    },
+    "exampleSynonym": {
+      "word": "Intrigó",
+      "text": "Intrigó para conseguir el puesto."
+    }
+  },
+  "round3279-laboreo-mining": {
+    "definition": "Trabajos de excavación para sacar minerales.",
+    "synonyms": [
+      "trabajo minero"
+    ],
+    "example": {
+      "word": "laboreo",
+      "text": "El laboreo continuó todo el mes."
+    },
+    "exampleSynonym": {
+      "word": "trabajo minero",
+      "text": "El trabajo minero continuó todo el mes."
+    }
+  },
+  "round3280-labrado-material": {
+    "definition": "Trabajo de dar forma a madera, piedra u otro material.",
+    "synonyms": [
+      "tallado"
+    ],
+    "example": {
+      "word": "labrado",
+      "text": "El labrado de la piedra llevó días."
+    },
+    "exampleSynonym": {
+      "word": "tallado",
+      "text": "El tallado de la piedra llevó días."
+    }
+  },
+  "round3280-labrado-field": {
+    "definition": "Campo arado y listo para cultivar.",
+    "synonyms": [
+      "terreno arado"
+    ],
+    "example": {
+      "word": "labrado",
+      "text": "Cruzaron el labrado antes de sembrar."
+    },
+    "exampleSynonym": {
+      "word": "terreno arado",
+      "text": "Cruzaron el terreno arado antes de sembrar."
+    }
+  },
+  "round3280-labrar-agriculture": {
+    "definition": "Arar o preparar la tierra para cultivar.",
+    "synonyms": [
+      "arar"
+    ],
+    "example": {
+      "word": "labrar",
+      "text": "Salió a labrar el campo."
+    },
+    "exampleSynonym": {
+      "word": "arar",
+      "text": "Salió a arar el campo."
+    }
+  },
+  "round3191-inventario-existencias": {
+    "definition": "Lista de los bienes o productos que tiene alguien.",
+    "synonyms": [
+      "lista de existencias"
+    ],
+    "example": {
+      "word": "inventario",
+      "text": "Revisó el inventario de la tienda."
+    },
+    "exampleSynonym": {
+      "word": "lista de existencias",
+      "text": "Revisó la lista de existencias de la tienda."
+    }
+  },
+  "round3192-invernar-pasar-invierno": {
+    "definition": "Pasar el invierno en un lugar.",
+    "synonyms": [
+      "pasar el invierno"
+    ],
+    "example": {
+      "word": "invernar",
+      "text": "Las aves suelen invernar aquí."
+    },
+    "exampleSynonym": {
+      "word": "pasar el invierno",
+      "text": "Las aves suelen pasar el invierno aquí."
+    }
+  },
+  "round3192-inversor-electrico": {
+    "definition": "Aparato que convierte corriente continua en alterna.",
+    "synonyms": [
+      "convertidor de corriente"
+    ],
+    "example": {
+      "word": "inversor",
+      "text": "Instalaron un inversor en casa."
+    },
+    "exampleSynonym": {
+      "word": "convertidor de corriente",
+      "text": "Instalaron un convertidor de corriente en casa."
+    }
+  },
+  "round3193-investir-atribuir-cualidad": {
+    "definition": "Dar a alguien una autoridad o cualidad.",
+    "synonyms": [
+      "conferir"
+    ],
+    "example": {
+      "word": "investir",
+      "text": "Van a investirlo de autoridad."
+    },
+    "exampleSynonym": {
+      "word": "conferir",
+      "text": "Van a conferirle autoridad."
+    }
+  },
+  "round3194-inviolabilidad-proteccion-legal": {
+    "definition": "Protección legal frente a ciertas intervenciones sin permiso.",
+    "synonyms": [
+      "protección jurídica"
+    ],
+    "example": {
+      "word": "inviolabilidad",
+      "text": "La ley reconoce su inviolabilidad."
+    },
+    "exampleSynonym": {
+      "word": "protección jurídica",
+      "text": "La ley reconoce su protección jurídica."
+    }
+  },
+  "round3195-invocar-citar-norma": {
+    "definition": "Citar una norma o razón para apoyar una petición.",
+    "synonyms": [
+      "Alegó"
+    ],
+    "example": {
+      "word": "Invocó",
+      "text": "Invocó la norma en su petición."
+    },
+    "exampleSynonym": {
+      "word": "Alegó",
+      "text": "Alegó la norma en su petición."
+    }
+  },
+  "round3199-ironico-relativo": {
+    "definition": "Que usa la ironía.",
+    "synonyms": [
+      "que usa la ironía"
+    ],
+    "example": {
+      "word": "irónico",
+      "text": "Respondió con un tono irónico."
+    },
+    "exampleSynonym": {
+      "word": "que usa la ironía",
+      "text": "Respondió con un tono que usa la ironía."
+    }
+  },
+  "round3201-irregularidad-procedural": {
+    "definition": "Acción o situación que incumple las reglas.",
+    "synonyms": [
+      "incumplimiento"
+    ],
+    "example": {
+      "word": "irregularidad",
+      "text": "Detectaron una irregularidad en el trámite."
+    },
+    "exampleSynonym": {
+      "word": "incumplimiento",
+      "text": "Detectaron un incumplimiento en el trámite."
+    }
+  },
+  "round3202-irreparable-harm": {
+    "definition": "Que no se puede reparar.",
+    "synonyms": [
+      "que no tiene arreglo"
+    ],
+    "example": {
+      "word": "irreparable",
+      "text": "El daño era irreparable."
+    },
+    "exampleSynonym": {
+      "word": "que no tiene arreglo",
+      "text": "El daño era uno que no tiene arreglo."
+    }
+  },
+  "round3205-irritar-fisico": {
+    "definition": "Causar escozor o inflamación en el cuerpo.",
+    "synonyms": [
+      "resquemó"
+    ],
+    "example": {
+      "word": "irritó",
+      "text": "El jabón le irritó la piel."
+    },
+    "exampleSynonym": {
+      "word": "resquemó",
+      "text": "El jabón le resquemó la piel."
+    }
+  },
+  "round3205-irritar-emocional": {
+    "definition": "Causar molestia o enfado.",
+    "synonyms": [
+      "molestar"
+    ],
+    "example": {
+      "word": "irritar",
+      "text": "El ruido empezó a irritarlo."
+    },
+    "exampleSynonym": {
+      "word": "molestar",
+      "text": "El ruido empezó a molestarlo."
+    }
+  },
+  "round3205-irrumpir-lugar": {
+    "definition": "Entrar de repente y con fuerza en un lugar.",
+    "synonyms": [
+      "entrar de golpe"
+    ],
+    "example": {
+      "word": "irrumpió",
+      "text": "El grupo irrumpió en la sala."
+    },
+    "exampleSynonym": {
+      "word": "entrar de golpe",
+      "text": "El grupo tuvo que entrar de golpe en la sala."
+    }
+  },
+  "round3205-isa-canto": {
+    "definition": "Canto tradicional de Canarias.",
+    "synonyms": [
+      "canción canaria"
+    ],
+    "example": {
+      "word": "isa",
+      "text": "Cantaron una isa."
+    },
+    "exampleSynonym": {
+      "word": "canción canaria",
+      "text": "Cantaron una canción canaria."
+    }
+  },
+  "round3205-isa-baile": {
+    "definition": "Baile tradicional de Canarias.",
+    "synonyms": [
+      "baile canario"
+    ],
+    "example": {
+      "word": "isa",
+      "text": "Bailaron una isa."
+    },
+    "exampleSynonym": {
+      "word": "baile canario",
+      "text": "Bailaron un baile canario."
+    }
+  },
+  "round3206-isabelino-reinas": {
+    "definition": "Relacionado con una reina llamada Isabel de España o Inglaterra.",
+    "synonyms": [
+      "de una reina Isabel"
+    ],
+    "example": {
+      "word": "isabelina",
+      "text": "Estudió la época isabelina."
+    },
+    "exampleSynonym": {
+      "word": "de una reina Isabel",
+      "text": "Estudió la época de una reina Isabel."
+    }
+  },
+  "round3206-isabelino-estilo": {
+    "definition": "Relacionado con el arte de un reinado de Isabel.",
+    "synonyms": [
+      "de estilo isabelino"
+    ],
+    "example": {
+      "word": "isabelino",
+      "text": "Vieron un mueble isabelino."
+    },
+    "exampleSynonym": {
+      "word": "de estilo isabelino",
+      "text": "Vieron un mueble de estilo isabelino."
+    }
+  },
+  "round3209-isopodo-animal": {
+    "definition": "Crustáceo como la cochinilla de humedad.",
+    "synonyms": [
+      "crustáceo isópodo"
+    ],
+    "example": {
+      "word": "isópodo",
+      "text": "Encontraron un isópodo bajo la piedra."
+    },
+    "exampleSynonym": {
+      "word": "crustáceo isópodo",
+      "text": "Encontraron un crustáceo isópodo bajo la piedra."
+    }
+  },
+  "round3210-istmeno-relacional": {
+    "definition": "Relacionado con un istmo o sus habitantes.",
+    "synonyms": [
+      "de un istmo"
+    ],
+    "example": {
+      "word": "istmeña",
+      "text": "Estudió la región istmeña."
+    },
+    "exampleSynonym": {
+      "word": "de un istmo",
+      "text": "Estudió la región de un istmo."
+    }
+  },
+  "round3211-iterar-informatica": {
+    "definition": "Recorrer los elementos de una lista informática.",
+    "synonyms": [
+      "recorrer los elementos"
+    ],
+    "example": {
+      "word": "itera",
+      "text": "El programa itera la lista."
+    },
+    "exampleSynonym": {
+      "word": "recorrer los elementos",
+      "text": "El programa sabe recorrer los elementos de la lista."
+    }
+  },
+  "round3218-jacobinismo-centralization": {
+    "definition": "Defensa de un Estado fuerte y centralizado.",
+    "synonyms": [
+      "centralismo estatal"
+    ],
+    "example": {
+      "word": "jacobinismo",
+      "text": "Estudió el jacobinismo."
+    },
+    "exampleSynonym": {
+      "word": "centralismo estatal",
+      "text": "Estudió el centralismo estatal."
+    }
+  },
+  "round3219-jacobita-stuart": {
+    "definition": "Partidario de Jacobo II o sus descendientes al trono británico.",
+    "synonyms": [
+      "partidario de Jacobo II"
+    ],
+    "example": {
+      "word": "jacobita",
+      "text": "El autor era jacobita."
+    },
+    "exampleSynonym": {
+      "word": "partidario de Jacobo II",
+      "text": "El autor era partidario de Jacobo II."
+    }
+  },
+  "round3223-jalifa-protectorate": {
+    "definition": "Autoridad que representaba al sultán en el Protectorado español de Marruecos.",
+    "synonyms": [
+      "representante del sultán"
+    ],
+    "example": {
+      "word": "jalifa",
+      "text": "El jalifa recibió a la delegación."
+    },
+    "exampleSynonym": {
+      "word": "representante del sultán",
+      "text": "El representante del sultán recibió a la delegación."
+    }
+  },
+  "round3226-jansenismo-political": {
+    "definition": "Movimiento religioso del siglo XVIII. Defendía más poder para obispos y reyes.",
+    "synonyms": [
+      "corriente religiosa"
+    ],
+    "example": {
+      "word": "jansenismo",
+      "text": "Estudió el jansenismo."
+    },
+    "exampleSynonym": {
+      "word": "corriente religiosa",
+      "text": "Estudió esa corriente religiosa."
+    }
+  },
+  "round3251-jojoba-oil": {
+    "definition": "Aceite obtenido de las semillas de la planta jojoba.",
+    "synonyms": [
+      "aceite de jojoba"
+    ],
+    "example": {
+      "word": "jojoba",
+      "text": "Usó jojoba en la crema."
+    },
+    "exampleSynonym": {
+      "word": "aceite de jojoba",
+      "text": "Usó aceite de jojoba en la crema."
+    }
+  },
+  "destemple-2": {
+    "definition": "Malestar físico ligero.",
+    "synonyms": [
+      "malestar"
+    ],
+    "example": {
+      "word": "destemple",
+      "text": "Siente destemple desde ayer."
+    },
+    "exampleSynonym": {
+      "word": "malestar",
+      "text": "Siente malestar desde ayer."
+    }
+  },
+  "destemple-3": {
+    "definition": "Falta de moderación al comportarse.",
+    "synonyms": [
+      "desorden"
+    ],
+    "example": {
+      "word": "destemple",
+      "text": "Criticó su destemple en la reunión."
+    },
+    "exampleSynonym": {
+      "word": "desorden",
+      "text": "Criticó su desorden en la reunión."
+    }
+  },
+  "destemple-4": {
+    "definition": "Pérdida de dureza de un metal templado.",
+    "synonyms": [
+      "ablandamiento"
+    ],
+    "example": {
+      "word": "destemple",
+      "text": "El metal sufrió un destemple."
+    },
+    "exampleSynonym": {
+      "word": "ablandamiento",
+      "text": "El metal sufrió un ablandamiento."
+    }
+  },
+  "destilar-3": {
+    "definition": "Salir un líquido poco a poco, gota a gota.",
+    "synonyms": [
+      "rezumar"
+    ],
+    "example": {
+      "word": "destilar",
+      "text": "La pared empezó a destilar agua."
+    },
+    "exampleSynonym": {
+      "word": "rezumar",
+      "text": "La pared empezó a rezumar agua."
+    }
+  },
+  "destilar-4": {
+    "definition": "Mostrar claramente un sentimiento sin decirlo.",
+    "synonyms": [
+      "revelaba"
+    ],
+    "example": {
+      "word": "destilaba",
+      "text": "Su voz destilaba alegría."
+    },
+    "exampleSynonym": {
+      "word": "revelaba",
+      "text": "Su voz revelaba alegría."
+    }
+  },
+  "destilar-6": {
+    "definition": "Pasar un líquido lentamente a través de algo.",
+    "synonyms": [
+      "filtraba"
+    ],
+    "example": {
+      "word": "destilaba",
+      "text": "El agua se destilaba por la pared."
+    },
+    "exampleSynonym": {
+      "word": "filtraba",
+      "text": "El agua se filtraba por la pared."
+    }
+  },
+  "destituir-2": {
+    "definition": "Quitar a alguien algo que tenía.",
+    "synonyms": [
+      "despojar"
+    ],
+    "example": {
+      "word": "destituyeron",
+      "text": "Lo destituyeron de sus bienes."
+    },
+    "exampleSynonym": {
+      "word": "despojar",
+      "text": "Lo despojaron de sus bienes."
+    }
+  },
+  "destocar-2": {
+    "definition": "Quitarse el sombrero u otra prenda de la cabeza.",
+    "synonyms": [
+      "quitarse el sombrero"
+    ],
+    "example": {
+      "word": "destocar",
+      "text": "Se fue a destocar al entrar."
+    },
+    "exampleSynonym": {
+      "word": "quitarse el sombrero",
+      "text": "Se fue a quitarse el sombrero al entrar."
+    }
+  },
+  "destripaterrones-2": {
+    "definition": "Hombre de modales rudos. Puede sonar despectivo.",
+    "synonyms": [
+      "hombre rudo"
+    ],
+    "example": {
+      "word": "destripaterrones",
+      "text": "Lo llamaron destripaterrones."
+    },
+    "exampleSynonym": {
+      "word": "hombre rudo",
+      "text": "Lo llamaron hombre rudo."
+    }
+  },
+  "destronar-2": {
+    "definition": "Quitar a alguien un puesto de gran influencia.",
+    "synonyms": [
+      "desbancar"
+    ],
+    "example": {
+      "word": "destronar",
+      "text": "Quiso destronar al líder."
+    },
+    "exampleSynonym": {
+      "word": "desbancar",
+      "text": "Quiso desbancar al líder."
+    }
+  },
+  "destroncar-3": {
+    "definition": "Interrumpir algo, como un discurso.",
+    "synonyms": [
+      "interrumpir"
+    ],
+    "example": {
+      "word": "destroncar",
+      "text": "No quiso destroncar el discurso."
+    },
+    "exampleSynonym": {
+      "word": "interrumpir",
+      "text": "No quiso interrumpir el discurso."
+    }
+  },
+  "destroncar-4": {
+    "definition": "Agotar a alguien con trabajo o falta de sueño.",
+    "synonyms": [
+      "agotar"
+    ],
+    "example": {
+      "word": "destroncar",
+      "text": "El trabajo llegó a destroncarlo."
+    },
+    "exampleSynonym": {
+      "word": "agotar",
+      "text": "El trabajo llegó a agotarlo."
+    }
+  },
+  "desurdir-2": {
+    "definition": "Desbaratar un plan o una intriga.",
+    "synonyms": [
+      "desbaratar"
+    ],
+    "example": {
+      "word": "desurdir",
+      "text": "Logró desurdir la intriga."
+    },
+    "exampleSynonym": {
+      "word": "desbaratar",
+      "text": "Logró desbaratar la intriga."
+    }
+  },
+  "desvanecer-5": {
+    "definition": "Perder el conocimiento por debilidad o mareo.",
+    "synonyms": [
+      "desmayarse"
+    ],
+    "example": {
+      "word": "desvanecer",
+      "text": "Parecía que iba a desvanecerse."
+    },
+    "exampleSynonym": {
+      "word": "desmayarse",
+      "text": "Parecía que iba a desmayarse."
+    }
+  },
+  "desvelar-2": {
+    "definition": "Dedicar mucho cuidado y esfuerzo a algo.",
+    "synonyms": [
+      "esmeraba"
+    ],
+    "example": {
+      "word": "desvelaba",
+      "text": "Se desvelaba por su trabajo."
+    },
+    "exampleSynonym": {
+      "word": "esmeraba",
+      "text": "Se esmeraba en su trabajo."
+    }
+  },
+  "desvelo-2": {
+    "definition": "Cuidado constante dedicado a alguien o algo.",
+    "synonyms": [
+      "esmero"
+    ],
+    "example": {
+      "word": "desvelo",
+      "text": "Agradeció su desvelo."
+    },
+    "exampleSynonym": {
+      "word": "esmero",
+      "text": "Agradeció su esmero."
+    }
+  },
+  "desventura-2": {
+    "definition": "Sufrimiento por un suceso doloroso.",
+    "synonyms": [
+      "padecimiento"
+    ],
+    "example": {
+      "word": "desventura",
+      "text": "Contó su desventura."
+    },
+    "exampleSynonym": {
+      "word": "padecimiento",
+      "text": "Contó su padecimiento."
+    }
+  },
+  "desventura-3": {
+    "definition": "Mala suerte que causa problemas o pérdidas.",
+    "synonyms": [
+      "infortunio"
+    ],
+    "example": {
+      "word": "desventura",
+      "text": "Sufrió una desventura tras otra."
+    },
+    "exampleSynonym": {
+      "word": "infortunio",
+      "text": "Sufrió un infortunio tras otro."
+    }
+  },
+  "desventura-4": {
+    "definition": "Situación de tristeza o infelicidad que dura mucho.",
+    "synonyms": [
+      "desdicha"
+    ],
+    "example": {
+      "word": "desventura",
+      "text": "Vivió en la desventura."
+    },
+    "exampleSynonym": {
+      "word": "desdicha",
+      "text": "Vivió en la desdicha."
+    }
+  },
+  "desvirar-2": {
+    "definition": "Recortar los bordes de un libro encuadernado.",
+    "synonyms": [
+      "refilar"
+    ],
+    "example": {
+      "word": "desvirar",
+      "text": "Faltaba desvirar el libro."
+    },
+    "exampleSynonym": {
+      "word": "refilar",
+      "text": "Faltaba refilar el libro."
+    }
+  }
+}
