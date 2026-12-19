@@ -1,0 +1,1402 @@
+{
+  "round3015-holgar-unnecessary": {
+    "definition": "No hacer falta en una situación.",
+    "synonyms": [
+      "sobrar"
+    ],
+    "example": {
+      "word": "holgar",
+      "text": "Puede holgar la explicación."
+    },
+    "exampleSynonym": {
+      "word": "sobrar",
+      "text": "Puede sobrar la explicación."
+    }
+  },
+  "round3016-holgura-clothing": {
+    "definition": "Espacio que sobra entre la ropa y el cuerpo.",
+    "synonyms": [
+      "espacio libre"
+    ],
+    "example": {
+      "word": "holgura",
+      "text": "La camisa tiene holgura en los brazos."
+    },
+    "exampleSynonym": {
+      "word": "espacio libre",
+      "text": "La camisa tiene espacio libre en los brazos."
+    }
+  },
+  "round3016-holgura-mechanical": {
+    "definition": "Espacio entre dos piezas que encajan.",
+    "synonyms": [
+      "juego"
+    ],
+    "example": {
+      "word": "holgura",
+      "text": "La rueda tiene holgura."
+    },
+    "exampleSynonym": {
+      "word": "juego",
+      "text": "La rueda tiene juego."
+    }
+  },
+  "round3016-hollar-humiliate": {
+    "definition": "Humillar o despreciar a alguien.",
+    "synonyms": [
+      "humillar"
+    ],
+    "example": {
+      "word": "hollar",
+      "text": "No quiso hollar su dignidad."
+    },
+    "exampleSynonym": {
+      "word": "humillar",
+      "text": "No quiso humillar su dignidad."
+    }
+  },
+  "round3018-hombrear-rival": {
+    "definition": "Intentar igualar a alguien en capacidad o mérito.",
+    "synonyms": [
+      "competir"
+    ],
+    "example": {
+      "word": "hombrear",
+      "text": "Quiso hombrear con sus maestros."
+    },
+    "exampleSynonym": {
+      "word": "competir",
+      "text": "Quiso competir con sus maestros."
+    }
+  },
+  "round3018-hombruno-thing": {
+    "definition": "Que se considera propio de un hombre.",
+    "synonyms": [
+      "masculino"
+    ],
+    "example": {
+      "word": "hombruno",
+      "text": "Le atribuyeron un aspecto hombruno."
+    },
+    "exampleSynonym": {
+      "word": "masculino",
+      "text": "Le atribuyeron un aspecto masculino."
+    }
+  },
+  "round3019-homicidio-legal-crime": {
+    "definition": "Delito que consiste en matar a otra persona.",
+    "synonyms": [
+      "delito de homicidio"
+    ],
+    "example": {
+      "word": "homicidio",
+      "text": "Lo acusaron de homicidio."
+    },
+    "exampleSynonym": {
+      "word": "delito de homicidio",
+      "text": "Lo acusaron del delito de homicidio."
+    }
+  },
+  "round3020-homofobo-adjective": {
+    "definition": "Que muestra rechazo hacia las personas homosexuales.",
+    "synonyms": [
+      "que rechaza a los homosexuales"
+    ],
+    "example": {
+      "word": "homófobo",
+      "text": "Fue un comentario homófobo."
+    },
+    "exampleSynonym": {
+      "word": "que rechaza a los homosexuales",
+      "text": "Fue un comentario que rechaza a los homosexuales."
+    }
+  },
+  "round3020-homogeneizar-standardize": {
+    "definition": "Hacer que varias cosas sigan un mismo criterio.",
+    "synonyms": [
+      "uniformar"
+    ],
+    "example": {
+      "word": "homogeneizar",
+      "text": "Quieren homogeneizar los formatos."
+    },
+    "exampleSynonym": {
+      "word": "uniformar",
+      "text": "Quieren uniformar los formatos."
+    }
+  },
+  "round3021-homologar-requirements": {
+    "definition": "Comprobar oficialmente que algo cumple los requisitos.",
+    "synonyms": [
+      "certificar"
+    ],
+    "example": {
+      "word": "homologar",
+      "text": "Necesitan homologar el equipo."
+    },
+    "exampleSynonym": {
+      "word": "certificar",
+      "text": "Necesitan certificar el equipo."
+    }
+  },
+  "round3023-horda-violent-crowd": {
+    "definition": "Grupo de personas que actúa sin orden y con violencia.",
+    "synonyms": [
+      "turba"
+    ],
+    "example": {
+      "word": "horda",
+      "text": "Llegó una horda desordenada."
+    },
+    "exampleSynonym": {
+      "word": "turba",
+      "text": "Llegó una turba desordenada."
+    }
+  },
+  "round3024-horma-right-fit": {
+    "definition": "Algo que encaja con lo que alguien necesita.",
+    "synonyms": [
+      "ajuste"
+    ],
+    "example": {
+      "word": "horma",
+      "text": "La solución fue la horma de su zapato."
+    },
+    "exampleSynonym": {
+      "word": "ajuste",
+      "text": "La solución fue un ajuste perfecto a sus necesidades."
+    }
+  },
+  "round3027-hospitalidad-care": {
+    "definition": "Atención y ayuda que se ofrece a quien necesita refugio.",
+    "synonyms": [
+      "acogida"
+    ],
+    "example": {
+      "word": "hospitalidad",
+      "text": "Agradeció su hospitalidad."
+    },
+    "exampleSynonym": {
+      "word": "acogida",
+      "text": "Agradeció su acogida."
+    }
+  },
+  "round3028-hostigar-harass": {
+    "definition": "Molestar repetidamente a una persona.",
+    "synonyms": [
+      "acosar"
+    ],
+    "example": {
+      "word": "hostigar",
+      "text": "Dejaron de hostigar al vecino."
+    },
+    "exampleSynonym": {
+      "word": "acosar",
+      "text": "Dejaron de acosar al vecino."
+    }
+  },
+  "round3028-hostigar-urge": {
+    "definition": "Insistir mucho a alguien para que haga algo.",
+    "synonyms": [
+      "apremiar"
+    ],
+    "example": {
+      "word": "hostigar",
+      "text": "No dejó de hostigar al equipo."
+    },
+    "exampleSynonym": {
+      "word": "apremiar",
+      "text": "No dejó de apremiar al equipo."
+    }
+  },
+  "round3028-hostilidad-act": {
+    "definition": "Acción que muestra rechazo hacia alguien.",
+    "synonyms": [
+      "agresión"
+    ],
+    "example": {
+      "word": "hostilidad",
+      "text": "Respondió a la hostilidad con calma."
+    },
+    "exampleSynonym": {
+      "word": "agresión",
+      "text": "Respondió a la agresión con calma."
+    }
+  },
+  "round3028-hoya-mountain-plain": {
+    "definition": "Llanura extensa rodeada de montañas.",
+    "synonyms": [
+      "depresión"
+    ],
+    "example": {
+      "word": "hoya",
+      "text": "La ciudad está en una hoya."
+    },
+    "exampleSynonym": {
+      "word": "depresión",
+      "text": "La ciudad está en una depresión."
+    }
+  },
+  "round3028-hoya-seedbed": {
+    "definition": "Lugar preparado para sembrar y criar brotes.",
+    "synonyms": [
+      "semillero"
+    ],
+    "example": {
+      "word": "hoya",
+      "text": "Preparó la hoya para sembrar."
+    },
+    "exampleSynonym": {
+      "word": "semillero",
+      "text": "Preparó el semillero para sembrar."
+    }
+  },
+  "round3028-hoz-gorge": {
+    "definition": "Paso estrecho entre las laderas de un valle.",
+    "synonyms": [
+      "garganta"
+    ],
+    "example": {
+      "word": "hoz",
+      "text": "Atravesaron la hoz del valle."
+    },
+    "exampleSynonym": {
+      "word": "garganta",
+      "text": "Atravesaron la garganta del valle."
+    }
+  },
+  "round3061-impagable-valioso": {
+    "definition": "Que tiene un valor imposible de pagar.",
+    "synonyms": [
+      "inestimable"
+    ],
+    "example": {
+      "word": "impagable",
+      "text": "Su ayuda fue impagable."
+    },
+    "exampleSynonym": {
+      "word": "inestimable",
+      "text": "Su ayuda fue inestimable."
+    }
+  },
+  "round3061-impalpable-sutil": {
+    "definition": "Tan fino o sutil que apenas se nota.",
+    "synonyms": [
+      "sutil"
+    ],
+    "example": {
+      "word": "impalpable",
+      "text": "Notó un cambio impalpable."
+    },
+    "exampleSynonym": {
+      "word": "sutil",
+      "text": "Notó un cambio sutil."
+    }
+  },
+  "round3063-impedimento-matrimonial": {
+    "definition": "Circunstancia que impide un matrimonio válido.",
+    "synonyms": [
+      "obstáculo legal"
+    ],
+    "example": {
+      "word": "impedimento",
+      "text": "Había un impedimento para la boda."
+    },
+    "exampleSynonym": {
+      "word": "obstáculo legal",
+      "text": "Había un obstáculo legal para la boda."
+    }
+  },
+  "round3063-impenetrable-incomprensible": {
+    "definition": "Tan difícil de entender que parece imposible comprenderlo.",
+    "synonyms": [
+      "incomprensible"
+    ],
+    "example": {
+      "word": "impenetrable",
+      "text": "Su explicación era impenetrable."
+    },
+    "exampleSynonym": {
+      "word": "incomprensible",
+      "text": "Su explicación era incomprensible."
+    }
+  },
+  "round3064-imperar-mandar": {
+    "definition": "Mandar sobre un lugar o sus habitantes.",
+    "synonyms": [
+      "gobernar"
+    ],
+    "example": {
+      "word": "imperar",
+      "text": "Allí llegó a imperar una familia."
+    },
+    "exampleSynonym": {
+      "word": "gobernar",
+      "text": "Allí llegó a gobernar una familia."
+    }
+  },
+  "round3064-imperar-titulo": {
+    "definition": "Ejercer el poder de un emperador.",
+    "synonyms": [
+      "reinar"
+    ],
+    "example": {
+      "word": "imperar",
+      "text": "Quiso imperar durante años."
+    },
+    "exampleSynonym": {
+      "word": "reinar",
+      "text": "Quiso reinar durante años."
+    }
+  },
+  "round3064-imperdible-evento": {
+    "definition": "Tan atractivo que conviene verlo o vivirlo.",
+    "synonyms": [
+      "inolvidable"
+    ],
+    "example": {
+      "word": "imperdible",
+      "text": "Fue una exposición imperdible."
+    },
+    "exampleSynonym": {
+      "word": "inolvidable",
+      "text": "Fue una exposición inolvidable."
+    }
+  },
+  "round3065-imperio-emperador": {
+    "definition": "Cargo y poder de un emperador.",
+    "synonyms": [
+      "autoridad imperial"
+    ],
+    "example": {
+      "word": "imperio",
+      "text": "Defendió su imperio."
+    },
+    "exampleSynonym": {
+      "word": "autoridad imperial",
+      "text": "Defendió su autoridad imperial."
+    }
+  },
+  "round3065-imperio-duracion": {
+    "definition": "Tiempo durante el que dura un imperio.",
+    "synonyms": [
+      "periodo imperial"
+    ],
+    "example": {
+      "word": "imperio",
+      "text": "Durante su imperio hubo cambios."
+    },
+    "exampleSynonym": {
+      "word": "periodo imperial",
+      "text": "Durante su periodo imperial hubo cambios."
+    }
+  },
+  "round3065-imperio-hegemonia": {
+    "definition": "Dominio o influencia muy grande.",
+    "synonyms": [
+      "dominio"
+    ],
+    "example": {
+      "word": "imperio",
+      "text": "Su imperio sobre el sector disminuyó."
+    },
+    "exampleSynonym": {
+      "word": "dominio",
+      "text": "Su dominio sobre el sector disminuyó."
+    }
+  },
+  "round3065-imperio-autoridad": {
+    "definition": "Aire de autoridad que muestra una persona.",
+    "synonyms": [
+      "autoridad"
+    ],
+    "example": {
+      "word": "imperio",
+      "text": "Habló con imperio."
+    },
+    "exampleSynonym": {
+      "word": "autoridad",
+      "text": "Habló con autoridad."
+    }
+  },
+  "round3065-imperioso-ineludible": {
+    "definition": "Tan urgente que no se puede aplazar.",
+    "synonyms": [
+      "urgente"
+    ],
+    "example": {
+      "word": "imperioso",
+      "text": "Era un deber imperioso."
+    },
+    "exampleSynonym": {
+      "word": "urgente",
+      "text": "Era un deber urgente."
+    }
+  },
+  "round3066-impetuosidad-impulsiva": {
+    "definition": "Tendencia a actuar con fuerza y sin pensar mucho.",
+    "synonyms": [
+      "impulsividad"
+    ],
+    "example": {
+      "word": "impetuosidad",
+      "text": "Su impetuosidad lo sorprendió."
+    },
+    "exampleSynonym": {
+      "word": "impulsividad",
+      "text": "Su impulsividad lo sorprendió."
+    }
+  },
+  "round3067-implantar-establecer": {
+    "definition": "Establecer una idea o sistema para que se use.",
+    "synonyms": [
+      "establecer"
+    ],
+    "example": {
+      "word": "implantar",
+      "text": "Quieren implantar un nuevo sistema."
+    },
+    "exampleSynonym": {
+      "word": "establecer",
+      "text": "Quieren establecer un nuevo sistema."
+    }
+  },
+  "round3068-implicar-participar": {
+    "definition": "Hacer que alguien participe en un asunto.",
+    "synonyms": [
+      "involucrar"
+    ],
+    "example": {
+      "word": "implicar",
+      "text": "Intentó implicar al equipo."
+    },
+    "exampleSynonym": {
+      "word": "involucrar",
+      "text": "Intentó involucrar al equipo."
+    }
+  },
+  "round3068-implicar-significar": {
+    "definition": "Tener una consecuencia o un significado.",
+    "synonyms": [
+      "conlleva"
+    ],
+    "example": {
+      "word": "implica",
+      "text": "El cambio implica gastos."
+    },
+    "exampleSynonym": {
+      "word": "conlleva",
+      "text": "El cambio conlleva gastos."
+    }
+  },
+  "round3069-imponer-instruir": {
+    "definition": "Enseñar algo a una persona.",
+    "synonyms": [
+      "instruir"
+    ],
+    "example": {
+      "word": "imponer",
+      "text": "Quiso imponerlo en las reglas."
+    },
+    "exampleSynonym": {
+      "word": "instruir",
+      "text": "Quiso instruirlo en las reglas."
+    }
+  },
+  "round3069-imponer-respeto": {
+    "definition": "Causar respeto o miedo.",
+    "synonyms": [
+      "intimidar"
+    ],
+    "example": {
+      "word": "imponer",
+      "text": "Su presencia puede imponer respeto."
+    },
+    "exampleSynonym": {
+      "word": "intimidar",
+      "text": "Su presencia puede intimidar."
+    }
+  },
+  "round3069-imponer-depositar": {
+    "definition": "Depositar dinero para ganar intereses.",
+    "synonyms": [
+      "ingresar"
+    ],
+    "example": {
+      "word": "imponer",
+      "text": "Decidió imponer dinero en el banco."
+    },
+    "exampleSynonym": {
+      "word": "ingresar",
+      "text": "Decidió ingresar dinero en el banco."
+    }
+  },
+  "round3069-imponer-nombrar": {
+    "definition": "Dar un nombre a alguien o algo.",
+    "synonyms": [
+      "poner nombre"
+    ],
+    "example": {
+      "word": "imponer",
+      "text": "Van a imponerle un nombre."
+    },
+    "exampleSynonym": {
+      "word": "poner nombre",
+      "text": "Van a poner nombre al niño."
+    }
+  },
+  "round3069-imponer-ceremonia": {
+    "definition": "Colocar una distinción durante una ceremonia.",
+    "synonyms": [
+      "conceder"
+    ],
+    "example": {
+      "word": "imponer",
+      "text": "Van a imponerle la medalla."
+    },
+    "exampleSynonym": {
+      "word": "conceder",
+      "text": "Van a concederle la medalla."
+    }
+  },
+  "round3069-imponerse-autoridad": {
+    "definition": "Hacer que otros acepten la propia autoridad.",
+    "synonyms": [
+      "mandar"
+    ],
+    "example": {
+      "word": "imponer",
+      "text": "Quiso imponerse al grupo."
+    },
+    "exampleSynonym": {
+      "word": "mandar",
+      "text": "Quiso mandar sobre el grupo."
+    }
+  },
+  "round3069-imponderable-valioso": {
+    "definition": "Tan valioso que no se puede medir.",
+    "synonyms": [
+      "inestimable"
+    ],
+    "example": {
+      "word": "imponderable",
+      "text": "Fue una ayuda imponderable."
+    },
+    "exampleSynonym": {
+      "word": "inestimable",
+      "text": "Fue una ayuda inestimable."
+    }
+  },
+  "round3069-imponderable-inesperado": {
+    "definition": "Suceso que no se puede prever.",
+    "synonyms": [
+      "imprevisto"
+    ],
+    "example": {
+      "word": "imponderable",
+      "text": "Surgió un imponderable."
+    },
+    "exampleSynonym": {
+      "word": "imprevisto",
+      "text": "Surgió un imprevisto."
+    }
+  },
+  "round3069-imponente-formidable": {
+    "definition": "Extraordinario por su tamaño o fuerza.",
+    "synonyms": [
+      "formidable"
+    ],
+    "example": {
+      "word": "imponente",
+      "text": "Vieron un edificio imponente."
+    },
+    "exampleSynonym": {
+      "word": "formidable",
+      "text": "Vieron un edificio formidable."
+    }
+  },
+  "round3070-importunidad-hecho": {
+    "definition": "Comentario o hecho que molesta por llegar en mal momento.",
+    "synonyms": [
+      "molestia"
+    ],
+    "example": {
+      "word": "importunidad",
+      "text": "Perdonó su importunidad."
+    },
+    "exampleSynonym": {
+      "word": "molestia",
+      "text": "Perdonó su molestia."
+    }
+  },
+  "round3070-imposicion-exigencia": {
+    "definition": "Exigencia que obliga a aceptar algo.",
+    "synonyms": [
+      "exigencia"
+    ],
+    "example": {
+      "word": "imposición",
+      "text": "Rechazó la imposición del jefe."
+    },
+    "exampleSynonym": {
+      "word": "exigencia",
+      "text": "Rechazó la exigencia del jefe."
+    }
+  },
+  "round3070-imposicion-tributo": {
+    "definition": "Dinero que se debe pagar por una norma.",
+    "synonyms": [
+      "tributo"
+    ],
+    "example": {
+      "word": "imposición",
+      "text": "Pagó la imposición."
+    },
+    "exampleSynonym": {
+      "word": "tributo",
+      "text": "Pagó el tributo."
+    }
+  },
+  "round3070-imposicion-deposito": {
+    "definition": "Dinero ingresado de una vez en una cuenta.",
+    "synonyms": [
+      "depósito"
+    ],
+    "example": {
+      "word": "imposición",
+      "text": "Hizo una imposición bancaria."
+    },
+    "exampleSynonym": {
+      "word": "depósito",
+      "text": "Hizo un depósito bancario."
+    }
+  },
+  "round3070-imposicion-imputacion-falsa": {
+    "definition": "Acusación falsa contra una persona.",
+    "synonyms": [
+      "imputación falsa"
+    ],
+    "example": {
+      "word": "imposición",
+      "text": "Negó aquella imposición."
+    },
+    "exampleSynonym": {
+      "word": "imputación falsa",
+      "text": "Negó aquella imputación falsa."
+    }
+  },
+  "round3071-impostura-engano": {
+    "definition": "Engaño que parece verdad.",
+    "synonyms": [
+      "fraude"
+    ],
+    "example": {
+      "word": "impostura",
+      "text": "Descubrieron la impostura."
+    },
+    "exampleSynonym": {
+      "word": "fraude",
+      "text": "Descubrieron el fraude."
+    }
+  },
+  "round3071-impregnar-influir": {
+    "definition": "Influir mucho en alguien o algo.",
+    "synonyms": [
+      "influyó"
+    ],
+    "example": {
+      "word": "impregnó",
+      "text": "La idea impregnó su obra."
+    },
+    "exampleSynonym": {
+      "word": "influyó",
+      "text": "La idea influyó en su obra."
+    }
+  },
+  "round3072-imprenta-publicacion": {
+    "definition": "Publicación hecha en papel mediante impresión.",
+    "synonyms": [
+      "impreso"
+    ],
+    "example": {
+      "word": "imprenta",
+      "text": "Conservó aquella imprenta."
+    },
+    "exampleSynonym": {
+      "word": "impreso",
+      "text": "Conservó aquel impreso."
+    }
+  },
+  "round3072-impresentable-moral": {
+    "definition": "Tan grosero o malo que no se puede aceptar.",
+    "synonyms": [
+      "intolerable"
+    ],
+    "example": {
+      "word": "impresentable",
+      "text": "Fue una conducta impresentable."
+    },
+    "exampleSynonym": {
+      "word": "intolerable",
+      "text": "Fue una conducta intolerable."
+    }
+  },
+  "round3074-imprimir-publicar": {
+    "definition": "Hacer copias de una obra escrita en papel.",
+    "synonyms": [
+      "estampar"
+    ],
+    "example": {
+      "word": "imprimir",
+      "text": "Van a imprimir el libro."
+    },
+    "exampleSynonym": {
+      "word": "estampar",
+      "text": "Van a estampar el libro."
+    }
+  },
+  "round3074-imprimir-sello": {
+    "definition": "Marcar algo presionando un sello sobre ello.",
+    "synonyms": [
+      "estampar"
+    ],
+    "example": {
+      "word": "imprimir",
+      "text": "Quiso imprimir el sello en cera."
+    },
+    "exampleSynonym": {
+      "word": "estampar",
+      "text": "Quiso estampar el sello en cera."
+    }
+  },
+  "round3074-imprimir-idea": {
+    "definition": "Hacer que una idea quede en la mente.",
+    "synonyms": [
+      "grabar"
+    ],
+    "example": {
+      "word": "imprimir",
+      "text": "Quiso imprimir la idea en su memoria."
+    },
+    "exampleSynonym": {
+      "word": "grabar",
+      "text": "Quiso grabar la idea en su memoria."
+    }
+  },
+  "round3074-imprimir-caracter": {
+    "definition": "Dar a algo un estilo o una cualidad.",
+    "synonyms": [
+      "dar carácter"
+    ],
+    "example": {
+      "word": "imprimir",
+      "text": "Quiso imprimir su carácter al proyecto."
+    },
+    "exampleSynonym": {
+      "word": "dar carácter",
+      "text": "Quiso dar carácter al proyecto."
+    }
+  },
+  "round3046-iconoclasia-actitud": {
+    "definition": "Actitud que cuestiona ideas o modelos aceptados.",
+    "synonyms": [
+      "ruptura con la tradición"
+    ],
+    "example": {
+      "word": "iconoclasia",
+      "text": "Mostró su iconoclasia en el ensayo."
+    },
+    "exampleSynonym": {
+      "word": "ruptura con la tradición",
+      "text": "Mostró su ruptura con la tradición en el ensayo."
+    }
+  },
+  "round3050-idilio-poema": {
+    "definition": "Poema breve sobre el amor y una vida idealizada en el campo.",
+    "synonyms": [
+      "poema pastoril"
+    ],
+    "example": {
+      "word": "idilio",
+      "text": "Leyó un idilio antiguo."
+    },
+    "exampleSynonym": {
+      "word": "poema pastoril",
+      "text": "Leyó un poema pastoril antiguo."
+    }
+  },
+  "round3053-igualar-tratar": {
+    "definition": "Tratar a varias personas de la misma manera.",
+    "synonyms": [
+      "equiparar"
+    ],
+    "example": {
+      "word": "igualar",
+      "text": "Quiso igualar a los alumnos."
+    },
+    "exampleSynonym": {
+      "word": "equiparar",
+      "text": "Quiso equiparar a los alumnos."
+    }
+  },
+  "round3053-igualar-nivelar": {
+    "definition": "Dejar el suelo a la misma altura.",
+    "synonyms": [
+      "nivelar"
+    ],
+    "example": {
+      "word": "igualar",
+      "text": "Hay que igualar la tierra."
+    },
+    "exampleSynonym": {
+      "word": "nivelar",
+      "text": "Hay que nivelar la tierra."
+    }
+  },
+  "round3053-igualar-pactar": {
+    "definition": "Acordar algo mediante un pacto.",
+    "synonyms": [
+      "pactar"
+    ],
+    "example": {
+      "word": "igualar",
+      "text": "Decidieron igualar las condiciones."
+    },
+    "exampleSynonym": {
+      "word": "pactar",
+      "text": "Decidieron pactar las condiciones."
+    }
+  },
+  "round3053-igualdad-general": {
+    "definition": "Relación de personas o cosas con el mismo valor o derechos.",
+    "synonyms": [
+      "equidad"
+    ],
+    "example": {
+      "word": "igualdad",
+      "text": "Defendió la igualdad de derechos."
+    },
+    "exampleSynonym": {
+      "word": "equidad",
+      "text": "Defendió la equidad de derechos."
+    }
+  },
+  "round3053-igualdad-proporcion": {
+    "definition": "Proporción uniforme entre las partes de algo.",
+    "synonyms": [
+      "uniformidad"
+    ],
+    "example": {
+      "word": "igualdad",
+      "text": "Observó la igualdad de las piezas."
+    },
+    "exampleSynonym": {
+      "word": "uniformidad",
+      "text": "Observó la uniformidad de las piezas."
+    }
+  },
+  "round3054-ilacion-inference": {
+    "definition": "Deducción que resulta de relacionar varias cosas.",
+    "synonyms": [
+      "inferencia"
+    ],
+    "example": {
+      "word": "ilación",
+      "text": "Explicó su ilación de ideas."
+    },
+    "exampleSynonym": {
+      "word": "inferencia",
+      "text": "Explicó su inferencia de ideas."
+    }
+  },
+  "round3054-ilacion-consequence": {
+    "definition": "Resultado lógico de un hecho.",
+    "synonyms": [
+      "consecuencia"
+    ],
+    "example": {
+      "word": "ilación",
+      "text": "La ilación fue clara."
+    },
+    "exampleSynonym": {
+      "word": "consecuencia",
+      "text": "La consecuencia fue clara."
+    }
+  },
+  "round3055-ilegalidad-act": {
+    "definition": "Acto o situación que infringe una ley.",
+    "synonyms": [
+      "infracción"
+    ],
+    "example": {
+      "word": "ilegalidad",
+      "text": "Denunció la ilegalidad."
+    },
+    "exampleSynonym": {
+      "word": "infracción",
+      "text": "Denunció la infracción."
+    }
+  },
+  "round3055-ilegitimar-perception": {
+    "definition": "Hacer que algo deje de considerarse legítimo.",
+    "synonyms": [
+      "deslegitimar"
+    ],
+    "example": {
+      "word": "ilegitimar",
+      "text": "Intentó ilegitimar la decisión."
+    },
+    "exampleSynonym": {
+      "word": "deslegitimar",
+      "text": "Intentó deslegitimar la decisión."
+    }
+  },
+  "round3057-iluminar-print": {
+    "definition": "Colorear figuras o letras de un libro.",
+    "synonyms": [
+      "colorear"
+    ],
+    "example": {
+      "word": "iluminar",
+      "text": "Aprendió a iluminar las letras."
+    },
+    "exampleSynonym": {
+      "word": "colorear",
+      "text": "Aprendió a colorear las letras."
+    }
+  },
+  "round3057-iluso-deceived": {
+    "definition": "Engañado por una esperanza o apariencia.",
+    "synonyms": [
+      "engañado"
+    ],
+    "example": {
+      "word": "iluso",
+      "text": "Se creyó iluso ante la promesa."
+    },
+    "exampleSynonym": {
+      "word": "engañado",
+      "text": "Se creyó engañado ante la promesa."
+    }
+  },
+  "round3057-ilustrar-understanding": {
+    "definition": "Ayudar a alguien a entender mejor algo.",
+    "synonyms": [
+      "instruir"
+    ],
+    "example": {
+      "word": "ilustrar",
+      "text": "Quiso ilustrar al lector."
+    },
+    "exampleSynonym": {
+      "word": "instruir",
+      "text": "Quiso instruir al lector."
+    }
+  },
+  "round3058-ilustre-lineage": {
+    "definition": "De una familia de origen distinguido.",
+    "synonyms": [
+      "noble"
+    ],
+    "example": {
+      "word": "ilustre",
+      "text": "Venía de una familia ilustre."
+    },
+    "exampleSynonym": {
+      "word": "noble",
+      "text": "Venía de una familia noble."
+    }
+  },
+  "round3058-imagineria-sacred": {
+    "definition": "Talla o pintura de imágenes religiosas.",
+    "synonyms": [
+      "arte religioso"
+    ],
+    "example": {
+      "word": "imaginería",
+      "text": "Estudió la imaginería local."
+    },
+    "exampleSynonym": {
+      "word": "arte religioso",
+      "text": "Estudió el arte religioso local."
+    }
+  },
+  "round3058-imagenologia": {
+    "definition": "Especialidad médica que estudia imágenes del cuerpo.",
+    "synonyms": [
+      "medicina por imágenes"
+    ],
+    "example": {
+      "word": "imagenología",
+      "text": "Estudió imagenología."
+    },
+    "exampleSynonym": {
+      "word": "medicina por imágenes",
+      "text": "Estudió medicina por imágenes."
+    }
+  },
+  "round3058-iman-attraction": {
+    "definition": "Atractivo que despierta interés en otras personas.",
+    "synonyms": [
+      "atractivo"
+    ],
+    "example": {
+      "word": "imán",
+      "text": "Su voz era un imán."
+    },
+    "exampleSynonym": {
+      "word": "atractivo",
+      "text": "Su voz tenía un gran atractivo."
+    }
+  },
+  "round3059-imberbe-inexperienced": {
+    "definition": "Joven que aún tiene poca experiencia.",
+    "synonyms": [
+      "inexperto"
+    ],
+    "example": {
+      "word": "imberbe",
+      "text": "Era un imberbe en el oficio."
+    },
+    "exampleSynonym": {
+      "word": "inexperto",
+      "text": "Era un inexperto en el oficio."
+    }
+  },
+  "round3059-tribalismo-lealtad": {
+    "definition": "Tendencia a apoyar al propio grupo y excluir al resto.",
+    "synonyms": [
+      "sectarismo"
+    ],
+    "example": {
+      "word": "tribalismo",
+      "text": "Criticó el tribalismo del grupo."
+    },
+    "exampleSynonym": {
+      "word": "sectarismo",
+      "text": "Criticó el sectarismo del grupo."
+    }
+  },
+  "round3075-improperio-insulto": {
+    "definition": "Insulto que se dice para ofender.",
+    "synonyms": [
+      "ofensa"
+    ],
+    "example": {
+      "word": "improperio",
+      "text": "Le lanzó un improperio."
+    },
+    "exampleSynonym": {
+      "word": "ofensa",
+      "text": "Le lanzó una ofensa."
+    }
+  },
+  "round3076-impudor-cinismo": {
+    "definition": "Cinismo al defender algo criticable.",
+    "synonyms": [
+      "desvergüenza"
+    ],
+    "example": {
+      "word": "impudor",
+      "text": "Habló con impudor de su conducta."
+    },
+    "exampleSynonym": {
+      "word": "desvergüenza",
+      "text": "Habló con desvergüenza de su conducta."
+    }
+  },
+  "round3077-impugnar-recurso-judicial": {
+    "definition": "Pedir que se revise una decisión judicial.",
+    "synonyms": [
+      "recurrir"
+    ],
+    "example": {
+      "word": "impugnar",
+      "text": "Decidió impugnar la sentencia."
+    },
+    "exampleSynonym": {
+      "word": "recurrir",
+      "text": "Decidió recurrir la sentencia."
+    }
+  },
+  "round3077-impulso-fuerza": {
+    "definition": "Fuerza que pone algo en movimiento.",
+    "synonyms": [
+      "empuje"
+    ],
+    "example": {
+      "word": "impulso",
+      "text": "La pelota recibió un impulso."
+    },
+    "exampleSynonym": {
+      "word": "empuje",
+      "text": "La pelota recibió un empuje."
+    }
+  },
+  "round3077-impulso-deseo-repentino": {
+    "definition": "Deseo repentino de hacer algo sin pensarlo.",
+    "synonyms": [
+      "arrebato"
+    ],
+    "example": {
+      "word": "impulso",
+      "text": "Actuó por impulso."
+    },
+    "exampleSynonym": {
+      "word": "arrebato",
+      "text": "Actuó por un arrebato."
+    }
+  },
+  "round3078-imputacion-hecho-atribuido": {
+    "definition": "Hecho o delito que se atribuye a alguien.",
+    "synonyms": [
+      "acusación"
+    ],
+    "example": {
+      "word": "imputación",
+      "text": "Negó la imputación."
+    },
+    "exampleSynonym": {
+      "word": "acusación",
+      "text": "Negó la acusación."
+    }
+  },
+  "round3078-impureza-castidad": {
+    "definition": "Falta de castidad según una norma moral.",
+    "synonyms": [
+      "falta de castidad"
+    ],
+    "example": {
+      "word": "impureza",
+      "text": "El texto condena la impureza."
+    },
+    "exampleSynonym": {
+      "word": "falta de castidad",
+      "text": "El texto condena la falta de castidad."
+    }
+  },
+  "round3079-imputar-contabilidad": {
+    "definition": "Asignar una cantidad de dinero a una cuenta.",
+    "synonyms": [
+      "cargar"
+    ],
+    "example": {
+      "word": "imputar",
+      "text": "Hay que imputar el gasto a la cuenta."
+    },
+    "exampleSynonym": {
+      "word": "cargar",
+      "text": "Hay que cargar el gasto a la cuenta."
+    }
+  },
+  "round3079-inabarcable-abstracto": {
+    "definition": "Tan amplio que no se puede comprender por completo.",
+    "synonyms": [
+      "inmenso"
+    ],
+    "example": {
+      "word": "inabarcable",
+      "text": "El tema parecía inabarcable."
+    },
+    "exampleSynonym": {
+      "word": "inmenso",
+      "text": "El tema parecía inmenso."
+    }
+  },
+  "round3079-inaccesibilidad-servicio": {
+    "definition": "Dificultad para usar un servicio o una tecnología.",
+    "synonyms": [
+      "falta de acceso"
+    ],
+    "example": {
+      "word": "inaccesibilidad",
+      "text": "Denunció la inaccesibilidad del servicio."
+    },
+    "exampleSynonym": {
+      "word": "falta de acceso",
+      "text": "Denunció la falta de acceso al servicio."
+    }
+  },
+  "round3079-inaccesible-incomprensible": {
+    "definition": "Difícil de comprender por su forma de explicación.",
+    "synonyms": [
+      "incomprensible"
+    ],
+    "example": {
+      "word": "inaccesible",
+      "text": "El texto era inaccesible."
+    },
+    "exampleSynonym": {
+      "word": "incomprensible",
+      "text": "El texto era incomprensible."
+    }
+  },
+  "round3082-inapreciable-small": {
+    "definition": "Tan pequeño que apenas se puede notar.",
+    "synonyms": [
+      "imperceptible"
+    ],
+    "example": {
+      "word": "inapreciable",
+      "text": "Hubo un cambio inapreciable."
+    },
+    "exampleSynonym": {
+      "word": "imperceptible",
+      "text": "Hubo un cambio imperceptible."
+    }
+  },
+  "round3083-inaprensible-comprension": {
+    "definition": "Tan difícil de entender que cuesta captar su sentido.",
+    "synonyms": [
+      "incomprensible"
+    ],
+    "example": {
+      "word": "inaprensible",
+      "text": "La idea parecía inaprensible."
+    },
+    "exampleSynonym": {
+      "word": "incomprensible",
+      "text": "La idea parecía incomprensible."
+    }
+  },
+  "round3083-inarticulable-expression": {
+    "definition": "Tan difícil de expresar que cuesta ponerlo en palabras.",
+    "synonyms": [
+      "inexpresable"
+    ],
+    "example": {
+      "word": "inarticulable",
+      "text": "Sintió una emoción inarticulable."
+    },
+    "exampleSynonym": {
+      "word": "inexpresable",
+      "text": "Sintió una emoción inexpresable."
+    }
+  },
+  "round3084-inatacable-argument": {
+    "definition": "Tan sólido que no se puede refutar.",
+    "synonyms": [
+      "irrefutable"
+    ],
+    "example": {
+      "word": "inatacable",
+      "text": "Presentó un argumento inatacable."
+    },
+    "exampleSynonym": {
+      "word": "irrefutable",
+      "text": "Presentó un argumento irrefutable."
+    }
+  },
+  "round3085-incalificable-reprehensible": {
+    "definition": "Tan malo que merece una fuerte condena.",
+    "synonyms": [
+      "reprobable"
+    ],
+    "example": {
+      "word": "incalificable",
+      "text": "Fue una decisión incalificable."
+    },
+    "exampleSynonym": {
+      "word": "reprobable",
+      "text": "Fue una decisión reprobable."
+    }
+  },
+  "round3086-incautarse-arbitrario": {
+    "definition": "Apoderarse de algo sin permiso ni autoridad.",
+    "synonyms": [
+      "apropiarse"
+    ],
+    "example": {
+      "word": "incautarse",
+      "text": "Intentó incautarse de los bienes."
+    },
+    "exampleSynonym": {
+      "word": "apropiarse",
+      "text": "Intentó apropiarse de los bienes."
+    }
+  },
+  "round3087-incensar-praise": {
+    "definition": "Elogiar a alguien de forma exagerada o interesada.",
+    "synonyms": [
+      "adular"
+    ],
+    "example": {
+      "word": "incensar",
+      "text": "No quiso incensar al director."
+    },
+    "exampleSynonym": {
+      "word": "adular",
+      "text": "No quiso adular al director."
+    }
+  },
+  "round3088-incidencia-impact": {
+    "definition": "Influencia que algo tiene sobre otra cosa.",
+    "synonyms": [
+      "efecto"
+    ],
+    "example": {
+      "word": "incidencia",
+      "text": "Estudió la incidencia del cambio."
+    },
+    "exampleSynonym": {
+      "word": "efecto",
+      "text": "Estudió el efecto del cambio."
+    }
+  },
+  "round3088-incidencia-legal": {
+    "definition": "Cuestión de un proceso judicial distinta de la principal.",
+    "synonyms": [
+      "cuestión incidental"
+    ],
+    "example": {
+      "word": "incidencia",
+      "text": "Resolvieron la incidencia del proceso."
+    },
+    "exampleSynonym": {
+      "word": "cuestión incidental",
+      "text": "Resolvieron la cuestión incidental del proceso."
+    }
+  },
+  "round3089-incidente-dispute": {
+    "definition": "Disputa entre dos o más personas.",
+    "synonyms": [
+      "discusión"
+    ],
+    "example": {
+      "word": "incidente",
+      "text": "Hubo un incidente en la reunión."
+    },
+    "exampleSynonym": {
+      "word": "discusión",
+      "text": "Hubo una discusión en la reunión."
+    }
+  },
+  "round3089-incidente-legal": {
+    "definition": "Cuestión judicial distinta de la principal.",
+    "synonyms": [
+      "cuestión incidental"
+    ],
+    "example": {
+      "word": "incidente",
+      "text": "Resolvieron el incidente judicial."
+    },
+    "exampleSynonym": {
+      "word": "cuestión incidental",
+      "text": "Resolvieron la cuestión incidental."
+    }
+  },
+  "round3089-incienso-mixture": {
+    "definition": "Mezcla de resinas que huele bien al arder.",
+    "synonyms": [
+      "resina aromática"
+    ],
+    "example": {
+      "word": "incienso",
+      "text": "Quemó incienso en la sala."
+    },
+    "exampleSynonym": {
+      "word": "resina aromática",
+      "text": "Quemó resina aromática en la sala."
+    }
+  }
+}
