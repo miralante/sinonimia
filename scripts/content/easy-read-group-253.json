@@ -1,0 +1,1402 @@
+{
+  "round3127-infestar-hostile": {
+    "definition": "Causar daños mediante ataques repetidos.",
+    "synonyms": [
+      "asolar"
+    ],
+    "example": {
+      "word": "infestar",
+      "text": "Los ataques llegaron a infestar la región."
+    },
+    "exampleSynonym": {
+      "word": "asolar",
+      "text": "Los ataques llegaron a asolar la región."
+    }
+  },
+  "round3130-informativo-broadcast": {
+    "definition": "Programa de radio o televisión que presenta noticias.",
+    "synonyms": [
+      "noticiero"
+    ],
+    "example": {
+      "word": "informativo",
+      "text": "Vimos el informativo de la noche."
+    },
+    "exampleSynonym": {
+      "word": "noticiero",
+      "text": "Vimos el noticiero de la noche."
+    }
+  },
+  "round3130-informe-opinion": {
+    "definition": "Opinión que alguien da sobre un asunto tras estudiarlo.",
+    "synonyms": [
+      "dictamen"
+    ],
+    "example": {
+      "word": "informe",
+      "text": "Pidieron un informe al experto."
+    },
+    "exampleSynonym": {
+      "word": "dictamen",
+      "text": "Pidieron un dictamen al experto."
+    }
+  },
+  "round3130-informe-legal-oral": {
+    "definition": "Exposición oral de un abogado o fiscal ante un tribunal.",
+    "synonyms": [
+      "alegato"
+    ],
+    "example": {
+      "word": "informe",
+      "text": "Escucharon el informe del fiscal."
+    },
+    "exampleSynonym": {
+      "word": "alegato",
+      "text": "Escucharon el alegato del fiscal."
+    }
+  },
+  "round3133-infumable-poor-quality": {
+    "definition": "Muy malo y difícil de soportar. Se dice de forma informal.",
+    "synonyms": [
+      "insoportable"
+    ],
+    "example": {
+      "word": "infumable",
+      "text": "La película es infumable."
+    },
+    "exampleSynonym": {
+      "word": "insoportable",
+      "text": "La película es insoportable."
+    }
+  },
+  "round3135-ingresar-deposit": {
+    "definition": "Poner dinero en una cuenta bancaria.",
+    "synonyms": [
+      "depositar"
+    ],
+    "example": {
+      "word": "ingresar",
+      "text": "Voy a ingresar el dinero en mi cuenta."
+    },
+    "exampleSynonym": {
+      "word": "depositar",
+      "text": "Voy a depositar el dinero en mi cuenta."
+    }
+  },
+  "round3136-inhabilitar-device": {
+    "definition": "Impedir que un aparato o servicio funcione o pueda usarse.",
+    "synonyms": [
+      "desactivar"
+    ],
+    "example": {
+      "word": "inhabilitar",
+      "text": "Van a inhabilitar la cuenta."
+    },
+    "exampleSynonym": {
+      "word": "desactivar",
+      "text": "Van a desactivar la cuenta."
+    }
+  },
+  "round3139-iniquidad-injustice": {
+    "definition": "Injusticia grave o trato muy desigual.",
+    "synonyms": [
+      "injusticia"
+    ],
+    "example": {
+      "word": "iniquidad",
+      "text": "Denunció la iniquidad del reparto."
+    },
+    "exampleSynonym": {
+      "word": "injusticia",
+      "text": "Denunció la injusticia del reparto."
+    }
+  },
+  "round3140-injerto-plant": {
+    "definition": "Parte de una planta que se une a otra para crecer allí.",
+    "synonyms": [
+      "púa"
+    ],
+    "example": {
+      "word": "injerto",
+      "text": "El injerto prendió en el árbol."
+    },
+    "exampleSynonym": {
+      "word": "púa",
+      "text": "La púa prendió en el árbol."
+    }
+  },
+  "round3140-injuria-legal": {
+    "definition": "Ofensa grave al honor de una persona. Algunas leyes la consideran delito.",
+    "synonyms": [
+      "ofensa al honor"
+    ],
+    "example": {
+      "word": "injuria",
+      "text": "Presentó una denuncia por injuria."
+    },
+    "exampleSynonym": {
+      "word": "ofensa al honor",
+      "text": "Presentó una denuncia por ofensa al honor."
+    }
+  },
+  "round3141-inmaculado-moral": {
+    "definition": "Que no tiene culpa ni mala fama.",
+    "synonyms": [
+      "intachable"
+    ],
+    "example": {
+      "word": "inmaculada",
+      "text": "Tenía una reputación inmaculada."
+    },
+    "exampleSynonym": {
+      "word": "intachable",
+      "text": "Tenía una reputación intachable."
+    }
+  },
+  "round3144-inmolar-figurative": {
+    "definition": "Renunciar a algo muy valioso por una causa.",
+    "synonyms": [
+      "sacrificarse"
+    ],
+    "example": {
+      "word": "inmolar",
+      "text": "Quiso inmolarse por la causa."
+    },
+    "exampleSynonym": {
+      "word": "sacrificarse",
+      "text": "Quiso sacrificarse por la causa."
+    }
+  },
+  "round3146-inmundo-moral": {
+    "definition": "Que causa un rechazo moral muy fuerte.",
+    "synonyms": [
+      "abominable"
+    ],
+    "example": {
+      "word": "inmundo",
+      "text": "Consideró inmundo aquel acto."
+    },
+    "exampleSynonym": {
+      "word": "abominable",
+      "text": "Consideró abominable aquel acto."
+    }
+  },
+  "round3151-inquieto-emotional": {
+    "definition": "Que siente preocupación o no está tranquilo.",
+    "synonyms": [
+      "preocupado"
+    ],
+    "example": {
+      "word": "inquieto",
+      "text": "Está inquieto por el examen."
+    },
+    "exampleSynonym": {
+      "word": "preocupado",
+      "text": "Está preocupado por el examen."
+    }
+  },
+  "round3154-insensibilizacion-emotional": {
+    "definition": "Sentir cada vez menos emoción ante algo que se repite.",
+    "synonyms": [
+      "desensibilización"
+    ],
+    "example": {
+      "word": "insensibilización",
+      "text": "Estudiaron la insensibilización emocional."
+    },
+    "exampleSynonym": {
+      "word": "desensibilización",
+      "text": "Estudiaron la desensibilización emocional."
+    }
+  },
+  "round3157-insolentar-pronominal": {
+    "definition": "Empezar a actuar con falta de respeto.",
+    "synonyms": [
+      "faltar al respeto"
+    ],
+    "example": {
+      "word": "insolentó",
+      "text": "Se insolentó con el profesor."
+    },
+    "exampleSynonym": {
+      "word": "faltar al respeto",
+      "text": "Empezó a faltar al respeto al profesor."
+    }
+  },
+  "round3159-inspirar-motivate": {
+    "definition": "Dar a alguien ganas de hacer algo.",
+    "synonyms": [
+      "motivó"
+    ],
+    "example": {
+      "word": "inspiró",
+      "text": "Su ejemplo inspiró al equipo."
+    },
+    "exampleSynonym": {
+      "word": "motivó",
+      "text": "Su ejemplo motivó al equipo."
+    }
+  },
+  "round3160-instancia-judicial": {
+    "definition": "Fase en que un tribunal examina y resuelve un caso.",
+    "synonyms": [
+      "fase judicial"
+    ],
+    "example": {
+      "word": "instancia",
+      "text": "El caso está en primera instancia."
+    },
+    "exampleSynonym": {
+      "word": "fase judicial",
+      "text": "El caso está en su primera fase judicial."
+    }
+  },
+  "round3161-institucion-social": {
+    "definition": "Costumbre o conjunto de normas que una sociedad mantiene.",
+    "synonyms": [
+      "costumbre social"
+    ],
+    "example": {
+      "word": "institución",
+      "text": "El autor estudia esa institución."
+    },
+    "exampleSynonym": {
+      "word": "costumbre social",
+      "text": "El autor estudia esa costumbre social."
+    }
+  },
+  "round3161-institucion-building": {
+    "definition": "Edificio donde una organización ofrece un servicio público.",
+    "synonyms": [
+      "establecimiento público"
+    ],
+    "example": {
+      "word": "institución",
+      "text": "Visitaron la institución del barrio."
+    },
+    "exampleSynonym": {
+      "word": "establecimiento público",
+      "text": "Visitaron el establecimiento público del barrio."
+    }
+  },
+  "round3161-instinto-intuition": {
+    "definition": "Impresión inmediata que surge sin pensarla de forma consciente.",
+    "synonyms": [
+      "intuición"
+    ],
+    "example": {
+      "word": "instinto",
+      "text": "Siguió su instinto."
+    },
+    "exampleSynonym": {
+      "word": "intuición",
+      "text": "Siguió su intuición."
+    }
+  },
+  "round3162-instrumento-musical": {
+    "definition": "Objeto que se toca para producir música.",
+    "synonyms": [
+      "instrumento musical"
+    ],
+    "example": {
+      "word": "instrumento",
+      "text": "Aprendió a tocar un instrumento."
+    },
+    "exampleSynonym": {
+      "word": "instrumento musical",
+      "text": "Aprendió a tocar un instrumento musical."
+    }
+  },
+  "round3162-instrumentalizar-personas": {
+    "definition": "Usar a alguien para conseguir un beneficio propio.",
+    "synonyms": [
+      "utilizar"
+    ],
+    "example": {
+      "word": "instrumentalizar",
+      "text": "No quiso instrumentalizar a sus amigos."
+    },
+    "exampleSynonym": {
+      "word": "utilizar",
+      "text": "No quiso utilizar a sus amigos para su beneficio."
+    }
+  },
+  "round3163-insular-figurative": {
+    "definition": "Cerrado a las ideas de otras personas o grupos.",
+    "synonyms": [
+      "aislada"
+    ],
+    "example": {
+      "word": "insular",
+      "text": "El grupo mantenía una actitud insular."
+    },
+    "exampleSynonym": {
+      "word": "aislada",
+      "text": "El grupo mantenía una actitud aislada."
+    }
+  },
+  "round3166-integracion-matematica": {
+    "definition": "Operación matemática que permite calcular una integral.",
+    "synonyms": [
+      "cálculo de una integral"
+    ],
+    "example": {
+      "word": "integración",
+      "text": "Estudian integración en clase."
+    },
+    "exampleSynonym": {
+      "word": "cálculo de una integral",
+      "text": "Estudian el cálculo de una integral en clase."
+    }
+  },
+  "round3170-intercambiador-transporte": {
+    "definition": "Estación donde se cambia de una línea de transporte a otra.",
+    "synonyms": [
+      "estación de transbordo"
+    ],
+    "example": {
+      "word": "intercambiador",
+      "text": "Nos vimos en el intercambiador."
+    },
+    "exampleSynonym": {
+      "word": "estación de transbordo",
+      "text": "Nos vimos en la estación de transbordo."
+    }
+  },
+  "round3172-interdiccion-prohibicion": {
+    "definition": "Prohibición oficial de hacer algo.",
+    "synonyms": [
+      "prohibición"
+    ],
+    "example": {
+      "word": "interdicción",
+      "text": "Anunciaron la interdicción del paso."
+    },
+    "exampleSynonym": {
+      "word": "prohibición",
+      "text": "Anunciaron la prohibición del paso."
+    }
+  },
+  "round3173-interes-curiosidad": {
+    "definition": "Curiosidad o atención por algo.",
+    "synonyms": [
+      "curiosidad"
+    ],
+    "example": {
+      "word": "interés",
+      "text": "Escuchó con interés la historia."
+    },
+    "exampleSynonym": {
+      "word": "curiosidad",
+      "text": "Escuchó con curiosidad la historia."
+    }
+  },
+  "round3173-interes-beneficio": {
+    "definition": "Ventaja que alguien obtiene de algo.",
+    "synonyms": [
+      "beneficio"
+    ],
+    "example": {
+      "word": "interés",
+      "text": "Actuó por su interés."
+    },
+    "exampleSynonym": {
+      "word": "beneficio",
+      "text": "Actuó por su beneficio."
+    }
+  },
+  "round3177-internado-estudiante": {
+    "definition": "Estudiante que vive en el centro donde estudia.",
+    "synonyms": [
+      "alumno interno"
+    ],
+    "example": {
+      "word": "internado",
+      "text": "El internado llegó el domingo."
+    },
+    "exampleSynonym": {
+      "word": "alumno interno",
+      "text": "El alumno interno llegó el domingo."
+    }
+  },
+  "round3177-internar-hospital": {
+    "definition": "Ingresar a alguien en un hospital o centro para atenderlo.",
+    "synonyms": [
+      "ingresar"
+    ],
+    "example": {
+      "word": "internar",
+      "text": "Decidieron internar al paciente."
+    },
+    "exampleSynonym": {
+      "word": "ingresar",
+      "text": "Decidieron ingresar al paciente."
+    }
+  },
+  "round3182-intimar-cercania": {
+    "definition": "Llegar a tener confianza con alguien.",
+    "synonyms": [
+      "estrechar la relación"
+    ],
+    "example": {
+      "word": "intimar",
+      "text": "Quiso intimar con sus vecinos."
+    },
+    "exampleSynonym": {
+      "word": "estrechar la relación",
+      "text": "Quiso estrechar la relación con sus vecinos."
+    }
+  },
+  "round3183-intolerancia-medica": {
+    "definition": "Dificultad del cuerpo para tolerar un alimento o medicamento.",
+    "synonyms": [
+      "reacción de intolerancia"
+    ],
+    "example": {
+      "word": "intolerancia",
+      "text": "Detectaron su intolerancia a la lactosa."
+    },
+    "exampleSynonym": {
+      "word": "reacción de intolerancia",
+      "text": "Detectaron su reacción de intolerancia a la lactosa."
+    }
+  },
+  "round3183-intoxicacion-alcohol": {
+    "definition": "Alteración del cuerpo por beber demasiado alcohol.",
+    "synonyms": [
+      "embriaguez"
+    ],
+    "example": {
+      "word": "intoxicación",
+      "text": "Sufrió una intoxicación por alcohol."
+    },
+    "exampleSynonym": {
+      "word": "embriaguez",
+      "text": "Sufrió una embriaguez por alcohol."
+    }
+  },
+  "round3207-isobatico-adjetivo": {
+    "definition": "Relacionado con líneas que unen puntos de igual profundidad.",
+    "synonyms": [
+      "de igual profundidad"
+    ],
+    "example": {
+      "word": "isobáticas",
+      "text": "El mapa muestra curvas isobáticas."
+    },
+    "exampleSynonym": {
+      "word": "de igual profundidad",
+      "text": "El mapa muestra curvas de igual profundidad."
+    }
+  },
+  "round3208-isogona-linea": {
+    "definition": "Línea que une lugares con igual declinación magnética.",
+    "synonyms": [
+      "línea isogónica"
+    ],
+    "example": {
+      "word": "isógona",
+      "text": "El mapa marca una isógona."
+    },
+    "exampleSynonym": {
+      "word": "línea isogónica",
+      "text": "El mapa marca una línea isogónica."
+    }
+  },
+  "round3213-jabalconar-voladizo": {
+    "definition": "Sostener un saliente con una pieza inclinada.",
+    "synonyms": [
+      "reforzar con un soporte"
+    ],
+    "example": {
+      "word": "jabalconar",
+      "text": "Van a jabalconar el balcón."
+    },
+    "exampleSynonym": {
+      "word": "reforzar con un soporte",
+      "text": "Van a reforzar con un soporte el balcón."
+    }
+  },
+  "round3214-jabega-net": {
+    "definition": "Red larga para pescar cerca de la costa.",
+    "synonyms": [
+      "red de arrastre costera"
+    ],
+    "example": {
+      "word": "jábega",
+      "text": "Recogieron la jábega al amanecer."
+    },
+    "exampleSynonym": {
+      "word": "red de arrastre costera",
+      "text": "Recogieron la red de arrastre costera al amanecer."
+    }
+  },
+  "round3215-jable-canarias": {
+    "definition": "Arena volcánica de Canarias que retiene agua para los cultivos.",
+    "synonyms": [
+      "arena volcánica"
+    ],
+    "example": {
+      "word": "jable",
+      "text": "Cubrieron el suelo con jable."
+    },
+    "exampleSynonym": {
+      "word": "arena volcánica",
+      "text": "Cubrieron el suelo con arena volcánica."
+    }
+  },
+  "round3273-katipunan-colloquial": {
+    "definition": "Grupo que actúa en secreto para defender sus intereses.",
+    "synonyms": [
+      "grupo secreto"
+    ],
+    "example": {
+      "word": "katipunan",
+      "text": "La novela menciona un katipunan."
+    },
+    "exampleSynonym": {
+      "word": "grupo secreto",
+      "text": "La novela menciona un grupo secreto."
+    }
+  },
+  "round3346-libra-capacity": {
+    "definition": "Antigua medida de líquidos basada en el peso de una libra.",
+    "synonyms": [
+      "medida antigua de líquidos"
+    ],
+    "example": {
+      "word": "libra",
+      "text": "El texto cita una libra de vino."
+    },
+    "exampleSynonym": {
+      "word": "medida antigua de líquidos",
+      "text": "El texto cita una medida antigua de líquidos."
+    }
+  },
+  "round3352-lidia-struggle": {
+    "definition": "Lucha o enfrentamiento entre personas o grupos.",
+    "synonyms": [
+      "lucha"
+    ],
+    "example": {
+      "word": "lidia",
+      "text": "La lidia duró mucho tiempo."
+    },
+    "exampleSynonym": {
+      "word": "lucha",
+      "text": "La lucha duró mucho tiempo."
+    }
+  },
+  "round3352-lidiar-battle": {
+    "definition": "Pelear contra alguien o algo.",
+    "synonyms": [
+      "luchar"
+    ],
+    "example": {
+      "word": "lidiar",
+      "text": "Tuvo que lidiar con las dificultades."
+    },
+    "exampleSynonym": {
+      "word": "luchar",
+      "text": "Tuvo que luchar contra las dificultades."
+    }
+  },
+  "round3352-lidiar-confront": {
+    "definition": "Enfrentarse a alguien y oponerse a sus acciones.",
+    "synonyms": [
+      "enfrentarse"
+    ],
+    "example": {
+      "word": "lidiar",
+      "text": "Le tocó lidiar con el conflicto."
+    },
+    "exampleSynonym": {
+      "word": "enfrentarse",
+      "text": "Le tocó enfrentarse al conflicto."
+    }
+  },
+  "round3356-lila-cloth": {
+    "definition": "Tela de lana que puede tener varios colores.",
+    "synonyms": [
+      "tela de lana"
+    ],
+    "example": {
+      "word": "lila",
+      "text": "Compró una pieza de lila."
+    },
+    "exampleSynonym": {
+      "word": "tela de lana",
+      "text": "Compró una pieza de tela de lana."
+    }
+  },
+  "round3358-limitativo-legal": {
+    "definition": "Que reduce las facultades de un derecho.",
+    "synonyms": [
+      "restringe facultades"
+    ],
+    "example": {
+      "word": "limitativo",
+      "text": "El acuerdo es limitativo."
+    },
+    "exampleSynonym": {
+      "word": "restringe facultades",
+      "text": "El acuerdo restringe facultades."
+    }
+  },
+  "round3359-limonera-shaft": {
+    "definition": "Cada una de las dos varas de un coche de caballos.",
+    "synonyms": [
+      "vara del coche"
+    ],
+    "example": {
+      "word": "limonera",
+      "text": "Se rompió una limonera."
+    },
+    "exampleSynonym": {
+      "word": "vara del coche",
+      "text": "Se rompió una vara del coche."
+    }
+  },
+  "round3363-linealidad-linguistic": {
+    "definition": "Orden en que aparecen las palabras al hablar.",
+    "synonyms": [
+      "secuencia del habla"
+    ],
+    "example": {
+      "word": "linealidad",
+      "text": "Estudian la linealidad del lenguaje."
+    },
+    "exampleSynonym": {
+      "word": "secuencia del habla",
+      "text": "Estudian la secuencia del habla."
+    }
+  },
+  "round3364-lingote-cast": {
+    "definition": "Masa de metal que se enfría dentro de un molde.",
+    "synonyms": [
+      "masa de metal moldeada"
+    ],
+    "example": {
+      "word": "lingote",
+      "text": "Fundieron un lingote de cobre."
+    },
+    "exampleSynonym": {
+      "word": "masa de metal moldeada",
+      "text": "Fundieron una masa de metal moldeada de cobre."
+    }
+  },
+  "round3365-linterna-lantern": {
+    "definition": "Farol portátil con cristal y asa.",
+    "synonyms": [
+      "farol portátil"
+    ],
+    "example": {
+      "word": "linterna",
+      "text": "Llevó una linterna al paseo."
+    },
+    "exampleSynonym": {
+      "word": "farol portátil",
+      "text": "Llevó un farol portátil al paseo."
+    }
+  },
+  "round3365-linterna-architecture": {
+    "definition": "Torre pequeña con ventanas sobre un edificio.",
+    "synonyms": [
+      "lucernario"
+    ],
+    "example": {
+      "word": "linterna",
+      "text": "La iglesia tiene una linterna."
+    },
+    "exampleSynonym": {
+      "word": "lucernario",
+      "text": "La iglesia tiene un lucernario."
+    }
+  },
+  "round3365-linterna-maritime": {
+    "definition": "Faro que guía a los barcos desde la costa.",
+    "synonyms": [
+      "faro costero"
+    ],
+    "example": {
+      "word": "linterna",
+      "text": "Vieron la linterna desde el barco."
+    },
+    "exampleSynonym": {
+      "word": "faro costero",
+      "text": "Vieron el faro costero desde el barco."
+    }
+  },
+  "round3365-linterna-mechanical": {
+    "definition": "Rueda con dos discos y barras que mueve otra rueda.",
+    "synonyms": [
+      "rueda de barras"
+    ],
+    "example": {
+      "word": "linterna",
+      "text": "El dibujo muestra la linterna."
+    },
+    "exampleSynonym": {
+      "word": "rueda de barras",
+      "text": "El dibujo muestra la rueda de barras."
+    }
+  },
+  "round3367-liquidez-payment": {
+    "definition": "Capacidad de pagar las deudas a tiempo.",
+    "synonyms": [
+      "capacidad de pago"
+    ],
+    "example": {
+      "word": "liquidez",
+      "text": "La empresa perdió liquidez."
+    },
+    "exampleSynonym": {
+      "word": "capacidad de pago",
+      "text": "La empresa perdió capacidad de pago."
+    }
+  },
+  "round3367-liquidez-ratio": {
+    "definition": "Proporción entre el dinero disponible y los bienes de una entidad.",
+    "synonyms": [
+      "ratio de liquidez"
+    ],
+    "example": {
+      "word": "liquidez",
+      "text": "Calcularon la liquidez de la empresa."
+    },
+    "exampleSynonym": {
+      "word": "ratio de liquidez",
+      "text": "Calcularon el ratio de liquidez de la empresa."
+    }
+  },
+  "round3367-lira-inspiration": {
+    "definition": "Inspiración o talento de una persona para escribir poesía.",
+    "synonyms": [
+      "inspiración poética"
+    ],
+    "example": {
+      "word": "lira",
+      "text": "El poema muestra su lira."
+    },
+    "exampleSynonym": {
+      "word": "inspiración poética",
+      "text": "El poema muestra su inspiración poética."
+    }
+  },
+  "round3367-lira-lottery": {
+    "definition": "Aparato con varillas que ordena bolas de lotería.",
+    "synonyms": [
+      "organizador de bolas de lotería"
+    ],
+    "example": {
+      "word": "lira",
+      "text": "La lira ordenó las bolas."
+    },
+    "exampleSynonym": {
+      "word": "organizador de bolas de lotería",
+      "text": "El organizador de bolas de lotería las ordenó."
+    }
+  },
+  "round3367-lira-five-line": {
+    "definition": "Estrofa de cinco versos con un ritmo y una rima propios.",
+    "synonyms": [
+      "estrofa de cinco versos"
+    ],
+    "example": {
+      "word": "lira",
+      "text": "Escribió una lira."
+    },
+    "exampleSynonym": {
+      "word": "estrofa de cinco versos",
+      "text": "Escribió una estrofa de cinco versos."
+    }
+  },
+  "round3367-lira-six-line": {
+    "definition": "Estrofa de seis versos con rima alterna en los cuatro primeros.",
+    "synonyms": [
+      "estrofa de seis versos"
+    ],
+    "example": {
+      "word": "lira",
+      "text": "El poema incluye una lira."
+    },
+    "exampleSynonym": {
+      "word": "estrofa de seis versos",
+      "text": "El poema incluye una estrofa de seis versos."
+    }
+  },
+  "round3367-lira-currency": {
+    "definition": "Antigua moneda de Italia, sustituida por el euro.",
+    "synonyms": [
+      "moneda italiana antigua"
+    ],
+    "example": {
+      "word": "lira",
+      "text": "Pagó en liras."
+    },
+    "exampleSynonym": {
+      "word": "moneda italiana antigua",
+      "text": "Pagó en moneda italiana antigua."
+    }
+  },
+  "round3368-lirismo-excessive": {
+    "definition": "Uso excesivo de rasgos propios de la poesía lírica.",
+    "synonyms": [
+      "estilo demasiado poético"
+    ],
+    "example": {
+      "word": "lirismo",
+      "text": "Criticó el lirismo del texto."
+    },
+    "exampleSynonym": {
+      "word": "estilo demasiado poético",
+      "text": "Criticó el estilo demasiado poético del texto."
+    }
+  },
+  "round3369-listado-list": {
+    "definition": "Relación ordenada de nombres o elementos.",
+    "synonyms": [
+      "lista"
+    ],
+    "example": {
+      "word": "listado",
+      "text": "Consultó el listado de alumnos."
+    },
+    "exampleSynonym": {
+      "word": "lista",
+      "text": "Consultó la lista de alumnos."
+    }
+  },
+  "round3369-listero-construction": {
+    "definition": "Persona que comprueba quién ha asistido a una obra.",
+    "synonyms": [
+      "encargado de asistencia"
+    ],
+    "example": {
+      "word": "listero",
+      "text": "El listero anotó los nombres."
+    },
+    "exampleSynonym": {
+      "word": "encargado de asistencia",
+      "text": "El encargado de asistencia anotó los nombres."
+    }
+  },
+  "round3387-lomo-book": {
+    "definition": "Parte de un libro donde se unen las páginas.",
+    "synonyms": [
+      "lomo del libro"
+    ],
+    "example": {
+      "word": "lomo",
+      "text": "Leyó el título en el lomo."
+    },
+    "exampleSynonym": {
+      "word": "lomo del libro",
+      "text": "Leyó el título en el lomo del libro."
+    }
+  },
+  "round3388-loncha-stone": {
+    "definition": "Piedra plana y delgada.",
+    "synonyms": [
+      "piedra plana"
+    ],
+    "example": {
+      "word": "loncha",
+      "text": "Encontró una loncha de piedra."
+    },
+    "exampleSynonym": {
+      "word": "piedra plana",
+      "text": "Encontró una piedra plana."
+    }
+  },
+  "round3388-longanimidad-clemency": {
+    "definition": "Generosidad y paciencia al tratar a otras personas.",
+    "synonyms": [
+      "clemencia"
+    ],
+    "example": {
+      "word": "longanimidad",
+      "text": "Respondió con longanimidad."
+    },
+    "exampleSynonym": {
+      "word": "clemencia",
+      "text": "Respondió con clemencia."
+    }
+  },
+  "round3388-longevidad-duration": {
+    "definition": "Duración muy larga de algo.",
+    "synonyms": [
+      "larga duración"
+    ],
+    "example": {
+      "word": "longevidad",
+      "text": "Sorprende la longevidad del árbol."
+    },
+    "exampleSynonym": {
+      "word": "larga duración",
+      "text": "Sorprende la larga duración del árbol."
+    }
+  },
+  "round3389-longitudinal-direction": {
+    "definition": "Que va a lo largo del lado más largo.",
+    "synonyms": [
+      "a lo largo"
+    ],
+    "example": {
+      "word": "longitudinal",
+      "text": "Hicieron un corte longitudinal."
+    },
+    "exampleSynonym": {
+      "word": "a lo largo",
+      "text": "Hicieron un corte a lo largo."
+    }
+  },
+  "round3390-loquear-noisy-revelry": {
+    "definition": "Divertirse con mucho ruido y alboroto.",
+    "synonyms": [
+      "alborotar"
+    ],
+    "example": {
+      "word": "loquear",
+      "text": "Los jóvenes empezaron a loquear."
+    },
+    "exampleSynonym": {
+      "word": "alborotar",
+      "text": "Los jóvenes empezaron a alborotar."
+    }
+  },
+  "round3390-loquera-madness": {
+    "definition": "Locura o pérdida del juicio.",
+    "synonyms": [
+      "locura"
+    ],
+    "example": {
+      "word": "loquera",
+      "text": "Lo tomó por una loquera."
+    },
+    "exampleSynonym": {
+      "word": "locura",
+      "text": "Lo tomó por una locura."
+    }
+  },
+  "round3390-lord-parliament": {
+    "definition": "Miembro de la Cámara Alta del Parlamento británico.",
+    "synonyms": [
+      "miembro de la Cámara de los Lores"
+    ],
+    "example": {
+      "word": "lord",
+      "text": "El lord intervino en el debate."
+    },
+    "exampleSynonym": {
+      "word": "miembro de la Cámara de los Lores",
+      "text": "El miembro de la Cámara de los Lores intervino en el debate."
+    }
+  },
+  "round3393-lozania-pride": {
+    "definition": "Orgullo que hace sentirse superior a otras personas.",
+    "synonyms": [
+      "altivez"
+    ],
+    "example": {
+      "word": "lozanía",
+      "text": "Habló con lozanía."
+    },
+    "exampleSynonym": {
+      "word": "altivez",
+      "text": "Habló con altivez."
+    }
+  },
+  "round3396-lucio-polished": {
+    "definition": "Liso, pulido y brillante.",
+    "synonyms": [
+      "pulida"
+    ],
+    "example": {
+      "word": "lucia",
+      "text": "La piedra quedó lucia."
+    },
+    "exampleSynonym": {
+      "word": "pulida",
+      "text": "La piedra quedó pulida."
+    }
+  },
+  "round3397-lujuria-excess": {
+    "definition": "Exceso de algo que agrada mucho a los sentidos.",
+    "synonyms": [
+      "abundancia excesiva"
+    ],
+    "example": {
+      "word": "lujuria",
+      "text": "El texto describe una lujuria de colores."
+    },
+    "exampleSynonym": {
+      "word": "abundancia excesiva",
+      "text": "El texto describe una abundancia excesiva de colores."
+    }
+  },
+  "round3398-lulismo-politics": {
+    "definition": "Movimiento político brasileño ligado a Luiz Inácio Lula da Silva.",
+    "synonyms": [
+      "movimiento lulista"
+    ],
+    "example": {
+      "word": "lulismo",
+      "text": "Estudian el lulismo brasileño."
+    },
+    "exampleSynonym": {
+      "word": "movimiento lulista",
+      "text": "Estudian el movimiento lulista brasileño."
+    }
+  },
+  "round3400-lupus-specific": {
+    "definition": "Enfermedad en que las defensas atacan tejidos del cuerpo.",
+    "synonyms": [
+      "lupus eritematoso sistémico"
+    ],
+    "example": {
+      "word": "lupus",
+      "text": "El informe menciona el lupus."
+    },
+    "exampleSynonym": {
+      "word": "lupus eritematoso sistémico",
+      "text": "El informe menciona el lupus eritematoso sistémico."
+    }
+  },
+  "round3402-luteranismo-branch": {
+    "definition": "Rama del protestantismo que sigue las enseñanzas de Lutero.",
+    "synonyms": [
+      "iglesia luterana"
+    ],
+    "example": {
+      "word": "luteranismo",
+      "text": "Estudia el luteranismo europeo."
+    },
+    "exampleSynonym": {
+      "word": "iglesia luterana",
+      "text": "Estudia la iglesia luterana europea."
+    }
+  },
+  "round3403-macadam-material": {
+    "definition": "Piedras pequeñas trituradas para pavimentar caminos.",
+    "synonyms": [
+      "piedra machacada"
+    ],
+    "example": {
+      "word": "macadam",
+      "text": "Cubrieron el camino con macadam."
+    },
+    "exampleSynonym": {
+      "word": "piedra machacada",
+      "text": "Cubrieron el camino con piedra machacada."
+    }
+  },
+  "round3405-macarra-aggressive": {
+    "definition": "Persona agresiva y falta de respeto. Se dice de forma informal.",
+    "synonyms": [
+      "pendenciero"
+    ],
+    "example": {
+      "word": "macarra",
+      "text": "Lo llamaban macarra."
+    },
+    "exampleSynonym": {
+      "word": "pendenciero",
+      "text": "Lo llamaban pendenciero."
+    }
+  },
+  "round3405-macarra-pimp": {
+    "definition": "Hombre que vive del dinero de una persona que ejerce la prostitución.",
+    "synonyms": [
+      "proxeneta"
+    ],
+    "example": {
+      "word": "macarra",
+      "text": "La novela presenta a un macarra."
+    },
+    "exampleSynonym": {
+      "word": "proxeneta",
+      "text": "La novela presenta a un proxeneta."
+    }
+  },
+  "round3405-macarronico-literary": {
+    "definition": "Estilo burlesco que mezcla palabras de distintas lenguas.",
+    "synonyms": [
+      "estilo burlesco multilingüe"
+    ],
+    "example": {
+      "word": "macarrónico",
+      "text": "Leyó un poema macarrónico."
+    },
+    "exampleSynonym": {
+      "word": "estilo burlesco multilingüe",
+      "text": "Leyó un poema de estilo burlesco multilingüe."
+    }
+  },
+  "round3406-macerar-soak": {
+    "definition": "Dejar algo sólido en un líquido para ablandarlo.",
+    "synonyms": [
+      "remojar"
+    ],
+    "example": {
+      "word": "macerar",
+      "text": "Hay que macerar la fruta."
+    },
+    "exampleSynonym": {
+      "word": "remojar",
+      "text": "Hay que remojar la fruta."
+    }
+  },
+  "round3408-machamartillo-solidity": {
+    "definition": "Con mucha solidez o fuerza.",
+    "synonyms": [
+      "con solidez"
+    ],
+    "example": {
+      "word": "a machamartillo",
+      "text": "Construyeron a machamartillo."
+    },
+    "exampleSynonym": {
+      "word": "con solidez",
+      "text": "Construyeron con solidez."
+    }
+  },
+  "round3410-macho-person": {
+    "definition": "Hombre considerado muy fuerte o valiente.",
+    "synonyms": [
+      "hombre viril"
+    ],
+    "example": {
+      "word": "macho",
+      "text": "El personaje presume de macho."
+    },
+    "exampleSynonym": {
+      "word": "hombre viril",
+      "text": "El personaje presume de hombre viril."
+    }
+  },
+  "round3410-macho-adjective": {
+    "definition": "Considerado masculino por su fuerza o valentía.",
+    "synonyms": [
+      "varonil"
+    ],
+    "example": {
+      "word": "macho",
+      "text": "Tenía un aspecto macho."
+    },
+    "exampleSynonym": {
+      "word": "varonil",
+      "text": "Tenía un aspecto varonil."
+    }
+  },
+  "round3410-macho-part": {
+    "definition": "Pieza saliente que encaja en otra.",
+    "synonyms": [
+      "pieza saliente"
+    ],
+    "example": {
+      "word": "macho",
+      "text": "El macho encaja en la otra pieza."
+    },
+    "exampleSynonym": {
+      "word": "pieza saliente",
+      "text": "La pieza saliente encaja en la otra pieza."
+    }
+  },
+  "round3412-macizo-mountains": {
+    "definition": "Grupo de montañas unidas entre sí.",
+    "synonyms": [
+      "grupo montañoso"
+    ],
+    "example": {
+      "word": "macizo",
+      "text": "Cruzaron el macizo."
+    },
+    "exampleSynonym": {
+      "word": "grupo montañoso",
+      "text": "Cruzaron el grupo montañoso."
+    }
+  },
+  "round3412-macizo-garden": {
+    "definition": "Zona de jardín con flores u otras plantas ornamentales.",
+    "synonyms": [
+      "parterre"
+    ],
+    "example": {
+      "word": "macizo",
+      "text": "Regó el macizo del jardín."
+    },
+    "exampleSynonym": {
+      "word": "parterre",
+      "text": "Regó el parterre del jardín."
+    }
+  },
+  "round3413-macroestructura-texto": {
+    "definition": "Sentido general que expresa un texto.",
+    "synonyms": [
+      "sentido global"
+    ],
+    "example": {
+      "word": "macroestructura",
+      "text": "Analizó la macroestructura del ensayo."
+    },
+    "exampleSynonym": {
+      "word": "sentido global",
+      "text": "Analizó el sentido global del ensayo."
+    }
+  },
+  "round3415-madeja-tangle": {
+    "definition": "Masa enredada de hilo, pelo u otras fibras.",
+    "synonyms": [
+      "masa enredada"
+    ],
+    "example": {
+      "word": "madeja",
+      "text": "Encontró una madeja de hilo."
+    },
+    "exampleSynonym": {
+      "word": "masa enredada",
+      "text": "Encontró una masa enredada de hilo."
+    }
+  },
+  "round3415-maderero-adjective": {
+    "definition": "Relacionado con la madera o su aprovechamiento.",
+    "synonyms": [
+      "de la madera"
+    ],
+    "example": {
+      "word": "maderero",
+      "text": "Visitó el sector maderero."
+    },
+    "exampleSynonym": {
+      "word": "de la madera",
+      "text": "Visitó el sector de la madera."
+    }
+  },
+  "round3418-madrugar-precede": {
+    "definition": "Hacer algo antes que otra persona o antes de lo previsto.",
+    "synonyms": [
+      "antes que otros"
+    ],
+    "example": {
+      "word": "Madrugó",
+      "text": "Madrugó a sus rivales con la noticia."
+    },
+    "exampleSynonym": {
+      "word": "antes que otros",
+      "text": "Dio la noticia antes que otros."
+    }
+  },
+  "round3419-maestra-expert": {
+    "definition": "Mujer experta en una actividad.",
+    "synonyms": [
+      "experta"
+    ],
+    "example": {
+      "word": "maestra",
+      "text": "Es una maestra del dibujo."
+    },
+    "exampleSynonym": {
+      "word": "experta",
+      "text": "Es una experta del dibujo."
+    }
+  },
+  "round3420-maestria-degree": {
+    "definition": "Estudios de posgrado que dan el título de máster.",
+    "synonyms": [
+      "estudios de posgrado"
+    ],
+    "example": {
+      "word": "maestría",
+      "text": "Cursa una maestría en historia."
+    },
+    "exampleSynonym": {
+      "word": "estudios de posgrado",
+      "text": "Cursa estudios de posgrado en historia."
+    }
+  },
+  "round3421-magacin-broadcast": {
+    "definition": "Programa de radio o televisión con temas variados.",
+    "synonyms": [
+      "programa de variedades"
+    ],
+    "example": {
+      "word": "magacín",
+      "text": "Escucha un magacín de mañana."
+    },
+    "exampleSynonym": {
+      "word": "programa de variedades",
+      "text": "Escucha un programa de variedades de mañana."
+    }
+  },
+  "round3422-magisterio-profession": {
+    "definition": "Profesión o cargo de maestro.",
+    "synonyms": [
+      "docencia"
+    ],
+    "example": {
+      "word": "magisterio",
+      "text": "Se dedicó al magisterio."
+    },
+    "exampleSynonym": {
+      "word": "docencia",
+      "text": "Se dedicó a la docencia."
+    }
+  },
+  "round3422-magistral-teaching": {
+    "definition": "Relacionado con el trabajo de enseñar.",
+    "synonyms": [
+      "docente"
+    ],
+    "example": {
+      "word": "magistral",
+      "text": "Estudió su labor magistral."
+    },
+    "exampleSynonym": {
+      "word": "docente",
+      "text": "Estudió su labor docente."
+    }
+  },
+  "round3425-magnificar-exaggerate": {
+    "definition": "Exagerar la importancia o las cualidades de algo.",
+    "synonyms": [
+      "exagerar"
+    ],
+    "example": {
+      "word": "magnificar",
+      "text": "No debes magnificar el problema."
+    },
+    "exampleSynonym": {
+      "word": "exagerar",
+      "text": "No debes exagerar el problema."
+    }
+  },
+  "round3426-magnolia-flower": {
+    "definition": "Flor grande y aromática de la magnolia.",
+    "synonyms": [
+      "flor de magnolia"
+    ],
+    "example": {
+      "word": "magnolia",
+      "text": "Cortó una magnolia."
+    },
+    "exampleSynonym": {
+      "word": "flor de magnolia",
+      "text": "Cortó una flor de magnolia."
+    }
+  },
+  "round3430-maicero-adjective": {
+    "definition": "Relacionado con el maíz o su cultivo.",
+    "synonyms": [
+      "del maíz"
+    ],
+    "example": {
+      "word": "maicero",
+      "text": "Visitó el sector maicero."
+    },
+    "exampleSynonym": {
+      "word": "del maíz",
+      "text": "Visitó el sector del maíz."
+    }
+  }
+}
