@@ -1,0 +1,1402 @@
+{
+  "enfocar-light": {
+    "definition": "Dirigir un haz de luz hacia un punto.",
+    "synonyms": [
+      "dirigir la luz"
+    ],
+    "example": {
+      "word": "enfocar",
+      "text": "Quiso enfocar la luz en la mesa."
+    },
+    "exampleSynonym": {
+      "word": "dirigir la luz",
+      "text": "Quiso dirigir la luz hacia la mesa."
+    }
+  },
+  "enfundar-cover": {
+    "definition": "Cubrir algo con una funda.",
+    "synonyms": [
+      "poner una funda"
+    ],
+    "example": {
+      "word": "enfundar",
+      "text": "Decidió enfundar el cojín."
+    },
+    "exampleSynonym": {
+      "word": "poner una funda",
+      "text": "Decidió poner una funda al cojín."
+    }
+  },
+  "enfurecer-pronominal-2340": {
+    "definition": "Sentir mucho enfado.",
+    "synonyms": [
+      "enojarse"
+    ],
+    "example": {
+      "word": "enfurecer",
+      "text": "Podía enfurecerse con la noticia."
+    },
+    "exampleSynonym": {
+      "word": "enojarse",
+      "text": "Podía enojarse con la noticia."
+    }
+  },
+  "enfurecer-arrogance-2340": {
+    "definition": "Hacer que alguien se vuelva orgulloso y se crea superior.",
+    "synonyms": [
+      "ensoberbecer"
+    ],
+    "example": {
+      "word": "enfurecer",
+      "text": "El éxito pudo enfurecerlo."
+    },
+    "exampleSynonym": {
+      "word": "ensoberbecer",
+      "text": "El éxito pudo ensoberbecerlo."
+    }
+  },
+  "engalanar-person-2341": {
+    "definition": "Arreglar a alguien para una ocasión especial.",
+    "synonyms": [
+      "adornar"
+    ],
+    "example": {
+      "word": "engalanar",
+      "text": "Quiso engalanar a los niños."
+    },
+    "exampleSynonym": {
+      "word": "adornar",
+      "text": "Quiso adornar a los niños."
+    }
+  },
+  "enganchar-catch-2341": {
+    "definition": "Quedar prendido en algo.",
+    "synonyms": [
+      "prendida"
+    ],
+    "example": {
+      "word": "enganchar",
+      "text": "La tela pudo engancharse en la rama."
+    },
+    "exampleSynonym": {
+      "word": "prendida",
+      "text": "La tela pudo quedar prendida en la rama."
+    }
+  },
+  "engarzar-links-2344": {
+    "definition": "Unir varias piezas o cuentas entre sí.",
+    "synonyms": [
+      "enlazar"
+    ],
+    "example": {
+      "word": "engarzar",
+      "text": "Decidió engarzar las cuentas."
+    },
+    "exampleSynonym": {
+      "word": "enlazar",
+      "text": "Decidió enlazar las cuentas."
+    }
+  },
+  "engastar-gem-2345": {
+    "definition": "Colocar una piedra preciosa en la pieza que la sujeta.",
+    "synonyms": [
+      "montar"
+    ],
+    "example": {
+      "word": "engastar",
+      "text": "Quiso engastar la piedra."
+    },
+    "exampleSynonym": {
+      "word": "montar",
+      "text": "Quiso montar la piedra."
+    }
+  },
+  "engaste-mount-2345": {
+    "definition": "Pieza de metal que sujeta una piedra preciosa.",
+    "synonyms": [
+      "soporte de la piedra"
+    ],
+    "example": {
+      "word": "engaste",
+      "text": "Revisó el engaste del anillo."
+    },
+    "exampleSynonym": {
+      "word": "soporte de la piedra",
+      "text": "Revisó el soporte de la piedra del anillo."
+    }
+  },
+  "round2347-engolfar-fig": {
+    "definition": "Quedar muy ocupado y absorto en un asunto.",
+    "synonyms": [
+      "absorberse"
+    ],
+    "example": {
+      "word": "engolfar",
+      "text": "Podía engolfarse en la lectura."
+    },
+    "exampleSynonym": {
+      "word": "absorberse",
+      "text": "Podía absorberse en la lectura."
+    }
+  },
+  "round2348-engolosinar-taste": {
+    "definition": "Despertar las ganas de comer algo.",
+    "synonyms": [
+      "abrirle el apetito"
+    ],
+    "example": {
+      "word": "engolosinar",
+      "text": "El aroma pudo engolosinarlo."
+    },
+    "exampleSynonym": {
+      "word": "abrirle el apetito",
+      "text": "El aroma pudo abrirle el apetito."
+    }
+  },
+  "round2350-engranar-figurative": {
+    "definition": "Funcionar bien en conjunto.",
+    "synonyms": [
+      "coordinarse"
+    ],
+    "example": {
+      "word": "engranar",
+      "text": "El grupo logró engranar."
+    },
+    "exampleSynonym": {
+      "word": "coordinarse",
+      "text": "El grupo logró coordinarse."
+    }
+  },
+  "round2350-engrasador-device": {
+    "definition": "Dispositivo que aplica grasa a una máquina.",
+    "synonyms": [
+      "lubricador"
+    ],
+    "example": {
+      "word": "engrasador",
+      "text": "Revisó el engrasador."
+    },
+    "exampleSynonym": {
+      "word": "lubricador",
+      "text": "Revisó el lubricador."
+    }
+  },
+  "round2351-engreir-pamper": {
+    "definition": "Mimar demasiado a alguien.",
+    "synonyms": [
+      "consentir"
+    ],
+    "example": {
+      "word": "engreír",
+      "text": "Quiso engreír al niño."
+    },
+    "exampleSynonym": {
+      "word": "consentir",
+      "text": "Quiso consentir al niño."
+    }
+  },
+  "round2352-engrosar-intransitive": {
+    "definition": "Aumentar de tamaño, grosor o número.",
+    "synonyms": [
+      "crecer"
+    ],
+    "example": {
+      "word": "engrosar",
+      "text": "La lista empezó a engrosar."
+    },
+    "exampleSynonym": {
+      "word": "crecer",
+      "text": "La lista empezó a crecer."
+    }
+  },
+  "round2354-engullir-swallow": {
+    "definition": "Cubrir algo por completo hasta ocultarlo.",
+    "synonyms": [
+      "sepultar"
+    ],
+    "example": {
+      "word": "engullir",
+      "text": "La niebla pudo engullir el valle."
+    },
+    "exampleSynonym": {
+      "word": "sepultar",
+      "text": "La niebla pudo sepultar el valle."
+    }
+  },
+  "round2355-enhebrar-figurative": {
+    "definition": "Decir muchas cosas seguidas y sin orden. Se usa de manera informal.",
+    "synonyms": [
+      "amontonar palabras"
+    ],
+    "example": {
+      "word": "enhebrar",
+      "text": "Se puso a enhebrar excusas."
+    },
+    "exampleSynonym": {
+      "word": "amontonar palabras",
+      "text": "Se puso a amontonar palabras para excusarse."
+    }
+  },
+  "round2356-enhilar-ideas": {
+    "definition": "Ordenar las ideas de un escrito o discurso.",
+    "synonyms": [
+      "ordenar"
+    ],
+    "example": {
+      "word": "enhilar",
+      "text": "Quiso enhilar sus ideas."
+    },
+    "exampleSynonym": {
+      "word": "ordenar",
+      "text": "Quiso ordenar sus ideas."
+    }
+  },
+  "round2356-enhilar-guide": {
+    "definition": "Dirigir algo de forma ordenada.",
+    "synonyms": [
+      "encaminar"
+    ],
+    "example": {
+      "word": "enhilar",
+      "text": "Pudo enhilar el trabajo."
+    },
+    "exampleSynonym": {
+      "word": "encaminar",
+      "text": "Pudo encaminar el trabajo."
+    }
+  },
+  "round2356-enhilar-line": {
+    "definition": "Colocar varias cosas una detrás de otra.",
+    "synonyms": [
+      "alinear"
+    ],
+    "example": {
+      "word": "enhilar",
+      "text": "Decidió enhilar las sillas."
+    },
+    "exampleSynonym": {
+      "word": "alinear",
+      "text": "Decidió alinear las sillas."
+    }
+  },
+  "round2356-enhilar-head": {
+    "definition": "Dirigirse hacia un lugar u objetivo.",
+    "synonyms": [
+      "encaminar"
+    ],
+    "example": {
+      "word": "enhilar",
+      "text": "Se fue a enhilar hacia el pueblo."
+    },
+    "exampleSynonym": {
+      "word": "encaminar",
+      "text": "Se fue a encaminar hacia el pueblo."
+    }
+  },
+  "round2357-enigma-mystery": {
+    "definition": "Suceso o cosa difícil de explicar.",
+    "synonyms": [
+      "misterio"
+    ],
+    "example": {
+      "word": "enigma",
+      "text": "El origen era un enigma."
+    },
+    "exampleSynonym": {
+      "word": "misterio",
+      "text": "El origen era un misterio."
+    }
+  },
+  "round2358-enjabonar-flatter": {
+    "definition": "Alabar a alguien para agradarle o conseguir algo.",
+    "synonyms": [
+      "adular"
+    ],
+    "example": {
+      "word": "enjabonar",
+      "text": "Quiso enjabonar al jefe."
+    },
+    "exampleSynonym": {
+      "word": "adular",
+      "text": "Quiso adular al jefe."
+    }
+  },
+  "round2358-enjabonar-reprimand": {
+    "definition": "Reprender o criticar a alguien.",
+    "synonyms": [
+      "reprender"
+    ],
+    "example": {
+      "word": "enjabonar",
+      "text": "Se dispuso a enjabonar al alumno."
+    },
+    "exampleSynonym": {
+      "word": "reprender",
+      "text": "Se dispuso a reprender al alumno."
+    }
+  },
+  "round2359-enjaretar-cord": {
+    "definition": "Pasar un cordón por una abertura estrecha de tela.",
+    "synonyms": [
+      "pasar la cinta"
+    ],
+    "example": {
+      "word": "enjaretar",
+      "text": "Quiso enjaretar la cinta."
+    },
+    "exampleSynonym": {
+      "word": "pasar la cinta",
+      "text": "Quiso pasar la cinta por la abertura."
+    }
+  },
+  "round2359-enjaular-figurado": {
+    "definition": "Impedir que alguien actúe con libertad.",
+    "synonyms": [
+      "encerrar"
+    ],
+    "example": {
+      "word": "enjaular",
+      "text": "No quiso enjaular al personaje."
+    },
+    "exampleSynonym": {
+      "word": "encerrar",
+      "text": "No quiso encerrar al personaje."
+    }
+  },
+  "round2361-enjuagar-boca": {
+    "definition": "Aclarar la boca con líquido y luego escupirlo.",
+    "synonyms": [
+      "aclarar la boca"
+    ],
+    "example": {
+      "word": "enjuagar",
+      "text": "Se dispuso a enjuagar la boca."
+    },
+    "exampleSynonym": {
+      "word": "aclarar la boca",
+      "text": "Se dispuso a aclarar la boca."
+    }
+  },
+  "round2361-enjuague-product": {
+    "definition": "Líquido para limpiar o refrescar la boca.",
+    "synonyms": [
+      "colutorio"
+    ],
+    "example": {
+      "word": "enjuague",
+      "text": "Compró un enjuague bucal."
+    },
+    "exampleSynonym": {
+      "word": "colutorio",
+      "text": "Compró un colutorio."
+    }
+  },
+  "round2361-enjugar-lagrimas": {
+    "definition": "Secar las lágrimas de los ojos.",
+    "synonyms": [
+      "secar"
+    ],
+    "example": {
+      "word": "enjugar",
+      "text": "Quiso enjugar sus lágrimas."
+    },
+    "exampleSynonym": {
+      "word": "secar",
+      "text": "Quiso secar sus lágrimas."
+    }
+  },
+  "round2361-enjugar-sed": {
+    "definition": "Calmar la sed.",
+    "synonyms": [
+      "saciar"
+    ],
+    "example": {
+      "word": "enjugar",
+      "text": "Buscó agua para enjugar su sed."
+    },
+    "exampleSynonym": {
+      "word": "saciar",
+      "text": "Buscó agua para saciar su sed."
+    }
+  },
+  "round2362-enlace-hyperlink": {
+    "definition": "Elemento de una web que abre otra página o recurso.",
+    "synonyms": [
+      "vínculo"
+    ],
+    "example": {
+      "word": "enlace",
+      "text": "Pulsó el enlace."
+    },
+    "exampleSynonym": {
+      "word": "vínculo",
+      "text": "Pulsó el vínculo."
+    }
+  },
+  "round2364-enlazar-relacion": {
+    "definition": "Establecer una relación entre personas, ideas o cosas.",
+    "synonyms": [
+      "relacionar"
+    ],
+    "example": {
+      "word": "enlazar",
+      "text": "Quiso enlazar las ideas."
+    },
+    "exampleSynonym": {
+      "word": "relacionar",
+      "text": "Quiso relacionar las ideas."
+    }
+  },
+  "round2365-enlistar-incorporarse": {
+    "definition": "Inscribirse en una organización.",
+    "synonyms": [
+      "alistarse"
+    ],
+    "example": {
+      "word": "enlistar",
+      "text": "Decidió enlistarse en el grupo."
+    },
+    "exampleSynonym": {
+      "word": "alistarse",
+      "text": "Decidió alistarse en el grupo."
+    }
+  },
+  "round2365-enlodar-figurado": {
+    "definition": "Dañar la buena fama de alguien.",
+    "synonyms": [
+      "desacreditar"
+    ],
+    "example": {
+      "word": "enlodar",
+      "text": "Quiso enlodar su nombre."
+    },
+    "exampleSynonym": {
+      "word": "desacreditar",
+      "text": "Quiso desacreditar su nombre."
+    }
+  },
+  "round2365-enloquecer-ira": {
+    "definition": "Hacer que alguien pierda la paciencia.",
+    "synonyms": [
+      "irritar"
+    ],
+    "example": {
+      "word": "enloquecer",
+      "text": "El ruido pudo enloquecerlo."
+    },
+    "exampleSynonym": {
+      "word": "irritar",
+      "text": "El ruido pudo irritarlo."
+    }
+  },
+  "round2365-enloquecer-entusiasmo": {
+    "definition": "Entusiasmar mucho a alguien.",
+    "synonyms": [
+      "entusiasmar"
+    ],
+    "example": {
+      "word": "enloquecer",
+      "text": "La noticia pudo enloquecerlos."
+    },
+    "exampleSynonym": {
+      "word": "entusiasmar",
+      "text": "La noticia pudo entusiasmarlos."
+    }
+  },
+  "round2367-enmarañar-confundir": {
+    "definition": "Hacer difícil de entender una explicación o situación.",
+    "synonyms": [
+      "confundir"
+    ],
+    "example": {
+      "word": "enmarañar",
+      "text": "Quiso enmarañar la explicación."
+    },
+    "exampleSynonym": {
+      "word": "confundir",
+      "text": "Quiso confundir la explicación."
+    }
+  },
+  "round2368-enmascarar-ocultar": {
+    "definition": "Ocultar la naturaleza o intención de algo.",
+    "synonyms": [
+      "disimular"
+    ],
+    "example": {
+      "word": "enmascarar",
+      "text": "Quiso enmascarar su intención."
+    },
+    "exampleSynonym": {
+      "word": "disimular",
+      "text": "Quiso disimular su intención."
+    }
+  },
+  "round2369-enmohecer-oxido": {
+    "definition": "Cubrirse de óxido una pieza de hierro.",
+    "synonyms": [
+      "oxidarse"
+    ],
+    "example": {
+      "word": "enmohecer",
+      "text": "La pieza pudo enmohecerse."
+    },
+    "exampleSynonym": {
+      "word": "oxidarse",
+      "text": "La pieza pudo oxidarse."
+    }
+  },
+  "round2370-enmordazar-figurado": {
+    "definition": "Impedir que alguien exprese lo que piensa.",
+    "synonyms": [
+      "silenciar"
+    ],
+    "example": {
+      "word": "enmordazar",
+      "text": "Quiso enmordazar a la prensa."
+    },
+    "exampleSynonym": {
+      "word": "silenciar",
+      "text": "Quiso silenciar a la prensa."
+    }
+  },
+  "round2370-enmudecer-intransitivo": {
+    "definition": "Dejar de hablar o emitir sonidos.",
+    "synonyms": [
+      "callar"
+    ],
+    "example": {
+      "word": "enmudecer",
+      "text": "Pudo enmudecer de sorpresa."
+    },
+    "exampleSynonym": {
+      "word": "callar",
+      "text": "Pudo callar de sorpresa."
+    }
+  },
+  "round2371-ennegrecer-figurado": {
+    "definition": "Dañar la buena fama de alguien.",
+    "synonyms": [
+      "desacreditar"
+    ],
+    "example": {
+      "word": "ennegrecer",
+      "text": "Quiso ennegrecer su imagen."
+    },
+    "exampleSynonym": {
+      "word": "desacreditar",
+      "text": "Quiso desacreditar su imagen."
+    }
+  },
+  "round2371-ennoblecer-title": {
+    "definition": "Dar a alguien un título de nobleza.",
+    "synonyms": [
+      "dar un título de nobleza"
+    ],
+    "example": {
+      "word": "ennoblecer",
+      "text": "Decidió ennoblecer al ministro."
+    },
+    "exampleSynonym": {
+      "word": "dar un título de nobleza",
+      "text": "Decidió dar un título de nobleza al ministro."
+    }
+  },
+  "round2373-enramada-decoration": {
+    "definition": "Adorno de ramas para una fiesta.",
+    "synonyms": [
+      "adorno de ramas"
+    ],
+    "example": {
+      "word": "enramada",
+      "text": "Prepararon una enramada."
+    },
+    "exampleSynonym": {
+      "word": "adorno de ramas",
+      "text": "Prepararon un adorno de ramas."
+    }
+  },
+  "round2373-enramada-shelter": {
+    "definition": "Cobertizo hecho con ramas.",
+    "synonyms": [
+      "refugio de ramas"
+    ],
+    "example": {
+      "word": "enramada",
+      "text": "Se sentaron bajo la enramada."
+    },
+    "exampleSynonym": {
+      "word": "refugio de ramas",
+      "text": "Se sentaron bajo el refugio de ramas."
+    }
+  },
+  "round2373-enranciar-pronominal": {
+    "definition": "Ponerse rancio un alimento.",
+    "synonyms": [
+      "echarse a perder"
+    ],
+    "example": {
+      "word": "enranciar",
+      "text": "El aceite pudo enranciarse."
+    },
+    "exampleSynonym": {
+      "word": "echarse a perder",
+      "text": "El aceite pudo echarse a perder."
+    }
+  },
+  "round2373-enrarecer-air": {
+    "definition": "Cargar o contaminar el aire de un lugar.",
+    "synonyms": [
+      "viciar"
+    ],
+    "example": {
+      "word": "enrarecer",
+      "text": "El humo pudo enrarecer el aire."
+    },
+    "exampleSynonym": {
+      "word": "viciar",
+      "text": "El humo pudo viciar el aire."
+    }
+  },
+  "round2373-enrarecer-relations": {
+    "definition": "Volverse tensas unas relaciones.",
+    "synonyms": [
+      "tensarse"
+    ],
+    "example": {
+      "word": "enrarecer",
+      "text": "Las relaciones pudieron enrarecerse."
+    },
+    "exampleSynonym": {
+      "word": "tensarse",
+      "text": "Las relaciones pudieron tensarse."
+    }
+  },
+  "round2374-enredar-discord": {
+    "definition": "Provocar discusiones entre personas.",
+    "synonyms": [
+      "enfrentar"
+    ],
+    "example": {
+      "word": "enredar",
+      "text": "Quiso enredar a los vecinos."
+    },
+    "exampleSynonym": {
+      "word": "enfrentar",
+      "text": "Quiso enfrentar a los vecinos."
+    }
+  },
+  "round2374-enredar-involve": {
+    "definition": "Meter a alguien en una situación complicada.",
+    "synonyms": [
+      "involucrar"
+    ],
+    "example": {
+      "word": "enredar",
+      "text": "Quiso enredarlo en el asunto."
+    },
+    "exampleSynonym": {
+      "word": "involucrar",
+      "text": "Quiso involucrarlo en el asunto."
+    }
+  },
+  "round2374-enredar-delay": {
+    "definition": "Entretener a alguien y hacerle perder tiempo.",
+    "synonyms": [
+      "demorar"
+    ],
+    "example": {
+      "word": "enredar",
+      "text": "Quiso enredarlo con preguntas."
+    },
+    "exampleSynonym": {
+      "word": "demorar",
+      "text": "Quiso demorarlo con preguntas."
+    }
+  },
+  "round2374-enredar-complicate": {
+    "definition": "Complicarse un asunto al aparecer dificultades.",
+    "synonyms": [
+      "complicarse"
+    ],
+    "example": {
+      "word": "enredar",
+      "text": "El asunto podía enredarse."
+    },
+    "exampleSynonym": {
+      "word": "complicarse",
+      "text": "El asunto podía complicarse."
+    }
+  },
+  "round2374-enredar-confuse": {
+    "definition": "Confundirse al explicar algo.",
+    "synonyms": [
+      "confundirse"
+    ],
+    "example": {
+      "word": "enredar",
+      "text": "Podía enredarse al hablar."
+    },
+    "exampleSynonym": {
+      "word": "confundirse",
+      "text": "Podía confundirse al hablar."
+    }
+  },
+  "round2374-enredar-fidget": {
+    "definition": "Revolver cosas sin un propósito claro.",
+    "synonyms": [
+      "trastear"
+    ],
+    "example": {
+      "word": "enredar",
+      "text": "Se puso a enredar con los papeles."
+    },
+    "exampleSynonym": {
+      "word": "trastear",
+      "text": "Se puso a trastear con los papeles."
+    }
+  },
+  "round2374-enredo-tangle": {
+    "definition": "Maraña de hilos o cosas trabadas entre sí.",
+    "synonyms": [
+      "maraña"
+    ],
+    "example": {
+      "word": "enredo",
+      "text": "Deshizo el enredo de hilos."
+    },
+    "exampleSynonym": {
+      "word": "maraña",
+      "text": "Deshizo la maraña de hilos."
+    }
+  },
+  "round2374-enredo-deception": {
+    "definition": "Engaño que causa problemas o discusiones.",
+    "synonyms": [
+      "engaño"
+    ],
+    "example": {
+      "word": "enredo",
+      "text": "Descubrió el enredo."
+    },
+    "exampleSynonym": {
+      "word": "engaño",
+      "text": "Descubrió el engaño."
+    }
+  },
+  "round2374-enredo-mischief": {
+    "definition": "Travesura o conducta inquieta.",
+    "synonyms": [
+      "travesura"
+    ],
+    "example": {
+      "word": "enredo",
+      "text": "Recordó aquel enredo del niño."
+    },
+    "exampleSynonym": {
+      "word": "travesura",
+      "text": "Recordó aquella travesura del niño."
+    }
+  },
+  "round2374-enredo-confusion": {
+    "definition": "Confusión entre varias ideas o asuntos.",
+    "synonyms": [
+      "confusión"
+    ],
+    "example": {
+      "word": "enredo",
+      "text": "Había un enredo de ideas."
+    },
+    "exampleSynonym": {
+      "word": "confusión",
+      "text": "Había una confusión de ideas."
+    }
+  },
+  "round2375-enriquecer-mixture": {
+    "definition": "Aumentar la proporción de un componente en una mezcla.",
+    "synonyms": [
+      "aumentar un componente"
+    ],
+    "example": {
+      "word": "enriquecer",
+      "text": "Quiso enriquecer la mezcla."
+    },
+    "exampleSynonym": {
+      "word": "aumentar un componente",
+      "text": "Quiso aumentar un componente de la mezcla."
+    }
+  },
+  "round2375-enriquecer-improve": {
+    "definition": "Mejorar algo al añadirle algo valioso.",
+    "synonyms": [
+      "mejorar"
+    ],
+    "example": {
+      "word": "enriquecer",
+      "text": "Quiso enriquecer el relato."
+    },
+    "exampleSynonym": {
+      "word": "mejorar",
+      "text": "Quiso mejorar el relato."
+    }
+  },
+  "round2376-enrocar-figurative": {
+    "definition": "Mantenerse firme en una opinión y negarse a cambiarla.",
+    "synonyms": [
+      "atrincherarse"
+    ],
+    "example": {
+      "word": "enrocarse",
+      "text": "Podía enrocarse en su opinión."
+    },
+    "exampleSynonym": {
+      "word": "atrincherarse",
+      "text": "Podía atrincherarse en su opinión."
+    }
+  },
+  "round2376-enrojecer-color": {
+    "definition": "Dar color rojo a algo.",
+    "synonyms": [
+      "teñir de rojo"
+    ],
+    "example": {
+      "word": "enrojecer",
+      "text": "La luz pudo enrojecer la pared."
+    },
+    "exampleSynonym": {
+      "word": "teñir de rojo",
+      "text": "La luz pudo teñir de rojo la pared."
+    }
+  },
+  "round2376-enrojecer-blush": {
+    "definition": "Ponerse roja la cara por vergüenza o emoción.",
+    "synonyms": [
+      "sonrojarse"
+    ],
+    "example": {
+      "word": "enrojecer",
+      "text": "Pudo enrojecer al oírlo."
+    },
+    "exampleSynonym": {
+      "word": "sonrojarse",
+      "text": "Pudo sonrojarse al oírlo."
+    }
+  },
+  "round2376-enrocar-spinning": {
+    "definition": "Revolver en la rueca la lana que se va a hilar.",
+    "synonyms": [
+      "preparar la lana"
+    ],
+    "example": {
+      "word": "enrocar",
+      "text": "Se puso a enrocar la lana."
+    },
+    "exampleSynonym": {
+      "word": "preparar la lana",
+      "text": "Se puso a preparar la lana."
+    }
+  },
+  "round2377-enrollar-persuade": {
+    "definition": "Convencer a alguien para que haga algo. Se usa de manera informal.",
+    "synonyms": [
+      "convencer"
+    ],
+    "example": {
+      "word": "enrollar",
+      "text": "Quiso enrollarlo para que fuera."
+    },
+    "exampleSynonym": {
+      "word": "convencer",
+      "text": "Quiso convencerlo para que fuera."
+    }
+  },
+  "round2377-enrollar-delight": {
+    "definition": "Gustar mucho o entusiasmar. Se usa de manera informal.",
+    "synonyms": [
+      "entusiasmar"
+    ],
+    "example": {
+      "word": "enrollar",
+      "text": "La música lo pudo enrollar."
+    },
+    "exampleSynonym": {
+      "word": "entusiasmar",
+      "text": "La música lo pudo entusiasmar."
+    }
+  },
+  "round2377-enrollar-absorb": {
+    "definition": "Dejarse absorber por una actividad. Se usa de manera informal.",
+    "synonyms": [
+      "concentrarse"
+    ],
+    "example": {
+      "word": "enrollarse",
+      "text": "Podía enrollarse con el juego."
+    },
+    "exampleSynonym": {
+      "word": "concentrarse",
+      "text": "Podía concentrarse en el juego."
+    }
+  },
+  "round2377-enrollar-social": {
+    "definition": "Ser sociable y llevarse bien con otros. Se usa de manera informal.",
+    "synonyms": [
+      "relacionarse"
+    ],
+    "example": {
+      "word": "enrollarse",
+      "text": "Sabía enrollarse con todos."
+    },
+    "exampleSynonym": {
+      "word": "relacionarse",
+      "text": "Sabía relacionarse con todos."
+    }
+  },
+  "round2377-enrollar-romance": {
+    "definition": "Empezar una relación amorosa pasajera. Se usa de manera informal.",
+    "synonyms": [
+      "tener una aventura"
+    ],
+    "example": {
+      "word": "enrollarse",
+      "text": "Decidieron enrollarse durante el viaje."
+    },
+    "exampleSynonym": {
+      "word": "tener una aventura",
+      "text": "Decidieron tener una aventura durante el viaje."
+    }
+  },
+  "round2377-enronquecer-pronominal": {
+    "definition": "Volverse ronca una persona o su voz.",
+    "synonyms": [
+      "quedarse ronco"
+    ],
+    "example": {
+      "word": "enronquecerse",
+      "text": "Podía enronquecerse al cantar."
+    },
+    "exampleSynonym": {
+      "word": "quedarse ronco",
+      "text": "Podía quedarse ronco al cantar."
+    }
+  },
+  "round2377-enroscar-screw": {
+    "definition": "Fijar algo girándolo sobre una rosca.",
+    "synonyms": [
+      "atornillar"
+    ],
+    "example": {
+      "word": "enroscar",
+      "text": "Quiso enroscar la tapa."
+    },
+    "exampleSynonym": {
+      "word": "atornillar",
+      "text": "Quiso atornillar la tapa."
+    }
+  },
+  "round2378-enrudecer-rough": {
+    "definition": "Hacer que alguien se comporte de forma brusca.",
+    "synonyms": [
+      "endurecer"
+    ],
+    "example": {
+      "word": "enrudecer",
+      "text": "La experiencia pudo enrudecerlo."
+    },
+    "exampleSynonym": {
+      "word": "endurecer",
+      "text": "La experiencia pudo endurecerlo."
+    }
+  },
+  "round2379-ensalmar-spell": {
+    "definition": "Intentar curar a alguien con rezos o palabras mágicas.",
+    "synonyms": [
+      "curar con rezos"
+    ],
+    "example": {
+      "word": "ensalmar",
+      "text": "El relato habla de ensalmar al enfermo."
+    },
+    "exampleSynonym": {
+      "word": "curar con rezos",
+      "text": "El relato habla de curar con rezos al enfermo."
+    }
+  },
+  "round2379-ensalzar-raise": {
+    "definition": "Dar a alguien o algo mayor importancia.",
+    "synonyms": [
+      "elevar"
+    ],
+    "example": {
+      "word": "ensalzar",
+      "text": "Quiso ensalzar al autor."
+    },
+    "exampleSynonym": {
+      "word": "elevar",
+      "text": "Quiso elevar al autor."
+    }
+  },
+  "round2380-ensañar-pronominal": {
+    "definition": "Deleitarse en causar mucho daño a alguien indefenso.",
+    "synonyms": [
+      "encarnizarse"
+    ],
+    "example": {
+      "word": "ensañar",
+      "text": "Podía ensañarse con la víctima."
+    },
+    "exampleSynonym": {
+      "word": "encarnizarse",
+      "text": "Podía encarnizarse con la víctima."
+    }
+  },
+  "round2380-ensangrentar-discussion": {
+    "definition": "Discutir hasta ofenderse mutuamente.",
+    "synonyms": [
+      "enfrentarse"
+    ],
+    "example": {
+      "word": "ensangrentar",
+      "text": "Se pusieron a ensangrentar la disputa."
+    },
+    "exampleSynonym": {
+      "word": "enfrentarse",
+      "text": "Se pusieron a enfrentarse en la disputa."
+    }
+  },
+  "round2381-ensartar-speech": {
+    "definition": "Decir muchas cosas seguidas sin orden.",
+    "synonyms": [
+      "amontonar palabras"
+    ],
+    "example": {
+      "word": "ensartar",
+      "text": "Se puso a ensartar excusas."
+    },
+    "exampleSynonym": {
+      "word": "amontonar palabras",
+      "text": "Se puso a amontonar palabras para excusarse."
+    }
+  },
+  "round2381-enselvar-pronominal": {
+    "definition": "Ocultarse entre las ramas y la vegetación.",
+    "synonyms": [
+      "esconderse"
+    ],
+    "example": {
+      "word": "enselvar",
+      "text": "Pudo enselvarse entre los árboles."
+    },
+    "exampleSynonym": {
+      "word": "esconderse",
+      "text": "Pudo esconderse entre los árboles."
+    }
+  },
+  "round2382-ensenorear-pronominal": {
+    "definition": "Hacerse dueño o tomar el control de algo.",
+    "synonyms": [
+      "adueñarse"
+    ],
+    "example": {
+      "word": "enseñorear",
+      "text": "Quiso enseñorearse del lugar."
+    },
+    "exampleSynonym": {
+      "word": "adueñarse",
+      "text": "Quiso adueñarse del lugar."
+    }
+  },
+  "round2384-ensombrecer-tristeza": {
+    "definition": "Poner triste o sombrío a alguien o algo.",
+    "synonyms": [
+      "entristecer"
+    ],
+    "example": {
+      "word": "ensombrecer",
+      "text": "La noticia pudo ensombrecer la fiesta."
+    },
+    "exampleSynonym": {
+      "word": "entristecer",
+      "text": "La noticia pudo entristecer a los asistentes."
+    }
+  },
+  "round2388-ente-organization": {
+    "definition": "Organización o institución considerada como una unidad.",
+    "synonyms": [
+      "institución"
+    ],
+    "example": {
+      "word": "ente",
+      "text": "El ente publicó el informe."
+    },
+    "exampleSynonym": {
+      "word": "institución",
+      "text": "La institución publicó el informe."
+    }
+  },
+  "round2388-entelar-eye": {
+    "definition": "Hacer que un ojo pierda nitidez al ver.",
+    "synonyms": [
+      "nublar"
+    ],
+    "example": {
+      "word": "entelar",
+      "text": "El cansancio pudo entelarle la vista."
+    },
+    "exampleSynonym": {
+      "word": "nublar",
+      "text": "El cansancio pudo nublarle la vista."
+    }
+  },
+  "round2389-entenebrecer-figurative": {
+    "definition": "Hacer que una situación parezca triste o sombría.",
+    "synonyms": [
+      "ensombrecer"
+    ],
+    "example": {
+      "word": "entenebrecer",
+      "text": "La noticia pudo entenebrecer el ambiente."
+    },
+    "exampleSynonym": {
+      "word": "ensombrecer",
+      "text": "La noticia pudo ensombrecer el ambiente."
+    }
+  },
+  "round2391-entesar-tighten": {
+    "definition": "Poner una cuerda tirante.",
+    "synonyms": [
+      "tensar"
+    ],
+    "example": {
+      "word": "entesar",
+      "text": "Quiso entesar la cuerda."
+    },
+    "exampleSynonym": {
+      "word": "tensar",
+      "text": "Quiso tensar la cuerda."
+    }
+  },
+  "round2391-entestar-fit-together": {
+    "definition": "Encajar una pieza junto a otra.",
+    "synonyms": [
+      "ajustar"
+    ],
+    "example": {
+      "word": "entestar",
+      "text": "Quiso entestar las piezas."
+    },
+    "exampleSynonym": {
+      "word": "ajustar",
+      "text": "Quiso ajustar las piezas."
+    }
+  },
+  "round2391-entestar-touch-border": {
+    "definition": "Estar una cosa en contacto con otra.",
+    "synonyms": [
+      "lindar"
+    ],
+    "example": {
+      "word": "entestar",
+      "text": "El terreno parecía entestar con el camino."
+    },
+    "exampleSynonym": {
+      "word": "lindar",
+      "text": "El terreno parecía lindar con el camino."
+    }
+  },
+  "round2391-entidad-legal": {
+    "definition": "Organización que puede tener derechos y deberes ante la ley.",
+    "synonyms": [
+      "persona jurídica"
+    ],
+    "example": {
+      "word": "entidad",
+      "text": "Registraron la entidad."
+    },
+    "exampleSynonym": {
+      "word": "persona jurídica",
+      "text": "Registraron la persona jurídica."
+    }
+  },
+  "round2393-entoldar-tapestries": {
+    "definition": "Cubrir las paredes con tapices o telas.",
+    "synonyms": [
+      "revestir"
+    ],
+    "example": {
+      "word": "entoldar",
+      "text": "Quiso entoldar las paredes."
+    },
+    "exampleSynonym": {
+      "word": "revestir",
+      "text": "Quiso revestir las paredes."
+    }
+  },
+  "round2393-entoldar-conceited": {
+    "definition": "Volverse orgulloso y creerse superior.",
+    "synonyms": [
+      "envanecerse"
+    ],
+    "example": {
+      "word": "entoldar",
+      "text": "Podía entoldarse con el éxito."
+    },
+    "exampleSynonym": {
+      "word": "envanecerse",
+      "text": "Podía envanecerse con el éxito."
+    }
+  },
+  "round2393-entonar-sing-in-tune": {
+    "definition": "Cantar siguiendo las notas correctas.",
+    "synonyms": [
+      "afinar"
+    ],
+    "example": {
+      "word": "entonar",
+      "text": "Intentó entonar la canción."
+    },
+    "exampleSynonym": {
+      "word": "afinar",
+      "text": "Intentó afinar la canción."
+    }
+  },
+  "round2393-entonar-tone-voice": {
+    "definition": "Dar un tono determinado a la voz.",
+    "synonyms": [
+      "modular"
+    ],
+    "example": {
+      "word": "entonar",
+      "text": "Quiso entonar la voz."
+    },
+    "exampleSynonym": {
+      "word": "modular",
+      "text": "Quiso modular la voz."
+    }
+  },
+  "round2393-entonar-strengthen": {
+    "definition": "Dar fuerza al cuerpo.",
+    "synonyms": [
+      "fortalecer"
+    ],
+    "example": {
+      "word": "entonar",
+      "text": "El paseo pudo entonar su cuerpo."
+    },
+    "exampleSynonym": {
+      "word": "fortalecer",
+      "text": "El paseo pudo fortalecer su cuerpo."
+    }
+  },
+  "round2393-entonar-harmonize-colors": {
+    "definition": "Ajustar los colores para que combinen bien.",
+    "synonyms": [
+      "armonizar"
+    ],
+    "example": {
+      "word": "entonar",
+      "text": "Quiso entonar los colores."
+    },
+    "exampleSynonym": {
+      "word": "armonizar",
+      "text": "Quiso armonizar los colores."
+    }
+  },
+  "round2393-entonar-become-conceited": {
+    "definition": "Volverse orgulloso y creerse superior.",
+    "synonyms": [
+      "envanecerse"
+    ],
+    "example": {
+      "word": "entonar",
+      "text": "Podía entonarse con el éxito."
+    },
+    "exampleSynonym": {
+      "word": "envanecerse",
+      "text": "Podía envanecerse con el éxito."
+    }
+  },
+  "round2394-entorpecer-confuse": {
+    "definition": "Hacer que alguien piense con menos claridad.",
+    "synonyms": [
+      "aturdir"
+    ],
+    "example": {
+      "word": "entorpecer",
+      "text": "El ruido pudo entorpecerlo."
+    },
+    "exampleSynonym": {
+      "word": "aturdir",
+      "text": "El ruido pudo aturdirlo."
+    }
+  },
+  "round2394-entorpecer-hinder": {
+    "definition": "Hacer más difícil o lenta una actividad.",
+    "synonyms": [
+      "dificultar"
+    ],
+    "example": {
+      "word": "entorpecer",
+      "text": "El retraso pudo entorpecer el trabajo."
+    },
+    "exampleSynonym": {
+      "word": "dificultar",
+      "text": "El retraso pudo dificultar el trabajo."
+    }
+  },
+  "round2396-entramparse-become-indebted": {
+    "definition": "Contraer deudas.",
+    "synonyms": [
+      "endeudarse"
+    ],
+    "example": {
+      "word": "entrampar",
+      "text": "Podía entramparse por el negocio."
+    },
+    "exampleSynonym": {
+      "word": "endeudarse",
+      "text": "Podía endeudarse por el negocio."
+    }
+  },
+  "round2396-entranarse-unite-intimately": {
+    "definition": "Unirse a alguien con mucho cariño.",
+    "synonyms": [
+      "estrechar la relación"
+    ],
+    "example": {
+      "word": "entrañar",
+      "text": "Quiso entrañarse con su familia."
+    },
+    "exampleSynonym": {
+      "word": "estrechar la relación",
+      "text": "Quiso estrechar la relación con su familia."
+    }
+  },
+  "round2401-entremeter-stand-between": {
+    "definition": "Ponerse en medio de otras personas o cosas.",
+    "synonyms": [
+      "interponerse"
+    ],
+    "example": {
+      "word": "entremeter",
+      "text": "Quiso entremeterse entre ellos."
+    },
+    "exampleSynonym": {
+      "word": "interponerse",
+      "text": "Quiso interponerse entre ellos."
+    }
+  },
+  "round2407-entrever-suspect": {
+    "definition": "Sospechar algo a partir de pocos indicios.",
+    "synonyms": [
+      "vislumbrar"
+    ],
+    "example": {
+      "word": "entrever",
+      "text": "Pudo entrever la verdad."
+    },
+    "exampleSynonym": {
+      "word": "vislumbrar",
+      "text": "Pudo vislumbrar la verdad."
+    }
+  }
+}
