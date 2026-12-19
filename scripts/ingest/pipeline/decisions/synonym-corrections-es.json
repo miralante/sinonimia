@@ -257939,9 +257939,7 @@
   },
   {
     "entry": "empachar-indigest",
-    "remove": [
-      "ahitar"
-    ]
+    "remove": []
   },
   {
     "entry": "amoldar",

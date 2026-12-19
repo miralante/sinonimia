@@ -1,0 +1,1402 @@
+{
+  "embeber-encogerse": {
+    "definition": "Encogerse o apretarse al lavarse.",
+    "synonyms": [
+      "encogerse"
+    ],
+    "example": {
+      "word": "embeber",
+      "text": "El texto usa embeber en ese sentido."
+    },
+    "exampleSynonym": {
+      "word": "encogerse",
+      "text": "El texto usa encogerse en ese sentido."
+    }
+  },
+  "embeber-instruirse": {
+    "definition": "Estudiar algo a fondo hasta conocerlo bien.",
+    "synonyms": [
+      "instruirse"
+    ],
+    "example": {
+      "word": "embeber",
+      "text": "Quiso embeberse en los libros."
+    },
+    "exampleSynonym": {
+      "word": "instruirse",
+      "text": "Quiso instruirse con los libros."
+    }
+  },
+  "embeber-entregarse-tarea": {
+    "definition": "Dedicarse por completo a una tarea.",
+    "synonyms": [
+      "aplicar"
+    ],
+    "example": {
+      "word": "embeber",
+      "text": "Se fue a embeber en su tarea."
+    },
+    "exampleSynonym": {
+      "word": "aplicar",
+      "text": "Se fue a aplicar a su tarea."
+    }
+  },
+  "embeleco-cosa-molesta": {
+    "definition": "Cosa sin valor que resulta molesta.",
+    "synonyms": [
+      "fastidio"
+    ],
+    "example": {
+      "word": "embeleco",
+      "text": "Aquello era un embeleco."
+    },
+    "exampleSynonym": {
+      "word": "fastidio",
+      "text": "Aquello era un fastidio."
+    }
+  },
+  "embeleso-cosa-fascinante": {
+    "definition": "Cosa que cautiva a quien la ve o escucha.",
+    "synonyms": [
+      "maravilla"
+    ],
+    "example": {
+      "word": "embeleso",
+      "text": "El jardín era un embeleso."
+    },
+    "exampleSynonym": {
+      "word": "maravilla",
+      "text": "El jardín era una maravilla."
+    }
+  },
+  "embeodar-pronominal": {
+    "definition": "Emborracharse con alcohol.",
+    "synonyms": [
+      "emborracharse"
+    ],
+    "example": {
+      "word": "embeodar",
+      "text": "Se fue a embeodarse."
+    },
+    "exampleSynonym": {
+      "word": "emborracharse",
+      "text": "Se fue a emborracharse."
+    }
+  },
+  "embermejecer-avergonzar": {
+    "definition": "Avergonzar a alguien hasta hacerle enrojecer.",
+    "synonyms": [
+      "sonrojar"
+    ],
+    "example": {
+      "word": "embermejecer",
+      "text": "Sus palabras pudieron embermejecerla."
+    },
+    "exampleSynonym": {
+      "word": "sonrojar",
+      "text": "Sus palabras pudieron sonrojarla."
+    }
+  },
+  "embermejecer-volverse-rojo": {
+    "definition": "Ponerse algo de color rojizo.",
+    "synonyms": [
+      "enrojecer"
+    ],
+    "example": {
+      "word": "embermejecer",
+      "text": "El cielo empezó a embermejecer."
+    },
+    "exampleSynonym": {
+      "word": "enrojecer",
+      "text": "El cielo empezó a enrojecer."
+    }
+  },
+  "embestida-interrupcion-negocio": {
+    "definition": "Interrupción inoportuna para pedir algo o proponer un negocio.",
+    "synonyms": [
+      "petición inoportuna"
+    ],
+    "example": {
+      "word": "embestida",
+      "text": "No esperaba aquella embestida."
+    },
+    "exampleSynonym": {
+      "word": "petición inoportuna",
+      "text": "No esperaba aquella petición inoportuna."
+    }
+  },
+  "embestir-abordar-insistente": {
+    "definition": "Abordar a alguien con insistencia para pedirle algo.",
+    "synonyms": [
+      "acosar"
+    ],
+    "example": {
+      "word": "embestir",
+      "text": "Se dedicó a embestir al director con peticiones."
+    },
+    "exampleSynonym": {
+      "word": "acosar",
+      "text": "Se dedicó a acosar al director con peticiones."
+    }
+  },
+  "embestir-choque-nautico": {
+    "definition": "Chocar una embarcación contra otra o contra un obstáculo.",
+    "synonyms": [
+      "chocar"
+    ],
+    "example": {
+      "word": "embestir",
+      "text": "La nave llegó a embestir la costa."
+    },
+    "exampleSynonym": {
+      "word": "chocar",
+      "text": "La nave llegó a chocar contra la costa."
+    }
+  },
+  "emblandecer-pronominal": {
+    "definition": "Sentir compasión o ternura.",
+    "synonyms": [
+      "enternecerse"
+    ],
+    "example": {
+      "word": "emblandecerse",
+      "text": "Pudo emblandecerse al oírlo."
+    },
+    "exampleSynonym": {
+      "word": "enternecerse",
+      "text": "Pudo enternecerse al oírlo."
+    }
+  },
+  "embobar-pronominal": {
+    "definition": "Quedarse muy admirado y distraído mirando algo.",
+    "synonyms": [
+      "quedar absorto"
+    ],
+    "example": {
+      "word": "embobar",
+      "text": "Se pudo embobar ante el escaparate."
+    },
+    "exampleSynonym": {
+      "word": "quedar absorto",
+      "text": "Se pudo quedar absorto ante el escaparate."
+    }
+  },
+  "embocadura-boquilla-instrumento": {
+    "definition": "Pieza de un instrumento de viento por donde se sopla.",
+    "synonyms": [
+      "boquilla"
+    ],
+    "example": {
+      "word": "embocadura",
+      "text": "Limpió la embocadura de la flauta."
+    },
+    "exampleSynonym": {
+      "word": "boquilla",
+      "text": "Limpió la boquilla de la flauta."
+    }
+  },
+  "embocadura-bocado-caballo": {
+    "definition": "Pieza de la boca del caballo unida a las riendas.",
+    "synonyms": [
+      "bocado"
+    ],
+    "example": {
+      "word": "embocadura",
+      "text": "Revisó la embocadura del caballo."
+    },
+    "exampleSynonym": {
+      "word": "bocado",
+      "text": "Revisó el bocado del caballo."
+    }
+  },
+  "embolatar-ocuparse-intensamente": {
+    "definition": "Quedarse muy ocupado en un asunto.",
+    "synonyms": [
+      "absorber"
+    ],
+    "example": {
+      "word": "embolatarse",
+      "text": "Se puede embolatarse con el trabajo."
+    },
+    "exampleSynonym": {
+      "word": "absorber",
+      "text": "Se puede absorber en el trabajo."
+    }
+  },
+  "embolatar-extraviarse": {
+    "definition": "Perderse o dejar de saber dónde se está.",
+    "synonyms": [
+      "extraviarse"
+    ],
+    "example": {
+      "word": "embolatarse",
+      "text": "Temía embolatarse por el camino."
+    },
+    "exampleSynonym": {
+      "word": "extraviarse",
+      "text": "Temía extraviarse por el camino."
+    }
+  },
+  "embolatar-jolgorio": {
+    "definition": "Entregarse a una diversión ruidosa.",
+    "synonyms": [
+      "divertirse"
+    ],
+    "example": {
+      "word": "embolatarse",
+      "text": "Quiso embolatarse en la fiesta."
+    },
+    "exampleSynonym": {
+      "word": "divertirse",
+      "text": "Quiso divertirse en la fiesta."
+    }
+  },
+  "embolismo-negocio-enredo": {
+    "definition": "Complicación que surge en un asunto.",
+    "synonyms": [
+      "enredo"
+    ],
+    "example": {
+      "word": "embolismo",
+      "text": "Resolvió el embolismo del negocio."
+    },
+    "exampleSynonym": {
+      "word": "enredo",
+      "text": "Resolvió el enredo del negocio."
+    }
+  },
+  "embolismo-mezcla-desordenada": {
+    "definition": "Mezcla desordenada de muchas cosas.",
+    "synonyms": [
+      "revoltijo"
+    ],
+    "example": {
+      "word": "embolismo",
+      "text": "Encontró un embolismo de papeles."
+    },
+    "exampleSynonym": {
+      "word": "revoltijo",
+      "text": "Encontró un revoltijo de papeles."
+    }
+  },
+  "embolismo-embuste-chisme": {
+    "definition": "Mentira o chisme. Se usa de manera informal.",
+    "synonyms": [
+      "embuste"
+    ],
+    "example": {
+      "word": "embolismo",
+      "text": "Contó un embolismo sobre el vecino."
+    },
+    "exampleSynonym": {
+      "word": "embuste",
+      "text": "Contó un embuste sobre el vecino."
+    }
+  },
+  "embolsillarse-meter-en-el-bolsillo": {
+    "definition": "Meterse algo en el bolsillo.",
+    "synonyms": [
+      "guardarse en el bolsillo"
+    ],
+    "example": {
+      "word": "embolsillarse",
+      "text": "Decidió embolsillarse la moneda."
+    },
+    "exampleSynonym": {
+      "word": "guardarse en el bolsillo",
+      "text": "Decidió guardarse en el bolsillo la moneda."
+    }
+  },
+  "embolsillarse-ahorrar": {
+    "definition": "Guardar dinero para un fin.",
+    "synonyms": [
+      "ahorrar"
+    ],
+    "example": {
+      "word": "embolsillarse",
+      "text": "Quiso embolsillarse algo de dinero."
+    },
+    "exampleSynonym": {
+      "word": "ahorrar",
+      "text": "Quiso ahorrar algo de dinero."
+    }
+  },
+  "emborrachar-atontar": {
+    "definition": "Atontar o adormecer a alguien.",
+    "synonyms": [
+      "aturdir"
+    ],
+    "example": {
+      "word": "emborrachar",
+      "text": "El ruido pudo emborracharlo."
+    },
+    "exampleSynonym": {
+      "word": "aturdir",
+      "text": "El ruido pudo aturdirlo."
+    }
+  },
+  "emborrachar-empapar-dulce": {
+    "definition": "Empapar un pastel con vino, licor o almíbar.",
+    "synonyms": [
+      "empapar"
+    ],
+    "example": {
+      "word": "emborrachar",
+      "text": "Quiso emborrachar el bizcocho."
+    },
+    "exampleSynonym": {
+      "word": "empapar",
+      "text": "Quiso empapar el bizcocho."
+    }
+  },
+  "emborrar-comer-deprisa": {
+    "definition": "Comer mucho y deprisa.",
+    "synonyms": [
+      "devorar"
+    ],
+    "example": {
+      "word": "emborrar",
+      "text": "Se puso a emborrar la comida."
+    },
+    "exampleSynonym": {
+      "word": "devorar",
+      "text": "Se puso a devorar la comida."
+    }
+  },
+  "emborrascarse-enfadarse": {
+    "definition": "Enfadarse o ponerse de mal humor.",
+    "synonyms": [
+      "irritarse"
+    ],
+    "example": {
+      "word": "emborrascar",
+      "text": "Podía emborrascarse por tan poco."
+    },
+    "exampleSynonym": {
+      "word": "irritarse",
+      "text": "Podía irritarse por tan poco."
+    }
+  },
+  "emborrascarse-tiempo": {
+    "definition": "Volverse malo el tiempo, con viento o lluvia.",
+    "synonyms": [
+      "empeorar"
+    ],
+    "example": {
+      "word": "emborrascar",
+      "text": "El tiempo podía emborrascarse."
+    },
+    "exampleSynonym": {
+      "word": "empeorar",
+      "text": "El tiempo podía empeorar."
+    }
+  },
+  "emborrascarse-negocio": {
+    "definition": "Empezar a ir mal un negocio.",
+    "synonyms": [
+      "complicarse"
+    ],
+    "example": {
+      "word": "emborrascar",
+      "text": "El negocio podía emborrascarse."
+    },
+    "exampleSynonym": {
+      "word": "complicarse",
+      "text": "El negocio podía complicarse."
+    }
+  },
+  "emborronar-escribir-sin-cuidado": {
+    "definition": "Escribir deprisa y sin cuidado.",
+    "synonyms": [
+      "escribir sin cuidado"
+    ],
+    "example": {
+      "word": "emborronar",
+      "text": "Se puso a emborronar unas notas."
+    },
+    "exampleSynonym": {
+      "word": "escribir sin cuidado",
+      "text": "Se puso a escribir sin cuidado unas notas."
+    }
+  },
+  "embozar-ocultar-intencion": {
+    "definition": "Ocultar algo con palabras o acciones.",
+    "synonyms": [
+      "disimular"
+    ],
+    "example": {
+      "word": "embozar",
+      "text": "Quiso embozar su intención."
+    },
+    "exampleSynonym": {
+      "word": "disimular",
+      "text": "Quiso disimular su intención."
+    }
+  },
+  "embozo-capa-cubrir-rostro": {
+    "definition": "Parte de una prenda que cubre la cara.",
+    "synonyms": [
+      "cubierta del rostro"
+    ],
+    "example": {
+      "word": "embozo",
+      "text": "Se bajó el embozo."
+    },
+    "exampleSynonym": {
+      "word": "cubierta del rostro",
+      "text": "Se bajó la cubierta del rostro."
+    }
+  },
+  "embozo-forro-capa": {
+    "definition": "Tira de tela dentro del borde de una capa.",
+    "synonyms": [
+      "forro de la capa"
+    ],
+    "example": {
+      "word": "embozo",
+      "text": "Revisó el embozo de la capa."
+    },
+    "exampleSynonym": {
+      "word": "forro de la capa",
+      "text": "Revisó el forro de la capa."
+    }
+  },
+  "embragar-izar-con-eslinga": {
+    "definition": "Sujetar una carga con una eslinga para levantarla.",
+    "synonyms": [
+      "sujetar"
+    ],
+    "example": {
+      "word": "embragar",
+      "text": "Prepararon la carga para embragarla."
+    },
+    "exampleSynonym": {
+      "word": "sujetar",
+      "text": "Prepararon la carga para sujetar el peso."
+    }
+  },
+  "embrague-mecanismo": {
+    "definition": "Mecanismo que conecta dos partes de una máquina.",
+    "synonyms": [
+      "mecanismo de conexión"
+    ],
+    "example": {
+      "word": "embrague",
+      "text": "Revisó el embrague de la máquina."
+    },
+    "exampleSynonym": {
+      "word": "mecanismo de conexión",
+      "text": "Revisó el mecanismo de conexión de la máquina."
+    }
+  },
+  "embrague-mando": {
+    "definition": "Pedal o palanca que acciona el embrague.",
+    "synonyms": [
+      "pedal del embrague"
+    ],
+    "example": {
+      "word": "embrague",
+      "text": "Pisó el embrague del coche."
+    },
+    "exampleSynonym": {
+      "word": "pedal del embrague",
+      "text": "Pisó el pedal del embrague del coche."
+    }
+  },
+  "embravecerse-mar": {
+    "definition": "Volverse más violento el mar o el tiempo.",
+    "synonyms": [
+      "agitarse"
+    ],
+    "example": {
+      "word": "embravecer",
+      "text": "El mar empezó a embravecerse."
+    },
+    "exampleSynonym": {
+      "word": "agitarse",
+      "text": "El mar empezó a agitarse."
+    }
+  },
+  "embriagar-atontar": {
+    "definition": "Atontar o adormecer a alguien.",
+    "synonyms": [
+      "aturdir"
+    ],
+    "example": {
+      "word": "embriagar",
+      "text": "El ruido pudo embriagarlo."
+    },
+    "exampleSynonym": {
+      "word": "aturdir",
+      "text": "El ruido pudo aturdirlo."
+    }
+  },
+  "embriagar-entusiasmar": {
+    "definition": "Causar una emoción o entusiasmo muy intensos.",
+    "synonyms": [
+      "entusiasmar"
+    ],
+    "example": {
+      "word": "embriagar",
+      "text": "La noticia pudo embriagarla."
+    },
+    "exampleSynonym": {
+      "word": "entusiasmar",
+      "text": "La noticia pudo entusiasmarla."
+    }
+  },
+  "embriagar-pronominal": {
+    "definition": "Perder el control por beber demasiado alcohol.",
+    "synonyms": [
+      "emborracharse"
+    ],
+    "example": {
+      "word": "embriagarse",
+      "text": "Podía embriagarse con facilidad."
+    },
+    "exampleSynonym": {
+      "word": "emborracharse",
+      "text": "Podía emborracharse con facilidad."
+    }
+  },
+  "embriaguez-gases": {
+    "definition": "Estado causado por respirar un gas tóxico.",
+    "synonyms": [
+      "intoxicación por gas"
+    ],
+    "example": {
+      "word": "embriaguez",
+      "text": "El informe menciona embriaguez por gases."
+    },
+    "exampleSynonym": {
+      "word": "intoxicación por gas",
+      "text": "El informe menciona intoxicación por gas."
+    }
+  },
+  "embrollo-embuste": {
+    "definition": "Mentira inventada para engañar.",
+    "synonyms": [
+      "embuste"
+    ],
+    "example": {
+      "word": "embrollo",
+      "text": "Descubrió el embrollo."
+    },
+    "exampleSynonym": {
+      "word": "embuste",
+      "text": "Descubrió el embuste."
+    }
+  },
+  "embromar-alboroto": {
+    "definition": "Hacer bromas y provocar alboroto.",
+    "synonyms": [
+      "alborotar"
+    ],
+    "example": {
+      "word": "embromar",
+      "text": "Se pusieron a embromar en clase."
+    },
+    "exampleSynonym": {
+      "word": "alborotar",
+      "text": "Se pusieron a alborotar en clase."
+    }
+  },
+  "embromar-enganar": {
+    "definition": "Engañar a alguien con historias falsas.",
+    "synonyms": [
+      "engañar"
+    ],
+    "example": {
+      "word": "embromar",
+      "text": "Quisieron embromar al vecino."
+    },
+    "exampleSynonym": {
+      "word": "engañar",
+      "text": "Quisieron engañar al vecino."
+    }
+  },
+  "embrujar-fascinar": {
+    "definition": "Atraer o fascinar mucho a alguien.",
+    "synonyms": [
+      "fascinar"
+    ],
+    "example": {
+      "word": "embrujar",
+      "text": "La música pudo embrujarlo."
+    },
+    "exampleSynonym": {
+      "word": "fascinar",
+      "text": "La música pudo fascinarlo."
+    }
+  },
+  "embrujo-fascinacion": {
+    "definition": "Atracción intensa que parece misteriosa.",
+    "synonyms": [
+      "fascinación"
+    ],
+    "example": {
+      "word": "embrujo",
+      "text": "Sintió el embrujo de la ciudad."
+    },
+    "exampleSynonym": {
+      "word": "fascinación",
+      "text": "Sintió la fascinación de la ciudad."
+    }
+  },
+  "embudar-trampa": {
+    "definition": "Preparar un engaño para hacer caer a alguien.",
+    "synonyms": [
+      "engañar"
+    ],
+    "example": {
+      "word": "embudar",
+      "text": "Intentó embudar al vecino."
+    },
+    "exampleSynonym": {
+      "word": "engañar",
+      "text": "Intentó engañar al vecino."
+    }
+  },
+  "embudo-depresion": {
+    "definition": "Agujero en la tierra con forma de embudo.",
+    "synonyms": [
+      "hoyo en forma de embudo"
+    ],
+    "example": {
+      "word": "embudo",
+      "text": "Vio un embudo en la tierra."
+    },
+    "exampleSynonym": {
+      "word": "hoyo en forma de embudo",
+      "text": "Vio un hoyo en forma de embudo."
+    }
+  },
+  "embudo-trampa": {
+    "definition": "Trampa o situación llena de engaños.",
+    "synonyms": [
+      "engaño"
+    ],
+    "example": {
+      "word": "embudo",
+      "text": "Cayó en aquel embudo."
+    },
+    "exampleSynonym": {
+      "word": "engaño",
+      "text": "Cayó en aquel engaño."
+    }
+  },
+  "embudo-cuello-botella": {
+    "definition": "Punto estrecho que limita el paso de personas o cosas.",
+    "synonyms": [
+      "cuello de botella"
+    ],
+    "example": {
+      "word": "embudo",
+      "text": "El puente era un embudo para el tráfico."
+    },
+    "exampleSynonym": {
+      "word": "cuello de botella",
+      "text": "El puente era un cuello de botella para el tráfico."
+    }
+  },
+  "embullar-alborotar": {
+    "definition": "Hacer ruido y causar alboroto.",
+    "synonyms": [
+      "alborotar"
+    ],
+    "example": {
+      "word": "embullar",
+      "text": "Se pusieron a embullar en clase."
+    },
+    "exampleSynonym": {
+      "word": "alborotar",
+      "text": "Se pusieron a alborotar en clase."
+    }
+  },
+  "embusteria-mentira": {
+    "definition": "Mentira o afirmación falsa.",
+    "synonyms": [
+      "mentira"
+    ],
+    "example": {
+      "word": "embustería",
+      "text": "No creyó aquella embustería."
+    },
+    "exampleSynonym": {
+      "word": "mentira",
+      "text": "No creyó aquella mentira."
+    }
+  },
+  "embutir-llenar": {
+    "definition": "Llenar un espacio metiendo algo y apretándolo.",
+    "synonyms": [
+      "rellenar"
+    ],
+    "example": {
+      "word": "embutir",
+      "text": "Decidió embutir la bolsa de tela."
+    },
+    "exampleSynonym": {
+      "word": "rellenar",
+      "text": "Decidió rellenar la bolsa de tela."
+    }
+  },
+  "embutir-colocar": {
+    "definition": "Meter una pieza dentro de otra hasta encajarla.",
+    "synonyms": [
+      "encajar"
+    ],
+    "example": {
+      "word": "embutir",
+      "text": "Pudo embutir la pieza en el hueco."
+    },
+    "exampleSynonym": {
+      "word": "encajar",
+      "text": "Pudo encajar la pieza en el hueco."
+    }
+  },
+  "embutir-instruir": {
+    "definition": "Meter enseñanzas en la mente de alguien, a veces a la fuerza.",
+    "synonyms": [
+      "inculcar"
+    ],
+    "example": {
+      "word": "embutir",
+      "text": "Quiso embutirle aquellas ideas."
+    },
+    "exampleSynonym": {
+      "word": "inculcar",
+      "text": "Quiso inculcarle aquellas ideas."
+    }
+  },
+  "embutir-comer-deprisa": {
+    "definition": "Comer mucho y muy deprisa.",
+    "synonyms": [
+      "engullir"
+    ],
+    "example": {
+      "word": "embutir",
+      "text": "Se puso a embutir la comida."
+    },
+    "exampleSynonym": {
+      "word": "engullir",
+      "text": "Se puso a engullir la comida."
+    }
+  },
+  "emergencia-suceso": {
+    "definition": "Suceso repentino que causa dificultades o peligro.",
+    "synonyms": [
+      "urgencia"
+    ],
+    "example": {
+      "word": "emergencia",
+      "text": "Avisaron de una emergencia."
+    },
+    "exampleSynonym": {
+      "word": "urgencia",
+      "text": "Avisaron de una urgencia."
+    }
+  },
+  "emirato-territory": {
+    "definition": "Territorio gobernado por un emir.",
+    "synonyms": [
+      "territorio del emir"
+    ],
+    "example": {
+      "word": "emirato",
+      "text": "Estudió el emirato vecino."
+    },
+    "exampleSynonym": {
+      "word": "territorio del emir",
+      "text": "Estudió el territorio del emir vecino."
+    }
+  },
+  "emitir-valores": {
+    "definition": "Poner en circulación dinero u otros valores.",
+    "synonyms": [
+      "poner en circulación"
+    ],
+    "example": {
+      "word": "emitir",
+      "text": "El banco decidió emitir billetes."
+    },
+    "exampleSynonym": {
+      "word": "poner en circulación",
+      "text": "El banco decidió poner en circulación billetes."
+    }
+  },
+  "emitir-opinion": {
+    "definition": "Expresar una opinión o un juicio.",
+    "synonyms": [
+      "expresar"
+    ],
+    "example": {
+      "word": "emitir",
+      "text": "Quiso emitir su opinión."
+    },
+    "exampleSynonym": {
+      "word": "expresar",
+      "text": "Quiso expresar su opinión."
+    }
+  },
+  "emoticono-emoji": {
+    "definition": "Imagen digital que representa una emoción o una idea.",
+    "synonyms": [
+      "símbolo digital"
+    ],
+    "example": {
+      "word": "emoticono",
+      "text": "Envió un emoticono alegre."
+    },
+    "exampleSynonym": {
+      "word": "símbolo digital",
+      "text": "Envió un símbolo digital alegre."
+    }
+  },
+  "empacador-machine": {
+    "definition": "Máquina que mete productos en paquetes.",
+    "synonyms": [
+      "máquina de empacar"
+    ],
+    "example": {
+      "word": "empacador",
+      "text": "Revisó el empacador."
+    },
+    "exampleSynonym": {
+      "word": "máquina de empacar",
+      "text": "Revisó la máquina de empacar."
+    }
+  },
+  "empacadora-baler": {
+    "definition": "Máquina que recoge y aprieta heno o paja en fardos.",
+    "synonyms": [
+      "máquina de empacar paja"
+    ],
+    "example": {
+      "word": "empacadora",
+      "text": "Usó la empacadora en el campo."
+    },
+    "exampleSynonym": {
+      "word": "máquina de empacar paja",
+      "text": "Usó la máquina de empacar paja en el campo."
+    }
+  },
+  "empachar-indigest": {
+    "definition": "Causar malestar de estómago por comer demasiado.",
+    "synonyms": [
+      "indigestar"
+    ],
+    "example": {
+      "word": "empachar",
+      "text": "La comida pudo empacharlo."
+    },
+    "exampleSynonym": {
+      "word": "indigestar",
+      "text": "La comida pudo indigestarlo."
+    }
+  },
+  "empachar-disguise": {
+    "definition": "Ocultar o disimular algo.",
+    "synonyms": [
+      "disimular"
+    ],
+    "example": {
+      "word": "empachar",
+      "text": "Quiso empachar su intención."
+    },
+    "exampleSynonym": {
+      "word": "disimular",
+      "text": "Quiso disimular su intención."
+    }
+  },
+  "empacharse-embarrass": {
+    "definition": "Sentir vergüenza o nervios al hablar con alguien.",
+    "synonyms": [
+      "avergonzarse"
+    ],
+    "example": {
+      "word": "empachar",
+      "text": "Podía empacharse al hablar."
+    },
+    "exampleSynonym": {
+      "word": "avergonzarse",
+      "text": "Podía avergonzarse al hablar."
+    }
+  },
+  "empalagar-hastiar": {
+    "definition": "Cansar por ser demasiado dulce o repetido.",
+    "synonyms": [
+      "hastiar"
+    ],
+    "example": {
+      "word": "empalagar",
+      "text": "El postre pudo empalagarlo."
+    },
+    "exampleSynonym": {
+      "word": "hastiar",
+      "text": "El postre pudo hastiarlo."
+    }
+  },
+  "empalagar-encharcar": {
+    "definition": "Llenar de agua un terreno hasta formar un remanso.",
+    "synonyms": [
+      "encharcar"
+    ],
+    "example": {
+      "word": "empalagar",
+      "text": "El agua pudo empalagar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "encharcar",
+      "text": "El agua pudo encharcar el terreno."
+    }
+  },
+  "empalago-hastio": {
+    "definition": "Cansancio causado por algo demasiado dulce o repetido.",
+    "synonyms": [
+      "hastío"
+    ],
+    "example": {
+      "word": "empalago",
+      "text": "Sintió empalago con el dulce."
+    },
+    "exampleSynonym": {
+      "word": "hastío",
+      "text": "Sintió hastío con el dulce."
+    }
+  },
+  "empalago-encharcamiento": {
+    "definition": "Agua acumulada en un terreno hasta formar un remanso.",
+    "synonyms": [
+      "encharcamiento"
+    ],
+    "example": {
+      "word": "empalago",
+      "text": "Observó el empalago del terreno."
+    },
+    "exampleSynonym": {
+      "word": "encharcamiento",
+      "text": "Observó el encharcamiento del terreno."
+    }
+  },
+  "empalidecer-fisico": {
+    "definition": "Perder el color habitual de la piel.",
+    "synonyms": [
+      "ponerse pálido"
+    ],
+    "example": {
+      "word": "empalidecer",
+      "text": "La noticia le hizo empalidecer."
+    },
+    "exampleSynonym": {
+      "word": "ponerse pálido",
+      "text": "La noticia le hizo ponerse pálido."
+    }
+  },
+  "empalidecer-figurado": {
+    "definition": "Parecer menos importante al compararse con otra cosa.",
+    "synonyms": [
+      "eclipsarse"
+    ],
+    "example": {
+      "word": "empalidecer",
+      "text": "Su logro pudo empalidecer ante el otro."
+    },
+    "exampleSynonym": {
+      "word": "eclipsarse",
+      "text": "Su logro pudo eclipsarse ante el otro."
+    }
+  },
+  "empalme-union": {
+    "definition": "Unión de dos piezas o partes.",
+    "synonyms": [
+      "juntura"
+    ],
+    "example": {
+      "word": "empalme",
+      "text": "Revisó el empalme de las piezas."
+    },
+    "exampleSynonym": {
+      "word": "juntura",
+      "text": "Revisó la juntura de las piezas."
+    }
+  },
+  "empanado-food": {
+    "definition": "Cubierto con pan rallado antes de cocinarlo.",
+    "synonyms": [
+      "cubierto de pan rallado"
+    ],
+    "example": {
+      "word": "empanado",
+      "text": "Sirvió el pescado empanado."
+    },
+    "exampleSynonym": {
+      "word": "cubierto de pan rallado",
+      "text": "Sirvió el pescado cubierto de pan rallado."
+    }
+  },
+  "empanado-distracted": {
+    "definition": "Distraído o confuso. Se usa de manera informal en España.",
+    "synonyms": [
+      "distraído"
+    ],
+    "example": {
+      "word": "empanado",
+      "text": "Estaba empanado en clase."
+    },
+    "exampleSynonym": {
+      "word": "distraído",
+      "text": "Estaba distraído en clase."
+    }
+  },
+  "empantanar-terreno": {
+    "definition": "Llenar un terreno de agua y barro.",
+    "synonyms": [
+      "encharcar"
+    ],
+    "example": {
+      "word": "empantanar",
+      "text": "La lluvia pudo empantanar el campo."
+    },
+    "exampleSynonym": {
+      "word": "encharcar",
+      "text": "La lluvia pudo encharcar el campo."
+    }
+  },
+  "empantanar-trabajo": {
+    "definition": "Dificultar o detener el avance de un asunto.",
+    "synonyms": [
+      "atascar"
+    ],
+    "example": {
+      "word": "empantanar",
+      "text": "El retraso pudo empantanar el proyecto."
+    },
+    "exampleSynonym": {
+      "word": "atascar",
+      "text": "El retraso pudo atascar el proyecto."
+    }
+  },
+  "empapar-absorber": {
+    "definition": "Hacer que un material absorba un líquido.",
+    "synonyms": [
+      "humedecer mucho"
+    ],
+    "example": {
+      "word": "empapar",
+      "text": "Quiso empapar el papel."
+    },
+    "exampleSynonym": {
+      "word": "humedecer mucho",
+      "text": "Quiso humedecer mucho el papel."
+    }
+  },
+  "empaparse-conocimiento": {
+    "definition": "Aprender algo a fondo.",
+    "synonyms": [
+      "asimilar"
+    ],
+    "example": {
+      "word": "empaparse",
+      "text": "Quiso empaparse de la materia."
+    },
+    "exampleSynonym": {
+      "word": "asimilar",
+      "text": "Quiso asimilar la materia."
+    }
+  },
+  "empaparse-hartarse": {
+    "definition": "Comer demasiado hasta quedar muy lleno.",
+    "synonyms": [
+      "hartarse"
+    ],
+    "example": {
+      "word": "empaparse",
+      "text": "Podía empaparse de comida."
+    },
+    "exampleSynonym": {
+      "word": "hartarse",
+      "text": "Podía hartarse de comida."
+    }
+  },
+  "empaparse-enterarse": {
+    "definition": "Informarse bien sobre un asunto.",
+    "synonyms": [
+      "informarse"
+    ],
+    "example": {
+      "word": "empaparse",
+      "text": "Quiso empaparse del tema."
+    },
+    "exampleSynonym": {
+      "word": "informarse",
+      "text": "Quiso informarse sobre el tema."
+    }
+  },
+  "empapelado-papel": {
+    "definition": "Papel que cubre una pared u otra superficie.",
+    "synonyms": [
+      "papel de pared"
+    ],
+    "example": {
+      "word": "empapelado",
+      "text": "Cambió el empapelado."
+    },
+    "exampleSynonym": {
+      "word": "papel de pared",
+      "text": "Cambió el papel de pared."
+    }
+  },
+  "empapelar-envolver": {
+    "definition": "Envolver un objeto con papel.",
+    "synonyms": [
+      "envolver"
+    ],
+    "example": {
+      "word": "empapelar",
+      "text": "Decidió empapelar el regalo."
+    },
+    "exampleSynonym": {
+      "word": "envolver",
+      "text": "Decidió envolver el regalo."
+    }
+  },
+  "empapelar-pared": {
+    "definition": "Cubrir las paredes con papel decorativo.",
+    "synonyms": [
+      "poner papel en las paredes"
+    ],
+    "example": {
+      "word": "empapelar",
+      "text": "Quiso empapelar la sala."
+    },
+    "exampleSynonym": {
+      "word": "poner papel en las paredes",
+      "text": "Quiso poner papel en las paredes de la sala."
+    }
+  },
+  "empapelar-proceso": {
+    "definition": "Iniciar un juicio contra alguien. Se usa de manera informal.",
+    "synonyms": [
+      "procesar"
+    ],
+    "example": {
+      "word": "empapelar",
+      "text": "Podían empapelar al acusado."
+    },
+    "exampleSynonym": {
+      "word": "procesar",
+      "text": "Podían procesar al acusado."
+    }
+  },
+  "empapelar-expediente": {
+    "definition": "Abrir un expediente contra alguien. Se usa de manera informal.",
+    "synonyms": [
+      "expedientar"
+    ],
+    "example": {
+      "word": "empapelar",
+      "text": "Podían empapelar al empleado."
+    },
+    "exampleSynonym": {
+      "word": "expedientar",
+      "text": "Podían expedientar al empleado."
+    }
+  },
+  "empaque-envoltorio": {
+    "definition": "Materiales que envuelven y protegen un producto.",
+    "synonyms": [
+      "embalaje"
+    ],
+    "example": {
+      "word": "empaque",
+      "text": "Quitó el empaque del producto."
+    },
+    "exampleSynonym": {
+      "word": "embalaje",
+      "text": "Quitó el embalaje del producto."
+    }
+  },
+  "empaquetadura-sello": {
+    "definition": "Junta flexible que evita fugas de líquido o gas.",
+    "synonyms": [
+      "junta de sellado"
+    ],
+    "example": {
+      "word": "empaquetadura",
+      "text": "Revisó la empaquetadura."
+    },
+    "exampleSynonym": {
+      "word": "junta de sellado",
+      "text": "Revisó la junta de sellado."
+    }
+  },
+  "empaquetar-paquetes": {
+    "definition": "Poner objetos en paquetes para guardarlos o transportarlos.",
+    "synonyms": [
+      "embalar"
+    ],
+    "example": {
+      "word": "empaquetar",
+      "text": "Empezó a empaquetar los objetos."
+    },
+    "exampleSynonym": {
+      "word": "embalar",
+      "text": "Empezó a embalar los objetos."
+    }
+  },
+  "empaquetar-bultos": {
+    "definition": "Colocar varios paquetes dentro de un bulto mayor.",
+    "synonyms": [
+      "agrupar paquetes"
+    ],
+    "example": {
+      "word": "empaquetar",
+      "text": "Quiso empaquetar los bultos."
+    },
+    "exampleSynonym": {
+      "word": "agrupar paquetes",
+      "text": "Quiso agrupar paquetes en los bultos."
+    }
+  },
+  "empaquetar-amontonar": {
+    "definition": "Acomodar demasiadas personas en un espacio pequeño.",
+    "synonyms": [
+      "apiñar"
+    ],
+    "example": {
+      "word": "empaquetar",
+      "text": "Intentaron empaquetar a todos en la sala."
+    },
+    "exampleSynonym": {
+      "word": "apiñar",
+      "text": "Intentaron apiñar a todos en la sala."
+    }
+  },
+  "empaquetar-acicalar": {
+    "definition": "Arreglar o vestir a alguien con mucho cuidado.",
+    "synonyms": [
+      "acicalar"
+    ],
+    "example": {
+      "word": "empaquetar",
+      "text": "Quiso empaquetar al niño para la fiesta."
+    },
+    "exampleSynonym": {
+      "word": "acicalar",
+      "text": "Quiso acicalar al niño para la fiesta."
+    }
+  },
+  "empaquetar-multar": {
+    "definition": "Multar o castigar a alguien. Se usa de manera informal.",
+    "synonyms": [
+      "multar"
+    ],
+    "example": {
+      "word": "empaquetar",
+      "text": "Podían empaquetar al conductor."
+    },
+    "exampleSynonym": {
+      "word": "multar",
+      "text": "Podían multar al conductor."
+    }
+  },
+  "emparchar-remendar": {
+    "definition": "Poner un parche para reparar un agujero.",
+    "synonyms": [
+      "remendar"
+    ],
+    "example": {
+      "word": "emparchar",
+      "text": "Quiso emparchar la tela."
+    },
+    "exampleSynonym": {
+      "word": "remendar",
+      "text": "Quiso remendar la tela."
+    }
+  },
+  "emparchar-provisional": {
+    "definition": "Resolver un problema de forma temporal.",
+    "synonyms": [
+      "apañar"
+    ],
+    "example": {
+      "word": "emparchar",
+      "text": "Intentó emparchar el problema."
+    },
+    "exampleSynonym": {
+      "word": "apañar",
+      "text": "Intentó apañar el problema."
+    }
+  },
+  "emparedar-persona": {
+    "definition": "Encerrar a alguien entre paredes sin salida.",
+    "synonyms": [
+      "encerrar entre paredes"
+    ],
+    "example": {
+      "word": "emparedar",
+      "text": "El relato habla de emparedar a alguien."
+    },
+    "exampleSynonym": {
+      "word": "encerrar entre paredes",
+      "text": "El relato habla de encerrar entre paredes a alguien."
+    }
+  },
+  "emparedar-objeto": {
+    "definition": "Esconder algo dentro de una pared.",
+    "synonyms": [
+      "ocultar el objeto"
+    ],
+    "example": {
+      "word": "emparedar",
+      "text": "Quiso emparedar el objeto."
+    },
+    "exampleSynonym": {
+      "word": "ocultar el objeto",
+      "text": "Quiso ocultar el objeto en la pared."
+    }
+  },
+  "emparejar-pares": {
+    "definition": "Juntar dos elementos o personas para formar una pareja.",
+    "synonyms": [
+      "agrupar por parejas"
+    ],
+    "example": {
+      "word": "emparejar",
+      "text": "Decidió emparejar los calcetines."
+    },
+    "exampleSynonym": {
+      "word": "agrupar por parejas",
+      "text": "Decidió agrupar por parejas los calcetines."
+    }
+  },
+  "emparejar-igualar": {
+    "definition": "Hacer que dos cosas tengan el mismo nivel o valor.",
+    "synonyms": [
+      "igualar"
+    ],
+    "example": {
+      "word": "emparejar",
+      "text": "Quiso emparejar los niveles."
+    },
+    "exampleSynonym": {
+      "word": "igualar",
+      "text": "Quiso igualar los niveles."
+    }
+  },
+  "emparentar-marriage": {
+    "definition": "Establecer parentesco con alguien, a menudo mediante un matrimonio.",
+    "synonyms": [
+      "hacerse pariente"
+    ],
+    "example": {
+      "word": "emparentar",
+      "text": "Las familias decidieron emparentar."
+    },
+    "exampleSynonym": {
+      "word": "hacerse pariente",
+      "text": "Las familias decidieron hacerse parientes."
+    }
+  }
+}
