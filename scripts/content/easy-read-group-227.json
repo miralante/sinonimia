@@ -1,0 +1,1402 @@
+{
+  "cliquear": {
+    "definition": "Pulsar con el ratón o con un dedo sobre algo.",
+    "synonyms": [
+      "hacer clic"
+    ],
+    "example": {
+      "word": "cliquear",
+      "text": "Debes cliquear en el botón."
+    },
+    "exampleSynonym": {
+      "word": "hacer clic",
+      "text": "Debes hacer clic en el botón."
+    }
+  },
+  "retuitear": {
+    "definition": "Compartir una publicación de otra cuenta en una red social.",
+    "synonyms": [
+      "compartir"
+    ],
+    "example": {
+      "word": "retuitear",
+      "text": "Decidió retuitear la noticia."
+    },
+    "exampleSynonym": {
+      "word": "compartir",
+      "text": "Decidió compartir la noticia."
+    }
+  },
+  "administracion-publica": {
+    "definition": "Organismos que gestionan los servicios y asuntos públicos.",
+    "synonyms": [
+      "organismos públicos"
+    ],
+    "example": {
+      "word": "Administración Pública",
+      "text": "Trabaja en la Administración Pública."
+    },
+    "exampleSynonym": {
+      "word": "organismos públicos",
+      "text": "Trabaja en los organismos públicos."
+    }
+  },
+  "apoyos-personalizados": {
+    "definition": "Ayudas adaptadas a lo que necesita cada persona.",
+    "synonyms": [
+      "ayudas adaptadas"
+    ],
+    "example": {
+      "word": "apoyos personalizados",
+      "text": "Recibió apoyos personalizados."
+    },
+    "exampleSynonym": {
+      "word": "ayudas adaptadas",
+      "text": "Recibió ayudas adaptadas."
+    }
+  },
+  "asesor-juridico": {
+    "definition": "Profesional que orienta sobre leyes y derechos.",
+    "synonyms": [
+      "especialista en derecho"
+    ],
+    "example": {
+      "word": "asesor jurídico",
+      "text": "Consultó al asesor jurídico."
+    },
+    "exampleSynonym": {
+      "word": "especialista en derecho",
+      "text": "Consultó al especialista en derecho."
+    }
+  },
+  "atencion-temprana": {
+    "definition": "Ayuda para el desarrollo de niñas y niños pequeños.",
+    "synonyms": [
+      "apoyo al desarrollo infantil"
+    ],
+    "example": {
+      "word": "atención temprana",
+      "text": "Recibió atención temprana."
+    },
+    "exampleSynonym": {
+      "word": "apoyo al desarrollo infantil",
+      "text": "Recibió apoyo al desarrollo infantil."
+    }
+  },
+  "capacidad-juridica": {
+    "definition": "Posibilidad de tener derechos y obligaciones ante la ley.",
+    "synonyms": [
+      "capacidad para tener derechos"
+    ],
+    "example": {
+      "word": "capacidad jurídica",
+      "text": "Estudió la capacidad jurídica de la persona."
+    },
+    "exampleSynonym": {
+      "word": "capacidad para tener derechos",
+      "text": "Estudió la capacidad para tener derechos de la persona."
+    }
+  },
+  "capital-social": {
+    "definition": "Dinero y bienes que aportan las personas socias de una empresa.",
+    "synonyms": [
+      "aportaciones de los socios"
+    ],
+    "example": {
+      "word": "capital social",
+      "text": "Aumentó el capital social."
+    },
+    "exampleSynonym": {
+      "word": "aportaciones de los socios",
+      "text": "Aumentaron las aportaciones de los socios."
+    }
+  },
+  "centro-especial-de-empleo": {
+    "definition": "Empresa que ofrece trabajo a personas con discapacidad.",
+    "synonyms": [
+      "empresa de empleo protegido"
+    ],
+    "example": {
+      "word": "Centro Especial de Empleo",
+      "text": "Trabaja en un Centro Especial de Empleo."
+    },
+    "exampleSynonym": {
+      "word": "empresa de empleo protegido",
+      "text": "Trabaja en una empresa de empleo protegido."
+    }
+  },
+  "cultura-corporativa": {
+    "definition": "Ideas y costumbres compartidas en una empresa.",
+    "synonyms": [
+      "cultura de la empresa"
+    ],
+    "example": {
+      "word": "cultura corporativa",
+      "text": "Estudió la cultura corporativa."
+    },
+    "exampleSynonym": {
+      "word": "cultura de la empresa",
+      "text": "Estudió la cultura de la empresa."
+    }
+  },
+  "diseno-universal": {
+    "definition": "Diseño que permite usar espacios y productos a personas con distintas capacidades.",
+    "synonyms": [
+      "diseño para todos"
+    ],
+    "example": {
+      "word": "diseño universal",
+      "text": "Estudió el diseño universal."
+    },
+    "exampleSynonym": {
+      "word": "diseño para todos",
+      "text": "Estudió el diseño para todos."
+    }
+  },
+  "enfoque-de-genero": {
+    "definition": "Forma de analizar cómo el género influye en las oportunidades y experiencias.",
+    "synonyms": [
+      "perspectiva de género"
+    ],
+    "example": {
+      "word": "enfoque de género",
+      "text": "Aplicó un enfoque de género."
+    },
+    "exampleSynonym": {
+      "word": "perspectiva de género",
+      "text": "Aplicó una perspectiva de género."
+    }
+  },
+  "gasto-devengado": {
+    "definition": "Gasto que ya se ha producido, aunque aún no se haya pagado.",
+    "synonyms": [
+      "gasto pendiente de pago"
+    ],
+    "example": {
+      "word": "gasto devengado",
+      "text": "Registró el gasto devengado."
+    },
+    "exampleSynonym": {
+      "word": "gasto pendiente de pago",
+      "text": "Registró el gasto pendiente de pago."
+    }
+  },
+  "glosa": {
+    "definition": "Nota que explica una parte de un texto o una cuenta.",
+    "synonyms": [
+      "nota explicativa"
+    ],
+    "example": {
+      "word": "glosa",
+      "text": "Leyó la glosa del texto."
+    },
+    "exampleSynonym": {
+      "word": "nota explicativa",
+      "text": "Leyó la nota explicativa del texto."
+    }
+  },
+  "inclusion-social": {
+    "definition": "Participación de todas las personas en la sociedad.",
+    "synonyms": [
+      "participación social"
+    ],
+    "example": {
+      "word": "inclusión social",
+      "text": "Promueve la inclusión social."
+    },
+    "exampleSynonym": {
+      "word": "participación social",
+      "text": "Promueve la participación social."
+    }
+  },
+  "innovacion-social": {
+    "definition": "Idea o cambio nuevo que ayuda a resolver un problema social.",
+    "synonyms": [
+      "nueva solución social"
+    ],
+    "example": {
+      "word": "innovación social",
+      "text": "Presentó una innovación social."
+    },
+    "exampleSynonym": {
+      "word": "nueva solución social",
+      "text": "Presentó una nueva solución social."
+    }
+  },
+  "despelotar-2": {
+    "definition": "Criar a un niño para que crezca sano y fuerte. Se usa en Andalucía.",
+    "synonyms": [
+      "criar"
+    ],
+    "example": {
+      "word": "despelotar",
+      "text": "Quería despelotar al niño."
+    },
+    "exampleSynonym": {
+      "word": "criar",
+      "text": "Quería criar al niño."
+    }
+  },
+  "despeno-2": {
+    "definition": "Ruina o pérdida completa de algo.",
+    "synonyms": [
+      "ruina"
+    ],
+    "example": {
+      "word": "despeño",
+      "text": "El relato cuenta su despeño."
+    },
+    "exampleSynonym": {
+      "word": "ruina",
+      "text": "El relato cuenta su ruina."
+    }
+  },
+  "despepitar-2": {
+    "definition": "Hablar o gritar con mucha fuerza. Se usa de manera informal.",
+    "synonyms": [
+      "gritar"
+    ],
+    "example": {
+      "word": "despepitar",
+      "text": "Se puso a despepitar."
+    },
+    "exampleSynonym": {
+      "word": "gritar",
+      "text": "Se puso a gritar."
+    }
+  },
+  "despepitar-3": {
+    "definition": "Actuar con mucho atrevimiento y sin pensar. Se usa de manera informal.",
+    "synonyms": [
+      "actuar sin pensar"
+    ],
+    "example": {
+      "word": "despepitar",
+      "text": "Se puso a despepitar."
+    },
+    "exampleSynonym": {
+      "word": "actuar sin pensar",
+      "text": "Se puso a actuar sin pensar."
+    }
+  },
+  "despepitar-4": {
+    "definition": "Sentir gran afición por algo. Se usa de manera informal.",
+    "synonyms": [
+      "apasiona"
+    ],
+    "example": {
+      "word": "despepita",
+      "text": "Se despepita por el baile."
+    },
+    "exampleSynonym": {
+      "word": "apasiona",
+      "text": "Se apasiona por el baile."
+    }
+  },
+  "despicar-3": {
+    "definition": "Cortar la punta del pico de una gallina.",
+    "synonyms": [
+      "recortar el pico"
+    ],
+    "example": {
+      "word": "despicar",
+      "text": "El texto menciona despicar gallinas."
+    },
+    "exampleSynonym": {
+      "word": "recortar el pico",
+      "text": "El texto menciona recortar el pico de gallinas."
+    }
+  },
+  "desplantar-2": {
+    "definition": "Perder la postura de los pies durante la danza o la esgrima.",
+    "synonyms": [
+      "perder la postura"
+    ],
+    "example": {
+      "word": "desplantar",
+      "text": "El bailarín empezó a desplantar."
+    },
+    "exampleSynonym": {
+      "word": "perder la postura",
+      "text": "El bailarín empezó a perder la postura."
+    }
+  },
+  "desplante-2": {
+    "definition": "Postura irregular de los pies en la danza o la esgrima.",
+    "synonyms": [
+      "mala postura de pies"
+    ],
+    "example": {
+      "word": "desplante",
+      "text": "Corrigió su desplante."
+    },
+    "exampleSynonym": {
+      "word": "mala postura de pies",
+      "text": "Corrigió su mala postura de pies."
+    }
+  },
+  "desplomar-3": {
+    "definition": "Caerse una persona al perder el conocimiento o la vida.",
+    "synonyms": [
+      "caerse"
+    ],
+    "example": {
+      "word": "desplomar",
+      "text": "Se vio desplomar al hombre."
+    },
+    "exampleSynonym": {
+      "word": "caerse",
+      "text": "Se vio caerse al hombre."
+    }
+  },
+  "desplome-2": {
+    "definition": "Parte de una estructura que sobresale de la línea vertical.",
+    "synonyms": [
+      "saliente vertical"
+    ],
+    "example": {
+      "word": "desplome",
+      "text": "Midieron el desplome del muro."
+    },
+    "exampleSynonym": {
+      "word": "saliente vertical",
+      "text": "Midieron el saliente vertical del muro."
+    }
+  },
+  "despoblado-2": {
+    "definition": "Lugar solitario. En derecho, cometer allí un delito podía agravar la pena.",
+    "synonyms": [
+      "lugar solitario"
+    ],
+    "example": {
+      "word": "despoblado",
+      "text": "El texto menciona un despoblado."
+    },
+    "exampleSynonym": {
+      "word": "lugar solitario",
+      "text": "El texto menciona un lugar solitario."
+    }
+  },
+  "despoblar-3": {
+    "definition": "Dejar una mina con menos trabajadores de los exigidos.",
+    "synonyms": [
+      "reducir la plantilla"
+    ],
+    "example": {
+      "word": "despoblar",
+      "text": "La empresa decidió despoblar la mina."
+    },
+    "exampleSynonym": {
+      "word": "reducir la plantilla",
+      "text": "La empresa decidió reducir la plantilla de la mina."
+    }
+  },
+  "despojo-2": {
+    "definition": "Botín que obtiene quien vence a un enemigo.",
+    "synonyms": [
+      "botín"
+    ],
+    "example": {
+      "word": "despojo",
+      "text": "El relato habla del despojo de guerra."
+    },
+    "exampleSynonym": {
+      "word": "botín",
+      "text": "El relato habla del botín de guerra."
+    }
+  },
+  "despojo-5": {
+    "definition": "Lo que se pierde por el tiempo, la muerte u otro daño.",
+    "synonyms": [
+      "resto"
+    ],
+    "example": {
+      "word": "despojo",
+      "text": "Recogieron el despojo de la nave."
+    },
+    "exampleSynonym": {
+      "word": "resto",
+      "text": "Recogieron el resto de la nave."
+    }
+  },
+  "despojo-8": {
+    "definition": "Minerales pobres que aún conservan algo de metal.",
+    "synonyms": [
+      "mineral pobre"
+    ],
+    "example": {
+      "word": "despojo",
+      "text": "Analizaron el despojo de la mina."
+    },
+    "exampleSynonym": {
+      "word": "mineral pobre",
+      "text": "Analizaron el mineral pobre de la mina."
+    }
+  },
+  "desposado-2": {
+    "definition": "Que está sujeto con esposas.",
+    "synonyms": [
+      "esposado"
+    ],
+    "example": {
+      "word": "desposado",
+      "text": "El texto lo describe desposado."
+    },
+    "exampleSynonym": {
+      "word": "esposado",
+      "text": "El texto lo describe esposado."
+    }
+  },
+  "despota-3": {
+    "definition": "Hombre que gobernaba con poder absoluto en algunos pueblos antiguos.",
+    "synonyms": [
+      "gobernante absoluto"
+    ],
+    "example": {
+      "word": "déspota",
+      "text": "El libro cita al déspota."
+    },
+    "exampleSynonym": {
+      "word": "gobernante absoluto",
+      "text": "El libro cita al gobernante absoluto."
+    }
+  },
+  "despulsar-2": {
+    "definition": "Esforzarse mucho por atender o ayudar a alguien.",
+    "synonyms": [
+      "esmerarse"
+    ],
+    "example": {
+      "word": "despulsar",
+      "text": "Se desveló por despulsar al huésped."
+    },
+    "exampleSynonym": {
+      "word": "esmerarse",
+      "text": "Se desveló por esmerarse con el huésped."
+    }
+  },
+  "desquitar-3": {
+    "definition": "Vengar una ofensa, un daño o una derrota.",
+    "synonyms": [
+      "vengarse"
+    ],
+    "example": {
+      "word": "desquitar",
+      "text": "Quiso desquitarse de la derrota."
+    },
+    "exampleSynonym": {
+      "word": "vengarse",
+      "text": "Quiso vengarse de la derrota."
+    }
+  },
+  "desrinonar-2": {
+    "definition": "Cansar mucho con esfuerzo físico prolongado.",
+    "synonyms": [
+      "agotar"
+    ],
+    "example": {
+      "word": "desriñonar",
+      "text": "El trabajo llegó a desriñonar al grupo."
+    },
+    "exampleSynonym": {
+      "word": "agotar",
+      "text": "El trabajo llegó a agotar al grupo."
+    }
+  },
+  "destajar-2": {
+    "definition": "Cortar la baraja en un juego de cartas.",
+    "synonyms": [
+      "cortar la baraja"
+    ],
+    "example": {
+      "word": "destajar",
+      "text": "Le tocaba destajar la baraja."
+    },
+    "exampleSynonym": {
+      "word": "cortar la baraja",
+      "text": "Le tocaba cortar la baraja."
+    }
+  },
+  "destajo-2": {
+    "definition": "Trabajo que alguien emprende por su cuenta.",
+    "synonyms": [
+      "trabajo propio"
+    ],
+    "example": {
+      "word": "destajo",
+      "text": "Aceptó aquel destajo."
+    },
+    "exampleSynonym": {
+      "word": "trabajo propio",
+      "text": "Aceptó aquel trabajo propio."
+    }
+  },
+  "destalonar-2": {
+    "definition": "Cortar de un talonario los recibos o documentos.",
+    "synonyms": [
+      "separar los recibos"
+    ],
+    "example": {
+      "word": "destalonar",
+      "text": "Empezó a destalonar los recibos."
+    },
+    "exampleSynonym": {
+      "word": "separar los recibos",
+      "text": "Empezó a separar los recibos."
+    }
+  },
+  "destalonar-3": {
+    "definition": "Separar el talón unido a un documento.",
+    "synonyms": [
+      "separar el talón"
+    ],
+    "example": {
+      "word": "destalonar",
+      "text": "Tuvo que destalonar el documento."
+    },
+    "exampleSynonym": {
+      "word": "separar el talón",
+      "text": "Tuvo que separar el talón del documento."
+    }
+  },
+  "destalonar-4": {
+    "definition": "Rebajar la parte trasera del casco de un caballo.",
+    "synonyms": [
+      "rebajar el casco"
+    ],
+    "example": {
+      "word": "destalonar",
+      "text": "El veterinario explicó cómo destalonar el casco."
+    },
+    "exampleSynonym": {
+      "word": "rebajar el casco",
+      "text": "El veterinario explicó cómo rebajar el casco."
+    }
+  },
+  "destejar-2": {
+    "definition": "Dejar algo sin protección.",
+    "synonyms": [
+      "desproteger"
+    ],
+    "example": {
+      "word": "destejar",
+      "text": "El temporal pudo destejar la casa."
+    },
+    "exampleSynonym": {
+      "word": "desproteger",
+      "text": "El temporal pudo desproteger la casa."
+    }
+  },
+  "destejer-2": {
+    "definition": "Deshacer algo que estaba organizado o preparado.",
+    "synonyms": [
+      "deshacer"
+    ],
+    "example": {
+      "word": "destejer",
+      "text": "Intentó destejer el plan."
+    },
+    "exampleSynonym": {
+      "word": "deshacer",
+      "text": "Intentó deshacer el plan."
+    }
+  },
+  "destemplar-2": {
+    "definition": "Desafinar un instrumento musical.",
+    "synonyms": [
+      "desafinar"
+    ],
+    "example": {
+      "word": "destemplar",
+      "text": "El calor pudo destemplar la guitarra."
+    },
+    "exampleSynonym": {
+      "word": "desafinar",
+      "text": "El calor pudo desafinar la guitarra."
+    }
+  },
+  "destemplar-3": {
+    "definition": "Causar malestar físico a una persona.",
+    "synonyms": [
+      "indisponer"
+    ],
+    "example": {
+      "word": "destemplar",
+      "text": "El frío pudo destemplar al viajero."
+    },
+    "exampleSynonym": {
+      "word": "indisponer",
+      "text": "El frío pudo indisponer al viajero."
+    }
+  },
+  "destemplar-4": {
+    "definition": "Quitar el temple a un metal.",
+    "synonyms": [
+      "ablandar"
+    ],
+    "example": {
+      "word": "destemplar",
+      "text": "El proceso puede destemplar el metal."
+    },
+    "exampleSynonym": {
+      "word": "ablandar",
+      "text": "El proceso puede ablandar el metal."
+    }
+  },
+  "destemplar-5": {
+    "definition": "Sentir malestar físico.",
+    "synonyms": [
+      "indisponer"
+    ],
+    "example": {
+      "word": "destemplar",
+      "text": "Se empezó a destemplar."
+    },
+    "exampleSynonym": {
+      "word": "indisponer",
+      "text": "Se empezó a indisponer."
+    }
+  },
+  "destemplar-6": {
+    "definition": "Perder la moderación o irritarse.",
+    "synonyms": [
+      "irritarse"
+    ],
+    "example": {
+      "word": "destemplar",
+      "text": "No conviene destemplarse."
+    },
+    "exampleSynonym": {
+      "word": "irritarse",
+      "text": "No conviene irritarse."
+    }
+  },
+  "destemplar-7": {
+    "definition": "Perder un metal su dureza o resistencia.",
+    "synonyms": [
+      "ablandarse"
+    ],
+    "example": {
+      "word": "destemplar",
+      "text": "El metal puede destemplarse."
+    },
+    "exampleSynonym": {
+      "word": "ablandarse",
+      "text": "El metal puede ablandarse."
+    }
+  },
+  "destemplar-8": {
+    "definition": "Sentir una molestia desagradable en los dientes.",
+    "synonyms": [
+      "sentir dentera"
+    ],
+    "example": {
+      "word": "destemplar",
+      "text": "Empezó a destemplarse los dientes."
+    },
+    "exampleSynonym": {
+      "word": "sentir dentera",
+      "text": "Empezó a sentir dentera."
+    }
+  },
+  "devastar-2": {
+    "definition": "Destruir algo por completo o dañarlo muy gravemente.",
+    "synonyms": [
+      "arrasar"
+    ],
+    "example": {
+      "word": "devastar",
+      "text": "La tormenta pudo devastar el pueblo."
+    },
+    "exampleSynonym": {
+      "word": "arrasar",
+      "text": "La tormenta pudo arrasar el pueblo."
+    }
+  },
+  "develar-2": {
+    "definition": "Revelar algo que estaba oculto.",
+    "synonyms": [
+      "descubrir"
+    ],
+    "example": {
+      "word": "develar",
+      "text": "Quiso develar el secreto."
+    },
+    "exampleSynonym": {
+      "word": "descubrir",
+      "text": "Quiso descubrir el secreto."
+    }
+  },
+  "devengo-2": {
+    "definition": "Momento en que nace la obligación de pagar un impuesto.",
+    "synonyms": [
+      "nacimiento de la obligación tributaria"
+    ],
+    "example": {
+      "word": "devengo",
+      "text": "Anotó el devengo del impuesto."
+    },
+    "exampleSynonym": {
+      "word": "nacimiento de la obligación tributaria",
+      "text": "Anotó el nacimiento de la obligación tributaria."
+    }
+  },
+  "devenir-2": {
+    "definition": "Suceder o aparecer después. Este uso es poco frecuente.",
+    "synonyms": [
+      "sobrevenir"
+    ],
+    "example": {
+      "word": "devenir",
+      "text": "El texto dice que puede devenir un cambio."
+    },
+    "exampleSynonym": {
+      "word": "sobrevenir",
+      "text": "El texto dice que puede sobrevenir un cambio."
+    }
+  },
+  "devenir-3": {
+    "definition": "Proceso por el que algo cambia con el tiempo.",
+    "synonyms": [
+      "cambio continuo"
+    ],
+    "example": {
+      "word": "devenir",
+      "text": "Estudió el devenir de la sociedad."
+    },
+    "exampleSynonym": {
+      "word": "cambio continuo",
+      "text": "Estudió el cambio continuo de la sociedad."
+    }
+  },
+  "devolucion-2": {
+    "definition": "Dinero que Hacienda devuelve por un impuesto pagado de más.",
+    "synonyms": [
+      "reembolso de impuestos"
+    ],
+    "example": {
+      "word": "devolución tributaria",
+      "text": "Pidió la devolución tributaria."
+    },
+    "exampleSynonym": {
+      "word": "reembolso de impuestos",
+      "text": "Pidió el reembolso de impuestos."
+    }
+  },
+  "devonico-2": {
+    "definition": "Relacionado con el periodo geológico llamado Devónico.",
+    "synonyms": [
+      "del Devónico"
+    ],
+    "example": {
+      "word": "devónico",
+      "text": "Estudió un fósil devónico."
+    },
+    "exampleSynonym": {
+      "word": "del Devónico",
+      "text": "Estudió un fósil del Devónico."
+    }
+  },
+  "devorador-2": {
+    "definition": "Que consume algo por completo o causa gran destrucción.",
+    "synonyms": [
+      "destructor"
+    ],
+    "example": {
+      "word": "devorador",
+      "text": "Describió un fuego devorador."
+    },
+    "exampleSynonym": {
+      "word": "destructor",
+      "text": "Describió un fuego destructor."
+    }
+  },
+  "devorar-2": {
+    "definition": "Comer algo con mucha rapidez y ganas.",
+    "synonyms": [
+      "engullir"
+    ],
+    "example": {
+      "word": "devorar",
+      "text": "El niño empezó a devorar la sopa."
+    },
+    "exampleSynonym": {
+      "word": "engullir",
+      "text": "El niño empezó a engullir la sopa."
+    }
+  },
+  "devorar-3": {
+    "definition": "Destruir o consumir algo por completo.",
+    "synonyms": [
+      "consumir"
+    ],
+    "example": {
+      "word": "devorar",
+      "text": "El fuego llegó a devorar la casa."
+    },
+    "exampleSynonym": {
+      "word": "consumir",
+      "text": "El fuego llegó a consumir la casa."
+    }
+  },
+  "devorar-4": {
+    "definition": "Causar una pasión o un deseo un gran sufrimiento.",
+    "synonyms": [
+      "atormentar"
+    ],
+    "example": {
+      "word": "devorar",
+      "text": "La duda llegó a devorarle."
+    },
+    "exampleSynonym": {
+      "word": "atormentar",
+      "text": "La duda llegó a atormentarle."
+    }
+  },
+  "devorar-5": {
+    "definition": "Prestar atención intensa y constante a algo.",
+    "synonyms": [
+      "leer con pasión"
+    ],
+    "example": {
+      "word": "devorar",
+      "text": "Se puso a devorar la novela."
+    },
+    "exampleSynonym": {
+      "word": "leer con pasión",
+      "text": "Se puso a leer con pasión la novela."
+    }
+  },
+  "devoto-3": {
+    "definition": "Que siente gran afición o cariño por alguien o algo.",
+    "synonyms": [
+      "aficionado"
+    ],
+    "example": {
+      "word": "devoto",
+      "text": "Era un devoto del teatro."
+    },
+    "exampleSynonym": {
+      "word": "aficionado",
+      "text": "Era un aficionado al teatro."
+    }
+  },
+  "devoto-4": {
+    "definition": "Persona o santo por quien se siente devoción.",
+    "synonyms": [
+      "persona de devoción"
+    ],
+    "example": {
+      "word": "devoto",
+      "text": "El relato menciona a su devoto."
+    },
+    "exampleSynonym": {
+      "word": "persona de devoción",
+      "text": "El relato menciona a su persona de devoción."
+    }
+  },
+  "diezmar-2": {
+    "definition": "Causar muchas muertes en un grupo o región.",
+    "synonyms": [
+      "causar muchas muertes"
+    ],
+    "example": {
+      "word": "diezmar",
+      "text": "La enfermedad pudo diezmar la población."
+    },
+    "exampleSynonym": {
+      "word": "causar muchas muertes",
+      "text": "La enfermedad pudo causar muchas muertes en la población."
+    }
+  },
+  "diezmar-3": {
+    "definition": "Pagar a la Iglesia la décima parte de una producción.",
+    "synonyms": [
+      "pagar el diezmo"
+    ],
+    "example": {
+      "word": "diezmar",
+      "text": "Debían diezmar la cosecha."
+    },
+    "exampleSynonym": {
+      "word": "pagar el diezmo",
+      "text": "Debían pagar el diezmo de la cosecha."
+    }
+  },
+  "diezmar-4": {
+    "definition": "Castigar a una persona de cada diez entre un grupo de culpables.",
+    "synonyms": [
+      "castigar a una de cada diez"
+    ],
+    "example": {
+      "word": "diezmar",
+      "text": "El texto habla de diezmar al grupo."
+    },
+    "exampleSynonym": {
+      "word": "castigar a una de cada diez",
+      "text": "El texto habla de castigar a una de cada diez personas."
+    }
+  },
+  "dialectica-5": {
+    "definition": "Relación entre dos ideas o grupos opuestos.",
+    "synonyms": [
+      "relación de oposición"
+    ],
+    "example": {
+      "word": "dialéctica",
+      "text": "Estudió la dialéctica entre ambos grupos."
+    },
+    "exampleSynonym": {
+      "word": "relación de oposición",
+      "text": "Estudió la relación de oposición entre ambos grupos."
+    }
+  },
+  "dialectica-6": {
+    "definition": "En Platón, búsqueda de ideas mediante preguntas y respuestas.",
+    "synonyms": [
+      "diálogo filosófico"
+    ],
+    "example": {
+      "word": "dialéctica",
+      "text": "Leyó sobre la dialéctica de Platón."
+    },
+    "exampleSynonym": {
+      "word": "diálogo filosófico",
+      "text": "Leyó sobre el diálogo filosófico de Platón."
+    }
+  },
+  "dialectica-7": {
+    "definition": "En Hegel, cambio que reúne dos ideas contrarias en una nueva.",
+    "synonyms": [
+      "proceso de oposición y cambio"
+    ],
+    "example": {
+      "word": "dialéctica",
+      "text": "Estudió la dialéctica de Hegel."
+    },
+    "exampleSynonym": {
+      "word": "proceso de oposición y cambio",
+      "text": "Estudió ese proceso de oposición y cambio."
+    }
+  },
+  "dialectica-8": {
+    "definition": "Serie ordenada de verdades o teoremas científicos.",
+    "synonyms": [
+      "serie de teoremas"
+    ],
+    "example": {
+      "word": "dialéctica",
+      "text": "El texto cita una dialéctica."
+    },
+    "exampleSynonym": {
+      "word": "serie de teoremas",
+      "text": "El texto cita una serie de teoremas."
+    }
+  },
+  "dialectico-2": {
+    "definition": "Persona hábil para debatir y defender ideas.",
+    "synonyms": [
+      "buen argumentador"
+    ],
+    "example": {
+      "word": "dialéctico",
+      "text": "Escuchó al dialéctico."
+    },
+    "exampleSynonym": {
+      "word": "buen argumentador",
+      "text": "Escuchó al buen argumentador."
+    }
+  },
+  "dialisis-2": {
+    "definition": "Proceso que separa sustancias al pasar por una membrana.",
+    "synonyms": [
+      "separación por membrana"
+    ],
+    "example": {
+      "word": "diálisis",
+      "text": "Estudió la diálisis."
+    },
+    "exampleSynonym": {
+      "word": "separación por membrana",
+      "text": "Estudió la separación por membrana."
+    }
+  },
+  "dialogistico-2": {
+    "definition": "Escrito como una conversación.",
+    "synonyms": [
+      "dialogado"
+    ],
+    "example": {
+      "word": "dialogístico",
+      "text": "Leyó un texto dialogístico."
+    },
+    "exampleSynonym": {
+      "word": "dialogado",
+      "text": "Leyó un texto dialogado."
+    }
+  },
+  "diamante-4": {
+    "definition": "Palo de la baraja francesa con forma de rombo rojo.",
+    "synonyms": [
+      "palo de rombos"
+    ],
+    "example": {
+      "word": "diamante",
+      "text": "Sacó un diamante de la baraja."
+    },
+    "exampleSynonym": {
+      "word": "palo de rombos",
+      "text": "Sacó un naipe del palo de rombos."
+    }
+  },
+  "diarquia-2": {
+    "definition": "Gobierno compartido por dos personas o poderes.",
+    "synonyms": [
+      "gobierno de dos"
+    ],
+    "example": {
+      "word": "diarquía",
+      "text": "Estudió aquella diarquía."
+    },
+    "exampleSynonym": {
+      "word": "gobierno de dos",
+      "text": "Estudió aquel gobierno de dos."
+    }
+  },
+  "diarrea-2": {
+    "definition": "Confusión que dificulta pensar con claridad.",
+    "synonyms": [
+      "confusión mental"
+    ],
+    "example": {
+      "word": "diarrea mental",
+      "text": "Habló de una diarrea mental."
+    },
+    "exampleSynonym": {
+      "word": "confusión mental",
+      "text": "Habló de una confusión mental."
+    }
+  },
+  "diaspro-2": {
+    "definition": "Ágata verde con manchas rojas, llamada también heliotropo.",
+    "synonyms": [
+      "heliotropo"
+    ],
+    "example": {
+      "word": "diaspro sanguino",
+      "text": "Vio un diaspro sanguino."
+    },
+    "exampleSynonym": {
+      "word": "heliotropo",
+      "text": "Vio un heliotropo."
+    }
+  },
+  "diastratico-2": {
+    "definition": "Relacionado con las diferencias al hablar según el grupo social.",
+    "synonyms": [
+      "de diferencias sociales del habla"
+    ],
+    "example": {
+      "word": "diastrático",
+      "text": "Analizó un cambio diastrático."
+    },
+    "exampleSynonym": {
+      "word": "de diferencias sociales del habla",
+      "text": "Analizó un cambio de diferencias sociales del habla."
+    }
+  },
+  "diatesis-2": {
+    "definition": "En gramática, forma en que un verbo organiza sus participantes.",
+    "synonyms": [
+      "estructura verbal"
+    ],
+    "example": {
+      "word": "diátesis",
+      "text": "Estudió la diátesis."
+    },
+    "exampleSynonym": {
+      "word": "estructura verbal",
+      "text": "Estudió la estructura verbal."
+    }
+  },
+  "dibujo-2": {
+    "definition": "Proporción entre las partes de un objeto representado.",
+    "synonyms": [
+      "proporción"
+    ],
+    "example": {
+      "word": "dibujo",
+      "text": "Revisó el dibujo de la figura."
+    },
+    "exampleSynonym": {
+      "word": "proporción",
+      "text": "Revisó la proporción de la figura."
+    }
+  },
+  "dibujo-3": {
+    "definition": "Figura que adorna un encaje, bordado o tejido.",
+    "synonyms": [
+      "motivo decorativo"
+    ],
+    "example": {
+      "word": "dibujo",
+      "text": "Le gustó el dibujo del mantel."
+    },
+    "exampleSynonym": {
+      "word": "motivo decorativo",
+      "text": "Le gustó el motivo decorativo del mantel."
+    }
+  },
+  "dicotomia-2": {
+    "definition": "Pago que un médico daba a otro por recomendarle un paciente.",
+    "synonyms": [
+      "comisión médica"
+    ],
+    "example": {
+      "word": "dicotomía",
+      "text": "El texto critica la dicotomía."
+    },
+    "exampleSynonym": {
+      "word": "comisión médica",
+      "text": "El texto critica la comisión médica."
+    }
+  },
+  "dicotomia-3": {
+    "definition": "División de un tallo o rama en dos partes.",
+    "synonyms": [
+      "bifurcación"
+    ],
+    "example": {
+      "word": "dicotomía",
+      "text": "Observó la dicotomía del tallo."
+    },
+    "exampleSynonym": {
+      "word": "bifurcación",
+      "text": "Observó la bifurcación del tallo."
+    }
+  },
+  "dicotomia-4": {
+    "definition": "Método que divide un concepto en dos partes sucesivas.",
+    "synonyms": [
+      "división en dos"
+    ],
+    "example": {
+      "word": "dicotomía",
+      "text": "Aplicó la dicotomía al concepto."
+    },
+    "exampleSynonym": {
+      "word": "división en dos",
+      "text": "Aplicó la división en dos al concepto."
+    }
+  },
+  "dictar-2": {
+    "definition": "Dar una clase o una conferencia.",
+    "synonyms": [
+      "impartir"
+    ],
+    "example": {
+      "word": "dictar",
+      "text": "Fue a dictar una clase."
+    },
+    "exampleSynonym": {
+      "word": "impartir",
+      "text": "Fue a impartir una clase."
+    }
+  },
+  "didactica-2": {
+    "definition": "Métodos y técnicas para enseñar.",
+    "synonyms": [
+      "enseñanza"
+    ],
+    "example": {
+      "word": "didáctica",
+      "text": "Estudió la didáctica."
+    },
+    "exampleSynonym": {
+      "word": "enseñanza",
+      "text": "Estudió los métodos de enseñanza."
+    }
+  },
+  "didactismo-2": {
+    "definition": "Intención de enseñar algo, sobre todo en una obra.",
+    "synonyms": [
+      "afán de enseñar"
+    ],
+    "example": {
+      "word": "didactismo",
+      "text": "Criticó el didactismo de la novela."
+    },
+    "exampleSynonym": {
+      "word": "afán de enseñar",
+      "text": "Criticó el afán de enseñar de la novela."
+    }
+  },
+  "didascalia-2": {
+    "definition": "Enseñanza o instrucción que se da a otras personas.",
+    "synonyms": [
+      "instrucción"
+    ],
+    "example": {
+      "word": "didascalia",
+      "text": "Leyó la didascalia."
+    },
+    "exampleSynonym": {
+      "word": "instrucción",
+      "text": "Leyó la instrucción."
+    }
+  },
+  "didascalia-3": {
+    "definition": "Registro antiguo de obras teatrales griegas, sus fechas y premios.",
+    "synonyms": [
+      "registro teatral"
+    ],
+    "example": {
+      "word": "didascalia",
+      "text": "Consultó una didascalia."
+    },
+    "exampleSynonym": {
+      "word": "registro teatral",
+      "text": "Consultó un registro teatral."
+    }
+  },
+  "dieciseisavo-2": {
+    "definition": "Formato de libro de doce a quince centímetros de alto.",
+    "synonyms": [
+      "formato pequeño"
+    ],
+    "example": {
+      "word": "dieciseisavo",
+      "text": "El catálogo indica un dieciseisavo."
+    },
+    "exampleSynonym": {
+      "word": "formato pequeño",
+      "text": "El catálogo indica un formato pequeño."
+    }
+  },
+  "heterodoxia-2": {
+    "definition": "Creencia que se aparta de lo aceptado por un grupo.",
+    "synonyms": [
+      "creencia disidente"
+    ],
+    "example": {
+      "word": "heterodoxia",
+      "text": "Estudió su heterodoxia."
+    },
+    "exampleSynonym": {
+      "word": "creencia disidente",
+      "text": "Estudió su creencia disidente."
+    }
+  },
+  "diegesis-2": {
+    "definition": "Desarrollo de los hechos contados en una obra.",
+    "synonyms": [
+      "relato de los hechos"
+    ],
+    "example": {
+      "word": "diégesis",
+      "text": "Analizó la diégesis de la película."
+    },
+    "exampleSynonym": {
+      "word": "relato de los hechos",
+      "text": "Analizó el relato de los hechos de la película."
+    }
+  },
+  "heuristica-2": {
+    "definition": "Método para hallar soluciones probando ideas y reglas.",
+    "synonyms": [
+      "método de búsqueda"
+    ],
+    "example": {
+      "word": "heurística",
+      "text": "Aplicó una heurística."
+    },
+    "exampleSynonym": {
+      "word": "método de búsqueda",
+      "text": "Aplicó un método de búsqueda."
+    }
+  },
+  "dietetica-2": {
+    "definition": "Relacionado con la dieta o la alimentación.",
+    "synonyms": [
+      "de alimentación"
+    ],
+    "example": {
+      "word": "dietética",
+      "text": "Consultó una guía dietética."
+    },
+    "exampleSynonym": {
+      "word": "de alimentación",
+      "text": "Consultó una guía de alimentación."
+    }
+  },
+  "hibernar-2": {
+    "definition": "Dejar de estar activo durante un tiempo.",
+    "synonyms": [
+      "quedar inactivo"
+    ],
+    "example": {
+      "word": "hibernar",
+      "text": "El proyecto puede hibernar."
+    },
+    "exampleSynonym": {
+      "word": "quedar inactivo",
+      "text": "El proyecto puede quedar inactivo."
+    }
+  },
+  "diestro-2": {
+    "definition": "Hábil y con experiencia en un arte u oficio.",
+    "synonyms": [
+      "habilidoso"
+    ],
+    "example": {
+      "word": "diestro",
+      "text": "Era un artesano diestro."
+    },
+    "exampleSynonym": {
+      "word": "habilidoso",
+      "text": "Era un artesano habilidoso."
+    }
+  },
+  "diestro-3": {
+    "definition": "Que resuelve asuntos con cuidado y habilidad.",
+    "synonyms": [
+      "hábil"
+    ],
+    "example": {
+      "word": "diestro",
+      "text": "Era un negociador diestro."
+    },
+    "exampleSynonym": {
+      "word": "hábil",
+      "text": "Era un negociador hábil."
+    }
+  },
+  "diezmo-2": {
+    "definition": "Contribución antigua a la Iglesia de la décima parte de los frutos.",
+    "synonyms": [
+      "contribución a la Iglesia"
+    ],
+    "example": {
+      "word": "diezmo",
+      "text": "Pagaban el diezmo de la cosecha."
+    },
+    "exampleSynonym": {
+      "word": "contribución a la Iglesia",
+      "text": "Pagaban la contribución a la Iglesia."
+    }
+  },
+  "difamar-2": {
+    "definition": "Hacer que algo parezca de poco valor.",
+    "synonyms": [
+      "desacreditar"
+    ],
+    "example": {
+      "word": "difamar",
+      "text": "Quiso difamar aquella obra."
+    },
+    "exampleSynonym": {
+      "word": "desacreditar",
+      "text": "Quiso desacreditar aquella obra."
+    }
+  }
+}
