@@ -1,0 +1,1402 @@
+{
+  "autorradio": {
+    "definition": "Radio instalada en un automóvil.",
+    "synonyms": [
+      "radio de automóvil"
+    ],
+    "example": {
+      "word": "autorradio",
+      "text": "Encendió la autorradio."
+    },
+    "exampleSynonym": {
+      "word": "radio de automóvil",
+      "text": "Encendió la radio de automóvil."
+    }
+  },
+  "autosugestion": {
+    "definition": "Influencia que una persona ejerce sobre sus propios pensamientos.",
+    "synonyms": [
+      "sugestión propia"
+    ],
+    "example": {
+      "word": "autosugestión",
+      "text": "Estudió la autosugestión."
+    },
+    "exampleSynonym": {
+      "word": "sugestión propia",
+      "text": "Estudió la sugestión propia."
+    }
+  },
+  "avalentar": {
+    "definition": "Dar ánimo a una persona.",
+    "synonyms": [
+      "alentar"
+    ],
+    "example": {
+      "word": "avalentar",
+      "text": "Quiso avalentar al equipo."
+    },
+    "exampleSynonym": {
+      "word": "alentar",
+      "text": "Quiso alentar al equipo."
+    }
+  },
+  "avantal": {
+    "definition": "Delantal que protege la ropa del polvo y la suciedad.",
+    "synonyms": [
+      "delantal"
+    ],
+    "example": {
+      "word": "avantal",
+      "text": "Se puso el avantal."
+    },
+    "exampleSynonym": {
+      "word": "delantal",
+      "text": "Se puso el delantal."
+    }
+  },
+  "avellanador": {
+    "definition": "Herramienta que ensancha la entrada de un agujero.",
+    "synonyms": [
+      "broca de avellanar"
+    ],
+    "example": {
+      "word": "avellanador",
+      "text": "Usó un avellanador en la pieza."
+    },
+    "exampleSynonym": {
+      "word": "broca de avellanar",
+      "text": "Usó una broca de avellanar en la pieza."
+    }
+  },
+  "avilantez": {
+    "definition": "Valor para afrontar situaciones difíciles.",
+    "synonyms": [
+      "arrojo"
+    ],
+    "example": {
+      "word": "avilantez",
+      "text": "Mostró avilantez ante el reto."
+    },
+    "exampleSynonym": {
+      "word": "arrojo",
+      "text": "Mostró arrojo ante el reto."
+    }
+  },
+  "axial": {
+    "definition": "Relacionado con un eje o situado a su alrededor.",
+    "synonyms": [
+      "relativo al eje"
+    ],
+    "example": {
+      "word": "axial",
+      "text": "Estudió el movimiento axial."
+    },
+    "exampleSynonym": {
+      "word": "relativo al eje",
+      "text": "Estudió el movimiento relativo al eje."
+    }
+  },
+  "axil": {
+    "definition": "Ángulo donde una hoja o rama se une al tallo.",
+    "synonyms": [
+      "ángulo de unión de la hoja"
+    ],
+    "example": {
+      "word": "axil",
+      "text": "Observó el axil de la hoja."
+    },
+    "exampleSynonym": {
+      "word": "ángulo de unión de la hoja",
+      "text": "Observó el ángulo de unión de la hoja."
+    }
+  },
+  "azucarillo": {
+    "definition": "Terrón pequeño de azúcar.",
+    "synonyms": [
+      "terrón de azúcar"
+    ],
+    "example": {
+      "word": "azucarillo",
+      "text": "Puso un azucarillo en el café."
+    },
+    "exampleSynonym": {
+      "word": "terrón de azúcar",
+      "text": "Puso un terrón de azúcar en el café."
+    }
+  },
+  "badiana": {
+    "definition": "Especia con forma de estrella usada para dar sabor.",
+    "synonyms": [
+      "anís estrellado"
+    ],
+    "example": {
+      "word": "badiana",
+      "text": "Añadió badiana al postre."
+    },
+    "exampleSynonym": {
+      "word": "anís estrellado",
+      "text": "Añadió anís estrellado al postre."
+    }
+  },
+  "badilejo": {
+    "definition": "Herramienta plana para extender yeso o cemento.",
+    "synonyms": [
+      "palustre"
+    ],
+    "example": {
+      "word": "badilejo",
+      "text": "Extendió el yeso con el badilejo."
+    },
+    "exampleSynonym": {
+      "word": "palustre",
+      "text": "Extendió el yeso con el palustre."
+    }
+  },
+  "bailio": {
+    "definition": "Funcionario que administraba un distrito en la Edad Media.",
+    "synonyms": [
+      "administrador de distrito"
+    ],
+    "example": {
+      "word": "bailío",
+      "text": "El libro menciona al bailío."
+    },
+    "exampleSynonym": {
+      "word": "administrador de distrito",
+      "text": "El libro menciona al administrador de distrito."
+    }
+  },
+  "bajamano": {
+    "definition": "A escondidas. Se usa en la frase «a bajamano».",
+    "synonyms": [
+      "a escondidas"
+    ],
+    "example": {
+      "word": "bajamano",
+      "text": "Lo hizo a bajamano."
+    },
+    "exampleSynonym": {
+      "word": "a escondidas",
+      "text": "Lo hizo a escondidas."
+    }
+  },
+  "bajete": {
+    "definition": "Persona de baja estatura.",
+    "synonyms": [
+      "bajito"
+    ],
+    "example": {
+      "word": "bajete",
+      "text": "Lo llamaban bajete."
+    },
+    "exampleSynonym": {
+      "word": "bajito",
+      "text": "Lo llamaban bajito."
+    }
+  },
+  "balconera": {
+    "definition": "Barandilla que rodea un balcón.",
+    "synonyms": [
+      "barandilla de balcón"
+    ],
+    "example": {
+      "word": "balconera",
+      "text": "Pintó la balconera."
+    },
+    "exampleSynonym": {
+      "word": "barandilla de balcón",
+      "text": "Pintó la barandilla de balcón."
+    }
+  },
+  "banasto": {
+    "definition": "Cesta grande con asas, hecha normalmente de mimbre.",
+    "synonyms": [
+      "canasto"
+    ],
+    "example": {
+      "word": "banasto",
+      "text": "Llenó el banasto de fruta."
+    },
+    "exampleSynonym": {
+      "word": "canasto",
+      "text": "Llenó el canasto de fruta."
+    }
+  },
+  "baquelita": {
+    "definition": "Plástico duro que resiste el calor.",
+    "synonyms": [
+      "plástico resistente al calor"
+    ],
+    "example": {
+      "word": "baquelita",
+      "text": "La caja es de baquelita."
+    },
+    "exampleSynonym": {
+      "word": "plástico resistente al calor",
+      "text": "La caja es de plástico resistente al calor."
+    }
+  },
+  "baratillo": {
+    "definition": "Mercado donde se venden objetos baratos o usados.",
+    "synonyms": [
+      "mercadillo"
+    ],
+    "example": {
+      "word": "baratillo",
+      "text": "Compró libros en el baratillo."
+    },
+    "exampleSynonym": {
+      "word": "mercadillo",
+      "text": "Compró libros en el mercadillo."
+    }
+  },
+  "barbilucio": {
+    "definition": "Hombre joven que presume de su aspecto.",
+    "synonyms": [
+      "joven presumido"
+    ],
+    "example": {
+      "word": "barbilucio",
+      "text": "Lo describió como un barbilucio."
+    },
+    "exampleSynonym": {
+      "word": "joven presumido",
+      "text": "Lo describió como un joven presumido."
+    }
+  },
+  "barbullar": {
+    "definition": "Hablar deprisa y de forma confusa.",
+    "synonyms": [
+      "farfullar"
+    ],
+    "example": {
+      "word": "barbullar",
+      "text": "Empezó a barbullar su respuesta."
+    },
+    "exampleSynonym": {
+      "word": "farfullar",
+      "text": "Empezó a farfullar su respuesta."
+    }
+  },
+  "barisfera": {
+    "definition": "Parte central de la Tierra, en la terminología geológica antigua.",
+    "synonyms": [
+      "núcleo terrestre"
+    ],
+    "example": {
+      "word": "barisfera",
+      "text": "El texto menciona la barisfera."
+    },
+    "exampleSynonym": {
+      "word": "núcleo terrestre",
+      "text": "El texto menciona el núcleo terrestre."
+    }
+  },
+  "barnacla": {
+    "definition": "Ganso silvestre de regiones frías.",
+    "synonyms": [
+      "ganso silvestre"
+    ],
+    "example": {
+      "word": "barnacla",
+      "text": "Vieron una barnacla en la costa."
+    },
+    "exampleSynonym": {
+      "word": "ganso silvestre",
+      "text": "Vieron un ganso silvestre en la costa."
+    }
+  },
+  "batiboleo": {
+    "definition": "Ruido de golpes o choques repetidos.",
+    "synonyms": [
+      "golpeteo"
+    ],
+    "example": {
+      "word": "batiboleo",
+      "text": "Se oía un batiboleo en el patio."
+    },
+    "exampleSynonym": {
+      "word": "golpeteo",
+      "text": "Se oía un golpeteo en el patio."
+    }
+  },
+  "bebercio": {
+    "definition": "Consumo abundante de bebidas alcohólicas.",
+    "synonyms": [
+      "consumo de alcohol"
+    ],
+    "example": {
+      "word": "bebercio",
+      "text": "La fiesta acabó en un bebercio."
+    },
+    "exampleSynonym": {
+      "word": "consumo de alcohol",
+      "text": "La fiesta acabó en un consumo de alcohol."
+    }
+  },
+  "becuadro": {
+    "definition": "Signo musical que devuelve una nota a su sonido natural.",
+    "synonyms": [
+      "signo natural"
+    ],
+    "example": {
+      "word": "becuadro",
+      "text": "El músico leyó el becuadro."
+    },
+    "exampleSynonym": {
+      "word": "signo natural",
+      "text": "El músico leyó el signo natural."
+    }
+  },
+  "behetria": {
+    "definition": "Población medieval que podía elegir a su señor.",
+    "synonyms": [
+      "comunidad medieval libre"
+    ],
+    "example": {
+      "word": "behetría",
+      "text": "Estudiaron la behetría."
+    },
+    "exampleSynonym": {
+      "word": "comunidad medieval libre",
+      "text": "Estudiaron la comunidad medieval libre."
+    }
+  },
+  "berrar": {
+    "definition": "Gritar con una voz muy fuerte.",
+    "synonyms": [
+      "vociferar"
+    ],
+    "example": {
+      "word": "berrar",
+      "text": "Dejó de berrar en la sala."
+    },
+    "exampleSynonym": {
+      "word": "vociferar",
+      "text": "Dejó de vociferar en la sala."
+    }
+  },
+  "besamanos": {
+    "definition": "Acto formal en que una autoridad recibe saludos.",
+    "synonyms": [
+      "acto protocolario"
+    ],
+    "example": {
+      "word": "besamanos",
+      "text": "Asistió al besamanos."
+    },
+    "exampleSynonym": {
+      "word": "acto protocolario",
+      "text": "Asistió al acto protocolario."
+    }
+  },
+  "besamel": {
+    "definition": "Salsa blanca hecha con harina y leche.",
+    "synonyms": [
+      "salsa blanca"
+    ],
+    "example": {
+      "word": "besamel",
+      "text": "Preparó besamel para la pasta."
+    },
+    "exampleSynonym": {
+      "word": "salsa blanca",
+      "text": "Preparó salsa blanca para la pasta."
+    }
+  },
+  "bezote": {
+    "definition": "Adorno que algunos pueblos indígenas americanos llevaban en el labio.",
+    "synonyms": [
+      "adorno labial"
+    ],
+    "example": {
+      "word": "bezote",
+      "text": "El museo muestra un bezote."
+    },
+    "exampleSynonym": {
+      "word": "adorno labial",
+      "text": "El museo muestra un adorno labial."
+    }
+  },
+  "bicampeonato": {
+    "definition": "Título que un equipo gana por segunda vez.",
+    "synonyms": [
+      "segundo campeonato"
+    ],
+    "example": {
+      "word": "bicampeonato",
+      "text": "El equipo celebró el bicampeonato."
+    },
+    "exampleSynonym": {
+      "word": "segundo campeonato",
+      "text": "El equipo celebró su segundo campeonato."
+    }
+  },
+  "bicorne": {
+    "definition": "Sombrero de dos picos.",
+    "synonyms": [
+      "sombrero de dos picos"
+    ],
+    "example": {
+      "word": "bicorne",
+      "text": "Llevaba un bicorne."
+    },
+    "exampleSynonym": {
+      "word": "sombrero de dos picos",
+      "text": "Llevaba un sombrero de dos picos."
+    }
+  },
+  "bicromia": {
+    "definition": "Impresión que usa dos colores.",
+    "synonyms": [
+      "impresión a dos tintas"
+    ],
+    "example": {
+      "word": "bicromía",
+      "text": "La portada está hecha en bicromía."
+    },
+    "exampleSynonym": {
+      "word": "impresión a dos tintas",
+      "text": "La portada usa una impresión a dos tintas."
+    }
+  },
+  "billetear": {
+    "definition": "Emitir billetes de banco.",
+    "synonyms": [
+      "emitir billetes"
+    ],
+    "example": {
+      "word": "billetear",
+      "text": "El banco empezó a billetear."
+    },
+    "exampleSynonym": {
+      "word": "emitir billetes",
+      "text": "El banco empezó a emitir billetes."
+    }
+  },
+  "bioxido": {
+    "definition": "Óxido con dos átomos de oxígeno por molécula.",
+    "synonyms": [
+      "dióxido"
+    ],
+    "example": {
+      "word": "bióxido",
+      "text": "Estudió el bióxido de carbono."
+    },
+    "exampleSynonym": {
+      "word": "dióxido",
+      "text": "Estudió el dióxido de carbono."
+    }
+  },
+  "biscote": {
+    "definition": "Rebanada de pan tostada hasta quedar seca y crujiente.",
+    "synonyms": [
+      "pan tostado seco"
+    ],
+    "example": {
+      "word": "biscote",
+      "text": "Comió un biscote."
+    },
+    "exampleSynonym": {
+      "word": "pan tostado seco",
+      "text": "Comió pan tostado seco."
+    }
+  },
+  "blanchete": {
+    "definition": "Variedad de pan blanco.",
+    "synonyms": [
+      "pan blanco"
+    ],
+    "example": {
+      "word": "blanchete",
+      "text": "Compró blanchete en la tienda."
+    },
+    "exampleSynonym": {
+      "word": "pan blanco",
+      "text": "Compró pan blanco en la tienda."
+    }
+  },
+  "blenorrea": {
+    "definition": "Salida continua de mucosidad por una membrana inflamada.",
+    "synonyms": [
+      "flujo de mucosidad"
+    ],
+    "example": {
+      "word": "blenorrea",
+      "text": "El informe menciona blenorrea."
+    },
+    "exampleSynonym": {
+      "word": "flujo de mucosidad",
+      "text": "El informe menciona un flujo de mucosidad."
+    }
+  },
+  "bocadilleria": {
+    "definition": "Local donde se preparan y venden bocadillos.",
+    "synonyms": [
+      "tienda de bocadillos"
+    ],
+    "example": {
+      "word": "bocadillería",
+      "text": "Comieron en la bocadillería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de bocadillos",
+      "text": "Comieron en la tienda de bocadillos."
+    }
+  },
+  "bocamanga": {
+    "definition": "Abertura de la manga por donde pasa la mano.",
+    "synonyms": [
+      "abertura de la manga"
+    ],
+    "example": {
+      "word": "bocamanga",
+      "text": "Cosió la bocamanga."
+    },
+    "exampleSynonym": {
+      "word": "abertura de la manga",
+      "text": "Cosió la abertura de la manga."
+    }
+  },
+  "bombasi": {
+    "definition": "Tela gruesa de algodón.",
+    "synonyms": [
+      "fustán"
+    ],
+    "example": {
+      "word": "bombasí",
+      "text": "La tela es de bombasí."
+    },
+    "exampleSynonym": {
+      "word": "fustán",
+      "text": "La tela es de fustán."
+    }
+  },
+  "bombe": {
+    "definition": "Curvado hacia fuera.",
+    "synonyms": [
+      "convexa"
+    ],
+    "example": {
+      "word": "bombé",
+      "text": "El cristal tiene forma bombé."
+    },
+    "exampleSynonym": {
+      "word": "convexa",
+      "text": "El cristal tiene forma convexa."
+    }
+  },
+  "bonobus": {
+    "definition": "Tarjeta que permite hacer varios viajes en autobús.",
+    "synonyms": [
+      "abono de autobús"
+    ],
+    "example": {
+      "word": "bonobús",
+      "text": "Recargó el bonobús."
+    },
+    "exampleSynonym": {
+      "word": "abono de autobús",
+      "text": "Recargó el abono de autobús."
+    }
+  },
+  "boquera": {
+    "definition": "Abertura en una pared o superficie.",
+    "synonyms": [
+      "abertura"
+    ],
+    "example": {
+      "word": "boquera",
+      "text": "Tapó la boquera de la pared."
+    },
+    "exampleSynonym": {
+      "word": "abertura",
+      "text": "Tapó la abertura de la pared."
+    }
+  },
+  "borbollonear": {
+    "definition": "Hervir formando burbujas grandes.",
+    "synonyms": [
+      "borbotear"
+    ],
+    "example": {
+      "word": "borbollonear",
+      "text": "El agua empezó a borbollonear."
+    },
+    "exampleSynonym": {
+      "word": "borbotear",
+      "text": "El agua empezó a borbotear."
+    }
+  },
+  "borreguismo": {
+    "definition": "Costumbre de seguir a otros sin cuestionar sus decisiones.",
+    "synonyms": [
+      "seguimiento acrítico"
+    ],
+    "example": {
+      "word": "borreguismo",
+      "text": "Criticó el borreguismo del grupo."
+    },
+    "exampleSynonym": {
+      "word": "seguimiento acrítico",
+      "text": "Criticó el seguimiento acrítico de otros por el grupo."
+    }
+  },
+  "botafumeiro": {
+    "definition": "Incensario muy grande usado en algunas iglesias.",
+    "synonyms": [
+      "incensario grande"
+    ],
+    "example": {
+      "word": "botafumeiro",
+      "text": "Vieron el botafumeiro de la iglesia."
+    },
+    "exampleSynonym": {
+      "word": "incensario grande",
+      "text": "Vieron el incensario grande de la iglesia."
+    }
+  },
+  "botina": {
+    "definition": "Calzado que cubre algo más que el tobillo.",
+    "synonyms": [
+      "bota corta"
+    ],
+    "example": {
+      "word": "botina",
+      "text": "Se puso una botina."
+    },
+    "exampleSynonym": {
+      "word": "bota corta",
+      "text": "Se puso una bota corta."
+    }
+  },
+  "boutade": {
+    "definition": "Comentario llamativo que busca sorprender.",
+    "synonyms": [
+      "ocurrencia"
+    ],
+    "example": {
+      "word": "boutade",
+      "text": "Respondió con una boutade."
+    },
+    "exampleSynonym": {
+      "word": "ocurrencia",
+      "text": "Respondió con una ocurrencia."
+    }
+  },
+  "bozalear": {
+    "definition": "Impedir que alguien hable o exprese su opinión.",
+    "synonyms": [
+      "silenciar"
+    ],
+    "example": {
+      "word": "bozalear",
+      "text": "Intentaron bozalear al portavoz."
+    },
+    "exampleSynonym": {
+      "word": "silenciar",
+      "text": "Intentaron silenciar al portavoz."
+    }
+  },
+  "brahman": {
+    "definition": "Persona de la casta sacerdotal más alta del hinduismo.",
+    "synonyms": [
+      "miembro de la casta sacerdotal"
+    ],
+    "example": {
+      "word": "brahmán",
+      "text": "El relato habla de un brahmán."
+    },
+    "exampleSynonym": {
+      "word": "miembro de la casta sacerdotal",
+      "text": "El relato habla de un miembro de la casta sacerdotal."
+    }
+  },
+  "brandada": {
+    "definition": "Plato cremoso de bacalao, aceite y ajo.",
+    "synonyms": [
+      "crema de bacalao"
+    ],
+    "example": {
+      "word": "brandada",
+      "text": "Preparó una brandada."
+    },
+    "exampleSynonym": {
+      "word": "crema de bacalao",
+      "text": "Preparó una crema de bacalao."
+    }
+  },
+  "brollar": {
+    "definition": "Salir o brotar en abundancia.",
+    "synonyms": [
+      "brotar"
+    ],
+    "example": {
+      "word": "brollar",
+      "text": "El agua empezó a brollar."
+    },
+    "exampleSynonym": {
+      "word": "brotar",
+      "text": "El agua empezó a brotar."
+    }
+  },
+  "brumar": {
+    "definition": "Causar mucha presión o preocupación a alguien.",
+    "synonyms": [
+      "abrumar"
+    ],
+    "example": {
+      "word": "brumar",
+      "text": "Los problemas lo empezaron a brumar."
+    },
+    "exampleSynonym": {
+      "word": "abrumar",
+      "text": "Los problemas lo empezaron a abrumar."
+    }
+  },
+  "burche": {
+    "definition": "Torre fortificada.",
+    "synonyms": [
+      "torreón"
+    ],
+    "example": {
+      "word": "burche",
+      "text": "Visitaron el burche."
+    },
+    "exampleSynonym": {
+      "word": "torreón",
+      "text": "Visitaron el torreón."
+    }
+  },
+  "bushido": {
+    "definition": "Código de honor tradicional de los samuráis.",
+    "synonyms": [
+      "código samurái"
+    ],
+    "example": {
+      "word": "bushido",
+      "text": "Leyó sobre el bushido."
+    },
+    "exampleSynonym": {
+      "word": "código samurái",
+      "text": "Leyó sobre el código samurái."
+    }
+  },
+  "cabanuelas": {
+    "definition": "Predicciones populares del tiempo anual basadas en ciertos días.",
+    "synonyms": [
+      "predicciones populares del tiempo"
+    ],
+    "example": {
+      "word": "cabañuelas",
+      "text": "Habló de las cabañuelas."
+    },
+    "exampleSynonym": {
+      "word": "predicciones populares del tiempo",
+      "text": "Habló de las predicciones populares del tiempo."
+    }
+  },
+  "cabezonada": {
+    "definition": "Acción que alguien insiste en hacer por terquedad.",
+    "synonyms": [
+      "acto de terquedad"
+    ],
+    "example": {
+      "word": "cabezonada",
+      "text": "Fue una cabezonada suya."
+    },
+    "exampleSynonym": {
+      "word": "acto de terquedad",
+      "text": "Fue un acto de terquedad suyo."
+    }
+  },
+  "cabio": {
+    "definition": "Listón que cruza las vigas de un suelo o techo.",
+    "synonyms": [
+      "travesaño"
+    ],
+    "example": {
+      "word": "cabio",
+      "text": "Cambió un cabio del techo."
+    },
+    "exampleSynonym": {
+      "word": "travesaño",
+      "text": "Cambió un travesaño del techo."
+    }
+  },
+  "cachiza": {
+    "definition": "Trozo pequeño que queda al romper algo. Se usa a menudo en plural.",
+    "synonyms": [
+      "fragmento"
+    ],
+    "example": {
+      "word": "cachiza",
+      "text": "Recogió las cachizas del vaso."
+    },
+    "exampleSynonym": {
+      "word": "fragmento",
+      "text": "Recogió los fragmentos del vaso."
+    }
+  },
+  "cacosmia": {
+    "definition": "Percepción de un olor desagradable.",
+    "synonyms": [
+      "olor desagradable"
+    ],
+    "example": {
+      "word": "cacosmia",
+      "text": "Consultó por la cacosmia."
+    },
+    "exampleSynonym": {
+      "word": "olor desagradable",
+      "text": "Consultó por ese olor desagradable."
+    }
+  },
+  "cainismo": {
+    "definition": "Crueldad entre personas que deberían apoyarse.",
+    "synonyms": [
+      "odio entre hermanos"
+    ],
+    "example": {
+      "word": "cainismo",
+      "text": "El libro trata del cainismo."
+    },
+    "exampleSynonym": {
+      "word": "odio entre hermanos",
+      "text": "El libro trata del odio entre hermanos."
+    }
+  },
+  "caique": {
+    "definition": "Barca ligera usada en el Mediterráneo.",
+    "synonyms": [
+      "barca ligera"
+    ],
+    "example": {
+      "word": "caique",
+      "text": "Llegó en un caique."
+    },
+    "exampleSynonym": {
+      "word": "barca ligera",
+      "text": "Llegó en una barca ligera."
+    }
+  },
+  "caladera": {
+    "definition": "Recipiente para cocinar al fuego.",
+    "synonyms": [
+      "olla"
+    ],
+    "example": {
+      "word": "caladera",
+      "text": "Puso la caladera al fuego."
+    },
+    "exampleSynonym": {
+      "word": "olla",
+      "text": "Puso la olla al fuego."
+    }
+  },
+  "calcano": {
+    "definition": "Parte posterior del pie.",
+    "synonyms": [
+      "talón"
+    ],
+    "example": {
+      "word": "calcaño",
+      "text": "Se golpeó el calcaño."
+    },
+    "exampleSynonym": {
+      "word": "talón",
+      "text": "Se golpeó el talón."
+    }
+  },
+  "calceo": {
+    "definition": "Calzado alto y cerrado de los antiguos romanos.",
+    "synonyms": [
+      "calzado romano"
+    ],
+    "example": {
+      "word": "cálceo",
+      "text": "El museo muestra un cálceo."
+    },
+    "exampleSynonym": {
+      "word": "calzado romano",
+      "text": "El museo muestra un calzado romano."
+    }
+  },
+  "calceton": {
+    "definition": "Calcetín grueso.",
+    "synonyms": [
+      "calcetín grueso"
+    ],
+    "example": {
+      "word": "calcetón",
+      "text": "Se puso un calcetón."
+    },
+    "exampleSynonym": {
+      "word": "calcetín grueso",
+      "text": "Se puso un calcetín grueso."
+    }
+  },
+  "calvatrueno": {
+    "definition": "Zona sin pelo que cubre casi toda la cabeza.",
+    "synonyms": [
+      "calva grande"
+    ],
+    "example": {
+      "word": "calvatrueno",
+      "text": "Se burló de su calvatrueno."
+    },
+    "exampleSynonym": {
+      "word": "calva grande",
+      "text": "Se burló de su calva grande."
+    }
+  },
+  "calvorota": {
+    "definition": "Persona calva. Se dice en tono humorístico en España.",
+    "synonyms": [
+      "calvo"
+    ],
+    "example": {
+      "word": "calvorota",
+      "text": "Lo llamó calvorota."
+    },
+    "exampleSynonym": {
+      "word": "calvo",
+      "text": "Lo llamó calvo."
+    }
+  },
+  "cambaleo": {
+    "definition": "Movimiento inestable de una persona o cosa.",
+    "synonyms": [
+      "vaivén"
+    ],
+    "example": {
+      "word": "cambaleo",
+      "text": "Notó el cambaleo de la silla."
+    },
+    "exampleSynonym": {
+      "word": "vaivén",
+      "text": "Notó el vaivén de la silla."
+    }
+  },
+  "camineria": {
+    "definition": "Conjunto de caminos de una zona.",
+    "synonyms": [
+      "red de caminos"
+    ],
+    "example": {
+      "word": "caminería",
+      "text": "Estudió la caminería local."
+    },
+    "exampleSynonym": {
+      "word": "red de caminos",
+      "text": "Estudió la red de caminos local."
+    }
+  },
+  "campechaneria": {
+    "definition": "Carácter alegre, franco y sencillo.",
+    "synonyms": [
+      "naturalidad"
+    ],
+    "example": {
+      "word": "campechanería",
+      "text": "Lo recibió con campechanería."
+    },
+    "exampleSynonym": {
+      "word": "naturalidad",
+      "text": "Lo recibió con naturalidad."
+    }
+  },
+  "canaladura": {
+    "definition": "Conducto que lleva agua de un lugar a otro.",
+    "synonyms": [
+      "canalización"
+    ],
+    "example": {
+      "word": "canaladura",
+      "text": "Revisaron la canaladura."
+    },
+    "exampleSynonym": {
+      "word": "canalización",
+      "text": "Revisaron la canalización."
+    }
+  },
+  "candelada": {
+    "definition": "Hoguera grande al aire libre.",
+    "synonyms": [
+      "hoguera"
+    ],
+    "example": {
+      "word": "candelada",
+      "text": "Encendieron una candelada."
+    },
+    "exampleSynonym": {
+      "word": "hoguera",
+      "text": "Encendieron una hoguera."
+    }
+  },
+  "cangro": {
+    "definition": "Cáncer. Se usa en Andalucía, Guatemala y México.",
+    "synonyms": [
+      "cáncer"
+    ],
+    "example": {
+      "word": "cangro",
+      "text": "El texto antiguo menciona el cangro."
+    },
+    "exampleSynonym": {
+      "word": "cáncer",
+      "text": "El texto antiguo menciona el cáncer."
+    }
+  },
+  "cantarrana": {
+    "definition": "Baile popular español.",
+    "synonyms": [
+      "baile tradicional"
+    ],
+    "example": {
+      "word": "cantarrana",
+      "text": "Bailaron la cantarrana."
+    },
+    "exampleSynonym": {
+      "word": "baile tradicional",
+      "text": "Bailaron un baile tradicional."
+    }
+  },
+  "cantico": {
+    "definition": "Canción de alabanza, sobre todo a Dios.",
+    "synonyms": [
+      "himno"
+    ],
+    "example": {
+      "word": "cántico",
+      "text": "Entonaron un cántico."
+    },
+    "exampleSynonym": {
+      "word": "himno",
+      "text": "Entonaron un himno."
+    }
+  },
+  "cantilena": {
+    "definition": "Melodía o frase que se repite de forma monótona.",
+    "synonyms": [
+      "repetición monótona"
+    ],
+    "example": {
+      "word": "cantilena",
+      "text": "Se cansó de oír la cantilena."
+    },
+    "exampleSynonym": {
+      "word": "repetición monótona",
+      "text": "Se cansó de oír la repetición monótona."
+    }
+  },
+  "capitone": {
+    "definition": "Tapizado con botones hundidos que forman un dibujo acolchado.",
+    "synonyms": [
+      "tapizado con botones"
+    ],
+    "example": {
+      "word": "capitoné",
+      "text": "Eligió un sofá de capitoné."
+    },
+    "exampleSynonym": {
+      "word": "tapizado con botones",
+      "text": "Eligió un sofá con tapizado con botones."
+    }
+  },
+  "capotar": {
+    "definition": "Fracasar por completo.",
+    "synonyms": [
+      "fracasar"
+    ],
+    "example": {
+      "word": "capotar",
+      "text": "El proyecto empezó a capotar."
+    },
+    "exampleSynonym": {
+      "word": "fracasar",
+      "text": "El proyecto empezó a fracasar."
+    }
+  },
+  "caraita": {
+    "definition": "Persona judía que sigue la Biblia y rechaza la tradición rabínica.",
+    "synonyms": [
+      "judío caraíta"
+    ],
+    "example": {
+      "word": "caraíta",
+      "text": "El relato presenta a un caraíta."
+    },
+    "exampleSynonym": {
+      "word": "judío caraíta",
+      "text": "El relato presenta a un judío caraíta."
+    }
+  },
+  "caravasar": {
+    "definition": "Posada donde descansaban las caravanas.",
+    "synonyms": [
+      "albergue de caravanas"
+    ],
+    "example": {
+      "word": "caravasar",
+      "text": "Llegaron al caravasar."
+    },
+    "exampleSynonym": {
+      "word": "albergue de caravanas",
+      "text": "Llegaron al albergue de caravanas."
+    }
+  },
+  "carbonilla": {
+    "definition": "Residuo negro y ligero que queda al quemar carbón.",
+    "synonyms": [
+      "residuo de carbón"
+    ],
+    "example": {
+      "word": "carbonilla",
+      "text": "Recogió la carbonilla."
+    },
+    "exampleSynonym": {
+      "word": "residuo de carbón",
+      "text": "Recogió el residuo de carbón."
+    }
+  },
+  "cardiocirugia": {
+    "definition": "Cirugía que trata enfermedades del corazón.",
+    "synonyms": [
+      "cirugía cardíaca"
+    ],
+    "example": {
+      "word": "cardiocirugía",
+      "text": "Estudia cardiocirugía."
+    },
+    "exampleSynonym": {
+      "word": "cirugía cardíaca",
+      "text": "Estudia cirugía cardíaca."
+    }
+  },
+  "cardiograma": {
+    "definition": "Gráfico que muestra la actividad del corazón.",
+    "synonyms": [
+      "registro cardíaco"
+    ],
+    "example": {
+      "word": "cardiograma",
+      "text": "Revisó el cardiograma."
+    },
+    "exampleSynonym": {
+      "word": "registro cardíaco",
+      "text": "Revisó el registro cardíaco."
+    }
+  },
+  "cardume": {
+    "definition": "Grupo numeroso de peces que nadan juntos.",
+    "synonyms": [
+      "cardumen"
+    ],
+    "example": {
+      "word": "cardume",
+      "text": "Vieron un cardume."
+    },
+    "exampleSynonym": {
+      "word": "cardumen",
+      "text": "Vieron un cardumen."
+    }
+  },
+  "cargadilla": {
+    "definition": "Aumento de una deuda por los intereses acumulados.",
+    "synonyms": [
+      "aumento de intereses"
+    ],
+    "example": {
+      "word": "cargadilla",
+      "text": "La deuda creció por la cargadilla."
+    },
+    "exampleSynonym": {
+      "word": "aumento de intereses",
+      "text": "La deuda creció por el aumento de intereses."
+    }
+  },
+  "carnecilla": {
+    "definition": "Bulto pequeño de carne que sobresale del cuerpo.",
+    "synonyms": [
+      "pequeña carnosidad"
+    ],
+    "example": {
+      "word": "carnecilla",
+      "text": "Observó una carnecilla en la piel."
+    },
+    "exampleSynonym": {
+      "word": "pequeña carnosidad",
+      "text": "Observó una pequeña carnosidad en la piel."
+    }
+  },
+  "carrillada": {
+    "definition": "Carne de la mejilla, sobre todo del cerdo.",
+    "synonyms": [
+      "carrillo de cerdo"
+    ],
+    "example": {
+      "word": "carrillada",
+      "text": "Pidió carrillada de cerdo."
+    },
+    "exampleSynonym": {
+      "word": "carrillo de cerdo",
+      "text": "Pidió carrillo de cerdo."
+    }
+  },
+  "carrocin": {
+    "definition": "Carruaje pequeño y ligero tirado por caballos.",
+    "synonyms": [
+      "carruaje ligero"
+    ],
+    "example": {
+      "word": "carrocín",
+      "text": "Llegó en un carrocín."
+    },
+    "exampleSynonym": {
+      "word": "carruaje ligero",
+      "text": "Llegó en un carruaje ligero."
+    }
+  },
+  "carteleria": {
+    "definition": "Diseño y elaboración de carteles.",
+    "synonyms": [
+      "diseño de carteles"
+    ],
+    "example": {
+      "word": "cartelería",
+      "text": "Estudia cartelería."
+    },
+    "exampleSynonym": {
+      "word": "diseño de carteles",
+      "text": "Estudia diseño de carteles."
+    }
+  },
+  "casida": {
+    "definition": "Poema árabe o persa cuyos versos mantienen una misma rima.",
+    "synonyms": [
+      "poema de rima única"
+    ],
+    "example": {
+      "word": "casida",
+      "text": "Leyó una casida."
+    },
+    "exampleSynonym": {
+      "word": "poema de rima única",
+      "text": "Leyó un poema de rima única."
+    }
+  },
+  "castanetazo": {
+    "definition": "Golpe de castañuelas que produce un sonido seco.",
+    "synonyms": [
+      "golpe de castañuelas"
+    ],
+    "example": {
+      "word": "castañetazo",
+      "text": "Se oyó un castañetazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de castañuelas",
+      "text": "Se oyó un golpe de castañuelas."
+    }
+  },
+  "castillete": {
+    "definition": "Estructura pequeña que sirve de soporte.",
+    "synonyms": [
+      "armazón"
+    ],
+    "example": {
+      "word": "castillete",
+      "text": "Revisaron el castillete."
+    },
+    "exampleSynonym": {
+      "word": "armazón",
+      "text": "Revisaron el armazón."
+    }
+  },
+  "catalectico": {
+    "definition": "Dicho de un verso al que le falta una sílaba al final.",
+    "synonyms": [
+      "verso incompleto"
+    ],
+    "example": {
+      "word": "cataléctico",
+      "text": "Leyó un verso cataléctico."
+    },
+    "exampleSynonym": {
+      "word": "verso incompleto",
+      "text": "Leyó un verso incompleto."
+    }
+  },
+  "categorizar": {
+    "definition": "Agrupar cosas según sus características.",
+    "synonyms": [
+      "clasificar"
+    ],
+    "example": {
+      "word": "categorizar",
+      "text": "Van a categorizar los libros."
+    },
+    "exampleSynonym": {
+      "word": "clasificar",
+      "text": "Van a clasificar los libros."
+    }
+  },
+  "celdilla": {
+    "definition": "Espacio pequeño, como uno de los de un panal.",
+    "synonyms": [
+      "cavidad pequeña"
+    ],
+    "example": {
+      "word": "celdilla",
+      "text": "Observó una celdilla del panal."
+    },
+    "exampleSynonym": {
+      "word": "cavidad pequeña",
+      "text": "Observó una cavidad pequeña del panal."
+    }
+  },
+  "cencha": {
+    "definition": "Barra donde se apoyan los pies en una cama o butaca.",
+    "synonyms": [
+      "travesaño"
+    ],
+    "example": {
+      "word": "cencha",
+      "text": "Apoyó los pies en la cencha."
+    },
+    "exampleSynonym": {
+      "word": "travesaño",
+      "text": "Apoyó los pies en el travesaño."
+    }
+  },
+  "cenestesia": {
+    "definition": "Sensación general del estado del propio cuerpo.",
+    "synonyms": [
+      "sensación corporal interna"
+    ],
+    "example": {
+      "word": "cenestesia",
+      "text": "Estudió la cenestesia."
+    },
+    "exampleSynonym": {
+      "word": "sensación corporal interna",
+      "text": "Estudió la sensación corporal interna."
+    }
+  },
+  "certitud": {
+    "definition": "Seguridad de que algo es cierto.",
+    "synonyms": [
+      "certeza"
+    ],
+    "example": {
+      "word": "certitud",
+      "text": "Habló con certitud."
+    },
+    "exampleSynonym": {
+      "word": "certeza",
+      "text": "Habló con certeza."
+    }
+  }
+}
