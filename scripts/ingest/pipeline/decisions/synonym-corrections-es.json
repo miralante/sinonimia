@@ -254997,9 +254997,7 @@
   },
   {
     "entry": "pozo-bache",
-    "remove": [
-      "hoyanco"
-    ],
+    "remove": [],
     "set": {}
   },
   {
