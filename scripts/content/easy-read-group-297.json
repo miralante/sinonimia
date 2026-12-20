@@ -1,0 +1,1402 @@
+{
+  "fisible": {
+    "definition": "Dicho de un núcleo atómico que puede dividirse en otros menores.",
+    "synonyms": [
+      "que puede dividirse"
+    ],
+    "example": {
+      "word": "fisible",
+      "text": "El libro describe un núcleo fisible."
+    },
+    "exampleSynonym": {
+      "word": "que puede dividirse",
+      "text": "El libro describe un núcleo que puede dividirse."
+    }
+  },
+  "fisionar": {
+    "definition": "Dividir un núcleo atómico en otros más pequeños.",
+    "synonyms": [
+      "dividir un núcleo"
+    ],
+    "example": {
+      "word": "fisionar",
+      "text": "El texto explica qué significa fisionar."
+    },
+    "exampleSynonym": {
+      "word": "dividir un núcleo",
+      "text": "El texto explica qué significa dividir un núcleo."
+    }
+  },
+  "grapo": {
+    "definition": "Miembro del grupo terrorista español llamado GRAPO.",
+    "synonyms": [
+      "miembro del GRAPO"
+    ],
+    "example": {
+      "word": "grapo",
+      "text": "El libro menciona a un grapo."
+    },
+    "exampleSynonym": {
+      "word": "miembro del GRAPO",
+      "text": "El libro menciona a un miembro del GRAPO."
+    }
+  },
+  "guerrillero": {
+    "definition": "Relacionado con una guerrilla o sus miembros.",
+    "synonyms": [
+      "de la guerrilla"
+    ],
+    "example": {
+      "word": "guerrillero",
+      "text": "El relato describe al grupo guerrillero."
+    },
+    "exampleSynonym": {
+      "word": "de la guerrilla",
+      "text": "El relato describe al grupo de la guerrilla."
+    }
+  },
+  "irradiador": {
+    "definition": "Aparato que emite radiación.",
+    "synonyms": [
+      "aparato que emite radiación"
+    ],
+    "example": {
+      "word": "irradiador",
+      "text": "El museo muestra un irradiador."
+    },
+    "exampleSynonym": {
+      "word": "aparato que emite radiación",
+      "text": "El museo muestra un aparato que emite radiación."
+    }
+  },
+  "inseminar": {
+    "definition": "Introducir espermatozoides para facilitar la fecundación.",
+    "synonyms": [
+      "facilitar la fecundación"
+    ],
+    "example": {
+      "word": "inseminar",
+      "text": "El texto explica qué significa inseminar."
+    },
+    "exampleSynonym": {
+      "word": "facilitar la fecundación",
+      "text": "El texto explica cómo se usa facilitar la fecundación."
+    }
+  },
+  "joyo": {
+    "definition": "Sustancia dañina que puede entrar en el cuerpo.",
+    "synonyms": [
+      "sustancia dañina"
+    ],
+    "example": {
+      "word": "joyo",
+      "text": "El libro antiguo menciona el joyo."
+    },
+    "exampleSynonym": {
+      "word": "sustancia dañina",
+      "text": "El libro antiguo menciona una sustancia dañina."
+    }
+  },
+  "miquelete": {
+    "definition": "Miembro de una antigua milicia de Guipúzcoa.",
+    "synonyms": [
+      "miembro de la milicia"
+    ],
+    "example": {
+      "word": "miquelete",
+      "text": "El relato menciona a un miquelete."
+    },
+    "exampleSynonym": {
+      "word": "miembro de la milicia",
+      "text": "El relato menciona a un miembro de la milicia."
+    }
+  },
+  "diestro-4": {
+    "definition": "Torero que torea a pie.",
+    "synonyms": [
+      "torero de a pie"
+    ],
+    "example": {
+      "word": "diestro",
+      "text": "El diestro saludó al público."
+    },
+    "exampleSynonym": {
+      "word": "torero de a pie",
+      "text": "El torero de a pie saludó al público."
+    }
+  },
+  "efectivo-unidad-militar": {
+    "definition": "Número de personas que forman una unidad militar.",
+    "synonyms": [
+      "número de miembros"
+    ],
+    "example": {
+      "word": "efectivo",
+      "text": "El informe indica el efectivo de la unidad."
+    },
+    "exampleSynonym": {
+      "word": "número de miembros",
+      "text": "El informe indica el número de miembros de la unidad."
+    }
+  },
+  "efectivo-tropas": {
+    "definition": "Conjunto de fuerzas bajo un mismo mando.",
+    "synonyms": [
+      "conjunto de fuerzas"
+    ],
+    "example": {
+      "word": "efectivo",
+      "text": "El informe describe el efectivo disponible."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de fuerzas",
+      "text": "El informe describe el conjunto de fuerzas disponible."
+    }
+  },
+  "elongar-bioquimica": {
+    "definition": "Añadir unidades a una cadena de moléculas.",
+    "synonyms": [
+      "alargar una cadena"
+    ],
+    "example": {
+      "word": "elongar",
+      "text": "El texto explica qué significa elongar una cadena."
+    },
+    "exampleSynonym": {
+      "word": "alargar una cadena",
+      "text": "El texto explica qué significa alargar una cadena."
+    }
+  },
+  "embargo-comercial": {
+    "definition": "Prohibición oficial de comerciar con un país o producto.",
+    "synonyms": [
+      "prohibición comercial"
+    ],
+    "example": {
+      "word": "embargo",
+      "text": "El país anunció un embargo comercial."
+    },
+    "exampleSynonym": {
+      "word": "prohibición comercial",
+      "text": "El país anunció una prohibición comercial."
+    }
+  },
+  "encarnizarse-atacar": {
+    "definition": "Atacar con mucha violencia o insistencia.",
+    "synonyms": [
+      "atacar con violencia"
+    ],
+    "example": {
+      "word": "encarnizaron",
+      "text": "El relato dice que se encarnizaron con él."
+    },
+    "exampleSynonym": {
+      "word": "atacar con violencia",
+      "text": "El relato dice que decidieron atacar con violencia."
+    }
+  },
+  "round2380-ensangrentar-cruelty": {
+    "definition": "Tratar con crueldad y causar daño grave.",
+    "synonyms": [
+      "tratar con crueldad"
+    ],
+    "example": {
+      "word": "ensangrentar",
+      "text": "El texto cita la palabra ensangrentar."
+    },
+    "exampleSynonym": {
+      "word": "tratar con crueldad",
+      "text": "El texto habla de tratar con crueldad."
+    }
+  },
+  "round2395-entortar-injure-eye": {
+    "definition": "Hacer que alguien pierda la visión de un ojo.",
+    "synonyms": [
+      "dejar tuerto"
+    ],
+    "example": {
+      "word": "entortar",
+      "text": "El libro antiguo usa entortar."
+    },
+    "exampleSynonym": {
+      "word": "dejar tuerto",
+      "text": "El libro antiguo habla de dejar tuerto."
+    }
+  },
+  "round2471-escoriar": {
+    "definition": "Raspar o arrancar parte de la piel.",
+    "synonyms": [
+      "raspar la piel"
+    ],
+    "example": {
+      "word": "escoriar",
+      "text": "El médico explicó qué significa escoriar."
+    },
+    "exampleSynonym": {
+      "word": "raspar la piel",
+      "text": "El médico explicó qué significa raspar la piel."
+    }
+  },
+  "round2490-esnifada-dose": {
+    "definition": "Cantidad de droga que se aspira por la nariz de una vez.",
+    "synonyms": [
+      "dosis aspirada"
+    ],
+    "example": {
+      "word": "esnifada",
+      "text": "El relato menciona una esnifada."
+    },
+    "exampleSynonym": {
+      "word": "dosis aspirada",
+      "text": "El relato menciona una dosis aspirada."
+    }
+  },
+  "round2492-espadon-figurative": {
+    "definition": "Gobernante o militar con mucho poder autoritario.",
+    "synonyms": [
+      "gobernante autoritario"
+    ],
+    "example": {
+      "word": "espadón",
+      "text": "El ensayo llama espadón al gobernante."
+    },
+    "exampleSynonym": {
+      "word": "gobernante autoritario",
+      "text": "El ensayo llama gobernante autoritario al personaje."
+    }
+  },
+  "round2560-estropear-injury": {
+    "definition": "Causar daño físico a alguien o a un animal.",
+    "synonyms": [
+      "hacer daño físico"
+    ],
+    "example": {
+      "word": "estropear",
+      "text": "El relato usa la palabra estropear."
+    },
+    "exampleSynonym": {
+      "word": "hacer daño físico",
+      "text": "El relato habla de hacer daño físico."
+    }
+  },
+  "round2720-forzar-capture": {
+    "definition": "Conquistar un lugar usando la fuerza.",
+    "synonyms": [
+      "tomar por la fuerza"
+    ],
+    "example": {
+      "word": "forzar",
+      "text": "El libro habla de forzar la plaza."
+    },
+    "exampleSynonym": {
+      "word": "tomar por la fuerza",
+      "text": "El libro habla de tomar por la fuerza la plaza."
+    }
+  },
+  "round2720-forzar-sexual-assault": {
+    "definition": "Agredir sexualmente a alguien sin su consentimiento.",
+    "synonyms": [
+      "agredir sexualmente"
+    ],
+    "example": {
+      "word": "forzar",
+      "text": "El relato usa el verbo forzar."
+    },
+    "exampleSynonym": {
+      "word": "agredir sexualmente",
+      "text": "El relato habla de agredir sexualmente."
+    }
+  },
+  "round2757-fulminar-kill-lightning": {
+    "definition": "Matar o herir con un rayo.",
+    "synonyms": [
+      "herir con un rayo"
+    ],
+    "example": {
+      "word": "fulminó",
+      "text": "El relato dice que un rayo lo fulminó."
+    },
+    "exampleSynonym": {
+      "word": "herir con un rayo",
+      "text": "El relato habla de herir con un rayo."
+    }
+  },
+  "round2827-genocida-person": {
+    "definition": "Persona que comete un genocidio.",
+    "synonyms": [
+      "responsable de genocidio"
+    ],
+    "example": {
+      "word": "genocida",
+      "text": "El tribunal condenó al genocida."
+    },
+    "exampleSynonym": {
+      "word": "responsable de genocidio",
+      "text": "El tribunal condenó al responsable de genocidio."
+    }
+  },
+  "round2916-guerrilla-tactic": {
+    "definition": "Lucha de grupos pequeños que atacan por sorpresa.",
+    "synonyms": [
+      "lucha de guerrillas"
+    ],
+    "example": {
+      "word": "guerrilla",
+      "text": "El libro estudia la guerrilla."
+    },
+    "exampleSynonym": {
+      "word": "lucha de guerrillas",
+      "text": "El libro estudia la lucha de guerrillas."
+    }
+  },
+  "round2916-guerrillero-person": {
+    "definition": "Persona que combate como parte de una guerrilla.",
+    "synonyms": [
+      "miembro de una guerrilla"
+    ],
+    "example": {
+      "word": "guerrillero",
+      "text": "El relato menciona al guerrillero."
+    },
+    "exampleSynonym": {
+      "word": "miembro de una guerrilla",
+      "text": "El relato menciona al miembro de una guerrilla."
+    }
+  },
+  "round3129-inflar-beat": {
+    "definition": "Golpear a alguien muchas veces.",
+    "synonyms": [
+      "dar una paliza"
+    ],
+    "example": {
+      "word": "inflar",
+      "text": "El cuento usa el verbo inflar."
+    },
+    "exampleSynonym": {
+      "word": "dar una paliza",
+      "text": "El cuento habla de dar una paliza."
+    }
+  },
+  "round3190-invasor-organismo": {
+    "definition": "Organismo que entra en otro y puede dañarlo.",
+    "synonyms": [
+      "organismo dañino"
+    ],
+    "example": {
+      "word": "invasor",
+      "text": "El texto describe al invasor."
+    },
+    "exampleSynonym": {
+      "word": "organismo dañino",
+      "text": "El texto describe al organismo dañino."
+    }
+  },
+  "round3253-jornada-military": {
+    "definition": "Expedición militar.",
+    "synonyms": [
+      "expedición militar"
+    ],
+    "example": {
+      "word": "jornada",
+      "text": "El libro describe la jornada del ejército."
+    },
+    "exampleSynonym": {
+      "word": "expedición militar",
+      "text": "El libro describe la expedición militar del ejército."
+    }
+  },
+  "round3365-linternazo-object": {
+    "definition": "Golpe dado con un objeto.",
+    "synonyms": [
+      "golpe con un objeto"
+    ],
+    "example": {
+      "word": "linternazo",
+      "text": "El cuento menciona un linternazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe con un objeto",
+      "text": "El cuento menciona un golpe con un objeto."
+    }
+  },
+  "round3467-manosear-sexual": {
+    "definition": "Tocar a alguien varias veces con intención sexual.",
+    "synonyms": [
+      "tocar sexualmente"
+    ],
+    "example": {
+      "word": "manosear",
+      "text": "El relato usa el verbo manosear."
+    },
+    "exampleSynonym": {
+      "word": "tocar sexualmente",
+      "text": "El relato habla de tocar sexualmente."
+    }
+  },
+  "round3489-mariscal-cavalry": {
+    "definition": "Antiguo militar encargado de alojar a los jinetes.",
+    "synonyms": [
+      "militar encargado del alojamiento"
+    ],
+    "example": {
+      "word": "mariscal",
+      "text": "El libro menciona al mariscal."
+    },
+    "exampleSynonym": {
+      "word": "militar encargado del alojamiento",
+      "text": "El libro menciona al militar encargado del alojamiento."
+    }
+  },
+  "round3506-masturbar-other": {
+    "definition": "Tocar los genitales de otra persona para darle placer.",
+    "synonyms": [
+      "dar placer sexual"
+    ],
+    "example": {
+      "word": "masturbar",
+      "text": "El texto explica qué significa masturbar a alguien."
+    },
+    "exampleSynonym": {
+      "word": "dar placer sexual",
+      "text": "El texto explica qué significa dar placer sexual a alguien."
+    }
+  },
+  "round3508-matador-killer": {
+    "definition": "Persona que mata a otra.",
+    "synonyms": [
+      "persona que mata"
+    ],
+    "example": {
+      "word": "matador",
+      "text": "El relato menciona al matador."
+    },
+    "exampleSynonym": {
+      "word": "persona que mata",
+      "text": "El relato menciona a la persona que mata."
+    }
+  },
+  "round3512-maton-hired-killer": {
+    "definition": "Persona que amenaza o mata a otra por dinero.",
+    "synonyms": [
+      "matón a sueldo"
+    ],
+    "example": {
+      "word": "matón",
+      "text": "El cuento menciona a un matón."
+    },
+    "exampleSynonym": {
+      "word": "matón a sueldo",
+      "text": "El cuento menciona a un matón a sueldo."
+    }
+  },
+  "round3512-maton-bodyguard": {
+    "definition": "Persona contratada para proteger a otra de ataques.",
+    "synonyms": [
+      "guardaespaldas"
+    ],
+    "example": {
+      "word": "matón",
+      "text": "El relato presenta a su matón."
+    },
+    "exampleSynonym": {
+      "word": "guardaespaldas",
+      "text": "El relato presenta a su guardaespaldas."
+    }
+  },
+  "round3548-meneo-golpes": {
+    "definition": "Paliza o serie de golpes.",
+    "synonyms": [
+      "paliza"
+    ],
+    "example": {
+      "word": "meneo",
+      "text": "El cuento menciona un meneo."
+    },
+    "exampleSynonym": {
+      "word": "paliza",
+      "text": "El cuento menciona una paliza."
+    }
+  },
+  "milicia-2": {
+    "definition": "Preparación de soldados para la guerra.",
+    "synonyms": [
+      "preparación militar"
+    ],
+    "example": {
+      "word": "milicia",
+      "text": "El libro estudia la milicia antigua."
+    },
+    "exampleSynonym": {
+      "word": "preparación militar",
+      "text": "El libro estudia la preparación militar antigua."
+    }
+  },
+  "milicia-3": {
+    "definition": "Grupo de soldados o combatientes.",
+    "synonyms": [
+      "grupo de combatientes"
+    ],
+    "example": {
+      "word": "milicia",
+      "text": "La milicia llegó al pueblo."
+    },
+    "exampleSynonym": {
+      "word": "grupo de combatientes",
+      "text": "El grupo de combatientes llegó al pueblo."
+    }
+  },
+  "militar-3": {
+    "definition": "Ejercer la profesión de soldado.",
+    "synonyms": [
+      "ser militar"
+    ],
+    "example": {
+      "word": "militar",
+      "text": "El personaje decidió militar en el ejército."
+    },
+    "exampleSynonym": {
+      "word": "ser militar",
+      "text": "El personaje decidió ser militar en el ejército."
+    }
+  },
+  "militarismo-3": {
+    "definition": "Política que da gran importancia al poder militar.",
+    "synonyms": [
+      "política militarista"
+    ],
+    "example": {
+      "word": "militarismo",
+      "text": "El ensayo critica el militarismo."
+    },
+    "exampleSynonym": {
+      "word": "política militarista",
+      "text": "El ensayo critica la política militarista."
+    }
+  },
+  "militarizar-2": {
+    "definition": "Someter a personas a la disciplina militar.",
+    "synonyms": [
+      "dar disciplina militar"
+    ],
+    "example": {
+      "word": "militarizar",
+      "text": "El texto habla de militarizar el grupo."
+    },
+    "exampleSynonym": {
+      "word": "dar disciplina militar",
+      "text": "El texto habla de dar disciplina militar al grupo."
+    }
+  },
+  "montonero-2": {
+    "definition": "Hombre que provoca una pelea mientras otros lo rodean.",
+    "synonyms": [
+      "provocador"
+    ],
+    "example": {
+      "word": "montonero",
+      "text": "El cuento menciona al montonero."
+    },
+    "exampleSynonym": {
+      "word": "provocador",
+      "text": "El cuento menciona al provocador."
+    }
+  },
+  "mosquetazo-3": {
+    "definition": "Ruido fuerte parecido al de un disparo.",
+    "synonyms": [
+      "estallido fuerte"
+    ],
+    "example": {
+      "word": "mosquetazo",
+      "text": "Se oyó un mosquetazo a lo lejos."
+    },
+    "exampleSynonym": {
+      "word": "estallido fuerte",
+      "text": "Se oyó un estallido fuerte a lo lejos."
+    }
+  },
+  "operacional-military": {
+    "definition": "Dicho de una unidad militar que está lista para actuar.",
+    "synonyms": [
+      "lista para actuar"
+    ],
+    "example": {
+      "word": "operacional",
+      "text": "La unidad está operacional."
+    },
+    "exampleSynonym": {
+      "word": "lista para actuar",
+      "text": "La unidad está lista para actuar."
+    }
+  },
+  "pangermanismo-imperialist": {
+    "definition": "Doctrina que defiende la unión y superioridad de los pueblos germánicos.",
+    "synonyms": [
+      "doctrina de unión germánica"
+    ],
+    "example": {
+      "word": "pangermanismo",
+      "text": "El ensayo estudia el pangermanismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina de unión germánica",
+      "text": "El ensayo estudia esa doctrina de unión germánica."
+    }
+  },
+  "papirotazo-2": {
+    "definition": "Golpe dado generalmente en la cabeza.",
+    "synonyms": [
+      "golpe en la cabeza"
+    ],
+    "example": {
+      "word": "papirotazo",
+      "text": "El relato menciona un papirotazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe en la cabeza",
+      "text": "El relato menciona un golpe en la cabeza."
+    }
+  },
+  "paramilitar-2": {
+    "definition": "Persona que pertenece a un grupo armado parecido al ejército.",
+    "synonyms": [
+      "miembro de un grupo paramilitar"
+    ],
+    "example": {
+      "word": "paramilitar",
+      "text": "El relato menciona a un paramilitar."
+    },
+    "exampleSynonym": {
+      "word": "miembro de un grupo paramilitar",
+      "text": "El relato menciona a un miembro de un grupo paramilitar."
+    }
+  },
+  "pasaportar-3": {
+    "definition": "Dar muerte a una persona.",
+    "synonyms": [
+      "matar"
+    ],
+    "example": {
+      "word": "pasaportar",
+      "text": "El cuento usa pasaportar con ese sentido."
+    },
+    "exampleSynonym": {
+      "word": "matar",
+      "text": "El cuento usa matar con ese sentido."
+    }
+  },
+  "rebato-3": {
+    "definition": "Ataque repentino contra el enemigo.",
+    "synonyms": [
+      "ataque repentino"
+    ],
+    "example": {
+      "word": "rebato",
+      "text": "El libro narra un rebato."
+    },
+    "exampleSynonym": {
+      "word": "ataque repentino",
+      "text": "El libro narra un ataque repentino."
+    }
+  },
+  "rechazar-2": {
+    "definition": "Resistir un ataque y hacer retroceder al enemigo.",
+    "synonyms": [
+      "hacer retroceder"
+    ],
+    "example": {
+      "word": "rechazar",
+      "text": "El relato dice que lograron rechazar al enemigo."
+    },
+    "exampleSynonym": {
+      "word": "hacer retroceder",
+      "text": "El relato dice que lograron hacer retroceder al enemigo."
+    }
+  },
+  "tallon-bounty": {
+    "definition": "Dinero ofrecido para conseguir una captura.",
+    "synonyms": [
+      "recompensa"
+    ],
+    "example": {
+      "word": "tallón",
+      "text": "El relato anuncia un tallón."
+    },
+    "exampleSynonym": {
+      "word": "recompensa",
+      "text": "El relato anuncia una recompensa."
+    }
+  },
+  "tridente-symbol-of-a-sea-god-or-other-figure": {
+    "definition": "Símbolo de tres puntas asociado a dioses del mar.",
+    "synonyms": [
+      "símbolo de tres puntas"
+    ],
+    "example": {
+      "word": "tridente",
+      "text": "La estatua lleva un tridente."
+    },
+    "exampleSynonym": {
+      "word": "símbolo de tres puntas",
+      "text": "La estatua lleva un símbolo de tres puntas."
+    }
+  },
+  "vigilia-turno-de-guardia-militar": {
+    "definition": "Turno nocturno de guardia en el servicio militar.",
+    "synonyms": [
+      "guardia nocturna"
+    ],
+    "example": {
+      "word": "vigilia",
+      "text": "Le tocó la vigilia al soldado."
+    },
+    "exampleSynonym": {
+      "word": "guardia nocturna",
+      "text": "Le tocó la guardia nocturna al soldado."
+    }
+  },
+  "trena-soldiers-belt-or-sash-1368": {
+    "definition": "Banda trenzada que los soldados usaban como cinturón.",
+    "synonyms": [
+      "cinturón trenzado"
+    ],
+    "example": {
+      "word": "trena",
+      "text": "El museo muestra una trena."
+    },
+    "exampleSynonym": {
+      "word": "cinturón trenzado",
+      "text": "El museo muestra un cinturón trenzado."
+    }
+  },
+  "bausan-straw-combatant-effigy-1385": {
+    "definition": "Figura de paja vestida para parecer un combatiente.",
+    "synonyms": [
+      "figura de paja"
+    ],
+    "example": {
+      "word": "bausán",
+      "text": "El museo describe un bausán."
+    },
+    "exampleSynonym": {
+      "word": "figura de paja",
+      "text": "El museo describe una figura de paja."
+    }
+  },
+  "tocon-lascivious-touching-person-1388": {
+    "definition": "Persona que toca a otros con intención sexual.",
+    "synonyms": [
+      "persona que manosea"
+    ],
+    "example": {
+      "word": "tocón",
+      "text": "El cuento usa la palabra tocón."
+    },
+    "exampleSynonym": {
+      "word": "persona que manosea",
+      "text": "El cuento habla de una persona que manosea."
+    }
+  },
+  "torera-1575-3": {
+    "definition": "Chaqueta corta y ceñida de estilo taurino.",
+    "synonyms": [
+      "chaqueta corta"
+    ],
+    "example": {
+      "word": "torera",
+      "text": "Compró una torera roja."
+    },
+    "exampleSynonym": {
+      "word": "chaqueta corta",
+      "text": "Compró una chaqueta corta roja."
+    }
+  },
+  "revolera-pase-toreo": {
+    "definition": "Pase en que el torero gira el capote sobre su cabeza.",
+    "synonyms": [
+      "pase taurino"
+    ],
+    "example": {
+      "word": "revolera",
+      "text": "El relato menciona una revolera."
+    },
+    "exampleSynonym": {
+      "word": "pase taurino",
+      "text": "El relato menciona un pase taurino."
+    }
+  },
+  "asamblea-reunion-tropas": {
+    "definition": "Reunión de tropas para recibir instrucción o prepararse.",
+    "synonyms": [
+      "reunión de tropas"
+    ],
+    "example": {
+      "word": "asamblea",
+      "text": "La asamblea empezó temprano."
+    },
+    "exampleSynonym": {
+      "word": "reunión de tropas",
+      "text": "La reunión de tropas empezó temprano."
+    }
+  },
+  "asamblea-toque-reunion-tropa": {
+    "definition": "Señal que ordena reunirse a los soldados.",
+    "synonyms": [
+      "señal de reunión"
+    ],
+    "example": {
+      "word": "asamblea",
+      "text": "Se oyó la asamblea al amanecer."
+    },
+    "exampleSynonym": {
+      "word": "señal de reunión",
+      "text": "Se oyó la señal de reunión al amanecer."
+    }
+  },
+  "satiro-hombre-lujurioso": {
+    "definition": "Hombre al que se atribuye un deseo sexual excesivo.",
+    "synonyms": [
+      "hombre muy lascivo"
+    ],
+    "example": {
+      "word": "sátiro",
+      "text": "El cuento llama sátiro al personaje."
+    },
+    "exampleSynonym": {
+      "word": "hombre muy lascivo",
+      "text": "El cuento llama hombre muy lascivo al personaje."
+    }
+  },
+  "bujarron": {
+    "definition": "Insulto ofensivo usado en España para ciertos hombres homosexuales.",
+    "synonyms": [
+      "insulto ofensivo"
+    ],
+    "example": {
+      "word": "bujarrón",
+      "text": "El texto cita la palabra bujarrón."
+    },
+    "exampleSynonym": {
+      "word": "insulto ofensivo",
+      "text": "El texto cita ese insulto ofensivo."
+    }
+  },
+  "calatravo": {
+    "definition": "Miembro de la antigua orden militar de Calatrava.",
+    "synonyms": [
+      "miembro de Calatrava"
+    ],
+    "example": {
+      "word": "calatravo",
+      "text": "El libro menciona a un calatravo."
+    },
+    "exampleSynonym": {
+      "word": "miembro de Calatrava",
+      "text": "El libro menciona a un miembro de Calatrava."
+    }
+  },
+  "campeador": {
+    "definition": "Guerrero conocido por sus grandes hazañas.",
+    "synonyms": [
+      "guerrero destacado"
+    ],
+    "example": {
+      "word": "Campeador",
+      "text": "El Cid recibió el nombre de Campeador."
+    },
+    "exampleSynonym": {
+      "word": "guerrero destacado",
+      "text": "El Cid fue un guerrero destacado."
+    }
+  },
+  "cabestrar": {
+    "definition": "Poner un cabestro a un animal.",
+    "synonyms": [
+      "poner un cabestro"
+    ],
+    "example": {
+      "word": "cabestrar",
+      "text": "El texto menciona cabestrar al caballo."
+    },
+    "exampleSynonym": {
+      "word": "poner un cabestro",
+      "text": "El texto menciona poner un cabestro al caballo."
+    }
+  },
+  "calda": {
+    "definition": "Baño de agua mineral caliente. También, calor dado al hierro.",
+    "synonyms": [
+      "baños calientes"
+    ],
+    "example": {
+      "word": "calda",
+      "text": "El libro menciona las caldas del lugar."
+    },
+    "exampleSynonym": {
+      "word": "baños calientes",
+      "text": "El libro menciona los baños calientes del lugar."
+    }
+  },
+  "desainar": {
+    "definition": "Quitar la grasa a un animal o a otra cosa.",
+    "synonyms": [
+      "quitar la grasa"
+    ],
+    "example": {
+      "word": "desainar",
+      "text": "El texto antiguo usa desainar."
+    },
+    "exampleSynonym": {
+      "word": "quitar la grasa",
+      "text": "El texto antiguo habla de quitar la grasa."
+    }
+  },
+  "descostillar": {
+    "definition": "Golpear las costillas. También, caer de espaldas con fuerza.",
+    "synonyms": [
+      "golpear las costillas"
+    ],
+    "example": {
+      "word": "descostillar",
+      "text": "El relato usa descostillar."
+    },
+    "exampleSynonym": {
+      "word": "golpear las costillas",
+      "text": "El relato habla de golpear las costillas."
+    }
+  },
+  "descuartizar": {
+    "definition": "Dividir un cuerpo en varios trozos. También, partir algo en pedazos.",
+    "synonyms": [
+      "hacer pedazos"
+    ],
+    "example": {
+      "word": "descuartizar",
+      "text": "El texto menciona descuartizar la figura."
+    },
+    "exampleSynonym": {
+      "word": "hacer pedazos",
+      "text": "El texto menciona hacer pedazos la figura."
+    }
+  },
+  "desmembrador": {
+    "definition": "Que separa las partes de un cuerpo.",
+    "synonyms": [
+      "que desmiembra"
+    ],
+    "example": {
+      "word": "desmembrador",
+      "text": "El relato cita desmembrador."
+    },
+    "exampleSynonym": {
+      "word": "que desmiembra",
+      "text": "El relato explica qué significa que desmiembra."
+    }
+  },
+  "desmeollar": {
+    "definition": "Sacar el meollo o la médula de un hueso.",
+    "synonyms": [
+      "sacar la médula"
+    ],
+    "example": {
+      "word": "desmeollar",
+      "text": "El libro cita desmeollar."
+    },
+    "exampleSynonym": {
+      "word": "sacar la médula",
+      "text": "El libro habla de sacar la médula."
+    }
+  },
+  "desnucar": {
+    "definition": "Lesionar gravemente los huesos de la nuca.",
+    "synonyms": [
+      "lesionar la nuca"
+    ],
+    "example": {
+      "word": "desnucar",
+      "text": "El relato menciona desnucar al animal."
+    },
+    "exampleSynonym": {
+      "word": "lesionar la nuca",
+      "text": "El relato menciona lesionar la nuca del animal."
+    }
+  },
+  "desollar": {
+    "definition": "Quitar la piel a un animal. También, rozar la piel.",
+    "synonyms": [
+      "rozar la piel"
+    ],
+    "example": {
+      "word": "desollar",
+      "text": "El zapato empezó a desollar el pie."
+    },
+    "exampleSynonym": {
+      "word": "rozar la piel",
+      "text": "El zapato empezó a rozar la piel."
+    }
+  },
+  "despanzurrar": {
+    "definition": "Romper el vientre de una persona o animal.",
+    "synonyms": [
+      "romper el vientre"
+    ],
+    "example": {
+      "word": "despanzurrar",
+      "text": "El relato menciona despanzurrar al animal."
+    },
+    "exampleSynonym": {
+      "word": "romper el vientre",
+      "text": "El relato menciona romper el vientre del animal."
+    }
+  },
+  "electrocutar": {
+    "definition": "Matar mediante una descarga eléctrica.",
+    "synonyms": [
+      "causar una muerte por descarga eléctrica"
+    ],
+    "example": {
+      "word": "electrocutar",
+      "text": "La noticia usa electrocutar."
+    },
+    "exampleSynonym": {
+      "word": "causar una muerte por descarga eléctrica",
+      "text": "La noticia habla de causar una muerte por descarga eléctrica."
+    }
+  },
+  "lapidar": {
+    "definition": "Matar a alguien lanzándole piedras.",
+    "synonyms": [
+      "matar a pedradas"
+    ],
+    "example": {
+      "word": "lapidar",
+      "text": "El texto menciona lapidar a una persona."
+    },
+    "exampleSynonym": {
+      "word": "matar a pedradas",
+      "text": "El texto menciona matar a pedradas a una persona."
+    }
+  },
+  "muermo": {
+    "definition": "Enfermedad de los caballos que puede afectar a personas.",
+    "synonyms": [
+      "enfermedad de los caballos"
+    ],
+    "example": {
+      "word": "muermo",
+      "text": "El veterinario explicó qué es el muermo."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad de los caballos",
+      "text": "El veterinario explicó esa enfermedad de los caballos."
+    }
+  },
+  "paidofilia": {
+    "definition": "Atracción sexual de adultos hacia niños antes de la pubertad.",
+    "synonyms": [
+      "atracción sexual hacia niños"
+    ],
+    "example": {
+      "word": "paidofilia",
+      "text": "El estudio habla de la paidofilia."
+    },
+    "exampleSynonym": {
+      "word": "atracción sexual hacia niños",
+      "text": "El estudio habla de la atracción sexual hacia niños."
+    }
+  },
+  "paidofilo": {
+    "definition": "Adulto con atracción sexual hacia niños antes de la pubertad.",
+    "synonyms": [
+      "adulto con esa atracción"
+    ],
+    "example": {
+      "word": "paidófilo",
+      "text": "El texto define paidófilo."
+    },
+    "exampleSynonym": {
+      "word": "adulto con esa atracción",
+      "text": "El texto describe al adulto con esa atracción."
+    }
+  },
+  "palmetazo": {
+    "definition": "Golpe dado con una tabla plana.",
+    "synonyms": [
+      "golpe de tabla"
+    ],
+    "example": {
+      "word": "palmetazo",
+      "text": "El relato menciona un palmetazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de tabla",
+      "text": "El relato menciona un golpe de tabla."
+    }
+  },
+  "parricidio": {
+    "definition": "Muerte de un familiar cercano causada por otro familiar.",
+    "synonyms": [
+      "muerte de un familiar"
+    ],
+    "example": {
+      "word": "parricidio",
+      "text": "La novela trata de un parricidio."
+    },
+    "exampleSynonym": {
+      "word": "muerte de un familiar",
+      "text": "La novela trata de la muerte de un familiar."
+    }
+  },
+  "partisano": {
+    "definition": "Combatiente de un grupo irregular contra una ocupación.",
+    "synonyms": [
+      "combatiente de la resistencia"
+    ],
+    "example": {
+      "word": "partisano",
+      "text": "El libro menciona al partisano."
+    },
+    "exampleSynonym": {
+      "word": "combatiente de la resistencia",
+      "text": "El libro menciona al combatiente de la resistencia."
+    }
+  },
+  "raticida": {
+    "definition": "Sustancia usada para matar ratas y ratones.",
+    "synonyms": [
+      "producto contra las ratas"
+    ],
+    "example": {
+      "word": "raticida",
+      "text": "El almacén guarda un raticida."
+    },
+    "exampleSynonym": {
+      "word": "producto contra las ratas",
+      "text": "El almacén guarda un producto contra las ratas."
+    }
+  },
+  "ringar": {
+    "definition": "Lesionar gravemente los lomos de alguien o un animal.",
+    "synonyms": [
+      "lesionar los lomos"
+    ],
+    "example": {
+      "word": "ringar",
+      "text": "El relato antiguo cita ringar."
+    },
+    "exampleSynonym": {
+      "word": "lesionar los lomos",
+      "text": "El relato antiguo habla de lesionar los lomos."
+    }
+  },
+  "cuartelar": {
+    "definition": "Dividir un escudo en varias partes.",
+    "synonyms": [
+      "dividir el escudo"
+    ],
+    "example": {
+      "word": "cuartelar",
+      "text": "El dibujo enseña a cuartelar el escudo."
+    },
+    "exampleSynonym": {
+      "word": "dividir el escudo",
+      "text": "El dibujo enseña a dividir el escudo."
+    }
+  },
+  "desafilar": {
+    "definition": "Hacer que algo pierda su filo.",
+    "synonyms": [
+      "quitar el filo"
+    ],
+    "example": {
+      "word": "desafilar",
+      "text": "La piedra pudo desafilar la herramienta."
+    },
+    "exampleSynonym": {
+      "word": "quitar el filo",
+      "text": "La piedra pudo quitar el filo a la herramienta."
+    }
+  },
+  "ataman": {
+    "definition": "Jefe de los antiguos cosacos.",
+    "synonyms": [
+      "jefe de los cosacos"
+    ],
+    "example": {
+      "word": "atamán",
+      "text": "El libro menciona al atamán."
+    },
+    "exampleSynonym": {
+      "word": "jefe de los cosacos",
+      "text": "El libro menciona al jefe de los cosacos."
+    }
+  },
+  "azadonazo": {
+    "definition": "Golpe dado con una azada.",
+    "synonyms": [
+      "golpe de azada"
+    ],
+    "example": {
+      "word": "azadonazo",
+      "text": "Se oyó un azadonazo en el suelo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de azada",
+      "text": "Se oyó un golpe de azada en el suelo."
+    }
+  },
+  "azotazo": {
+    "definition": "Golpe fuerte dado con un azote.",
+    "synonyms": [
+      "golpe de azote"
+    ],
+    "example": {
+      "word": "azotazo",
+      "text": "El cuento menciona un azotazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de azote",
+      "text": "El cuento menciona un golpe de azote."
+    }
+  },
+  "balonazo": {
+    "definition": "Golpe recibido al ser alcanzado por un balón.",
+    "synonyms": [
+      "golpe de balón"
+    ],
+    "example": {
+      "word": "balonazo",
+      "text": "Recibió un balonazo en el hombro."
+    },
+    "exampleSynonym": {
+      "word": "golpe de balón",
+      "text": "Recibió un golpe de balón en el hombro."
+    }
+  },
+  "botellazo": {
+    "definition": "Golpe dado con una botella.",
+    "synonyms": [
+      "golpe de botella"
+    ],
+    "example": {
+      "word": "botellazo",
+      "text": "El relato menciona un botellazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de botella",
+      "text": "El relato menciona un golpe de botella."
+    }
+  },
+  "brucelosis": {
+    "definition": "Infección que puede pasar de animales a personas.",
+    "synonyms": [
+      "esa infección"
+    ],
+    "example": {
+      "word": "brucelosis",
+      "text": "El médico explicó la brucelosis."
+    },
+    "exampleSynonym": {
+      "word": "esa infección",
+      "text": "El médico explicó esa infección."
+    }
+  },
+  "cacharrazo": {
+    "definition": "Golpe dado con un objeto como una olla.",
+    "synonyms": [
+      "golpe con un objeto"
+    ],
+    "example": {
+      "word": "cacharrazo",
+      "text": "Se oyó un cacharrazo en la cocina."
+    },
+    "exampleSynonym": {
+      "word": "golpe con un objeto",
+      "text": "Se oyó un golpe con un objeto en la cocina."
+    }
+  },
+  "chinelazo": {
+    "definition": "Golpe dado con una chinela o zapatilla.",
+    "synonyms": [
+      "golpe de zapatilla"
+    ],
+    "example": {
+      "word": "chinelazo",
+      "text": "El cuento menciona un chinelazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de zapatilla",
+      "text": "El cuento menciona un golpe de zapatilla."
+    }
+  },
+  "cinchazo": {
+    "definition": "Golpe dado con una cincha o cinturón.",
+    "synonyms": [
+      "golpe de cinturón"
+    ],
+    "example": {
+      "word": "cinchazo",
+      "text": "El relato habla de un cinchazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de cinturón",
+      "text": "El relato habla de un golpe de cinturón."
+    }
+  },
+  "cogotazo": {
+    "definition": "Golpe dado en la nuca con la mano.",
+    "synonyms": [
+      "golpe en la nuca"
+    ],
+    "example": {
+      "word": "cogotazo",
+      "text": "El cuento menciona un cogotazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe en la nuca",
+      "text": "El cuento menciona un golpe en la nuca."
+    }
+  },
+  "colmillazo": {
+    "definition": "Golpe o herida causada por un colmillo.",
+    "synonyms": [
+      "herida de colmillo"
+    ],
+    "example": {
+      "word": "colmillazo",
+      "text": "El relato menciona un colmillazo."
+    },
+    "exampleSynonym": {
+      "word": "herida de colmillo",
+      "text": "El relato menciona una herida de colmillo."
+    }
+  },
+  "gaznatada": {
+    "definition": "Golpe fuerte en la parte delantera del cuello.",
+    "synonyms": [
+      "golpe en el cuello"
+    ],
+    "example": {
+      "word": "gaznatada",
+      "text": "El cuento menciona una gaznatada."
+    },
+    "exampleSynonym": {
+      "word": "golpe en el cuello",
+      "text": "El cuento menciona un golpe en el cuello."
+    }
+  },
+  "machota": {
+    "definition": "Mazo grande y pesado.",
+    "synonyms": [
+      "mazo pesado"
+    ],
+    "example": {
+      "word": "machota",
+      "text": "El trabajador guardó la machota."
+    },
+    "exampleSynonym": {
+      "word": "mazo pesado",
+      "text": "El trabajador guardó el mazo pesado."
+    }
+  }
+}
