@@ -1,0 +1,1402 @@
+{
+  "conchabar": {
+    "definition": "Ponerse de acuerdo para hacer algo, a menudo ilegal. También, juntar personas o cosas.",
+    "synonyms": [
+      "ponerse de acuerdo"
+    ],
+    "example": {
+      "word": "conchabar",
+      "text": "Los vecinos se conchabaron."
+    },
+    "exampleSynonym": {
+      "word": "ponerse de acuerdo",
+      "text": "Los vecinos querían ponerse de acuerdo."
+    }
+  },
+  "conchero": {
+    "definition": "Lugar donde se acumulan conchas y restos de comida. En Argentina, prenda que tapa los genitales de una bailarina.",
+    "synonyms": [
+      "conchal"
+    ],
+    "example": {
+      "word": "conchero",
+      "text": "Encontraron un conchero junto al mar."
+    },
+    "exampleSynonym": {
+      "word": "conchal",
+      "text": "Encontraron un conchal junto al mar."
+    }
+  },
+  "concubinato": {
+    "definition": "Relación de pareja entre dos personas que viven juntas sin casarse.",
+    "synonyms": [
+      "unión de hecho"
+    ],
+    "example": {
+      "word": "concubinato",
+      "text": "El documento habla de su concubinato."
+    },
+    "exampleSynonym": {
+      "word": "unión de hecho",
+      "text": "El documento habla de su unión de hecho."
+    }
+  },
+  "concupiscente": {
+    "definition": "Que busca mucho el placer sexual o los placeres del cuerpo.",
+    "synonyms": [
+      "sensual"
+    ],
+    "example": {
+      "word": "concupiscente",
+      "text": "El narrador describe a un personaje concupiscente."
+    },
+    "exampleSynonym": {
+      "word": "sensual",
+      "text": "El narrador describe a un personaje sensual."
+    }
+  },
+  "condicionar": {
+    "definition": "Hacer que algo dependa de una condición. En la industria textil, fijar las condiciones de venta de fibras.",
+    "synonyms": [
+      "hacer depender"
+    ],
+    "example": {
+      "word": "condicionar",
+      "text": "La lluvia puede condicionar la visita."
+    },
+    "exampleSynonym": {
+      "word": "hacer depender",
+      "text": "La lluvia puede hacer depender la visita del tiempo."
+    }
+  },
+  "contraataguia": {
+    "definition": "Barrera situada detrás de otra para reforzarla y frenar el agua.",
+    "synonyms": [
+      "barrera secundaria"
+    ],
+    "example": {
+      "word": "contraataguía",
+      "text": "La contraataguía refuerza la primera barrera."
+    },
+    "exampleSynonym": {
+      "word": "barrera secundaria",
+      "text": "La barrera secundaria refuerza la primera barrera."
+    }
+  },
+  "contrafuego": {
+    "definition": "Fuego controlado que se enciende para frenar otro incendio.",
+    "synonyms": [
+      "fuego de contención"
+    ],
+    "example": {
+      "word": "contrafuego",
+      "text": "El informe menciona un contrafuego."
+    },
+    "exampleSynonym": {
+      "word": "fuego de contención",
+      "text": "El informe menciona un fuego de contención."
+    }
+  },
+  "cope": {
+    "definition": "Parte más cerrada de una red de pesca.",
+    "synonyms": [
+      "parte más cerrada de la red"
+    ],
+    "example": {
+      "word": "cope",
+      "text": "Los peces quedaron en el cope."
+    },
+    "exampleSynonym": {
+      "word": "parte más cerrada de la red",
+      "text": "Los peces quedaron en la parte más cerrada de la red."
+    }
+  },
+  "coprofagia": {
+    "definition": "Costumbre de comer excrementos. Puede darse en animales y personas.",
+    "synonyms": [
+      "comer excrementos"
+    ],
+    "example": {
+      "word": "coprofagia",
+      "text": "El veterinario explicó qué es la coprofagia."
+    },
+    "exampleSynonym": {
+      "word": "comer excrementos",
+      "text": "El veterinario explicó qué es comer excrementos."
+    }
+  },
+  "cornada": {
+    "definition": "Golpe que un animal da con el cuerno. También, la herida que causa.",
+    "synonyms": [
+      "golpe de cuerno"
+    ],
+    "example": {
+      "word": "cornada",
+      "text": "El toro le dio una cornada."
+    },
+    "exampleSynonym": {
+      "word": "golpe de cuerno",
+      "text": "El toro le dio un golpe de cuerno."
+    }
+  },
+  "corneador": {
+    "definition": "Que da cornadas.",
+    "synonyms": [
+      "que da cornadas"
+    ],
+    "example": {
+      "word": "corneador",
+      "text": "El texto describe al animal corneador."
+    },
+    "exampleSynonym": {
+      "word": "que da cornadas",
+      "text": "El texto describe al animal que da cornadas."
+    }
+  },
+  "cornear": {
+    "definition": "Dar golpes con los cuernos.",
+    "synonyms": [
+      "dar cornadas"
+    ],
+    "example": {
+      "word": "cornear",
+      "text": "El toro intentó cornear al muñeco."
+    },
+    "exampleSynonym": {
+      "word": "dar cornadas",
+      "text": "El toro intentó dar cornadas al muñeco."
+    }
+  },
+  "cortapuros": {
+    "definition": "Utensilio para cortar la punta de un puro.",
+    "synonyms": [
+      "cortacigarros"
+    ],
+    "example": {
+      "word": "cortapuros",
+      "text": "Guardó el cortapuros en el cajón."
+    },
+    "exampleSynonym": {
+      "word": "cortacigarros",
+      "text": "Guardó el cortacigarros en el cajón."
+    }
+  },
+  "costalada": {
+    "definition": "Golpe que alguien se da al caer de espaldas o de lado.",
+    "synonyms": [
+      "costalazo"
+    ],
+    "example": {
+      "word": "costalada",
+      "text": "Se dio una costalada al caer."
+    },
+    "exampleSynonym": {
+      "word": "costalazo",
+      "text": "Se dio un costalazo al caer."
+    }
+  },
+  "crapula": {
+    "definition": "Persona que vive con muchos excesos, sobre todo sexuales. También, vida de excesos.",
+    "synonyms": [
+      "libertino"
+    ],
+    "example": {
+      "word": "crápula",
+      "text": "El libro presenta a un personaje de vida crápula."
+    },
+    "exampleSynonym": {
+      "word": "libertino",
+      "text": "El libro presenta a un personaje libertino."
+    }
+  },
+  "cremar": {
+    "definition": "Convertir un cadáver en cenizas mediante el fuego.",
+    "synonyms": [
+      "incinerar"
+    ],
+    "example": {
+      "word": "cremar",
+      "text": "La familia decidió cremar el cuerpo."
+    },
+    "exampleSynonym": {
+      "word": "incinerar",
+      "text": "La familia decidió incinerar el cuerpo."
+    }
+  },
+  "crica": {
+    "definition": "Nombre vulgar de los genitales externos de la mujer.",
+    "synonyms": [
+      "vulva"
+    ],
+    "example": {
+      "word": "crica",
+      "text": "El glosario explica la palabra crica."
+    },
+    "exampleSynonym": {
+      "word": "vulva",
+      "text": "El glosario explica la palabra vulva."
+    }
+  },
+  "crotalo": {
+    "definition": "Instrumento antiguo de percusión parecido a una castañuela. También, serpiente de cascabel.",
+    "synonyms": [
+      "instrumento parecido a una castañuela"
+    ],
+    "example": {
+      "word": "crótalo",
+      "text": "El museo muestra un crótalo."
+    },
+    "exampleSynonym": {
+      "word": "instrumento parecido a una castañuela",
+      "text": "El museo muestra un instrumento parecido a una castañuela."
+    }
+  },
+  "crudelisimo": {
+    "definition": "Muy cruel.",
+    "synonyms": [
+      "muy cruel"
+    ],
+    "example": {
+      "word": "crudélisimo",
+      "text": "El personaje era crudélisimo."
+    },
+    "exampleSynonym": {
+      "word": "muy cruel",
+      "text": "El personaje era muy cruel."
+    }
+  },
+  "cruento": {
+    "definition": "Que hace correr sangre o está manchado de sangre.",
+    "synonyms": [
+      "sangriento"
+    ],
+    "example": {
+      "word": "cruento",
+      "text": "El relato describe un combate cruento."
+    },
+    "exampleSynonym": {
+      "word": "sangriento",
+      "text": "El relato describe un combate sangriento."
+    }
+  },
+  "cruorico": {
+    "definition": "Relacionado con la parte de la sangre que forma un coágulo.",
+    "synonyms": [
+      "relacionado con la sangre coagulada"
+    ],
+    "example": {
+      "word": "cruórico",
+      "text": "El texto menciona el componente cruórico."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con la sangre coagulada",
+      "text": "El texto menciona el componente relacionado con la sangre coagulada."
+    }
+  },
+  "cuajar": {
+    "definition": "Espesar un líquido, llenar un lugar, gustar o salir bien. También, parte final del estómago de algunos animales.",
+    "synonyms": [
+      "espesar"
+    ],
+    "example": {
+      "word": "cuajar",
+      "text": "Hay que dejar cuajar la leche."
+    },
+    "exampleSynonym": {
+      "word": "espesar",
+      "text": "Hay que dejar espesar la leche."
+    }
+  },
+  "cuajaron": {
+    "definition": "Porción de sangre u otro líquido que se ha espesado y endurecido.",
+    "synonyms": [
+      "coágulo"
+    ],
+    "example": {
+      "word": "cuajarón",
+      "text": "El médico observó un cuajarón."
+    },
+    "exampleSynonym": {
+      "word": "coágulo",
+      "text": "El médico observó un coágulo."
+    }
+  },
+  "cuartear": {
+    "definition": "Dividir en cuatro partes o hacer que algo se agriete. En Argentina y Uruguay, añadir caballos a un carro para ayudarlo.",
+    "synonyms": [
+      "dividir en cuatro"
+    ],
+    "example": {
+      "word": "cuartear",
+      "text": "Quiso cuartear el terreno."
+    },
+    "exampleSynonym": {
+      "word": "dividir en cuatro",
+      "text": "Quiso dividir en cuatro el terreno."
+    }
+  },
+  "cuartilla": {
+    "definition": "Hoja de papel de un cuarto de pliego. También, parte de la pata del caballo. Fue una medida, una moneda mexicana y una estrofa de cuatro versos.",
+    "synonyms": [
+      "hoja de papel"
+    ],
+    "example": {
+      "word": "cuartilla",
+      "text": "Escribió una cuartilla a mano."
+    },
+    "exampleSynonym": {
+      "word": "hoja de papel",
+      "text": "Escribió una hoja de papel a mano."
+    }
+  },
+  "cuartillo": {
+    "definition": "Medida antigua para granos, líquidos o dinero. Su valor dependía de lo que se medía.",
+    "synonyms": [
+      "medida antigua"
+    ],
+    "example": {
+      "word": "cuartillo",
+      "text": "Compró un cuartillo de vino."
+    },
+    "exampleSynonym": {
+      "word": "medida antigua",
+      "text": "Compró una medida antigua de vino."
+    }
+  },
+  "cubilete": {
+    "definition": "Recipiente para dar forma a comida, agitar dados o hacer trucos. También, vaso antiguo o comida hecha en ese molde.",
+    "synonyms": [
+      "molde"
+    ],
+    "example": {
+      "word": "cubilete",
+      "text": "Puso la masa en el cubilete."
+    },
+    "exampleSynonym": {
+      "word": "molde",
+      "text": "Puso la masa en el molde."
+    }
+  },
+  "deforestar": {
+    "definition": "Quitar el bosque de una gran extensión de terreno.",
+    "synonyms": [
+      "talar el bosque"
+    ],
+    "example": {
+      "word": "deforestar",
+      "text": "La empresa decidió deforestar la zona."
+    },
+    "exampleSynonym": {
+      "word": "talar el bosque",
+      "text": "La empresa decidió talar el bosque de la zona."
+    }
+  },
+  "degradar": {
+    "definition": "Quitar a alguien un cargo o un honor. También, empeorar algo o humillar a alguien.",
+    "synonyms": [
+      "destituir"
+    ],
+    "example": {
+      "word": "degradar",
+      "text": "Decidieron degradar al oficial de su cargo."
+    },
+    "exampleSynonym": {
+      "word": "destituir",
+      "text": "Decidieron destituir al oficial de su cargo."
+    }
+  },
+  "deicidio": {
+    "definition": "Muerte de Dios, especialmente la de Jesucristo.",
+    "synonyms": [
+      "muerte de Jesucristo"
+    ],
+    "example": {
+      "word": "deicidio",
+      "text": "El ensayo trata del deicidio."
+    },
+    "exampleSynonym": {
+      "word": "muerte de Jesucristo",
+      "text": "El ensayo trata de la muerte de Jesucristo."
+    }
+  },
+  "deificar": {
+    "definition": "Tratar a alguien o algo como a un dios. También, atribuir al alma una unión con Dios por su gracia.",
+    "synonyms": [
+      "divinizar"
+    ],
+    "example": {
+      "word": "deificar",
+      "text": "El relato muestra cómo llegaron a deificar al rey."
+    },
+    "exampleSynonym": {
+      "word": "divinizar",
+      "text": "El relato muestra cómo llegaron a divinizar al rey."
+    }
+  },
+  "delga": {
+    "definition": "Lámina metálica del colector de una máquina eléctrica. También, lámina de grosor conocido para medir separaciones.",
+    "synonyms": [
+      "lámina del colector"
+    ],
+    "example": {
+      "word": "delga",
+      "text": "La delga estaba dañada."
+    },
+    "exampleSynonym": {
+      "word": "lámina del colector",
+      "text": "La lámina del colector estaba dañada."
+    }
+  },
+  "delicadez": {
+    "definition": "Cuidado al tratar detalles o sentimientos. También, falta de fuerza o de interés, en usos poco frecuentes.",
+    "synonyms": [
+      "susceptibilidad"
+    ],
+    "example": {
+      "word": "delicadez",
+      "text": "El texto habla de su delicadez ante las críticas."
+    },
+    "exampleSynonym": {
+      "word": "susceptibilidad",
+      "text": "El texto habla de su susceptibilidad ante las críticas."
+    }
+  },
+  "demacrar": {
+    "definition": "Hacer que alguien adelgace mucho por una causa física o emocional. También, adelgazar mucho.",
+    "synonyms": [
+      "enflaquecer"
+    ],
+    "example": {
+      "word": "demacrar",
+      "text": "La enfermedad llegó a demacrarlo."
+    },
+    "exampleSynonym": {
+      "word": "enflaquecer",
+      "text": "La enfermedad llegó a enflaquecerlo."
+    }
+  },
+  "demarcar": {
+    "definition": "Marcar los límites de un terreno o país. En marina, determinar dónde está un barco.",
+    "synonyms": [
+      "delimitar"
+    ],
+    "example": {
+      "word": "demarcar",
+      "text": "Van a demarcar la finca."
+    },
+    "exampleSynonym": {
+      "word": "delimitar",
+      "text": "Van a delimitar la finca."
+    }
+  },
+  "demediar": {
+    "definition": "Dividir por la mitad o llegar a la mitad de un periodo. También, reducir algo a la mitad. Es poco usado.",
+    "synonyms": [
+      "dividir por la mitad"
+    ],
+    "example": {
+      "word": "demediar",
+      "text": "El autor quiso demediar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "dividir por la mitad",
+      "text": "El autor quiso dividir por la mitad el terreno."
+    }
+  },
+  "demiurgo": {
+    "definition": "En algunas filosofías, ser que crea u ordena el universo.",
+    "synonyms": [
+      "creador del universo"
+    ],
+    "example": {
+      "word": "demiurgo",
+      "text": "El filósofo habla del demiurgo."
+    },
+    "exampleSynonym": {
+      "word": "creador del universo",
+      "text": "El filósofo habla del creador del universo."
+    }
+  },
+  "demografia": {
+    "definition": "Estudio de la población, su tamaño, sus características y sus cambios.",
+    "synonyms": [
+      "estudio de la población"
+    ],
+    "example": {
+      "word": "demografía",
+      "text": "La demografía ayuda a entender esos cambios."
+    },
+    "exampleSynonym": {
+      "word": "estudio de la población",
+      "text": "El estudio de la población ayuda a entender esos cambios."
+    }
+  },
+  "demonizar": {
+    "definition": "Presentar a alguien o algo como muy malo. También, atribuirle cualidades del demonio.",
+    "synonyms": [
+      "satanizar"
+    ],
+    "example": {
+      "word": "demonizar",
+      "text": "El artículo intenta demonizar al grupo."
+    },
+    "exampleSynonym": {
+      "word": "satanizar",
+      "text": "El artículo intenta satanizar al grupo."
+    }
+  },
+  "densar": {
+    "definition": "Espesar un líquido o hacer más tupida una cosa. Es una palabra antigua.",
+    "synonyms": [
+      "coagular"
+    ],
+    "example": {
+      "word": "densar",
+      "text": "El texto antiguo usa densar para hablar de la sangre."
+    },
+    "exampleSynonym": {
+      "word": "coagular",
+      "text": "El texto antiguo usa coagular para hablar de la sangre."
+    }
+  },
+  "dentellada": {
+    "definition": "Movimiento fuerte de las mandíbulas sin masticar. También, herida causada al morder.",
+    "synonyms": [
+      "mordedura"
+    ],
+    "example": {
+      "word": "dentellada",
+      "text": "El perro le dejó una dentellada."
+    },
+    "exampleSynonym": {
+      "word": "mordedura",
+      "text": "El perro le dejó una mordedura."
+    }
+  },
+  "dentera": {
+    "definition": "Molestia en los dientes por sabores agrios o ciertos sonidos. También, envidia o deseo muy fuerte.",
+    "synonyms": [
+      "molestia"
+    ],
+    "example": {
+      "word": "dentera",
+      "text": "Ese ruido me da dentera."
+    },
+    "exampleSynonym": {
+      "word": "molestia",
+      "text": "Ese ruido me da una molestia en los dientes."
+    }
+  },
+  "deparar": {
+    "definition": "Dar o presentar algo a alguien.",
+    "synonyms": [
+      "proporcionó"
+    ],
+    "example": {
+      "word": "deparó",
+      "text": "La visita nos deparó una sorpresa."
+    },
+    "exampleSynonym": {
+      "word": "proporcionó",
+      "text": "La visita nos proporcionó una sorpresa."
+    }
+  },
+  "departir": {
+    "definition": "Hablar con alguien. Antiguamente también significaba repartir, separar o discutir.",
+    "synonyms": [
+      "conversar"
+    ],
+    "example": {
+      "word": "departir",
+      "text": "Los amigos salieron a departir."
+    },
+    "exampleSynonym": {
+      "word": "conversar",
+      "text": "Los amigos salieron a conversar."
+    }
+  },
+  "deponer": {
+    "definition": "Apartar algo de sí o quitar a alguien de su cargo. También, declarar ante un juez.",
+    "synonyms": [
+      "destituir"
+    ],
+    "example": {
+      "word": "deponer",
+      "text": "El consejo decidió deponer al director."
+    },
+    "exampleSynonym": {
+      "word": "destituir",
+      "text": "El consejo decidió destituir al director."
+    }
+  },
+  "dequeismo": {
+    "definition": "Uso de «de que» cuando la oración solo necesita «que».",
+    "synonyms": [
+      "uso indebido de de que"
+    ],
+    "example": {
+      "word": "dequeísmo",
+      "text": "El profesor explicó el dequeísmo."
+    },
+    "exampleSynonym": {
+      "word": "uso indebido de de que",
+      "text": "El profesor explicó el uso indebido de de que."
+    }
+  },
+  "desabastecer": {
+    "definition": "Dejar a alguien sin los productos que necesita. También, impedir que le lleguen.",
+    "synonyms": [
+      "desproveer"
+    ],
+    "example": {
+      "word": "desabastecer",
+      "text": "El cierre puede desabastecer al pueblo."
+    },
+    "exampleSynonym": {
+      "word": "desproveer",
+      "text": "El cierre puede desproveer al pueblo de productos."
+    }
+  },
+  "desabejar": {
+    "definition": "Sacar las abejas de una colmena.",
+    "synonyms": [
+      "sacar las abejas"
+    ],
+    "example": {
+      "word": "desabejar",
+      "text": "El apicultor va a desabejar la colmena."
+    },
+    "exampleSynonym": {
+      "word": "sacar las abejas",
+      "text": "El apicultor va a sacar las abejas de la colmena."
+    }
+  },
+  "desabrido": {
+    "definition": "Que tiene poco o mal sabor. También, que trata a otros con brusquedad o describe un tiempo desagradable.",
+    "synonyms": [
+      "arisco"
+    ],
+    "example": {
+      "word": "desabrido",
+      "text": "El hombre parecía desabrido."
+    },
+    "exampleSynonym": {
+      "word": "arisco",
+      "text": "El hombre parecía arisco."
+    }
+  },
+  "desabrigar": {
+    "definition": "Quitar el abrigo o dejar algo al descubierto.",
+    "synonyms": [
+      "desarropar"
+    ],
+    "example": {
+      "word": "desabrigar",
+      "text": "No conviene desabrigar al niño."
+    },
+    "exampleSynonym": {
+      "word": "desarropar",
+      "text": "No conviene desarropar al niño."
+    }
+  },
+  "desabrochar": {
+    "definition": "Soltar los botones o cierres de una prenda.",
+    "synonyms": [
+      "desabotonar"
+    ],
+    "example": {
+      "word": "desabrochar",
+      "text": "Se fue a desabrochar la camisa."
+    },
+    "exampleSynonym": {
+      "word": "desabotonar",
+      "text": "Se fue a desabotonar la camisa."
+    }
+  },
+  "desacatar": {
+    "definition": "No obedecer una orden o norma. También, faltar al respeto.",
+    "synonyms": [
+      "faltar al respeto"
+    ],
+    "example": {
+      "word": "desacatar",
+      "text": "No quiso desacatar al juez."
+    },
+    "exampleSynonym": {
+      "word": "faltar al respeto",
+      "text": "No quiso faltar al respeto al juez."
+    }
+  },
+  "desacelerar": {
+    "definition": "Reducir la velocidad. En mecánica, reducir la aceleración.",
+    "synonyms": [
+      "frenar"
+    ],
+    "example": {
+      "word": "desacelerar",
+      "text": "El coche empezó a desacelerar."
+    },
+    "exampleSynonym": {
+      "word": "frenar",
+      "text": "El coche empezó a frenar."
+    }
+  },
+  "desacomodar": {
+    "definition": "Quitar comodidad o privar a alguien de su empleo o puesto.",
+    "synonyms": [
+      "incomodar"
+    ],
+    "example": {
+      "word": "desacomodar",
+      "text": "El cambio puede desacomodar a los huéspedes."
+    },
+    "exampleSynonym": {
+      "word": "incomodar",
+      "text": "El cambio puede incomodar a los huéspedes."
+    }
+  },
+  "desaconsejar": {
+    "definition": "Recomendar a alguien que no haga algo.",
+    "synonyms": [
+      "disuadir"
+    ],
+    "example": {
+      "word": "desaconsejar",
+      "text": "El médico intentó desaconsejar el viaje."
+    },
+    "exampleSynonym": {
+      "word": "disuadir",
+      "text": "El médico intentó disuadir a la familia de viajar."
+    }
+  },
+  "desacostumbrar": {
+    "definition": "Hacer que alguien pierda una costumbre.",
+    "synonyms": [
+      "deshabituar"
+    ],
+    "example": {
+      "word": "desacostumbrar",
+      "text": "Quiere desacostumbrarse a madrugar."
+    },
+    "exampleSynonym": {
+      "word": "deshabituar",
+      "text": "Quiere deshabituarse de madrugar."
+    }
+  },
+  "desadormecer": {
+    "definition": "Despertar a alguien o quitar el entumecimiento de una parte del cuerpo.",
+    "synonyms": [
+      "despertar"
+    ],
+    "example": {
+      "word": "desadormecer",
+      "text": "El ruido logró desadormecerlo."
+    },
+    "exampleSynonym": {
+      "word": "despertar",
+      "text": "El ruido logró despertarlo."
+    }
+  },
+  "desafecto": {
+    "definition": "Que siente poca estima o muestra indiferencia. También, contrario a algo. Como nombre, falta de cariño.",
+    "synonyms": [
+      "indiferente"
+    ],
+    "example": {
+      "word": "desafecto",
+      "text": "Se mostró desafecto ante la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "indiferente",
+      "text": "Se mostró indiferente ante la propuesta."
+    }
+  },
+  "desafeitar": {
+    "definition": "Quitar el adorno o la limpieza de algo, o afearlo con críticas. Es una palabra antigua.",
+    "synonyms": [
+      "afear"
+    ],
+    "example": {
+      "word": "desafeitar",
+      "text": "El texto dice que quiso desafeitar su imagen."
+    },
+    "exampleSynonym": {
+      "word": "afear",
+      "text": "El texto dice que quiso afear su imagen."
+    }
+  },
+  "desaforar": {
+    "definition": "Quitar a alguien sus privilegios legales. Como verbo referido a uno mismo, atreverse o actuar sin respeto.",
+    "synonyms": [
+      "privar del fuero"
+    ],
+    "example": {
+      "word": "desaforar",
+      "text": "La decisión podía desaforar al noble."
+    },
+    "exampleSynonym": {
+      "word": "privar del fuero",
+      "text": "La decisión podía privar del fuero al noble."
+    }
+  },
+  "desafuciar": {
+    "definition": "Quitar la esperanza de vivir o de lograr algo. Es una palabra antigua.",
+    "synonyms": [
+      "desahuciar"
+    ],
+    "example": {
+      "word": "desafuciar",
+      "text": "El relato dice que lo llegaron a desafuciar."
+    },
+    "exampleSynonym": {
+      "word": "desahuciar",
+      "text": "El relato dice que lo llegaron a desahuciar."
+    }
+  },
+  "desagradar": {
+    "definition": "Causar disgusto o molestia.",
+    "synonyms": [
+      "disgustar"
+    ],
+    "example": {
+      "word": "desagradar",
+      "text": "La noticia llegó a desagradarle."
+    },
+    "exampleSynonym": {
+      "word": "disgustar",
+      "text": "La noticia llegó a disgustarle."
+    }
+  },
+  "desagraviar": {
+    "definition": "Reparar el daño o la ofensa hecha a alguien.",
+    "synonyms": [
+      "reparar"
+    ],
+    "example": {
+      "word": "desagraviar",
+      "text": "Quiso desagraviar a su amiga por la ofensa."
+    },
+    "exampleSynonym": {
+      "word": "reparar",
+      "text": "Quiso reparar la ofensa hecha a su amiga."
+    }
+  },
+  "desaguar": {
+    "definition": "Quitar el agua de un lugar. Un río desagua cuando llega a otro río o al mar. También puede significar orinar o evacuar.",
+    "synonyms": [
+      "sacar el agua"
+    ],
+    "example": {
+      "word": "desaguar",
+      "text": "Hay que desaguar el sótano."
+    },
+    "exampleSynonym": {
+      "word": "sacar el agua",
+      "text": "Hay que sacar el agua del sótano."
+    }
+  },
+  "desaguisado": {
+    "definition": "Acto injusto u ofensa. Antiguamente significaba atrevido. En el habla diaria, destrozo o desorden.",
+    "synonyms": [
+      "destrozo"
+    ],
+    "example": {
+      "word": "desaguisado",
+      "text": "Menudo desaguisado dejaron en la sala."
+    },
+    "exampleSynonym": {
+      "word": "destrozo",
+      "text": "Menudo destrozo dejaron en la sala."
+    }
+  },
+  "desaherrojar": {
+    "definition": "Quitar las cadenas o grilletes a alguien. Es poco usado.",
+    "synonyms": [
+      "desencadenar"
+    ],
+    "example": {
+      "word": "desaherrojar",
+      "text": "El relato cuenta que lograron desaherrojar al preso."
+    },
+    "exampleSynonym": {
+      "word": "desencadenar",
+      "text": "El relato cuenta que lograron desencadenar al preso."
+    }
+  },
+  "desahogar": {
+    "definition": "Aliviar una pena o expresar lo que se siente. También, aliviar el calor o salir de un apuro económico.",
+    "synonyms": [
+      "sincerarse"
+    ],
+    "example": {
+      "word": "desahogar",
+      "text": "Necesitaba desahogarse con su amiga."
+    },
+    "exampleSynonym": {
+      "word": "sincerarse",
+      "text": "Necesitaba sincerarse con su amiga."
+    }
+  },
+  "desahumar": {
+    "definition": "Quitar el humo de algo o de un lugar.",
+    "synonyms": [
+      "quitar el humo"
+    ],
+    "example": {
+      "word": "desahumar",
+      "text": "Abrieron las ventanas para desahumar la sala."
+    },
+    "exampleSynonym": {
+      "word": "quitar el humo",
+      "text": "Abrieron las ventanas para quitar el humo de la sala."
+    }
+  },
+  "desairar": {
+    "definition": "Humillar o dejar de atender a alguien. También, rechazar algo.",
+    "synonyms": [
+      "desatender"
+    ],
+    "example": {
+      "word": "desairar",
+      "text": "No quiso desairar a sus invitados."
+    },
+    "exampleSynonym": {
+      "word": "desatender",
+      "text": "No quiso desatender a sus invitados."
+    }
+  },
+  "desajustar": {
+    "definition": "Hacer que dos cosas dejen de encajar o coincidir.",
+    "synonyms": [
+      "desarticular"
+    ],
+    "example": {
+      "word": "desajustar",
+      "text": "El golpe pudo desajustar la unión."
+    },
+    "exampleSynonym": {
+      "word": "desarticular",
+      "text": "El golpe pudo desarticular la unión."
+    }
+  },
+  "desalagar": {
+    "definition": "Quitar el agua acumulada en un terreno.",
+    "synonyms": [
+      "desecar"
+    ],
+    "example": {
+      "word": "desalagar",
+      "text": "Quieren desalagar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "desecar",
+      "text": "Quieren desecar el terreno."
+    }
+  },
+  "desalar": {
+    "definition": "Quitar la sal a un alimento o al agua.",
+    "synonyms": [
+      "desalinizar"
+    ],
+    "example": {
+      "word": "desalar",
+      "text": "La planta permite desalar el agua."
+    },
+    "exampleSynonym": {
+      "word": "desalinizar",
+      "text": "La planta permite desalinizar el agua."
+    }
+  },
+  "desalentar": {
+    "definition": "Quitar las ganas o la confianza a alguien. También, dificultar la respiración por cansancio, en uso poco frecuente.",
+    "synonyms": [
+      "desanimar"
+    ],
+    "example": {
+      "word": "desalentar",
+      "text": "El retraso puede desalentar al equipo."
+    },
+    "exampleSynonym": {
+      "word": "desanimar",
+      "text": "El retraso puede desanimar al equipo."
+    }
+  },
+  "desalfombrar": {
+    "definition": "Quitar o levantar las alfombras de un lugar.",
+    "synonyms": [
+      "levantar las alfombras"
+    ],
+    "example": {
+      "word": "desalfombrar",
+      "text": "Vamos a desalfombrar la sala."
+    },
+    "exampleSynonym": {
+      "word": "levantar las alfombras",
+      "text": "Vamos a levantar las alfombras de la sala."
+    }
+  },
+  "desalforjar": {
+    "definition": "Sacar cosas de las alforjas. Antiguamente, quitárselas a un animal. También, aflojarse la ropa por calor o cansancio.",
+    "synonyms": [
+      "sacar de las alforjas"
+    ],
+    "example": {
+      "word": "desalforjar",
+      "text": "Se sentó a desalforjar la comida."
+    },
+    "exampleSynonym": {
+      "word": "sacar de las alforjas",
+      "text": "Se sentó a sacar de las alforjas la comida."
+    }
+  },
+  "desalhajar": {
+    "definition": "Quitar los muebles o adornos de una habitación.",
+    "synonyms": [
+      "desamueblar"
+    ],
+    "example": {
+      "word": "desalhajar",
+      "text": "Decidieron desalhajar el cuarto."
+    },
+    "exampleSynonym": {
+      "word": "desamueblar",
+      "text": "Decidieron desamueblar el cuarto."
+    }
+  },
+  "desalinear": {
+    "definition": "Hacer que algo deje de estar en línea.",
+    "synonyms": [
+      "desajustar"
+    ],
+    "example": {
+      "word": "desalinear",
+      "text": "El golpe puede desalinear las ruedas."
+    },
+    "exampleSynonym": {
+      "word": "desajustar",
+      "text": "El golpe puede desajustar las ruedas."
+    }
+  },
+  "desalinizador": {
+    "definition": "Que quita la sal del agua. Una desalinizadora es una instalación que hace ese trabajo.",
+    "synonyms": [
+      "desalador"
+    ],
+    "example": {
+      "word": "desalinizador",
+      "text": "El aparato desalinizador está encendido."
+    },
+    "exampleSynonym": {
+      "word": "desalador",
+      "text": "El aparato desalador está encendido."
+    }
+  },
+  "desalinizar": {
+    "definition": "Quitar la sal del agua del mar o de aguas salobres.",
+    "synonyms": [
+      "desalar"
+    ],
+    "example": {
+      "word": "desalinizar",
+      "text": "La planta puede desalinizar el agua."
+    },
+    "exampleSynonym": {
+      "word": "desalar",
+      "text": "La planta puede desalar el agua."
+    }
+  },
+  "desalmidonar": {
+    "definition": "Quitar de una tela el almidón que la endurece.",
+    "synonyms": [
+      "quitar el almidón"
+    ],
+    "example": {
+      "word": "desalmidonar",
+      "text": "Hay que desalmidonar la camisa."
+    },
+    "exampleSynonym": {
+      "word": "quitar el almidón",
+      "text": "Hay que quitar el almidón de la camisa."
+    }
+  },
+  "desamar": {
+    "definition": "Dejar de amar o sentir aversión. Es poco usado.",
+    "synonyms": [
+      "aborrecer"
+    ],
+    "example": {
+      "word": "desamar",
+      "text": "El personaje llegó a desamar a su rival."
+    },
+    "exampleSynonym": {
+      "word": "aborrecer",
+      "text": "El personaje llegó a aborrecer a su rival."
+    }
+  },
+  "desamarrar": {
+    "definition": "Soltar las cuerdas que sujetan algo. También, separar o desviar algo.",
+    "synonyms": [
+      "soltar"
+    ],
+    "example": {
+      "word": "desamarrar",
+      "text": "Van a desamarrar la barca."
+    },
+    "exampleSynonym": {
+      "word": "soltar",
+      "text": "Van a soltar la barca."
+    }
+  },
+  "desamotinarse": {
+    "definition": "Dejar de participar en un motín y volver a obedecer.",
+    "synonyms": [
+      "abandonar el motín"
+    ],
+    "example": {
+      "word": "desamotinarse",
+      "text": "Algunos decidieron desamotinarse."
+    },
+    "exampleSynonym": {
+      "word": "abandonar el motín",
+      "text": "Algunos decidieron abandonar el motín."
+    }
+  },
+  "desandar": {
+    "definition": "Recorrer hacia atrás el camino ya hecho. También se usa para hablar de decisiones o avances.",
+    "synonyms": [
+      "retroceder"
+    ],
+    "example": {
+      "word": "desandar",
+      "text": "Tuvieron que desandar el camino."
+    },
+    "exampleSynonym": {
+      "word": "retroceder",
+      "text": "Tuvieron que retroceder por el camino."
+    }
+  },
+  "desanimar": {
+    "definition": "Quitar a alguien las ganas o la confianza.",
+    "synonyms": [
+      "desalentar"
+    ],
+    "example": {
+      "word": "desanimar",
+      "text": "Eso puede desanimar al equipo."
+    },
+    "exampleSynonym": {
+      "word": "desalentar",
+      "text": "Eso puede desalentar al equipo."
+    }
+  },
+  "desanudar": {
+    "definition": "Deshacer un nudo. También, aclarar algo confuso.",
+    "synonyms": [
+      "desatar"
+    ],
+    "example": {
+      "word": "desanudar",
+      "text": "Intentó desanudar la cuerda."
+    },
+    "exampleSynonym": {
+      "word": "desatar",
+      "text": "Intentó desatar la cuerda."
+    }
+  },
+  "desapegar": {
+    "definition": "Separar algo que estaba pegado. También, perder el cariño o apego por algo.",
+    "synonyms": [
+      "despegar"
+    ],
+    "example": {
+      "word": "desapegar",
+      "text": "Hay que desapegar la etiqueta."
+    },
+    "exampleSynonym": {
+      "word": "despegar",
+      "text": "Hay que despegar la etiqueta."
+    }
+  },
+  "desapretar": {
+    "definition": "Aflojar algo que está apretado. Antiguamente, sacar a alguien de un apuro.",
+    "synonyms": [
+      "aflojar"
+    ],
+    "example": {
+      "word": "desapretar",
+      "text": "Necesito desapretar el cinturón."
+    },
+    "exampleSynonym": {
+      "word": "aflojar",
+      "text": "Necesito aflojar el cinturón."
+    }
+  },
+  "desaprisionar": {
+    "definition": "Quitar las ataduras a alguien o sacarlo de prisión.",
+    "synonyms": [
+      "liberar"
+    ],
+    "example": {
+      "word": "desaprisionar",
+      "text": "El juez ordenó desaprisionar al detenido."
+    },
+    "exampleSynonym": {
+      "word": "liberar",
+      "text": "El juez ordenó liberar al detenido."
+    }
+  },
+  "desaprovechar": {
+    "definition": "Dejar pasar una oportunidad o no sacar buen partido de algo.",
+    "synonyms": [
+      "desperdiciar"
+    ],
+    "example": {
+      "word": "desaprovechar",
+      "text": "No quiere desaprovechar la ocasión."
+    },
+    "exampleSynonym": {
+      "word": "desperdiciar",
+      "text": "No quiere desperdiciar la ocasión."
+    }
+  },
+  "desapuntar": {
+    "definition": "Quitar las puntadas de una costura. También, quitar la puntería o borrar a alguien de una lista.",
+    "synonyms": [
+      "descoser"
+    ],
+    "example": {
+      "word": "desapuntar",
+      "text": "Tuvo que desapuntar la manga."
+    },
+    "exampleSynonym": {
+      "word": "descoser",
+      "text": "Tuvo que descoser la manga."
+    }
+  },
+  "desarraigar": {
+    "definition": "Arrancar una planta de raíz. También, eliminar una costumbre. Puede significar separar a alguien de su lugar de origen.",
+    "synonyms": [
+      "arrancar"
+    ],
+    "example": {
+      "word": "desarraigar",
+      "text": "Quieren desarraigar la planta."
+    },
+    "exampleSynonym": {
+      "word": "arrancar",
+      "text": "Quieren arrancar la planta."
+    }
+  },
+  "desarrancarse": {
+    "definition": "Separarse de una asociación o grupo al que se pertenece.",
+    "synonyms": [
+      "desertar"
+    ],
+    "example": {
+      "word": "desarrancarse",
+      "text": "El texto habla de quienes quisieron desarrancarse del grupo."
+    },
+    "exampleSynonym": {
+      "word": "desertar",
+      "text": "El texto habla de quienes quisieron desertar del grupo."
+    }
+  },
+  "desarrebozar": {
+    "definition": "Quitar lo que cubre parte del rostro. También, mostrar algo que estaba oculto.",
+    "synonyms": [
+      "quitar el rebozo"
+    ],
+    "example": {
+      "word": "desarrebozar",
+      "text": "Se dispuso a desarrebozar su rostro."
+    },
+    "exampleSynonym": {
+      "word": "quitar el rebozo",
+      "text": "Se dispuso a quitar el rebozo de su rostro."
+    }
+  },
+  "desarzonar": {
+    "definition": "Hacer que un jinete caiga de la silla del caballo.",
+    "synonyms": [
+      "derribar de la silla"
+    ],
+    "example": {
+      "word": "desarzonar",
+      "text": "El movimiento logró desarzonar al jinete."
+    },
+    "exampleSynonym": {
+      "word": "derribar de la silla",
+      "text": "El movimiento logró derribar de la silla al jinete."
+    }
+  },
+  "desasentar": {
+    "definition": "Mover algo de su sitio. También, levantarse del asiento o causar desagrado. Es poco usado.",
+    "synonyms": [
+      "desplazar"
+    ],
+    "example": {
+      "word": "desasentar",
+      "text": "El agua puede desasentar la piedra."
+    },
+    "exampleSynonym": {
+      "word": "desplazar",
+      "text": "El agua puede desplazar la piedra."
+    }
+  },
+  "desatraillar": {
+    "definition": "Quitar la correa que sujeta a un animal, normalmente un perro.",
+    "synonyms": [
+      "soltar"
+    ],
+    "example": {
+      "word": "desatraillar",
+      "text": "Es hora de desatraillar al perro."
+    },
+    "exampleSynonym": {
+      "word": "soltar",
+      "text": "Es hora de soltar al perro."
+    }
+  },
+  "desbocar": {
+    "definition": "Romper la boca de algo o ensanchar el cuello de una prenda. Un caballo se desboca si deja de obedecer al freno. Una persona puede perder el control.",
+    "synonyms": [
+      "descontrolarse"
+    ],
+    "example": {
+      "word": "desbocar",
+      "text": "El caballo empezó a desbocarse."
+    },
+    "exampleSynonym": {
+      "word": "descontrolarse",
+      "text": "El caballo empezó a descontrolarse."
+    }
+  },
+  "descalabrar": {
+    "definition": "Herir a alguien, especialmente en la cabeza. También, causar daño o perjuicio.",
+    "synonyms": [
+      "herir"
+    ],
+    "example": {
+      "word": "descalabrar",
+      "text": "La caída pudo descalabrarlo."
+    },
+    "exampleSynonym": {
+      "word": "herir",
+      "text": "La caída pudo herirlo."
+    }
+  },
+  "descanar": {
+    "definition": "Romper el tallo de una planta como el trigo. Antiguamente, romper un hueso del brazo o la pierna.",
+    "synonyms": [
+      "quebrar"
+    ],
+    "example": {
+      "word": "descanar",
+      "text": "El viento llegó a descanar el trigo."
+    },
+    "exampleSynonym": {
+      "word": "quebrar",
+      "text": "El viento llegó a quebrar el trigo."
+    }
+  }
+}

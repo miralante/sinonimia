@@ -254924,9 +254924,7 @@
   },
   {
     "entry": "desabrigar",
-    "remove": [
-      "descobijar"
-    ],
+    "remove": [],
     "set": {}
   },
   {
@@ -258771,9 +258769,7 @@
   },
   {
     "entry": "demarcar",
-    "remove": [
-      "amojonar"
-    ],
+    "remove": [],
     "set": {}
   },
   {
