@@ -1,0 +1,1402 @@
+{
+  "pesabebes": {
+    "definition": "Báscula pequeña para pesar a un bebé.",
+    "synonyms": [
+      "báscula infantil"
+    ],
+    "example": {
+      "word": "pesabebés",
+      "text": "Usaron el pesabebés en la consulta."
+    },
+    "exampleSynonym": {
+      "word": "báscula infantil",
+      "text": "Usaron la báscula infantil en la consulta."
+    }
+  },
+  "pesqueria": {
+    "definition": "Actividad de pescar.",
+    "synonyms": [
+      "pesca"
+    ],
+    "example": {
+      "word": "pesquería",
+      "text": "La pesquería es importante en la costa."
+    },
+    "exampleSynonym": {
+      "word": "pesca",
+      "text": "La pesca es importante en la costa."
+    }
+  },
+  "pestorejo": {
+    "definition": "Parte gruesa de la nuca de algunos animales.",
+    "synonyms": [
+      "cogote"
+    ],
+    "example": {
+      "word": "pestorejo",
+      "text": "El animal tiene una marca en el pestorejo."
+    },
+    "exampleSynonym": {
+      "word": "cogote",
+      "text": "El animal tiene una marca en el cogote."
+    }
+  },
+  "petequia": {
+    "definition": "Mancha roja pequeña causada por un sangrado bajo la piel.",
+    "synonyms": [
+      "mancha de sangre"
+    ],
+    "example": {
+      "word": "petequia",
+      "text": "El informe menciona una petequia."
+    },
+    "exampleSynonym": {
+      "word": "mancha de sangre",
+      "text": "El informe menciona una mancha de sangre."
+    }
+  },
+  "petroglifo": {
+    "definition": "Figura antigua grabada en una roca.",
+    "synonyms": [
+      "grabado en roca"
+    ],
+    "example": {
+      "word": "petroglifo",
+      "text": "Vieron un petroglifo en el sendero."
+    },
+    "exampleSynonym": {
+      "word": "grabado en roca",
+      "text": "Vieron un grabado en roca en el sendero."
+    }
+  },
+  "pezpalo": {
+    "definition": "Bacalao seco que no se ha aplastado.",
+    "synonyms": [
+      "bacalao seco"
+    ],
+    "example": {
+      "word": "pezpalo",
+      "text": "Compró pezpalo en el mercado."
+    },
+    "exampleSynonym": {
+      "word": "bacalao seco",
+      "text": "Compró bacalao seco en el mercado."
+    }
+  },
+  "picea": {
+    "definition": "Árbol de hoja perenne parecido al abeto.",
+    "synonyms": [
+      "árbol de hoja perenne"
+    ],
+    "example": {
+      "word": "picea",
+      "text": "El jardín tiene una picea."
+    },
+    "exampleSynonym": {
+      "word": "árbol de hoja perenne",
+      "text": "El jardín tiene un árbol de hoja perenne."
+    }
+  },
+  "pininos": {
+    "definition": "Primeros pasos al aprender a caminar.",
+    "synonyms": [
+      "primeros pasos"
+    ],
+    "example": {
+      "word": "pininos",
+      "text": "El bebé empezó a hacer pininos."
+    },
+    "exampleSynonym": {
+      "word": "primeros pasos",
+      "text": "El bebé empezó a dar sus primeros pasos."
+    }
+  },
+  "pinzon": {
+    "definition": "Pájaro pequeño que suele cantar.",
+    "synonyms": [
+      "ave pequeña"
+    ],
+    "example": {
+      "word": "pinzón",
+      "text": "Un pinzón cantaba en el árbol."
+    },
+    "exampleSynonym": {
+      "word": "ave pequeña",
+      "text": "Un ave pequeña cantaba en el árbol."
+    }
+  },
+  "piogenia": {
+    "definition": "Formación de pus en una herida o tejido.",
+    "synonyms": [
+      "formación de pus"
+    ],
+    "example": {
+      "word": "piogenia",
+      "text": "El informe explica la piogenia."
+    },
+    "exampleSynonym": {
+      "word": "formación de pus",
+      "text": "El informe explica la formación de pus."
+    }
+  },
+  "piojera": {
+    "definition": "Gran cantidad de piojos en un lugar o persona.",
+    "synonyms": [
+      "presencia de muchos piojos"
+    ],
+    "example": {
+      "word": "piojera",
+      "text": "El aviso habla de una piojera."
+    },
+    "exampleSynonym": {
+      "word": "presencia de muchos piojos",
+      "text": "El aviso habla de la presencia de muchos piojos."
+    }
+  },
+  "pirexia": {
+    "definition": "Fiebre, sobre todo cuando dura mucho.",
+    "synonyms": [
+      "fiebre"
+    ],
+    "example": {
+      "word": "pirexia",
+      "text": "El informe menciona la pirexia."
+    },
+    "exampleSynonym": {
+      "word": "fiebre",
+      "text": "El informe menciona la fiebre."
+    }
+  },
+  "placet": {
+    "definition": "Aprobación de una propuesta.",
+    "synonyms": [
+      "consentimiento"
+    ],
+    "example": {
+      "word": "placet",
+      "text": "El director dio su placet."
+    },
+    "exampleSynonym": {
+      "word": "consentimiento",
+      "text": "El director dio su consentimiento."
+    }
+  },
+  "placito": {
+    "definition": "Opinión o decisión sobre un asunto.",
+    "synonyms": [
+      "parecer"
+    ],
+    "example": {
+      "word": "plácito",
+      "text": "Pidió el plácito del consejo."
+    },
+    "exampleSynonym": {
+      "word": "parecer",
+      "text": "Pidió el parecer del consejo."
+    }
+  },
+  "plagar": {
+    "definition": "Llenar algo de muchas cosas dañinas o molestas.",
+    "synonyms": [
+      "llenar de"
+    ],
+    "example": {
+      "word": "plagar",
+      "text": "Los insectos empezaron a plagar la huerta."
+    },
+    "exampleSynonym": {
+      "word": "llenar de",
+      "text": "Los insectos empezaron a llenar de bichos la huerta."
+    }
+  },
+  "planimetria": {
+    "definition": "Medición y dibujo de un terreno visto desde arriba.",
+    "synonyms": [
+      "dibujo del terreno"
+    ],
+    "example": {
+      "word": "planimetría",
+      "text": "El curso explica la planimetría."
+    },
+    "exampleSynonym": {
+      "word": "dibujo del terreno",
+      "text": "El curso explica el dibujo del terreno."
+    }
+  },
+  "plantificar": {
+    "definition": "Poner algo en un lugar de forma brusca.",
+    "synonyms": [
+      "colocar"
+    ],
+    "example": {
+      "word": "plantificar",
+      "text": "No quiso plantificar la caja allí."
+    },
+    "exampleSynonym": {
+      "word": "colocar",
+      "text": "No quiso colocar la caja allí."
+    }
+  },
+  "plastron": {
+    "definition": "Corbata ancha que cubre la parte delantera de la camisa.",
+    "synonyms": [
+      "corbata ancha"
+    ],
+    "example": {
+      "word": "plastrón",
+      "text": "Llevaba un plastrón en la ceremonia."
+    },
+    "exampleSynonym": {
+      "word": "corbata ancha",
+      "text": "Llevaba una corbata ancha en la ceremonia."
+    }
+  },
+  "pleitear": {
+    "definition": "Mantener un juicio contra otra persona.",
+    "synonyms": [
+      "litigar"
+    ],
+    "example": {
+      "word": "pleitear",
+      "text": "No quiere pleitear por la herencia."
+    },
+    "exampleSynonym": {
+      "word": "litigar",
+      "text": "No quiere litigar por la herencia."
+    }
+  },
+  "plusmarca": {
+    "definition": "Mejor resultado conseguido en un deporte.",
+    "synonyms": [
+      "récord"
+    ],
+    "example": {
+      "word": "plusmarca",
+      "text": "La atleta batió la plusmarca."
+    },
+    "exampleSynonym": {
+      "word": "récord",
+      "text": "La atleta batió el récord."
+    }
+  },
+  "poblacho": {
+    "definition": "Pueblo pequeño que se considera pobre o feo. Se dice con desprecio.",
+    "synonyms": [
+      "pueblo pobre"
+    ],
+    "example": {
+      "word": "poblacho",
+      "text": "El personaje llamó poblacho al lugar."
+    },
+    "exampleSynonym": {
+      "word": "pueblo pobre",
+      "text": "El personaje llamó pueblo pobre al lugar."
+    }
+  },
+  "pocima": {
+    "definition": "Bebida preparada como remedio.",
+    "synonyms": [
+      "poción"
+    ],
+    "example": {
+      "word": "pócima",
+      "text": "El relato menciona una pócima."
+    },
+    "exampleSynonym": {
+      "word": "poción",
+      "text": "El relato menciona una poción."
+    }
+  },
+  "podredura": {
+    "definition": "Descomposición de algo que estuvo vivo.",
+    "synonyms": [
+      "putrefacción"
+    ],
+    "example": {
+      "word": "podredura",
+      "text": "La humedad favoreció la podredura de la fruta."
+    },
+    "exampleSynonym": {
+      "word": "putrefacción",
+      "text": "La humedad favoreció la putrefacción de la fruta."
+    }
+  },
+  "poetizar": {
+    "definition": "Dar a algo un estilo más poético.",
+    "synonyms": [
+      "embellecer"
+    ],
+    "example": {
+      "word": "poetizar",
+      "text": "El autor quiso poetizar la historia."
+    },
+    "exampleSynonym": {
+      "word": "embellecer",
+      "text": "El autor quiso embellecer la historia."
+    }
+  },
+  "polacada": {
+    "definition": "Abuso de poder o trato de favor.",
+    "synonyms": [
+      "favoritismo"
+    ],
+    "example": {
+      "word": "polacada",
+      "text": "El relato denuncia una polacada."
+    },
+    "exampleSynonym": {
+      "word": "favoritismo",
+      "text": "El relato denuncia un favoritismo."
+    }
+  },
+  "polacra": {
+    "definition": "Barco antiguo de vela con dos o tres mástiles.",
+    "synonyms": [
+      "barco de vela"
+    ],
+    "example": {
+      "word": "polacra",
+      "text": "El museo muestra una polacra."
+    },
+    "exampleSynonym": {
+      "word": "barco de vela",
+      "text": "El museo muestra un barco de vela."
+    }
+  },
+  "polarimetria": {
+    "definition": "Medición del giro de la luz polarizada al atravesar una sustancia.",
+    "synonyms": [
+      "medición del giro de la luz"
+    ],
+    "example": {
+      "word": "polarimetría",
+      "text": "La clase estudia la polarimetría."
+    },
+    "exampleSynonym": {
+      "word": "medición del giro de la luz",
+      "text": "La clase estudia la medición del giro de la luz."
+    }
+  },
+  "polemologia": {
+    "definition": "Estudio de las guerras y los conflictos armados.",
+    "synonyms": [
+      "estudio de la guerra"
+    ],
+    "example": {
+      "word": "polemología",
+      "text": "El curso trata sobre la polemología."
+    },
+    "exampleSynonym": {
+      "word": "estudio de la guerra",
+      "text": "El curso trata sobre el estudio de la guerra."
+    }
+  },
+  "polex": {
+    "definition": "Dedo pulgar de la mano.",
+    "synonyms": [
+      "pulgar"
+    ],
+    "example": {
+      "word": "pólex",
+      "text": "El texto menciona el pólex."
+    },
+    "exampleSynonym": {
+      "word": "pulgar",
+      "text": "El texto menciona el pulgar."
+    }
+  },
+  "polichinela": {
+    "definition": "Personaje burlón de la comedia italiana.",
+    "synonyms": [
+      "personaje de comedia"
+    ],
+    "example": {
+      "word": "polichinela",
+      "text": "La obra presenta a un polichinela."
+    },
+    "exampleSynonym": {
+      "word": "personaje de comedia",
+      "text": "La obra presenta a un personaje de comedia."
+    }
+  },
+  "poligalia": {
+    "definition": "Producción excesiva de leche durante la lactancia.",
+    "synonyms": [
+      "exceso de leche"
+    ],
+    "example": {
+      "word": "poligalia",
+      "text": "El informe menciona poligalia."
+    },
+    "exampleSynonym": {
+      "word": "exceso de leche",
+      "text": "El informe menciona un exceso de leche."
+    }
+  },
+  "polimetria": {
+    "definition": "Uso de distintas medidas de verso o ritmo en una obra.",
+    "synonyms": [
+      "variedad de medidas"
+    ],
+    "example": {
+      "word": "polimetría",
+      "text": "El curso estudia la polimetría."
+    },
+    "exampleSynonym": {
+      "word": "variedad de medidas",
+      "text": "El curso estudia la variedad de medidas."
+    }
+  },
+  "polinosis": {
+    "definition": "Alergia causada por el polen.",
+    "synonyms": [
+      "alergia al polen"
+    ],
+    "example": {
+      "word": "polinosis",
+      "text": "La médica explicó la polinosis."
+    },
+    "exampleSynonym": {
+      "word": "alergia al polen",
+      "text": "La médica explicó la alergia al polen."
+    }
+  },
+  "polipodio": {
+    "definition": "Helecho de un grupo llamado Polypodium.",
+    "synonyms": [
+      "helecho"
+    ],
+    "example": {
+      "word": "polipodio",
+      "text": "El jardín tiene un polipodio."
+    },
+    "exampleSynonym": {
+      "word": "helecho",
+      "text": "El jardín tiene un helecho."
+    }
+  },
+  "poliptoton": {
+    "definition": "Repetición de una palabra en distintas formas gramaticales.",
+    "synonyms": [
+      "repetición de palabras"
+    ],
+    "example": {
+      "word": "políptoton",
+      "text": "El profesor señaló un políptoton."
+    },
+    "exampleSynonym": {
+      "word": "repetición de palabras",
+      "text": "El profesor señaló una repetición de palabras."
+    }
+  },
+  "polvazal": {
+    "definition": "Lugar cubierto de mucho polvo.",
+    "synonyms": [
+      "lugar polvoriento"
+    ],
+    "example": {
+      "word": "polvazal",
+      "text": "El camino era un polvazal."
+    },
+    "exampleSynonym": {
+      "word": "lugar polvoriento",
+      "text": "El camino era un lugar polvoriento."
+    }
+  },
+  "pomologia": {
+    "definition": "Estudio de las frutas y de los árboles frutales.",
+    "synonyms": [
+      "estudio de frutales"
+    ],
+    "example": {
+      "word": "pomología",
+      "text": "El curso trata de pomología."
+    },
+    "exampleSynonym": {
+      "word": "estudio de frutales",
+      "text": "El curso trata del estudio de frutales."
+    }
+  },
+  "popar": {
+    "definition": "Tratar a alguien como si valiera poco.",
+    "synonyms": [
+      "menospreciar"
+    ],
+    "example": {
+      "word": "popar",
+      "text": "No quiso popar a su compañero."
+    },
+    "exampleSynonym": {
+      "word": "menospreciar",
+      "text": "No quiso menospreciar a su compañero."
+    }
+  },
+  "popelin": {
+    "definition": "Tela fina con pequeñas líneas en relieve.",
+    "synonyms": [
+      "tela acanalada"
+    ],
+    "example": {
+      "word": "popelín",
+      "text": "Compró popelín para la camisa."
+    },
+    "exampleSynonym": {
+      "word": "tela acanalada",
+      "text": "Compró tela acanalada para la camisa."
+    }
+  },
+  "populacheria": {
+    "definition": "Conducta que busca agradar a la multitud con promesas fáciles.",
+    "synonyms": [
+      "demagogia"
+    ],
+    "example": {
+      "word": "populachería",
+      "text": "El artículo critica la populachería."
+    },
+    "exampleSynonym": {
+      "word": "demagogia",
+      "text": "El artículo critica la demagogia."
+    }
+  },
+  "porcicultura": {
+    "definition": "Cría de cerdos para obtener alimentos u otros productos.",
+    "synonyms": [
+      "cría de cerdos"
+    ],
+    "example": {
+      "word": "porcicultura",
+      "text": "El curso enseña porcicultura."
+    },
+    "exampleSynonym": {
+      "word": "cría de cerdos",
+      "text": "El curso enseña la cría de cerdos."
+    }
+  },
+  "pordiosear": {
+    "definition": "Pedir limosna con insistencia.",
+    "synonyms": [
+      "mendigar"
+    ],
+    "example": {
+      "word": "pordiosear",
+      "text": "El relato cuenta que salió a pordiosear."
+    },
+    "exampleSynonym": {
+      "word": "mendigar",
+      "text": "El relato cuenta que salió a mendigar."
+    }
+  },
+  "portabebes": {
+    "definition": "Soporte para llevar a un bebé sujeto al cuerpo.",
+    "synonyms": [
+      "soporte para bebés"
+    ],
+    "example": {
+      "word": "portabebés",
+      "text": "Usó un portabebés en el paseo."
+    },
+    "exampleSynonym": {
+      "word": "soporte para bebés",
+      "text": "Usó un soporte para bebés en el paseo."
+    }
+  },
+  "portalon": {
+    "definition": "Puerta grande de una entrada principal.",
+    "synonyms": [
+      "portón"
+    ],
+    "example": {
+      "word": "portalón",
+      "text": "Cerraron el portalón del patio."
+    },
+    "exampleSynonym": {
+      "word": "portón",
+      "text": "Cerraron el portón del patio."
+    }
+  },
+  "portamantas": {
+    "definition": "Bolsa o funda para llevar mantas.",
+    "synonyms": [
+      "bolsa para mantas"
+    ],
+    "example": {
+      "word": "portamantas",
+      "text": "Guardó la manta en el portamantas."
+    },
+    "exampleSynonym": {
+      "word": "bolsa para mantas",
+      "text": "Guardó la manta en la bolsa para mantas."
+    }
+  },
+  "portanola": {
+    "definition": "Abertura con tapa en el costado de un barco.",
+    "synonyms": [
+      "ojo de buey"
+    ],
+    "example": {
+      "word": "portañola",
+      "text": "El dibujo muestra una portañola."
+    },
+    "exampleSynonym": {
+      "word": "ojo de buey",
+      "text": "El dibujo muestra un ojo de buey."
+    }
+  },
+  "portapapeles": {
+    "definition": "Tablero con una pinza para sujetar papeles.",
+    "synonyms": [
+      "tabla sujetapapeles"
+    ],
+    "example": {
+      "word": "portapapeles",
+      "text": "Sujetó el formulario al portapapeles."
+    },
+    "exampleSynonym": {
+      "word": "tabla sujetapapeles",
+      "text": "Sujetó el formulario a la tabla sujetapapeles."
+    }
+  },
+  "posfecha": {
+    "definition": "Fecha escrita en un documento posterior a la verdadera.",
+    "synonyms": [
+      "fecha posterior"
+    ],
+    "example": {
+      "word": "posfecha",
+      "text": "El documento lleva una posfecha."
+    },
+    "exampleSynonym": {
+      "word": "fecha posterior",
+      "text": "El documento lleva una fecha posterior."
+    }
+  },
+  "posibilismo": {
+    "definition": "Tendencia a buscar objetivos que se pueden alcanzar.",
+    "synonyms": [
+      "enfoque práctico"
+    ],
+    "example": {
+      "word": "posibilismo",
+      "text": "El libro explica el posibilismo."
+    },
+    "exampleSynonym": {
+      "word": "enfoque práctico",
+      "text": "El libro explica ese enfoque práctico."
+    }
+  },
+  "postrar": {
+    "definition": "Dejar a alguien con muy pocas fuerzas.",
+    "synonyms": [
+      "debilitar"
+    ],
+    "example": {
+      "word": "postrar",
+      "text": "La enfermedad pudo postrarlo."
+    },
+    "exampleSynonym": {
+      "word": "debilitar",
+      "text": "La enfermedad pudo debilitarlo."
+    }
+  },
+  "poyata": {
+    "definition": "Estante donde se colocan objetos.",
+    "synonyms": [
+      "repisa"
+    ],
+    "example": {
+      "word": "poyata",
+      "text": "Dejó los vasos en la poyata."
+    },
+    "exampleSynonym": {
+      "word": "repisa",
+      "text": "Dejó los vasos en la repisa."
+    }
+  },
+  "pravedad": {
+    "definition": "Maldad en la forma de actuar.",
+    "synonyms": [
+      "perversidad"
+    ],
+    "example": {
+      "word": "pravedad",
+      "text": "El relato describe su pravedad."
+    },
+    "exampleSynonym": {
+      "word": "perversidad",
+      "text": "El relato describe su perversidad."
+    }
+  },
+  "preinscribir": {
+    "definition": "Inscribir a alguien antes de la inscripción definitiva.",
+    "synonyms": [
+      "registrar antes"
+    ],
+    "example": {
+      "word": "preinscribir",
+      "text": "Van a preinscribir al grupo."
+    },
+    "exampleSynonym": {
+      "word": "registrar antes",
+      "text": "Van a registrar antes al grupo."
+    }
+  },
+  "prerromanticismo": {
+    "definition": "Tendencia artística anterior al Romanticismo.",
+    "synonyms": [
+      "movimiento anterior al Romanticismo"
+    ],
+    "example": {
+      "word": "prerromanticismo",
+      "text": "La clase estudia el prerromanticismo."
+    },
+    "exampleSynonym": {
+      "word": "movimiento anterior al Romanticismo",
+      "text": "La clase estudia el movimiento anterior al Romanticismo."
+    }
+  },
+  "presuntuosidad": {
+    "definition": "Orgullo excesivo por los propios méritos.",
+    "synonyms": [
+      "arrogancia"
+    ],
+    "example": {
+      "word": "presuntuosidad",
+      "text": "Criticó su presuntuosidad."
+    },
+    "exampleSynonym": {
+      "word": "arrogancia",
+      "text": "Criticó su arrogancia."
+    }
+  },
+  "pretermitir": {
+    "definition": "Dejar algo sin tratar o mencionar.",
+    "synonyms": [
+      "omitir"
+    ],
+    "example": {
+      "word": "pretermitir",
+      "text": "No quiso pretermitir el asunto."
+    },
+    "exampleSynonym": {
+      "word": "omitir",
+      "text": "No quiso omitir el asunto."
+    }
+  },
+  "primacia": {
+    "definition": "Mayor importancia o autoridad.",
+    "synonyms": [
+      "superioridad"
+    ],
+    "example": {
+      "word": "primacía",
+      "text": "El texto explica su primacía."
+    },
+    "exampleSynonym": {
+      "word": "superioridad",
+      "text": "El texto explica su superioridad."
+    }
+  },
+  "primilla": {
+    "definition": "Cernícalo pequeño que suele vivir cerca de edificios.",
+    "synonyms": [
+      "ave pequeña"
+    ],
+    "example": {
+      "word": "primilla",
+      "text": "Vieron una primilla en el tejado."
+    },
+    "exampleSynonym": {
+      "word": "ave pequeña",
+      "text": "Vieron un ave pequeña en el tejado."
+    }
+  },
+  "pringote": {
+    "definition": "Mezcla de carne, tocino y chorizo del cocido.",
+    "synonyms": [
+      "mezcla de cocido"
+    ],
+    "example": {
+      "word": "pringote",
+      "text": "Sirvió el pringote en un plato."
+    },
+    "exampleSynonym": {
+      "word": "mezcla de cocido",
+      "text": "Sirvió la mezcla de cocido en un plato."
+    }
+  },
+  "procacidad": {
+    "definition": "Falta de vergüenza o respeto al hablar o actuar.",
+    "synonyms": [
+      "desvergüenza"
+    ],
+    "example": {
+      "word": "procacidad",
+      "text": "Respondió con procacidad."
+    },
+    "exampleSynonym": {
+      "word": "desvergüenza",
+      "text": "Respondió con desvergüenza."
+    }
+  },
+  "profanidad": {
+    "definition": "Carácter de algo que no es religioso o sagrado.",
+    "synonyms": [
+      "carácter secular"
+    ],
+    "example": {
+      "word": "profanidad",
+      "text": "El ensayo habla de la profanidad del texto."
+    },
+    "exampleSynonym": {
+      "word": "carácter secular",
+      "text": "El ensayo habla del carácter secular del texto."
+    }
+  },
+  "pugnante": {
+    "definition": "Que lucha o se esfuerza por conseguir algo.",
+    "synonyms": [
+      "que lucha"
+    ],
+    "example": {
+      "word": "pugnante",
+      "text": "El libro describe a un grupo pugnante."
+    },
+    "exampleSynonym": {
+      "word": "que lucha",
+      "text": "El libro describe a un grupo que lucha."
+    }
+  },
+  "puntura": {
+    "definition": "Herida que deja algo al pinchar la piel.",
+    "synonyms": [
+      "herida por pinchazo"
+    ],
+    "example": {
+      "word": "puntura",
+      "text": "El informe menciona una puntura."
+    },
+    "exampleSynonym": {
+      "word": "herida por pinchazo",
+      "text": "El informe menciona una herida por pinchazo."
+    }
+  },
+  "quebrantapiedras": {
+    "definition": "Máquina que rompe piedras en trozos pequeños.",
+    "synonyms": [
+      "trituradora de piedra"
+    ],
+    "example": {
+      "word": "quebrantapiedras",
+      "text": "La obra usa una quebrantapiedras."
+    },
+    "exampleSynonym": {
+      "word": "trituradora de piedra",
+      "text": "La obra usa una trituradora de piedra."
+    }
+  },
+  "quelachina": {
+    "definition": "Herramienta de madera para quitar yeso de una pared.",
+    "synonyms": [
+      "raspador de yeso"
+    ],
+    "example": {
+      "word": "quelachina",
+      "text": "Usó la quelachina en la pared."
+    },
+    "exampleSynonym": {
+      "word": "raspador de yeso",
+      "text": "Usó el raspador de yeso en la pared."
+    }
+  },
+  "quimosina": {
+    "definition": "Sustancia que cuaja la leche para hacer queso.",
+    "synonyms": [
+      "cuajo"
+    ],
+    "example": {
+      "word": "quimosina",
+      "text": "El curso menciona la quimosina."
+    },
+    "exampleSynonym": {
+      "word": "cuajo",
+      "text": "El curso menciona el cuajo."
+    }
+  },
+  "quintante": {
+    "definition": "Instrumento de navegación que mide ángulos.",
+    "synonyms": [
+      "medidor de ángulos"
+    ],
+    "example": {
+      "word": "quintante",
+      "text": "El museo muestra un quintante."
+    },
+    "exampleSynonym": {
+      "word": "medidor de ángulos",
+      "text": "El museo muestra un medidor de ángulos."
+    }
+  },
+  "raberon": {
+    "definition": "Extremo del tronco que no sirve para hacer tablas.",
+    "synonyms": [
+      "extremo del tronco"
+    ],
+    "example": {
+      "word": "raberón",
+      "text": "El taller retiró el raberón."
+    },
+    "exampleSynonym": {
+      "word": "extremo del tronco",
+      "text": "El taller retiró el extremo del tronco."
+    }
+  },
+  "rabion": {
+    "definition": "Tramo de río donde el agua corre con fuerza.",
+    "synonyms": [
+      "corriente rápida"
+    ],
+    "example": {
+      "word": "rabión",
+      "text": "La barca llegó al rabión."
+    },
+    "exampleSynonym": {
+      "word": "corriente rápida",
+      "text": "La barca llegó a la corriente rápida."
+    }
+  },
+  "reinal": {
+    "definition": "Cuerda corta y fuerte hecha con dos cabos retorcidos.",
+    "synonyms": [
+      "cuerda retorcida"
+    ],
+    "example": {
+      "word": "reinal",
+      "text": "El barco lleva un reinal."
+    },
+    "exampleSynonym": {
+      "word": "cuerda retorcida",
+      "text": "El barco lleva una cuerda retorcida."
+    }
+  },
+  "sulfamida": {
+    "definition": "Medicamento usado contra ciertas infecciones bacterianas.",
+    "synonyms": [
+      "medicina antibacteriana"
+    ],
+    "example": {
+      "word": "sulfamida",
+      "text": "El texto menciona una sulfamida."
+    },
+    "exampleSynonym": {
+      "word": "medicina antibacteriana",
+      "text": "El texto menciona una medicina antibacteriana."
+    }
+  },
+  "taleguilla": {
+    "definition": "Pantalón ajustado que forma parte del traje de torero.",
+    "synonyms": [
+      "pantalón de torero"
+    ],
+    "example": {
+      "word": "taleguilla",
+      "text": "El museo muestra una taleguilla."
+    },
+    "exampleSynonym": {
+      "word": "pantalón de torero",
+      "text": "El museo muestra un pantalón de torero."
+    }
+  },
+  "tarraya": {
+    "definition": "Red circular de pesca que se recoge con una cuerda.",
+    "synonyms": [
+      "red de pesca"
+    ],
+    "example": {
+      "word": "tarraya",
+      "text": "El pescador recogió la tarraya."
+    },
+    "exampleSynonym": {
+      "word": "red de pesca",
+      "text": "El pescador recogió la red de pesca."
+    }
+  },
+  "tenora": {
+    "definition": "Instrumento catalán de viento con dos lengüetas.",
+    "synonyms": [
+      "instrumento de viento"
+    ],
+    "example": {
+      "word": "tenora",
+      "text": "La banda tocó la tenora."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de viento",
+      "text": "La banda tocó el instrumento de viento."
+    }
+  },
+  "teologal": {
+    "definition": "Que tiene relación con Dios o la teología.",
+    "synonyms": [
+      "de Dios"
+    ],
+    "example": {
+      "word": "teologal",
+      "text": "El texto habla de una virtud teologal."
+    },
+    "exampleSynonym": {
+      "word": "de Dios",
+      "text": "El texto habla de una virtud de Dios."
+    }
+  },
+  "termonuclear": {
+    "definition": "Que tiene relación con reacciones nucleares a temperaturas muy altas.",
+    "synonyms": [
+      "de alta temperatura nuclear"
+    ],
+    "example": {
+      "word": "termonuclear",
+      "text": "El curso menciona la fusión termonuclear."
+    },
+    "exampleSynonym": {
+      "word": "de alta temperatura nuclear",
+      "text": "El curso menciona la fusión de alta temperatura nuclear."
+    }
+  },
+  "territorialidad": {
+    "definition": "Relación de algo o alguien con un territorio.",
+    "synonyms": [
+      "vínculo con un territorio"
+    ],
+    "example": {
+      "word": "territorialidad",
+      "text": "El texto estudia la territorialidad."
+    },
+    "exampleSynonym": {
+      "word": "vínculo con un territorio",
+      "text": "El texto estudia el vínculo con un territorio."
+    }
+  },
+  "personilla-2": {
+    "definition": "Persona de poco tamaño. Se dice con desprecio.",
+    "synonyms": [
+      "persona pequeña"
+    ],
+    "example": {
+      "word": "personilla",
+      "text": "El personaje llamó personilla al vecino."
+    },
+    "exampleSynonym": {
+      "word": "persona pequeña",
+      "text": "El personaje llamó persona pequeña al vecino."
+    }
+  },
+  "round2548-estoicismo-fortitude": {
+    "definition": "Capacidad de soportar dolor o problemas con calma.",
+    "synonyms": [
+      "fortaleza"
+    ],
+    "example": {
+      "word": "estoicismo",
+      "text": "Afrontó la espera con estoicismo."
+    },
+    "exampleSynonym": {
+      "word": "fortaleza",
+      "text": "Afrontó la espera con fortaleza."
+    }
+  },
+  "round2548-estoico-person": {
+    "definition": "Persona que soporta el dolor o los problemas con calma.",
+    "synonyms": [
+      "persona serena"
+    ],
+    "example": {
+      "word": "estoico",
+      "text": "Lo describieron como un estoico."
+    },
+    "exampleSynonym": {
+      "word": "persona serena",
+      "text": "Lo describieron como una persona serena."
+    }
+  },
+  "round2548-estomagar-figurative": {
+    "definition": "Causar disgusto o rechazo.",
+    "synonyms": [
+      "disgustar"
+    ],
+    "example": {
+      "word": "estomagar",
+      "text": "Su tono llegó a estomagar a todos."
+    },
+    "exampleSynonym": {
+      "word": "disgustar",
+      "text": "Su tono llegó a disgustar a todos."
+    }
+  },
+  "round2550-estorbar-annoy": {
+    "definition": "Molestar o incomodar a alguien.",
+    "synonyms": [
+      "molestar"
+    ],
+    "example": {
+      "word": "estorbar",
+      "text": "No quiero estorbar durante la reunión."
+    },
+    "exampleSynonym": {
+      "word": "molestar",
+      "text": "No quiero molestar durante la reunión."
+    }
+  },
+  "round2553-estraza-textile": {
+    "definition": "Restos de tela que se usan para fabricar papel.",
+    "synonyms": [
+      "estrazo"
+    ],
+    "example": {
+      "word": "estraza",
+      "text": "El taller utilizaba estraza para hacer papel."
+    },
+    "exampleSynonym": {
+      "word": "estrazo",
+      "text": "El taller utilizaba estrazo para hacer papel."
+    }
+  },
+  "round2553-estratificar-groups": {
+    "definition": "Dividir personas en grupos según sus diferencias.",
+    "synonyms": [
+      "clasificar en grupos"
+    ],
+    "example": {
+      "word": "estratificar",
+      "text": "El estudio decidió estratificar a la población."
+    },
+    "exampleSynonym": {
+      "word": "clasificar en grupos",
+      "text": "El estudio decidió clasificar en grupos a la población."
+    }
+  },
+  "round2555-estremecer-emotion": {
+    "definition": "Causar una emoción intensa o una gran impresión.",
+    "synonyms": [
+      "conmover"
+    ],
+    "example": {
+      "word": "estremecer",
+      "text": "La noticia pudo estremecer al pueblo."
+    },
+    "exampleSynonym": {
+      "word": "conmover",
+      "text": "La noticia pudo conmover al pueblo."
+    }
+  },
+  "round2557-estribar-founded": {
+    "definition": "Tener una idea o decisión su base en algo.",
+    "synonyms": [
+      "fundarse"
+    ],
+    "example": {
+      "word": "estribar",
+      "text": "La decisión puede estribar en esos datos."
+    },
+    "exampleSynonym": {
+      "word": "fundarse",
+      "text": "La decisión puede fundarse en esos datos."
+    }
+  },
+  "round2560-estructura-support": {
+    "definition": "Conjunto de piezas que sostiene una construcción u objeto.",
+    "synonyms": [
+      "armazón"
+    ],
+    "example": {
+      "word": "estructura",
+      "text": "Revisaron la estructura del edificio."
+    },
+    "exampleSynonym": {
+      "word": "armazón",
+      "text": "Revisaron el armazón del edificio."
+    }
+  },
+  "round2561-estrujar-liquid": {
+    "definition": "Apretar fruta u otra cosa para sacar su líquido.",
+    "synonyms": [
+      "exprimir"
+    ],
+    "example": {
+      "word": "estrujar",
+      "text": "Vamos a estrujar las naranjas."
+    },
+    "exampleSynonym": {
+      "word": "exprimir",
+      "text": "Vamos a exprimir las naranjas."
+    }
+  },
+  "round2563-estufa-greenhouse": {
+    "definition": "Lugar cerrado que conserva calor para cultivar plantas.",
+    "synonyms": [
+      "invernadero"
+    ],
+    "example": {
+      "word": "estufa",
+      "text": "Cultivan flores en la estufa."
+    },
+    "exampleSynonym": {
+      "word": "invernadero",
+      "text": "Cultivan flores en el invernadero."
+    }
+  },
+  "round2566-eternidad-long-time": {
+    "definition": "Tiempo que parece muy largo.",
+    "synonyms": [
+      "muchísimo tiempo"
+    ],
+    "example": {
+      "word": "eternidad",
+      "text": "La espera fue una eternidad."
+    },
+    "exampleSynonym": {
+      "word": "muchísimo tiempo",
+      "text": "La espera duró muchísimo tiempo."
+    }
+  },
+  "round2566-eternizar-lasting": {
+    "definition": "Hacer que algo dure para siempre o mucho tiempo.",
+    "synonyms": [
+      "perpetuar"
+    ],
+    "example": {
+      "word": "eternizar",
+      "text": "No quiere eternizar la discusión."
+    },
+    "exampleSynonym": {
+      "word": "perpetuar",
+      "text": "No quiere perpetuar la discusión."
+    }
+  },
+  "round2574-evacuar-empty": {
+    "definition": "Vaciar un espacio o recipiente de su contenido.",
+    "synonyms": [
+      "vaciar"
+    ],
+    "example": {
+      "word": "evacuar",
+      "text": "Hay que evacuar el agua del depósito."
+    },
+    "exampleSynonym": {
+      "word": "vaciar",
+      "text": "Hay que vaciar el agua del depósito."
+    }
+  },
+  "round2578-exaltar-increase": {
+    "definition": "Hacer más intenso un sentimiento o una reacción.",
+    "synonyms": [
+      "intensificar"
+    ],
+    "example": {
+      "word": "exaltar",
+      "text": "El discurso pudo exaltar los ánimos."
+    },
+    "exampleSynonym": {
+      "word": "intensificar",
+      "text": "El discurso pudo intensificar los ánimos."
+    }
+  },
+  "round2578-exaltar-elevate": {
+    "definition": "Dar a alguien un puesto o rango más alto.",
+    "synonyms": [
+      "elevar"
+    ],
+    "example": {
+      "word": "exaltar",
+      "text": "El grupo decidió exaltar al poeta."
+    },
+    "exampleSynonym": {
+      "word": "elevar",
+      "text": "El grupo decidió elevar al poeta a un puesto destacado."
+    }
+  },
+  "round2579-exasperar-worsen": {
+    "definition": "Hacer que un dolor o sentimiento sea más intenso.",
+    "synonyms": [
+      "agravar"
+    ],
+    "example": {
+      "word": "exasperar",
+      "text": "El ruido puede exasperar el malestar."
+    },
+    "exampleSynonym": {
+      "word": "agravar",
+      "text": "El ruido puede agravar el malestar."
+    }
+  },
+  "round2580-excedente-noun": {
+    "definition": "Cantidad que sobra después de cubrir lo necesario.",
+    "synonyms": [
+      "sobrante"
+    ],
+    "example": {
+      "word": "excedente",
+      "text": "El excedente se guardó para mañana."
+    },
+    "exampleSynonym": {
+      "word": "sobrante",
+      "text": "El sobrante se guardó para mañana."
+    }
+  },
+  "round2580-exceder-surpass": {
+    "definition": "Ser mayor o mejor que algo o alguien en algún aspecto.",
+    "synonyms": [
+      "superar"
+    ],
+    "example": {
+      "word": "exceder",
+      "text": "La cifra puede exceder el límite."
+    },
+    "exampleSynonym": {
+      "word": "superar",
+      "text": "La cifra puede superar el límite."
+    }
+  },
+  "round2575-evangelizar-promote": {
+    "definition": "Promover una idea o actividad con mucho entusiasmo.",
+    "synonyms": [
+      "difundir con entusiasmo"
+    ],
+    "example": {
+      "word": "evangelizar",
+      "text": "Quiso evangelizar sobre el proyecto."
+    },
+    "exampleSynonym": {
+      "word": "difundir con entusiasmo",
+      "text": "Quiso difundir con entusiasmo el proyecto."
+    }
+  },
+  "round2585-excusar-avoid": {
+    "definition": "Evitar que ocurra algo molesto o perjudicial.",
+    "synonyms": [
+      "evitar"
+    ],
+    "example": {
+      "word": "excusar",
+      "text": "Podemos excusar un viaje extra."
+    },
+    "exampleSynonym": {
+      "word": "evitar",
+      "text": "Podemos evitar un viaje extra."
+    }
+  },
+  "round2660-fervor-heat": {
+    "definition": "Calor muy intenso, como el del sol.",
+    "synonyms": [
+      "calor intenso"
+    ],
+    "example": {
+      "word": "fervor",
+      "text": "Buscó sombra ante el fervor del sol."
+    },
+    "exampleSynonym": {
+      "word": "calor intenso",
+      "text": "Buscó sombra ante el calor intenso del sol."
+    }
+  }
+}
