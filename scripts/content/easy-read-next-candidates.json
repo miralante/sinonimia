@@ -363,6 +363,97 @@
       "example": "El libro explica el mitridatismo.",
       "exampleSynonym": "El libro explica la resistencia a un veneno.",
       "source": "https://dle.rae.es/mitridatismo"
+    },
+    "cotillo": {
+      "definition": "Parte de una herramienta que queda al lado contrario del filo.",
+      "synonyms": [
+        "parte roma"
+      ],
+      "example": "El cotillo del hacha está gastado.",
+      "exampleSynonym": "La parte roma del hacha está gastada.",
+      "source": "https://dle.rae.es/cotillo"
+    },
+    "macheta": {
+      "definition": "Cuchilla ancha y pesada para cortar carne.",
+      "synonyms": [
+        "cuchilla de carnicero"
+      ],
+      "example": "El carnicero usa una macheta.",
+      "exampleSynonym": "El carnicero usa una cuchilla de carnicero.",
+      "source": "https://dle.rae.es/macheta"
+    },
+    "round2457-escarpelo-medical": {
+      "definition": "Instrumento médico de hoja fina para cortar tejidos.",
+      "synonyms": [
+        "bisturí"
+      ],
+      "example": "El médico usa un escarpelo.",
+      "exampleSynonym": "El médico usa un bisturí.",
+      "source": "https://dle.rae.es/escarpelo"
+    },
+    "round3443-malla-link": {
+      "definition": "Anillo metálico unido a otros para formar una malla.",
+      "synonyms": [
+        "eslabón"
+      ],
+      "example": "El dibujo muestra un anillo de la malla.",
+      "exampleSynonym": "El dibujo muestra un eslabón.",
+      "source": "https://dle.rae.es/malla"
+    },
+    "round3583-microsporofila-2": {
+      "definition": "Parte de una flor que produce polen.",
+      "synonyms": [
+        "estambre"
+      ],
+      "example": "El dibujo señala la microsporofila.",
+      "exampleSynonym": "El dibujo señala el estambre.",
+      "source": "https://dle.rae.es/microsporofila"
+    },
+    "round2374-enredar-catch-net": {
+      "definition": "Atrapar un animal o un pez en una red.",
+      "synonyms": [
+        "atrapar con una red"
+      ],
+      "example": "Las redes pueden enredar a los peces.",
+      "exampleSynonym": "Las redes pueden atrapar a los peces.",
+      "source": "https://dle.rae.es/enredar"
+    },
+    "round2416-enviscar-bird-stuck": {
+      "definition": "Quedar un ave o un insecto pegado a una sustancia pegajosa.",
+      "synonyms": [
+        "quedar pegado"
+      ],
+      "example": "El pájaro llegó a enviscarse.",
+      "exampleSynonym": "El pájaro quedó pegado.",
+      "source": "https://dle.rae.es/enviscar"
+    },
+    "fajador": {
+      "definition": "En boxeo, persona que pelea muy cerca de su rival.",
+      "synonyms": [
+        "boxeador de ataque"
+      ],
+      "example": "El entrenador llamó fajador al boxeador.",
+      "exampleSynonym": "El entrenador llamó boxeador de ataque al deportista.",
+      "source": "https://dle.rae.es/fajador"
+    },
+    "lacerador": {
+      "definition": "Que causa heridas o un dolor intenso.",
+      "synonyms": [
+        "doloroso",
+        "hiriente"
+      ],
+      "example": "El relato describe un dolor lacerador.",
+      "exampleSynonym": "El relato describe un dolor intenso.",
+      "source": "https://dle.rae.es/lacerador"
+    },
+    "manjolar": {
+      "definition": "Llevar un ave de caza en la mano, una cesta o una jaula.",
+      "synonyms": [
+        "llevar un ave"
+      ],
+      "example": "El texto habla de manjolar el ave.",
+      "exampleSynonym": "El texto habla de llevar el ave.",
+      "source": "https://dle.rae.es/manjolar"
     }
   }
 }
