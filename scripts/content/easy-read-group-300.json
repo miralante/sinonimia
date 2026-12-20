@@ -672,31 +672,31 @@
     }
   },
   "round2684-fisgar-fisga": {
-    "definition": "Pescar con una fisga.",
+    "definition": "Pescar con una fisga, un instrumento parecido a un arpón.",
     "synonyms": [
-      "pescar"
+      "pescar con fisga"
     ],
     "example": {
       "word": "fisgar",
-      "text": "El libro menciona fisgar."
+      "text": "El libro menciona fisgar en el río."
     },
     "exampleSynonym": {
-      "word": "pescar",
-      "text": "El libro menciona pescar."
+      "word": "pescar con fisga",
+      "text": "El libro menciona pescar con fisga en el río."
     }
   },
   "round2374-enredar-set-nets": {
-    "definition": "Extender o preparar redes para cazar.",
+    "definition": "Extender o preparar las redes para cazar.",
     "synonyms": [
       "preparar las redes"
     ],
     "example": {
       "word": "enredar",
-      "text": "El texto habla de enredar las redes."
+      "text": "El texto habla de enredar para la caza."
     },
     "exampleSynonym": {
       "word": "preparar las redes",
-      "text": "El texto habla de preparar las redes."
+      "text": "El texto habla de preparar las redes para la caza."
     }
   }
 }

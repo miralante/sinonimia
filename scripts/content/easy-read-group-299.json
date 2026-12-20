@@ -117,7 +117,7 @@
       "exención del impuesto"
     ],
     "example": {
-      "word": "Plusvalía del muerto",
+      "word": "plusvalía del muerto",
       "text": "El texto menciona la plusvalía del muerto."
     },
     "exampleSynonym": {
@@ -666,11 +666,11 @@
     ],
     "example": {
       "word": "fajador",
-      "text": "El entrenador llamó fajador al boxeador."
+      "text": "El entrenador describió al fajador."
     },
     "exampleSynonym": {
       "word": "boxeador resistente",
-      "text": "El entrenador llamó boxeador resistente al deportista."
+      "text": "El entrenador describió al boxeador resistente."
     }
   },
   "lacerador": {
