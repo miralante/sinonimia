@@ -1,0 +1,1402 @@
+{
+  "pelleja": {
+    "definition": "Piel que se ha quitado del cuerpo de un animal.",
+    "synonyms": [
+      "pellejo"
+    ],
+    "example": {
+      "word": "pelleja",
+      "text": "El texto menciona una pelleja."
+    },
+    "exampleSynonym": {
+      "word": "pellejo",
+      "text": "El texto menciona un pellejo."
+    }
+  },
+  "pinado": {
+    "definition": "Dicho de una hoja, con hojuelas a ambos lados del eje.",
+    "synonyms": [
+      "hoja pinnada"
+    ],
+    "example": {
+      "word": "pinada",
+      "text": "Dibujó una hoja pinada."
+    },
+    "exampleSynonym": {
+      "word": "hoja pinnada",
+      "text": "Dibujó una hoja pinnada."
+    }
+  },
+  "potranca": {
+    "definition": "Yegua joven que aún no tiene más de tres años.",
+    "synonyms": [
+      "yegua joven"
+    ],
+    "example": {
+      "word": "potranca",
+      "text": "La potranca corre por el prado."
+    },
+    "exampleSynonym": {
+      "word": "yegua joven",
+      "text": "La yegua joven corre por el prado."
+    }
+  },
+  "potrilla": {
+    "definition": "Yegua que aún no ha cumplido tres años.",
+    "synonyms": [
+      "potranca"
+    ],
+    "example": {
+      "word": "potrilla",
+      "text": "La potrilla duerme en el establo."
+    },
+    "exampleSynonym": {
+      "word": "potranca",
+      "text": "La potranca duerme en el establo."
+    }
+  },
+  "prospectivo": {
+    "definition": "Relacionado con lo que se prevé para el futuro.",
+    "synonyms": [
+      "orientado al futuro"
+    ],
+    "example": {
+      "word": "prospectivo",
+      "text": "El estudio es prospectivo."
+    },
+    "exampleSynonym": {
+      "word": "orientado al futuro",
+      "text": "El estudio está orientado al futuro."
+    }
+  },
+  "psicolinguistico": {
+    "definition": "Relacionado con el estudio de cómo la mente procesa el lenguaje.",
+    "synonyms": [
+      "de la psicolingüística"
+    ],
+    "example": {
+      "word": "psicolingüístico",
+      "text": "Estudia el proceso psicolingüístico."
+    },
+    "exampleSynonym": {
+      "word": "de la psicolingüística",
+      "text": "Estudia el proceso de la psicolingüística."
+    }
+  },
+  "pulguero": {
+    "definition": "Cárcel donde se retenía a alguien antes del juicio.",
+    "synonyms": [
+      "cárcel preventiva"
+    ],
+    "example": {
+      "word": "pulguero",
+      "text": "El relato menciona el pulguero."
+    },
+    "exampleSynonym": {
+      "word": "cárcel preventiva",
+      "text": "El relato menciona la cárcel preventiva."
+    }
+  },
+  "sombrerera": {
+    "definition": "Mujer que fabrica o vende sombreros.",
+    "synonyms": [
+      "vendedora de sombreros"
+    ],
+    "example": {
+      "word": "sombrerera",
+      "text": "La sombrerera abrió su tienda."
+    },
+    "exampleSynonym": {
+      "word": "vendedora de sombreros",
+      "text": "La vendedora de sombreros abrió su tienda."
+    }
+  },
+  "tartana": {
+    "definition": "Carruaje cubierto, normalmente de dos ruedas.",
+    "synonyms": [
+      "carro cubierto"
+    ],
+    "example": {
+      "word": "tartana",
+      "text": "Llegaron en una tartana."
+    },
+    "exampleSynonym": {
+      "word": "carro cubierto",
+      "text": "Llegaron en un carro cubierto."
+    }
+  },
+  "terrazo": {
+    "definition": "Suelo hecho de trozos de piedra unidos y pulidos.",
+    "synonyms": [
+      "pavimento de piedra pulida"
+    ],
+    "example": {
+      "word": "terrazo",
+      "text": "El suelo es de terrazo."
+    },
+    "exampleSynonym": {
+      "word": "pavimento de piedra pulida",
+      "text": "El suelo es de pavimento de piedra pulida."
+    }
+  },
+  "tobillero": {
+    "definition": "Prenda o soporte que protege o sujeta el tobillo.",
+    "synonyms": [
+      "soporte para el tobillo"
+    ],
+    "example": {
+      "word": "tobillero",
+      "text": "Se puso el tobillero."
+    },
+    "exampleSynonym": {
+      "word": "soporte para el tobillo",
+      "text": "Se puso el soporte para el tobillo."
+    }
+  },
+  "sombria": {
+    "definition": "Con poca luz o cubierta de sombra.",
+    "synonyms": [
+      "oscura"
+    ],
+    "example": {
+      "word": "sombría",
+      "text": "La calle estaba sombría."
+    },
+    "exampleSynonym": {
+      "word": "oscura",
+      "text": "La calle estaba oscura."
+    }
+  },
+  "bulerias": {
+    "definition": "Cante y baile flamenco de ritmo rápido y vivo.",
+    "synonyms": [
+      "estilo flamenco"
+    ],
+    "example": {
+      "word": "bulerías",
+      "text": "Bailaron bulerías."
+    },
+    "exampleSynonym": {
+      "word": "estilo flamenco",
+      "text": "Bailaron ese estilo flamenco."
+    }
+  },
+  "canera": {
+    "definition": "Empresa que cultiva y procesa la caña de azúcar.",
+    "synonyms": [
+      "empresa azucarera"
+    ],
+    "example": {
+      "word": "cañera",
+      "text": "La cañera abrió una fábrica."
+    },
+    "exampleSynonym": {
+      "word": "empresa azucarera",
+      "text": "La empresa azucarera abrió una fábrica."
+    }
+  },
+  "cardinas": {
+    "definition": "Adornos góticos con forma de hojas de cardo.",
+    "synonyms": [
+      "motivos con forma de hoja de cardo"
+    ],
+    "example": {
+      "word": "cardinas",
+      "text": "El dibujo muestra cardinas."
+    },
+    "exampleSynonym": {
+      "word": "motivos con forma de hoja de cardo",
+      "text": "El dibujo muestra motivos con forma de hoja de cardo."
+    }
+  },
+  "chachas": {
+    "definition": "Mujeres que limpian o cuidan casas ajenas. Es una palabra informal.",
+    "synonyms": [
+      "trabajadoras domésticas"
+    ],
+    "example": {
+      "word": "chachas",
+      "text": "El relato menciona a las chachas."
+    },
+    "exampleSynonym": {
+      "word": "trabajadoras domésticas",
+      "text": "El relato menciona a las trabajadoras domésticas."
+    }
+  },
+  "cubeto": {
+    "definition": "Recipiente de madera más pequeño que una cubeta.",
+    "synonyms": [
+      "recipiente de madera"
+    ],
+    "example": {
+      "word": "cubeto",
+      "text": "Llenó el cubeto de agua."
+    },
+    "exampleSynonym": {
+      "word": "recipiente de madera",
+      "text": "Llenó el recipiente de madera de agua."
+    }
+  },
+  "diasporo": {
+    "definition": "Mineral gris o pardo formado por alúmina hidratada.",
+    "synonyms": [
+      "mineral de alúmina"
+    ],
+    "example": {
+      "word": "diásporo",
+      "text": "El museo muestra un diásporo."
+    },
+    "exampleSynonym": {
+      "word": "mineral de alúmina",
+      "text": "El museo muestra un mineral de alúmina."
+    }
+  },
+  "laparoscopio": {
+    "definition": "Instrumento óptico para observar el interior del abdomen.",
+    "synonyms": [
+      "instrumento de laparoscopia"
+    ],
+    "example": {
+      "word": "laparoscopio",
+      "text": "El médico usó un laparoscopio."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de laparoscopia",
+      "text": "El médico usó un instrumento de laparoscopia."
+    }
+  },
+  "mollejo": {
+    "definition": "Blando al tacto.",
+    "synonyms": [
+      "suave"
+    ],
+    "example": {
+      "word": "mollejo",
+      "text": "El tejido parecía mollejo."
+    },
+    "exampleSynonym": {
+      "word": "suave",
+      "text": "El tejido parecía suave."
+    }
+  },
+  "negrilla": {
+    "definition": "Letra con trazos más gruesos de lo habitual.",
+    "synonyms": [
+      "letra negrita"
+    ],
+    "example": {
+      "word": "negrilla",
+      "text": "El título está en negrilla."
+    },
+    "exampleSynonym": {
+      "word": "letra negrita",
+      "text": "El título está en letra negrita."
+    }
+  },
+  "piquera": {
+    "definition": "Abertura pequeña por donde entran y salen las abejas.",
+    "synonyms": [
+      "abertura de la colmena"
+    ],
+    "example": {
+      "word": "piquera",
+      "text": "La piquera estaba libre."
+    },
+    "exampleSynonym": {
+      "word": "abertura de la colmena",
+      "text": "La abertura de la colmena estaba libre."
+    }
+  },
+  "rejado": {
+    "definition": "Verja que cierra un espacio.",
+    "synonyms": [
+      "verja"
+    ],
+    "example": {
+      "word": "rejado",
+      "text": "Cerraron el jardín con un rejado."
+    },
+    "exampleSynonym": {
+      "word": "verja",
+      "text": "Cerraron el jardín con una verja."
+    }
+  },
+  "sordino": {
+    "definition": "Pieza que reduce el sonido de un instrumento musical.",
+    "synonyms": [
+      "apagador"
+    ],
+    "example": {
+      "word": "sordino",
+      "text": "El músico colocó el sordino."
+    },
+    "exampleSynonym": {
+      "word": "apagador",
+      "text": "El músico colocó el apagador."
+    }
+  },
+  "tunico": {
+    "definition": "Prenda amplia que cubre el cuerpo desde el cuello hasta las piernas.",
+    "synonyms": [
+      "ropaje"
+    ],
+    "example": {
+      "word": "túnico",
+      "text": "Llevaba un túnico largo."
+    },
+    "exampleSynonym": {
+      "word": "ropaje",
+      "text": "Llevaba un ropaje largo."
+    }
+  },
+  "dulcero": {
+    "definition": "Persona a la que le gustan mucho los dulces.",
+    "synonyms": [
+      "aficionado a los dulces"
+    ],
+    "example": {
+      "word": "dulcero",
+      "text": "Mi hermano es dulcero."
+    },
+    "exampleSynonym": {
+      "word": "aficionado a los dulces",
+      "text": "Mi hermano es aficionado a los dulces."
+    }
+  },
+  "facero": {
+    "definition": "En Navarra, relacionado con un acuerdo entre pueblos para compartir terrenos comunales.",
+    "synonyms": [
+      "de una facería"
+    ],
+    "example": {
+      "word": "facero",
+      "text": "Consultaron el acuerdo facero."
+    },
+    "exampleSynonym": {
+      "word": "de una facería",
+      "text": "Consultaron el acuerdo de una facería."
+    }
+  },
+  "napeo": {
+    "definition": "Relacionado con las napeas, ninfas de los bosques en la mitología.",
+    "synonyms": [
+      "de las napeas"
+    ],
+    "example": {
+      "word": "napeo",
+      "text": "El poema menciona un bosque napeo."
+    },
+    "exampleSynonym": {
+      "word": "de las napeas",
+      "text": "El poema menciona un bosque de las napeas."
+    }
+  },
+  "raposero": {
+    "definition": "Relacionado con el zorro.",
+    "synonyms": [
+      "zorruno"
+    ],
+    "example": {
+      "word": "raposero",
+      "text": "El relato describe su aspecto raposero."
+    },
+    "exampleSynonym": {
+      "word": "zorruno",
+      "text": "El relato describe su aspecto zorruno."
+    }
+  },
+  "cristalera": {
+    "definition": "Armario con puertas o lados de cristal.",
+    "synonyms": [
+      "vitrina"
+    ],
+    "example": {
+      "word": "cristalera",
+      "text": "Puso los vasos en la cristalera."
+    },
+    "exampleSynonym": {
+      "word": "vitrina",
+      "text": "Puso los vasos en la vitrina."
+    }
+  },
+  "esteroidico": {
+    "definition": "Relacionado con los esteroides.",
+    "synonyms": [
+      "de los esteroides"
+    ],
+    "example": {
+      "word": "esteroídico",
+      "text": "El texto menciona un efecto esteroídico."
+    },
+    "exampleSynonym": {
+      "word": "de los esteroides",
+      "text": "El texto menciona un efecto de los esteroides."
+    }
+  },
+  "isoterma": {
+    "definition": "Curva que une puntos con la misma temperatura media anual.",
+    "synonyms": [
+      "curva de igual temperatura"
+    ],
+    "example": {
+      "word": "isoterma",
+      "text": "El mapa muestra una isoterma."
+    },
+    "exampleSynonym": {
+      "word": "curva de igual temperatura",
+      "text": "El mapa muestra una curva de igual temperatura."
+    }
+  },
+  "napea": {
+    "definition": "Ninfa que vivía en los bosques según la mitología clásica.",
+    "synonyms": [
+      "ninfa de los bosques"
+    ],
+    "example": {
+      "word": "napea",
+      "text": "El poema menciona una napea."
+    },
+    "exampleSynonym": {
+      "word": "ninfa de los bosques",
+      "text": "El poema menciona una ninfa de los bosques."
+    }
+  },
+  "palomera": {
+    "definition": "Palomar pequeño donde se crían palomas domésticas.",
+    "synonyms": [
+      "pichonera"
+    ],
+    "example": {
+      "word": "palomera",
+      "text": "Las palomas volvieron a la palomera."
+    },
+    "exampleSynonym": {
+      "word": "pichonera",
+      "text": "Las palomas volvieron a la pichonera."
+    }
+  },
+  "raposera": {
+    "definition": "Madriguera donde viven los zorros.",
+    "synonyms": [
+      "madriguera"
+    ],
+    "example": {
+      "word": "raposera",
+      "text": "El zorro volvió a la raposera."
+    },
+    "exampleSynonym": {
+      "word": "madriguera",
+      "text": "El zorro volvió a la madriguera."
+    }
+  },
+  "santera": {
+    "definition": "Mujer que cuida un santuario.",
+    "synonyms": [
+      "guardiana del santuario"
+    ],
+    "example": {
+      "word": "santera",
+      "text": "La santera abrió las puertas."
+    },
+    "exampleSynonym": {
+      "word": "guardiana del santuario",
+      "text": "La guardiana del santuario abrió las puertas."
+    }
+  },
+  "tintorera": {
+    "definition": "Tiburón grande de color azul grisáceo.",
+    "synonyms": [
+      "tiburón azul"
+    ],
+    "example": {
+      "word": "tintorera",
+      "text": "Vieron una tintorera en el mar."
+    },
+    "exampleSynonym": {
+      "word": "tiburón azul",
+      "text": "Vieron un tiburón azul en el mar."
+    }
+  },
+  "embarbillar": {
+    "definition": "Unir dos piezas de madera con cortes diagonales que encajan.",
+    "synonyms": [
+      "ensamblar"
+    ],
+    "example": {
+      "word": "embarbillar",
+      "text": "Necesitan embarbillar las piezas."
+    },
+    "exampleSynonym": {
+      "word": "ensamblar",
+      "text": "Necesitan ensamblar las piezas."
+    }
+  },
+  "ozonizar": {
+    "definition": "Tratar agua o aire con ozono.",
+    "synonyms": [
+      "ozonar"
+    ],
+    "example": {
+      "word": "ozonizar",
+      "text": "La instalación permite ozonizar el agua."
+    },
+    "exampleSynonym": {
+      "word": "ozonar",
+      "text": "La instalación permite ozonar el agua."
+    }
+  },
+  "apocaliptico": {
+    "definition": "Relacionado con el Apocalipsis, último libro del Nuevo Testamento.",
+    "synonyms": [
+      "del Apocalipsis"
+    ],
+    "example": {
+      "word": "apocalíptica",
+      "text": "El cuadro muestra una escena apocalíptica."
+    },
+    "exampleSynonym": {
+      "word": "del Apocalipsis",
+      "text": "El cuadro muestra una escena del Apocalipsis."
+    }
+  },
+  "aponeurotico": {
+    "definition": "Relacionado con una lámina de tejido que une músculos y tendones.",
+    "synonyms": [
+      "de la aponeurosis"
+    ],
+    "example": {
+      "word": "aponeurótico",
+      "text": "El texto menciona el tejido aponeurótico."
+    },
+    "exampleSynonym": {
+      "word": "de la aponeurosis",
+      "text": "El texto menciona el tejido de la aponeurosis."
+    }
+  },
+  "asintota": {
+    "definition": "Recta a la que una curva se acerca cada vez más.",
+    "synonyms": [
+      "recta límite"
+    ],
+    "example": {
+      "word": "asíntota",
+      "text": "Dibujó una asíntota."
+    },
+    "exampleSynonym": {
+      "word": "recta límite",
+      "text": "Dibujó una recta límite."
+    }
+  },
+  "atelectasia": {
+    "definition": "Colapso de una parte del pulmón.",
+    "synonyms": [
+      "colapso parcial del pulmón"
+    ],
+    "example": {
+      "word": "atelectasia",
+      "text": "El informe menciona la atelectasia."
+    },
+    "exampleSynonym": {
+      "word": "colapso parcial del pulmón",
+      "text": "El informe menciona el colapso parcial del pulmón."
+    }
+  },
+  "atresia": {
+    "definition": "Ausencia de una abertura o conducto que normalmente existe en el cuerpo.",
+    "synonyms": [
+      "imperforación"
+    ],
+    "example": {
+      "word": "atresia",
+      "text": "El médico mencionó la atresia."
+    },
+    "exampleSynonym": {
+      "word": "imperforación",
+      "text": "El médico mencionó la imperforación."
+    }
+  },
+  "bioestadistica": {
+    "definition": "Uso de la estadística para estudiar la biología y la salud.",
+    "synonyms": [
+      "estadística aplicada a la biología"
+    ],
+    "example": {
+      "word": "bioestadística",
+      "text": "Estudia bioestadística."
+    },
+    "exampleSynonym": {
+      "word": "estadística aplicada a la biología",
+      "text": "Estudia estadística aplicada a la biología."
+    }
+  },
+  "boicotear": {
+    "definition": "Dejar de apoyar algo o comerciar con ello para perjudicarlo.",
+    "synonyms": [
+      "hacer boicot a"
+    ],
+    "example": {
+      "word": "boicotear",
+      "text": "Decidieron boicotear la empresa."
+    },
+    "exampleSynonym": {
+      "word": "hacer boicot a",
+      "text": "Decidieron hacer boicot a la empresa."
+    }
+  },
+  "braquiopodo": {
+    "definition": "Animal marino sin columna vertebral protegido por dos valvas desiguales.",
+    "synonyms": [
+      "animal marino de dos valvas"
+    ],
+    "example": {
+      "word": "braquiópodo",
+      "text": "Encontraron un braquiópodo."
+    },
+    "exampleSynonym": {
+      "word": "animal marino de dos valvas",
+      "text": "Encontraron un animal marino de dos valvas."
+    }
+  },
+  "camisero": {
+    "definition": "Relacionado con las camisas.",
+    "synonyms": [
+      "camisas"
+    ],
+    "example": {
+      "word": "camisera",
+      "text": "La tienda camisera vende ropa."
+    },
+    "exampleSynonym": {
+      "word": "camisas",
+      "text": "La tienda vende camisas."
+    }
+  },
+  "camorrero": {
+    "definition": "Que suele buscar peleas o provocar discusiones.",
+    "synonyms": [
+      "pendenciero"
+    ],
+    "example": {
+      "word": "camorrero",
+      "text": "Era un hombre camorrero."
+    },
+    "exampleSynonym": {
+      "word": "pendenciero",
+      "text": "Era un hombre pendenciero."
+    }
+  },
+  "canicular": {
+    "definition": "Relacionado con los días más calurosos del verano.",
+    "synonyms": [
+      "calor de verano"
+    ],
+    "example": {
+      "word": "canicular",
+      "text": "Sufrieron el calor canicular."
+    },
+    "exampleSynonym": {
+      "word": "calor de verano",
+      "text": "Sufrieron el calor de verano."
+    }
+  },
+  "carbohidrato": {
+    "definition": "Nutriente que aporta energía al cuerpo.",
+    "synonyms": [
+      "glúcido"
+    ],
+    "example": {
+      "word": "carbohidrato",
+      "text": "El pan contiene un carbohidrato."
+    },
+    "exampleSynonym": {
+      "word": "glúcido",
+      "text": "El pan contiene un glúcido."
+    }
+  },
+  "cariotipo": {
+    "definition": "Conjunto completo de cromosomas de una célula o individuo.",
+    "synonyms": [
+      "conjunto de cromosomas"
+    ],
+    "example": {
+      "word": "cariotipo",
+      "text": "El informe muestra el cariotipo."
+    },
+    "exampleSynonym": {
+      "word": "conjunto de cromosomas",
+      "text": "El informe muestra el conjunto de cromosomas."
+    }
+  },
+  "carlovingio": {
+    "definition": "Relacionado con la dinastía franca de Carlomagno y su familia.",
+    "synonyms": [
+      "carolingio"
+    ],
+    "example": {
+      "word": "carlovingio",
+      "text": "Estudian el reino carlovingio."
+    },
+    "exampleSynonym": {
+      "word": "carolingio",
+      "text": "Estudian el reino carolingio."
+    }
+  },
+  "cestero": {
+    "definition": "Persona que sabe tejer cestas.",
+    "synonyms": [
+      "artesano que teje cestas"
+    ],
+    "example": {
+      "word": "cestero",
+      "text": "El cestero vendía su trabajo."
+    },
+    "exampleSynonym": {
+      "word": "artesano que teje cestas",
+      "text": "El artesano que teje cestas vendía su trabajo."
+    }
+  },
+  "chufleta": {
+    "definition": "Broma o comentario burlón que busca hacer reír.",
+    "synonyms": [
+      "broma"
+    ],
+    "example": {
+      "word": "chufleta",
+      "text": "Hizo una chufleta."
+    },
+    "exampleSynonym": {
+      "word": "broma",
+      "text": "Hizo una broma."
+    }
+  },
+  "clientelismo": {
+    "definition": "Práctica política de dar favores a cambio de apoyo.",
+    "synonyms": [
+      "intercambio de favores"
+    ],
+    "example": {
+      "word": "clientelismo",
+      "text": "El ensayo critica el clientelismo."
+    },
+    "exampleSynonym": {
+      "word": "intercambio de favores",
+      "text": "El ensayo critica el intercambio de favores."
+    }
+  },
+  "coloratura": {
+    "definition": "Adornos rápidos y elaborados de la voz en una pieza musical.",
+    "synonyms": [
+      "adorno vocal"
+    ],
+    "example": {
+      "word": "coloratura",
+      "text": "La cantante destacó por su coloratura."
+    },
+    "exampleSynonym": {
+      "word": "adorno vocal",
+      "text": "La cantante destacó por su adorno vocal."
+    }
+  },
+  "colorimetrico": {
+    "definition": "Relacionado con medir y comparar colores.",
+    "synonyms": [
+      "de medición del color"
+    ],
+    "example": {
+      "word": "colorimétrico",
+      "text": "El análisis colorimétrico terminó."
+    },
+    "exampleSynonym": {
+      "word": "de medición del color",
+      "text": "El análisis de medición del color terminó."
+    }
+  },
+  "comedero": {
+    "definition": "Recipiente donde se pone comida para animales.",
+    "synonyms": [
+      "recipiente para comida de animales"
+    ],
+    "example": {
+      "word": "comedero",
+      "text": "Llenó el comedero."
+    },
+    "exampleSynonym": {
+      "word": "recipiente para comida de animales",
+      "text": "Llenó el recipiente para comida de animales."
+    }
+  },
+  "confit": {
+    "definition": "Carne cocinada y conservada en su propia grasa.",
+    "synonyms": [
+      "carne conservada en su grasa"
+    ],
+    "example": {
+      "word": "confit",
+      "text": "Sirvió el confit caliente."
+    },
+    "exampleSynonym": {
+      "word": "carne conservada en su grasa",
+      "text": "Sirvió la carne conservada en su grasa caliente."
+    }
+  },
+  "coranico": {
+    "definition": "Relacionado con el Corán, libro sagrado del islam.",
+    "synonyms": [
+      "del Corán"
+    ],
+    "example": {
+      "word": "coránico",
+      "text": "Leyó un texto coránico."
+    },
+    "exampleSynonym": {
+      "word": "del Corán",
+      "text": "Leyó un texto del Corán."
+    }
+  },
+  "corticosteroide": {
+    "definition": "Medicamento parecido a una hormona que puede reducir la inflamación.",
+    "synonyms": [
+      "medicamento corticoide"
+    ],
+    "example": {
+      "word": "corticosteroide",
+      "text": "El médico mencionó un corticosteroide."
+    },
+    "exampleSynonym": {
+      "word": "medicamento corticoide",
+      "text": "El médico mencionó un medicamento corticoide."
+    }
+  },
+  "cosmetologo": {
+    "definition": "Especialista en productos y tratamientos de belleza.",
+    "synonyms": [
+      "especialista en belleza"
+    ],
+    "example": {
+      "word": "cosmetólogo",
+      "text": "Consultó al cosmetólogo."
+    },
+    "exampleSynonym": {
+      "word": "especialista en belleza",
+      "text": "Consultó al especialista en belleza."
+    }
+  },
+  "cresteria": {
+    "definition": "Línea de adornos que corona una fachada, un tejado o un altar.",
+    "synonyms": [
+      "hilera de adornos"
+    ],
+    "example": {
+      "word": "crestería",
+      "text": "El dibujo muestra la crestería."
+    },
+    "exampleSynonym": {
+      "word": "hilera de adornos",
+      "text": "El dibujo muestra la hilera de adornos."
+    }
+  },
+  "criptoanalisis": {
+    "definition": "Estudio de cómo descifrar mensajes sin conocer la clave.",
+    "synonyms": [
+      "análisis criptográfico"
+    ],
+    "example": {
+      "word": "criptoanálisis",
+      "text": "El curso trata del criptoanálisis."
+    },
+    "exampleSynonym": {
+      "word": "análisis criptográfico",
+      "text": "El curso trata del análisis criptográfico."
+    }
+  },
+  "cuadratico": {
+    "definition": "En matemáticas, que tiene el cuadrado como potencia más alta.",
+    "synonyms": [
+      "de segundo grado"
+    ],
+    "example": {
+      "word": "cuadrático",
+      "text": "Resolvió un problema cuadrático."
+    },
+    "exampleSynonym": {
+      "word": "de segundo grado",
+      "text": "Resolvió un problema de segundo grado."
+    }
+  },
+  "cuproniquel": {
+    "definition": "Aleación hecha principalmente de cobre y níquel.",
+    "synonyms": [
+      "aleación de cobre y níquel"
+    ],
+    "example": {
+      "word": "cuproníquel",
+      "text": "La pieza es de cuproníquel."
+    },
+    "exampleSynonym": {
+      "word": "aleación de cobre y níquel",
+      "text": "La pieza es de una aleación de cobre y níquel."
+    }
+  },
+  "delfico": {
+    "definition": "Relacionado con la antigua ciudad griega de Delfos.",
+    "synonyms": [
+      "de Delfos"
+    ],
+    "example": {
+      "word": "délfico",
+      "text": "El texto menciona el oráculo délfico."
+    },
+    "exampleSynonym": {
+      "word": "de Delfos",
+      "text": "El texto menciona el oráculo de Delfos."
+    }
+  },
+  "demografico": {
+    "definition": "Relacionado con la población y sus características.",
+    "synonyms": [
+      "poblacional"
+    ],
+    "example": {
+      "word": "demográfico",
+      "text": "El estudio demográfico terminó."
+    },
+    "exampleSynonym": {
+      "word": "poblacional",
+      "text": "El estudio poblacional terminó."
+    }
+  },
+  "ecualizador": {
+    "definition": "Aparato que permite subir o bajar distintos tonos del sonido.",
+    "synonyms": [
+      "control de tonos"
+    ],
+    "example": {
+      "word": "ecualizador",
+      "text": "Ajustó el ecualizador."
+    },
+    "exampleSynonym": {
+      "word": "control de tonos",
+      "text": "Ajustó el control de tonos."
+    }
+  },
+  "empujador": {
+    "definition": "Persona o mecanismo que empuja algo.",
+    "synonyms": [
+      "persona que empuja"
+    ],
+    "example": {
+      "word": "empujador",
+      "text": "El texto describe al empujador."
+    },
+    "exampleSynonym": {
+      "word": "persona que empuja",
+      "text": "El texto describe a la persona que empuja."
+    }
+  },
+  "eolito": {
+    "definition": "Piedra que antes se creyó una herramienta prehistórica. Muchas son formaciones naturales.",
+    "synonyms": [
+      "supuesto utensilio de piedra"
+    ],
+    "example": {
+      "word": "eolito",
+      "text": "El museo muestra un eolito."
+    },
+    "exampleSynonym": {
+      "word": "supuesto utensilio de piedra",
+      "text": "El museo muestra un supuesto utensilio de piedra."
+    }
+  },
+  "epicureo": {
+    "definition": "Seguidor de la filosofía de Epicuro.",
+    "synonyms": [
+      "seguidor de Epicuro"
+    ],
+    "example": {
+      "word": "epicúreo",
+      "text": "El autor era epicúreo."
+    },
+    "exampleSynonym": {
+      "word": "seguidor de Epicuro",
+      "text": "El autor era seguidor de Epicuro."
+    }
+  },
+  "epidermico": {
+    "definition": "Relacionado con la epidermis, la capa externa de la piel.",
+    "synonyms": [
+      "de la epidermis"
+    ],
+    "example": {
+      "word": "epidérmico",
+      "text": "El texto describe el tejido epidérmico."
+    },
+    "exampleSynonym": {
+      "word": "de la epidermis",
+      "text": "El texto describe el tejido de la epidermis."
+    }
+  },
+  "escariador": {
+    "definition": "Herramienta que agranda y alisa un agujero ya hecho.",
+    "synonyms": [
+      "herramienta de escariado"
+    ],
+    "example": {
+      "word": "escariador",
+      "text": "Usó un escariador."
+    },
+    "exampleSynonym": {
+      "word": "herramienta de escariado",
+      "text": "Usó una herramienta de escariado."
+    }
+  },
+  "espermicida": {
+    "definition": "Producto que destruye espermatozoides y ayuda a evitar embarazos.",
+    "synonyms": [
+      "anticonceptivo químico"
+    ],
+    "example": {
+      "word": "espermicida",
+      "text": "El folleto menciona un espermicida."
+    },
+    "exampleSynonym": {
+      "word": "anticonceptivo químico",
+      "text": "El folleto menciona un anticonceptivo químico."
+    }
+  },
+  "estereoscopico": {
+    "definition": "Relacionado con imágenes que dan sensación de profundidad.",
+    "synonyms": [
+      "tridimensional"
+    ],
+    "example": {
+      "word": "estereoscópico",
+      "text": "Vieron un dibujo estereoscópico."
+    },
+    "exampleSynonym": {
+      "word": "tridimensional",
+      "text": "Vieron un dibujo tridimensional."
+    }
+  },
+  "expansionismo": {
+    "definition": "Política que busca aumentar el territorio, poder o influencia de un país.",
+    "synonyms": [
+      "política expansionista"
+    ],
+    "example": {
+      "word": "expansionismo",
+      "text": "El ensayo estudia el expansionismo."
+    },
+    "exampleSynonym": {
+      "word": "política expansionista",
+      "text": "El ensayo estudia la política expansionista."
+    }
+  },
+  "faluca": {
+    "definition": "Barco pequeño de vela usado en el Mediterráneo y el Nilo.",
+    "synonyms": [
+      "barco de vela"
+    ],
+    "example": {
+      "word": "faluca",
+      "text": "Viajaron en una faluca."
+    },
+    "exampleSynonym": {
+      "word": "barco de vela",
+      "text": "Viajaron en un barco de vela."
+    }
+  },
+  "fenomenico": {
+    "definition": "Relacionado con un fenómeno o con algo que puede observarse.",
+    "synonyms": [
+      "de un fenómeno"
+    ],
+    "example": {
+      "word": "fenoménico",
+      "text": "El texto describe un hecho fenoménico."
+    },
+    "exampleSynonym": {
+      "word": "de un fenómeno",
+      "text": "El texto describe un hecho de un fenómeno."
+    }
+  },
+  "fibrocartilaginoso": {
+    "definition": "Formado por fibrocartílago, un tejido resistente y flexible.",
+    "synonyms": [
+      "de fibrocartílago"
+    ],
+    "example": {
+      "word": "fibrocartilaginoso",
+      "text": "El texto menciona el tejido fibrocartilaginoso."
+    },
+    "exampleSynonym": {
+      "word": "de fibrocartílago",
+      "text": "El texto menciona el tejido de fibrocartílago."
+    }
+  },
+  "fibroscopio": {
+    "definition": "Instrumento flexible con fibras ópticas para observar el interior del cuerpo.",
+    "synonyms": [
+      "endoscopio flexible"
+    ],
+    "example": {
+      "word": "fibroscopio",
+      "text": "El médico usó un fibroscopio."
+    },
+    "exampleSynonym": {
+      "word": "endoscopio flexible",
+      "text": "El médico usó un endoscopio flexible."
+    }
+  },
+  "figurante": {
+    "definition": "Actor que aparece en una obra o película sin un papel principal.",
+    "synonyms": [
+      "extra"
+    ],
+    "example": {
+      "word": "figurante",
+      "text": "El figurante salió en la escena."
+    },
+    "exampleSynonym": {
+      "word": "extra",
+      "text": "El extra salió en la escena."
+    }
+  },
+  "fornicador": {
+    "definition": "Persona que tiene relaciones sexuales fuera del matrimonio.",
+    "synonyms": [
+      "persona que fornica"
+    ],
+    "example": {
+      "word": "fornicador",
+      "text": "El relato habla de un fornicador."
+    },
+    "exampleSynonym": {
+      "word": "persona que fornica",
+      "text": "El relato habla de una persona que fornica."
+    }
+  },
+  "galantina": {
+    "definition": "Plato frío de carne rellena y cocida, a menudo cubierta de gelatina.",
+    "synonyms": [
+      "fiambre relleno"
+    ],
+    "example": {
+      "word": "galantina",
+      "text": "Sirvieron galantina en la cena."
+    },
+    "exampleSynonym": {
+      "word": "fiambre relleno",
+      "text": "Sirvieron fiambre relleno en la cena."
+    }
+  },
+  "gallinejas": {
+    "definition": "Plato madrileño de intestinos de cordero o cabrito fritos.",
+    "synonyms": [
+      "casquería frita"
+    ],
+    "example": {
+      "word": "gallinejas",
+      "text": "Pidieron gallinejas para comer."
+    },
+    "exampleSynonym": {
+      "word": "casquería frita",
+      "text": "Pidieron casquería frita para comer."
+    }
+  },
+  "glucido": {
+    "definition": "Nutriente como los azúcares y almidones que aporta energía.",
+    "synonyms": [
+      "carbohidrato"
+    ],
+    "example": {
+      "word": "glúcido",
+      "text": "El alimento contiene glúcidos."
+    },
+    "exampleSynonym": {
+      "word": "carbohidrato",
+      "text": "El alimento contiene carbohidratos."
+    }
+  },
+  "gravimetrico": {
+    "definition": "Relacionado con la medición de la gravedad o del peso.",
+    "synonyms": [
+      "de gravimetría"
+    ],
+    "example": {
+      "word": "gravimétrico",
+      "text": "El informe describe el análisis gravimétrico."
+    },
+    "exampleSynonym": {
+      "word": "de gravimetría",
+      "text": "El informe describe el análisis de gravimetría."
+    }
+  },
+  "gregoriano": {
+    "definition": "Relacionado con el canto religioso reformado bajo Gregorio I.",
+    "synonyms": [
+      "del canto gregoriano"
+    ],
+    "example": {
+      "word": "gregoriano",
+      "text": "El coro interpreta un canto gregoriano."
+    },
+    "exampleSynonym": {
+      "word": "del canto gregoriano",
+      "text": "El coro interpreta un ejemplo del canto gregoriano."
+    }
+  },
+  "hemodinamica": {
+    "definition": "Estudio del movimiento de la sangre por el corazón y los vasos.",
+    "synonyms": [
+      "estudio del flujo sanguíneo"
+    ],
+    "example": {
+      "word": "hemodinámica",
+      "text": "La clase trata de la hemodinámica."
+    },
+    "exampleSynonym": {
+      "word": "estudio del flujo sanguíneo",
+      "text": "La clase trata del estudio del flujo sanguíneo."
+    }
+  },
+  "hemorragico": {
+    "definition": "Relacionado con una pérdida de sangre por rotura de vasos.",
+    "synonyms": [
+      "de una hemorragia"
+    ],
+    "example": {
+      "word": "hemorrágico",
+      "text": "El texto describe un episodio hemorrágico."
+    },
+    "exampleSynonym": {
+      "word": "de una hemorragia",
+      "text": "El texto describe un episodio de una hemorragia."
+    }
+  },
+  "hidrartrosis": {
+    "definition": "Hinchazón de una articulación por líquido acumulado.",
+    "synonyms": [
+      "líquido en la articulación"
+    ],
+    "example": {
+      "word": "hidrartrosis",
+      "text": "El informe menciona la hidrartrosis."
+    },
+    "exampleSynonym": {
+      "word": "líquido en la articulación",
+      "text": "El informe menciona el líquido en la articulación."
+    }
+  },
+  "hidrocele": {
+    "definition": "Acumulación de líquido alrededor de un testículo.",
+    "synonyms": [
+      "líquido alrededor de un testículo"
+    ],
+    "example": {
+      "word": "hidrocele",
+      "text": "El médico mencionó el hidrocele."
+    },
+    "exampleSynonym": {
+      "word": "líquido alrededor de un testículo",
+      "text": "El médico mencionó el líquido alrededor de un testículo."
+    }
+  },
+  "hipoglucemico": {
+    "definition": "Relacionado con un nivel bajo de azúcar en sangre.",
+    "synonyms": [
+      "hipoglucemia"
+    ],
+    "example": {
+      "word": "hipoglucémico",
+      "text": "El informe menciona lo hipoglucémico del episodio."
+    },
+    "exampleSynonym": {
+      "word": "hipoglucemia",
+      "text": "El informe menciona la hipoglucemia del episodio."
+    }
+  },
+  "hipotonia": {
+    "definition": "Falta de tensión normal en los músculos.",
+    "synonyms": [
+      "músculos demasiado flojos"
+    ],
+    "example": {
+      "word": "hipotonía",
+      "text": "El médico observó hipotonía."
+    },
+    "exampleSynonym": {
+      "word": "músculos demasiado flojos",
+      "text": "El médico observó músculos demasiado flojos."
+    }
+  },
+  "impremeditado": {
+    "definition": "Que se hace sin haberlo pensado antes.",
+    "synonyms": [
+      "irreflexivo"
+    ],
+    "example": {
+      "word": "impremeditado",
+      "text": "Fue un gesto impremeditado."
+    },
+    "exampleSynonym": {
+      "word": "irreflexivo",
+      "text": "Fue un gesto irreflexivo."
+    }
+  },
+  "inmoderado": {
+    "definition": "Excesivo, por encima de lo razonable.",
+    "synonyms": [
+      "excesivo"
+    ],
+    "example": {
+      "word": "inmoderado",
+      "text": "Mostró un entusiasmo inmoderado."
+    },
+    "exampleSynonym": {
+      "word": "excesivo",
+      "text": "Mostró un entusiasmo excesivo."
+    }
+  },
+  "inmunologo": {
+    "definition": "Especialista que estudia el sistema inmunitario y trata sus enfermedades.",
+    "synonyms": [
+      "especialista en inmunología"
+    ],
+    "example": {
+      "word": "inmunólogo",
+      "text": "Consultó al inmunólogo."
+    },
+    "exampleSynonym": {
+      "word": "especialista en inmunología",
+      "text": "Consultó al especialista en inmunología."
+    }
+  },
+  "interferon": {
+    "definition": "Proteína que producen algunas células para ayudar a combatir infecciones.",
+    "synonyms": [
+      "proteína inmunitaria"
+    ],
+    "example": {
+      "word": "interferón",
+      "text": "El texto menciona el interferón."
+    },
+    "exampleSynonym": {
+      "word": "proteína inmunitaria",
+      "text": "El texto menciona una proteína inmunitaria."
+    }
+  },
+  "isogono": {
+    "definition": "Polígono cuyos ángulos tienen igual medida.",
+    "synonyms": [
+      "polígono equiangular"
+    ],
+    "example": {
+      "word": "isógono",
+      "text": "Dibujó un polígono isógono."
+    },
+    "exampleSynonym": {
+      "word": "polígono equiangular",
+      "text": "Dibujó un polígono equiangular."
+    }
+  }
+}
