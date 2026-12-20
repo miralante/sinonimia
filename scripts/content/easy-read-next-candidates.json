@@ -145,6 +145,69 @@
       "example": "El texto habla de infestar al organismo.",
       "exampleSynonym": "El texto habla de infectar al organismo.",
       "source": "Índice activo: round3127-infestar-pathogen"
+    },
+    "cauterizador": {
+      "definition": "Que cierra una herida mediante calor u otro tratamiento. También es el instrumento usado.",
+      "synonyms": [
+        "instrumento de cauterización"
+      ],
+      "example": "El museo muestra un cauterizador.",
+      "exampleSynonym": "El museo muestra un instrumento de cauterización.",
+      "source": "Índice activo: cauterizador"
+    },
+    "trepanar": {
+      "definition": "Hacer un agujero en un hueso por motivos médicos.",
+      "synonyms": [
+        "perforar"
+      ],
+      "example": "El libro explica qué significa trepanar.",
+      "exampleSynonym": "El libro explica qué significa perforar.",
+      "source": "Índice activo: trepanar"
+    },
+    "estrangulador": {
+      "definition": "Que aprieta o bloquea algo.",
+      "synonyms": [
+        "que obstruye"
+      ],
+      "example": "El texto menciona un mecanismo estrangulador.",
+      "exampleSynonym": "El texto menciona un mecanismo que obstruye.",
+      "source": "Índice activo: estrangulador"
+    },
+    "cuodlibetico": {
+      "definition": "Relacionado con una discusión sobre un tema elegido libremente.",
+      "synonyms": [
+        "cuodlibetal"
+      ],
+      "example": "El libro menciona un debate cuodlibético.",
+      "exampleSynonym": "El libro menciona un debate cuodlibetal.",
+      "source": "Índice activo: cuodlibetico"
+    },
+    "pirotecnico": {
+      "definition": "Relacionado con los fuegos artificiales.",
+      "synonyms": [
+        "de pirotecnia"
+      ],
+      "example": "El museo muestra un objeto pirotécnico.",
+      "exampleSynonym": "El museo muestra un objeto de pirotecnia.",
+      "source": "Índice activo: pirotecnico"
+    },
+    "bocajarro": {
+      "definition": "Desde muy cerca. Se usa sobre todo al hablar de disparos.",
+      "synonyms": [
+        "a quemarropa"
+      ],
+      "example": "El relato dice que ocurrió a bocajarro.",
+      "exampleSynonym": "El relato dice que ocurrió a quemarropa.",
+      "source": "Índice activo: bocajarro"
+    },
+    "atojar": {
+      "definition": "Animar a un perro para que ataque.",
+      "synonyms": [
+        "azuzar"
+      ],
+      "example": "El texto habla de atojar al perro.",
+      "exampleSynonym": "El texto habla de azuzar al perro.",
+      "source": "Índice activo: atojar"
     }
   }
 }
