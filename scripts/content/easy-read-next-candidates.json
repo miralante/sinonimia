@@ -246,6 +246,123 @@
       "example": "El relato cuenta el pleito entre los grupos.",
       "exampleSynonym": "El relato cuenta la contienda entre los grupos.",
       "source": "https://dle.rae.es/pleito"
+    },
+    "basada": {
+      "definition": "En un astillero, soporte que sostiene un barco al moverlo al agua o sacarlo.",
+      "synonyms": [
+        "cuna"
+      ],
+      "example": "La basada sostiene el barco.",
+      "exampleSynonym": "La cuna sostiene el barco.",
+      "source": "https://dle.rae.es/basada"
+    },
+    "batazo": {
+      "definition": "Golpe dado con un bate.",
+      "synonyms": [
+        "golpe"
+      ],
+      "example": "El jugador dio un batazo.",
+      "exampleSynonym": "El jugador dio un golpe.",
+      "source": "https://dle.rae.es/batazo"
+    },
+    "psitacosis": {
+      "definition": "Infección de las aves, sobre todo de los loros. Puede pasar a las personas.",
+      "synonyms": [
+        "infección de aves"
+      ],
+      "example": "El informe menciona la psitacosis.",
+      "exampleSynonym": "El informe menciona una infección de aves.",
+      "source": "https://dle.rae.es/psitacosis"
+    },
+    "cocaina": {
+      "definition": "Droga que afecta al cerebro y puede causar adicción.",
+      "synonyms": [
+        "droga"
+      ],
+      "example": "El médico habló de los riesgos de la cocaína.",
+      "exampleSynonym": "El médico habló de los riesgos de esta droga.",
+      "source": "https://dle.rae.es/cocaina"
+    },
+    "suplicio": {
+      "definition": "Castigo que causa mucho dolor o sufrimiento.",
+      "synonyms": [
+        "tormento"
+      ],
+      "example": "El relato describe un suplicio.",
+      "exampleSynonym": "El relato describe un tormento.",
+      "source": "https://dle.rae.es/suplicio"
+    },
+    "tortura": {
+      "definition": "Daño físico o mental que se causa a propósito para hacer sufrir.",
+      "synonyms": [
+        "tormento"
+      ],
+      "example": "La ley prohíbe la tortura.",
+      "exampleSynonym": "La ley prohíbe causar ese tormento.",
+      "source": "https://dle.rae.es/tortura"
+    },
+    "cadenazo": {
+      "definition": "Golpe dado con una cadena.",
+      "synonyms": [
+        "golpe de cadena"
+      ],
+      "example": "El texto menciona un cadenazo.",
+      "exampleSynonym": "El texto menciona un golpe de cadena.",
+      "source": "https://dle.rae.es/cadenazo"
+    },
+    "remoquete-2": {
+      "definition": "Golpe dado con el puño en la cara.",
+      "synonyms": [
+        "puñetazo"
+      ],
+      "example": "El relato menciona un remoquete.",
+      "exampleSynonym": "El relato menciona un puñetazo.",
+      "source": "https://dle.rae.es/remoquete"
+    },
+    "tamborilazo": {
+      "definition": "Golpe con la mano en la cabeza o la espalda.",
+      "synonyms": [
+        "golpe"
+      ],
+      "example": "El relato habla de un tamborilazo.",
+      "exampleSynonym": "El relato habla de un golpe.",
+      "source": "https://dle.rae.es/tamborilazo"
+    },
+    "cortabolsas": {
+      "definition": "Persona que roba lo que hay dentro de bolsos o bolsas.",
+      "synonyms": [
+        "ladrón"
+      ],
+      "example": "El cuento menciona a un cortabolsas.",
+      "exampleSynonym": "El cuento menciona a un ladrón.",
+      "source": "https://dle.rae.es/cortabolsas"
+    },
+    "dientazo": {
+      "definition": "Herida que dejan los dientes al morder.",
+      "synonyms": [
+        "mordedura"
+      ],
+      "example": "El relato menciona un dientazo.",
+      "exampleSynonym": "El relato menciona una mordedura.",
+      "source": "https://dle.rae.es/dientazo"
+    },
+    "papirotazo": {
+      "definition": "Golpe que se da con un dedo al soltarlo de otro.",
+      "synonyms": [
+        "golpe con el dedo"
+      ],
+      "example": "El juego incluye un papirotazo.",
+      "exampleSynonym": "El juego incluye un golpe con el dedo.",
+      "source": "https://dle.rae.es/papirotazo"
+    },
+    "mitridatismo": {
+      "definition": "Resistencia a un veneno que se adquiere con el tiempo.",
+      "synonyms": [
+        "resistencia a un veneno"
+      ],
+      "example": "El libro explica el mitridatismo.",
+      "exampleSynonym": "El libro explica la resistencia a un veneno.",
+      "source": "https://dle.rae.es/mitridatismo"
     }
   }
 }
