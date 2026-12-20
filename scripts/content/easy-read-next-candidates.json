@@ -55,6 +55,69 @@
       "example": "El lanzador despegó al amanecer.",
       "exampleSynonym": "El cohete espacial despegó al amanecer.",
       "source": "Índice activo, acepción de transporte espacial"
+    },
+    "asnado": {
+      "definition": "Madero que sostenía las paredes de las minas de Almadén.",
+      "synonyms": [
+        "puntal de mina"
+      ],
+      "example": "El museo muestra un asnado.",
+      "exampleSynonym": "El museo muestra un puntal de mina.",
+      "source": "https://dle.rae.es/asnado"
+    },
+    "atanquia": {
+      "definition": "Antiguo preparado para quitar el pelo. También, seda basta del capullo.",
+      "synonyms": [
+        "preparado para quitar el pelo"
+      ],
+      "example": "El libro menciona la atanquía.",
+      "exampleSynonym": "El libro menciona el preparado para quitar el pelo.",
+      "source": "https://dle.rae.es/atanqu%C3%ADa"
+    },
+    "plusvalia-3": {
+      "definition": "En España, exención de impuestos por ciertos bienes transmitidos al morir alguien.",
+      "synonyms": [
+        "exención fiscal por fallecimiento"
+      ],
+      "example": "El texto menciona la plusvalía del muerto.",
+      "exampleSynonym": "El texto menciona la exención fiscal por fallecimiento.",
+      "source": "https://dle.rae.es/plusval%C3%ADa"
+    },
+    "salmonela-2": {
+      "definition": "Infección causada por bacterias del género Salmonella.",
+      "synonyms": [
+        "salmonelosis"
+      ],
+      "example": "El médico explicó qué es la salmonela.",
+      "exampleSynonym": "El médico explicó qué es la salmonelosis.",
+      "source": "https://dle.rae.es/salmonela"
+    },
+    "microsporofila": {
+      "definition": "Hoja que produce esporas en ciertas plantas.",
+      "synonyms": [
+        "hoja que produce esporas"
+      ],
+      "example": "El dibujo muestra la microsporófila.",
+      "exampleSynonym": "El dibujo muestra la hoja que produce esporas.",
+      "source": "https://iedra.es/palabras/microsporofila"
+    },
+    "buster": {
+      "definition": "Aparato que ayuda a frenar un coche con menos esfuerzo.",
+      "synonyms": [
+        "servofreno"
+      ],
+      "example": "El mecánico revisó el búster.",
+      "exampleSynonym": "El mecánico revisó el servofreno.",
+      "source": "Índice activo, servofreno"
+    },
+    "recurso-de-amparo-2": {
+      "definition": "En España, petición al tribunal para proteger ciertos derechos fundamentales.",
+      "synonyms": [
+        "petición de amparo"
+      ],
+      "example": "La abogada presentó un recurso de amparo.",
+      "exampleSynonym": "La abogada presentó una petición de amparo.",
+      "source": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/competencias/Paginas/04-Recurso-de-amparo.aspx"
     }
   }
 }
