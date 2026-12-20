@@ -12762,9 +12762,7 @@
   },
   {
     "entry": "desustanciar",
-    "remove": [
-      "descomponer"
-    ],
+    "remove": [],
     "set": {
       "definition": "Quitar a algo su sustancia o alterar su sentido original.",
       "synonyms": [
