@@ -23724,9 +23724,7 @@
   },
   {
     "entry": "divisionismo",
-    "remove": [
-      "divisionismo, puntillismo"
-    ],
+    "remove": [],
     "set": {
       "definition": "Estilo de pintura que crea formas y colores con pequeños puntos o pinceladas separados.",
       "synonyms": [

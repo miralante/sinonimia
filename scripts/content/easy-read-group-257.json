@@ -1,0 +1,1402 @@
+{
+  "fotogrametria": {
+    "definition": "Técnica que usa fotos para medir objetos y crear mapas o modelos.",
+    "synonyms": [
+      "medición con fotos"
+    ],
+    "example": {
+      "word": "fotogrametría",
+      "text": "La fotogrametría ayuda a crear mapas."
+    },
+    "exampleSynonym": {
+      "word": "medición con fotos",
+      "text": "La medición con fotos permite crear mapas."
+    }
+  },
+  "fotometria": {
+    "definition": "Medición de la cantidad de luz que llega a un lugar.",
+    "synonyms": [
+      "medición de luz"
+    ],
+    "example": {
+      "word": "fotometría",
+      "text": "La fotometría permite medir la luz de una estrella."
+    },
+    "exampleSynonym": {
+      "word": "medición de luz",
+      "text": "La medición de luz permite estudiar la estrella."
+    }
+  },
+  "funambulesco": {
+    "definition": "Muy exagerado o extraño, hasta parecer ridículo.",
+    "synonyms": [
+      "exagerado"
+    ],
+    "example": {
+      "word": "funambulesco",
+      "text": "El actor hizo un gesto funambulesco."
+    },
+    "exampleSynonym": {
+      "word": "exagerado",
+      "text": "El actor hizo un gesto exagerado."
+    }
+  },
+  "funcionalismo": {
+    "definition": "Teoría que estudia la sociedad según la función que cumple cada parte.",
+    "synonyms": [
+      "teoría social"
+    ],
+    "example": {
+      "word": "funcionalismo",
+      "text": "El curso de sociología estudia el funcionalismo."
+    },
+    "exampleSynonym": {
+      "word": "teoría social",
+      "text": "El curso estudia esa teoría social."
+    }
+  },
+  "gamonalismo": {
+    "definition": "Dominio de una zona por personas con mucho poder local.",
+    "synonyms": [
+      "dominio local"
+    ],
+    "example": {
+      "word": "gamonalismo",
+      "text": "El libro describe el gamonalismo de la región."
+    },
+    "exampleSynonym": {
+      "word": "dominio local",
+      "text": "El libro describe el dominio local de esas familias."
+    }
+  },
+  "gatazo": {
+    "definition": "Engaño para conseguir dinero u otra cosa de valor.",
+    "synonyms": [
+      "timo"
+    ],
+    "example": {
+      "word": "gatazo",
+      "text": "Le dieron un gatazo y perdió dinero."
+    },
+    "exampleSynonym": {
+      "word": "timo",
+      "text": "Le hicieron un timo y perdió dinero."
+    }
+  },
+  "glosematica": {
+    "definition": "Teoría que estudia la lengua y las relaciones entre sus partes.",
+    "synonyms": [
+      "teoría lingüística"
+    ],
+    "example": {
+      "word": "glosemática",
+      "text": "La clase estudia la glosemática."
+    },
+    "exampleSynonym": {
+      "word": "teoría lingüística",
+      "text": "La clase estudia esa teoría lingüística."
+    }
+  },
+  "gnomon": {
+    "definition": "Pieza de un reloj de sol cuya sombra indica la hora.",
+    "synonyms": [
+      "indicador solar"
+    ],
+    "example": {
+      "word": "gnomon",
+      "text": "La sombra del gnomon marca la hora."
+    },
+    "exampleSynonym": {
+      "word": "indicador solar",
+      "text": "La sombra del indicador solar marca la hora."
+    }
+  },
+  "gobernanta": {
+    "definition": "Mujer que organiza la limpieza de un hotel o una casa.",
+    "synonyms": [
+      "supervisora"
+    ],
+    "example": {
+      "word": "gobernanta",
+      "text": "La gobernanta organiza la limpieza del hotel."
+    },
+    "exampleSynonym": {
+      "word": "supervisora",
+      "text": "La supervisora organiza la limpieza del hotel."
+    }
+  },
+  "gorgona": {
+    "definition": "Ser de los relatos griegos que tenía serpientes en lugar de pelo.",
+    "synonyms": [
+      "ser mitológico"
+    ],
+    "example": {
+      "word": "gorgona",
+      "text": "Medusa era una gorgona en los relatos griegos."
+    },
+    "exampleSynonym": {
+      "word": "ser mitológico",
+      "text": "Medusa era un ser mitológico."
+    }
+  },
+  "grecolatino": {
+    "definition": "Que tiene relación con Grecia y Roma antiguas.",
+    "synonyms": [
+      "griego y romano"
+    ],
+    "example": {
+      "word": "grecolatino",
+      "text": "Estudia el mundo grecolatino."
+    },
+    "exampleSynonym": {
+      "word": "griego y romano",
+      "text": "Estudia el mundo griego y romano."
+    }
+  },
+  "grecorromano": {
+    "definition": "Que tiene relación con Grecia y Roma antiguas.",
+    "synonyms": [
+      "grecolatino"
+    ],
+    "example": {
+      "word": "grecorromano",
+      "text": "El museo muestra arte grecorromano."
+    },
+    "exampleSynonym": {
+      "word": "grecolatino",
+      "text": "El museo muestra arte grecolatino."
+    }
+  },
+  "grelo": {
+    "definition": "Hoja tierna del nabo que se come en Galicia.",
+    "synonyms": [
+      "nabo tierno"
+    ],
+    "example": {
+      "word": "grelo",
+      "text": "Añadió grelo al caldo."
+    },
+    "exampleSynonym": {
+      "word": "nabo tierno",
+      "text": "La receta lleva nabo tierno."
+    }
+  },
+  "grisgris": {
+    "definition": "Objeto que se lleva porque se cree que protege o da suerte.",
+    "synonyms": [
+      "amuleto"
+    ],
+    "example": {
+      "word": "grisgrís",
+      "text": "Llevaba un grisgrís en el bolsillo."
+    },
+    "exampleSynonym": {
+      "word": "amuleto",
+      "text": "Llevaba un amuleto en el bolsillo."
+    }
+  },
+  "guarnicionero": {
+    "definition": "Persona que fabrica o repara monturas y otros objetos de cuero.",
+    "synonyms": [
+      "artesano del cuero"
+    ],
+    "example": {
+      "word": "guarnicionero",
+      "text": "El guarnicionero reparó la montura."
+    },
+    "exampleSynonym": {
+      "word": "artesano del cuero",
+      "text": "El artesano del cuero reparó la montura."
+    }
+  },
+  "hegelianismo": {
+    "definition": "Ideas del filósofo Hegel y de quienes siguen su pensamiento.",
+    "synonyms": [
+      "filosofía de Hegel"
+    ],
+    "example": {
+      "word": "hegelianismo",
+      "text": "El seminario estudia el hegelianismo."
+    },
+    "exampleSynonym": {
+      "word": "filosofía de Hegel",
+      "text": "El seminario estudia la filosofía de Hegel."
+    }
+  },
+  "hematoxilina": {
+    "definition": "Tinte que permite ver mejor las células al microscopio.",
+    "synonyms": [
+      "tinte"
+    ],
+    "example": {
+      "word": "hematoxilina",
+      "text": "La muestra se tiñó con hematoxilina."
+    },
+    "exampleSynonym": {
+      "word": "tinte",
+      "text": "La muestra se tiñó con un tinte."
+    }
+  },
+  "hidrofilo": {
+    "definition": "Que atrae el agua o se mezcla fácilmente con ella.",
+    "synonyms": [
+      "afín al agua"
+    ],
+    "example": {
+      "word": "hidrófilo",
+      "text": "El tejido es hidrófilo."
+    },
+    "exampleSynonym": {
+      "word": "afín al agua",
+      "text": "El tejido es afín al agua."
+    }
+  },
+  "hilio": {
+    "definition": "Zona de un órgano por donde entran o salen vasos o conductos.",
+    "synonyms": [
+      "zona de paso"
+    ],
+    "example": {
+      "word": "hilio",
+      "text": "El informe menciona el hilio del pulmón."
+    },
+    "exampleSynonym": {
+      "word": "zona de paso",
+      "text": "El informe menciona la zona de paso del pulmón."
+    }
+  },
+  "hipocicloide": {
+    "definition": "Curva que dibuja un punto al rodar un círculo dentro de otro.",
+    "synonyms": [
+      "curva"
+    ],
+    "example": {
+      "word": "hipocicloide",
+      "text": "El dibujo muestra una hipocicloide."
+    },
+    "exampleSynonym": {
+      "word": "curva",
+      "text": "El dibujo muestra una curva."
+    }
+  },
+  "histograma": {
+    "definition": "Gráfico de barras juntas que muestra cuántos datos hay en cada intervalo.",
+    "synonyms": [
+      "gráfico de frecuencias"
+    ],
+    "example": {
+      "word": "histograma",
+      "text": "El histograma agrupa las edades."
+    },
+    "exampleSynonym": {
+      "word": "gráfico de frecuencias",
+      "text": "El gráfico de frecuencias agrupa las edades."
+    }
+  },
+  "histoquimica": {
+    "definition": "Estudio de las sustancias químicas que hay en los tejidos del cuerpo.",
+    "synonyms": [
+      "estudio químico de tejidos"
+    ],
+    "example": {
+      "word": "histoquímica",
+      "text": "La histoquímica ayuda a estudiar la muestra."
+    },
+    "exampleSynonym": {
+      "word": "estudio químico de tejidos",
+      "text": "El estudio químico de tejidos ayuda a analizar la muestra."
+    }
+  },
+  "holografia": {
+    "definition": "Técnica que usa luz para crear imágenes que parecen tener volumen.",
+    "synonyms": [
+      "técnica de imagen"
+    ],
+    "example": {
+      "word": "holografía",
+      "text": "La holografía crea una imagen con volumen."
+    },
+    "exampleSynonym": {
+      "word": "técnica de imagen",
+      "text": "Esta técnica de imagen usa luz."
+    }
+  },
+  "homofobo": {
+    "definition": "Que siente rechazo hacia las personas homosexuales.",
+    "synonyms": [
+      "que rechaza la homosexualidad"
+    ],
+    "example": {
+      "word": "homófobo",
+      "text": "Hizo un comentario homófobo."
+    },
+    "exampleSynonym": {
+      "word": "que rechaza la homosexualidad",
+      "text": "Hizo un comentario que rechaza la homosexualidad."
+    }
+  },
+  "horchateria": {
+    "definition": "Lugar donde se prepara o vende horchata.",
+    "synonyms": [
+      "tienda de horchata"
+    ],
+    "example": {
+      "word": "horchatería",
+      "text": "Nos vimos en la horchatería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de horchata",
+      "text": "Nos vimos en la tienda de horchata."
+    }
+  },
+  "hospedero": {
+    "definition": "Ser vivo que aloja a otro organismo, como un parásito.",
+    "synonyms": [
+      "hospedador"
+    ],
+    "example": {
+      "word": "hospedero",
+      "text": "El parásito vive en el hospedero."
+    },
+    "exampleSynonym": {
+      "word": "hospedador",
+      "text": "El parásito vive en el hospedador."
+    }
+  },
+  "judaizante": {
+    "definition": "Persona que sigue las costumbres de la religión judía.",
+    "synonyms": [
+      "que sigue costumbres judías"
+    ],
+    "example": {
+      "word": "judaizante",
+      "text": "El texto describe a un judaizante."
+    },
+    "exampleSynonym": {
+      "word": "que sigue costumbres judías",
+      "text": "El texto describe a alguien que sigue costumbres judías."
+    }
+  },
+  "panenteismo": {
+    "definition": "Creencia de que el mundo está en Dios. Dios va más allá del mundo.",
+    "synonyms": [
+      "creencia religiosa"
+    ],
+    "example": {
+      "word": "panenteísmo",
+      "text": "La clase estudia el panenteísmo."
+    },
+    "exampleSynonym": {
+      "word": "creencia religiosa",
+      "text": "La clase estudia esa creencia religiosa."
+    }
+  },
+  "panspermia": {
+    "definition": "Idea de que la vida llegó a la Tierra desde el espacio.",
+    "synonyms": [
+      "teoría del origen espacial de la vida"
+    ],
+    "example": {
+      "word": "panspermia",
+      "text": "El debate trató sobre la panspermia."
+    },
+    "exampleSynonym": {
+      "word": "teoría del origen espacial de la vida",
+      "text": "El debate trató sobre la teoría del origen espacial de la vida."
+    }
+  },
+  "perfeccionismo": {
+    "definition": "Tendencia a buscar la perfección en todo lo que se hace.",
+    "synonyms": [
+      "afán de perfección"
+    ],
+    "example": {
+      "word": "perfeccionismo",
+      "text": "Su perfeccionismo le hizo revisar el texto otra vez."
+    },
+    "exampleSynonym": {
+      "word": "afán de perfección",
+      "text": "Su afán de perfección le hizo revisar el texto otra vez."
+    }
+  },
+  "radiotelescopio": {
+    "definition": "Aparato que recibe señales de radio del espacio.",
+    "synonyms": [
+      "telescopio de radio"
+    ],
+    "example": {
+      "word": "radiotelescopio",
+      "text": "El radiotelescopio recibe señales del espacio."
+    },
+    "exampleSynonym": {
+      "word": "telescopio de radio",
+      "text": "El telescopio de radio recibe señales del espacio."
+    }
+  },
+  "recitativo": {
+    "definition": "Parte de una ópera que se canta de forma parecida al habla.",
+    "synonyms": [
+      "canto hablado"
+    ],
+    "example": {
+      "word": "recitativo",
+      "text": "La cantante interpretó un recitativo."
+    },
+    "exampleSynonym": {
+      "word": "canto hablado",
+      "text": "La cantante interpretó un canto hablado."
+    }
+  },
+  "refilon": {
+    "definition": "De lado, sin mirar de frente.",
+    "synonyms": [
+      "de reojo"
+    ],
+    "example": {
+      "word": "refilón",
+      "text": "Lo miró de refilón."
+    },
+    "exampleSynonym": {
+      "word": "de reojo",
+      "text": "Lo miró de reojo."
+    }
+  },
+  "regeneracionismo": {
+    "definition": "Tendencia a buscar mejoras sociales y políticas en un país.",
+    "synonyms": [
+      "movimiento reformista"
+    ],
+    "example": {
+      "word": "regeneracionismo",
+      "text": "El libro explica el regeneracionismo español."
+    },
+    "exampleSynonym": {
+      "word": "movimiento reformista",
+      "text": "El libro explica ese movimiento reformista."
+    }
+  },
+  "repelon": {
+    "definition": "Tirón fuerte del pelo que puede arrancar algunos cabellos.",
+    "synonyms": [
+      "tirón de pelo"
+    ],
+    "example": {
+      "word": "repelón",
+      "text": "Sintió un repelón al engancharse el cabello."
+    },
+    "exampleSynonym": {
+      "word": "tirón de pelo",
+      "text": "Sintió un tirón de pelo al engancharse el cabello."
+    }
+  },
+  "repetibilidad": {
+    "definition": "Posibilidad de obtener igual resultado al repetir una prueba.",
+    "synonyms": [
+      "constancia del resultado"
+    ],
+    "example": {
+      "word": "repetibilidad",
+      "text": "El equipo comprobó la repetibilidad de la prueba."
+    },
+    "exampleSynonym": {
+      "word": "constancia del resultado",
+      "text": "El equipo comprobó la constancia del resultado."
+    }
+  },
+  "resolana": {
+    "definition": "Lugar donde da el sol y hay poco viento.",
+    "synonyms": [
+      "lugar soleado"
+    ],
+    "example": {
+      "word": "resolana",
+      "text": "Se sentó en la resolana."
+    },
+    "exampleSynonym": {
+      "word": "lugar soleado",
+      "text": "Se sentó en un lugar soleado."
+    }
+  },
+  "romancero": {
+    "definition": "Colección de romances, poemas que suelen contar una historia.",
+    "synonyms": [
+      "colección de romances"
+    ],
+    "example": {
+      "word": "romancero",
+      "text": "Leyó un romancero antiguo."
+    },
+    "exampleSynonym": {
+      "word": "colección de romances",
+      "text": "Leyó una colección de romances antigua."
+    }
+  },
+  "rumbero": {
+    "definition": "Persona aficionada a bailar o tocar la rumba.",
+    "synonyms": [
+      "aficionado a la rumba"
+    ],
+    "example": {
+      "word": "rumbero",
+      "text": "El rumbero salió a bailar."
+    },
+    "exampleSynonym": {
+      "word": "aficionado a la rumba",
+      "text": "El aficionado a la rumba salió a bailar."
+    }
+  },
+  "rumiador": {
+    "definition": "Animal que devuelve la comida a la boca para masticarla otra vez.",
+    "synonyms": [
+      "rumiante"
+    ],
+    "example": {
+      "word": "rumiador",
+      "text": "La vaca es un rumiador."
+    },
+    "exampleSynonym": {
+      "word": "rumiante",
+      "text": "La vaca es un rumiante."
+    }
+  },
+  "safena": {
+    "definition": "Vena de la pierna que pasa cerca de la piel.",
+    "synonyms": [
+      "vena superficial de la pierna"
+    ],
+    "example": {
+      "word": "safena",
+      "text": "El informe menciona la safena."
+    },
+    "exampleSynonym": {
+      "word": "vena superficial de la pierna",
+      "text": "El informe menciona esa vena superficial de la pierna."
+    }
+  },
+  "saledizo": {
+    "definition": "Parte de un edificio que sobresale de la pared.",
+    "synonyms": [
+      "voladizo"
+    ],
+    "example": {
+      "word": "saledizo",
+      "text": "El saledizo cubre la entrada."
+    },
+    "exampleSynonym": {
+      "word": "voladizo",
+      "text": "El voladizo cubre la entrada."
+    }
+  },
+  "sanjuanada": {
+    "definition": "Fiesta en el campo para celebrar el día de San Juan.",
+    "synonyms": [
+      "fiesta de San Juan"
+    ],
+    "example": {
+      "word": "sanjuanada",
+      "text": "La familia fue a la sanjuanada."
+    },
+    "exampleSynonym": {
+      "word": "fiesta de San Juan",
+      "text": "La familia fue a la fiesta de San Juan."
+    }
+  },
+  "morse": {
+    "definition": "Código que representa letras y números con señales cortas y largas.",
+    "synonyms": [
+      "código de señales"
+    ],
+    "example": {
+      "word": "morse",
+      "text": "Escribió su nombre en morse."
+    },
+    "exampleSynonym": {
+      "word": "código de señales",
+      "text": "Escribió su nombre con el código de señales."
+    }
+  },
+  "petrolero": {
+    "definition": "Que tiene relación con el petróleo.",
+    "synonyms": [
+      "relacionado con el petróleo"
+    ],
+    "example": {
+      "word": "petrolero",
+      "text": "La empresa trabaja en el sector petrolero."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con el petróleo",
+      "text": "La empresa trabaja en el sector relacionado con el petróleo."
+    }
+  },
+  "tesla": {
+    "definition": "Unidad que se usa para medir la intensidad de un campo magnético.",
+    "synonyms": [
+      "unidad de campo magnético"
+    ],
+    "example": {
+      "word": "tesla",
+      "text": "El aparato mide el campo en teslas."
+    },
+    "exampleSynonym": {
+      "word": "unidad de campo magnético",
+      "text": "El aparato usa una unidad de campo magnético llamada tesla."
+    }
+  },
+  "tipejo": {
+    "definition": "Persona a la que se considera desagradable. Se usa con desprecio.",
+    "synonyms": [
+      "tipo desagradable"
+    ],
+    "example": {
+      "word": "tipejo",
+      "text": "Lo llamó tipejo al hablar de él."
+    },
+    "exampleSynonym": {
+      "word": "tipo desagradable",
+      "text": "Lo llamó tipo desagradable al hablar de él."
+    }
+  },
+  "tostador": {
+    "definition": "Aparato o recipiente que sirve para tostar alimentos.",
+    "synonyms": [
+      "aparato para tostar"
+    ],
+    "example": {
+      "word": "tostador",
+      "text": "Puso el pan en el tostador."
+    },
+    "exampleSynonym": {
+      "word": "aparato para tostar",
+      "text": "Puso el pan en el aparato para tostar."
+    }
+  },
+  "hemodinamico": {
+    "definition": "Que tiene relación con el movimiento de la sangre.",
+    "synonyms": [
+      "relacionado con el flujo sanguíneo"
+    ],
+    "example": {
+      "word": "hemodinámico",
+      "text": "El estudio es hemodinámico."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con el flujo sanguíneo",
+      "text": "El estudio está relacionado con el flujo sanguíneo."
+    }
+  },
+  "mantecada": {
+    "definition": "Bollo de harina, huevo, azúcar y manteca que se hornea.",
+    "synonyms": [
+      "bollo de manteca"
+    ],
+    "example": {
+      "word": "mantecada",
+      "text": "Desayunó una mantecada."
+    },
+    "exampleSynonym": {
+      "word": "bollo de manteca",
+      "text": "Desayunó un bollo de manteca."
+    }
+  },
+  "matron": {
+    "definition": "Profesional que acompaña el embarazo y ayuda durante el parto.",
+    "synonyms": [
+      "profesional del parto"
+    ],
+    "example": {
+      "word": "matrón",
+      "text": "El matrón acompañó el parto."
+    },
+    "exampleSynonym": {
+      "word": "profesional del parto",
+      "text": "El profesional del parto acompañó a la familia."
+    }
+  },
+  "transcender": {
+    "definition": "Ir más allá de un límite o tener efectos fuera de él.",
+    "synonyms": [
+      "superar"
+    ],
+    "example": {
+      "word": "transcender",
+      "text": "La noticia puede transcender las fronteras."
+    },
+    "exampleSynonym": {
+      "word": "superar",
+      "text": "La noticia logró superar las fronteras."
+    }
+  },
+  "infrarrojo": {
+    "definition": "Que tiene relación con una radiación invisible asociada al calor.",
+    "synonyms": [
+      "luz invisible"
+    ],
+    "example": {
+      "word": "infrarrojo",
+      "text": "El sensor detecta el infrarrojo."
+    },
+    "exampleSynonym": {
+      "word": "luz invisible",
+      "text": "El sensor detecta esa luz invisible."
+    }
+  },
+  "andadera": {
+    "definition": "Objeto con ruedas que ayuda a caminar con apoyo.",
+    "synonyms": [
+      "andador"
+    ],
+    "example": {
+      "word": "andadera",
+      "text": "Usa una andadera para caminar."
+    },
+    "exampleSynonym": {
+      "word": "andador",
+      "text": "Usa un andador para caminar."
+    }
+  },
+  "angiografico": {
+    "definition": "Que tiene relación con las imágenes médicas de los vasos sanguíneos.",
+    "synonyms": [
+      "relacionado con la angiografía"
+    ],
+    "example": {
+      "word": "angiográfico",
+      "text": "El estudio angiográfico mostró las arterias."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con la angiografía",
+      "text": "El estudio relacionado con la angiografía mostró las arterias."
+    }
+  },
+  "anticelulitico": {
+    "definition": "Que ayuda a reducir o prevenir la celulitis de la piel.",
+    "synonyms": [
+      "reductor de celulitis"
+    ],
+    "example": {
+      "word": "anticelulítica",
+      "text": "La crema se vende como anticelulítica."
+    },
+    "exampleSynonym": {
+      "word": "reductor de celulitis",
+      "text": "La crema se vende como reductor de celulitis."
+    }
+  },
+  "anticolonialismo": {
+    "definition": "Oposición al dominio de un país sobre otro territorio.",
+    "synonyms": [
+      "rechazo del dominio colonial"
+    ],
+    "example": {
+      "word": "anticolonialismo",
+      "text": "El libro estudia el anticolonialismo."
+    },
+    "exampleSynonym": {
+      "word": "rechazo del dominio colonial",
+      "text": "El libro estudia el rechazo del dominio colonial."
+    }
+  },
+  "antisismico": {
+    "definition": "Diseñado para resistir los efectos de un terremoto.",
+    "synonyms": [
+      "resistente a terremotos"
+    ],
+    "example": {
+      "word": "antisísmico",
+      "text": "El edificio tiene un diseño antisísmico."
+    },
+    "exampleSynonym": {
+      "word": "resistente a terremotos",
+      "text": "El edificio tiene un diseño resistente a terremotos."
+    }
+  },
+  "antitusivo": {
+    "definition": "Medicamento que calma o reduce la tos.",
+    "synonyms": [
+      "medicamento para la tos"
+    ],
+    "example": {
+      "word": "antitusivo",
+      "text": "El médico indicó un antitusivo."
+    },
+    "exampleSynonym": {
+      "word": "medicamento para la tos",
+      "text": "El médico indicó un medicamento para la tos."
+    }
+  },
+  "aportador": {
+    "definition": "Persona que entrega o añade algo a un proyecto o grupo.",
+    "synonyms": [
+      "proveedor"
+    ],
+    "example": {
+      "word": "aportador",
+      "text": "Fue aportador de fondos al proyecto."
+    },
+    "exampleSynonym": {
+      "word": "proveedor",
+      "text": "Fue proveedor de fondos al proyecto."
+    }
+  },
+  "aprehensivo": {
+    "definition": "Que tiene facilidad para captar o entender una idea.",
+    "synonyms": [
+      "apta para entender"
+    ],
+    "example": {
+      "word": "aprehensiva",
+      "text": "Su mente aprehensiva captó la idea."
+    },
+    "exampleSynonym": {
+      "word": "apta para entender",
+      "text": "Su mente era apta para entender la idea."
+    }
+  },
+  "archisabido": {
+    "definition": "Muy conocido por casi todo el mundo.",
+    "synonyms": [
+      "muy conocido"
+    ],
+    "example": {
+      "word": "archisabido",
+      "text": "Ese detalle es archisabido."
+    },
+    "exampleSynonym": {
+      "word": "muy conocido",
+      "text": "Ese detalle es muy conocido."
+    }
+  },
+  "atunero": {
+    "definition": "Que tiene relación con el atún o su pesca.",
+    "synonyms": [
+      "de pesca de atún"
+    ],
+    "example": {
+      "word": "atunera",
+      "text": "El puerto tiene actividad atunera."
+    },
+    "exampleSynonym": {
+      "word": "de pesca de atún",
+      "text": "El puerto tiene actividad de pesca de atún."
+    }
+  },
+  "ayayay": {
+    "definition": "Sonido que se dice para expresar dolor, pena o sorpresa.",
+    "synonyms": [
+      "ay"
+    ],
+    "example": {
+      "word": "ayayay",
+      "text": "Soltó un ayayay al tropezar."
+    },
+    "exampleSynonym": {
+      "word": "ay",
+      "text": "Soltó un ay al tropezar."
+    }
+  },
+  "bacaladero": {
+    "definition": "Que tiene relación con el bacalao o su pesca.",
+    "synonyms": [
+      "de bacalao"
+    ],
+    "example": {
+      "word": "bacaladero",
+      "text": "El barco es bacaladero."
+    },
+    "exampleSynonym": {
+      "word": "de bacalao",
+      "text": "El barco se dedica a la pesca de bacalao."
+    }
+  },
+  "bies": {
+    "definition": "Tira de tela cortada en diagonal que sirve para rematar bordes.",
+    "synonyms": [
+      "sesgo"
+    ],
+    "example": {
+      "word": "bies",
+      "text": "Cosió un bies al borde de la falda."
+    },
+    "exampleSynonym": {
+      "word": "sesgo",
+      "text": "Cosió un sesgo al borde de la falda."
+    }
+  },
+  "biocombustible": {
+    "definition": "Combustible obtenido de plantas o residuos orgánicos.",
+    "synonyms": [
+      "combustible de origen biológico"
+    ],
+    "example": {
+      "word": "biocombustible",
+      "text": "El vehículo utiliza biocombustible."
+    },
+    "exampleSynonym": {
+      "word": "combustible de origen biológico",
+      "text": "El vehículo utiliza combustible de origen biológico."
+    }
+  },
+  "bolindre": {
+    "definition": "Canica pequeña que se usa para jugar.",
+    "synonyms": [
+      "canica"
+    ],
+    "example": {
+      "word": "bolindre",
+      "text": "El niño guardó el bolindre en una caja."
+    },
+    "exampleSynonym": {
+      "word": "canica",
+      "text": "Guardó la canica en una caja."
+    }
+  },
+  "braguetazo": {
+    "definition": "Matrimonio por interés con una persona rica o de posición alta. Se usa de forma informal.",
+    "synonyms": [
+      "matrimonio por interés"
+    ],
+    "example": {
+      "word": "braguetazo",
+      "text": "El personaje busca dar un braguetazo."
+    },
+    "exampleSynonym": {
+      "word": "matrimonio por interés",
+      "text": "El personaje busca un matrimonio por interés."
+    }
+  },
+  "buenazo": {
+    "definition": "Persona muy amable y de buen carácter.",
+    "synonyms": [
+      "bonachón"
+    ],
+    "example": {
+      "word": "buenazo",
+      "text": "Su vecino es un buenazo."
+    },
+    "exampleSynonym": {
+      "word": "bonachón",
+      "text": "Su vecino es un bonachón."
+    }
+  },
+  "cabeceador": {
+    "definition": "Jugador que suele golpear la pelota con la cabeza.",
+    "synonyms": [
+      "jugador que cabecea"
+    ],
+    "example": {
+      "word": "cabeceador",
+      "text": "El equipo cuenta con un buen cabeceador."
+    },
+    "exampleSynonym": {
+      "word": "jugador que cabecea",
+      "text": "El equipo cuenta con un jugador que cabecea bien."
+    }
+  },
+  "canallesco": {
+    "definition": "Propio de alguien que actúa de forma ruin.",
+    "synonyms": [
+      "ruin"
+    ],
+    "example": {
+      "word": "canallesco",
+      "text": "Fue un gesto canallesco."
+    },
+    "exampleSynonym": {
+      "word": "ruin",
+      "text": "Fue un gesto ruin."
+    }
+  },
+  "cantabrico": {
+    "definition": "Que tiene relación con Cantabria o con el mar Cantábrico.",
+    "synonyms": [
+      "relacionado con Cantabria"
+    ],
+    "example": {
+      "word": "cántabrico",
+      "text": "Visitó un pueblo cántabrico."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con Cantabria",
+      "text": "Visitó un pueblo relacionado con Cantabria."
+    }
+  },
+  "cantaor": {
+    "definition": "Persona que canta flamenco.",
+    "synonyms": [
+      "cantante de flamenco"
+    ],
+    "example": {
+      "word": "cantaor",
+      "text": "El cantaor actuó en el teatro."
+    },
+    "exampleSynonym": {
+      "word": "cantante de flamenco",
+      "text": "El cantante de flamenco actuó en el teatro."
+    }
+  },
+  "capitalidad": {
+    "definition": "Condición de una ciudad que es capital.",
+    "synonyms": [
+      "condición de capital"
+    ],
+    "example": {
+      "word": "capitalidad",
+      "text": "La ciudad obtuvo la capitalidad."
+    },
+    "exampleSynonym": {
+      "word": "condición de capital",
+      "text": "La ciudad obtuvo la condición de capital."
+    }
+  },
+  "capitalino": {
+    "definition": "Que pertenece a una ciudad que es capital.",
+    "synonyms": [
+      "de la capital"
+    ],
+    "example": {
+      "word": "capitalino",
+      "text": "El periódico capitalino publicó la noticia."
+    },
+    "exampleSynonym": {
+      "word": "de la capital",
+      "text": "El periódico de la capital publicó la noticia."
+    }
+  },
+  "caucasiano": {
+    "definition": "Que tiene relación con el Cáucaso o sus pueblos.",
+    "synonyms": [
+      "del Cáucaso"
+    ],
+    "example": {
+      "word": "caucasiano",
+      "text": "Estudia un idioma caucasiano."
+    },
+    "exampleSynonym": {
+      "word": "del Cáucaso",
+      "text": "Estudia un idioma del Cáucaso."
+    }
+  },
+  "cauchera": {
+    "definition": "Plantación de árboles de los que se obtiene caucho.",
+    "synonyms": [
+      "plantación de caucho"
+    ],
+    "example": {
+      "word": "cauchera",
+      "text": "La cauchera ocupa parte del valle."
+    },
+    "exampleSynonym": {
+      "word": "plantación de caucho",
+      "text": "La plantación de caucho ocupa parte del valle."
+    }
+  },
+  "celtiberico": {
+    "definition": "Que tiene relación con los celtíberos, un pueblo antiguo.",
+    "synonyms": [
+      "de los celtíberos"
+    ],
+    "example": {
+      "word": "celtibérico",
+      "text": "El museo conserva un objeto celtibérico."
+    },
+    "exampleSynonym": {
+      "word": "de los celtíberos",
+      "text": "El museo conserva un objeto de los celtíberos."
+    }
+  },
+  "centroeuropeo": {
+    "definition": "Que pertenece a la parte central de Europa.",
+    "synonyms": [
+      "de Europa central"
+    ],
+    "example": {
+      "word": "centroeuropeo",
+      "text": "La novela transcurre en un país centroeuropeo."
+    },
+    "exampleSynonym": {
+      "word": "de Europa central",
+      "text": "La novela transcurre en un país de Europa central."
+    }
+  },
+  "chantilli": {
+    "definition": "Nata batida con azúcar que se usa en postres.",
+    "synonyms": [
+      "nata montada"
+    ],
+    "example": {
+      "word": "chantillí",
+      "text": "Decoró la tarta con chantillí."
+    },
+    "exampleSynonym": {
+      "word": "nata montada",
+      "text": "Decoró la tarta con nata montada."
+    }
+  },
+  "charleta": {
+    "definition": "Conversación informal y a menudo larga.",
+    "synonyms": [
+      "charla"
+    ],
+    "example": {
+      "word": "charleta",
+      "text": "Tuvimos una charleta después de comer."
+    },
+    "exampleSynonym": {
+      "word": "charla",
+      "text": "Tuvimos una charla después de comer."
+    }
+  },
+  "chipiron": {
+    "definition": "Calamar pequeño.",
+    "synonyms": [
+      "calamar pequeño"
+    ],
+    "example": {
+      "word": "chipirón",
+      "text": "Pidió un chipirón a la plancha."
+    },
+    "exampleSynonym": {
+      "word": "calamar pequeño",
+      "text": "Pidió un calamar pequeño a la plancha."
+    }
+  },
+  "chorrocientos": {
+    "definition": "Muchísimos, sin indicar una cantidad exacta. Se usa de manera informal.",
+    "synonyms": [
+      "muchísimas"
+    ],
+    "example": {
+      "word": "chorrocientas",
+      "text": "He llamado chorrocientas veces."
+    },
+    "exampleSynonym": {
+      "word": "muchísimas",
+      "text": "He llamado muchísimas veces."
+    }
+  },
+  "churretoso": {
+    "definition": "Sucio o cubierto de manchas.",
+    "synonyms": [
+      "mugriento"
+    ],
+    "example": {
+      "word": "churretoso",
+      "text": "El cristal estaba churretoso."
+    },
+    "exampleSynonym": {
+      "word": "mugriento",
+      "text": "El cristal estaba mugriento."
+    }
+  },
+  "costroso": {
+    "definition": "Cubierto de una capa dura que se ha secado.",
+    "synonyms": [
+      "con costra"
+    ],
+    "example": {
+      "word": "costrosa",
+      "text": "La superficie estaba costrosa."
+    },
+    "exampleSynonym": {
+      "word": "con costra",
+      "text": "La superficie estaba con costra."
+    }
+  },
+  "curdela": {
+    "definition": "Persona que está borracha. Se dice de manera informal.",
+    "synonyms": [
+      "borracho"
+    ],
+    "example": {
+      "word": "curdela",
+      "text": "Lo llamó curdela en tono burlón."
+    },
+    "exampleSynonym": {
+      "word": "borracho",
+      "text": "Lo llamó borracho en tono burlón."
+    }
+  },
+  "demenciado": {
+    "definition": "Que tiene demencia. Esta afecta la memoria y otras capacidades mentales.",
+    "synonyms": [
+      "con demencia"
+    ],
+    "example": {
+      "word": "demenciado",
+      "text": "El informe empleaba la palabra demenciado."
+    },
+    "exampleSynonym": {
+      "word": "con demencia",
+      "text": "El informe decía que la persona estaba con demencia."
+    }
+  },
+  "descacharrante": {
+    "definition": "Tan gracioso que hace reír mucho.",
+    "synonyms": [
+      "muy gracioso"
+    ],
+    "example": {
+      "word": "descacharrante",
+      "text": "Fue una escena descacharrante."
+    },
+    "exampleSynonym": {
+      "word": "muy gracioso",
+      "text": "Fue un momento muy gracioso."
+    }
+  },
+  "discotequero": {
+    "definition": "Que tiene relación con las discotecas.",
+    "synonyms": [
+      "de discotecas"
+    ],
+    "example": {
+      "word": "discotequera",
+      "text": "Sonaba música discotequera."
+    },
+    "exampleSynonym": {
+      "word": "de discotecas",
+      "text": "Sonaba música de discotecas."
+    }
+  },
+  "disjuntos": {
+    "definition": "Separados y sin elementos en común, cuando se habla de conjuntos.",
+    "synonyms": [
+      "separados"
+    ],
+    "example": {
+      "word": "disjuntos",
+      "text": "Los conjuntos son disjuntos."
+    },
+    "exampleSynonym": {
+      "word": "separados",
+      "text": "Los conjuntos están separados."
+    }
+  },
+  "divisionismo": {
+    "definition": "Estilo de pintura que usa pequeños puntos o trazos separados de color.",
+    "synonyms": [
+      "pintura de puntos"
+    ],
+    "example": {
+      "word": "divisionismo",
+      "text": "El museo explica el divisionismo."
+    },
+    "exampleSynonym": {
+      "word": "pintura de puntos",
+      "text": "El museo explica esa pintura de puntos."
+    }
+  },
+  "dogmatizar": {
+    "definition": "Presentar una opinión como una verdad que no se puede discutir.",
+    "synonyms": [
+      "imponer una opinión"
+    ],
+    "example": {
+      "word": "dogmatizar",
+      "text": "No conviene dogmatizar sobre ese tema."
+    },
+    "exampleSynonym": {
+      "word": "imponer una opinión",
+      "text": "No conviene imponer una opinión sobre ese tema."
+    }
+  },
+  "dosificador": {
+    "definition": "Aparato que mide y entrega una cantidad determinada de un producto.",
+    "synonyms": [
+      "medidor"
+    ],
+    "example": {
+      "word": "dosificador",
+      "text": "El dosificador entrega jabón."
+    },
+    "exampleSynonym": {
+      "word": "medidor",
+      "text": "El medidor entrega jabón."
+    }
+  },
+  "ecografico": {
+    "definition": "Que tiene relación con una ecografía. Esta crea imágenes con sonido.",
+    "synonyms": [
+      "de ecografía"
+    ],
+    "example": {
+      "word": "ecográfico",
+      "text": "El informe ecográfico llegó hoy."
+    },
+    "exampleSynonym": {
+      "word": "de ecografía",
+      "text": "El informe de ecografía llegó hoy."
+    }
+  },
+  "economo": {
+    "definition": "Persona que administra el dinero y los bienes de una institución.",
+    "synonyms": [
+      "administrador"
+    ],
+    "example": {
+      "word": "ecónomo",
+      "text": "El ecónomo revisó las cuentas."
+    },
+    "exampleSynonym": {
+      "word": "administrador",
+      "text": "El administrador revisó las cuentas."
+    }
+  },
+  "ecosonda": {
+    "definition": "Aparato que mide la profundidad del agua usando sonidos.",
+    "synonyms": [
+      "medidor de profundidad"
+    ],
+    "example": {
+      "word": "ecosonda",
+      "text": "La ecosonda indicó la profundidad."
+    },
+    "exampleSynonym": {
+      "word": "medidor de profundidad",
+      "text": "El medidor de profundidad indicó diez metros."
+    }
+  },
+  "electrotecnico": {
+    "definition": "Que trabaja o tiene relación con las aplicaciones de la electricidad.",
+    "synonyms": [
+      "especialista en electricidad"
+    ],
+    "example": {
+      "word": "electrotécnico",
+      "text": "El electrotécnico revisó la instalación."
+    },
+    "exampleSynonym": {
+      "word": "especialista en electricidad",
+      "text": "El especialista en electricidad revisó la instalación."
+    }
+  },
+  "electroterapico": {
+    "definition": "Que tiene relación con tratamientos que usan electricidad.",
+    "synonyms": [
+      "de terapia eléctrica"
+    ],
+    "example": {
+      "word": "electroterápico",
+      "text": "El centro ofrece tratamiento electroterápico."
+    },
+    "exampleSynonym": {
+      "word": "de terapia eléctrica",
+      "text": "El centro ofrece tratamientos de terapia eléctrica."
+    }
+  },
+  "enredoso": {
+    "definition": "Confuso o difícil de entender o resolver.",
+    "synonyms": [
+      "complicado"
+    ],
+    "example": {
+      "word": "enredoso",
+      "text": "El trámite resultó enredoso."
+    },
+    "exampleSynonym": {
+      "word": "complicado",
+      "text": "El trámite resultó complicado."
+    }
+  }
+}
