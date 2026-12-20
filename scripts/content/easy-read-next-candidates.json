@@ -75,12 +75,12 @@
       "source": "https://dle.rae.es/atanqu%C3%ADa"
     },
     "plusvalia-3": {
-      "definition": "En España, exención de impuestos por ciertos bienes transmitidos al morir alguien.",
+      "definition": "En España, exención de impuestos por ciertas ganancias al morir alguien.",
       "synonyms": [
-        "exención fiscal por fallecimiento"
+        "exención de impuestos"
       ],
       "example": "El texto menciona la plusvalía del muerto.",
-      "exampleSynonym": "El texto menciona la exención fiscal por fallecimiento.",
+      "exampleSynonym": "El texto menciona la exención de impuestos.",
       "source": "https://dle.rae.es/plusval%C3%ADa"
     },
     "salmonela-2": {
@@ -113,10 +113,10 @@
     "recurso-de-amparo-2": {
       "definition": "En España, petición al tribunal para proteger ciertos derechos fundamentales.",
       "synonyms": [
-        "petición de protección"
+        "petición de amparo"
       ],
       "example": "La abogada presentó un recurso de amparo.",
-      "exampleSynonym": "La abogada presentó una petición de protección.",
+      "exampleSynonym": "La abogada presentó una petición de amparo.",
       "source": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/competencias/Paginas/04-Recurso-de-amparo.aspx"
     },
     "tifoidea-infectious-disease-caused-by-salmonella-typhi": {
@@ -129,7 +129,7 @@
       "source": "Índice activo, acepción de enfermedad"
     },
     "round2975-herrar-brand": {
-      "definition": "Marcar el ganado con un hierro caliente.",
+      "definition": "Marcar el ganado para indicar quién es su dueño.",
       "synonyms": [
         "marcar el ganado"
       ],
