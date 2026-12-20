@@ -113,11 +113,38 @@
     "recurso-de-amparo-2": {
       "definition": "En España, petición al tribunal para proteger ciertos derechos fundamentales.",
       "synonyms": [
-        "petición de amparo"
+        "petición de protección"
       ],
       "example": "La abogada presentó un recurso de amparo.",
-      "exampleSynonym": "La abogada presentó una petición de amparo.",
+      "exampleSynonym": "La abogada presentó una petición de protección.",
       "source": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/competencias/Paginas/04-Recurso-de-amparo.aspx"
+    },
+    "tifoidea-infectious-disease-caused-by-salmonella-typhi": {
+      "definition": "Enfermedad infecciosa que causa fiebre y dolor abdominal.",
+      "synonyms": [
+        "fiebre tifoidea"
+      ],
+      "example": "El informe menciona la tifoidea.",
+      "exampleSynonym": "El informe menciona la fiebre tifoidea.",
+      "source": "Índice activo, acepción de enfermedad"
+    },
+    "round2975-herrar-brand": {
+      "definition": "Marcar el ganado con un hierro caliente.",
+      "synonyms": [
+        "marcar el ganado"
+      ],
+      "example": "El dueño habló de herrar el ganado.",
+      "exampleSynonym": "El dueño habló de marcar el ganado.",
+      "source": "Índice activo, acepción ganadera"
+    },
+    "rejon-4": {
+      "definition": "Punta situada en el centro de un trompo.",
+      "synonyms": [
+        "punta del trompo"
+      ],
+      "example": "El dibujo señala el rejón.",
+      "exampleSynonym": "El dibujo señala la punta del trompo.",
+      "source": "Índice activo, acepción de trompo"
     }
   }
 }
