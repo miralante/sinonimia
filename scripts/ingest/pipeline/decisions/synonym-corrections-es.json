@@ -254929,9 +254929,7 @@
   },
   {
     "entry": "bayeton",
-    "remove": [
-      "castilla"
-    ],
+    "remove": [],
     "set": {}
   },
   {

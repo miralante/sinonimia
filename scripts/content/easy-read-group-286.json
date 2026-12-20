@@ -1,0 +1,1402 @@
+{
+  "aturar": {
+    "definition": "Actuar con juicio o aguantar algo durante un tiempo.",
+    "synonyms": [
+      "aguantar"
+    ],
+    "example": {
+      "word": "aturar",
+      "text": "No pudo aturar aquel ruido."
+    },
+    "exampleSynonym": {
+      "word": "aguantar",
+      "text": "No pudo aguantar aquel ruido."
+    }
+  },
+  "autoadhesivo": {
+    "definition": "Que tiene una capa que permite pegarlo fácilmente.",
+    "synonyms": [
+      "que se pega"
+    ],
+    "example": {
+      "word": "autoadhesivo",
+      "text": "Usó papel autoadhesivo."
+    },
+    "exampleSynonym": {
+      "word": "que se pega",
+      "text": "Usó papel que se pega fácilmente."
+    }
+  },
+  "bayeton": {
+    "definition": "Tela gruesa de lana que se usa para abrigar.",
+    "synonyms": [
+      "tela gruesa de lana"
+    ],
+    "example": {
+      "word": "bayetón",
+      "text": "El abrigo era de bayetón."
+    },
+    "exampleSynonym": {
+      "word": "tela gruesa de lana",
+      "text": "El abrigo era de tela gruesa de lana."
+    }
+  },
+  "bramadera": {
+    "definition": "Juguete de madera que produce un sonido al girar.",
+    "synonyms": [
+      "juguete sonoro"
+    ],
+    "example": {
+      "word": "bramadera",
+      "text": "La bramadera sonaba al girar."
+    },
+    "exampleSynonym": {
+      "word": "juguete sonoro",
+      "text": "El juguete sonoro giraba en el aire."
+    }
+  },
+  "burilar": {
+    "definition": "Grabar dibujos o letras con una herramienta llamada buril.",
+    "synonyms": [
+      "grabar"
+    ],
+    "example": {
+      "word": "burilar",
+      "text": "El artista empezó a burilar el metal."
+    },
+    "exampleSynonym": {
+      "word": "grabar",
+      "text": "El artista empezó a grabar el metal."
+    }
+  },
+  "carcavo": {
+    "definition": "Hueco del molino donde gira la rueda.",
+    "synonyms": [
+      "hueco del molino"
+    ],
+    "example": {
+      "word": "cárcavo",
+      "text": "La rueda gira en el cárcavo."
+    },
+    "exampleSynonym": {
+      "word": "hueco del molino",
+      "text": "La rueda gira en el hueco del molino."
+    }
+  },
+  "cendrar": {
+    "definition": "Quitar las impurezas de un metal precioso mediante el fuego.",
+    "synonyms": [
+      "purificar"
+    ],
+    "example": {
+      "word": "cendrar",
+      "text": "El artesano sabía cendrar el metal."
+    },
+    "exampleSynonym": {
+      "word": "purificar",
+      "text": "El artesano sabía purificar el metal."
+    }
+  },
+  "cerrillar": {
+    "definition": "Hacer el borde marcado de una moneda.",
+    "synonyms": [
+      "marcar el borde"
+    ],
+    "example": {
+      "word": "cerrillar",
+      "text": "Van a cerrillar las monedas."
+    },
+    "exampleSynonym": {
+      "word": "marcar el borde",
+      "text": "Van a marcar el borde de las monedas."
+    }
+  },
+  "corchera": {
+    "definition": "Tejido vegetal que cubre el exterior del alcornoque.",
+    "synonyms": [
+      "capa de corcho"
+    ],
+    "example": {
+      "word": "corchera",
+      "text": "Observó la corchera del árbol."
+    },
+    "exampleSynonym": {
+      "word": "capa de corcho",
+      "text": "Observó la capa de corcho del árbol."
+    }
+  },
+  "crisolar": {
+    "definition": "Purificar un metal precioso mediante el fuego.",
+    "synonyms": [
+      "purificar"
+    ],
+    "example": {
+      "word": "crisolar",
+      "text": "El artesano debía crisolar el oro."
+    },
+    "exampleSynonym": {
+      "word": "purificar",
+      "text": "El artesano debía purificar el oro."
+    }
+  },
+  "desbarrar": {
+    "definition": "Resbalarse o equivocarse al hablar o actuar.",
+    "synonyms": [
+      "equivocarse"
+    ],
+    "example": {
+      "word": "desbarrar",
+      "text": "No conviene desbarrar al hablar."
+    },
+    "exampleSynonym": {
+      "word": "equivocarse",
+      "text": "No conviene equivocarse al hablar."
+    }
+  },
+  "dominador": {
+    "definition": "Persona que ejerce un control fuerte o abusivo sobre otras.",
+    "synonyms": [
+      "persona dominante"
+    ],
+    "example": {
+      "word": "dominador",
+      "text": "El personaje era un dominador."
+    },
+    "exampleSynonym": {
+      "word": "persona dominante",
+      "text": "El personaje era una persona dominante."
+    }
+  },
+  "amuermar": {
+    "definition": "Causar aburrimiento o hacer perder el interés.",
+    "synonyms": [
+      "aburrir"
+    ],
+    "example": {
+      "word": "amuermar",
+      "text": "La charla empezó a amuermar al público."
+    },
+    "exampleSynonym": {
+      "word": "aburrir",
+      "text": "La charla empezó a aburrir al público."
+    }
+  },
+  "apenuscar": {
+    "definition": "Juntar cosas de modo que queden muy apretadas.",
+    "synonyms": [
+      "amontonar"
+    ],
+    "example": {
+      "word": "apenuscar",
+      "text": "No conviene apenuscar los papeles."
+    },
+    "exampleSynonym": {
+      "word": "amontonar",
+      "text": "No conviene amontonar los papeles."
+    }
+  },
+  "arcatura": {
+    "definition": "Fila de arcos pequeños usada como adorno.",
+    "synonyms": [
+      "fila de arcos"
+    ],
+    "example": {
+      "word": "arcatura",
+      "text": "La pared tiene una arcatura."
+    },
+    "exampleSynonym": {
+      "word": "fila de arcos",
+      "text": "La pared tiene una fila de arcos."
+    }
+  },
+  "arrancaclavos": {
+    "definition": "Herramienta que funciona como palanca para sacar clavos.",
+    "synonyms": [
+      "herramienta para sacar clavos"
+    ],
+    "example": {
+      "word": "arrancaclavos",
+      "text": "Usó el arrancaclavos en la tabla."
+    },
+    "exampleSynonym": {
+      "word": "herramienta para sacar clavos",
+      "text": "Usó la herramienta para sacar clavos."
+    }
+  },
+  "asafetida": {
+    "definition": "Resina de olor fuerte que se usa como especia.",
+    "synonyms": [
+      "resina aromática"
+    ],
+    "example": {
+      "word": "asafétida",
+      "text": "La receta lleva asafétida."
+    },
+    "exampleSynonym": {
+      "word": "resina aromática",
+      "text": "La receta lleva una resina aromática."
+    }
+  },
+  "astracanada": {
+    "definition": "Obra teatral de humor vulgar con situaciones absurdas.",
+    "synonyms": [
+      "farsa"
+    ],
+    "example": {
+      "word": "astracanada",
+      "text": "La obra era una astracanada."
+    },
+    "exampleSynonym": {
+      "word": "farsa",
+      "text": "La obra era una farsa."
+    }
+  },
+  "atreguar": {
+    "definition": "Dar un descanso en un conflicto. Es una palabra antigua.",
+    "synonyms": [
+      "dar una tregua"
+    ],
+    "example": {
+      "word": "atreguar",
+      "text": "Decidieron atreguar la disputa."
+    },
+    "exampleSynonym": {
+      "word": "dar una tregua",
+      "text": "Decidieron dar una tregua en la disputa."
+    }
+  },
+  "autognosis": {
+    "definition": "Conocimiento de uno mismo y de su forma de ser.",
+    "synonyms": [
+      "conocimiento propio"
+    ],
+    "example": {
+      "word": "autognosis",
+      "text": "El ensayo trata de autognosis."
+    },
+    "exampleSynonym": {
+      "word": "conocimiento propio",
+      "text": "El ensayo trata del conocimiento propio."
+    }
+  },
+  "autoinducir": {
+    "definition": "En electricidad, producir una corriente por cambios en el mismo circuito.",
+    "synonyms": [
+      "producir"
+    ],
+    "example": {
+      "word": "autoinducir",
+      "text": "El circuito puede autoinducir una corriente."
+    },
+    "exampleSynonym": {
+      "word": "producir",
+      "text": "El circuito puede producir una corriente por inducción."
+    }
+  },
+  "autoinmunidad": {
+    "definition": "Respuesta de las defensas del cuerpo contra sus propios tejidos.",
+    "synonyms": [
+      "respuesta contra el propio cuerpo"
+    ],
+    "example": {
+      "word": "autoinmunidad",
+      "text": "El informe menciona la autoinmunidad."
+    },
+    "exampleSynonym": {
+      "word": "respuesta contra el propio cuerpo",
+      "text": "El informe menciona una respuesta contra el propio cuerpo."
+    }
+  },
+  "aviciar": {
+    "definition": "Hacer que una planta crezca mucho y tenga muchas hojas.",
+    "synonyms": [
+      "estimular el crecimiento"
+    ],
+    "example": {
+      "word": "aviciar",
+      "text": "El abono puede aviciar la planta."
+    },
+    "exampleSynonym": {
+      "word": "estimular el crecimiento",
+      "text": "El abono puede estimular el crecimiento de la planta."
+    }
+  },
+  "bajonazo": {
+    "definition": "Empeoramiento brusco de la salud, el dinero o las capacidades.",
+    "synonyms": [
+      "bajada brusca"
+    ],
+    "example": {
+      "word": "bajonazo",
+      "text": "Sufrió un bajonazo de ánimo."
+    },
+    "exampleSynonym": {
+      "word": "bajada brusca",
+      "text": "Sufrió una bajada brusca de ánimo."
+    }
+  },
+  "barriguera": {
+    "definition": "Correa que pasa por debajo del vientre de un caballo de tiro.",
+    "synonyms": [
+      "correa del vientre"
+    ],
+    "example": {
+      "word": "barriguera",
+      "text": "Ajustó la barriguera del caballo."
+    },
+    "exampleSynonym": {
+      "word": "correa del vientre",
+      "text": "Ajustó la correa del vientre del caballo."
+    }
+  },
+  "betarrata": {
+    "definition": "Raíz comestible conocida también como remolacha.",
+    "synonyms": [
+      "remolacha"
+    ],
+    "example": {
+      "word": "betarrata",
+      "text": "Añadió betarrata a la ensalada."
+    },
+    "exampleSynonym": {
+      "word": "remolacha",
+      "text": "Añadió remolacha a la ensalada."
+    }
+  },
+  "bicameralismo": {
+    "definition": "Sistema en que dos cámaras participan en la aprobación de leyes.",
+    "synonyms": [
+      "sistema de dos cámaras"
+    ],
+    "example": {
+      "word": "bicameralismo",
+      "text": "El país adoptó el bicameralismo."
+    },
+    "exampleSynonym": {
+      "word": "sistema de dos cámaras",
+      "text": "El país adoptó un sistema de dos cámaras."
+    }
+  },
+  "bicuspide": {
+    "definition": "Diente con dos puntas en su superficie.",
+    "synonyms": [
+      "diente de dos puntas"
+    ],
+    "example": {
+      "word": "bicúspide",
+      "text": "El dentista examinó el bicúspide."
+    },
+    "exampleSynonym": {
+      "word": "diente de dos puntas",
+      "text": "El dentista examinó el diente de dos puntas."
+    }
+  },
+  "bioelectricidad": {
+    "definition": "Fenómenos eléctricos que ocurren en los seres vivos.",
+    "synonyms": [
+      "electricidad del cuerpo"
+    ],
+    "example": {
+      "word": "bioelectricidad",
+      "text": "Estudiaron la bioelectricidad del músculo."
+    },
+    "exampleSynonym": {
+      "word": "electricidad del cuerpo",
+      "text": "Estudiaron la electricidad del cuerpo."
+    }
+  },
+  "borbollear": {
+    "definition": "Formar burbujas un líquido al hervir o moverse.",
+    "synonyms": [
+      "burbujear"
+    ],
+    "example": {
+      "word": "borbollear",
+      "text": "El agua empezó a borbollear."
+    },
+    "exampleSynonym": {
+      "word": "burbujear",
+      "text": "El agua empezó a burbujear."
+    }
+  },
+  "bufoneria": {
+    "definition": "Broma o acción hecha para hacer reír.",
+    "synonyms": [
+      "broma"
+    ],
+    "example": {
+      "word": "bufonería",
+      "text": "Celebraron su bufonería en escena."
+    },
+    "exampleSynonym": {
+      "word": "broma",
+      "text": "Celebraron su broma en escena."
+    }
+  },
+  "burguesismo": {
+    "definition": "Valores y costumbres asociados a la clase burguesa.",
+    "synonyms": [
+      "costumbres burguesas"
+    ],
+    "example": {
+      "word": "burguesismo",
+      "text": "El libro critica el burguesismo."
+    },
+    "exampleSynonym": {
+      "word": "costumbres burguesas",
+      "text": "El libro critica las costumbres burguesas."
+    }
+  },
+  "buzonear": {
+    "definition": "Repartir publicidad en los buzones de las casas.",
+    "synonyms": [
+      "repartir publicidad"
+    ],
+    "example": {
+      "word": "buzonear",
+      "text": "Van a buzonear folletos hoy."
+    },
+    "exampleSynonym": {
+      "word": "repartir publicidad",
+      "text": "Van a repartir publicidad hoy."
+    }
+  },
+  "caciquil": {
+    "definition": "Relacionado con un cacique o su forma de ejercer el poder.",
+    "synonyms": [
+      "del cacique"
+    ],
+    "example": {
+      "word": "caciquil",
+      "text": "Criticaron su conducta caciquil."
+    },
+    "exampleSynonym": {
+      "word": "del cacique",
+      "text": "Criticaron la conducta del cacique."
+    }
+  },
+  "calabacino": {
+    "definition": "Calabaza seca y vacía que se usa para guardar líquidos.",
+    "synonyms": [
+      "recipiente de calabaza"
+    ],
+    "example": {
+      "word": "calabacino",
+      "text": "Guardó agua en el calabacino."
+    },
+    "exampleSynonym": {
+      "word": "recipiente de calabaza",
+      "text": "Guardó agua en el recipiente de calabaza."
+    }
+  },
+  "caloricidad": {
+    "definition": "Capacidad de un animal para mantener su cuerpo caliente.",
+    "synonyms": [
+      "capacidad de producir calor"
+    ],
+    "example": {
+      "word": "caloricidad",
+      "text": "Estudiaron la caloricidad del animal."
+    },
+    "exampleSynonym": {
+      "word": "capacidad de producir calor",
+      "text": "Estudiaron la capacidad de producir calor del animal."
+    }
+  },
+  "canallada": {
+    "definition": "Acción o frase propia de una persona despreciable.",
+    "synonyms": [
+      "mala acción"
+    ],
+    "example": {
+      "word": "canallada",
+      "text": "Fue una canallada hacer eso."
+    },
+    "exampleSynonym": {
+      "word": "mala acción",
+      "text": "Fue una mala acción hacer eso."
+    }
+  },
+  "carrilera": {
+    "definition": "Marca que deja la rueda de un vehículo en el suelo.",
+    "synonyms": [
+      "marca de rueda"
+    ],
+    "example": {
+      "word": "carrilera",
+      "text": "La carrilera seguía el camino."
+    },
+    "exampleSynonym": {
+      "word": "marca de rueda",
+      "text": "La marca de rueda seguía el camino."
+    }
+  },
+  "castorina": {
+    "definition": "Tela de lana parecida al tejido llamado castor.",
+    "synonyms": [
+      "tela de lana"
+    ],
+    "example": {
+      "word": "castorina",
+      "text": "El abrigo era de castorina."
+    },
+    "exampleSynonym": {
+      "word": "tela de lana",
+      "text": "El abrigo era de tela de lana."
+    }
+  },
+  "casuismo": {
+    "definition": "Forma de estudiar casos concretos para decidir qué regla aplicar.",
+    "synonyms": [
+      "análisis de casos"
+    ],
+    "example": {
+      "word": "casuismo",
+      "text": "El jurista estudió el casuismo."
+    },
+    "exampleSynonym": {
+      "word": "análisis de casos",
+      "text": "El jurista estudió el análisis de casos."
+    }
+  },
+  "cencerra": {
+    "definition": "Campana pequeña que se cuelga del cuello de un animal.",
+    "synonyms": [
+      "campana de ganado"
+    ],
+    "example": {
+      "word": "cencerra",
+      "text": "Sonaba la cencerra de la vaca."
+    },
+    "exampleSynonym": {
+      "word": "campana de ganado",
+      "text": "Sonaba la campana de ganado."
+    }
+  },
+  "cerrejon": {
+    "definition": "Cerro pequeño o de poca altura.",
+    "synonyms": [
+      "colina"
+    ],
+    "example": {
+      "word": "cerrejón",
+      "text": "Subieron al cerrejón."
+    },
+    "exampleSynonym": {
+      "word": "colina",
+      "text": "Subieron a la colina."
+    }
+  },
+  "charladuria": {
+    "definition": "Conversación larga que cuenta asuntos privados o indiscretos.",
+    "synonyms": [
+      "conversación indiscreta"
+    ],
+    "example": {
+      "word": "charladuría",
+      "text": "La charladuría incomodó a todos."
+    },
+    "exampleSynonym": {
+      "word": "conversación indiscreta",
+      "text": "La conversación indiscreta incomodó a todos."
+    }
+  },
+  "cherchar": {
+    "definition": "Bromear con alguien o burlarse de esa persona.",
+    "synonyms": [
+      "bromear"
+    ],
+    "example": {
+      "word": "cherchar",
+      "text": "Se pusieron a cherchar en el patio."
+    },
+    "exampleSynonym": {
+      "word": "bromear",
+      "text": "Se pusieron a bromear en el patio."
+    }
+  },
+  "chivetero": {
+    "definition": "Corral donde se guardan las crías de las cabras.",
+    "synonyms": [
+      "corral de chivos"
+    ],
+    "example": {
+      "word": "chivetero",
+      "text": "Los chivos estaban en el chivetero."
+    },
+    "exampleSynonym": {
+      "word": "corral de chivos",
+      "text": "Los chivos estaban en el corral de chivos."
+    }
+  },
+  "ciclohexano": {
+    "definition": "Hidrocarburo con seis átomos de carbono unidos en un anillo.",
+    "synonyms": [
+      "hidrocarburo en anillo"
+    ],
+    "example": {
+      "word": "ciclohexano",
+      "text": "Estudiaron el ciclohexano en clase."
+    },
+    "exampleSynonym": {
+      "word": "hidrocarburo en anillo",
+      "text": "Estudiaron el hidrocarburo en anillo."
+    }
+  },
+  "concejalia": {
+    "definition": "Cargo de una persona elegida para representar a un municipio.",
+    "synonyms": [
+      "cargo de concejal"
+    ],
+    "example": {
+      "word": "concejalía",
+      "text": "Ocupó una concejalía durante años."
+    },
+    "exampleSynonym": {
+      "word": "cargo de concejal",
+      "text": "Ocupó un cargo de concejal durante años."
+    }
+  },
+  "concejil": {
+    "definition": "Relacionado con el gobierno municipal.",
+    "synonyms": [
+      "municipal"
+    ],
+    "example": {
+      "word": "concejil",
+      "text": "Revisaron el acuerdo concejil."
+    },
+    "exampleSynonym": {
+      "word": "municipal",
+      "text": "Revisaron el acuerdo municipal."
+    }
+  },
+  "convulsionar": {
+    "definition": "Causar movimientos bruscos e involuntarios del cuerpo.",
+    "synonyms": [
+      "provocar convulsiones"
+    ],
+    "example": {
+      "word": "convulsionar",
+      "text": "La fiebre puede convulsionar el cuerpo."
+    },
+    "exampleSynonym": {
+      "word": "provocar convulsiones",
+      "text": "La fiebre puede provocar convulsiones."
+    }
+  },
+  "cortacigarros": {
+    "definition": "Utensilio para cortar la punta de un puro.",
+    "synonyms": [
+      "cortapuros"
+    ],
+    "example": {
+      "word": "cortacigarros",
+      "text": "Usó un cortacigarros antes de fumar."
+    },
+    "exampleSynonym": {
+      "word": "cortapuros",
+      "text": "Usó un cortapuros antes de fumar."
+    }
+  },
+  "creosotar": {
+    "definition": "Tratar madera con creosota para evitar que se pudra.",
+    "synonyms": [
+      "proteger con creosota"
+    ],
+    "example": {
+      "word": "creosotar",
+      "text": "Van a creosotar la madera."
+    },
+    "exampleSynonym": {
+      "word": "proteger con creosota",
+      "text": "Van a proteger con creosota la madera."
+    }
+  },
+  "crupal": {
+    "definition": "Relacionado con el crup, una enfermedad que dificulta respirar.",
+    "synonyms": [
+      "del crup"
+    ],
+    "example": {
+      "word": "crupal",
+      "text": "El médico observó una tos crupal."
+    },
+    "exampleSynonym": {
+      "word": "del crup",
+      "text": "El médico observó una tos del crup."
+    }
+  },
+  "descalzaperros": {
+    "definition": "Alboroto o discusión muy ruidosa.",
+    "synonyms": [
+      "alboroto"
+    ],
+    "example": {
+      "word": "descalzaperros",
+      "text": "Se armó un descalzaperros en la calle."
+    },
+    "exampleSynonym": {
+      "word": "alboroto",
+      "text": "Se armó un alboroto en la calle."
+    }
+  },
+  "desembriagar": {
+    "definition": "Quitar a alguien los efectos de haber bebido demasiado alcohol.",
+    "synonyms": [
+      "pasar la borrachera"
+    ],
+    "example": {
+      "word": "desembriagar",
+      "text": "Intentó desembriagar al visitante."
+    },
+    "exampleSynonym": {
+      "word": "pasar la borrachera",
+      "text": "Intentó hacer pasar la borrachera al visitante."
+    }
+  },
+  "desencarnar": {
+    "definition": "Perder el interés o el apego por algo.",
+    "synonyms": [
+      "perder interés"
+    ],
+    "example": {
+      "word": "desencarnar",
+      "text": "Empezó a desencarnarse de aquella idea."
+    },
+    "exampleSynonym": {
+      "word": "perder interés",
+      "text": "Empezó a perder interés por aquella idea."
+    }
+  },
+  "desenfrenar": {
+    "definition": "Quitar el freno a un caballo u otro animal de tiro.",
+    "synonyms": [
+      "quitar el freno"
+    ],
+    "example": {
+      "word": "desenfrenar",
+      "text": "Decidió desenfrenar al caballo."
+    },
+    "exampleSynonym": {
+      "word": "quitar el freno",
+      "text": "Decidió quitar el freno al caballo."
+    }
+  },
+  "desmatar": {
+    "definition": "Quitar las matas o hierbas de un terreno.",
+    "synonyms": [
+      "desbrozar"
+    ],
+    "example": {
+      "word": "desmatar",
+      "text": "Fueron a desmatar el terreno."
+    },
+    "exampleSynonym": {
+      "word": "desbrozar",
+      "text": "Fueron a desbrozar el terreno."
+    }
+  },
+  "desplumar": {
+    "definition": "Quitar dinero o bienes a alguien con engaño o violencia.",
+    "synonyms": [
+      "estafar"
+    ],
+    "example": {
+      "word": "desplumar",
+      "text": "Intentaron desplumar al cliente."
+    },
+    "exampleSynonym": {
+      "word": "estafar",
+      "text": "Intentaron estafar al cliente."
+    }
+  },
+  "destriunfar": {
+    "definition": "Obligar al rival a jugar sus cartas de triunfo.",
+    "synonyms": [
+      "sacar los triunfos"
+    ],
+    "example": {
+      "word": "destriunfar",
+      "text": "Intentó destriunfar al rival."
+    },
+    "exampleSynonym": {
+      "word": "sacar los triunfos",
+      "text": "Intentó sacar los triunfos del rival."
+    }
+  },
+  "deuteron": {
+    "definition": "Núcleo de deuterio formado por un protón y un neutrón.",
+    "synonyms": [
+      "núcleo de deuterio"
+    ],
+    "example": {
+      "word": "deuterón",
+      "text": "Estudiaron el deuterón en clase."
+    },
+    "exampleSynonym": {
+      "word": "núcleo de deuterio",
+      "text": "Estudiaron el núcleo de deuterio en clase."
+    }
+  },
+  "dicromato": {
+    "definition": "Sal formada a partir del ácido dicrómico.",
+    "synonyms": [
+      "sal del ácido dicrómico"
+    ],
+    "example": {
+      "word": "dicromato",
+      "text": "El libro describe el dicromato."
+    },
+    "exampleSynonym": {
+      "word": "sal del ácido dicrómico",
+      "text": "El libro describe la sal del ácido dicrómico."
+    }
+  },
+  "dolomita": {
+    "definition": "Mineral formado por carbonato de calcio y magnesio.",
+    "synonyms": [
+      "mineral de calcio y magnesio"
+    ],
+    "example": {
+      "word": "dolomita",
+      "text": "La roca contiene dolomita."
+    },
+    "exampleSynonym": {
+      "word": "mineral de calcio y magnesio",
+      "text": "La roca contiene un mineral de calcio y magnesio."
+    }
+  },
+  "donatismo": {
+    "definition": "Movimiento cristiano antiguo que vinculaba los sacramentos con la dignidad del sacerdote.",
+    "synonyms": [
+      "movimiento cristiano antiguo"
+    ],
+    "example": {
+      "word": "donatismo",
+      "text": "El curso estudia el donatismo."
+    },
+    "exampleSynonym": {
+      "word": "movimiento cristiano antiguo",
+      "text": "El curso estudia ese movimiento cristiano antiguo."
+    }
+  },
+  "embazadura": {
+    "definition": "Color pardo oscuro que se da a algo.",
+    "synonyms": [
+      "tinte oscuro"
+    ],
+    "example": {
+      "word": "embazadura",
+      "text": "La madera tenía una embazadura."
+    },
+    "exampleSynonym": {
+      "word": "tinte oscuro",
+      "text": "La madera tenía un tinte oscuro."
+    }
+  },
+  "emborrullarse": {
+    "definition": "Reñir a gritos y con mucho alboroto.",
+    "synonyms": [
+      "alborotarse"
+    ],
+    "example": {
+      "word": "emborrullarse",
+      "text": "Empezaron a emborrullarse en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "alborotarse",
+      "text": "Empezaron a alborotarse en la plaza."
+    }
+  },
+  "emplomar": {
+    "definition": "Cubrir o fijar algo con plomo.",
+    "synonyms": [
+      "cubrir con plomo"
+    ],
+    "example": {
+      "word": "emplomar",
+      "text": "Van a emplomar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "cubrir con plomo",
+      "text": "Van a cubrir con plomo la pieza."
+    }
+  },
+  "erectilidad": {
+    "definition": "Capacidad de una parte del cuerpo para ponerse rígida.",
+    "synonyms": [
+      "capacidad de ponerse rígida"
+    ],
+    "example": {
+      "word": "erectilidad",
+      "text": "El informe menciona la erectilidad."
+    },
+    "exampleSynonym": {
+      "word": "capacidad de ponerse rígida",
+      "text": "El informe menciona esa capacidad de ponerse rígida."
+    }
+  },
+  "andromina": {
+    "definition": "Engaño o enredo. Se usa de manera informal.",
+    "synonyms": [
+      "embuste"
+    ],
+    "example": {
+      "word": "androminas",
+      "text": "No creas sus androminas."
+    },
+    "exampleSynonym": {
+      "word": "embuste",
+      "text": "No creas sus embustes."
+    }
+  },
+  "antropomorfizar": {
+    "definition": "Dar forma o cualidades humanas a algo que no es humano.",
+    "synonyms": [
+      "dar rasgos humanos"
+    ],
+    "example": {
+      "word": "antropomorfizar",
+      "text": "El cuento busca antropomorfizar al árbol."
+    },
+    "exampleSynonym": {
+      "word": "dar rasgos humanos",
+      "text": "El cuento busca dar rasgos humanos al árbol."
+    }
+  },
+  "aplatanar": {
+    "definition": "Hacer que alguien pierda actividad o se sienta sin ganas.",
+    "synonyms": [
+      "apagar el ánimo"
+    ],
+    "example": {
+      "word": "aplatanar",
+      "text": "El calor puede aplatanar a cualquiera."
+    },
+    "exampleSynonym": {
+      "word": "apagar el ánimo",
+      "text": "El calor puede apagar el ánimo de cualquiera."
+    }
+  },
+  "apoastro": {
+    "definition": "Punto de una órbita más alejado del astro central.",
+    "synonyms": [
+      "punto más lejano de la órbita"
+    ],
+    "example": {
+      "word": "apoastro",
+      "text": "Señalaron el apoastro en el dibujo."
+    },
+    "exampleSynonym": {
+      "word": "punto más lejano de la órbita",
+      "text": "Señalaron el punto más lejano de la órbita."
+    }
+  },
+  "apoliticidad": {
+    "definition": "Actitud de quien no participa en asuntos políticos.",
+    "synonyms": [
+      "falta de interés político"
+    ],
+    "example": {
+      "word": "apoliticidad",
+      "text": "Comentó su apoliticidad en la reunión."
+    },
+    "exampleSynonym": {
+      "word": "falta de interés político",
+      "text": "Comentó su falta de interés político en la reunión."
+    }
+  },
+  "aportadera": {
+    "definition": "Caja grande que se pone sobre un animal para transportar cosas.",
+    "synonyms": [
+      "caja de carga"
+    ],
+    "example": {
+      "word": "aportadera",
+      "text": "Llenaron la aportadera de uvas."
+    },
+    "exampleSynonym": {
+      "word": "caja de carga",
+      "text": "Llenaron la caja de carga de uvas."
+    }
+  },
+  "aportillar": {
+    "definition": "Abrir un paso rompiendo parte de una pared.",
+    "synonyms": [
+      "abrir un hueco"
+    ],
+    "example": {
+      "word": "aportillar",
+      "text": "La caída llegó a aportillar la pared."
+    },
+    "exampleSynonym": {
+      "word": "abrir un hueco",
+      "text": "La caída llegó a abrir un hueco en la pared."
+    }
+  },
+  "apremir": {
+    "definition": "Apretar o dar prisa a alguien. Es una palabra antigua.",
+    "synonyms": [
+      "apresurar"
+    ],
+    "example": {
+      "word": "apremir",
+      "text": "Quiso apremir al mensajero."
+    },
+    "exampleSynonym": {
+      "word": "apresurar",
+      "text": "Quiso apresurar al mensajero."
+    }
+  },
+  "aprensadura": {
+    "definition": "Acción de apretar algo con una prensa. Es una palabra antigua.",
+    "synonyms": [
+      "acción de prensar"
+    ],
+    "example": {
+      "word": "aprensadura",
+      "text": "La aprensadura duró una hora."
+    },
+    "exampleSynonym": {
+      "word": "acción de prensar",
+      "text": "La acción de prensar duró una hora."
+    }
+  },
+  "apulso": {
+    "definition": "Momento en que un astro parece tocar a otro desde la Tierra.",
+    "synonyms": [
+      "contacto aparente"
+    ],
+    "example": {
+      "word": "apulso",
+      "text": "Anotaron el apulso de los astros."
+    },
+    "exampleSynonym": {
+      "word": "contacto aparente",
+      "text": "Anotaron el contacto aparente de los astros."
+    }
+  },
+  "apunar": {
+    "definition": "Asir algo con la mano cerrada.",
+    "synonyms": [
+      "agarrar"
+    ],
+    "example": {
+      "word": "apunar",
+      "text": "Intentó apunar la tela."
+    },
+    "exampleSynonym": {
+      "word": "agarrar",
+      "text": "Intentó agarrar la tela."
+    }
+  },
+  "arandillo": {
+    "definition": "Ave pequeña de lomo gris, vientre blanco y patas rojas.",
+    "synonyms": [
+      "ave pequeña"
+    ],
+    "example": {
+      "word": "arandillo",
+      "text": "Vieron un arandillo en el jardín."
+    },
+    "exampleSynonym": {
+      "word": "ave pequeña",
+      "text": "Vieron un ave pequeña en el jardín."
+    }
+  },
+  "aranuelo": {
+    "definition": "Larva de insecto que daña los cultivos.",
+    "synonyms": [
+      "larva de insecto"
+    ],
+    "example": {
+      "word": "aranuelo",
+      "text": "El agricultor encontró un aranuelo."
+    },
+    "exampleSynonym": {
+      "word": "larva de insecto",
+      "text": "El agricultor encontró una larva de insecto."
+    }
+  },
+  "arboreto": {
+    "definition": "Plantación de árboles destinada al estudio científico.",
+    "synonyms": [
+      "colección de árboles"
+    ],
+    "example": {
+      "word": "arboreto",
+      "text": "Visitaron el arboreto de la universidad."
+    },
+    "exampleSynonym": {
+      "word": "colección de árboles",
+      "text": "Visitaron la colección de árboles de la universidad."
+    }
+  },
+  "argonauta": {
+    "definition": "Héroe griego que viajó en la nave Argos. También, molusco marino.",
+    "synonyms": [
+      "héroe de la expedición"
+    ],
+    "example": {
+      "word": "argonauta",
+      "text": "El relato sigue a un argonauta."
+    },
+    "exampleSynonym": {
+      "word": "héroe de la expedición",
+      "text": "El relato sigue a un héroe de la expedición."
+    }
+  },
+  "aristino": {
+    "definition": "Sarpullido que pica mucho. También, rozadura de la piel de un caballo.",
+    "synonyms": [
+      "sarpullido"
+    ],
+    "example": {
+      "word": "aristino",
+      "text": "El aristino le causaba picor."
+    },
+    "exampleSynonym": {
+      "word": "sarpullido",
+      "text": "El sarpullido le causaba picor."
+    }
+  },
+  "armanac": {
+    "definition": "Aguardiente francés hecho con uvas.",
+    "synonyms": [
+      "aguardiente de uva"
+    ],
+    "example": {
+      "word": "armanac",
+      "text": "Sirvió una copa de armanac."
+    },
+    "exampleSynonym": {
+      "word": "aguardiente de uva",
+      "text": "Sirvió una copa de aguardiente de uva."
+    }
+  },
+  "armonio": {
+    "definition": "Instrumento de teclado cuyo sonido nace del aire movido por fuelles.",
+    "synonyms": [
+      "instrumento de teclado"
+    ],
+    "example": {
+      "word": "armonio",
+      "text": "Tocó una melodía en el armonio."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de teclado",
+      "text": "Tocó una melodía en el instrumento de teclado."
+    }
+  },
+  "arnadi": {
+    "definition": "Dulce valenciano de calabaza o boniato horneado.",
+    "synonyms": [
+      "dulce valenciano"
+    ],
+    "example": {
+      "word": "arnadí",
+      "text": "Prepararon arnadí para la fiesta."
+    },
+    "exampleSynonym": {
+      "word": "dulce valenciano",
+      "text": "Prepararon un dulce valenciano para la fiesta."
+    }
+  },
+  "arpadura": {
+    "definition": "Arañazo o rasguño.",
+    "synonyms": [
+      "rasguño"
+    ],
+    "example": {
+      "word": "arpadura",
+      "text": "Tenía una arpadura en la mano."
+    },
+    "exampleSynonym": {
+      "word": "rasguño",
+      "text": "Tenía un rasguño en la mano."
+    }
+  },
+  "arraba": {
+    "definition": "Adorno que enmarca un arco de una puerta o ventana.",
+    "synonyms": [
+      "marco decorativo"
+    ],
+    "example": {
+      "word": "arraba",
+      "text": "La arraba rodeaba el arco."
+    },
+    "exampleSynonym": {
+      "word": "marco decorativo",
+      "text": "El marco decorativo rodeaba el arco."
+    }
+  },
+  "arrelde": {
+    "definition": "Peso antiguo equivalente a cuatro libras.",
+    "synonyms": [
+      "peso antiguo"
+    ],
+    "example": {
+      "word": "arrelde",
+      "text": "El vendedor usaba un arrelde."
+    },
+    "exampleSynonym": {
+      "word": "peso antiguo",
+      "text": "El vendedor usaba un peso antiguo."
+    }
+  },
+  "arrechuchar": {
+    "definition": "Empujar.",
+    "synonyms": [
+      "empujar"
+    ],
+    "example": {
+      "word": "arrechuchar",
+      "text": "No debes arrechuchar a nadie."
+    },
+    "exampleSynonym": {
+      "word": "empujar",
+      "text": "No debes empujar a nadie."
+    }
+  },
+  "arrimon": {
+    "definition": "Persona que se queda mucho tiempo apoyada en una pared.",
+    "synonyms": [
+      "persona apoyada"
+    ],
+    "example": {
+      "word": "arrimón",
+      "text": "El arrimón seguía en la pared."
+    },
+    "exampleSynonym": {
+      "word": "persona apoyada",
+      "text": "La persona apoyada seguía en la pared."
+    }
+  },
+  "arroceria": {
+    "definition": "Local donde se sirven principalmente platos de arroz.",
+    "synonyms": [
+      "restaurante de arroz"
+    ],
+    "example": {
+      "word": "arrocería",
+      "text": "Comimos en una arrocería."
+    },
+    "exampleSynonym": {
+      "word": "restaurante de arroz",
+      "text": "Comimos en un restaurante de arroz."
+    }
+  },
+  "arrodrigar": {
+    "definition": "Poner soportes a las plantas de vid.",
+    "synonyms": [
+      "poner soportes"
+    ],
+    "example": {
+      "word": "arrodrigar",
+      "text": "Van a arrodrigar las vides."
+    },
+    "exampleSynonym": {
+      "word": "poner soportes",
+      "text": "Van a poner soportes a las vides."
+    }
+  },
+  "arrunflar": {
+    "definition": "Juntar muchas cartas de un mismo palo.",
+    "synonyms": [
+      "juntar cartas"
+    ],
+    "example": {
+      "word": "arrunflar",
+      "text": "Intentó arrunflar las cartas."
+    },
+    "exampleSynonym": {
+      "word": "juntar cartas",
+      "text": "Intentó juntar cartas del mismo palo."
+    }
+  },
+  "arruruz": {
+    "definition": "Fécula obtenida de raíces de algunas plantas tropicales.",
+    "synonyms": [
+      "fécula de raíces"
+    ],
+    "example": {
+      "word": "arruruz",
+      "text": "La receta lleva arruruz."
+    },
+    "exampleSynonym": {
+      "word": "fécula de raíces",
+      "text": "La receta lleva fécula de raíces."
+    }
+  },
+  "arrutar": {
+    "definition": "Espantar a los pájaros.",
+    "synonyms": [
+      "ahuyentar"
+    ],
+    "example": {
+      "word": "arrutar",
+      "text": "Fueron a arrutar los pájaros."
+    },
+    "exampleSynonym": {
+      "word": "ahuyentar",
+      "text": "Fueron a ahuyentar los pájaros."
+    }
+  },
+  "artesilla": {
+    "definition": "Caja de madera de una noria que recibe el agua.",
+    "synonyms": [
+      "caja de la noria"
+    ],
+    "example": {
+      "word": "artesilla",
+      "text": "El agua caía en la artesilla."
+    },
+    "exampleSynonym": {
+      "word": "caja de la noria",
+      "text": "El agua caía en la caja de la noria."
+    }
+  },
+  "articulismo": {
+    "definition": "Trabajo de escribir artículos periodísticos.",
+    "synonyms": [
+      "escritura periodística"
+    ],
+    "example": {
+      "word": "articulismo",
+      "text": "Estudió el articulismo de la autora."
+    },
+    "exampleSynonym": {
+      "word": "escritura periodística",
+      "text": "Estudió la escritura periodística de la autora."
+    }
+  },
+  "artolas": {
+    "definition": "Asientos que se colocan sobre una caballería para viajar.",
+    "synonyms": [
+      "asientos de caballería"
+    ],
+    "example": {
+      "word": "artolas",
+      "text": "Viajaron sentados en las artolas."
+    },
+    "exampleSynonym": {
+      "word": "asientos de caballería",
+      "text": "Viajaron en los asientos de caballería."
+    }
+  },
+  "arula": {
+    "definition": "Altar pequeño de la Antigüedad.",
+    "synonyms": [
+      "altar pequeño"
+    ],
+    "example": {
+      "word": "arula",
+      "text": "El museo conserva una arula."
+    },
+    "exampleSynonym": {
+      "word": "altar pequeño",
+      "text": "El museo conserva un altar pequeño."
+    }
+  }
+}
