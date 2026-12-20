@@ -122,7 +122,7 @@
     },
     "exampleSynonym": {
       "word": "caída fuerte",
-      "text": "Se dio una caída fuerte al resbalar."
+      "text": "Sufrió una caída fuerte al resbalar."
     }
   },
   "culada": {
@@ -282,15 +282,15 @@
   "redroviento": {
     "definition": "Viento que lleva el olor del cazador hacia los animales.",
     "synonyms": [
-      "viento que lleva su olor"
+      "viento que lleva ese olor"
     ],
     "example": {
       "word": "redroviento",
       "text": "El redroviento alertó a los animales."
     },
     "exampleSynonym": {
-      "word": "viento que lleva su olor",
-      "text": "El viento que lleva su olor alertó a los animales."
+      "word": "viento que lleva ese olor",
+      "text": "El viento que lleva ese olor alertó a los animales."
     }
   },
   "rompesquinas": {
@@ -868,7 +868,7 @@
     }
   },
   "mesalina": {
-    "definition": "Mujer a quien se acusa de tener muchas relaciones sexuales.",
+    "definition": "Mujer a quien se acusa de tener una vida sexual considerada excesiva.",
     "synonyms": [
       "mujer de vida sexual considerada excesiva"
     ],
@@ -878,7 +878,7 @@
     },
     "exampleSynonym": {
       "word": "mujer de vida sexual considerada excesiva",
-      "text": "El texto antiguo la llama mujer de vida sexual considerada excesiva."
+      "text": "El texto la describe como una mujer de vida sexual considerada excesiva."
     }
   },
   "micropilo": {
@@ -1064,17 +1064,17 @@
     }
   },
   "recombinante": {
-    "definition": "Que contiene material genético combinado de distintas fuentes.",
+    "definition": "Que procede de la combinación de material genético.",
     "synonyms": [
-      "con genes combinados"
+      "de origen recombinante"
     ],
     "example": {
       "word": "recombinante",
       "text": "El estudio describe una proteína recombinante."
     },
     "exampleSynonym": {
-      "word": "con genes combinados",
-      "text": "El estudio describe una proteína con genes combinados."
+      "word": "de origen recombinante",
+      "text": "El estudio describe una proteína de origen recombinante."
     }
   },
   "rodaplancha": {
@@ -1360,15 +1360,15 @@
   "monorquidia": {
     "definition": "Presencia de un solo testículo en el escroto.",
     "synonyms": [
-      "presencia de un testículo"
+      "presencia de un solo testículo"
     ],
     "example": {
       "word": "monorquidia",
       "text": "El informe menciona la monorquidia."
     },
     "exampleSynonym": {
-      "word": "presencia de un testículo",
-      "text": "El informe menciona la presencia de un testículo."
+      "word": "presencia de un solo testículo",
+      "text": "El informe menciona la presencia de un solo testículo."
     }
   },
   "montador": {

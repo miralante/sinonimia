@@ -674,15 +674,15 @@
   "condolecerse": {
     "definition": "Sentir pena por el dolor de otra persona.",
     "synonyms": [
-      "mostrar pena"
+      "mostrar compasión"
     ],
     "example": {
       "word": "condolecerse",
       "text": "Fue a condolecerse con la familia."
     },
     "exampleSynonym": {
-      "word": "mostrar pena",
-      "text": "Fue a mostrar pena a la familia."
+      "word": "mostrar compasión",
+      "text": "Fue a mostrar compasión a la familia."
     }
   },
   "contrabarrera": {
@@ -1066,15 +1066,15 @@
   "ponchada-2": {
     "definition": "En béisbol, eliminación del bateador tras tres strikes.",
     "synonyms": [
-      "eliminación del bateador"
+      "eliminación por tres strikes"
     ],
     "example": {
       "word": "ponchada",
       "text": "El marcador indica una ponchada."
     },
     "exampleSynonym": {
-      "word": "eliminación del bateador",
-      "text": "El marcador indica una eliminación del bateador."
+      "word": "eliminación por tres strikes",
+      "text": "El marcador indica una eliminación por tres strikes."
     }
   },
   "armamentistico": {
