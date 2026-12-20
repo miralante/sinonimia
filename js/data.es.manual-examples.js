@@ -1217,3 +1217,5 @@
 ;(()=>{let e=(globalThis.DICCIONARIOS?.es||[]).find(e=>e.id==='tifoidea');if(e)Object.assign(e,{"definition":"Relacionado con la fiebre tifoidea.","synonyms":["de la fiebre tifoidea"],"example":{"word":"tifoidea","text":"El texto menciona la enfermedad tifoidea."},"exampleSynonym":{"word":"de la fiebre tifoidea","text":"El texto habla de la fiebre tifoidea."}});})();
 
 ;(()=>{const e=(globalThis.DICCIONARIOS?.es||[]).find(e=>e.id==="atenazar");if(e)Object.assign(e,{"definition":"Sujetar con fuerza. También, causar mucho sufrimiento.","synonyms":["causar sufrimiento"],"example":{"word":"atenazar","text":"El miedo parecía atenazarlo."},"exampleSynonym":{"word":"causar sufrimiento","text":"El miedo parecía causar sufrimiento."}});})();
+
+;(()=>{const e=(globalThis.DICCIONARIOS?.es||[]).find(e=>e.id==="jarretera");if(e)Object.assign(e,{"definition":"Banda con hebilla que sujeta una media bajo la rodilla. También da nombre a una orden inglesa.","synonyms":["liga"],"example":{"word":"jarretera","text":"La jarretera sujetaba la media."},"exampleSynonym":{"word":"liga","text":"La liga sujetaba la media."}});})();

@@ -364,17 +364,17 @@
     }
   },
   "jarretera": {
-    "definition": "Adorno con flecos que se lleva sobre el hombro del uniforme.",
+    "definition": "Banda con hebilla que sujeta una media bajo la rodilla. También da nombre a una orden inglesa.",
     "synonyms": [
-      "charretera"
+      "liga"
     ],
     "example": {
       "word": "jarretera",
-      "text": "El uniforme tenía una jarretera."
+      "text": "La jarretera sujetaba la media."
     },
     "exampleSynonym": {
-      "word": "charretera",
-      "text": "El uniforme tenía una charretera."
+      "word": "liga",
+      "text": "La liga sujetaba la media."
     }
   },
   "judiar": {
