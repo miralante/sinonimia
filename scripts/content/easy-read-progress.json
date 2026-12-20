@@ -1,5 +1,5 @@
 {
-  "group": 298,
+  "group": 299,
   "batches": [
     {
       "batch": 1,
@@ -33858,6 +33858,63 @@
         "sobrero-spare-bull",
         "retentar-taurine-testing"
       ]
+    },
+    {
+      "batch": 597,
+      "file": "scripts/content/easy-read-batch-597.txt",
+      "language": "es",
+      "ids": [
+        "brujesco",
+        "decenviro",
+        "malvis",
+        "belemnites",
+        "cerasta",
+        "round3305-lanzador-rocket",
+        "asnado",
+        "atanquia",
+        "plusvalia-3",
+        "salmonela-2",
+        "microsporofila",
+        "buster",
+        "recurso-de-amparo-2",
+        "tifoidea-infectious-disease-caused-by-salmonella-typhi",
+        "round2975-herrar-brand",
+        "rejon-4",
+        "asnilla",
+        "asoldar",
+        "asoldadar",
+        "corselete",
+        "aserruchar",
+        "mantaterilla",
+        "canonera-soldier-tent-sense-1451",
+        "round3269-justa-tournament",
+        "calomelanos",
+        "enclavadura",
+        "pleito-4",
+        "basada",
+        "batazo",
+        "psitacosis",
+        "cocaina",
+        "suplicio",
+        "tortura",
+        "cadenazo",
+        "remoquete-2",
+        "tamborilazo",
+        "cortabolsas",
+        "dientazo",
+        "papirotazo",
+        "mitridatismo",
+        "cotillo",
+        "macheta",
+        "round2457-escarpelo-medical",
+        "round3443-malla-link",
+        "round3583-microsporofila-2",
+        "round2374-enredar-catch-net",
+        "round2416-enviscar-bird-stuck",
+        "fajador",
+        "lacerador",
+        "manjolar"
+      ]
     }
   ],
   "runtime": "sinonimia-v6935",
@@ -33884,5 +33941,5 @@
       "reason": "La compilación detectó reglas de eliminación de sinónimos que ya no estaban presentes. Se retiraron esas reglas obsoletas."
     }
   ],
-  "checkedEntries": 100
+  "checkedEntries": 50
 }
