@@ -82,7 +82,7 @@ const TARGETS = [
   },
   {
     dir: path.join(__dirname, '..', 'ingest', 'wip'),
-    note: "per-round audit dumps the ingestion pipeline leaves behind in wip/ (round<N>-audit-<lang>.json, round<N>-synonym-audit-<lang>.json, round<N>-duplicates-<lang>.json, round<N>-synonyms-<lang>.json)",
+    note: "per-round and per-batch audit dumps the ingestion pipeline leaves behind in wip/ (round<N>-audit-<lang>.json, round<N>-synonym-audit-<lang>.json, round<N>-duplicates-<lang>.json, round<N>-synonyms-<lang>.json, synonym-duplicates-*.json, example-synonym-alignment-v<N>-full.json)",
     // Each round writes a full dictionary dump to disk: ~19 MB for es plus
     // ~29 MB for en, and every round supersedes the previous one. Nothing
     // reads them back after the round that wrote them (the pipeline's
@@ -96,10 +96,35 @@ const TARGETS = [
     // recent rounds so the in-flight round can still be inspected against
     // its predecessor. Everything else in wip/ (including the hand-kept
     // .keep/ files) is left untouched.
-    only: /^(round\d+-(audit|synonym-audit|duplicates|synonyms)-|audit-round\d+-|(check|round\d+-check)(-final)?\.log$)/,
+    //
+    // 2026-12-19: the task that ran this had been broken for six weeks (a
+    // commit moved this script from scripts/ to scripts/dev/ and the Windows
+    // task kept pointing at the old path), so wip/ grew back to 1.5 GB. The
+    // pattern below was widened to the other dump families that had piled up
+    // meanwhile, all of them unreferenced by any script:
+    //   synonym-duplicates-<batch>-<lang>.json          1 106 MB / 96 files
+    //   example-synonym-alignment-v<N>[-post-X]-full.json  73 MB / 21 files
+    //   example-template-inventory-v<N>.json               6 MB /  1 file
+    //   B<N>-phrase-of-day-template-candidates-v<N>.json   13 MB /  1 file
+    // NOT touched, on purpose: editorial-full-review*.json (read by
+    // pipeline/shared/apply-synonym-additions.js), dialect-audit-current/,
+    // .keep/ and language-easy-review-ledger.json.
+    only: /^(round\d+-(audit|synonym-audit|duplicates|synonyms)-|audit-round\d+-|(check|round\d+-check)(-final)?\.log$|synonym-duplicates-|example-synonym-alignment-v\d+(-post-[A-Za-z0-9]+)?-full\.json$|example-template-inventory-v\d+.*\.json$|B\d+-phrase-of-day-template-candidates-v\d+.*\.json$)/,
     minSize: 1024 * 1024,
     keepNewest: { count: 2 },
     // wip/ itself holds live review state — never remove the directory.
+    keepRoot: true,
+  },
+  {
+    dir: path.join(__dirname, '..', 'ingest', 'wip'),
+    note: "per-batch audit dumps of the language-easy pipeline (language-batch<N>-audit.json, ~50 KB each, one per batch — the pipeline was emitting one every ~10 minutes)",
+    // These are small (well under the 1 MiB floor of the rule above), so they
+    // need their own target with a lower minSize. 543 of them had piled up
+    // (36 MB). The newest 2 stay so the batch in flight can still be checked
+    // against its predecessor.
+    only: /^language-batch\d+-audit\.json$/,
+    minSize: 20 * 1024,
+    keepNewest: { count: 2 },
     keepRoot: true,
   },
 ];
