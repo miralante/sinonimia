@@ -215971,9 +215971,7 @@
   },
   {
     "entry": "rastacuero-2",
-    "remove": [
-      "advenedizo"
-    ],
+    "remove": [],
     "set": {
       "word": "Rastacuero",
       "definition": "Persona recién llegada a un grupo, vista como ajena.",

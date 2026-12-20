@@ -1,0 +1,1402 @@
+{
+  "participar-2": {
+    "definition": "Recibir una parte de los beneficios o resultados.",
+    "synonyms": [
+      "recibir una parte"
+    ],
+    "example": {
+      "word": "participar",
+      "text": "Decidió participar en los beneficios."
+    },
+    "exampleSynonym": {
+      "word": "recibir una parte",
+      "text": "Decidió recibir una parte de los beneficios."
+    }
+  },
+  "participar-3": {
+    "definition": "Compartir ideas, opiniones o sentimientos con alguien.",
+    "synonyms": [
+      "comunicar"
+    ],
+    "example": {
+      "word": "participar",
+      "text": "Quiso participar sus ideas al grupo."
+    },
+    "exampleSynonym": {
+      "word": "comunicar",
+      "text": "Quiso comunicar sus ideas al grupo."
+    }
+  },
+  "participar-4": {
+    "definition": "Informar a alguien de un hecho o una noticia.",
+    "synonyms": [
+      "comunicar"
+    ],
+    "example": {
+      "word": "participar",
+      "text": "Le vamos a participar la noticia."
+    },
+    "exampleSynonym": {
+      "word": "comunicar",
+      "text": "Le vamos a comunicar la noticia."
+    }
+  },
+  "participativo-2": {
+    "definition": "Relacionado con la participación de un grupo.",
+    "synonyms": [
+      "de participación grupal"
+    ],
+    "example": {
+      "word": "participativo",
+      "text": "Fue un proceso participativo."
+    },
+    "exampleSynonym": {
+      "word": "de participación grupal",
+      "text": "Fue un proceso de participación grupal."
+    }
+  },
+  "particula-2": {
+    "definition": "Unidad muy pequeña de materia, como un átomo o un electrón.",
+    "synonyms": [
+      "partícula de materia"
+    ],
+    "example": {
+      "word": "partícula",
+      "text": "El texto describe una partícula."
+    },
+    "exampleSynonym": {
+      "word": "partícula de materia",
+      "text": "El texto describe una partícula de materia."
+    }
+  },
+  "particularizar-2": {
+    "definition": "Tratar a alguien con atención o afecto especial.",
+    "synonyms": [
+      "favorecer"
+    ],
+    "example": {
+      "word": "particularizar",
+      "text": "Quiso particularizar a su invitado."
+    },
+    "exampleSynonym": {
+      "word": "favorecer",
+      "text": "Quiso favorecer a su invitado."
+    }
+  },
+  "partidismo-2": {
+    "definition": "Preferencia por alguien que impide actuar con imparcialidad.",
+    "synonyms": [
+      "parcialidad"
+    ],
+    "example": {
+      "word": "partidismo",
+      "text": "El juez evitó el partidismo."
+    },
+    "exampleSynonym": {
+      "word": "parcialidad",
+      "text": "El juez evitó la parcialidad."
+    }
+  },
+  "parto-2": {
+    "definition": "Cría que nace de una hembra.",
+    "synonyms": [
+      "cría"
+    ],
+    "example": {
+      "word": "parto",
+      "text": "El animal cuidaba a su parto."
+    },
+    "exampleSynonym": {
+      "word": "cría",
+      "text": "El animal cuidaba a su cría."
+    }
+  },
+  "parto-3": {
+    "definition": "Resultado físico de un trabajo o proceso.",
+    "synonyms": [
+      "producto"
+    ],
+    "example": {
+      "word": "parto",
+      "text": "La obra fue el parto de su esfuerzo."
+    },
+    "exampleSynonym": {
+      "word": "producto",
+      "text": "La obra fue el producto de su esfuerzo."
+    }
+  },
+  "parto-5": {
+    "definition": "Resultado pequeño o ridículo tras crear mucha expectativa.",
+    "synonyms": [
+      "decepción"
+    ],
+    "example": {
+      "word": "parto de los montes",
+      "text": "El proyecto fue un parto de los montes."
+    },
+    "exampleSynonym": {
+      "word": "decepción",
+      "text": "El proyecto fue una decepción."
+    }
+  },
+  "parvedad-2": {
+    "definition": "Porción pequeña de comida durante un ayuno.",
+    "synonyms": [
+      "bocado"
+    ],
+    "example": {
+      "word": "parvedad",
+      "text": "El texto menciona una parvedad."
+    },
+    "exampleSynonym": {
+      "word": "bocado",
+      "text": "El texto menciona un bocado."
+    }
+  },
+  "parvulo-2": {
+    "definition": "De tamaño muy pequeño.",
+    "synonyms": [
+      "diminuto"
+    ],
+    "example": {
+      "word": "párvulo",
+      "text": "El relato describe un ser párvulo."
+    },
+    "exampleSynonym": {
+      "word": "diminuto",
+      "text": "El relato describe un ser diminuto."
+    }
+  },
+  "parvulo-3": {
+    "definition": "Inocente y sin malicia.",
+    "synonyms": [
+      "ingenuo"
+    ],
+    "example": {
+      "word": "párvulo",
+      "text": "El autor lo presenta como párvulo."
+    },
+    "exampleSynonym": {
+      "word": "ingenuo",
+      "text": "El autor lo presenta como ingenuo."
+    }
+  },
+  "pasaje-2": {
+    "definition": "Acción o trayecto de pasar de un lugar a otro.",
+    "synonyms": [
+      "tránsito"
+    ],
+    "example": {
+      "word": "pasaje",
+      "text": "El pasaje fue difícil."
+    },
+    "exampleSynonym": {
+      "word": "tránsito",
+      "text": "El tránsito fue difícil."
+    }
+  },
+  "pasaje-3": {
+    "definition": "Espacio estrecho que conecta dos lugares.",
+    "synonyms": [
+      "pasadizo"
+    ],
+    "example": {
+      "word": "pasaje",
+      "text": "Cruzaron el pasaje oscuro."
+    },
+    "exampleSynonym": {
+      "word": "pasadizo",
+      "text": "Cruzaron el pasadizo oscuro."
+    }
+  },
+  "pasamaneria-2": {
+    "definition": "Trabajo de fabricar adornos textiles con cintas y cordones.",
+    "synonyms": [
+      "fabricación de adornos"
+    ],
+    "example": {
+      "word": "pasamanería",
+      "text": "Aprendió pasamanería."
+    },
+    "exampleSynonym": {
+      "word": "fabricación de adornos",
+      "text": "Aprendió la fabricación de adornos textiles."
+    }
+  },
+  "pasamaneria-3": {
+    "definition": "Tienda o taller donde se hacen o venden adornos textiles.",
+    "synonyms": [
+      "tienda de adornos textiles"
+    ],
+    "example": {
+      "word": "pasamanería",
+      "text": "Entró en la pasamanería."
+    },
+    "exampleSynonym": {
+      "word": "tienda de adornos textiles",
+      "text": "Entró en la tienda de adornos textiles."
+    }
+  },
+  "pasaportar-2": {
+    "definition": "Despedir o echar a alguien del lugar donde está.",
+    "synonyms": [
+      "despedir"
+    ],
+    "example": {
+      "word": "pasaportar",
+      "text": "Decidieron pasaportarlo."
+    },
+    "exampleSynonym": {
+      "word": "despedir",
+      "text": "Decidieron despedirlo."
+    }
+  },
+  "pasarela-2": {
+    "definition": "Puente para peatones que cruza carreteras o vías.",
+    "synonyms": [
+      "paso elevado"
+    ],
+    "example": {
+      "word": "pasarela",
+      "text": "Cruzaron la pasarela."
+    },
+    "exampleSynonym": {
+      "word": "paso elevado",
+      "text": "Cruzaron el paso elevado."
+    }
+  },
+  "pasarela-3": {
+    "definition": "Plataforma móvil que permite subir a un barco.",
+    "synonyms": [
+      "pasarela de embarque"
+    ],
+    "example": {
+      "word": "pasarela",
+      "text": "Subieron por la pasarela."
+    },
+    "exampleSynonym": {
+      "word": "pasarela de embarque",
+      "text": "Subieron por la pasarela de embarque."
+    }
+  },
+  "pasarela-4": {
+    "definition": "Pasillo elevado donde desfilan modelos.",
+    "synonyms": [
+      "pasarela de moda"
+    ],
+    "example": {
+      "word": "pasarela",
+      "text": "Las modelos salieron a la pasarela."
+    },
+    "exampleSynonym": {
+      "word": "pasarela de moda",
+      "text": "Las modelos salieron a la pasarela de moda."
+    }
+  },
+  "pasarela-5": {
+    "definition": "Túnel articulado que une la terminal con un avión.",
+    "synonyms": [
+      "manga de embarque"
+    ],
+    "example": {
+      "word": "pasarela",
+      "text": "Entraron al avión por la pasarela."
+    },
+    "exampleSynonym": {
+      "word": "manga de embarque",
+      "text": "Entraron al avión por la manga de embarque."
+    }
+  },
+  "pascua-2": {
+    "definition": "Fiesta cristiana que celebra la resurrección de Jesús.",
+    "synonyms": [
+      "Pascua de Resurrección"
+    ],
+    "example": {
+      "word": "Pascua",
+      "text": "Celebraron la Pascua."
+    },
+    "exampleSynonym": {
+      "word": "Pascua de Resurrección",
+      "text": "Celebraron la Pascua de Resurrección."
+    }
+  },
+  "pascua-3": {
+    "definition": "Fiesta cristiana del nacimiento de Cristo, los Reyes o Pentecostés.",
+    "synonyms": [
+      "fiesta cristiana"
+    ],
+    "example": {
+      "word": "Pascua",
+      "text": "La iglesia celebró la Pascua."
+    },
+    "exampleSynonym": {
+      "word": "fiesta cristiana",
+      "text": "La iglesia celebró la fiesta cristiana."
+    }
+  },
+  "pascua-4": {
+    "definition": "Tiempo navideño desde el nacimiento de Cristo hasta Reyes.",
+    "synonyms": [
+      "tiempo navideño"
+    ],
+    "example": {
+      "word": "Pascua",
+      "text": "Volvieron durante la Pascua."
+    },
+    "exampleSynonym": {
+      "word": "tiempo navideño",
+      "text": "Volvieron durante el tiempo navideño."
+    }
+  },
+  "pasible-2": {
+    "definition": "Que puede recibir una sanción o pena.",
+    "synonyms": [
+      "sancionable"
+    ],
+    "example": {
+      "word": "pasible",
+      "text": "La falta es pasible de multa."
+    },
+    "exampleSynonym": {
+      "word": "sancionable",
+      "text": "La falta es sancionable con multa."
+    }
+  },
+  "pasioncilla-2": {
+    "definition": "Antipatía mezquina contra alguien. Se usa con desprecio.",
+    "synonyms": [
+      "animadversión"
+    ],
+    "example": {
+      "word": "pasioncilla",
+      "text": "El texto menciona una pasioncilla."
+    },
+    "exampleSynonym": {
+      "word": "animadversión",
+      "text": "El texto menciona una animadversión."
+    }
+  },
+  "pasmar-2": {
+    "definition": "Enfriar mucho o de golpe.",
+    "synonyms": [
+      "helar"
+    ],
+    "example": {
+      "word": "pasmar",
+      "text": "El frío puede pasmar el agua."
+    },
+    "exampleSynonym": {
+      "word": "helar",
+      "text": "El frío puede helar el agua."
+    }
+  },
+  "pasmar-3": {
+    "definition": "Helar las plantas hasta que se sequen.",
+    "synonyms": [
+      "helar"
+    ],
+    "example": {
+      "word": "pasmar",
+      "text": "La helada puede pasmar las plantas."
+    },
+    "exampleSynonym": {
+      "word": "helar",
+      "text": "La helada puede helar las plantas."
+    }
+  },
+  "pasmar-4": {
+    "definition": "Causar pérdida de los sentidos o impedir el movimiento.",
+    "synonyms": [
+      "paralizar"
+    ],
+    "example": {
+      "word": "pasmar",
+      "text": "El miedo pudo pasmarlo."
+    },
+    "exampleSynonym": {
+      "word": "paralizar",
+      "text": "El miedo pudo paralizarlo."
+    }
+  },
+  "pasmarotada-2": {
+    "definition": "Gesto que finge admiración o sorpresa sin motivo.",
+    "synonyms": [
+      "sorpresa fingida"
+    ],
+    "example": {
+      "word": "pasmarotada",
+      "text": "Hizo una pasmarotada."
+    },
+    "exampleSynonym": {
+      "word": "sorpresa fingida",
+      "text": "Hizo una sorpresa fingida."
+    }
+  },
+  "pasquin-2": {
+    "definition": "Cartel colocado en público para anunciar algo.",
+    "synonyms": [
+      "anuncio"
+    ],
+    "example": {
+      "word": "pasquín",
+      "text": "Pegaron un pasquín en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "anuncio",
+      "text": "Pegaron un anuncio en la plaza."
+    }
+  },
+  "pasquin-3": {
+    "definition": "Hoja impresa que difunde publicidad o propaganda.",
+    "synonyms": [
+      "volante"
+    ],
+    "example": {
+      "word": "pasquín",
+      "text": "Repartieron un pasquín."
+    },
+    "exampleSynonym": {
+      "word": "volante",
+      "text": "Repartieron un volante."
+    }
+  },
+  "pastelero-3": {
+    "definition": "Que cede con demasiada facilidad y evita decidir con firmeza.",
+    "synonyms": [
+      "acomodaticio"
+    ],
+    "example": {
+      "word": "pastelero",
+      "text": "El personaje era pastelero."
+    },
+    "exampleSynonym": {
+      "word": "acomodaticio",
+      "text": "El personaje era acomodaticio."
+    }
+  },
+  "pastelon-2": {
+    "definition": "Pastel con carne picada y otros ingredientes.",
+    "synonyms": [
+      "pastel relleno"
+    ],
+    "example": {
+      "word": "pastelón",
+      "text": "Sirvieron un pastelón."
+    },
+    "exampleSynonym": {
+      "word": "pastel relleno",
+      "text": "Sirvieron un pastel relleno."
+    }
+  },
+  "pastiche-2": {
+    "definition": "Obra que combina elementos de varias obras o estilos.",
+    "synonyms": [
+      "mezcla"
+    ],
+    "example": {
+      "word": "pastiche",
+      "text": "El libro es un pastiche."
+    },
+    "exampleSynonym": {
+      "word": "mezcla",
+      "text": "El libro es una mezcla de estilos."
+    }
+  },
+  "pastilla-2": {
+    "definition": "Porción sólida de pasta para jabón, caldo u otros fines.",
+    "synonyms": [
+      "barra"
+    ],
+    "example": {
+      "word": "pastilla",
+      "text": "Compró una pastilla de jabón."
+    },
+    "exampleSynonym": {
+      "word": "barra",
+      "text": "Compró una barra de jabón."
+    }
+  },
+  "pastilla-3": {
+    "definition": "Porción pequeña de azúcar con un sabor agradable.",
+    "synonyms": [
+      "caramelo"
+    ],
+    "example": {
+      "word": "pastilla",
+      "text": "Tomó una pastilla de menta."
+    },
+    "exampleSynonym": {
+      "word": "caramelo",
+      "text": "Tomó un caramelo de menta."
+    }
+  },
+  "pastillero-2": {
+    "definition": "Estuche pequeño para guardar pastillas medicinales.",
+    "synonyms": [
+      "caja de pastillas"
+    ],
+    "example": {
+      "word": "pastillero",
+      "text": "Abrió el pastillero."
+    },
+    "exampleSynonym": {
+      "word": "caja de pastillas",
+      "text": "Abrió la caja de pastillas."
+    }
+  },
+  "pasto-3": {
+    "definition": "Terreno donde el ganado puede comer hierba.",
+    "synonyms": [
+      "pastizal"
+    ],
+    "example": {
+      "word": "pasto",
+      "text": "El ganado volvió al pasto."
+    },
+    "exampleSynonym": {
+      "word": "pastizal",
+      "text": "El ganado volvió al pastizal."
+    }
+  },
+  "pasto-4": {
+    "definition": "Alimento que mantiene a un animal.",
+    "synonyms": [
+      "sustento"
+    ],
+    "example": {
+      "word": "pasto",
+      "text": "Buscaban pasto para el ganado."
+    },
+    "exampleSynonym": {
+      "word": "sustento",
+      "text": "Buscaban sustento para el ganado."
+    }
+  },
+  "pasto-5": {
+    "definition": "Cosa consumida o destruida por el fuego u otro agente.",
+    "synonyms": [
+      "víctima"
+    ],
+    "example": {
+      "word": "pasto",
+      "text": "El bosque fue pasto de las llamas."
+    },
+    "exampleSynonym": {
+      "word": "víctima",
+      "text": "El bosque fue víctima de las llamas."
+    }
+  },
+  "pastoral-3": {
+    "definition": "Relacionado con la labor de un pastor religioso.",
+    "synonyms": [
+      "eclesial"
+    ],
+    "example": {
+      "word": "pastoral",
+      "text": "La visita fue pastoral."
+    },
+    "exampleSynonym": {
+      "word": "eclesial",
+      "text": "La visita fue eclesial."
+    }
+  },
+  "pastoral-4": {
+    "definition": "Labor de guía espiritual que una iglesia ofrece a sus fieles.",
+    "synonyms": [
+      "ministerio"
+    ],
+    "example": {
+      "word": "pastoral",
+      "text": "La iglesia organizó su pastoral."
+    },
+    "exampleSynonym": {
+      "word": "ministerio",
+      "text": "La iglesia organizó su ministerio."
+    }
+  },
+  "pastoral-5": {
+    "definition": "Carta formal de un líder religioso a sus fieles.",
+    "synonyms": [
+      "carta del obispo"
+    ],
+    "example": {
+      "word": "pastoral",
+      "text": "Leyeron la pastoral."
+    },
+    "exampleSynonym": {
+      "word": "carta del obispo",
+      "text": "Leyeron la carta del obispo."
+    }
+  },
+  "pastura-2": {
+    "definition": "Porción de comida que se da de una vez a los bueyes.",
+    "synonyms": [
+      "ración"
+    ],
+    "example": {
+      "word": "pastura",
+      "text": "Dieron la pastura a los bueyes."
+    },
+    "exampleSynonym": {
+      "word": "ración",
+      "text": "Dieron la ración a los bueyes."
+    }
+  },
+  "pastura-3": {
+    "definition": "Lugar con hierba donde comen los animales.",
+    "synonyms": [
+      "prado"
+    ],
+    "example": {
+      "word": "pastura",
+      "text": "Los bueyes volvieron a la pastura."
+    },
+    "exampleSynonym": {
+      "word": "prado",
+      "text": "Los bueyes volvieron al prado."
+    }
+  },
+  "pataca-3": {
+    "definition": "Tubérculo comestible de la planta llamada pataca.",
+    "synonyms": [
+      "aguaturma"
+    ],
+    "example": {
+      "word": "pataca",
+      "text": "Cocinaron una pataca."
+    },
+    "exampleSynonym": {
+      "word": "aguaturma",
+      "text": "Cocinaron una aguaturma."
+    }
+  },
+  "pataca-4": {
+    "definition": "Moneda portuguesa antigua de plata, acuñada en Brasil.",
+    "synonyms": [
+      "moneda de plata"
+    ],
+    "example": {
+      "word": "pataca",
+      "text": "El museo muestra una pataca."
+    },
+    "exampleSynonym": {
+      "word": "moneda de plata",
+      "text": "El museo muestra una moneda de plata."
+    }
+  },
+  "pataca-5": {
+    "definition": "Moneda antigua de cobre que valía dos cuartos.",
+    "synonyms": [
+      "parpalla"
+    ],
+    "example": {
+      "word": "pataca",
+      "text": "El museo muestra una pataca."
+    },
+    "exampleSynonym": {
+      "word": "parpalla",
+      "text": "El museo muestra una parpalla."
+    }
+  },
+  "patada-2": {
+    "definition": "Gestión o visita para conseguir algo. Se usa en el habla informal.",
+    "synonyms": [
+      "gestiones"
+    ],
+    "example": {
+      "word": "patada",
+      "text": "Tuvo que dar muchas patadas para lograrlo."
+    },
+    "exampleSynonym": {
+      "word": "gestiones",
+      "text": "Tuvo que hacer muchas gestiones para lograrlo."
+    }
+  },
+  "patalear-2": {
+    "definition": "Dar patadas en el suelo por enfado o pesar.",
+    "synonyms": [
+      "zapatear"
+    ],
+    "example": {
+      "word": "patalear",
+      "text": "El niño empezó a patalear."
+    },
+    "exampleSynonym": {
+      "word": "zapatear",
+      "text": "El niño empezó a zapatear."
+    }
+  },
+  "patalear-3": {
+    "definition": "Protestar o quejarse, sobre todo cuando no sirve de mucho.",
+    "synonyms": [
+      "protestar"
+    ],
+    "example": {
+      "word": "patalear",
+      "text": "De nada sirve patalear ahora."
+    },
+    "exampleSynonym": {
+      "word": "protestar",
+      "text": "De nada sirve protestar ahora."
+    }
+  },
+  "pataleta-2": {
+    "definition": "Convulsión que parece fingida. Es un uso informal.",
+    "synonyms": [
+      "convulsión"
+    ],
+    "example": {
+      "word": "pataleta",
+      "text": "El relato menciona una pataleta."
+    },
+    "exampleSynonym": {
+      "word": "convulsión",
+      "text": "El relato menciona una convulsión."
+    }
+  },
+  "patarata-2": {
+    "definition": "Muestra exagerada o ridícula de sentimiento o cortesía.",
+    "synonyms": [
+      "afectación"
+    ],
+    "example": {
+      "word": "patarata",
+      "text": "Su saludo fue una patarata."
+    },
+    "exampleSynonym": {
+      "word": "afectación",
+      "text": "Su saludo fue una afectación."
+    }
+  },
+  "patatin-2": {
+    "definition": "En «que si patatín, que si patatán», discusión sin resultado.",
+    "synonyms": [
+      "disputa estéril"
+    ],
+    "example": {
+      "word": "patatín",
+      "text": "Se cansó del patatín y patatán."
+    },
+    "exampleSynonym": {
+      "word": "disputa estéril",
+      "text": "Se cansó de la disputa estéril."
+    }
+  },
+  "paternidad-2": {
+    "definition": "Autoría atribuida a una obra, idea o invento.",
+    "synonyms": [
+      "autoría"
+    ],
+    "example": {
+      "word": "paternidad",
+      "text": "Discutieron la paternidad de la obra."
+    },
+    "exampleSynonym": {
+      "word": "autoría",
+      "text": "Discutieron la autoría de la obra."
+    }
+  },
+  "paternofilial-2": {
+    "definition": "Que se transmite del padre a su hijo.",
+    "synonyms": [
+      "transmitido por el padre"
+    ],
+    "example": {
+      "word": "paternofilial",
+      "text": "El texto menciona un rasgo paternofilial."
+    },
+    "exampleSynonym": {
+      "word": "transmitido por el padre",
+      "text": "El texto menciona un rasgo transmitido por el padre."
+    }
+  },
+  "pateta-2": {
+    "definition": "Persona con un problema en los pies o las piernas. Es un uso informal.",
+    "synonyms": [
+      "persona con dificultad para caminar"
+    ],
+    "example": {
+      "word": "pateta",
+      "text": "El relato menciona a un pateta."
+    },
+    "exampleSynonym": {
+      "word": "persona con dificultad para caminar",
+      "text": "El relato menciona a una persona con dificultad para caminar."
+    }
+  },
+  "patinazo-2": {
+    "definition": "Error importante. Se usa en el habla informal.",
+    "synonyms": [
+      "error"
+    ],
+    "example": {
+      "word": "patinazo",
+      "text": "El discurso tuvo un patinazo."
+    },
+    "exampleSynonym": {
+      "word": "error",
+      "text": "El discurso tuvo un error."
+    }
+  },
+  "patinar-4": {
+    "definition": "Deslizarse o resbalar sobre una superficie lisa.",
+    "synonyms": [
+      "resbalar"
+    ],
+    "example": {
+      "word": "patinar",
+      "text": "El coche empezó a patinar."
+    },
+    "exampleSynonym": {
+      "word": "resbalar",
+      "text": "El coche empezó a resbalar."
+    }
+  },
+  "patinar-5": {
+    "definition": "Equivocarse al hablar o actuar. Es un uso informal.",
+    "synonyms": [
+      "equivocarse"
+    ],
+    "example": {
+      "word": "patinar",
+      "text": "Es fácil patinar al responder."
+    },
+    "exampleSynonym": {
+      "word": "equivocarse",
+      "text": "Es fácil equivocarse al responder."
+    }
+  },
+  "patio-2": {
+    "definition": "Zona baja de un teatro con filas de butacas.",
+    "synonyms": [
+      "platea"
+    ],
+    "example": {
+      "word": "patio",
+      "text": "Se sentaron en el patio."
+    },
+    "exampleSynonym": {
+      "word": "platea",
+      "text": "Se sentaron en la platea."
+    }
+  },
+  "patio-4": {
+    "definition": "Espacio entre las hileras de árboles y el borde del campo.",
+    "synonyms": [
+      "franja del campo"
+    ],
+    "example": {
+      "word": "patio",
+      "text": "Caminaron por el patio del campo."
+    },
+    "exampleSynonym": {
+      "word": "franja del campo",
+      "text": "Caminaron por la franja del campo."
+    }
+  },
+  "patio-5": {
+    "definition": "Situación o estado de las cosas. Se usa en el habla informal.",
+    "synonyms": [
+      "situación"
+    ],
+    "example": {
+      "word": "patio",
+      "text": "Miró cómo estaba el patio."
+    },
+    "exampleSynonym": {
+      "word": "situación",
+      "text": "Miró cómo estaba la situación."
+    }
+  },
+  "patitieso-2": {
+    "definition": "Que se queda muy sorprendido por algo nuevo o extraño. Es informal.",
+    "synonyms": [
+      "muy sorprendido"
+    ],
+    "example": {
+      "word": "patitieso",
+      "text": "Se quedó patitieso al verlo."
+    },
+    "exampleSynonym": {
+      "word": "muy sorprendido",
+      "text": "Se quedó muy sorprendido al verlo."
+    }
+  },
+  "pechugon-4": {
+    "definition": "Esfuerzo muy grande o impulso fuerte.",
+    "synonyms": [
+      "esfuerzo extremo"
+    ],
+    "example": {
+      "word": "pechugón",
+      "text": "Dio un pechugón para moverlo."
+    },
+    "exampleSynonym": {
+      "word": "esfuerzo extremo",
+      "text": "Dio un esfuerzo extremo para moverlo."
+    }
+  },
+  "peineta-3": {
+    "definition": "Gesto ofensivo que consiste en mostrar el dedo corazón.",
+    "synonyms": [
+      "gesto obsceno"
+    ],
+    "example": {
+      "word": "peineta",
+      "text": "Hizo una peineta."
+    },
+    "exampleSynonym": {
+      "word": "gesto obsceno",
+      "text": "Hizo un gesto obsceno."
+    }
+  },
+  "peliculon-2": {
+    "definition": "Película larga y aburrida. Se usa con ironía.",
+    "synonyms": [
+      "película aburrida"
+    ],
+    "example": {
+      "word": "peliculón",
+      "text": "La crítica la llamó peliculón."
+    },
+    "exampleSynonym": {
+      "word": "película aburrida",
+      "text": "La crítica la llamó película aburrida."
+    }
+  },
+  "pelitre-2": {
+    "definition": "Producto insecticida que se obtiene de las flores del pelitre.",
+    "synonyms": [
+      "insecticida natural"
+    ],
+    "example": {
+      "word": "pelitre",
+      "text": "El texto menciona el pelitre."
+    },
+    "exampleSynonym": {
+      "word": "insecticida natural",
+      "text": "El texto menciona el insecticida natural."
+    }
+  },
+  "penitenciario-3": {
+    "definition": "Cardenal que preside el Tribunal de la Penitenciaría en Roma.",
+    "synonyms": [
+      "cardenal penitenciario"
+    ],
+    "example": {
+      "word": "penitenciario",
+      "text": "El libro menciona al penitenciario."
+    },
+    "exampleSynonym": {
+      "word": "cardenal penitenciario",
+      "text": "El libro menciona al cardenal penitenciario."
+    }
+  },
+  "rasi-2": {
+    "definition": "Letra que pertenece al alfabeto rasí.",
+    "synonyms": [
+      "letra del alfabeto rasí"
+    ],
+    "example": {
+      "word": "rasi",
+      "text": "El texto muestra una rasi."
+    },
+    "exampleSynonym": {
+      "word": "letra del alfabeto rasí",
+      "text": "El texto muestra una letra del alfabeto rasí."
+    }
+  },
+  "rastacuero-2": {
+    "definition": "Persona recién llegada a un grupo, vista como ajena.",
+    "synonyms": [
+      "persona recién llegada"
+    ],
+    "example": {
+      "word": "rastacuero",
+      "text": "El relato lo llama rastacuero."
+    },
+    "exampleSynonym": {
+      "word": "persona recién llegada",
+      "text": "El relato lo llama persona recién llegada."
+    }
+  },
+  "rastro-3": {
+    "definition": "Matadero donde se sacrifican animales para vender su carne.",
+    "synonyms": [
+      "matadero"
+    ],
+    "example": {
+      "word": "rastro",
+      "text": "Trabajaba en el rastro."
+    },
+    "exampleSynonym": {
+      "word": "matadero",
+      "text": "Trabajaba en el matadero."
+    }
+  },
+  "realeza-3": {
+    "definition": "Grandeza y esplendor propios de un rey o una reina.",
+    "synonyms": [
+      "majestuosidad"
+    ],
+    "example": {
+      "word": "realeza",
+      "text": "El relato describe su realeza."
+    },
+    "exampleSynonym": {
+      "word": "majestuosidad",
+      "text": "El relato describe su majestuosidad."
+    }
+  },
+  "realidad-virtual-2": {
+    "definition": "Tecnología que crea entornos digitales con los que se puede interactuar.",
+    "synonyms": [
+      "simulación interactiva"
+    ],
+    "example": {
+      "word": "realidad virtual",
+      "text": "El museo ofrece realidad virtual."
+    },
+    "exampleSynonym": {
+      "word": "simulación interactiva",
+      "text": "El museo ofrece una simulación interactiva."
+    }
+  },
+  "realquilar-2": {
+    "definition": "Tomar en alquiler una vivienda de alguien que también es inquilino.",
+    "synonyms": [
+      "tomar en subarriendo"
+    ],
+    "example": {
+      "word": "realquilar",
+      "text": "Decidió realquilar la vivienda."
+    },
+    "exampleSynonym": {
+      "word": "tomar en subarriendo",
+      "text": "Decidió tomar en subarriendo la vivienda."
+    }
+  },
+  "reanimar-2": {
+    "definition": "Hacer que una persona inconsciente recupere el conocimiento.",
+    "synonyms": [
+      "recuperar el conocimiento"
+    ],
+    "example": {
+      "word": "reanimar",
+      "text": "Intentaron reanimar al paciente."
+    },
+    "exampleSynonym": {
+      "word": "recuperar el conocimiento",
+      "text": "El paciente pudo recuperar el conocimiento."
+    }
+  },
+  "rearguir-2": {
+    "definition": "Usar el argumento de alguien para demostrar que se equivoca.",
+    "synonyms": [
+      "refutar"
+    ],
+    "example": {
+      "word": "reargüir",
+      "text": "Quiso reargüir al autor."
+    },
+    "exampleSynonym": {
+      "word": "refutar",
+      "text": "Quiso refutar al autor."
+    }
+  },
+  "reata-2": {
+    "definition": "Fila de caballos o mulas que avanzan atados.",
+    "synonyms": [
+      "hilera de caballerías"
+    ],
+    "example": {
+      "word": "reata",
+      "text": "Pasó una reata."
+    },
+    "exampleSynonym": {
+      "word": "hilera de caballerías",
+      "text": "Pasó una hilera de caballerías."
+    }
+  },
+  "reata-3": {
+    "definition": "En marina, vueltas de cuerda alrededor de un palo o cable.",
+    "synonyms": [
+      "vueltas de cabo"
+    ],
+    "example": {
+      "word": "reata",
+      "text": "El dibujo muestra la reata."
+    },
+    "exampleSynonym": {
+      "word": "vueltas de cabo",
+      "text": "El dibujo muestra las vueltas de cabo."
+    }
+  },
+  "rebatir-2": {
+    "definition": "Resistir la fuerza o violencia de otra persona.",
+    "synonyms": [
+      "rechazar la agresión"
+    ],
+    "example": {
+      "word": "rebatir",
+      "text": "Intentó rebatir la agresión."
+    },
+    "exampleSynonym": {
+      "word": "rechazar la agresión",
+      "text": "Intentó rechazar la agresión."
+    }
+  },
+  "rebatir-3": {
+    "definition": "Resistir una tentación, sugerencia o propuesta.",
+    "synonyms": [
+      "oponerse a"
+    ],
+    "example": {
+      "word": "rebatir",
+      "text": "Decidió rebatir la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "oponerse a",
+      "text": "Decidió oponerse a la propuesta."
+    }
+  },
+  "rebatir-5": {
+    "definition": "En contabilidad, restar de una suma una cantidad incluida por error.",
+    "synonyms": [
+      "deducir"
+    ],
+    "example": {
+      "word": "rebatir",
+      "text": "Hay que rebatir esa cantidad."
+    },
+    "exampleSynonym": {
+      "word": "deducir",
+      "text": "Hay que deducir esa cantidad."
+    }
+  },
+  "rebato-2": {
+    "definition": "Alarma causada por un suceso repentino que provoca temor.",
+    "synonyms": [
+      "alarma repentina"
+    ],
+    "example": {
+      "word": "rebato",
+      "text": "Se produjo un rebato."
+    },
+    "exampleSynonym": {
+      "word": "alarma repentina",
+      "text": "Se produjo una alarma repentina."
+    }
+  },
+  "rebeldia-2": {
+    "definition": "En derecho, situación de una parte que no comparece al juicio.",
+    "synonyms": [
+      "incomparecencia procesal"
+    ],
+    "example": {
+      "word": "rebeldía",
+      "text": "El juez declaró la rebeldía."
+    },
+    "exampleSynonym": {
+      "word": "incomparecencia procesal",
+      "text": "El juez declaró la incomparecencia procesal."
+    }
+  },
+  "rebollo-2": {
+    "definition": "Brote que nace de las raíces del melojo.",
+    "synonyms": [
+      "renuevo de melojo"
+    ],
+    "example": {
+      "word": "rebollo",
+      "text": "Encontró un rebollo."
+    },
+    "exampleSynonym": {
+      "word": "renuevo de melojo",
+      "text": "Encontró un renuevo de melojo."
+    }
+  },
+  "rebuscado-2": {
+    "definition": "Muy complicado o difícil de entender, a menudo a propósito.",
+    "synonyms": [
+      "enrevesado"
+    ],
+    "example": {
+      "word": "rebuscado",
+      "text": "El estilo era rebuscado."
+    },
+    "exampleSynonym": {
+      "word": "enrevesado",
+      "text": "El estilo era enrevesado."
+    }
+  },
+  "recabar-2": {
+    "definition": "Pedir algo porque se cree tener derecho a ello.",
+    "synonyms": [
+      "reclamar"
+    ],
+    "example": {
+      "word": "recabar",
+      "text": "Decidió recabar sus derechos."
+    },
+    "exampleSynonym": {
+      "word": "reclamar",
+      "text": "Decidió reclamar sus derechos."
+    }
+  },
+  "rebusca-2": {
+    "definition": "Producto desechado por ser de calidad inferior.",
+    "synonyms": [
+      "desecho"
+    ],
+    "example": {
+      "word": "rebusca",
+      "text": "El texto menciona la rebusca."
+    },
+    "exampleSynonym": {
+      "word": "desecho",
+      "text": "El texto menciona el desecho."
+    }
+  },
+  "recaer-2": {
+    "definition": "Repetir un error o volver a una mala costumbre.",
+    "synonyms": [
+      "reincidir"
+    ],
+    "example": {
+      "word": "recaer",
+      "text": "No quiere recaer en ese error."
+    },
+    "exampleSynonym": {
+      "word": "reincidir",
+      "text": "No quiere reincidir en ese error."
+    }
+  },
+  "recamara-4": {
+    "definition": "Cautela o intención escondida al hablar o actuar.",
+    "synonyms": [
+      "segunda intención"
+    ],
+    "example": {
+      "word": "recámara",
+      "text": "Habló con recámara."
+    },
+    "exampleSynonym": {
+      "word": "segunda intención",
+      "text": "Habló con segunda intención."
+    }
+  },
+  "redoblar-4": {
+    "definition": "Doblar la punta de un clavo en dirección contraria.",
+    "synonyms": [
+      "doblar la punta"
+    ],
+    "example": {
+      "word": "redoblar",
+      "text": "Necesita redoblar el clavo."
+    },
+    "exampleSynonym": {
+      "word": "doblar la punta",
+      "text": "Necesita doblar la punta del clavo."
+    }
+  },
+  "redopelo-2": {
+    "definition": "Pelea entre muchachos, con palabras o golpes.",
+    "synonyms": [
+      "pelea"
+    ],
+    "example": {
+      "word": "redopelo",
+      "text": "Se armó un redopelo."
+    },
+    "exampleSynonym": {
+      "word": "pelea",
+      "text": "Se armó una pelea."
+    }
+  },
+  "redundar-2": {
+    "definition": "Rebasar un límite o derramarse por haber demasiado líquido.",
+    "synonyms": [
+      "rebosar"
+    ],
+    "example": {
+      "word": "redundar",
+      "text": "El agua empezó a redundar."
+    },
+    "exampleSynonym": {
+      "word": "rebosar",
+      "text": "El agua empezó a rebosar."
+    }
+  },
+  "reengendrar-2": {
+    "definition": "Dar vida espiritual nueva a alguien.",
+    "synonyms": [
+      "renovar la fe"
+    ],
+    "example": {
+      "word": "reengendrar",
+      "text": "El sermón habla de reengendrar al creyente."
+    },
+    "exampleSynonym": {
+      "word": "renovar la fe",
+      "text": "El sermón habla de renovar la fe del creyente."
+    }
+  },
+  "reflectante-2": {
+    "definition": "Dispositivo que devuelve la luz en varias direcciones.",
+    "synonyms": [
+      "reflector"
+    ],
+    "example": {
+      "word": "reflectante",
+      "text": "Instalaron un reflectante."
+    },
+    "exampleSynonym": {
+      "word": "reflector",
+      "text": "Instalaron un reflector."
+    }
+  },
+  "reflexividad-2": {
+    "definition": "En matemáticas, propiedad por la que cada elemento se relaciona consigo mismo.",
+    "synonyms": [
+      "relación reflexiva"
+    ],
+    "example": {
+      "word": "reflexividad",
+      "text": "La clase estudia la reflexividad."
+    },
+    "exampleSynonym": {
+      "word": "relación reflexiva",
+      "text": "La clase estudia la relación reflexiva."
+    }
+  },
+  "secularizar-priest-to-lay-status-1386": {
+    "definition": "Devolver a un sacerdote al estado laico con permiso oficial.",
+    "synonyms": [
+      "pasar al estado laico"
+    ],
+    "example": {
+      "word": "secularizar",
+      "text": "El documento habla de secularizar al sacerdote."
+    },
+    "exampleSynonym": {
+      "word": "pasar al estado laico",
+      "text": "El documento autoriza al sacerdote a pasar al estado laico."
+    }
+  },
+  "secularizar-live-outside-cloister-1386": {
+    "definition": "Permitir a una persona religiosa vivir fuera del convento.",
+    "synonyms": [
+      "vivir fuera del convento"
+    ],
+    "example": {
+      "word": "secularizar",
+      "text": "El texto menciona secularizar a la religiosa."
+    },
+    "exampleSynonym": {
+      "word": "vivir fuera del convento",
+      "text": "El texto menciona que puede vivir fuera del convento."
+    }
+  }
+}
