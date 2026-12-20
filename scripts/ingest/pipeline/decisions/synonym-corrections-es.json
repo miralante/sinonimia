@@ -23799,10 +23799,7 @@
   },
   {
     "entry": "divorciar",
-    "remove": [
-      "desunir",
-      "separar"
-    ],
+    "remove": [],
     "set": {
       "definition": "Poner fin legalmente a un matrimonio.",
       "synonyms": [
