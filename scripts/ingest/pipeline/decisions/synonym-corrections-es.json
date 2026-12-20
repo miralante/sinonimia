@@ -12705,10 +12705,7 @@
   },
   {
     "entry": "desuncir",
-    "remove": [
-      "desenyugar",
-      "desenyuntar"
-    ],
+    "remove": [],
     "set": {
       "definition": "Quitar el yugo a los animales de tiro.",
       "synonyms": [
@@ -13329,10 +13326,7 @@
   },
   {
     "entry": "desyugar",
-    "remove": [
-      "desenyugar",
-      "desenyuntar"
-    ],
+    "remove": [],
     "set": {}
   },
   {
