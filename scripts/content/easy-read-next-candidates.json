@@ -66,12 +66,12 @@
       "source": "https://dle.rae.es/asnado"
     },
     "atanquia": {
-      "definition": "Antiguo preparado para quitar el pelo. También, seda basta del capullo.",
+      "definition": "Palabra antigua para un preparado que quitaba el pelo. También era la seda gruesa de fuera del capullo.",
       "synonyms": [
         "preparado para quitar el pelo"
       ],
       "example": "El libro menciona la atanquía.",
-      "exampleSynonym": "El libro menciona el preparado para quitar el pelo.",
+      "exampleSynonym": "El libro menciona un preparado para quitar el pelo.",
       "source": "https://dle.rae.es/atanqu%C3%ADa"
     },
     "plusvalia-3": {
@@ -93,12 +93,12 @@
       "source": "https://dle.rae.es/salmonela"
     },
     "microsporofila": {
-      "definition": "Hoja que produce esporas en ciertas plantas.",
+      "definition": "Hoja de algunas plantas que produce esporas masculinas.",
       "synonyms": [
-        "hoja que produce esporas"
+        "hoja que produce esporas masculinas"
       ],
-      "example": "El dibujo muestra la microsporófila.",
-      "exampleSynonym": "El dibujo muestra la hoja que produce esporas.",
+      "example": "El dibujo señala la microsporofila.",
+      "exampleSynonym": "El dibujo señala la hoja que produce esporas masculinas.",
       "source": "https://iedra.es/palabras/microsporofila"
     },
     "buster": {
@@ -147,30 +147,32 @@
       "source": "Índice activo, acepción de trompo"
     },
     "asnilla": {
-      "definition": "Soporte de madera con varios pies. También sostiene edificios dañados.",
+      "definition": "Soporte de madera con cuatro pies. También sostiene partes de un edificio que amenazan con caer.",
       "synonyms": [
-        "soporte de madera"
+        "soporte",
+        "sostén"
       ],
-      "example": "El museo muestra una asnilla.",
-      "exampleSynonym": "El museo muestra un soporte de madera.",
+      "example": "La asnilla sostiene la pieza.",
+      "exampleSynonym": "El soporte sostiene la pieza.",
       "source": "https://dle.rae.es/asnilla"
     },
     "asoldar": {
-      "definition": "Contratar a alguien y pagarle. Antes se usaba sobre todo para soldados.",
+      "definition": "Contratar a alguien y pagarle. Antes se usaba sobre todo para contratar soldados.",
       "synonyms": [
         "asalariar"
       ],
-      "example": "El texto antiguo usa asoldar.",
-      "exampleSynonym": "El texto antiguo usa asalariar.",
+      "example": "El relato habla de asoldar a varias personas.",
+      "exampleSynonym": "El relato habla de asalariar a varias personas.",
       "source": "https://dle.rae.es/asoldar"
     },
     "asoldadar": {
-      "definition": "Contratar a alguien a cambio de un sueldo.",
+      "definition": "Contratar a alguien y pagarle. Es una palabra antigua.",
       "synonyms": [
+        "asalariar",
         "asoldar"
       ],
-      "example": "El texto antiguo usa asoldadar.",
-      "exampleSynonym": "El texto antiguo usa asoldar.",
+      "example": "El texto usa la palabra asoldadar.",
+      "exampleSynonym": "El texto usa la palabra asoldar.",
       "source": "https://dle.rae.es/asoldar"
     },
     "corselete": {
@@ -183,12 +185,12 @@
       "source": "https://dle.rae.es/corselete"
     },
     "aserruchar": {
-      "definition": "Cortar algo con un serrucho. Se usa en varios países de América.",
+      "definition": "Cortar algo con un serrucho.",
       "synonyms": [
-        "serruchar"
+        "serrar"
       ],
-      "example": "Van a aserruchar la tabla.",
-      "exampleSynonym": "Van a serruchar la tabla.",
+      "example": "Van a aserruchar la madera.",
+      "exampleSynonym": "Van a serrar la madera.",
       "source": "https://dle.rae.es/aserruchar"
     },
     "mantaterilla": {
