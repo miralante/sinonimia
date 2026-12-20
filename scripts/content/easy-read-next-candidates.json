@@ -1,5 +1,150 @@
 {
   "status": "preliminary",
   "note": "Candidatas pendientes de integrar en lotes de 50 y verificar en runtime. No cuentan como lotes publicados.",
-  "entries": {}
+  "entries": {
+    "antrax": {
+      "definition": "Infección de la piel que forma varios bultos con pus.",
+      "synonyms": [
+        "grupo de forúnculos"
+      ],
+      "example": "El médico habló del ántrax.",
+      "exampleSynonym": "El médico habló de un grupo de forúnculos.",
+      "source": "Índice activo: antrax"
+    },
+    "holocausto": {
+      "definition": "Sacrificio religioso antiguo en el que se quemaba toda la ofrenda.",
+      "synonyms": [
+        "sacrificio religioso"
+      ],
+      "example": "El libro describe un holocausto antiguo.",
+      "exampleSynonym": "El libro describe un sacrificio religioso antiguo.",
+      "source": "Índice activo: holocausto"
+    },
+    "matador": {
+      "definition": "Que causa la muerte.",
+      "synonyms": [
+        "letal"
+      ],
+      "example": "El informe menciona un efecto matador.",
+      "exampleSynonym": "El informe menciona un efecto letal.",
+      "source": "https://dle.rae.es/matador"
+    },
+    "pirata": {
+      "definition": "Persona que roba en el mar atacando barcos.",
+      "synonyms": [
+        "corsario"
+      ],
+      "example": "El relato habla de un pirata.",
+      "exampleSynonym": "El relato habla de un corsario.",
+      "source": "Índice activo: pirata"
+    },
+    "reactor": {
+      "definition": "Instalación donde se controla una reacción nuclear.",
+      "synonyms": [
+        "reactor nuclear"
+      ],
+      "example": "El edificio alberga un reactor.",
+      "exampleSynonym": "El edificio alberga un reactor nuclear.",
+      "source": "Índice activo: reactor"
+    },
+    "tunda": {
+      "definition": "Serie de golpes fuertes.",
+      "synonyms": [
+        "paliza"
+      ],
+      "example": "El relato menciona una tunda.",
+      "exampleSynonym": "El relato menciona una paliza.",
+      "source": "Índice activo: tunda"
+    },
+    "atenacear": {
+      "definition": "Apretar algo con mucha fuerza, como con unas tenazas.",
+      "synonyms": [
+        "atenazar"
+      ],
+      "example": "Las piezas llegan a atenacear el objeto.",
+      "exampleSynonym": "Las piezas llegan a atenazar el objeto.",
+      "source": "Índice activo: atenacear"
+    },
+    "amariconar": {
+      "definition": "Palabra malsonante para hacer que alguien parezca menos varonil. También se usa como amariconarse.",
+      "synonyms": [
+        "afeminar"
+      ],
+      "example": "El texto menciona el verbo amariconar.",
+      "exampleSynonym": "El texto menciona el verbo afeminar.",
+      "source": "Índice activo: amariconar"
+    },
+    "antisuero": {
+      "definition": "Suero que contiene defensas contra una sustancia o un germen.",
+      "synonyms": [
+        "suero con anticuerpos"
+      ],
+      "example": "El laboratorio estudia el antisuero.",
+      "exampleSynonym": "El laboratorio estudia el suero con anticuerpos.",
+      "source": "Índice activo: antisuero"
+    },
+    "despresar": {
+      "definition": "Cortar un animal en partes para preparar su carne.",
+      "synonyms": [
+        "trocear"
+      ],
+      "example": "El cocinero va a despresar el animal.",
+      "exampleSynonym": "El cocinero va a trocear el animal.",
+      "source": "Índice activo: despresar"
+    },
+    "masacrar": {
+      "definition": "Matar a muchas personas en un ataque violento.",
+      "synonyms": [
+        "matar en masa"
+      ],
+      "example": "El relato habla de masacrar a los habitantes.",
+      "exampleSynonym": "El relato habla de matar en masa a los habitantes.",
+      "source": "Índice activo: masacrar"
+    },
+    "mutilar": {
+      "definition": "Quitar o destruir una parte del cuerpo o de un objeto.",
+      "synonyms": [
+        "dañar"
+      ],
+      "example": "El accidente llegó a mutilar la figura.",
+      "exampleSynonym": "El accidente llegó a dañar la figura.",
+      "source": "https://dle.rae.es/mutilar"
+    },
+    "adenovirus": {
+      "definition": "Virus que puede causar infecciones respiratorias o digestivas. También puede afectar al hígado.",
+      "synonyms": [
+        "virus"
+      ],
+      "example": "El informe menciona un adenovirus.",
+      "exampleSynonym": "El informe menciona un virus.",
+      "source": "Índice activo: adenovirus"
+    },
+    "neurotoxico-sustancia": {
+      "definition": "Sustancia que daña el sistema nervioso.",
+      "synonyms": [
+        "toxina nerviosa"
+      ],
+      "example": "El informe menciona un neurotóxico.",
+      "exampleSynonym": "El informe menciona una toxina nerviosa.",
+      "source": "Índice activo: neurotoxico-sustancia"
+    },
+    "antrax-anthrax-disease": {
+      "definition": "Enfermedad infecciosa que puede afectar a animales y personas. También se llama carbunco.",
+      "synonyms": [
+        "carbunco"
+      ],
+      "example": "El informe menciona el ántrax.",
+      "exampleSynonym": "El informe menciona el carbunco.",
+      "source": "Índice activo: antrax-anthrax-disease"
+    },
+    "round3127-infestar-pathogen": {
+      "definition": "Dicho de un organismo que causa enfermedad, entrar en un ser vivo y multiplicarse.",
+      "synonyms": [
+        "infectar"
+      ],
+      "example": "El texto habla de infestar al organismo.",
+      "exampleSynonym": "El texto habla de infectar al organismo.",
+      "source": "Índice activo: round3127-infestar-pathogen"
+    }
+  }
 }
