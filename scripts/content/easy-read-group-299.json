@@ -42,17 +42,17 @@
     }
   },
   "belemnites": {
-    "definition": "Fósil de una parte de la concha de un animal marino antiguo.",
+    "definition": "Animal marino antiguo parecido a la sepia. Tenía una concha interna cónica.",
     "synonyms": [
       "belemnita"
     ],
     "example": {
-      "word": "Belemnites",
-      "text": "La colección incluye una belemnites."
+      "word": "belemnites",
+      "text": "El museo muestra un belemnites fósil."
     },
     "exampleSynonym": {
       "word": "belemnita",
-      "text": "La colección incluye una belemnita."
+      "text": "El museo muestra una belemnita fósil."
     }
   },
   "cerasta": {
