@@ -54273,9 +54273,7 @@
   },
   {
     "entry": "hidrocefalia",
-    "remove": [
-      "exceso de líquido en el cerebro"
-    ],
+    "remove": [],
     "set": {
       "definition": "Exceso de líquido en los espacios internos del cerebro.",
       "synonyms": [
