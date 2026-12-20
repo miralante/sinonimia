@@ -254940,9 +254940,7 @@
   },
   {
     "entry": "rodaplancha",
-    "remove": [
-      "patineta"
-    ],
+    "remove": [],
     "set": {}
   },
   {
