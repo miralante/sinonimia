@@ -1,0 +1,1402 @@
+{
+  "rabotear": {
+    "definition": "Cortar la cola a un animal, sobre todo a una cría.",
+    "synonyms": [
+      "cortar la cola"
+    ],
+    "example": {
+      "word": "rabotear",
+      "text": "Van a rabotear las ovejas."
+    },
+    "exampleSynonym": {
+      "word": "cortar la cola",
+      "text": "Van a cortar la cola a las ovejas."
+    }
+  },
+  "radiobiologia": {
+    "definition": "Estudio de los efectos de la radiación en los seres vivos.",
+    "synonyms": [
+      "efectos de la radiación"
+    ],
+    "example": {
+      "word": "radiobiología",
+      "text": "Estudia radiobiología."
+    },
+    "exampleSynonym": {
+      "word": "efectos de la radiación",
+      "text": "Estudia los efectos de la radiación en organismos."
+    }
+  },
+  "ramalazo": {
+    "definition": "Golpe dado con un ramal.",
+    "synonyms": [
+      "golpe de látigo"
+    ],
+    "example": {
+      "word": "ramalazo",
+      "text": "El relato menciona un ramalazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de látigo",
+      "text": "El relato menciona un golpe de látigo."
+    }
+  },
+  "ranzon": {
+    "definition": "Dinero que se paga para liberar a una persona cautiva.",
+    "synonyms": [
+      "rescate"
+    ],
+    "example": {
+      "word": "ranzón",
+      "text": "El relato menciona el ranzón."
+    },
+    "exampleSynonym": {
+      "word": "rescate",
+      "text": "El relato menciona el rescate."
+    }
+  },
+  "rapina": {
+    "definition": "Robo con violencia.",
+    "synonyms": [
+      "saqueo"
+    ],
+    "example": {
+      "word": "rapiña",
+      "text": "El libro describe la rapiña."
+    },
+    "exampleSynonym": {
+      "word": "saqueo",
+      "text": "El libro describe el saqueo."
+    }
+  },
+  "raquetazo": {
+    "definition": "Golpe fuerte dado con una raqueta.",
+    "synonyms": [
+      "golpe"
+    ],
+    "example": {
+      "word": "raquetazo",
+      "text": "Dio un raquetazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe",
+      "text": "Dio un golpe con la raqueta."
+    }
+  },
+  "reenganchar": {
+    "definition": "Volver a contratar a un soldado al terminar su servicio.",
+    "synonyms": [
+      "contratar de nuevo"
+    ],
+    "example": {
+      "word": "reenganchar",
+      "text": "Decidieron reenganchar al soldado."
+    },
+    "exampleSynonym": {
+      "word": "contratar de nuevo",
+      "text": "Decidieron contratar de nuevo al soldado."
+    }
+  },
+  "rehurtarse": {
+    "definition": "Escapar por otro camino cuando se persigue a alguien.",
+    "synonyms": [
+      "desviarse"
+    ],
+    "example": {
+      "word": "rehurtarse",
+      "text": "El animal intentó rehurtarse."
+    },
+    "exampleSynonym": {
+      "word": "desviarse",
+      "text": "El animal intentó desviarse."
+    }
+  },
+  "remachar": {
+    "definition": "Unir piezas doblando los extremos de sus remaches.",
+    "synonyms": [
+      "roblar"
+    ],
+    "example": {
+      "word": "remachar",
+      "text": "Van a remachar las piezas."
+    },
+    "exampleSynonym": {
+      "word": "roblar",
+      "text": "Van a roblar las piezas."
+    }
+  },
+  "remeson": {
+    "definition": "Tirón que arranca pelo de la cabeza o la barba.",
+    "synonyms": [
+      "tirón de pelo"
+    ],
+    "example": {
+      "word": "remesón",
+      "text": "El relato menciona un remesón."
+    },
+    "exampleSynonym": {
+      "word": "tirón de pelo",
+      "text": "El relato menciona un tirón de pelo."
+    }
+  },
+  "repliegue": {
+    "definition": "Retirada ordenada hacia una posición anterior.",
+    "synonyms": [
+      "retirada"
+    ],
+    "example": {
+      "word": "repliegue",
+      "text": "El grupo inició el repliegue."
+    },
+    "exampleSynonym": {
+      "word": "retirada",
+      "text": "El grupo inició la retirada."
+    }
+  },
+  "represaliar": {
+    "definition": "Castigar a alguien por denunciar o protestar.",
+    "synonyms": [
+      "tomar represalias"
+    ],
+    "example": {
+      "word": "represaliar",
+      "text": "Intentaron represaliar al trabajador."
+    },
+    "exampleSynonym": {
+      "word": "tomar represalias",
+      "text": "Intentaron tomar represalias contra el trabajador."
+    }
+  },
+  "rescoldar": {
+    "definition": "Mover las brasas para avivar el fuego.",
+    "synonyms": [
+      "atizar"
+    ],
+    "example": {
+      "word": "rescoldar",
+      "text": "Quiso rescoldar el fuego."
+    },
+    "exampleSynonym": {
+      "word": "atizar",
+      "text": "Quiso atizar el fuego."
+    }
+  },
+  "restallar": {
+    "definition": "Hacer un ruido seco y fuerte al chasquear.",
+    "synonyms": [
+      "chasquear"
+    ],
+    "example": {
+      "word": "restallar",
+      "text": "El látigo empezó a restallar."
+    },
+    "exampleSynonym": {
+      "word": "chasquear",
+      "text": "El látigo empezó a chasquear."
+    }
+  },
+  "restanar": {
+    "definition": "Detener la salida de un líquido, sobre todo de sangre.",
+    "synonyms": [
+      "contener"
+    ],
+    "example": {
+      "word": "restañar",
+      "text": "Intentó restañar la sangre."
+    },
+    "exampleSynonym": {
+      "word": "contener",
+      "text": "Intentó contener la sangre."
+    }
+  },
+  "retajar": {
+    "definition": "Volver a cortar o cortar una parte de algo.",
+    "synonyms": [
+      "cortar"
+    ],
+    "example": {
+      "word": "retajar",
+      "text": "Necesita retajar la tela."
+    },
+    "exampleSynonym": {
+      "word": "cortar",
+      "text": "Necesita cortar la tela."
+    }
+  },
+  "reticulo": {
+    "definition": "Red de líneas para medir en un instrumento óptico.",
+    "synonyms": [
+      "entramado"
+    ],
+    "example": {
+      "word": "retículo",
+      "text": "El dibujo muestra el retículo."
+    },
+    "exampleSynonym": {
+      "word": "entramado",
+      "text": "El dibujo muestra el entramado."
+    }
+  },
+  "retin": {
+    "definition": "Sonido largo y vibrante de metal, cristal u otro material.",
+    "synonyms": [
+      "tintineo"
+    ],
+    "example": {
+      "word": "retín",
+      "text": "Se oyó un retín."
+    },
+    "exampleSynonym": {
+      "word": "tintineo",
+      "text": "Se oyó un tintineo."
+    }
+  },
+  "reventazon": {
+    "definition": "Estallido o rotura violenta.",
+    "synonyms": [
+      "explosión"
+    ],
+    "example": {
+      "word": "reventazón",
+      "text": "Se oyó la reventazón."
+    },
+    "exampleSynonym": {
+      "word": "explosión",
+      "text": "Se oyó la explosión."
+    }
+  },
+  "ribetear": {
+    "definition": "Poner una tira en el borde de una prenda u objeto.",
+    "synonyms": [
+      "rematar el borde"
+    ],
+    "example": {
+      "word": "ribetear",
+      "text": "Quiso ribetear la falda."
+    },
+    "exampleSynonym": {
+      "word": "rematar el borde",
+      "text": "Quiso rematar el borde de la falda."
+    }
+  },
+  "rodillazo": {
+    "definition": "Golpe dado con la rodilla.",
+    "synonyms": [
+      "rodillada"
+    ],
+    "example": {
+      "word": "rodillazo",
+      "text": "El relato menciona un rodillazo."
+    },
+    "exampleSynonym": {
+      "word": "rodillada",
+      "text": "El relato menciona una rodillada."
+    }
+  },
+  "sadomasoquismo": {
+    "definition": "Placer sexual relacionado con dar o recibir dolor.",
+    "synonyms": [
+      "prácticas sexuales con dolor"
+    ],
+    "example": {
+      "word": "sadomasoquismo",
+      "text": "El libro trata del sadomasoquismo."
+    },
+    "exampleSynonym": {
+      "word": "prácticas sexuales con dolor",
+      "text": "El libro trata de prácticas sexuales con dolor."
+    }
+  },
+  "salaz": {
+    "definition": "Que siente un deseo sexual muy intenso.",
+    "synonyms": [
+      "lujurioso"
+    ],
+    "example": {
+      "word": "salaz",
+      "text": "La novela describe un personaje salaz."
+    },
+    "exampleSynonym": {
+      "word": "lujurioso",
+      "text": "La novela describe un personaje lujurioso."
+    }
+  },
+  "samsara": {
+    "definition": "Ciclo de renacimientos en algunas religiones de Asia.",
+    "synonyms": [
+      "ciclo de renacimientos"
+    ],
+    "example": {
+      "word": "samsara",
+      "text": "El libro explica el samsara."
+    },
+    "exampleSynonym": {
+      "word": "ciclo de renacimientos",
+      "text": "El libro explica el ciclo de renacimientos."
+    }
+  },
+  "samurrar": {
+    "definition": "Quemar un poco la superficie de algo.",
+    "synonyms": [
+      "chamuscar"
+    ],
+    "example": {
+      "word": "samurrar",
+      "text": "Quiso samurrar la carne."
+    },
+    "exampleSynonym": {
+      "word": "chamuscar",
+      "text": "Quiso chamuscar la carne."
+    }
+  },
+  "sartenazo": {
+    "definition": "Golpe dado con una sartén.",
+    "synonyms": [
+      "golpe con una sartén"
+    ],
+    "example": {
+      "word": "sartenazo",
+      "text": "El relato menciona un sartenazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe con una sartén",
+      "text": "El relato menciona un golpe con una sartén."
+    }
+  },
+  "satiro": {
+    "definition": "Ser de la mitología griega, mitad hombre y mitad cabra.",
+    "synonyms": [
+      "ser mitológico"
+    ],
+    "example": {
+      "word": "sátiro",
+      "text": "El cuento menciona un sátiro."
+    },
+    "exampleSynonym": {
+      "word": "ser mitológico",
+      "text": "El cuento menciona un ser mitológico."
+    }
+  },
+  "sevicia": {
+    "definition": "Crueldad extrema hacia alguien.",
+    "synonyms": [
+      "crueldad extrema"
+    ],
+    "example": {
+      "word": "sevicia",
+      "text": "El relato describe su sevicia."
+    },
+    "exampleSynonym": {
+      "word": "crueldad extrema",
+      "text": "El relato describe su crueldad extrema."
+    }
+  },
+  "silex": {
+    "definition": "Roca muy dura que produce chispas al golpearla.",
+    "synonyms": [
+      "pedernal"
+    ],
+    "example": {
+      "word": "sílex",
+      "text": "La muestra contiene sílex."
+    },
+    "exampleSynonym": {
+      "word": "pedernal",
+      "text": "La muestra contiene pedernal."
+    }
+  },
+  "sitiar": {
+    "definition": "Rodear un lugar para impedir que entren o salgan personas.",
+    "synonyms": [
+      "cercar"
+    ],
+    "example": {
+      "word": "sitiar",
+      "text": "El ejército decidió sitiar la ciudad."
+    },
+    "exampleSynonym": {
+      "word": "cercar",
+      "text": "El ejército decidió cercar la ciudad."
+    }
+  },
+  "soba": {
+    "definition": "Serie de golpes fuertes dados a alguien.",
+    "synonyms": [
+      "paliza"
+    ],
+    "example": {
+      "word": "soba",
+      "text": "El relato menciona una soba."
+    },
+    "exampleSynonym": {
+      "word": "paliza",
+      "text": "El relato menciona una paliza."
+    }
+  },
+  "sobon": {
+    "definition": "Que toca a otras personas de forma excesiva o inapropiada.",
+    "synonyms": [
+      "manoseador"
+    ],
+    "example": {
+      "word": "sobón",
+      "text": "El personaje era sobón."
+    },
+    "exampleSynonym": {
+      "word": "manoseador",
+      "text": "El personaje era manoseador."
+    }
+  },
+  "sobrehilar": {
+    "definition": "Coser el borde de una tela para evitar que se deshilache.",
+    "synonyms": [
+      "rematar con puntadas"
+    ],
+    "example": {
+      "word": "sobrehilar",
+      "text": "Va a sobrehilar la tela."
+    },
+    "exampleSynonym": {
+      "word": "rematar con puntadas",
+      "text": "Va a rematar con puntadas la tela."
+    }
+  },
+  "sodomizar": {
+    "definition": "Mantener relaciones sexuales con penetración anal.",
+    "synonyms": [
+      "penetrar analmente"
+    ],
+    "example": {
+      "word": "sodomizar",
+      "text": "El texto menciona sodomizar."
+    },
+    "exampleSynonym": {
+      "word": "penetrar analmente",
+      "text": "El texto menciona penetrar analmente."
+    }
+  },
+  "soflamar": {
+    "definition": "Quemar ligeramente algo al acercarlo al fuego.",
+    "synonyms": [
+      "chamuscar"
+    ],
+    "example": {
+      "word": "soflamar",
+      "text": "Quiso soflamar la superficie."
+    },
+    "exampleSynonym": {
+      "word": "chamuscar",
+      "text": "Quiso chamuscar la superficie."
+    }
+  },
+  "sofrenada": {
+    "definition": "Parada brusca de un caballo al tirar de las riendas.",
+    "synonyms": [
+      "tirón de riendas"
+    ],
+    "example": {
+      "word": "sofrenada",
+      "text": "El relato menciona una sofrenada."
+    },
+    "exampleSynonym": {
+      "word": "tirón de riendas",
+      "text": "El relato menciona un tirón de riendas."
+    }
+  },
+  "solanina": {
+    "definition": "Sustancia tóxica presente en plantas como la patata verde.",
+    "synonyms": [
+      "toxina"
+    ],
+    "example": {
+      "word": "solanina",
+      "text": "La muestra contiene solanina."
+    },
+    "exampleSynonym": {
+      "word": "toxina",
+      "text": "La muestra contiene una toxina."
+    }
+  },
+  "sombrillazo": {
+    "definition": "Golpe dado con una sombrilla.",
+    "synonyms": [
+      "golpe de sombrilla"
+    ],
+    "example": {
+      "word": "sombrillazo",
+      "text": "El relato menciona un sombrillazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de sombrilla",
+      "text": "El relato menciona un golpe de sombrilla."
+    }
+  },
+  "sopapear": {
+    "definition": "Dar una o varias bofetadas a alguien.",
+    "synonyms": [
+      "abofetear"
+    ],
+    "example": {
+      "word": "sopapear",
+      "text": "El relato habla de sopapear al personaje."
+    },
+    "exampleSynonym": {
+      "word": "abofetear",
+      "text": "El relato habla de abofetear al personaje."
+    }
+  },
+  "sopapo": {
+    "definition": "Golpe con la mano abierta, a menudo en la cara.",
+    "synonyms": [
+      "bofetada"
+    ],
+    "example": {
+      "word": "sopapo",
+      "text": "Recibió un sopapo."
+    },
+    "exampleSynonym": {
+      "word": "bofetada",
+      "text": "Recibió una bofetada."
+    }
+  },
+  "sopeton": {
+    "definition": "Golpe fuerte y repentino dado con la mano.",
+    "synonyms": [
+      "golpe"
+    ],
+    "example": {
+      "word": "sopetón",
+      "text": "El relato menciona un sopetón."
+    },
+    "exampleSynonym": {
+      "word": "golpe",
+      "text": "El relato menciona un golpe."
+    }
+  },
+  "soplamocos": {
+    "definition": "Golpe dado en la cara, a menudo en la nariz.",
+    "synonyms": [
+      "bofetada"
+    ],
+    "example": {
+      "word": "soplamocos",
+      "text": "El relato menciona un soplamocos."
+    },
+    "exampleSynonym": {
+      "word": "bofetada",
+      "text": "El relato menciona una bofetada."
+    }
+  },
+  "subyugar": {
+    "definition": "Controlar por completo a alguien, a menudo por la fuerza.",
+    "synonyms": [
+      "dominar"
+    ],
+    "example": {
+      "word": "subyugar",
+      "text": "Quiso subyugar al pueblo."
+    },
+    "exampleSynonym": {
+      "word": "dominar",
+      "text": "Quiso dominar al pueblo."
+    }
+  },
+  "sufridera": {
+    "definition": "Pieza de hierro que sostiene el metal al perforarlo.",
+    "synonyms": [
+      "pieza de apoyo"
+    ],
+    "example": {
+      "word": "sufridera",
+      "text": "Revisó la sufridera del taller."
+    },
+    "exampleSynonym": {
+      "word": "pieza de apoyo",
+      "text": "Revisó la pieza de apoyo del taller."
+    }
+  },
+  "sulfatadora": {
+    "definition": "Máquina que rocía cultivos con productos contra plagas.",
+    "synonyms": [
+      "pulverizadora agrícola"
+    ],
+    "example": {
+      "word": "sulfatadora",
+      "text": "El agricultor usa una sulfatadora."
+    },
+    "exampleSynonym": {
+      "word": "pulverizadora agrícola",
+      "text": "El agricultor usa una pulverizadora agrícola."
+    }
+  },
+  "supurar": {
+    "definition": "Expulsar pus una herida o lesión.",
+    "synonyms": [
+      "echar pus"
+    ],
+    "example": {
+      "word": "supurar",
+      "text": "La herida empezó a supurar."
+    },
+    "exampleSynonym": {
+      "word": "echar pus",
+      "text": "La herida empezó a echar pus."
+    }
+  },
+  "tabaquismo": {
+    "definition": "Consumo habitual de tabaco que puede causar dependencia.",
+    "synonyms": [
+      "dependencia del tabaco"
+    ],
+    "example": {
+      "word": "tabaquismo",
+      "text": "El médico explicó el tabaquismo."
+    },
+    "exampleSynonym": {
+      "word": "dependencia del tabaco",
+      "text": "El médico explicó la dependencia del tabaco."
+    }
+  },
+  "tablazo": {
+    "definition": "Golpe dado con una tabla.",
+    "synonyms": [
+      "golpe con una tabla"
+    ],
+    "example": {
+      "word": "tablazo",
+      "text": "El relato menciona un tablazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe con una tabla",
+      "text": "El relato menciona un golpe con una tabla."
+    }
+  },
+  "tableteo": {
+    "definition": "Ruido de golpes secos que se repiten rápidamente.",
+    "synonyms": [
+      "repiqueteo"
+    ],
+    "example": {
+      "word": "tableteo",
+      "text": "Se oyó el tableteo de la lluvia."
+    },
+    "exampleSynonym": {
+      "word": "repiqueteo",
+      "text": "Se oyó el repiqueteo de la lluvia."
+    }
+  },
+  "taconazo": {
+    "definition": "Golpe dado con el tacón de un zapato.",
+    "synonyms": [
+      "golpe de tacón"
+    ],
+    "example": {
+      "word": "taconazo",
+      "text": "Se oyó un taconazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de tacón",
+      "text": "Se oyó un golpe de tacón."
+    }
+  },
+  "taconeo": {
+    "definition": "Sonido de caminar golpeando el suelo con los tacones.",
+    "synonyms": [
+      "golpeteo de tacones"
+    ],
+    "example": {
+      "word": "taconeo",
+      "text": "Se oyó el taconeo en el pasillo."
+    },
+    "exampleSynonym": {
+      "word": "golpeteo de tacones",
+      "text": "Se oyó el golpeteo de tacones en el pasillo."
+    }
+  },
+  "tamborear": {
+    "definition": "Tocar o golpear algo como si fuera un tambor.",
+    "synonyms": [
+      "tamborilear"
+    ],
+    "example": {
+      "word": "tamborear",
+      "text": "Empezó a tamborear la mesa."
+    },
+    "exampleSynonym": {
+      "word": "tamborilear",
+      "text": "Empezó a tamborilear la mesa."
+    }
+  },
+  "tamborilear": {
+    "definition": "Golpear repetidamente una superficie con los dedos.",
+    "synonyms": [
+      "repiquetear"
+    ],
+    "example": {
+      "word": "tamborilear",
+      "text": "Dejó de tamborilear la mesa."
+    },
+    "exampleSynonym": {
+      "word": "repiquetear",
+      "text": "Dejó de repiquetear en la mesa."
+    }
+  },
+  "tantra": {
+    "definition": "Textos y prácticas religiosas de algunas tradiciones de la India.",
+    "synonyms": [
+      "textos tántricos"
+    ],
+    "example": {
+      "word": "tantra",
+      "text": "El libro menciona el tantra."
+    },
+    "exampleSynonym": {
+      "word": "textos tántricos",
+      "text": "El libro menciona los textos tántricos."
+    }
+  },
+  "taponar": {
+    "definition": "Cerrar un agujero o conducto para impedir el paso.",
+    "synonyms": [
+      "obstruir"
+    ],
+    "example": {
+      "word": "taponar",
+      "text": "Quiso taponar el agujero."
+    },
+    "exampleSynonym": {
+      "word": "obstruir",
+      "text": "Quiso obstruir el agujero."
+    }
+  },
+  "tarascada": {
+    "definition": "Mordedura o golpe. También, respuesta áspera.",
+    "synonyms": [
+      "dentellada"
+    ],
+    "example": {
+      "word": "tarascada",
+      "text": "El relato menciona una tarascada."
+    },
+    "exampleSynonym": {
+      "word": "dentellada",
+      "text": "El relato menciona una dentellada."
+    }
+  },
+  "tija": {
+    "definition": "Barra de una llave que une el ojo con los dientes.",
+    "synonyms": [
+      "barra"
+    ],
+    "example": {
+      "word": "tija",
+      "text": "La tija de la llave estaba rota."
+    },
+    "exampleSynonym": {
+      "word": "barra",
+      "text": "La barra de la llave estaba rota."
+    }
+  },
+  "tiranicidio": {
+    "definition": "Muerte de un tirano causada por otra persona.",
+    "synonyms": [
+      "asesinato del tirano"
+    ],
+    "example": {
+      "word": "tiranicidio",
+      "text": "El libro menciona el tiranicidio."
+    },
+    "exampleSynonym": {
+      "word": "asesinato del tirano",
+      "text": "El libro menciona el asesinato del tirano."
+    }
+  },
+  "torear": {
+    "definition": "Lidiar con un toro durante una corrida.",
+    "synonyms": [
+      "lidiar"
+    ],
+    "example": {
+      "word": "torear",
+      "text": "El relato habla de torear."
+    },
+    "exampleSynonym": {
+      "word": "lidiar",
+      "text": "El relato habla de lidiar con el toro."
+    }
+  },
+  "torniscon": {
+    "definition": "Golpe dado con la mano, a menudo en la cara.",
+    "synonyms": [
+      "cachete"
+    ],
+    "example": {
+      "word": "torniscón",
+      "text": "El relato menciona un torniscón."
+    },
+    "exampleSynonym": {
+      "word": "cachete",
+      "text": "El relato menciona un cachete."
+    }
+  },
+  "tragavino": {
+    "definition": "Embudo para pasar líquido de un recipiente a otro.",
+    "synonyms": [
+      "embudo de trasvase"
+    ],
+    "example": {
+      "word": "tragavino",
+      "text": "Usó un tragavino para llenar la botella."
+    },
+    "exampleSynonym": {
+      "word": "embudo de trasvase",
+      "text": "Usó un embudo de trasvase para llenar la botella."
+    }
+  },
+  "transcendental": {
+    "definition": "De gran importancia por sus consecuencias.",
+    "synonyms": [
+      "decisivo"
+    ],
+    "example": {
+      "word": "transcendental",
+      "text": "Fue un cambio transcendental."
+    },
+    "exampleSynonym": {
+      "word": "decisivo",
+      "text": "Fue un cambio decisivo."
+    }
+  },
+  "transitividad": {
+    "definition": "Propiedad de un verbo que admite complemento directo.",
+    "synonyms": [
+      "uso transitivo"
+    ],
+    "example": {
+      "word": "transitividad",
+      "text": "Estudió la transitividad del verbo."
+    },
+    "exampleSynonym": {
+      "word": "uso transitivo",
+      "text": "Estudió el uso transitivo del verbo."
+    }
+  },
+  "trapacear": {
+    "definition": "Usar trampas o engaños para conseguir algo.",
+    "synonyms": [
+      "trampear"
+    ],
+    "example": {
+      "word": "trapacear",
+      "text": "No quiso trapacear en el juego."
+    },
+    "exampleSynonym": {
+      "word": "trampear",
+      "text": "No quiso trampear en el juego."
+    }
+  },
+  "trapatiesta": {
+    "definition": "Alboroto o pelea entre varias personas.",
+    "synonyms": [
+      "trifulca"
+    ],
+    "example": {
+      "word": "trapatiesta",
+      "text": "Se armó una trapatiesta."
+    },
+    "exampleSynonym": {
+      "word": "trifulca",
+      "text": "Se armó una trifulca."
+    }
+  },
+  "trapio": {
+    "definition": "Buena presencia o aspecto elegante.",
+    "synonyms": [
+      "porte elegante"
+    ],
+    "example": {
+      "word": "trapío",
+      "text": "El caballo tenía trapío."
+    },
+    "exampleSynonym": {
+      "word": "porte elegante",
+      "text": "El caballo tenía un porte elegante."
+    }
+  },
+  "trasmochar": {
+    "definition": "Cortar las ramas principales de un árbol.",
+    "synonyms": [
+      "desmochar"
+    ],
+    "example": {
+      "word": "trasmochar",
+      "text": "Van a trasmochar el árbol."
+    },
+    "exampleSynonym": {
+      "word": "desmochar",
+      "text": "Van a desmochar el árbol."
+    }
+  },
+  "traspontin": {
+    "definition": "Asiento pequeño y plegable que añade una plaza en un vehículo.",
+    "synonyms": [
+      "asiento supletorio"
+    ],
+    "example": {
+      "word": "traspontín",
+      "text": "Se sentó en el traspontín."
+    },
+    "exampleSynonym": {
+      "word": "asiento supletorio",
+      "text": "Se sentó en el asiento supletorio."
+    }
+  },
+  "trasportin": {
+    "definition": "Asiento pequeño y plegable para un pasajero extra.",
+    "synonyms": [
+      "asiento supletorio"
+    ],
+    "example": {
+      "word": "trasportín",
+      "text": "Se sentó en el trasportín."
+    },
+    "exampleSynonym": {
+      "word": "asiento supletorio",
+      "text": "Se sentó en el asiento supletorio."
+    }
+  },
+  "tribalismo": {
+    "definition": "Organización social basada en tribus.",
+    "synonyms": [
+      "organización tribal"
+    ],
+    "example": {
+      "word": "tribalismo",
+      "text": "El libro estudia el tribalismo."
+    },
+    "exampleSynonym": {
+      "word": "organización tribal",
+      "text": "El libro estudia la organización tribal."
+    }
+  },
+  "trompazo": {
+    "definition": "Golpe fuerte, a menudo con el puño.",
+    "synonyms": [
+      "puñetazo"
+    ],
+    "example": {
+      "word": "trompazo",
+      "text": "El relato menciona un trompazo."
+    },
+    "exampleSynonym": {
+      "word": "puñetazo",
+      "text": "El relato menciona un puñetazo."
+    }
+  },
+  "trompis": {
+    "definition": "Golpe fuerte dado con el cuerpo o un objeto.",
+    "synonyms": [
+      "trompazo"
+    ],
+    "example": {
+      "word": "trompis",
+      "text": "Recibió un trompis."
+    },
+    "exampleSynonym": {
+      "word": "trompazo",
+      "text": "Recibió un trompazo."
+    }
+  },
+  "tronido": {
+    "definition": "Trueno o ruido fuerte de una tormenta.",
+    "synonyms": [
+      "trueno"
+    ],
+    "example": {
+      "word": "tronido",
+      "text": "Se oyó un tronido lejano."
+    },
+    "exampleSynonym": {
+      "word": "trueno",
+      "text": "Se oyó un trueno lejano."
+    }
+  },
+  "truhanear": {
+    "definition": "Engañar a alguien para estafarlo.",
+    "synonyms": [
+      "estafar"
+    ],
+    "example": {
+      "word": "truhanear",
+      "text": "Intentó truhanear al vecino."
+    },
+    "exampleSynonym": {
+      "word": "estafar",
+      "text": "Intentó estafar al vecino."
+    }
+  },
+  "trujamanear": {
+    "definition": "Servir de intérprete o mediador.",
+    "synonyms": [
+      "interpretar"
+    ],
+    "example": {
+      "word": "trujamanear",
+      "text": "Le pidieron trujamanear."
+    },
+    "exampleSynonym": {
+      "word": "interpretar",
+      "text": "Le pidieron interpretar."
+    }
+  },
+  "tunantada": {
+    "definition": "Acción propia de una persona pícara.",
+    "synonyms": [
+      "trastada"
+    ],
+    "example": {
+      "word": "tunantada",
+      "text": "Contó una tunantada."
+    },
+    "exampleSynonym": {
+      "word": "trastada",
+      "text": "Contó una trastada."
+    }
+  },
+  "revidar": {
+    "definition": "Subir de nuevo la apuesta en un juego de cartas.",
+    "synonyms": [
+      "reenvidar"
+    ],
+    "example": {
+      "word": "revidar",
+      "text": "Decidió revidar la apuesta."
+    },
+    "exampleSynonym": {
+      "word": "reenvidar",
+      "text": "Decidió reenvidar la apuesta."
+    }
+  },
+  "sofrenar": {
+    "definition": "Detener bruscamente un caballo tirando de las riendas. También, contener algo.",
+    "synonyms": [
+      "contener"
+    ],
+    "example": {
+      "word": "sofrenar",
+      "text": "Quiso sofrenar su enojo."
+    },
+    "exampleSynonym": {
+      "word": "contener",
+      "text": "Quiso contener su enojo."
+    }
+  },
+  "testar": {
+    "definition": "Hacer testamento. También, tachar algo escrito o someterlo a prueba.",
+    "synonyms": [
+      "hacer testamento"
+    ],
+    "example": {
+      "word": "testar",
+      "text": "Decidió testar antes del viaje."
+    },
+    "exampleSynonym": {
+      "word": "hacer testamento",
+      "text": "Decidió hacer testamento antes del viaje."
+    }
+  },
+  "bocacaz": {
+    "definition": "Abertura de una presa por donde sale agua para riego.",
+    "synonyms": [
+      "toma de agua"
+    ],
+    "example": {
+      "word": "bocacaz",
+      "text": "El bocacaz estaba abierto."
+    },
+    "exampleSynonym": {
+      "word": "toma de agua",
+      "text": "La toma de agua estaba abierta."
+    }
+  },
+  "asaltador": {
+    "definition": "Persona que asalta a alguien.",
+    "synonyms": [
+      "asaltante"
+    ],
+    "example": {
+      "word": "asaltador",
+      "text": "La novela menciona a un asaltador."
+    },
+    "exampleSynonym": {
+      "word": "asaltante",
+      "text": "La novela menciona a un asaltante."
+    }
+  },
+  "coscarse": {
+    "definition": "Darse cuenta de algo. Es de uso informal.",
+    "synonyms": [
+      "percatarse"
+    ],
+    "example": {
+      "word": "coscarse",
+      "text": "No quiso coscarse del error."
+    },
+    "exampleSynonym": {
+      "word": "percatarse",
+      "text": "No quiso percatarse del error."
+    }
+  },
+  "coruscar": {
+    "definition": "Brillar mucho. Es una palabra poética.",
+    "synonyms": [
+      "brillar"
+    ],
+    "example": {
+      "word": "coruscar",
+      "text": "Las estrellas empezaron a coruscar."
+    },
+    "exampleSynonym": {
+      "word": "brillar",
+      "text": "Las estrellas empezaron a brillar."
+    }
+  },
+  "corvadura": {
+    "definition": "Forma curva de algo.",
+    "synonyms": [
+      "curvatura"
+    ],
+    "example": {
+      "word": "corvadura",
+      "text": "Midió la corvadura del arco."
+    },
+    "exampleSynonym": {
+      "word": "curvatura",
+      "text": "Midió la curvatura del arco."
+    }
+  },
+  "cosetear": {
+    "definition": "Tratar a alguien con mucho cariño.",
+    "synonyms": [
+      "mimar"
+    ],
+    "example": {
+      "word": "cosetear",
+      "text": "Solía cosetear al niño."
+    },
+    "exampleSynonym": {
+      "word": "mimar",
+      "text": "Solía mimar al niño."
+    }
+  },
+  "cotilleria": {
+    "definition": "Conversación sobre la vida ajena, a menudo con chismes.",
+    "synonyms": [
+      "habladuría"
+    ],
+    "example": {
+      "word": "cotillería",
+      "text": "Dejó de escuchar la cotillería."
+    },
+    "exampleSynonym": {
+      "word": "habladuría",
+      "text": "Dejó de escuchar la habladuría."
+    }
+  },
+  "cotonia": {
+    "definition": "Tela de algodón con líneas en relieve.",
+    "synonyms": [
+      "tela de algodón acanalada"
+    ],
+    "example": {
+      "word": "cotonía",
+      "text": "Compró una pieza de cotonía."
+    },
+    "exampleSynonym": {
+      "word": "tela de algodón acanalada",
+      "text": "Compró una pieza de tela de algodón acanalada."
+    }
+  },
+  "coturnicultura": {
+    "definition": "Cría de codornices a gran escala.",
+    "synonyms": [
+      "cría de codornices"
+    ],
+    "example": {
+      "word": "coturnicultura",
+      "text": "Estudia la coturnicultura."
+    },
+    "exampleSynonym": {
+      "word": "cría de codornices",
+      "text": "Estudia la cría de codornices."
+    }
+  },
+  "coulis": {
+    "definition": "Salsa de fruta o verdura triturada y colada.",
+    "synonyms": [
+      "salsa colada"
+    ],
+    "example": {
+      "word": "coulis",
+      "text": "Sirvió el postre con coulis."
+    },
+    "exampleSynonym": {
+      "word": "salsa colada",
+      "text": "Sirvió el postre con salsa colada."
+    }
+  },
+  "craneofacial": {
+    "definition": "Relacionado con los huesos de la cabeza y la cara.",
+    "synonyms": [
+      "de la cabeza y la cara"
+    ],
+    "example": {
+      "word": "craneofacial",
+      "text": "Estudió la estructura craneofacial."
+    },
+    "exampleSynonym": {
+      "word": "de la cabeza y la cara",
+      "text": "Estudió la estructura de la cabeza y la cara."
+    }
+  },
+  "crespar": {
+    "definition": "Hacer que el pelo se rice.",
+    "synonyms": [
+      "rizar"
+    ],
+    "example": {
+      "word": "crespar",
+      "text": "Quiso crespar el cabello."
+    },
+    "exampleSynonym": {
+      "word": "rizar",
+      "text": "Quiso rizar el cabello."
+    }
+  },
+  "cronoescalada": {
+    "definition": "Carrera ciclista cuesta arriba contra el reloj.",
+    "synonyms": [
+      "contrarreloj cuesta arriba"
+    ],
+    "example": {
+      "word": "cronoescalada",
+      "text": "Ganó la cronoescalada."
+    },
+    "exampleSynonym": {
+      "word": "contrarreloj cuesta arriba",
+      "text": "Ganó la contrarreloj cuesta arriba."
+    }
+  },
+  "cronografia": {
+    "definition": "Descripción de sucesos ordenados por fecha.",
+    "synonyms": [
+      "relato cronológico"
+    ],
+    "example": {
+      "word": "cronografía",
+      "text": "El libro incluye una cronografía."
+    },
+    "exampleSynonym": {
+      "word": "relato cronológico",
+      "text": "El libro incluye un relato cronológico."
+    }
+  },
+  "cuadernillo": {
+    "definition": "Libro pequeño y delgado.",
+    "synonyms": [
+      "folleto"
+    ],
+    "example": {
+      "word": "cuadernillo",
+      "text": "Leyó el cuadernillo."
+    },
+    "exampleSynonym": {
+      "word": "folleto",
+      "text": "Leyó el folleto."
+    }
+  },
+  "cuajaleche": {
+    "definition": "Mezcla que hace cuajar la leche para hacer queso.",
+    "synonyms": [
+      "cuajo"
+    ],
+    "example": {
+      "word": "cuajaleche",
+      "text": "Añadió cuajaleche a la leche."
+    },
+    "exampleSynonym": {
+      "word": "cuajo",
+      "text": "Añadió cuajo a la leche."
+    }
+  },
+  "secesionismo": {
+    "definition": "Movimiento que busca separar una región de un Estado.",
+    "synonyms": [
+      "independentismo"
+    ],
+    "example": {
+      "word": "secesionismo",
+      "text": "Estudió el secesionismo."
+    },
+    "exampleSynonym": {
+      "word": "independentismo",
+      "text": "Estudió el independentismo."
+    }
+  },
+  "secretarial": {
+    "definition": "Relacionado con las tareas de un secretario.",
+    "synonyms": [
+      "de secretaría"
+    ],
+    "example": {
+      "word": "secretarial",
+      "text": "Hizo trabajo secretarial."
+    },
+    "exampleSynonym": {
+      "word": "de secretaría",
+      "text": "Hizo trabajo de secretaría."
+    }
+  },
+  "semipermeable": {
+    "definition": "Que deja pasar algunas sustancias y bloquea otras.",
+    "synonyms": [
+      "selectivamente permeable"
+    ],
+    "example": {
+      "word": "semipermeable",
+      "text": "La membrana es semipermeable."
+    },
+    "exampleSynonym": {
+      "word": "selectivamente permeable",
+      "text": "La membrana es selectivamente permeable."
+    }
+  },
+  "sinvivir": {
+    "definition": "Inquietud constante por preocupación o angustia.",
+    "synonyms": [
+      "tormento"
+    ],
+    "example": {
+      "word": "sinvivir",
+      "text": "La espera fue un sinvivir."
+    },
+    "exampleSynonym": {
+      "word": "tormento",
+      "text": "La espera fue un tormento."
+    }
+  },
+  "sobrecenar": {
+    "definition": "Cenar por segunda vez en la misma noche.",
+    "synonyms": [
+      "cenar de nuevo"
+    ],
+    "example": {
+      "word": "sobrecenar",
+      "text": "No quiso sobrecenar."
+    },
+    "exampleSynonym": {
+      "word": "cenar de nuevo",
+      "text": "No quiso cenar de nuevo."
+    }
+  }
+}
