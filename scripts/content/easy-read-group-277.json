@@ -1,0 +1,1402 @@
+{
+  "lacerar": {
+    "definition": "Causar una herida o lesión física.",
+    "synonyms": [
+      "herir"
+    ],
+    "example": {
+      "word": "lacerar",
+      "text": "La caída pudo lacerar la piel."
+    },
+    "exampleSynonym": {
+      "word": "herir",
+      "text": "La caída pudo herir la piel."
+    }
+  },
+  "ladrillazo": {
+    "definition": "Golpe dado con un ladrillo.",
+    "synonyms": [
+      "golpe con un ladrillo"
+    ],
+    "example": {
+      "word": "ladrillazo",
+      "text": "Recibió un ladrillazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe con un ladrillo",
+      "text": "Recibió un golpe con un ladrillo."
+    }
+  },
+  "lapo": {
+    "definition": "Golpe en la cara con la palma de la mano.",
+    "synonyms": [
+      "bofetada"
+    ],
+    "example": {
+      "word": "lapo",
+      "text": "El relato menciona un lapo."
+    },
+    "exampleSynonym": {
+      "word": "bofetada",
+      "text": "El relato menciona una bofetada."
+    }
+  },
+  "lastimadura": {
+    "definition": "Herida o daño en el cuerpo.",
+    "synonyms": [
+      "herida"
+    ],
+    "example": {
+      "word": "lastimadura",
+      "text": "Tenía una lastimadura en el brazo."
+    },
+    "exampleSynonym": {
+      "word": "herida",
+      "text": "Tenía una herida en el brazo."
+    }
+  },
+  "latiguear": {
+    "definition": "Dar golpes con un látigo.",
+    "synonyms": [
+      "azotar"
+    ],
+    "example": {
+      "word": "latiguear",
+      "text": "El relato habla de latiguear al preso."
+    },
+    "exampleSynonym": {
+      "word": "azotar",
+      "text": "El relato habla de azotar al preso."
+    }
+  },
+  "lenazo": {
+    "definition": "Golpe fuerte dado con un leño.",
+    "synonyms": [
+      "golpe de leño"
+    ],
+    "example": {
+      "word": "leñazo",
+      "text": "Recibió un leñazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de leño",
+      "text": "Recibió un golpe de leño."
+    }
+  },
+  "lesionar": {
+    "definition": "Causar una herida o daño físico.",
+    "synonyms": [
+      "herir"
+    ],
+    "example": {
+      "word": "lesionar",
+      "text": "La caída pudo lesionarle el brazo."
+    },
+    "exampleSynonym": {
+      "word": "herir",
+      "text": "La caída pudo herirle el brazo."
+    }
+  },
+  "letalidad": {
+    "definition": "Proporción de personas enfermas que mueren por una enfermedad.",
+    "synonyms": [
+      "tasa de letalidad"
+    ],
+    "example": {
+      "word": "letalidad",
+      "text": "El informe calcula la letalidad."
+    },
+    "exampleSynonym": {
+      "word": "tasa de letalidad",
+      "text": "El informe calcula la tasa de letalidad."
+    }
+  },
+  "leuco": {
+    "definition": "Tira adhesiva con una gasa para cubrir heridas pequeñas.",
+    "synonyms": [
+      "apósito adhesivo"
+    ],
+    "example": {
+      "word": "leuco",
+      "text": "Puso un leuco en la herida."
+    },
+    "exampleSynonym": {
+      "word": "apósito adhesivo",
+      "text": "Puso un apósito adhesivo en la herida."
+    }
+  },
+  "limonera": {
+    "definition": "Enganche de un coche para un solo caballo.",
+    "synonyms": [
+      "enganche"
+    ],
+    "example": {
+      "word": "limonera",
+      "text": "Revisó la limonera del coche."
+    },
+    "exampleSynonym": {
+      "word": "enganche",
+      "text": "Revisó el enganche del caballo."
+    }
+  },
+  "linchar": {
+    "definition": "Matar a alguien en grupo sin un juicio.",
+    "synonyms": [
+      "matar"
+    ],
+    "example": {
+      "word": "linchar",
+      "text": "El grupo quiso linchar al detenido."
+    },
+    "exampleSynonym": {
+      "word": "matar",
+      "text": "El grupo quiso matar al detenido sin juicio."
+    }
+  },
+  "loquera": {
+    "definition": "Acción o conducta disparatada.",
+    "synonyms": [
+      "disparate"
+    ],
+    "example": {
+      "word": "loquera",
+      "text": "Aquello fue una loquera."
+    },
+    "exampleSynonym": {
+      "word": "disparate",
+      "text": "Aquello fue un disparate."
+    }
+  },
+  "malherir": {
+    "definition": "Herir gravemente a alguien.",
+    "synonyms": [
+      "herir"
+    ],
+    "example": {
+      "word": "malherir",
+      "text": "El accidente pudo malherirlo."
+    },
+    "exampleSynonym": {
+      "word": "herir",
+      "text": "El accidente pudo herirlo de gravedad."
+    }
+  },
+  "mamporro": {
+    "definition": "Golpe fuerte dado con el puño.",
+    "synonyms": [
+      "puñetazo"
+    ],
+    "example": {
+      "word": "mamporro",
+      "text": "Recibió un mamporro."
+    },
+    "exampleSynonym": {
+      "word": "puñetazo",
+      "text": "Recibió un puñetazo."
+    }
+  },
+  "manazo": {
+    "definition": "Golpe dado con la mano.",
+    "synonyms": [
+      "manotazo"
+    ],
+    "example": {
+      "word": "manazo",
+      "text": "Le dio un manazo."
+    },
+    "exampleSynonym": {
+      "word": "manotazo",
+      "text": "Le dio un manotazo."
+    }
+  },
+  "maniatar": {
+    "definition": "Atar las manos de alguien.",
+    "synonyms": [
+      "atar"
+    ],
+    "example": {
+      "word": "maniatar",
+      "text": "No quiso maniatar al personaje."
+    },
+    "exampleSynonym": {
+      "word": "atar",
+      "text": "No quiso atar las manos del personaje."
+    }
+  },
+  "manotada": {
+    "definition": "Golpe dado con la mano.",
+    "synonyms": [
+      "manotazo"
+    ],
+    "example": {
+      "word": "manotada",
+      "text": "Dio una manotada en la mesa."
+    },
+    "exampleSynonym": {
+      "word": "manotazo",
+      "text": "Dio un manotazo en la mesa."
+    }
+  },
+  "manotear": {
+    "definition": "Dar golpes con las manos.",
+    "synonyms": [
+      "dar golpes"
+    ],
+    "example": {
+      "word": "manotear",
+      "text": "Dejó de manotear la mesa."
+    },
+    "exampleSynonym": {
+      "word": "dar golpes",
+      "text": "Dejó de dar golpes en la mesa."
+    }
+  },
+  "mantear": {
+    "definition": "Lanzar a alguien al aire con una manta varias veces.",
+    "synonyms": [
+      "lanzar"
+    ],
+    "example": {
+      "word": "mantear",
+      "text": "El relato habla de mantear al personaje."
+    },
+    "exampleSynonym": {
+      "word": "lanzar",
+      "text": "El relato habla de lanzar al personaje con una manta."
+    }
+  },
+  "manteo": {
+    "definition": "Acción de lanzar a alguien al aire con una manta.",
+    "synonyms": [
+      "manteamiento"
+    ],
+    "example": {
+      "word": "manteo",
+      "text": "El relato describe el manteo."
+    },
+    "exampleSynonym": {
+      "word": "manteamiento",
+      "text": "El relato describe el manteamiento."
+    }
+  },
+  "martellina": {
+    "definition": "Martillo de cantero con dientes en ambos extremos.",
+    "synonyms": [
+      "martillo dentado"
+    ],
+    "example": {
+      "word": "martellina",
+      "text": "El museo muestra una martellina."
+    },
+    "exampleSynonym": {
+      "word": "martillo dentado",
+      "text": "El museo muestra un martillo dentado."
+    }
+  },
+  "martirizante": {
+    "definition": "Que causa un sufrimiento intenso.",
+    "synonyms": [
+      "atormentador"
+    ],
+    "example": {
+      "word": "martirizante",
+      "text": "Describió una espera martirizante."
+    },
+    "exampleSynonym": {
+      "word": "atormentador",
+      "text": "Describió una espera atormentadora."
+    }
+  },
+  "martirizar": {
+    "definition": "Hacer sufrir o matar a alguien por sus creencias.",
+    "synonyms": [
+      "torturar"
+    ],
+    "example": {
+      "word": "martirizar",
+      "text": "El relato habla de martirizar al personaje."
+    },
+    "exampleSynonym": {
+      "word": "torturar",
+      "text": "El relato habla de torturar al personaje."
+    }
+  },
+  "matancero": {
+    "definition": "Persona que trabaja preparando animales para el consumo en un matadero.",
+    "synonyms": [
+      "trabajador del matadero"
+    ],
+    "example": {
+      "word": "matancero",
+      "text": "El matancero llegó temprano."
+    },
+    "exampleSynonym": {
+      "word": "trabajador del matadero",
+      "text": "El trabajador del matadero llegó temprano."
+    }
+  },
+  "matarife": {
+    "definition": "Persona que mata y prepara animales para el consumo.",
+    "synonyms": [
+      "trabajador del matadero"
+    ],
+    "example": {
+      "word": "matarife",
+      "text": "El matarife empezó su jornada."
+    },
+    "exampleSynonym": {
+      "word": "trabajador del matadero",
+      "text": "El trabajador del matadero empezó su jornada."
+    }
+  },
+  "matasiete": {
+    "definition": "Persona que presume mucho de valiente.",
+    "synonyms": [
+      "fanfarrón"
+    ],
+    "example": {
+      "word": "matasiete",
+      "text": "Lo llamaban matasiete."
+    },
+    "exampleSynonym": {
+      "word": "fanfarrón",
+      "text": "Lo llamaban fanfarrón."
+    }
+  },
+  "mesnada": {
+    "definition": "Grupo de soldados al servicio de un rey o señor antiguo.",
+    "synonyms": [
+      "tropa medieval"
+    ],
+    "example": {
+      "word": "mesnada",
+      "text": "La mesnada llegó al pueblo."
+    },
+    "exampleSynonym": {
+      "word": "tropa medieval",
+      "text": "La tropa medieval llegó al pueblo."
+    }
+  },
+  "militarismo": {
+    "definition": "Predominio de los militares en la política y el gobierno.",
+    "synonyms": [
+      "predominio militar"
+    ],
+    "example": {
+      "word": "militarismo",
+      "text": "El libro analiza el militarismo."
+    },
+    "exampleSynonym": {
+      "word": "predominio militar",
+      "text": "El libro analiza el predominio militar."
+    }
+  },
+  "militarizar": {
+    "definition": "Dar a alguien disciplina o costumbres militares.",
+    "synonyms": [
+      "infundir disciplina militar"
+    ],
+    "example": {
+      "word": "militarizar",
+      "text": "Querían militarizar al grupo."
+    },
+    "exampleSynonym": {
+      "word": "infundir disciplina militar",
+      "text": "Querían infundir disciplina militar al grupo."
+    }
+  },
+  "monosabio": {
+    "definition": "Persona que ayuda al picador en una corrida de toros.",
+    "synonyms": [
+      "auxiliar del picador"
+    ],
+    "example": {
+      "word": "monosabio",
+      "text": "El monosabio salió a la plaza."
+    },
+    "exampleSynonym": {
+      "word": "auxiliar del picador",
+      "text": "El auxiliar del picador salió a la plaza."
+    }
+  },
+  "monteria": {
+    "definition": "Caza de animales grandes en el monte.",
+    "synonyms": [
+      "cacería"
+    ],
+    "example": {
+      "word": "montería",
+      "text": "Organizaron una montería."
+    },
+    "exampleSynonym": {
+      "word": "cacería",
+      "text": "Organizaron una cacería."
+    }
+  },
+  "moquete": {
+    "definition": "Puñetazo en la cara.",
+    "synonyms": [
+      "golpe en la cara"
+    ],
+    "example": {
+      "word": "moquete",
+      "text": "El relato menciona un moquete."
+    },
+    "exampleSynonym": {
+      "word": "golpe en la cara",
+      "text": "El relato menciona un golpe en la cara."
+    }
+  },
+  "mortandad": {
+    "definition": "Gran cantidad de muertes por un mismo suceso.",
+    "synonyms": [
+      "muchas muertes"
+    ],
+    "example": {
+      "word": "mortandad",
+      "text": "La sequía causó una mortandad de peces."
+    },
+    "exampleSynonym": {
+      "word": "muchas muertes",
+      "text": "La sequía causó muchas muertes de peces."
+    }
+  },
+  "naumaquia": {
+    "definition": "Combate naval representado como espectáculo en la antigua Roma.",
+    "synonyms": [
+      "batalla naval escenificada"
+    ],
+    "example": {
+      "word": "naumaquia",
+      "text": "El museo explica la naumaquia."
+    },
+    "exampleSynonym": {
+      "word": "batalla naval escenificada",
+      "text": "El museo explica la batalla naval escenificada."
+    }
+  },
+  "occiso": {
+    "definition": "Persona que murió de forma violenta.",
+    "synonyms": [
+      "víctima mortal"
+    ],
+    "example": {
+      "word": "occiso",
+      "text": "El informe menciona al occiso."
+    },
+    "exampleSynonym": {
+      "word": "víctima mortal",
+      "text": "El informe menciona a la víctima mortal."
+    }
+  },
+  "ojeador": {
+    "definition": "Persona que espanta animales de caza para dirigirlos hacia los cazadores.",
+    "synonyms": [
+      "batidor"
+    ],
+    "example": {
+      "word": "ojeador",
+      "text": "El ojeador caminaba por el monte."
+    },
+    "exampleSynonym": {
+      "word": "batidor",
+      "text": "El batidor caminaba por el monte."
+    }
+  },
+  "ojeo": {
+    "definition": "Acción de espantar animales de caza de su escondite.",
+    "synonyms": [
+      "batida"
+    ],
+    "example": {
+      "word": "ojeo",
+      "text": "El ojeo empezó al amanecer."
+    },
+    "exampleSynonym": {
+      "word": "batida",
+      "text": "La batida empezó al amanecer."
+    }
+  },
+  "palangre": {
+    "definition": "Cuerda larga con varios ramales y anzuelos para pescar.",
+    "synonyms": [
+      "línea de pesca con anzuelos"
+    ],
+    "example": {
+      "word": "palangre",
+      "text": "El barco llevaba un palangre."
+    },
+    "exampleSynonym": {
+      "word": "línea de pesca con anzuelos",
+      "text": "El barco llevaba una línea de pesca con anzuelos."
+    }
+  },
+  "palote": {
+    "definition": "Palo mediano que se usa para tocar el tambor.",
+    "synonyms": [
+      "baqueta"
+    ],
+    "example": {
+      "word": "palote",
+      "text": "El músico levantó el palote."
+    },
+    "exampleSynonym": {
+      "word": "baqueta",
+      "text": "El músico levantó la baqueta."
+    }
+  },
+  "pancracio": {
+    "definition": "Deporte griego antiguo que combinaba lucha y golpes.",
+    "synonyms": [
+      "combate griego"
+    ],
+    "example": {
+      "word": "pancracio",
+      "text": "El libro estudia el pancracio."
+    },
+    "exampleSynonym": {
+      "word": "combate griego",
+      "text": "El libro estudia el combate griego."
+    }
+  },
+  "paragolpes": {
+    "definition": "Pieza del vehículo que reduce el daño de los golpes.",
+    "synonyms": [
+      "parachoques"
+    ],
+    "example": {
+      "word": "paragolpes",
+      "text": "Se dañó el paragolpes."
+    },
+    "exampleSynonym": {
+      "word": "parachoques",
+      "text": "Se dañó el parachoques."
+    }
+  },
+  "pateadura": {
+    "definition": "Golpe dado con el pie.",
+    "synonyms": [
+      "patada"
+    ],
+    "example": {
+      "word": "pateadura",
+      "text": "El relato menciona una pateadura."
+    },
+    "exampleSynonym": {
+      "word": "patada",
+      "text": "El relato menciona una patada."
+    }
+  },
+  "pechear": {
+    "definition": "Golpear o empujar con el pecho.",
+    "synonyms": [
+      "pechar"
+    ],
+    "example": {
+      "word": "pechear",
+      "text": "El animal empezó a pechear la puerta."
+    },
+    "exampleSynonym": {
+      "word": "pechar",
+      "text": "El animal empezó a pechar la puerta."
+    }
+  },
+  "pederastia": {
+    "definition": "Relación sexual de un hombre adulto con un niño. Es una forma de abuso.",
+    "synonyms": [
+      "abuso sexual de un niño"
+    ],
+    "example": {
+      "word": "pederastia",
+      "text": "El libro trata de la pederastia."
+    },
+    "exampleSynonym": {
+      "word": "abuso sexual de un niño",
+      "text": "El libro trata del abuso sexual de un niño."
+    }
+  },
+  "peguntar": {
+    "definition": "Marcar el ganado con pez derretida.",
+    "synonyms": [
+      "señalar con pez"
+    ],
+    "example": {
+      "word": "peguntar",
+      "text": "Van a peguntar las ovejas."
+    },
+    "exampleSynonym": {
+      "word": "señalar con pez",
+      "text": "Van a señalar con pez las ovejas."
+    }
+  },
+  "peladero": {
+    "definition": "Lugar donde se quita la piel a cerdos o aves.",
+    "synonyms": [
+      "lugar de pelado"
+    ],
+    "example": {
+      "word": "peladero",
+      "text": "El peladero estaba cerrado."
+    },
+    "exampleSynonym": {
+      "word": "lugar de pelado",
+      "text": "El lugar de pelado estaba cerrado."
+    }
+  },
+  "pelambrar": {
+    "definition": "Tratar pieles con agua y cal para quitarles el pelo.",
+    "synonyms": [
+      "quitar el pelo"
+    ],
+    "example": {
+      "word": "pelambrar",
+      "text": "Necesitan pelambrar las pieles."
+    },
+    "exampleSynonym": {
+      "word": "quitar el pelo",
+      "text": "Necesitan quitar el pelo a las pieles."
+    }
+  },
+  "peloteo": {
+    "definition": "Intercambio de golpes de pelota durante un juego.",
+    "synonyms": [
+      "intercambio de pelota"
+    ],
+    "example": {
+      "word": "peloteo",
+      "text": "El peloteo duró diez minutos."
+    },
+    "exampleSynonym": {
+      "word": "intercambio de pelota",
+      "text": "El intercambio de pelota duró diez minutos."
+    }
+  },
+  "pelotera": {
+    "definition": "Discusión ruidosa entre varias personas.",
+    "synonyms": [
+      "riña"
+    ],
+    "example": {
+      "word": "pelotera",
+      "text": "Se armó una pelotera."
+    },
+    "exampleSynonym": {
+      "word": "riña",
+      "text": "Se armó una riña."
+    }
+  },
+  "pendenciero": {
+    "definition": "Que suele iniciar peleas o discusiones.",
+    "synonyms": [
+      "peleador"
+    ],
+    "example": {
+      "word": "pendenciero",
+      "text": "Tenía un carácter pendenciero."
+    },
+    "exampleSynonym": {
+      "word": "peleador",
+      "text": "Tenía un carácter peleador."
+    }
+  },
+  "penascazo": {
+    "definition": "Golpe causado por una piedra arrojada.",
+    "synonyms": [
+      "pedrada"
+    ],
+    "example": {
+      "word": "penascazo",
+      "text": "El relato menciona un penascazo."
+    },
+    "exampleSynonym": {
+      "word": "pedrada",
+      "text": "El relato menciona una pedrada."
+    }
+  },
+  "perseguidor": {
+    "definition": "Persona que sigue a quien huye para alcanzarlo.",
+    "synonyms": [
+      "persecutor"
+    ],
+    "example": {
+      "word": "perseguidor",
+      "text": "Logró perder a su perseguidor."
+    },
+    "exampleSynonym": {
+      "word": "persecutor",
+      "text": "Logró perder a su persecutor."
+    }
+  },
+  "pescozon": {
+    "definition": "Golpe dado con la mano en el cuello o la cabeza.",
+    "synonyms": [
+      "colleja"
+    ],
+    "example": {
+      "word": "pescozón",
+      "text": "Le dio un pescozón."
+    },
+    "exampleSynonym": {
+      "word": "colleja",
+      "text": "Le dio una colleja."
+    }
+  },
+  "pirico": {
+    "definition": "Relacionado con el fuego o los fuegos artificiales.",
+    "synonyms": [
+      "ígneo"
+    ],
+    "example": {
+      "word": "pírico",
+      "text": "El texto menciona un efecto pírico."
+    },
+    "exampleSynonym": {
+      "word": "ígneo",
+      "text": "El texto menciona un efecto ígneo."
+    }
+  },
+  "piromania": {
+    "definition": "Impulso persistente de provocar incendios.",
+    "synonyms": [
+      "trastorno"
+    ],
+    "example": {
+      "word": "piromanía",
+      "text": "El médico explicó la piromanía."
+    },
+    "exampleSynonym": {
+      "word": "trastorno",
+      "text": "El médico explicó este trastorno."
+    }
+  },
+  "pirotecnia": {
+    "definition": "Fabricación y uso de fuegos artificiales.",
+    "synonyms": [
+      "fuegos artificiales"
+    ],
+    "example": {
+      "word": "pirotecnia",
+      "text": "La fiesta incluye pirotecnia."
+    },
+    "exampleSynonym": {
+      "word": "fuegos artificiales",
+      "text": "La fiesta incluye fuegos artificiales."
+    }
+  },
+  "pogromo": {
+    "definition": "Ataque masivo contra un grupo por su origen o religión.",
+    "synonyms": [
+      "persecución colectiva"
+    ],
+    "example": {
+      "word": "pogromo",
+      "text": "El libro describe un pogromo."
+    },
+    "exampleSynonym": {
+      "word": "persecución colectiva",
+      "text": "El libro describe una persecución colectiva."
+    }
+  },
+  "ponzona": {
+    "definition": "Sustancia que causa daño o muerte al entrar en el cuerpo.",
+    "synonyms": [
+      "veneno"
+    ],
+    "example": {
+      "word": "ponzoña",
+      "text": "El relato menciona una ponzoña."
+    },
+    "exampleSynonym": {
+      "word": "veneno",
+      "text": "El relato menciona un veneno."
+    }
+  },
+  "ponzonoso": {
+    "definition": "Que contiene veneno o puede causar daño.",
+    "synonyms": [
+      "venenoso"
+    ],
+    "example": {
+      "word": "ponzoñoso",
+      "text": "La historia menciona un animal ponzoñoso."
+    },
+    "exampleSynonym": {
+      "word": "venenoso",
+      "text": "La historia menciona un animal venenoso."
+    }
+  },
+  "porrada": {
+    "definition": "Golpe dado con una porra.",
+    "synonyms": [
+      "golpe con una porra"
+    ],
+    "example": {
+      "word": "porrada",
+      "text": "El relato menciona una porrada."
+    },
+    "exampleSynonym": {
+      "word": "golpe con una porra",
+      "text": "El relato menciona un golpe con una porra."
+    }
+  },
+  "postilla": {
+    "definition": "Costra que se forma cuando una herida empieza a secarse.",
+    "synonyms": [
+      "costra"
+    ],
+    "example": {
+      "word": "postilla",
+      "text": "Se cayó la postilla."
+    },
+    "exampleSynonym": {
+      "word": "costra",
+      "text": "Se cayó la costra."
+    }
+  },
+  "prenar": {
+    "definition": "Hacer que una hembra quede preñada.",
+    "synonyms": [
+      "fecundar"
+    ],
+    "example": {
+      "word": "prenar",
+      "text": "El texto menciona prenar al animal."
+    },
+    "exampleSynonym": {
+      "word": "fecundar",
+      "text": "El texto menciona fecundar al animal."
+    }
+  },
+  "priapo": {
+    "definition": "Órgano sexual masculino de los mamíferos.",
+    "synonyms": [
+      "pene"
+    ],
+    "example": {
+      "word": "priapo",
+      "text": "El libro menciona el priapo."
+    },
+    "exampleSynonym": {
+      "word": "pene",
+      "text": "El libro menciona el pene."
+    }
+  },
+  "propinar": {
+    "definition": "Dar un golpe a alguien.",
+    "synonyms": [
+      "pegó"
+    ],
+    "example": {
+      "word": "propinó",
+      "text": "El relato dice que le propinó un golpe."
+    },
+    "exampleSynonym": {
+      "word": "pegó",
+      "text": "El relato dice que le pegó."
+    }
+  },
+  "puentear": {
+    "definition": "Unir directamente dos partes de un circuito.",
+    "synonyms": [
+      "conectar directamente"
+    ],
+    "example": {
+      "word": "puentear",
+      "text": "El técnico explicó puentear el circuito."
+    },
+    "exampleSynonym": {
+      "word": "conectar directamente",
+      "text": "El técnico explicó conectar directamente el circuito."
+    }
+  },
+  "lardear": {
+    "definition": "Untar un alimento con grasa antes de asarlo.",
+    "synonyms": [
+      "engrasar"
+    ],
+    "example": {
+      "word": "lardear",
+      "text": "Quiso lardear la carne."
+    },
+    "exampleSynonym": {
+      "word": "engrasar",
+      "text": "Quiso engrasar la carne."
+    }
+  },
+  "macollar": {
+    "definition": "Producir varios tallos desde la base de una planta.",
+    "synonyms": [
+      "formar macolla"
+    ],
+    "example": {
+      "word": "macollar",
+      "text": "El trigo empezó a macollar."
+    },
+    "exampleSynonym": {
+      "word": "formar macolla",
+      "text": "El trigo empezó a formar macolla."
+    }
+  },
+  "molinosismo": {
+    "definition": "Doctrina que busca unirse a Dios mediante la pasividad.",
+    "synonyms": [
+      "quietismo"
+    ],
+    "example": {
+      "word": "molinosismo",
+      "text": "El libro estudia el molinosismo."
+    },
+    "exampleSynonym": {
+      "word": "quietismo",
+      "text": "El libro estudia el quietismo."
+    }
+  },
+  "lazar": {
+    "definition": "Sujetar algo con un lazo.",
+    "synonyms": [
+      "enlazar"
+    ],
+    "example": {
+      "word": "lazar",
+      "text": "Quiso lazar al animal."
+    },
+    "exampleSynonym": {
+      "word": "enlazar",
+      "text": "Quiso enlazar al animal."
+    }
+  },
+  "plomo": {
+    "definition": "Metal pesado y tóxico de símbolo Pb.",
+    "synonyms": [
+      "Pb"
+    ],
+    "example": {
+      "word": "plomo",
+      "text": "La pieza contiene plomo."
+    },
+    "exampleSynonym": {
+      "word": "Pb",
+      "text": "La pieza contiene Pb."
+    }
+  },
+  "metadona": {
+    "definition": "Medicamento para aliviar el dolor y tratar la dependencia de opioides.",
+    "synonyms": [
+      "medicamento para el dolor"
+    ],
+    "example": {
+      "word": "metadona",
+      "text": "El médico mencionó la metadona."
+    },
+    "exampleSynonym": {
+      "word": "medicamento para el dolor",
+      "text": "El médico mencionó el medicamento para el dolor."
+    }
+  },
+  "lues": {
+    "definition": "Infección de transmisión sexual causada por una bacteria.",
+    "synonyms": [
+      "sífilis"
+    ],
+    "example": {
+      "word": "lues",
+      "text": "El libro menciona la lues."
+    },
+    "exampleSynonym": {
+      "word": "sífilis",
+      "text": "El libro menciona la sífilis."
+    }
+  },
+  "lugre": {
+    "definition": "Barco pequeño con tres mástiles y velas.",
+    "synonyms": [
+      "barco de vela"
+    ],
+    "example": {
+      "word": "lugre",
+      "text": "Llegó un lugre al puerto."
+    },
+    "exampleSynonym": {
+      "word": "barco de vela",
+      "text": "Llegó un barco de vela al puerto."
+    }
+  },
+  "lujar": {
+    "definition": "Alisar o pulir la suela y los bordes de un zapato.",
+    "synonyms": [
+      "alisar"
+    ],
+    "example": {
+      "word": "lujar",
+      "text": "Quiso lujar la suela."
+    },
+    "exampleSynonym": {
+      "word": "alisar",
+      "text": "Quiso alisar la suela."
+    }
+  },
+  "lulismo": {
+    "definition": "Doctrina filosófica basada en las ideas de Ramón Llull.",
+    "synonyms": [
+      "filosofía luliana"
+    ],
+    "example": {
+      "word": "lulismo",
+      "text": "Estudió el lulismo."
+    },
+    "exampleSynonym": {
+      "word": "filosofía luliana",
+      "text": "Estudió la filosofía luliana."
+    }
+  },
+  "lumaquela": {
+    "definition": "Roca caliza formada sobre todo por conchas fósiles.",
+    "synonyms": [
+      "caliza conchífera"
+    ],
+    "example": {
+      "word": "lumaquela",
+      "text": "La mesa es de lumaquela."
+    },
+    "exampleSynonym": {
+      "word": "caliza conchífera",
+      "text": "La mesa es de caliza conchífera."
+    }
+  },
+  "lupulino": {
+    "definition": "Polvo amarillo y amargo del lúpulo.",
+    "synonyms": [
+      "resina del lúpulo"
+    ],
+    "example": {
+      "word": "lupulino",
+      "text": "El texto menciona el lupulino."
+    },
+    "exampleSynonym": {
+      "word": "resina del lúpulo",
+      "text": "El texto menciona la resina del lúpulo."
+    }
+  },
+  "machuelo": {
+    "definition": "Herramienta para hacer una rosca dentro de un agujero.",
+    "synonyms": [
+      "macho de roscar"
+    ],
+    "example": {
+      "word": "machuelo",
+      "text": "Usó un machuelo en el taller."
+    },
+    "exampleSynonym": {
+      "word": "macho de roscar",
+      "text": "Usó un macho de roscar en el taller."
+    }
+  },
+  "madona": {
+    "definition": "Imagen de la Virgen María, sobre todo en el arte.",
+    "synonyms": [
+      "imagen de la Virgen María"
+    ],
+    "example": {
+      "word": "madona",
+      "text": "El cuadro muestra una madona."
+    },
+    "exampleSynonym": {
+      "word": "imagen de la Virgen María",
+      "text": "El cuadro muestra una imagen de la Virgen María."
+    }
+  },
+  "maharani": {
+    "definition": "Título de una reina o princesa de la India.",
+    "synonyms": [
+      "reina india"
+    ],
+    "example": {
+      "word": "maharaní",
+      "text": "El relato menciona a la maharaní."
+    },
+    "exampleSynonym": {
+      "word": "reina india",
+      "text": "El relato menciona a la reina india."
+    }
+  },
+  "malagueta": {
+    "definition": "Especia aromática hecha con el fruto de un árbol tropical.",
+    "synonyms": [
+      "especia aromática"
+    ],
+    "example": {
+      "word": "malagueta",
+      "text": "Añadió malagueta al plato."
+    },
+    "exampleSynonym": {
+      "word": "especia aromática",
+      "text": "Añadió una especia aromática al plato."
+    }
+  },
+  "malbaratillo": {
+    "definition": "Mercado pequeño de objetos usados y baratos.",
+    "synonyms": [
+      "mercadillo"
+    ],
+    "example": {
+      "word": "malbaratillo",
+      "text": "Compró un libro en el malbaratillo."
+    },
+    "exampleSynonym": {
+      "word": "mercadillo",
+      "text": "Compró un libro en el mercadillo."
+    }
+  },
+  "tatarabuelo": {
+    "definition": "Padre o madre de uno de los bisabuelos de una persona.",
+    "synonyms": [
+      "rebisabuelo"
+    ],
+    "example": {
+      "word": "tatarabuelo",
+      "text": "Conoció a su tatarabuelo."
+    },
+    "exampleSynonym": {
+      "word": "rebisabuelo",
+      "text": "Conoció a su rebisabuelo."
+    }
+  },
+  "tenacidad": {
+    "definition": "Constancia para seguir pese a las dificultades.",
+    "synonyms": [
+      "perseverancia"
+    ],
+    "example": {
+      "word": "tenacidad",
+      "text": "Lo logró con tenacidad."
+    },
+    "exampleSynonym": {
+      "word": "perseverancia",
+      "text": "Lo logró con perseverancia."
+    }
+  },
+  "tenis": {
+    "definition": "Deporte en que se golpea una pelota con raquetas sobre una red.",
+    "synonyms": [
+      "deporte de raqueta"
+    ],
+    "example": {
+      "word": "tenis",
+      "text": "El tenis es su deporte favorito."
+    },
+    "exampleSynonym": {
+      "word": "deporte de raqueta",
+      "text": "El deporte de raqueta es su actividad favorita."
+    }
+  },
+  "teorema": {
+    "definition": "Idea matemática que se demuestra con otras conocidas.",
+    "synonyms": [
+      "proposición matemática"
+    ],
+    "example": {
+      "word": "teorema",
+      "text": "Estudió el teorema."
+    },
+    "exampleSynonym": {
+      "word": "proposición matemática",
+      "text": "Estudió la proposición matemática."
+    }
+  },
+  "terremoto": {
+    "definition": "Sacudida del suelo causada por movimientos de la Tierra.",
+    "synonyms": [
+      "sismo"
+    ],
+    "example": {
+      "word": "terremoto",
+      "text": "Hubo un terremoto anoche."
+    },
+    "exampleSynonym": {
+      "word": "sismo",
+      "text": "Hubo un sismo anoche."
+    }
+  },
+  "testificar": {
+    "definition": "Declarar como testigo o probar algo con documentos.",
+    "synonyms": [
+      "dar testimonio"
+    ],
+    "example": {
+      "word": "testificar",
+      "text": "Fue a testificar ante el juez."
+    },
+    "exampleSynonym": {
+      "word": "dar testimonio",
+      "text": "Fue a dar testimonio ante el juez."
+    }
+  },
+  "tifon": {
+    "definition": "Tormenta tropical muy fuerte del oeste del océano Pacífico.",
+    "synonyms": [
+      "ciclón del Pacífico occidental"
+    ],
+    "example": {
+      "word": "tifón",
+      "text": "El tifón llegó a la costa."
+    },
+    "exampleSynonym": {
+      "word": "ciclón del Pacífico occidental",
+      "text": "El ciclón del Pacífico occidental llegó a la costa."
+    }
+  },
+  "tosco": {
+    "definition": "Hecho sin cuidado o sin pulir.",
+    "synonyms": [
+      "burdo"
+    ],
+    "example": {
+      "word": "tosco",
+      "text": "El acabado quedó tosco."
+    },
+    "exampleSynonym": {
+      "word": "burdo",
+      "text": "El acabado quedó burdo."
+    }
+  },
+  "tratado": {
+    "definition": "Acuerdo formal entre países o grupos.",
+    "synonyms": [
+      "pacto"
+    ],
+    "example": {
+      "word": "tratado",
+      "text": "Firmaron un tratado de paz."
+    },
+    "exampleSynonym": {
+      "word": "pacto",
+      "text": "Firmaron un pacto de paz."
+    }
+  },
+  "trazar": {
+    "definition": "Dibujar líneas o figuras sobre una superficie.",
+    "synonyms": [
+      "dibujar"
+    ],
+    "example": {
+      "word": "trazar",
+      "text": "Quiso trazar una línea."
+    },
+    "exampleSynonym": {
+      "word": "dibujar",
+      "text": "Quiso dibujar una línea."
+    }
+  },
+  "turba": {
+    "definition": "Materia vegetal oscura que puede usarse como combustible.",
+    "synonyms": [
+      "materia vegetal oscura"
+    ],
+    "example": {
+      "word": "turba",
+      "text": "El terreno contiene turba."
+    },
+    "exampleSynonym": {
+      "word": "materia vegetal oscura",
+      "text": "El terreno contiene materia vegetal oscura."
+    }
+  },
+  "turbina": {
+    "definition": "Máquina que usa la fuerza de un líquido o gas para girar.",
+    "synonyms": [
+      "máquina rotativa"
+    ],
+    "example": {
+      "word": "turbina",
+      "text": "La central tiene una turbina."
+    },
+    "exampleSynonym": {
+      "word": "máquina rotativa",
+      "text": "La central tiene una máquina rotativa."
+    }
+  },
+  "untar": {
+    "definition": "Dar dinero o regalos para conseguir un favor indebido.",
+    "synonyms": [
+      "sobornar"
+    ],
+    "example": {
+      "word": "untar",
+      "text": "Intentó untar al funcionario."
+    },
+    "exampleSynonym": {
+      "word": "sobornar",
+      "text": "Intentó sobornar al funcionario."
+    }
+  },
+  "veda": {
+    "definition": "Prohibición de cazar, pescar o aprovechar un recurso durante cierto tiempo.",
+    "synonyms": [
+      "prohibición"
+    ],
+    "example": {
+      "word": "veda",
+      "text": "Terminó la veda de pesca."
+    },
+    "exampleSynonym": {
+      "word": "prohibición",
+      "text": "Terminó la prohibición de pesca."
+    }
+  },
+  "ventura": {
+    "definition": "Suerte favorable. Es una palabra literaria.",
+    "synonyms": [
+      "buena suerte"
+    ],
+    "example": {
+      "word": "ventura",
+      "text": "Tuvo la ventura de conocerla."
+    },
+    "exampleSynonym": {
+      "word": "buena suerte",
+      "text": "Tuvo la buena suerte de conocerla."
+    }
+  },
+  "vortice": {
+    "definition": "Movimiento de agua o aire que gira alrededor de un centro.",
+    "synonyms": [
+      "torbellino"
+    ],
+    "example": {
+      "word": "vórtice",
+      "text": "Se formó un vórtice de agua."
+    },
+    "exampleSynonym": {
+      "word": "torbellino",
+      "text": "Se formó un torbellino de agua."
+    }
+  },
+  "bucodental": {
+    "definition": "Relacionado con la boca y los dientes.",
+    "synonyms": [
+      "de la boca y los dientes"
+    ],
+    "example": {
+      "word": "bucodental",
+      "text": "Recibió atención bucodental."
+    },
+    "exampleSynonym": {
+      "word": "de la boca y los dientes",
+      "text": "Recibió atención de la boca y los dientes."
+    }
+  },
+  "bucolismo": {
+    "definition": "Representación idealizada de la vida del campo en el arte.",
+    "synonyms": [
+      "tono pastoril"
+    ],
+    "example": {
+      "word": "bucolismo",
+      "text": "El poema muestra su bucolismo."
+    },
+    "exampleSynonym": {
+      "word": "tono pastoril",
+      "text": "El poema muestra su tono pastoril."
+    }
+  }
+}
