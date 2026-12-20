@@ -162,7 +162,7 @@ pipeline del maintainer.
 
 ### Nuevo idioma
 
-Consulta el `doc/es/I18N.md` para el paso a paso completo (un nuevo
+Consulta el `doc/es/i18n.md` para el paso a paso completo (un nuevo
 bloque `I18N`, un nuevo `js/data.<lang>.js`, su `<script>`,
 un botón). `js/app.js` no necesita tocarse: ya funciona con
 cualquier idioma presente en `DICCIONARIOS`.

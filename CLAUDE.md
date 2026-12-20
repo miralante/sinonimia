@@ -46,7 +46,7 @@ location.
 | Product, audience, accessibility rules, non-negotiable principles | *(accessibility rules, non-negotiable principles (Sinonimia: easy-read writing rules, gamification, PWA rules))* [`doc/en/SPEC.md`](doc/en/SPEC.md) ↔ [`doc/es/SPEC.md`](doc/es/SPEC.md) |
 | Project roles (user, support, build) and who reads what first | *((user, support, build) and who reads what first)* [`doc/en/roles.md`](doc/en/roles.md) ↔ [`doc/es/roles.md`](doc/es/roles.md) |
 | Architecture, structure, APIs, tests, deploy | *(structure, activity anatomy, APIs, contracts, tests, deploy (Sinonimia: dictionary schema, gamification mechanics, identifiers kept in Spanish))* [`doc/en/technical.md`](doc/en/technical.md) ↔ [`doc/es/tecnico.md`](doc/es/tecnico.md) |
-| Internationalization | *(App.i18n core, formatting, recipe to add a third language; Sinonimia: language-agnostic `js/app.js`)* [`doc/en/I18N.md`](doc/en/I18N.md) ↔ [`doc/es/I18N.md`](doc/es/I18N.md) |
+| Internationalization | *(App.i18n core, formatting, recipe to add a third language; Sinonimia: language-agnostic `js/app.js`)* [`doc/en/i18n.md`](doc/en/i18n.md) ↔ [`doc/es/i18n.md`](doc/es/i18n.md) |
 | Human contribution flow | [`CONTRIBUTING.md`](CONTRIBUTING.md) ↔ [`CONTRIBUTING.es.md`](CONTRIBUTING.es.md) |
 | Cloudflare deploy and CI | *(service worker cache contract (network-first with cache fallback))* [`CI-CD.md`](CI-CD.md) |
 | AI agent operational flow | `CLAUDE.md` (this file) |
@@ -277,7 +277,7 @@ serving the old version after a deploy". Full contract:
 - **Content language: Spanish (`es`).** Spanish is the source of truth for the content (copy, lessons, activities, didactic text). The English version exists because the project is multilingual, and it must keep parity with Spanish.
 - **UI**: multilingual. Every visible string must exist in both `es` and `en`; UI text lives in `strings.<locale>.js` (or the equivalent locale files) and is never hardcoded in `app.js` or `index.html`.
 - **Product changes apply to all locales by default**: any change to product content must be applied to every supported locale, at minimum `es` and `en`. Never ship a product change that exists only in one language.
-- Full policy (App.i18n core, number/time formatting, recipe to add a locale): [`doc/en/I18N.md`](doc/en/I18N.md) ↔ [`doc/es/I18N.md`](doc/es/I18N.md) and [`doc/en/technical.md`](doc/en/technical.md) §6.
+- Full policy (App.i18n core, number/time formatting, recipe to add a locale): [`doc/en/i18n.md`](doc/en/i18n.md) ↔ [`doc/es/i18n.md`](doc/es/i18n.md) and [`doc/en/technical.md`](doc/en/technical.md) §6.
 
 ### B.3 Accessibility and public-facing wording
 **Interface rule (agents):** never write "discapacidad intelectual" or "intellectual disability" in anything the end user sees or hears: UI, strings, about and legal pages, voice, alt text, activity content. Use only the euphemism "usuario/persona tipo" there. The full term may appear in internal documents.
@@ -432,7 +432,7 @@ The dictionary the browser loads is **generated** (`js/dict.*`, `js/dictionary-d
 
 ### Languages (this app)
 
-- **UI**: multilingual. Default locales are **Spanish (`es`)** and **English (`en`)**. The UI default is `en` (`js/i18n.js`). Spanish is the source of truth for the content. The architecture is language-agnostic: `js/app.js` never reads a hardcoded language's data file. It goes through `DICCIONARIOS[currentLanguage]` and `t(key)`, so adding a third language requires **no changes to `js/app.js`** (see [`doc/en/I18N.md`](doc/en/I18N.md) or [`doc/es/I18N.md`](doc/es/I18N.md)).
+- **UI**: multilingual. Default locales are **Spanish (`es`)** and **English (`en`)**. The UI default is `en` (`js/i18n.js`). Spanish is the source of truth for the content. The architecture is language-agnostic: `js/app.js` never reads a hardcoded language's data file. It goes through `DICCIONARIOS[currentLanguage]` and `t(key)`, so adding a third language requires **no changes to `js/app.js`** (see [`doc/en/i18n.md`](doc/en/i18n.md) or [`doc/es/i18n.md`](doc/es/i18n.md)).
 - **Technical code**: UI text lives in `js/i18n.js` (one `I18N.<lang>` block per language). Dictionary content lives in `js/dictionary-manifest.js` and its ordered `js/data.<lang>[.<shard>].js` files. Identifiers that are deliberately kept in Spanish are listed in `doc/en/technical.md` (dictionary schema field names, `localStorage` keys, URL route segments). Read that list before renaming anything, because those are shared data contracts.
 - **Dictionary product changes** (entries, examples, pictograms, accessibility labels) must reach both `es` and `en`. Never ship a dictionary change that exists only in one language.
 - **Self-test**: search the new string or data shape in the `es` files, then in the `en` files. If one side has no mirror, the change is not done. `scripts/checks/check.js` enforces key parity of `t()` keys in `js/i18n.js` but not translation quality or dictionary parity, so proofread both.

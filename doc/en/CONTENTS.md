@@ -45,7 +45,7 @@ first.
 > case**. The dictionary content is intentionally language-agnostic
 > in `js/app.js` — it goes through `DICCIONARIOS[currentLanguage]`
 > and `t(key)`, so adding a third language requires no changes to
-> `js/app.js`. See [`I18N.md`](I18N.md) for the step-by-step.
+> `js/app.js`. See [`i18n.md`](i18n.md) for the step-by-step.
 
 ---
 
@@ -128,7 +128,7 @@ Both games read the same entry shape and never bypass the
   `scripts/checks/check.js` does **not** scan `js/data.<lang>.js` for
   this reason.
 - **Spanish-first content** (`es` is the source of truth; see
-  [`I18N.md`](I18N.md)).
+  [`i18n.md`](i18n.md)).
 
 ---
 
