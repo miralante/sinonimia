@@ -141,7 +141,7 @@ function startServer() {
 
     let filePath = path.resolve(ROOT, pathname.replace(/^\/+/, '') || 'index.html');
     if (pathname === '/') filePath = path.join(ROOT, 'index.html');
-    // Cloudflare Pages also serves .html pages without the extension. That route
+    // Cloudflare also serves .html pages without the extension. That route
     // is replicated here so the internal-link check validates the same URLs as production.
     if (!path.extname(filePath) && fs.existsSync(filePath + '.html')) {
       filePath += '.html';
@@ -219,7 +219,7 @@ async function languageLocator(page, language) {
     'button[data-locale="' + language + '"]:visible',
     'button[data-lang="' + language + '"]:visible',
     'button[data-locale-switch="' + language + '"]:visible',
-    'button.lang-btn[data-lang="' + language + '"]:visible',
+    'button.idioma-btn[data-lang="' + language + '"]:visible',
     'button.lang-btn[data-lang="' + language + '"]:visible',
   ].join(', ')).first();
 }
@@ -451,7 +451,7 @@ async function exerciseFontSizeSettings(browser, baseUrl) {
       'The chosen size must change the computed text size of the app');
     assert.strictEqual(await page.locator('[data-settings-size="large"]').getAttribute('aria-pressed'), 'true');
     /* The settings key is chosen by each app (LocalePickerConfig), so it is read at
-       runtime instead of assumed: `sinonimia-idioma:accessibility`,
+       runtime instead of assumed: `sinonimia:accessibility`,
        `ludia:locale:accessibility`, `calculia:locale:accessibility`, ... */
     const settingsKey = await page.evaluate(() => {
       const cfg = window.LocalePickerConfig || {};
@@ -776,7 +776,7 @@ async function exerciseNativeSettings(browser, baseUrl) {
       assert.strictEqual(await page.locator('body').evaluate(node => node.classList.contains('high-contrast')), false,
         'Sinonimia must no longer carry its own high-contrast class');
       assert.deepEqual(
-        await page.evaluate(() => JSON.parse(localStorage.getItem('sinonimia-idioma:accessibility'))),
+        await page.evaluate(() => JSON.parse(localStorage.getItem(window.LocalePickerConfig.settingsStorageKey))),
         { textSize: 'large', textSizeSet: true, theme: 'light', contrast: true },
         'The reading settings must be saved under the shared drawer key');
       await page.goto(baseUrl + '/config/', { waitUntil: 'domcontentloaded', timeout: NAV_TIMEOUT });
@@ -1028,7 +1028,7 @@ async function exerciseSinonimia(page, route) {
     await search.fill('a');
     // The app debounces the search, so wait for the result state instead of
     // sleeping a fixed time.
-    await page.waitForSelector('#word-list .card-item, #no-results:not([hidden])',
+    await page.waitForSelector('#word-list .card, #no-results:not([hidden])',
       { state: 'attached', timeout: NAV_TIMEOUT })
       .catch(() => assert.fail('The Sinonimia search does not produce a visible state'));
     // A search with no match offers to look the text up elsewhere: two links
@@ -1056,7 +1056,7 @@ async function exerciseSinonimia(page, route) {
         'External links must be https, open in a new tab and carry noopener: ' + link.href);
     });
     await search.fill('a');
-    await page.waitForSelector('#word-list .card-item', { state: 'attached', timeout: NAV_TIMEOUT });
+    await page.waitForSelector('#word-list .card', { state: 'attached', timeout: NAV_TIMEOUT });
     actions += 1;
     const filter = page.locator('.filter-btn').nth(1);
     if (await filter.isVisible().catch(() => false)) { await filter.click(); actions += 1; }
@@ -1116,7 +1116,7 @@ async function exerciseOkeymoney(page) {
   const startSelectors = [
     '#nextStepAction', '#activityCatalog button', '#didacticLessons button',
     '#simulationCatalog button', '#financialCycle button',
-    '.card-item button', '.btn-option', '#btnStartActivity',
+    '.tarjeta button', '.btn-option', '#btnStartActivity',
   ].join(', ');
   if (await clickFirstVisible(page, startSelectors)) actions += 1;
   actions += await answerVisibleQuestions(page, 32);
@@ -1149,7 +1149,7 @@ async function exerciseActivityApp(page) {
     return 1;
   }
   if (APP === 'routime' && route.includes('/tools/whats-missing/')) {
-    await page.locator('#objetos .object:visible').first().waitFor({ state: 'visible', timeout: NAV_TIMEOUT });
+    await page.locator('#objetos .objeto:visible').first().waitFor({ state: 'visible', timeout: NAV_TIMEOUT });
     await page.locator('#btnListo:visible').waitFor({ state: 'visible', timeout: NAV_TIMEOUT });
     return 1;
   }
@@ -1158,7 +1158,7 @@ async function exerciseActivityApp(page) {
     '.btn-level', '[data-activity]', '.activity-card button',
     '.card-activity button', '#startButton', '#btnStart',
     '#btnStartActivity', '.btn-play', '.btn-activity', '.btn-mode',
-    '.btn-play', '.menu-grid button', '#optionsGrid .option-btn',
+    '.btn-jugar', '.menu-grid button', '#optionsGrid .option-btn',
     '#btnConfirmSet',
   ].join(', ');
   if (await clickFirstVisible(page, starter)) actions += 1;
@@ -1180,7 +1180,7 @@ async function exerciseActivityApp(page) {
 const SIMPLE_STARTS = {
   '/tools/patterns/': { options: '#options .option-btn', accepted: 'correct' },
   '/tools/odd-one-out/': { options: '#group .option-btn', accepted: 'correct' },
-  '/tools/stories/': { options: '#available .bullet', accepted: 'colocada' },
+  '/tools/stories/': { options: '#available .vineta', accepted: 'colocada' },
 };
 
 async function exerciseSimpleStart(page, baseUrl, route) {
@@ -2114,7 +2114,7 @@ async function exerciseRoutimeRound(page, menuPicks, slug) {
      (`main.is-celebrating > :not(.celebration) { display: none }`), so the
      round ends in the celebration layer and nowhere else. */
   const END = [
-    '#endScreen:not(.hidden)', '#reglaFinal:not(.hidden)', '.celebration-title', '.celebration-title',
+    '#endScreen:not(.hidden)', '#reglaFinal:not(.hidden)', '.titulo-celebracion', '.celebration-title',
     '#app-celebration:not(.hidden)', '.celebration:not(.hidden)',
   ].join(', ');
   /* EndVisible checks whether ANY of the final screens is visible, not just the

@@ -1675,19 +1675,6 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
 
 .suite-chrome-title-icon > * { width: 1.4em; height: 1.4em; }
 
-/* The title's icon (data-suite-icon): one size in every app, beside the heading. */
-.suite-chrome-title-icon {
-  flex: none;
-  display: inline-flex;
-  align-items: center;
-  font-size: var(--texto-grande, 1.5rem);
-  line-height: 1.2;
-  white-space: nowrap;
-  font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
-}
-
-.suite-chrome-title-icon > * { width: 1.4em; height: 1.4em; }
-
 /* An activity icon floats at the start of the title; the text wraps beside it onto more
    lines, left-aligned, inside the space the title has (it never pushes the controls). */
 .suite-chrome-activity h1 .activity-icon { display: inline-block; float: inline-start; width: 1.4em; height: 1.4em; margin-inline-end: 0.2em; }
@@ -2005,11 +1992,6 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
 .suite-chrome-flow > .btn {
   box-sizing: border-box;
   width: var(--button-width, var(--suite-button-width));
-  /* The suite paint wins here, also on /about/ and /legal/, whose card-style .btn (above) would
-     otherwise turn the menu white. */
-  background: var(--accent);
-  border-color: transparent;
-  color: var(--color-on-accent);
 }
 
 .suite-chrome-flow-sized > .btn {
