@@ -1,0 +1,702 @@
+{
+  "antrax": {
+    "definition": "Infección de la piel que forma varios bultos con pus.",
+    "synonyms": [
+      "grupo de forúnculos"
+    ],
+    "example": {
+      "word": "Ántrax",
+      "text": "El médico habló del ántrax."
+    },
+    "exampleSynonym": {
+      "word": "grupo de forúnculos",
+      "text": "El médico habló de un grupo de forúnculos."
+    }
+  },
+  "holocausto": {
+    "definition": "Sacrificio religioso antiguo en el que se quemaba toda la ofrenda.",
+    "synonyms": [
+      "sacrificio religioso"
+    ],
+    "example": {
+      "word": "Holocausto",
+      "text": "El libro describe un holocausto antiguo."
+    },
+    "exampleSynonym": {
+      "word": "sacrificio religioso",
+      "text": "El libro describe un sacrificio religioso antiguo."
+    }
+  },
+  "matador": {
+    "definition": "Que causa la muerte.",
+    "synonyms": [
+      "letal"
+    ],
+    "example": {
+      "word": "Matador",
+      "text": "El informe menciona un efecto matador."
+    },
+    "exampleSynonym": {
+      "word": "letal",
+      "text": "El informe menciona un efecto letal."
+    }
+  },
+  "pirata": {
+    "definition": "Persona que roba en el mar atacando barcos.",
+    "synonyms": [
+      "corsario"
+    ],
+    "example": {
+      "word": "Pirata",
+      "text": "El relato habla de un pirata."
+    },
+    "exampleSynonym": {
+      "word": "corsario",
+      "text": "El relato habla de un corsario."
+    }
+  },
+  "reactor": {
+    "definition": "Instalación donde se controla una reacción nuclear.",
+    "synonyms": [
+      "reactor nuclear"
+    ],
+    "example": {
+      "word": "Reactor",
+      "text": "El edificio alberga un reactor."
+    },
+    "exampleSynonym": {
+      "word": "reactor nuclear",
+      "text": "El edificio alberga un reactor nuclear."
+    }
+  },
+  "tunda": {
+    "definition": "Serie de golpes fuertes.",
+    "synonyms": [
+      "paliza"
+    ],
+    "example": {
+      "word": "Tunda",
+      "text": "El relato menciona una tunda."
+    },
+    "exampleSynonym": {
+      "word": "paliza",
+      "text": "El relato menciona una paliza."
+    }
+  },
+  "atenacear": {
+    "definition": "Apretar algo con mucha fuerza, como con unas tenazas.",
+    "synonyms": [
+      "atenazar"
+    ],
+    "example": {
+      "word": "Atenacear",
+      "text": "Las piezas llegan a atenacear el objeto."
+    },
+    "exampleSynonym": {
+      "word": "atenazar",
+      "text": "Las piezas llegan a atenazar el objeto."
+    }
+  },
+  "amariconar": {
+    "definition": "Palabra malsonante para hacer que alguien parezca menos varonil. También se usa como amariconarse.",
+    "synonyms": [
+      "afeminar"
+    ],
+    "example": {
+      "word": "Amariconar",
+      "text": "El texto menciona el verbo amariconar."
+    },
+    "exampleSynonym": {
+      "word": "afeminar",
+      "text": "El texto menciona el verbo afeminar."
+    }
+  },
+  "antisuero": {
+    "definition": "Suero que contiene defensas contra una sustancia o un germen.",
+    "synonyms": [
+      "suero con anticuerpos"
+    ],
+    "example": {
+      "word": "Antisuero",
+      "text": "El laboratorio estudia el antisuero."
+    },
+    "exampleSynonym": {
+      "word": "suero con anticuerpos",
+      "text": "El laboratorio estudia el suero con anticuerpos."
+    }
+  },
+  "despresar": {
+    "definition": "Cortar un animal en partes para preparar su carne.",
+    "synonyms": [
+      "trocear"
+    ],
+    "example": {
+      "word": "Despresar",
+      "text": "El cocinero va a despresar el animal."
+    },
+    "exampleSynonym": {
+      "word": "trocear",
+      "text": "El cocinero va a trocear el animal."
+    }
+  },
+  "masacrar": {
+    "definition": "Matar a muchas personas en un ataque violento.",
+    "synonyms": [
+      "matar en masa"
+    ],
+    "example": {
+      "word": "Masacrar",
+      "text": "El relato habla de masacrar a los habitantes."
+    },
+    "exampleSynonym": {
+      "word": "matar en masa",
+      "text": "El relato habla de matar en masa a los habitantes."
+    }
+  },
+  "mutilar": {
+    "definition": "Quitar o destruir una parte del cuerpo o de un objeto.",
+    "synonyms": [
+      "dañar"
+    ],
+    "example": {
+      "word": "Mutilar",
+      "text": "El accidente llegó a mutilar la figura."
+    },
+    "exampleSynonym": {
+      "word": "dañar",
+      "text": "El accidente llegó a dañar la figura."
+    }
+  },
+  "adenovirus": {
+    "definition": "Virus que puede causar infecciones respiratorias o digestivas. También puede afectar al hígado.",
+    "synonyms": [
+      "virus"
+    ],
+    "example": {
+      "word": "Adenovirus",
+      "text": "El informe menciona un adenovirus."
+    },
+    "exampleSynonym": {
+      "word": "virus",
+      "text": "El informe menciona un virus."
+    }
+  },
+  "neurotoxico-sustancia": {
+    "definition": "Sustancia que daña el sistema nervioso.",
+    "synonyms": [
+      "toxina nerviosa"
+    ],
+    "example": {
+      "word": "Neurotóxico",
+      "text": "El informe menciona un neurotóxico."
+    },
+    "exampleSynonym": {
+      "word": "toxina nerviosa",
+      "text": "El informe menciona una toxina nerviosa."
+    }
+  },
+  "antrax-anthrax-disease": {
+    "definition": "Enfermedad infecciosa que puede afectar a animales y personas. También se llama carbunco.",
+    "synonyms": [
+      "carbunco"
+    ],
+    "example": {
+      "word": "ántrax",
+      "text": "El informe menciona el ántrax."
+    },
+    "exampleSynonym": {
+      "word": "carbunco",
+      "text": "El informe menciona el carbunco."
+    }
+  },
+  "round3127-infestar-pathogen": {
+    "definition": "Entrar un organismo que causa enfermedad en un ser vivo. Allí se multiplica.",
+    "synonyms": [
+      "infectar"
+    ],
+    "example": {
+      "word": "infestar",
+      "text": "El texto habla de infestar al organismo."
+    },
+    "exampleSynonym": {
+      "word": "infectar",
+      "text": "El texto habla de infectar al organismo."
+    }
+  },
+  "cauterizador": {
+    "definition": "Instrumento o sustancia que cierra una herida mediante calor u otro tratamiento.",
+    "synonyms": [
+      "instrumento de cauterización"
+    ],
+    "example": {
+      "word": "Cauterizador",
+      "text": "El museo muestra un cauterizador."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de cauterización",
+      "text": "El museo muestra un instrumento de cauterización."
+    }
+  },
+  "trepanar": {
+    "definition": "Hacer un agujero en un hueso por motivos médicos.",
+    "synonyms": [
+      "perforar"
+    ],
+    "example": {
+      "word": "Trepanar",
+      "text": "El libro explica qué significa trepanar."
+    },
+    "exampleSynonym": {
+      "word": "perforar",
+      "text": "El libro explica qué significa perforar."
+    }
+  },
+  "estrangulador": {
+    "definition": "Que aprieta o bloquea algo.",
+    "synonyms": [
+      "que obstruye"
+    ],
+    "example": {
+      "word": "Estrangulador",
+      "text": "El texto menciona un mecanismo estrangulador."
+    },
+    "exampleSynonym": {
+      "word": "que obstruye",
+      "text": "El texto menciona un mecanismo que obstruye."
+    }
+  },
+  "cuodlibetico": {
+    "definition": "Relacionado con una discusión sobre un tema elegido libremente.",
+    "synonyms": [
+      "cuodlibetal"
+    ],
+    "example": {
+      "word": "Cuodlibético",
+      "text": "El libro menciona un debate cuodlibético."
+    },
+    "exampleSynonym": {
+      "word": "cuodlibetal",
+      "text": "El libro menciona un debate cuodlibetal."
+    }
+  },
+  "pirotecnico": {
+    "definition": "Relacionado con los fuegos artificiales.",
+    "synonyms": [
+      "de pirotecnia"
+    ],
+    "example": {
+      "word": "Pirotécnico",
+      "text": "El museo muestra un objeto pirotécnico."
+    },
+    "exampleSynonym": {
+      "word": "de pirotecnia",
+      "text": "El museo muestra un objeto de pirotecnia."
+    }
+  },
+  "bocajarro": {
+    "definition": "Desde muy cerca. Se usa sobre todo al hablar de disparos.",
+    "synonyms": [
+      "a quemarropa"
+    ],
+    "example": {
+      "word": "Bocajarro",
+      "text": "El relato dice que ocurrió a bocajarro."
+    },
+    "exampleSynonym": {
+      "word": "a quemarropa",
+      "text": "El relato dice que ocurrió a quemarropa."
+    }
+  },
+  "atojar": {
+    "definition": "Animar a un perro para que ataque.",
+    "synonyms": [
+      "azuzar"
+    ],
+    "example": {
+      "word": "Atojar",
+      "text": "El texto habla de atojar al perro."
+    },
+    "exampleSynonym": {
+      "word": "azuzar",
+      "text": "El texto habla de azuzar al perro."
+    }
+  },
+  "billalda": {
+    "definition": "Juego en que se golpea un trozo de madera para lanzarlo lejos.",
+    "synonyms": [
+      "billarda"
+    ],
+    "example": {
+      "word": "Billalda",
+      "text": "Los niños juegan a la billalda."
+    },
+    "exampleSynonym": {
+      "word": "billarda",
+      "text": "Los niños juegan a la billarda."
+    }
+  },
+  "capotazo": {
+    "definition": "Movimiento del capote para distraer o detener al toro.",
+    "synonyms": [
+      "lance con el capote"
+    ],
+    "example": {
+      "word": "Capotazo",
+      "text": "El relato menciona un capotazo."
+    },
+    "exampleSynonym": {
+      "word": "lance con el capote",
+      "text": "El relato menciona un lance con el capote."
+    }
+  },
+  "cuchilleria": {
+    "definition": "Trabajo de hacer o vender cuchillos. También es la tienda donde se venden.",
+    "synonyms": [
+      "tienda de cuchillos"
+    ],
+    "example": {
+      "word": "Cuchillería",
+      "text": "La cuchillería abrió temprano."
+    },
+    "exampleSynonym": {
+      "word": "tienda de cuchillos",
+      "text": "La tienda de cuchillos abrió temprano."
+    }
+  },
+  "desguinzar": {
+    "definition": "Cortar trapos en los molinos de papel para preparar la pasta.",
+    "synonyms": [
+      "trocear trapos"
+    ],
+    "example": {
+      "word": "Desguinzar",
+      "text": "El texto habla de desguinzar trapos."
+    },
+    "exampleSynonym": {
+      "word": "trocear trapos",
+      "text": "El texto habla de trocear trapos."
+    }
+  },
+  "puya-2": {
+    "definition": "Vara larga con punta para guiar al ganado.",
+    "synonyms": [
+      "vara para guiar al ganado"
+    ],
+    "example": {
+      "word": "Puya",
+      "text": "El pastor llevaba una puya."
+    },
+    "exampleSynonym": {
+      "word": "vara para guiar al ganado",
+      "text": "El pastor llevaba una vara para guiar al ganado."
+    }
+  },
+  "salitre-2": {
+    "definition": "Nitrato natural usado en fertilizantes y otros productos.",
+    "synonyms": [
+      "nitrato natural"
+    ],
+    "example": {
+      "word": "Salitre",
+      "text": "El informe menciona el salitre."
+    },
+    "exampleSynonym": {
+      "word": "nitrato natural",
+      "text": "El informe menciona el nitrato natural."
+    }
+  },
+  "round3321-lazo-lasso": {
+    "definition": "Cuerda corrediza que sirve para atrapar animales.",
+    "synonyms": [
+      "cuerda corrediza"
+    ],
+    "example": {
+      "word": "lazo",
+      "text": "El dibujo muestra un lazo."
+    },
+    "exampleSynonym": {
+      "word": "cuerda corrediza",
+      "text": "El dibujo muestra una cuerda corrediza."
+    }
+  },
+  "padrastro-hill": {
+    "definition": "Colina desde la que se domina una plaza.",
+    "synonyms": [
+      "colina"
+    ],
+    "example": {
+      "word": "padrastro",
+      "text": "El mapa señala el padrastro."
+    },
+    "exampleSynonym": {
+      "word": "colina",
+      "text": "El mapa señala la colina."
+    }
+  },
+  "cresteria-defensa-fortificacion": {
+    "definition": "Parte alta de una fortificación.",
+    "synonyms": [
+      "parte superior"
+    ],
+    "example": {
+      "word": "crestería",
+      "text": "El dibujo muestra la crestería."
+    },
+    "exampleSynonym": {
+      "word": "parte superior",
+      "text": "El dibujo muestra la parte superior."
+    }
+  },
+  "poterna": {
+    "definition": "Puerta secundaria de una fortificación.",
+    "synonyms": [
+      "puerta secundaria"
+    ],
+    "example": {
+      "word": "Poterna",
+      "text": "El plano muestra la poterna."
+    },
+    "exampleSynonym": {
+      "word": "puerta secundaria",
+      "text": "El plano muestra la puerta secundaria."
+    }
+  },
+  "segadera": {
+    "definition": "Hoz pequeña para cortar cereales.",
+    "synonyms": [
+      "hoz pequeña"
+    ],
+    "example": {
+      "word": "Segadera",
+      "text": "El agricultor usa una segadera."
+    },
+    "exampleSynonym": {
+      "word": "hoz pequeña",
+      "text": "El agricultor usa una hoz pequeña."
+    }
+  },
+  "mojarra-3": {
+    "definition": "Cuchillo ancho y corto usado en Andalucía.",
+    "synonyms": [
+      "cuchillo corto"
+    ],
+    "example": {
+      "word": "mojarra",
+      "text": "El texto menciona una mojarra."
+    },
+    "exampleSynonym": {
+      "word": "cuchillo corto",
+      "text": "El texto menciona un cuchillo corto."
+    }
+  },
+  "tranchete": {
+    "definition": "Cuchillo curvo usado para podar y vendimiar.",
+    "synonyms": [
+      "cuchillo de poda"
+    ],
+    "example": {
+      "word": "Tranchete",
+      "text": "El agricultor guarda el tranchete."
+    },
+    "exampleSynonym": {
+      "word": "cuchillo de poda",
+      "text": "El agricultor guarda el cuchillo de poda."
+    }
+  },
+  "recazo-2": {
+    "definition": "Parte del cuchillo opuesta al filo.",
+    "synonyms": [
+      "parte roma"
+    ],
+    "example": {
+      "word": "Recazo",
+      "text": "El dibujo señala el recazo del cuchillo."
+    },
+    "exampleSynonym": {
+      "word": "parte roma",
+      "text": "El dibujo señala la parte roma del cuchillo."
+    }
+  },
+  "canivete-translated1": {
+    "definition": "Cuchillo pequeño de un solo filo.",
+    "synonyms": [
+      "navaja"
+    ],
+    "example": {
+      "word": "Cañivete",
+      "text": "El texto menciona un cañivete."
+    },
+    "exampleSynonym": {
+      "word": "navaja",
+      "text": "El texto menciona una navaja."
+    }
+  },
+  "round2722-foso-fortification": {
+    "definition": "Zanja profunda que rodea una fortaleza.",
+    "synonyms": [
+      "zanja defensiva"
+    ],
+    "example": {
+      "word": "Foso",
+      "text": "El plano muestra el foso."
+    },
+    "exampleSynonym": {
+      "word": "zanja defensiva",
+      "text": "El plano muestra la zanja defensiva."
+    }
+  },
+  "round3466-manopla-forearm": {
+    "definition": "Adorno que cubre el antebrazo en ciertos desfiles.",
+    "synonyms": [
+      "adorno del antebrazo"
+    ],
+    "example": {
+      "word": "manopla",
+      "text": "El dibujo muestra la manopla."
+    },
+    "exampleSynonym": {
+      "word": "adorno del antebrazo",
+      "text": "El dibujo muestra el adorno del antebrazo."
+    }
+  },
+  "round2416-enviscar-rouse": {
+    "definition": "Animar a alguien o a un animal a actuar con más fuerza.",
+    "synonyms": [
+      "incitar"
+    ],
+    "example": {
+      "word": "enviscar",
+      "text": "El texto habla de enviscar a alguien."
+    },
+    "exampleSynonym": {
+      "word": "incitar",
+      "text": "El texto habla de incitar a alguien."
+    }
+  },
+  "desperado": {
+    "definition": "Dicho de un delincuente, dispuesto a hacer cualquier cosa.",
+    "synonyms": [
+      "criminal temerario"
+    ],
+    "example": {
+      "word": "Desperado",
+      "text": "El relato menciona a un desperado."
+    },
+    "exampleSynonym": {
+      "word": "criminal temerario",
+      "text": "El relato menciona a un criminal temerario."
+    }
+  },
+  "round5101-restallar-intransitive": {
+    "definition": "Sonar con un chasquido fuerte y seco.",
+    "synonyms": [
+      "chasquear"
+    ],
+    "example": {
+      "word": "restallar",
+      "text": "Se oyó restallar el látigo."
+    },
+    "exampleSynonym": {
+      "word": "chasquear",
+      "text": "Se oyó chasquear el látigo."
+    }
+  },
+  "desguince": {
+    "definition": "Cuchillo de los molinos de papel para cortar trapos.",
+    "synonyms": [
+      "cuchilla de molino"
+    ],
+    "example": {
+      "word": "Desguince",
+      "text": "El museo muestra un desguince."
+    },
+    "exampleSynonym": {
+      "word": "cuchilla de molino",
+      "text": "El museo muestra una cuchilla de molino."
+    }
+  },
+  "estilete": {
+    "definition": "Punzón antiguo para escribir en tablillas.",
+    "synonyms": [
+      "punzón"
+    ],
+    "example": {
+      "word": "Estilete",
+      "text": "El museo conserva un estilete."
+    },
+    "exampleSynonym": {
+      "word": "punzón",
+      "text": "El museo conserva un punzón."
+    }
+  },
+  "surtida": {
+    "definition": "Salida inesperada de los sitiados. También es un paso oculto o una rampa para barcos pequeños.",
+    "synonyms": [
+      "salida oculta"
+    ],
+    "example": {
+      "word": "Surtida",
+      "text": "El plano señala la surtida."
+    },
+    "exampleSynonym": {
+      "word": "salida oculta",
+      "text": "El plano señala la salida oculta."
+    }
+  },
+  "espolear-punish-horse-to-obey": {
+    "definition": "Castigar al caballo para que obedezca.",
+    "synonyms": [
+      "castigar"
+    ],
+    "example": {
+      "word": "espolear",
+      "text": "El texto menciona espolear al caballo."
+    },
+    "exampleSynonym": {
+      "word": "castigar",
+      "text": "El texto menciona castigar al caballo."
+    }
+  },
+  "round5100-sobaquillo-stones": {
+    "definition": "Con el brazo separado del cuerpo al lanzar piedras.",
+    "synonyms": [
+      "con el brazo separado"
+    ],
+    "example": {
+      "word": "sobaquillo",
+      "text": "El texto dice que lanzó a sobaquillo."
+    },
+    "exampleSynonym": {
+      "word": "con el brazo separado",
+      "text": "El texto dice que lanzó con el brazo separado."
+    }
+  },
+  "round2684-fisgar-fisga": {
+    "definition": "Pescar con una fisga.",
+    "synonyms": [
+      "pescar"
+    ],
+    "example": {
+      "word": "fisgar",
+      "text": "El libro menciona fisgar."
+    },
+    "exampleSynonym": {
+      "word": "pescar",
+      "text": "El libro menciona pescar."
+    }
+  },
+  "round2374-enredar-set-nets": {
+    "definition": "Extender o preparar redes para cazar.",
+    "synonyms": [
+      "preparar las redes"
+    ],
+    "example": {
+      "word": "enredar",
+      "text": "El texto habla de enredar las redes."
+    },
+    "exampleSynonym": {
+      "word": "preparar las redes",
+      "text": "El texto habla de preparar las redes."
+    }
+  }
+}
