@@ -117,12 +117,12 @@
       "exención del impuesto"
     ],
     "example": {
-      "word": "Plusvalía",
+      "word": "Plusvalía del muerto",
       "text": "El texto menciona la plusvalía del muerto."
     },
     "exampleSynonym": {
       "word": "exención del impuesto",
-      "text": "El texto explica la exención del impuesto."
+      "text": "El texto menciona la exención del impuesto."
     }
   },
   "salmonela-2": {
@@ -648,29 +648,29 @@
   "round2416-enviscar-bird-stuck": {
     "definition": "Quedar un ave o un insecto pegado a una sustancia pegajosa.",
     "synonyms": [
-      "quedar atrapada"
+      "quedar atrapado"
     ],
     "example": {
-      "word": "enviscar",
+      "word": "enviscarse",
       "text": "El pájaro llegó a enviscarse."
     },
     "exampleSynonym": {
-      "word": "quedar atrapada",
-      "text": "El ave puede quedar atrapada."
+      "word": "quedar atrapado",
+      "text": "El pájaro llegó a quedar atrapado."
     }
   },
   "fajador": {
-    "definition": "En boxeo, persona que pelea muy cerca de su rival.",
+    "definition": "En boxeo, persona que aguanta bien los golpes.",
     "synonyms": [
-      "boxeador de ataque"
+      "boxeador resistente"
     ],
     "example": {
-      "word": "Fajador",
+      "word": "fajador",
       "text": "El entrenador llamó fajador al boxeador."
     },
     "exampleSynonym": {
-      "word": "boxeador de ataque",
-      "text": "El entrenador llamó boxeador de ataque al deportista."
+      "word": "boxeador resistente",
+      "text": "El entrenador llamó boxeador resistente al deportista."
     }
   },
   "lacerador": {
