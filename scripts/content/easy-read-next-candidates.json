@@ -145,6 +145,78 @@
       "example": "El dibujo señala el rejón.",
       "exampleSynonym": "El dibujo señala la punta del trompo.",
       "source": "Índice activo, acepción de trompo"
+    },
+    "asnilla": {
+      "definition": "Soporte de madera con varios pies. También sostiene edificios dañados.",
+      "synonyms": [
+        "soporte"
+      ],
+      "example": "El museo muestra una asnilla.",
+      "exampleSynonym": "El museo muestra un soporte.",
+      "source": "https://dle.rae.es/asnilla"
+    },
+    "asoldar": {
+      "definition": "Contratar a alguien y pagarle. Antes se usaba sobre todo para soldados.",
+      "synonyms": [
+        "asalariar"
+      ],
+      "example": "El texto antiguo usa asoldar.",
+      "exampleSynonym": "El texto antiguo usa asalariar.",
+      "source": "https://dle.rae.es/asoldar"
+    },
+    "asoldadar": {
+      "definition": "Contratar a alguien a cambio de un sueldo.",
+      "synonyms": [
+        "contratar por un sueldo"
+      ],
+      "example": "El libro menciona asoldadar a sus empleados.",
+      "exampleSynonym": "El libro menciona contratar por un sueldo a sus empleados.",
+      "source": "https://dle.rae.es/asoldar"
+    },
+    "corselete": {
+      "definition": "Prenda que ajusta el talle con cordones. También era una protección ligera del pecho.",
+      "synonyms": [
+        "prenda ajustada"
+      ],
+      "example": "El museo conserva un corselete de tela.",
+      "exampleSynonym": "El museo conserva una prenda ajustada de tela.",
+      "source": "https://dle.rae.es/corselete"
+    },
+    "aserruchar": {
+      "definition": "Cortar algo con un serrucho. Se usa en varios países de América.",
+      "synonyms": [
+        "serruchar"
+      ],
+      "example": "Van a aserruchar la tabla.",
+      "exampleSynonym": "Van a serruchar la tabla.",
+      "source": "https://dle.rae.es/aserruchar"
+    },
+    "mantaterilla": {
+      "definition": "Tela de tiras de paño usada en los aparejos de caballos. También sirve de manta.",
+      "synonyms": [
+        "tela de tiras"
+      ],
+      "example": "El museo conserva una mantaterilla.",
+      "exampleSynonym": "El museo conserva una tela de tiras.",
+      "source": "https://dle.rae.es/mantaterilla"
+    },
+    "canonera-soldier-tent-sense-1451": {
+      "definition": "Tienda de campaña usada por soldados.",
+      "synonyms": [
+        "tienda de campaña"
+      ],
+      "example": "El dibujo muestra una cañonera.",
+      "exampleSynonym": "El dibujo muestra una tienda de campaña.",
+      "source": "Índice activo, acepción de tienda de campaña"
+    },
+    "round3269-justa-tournament": {
+      "definition": "Torneo antiguo en que dos jinetes competían a caballo.",
+      "synonyms": [
+        "torneo a caballo"
+      ],
+      "example": "El relato describe una justa.",
+      "exampleSynonym": "El relato describe un torneo a caballo.",
+      "source": "Índice activo, acepción histórica de torneo"
     }
   }
 }
