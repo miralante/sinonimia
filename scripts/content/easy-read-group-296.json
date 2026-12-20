@@ -42,17 +42,17 @@
     }
   },
   "autolesivo": {
-    "definition": "Que causa daño a uno mismo.",
+    "definition": "Que causa daño a la propia persona.",
     "synonyms": [
-      "se hace daño"
+      "que daña a la persona"
     ],
     "example": {
       "word": "autolesivo",
       "text": "El informe describe un comportamiento autolesivo."
     },
     "exampleSynonym": {
-      "word": "se hace daño",
-      "text": "El informe dice que alguien se hace daño."
+      "word": "que daña a la persona",
+      "text": "El informe describe un comportamiento que daña a la persona."
     }
   },
   "burladero": {
@@ -182,13 +182,13 @@
     }
   },
   "tifoidea": {
-    "definition": "Relacionado con el tifus o la fiebre tifoidea.",
+    "definition": "Relacionado con la fiebre tifoidea.",
     "synonyms": [
       "de la fiebre tifoidea"
     ],
     "example": {
       "word": "tifoidea",
-      "text": "El texto menciona la fiebre tifoidea."
+      "text": "El texto menciona la enfermedad tifoidea."
     },
     "exampleSynonym": {
       "word": "de la fiebre tifoidea",
@@ -1150,15 +1150,15 @@
   "pedofilo-2": {
     "definition": "Relacionado con la atracción sexual hacia niños.",
     "synonyms": [
-      "de la pedofilia"
+      "relacionado con la pedofilia"
     ],
     "example": {
       "word": "pedófilo",
       "text": "El texto menciona un interés pedófilo."
     },
     "exampleSynonym": {
-      "word": "de la pedofilia",
-      "text": "El texto menciona un interés de la pedofilia."
+      "word": "relacionado con la pedofilia",
+      "text": "El texto menciona un interés relacionado con la pedofilia."
     }
   },
   "refriega-2": {

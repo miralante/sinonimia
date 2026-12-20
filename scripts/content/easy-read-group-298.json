@@ -30,15 +30,15 @@
   "atenazar": {
     "definition": "Sujetar con fuerza. También, causar mucho sufrimiento.",
     "synonyms": [
-      "sufrir"
+      "causar sufrimiento"
     ],
     "example": {
       "word": "atenazar",
-      "text": "El dolor parecía atenazarlo."
+      "text": "El miedo parecía atenazarlo."
     },
     "exampleSynonym": {
-      "word": "sufrir",
-      "text": "Parecía sufrir por el dolor."
+      "word": "causar sufrimiento",
+      "text": "El miedo parecía causar sufrimiento."
     }
   },
   "atraillar": {
@@ -716,15 +716,15 @@
   "contramanifestacion": {
     "definition": "Manifestación organizada contra otra manifestación.",
     "synonyms": [
-      "protesta opuesta"
+      "protesta contra otra protesta"
     ],
     "example": {
       "word": "contramanifestación",
       "text": "Hubo una contramanifestación en la plaza."
     },
     "exampleSynonym": {
-      "word": "protesta opuesta",
-      "text": "Hubo una protesta opuesta en la plaza."
+      "word": "protesta contra otra protesta",
+      "text": "Hubo una protesta contra otra protesta en la plaza."
     }
   },
   "condestable": {
@@ -1064,17 +1064,17 @@
     }
   },
   "ponchada-2": {
-    "definition": "En béisbol, eliminación del bateador tras tres strikes.",
+    "definition": "En béisbol, eliminación tras tres lanzamientos fallidos.",
     "synonyms": [
-      "eliminación por tres strikes"
+      "eliminación por tres fallos"
     ],
     "example": {
       "word": "ponchada",
       "text": "El marcador indica una ponchada."
     },
     "exampleSynonym": {
-      "word": "eliminación por tres strikes",
-      "text": "El marcador indica una eliminación por tres strikes."
+      "word": "eliminación por tres fallos",
+      "text": "El marcador indica una eliminación por tres fallos."
     }
   },
   "armamentistico": {
@@ -1386,17 +1386,17 @@
     }
   },
   "retentar-taurine-testing": {
-    "definition": "Probar la bravura de una res joven en tauromaquia.",
+    "definition": "Comprobar la bravura de una res joven.",
     "synonyms": [
-      "probar la bravura"
+      "comprobar la bravura"
     ],
     "example": {
       "word": "retentar",
       "text": "El texto menciona retentar una res."
     },
     "exampleSynonym": {
-      "word": "probar la bravura",
-      "text": "El texto habla de probar la bravura de una res."
+      "word": "comprobar la bravura",
+      "text": "El texto habla de comprobar la bravura de una res."
     }
   }
 }

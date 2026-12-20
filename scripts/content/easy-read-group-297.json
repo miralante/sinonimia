@@ -856,15 +856,15 @@
   "satiro-hombre-lujurioso": {
     "definition": "Hombre al que se atribuye un deseo sexual excesivo.",
     "synonyms": [
-      "hombre muy lascivo"
+      "hombre de deseo sexual excesivo"
     ],
     "example": {
       "word": "sátiro",
       "text": "El cuento llama sátiro al personaje."
     },
     "exampleSynonym": {
-      "word": "hombre muy lascivo",
-      "text": "El cuento llama hombre muy lascivo al personaje."
+      "word": "hombre de deseo sexual excesivo",
+      "text": "El cuento describe al personaje como un hombre de deseo sexual excesivo."
     }
   },
   "bujarron": {
