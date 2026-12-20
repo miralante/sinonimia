@@ -243431,9 +243431,7 @@
   },
   {
     "entry": "round3476-maquila-factory",
-    "remove": [
-      "maquiladora"
-    ],
+    "remove": [],
     "set": {
       "exampleSynonym": {
         "word": "fábrica de manufactura por encargo",
@@ -257885,9 +257883,7 @@
   },
   {
     "entry": "hide-3",
-    "remove": [
-      "aguardo"
-    ],
+    "remove": [],
     "set": {}
   },
   {

@@ -1,0 +1,1402 @@
+{
+  "monteria-2": {
+    "definition": "Reglas y técnicas para cazar animales de caza mayor.",
+    "synonyms": [
+      "caza mayor"
+    ],
+    "example": {
+      "word": "montería",
+      "text": "El libro trata de montería."
+    },
+    "exampleSynonym": {
+      "word": "caza mayor",
+      "text": "El libro trata de la caza mayor."
+    }
+  },
+  "pastilla-4": {
+    "definition": "Pieza que presiona el disco del freno para reducir la velocidad.",
+    "synonyms": [
+      "pieza del freno"
+    ],
+    "example": {
+      "word": "pastilla",
+      "text": "Cambiaron la pastilla del freno."
+    },
+    "exampleSynonym": {
+      "word": "pieza del freno",
+      "text": "Cambiaron la pieza del freno."
+    }
+  },
+  "monteador": {
+    "definition": "Persona que busca animales de caza en el monte.",
+    "synonyms": [
+      "cazador del monte"
+    ],
+    "example": {
+      "word": "monteador",
+      "text": "El monteador conocía el terreno."
+    },
+    "exampleSynonym": {
+      "word": "cazador del monte",
+      "text": "El cazador del monte conocía el terreno."
+    }
+  },
+  "oxicorte": {
+    "definition": "Técnica para cortar metales con una llama y oxígeno.",
+    "synonyms": [
+      "corte con oxígeno"
+    ],
+    "example": {
+      "word": "oxicorte",
+      "text": "El taller usa oxicorte."
+    },
+    "exampleSynonym": {
+      "word": "corte con oxígeno",
+      "text": "El taller usa corte con oxígeno."
+    }
+  },
+  "rehalero": {
+    "definition": "Persona que dirige un grupo de perros de caza.",
+    "synonyms": [
+      "guía de perros"
+    ],
+    "example": {
+      "word": "rehalero",
+      "text": "El rehalero cuidaba a los perros."
+    },
+    "exampleSynonym": {
+      "word": "guía de perros",
+      "text": "El guía de perros cuidaba a los animales."
+    }
+  },
+  "virilismo": {
+    "definition": "Aparición de rasgos físicos masculinos en una mujer.",
+    "synonyms": [
+      "rasgos masculinos"
+    ],
+    "example": {
+      "word": "virilismo",
+      "text": "El informe menciona virilismo."
+    },
+    "exampleSynonym": {
+      "word": "rasgos masculinos",
+      "text": "El informe menciona rasgos masculinos."
+    }
+  },
+  "virilizarse": {
+    "definition": "Desarrollar rasgos físicos masculinos.",
+    "synonyms": [
+      "adquirir rasgos masculinos"
+    ],
+    "example": {
+      "word": "virilizarse",
+      "text": "El informe habla de virilizarse."
+    },
+    "exampleSynonym": {
+      "word": "adquirir rasgos masculinos",
+      "text": "El informe habla de adquirir rasgos masculinos."
+    }
+  },
+  "ferretear": {
+    "definition": "Adornar, reforzar o marcar algo con hierro.",
+    "synonyms": [
+      "marcar con hierro"
+    ],
+    "example": {
+      "word": "ferretear",
+      "text": "Van a ferretear la caja."
+    },
+    "exampleSynonym": {
+      "word": "marcar con hierro",
+      "text": "Van a marcar con hierro la caja."
+    }
+  },
+  "hidrargirismo": {
+    "definition": "Intoxicación por exposición prolongada al mercurio.",
+    "synonyms": [
+      "intoxicación por mercurio"
+    ],
+    "example": {
+      "word": "hidrargirismo",
+      "text": "El informe menciona hidrargirismo."
+    },
+    "exampleSynonym": {
+      "word": "intoxicación por mercurio",
+      "text": "El informe menciona intoxicación por mercurio."
+    }
+  },
+  "hojilla": {
+    "definition": "Lámina pequeña y afilada para cortar.",
+    "synonyms": [
+      "lámina afilada"
+    ],
+    "example": {
+      "word": "hojilla",
+      "text": "La herramienta lleva una hojilla."
+    },
+    "exampleSynonym": {
+      "word": "lámina afilada",
+      "text": "La herramienta lleva una lámina afilada."
+    }
+  },
+  "maniquete": {
+    "definition": "Guante negro de tul que cubre parte del brazo y la mano.",
+    "synonyms": [
+      "guante de tul"
+    ],
+    "example": {
+      "word": "maniquete",
+      "text": "Llevaba un maniquete negro."
+    },
+    "exampleSynonym": {
+      "word": "guante de tul",
+      "text": "Llevaba un guante de tul negro."
+    }
+  },
+  "maquear": {
+    "definition": "Decorar un objeto con una pintura llamada maque.",
+    "synonyms": [
+      "pintar"
+    ],
+    "example": {
+      "word": "maquear",
+      "text": "El artista quiso maquear la caja."
+    },
+    "exampleSynonym": {
+      "word": "pintar",
+      "text": "El artista quiso pintar la caja."
+    }
+  },
+  "marranalla": {
+    "definition": "Grupo de personas de mala conducta. Es despectivo.",
+    "synonyms": [
+      "grupo de ruines"
+    ],
+    "example": {
+      "word": "marranalla",
+      "text": "El relato menciona a la marranalla."
+    },
+    "exampleSynonym": {
+      "word": "grupo de ruines",
+      "text": "El relato menciona a un grupo de ruines."
+    }
+  },
+  "matonismo": {
+    "definition": "Conducta de quien impone su voluntad mediante amenazas.",
+    "synonyms": [
+      "intimidación"
+    ],
+    "example": {
+      "word": "matonismo",
+      "text": "Denunció el matonismo del grupo."
+    },
+    "exampleSynonym": {
+      "word": "intimidación",
+      "text": "Denunció la intimidación del grupo."
+    }
+  },
+  "melona": {
+    "definition": "Mujer a quien se llama torpe. Es un insulto informal.",
+    "synonyms": [
+      "mujer torpe"
+    ],
+    "example": {
+      "word": "melona",
+      "text": "El personaje la llamó melona."
+    },
+    "exampleSynonym": {
+      "word": "mujer torpe",
+      "text": "El personaje la llamó mujer torpe."
+    }
+  },
+  "menudillo": {
+    "definition": "Articulación de la pata del caballo situada sobre la cuartilla.",
+    "synonyms": [
+      "articulación de la pata"
+    ],
+    "example": {
+      "word": "menudillo",
+      "text": "El veterinario miró el menudillo."
+    },
+    "exampleSynonym": {
+      "word": "articulación de la pata",
+      "text": "El veterinario miró la articulación de la pata."
+    }
+  },
+  "microcopia": {
+    "definition": "Copia fotográfica tan pequeña que hay que ampliarla.",
+    "synonyms": [
+      "copia reducida"
+    ],
+    "example": {
+      "word": "microcopia",
+      "text": "Consultó una microcopia del documento."
+    },
+    "exampleSynonym": {
+      "word": "copia reducida",
+      "text": "Consultó una copia reducida del documento."
+    }
+  },
+  "monoclonal": {
+    "definition": "Que procede de copias de una misma célula.",
+    "synonyms": [
+      "de un solo clon"
+    ],
+    "example": {
+      "word": "monoclonal",
+      "text": "El informe menciona un anticuerpo monoclonal."
+    },
+    "exampleSynonym": {
+      "word": "de un solo clon",
+      "text": "El informe menciona un anticuerpo de un solo clon."
+    }
+  },
+  "pentametro": {
+    "definition": "Verso antiguo formado por cinco unidades de ritmo.",
+    "synonyms": [
+      "verso de cinco pies"
+    ],
+    "example": {
+      "word": "pentámetro",
+      "text": "Leyó un pentámetro."
+    },
+    "exampleSynonym": {
+      "word": "verso de cinco pies",
+      "text": "Leyó un verso de cinco pies."
+    }
+  },
+  "penazo": {
+    "definition": "Persona o cosa que aburre mucho. Es informal.",
+    "synonyms": [
+      "cosa aburrida"
+    ],
+    "example": {
+      "word": "penazo",
+      "text": "El curso fue un penazo."
+    },
+    "exampleSynonym": {
+      "word": "cosa aburrida",
+      "text": "El curso fue una cosa aburrida."
+    }
+  },
+  "peptona": {
+    "definition": "Sustancia que se forma al descomponer proteínas parcialmente.",
+    "synonyms": [
+      "producto de proteínas"
+    ],
+    "example": {
+      "word": "peptona",
+      "text": "El texto menciona la peptona."
+    },
+    "exampleSynonym": {
+      "word": "producto de proteínas",
+      "text": "El texto menciona un producto de proteínas."
+    }
+  },
+  "periantio": {
+    "definition": "Hojas que rodean las partes centrales de una flor.",
+    "synonyms": [
+      "envoltura de la flor"
+    ],
+    "example": {
+      "word": "periantio",
+      "text": "Señaló el periantio en la flor."
+    },
+    "exampleSynonym": {
+      "word": "envoltura de la flor",
+      "text": "Señaló la envoltura de la flor."
+    }
+  },
+  "pericopa": {
+    "definition": "Parte de la Biblia que se lee en un acto religioso.",
+    "synonyms": [
+      "lectura bíblica"
+    ],
+    "example": {
+      "word": "perícopa",
+      "text": "Leyó la perícopa del día."
+    },
+    "exampleSynonym": {
+      "word": "lectura bíblica",
+      "text": "Leyó la lectura bíblica del día."
+    }
+  },
+  "pericraneo": {
+    "definition": "Membrana que cubre por fuera los huesos del cráneo.",
+    "synonyms": [
+      "membrana del cráneo"
+    ],
+    "example": {
+      "word": "pericráneo",
+      "text": "El dibujo muestra el pericráneo."
+    },
+    "exampleSynonym": {
+      "word": "membrana del cráneo",
+      "text": "El dibujo muestra la membrana del cráneo."
+    }
+  },
+  "perillo": {
+    "definition": "Panecillo dulce muy pequeño con picos alrededor.",
+    "synonyms": [
+      "panecillo dulce"
+    ],
+    "example": {
+      "word": "perillo",
+      "text": "Compró un perillo."
+    },
+    "exampleSynonym": {
+      "word": "panecillo dulce",
+      "text": "Compró un panecillo dulce."
+    }
+  },
+  "periodizar": {
+    "definition": "Dividir un proceso en etapas.",
+    "synonyms": [
+      "dividir en etapas"
+    ],
+    "example": {
+      "word": "periodizar",
+      "text": "Decidieron periodizar la historia."
+    },
+    "exampleSynonym": {
+      "word": "dividir en etapas",
+      "text": "Decidieron dividir en etapas la historia."
+    }
+  },
+  "peripato": {
+    "definition": "Escuela de filosofía fundada por Aristóteles.",
+    "synonyms": [
+      "escuela filosófica"
+    ],
+    "example": {
+      "word": "peripato",
+      "text": "Estudió el peripato."
+    },
+    "exampleSynonym": {
+      "word": "escuela filosófica",
+      "text": "Estudió esa escuela filosófica."
+    }
+  },
+  "perisodactilo": {
+    "definition": "Mamífero con un número impar de dedos en las pezuñas.",
+    "synonyms": [
+      "mamífero de dedos impares"
+    ],
+    "example": {
+      "word": "perisodáctilo",
+      "text": "El caballo es un perisodáctilo."
+    },
+    "exampleSynonym": {
+      "word": "mamífero de dedos impares",
+      "text": "El caballo es un mamífero de dedos impares."
+    }
+  },
+  "perisologia": {
+    "definition": "Repetición innecesaria de palabras o ideas parecidas.",
+    "synonyms": [
+      "repetición innecesaria"
+    ],
+    "example": {
+      "word": "perisología",
+      "text": "El editor señaló la perisología."
+    },
+    "exampleSynonym": {
+      "word": "repetición innecesaria",
+      "text": "El editor señaló la repetición innecesaria."
+    }
+  },
+  "destrizar-2": {
+    "definition": "Consumirse de enojo. Es una palabra poco usada.",
+    "synonyms": [
+      "consumirse de enojo"
+    ],
+    "example": {
+      "word": "destrizar",
+      "text": "Se puso a destrizarse de enojo."
+    },
+    "exampleSynonym": {
+      "word": "consumirse de enojo",
+      "text": "Se puso a consumirse de enojo."
+    }
+  },
+  "desvenar-4": {
+    "definition": "Doblar hacia arriba las piezas del freno de un caballo.",
+    "synonyms": [
+      "doblar hacia arriba"
+    ],
+    "example": {
+      "word": "desvenar",
+      "text": "El jinete mandó desvenar el freno."
+    },
+    "exampleSynonym": {
+      "word": "doblar hacia arriba",
+      "text": "El jinete mandó doblar hacia arriba el freno."
+    }
+  },
+  "detonar-3": {
+    "definition": "Producir un ruido fuerte parecido a un trueno.",
+    "synonyms": [
+      "retumbar"
+    ],
+    "example": {
+      "word": "detonar",
+      "text": "Se oyó detonar el cielo."
+    },
+    "exampleSynonym": {
+      "word": "retumbar",
+      "text": "Se oyó retumbar el cielo."
+    }
+  },
+  "diamante-3": {
+    "definition": "Lámpara de petróleo con un reflector que se usaba en minas.",
+    "synonyms": [
+      "lámpara de mina"
+    ],
+    "example": {
+      "word": "diamante",
+      "text": "El museo conserva un diamante."
+    },
+    "exampleSynonym": {
+      "word": "lámpara de mina",
+      "text": "El museo conserva una lámpara de mina."
+    }
+  },
+  "hide-3": {
+    "definition": "Refugio disimulado desde donde se observan animales.",
+    "synonyms": [
+      "refugio de observación"
+    ],
+    "example": {
+      "word": "escondite",
+      "text": "Se sentó en el escondite."
+    },
+    "exampleSynonym": {
+      "word": "refugio de observación",
+      "text": "Se sentó en el refugio de observación."
+    }
+  },
+  "dimisorias-2": {
+    "definition": "En «dar dimisorias», despedir a alguien con desagrado.",
+    "synonyms": [
+      "despedir"
+    ],
+    "example": {
+      "word": "dar dimisorias",
+      "text": "Decidió dar dimisorias al empleado."
+    },
+    "exampleSynonym": {
+      "word": "despedir",
+      "text": "Decidió despedirlo."
+    }
+  },
+  "te-veo-mensaje": {
+    "definition": "Mensaje que confirma que ves a alguien.",
+    "synonyms": [
+      "mensaje de confirmación"
+    ],
+    "example": {
+      "word": "te veo",
+      "text": "Mandó un «te veo» desde la ventana."
+    },
+    "exampleSynonym": {
+      "word": "mensaje de confirmación",
+      "text": "Mandó un mensaje de confirmación desde la ventana."
+    }
+  },
+  "idle-engine-es": {
+    "definition": "Se dice del motor que funciona despacio con el vehículo parado.",
+    "synonyms": [
+      "al mínimo"
+    ],
+    "example": {
+      "word": "al ralentí",
+      "text": "El motor está al ralentí."
+    },
+    "exampleSynonym": {
+      "word": "al mínimo",
+      "text": "El motor funciona al mínimo."
+    }
+  },
+  "elegia-clasica": {
+    "definition": "En la poesía griega y latina, poema escrito en versos elegíacos.",
+    "synonyms": [
+      "poema elegíaco"
+    ],
+    "example": {
+      "word": "elegía",
+      "text": "Leyó una elegía griega."
+    },
+    "exampleSynonym": {
+      "word": "poema elegíaco",
+      "text": "Leyó un poema elegíaco griego."
+    }
+  },
+  "golfo-mar": {
+    "definition": "Toda la extensión del mar.",
+    "synonyms": [
+      "mar"
+    ],
+    "example": {
+      "word": "golfo",
+      "text": "El poema menciona el golfo del mar."
+    },
+    "exampleSynonym": {
+      "word": "mar",
+      "text": "El poema menciona el mar."
+    }
+  },
+  "golletazo-2": {
+    "definition": "Final brusco y desordenado de un asunto difícil.",
+    "synonyms": [
+      "final brusco"
+    ],
+    "example": {
+      "word": "golletazo",
+      "text": "El negocio terminó en un golletazo."
+    },
+    "exampleSynonym": {
+      "word": "final brusco",
+      "text": "El negocio tuvo un final brusco."
+    }
+  },
+  "potencial-fisica": {
+    "definition": "Valor que describe cómo actúa una fuerza en un punto.",
+    "synonyms": [
+      "potencial de fuerza"
+    ],
+    "example": {
+      "word": "potencial",
+      "text": "Calculó el potencial en ese punto."
+    },
+    "exampleSynonym": {
+      "word": "potencial de fuerza",
+      "text": "Calculó el potencial de fuerza en ese punto."
+    }
+  },
+  "primado-2": {
+    "definition": "Arzobispo que ocupa el rango principal en un territorio.",
+    "synonyms": [
+      "arzobispo principal"
+    ],
+    "example": {
+      "word": "primado",
+      "text": "El primado presidió la ceremonia."
+    },
+    "exampleSynonym": {
+      "word": "arzobispo principal",
+      "text": "El arzobispo principal presidió la ceremonia."
+    }
+  },
+  "procurador-3": {
+    "definition": "Persona u órgano que defiende el interés público ante un tribunal.",
+    "synonyms": [
+      "representante del interés público"
+    ],
+    "example": {
+      "word": "procurador",
+      "text": "El procurador intervino en el juicio."
+    },
+    "exampleSynonym": {
+      "word": "representante del interés público",
+      "text": "El representante del interés público intervino en el juicio."
+    }
+  },
+  "prodigar-4": {
+    "definition": "Aparecer o mostrarse con poca frecuencia en público.",
+    "synonyms": [
+      "dejarse ver"
+    ],
+    "example": {
+      "word": "prodigar",
+      "text": "No suele prodigarse en público."
+    },
+    "exampleSynonym": {
+      "word": "dejarse ver",
+      "text": "No suele dejarse ver en público."
+    }
+  },
+  "propasar-2": {
+    "definition": "Faltar al respeto a una mujer con una conducta invasiva.",
+    "synonyms": [
+      "faltar al respeto"
+    ],
+    "example": {
+      "word": "propasar",
+      "text": "El relato cuenta que quiso propasarse."
+    },
+    "exampleSynonym": {
+      "word": "faltar al respeto",
+      "text": "El relato cuenta que quiso faltar al respeto a la mujer."
+    }
+  },
+  "propulsar-2": {
+    "definition": "Apartar o rechazar a alguien o algo.",
+    "synonyms": [
+      "rechazar"
+    ],
+    "example": {
+      "word": "propulsar",
+      "text": "Quiso propulsar la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "rechazar",
+      "text": "Quiso rechazar la propuesta."
+    }
+  },
+  "psiquis-2": {
+    "definition": "Parte espiritual de una persona, según algunas ideas filosóficas.",
+    "synonyms": [
+      "alma"
+    ],
+    "example": {
+      "word": "psiquis",
+      "text": "El autor habla de la psiquis."
+    },
+    "exampleSynonym": {
+      "word": "alma",
+      "text": "El autor habla del alma."
+    }
+  },
+  "ptolemaico-2": {
+    "definition": "Relacionado con la familia de reyes macedonios que gobernó Egipto.",
+    "synonyms": [
+      "de los Ptolomeos"
+    ],
+    "example": {
+      "word": "ptolemaico",
+      "text": "Estudiaron el periodo ptolemaico."
+    },
+    "exampleSynonym": {
+      "word": "de los Ptolomeos",
+      "text": "Estudiaron el periodo de los Ptolomeos."
+    }
+  },
+  "pugil-2": {
+    "definition": "Luchador que peleaba con los puños en la antigua Roma.",
+    "synonyms": [
+      "luchador de puños"
+    ],
+    "example": {
+      "word": "púgil",
+      "text": "El relieve muestra un púgil."
+    },
+    "exampleSynonym": {
+      "word": "luchador de puños",
+      "text": "El relieve muestra un luchador de puños."
+    }
+  },
+  "round2986-hidrogeno-gas": {
+    "definition": "Gas sin color ni olor que arde con facilidad.",
+    "synonyms": [
+      "gas ligero"
+    ],
+    "example": {
+      "word": "hidrógeno",
+      "text": "El hidrógeno es muy ligero."
+    },
+    "exampleSynonym": {
+      "word": "gas ligero",
+      "text": "Este gas ligero no tiene color."
+    }
+  },
+  "round3059-triasico-period": {
+    "definition": "Primer periodo de la era mesozoica.",
+    "synonyms": [
+      "periodo mesozoico"
+    ],
+    "example": {
+      "word": "triásico",
+      "text": "El libro describe el triásico."
+    },
+    "exampleSynonym": {
+      "word": "periodo mesozoico",
+      "text": "El libro describe ese periodo mesozoico."
+    }
+  },
+  "round3075-improperio-liturgia": {
+    "definition": "Versos que se cantan el Viernes Santo en un acto religioso.",
+    "synonyms": [
+      "cantos del Viernes Santo"
+    ],
+    "example": {
+      "word": "improperio",
+      "text": "La iglesia cantó los improperios."
+    },
+    "exampleSynonym": {
+      "word": "cantos del Viernes Santo",
+      "text": "La iglesia entonó los cantos del Viernes Santo."
+    }
+  },
+  "round3088-incidencia-epidemiology": {
+    "definition": "Proporción de casos nuevos de una enfermedad en un periodo.",
+    "synonyms": [
+      "proporción de casos nuevos"
+    ],
+    "example": {
+      "word": "incidencia",
+      "text": "El informe calcula la incidencia."
+    },
+    "exampleSynonym": {
+      "word": "proporción de casos nuevos",
+      "text": "El informe calcula la proporción de casos nuevos."
+    }
+  },
+  "round3387-lona-ring": {
+    "definition": "Suelo de tela del espacio donde se boxea.",
+    "synonyms": [
+      "suelo del cuadrilátero"
+    ],
+    "example": {
+      "word": "lona",
+      "text": "El boxeador cayó a la lona."
+    },
+    "exampleSynonym": {
+      "word": "suelo del cuadrilátero",
+      "text": "El boxeador cayó al suelo del cuadrilátero."
+    }
+  },
+  "round3437-malcontento-rebel": {
+    "definition": "Persona rebelde que altera el orden público.",
+    "synonyms": [
+      "rebelde"
+    ],
+    "example": {
+      "word": "malcontento",
+      "text": "El relato menciona a un malcontento."
+    },
+    "exampleSynonym": {
+      "word": "rebelde",
+      "text": "El relato menciona a un rebelde."
+    }
+  },
+  "round3464-maniquete-harvest": {
+    "definition": "Guante que protege la mano al cortar la mies.",
+    "synonyms": [
+      "guante de protección"
+    ],
+    "example": {
+      "word": "maniquete",
+      "text": "El trabajador llevaba un maniquete."
+    },
+    "exampleSynonym": {
+      "word": "guante de protección",
+      "text": "El trabajador llevaba un guante de protección."
+    }
+  },
+  "round3471-manto-surface": {
+    "definition": "Capa de material que cubre una superficie.",
+    "synonyms": [
+      "capa"
+    ],
+    "example": {
+      "word": "manto",
+      "text": "Un manto de nieve cubría el campo."
+    },
+    "exampleSynonym": {
+      "word": "capa",
+      "text": "Una capa de nieve cubría el campo."
+    }
+  },
+  "round3471-manton-wrap": {
+    "definition": "Tela grande que se pone sobre los hombros para abrigarse.",
+    "synonyms": [
+      "prenda de abrigo"
+    ],
+    "example": {
+      "word": "mantón",
+      "text": "Se puso un mantón azul."
+    },
+    "exampleSynonym": {
+      "word": "prenda de abrigo",
+      "text": "Se puso una prenda de abrigo azul."
+    }
+  },
+  "round3472-manualidad-school": {
+    "definition": "Trabajo que se hace con las manos en clase.",
+    "synonyms": [
+      "trabajo manual"
+    ],
+    "example": {
+      "word": "manualidad",
+      "text": "Hizo una manualidad en clase."
+    },
+    "exampleSynonym": {
+      "word": "trabajo manual",
+      "text": "Hizo un trabajo manual en clase."
+    }
+  },
+  "round3472-manubrio-crank": {
+    "definition": "Manivela que hace girar una rueda o una máquina.",
+    "synonyms": [
+      "manivela"
+    ],
+    "example": {
+      "word": "manubrio",
+      "text": "Giró el manubrio de la máquina."
+    },
+    "exampleSynonym": {
+      "word": "manivela",
+      "text": "Giró la manivela de la máquina."
+    }
+  },
+  "round3472-manubrio-handlebar": {
+    "definition": "Barra con la que se dirige una bicicleta.",
+    "synonyms": [
+      "manillar"
+    ],
+    "example": {
+      "word": "manubrio",
+      "text": "Sujetó el manubrio de la bicicleta."
+    },
+    "exampleSynonym": {
+      "word": "manillar",
+      "text": "Sujetó el manillar de la bicicleta."
+    }
+  },
+  "round3473-manuscrito-original": {
+    "definition": "Texto original preparado para publicarse.",
+    "synonyms": [
+      "texto original"
+    ],
+    "example": {
+      "word": "manuscrito",
+      "text": "El editor leyó el manuscrito."
+    },
+    "exampleSynonym": {
+      "word": "texto original",
+      "text": "El editor leyó el texto original."
+    }
+  },
+  "round3473-manutencion-logistics": {
+    "definition": "Trabajo de guardar, mover y suministrar mercancías.",
+    "synonyms": [
+      "manejo de mercancías"
+    ],
+    "example": {
+      "word": "manutención",
+      "text": "La manutención requiere espacio."
+    },
+    "exampleSynonym": {
+      "word": "manejo de mercancías",
+      "text": "El manejo de mercancías requiere espacio."
+    }
+  },
+  "round3474-mananita-garment": {
+    "definition": "Prenda ligera que cubre los hombros en la cama.",
+    "synonyms": [
+      "capa ligera"
+    ],
+    "example": {
+      "word": "mañanita",
+      "text": "Se puso la mañanita al levantarse."
+    },
+    "exampleSynonym": {
+      "word": "capa ligera",
+      "text": "Se puso la capa ligera al levantarse."
+    }
+  },
+  "round3476-maqueta-music-demo": {
+    "definition": "Grabación de prueba de una canción o varias.",
+    "synonyms": [
+      "grabación de prueba"
+    ],
+    "example": {
+      "word": "maqueta",
+      "text": "La banda preparó una maqueta."
+    },
+    "exampleSynonym": {
+      "word": "grabación de prueba",
+      "text": "La banda preparó una grabación de prueba."
+    }
+  },
+  "round3476-maquila-factory": {
+    "definition": "Fábrica que produce mercancías por encargo.",
+    "synonyms": [
+      "fábrica de producción"
+    ],
+    "example": {
+      "word": "maquila",
+      "text": "Trabaja en una maquila textil."
+    },
+    "exampleSynonym": {
+      "word": "fábrica de producción",
+      "text": "Trabaja en una fábrica de producción textil."
+    }
+  },
+  "round3476-maquilero-owner": {
+    "definition": "Dueño de una fábrica que produce por encargo.",
+    "synonyms": [
+      "dueño de fábrica"
+    ],
+    "example": {
+      "word": "maquilero",
+      "text": "El maquilero visitó la fábrica."
+    },
+    "exampleSynonym": {
+      "word": "dueño de fábrica",
+      "text": "El dueño de fábrica visitó las instalaciones."
+    }
+  },
+  "round3477-maquinar-metalwork": {
+    "definition": "Trabajar una pieza con una máquina para darle forma.",
+    "synonyms": [
+      "dar forma a máquina"
+    ],
+    "example": {
+      "word": "maquinar",
+      "text": "Van a maquinar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "dar forma a máquina",
+      "text": "Van a dar forma a máquina a la pieza."
+    }
+  },
+  "round3478-marabunta-crowd": {
+    "definition": "Grupo muy numeroso y alborotado de personas.",
+    "synonyms": [
+      "multitud"
+    ],
+    "example": {
+      "word": "marabunta",
+      "text": "Una marabunta llenó la plaza."
+    },
+    "exampleSynonym": {
+      "word": "multitud",
+      "text": "Una multitud llenó la plaza."
+    }
+  },
+  "round3478-maranar-affairs": {
+    "definition": "Complicar un asunto hasta hacerlo confuso.",
+    "synonyms": [
+      "enredar"
+    ],
+    "example": {
+      "word": "marañar",
+      "text": "Sus palabras pueden marañar el asunto."
+    },
+    "exampleSynonym": {
+      "word": "enredar",
+      "text": "Sus palabras pueden enredar el asunto."
+    }
+  },
+  "round3479-marasmo-medical": {
+    "definition": "Pérdida extrema de peso y fuerza por falta de alimento.",
+    "synonyms": [
+      "desnutrición extrema"
+    ],
+    "example": {
+      "word": "marasmo",
+      "text": "El informe señaló un marasmo."
+    },
+    "exampleSynonym": {
+      "word": "desnutrición extrema",
+      "text": "El informe señaló una desnutrición extrema."
+    }
+  },
+  "round3479-maravedi-tribute": {
+    "definition": "Impuesto antiguo que se pagaba al rey.",
+    "synonyms": [
+      "impuesto antiguo"
+    ],
+    "example": {
+      "word": "maravedí",
+      "text": "El rey cobraba el maravedí."
+    },
+    "exampleSynonym": {
+      "word": "impuesto antiguo",
+      "text": "El rey cobraba el impuesto antiguo."
+    }
+  },
+  "round3480-marcear-weather": {
+    "definition": "Hacer un tiempo parecido al habitual de marzo.",
+    "synonyms": [
+      "hacer tiempo de marzo"
+    ],
+    "example": {
+      "word": "marcear",
+      "text": "Hoy parece marcear en el valle."
+    },
+    "exampleSynonym": {
+      "word": "hacer tiempo de marzo",
+      "text": "El valle suele hacer tiempo de marzo en estas fechas."
+    }
+  },
+  "round3488-marinar-crew": {
+    "definition": "Equipar un barco con una tripulación nueva.",
+    "synonyms": [
+      "dotar de tripulación"
+    ],
+    "example": {
+      "word": "marinar",
+      "text": "Van a marinar el barco."
+    },
+    "exampleSynonym": {
+      "word": "dotar de tripulación",
+      "text": "Van a dotar de tripulación al barco."
+    }
+  },
+  "round3489-mariposa-oil-wick": {
+    "definition": "Mecha pequeña que flota en aceite para dar luz.",
+    "synonyms": [
+      "mecha flotante"
+    ],
+    "example": {
+      "word": "mariposa",
+      "text": "La mariposa daba luz en el vaso."
+    },
+    "exampleSynonym": {
+      "word": "mecha flotante",
+      "text": "La mecha flotante daba luz en el vaso."
+    }
+  },
+  "round3489-mariposa-valve": {
+    "definition": "Placa que regula el paso de líquido o gas por un tubo.",
+    "synonyms": [
+      "placa reguladora"
+    ],
+    "example": {
+      "word": "mariposa",
+      "text": "La mariposa regula el paso del aire."
+    },
+    "exampleSynonym": {
+      "word": "placa reguladora",
+      "text": "La placa reguladora controla el paso del aire."
+    }
+  },
+  "round3489-mariposon-euphemism": {
+    "definition": "Palabra usada para llamar gay a un hombre. Puede ser ofensiva.",
+    "synonyms": [
+      "término ofensivo"
+    ],
+    "example": {
+      "word": "mariposón",
+      "text": "El texto cita la palabra mariposón."
+    },
+    "exampleSynonym": {
+      "word": "término ofensivo",
+      "text": "El texto cita el término ofensivo."
+    }
+  },
+  "round3489-mariscal-ancient-official": {
+    "definition": "Antiguo funcionario de alto rango con tareas judiciales o económicas.",
+    "synonyms": [
+      "funcionario antiguo"
+    ],
+    "example": {
+      "word": "mariscal",
+      "text": "El mariscal resolvió el asunto."
+    },
+    "exampleSynonym": {
+      "word": "funcionario antiguo",
+      "text": "El funcionario antiguo resolvió el asunto."
+    }
+  },
+  "round3491-marjal-measure": {
+    "definition": "Medida antigua de terreno equivalente a 525 metros cuadrados.",
+    "synonyms": [
+      "medida antigua"
+    ],
+    "example": {
+      "word": "marjal",
+      "text": "El terreno medía un marjal."
+    },
+    "exampleSynonym": {
+      "word": "medida antigua",
+      "text": "El marjal era una medida antigua."
+    }
+  },
+  "round3493-marques-historic-lord": {
+    "definition": "Antiguo señor de una tierra situada en la frontera de un reino.",
+    "synonyms": [
+      "señor de frontera"
+    ],
+    "example": {
+      "word": "marqués",
+      "text": "El marqués gobernaba aquellas tierras."
+    },
+    "exampleSynonym": {
+      "word": "señor de frontera",
+      "text": "El señor de frontera gobernaba aquellas tierras."
+    }
+  },
+  "round3495-marro-stick": {
+    "definition": "Palo usado para jugar a la tala.",
+    "synonyms": [
+      "palo de juego"
+    ],
+    "example": {
+      "word": "marro",
+      "text": "Cogió el marro para jugar."
+    },
+    "exampleSynonym": {
+      "word": "palo de juego",
+      "text": "Cogió el palo de juego para jugar."
+    }
+  },
+  "round3501-mascar-clumsy": {
+    "definition": "Masticar la comida con poca habilidad.",
+    "synonyms": [
+      "masticar torpemente"
+    ],
+    "example": {
+      "word": "mascar",
+      "text": "Le costaba mascar la comida."
+    },
+    "exampleSynonym": {
+      "word": "masticar torpemente",
+      "text": "Le costaba masticar torpemente la comida."
+    }
+  },
+  "round3504-masoquismo-general": {
+    "definition": "Gusto por recibir dolor o humillaciones.",
+    "synonyms": [
+      "gusto por el dolor"
+    ],
+    "example": {
+      "word": "masoquismo",
+      "text": "El libro analiza el masoquismo."
+    },
+    "exampleSynonym": {
+      "word": "gusto por el dolor",
+      "text": "El libro analiza el gusto por el dolor."
+    }
+  },
+  "round3505-master-degree": {
+    "definition": "Título que se obtiene tras ciertos estudios de posgrado.",
+    "synonyms": [
+      "título de posgrado"
+    ],
+    "example": {
+      "word": "máster",
+      "text": "Consiguió un máster en historia."
+    },
+    "exampleSynonym": {
+      "word": "título de posgrado",
+      "text": "Consiguió un título de posgrado en historia."
+    }
+  },
+  "round3528-mediatizar-political": {
+    "definition": "Pasar la autoridad a otro Estado sin perder la independencia formal.",
+    "synonyms": [
+      "ceder autoridad"
+    ],
+    "example": {
+      "word": "mediatizar",
+      "text": "El acuerdo permitió mediatizar el territorio."
+    },
+    "exampleSynonym": {
+      "word": "ceder autoridad",
+      "text": "El acuerdo permitió ceder autoridad sobre el territorio."
+    }
+  },
+  "dialectica": {
+    "definition": "Forma de dialogar y discutir ideas con argumentos.",
+    "synonyms": [
+      "discusión con argumentos"
+    ],
+    "example": {
+      "word": "dialéctica",
+      "text": "Estudió la dialéctica."
+    },
+    "exampleSynonym": {
+      "word": "discusión con argumentos",
+      "text": "Estudió la discusión con argumentos."
+    }
+  },
+  "dialogismo": {
+    "definition": "Forma de hablar que imita una conversación.",
+    "synonyms": [
+      "conversación fingida"
+    ],
+    "example": {
+      "word": "dialogismo",
+      "text": "El poema usa el dialogismo."
+    },
+    "exampleSynonym": {
+      "word": "conversación fingida",
+      "text": "El poema usa una conversación fingida."
+    }
+  },
+  "diaporama": {
+    "definition": "Serie de imágenes que se muestran al ritmo de un sonido.",
+    "synonyms": [
+      "presentación de imágenes"
+    ],
+    "example": {
+      "word": "diaporama",
+      "text": "Prepararon un diaporama."
+    },
+    "exampleSynonym": {
+      "word": "presentación de imágenes",
+      "text": "Prepararon una presentación de imágenes."
+    }
+  },
+  "edil": {
+    "definition": "Persona elegida para formar parte del gobierno de un municipio.",
+    "synonyms": [
+      "miembro del ayuntamiento"
+    ],
+    "example": {
+      "word": "edil",
+      "text": "El edil asistió a la reunión."
+    },
+    "exampleSynonym": {
+      "word": "miembro del ayuntamiento",
+      "text": "El miembro del ayuntamiento asistió a la reunión."
+    }
+  },
+  "empanado": {
+    "definition": "Cubierto de pan rallado antes de cocinarse. En España, también significa distraído.",
+    "synonyms": [
+      "cubierto de pan rallado"
+    ],
+    "example": {
+      "word": "empanado",
+      "text": "Sirvió el pescado empanado."
+    },
+    "exampleSynonym": {
+      "word": "cubierto de pan rallado",
+      "text": "Sirvió el pescado cubierto de pan rallado."
+    }
+  },
+  "emparrado": {
+    "definition": "Cubierta de plantas de uva sobre una estructura. También puede ser un peinado que oculta la calvicie.",
+    "synonyms": [
+      "cubierta de parras"
+    ],
+    "example": {
+      "word": "emparrado",
+      "text": "Comimos bajo el emparrado."
+    },
+    "exampleSynonym": {
+      "word": "cubierta de parras",
+      "text": "Comimos bajo la cubierta de parras."
+    }
+  },
+  "empedernir": {
+    "definition": "Hacer que algo se vuelva muy duro. También significa hacer que una costumbre se arraigue mucho.",
+    "synonyms": [
+      "endurecer"
+    ],
+    "example": {
+      "word": "empedernir",
+      "text": "El frío puede empedernir la tierra."
+    },
+    "exampleSynonym": {
+      "word": "endurecer",
+      "text": "El frío puede endurecer la tierra."
+    }
+  },
+  "sexenal-que-ocurre-cada-seis-anos": {
+    "definition": "Que ocurre cada seis años.",
+    "synonyms": [
+      "que ocurre cada seis años"
+    ],
+    "example": {
+      "word": "sexenal",
+      "text": "Es una reunión sexenal."
+    },
+    "exampleSynonym": {
+      "word": "que ocurre cada seis años",
+      "text": "Es una reunión que ocurre cada seis años."
+    }
+  },
+  "sextillo-estrofa-de-seis-versos": {
+    "definition": "Estrofa que tiene seis versos.",
+    "synonyms": [
+      "estrofa de seis versos"
+    ],
+    "example": {
+      "word": "sextillo",
+      "text": "El poema incluye un sextillo."
+    },
+    "exampleSynonym": {
+      "word": "estrofa de seis versos",
+      "text": "El poema incluye una estrofa de seis versos."
+    }
+  },
+  "companero-pareja": {
+    "definition": "Persona con quien se comparte una relación afectiva o la vida.",
+    "synonyms": [
+      "pareja"
+    ],
+    "example": {
+      "word": "compañero",
+      "text": "Viajó con su compañero."
+    },
+    "exampleSynonym": {
+      "word": "pareja",
+      "text": "Viajó con su pareja."
+    }
+  },
+  "ventear-indagar": {
+    "definition": "Preguntar o investigar para averiguar algo.",
+    "synonyms": [
+      "averiguar"
+    ],
+    "example": {
+      "word": "ventear",
+      "text": "Salió a ventear la noticia."
+    },
+    "exampleSynonym": {
+      "word": "averiguar",
+      "text": "Salió a averiguar la noticia."
+    }
+  },
+  "titubear-perder-el-equilibrio": {
+    "definition": "Perder el equilibrio por un momento al moverse.",
+    "synonyms": [
+      "tambalearse"
+    ],
+    "example": {
+      "word": "titubear",
+      "text": "Empezó a titubear al andar."
+    },
+    "exampleSynonym": {
+      "word": "tambalearse",
+      "text": "Empezó a tambalearse al andar."
+    }
+  },
+  "somnifero-medicamento-para-dormir": {
+    "definition": "Medicamento que ayuda a dormir.",
+    "synonyms": [
+      "medicamento para dormir"
+    ],
+    "example": {
+      "word": "somnífero",
+      "text": "El médico le indicó un somnífero."
+    },
+    "exampleSynonym": {
+      "word": "medicamento para dormir",
+      "text": "El médico le indicó un medicamento para dormir."
+    }
+  },
+  "trasmano-fuera-del-alcance": {
+    "definition": "En «a trasmano», fuera del alcance de la mano.",
+    "synonyms": [
+      "fuera del alcance"
+    ],
+    "example": {
+      "word": "trasmano",
+      "text": "El vaso quedó a trasmano."
+    },
+    "exampleSynonym": {
+      "word": "fuera del alcance",
+      "text": "El vaso quedó fuera del alcance de la mano."
+    }
+  },
+  "asomo-sospecha": {
+    "definition": "Sospecha de que algo puede estar pasando.",
+    "synonyms": [
+      "sospecha"
+    ],
+    "example": {
+      "word": "asomo",
+      "text": "Tenía un asomo de duda."
+    },
+    "exampleSynonym": {
+      "word": "sospecha",
+      "text": "Tenía una sospecha."
+    }
+  }
+}
