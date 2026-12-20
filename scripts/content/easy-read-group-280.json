@@ -1,0 +1,1402 @@
+{
+  "perlita": {
+    "definition": "Vidrio volcánico ligero que se expande al calentarse.",
+    "synonyms": [
+      "vidrio volcánico expandido"
+    ],
+    "example": {
+      "word": "perlita",
+      "text": "La mezcla contiene perlita."
+    },
+    "exampleSynonym": {
+      "word": "vidrio volcánico expandido",
+      "text": "La mezcla contiene vidrio volcánico expandido."
+    }
+  },
+  "perpalo": {
+    "definition": "Barra para levantar objetos pesados. Se usa en Aragón.",
+    "synonyms": [
+      "barra de palanca"
+    ],
+    "example": {
+      "word": "perpalo",
+      "text": "Usó un perpalo para levantarlo."
+    },
+    "exampleSynonym": {
+      "word": "barra de palanca",
+      "text": "Usó una barra de palanca para levantarlo."
+    }
+  },
+  "personilla": {
+    "definition": "Niño o persona a quien se tiene cariño. Es afectuoso.",
+    "synonyms": [
+      "personita"
+    ],
+    "example": {
+      "word": "personilla",
+      "text": "La personilla sonrió."
+    },
+    "exampleSynonym": {
+      "word": "personita",
+      "text": "La personita sonrió."
+    }
+  },
+  "pilocarpina": {
+    "definition": "Medicamento que aumenta la saliva y las lágrimas.",
+    "synonyms": [
+      "medicina"
+    ],
+    "example": {
+      "word": "pilocarpina",
+      "text": "El médico mencionó la pilocarpina."
+    },
+    "exampleSynonym": {
+      "word": "medicina",
+      "text": "El médico mencionó la medicina."
+    }
+  },
+  "polipeptido": {
+    "definition": "Cadena formada por muchos aminoácidos unidos.",
+    "synonyms": [
+      "cadena de aminoácidos"
+    ],
+    "example": {
+      "word": "polipéptido",
+      "text": "El dibujo muestra un polipéptido."
+    },
+    "exampleSynonym": {
+      "word": "cadena de aminoácidos",
+      "text": "El dibujo muestra una cadena de aminoácidos."
+    }
+  },
+  "portabrocas": {
+    "definition": "Pieza del taladro que sujeta la broca.",
+    "synonyms": [
+      "mandril"
+    ],
+    "example": {
+      "word": "portabrocas",
+      "text": "Revisó el portabrocas."
+    },
+    "exampleSynonym": {
+      "word": "mandril",
+      "text": "Revisó el mandril."
+    }
+  },
+  "potenza": {
+    "definition": "Figura de un escudo formada por dos barras en T.",
+    "synonyms": [
+      "figura en T"
+    ],
+    "example": {
+      "word": "potenza",
+      "text": "El escudo muestra una potenza."
+    },
+    "exampleSynonym": {
+      "word": "figura en T",
+      "text": "El escudo muestra una figura en T."
+    }
+  },
+  "potera": {
+    "definition": "Aparejo con ganchos que se usa para pescar calamares.",
+    "synonyms": [
+      "aparejo de pesca"
+    ],
+    "example": {
+      "word": "potera",
+      "text": "Llevó una potera al barco."
+    },
+    "exampleSynonym": {
+      "word": "aparejo de pesca",
+      "text": "Llevó un aparejo de pesca al barco."
+    }
+  },
+  "prasio": {
+    "definition": "Cristal de roca con pequeños cristales verdes dentro.",
+    "synonyms": [
+      "cuarzo verde"
+    ],
+    "example": {
+      "word": "prasio",
+      "text": "La vitrina muestra el prasio."
+    },
+    "exampleSynonym": {
+      "word": "cuarzo verde",
+      "text": "La vitrina muestra el cuarzo verde."
+    }
+  },
+  "prasma": {
+    "definition": "Ágata de color verde oscuro.",
+    "synonyms": [
+      "ágata verde"
+    ],
+    "example": {
+      "word": "prasma",
+      "text": "La piedra es prasma."
+    },
+    "exampleSynonym": {
+      "word": "ágata verde",
+      "text": "La piedra es un ágata verde."
+    }
+  },
+  "predicable": {
+    "definition": "En lógica, forma de atribuir algo a un sujeto.",
+    "synonyms": [
+      "categoría lógica"
+    ],
+    "example": {
+      "word": "predicable",
+      "text": "Estudió un predicable."
+    },
+    "exampleSynonym": {
+      "word": "categoría lógica",
+      "text": "Estudió una categoría lógica."
+    }
+  },
+  "pretensar": {
+    "definition": "Dar tensión a un material antes de usarlo.",
+    "synonyms": [
+      "tensar previamente"
+    ],
+    "example": {
+      "word": "pretensar",
+      "text": "Van a pretensar el material."
+    },
+    "exampleSynonym": {
+      "word": "tensar previamente",
+      "text": "Van a tensar previamente el material."
+    }
+  },
+  "pudelar": {
+    "definition": "Refinar hierro colado reduciendo su cantidad de carbono.",
+    "synonyms": [
+      "refinar"
+    ],
+    "example": {
+      "word": "pudelar",
+      "text": "El texto menciona pudelar el hierro."
+    },
+    "exampleSynonym": {
+      "word": "refinar",
+      "text": "El texto menciona refinar el hierro."
+    }
+  },
+  "pudridor": {
+    "definition": "Pila donde se remojaban trapos para hacer papel.",
+    "synonyms": [
+      "pila para remojar trapos"
+    ],
+    "example": {
+      "word": "pudridor",
+      "text": "El museo muestra un pudridor."
+    },
+    "exampleSynonym": {
+      "word": "pila para remojar trapos",
+      "text": "El museo muestra una pila para remojar trapos."
+    }
+  },
+  "puentecilla": {
+    "definition": "Pieza pequeña que sostiene las cuerdas de un instrumento.",
+    "synonyms": [
+      "puente del instrumento"
+    ],
+    "example": {
+      "word": "puentecilla",
+      "text": "Cambió la puentecilla del violín."
+    },
+    "exampleSynonym": {
+      "word": "puente del instrumento",
+      "text": "Cambió el puente del instrumento."
+    }
+  },
+  "pujavante": {
+    "definition": "Herramienta para recortar los cascos de los animales.",
+    "synonyms": [
+      "herramienta para cascos"
+    ],
+    "example": {
+      "word": "pujavante",
+      "text": "Guardó el pujavante."
+    },
+    "exampleSynonym": {
+      "word": "herramienta para cascos",
+      "text": "Guardó la herramienta para cascos."
+    }
+  },
+  "pulican": {
+    "definition": "Instrumento curvo usado antiguamente para sacar dientes.",
+    "synonyms": [
+      "herramienta dental"
+    ],
+    "example": {
+      "word": "pulicán",
+      "text": "El museo muestra un pulicán."
+    },
+    "exampleSynonym": {
+      "word": "herramienta dental",
+      "text": "El museo muestra una herramienta dental."
+    }
+  },
+  "occipital": {
+    "definition": "Relacionado con la parte posterior de la cabeza.",
+    "synonyms": [
+      "posterior de la cabeza"
+    ],
+    "example": {
+      "word": "occipital",
+      "text": "El dibujo señala la zona occipital."
+    },
+    "exampleSynonym": {
+      "word": "posterior de la cabeza",
+      "text": "El dibujo señala la zona posterior de la cabeza."
+    }
+  },
+  "ocultismo": {
+    "definition": "Creencias y prácticas sobre fuerzas ocultas o sobrenaturales.",
+    "synonyms": [
+      "creencias ocultas"
+    ],
+    "example": {
+      "word": "ocultismo",
+      "text": "El libro trata del ocultismo."
+    },
+    "exampleSynonym": {
+      "word": "creencias ocultas",
+      "text": "El libro trata de las creencias ocultas."
+    }
+  },
+  "pasarela": {
+    "definition": "Puente pequeño o provisional.",
+    "synonyms": [
+      "puente pequeño"
+    ],
+    "example": {
+      "word": "pasarela",
+      "text": "Cruzaron la pasarela."
+    },
+    "exampleSynonym": {
+      "word": "puente pequeño",
+      "text": "Cruzaron el puente pequeño."
+    }
+  },
+  "patrullar": {
+    "definition": "Recorrer una zona para vigilarla.",
+    "synonyms": [
+      "vigilar"
+    ],
+    "example": {
+      "word": "patrullar",
+      "text": "La policía salió a patrullar."
+    },
+    "exampleSynonym": {
+      "word": "vigilar",
+      "text": "La policía salió a vigilar."
+    }
+  },
+  "peroxido": {
+    "definition": "Compuesto que contiene un enlace entre dos átomos de oxígeno.",
+    "synonyms": [
+      "compuesto"
+    ],
+    "example": {
+      "word": "peróxido",
+      "text": "El texto menciona el peróxido."
+    },
+    "exampleSynonym": {
+      "word": "compuesto",
+      "text": "El texto menciona ese compuesto."
+    }
+  },
+  "polaridad": {
+    "definition": "Propiedad que distingue los dos extremos de un cuerpo.",
+    "synonyms": [
+      "carácter polar"
+    ],
+    "example": {
+      "word": "polaridad",
+      "text": "Midió la polaridad del objeto."
+    },
+    "exampleSynonym": {
+      "word": "carácter polar",
+      "text": "Midió el carácter polar del objeto."
+    }
+  },
+  "purificar": {
+    "definition": "Limpiar algo para quitar sus impurezas.",
+    "synonyms": [
+      "limpiar"
+    ],
+    "example": {
+      "word": "purificar",
+      "text": "Necesitan purificar el agua."
+    },
+    "exampleSynonym": {
+      "word": "limpiar",
+      "text": "Necesitan limpiar el agua."
+    }
+  },
+  "nubloso": {
+    "definition": "Cubierto de nubes.",
+    "synonyms": [
+      "nuboso"
+    ],
+    "example": {
+      "word": "nubloso",
+      "text": "El día estaba nubloso."
+    },
+    "exampleSynonym": {
+      "word": "nuboso",
+      "text": "El día estaba nuboso."
+    }
+  },
+  "planton": {
+    "definition": "Espera larga porque alguien no llega a una cita.",
+    "synonyms": [
+      "esperando en vano"
+    ],
+    "example": {
+      "word": "plantón",
+      "text": "Le dieron un plantón."
+    },
+    "exampleSynonym": {
+      "word": "esperando en vano",
+      "text": "Lo dejaron esperando en vano."
+    }
+  },
+  "pegujalero": {
+    "definition": "Labrador que tiene poca tierra de cultivo.",
+    "synonyms": [
+      "labrador de poca tierra"
+    ],
+    "example": {
+      "word": "pegujalero",
+      "text": "El pegujalero trabajaba el campo."
+    },
+    "exampleSynonym": {
+      "word": "labrador de poca tierra",
+      "text": "El labrador de poca tierra trabajaba el campo."
+    }
+  },
+  "pirosis": {
+    "definition": "Ardor que sube del estómago al pecho o la garganta.",
+    "synonyms": [
+      "acidez"
+    ],
+    "example": {
+      "word": "pirosis",
+      "text": "El médico explicó la pirosis."
+    },
+    "exampleSynonym": {
+      "word": "acidez",
+      "text": "El médico explicó la acidez."
+    }
+  },
+  "narcosis": {
+    "definition": "Estado de sueño profundo y pérdida de sensibilidad por un narcótico.",
+    "synonyms": [
+      "adormecimiento"
+    ],
+    "example": {
+      "word": "narcosis",
+      "text": "El informe menciona la narcosis."
+    },
+    "exampleSynonym": {
+      "word": "adormecimiento",
+      "text": "El informe menciona el adormecimiento."
+    }
+  },
+  "ovejuno": {
+    "definition": "Relacionado con las ovejas.",
+    "synonyms": [
+      "ovino"
+    ],
+    "example": {
+      "word": "ovejuno",
+      "text": "El libro describe el ganado ovejuno."
+    },
+    "exampleSynonym": {
+      "word": "ovino",
+      "text": "El libro describe el ganado ovino."
+    }
+  },
+  "numismatico": {
+    "definition": "Relacionado con el estudio o la colección de monedas.",
+    "synonyms": [
+      "relativo a la numismática"
+    ],
+    "example": {
+      "word": "numismático",
+      "text": "Visitó el museo numismático."
+    },
+    "exampleSynonym": {
+      "word": "relativo a la numismática",
+      "text": "Visitó el museo relativo a la numismática."
+    }
+  },
+  "onomastico": {
+    "definition": "Relacionado con los nombres propios.",
+    "synonyms": [
+      "relativo a los nombres"
+    ],
+    "example": {
+      "word": "onomástico",
+      "text": "Estudió el origen onomástico."
+    },
+    "exampleSynonym": {
+      "word": "relativo a los nombres",
+      "text": "Estudió el origen relativo a los nombres."
+    }
+  },
+  "napoleonico": {
+    "definition": "Relacionado con Napoleón o su época.",
+    "synonyms": [
+      "relativo a Napoleón"
+    ],
+    "example": {
+      "word": "napoleónico",
+      "text": "Leyó sobre el período napoleónico."
+    },
+    "exampleSynonym": {
+      "word": "relativo a Napoleón",
+      "text": "Leyó sobre el período relativo a Napoleón."
+    }
+  },
+  "nefritico": {
+    "definition": "Relacionado con los riñones o su enfermedad.",
+    "synonyms": [
+      "renal"
+    ],
+    "example": {
+      "word": "nefrítico",
+      "text": "El informe menciona un cuadro nefrítico."
+    },
+    "exampleSynonym": {
+      "word": "renal",
+      "text": "El informe menciona un cuadro renal."
+    }
+  },
+  "neoplatonismo": {
+    "definition": "Filosofía antigua que combina ideas de Platón con otras corrientes.",
+    "synonyms": [
+      "platonismo tardío"
+    ],
+    "example": {
+      "word": "neoplatonismo",
+      "text": "Estudió el neoplatonismo."
+    },
+    "exampleSynonym": {
+      "word": "platonismo tardío",
+      "text": "Estudió el platonismo tardío."
+    }
+  },
+  "neuroleptico": {
+    "definition": "Medicamento que ayuda a controlar síntomas de la psicosis.",
+    "synonyms": [
+      "antipsicótico"
+    ],
+    "example": {
+      "word": "neuroléptico",
+      "text": "El médico mencionó un neuroléptico."
+    },
+    "exampleSynonym": {
+      "word": "antipsicótico",
+      "text": "El médico mencionó un antipsicótico."
+    }
+  },
+  "neurotoxico": {
+    "definition": "Que puede dañar el sistema nervioso.",
+    "synonyms": [
+      "tóxico para los nervios"
+    ],
+    "example": {
+      "word": "neurotóxico",
+      "text": "El texto describe un efecto neurotóxico."
+    },
+    "exampleSynonym": {
+      "word": "tóxico para los nervios",
+      "text": "El texto describe un efecto tóxico para los nervios."
+    }
+  },
+  "newtoniano": {
+    "definition": "Relacionado con Isaac Newton o sus teorías.",
+    "synonyms": [
+      "relativo a Newton"
+    ],
+    "example": {
+      "word": "newtoniano",
+      "text": "Estudió el modelo newtoniano."
+    },
+    "exampleSynonym": {
+      "word": "relativo a Newton",
+      "text": "Estudió el modelo relativo a Newton."
+    }
+  },
+  "noosfera": {
+    "definition": "Conjunto del pensamiento y la actividad intelectual humana.",
+    "synonyms": [
+      "esfera humana"
+    ],
+    "example": {
+      "word": "noosfera",
+      "text": "El ensayo explica la noosfera."
+    },
+    "exampleSynonym": {
+      "word": "esfera humana",
+      "text": "El ensayo explica la esfera humana."
+    }
+  },
+  "novillero": {
+    "definition": "Persona que torea novillos jóvenes.",
+    "synonyms": [
+      "torero de novillos"
+    ],
+    "example": {
+      "word": "novillero",
+      "text": "El novillero llegó a la plaza."
+    },
+    "exampleSynonym": {
+      "word": "torero de novillos",
+      "text": "El torero de novillos llegó a la plaza."
+    }
+  },
+  "octano": {
+    "definition": "Hidrocarburo formado por ocho átomos de carbono.",
+    "synonyms": [
+      "hidrocarburo de ocho carbonos"
+    ],
+    "example": {
+      "word": "octano",
+      "text": "El texto menciona el octano."
+    },
+    "exampleSynonym": {
+      "word": "hidrocarburo de ocho carbonos",
+      "text": "El texto menciona un hidrocarburo de ocho carbonos."
+    }
+  },
+  "ortosa": {
+    "definition": "Mineral del grupo del feldespato.",
+    "synonyms": [
+      "ortoclasa"
+    ],
+    "example": {
+      "word": "ortosa",
+      "text": "La roca contiene ortosa."
+    },
+    "exampleSynonym": {
+      "word": "ortoclasa",
+      "text": "La roca contiene ortoclasa."
+    }
+  },
+  "parnasiano": {
+    "definition": "Relacionado con el movimiento literario del parnasianismo.",
+    "synonyms": [
+      "relativo al parnasianismo"
+    ],
+    "example": {
+      "word": "parnasiano",
+      "text": "Leyó un poema parnasiano."
+    },
+    "exampleSynonym": {
+      "word": "relativo al parnasianismo",
+      "text": "Leyó un poema relativo al parnasianismo."
+    }
+  },
+  "prebiotico": {
+    "definition": "Que existió antes de aparecer la vida en la Tierra.",
+    "synonyms": [
+      "anterior a la vida"
+    ],
+    "example": {
+      "word": "prebiótico",
+      "text": "Estudia el mundo prebiótico."
+    },
+    "exampleSynonym": {
+      "word": "anterior a la vida",
+      "text": "Estudia el mundo anterior a la vida."
+    }
+  },
+  "preclusivo": {
+    "definition": "Que cierra una etapa judicial al vencer su plazo.",
+    "synonyms": [
+      "cierra una etapa"
+    ],
+    "example": {
+      "word": "preclusivo",
+      "text": "El plazo es preclusivo."
+    },
+    "exampleSynonym": {
+      "word": "cierra una etapa",
+      "text": "El plazo cierra una etapa."
+    }
+  },
+  "predicativo": {
+    "definition": "Relacionado con la parte de la oración que describe al sujeto.",
+    "synonyms": [
+      "relativo al predicado"
+    ],
+    "example": {
+      "word": "predicativo",
+      "text": "Estudió el complemento predicativo."
+    },
+    "exampleSynonym": {
+      "word": "relativo al predicado",
+      "text": "Estudió el complemento relativo al predicado."
+    }
+  },
+  "neocatolico": {
+    "definition": "Relacionado con el movimiento neocatólico.",
+    "synonyms": [
+      "neocatolicismo"
+    ],
+    "example": {
+      "word": "neocatólico",
+      "text": "El libro estudia el pensamiento neocatólico."
+    },
+    "exampleSynonym": {
+      "word": "neocatolicismo",
+      "text": "El libro estudia el pensamiento del neocatolicismo."
+    }
+  },
+  "neokantiano": {
+    "definition": "Relacionado con las ideas de Kant renovadas en el siglo XIX.",
+    "synonyms": [
+      "relativo al neokantismo"
+    ],
+    "example": {
+      "word": "neokantiano",
+      "text": "Leyó un ensayo neokantiano."
+    },
+    "exampleSynonym": {
+      "word": "relativo al neokantismo",
+      "text": "Leyó un ensayo relativo al neokantismo."
+    }
+  },
+  "neoplatonico": {
+    "definition": "Relacionado con la filosofía basada en las ideas de Platón.",
+    "synonyms": [
+      "relativo al neoplatonismo"
+    ],
+    "example": {
+      "word": "neoplatónico",
+      "text": "Estudió un texto neoplatónico."
+    },
+    "exampleSynonym": {
+      "word": "relativo al neoplatonismo",
+      "text": "Estudió un texto relativo al neoplatonismo."
+    }
+  },
+  "neurovegetativo": {
+    "definition": "Relacionado con el sistema nervioso que controla funciones automáticas.",
+    "synonyms": [
+      "sistema nervioso autónomo"
+    ],
+    "example": {
+      "word": "neurovegetativo",
+      "text": "El informe menciona un síntoma neurovegetativo."
+    },
+    "exampleSynonym": {
+      "word": "sistema nervioso autónomo",
+      "text": "El informe menciona un síntoma del sistema nervioso autónomo."
+    }
+  },
+  "organologia": {
+    "definition": "Estudio de los órganos y sus sistemas.",
+    "synonyms": [
+      "estudio de los órganos"
+    ],
+    "example": {
+      "word": "organología",
+      "text": "El libro explica la organología."
+    },
+    "exampleSynonym": {
+      "word": "estudio de los órganos",
+      "text": "El libro explica el estudio de los órganos."
+    }
+  },
+  "otacustico": {
+    "definition": "Relacionado con el oído o la audición.",
+    "synonyms": [
+      "auditivo"
+    ],
+    "example": {
+      "word": "otacústico",
+      "text": "El texto menciona un efecto otacústico."
+    },
+    "exampleSynonym": {
+      "word": "auditivo",
+      "text": "El texto menciona un efecto auditivo."
+    }
+  },
+  "paidologia": {
+    "definition": "Estudio científico del crecimiento y desarrollo infantil.",
+    "synonyms": [
+      "desarrollo infantil"
+    ],
+    "example": {
+      "word": "paidología",
+      "text": "Estudia la paidología."
+    },
+    "exampleSynonym": {
+      "word": "desarrollo infantil",
+      "text": "Estudia el desarrollo infantil."
+    }
+  },
+  "pavisoso": {
+    "definition": "Bobo o sin gracia.",
+    "synonyms": [
+      "soso"
+    ],
+    "example": {
+      "word": "pavisoso",
+      "text": "El personaje era pavisoso."
+    },
+    "exampleSynonym": {
+      "word": "soso",
+      "text": "El personaje era soso."
+    }
+  },
+  "pavorido": {
+    "definition": "Lleno de miedo intenso.",
+    "synonyms": [
+      "aterrorizado"
+    ],
+    "example": {
+      "word": "pavorido",
+      "text": "Se quedó pavorido."
+    },
+    "exampleSynonym": {
+      "word": "aterrorizado",
+      "text": "Se quedó aterrorizado."
+    }
+  },
+  "peletero": {
+    "definition": "Relacionado con el trabajo o comercio de pieles.",
+    "synonyms": [
+      "de pieles"
+    ],
+    "example": {
+      "word": "peletero",
+      "text": "Visitó el taller peletero."
+    },
+    "exampleSynonym": {
+      "word": "de pieles",
+      "text": "Visitó el taller de pieles."
+    }
+  },
+  "pellejero": {
+    "definition": "Persona que prepara o vende pieles.",
+    "synonyms": [
+      "peletero"
+    ],
+    "example": {
+      "word": "pellejero",
+      "text": "El pellejero abrió la tienda."
+    },
+    "exampleSynonym": {
+      "word": "peletero",
+      "text": "El peletero abrió la tienda."
+    }
+  },
+  "penitencial": {
+    "definition": "Relacionado con la penitencia.",
+    "synonyms": [
+      "de penitencia"
+    ],
+    "example": {
+      "word": "penitencial",
+      "text": "Leyó un texto penitencial."
+    },
+    "exampleSynonym": {
+      "word": "de penitencia",
+      "text": "Leyó un texto de penitencia."
+    }
+  },
+  "pentarquia": {
+    "definition": "Gobierno ejercido por cinco personas.",
+    "synonyms": [
+      "gobierno de cinco"
+    ],
+    "example": {
+      "word": "pentarquía",
+      "text": "El libro describe la pentarquía."
+    },
+    "exampleSynonym": {
+      "word": "gobierno de cinco",
+      "text": "El libro describe el gobierno de cinco."
+    }
+  },
+  "perogrullesco": {
+    "definition": "Relacionado con una verdad tan obvia que parece simple decirla.",
+    "synonyms": [
+      "obvio"
+    ],
+    "example": {
+      "word": "perogrullesco",
+      "text": "Hizo un comentario perogrullesco."
+    },
+    "exampleSynonym": {
+      "word": "obvio",
+      "text": "Hizo un comentario obvio."
+    }
+  },
+  "plegadura": {
+    "definition": "Pliegue que se forma al doblar algo.",
+    "synonyms": [
+      "pliegue"
+    ],
+    "example": {
+      "word": "plegadura",
+      "text": "La tela tiene una plegadura."
+    },
+    "exampleSynonym": {
+      "word": "pliegue",
+      "text": "La tela tiene un pliegue."
+    }
+  },
+  "pleonastico": {
+    "definition": "Que repite palabras o ideas de forma innecesaria.",
+    "synonyms": [
+      "redundante"
+    ],
+    "example": {
+      "word": "pleonástico",
+      "text": "El texto resulta pleonástico."
+    },
+    "exampleSynonym": {
+      "word": "redundante",
+      "text": "El texto resulta redundante."
+    }
+  },
+  "pleuritico": {
+    "definition": "Relacionado con la inflamación de la membrana que rodea los pulmones.",
+    "synonyms": [
+      "pleuritis"
+    ],
+    "example": {
+      "word": "pleurítico",
+      "text": "El médico mencionó un dolor pleurítico."
+    },
+    "exampleSynonym": {
+      "word": "pleuritis",
+      "text": "El médico mencionó un dolor de pleuritis."
+    }
+  },
+  "poderhabiente": {
+    "definition": "Persona autorizada para actuar en nombre de otra.",
+    "synonyms": [
+      "persona apoderada"
+    ],
+    "example": {
+      "word": "poderhabiente",
+      "text": "Llegó el poderhabiente."
+    },
+    "exampleSynonym": {
+      "word": "persona apoderada",
+      "text": "Llegó la persona apoderada."
+    }
+  },
+  "poliomielitico": {
+    "definition": "Relacionado con la poliomielitis.",
+    "synonyms": [
+      "polio"
+    ],
+    "example": {
+      "word": "poliomielítico",
+      "text": "El informe menciona un caso poliomielítico."
+    },
+    "exampleSynonym": {
+      "word": "polio",
+      "text": "El informe menciona un caso de polio."
+    }
+  },
+  "polistilo": {
+    "definition": "Que tiene muchas columnas o soportes.",
+    "synonyms": [
+      "de múltiples columnas"
+    ],
+    "example": {
+      "word": "polistilo",
+      "text": "El dibujo muestra un edificio polistilo."
+    },
+    "exampleSynonym": {
+      "word": "de múltiples columnas",
+      "text": "El dibujo muestra un edificio de múltiples columnas."
+    }
+  },
+  "pomaceo": {
+    "definition": "Relacionado con plantas que dan frutos como manzanas y peras.",
+    "synonyms": [
+      "frutal"
+    ],
+    "example": {
+      "word": "pomáceo",
+      "text": "Estudió un árbol pomáceo."
+    },
+    "exampleSynonym": {
+      "word": "frutal",
+      "text": "Estudió un árbol frutal de pepita."
+    }
+  },
+  "neocriticismo": {
+    "definition": "Movimiento filosófico que renueva el pensamiento de Kant.",
+    "synonyms": [
+      "corriente neokantiana"
+    ],
+    "example": {
+      "word": "neocriticismo",
+      "text": "Estudió el neocriticismo."
+    },
+    "exampleSynonym": {
+      "word": "corriente neokantiana",
+      "text": "Estudió la corriente neokantiana."
+    }
+  },
+  "oceanicultura": {
+    "definition": "Cultivo de plantas y animales marinos.",
+    "synonyms": [
+      "cultivo marino"
+    ],
+    "example": {
+      "word": "oceanicultura",
+      "text": "Estudia la oceanicultura."
+    },
+    "exampleSynonym": {
+      "word": "cultivo marino",
+      "text": "Estudia el cultivo marino."
+    }
+  },
+  "oleina": {
+    "definition": "Grasa líquida que forma parte de muchos aceites.",
+    "synonyms": [
+      "grasa líquida"
+    ],
+    "example": {
+      "word": "oleína",
+      "text": "La muestra contiene oleína."
+    },
+    "exampleSynonym": {
+      "word": "grasa líquida",
+      "text": "La muestra contiene grasa líquida."
+    }
+  },
+  "olivastro": {
+    "definition": "Planta de áloe de la isla griega de Rodas.",
+    "synonyms": [
+      "sábila de Rodas"
+    ],
+    "example": {
+      "word": "olivastro",
+      "text": "El libro menciona el olivastro."
+    },
+    "exampleSynonym": {
+      "word": "sábila de Rodas",
+      "text": "El libro menciona la sábila de Rodas."
+    }
+  },
+  "ordenancismo": {
+    "definition": "Exceso de reglas y trámites en una organización.",
+    "synonyms": [
+      "burocratismo"
+    ],
+    "example": {
+      "word": "ordenancismo",
+      "text": "Criticó el ordenancismo del sistema."
+    },
+    "exampleSynonym": {
+      "word": "burocratismo",
+      "text": "Criticó el burocratismo del sistema."
+    }
+  },
+  "oscilograma": {
+    "definition": "Gráfica que muestra la forma de una señal eléctrica.",
+    "synonyms": [
+      "trazado de onda"
+    ],
+    "example": {
+      "word": "oscilograma",
+      "text": "Observó el oscilograma."
+    },
+    "exampleSynonym": {
+      "word": "trazado de onda",
+      "text": "Observó el trazado de onda."
+    }
+  },
+  "oxitocico": {
+    "definition": "Que provoca contracciones del útero.",
+    "synonyms": [
+      "uterotónico"
+    ],
+    "example": {
+      "word": "oxitócico",
+      "text": "El médico mencionó un efecto oxitócico."
+    },
+    "exampleSynonym": {
+      "word": "uterotónico",
+      "text": "El médico mencionó un efecto uterotónico."
+    }
+  },
+  "panache": {
+    "definition": "Plato de verduras variadas, generalmente cocidas.",
+    "synonyms": [
+      "menestra de verduras"
+    ],
+    "example": {
+      "word": "panaché",
+      "text": "Sirvieron un panaché."
+    },
+    "exampleSynonym": {
+      "word": "menestra de verduras",
+      "text": "Sirvieron una menestra de verduras."
+    }
+  },
+  "parabolano": {
+    "definition": "Persona que antiguamente cuidaba enfermos y difuntos en la Iglesia oriental.",
+    "synonyms": [
+      "cuidador de enfermos"
+    ],
+    "example": {
+      "word": "parabolano",
+      "text": "El relato menciona a un parabolano."
+    },
+    "exampleSynonym": {
+      "word": "cuidador de enfermos",
+      "text": "El relato menciona a un cuidador de enfermos."
+    }
+  },
+  "patarata": {
+    "definition": "Cosa ridícula o de poco valor.",
+    "synonyms": [
+      "bagatela"
+    ],
+    "example": {
+      "word": "patarata",
+      "text": "Lo consideró una patarata."
+    },
+    "exampleSynonym": {
+      "word": "bagatela",
+      "text": "Lo consideró una bagatela."
+    }
+  },
+  "patatin": {
+    "definition": "En «ni patatín ni patatán», excusas o palabras sin importancia.",
+    "synonyms": [
+      "pretextos"
+    ],
+    "example": {
+      "word": "patatín",
+      "text": "No quiso oír más patatín ni patatán."
+    },
+    "exampleSynonym": {
+      "word": "pretextos",
+      "text": "No quiso oír más pretextos."
+    }
+  },
+  "patografia": {
+    "definition": "Descripción médica de las enfermedades.",
+    "synonyms": [
+      "descripción clínica"
+    ],
+    "example": {
+      "word": "patografía",
+      "text": "El libro incluye una patografía."
+    },
+    "exampleSynonym": {
+      "word": "descripción clínica",
+      "text": "El libro incluye una descripción clínica."
+    }
+  },
+  "pernetas": {
+    "definition": "En «en pernetas», con las piernas desnudas.",
+    "synonyms": [
+      "con las piernas al aire"
+    ],
+    "example": {
+      "word": "en pernetas",
+      "text": "Salió en pernetas."
+    },
+    "exampleSynonym": {
+      "word": "con las piernas al aire",
+      "text": "Salió con las piernas al aire."
+    }
+  },
+  "piamater": {
+    "definition": "Membrana fina que recubre el cerebro y la médula espinal.",
+    "synonyms": [
+      "piamadre"
+    ],
+    "example": {
+      "word": "piamáter",
+      "text": "El dibujo señala la piamáter."
+    },
+    "exampleSynonym": {
+      "word": "piamadre",
+      "text": "El dibujo señala la piamadre."
+    }
+  },
+  "pirausta": {
+    "definition": "Mariposa fabulosa que, según relatos antiguos, vivía en el fuego.",
+    "synonyms": [
+      "mariposa fabulosa"
+    ],
+    "example": {
+      "word": "pirausta",
+      "text": "El cuento menciona una pirausta."
+    },
+    "exampleSynonym": {
+      "word": "mariposa fabulosa",
+      "text": "El cuento menciona una mariposa fabulosa."
+    }
+  },
+  "poliandria": {
+    "definition": "Unión de una mujer con dos o más hombres.",
+    "synonyms": [
+      "matrimonio poliándrico"
+    ],
+    "example": {
+      "word": "poliandria",
+      "text": "El libro explica la poliandria."
+    },
+    "exampleSynonym": {
+      "word": "matrimonio poliándrico",
+      "text": "El libro explica el matrimonio poliándrico."
+    }
+  },
+  "ponderal": {
+    "definition": "Relacionado con el peso de un cuerpo.",
+    "synonyms": [
+      "relativo al peso"
+    ],
+    "example": {
+      "word": "ponderal",
+      "text": "Estudió el cambio ponderal."
+    },
+    "exampleSynonym": {
+      "word": "relativo al peso",
+      "text": "Estudió el cambio relativo al peso."
+    }
+  },
+  "poscomunion": {
+    "definition": "Oración de la misa que se reza después de la comunión.",
+    "synonyms": [
+      "oración final de la misa"
+    ],
+    "example": {
+      "word": "poscomunión",
+      "text": "Leyó la poscomunión."
+    },
+    "exampleSynonym": {
+      "word": "oración final de la misa",
+      "text": "Leyó la oración final de la misa."
+    }
+  },
+  "pospelo": {
+    "definition": "En sentido contrario al crecimiento del pelo.",
+    "synonyms": [
+      "a contrapelo"
+    ],
+    "example": {
+      "word": "pospelo",
+      "text": "Pasó la mano a pospelo."
+    },
+    "exampleSynonym": {
+      "word": "a contrapelo",
+      "text": "Pasó la mano a contrapelo."
+    }
+  },
+  "prematuridad": {
+    "definition": "Condición de nacer antes de que termine el embarazo.",
+    "synonyms": [
+      "nacimiento antes de tiempo"
+    ],
+    "example": {
+      "word": "prematuridad",
+      "text": "El médico explicó la prematuridad."
+    },
+    "exampleSynonym": {
+      "word": "nacimiento antes de tiempo",
+      "text": "El médico explicó el nacimiento antes de tiempo."
+    }
+  },
+  "providencialismo": {
+    "definition": "Creencia de que Dios guía todo lo que sucede.",
+    "synonyms": [
+      "doctrina de la providencia"
+    ],
+    "example": {
+      "word": "providencialismo",
+      "text": "El ensayo estudia el providencialismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina de la providencia",
+      "text": "El ensayo estudia la doctrina de la providencia."
+    }
+  },
+  "posgraduado": {
+    "definition": "Relacionado con estudios posteriores a un grado.",
+    "synonyms": [
+      "de posgrado"
+    ],
+    "example": {
+      "word": "posgraduado",
+      "text": "El curso es posgraduado."
+    },
+    "exampleSynonym": {
+      "word": "de posgrado",
+      "text": "El curso es de posgrado."
+    }
+  },
+  "tabu": {
+    "definition": "Prohibición social o religiosa de hacer o mencionar algo.",
+    "synonyms": [
+      "prohibición"
+    ],
+    "example": {
+      "word": "tabú",
+      "text": "El tema era un tabú."
+    },
+    "exampleSynonym": {
+      "word": "prohibición",
+      "text": "El tema tenía una prohibición."
+    }
+  },
+  "tactico": {
+    "definition": "Relacionado con acciones para alcanzar un objetivo cercano.",
+    "synonyms": [
+      "relativo a la táctica"
+    ],
+    "example": {
+      "word": "táctico",
+      "text": "El grupo estudió el cambio táctico."
+    },
+    "exampleSynonym": {
+      "word": "relativo a la táctica",
+      "text": "El grupo estudió el cambio relativo a la táctica."
+    }
+  },
+  "timo": {
+    "definition": "Glándula que ayuda a las defensas del cuerpo.",
+    "synonyms": [
+      "glándula tímica"
+    ],
+    "example": {
+      "word": "timo",
+      "text": "El dibujo muestra el timo."
+    },
+    "exampleSynonym": {
+      "word": "glándula tímica",
+      "text": "El dibujo muestra la glándula tímica."
+    }
+  },
+  "tirania": {
+    "definition": "Gobierno en que una persona impone su voluntad sin límites.",
+    "synonyms": [
+      "dictadura"
+    ],
+    "example": {
+      "word": "tiranía",
+      "text": "El libro describe una tiranía."
+    },
+    "exampleSynonym": {
+      "word": "dictadura",
+      "text": "El libro describe una dictadura."
+    }
+  },
+  "totem": {
+    "definition": "Animal o elemento natural considerado protector de un grupo.",
+    "synonyms": [
+      "emblema protector"
+    ],
+    "example": {
+      "word": "tótem",
+      "text": "El relato menciona un tótem."
+    },
+    "exampleSynonym": {
+      "word": "emblema protector",
+      "text": "El relato menciona un emblema protector."
+    }
+  },
+  "toxicidad": {
+    "definition": "Capacidad de una sustancia para causar daño a un ser vivo.",
+    "synonyms": [
+      "capacidad de causar daño"
+    ],
+    "example": {
+      "word": "toxicidad",
+      "text": "El informe estudia la toxicidad."
+    },
+    "exampleSynonym": {
+      "word": "capacidad de causar daño",
+      "text": "El informe estudia la capacidad de causar daño."
+    }
+  },
+  "toxicologia": {
+    "definition": "Ciencia que estudia los daños de las sustancias en seres vivos.",
+    "synonyms": [
+      "ciencia de los tóxicos"
+    ],
+    "example": {
+      "word": "toxicología",
+      "text": "Estudia toxicología."
+    },
+    "exampleSynonym": {
+      "word": "ciencia de los tóxicos",
+      "text": "Estudia la ciencia de los tóxicos."
+    }
+  },
+  "traqueteo": {
+    "definition": "Ruido seco y repetido al moverse o golpear algo.",
+    "synonyms": [
+      "tableteo"
+    ],
+    "example": {
+      "word": "traqueteo",
+      "text": "Se oyó el traqueteo del tren."
+    },
+    "exampleSynonym": {
+      "word": "tableteo",
+      "text": "Se oyó el tableteo del tren."
+    }
+  },
+  "trascendental": {
+    "definition": "Muy importante por sus consecuencias.",
+    "synonyms": [
+      "decisivo"
+    ],
+    "example": {
+      "word": "trascendental",
+      "text": "Fue un cambio trascendental."
+    },
+    "exampleSynonym": {
+      "word": "decisivo",
+      "text": "Fue un cambio decisivo."
+    }
+  },
+  "trata": {
+    "definition": "Captación o comercio ilegal de personas para explotarlas.",
+    "synonyms": [
+      "tráfico de personas"
+    ],
+    "example": {
+      "word": "trata",
+      "text": "El libro trata de la trata."
+    },
+    "exampleSynonym": {
+      "word": "tráfico de personas",
+      "text": "El libro trata del tráfico de personas."
+    }
+  },
+  "vasallo": {
+    "definition": "Persona que antiguamente servía a un señor a cambio de protección.",
+    "synonyms": [
+      "siervo feudal"
+    ],
+    "example": {
+      "word": "vasallo",
+      "text": "El vasallo sirvió al señor."
+    },
+    "exampleSynonym": {
+      "word": "siervo feudal",
+      "text": "El siervo feudal sirvió al señor."
+    }
+  }
+}
