@@ -12,7 +12,7 @@
       "source": "https://dle.rae.es/brujesco"
     },
     "decenviro": {
-      "definition": "En la antigua Roma, uno de diez gobernantes que prepararon leyes. También podía ser consejero de los pretores.",
+      "definition": "En Roma, uno de diez gobernantes que prepararon leyes. También podía ser consejero.",
       "synonyms": [
         "decenvir"
       ],
@@ -149,10 +149,10 @@
     "asnilla": {
       "definition": "Soporte de madera con varios pies. También sostiene edificios dañados.",
       "synonyms": [
-        "soporte"
+        "soporte de madera"
       ],
       "example": "El museo muestra una asnilla.",
-      "exampleSynonym": "El museo muestra un soporte.",
+      "exampleSynonym": "El museo muestra un soporte de madera.",
       "source": "https://dle.rae.es/asnilla"
     },
     "asoldar": {
@@ -167,10 +167,10 @@
     "asoldadar": {
       "definition": "Contratar a alguien a cambio de un sueldo.",
       "synonyms": [
-        "contratar por un sueldo"
+        "asoldar"
       ],
-      "example": "El libro menciona asoldadar a sus empleados.",
-      "exampleSynonym": "El libro menciona contratar por un sueldo a sus empleados.",
+      "example": "El texto antiguo usa asoldadar.",
+      "exampleSynonym": "El texto antiguo usa asoldar.",
       "source": "https://dle.rae.es/asoldar"
     },
     "corselete": {
