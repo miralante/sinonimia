@@ -1,0 +1,1402 @@
+{
+  "emplastar": {
+    "definition": "Cubrir una parte del cuerpo con una pasta medicinal.",
+    "synonyms": [
+      "cubrir con una pasta medicinal"
+    ],
+    "example": {
+      "word": "emplastar",
+      "text": "Decidió emplastar la zona con una pasta medicinal."
+    },
+    "exampleSynonym": {
+      "word": "cubrir con una pasta medicinal",
+      "text": "Decidió cubrir con una pasta medicinal la zona."
+    }
+  },
+  "encapsular": {
+    "definition": "Encerrar algo dentro de una cápsula o cubierta.",
+    "synonyms": [
+      "encerrar"
+    ],
+    "example": {
+      "word": "encapsular",
+      "text": "La caja permite encapsular la muestra."
+    },
+    "exampleSynonym": {
+      "word": "encerrar",
+      "text": "La caja permite encerrar la muestra."
+    }
+  },
+  "encobrar": {
+    "definition": "Cubrir algo con una capa de cobre.",
+    "synonyms": [
+      "cubrir de cobre"
+    ],
+    "example": {
+      "word": "encobrar",
+      "text": "El taller va a encobrar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "cubrir de cobre",
+      "text": "El taller va a cubrir de cobre la pieza."
+    }
+  },
+  "encolar": {
+    "definition": "Pegar algo con cola.",
+    "synonyms": [
+      "pegar con cola"
+    ],
+    "example": {
+      "word": "encolar",
+      "text": "Necesita encolar las piezas."
+    },
+    "exampleSynonym": {
+      "word": "pegar con cola",
+      "text": "Necesita pegar con cola las piezas."
+    }
+  },
+  "endemismo": {
+    "definition": "Hecho de que una especie viva naturalmente solo en una zona.",
+    "synonyms": [
+      "distribución exclusiva"
+    ],
+    "example": {
+      "word": "endemismo",
+      "text": "El libro explica el endemismo de la planta."
+    },
+    "exampleSynonym": {
+      "word": "distribución exclusiva",
+      "text": "El libro explica la distribución exclusiva de la planta."
+    }
+  },
+  "enfeudar": {
+    "definition": "Dar un territorio a alguien como feudo.",
+    "synonyms": [
+      "conceder un feudo"
+    ],
+    "example": {
+      "word": "enfeudar",
+      "text": "El rey decidió enfeudar la región."
+    },
+    "exampleSynonym": {
+      "word": "conceder un feudo",
+      "text": "El rey decidió conceder un feudo en la región."
+    }
+  },
+  "entreplanta": {
+    "definition": "Piso que ocupa parte del espacio entre dos plantas.",
+    "synonyms": [
+      "entrepiso"
+    ],
+    "example": {
+      "word": "entreplanta",
+      "text": "La oficina está en la entreplanta."
+    },
+    "exampleSynonym": {
+      "word": "entrepiso",
+      "text": "La oficina está en el entrepiso."
+    }
+  },
+  "envigar": {
+    "definition": "Colocar las vigas que sostienen un edificio.",
+    "synonyms": [
+      "colocar vigas"
+    ],
+    "example": {
+      "word": "envigar",
+      "text": "El equipo va a envigar la casa."
+    },
+    "exampleSynonym": {
+      "word": "colocar vigas",
+      "text": "El equipo va a colocar vigas en la casa."
+    }
+  },
+  "enzalamar": {
+    "definition": "Poner a una persona en contra de otra. Se dice de manera informal.",
+    "synonyms": [
+      "enfrentar"
+    ],
+    "example": {
+      "word": "enzalamar",
+      "text": "No quiere enzalamar a las dos familias."
+    },
+    "exampleSynonym": {
+      "word": "enfrentar",
+      "text": "No quiere enfrentar a las dos familias."
+    }
+  },
+  "eosina": {
+    "definition": "Tinte rojo o rosado usado para colorear células.",
+    "synonyms": [
+      "tinte de laboratorio"
+    ],
+    "example": {
+      "word": "eosina",
+      "text": "La muestra se tiñó con eosina."
+    },
+    "exampleSynonym": {
+      "word": "tinte de laboratorio",
+      "text": "La muestra se tiñó con un tinte de laboratorio."
+    }
+  },
+  "episcopio": {
+    "definition": "Aparato que proyecta imágenes de objetos que no dejan pasar luz.",
+    "synonyms": [
+      "proyector de objetos"
+    ],
+    "example": {
+      "word": "episcopio",
+      "text": "La clase usa un episcopio."
+    },
+    "exampleSynonym": {
+      "word": "proyector de objetos",
+      "text": "La clase usa un proyector de objetos."
+    }
+  },
+  "equinococosis": {
+    "definition": "Enfermedad causada por un parásito que puede formar quistes.",
+    "synonyms": [
+      "infección por equinococo"
+    ],
+    "example": {
+      "word": "equinococosis",
+      "text": "El informe menciona la equinococosis."
+    },
+    "exampleSynonym": {
+      "word": "infección por equinococo",
+      "text": "El informe menciona la infección por equinococo."
+    }
+  },
+  "eritropoyetina": {
+    "definition": "Hormona que ayuda al cuerpo a producir glóbulos rojos.",
+    "synonyms": [
+      "hormona de los glóbulos rojos"
+    ],
+    "example": {
+      "word": "eritropoyetina",
+      "text": "El médico explicó la eritropoyetina."
+    },
+    "exampleSynonym": {
+      "word": "hormona de los glóbulos rojos",
+      "text": "El médico explicó la hormona de los glóbulos rojos."
+    }
+  },
+  "escabechar": {
+    "definition": "Conservar alimentos en una mezcla de vinagre y aceite.",
+    "synonyms": [
+      "conservar"
+    ],
+    "example": {
+      "word": "escabechar",
+      "text": "Vamos a escabechar el pescado."
+    },
+    "exampleSynonym": {
+      "word": "conservar",
+      "text": "Vamos a conservar el pescado en escabeche."
+    }
+  },
+  "escabinado": {
+    "definition": "Tribunal donde jueces y ciudadanos deciden juntos un caso.",
+    "synonyms": [
+      "tribunal mixto"
+    ],
+    "example": {
+      "word": "escabinado",
+      "text": "El escabinado estudió el caso."
+    },
+    "exampleSynonym": {
+      "word": "tribunal mixto",
+      "text": "El tribunal mixto estudió el caso."
+    }
+  },
+  "esferoidal": {
+    "definition": "Que tiene una forma parecida a una esfera.",
+    "synonyms": [
+      "casi esférica"
+    ],
+    "example": {
+      "word": "esferoidal",
+      "text": "El objeto tiene forma esferoidal."
+    },
+    "exampleSynonym": {
+      "word": "casi esférica",
+      "text": "El objeto tiene una forma casi esférica."
+    }
+  },
+  "espirilo": {
+    "definition": "Bacteria que tiene forma de espiral.",
+    "synonyms": [
+      "bacteria en espiral"
+    ],
+    "example": {
+      "word": "espirilo",
+      "text": "La muestra contiene un espirilo."
+    },
+    "exampleSynonym": {
+      "word": "bacteria en espiral",
+      "text": "La muestra contiene una bacteria en espiral."
+    }
+  },
+  "esquematizar": {
+    "definition": "Resumir las ideas principales con un dibujo o esquema.",
+    "synonyms": [
+      "resumir"
+    ],
+    "example": {
+      "word": "esquematizar",
+      "text": "Decidió esquematizar el tema."
+    },
+    "exampleSynonym": {
+      "word": "resumir",
+      "text": "Decidió resumir el tema."
+    }
+  },
+  "esquivez": {
+    "definition": "Falta de interés en tratar a otras personas con afecto.",
+    "synonyms": [
+      "frialdad"
+    ],
+    "example": {
+      "word": "esquivez",
+      "text": "Notó su esquivez al saludar."
+    },
+    "exampleSynonym": {
+      "word": "frialdad",
+      "text": "Notó su frialdad al saludar."
+    }
+  },
+  "estereomicroscopio": {
+    "definition": "Microscopio que permite ver objetos con sensación de volumen.",
+    "synonyms": [
+      "microscopio de visión doble"
+    ],
+    "example": {
+      "word": "estereomicroscopio",
+      "text": "El laboratorio usa un estereomicroscopio."
+    },
+    "exampleSynonym": {
+      "word": "microscopio de visión doble",
+      "text": "El laboratorio usa un microscopio de visión doble."
+    }
+  },
+  "estrapontin": {
+    "definition": "Asiento que se pliega y sirve como asiento extra.",
+    "synonyms": [
+      "asiento plegable"
+    ],
+    "example": {
+      "word": "estrapontín",
+      "text": "Se sentó en el estrapontín."
+    },
+    "exampleSynonym": {
+      "word": "asiento plegable",
+      "text": "Se sentó en el asiento plegable."
+    }
+  },
+  "estreptococia": {
+    "definition": "Infección causada por bacterias llamadas estreptococos.",
+    "synonyms": [
+      "infección por estreptococos"
+    ],
+    "example": {
+      "word": "estreptococia",
+      "text": "El informe menciona una estreptococia."
+    },
+    "exampleSynonym": {
+      "word": "infección por estreptococos",
+      "text": "El informe menciona una infección por estreptococos."
+    }
+  },
+  "evidenciar": {
+    "definition": "Mostrar con claridad que algo es cierto.",
+    "synonyms": [
+      "demostrar"
+    ],
+    "example": {
+      "word": "evidenciar",
+      "text": "Los datos pueden evidenciar el cambio."
+    },
+    "exampleSynonym": {
+      "word": "demostrar",
+      "text": "Los datos pueden demostrar el cambio."
+    }
+  },
+  "fagocitosis": {
+    "definition": "Proceso en que una célula rodea y absorbe partículas.",
+    "synonyms": [
+      "absorción celular de partículas"
+    ],
+    "example": {
+      "word": "fagocitosis",
+      "text": "El curso explica la fagocitosis."
+    },
+    "exampleSynonym": {
+      "word": "absorción celular de partículas",
+      "text": "El curso explica la absorción celular de partículas."
+    }
+  },
+  "fanegada": {
+    "definition": "Medida antigua de tierra. Su tamaño cambia según la región.",
+    "synonyms": [
+      "medida de tierra"
+    ],
+    "example": {
+      "word": "fanegada",
+      "text": "El registro indica una fanegada."
+    },
+    "exampleSynonym": {
+      "word": "medida de tierra",
+      "text": "El registro indica una medida de tierra."
+    }
+  },
+  "fanfurrina": {
+    "definition": "Enfado leve que dura poco. Se usa en algunas zonas de España.",
+    "synonyms": [
+      "enfado leve"
+    ],
+    "example": {
+      "word": "fanfurrina",
+      "text": "Tuvo una fanfurrina por la demora."
+    },
+    "exampleSynonym": {
+      "word": "enfado leve",
+      "text": "Tuvo un enfado leve por la demora."
+    }
+  },
+  "felpar": {
+    "definition": "Cubrir algo con un tejido suave de pelo corto.",
+    "synonyms": [
+      "cubrir de felpa"
+    ],
+    "example": {
+      "word": "felpar",
+      "text": "El taller va a felpar la superficie."
+    },
+    "exampleSynonym": {
+      "word": "cubrir de felpa",
+      "text": "El taller va a cubrir de felpa la superficie."
+    }
+  },
+  "fenianismo": {
+    "definition": "Movimiento irlandés del siglo XIX que buscaba la independencia.",
+    "synonyms": [
+      "movimiento independentista irlandés"
+    ],
+    "example": {
+      "word": "fenianismo",
+      "text": "El libro estudia el fenianismo."
+    },
+    "exampleSynonym": {
+      "word": "movimiento independentista irlandés",
+      "text": "El libro estudia ese movimiento independentista irlandés."
+    }
+  },
+  "fenomenalismo": {
+    "definition": "Idea de que conocemos las cosas por cómo las percibimos.",
+    "synonyms": [
+      "teoría de la percepción"
+    ],
+    "example": {
+      "word": "fenomenalismo",
+      "text": "La clase estudia el fenomenalismo."
+    },
+    "exampleSynonym": {
+      "word": "teoría de la percepción",
+      "text": "La clase estudia esa teoría de la percepción."
+    }
+  },
+  "ferrobus": {
+    "definition": "Vehículo con motor propio que lleva pasajeros por las vías.",
+    "synonyms": [
+      "autobús ferroviario"
+    ],
+    "example": {
+      "word": "ferrobús",
+      "text": "Llegaron en un ferrobús."
+    },
+    "exampleSynonym": {
+      "word": "autobús ferroviario",
+      "text": "Llegaron en un autobús ferroviario."
+    }
+  },
+  "ferrovanadio": {
+    "definition": "Mezcla de hierro y vanadio usada para fabricar acero.",
+    "synonyms": [
+      "aleación de hierro y vanadio"
+    ],
+    "example": {
+      "word": "ferrovanadio",
+      "text": "El acero contiene ferrovanadio."
+    },
+    "exampleSynonym": {
+      "word": "aleación de hierro y vanadio",
+      "text": "El acero contiene una aleación de hierro y vanadio."
+    }
+  },
+  "feten": {
+    "definition": "Muy bueno. Se dice de manera informal.",
+    "synonyms": [
+      "estupendo"
+    ],
+    "example": {
+      "word": "fetén",
+      "text": "El concierto estuvo fetén."
+    },
+    "exampleSynonym": {
+      "word": "estupendo",
+      "text": "El concierto estuvo estupendo."
+    }
+  },
+  "fibrinolisis": {
+    "definition": "Proceso en que el cuerpo deshace los coágulos de sangre.",
+    "synonyms": [
+      "disolución de coágulos"
+    ],
+    "example": {
+      "word": "fibrinólisis",
+      "text": "El informe menciona la fibrinólisis."
+    },
+    "exampleSynonym": {
+      "word": "disolución de coágulos",
+      "text": "El informe menciona la disolución de coágulos."
+    }
+  },
+  "fijapelo": {
+    "definition": "Producto que mantiene el pelo peinado.",
+    "synonyms": [
+      "fijador del pelo"
+    ],
+    "example": {
+      "word": "fijapelo",
+      "text": "Usó fijapelo antes de salir."
+    },
+    "exampleSynonym": {
+      "word": "fijador del pelo",
+      "text": "Usó fijador del pelo antes de salir."
+    }
+  },
+  "fijativo": {
+    "definition": "Sustancia que protege un dibujo para que no se borre.",
+    "synonyms": [
+      "producto fijador"
+    ],
+    "example": {
+      "word": "fijativo",
+      "text": "Aplicó un fijativo al dibujo."
+    },
+    "exampleSynonym": {
+      "word": "producto fijador",
+      "text": "Aplicó un producto fijador al dibujo."
+    }
+  },
+  "filariasis": {
+    "definition": "Enfermedad causada por pequeños gusanos parásitos.",
+    "synonyms": [
+      "infección por filarias"
+    ],
+    "example": {
+      "word": "filariasis",
+      "text": "El médico explicó la filariasis."
+    },
+    "exampleSynonym": {
+      "word": "infección por filarias",
+      "text": "El médico explicó la infección por filarias."
+    }
+  },
+  "forjadura": {
+    "definition": "Trabajo de dar forma al metal con calor y golpes.",
+    "synonyms": [
+      "forja"
+    ],
+    "example": {
+      "word": "forjadura",
+      "text": "El museo explica la forjadura del metal."
+    },
+    "exampleSynonym": {
+      "word": "forja",
+      "text": "El museo explica la forja del metal."
+    }
+  },
+  "frivolizar": {
+    "definition": "Tratar un asunto serio como si importara poco.",
+    "synonyms": [
+      "quitar importancia"
+    ],
+    "example": {
+      "word": "frivolizar",
+      "text": "No conviene frivolizar el problema."
+    },
+    "exampleSynonym": {
+      "word": "quitar importancia",
+      "text": "No conviene quitar importancia al problema."
+    }
+  },
+  "funambulismo": {
+    "definition": "Arte de caminar sobre una cuerda sin caer.",
+    "synonyms": [
+      "equilibrio sobre cuerda"
+    ],
+    "example": {
+      "word": "funambulismo",
+      "text": "El espectáculo incluye funambulismo."
+    },
+    "exampleSynonym": {
+      "word": "equilibrio sobre cuerda",
+      "text": "El espectáculo incluye equilibrio sobre cuerda."
+    }
+  },
+  "gaguear": {
+    "definition": "Hablar repitiendo sonidos o haciendo pausas sin querer.",
+    "synonyms": [
+      "tartamudear"
+    ],
+    "example": {
+      "word": "gaguear",
+      "text": "Empezó a gaguear al hablar."
+    },
+    "exampleSynonym": {
+      "word": "tartamudear",
+      "text": "Empezó a tartamudear al hablar."
+    }
+  },
+  "gaguera": {
+    "definition": "Dificultad al hablar con pausas o repeticiones involuntarias.",
+    "synonyms": [
+      "tartamudez"
+    ],
+    "example": {
+      "word": "gaguera",
+      "text": "La consulta abordó la gaguera."
+    },
+    "exampleSynonym": {
+      "word": "tartamudez",
+      "text": "La consulta abordó la tartamudez."
+    }
+  },
+  "gamberrada": {
+    "definition": "Acción molesta o dañina hecha sin respeto.",
+    "synonyms": [
+      "trastada"
+    ],
+    "example": {
+      "word": "gamberrada",
+      "text": "La pintada fue una gamberrada."
+    },
+    "exampleSynonym": {
+      "word": "trastada",
+      "text": "La pintada fue una trastada."
+    }
+  },
+  "gamberrismo": {
+    "definition": "Conducta molesta o dañina que falta al respeto a otros.",
+    "synonyms": [
+      "conducta incívica"
+    ],
+    "example": {
+      "word": "gamberrismo",
+      "text": "El barrio denunció el gamberrismo."
+    },
+    "exampleSynonym": {
+      "word": "conducta incívica",
+      "text": "El barrio denunció la conducta incívica."
+    }
+  },
+  "gansterismo": {
+    "definition": "Actividad delictiva de bandas organizadas.",
+    "synonyms": [
+      "crimen organizado"
+    ],
+    "example": {
+      "word": "gansterismo",
+      "text": "El libro trata sobre el gansterismo."
+    },
+    "exampleSynonym": {
+      "word": "crimen organizado",
+      "text": "El libro trata sobre el crimen organizado."
+    }
+  },
+  "gastroscopio": {
+    "definition": "Tubo con cámara que permite ver el interior del estómago.",
+    "synonyms": [
+      "cámara para ver el estómago"
+    ],
+    "example": {
+      "word": "gastroscopio",
+      "text": "El médico usó un gastroscopio."
+    },
+    "exampleSynonym": {
+      "word": "cámara para ver el estómago",
+      "text": "El médico usó una cámara para ver el estómago."
+    }
+  },
+  "generacional": {
+    "definition": "Que tiene relación con personas nacidas en épocas cercanas.",
+    "synonyms": [
+      "de una generación"
+    ],
+    "example": {
+      "word": "generacional",
+      "text": "El estudio analiza el cambio generacional."
+    },
+    "exampleSynonym": {
+      "word": "de una generación",
+      "text": "El estudio analiza el cambio de una generación."
+    }
+  },
+  "geoestrategia": {
+    "definition": "Estudio de cómo la geografía influye en los planes políticos.",
+    "synonyms": [
+      "estrategia geográfica"
+    ],
+    "example": {
+      "word": "geoestrategia",
+      "text": "El curso estudia la geoestrategia."
+    },
+    "exampleSynonym": {
+      "word": "estrategia geográfica",
+      "text": "El curso estudia la estrategia geográfica."
+    }
+  },
+  "germanizar": {
+    "definition": "Dar a algo rasgos de la lengua o cultura alemana.",
+    "synonyms": [
+      "dar rasgos alemanes"
+    ],
+    "example": {
+      "word": "germanizar",
+      "text": "El autor decidió germanizar los nombres."
+    },
+    "exampleSynonym": {
+      "word": "dar rasgos alemanes",
+      "text": "El autor decidió dar rasgos alemanes a los nombres."
+    }
+  },
+  "glicolisis": {
+    "definition": "Proceso en que la célula deshace azúcar para obtener energía.",
+    "synonyms": [
+      "descomposición del azúcar celular"
+    ],
+    "example": {
+      "word": "glicólisis",
+      "text": "La clase estudia la glicólisis."
+    },
+    "exampleSynonym": {
+      "word": "descomposición del azúcar celular",
+      "text": "La clase estudia la descomposición del azúcar celular."
+    }
+  },
+  "globular": {
+    "definition": "Que tiene relación con los glóbulos de la sangre.",
+    "synonyms": [
+      "de los glóbulos"
+    ],
+    "example": {
+      "word": "globular",
+      "text": "El análisis mide el volumen globular."
+    },
+    "exampleSynonym": {
+      "word": "de los glóbulos",
+      "text": "El análisis mide el volumen de los glóbulos."
+    }
+  },
+  "gorroneria": {
+    "definition": "Costumbre de aprovecharse de otros sin aportar nada.",
+    "synonyms": [
+      "abuso de confianza"
+    ],
+    "example": {
+      "word": "gorronería",
+      "text": "Criticó su gorronería."
+    },
+    "exampleSynonym": {
+      "word": "abuso de confianza",
+      "text": "Criticó su abuso de confianza."
+    }
+  },
+  "granulocito": {
+    "definition": "Glóbulo blanco con pequeños gránulos en su interior.",
+    "synonyms": [
+      "glóbulo blanco con gránulos"
+    ],
+    "example": {
+      "word": "granulocito",
+      "text": "El análisis cuenta cada granulocito."
+    },
+    "exampleSynonym": {
+      "word": "glóbulo blanco con gránulos",
+      "text": "El análisis cuenta cada glóbulo blanco con gránulos."
+    }
+  },
+  "granulocitosis": {
+    "definition": "Cantidad anormalmente alta de ciertos glóbulos blancos.",
+    "synonyms": [
+      "nivel alto de glóbulos blancos"
+    ],
+    "example": {
+      "word": "granulocitosis",
+      "text": "El informe menciona granulocitosis."
+    },
+    "exampleSynonym": {
+      "word": "nivel alto de glóbulos blancos",
+      "text": "El informe menciona un nivel alto de glóbulos blancos."
+    }
+  },
+  "guardalmacen": {
+    "definition": "Persona responsable de los productos guardados en un almacén.",
+    "synonyms": [
+      "responsable del almacén"
+    ],
+    "example": {
+      "word": "guardalmacén",
+      "text": "El guardalmacén revisó las cajas."
+    },
+    "exampleSynonym": {
+      "word": "responsable del almacén",
+      "text": "El responsable del almacén revisó las cajas."
+    }
+  },
+  "hemoderivado": {
+    "definition": "Producto que se obtiene a partir de la sangre.",
+    "synonyms": [
+      "producto de la sangre"
+    ],
+    "example": {
+      "word": "hemoderivado",
+      "text": "El informe menciona un hemoderivado."
+    },
+    "exampleSynonym": {
+      "word": "producto de la sangre",
+      "text": "El informe menciona un producto de la sangre."
+    }
+  },
+  "hemodializador": {
+    "definition": "Aparato que filtra la sangre durante la diálisis.",
+    "synonyms": [
+      "filtro de diálisis"
+    ],
+    "example": {
+      "word": "hemodializador",
+      "text": "El centro revisó el hemodializador."
+    },
+    "exampleSynonym": {
+      "word": "filtro de diálisis",
+      "text": "El centro revisó el filtro de diálisis."
+    }
+  },
+  "hemograma": {
+    "definition": "Análisis que cuenta y estudia las células de la sangre.",
+    "synonyms": [
+      "análisis de células sanguíneas"
+    ],
+    "example": {
+      "word": "hemograma",
+      "text": "La médica pidió un hemograma."
+    },
+    "exampleSynonym": {
+      "word": "análisis de células sanguíneas",
+      "text": "La médica pidió un análisis de células sanguíneas."
+    }
+  },
+  "hemolizar": {
+    "definition": "Romper los glóbulos rojos y liberar su contenido.",
+    "synonyms": [
+      "romper"
+    ],
+    "example": {
+      "word": "hemolizar",
+      "text": "La muestra puede hemolizarse."
+    },
+    "exampleSynonym": {
+      "word": "romper",
+      "text": "La muestra puede romper sus glóbulos rojos."
+    }
+  },
+  "hemotorax": {
+    "definition": "Acumulación de sangre entre el pulmón y la pared del pecho.",
+    "synonyms": [
+      "sangre en la pleura"
+    ],
+    "example": {
+      "word": "hemotórax",
+      "text": "El informe menciona un hemotórax."
+    },
+    "exampleSynonym": {
+      "word": "sangre en la pleura",
+      "text": "El informe menciona sangre en la pleura."
+    }
+  },
+  "hervidero": {
+    "definition": "Movimiento y ruido del agua cuando hierve.",
+    "synonyms": [
+      "burbujeo"
+    ],
+    "example": {
+      "word": "hervidero",
+      "text": "Se oía el hervidero del agua."
+    },
+    "exampleSynonym": {
+      "word": "burbujeo",
+      "text": "Se oía el burbujeo del agua."
+    }
+  },
+  "hidatidosis": {
+    "definition": "Enfermedad en que un parásito forma quistes en órganos.",
+    "synonyms": [
+      "infección por equinococo"
+    ],
+    "example": {
+      "word": "hidatidosis",
+      "text": "El informe menciona hidatidosis."
+    },
+    "exampleSynonym": {
+      "word": "infección por equinococo",
+      "text": "El informe menciona una infección por equinococo."
+    }
+  },
+  "hieratismo": {
+    "definition": "Estilo rígido de algunas pinturas y esculturas religiosas.",
+    "synonyms": [
+      "rigidez de formas"
+    ],
+    "example": {
+      "word": "hieratismo",
+      "text": "El museo explica el hieratismo."
+    },
+    "exampleSynonym": {
+      "word": "rigidez de formas",
+      "text": "El museo explica esa rigidez de formas."
+    }
+  },
+  "hitlerismo": {
+    "definition": "Ideología y régimen autoritario de Hitler en Alemania.",
+    "synonyms": [
+      "nazismo"
+    ],
+    "example": {
+      "word": "hitlerismo",
+      "text": "El libro estudia el hitlerismo."
+    },
+    "exampleSynonym": {
+      "word": "nazismo",
+      "text": "El libro estudia el nazismo."
+    }
+  },
+  "hociquear": {
+    "definition": "Mover el hocico para buscar o tocar algo.",
+    "synonyms": [
+      "husmear"
+    ],
+    "example": {
+      "word": "hociquear",
+      "text": "El cerdo empezó a hociquear."
+    },
+    "exampleSynonym": {
+      "word": "husmear",
+      "text": "El cerdo empezó a husmear."
+    }
+  },
+  "indoctrinar": {
+    "definition": "Enseñar ideas insistentemente sin permitir que se cuestionen.",
+    "synonyms": [
+      "adoctrinar"
+    ],
+    "example": {
+      "word": "indoctrinar",
+      "text": "El texto critica indoctrinar al grupo."
+    },
+    "exampleSynonym": {
+      "word": "adoctrinar",
+      "text": "El texto critica adoctrinar al grupo."
+    }
+  },
+  "insubordinar": {
+    "definition": "Animar a alguien a desobedecer una autoridad.",
+    "synonyms": [
+      "incitar a desobedecer"
+    ],
+    "example": {
+      "word": "insubordinar",
+      "text": "Intentó insubordinar al grupo."
+    },
+    "exampleSynonym": {
+      "word": "incitar a desobedecer",
+      "text": "Intentó incitar a desobedecer al grupo."
+    }
+  },
+  "insulinodependiente": {
+    "definition": "Que necesita insulina como parte de su tratamiento.",
+    "synonyms": [
+      "que requiere insulina"
+    ],
+    "example": {
+      "word": "insulinodependiente",
+      "text": "El informe dice que es insulinodependiente."
+    },
+    "exampleSynonym": {
+      "word": "que requiere insulina",
+      "text": "El informe dice que requiere insulina."
+    }
+  },
+  "intelectualizar": {
+    "definition": "Tratar algo solo con ideas y dejar de lado las emociones.",
+    "synonyms": [
+      "racionalizar"
+    ],
+    "example": {
+      "word": "intelectualizar",
+      "text": "Tiende a intelectualizar sus problemas."
+    },
+    "exampleSynonym": {
+      "word": "racionalizar",
+      "text": "Tiende a racionalizar sus problemas."
+    }
+  },
+  "interdental": {
+    "definition": "Dicho de un sonido, que se pronuncia entre los dientes.",
+    "synonyms": [
+      "entre los dientes"
+    ],
+    "example": {
+      "word": "interdental",
+      "text": "La clase estudia un sonido interdental."
+    },
+    "exampleSynonym": {
+      "word": "entre los dientes",
+      "text": "La clase estudia un sonido entre los dientes."
+    }
+  },
+  "interferencial": {
+    "definition": "Que tiene relación con una interferencia.",
+    "synonyms": [
+      "de interferencia"
+    ],
+    "example": {
+      "word": "interferencial",
+      "text": "El informe describe un efecto interferencial."
+    },
+    "exampleSynonym": {
+      "word": "de interferencia",
+      "text": "El informe describe un efecto de interferencia."
+    }
+  },
+  "intransitividad": {
+    "definition": "Rasgo de un verbo que no lleva complemento directo.",
+    "synonyms": [
+      "carácter intransitivo"
+    ],
+    "example": {
+      "word": "intransitividad",
+      "text": "La clase estudia la intransitividad."
+    },
+    "exampleSynonym": {
+      "word": "carácter intransitivo",
+      "text": "La clase estudia el carácter intransitivo."
+    }
+  },
+  "irredentismo": {
+    "definition": "Idea política de unir a un país territorios considerados propios.",
+    "synonyms": [
+      "nacionalismo territorial"
+    ],
+    "example": {
+      "word": "irredentismo",
+      "text": "El libro estudia el irredentismo."
+    },
+    "exampleSynonym": {
+      "word": "nacionalismo territorial",
+      "text": "El libro estudia el nacionalismo territorial."
+    }
+  },
+  "jorobadura": {
+    "definition": "Curva o bulto en la espalda.",
+    "synonyms": [
+      "joroba"
+    ],
+    "example": {
+      "word": "jorobadura",
+      "text": "El dibujo muestra una jorobadura."
+    },
+    "exampleSynonym": {
+      "word": "joroba",
+      "text": "El dibujo muestra una joroba."
+    }
+  },
+  "juglara": {
+    "definition": "Mujer medieval que cantaba o recitaba poemas al público.",
+    "synonyms": [
+      "artista medieval"
+    ],
+    "example": {
+      "word": "juglara",
+      "text": "La juglara recitó un poema."
+    },
+    "exampleSynonym": {
+      "word": "artista medieval",
+      "text": "La artista medieval recitó un poema."
+    }
+  },
+  "juglaresa": {
+    "definition": "Mujer medieval que entretenía al público con canciones o poemas.",
+    "synonyms": [
+      "artista medieval"
+    ],
+    "example": {
+      "word": "juglaresa",
+      "text": "La juglaresa cantó en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "artista medieval",
+      "text": "La artista medieval cantó en la plaza."
+    }
+  },
+  "latazo": {
+    "definition": "Molestia o aburrimiento que causa algo repetitivo.",
+    "synonyms": [
+      "fastidio"
+    ],
+    "example": {
+      "word": "latazo",
+      "text": "La espera fue un latazo."
+    },
+    "exampleSynonym": {
+      "word": "fastidio",
+      "text": "La espera fue un fastidio."
+    }
+  },
+  "lateralizar": {
+    "definition": "Colocar o mover algo hacia un lado.",
+    "synonyms": [
+      "mover hacia un lado"
+    ],
+    "example": {
+      "word": "lateralizar",
+      "text": "Hay que lateralizar la pieza."
+    },
+    "exampleSynonym": {
+      "word": "mover hacia un lado",
+      "text": "Hay que mover hacia un lado la pieza."
+    }
+  },
+  "legionelosis": {
+    "definition": "Enfermedad causada por bacterias llamadas legionelas.",
+    "synonyms": [
+      "infección por legionela"
+    ],
+    "example": {
+      "word": "legionelosis",
+      "text": "El informe menciona legionelosis."
+    },
+    "exampleSynonym": {
+      "word": "infección por legionela",
+      "text": "El informe menciona una infección por legionela."
+    }
+  },
+  "lesbianismo": {
+    "definition": "Orientación de las mujeres que sienten atracción por otras mujeres.",
+    "synonyms": [
+      "homosexualidad femenina"
+    ],
+    "example": {
+      "word": "lesbianismo",
+      "text": "El libro trata sobre el lesbianismo."
+    },
+    "exampleSynonym": {
+      "word": "homosexualidad femenina",
+      "text": "El libro trata sobre la homosexualidad femenina."
+    }
+  },
+  "lloradera": {
+    "definition": "Llanto abundante por algo que parece poco importante.",
+    "synonyms": [
+      "llantina"
+    ],
+    "example": {
+      "word": "lloradera",
+      "text": "La escena muestra una lloradera."
+    },
+    "exampleSynonym": {
+      "word": "llantina",
+      "text": "La escena muestra una llantina."
+    }
+  },
+  "malasangre": {
+    "definition": "Persona cruel o vengativa. Se dice de manera informal.",
+    "synonyms": [
+      "persona cruel"
+    ],
+    "example": {
+      "word": "malasangre",
+      "text": "El relato lo llama malasangre."
+    },
+    "exampleSynonym": {
+      "word": "persona cruel",
+      "text": "El relato lo llama persona cruel."
+    }
+  },
+  "marimorena": {
+    "definition": "Riña ruidosa entre varias personas.",
+    "synonyms": [
+      "alboroto"
+    ],
+    "example": {
+      "word": "marimorena",
+      "text": "Se armó una marimorena en la plaza."
+    },
+    "exampleSynonym": {
+      "word": "alboroto",
+      "text": "Se armó un alboroto en la plaza."
+    }
+  },
+  "marisqueo": {
+    "definition": "Actividad de recoger mariscos en la costa.",
+    "synonyms": [
+      "recolección de mariscos"
+    ],
+    "example": {
+      "word": "marisqueo",
+      "text": "Viven del marisqueo."
+    },
+    "exampleSynonym": {
+      "word": "recolección de mariscos",
+      "text": "Viven de la recolección de mariscos."
+    }
+  },
+  "marisqueria": {
+    "definition": "Lugar donde se venden o sirven mariscos.",
+    "synonyms": [
+      "restaurante de mariscos"
+    ],
+    "example": {
+      "word": "marisquería",
+      "text": "Comieron en una marisquería."
+    },
+    "exampleSynonym": {
+      "word": "restaurante de mariscos",
+      "text": "Comieron en un restaurante de mariscos."
+    }
+  },
+  "maternizar": {
+    "definition": "Dar a alguien cualidades propias de una madre.",
+    "synonyms": [
+      "dar cualidades maternales"
+    ],
+    "example": {
+      "word": "maternizar",
+      "text": "El texto explica qué es maternizar."
+    },
+    "exampleSynonym": {
+      "word": "dar cualidades maternales",
+      "text": "El texto explica cómo dar cualidades maternales."
+    }
+  },
+  "maxilofacial": {
+    "definition": "Que tiene relación con los huesos de la cara y mandíbula.",
+    "synonyms": [
+      "de la cara y mandíbula"
+    ],
+    "example": {
+      "word": "maxilofacial",
+      "text": "Pidieron una consulta maxilofacial."
+    },
+    "exampleSynonym": {
+      "word": "de la cara y mandíbula",
+      "text": "Pidieron una consulta de la cara y mandíbula."
+    }
+  },
+  "mayear": {
+    "definition": "Hacer el tiempo templado que suele hacer en mayo.",
+    "synonyms": [
+      "hacer tiempo de mayo"
+    ],
+    "example": {
+      "word": "mayear",
+      "text": "Hoy parece mayear."
+    },
+    "exampleSynonym": {
+      "word": "hacer tiempo de mayo",
+      "text": "Hoy parece hacer tiempo de mayo."
+    }
+  },
+  "medievalismo": {
+    "definition": "Influencia o rasgos propios de la Edad Media.",
+    "synonyms": [
+      "influencia medieval"
+    ],
+    "example": {
+      "word": "medievalismo",
+      "text": "El museo estudia el medievalismo."
+    },
+    "exampleSynonym": {
+      "word": "influencia medieval",
+      "text": "El museo estudia la influencia medieval."
+    }
+  },
+  "meloncillo": {
+    "definition": "Mamífero de la península ibérica parecido a la mangosta.",
+    "synonyms": [
+      "mamífero parecido a la mangosta"
+    ],
+    "example": {
+      "word": "meloncillo",
+      "text": "Vieron un meloncillo en el campo."
+    },
+    "exampleSynonym": {
+      "word": "mamífero parecido a la mangosta",
+      "text": "Vieron un mamífero parecido a la mangosta en el campo."
+    }
+  },
+  "mesenquimal": {
+    "definition": "Que tiene relación con un tejido que forma partes del embrión.",
+    "synonyms": [
+      "del mesénquima"
+    ],
+    "example": {
+      "word": "mesenquimal",
+      "text": "El informe menciona tejido mesenquimal."
+    },
+    "exampleSynonym": {
+      "word": "del mesénquima",
+      "text": "El informe menciona tejido del mesénquima."
+    }
+  },
+  "microcirugia": {
+    "definition": "Operación que usa un microscopio y herramientas muy pequeñas.",
+    "synonyms": [
+      "cirugía con microscopio"
+    ],
+    "example": {
+      "word": "microcirugía",
+      "text": "El centro practica microcirugía."
+    },
+    "exampleSynonym": {
+      "word": "cirugía con microscopio",
+      "text": "El centro practica cirugía con microscopio."
+    }
+  },
+  "militarada": {
+    "definition": "Golpe de Estado o intento dirigido por militares.",
+    "synonyms": [
+      "golpe militar"
+    ],
+    "example": {
+      "word": "militarada",
+      "text": "El libro describe una militarada."
+    },
+    "exampleSynonym": {
+      "word": "golpe militar",
+      "text": "El libro describe un golpe militar."
+    }
+  },
+  "monjil": {
+    "definition": "Que tiene relación con las monjas.",
+    "synonyms": [
+      "de las monjas"
+    ],
+    "example": {
+      "word": "monjil",
+      "text": "Visitó el convento monjil."
+    },
+    "exampleSynonym": {
+      "word": "de las monjas",
+      "text": "Visitó el convento de las monjas."
+    }
+  },
+  "monocito": {
+    "definition": "Glóbulo blanco que ayuda a defender el cuerpo.",
+    "synonyms": [
+      "glóbulo"
+    ],
+    "example": {
+      "word": "monocito",
+      "text": "El análisis cuenta los monocitos."
+    },
+    "exampleSynonym": {
+      "word": "glóbulo",
+      "text": "El análisis cuenta cada glóbulo blanco."
+    }
+  },
+  "mosaismo": {
+    "definition": "Religión basada en las leyes atribuidas a Moisés.",
+    "synonyms": [
+      "religión mosaica"
+    ],
+    "example": {
+      "word": "mosaísmo",
+      "text": "El curso estudia el mosaísmo."
+    },
+    "exampleSynonym": {
+      "word": "religión mosaica",
+      "text": "El curso estudia la religión mosaica."
+    }
+  },
+  "motejar": {
+    "definition": "Criticar a alguien con un apodo burlón.",
+    "synonyms": [
+      "poner un apodo burlón"
+    ],
+    "example": {
+      "word": "motejar",
+      "text": "No quiso motejar al vecino."
+    },
+    "exampleSynonym": {
+      "word": "poner un apodo burlón",
+      "text": "No quiso poner un apodo burlón al vecino."
+    }
+  },
+  "motovelero": {
+    "definition": "Barco de vela que también tiene motor.",
+    "synonyms": [
+      "velero con motor"
+    ],
+    "example": {
+      "word": "motovelero",
+      "text": "Llegaron en un motovelero."
+    },
+    "exampleSynonym": {
+      "word": "velero con motor",
+      "text": "Llegaron en un velero con motor."
+    }
+  },
+  "muguet": {
+    "definition": "Infección de la boca que causa placas blancas.",
+    "synonyms": [
+      "candidiasis oral"
+    ],
+    "example": {
+      "word": "muguet",
+      "text": "El médico mencionó el muguet."
+    },
+    "exampleSynonym": {
+      "word": "candidiasis oral",
+      "text": "El médico mencionó la candidiasis oral."
+    }
+  },
+  "municipalismo": {
+    "definition": "Idea que defiende que los municipios decidan sus propios asuntos.",
+    "synonyms": [
+      "defensa de la autonomía municipal"
+    ],
+    "example": {
+      "word": "municipalismo",
+      "text": "El libro estudia el municipalismo."
+    },
+    "exampleSynonym": {
+      "word": "defensa de la autonomía municipal",
+      "text": "El libro estudia la defensa de la autonomía municipal."
+    }
+  },
+  "muralismo": {
+    "definition": "Arte de crear pinturas sobre paredes.",
+    "synonyms": [
+      "arte mural"
+    ],
+    "example": {
+      "word": "muralismo",
+      "text": "La exposición trata sobre el muralismo."
+    },
+    "exampleSynonym": {
+      "word": "arte mural",
+      "text": "La exposición trata sobre el arte mural."
+    }
+  }
+}
