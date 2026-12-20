@@ -1,0 +1,1402 @@
+{
+  "iniciativa": {
+    "definition": "Capacidad de empezar algo o proponerlo por cuenta propia.",
+    "synonyms": [
+      "iniciativa propia"
+    ],
+    "example": {
+      "word": "iniciativa",
+      "text": "Tomó la iniciativa de llamar."
+    },
+    "exampleSynonym": {
+      "word": "iniciativa propia",
+      "text": "Llamó por iniciativa propia."
+    }
+  },
+  "internado": {
+    "definition": "Centro donde los estudiantes viven mientras estudian.",
+    "synonyms": [
+      "colegio interno"
+    ],
+    "example": {
+      "word": "internado",
+      "text": "Estudió en un internado."
+    },
+    "exampleSynonym": {
+      "word": "colegio interno",
+      "text": "Estudió en un colegio interno."
+    }
+  },
+  "interrogante": {
+    "definition": "Pregunta o asunto que todavía no tiene respuesta.",
+    "synonyms": [
+      "pregunta"
+    ],
+    "example": {
+      "word": "interrogante",
+      "text": "Queda un interrogante sobre el coste."
+    },
+    "exampleSynonym": {
+      "word": "pregunta",
+      "text": "Queda una pregunta sobre el coste."
+    }
+  },
+  "interrogar": {
+    "definition": "Hacer preguntas para obtener información.",
+    "synonyms": [
+      "preguntar"
+    ],
+    "example": {
+      "word": "interrogar",
+      "text": "El juez decidió interrogar al testigo."
+    },
+    "exampleSynonym": {
+      "word": "preguntar",
+      "text": "El juez decidió preguntar al testigo."
+    }
+  },
+  "intriga": {
+    "definition": "Plan secreto para engañar o perjudicar a alguien.",
+    "synonyms": [
+      "engaño"
+    ],
+    "example": {
+      "word": "intriga",
+      "text": "El relato cuenta una intriga familiar."
+    },
+    "exampleSynonym": {
+      "word": "engaño",
+      "text": "El relato cuenta un engaño familiar."
+    }
+  },
+  "invocar": {
+    "definition": "Pedir ayuda o citar una norma para apoyar una idea.",
+    "synonyms": [
+      "apelar a"
+    ],
+    "example": {
+      "word": "invocar",
+      "text": "Decidió invocar la norma."
+    },
+    "exampleSynonym": {
+      "word": "apelar a",
+      "text": "Decidió apelar a la norma."
+    }
+  },
+  "jugarreta": {
+    "definition": "Mala pasada que sorprende o perjudica a alguien.",
+    "synonyms": [
+      "trastada"
+    ],
+    "example": {
+      "word": "jugarreta",
+      "text": "Le hicieron una jugarreta."
+    },
+    "exampleSynonym": {
+      "word": "trastada",
+      "text": "Le hicieron una trastada."
+    }
+  },
+  "kabuki": {
+    "definition": "Teatro japonés que combina actuación, música y gestos.",
+    "synonyms": [
+      "teatro japonés"
+    ],
+    "example": {
+      "word": "kabuki",
+      "text": "Vieron una obra de kabuki."
+    },
+    "exampleSynonym": {
+      "word": "teatro japonés",
+      "text": "Vieron una obra de teatro japonés."
+    }
+  },
+  "kremlin": {
+    "definition": "Recinto antiguo rodeado de murallas en una ciudad rusa.",
+    "synonyms": [
+      "recinto amurallado"
+    ],
+    "example": {
+      "word": "kremlin",
+      "text": "Visitaron el kremlin de Moscú."
+    },
+    "exampleSynonym": {
+      "word": "recinto amurallado",
+      "text": "Visitaron el recinto amurallado de Moscú."
+    }
+  },
+  "ladrar": {
+    "definition": "Hacer un perro su sonido fuerte y breve.",
+    "synonyms": [
+      "dar ladridos"
+    ],
+    "example": {
+      "word": "ladrar",
+      "text": "El perro empezó a ladrar."
+    },
+    "exampleSynonym": {
+      "word": "dar ladridos",
+      "text": "El perro empezó a dar ladridos."
+    }
+  },
+  "ladrido": {
+    "definition": "Sonido fuerte y breve que hace un perro.",
+    "synonyms": [
+      "voz del perro"
+    ],
+    "example": {
+      "word": "ladrido",
+      "text": "Oyó un ladrido en el patio."
+    },
+    "exampleSynonym": {
+      "word": "voz del perro",
+      "text": "Oyó la voz del perro en el patio."
+    }
+  },
+  "ladrillo": {
+    "definition": "Pieza de barro cocido que se usa para construir.",
+    "synonyms": [
+      "bloque de arcilla"
+    ],
+    "example": {
+      "word": "ladrillo",
+      "text": "El muro tiene un ladrillo rojo."
+    },
+    "exampleSynonym": {
+      "word": "bloque de arcilla",
+      "text": "El muro tiene un bloque de arcilla rojo."
+    }
+  },
+  "lama": {
+    "definition": "Maestro espiritual del budismo tibetano.",
+    "synonyms": [
+      "maestro budista"
+    ],
+    "example": {
+      "word": "lama",
+      "text": "El lama recibió a los visitantes."
+    },
+    "exampleSynonym": {
+      "word": "maestro budista",
+      "text": "El maestro budista recibió a los visitantes."
+    }
+  },
+  "lambda": {
+    "definition": "Letra del alfabeto griego escrita λ.",
+    "synonyms": [
+      "letra griega"
+    ],
+    "example": {
+      "word": "lambda",
+      "text": "Escribió una lambda en la fórmula."
+    },
+    "exampleSynonym": {
+      "word": "letra griega",
+      "text": "Escribió una letra griega en la fórmula."
+    }
+  },
+  "lance": {
+    "definition": "Suceso importante, a menudo difícil.",
+    "synonyms": [
+      "episodio"
+    ],
+    "example": {
+      "word": "lance",
+      "text": "El viaje tuvo un lance inesperado."
+    },
+    "exampleSynonym": {
+      "word": "episodio",
+      "text": "El viaje tuvo un episodio inesperado."
+    }
+  },
+  "lascivo": {
+    "definition": "Que siente o muestra un deseo sexual intenso.",
+    "synonyms": [
+      "lujurioso"
+    ],
+    "example": {
+      "word": "lascivo",
+      "text": "El relato describe un gesto lascivo."
+    },
+    "exampleSynonym": {
+      "word": "lujurioso",
+      "text": "El relato describe un gesto lujurioso."
+    }
+  },
+  "lemur": {
+    "definition": "Animal de Madagascar con ojos grandes y, a menudo, cola larga.",
+    "synonyms": [
+      "primate de Madagascar"
+    ],
+    "example": {
+      "word": "lémur",
+      "text": "El zoo cuida un lémur."
+    },
+    "exampleSynonym": {
+      "word": "primate de Madagascar",
+      "text": "El zoo cuida un primate de Madagascar."
+    }
+  },
+  "lesbiana": {
+    "definition": "Mujer que siente atracción romántica o sexual por otras mujeres.",
+    "synonyms": [
+      "mujer homosexual"
+    ],
+    "example": {
+      "word": "lesbiana",
+      "text": "La protagonista es lesbiana."
+    },
+    "exampleSynonym": {
+      "word": "mujer homosexual",
+      "text": "La protagonista es una mujer homosexual."
+    }
+  },
+  "libertino": {
+    "definition": "Que busca mucho los placeres, especialmente los sexuales.",
+    "synonyms": [
+      "licencioso"
+    ],
+    "example": {
+      "word": "libertino",
+      "text": "El libro presenta a un personaje libertino."
+    },
+    "exampleSynonym": {
+      "word": "licencioso",
+      "text": "El libro presenta a un personaje licencioso."
+    }
+  },
+  "lira": {
+    "definition": "Instrumento musical antiguo con cuerdas sujetas a un marco.",
+    "synonyms": [
+      "instrumento de cuerda"
+    ],
+    "example": {
+      "word": "lira",
+      "text": "El museo muestra una lira."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de cuerda",
+      "text": "El museo muestra un instrumento de cuerda."
+    }
+  },
+  "litro": {
+    "definition": "Unidad para medir el volumen de un líquido.",
+    "synonyms": [
+      "unidad de volumen"
+    ],
+    "example": {
+      "word": "litro",
+      "text": "Compró un litro de leche."
+    },
+    "exampleSynonym": {
+      "word": "unidad de volumen",
+      "text": "Compró una unidad de volumen de leche."
+    }
+  },
+  "lobby": {
+    "definition": "Grupo que intenta influir en decisiones públicas o empresariales.",
+    "synonyms": [
+      "grupo de presión"
+    ],
+    "example": {
+      "word": "lobby",
+      "text": "El lobby pidió una reunión."
+    },
+    "exampleSynonym": {
+      "word": "grupo de presión",
+      "text": "El grupo de presión pidió una reunión."
+    }
+  },
+  "mafia": {
+    "definition": "Organización criminal que actúa en secreto.",
+    "synonyms": [
+      "organización criminal"
+    ],
+    "example": {
+      "word": "mafia",
+      "text": "El juicio trató sobre la mafia."
+    },
+    "exampleSynonym": {
+      "word": "organización criminal",
+      "text": "El juicio trató sobre esa organización criminal."
+    }
+  },
+  "magistrado": {
+    "definition": "Juez que suele formar parte de un tribunal superior.",
+    "synonyms": [
+      "juez"
+    ],
+    "example": {
+      "word": "magistrado",
+      "text": "El magistrado leyó la sentencia."
+    },
+    "exampleSynonym": {
+      "word": "juez",
+      "text": "El juez leyó la sentencia."
+    }
+  },
+  "mago": {
+    "definition": "Persona que practica trucos de magia o supuestos poderes mágicos.",
+    "synonyms": [
+      "ilusionista"
+    ],
+    "example": {
+      "word": "mago",
+      "text": "El mago actuó en el teatro."
+    },
+    "exampleSynonym": {
+      "word": "ilusionista",
+      "text": "El ilusionista actuó en el teatro."
+    }
+  },
+  "maleante": {
+    "definition": "Persona que comete delitos.",
+    "synonyms": [
+      "delincuente"
+    ],
+    "example": {
+      "word": "maleante",
+      "text": "El relato presenta a un maleante."
+    },
+    "exampleSynonym": {
+      "word": "delincuente",
+      "text": "El relato presenta a un delincuente."
+    }
+  },
+  "malvado": {
+    "definition": "Que hace daño a otros de forma intencionada.",
+    "synonyms": [
+      "cruel"
+    ],
+    "example": {
+      "word": "malvado",
+      "text": "Era un personaje malvado."
+    },
+    "exampleSynonym": {
+      "word": "cruel",
+      "text": "Era un personaje cruel."
+    }
+  },
+  "mandala": {
+    "definition": "Dibujo de formas geométricas usado para meditar.",
+    "synonyms": [
+      "dibujo de meditación"
+    ],
+    "example": {
+      "word": "mandala",
+      "text": "Pintó un mandala en el taller."
+    },
+    "exampleSynonym": {
+      "word": "dibujo de meditación",
+      "text": "Pintó un dibujo de meditación en el taller."
+    }
+  },
+  "mandato": {
+    "definition": "Orden que alguien debe cumplir. También, encargo de actuar por otra persona.",
+    "synonyms": [
+      "encargo"
+    ],
+    "example": {
+      "word": "mandato",
+      "text": "Aceptó el mandato de representar al grupo."
+    },
+    "exampleSynonym": {
+      "word": "encargo",
+      "text": "Aceptó el encargo de representar al grupo."
+    }
+  },
+  "mangosta": {
+    "definition": "Mamífero pequeño de cuerpo alargado y patas cortas.",
+    "synonyms": [
+      "mamífero de cuerpo alargado"
+    ],
+    "example": {
+      "word": "mangosta",
+      "text": "La mangosta cruzó el camino."
+    },
+    "exampleSynonym": {
+      "word": "mamífero de cuerpo alargado",
+      "text": "El mamífero de cuerpo alargado cruzó el camino."
+    }
+  },
+  "manija": {
+    "definition": "Parte que se agarra para abrir o mover algo.",
+    "synonyms": [
+      "mango"
+    ],
+    "example": {
+      "word": "manija",
+      "text": "Giró la manija de la puerta."
+    },
+    "exampleSynonym": {
+      "word": "mango",
+      "text": "Giró el mango de la puerta."
+    }
+  },
+  "maniqui": {
+    "definition": "Figura con forma humana usada para mostrar ropa.",
+    "synonyms": [
+      "figura de exhibición"
+    ],
+    "example": {
+      "word": "maniquí",
+      "text": "El escaparate tiene un maniquí."
+    },
+    "exampleSynonym": {
+      "word": "figura de exhibición",
+      "text": "El escaparate tiene una figura de exhibición."
+    }
+  },
+  "marco": {
+    "definition": "Situación o entorno que ayuda a entender un hecho.",
+    "synonyms": [
+      "contexto"
+    ],
+    "example": {
+      "word": "marco",
+      "text": "Explicó el marco de la decisión."
+    },
+    "exampleSynonym": {
+      "word": "contexto",
+      "text": "Explicó el contexto de la decisión."
+    }
+  },
+  "marfil": {
+    "definition": "Material duro y blanco de los colmillos de algunos animales.",
+    "synonyms": [
+      "material de colmillo"
+    ],
+    "example": {
+      "word": "marfil",
+      "text": "La pieza antigua es de marfil."
+    },
+    "exampleSynonym": {
+      "word": "material de colmillo",
+      "text": "La pieza antigua usa material de colmillo."
+    }
+  },
+  "marga": {
+    "definition": "Roca formada por una mezcla de arcilla y caliza.",
+    "synonyms": [
+      "roca arcillosa"
+    ],
+    "example": {
+      "word": "marga",
+      "text": "Encontraron marga en el terreno."
+    },
+    "exampleSynonym": {
+      "word": "roca arcillosa",
+      "text": "Encontraron roca arcillosa en el terreno."
+    }
+  },
+  "marta": {
+    "definition": "Mamífero de cuerpo alargado y pelo espeso.",
+    "synonyms": [
+      "mamífero alargado"
+    ],
+    "example": {
+      "word": "marta",
+      "text": "Vieron una marta en el bosque."
+    },
+    "exampleSynonym": {
+      "word": "mamífero alargado",
+      "text": "Vieron un mamífero alargado en el bosque."
+    }
+  },
+  "maton": {
+    "definition": "Persona que amenaza o maltrata para dar miedo.",
+    "synonyms": [
+      "abusón"
+    ],
+    "example": {
+      "word": "matón",
+      "text": "El relato describe a un matón."
+    },
+    "exampleSynonym": {
+      "word": "abusón",
+      "text": "El relato describe a un abusón."
+    }
+  },
+  "matorral": {
+    "definition": "Terreno cubierto de arbustos y plantas bajas.",
+    "synonyms": [
+      "monte bajo"
+    ],
+    "example": {
+      "word": "matorral",
+      "text": "El sendero cruza el matorral."
+    },
+    "exampleSynonym": {
+      "word": "monte bajo",
+      "text": "El sendero cruza el monte bajo."
+    }
+  },
+  "mecha": {
+    "definition": "Tira que mantiene encendida la llama de una vela.",
+    "synonyms": [
+      "pabilo"
+    ],
+    "example": {
+      "word": "mecha",
+      "text": "La mecha de la vela ardía."
+    },
+    "exampleSynonym": {
+      "word": "pabilo",
+      "text": "El pabilo de la vela ardía."
+    }
+  },
+  "medidor": {
+    "definition": "Aparato que mide una cantidad o registra un consumo.",
+    "synonyms": [
+      "instrumento de medida"
+    ],
+    "example": {
+      "word": "medidor",
+      "text": "Leyó el medidor de agua."
+    },
+    "exampleSynonym": {
+      "word": "instrumento de medida",
+      "text": "Leyó el instrumento de medida del agua."
+    }
+  },
+  "metafora": {
+    "definition": "Forma de hablar que usa el nombre de algo parecido.",
+    "synonyms": [
+      "sentido figurado"
+    ],
+    "example": {
+      "word": "metáfora",
+      "text": "El poema usa una metáfora."
+    },
+    "exampleSynonym": {
+      "word": "sentido figurado",
+      "text": "El poema usa una expresión en sentido figurado."
+    }
+  },
+  "mineria": {
+    "definition": "Actividad de buscar y extraer minerales de la tierra.",
+    "synonyms": [
+      "extracción de minerales"
+    ],
+    "example": {
+      "word": "minería",
+      "text": "El curso trata sobre minería."
+    },
+    "exampleSynonym": {
+      "word": "extracción de minerales",
+      "text": "El curso trata sobre extracción de minerales."
+    }
+  },
+  "ministerio": {
+    "definition": "Parte del Gobierno que se ocupa de un tema público.",
+    "synonyms": [
+      "departamento del Gobierno"
+    ],
+    "example": {
+      "word": "ministerio",
+      "text": "El ministerio publicó el aviso."
+    },
+    "exampleSynonym": {
+      "word": "departamento del Gobierno",
+      "text": "El departamento del Gobierno publicó el aviso."
+    }
+  },
+  "mirra": {
+    "definition": "Sustancia aromática que se obtiene de algunos árboles.",
+    "synonyms": [
+      "resina aromática"
+    ],
+    "example": {
+      "word": "mirra",
+      "text": "La muestra contiene mirra."
+    },
+    "exampleSynonym": {
+      "word": "resina aromática",
+      "text": "La muestra contiene resina aromática."
+    }
+  },
+  "moco": {
+    "definition": "Sustancia espesa que produce la nariz y otras partes del cuerpo.",
+    "synonyms": [
+      "mucosidad"
+    ],
+    "example": {
+      "word": "moco",
+      "text": "El médico preguntó por el moco nasal."
+    },
+    "exampleSynonym": {
+      "word": "mucosidad",
+      "text": "El médico preguntó por la mucosidad nasal."
+    }
+  },
+  "molido": {
+    "definition": "Reducido a trozos pequeños o polvo al molerlo.",
+    "synonyms": [
+      "triturado"
+    ],
+    "example": {
+      "word": "molido",
+      "text": "Añadió café molido."
+    },
+    "exampleSynonym": {
+      "word": "triturado",
+      "text": "Añadió café triturado."
+    }
+  },
+  "momia": {
+    "definition": "Cuerpo muerto conservado al secarse o mediante un tratamiento.",
+    "synonyms": [
+      "cuerpo conservado"
+    ],
+    "example": {
+      "word": "momia",
+      "text": "El museo muestra una momia."
+    },
+    "exampleSynonym": {
+      "word": "cuerpo conservado",
+      "text": "El museo muestra un cuerpo conservado."
+    }
+  },
+  "mondo": {
+    "definition": "Limpio y sin nada añadido.",
+    "synonyms": [
+      "limpio"
+    ],
+    "example": {
+      "word": "mondo",
+      "text": "Quedó mondo y limpio."
+    },
+    "exampleSynonym": {
+      "word": "limpio",
+      "text": "Quedó limpio."
+    }
+  },
+  "monovolumen": {
+    "definition": "Coche alto con mucho espacio interior para pasajeros.",
+    "synonyms": [
+      "miniván"
+    ],
+    "example": {
+      "word": "monovolumen",
+      "text": "Viajaron en un monovolumen."
+    },
+    "exampleSynonym": {
+      "word": "miniván",
+      "text": "Viajaron en una miniván."
+    }
+  },
+  "monstruoso": {
+    "definition": "Que causa espanto por su aspecto o crueldad.",
+    "synonyms": [
+      "espantosa"
+    ],
+    "example": {
+      "word": "monstruosa",
+      "text": "El cuento describe una figura monstruosa."
+    },
+    "exampleSynonym": {
+      "word": "espantosa",
+      "text": "El cuento describe una figura espantosa."
+    }
+  },
+  "montura": {
+    "definition": "Soporte que sujeta las lentes de unas gafas.",
+    "synonyms": [
+      "armazón"
+    ],
+    "example": {
+      "word": "montura",
+      "text": "Cambió la montura de las gafas."
+    },
+    "exampleSynonym": {
+      "word": "armazón",
+      "text": "Cambió el armazón de las gafas."
+    }
+  },
+  "motin": {
+    "definition": "Rebelión de un grupo contra una autoridad.",
+    "synonyms": [
+      "sublevación"
+    ],
+    "example": {
+      "word": "motín",
+      "text": "El informe relata un motín."
+    },
+    "exampleSynonym": {
+      "word": "sublevación",
+      "text": "El informe relata una sublevación."
+    }
+  },
+  "movilidad": {
+    "definition": "Facilidad para moverse o desplazarse.",
+    "synonyms": [
+      "capacidad de moverse"
+    ],
+    "example": {
+      "word": "movilidad",
+      "text": "La prueba evalúa su movilidad."
+    },
+    "exampleSynonym": {
+      "word": "capacidad de moverse",
+      "text": "La prueba evalúa su capacidad de moverse."
+    }
+  },
+  "nacionalidad": {
+    "definition": "Vínculo legal entre una persona y un país.",
+    "synonyms": [
+      "ciudadanía"
+    ],
+    "example": {
+      "word": "nacionalidad",
+      "text": "El formulario pide la nacionalidad."
+    },
+    "exampleSynonym": {
+      "word": "ciudadanía",
+      "text": "El formulario pide la ciudadanía."
+    }
+  },
+  "nasal": {
+    "definition": "Dicho de un sonido que sale por la nariz.",
+    "synonyms": [
+      "de la nariz"
+    ],
+    "example": {
+      "word": "nasal",
+      "text": "La voz tiene un sonido nasal."
+    },
+    "exampleSynonym": {
+      "word": "de la nariz",
+      "text": "La voz tiene un sonido de la nariz."
+    }
+  },
+  "neutralidad": {
+    "definition": "Decisión de no apoyar a ninguna de las partes.",
+    "synonyms": [
+      "imparcialidad"
+    ],
+    "example": {
+      "word": "neutralidad",
+      "text": "El país anunció su neutralidad."
+    },
+    "exampleSynonym": {
+      "word": "imparcialidad",
+      "text": "El país anunció su imparcialidad."
+    }
+  },
+  "notoriedad": {
+    "definition": "Hecho de ser conocido por muchas personas.",
+    "synonyms": [
+      "fama"
+    ],
+    "example": {
+      "word": "notoriedad",
+      "text": "Ganó notoriedad con su trabajo."
+    },
+    "exampleSynonym": {
+      "word": "fama",
+      "text": "Ganó fama con su trabajo."
+    }
+  },
+  "obturador": {
+    "definition": "Pieza de una cámara que regula la entrada de luz.",
+    "synonyms": [
+      "cierre rápido"
+    ],
+    "example": {
+      "word": "obturador",
+      "text": "La cámara tiene un obturador rápido."
+    },
+    "exampleSynonym": {
+      "word": "cierre rápido",
+      "text": "La cámara tiene un cierre rápido."
+    }
+  },
+  "occidental": {
+    "definition": "Que tiene relación con las culturas de Occidente.",
+    "synonyms": [
+      "de Occidente"
+    ],
+    "example": {
+      "word": "occidental",
+      "text": "Estudia arte occidental."
+    },
+    "exampleSynonym": {
+      "word": "de Occidente",
+      "text": "Estudia arte de Occidente."
+    }
+  },
+  "occidente": {
+    "definition": "Punto del horizonte por donde se oculta el Sol.",
+    "synonyms": [
+      "oeste"
+    ],
+    "example": {
+      "word": "occidente",
+      "text": "El Sol se oculta en occidente."
+    },
+    "exampleSynonym": {
+      "word": "oeste",
+      "text": "El Sol se oculta en el oeste."
+    }
+  },
+  "opresor": {
+    "definition": "Persona que abusa de su poder sobre otras.",
+    "synonyms": [
+      "tirano"
+    ],
+    "example": {
+      "word": "opresor",
+      "text": "El relato describe a un opresor."
+    },
+    "exampleSynonym": {
+      "word": "tirano",
+      "text": "El relato describe a un tirano."
+    }
+  },
+  "oraculo": {
+    "definition": "Respuesta que se atribuía a un dios cuando alguien preguntaba.",
+    "synonyms": [
+      "respuesta divina"
+    ],
+    "example": {
+      "word": "oráculo",
+      "text": "Consultó el oráculo del templo."
+    },
+    "exampleSynonym": {
+      "word": "respuesta divina",
+      "text": "Consultó la respuesta divina del templo."
+    }
+  },
+  "orgullo": {
+    "definition": "Satisfacción por algo propio o de alguien cercano.",
+    "synonyms": [
+      "satisfacción"
+    ],
+    "example": {
+      "word": "orgullo",
+      "text": "Sintió orgullo por su trabajo."
+    },
+    "exampleSynonym": {
+      "word": "satisfacción",
+      "text": "Sintió satisfacción por su trabajo."
+    }
+  },
+  "padecer": {
+    "definition": "Sentir dolor, pena o los efectos de una enfermedad.",
+    "synonyms": [
+      "sufrir"
+    ],
+    "example": {
+      "word": "padecer",
+      "text": "Puede padecer dolor de espalda."
+    },
+    "exampleSynonym": {
+      "word": "sufrir",
+      "text": "Puede sufrir dolor de espalda."
+    }
+  },
+  "parca": {
+    "definition": "Cada una de tres diosas que decidían cuánto vivía una persona.",
+    "synonyms": [
+      "diosa del destino"
+    ],
+    "example": {
+      "word": "parca",
+      "text": "El libro menciona a una parca."
+    },
+    "exampleSynonym": {
+      "word": "diosa del destino",
+      "text": "El libro menciona a una diosa del destino."
+    }
+  },
+  "pardo": {
+    "definition": "De color marrón parecido al de la tierra.",
+    "synonyms": [
+      "marrón"
+    ],
+    "example": {
+      "word": "pardo",
+      "text": "El animal tiene pelo pardo."
+    },
+    "exampleSynonym": {
+      "word": "marrón",
+      "text": "El animal tiene pelo marrón."
+    }
+  },
+  "parranda": {
+    "definition": "Fiesta alegre y ruidosa.",
+    "synonyms": [
+      "juerga"
+    ],
+    "example": {
+      "word": "parranda",
+      "text": "Salieron de parranda."
+    },
+    "exampleSynonym": {
+      "word": "juerga",
+      "text": "Salieron de juerga."
+    }
+  },
+  "pascua": {
+    "definition": "Fiesta judía que recuerda la salida de Egipto.",
+    "synonyms": [
+      "Pascua judía"
+    ],
+    "example": {
+      "word": "Pascua",
+      "text": "Celebraron la Pascua en familia."
+    },
+    "exampleSynonym": {
+      "word": "Pascua judía",
+      "text": "Celebraron la Pascua judía en familia."
+    }
+  },
+  "patogeno": {
+    "definition": "Que puede causar una enfermedad.",
+    "synonyms": [
+      "que causa enfermedad"
+    ],
+    "example": {
+      "word": "patógeno",
+      "text": "El informe menciona un germen patógeno."
+    },
+    "exampleSynonym": {
+      "word": "que causa enfermedad",
+      "text": "El informe menciona un germen que causa enfermedad."
+    }
+  },
+  "patrana": {
+    "definition": "Mentira o historia inventada para engañar.",
+    "synonyms": [
+      "embuste"
+    ],
+    "example": {
+      "word": "patraña",
+      "text": "No creyó aquella patraña."
+    },
+    "exampleSynonym": {
+      "word": "embuste",
+      "text": "No creyó aquel embuste."
+    }
+  },
+  "pedernal": {
+    "definition": "Piedra dura que produce chispas al golpearla.",
+    "synonyms": [
+      "sílex"
+    ],
+    "example": {
+      "word": "pedernal",
+      "text": "El museo muestra pedernal."
+    },
+    "exampleSynonym": {
+      "word": "sílex",
+      "text": "El museo muestra sílex."
+    }
+  },
+  "pedigri": {
+    "definition": "Historia de los antepasados de un animal de raza.",
+    "synonyms": [
+      "origen familiar"
+    ],
+    "example": {
+      "word": "pedigrí",
+      "text": "Revisó el pedigrí del perro."
+    },
+    "exampleSynonym": {
+      "word": "origen familiar",
+      "text": "Revisó el origen familiar del perro."
+    }
+  },
+  "peninsula": {
+    "definition": "Tierra rodeada de agua salvo por una franja estrecha.",
+    "synonyms": [
+      "territorio peninsular"
+    ],
+    "example": {
+      "word": "península",
+      "text": "El mapa muestra una península."
+    },
+    "exampleSynonym": {
+      "word": "territorio peninsular",
+      "text": "El mapa muestra ese territorio peninsular."
+    }
+  },
+  "perone": {
+    "definition": "Hueso largo y delgado de la pierna, junto a la tibia.",
+    "synonyms": [
+      "fíbula"
+    ],
+    "example": {
+      "word": "peroné",
+      "text": "La radiografía muestra el peroné."
+    },
+    "exampleSynonym": {
+      "word": "fíbula",
+      "text": "La radiografía muestra la fíbula."
+    }
+  },
+  "personal": {
+    "definition": "Que pertenece a una persona o se refiere a ella.",
+    "synonyms": [
+      "individual"
+    ],
+    "example": {
+      "word": "personal",
+      "text": "Es un dato personal."
+    },
+    "exampleSynonym": {
+      "word": "individual",
+      "text": "Es un dato individual."
+    }
+  },
+  "perspicacia": {
+    "definition": "Facilidad para entender algo o darse cuenta de ello.",
+    "synonyms": [
+      "agudeza"
+    ],
+    "example": {
+      "word": "perspicacia",
+      "text": "Resolvió la duda con perspicacia."
+    },
+    "exampleSynonym": {
+      "word": "agudeza",
+      "text": "Resolvió la duda con agudeza."
+    }
+  },
+  "pesquero": {
+    "definition": "Que tiene relación con la pesca.",
+    "synonyms": [
+      "de pesca"
+    ],
+    "example": {
+      "word": "pesquero",
+      "text": "El barco pesquero volvió al puerto."
+    },
+    "exampleSynonym": {
+      "word": "de pesca",
+      "text": "El barco de pesca volvió al puerto."
+    }
+  },
+  "peste": {
+    "definition": "Enfermedad grave que puede causar muchas muertes.",
+    "synonyms": [
+      "epidemia grave"
+    ],
+    "example": {
+      "word": "peste",
+      "text": "El libro relata una peste."
+    },
+    "exampleSynonym": {
+      "word": "epidemia grave",
+      "text": "El libro relata una epidemia grave."
+    }
+  },
+  "ph": {
+    "definition": "Medida que indica cuánto ácido o álcali hay en una mezcla.",
+    "synonyms": [
+      "medida de acidez"
+    ],
+    "example": {
+      "word": "pH",
+      "text": "El informe indica el pH del agua."
+    },
+    "exampleSynonym": {
+      "word": "medida de acidez",
+      "text": "El informe indica la medida de acidez del agua."
+    }
+  },
+  "plebeyo": {
+    "definition": "Que pertenece al pueblo sin títulos de nobleza.",
+    "synonyms": [
+      "del pueblo llano"
+    ],
+    "example": {
+      "word": "plebeyo",
+      "text": "El relato menciona a un plebeyo."
+    },
+    "exampleSynonym": {
+      "word": "del pueblo llano",
+      "text": "El relato menciona a alguien del pueblo llano."
+    }
+  },
+  "pleito": {
+    "definition": "Disputa o desacuerdo entre personas o grupos.",
+    "synonyms": [
+      "disputa"
+    ],
+    "example": {
+      "word": "pleito",
+      "text": "El pleito duró varios meses."
+    },
+    "exampleSynonym": {
+      "word": "disputa",
+      "text": "La disputa duró varios meses."
+    }
+  },
+  "poderio": {
+    "definition": "Autoridad o control sobre personas o un territorio.",
+    "synonyms": [
+      "dominio"
+    ],
+    "example": {
+      "word": "poderío",
+      "text": "El libro describe su poderío."
+    },
+    "exampleSynonym": {
+      "word": "dominio",
+      "text": "El libro describe su dominio."
+    }
+  },
+  "poniente": {
+    "definition": "Punto cardinal por donde se oculta el Sol.",
+    "synonyms": [
+      "oeste"
+    ],
+    "example": {
+      "word": "poniente",
+      "text": "La ventana mira al poniente."
+    },
+    "exampleSynonym": {
+      "word": "oeste",
+      "text": "La ventana mira al oeste."
+    }
+  },
+  "pornografia": {
+    "definition": "Imágenes o textos sexuales que buscan provocar excitación.",
+    "synonyms": [
+      "material sexual explícito"
+    ],
+    "example": {
+      "word": "pornografía",
+      "text": "El artículo analiza la pornografía."
+    },
+    "exampleSynonym": {
+      "word": "material sexual explícito",
+      "text": "El artículo analiza el material sexual explícito."
+    }
+  },
+  "portazo": {
+    "definition": "Golpe fuerte al cerrar una puerta.",
+    "synonyms": [
+      "golpe de puerta"
+    ],
+    "example": {
+      "word": "portazo",
+      "text": "Oyó un portazo en casa."
+    },
+    "exampleSynonym": {
+      "word": "golpe de puerta",
+      "text": "Oyó un golpe de puerta en casa."
+    }
+  },
+  "posguerra": {
+    "definition": "Periodo después de una guerra.",
+    "synonyms": [
+      "tiempo de posguerra"
+    ],
+    "example": {
+      "word": "posguerra",
+      "text": "La novela ocurre en la posguerra."
+    },
+    "exampleSynonym": {
+      "word": "tiempo de posguerra",
+      "text": "La novela ocurre en el tiempo de posguerra."
+    }
+  },
+  "pozo": {
+    "definition": "Agujero profundo en la tierra para buscar agua.",
+    "synonyms": [
+      "hoyo profundo"
+    ],
+    "example": {
+      "word": "pozo",
+      "text": "Sacó agua del pozo."
+    },
+    "exampleSynonym": {
+      "word": "hoyo profundo",
+      "text": "Sacó agua del hoyo profundo."
+    }
+  },
+  "practicante": {
+    "definition": "Profesional de salud que atendía heridas y ponía inyecciones.",
+    "synonyms": [
+      "auxiliar sanitario"
+    ],
+    "example": {
+      "word": "practicante",
+      "text": "El practicante atendió la herida."
+    },
+    "exampleSynonym": {
+      "word": "auxiliar sanitario",
+      "text": "El auxiliar sanitario atendió la herida."
+    }
+  },
+  "preservativo": {
+    "definition": "Funda que ayuda a prevenir embarazos e infecciones sexuales.",
+    "synonyms": [
+      "condón"
+    ],
+    "example": {
+      "word": "preservativo",
+      "text": "La consulta explicó el uso del preservativo."
+    },
+    "exampleSynonym": {
+      "word": "condón",
+      "text": "La consulta explicó el uso del condón."
+    }
+  },
+  "pretender": {
+    "definition": "Querer conseguir algo o llegar a ser algo.",
+    "synonyms": [
+      "aspirar a"
+    ],
+    "example": {
+      "word": "pretender",
+      "text": "Decidió pretender el puesto. "
+    },
+    "exampleSynonym": {
+      "word": "aspirar a",
+      "text": "Decidió aspirar al puesto."
+    }
+  },
+  "privacidad": {
+    "definition": "Derecho a mantener la vida personal fuera de la vista ajena.",
+    "synonyms": [
+      "intimidad"
+    ],
+    "example": {
+      "word": "privacidad",
+      "text": "La norma protege la privacidad."
+    },
+    "exampleSynonym": {
+      "word": "intimidad",
+      "text": "La norma protege la intimidad."
+    }
+  },
+  "probo": {
+    "definition": "Honrado al cumplir sus deberes.",
+    "synonyms": [
+      "honrado"
+    ],
+    "example": {
+      "word": "próbo",
+      "text": "Lo consideran un empleado próbo."
+    },
+    "exampleSynonym": {
+      "word": "honrado",
+      "text": "Lo consideran un empleado honrado."
+    }
+  },
+  "profecia": {
+    "definition": "Predicción del futuro que se atribuye a un dios.",
+    "synonyms": [
+      "predicción divina"
+    ],
+    "example": {
+      "word": "profecía",
+      "text": "El texto recoge una profecía."
+    },
+    "exampleSynonym": {
+      "word": "predicción divina",
+      "text": "El texto recoge una predicción divina."
+    }
+  },
+  "proletariado": {
+    "definition": "Clase social de quienes trabajan a cambio de un salario.",
+    "synonyms": [
+      "clase trabajadora"
+    ],
+    "example": {
+      "word": "proletariado",
+      "text": "El libro estudia el proletariado."
+    },
+    "exampleSynonym": {
+      "word": "clase trabajadora",
+      "text": "El libro estudia la clase trabajadora."
+    }
+  },
+  "propaganda": {
+    "definition": "Mensajes que buscan convencer sobre una idea o causa.",
+    "synonyms": [
+      "mensajes persuasivos"
+    ],
+    "example": {
+      "word": "propaganda",
+      "text": "El cartel difundía propaganda."
+    },
+    "exampleSynonym": {
+      "word": "mensajes persuasivos",
+      "text": "El cartel difundía mensajes persuasivos."
+    }
+  },
+  "prospero": {
+    "definition": "Que tiene buenos resultados o parece tenerlos pronto.",
+    "synonyms": [
+      "favorable"
+    ],
+    "example": {
+      "word": "próspero",
+      "text": "El negocio tuvo un año próspero."
+    },
+    "exampleSynonym": {
+      "word": "favorable",
+      "text": "El negocio tuvo un año favorable."
+    }
+  },
+  "proyector": {
+    "definition": "Aparato que muestra imágenes en una pantalla.",
+    "synonyms": [
+      "aparato de proyección"
+    ],
+    "example": {
+      "word": "proyector",
+      "text": "Encendió el proyector de la sala."
+    },
+    "exampleSynonym": {
+      "word": "aparato de proyección",
+      "text": "Encendió el aparato de proyección de la sala."
+    }
+  },
+  "psi": {
+    "definition": "Letra del alfabeto griego escrita ψ.",
+    "synonyms": [
+      "letra griega"
+    ],
+    "example": {
+      "word": "psi",
+      "text": "Escribió una psi en el papel."
+    },
+    "exampleSynonym": {
+      "word": "letra griega",
+      "text": "Escribió una letra griega en el papel."
+    }
+  },
+  "publicidad": {
+    "definition": "Anuncios que promueven productos, servicios o ideas.",
+    "synonyms": [
+      "promoción comercial"
+    ],
+    "example": {
+      "word": "publicidad",
+      "text": "Vio publicidad en la pantalla."
+    },
+    "exampleSynonym": {
+      "word": "promoción comercial",
+      "text": "Vio promoción comercial en la pantalla."
+    }
+  },
+  "quemado": {
+    "definition": "Dañado por el fuego o el calor.",
+    "synonyms": [
+      "chamuscado"
+    ],
+    "example": {
+      "word": "quemado",
+      "text": "El papel estaba quemado."
+    },
+    "exampleSynonym": {
+      "word": "chamuscado",
+      "text": "El papel estaba chamuscado."
+    }
+  }
+}
