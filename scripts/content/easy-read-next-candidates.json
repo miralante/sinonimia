@@ -12,7 +12,7 @@
       "source": "https://dle.rae.es/brujesco"
     },
     "decenviro": {
-      "definition": "En Roma, uno de diez gobernantes que prepararon leyes. También podía ser consejero.",
+      "definition": "En Roma, uno de diez gobernantes encargados de preparar leyes. También podía ser consejero.",
       "synonyms": [
         "decenvir"
       ],
@@ -66,7 +66,7 @@
       "source": "https://dle.rae.es/asnado"
     },
     "atanquia": {
-      "definition": "Palabra antigua para un preparado que quitaba el pelo. También era la seda gruesa de fuera del capullo.",
+      "definition": "Palabra antigua para un preparado que quitaba el pelo. También era seda gruesa de los capullos.",
       "synonyms": [
         "preparado para quitar el pelo"
       ],
@@ -75,12 +75,12 @@
       "source": "https://dle.rae.es/atanqu%C3%ADa"
     },
     "plusvalia-3": {
-      "definition": "En España, exención de impuestos por ciertas ganancias al morir alguien.",
+      "definition": "En España, exención de un impuesto cuando alguien recibe bienes por una muerte.",
       "synonyms": [
-        "exención de impuestos"
+        "plusvalía del muerto"
       ],
       "example": "El texto menciona la plusvalía del muerto.",
-      "exampleSynonym": "El texto menciona la exención de impuestos.",
+      "exampleSynonym": "El texto menciona la exención del impuesto.",
       "source": "https://dle.rae.es/plusval%C3%ADa"
     },
     "salmonela-2": {
@@ -219,6 +219,33 @@
       "example": "El relato describe una justa.",
       "exampleSynonym": "El relato describe un torneo a caballo.",
       "source": "Índice activo, acepción histórica de torneo"
+    },
+    "calomelanos": {
+      "definition": "Sustancia de mercurio que antes se usaba como medicina.",
+      "synonyms": [
+        "calomel"
+      ],
+      "example": "El libro menciona los calomelanos.",
+      "exampleSynonym": "El libro menciona el calomel.",
+      "source": "https://dle.rae.es/calomelanos"
+    },
+    "enclavadura": {
+      "definition": "Acción de clavar. También es el hueco donde se unen dos tablas.",
+      "synonyms": [
+        "clavadura"
+      ],
+      "example": "La tabla tiene una enclavadura.",
+      "exampleSynonym": "La tabla tiene una clavadura.",
+      "source": "https://dle.rae.es/enclavadura"
+    },
+    "pleito-4": {
+      "definition": "Enfrentamiento entre personas o grupos.",
+      "synonyms": [
+        "contienda"
+      ],
+      "example": "El relato cuenta el pleito entre los grupos.",
+      "exampleSynonym": "El relato cuenta la contienda entre los grupos.",
+      "source": "https://dle.rae.es/pleito"
     }
   }
 }
