@@ -1225,3 +1225,5 @@
 ;(()=>{const e=(globalThis.DICCIONARIOS?.es||[]).find(e=>e.id==="trasabuelo");if(e)Object.assign(e,{"definition":"Padre o madre de un bisabuelo. Es una palabra poco usada.","synonyms":["tatarabuelo"],"example":{"word":"trasabuelo","text":"El libro menciona a su trasabuelo."},"exampleSynonym":{"word":"tatarabuelo","text":"El libro menciona a su tatarabuelo."}});})();
 
 ;(()=>{const e=(globalThis.DICCIONARIOS?.es||[]).find(e=>e.id==="avionazo");if(e)Object.assign(e,{"definition":"Accidente de avión. Se usa esta palabra en México.","synonyms":["accidente aéreo"],"example":{"word":"avionazo","text":"La noticia habló de un avionazo."},"exampleSynonym":{"word":"accidente aéreo","text":"La noticia habló de un accidente aéreo."}});})();
+
+;(()=>{const e=(globalThis.DICCIONARIOS?.es||[]).find(e=>e.id==="contrabarrera");if(e)Object.assign(e,{"definition":"Segunda fila de asientos en la plaza de toros.","synonyms":["segunda fila"],"example":{"word":"contrabarrera","text":"Se sentaron en la contrabarrera."},"exampleSynonym":{"word":"segunda fila","text":"Se sentaron en la segunda fila."}});})();

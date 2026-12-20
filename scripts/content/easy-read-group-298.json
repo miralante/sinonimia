@@ -686,17 +686,17 @@
     }
   },
   "contrabarrera": {
-    "definition": "Barrera que evita que los vehículos salgan de la carretera.",
+    "definition": "Segunda fila de asientos en la plaza de toros.",
     "synonyms": [
-      "barrera protectora"
+      "segunda fila"
     ],
     "example": {
       "word": "contrabarrera",
-      "text": "La contrabarrera quedó dañada."
+      "text": "Se sentaron en la contrabarrera."
     },
     "exampleSynonym": {
-      "word": "barrera protectora",
-      "text": "La barrera protectora quedó dañada."
+      "word": "segunda fila",
+      "text": "Se sentaron en la segunda fila."
     }
   },
   "contracifra": {
