@@ -1,0 +1,1402 @@
+{
+  "ejarbe": {
+    "definition": "Aumento del agua de un río tras lluvias abundantes.",
+    "synonyms": [
+      "crecida"
+    ],
+    "example": {
+      "word": "ejarbe",
+      "text": "El ejarbe inundó la orilla."
+    },
+    "exampleSynonym": {
+      "word": "crecida",
+      "text": "La crecida inundó la orilla."
+    }
+  },
+  "elastomero": {
+    "definition": "Material que recupera su forma después de estirarse.",
+    "synonyms": [
+      "material elástico"
+    ],
+    "example": {
+      "word": "elastómero",
+      "text": "La pieza contiene un elastómero."
+    },
+    "exampleSynonym": {
+      "word": "material elástico",
+      "text": "La pieza contiene un material elástico."
+    }
+  },
+  "electrotermia": {
+    "definition": "Uso de electricidad para producir calor.",
+    "synonyms": [
+      "calentamiento eléctrico"
+    ],
+    "example": {
+      "word": "electrotermia",
+      "text": "El libro explica la electrotermia."
+    },
+    "exampleSynonym": {
+      "word": "calentamiento eléctrico",
+      "text": "El libro explica el calentamiento eléctrico."
+    }
+  },
+  "electrotren": {
+    "definition": "Tren que funciona con electricidad.",
+    "synonyms": [
+      "tren eléctrico"
+    ],
+    "example": {
+      "word": "electrotrén",
+      "text": "Llegó el electrotrén a la estación."
+    },
+    "exampleSynonym": {
+      "word": "tren eléctrico",
+      "text": "Llegó el tren eléctrico a la estación."
+    }
+  },
+  "elipsoide": {
+    "definition": "Superficie curva parecida a una esfera alargada o achatada.",
+    "synonyms": [
+      "superficie elipsoidal"
+    ],
+    "example": {
+      "word": "elipsoide",
+      "text": "El dibujo muestra un elipsoide."
+    },
+    "exampleSynonym": {
+      "word": "superficie elipsoidal",
+      "text": "El dibujo muestra una superficie elipsoidal."
+    }
+  },
+  "emanar": {
+    "definition": "Tener origen en algo o salir de un lugar.",
+    "synonyms": [
+      "provenir"
+    ],
+    "example": {
+      "word": "emanar",
+      "text": "El olor parece emanar del patio."
+    },
+    "exampleSynonym": {
+      "word": "provenir",
+      "text": "El olor parece provenir del patio."
+    }
+  },
+  "empapuzar": {
+    "definition": "Hacer que alguien coma demasiado.",
+    "synonyms": [
+      "atiborrar"
+    ],
+    "example": {
+      "word": "empapuzar",
+      "text": "No quiso empapuzar al niño."
+    },
+    "exampleSynonym": {
+      "word": "atiborrar",
+      "text": "No quiso atiborrar al niño."
+    }
+  },
+  "empatizar": {
+    "definition": "Comprender lo que siente otra persona.",
+    "synonyms": [
+      "comprender"
+    ],
+    "example": {
+      "word": "empatizar",
+      "text": "Le costó empatizar con ella."
+    },
+    "exampleSynonym": {
+      "word": "comprender",
+      "text": "Le costó comprenderla."
+    }
+  },
+  "empingorotar": {
+    "definition": "Poner algo muy alto. También, dar a alguien demasiada importancia.",
+    "synonyms": [
+      "elevar"
+    ],
+    "example": {
+      "word": "empingorotar",
+      "text": "Quiso empingorotar la figura."
+    },
+    "exampleSynonym": {
+      "word": "elevar",
+      "text": "Quiso elevar la figura."
+    }
+  },
+  "empolvorar": {
+    "definition": "Cubrir algo con una capa de polvo.",
+    "synonyms": [
+      "espolvorear"
+    ],
+    "example": {
+      "word": "empolvorar",
+      "text": "Van a empolvorar el dulce."
+    },
+    "exampleSynonym": {
+      "word": "espolvorear",
+      "text": "Van a espolvorear el dulce."
+    }
+  },
+  "epicarpio": {
+    "definition": "Capa exterior de un fruto, como la piel del melocotón.",
+    "synonyms": [
+      "piel del fruto"
+    ],
+    "example": {
+      "word": "epicarpio",
+      "text": "El dibujo señala el epicarpio."
+    },
+    "exampleSynonym": {
+      "word": "piel del fruto",
+      "text": "El dibujo señala la piel del fruto."
+    }
+  },
+  "epidiascopio": {
+    "definition": "Aparato que proyecta imágenes de objetos como fotos o dibujos.",
+    "synonyms": [
+      "proyector de objetos"
+    ],
+    "example": {
+      "word": "epidiascopio",
+      "text": "El museo muestra un epidiascopio."
+    },
+    "exampleSynonym": {
+      "word": "proyector de objetos",
+      "text": "El museo muestra un proyector de objetos."
+    }
+  },
+  "epifonema": {
+    "definition": "Exclamación final que refuerza una idea anterior.",
+    "synonyms": [
+      "exclamación final"
+    ],
+    "example": {
+      "word": "epifonema",
+      "text": "El poema acaba con un epifonema."
+    },
+    "exampleSynonym": {
+      "word": "exclamación final",
+      "text": "El poema acaba con una exclamación final."
+    }
+  },
+  "epigastrio": {
+    "definition": "Parte delantera y alta del abdomen, sobre el ombligo.",
+    "synonyms": [
+      "parte alta del abdomen"
+    ],
+    "example": {
+      "word": "epigastrio",
+      "text": "Señaló el epigastrio en el dibujo."
+    },
+    "exampleSynonym": {
+      "word": "parte alta del abdomen",
+      "text": "Señaló la parte alta del abdomen en el dibujo."
+    }
+  },
+  "epigramatizar": {
+    "definition": "Expresar una idea con brevedad e ingenio en un epigrama.",
+    "synonyms": [
+      "escribir epigramas"
+    ],
+    "example": {
+      "word": "epigramatizar",
+      "text": "Aprendió a epigramatizar en clase."
+    },
+    "exampleSynonym": {
+      "word": "escribir epigramas",
+      "text": "Aprendió a escribir epigramas en clase."
+    }
+  },
+  "epileptiforme": {
+    "definition": "Parecido a una manifestación de la epilepsia.",
+    "synonyms": [
+      "parecido a la epilepsia"
+    ],
+    "example": {
+      "word": "epileptiforme",
+      "text": "El informe describe un episodio epileptiforme."
+    },
+    "exampleSynonym": {
+      "word": "parecido a la epilepsia",
+      "text": "El informe describe un episodio parecido a la epilepsia."
+    }
+  },
+  "epilogar": {
+    "definition": "Resumir una obra o un escrito.",
+    "synonyms": [
+      "resumir"
+    ],
+    "example": {
+      "word": "epilogar",
+      "text": "Decidió epilogar la obra."
+    },
+    "exampleSynonym": {
+      "word": "resumir",
+      "text": "Decidió resumir la obra."
+    }
+  },
+  "epiqueya": {
+    "definition": "Interpretación de una ley que considera las circunstancias del caso.",
+    "synonyms": [
+      "interpretación equitativa"
+    ],
+    "example": {
+      "word": "epiqueya",
+      "text": "El jurista explicó la epiqueya."
+    },
+    "exampleSynonym": {
+      "word": "interpretación equitativa",
+      "text": "El jurista explicó la interpretación equitativa."
+    }
+  },
+  "episcopologio": {
+    "definition": "Lista de los obispos de una iglesia.",
+    "synonyms": [
+      "catálogo de obispos"
+    ],
+    "example": {
+      "word": "episcopologio",
+      "text": "El libro incluye un episcopologio."
+    },
+    "exampleSynonym": {
+      "word": "catálogo de obispos",
+      "text": "El libro incluye un catálogo de obispos."
+    }
+  },
+  "episteme": {
+    "definition": "Conocimiento que se considera cierto.",
+    "synonyms": [
+      "conocimiento cierto"
+    ],
+    "example": {
+      "word": "episteme",
+      "text": "Estudió la episteme en filosofía."
+    },
+    "exampleSynonym": {
+      "word": "conocimiento cierto",
+      "text": "Estudió el conocimiento cierto en filosofía."
+    }
+  },
+  "epitaxia": {
+    "definition": "Crecimiento de un cristal en capas sobre otro cristal.",
+    "synonyms": [
+      "crecimiento cristalino"
+    ],
+    "example": {
+      "word": "epitaxia",
+      "text": "El libro explica la epitaxia."
+    },
+    "exampleSynonym": {
+      "word": "crecimiento cristalino",
+      "text": "El libro explica el crecimiento cristalino."
+    }
+  },
+  "epitrito": {
+    "definition": "Grupo de cuatro sílabas en poesía antigua, una breve y tres largas.",
+    "synonyms": [
+      "pie métrico"
+    ],
+    "example": {
+      "word": "epitrito",
+      "text": "El verso incluye un epitrito."
+    },
+    "exampleSynonym": {
+      "word": "pie métrico",
+      "text": "El verso incluye un pie métrico."
+    }
+  },
+  "epodo": {
+    "definition": "Parte del canto griego que sigue a la estrofa y la antístrofa.",
+    "synonyms": [
+      "tercera parte del canto"
+    ],
+    "example": {
+      "word": "epodo",
+      "text": "Leyó el epodo del poema."
+    },
+    "exampleSynonym": {
+      "word": "tercera parte del canto",
+      "text": "Leyó la tercera parte del canto."
+    }
+  },
+  "epsomita": {
+    "definition": "Mineral formado por sulfato de magnesio y agua.",
+    "synonyms": [
+      "mineral de magnesio"
+    ],
+    "example": {
+      "word": "epsomita",
+      "text": "La muestra contiene epsomita."
+    },
+    "exampleSynonym": {
+      "word": "mineral de magnesio",
+      "text": "La muestra contiene un mineral de magnesio."
+    }
+  },
+  "equidna": {
+    "definition": "Mamífero con púas y hocico largo que pone huevos.",
+    "synonyms": [
+      "mamífero ovíparo"
+    ],
+    "example": {
+      "word": "equidna",
+      "text": "El zoo tiene una equidna."
+    },
+    "exampleSynonym": {
+      "word": "mamífero ovíparo",
+      "text": "El zoo tiene un mamífero ovíparo."
+    }
+  },
+  "equipolente": {
+    "definition": "Que tiene el mismo valor o fuerza que otra cosa.",
+    "synonyms": [
+      "equivalente"
+    ],
+    "example": {
+      "word": "equipolente",
+      "text": "Son ideas equipolentes."
+    },
+    "exampleSynonym": {
+      "word": "equivalente",
+      "text": "Son ideas equivalentes."
+    }
+  },
+  "eretismo": {
+    "definition": "Actividad muy intensa y breve de un órgano.",
+    "synonyms": [
+      "actividad intensa"
+    ],
+    "example": {
+      "word": "eretismo",
+      "text": "El informe menciona el eretismo."
+    },
+    "exampleSynonym": {
+      "word": "actividad intensa",
+      "text": "El informe menciona la actividad intensa."
+    }
+  },
+  "ergometria": {
+    "definition": "Medición del esfuerzo físico del cuerpo.",
+    "synonyms": [
+      "medición del esfuerzo físico"
+    ],
+    "example": {
+      "word": "ergometría",
+      "text": "El médico explicó la ergometría."
+    },
+    "exampleSynonym": {
+      "word": "medición del esfuerzo físico",
+      "text": "El médico explicó la medición del esfuerzo físico."
+    }
+  },
+  "ergotizar": {
+    "definition": "Abusar de los razonamientos formales al discutir.",
+    "synonyms": [
+      "abusar de los silogismos"
+    ],
+    "example": {
+      "word": "ergotizar",
+      "text": "Dejó de ergotizar en la discusión."
+    },
+    "exampleSynonym": {
+      "word": "abusar de los silogismos",
+      "text": "Dejó de abusar de los silogismos en la discusión."
+    }
+  },
+  "erguen": {
+    "definition": "Árbol llamado argán que da semillas de las que se obtiene aceite.",
+    "synonyms": [
+      "argán"
+    ],
+    "example": {
+      "word": "erguén",
+      "text": "El texto menciona el erguén."
+    },
+    "exampleSynonym": {
+      "word": "argán",
+      "text": "El texto menciona el argán."
+    }
+  },
+  "eritropoyesis": {
+    "definition": "Proceso por el que el cuerpo produce glóbulos rojos.",
+    "synonyms": [
+      "formación de glóbulos rojos"
+    ],
+    "example": {
+      "word": "eritropoyesis",
+      "text": "El médico explicó la eritropoyesis."
+    },
+    "exampleSynonym": {
+      "word": "formación de glóbulos rojos",
+      "text": "El médico explicó la formación de glóbulos rojos."
+    }
+  },
+  "erotema": {
+    "definition": "Pregunta que destaca una idea sin esperar respuesta.",
+    "synonyms": [
+      "pregunta retórica"
+    ],
+    "example": {
+      "word": "erotema",
+      "text": "El discurso termina con un erotema."
+    },
+    "exampleSynonym": {
+      "word": "pregunta retórica",
+      "text": "El discurso termina con una pregunta retórica."
+    }
+  },
+  "exequatur": {
+    "definition": "Permiso de un tribunal para cumplir una sentencia de otro país.",
+    "synonyms": [
+      "reconocimiento"
+    ],
+    "example": {
+      "word": "execuátur",
+      "text": "Solicitaron el execuátur."
+    },
+    "exampleSynonym": {
+      "word": "reconocimiento",
+      "text": "Solicitaron el reconocimiento de sentencia."
+    }
+  },
+  "exorcizar": {
+    "definition": "Intentar expulsar a un espíritu maligno mediante un ritual.",
+    "synonyms": [
+      "hacer un exorcismo"
+    ],
+    "example": {
+      "word": "exorcizar",
+      "text": "El relato habla de exorcizar al personaje."
+    },
+    "exampleSynonym": {
+      "word": "hacer un exorcismo",
+      "text": "El relato habla de hacer un exorcismo al personaje."
+    }
+  },
+  "extranjerizar": {
+    "definition": "Introducir costumbres o palabras de otros países.",
+    "synonyms": [
+      "incorporar elementos extranjeros"
+    ],
+    "example": {
+      "word": "extranjerizar",
+      "text": "El contacto pudo extranjerizar la lengua."
+    },
+    "exampleSynonym": {
+      "word": "incorporar elementos extranjeros",
+      "text": "El contacto pudo incorporar elementos extranjeros a la lengua."
+    }
+  },
+  "duplica": {
+    "definition": "Escrito con que una parte responde de nuevo en un juicio.",
+    "synonyms": [
+      "respuesta escrita"
+    ],
+    "example": {
+      "word": "dúplica",
+      "text": "Presentó la dúplica al tribunal."
+    },
+    "exampleSynonym": {
+      "word": "respuesta escrita",
+      "text": "Presentó la respuesta escrita al tribunal."
+    }
+  },
+  "erotismo": {
+    "definition": "Lo que despierta deseo o placer sexual.",
+    "synonyms": [
+      "sensualidad"
+    ],
+    "example": {
+      "word": "erotismo",
+      "text": "El libro trata del erotismo."
+    },
+    "exampleSynonym": {
+      "word": "sensualidad",
+      "text": "El libro trata de la sensualidad."
+    }
+  },
+  "exterminio": {
+    "definition": "Destrucción completa de un grupo o conjunto.",
+    "synonyms": [
+      "aniquilación"
+    ],
+    "example": {
+      "word": "exterminio",
+      "text": "El relato describe el exterminio."
+    },
+    "exampleSynonym": {
+      "word": "aniquilación",
+      "text": "El relato describe la aniquilación."
+    }
+  },
+  "extorsionar": {
+    "definition": "Obligar a alguien a dar dinero o hacer algo mediante amenazas.",
+    "synonyms": [
+      "chantajear"
+    ],
+    "example": {
+      "word": "extorsionar",
+      "text": "Intentó extorsionar al vecino."
+    },
+    "exampleSynonym": {
+      "word": "chantajear",
+      "text": "Intentó chantajear al vecino."
+    }
+  },
+  "diaspro": {
+    "definition": "Variedad de jaspe.",
+    "synonyms": [
+      "tipo"
+    ],
+    "example": {
+      "word": "diaspro",
+      "text": "La colección incluye diaspro."
+    },
+    "exampleSynonym": {
+      "word": "tipo",
+      "text": "La colección incluye un tipo de jaspe."
+    }
+  },
+  "emanantismo": {
+    "definition": "Doctrina según la cual todo procede de Dios por emanación.",
+    "synonyms": [
+      "emanatismo"
+    ],
+    "example": {
+      "word": "emanantismo",
+      "text": "El libro estudia el emanantismo."
+    },
+    "exampleSynonym": {
+      "word": "emanatismo",
+      "text": "El libro estudia el emanatismo."
+    }
+  },
+  "delictivo": {
+    "definition": "Relacionado con un delito.",
+    "synonyms": [
+      "criminal"
+    ],
+    "example": {
+      "word": "delictiva",
+      "text": "Investigaron la conducta delictiva."
+    },
+    "exampleSynonym": {
+      "word": "criminal",
+      "text": "Investigaron la conducta criminal."
+    }
+  },
+  "diplomatura": {
+    "definition": "Título de estudios universitarios más breves que una licenciatura.",
+    "synonyms": [
+      "título universitario"
+    ],
+    "example": {
+      "word": "diplomatura",
+      "text": "Obtuvo la diplomatura en historia."
+    },
+    "exampleSynonym": {
+      "word": "título universitario",
+      "text": "Obtuvo el título universitario en historia."
+    }
+  },
+  "dedillo": {
+    "definition": "En «al dedillo», con detalle y completa seguridad.",
+    "synonyms": [
+      "con detalle"
+    ],
+    "example": {
+      "word": "dedillo",
+      "text": "Conoce el tema al dedillo."
+    },
+    "exampleSynonym": {
+      "word": "con detalle",
+      "text": "Conoce el tema con detalle."
+    }
+  },
+  "diacronia": {
+    "definition": "Desarrollo de hechos a lo largo del tiempo.",
+    "synonyms": [
+      "evolución histórica"
+    ],
+    "example": {
+      "word": "diacronía",
+      "text": "Estudió la diacronía del idioma."
+    },
+    "exampleSynonym": {
+      "word": "evolución histórica",
+      "text": "Estudió la evolución histórica del idioma."
+    }
+  },
+  "diarreico": {
+    "definition": "Relacionado con la diarrea.",
+    "synonyms": [
+      "relativo a la diarrea"
+    ],
+    "example": {
+      "word": "diarreico",
+      "text": "El informe describe un cuadro diarreico."
+    },
+    "exampleSynonym": {
+      "word": "relativo a la diarrea",
+      "text": "El informe describe un cuadro relativo a la diarrea."
+    }
+  },
+  "dicroismo": {
+    "definition": "Propiedad de mostrar distintos colores según el ángulo.",
+    "synonyms": [
+      "propiedad óptica"
+    ],
+    "example": {
+      "word": "dicroísmo",
+      "text": "El cristal presenta dicroísmo."
+    },
+    "exampleSynonym": {
+      "word": "propiedad óptica",
+      "text": "El cristal presenta esta propiedad óptica."
+    }
+  },
+  "disacarido": {
+    "definition": "Azúcar formado por la unión de dos azúcares simples.",
+    "synonyms": [
+      "azúcar doble"
+    ],
+    "example": {
+      "word": "disacárido",
+      "text": "La sacarosa es un disacárido."
+    },
+    "exampleSynonym": {
+      "word": "azúcar doble",
+      "text": "La sacarosa es un azúcar doble."
+    }
+  },
+  "disipador": {
+    "definition": "Algo que dispersa o hace desaparecer otra cosa.",
+    "synonyms": [
+      "dispersor"
+    ],
+    "example": {
+      "word": "disipador",
+      "text": "El aparato lleva un disipador."
+    },
+    "exampleSynonym": {
+      "word": "dispersor",
+      "text": "El aparato lleva un dispersor."
+    }
+  },
+  "docudrama": {
+    "definition": "Obra que mezcla hechos reales con escenas de ficción.",
+    "synonyms": [
+      "drama documental"
+    ],
+    "example": {
+      "word": "docudrama",
+      "text": "Vimos un docudrama sobre el viaje."
+    },
+    "exampleSynonym": {
+      "word": "drama documental",
+      "text": "Vimos un drama documental sobre el viaje."
+    }
+  },
+  "dseda": {
+    "definition": "Nombre de la letra griega zeta.",
+    "synonyms": [
+      "zeta"
+    ],
+    "example": {
+      "word": "dseta",
+      "text": "El texto menciona la dseta."
+    },
+    "exampleSynonym": {
+      "word": "zeta",
+      "text": "El texto menciona la zeta."
+    }
+  },
+  "ebonita": {
+    "definition": "Caucho duro y oscuro tratado con mucho azufre.",
+    "synonyms": [
+      "caucho endurecido"
+    ],
+    "example": {
+      "word": "ebonita",
+      "text": "El mango es de ebonita."
+    },
+    "exampleSynonym": {
+      "word": "caucho endurecido",
+      "text": "El mango es de caucho endurecido."
+    }
+  },
+  "eclecticismo": {
+    "definition": "Forma de combinar ideas o estilos de distintas fuentes.",
+    "synonyms": [
+      "combinación de ideas"
+    ],
+    "example": {
+      "word": "eclecticismo",
+      "text": "El autor muestra su eclecticismo."
+    },
+    "exampleSynonym": {
+      "word": "combinación de ideas",
+      "text": "El autor muestra su combinación de ideas."
+    }
+  },
+  "eclisa": {
+    "definition": "Pieza metálica que une los extremos de dos rieles.",
+    "synonyms": [
+      "unión de rieles"
+    ],
+    "example": {
+      "word": "eclisa",
+      "text": "Revisaron la eclisa de la vía."
+    },
+    "exampleSynonym": {
+      "word": "unión de rieles",
+      "text": "Revisaron la unión de rieles de la vía."
+    }
+  },
+  "economizador": {
+    "definition": "Aparato que reduce el gasto de energía o recursos.",
+    "synonyms": [
+      "dispositivo de ahorro"
+    ],
+    "example": {
+      "word": "economizador",
+      "text": "Instalaron un economizador."
+    },
+    "exampleSynonym": {
+      "word": "dispositivo de ahorro",
+      "text": "Instalaron un dispositivo de ahorro."
+    }
+  },
+  "epiciclo": {
+    "definition": "En un modelo antiguo, círculo pequeño que se mueve sobre otro.",
+    "synonyms": [
+      "círculo orbital auxiliar"
+    ],
+    "example": {
+      "word": "epiciclo",
+      "text": "El dibujo muestra un epiciclo."
+    },
+    "exampleSynonym": {
+      "word": "círculo orbital auxiliar",
+      "text": "El dibujo muestra un círculo orbital auxiliar."
+    }
+  },
+  "epicicloide": {
+    "definition": "Curva de un punto en un círculo que rueda por otro exteriormente.",
+    "synonyms": [
+      "curva de rodadura exterior"
+    ],
+    "example": {
+      "word": "epicicloide",
+      "text": "Trazó una epicicloide."
+    },
+    "exampleSynonym": {
+      "word": "curva de rodadura exterior",
+      "text": "Trazó una curva de rodadura exterior."
+    }
+  },
+  "epigenesis": {
+    "definition": "Desarrollo progresivo de un ser vivo desde sus primeras etapas.",
+    "synonyms": [
+      "desarrollo progresivo"
+    ],
+    "example": {
+      "word": "epigénesis",
+      "text": "El libro explica la epigénesis."
+    },
+    "exampleSynonym": {
+      "word": "desarrollo progresivo",
+      "text": "El libro explica el desarrollo progresivo."
+    }
+  },
+  "epigrafico": {
+    "definition": "Relacionado con las inscripciones y su estudio.",
+    "synonyms": [
+      "de las inscripciones"
+    ],
+    "example": {
+      "word": "epigráfico",
+      "text": "Estudió el material epigráfico."
+    },
+    "exampleSynonym": {
+      "word": "de las inscripciones",
+      "text": "Estudió el material de las inscripciones."
+    }
+  },
+  "epigramatico": {
+    "definition": "Relacionado con un epigrama, poema breve e ingenioso.",
+    "synonyms": [
+      "relativo al epigrama"
+    ],
+    "example": {
+      "word": "epigramático",
+      "text": "Escribió un verso epigramático."
+    },
+    "exampleSynonym": {
+      "word": "relativo al epigrama",
+      "text": "Escribió un verso relativo al epigrama."
+    }
+  },
+  "epinicio": {
+    "definition": "Canto de la antigua Grecia que celebra una victoria.",
+    "synonyms": [
+      "canto de victoria"
+    ],
+    "example": {
+      "word": "epinicio",
+      "text": "El poeta escribió un epinicio."
+    },
+    "exampleSynonym": {
+      "word": "canto de victoria",
+      "text": "El poeta escribió un canto de victoria."
+    }
+  },
+  "epitafico": {
+    "definition": "Relacionado con la inscripción de una tumba.",
+    "synonyms": [
+      "relativo al epitafio"
+    ],
+    "example": {
+      "word": "epitáfico",
+      "text": "Leyó un texto epitáfico."
+    },
+    "exampleSynonym": {
+      "word": "relativo al epitafio",
+      "text": "Leyó un texto relativo al epitafio."
+    }
+  },
+  "epitalamico": {
+    "definition": "Relacionado con un poema que celebra una boda.",
+    "synonyms": [
+      "relativo al epitalamio"
+    ],
+    "example": {
+      "word": "epitalámico",
+      "text": "Leyó un verso epitalámico."
+    },
+    "exampleSynonym": {
+      "word": "relativo al epitalamio",
+      "text": "Leyó un verso relativo al epitalamio."
+    }
+  },
+  "erasmismo": {
+    "definition": "Ideas y enseñanzas de Erasmo de Róterdam.",
+    "synonyms": [
+      "doctrina de Erasmo"
+    ],
+    "example": {
+      "word": "erasmismo",
+      "text": "Estudió el erasmismo."
+    },
+    "exampleSynonym": {
+      "word": "doctrina de Erasmo",
+      "text": "Estudió la doctrina de Erasmo."
+    }
+  },
+  "eurodiputado": {
+    "definition": "Persona elegida para el Parlamento Europeo.",
+    "synonyms": [
+      "miembro del Parlamento Europeo"
+    ],
+    "example": {
+      "word": "eurodiputado",
+      "text": "Habló un eurodiputado."
+    },
+    "exampleSynonym": {
+      "word": "miembro del Parlamento Europeo",
+      "text": "Habló un miembro del Parlamento Europeo."
+    }
+  },
+  "exocitosis": {
+    "definition": "Proceso por el que una célula libera sustancias al exterior.",
+    "synonyms": [
+      "liberación celular"
+    ],
+    "example": {
+      "word": "exocitosis",
+      "text": "El libro explica la exocitosis."
+    },
+    "exampleSynonym": {
+      "word": "liberación celular",
+      "text": "El libro explica la liberación celular."
+    }
+  },
+  "expedidor": {
+    "definition": "Persona o empresa que envía una carta o mercancía.",
+    "synonyms": [
+      "remitente"
+    ],
+    "example": {
+      "word": "expedidor",
+      "text": "El expedidor firmó la carta."
+    },
+    "exampleSynonym": {
+      "word": "remitente",
+      "text": "El remitente firmó la carta."
+    }
+  },
+  "exposimetro": {
+    "definition": "Aparato que mide la luz para ajustar una fotografía.",
+    "synonyms": [
+      "medidor de luz"
+    ],
+    "example": {
+      "word": "exposímetro",
+      "text": "Usó un exposímetro."
+    },
+    "exampleSynonym": {
+      "word": "medidor de luz",
+      "text": "Usó un medidor de luz."
+    }
+  },
+  "euroesceptico": {
+    "definition": "Que desconfía de una mayor unión entre países de la Unión Europea.",
+    "synonyms": [
+      "crítico de la Unión Europea"
+    ],
+    "example": {
+      "word": "euroescéptico",
+      "text": "El diputado es euroescéptico."
+    },
+    "exampleSynonym": {
+      "word": "crítico de la Unión Europea",
+      "text": "El diputado es crítico de la Unión Europea."
+    }
+  },
+  "excursionismo": {
+    "definition": "Actividad de recorrer a pie el campo o la montaña.",
+    "synonyms": [
+      "senderismo"
+    ],
+    "example": {
+      "word": "excursionismo",
+      "text": "Practica el excursionismo los domingos."
+    },
+    "exampleSynonym": {
+      "word": "senderismo",
+      "text": "Practica el senderismo los domingos."
+    }
+  },
+  "diclino": {
+    "definition": "Dicho de una flor, que tiene órganos masculinos o femeninos.",
+    "synonyms": [
+      "unisexual"
+    ],
+    "example": {
+      "word": "diclinas",
+      "text": "La planta tiene flores diclinas."
+    },
+    "exampleSynonym": {
+      "word": "unisexual",
+      "text": "La planta tiene flores unisexuales."
+    }
+  },
+  "echarpe": {
+    "definition": "Pañuelo largo que se lleva sobre los hombros.",
+    "synonyms": [
+      "chal"
+    ],
+    "example": {
+      "word": "echarpe",
+      "text": "Se puso el echarpe."
+    },
+    "exampleSynonym": {
+      "word": "chal",
+      "text": "Se puso el chal."
+    }
+  },
+  "etos": {
+    "definition": "Valores y costumbres que caracterizan a un grupo.",
+    "synonyms": [
+      "carácter"
+    ],
+    "example": {
+      "word": "etos",
+      "text": "El libro analiza el etos del grupo."
+    },
+    "exampleSynonym": {
+      "word": "carácter",
+      "text": "El libro analiza el carácter del grupo."
+    }
+  },
+  "dispositivo": {
+    "definition": "Mecanismo o aparato diseñado para una función.",
+    "synonyms": [
+      "aparato"
+    ],
+    "example": {
+      "word": "dispositivo",
+      "text": "El dispositivo mide la temperatura."
+    },
+    "exampleSynonym": {
+      "word": "aparato",
+      "text": "El aparato mide la temperatura."
+    }
+  },
+  "dominio": {
+    "definition": "Poder o autoridad sobre alguien o algo.",
+    "synonyms": [
+      "control"
+    ],
+    "example": {
+      "word": "dominio",
+      "text": "Ejercía dominio sobre el territorio."
+    },
+    "exampleSynonym": {
+      "word": "control",
+      "text": "Ejercía control sobre el territorio."
+    }
+  },
+  "dificultarse": {
+    "definition": "Resultar difícil hacer algo.",
+    "synonyms": [
+      "resultar difícil"
+    ],
+    "example": {
+      "word": "dificultarse",
+      "text": "Puede dificultarse la tarea."
+    },
+    "exampleSynonym": {
+      "word": "resultar difícil",
+      "text": "Puede resultar difícil la tarea."
+    }
+  },
+  "cuatropea": {
+    "definition": "Impuesto antiguo por vender caballos o mulas en el mercado.",
+    "synonyms": [
+      "impuesto por vender caballos o mulas"
+    ],
+    "example": {
+      "word": "cuatropea",
+      "text": "El libro menciona la cuatropea."
+    },
+    "exampleSynonym": {
+      "word": "impuesto por vender caballos o mulas",
+      "text": "El libro menciona el impuesto por vender caballos o mulas."
+    }
+  },
+  "diaconisa": {
+    "definition": "Mujer que antiguamente ejercía ciertos ministerios cristianos.",
+    "synonyms": [
+      "ministra cristiana antigua"
+    ],
+    "example": {
+      "word": "diaconisa",
+      "text": "El relato menciona a una diaconisa."
+    },
+    "exampleSynonym": {
+      "word": "ministra cristiana antigua",
+      "text": "El relato menciona a una ministra cristiana antigua."
+    }
+  },
+  "diacustica": {
+    "definition": "Parte de la acústica que estudia la reflexión del sonido.",
+    "synonyms": [
+      "Estudió"
+    ],
+    "example": {
+      "word": "diacústica",
+      "text": "Estudió la diacústica."
+    },
+    "exampleSynonym": {
+      "word": "Estudió",
+      "text": "Estudió la reflexión sonora."
+    }
+  },
+  "diamida": {
+    "definition": "Compuesto químico con dos grupos amida.",
+    "synonyms": [
+      "compuesto con dos grupos amida"
+    ],
+    "example": {
+      "word": "diamida",
+      "text": "El texto menciona una diamida."
+    },
+    "exampleSynonym": {
+      "word": "compuesto con dos grupos amida",
+      "text": "El texto menciona un compuesto con dos grupos amida."
+    }
+  },
+  "diarismo": {
+    "definition": "Actividad profesional de hacer periodismo.",
+    "synonyms": [
+      "periodismo"
+    ],
+    "example": {
+      "word": "diarismo",
+      "text": "El libro trata del diarismo."
+    },
+    "exampleSynonym": {
+      "word": "periodismo",
+      "text": "El libro trata del periodismo."
+    }
+  },
+  "diastasa": {
+    "definition": "Enzima que descompone el almidón en azúcares simples.",
+    "synonyms": [
+      "enzima que descompone almidón"
+    ],
+    "example": {
+      "word": "diastasa",
+      "text": "La muestra contiene diastasa."
+    },
+    "exampleSynonym": {
+      "word": "enzima que descompone almidón",
+      "text": "La muestra contiene una enzima que descompone almidón."
+    }
+  },
+  "diatomea": {
+    "definition": "Alga microscópica formada por una sola célula.",
+    "synonyms": [
+      "alga microscópica"
+    ],
+    "example": {
+      "word": "diatomea",
+      "text": "El dibujo muestra una diatomea."
+    },
+    "exampleSynonym": {
+      "word": "alga microscópica",
+      "text": "El dibujo muestra un alga microscópica."
+    }
+  },
+  "dimensionar": {
+    "definition": "Calcular el tamaño que algo tiene o necesita.",
+    "synonyms": [
+      "calcular el tamaño"
+    ],
+    "example": {
+      "word": "dimensionar",
+      "text": "Necesitan dimensionar la sala."
+    },
+    "exampleSynonym": {
+      "word": "calcular el tamaño",
+      "text": "Necesitan calcular el tamaño de la sala."
+    }
+  },
+  "disanto": {
+    "definition": "Día de fiesta religiosa.",
+    "synonyms": [
+      "festividad religiosa"
+    ],
+    "example": {
+      "word": "disanto",
+      "text": "Hoy celebran un disanto."
+    },
+    "exampleSynonym": {
+      "word": "festividad religiosa",
+      "text": "Hoy celebran una festividad religiosa."
+    }
+  },
+  "disconvenir": {
+    "definition": "No estar de acuerdo con alguien o con algo.",
+    "synonyms": [
+      "discrepar"
+    ],
+    "example": {
+      "word": "disconvenir",
+      "text": "No quiso disconvenir con ella."
+    },
+    "exampleSynonym": {
+      "word": "discrepar",
+      "text": "No quiso discrepar con ella."
+    }
+  },
+  "discursar": {
+    "definition": "Pronunciar un discurso sobre un asunto.",
+    "synonyms": [
+      "pronunciar un discurso"
+    ],
+    "example": {
+      "word": "discursar",
+      "text": "Decidió discursar ante el grupo."
+    },
+    "exampleSynonym": {
+      "word": "pronunciar un discurso",
+      "text": "Decidió pronunciar un discurso ante el grupo."
+    }
+  },
+  "disertar": {
+    "definition": "Exponer un tema de forma ordenada ante un público.",
+    "synonyms": [
+      "exponer"
+    ],
+    "example": {
+      "word": "disertar",
+      "text": "La autora va a disertar sobre arte."
+    },
+    "exampleSynonym": {
+      "word": "exponer",
+      "text": "La autora va a exponer sobre arte."
+    }
+  },
+  "disociar": {
+    "definition": "Separar cosas que estaban unidas o relacionadas.",
+    "synonyms": [
+      "separar"
+    ],
+    "example": {
+      "word": "disociar",
+      "text": "Es difícil disociar ambas ideas."
+    },
+    "exampleSynonym": {
+      "word": "separar",
+      "text": "Es difícil separar ambas ideas."
+    }
+  },
+  "disonar": {
+    "definition": "Sonar sin encajar con los demás sonidos.",
+    "synonyms": [
+      "desentonar"
+    ],
+    "example": {
+      "word": "disonar",
+      "text": "El instrumento empezó a disonar."
+    },
+    "exampleSynonym": {
+      "word": "desentonar",
+      "text": "El instrumento empezó a desentonar."
+    }
+  },
+  "divisadero": {
+    "definition": "Lugar elevado desde el que se ve un paisaje amplio.",
+    "synonyms": [
+      "mirador"
+    ],
+    "example": {
+      "word": "divisadero",
+      "text": "Subieron al divisadero."
+    },
+    "exampleSynonym": {
+      "word": "mirador",
+      "text": "Subieron al mirador."
+    }
+  },
+  "dobladura": {
+    "definition": "Pliegue que se forma al doblar algo.",
+    "synonyms": [
+      "pliegue"
+    ],
+    "example": {
+      "word": "dobladura",
+      "text": "La tela tiene una dobladura."
+    },
+    "exampleSynonym": {
+      "word": "pliegue",
+      "text": "La tela tiene un pliegue."
+    }
+  },
+  "doctrinar": {
+    "definition": "Enseñar una doctrina o un conjunto de ideas.",
+    "synonyms": [
+      "adoctrinar"
+    ],
+    "example": {
+      "word": "doctrinar",
+      "text": "Quiso doctrinar al grupo."
+    },
+    "exampleSynonym": {
+      "word": "adoctrinar",
+      "text": "Quiso adoctrinar al grupo."
+    }
+  },
+  "duerna": {
+    "definition": "Recipiente largo de madera para dar comida a animales.",
+    "synonyms": [
+      "artesa"
+    ],
+    "example": {
+      "word": "duerna",
+      "text": "Llenó la duerna de alimento."
+    },
+    "exampleSynonym": {
+      "word": "artesa",
+      "text": "Llenó la artesa de alimento."
+    }
+  },
+  "duodecimal": {
+    "definition": "Relacionado con un sistema que cuenta de doce en doce.",
+    "synonyms": [
+      "basado en el doce"
+    ],
+    "example": {
+      "word": "duodecimal",
+      "text": "Estudió el sistema duodecimal."
+    },
+    "exampleSynonym": {
+      "word": "basado en el doce",
+      "text": "Estudió el sistema basado en el doce."
+    }
+  },
+  "duraluminio": {
+    "definition": "Aleación ligera y resistente de aluminio y cobre.",
+    "synonyms": [
+      "metal ligero de aluminio y cobre"
+    ],
+    "example": {
+      "word": "duraluminio",
+      "text": "La pieza es de duraluminio."
+    },
+    "exampleSynonym": {
+      "word": "metal ligero de aluminio y cobre",
+      "text": "La pieza es de un metal ligero de aluminio y cobre."
+    }
+  },
+  "economismo": {
+    "definition": "Idea que da prioridad a los factores económicos.",
+    "synonyms": [
+      "primacía de lo económico"
+    ],
+    "example": {
+      "word": "economismo",
+      "text": "El libro critica el economismo."
+    },
+    "exampleSynonym": {
+      "word": "primacía de lo económico",
+      "text": "El libro critica la primacía de lo económico."
+    }
+  },
+  "ectropion": {
+    "definition": "Alteración que vuelve el párpado hacia fuera.",
+    "synonyms": [
+      "párpado vuelto hacia fuera"
+    ],
+    "example": {
+      "word": "ectropión",
+      "text": "El médico explicó el ectropión."
+    },
+    "exampleSynonym": {
+      "word": "párpado vuelto hacia fuera",
+      "text": "El médico explicó el párpado vuelto hacia fuera."
+    }
+  },
+  "ecualizar": {
+    "definition": "Ajustar los tonos graves, medios y agudos de un sonido.",
+    "synonyms": [
+      "ajustar el sonido"
+    ],
+    "example": {
+      "word": "ecualizar",
+      "text": "Quiso ecualizar la música."
+    },
+    "exampleSynonym": {
+      "word": "ajustar el sonido",
+      "text": "Quiso ajustar el sonido de la música."
+    }
+  },
+  "edulcorar": {
+    "definition": "Endulzar un alimento o una bebida.",
+    "synonyms": [
+      "endulzar"
+    ],
+    "example": {
+      "word": "edulcorar",
+      "text": "Va a edulcorar el café."
+    },
+    "exampleSynonym": {
+      "word": "endulzar",
+      "text": "Va a endulzar el café."
+    }
+  }
+}
