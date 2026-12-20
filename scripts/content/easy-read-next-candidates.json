@@ -21,7 +21,7 @@
       "source": "Índice activo: cortafrio"
     },
     "fogonazo": {
-      "definition": "Destello fuerte y muy breve, como una llamarada.",
+      "definition": "Destello de luz fuerte y muy breve.",
       "synonyms": [
         "destello"
       ],
@@ -30,12 +30,12 @@
       "source": "Índice activo: fogonazo"
     },
     "armamentismo": {
-      "definition": "Aumento de las armas o del gasto militar.",
+      "definition": "Aumento del número de armas o del gasto militar.",
       "synonyms": [
-        "carrera armamentista"
+        "rearme"
       ],
       "example": "El libro estudia el armamentismo.",
-      "exampleSynonym": "El libro estudia la carrera armamentista.",
+      "exampleSynonym": "El libro estudia el rearme.",
       "source": "Índice activo: armamentismo"
     },
     "descervigar": {
@@ -57,13 +57,49 @@
       "source": "Índice activo: chischas"
     },
     "fortificar": {
-      "definition": "Proteger un lugar con muros para resistir ataques.",
+      "definition": "Proteger un lugar con muros u otras defensas.",
       "synonyms": [
         "amurallar"
       ],
       "example": "Decidieron fortificar la ciudad.",
       "exampleSynonym": "Decidieron amurallar la ciudad.",
       "source": "Índice activo: fortificar"
+    },
+    "aflatoxina": {
+      "definition": "Sustancia tóxica de ciertos hongos que puede causar cáncer.",
+      "synonyms": [
+        "toxina cancerígena"
+      ],
+      "example": "El análisis detectó aflatoxina en la muestra.",
+      "exampleSynonym": "El análisis detectó una toxina cancerígena en la muestra.",
+      "source": "Índice activo: aflatoxina"
+    },
+    "toxina": {
+      "definition": "Sustancia venenosa que produce un ser vivo.",
+      "synonyms": [
+        "sustancia venenosa"
+      ],
+      "example": "El estudio analiza la toxina.",
+      "exampleSynonym": "El estudio analiza la sustancia venenosa.",
+      "source": "Índice activo: toxina"
+    },
+    "samurai": {
+      "definition": "Guerrero de una clase militar del Japón antiguo.",
+      "synonyms": [
+        "guerrero japonés"
+      ],
+      "example": "El libro habla de un samurái.",
+      "exampleSynonym": "El libro habla de un guerrero japonés.",
+      "source": "Índice activo: samurai"
+    },
+    "guerrilla": {
+      "definition": "Grupo armado pequeño que lucha contra un ejército.",
+      "synonyms": [
+        "grupo armado irregular"
+      ],
+      "example": "El libro describe una guerrilla.",
+      "exampleSynonym": "El libro describe un grupo armado irregular.",
+      "source": "Índice activo: guerrilla"
     }
   }
 }
