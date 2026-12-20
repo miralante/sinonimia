@@ -1,5 +1,24 @@
 {
   "status": "preliminary",
   "note": "Candidatas pendientes de integrar en lotes de 50 y verificar en runtime. No cuentan como lotes publicados.",
-  "entries": {}
+  "entries": {
+    "charretera": {
+      "definition": "Adorno del hombro de un uniforme. Puede tener flecos.",
+      "synonyms": [
+        "hombrera"
+      ],
+      "example": "El uniforme lleva una charretera.",
+      "exampleSynonym": "El uniforme lleva una hombrera.",
+      "source": "Índice activo: charretera"
+    },
+    "cortafrio": {
+      "definition": "Herramienta fuerte para cortar hierro frío.",
+      "synonyms": [
+        "cortahierro"
+      ],
+      "example": "El herrero guarda el cortafrío.",
+      "exampleSynonym": "El herrero guarda el cortahierro.",
+      "source": "Índice activo: cortafrio"
+    }
+  }
 }
