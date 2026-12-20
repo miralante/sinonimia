@@ -3,7 +3,7 @@
   "note": "Candidatas pendientes de integrar en lotes de 50 y verificar en runtime. No cuentan como lotes publicados.",
   "entries": {
     "charretera": {
-      "definition": "Adorno del hombro de un uniforme. Puede tener flecos.",
+      "definition": "Adorno militar del hombro del uniforme. Puede tener flecos.",
       "synonyms": [
         "hombrera"
       ],
@@ -12,7 +12,7 @@
       "source": "Índice activo: charretera"
     },
     "cortafrio": {
-      "definition": "Herramienta fuerte para cortar hierro frío.",
+      "definition": "Cincel fuerte para cortar hierro frío.",
       "synonyms": [
         "cortahierro"
       ],
@@ -21,7 +21,7 @@
       "source": "Índice activo: cortafrio"
     },
     "fogonazo": {
-      "definition": "Destello de luz fuerte y muy breve.",
+      "definition": "Destello fuerte y muy breve, como una llamarada.",
       "synonyms": [
         "destello"
       ],
@@ -48,12 +48,12 @@
       "source": "Índice activo: descervigar"
     },
     "chischas": {
-      "definition": "Sonido breve que imita el choque de dos objetos.",
+      "definition": "Sonido que imita el choque de dos objetos metálicos.",
       "synonyms": [
         "chasquido"
       ],
-      "example": "Se oyó un chischás.",
-      "exampleSynonym": "Se oyó un chasquido.",
+      "example": "Se oyó un chischás de metales.",
+      "exampleSynonym": "Se oyó un chasquido de metales.",
       "source": "Índice activo: chischas"
     },
     "fortificar": {
