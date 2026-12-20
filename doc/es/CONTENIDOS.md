@@ -49,7 +49,7 @@ documento a leer primero.
 > intencionadamente agnóstico al idioma en `js/app.js` — pasa por
 > `DICCIONARIOS[currentLanguage]` y `t(key)`, así que añadir un
 > tercer idioma no requiere cambios en `js/app.js`. Ver
-> [`I18N.md`](I18N.md) para la receta paso a paso.
+> [`i18n.md`](i18n.md) para la receta paso a paso.
 
 ---
 
@@ -135,7 +135,7 @@ capa de localización `js/i18n.js`. Ver
   contenido, no etiquetado de audiencia. `scripts/checks/check.js` **no**
   escanea `js/data.<lang>.js` por este motivo.
 - **Contenido en español primero** (`es` es la fuente de verdad;
-  ver [`I18N.md`](I18N.md)).
+  ver [`i18n.md`](i18n.md)).
 
 ---
 

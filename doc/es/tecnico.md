@@ -516,7 +516,7 @@ se queda ahí.
 
 > **Fuente de verdad de las reglas de producto** en este
 > repo: [`SPEC.md`](SPEC.md).
-> **Fuente de verdad del i18n**: [`I18N.md`](I18N.md).
+> **Fuente de verdad del i18n**: [`i18n.md`](i18n.md).
 > Esta sección **no** redefine esas; codifica el patrón que
 > todas comparten.
 
@@ -864,7 +864,7 @@ esta list estén actualizados:
    tras añadir el locale.
 
 La receta paso a paso completa (con código de example) está
-en [`I18N.md`](I18N.md).
+en [`i18n.md`](i18n.md).
 
 ### 12.5 Lo que está **prohibido** (en toda la suite)
 
@@ -962,7 +962,7 @@ demás en el mismo PR.
 
 - §2 arriba — Recetas y contratos específicos de Teclatlon
   que se construyen sobre este patrón.
-- [`I18N.md`](I18N.md) — Cómo añadir un idioma manteniendo
+- [`i18n.md`](i18n.md) — Cómo añadir un idioma manteniendo
   las invariantes de i18n intactas.
 - [`CI-CD.md`](../../CI-CD.md) — Contratos de
   deploy y SW/headers a nivel de Cloudflare Workers.

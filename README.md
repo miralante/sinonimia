@@ -83,7 +83,7 @@ Start from this index and open the document that answers your question.
 | Understand what Sinonimia is and the easy-read rules | [`doc/en/SPEC.md`](doc/en/SPEC.md) |
 | Know who does what | [`doc/en/roles.md`](doc/en/roles.md) |
 | See how the app is built | [`doc/en/technical.md`](doc/en/technical.md) |
-| Add or change a language | [`doc/en/I18N.md`](doc/en/I18N.md) |
+| Add or change a language | [`doc/en/i18n.md`](doc/en/i18n.md) |
 | Find sources for new words | [`doc/en/sources-guide.md`](doc/en/sources-guide.md) |
 | Know how it is deployed | [`CI-CD.md`](CI-CD.md) |
 | Browse every document | [`doc/en/index.md`](doc/en/index.md) |

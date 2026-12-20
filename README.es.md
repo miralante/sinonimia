@@ -82,7 +82,7 @@ Empieza por este índice y abre el documento que responde a tu pregunta.
 | Entender qué es Sinonimia y las reglas de lectura fácil | [`doc/es/SPEC.md`](doc/es/SPEC.md) |
 | Saber quién hace qué | [`doc/es/roles.md`](doc/es/roles.md) |
 | Ver cómo está construida la app | [`doc/es/tecnico.md`](doc/es/tecnico.md) |
-| Añadir o cambiar un idioma | [`doc/es/I18N.md`](doc/es/I18N.md) |
+| Añadir o cambiar un idioma | [`doc/es/i18n.md`](doc/es/i18n.md) |
 | Buscar fuentes para palabras nuevas | [`doc/es/guia-fuentes.md`](doc/es/guia-fuentes.md) |
 | Saber cómo se despliega | [`CI-CD.md`](CI-CD.md) |
 | Ver todos los documentos | [`doc/es/indice.md`](doc/es/indice.md) |
