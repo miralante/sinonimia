@@ -1,0 +1,60 @@
+{
+  "status": "preliminary",
+  "note": "Candidatas pendientes de integrar en lotes de 50 y verificar en runtime. No cuentan como lotes publicados.",
+  "entries": {
+    "brujesco": {
+      "definition": "Relacionado con las brujas o sus prácticas.",
+      "synonyms": [
+        "de brujas"
+      ],
+      "example": "El cuento describe una escena brujesca.",
+      "exampleSynonym": "El cuento describe una escena de brujas.",
+      "source": "https://dle.rae.es/brujesco"
+    },
+    "decenviro": {
+      "definition": "En la antigua Roma, uno de diez gobernantes que prepararon leyes. También podía ser consejero de los pretores.",
+      "synonyms": [
+        "decenvir"
+      ],
+      "example": "El libro menciona a un decenviro romano.",
+      "exampleSynonym": "El libro menciona a un decenvir romano.",
+      "source": "https://dle.rae.es/decenviro"
+    },
+    "malvis": {
+      "definition": "Ave del grupo de los tordos. Tiene manchas oscuras y zonas rojizas.",
+      "synonyms": [
+        "malviz"
+      ],
+      "example": "El dibujo muestra un malvís.",
+      "exampleSynonym": "El dibujo muestra un malviz.",
+      "source": "https://dle.rae.es/malv%C3%ADs"
+    },
+    "belemnites": {
+      "definition": "Fósil de una parte de la concha de un animal marino antiguo.",
+      "synonyms": [
+        "belemnita"
+      ],
+      "example": "La colección incluye una belemnites.",
+      "exampleSynonym": "La colección incluye una belemnita.",
+      "source": "https://dle.rae.es/belemnites"
+    },
+    "cerasta": {
+      "definition": "Víbora venenosa con pequeños cuernos sobre los ojos.",
+      "synonyms": [
+        "ceraste"
+      ],
+      "example": "El libro muestra una cerasta.",
+      "exampleSynonym": "El libro muestra una ceraste.",
+      "source": "https://dle.rae.es/ceraste"
+    },
+    "round3305-lanzador-rocket": {
+      "definition": "Cohete que lleva una nave espacial al espacio.",
+      "synonyms": [
+        "cohete espacial"
+      ],
+      "example": "El lanzador despegó al amanecer.",
+      "exampleSynonym": "El cohete espacial despegó al amanecer.",
+      "source": "Índice activo, acepción de transporte espacial"
+    }
+  }
+}
