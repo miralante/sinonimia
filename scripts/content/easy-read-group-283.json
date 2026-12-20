@@ -1,0 +1,1402 @@
+{
+  "facineroso": {
+    "definition": "Persona que comete delitos de forma habitual.",
+    "synonyms": [
+      "delincuente habitual"
+    ],
+    "example": {
+      "word": "facineroso",
+      "text": "El facineroso era conocido por sus robos."
+    },
+    "exampleSynonym": {
+      "word": "delincuente habitual",
+      "text": "La policía detuvo al delincuente habitual."
+    }
+  },
+  "farad": {
+    "definition": "Unidad que mide la capacidad de un objeto para almacenar carga eléctrica.",
+    "synonyms": [
+      "faradio"
+    ],
+    "example": {
+      "word": "farad",
+      "text": "La capacidad se mide en farad."
+    },
+    "exampleSynonym": {
+      "word": "faradio",
+      "text": "El faradio es una unidad de capacidad eléctrica."
+    }
+  },
+  "ganzua": {
+    "definition": "Alambre doblado que se usa para abrir cerraduras sin llave.",
+    "synonyms": [
+      "alambre doblado"
+    ],
+    "example": {
+      "word": "ganzúa",
+      "text": "La cerradura tenía una ganzúa dentro."
+    },
+    "exampleSynonym": {
+      "word": "alambre doblado",
+      "text": "Encontraron un alambre doblado junto a la puerta."
+    }
+  },
+  "hincar": {
+    "definition": "Meter algo en otra cosa haciendo fuerza.",
+    "synonyms": [
+      "Clavó"
+    ],
+    "example": {
+      "word": "Hincó",
+      "text": "Hincó una estaca en la tierra."
+    },
+    "exampleSynonym": {
+      "word": "Clavó",
+      "text": "Clavó una estaca en la tierra."
+    }
+  },
+  "hollar": {
+    "definition": "Pisar algo y dejar una marca.",
+    "synonyms": [
+      "pisar"
+    ],
+    "example": {
+      "word": "hollar",
+      "text": "Sus botas hollaron la nieve."
+    },
+    "exampleSynonym": {
+      "word": "pisar",
+      "text": "Sus botas pisaron la nieve."
+    }
+  },
+  "incinerar": {
+    "definition": "Quemar algo hasta convertirlo en cenizas.",
+    "synonyms": [
+      "reducir a cenizas"
+    ],
+    "example": {
+      "word": "incinerar",
+      "text": "El horno permite incinerar los residuos."
+    },
+    "exampleSynonym": {
+      "word": "reducir a cenizas",
+      "text": "El horno permite reducir a cenizas los residuos."
+    }
+  },
+  "infartar": {
+    "definition": "Causar la muerte de una parte de un órgano. Ocurre por falta de sangre.",
+    "synonyms": [
+      "causar un infarto"
+    ],
+    "example": {
+      "word": "infartar",
+      "text": "La falta de sangre puede infartar el corazón."
+    },
+    "exampleSynonym": {
+      "word": "causar un infarto",
+      "text": "La falta de sangre puede causar un infarto."
+    }
+  },
+  "intoxicar": {
+    "definition": "Causar daño al cuerpo con una sustancia perjudicial.",
+    "synonyms": [
+      "envenenar"
+    ],
+    "example": {
+      "word": "intoxicar",
+      "text": "El humo puede intoxicar a las personas."
+    },
+    "exampleSynonym": {
+      "word": "envenenar",
+      "text": "El humo puede envenenar a las personas."
+    }
+  },
+  "jimar": {
+    "definition": "Cortar y limpiar el agave para preparar mezcal.",
+    "synonyms": [
+      "cortar y limpiar el agave"
+    ],
+    "example": {
+      "word": "jimar",
+      "text": "Van a jimar el agave mañana."
+    },
+    "exampleSynonym": {
+      "word": "cortar y limpiar el agave",
+      "text": "Van a cortar y limpiar el agave mañana."
+    }
+  },
+  "junir": {
+    "definition": "Atar animales de tiro al yugo. Se usa en Aragón.",
+    "synonyms": [
+      "uncir"
+    ],
+    "example": {
+      "word": "junir",
+      "text": "Van a junir los bueyes."
+    },
+    "exampleSynonym": {
+      "word": "uncir",
+      "text": "Van a uncir los bueyes."
+    }
+  },
+  "maldita": {
+    "definition": "Se dice de algo que causa mucho enfado o se considera malo.",
+    "synonyms": [
+      "molesta"
+    ],
+    "example": {
+      "word": "maldita",
+      "text": "Esta maldita demora nos preocupa."
+    },
+    "exampleSynonym": {
+      "word": "molesta",
+      "text": "Esta demora molesta nos preocupa."
+    }
+  },
+  "manita": {
+    "definition": "Sustancia dulce parecida al azúcar que se encuentra en el maná.",
+    "synonyms": [
+      "sustancia dulce"
+    ],
+    "example": {
+      "word": "manita",
+      "text": "La manita se encuentra en el maná."
+    },
+    "exampleSynonym": {
+      "word": "sustancia dulce",
+      "text": "La manita es una sustancia dulce."
+    }
+  },
+  "manso": {
+    "definition": "Finca agrícola antigua que estaba libre de ciertas cargas.",
+    "synonyms": [
+      "finca libre de cargas"
+    ],
+    "example": {
+      "word": "manso",
+      "text": "El documento describe un manso antiguo."
+    },
+    "exampleSynonym": {
+      "word": "finca libre de cargas",
+      "text": "El documento describe una finca libre de cargas."
+    }
+  },
+  "rad": {
+    "definition": "Unidad antigua que mide la radiación absorbida por un material.",
+    "synonyms": [
+      "unidad de radiación absorbida"
+    ],
+    "example": {
+      "word": "rad",
+      "text": "La medida se expresa en rad."
+    },
+    "exampleSynonym": {
+      "word": "unidad de radiación absorbida",
+      "text": "Usaron una unidad de radiación absorbida."
+    }
+  },
+  "recogida": {
+    "definition": "Acción de sacar las cartas de los buzones de Correos.",
+    "synonyms": [
+      "recolección de cartas"
+    ],
+    "example": {
+      "word": "recogida",
+      "text": "La recogida de cartas será mañana."
+    },
+    "exampleSynonym": {
+      "word": "recolección de cartas",
+      "text": "La recolección de cartas será mañana."
+    }
+  },
+  "reconocido": {
+    "definition": "Que tiene prestigio por su trabajo.",
+    "synonyms": [
+      "respetado"
+    ],
+    "example": {
+      "word": "reconocido",
+      "text": "Es un médico reconocido en la ciudad."
+    },
+    "exampleSynonym": {
+      "word": "respetado",
+      "text": "Es un médico respetado en la ciudad."
+    }
+  },
+  "recta": {
+    "definition": "Línea que no se curva.",
+    "synonyms": [
+      "línea recta"
+    ],
+    "example": {
+      "word": "recta",
+      "text": "Dibuja una recta en el papel."
+    },
+    "exampleSynonym": {
+      "word": "línea recta",
+      "text": "Dibuja una línea recta en el papel."
+    }
+  },
+  "redada": {
+    "definition": "Operación de la policía para detener a varias personas a la vez.",
+    "synonyms": [
+      "operación policial"
+    ],
+    "example": {
+      "word": "redada",
+      "text": "La redada ocurrió por la noche."
+    },
+    "exampleSynonym": {
+      "word": "operación policial",
+      "text": "La operación policial ocurrió por la noche."
+    }
+  },
+  "region": {
+    "definition": "Territorio con características comunes de clima, población o producción.",
+    "synonyms": [
+      "zona"
+    ],
+    "example": {
+      "word": "región",
+      "text": "La región tiene un clima frío."
+    },
+    "exampleSynonym": {
+      "word": "zona",
+      "text": "La zona tiene un clima frío."
+    }
+  },
+  "rematar": {
+    "definition": "Vender algo en una subasta a quien ofrece más dinero.",
+    "synonyms": [
+      "adjudicar"
+    ],
+    "example": {
+      "word": "rematar",
+      "text": "Van a rematar los muebles en una subasta."
+    },
+    "exampleSynonym": {
+      "word": "adjudicar",
+      "text": "Van a adjudicar los muebles al mejor postor."
+    }
+  },
+  "renegar": {
+    "definition": "Abandonar una creencia, religión o causa.",
+    "synonyms": [
+      "rechazar"
+    ],
+    "example": {
+      "word": "renegar",
+      "text": "Decidió renegar de sus antiguas ideas."
+    },
+    "exampleSynonym": {
+      "word": "rechazar",
+      "text": "Decidió rechazar sus antiguas ideas."
+    }
+  },
+  "reno": {
+    "definition": "Animal parecido al ciervo que vive en regiones frías.",
+    "synonyms": [
+      "ciervo del norte"
+    ],
+    "example": {
+      "word": "reno",
+      "text": "El reno vive en regiones frías."
+    },
+    "exampleSynonym": {
+      "word": "ciervo del norte",
+      "text": "El ciervo del norte vive en regiones frías."
+    }
+  },
+  "reo": {
+    "definition": "Persona acusada de un delito ante un tribunal.",
+    "synonyms": [
+      "acusado"
+    ],
+    "example": {
+      "word": "reo",
+      "text": "El reo declaró ante el tribunal."
+    },
+    "exampleSynonym": {
+      "word": "acusado",
+      "text": "El acusado declaró ante el tribunal."
+    }
+  },
+  "repeler": {
+    "definition": "Impedir que un líquido penetre en una superficie.",
+    "synonyms": [
+      "rechazar"
+    ],
+    "example": {
+      "word": "repeler",
+      "text": "Este tejido puede repeler el agua."
+    },
+    "exampleSynonym": {
+      "word": "rechazar",
+      "text": "Este tejido puede rechazar el agua."
+    }
+  },
+  "reprobar": {
+    "definition": "Criticar algo porque se considera incorrecto.",
+    "synonyms": [
+      "condenar"
+    ],
+    "example": {
+      "word": "reprobar",
+      "text": "El comité decidió reprobar esa conducta."
+    },
+    "exampleSynonym": {
+      "word": "condenar",
+      "text": "El comité decidió condenar esa conducta."
+    }
+  },
+  "resurgir": {
+    "definition": "Volver a aparecer después de desaparecer.",
+    "synonyms": [
+      "reaparecer"
+    ],
+    "example": {
+      "word": "resurgir",
+      "text": "La discusión volvió a resurgir ayer."
+    },
+    "exampleSynonym": {
+      "word": "reaparecer",
+      "text": "La discusión volvió a reaparecer ayer."
+    }
+  },
+  "retorica": {
+    "definition": "Arte de hablar bien para convencer o emocionar.",
+    "synonyms": [
+      "arte de hablar"
+    ],
+    "example": {
+      "word": "retórica",
+      "text": "Estudió retórica para mejorar sus discursos."
+    },
+    "exampleSynonym": {
+      "word": "arte de hablar",
+      "text": "Estudió el arte de hablar en público."
+    }
+  },
+  "retratar": {
+    "definition": "Representar a una persona en un dibujo, pintura o foto.",
+    "synonyms": [
+      "pintar"
+    ],
+    "example": {
+      "word": "retratar",
+      "text": "La artista quiso retratar a su hermana."
+    },
+    "exampleSynonym": {
+      "word": "pintar",
+      "text": "La artista quiso pintar a su hermana."
+    }
+  },
+  "rimar": {
+    "definition": "Tener sonidos parecidos al final de las palabras o los versos.",
+    "synonyms": [
+      "sonar parecido"
+    ],
+    "example": {
+      "word": "rimar",
+      "text": "Estos versos parecen rimar."
+    },
+    "exampleSynonym": {
+      "word": "sonar parecido",
+      "text": "Estos versos parecen sonar parecido."
+    }
+  },
+  "ring": {
+    "definition": "Espacio delimitado donde se celebran combates deportivos.",
+    "synonyms": [
+      "cuadrilátero"
+    ],
+    "example": {
+      "word": "ring",
+      "text": "Los boxeadores subieron al ring."
+    },
+    "exampleSynonym": {
+      "word": "cuadrilátero",
+      "text": "Los boxeadores subieron al cuadrilátero."
+    }
+  },
+  "robotica": {
+    "definition": "Disciplina que diseña y programa robots para hacer tareas.",
+    "synonyms": [
+      "diseño de robots"
+    ],
+    "example": {
+      "word": "robótica",
+      "text": "Estudia robótica en la universidad."
+    },
+    "exampleSynonym": {
+      "word": "diseño de robots",
+      "text": "Estudia diseño de robots en la universidad."
+    }
+  },
+  "roer": {
+    "definition": "Causar una preocupación o tristeza que dura mucho.",
+    "synonyms": [
+      "atormentar"
+    ],
+    "example": {
+      "word": "roer",
+      "text": "La duda empezó a roerlo por dentro."
+    },
+    "exampleSynonym": {
+      "word": "atormentar",
+      "text": "La duda empezó a atormentarlo por dentro."
+    }
+  },
+  "rollo": {
+    "definition": "Pliegue de grasa en una parte del cuerpo.",
+    "synonyms": [
+      "pliegue de grasa"
+    ],
+    "example": {
+      "word": "rollo",
+      "text": "Notó un rollo de grasa en la cintura."
+    },
+    "exampleSynonym": {
+      "word": "pliegue de grasa",
+      "text": "Notó un pliegue de grasa en la cintura."
+    }
+  },
+  "romana": {
+    "definition": "Balanza con dos brazos desiguales y un peso que se mueve.",
+    "synonyms": [
+      "balanza"
+    ],
+    "example": {
+      "word": "romana",
+      "text": "Pesaron la fruta con una romana."
+    },
+    "exampleSynonym": {
+      "word": "balanza",
+      "text": "Pesaron la fruta con una balanza."
+    }
+  },
+  "romantico": {
+    "definition": "Relacionado con el Romanticismo, movimiento artístico y literario.",
+    "synonyms": [
+      "del Romanticismo"
+    ],
+    "example": {
+      "word": "romántico",
+      "text": "El poeta romántico escribió esos versos."
+    },
+    "exampleSynonym": {
+      "word": "del Romanticismo",
+      "text": "El poeta del Romanticismo escribió esos versos."
+    }
+  },
+  "ropero": {
+    "definition": "Armario o cuarto donde se guarda la ropa.",
+    "synonyms": [
+      "armario"
+    ],
+    "example": {
+      "word": "ropero",
+      "text": "Guardó el abrigo en el ropero."
+    },
+    "exampleSynonym": {
+      "word": "armario",
+      "text": "Guardó el abrigo en el armario."
+    }
+  },
+  "sarcasmo": {
+    "definition": "Burla que dice algo dando a entender lo contrario para ridiculizar.",
+    "synonyms": [
+      "burla irónica"
+    ],
+    "example": {
+      "word": "sarcasmo",
+      "text": "Respondió con sarcasmo a la crítica."
+    },
+    "exampleSynonym": {
+      "word": "burla irónica",
+      "text": "Respondió con una burla irónica a la crítica."
+    }
+  },
+  "sarcofago": {
+    "definition": "Sepulcro que guarda un cuerpo muerto, a menudo hecho de piedra.",
+    "synonyms": [
+      "sepulcro de piedra"
+    ],
+    "example": {
+      "word": "sarcófago",
+      "text": "El museo conserva un sarcófago antiguo."
+    },
+    "exampleSynonym": {
+      "word": "sepulcro de piedra",
+      "text": "El museo conserva un sepulcro de piedra antiguo."
+    }
+  },
+  "sari": {
+    "definition": "Prenda larga que algunas mujeres llevan en la India.",
+    "synonyms": [
+      "prenda de tela"
+    ],
+    "example": {
+      "word": "sari",
+      "text": "Compró un sari de color azul."
+    },
+    "exampleSynonym": {
+      "word": "prenda de tela",
+      "text": "Llevaba una prenda de tela azul."
+    }
+  },
+  "satira": {
+    "definition": "Obra que critica algo mediante la burla o la ironía.",
+    "synonyms": [
+      "crítica burlesca"
+    ],
+    "example": {
+      "word": "sátira",
+      "text": "La sátira criticaba las decisiones del alcalde."
+    },
+    "exampleSynonym": {
+      "word": "crítica burlesca",
+      "text": "La crítica burlesca trataba las decisiones del alcalde."
+    }
+  },
+  "sauna": {
+    "definition": "Baño de calor que hace sudar mucho.",
+    "synonyms": [
+      "baño de calor"
+    ],
+    "example": {
+      "word": "sauna",
+      "text": "Entró en la sauna después del ejercicio."
+    },
+    "exampleSynonym": {
+      "word": "baño de calor",
+      "text": "Tomó un baño de calor después del ejercicio."
+    }
+  },
+  "sensor": {
+    "definition": "Aparato que detecta cambios y envía una señal.",
+    "synonyms": [
+      "detector"
+    ],
+    "example": {
+      "word": "sensor",
+      "text": "El sensor detectó un cambio de temperatura."
+    },
+    "exampleSynonym": {
+      "word": "detector",
+      "text": "El detector detectó un cambio de temperatura."
+    }
+  },
+  "senorito": {
+    "definition": "Joven de una familia con mucho dinero.",
+    "synonyms": [
+      "joven acomodado"
+    ],
+    "example": {
+      "word": "señorito",
+      "text": "El señorito vivía en una casa grande."
+    },
+    "exampleSynonym": {
+      "word": "joven acomodado",
+      "text": "El joven acomodado vivía en una casa grande."
+    }
+  },
+  "servil": {
+    "definition": "Relacionado con los siervos o su situación de dependencia.",
+    "synonyms": [
+      "de los siervos"
+    ],
+    "example": {
+      "word": "servil",
+      "text": "Estudiaron las condiciones del trabajo servil."
+    },
+    "exampleSynonym": {
+      "word": "de los siervos",
+      "text": "Estudiaron las condiciones del trabajo de los siervos."
+    }
+  },
+  "severidad": {
+    "definition": "Dureza al tratar a alguien o imponer un castigo.",
+    "synonyms": [
+      "dureza"
+    ],
+    "example": {
+      "word": "severidad",
+      "text": "La severidad del juez sorprendió a todos."
+    },
+    "exampleSynonym": {
+      "word": "dureza",
+      "text": "La dureza del juez sorprendió a todos."
+    }
+  },
+  "sierra": {
+    "definition": "Herramienta con dientes que sirve para cortar.",
+    "synonyms": [
+      "herramienta dentada"
+    ],
+    "example": {
+      "word": "sierra",
+      "text": "Usó una sierra para cortar la madera."
+    },
+    "exampleSynonym": {
+      "word": "herramienta dentada",
+      "text": "Usó una herramienta dentada para cortar la madera."
+    }
+  },
+  "siervo": {
+    "definition": "Persona obligada a trabajar para un señor al que está sometida.",
+    "synonyms": [
+      "trabajador sometido"
+    ],
+    "example": {
+      "word": "siervo",
+      "text": "El siervo trabajaba las tierras del señor."
+    },
+    "exampleSynonym": {
+      "word": "trabajador sometido",
+      "text": "El trabajador sometido cultivaba las tierras del señor."
+    }
+  },
+  "silicio": {
+    "definition": "Elemento químico presente en la tierra. Se usa en chips.",
+    "synonyms": [
+      "elemento químico"
+    ],
+    "example": {
+      "word": "silicio",
+      "text": "Los chips contienen silicio."
+    },
+    "exampleSynonym": {
+      "word": "elemento químico",
+      "text": "Los chips contienen ese elemento químico."
+    }
+  },
+  "sincronia": {
+    "definition": "Coincidencia de dos o más hechos en el tiempo.",
+    "synonyms": [
+      "simultaneidad"
+    ],
+    "example": {
+      "word": "sincronía",
+      "text": "La sincronía de las luces era perfecta."
+    },
+    "exampleSynonym": {
+      "word": "simultaneidad",
+      "text": "La simultaneidad de las señales era importante."
+    }
+  },
+  "sintetico": {
+    "definition": "Producido al combinar sustancias mediante un proceso químico.",
+    "synonyms": [
+      "artificial"
+    ],
+    "example": {
+      "word": "sintético",
+      "text": "El tejido contiene material sintético."
+    },
+    "exampleSynonym": {
+      "word": "artificial",
+      "text": "El tejido contiene material artificial."
+    }
+  },
+  "sintonia": {
+    "definition": "Coincidencia de ideas o sentimientos entre personas.",
+    "synonyms": [
+      "acuerdo"
+    ],
+    "example": {
+      "word": "sintonía",
+      "text": "Había sintonía entre los dos equipos."
+    },
+    "exampleSynonym": {
+      "word": "acuerdo",
+      "text": "Había acuerdo entre los dos equipos."
+    }
+  },
+  "sms": {
+    "definition": "Servicio para enviar mensajes cortos de texto por teléfono.",
+    "synonyms": [
+      "mensaje de texto"
+    ],
+    "example": {
+      "word": "SMS",
+      "text": "Te envié un SMS esta mañana."
+    },
+    "exampleSynonym": {
+      "word": "mensaje de texto",
+      "text": "Te envié un mensaje de texto esta mañana."
+    }
+  },
+  "soberania": {
+    "definition": "Poder de un país para decidir sus propios asuntos.",
+    "synonyms": [
+      "independencia"
+    ],
+    "example": {
+      "word": "soberanía",
+      "text": "Defendieron la soberanía del país."
+    },
+    "exampleSynonym": {
+      "word": "independencia",
+      "text": "Defendieron la independencia del país."
+    }
+  },
+  "sobra": {
+    "definition": "Cantidad que queda después de usar lo necesario.",
+    "synonyms": [
+      "excedente"
+    ],
+    "example": {
+      "word": "sobra",
+      "text": "La sobra de comida quedó en la mesa."
+    },
+    "exampleSynonym": {
+      "word": "excedente",
+      "text": "El excedente de comida quedó en la mesa."
+    }
+  },
+  "sonambulismo": {
+    "definition": "Trastorno del sueño que hace que una persona camine dormida.",
+    "synonyms": [
+      "Caminar dormido"
+    ],
+    "example": {
+      "word": "sonambulismo",
+      "text": "El sonambulismo puede aparecer durante el sueño profundo."
+    },
+    "exampleSynonym": {
+      "word": "Caminar dormido",
+      "text": "Caminar dormido puede ocurrir durante el sueño profundo."
+    }
+  },
+  "sortear": {
+    "definition": "Decidir algo al azar mediante un sorteo.",
+    "synonyms": [
+      "rifar"
+    ],
+    "example": {
+      "word": "sortear",
+      "text": "Van a sortear una bicicleta."
+    },
+    "exampleSynonym": {
+      "word": "rifar",
+      "text": "Van a rifar una bicicleta."
+    }
+  },
+  "soto": {
+    "definition": "Bosque pequeño, sobre todo junto a un río.",
+    "synonyms": [
+      "bosquecillo"
+    ],
+    "example": {
+      "word": "soto",
+      "text": "Paseamos por el soto junto al río."
+    },
+    "exampleSynonym": {
+      "word": "bosquecillo",
+      "text": "Paseamos por el bosquecillo junto al río."
+    }
+  },
+  "subdito": {
+    "definition": "Persona que está bajo la autoridad de un monarca.",
+    "synonyms": [
+      "súbdito del rey"
+    ],
+    "example": {
+      "word": "súbdito",
+      "text": "El súbdito debía obedecer al rey."
+    },
+    "exampleSynonym": {
+      "word": "súbdito del rey",
+      "text": "El súbdito del rey debía obedecer."
+    }
+  },
+  "suspicaz": {
+    "definition": "Que desconfía con facilidad.",
+    "synonyms": [
+      "desconfiado"
+    ],
+    "example": {
+      "word": "suspicaz",
+      "text": "Se mostró suspicaz ante la propuesta."
+    },
+    "exampleSynonym": {
+      "word": "desconfiado",
+      "text": "Se mostró desconfiado ante la propuesta."
+    }
+  },
+  "suturar": {
+    "definition": "Cerrar una herida cosiendo sus bordes.",
+    "synonyms": [
+      "coser"
+    ],
+    "example": {
+      "word": "suturar",
+      "text": "El médico tuvo que suturar la herida."
+    },
+    "exampleSynonym": {
+      "word": "coser",
+      "text": "El médico tuvo que coser la herida."
+    }
+  },
+  "teleserie": {
+    "definition": "Serie de historias de ficción hecha para la televisión.",
+    "synonyms": [
+      "serie de televisión"
+    ],
+    "example": {
+      "word": "teleserie",
+      "text": "Empezaron una teleserie nueva ayer."
+    },
+    "exampleSynonym": {
+      "word": "serie de televisión",
+      "text": "Empezaron una serie de televisión nueva ayer."
+    }
+  },
+  "tecnicidad": {
+    "definition": "Grado en que algo requiere conocimientos especializados.",
+    "synonyms": [
+      "grado de especialización"
+    ],
+    "example": {
+      "word": "tecnicidad",
+      "text": "La tecnicidad del texto exige atención."
+    },
+    "exampleSynonym": {
+      "word": "grado de especialización",
+      "text": "El grado de especialización del texto exige atención."
+    }
+  },
+  "tiritera": {
+    "definition": "Temblor involuntario causado por el frío o la fiebre.",
+    "synonyms": [
+      "temblor"
+    ],
+    "example": {
+      "word": "tiritera",
+      "text": "La tiritera empezó por el frío."
+    },
+    "exampleSynonym": {
+      "word": "temblor",
+      "text": "El temblor empezó por el frío."
+    }
+  },
+  "titulitis": {
+    "definition": "Creencia exagerada en que los títulos académicos demuestran capacidad.",
+    "synonyms": [
+      "valoración excesiva de títulos"
+    ],
+    "example": {
+      "word": "titulitis",
+      "text": "Criticó la titulitis de la empresa."
+    },
+    "exampleSynonym": {
+      "word": "valoración excesiva de títulos",
+      "text": "Criticó la valoración excesiva de títulos en la empresa."
+    }
+  },
+  "triquinosis": {
+    "definition": "Enfermedad causada por larvas de un parásito que llegan a los músculos.",
+    "synonyms": [
+      "triquinelosis"
+    ],
+    "example": {
+      "word": "triquinosis",
+      "text": "El médico detectó triquinosis."
+    },
+    "exampleSynonym": {
+      "word": "triquinelosis",
+      "text": "El médico detectó triquinelosis."
+    }
+  },
+  "univocidad": {
+    "definition": "Cualidad de una palabra que tiene un solo significado.",
+    "synonyms": [
+      "sentido único"
+    ],
+    "example": {
+      "word": "univocidad",
+      "text": "La univocidad evita dudas en el texto."
+    },
+    "exampleSynonym": {
+      "word": "sentido único",
+      "text": "El sentido único evita dudas en el texto."
+    }
+  },
+  "ultravioleta": {
+    "definition": "Radiación invisible. Está más allá de la luz violeta.",
+    "synonyms": [
+      "radiación invisible"
+    ],
+    "example": {
+      "word": "ultravioleta",
+      "text": "La luz ultravioleta puede dañar la piel."
+    },
+    "exampleSynonym": {
+      "word": "radiación invisible",
+      "text": "La radiación invisible puede dañar la piel."
+    }
+  },
+  "ventanillo": {
+    "definition": "Ventana pequeña o abertura en una puerta o pared.",
+    "synonyms": [
+      "ventana pequeña"
+    ],
+    "example": {
+      "word": "ventanillo",
+      "text": "Abrió el ventanillo de la puerta."
+    },
+    "exampleSynonym": {
+      "word": "ventana pequeña",
+      "text": "Abrió la ventana pequeña de la puerta."
+    }
+  },
+  "vudu": {
+    "definition": "Religión de origen africano presente sobre todo en Haití y el Caribe.",
+    "synonyms": [
+      "religión haitiana"
+    ],
+    "example": {
+      "word": "vudú",
+      "text": "El libro habla del vudú en Haití."
+    },
+    "exampleSynonym": {
+      "word": "religión haitiana",
+      "text": "El libro habla de la religión haitiana."
+    }
+  },
+  "zonote": {
+    "definition": "Cavidad llena de agua. Se forma al hundirse el techo de una cueva.",
+    "synonyms": [
+      "cavidad inundada"
+    ],
+    "example": {
+      "word": "zonote",
+      "text": "El zonote apareció tras hundirse la cueva."
+    },
+    "exampleSynonym": {
+      "word": "cavidad inundada",
+      "text": "La cavidad inundada apareció tras hundirse la cueva."
+    }
+  },
+  "desvanecer-4": {
+    "definition": "Perder una bebida su alcohol al quedar destapada.",
+    "synonyms": [
+      "perder alcohol"
+    ],
+    "example": {
+      "word": "desvanecer",
+      "text": "La bebida puede desvanecerse si queda abierta."
+    },
+    "exampleSynonym": {
+      "word": "perder alcohol",
+      "text": "La bebida puede perder alcohol si queda abierta."
+    }
+  },
+  "desvenar-2": {
+    "definition": "Sacar un mineral de la roca donde se encuentra.",
+    "synonyms": [
+      "extraer un mineral"
+    ],
+    "example": {
+      "word": "desvenar",
+      "text": "Van a desvenar la roca."
+    },
+    "exampleSynonym": {
+      "word": "extraer un mineral",
+      "text": "Van a extraer un mineral de la roca."
+    }
+  },
+  "desvenar-3": {
+    "definition": "Quitar las fibras de las hojas de una planta.",
+    "synonyms": [
+      "desfibrar"
+    ],
+    "example": {
+      "word": "desvenar",
+      "text": "Hay que desvenar las hojas."
+    },
+    "exampleSynonym": {
+      "word": "desfibrar",
+      "text": "Hay que desfibrar las hojas."
+    }
+  },
+  "desvirtuar-2": {
+    "definition": "Quitar fuerza o valor a algo.",
+    "synonyms": [
+      "debilitar"
+    ],
+    "example": {
+      "word": "desvirtuar",
+      "text": "Estos cambios pueden desvirtuar el proyecto."
+    },
+    "exampleSynonym": {
+      "word": "debilitar",
+      "text": "Estos cambios pueden debilitar el proyecto."
+    }
+  },
+  "detallar-2": {
+    "definition": "Vender productos en pequeñas cantidades al público.",
+    "synonyms": [
+      "vender al por menor"
+    ],
+    "example": {
+      "word": "detallar",
+      "text": "La tienda suele detallar sus productos."
+    },
+    "exampleSynonym": {
+      "word": "vender al por menor",
+      "text": "La tienda suele vender al por menor."
+    }
+  },
+  "detectar-2": {
+    "definition": "Recuperar la señal que lleva una onda modulada.",
+    "synonyms": [
+      "demodular"
+    ],
+    "example": {
+      "word": "detectar",
+      "text": "El receptor permite detectar la señal."
+    },
+    "exampleSynonym": {
+      "word": "demodular",
+      "text": "El receptor permite demodular la señal."
+    }
+  },
+  "detentar-2": {
+    "definition": "Retener un bien que pertenece a otra persona sin tener derecho.",
+    "synonyms": [
+      "retener ilegalmente"
+    ],
+    "example": {
+      "word": "detentar",
+      "text": "No puede detentar esos bienes."
+    },
+    "exampleSynonym": {
+      "word": "retener ilegalmente",
+      "text": "No puede retener ilegalmente esos bienes."
+    }
+  },
+  "determinar-2": {
+    "definition": "Decidir algo o resolver una duda.",
+    "synonyms": [
+      "decidir"
+    ],
+    "example": {
+      "word": "determinar",
+      "text": "Debemos determinar la fecha hoy."
+    },
+    "exampleSynonym": {
+      "word": "decidir",
+      "text": "Debemos decidir la fecha hoy."
+    }
+  },
+  "determinar-3": {
+    "definition": "Fijar una norma, condición o límite.",
+    "synonyms": [
+      "establecer"
+    ],
+    "example": {
+      "word": "determinar",
+      "text": "La norma permite determinar el límite."
+    },
+    "exampleSynonym": {
+      "word": "establecer",
+      "text": "La norma permite establecer el límite."
+    }
+  },
+  "determinar-4": {
+    "definition": "Hacer que alguien decida actuar de cierta manera.",
+    "synonyms": [
+      "motivar"
+    ],
+    "example": {
+      "word": "determinar",
+      "text": "La noticia puede determinar su decisión."
+    },
+    "exampleSynonym": {
+      "word": "motivar",
+      "text": "La noticia puede motivar su decisión."
+    }
+  },
+  "determinar-5": {
+    "definition": "Ser la causa de un hecho o una conducta.",
+    "synonyms": [
+      "causar"
+    ],
+    "example": {
+      "word": "determinar",
+      "text": "El frío puede determinar la caída de las hojas."
+    },
+    "exampleSynonym": {
+      "word": "causar",
+      "text": "El frío puede causar la caída de las hojas."
+    }
+  },
+  "determinativo-2": {
+    "definition": "En gramática, palabra que acompaña a un nombre.",
+    "synonyms": [
+      "determinante"
+    ],
+    "example": {
+      "word": "determinativo",
+      "text": "El artículo es un determinativo."
+    },
+    "exampleSynonym": {
+      "word": "determinante",
+      "text": "El artículo es un determinante."
+    }
+  },
+  "detraer-2": {
+    "definition": "Hablar mal de alguien para dañar su fama.",
+    "synonyms": [
+      "denigrar"
+    ],
+    "example": {
+      "word": "detraer",
+      "text": "No debes detraer a tus compañeros."
+    },
+    "exampleSynonym": {
+      "word": "denigrar",
+      "text": "No debes denigrar a tus compañeros."
+    }
+  },
+  "detrimento-2": {
+    "definition": "En perjuicio de alguien o algo.",
+    "synonyms": [
+      "perjuicio"
+    ],
+    "example": {
+      "word": "detrimento",
+      "text": "Lo hizo en detrimento de su salud."
+    },
+    "exampleSynonym": {
+      "word": "perjuicio",
+      "text": "Lo hizo en perjuicio de su salud."
+    }
+  },
+  "deudo-2": {
+    "definition": "Relación de parentesco entre dos personas.",
+    "synonyms": [
+      "parentesco"
+    ],
+    "example": {
+      "word": "deudo",
+      "text": "El documento prueba su deudo."
+    },
+    "exampleSynonym": {
+      "word": "parentesco",
+      "text": "El documento prueba su parentesco."
+    }
+  },
+  "devanagari-2": {
+    "definition": "Relacionado con la escritura usada para el hindi y el sánscrito.",
+    "synonyms": [
+      "de esa escritura"
+    ],
+    "example": {
+      "word": "devanagari",
+      "text": "Estudió el sistema devanagari."
+    },
+    "exampleSynonym": {
+      "word": "de esa escritura",
+      "text": "Estudió el sistema de esa escritura."
+    }
+  },
+  "devaneo-2": {
+    "definition": "Pasatiempo o distracción sin mucho propósito.",
+    "synonyms": [
+      "distracción"
+    ],
+    "example": {
+      "word": "devaneo",
+      "text": "Consideraba aquel juego un devaneo."
+    },
+    "exampleSynonym": {
+      "word": "distracción",
+      "text": "Consideraba aquel juego una distracción."
+    }
+  },
+  "devaneo-3": {
+    "definition": "Relación amorosa breve y poco seria.",
+    "synonyms": [
+      "amorío"
+    ],
+    "example": {
+      "word": "devaneo",
+      "text": "Tuvieron un breve devaneo."
+    },
+    "exampleSynonym": {
+      "word": "amorío",
+      "text": "Tuvieron un breve amorío."
+    }
+  },
+  "diabolico-2": {
+    "definition": "Muy difícil de entender o resolver.",
+    "synonyms": [
+      "complicado"
+    ],
+    "example": {
+      "word": "diabólico",
+      "text": "El problema era diabólico."
+    },
+    "exampleSynonym": {
+      "word": "complicado",
+      "text": "El problema era complicado."
+    }
+  },
+  "diadema-4": {
+    "definition": "Aro que se lleva alrededor de la cabeza como adorno.",
+    "synonyms": [
+      "corona"
+    ],
+    "example": {
+      "word": "diadema",
+      "text": "La reina llevaba una diadema."
+    },
+    "exampleSynonym": {
+      "word": "corona",
+      "text": "La reina llevaba una corona."
+    }
+  },
+  "diadema-5": {
+    "definition": "Círculo de luz alrededor de la cabeza de una figura sagrada.",
+    "synonyms": [
+      "aureola"
+    ],
+    "example": {
+      "word": "diadema",
+      "text": "La pintura muestra una diadema de luz."
+    },
+    "exampleSynonym": {
+      "word": "aureola",
+      "text": "La pintura muestra una aureola."
+    }
+  },
+  "diafano-2": {
+    "definition": "Fácil de entender o percibir.",
+    "synonyms": [
+      "claro"
+    ],
+    "example": {
+      "word": "diáfano",
+      "text": "Su discurso fue diáfano."
+    },
+    "exampleSynonym": {
+      "word": "claro",
+      "text": "Su discurso fue claro."
+    }
+  },
+  "diafasico-2": {
+    "definition": "Relacionado con las distintas formas de hablar según la situación.",
+    "synonyms": [
+      "de registro lingüístico"
+    ],
+    "example": {
+      "word": "diafásico",
+      "text": "Estudiaron el cambio diafásico del lenguaje."
+    },
+    "exampleSynonym": {
+      "word": "de registro lingüístico",
+      "text": "Estudiaron el cambio de registro lingüístico."
+    }
+  },
+  "diagnosticar-2": {
+    "definition": "Identificar una enfermedad a partir de sus señales.",
+    "synonyms": [
+      "identificar una enfermedad"
+    ],
+    "example": {
+      "word": "diagnosticar",
+      "text": "El médico pudo diagnosticar la enfermedad."
+    },
+    "exampleSynonym": {
+      "word": "identificar una enfermedad",
+      "text": "El médico pudo identificar una enfermedad."
+    }
+  },
+  "diagnostico-3": {
+    "definition": "Identificación de una enfermedad a partir de sus señales.",
+    "synonyms": [
+      "identificación médica"
+    ],
+    "example": {
+      "word": "diagnóstico",
+      "text": "El diagnóstico llegó esta mañana."
+    },
+    "exampleSynonym": {
+      "word": "identificación médica",
+      "text": "La identificación médica llegó esta mañana."
+    }
+  },
+  "diferir-2": {
+    "definition": "Ser distinto de alguien o algo.",
+    "synonyms": [
+      "distintas"
+    ],
+    "example": {
+      "word": "diferir",
+      "text": "Sus opiniones pueden diferir."
+    },
+    "exampleSynonym": {
+      "word": "distintas",
+      "text": "Sus opiniones pueden ser distintas entre sí."
+    }
+  },
+  "diferir-3": {
+    "definition": "No estar de acuerdo con alguien o algo.",
+    "synonyms": [
+      "discrepar"
+    ],
+    "example": {
+      "word": "diferir",
+      "text": "Los expertos suelen diferir sobre el tema."
+    },
+    "exampleSynonym": {
+      "word": "discrepar",
+      "text": "Los expertos suelen discrepar sobre el tema."
+    }
+  },
+  "digerir-2": {
+    "definition": "Aceptar poco a poco una noticia difícil o una ofensa.",
+    "synonyms": [
+      "asimilar"
+    ],
+    "example": {
+      "word": "digerir",
+      "text": "Necesita tiempo para digerir la noticia."
+    },
+    "exampleSynonym": {
+      "word": "asimilar",
+      "text": "Necesita tiempo para asimilar la noticia."
+    }
+  },
+  "digestivo-2": {
+    "definition": "Relacionado con la digestión de los alimentos.",
+    "synonyms": [
+      "de la digestión"
+    ],
+    "example": {
+      "word": "digestivo",
+      "text": "El sistema digestivo necesita agua."
+    },
+    "exampleSynonym": {
+      "word": "de la digestión",
+      "text": "El sistema de la digestión necesita agua."
+    }
+  },
+  "digital-2": {
+    "definition": "Relacionado con los dedos.",
+    "synonyms": [
+      "de los dedos"
+    ],
+    "example": {
+      "word": "digital",
+      "text": "La huella digital quedó marcada."
+    },
+    "exampleSynonym": {
+      "word": "de los dedos",
+      "text": "La huella de los dedos quedó marcada."
+    }
+  }
+}

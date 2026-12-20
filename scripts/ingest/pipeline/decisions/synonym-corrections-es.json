@@ -254982,9 +254982,7 @@
   },
   {
     "entry": "zonote",
-    "remove": [
-      "cenote"
-    ],
+    "remove": [],
     "set": {}
   },
   {
