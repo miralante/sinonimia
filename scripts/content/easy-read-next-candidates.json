@@ -37,6 +37,33 @@
       "example": "El libro estudia el armamentismo.",
       "exampleSynonym": "El libro estudia la carrera armamentista.",
       "source": "Índice activo: armamentismo"
+    },
+    "descervigar": {
+      "definition": "Torcer el cuello.",
+      "synonyms": [
+        "torcer el cuello"
+      ],
+      "example": "El texto menciona descervigar.",
+      "exampleSynonym": "El texto menciona torcer el cuello.",
+      "source": "Índice activo: descervigar"
+    },
+    "chischas": {
+      "definition": "Sonido breve que imita el choque de dos objetos.",
+      "synonyms": [
+        "chasquido"
+      ],
+      "example": "Se oyó un chischás.",
+      "exampleSynonym": "Se oyó un chasquido.",
+      "source": "Índice activo: chischas"
+    },
+    "fortificar": {
+      "definition": "Proteger un lugar con muros para resistir ataques.",
+      "synonyms": [
+        "amurallar"
+      ],
+      "example": "Decidieron fortificar la ciudad.",
+      "exampleSynonym": "Decidieron amurallar la ciudad.",
+      "source": "Índice activo: fortificar"
     }
   }
 }
