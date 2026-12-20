@@ -308,17 +308,17 @@
     }
   },
   "trasabuelo": {
-    "definition": "Antepasado cuatro generaciones por encima de una persona.",
+    "definition": "Padre o madre de un bisabuelo. Es una palabra poco usada.",
     "synonyms": [
-      "antepasado lejano"
+      "tatarabuelo"
     ],
     "example": {
       "word": "trasabuelo",
-      "text": "Su trasabuelo vivió en el pueblo."
+      "text": "El libro menciona a su trasabuelo."
     },
     "exampleSynonym": {
-      "word": "antepasado lejano",
-      "text": "Su antepasado lejano vivió en el pueblo."
+      "word": "tatarabuelo",
+      "text": "El libro menciona a su tatarabuelo."
     }
   },
   "ultraizquierdismo": {
@@ -350,17 +350,17 @@
     }
   },
   "monospastos": {
-    "definition": "Polea que funciona por sí sola.",
+    "definition": "Polea que funciona sola, sin unirse a otras.",
     "synonyms": [
-      "polea simple"
+      "monopastos"
     ],
     "example": {
       "word": "monospastos",
       "text": "El dibujo muestra un monospastos."
     },
     "exampleSynonym": {
-      "word": "polea simple",
-      "text": "El dibujo muestra una polea simple."
+      "word": "monopastos",
+      "text": "El dibujo muestra un monopastos."
     }
   },
   "morcal": {
@@ -420,7 +420,7 @@
     }
   },
   "redopelo": {
-    "definition": "Pasada de la mano contra el pelo de una tela.",
+    "definition": "Pasada de la mano contra el pelo de una tela. También, pelea entre niños en lenguaje informal.",
     "synonyms": [
       "pasada a contrapelo"
     ],

@@ -125,7 +125,7 @@ globalThis.SINONIMIA_DICTIONARY_DATA = {
       count: 29468,
       index: [
         {"file":"js/dict.es.idx.1.js","src":"js/dict.es.idx.1.js?v=1f25b4416f"},
-        {"file":"js/dict.es.idx.2.js","src":"js/dict.es.idx.2.js?v=5d01030fab"},
+        {"file":"js/dict.es.idx.2.js","src":"js/dict.es.idx.2.js?v=3fd4d26b19"},
       ],
       detail: [
         {"file":"js/dict.es.det.000.js","src":"js/dict.es.det.000.js?v=098e62b9ac"},
@@ -161,7 +161,7 @@ globalThis.SINONIMIA_DICTIONARY_DATA = {
         {"file":"js/dict.es.det.030.js","src":"js/dict.es.det.030.js?v=90b54fce3c"},
         {"file":"js/dict.es.det.031.js","src":"js/dict.es.det.031.js?v=8ea0bff635"},
         {"file":"js/dict.es.det.032.js","src":"js/dict.es.det.032.js?v=7dc35a412d"},
-        {"file":"js/dict.es.det.033.js","src":"js/dict.es.det.033.js?v=2ea96675a9"},
+        {"file":"js/dict.es.det.033.js","src":"js/dict.es.det.033.js?v=6c8a2bb98e"},
         {"file":"js/dict.es.det.034.js","src":"js/dict.es.det.034.js?v=05ae19f974"},
         {"file":"js/dict.es.det.035.js","src":"js/dict.es.det.035.js?v=fe94dd2704"},
         {"file":"js/dict.es.det.036.js","src":"js/dict.es.det.036.js?v=4d90f180cc"},
@@ -179,7 +179,7 @@ globalThis.SINONIMIA_DICTIONARY_DATA = {
         {"file":"js/dict.es.det.048.js","src":"js/dict.es.det.048.js?v=d68b945fe9"},
         {"file":"js/dict.es.det.049.js","src":"js/dict.es.det.049.js?v=c00b5b2bef"},
         {"file":"js/dict.es.det.050.js","src":"js/dict.es.det.050.js?v=a20d887d1d"},
-        {"file":"js/dict.es.det.051.js","src":"js/dict.es.det.051.js?v=f409e8ddcf"},
+        {"file":"js/dict.es.det.051.js","src":"js/dict.es.det.051.js?v=293a3688dc"},
         {"file":"js/dict.es.det.052.js","src":"js/dict.es.det.052.js?v=53c9bfe420"},
         {"file":"js/dict.es.det.053.js","src":"js/dict.es.det.053.js?v=34285dbd19"},
         {"file":"js/dict.es.det.054.js","src":"js/dict.es.det.054.js?v=3b4f591e22"},
