@@ -11774,9 +11774,7 @@
   },
   {
     "entry": "desrabotar",
-    "remove": [
-      "desrabar"
-    ],
+    "remove": [],
     "set": {
       "definition": "Cortar la cola, especialmente a las crías de oveja.",
       "synonyms": [
@@ -255251,9 +255249,7 @@
   },
   {
     "entry": "cabronazo",
-    "remove": [
-      "madrazo"
-    ]
+    "remove": []
   },
   {
     "entry": "carretear",
