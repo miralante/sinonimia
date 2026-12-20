@@ -1,0 +1,1402 @@
+{
+  "dominar": {
+    "definition": "Tener autoridad sobre alguien o controlar una situación. También, controlar una emoción.",
+    "synonyms": [
+      "controlar"
+    ],
+    "example": {
+      "word": "dominar",
+      "text": "Logró dominar su miedo."
+    },
+    "exampleSynonym": {
+      "word": "controlar",
+      "text": "Logró controlar su miedo."
+    }
+  },
+  "engordar": {
+    "definition": "Aumentar de peso. También, alimentar a un animal para que gane peso.",
+    "synonyms": [
+      "ganar peso"
+    ],
+    "example": {
+      "word": "engordar",
+      "text": "El animal empezó a engordar."
+    },
+    "exampleSynonym": {
+      "word": "ganar peso",
+      "text": "El animal empezó a ganar peso."
+    }
+  },
+  "epinefrina": {
+    "definition": "Hormona que ayuda al cuerpo a reaccionar ante el estrés.",
+    "synonyms": [
+      "adrenalina"
+    ],
+    "example": {
+      "word": "epinefrina",
+      "text": "El texto menciona la epinefrina."
+    },
+    "exampleSynonym": {
+      "word": "adrenalina",
+      "text": "El texto menciona la adrenalina."
+    }
+  },
+  "escarbar": {
+    "definition": "Remover la tierra o una superficie para buscar algo.",
+    "synonyms": [
+      "remover la tierra"
+    ],
+    "example": {
+      "word": "escarbar",
+      "text": "El perro empezó a escarbar en el jardín."
+    },
+    "exampleSynonym": {
+      "word": "remover la tierra",
+      "text": "El perro empezó a remover la tierra del jardín."
+    }
+  },
+  "esclavizar": {
+    "definition": "Quitar la libertad a una persona y obligarla a servir.",
+    "synonyms": [
+      "someter"
+    ],
+    "example": {
+      "word": "esclavizar",
+      "text": "El relato describe cómo intentaron esclavizar a la población."
+    },
+    "exampleSynonym": {
+      "word": "someter",
+      "text": "El relato describe cómo intentaron someter a la población."
+    }
+  },
+  "esfinge": {
+    "definition": "Ser griego con cuerpo de león y rostro de mujer.",
+    "synonyms": [
+      "ser mitológico"
+    ],
+    "example": {
+      "word": "esfinge",
+      "text": "El relato presenta una esfinge."
+    },
+    "exampleSynonym": {
+      "word": "ser mitológico",
+      "text": "El relato presenta un ser mitológico."
+    }
+  },
+  "estiercol": {
+    "definition": "Excremento de animales que se usa para abonar la tierra.",
+    "synonyms": [
+      "abono animal"
+    ],
+    "example": {
+      "word": "estiércol",
+      "text": "El agricultor añadió estiércol al suelo."
+    },
+    "exampleSynonym": {
+      "word": "abono animal",
+      "text": "El agricultor añadió abono animal al suelo."
+    }
+  },
+  "esvastica": {
+    "definition": "Símbolo en forma de cruz con brazos doblados. El nazismo lo usó como emblema.",
+    "synonyms": [
+      "símbolo de brazos doblados"
+    ],
+    "example": {
+      "word": "esvástica",
+      "text": "La exposición explica el uso de la esvástica."
+    },
+    "exampleSynonym": {
+      "word": "símbolo de brazos doblados",
+      "text": "La exposición explica el uso del símbolo de brazos doblados."
+    }
+  },
+  "eta": {
+    "definition": "Séptima letra del alfabeto griego.",
+    "synonyms": [
+      "letra griega"
+    ],
+    "example": {
+      "word": "eta",
+      "text": "Escribió eta en el cuaderno."
+    },
+    "exampleSynonym": {
+      "word": "letra griega",
+      "text": "Escribió esa letra griega en el cuaderno."
+    }
+  },
+  "excentrica": {
+    "definition": "Pieza circular cuyo eje está fuera del centro.",
+    "synonyms": [
+      "pieza descentrada"
+    ],
+    "example": {
+      "word": "excéntrica",
+      "text": "La máquina tiene una excéntrica."
+    },
+    "exampleSynonym": {
+      "word": "pieza descentrada",
+      "text": "La máquina tiene una pieza descentrada."
+    }
+  },
+  "excusado": {
+    "definition": "Cuarto o aparato para hacer las necesidades. En algunos lugares significa inodoro.",
+    "synonyms": [
+      "inodoro"
+    ],
+    "example": {
+      "word": "excusado",
+      "text": "El excusado está al fondo."
+    },
+    "exampleSynonym": {
+      "word": "inodoro",
+      "text": "El inodoro está al fondo."
+    }
+  },
+  "exorcismo": {
+    "definition": "Ritual religioso para expulsar un espíritu maligno.",
+    "synonyms": [
+      "ritual religioso"
+    ],
+    "example": {
+      "word": "exorcismo",
+      "text": "El libro describe un exorcismo."
+    },
+    "exampleSynonym": {
+      "word": "ritual religioso",
+      "text": "El libro describe un ritual religioso."
+    }
+  },
+  "expiar": {
+    "definition": "Cumplir un castigo o hacer algo para reparar una culpa.",
+    "synonyms": [
+      "reparar"
+    ],
+    "example": {
+      "word": "expiar",
+      "text": "Quiso expiar su culpa."
+    },
+    "exampleSynonym": {
+      "word": "reparar",
+      "text": "Quiso reparar su culpa."
+    }
+  },
+  "eyacular": {
+    "definition": "Expulsar con rapidez el contenido de una cavidad o un órgano.",
+    "synonyms": [
+      "expulsar"
+    ],
+    "example": {
+      "word": "eyacular",
+      "text": "El texto usa eyacular para describir la expulsión."
+    },
+    "exampleSynonym": {
+      "word": "expulsar",
+      "text": "El texto usa expulsar para describir la salida."
+    }
+  },
+  "fusta": {
+    "definition": "Vara flexible que se usa para guiar o estimular a un caballo.",
+    "synonyms": [
+      "vara flexible"
+    ],
+    "example": {
+      "word": "fusta",
+      "text": "El jinete llevaba una fusta."
+    },
+    "exampleSynonym": {
+      "word": "vara flexible",
+      "text": "El jinete llevaba una vara flexible."
+    }
+  },
+  "rapto": {
+    "definition": "Acción de llevarse a alguien por la fuerza.",
+    "synonyms": [
+      "secuestro"
+    ],
+    "example": {
+      "word": "rapto",
+      "text": "La noticia informó del rapto."
+    },
+    "exampleSynonym": {
+      "word": "secuestro",
+      "text": "La noticia informó del secuestro."
+    }
+  },
+  "redimir": {
+    "definition": "Liberar a una persona cautiva mediante el pago de un precio.",
+    "synonyms": [
+      "rescatar"
+    ],
+    "example": {
+      "word": "redimir",
+      "text": "Intentaron redimir al cautivo."
+    },
+    "exampleSynonym": {
+      "word": "rescatar",
+      "text": "Intentaron rescatar al cautivo."
+    }
+  },
+  "revolucionar": {
+    "definition": "Provocar una rebelión contra una autoridad o gobierno.",
+    "synonyms": [
+      "rebelar"
+    ],
+    "example": {
+      "word": "revolucionar",
+      "text": "El relato cuenta cómo quisieron revolucionar la región."
+    },
+    "exampleSynonym": {
+      "word": "rebelar",
+      "text": "El relato cuenta cómo quisieron rebelar a la población."
+    }
+  },
+  "sadismo": {
+    "definition": "Placer sexual al causar dolor a otra persona.",
+    "synonyms": [
+      "placer al causar dolor"
+    ],
+    "example": {
+      "word": "sadismo",
+      "text": "El libro trata del sadismo."
+    },
+    "exampleSynonym": {
+      "word": "placer al causar dolor",
+      "text": "El libro trata del placer al causar dolor."
+    }
+  },
+  "salvajismo": {
+    "definition": "Conducta muy violenta o cruel hacia otras personas.",
+    "synonyms": [
+      "crueldad"
+    ],
+    "example": {
+      "word": "salvajismo",
+      "text": "El relato denuncia el salvajismo."
+    },
+    "exampleSynonym": {
+      "word": "crueldad",
+      "text": "El relato denuncia la crueldad."
+    }
+  },
+  "trampero": {
+    "definition": "Persona que captura animales usando trampas.",
+    "synonyms": [
+      "persona que captura animales"
+    ],
+    "example": {
+      "word": "trampero",
+      "text": "El trampero regresó al bosque."
+    },
+    "exampleSynonym": {
+      "word": "persona que captura animales",
+      "text": "La persona que captura animales regresó al bosque."
+    }
+  },
+  "archidiacono": {
+    "definition": "Clérigo que ayuda al obispo a dirigir una zona de su diócesis.",
+    "synonyms": [
+      "ayudante del obispo"
+    ],
+    "example": {
+      "word": "archidiácono",
+      "text": "El archidiácono visitó la iglesia."
+    },
+    "exampleSynonym": {
+      "word": "ayudante del obispo",
+      "text": "El ayudante del obispo visitó la iglesia."
+    }
+  },
+  "asombrar": {
+    "definition": "Dejar a alguien muy sorprendido.",
+    "synonyms": [
+      "sorprender"
+    ],
+    "example": {
+      "word": "asombrar",
+      "text": "La noticia logró asombrar al público."
+    },
+    "exampleSynonym": {
+      "word": "sorprender",
+      "text": "La noticia logró sorprender al público."
+    }
+  },
+  "desraspar": {
+    "definition": "Quitar los tallos de las uvas pisadas antes de fermentarlas.",
+    "synonyms": [
+      "quitar los tallos"
+    ],
+    "example": {
+      "word": "desraspar",
+      "text": "Van a desraspar las uvas."
+    },
+    "exampleSynonym": {
+      "word": "quitar los tallos",
+      "text": "Van a quitar los tallos de las uvas."
+    }
+  },
+  "desroblar": {
+    "definition": "Quitar la parte doblada que sujeta un clavo o perno.",
+    "synonyms": [
+      "quitar la parte remachada"
+    ],
+    "example": {
+      "word": "desroblar",
+      "text": "Necesitaba desroblar el perno."
+    },
+    "exampleSynonym": {
+      "word": "quitar la parte remachada",
+      "text": "Necesitaba quitar la parte remachada del perno."
+    }
+  },
+  "esparteina": {
+    "definition": "Sustancia de la retama que se usó como medicamento para el corazón. Puede intoxicar.",
+    "synonyms": [
+      "sustancia de la retama"
+    ],
+    "example": {
+      "word": "esparteína",
+      "text": "El libro menciona la esparteína."
+    },
+    "exampleSynonym": {
+      "word": "sustancia de la retama",
+      "text": "El libro menciona una sustancia de la retama."
+    }
+  },
+  "hidrocloruro": {
+    "definition": "Sal que se forma al combinar ácido clorhídrico con otra sustancia.",
+    "synonyms": [
+      "sal química"
+    ],
+    "example": {
+      "word": "hidrocloruro",
+      "text": "El libro describe un hidrocloruro."
+    },
+    "exampleSynonym": {
+      "word": "sal química",
+      "text": "El libro describe una sal química."
+    }
+  },
+  "invencibilidad": {
+    "definition": "Imposibilidad de ser vencido.",
+    "synonyms": [
+      "invencible"
+    ],
+    "example": {
+      "word": "invencibilidad",
+      "text": "El relato habla de su invencibilidad."
+    },
+    "exampleSynonym": {
+      "word": "invencible",
+      "text": "El relato dice que era invencible."
+    }
+  },
+  "inyector": {
+    "definition": "Pieza que introduce líquido o gas en un motor.",
+    "synonyms": [
+      "pieza de inyección"
+    ],
+    "example": {
+      "word": "inyector",
+      "text": "Revisaron el inyector del motor."
+    },
+    "exampleSynonym": {
+      "word": "pieza de inyección",
+      "text": "Revisaron la pieza de inyección del motor."
+    }
+  },
+  "milhombres": {
+    "definition": "Hombre pequeño y ruidoso al que consideran inútil. Es despectivo.",
+    "synonyms": [
+      "hombre ruidoso"
+    ],
+    "example": {
+      "word": "milhombres",
+      "text": "El personaje fue llamado milhombres."
+    },
+    "exampleSynonym": {
+      "word": "hombre ruidoso",
+      "text": "El personaje fue llamado hombre ruidoso."
+    }
+  },
+  "recancanilla": {
+    "definition": "Énfasis que se da a ciertas palabras al hablar.",
+    "synonyms": [
+      "énfasis"
+    ],
+    "example": {
+      "word": "recancanilla",
+      "text": "Pronunció la frase con recancanilla."
+    },
+    "exampleSynonym": {
+      "word": "énfasis",
+      "text": "Pronunció la frase con énfasis."
+    }
+  },
+  "reherrar": {
+    "definition": "Volver a poner al caballo la misma herradura con clavos nuevos.",
+    "synonyms": [
+      "poner de nuevo la herradura"
+    ],
+    "example": {
+      "word": "reherrar",
+      "text": "Van a reherrar al caballo."
+    },
+    "exampleSynonym": {
+      "word": "poner de nuevo la herradura",
+      "text": "Van a poner de nuevo la herradura al caballo."
+    }
+  },
+  "sacapotras": {
+    "definition": "Cirujano que opera mal. Es un insulto informal.",
+    "synonyms": [
+      "mal cirujano"
+    ],
+    "example": {
+      "word": "sacapotras",
+      "text": "El personaje llamó sacapotras al médico."
+    },
+    "exampleSynonym": {
+      "word": "mal cirujano",
+      "text": "El personaje llamó mal cirujano al médico."
+    }
+  },
+  "tremendo": {
+    "definition": "Muy grande o intenso.",
+    "synonyms": [
+      "intenso"
+    ],
+    "example": {
+      "word": "tremendo",
+      "text": "Hacía un frío tremendo."
+    },
+    "exampleSynonym": {
+      "word": "intenso",
+      "text": "Hacía un frío intenso."
+    }
+  },
+  "saturnismo": {
+    "definition": "Enfermedad causada por la acumulación de plomo en el cuerpo.",
+    "synonyms": [
+      "intoxicación por plomo"
+    ],
+    "example": {
+      "word": "saturnismo",
+      "text": "El informe menciona saturnismo."
+    },
+    "exampleSynonym": {
+      "word": "intoxicación por plomo",
+      "text": "El informe menciona una intoxicación por plomo."
+    }
+  },
+  "sifilide": {
+    "definition": "Lesión de la piel causada por la sífilis.",
+    "synonyms": [
+      "lesión de la piel"
+    ],
+    "example": {
+      "word": "sifílide",
+      "text": "El informe describe una sifílide."
+    },
+    "exampleSynonym": {
+      "word": "lesión de la piel",
+      "text": "El informe describe una lesión de la piel."
+    }
+  },
+  "sobreceno": {
+    "definition": "Ceño muy fruncido que muestra enfado.",
+    "synonyms": [
+      "ceño fruncido"
+    ],
+    "example": {
+      "word": "sobreceño",
+      "text": "Mostró un sobreceño al escuchar."
+    },
+    "exampleSynonym": {
+      "word": "ceño fruncido",
+      "text": "Mostró un ceño fruncido al escuchar."
+    }
+  },
+  "sobrehueso": {
+    "definition": "Bulto duro que crece sobre un hueso.",
+    "synonyms": [
+      "bulto óseo"
+    ],
+    "example": {
+      "word": "sobrehueso",
+      "text": "Notó un sobrehueso en la pata."
+    },
+    "exampleSynonym": {
+      "word": "bulto óseo",
+      "text": "Notó un bulto óseo en la pata."
+    }
+  },
+  "sobrequilla": {
+    "definition": "Pieza que refuerza la parte inferior de un barco.",
+    "synonyms": [
+      "refuerzo de la quilla"
+    ],
+    "example": {
+      "word": "sobrequilla",
+      "text": "El plano muestra la sobrequilla."
+    },
+    "exampleSynonym": {
+      "word": "refuerzo de la quilla",
+      "text": "El plano muestra el refuerzo de la quilla."
+    }
+  },
+  "sobrestadia": {
+    "definition": "Días extra para cargar o descargar un barco después del plazo acordado.",
+    "synonyms": [
+      "días extra de carga"
+    ],
+    "example": {
+      "word": "sobrestadía",
+      "text": "El puerto cobró la sobrestadía."
+    },
+    "exampleSynonym": {
+      "word": "días extra de carga",
+      "text": "El puerto cobró los días extra de carga."
+    }
+  },
+  "sobretiro": {
+    "definition": "Impresión separada de un texto publicado dentro de una obra mayor.",
+    "synonyms": [
+      "copia separada"
+    ],
+    "example": {
+      "word": "sobretiro",
+      "text": "Guardó un sobretiro del artículo."
+    },
+    "exampleSynonym": {
+      "word": "copia separada",
+      "text": "Guardó una copia separada del artículo."
+    }
+  },
+  "sofismo": {
+    "definition": "Argumento falso que parece verdadero.",
+    "synonyms": [
+      "argumento engañoso"
+    ],
+    "example": {
+      "word": "sofismo",
+      "text": "El profesor señaló un sofismo."
+    },
+    "exampleSynonym": {
+      "word": "argumento engañoso",
+      "text": "El profesor señaló un argumento engañoso."
+    }
+  },
+  "sofoquina": {
+    "definition": "Sensación intensa de calor o falta de aire.",
+    "synonyms": [
+      "acaloramiento"
+    ],
+    "example": {
+      "word": "sofoquina",
+      "text": "Sintió una sofoquina en la sala."
+    },
+    "exampleSynonym": {
+      "word": "acaloramiento",
+      "text": "Sintió un acaloramiento en la sala."
+    }
+  },
+  "tartrato": {
+    "definition": "Sal formada a partir del ácido tartárico.",
+    "synonyms": [
+      "sal del ácido tartárico"
+    ],
+    "example": {
+      "word": "tartrato",
+      "text": "El libro menciona el tartrato."
+    },
+    "exampleSynonym": {
+      "word": "sal del ácido tartárico",
+      "text": "El libro menciona la sal del ácido tartárico."
+    }
+  },
+  "telebasura": {
+    "definition": "Programas de televisión de poca calidad que buscan llamar la atención.",
+    "synonyms": [
+      "televisión de poca calidad"
+    ],
+    "example": {
+      "word": "telebasura",
+      "text": "Criticó la telebasura de la tarde."
+    },
+    "exampleSynonym": {
+      "word": "televisión de poca calidad",
+      "text": "Criticó la televisión de poca calidad de la tarde."
+    }
+  },
+  "tollon": {
+    "definition": "Paso o camino estrecho. Se usa en algunas zonas.",
+    "synonyms": [
+      "paso estrecho"
+    ],
+    "example": {
+      "word": "tollón",
+      "text": "Cruzaron el tollón al amanecer."
+    },
+    "exampleSynonym": {
+      "word": "paso estrecho",
+      "text": "Cruzaron el paso estrecho al amanecer."
+    }
+  },
+  "metalogenia": {
+    "definition": "Estudio de cómo se forman los depósitos de metales.",
+    "synonyms": [
+      "formación de depósitos de metales"
+    ],
+    "example": {
+      "word": "metalogenia",
+      "text": "Estudiaron metalogenia en clase."
+    },
+    "exampleSynonym": {
+      "word": "formación de depósitos de metales",
+      "text": "Estudiaron la formación de depósitos de metales."
+    }
+  },
+  "metalografia": {
+    "definition": "Estudio de la estructura de los metales.",
+    "synonyms": [
+      "estudio de metales"
+    ],
+    "example": {
+      "word": "metalografía",
+      "text": "Aprendió metalografía en el curso."
+    },
+    "exampleSynonym": {
+      "word": "estudio de metales",
+      "text": "Aprendió el estudio de metales en el curso."
+    }
+  },
+  "micrococo": {
+    "definition": "Bacteria de forma esférica.",
+    "synonyms": [
+      "bacteria redonda"
+    ],
+    "example": {
+      "word": "micrococo",
+      "text": "El dibujo muestra un micrococo."
+    },
+    "exampleSynonym": {
+      "word": "bacteria redonda",
+      "text": "El dibujo muestra una bacteria redonda."
+    }
+  },
+  "mierra": {
+    "definition": "Caja de madera que se arrastra para mover cargas.",
+    "synonyms": [
+      "caja de madera"
+    ],
+    "example": {
+      "word": "mierra",
+      "text": "Movieron la carga en una mierra."
+    },
+    "exampleSynonym": {
+      "word": "caja de madera",
+      "text": "Movieron la carga en una caja de madera."
+    }
+  },
+  "milagreria": {
+    "definition": "Relato que presenta hechos como milagros.",
+    "synonyms": [
+      "relato de milagros"
+    ],
+    "example": {
+      "word": "milagrería",
+      "text": "El texto parecía una milagrería."
+    },
+    "exampleSynonym": {
+      "word": "relato de milagros",
+      "text": "El texto parecía un relato de milagros."
+    }
+  },
+  "mildiu": {
+    "definition": "Enfermedad de las plantas que daña hojas y frutos.",
+    "synonyms": [
+      "enfermedad de plantas"
+    ],
+    "example": {
+      "word": "mildiu",
+      "text": "Las hojas mostraban mildiu."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad de plantas",
+      "text": "Las hojas mostraban una enfermedad de plantas."
+    }
+  },
+  "minimum": {
+    "definition": "Valor más bajo posible.",
+    "synonyms": [
+      "mínimo"
+    ],
+    "example": {
+      "word": "minimum",
+      "text": "El informe indica el minimum permitido."
+    },
+    "exampleSynonym": {
+      "word": "mínimo",
+      "text": "El informe indica el mínimo permitido."
+    }
+  },
+  "mirabolano": {
+    "definition": "Árbol de la India usado para obtener tintes.",
+    "synonyms": [
+      "árbol para teñir"
+    ],
+    "example": {
+      "word": "mirabolano",
+      "text": "El libro describe el mirabolano."
+    },
+    "exampleSynonym": {
+      "word": "árbol para teñir",
+      "text": "El libro describe un árbol para teñir."
+    }
+  },
+  "nefelometro": {
+    "definition": "Aparato que mide partículas de un líquido mediante luz.",
+    "synonyms": [
+      "medidor de partículas"
+    ],
+    "example": {
+      "word": "nefelómetro",
+      "text": "Usaron un nefelómetro en el laboratorio."
+    },
+    "exampleSynonym": {
+      "word": "medidor de partículas",
+      "text": "Usaron un medidor de partículas en el laboratorio."
+    }
+  },
+  "nefrosis": {
+    "definition": "Enfermedad que daña los riñones.",
+    "synonyms": [
+      "enfermedad renal"
+    ],
+    "example": {
+      "word": "nefrosis",
+      "text": "El informe menciona nefrosis."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad renal",
+      "text": "El informe menciona una enfermedad renal."
+    }
+  },
+  "neokantismo": {
+    "definition": "Corriente filosófica que recupera las ideas de Kant.",
+    "synonyms": [
+      "filosofía de inspiración kantiana"
+    ],
+    "example": {
+      "word": "neokantismo",
+      "text": "Estudió el neokantismo en clase."
+    },
+    "exampleSynonym": {
+      "word": "filosofía de inspiración kantiana",
+      "text": "Estudió esa filosofía de inspiración kantiana en clase."
+    }
+  },
+  "neroli": {
+    "definition": "Aceite aromático que se obtiene de las flores de naranjo.",
+    "synonyms": [
+      "aceite de azahar"
+    ],
+    "example": {
+      "word": "neroli",
+      "text": "El perfume lleva neroli."
+    },
+    "exampleSynonym": {
+      "word": "aceite de azahar",
+      "text": "El perfume lleva aceite de azahar."
+    }
+  },
+  "neurita": {
+    "definition": "Prolongación larga de una célula nerviosa.",
+    "synonyms": [
+      "prolongación nerviosa"
+    ],
+    "example": {
+      "word": "neurita",
+      "text": "El dibujo muestra una neurita."
+    },
+    "exampleSynonym": {
+      "word": "prolongación nerviosa",
+      "text": "El dibujo muestra una prolongación nerviosa."
+    }
+  },
+  "nucleido": {
+    "definition": "Tipo de átomo definido por sus protones y neutrones.",
+    "synonyms": [
+      "tipo de átomo"
+    ],
+    "example": {
+      "word": "nucleido",
+      "text": "El libro describe un nucleido."
+    },
+    "exampleSynonym": {
+      "word": "tipo de átomo",
+      "text": "El libro describe un tipo de átomo."
+    }
+  },
+  "nucleon": {
+    "definition": "Protón o neutrón que forma parte del núcleo de un átomo.",
+    "synonyms": [
+      "partícula del núcleo"
+    ],
+    "example": {
+      "word": "nucleón",
+      "text": "El dibujo señala un nucleón."
+    },
+    "exampleSynonym": {
+      "word": "partícula del núcleo",
+      "text": "El dibujo señala una partícula del núcleo."
+    }
+  },
+  "oersted": {
+    "definition": "Unidad que mide la intensidad de un campo magnético.",
+    "synonyms": [
+      "unidad de campo magnético"
+    ],
+    "example": {
+      "word": "oersted",
+      "text": "El libro menciona el oersted."
+    },
+    "exampleSynonym": {
+      "word": "unidad de campo magnético",
+      "text": "El libro menciona esa unidad de campo magnético."
+    }
+  },
+  "ofita": {
+    "definition": "Roca formada por granos de minerales de tamaño pequeño o medio.",
+    "synonyms": [
+      "roca de grano fino"
+    ],
+    "example": {
+      "word": "ofita",
+      "text": "La muestra era ofita."
+    },
+    "exampleSynonym": {
+      "word": "roca de grano fino",
+      "text": "La muestra era una roca de grano fino."
+    }
+  },
+  "ojanco": {
+    "definition": "Gigante de los relatos antiguos que tiene un solo ojo.",
+    "synonyms": [
+      "gigante de un ojo"
+    ],
+    "example": {
+      "word": "ojanco",
+      "text": "El cuento presenta un ojanco."
+    },
+    "exampleSynonym": {
+      "word": "gigante de un ojo",
+      "text": "El cuento presenta un gigante de un ojo."
+    }
+  },
+  "olleria": {
+    "definition": "Trabajo de fabricar ollas y otras vasijas de barro.",
+    "synonyms": [
+      "alfarería"
+    ],
+    "example": {
+      "word": "ollería",
+      "text": "Aprendió ollería en el taller."
+    },
+    "exampleSynonym": {
+      "word": "alfarería",
+      "text": "Aprendió alfarería en el taller."
+    }
+  },
+  "oracional": {
+    "definition": "Relacionado con una oración gramatical.",
+    "synonyms": [
+      "de la oración"
+    ],
+    "example": {
+      "word": "oracional",
+      "text": "Estudiaron la estructura oracional."
+    },
+    "exampleSynonym": {
+      "word": "de la oración",
+      "text": "Estudiaron la estructura de la oración."
+    }
+  },
+  "ortigar": {
+    "definition": "Molestar o irritar a alguien.",
+    "synonyms": [
+      "irritar"
+    ],
+    "example": {
+      "word": "ortigar",
+      "text": "El ruido empezó a ortigar al vecino."
+    },
+    "exampleSynonym": {
+      "word": "irritar",
+      "text": "El ruido empezó a irritar al vecino."
+    }
+  },
+  "osteitis": {
+    "definition": "Inflamación de un hueso.",
+    "synonyms": [
+      "inflamación del hueso"
+    ],
+    "example": {
+      "word": "osteítis",
+      "text": "El informe menciona osteítis."
+    },
+    "exampleSynonym": {
+      "word": "inflamación del hueso",
+      "text": "El informe menciona una inflamación del hueso."
+    }
+  },
+  "osteomalacia": {
+    "definition": "Enfermedad que hace que los huesos se ablanden.",
+    "synonyms": [
+      "ablandamiento de huesos"
+    ],
+    "example": {
+      "word": "osteomalacia",
+      "text": "El médico detectó osteomalacia."
+    },
+    "exampleSynonym": {
+      "word": "ablandamiento de huesos",
+      "text": "El médico detectó un ablandamiento de huesos."
+    }
+  },
+  "ostial": {
+    "definition": "Entrada de un puerto o canal.",
+    "synonyms": [
+      "entrada"
+    ],
+    "example": {
+      "word": "ostial",
+      "text": "Llegaron al ostial del canal."
+    },
+    "exampleSynonym": {
+      "word": "entrada",
+      "text": "Llegaron a la entrada del canal."
+    }
+  },
+  "otoscopio": {
+    "definition": "Instrumento con luz para mirar dentro del oído.",
+    "synonyms": [
+      "visor del oído"
+    ],
+    "example": {
+      "word": "otoscopio",
+      "text": "El médico usó un otoscopio."
+    },
+    "exampleSynonym": {
+      "word": "visor del oído",
+      "text": "El médico usó un visor del oído."
+    }
+  },
+  "ovariectomia": {
+    "definition": "Operación para quitar uno o ambos ovarios.",
+    "synonyms": [
+      "extirpación de ovarios"
+    ],
+    "example": {
+      "word": "ovariectomía",
+      "text": "El informe menciona la ovariectomía."
+    },
+    "exampleSynonym": {
+      "word": "extirpación de ovarios",
+      "text": "El informe menciona la extirpación de ovarios."
+    }
+  },
+  "ovil": {
+    "definition": "Lugar cerrado donde se guarda el ganado.",
+    "synonyms": [
+      "corral"
+    ],
+    "example": {
+      "word": "ovil",
+      "text": "Las ovejas dormían en el ovil."
+    },
+    "exampleSynonym": {
+      "word": "corral",
+      "text": "Las ovejas dormían en el corral."
+    }
+  },
+  "oviscapto": {
+    "definition": "Parte de algunos insectos que sirve para poner huevos.",
+    "synonyms": [
+      "órgano de puesta"
+    ],
+    "example": {
+      "word": "oviscapto",
+      "text": "El dibujo señala el oviscapto."
+    },
+    "exampleSynonym": {
+      "word": "órgano de puesta",
+      "text": "El dibujo señala el órgano de puesta."
+    }
+  },
+  "palingenesia": {
+    "definition": "Renacimiento o renovación de los seres vivos.",
+    "synonyms": [
+      "renacimiento"
+    ],
+    "example": {
+      "word": "palingenesia",
+      "text": "El ensayo habla de la palingenesia."
+    },
+    "exampleSynonym": {
+      "word": "renacimiento",
+      "text": "El ensayo habla del renacimiento."
+    }
+  },
+  "panadizo": {
+    "definition": "Inflamación dolorosa de los tejidos de un dedo.",
+    "synonyms": [
+      "inflamación del dedo"
+    ],
+    "example": {
+      "word": "panadizo",
+      "text": "El médico observó un panadizo."
+    },
+    "exampleSynonym": {
+      "word": "inflamación del dedo",
+      "text": "El médico observó una inflamación del dedo."
+    }
+  },
+  "panateneas": {
+    "definition": "Fiestas antiguas de Atenas en honor de Atenea.",
+    "synonyms": [
+      "fiestas de Atenas"
+    ],
+    "example": {
+      "word": "panateneas",
+      "text": "El libro describe las panateneas."
+    },
+    "exampleSynonym": {
+      "word": "fiestas de Atenas",
+      "text": "El libro describe las fiestas de Atenas."
+    }
+  },
+  "paneslavismo": {
+    "definition": "Movimiento que busca unir a los pueblos eslavos.",
+    "synonyms": [
+      "unión de pueblos eslavos"
+    ],
+    "example": {
+      "word": "paneslavismo",
+      "text": "El curso estudia el paneslavismo."
+    },
+    "exampleSynonym": {
+      "word": "unión de pueblos eslavos",
+      "text": "El curso estudia la unión de pueblos eslavos."
+    }
+  },
+  "panfilismo": {
+    "definition": "Amabilidad excesiva con todas las personas.",
+    "synonyms": [
+      "amabilidad excesiva"
+    ],
+    "example": {
+      "word": "panfilismo",
+      "text": "Criticó su panfilismo."
+    },
+    "exampleSynonym": {
+      "word": "amabilidad excesiva",
+      "text": "Criticó su amabilidad excesiva."
+    }
+  },
+  "paniculo": {
+    "definition": "Capa de grasa situada bajo la piel.",
+    "synonyms": [
+      "capa de grasa"
+    ],
+    "example": {
+      "word": "panículo",
+      "text": "El dibujo muestra el panículo."
+    },
+    "exampleSynonym": {
+      "word": "capa de grasa",
+      "text": "El dibujo muestra la capa de grasa."
+    }
+  },
+  "pantoque": {
+    "definition": "Parte casi plana del casco de un barco junto a la quilla.",
+    "synonyms": [
+      "parte baja del casco"
+    ],
+    "example": {
+      "word": "pantoque",
+      "text": "El plano señala el pantoque."
+    },
+    "exampleSynonym": {
+      "word": "parte baja del casco",
+      "text": "El plano señala la parte baja del casco."
+    }
+  },
+  "paporretear": {
+    "definition": "Hablar muy deprisa y con poca claridad.",
+    "synonyms": [
+      "hablar atropelladamente"
+    ],
+    "example": {
+      "word": "paporretear",
+      "text": "Empezó a paporretear nervioso."
+    },
+    "exampleSynonym": {
+      "word": "hablar atropelladamente",
+      "text": "Empezó a hablar atropelladamente."
+    }
+  },
+  "paralimpiada": {
+    "definition": "Competición deportiva internacional para atletas con discapacidad.",
+    "synonyms": [
+      "competición deportiva"
+    ],
+    "example": {
+      "word": "paralimpiada",
+      "text": "Siguió la paralimpiada por televisión."
+    },
+    "exampleSynonym": {
+      "word": "competición deportiva",
+      "text": "Siguió la competición deportiva por televisión."
+    }
+  },
+  "parchazo": {
+    "definition": "Burla o situación que causa decepción.",
+    "synonyms": [
+      "chasco"
+    ],
+    "example": {
+      "word": "parchazo",
+      "text": "El resultado fue un parchazo."
+    },
+    "exampleSynonym": {
+      "word": "chasco",
+      "text": "El resultado fue un chasco."
+    }
+  },
+  "parestesia": {
+    "definition": "Sensación poco habitual, como hormigueo o adormecimiento.",
+    "synonyms": [
+      "hormigueo"
+    ],
+    "example": {
+      "word": "parestesia",
+      "text": "El informe describe una parestesia."
+    },
+    "exampleSynonym": {
+      "word": "hormigueo",
+      "text": "El informe describe un hormigueo."
+    }
+  },
+  "parnaso": {
+    "definition": "Montaña de Grecia asociada con Apolo y las musas.",
+    "synonyms": [
+      "montaña de Grecia"
+    ],
+    "example": {
+      "word": "Parnaso",
+      "text": "El poema menciona el Parnaso."
+    },
+    "exampleSynonym": {
+      "word": "montaña de Grecia",
+      "text": "El poema menciona esa montaña de Grecia."
+    }
+  },
+  "pasavolante": {
+    "definition": "Acción rápida hecha con poco cuidado.",
+    "synonyms": [
+      "acción apresurada"
+    ],
+    "example": {
+      "word": "pasavolante",
+      "text": "Fue un pasavolante del equipo."
+    },
+    "exampleSynonym": {
+      "word": "acción apresurada",
+      "text": "Fue una acción apresurada del equipo."
+    }
+  },
+  "pascuilla": {
+    "definition": "Primer domingo después del domingo de Pascua.",
+    "synonyms": [
+      "domingo siguiente a Pascua"
+    ],
+    "example": {
+      "word": "pascuilla",
+      "text": "La fiesta cae en pascuilla."
+    },
+    "exampleSynonym": {
+      "word": "domingo siguiente a Pascua",
+      "text": "La fiesta cae el domingo siguiente a Pascua."
+    }
+  },
+  "pasmarotada": {
+    "definition": "Gesto con que alguien finge estar enfermo.",
+    "synonyms": [
+      "gesto fingido"
+    ],
+    "example": {
+      "word": "pasmarotada",
+      "text": "No creyó su pasmarotada."
+    },
+    "exampleSynonym": {
+      "word": "gesto fingido",
+      "text": "No creyó su gesto fingido."
+    }
+  },
+  "pastelon": {
+    "definition": "Demasiado romántico o cursi. Se usa en España.",
+    "synonyms": [
+      "cursi"
+    ],
+    "example": {
+      "word": "pastelón",
+      "text": "El final era pastelón."
+    },
+    "exampleSynonym": {
+      "word": "cursi",
+      "text": "El final era cursi."
+    }
+  },
+  "paternofilial": {
+    "definition": "Relacionado con la relación entre padres e hijos.",
+    "synonyms": [
+      "de padres e hijos"
+    ],
+    "example": {
+      "word": "paternofilial",
+      "text": "Estudiaron el vínculo paternofilial."
+    },
+    "exampleSynonym": {
+      "word": "de padres e hijos",
+      "text": "Estudiaron el vínculo de padres e hijos."
+    }
+  },
+  "patochada": {
+    "definition": "Dicho o acción tonta y fuera de lugar.",
+    "synonyms": [
+      "tontería"
+    ],
+    "example": {
+      "word": "patochada",
+      "text": "Aquello fue una patochada."
+    },
+    "exampleSynonym": {
+      "word": "tontería",
+      "text": "Aquello fue una tontería."
+    }
+  },
+  "patriciado": {
+    "definition": "Grupo social de los patricios en la antigua Roma.",
+    "synonyms": [
+      "clase de patricios"
+    ],
+    "example": {
+      "word": "patriciado",
+      "text": "El libro estudia el patriciado."
+    },
+    "exampleSynonym": {
+      "word": "clase de patricios",
+      "text": "El libro estudia la clase de patricios."
+    }
+  },
+  "paulilla": {
+    "definition": "Mariposa que suele volar de noche.",
+    "synonyms": [
+      "mariposa nocturna"
+    ],
+    "example": {
+      "word": "paulilla",
+      "text": "Una paulilla entró en casa."
+    },
+    "exampleSynonym": {
+      "word": "mariposa nocturna",
+      "text": "Una mariposa nocturna entró en casa."
+    }
+  },
+  "pectar": {
+    "definition": "Pagar una multa.",
+    "synonyms": [
+      "pagar una multa"
+    ],
+    "example": {
+      "word": "pectar",
+      "text": "Tuvo que pectar por la falta."
+    },
+    "exampleSynonym": {
+      "word": "pagar una multa",
+      "text": "Tuvo que pagar una multa por la falta."
+    }
+  },
+  "pegujon": {
+    "definition": "Bola de lana o pelo muy apretados.",
+    "synonyms": [
+      "bola de pelo"
+    ],
+    "example": {
+      "word": "pegujón",
+      "text": "Quitó un pegujón de lana."
+    },
+    "exampleSynonym": {
+      "word": "bola de pelo",
+      "text": "Quitó una bola de pelo."
+    }
+  },
+  "pellon": {
+    "definition": "Piel de oveja curtida y con lana que cubre una silla.",
+    "synonyms": [
+      "piel de oveja"
+    ],
+    "example": {
+      "word": "pellón",
+      "text": "Puso el pellón sobre la silla."
+    },
+    "exampleSynonym": {
+      "word": "piel de oveja",
+      "text": "Puso la piel de oveja sobre la silla."
+    }
+  },
+  "pelonia": {
+    "definition": "Caída del pelo.",
+    "synonyms": [
+      "pérdida de pelo"
+    ],
+    "example": {
+      "word": "pelonía",
+      "text": "Consultó por la pelonía."
+    },
+    "exampleSynonym": {
+      "word": "pérdida de pelo",
+      "text": "Consultó por la pérdida de pelo."
+    }
+  },
+  "pendonear": {
+    "definition": "Ir de un sitio a otro sin un motivo útil.",
+    "synonyms": [
+      "vagar"
+    ],
+    "example": {
+      "word": "pendonear",
+      "text": "Dejó de pendonear por el pueblo."
+    },
+    "exampleSynonym": {
+      "word": "vagar",
+      "text": "Dejó de vagar por el pueblo."
+    }
+  },
+  "penfigo": {
+    "definition": "Enfermedad que causa ampollas en la piel y zonas húmedas del cuerpo.",
+    "synonyms": [
+      "enfermedad de ampollas"
+    ],
+    "example": {
+      "word": "pénfigo",
+      "text": "El informe menciona el pénfigo."
+    },
+    "exampleSynonym": {
+      "word": "enfermedad de ampollas",
+      "text": "El informe menciona una enfermedad de ampollas."
+    }
+  }
+}
