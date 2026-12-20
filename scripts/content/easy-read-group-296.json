@@ -1,16 +1,16 @@
 {
   "avionazo": {
-    "definition": "Avión de gran tamaño.",
+    "definition": "Accidente de avión. Se usa esta palabra en México.",
     "synonyms": [
-      "avión enorme"
+      "accidente aéreo"
     ],
     "example": {
       "word": "avionazo",
-      "text": "Vimos un avionazo en el aeropuerto."
+      "text": "La noticia habló de un avionazo."
     },
     "exampleSynonym": {
-      "word": "avión enorme",
-      "text": "Vimos un avión enorme en el aeropuerto."
+      "word": "accidente aéreo",
+      "text": "La noticia habló de un accidente aéreo."
     }
   },
   "discobolo": {
