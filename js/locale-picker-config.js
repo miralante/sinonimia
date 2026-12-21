@@ -11,6 +11,8 @@ window.LocalePickerConfig = {
      and the gear stays alone in the header. */
   languageInDrawer: true,
   storageKey: 'sinonimia-idioma',
+  /* The drawer's saved reading settings (the same key the picker already derives from storageKey). */
+  settingsStorageKey: 'sinonimia-idioma:accessibility',
   storagePrefix: 'sinonimia-',
   /* UI strings are inline in js/i18n.js: skip HEAD discovery. */
   path: null,
