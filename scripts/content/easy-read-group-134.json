@@ -28,7 +28,7 @@
     }
   },
   "megalitico": {
-    "definition": "Relacionado con monumentos hechos de grandes piedras.",
+    "definition": "Hecho con piedras muy grandes o relacionado con esos monumentos.",
     "synonyms": [
       "de grandes piedras"
     ],
@@ -938,7 +938,7 @@
     }
   },
   "metalinguistico": {
-    "definition": "Relacionado con usar el lenguaje para hablar del propio lenguaje.",
+    "definition": "Que usa el lenguaje para hablar del propio lenguaje.",
     "synonyms": [
       "sobre el lenguaje mismo"
     ],
@@ -1106,7 +1106,7 @@
     }
   },
   "metodologico": {
-    "definition": "Relacionado con los métodos de un estudio.",
+    "definition": "Que tiene que ver con los métodos de un estudio.",
     "synonyms": [
       "de los métodos"
     ],
@@ -1134,7 +1134,7 @@
     }
   },
   "metonimico": {
-    "definition": "Relacionado con nombrar algo mediante otra cosa vinculada.",
+    "definition": "Que nombra algo mediante otra cosa vinculada.",
     "synonyms": [
       "de la metonimia"
     ],
