@@ -1299,3 +1299,43 @@
 ;(()=>{const e=(globalThis.DICCIONARIOS?.es||[]).find(e=>e.id==="collazo");if(e)e.definition="Niño criado con otro por la misma madre de leche, o sirviente. En Andalucía es un palo para cargar gavillas o un golpe en la nuca.";})();
 
 ;(()=>{const e=(globalThis.DICCIONARIOS?.es||[]).find(e=>e.id==="collazo");if(e)e.definition="Hermano de leche o sirviente de casa. En Andalucía, palo para gavillas o golpe en la nuca.";})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"calentura":{"definition":"Fiebre o ampollas en los labios. Antes significaba calor."},"camiar":{"definition":"Cambiar o, antiguamente, vomitar. Es una forma antigua."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"chochear":{"definition":"Perder claridad mental con la edad o mostrar demasiado cariño. Es una palabra informal."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"carcamal":{"definition":"Persona muy vieja o enferma, también algo anticuado. Se usa como insulto al hablar de personas."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"climaterico":{"definition":"Relacionado con una etapa de cambios en la vida, sobre todo la menopausia. También se refiere a un momento peligroso."},"cohermano":{"definition":"Primo hermano, medio hermano o hermanastro. Antes nombraba a un miembro de un grupo religioso y hoy se usa poco."},"cohonder":{"definition":"Confundir o manchar, y antiguamente insultar con dureza. Es una forma antigua."},"coinquinar":{"definition":"Manchar o contaminar, y antiguamente perder la buena fama. Es una forma antigua."},"colerizar":{"definition":"Hacer que alguien se enfade o enfadarse. Se usa poco."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"barbarismo":{"definition":"Error al hablar o escribir, o palabra extranjera sin adaptar. También significa gran imprudencia."},"barbarizar":{"definition":"Hacer a alguien más cruel o menos culto. También significa hablar con errores o decir barbaridades."},"barcina":{"definition":"Saco o red para llevar paja, o carga grande de paja. Se usa en Andalucía."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"burofax":{"definition":"Documento enviado en España mediante un servicio que deja constancia del envío. También es el nombre del servicio."},"burrada":{"definition":"Grupo de burros o acción muy tonta o brutal. En lenguaje informal también significa gran cantidad."},"burujo":{"definition":"Bulto al apretar lana o masa, o resto de una aceituna. También puede ser la piel de la uva."},"cachaza":{"definition":"Lentitud al hacer algo, o bebida de caña. También es la espuma del jugo de caña."},"cachondear":{"definition":"Burlarse de alguien, en lenguaje informal. En México también significa acariciar con cariño."},"cadeneta":{"definition":"Punto de costura o ganchillo con forma de cadena. También es un adorno de papel que refuerza el cosido de libros."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"desbordar":{"definition":"Salir un líquido de sus límites, superar un límite o agobiar a alguien. En fútbol significa dejar atrás a un defensa."},"descastado":{"definition":"Que no agradece el cariño familiar o rechaza su origen. En toros describe al que carece de buena casta."},"desconcertar":{"definition":"Alterar el orden de algo, sorprender o confundir. También puede significar dislocar un hueso."},"descosido":{"definition":"Desordenado o parte de una prenda con la costura suelta. «Como un descosido» significa con mucho empeño o en exceso."},"descriptor":{"definition":"Que describe, o palabra o símbolo que identifica una idea. Se usa en documentos y búsquedas."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"desmoler":{"definition":"Digerir los alimentos o molestar y afligir. Es una palabra antigua."},"desparecer":{"definition":"Desaparecer u ocultar algo, de uso poco común. Antes también significaba ser diferente."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"empinar":{"definition":"Levantar algo hasta ponerlo derecho o inclinar un recipiente para beber. También significa beber mucho vino."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"empastar":{"definition":"Cubrir con pasta, rellenar una caries o encuadernar un libro en pasta. En pintura significa aplicar pasta de color."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"mequetrefe":{"definition":"Persona que se mete en asuntos ajenos y actúa con poca seriedad. Se usa como insulto."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"aranon":{"definition":"Endrino o su fruto, también rasguño leve en la piel. Se usa en Aragón."},"aresta":{"definition":"Púa de una planta o fibra que queda al peinar lino. Es una palabra antigua."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"gitanear":{"definition":"Halagar para conseguir algo o engañar. Puede resultar ofensivo."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"desentollecer":{"definition":"Recuperar el movimiento perdido o librar de obstáculos. Es una palabra antigua."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"climaterico":{"definition":"Relacionado con una etapa de cambios vitales, sobre todo la menopausia. También describe un momento peligroso."},"cohermano":{"definition":"Primo hermano, medio hermano o hermanastro. Antes nombraba a un religioso y hoy se usa poco."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"besalamano":{"definition":"Nota de saludo formal sin firma, con las letras «b l m»."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"bujia":{"definition":"Vela de cera o, en un motor, pieza que produce una chispa. También fue una medida de luz."},"bululu":{"definition":"Actor antiguo que representaba solo una obra, cambiando la voz para cada personaje. También significa alboroto."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"desbordar":{"definition":"Salir un líquido de sus límites, superar un límite o agobiar a alguien. En fútbol, dejar atrás a un defensa."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"bululu":{"definition":"Actor antiguo que representaba solo una obra. Cambiaba de voz y también significa alboroto."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"desbordar":{"definition":"Rebasar un límite, como hace el agua, o agobiar. En fútbol, dejar atrás a un defensa."}}))if(m.has(id))Object.assign(m.get(id),v);})();
