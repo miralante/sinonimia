@@ -132,7 +132,7 @@
     ],
     "example": {
       "word": "desatador",
-      "text": "Buscó un útil desatador."
+      "text": "Buscó un desatador de nudos."
     },
     "exampleSynonym": {
       "word": "que desata",
@@ -226,6 +226,7 @@
   "descabalgadura": {
     "definition": "Acción de bajarse de una cabalgadura.",
     "synonyms": [
+      "cómo se bajaba",
       "desmontaje"
     ],
     "example": {
@@ -233,8 +234,8 @@
       "text": "Observó la descabalgadura del jinete."
     },
     "exampleSynonym": {
-      "word": "desmontaje",
-      "text": "Observó el desmontaje del jinete."
+      "word": "cómo se bajaba",
+      "text": "Observó cómo se bajaba el jinete del caballo."
     }
   },
   "descalabro": {

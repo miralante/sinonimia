@@ -202,7 +202,7 @@
     ],
     "example": {
       "word": "apétala",
-      "text": "Era un flor apétala."
+      "text": "Era una flor apétala."
     },
     "exampleSynonym": {
       "word": "sin pétalos",
@@ -398,7 +398,7 @@
     ],
     "example": {
       "word": "canónigo",
-      "text": "Consultó al canónigo."
+      "text": "Consultó al canónigo de la catedral."
     },
     "exampleSynonym": {
       "word": "miembro del cabildo",
@@ -534,6 +534,7 @@
   "caracoleo": {
     "definition": "Giros que da un caballo al moverse.",
     "synonyms": [
+      "giros",
       "giro"
     ],
     "example": {
@@ -541,7 +542,7 @@
       "text": "Observó el caracoleo del caballo."
     },
     "exampleSynonym": {
-      "word": "giro",
+      "word": "giros",
       "text": "Observó los giros del caballo."
     }
   },
@@ -678,7 +679,7 @@
     ],
     "example": {
       "word": "cumulador",
-      "text": "Era un acumulador de datos."
+      "text": "Era un cumulador de datos."
     },
     "exampleSynonym": {
       "word": "que acumula",
