@@ -1945,3 +1945,13 @@
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"delator":{"definition":"Persona que denuncia a otra o revela información sobre ella.","synonyms":["denunciante"],"example":{"word":"delator","text":"El delator denunció el fraude al director."},"exampleSynonym":{"word":"denunciante","text":"El denunciante denunció el fraude al director."}}}))if(m.has(id))Object.assign(m.get(id),v);})();
 
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"instigador":{"definition":"Persona que anima a otros a hacer algo, a menudo malo.","synonyms":["incitador"],"example":{"word":"instigador","text":"El instigador animó al grupo a protestar."},"exampleSynonym":{"word":"incitador","text":"El incitador animó al grupo a protestar."}}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"contrapelo":{"definition":"Contra la dirección del pelo. También significa contra lo habitual."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"lejisimos":{"definition":"Muy lejos, a una distancia muy grande."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"reganadientes":{"definition":"Sin ganas y con disgusto."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"ralenti-3":{"definition":"Despacio, a un ritmo más lento de lo normal."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"bajamano":{"definition":"A escondidas."}}))if(m.has(id))Object.assign(m.get(id),v);})();
