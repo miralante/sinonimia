@@ -168,11 +168,11 @@
     ],
     "example": {
       "word": "misero",
-      "text": "Lo conocían como misero en el pueblo."
+      "text": "Era un vecino misero."
     },
     "exampleSynonym": {
       "word": "que va a misa",
-      "text": "Lo conocían como alguien que va a misa en el pueblo."
+      "text": "Era un vecino que va a misa."
     }
   },
   "parir": {
@@ -326,11 +326,11 @@
     ],
     "example": {
       "word": "equipotencial",
-      "text": "Los puntos eran equipotenciales."
+      "text": "Era un punto equipotencial respecto al otro."
     },
     "exampleSynonym": {
       "word": "de igual potencial eléctrico",
-      "text": "Los puntos eran de igual potencial eléctrico."
+      "text": "Era un punto de igual potencial eléctrico respecto al otro."
     }
   },
   "grajear": {
@@ -345,7 +345,7 @@
     },
     "exampleSynonym": {
       "word": "emitir un graznido",
-      "text": "Se oyó al cuervo emitir un graznido."
+      "text": "Se oyó emitir un graznido al cuervo."
     }
   },
   "interglaciar": {
@@ -372,7 +372,7 @@
       "acoplarse"
     ],
     "example": {
-      "word": "intestar",
+      "word": "intestarse",
       "text": "Las piezas empezaron a intestarse."
     },
     "exampleSynonym": {
@@ -451,11 +451,11 @@
     ],
     "example": {
       "word": "rehilante",
-      "text": "Describió la consonante como rehilante."
+      "text": "Era una consonante rehilante."
     },
     "exampleSynonym": {
       "word": "con vibración",
-      "text": "Describió la consonante como un sonido con vibración."
+      "text": "Era una consonante con vibración."
     }
   },
   "unicameral": {
@@ -596,16 +596,16 @@
   "componible": {
     "definition": "Que se puede formar al unir varias partes.",
     "synonyms": [
-      "se podía unir",
-      "modular"
+      "modular",
+      "que se puede unir por partes"
     ],
     "example": {
       "word": "componible",
       "text": "El mueble era componible."
     },
     "exampleSynonym": {
-      "word": "se podía unir",
-      "text": "El mueble se podía unir por partes."
+      "word": "modular",
+      "text": "El mueble era modular."
     }
   },
   "decurrente": {
@@ -615,7 +615,7 @@
       "extendida por el tallo"
     ],
     "example": {
-      "word": "decurrente",
+      "word": "decurrentes",
       "text": "La planta tiene hojas decurrentes."
     },
     "exampleSynonym": {
@@ -632,11 +632,11 @@
     ],
     "example": {
       "word": "dímero",
-      "text": "El insecto era dímero."
+      "text": "El insecto tenía un tarso dímero."
     },
     "exampleSynonym": {
       "word": "con dos partes",
-      "text": "El insecto tenía patas con dos partes."
+      "text": "El insecto tenía un tarso con dos partes."
     }
   },
   "eflorescente": {
@@ -647,11 +647,11 @@
     ],
     "example": {
       "word": "eflorescente",
-      "text": "El material era eflorescente."
+      "text": "Era un material eflorescente."
     },
     "exampleSynonym": {
-      "word": "formaba cristales",
-      "text": "El material formaba cristales en su superficie."
+      "word": "que forma cristales",
+      "text": "Era un material que forma cristales."
     }
   },
   "efluir": {
@@ -728,8 +728,8 @@
       "text": "El periódico nombró al candidato ministrable."
     },
     "exampleSynonym": {
-      "word": "posible ministro",
-      "text": "El periódico nombró al posible ministro."
+      "word": "que podía ser ministro",
+      "text": "El periódico nombró al candidato que podía ser ministro."
     }
   },
   "montanear": {
@@ -927,7 +927,7 @@
     },
     "exampleSynonym": {
       "word": "encuadernado en cartón",
-      "text": "El libro estaba encuadernado en cartón."
+      "text": "El libro era encuadernado en cartón."
     }
   },
   "tembladero": {
@@ -985,11 +985,11 @@
     ],
     "example": {
       "word": "autodidacto",
-      "text": "El músico era autodidacto."
+      "text": "Era un músico autodidacto."
     },
     "exampleSynonym": {
-      "word": "aprendía por su cuenta",
-      "text": "El músico aprendía por su cuenta."
+      "word": "que aprende por su cuenta",
+      "text": "Era un músico que aprende por su cuenta."
     }
   },
   "azimo": {
@@ -1091,12 +1091,12 @@
       "a granel"
     ],
     "example": {
-      "word": "granel",
-      "text": "Compró arroz a granel."
+      "word": "a granel",
+      "text": "Vendían arroz a granel."
     },
     "exampleSynonym": {
       "word": "sin envasar",
-      "text": "Compró arroz sin envasar."
+      "text": "Vendían arroz sin envasar."
     }
   },
   "licoroso": {
@@ -1124,11 +1124,11 @@
     ],
     "example": {
       "word": "madrero",
-      "text": "El niño madrero buscó a su madre."
+      "text": "Era un niño madrero."
     },
     "exampleSynonym": {
       "word": "apegado a su madre",
-      "text": "El niño apegado a su madre la buscó."
+      "text": "Era un niño apegado a su madre."
     }
   },
   "misivo": {
