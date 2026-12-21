@@ -98,7 +98,7 @@
     }
   },
   "radicular": {
-    "definition": "Relacionado con las raíces de una planta.",
+    "definition": "Que tiene que ver con las raíces de una planta.",
     "synonyms": [
       "de las raíces"
     ],
@@ -196,17 +196,17 @@
     }
   },
   "tanico": {
-    "definition": "Relacionado con el tanino o que lo contiene.",
+    "definition": "Que contiene tanino o tiene que ver con él.",
     "synonyms": [
       "con tanino"
     ],
     "example": {
       "word": "tánico",
-      "text": "La clase estudia el ácido tánico."
+      "text": "El texto describe un extracto tánico."
     },
     "exampleSynonym": {
       "word": "con tanino",
-      "text": "La clase estudia el ácido con tanino."
+      "text": "El texto describe un extracto con tanino."
     }
   },
   "prematuro": {

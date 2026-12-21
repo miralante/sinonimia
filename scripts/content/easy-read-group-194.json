@@ -280,7 +280,7 @@
     }
   },
   "germanico-lenguas": {
-    "definition": "Relacionado con lenguas como el alemán y el inglés.",
+    "definition": "Que tiene que ver con lenguas como el alemán y el inglés.",
     "synonyms": [
       "de las lenguas germánicas"
     ],
@@ -294,7 +294,7 @@
     }
   },
   "germanico-cultura": {
-    "definition": "Relacionado con los pueblos germánicos y sus costumbres.",
+    "definition": "Que tiene que ver con los pueblos germánicos y sus costumbres.",
     "synonyms": [
       "de los pueblos germánicos"
     ],
@@ -518,7 +518,7 @@
     }
   },
   "telescopico-relativo-telescopio": {
-    "definition": "Relacionado con el uso de un telescopio.",
+    "definition": "Que tiene que ver con el uso de un telescopio.",
     "synonyms": [
       "de telescopio"
     ],
@@ -644,7 +644,7 @@
     }
   },
   "llantero-relativo-neumaticos": {
-    "definition": "Relacionado con las llantas o neumáticos.",
+    "definition": "Que tiene que ver con las llantas o neumáticos.",
     "synonyms": [
       "de llantas"
     ],
@@ -654,7 +654,7 @@
     },
     "exampleSynonym": {
       "word": "de llantas",
-      "text": "El taller ofrece un servicio de llantas."
+      "text": "El taller ofrece servicio de llantas."
     }
   },
   "cartelero-panel-anuncios": {
@@ -1064,7 +1064,7 @@
     }
   },
   "sovietico-relativo-urss": {
-    "definition": "Relacionado con la antigua Unión Soviética.",
+    "definition": "Que tiene que ver con la antigua Unión Soviética.",
     "synonyms": [
       "de la Unión Soviética"
     ],
