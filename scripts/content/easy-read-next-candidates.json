@@ -3,12 +3,12 @@
   "note": "Candidatas pendientes de integrar en lotes de 50 y verificar en runtime. No cuentan como lotes publicados.",
   "entries": {
     "charretera": {
-      "definition": "Adorno militar del hombro del uniforme. Puede tener flecos.",
+      "definition": "Adorno con flecos que se lleva al hombro del uniforme militar.",
       "synonyms": [
-        "hombrera"
+        "adorno del hombro"
       ],
-      "example": "El uniforme lleva una charretera.",
-      "exampleSynonym": "El uniforme lleva una hombrera.",
+      "example": "El uniforme lleva una charretera en el hombro.",
+      "exampleSynonym": "El uniforme lleva un adorno del hombro.",
       "source": "Índice activo: charretera"
     },
     "cortafrio": {
@@ -30,7 +30,7 @@
       "source": "Índice activo: fogonazo"
     },
     "armamentismo": {
-      "definition": "Aumento del número de armas o del gasto militar.",
+      "definition": "Aumento de las armas o del gasto militar.",
       "synonyms": [
         "rearme"
       ],
@@ -61,7 +61,7 @@
       "synonyms": [
         "amurallar"
       ],
-      "example": "Decidieron fortificar la ciudad.",
+      "example": "Decidieron fortificar la ciudad con muros.",
       "exampleSynonym": "Decidieron amurallar la ciudad.",
       "source": "Índice activo: fortificar"
     },
