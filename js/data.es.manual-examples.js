@@ -1673,3 +1673,17 @@
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"tecnocratico":{"definition":"Que tiene que ver con un gobierno dirigido por especialistas técnicos."},"tectonico":{"definition":"Que tiene que ver con el movimiento de las placas terrestres."},"telepatico":{"definition":"Que tiene que ver con la supuesta comunicación mental a distancia."},"tempestuoso":{"definition":"Que tiene que ver con una tormenta fuerte."}}))if(m.has(id))Object.assign(m.get(id),v);})();
 
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"textual":{"definition":"Que tiene que ver con las palabras de un texto."},"tipografico":{"definition":"Que tiene que ver con diseñar o imprimir letras."},"topografico":{"definition":"Que tiene que ver con medir y describir el terreno."},"torico":{"definition":"Que tiene forma de anillo, como una superficie geométrica."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"biomecanico":{"definition":"Que tiene que ver con las fuerzas y movimientos del cuerpo."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"epistemologico":{"definition":"Que estudia el origen y la validez del conocimiento científico."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"lacteo":{"definition":"Hecho de leche o que tiene que ver con ella."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"lexicografico":{"definition":"Que tiene que ver con elaborar diccionarios."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"monarquico":{"definition":"Que tiene que ver con un rey o la monarquía."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"rentistico":{"definition":"Que tiene que ver con las rentas o los ingresos del Estado."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"sinfonico":{"definition":"Que tiene que ver con una sinfonía o una orquesta sinfónica."}}))if(m.has(id))Object.assign(m.get(id),v);})();
