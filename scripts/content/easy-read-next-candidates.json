@@ -17,13 +17,18 @@
       }
     },
     "cortafrio": {
-      "definition": "Cincel fuerte para cortar hierro frío.",
+      "definition": "Herramienta fuerte para cortar hierro frío.",
       "synonyms": [
         "cortahierro"
       ],
       "example": "El herrero guarda el cortafrío.",
       "exampleSynonym": "El herrero guarda el cortahierro.",
-      "source": "Índice activo: cortafrio"
+      "source": "Índice activo y https://dle.rae.es/cortafr%C3%ADo",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "El DLE confirma el uso para cortar hierro. El sinónimo aparece en el índice activo.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "fogonazo": {
       "definition": "Luz fuerte que dura muy poco.",
@@ -211,13 +216,18 @@
       }
     },
     "jubete": {
-      "definition": "Prenda antigua acolchada que se llevaba debajo de una malla de hierro.",
+      "definition": "Prenda acolchada que se llevaba debajo de una malla de hierro.",
       "synonyms": [
         "jubón acolchado"
       ],
-      "example": "El museo conserva un jubete.",
-      "exampleSynonym": "El museo conserva un jubón acolchado.",
-      "source": "Índice activo: jubete"
+      "example": "El jubete antiguo se conserva en el museo.",
+      "exampleSynonym": "El jubón acolchado antiguo se conserva en el museo.",
+      "source": "Índice activo y https://dle.rae.es/jubete",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "El DLE confirma la prenda antigua cubierta de malla de hierro.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "tocar-la-pampana": {
       "definition": "Dar una paliza a alguien.",
@@ -393,11 +403,11 @@
     "perroquete": {
       "definition": "Mástil alto que sostiene una vela.",
       "synonyms": [
-        "mástil pequeño"
+        "mastelero de juanete"
       ],
       "example": "El barco perdió el perroquete durante la tormenta.",
-      "exampleSynonym": "El barco perdió el mástil pequeño durante la tormenta.",
-      "source": "Índice activo y DLE https://dle.rae.es/perroquete y https://dle.rae.es/mastelerillo",
+      "exampleSynonym": "El barco perdió el mastelero de juanete durante la tormenta.",
+      "source": "Índice activo y https://dle.rae.es/perroquete y https://dle.rae.es/mastelerillo",
       "review": {
         "state": "contexto_comprobado",
         "note": "Se conserva la posición alta del mástil y su función de sostener la vela.",
