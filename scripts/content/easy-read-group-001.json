@@ -262,11 +262,11 @@
     ],
     "example": {
       "word": "asnerizo",
-      "text": "El asnerizo guió a los burros."
+      "text": "El asnerizo llegó temprano."
     },
     "exampleSynonym": {
       "word": "guía de burros",
-      "text": "El guía de burros los llevó por el camino."
+      "text": "El guía de burros llegó temprano."
     }
   },
   "asobarcar": {
@@ -287,17 +287,16 @@
   "asonante": {
     "definition": "Que comparte vocales desde la última vocal acentuada, como una rima.",
     "synonyms": [
-      "rima de vocales iguales",
-      "asonántico",
-      "de rima asonante"
+      "de rima asonante",
+      "asonántico"
     ],
     "example": {
       "word": "asonante",
-      "text": "Casa y rama forman una rima asonante."
+      "text": "Casa y rama tienen rima asonante."
     },
     "exampleSynonym": {
-      "word": "rima de vocales iguales",
-      "text": "Casa y rama forman una rima de vocales iguales."
+      "word": "asonántica",
+      "text": "Casa y rama tienen rima asonántica."
     }
   },
   "asquear": {
@@ -545,7 +544,7 @@
     },
     "exampleSynonym": {
       "word": "dar un barrito",
-      "text": "Se oyó al elefante dar un barrito."
+      "text": "Se oyó dar un barrito al elefante."
     }
   },
   "barroso": {
@@ -858,7 +857,7 @@
     },
     "exampleSynonym": {
       "word": "dar bramidos",
-      "text": "Se oyó al toro dar bramidos."
+      "text": "Se oyó dar bramidos al toro."
     }
   },
   "bravio": {
@@ -1431,8 +1430,8 @@
       "text": "Se oyó chascar la rama."
     },
     "exampleSynonym": {
-      "word": "romperse la rama",
-      "text": "Se oyó romperse la rama con un chasquido."
+      "word": "crujir",
+      "text": "Se oyó crujir la rama."
     }
   },
   "chicanero": {
