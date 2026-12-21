@@ -21,13 +21,13 @@
       "source": "Índice activo: cortafrio"
     },
     "fogonazo": {
-      "definition": "Destello de luz fuerte y muy breve.",
+      "definition": "Luz fuerte que aparece y desaparece muy rápido.",
       "synonyms": [
         "destello"
       ],
       "example": "Un fogonazo iluminó la habitación.",
       "exampleSynonym": "Un destello iluminó la habitación.",
-      "source": "Índice activo: fogonazo"
+      "source": "Índice activo: definición de luz breve e intensa."
     },
     "armamentismo": {
       "definition": "Aumento del número de armas o del gasto militar.",
@@ -111,13 +111,13 @@
       "source": "Índice activo: desarme-reduccion-del-armamento-de-un-pais; propuesta parcial pendiente de revisión completa"
     },
     "nebli": {
-      "definition": "Halcón usado antiguamente para cazar otras aves.",
+      "definition": "Halcón de vuelo rápido que se usaba en la caza antigua.",
       "synonyms": [
         "halcón de cetrería"
       ],
-      "example": "El libro menciona al neblí.",
-      "exampleSynonym": "El libro menciona al halcón de cetrería.",
-      "source": "Índice activo: nebli"
+      "example": "El relato menciona un neblí.",
+      "exampleSynonym": "El relato menciona un halcón de cetrería.",
+      "source": "Índice activo: neblí, ave usada antiguamente en la caza."
     },
     "batida": {
       "definition": "Caza en grupo en la que se hace salir a los animales.",
