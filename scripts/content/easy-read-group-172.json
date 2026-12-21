@@ -14,7 +14,7 @@
     }
   },
   "provincial": {
-    "definition": "Relacionado con una provincia.",
+    "definition": "Que tiene que ver con una provincia.",
     "synonyms": [
       "de la provincia"
     ],
@@ -98,7 +98,7 @@
     }
   },
   "pubico": {
-    "definition": "Relacionado con el pubis, hueso de la parte baja de la pelvis.",
+    "definition": "Que tiene que ver con el pubis, hueso de la pelvis.",
     "synonyms": [
       "pubiano"
     ],
@@ -1050,7 +1050,7 @@
     }
   },
   "regio": {
-    "definition": "Relacionado con los reyes o la realeza.",
+    "definition": "Que tiene que ver con los reyes o la realeza.",
     "synonyms": [
       "real"
     ],

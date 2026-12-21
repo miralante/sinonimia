@@ -84,7 +84,7 @@
     }
   },
   "residual": {
-    "definition": "Relacionado con lo que queda de un proceso.",
+    "definition": "Que tiene que ver con lo que queda de un proceso.",
     "synonyms": [
       "sobrante"
     ],
@@ -700,7 +700,7 @@
     }
   },
   "rural": {
-    "definition": "Relacionado con el campo y sus habitantes.",
+    "definition": "Que tiene que ver con el campo y sus habitantes.",
     "synonyms": [
       "campestre"
     ],
@@ -1050,7 +1050,7 @@
     }
   },
   "secular": {
-    "definition": "Relacionado con la vida civil y ajeno a la religión.",
+    "definition": "Que pertenece a la vida civil y queda fuera de la religión.",
     "synonyms": [
       "civil"
     ],
@@ -1260,7 +1260,7 @@
     }
   },
   "simbolico": {
-    "definition": "Relacionado con algo que representa otra cosa.",
+    "definition": "Que representa otra cosa mediante un símbolo.",
     "synonyms": [
       "de símbolos"
     ],
