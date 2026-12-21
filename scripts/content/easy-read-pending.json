@@ -43,7 +43,7 @@
     },
     {
       "id": "armamentismo",
-      "status": "borrador_parcial"
+      "status": "contexto_comprobado"
     },
     {
       "id": "armeria-fabricacion-armas",
@@ -183,7 +183,7 @@
     },
     {
       "id": "batida",
-      "status": "borrador_parcial"
+      "status": "contexto_comprobado"
     },
     {
       "id": "bayoneta",
@@ -387,7 +387,7 @@
     },
     {
       "id": "charretera",
-      "status": "borrador_parcial"
+      "status": "contexto_comprobado"
     },
     {
       "id": "chischas",
@@ -431,7 +431,7 @@
     },
     {
       "id": "cordonazo",
-      "status": "pendiente"
+      "status": "contexto_comprobado"
     },
     {
       "id": "correazo",
@@ -479,11 +479,11 @@
     },
     {
       "id": "desarme",
-      "status": "pendiente"
+      "status": "borrador_parcial"
     },
     {
       "id": "desarme-reduccion-del-armamento-de-un-pais",
-      "status": "borrador_parcial"
+      "status": "contexto_comprobado"
     },
     {
       "id": "desatacar",
@@ -687,7 +687,7 @@
     },
     {
       "id": "fogonazo",
-      "status": "borrador_parcial"
+      "status": "contexto_comprobado"
     },
     {
       "id": "fortificar",
@@ -743,7 +743,7 @@
     },
     {
       "id": "guerrilla",
-      "status": "borrador_parcial"
+      "status": "contexto_comprobado"
     },
     {
       "id": "guillotinar",
@@ -755,7 +755,7 @@
     },
     {
       "id": "hozada",
-      "status": "pendiente"
+      "status": "contexto_comprobado"
     },
     {
       "id": "interceptor",
@@ -771,15 +771,15 @@
     },
     {
       "id": "justa",
-      "status": "pendiente"
+      "status": "borrador_parcial"
     },
     {
       "id": "justador",
-      "status": "borrador_parcial"
+      "status": "contexto_comprobado"
     },
     {
       "id": "justar",
-      "status": "borrador_parcial"
+      "status": "contexto_comprobado"
     },
     {
       "id": "lancear",
@@ -931,7 +931,7 @@
     },
     {
       "id": "nebli",
-      "status": "borrador_parcial"
+      "status": "contexto_comprobado"
     },
     {
       "id": "obus",
@@ -959,7 +959,7 @@
     },
     {
       "id": "pajarear-hunting",
-      "status": "pendiente"
+      "status": "contexto_comprobado"
     },
     {
       "id": "pajuela",
@@ -1015,7 +1015,7 @@
     },
     {
       "id": "pertigo",
-      "status": "pendiente"
+      "status": "contexto_comprobado"
     },
     {
       "id": "pertrechos",
@@ -1071,7 +1071,7 @@
     },
     {
       "id": "poliorcetica",
-      "status": "pendiente"
+      "status": "contexto_comprobado"
     },
     {
       "id": "polvora",
@@ -1127,7 +1127,7 @@
     },
     {
       "id": "raid",
-      "status": "borrador_parcial"
+      "status": "contexto_comprobado"
     },
     {
       "id": "rearmar",
@@ -1327,7 +1327,7 @@
     },
     {
       "id": "round5111-sanguinoso-bloodthirsty",
-      "status": "pendiente"
+      "status": "borrador_parcial"
     },
     {
       "id": "sablazo",
@@ -1367,7 +1367,7 @@
     },
     {
       "id": "samurai",
-      "status": "borrador_parcial"
+      "status": "contexto_comprobado"
     },
     {
       "id": "silenciador",
@@ -1415,7 +1415,7 @@
     },
     {
       "id": "tocar-la-pampana",
-      "status": "borrador_parcial"
+      "status": "contexto_comprobado"
     },
     {
       "id": "tocho-regional-round-stick",

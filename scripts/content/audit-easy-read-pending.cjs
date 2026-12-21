@@ -15,7 +15,7 @@ for (const file of fs.readdirSync(path.join(root, 'js')).filter(f => /^dict\.es\
 }
 const entries = [...active].filter(id => !reviewed.has(id)).sort().map(id => ({
   id,
-  status: Object.hasOwn(drafts, id) ? 'borrador_parcial' : 'pendiente'
+  status: drafts[id]?.review?.state === 'contexto_comprobado' ? 'contexto_comprobado' : Object.hasOwn(drafts, id) ? 'borrador_parcial' : 'pendiente'
 }));
 if (entries.some(e => excluded.has(e.id))) throw Error('Entrada excluida en el diccionario activo');
 for (const id of Object.keys(drafts)) {
@@ -28,4 +28,4 @@ else if (!fs.existsSync(target) || fs.readFileSync(target, 'utf8') !== inventory
   console.error('Inventario pendiente desactualizado. Regenera con --write.');
   process.exitCode = 1;
 }
-console.log(JSON.stringify({pending: entries.length, drafts: entries.filter(e => e.status === 'borrador_parcial').length}));
+console.log(JSON.stringify({pending: entries.length, drafts: entries.filter(e => Object.hasOwn(drafts, e.id)).length, contextChecked: entries.filter(e => e.status === 'contexto_comprobado').length}));
