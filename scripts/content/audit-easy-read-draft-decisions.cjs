@@ -1,0 +1,22 @@
+const fs = require('fs');
+const path = require('path');
+const root = path.resolve(__dirname, '../..');
+const read = p => JSON.parse(fs.readFileSync(path.join(root, p), 'utf8'));
+const candidates = read('scripts/content/easy-read-next-candidates.json').entries;
+const progress = read('scripts/content/easy-read-progress.json');
+const reviewed = new Set(progress.batches.filter(b => b.language === 'es').flatMap(b => b.ids));
+const failures = [];
+let documented = 0;
+for (const [id, entry] of Object.entries(candidates)) {
+  if (reviewed.has(id)) failures.push({id, reason: 'Ya figura en un lote revisado'});
+  if (!entry.review) continue;
+  documented++;
+  if (entry.review.state !== 'contexto_comprobado' || !entry.review.note?.trim()) {
+    failures.push({id, reason: 'Decisión contextual incompleta'});
+  }
+  if (entry.review.runtime !== 'pendiente de integrar en un lote de 50') {
+    failures.push({id, reason: 'Estado de integración incoherente'});
+  }
+}
+console.log(JSON.stringify({candidates: Object.keys(candidates).length, documented, failures}, null, 2));
+if (failures.length) process.exitCode = 1;
