@@ -1907,3 +1907,9 @@
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"estereofonico":{"definition":"Que se reproduce por varios canales. Así parece venir de distintos lugares."}}))if(m.has(id))Object.assign(m.get(id),v);})();
 
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"sabatico-2":{"definition":"Que se dedica al descanso o al estudio, como un año."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"patrimonial-3":{"definition":"Que viene de una lengua anterior y cambió con el tiempo.","synonyms":["heredada","palabra heredada"],"example":{"word":"patrimonial","text":"Es una palabra patrimonial."},"exampleSynonym":{"word":"heredada","text":"Es una palabra heredada."}}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"maldita":{"definition":"Que causa mucho enfado o se considera malo.","synonyms":["molesta"],"example":{"word":"maldita","text":"Esta maldita demora nos preocupa."},"exampleSynonym":{"word":"molesta","text":"Esta molesta demora nos preocupa."}}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"idle-engine-es":{"definition":"Un motor está al ralentí cuando funciona despacio sin mover el vehículo.","synonyms":["al mínimo"],"example":{"word":"al ralentí","text":"El motor está al ralentí."},"exampleSynonym":{"word":"al mínimo","text":"El motor está al mínimo."}}}))if(m.has(id))Object.assign(m.get(id),v);})();

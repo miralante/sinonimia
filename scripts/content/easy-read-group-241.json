@@ -240,6 +240,7 @@
   "patrimonial-3": {
     "definition": "Que viene de una lengua anterior y cambió con el tiempo.",
     "synonyms": [
+      "heredada",
       "palabra heredada"
     ],
     "example": {
@@ -247,7 +248,7 @@
       "text": "Es una palabra patrimonial."
     },
     "exampleSynonym": {
-      "word": "palabra heredada",
+      "word": "heredada",
       "text": "Es una palabra heredada."
     }
   },
