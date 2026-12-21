@@ -140,22 +140,24 @@
     }
   },
   "montero-2": {
-    "definition": "Prenda de tela que abriga la cabeza.",
+    "definition": "Prenda que abriga la cabeza.",
     "synonyms": [
+      "gorro",
       "gorro de paño"
     ],
     "example": {
       "word": "montera",
-      "text": "Se puso la montera de lana."
+      "text": "Se puso una montera de lana."
     },
     "exampleSynonym": {
-      "word": "gorro de paño",
-      "text": "Se puso el gorro de paño."
+      "word": "gorro",
+      "text": "Se puso un gorro de lana."
     }
   },
   "montero-4": {
     "definition": "Techo de vidrio que cubre un patio o una galería.",
     "synonyms": [
+      "techo de vidrio",
       "techo acristalado"
     ],
     "example": {
@@ -163,8 +165,8 @@
       "text": "La montera cubría el patio."
     },
     "exampleSynonym": {
-      "word": "techo acristalado",
-      "text": "El techo acristalado cubría el patio."
+      "word": "techo de vidrio",
+      "text": "El techo de vidrio cubría el patio."
     }
   },
   "montura-2": {
@@ -220,7 +222,7 @@
     },
     "exampleSynonym": {
       "word": "bulto en la lengua",
-      "text": "La gallina tenía un bulto en la lengua."
+      "text": "La gallina tenía un bulto en la lengua y no cacareaba."
     }
   },
   "mora-2": {
@@ -240,6 +242,7 @@
   "morabetino-2": {
     "definition": "Moneda antigua de España, también llamada maravedí.",
     "synonyms": [
+      "maravedí",
       "moneda antigua"
     ],
     "example": {
@@ -247,8 +250,8 @@
       "text": "Encontró un morabetino en la colección."
     },
     "exampleSynonym": {
-      "word": "moneda antigua",
-      "text": "Encontró una moneda antigua en la colección."
+      "word": "maravedí",
+      "text": "Encontró un maravedí en la colección."
     }
   },
   "morbo-2": {
