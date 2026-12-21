@@ -391,7 +391,7 @@
       }
     },
     "perroquete": {
-      "definition": "Mástil pequeño que sostiene una vela en la parte alta de un barco de vela.",
+      "definition": "Mástil alto que sostiene una vela.",
       "synonyms": [
         "mástil pequeño"
       ],
@@ -401,6 +401,76 @@
       "review": {
         "state": "contexto_comprobado",
         "note": "Se conserva la posición alta del mástil y su función de sostener la vela.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
+    },
+    "jazaran": {
+      "definition": "Armadura de anillos de metal enlazados.",
+      "synonyms": [
+        "cota de malla"
+      ],
+      "example": "El museo conserva un jazarán.",
+      "exampleSynonym": "El museo conserva una cota de malla.",
+      "source": "Índice activo: jazaran",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La definición activa describe una pieza de protección que se llevaba puesta. Se conserva la parte del cuerpo o el material cuando corresponde.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
+    },
+    "camisote": {
+      "definition": "Camisa antigua de malla que cubría también los brazos.",
+      "synonyms": [
+        "camisa de malla"
+      ],
+      "example": "El camisote le cubría los brazos.",
+      "exampleSynonym": "La camisa de malla le cubría los brazos.",
+      "source": "Índice activo: camisote",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La definición activa describe una pieza de protección que se llevaba puesta. Se conserva la parte del cuerpo o el material cuando corresponde.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
+    },
+    "greba": {
+      "definition": "Pieza de una armadura que cubría la pierna.",
+      "synonyms": [
+        "protector de pierna"
+      ],
+      "example": "La greba formaba parte de la armadura.",
+      "exampleSynonym": "El protector de pierna formaba parte de la armadura.",
+      "source": "Índice activo: greba",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La definición activa describe una pieza de protección que se llevaba puesta. Se conserva la parte del cuerpo o el material cuando corresponde.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
+    },
+    "guantelete": {
+      "definition": "Guante de metal que formaba parte de una armadura.",
+      "synonyms": [
+        "guante de metal"
+      ],
+      "example": "El guantelete estaba en la vitrina.",
+      "exampleSynonym": "El guante de metal estaba en la vitrina.",
+      "source": "Índice activo: guantelete",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La definición activa describe una pieza de protección que se llevaba puesta. Se conserva la parte del cuerpo o el material cuando corresponde.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
+    },
+    "yelmo": {
+      "definition": "Casco de una armadura antigua.",
+      "synonyms": [
+        "casco"
+      ],
+      "example": "El yelmo cubría su cabeza.",
+      "exampleSynonym": "El casco cubría su cabeza.",
+      "source": "Índice activo: yelmo",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La definición activa describe una pieza de protección que se llevaba puesta. Se conserva la parte del cuerpo o el material cuando corresponde.",
         "runtime": "pendiente de integrar en un lote de 50"
       }
     }
