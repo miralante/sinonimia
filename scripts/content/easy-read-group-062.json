@@ -310,15 +310,16 @@
   "autocomplaciente": {
     "definition": "Que se muestra demasiado satisfecho consigo mismo.",
     "synonyms": [
+      "demasiado satisfecho consigo mismo",
       "complacido consigo mismo"
     ],
     "example": {
       "word": "autocomplaciente",
-      "text": "Era autocomplaciente."
+      "text": "Se mostraba autocomplaciente."
     },
     "exampleSynonym": {
-      "word": "complacido consigo mismo",
-      "text": "Estaba complacido consigo mismo."
+      "word": "demasiado satisfecho consigo mismo",
+      "text": "Se mostraba demasiado satisfecho consigo mismo."
     }
   },
   "autocritico": {
@@ -990,7 +991,7 @@
     },
     "exampleSynonym": {
       "word": "negativa",
-      "text": "Recibió una negativa al permiso."
+      "text": "Recibió una negativa a su petición de permiso."
     }
   },
   "sindico": {
@@ -1060,7 +1061,7 @@
     },
     "exampleSynonym": {
       "word": "contraste",
-      "text": "Hizo un contraste de precios."
+      "text": "Hizo un contraste entre los precios."
     }
   },
   "confiscacion": {

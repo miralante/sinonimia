@@ -730,15 +730,16 @@
   "acreedor": {
     "definition": "Persona o empresa a quien otra debe dinero.",
     "synonyms": [
+      "quien le había prestado el dinero",
       "persona a quien debía dinero"
     ],
     "example": {
       "word": "acreedor",
-      "text": "Pagó al acreedor."
+      "text": "Pagó al acreedor de la deuda."
     },
     "exampleSynonym": {
-      "word": "persona a quien debía dinero",
-      "text": "Pagó a la persona a quien debía dinero."
+      "word": "quien le había prestado el dinero",
+      "text": "Pagó a quien le había prestado el dinero."
     }
   },
   "perito": {
@@ -874,11 +875,11 @@
     ],
     "example": {
       "word": "contratista",
-      "text": "Avisó al contratista."
+      "text": "Avisó al contratista de la obra."
     },
     "exampleSynonym": {
       "word": "persona contratada",
-      "text": "Avisó a la persona contratada."
+      "text": "Avisó a la persona contratada para la obra."
     }
   },
   "autenticacion": {
@@ -1028,11 +1029,11 @@
     ],
     "example": {
       "word": "fedatario",
-      "text": "Consultó al fedatario."
+      "text": "Consultó al fedatario del documento."
     },
     "exampleSynonym": {
       "word": "persona autorizada para certificar",
-      "text": "Consultó a la persona autorizada para certificar."
+      "text": "Consultó a la persona autorizada para certificar el documento."
     }
   },
   "gestante": {
@@ -1308,11 +1309,11 @@
     ],
     "example": {
       "word": "vulneración",
-      "text": "Denunció la vulneración del derecho."
+      "text": "Denunció la vulneración de sus derechos."
     },
     "exampleSynonym": {
       "word": "incumplimiento",
-      "text": "Denunció el incumplimiento del derecho."
+      "text": "Denunció el incumplimiento de sus derechos."
     }
   },
   "intermediario-negocios": {
