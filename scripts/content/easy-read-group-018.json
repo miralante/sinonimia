@@ -618,6 +618,7 @@
   "madrugon": {
     "definition": "Levantarse muy temprano, antes de lo habitual.",
     "synonyms": [
+      "levantarse tan temprano",
       "levantarse muy temprano",
       "madrugada"
     ],
@@ -626,7 +627,7 @@
       "text": "El madrugón lo dejó cansado."
     },
     "exampleSynonym": {
-      "word": "levantarse muy temprano",
+      "word": "levantarse tan temprano",
       "text": "Levantarse tan temprano lo dejó cansado."
     }
   },

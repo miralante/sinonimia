@@ -1687,3 +1687,15 @@
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"rentistico":{"definition":"Que tiene que ver con las rentas o los ingresos del Estado."}}))if(m.has(id))Object.assign(m.get(id),v);})();
 
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"sinfonico":{"definition":"Que tiene que ver con una sinfonía o una orquesta sinfónica."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"round3501-mascar-imminent":{"example":{"word":"mascar","text":"Se empezaba a mascar el cambio."},"exampleSynonym":{"word":"anunciar","text":"Se empezaba a anunciar el cambio."},"synonyms":["anunciar","a punto de ocurrir","estar a punto de ocurrir","anunciarse"]}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"round2523-esquinazo-avoid-meeting":{"example":{"word":"esquinazo","text":"Le dio esquinazo al vecino."},"exampleSynonym":{"word":"evitó encontrarse","text":"Evitó encontrarse con el vecino."},"synonyms":["evitó encontrarse","esquivar","rehuir el encuentro"]},"round2523-esquinazo-abandon":{"example":{"word":"esquinazo","text":"Le dio esquinazo a su amigo."},"exampleSynonym":{"word":"dejó plantado","text":"Dejó plantado a su amigo."},"synonyms":["dejó plantado","dejar plantado","abandonar"]}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"genuflexion":{"example":{"word":"genuflexión","text":"Hizo una genuflexión al entrar."},"exampleSynonym":{"word":"se arrodilló","text":"Se arrodilló al entrar."},"synonyms":["se arrodilló","arrodillarse","arrodillamiento","reverencia"]}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"madrugon":{"example":{"word":"madrugón","text":"El madrugón lo dejó cansado."},"exampleSynonym":{"word":"levantarse tan temprano","text":"Levantarse tan temprano lo dejó cansado."},"synonyms":["levantarse tan temprano","levantarse muy temprano","madrugada"]}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"apero":{"example":{"word":"apero","text":"Guardó el apero de labranza."},"exampleSynonym":{"word":"herramienta de labranza","text":"Guardó la herramienta de labranza."},"synonyms":["herramienta de labranza","herramientas de labranza"]}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"salobre":{"example":{"word":"salobre","text":"El líquido era salobre."},"exampleSynonym":{"word":"algo salado","text":"El líquido era algo salado."},"synonyms":["algo salado"]}}))if(m.has(id))Object.assign(m.get(id),v);})();

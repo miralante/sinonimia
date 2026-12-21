@@ -1141,6 +1141,7 @@
   "round3501-mascar-imminent": {
     "definition": "Estar a punto de ocurrir algo importante.",
     "synonyms": [
+      "anunciar",
       "a punto de ocurrir",
       "estar a punto de ocurrir",
       "anunciarse"
@@ -1150,7 +1151,7 @@
       "text": "Se empezaba a mascar el cambio."
     },
     "exampleSynonym": {
-      "word": "anunciarse",
+      "word": "anunciar",
       "text": "Se empezaba a anunciar el cambio."
     }
   },

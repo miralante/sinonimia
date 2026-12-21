@@ -127,6 +127,7 @@
   "genuflexion": {
     "definition": "Acción de doblar una rodilla en señal de respeto.",
     "synonyms": [
+      "se arrodilló",
       "arrodillarse",
       "arrodillamiento",
       "reverencia"
@@ -136,7 +137,7 @@
       "text": "Hizo una genuflexión al entrar."
     },
     "exampleSynonym": {
-      "word": "arrodillarse",
+      "word": "se arrodilló",
       "text": "Se arrodilló al entrar."
     }
   },
