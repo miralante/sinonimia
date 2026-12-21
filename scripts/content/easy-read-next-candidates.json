@@ -3,7 +3,7 @@
   "note": "Candidatas pendientes de integrar en lotes de 50 y verificar en runtime. No cuentan como lotes publicados.",
   "entries": {
     "charretera": {
-      "definition": "Adorno que se lleva al hombro del uniforme militar. Puede tener flecos.",
+      "definition": "Adorno del hombro de un uniforme militar. A veces tiene flecos.",
       "synonyms": [
         "adorno del hombro"
       ],
@@ -32,10 +32,10 @@
     "armamentismo": {
       "definition": "Aumento del número de armas o del gasto militar.",
       "synonyms": [
-        "aumento del gasto militar"
+        "aumento de armas"
       ],
-      "example": "El país debatió sobre el armamentismo.",
-      "exampleSynonym": "El país debatió sobre el aumento del gasto militar.",
+      "example": "El informe estudia el armamentismo del país.",
+      "exampleSynonym": "El informe estudia el aumento de armas del país.",
       "source": "Índice activo: armamentismo; propuesta parcial pendiente de revisión completa"
     },
     "descervigar": {
@@ -84,16 +84,16 @@
       "source": "Índice activo: toxina"
     },
     "samurai": {
-      "definition": "Guerrero de una clase militar del Japón antiguo.",
+      "definition": "Miembro de una clase militar del Japón antiguo.",
       "synonyms": [
         "guerrero japonés"
       ],
-      "example": "El libro habla de un samurái.",
+      "example": "El libro habla de un samurái japonés.",
       "exampleSynonym": "El libro habla de un guerrero japonés.",
       "source": "Índice activo: samurai"
     },
     "guerrilla": {
-      "definition": "Grupo armado pequeño que combate con ataques por sorpresa.",
+      "definition": "Grupo armado que lucha con ataques por sorpresa. Suele ser pequeño.",
       "synonyms": [
         "grupo armado irregular"
       ],
@@ -120,7 +120,7 @@
       "source": "Índice activo: neblí, ave usada antiguamente en la caza."
     },
     "batida": {
-      "definition": "Caza en grupo. Se hace salir a los animales de su escondite.",
+      "definition": "Caza en grupo para capturar animales que salen de su escondite.",
       "synonyms": [
         "caza en grupo"
       ],
@@ -129,12 +129,12 @@
       "source": "Índice activo: batida; propuesta parcial pendiente de revisión completa"
     },
     "raid": {
-      "definition": "Incursión militar breve. Suele hacerse desde el aire.",
+      "definition": "Ataque breve de fuerzas militares. Puede hacerse desde el aire.",
       "synonyms": [
-        "incursión militar"
+        "ataque militar"
       ],
       "example": "El informe menciona el raid.",
-      "exampleSynonym": "El informe menciona la incursión militar.",
+      "exampleSynonym": "El informe menciona el ataque militar.",
       "source": "Índice activo: raid; propuesta parcial pendiente de revisión completa"
     },
     "justador": {
@@ -169,8 +169,8 @@
       "synonyms": [
         "dar una paliza"
       ],
-      "example": "El personaje amenazó con tocar la pámpana al rival.",
-      "exampleSynonym": "El personaje amenazó con dar una paliza al rival.",
+      "example": "El relato menciona la frase tocar la pámpana.",
+      "exampleSynonym": "El relato habla de dar una paliza.",
       "source": "Índice activo: tocar-la-pampana; propuesta parcial pendiente de revisión completa"
     },
     "yihad-lucha-armada-en-contexto-religioso": {
