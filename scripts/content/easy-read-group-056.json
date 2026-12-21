@@ -966,17 +966,17 @@
     }
   },
   "round2448-escamoso-reptile": {
-    "definition": "Dicho de un reptil, tiene escamas y carece de caparazón.",
+    "definition": "Que tiene escamas y carece de caparazón, dicho de un reptil.",
     "synonyms": [
-      "con escamas"
+      "con escamas y sin caparazón"
     ],
     "example": {
       "word": "escamoso",
       "text": "Era un reptil escamoso."
     },
     "exampleSynonym": {
-      "word": "con escamas",
-      "text": "Era un reptil con escamas."
+      "word": "con escamas y sin caparazón",
+      "text": "Era un reptil con escamas y sin caparazón."
     }
   },
   "round2448-escamotear-withhold": {

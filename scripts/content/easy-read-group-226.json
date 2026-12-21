@@ -1022,17 +1022,17 @@
     }
   },
   "monofilo": {
-    "definition": "Dicho de una planta, que tiene una sola hojuela o varias unidas.",
+    "definition": "Dicho de un órgano vegetal con una hojuela o varias unidas.",
     "synonyms": [
-      "de una hojuela"
+      "de una hojuela o varias unidas"
     ],
     "example": {
-      "word": "monofila",
-      "text": "Observó una hoja monofila."
+      "word": "monófilo",
+      "text": "El órgano era monófilo."
     },
     "exampleSynonym": {
-      "word": "de una hojuela",
-      "text": "Observó una hoja de una hojuela."
+      "word": "de una hojuela o varias unidas",
+      "text": "El órgano era de una hojuela o varias unidas."
     }
   },
   "negrofilo": {

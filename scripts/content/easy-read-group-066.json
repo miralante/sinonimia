@@ -672,17 +672,17 @@
     }
   },
   "monosilabismo-2": {
-    "definition": "Condición de una palabra que tiene una sola sílaba.",
+    "definition": "Cualidad de una palabra que tiene una sola sílaba.",
     "synonyms": [
-      "formación de una sílaba"
+      "condición de monosílabo"
     ],
     "example": {
       "word": "monosilabismo",
-      "text": "Estudió el monosilabismo."
+      "text": "Estudió el monosilabismo de la palabra."
     },
     "exampleSynonym": {
-      "word": "formación de una sílaba",
-      "text": "Estudió la formación de una sílaba."
+      "word": "condición de monosílabo",
+      "text": "Estudió la condición de monosílabo de la palabra."
     }
   },
   "morbosidad-2": {
