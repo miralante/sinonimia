@@ -310,15 +310,16 @@
   "ejecutor": {
     "definition": "Persona que cumple una orden o realiza una acción.",
     "synonyms": [
+      "persona encargada de realizar",
       "persona encargada de realizarlo"
     ],
     "example": {
       "word": "ejecutor",
-      "text": "El ejecutor cumplió el encargo."
+      "text": "Era el ejecutor del encargo."
     },
     "exampleSynonym": {
-      "word": "persona encargada de realizarlo",
-      "text": "La persona encargada de realizarlo cumplió el encargo."
+      "word": "persona encargada de realizar",
+      "text": "Era la persona encargada de realizar el encargo."
     }
   },
   "encrucijada": {
@@ -1052,6 +1053,7 @@
   "estimador": {
     "definition": "Persona que calcula el valor probable de algo.",
     "synonyms": [
+      "persona que calcula el valor",
       "persona que calcula su valor"
     ],
     "example": {
@@ -1059,8 +1061,8 @@
       "text": "El estimador revisó el precio."
     },
     "exampleSynonym": {
-      "word": "persona que calcula su valor",
-      "text": "La persona que calcula su valor revisó el precio."
+      "word": "persona que calcula el valor",
+      "text": "La persona que calcula el valor revisó el precio."
     }
   },
   "ideologo": {
@@ -1364,11 +1366,11 @@
     ],
     "example": {
       "word": "piezómetro",
-      "text": "El piezómetro registró la presión."
+      "text": "El piezómetro midió la presión del agua."
     },
     "exampleSynonym": {
       "word": "medidor de presión del agua",
-      "text": "El medidor de presión del agua registró el valor."
+      "text": "El medidor de presión del agua midió la presión del agua."
     }
   },
   "psicrometro": {

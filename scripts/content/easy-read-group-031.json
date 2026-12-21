@@ -90,11 +90,11 @@
     ],
     "example": {
       "word": "litigante",
-      "text": "El litigante presentó el escrito."
+      "text": "Era un litigante en el juicio."
     },
     "exampleSynonym": {
       "word": "parte litigante",
-      "text": "La parte litigante presentó el escrito."
+      "text": "Era una parte litigante en el juicio."
     }
   },
   "querellante": {
@@ -104,11 +104,11 @@
     ],
     "example": {
       "word": "querellante",
-      "text": "El querellante acudió al juzgado."
+      "text": "Era el querellante en el juicio."
     },
     "exampleSynonym": {
       "word": "parte querellante",
-      "text": "La parte querellante acudió al juzgado."
+      "text": "Era la parte querellante en el juicio."
     }
   },
   "caleria": {
@@ -258,11 +258,11 @@
     ],
     "example": {
       "word": "diplomado",
-      "text": "El diplomado recogió su título."
+      "text": "Era un diplomado en historia."
     },
     "exampleSynonym": {
       "word": "persona titulada",
-      "text": "La persona titulada recogió su título."
+      "text": "Era una persona titulada en historia."
     }
   },
   "divulgador": {
@@ -328,11 +328,11 @@
     ],
     "example": {
       "word": "energúmeno",
-      "text": "El energúmeno gritó en la sala."
+      "text": "Era un energúmeno que gritaba en la sala."
     },
     "exampleSynonym": {
       "word": "persona exaltada",
-      "text": "La persona exaltada gritó en la sala."
+      "text": "Era una persona exaltada que gritaba en la sala."
     }
   },
   "engatusador": {
@@ -874,11 +874,11 @@
     ],
     "example": {
       "word": "ohmímetro",
-      "text": "El ohmímetro registró la resistencia."
+      "text": "El ohmímetro midió la resistencia."
     },
     "exampleSynonym": {
       "word": "medidor de resistencia",
-      "text": "El medidor de resistencia registró el valor."
+      "text": "El medidor de resistencia midió la resistencia."
     }
   },
   "osciloscopio": {
@@ -1326,7 +1326,7 @@
     },
     "exampleSynonym": {
       "word": "medidor de distancia",
-      "text": "El medidor de distancia midió el tramo."
+      "text": "El medidor de distancia midió la distancia."
     }
   },
   "venero": {
