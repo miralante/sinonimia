@@ -11,6 +11,7 @@
     "test:sw": "node scripts/checks/smoke-sw.js",
     "test:sw-redirects": "node scripts/browser/check-sw-redirects.js",
     "test:offline": "node scripts/browser/smoke-offline.js",
+    "test:picker": "node scripts/browser/picker-smoke.js",
     "test:contrast": "powershell -ExecutionPolicy Bypass -File ..\\contrast\\check-contrast.ps1",
     "test:ingest-eol": "node scripts/ingest/pipeline/check-crlf-safety.js",
     "setup:hooks": "node scripts/dev/setup-git-hooks.js"

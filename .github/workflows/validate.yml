@@ -161,6 +161,11 @@ jobs:
         # offline navigation, word details, and the sentence game.
         run: npm run test:offline
 
+      - name: Run locale picker smoke test
+        # Checks the shared language picker and the accessibility drawer: the
+        # settings key they share, and the language choice that must persist.
+        run: npm run test:picker
+
   suite-drift:
     name: Shared suite components and scaffold match canonical sources
     runs-on: ubuntu-latest
