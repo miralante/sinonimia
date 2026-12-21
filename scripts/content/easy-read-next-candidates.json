@@ -32,11 +32,11 @@
     "armamentismo": {
       "definition": "Aumento de las armas o del gasto militar.",
       "synonyms": [
-        "rearme"
+        "aumento del gasto militar"
       ],
-      "example": "El libro estudia el armamentismo.",
-      "exampleSynonym": "El libro estudia el rearme.",
-      "source": "Índice activo: armamentismo"
+      "example": "El país debatió sobre el armamentismo.",
+      "exampleSynonym": "El país debatió sobre el aumento del gasto militar.",
+      "source": "Índice activo: armamentismo; propuesta parcial pendiente de revisión completa"
     },
     "descervigar": {
       "definition": "Torcer el cuello.",
@@ -93,22 +93,22 @@
       "source": "Índice activo: samurai"
     },
     "guerrilla": {
-      "definition": "Grupo armado pequeño que lucha contra un ejército.",
+      "definition": "Grupo armado pequeño que combate a un ejército con ataques por sorpresa.",
       "synonyms": [
         "grupo armado irregular"
       ],
-      "example": "El libro describe una guerrilla.",
-      "exampleSynonym": "El libro describe un grupo armado irregular.",
-      "source": "Índice activo: guerrilla"
+      "example": "La guerrilla firmó el acuerdo.",
+      "exampleSynonym": "El grupo armado irregular firmó el acuerdo.",
+      "source": "Índice activo: guerrilla; propuesta parcial pendiente de revisión completa"
     },
     "desarme-reduccion-del-armamento-de-un-pais": {
-      "definition": "Reducción de las armas que tiene un país.",
+      "definition": "Reducción o eliminación de las armas de un país o ejército.",
       "synonyms": [
-        "reducción del armamento"
+        "reducción de armas"
       ],
-      "example": "El tratado propone el desarme del país.",
-      "exampleSynonym": "El tratado propone la reducción del armamento del país.",
-      "source": "Índice activo: desarme-reduccion-del-armamento-de-un-pais"
+      "example": "Los países acordaron el desarme.",
+      "exampleSynonym": "Los países acordaron la reducción de armas.",
+      "source": "Índice activo: desarme-reduccion-del-armamento-de-un-pais; propuesta parcial pendiente de revisión completa"
     },
     "nebli": {
       "definition": "Halcón usado antiguamente para cazar otras aves.",
@@ -120,22 +120,22 @@
       "source": "Índice activo: nebli"
     },
     "batida": {
-      "definition": "Caza en grupo que hace salir a los animales de su escondite.",
+      "definition": "Caza en grupo en la que se hace salir a los animales.",
       "synonyms": [
         "caza en grupo"
       ],
       "example": "La batida terminó al anochecer.",
       "exampleSynonym": "La caza en grupo terminó al anochecer.",
-      "source": "Índice activo: batida"
+      "source": "Índice activo: batida; propuesta parcial pendiente de revisión completa"
     },
     "raid": {
-      "definition": "Incursión militar breve. Suele hacerse desde el aire.",
+      "definition": "Ataque militar breve. Suele hacerse desde el aire.",
       "synonyms": [
         "incursión militar"
       ],
-      "example": "El libro describe el raid.",
-      "exampleSynonym": "El libro describe la incursión militar.",
-      "source": "Índice activo: raid"
+      "example": "El informe menciona el raid.",
+      "exampleSynonym": "El informe menciona la incursión militar.",
+      "source": "Índice activo: raid; propuesta parcial pendiente de revisión completa"
     },
     "justador": {
       "definition": "Persona que participa en una justa a caballo.",
@@ -174,13 +174,13 @@
       "source": "Índice activo: tocar-la-pampana"
     },
     "yihad-lucha-armada-en-contexto-religioso": {
-      "definition": "En algunas interpretaciones religiosas, lucha armada por la fe.",
+      "definition": "Lucha armada que algunas tradiciones relacionan con defender la fe.",
       "synonyms": [
         "lucha armada"
       ],
-      "example": "El libro explica ese sentido de yihad.",
-      "exampleSynonym": "El libro explica ese sentido de lucha armada.",
-      "source": "Índice activo: yihad-lucha-armada-en-contexto-religioso"
+      "example": "El texto estudia la yihad.",
+      "exampleSynonym": "El texto estudia la lucha armada por motivos religiosos.",
+      "source": "Índice activo: yihad-lucha-armada-en-contexto-religioso; propuesta parcial pendiente de revisión completa"
     },
     "broncha": {
       "definition": "Adorno de metal o piedras que se prende en la ropa.",
