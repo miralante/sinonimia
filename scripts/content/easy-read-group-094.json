@@ -532,7 +532,7 @@
     }
   },
   "atavico": {
-    "definition": "Relacionado con rasgos heredados de antepasados.",
+    "definition": "Heredado de antepasados muy lejanos.",
     "synonyms": [
       "ancestral"
     ],
@@ -812,7 +812,7 @@
     }
   },
   "argumentativo": {
-    "definition": "Relacionado con las razones que apoyan una idea.",
+    "definition": "Que presenta razones para defender una idea.",
     "synonyms": [
       "de argumentación"
     ],
@@ -1050,7 +1050,7 @@
     }
   },
   "arquitectonico": {
-    "definition": "Relacionado con el diseño y la construcción de edificios.",
+    "definition": "Que tiene que ver con diseñar y construir edificios.",
     "synonyms": [
       "de arquitectura"
     ],
@@ -1064,7 +1064,7 @@
     }
   },
   "arquitectural": {
-    "definition": "Relacionado con la arquitectura.",
+    "definition": "Que tiene que ver con el diseño de edificios.",
     "synonyms": [
       "arquitectónico"
     ],
