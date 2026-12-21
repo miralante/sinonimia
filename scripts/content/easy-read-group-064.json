@@ -146,7 +146,7 @@
     ],
     "example": {
       "word": "carboneo",
-      "text": "Aprendió el carboneo."
+      "text": "Aprendió el carboneo de la madera."
     },
     "exampleSynonym": {
       "word": "producción de carbón vegetal",
@@ -590,6 +590,7 @@
   "cimbreo": {
     "definition": "Movimiento de un lado a otro de algo flexible.",
     "synonyms": [
+      "cómo se movía",
       "oscilación"
     ],
     "example": {
@@ -597,8 +598,8 @@
       "text": "Notó el cimbreo de la rama."
     },
     "exampleSynonym": {
-      "word": "oscilación",
-      "text": "Notó la oscilación de la rama."
+      "word": "cómo se movía",
+      "text": "Notó cómo se movía la rama de un lado a otro."
     }
   },
   "cincelado": {
@@ -1024,6 +1025,7 @@
   "desarrugadura": {
     "definition": "Acción de quitar las arrugas de algo.",
     "synonyms": [
+      "quitar las arrugas",
       "desarrugamiento"
     ],
     "example": {
@@ -1031,8 +1033,8 @@
       "text": "Terminó la desarrugadura de la tela."
     },
     "exampleSynonym": {
-      "word": "desarrugamiento",
-      "text": "Terminó el desarrugamiento de la tela."
+      "word": "quitar las arrugas",
+      "text": "Terminó de quitar las arrugas de la tela."
     }
   },
   "desarticular": {
@@ -1066,6 +1068,7 @@
   "desatadura": {
     "definition": "Acción de soltar algo que estaba atado.",
     "synonyms": [
+      "soltar",
       "desatamiento"
     ],
     "example": {
@@ -1073,8 +1076,8 @@
       "text": "Terminó la desatadura de las cuerdas."
     },
     "exampleSynonym": {
-      "word": "desatamiento",
-      "text": "Terminó el desatamiento de las cuerdas."
+      "word": "soltar",
+      "text": "Terminó de soltar las cuerdas."
     }
   },
   "desatento": {
@@ -1164,15 +1167,16 @@
   "descarnadura": {
     "definition": "Acción de separar la carne del hueso.",
     "synonyms": [
+      "separar la carne",
       "descarnamiento"
     ],
     "example": {
       "word": "descarnadura",
-      "text": "Terminó la descarnadura."
+      "text": "Terminó la descarnadura de los huesos."
     },
     "exampleSynonym": {
-      "word": "descarnamiento",
-      "text": "Terminó el descarnamiento."
+      "word": "separar la carne",
+      "text": "Terminó de separar la carne de los huesos."
     }
   },
   "descarriar": {

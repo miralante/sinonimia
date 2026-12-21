@@ -100,6 +100,7 @@
   "amargor": {
     "definition": "Sabor amargo. También puede significar tristeza o disgusto.",
     "synonyms": [
+      "sabor amargo",
       "amargura"
     ],
     "example": {
@@ -107,8 +108,8 @@
       "text": "Notó el amargor del café."
     },
     "exampleSynonym": {
-      "word": "amargura",
-      "text": "Notó la amargura del café."
+      "word": "sabor amargo",
+      "text": "Notó el sabor amargo del café."
     }
   },
   "amarillear": {
@@ -128,6 +129,7 @@
   "amenidad": {
     "definition": "Cualidad de algo agradable o entretenido.",
     "synonyms": [
+      "lo agradable",
       "interés"
     ],
     "example": {
@@ -135,8 +137,8 @@
       "text": "Agradeció la amenidad de la charla."
     },
     "exampleSynonym": {
-      "word": "interés",
-      "text": "Agradeció el interés de la charla."
+      "word": "lo agradable",
+      "text": "Agradeció lo agradable de la charla."
     }
   },
   "ameno": {
@@ -296,6 +298,7 @@
   "apetecer": {
     "definition": "Tener ganas de algo. También se dice de algo que produce ese deseo.",
     "synonyms": [
+      "deseo",
       "desear"
     ],
     "example": {
@@ -303,8 +306,8 @@
       "text": "Puedo comer lo que me apetece."
     },
     "exampleSynonym": {
-      "word": "desear",
-      "text": "Cada cual puede desear algo distinto."
+      "word": "deseo",
+      "text": "Puedo comer lo que deseo."
     }
   },
   "apolineo": {
@@ -548,6 +551,7 @@
   "arremolinar": {
     "definition": "Formar remolinos. También se usa cuando algo se junta sin orden.",
     "synonyms": [
+      "hizo girar",
       "formar remolinos"
     ],
     "example": {
@@ -555,8 +559,8 @@
       "text": "El viento arremolinó el polvo."
     },
     "exampleSynonym": {
-      "word": "formar remolinos",
-      "text": "El viento hizo formar remolinos al polvo."
+      "word": "hizo girar",
+      "text": "El viento hizo girar el polvo en remolinos."
     }
   },
   "arremolinarse": {
@@ -604,6 +608,7 @@
   "ascetismo": {
     "definition": "Forma de vida sencilla que renuncia a ciertos placeres.",
     "synonyms": [
+      "vida de renuncia",
       "vida ascética"
     ],
     "example": {
@@ -611,8 +616,8 @@
       "text": "Estudió el ascetismo religioso."
     },
     "exampleSynonym": {
-      "word": "vida ascética",
-      "text": "Estudió la vida ascética religiosa."
+      "word": "vida de renuncia",
+      "text": "Estudió la vida de renuncia religiosa."
     }
   },
   "aserradizo": {
@@ -1276,6 +1281,7 @@
   "cabildeo": {
     "definition": "Gestiones para influir en las decisiones de una autoridad.",
     "synonyms": [
+      "gestión para buscar apoyos",
       "gestión de apoyos"
     ],
     "example": {
@@ -1283,8 +1289,8 @@
       "text": "Organizó un cabildeo."
     },
     "exampleSynonym": {
-      "word": "gestión de apoyos",
-      "text": "Organizó una gestión de apoyos."
+      "word": "gestión para buscar apoyos",
+      "text": "Organizó una gestión para buscar apoyos."
     }
   },
   "cablero": {
