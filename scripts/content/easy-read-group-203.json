@@ -296,6 +296,7 @@
   "mistela-2": {
     "definition": "Bebida dulce de mosto de uva con alcohol añadido.",
     "synonyms": [
+      "bebida dulce de uva con alcohol",
       "bebida dulce de uva"
     ],
     "example": {
@@ -303,8 +304,8 @@
       "text": "Sirvió una copa de mistela."
     },
     "exampleSynonym": {
-      "word": "bebida dulce de uva",
-      "text": "Sirvió una copa de bebida dulce de uva."
+      "word": "bebida dulce de uva con alcohol",
+      "text": "Sirvió una copa de bebida dulce de uva con alcohol."
     }
   },
   "misterio-2": {
@@ -366,6 +367,7 @@
   "misterio-6": {
     "definition": "Imagen que muestra un episodio de la vida de Cristo.",
     "synonyms": [
+      "imagen",
       "imagen de Cristo"
     ],
     "example": {
@@ -373,8 +375,8 @@
       "text": "La iglesia conserva un misterio del rosario."
     },
     "exampleSynonym": {
-      "word": "imagen de Cristo",
-      "text": "La iglesia conserva una imagen de Cristo."
+      "word": "imagen",
+      "text": "La iglesia conserva una imagen del rosario."
     }
   },
   "misterio-7": {
