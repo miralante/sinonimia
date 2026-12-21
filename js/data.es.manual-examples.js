@@ -1787,3 +1787,39 @@
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"catarral":{"definition":"Que tiene que ver con el catarro."}}))if(m.has(id))Object.assign(m.get(id),v);})();
 
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"condal":{"definition":"Que tiene que ver con un conde o su título."},"conductual":{"definition":"Que tiene que ver con la manera de actuar de alguien."},"congresual":{"definition":"Que tiene que ver con un congreso o una asamblea."},"conjuntival":{"definition":"Que tiene que ver con la capa fina que cubre el ojo."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"diametral":{"definition":"Que tiene que ver con el diámetro."},"discal":{"definition":"Que tiene que ver con los discos entre las vértebras."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"faucal":{"definition":"Que tiene que ver con la parte del fondo de la boca."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"gastrointestinal":{"definition":"Que tiene que ver con el estómago y los intestinos."},"glial":{"definition":"Que tiene que ver con las células que cuidan las neuronas."},"gonadal":{"definition":"Que tiene que ver con las glándulas que producen células sexuales."},"lacrimal":{"definition":"Que tiene que ver con las lágrimas."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"magisterial":{"definition":"Que tiene que ver con la enseñanza o el trabajo de enseñar."},"miccional":{"definition":"Que tiene que ver con orinar."},"mundanal":{"definition":"Que tiene que ver con la vida y sus asuntos."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"omental":{"definition":"Que tiene que ver con el tejido que cubre órganos del abdomen."},"paladial":{"definition":"Que tiene que ver con el paladar, la parte alta de la boca."},"paraestatal":{"definition":"Que tiene que ver con el Estado sin ser parte directa de él."},"podal":{"definition":"Que tiene que ver con el pie."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"predial":{"definition":"Que tiene que ver con una finca o terreno."},"puerperal":{"definition":"Que tiene que ver con el periodo después del parto."},"pupilar":{"definition":"Que tiene que ver con la pupila del ojo."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"silvicola":{"definition":"Que vive en los bosques o tiene que ver con ellos."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"tardomedieval":{"definition":"Que tiene que ver con la última parte de la Edad Media."},"tonal":{"definition":"Que tiene que ver con el tono o la tonalidad musical."},"tonsilar":{"definition":"Que tiene que ver con las amígdalas de la garganta."},"uretral":{"definition":"Que tiene que ver con la uretra, por donde sale la orina."},"urogenital":{"definition":"Que tiene que ver con los órganos urinarios y sexuales."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"fetal":{"definition":"Que tiene que ver con el feto o su desarrollo."},"feudal":{"definition":"Que tiene que ver con los feudos de la Edad Media."},"arquiepiscopal":{"definition":"Que tiene que ver con un arzobispo o su cargo."},"delincuencial":{"definition":"Que tiene que ver con la delincuencia."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"diametral":{"definition":"Que tiene que ver con el diámetro."},"discal":{"definition":"Que tiene que ver con los discos entre las vértebras."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"faucal":{"definition":"Que tiene que ver con la parte del fondo de la boca."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"gastrointestinal":{"definition":"Que tiene que ver con el estómago y los intestinos."},"glial":{"definition":"Que tiene que ver con las células que cuidan las neuronas."},"gonadal":{"definition":"Que tiene que ver con las glándulas que producen células sexuales."},"lacrimal":{"definition":"Que tiene que ver con las lágrimas."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"magisterial":{"definition":"Que tiene que ver con la enseñanza o el trabajo de enseñar."},"miccional":{"definition":"Que tiene que ver con orinar."},"mundanal":{"definition":"Que tiene que ver con la vida y sus asuntos."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"omental":{"definition":"Que tiene que ver con el tejido que cubre órganos del abdomen."},"paladial":{"definition":"Que tiene que ver con el paladar."},"paraestatal":{"definition":"Que tiene que ver con el Estado sin integrarse en él."},"podal":{"definition":"Que tiene que ver con el pie."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"predial":{"definition":"Que tiene que ver con una finca o terreno."},"puerperal":{"definition":"Que tiene que ver con el periodo después del parto."},"pupilar":{"definition":"Que tiene que ver con la pupila del ojo."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"silvicola":{"definition":"Que vive en los bosques o tiene que ver con ellos."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"tardomedieval":{"definition":"Que tiene que ver con la última parte de la Edad Media."},"tonal":{"definition":"Que tiene que ver con el tono o la tonalidad musical."},"tonsilar":{"definition":"Que tiene que ver con las amígdalas de la garganta."},"uretral":{"definition":"Que tiene que ver con la uretra, por donde sale la orina."},"urogenital":{"definition":"Que tiene que ver con los órganos urinarios y sexuales."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"fetal":{"definition":"Que tiene que ver con el feto o su desarrollo."},"feudal":{"definition":"Que tiene que ver con los feudos de la Edad Media."},"arquiepiscopal":{"definition":"Que tiene que ver con un arzobispo o su cargo."},"delincuencial":{"definition":"Que tiene que ver con la delincuencia."}}))if(m.has(id))Object.assign(m.get(id),v);})();
