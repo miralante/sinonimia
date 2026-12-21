@@ -1483,3 +1483,31 @@
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"aquilonal":{"definition":"Que viene del noroeste, como el viento. También describe el frío del norte."},"artetico":{"definition":"Que tiene dolor en las articulaciones. También describe algo relacionado con ellas."}}))if(m.has(id))Object.assign(m.get(id),v);})();
 
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"dogmatico":{"definition":"Que sigue un dogma. También describe a quien cree que sus ideas son indiscutibles."},"tocante-related-to-topic":{"definition":"En «tocante a», significa «sobre» o «en cuanto a»."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"baja-por-maternidad":{"definition":"Permiso laboral por el nacimiento de un hijo."},"baja-por-paternidad":{"definition":"Permiso laboral por el nacimiento de un hijo."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"agotamiento-laboral":{"definition":"Cansancio intenso causado por el estrés del trabajo."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"arbitral":{"definition":"Que tiene que ver con el arbitraje. Se usa para resolver disputas."},"asmatico":{"definition":"Que tiene asma o describe algo causado por ella."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"diabetico":{"definition":"Que tiene diabetes o describe algo relacionado con ella."},"epidural":{"definition":"Que está fuera de la membrana que rodea la médula."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"consular":{"definition":"Que tiene que ver con un cónsul o un consulado."},"crediticio":{"definition":"Que tiene que ver con los créditos y préstamos."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"forense":{"definition":"Que examina pruebas para un caso judicial. También nombra al especialista."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"tributario":{"definition":"Que tiene que ver con los impuestos y otros pagos a la administración."},"catastral":{"definition":"Que tiene que ver con el registro de parcelas y viviendas."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"baja-por-maternidad":{"definition":"Permiso laboral por el nacimiento de un hijo."},"baja-por-paternidad":{"definition":"Permiso laboral por el nacimiento de un hijo."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"agotamiento-laboral":{"definition":"Cansancio intenso causado por el estrés del trabajo."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"arbitral":{"definition":"Que tiene que ver con el arbitraje. Se usa para resolver disputas."},"asmatico":{"definition":"Que tiene asma o describe algo causado por ella."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"diabetico":{"definition":"Que tiene diabetes o describe algo relacionado con ella."},"epidural":{"definition":"Que está fuera de la membrana que rodea la médula."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"consular":{"definition":"Que tiene que ver con un cónsul o un consulado."},"crediticio":{"definition":"Que tiene que ver con los créditos y préstamos."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"forense":{"definition":"Que examina pruebas para un caso judicial. También nombra al especialista."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"tributario":{"definition":"Que tiene que ver con los impuestos y pagos a la administración."},"catastral":{"definition":"Que tiene que ver con el registro de parcelas y viviendas."}}))if(m.has(id))Object.assign(m.get(id),v);})();

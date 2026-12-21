@@ -980,7 +980,7 @@
     }
   },
   "diabetico": {
-    "definition": "Que tiene diabetes o está relacionado con ella.",
+    "definition": "Que tiene diabetes o describe algo relacionado con ella.",
     "synonyms": [
       "relacionado con la diabetes"
     ],
@@ -1246,7 +1246,7 @@
     }
   },
   "epidural": {
-    "definition": "Relacionado con el espacio exterior a la membrana que rodea la médula.",
+    "definition": "Que está fuera de la membrana que rodea la médula.",
     "synonyms": [
       "peridural"
     ],

@@ -266,7 +266,7 @@
     }
   },
   "tributario": {
-    "definition": "Relacionado con los impuestos y otros pagos exigidos por la administración.",
+    "definition": "Que tiene que ver con los impuestos y pagos a la administración.",
     "synonyms": [
       "relativo a los impuestos"
     ],
@@ -504,7 +504,7 @@
     }
   },
   "catastral": {
-    "definition": "Relacionado con el registro de parcelas y viviendas.",
+    "definition": "Que tiene que ver con el registro de parcelas y viviendas.",
     "synonyms": [
       "relativo al catastro"
     ],

@@ -1036,7 +1036,7 @@
     }
   },
   "baja-por-maternidad": {
-    "definition": "Periodo de permiso laboral relacionado con el nacimiento de un hijo.",
+    "definition": "Permiso laboral por el nacimiento de un hijo.",
     "synonyms": [
       "permiso de maternidad"
     ],
@@ -1050,7 +1050,7 @@
     }
   },
   "baja-por-paternidad": {
-    "definition": "Periodo de permiso laboral relacionado con el nacimiento de un hijo.",
+    "definition": "Permiso laboral por el nacimiento de un hijo.",
     "synonyms": [
       "permiso de paternidad"
     ],
