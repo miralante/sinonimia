@@ -153,7 +153,7 @@
 <link rel="stylesheet" href="assets/css/locale-picker.css">
 <link rel="manifest" href="./manifest.json">
 </head>
-<body data-suite-kind="home" data-suite-blocks>
+<body data-suite-kind="home" data-suite-blocks data-suite-screens>
 
 <div class="container">
 <header class="header">
@@ -222,14 +222,14 @@
 
   <nav class="alphabet" data-i18n-aria-label="alphabetLabel" aria-label="Buscar por letra inicial" id="alphabet"></nav>
 
-  <section id="list-view" data-i18n-aria-label="listLabel" aria-label="Lista de palabras">
+  <section id="list-view" data-suite-screen="home" data-i18n-aria-label="listLabel" aria-label="Lista de palabras">
     <ul class="cards" id="word-list"></ul>
     <p class="show-more-line"><button type="button" id="show-more" class="cta-button secondary-button" data-i18n="showMore" hidden>Mostrar más palabras</button></p>
   </section>
 
-  <section id="detail-view" class="detail" hidden data-i18n-aria-label="detailLabel" aria-label="Detalle de la palabra"></section>
+  <section id="detail-view" class="detail" hidden data-suite-screen="detail" data-suite-parent="home" data-i18n-aria-label="detailLabel" aria-label="Detalle de la palabra"></section>
 
-  <section id="game-view" class="detail game" hidden data-i18n-aria-label="gameLabel" aria-label="Juego para practicar las palabras"></section>
+  <section id="game-view" class="detail game" hidden data-suite-screen="game" data-suite-parent="home" data-i18n-aria-label="gameLabel" aria-label="Juego para practicar las palabras"></section>
 
   <div id="no-results" class="no-results" hidden>
     <p data-i18n="noResultsFound">
@@ -246,6 +246,7 @@
   <p class="footer-credits" hidden><button type="button" id="offline-images" class="cta-button secondary-button"></button></p>
 </main>
 
+<div data-suite-flow-block></div>
 <div class="footer">
   <footer data-suite-footer data-suite-base="./" data-suite-portal="https://apptonomia.uk/" data-suite-contact="hello@apptonomia.uk"></footer>
   <div class="footer-message">
