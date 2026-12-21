@@ -7,10 +7,12 @@ const progress = read('scripts/content/easy-read-progress.json');
 const reviewed = new Set(progress.batches.filter(b => b.language === 'es').flatMap(b => b.ids));
 const failures = [];
 let documented = 0;
+let partial = 0;
 for (const [id, entry] of Object.entries(candidates)) {
   if (reviewed.has(id)) failures.push({id, reason: 'Ya figura en un lote revisado'});
   if (!entry.review) continue;
   documented++;
+  if (entry.review.state === 'acepcion_parcial') partial++;
   if (!['contexto_comprobado', 'acepcion_parcial'].includes(entry.review.state) || !entry.review.note?.trim()) {
     failures.push({id, reason: 'Decisión contextual incompleta'});
   }
@@ -18,5 +20,5 @@ for (const [id, entry] of Object.entries(candidates)) {
     failures.push({id, reason: 'Estado de integración incoherente'});
   }
 }
-console.log(JSON.stringify({candidates: Object.keys(candidates).length, documented, failures}, null, 2));
+console.log(JSON.stringify({candidates: Object.keys(candidates).length, documented, partial, contextChecked: documented - partial, failures}, null, 2));
 if (failures.length) process.exitCode = 1;
