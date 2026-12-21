@@ -165,13 +165,13 @@
       "source": "Índice activo: jubete"
     },
     "tocar-la-pampana": {
-      "definition": "Dar una paliza a alguien. Es una forma antigua de decirlo.",
+      "definition": "Dar una paliza a alguien.",
       "synonyms": [
         "dar una paliza"
       ],
-      "example": "El cuento usa «tocar la pámpana».",
-      "exampleSynonym": "El cuento usa «dar una paliza».",
-      "source": "Índice activo: tocar-la-pampana"
+      "example": "El relato usa la frase tocar la pámpana.",
+      "exampleSynonym": "El relato habla de dar una paliza.",
+      "source": "Índice activo: tocar-la-pampana; propuesta parcial pendiente de revisión completa"
     },
     "yihad-lucha-armada-en-contexto-religioso": {
       "definition": "En ciertos contextos, lucha armada por motivos religiosos.",
@@ -217,6 +217,24 @@
       "example": "La novela quiso catapultar al autor a la fama.",
       "exampleSynonym": "La novela quiso impulsar al autor hacia la fama.",
       "source": "Índice activo: catapultar; sentido figurado pendiente de integrar con las demás acepciones"
+    },
+    "cordonazo": {
+      "definition": "Golpe que se da con un cordón.",
+      "synonyms": [
+        "golpe de cordón"
+      ],
+      "example": "El texto menciona un cordonazo.",
+      "exampleSynonym": "El texto menciona un golpe de cordón.",
+      "source": "Índice activo: cordonazo; propuesta parcial pendiente de revisión completa"
+    },
+    "pajarear-hunting": {
+      "definition": "Cazar aves.",
+      "synonyms": [
+        "cazar aves"
+      ],
+      "example": "Salieron a pajarear al campo.",
+      "exampleSynonym": "Salieron a cazar aves al campo.",
+      "source": "Índice activo: pajarear-hunting; propuesta parcial pendiente de revisión completa"
     }
   }
 }
