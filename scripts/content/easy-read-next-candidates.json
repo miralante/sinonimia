@@ -100,6 +100,60 @@
       "example": "El libro describe una guerrilla.",
       "exampleSynonym": "El libro describe un grupo armado irregular.",
       "source": "Índice activo: guerrilla"
+    },
+    "desarme-reduccion-del-armamento-de-un-pais": {
+      "definition": "Reducción de las armas que tiene un país.",
+      "synonyms": [
+        "reducción del armamento"
+      ],
+      "example": "El tratado propone el desarme del país.",
+      "exampleSynonym": "El tratado propone la reducción del armamento del país.",
+      "source": "Índice activo: desarme-reduccion-del-armamento-de-un-pais"
+    },
+    "nebli": {
+      "definition": "Halcón usado antiguamente en la caza con aves.",
+      "synonyms": [
+        "halcón de cetrería"
+      ],
+      "example": "El libro menciona al neblí.",
+      "exampleSynonym": "El libro menciona al halcón de cetrería.",
+      "source": "Índice activo: nebli"
+    },
+    "batida": {
+      "definition": "Caza en grupo en la que se hace salir a los animales.",
+      "synonyms": [
+        "caza en grupo"
+      ],
+      "example": "La batida terminó al anochecer.",
+      "exampleSynonym": "La caza en grupo terminó al anochecer.",
+      "source": "Índice activo: batida"
+    },
+    "raid": {
+      "definition": "Incursión militar breve. Suele hacerse desde el aire.",
+      "synonyms": [
+        "incursión militar"
+      ],
+      "example": "El libro describe el raid.",
+      "exampleSynonym": "El libro describe la incursión militar.",
+      "source": "Índice activo: raid"
+    },
+    "justador": {
+      "definition": "Persona que participa en una justa a caballo.",
+      "synonyms": [
+        "participante en una justa"
+      ],
+      "example": "El justador llegó al torneo.",
+      "exampleSynonym": "El participante en una justa llegó al torneo.",
+      "source": "Índice activo: justador"
+    },
+    "justar": {
+      "definition": "Competir a caballo en una justa.",
+      "synonyms": [
+        "participar en una justa"
+      ],
+      "example": "El noble quiso justar.",
+      "exampleSynonym": "El noble quiso participar en una justa.",
+      "source": "Índice activo: justar"
     }
   }
 }
