@@ -155,8 +155,15 @@ async function main() {
     assert.deepEqual(offlineRequests, [], 'Sin conexión no debe pedirse nada al servidor: ' + offlineRequests.join(', '));
     await page.goto(base + '/#/es/word/' + encodeURIComponent(offlineSpanishEntry.id));
     await page.waitForSelector('#detail-view:not([hidden]) .detail-image', { timeout: 30000 });
+    // The pictogram comes from the image cache: wait until the browser has finished with it
+    // (loaded or failed), then judge it. A single check right after the element appears races
+    // the cache read on a slow runner.
+    await page.waitForFunction(() => {
+      const img = document.querySelector('#detail-view .detail-image');
+      return !!img && img.complete;
+    }, null, { timeout: 30000 });
     assert.ok(await page.locator('#detail-view .detail-image').evaluate((img) =>
-      img.complete && img.naturalWidth > 0), 'Sin conexión el pictograma de la palabra debe verse');
+      img.naturalWidth > 0), 'Sin conexión el pictograma de la palabra debe verse');
 
     // 5. Back online: nothing is downloaded again.
     await context.setOffline(false);
