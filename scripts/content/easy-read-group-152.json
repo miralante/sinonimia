@@ -42,7 +42,7 @@
     }
   },
   "textual": {
-    "definition": "Relacionado con las palabras de un texto.",
+    "definition": "Que tiene que ver con las palabras de un texto.",
     "synonyms": [
       "del texto"
     ],
@@ -168,7 +168,7 @@
     }
   },
   "tipografico": {
-    "definition": "Relacionado con el diseño o la impresión de letras.",
+    "definition": "Que tiene que ver con diseñar o imprimir letras.",
     "synonyms": [
       "de imprenta"
     ],
@@ -560,7 +560,7 @@
     }
   },
   "topografico": {
-    "definition": "Relacionado con la medición y forma del terreno.",
+    "definition": "Que tiene que ver con medir y describir el terreno.",
     "synonyms": [
       "de topografía"
     ],
@@ -630,7 +630,7 @@
     }
   },
   "torico": {
-    "definition": "Relacionado con una superficie geométrica en forma de anillo.",
+    "definition": "Que tiene forma de anillo, como una superficie geométrica.",
     "synonyms": [
       "de un toro geométrico"
     ],
