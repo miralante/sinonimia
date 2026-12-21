@@ -94,7 +94,7 @@
     },
     "exampleSynonym": {
       "word": "pago único",
-      "text": "Solicitó un pago único de su prestación."
+      "text": "Solicitó cobrar su prestación en un pago único."
     }
   },
   "civilizacion-culture-sense": {
@@ -238,8 +238,9 @@
     }
   },
   "fiduciario-adjective-sense": {
-    "definition": "Relacionado con la confianza o la gestión de bienes ajenos.",
+    "definition": "Que se basa en la confianza o la gestión de bienes ajenos.",
     "synonyms": [
+      "basado en la confianza",
       "de confianza"
     ],
     "example": {
@@ -247,8 +248,8 @@
       "text": "Firmó un acuerdo fiduciario."
     },
     "exampleSynonym": {
-      "word": "de confianza",
-      "text": "Firmó un acuerdo de confianza."
+      "word": "basado en la confianza",
+      "text": "Firmó un acuerdo basado en la confianza."
     }
   },
   "subsecretaria-position-sense": {
