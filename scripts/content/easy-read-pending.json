@@ -111,11 +111,11 @@
     },
     {
       "id": "babera",
-      "status": "pendiente"
+      "status": "contexto_comprobado"
     },
     {
       "id": "baberol",
-      "status": "pendiente"
+      "status": "contexto_comprobado"
     },
     {
       "id": "balazo",
@@ -171,7 +171,7 @@
     },
     {
       "id": "barbote",
-      "status": "pendiente"
+      "status": "contexto_comprobado"
     },
     {
       "id": "barreno",
@@ -239,15 +239,15 @@
     },
     {
       "id": "braceral",
-      "status": "pendiente"
+      "status": "contexto_comprobado"
     },
     {
       "id": "bracil",
-      "status": "pendiente"
+      "status": "contexto_comprobado"
     },
     {
       "id": "brazal",
-      "status": "pendiente"
+      "status": "contexto_comprobado"
     },
     {
       "id": "broncha",
@@ -1027,7 +1027,7 @@
     },
     {
       "id": "pinula",
-      "status": "pendiente"
+      "status": "contexto_comprobado"
     },
     {
       "id": "pistolera",

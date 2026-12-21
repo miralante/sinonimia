@@ -473,6 +473,104 @@
         "note": "La definición activa describe una pieza de protección que se llevaba puesta. Se conserva la parte del cuerpo o el material cuando corresponde.",
         "runtime": "pendiente de integrar en un lote de 50"
       }
+    },
+    "babera": {
+      "definition": "Pieza de una armadura que cubría la barbilla.",
+      "synonyms": [
+        "barbote"
+      ],
+      "example": "La babera cubría su barbilla.",
+      "exampleSynonym": "El barbote cubría su barbilla.",
+      "source": "Índice activo: babera",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "Se conserva la zona del cuerpo protegida por la pieza de armadura.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
+    },
+    "baberol": {
+      "definition": "Pieza de una armadura que protegía la parte baja de la cara.",
+      "synonyms": [
+        "babera"
+      ],
+      "example": "El baberol estaba junto al casco.",
+      "exampleSynonym": "La babera estaba junto al casco.",
+      "source": "Índice activo: baberol",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "Se conserva la zona del cuerpo protegida por la pieza de armadura.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
+    },
+    "barbote": {
+      "definition": "Pieza de una armadura que cubría la barbilla.",
+      "synonyms": [
+        "babera"
+      ],
+      "example": "El barbote cubría su barbilla.",
+      "exampleSynonym": "La babera cubría su barbilla.",
+      "source": "Índice activo: barbote",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "Se conserva la zona del cuerpo protegida por la pieza de armadura.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
+    },
+    "brazal": {
+      "definition": "Pieza de una armadura que cubría el brazo.",
+      "synonyms": [
+        "braceral"
+      ],
+      "example": "El brazal formaba parte de la armadura.",
+      "exampleSynonym": "El braceral formaba parte de la armadura.",
+      "source": "Índice activo: brazal",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "Se conserva la zona del cuerpo protegida por la pieza de armadura.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
+    },
+    "braceral": {
+      "definition": "Pieza de una armadura que cubría el brazo.",
+      "synonyms": [
+        "brazal"
+      ],
+      "example": "El braceral formaba parte de la armadura.",
+      "exampleSynonym": "El brazal formaba parte de la armadura.",
+      "source": "Índice activo: braceral",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "Se conserva la zona del cuerpo protegida por la pieza de armadura.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
+    },
+    "bracil": {
+      "definition": "Armadura de varias piezas que cubría el brazo.",
+      "synonyms": [
+        "armadura de brazo"
+      ],
+      "example": "El bracil cubría su brazo.",
+      "exampleSynonym": "La armadura de brazo cubría su brazo.",
+      "source": "Índice activo: bracil",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "Se conserva la zona del cuerpo protegida por la pieza de armadura.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
+    },
+    "pinula": {
+      "definition": "Pieza de un instrumento para mirar en una dirección.",
+      "synonyms": [
+        "dioptra"
+      ],
+      "example": "El técnico miró por la pínula.",
+      "exampleSynonym": "El técnico miró por la dioptra.",
+      "source": "Índice activo: pinula y https://dle.rae.es/p%C3%ADnula",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "El DLE sitúa la pieza en instrumentos de medida. Dioptra es su sinónimo.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     }
   }
 }
