@@ -108,12 +108,13 @@
     },
     "exampleSynonym": {
       "word": "medio oficial",
-      "text": "El periódico era medio oficial del partido."
+      "text": "El periódico era el medio oficial del partido."
     }
   },
   "organologia-music": {
     "definition": "Estudio de los instrumentos musicales y su historia.",
     "synonyms": [
+      "instrumentos musicales",
       "estudio de instrumentos musicales"
     ],
     "example": {
@@ -121,8 +122,8 @@
       "text": "Estudió organología en la universidad."
     },
     "exampleSynonym": {
-      "word": "estudio de instrumentos musicales",
-      "text": "Hizo un estudio de instrumentos musicales en la universidad."
+      "word": "instrumentos musicales",
+      "text": "Estudió los instrumentos musicales en la universidad."
     }
   },
   "orgia-sexual": {
@@ -240,6 +241,7 @@
   "oscilar-values": {
     "definition": "Subir y bajar repetidamente entre ciertos valores.",
     "synonyms": [
+      "subir y bajar",
       "variar"
     ],
     "example": {
@@ -247,8 +249,8 @@
       "text": "La temperatura empezó a oscilar."
     },
     "exampleSynonym": {
-      "word": "variar",
-      "text": "La temperatura empezó a variar."
+      "word": "subir y bajar",
+      "text": "La temperatura empezó a subir y bajar."
     }
   },
   "ostensible-apparent": {
@@ -346,7 +348,7 @@
     },
     "exampleSynonym": {
       "word": "firmar",
-      "text": "Fue a firmar la escritura."
+      "text": "Fue a firmar la escritura ante notario."
     }
   },
   "otrosi-legal": {

@@ -122,7 +122,7 @@
     },
     "exampleSynonym": {
       "word": "movimiento de la negritud",
-      "text": "Estudió el movimiento de la negritud en clase."
+      "text": "Estudió en clase el movimiento de la negritud."
     }
   },
   "neocatolico-2": {
@@ -170,6 +170,7 @@
   "neokantiano-2": {
     "definition": "Persona que sigue las ideas del neokantismo.",
     "synonyms": [
+      "seguía las ideas del neokantismo",
       "seguidor del neokantismo"
     ],
     "example": {
@@ -177,8 +178,8 @@
       "text": "El filósofo era neokantiano."
     },
     "exampleSynonym": {
-      "word": "seguidor del neokantismo",
-      "text": "El filósofo era seguidor del neokantismo."
+      "word": "seguía las ideas del neokantismo",
+      "text": "El filósofo seguía las ideas del neokantismo."
     }
   },
   "neoliberal-2": {
@@ -224,8 +225,9 @@
     }
   },
   "neorrealismo-filosofia": {
-    "definition": "Idea filosófica que considera independiente lo que existe y quien observa.",
+    "definition": "Idea filosófica que considera independiente la realidad de quien observa.",
     "synonyms": [
+      "idea filosófica sobre la realidad",
       "filosofía realista"
     ],
     "example": {
@@ -233,8 +235,8 @@
       "text": "Estudió el neorrealismo filosófico."
     },
     "exampleSynonym": {
-      "word": "filosofía realista",
-      "text": "Estudió la filosofía realista de esa corriente."
+      "word": "idea filosófica sobre la realidad",
+      "text": "Estudió esa idea filosófica sobre la realidad."
     }
   },
   "nepente-mitologia": {
