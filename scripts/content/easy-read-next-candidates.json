@@ -331,6 +331,24 @@
       "example": "El libro trata de la poliorcética.",
       "exampleSynonym": "El libro trata del estudio de los asedios.",
       "source": "Índice activo: poliorcetica; propuesta parcial pendiente de revisión completa"
+    },
+    "hozada": {
+      "definition": "Golpe dado con una hoz.",
+      "synonyms": [
+        "hozazo"
+      ],
+      "example": "Se oyó una hozada en el campo.",
+      "exampleSynonym": "Se oyó un hozazo en el campo.",
+      "source": "Índice activo: hozada; propuesta parcial pendiente de revisión completa"
+    },
+    "pertigo": {
+      "definition": "Vara larga que forma parte de un carro.",
+      "synonyms": [
+        "vara del carro"
+      ],
+      "example": "El pértigo del carro rozaba el suelo.",
+      "exampleSynonym": "La vara del carro rozaba el suelo.",
+      "source": "Índice activo: pertigo; propuesta parcial pendiente de revisión completa"
     }
   }
 }
