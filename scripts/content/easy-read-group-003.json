@@ -308,16 +308,16 @@
   "puber": {
     "definition": "Que ha llegado a la edad de la pubertad.",
     "synonyms": [
-      "adolescente",
-      "que ha madurado sexualmente"
+      "en la pubertad",
+      "adolescente"
     ],
     "example": {
       "word": "púber",
-      "text": "El chico púber recibió información."
+      "text": "El niño púber recibió información."
     },
     "exampleSynonym": {
-      "word": "adolescente",
-      "text": "El adolescente recibió información."
+      "word": "en la pubertad",
+      "text": "El niño en la pubertad recibió información."
     }
   },
   "rasarse": {
@@ -677,7 +677,7 @@
       "text": "El vidrio empezó a transparentar la luz."
     },
     "exampleSynonym": {
-      "word": "dejar pasar la luz",
+      "word": "dejar pasar",
       "text": "El vidrio empezó a dejar pasar la luz."
     }
   },
@@ -810,7 +810,7 @@
     ],
     "example": {
       "word": "unigénito",
-      "text": "El hijo unigénito vivía con sus padres."
+      "text": "El niño unigénito vivía con sus padres."
     },
     "exampleSynonym": {
       "word": "hijo único",
@@ -1252,7 +1252,7 @@
       "text": "Estudiaron una sociedad patrilineal."
     },
     "exampleSynonym": {
-      "word": "por línea paterna",
+      "word": "organizada por línea paterna",
       "text": "Estudiaron una sociedad organizada por línea paterna."
     }
   },

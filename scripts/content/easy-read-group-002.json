@@ -71,17 +71,16 @@
     "definition": "Que pierde cualidades o empeora poco a poco.",
     "synonyms": [
       "que empeora",
-      "que degenera",
-      "deteriorante",
-      "degradante"
+      "degradante",
+      "perjudicial"
     ],
     "example": {
       "word": "degenerante",
-      "text": "Describieron el proceso como degenerante."
+      "text": "El proceso resultó degenerante."
     },
     "exampleSynonym": {
-      "word": "que empeora",
-      "text": "Describieron el proceso como algo que empeora."
+      "word": "perjudicial",
+      "text": "El proceso resultó perjudicial."
     }
   },
   "derrapar": {
@@ -193,11 +192,11 @@
     ],
     "example": {
       "word": "despenadizo",
-      "text": "El camino era despenadizo."
+      "text": "Era un camino despenadizo."
     },
     "exampleSynonym": {
-      "word": "riesgo de caída",
-      "text": "El camino tenía riesgo de caída."
+      "word": "peligroso por su precipicio",
+      "text": "Era un camino peligroso por su precipicio."
     }
   },
   "desposado": {
@@ -294,17 +293,16 @@
   "dieciochavo": {
     "definition": "Una de las dieciocho partes iguales de algo.",
     "synonyms": [
-      "una de dieciocho partes",
-      "dieciochoavo",
-      "un dieciochoavo"
+      "una dieciochoava parte",
+      "dieciochoavo"
     ],
     "example": {
       "word": "dieciochavo",
       "text": "Recibió un dieciochavo del terreno."
     },
     "exampleSynonym": {
-      "word": "una de dieciocho partes",
-      "text": "Recibió una de dieciocho partes del terreno."
+      "word": "una dieciochoava parte",
+      "text": "Recibió una dieciochoava parte del terreno."
     }
   },
   "dielectrico": {
@@ -473,7 +471,7 @@
     ],
     "example": {
       "word": "encluecar",
-      "text": "La gallina empezó a encluecar."
+      "text": "La gallina empezó a encluecar sus huevos."
     },
     "exampleSynonym": {
       "word": "incubar",
@@ -488,7 +486,7 @@
     ],
     "example": {
       "word": "encobar",
-      "text": "La gallina empezó a encobar."
+      "text": "La gallina empezó a encobar sus huevos."
     },
     "exampleSynonym": {
       "word": "incubar",
@@ -675,7 +673,7 @@
       "text": "Estudiaron una célula eucariota."
     },
     "exampleSynonym": {
-      "word": "célula con núcleo",
+      "word": "con núcleo",
       "text": "Estudiaron una célula con núcleo."
     }
   },
@@ -1315,18 +1313,16 @@
   "maleable": {
     "definition": "Que se puede extender en láminas sin romperse.",
     "synonyms": [
-      "se puede laminar",
-      "dúctil (en ciertos contextos)",
-      "laminable",
-      "maleable"
+      "fácil de laminar",
+      "laminable"
     ],
     "example": {
       "word": "maleable",
-      "text": "El cobre maleable se convirtió en una lámina."
+      "text": "El cobre es maleable sin romperse."
     },
     "exampleSynonym": {
-      "word": "se puede laminar",
-      "text": "El cobre se puede laminar sin romperse."
+      "word": "fácil de laminar",
+      "text": "El cobre es fácil de laminar sin romperse."
     }
   },
   "malsonante": {
