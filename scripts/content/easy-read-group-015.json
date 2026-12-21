@@ -350,17 +350,17 @@
     }
   },
   "monosilabico-2": {
-    "definition": "Que tiene palabras de una sola sílaba, dicho de un idioma.",
+    "definition": "Que tiene palabras de una sola sílaba, en su mayoría.",
     "synonyms": [
-      "de palabras de una sílaba"
+      "de palabras de una sílaba en su mayoría"
     ],
     "example": {
       "word": "monosilábico",
       "text": "Era un idioma monosilábico."
     },
     "exampleSynonym": {
-      "word": "de palabras de una sílaba",
-      "text": "Era un idioma de palabras de una sílaba."
+      "word": "de palabras de una sílaba en su mayoría",
+      "text": "Era un idioma de palabras de una sílaba en su mayoría."
     }
   },
   "mortecino-2": {
@@ -532,17 +532,17 @@
     }
   },
   "pando-slow-river": {
-    "definition": "Que corre despacio por terreno llano, dicho de un río.",
+    "definition": "Que corre despacio por terreno llano, como un río.",
     "synonyms": [
-      "de corriente lenta"
+      "de corriente lenta por terreno llano"
     ],
     "example": {
       "word": "pando",
       "text": "Era un río pando."
     },
     "exampleSynonym": {
-      "word": "de corriente lenta",
-      "text": "Era un río de corriente lenta."
+      "word": "de corriente lenta por terreno llano",
+      "text": "Era un río de corriente lenta por terreno llano."
     }
   },
   "parir-2": {

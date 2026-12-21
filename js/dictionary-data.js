@@ -124,8 +124,8 @@ globalThis.SINONIMIA_DICTIONARY_DATA = {
     "es": {
       count: 29468,
       index: [
-        {"file":"js/dict.es.idx.1.js","src":"js/dict.es.idx.1.js?v=1cb066b0e3"},
-        {"file":"js/dict.es.idx.2.js","src":"js/dict.es.idx.2.js?v=9fc830ce94"},
+        {"file":"js/dict.es.idx.1.js","src":"js/dict.es.idx.1.js?v=5fa1c57b40"},
+        {"file":"js/dict.es.idx.2.js","src":"js/dict.es.idx.2.js?v=24f0a7033f"},
       ],
       detail: [
         {"file":"js/dict.es.det.000.js","src":"js/dict.es.det.000.js?v=d439e8fdbc"},
@@ -169,7 +169,7 @@ globalThis.SINONIMIA_DICTIONARY_DATA = {
         {"file":"js/dict.es.det.038.js","src":"js/dict.es.det.038.js?v=b6d91dfd85"},
         {"file":"js/dict.es.det.039.js","src":"js/dict.es.det.039.js?v=3dd9eb4ef7"},
         {"file":"js/dict.es.det.040.js","src":"js/dict.es.det.040.js?v=3ca26c77f1"},
-        {"file":"js/dict.es.det.041.js","src":"js/dict.es.det.041.js?v=76641ca93d"},
+        {"file":"js/dict.es.det.041.js","src":"js/dict.es.det.041.js?v=36d974c7ce"},
         {"file":"js/dict.es.det.042.js","src":"js/dict.es.det.042.js?v=2369e503a5"},
         {"file":"js/dict.es.det.043.js","src":"js/dict.es.det.043.js?v=aa1dbc7483"},
         {"file":"js/dict.es.det.044.js","src":"js/dict.es.det.044.js?v=ff394c983e"},
@@ -186,7 +186,7 @@ globalThis.SINONIMIA_DICTIONARY_DATA = {
         {"file":"js/dict.es.det.055.js","src":"js/dict.es.det.055.js?v=fb4921bffa"},
         {"file":"js/dict.es.det.056.js","src":"js/dict.es.det.056.js?v=fe1cb2051f"},
         {"file":"js/dict.es.det.057.js","src":"js/dict.es.det.057.js?v=3e4544ca64"},
-        {"file":"js/dict.es.det.058.js","src":"js/dict.es.det.058.js?v=1ab08e459c"},
+        {"file":"js/dict.es.det.058.js","src":"js/dict.es.det.058.js?v=029524903d"},
         {"file":"js/dict.es.det.059.js","src":"js/dict.es.det.059.js?v=736ea0cfc5"},
         {"file":"js/dict.es.det.060.js","src":"js/dict.es.det.060.js?v=81db47c236"},
         {"file":"js/dict.es.det.061.js","src":"js/dict.es.det.061.js?v=e074ceae4b"},
