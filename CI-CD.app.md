@@ -1,18 +1,16 @@
 # CI/CD: app-specific facts
 
-Owned by this repository. Not replicated from apptonomia and not checked against the suite canon (`CI-CD.md` is). Holds only what the repository cannot show: dashboard settings and domains.
-
-Every repository uses this shape: the same headings, in the same order. Replace each `<...>`. Write "None." under Notes when there is nothing to add.
+Rendered from the suite template `apptonomia/doc/templates/CI-CD.app.md` with this app's values (`apptonomia/scripts/suite/ci-cd-app-md.js`). Do not edit this copy by hand: change the values in the renderer, or the template for every app. It holds only what the repository cannot show: dashboard settings and domains.
 
 ## Worker
 
 | Item | Value |
 |---|---|
 | Worker name | `sinonimia` (`wrangler.toml`) |
-| Canonical URL | `https://sinonimia.miralante.workers.dev` (no custom domain) |
-| Fallback URL | None. |
-| Custom domain set in | None. The app is served on its workers.dev URL |
+| Canonical URL | `https://sinonimia.apptonomia.uk` |
+| Fallback URL | `https://sinonimia.miralante.workers.dev`, the same Worker on `workers.dev` |
+| Custom domain set in | Cloudflare dashboard, Workers & Pages, the Worker, Custom domains; the custom domain `sinonimia.apptonomia.uk` is attached there |
 
 ## Notes
 
-- The production smoke test (`.github/workflows/smoke-prod.yml`) reads the repository variable `PRODUCTION_URL`. When it is unset, it checks the canonical URL above.
+- The production smoke test uses `PRODUCTION_URL` when set, otherwise `https://sinonimia.apptonomia.uk` (`.github/workflows/smoke-prod.yml`).
