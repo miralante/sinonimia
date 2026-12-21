@@ -111,7 +111,7 @@
       "source": "Índice activo: desarme-reduccion-del-armamento-de-un-pais"
     },
     "nebli": {
-      "definition": "Halcón usado antiguamente en la caza con aves.",
+      "definition": "Halcón usado antiguamente para cazar otras aves.",
       "synonyms": [
         "halcón de cetrería"
       ],
@@ -120,7 +120,7 @@
       "source": "Índice activo: nebli"
     },
     "batida": {
-      "definition": "Caza en grupo en la que se hace salir a los animales.",
+      "definition": "Caza en grupo que hace salir a los animales de su escondite.",
       "synonyms": [
         "caza en grupo"
       ],
@@ -156,7 +156,7 @@
       "source": "Índice activo: justar"
     },
     "jubete": {
-      "definition": "Prenda antigua con relleno que se llevaba debajo de una malla de hierro.",
+      "definition": "Prenda antigua acolchada que se llevaba debajo de una malla de hierro.",
       "synonyms": [
         "jubón acolchado"
       ],
@@ -172,6 +172,15 @@
       "example": "El cuento usa «tocar la pámpana».",
       "exampleSynonym": "El cuento usa «dar una paliza».",
       "source": "Índice activo: tocar-la-pampana"
+    },
+    "yihad-lucha-armada-en-contexto-religioso": {
+      "definition": "En algunas interpretaciones religiosas, lucha armada por la fe.",
+      "synonyms": [
+        "lucha armada"
+      ],
+      "example": "El libro explica ese sentido de yihad.",
+      "exampleSynonym": "El libro explica ese sentido de lucha armada.",
+      "source": "Índice activo: yihad-lucha-armada-en-contexto-religioso"
     }
   }
 }
