@@ -30,6 +30,7 @@
   "incumplidor": {
     "definition": "Que no cumple lo que debe o ha prometido.",
     "synonyms": [
+      "que incumplía sus acuerdos",
       "que incumple"
     ],
     "example": {
@@ -37,8 +38,8 @@
       "text": "Era un cliente incumplidor."
     },
     "exampleSynonym": {
-      "word": "que incumple",
-      "text": "Era un cliente que incumple sus acuerdos."
+      "word": "que incumplía sus acuerdos",
+      "text": "Era un cliente que incumplía sus acuerdos."
     }
   },
   "indefectible": {
@@ -352,15 +353,16 @@
   "localizable": {
     "definition": "Que se puede encontrar o situar.",
     "synonyms": [
+      "que se podía localizar",
       "que se puede localizar"
     ],
     "example": {
       "word": "localizable",
-      "text": "El lugar era localizable."
+      "text": "Era un lugar localizable."
     },
     "exampleSynonym": {
-      "word": "que se puede localizar",
-      "text": "Era un lugar que se puede localizar."
+      "word": "que se podía localizar",
+      "text": "Era un lugar que se podía localizar."
     }
   },
   "malagradecido": {
@@ -422,15 +424,16 @@
   "manchadizo": {
     "definition": "Que se mancha con facilidad.",
     "synonyms": [
+      "que se manchaba fácilmente",
       "que se mancha"
     ],
     "example": {
       "word": "manchadiza",
-      "text": "Es una tela manchadiza."
+      "text": "Era una tela manchadiza."
     },
     "exampleSynonym": {
-      "word": "que se mancha",
-      "text": "Es una tela que se mancha fácilmente."
+      "word": "que se manchaba fácilmente",
+      "text": "Era una tela que se manchaba fácilmente."
     }
   },
   "memorioso": {
@@ -758,15 +761,16 @@
   "atraible": {
     "definition": "Que se puede atraer hacia un lugar.",
     "synonyms": [
+      "que se podía atraer",
       "que se puede atraer"
     ],
     "example": {
       "word": "atraíble",
-      "text": "El objeto era atraíble."
+      "text": "Era un objeto atraíble."
     },
     "exampleSynonym": {
-      "word": "que se puede atraer",
-      "text": "Era un objeto que se puede atraer."
+      "word": "que se podía atraer",
+      "text": "Era un objeto que se podía atraer."
     }
   },
   "autorregulable": {
@@ -786,29 +790,31 @@
   "basculante": {
     "definition": "Que puede inclinarse alrededor de un eje.",
     "synonyms": [
+      "que se podía inclinar",
       "que se inclina"
     ],
     "example": {
       "word": "basculante",
-      "text": "La mesa era basculante."
+      "text": "Era una mesa basculante."
     },
     "exampleSynonym": {
-      "word": "que se inclina",
-      "text": "La mesa era de las que se inclinan."
+      "word": "que se podía inclinar",
+      "text": "Era una mesa que se podía inclinar."
     }
   },
   "biodegradable": {
     "definition": "Que los seres vivos pueden descomponer naturalmente.",
     "synonyms": [
+      "que se descomponía naturalmente",
       "que se descompone"
     ],
     "example": {
       "word": "biodegradable",
-      "text": "El envase es biodegradable."
+      "text": "Era un envase biodegradable."
     },
     "exampleSynonym": {
-      "word": "que se descompone",
-      "text": "Es un envase que se descompone naturalmente."
+      "word": "que se descomponía naturalmente",
+      "text": "Era un envase que se descomponía naturalmente."
     }
   },
   "calificable": {
@@ -842,29 +848,31 @@
   "conjugable": {
     "definition": "Que puede cambiar de forma según la persona y el tiempo.",
     "synonyms": [
+      "que podía cambiar de forma",
       "que puede cambiar"
     ],
     "example": {
       "word": "conjugable",
-      "text": "El verbo es conjugable."
+      "text": "Era un verbo conjugable."
     },
     "exampleSynonym": {
-      "word": "que puede cambiar",
-      "text": "Es un verbo que puede cambiar de forma."
+      "word": "que podía cambiar de forma",
+      "text": "Era un verbo que podía cambiar de forma."
     }
   },
   "contrastable": {
     "definition": "Que se puede comparar con otra cosa para comprobar diferencias.",
     "synonyms": [
+      "comparable con otra",
       "comparable"
     ],
     "example": {
       "word": "contrastable",
-      "text": "La cifra era contrastable."
+      "text": "Era una cifra contrastable."
     },
     "exampleSynonym": {
-      "word": "comparable",
-      "text": "La cifra era comparable con otra."
+      "word": "comparable con otra",
+      "text": "Era una cifra comparable con otra."
     }
   },
   "cotizable": {
@@ -884,15 +892,16 @@
   "cristalizable": {
     "definition": "Que puede convertirse en cristales.",
     "synonyms": [
+      "que podía formar cristales",
       "que forma cristales"
     ],
     "example": {
       "word": "cristalizable",
-      "text": "El azúcar era cristalizable."
+      "text": "Era un azúcar cristalizable."
     },
     "exampleSynonym": {
-      "word": "que forma cristales",
-      "text": "Era un azúcar que forma cristales."
+      "word": "que podía formar cristales",
+      "text": "Era un azúcar que podía formar cristales."
     }
   },
   "cuantificable": {
@@ -912,15 +921,16 @@
   "delegable": {
     "definition": "Que se puede encargar a otra persona.",
     "synonyms": [
+      "que se podía encargar a otros",
       "que se puede encargar"
     ],
     "example": {
       "word": "delegable",
-      "text": "La tarea era delegable."
+      "text": "Era una tarea delegable."
     },
     "exampleSynonym": {
-      "word": "que se puede encargar",
-      "text": "Era una tarea que se puede encargar a otros."
+      "word": "que se podía encargar a otros",
+      "text": "Era una tarea que se podía encargar a otros."
     }
   },
   "desaconsejable": {
@@ -940,15 +950,16 @@
   "deslizable": {
     "definition": "Que puede moverse sobre una superficie al deslizarse.",
     "synonyms": [
+      "que se podía deslizar",
       "que se desliza"
     ],
     "example": {
       "word": "deslizable",
-      "text": "La puerta era deslizable."
+      "text": "Era una puerta deslizable."
     },
     "exampleSynonym": {
-      "word": "que se desliza",
-      "text": "Era una puerta que se desliza."
+      "word": "que se podía deslizar",
+      "text": "Era una puerta que se podía deslizar."
     }
   },
   "discernible": {
@@ -968,15 +979,16 @@
   "discordante": {
     "definition": "Que no concuerda con otra cosa.",
     "synonyms": [
+      "que no concordaba",
       "que no concuerda"
     ],
     "example": {
       "word": "discordante",
-      "text": "El dato era discordante."
+      "text": "Era un dato discordante."
     },
     "exampleSynonym": {
-      "word": "que no concuerda",
-      "text": "Era un dato que no concuerda con los demás."
+      "word": "que no concordaba",
+      "text": "Era un dato que no concordaba con los demás."
     }
   },
   "dispensable": {
@@ -1010,43 +1022,46 @@
   "domesticable": {
     "definition": "Que puede acostumbrarse a vivir bajo cuidado humano.",
     "synonyms": [
+      "que se podía domesticar",
       "que se puede domesticar"
     ],
     "example": {
       "word": "domesticable",
-      "text": "El animal era domesticable."
+      "text": "Era un animal domesticable."
     },
     "exampleSynonym": {
-      "word": "que se puede domesticar",
-      "text": "Era un animal que se puede domesticar."
+      "word": "que se podía domesticar",
+      "text": "Era un animal que se podía domesticar."
     }
   },
   "escalable": {
     "definition": "Que puede ampliarse o reducirse manteniendo su funcionamiento.",
     "synonyms": [
+      "que podía crecer",
       "que puede crecer"
     ],
     "example": {
       "word": "escalable",
-      "text": "El sistema era escalable."
+      "text": "Era un sistema escalable."
     },
     "exampleSynonym": {
-      "word": "que puede crecer",
-      "text": "Era un sistema que puede crecer."
+      "word": "que podía crecer",
+      "text": "Era un sistema que podía crecer."
     }
   },
   "exportable": {
     "definition": "Que se puede vender o enviar a otro país.",
     "synonyms": [
+      "que se podía exportar",
       "que se puede exportar"
     ],
     "example": {
       "word": "exportable",
-      "text": "El producto era exportable."
+      "text": "Era un producto exportable."
     },
     "exampleSynonym": {
-      "word": "que se puede exportar",
-      "text": "Era un producto que se puede exportar."
+      "word": "que se podía exportar",
+      "text": "Era un producto que se podía exportar."
     }
   },
   "extensible": {
@@ -1066,29 +1081,31 @@
   "fermentable": {
     "definition": "Que puede pasar por un proceso de fermentación.",
     "synonyms": [
+      "que podía fermentar",
       "que puede fermentar"
     ],
     "example": {
       "word": "fermentable",
-      "text": "El líquido era fermentable."
+      "text": "Era un líquido fermentable."
     },
     "exampleSynonym": {
-      "word": "que puede fermentar",
-      "text": "Era un líquido que puede fermentar."
+      "word": "que podía fermentar",
+      "text": "Era un líquido que podía fermentar."
     }
   },
   "impotable": {
     "definition": "Que no se puede beber.",
     "synonyms": [
+      "que no se podía beber",
       "no bebible"
     ],
     "example": {
       "word": "impotable",
-      "text": "El agua era impotable."
+      "text": "Era agua impotable."
     },
     "exampleSynonym": {
-      "word": "no bebible",
-      "text": "Era agua no bebible."
+      "word": "que no se podía beber",
+      "text": "Era agua que no se podía beber."
     }
   },
   "indefinible": {

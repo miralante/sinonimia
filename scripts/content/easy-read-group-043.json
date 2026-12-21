@@ -142,6 +142,7 @@
   "soporifero": {
     "definition": "Que produce sueño.",
     "synonyms": [
+      "que daba sueño",
       "daba sueño"
     ],
     "example": {
@@ -149,7 +150,7 @@
       "text": "Era un relato soporífero."
     },
     "exampleSynonym": {
-      "word": "daba sueño",
+      "word": "que daba sueño",
       "text": "Era un relato que daba sueño."
     }
   },
@@ -408,6 +409,7 @@
   "inconsciente": {
     "definition": "Que no se da cuenta de algo o de sus consecuencias.",
     "synonyms": [
+      "no se daba cuenta",
       "despistado"
     ],
     "example": {
@@ -415,8 +417,8 @@
       "text": "Era inconsciente del riesgo."
     },
     "exampleSynonym": {
-      "word": "despistado",
-      "text": "Estaba despistado respecto al riesgo."
+      "word": "no se daba cuenta",
+      "text": "No se daba cuenta del riesgo."
     }
   },
   "inconsistente": {
@@ -520,6 +522,7 @@
   "indiferente": {
     "definition": "Que no muestra interés ni preocupación.",
     "synonyms": [
+      "sin interés",
       "apático"
     ],
     "example": {
@@ -527,8 +530,8 @@
       "text": "Se mostró indiferente al asunto."
     },
     "exampleSynonym": {
-      "word": "apático",
-      "text": "Se mostró apático ante el asunto."
+      "word": "sin interés",
+      "text": "Se mostró sin interés por el asunto."
     }
   },
   "indistinto": {
@@ -772,15 +775,16 @@
   "irreparable": {
     "definition": "Que no se puede arreglar.",
     "synonyms": [
+      "sin arreglo",
       "no tenía arreglo"
     ],
     "example": {
       "word": "irreparable",
-      "text": "El daño era irreparable."
+      "text": "Era un daño irreparable."
     },
     "exampleSynonym": {
-      "word": "no tenía arreglo",
-      "text": "El daño no tenía arreglo."
+      "word": "sin arreglo",
+      "text": "Era un daño sin arreglo."
     }
   },
   "irresistible": {
@@ -1164,29 +1168,31 @@
   "trasplantable": {
     "definition": "Que puede plantarse de nuevo en otro lugar.",
     "synonyms": [
+      "que se podía trasplantar",
       "se podía trasplantar"
     ],
     "example": {
       "word": "trasplantable",
-      "text": "El árbol era trasplantable."
+      "text": "Era un árbol trasplantable."
     },
     "exampleSynonym": {
-      "word": "se podía trasplantar",
-      "text": "El árbol se podía trasplantar."
+      "word": "que se podía trasplantar",
+      "text": "Era un árbol que se podía trasplantar."
     }
   },
   "triturable": {
     "definition": "Que puede reducirse a trozos pequeños o polvo.",
     "synonyms": [
+      "que se podía triturar",
       "se podía triturar"
     ],
     "example": {
       "word": "triturable",
-      "text": "El material era triturable."
+      "text": "Era un material triturable."
     },
     "exampleSynonym": {
-      "word": "se podía triturar",
-      "text": "El material se podía triturar."
+      "word": "que se podía triturar",
+      "text": "Era un material que se podía triturar."
     }
   },
   "unidireccional": {
@@ -1374,15 +1380,16 @@
   "curable": {
     "definition": "Que puede sanar con tratamiento.",
     "synonyms": [
+      "que se podía curar",
       "se podía curar"
     ],
     "example": {
       "word": "curable",
-      "text": "La enfermedad era curable."
+      "text": "Era una enfermedad curable."
     },
     "exampleSynonym": {
-      "word": "se podía curar",
-      "text": "La enfermedad se podía curar."
+      "word": "que se podía curar",
+      "text": "Era una enfermedad que se podía curar."
     }
   },
   "desacorde": {

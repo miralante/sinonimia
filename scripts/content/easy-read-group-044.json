@@ -58,15 +58,16 @@
   "fotodegradable": {
     "definition": "Que se descompone al recibir luz.",
     "synonyms": [
+      "que se descomponía con la luz",
       "que se descompone con la luz"
     ],
     "example": {
       "word": "fotodegradable",
-      "text": "El material era fotodegradable."
+      "text": "Era un material fotodegradable."
     },
     "exampleSynonym": {
-      "word": "que se descompone con la luz",
-      "text": "El material es uno que se descompone con la luz."
+      "word": "que se descomponía con la luz",
+      "text": "Era un material que se descomponía con la luz."
     }
   },
   "hidrosoluble": {
@@ -100,15 +101,16 @@
   "indemostrable": {
     "definition": "Que no se puede demostrar.",
     "synonyms": [
+      "que no se podía demostrar",
       "que no se puede demostrar"
     ],
     "example": {
       "word": "indemostrable",
-      "text": "La idea era indemostrable."
+      "text": "Era una idea indemostrable."
     },
     "exampleSynonym": {
-      "word": "que no se puede demostrar",
-      "text": "Era una idea que no se puede demostrar."
+      "word": "que no se podía demostrar",
+      "text": "Era una idea que no se podía demostrar."
     }
   },
   "indeterminable": {
@@ -156,15 +158,16 @@
   "innavegable": {
     "definition": "Que no permite navegar con seguridad.",
     "synonyms": [
+      "por el que no se podía navegar",
       "no apto para navegar"
     ],
     "example": {
       "word": "innavegable",
-      "text": "El río estaba innavegable."
+      "text": "Era un río innavegable."
     },
     "exampleSynonym": {
-      "word": "no apto para navegar",
-      "text": "El río resultó no apto para navegar."
+      "word": "por el que no se podía navegar",
+      "text": "Era un río por el que no se podía navegar."
     }
   },
   "inobservable": {
@@ -464,6 +467,7 @@
   "silbante": {
     "definition": "Que produce un sonido parecido a un silbido.",
     "synonyms": [
+      "que silbaba",
       "que silba"
     ],
     "example": {
@@ -471,7 +475,7 @@
       "text": "Se oyó un viento silbante."
     },
     "exampleSynonym": {
-      "word": "que silba",
+      "word": "que silbaba",
       "text": "Se oyó un viento que silbaba."
     }
   },
@@ -1010,15 +1014,16 @@
   "hipertiroideo": {
     "definition": "Que tiene exceso de actividad de la tiroides.",
     "synonyms": [
+      "con hipertiroidismo",
       "tenía hipertiroidismo"
     ],
     "example": {
       "word": "hipertiroideo",
-      "text": "El paciente era hipertiroideo."
+      "text": "Era un paciente hipertiroideo."
     },
     "exampleSynonym": {
-      "word": "tenía hipertiroidismo",
-      "text": "El paciente tenía hipertiroidismo."
+      "word": "con hipertiroidismo",
+      "text": "Era un paciente con hipertiroidismo."
     }
   },
   "indeliberado": {
@@ -1364,11 +1369,11 @@
     ],
     "example": {
       "word": "hipermétrope",
-      "text": "El paciente era hipermétrope."
+      "text": "Era un paciente hipermétrope."
     },
     "exampleSynonym": {
       "word": "con hipermetropía",
-      "text": "El paciente estaba con hipermetropía."
+      "text": "Era un paciente con hipermetropía."
     }
   },
   "incomprensivo": {

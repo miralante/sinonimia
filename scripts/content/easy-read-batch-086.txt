@@ -3,7 +3,7 @@ intocable|Que no se debe o no se puede tocar.|inaccesible|El objeto era intocabl
 intranquilo|Que no logra estar quieto o tranquilo.|inquieto|Permaneció intranquilo toda la tarde.|Permaneció inquieto toda la tarde.
 intuitivo|Que se comprende sin razonar de forma consciente.|instintivo|Fue un juicio intuitivo.|Fue un juicio instintivo.
 irreal|Que no existe en la realidad.|imaginario|El paisaje parecía irreal.|El paisaje parecía imaginario.
-irreparable|Que no se puede arreglar.|no tenía arreglo|El daño era irreparable.|El daño no tenía arreglo.
+irreparable|Que no se puede arreglar.|sin arreglo|Era un daño irreparable.|Era un daño sin arreglo.
 irresistible|Que no se puede resistir.|irrefrenable|Sintió una risa irresistible.|Sintió una risa irrefrenable.
 irreversible|Que no permite volver al estado anterior.|definitivo|El cambio era irreversible.|El cambio era definitivo.
 lucido|Que tiene buen aspecto o destaca por su elegancia.|elegante|Llevaba un traje lúcido.|Llevaba un traje elegante.
@@ -31,8 +31,8 @@ subsanable|Que se puede corregir.|corregible|El error era subsanable.|El error e
 tambaleante|Que se mueve sin estabilidad.|inestable|Se levantó con paso tambaleante.|Se levantó con paso inestable.
 traqueal|Que se relaciona con la tráquea.|de la tráquea|Describió el conducto traqueal.|Describió el conducto de la tráquea.
 trasmutable|Que puede transformarse en otra cosa.|transformable|El material era trasmutable.|El material era transformable.
-trasplantable|Que puede plantarse de nuevo en otro lugar.|se podía trasplantar|El árbol era trasplantable.|El árbol se podía trasplantar.
-triturable|Que puede reducirse a trozos pequeños o polvo.|se podía triturar|El material era triturable.|El material se podía triturar.
+trasplantable|Que puede plantarse de nuevo en otro lugar.|que se podía trasplantar|Era un árbol trasplantable.|Era un árbol que se podía trasplantar.
+triturable|Que puede reducirse a trozos pequeños o polvo.|que se podía triturar|Era un material triturable.|Era un material que se podía triturar.
 unidireccional|Que funciona en una sola dirección.|de sentido único|Era una vía unidireccional.|Era una vía de sentido único.
 volatilizable|Que puede convertirse en vapor con facilidad.|evaporable|La sustancia era volatilizable.|La sustancia era evaporable.
 impredecible|Que no se puede prever con seguridad.|imprevisible|El resultado era impredecible.|El resultado era imprevisible.
@@ -46,5 +46,5 @@ confluente|Que se une con otra cosa.|convergente|Eran dos ríos confluentes.|Era
 conmutable|Que puede cambiarse por algo equivalente.|intercambiable|El título era conmutable.|El título era intercambiable.
 corrompible|Que puede deteriorarse o actuar mal por soborno.|corruptible|Lo creían corrompible.|Lo creían corruptible.
 corrosible|Que puede deteriorarse por una reacción química.|corroíble|El metal era corrosible.|El metal era corroíble.
-curable|Que puede sanar con tratamiento.|se podía curar|La enfermedad era curable.|La enfermedad se podía curar.
+curable|Que puede sanar con tratamiento.|que se podía curar|Era una enfermedad curable.|Era una enfermedad que se podía curar.
 desacorde|Que no combina o no está de acuerdo con otra cosa.|discordante|Era un tono desacorde.|Era un tono discordante.
