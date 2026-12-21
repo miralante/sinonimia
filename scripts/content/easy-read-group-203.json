@@ -996,17 +996,17 @@
     }
   },
   "mohina-4": {
-    "definition": "Dicho de un caballo o una vaca con hocico casi negro.",
+    "definition": "Dicho de un caballo o una vaca, tiene el hocico casi negro.",
     "synonyms": [
-      "de hocico oscuro"
+      "de hocico casi negro"
     ],
     "example": {
       "word": "mohína",
       "text": "La vaca era mohína."
     },
     "exampleSynonym": {
-      "word": "de hocico oscuro",
-      "text": "La vaca era de hocico oscuro."
+      "word": "de hocico casi negro",
+      "text": "La vaca era de hocico casi negro."
     }
   },
   "mohina-5": {

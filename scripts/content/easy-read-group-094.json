@@ -182,17 +182,17 @@
     }
   },
   "atabanado": {
-    "definition": "Dicho de un caballo, de pelo oscuro con manchas blancas.",
+    "definition": "Dicho de un caballo, tiene pelo oscuro con manchas blancas.",
     "synonyms": [
-      "oscuro con manchas blancas"
+      "de pelo oscuro con manchas blancas"
     ],
     "example": {
       "word": "atabanado",
       "text": "El caballo era atabanado."
     },
     "exampleSynonym": {
-      "word": "oscuro con manchas blancas",
-      "text": "El caballo era oscuro con manchas blancas."
+      "word": "de pelo oscuro con manchas blancas",
+      "text": "El caballo era de pelo oscuro con manchas blancas."
     }
   },
   "atabladera": {

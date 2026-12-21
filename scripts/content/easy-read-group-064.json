@@ -911,17 +911,17 @@
     }
   },
   "denticonejuno": {
-    "definition": "Dicho de un caballo, que tiene dientes pequeños, blancos e iguales.",
+    "definition": "Dicho de un caballo, tiene dientes pequeños, blancos e iguales.",
     "synonyms": [
-      "de dientes pequeños"
+      "de dientes pequeños, blancos e iguales"
     ],
     "example": {
       "word": "denticonejuno",
       "text": "Era un caballo denticonejuno."
     },
     "exampleSynonym": {
-      "word": "de dientes pequeños",
-      "text": "Era un caballo de dientes pequeños."
+      "word": "de dientes pequeños, blancos e iguales",
+      "text": "Era un caballo de dientes pequeños, blancos e iguales."
     }
   },
   "depredar": {
