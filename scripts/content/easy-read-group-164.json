@@ -672,7 +672,7 @@
     }
   },
   "empresarial": {
-    "definition": "Relacionado con una empresa o con las empresas en general.",
+    "definition": "Que tiene que ver con una empresa o varias empresas.",
     "synonyms": [
       "de empresa"
     ],
@@ -1162,7 +1162,7 @@
     }
   },
   "escenico": {
-    "definition": "Relacionado con el teatro o con lo que ocurre en escena.",
+    "definition": "Que tiene que ver con el teatro o la escena.",
     "synonyms": [
       "teatral"
     ],

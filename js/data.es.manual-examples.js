@@ -1715,3 +1715,39 @@
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"hidrologico":{"definition":"Que estudia las aguas o tiene que ver con su estudio."},"histologico":{"definition":"Que tiene que ver con el estudio de los tejidos corporales."}}))if(m.has(id))Object.assign(m.get(id),v);})();
 
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"traumatologico":{"definition":"Que tiene que ver con tratar lesiones de huesos y articulaciones."},"uvular":{"definition":"Que tiene que ver con la úvula, al fondo de la boca."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"volitivo":{"definition":"Que tiene que ver con la voluntad o la capacidad de decidir."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"astronomico":{"definition":"Que tiene que ver con el estudio de los astros."},"atletico":{"definition":"Que tiene que ver con el atletismo o sus ejercicios."},"biliar":{"definition":"Que tiene que ver con la bilis, un líquido que ayuda a digerir grasas."},"biologico":{"definition":"Que tiene que ver con el estudio de los seres vivos."},"celular":{"definition":"Que tiene que ver con las células de los seres vivos."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"corporal":{"definition":"Que tiene que ver con el cuerpo."},"diplomatico":{"definition":"Que tiene que ver con las relaciones oficiales entre países."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"empresarial":{"definition":"Que tiene que ver con una empresa o varias empresas."},"escenico":{"definition":"Que tiene que ver con el teatro o lo que ocurre en escena."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"estelar":{"definition":"Que tiene que ver con las estrellas."},"femoral":{"definition":"Que tiene que ver con el fémur, el hueso del muslo."},"festivo":{"definition":"Que tiene que ver con una fiesta o celebración."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"gastrico":{"definition":"Que tiene que ver con el estómago."},"hipnotico":{"definition":"Que tiene que ver con la hipnosis."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"informatico":{"definition":"Que tiene que ver con las computadoras y el tratamiento de datos."},"institucional":{"definition":"Que tiene que ver con una institución o su funcionamiento."},"intelectual":{"definition":"Que tiene que ver con el pensamiento y la comprensión."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"magico":{"definition":"Que tiene que ver con la magia."},"marital":{"definition":"Que tiene que ver con el matrimonio."},"materno":{"definition":"Que tiene que ver con la madre."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"mediatico":{"definition":"Que tiene que ver con los medios de comunicación."},"mercantil":{"definition":"Que tiene que ver con el comercio o los negocios."},"mural":{"definition":"Que está en un muro o una pared."},"neural":{"definition":"Que tiene que ver con las neuronas y el sistema nervioso."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"volitivo":{"definition":"Que tiene que ver con la voluntad o la capacidad de decidir."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"astronomico":{"definition":"Que tiene que ver con el estudio de los astros."},"atletico":{"definition":"Que tiene que ver con el atletismo o sus ejercicios."},"biliar":{"definition":"Que tiene que ver con la bilis."},"biologico":{"definition":"Que tiene que ver con el estudio de los seres vivos."},"celular":{"definition":"Que tiene que ver con las células de los seres vivos."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"corporal":{"definition":"Que tiene que ver con el cuerpo."},"diplomatico":{"definition":"Que tiene que ver con las relaciones oficiales entre países."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"empresarial":{"definition":"Que tiene que ver con una empresa o varias empresas."},"escenico":{"definition":"Que tiene que ver con el teatro o la escena."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"estelar":{"definition":"Que tiene que ver con las estrellas."},"femoral":{"definition":"Que tiene que ver con el fémur, el hueso del muslo."},"festivo":{"definition":"Que tiene que ver con una fiesta o celebración."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"gastrico":{"definition":"Que tiene que ver con el estómago."},"hipnotico":{"definition":"Que tiene que ver con la hipnosis."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"informatico":{"definition":"Que tiene que ver con las computadoras y el tratamiento de datos."},"institucional":{"definition":"Que tiene que ver con una institución o su funcionamiento."},"intelectual":{"definition":"Que tiene que ver con el pensamiento y la comprensión."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"magico":{"definition":"Que tiene que ver con la magia."},"marital":{"definition":"Que tiene que ver con el matrimonio."},"materno":{"definition":"Que tiene que ver con la madre."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"mediatico":{"definition":"Que tiene que ver con los medios de comunicación."},"mercantil":{"definition":"Que tiene que ver con el comercio o los negocios."},"mural":{"definition":"Que está en un muro o una pared."},"neural":{"definition":"Que tiene que ver con las neuronas y el sistema nervioso."}}))if(m.has(id))Object.assign(m.get(id),v);})();
