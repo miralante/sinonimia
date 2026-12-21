@@ -44,6 +44,7 @@
   "extensor": {
     "definition": "Que hace que algo se alargue o se abra.",
     "synonyms": [
+      "que extendía",
       "que extiende"
     ],
     "example": {
@@ -51,8 +52,8 @@
       "text": "Era un músculo extensor."
     },
     "exampleSynonym": {
-      "word": "que extiende",
-      "text": "Era un músculo que extiende el brazo."
+      "word": "que extendía",
+      "text": "Era un músculo que extendía el brazo."
     }
   },
   "extramatrimonial": {
@@ -422,6 +423,7 @@
   "flexor": {
     "definition": "Que dobla una parte del cuerpo.",
     "synonyms": [
+      "que doblaba",
       "que permite doblar"
     ],
     "example": {
@@ -429,8 +431,8 @@
       "text": "Era un músculo flexor."
     },
     "exampleSynonym": {
-      "word": "que permite doblar",
-      "text": "Era un músculo que permite doblar el brazo."
+      "word": "que doblaba",
+      "text": "Era un músculo que doblaba el brazo."
     }
   },
   "fogoso": {
@@ -492,6 +494,7 @@
   "fotovoltaico": {
     "definition": "Que transforma la luz en electricidad.",
     "synonyms": [
+      "que transformaba la luz",
       "que transforma la luz"
     ],
     "example": {
@@ -499,8 +502,8 @@
       "text": "Era un panel fotovoltaico."
     },
     "exampleSynonym": {
-      "word": "que transforma la luz",
-      "text": "Era un panel que transforma la luz en electricidad."
+      "word": "que transformaba la luz",
+      "text": "Era un panel que transformaba la luz en electricidad."
     }
   },
   "francofobo": {
@@ -1220,6 +1223,7 @@
   "incitante": {
     "definition": "Que anima a alguien a actuar.",
     "synonyms": [
+      "que animaba a actuar",
       "que incita"
     ],
     "example": {
@@ -1227,8 +1231,8 @@
       "text": "Era un mensaje incitante."
     },
     "exampleSynonym": {
-      "word": "que incita",
-      "text": "Era un mensaje que incita a actuar."
+      "word": "que animaba a actuar",
+      "text": "Era un mensaje que animaba a actuar."
     }
   },
   "incivil": {
@@ -1388,6 +1392,7 @@
   "ingenito": {
     "definition": "Que forma parte de alguien desde que nace.",
     "synonyms": [
+      "presente desde el nacimiento",
       "desde el nacimiento"
     ],
     "example": {
@@ -1395,7 +1400,7 @@
       "text": "Era una capacidad ingénita."
     },
     "exampleSynonym": {
-      "word": "desde el nacimiento",
+      "word": "presente desde el nacimiento",
       "text": "Era una capacidad presente desde el nacimiento."
     }
   }

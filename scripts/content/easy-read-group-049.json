@@ -16,15 +16,16 @@
   "cerrador": {
     "definition": "Que cierra algo. También es la pieza que permite cerrarlo.",
     "synonyms": [
+      "que cierra puertas",
       "que cierra"
     ],
     "example": {
       "word": "cerrador",
-      "text": "Era un dispositivo cerrador."
+      "text": "Era un dispositivo cerrador de puertas."
     },
     "exampleSynonym": {
-      "word": "que cierra",
-      "text": "Era un dispositivo que cierra la puerta."
+      "word": "que cierra puertas",
+      "text": "Era un dispositivo que cierra puertas."
     }
   },
   "chapurreo": {
@@ -268,6 +269,7 @@
   "clueco": {
     "definition": "Que está empollando huevos, como algunas aves.",
     "synonyms": [
+      "dispuesta a empollar",
       "que empolla"
     ],
     "example": {
@@ -275,8 +277,8 @@
       "text": "La gallina estaba clueca."
     },
     "exampleSynonym": {
-      "word": "que empolla",
-      "text": "Era una gallina que empolla."
+      "word": "dispuesta a empollar",
+      "text": "La gallina estaba dispuesta a empollar."
     }
   },
   "coactivo": {
@@ -674,6 +676,7 @@
   "condenador": {
     "definition": "Que critica o desaprueba algo. También nombra a quien lo hace.",
     "synonyms": [
+      "que desaprobaba",
       "crítico"
     ],
     "example": {
@@ -681,8 +684,8 @@
       "text": "Era un crítico condenador."
     },
     "exampleSynonym": {
-      "word": "crítico",
-      "text": "Era un crítico que desaprueba esa conducta."
+      "word": "que desaprobaba",
+      "text": "Era un crítico que desaprobaba la conducta."
     }
   },
   "condicionado": {
@@ -772,6 +775,7 @@
   "confirmador": {
     "definition": "Que confirma algo.",
     "synonyms": [
+      "que confirmaba",
       "que confirma"
     ],
     "example": {
@@ -779,8 +783,8 @@
       "text": "Era un mensaje confirmador."
     },
     "exampleSynonym": {
-      "word": "que confirma",
-      "text": "Era un mensaje que confirma la reserva."
+      "word": "que confirmaba",
+      "text": "Era un mensaje que confirmaba la reserva."
     }
   },
   "conflictivo": {
@@ -842,15 +846,16 @@
   "congenere": {
     "definition": "Que es del mismo tipo u origen que otro.",
     "synonyms": [
+      "del mismo género",
       "del mismo tipo"
     ],
     "example": {
       "word": "congénere",
-      "text": "Era una especie congénere."
+      "text": "Era una especie congénere de aquella."
     },
     "exampleSynonym": {
-      "word": "del mismo tipo",
-      "text": "Era una especie del mismo tipo que aquella."
+      "word": "del mismo género",
+      "text": "Era una especie del mismo género que aquella."
     }
   },
   "conglutinoso": {
@@ -1318,6 +1323,7 @@
   "disuasivo": {
     "definition": "Que hace que alguien cambie de decisión.",
     "synonyms": [
+      "que buscaba disuadir",
       "que disuade"
     ],
     "example": {
@@ -1325,13 +1331,14 @@
       "text": "Fue un mensaje disuasivo."
     },
     "exampleSynonym": {
-      "word": "que disuade",
-      "text": "Fue un mensaje que disuade de hacerlo."
+      "word": "que buscaba disuadir",
+      "text": "Fue un mensaje que buscaba disuadir."
     }
   },
   "demostrador": {
     "definition": "Que muestra cómo funciona algo.",
     "synonyms": [
+      "que mostraba",
       "que muestra"
     ],
     "example": {
@@ -1339,8 +1346,8 @@
       "text": "Era un modelo demostrador."
     },
     "exampleSynonym": {
-      "word": "que muestra",
-      "text": "Era un modelo que muestra su funcionamiento."
+      "word": "que mostraba",
+      "text": "Era un modelo que mostraba su funcionamiento."
     }
   },
   "dependiente": {

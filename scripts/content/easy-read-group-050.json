@@ -44,6 +44,7 @@
   "calificador": {
     "definition": "Que pone una nota o valora algo. También nombra a quien lo hace.",
     "synonyms": [
+      "que calificaba",
       "que califica"
     ],
     "example": {
@@ -51,8 +52,8 @@
       "text": "Era un sistema calificador."
     },
     "exampleSynonym": {
-      "word": "que califica",
-      "text": "Era un sistema que califica trabajos."
+      "word": "que calificaba",
+      "text": "Era un sistema que calificaba trabajos."
     }
   },
   "calificativo": {
@@ -226,6 +227,7 @@
   "centralizador": {
     "definition": "Que concentra decisiones o funciones en un centro.",
     "synonyms": [
+      "que concentraba decisiones",
       "que concentra"
     ],
     "example": {
@@ -233,8 +235,8 @@
       "text": "Era un sistema centralizador."
     },
     "exampleSynonym": {
-      "word": "que concentra",
-      "text": "Era un sistema que concentra decisiones."
+      "word": "que concentraba decisiones",
+      "text": "Era un sistema que concentraba decisiones."
     }
   },
   "centrifuga": {
@@ -562,6 +564,7 @@
   "degenerativo": {
     "definition": "Que causa un deterioro progresivo.",
     "synonyms": [
+      "que deterioraba",
       "que deteriora"
     ],
     "example": {
@@ -569,8 +572,8 @@
       "text": "Era un proceso degenerativo."
     },
     "exampleSynonym": {
-      "word": "que deteriora",
-      "text": "Era un proceso que deteriora el tejido."
+      "word": "que deterioraba",
+      "text": "Era un proceso que deterioraba el tejido."
     }
   },
   "deletreador": {
@@ -604,6 +607,7 @@
   "delicuescente": {
     "definition": "Que absorbe tanta humedad del aire que acaba disolviéndose.",
     "synonyms": [
+      "que absorbía humedad",
       "que absorbe humedad"
     ],
     "example": {
@@ -611,8 +615,8 @@
       "text": "Era una sal delicuescente."
     },
     "exampleSynonym": {
-      "word": "que absorbe humedad",
-      "text": "Era una sal que absorbe humedad del aire."
+      "word": "que absorbía humedad",
+      "text": "Era una sal que absorbía humedad del aire."
     }
   },
   "demoledor": {
@@ -772,6 +776,7 @@
   "despachador": {
     "definition": "Que atiende un despacho o entrega productos.",
     "synonyms": [
+      "que despachaba",
       "que despacha"
     ],
     "example": {
@@ -779,13 +784,14 @@
       "text": "Era un empleado despachador."
     },
     "exampleSynonym": {
-      "word": "que despacha",
-      "text": "Era un empleado que despacha productos."
+      "word": "que despachaba",
+      "text": "Era un empleado que despachaba productos."
     }
   },
   "desparramador": {
     "definition": "Que esparce lo que estaba junto.",
     "synonyms": [
+      "que esparcía",
       "que esparce"
     ],
     "example": {
@@ -793,8 +799,8 @@
       "text": "Era un aparato desparramador."
     },
     "exampleSynonym": {
-      "word": "que esparce",
-      "text": "Era un aparato que esparce semillas."
+      "word": "que esparcía",
+      "text": "Era un aparato que esparcía semillas."
     }
   },
   "despechado": {
@@ -954,6 +960,7 @@
   "discernidor": {
     "definition": "Que sabe distinguir y juzgar con claridad.",
     "synonyms": [
+      "que distinguía",
       "que distingue"
     ],
     "example": {
@@ -961,8 +968,8 @@
       "text": "Era un lector discernidor."
     },
     "exampleSynonym": {
-      "word": "que distingue",
-      "text": "Era un lector que distingue los matices."
+      "word": "que distinguía",
+      "text": "Era un lector que distinguía los matices."
     }
   },
   "discontinuo": {
@@ -1066,6 +1073,7 @@
   "enredador": {
     "definition": "Que complica algo o crea confusión.",
     "synonyms": [
+      "que complicaba",
       "que complica"
     ],
     "example": {
@@ -1073,8 +1081,8 @@
       "text": "Era un vecino enredador."
     },
     "exampleSynonym": {
-      "word": "que complica",
-      "text": "Era un vecino que complica las cosas."
+      "word": "que complicaba",
+      "text": "Era un vecino que complicaba las cosas."
     }
   },
   "enriquecedor": {
@@ -1178,6 +1186,7 @@
   "estalagmita": {
     "definition": "Masa mineral que crece desde el suelo de una cueva.",
     "synonyms": [
+      "depósito mineral",
       "depósito mineral del suelo"
     ],
     "example": {
@@ -1185,13 +1194,14 @@
       "text": "Vimos una estalagmita."
     },
     "exampleSynonym": {
-      "word": "depósito mineral del suelo",
+      "word": "depósito mineral",
       "text": "Vimos un depósito mineral del suelo."
     }
   },
   "estorbador": {
     "definition": "Que dificulta el paso o una tarea.",
     "synonyms": [
+      "que dificultaba",
       "que dificulta"
     ],
     "example": {
@@ -1199,8 +1209,8 @@
       "text": "Era un objeto estorbador."
     },
     "exampleSynonym": {
-      "word": "que dificulta",
-      "text": "Era un objeto que dificulta el paso."
+      "word": "que dificultaba",
+      "text": "Era un objeto que dificultaba el paso."
     }
   },
   "etnocentrico": {
@@ -1248,6 +1258,7 @@
   "evocador": {
     "definition": "Que hace recordar algo.",
     "synonyms": [
+      "que recordaba",
       "que recuerda"
     ],
     "example": {
@@ -1255,8 +1266,8 @@
       "text": "Era un aroma evocador."
     },
     "exampleSynonym": {
-      "word": "que recuerda",
-      "text": "Era un aroma que recuerda la infancia."
+      "word": "que recordaba",
+      "text": "Era un aroma que recordaba la infancia."
     }
   },
   "exangue": {
@@ -1318,6 +1329,7 @@
   "excluyente": {
     "definition": "Que deja fuera a personas o ideas.",
     "synonyms": [
+      "que excluía",
       "que excluye"
     ],
     "example": {
@@ -1325,8 +1337,8 @@
       "text": "Era un criterio excluyente."
     },
     "exampleSynonym": {
-      "word": "que excluye",
-      "text": "Era un criterio que excluye a otros."
+      "word": "que excluía",
+      "text": "Era un criterio que excluía a otros."
     }
   },
   "expansivo": {
@@ -1378,11 +1390,11 @@
     ],
     "example": {
       "word": "extático",
-      "text": "Se quedó extático."
+      "text": "Se quedó extático de alegría."
     },
     "exampleSynonym": {
       "word": "lleno de alegría",
-      "text": "Estaba lleno de alegría."
+      "text": "Se quedó lleno de alegría."
     }
   },
   "extemporaneo": {
