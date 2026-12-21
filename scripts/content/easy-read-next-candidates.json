@@ -143,14 +143,19 @@
     "nebli": {
       "definition": "Halcón de vuelo rápido usado antiguamente para cazar.",
       "synonyms": [
-        "ave de presa"
+        "halcón de cetrería"
       ],
-      "example": "El relato menciona un neblí.",
-      "exampleSynonym": "El relato menciona un ave de presa.",
-      "source": "Índice activo: neblí, ave usada antiguamente en la caza."
+      "example": "El neblí voló sobre el campo.",
+      "exampleSynonym": "El halcón de cetrería voló sobre el campo.",
+      "source": "Índice activo: neblí, ave usada antiguamente en la caza.",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "El índice identifica un halcón usado antiguamente para cazar. Se conserva la referencia a la cetrería.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "batida": {
-      "definition": "Caza en grupo. Se hace salir a los animales para atraparlos.",
+      "definition": "Caza en grupo. Se hace salir a los animales de su escondite.",
       "synonyms": [
         "caza en grupo"
       ],
@@ -159,7 +164,7 @@
       "source": "Índice activo: batida; propuesta parcial pendiente de revisión completa",
       "review": {
         "state": "contexto_comprobado",
-        "note": "La acepción activa describe la caza en grupo con animales que salen de su escondite.",
+        "note": "La acepción activa se refiere a la caza en grupo. Los ejemplos mantienen la duración de la misma actividad.",
         "runtime": "pendiente de integrar en un lote de 50"
       }
     },
