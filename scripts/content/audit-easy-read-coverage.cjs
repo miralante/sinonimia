@@ -13,15 +13,28 @@ for (const file of fs.readdirSync(path.join(root,'js')).filter(f=>/^dict\.es\.id
   });
 }
 const exclusions = new Set(read('scripts/ingest/pipeline/decisions/editorial-exclusions-es.json').map(e=>e.id));
+const groupIds = new Map();
+for (const b of batches) {
+  const group = Math.ceil(b.batch / 2);
+  if (!groupIds.has(group)) groupIds.set(group, new Set());
+  b.ids.forEach(id => groupIds.get(group).add(id));
+}
+const orphanGroupEntries = [];
+for (const [group, ids] of groupIds) {
+  const entries = read('scripts/content/easy-read-group-' + String(group).padStart(3, '0') + '.json');
+  for (const id of Object.keys(entries)) {
+    if (!ids.has(id)) orphanGroupEntries.push({group, id});
+  }
+}
 const pending = [...active.keys()].filter(id=>!reviewed.has(id));
 const duplicateCount = batches.reduce((n,b)=>n+b.ids.length,0)-reviewed.size;
 const invalidSizes = batches.filter(b=>b.ids.length!==50).map(b=>b.batch);
 const reviewedInactive = [...reviewed].filter(id=>!active.has(id));
 const excludedActive = [...active.keys()].filter(id=>exclusions.has(id));
-const report = {active:active.size,reviewedActive:[...reviewed].filter(id=>active.has(id)).length,pending:pending.length,duplicateCount,invalidSizes,reviewedInactive,excludedActive};
+const report = {active:active.size,reviewedActive:[...reviewed].filter(id=>active.has(id)).length,pending:pending.length,duplicateCount,invalidSizes,reviewedInactive,excludedActive,orphanGroupEntries};
 if(process.argv.includes('--ids')) report.pendingIds=pending.sort();
 console.log(JSON.stringify(report,null,2));
-if(duplicateCount||invalidSizes.length||reviewedInactive.length||excludedActive.length) process.exitCode=1;
+if(duplicateCount||invalidSizes.length||reviewedInactive.length||excludedActive.length||orphanGroupEntries.length) process.exitCode=1;
 
 const enBatches = progress.batches.filter(b=>b.language==='en');
 const enIds = enBatches.flatMap(b=>b.ids);

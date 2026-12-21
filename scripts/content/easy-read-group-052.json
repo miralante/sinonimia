@@ -1400,19 +1400,5 @@
       "word": "grandilocuente",
       "text": "Fue un discurso grandilocuente."
     }
-  },
-  "salobre": {
-    "definition": "Que tiene un poco de sal.",
-    "synonyms": [
-      "algo salado"
-    ],
-    "example": {
-      "word": "salobre",
-      "text": "El agua era salobre."
-    },
-    "exampleSynonym": {
-      "word": "algo salado",
-      "text": "El agua estaba algo salada."
-    }
   }
 }
