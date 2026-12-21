@@ -86,6 +86,7 @@
   "disimil": {
     "definition": "Que es diferente de otra cosa.",
     "synonyms": [
+      "diferentes",
       "diferente"
     ],
     "example": {
@@ -93,7 +94,7 @@
       "text": "Los resultados eran disímiles."
     },
     "exampleSynonym": {
-      "word": "diferente",
+      "word": "diferentes",
       "text": "Los resultados eran diferentes."
     }
   },
@@ -156,6 +157,7 @@
   "electivo": {
     "definition": "Que se obtiene mediante una elección.",
     "synonyms": [
+      "elegido por votación",
       "elegido"
     ],
     "example": {
@@ -163,7 +165,7 @@
       "text": "Era un cargo electivo."
     },
     "exampleSynonym": {
-      "word": "elegido",
+      "word": "elegido por votación",
       "text": "Era un cargo elegido por votación."
     }
   },
@@ -380,6 +382,7 @@
   "estruendoso": {
     "definition": "Que produce un ruido muy fuerte.",
     "synonyms": [
+      "muy fuerte",
       "ruido muy fuerte"
     ],
     "example": {
@@ -387,7 +390,7 @@
       "text": "Se oyó un ruido estruendoso."
     },
     "exampleSynonym": {
-      "word": "ruido muy fuerte",
+      "word": "muy fuerte",
       "text": "Se oyó un ruido muy fuerte."
     }
   },
@@ -464,15 +467,16 @@
   "falciforme": {
     "definition": "Que tiene forma curva, como una hoz.",
     "synonyms": [
+      "con forma de hoz",
       "forma de hoz"
     ],
     "example": {
       "word": "falciforme",
-      "text": "La hoja era falciforme."
+      "text": "Era una hoja falciforme."
     },
     "exampleSynonym": {
-      "word": "forma de hoz",
-      "text": "La hoja tenía forma de hoz."
+      "word": "con forma de hoz",
+      "text": "Era una hoja con forma de hoz."
     }
   },
   "falible": {
@@ -646,15 +650,16 @@
   "heredable": {
     "definition": "Que puede pasar de padres a hijos.",
     "synonyms": [
+      "que podía pasar a los hijos",
       "pasar a los hijos"
     ],
     "example": {
       "word": "heredable",
-      "text": "El rasgo era heredable."
+      "text": "Era un rasgo heredable."
     },
     "exampleSynonym": {
-      "word": "pasar a los hijos",
-      "text": "El rasgo podía pasar a los hijos."
+      "word": "que podía pasar a los hijos",
+      "text": "Era un rasgo que podía pasar a los hijos."
     }
   },
   "heterodoxo": {
@@ -884,15 +889,16 @@
   "impugnable": {
     "definition": "Que se puede cuestionar por una vía formal.",
     "synonyms": [
+      "que se podía cuestionar",
       "se podía cuestionar"
     ],
     "example": {
       "word": "impugnable",
-      "text": "La decisión era impugnable."
+      "text": "Era una decisión impugnable."
     },
     "exampleSynonym": {
-      "word": "se podía cuestionar",
-      "text": "La decisión se podía cuestionar."
+      "word": "que se podía cuestionar",
+      "text": "Era una decisión que se podía cuestionar."
     }
   },
   "imputable": {
@@ -912,15 +918,16 @@
   "imputrescible": {
     "definition": "Que no se pudre con facilidad.",
     "synonyms": [
+      "que no se pudre",
       "resiste la putrefacción"
     ],
     "example": {
       "word": "imputrescible",
-      "text": "El material era imputrescible."
+      "text": "Era un material imputrescible."
     },
     "exampleSynonym": {
-      "word": "resiste la putrefacción",
-      "text": "El material resiste la putrefacción."
+      "word": "que no se pudre",
+      "text": "Era un material que no se pudre."
     }
   },
   "inalienable": {
@@ -1108,15 +1115,16 @@
   "incomible": {
     "definition": "Que no se puede comer.",
     "synonyms": [
+      "que no se podía comer",
       "comestible"
     ],
     "example": {
       "word": "incomible",
-      "text": "La fruta estaba incomible."
+      "text": "Era una fruta incomible."
     },
     "exampleSynonym": {
-      "word": "comestible",
-      "text": "La fruta no era comestible."
+      "word": "que no se podía comer",
+      "text": "Era una fruta que no se podía comer."
     }
   },
   "incompatible": {

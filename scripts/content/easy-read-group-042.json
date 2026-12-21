@@ -398,11 +398,11 @@
     ],
     "example": {
       "word": "insectívora",
-      "text": "El ave era insectívora."
+      "text": "Era un ave insectívora."
     },
     "exampleSynonym": {
       "word": "que come insectos",
-      "text": "El ave es una que come insectos."
+      "text": "Era un ave que come insectos."
     }
   },
   "insoluble": {
@@ -786,6 +786,7 @@
   "separativo": {
     "definition": "Que sirve para separar dos cosas.",
     "synonyms": [
+      "que separa los espacios",
       "que separa"
     ],
     "example": {
@@ -793,7 +794,7 @@
       "text": "Había un muro separativo."
     },
     "exampleSynonym": {
-      "word": "que separa",
+      "word": "que separa los espacios",
       "text": "Había un muro que separa los espacios."
     }
   },
@@ -912,15 +913,16 @@
   "superable": {
     "definition": "Que se puede vencer o dejar atrás.",
     "synonyms": [
+      "que se podía superar",
       "se podía superar"
     ],
     "example": {
       "word": "superable",
-      "text": "El problema era superable."
+      "text": "Era un problema superable."
     },
     "exampleSynonym": {
-      "word": "se podía superar",
-      "text": "El problema se podía superar."
+      "word": "que se podía superar",
+      "text": "Era un problema que se podía superar."
     }
   },
   "tacito": {
@@ -1220,6 +1222,7 @@
   "desigual": {
     "definition": "Que no tiene la misma cantidad o valor que otro.",
     "synonyms": [
+      "distintos",
       "distinto"
     ],
     "example": {
@@ -1227,7 +1230,7 @@
       "text": "Los resultados eran desiguales."
     },
     "exampleSynonym": {
-      "word": "distinto",
+      "word": "distintos",
       "text": "Los resultados eran distintos."
     }
   },

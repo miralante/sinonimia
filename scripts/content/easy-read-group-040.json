@@ -30,43 +30,46 @@
   "resiliente": {
     "definition": "Que logra adaptarse y recuperarse tras una dificultad.",
     "synonyms": [
+      "pudo recuperarse",
       "capaz de recuperarse"
     ],
     "example": {
       "word": "resiliente",
-      "text": "El equipo fue resiliente ante el cambio."
+      "text": "El equipo fue resiliente tras el cambio."
     },
     "exampleSynonym": {
-      "word": "capaz de recuperarse",
-      "text": "El equipo fue capaz de recuperarse tras el cambio."
+      "word": "pudo recuperarse",
+      "text": "El equipo pudo recuperarse tras el cambio."
     }
   },
   "alquilable": {
     "definition": "Que se puede dar o tomar en alquiler.",
     "synonyms": [
+      "que se podía alquilar",
       "se puede alquilar"
     ],
     "example": {
       "word": "alquilable",
-      "text": "El piso es alquilable."
+      "text": "Era un piso alquilable."
     },
     "exampleSynonym": {
-      "word": "se puede alquilar",
-      "text": "El piso se puede alquilar."
+      "word": "que se podía alquilar",
+      "text": "Era un piso que se podía alquilar."
     }
   },
   "autorizable": {
     "definition": "Que puede recibir permiso si cumple las condiciones.",
     "synonyms": [
+      "que se podía autorizar",
       "se puede autorizar"
     ],
     "example": {
       "word": "autorizable",
-      "text": "El cambio es autorizable."
+      "text": "Era un cambio autorizable."
     },
     "exampleSynonym": {
-      "word": "se puede autorizar",
-      "text": "El cambio se puede autorizar."
+      "word": "que se podía autorizar",
+      "text": "Era un cambio que se podía autorizar."
     }
   },
   "abuhardillado": {
@@ -104,11 +107,11 @@
     ],
     "example": {
       "word": "aconfesional",
-      "text": "El país es aconfesional."
+      "text": "Era un país aconfesional."
     },
     "exampleSynonym": {
       "word": "sin religión oficial",
-      "text": "El país está sin religión oficial."
+      "text": "Era un país sin religión oficial."
     }
   },
   "ajustable": {
@@ -142,15 +145,16 @@
   "alienable": {
     "definition": "Que puede pasar a ser propiedad de otra persona.",
     "synonyms": [
+      "que se podía transmitir",
       "se puede transmitir"
     ],
     "example": {
       "word": "alienable",
-      "text": "El bien es alienable."
+      "text": "Era un bien alienable."
     },
     "exampleSynonym": {
-      "word": "se puede transmitir",
-      "text": "El bien se puede transmitir."
+      "word": "que se podía transmitir",
+      "text": "Era un bien que se podía transmitir."
     }
   },
   "anguloso": {
@@ -478,6 +482,7 @@
   "cascarrioso": {
     "definition": "Que tiene pegotes de barro seco.",
     "synonyms": [
+      "cubiertos de barro seco",
       "con barro seco"
     ],
     "example": {
@@ -485,8 +490,8 @@
       "text": "Llegó con los zapatos cascarriosos."
     },
     "exampleSynonym": {
-      "word": "con barro seco",
-      "text": "Llegó con los zapatos con barro seco."
+      "word": "cubiertos de barro seco",
+      "text": "Llegó con los zapatos cubiertos de barro seco."
     }
   },
   "cazcarriento": {
@@ -520,6 +525,7 @@
   "centripeto": {
     "definition": "Que se dirige hacia el centro.",
     "synonyms": [
+      "dirigida hacia el centro",
       "hacia el centro"
     ],
     "example": {
@@ -527,7 +533,7 @@
       "text": "Actuaba una fuerza centrípeta."
     },
     "exampleSynonym": {
-      "word": "hacia el centro",
+      "word": "dirigida hacia el centro",
       "text": "Actuaba una fuerza dirigida hacia el centro."
     }
   },
@@ -576,6 +582,7 @@
   "coalescente": {
     "definition": "Que se une a otras gotas o partículas.",
     "synonyms": [
+      "que se une a otras",
       "que se une"
     ],
     "example": {
@@ -583,7 +590,7 @@
       "text": "Observaron una gota coalescente."
     },
     "exampleSynonym": {
-      "word": "que se une",
+      "word": "que se une a otras",
       "text": "Observaron una gota que se une a otras."
     }
   },
@@ -856,15 +863,16 @@
   "contractil": {
     "definition": "Que puede contraerse con facilidad.",
     "synonyms": [
+      "que se podía contraer",
       "se podía contraer"
     ],
     "example": {
       "word": "contráctil",
-      "text": "El tejido era contráctil."
+      "text": "Era un tejido contráctil."
     },
     "exampleSynonym": {
-      "word": "se podía contraer",
-      "text": "El tejido se podía contraer."
+      "word": "que se podía contraer",
+      "text": "Era un tejido que se podía contraer."
     }
   },
   "convexo": {
@@ -1052,6 +1060,7 @@
   "crecedero": {
     "definition": "Que puede crecer.",
     "synonyms": [
+      "que podía crecer",
       "podía crecer"
     ],
     "example": {
@@ -1059,7 +1068,7 @@
       "text": "Era un árbol crecedero."
     },
     "exampleSynonym": {
-      "word": "podía crecer",
+      "word": "que podía crecer",
       "text": "Era un árbol que podía crecer."
     }
   },
