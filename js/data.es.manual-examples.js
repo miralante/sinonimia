@@ -1877,3 +1877,21 @@
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"idle-engine-es":{"definition":"Un motor está al ralentí cuando funciona despacio sin mover el vehículo."}}))if(m.has(id))Object.assign(m.get(id),v);})();
 
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"melismatico":{"definition":"Que usa varias notas para cantar una misma sílaba."},"mesteno":{"definition":"Que vive sin dueño o sin estar domado, como algunos animales."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"atiplado":{"definition":"Que suena muy agudo, como una voz."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"categorematico":{"definition":"Que tiene significado por sí sola, como una palabra. Se usa en lógica."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"oclusivo":{"definition":"Que se produce al cerrar el paso del aire, como un sonido."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"regular-14":{"definition":"Que tiene partes iguales alrededor del centro, como una flor."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"silbante-phonetic-sibilant":{"definition":"Que suena como un silbido."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"pinatifido":{"definition":"Que tiene cortes profundos, como una hoja. Los cortes no llegan al nervio central."},"tetramero":{"definition":"Que tiene piezas en grupos de cuatro, como una flor."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"patrimonial-3":{"definition":"Que viene de una lengua anterior y cambió con el tiempo."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"cerrero":{"definition":"Que vive sin domesticar y es difícil de controlar, como un animal."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"maldita":{"definition":"Que causa mucho enfado o se considera malo."}}))if(m.has(id))Object.assign(m.get(id),v);})();
