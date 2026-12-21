@@ -700,7 +700,7 @@
     }
   },
   "arancelario": {
-    "definition": "Relacionado con los impuestos sobre ciertos productos al cruzar fronteras.",
+    "definition": "Que tiene que ver con los impuestos al cruzar fronteras.",
     "synonyms": [
       "relativo a los aranceles"
     ],
@@ -798,7 +798,7 @@
     }
   },
   "metabolico": {
-    "definition": "Relacionado con cómo el cuerpo transforma y usa sustancias.",
+    "definition": "Que tiene que ver con cómo el cuerpo transforma y usa sustancias.",
     "synonyms": [
       "relativo al metabolismo"
     ],
@@ -1232,7 +1232,7 @@
     }
   },
   "etario": {
-    "definition": "Relacionado con la edad o los grupos de edad.",
+    "definition": "Que tiene que ver con la edad o los grupos de edad.",
     "synonyms": [
       "relativo a la edad"
     ],
@@ -1246,7 +1246,7 @@
     }
   },
   "penitenciario": {
-    "definition": "Relacionado con las prisiones o el cumplimiento de penas.",
+    "definition": "Que tiene que ver con las prisiones o el cumplimiento de penas.",
     "synonyms": [
       "carcelario"
     ],

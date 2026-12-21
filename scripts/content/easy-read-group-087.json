@@ -112,7 +112,7 @@
     }
   },
   "documental": {
-    "definition": "Relacionado con documentos o basado en hechos y documentos reales.",
+    "definition": "Que se basa en documentos o tiene que ver con ellos.",
     "synonyms": [
       "basado en documentos"
     ],
@@ -140,7 +140,7 @@
     }
   },
   "educativo": {
-    "definition": "Que sirve para enseñar o está relacionado con la educación.",
+    "definition": "Que sirve para enseñar o tiene que ver con la educación.",
     "synonyms": [
       "de enseñanza"
     ],

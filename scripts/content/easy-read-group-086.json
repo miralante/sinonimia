@@ -532,7 +532,7 @@
     }
   },
   "asistencial": {
-    "definition": "Relacionado con la atención y ayuda a personas.",
+    "definition": "Que tiene que ver con la atención y ayuda a personas.",
     "synonyms": [
       "de atención"
     ],
@@ -1204,7 +1204,7 @@
     }
   },
   "financiero": {
-    "definition": "Relacionado con el dinero, los gastos o las inversiones.",
+    "definition": "Que tiene que ver con el dinero, los gastos o las inversiones.",
     "synonyms": [
       "relativo a las finanzas"
     ],
@@ -1232,7 +1232,7 @@
     }
   },
   "laboral": {
-    "definition": "Relacionado con el trabajo y sus condiciones.",
+    "definition": "Que tiene que ver con el trabajo y sus condiciones.",
     "synonyms": [
       "del trabajo"
     ],

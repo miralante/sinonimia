@@ -42,7 +42,7 @@
     }
   },
   "jurisdiccional": {
-    "definition": "Relacionado con la autoridad de jueces y tribunales.",
+    "definition": "Que tiene que ver con la autoridad de jueces y tribunales.",
     "synonyms": [
       "de los tribunales"
     ],
@@ -70,7 +70,7 @@
     }
   },
   "patrimonial": {
-    "definition": "Relacionado con los bienes y derechos de una persona o entidad.",
+    "definition": "Que tiene que ver con los bienes y derechos de una persona.",
     "synonyms": [
       "relativa a los bienes"
     ],
@@ -98,7 +98,7 @@
     }
   },
   "presupuestario": {
-    "definition": "Relacionado con los ingresos y gastos previstos en un presupuesto.",
+    "definition": "Que tiene que ver con los ingresos y gastos previstos.",
     "synonyms": [
       "relativo al presupuesto"
     ],
@@ -126,7 +126,7 @@
     }
   },
   "juridico": {
-    "definition": "Relacionado con el derecho o las leyes.",
+    "definition": "Que tiene que ver con las leyes o el derecho.",
     "synonyms": [
       "legal"
     ],

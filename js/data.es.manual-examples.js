@@ -1511,3 +1511,17 @@
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"forense":{"definition":"Que examina pruebas para un caso judicial. También nombra al especialista."}}))if(m.has(id))Object.assign(m.get(id),v);})();
 
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"tributario":{"definition":"Que tiene que ver con los impuestos y pagos a la administración."},"catastral":{"definition":"Que tiene que ver con el registro de parcelas y viviendas."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"jurisdiccional":{"definition":"Que tiene que ver con la autoridad de jueces y tribunales."},"patrimonial":{"definition":"Que tiene que ver con los bienes y derechos de una persona."},"presupuestario":{"definition":"Que tiene que ver con los ingresos y gastos previstos."},"juridico":{"definition":"Que tiene que ver con las leyes o el derecho."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"etario":{"definition":"Que tiene que ver con la edad o los grupos de edad."},"penitenciario":{"definition":"Que tiene que ver con las prisiones o el cumplimiento de penas."},"metabolico":{"definition":"Que tiene que ver con cómo el cuerpo transforma y usa sustancias."},"arancelario":{"definition":"Que tiene que ver con los impuestos al cruzar fronteras."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"bursatil":{"definition":"Que tiene que ver con la bolsa de valores."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"cambiario":{"definition":"Que tiene que ver con el cambio de una moneda por otra."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"operatorio":{"definition":"Que tiene que ver con una operación médica."},"demanial":{"definition":"Que tiene que ver con los bienes de dominio público."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"financiero":{"definition":"Que tiene que ver con el dinero, los gastos o las inversiones."},"laboral":{"definition":"Que tiene que ver con el trabajo y sus condiciones."},"asistencial":{"definition":"Que tiene que ver con la atención y ayuda a personas."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"documental":{"definition":"Que se basa en documentos o tiene que ver con ellos."},"educativo":{"definition":"Que sirve para enseñar o tiene que ver con la educación."}}))if(m.has(id))Object.assign(m.get(id),v);})();
