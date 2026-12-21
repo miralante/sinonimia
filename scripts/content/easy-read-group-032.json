@@ -224,17 +224,17 @@
     }
   },
   "delator": {
-    "definition": "Persona que acusa a otra o revela información sobre ella.",
+    "definition": "Persona que denuncia a otra o revela información sobre ella.",
     "synonyms": [
-      "informante"
+      "denunciante"
     ],
     "example": {
       "word": "delator",
-      "text": "El delator contó al jefe lo ocurrido."
+      "text": "El delator denunció el fraude al director."
     },
     "exampleSynonym": {
-      "word": "informante",
-      "text": "El informante contó al jefe lo ocurrido."
+      "word": "denunciante",
+      "text": "El denunciante denunció el fraude al director."
     }
   },
   "desocupado": {
