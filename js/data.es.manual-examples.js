@@ -1469,3 +1469,17 @@
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"cincografia":{"definition":"Impresión con planchas de zinc. Antes se escribía así «zincografía»."}}))if(m.has(id))Object.assign(m.get(id),v);})();
 
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"atanquia":{"definition":"Producto antiguo para quitar el pelo. También nombraba una seda gruesa."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"sancionatorio":{"definition":"Que establece un castigo por incumplir una norma."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"cuantitativo":{"definition":"Que mide o expresa la cantidad de algo."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"impositivo":{"definition":"Que tiene que ver con los impuestos."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"alergeno":{"definition":"Sustancia que puede causar alergia. También describe algo que puede causarla."},"cistico":{"definition":"Que tiene que ver con la vesícula biliar o con un quiste."},"citereo":{"definition":"Que tiene que ver con Afrodita o con la isla de Citera. Se usa en poesía."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"desatador":{"definition":"Persona o cosa que suelta algo que está atado."},"desideratum":{"definition":"Algo que se desea conseguir."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"aquilonal":{"definition":"Que viene del noroeste, como el viento. También describe el frío del norte."},"artetico":{"definition":"Que tiene dolor en las articulaciones. También describe algo relacionado con ellas."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"dogmatico":{"definition":"Que sigue un dogma. También describe a quien cree que sus ideas son indiscutibles."},"tocante-related-to-topic":{"definition":"En «tocante a», significa «sobre» o «en cuanto a»."}}))if(m.has(id))Object.assign(m.get(id),v);})();

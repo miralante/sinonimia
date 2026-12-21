@@ -14,7 +14,7 @@
     }
   },
   "alergeno": {
-    "definition": "Sustancia que puede causar alergia. También describe algo relacionado con esas sustancias.",
+    "definition": "Sustancia que puede causar alergia. También describe algo que puede causarla.",
     "synonyms": [
       "sustancia alergénica"
     ],
@@ -645,7 +645,7 @@
     }
   },
   "cistico": {
-    "definition": "Relacionado con la vesícula biliar o con un quiste. Se usa en medicina.",
+    "definition": "Que tiene que ver con la vesícula biliar o con un quiste.",
     "synonyms": [
       "relativo a la vesícula biliar"
     ],
@@ -659,7 +659,7 @@
     }
   },
   "citereo": {
-    "definition": "Relacionado con Afrodita, a quien se adoraba en la isla de Citera. Se usa en poesía.",
+    "definition": "Que tiene que ver con Afrodita o con la isla de Citera. Se usa en poesía.",
     "synonyms": [
       "relativo a Afrodita"
     ],
