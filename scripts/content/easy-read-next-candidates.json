@@ -290,6 +290,15 @@
         "note": "La acepción activa se limita a cazar aves. Ambas frases describen la misma salida.",
         "runtime": "pendiente de integrar en un lote de 50"
       }
+    },
+    "round5111-sanguinoso-bloodthirsty": {
+      "definition": "Que disfruta causando muertes o derramando sangre.",
+      "synonyms": [
+        "sanguinario"
+      ],
+      "example": "El relato describe a un gobernante sanguinoso.",
+      "exampleSynonym": "El relato describe a un gobernante sanguinario.",
+      "source": "Índice activo: round5111-sanguinoso-bloodthirsty; propuesta parcial pendiente de revisión completa"
     }
   }
 }
