@@ -284,7 +284,7 @@
     },
     "exampleSynonym": {
       "word": "esquivar",
-      "text": "Intentó esquivar al vecino."
+      "text": "Le esquivó al vecino."
     }
   },
   "round2523-esquinazo-abandon": {
@@ -299,7 +299,7 @@
     },
     "exampleSynonym": {
       "word": "dejar plantado",
-      "text": "Decidió dejar plantado a su amigo."
+      "text": "Dejó plantado a su amigo."
     }
   },
   "perfilado-2": {
@@ -698,6 +698,7 @@
   "nocturnidad": {
     "definition": "Cualidad de lo que ocurre durante la noche.",
     "synonyms": [
+      "horario nocturno",
       "carácter nocturno",
       "actividad nocturna"
     ],
@@ -706,8 +707,8 @@
       "text": "El informe señaló la nocturnidad del trabajo."
     },
     "exampleSynonym": {
-      "word": "carácter nocturno",
-      "text": "El informe señaló el carácter nocturno del trabajo."
+      "word": "horario nocturno",
+      "text": "El informe señaló el horario nocturno del trabajo."
     }
   },
   "nulidad": {
@@ -1332,6 +1333,7 @@
   "eurocentrismo": {
     "definition": "Forma de ver el mundo dando más importancia a Europa.",
     "synonyms": [
+      "visión centrada en Europa",
       "visión eurocéntrica",
       "enfoque centrado en Europa"
     ],
@@ -1340,8 +1342,8 @@
       "text": "El ensayo critica el eurocentrismo."
     },
     "exampleSynonym": {
-      "word": "visión eurocéntrica",
-      "text": "El ensayo critica la visión eurocéntrica."
+      "word": "visión centrada en Europa",
+      "text": "El ensayo critica la visión centrada en Europa."
     }
   },
   "extraneza": {
