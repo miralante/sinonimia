@@ -181,6 +181,33 @@
       "example": "El libro explica ese sentido de yihad.",
       "exampleSynonym": "El libro explica ese sentido de lucha armada.",
       "source": "Índice activo: yihad-lucha-armada-en-contexto-religioso"
+    },
+    "broncha": {
+      "definition": "Adorno de metal o piedras que se prende en la ropa.",
+      "synonyms": [
+        "broche antiguo"
+      ],
+      "example": "Conserva una broncha de plata.",
+      "exampleSynonym": "Conserva un broche antiguo de plata.",
+      "source": "Índice activo: broncha; acepción independiente no técnica"
+    },
+    "charpa": {
+      "definition": "En medicina, tela que sostiene el brazo doblado.",
+      "synonyms": [
+        "cabestrillo"
+      ],
+      "example": "Le pusieron una charpa.",
+      "exampleSynonym": "Le pusieron un cabestrillo.",
+      "source": "Índice activo: charpa; acepción independiente no técnica"
+    },
+    "barbeta": {
+      "definition": "En el mar, trozo de cuerda.",
+      "synonyms": [
+        "trozo de cuerda"
+      ],
+      "example": "Guardó la barbeta.",
+      "exampleSynonym": "Guardó el trozo de cuerda.",
+      "source": "Índice activo: barbeta; acepción independiente no técnica"
     }
   }
 }
