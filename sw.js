@@ -27,7 +27,7 @@
    ============================================================ */
 importScripts('./js/dictionary-data.js');
 
-var VERSION = 'sinonimia-v7321';
+var VERSION = 'sinonimia-v7322';
 
 var FILES = [
   './',
@@ -52,7 +52,7 @@ var FILES = [
   './js/dictionary-data.js',
   './js/dictionary-loader.js',
   './js/app-search.js',
-  './js/bootstrap-i18n.js',
+  './js/prepaint.js',
   './js/stars-engine.js',
   './js/achievements-engine.js',
   './js/achievements.js',

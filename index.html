@@ -135,11 +135,19 @@
 }
   </script>
 
-<!-- Pre-paint i18n bootstrap. Loaded synchronously (no async/defer) so it
-     runs before the first paint and avoids a flash of Spanish content for
-     English-speaking users. Same-origin <script src> satisfies the CSP
-     `script-src 'self'` directive; an inline <script> would be blocked. -->
-<script src="js/bootstrap-i18n.js"></script>
+<!-- Pre-paint locale script (suite standard, apptonomia/scripts/suite/prepaint.js).
+     Loaded synchronously so it runs before the first paint: it sets <html lang>,
+     the title and the meta description for the chosen language. The settings are
+     the data attributes. Same-origin <script src> satisfies the CSP `script-src 'self'`. -->
+<script src="js/prepaint.js"
+  data-storage-key="sinonimia-idioma"
+  data-locales="es,en"
+  data-default="en"
+  data-hash-locale
+  data-title-es="Sinonimia — Diccionario fácil de palabras difíciles"
+  data-title-en="Sinonimia — An easy dictionary for hard words"
+  data-description-es="Diccionario en lenguaje sencillo: palabras técnicas y difíciles de trámites y de salud, explicadas con ejemplos de la vida diaria y sus sinónimos."
+  data-description-en="A plain-language dictionary: hard official and health words explained with everyday examples and simple synonyms."></script>
 <!-- Favicon. The SVG doubles as the iOS / Android / Windows home-screen
      shortcut icon via `apple-touch-icon` (iOS 16+ and modern Chromium
      accept SVG here). `theme-color` tints the browser chrome and the
