@@ -147,11 +147,11 @@
     ],
     "example": {
       "word": "tramador",
-      "text": "El relato menciona al tramador."
+      "text": "El tramador ocultó su plan a los demás."
     },
     "exampleSynonym": {
       "word": "conspirador",
-      "text": "El relato menciona al conspirador."
+      "text": "El conspirador ocultó su plan a los demás."
     }
   },
   "tramoyon": {
@@ -1113,11 +1113,11 @@
     ],
     "example": {
       "word": "paranoico",
-      "text": "El texto menciona al paranoico."
+      "text": "El paranoico acudió a la consulta."
     },
     "exampleSynonym": {
       "word": "persona con paranoia",
-      "text": "El texto menciona a la persona con paranoia."
+      "text": "La persona con paranoia acudió a la consulta."
     }
   },
   "parasito-2": {

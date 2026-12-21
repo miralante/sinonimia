@@ -497,11 +497,11 @@
     ],
     "example": {
       "word": "expoliador",
-      "text": "El relato menciona al expoliador."
+      "text": "El relato cuenta cómo actuó el expoliador."
     },
     "exampleSynonym": {
       "word": "despojador",
-      "text": "El relato menciona al despojador."
+      "text": "El relato cuenta cómo actuó el despojador."
     }
   },
   "figuron": {
@@ -539,11 +539,11 @@
     ],
     "example": {
       "word": "instigador",
-      "text": "El relato menciona al instigador."
+      "text": "El instigador animó al grupo a protestar."
     },
     "exampleSynonym": {
       "word": "incitador",
-      "text": "El relato menciona al incitador."
+      "text": "El incitador animó al grupo a protestar."
     }
   },
   "licantropo": {
