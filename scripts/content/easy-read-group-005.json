@@ -1384,18 +1384,17 @@
     }
   },
   "gentilicio": {
-    "definition": "Palabra que indica de qué lugar es una persona.",
+    "definition": "Palabra que indica el lugar de origen de alguien.",
     "synonyms": [
-      "adjetivo de procedencia",
-      "nombre de origen"
+      "nombre de procedencia"
     ],
     "example": {
       "word": "gentilicio",
       "text": "«Madrileña» es un gentilicio."
     },
     "exampleSynonym": {
-      "word": "adjetivo de procedencia",
-      "text": "«Madrileña» es un adjetivo de procedencia."
+      "word": "nombre de procedencia",
+      "text": "«Madrileña» es un nombre de procedencia."
     }
   },
   "jitanjafora": {

@@ -245,17 +245,17 @@
     }
   },
   "adjetivo": {
-    "definition": "Palabra que dice cómo es alguien o algo.",
+    "definition": "Palabra que describe a una persona o una cosa.",
     "synonyms": [
-      "palabra que describe"
+      "palabra descriptiva"
     ],
     "example": {
       "word": "adjetivo",
-      "text": "«Blanca» es un adjetivo en «casa blanca»."
+      "text": "«Blanca» es el adjetivo de «casa blanca»."
     },
     "exampleSynonym": {
-      "word": "palabra que describe",
-      "text": "«Blanca» es una palabra que describe la casa."
+      "word": "palabra descriptiva",
+      "text": "«Blanca» es la palabra descriptiva de «casa blanca»."
     }
   },
   "anagrama": {
