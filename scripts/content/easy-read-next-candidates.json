@@ -21,7 +21,7 @@
       "source": "Índice activo: cortafrio"
     },
     "fogonazo": {
-      "definition": "Luz fuerte que aparece y desaparece muy rápido.",
+      "definition": "Luz fuerte que dura muy poco.",
       "synonyms": [
         "destello"
       ],
@@ -111,16 +111,16 @@
       "source": "Índice activo: desarme-reduccion-del-armamento-de-un-pais; propuesta parcial pendiente de revisión completa"
     },
     "nebli": {
-      "definition": "Halcón de vuelo rápido que se usaba en la caza antigua.",
+      "definition": "Halcón de vuelo rápido usado antiguamente para cazar.",
       "synonyms": [
-        "halcón de cetrería"
+        "ave de presa"
       ],
       "example": "El relato menciona un neblí.",
-      "exampleSynonym": "El relato menciona un halcón de cetrería.",
+      "exampleSynonym": "El relato menciona un ave de presa.",
       "source": "Índice activo: neblí, ave usada antiguamente en la caza."
     },
     "batida": {
-      "definition": "Caza en grupo en la que se hace salir a los animales.",
+      "definition": "Caza en grupo. Se hace salir a los animales de su escondite.",
       "synonyms": [
         "caza en grupo"
       ],
@@ -169,8 +169,8 @@
       "synonyms": [
         "dar una paliza"
       ],
-      "example": "El relato usa la frase tocar la pámpana.",
-      "exampleSynonym": "El relato habla de dar una paliza.",
+      "example": "El personaje amenazó con tocar la pámpana al rival.",
+      "exampleSynonym": "El personaje amenazó con dar una paliza al rival.",
       "source": "Índice activo: tocar-la-pampana; propuesta parcial pendiente de revisión completa"
     },
     "yihad-lucha-armada-en-contexto-religioso": {
