@@ -571,6 +571,34 @@
         "note": "El DLE sitúa la pieza en instrumentos de medida. Dioptra es su sinónimo.",
         "runtime": "pendiente de integrar en un lote de 50"
       }
+    },
+    "despernar": {
+      "definition": "Herir las piernas de alguien.",
+      "synonyms": [
+        "herir las piernas"
+      ],
+      "example": "La caída pudo despernar al hombre.",
+      "exampleSynonym": "La caída pudo herir las piernas del hombre.",
+      "source": "Índice activo: despernar",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "Se conserva el sentido de lesión de la entrada activa.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
+    },
+    "destroncar-2": {
+      "definition": "Herir o dislocar una parte del cuerpo.",
+      "synonyms": [
+        "dislocar"
+      ],
+      "example": "El accidente pudo destroncarle el brazo.",
+      "exampleSynonym": "El accidente pudo dislocar su brazo.",
+      "source": "Índice activo: destroncar-2",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "Se conserva el sentido de lesión de la entrada activa.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     }
   }
 }
