@@ -337,18 +337,28 @@
       "synonyms": [
         "hozazo"
       ],
-      "example": "Se oyó una hozada en el campo.",
-      "exampleSynonym": "Se oyó un hozazo en el campo.",
-      "source": "Índice activo: hozada; propuesta parcial pendiente de revisión completa"
+      "example": "El relato menciona una hozada.",
+      "exampleSynonym": "El relato menciona un hozazo.",
+      "source": "Índice activo: hozada; propuesta parcial pendiente de revisión completa",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "El índice define el golpe dado con una hoz. Se conserva el sinónimo de la misma acepción.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "pertigo": {
-      "definition": "Vara larga que forma parte de un carro.",
+      "definition": "Vara larga de un carro.",
       "synonyms": [
         "vara del carro"
       ],
       "example": "El pértigo del carro rozaba el suelo.",
       "exampleSynonym": "La vara del carro rozaba el suelo.",
-      "source": "Índice activo: pertigo; propuesta parcial pendiente de revisión completa"
+      "source": "Índice activo: pertigo; propuesta parcial pendiente de revisión completa",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "Se conserva la vara del carro como sentido específico. El ejemplo mantiene la misma pieza.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     }
   }
 }
