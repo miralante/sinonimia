@@ -504,7 +504,7 @@
     }
   },
   "idle-engine-es": {
-    "definition": "Se dice del motor que funciona despacio con el vehículo parado.",
+    "definition": "Un motor está al ralentí cuando funciona despacio sin mover el vehículo.",
     "synonyms": [
       "al mínimo"
     ],

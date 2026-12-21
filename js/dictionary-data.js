@@ -124,8 +124,8 @@ globalThis.SINONIMIA_DICTIONARY_DATA = {
     "es": {
       count: 29468,
       index: [
-        {"file":"js/dict.es.idx.1.js","src":"js/dict.es.idx.1.js?v=3c0e936bcf"},
-        {"file":"js/dict.es.idx.2.js","src":"js/dict.es.idx.2.js?v=406ecb6442"},
+        {"file":"js/dict.es.idx.1.js","src":"js/dict.es.idx.1.js?v=da9d2b837e"},
+        {"file":"js/dict.es.idx.2.js","src":"js/dict.es.idx.2.js?v=6eedf028e9"},
       ],
       detail: [
         {"file":"js/dict.es.det.000.js","src":"js/dict.es.det.000.js?v=d439e8fdbc"},
