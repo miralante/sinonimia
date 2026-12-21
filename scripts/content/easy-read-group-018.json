@@ -234,7 +234,7 @@
     },
     "exampleSynonym": {
       "word": "cosecha temprana",
-      "text": "La cosecha temprana adelantó el trabajo."
+      "text": "La cosecha temprana adelantó la cosecha."
     }
   },
   "asimetria": {
@@ -618,6 +618,7 @@
   "madrugon": {
     "definition": "Levantarse muy temprano, antes de lo habitual.",
     "synonyms": [
+      "levantarse muy temprano",
       "madrugada"
     ],
     "example": {
@@ -625,8 +626,8 @@
       "text": "El madrugón lo dejó cansado."
     },
     "exampleSynonym": {
-      "word": "madrugada",
-      "text": "La madrugada lo dejó cansado."
+      "word": "levantarse muy temprano",
+      "text": "Levantarse tan temprano lo dejó cansado."
     }
   },
   "unilateralidad": {
@@ -744,6 +745,7 @@
   "round2642-fatalidad-inevitability": {
     "definition": "Hecho que se considera inevitable.",
     "synonyms": [
+      "era inevitable",
       "situación inevitable"
     ],
     "example": {
@@ -751,8 +753,8 @@
       "text": "Aceptó la fatalidad de su situación."
     },
     "exampleSynonym": {
-      "word": "situación inevitable",
-      "text": "Aceptó su situación inevitable."
+      "word": "era inevitable",
+      "text": "Aceptó que su situación era inevitable."
     }
   },
   "round2648-fecundidad-productivity": {
@@ -762,7 +764,7 @@
     ],
     "example": {
       "word": "fecundidad",
-      "text": "Valoraron la fecundidad de las ideas."
+      "text": "Valoraron la fecundidad del trabajo."
     },
     "exampleSynonym": {
       "word": "productividad",
@@ -1136,6 +1138,7 @@
   "round3086-incapacidad-understanding": {
     "definition": "Dificultad para entender algo.",
     "synonyms": [
+      "falta de capacidad",
       "falta de entendimiento"
     ],
     "example": {
@@ -1143,8 +1146,8 @@
       "text": "Reconoció su incapacidad para entenderlo."
     },
     "exampleSynonym": {
-      "word": "falta de entendimiento",
-      "text": "Reconoció su falta de entendimiento."
+      "word": "falta de capacidad",
+      "text": "Reconoció su falta de capacidad para entenderlo."
     }
   },
   "round3086-incapacidad-means": {
@@ -1164,6 +1167,7 @@
   "round3086-incapacidad-legal": {
     "definition": "Falta de capacidad legal para ciertos actos o cargos.",
     "synonyms": [
+      "falta de capacidad legal",
       "inhabilitación"
     ],
     "example": {
@@ -1171,8 +1175,8 @@
       "text": "El juez examinó su incapacidad legal."
     },
     "exampleSynonym": {
-      "word": "inhabilitación",
-      "text": "El juez examinó su inhabilitación."
+      "word": "falta de capacidad legal",
+      "text": "El juez examinó su falta de capacidad legal."
     }
   },
   "round3127-infidelidad-faith": {
@@ -1186,7 +1190,7 @@
     },
     "exampleSynonym": {
       "word": "falta de fe",
-      "text": "El texto hablaba de falta de fe."
+      "text": "El texto hablaba de falta de fe religiosa."
     }
   },
   "round3154-insensibilidad-emotional": {
@@ -1276,6 +1280,7 @@
   "parnaso-2": {
     "definition": "Poetas de un pueblo o una época.",
     "synonyms": [
+      "grupo de poetas",
       "conjunto de poetas"
     ],
     "example": {
@@ -1283,8 +1288,8 @@
       "text": "Estudió el parnaso local."
     },
     "exampleSynonym": {
-      "word": "conjunto de poetas",
-      "text": "Estudió el conjunto de poetas locales."
+      "word": "grupo de poetas",
+      "text": "Estudió el grupo de poetas locales."
     }
   },
   "pasera-3": {
@@ -1340,7 +1345,7 @@
     },
     "exampleSynonym": {
       "word": "alineado de fibras",
-      "text": "El alineado de fibras terminó pronto."
+      "text": "El alineado de fibras del algodón terminó pronto."
     }
   },
   "peloteo-2": {
