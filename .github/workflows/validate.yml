@@ -29,7 +29,10 @@ on:
 
 concurrency:
   group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  # Only a PR's older run is superseded. Pushes to main each get a finished run:
+  # the deploy pipeline pushes about once a minute, and cancelling would leave
+  # no result for any of them.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   check:
