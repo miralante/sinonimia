@@ -389,6 +389,20 @@
         "note": "Se conserva la vara del carro como sentido específico. El ejemplo mantiene la misma pieza.",
         "runtime": "pendiente de integrar en un lote de 50"
       }
+    },
+    "perroquete": {
+      "definition": "Mástil pequeño que sostiene una vela en la parte alta de un barco de vela.",
+      "synonyms": [
+        "mástil pequeño"
+      ],
+      "example": "El barco perdió el perroquete durante la tormenta.",
+      "exampleSynonym": "El barco perdió el mástil pequeño durante la tormenta.",
+      "source": "Índice activo y DLE https://dle.rae.es/perroquete y https://dle.rae.es/mastelerillo",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "Se conserva la posición alta del mástil y su función de sostener la vela.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     }
   }
 }
