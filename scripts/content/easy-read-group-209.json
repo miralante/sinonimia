@@ -44,6 +44,7 @@
   "ambrosia-spiritual-delight": {
     "definition": "Algo que produce un placer espiritual muy grande.",
     "synonyms": [
+      "gran placer",
       "deleite espiritual"
     ],
     "example": {
@@ -51,8 +52,8 @@
       "text": "Llamó ambrosía a aquella música."
     },
     "exampleSynonym": {
-      "word": "deleite espiritual",
-      "text": "Llamó deleite espiritual a aquella música."
+      "word": "gran placer",
+      "text": "Dijo que aquella música le daba un gran placer."
     }
   },
   "conglomerado-pressed-wood-board": {
@@ -84,8 +85,9 @@
     }
   },
   "credencial-document-for-a-role": {
-    "definition": "Documento que demuestra que alguien puede ejercer una función.",
+    "definition": "Papel que demuestra que alguien puede ejercer una función.",
     "synonyms": [
+      "papel de acreditación",
       "documento de acreditación"
     ],
     "example": {
@@ -93,13 +95,14 @@
       "text": "Mostró su credencial al entrar."
     },
     "exampleSynonym": {
-      "word": "documento de acreditación",
-      "text": "Mostró su documento de acreditación al entrar."
+      "word": "papel de acreditación",
+      "text": "Mostró su papel de acreditación al entrar."
     }
   },
   "credencial-diplomatic-document": {
     "definition": "Documento que presenta oficialmente a un embajador ante otro Estado.",
     "synonyms": [
+      "carta de presentación",
       "carta de presentación diplomática"
     ],
     "example": {
@@ -107,8 +110,8 @@
       "text": "Entregó su credencial al presidente."
     },
     "exampleSynonym": {
-      "word": "carta de presentación diplomática",
-      "text": "Entregó su carta de presentación diplomática al presidente."
+      "word": "carta de presentación",
+      "text": "Entregó su carta de presentación al presidente."
     }
   },
   "gallardo-brave": {
@@ -212,6 +215,7 @@
   "vasquismo-cultural-support": {
     "definition": "Apoyo a la cultura y la identidad vascas.",
     "synonyms": [
+      "apoyo",
       "defensa de la cultura vasca"
     ],
     "example": {
@@ -219,8 +223,8 @@
       "text": "Estudió el vasquismo del autor."
     },
     "exampleSynonym": {
-      "word": "defensa de la cultura vasca",
-      "text": "Estudió la defensa de la cultura vasca por el autor."
+      "word": "apoyo",
+      "text": "Estudió el apoyo del autor a la cultura vasca."
     }
   },
   "resbaladero-slide": {
@@ -352,6 +356,7 @@
   "tiquismiquis-excessive-pickiness": {
     "definition": "Reparos excesivos por cosas de poca importancia.",
     "synonyms": [
+      "reparos",
       "reparos exagerados"
     ],
     "example": {
@@ -359,8 +364,8 @@
       "text": "Se cansó de sus tiquismiquis."
     },
     "exampleSynonym": {
-      "word": "reparos exagerados",
-      "text": "Se cansó de sus reparos exagerados."
+      "word": "reparos",
+      "text": "Se cansó de sus reparos por cosas pequeñas."
     }
   },
   "servil-excessively-submissive": {
@@ -450,6 +455,7 @@
   "estilizar-make-figure-look-slimmer": {
     "definition": "Hacer que una figura parezca más delgada y elegante.",
     "synonyms": [
+      "dar una apariencia más delgada",
       "alargar visualmente"
     ],
     "example": {
@@ -457,8 +463,8 @@
       "text": "Buscó un corte para estilizar su figura."
     },
     "exampleSynonym": {
-      "word": "alargar visualmente",
-      "text": "Buscó un corte para alargar visualmente su figura."
+      "word": "dar una apariencia más delgada",
+      "text": "Buscó un corte para dar una apariencia más delgada a su figura."
     }
   },
   "sosegar-become-calm": {
