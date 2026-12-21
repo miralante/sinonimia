@@ -72,15 +72,16 @@
   "micrometrico": {
     "definition": "Que se relaciona con el aparato que mide distancias muy pequeñas.",
     "synonyms": [
+      "de gran precisión",
       "relacionado con el micrómetro"
     ],
     "example": {
       "word": "micrométrico",
-      "text": "El ajuste era micrométrico."
+      "text": "Era un ajuste micrométrico."
     },
     "exampleSynonym": {
-      "word": "relacionado con el micrómetro",
-      "text": "El ajuste estaba relacionado con el micrómetro."
+      "word": "de gran precisión",
+      "text": "Era un ajuste de gran precisión."
     }
   },
   "natatil": {
@@ -758,29 +759,31 @@
   "prudencial": {
     "definition": "Que se hace con cuidado para evitar riesgos.",
     "synonyms": [
+      "para evitar riesgos",
       "con prudencia"
     ],
     "example": {
       "word": "prudencial",
-      "text": "Fue un margen prudencial."
+      "text": "Se dejó un margen prudencial."
     },
     "exampleSynonym": {
-      "word": "con prudencia",
-      "text": "Se dejó un margen con prudencia."
+      "word": "para evitar riesgos",
+      "text": "Se dejó un margen para evitar riesgos."
     }
   },
   "refrangible": {
     "definition": "Que cambia de dirección al pasar a otro medio, como el agua.",
     "synonyms": [
+      "que podía cambiar de dirección",
       "que cambia de dirección"
     ],
     "example": {
       "word": "refrangible",
-      "text": "La luz era refrangible."
+      "text": "Era una luz refrangible."
     },
     "exampleSynonym": {
-      "word": "que cambia de dirección",
-      "text": "Era luz que cambia de dirección."
+      "word": "que podía cambiar de dirección",
+      "text": "Era una luz que podía cambiar de dirección."
     }
   },
   "reintegrable": {
@@ -1248,15 +1251,16 @@
   "latitudinal": {
     "definition": "Que se extiende a lo largo de una línea de latitud.",
     "synonyms": [
+      "medida por su latitud",
       "de latitud"
     ],
     "example": {
       "word": "latitudinal",
-      "text": "Era una extensión latitudinal."
+      "text": "Era una distancia latitudinal."
     },
     "exampleSynonym": {
-      "word": "de latitud",
-      "text": "Era una distancia medida en grados de latitud."
+      "word": "medida por su latitud",
+      "text": "Era una distancia medida por su latitud."
     }
   },
   "polifago": {

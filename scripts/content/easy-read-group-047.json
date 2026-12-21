@@ -450,6 +450,7 @@
   "ejecutivo-adjetivo": {
     "definition": "Que pone en práctica una decisión.",
     "synonyms": [
+      "encargado de ejecutar decisiones",
       "encargado de ejecutar"
     ],
     "example": {
@@ -457,7 +458,7 @@
       "text": "Era un cargo ejecutivo."
     },
     "exampleSynonym": {
-      "word": "encargado de ejecutar",
+      "word": "encargado de ejecutar decisiones",
       "text": "Era un cargo encargado de ejecutar decisiones."
     }
   },
@@ -580,7 +581,7 @@
     ],
     "example": {
       "word": "perlado",
-      "text": "El detalle era perlado."
+      "text": "Era un detalle perlado."
     },
     "exampleSynonym": {
       "word": "con forma de perla",
@@ -590,6 +591,7 @@
   "permeable-2": {
     "definition": "Que se deja influir por opiniones ajenas.",
     "synonyms": [
+      "se dejaba influir",
       "influenciable"
     ],
     "example": {
@@ -597,8 +599,8 @@
       "text": "Era permeable a esas ideas."
     },
     "exampleSynonym": {
-      "word": "influenciable",
-      "text": "Era influenciable por esas ideas."
+      "word": "se dejaba influir",
+      "text": "Se dejaba influir por esas ideas."
     }
   },
   "round2648-fecundo-productive": {

@@ -142,20 +142,22 @@
   "alimentador": {
     "definition": "Que da alimento. También es una pieza que suministra energía o materiales.",
     "synonyms": [
+      "que suministraba material",
       "que alimenta"
     ],
     "example": {
       "word": "alimentador",
-      "text": "Era un dispositivo alimentador."
+      "text": "Era un dispositivo alimentador de la máquina."
     },
     "exampleSynonym": {
-      "word": "que alimenta",
-      "text": "Era un dispositivo que alimenta la máquina."
+      "word": "que suministraba material",
+      "text": "Era un dispositivo que suministraba material a la máquina."
     }
   },
   "alinador": {
     "definition": "Que añade aliño a la comida. También puede ser quien lo hace.",
     "synonyms": [
+      "que aliñaba la comida",
       "que aliña"
     ],
     "example": {
@@ -163,8 +165,8 @@
       "text": "Era un cocinero aliñador."
     },
     "exampleSynonym": {
-      "word": "que aliña",
-      "text": "Era un cocinero que aliña la comida."
+      "word": "que aliñaba la comida",
+      "text": "Era un cocinero que aliñaba la comida."
     }
   },
   "alisador": {
@@ -478,6 +480,7 @@
   "apilador": {
     "definition": "Que coloca cosas unas encima de otras. También puede ser una máquina.",
     "synonyms": [
+      "que apilaba cajas",
       "que apila"
     ],
     "example": {
@@ -485,13 +488,14 @@
       "text": "Era una máquina apiladora."
     },
     "exampleSynonym": {
-      "word": "que apila",
-      "text": "Era una máquina que apila cajas."
+      "word": "que apilaba cajas",
+      "text": "Era una máquina que apilaba cajas."
     }
   },
   "aplacador": {
     "definition": "Que calma un enfado o una inquietud.",
     "synonyms": [
+      "que calmaba",
       "que calma"
     ],
     "example": {
@@ -499,8 +503,8 @@
       "text": "Tuvo un efecto aplacador."
     },
     "exampleSynonym": {
-      "word": "que calma",
-      "text": "Tuvo un efecto que calma el ánimo."
+      "word": "que calmaba",
+      "text": "Tuvo un efecto que calmaba el ánimo."
     }
   },
   "apodador": {
@@ -576,6 +580,7 @@
   "aprensador": {
     "definition": "Que aprieta algo con una prensa. También puede ser la máquina que lo hace.",
     "synonyms": [
+      "que prensaba",
       "que prensa"
     ],
     "example": {
@@ -583,8 +588,8 @@
       "text": "Era un aparato aprensador."
     },
     "exampleSynonym": {
-      "word": "que prensa",
-      "text": "Era un aparato que prensa materiales."
+      "word": "que prensaba",
+      "text": "Era un aparato que prensaba materiales."
     }
   },
   "apriesa": {
@@ -604,15 +609,16 @@
   "aprobador": {
     "definition": "Que da su aprobación. También puede ser quien aprueba algo.",
     "synonyms": [
+      "que mostraba su aprobación",
       "que aprueba"
     ],
     "example": {
       "word": "aprobador",
-      "text": "Era un gesto aprobador."
+      "text": "Hizo un gesto aprobador."
     },
     "exampleSynonym": {
-      "word": "que aprueba",
-      "text": "Era un gesto que aprueba la propuesta."
+      "word": "que mostraba su aprobación",
+      "text": "Hizo un gesto que mostraba su aprobación."
     }
   },
   "aprobativo": {
@@ -632,6 +638,7 @@
   "apropiador": {
     "definition": "Que toma algo como propio. También puede ser quien lo hace.",
     "synonyms": [
+      "que se apropiaba",
       "que se apropia"
     ],
     "example": {
@@ -639,13 +646,14 @@
       "text": "Era un personaje apropiador."
     },
     "exampleSynonym": {
-      "word": "que se apropia",
-      "text": "Era un personaje que se apropia de bienes ajenos."
+      "word": "que se apropiaba",
+      "text": "Era un personaje que se apropiaba de bienes ajenos."
     }
   },
   "aprovechador": {
     "definition": "Que saca partido de algo. También puede ser quien lo hace.",
     "synonyms": [
+      "que aprovechaba",
       "que aprovecha"
     ],
     "example": {
@@ -653,8 +661,8 @@
       "text": "Era un joven aprovechador."
     },
     "exampleSynonym": {
-      "word": "que aprovecha",
-      "text": "Era un joven que aprovecha las oportunidades."
+      "word": "que aprovechaba",
+      "text": "Era un joven que aprovechaba las oportunidades."
     }
   },
   "aquejador": {
@@ -702,15 +710,16 @@
   "arcaizante": {
     "definition": "Que usa palabras o estilos antiguos.",
     "synonyms": [
+      "que usaba formas antiguas",
       "que usa formas antiguas"
     ],
     "example": {
       "word": "arcaizante",
-      "text": "Su estilo era arcaizante."
+      "text": "Era un estilo arcaizante."
     },
     "exampleSynonym": {
-      "word": "que usa formas antiguas",
-      "text": "Era un estilo que usa formas antiguas."
+      "word": "que usaba formas antiguas",
+      "text": "Era un estilo que usaba formas antiguas."
     }
   },
   "arcilloso": {
@@ -730,15 +739,16 @@
   "arengador": {
     "definition": "Que habla para animar a un grupo. También puede ser quien lo hace.",
     "synonyms": [
+      "que animaba al grupo",
       "que anima al grupo"
     ],
     "example": {
       "word": "arengador",
-      "text": "Era un hábil arengador."
+      "text": "Era un orador arengador."
     },
     "exampleSynonym": {
-      "word": "que anima al grupo",
-      "text": "Era un orador que anima al grupo."
+      "word": "que animaba al grupo",
+      "text": "Era un orador que animaba al grupo."
     }
   },
   "arenoso": {
