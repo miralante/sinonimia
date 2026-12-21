@@ -254,6 +254,7 @@
   "pagadero": {
     "definition": "Que debe pagarse en una fecha o plazo señalado.",
     "synonyms": [
+      "que debía hacerse",
       "con fecha señalada"
     ],
     "example": {
@@ -261,8 +262,8 @@
       "text": "Era un pago pagadero en junio."
     },
     "exampleSynonym": {
-      "word": "con fecha señalada",
-      "text": "Era un pago con fecha señalada."
+      "word": "que debía hacerse",
+      "text": "Era un pago que debía hacerse en junio."
     }
   },
   "paradigmatico": {
@@ -906,7 +907,7 @@
     },
     "exampleSynonym": {
       "word": "propenso",
-      "text": "Era propenso a equivocarse."
+      "text": "Era un hombre propenso a equivocarse."
     }
   },
   "profetico": {
@@ -1130,7 +1131,7 @@
     },
     "exampleSynonym": {
       "word": "cada quince días",
-      "text": "Había una reunión cada quince días."
+      "text": "Era una reunión cada quince días."
     }
   },
   "quindecimo": {
@@ -1158,12 +1159,13 @@
     },
     "exampleSynonym": {
       "word": "cada quince años",
-      "text": "Había una celebración cada quince años."
+      "text": "Era una celebración cada quince años."
     }
   },
   "quinquenal": {
     "definition": "Que se repite cada cinco años.",
     "synonyms": [
+      "para cinco años",
       "cada cinco años"
     ],
     "example": {
@@ -1171,8 +1173,8 @@
       "text": "Era un plan quinquenal."
     },
     "exampleSynonym": {
-      "word": "cada cinco años",
-      "text": "Había un plan cada cinco años."
+      "word": "para cinco años",
+      "text": "Era un plan para cinco años."
     }
   },
   "rasante": {

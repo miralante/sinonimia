@@ -72,6 +72,7 @@
   "enciclopedico": {
     "definition": "Que reúne información sobre muchos temas.",
     "synonyms": [
+      "muy amplio",
       "amplio"
     ],
     "example": {
@@ -79,7 +80,7 @@
       "text": "Era un saber enciclopédico."
     },
     "exampleSynonym": {
-      "word": "amplio",
+      "word": "muy amplio",
       "text": "Era un saber muy amplio."
     }
   },
@@ -338,6 +339,7 @@
   "insinuante": {
     "definition": "Que da a entender algo sin decirlo directamente.",
     "synonyms": [
+      "que insinuaba",
       "que insinúa"
     ],
     "example": {
@@ -345,8 +347,8 @@
       "text": "Fue una mirada insinuante."
     },
     "exampleSynonym": {
-      "word": "que insinúa",
-      "text": "Fue una mirada que insinúa algo."
+      "word": "que insinuaba",
+      "text": "Fue una mirada que insinuaba algo."
     }
   },
   "insociable": {
@@ -506,6 +508,7 @@
   "invitador": {
     "definition": "Que invita a alguien a participar.",
     "synonyms": [
+      "que invitaba",
       "que invita"
     ],
     "example": {
@@ -513,8 +516,8 @@
       "text": "Era un gesto invitador."
     },
     "exampleSynonym": {
-      "word": "que invita",
-      "text": "Era un gesto que invita a participar."
+      "word": "que invitaba",
+      "text": "Era un gesto que invitaba a participar."
     }
   },
   "iracundo": {
@@ -1010,6 +1013,7 @@
   "definidor": {
     "definition": "Que ayuda a explicar qué es algo.",
     "synonyms": [
+      "que definía",
       "que define"
     ],
     "example": {
@@ -1017,8 +1021,8 @@
       "text": "Era un rasgo definidor."
     },
     "exampleSynonym": {
-      "word": "que define",
-      "text": "Era un rasgo que define el grupo."
+      "word": "que definía",
+      "text": "Era un rasgo que definía el grupo."
     }
   },
   "ponderativo": {
@@ -1178,6 +1182,7 @@
   "round2475-escrutador-examiner": {
     "definition": "Que examina algo con mucho cuidado.",
     "synonyms": [
+      "que examinaba",
       "que examina"
     ],
     "example": {
@@ -1185,8 +1190,8 @@
       "text": "Era un lector escrutador."
     },
     "exampleSynonym": {
-      "word": "que examina",
-      "text": "Era un lector que examina cada detalle."
+      "word": "que examinaba",
+      "text": "Era un lector que examinaba cada detalle."
     }
   },
   "round2506-esperpentico-writing-style": {

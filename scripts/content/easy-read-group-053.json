@@ -374,7 +374,7 @@
     },
     "exampleSynonym": {
       "word": "cada tres años",
-      "text": "Había una reunión cada tres años."
+      "text": "Era una reunión cada tres años."
     }
   },
   "trimensual": {
@@ -388,7 +388,7 @@
     },
     "exampleSynonym": {
       "word": "tres veces al mes",
-      "text": "Había una visita tres veces al mes."
+      "text": "Era una visita que se repetía tres veces al mes."
     }
   },
   "trimero": {
@@ -416,7 +416,7 @@
     },
     "exampleSynonym": {
       "word": "tres veces por semana",
-      "text": "Había una clase tres veces por semana."
+      "text": "Era una clase que se repetía tres veces por semana."
     }
   },
   "trunco": {
@@ -758,6 +758,7 @@
   "avergonzado": {
     "definition": "Que siente vergüenza por algo.",
     "synonyms": [
+      "lleno de vergüenza",
       "que siente vergüenza"
     ],
     "example": {
@@ -765,8 +766,8 @@
       "text": "Se veía avergonzado."
     },
     "exampleSynonym": {
-      "word": "que siente vergüenza",
-      "text": "Era alguien que siente vergüenza."
+      "word": "lleno de vergüenza",
+      "text": "Se veía lleno de vergüenza."
     }
   },
   "avido": {
@@ -912,15 +913,16 @@
   "circundante": {
     "definition": "Que rodea algo.",
     "synonyms": [
+      "que rodeaba",
       "que rodea"
     ],
     "example": {
       "word": "circundante",
-      "text": "Era un terreno circundante."
+      "text": "Era el terreno circundante."
     },
     "exampleSynonym": {
-      "word": "que rodea",
-      "text": "Era un terreno que rodea la casa."
+      "word": "que rodeaba",
+      "text": "Era el terreno que rodeaba la casa."
     }
   },
   "comunal": {

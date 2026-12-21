@@ -282,6 +282,7 @@
   "corroborante": {
     "definition": "Que confirma algo. También describe lo que fortalece.",
     "synonyms": [
+      "que confirmaba",
       "que confirma"
     ],
     "example": {
@@ -289,8 +290,8 @@
       "text": "Era una prueba corroborante."
     },
     "exampleSynonym": {
-      "word": "que confirma",
-      "text": "Era una prueba que confirma el dato."
+      "word": "que confirmaba",
+      "text": "Era una prueba que confirmaba el dato."
     }
   },
   "coruscante": {
@@ -520,6 +521,7 @@
   "globalizante": {
     "definition": "Que reúne o integra distintos lugares o aspectos.",
     "synonyms": [
+      "que integraba varios aspectos",
       "que integra"
     ],
     "example": {
@@ -527,8 +529,8 @@
       "text": "Era una visión globalizante."
     },
     "exampleSynonym": {
-      "word": "que integra",
-      "text": "Era una visión que integra varios aspectos."
+      "word": "que integraba varios aspectos",
+      "text": "Era una visión que integraba varios aspectos."
     }
   },
   "inelegante": {
@@ -940,6 +942,7 @@
   "reminiscente": {
     "definition": "Que hace recordar algo de otra época.",
     "synonyms": [
+      "que recordaba",
       "que recuerda"
     ],
     "example": {
@@ -947,13 +950,14 @@
       "text": "Era un estilo reminiscente del pasado."
     },
     "exampleSynonym": {
-      "word": "que recuerda",
-      "text": "Era un estilo que recuerda al pasado."
+      "word": "que recordaba",
+      "text": "Era un estilo que recordaba al pasado."
     }
   },
   "resolvente": {
     "definition": "Que ayuda a resolver una dificultad.",
     "synonyms": [
+      "que daba solución",
       "que da solución"
     ],
     "example": {
@@ -961,8 +965,8 @@
       "text": "Era una medida resolvente."
     },
     "exampleSynonym": {
-      "word": "que da solución",
-      "text": "Era una medida que da solución al problema."
+      "word": "que daba solución",
+      "text": "Era una medida que daba solución al problema."
     }
   },
   "rusiente": {
@@ -1150,6 +1154,7 @@
   "retentivo": {
     "definition": "Que conserva recuerdos o información.",
     "synonyms": [
+      "que retenía información",
       "que retiene"
     ],
     "example": {
@@ -1157,8 +1162,8 @@
       "text": "Tenía una memoria retentiva."
     },
     "exampleSynonym": {
-      "word": "que retiene",
-      "text": "Tenía una memoria que retiene información."
+      "word": "que retenía información",
+      "text": "Tenía una memoria que retenía información."
     }
   },
   "instantanea": {
@@ -1178,6 +1183,7 @@
   "dispersor": {
     "definition": "Que esparce algo.",
     "synonyms": [
+      "que esparcía",
       "que esparce"
     ],
     "example": {
@@ -1185,8 +1191,8 @@
       "text": "Era un aparato dispersor."
     },
     "exampleSynonym": {
-      "word": "que esparce",
-      "text": "Era un aparato que esparce semillas."
+      "word": "que esparcía",
+      "text": "Era un aparato que esparcía semillas."
     }
   },
   "esquematico": {
@@ -1206,6 +1212,7 @@
   "explicativo": {
     "definition": "Que ayuda a entender algo.",
     "synonyms": [
+      "que aclaraba",
       "que aclara"
     ],
     "example": {
@@ -1213,13 +1220,14 @@
       "text": "Era un texto explicativo."
     },
     "exampleSynonym": {
-      "word": "que aclara",
-      "text": "Era un texto que aclara la duda."
+      "word": "que aclaraba",
+      "text": "Era un texto que aclaraba la duda."
     }
   },
   "habilitante": {
     "definition": "Que da permiso legal para actuar.",
     "synonyms": [
+      "que autorizaba",
       "que autoriza"
     ],
     "example": {
@@ -1227,13 +1235,14 @@
       "text": "Era una norma habilitante."
     },
     "exampleSynonym": {
-      "word": "que autoriza",
-      "text": "Era una norma que autoriza la actividad."
+      "word": "que autorizaba",
+      "text": "Era una norma que autorizaba la actividad."
     }
   },
   "limitador": {
     "definition": "Que pone límites a algo.",
     "synonyms": [
+      "que limitaba",
       "que limita"
     ],
     "example": {
@@ -1241,8 +1250,8 @@
       "text": "Era un dispositivo limitador."
     },
     "exampleSynonym": {
-      "word": "que limita",
-      "text": "Era un dispositivo que limita la velocidad."
+      "word": "que limitaba",
+      "text": "Era un dispositivo que limitaba la velocidad."
     }
   },
   "micaceo": {
@@ -1304,6 +1313,7 @@
   "discriminador": {
     "definition": "Que distingue cosas. También describe un trato injusto por alguna característica.",
     "synonyms": [
+      "que distinguía",
       "que distingue"
     ],
     "example": {
@@ -1311,8 +1321,8 @@
       "text": "Era un criterio discriminador."
     },
     "exampleSynonym": {
-      "word": "que distingue",
-      "text": "Era un criterio que distingue los casos."
+      "word": "que distinguía",
+      "text": "Era un criterio que distinguía los casos."
     }
   },
   "mnemonico": {
