@@ -299,6 +299,33 @@
       "example": "El relato describe a un gobernante sanguinoso.",
       "exampleSynonym": "El relato describe a un gobernante sanguinario.",
       "source": "Índice activo: round5111-sanguinoso-bloodthirsty; propuesta parcial pendiente de revisión completa"
+    },
+    "desarme": {
+      "definition": "Quitar las armas a una persona o un grupo.",
+      "synonyms": [
+        "retirada de armas"
+      ],
+      "example": "El informe describe el desarme del grupo.",
+      "exampleSynonym": "El informe describe la retirada de armas del grupo.",
+      "source": "Índice activo: desarme; propuesta parcial pendiente de revisión completa"
+    },
+    "justa": {
+      "definition": "Competición antigua entre dos personas a caballo.",
+      "synonyms": [
+        "duelo a caballo"
+      ],
+      "example": "El torneo incluía una justa.",
+      "exampleSynonym": "El torneo incluía un duelo a caballo.",
+      "source": "Índice activo: justa; propuesta parcial pendiente de revisión completa"
+    },
+    "poliorcetica": {
+      "definition": "Estudio antiguo de las defensas y los asedios de ciudades.",
+      "synonyms": [
+        "estudio de los asedios"
+      ],
+      "example": "El libro trata de la poliorcética.",
+      "exampleSynonym": "El libro trata del estudio de los asedios.",
+      "source": "Índice activo: poliorcetica; propuesta parcial pendiente de revisión completa"
     }
   }
 }
