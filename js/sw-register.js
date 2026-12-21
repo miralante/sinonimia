@@ -5,7 +5,7 @@
  *
  * Kept as an external file (not inline) so the CSP `script-src 'self'`
  * allows it: inline <script> blocks are blocked, but <script src="…">
- * pointing at a same-origin file is fine (see js/bootstrap-i18n.js for
+ * pointing at a same-origin file is fine (see js/prepaint.js for
  * the same pattern). Same-origin './sw.js' keeps the CSP `worker-src
  * 'self'` directive happy. The install handler in sw.js is what
  * pre-caches the app shell listed in FILES. See CLAUDE.md §B.1 for the
