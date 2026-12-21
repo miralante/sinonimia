@@ -226,15 +226,16 @@
   "moroso": {
     "definition": "Que no paga una deuda dentro del plazo acordado.",
     "synonyms": [
+      "que debía pagos",
       "deudor atrasado"
     ],
     "example": {
       "word": "moroso",
-      "text": "El vecino era moroso."
+      "text": "Era un vecino moroso."
     },
     "exampleSynonym": {
-      "word": "deudor atrasado",
-      "text": "El vecino era un deudor atrasado."
+      "word": "que debía pagos",
+      "text": "Era un vecino que debía pagos."
     }
   },
   "donante": {
@@ -608,11 +609,11 @@
     ],
     "example": {
       "word": "hermético",
-      "text": "El envase era hermético."
+      "text": "Era un envase hermético."
     },
     "exampleSynonym": {
       "word": "sellado",
-      "text": "El envase estaba sellado."
+      "text": "Era un envase sellado."
     }
   },
   "innovador": {
@@ -678,25 +679,26 @@
     ],
     "example": {
       "word": "rentista",
-      "text": "El rentista vivía de sus propiedades."
+      "text": "Era un rentista del pueblo."
     },
     "exampleSynonym": {
       "word": "persona que vive de rentas",
-      "text": "La persona que vive de rentas vivía de sus propiedades."
+      "text": "Era una persona que vive de rentas del pueblo."
     }
   },
   "apelable": {
     "definition": "Que se puede pedir a un juez que revise.",
     "synonyms": [
+      "que admitía apelación",
       "admitía apelación"
     ],
     "example": {
       "word": "apelable",
-      "text": "La decisión era apelable."
+      "text": "Era una decisión apelable."
     },
     "exampleSynonym": {
-      "word": "admitía apelación",
-      "text": "La decisión admitía apelación."
+      "word": "que admitía apelación",
+      "text": "Era una decisión que admitía apelación."
     }
   },
   "ajerezado": {
@@ -706,11 +708,11 @@
     ],
     "example": {
       "word": "ajerezado",
-      "text": "El caldo estaba ajerezado."
+      "text": "Era un caldo ajerezado."
     },
     "exampleSynonym": {
       "word": "con sabor a jerez",
-      "text": "El caldo estaba hecho con sabor a jerez."
+      "text": "Era un caldo con sabor a jerez."
     }
   },
   "dulzaino": {

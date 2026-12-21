@@ -174,11 +174,11 @@
     ],
     "example": {
       "word": "embargable",
-      "text": "El bien era embargable."
+      "text": "Era un bien embargable."
     },
     "exampleSynonym": {
       "word": "sujeto a embargo",
-      "text": "El bien estaba sujeto a embargo."
+      "text": "Era un bien sujeto a embargo."
     }
   },
   "homologable": {
@@ -216,11 +216,11 @@
     ],
     "example": {
       "word": "litigioso",
-      "text": "El terreno era litigioso."
+      "text": "Era un terreno litigioso."
     },
     "exampleSynonym": {
       "word": "en disputa legal",
-      "text": "El terreno estaba en disputa legal."
+      "text": "Era un terreno en disputa legal."
     }
   },
   "alimentario": {
@@ -300,25 +300,26 @@
     ],
     "example": {
       "word": "asegurable",
-      "text": "El bien era asegurable."
+      "text": "Era un bien asegurable."
     },
     "exampleSynonym": {
       "word": "podía asegurarse",
-      "text": "El bien podía asegurarse."
+      "text": "Era un bien que podía asegurarse."
     }
   },
   "legalizable": {
     "definition": "Que puede hacerse legal si cumple ciertos requisitos.",
     "synonyms": [
+      "podía hacerse legal",
       "podía regularizarse"
     ],
     "example": {
       "word": "legalizable",
-      "text": "El cambio era legalizable."
+      "text": "Era un cambio legalizable."
     },
     "exampleSynonym": {
-      "word": "podía regularizarse",
-      "text": "El cambio podía regularizarse."
+      "word": "podía hacerse legal",
+      "text": "Era un cambio que podía hacerse legal."
     }
   },
   "adoptable": {
@@ -328,11 +329,11 @@
     ],
     "example": {
       "word": "adoptable",
-      "text": "El animal era adoptable."
+      "text": "Era un animal adoptable."
     },
     "exampleSynonym": {
       "word": "podía adoptarse",
-      "text": "El animal podía adoptarse."
+      "text": "Era un animal que podía adoptarse."
     }
   },
   "adoptante": {
@@ -356,11 +357,11 @@
     ],
     "example": {
       "word": "arbitrable",
-      "text": "El conflicto era arbitrable."
+      "text": "Era un conflicto arbitrable."
     },
     "exampleSynonym": {
       "word": "admitía arbitraje",
-      "text": "El conflicto admitía arbitraje."
+      "text": "Era un conflicto que admitía arbitraje."
     }
   },
   "educable": {
@@ -380,15 +381,16 @@
   "inaplicable": {
     "definition": "Que no se puede usar en un caso concreto.",
     "synonyms": [
+      "que no se podía usar",
       "no era aplicable"
     ],
     "example": {
       "word": "inaplicable",
-      "text": "La norma era inaplicable allí."
+      "text": "Era una norma inaplicable allí."
     },
     "exampleSynonym": {
-      "word": "no era aplicable",
-      "text": "La norma no era aplicable allí."
+      "word": "que no se podía usar",
+      "text": "Era una norma que no se podía usar allí."
     }
   },
   "pensionado": {
@@ -422,15 +424,16 @@
   "consumible": {
     "definition": "Que se gasta al usarlo. También, producto que hay que reponer.",
     "synonyms": [
+      "que se gasta al usarlo",
       "se gasta al usarlo"
     ],
     "example": {
       "word": "consumible",
-      "text": "El material es consumible."
+      "text": "Era un material consumible."
     },
     "exampleSynonym": {
-      "word": "se gasta al usarlo",
-      "text": "El material se gasta al usarlo."
+      "word": "que se gasta al usarlo",
+      "text": "Era un material que se gasta al usarlo."
     }
   },
   "deudo": {
@@ -450,15 +453,16 @@
   "sancionable": {
     "definition": "Que puede recibir un castigo por incumplir una norma.",
     "synonyms": [
+      "que podía castigarse",
       "podía castigarse"
     ],
     "example": {
       "word": "sancionable",
-      "text": "La falta era sancionable."
+      "text": "Era una falta sancionable."
     },
     "exampleSynonym": {
-      "word": "podía castigarse",
-      "text": "La falta podía castigarse."
+      "word": "que podía castigarse",
+      "text": "Era una falta que podía castigarse."
     }
   },
   "asistematico": {
@@ -478,43 +482,46 @@
   "cobrable": {
     "definition": "Que se puede reclamar para recibir el pago.",
     "synonyms": [
+      "que se podía cobrar",
       "se podía cobrar"
     ],
     "example": {
       "word": "cobrable",
-      "text": "La deuda era cobrable."
+      "text": "Era una deuda cobrable."
     },
     "exampleSynonym": {
-      "word": "se podía cobrar",
-      "text": "La deuda se podía cobrar."
+      "word": "que se podía cobrar",
+      "text": "Era una deuda que se podía cobrar."
     }
   },
   "incobrable": {
     "definition": "Que no se puede cobrar, como una deuda.",
     "synonyms": [
+      "que no se podía cobrar",
       "que no se puede cobrar"
     ],
     "example": {
       "word": "incobrable",
-      "text": "La deuda era incobrable."
+      "text": "Era una deuda incobrable."
     },
     "exampleSynonym": {
-      "word": "que no se puede cobrar",
-      "text": "Era una deuda que no se puede cobrar."
+      "word": "que no se podía cobrar",
+      "text": "Era una deuda que no se podía cobrar."
     }
   },
   "inadmisible": {
     "definition": "Que no cumple las condiciones para ser aceptado.",
     "synonyms": [
+      "que no se podía aceptar",
       "que no se puede aceptar"
     ],
     "example": {
       "word": "inadmisible",
-      "text": "El recurso era inadmisible."
+      "text": "Era un recurso inadmisible."
     },
     "exampleSynonym": {
-      "word": "que no se puede aceptar",
-      "text": "Era un recurso que no se puede aceptar."
+      "word": "que no se podía aceptar",
+      "text": "Era un recurso que no se podía aceptar."
     }
   },
   "licenciado": {
@@ -646,29 +653,31 @@
   "reducible": {
     "definition": "Que puede hacerse más pequeño o disminuir.",
     "synonyms": [
+      "que podía reducirse",
       "puede reducirse"
     ],
     "example": {
       "word": "reducible",
-      "text": "El tamaño es reducible."
+      "text": "Era un tamaño reducible."
     },
     "exampleSynonym": {
-      "word": "puede reducirse",
-      "text": "El tamaño puede reducirse."
+      "word": "que podía reducirse",
+      "text": "Era un tamaño que podía reducirse."
     }
   },
   "irreducible": {
     "definition": "Que no puede reducirse ni simplificarse más.",
     "synonyms": [
+      "que no podía simplificarse",
       "no puede simplificarse"
     ],
     "example": {
       "word": "irreducible",
-      "text": "La fracción es irreducible."
+      "text": "Era una fracción irreducible."
     },
     "exampleSynonym": {
-      "word": "no puede simplificarse",
-      "text": "La fracción no puede simplificarse."
+      "word": "que no podía simplificarse",
+      "text": "Era una fracción que no podía simplificarse."
     }
   },
   "educado": {
