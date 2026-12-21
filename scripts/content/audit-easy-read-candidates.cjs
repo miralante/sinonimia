@@ -18,6 +18,15 @@ const invalid = Object.keys(candidates.entries).filter(id=>!active.has(id)||revi
 if (invalid.length) throw Error('Candidatas fuera del conjunto pendiente: '+invalid.join(', '));
 for (const [id,e] of Object.entries(candidates.entries)) {
   if (!e.definition || !e.synonyms?.length || !e.example || !e.exampleSynonym || !e.source) throw Error('Borrador incompleto: '+id);
+  for (const field of ['definition', 'example', 'exampleSynonym']) {
+    const sentences = e[field].split(/[.!?]+/).filter(s => s.trim());
+    if (sentences.some(s => (s.match(/[\p{L}\p{N}]+/gu) || []).length > 12)) {
+      throw Error('Frase demasiado larga: ' + id + ' / ' + field);
+    }
+  }
+  if (!e.synonyms.some(s => e.exampleSynonym.toLocaleLowerCase('es').includes(s.toLocaleLowerCase('es')))) {
+    throw Error('Sinónimo ausente del ejemplo: ' + id);
+  }
   if (e.definition.split(/[.!?]+/).filter(s=>s.trim()).length>2) throw Error('Demasiadas frases: '+id);
 }
 console.log(JSON.stringify({active:active.size,reviewed:reviewed.size,pending:pending.length,candidates:Object.keys(candidates.entries).length,excludedActive:[...active.keys()].filter(id=>exclusions.has(id)).length},null,2));
