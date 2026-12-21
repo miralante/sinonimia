@@ -239,7 +239,12 @@
       ],
       "example": "Conserva una broncha de plata.",
       "exampleSynonym": "Conserva un broche antiguo de plata.",
-      "source": "Índice activo: broncha; acepción independiente no técnica"
+      "source": "Índice activo y DLE https://dle.rae.es/broncha . El borrador cubre solo una acepción.",
+      "review": {
+        "state": "acepcion_parcial",
+        "note": "El índice contiene otra acepción especializada. Falta integrar todas las acepciones activas.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "charpa": {
       "definition": "En medicina, tela que sostiene el brazo doblado.",
@@ -248,7 +253,12 @@
       ],
       "example": "Le pusieron una charpa.",
       "exampleSynonym": "Le pusieron un cabestrillo.",
-      "source": "Índice activo: charpa; acepción independiente no técnica"
+      "source": "Índice activo y DLE https://dle.rae.es/charpa . El borrador cubre solo una acepción.",
+      "review": {
+        "state": "acepcion_parcial",
+        "note": "El índice contiene otra acepción especializada. Falta integrar todas las acepciones activas.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "barbeta": {
       "definition": "En el mar, trozo de cuerda.",
@@ -257,7 +267,12 @@
       ],
       "example": "Guardó la barbeta.",
       "exampleSynonym": "Guardó el trozo de cuerda.",
-      "source": "Índice activo: barbeta; acepción independiente no técnica"
+      "source": "Índice activo y DLE https://dle.rae.es/barbeta . El borrador cubre solo una acepción.",
+      "review": {
+        "state": "acepcion_parcial",
+        "note": "El índice contiene otra acepción especializada. Falta integrar todas las acepciones activas.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "catapultar": {
       "definition": "Dar fama o llevar rápidamente a alguien hacia una meta. Se usa en sentido figurado.",
