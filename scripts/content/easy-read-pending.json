@@ -1,0 +1,1477 @@
+{
+  "language": "es",
+  "entries": [
+    {
+      "id": "aflatoxina",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "amartillar",
+      "status": "pendiente"
+    },
+    {
+      "id": "ametrallador",
+      "status": "pendiente"
+    },
+    {
+      "id": "ametrallar",
+      "status": "pendiente"
+    },
+    {
+      "id": "apunear",
+      "status": "pendiente"
+    },
+    {
+      "id": "arbolete",
+      "status": "pendiente"
+    },
+    {
+      "id": "arcabuz",
+      "status": "pendiente"
+    },
+    {
+      "id": "arcabuzazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "archa",
+      "status": "pendiente"
+    },
+    {
+      "id": "archero",
+      "status": "pendiente"
+    },
+    {
+      "id": "armamentismo",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "armeria-fabricacion-armas",
+      "status": "pendiente"
+    },
+    {
+      "id": "armeria-tienda-armas",
+      "status": "pendiente"
+    },
+    {
+      "id": "armon",
+      "status": "pendiente"
+    },
+    {
+      "id": "arponear",
+      "status": "pendiente"
+    },
+    {
+      "id": "arremetedero",
+      "status": "pendiente"
+    },
+    {
+      "id": "arriaz",
+      "status": "pendiente"
+    },
+    {
+      "id": "artificiero",
+      "status": "pendiente"
+    },
+    {
+      "id": "artillar",
+      "status": "pendiente"
+    },
+    {
+      "id": "asaetar",
+      "status": "pendiente"
+    },
+    {
+      "id": "asaeteador",
+      "status": "pendiente"
+    },
+    {
+      "id": "asaetear",
+      "status": "pendiente"
+    },
+    {
+      "id": "astero",
+      "status": "pendiente"
+    },
+    {
+      "id": "astil-arrow-shaft",
+      "status": "pendiente"
+    },
+    {
+      "id": "atrincherar",
+      "status": "pendiente"
+    },
+    {
+      "id": "avambrazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "azagaya",
+      "status": "pendiente"
+    },
+    {
+      "id": "babera",
+      "status": "pendiente"
+    },
+    {
+      "id": "baberol",
+      "status": "pendiente"
+    },
+    {
+      "id": "balazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "baleador",
+      "status": "pendiente"
+    },
+    {
+      "id": "balin",
+      "status": "pendiente"
+    },
+    {
+      "id": "balistico",
+      "status": "pendiente"
+    },
+    {
+      "id": "ballesta",
+      "status": "pendiente"
+    },
+    {
+      "id": "ballestada",
+      "status": "pendiente"
+    },
+    {
+      "id": "ballestazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "ballesteria",
+      "status": "pendiente"
+    },
+    {
+      "id": "balteo",
+      "status": "pendiente"
+    },
+    {
+      "id": "banderilla-palo-toreo",
+      "status": "pendiente"
+    },
+    {
+      "id": "banderillear",
+      "status": "pendiente"
+    },
+    {
+      "id": "baqueta",
+      "status": "pendiente"
+    },
+    {
+      "id": "barbeta",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "barbote",
+      "status": "pendiente"
+    },
+    {
+      "id": "barreno",
+      "status": "pendiente"
+    },
+    {
+      "id": "batallador-1479-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "batida",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "bayoneta",
+      "status": "pendiente"
+    },
+    {
+      "id": "bazuca",
+      "status": "pendiente"
+    },
+    {
+      "id": "blandeador",
+      "status": "pendiente"
+    },
+    {
+      "id": "blandir",
+      "status": "pendiente"
+    },
+    {
+      "id": "blindado",
+      "status": "pendiente"
+    },
+    {
+      "id": "blocao",
+      "status": "pendiente"
+    },
+    {
+      "id": "bohordar",
+      "status": "pendiente"
+    },
+    {
+      "id": "bombardeo",
+      "status": "pendiente"
+    },
+    {
+      "id": "bombardero",
+      "status": "pendiente"
+    },
+    {
+      "id": "botavante",
+      "status": "pendiente"
+    },
+    {
+      "id": "botonazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "botonazo-fencing-move",
+      "status": "pendiente"
+    },
+    {
+      "id": "bracamarte",
+      "status": "pendiente"
+    },
+    {
+      "id": "braceral",
+      "status": "pendiente"
+    },
+    {
+      "id": "bracil",
+      "status": "pendiente"
+    },
+    {
+      "id": "brazal",
+      "status": "pendiente"
+    },
+    {
+      "id": "broncha",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "broquelazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "broquelero",
+      "status": "pendiente"
+    },
+    {
+      "id": "brulote",
+      "status": "pendiente"
+    },
+    {
+      "id": "bumeran",
+      "status": "pendiente"
+    },
+    {
+      "id": "buscapies",
+      "status": "pendiente"
+    },
+    {
+      "id": "cachicuerno",
+      "status": "pendiente"
+    },
+    {
+      "id": "cachiporra",
+      "status": "pendiente"
+    },
+    {
+      "id": "cachiporrazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "camisote",
+      "status": "pendiente"
+    },
+    {
+      "id": "canaverear",
+      "status": "pendiente"
+    },
+    {
+      "id": "canonazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "canoneo",
+      "status": "pendiente"
+    },
+    {
+      "id": "canonera",
+      "status": "pendiente"
+    },
+    {
+      "id": "canonera-artillery-space-sense-1451",
+      "status": "pendiente"
+    },
+    {
+      "id": "canonera-cannon-opening-sense-1451",
+      "status": "pendiente"
+    },
+    {
+      "id": "carabina",
+      "status": "pendiente"
+    },
+    {
+      "id": "carabinazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "carbuncosis",
+      "status": "pendiente"
+    },
+    {
+      "id": "carcaj",
+      "status": "pendiente"
+    },
+    {
+      "id": "carcax",
+      "status": "pendiente"
+    },
+    {
+      "id": "cartuchera",
+      "status": "pendiente"
+    },
+    {
+      "id": "casamata",
+      "status": "pendiente"
+    },
+    {
+      "id": "catapulta",
+      "status": "pendiente"
+    },
+    {
+      "id": "catapultar",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "catasta",
+      "status": "pendiente"
+    },
+    {
+      "id": "cateya",
+      "status": "pendiente"
+    },
+    {
+      "id": "celada",
+      "status": "pendiente"
+    },
+    {
+      "id": "cerbatana",
+      "status": "pendiente"
+    },
+    {
+      "id": "cetme",
+      "status": "pendiente"
+    },
+    {
+      "id": "cetra",
+      "status": "pendiente"
+    },
+    {
+      "id": "chafarote",
+      "status": "pendiente"
+    },
+    {
+      "id": "chaira",
+      "status": "pendiente"
+    },
+    {
+      "id": "charpa",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "charretera",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "chischas",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "chuzo",
+      "status": "pendiente"
+    },
+    {
+      "id": "cicutina",
+      "status": "pendiente"
+    },
+    {
+      "id": "cimitarra",
+      "status": "pendiente"
+    },
+    {
+      "id": "cintarazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "clipeo",
+      "status": "pendiente"
+    },
+    {
+      "id": "coheteria-rocket-activity-sense",
+      "status": "pendiente"
+    },
+    {
+      "id": "contraguardia",
+      "status": "pendiente"
+    },
+    {
+      "id": "corbachada",
+      "status": "pendiente"
+    },
+    {
+      "id": "corbacho",
+      "status": "pendiente"
+    },
+    {
+      "id": "cordonazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "correazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "cortafrio",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "cortao",
+      "status": "pendiente"
+    },
+    {
+      "id": "cuchillada",
+      "status": "pendiente"
+    },
+    {
+      "id": "cuchillazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "culatazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "culebrina",
+      "status": "pendiente"
+    },
+    {
+      "id": "daga",
+      "status": "pendiente"
+    },
+    {
+      "id": "degollador",
+      "status": "pendiente"
+    },
+    {
+      "id": "degolladura",
+      "status": "pendiente"
+    },
+    {
+      "id": "deguello",
+      "status": "pendiente"
+    },
+    {
+      "id": "desarme",
+      "status": "pendiente"
+    },
+    {
+      "id": "desarme-reduccion-del-armamento-de-un-pais",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "desatacar",
+      "status": "pendiente"
+    },
+    {
+      "id": "descabellar",
+      "status": "pendiente"
+    },
+    {
+      "id": "descebar",
+      "status": "pendiente"
+    },
+    {
+      "id": "descerrajar",
+      "status": "pendiente"
+    },
+    {
+      "id": "descerrajar-fire-gun",
+      "status": "pendiente"
+    },
+    {
+      "id": "descervigar",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "desenastar",
+      "status": "pendiente"
+    },
+    {
+      "id": "desencabalgar",
+      "status": "pendiente"
+    },
+    {
+      "id": "desenvainar",
+      "status": "pendiente"
+    },
+    {
+      "id": "desfogonar",
+      "status": "pendiente"
+    },
+    {
+      "id": "despernar",
+      "status": "pendiente"
+    },
+    {
+      "id": "destroncar-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "detonador",
+      "status": "pendiente"
+    },
+    {
+      "id": "detonante",
+      "status": "pendiente"
+    },
+    {
+      "id": "detonante-3",
+      "status": "pendiente"
+    },
+    {
+      "id": "detonar",
+      "status": "pendiente"
+    },
+    {
+      "id": "diamante-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "dinamitar",
+      "status": "pendiente"
+    },
+    {
+      "id": "disciplinazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "disparadero",
+      "status": "pendiente"
+    },
+    {
+      "id": "empalar",
+      "status": "pendiente"
+    },
+    {
+      "id": "empunar",
+      "status": "pendiente"
+    },
+    {
+      "id": "enastar",
+      "status": "pendiente"
+    },
+    {
+      "id": "encanonar",
+      "status": "pendiente"
+    },
+    {
+      "id": "encarar-apuntar",
+      "status": "pendiente"
+    },
+    {
+      "id": "encordar-arco",
+      "status": "pendiente"
+    },
+    {
+      "id": "encunar-bullfighting",
+      "status": "pendiente"
+    },
+    {
+      "id": "enfundar",
+      "status": "pendiente"
+    },
+    {
+      "id": "enselvar",
+      "status": "pendiente"
+    },
+    {
+      "id": "envainar",
+      "status": "pendiente"
+    },
+    {
+      "id": "enviscar",
+      "status": "pendiente"
+    },
+    {
+      "id": "esgrimir",
+      "status": "pendiente"
+    },
+    {
+      "id": "espadin",
+      "status": "pendiente"
+    },
+    {
+      "id": "espadon",
+      "status": "pendiente"
+    },
+    {
+      "id": "espichon",
+      "status": "pendiente"
+    },
+    {
+      "id": "espingarda",
+      "status": "pendiente"
+    },
+    {
+      "id": "espolear",
+      "status": "pendiente"
+    },
+    {
+      "id": "estacazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "estilete-punal",
+      "status": "pendiente"
+    },
+    {
+      "id": "estimular-administer-drug",
+      "status": "pendiente"
+    },
+    {
+      "id": "estocada",
+      "status": "pendiente"
+    },
+    {
+      "id": "estocada-herida-de-espada",
+      "status": "pendiente"
+    },
+    {
+      "id": "estocar",
+      "status": "pendiente"
+    },
+    {
+      "id": "estrangular",
+      "status": "pendiente"
+    },
+    {
+      "id": "estricnina",
+      "status": "pendiente"
+    },
+    {
+      "id": "explosimetro",
+      "status": "pendiente"
+    },
+    {
+      "id": "faca",
+      "status": "pendiente"
+    },
+    {
+      "id": "falarica",
+      "status": "pendiente"
+    },
+    {
+      "id": "falcata",
+      "status": "pendiente"
+    },
+    {
+      "id": "filazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "fogonazo",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "fortificar",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "fosgeno",
+      "status": "pendiente"
+    },
+    {
+      "id": "fusil",
+      "status": "pendiente"
+    },
+    {
+      "id": "fusilar",
+      "status": "pendiente"
+    },
+    {
+      "id": "fusileria",
+      "status": "pendiente"
+    },
+    {
+      "id": "fustigar",
+      "status": "pendiente"
+    },
+    {
+      "id": "gambeson",
+      "status": "pendiente"
+    },
+    {
+      "id": "gatillazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "golletazo-3",
+      "status": "pendiente"
+    },
+    {
+      "id": "greba",
+      "status": "pendiente"
+    },
+    {
+      "id": "guantelete",
+      "status": "pendiente"
+    },
+    {
+      "id": "guardamano",
+      "status": "pendiente"
+    },
+    {
+      "id": "guardamonte",
+      "status": "pendiente"
+    },
+    {
+      "id": "guerrilla",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "guillotinar",
+      "status": "pendiente"
+    },
+    {
+      "id": "hostigar",
+      "status": "pendiente"
+    },
+    {
+      "id": "hozada",
+      "status": "pendiente"
+    },
+    {
+      "id": "interceptor",
+      "status": "pendiente"
+    },
+    {
+      "id": "jazaran",
+      "status": "pendiente"
+    },
+    {
+      "id": "jubete",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "justa",
+      "status": "pendiente"
+    },
+    {
+      "id": "justador",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "justar",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "lancear",
+      "status": "pendiente"
+    },
+    {
+      "id": "lancero",
+      "status": "pendiente"
+    },
+    {
+      "id": "lancetada",
+      "status": "pendiente"
+    },
+    {
+      "id": "lanzacohetes",
+      "status": "pendiente"
+    },
+    {
+      "id": "lanzada",
+      "status": "pendiente"
+    },
+    {
+      "id": "lanzamisiles",
+      "status": "pendiente"
+    },
+    {
+      "id": "lanzazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "latigazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "mandoble",
+      "status": "pendiente"
+    },
+    {
+      "id": "marronazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "maza",
+      "status": "pendiente"
+    },
+    {
+      "id": "megaton",
+      "status": "pendiente"
+    },
+    {
+      "id": "metrallazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "minador-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "misil",
+      "status": "pendiente"
+    },
+    {
+      "id": "mochazo-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "moharra",
+      "status": "pendiente"
+    },
+    {
+      "id": "mojada-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "molotov",
+      "status": "pendiente"
+    },
+    {
+      "id": "montantear",
+      "status": "pendiente"
+    },
+    {
+      "id": "morterazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "mosquetazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "mosquetazo-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "mosquete",
+      "status": "pendiente"
+    },
+    {
+      "id": "mosqueteria",
+      "status": "pendiente"
+    },
+    {
+      "id": "mosqueton-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "mostacilla",
+      "status": "pendiente"
+    },
+    {
+      "id": "muharra",
+      "status": "pendiente"
+    },
+    {
+      "id": "municionar",
+      "status": "pendiente"
+    },
+    {
+      "id": "municionero",
+      "status": "pendiente"
+    },
+    {
+      "id": "napalm",
+      "status": "pendiente"
+    },
+    {
+      "id": "napalm-verb",
+      "status": "pendiente"
+    },
+    {
+      "id": "narceina",
+      "status": "pendiente"
+    },
+    {
+      "id": "navaja-ballesta",
+      "status": "pendiente"
+    },
+    {
+      "id": "navajada",
+      "status": "pendiente"
+    },
+    {
+      "id": "navajada-herida",
+      "status": "pendiente"
+    },
+    {
+      "id": "navajero",
+      "status": "pendiente"
+    },
+    {
+      "id": "nebli",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "obus",
+      "status": "pendiente"
+    },
+    {
+      "id": "obus-canon",
+      "status": "pendiente"
+    },
+    {
+      "id": "ofendiculo",
+      "status": "pendiente"
+    },
+    {
+      "id": "ojear-caza",
+      "status": "pendiente"
+    },
+    {
+      "id": "olifante",
+      "status": "pendiente"
+    },
+    {
+      "id": "onagro-catapult",
+      "status": "pendiente"
+    },
+    {
+      "id": "pajarear-hunting",
+      "status": "pendiente"
+    },
+    {
+      "id": "pajuela",
+      "status": "pendiente"
+    },
+    {
+      "id": "palanqueta",
+      "status": "pendiente"
+    },
+    {
+      "id": "panclastita",
+      "status": "pendiente"
+    },
+    {
+      "id": "panoplia",
+      "status": "pendiente"
+    },
+    {
+      "id": "panoplia-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "panoplia-3",
+      "status": "pendiente"
+    },
+    {
+      "id": "paves",
+      "status": "pendiente"
+    },
+    {
+      "id": "pavesada",
+      "status": "pendiente"
+    },
+    {
+      "id": "pegador-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "pepinazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "perpunte",
+      "status": "pendiente"
+    },
+    {
+      "id": "perrillo",
+      "status": "pendiente"
+    },
+    {
+      "id": "perroquete",
+      "status": "pendiente"
+    },
+    {
+      "id": "pertigo",
+      "status": "pendiente"
+    },
+    {
+      "id": "pertrechos",
+      "status": "pendiente"
+    },
+    {
+      "id": "picador-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "pinula",
+      "status": "pendiente"
+    },
+    {
+      "id": "pistolera",
+      "status": "pendiente"
+    },
+    {
+      "id": "pistolera-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "pistolero",
+      "status": "pendiente"
+    },
+    {
+      "id": "pistoletazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "pistolete",
+      "status": "pendiente"
+    },
+    {
+      "id": "pistonear-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "pitezna",
+      "status": "pendiente"
+    },
+    {
+      "id": "plomazo-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "plomazo-3",
+      "status": "pendiente"
+    },
+    {
+      "id": "plomo-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "poliorcetica",
+      "status": "pendiente"
+    },
+    {
+      "id": "polvora",
+      "status": "pendiente"
+    },
+    {
+      "id": "porra",
+      "status": "pendiente"
+    },
+    {
+      "id": "porrear",
+      "status": "pendiente"
+    },
+    {
+      "id": "portaaeronaves",
+      "status": "pendiente"
+    },
+    {
+      "id": "portaeronaves",
+      "status": "pendiente"
+    },
+    {
+      "id": "portafusil",
+      "status": "pendiente"
+    },
+    {
+      "id": "portamisiles",
+      "status": "pendiente"
+    },
+    {
+      "id": "poston",
+      "status": "pendiente"
+    },
+    {
+      "id": "punalada",
+      "status": "pendiente"
+    },
+    {
+      "id": "punalada-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "puyazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "quemarropa",
+      "status": "pendiente"
+    },
+    {
+      "id": "rabera-3",
+      "status": "pendiente"
+    },
+    {
+      "id": "raid",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "rearmar",
+      "status": "pendiente"
+    },
+    {
+      "id": "rebatir-4",
+      "status": "pendiente"
+    },
+    {
+      "id": "recamara",
+      "status": "pendiente"
+    },
+    {
+      "id": "recamara-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "recamara-3",
+      "status": "pendiente"
+    },
+    {
+      "id": "recazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "regaton",
+      "status": "pendiente"
+    },
+    {
+      "id": "reguilete-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "reguilete-3",
+      "status": "pendiente"
+    },
+    {
+      "id": "rehilete",
+      "status": "pendiente"
+    },
+    {
+      "id": "rehilete-4",
+      "status": "pendiente"
+    },
+    {
+      "id": "rehiletero",
+      "status": "pendiente"
+    },
+    {
+      "id": "rejon",
+      "status": "pendiente"
+    },
+    {
+      "id": "rejon-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "rejon-3",
+      "status": "pendiente"
+    },
+    {
+      "id": "rejonazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "rejonazo-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "rejoneador",
+      "status": "pendiente"
+    },
+    {
+      "id": "rejonear",
+      "status": "pendiente"
+    },
+    {
+      "id": "rejoneo",
+      "status": "pendiente"
+    },
+    {
+      "id": "remeson-4",
+      "status": "pendiente"
+    },
+    {
+      "id": "rifle",
+      "status": "pendiente"
+    },
+    {
+      "id": "rodela",
+      "status": "pendiente"
+    },
+    {
+      "id": "round2381-ensartar-pierce",
+      "status": "pendiente"
+    },
+    {
+      "id": "round2412-envarbascar-fishing",
+      "status": "pendiente"
+    },
+    {
+      "id": "round2477-escudar-escudo",
+      "status": "pendiente"
+    },
+    {
+      "id": "round2493-espaldarazo-knighting",
+      "status": "pendiente"
+    },
+    {
+      "id": "round2508-espetar-pierce",
+      "status": "pendiente"
+    },
+    {
+      "id": "round2510-espingarda-artillery-cannon",
+      "status": "pendiente"
+    },
+    {
+      "id": "round2552-estrangulador-person",
+      "status": "pendiente"
+    },
+    {
+      "id": "round2609-eyector-firearm",
+      "status": "pendiente"
+    },
+    {
+      "id": "round2611-faca-large",
+      "status": "pendiente"
+    },
+    {
+      "id": "round2621-falconete-cannon",
+      "status": "pendiente"
+    },
+    {
+      "id": "round2757-fulminar-projectile",
+      "status": "pendiente"
+    },
+    {
+      "id": "round2766-fusileria-gunfire",
+      "status": "pendiente"
+    },
+    {
+      "id": "round3023-horca-gallows",
+      "status": "pendiente"
+    },
+    {
+      "id": "round3028-hostigar-enemy",
+      "status": "pendiente"
+    },
+    {
+      "id": "round3052-igualada-tauromaquia",
+      "status": "pendiente"
+    },
+    {
+      "id": "round3053-igualar-toro",
+      "status": "pendiente"
+    },
+    {
+      "id": "round3300-lancero-soldier",
+      "status": "pendiente"
+    },
+    {
+      "id": "round3305-lanzada-wound",
+      "status": "pendiente"
+    },
+    {
+      "id": "round3305-lanzamisiles-adjective",
+      "status": "pendiente"
+    },
+    {
+      "id": "round3305-lanzazo-wound",
+      "status": "pendiente"
+    },
+    {
+      "id": "round3307-lardear-scald",
+      "status": "pendiente"
+    },
+    {
+      "id": "round3443-malla-chainmail",
+      "status": "pendiente"
+    },
+    {
+      "id": "round3454-mandoble-blow",
+      "status": "pendiente"
+    },
+    {
+      "id": "round3525-mecha-fuse",
+      "status": "pendiente"
+    },
+    {
+      "id": "round3575-metrallazo-wound",
+      "status": "pendiente"
+    },
+    {
+      "id": "round5098-repullo-dart",
+      "status": "pendiente"
+    },
+    {
+      "id": "round5111-sanguinoso-bloodthirsty",
+      "status": "pendiente"
+    },
+    {
+      "id": "sablazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "sablazo-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "sable",
+      "status": "pendiente"
+    },
+    {
+      "id": "sacamantecas",
+      "status": "pendiente"
+    },
+    {
+      "id": "saeta",
+      "status": "pendiente"
+    },
+    {
+      "id": "saetero-2",
+      "status": "pendiente"
+    },
+    {
+      "id": "saetero-4",
+      "status": "pendiente"
+    },
+    {
+      "id": "salero-4",
+      "status": "pendiente"
+    },
+    {
+      "id": "salero-5",
+      "status": "pendiente"
+    },
+    {
+      "id": "samurai",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "silenciador",
+      "status": "pendiente"
+    },
+    {
+      "id": "tahali",
+      "status": "pendiente"
+    },
+    {
+      "id": "tajo-fencing-strike-1416",
+      "status": "pendiente"
+    },
+    {
+      "id": "tajon",
+      "status": "pendiente"
+    },
+    {
+      "id": "tanque",
+      "status": "pendiente"
+    },
+    {
+      "id": "tirabala",
+      "status": "pendiente"
+    },
+    {
+      "id": "tiracantos-regional-slingshot",
+      "status": "pendiente"
+    },
+    {
+      "id": "tirachinas",
+      "status": "pendiente"
+    },
+    {
+      "id": "tiracuello",
+      "status": "pendiente"
+    },
+    {
+      "id": "tirapiedras",
+      "status": "pendiente"
+    },
+    {
+      "id": "tizona",
+      "status": "pendiente"
+    },
+    {
+      "id": "tocar-la-pampana",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "tocho-regional-round-stick",
+      "status": "pendiente"
+    },
+    {
+      "id": "tolueno",
+      "status": "pendiente"
+    },
+    {
+      "id": "torpedear",
+      "status": "pendiente"
+    },
+    {
+      "id": "torpedeo",
+      "status": "pendiente"
+    },
+    {
+      "id": "torpedo",
+      "status": "pendiente"
+    },
+    {
+      "id": "toxina",
+      "status": "borrador_parcial"
+    },
+    {
+      "id": "trallazo",
+      "status": "pendiente"
+    },
+    {
+      "id": "traspasar-pierce-through-with-object",
+      "status": "pendiente"
+    },
+    {
+      "id": "tridente",
+      "status": "pendiente"
+    },
+    {
+      "id": "tronera",
+      "status": "pendiente"
+    },
+    {
+      "id": "virote",
+      "status": "pendiente"
+    },
+    {
+      "id": "voladura",
+      "status": "pendiente"
+    },
+    {
+      "id": "yelmo",
+      "status": "pendiente"
+    },
+    {
+      "id": "yihad-lucha-armada-en-contexto-religioso",
+      "status": "borrador_parcial"
+    }
+  ]
+}
