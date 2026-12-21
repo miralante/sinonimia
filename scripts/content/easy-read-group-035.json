@@ -226,6 +226,7 @@
   "garzo": {
     "definition": "De color azul claro, sobre todo los ojos.",
     "synonyms": [
+      "de color azul claro",
       "azul claro"
     ],
     "example": {
@@ -233,7 +234,7 @@
       "text": "Tenía los ojos garzos."
     },
     "exampleSynonym": {
-      "word": "azul claro",
+      "word": "de color azul claro",
       "text": "Tenía los ojos de color azul claro."
     }
   },
@@ -762,11 +763,11 @@
     ],
     "example": {
       "word": "meón",
-      "text": "El niño era meón."
+      "text": "Era un niño meón."
     },
     "exampleSynonym": {
       "word": "que se orina en la ropa",
-      "text": "El niño era un niño que se orina en la ropa."
+      "text": "Era un niño que se orina en la ropa."
     }
   },
   "paramilitar": {

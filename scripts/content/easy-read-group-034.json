@@ -324,6 +324,7 @@
   "round3547-mendicidad-accion": {
     "definition": "Acción de pedir limosna.",
     "synonyms": [
+      "hecho de pedir limosna",
       "pedir limosna"
     ],
     "example": {
@@ -331,7 +332,7 @@
       "text": "El estudio analiza la mendicidad."
     },
     "exampleSynonym": {
-      "word": "pedir limosna",
+      "word": "hecho de pedir limosna",
       "text": "El estudio analiza el hecho de pedir limosna."
     }
   },
@@ -534,6 +535,7 @@
   "nomenclatura-diccionario": {
     "definition": "Conjunto de palabras incluidas en un diccionario.",
     "synonyms": [
+      "vocabulario",
       "vocabulario del diccionario"
     ],
     "example": {
@@ -541,7 +543,7 @@
       "text": "Revisó la nomenclatura del diccionario."
     },
     "exampleSynonym": {
-      "word": "vocabulario del diccionario",
+      "word": "vocabulario",
       "text": "Revisó el vocabulario del diccionario."
     }
   },
