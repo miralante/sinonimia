@@ -1384,7 +1384,7 @@
     }
   },
   "gentilicio": {
-    "definition": "Palabra que indica de dónde es alguien.",
+    "definition": "Palabra que indica de qué lugar es una persona.",
     "synonyms": [
       "adjetivo de procedencia",
       "nombre de origen"
@@ -1475,7 +1475,7 @@
   "monosilabo": {
     "definition": "Palabra que tiene una sola sílaba.",
     "synonyms": [
-      "palabra monosilábica",
+      "palabra de una sílaba",
       "término de una sílaba"
     ],
     "example": {
@@ -1483,8 +1483,8 @@
       "text": "«Mar» es un monosílabo."
     },
     "exampleSynonym": {
-      "word": "palabra monosilábica",
-      "text": "«Mar» es una palabra monosilábica."
+      "word": "palabra de una sílaba",
+      "text": "«Mar» es una palabra de una sílaba."
     }
   },
   "muletilla": {

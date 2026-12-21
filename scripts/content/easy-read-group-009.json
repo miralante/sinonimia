@@ -32,8 +32,7 @@
   "idiosincrasia": {
     "definition": "Manera de ser y costumbres propias de alguien o un grupo.",
     "synonyms": [
-      "carácter propio",
-      "personalidad colectiva"
+      "carácter propio"
     ],
     "example": {
       "word": "idiosincrasia",
@@ -1292,16 +1291,15 @@
   "punteo": {
     "definition": "Forma de tocar las notas de una guitarra una por una.",
     "synonyms": [
-      "toque de notas",
-      "tocar nota por nota"
+      "toque de notas individuales"
     ],
     "example": {
       "word": "punteo",
       "text": "Se oyó el punteo de la guitarra."
     },
     "exampleSynonym": {
-      "word": "toque de notas",
-      "text": "Se oyó el toque de notas de la guitarra."
+      "word": "toque de notas individuales",
+      "text": "Se oyó el toque de notas individuales de la guitarra."
     }
   },
   "pusilanimidad": {

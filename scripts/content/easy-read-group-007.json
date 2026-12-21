@@ -796,15 +796,15 @@
   "prosa": {
     "definition": "Forma de escribir sin dividir el texto en versos.",
     "synonyms": [
-      "texto sin versos"
+      "escritura sin versos"
     ],
     "example": {
       "word": "prosa",
-      "text": "Leyó un ejemplo de prosa."
+      "text": "El libro explica la prosa."
     },
     "exampleSynonym": {
-      "word": "texto sin versos",
-      "text": "Leyó un ejemplo de texto sin versos."
+      "word": "escritura sin versos",
+      "text": "El libro explica la escritura sin versos."
     }
   },
   "prosperidad": {
@@ -1406,8 +1406,7 @@
   "nomadismo": {
     "definition": "Forma de vida de pueblos que cambian de lugar para vivir.",
     "synonyms": [
-      "vida nómada",
-      "trashumancia"
+      "vida nómada"
     ],
     "example": {
       "word": "nomadismo",
