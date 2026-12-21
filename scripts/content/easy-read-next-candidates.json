@@ -3,12 +3,12 @@
   "note": "Candidatas pendientes de integrar en lotes de 50 y verificar en runtime. No cuentan como lotes publicados.",
   "entries": {
     "charretera": {
-      "definition": "Adorno con flecos que se lleva al hombro del uniforme militar.",
+      "definition": "Adorno que se lleva al hombro del uniforme militar. Puede tener flecos.",
       "synonyms": [
         "adorno del hombro"
       ],
-      "example": "El uniforme lleva una charretera en el hombro.",
-      "exampleSynonym": "El uniforme lleva un adorno del hombro.",
+      "example": "La charretera del uniforme tenía flecos.",
+      "exampleSynonym": "El adorno del hombro tenía flecos.",
       "source": "Índice activo: charretera"
     },
     "cortafrio": {
@@ -30,7 +30,7 @@
       "source": "Índice activo: fogonazo"
     },
     "armamentismo": {
-      "definition": "Aumento de las armas o del gasto militar.",
+      "definition": "Aumento del número de armas o del gasto militar.",
       "synonyms": [
         "aumento del gasto militar"
       ],
@@ -93,7 +93,7 @@
       "source": "Índice activo: samurai"
     },
     "guerrilla": {
-      "definition": "Grupo armado pequeño que combate a un ejército con ataques por sorpresa.",
+      "definition": "Grupo armado pequeño que combate con ataques por sorpresa.",
       "synonyms": [
         "grupo armado irregular"
       ],
@@ -129,7 +129,7 @@
       "source": "Índice activo: batida; propuesta parcial pendiente de revisión completa"
     },
     "raid": {
-      "definition": "Ataque militar breve. Suele hacerse desde el aire.",
+      "definition": "Incursión militar breve. Suele hacerse desde el aire.",
       "synonyms": [
         "incursión militar"
       ],
