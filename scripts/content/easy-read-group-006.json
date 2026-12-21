@@ -18,6 +18,7 @@
   "anglicismo": {
     "definition": "Palabra inglesa usada en otra lengua. También, forma de hablar propia del inglés.",
     "synonyms": [
+      "palabra tomada del inglés",
       "palabra inglesa",
       "expresión inglesa"
     ],
@@ -26,8 +27,8 @@
       "text": "«Fútbol» es un anglicismo."
     },
     "exampleSynonym": {
-      "word": "palabra inglesa",
-      "text": "«Fútbol» es una palabra inglesa adaptada al español."
+      "word": "palabra tomada del inglés",
+      "text": "«Fútbol» es una palabra tomada del inglés."
     }
   },
   "asturianismo": {
@@ -781,11 +782,11 @@
     ],
     "example": {
       "word": "registro",
-      "text": "El registro incluyó un examen de los documentos."
+      "text": "El registro de documentos duró una hora."
     },
     "exampleSynonym": {
       "word": "examen",
-      "text": "El examen incluyó todos los documentos."
+      "text": "El examen de documentos duró una hora."
     }
   },
   "matricula": {
@@ -854,6 +855,7 @@
   "orfandad": {
     "definition": "Situación de quien ha perdido a su padre, su madre o ambos.",
     "synonyms": [
+      "pérdida de padres",
       "vida sin padres",
       "situación de huérfano",
       "pérdida de los padres"
@@ -863,8 +865,8 @@
       "text": "El libro habla de la orfandad infantil."
     },
     "exampleSynonym": {
-      "word": "vida sin padres",
-      "text": "El libro habla de la vida sin padres de algunos niños."
+      "word": "pérdida de padres",
+      "text": "El libro habla de la pérdida de padres en la infancia."
     }
   },
   "subempleo": {
@@ -966,7 +968,7 @@
     ],
     "example": {
       "word": "impugnación",
-      "text": "Presentó una impugnación de la decisión."
+      "text": "Presentó una impugnación contra la decisión."
     },
     "exampleSynonym": {
       "word": "recurso",
@@ -1121,7 +1123,7 @@
     },
     "exampleSynonym": {
       "word": "falta de conformidad con la Constitución",
-      "text": "El tribunal revisó la falta de conformidad con la Constitución."
+      "text": "El tribunal estudió la falta de conformidad con la Constitución."
     }
   },
   "indefension": {

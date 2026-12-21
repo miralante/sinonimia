@@ -128,6 +128,7 @@
   "sazon": {
     "definition": "Punto en que un fruto está maduro.",
     "synonyms": [
+      "madura",
       "madurez"
     ],
     "example": {
@@ -135,8 +136,8 @@
       "text": "La fruta estaba en sazón."
     },
     "exampleSynonym": {
-      "word": "madurez",
-      "text": "La fruta había alcanzado su madurez."
+      "word": "madura",
+      "text": "La fruta estaba madura."
     }
   },
   "sedentarismo": {
@@ -926,15 +927,16 @@
   "textura": {
     "definition": "Acción de tejer una tela.",
     "synonyms": [
+      "tejido",
       "acción de tejer"
     ],
     "example": {
       "word": "textura",
-      "text": "La textura de la tela llevó horas."
+      "text": "La textura de la tela era suave."
     },
     "exampleSynonym": {
-      "word": "acción de tejer",
-      "text": "La acción de tejer la tela llevó horas."
+      "word": "tejido",
+      "text": "El tejido de la tela era suave."
     }
   },
   "tinte": {
