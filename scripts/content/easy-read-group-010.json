@@ -2,6 +2,7 @@
   "sapidez": {
     "definition": "Cualidad de algo cuyo sabor se nota.",
     "synonyms": [
+      "sabor",
       "sabor perceptible"
     ],
     "example": {
@@ -9,8 +10,8 @@
       "text": "Notó la sapidez de la fruta."
     },
     "exampleSynonym": {
-      "word": "sabor perceptible",
-      "text": "Notó el sabor perceptible de la fruta."
+      "word": "sabor",
+      "text": "Notó el sabor de la fruta."
     }
   },
   "sequedad": {

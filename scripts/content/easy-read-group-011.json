@@ -127,6 +127,7 @@
   "genuflexion": {
     "definition": "Acción de doblar una rodilla en señal de respeto.",
     "synonyms": [
+      "arrodillarse",
       "arrodillamiento",
       "reverencia"
     ],
@@ -135,8 +136,8 @@
       "text": "Hizo una genuflexión al entrar."
     },
     "exampleSynonym": {
-      "word": "arrodillamiento",
-      "text": "Hizo un arrodillamiento al entrar."
+      "word": "arrodillarse",
+      "text": "Se arrodilló al entrar."
     }
   },
   "glotoneria": {
@@ -311,7 +312,7 @@
     },
     "exampleSynonym": {
       "word": "aves",
-      "text": "Estudió las aves de la región."
+      "text": "Estudió las aves del lugar."
     }
   },
   "chilleria": {
@@ -559,8 +560,8 @@
       "text": "La consulta explicó la hipovitaminosis."
     },
     "exampleSynonym": {
-      "word": "déficit de vitaminas",
-      "text": "La consulta explicó el déficit de vitaminas."
+      "word": "falta de vitaminas",
+      "text": "La consulta explicó la falta de vitaminas."
     }
   },
   "indelicadeza": {
@@ -981,6 +982,7 @@
   "potabilidad": {
     "definition": "Cualidad del agua que se puede beber sin peligro.",
     "synonyms": [
+      "apta para beber",
       "calidad del agua para beber",
       "seguridad para el consumo"
     ],
@@ -989,8 +991,8 @@
       "text": "Comprobaron la potabilidad del agua."
     },
     "exampleSynonym": {
-      "word": "calidad del agua para beber",
-      "text": "Comprobaron la calidad del agua para beber."
+      "word": "apta para beber",
+      "text": "Comprobaron si el agua era apta para beber."
     }
   },
   "psiquismo": {
@@ -1286,6 +1288,7 @@
   "anticonstitucionalidad": {
     "definition": "Oposición a lo que establece la Constitución.",
     "synonyms": [
+      "contra la Constitución",
       "carácter contrario a la Constitución",
       "acción contraria a la Constitución"
     ],
@@ -1294,8 +1297,8 @@
       "text": "El tribunal estudió la anticonstitucionalidad de la norma."
     },
     "exampleSynonym": {
-      "word": "carácter contrario a la Constitución",
-      "text": "El tribunal estudió el carácter contrario a la Constitución de la norma."
+      "word": "contra la Constitución",
+      "text": "El tribunal estudió si la norma iba contra la Constitución."
     }
   },
   "corruptibilidad": {

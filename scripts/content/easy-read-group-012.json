@@ -57,7 +57,7 @@
     },
     "exampleSynonym": {
       "word": "silencio",
-      "text": "Pidió silencio con un gesto."
+      "text": "Dijo «silencio» para pedir silencio."
     }
   },
   "chiton": {
@@ -72,7 +72,7 @@
     },
     "exampleSynonym": {
       "word": "silencio",
-      "text": "Pidió silencio al empezar la charla."
+      "text": "Dijo «silencio» al empezar la charla."
     }
   },
   "curda": {
@@ -814,6 +814,7 @@
   "colactaneo": {
     "definition": "Que recibió leche de la misma mujer que otra persona.",
     "synonyms": [
+      "de leche",
       "hermano de leche"
     ],
     "example": {
@@ -821,7 +822,7 @@
       "text": "Era su hermano colactáneo."
     },
     "exampleSynonym": {
-      "word": "hermano de leche",
+      "word": "de leche",
       "text": "Era su hermano de leche."
     }
   },
@@ -1112,6 +1113,7 @@
   "dificultoso-2": {
     "definition": "Que complica las cosas o pone obstáculos.",
     "synonyms": [
+      "que ponía obstáculos",
       "ponía obstáculos",
       "que complica las cosas",
       "que pone obstáculos"
@@ -1121,7 +1123,7 @@
       "text": "Era un vecino dificultoso."
     },
     "exampleSynonym": {
-      "word": "ponía obstáculos",
+      "word": "que ponía obstáculos",
       "text": "Era un vecino que ponía obstáculos."
     }
   },
