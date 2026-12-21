@@ -9,7 +9,12 @@
       ],
       "example": "La charretera del uniforme tenía flecos.",
       "exampleSynonym": "El adorno del hombro tenía flecos.",
-      "source": "Índice activo: charretera"
+      "source": "Índice activo: charretera",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "Se tradujo la definición activa del adorno de uniforme. El ejemplo conserva los flecos opcionales.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "cortafrio": {
       "definition": "Cincel fuerte para cortar hierro frío.",
@@ -27,7 +32,12 @@
       ],
       "example": "Un fogonazo iluminó la habitación.",
       "exampleSynonym": "Un destello iluminó la habitación.",
-      "source": "Índice activo: definición de luz breve e intensa."
+      "source": "Índice activo: definición de luz breve e intensa.",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La definición activa describe un destello intenso y breve. El ejemplo conserva ese sentido.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "armamentismo": {
       "definition": "Aumento del número de armas o del gasto militar.",
@@ -36,7 +46,12 @@
       ],
       "example": "El informe estudia el armamentismo del país.",
       "exampleSynonym": "El informe estudia el aumento de armas del país.",
-      "source": "Índice activo: armamentismo; propuesta parcial pendiente de revisión completa"
+      "source": "Índice activo: armamentismo; propuesta parcial pendiente de revisión completa",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La acepción activa describe un aumento de armas o del gasto militar. El ejemplo usa el primer sentido.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "descervigar": {
       "definition": "Torcer el cuello.",
@@ -88,9 +103,14 @@
       "synonyms": [
         "guerrero japonés"
       ],
-      "example": "El libro habla de un samurái japonés.",
+      "example": "El libro habla de un samurái.",
       "exampleSynonym": "El libro habla de un guerrero japonés.",
-      "source": "Índice activo: samurai"
+      "source": "Índice activo: samurai",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La definición activa se refiere a la clase militar histórica japonesa. Se conserva el contexto histórico.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "guerrilla": {
       "definition": "Grupo armado que lucha con ataques por sorpresa. Suele ser pequeño.",
@@ -99,7 +119,12 @@
       ],
       "example": "La guerrilla firmó el acuerdo.",
       "exampleSynonym": "El grupo armado irregular firmó el acuerdo.",
-      "source": "Índice activo: guerrilla; propuesta parcial pendiente de revisión completa"
+      "source": "Índice activo: guerrilla; propuesta parcial pendiente de revisión completa",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La acepción activa describe un grupo armado pequeño y sus ataques por sorpresa.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "desarme-reduccion-del-armamento-de-un-pais": {
       "definition": "Reducción o eliminación de las armas de un país o ejército.",
@@ -108,7 +133,12 @@
       ],
       "example": "Los países acordaron el desarme.",
       "exampleSynonym": "Los países acordaron la reducción de armas.",
-      "source": "Índice activo: desarme-reduccion-del-armamento-de-un-pais; propuesta parcial pendiente de revisión completa"
+      "source": "Índice activo: desarme-reduccion-del-armamento-de-un-pais; propuesta parcial pendiente de revisión completa",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La acepción activa describe reducir o eliminar armas de un país o ejército.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "nebli": {
       "definition": "Halcón de vuelo rápido usado antiguamente para cazar.",
@@ -120,13 +150,18 @@
       "source": "Índice activo: neblí, ave usada antiguamente en la caza."
     },
     "batida": {
-      "definition": "Caza en grupo para capturar animales que salen de su escondite.",
+      "definition": "Caza en grupo. Se hace salir a los animales para atraparlos.",
       "synonyms": [
         "caza en grupo"
       ],
       "example": "La batida terminó al anochecer.",
       "exampleSynonym": "La caza en grupo terminó al anochecer.",
-      "source": "Índice activo: batida; propuesta parcial pendiente de revisión completa"
+      "source": "Índice activo: batida; propuesta parcial pendiente de revisión completa",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La acepción activa describe la caza en grupo con animales que salen de su escondite.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "raid": {
       "definition": "Ataque breve de fuerzas militares. Puede hacerse desde el aire.",
@@ -135,7 +170,12 @@
       ],
       "example": "El informe menciona el raid.",
       "exampleSynonym": "El informe menciona el ataque militar.",
-      "source": "Índice activo: raid; propuesta parcial pendiente de revisión completa"
+      "source": "Índice activo: raid; propuesta parcial pendiente de revisión completa",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La acepción activa describe una incursión militar breve. El ejemplo conserva el contexto militar.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "justador": {
       "definition": "Persona que participa en una justa a caballo.",
@@ -169,9 +209,14 @@
       "synonyms": [
         "dar una paliza"
       ],
-      "example": "El relato menciona la frase tocar la pámpana.",
-      "exampleSynonym": "El relato habla de dar una paliza.",
-      "source": "Índice activo: tocar-la-pampana; propuesta parcial pendiente de revisión completa"
+      "example": "El relato menciona tocar la pámpana.",
+      "exampleSynonym": "El relato menciona dar una paliza.",
+      "source": "Índice activo: tocar-la-pampana; propuesta parcial pendiente de revisión completa",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La locución expresa dar una paliza. Se conserva la locución completa.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "yihad-lucha-armada-en-contexto-religioso": {
       "definition": "En ciertos contextos, lucha armada por motivos religiosos.",
@@ -223,9 +268,14 @@
       "synonyms": [
         "golpe de cordón"
       ],
-      "example": "El texto menciona un cordonazo.",
-      "exampleSynonym": "El texto menciona un golpe de cordón.",
-      "source": "Índice activo: cordonazo; propuesta parcial pendiente de revisión completa"
+      "example": "En la novela recibió un cordonazo.",
+      "exampleSynonym": "En la novela recibió un golpe de cordón.",
+      "source": "Índice activo: cordonazo; propuesta parcial pendiente de revisión completa",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La acepción activa describe un golpe con un cordón. Se mantiene ese objeto en el ejemplo.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "pajarear-hunting": {
       "definition": "Cazar aves.",
@@ -234,7 +284,12 @@
       ],
       "example": "Salieron a pajarear al campo.",
       "exampleSynonym": "Salieron a cazar aves al campo.",
-      "source": "Índice activo: pajarear-hunting; propuesta parcial pendiente de revisión completa"
+      "source": "Índice activo: pajarear-hunting; propuesta parcial pendiente de revisión completa",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La acepción activa se limita a cazar aves. Ambas frases describen la misma salida.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     }
   }
 }
