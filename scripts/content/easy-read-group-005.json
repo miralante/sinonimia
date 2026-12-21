@@ -115,7 +115,7 @@
       "levantarse"
     ],
     "example": {
-      "word": "erguir",
+      "word": "erguirse",
       "text": "La torre empezó a erguirse sobre el pueblo."
     },
     "exampleSynonym": {
@@ -963,11 +963,11 @@
     ],
     "example": {
       "word": "lientérico",
-      "text": "El paciente era lientérico."
+      "text": "Era un paciente lientérico."
     },
     "exampleSynonym": {
       "word": "con lientería",
-      "text": "El paciente estaba con lientería."
+      "text": "Era un paciente con lientería."
     }
   },
   "round3354-ligero-sleep": {
@@ -1150,8 +1150,8 @@
       "text": "Se empezaba a mascar el cambio."
     },
     "exampleSynonym": {
-      "word": "a punto de ocurrir",
-      "text": "El cambio estaba a punto de ocurrir."
+      "word": "anunciarse",
+      "text": "Se empezaba a anunciar el cambio."
     }
   },
   "round3501-mascar-cable": {
@@ -1172,16 +1172,16 @@
   "round3527-medianero-wall": {
     "definition": "Que comparten dos casas o fincas, como una pared.",
     "synonyms": [
-      "pared divisoria",
-      "compartido entre dos propiedades"
+      "común a dos casas",
+      "compartida entre propiedades"
     ],
     "example": {
       "word": "medianera",
       "text": "Era una pared medianera."
     },
     "exampleSynonym": {
-      "word": "pared divisoria",
-      "text": "Era una pared divisoria."
+      "word": "común a dos casas",
+      "text": "Era una pared común a dos casas."
     }
   },
   "round3547-mendicante-orden": {
