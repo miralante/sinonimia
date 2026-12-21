@@ -702,6 +702,7 @@
   "esparragar": {
     "definition": "Cuidar los espárragos o recogerlos del campo.",
     "synonyms": [
+      "recoger espárragos",
       "cultivar espárragos"
     ],
     "example": {
@@ -709,8 +710,8 @@
       "text": "En primavera salían a esparragar."
     },
     "exampleSynonym": {
-      "word": "cultivar espárragos",
-      "text": "En primavera salían a cultivar espárragos."
+      "word": "recoger espárragos",
+      "text": "En primavera salían a recoger espárragos."
     }
   },
   "esparteria": {

@@ -124,7 +124,7 @@ globalThis.SINONIMIA_DICTIONARY_DATA = {
     "es": {
       count: 29468,
       index: [
-        {"file":"js/dict.es.idx.1.js","src":"js/dict.es.idx.1.js?v=2cfee28c1f"},
+        {"file":"js/dict.es.idx.1.js","src":"js/dict.es.idx.1.js?v=02cae020dd"},
         {"file":"js/dict.es.idx.2.js","src":"js/dict.es.idx.2.js?v=e1f89154d0"},
       ],
       detail: [
@@ -185,8 +185,8 @@ globalThis.SINONIMIA_DICTIONARY_DATA = {
         {"file":"js/dict.es.det.054.js","src":"js/dict.es.det.054.js?v=38404b8a32"},
         {"file":"js/dict.es.det.055.js","src":"js/dict.es.det.055.js?v=fb4921bffa"},
         {"file":"js/dict.es.det.056.js","src":"js/dict.es.det.056.js?v=fe1cb2051f"},
-        {"file":"js/dict.es.det.057.js","src":"js/dict.es.det.057.js?v=7d4b58445c"},
-        {"file":"js/dict.es.det.058.js","src":"js/dict.es.det.058.js?v=b68d357c3d"},
+        {"file":"js/dict.es.det.057.js","src":"js/dict.es.det.057.js?v=3e4544ca64"},
+        {"file":"js/dict.es.det.058.js","src":"js/dict.es.det.058.js?v=1ab08e459c"},
         {"file":"js/dict.es.det.059.js","src":"js/dict.es.det.059.js?v=736ea0cfc5"},
         {"file":"js/dict.es.det.060.js","src":"js/dict.es.det.060.js?v=81db47c236"},
         {"file":"js/dict.es.det.061.js","src":"js/dict.es.det.061.js?v=e074ceae4b"},
@@ -240,7 +240,7 @@ globalThis.SINONIMIA_DICTIONARY_DATA = {
         {"file":"js/dict.es.det.109.js","src":"js/dict.es.det.109.js?v=d8e8e53778"},
         {"file":"js/dict.es.det.110.js","src":"js/dict.es.det.110.js?v=a237862565"},
         {"file":"js/dict.es.det.111.js","src":"js/dict.es.det.111.js?v=b775d7e90d"},
-        {"file":"js/dict.es.det.112.js","src":"js/dict.es.det.112.js?v=b601abcff7"},
+        {"file":"js/dict.es.det.112.js","src":"js/dict.es.det.112.js?v=c0eb1e203c"},
         {"file":"js/dict.es.det.113.js","src":"js/dict.es.det.113.js?v=3ceeaaadb6"},
         {"file":"js/dict.es.det.114.js","src":"js/dict.es.det.114.js?v=70d0e47f86"},
         {"file":"js/dict.es.det.115.js","src":"js/dict.es.det.115.js?v=4d9b1e9c36"},

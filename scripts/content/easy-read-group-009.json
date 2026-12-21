@@ -620,8 +620,9 @@
     }
   },
   "laconismo": {
-    "definition": "Forma de hablar con muy pocas palabras.",
+    "definition": "Forma de hablar usando muy pocas palabras.",
     "synonyms": [
+      "brevedad",
       "concisión"
     ],
     "example": {
@@ -629,8 +630,8 @@
       "text": "Sorprendió su laconismo al responder."
     },
     "exampleSynonym": {
-      "word": "concisión",
-      "text": "Sorprendió su concisión al responder."
+      "word": "brevedad",
+      "text": "Sorprendió su brevedad al responder."
     }
   },
   "languidez": {
@@ -935,7 +936,7 @@
     }
   },
   "mordacidad": {
-    "definition": "Forma de hablar que se burla y puede ofender.",
+    "definition": "Forma de hablar con burlas que pueden ofender.",
     "synonyms": [
       "burla hiriente",
       "palabras que hacen daño"
@@ -1289,7 +1290,7 @@
     }
   },
   "punteo": {
-    "definition": "Forma de tocar notas de guitarra una por una.",
+    "definition": "Forma de tocar las notas de una guitarra una por una.",
     "synonyms": [
       "toque de notas",
       "tocar nota por nota"

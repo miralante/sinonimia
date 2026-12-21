@@ -794,17 +794,17 @@
     }
   },
   "prosa": {
-    "definition": "Forma de escribir sin seguir las reglas del verso.",
+    "definition": "Forma de escribir sin dividir el texto en versos.",
     "synonyms": [
-      "texto no versificado"
+      "texto sin versos"
     ],
     "example": {
       "word": "prosa",
       "text": "Leyó un ejemplo de prosa."
     },
     "exampleSynonym": {
-      "word": "texto no versificado",
-      "text": "Leyó un ejemplo de texto no versificado."
+      "word": "texto sin versos",
+      "text": "Leyó un ejemplo de texto sin versos."
     }
   },
   "prosperidad": {
