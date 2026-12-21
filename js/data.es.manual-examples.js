@@ -1895,3 +1895,15 @@
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"cerrero":{"definition":"Que vive sin domesticar y es difícil de controlar, como un animal."}}))if(m.has(id))Object.assign(m.get(id),v);})();
 
 ;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"maldita":{"definition":"Que causa mucho enfado o se considera malo."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"apetalo":{"definition":"Que no tiene pétalos, como algunas flores."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"bisiesto":{"definition":"Que tiene 366 días, como algunos años. En febrero hay 29 días."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"macarronico":{"definition":"Muy incorrecto o mezclado con otras lenguas, como cierto lenguaje."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"polifonico":{"definition":"Que combina varias voces distintas, como cierta música."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"estereofonico":{"definition":"Que se reproduce por varios canales. Así parece venir de distintos lugares."}}))if(m.has(id))Object.assign(m.get(id),v);})();
+
+;(()=>{const m=new Map((globalThis.DICCIONARIOS?.es||[]).map(e=>[e.id,e]));for(const [id,v] of Object.entries({"sabatico-2":{"definition":"Que se dedica al descanso o al estudio, como un año."}}))if(m.has(id))Object.assign(m.get(id),v);})();
