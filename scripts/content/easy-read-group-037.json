@@ -142,6 +142,7 @@
   "apero": {
     "definition": "Herramientas para trabajar el campo u otro oficio. También, animales usados en el campo.",
     "synonyms": [
+      "herramienta de labranza",
       "herramientas de labranza"
     ],
     "example": {
@@ -149,7 +150,7 @@
       "text": "Guardó el apero de labranza."
     },
     "exampleSynonym": {
-      "word": "herramientas de labranza",
+      "word": "herramienta de labranza",
       "text": "Guardó las herramientas de labranza."
     }
   },
@@ -618,6 +619,7 @@
   "cultura": {
     "definition": "Costumbres, valores y creencias de un grupo de personas.",
     "synonyms": [
+      "costumbres locales",
       "costumbres"
     ],
     "example": {
@@ -625,7 +627,7 @@
       "text": "Aprendió sobre la cultura local."
     },
     "exampleSynonym": {
-      "word": "costumbres",
+      "word": "costumbres locales",
       "text": "Aprendió sobre las costumbres locales."
     }
   },

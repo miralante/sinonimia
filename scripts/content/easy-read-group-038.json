@@ -30,15 +30,16 @@
   "puber-2": {
     "definition": "Persona que ha llegado a la pubertad.",
     "synonyms": [
+      "en la pubertad",
       "persona en la pubertad"
     ],
     "example": {
       "word": "púber",
-      "text": "El púber crecía deprisa."
+      "text": "Era un niño púber."
     },
     "exampleSynonym": {
-      "word": "persona en la pubertad",
-      "text": "La persona en la pubertad crecía deprisa."
+      "word": "en la pubertad",
+      "text": "Era un niño en la pubertad."
     }
   },
   "etnologo": {

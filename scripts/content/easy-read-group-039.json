@@ -688,6 +688,7 @@
   "trapezoidal": {
     "definition": "Que tiene forma de trapecio.",
     "synonyms": [
+      "tenía forma de trapecio",
       "forma de trapecio"
     ],
     "example": {
@@ -695,7 +696,7 @@
       "text": "La mesa era trapezoidal."
     },
     "exampleSynonym": {
-      "word": "forma de trapecio",
+      "word": "tenía forma de trapecio",
       "text": "La mesa tenía forma de trapecio."
     }
   },
@@ -1094,6 +1095,7 @@
   "atinente": {
     "definition": "Que tiene relación con un asunto.",
     "synonyms": [
+      "relacionado con",
       "relacionado"
     ],
     "example": {
@@ -1101,7 +1103,7 @@
       "text": "Leyó lo atinente al contrato."
     },
     "exampleSynonym": {
-      "word": "relacionado",
+      "word": "relacionado con",
       "text": "Leyó lo relacionado con el contrato."
     }
   },
@@ -1220,6 +1222,7 @@
   "elipsoidal": {
     "definition": "Que tiene forma de esfera alargada o aplastada.",
     "synonyms": [
+      "tenía forma de elipsoide",
       "forma de elipsoide"
     ],
     "example": {
@@ -1227,7 +1230,7 @@
       "text": "La figura era elipsoidal."
     },
     "exampleSynonym": {
-      "word": "forma de elipsoide",
+      "word": "tenía forma de elipsoide",
       "text": "La figura tenía forma de elipsoide."
     }
   },
@@ -1326,7 +1329,7 @@
     },
     "exampleSynonym": {
       "word": "que no bebe alcohol",
-      "text": "Era alguien que no bebe alcohol."
+      "text": "Era alguien que no bebe alcohol desde joven."
     }
   },
   "clandestino": {
