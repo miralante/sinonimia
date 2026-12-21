@@ -758,6 +758,7 @@
   "pensionista": {
     "definition": "Persona que recibe una pensión de forma habitual.",
     "synonyms": [
+      "persona que recibe una pensión",
       "perceptor de pensión"
     ],
     "example": {
@@ -765,8 +766,8 @@
       "text": "El pensionista cobró su pensión."
     },
     "exampleSynonym": {
-      "word": "perceptor de pensión",
-      "text": "El perceptor de pensión cobró su prestación."
+      "word": "persona que recibe una pensión",
+      "text": "La persona que recibe una pensión cobró su pensión."
     }
   },
   "presidiario": {
@@ -842,6 +843,7 @@
   "bigamo": {
     "definition": "Persona casada con dos personas a la vez.",
     "synonyms": [
+      "persona casada con dos personas",
       "persona que comete bigamia"
     ],
     "example": {
@@ -849,8 +851,8 @@
       "text": "El relato hablaba de un bígamo."
     },
     "exampleSynonym": {
-      "word": "persona que comete bigamia",
-      "text": "El relato hablaba de una persona que comete bigamia."
+      "word": "persona casada con dos personas",
+      "text": "El relato hablaba de una persona casada con dos personas."
     }
   },
   "buceador": {
@@ -1046,7 +1048,7 @@
     },
     "exampleSynonym": {
       "word": "criador de palomas mensajeras",
-      "text": "El criador de palomas mensajeras cuidó las aves."
+      "text": "El criador de palomas mensajeras cuidó las palomas."
     }
   },
   "comilon": {

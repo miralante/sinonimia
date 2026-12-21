@@ -282,20 +282,22 @@
   "investigable": {
     "definition": "Que se puede investigar.",
     "synonyms": [
+      "que podía investigarse",
       "puede investigarse"
     ],
     "example": {
       "word": "investigable",
-      "text": "El caso era investigable."
+      "text": "Era un caso investigable."
     },
     "exampleSynonym": {
-      "word": "puede investigarse",
-      "text": "El caso puede investigarse."
+      "word": "que podía investigarse",
+      "text": "Era un caso que podía investigarse."
     }
   },
   "reutilizable": {
     "definition": "Que se puede volver a usar.",
     "synonyms": [
+      "que podía usarse de nuevo",
       "puede usarse de nuevo"
     ],
     "example": {
@@ -303,8 +305,8 @@
       "text": "Era un envase reutilizable."
     },
     "exampleSynonym": {
-      "word": "puede usarse de nuevo",
-      "text": "El envase puede usarse de nuevo."
+      "word": "que podía usarse de nuevo",
+      "text": "Era un envase que podía usarse de nuevo."
     }
   },
   "sustituible": {
@@ -744,15 +746,16 @@
   "estrabico": {
     "definition": "Que tiene los ojos desviados hacia distintos sitios.",
     "synonyms": [
+      "con los ojos desviados",
       "tenía los ojos desviados"
     ],
     "example": {
       "word": "estrábico",
-      "text": "El niño era estrábico."
+      "text": "Era un niño estrábico."
     },
     "exampleSynonym": {
-      "word": "tenía los ojos desviados",
-      "text": "El niño tenía los ojos desviados."
+      "word": "con los ojos desviados",
+      "text": "Era un niño con los ojos desviados."
     }
   },
   "falcado": {
