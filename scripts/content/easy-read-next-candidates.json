@@ -183,22 +183,32 @@
       }
     },
     "justador": {
-      "definition": "Persona que participa en una justa a caballo.",
+      "definition": "Persona que participaba en una justa a caballo.",
       "synonyms": [
         "participante en una justa"
       ],
       "example": "El justador llegó al torneo.",
       "exampleSynonym": "El participante en una justa llegó al torneo.",
-      "source": "Índice activo: justador"
+      "source": "Índice activo y DLE https://dle.rae.es/justador",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "Se contrastó la acepción histórica activa con el DLE y se conservó el contexto del ejemplo.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "justar": {
-      "definition": "Competir a caballo en una justa.",
+      "definition": "Participar a caballo en una justa.",
       "synonyms": [
         "participar en una justa"
       ],
       "example": "El noble quiso justar.",
       "exampleSynonym": "El noble quiso participar en una justa.",
-      "source": "Índice activo: justar"
+      "source": "Índice activo y DLE https://dle.rae.es/justar",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "Se contrastó la acepción histórica activa con el DLE y se conservó el contexto del ejemplo.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "jubete": {
       "definition": "Prenda antigua acolchada que se llevaba debajo de una malla de hierro.",
@@ -339,13 +349,18 @@
       "source": "Índice activo: justa; propuesta parcial pendiente de revisión completa"
     },
     "poliorcetica": {
-      "definition": "Estudio antiguo de las defensas y los asedios de ciudades.",
+      "definition": "Estudio antiguo del ataque y la defensa de ciudades fortificadas.",
       "synonyms": [
         "estudio de los asedios"
       ],
       "example": "El libro trata de la poliorcética.",
       "exampleSynonym": "El libro trata del estudio de los asedios.",
-      "source": "Índice activo: poliorcetica; propuesta parcial pendiente de revisión completa"
+      "source": "Índice activo y DLE https://dle.rae.es/poliorc%C3%A9tica",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "Se contrastó la acepción histórica activa con el DLE y se conservó el contexto del ejemplo.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "hozada": {
       "definition": "Golpe dado con una hoz.",
