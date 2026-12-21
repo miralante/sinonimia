@@ -24,6 +24,10 @@ for (const batch of progress.batches.filter(b => b.language === 'es')) {
         example !== entry.example.text || synonymExample !== entry.exampleSynonym.text) {
       failures.push({batch: batch.batch, id, reason: 'fields'});
     }
+    if (entry && (
+      !entry.example.text.toLocaleLowerCase('es').includes(entry.example.word.toLocaleLowerCase('es')) ||
+      !entry.exampleSynonym.text.toLocaleLowerCase('es').includes(entry.exampleSynonym.word.toLocaleLowerCase('es'))
+    )) failures.push({batch: batch.batch, id, reason: 'example word'});
     checked++;
   }
 }
