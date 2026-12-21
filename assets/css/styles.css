@@ -1373,6 +1373,7 @@ body.high-contrast .game-hint-sentence .highlighted {
  * the attribute.
  */
 .page-about [data-lang-block],
+.page-legal [data-lang-block],
 .page-privacy [data-lang-block],
 .page-config [data-lang-block] { display: none; }
 /* <html> is the ancestor of <body class="page-…">, so the language comes first. */
@@ -1756,6 +1757,10 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
 .suite-chrome-subtitle > .suite-chrome-icon > * { width: 1.6em; height: 1.6em; }
 .suite-chrome-subtitle > .suite-chrome-subtitle-text { min-width: 0; }
 
+/* The activity block is hidden on the list (the home) by its hidden attribute; its flex display
+   must not override that, or the home would name an activity it does not have. */
+.suite-chrome-activity[hidden] { display: none; }
+
 .suite-chrome-subtitle[hidden],
 .suite-chrome-subtitle:empty { display: none; }
 
@@ -1997,6 +2002,19 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
 .suite-chrome-flow-sized > .btn {
   height: var(--button-height);
   padding-block: 0;
+}
+
+/* The row's buttons on the /about/ and legal pages take the suite's paint (accent fill, see
+   suite-base.css), not the card paint of the page's own .btn above. */
+.page-about .suite-chrome-flow > .btn,
+.page-legal .suite-chrome-flow > .btn,
+.page-about .suite-chrome-flow > .btn:hover,
+.page-about .suite-chrome-flow > .btn:focus-visible,
+.page-legal .suite-chrome-flow > .btn:hover,
+.page-legal .suite-chrome-flow > .btn:focus-visible {
+  background: var(--accent);
+  color: var(--color-on-accent);
+  border-color: transparent;
 }
 
 /* A moved button is hidden while the screen it came from is hidden (see suite-chrome.js). */

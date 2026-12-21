@@ -27,7 +27,7 @@
    ============================================================ */
 importScripts('./js/dictionary-data.js');
 
-var VERSION = 'sinonimia-v7302';
+var VERSION = 'sinonimia-v7303';
 
 var FILES = [
   './',
@@ -42,6 +42,7 @@ var FILES = [
   './js/strings.en.js',
   './js/locale-picker-config.js',
   './js/locale-picker.js',
+  './js/locale-settings.js',
   './js/sw-register.js',
   /* External scripts that used to be inline <script> blocks. The CSP is
      `script-src 'self'`, so they must stay external: notfound-page (the 404
