@@ -851,8 +851,9 @@
   /* The shared picker stores the language, then calls this hook. Re-route in
      place: rewrite the hash with replaceState (no hashchange, no extra history
      entry) so deep links keep the language, and let route() repaint. */
-  window.LocalePicker = window.LocalePicker || {};
-  window.LocalePicker.onChange = function (locale) {
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!window.LocalePicker || typeof window.LocalePicker.repaint !== 'function') return;
+    window.LocalePicker.repaint(function (locale) {
     if (window.SinonimiaNotFound && typeof window.SinonimiaNotFound.setLanguage === "function") {
       window.SinonimiaNotFound.setLanguage(locale);
       return;
@@ -867,7 +868,8 @@
     if (parts[0] === locale) return;
     history.replaceState(null, "", "#/" + locale + "/");
     route();
-  };
+    });
+  });
 
   // --- Accessibility ---
   // El tamaño de letra, el tema y el alto contraste NO se controlan

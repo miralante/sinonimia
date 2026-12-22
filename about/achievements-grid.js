@@ -4,8 +4,8 @@
  *
  * Texts come from assets/js/i18n.js (App.i18n) with the same keys as the main app.
  * The language is the one about/ shows (its data-lang attribute, set by
- * about.js). App.i18n resolves the language from ?lang first, so the URL is
- * kept on the language the page shows.
+ * about.js). The shared picker keeps ?lang in step only when the address bar
+ * already has it, so this page does the same.
  *
  * Loaded after assets/js/achievements.js and about/about.js, at the bottom of
  * about/index.html.
@@ -17,6 +17,7 @@
 
   function alignUrl(language) {
     var url = new URL(location.href);
+    if (!url.searchParams.has("lang")) return;
     url.searchParams.set("lang", language);
     history.replaceState(null, "", url);
   }
@@ -33,14 +34,14 @@
   }
 
   /* about.js registered the handler that switches the blocks; keep it and repaint after it. */
-  window.LocalePicker = window.LocalePicker || {};
-  var switchBlocks = window.LocalePicker.onChange;
-  window.LocalePicker.onChange = function (language) {
-    if (typeof switchBlocks === "function") switchBlocks(language);
-    if (language !== "es" && language !== "en") return;
-    alignUrl(language);
-    paint();
-  };
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!window.LocalePicker || typeof window.LocalePicker.repaint !== 'function') return;
+    window.LocalePicker.repaint(function (language) {
+      if (language !== "es" && language !== "en") return;
+      alignUrl(language);
+      paint();
+    });
+  });
 
   // Credit progress saved before achievements existed, then draw.
   alignUrl(shownLanguage());

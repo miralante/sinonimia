@@ -45,10 +45,12 @@
   setLang(root.getAttribute("data-lang"));
   /* The shared picker calls this on every change. These pages load no App.i18n, so this
      is the only place that re-translates them. */
-  window.LocalePicker = window.LocalePicker || {};
-  window.LocalePicker.onChange = function (locale) {
-    if (locale === "es" || locale === "en") setLang(locale);
-  };
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!window.LocalePicker || typeof window.LocalePicker.repaint !== 'function') return;
+    window.LocalePicker.repaint(function (locale) {
+      if (locale === "es" || locale === "en") setLang(locale);
+    });
+  });
 
   /* ---------------------------------------------------------------
     * Shared footer injector (sinonimia dialect).

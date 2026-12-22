@@ -884,8 +884,8 @@ test('21 — the saved-words counter shows a number after saving words', async (
 test('22 — the language dropdown inside the ⚙️ switches English and Spanish',
   async ({ browser }) => {
     const page = await openAppAtListView(browser);
-    // The dropdown is the drawer's first row, so the gear opens it once and
-    // it stays open for both switches.
+    // The dropdown is the drawer's first row. A change closes the drawer (the
+    // repaint standard), so the gear opens it again before the second switch.
     const drawer = await openSettingsDrawer(page);
     const picker = drawer.locator('.locale-picker-btn');
     const options = drawer.locator('.locale-picker-panel');
@@ -898,6 +898,7 @@ test('22 — the language dropdown inside the ⚙️ switches English and Spanis
     expect(page.url()).toContain('#/en/');
     await expect(picker.locator('.locale-picker-current')).toHaveText('EN');
 
+    await openSettingsDrawer(page);
     await picker.click();
     await options.locator('li[data-locale="es"]').click();
     expect(await page.evaluate(() => localStorage.getItem('sinonimia:locale'))).toBe('es');
