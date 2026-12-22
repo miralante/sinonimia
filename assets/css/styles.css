@@ -1326,7 +1326,7 @@ body.high-contrast .game-hint-sentence .highlighted {
 .page-legal .fact strong { color: var(--color-primario-oscuro); }
 
 /* The wrapper of the shared footer. It is a <div>, not a <footer>: the page's
-   only <footer> is the shared mount (js/suite-chrome.js). The rule names the
+   only <footer> is the shared mount (assets/js/suite-chrome.js). The rule names the
    class, not the element, so the wrapper can be any tag. */
 .page-about .footer-about,
 .page-legal .footer-about,

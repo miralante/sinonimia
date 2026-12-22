@@ -30,7 +30,7 @@ const path = require("path");
 const crypto = require("crypto");
 
 const ROOT = path.join(__dirname, '..', '..');
-const jsDir = path.join(ROOT, "js");
+const jsDir = path.join(ROOT, "assets", "js");
 let errorCount = 0;
 
 function fail(message) {
@@ -43,7 +43,7 @@ function ok(message) {
 }
 
 // Explicit Unicode escapes, not literal combining marks — same reason as
-// in js/app.js (Safari's regex engine mis-parses the literal range).
+// in assets/js/app.js (Safari's regex engine mis-parses the literal range).
 function normalize(text) {
   return text
     .toString()
@@ -63,7 +63,7 @@ function loadAsGlobal(relativePath, pattern, replacement) {
 }
 
 loadAsGlobal(
-  "js/dictionary-manifest.js",
+  "assets/js/dictionary-manifest.js",
   "window.SINONIMIA_DICTIONARY_SHARDS",
   "global.SINONIMIA_DICTIONARY_SHARDS"
 );
@@ -71,7 +71,7 @@ loadAsGlobal(
 function manifestDataFiles() {
   const manifest = global.SINONIMIA_DICTIONARY_SHARDS;
   if (!manifest || typeof manifest !== "object") {
-    fail("js/dictionary-manifest.js did not define a shard manifest");
+    fail("assets/js/dictionary-manifest.js did not define a shard manifest");
     return [];
   }
 
@@ -96,8 +96,8 @@ function manifestDataFiles() {
         fail("dictionary manifest: file and src disagree for " + shard.file);
         return;
       }
-      if (!/^js\/data\.[a-z0-9-]+(?:\.[a-z0-9-]+)*\.js$/.test(shard.file) ||
-          !/^js\/data\.[a-z0-9-]+(?:\.[a-z0-9-]+)*\.js\?v=[a-f0-9]{10}$/.test(shard.src)) {
+      if (!/^assets\/js\/data\.[a-z0-9-]+(?:\.[a-z0-9-]+)*\.js$/.test(shard.file) ||
+          !/^assets\/js\/data\.[a-z0-9-]+(?:\.[a-z0-9-]+)*\.js\?v=[a-f0-9]{10}$/.test(shard.src)) {
         fail("dictionary manifest: invalid shard path or URL for " + shard.file);
         return;
       }
@@ -117,7 +117,7 @@ function manifestDataFiles() {
   fs.readdirSync(jsDir).filter(function (file) {
     return /^data\.[a-z0-9-]+(?:\.[a-z0-9-]+)*\.js$/.test(file);
   }).forEach(function (file) {
-    const relativePath = "js/" + file;
+    const relativePath = "assets/js/" + file;
     if (!seen.has(relativePath)) {
       fail("dictionary manifest: data file is not listed: " + relativePath);
     }
@@ -139,7 +139,7 @@ eval(dictionarySource);
 
 // The service worker keeps two caches (see sw.js): the shell (FILES, tied to
 // VERSION) and a data cache for the generated dictionary files, whose list it
-// reads from js/dictionary-data.js via importScripts. The shell must carry the
+// reads from assets/js/dictionary-data.js via importScripts. The shell must carry the
 // manifest and the loader, must NOT list the (large, content-hashed) dictionary
 // files, and must import the manifest.
 const swPath = path.join(ROOT, "sw.js");
@@ -149,16 +149,16 @@ if (fs.existsSync(swPath)) {
   const cachedFiles = filesMatch
     ? Array.from(filesMatch[1].matchAll(/["']\.\/([^"']+)["']/g)).map(function (match) { return match[1]; })
     : [];
-  ["js/dictionary-data.js", "js/dictionary-loader.js"].forEach(function (relativePath) {
+  ["assets/js/dictionary-data.js", "assets/js/dictionary-loader.js"].forEach(function (relativePath) {
     if (cachedFiles.indexOf(relativePath) === -1) {
       fail("sw.js: dictionary asset is missing from FILES: " + relativePath);
     }
   });
-  cachedFiles.filter(function (file) { return /^js\/(?:dict|data)\./.test(file); }).forEach(function (file) {
+  cachedFiles.filter(function (file) { return /^assets\/js\/(?:dict|data)\./.test(file); }).forEach(function (file) {
     fail("sw.js: " + file + " must not be in FILES — dictionary files live in the data cache (DATA_CACHE)");
   });
-  if (!/importScripts\(\s*['"]\.\/js\/dictionary-data\.js['"]\s*\)/.test(swSource)) {
-    fail("sw.js: must importScripts('./js/dictionary-data.js') to know which dictionary files to store offline");
+  if (!/importScripts\(\s*['"]\.\/assets\/js\/dictionary-data\.js['"]\s*\)/.test(swSource)) {
+    fail("sw.js: must importScripts('./assets/js/dictionary-data.js') to know which dictionary files to store offline");
   }
   if (!/DATA_CACHE/.test(swSource) || !/warm-dictionary/.test(swSource)) {
     fail("sw.js: the offline dictionary copy (DATA_CACHE / warm-dictionary) is missing");
@@ -168,14 +168,14 @@ if (fs.existsSync(swPath)) {
   }
   ok("sw.js shell cache and dictionary data cache contract checked");
 }
-// The UI copy lives in js/strings.<lang>.js (registered through App.i18n). The
+// The UI copy lives in assets/js/strings.<lang>.js (registered through App.i18n). The
 // checks below read it as a flat dotted-key table, the same keys the page uses.
 const I18N = (function () {
   const vm = require("vm");
   const table = {};
   for (const lang of ["es", "en"]) {
     let captured = null;
-    vm.runInNewContext(fs.readFileSync(path.join(ROOT, "js/strings." + lang + ".js"), "utf8"), {
+    vm.runInNewContext(fs.readFileSync(path.join(ROOT, "assets/js/strings." + lang + ".js"), "utf8"), {
       window: { App: { i18n: { register(data) { captured = data; } } } },
     });
     const flat = {};
@@ -201,7 +201,7 @@ ok("languages found: " + languages.join(", "));
 // naturaleza, deportes, juegos, sociedad). This list lagged behind it and
 // reported 41 entries as invalid. app.js renders the topic with
 // t("topic_" + situacion), so a topic missing here is also a topic missing
-// from js/i18n.js — keep the two in sync. Measured over all 116,396 entries.
+// from assets/js/i18n.js — keep the two in sync. Measured over all 116,396 entries.
 const VALID_TOPICS = ["tramites", "salud", "vida-diaria", "finanzas", "vivienda", "trabajo", "legal", "tecnologia", "seguridad", "educacion", "conocimiento",
   "arte", "comida", "historia", "naturaleza", "deportes", "juegos", "sociedad"];
 const imgDir = path.join(ROOT, "img");
@@ -286,7 +286,7 @@ languages.forEach(function (language) {
             }
             // We allow `otherId === entry.id` — that's a legitimate link
             // when the same id exists in both languages (e.g. "edema",
-            // "cl@ve", "nif"). js/app.js never renders a link to the
+            // "cl@ve", "nif"). assets/js/app.js never renders a link to the
             // entry itself because language switches route to a different
             // language, not the same id.
             if (!idsByLanguage[targetLang].has(otherId)) {
@@ -305,9 +305,9 @@ languages.forEach(function (language) {
 // "topic_" and "languageName_" aren't real keys: app.js builds them as
 // t("topic_" + situacion) / t("languageName_" + lang), so the static scan
 // only sees the prefix. The full keys (topic_tramites, languageName_es, ...)
-// ARE checked, since they appear in full in js/i18n.js and in index.html.
+// ARE checked, since they appear in full in assets/js/i18n.js and in index.html.
 const DYNAMIC_PREFIXES = ["topic_", "languageName_"];
-const appSrc = fs.readFileSync(path.join(ROOT, "js/app.js"), "utf8");
+const appSrc = fs.readFileSync(path.join(ROOT, "assets/js/app.js"), "utf8");
 const usedKeys = new Set();
 const keyRe = /\bt\(\s*["']([a-zA-Z0-9_-]+)["']/g;
 let m;
@@ -318,7 +318,7 @@ while ((m = keyRe.exec(appSrc))) {
 languages.forEach(function (language) {
   usedKeys.forEach(function (key) {
     if (!(key in I18N[language])) {
-      fail("js/i18n.js: missing key \"" + key + "\" for language \"" + language + "\"");
+      fail("assets/js/i18n.js: missing key \"" + key + "\" for language \"" + language + "\"");
     }
   });
 });
@@ -332,17 +332,17 @@ while ((m = idRe.exec(appSrc))) usedIds.add(m[1]);
 
 usedIds.forEach(function (id) {
   if (html.indexOf('id="' + id + '"') === -1) {
-    fail("index.html: missing element with id=\"" + id + "\" (used in js/app.js)");
+    fail("index.html: missing element with id=\"" + id + "\" (used in assets/js/app.js)");
   }
 });
 ok("DOM ids checked (" + usedIds.size + ")");
 
 // --- 6b. Every data-i18n* key index.html uses exists in every language ---
 // Unlike the literal t("...") calls checked in step 5, these keys are read
-// dynamically at runtime (js/app.js: el.getAttribute("data-i18n[-html|
+// dynamically at runtime (assets/js/app.js: el.getAttribute("data-i18n[-html|
 // -placeholder|-aria-label]")), so that static scan can't see them. A typo'd
 // or missing key here doesn't throw — translate() falls back to returning
-// the raw key (js/i18n.js#translate) — so the only symptom is literal key
+// the raw key (assets/js/i18n.js#translate) — so the only symptom is literal key
 // names (e.g. "searchLabel") rendered on the page instead of real text.
 const htmlI18nKeys = new Set();
 const htmlI18nRe = /data-i18n(?:-html|-placeholder|-aria-label)?="([^"]+)"/g;
@@ -358,7 +358,7 @@ languages.forEach(function (language) {
 ok("index.html data-i18n keys checked (" + htmlI18nKeys.size + ") across " + languages.join(", "));
 
 // --- 6c. Dictionary shard manifest and cache-busting ---
-// _headers caches /js/data.* as `public, max-age=31536000, immutable`. Every
+// _headers caches /assets/js/data.* as `public, max-age=31536000, immutable`. Every
 // shard therefore carries its own content hash in the manifest. The manifest
 // is the single source of truth for both pages and for the Node-side loaders;
 // adding data.es.3.js (or a named shard) requires no code change elsewhere.
@@ -374,15 +374,15 @@ if (fs.existsSync(html404Path)) {
 }
 
 htmlPages.forEach(function (page) {
-  if (page.file === "index.html" && !/<script src="js\/dictionary-data\.js"><\/script>/.test(page.content)) {
+  if (page.file === "index.html" && !/<script src="assets\/js\/dictionary-data\.js"><\/script>/.test(page.content)) {
     fail(page.file + ": missing dictionary-data.js script tag");
   }
   // Only index.html loads dictionary content; 404.html just needs the language list.
-  if (page.file === "index.html" && !/<script src="js\/dictionary-loader\.js"><\/script>/.test(page.content)) {
+  if (page.file === "index.html" && !/<script src="assets\/js\/dictionary-loader\.js"><\/script>/.test(page.content)) {
     fail(page.file + ": missing dictionary-loader.js script tag");
   }
   if (/js\/dictionary-manifest\.js/.test(page.content)) {
-    fail(page.file + ": must not load js/dictionary-manifest.js (source manifest, tooling only)");
+    fail(page.file + ": must not load assets/js/dictionary-manifest.js (source manifest, tooling only)");
   }
 });
 
@@ -392,7 +392,7 @@ Object.keys(global.SINONIMIA_DICTIONARY_SHARDS || {}).forEach(function (language
     const expectedSrc = shard.file + "?v=" + expected;
     if (shard.src !== expectedSrc) {
       fail(
-        "js/dictionary-manifest.js: " + shard.file + " uses \"" + shard.src +
+        "assets/js/dictionary-manifest.js: " + shard.file + " uses \"" + shard.src +
         "\" but the file hash requires \"" + expectedSrc + "\" — run: node scripts/build/build-dictionary-data.js"
       );
     }
@@ -401,8 +401,8 @@ Object.keys(global.SINONIMIA_DICTIONARY_SHARDS || {}).forEach(function (language
 ok("dictionary source manifest and cache-busting checked (" + dictionaryFiles.length + " shard(s))");
 
 // --- 6d. Generated runtime dictionary (index + detail chunks) ---
-// The browser and the service worker only ever load js/dict.* and
-// js/dictionary-data.js. They are derived from the source shards by
+// The browser and the service worker only ever load assets/js/dict.* and
+// assets/js/dictionary-data.js. They are derived from the source shards by
 // scripts/build/build-dictionary-data.js, so this check regenerates them in memory
 // and fails on ANY difference: a stale file, a missing file, a leftover file
 // or a hand edit. Fix: node scripts/build/build-dictionary-data.js. Rebuilding the
@@ -438,15 +438,15 @@ if (errorCount > 0) {
     }
   });
   fs.readdirSync(jsDir).filter(function (f) { return /^dict\..+\.js$/.test(f); }).forEach(function (f) {
-    if (!expectedFiles.has("js/" + f)) {
-      fail("js/" + f + ": not produced by the dictionary build (stale) — run: node scripts/build/build-dictionary-data.js");
+    if (!expectedFiles.has("assets/js/" + f)) {
+      fail("assets/js/" + f + ": not produced by the dictionary build (stale) — run: node scripts/build/build-dictionary-data.js");
       stale++;
     }
   });
 
-  const manifestPath = path.join(ROOT, "js/dictionary-data.js");
+  const manifestPath = path.join(ROOT, "assets/js/dictionary-data.js");
   if (!fs.existsSync(manifestPath) || fs.readFileSync(manifestPath, "utf8") !== built.manifestSource) {
-    fail("js/dictionary-data.js: out of date — run: node scripts/build/build-dictionary-data.js");
+    fail("assets/js/dictionary-data.js: out of date — run: node scripts/build/build-dictionary-data.js");
     stale++;
   }
 
@@ -455,11 +455,11 @@ if (errorCount > 0) {
   Object.keys(built.manifest.languages).forEach(function (lang) {
     ["index", "detail"].forEach(function (kind) {
       built.manifest.languages[lang][kind].forEach(function (shard) {
-        if (listed[shard.file]) fail("js/dictionary-data.js: file listed twice: " + shard.file);
+        if (listed[shard.file]) fail("assets/js/dictionary-data.js: file listed twice: " + shard.file);
         listed[shard.file] = true;
         if (fs.existsSync(path.join(ROOT, shard.file)) &&
             shard.src !== shard.file + "?v=" + contentHash(shard.file)) {
-          fail("js/dictionary-data.js: hash of " + shard.file + " does not match its content");
+          fail("assets/js/dictionary-data.js: hash of " + shard.file + " does not match its content");
         }
       });
     });
@@ -473,7 +473,7 @@ if (errorCount > 0) {
   loaderCtx.globalThis = loaderCtx;
   vm.createContext(loaderCtx);
   vm.runInContext(fs.readFileSync(manifestPath, "utf8"), loaderCtx);
-  vm.runInContext(fs.readFileSync(path.join(ROOT, "js/dictionary-loader.js"), "utf8"), loaderCtx);
+  vm.runInContext(fs.readFileSync(path.join(ROOT, "assets/js/dictionary-loader.js"), "utf8"), loaderCtx);
   let chunkMismatch = 0;
   Object.keys(productionDictionaries).forEach(function (lang) {
     productionDictionaries[lang].forEach(function (entry) {
@@ -483,7 +483,7 @@ if (errorCount > 0) {
     });
   });
   if (chunkMismatch) {
-    fail("js/dictionary-loader.js chunkOf disagrees with scripts/build/build-dictionary-data.js for " + chunkMismatch + " id(s)");
+    fail("assets/js/dictionary-loader.js chunkOf disagrees with scripts/build/build-dictionary-data.js for " + chunkMismatch + " id(s)");
   }
 
   if (stale === 0 && chunkMismatch === 0) {
@@ -496,11 +496,11 @@ if (errorCount > 0) {
 // --- 7. The user-facing product never names disability or minors ---
 // doc/en/spec.md's rule ("Mandatory rule: zero mentions in the user-facing
 // product"): every page a visitor can actually reach — index.html,
-// js/i18n.js, and anything under about/ (it's deployed, unauthenticated,
+// assets/js/i18n.js, and anything under about/ (it's deployed, unauthenticated,
 // and listed in sitemap.xml, so "noindex" and "not linked" don't make it
 // private) — may not mention, directly or indirectly, intellectual
 // disability, occupational therapy, minors, or equivalent expressions.
-// js/data.*.js is deliberately out of scope: a paperwork word like
+// assets/js/data.*.js is deliberately out of scope: a paperwork word like
 // "disability certificate" could legitimately be a future dictionary entry.
 //
 // `match` distinguishes substring terms (Spanish phrases and unambiguous
@@ -531,7 +531,7 @@ const FORBIDDEN_TERMS = [
   { term: "underage", match: "word" },
   { term: "children", match: "word" },
 ];
-const rawI18nSrc = ["js/i18n.js", "js/strings.es.js", "js/strings.en.js"].map(function (f) {
+const rawI18nSrc = ["assets/js/i18n.js", "assets/js/strings.es.js", "assets/js/strings.en.js"].map(function (f) {
   return fs.readFileSync(path.join(ROOT, f), "utf8");
 }).join("\n");
 const aboutDir = path.join(ROOT, "about");
@@ -553,7 +553,7 @@ const aboutTargets = fs.existsSync(aboutDir)
 
 [
   { file: "index.html", content: html },
-  { file: "js/i18n.js", content: rawI18nSrc },
+  { file: "assets/js/i18n.js", content: rawI18nSrc },
 ].concat(aboutTargets).forEach(function (target) {
   var normalized = normalize(target.content);
   FORBIDDEN_TERMS.forEach(function (entry) {
@@ -569,7 +569,7 @@ const aboutTargets = fs.existsSync(aboutDir)
     }
   });
 });
-ok("index.html, js/i18n.js, and about/*.html do not mention disability, occupational therapy, or minors");
+ok("index.html, assets/js/i18n.js, and about/*.html do not mention disability, occupational therapy, or minors");
 
 require("./project-policies.js").run({ ROOT: ROOT, fail: fail, ok: ok });
 

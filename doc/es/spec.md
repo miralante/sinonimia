@@ -68,14 +68,14 @@ menores, los niños ni expresiones equivalentes como "dificultades cognitivas",
 La regla cubre:
 
 - `index.html`, incluidos títulos, metadescripción y texto estático.
-- Los textos de `js/i18n.js`, en todos los idiomas, incluidos botones,
+- Los textos de `assets/js/i18n.js`, en todos los idiomas, incluidos botones,
   etiquetas, mensajes y textos alternativos.
 - `about/privacidad.html`, porque es una página visible para quien llegue a
   ella aunque no esté enlazada.
 
 La regla no cubre:
 
-- `js/data.<idioma>.js`: una entrada puede definir legítimamente un trámite
+- `assets/js/data.<idioma>.js`: una entrada puede definir legítimamente un trámite
   relacionado con discapacidad o edad.
 - La documentación interna, `CLAUDE.md`, los documentos de contribución,
   los README y `doc/es/spec.md` / `doc/en/spec.md`.
@@ -114,13 +114,13 @@ Dónde se aplica y dónde no:
   mantiene o contribuye al proyecto, y "discapacidad intelectual" sigue
   siendo allí el término canónico, porque el proyecto necesita explicar
   sin ambigüedad su objetivo real a quien lo mantiene.
-- **No se aplica** al contenido del diccionario (`js/data.*.js`): una
+- **No se aplica** al contenido del diccionario (`assets/js/data.*.js`): una
   entrada sobre un trámite real (certificado de discapacidad, prestación
   por incapacidad permanente, etc.) nombra el concepto como se nombra en
   el mundo real — eso es contenido, no etiquetado de audiencia.
 - **No se aplica** a la UI de la propia web: la regla de §2.3 sigue
   prohibiendo **cualquier** mención, incluida "usuario/persona tipo", en
-  `index.html` / `js/i18n.js` / `about/privacidad.html`. El eufemismo es
+  `index.html` / `assets/js/i18n.js` / `about/privacidad.html`. El eufemismo es
   para el exterior, no para lo que lee quien visita el sitio.
 
 Razón: presentar el objetivo real del proyecto en documentación interna
@@ -175,8 +175,8 @@ al campo `palabra`.
 
 La definición y la categoría distinguen las acepciones. El índice interno
 acepta varias entradas con el mismo nombre y enlaza todas las coincidencias de
-un sinónimo ambiguo. Las entradas de `pensión` en `js/data.es.js` y `pension`
-en `js/data.en.js` son el caso de referencia. El comportamiento técnico está
+un sinónimo ambiguo. Las entradas de `pensión` en `assets/js/data.es.js` y `pension`
+en `assets/js/data.en.js` son el caso de referencia. El comportamiento técnico está
 descrito en [la forma de la entrada](tecnico.md#5-forma-de-una-entrada).
 
 ### 3.4 Un concepto, una ficha y varios nombres de búsqueda
@@ -297,8 +297,8 @@ no traduce automáticamente las palabras existentes.
 
 | Pieza | Responsabilidad |
 |---|---|
-| `js/i18n.js` | Textos fijos de interfaz en un objeto `I18N` por idioma. |
-| `js/data.<idioma>.js` | Palabras, definiciones, ejemplos y pictogramas de un idioma. |
+| `assets/js/i18n.js` | Textos fijos de interfaz en un objeto `I18N` por idioma. |
+| `assets/js/data.<idioma>.js` | Palabras, definiciones, ejemplos y pictogramas de un idioma. |
 | `situacion` | Clave de categoría compartida por todos los idiomas. |
 | `imagen.id` | Identificador de pictograma, reutilizable entre idiomas. |
 | `traduccion` | Enlace explícito y opcional con una entrada equivalente en otro idioma. |
@@ -332,24 +332,24 @@ frases propias se separan por idioma mediante las claves de `localStorage`.
 Esta es la versión resumida; el procedimiento completo está en
 [`idiomas.md`](idiomas.md).
 
-1. Copiar y traducir un bloque completo de `I18N` en `js/i18n.js`, incluida
+1. Copiar y traducir un bloque completo de `I18N` en `assets/js/i18n.js`, incluida
    `languageName_<idioma>` y `htmlLang`.
-2. Crear uno o varios `js/data.<idioma>[.<shard>].js` con palabras difíciles
+2. Crear uno o varios `assets/js/data.<idioma>[.<shard>].js` con palabras difíciles
    de ese idioma, usando las claves compartidas de `situacion`. El primer
    shard crea el array y los siguientes lo amplían con `concat`.
-3. Añadir los shards ordenados a `js/dictionary-manifest.js`; el cargador los
-   ejecuta antes de `js/app.js`. Si un fichero se acerca al límite del host,
+3. Añadir los shards ordenados a `assets/js/dictionary-manifest.js`; el cargador los
+   ejecuta antes de `assets/js/app.js`. Si un fichero se acerca al límite del host,
    dividirlo en otro shard en vez de superar el límite.
 4. El idioma lo monta el desplegable compartido en `<div id="locale-picker"></div>`;
    no hay botón que añadir.
 5. Añadir el código a la whitelist de `about.js` y bloques paralelos en
    `about/index.html`, `about/privacidad.html` y `404.html`.
 6. Reflejar `htmlLang`, `metaTitle` y `metaDescription` en
-   `js/bootstrap-i18n.js`.
+   `assets/js/bootstrap-i18n.js`.
 7. Revisar RTL, variantes regionales, enlaces `traduccion` y categorías.
 8. Ejecutar `node scripts/checks/check.js`.
 
-No se modifica `js/app.js`: búsqueda, rutas, juegos, progreso y palabra del
+No se modifica `assets/js/app.js`: búsqueda, rutas, juegos, progreso y palabra del
 día funcionan con cualquier clave presente en `DICCIONARIOS`.
 
 ## 7. Proceso para ampliar el contenido

@@ -31,7 +31,7 @@ const server = http.createServer((req, res) => {
 const snap = (p) => p.evaluate(() => ({
   url: location.pathname + location.hash,
   lang: document.documentElement.getAttribute('lang'),
-  storage: localStorage.getItem('sinonimia-idioma'),
+  storage: localStorage.getItem('sinonimia:locale'),
   heading: (document.querySelector('.error-404-heading') || {}).textContent || '(no hay .error-404-heading)',
   homeHref: (document.querySelector('#error-404-inicio') || {}).getAttribute
     ? document.querySelector('#error-404-inicio').getAttribute('href') : '(no hay #error-404-inicio)',

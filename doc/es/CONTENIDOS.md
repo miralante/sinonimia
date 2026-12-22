@@ -12,7 +12,7 @@ correspondiente.
 Sinonimia es una aplicación de un solo diccionario de lenguaje
 claro: no hay shell de `tools/`, no hay enrutado por actividad.
 El "contenido" de la app es, por tanto, el **corpus del
-diccionario** (`js/data.<lang>.js`), agrupado por categoría y
+diccionario** (`assets/js/data.<lang>.js`), agrupado por categoría y
 referenciado por id de pictograma ARASAAC.
 
 Usa este documento como el **cuaderno de Sinonimia**: cuando se
@@ -36,7 +36,7 @@ documento a leer primero.
 
 ## 0. Cómo está organizado este documento
 
-1. La única actividad (`js/app.js` con hash routing).
+1. La única actividad (`assets/js/app.js` con hash routing).
 2. Categorías (burocracia, legal, salud, …).
 3. Entradas del diccionario, categoría por categoría, en orden
    didáctico.
@@ -46,9 +46,9 @@ documento a leer primero.
 
 > **Nota**: Sinonimia trabaja **el caso de uso de lectura en
 > lenguaje claro**. El contenido del diccionario es
-> intencionadamente agnóstico al idioma en `js/app.js` — pasa por
+> intencionadamente agnóstico al idioma en `assets/js/app.js` — pasa por
 > `DICCIONARIOS[currentLanguage]` y `t(key)`, así que añadir un
-> tercer idioma no requiere cambios en `js/app.js`. Ver
+> tercer idioma no requiere cambios en `assets/js/app.js`. Ver
 > [`i18n.md`](i18n.md) para la receta paso a paso.
 
 ---
@@ -91,7 +91,7 @@ usa `node scripts/content/content-status.js --detalle --categoria <tema>
 --lang <es|en>` (ver [`guia-rapida.md`](guia-rapida.md)) — ese
 script lista cada término con sus sinónimos, definición y ejemplo,
 acotado a una categoría + idioma. Reserva la lectura directa de
-`js/data.<lang>.js` solo para arreglos quirúrgicos.
+`assets/js/data.<lang>.js` solo para arreglos quirúrgicos.
 
 ---
 
@@ -99,7 +99,7 @@ acotado a una categoría + idioma. Reserva la lectura directa de
 
 Sinonimia incluye dos juegos que operan sobre el mismo contenido
 del diccionario; los juegos **no** añaden contenido, reutilizan
-las entradas de `js/data.<lang>.js`:
+las entradas de `assets/js/data.<lang>.js`:
 
 - **Caza de palabras** (resalta la entrada en la frase de
   ejemplo).
@@ -107,7 +107,7 @@ las entradas de `js/data.<lang>.js`:
   ejemplo, la persona usuaria lo completa).
 
 Ambos juegos leen la misma forma de entrada y nunca saltan la
-capa de localización `js/i18n.js`. Ver
+capa de localización `assets/js/i18n.js`. Ver
 [`tecnico.md`](tecnico.md) para los detalles de implementación.
 
 ---
@@ -127,13 +127,13 @@ capa de localización `js/i18n.js`. Ver
 - **Ninguna mención clínica o de discapacidad en ninguna
   superficie visible para el usuario** (ver [`SPEC.md`](SPEC.md)
   § "Regla obligatoria: cero menciones en el producto visible").
-  `scripts/checks/check.js` lo aplica sobre `index.html` y `js/i18n.js`
+  `scripts/checks/check.js` lo aplica sobre `index.html` y `assets/js/i18n.js`
   con un escaneo de lista negra.
 - **Las entradas del diccionario que nombran un concepto clínico
   por su nombre real sí están permitidas** (p. ej. una entrada
   sobre un procedimiento de certificado de discapacidad): eso es
   contenido, no etiquetado de audiencia. `scripts/checks/check.js` **no**
-  escanea `js/data.<lang>.js` por este motivo.
+  escanea `assets/js/data.<lang>.js` por este motivo.
 - **Contenido en español primero** (`es` es la fuente de verdad;
   ver [`i18n.md`](i18n.md)).
 

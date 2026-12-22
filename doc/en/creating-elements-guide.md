@@ -35,7 +35,7 @@ Read it before designing anything. It covers (non-exhaustive):
 ### 2.1 The unit of content is the entry, not the activity
 
 Don't add a new "activity" folder for every topic. Add a new
-**dictionary entry** to the right topic in `js/data.<lang>.js`. The
+**dictionary entry** to the right topic in `assets/js/data.<lang>.js`. The
 games (Match, Order) automatically pick up the new entry on the
 next load.
 
@@ -110,7 +110,7 @@ node scripts/content/content-status.js
 node scripts/content/content-status.js --detalle --categoria {categoria} --lang {idioma}
 ```
 
-Do not open `js/data.{idioma}.js` directly; the files are very large.
+Do not open `assets/js/data.{idioma}.js` directly; the files are very large.
 
 **Search precaution:** check both the entry's headword and synonym list. The
 detailed report shows headwords, synonyms, definitions, and examples, so search
@@ -281,7 +281,7 @@ redirects. See the workflow and ingestion status in
    `img/<id>.png` and set that id and a short alt text in the entry's
    `image` field.
 3. For an image from another bank, record its source, author, and license,
-   and update the footer credits in `js/i18n.js`.
+   and update the footer credits in `assets/js/i18n.js`.
 
 ## 4. Batch tracking (bulk ingestion)
 
@@ -289,7 +289,7 @@ When one of the methods in [section 2 of the sources guide](sources-guide.md#2-s
 once (especially methods C and F), the resulting entries are staged
 as a **batch**
 (`scripts/ingest/batches/batch_<lang>_<categoria>_<n>.js`) instead of
-being written straight into `js/data.<lang>.js` one by one. A batch
+being written straight into `assets/js/data.<lang>.js` one by one. A batch
 moves through these stages — the script-by-script detail lives in
 [`scripts/ingest/README.md`](../../scripts/ingest/README.md):
 
@@ -312,11 +312,11 @@ node scripts/ingest/pipeline/estado-lotes.js --detalle   # + which words in a ba
 
 For each `scripts/ingest/batches/batch_<lang>_*.js` file, it cross-references every
 entry (by `palabra`, or by `id` when present) against
-`js/data.<lang>.js` and classifies it as:
+`assets/js/data.<lang>.js` and classifies it as:
 
 - **LANDED (safe to delete)** — every entry in the batch already
   exists in the dictionary. The canonical content lives in
-  `js/data.<lang>.js`, not in the batch file.
+  `assets/js/data.<lang>.js`, not in the batch file.
 - **PARTIAL (needs attention)** — some entries landed, some didn't.
   Either the pipeline was interrupted mid-run, or the file was
   hand-edited with new entries after an earlier batch from it already
@@ -328,14 +328,14 @@ entry (by `palabra`, or by `id` when present) against
   it isn't a `module.exports = [...]` array). Needs a manual look
   before trusting any other classification.
 
-This is always computed against the current `js/data.<lang>.js`,
+This is always computed against the current `assets/js/data.<lang>.js`,
 never against a fixed snapshot: a batch's status changes every time
 the pipeline runs, so a hand-written table would go stale before the
 next batch.
 
 ### 4.2 Pitfall: CRLF breaks naive in-place edits
 
-`js/data.es.js` and `js/data.en.js` use **CRLF** (`\r\n`) line
+`assets/js/data.es.js` and `assets/js/data.en.js` use **CRLF** (`\r\n`) line
 endings. Any pipeline script that replaces a field in place by
 searching for a literal `"...,\n"` to find where it ends will get
 `indexOf(...) === -1` on this repo's real files; if that `-1` feeds
@@ -354,7 +354,7 @@ search.
 ## 5. The technical recipe
 
 With the word chosen, write the entry using SPEC.md's easy-read
-rules and add it by editing `js/data.<lang>.js` (and **only** that
+rules and add it by editing `assets/js/data.<lang>.js` (and **only** that
 file). The validator (`scripts/checks/check.js`) runs over every language in
 a single pass and will reject:
 

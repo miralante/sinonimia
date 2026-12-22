@@ -56,7 +56,7 @@ function startServer(counter, everything) {
 
 const manifest = (() => {
   const ctx = {}; ctx.globalThis = ctx;
-  new Function('globalThis', fs.readFileSync(path.join(ROOT, 'js/dictionary-data.js'), 'utf8'))(ctx);
+  new Function('globalThis', fs.readFileSync(path.join(ROOT, 'assets/js/dictionary-data.js'), 'utf8'))(ctx);
   return ctx.SINONIMIA_DICTIONARY_DATA;
 })();
 const totalFiles = Object.values(manifest.languages)

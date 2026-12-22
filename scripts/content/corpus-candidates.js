@@ -162,7 +162,7 @@ async function loadGeneralFrequencies() {
 // self-contained rather than requiring scripts/ingest/pipeline/filters/,
 // which may not exist on a fresh checkout.)
 loadAsGlobal(
-  "js/dictionary-manifest.js",
+  "assets/js/dictionary-manifest.js",
   "window.SINONIMIA_DICTIONARY_SHARDS",
   "global.SINONIMIA_DICTIONARY_SHARDS"
 );

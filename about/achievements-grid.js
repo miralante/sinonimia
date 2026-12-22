@@ -2,12 +2,12 @@
  * achievements-grid.js — draws the achievements of this browser in the
  * "Achievements" section of about/ (the "About the app" page).
  *
- * Texts come from js/i18n.js (App.i18n) with the same keys as the main app.
+ * Texts come from assets/js/i18n.js (App.i18n) with the same keys as the main app.
  * The language is the one about/ shows (its data-lang attribute, set by
  * about.js). App.i18n resolves the language from ?lang first, so the URL is
  * kept on the language the page shows.
  *
- * Loaded after js/achievements.js and about/about.js, at the bottom of
+ * Loaded after assets/js/achievements.js and about/about.js, at the bottom of
  * about/index.html.
  */
 (function () {

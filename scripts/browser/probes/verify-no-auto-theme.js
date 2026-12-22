@@ -108,8 +108,8 @@ function serve(root) {
     const ctx2 = await browser.newContext();
     const p2 = await ctx2.newPage();
     try {
-      const cfgFile = fs.existsSync(path.join(root, 'js/locale-picker-config.js'))
-        ? 'js/locale-picker-config.js' : 'assets/js/locale-picker-config.js';
+      const cfgFile = fs.existsSync(path.join(root, 'assets/js/locale-picker-config.js'))
+        ? 'assets/js/locale-picker-config.js' : 'assets/js/locale-picker-config.js';
       const cfg = fs.readFileSync(path.join(root, cfgFile), 'utf8');
       const key = (cfg.match(/storageKey:\s*'([^']+)'/) || [])[1];
       const settingsKey = (cfg.match(/settingsStorageKey:\s*'([^']+)'/) || [])[1]

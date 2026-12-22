@@ -22,8 +22,8 @@ function loadDict(fileRel) {
   const ctx = {};
   ctx.window = ctx;
   vm.createContext(ctx);
-  const manifestPath = path.join(ROOT, 'js/dictionary-manifest.js');
-  vm.runInContext(fs.readFileSync(manifestPath, 'utf8'), ctx, { filename: 'js/dictionary-manifest.js' });
+  const manifestPath = path.join(ROOT, 'assets/js/dictionary-manifest.js');
+  vm.runInContext(fs.readFileSync(manifestPath, 'utf8'), ctx, { filename: 'assets/js/dictionary-manifest.js' });
   const manifest = ctx.SINONIMIA_DICTIONARY_SHARDS;
   // Load every language first because later source shards can contain patches
   // to either dictionary. Then run the requested language's merge registry.

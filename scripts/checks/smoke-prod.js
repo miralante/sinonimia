@@ -6,17 +6,17 @@
  * checks the source tree, not what a real visitor is actually served.
  *
  * Concretely: fetches the live index.html, follows the exact
- * `<script src="js/i18n.js?v=...">` URL it points at (so this test is
+ * `<script src="assets/js/i18n.js?v=...">` URL it points at (so this test is
  * fooled by the same stale cache a real visitor would be), loads the live
  * translation files it points at, and checks that every `data-i18n*` key
- * index.html uses exists in every language of the site. If `js/i18n.js` is
+ * index.html uses exists in every language of the site. If `assets/js/i18n.js` is
  * ever cached longer than `index.html` again and the two drift, this fails
  * instead of only being noticed by a user staring at "searchLabel" on screen.
  *
  * The engine is a browser script, so it runs here inside a `vm` context with
  * a minimal browser around it (window, document, location, localStorage,
  * navigator). Two engines are understood:
- *   - the current one (window.App.i18n, js/strings.<locale>.js per language);
+ *   - the current one (window.App.i18n, assets/js/strings.<locale>.js per language);
  *   - the old one (a global `I18N` object with every language inside).
  *
  * Run manually: node scripts/checks/smoke-prod.js
@@ -90,7 +90,7 @@ function scriptTags(html, pattern) {
 
   const engineMatch = html.match(/<script src="(js\/i18n\.js[^"]*)">/);
   if (!engineMatch) {
-    fail("could not find <script src=\"js/i18n.js...\"> in the live index.html");
+    fail("could not find <script src=\"assets/js/i18n.js...\"> in the live index.html");
     return;
   }
   const engineUrl = PROD_URL + "/" + engineMatch[1];
@@ -104,7 +104,7 @@ function scriptTags(html, pattern) {
   while ((m = htmlI18nRe.exec(html))) htmlI18nKeys.add(m[1]);
 
   /* The translation files the live page loads, one per language. */
-  const stringsScripts = scriptTags(html, 'js/strings\\.[a-z-]+\\.js[^"]*');
+  const stringsScripts = scriptTags(html, 'assets/js/strings\\.[a-z-]+\\.js[^"]*');
   const stringsByLocale = new Map();
   for (const src of stringsScripts) {
     const locale = (src.match(/strings\.([a-z-]+)\.js/) || [])[1];
@@ -132,7 +132,7 @@ function scriptTags(html, pattern) {
             "live index.html uses data-i18n key \"" + key + "\" that is missing from live " +
             engineUrl + " (language \"" + language + "\") — a visitor would see the literal key " +
             "instead of translated text. This is exactly the stale-cache bug from " +
-            "_headers' js/i18n.js Cache-Control policy; check it hasn't regressed to " +
+            "_headers' assets/js/i18n.js Cache-Control policy; check it hasn't regressed to " +
             "`immutable`."
           );
         }
@@ -142,7 +142,7 @@ function scriptTags(html, pattern) {
       ok("live index.html data-i18n keys checked (" + htmlI18nKeys.size + ") against live i18n.js across " + languages.join(", "));
     }
   } else {
-    /* Current engine: the dictionaries live in js/strings.<locale>.js and are
+    /* Current engine: the dictionaries live in assets/js/strings.<locale>.js and are
        registered with App.i18n. Each language is loaded on its own, so a key
        that only exists in one of them is caught. */
     const context = browser("es");
@@ -160,7 +160,7 @@ function scriptTags(html, pattern) {
       if (!script) {
         fail(
           "the live index.html does not load a translation file for \"" + language +
-          "\" (js/strings." + language + ".js): every language it offers needs one"
+          "\" (assets/js/strings." + language + ".js): every language it offers needs one"
         );
         continue;
       }
@@ -186,7 +186,7 @@ function scriptTags(html, pattern) {
             "live index.html uses data-i18n key \"" + key + "\" that is missing from the live " +
             "translation file of \"" + language + "\" — a visitor would see an empty label " +
             "instead of translated text. This is exactly the stale-cache bug from " +
-            "_headers' js/i18n.js Cache-Control policy; check it hasn't regressed to " +
+            "_headers' assets/js/i18n.js Cache-Control policy; check it hasn't regressed to " +
             "`immutable`."
           );
         }
@@ -198,7 +198,7 @@ function scriptTags(html, pattern) {
   }
 
   if (process.exitCode) {
-    console.error("\nFAILED: production is serving mismatched index.html / js/i18n.js.");
+    console.error("\nFAILED: production is serving mismatched index.html / assets/js/i18n.js.");
   } else {
     console.log("\nAll production smoke checks passed.");
   }

@@ -55,7 +55,7 @@ const PAGES = [
         switched = {
           changed: (await p.locator('main').first().innerText()).replace(/\s+/g, ' ').slice(0, 80) !== before,
           lang: await p.evaluate(() => document.documentElement.getAttribute('lang')),
-          saved: await p.evaluate(() => localStorage.getItem('sinonimia-idioma')),
+          saved: await p.evaluate(() => localStorage.getItem('sinonimia:locale')),
         };
       } else if (await drawerBtn.count()) {
         await p.click('.locale-settings-trigger');
@@ -68,7 +68,7 @@ const PAGES = [
         switched = {
           changed: (await p.locator('main').first().innerText()).replace(/\s+/g, ' ').slice(0, 80) !== before,
           lang: await p.evaluate(() => document.documentElement.getAttribute('lang')),
-          saved: await p.evaluate(() => localStorage.getItem('sinonimia-idioma')),
+          saved: await p.evaluate(() => localStorage.getItem('sinonimia:locale')),
         };
       } else if (legacy > 0) {
         const other = dataLangBefore === 'en' ? 'es' : 'en';

@@ -50,7 +50,7 @@ consultar con `node scripts/content/content-status.js` (ver
 ## 2. Los tres juegos
 
 Sinonimia trae tres juegos ligeros sobre el diccionario. Reutilizan
-las entradas que ya están en `js/data.<lang>.js` — no hay un fichero
+las entradas que ya están en `assets/js/data.<lang>.js` — no hay un fichero
 de datos de "actividad" aparte.
 
 | Juego | Qué entrena | Referencia |

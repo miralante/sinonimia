@@ -23,7 +23,7 @@
 - **Navegador y versión**:
 - **Sistema operativo**:
 - **Idioma de la UI**:
-- **Sección del sitio donde ocurre**: <!-- index.html, about, js/app.js, … -->
+- **Sección del sitio donde ocurre**: <!-- index.html, about, assets/js/app.js, … -->
 
 ## Capturas o logs
 

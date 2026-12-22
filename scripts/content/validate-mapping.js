@@ -17,7 +17,7 @@ function loadInNewContext(src, filename) {
 // and re-using one context for both files loses the first language's keys.
 const merged = { DICCIONARIOS: {} };
 for (const lang of ["es", "en"]) {
-  const ctx = loadInNewContext(fs.readFileSync(`js/data.${lang}.js`, "utf8"), `js/data.${lang}.js`);
+  const ctx = loadInNewContext(fs.readFileSync(`assets/js/data.${lang}.js`, "utf8"), `assets/js/data.${lang}.js`);
   Object.assign(merged.DICCIONARIOS, ctx.DICCIONARIOS);
 }
 const ctx = loadInNewContext("", "validate-mapping");
@@ -38,9 +38,9 @@ function ok(msg) { console.log("✓ " + msg); }
 
 for (const [esId, rawValue] of Object.entries(map)) {
   const enIds = Array.isArray(rawValue) ? rawValue : [rawValue];
-  if (!esById.has(esId)) err(`ES id "${esId}" not found in js/data.es.js`);
+  if (!esById.has(esId)) err(`ES id "${esId}" not found in assets/js/data.es.js`);
   for (const enId of enIds) {
-    if (!enById.has(enId)) err(`EN id "${enId}" not found in js/data.en.js (claimed by ES ${esId})`);
+    if (!enById.has(enId)) err(`EN id "${enId}" not found in assets/js/data.en.js (claimed by ES ${esId})`);
   }
   if (new Set(enIds).size !== enIds.length) err(`ES "${esId}" declares duplicate EN ids: ${enIds.join(", ")}`);
 }

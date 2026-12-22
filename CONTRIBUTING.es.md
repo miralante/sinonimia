@@ -138,7 +138,7 @@ pipeline del maintainer.
    gentilicios, aunque figuren en el diccionario. Si no hay entrada,
    descarta la candidata; solo corrige y vuelve a comprobar si era una
    errata. No copies la definición externa.
-5. Edita `js/data.<lang>.js` y rellena los campos siguiendo la spec.
+5. Edita `assets/js/data.<lang>.js` y rellena los campos siguiendo la spec.
    La definición debe corresponder a la acepción verificada; corrígela
    antes de insertar si es errónea. Si no puede quedar fiel a esa
    acepción, no añadas la entrada.
@@ -163,8 +163,8 @@ pipeline del maintainer.
 ### Nuevo idioma
 
 Consulta el `doc/es/i18n.md` para el paso a paso completo (un nuevo
-bloque `I18N`, un nuevo `js/data.<lang>.js`, su `<script>`,
-un botón). `js/app.js` no necesita tocarse: ya funciona con
+bloque `I18N`, un nuevo `assets/js/data.<lang>.js`, su `<script>`,
+un botón). `assets/js/app.js` no necesita tocarse: ya funciona con
 cualquier idioma presente en `DICCIONARIOS`.
 
 ### Mejora de accesibilidad
@@ -190,7 +190,7 @@ casi nunca lo es — abre un issue antes.
       soportados** siguen alineados (o anotaste la brecha
       explícitamente).
 - [ ] Los pictogramas están acreditados (`footerCreditsHtml` en
-      `js/i18n.js` menciona su banco, licencia y autoría).
+      `assets/js/i18n.js` menciona su banco, licencia y autoría).
 - [ ] Probaste el flujo en al menos un navegador real de escritorio
       (Chrome / Firefox / Safari).
 - [ ] No añadiste ninguna dependencia de runtime nueva — solo HTML /

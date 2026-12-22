@@ -9,16 +9,16 @@ function run(options) {
   const ok = options.ok;
   // --- 1. Syntax of every JS file ---
   // The manifest and loader are required by the HTML boot sequence. Dictionary
-  // shards are discovered from the manifest below, while any extra js/*.js that
+  // shards are discovered from the manifest below, while any extra assets/js/*.js that
   // happens to exist is checked too, so adding a future shard can't silently
   // ship broken.
-  const jsDir = path.join(ROOT, "js");
+  const jsDir = path.join(ROOT, "assets", "js");
   const requiredJs = [
-    "js/i18n.js",
-    "js/dictionary-manifest.js",
-    "js/dictionary-data.js",
-    "js/dictionary-loader.js",
-    "js/app.js",
+    "assets/js/i18n.js",
+    "assets/js/dictionary-manifest.js",
+    "assets/js/dictionary-data.js",
+    "assets/js/dictionary-loader.js",
+    "assets/js/app.js",
   ];
   requiredJs.forEach(function (relativePath) {
     try {
@@ -34,14 +34,14 @@ function run(options) {
     // Spawning one Node process per shard here repeats that parse thousands of
     // times and makes the gate needlessly slow. Unlisted data shards are still
     // rejected by check.js's manifest consistency check.
-    return f.endsWith(".js") && requiredJs.indexOf("js/" + f) === -1 &&
+    return f.endsWith(".js") && requiredJs.indexOf("assets/js/" + f) === -1 &&
       !/^dict\..+\.js$/.test(f) && !/^data\..+\.js$/.test(f);
   }).forEach(function (f) {
     try {
       execFileSync(process.execPath, ["--check", path.join(jsDir, f)]);
-      ok("syntax OK: js/" + f + " (extras)");
+      ok("syntax OK: assets/js/" + f + " (extras)");
     } catch (e) {
-      fail("syntax error in js/" + f);
+      fail("syntax error in assets/js/" + f);
     }
   });
   

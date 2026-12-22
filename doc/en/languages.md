@@ -3,7 +3,7 @@
 > **Policy**: Sinonimia is a multilingual dictionary. Spanish (`es`) and
 > English (`en`) are the two **defaults** shipped today, and the
 > architecture is designed so that adding a third — or fourth — language
-> requires **no changes at all to `js/app.js`**. This document is the
+> requires **no changes at all to `assets/js/app.js`**. This document is the
 > step-by-step for extending to a new language (and for keeping an
 > existing one healthy).
 >
@@ -43,7 +43,7 @@ What this policy is **not**:
 
 ## 2. Why the architecture already supports it
 
-`js/app.js` is intentionally **language-agnostic**. Concretely:
+`assets/js/app.js` is intentionally **language-agnostic**. Concretely:
 
 - `AVAILABLE_LANGUAGES = Object.keys(DICCIONARIOS)` — every key present
   on the global `DICCIONARIOS` is automatically a working language.
@@ -69,7 +69,7 @@ What this policy is **not**:
 What this means: a new language is a content + UI-copy exercise, not
 a refactor. The only files you may need to **edit** are listed in
 section 3; the only files you may need to **create** are listed in
-section 4. Nothing in `js/app.js`, `assets/css/styles.css`, or `scripts/`
+section 4. Nothing in `assets/js/app.js`, `assets/css/styles.css`, or `scripts/`
 changes.
 
 ## 3. Files that must change when adding a language
@@ -77,7 +77,7 @@ changes.
 The order matters — the validator (`scripts/checks/check.js`) is the last
 gate, and it fails if any of these steps is missed.
 
-### 3.1 `js/i18n.js` — UI copy
+### 3.1 `assets/js/i18n.js` — UI copy
 
 The file ships two language blocks today (`es`, `en`). To add a third:
 
@@ -97,7 +97,7 @@ The file ships two language blocks today (`es`, `en`). To add a third:
    existing block** too — that's how the cross-language chip reads the
    target language's *own* name for itself instead of a fallback.
 5. Adjust `htmlLang` to the new language's locale. This drives the
-   `<html lang="…">` attribute set by `js/app.js`'s boot path, which
+   `<html lang="…">` attribute set by `assets/js/app.js`'s boot path, which
    screen readers and search engines rely on.
 6. If the language reads right-to-left (e.g. `ar`, `he`, `fa`),
    document here that `assets/css/styles.css` needs a `dir="rtl"` rule for
@@ -105,11 +105,11 @@ The file ships two language blocks today (`es`, `en`). To add a third:
    genuinely varies per language, and the only one `scripts/checks/check.js`
    doesn't catch automatically.
 
-### 3.2 `js/data.<code>.js` — the dictionary
+### 3.2 `assets/js/data.<code>.js` — the dictionary
 
 New file. The shape of an entry is documented in
 [`technical.md`](technical.md) under "Dictionary entry shape", and the
-comment at the top of `js/data.es.js` lists every field with an
+comment at the top of `assets/js/data.es.js` lists every field with an
 example. Two rules specific to multi-language content:
 
 - **`situacion` is a shared key across every language.** Pick from
@@ -125,7 +125,7 @@ example. Two rules specific to multi-language content:
   in **every** `I18N` block in the same commit).
 - **`traduccion` is optional.** When set, it's the authoritative
   cross-language link. When absent, the shared-pictogram fallback in
-  `js/app.js` (each `imagen.id` is unique within each language, so two
+  `assets/js/app.js` (each `imagen.id` is unique within each language, so two
   entries with the same pictogram link) picks the link. Because
   ARASAAC has only one "money" / "document" / "pen" pictogram, the
   fallback resolves only a fraction of cross-links — for most entries
@@ -143,10 +143,10 @@ Two additions, in this order (the manifest and loader must run before
 `app.js`):
 
 1. Add the language's ordered data shard(s) to
-   `js/dictionary-manifest.js`. The first shard creates
+   `assets/js/dictionary-manifest.js`. The first shard creates
    `DICCIONARIOS.<code>` and later shards append with `concat`; each `src`
    must carry the ten-character content hash. The existing
-   `js/dictionary-loader.js` loads every manifest entry before `app.js`, so
+   `assets/js/dictionary-loader.js` loads every manifest entry before `app.js`, so
    pages do not gain one hardcoded script tag per shard. If a shard nears the
    host's per-file limit, split it and add the new file to the manifest.
 2. The language is no longer added with a button: the page mounts the shared
@@ -161,7 +161,7 @@ Two additions, in this order (the manifest and loader must run before
      segments are deliberately not translated (see
      [`technical.md`](technical.md) — "Naming exceptions").
 
-The `<html lang>` attribute is set dynamically by `js/app.js` from
+The `<html lang>` attribute is set dynamically by `assets/js/app.js` from
 `I18N[currentLanguage].htmlLang`, so it doesn't need to be hardcoded
 in the HTML.
 
@@ -200,13 +200,13 @@ Don't move the about pages to `I18N` as part of adding a language —
 keep the convention as it is, and just add a parallel block plus
 the whitelist entry.
 
-### 3.5 `js/bootstrap-i18n.js` — pre-paint strings
+### 3.5 `assets/js/bootstrap-i18n.js` — pre-paint strings
 
 This tiny script runs synchronously from `<head>` before the first
 paint, so an English-speaking user doesn't briefly see Spanish
 content. It mirrors **only** the three `<head>`-relevant keys
 (`htmlLang`, `metaTitle`, `metaDescription`) — the full `I18N`
-copy lives in `js/i18n.js`. The script hardcodes a `BOOTSTRAP_I18N`
+copy lives in `assets/js/i18n.js`. The script hardcodes a `BOOTSTRAP_I18N`
 object keyed by language code, and an `AVAILABLE` array used by
 `resolveLang()`.
 
@@ -215,7 +215,7 @@ When adding a language:
 1. Add a `<code>: { htmlLang, metaTitle, metaDescription }` entry
    to `BOOTSTRAP_I18N`. The strings must match the same keys in
    `I18N.<code>` (kept in two places on purpose — `bootstrap-i18n.js`
-   can't load `js/i18n.js` from `<head>` without a circular
+   can't load `assets/js/i18n.js` from `<head>` without a circular
    dependency, so they're mirrored by hand). `scripts/checks/check.js`
    doesn't enforce this mirror (the strings are dynamic), but if
    they drift, the title and meta description flash between the
@@ -241,7 +241,7 @@ When adding a language:
 Worth listing explicitly, because "what does NOT need to change" is
 where the architecture decision shows up:
 
-- **`js/app.js`** — never. If you find yourself wanting to edit it
+- **`assets/js/app.js`** — never. If you find yourself wanting to edit it
   for a new language, that's a bug in this document, not in
   `app.js`. Read it again.
 - **`assets/css/styles.css`** — except for the RTL caveat in 3.1 step 6.
@@ -263,7 +263,7 @@ where the architecture decision shows up:
 
 ## 5. Cross-language linking — `traduccion` and the pictogram fallback
 
-`js/app.js` resolves cross-language links in two passes; both are
+`assets/js/app.js` resolves cross-language links in two passes; both are
 documented in detail in [`technical.md`](technical.md) under
 "Dictionary entry shape → `traduccion`: linking the same concept
 across languages". The summary relevant to a new language:
@@ -296,7 +296,7 @@ In a new language, the typical sequence when adding a word is:
 because the three things the app saves — discovered words, game
 correct-answer counts, "your own sentence" per word — are content of
 that specific dictionary, not of the user. The namespacing is
-hardcoded in `js/app.js` and uses `currentLanguage` as the suffix.
+hardcoded in `assets/js/app.js` and uses `currentLanguage` as the suffix.
 Practical consequences:
 
 - A user with progress in `es` and `en` who switches to a new `ca`
@@ -311,7 +311,7 @@ Practical consequences:
 
 ## 7. The cross-language UX: switching language loses the word
 
-`js/app.js`'s router intentionally goes back to the **list view** in
+`assets/js/app.js`'s router intentionally goes back to the **list view** in
 the new language when you switch languages, instead of trying to
 translate the word you were looking at. This is a design choice, not
 a bug:
@@ -368,13 +368,13 @@ For the person who just said "let's add Catalan":
 
 1. `node scripts/content/content-status.js` — see the current per-language
    per-category counts.
-2. Create `js/data.ca.js` with the first ~20 entries in `ca`,
+2. Create `assets/js/data.ca.js` with the first ~20 entries in `ca`,
    following the easy-read rules of [`SPEC.md`](SPEC.md) →
    "Design principle: easy-read language".
-3. Add a `ca` block to `I18N` in `js/i18n.js` (copy `en`, translate
+3. Add a `ca` block to `I18N` in `assets/js/i18n.js` (copy `en`, translate
    every key, set `htmlLang: "ca"`, add `languageName_ca: "català"`).
 4. Add `languageName_ca` to `es` and `en` blocks too.
-5. Add the ordered Catalan shard(s) to `js/dictionary-manifest.js`; do not
+5. Add the ordered Catalan shard(s) to `assets/js/dictionary-manifest.js`; do not
    add a page-specific data-script tag. The loader handles every manifest
    entry before the app starts, and add a language selector button.
 6. In `about/index.html` and `about/privacidad.html`, add parallel
@@ -383,7 +383,7 @@ For the person who just said "let's add Catalan":
    whitelist in `about.js` to include `"ca"`.
 7. In `404.html`, add the `ca` text for the message and the three
    buttons.
-8. In `js/bootstrap-i18n.js`, add a `ca` entry to `BOOTSTRAP_I18N`
+8. In `assets/js/bootstrap-i18n.js`, add a `ca` entry to `BOOTSTRAP_I18N`
    with `htmlLang`, `metaTitle`, and `metaDescription` mirroring
    the same keys in `I18N.ca`, and add `"ca"` to the `AVAILABLE`
    array.
@@ -402,5 +402,5 @@ For the person who just said "let's add Catalan":
     random entries out loud — if any one sounds like a translated
     legal text, rewrite it. Easy-read doesn't translate.
 
-That's the whole procedure. `js/app.js` doesn't appear once in the
+That's the whole procedure. `assets/js/app.js` doesn't appear once in the
 list, and that's the point.

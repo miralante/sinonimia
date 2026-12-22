@@ -3,7 +3,7 @@
  * (about/index.html, about/privacidad.html, …).
  *
  * The /about/ pages are hidden routes with no shared state with index.html
- * (they don't load js/i18n.js or js/app.js). Each one ships its own ES/EN
+ * (they don't load assets/js/i18n.js or assets/js/app.js). Each one ships its own ES/EN
  * content marked with `data-lang-block="es"` / `="en"`. The language is the
  * one the shared picker (gear drawer) stores; `?lang=…` forces one for a deep link.
  *
@@ -16,13 +16,16 @@
  */
 (function () {
   var root = document.documentElement;
-  /* The key the shared locale picker (js/locale-picker.js) saves the choice under. */
-  var STORAGE_KEY = "sinonimia-idioma";
+  /* The key the shared locale picker (assets/js/locale-picker.js) saves the choice under. */
+  var STORAGE_KEY = "sinonimia:locale";
   var params = new URLSearchParams(location.search);
   var requested = params.get("lang");
   var stored = null;
   try {
     stored = localStorage.getItem(STORAGE_KEY);
+    /* This page loads before locale-picker-config.js, which runs the one-time
+       migration of the old key, so the value may still be under the old key. */
+    if (stored === null) stored = localStorage.getItem("sinonimia-idioma");
   } catch (e) {
     stored = null;
   }

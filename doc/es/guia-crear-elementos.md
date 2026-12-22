@@ -37,7 +37,7 @@ Léela antes de diseñar nada. Cubre (entre otras cosas):
 
 No añadas una carpeta de "actividad" nueva para cada tema. Añade
 una **entrada de diccionario** al tema correspondiente en
-`js/data.<lang>.js`. Los juegos (Emparejar, Ordenar) recogen la
+`assets/js/data.<lang>.js`. Los juegos (Emparejar, Ordenar) recogen la
 nueva entrada automáticamente en la siguiente carga.
 
 Si de verdad necesitas un modo de juego nuevo (p. ej. un tipo de
@@ -147,7 +147,7 @@ decisión editorial ni duplicar contenido:
    node scripts/content/content-status.js --detalle --categoria {categoria} --lang {idioma}
    ```
 
-No abras `js/data.{idioma}.js` directamente: son archivos muy grandes.
+No abras `assets/js/data.{idioma}.js` directamente: son archivos muy grandes.
 
 ### 3.1 Criterios para revisar una palabra
 
@@ -322,7 +322,7 @@ redirecciones de búsqueda. Consulta el flujo y el estado de la ingesta en
    la imagen como `img/<id>.png` y asigna ese id y un texto alternativo breve
    en el campo `image`.
 3. Si la imagen no es de ARASAAC, anota su banco, autoría y licencia, y
-   actualiza los créditos del pie en `js/i18n.js`.
+   actualiza los créditos del pie en `assets/js/i18n.js`.
 
 ## 4. Seguimiento de lotes (ingesta masiva)
 
@@ -330,7 +330,7 @@ Cuando uno de los métodos de la [guía de fuentes, sección 2](guia-fuentes.md#
 candidatos de golpe (sobre todo los métodos C y F), las entradas
 resultantes se preparan como un **lote**
 (`scripts/ingest/batches/batch_<idioma>_<categoria>_<n>.js`) en vez
-de escribirse una a una directamente en `js/data.<lang>.js`. Un lote
+de escribirse una a una directamente en `assets/js/data.<lang>.js`. Un lote
 recorre estas etapas — el detalle de cada script está en
 [`scripts/ingest/README.md`](../../scripts/ingest/README.md):
 
@@ -353,11 +353,11 @@ node scripts/ingest/pipeline/estado-lotes.js --detalle   # + qué palabras del l
 
 Para cada fichero `scripts/ingest/batches/batch_<idioma>_*.js`, cruza cada entrada
 (por `palabra`, o por `id` cuando existe) contra
-`js/data.<idioma>.js` y lo clasifica como:
+`assets/js/data.<idioma>.js` y lo clasifica como:
 
 - **LANDED (se puede borrar)** — todas las entradas del lote ya están
   en el diccionario. El contenido canónico vive en
-  `js/data.<idioma>.js`, no en el lote.
+  `assets/js/data.<idioma>.js`, no en el lote.
 - **PARTIAL (revisar)** — algunas entradas aterrizaron y otras no.
   O la ingesta se interrumpió a medias, o el fichero se editó a mano
   con entradas nuevas después de que un primer lote ya aterrizara.
@@ -369,14 +369,14 @@ Para cada fichero `scripts/ingest/batches/batch_<idioma>_*.js`, cruza cada entra
   sintaxis, o no exporta un array). Requiere revisión manual antes de
   fiarse de cualquier otra clasificación.
 
-Esto se calcula siempre contra el `js/data.<idioma>.js` actual, nunca
+Esto se calcula siempre contra el `assets/js/data.<idioma>.js` actual, nunca
 contra una foto fija: el estado de un lote cambia cada vez que corre
 el pipeline, así que una tabla escrita a mano quedaría desactualizada
 antes del siguiente lote.
 
 ### 4.2 Cuidado: los finales de línea CRLF rompen los reemplazos ingenuos
 
-`js/data.es.js` y `js/data.en.js` usan finales de línea **CRLF**
+`assets/js/data.es.js` y `assets/js/data.en.js` usan finales de línea **CRLF**
 (`\r\n`). Cualquier script del pipeline que reemplace un campo in situ
 buscando un literal `"...,\n"` para encontrar dónde termina obtendrá
 `indexOf(...) === -1` en los ficheros reales de este repositorio; si
@@ -396,7 +396,7 @@ de línea a pelo.
 ## 5. La receta técnica
 
 Con la palabra ya elegida, redacta la entrada con las reglas de
-lectura fácil de `SPEC.md` y añádela editando `js/data.<lang>.js` (y
+lectura fácil de `SPEC.md` y añádela editando `assets/js/data.<lang>.js` (y
 **solo** ese fichero). El validador (`scripts/checks/check.js`) recorre
 todos los idiomas en una sola pasada y rechaza:
 

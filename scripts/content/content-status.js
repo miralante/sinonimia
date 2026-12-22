@@ -9,7 +9,7 @@
  * judgment (see doc/en/spec.md's writing rules) and can't be templated safely.
  * What it CAN automate is the bookkeeping a human (or an AI agent) needs
  * before adding words, without ever having to open the raw
- * js/data.<lang>.js files (over a megabyte each, tens of thousands of
+ * assets/js/data.<lang>.js files (over a megabyte each, tens of thousands of
  * lines) to get it:
  *
  *   1. Which categories are thin and should be grown first.
@@ -59,7 +59,7 @@ function loadAsGlobal(relativePath, pattern, replacement) {
 }
 
 loadAsGlobal(
-  "js/dictionary-manifest.js",
+  "assets/js/dictionary-manifest.js",
   "window.SINONIMIA_DICTIONARY_SHARDS",
   "global.SINONIMIA_DICTIONARY_SHARDS"
 );
@@ -68,7 +68,7 @@ Object.keys(global.SINONIMIA_DICTIONARY_SHARDS || {}).forEach(function (language
     loadAsGlobal(shard.file, "window.DICCIONARIOS", "global.DICCIONARIOS");
   });
 });
-loadAsGlobal("js/i18n.js", "const I18N", "global.I18N");
+loadAsGlobal("assets/js/i18n.js", "const I18N", "global.I18N");
 
 let languages = Object.keys(DICCIONARIOS);
 if (langFilter) {

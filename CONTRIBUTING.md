@@ -129,7 +129,7 @@ for the maintainer's pipeline.
    or invalid words with no verifiable entry, and demonyms even when
    listed. If no entry is found, reject the candidate; correct and
    recheck only if it was a typo. Do not copy the external definition.
-5. Edit `js/data.<lang>.js` and fill in its fields following the spec.
+5. Edit `assets/js/data.<lang>.js` and fill in its fields following the spec.
    Its definition must match the verified sense; correct an inaccurate
    definition before insertion. If it cannot be made accurate, do not
    add the entry.
@@ -152,7 +152,7 @@ for the maintainer's pipeline.
 ### New language
 
 See `doc/en/i18n.md` for the full step-by-step (a new `I18N` block, a
-new `js/data.<lang>.js`, its `<script>` tag, a button). `js/app.js`
+new `assets/js/data.<lang>.js`, its `<script>` tag, a button). `assets/js/app.js`
 doesn't need to be touched: it already works with any language that
 appears in `DICCIONARIOS`.
 
@@ -177,7 +177,7 @@ never is — open an issue first.
 - [ ] `node scripts/checks/check.js` passes locally.
 - [ ] If you added or changed words, **every supported locale** is
       still in lock-step (or you noted the gap explicitly).
-- [ ] Pictograms are credited (`footerCreditsHtml` in `js/i18n.js`
+- [ ] Pictograms are credited (`footerCreditsHtml` in `assets/js/i18n.js`
       mentions their bank, license, and author).
 - [ ] You tested in at least one real desktop browser (Chrome /
       Firefox / Safari).

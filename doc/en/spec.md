@@ -56,7 +56,7 @@ intellectual disability, occupational therapy, minors, children, or
 equivalent expressions** ("cognitive difficulties", "special needs",
 "different abilities", "underage", etc.). This includes everything
 visible in the site's interface: `index.html` (titles, meta description,
-static text), the `js/i18n.js` text in every language (buttons, labels,
+static text), the `assets/js/i18n.js` text in every language (buttons, labels,
 messages, icon alt text), and the footer. The reason is exactly the one
 from the previous section: that nobody who uses the site feels singled
 out, inferior, or discriminated against by what the site says about
@@ -65,13 +65,13 @@ them.
 Where it applies and where it doesn't:
 
 - **It applies** to everything the end user sees on the site:
-  `index.html`, `js/i18n.js`, and `about/privacidad.html` (the privacy
+  `index.html`, `assets/js/i18n.js`, and `about/privacidad.html` (the privacy
   page is user-facing even though it's unlinked — anyone who lands on
   it is a visitor). It does **not** apply to `about/index.html`: that
   is the project's own presentation, which explains its origin and
   internal context — the same exemption that applies to the §2 "Audience"
   section below.
-- **It doesn't apply** to the dictionary content (`js/data.<lang>.js`). If a
+- **It doesn't apply** to the dictionary content (`assets/js/data.<lang>.js`). If a
   difficult word related to disability, age, or any other group as a
   bureaucratic procedure is added in the future (for example a
   disability-certificate procedure, permanent-disability benefits,
@@ -88,7 +88,7 @@ Where it applies and where it doesn't:
 `about/privacidad
 
 This rule is checked automatically: `node scripts/checks/check.js` fails if any
-of those terms show up in `index.html`, `js/i18n.js`, or `about/*.html`.
+of those terms show up in `index.html`, `assets/js/i18n.js`, or `about/*.html`.
 
 ### Public-facing wording: "usuario/persona tipo" euphemism
 
@@ -119,13 +119,13 @@ Where the euphemism applies and where it doesn't:
   "intellectual disability" remains the canonical term there**, because
   the project needs an explicit, unambiguous explanation of its real
   objective for whoever maintains it.
-- **Does NOT apply** to dictionary content (`js/data.*.js`): a dictionary
+- **Does NOT apply** to dictionary content (`assets/js/data.*.js`): a dictionary
   entry about a real bureaucratic concept (a disability certificate, a
   permanent-disability benefit, etc.) names the concept as it is named in
   the real world — that is content, not labelling of an audience.
 - **Does NOT apply** to the UI of the site itself: the rule above
   continues to forbid **any** mention, including "usuario/persona tipo", in
-  `index.html` / `js/i18n.js` / `about/privacidad.html`. The euphemism
+  `index.html` / `assets/js/i18n.js` / `about/privacidad.html`. The euphemism
   is for the outside world, not for what the visitor reads on the site.
 
 Rationale: presenting the project's real objective in maintainer docs is
@@ -142,7 +142,7 @@ guidelines. This isn't a style detail: it's the main criterion, and it
 overrides any other (including technical accuracy). If a definition is
 correct but hard to understand, it's badly written.
 
-Rules that apply to **every new word** added to `js/data.<lang>.js`:
+Rules that apply to **every new word** added to `assets/js/data.<lang>.js`:
 
 1. **One idea per sentence.** No sentences with relative clauses, chained
    commas, or several ideas at once.
@@ -176,7 +176,7 @@ answer; it never hands it over directly.
 
 This is rule 4 of the gamification section below (failure message: never
 "Wrong!", always an invitation to re-read the hint or the sentence, as
-`wordGameIncorrect` already does in `js/i18n.js`). Any new failure
+`wordGameIncorrect` already does in `assets/js/i18n.js`). Any new failure
 message added to the games, in any language, must follow the same pattern.
 
 ## Words with a double meaning
@@ -191,14 +191,14 @@ entry is already distinguished by its `definition` and by the topic pill
 on its detail page, the same way a paper dictionary numbers senses instead
 of inventing a different headword for each one).
 
-This is safe because `js/app.js`'s internal index (`entryByName`, used to
+This is safe because `assets/js/app.js`'s internal index (`entryByName`, used to
 link a synonym to its own entry and to pick the two games' wrong-answer
 options) is built for several entries to share `palabra`: they never
 overwrite each other, and if another word's synonym turns out ambiguous it
 links to both, not to one picked at random. See "Dictionary entry shape"
 in [`technical.md`](technical.md) for the technical
 detail. The two entries for `pensión` (`es`) and `pension` (`en`) in
-`js/data.*.js` are the reference case — copy them if you need to add
+`assets/js/data.*.js` are the reference case — copy them if you need to add
 another homonym.
 
 ### One concept, one entry, several searchable names
@@ -328,7 +328,7 @@ Rules governing gamification:
    guessing at random. The correct answer is never given directly.
 5. **Options must be distinguishable by contrast.** In both games,
    non-correct words are chosen first from a different topic than the
-   target word's (`pickDistractorEntries` in `js/app.js`), and only fall
+   target word's (`pickDistractorEntries` in `assets/js/app.js`), and only fall
    back to another word from the same topic if there aren't enough from
    different topics. The hint itself shows the target's topic (a
    `topic-pill` badge) so that contrast is something the person can
@@ -338,7 +338,7 @@ Rules governing gamification:
    similar-looking options.
 6. **Stars as positive reinforcement, never as a score that can be
    lost.** Every correct answer adds a ⭐ to the counter (`gameScore`
-   in `js/i18n.js`), with a small animation when it's earned. There are no
+   in `assets/js/i18n.js`), with a small animation when it's earned. There are no
    stars that get taken away, no maximum, no leaderboard: they're a
    cumulative reward, not a grade.
 7. **No forbidden marketing patterns** (scarcity, false urgency,
@@ -352,16 +352,16 @@ Sinonimia is designed to support several languages (Spanish today, English
 and whatever else is needed in the future), with no backend and no build
 step. Each piece lives in its own file:
 
-- `js/i18n.js` — the **fixed interface text** (buttons, labels, messages)
+- `assets/js/i18n.js` — the **fixed interface text** (buttons, labels, messages)
   in an `I18N` object with one key per language (`es`, `en`...). This is
   NOT dictionary content, it's the site's own labels.
-- `js/data.<lang>.js` — **that language's dictionary**, as a list appended
+- `assets/js/data.<lang>.js` — **that language's dictionary**, as a list appended
   to `DICCIONARIOS.<lang>` (e.g. `DICCIONARIOS.es`, `DICCIONARIOS.en`).
   Each language has its own words: "usufructo" (es) and "usufruct" (en)
   don't need to share anything beyond the block's structure.
 - Each word's `situacion` field uses a **key shared across every
   language**, so the topic filter works the same way in any language. Its
-  visible label in each language is defined in `js/i18n.js`
+  visible label in each language is defined in `assets/js/i18n.js`
   (`topic_<key>`), never in the data file. The current keys are:
 
   - `tramites` — general administrative procedures (notices, resolutions,
@@ -410,24 +410,24 @@ step. Each piece lives in its own file:
 
 ### How to add a new language
 
-1. Copy the entire `es` (or `en`) block inside `I18N` in `js/i18n.js` and
+1. Copy the entire `es` (or `en`) block inside `I18N` in `assets/js/i18n.js` and
    translate it, key by key.
-2. Create one or more `js/data.<lang>[.<shard>].js` files copying the
-   structure of `js/data.es.js` and write that language's difficult words
+2. Create one or more `assets/js/data.<lang>[.<shard>].js` files copying the
+   structure of `assets/js/data.es.js` and write that language's difficult words
    (there's no need to translate the existing words: pick whichever are
    genuinely difficult in that language). Use the shared `situacion` keys.
-3. Add the ordered shards to `js/dictionary-manifest.js`. The loader executes
-   them before `js/app.js`; if a file approaches the host's per-file limit,
+3. Add the ordered shards to `assets/js/dictionary-manifest.js`. The loader executes
+   them before `assets/js/app.js`; if a file approaches the host's per-file limit,
    split it into another shard instead of exceeding the limit.
 4. The language is mounted by the shared dropdown in
    `<div id="locale-picker"></div>`; there is no button to add.
    `<button class="lang-btn" data-lang="<lang>">XX</button>`.
 
-None of this touches `js/app.js`: search, routing, progress, and word of
+None of this touches `assets/js/app.js`: search, routing, progress, and word of
 the day already work for any language that appears in `DICCIONARIOS`.
 
 The above is the short version. The full step-by-step — including the
-mirrored strings in `js/bootstrap-i18n.js`, the `about.js` whitelist
+mirrored strings in `assets/js/bootstrap-i18n.js`, the `about.js` whitelist
 and parallel `data-lang-block` blocks on `about/*` and `404.html`,
 the `languageName_<code>` keys to add in **every** `I18N` block, the
 `traduccion` cross-linking conventions, the rules around RTL and
@@ -465,10 +465,10 @@ the dictionary needs to grow:
    Once you've picked a category and language (step 2), re-run scoped to
    them — `node scripts/content/content-status.js --detail --categoria salud
    --lang es` — instead of the unscoped report: this is also the way to
-   get this information **without ever opening `js/data.<lang>.js`
+   get this information **without ever opening `assets/js/data.<lang>.js`
    directly**, which at 1MB+/20,000+ lines per language is far too large
    to read wholesale just to plan a batch. Reserve a direct read/grep of
-   `js/data.<lang>.js` for surgical fixes to one already-located entry,
+   `assets/js/data.<lang>.js` for surgical fixes to one already-located entry,
    never for planning what to add next.
 2. **Pick a category and a language** from the ones the diagnosis flagged.
    The diagnosis deliberately counts each language separately: content
@@ -526,7 +526,7 @@ the dictionary needs to grow:
    word-for-word translations by default. One-to-many links are supported.
 5. **Write each entry** following this document's easy-read rules to the
    letter, **in the chosen language** — the whole entry (`definition`,
-   `sinonimos`, `example`, `ejemploSinonimo`) goes in `js/data.<lang>.js`,
+   `sinonimos`, `example`, `ejemploSinonimo`) goes in `assets/js/data.<lang>.js`,
    never mixed with another language.
 6. **Search OpenSymbols first for the pictogram** with
    `node scripts/content/search-pictogram.js "<term>" <lang>`, using the same
@@ -539,7 +539,7 @@ the dictionary needs to grow:
    language — the same `imagen.id` can serve the same concept in any language.
 7. **Validate**: `node scripts/checks/check.js` before considering the word
    done. It checks every language's words at once, so one run is enough
-   even if you touched several `js/data.<lang>.js` files.
+   even if you touched several `assets/js/data.<lang>.js` files.
 
 This process doesn't run on its own or on a cron — there's no server to
 run it on, and fully automating it would violate the rule that every
@@ -570,7 +570,7 @@ documented before:
 
 ## Maintenance
 
-All the content lives in plain files (`js/i18n.js`, `js/data.*.js` and the
+All the content lives in plain files (`assets/js/i18n.js`, `assets/js/data.*.js` and the
 dictionary shard manifest), with no database or backend. Adding a word means
 copying a block in its
 language's file and filling it in following the rules above. No need to

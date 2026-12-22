@@ -2,12 +2,12 @@
 # (https://developers.cloudflare.com/pages/configuration/headers/).
 #
 # Sinonimia is a fully static site with no API: dictionaries ship in
-# `js/data.*.js`, ARASAAC pictograms are fetched from `img/`, and every
+# `assets/js/data.*.js`, ARASAAC pictograms are fetched from `img/`, and every
 # other asset is HTML/CSS. The headers here are written to:
 #   1. Block the most common web attack classes (clickjacking, MIME
 #      sniffing, mixed content).
 #   2. Lock down a minimal-but-correct CSP that allows what the app
-#      actually does (see `js/app.js` for the runtime behaviour):
+#      actually does (see `assets/js/app.js` for the runtime behaviour):
 #        - inline styles via `style.X =` on the documentElement and
 #          progress fill (so `style-src-attr 'unsafe-inline'`)
 #        - data: URLs for the SVG favicon
@@ -42,7 +42,7 @@
   #   style-src 'self' 'unsafe-inline'            — allow the external
   #                                                stylesheet AND inline
   #                                                `element.style.X =` writes
-  #                                                done by js/app.js (font size,
+  #                                                done by assets/js/app.js (font size,
   #                                                progress bar fill, etc.)
   #                                                We do NOT use `style-src-elem`
   #                                                on purpose: Safari had
@@ -77,29 +77,29 @@
 #
 # The globs use `*` per the Pages docs (one path segment). The files the app
 # actually loads are the GENERATED dictionary files (`dict.es.idx.1.js`,
-# `dict.es.det.017.js`, ...), which match `/js/dict.*`; the source shards
-# (`data.*`) are kept for the tooling and matched by `/js/data.*`.
+# `dict.es.det.017.js`, ...), which match `/assets/js/dict.*`; the source shards
+# (`data.*`) are kept for the tooling and matched by `/assets/js/data.*`.
 #
-# `js/dict.*`, `js/data.*` and `img/*` are revalidated on each request, like
-# every other asset. The shards listed in js/dictionary-data.js carry a content
+# `assets/js/dict.*`, `assets/js/data.*` and `img/*` are revalidated on each request, like
+# every other asset. The shards listed in assets/js/dictionary-data.js carry a content
 # hash `?v=` (sha256, first 10 hex chars) written by the generator and verified
 # by `scripts/checks/check.js`. Never hand-edit it: run
 # `node scripts/build/build-dictionary-data.js` after editing a dictionary shard.
 #
-# `js/app.js`, `js/i18n.js` and `assets/css/styles.css` are revalidated on each request
+# `assets/js/app.js`, `assets/js/i18n.js` and `assets/css/styles.css` are revalidated on each request
 # (no-cache): a deploy reaches every browser at once, and index.html and
 # i18n.js cannot disagree about the keys they use.
 # ---------------------------------------------------------------------------
-/js/dict.*
+/assets/js/dict.*
   Cache-Control: no-cache, must-revalidate
-/js/data.*
+/assets/js/data.*
   Cache-Control: no-cache, must-revalidate
 # css and the page scripts are revalidated on every request (no-cache).
 /assets/css/*
   Cache-Control: no-cache, must-revalidate
 /img/*
   Cache-Control: no-cache, must-revalidate
-/js/app.js
+/assets/js/app.js
   Cache-Control: no-cache, must-revalidate
-/js/i18n.js
+/assets/js/i18n.js
   Cache-Control: no-cache, must-revalidate

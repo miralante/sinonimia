@@ -44,7 +44,7 @@ async function waitForCards(page, timeout = 30000) {
 }
 
 /** Number of cards currently in the DOM.  The list is PAGINATED: only
-    PAGE_SIZE cards (60 in js/app.js) live in the DOM at a time and "show
+    PAGE_SIZE cards (60 in assets/js/app.js) live in the DOM at a time and "show
     more" appends the next page, so this is NOT the number of matches.  Use
     readResultsInfo() when the question is "how many words matched?". */
 async function readCardCount(page) {
@@ -60,7 +60,7 @@ async function readResultsInfo(page) {
 }
 
 /** Type into the search box with real keyboard events. The input is debounced
-    (150 ms in js/app.js), so callers still have to wait for the list to
+    (150 ms in assets/js/app.js), so callers still have to wait for the list to
     react before asserting on it. */
 async function setSearch(page, value) {
   const search = page.locator('#search');
@@ -100,7 +100,7 @@ async function waitForAnswerDone(page) {
 
 /** Opens the detail view of the first word in the list that HAS a translation.
     The link to the other language only exists for the entries that carry one
-    (`translations` in js/app.js), and not every word does — the dictionary has
+    (`translations` in assets/js/app.js), and not every word does — the dictionary has
     33 000+ words and only some of them are linked to the other language. The
     test walks the list until it finds one, asking for more pages when the
     first one runs out, instead of assuming the first word has a translation. */
@@ -581,7 +581,7 @@ test('16 — sentence game correct answer shows feedback', async ({ browser }) =
 // ACCESSIBILITY CONTROLS
 //
 // Text size, theme and high contrast live in the shared settings drawer
-// (js/locale-picker.js) — the same ⚙️ the other 7 suite apps use. The app
+// (assets/js/locale-picker.js) — the same ⚙️ the other 7 suite apps use. The app
 // no longer paints its own A−/A/A+ buttons or its own "Alto contraste"
 // toggle: two paths to the same setting meant two different themes.
 // ===========================================================================
@@ -615,7 +615,7 @@ function rootFontSize(page) {
 /** What the drawer has persisted, under the shared accessibility key. */
 function savedSettings(page) {
   return page.evaluate(() =>
-    JSON.parse(localStorage.getItem('sinonimia-idioma:accessibility') || 'null'));
+    JSON.parse(localStorage.getItem('sinonimia:accessibility') || 'null'));
 }
 
 /* The static template pages (about/, legal/) ship their ES/EN text
@@ -669,7 +669,7 @@ for (const path of STATIC_LANG_PAGES) {
       expect(after).not.toBe(before);
       await expect(page.locator('html')).toHaveAttribute('data-lang', chosen);
       // `lang` too, or a screen reader announces the language the page is
-      // no longer written in (these pages never load js/i18n.js).
+      // no longer written in (these pages never load assets/js/i18n.js).
       await expect(page.locator('html')).toHaveAttribute('lang', chosen);
 
       // Only one language on screen: the other block must be hidden.
@@ -837,7 +837,7 @@ test('17h — a 404 does not redirect: it keeps the URL, the shared chrome and t
 
     /* Cloudflare serves 404.html at the URL that was asked for, with the 404
        status, and the page does NOT redirect into the hash-router app: the
-       redirect (js/404-redirect.js) is gone. The canonical smoke
+       redirect (assets/js/404-redirect.js) is gone. The canonical smoke
        (tests/smoke.spec.js) already checks the status, the chrome and the
        root-absolute way back; what belongs to this app is that the URL is
        left alone and that the shared drawer — the same ⚙️ the app uses, with
@@ -894,13 +894,13 @@ test('22 — the language dropdown inside the ⚙️ switches English and Spanis
 
     // The hash and stored preference change synchronously, while Sinonimia
     // may still be loading the very large English index in the background.
-    expect(await page.evaluate(() => localStorage.getItem('sinonimia-idioma'))).toBe('en');
+    expect(await page.evaluate(() => localStorage.getItem('sinonimia:locale'))).toBe('en');
     expect(page.url()).toContain('#/en/');
     await expect(picker.locator('.locale-picker-current')).toHaveText('EN');
 
     await picker.click();
     await options.locator('li[data-locale="es"]').click();
-    expect(await page.evaluate(() => localStorage.getItem('sinonimia-idioma'))).toBe('es');
+    expect(await page.evaluate(() => localStorage.getItem('sinonimia:locale'))).toBe('es');
     expect(page.url()).toContain('#/es/');
     await expect(picker.locator('.locale-picker-current')).toHaveText('ES');
   });

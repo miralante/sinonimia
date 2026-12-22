@@ -1,5 +1,5 @@
 // Inject `traduccion: { en: "..." }` (or array literal) into every entry
-// in js/data.es.js that appears in scripts/content/.mapping.js. Uses regex over
+// in assets/js/data.es.js that appears in scripts/content/.mapping.js. Uses regex over
 // the file's text — robust because each entry block always ends with
 // `situacion: "<key>",` followed by `  },`. We insert the `traduccion`
 // field on a new line right after the `situacion` line, inside the same
@@ -16,8 +16,8 @@ function loadDictionaries() {
   for (const lang of ["es", "en"]) {
     const ctx = { window: {}, DICCIONARIOS: {} };
     vm.createContext(ctx);
-    vm.runInContext(fs.readFileSync(`js/data.${lang}.js`, "utf8"), ctx, {
-      filename: `js/data.${lang}.js`,
+    vm.runInContext(fs.readFileSync(`assets/js/data.${lang}.js`, "utf8"), ctx, {
+      filename: `assets/js/data.${lang}.js`,
     });
     Object.assign(merged.DICCIONARIOS, ctx.DICCIONARIOS);
   }
@@ -35,7 +35,7 @@ function loadMap() {
 const DICCS = loadDictionaries();
 const MAP = loadMap();
 
-const FILE = "js/data.es.js";
+const FILE = "assets/js/data.es.js";
 // Read as Buffer and normalise CRLF → LF so the regex (which uses
 // `\n`) matches lines regardless of the file's line endings. We
 // restore the original line endings on write below.

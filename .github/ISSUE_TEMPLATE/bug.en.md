@@ -23,7 +23,7 @@
 - **Browser and version**:
 - **Operating system**:
 - **UI language**:
-- **Site section where it happens**: <!-- index.html, about, js/app.js, … -->
+- **Site section where it happens**: <!-- index.html, about, assets/js/app.js, … -->
 
 ## Screenshots or logs
 

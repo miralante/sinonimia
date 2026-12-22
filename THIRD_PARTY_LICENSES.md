@@ -26,8 +26,8 @@ Recommended attribution when reusing the dictionary content:
 > "Sinonimia dictionary content, Miralante suite, licensed under
 > CC BY-SA 4.0."
 
-The dictionary content lives in `js/data.<lang>.js` (one ordered
-shard per language, listed in `js/dictionary-manifest.js`). Each
+The dictionary content lives in `assets/js/data.<lang>.js` (one ordered
+shard per language, listed in `assets/js/dictionary-manifest.js`). Each
 entry also carries its own context (synonym, ejemplo) under the same
 license.
 
@@ -45,7 +45,7 @@ Attribution-NonCommercial-ShareAlike license (CC BY-NC-SA)**.
 - License terms: <https://creativecommons.org/licenses/by-nc-sa/4.0/>
 
 Their original license and attribution are kept intact in the
-in-site footer (the `footerCreditsHtml` key in `js/i18n.js`). When
+in-site footer (the `footerCreditsHtml` key in `assets/js/i18n.js`). When
 reusing the pictograms, keep their original attribution; do not
 remove or alter it.
 
@@ -57,7 +57,7 @@ Some entries draw on additional public-domain reference sources
 (such as definitions in the public domain or institutions that
 publish under permissive terms). For each entry, the source — when
 material is non-original — is named in the entry's `fuente` field in
-`js/data.<lang>.js`. When the entry's text is fully original to this
+`assets/js/data.<lang>.js`. When the entry's text is fully original to this
 project, no `fuente` is recorded.
 
 ---

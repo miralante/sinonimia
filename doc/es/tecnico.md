@@ -20,8 +20,8 @@
 segmento de ruta `"palabra"` — antes listados aquí como excepciones
 deliberadas en español — pasaron a inglés (`word`, `definition`,
 `image`, `synonyms`, `searchAliases`, `example`, `exampleSynonym`, y el segmento de ruta
-`word`; `situacion` se mantuvo, ver más abajo) en `js/data.es.js`,
-`js/data.en.js`, `js/app.js` y todas las herramientas de
+`word`; `situacion` se mantuvo, ver más abajo) en `assets/js/data.es.js`,
+`assets/js/data.en.js`, `assets/js/app.js` y todas las herramientas de
 `scripts/ingest/pipeline/` que leen o escriben esos campos.
 `scripts/checks/check.js`, `scripts/content/content-status.js` y la documentación se
 actualizaron para coincidir. **Consecuencia conocida**: cualquier enlace
@@ -39,10 +39,10 @@ Estos nombres en español se mantienen deliberadamente:
   tal cual en el cambio del 2026-09-17.
 - Atributos `id` y `class` de HTML y sus selectores CSS que siguen en
   español (p. ej. `.header`, `.filters`, `.a11y-*`), compartidos entre
-  `index.html`, `assets/css/styles.css` y `js/app.js`. Las clases dinámicas que
+  `index.html`, `assets/css/styles.css` y `assets/js/app.js`. Las clases dinámicas que
   inyecta JS (`.card`, `.detail-image`, `.game-option`, etc.) sí pasaron
   a inglés en el mismo cambio.
-- Claves de `localStorage`, como `sinonimia-idioma`,
+- Claves de `localStorage`, como `sinonimia:locale`,
   `sinonimia-aprendidas-<idioma>`, `sinonimia-juego-aciertos-<idioma>` y
   `sinonimia-mis-frases-<idioma>`.
 - El segmento de ruta `"game"` del router hash. Es un token de URL, no
@@ -62,22 +62,22 @@ navegador.
 ```text
 index.html          marcado de las vistas y enlaces data-i18n
 assets/css/styles.css      estilos y propiedades personalizadas del tema
-js/i18n.js          textos de interfaz por idioma
-js/dictionary-manifest.js manifiesto ordenado de shards + hashes
-js/data.<idioma>[.<shard>].js fragmentos FUENTE del diccionario (los editan personas/ingesta; el navegador no los carga)
-js/dictionary-manifest.js manifiesto de los fragmentos fuente + hashes (solo herramientas)
-js/dict.<idioma>.idx.<n>.js  ÍNDICE ligero GENERADO (lo que necesitan list, búsqueda y juegos)
-js/dict.<idioma>.det.<kkk>.js fragmentos de DETALLE GENERADOS (ejemplos, alt, enlaces de traducción)
-js/dictionary-data.js    manifiesto de ejecución GENERADO con el ?v= de cada dict.*
-js/dictionary-loader.js  cargador: SinonimiaDictionary.loadIndex / loadDetail
-scripts/build/build-dictionary-data.js  regenera js/dict.* y js/dictionary-data.js
-js/app.js           router, renderizado y estado de la aplicación
-js/bootstrap-i18n.js textos mínimos para evitar flash de idioma
+assets/js/i18n.js          textos de interfaz por idioma
+assets/js/dictionary-manifest.js manifiesto ordenado de shards + hashes
+assets/js/data.<idioma>[.<shard>].js fragmentos FUENTE del diccionario (los editan personas/ingesta; el navegador no los carga)
+assets/js/dictionary-manifest.js manifiesto de los fragmentos fuente + hashes (solo herramientas)
+assets/js/dict.<idioma>.idx.<n>.js  ÍNDICE ligero GENERADO (lo que necesitan list, búsqueda y juegos)
+assets/js/dict.<idioma>.det.<kkk>.js fragmentos de DETALLE GENERADOS (ejemplos, alt, enlaces de traducción)
+assets/js/dictionary-data.js    manifiesto de ejecución GENERADO con el ?v= de cada dict.*
+assets/js/dictionary-loader.js  cargador: SinonimiaDictionary.loadIndex / loadDetail
+scripts/build/build-dictionary-data.js  regenera assets/js/dict.* y assets/js/dictionary-data.js
+assets/js/app.js           router, renderizado y estado de la aplicación
+assets/js/bootstrap-i18n.js textos mínimos para evitar flash de idioma
 img/<id>.png        pictogramas servidos localmente
 scripts/checks/check.js  validación local y de CI
 ```
 
-El orden de carga de los archivos de datos debe preceder a `js/app.js`. No hay
+El orden de carga de los archivos de datos debe preceder a `assets/js/app.js`. No hay
 runtime de servidor, endpoints ni secretos en el navegador. `OPENSYMBOLS_SECRET`
 solo se usa desde el entorno de quien busca pictogramas durante la edición.
 
@@ -97,10 +97,10 @@ El sitio se despliega en **Cloudflare Pages**, no en Workers:
 
 ### 3.2 Caché inmutable
 
-`js/dict.*`, `js/data.*`, `css/*` e `img/*` tienen una caché de un año e
-`immutable`. El manifiesto `js/dictionary-data.js` contiene cada fichero
+`assets/js/dict.*`, `assets/js/data.*`, `css/*` e `img/*` tienen una caché de un año e
+`immutable`. El manifiesto `assets/js/dictionary-data.js` contiene cada fichero
 generado y su query `?v=` calculada a partir de los primeros diez caracteres
-de SHA-256. Antes del primer pintado `js/app.js` solo descarga el índice
+de SHA-256. Antes del primer pintado `assets/js/app.js` solo descarga el índice
 ligero del idioma active; las frases de example de una palabra llegan en un
 fragmento pequeño de detail al abrirla o jugarla, y `404.html` no carga
 ningún diccionario. Si un shard del índice se acercara al límite por fichero
@@ -127,10 +127,10 @@ SW se desinstala.
 
 **Contenido del diccionario y uso sin conexión.** El SW mantiene dos cachés:
 el *shell* (`FILES`, atado a `VERSION`) y `sinonimia-data`, con los ficheros
-generados `js/dict.*` guardados por su URL con hash. Esa segunda caché **no
+generados `assets/js/dict.*` guardados por su URL con hash. Esa segunda caché **no
 se borra al subir `VERSION`**: una release que no cambia el diccionario no
 vuelve a descargar nada, y un lote de contenido solo descarga los ficheros
-cuyo hash cambió. El SW conoce la list por `js/dictionary-data.js`
+cuyo hash cambió. El SW conoce la list por `assets/js/dictionary-data.js`
 (`importScripts`), que sí está en `FILES`: si cambia, se bumpea `VERSION`.
 Unos segundos después del primer pintado (y nunca si el navegador pide
 ahorrar datos o la conexión es 2G) la página envía
@@ -138,7 +138,7 @@ ahorrar datos o la conexión es 2G) la página envía
 fragmentos de los dos idiomas (primero el active y los índices), informa del
 progreso en el footer (`#offline-status`) y al terminar elimina los ficheros de
 versiones antiguas. Los pictogramas (`img/<id>.png`, unos 40 MB en total, ids
-listados en `js/dictionary-data.js`) tienen su propia caché `sinonimia-img`,
+listados en `assets/js/dictionary-data.js`) tienen su propia caché `sinonimia-img`,
 que tampoco borra un bump de `VERSION`. Se guardan al verse, y el conjunto
 completo solo se descarga **si la persona acepta** el ofrecimiento del footer
 (`#offline-images`, que indica el tamaño). La elección se recuerda en
@@ -201,10 +201,10 @@ por el uso previsto en iPad.
   `Ctrl` y `Alt+Left` por Atrás.
 
 El tamaño de letra, el tema y el alto contraste no se implementan en la app: los
-pinta el cajón de ajustes compartido (`js/locale-picker.js`, el ⚙️ de la header,
+pinta el cajón de ajustes compartido (`assets/js/locale-picker.js`, el ⚙️ de la header,
 igual que en las otras 7 de la suite), que escribe `data-a11y-text`,
 `data-theme` y el `font-size` de `<html>` y lo guarda todo en
-`sinonimia-idioma:accessibility`. El alto contraste es un tercer tema
+`sinonimia:accessibility`. El alto contraste es un tercer tema
 (`data-theme="contrast"`), no una clase propia: la app no debe añadir botones de
 tamaño ni de contraste junto al engranaje, porque dos caminos al mismo ajuste
 terminan dando dos temas distintos. Las regiones dinámicas (`#results-info`, el
@@ -319,25 +319,25 @@ distintos.
 
 ## 6. Separación entre interfaz, datos y lógica
 
-- `js/i18n.js` contiene solo textos de interfaz. `translate(language, key,
+- `assets/js/i18n.js` contiene solo textos de interfaz. `translate(language, key,
   variables)` busca el idioma solicitado, recurre a español y después a la
   clave cruda, y sustituye marcadores `{name}`.
 - Capas de datos del diccionario. La fuente sigue en
-  `js/data.<idioma>[.<shard>].js` (listada en `js/dictionary-manifest.js`;
+  `assets/js/data.<idioma>[.<shard>].js` (listada en `assets/js/dictionary-manifest.js`;
   la leen la ingesta y `scripts/content/content-status.js`), pero el navegador no la
   carga. `scripts/build/build-dictionary-data.js` genera por idioma un índice
-  ligero (`js/dict.<idioma>.idx.<n>.js`, filas `[id, palabra, definición,
+  ligero (`assets/js/dict.<idioma>.idx.<n>.js`, filas `[id, palabra, definición,
   sinónimos, idPictograma, tema]`) y fragmentos de detail
-  (`js/dict.<idioma>.det.<kkk>.js`: alt, frases de example y enlaces de
+  (`assets/js/dict.<idioma>.det.<kkk>.js`: alt, frases de example y enlaces de
   traducción ya resueltos, en el fragmento `fnv1a(id) % 128`).
-  `js/dictionary-loader.js` expone `SinonimiaDictionary.loadIndex(idioma)` y
+  `assets/js/dictionary-loader.js` expone `SinonimiaDictionary.loadIndex(idioma)` y
   `loadDetail(idioma, entradas)`. **Tras cualquier cambio en un
-  `js/data.*.js` ejecuta `node scripts/build/build-dictionary-data.js` y sube
+  `assets/js/data.*.js` ejecuta `node scripts/build/build-dictionary-data.js` y sube
   `VERSION` en `sw.js`**; `scripts/checks/check.js` falla si lo generado está
   desactualizado. Añadir un idioma o dividir un diccionario solo cambia los
-  datos y lo generado, no `js/app.js` ni las páginas.
-- `js/app.js` es una IIFE que contiene router, renderizado, índices, juegos y
-  estado. La lógica de búsqueda se encapsula en `js/app-search.js` y recibe el
+  datos y lo generado, no `assets/js/app.js` ni las páginas.
+- `assets/js/app.js` es una IIFE que contiene router, renderizado, índices, juegos y
+  estado. La lógica de búsqueda se encapsula en `assets/js/app-search.js` y recibe el
   estado y los índices mediante funciones. Ninguno de los dos módulos escribe
   textos de interfaz ni lee un idioma concreto: usan
   `activeDictionary = DICCIONARIOS[currentLanguage]` y `t(key)`.
@@ -379,7 +379,7 @@ y Alternativa. La misma imagen conceptual puede reutilizarse en varias
 entradas o idiomas mediante el mismo `imagen.id`.
 
 ARASAAC usa licencia CC BY-NC-SA y requiere atribución. Los créditos viven en
-`footerCreditsHtml` de `js/i18n.js` y no se deben eliminar.
+`footerCreditsHtml` de `assets/js/i18n.js` y no se deben eliminar.
 
 ### 8.1 Búsqueda
 
@@ -424,15 +424,15 @@ No dejar una palabra abstracta con una imagen elegida por casualidad.
 ## 9. Gamificación en el código
 
 La palabra del día, "sorpréndeme", el progreso, la frase propia y los juegos
-se implementan en `js/app.js` mediante `renderGameMenu`, `renderWordGame` y
+se implementan en `assets/js/app.js` mediante `renderGameMenu`, `renderWordGame` y
 `renderSentenceGame`. Todos leen `activeDictionary` y no tienen casos
 especiales por idioma. Las reglas de producto que limitan cualquier game
 nuevo están en [`SPEC.md`](SPEC.md).
 
 Logros: el almacenamiento, la fecha de desbloqueo y la regla de que un logro nunca se quita vienen
-del motor compartido `js/achievements-engine.js` (`window.ApptonomiaAchievements`), copia idéntica de
-`apptonomia/scripts/suite/achievements-engine.js`. `js/achievements.js` conserva solo las seis reglas
-de Sinonimia, el progreso que leen (`check`) y la rejilla de insignias. `js/app.js` llama a
+del motor compartido `assets/js/achievements-engine.js` (`window.ApptonomiaAchievements`), copia idéntica de
+`apptonomia/scripts/suite/achievements-engine.js`. `assets/js/achievements.js` conserva solo las seis reglas
+de Sinonimia, el progreso que leen (`check`) y la rejilla de insignias. `assets/js/app.js` llama a
 `checkAchievements` en cada evento de progreso, y `registerGameAnswer` pasa la racha de aciertos en
 cada respuesta de juego. Casi todos se deducen del progreso ya guardado, así que cuentan también el
 progreso anterior. La clave `sinonimia-logros` mantiene la forma `{ id: marca de tiempo }` que tenía
@@ -454,11 +454,11 @@ Ejecutar `node scripts/checks/check.js` en local y en CI
 3. IDs únicos, categorías válidas, pictogramas existentes y campos
    `example` / `ejemploSinonimo` coherentes.
 4. Forma y referencias de `traduccion`.
-5. Paridad de claves de `I18N` usadas por `js/app.js` y `data-i18n*` de
+5. Paridad de claves de `I18N` usadas por `assets/js/app.js` y `data-i18n*` de
    `index.html`.
-6. Existencia de todos los ids DOM buscados por `js/app.js`.
+6. Existencia de todos los ids DOM buscados por `assets/js/app.js`.
 7. Manifiesto de shards completo y hashes `?v=` correctos para cada fichero.
-8. Ausencia de menciones prohibidas en `index.html`, `js/i18n.js` y
+8. Ausencia de menciones prohibidas en `index.html`, `assets/js/i18n.js` y
    `about/privacidad.html`.
 
 ### Crecer el contenido (`scripts/content/content-status.js`)
@@ -468,7 +468,7 @@ de palabras por categoría (`situacion`) y por idioma, marca las categorías por
 del umbral de 8 palabras y, con `--detail` (acotable con `--categoria <tema>` y
 `--lang <es|en>`), lista cada palabra existente con sus sinónimos, definición y
 ejemplo. Así una entrada nueva no duplica un concepto ni repite un escenario
-ilustrativo ya usado, sin abrir los ficheros `js/data.<lang>.js` de más de un
+ilustrativo ya usado, sin abrir los ficheros `assets/js/data.<lang>.js` de más de un
 megabyte. Es la parte de contabilidad del crecimiento del contenido: a propósito no
 redacta definiciones, porque eso exige el criterio editorial descrito en el proceso de
 ampliación de contenido de `doc/es/SPEC.md`, que es lo que alimenta la salida de este
@@ -567,7 +567,7 @@ Cada app expone las mismas cinco carpetas:
     css/{tokens,base,components}.css
     fonts/                # Atkinson Hyperlegible + Nunito autohospedados
     img/                  # Icono de la app + imágenes decorativas
-    js/{utils,i18n,tts,storage,feedback}.js
+    assets/js/{utils,i18n,tts,storage,feedback}.js
   about/                  # Ruta oculta: presentación
     index.html
     styles.css

@@ -35,7 +35,7 @@ const PROJECTS = [
   ['memofun', 'memofun:locale'],
   ['okeymoney', 'okeymoney:locale'],
   ['routime', 'routime:locale'],
-  ['sinonimia', 'sinonimia-idioma'],
+  ['sinonimia', 'sinonimia:locale'],
 ];
 
 const MIME = {

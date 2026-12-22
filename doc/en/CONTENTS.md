@@ -11,7 +11,7 @@ each one.
 
 Sinonimia is a single-activity plain-language dictionary: there is
 no `tools/` shell, no per-tool routing. The "content" of the app
-is therefore the **dictionary corpus** (`js/data.<lang>.js`),
+is therefore the **dictionary corpus** (`assets/js/data.<lang>.js`),
 grouped by category and keyed by ARASAAC pictogram id.
 
 Use this document as the **workbook for Sinonimia**: when a new
@@ -34,7 +34,7 @@ first.
 
 ## 0. How this document is organized
 
-1. The single activity (hash-routed `js/app.js`).
+1. The single activity (hash-routed `assets/js/app.js`).
 2. Categories (bureaucratic, legal, health, …).
 3. Dictionary entries, category by category, in didactic order.
 4. Gamification mechanics (the two games).
@@ -43,9 +43,9 @@ first.
 
 > **Note**: Sinonimia targets the **plain-language reading use
 > case**. The dictionary content is intentionally language-agnostic
-> in `js/app.js` — it goes through `DICCIONARIOS[currentLanguage]`
+> in `assets/js/app.js` — it goes through `DICCIONARIOS[currentLanguage]`
 > and `t(key)`, so adding a third language requires no changes to
-> `js/app.js`. See [`i18n.md`](i18n.md) for the step-by-step.
+> `assets/js/app.js`. See [`i18n.md`](i18n.md) for the step-by-step.
 
 ---
 
@@ -86,7 +86,7 @@ use `node scripts/content/content-status.js --detalle --categoria <topic>
 --lang <es|en>` (see [`quick-guide.md`](quick-guide.md)) — that
 script lists every existing headword with its synonyms, definition
 and example, scoped to one category + one language. Reserve direct
-reads of `js/data.<lang>.js` for surgical fixes only.
+reads of `assets/js/data.<lang>.js` for surgical fixes only.
 
 ---
 
@@ -94,14 +94,14 @@ reads of `js/data.<lang>.js` for surgical fixes only.
 
 Sinonimia ships two games that operate on the same dictionary
 content; the games are **not** additional content, they reuse the
-entries in `js/data.<lang>.js`:
+entries in `assets/js/data.<lang>.js`:
 
 - **Word hunt** (highlights the headword in the example sentence).
 - **Fill in the blank** (the synonym slot is left empty in the
   example, the learner fills it in).
 
 Both games read the same entry shape and never bypass the
-`js/i18n.js` localization layer. See
+`assets/js/i18n.js` localization layer. See
 [`technical.md`](technical.md) for the implementation details.
 
 ---
@@ -121,11 +121,11 @@ Both games read the same entry shape and never bypass the
 - **No clinical / disability mention in any user-facing surface**
   (see [`SPEC.md`](SPEC.md) § "Mandatory rule: zero mentions in
   the user-facing product"). `scripts/checks/check.js` enforces this on
-  `index.html` and `js/i18n.js` with a blocklist scan.
+  `index.html` and `assets/js/i18n.js` with a blocklist scan.
 - **Dictionary entries that name a clinical concept by its
   real-world name are allowed** (e.g. an entry about a disability
   certificate procedure): that is content, not audience labelling.
-  `scripts/checks/check.js` does **not** scan `js/data.<lang>.js` for
+  `scripts/checks/check.js` does **not** scan `assets/js/data.<lang>.js` for
   this reason.
 - **Spanish-first content** (`es` is the source of truth; see
   [`i18n.md`](i18n.md)).

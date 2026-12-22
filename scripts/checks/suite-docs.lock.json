@@ -1,21 +1,21 @@
 {
   "note": "Written by apptonomia/scripts/suite/lock-suite-docs.js --lock. Records the protected documents as reviewed. Do not edit by hand.",
   "docs": {
-    "404.html": "c6d796508941dac3847832b12fd9269d037e8fb457ac071b4ec33e604e499eca",
+    "404.html": "5769a7149b4e6b9aebbcd106ee25d0e961ae5e422d92a2edc484ecc1078d3435",
     "CI-CD.app.md": "6fc7c62b43918a615598bac868d0564401e33b916cbc097e67de931575611b98",
-    "CI-CD.md": "fcaddd8d6d7035e243c0696a9684dcfdf0e00f47599cd26bdf4c5f0a25efbb83",
-    "CLAUDE.md": "c64852a84423dd9bca808da53321cdd70a9114346395c125adcb2d1908683a02",
+    "CI-CD.md": "656cf262a857d40732e74d05614ccad111edf4c55d730bc680b16396fbc5ede8",
+    "CLAUDE.md": "10af508137d4a71ea93e45af276c4d3905150f872edec272adc8854132e4d927",
     "CODE_OF_CONDUCT.es.md": "65c8fa18922d848470f6d77d4f089996c1bd81601252daa0a719702ffa2081ba",
     "CODE_OF_CONDUCT.md": "7e86fb40262b6dae0c2287145f90b119cf1b06bc0f4809e8db53ba7777950879",
-    "CONTRIBUTING.es.md": "56e7648101481a28b3a1ad41221726cbbcb3ebb7373768c145346ecaa628d891",
-    "CONTRIBUTING.md": "21511ad2d24877d9b265a7c7d92d7248a4fe7cae8bc830c2b38245692fa01e65",
+    "CONTRIBUTING.es.md": "01eccf3105e43c51cb57346ed25c2bc5637dad3232588343f0a958e9c99384d2",
+    "CONTRIBUTING.md": "42c0991daaa55321d84c1d730d074d604f31bcb371026e04f14c90e9b2364194",
     "README.es.md": "8de4b9349b4cebeb41cb8f376417843c750116f1ad0fa027d3a4e6f6c7e5fde4",
     "README.md": "9ee7a48fa61186aa74612f7b596a4cac824d543321dee4c3bd83bd13f457a599",
     "SECURITY.es.md": "b89dfb2daa5ba67cc0c45a8626c5d5d06caa340b805f7f31a86a2648edad03c2",
     "SECURITY.md": "8831e93eb8582773124dc3f9c7c33f76bb65554046270b3bee036c54ea28f62c",
+    "assets/js/i18n.js": "6ae1e180f85746738aa78de3dbcd7b5b2c7aec732ec407b65ef9ca50cd58e4cb",
     "doc/en/roles.md": "bddf69b359a32fb0063c471a5f1a4d80be57f3dd3aa3b83f8077f5ce1b81cd73",
     "doc/es/roles.md": "fc815f1c5f238840f9ad48ef7ebbe3cc1cbec22ff98b9bc891e6682ae26acf9a",
-    "js/i18n.js": "75ce9e18bf03901bb26a4142bb045d992313250b28ce42ace09bbd85840b8e2b",
     "tests/shape-smoke.spec.js": "533bd5ce66085903ca488ac4a5077418ca7c2cfc652483527b6d66508fb05f2d",
     "tests/smoke.spec.js": "46639eeec3922d54caf439ff2cc5bb1eedd64c2b38229a217ccd3ae07ec8ca5b"
   }

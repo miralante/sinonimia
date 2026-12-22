@@ -47,7 +47,7 @@ with `node scripts/content/content-status.js` (see
 ## 2. The three games
 
 Sinonimia ships three light games on top of the dictionary. They reuse
-the entries already in `js/data.<lang>.js` — no separate "activity"
+the entries already in `assets/js/data.<lang>.js` — no separate "activity"
 data file.
 
 | Game | What it trains | Reference |

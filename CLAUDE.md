@@ -51,10 +51,10 @@ The Miralante suite has eight apps. Paths are relative to this folder.
 ## 4. Layout
 
 ### 4.1 Layers
-Content shards (`js/data.<lang>[.<shard>].js`, in the order given by `js/dictionary-manifest.js`) → generated dictionary (`js/dict.*`, `js/dictionary-data.js`, built by `scripts/build/build-dictionary-data.js`) → client app (`js/app.js`: one IIFE with the hash router, the rendering, the accessibility controls and both games; it is language-agnostic and reads only `activeDictionary` and `t(key)`) → UI copy (`js/i18n.js`) → service worker (`sw.js`) and checks (`scripts/checks/`). The architecture, the dictionary entry shape, the ARASAAC pictogram system and the gamification system are in [`doc/en/technical.md`](doc/en/technical.md).
+Content shards (`assets/js/data.<lang>[.<shard>].js`, in the order given by `assets/js/dictionary-manifest.js`) → generated dictionary (`assets/js/dict.*`, `assets/js/dictionary-data.js`, built by `scripts/build/build-dictionary-data.js`) → client app (`assets/js/app.js`: one IIFE with the hash router, the rendering, the accessibility controls and both games; it is language-agnostic and reads only `activeDictionary` and `t(key)`) → UI copy (`assets/js/i18n.js`) → service worker (`sw.js`) and checks (`scripts/checks/`). The architecture, the dictionary entry shape, the ARASAAC pictogram system and the gamification system are in [`doc/en/technical.md`](doc/en/technical.md).
 
 ### 4.2 Folder structure
-- `js/`: the client app, the UI copy, the dictionary shards and the generated dictionary files.
+- `assets/js/`: the client app, the UI copy, the dictionary shards and the generated dictionary files.
 - `scripts/download/`, `scripts/ingest/`: app-specific folders. `scripts/ingest/` is the content pipeline; its README is `scripts/ingest/README.md`.
 - `scripts/`: the standard folders (§4.2.1).
 - `doc/`: canonical documents.
@@ -77,10 +77,10 @@ The npm script names are the contract (`npm run lint`, `npm run test:sw`, and so
 
 ### 4.3 File structure
 - `index.html`: the single page.
-- `js/app.js`: the client app. `js/i18n.js`: UI copy only.
-- `js/dictionary-manifest.js` and `js/data.<lang>[.<shard>].js`: the dictionary content.
-- `js/dictionary-data.js` and `js/dict.*`: generated files; never hand-edit them.
-- `js/stars-engine.js`, `js/achievements-engine.js`: the shared engines (their copies live in `js/`, not `assets/js/`).
+- `assets/js/app.js`: the client app. `assets/js/i18n.js`: UI copy only.
+- `assets/js/dictionary-manifest.js` and `assets/js/data.<lang>[.<shard>].js`: the dictionary content.
+- `assets/js/dictionary-data.js` and `assets/js/dict.*`: generated files; never hand-edit them.
+- `assets/js/` also holds the shared engine files (`i18n.js`, `stars-engine.js`, `achievements-engine.js`, `feedback.js`, `prepaint.js`, the picker and the suite chrome), as in the other apps.
 - `sw.js`: the service worker; `FILES` and `VERSION` (`sinonimia-vN`).
 
 ## 5. Rules
@@ -135,18 +135,18 @@ Each policy is summarised here. Its canonical text is in the source named. A rul
 <!-- /fixed -->
 
 ### 5.6 Project-specific rules
-- **Purpose is not user-facing.** The project's real objective is occupational-therapy support for people with intellectual disability, but nothing user-facing may say so: not in `index.html`, not in any string of `js/i18n.js`, in any language. That framing belongs in maintainer docs only. `scripts/checks/check.js` scans `index.html` and `js/i18n.js` against a blocklist. It does not scan `js/data.*.js`, because a dictionary entry about a disability-related bureaucratic term is legitimate content.
+- **Purpose is not user-facing.** The project's real objective is occupational-therapy support for people with intellectual disability, but nothing user-facing may say so: not in `index.html`, not in any string of `assets/js/i18n.js`, in any language. That framing belongs in maintainer docs only. `scripts/checks/check.js` scans `index.html` and `assets/js/i18n.js` against a blocklist. It does not scan `assets/js/data.*.js`, because a dictionary entry about a disability-related bureaucratic term is legitimate content.
 - **Dictionary entries.** Check for a duplicate first. Validate every candidate against RAE/DLE (Spanish) or Collins (English), as [`CONTRIBUTING.es.md`](CONTRIBUTING.es.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md) specify. A word without a verifiable dictionary entry is not added. Reject conjugated verb forms (keep infinitives or base forms), invented or invalid words, demonyms, and any definition that is inaccurate for the verified sense. Check word families with `scripts/ingest/pipeline/audit-lexical-families.js`: a shared root is only a review signal. Merge a derivation only when it adds no distinct concept, and keep its lookup form as a search alias, not a teaching synonym. Sources and search methods: [`doc/en/sources-guide.md`](doc/en/sources-guide.md) (mirror [`doc/es/guia-fuentes.md`](doc/es/guia-fuentes.md)).
 - **Identifiers kept in Spanish.** Dictionary schema field names, HTML/CSS identifiers, `localStorage` keys and URL route segments are shared data contracts. Read the list in [`doc/en/technical.md`](doc/en/technical.md) before renaming anything.
-- **Language-agnostic app.** `js/app.js` never reads a hardcoded language's data file. It goes through `DICCIONARIOS[currentLanguage]` and `t(key)`, so a third language needs no change to `js/app.js` ([`doc/en/i18n.md`](doc/en/i18n.md)).
+- **Language-agnostic app.** `assets/js/app.js` never reads a hardcoded language's data file. It goes through `DICCIONARIOS[currentLanguage]` and `t(key)`, so a third language needs no change to `assets/js/app.js` ([`doc/en/i18n.md`](doc/en/i18n.md)).
 - **Dictionary changes reach both languages.** Entries, examples, pictograms and accessibility labels must exist in `es` and `en`. Self-test: search the new string or data shape in the `es` files, then in the `en` files. `check.js` enforces key parity of `t()`, not translation quality or dictionary parity, so proofread both.
-- **Generated dictionary.** After any change to a shard, run `node scripts/build/build-dictionary-data.js`, then bump `VERSION`; `check.js` fails on stale output. These files live in the `sinonimia-data` cache, which a `VERSION` bump does not wipe. `node scripts/browser/smoke-offline.js` verifies the offline copy. The hash tokens in `js/dictionary-data.js` and `js/dictionary-manifest.js` are generated: never edit them by hand.
+- **Generated dictionary.** After any change to a shard, run `node scripts/build/build-dictionary-data.js`, then bump `VERSION`; `check.js` fails on stale output. These files live in the `sinonimia-data` cache, which a `VERSION` bump does not wipe. `node scripts/browser/smoke-offline.js` verifies the offline copy. The hash tokens in `assets/js/dictionary-data.js` and `assets/js/dictionary-manifest.js` are generated: never edit them by hand.
 - **Batch ingestion.** When the user asks for batch work, only three steps spend tokens: deciding which candidate words to accept, writing their `definicion`, `sinonimos`, `ejemplo`, `ejemploSinonimo` and `alt`, and visually verifying an ARASAAC pictogram. Every other step runs through a script under `scripts/ingest/pipeline/`, or a script extended with a minimal flag. Full rule: `scripts/ingest/README.md`, "Token discipline". Agents do not add, edit or move batch inputs or active review state unless the user asks for batch work.
 - **Scratch files.** Never write `.tmp_*.js`, `scratch.js` or any throwaway script at the repo root. Exploration scripts go in `scripts/ingest/explore/`, named `<topic>_<purpose>.js`. The rule is in `scripts/ingest/README.md`.
 - **Pictograms.** Search with `node scripts/content/search-pictogram.js "<term>" <lang>`. Set `OPENSYMBOLS_SECRET` or `OPENSYMBOLS_TOKEN` in the environment and never commit either. Licences and credits: [`doc/en/technical.md`](doc/en/technical.md), "Pictograms".
-- **Stars and rewards.** Stars use the shared engine `js/stars-engine.js` (`window.ApptonomiaStars`). Rewards are milestones from saved progress, defined in `js/achievements.js`, with the shared engine `js/achievements-engine.js`, a byte-identical copy synced with `node apptonomia/scripts/suite/sync-achievements-engine.js --apply`. Known deviations, [`doc/en/technical.md`](doc/en/technical.md) §9: the badge grid is on `about/`, and a new achievement is not announced yet.
+- **Stars and rewards.** Stars use the shared engine `assets/js/stars-engine.js` (`window.ApptonomiaStars`). Rewards are milestones from saved progress, defined in `assets/js/achievements.js`, with the shared engine `assets/js/achievements-engine.js`, a byte-identical copy synced with `node apptonomia/scripts/suite/sync-achievements-engine.js --apply`. Known deviations, [`doc/en/technical.md`](doc/en/technical.md) §9: the badge grid is on `about/`, and a new achievement is not announced yet.
 - **File-shard contract.** Split a data file before it nears the host's per-file limit: `*.1.js`, `*.2.js` or named shards, each listed in the manifest and in the service-worker cache list, loaded before application code, and each referenced exactly once. Validation checks that every shard is referenced once and that its hash matches its content. The rule covers the dictionary and every large static data set in the suite.
-- **Assets.** Assets are served `no-cache` (`_headers`), so HTML and static files carry no `?v=`. The only tokens are the content hashes in the generated `js/dictionary-data.js` and `js/dictionary-manifest.js`.
+- **Assets.** Assets are served `no-cache` (`_headers`), so HTML and static files carry no `?v=`. The only tokens are the content hashes in the generated `assets/js/dictionary-data.js` and `assets/js/dictionary-manifest.js`.
 - **Wording and content rules.** The UNE 153101 and WCAG baseline is in [`doc/en/spec.md`](doc/en/spec.md) §3.3, §3.4, §3.6 and §5 (mirror [`doc/es/spec.md`](doc/es/spec.md)). Never gate content behind a game.
 
 ## 6. Workflows
@@ -183,7 +183,7 @@ There is no build step. Preview: open `index.html`, or serve the folder with a s
 - `npm run lint:markup`: markup and branding.
 - Before a push, run the checks that apply to the change, and do not push if a required check fails: `npm run lint:markup`, `npm run test:ingest-eol`, `npm run test:ui`, `npm run test:crawl`, `npm run test:sw`, `npm run test:sw-redirects`, `npm run test:offline`, and `node scripts/checks/check-version-bump.js`. The full gate list is in [`CI-CD.md`](CI-CD.md).
 - `node scripts/build/build-dictionary-data.js`: after any change to a dictionary shard.
-- `node scripts/content/content-status.js --detail`, with `--categoria <topic>` and `--lang <es|en>`: plan content without opening `js/data.<lang>.js`, which is 1 MB or more per language.
+- `node scripts/content/content-status.js --detail`, with `--categoria <topic>` and `--lang <es|en>`: plan content without opening `assets/js/data.<lang>.js`, which is 1 MB or more per language.
 - `node scripts/content/search-pictogram.js "<term>" <lang>`: search pictograms.
 
 ## 8. Verification

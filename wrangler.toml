@@ -19,5 +19,5 @@ compatibility_date = "2026-07-27"
 directory = "."
 # Serve 404.html for any path that isn't a static asset, instead of
 # Cloudflare's default JSON 404 — the app itself never needs server-side
-# routing (js/app.js is a client-side hash router).
+# routing (assets/js/app.js is a client-side hash router).
 not_found_handling = "404-page"
