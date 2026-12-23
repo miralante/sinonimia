@@ -419,7 +419,7 @@ function installFastIdLookup(entries) {
 function refreshSourceManifest() {
   const manifestPath = path.join(JS_DIR, "dictionary-manifest.js");
   let text = fs.readFileSync(manifestPath, "utf8");
-  text = text.replace(/(src: ")(js\/data\.[a-z0-9.-]+\.js)(?:\?v=(?:[a-f0-9]{10}|PLACEHOLDER|pending))?("\s*\})/g, function (match, prefix, file, suffix) {
+  text = text.replace(/(src: ")(assets\/js\/data\.[a-z0-9.-]+\.js)(?:\?v=(?:[a-f0-9]{10}|PLACEHOLDER|pending))?("\s*\})/g, function (match, prefix, file, suffix) {
     return prefix + file + "?v=" + contentHash(fs.readFileSync(path.join(ROOT, file))) + suffix;
   });
   fs.writeFileSync(manifestPath, text);
