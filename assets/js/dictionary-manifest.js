@@ -3085,7 +3085,7 @@ window.SINONIMIA_DICTIONARY_SHARDS = {
     { file: "assets/js/data.en.example-rewrite-v5271.js", src: "assets/js/data.en.example-rewrite-v5271.js?v=be205b420f" },
     { file: "assets/js/data.en.editorial-b15-reviewed-v5197.js", src: "assets/js/data.en.editorial-b15-reviewed-v5197.js?v=2ccdc25a97" },
     { file: "assets/js/data.es.editorial-b15-reviewed-v5197.js", src: "assets/js/data.es.editorial-b15-reviewed-v5197.js?v=c61be0bffd" },
-    { file: "assets/js/data.es.manual-examples.js", src: "assets/js/data.es.manual-examples.js?v=81c1256dae" },
+    { file: "assets/js/data.es.manual-examples.js", src: "assets/js/data.es.manual-examples.js?v=67ed1f730e" },
     { file: "assets/js/data.en.manual-examples.js", src: "assets/js/data.en.manual-examples.js?v=4fcbae8420" },
   ],
 };
