@@ -124,7 +124,7 @@ function run(options) {
   // serves, not the maintainer's working area.
   const FILE_SIZE_WARN_MB = 20;
   const FILE_SIZE_FAIL_MB = 25;
-  const sizeExcluded = new Set([".git", "node_modules", ".claude", "graphify-out", "graphify-out-meta", "ingest", "download"]);
+  const sizeExcluded = new Set([".git", "node_modules", ".claude", "graphify-out", "graphify-out-meta", "test-results", "playwright-report", "ingest", "download"]);
   const largeFileWarnings = [];
   (function walkForLargeFiles(dir) {
     if (!fs.existsSync(dir)) return;

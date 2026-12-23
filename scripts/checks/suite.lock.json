@@ -1,0 +1,297 @@
+{
+  "note": "Written by apptonomia/scripts/suite/suite-lock.js. Do not edit by hand.",
+  "files": {
+    ".assetsignore": {
+      "type": "copy",
+      "from": "doc/templates/.assetsignore",
+      "id": "3e69256650208bd7ea00f9635c370b9c49b344c0"
+    },
+    ".github/actions/ui-setup/action.yml": {
+      "type": "copy",
+      "from": "doc/templates/.github/actions/ui-setup/action.yml",
+      "id": "80c48d892f1dd9ce4b6b2ff9b3460124baeeb95c"
+    },
+    ".github/workflows/smoke-prod.yml": {
+      "type": "rendered",
+      "id": "b4ccc5221e6ac7b8fd536fce711c96dafe60df58"
+    },
+    ".github/workflows/validate.yml": {
+      "type": "copy",
+      "from": "doc/templates/.github/workflows/validate.yml",
+      "id": "93052100120a373e4ce1ee70c4d38c042a89c256"
+    },
+    ".node-version": {
+      "type": "copy",
+      "from": "doc/templates/.node-version",
+      "id": "a45fd52cc5891570d6299fab38643103c3955474"
+    },
+    "404.html": {
+      "type": "rendered",
+      "id": "5c52fd4e1ae9e0ec738e874fedb7d51cc31f2c89"
+    },
+    "AGENTS.md": {
+      "type": "copy",
+      "from": "AGENTS.md",
+      "id": "0de08e108efca729f2453bbc5422756def8e6c73"
+    },
+    "CI-CD.app.md": {
+      "type": "rendered",
+      "id": "82b5a2f9de3e2665951b369cbd4dbe002460adca"
+    },
+    "CI-CD.md": {
+      "type": "copy",
+      "from": "CI-CD.md",
+      "id": "4e8a8eb122a3712f7bb5d6d03b12c733937191de"
+    },
+    "CLAUDE.md": {
+      "type": "reviewed",
+      "id": "6001501b6920b14b0f8a0e9e69de9b6c67b79181"
+    },
+    "CODE_OF_CONDUCT.es.md": {
+      "type": "copy",
+      "from": "CODE_OF_CONDUCT.es.md",
+      "id": "6bca61398fb6e4849fc8544a72b909c12a360b75"
+    },
+    "CODE_OF_CONDUCT.md": {
+      "type": "copy",
+      "from": "CODE_OF_CONDUCT.md",
+      "id": "78e64a01be5fe4c56ef20377f428ceb4647ed4d9"
+    },
+    "CONTRIBUTING.es.md": {
+      "type": "reviewed",
+      "id": "70b08dea9ea6f0e7d8b01aad854055bd6d7c1cdd"
+    },
+    "CONTRIBUTING.md": {
+      "type": "reviewed",
+      "id": "d312516bd5678fce4ea1866543f72b9425a0adbc"
+    },
+    "README.es.md": {
+      "type": "reviewed",
+      "id": "36bd323f050a35549e2a35fc88f86d13e8b0736d"
+    },
+    "README.md": {
+      "type": "reviewed",
+      "id": "8282a99a674c3a4e9034af73b0a00a8d5d1c3202"
+    },
+    "SECURITY.es.md": {
+      "type": "rendered",
+      "id": "c5df56faaa8ab4ba3b4c40ec7c13b452e7f5ead7"
+    },
+    "SECURITY.md": {
+      "type": "rendered",
+      "id": "fd4b2a6285690d386471919974dad0a4f4aff013"
+    },
+    "agent.md": {
+      "type": "copy",
+      "from": "agent.md",
+      "id": "1094a4b7a71ef8f50ff08a3535a007e0cc7e011e"
+    },
+    "assets/css/locale-picker.css": {
+      "type": "copy",
+      "from": "doc/templates/assets/css/locale-picker.css",
+      "id": "977ef4df12b4b467327753703ed43a6441dd9a94"
+    },
+    "assets/css/styles.css#suite-chrome": {
+      "type": "copy",
+      "from": "scripts/suite/suite-chrome.css",
+      "id": "544581711d704870ba9ace7eb582d42616e492fb"
+    },
+    "assets/css/suite-base.css": {
+      "type": "copy",
+      "from": "doc/templates/assets/css/suite-base.css",
+      "id": "b2a0d1b58b43d3f6e6bfd89f15d801f696f351a1"
+    },
+    "assets/js/achievements-engine.js": {
+      "type": "copy",
+      "from": "scripts/suite/achievements-engine.js",
+      "id": "c3760998dc7911345c75ba731c3f32615b7639eb"
+    },
+    "assets/js/feedback.js#buttons": {
+      "type": "copy",
+      "from": "scripts/suite/buttons.js",
+      "id": "0bf2533c16839dd15e220eaaa31633d44a19a8ec"
+    },
+    "assets/js/feedback.js#celebrate": {
+      "type": "copy",
+      "from": "scripts/suite/celebrate.js",
+      "id": "ba2bb15a714957db2e30014a528f22f347348cf8"
+    },
+    "assets/js/i18n.js#i18n-core": {
+      "type": "copy",
+      "from": "scripts/suite/i18n-core.js",
+      "id": "42efd7b90e65b34b7c531847c14ef5978f651b7e"
+    },
+    "assets/js/locale-picker.js": {
+      "type": "copy",
+      "from": "doc/templates/assets/js/locale-picker.js",
+      "id": "f05a9e52023566a32e0dd1a075f1d300d5afe51d"
+    },
+    "assets/js/locale-settings.js": {
+      "type": "copy",
+      "from": "doc/templates/assets/js/locale-settings.js",
+      "id": "c361806c0b63689741d3cbfbec815277b7183b56"
+    },
+    "assets/js/prepaint.js": {
+      "type": "copy",
+      "from": "scripts/suite/prepaint.js",
+      "id": "c9eb51f99f02fa47309098e4db2f8e9244172c58"
+    },
+    "assets/js/stars-engine.js": {
+      "type": "copy",
+      "from": "scripts/suite/stars-engine.js",
+      "id": "aebad2d10638e97bb0236e504088615cf4fe0ff7"
+    },
+    "assets/js/suite-chrome.js": {
+      "type": "copy",
+      "from": "scripts/suite/suite-chrome.js",
+      "id": "90b564b7d76406d5a853476d5b8387d17ef1de55"
+    },
+    "celebration/index.html": {
+      "type": "rendered",
+      "id": "e3dc942e741686f05642b1527e37ce833e1fb7ea"
+    },
+    "doc/en/i18n.md": {
+      "type": "reviewed",
+      "id": "3f412d6e43bc2228f69439c92c083c33751bef0d"
+    },
+    "doc/en/roles.md": {
+      "type": "copy",
+      "from": "doc/en/roles.md",
+      "id": "da730f6f86d5b4fa68418e1d43fba3f39be75b87"
+    },
+    "doc/es/i18n.md": {
+      "type": "reviewed",
+      "id": "6255dfb2fa71c8e905fe7a6c0700cd753207fdf0"
+    },
+    "doc/es/roles.md": {
+      "type": "copy",
+      "from": "doc/es/roles.md",
+      "id": "d513027aaaab8313a83811329a708e97a2f6a99a"
+    },
+    "scripts/browser/contrast/discover-pages.mjs": {
+      "type": "copy",
+      "from": "scripts/suite/contrast/discover-pages.mjs",
+      "id": "b733e69d9b9d9d69dd72c3795e5ea609bf9cc88c"
+    },
+    "scripts/browser/contrast/measure.mjs": {
+      "type": "copy",
+      "from": "scripts/suite/contrast/measure.mjs",
+      "id": "5c828e46578e150c1262cfe4ea075cdf279eeb7f"
+    },
+    "scripts/browser/header-test.js": {
+      "type": "copy",
+      "from": "scripts/suite/suite-header-test.js",
+      "id": "f57180606acf1ecb3fe1e1d1b5024e75f9f5c165"
+    },
+    "scripts/browser/picker-smoke.js": {
+      "type": "copy",
+      "from": "scripts/suite/picker-smoke.js",
+      "id": "d5b5354124f404d56832a87c7cf5456a96a7afea"
+    },
+    "scripts/browser/ui-smoke.js": {
+      "type": "copy",
+      "from": "scripts/suite/ui-smoke.js",
+      "id": "1d2e0b64c7246b261ed56289dce7fe6be8c7629b"
+    },
+    "scripts/checks/check-achievement.js": {
+      "type": "copy",
+      "from": "scripts/suite/check-achievement.js",
+      "id": "54765a0de0a8530f5068be342826c558ee9a40d5"
+    },
+    "scripts/checks/check-common.js": {
+      "type": "copy",
+      "from": "scripts/suite/check-common.js",
+      "id": "a4682f86ec30a9479c54c7ce26f2bdc7f8bb756e"
+    },
+    "scripts/checks/check-config.js": {
+      "type": "copy",
+      "from": "scripts/suite/check-config.js",
+      "id": "57157f18a978c593c98c6c7374c49b73d15d6e56"
+    },
+    "scripts/checks/check-deploy.js": {
+      "type": "copy",
+      "from": "scripts/suite/check-deploy.js",
+      "id": "309a1bbbeb73a35f30766b8d247afccffe97d9e2"
+    },
+    "scripts/checks/check-secrets.js": {
+      "type": "copy",
+      "from": "scripts/suite/check-secrets.js",
+      "id": "b48bd40f31bad39436b4806c4153d7fbb05801fe"
+    },
+    "scripts/checks/check-shape.js": {
+      "type": "copy",
+      "from": "scripts/suite/check-shape.js",
+      "id": "85ce2a7d7a4be04d0a775a1e34b4056fcd4d94a1"
+    },
+    "scripts/checks/check-suite-css.js": {
+      "type": "copy",
+      "from": "scripts/suite/check-suite-css.js",
+      "id": "381676c2207ece989f6e86ab2356eb9d262dbde0"
+    },
+    "scripts/checks/check-suite-docs.js": {
+      "type": "copy",
+      "from": "scripts/suite/check-suite-docs.js",
+      "id": "3d22ab198e106341dfdbd0b029e288f8ba5d9735"
+    },
+    "scripts/checks/check-suite-i18n-doc.js": {
+      "type": "copy",
+      "from": "scripts/suite/check-suite-i18n-doc.js",
+      "id": "7144406519d9d4d18e6f2d3da0f262e5c641ffb6"
+    },
+    "scripts/checks/check-version-bump.js": {
+      "type": "copy",
+      "from": "scripts/suite/check-version-bump.js",
+      "id": "de2c0fa277b80fa402617c7680ed9eec89d12391"
+    },
+    "scripts/checks/i18n.js": {
+      "type": "copy",
+      "from": "scripts/suite/check-i18n.js",
+      "id": "8889c8e2a3938204c5c271511ad9452d4922fe71"
+    },
+    "scripts/checks/suite-branding.js": {
+      "type": "copy",
+      "from": "scripts/suite/suite-branding.js",
+      "id": "d2b364082fa34d97b0e703118f768ed5f097a4a4"
+    },
+    "scripts/checks/suite-lock.js": {
+      "type": "copy",
+      "from": "scripts/suite/suite-lock.js",
+      "id": "5b15023ef36fa6f13c19d6e48537eb023d516e25"
+    },
+    "scripts/checks/suite-markup.js": {
+      "type": "copy",
+      "from": "scripts/suite/suite-markup.js",
+      "id": "c2f4eb24d67f0c15501718a409dc4b136ba085a8"
+    },
+    "scripts/dev/serve.js": {
+      "type": "copy",
+      "from": "scripts/suite/serve.js",
+      "id": "4a183b2c430be5956666d1dbcf1d72c5b5495b58"
+    },
+    "tests/config.spec.js": {
+      "type": "copy",
+      "from": "scripts/suite/config.spec.js",
+      "id": "8bb73feccdaae81a85c18b68de993bdbb66cf923"
+    },
+    "tests/header-problems.js": {
+      "type": "copy",
+      "from": "scripts/suite/header-problems.js",
+      "id": "dca357b5ed1b2a63fcf4a4b26753c7ab20f228a1"
+    },
+    "tests/playwright.js": {
+      "type": "copy",
+      "from": "scripts/suite/tests-playwright.js",
+      "id": "844aa93db4c364f7ed628f739ab82ecff7ae5712"
+    },
+    "tests/shape-smoke.spec.js": {
+      "type": "copy",
+      "from": "scripts/suite/shape-smoke.spec.js",
+      "id": "a9d6c4a1247cb08ccb609ceb5f9d30a8633b36e0"
+    },
+    "tests/smoke.spec.js": {
+      "type": "copy",
+      "from": "scripts/suite/smoke.spec.js",
+      "id": "36c19f77591a149b4b06ab5d1193457b525e2bdf"
+    }
+  }
+}
