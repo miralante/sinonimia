@@ -42,7 +42,7 @@ The Miralante suite has eight apps. Paths are relative to this folder.
 - **Parallel work:** several agents or sessions may work on the same app at the same time. Each one works in its own git worktree (`git worktree add`) on its own branch, cut from the latest `main`. Never work inside another session's worktree or checkout.
 - **Before committing and before integrating:** run `git status --short` and `git log --oneline -3`. Changes that are not yours stay where they are: never stage, commit, stash, reset, check out or delete them.
 - **Commits:** commit when the user asks for the change to be delivered or integrated. One commit is one change: a feature, a fix, a documentation update or a dependency bump. A generated file goes in the same commit as the change that produced it. The subject is imperative and up to 72 characters; explain the why in the body when it is not obvious.
-- **Integrating into `main`:** fetch `main`, rebase your branch onto it, re-run the validate command (§7) on the rebased tree, then fast-forward `main` to your commit. A failed check stops the integration.
+- **Integrating into `main`:** fetch `main`, rebase your branch onto it, run `npm run validate` on the rebased tree, then fast-forward `main` to your commit. A failed check stops the integration.
 - **Conflicts:** when a rebase conflicts, re-read both sides, keep the intent of both changes, and re-run the checks. If the two changes disagree about what should happen, stop and ask the user; never pick a side silently.
 - **Never** force-push `main`, rewrite history that another session may have built on, or delete another session's branch or worktree.
 - **Push:** a push to `main` is a production deploy, published automatically (`CI-CD.md`). Ask for approval before each push (§5.2).
@@ -181,7 +181,7 @@ There is no build step. Preview: open `index.html`, or serve the folder with a s
 
 - `npm run lint`: the validate gate CI runs on every PR; it includes `scripts/checks/check.js`. Run `node scripts/checks/check.js` before finishing.
 - `npm run lint:markup`: markup and branding.
-- Before a push, run the checks that apply to the change, and do not push if a required check fails: `npm run lint:markup`, `npm run test:ingest-eol`, `npm run test:ui`, `npm run test:crawl`, `npm run test:sw`, `npm run test:sw-redirects`, `npm run test:offline`, and `node scripts/checks/check-version-bump.js`. The full gate list is in [`CI-CD.md`](CI-CD.md).
+- Before a push, and only then: `npm run validate` (lint, VERSION, `test:ingest-eol` and the browser tests; it skips what already passed with the same files). Do not push if it fails. The full gate list is in [`CI-CD.md`](CI-CD.md).
 - `node scripts/build/build-dictionary-data.js`: after any change to a dictionary shard.
 - `node scripts/content/content-status.js --detail`, with `--categoria <topic>` and `--lang <es|en>`: plan content without opening `assets/js/data.<lang>.js`, which is 1 MB or more per language.
 - `node scripts/content/search-pictogram.js "<term>" <lang>`: search pictograms.
@@ -190,7 +190,8 @@ There is no build step. Preview: open `index.html`, or serve the folder with a s
 <!-- fixed: verification -->
 Before a change is reported as done:
 
-- [ ] The validate command (§7) passes.
+- [ ] `npm run lint` passes, and so does the test that covers the change (one file: `npx playwright test tests/<file>`). Do not run the whole browser suite while editing.
+- [ ] Before a push, and only then: `npm run validate` passes. It runs the browser tests and skips the ones that already passed with the same files, so do not run them again by hand.
 - [ ] Every trigger in §6.2 that matches the change has run.
 - [ ] A cached file changed: `VERSION` is bumped (B.1).
 - [ ] User-visible text changed: every locale is changed in the same change (B.2).
