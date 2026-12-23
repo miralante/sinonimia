@@ -286,18 +286,18 @@ function loadSourceDictionaries() {
   vm.createContext(ctx);
   vm.runInContext(fs.readFileSync(path.join(JS_DIR, "dictionary-manifest.js"), "utf8"), ctx);
   const manifest = ctx.SINONIMIA_DICTIONARY_SHARDS;
+  const sourceIdsInLaterShards = new Set();
+  // Later shards in either language can patch this dictionary. Scan all of
+  // them so an excluded entry that will be reintroduced by a cross-language
+  // patch is not pre-seeded as a tombstone and then mistaken for a duplicate.
+  Object.values(manifest).flat().forEach(function (shard) {
+    const source = fs.readFileSync(path.join(ROOT, shard.file), "utf8");
+    const matches = source.matchAll(/(?:[\"']id[\"']|\bid)\s*:\s*[\"']([^\"']+)[\"']/g);
+    for (const match of matches) sourceIdsInLaterShards.add(match[1]);
+  });
   Object.keys(manifest).forEach(function (lang) {
     const syntheticTombstones = new Map();
     const changedTombstones = new Set();
-    const sourceIdsInLaterShards = new Set();
-    // Later shards in either language can patch this dictionary. Scan all of
-    // them so an excluded entry that will be reintroduced by a cross-language
-    // patch is not pre-seeded as a tombstone and then mistaken for a duplicate.
-    Object.values(manifest).flat().forEach(function (shard) {
-      const source = fs.readFileSync(path.join(ROOT, shard.file), "utf8");
-      const matches = source.matchAll(/(?:[\"']id[\"']|\bid)\s*:\s*[\"']([^\"']+)[\"']/g);
-      for (const match of matches) sourceIdsInLaterShards.add(match[1]);
-    });
     manifest[lang].forEach(function (shard, index) {
       vm.runInContext(fs.readFileSync(path.join(ROOT, shard.file), "utf8"), ctx, { filename: shard.file });
       installFastIdLookup(ctx.DICCIONARIOS[lang]);
@@ -366,18 +366,21 @@ function loadSourceDictionaries() {
 function installFastIdLookup(entries) {
   if (!Array.isArray(entries) || entries.__idLookupInstalled) return;
   const byId = new Map();
+  // The shards call splice and filter thousands of times, so the index is only built again when it is read.
+  let stale = true;
   function rebuild() {
+    stale = false;
     byId.clear();
     entries.forEach(function (entry, index) {
       if (entry && typeof entry.id === "string" && !byId.has(entry.id)) byId.set(entry.id, index);
     });
   }
-  rebuild();
   const originalFindIndex = Array.prototype.findIndex;
   entries.findIndex = function (predicate, thisArg) {
     const source = Function.prototype.toString.call(predicate);
     const match = source.match(/\b[A-Za-z_$][\w$]*\.id\s*===\s*(["'])([^"']+)\1/);
     if (match) {
+      if (stale) rebuild();
       const index = byId.get(match[2]);
       if (index === undefined) return -1;
       if (predicate.call(thisArg, this[index], index, this)) return index;
@@ -388,7 +391,7 @@ function installFastIdLookup(entries) {
   entries.push = function (...items) {
     const start = this.length;
     const result = originalPush.apply(this, items);
-    items.forEach(function (entry, offset) {
+    if (!stale) items.forEach(function (entry, offset) {
       if (entry && typeof entry.id === "string" && !byId.has(entry.id)) byId.set(entry.id, start + offset);
     });
     return result;
@@ -399,11 +402,11 @@ function installFastIdLookup(entries) {
       const replacement = args.slice(2);
       this.length = 0;
       replacement.forEach(function (entry) { originalPush.call(entries, entry); });
-      rebuild();
+      stale = true;
       return [];
     }
     const result = originalSplice.apply(this, args);
-    rebuild();
+    stale = true;
     return result;
   };
   const originalFilter = Array.prototype.filter;

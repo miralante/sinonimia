@@ -110,6 +110,15 @@ function applySynonymMerges(dictionaries) {
     // Search-only redirects are deliberately separate from synonym merges:
     // the source headword is searchable from the canonical entry without
     // being presented as an interchangeable word in the UI or games.
+    // The entries of each headword, so a collision is looked up and the dictionary is not read again for each form.
+    const entriesByWord = new Map();
+    if (searchAliasDecisions[lang].length) {
+      for (const entry of entries) {
+        const key = normalize(entry.word);
+        if (!entriesByWord.has(key)) entriesByWord.set(key, []);
+        entriesByWord.get(key).push(entry);
+      }
+    }
     for (const decision of searchAliasDecisions[lang]) {
       const canonical = byId.get(decision.canonical);
       if (!canonical || removed.has(decision.canonical) || !Array.isArray(decision.aliases) ||
@@ -133,7 +142,7 @@ function applySynonymMerges(dictionaries) {
         for (const form of aliasDecision.forms) {
           const key = normalize(form);
           if (!key || key === normalize(canonical.word)) continue;
-          const wordCollision = entries.find(entry => normalize(entry.word) === key &&
+          const wordCollision = (entriesByWord.get(key) || []).find(entry =>
             entry.id !== canonical.id && !aliasIds.has(entry.id));
           if (wordCollision) {
             throw new Error(`${lang}/${canonical.id}: search alias "${form}" is also a headword (${wordCollision.id})`);
