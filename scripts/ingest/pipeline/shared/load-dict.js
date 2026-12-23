@@ -1,39 +1,20 @@
 /*
  * scripts/ingest/pipeline/shared/load-dict.js
  *
- * Shared js/data.<lang>.js loader. js/data.*.js assigns to
- * `window.DICCIONARIOS`, which doesn't exist in Node, so the assignment
- * is rewritten to a global the eval'd code can see. Used by
- * filters/sinonimia-coverage.js and by any script that needs raw entries
- * (not just the folded coverage set), e.g. to scan `definicion` text. Not
- * a filter itself — lives in shared/ (not filters/) for that reason.
+ * The dictionaries as the app gets them, { es: [...], en: [...] }, for any
+ * script that needs whole entries and not just the folded coverage set.
+ * It is the loader of the build: a second one here fell behind it and
+ * failed on the corrections of entries that were later removed.
+ * It reads every source shard, so it takes minutes. Not a filter itself:
+ * it lives in shared/ (not filters/) for that reason.
  */
 'use strict';
 
-const fs = require('fs');
-const path = require('path');
-const vm = require('vm');
+const { loadProductionDictionaries } = require('../../../build/build-dictionary-data.js');
 
-const ROOT = path.resolve(__dirname, '..', '..', '..', '..');
-const { applySynonymMerges } = require('./apply-synonym-merges');
-const { applySynonymAdditions } = require('./apply-synonym-additions');
-
-function loadDict(fileRel) {
-  const ctx = {};
-  ctx.window = ctx;
-  vm.createContext(ctx);
-  const manifestPath = path.join(ROOT, 'assets/js/dictionary-manifest.js');
-  vm.runInContext(fs.readFileSync(manifestPath, 'utf8'), ctx, { filename: 'assets/js/dictionary-manifest.js' });
-  const manifest = ctx.SINONIMIA_DICTIONARY_SHARDS;
-  // Load every language first because later source shards can contain patches
-  // to either dictionary. Then run the requested language's merge registry.
-  for (const lang of Object.keys(manifest)) {
-    for (const shard of manifest[lang] || []) {
-      const shardPath = path.join(ROOT, shard.file);
-      vm.runInContext(fs.readFileSync(shardPath, 'utf8'), ctx, { filename: shard.file });
-    }
-  }
-  return applySynonymAdditions(applySynonymMerges(ctx.DICCIONARIOS || {})).dictionaries;
+// The scripts pass the file of their language, but both languages always load.
+function loadDict() {
+  return loadProductionDictionaries();
 }
 
 module.exports = { loadDict };
