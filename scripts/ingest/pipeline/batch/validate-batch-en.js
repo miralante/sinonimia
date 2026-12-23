@@ -7,7 +7,7 @@ const { loadDict } = require("../shared/load-dict.js");
 const { findSynonymOverlaps } = require("../shared/find-synonym-overlaps.js");
 
 const batch = require(process.argv[2] || "../batches/batch_en_corpus_nuevo.js");
-const dictionaries = loadDict("js/data.en.js");
+const dictionaries = loadDict("assets/js/data.en.js");
 const { validateBatchContent } = require("./validate-batch-content.js");
 const DICCIONARIOS = {
   en: dictionaries.en || [],

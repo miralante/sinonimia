@@ -14,7 +14,7 @@ const contentValidation = validateBatchContent(batch);
 contentValidation.messages.forEach((message) => console.log(message));
 let problems = contentValidation.count;
 
-const overlaps = findSynonymOverlaps(batch, loadDict("js/data.es.js").es || []);
+const overlaps = findSynonymOverlaps(batch, loadDict("assets/js/data.es.js").es || []);
 overlaps.forEach((overlap) => {
   console.log(`REVISAR posible misma acepción: ${overlap.candidate} ↔ ${overlap.existing} (${overlap.relation})`);
 });

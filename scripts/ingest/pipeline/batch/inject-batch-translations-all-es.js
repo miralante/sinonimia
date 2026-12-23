@@ -7,7 +7,7 @@ const { preserveLineEndings } = require("../shared/data-source-edit.js");
 
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
 const batch = require(process.argv[2] || "../batches/batch_en_corpus_nuevo.js");
-const files = ["js/data.es.js", "js/data.es.2.js"]
+const files = ["assets/js/data.es.js", "assets/js/data.es.2.js"]
   .map((relative) => path.join(ROOT, relative))
   .filter((file) => fs.existsSync(file));
 const mappings = {};

@@ -276,7 +276,7 @@ These are run on every batch, in roughly this order.
 | `validate-batch-es.js` / `validate-batch-en.js` | Pre-flight check on a batch file (same easy-read rules as `scripts/checks/check.js`, but scoped to the batch). Catches `ejemplo.palabra` not in `ejemplo.texto`, missing required fields, etc., before they land in `js/data.<lang>.js`. |
 | `dedupe-batch.js` | Drops entries from a batch whose `id` or `palabra` already exists in `js/data.es.js`. Outputs the kept entries to stdout. |
 | `audit-synonym-duplicates.js` | Lists entries connected because a synonym matches another headword. Ranks mutual links with identical definitions first; output is a review report, never an automatic merge. |
-| `ingest-batch.js` | The main ingest: appends a deduped, validated batch to `js/data.<lang>.js`, searching ARASAAC for each entry's pictogram and downloading it into `img/` if missing. |
+| `ingest-batch.js` | The main ingest: appends a deduped, validated batch to `assets/js/data.<lang>.js`, searching ARASAAC for each entry's pictogram and downloading it into `img/` if missing. |
 | `insert-batch-es.js` / `insert-batch-en.js` | Format-only variant: writes the batch to `js/data.<lang>.js` without the ARASAAC search (use this when the pictogram is already known or the batch has no pictogram terms). |
 | `inject-batch-translations.js` | After an EN batch is inserted, injects the `traduccion: { en: "<id-en>" }` field into the corresponding ES entries (mirrors what `scripts/content/inject-translations.js` does for the global `scripts/content/.mapping.js`). |
 | `apply-picto-fixes.js` | Apply a `fixes/` file to `js/data.<lang>.js`: rewrites the `imagen.id` and `imagen.alt` for a list of ids, downloading the new pictogram into `img/` if it's not already there. |

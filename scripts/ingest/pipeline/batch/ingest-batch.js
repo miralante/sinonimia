@@ -10,10 +10,10 @@
  *   - searches ARASAAC for a real pictogram (tries each pictogramTerms
  *     entry in order), downloads it into img/ if not already present
  *   - falls back to the entry's `situacion` default pictogram (see
- *     ../../../category-pictogram-defaults.js and "Category fallback when no
+ *     scripts/content/category-pictogram-defaults.js and "Category fallback when no
  *     pictogram exists" in doc/en/technical.md) when none of the terms
  *     match anything in ARASAAC, instead of skipping the entry
- *   - appends the finished { ... } block to js/data.<lang>.js
+ *   - appends the finished { ... } block to assets/js/data.<lang>.js
  *
  * Usage: node scripts/ingest/pipeline/batch/ingest-batch.js <batchFile.js> <es|en>
  *
@@ -24,13 +24,13 @@
  * Typical flow (the rest of the pipeline/ scripts fit into this):
  *   1. node scripts/ingest/pipeline/batch/validate-batch-es.js
  *      scripts/ingest/batches/batch_es_finanzas_1.js
- *      # catches easy-read problems before they land in js/data.es.js
+ *      # catches easy-read problems before they land in assets/js/data.es.js
  *   2. node scripts/ingest/pipeline/batch/dedupe-batch.js
  *      scripts/ingest/batches/batch_es_finanzas_1.js
  *      # drops entries already covered (id or palabra)
  *   3. node scripts/ingest/pipeline/batch/ingest-batch.js
  *      scripts/ingest/batches/batch_es_finanzas_1.js es
- *      # appends the finished entries to js/data.es.js
+ *      # appends the finished entries to assets/js/data.es.js
  *   4. node scripts/checks/check.js
  *      # re-runs the full validator over the merged data
  */
@@ -38,7 +38,7 @@ const fs = require("fs");
 const path = require("path");
 
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
-const CATEGORY_DEFAULTS = require(path.join(ROOT, "scripts", "category-pictogram-defaults.js"));
+const CATEGORY_DEFAULTS = require(path.join(ROOT, "scripts", "content", "category-pictogram-defaults.js"));
 const { loadProperNounSet, isProperNoun } = require("../shared/proper-noun-check.js");
 const { loadEditorialExclusions } = require("../shared/editorial-exclusions.js");
 const batchPath = process.argv[2];
@@ -68,8 +68,8 @@ function loadAsGlobal(relativePath, pattern, replacement) {
   eval(src);
 }
 
-loadAsGlobal("js/data.es.js", "window.DICCIONARIOS", "global.DICCIONARIOS");
-loadAsGlobal("js/data.en.js", "window.DICCIONARIOS", "global.DICCIONARIOS");
+loadAsGlobal("assets/js/data.es.js", "window.DICCIONARIOS", "global.DICCIONARIOS");
+loadAsGlobal("assets/js/data.en.js", "window.DICCIONARIOS", "global.DICCIONARIOS");
 
 const existing = DICCIONARIOS[lang] || [];
 // Keep the insertion guard aligned with candidate mining: an exact lexical
@@ -82,14 +82,8 @@ existing.forEach(function (entry) {
   existingIds.add(entry.id);
 });
 
-const dataFilePath = path.join(ROOT, "js", "data." + lang + ".js");
+const dataFilePath = path.join(ROOT, "assets", "js", "data." + lang + ".js");
 let dataFileSrc = fs.readFileSync(dataFilePath, "utf8");
-const insertMarker = "\n];";
-const insertAt = dataFileSrc.lastIndexOf(insertMarker);
-if (insertAt === -1) {
-  console.error("Could not find closing '];' in " + dataFilePath);
-  process.exit(1);
-}
 
 const batch = require(path.resolve(batchPath));
 
@@ -248,7 +242,8 @@ function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
   }
 
   if (insertedBlocks) {
-    dataFileSrc = dataFileSrc.slice(0, insertAt) + "\n" + insertedBlocks.replace(/\n$/, "") + dataFileSrc.slice(insertAt);
+    // The main array of the file is one compact line, so the new entries go in a statement at the end.
+    dataFileSrc = dataFileSrc.replace(/\s*$/, "\n") + ";DICCIONARIOS." + lang + ".push(\n" + insertedBlocks + ");\n";
     fs.writeFileSync(dataFilePath, dataFileSrc, "utf8");
   }
 
