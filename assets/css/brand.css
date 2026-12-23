@@ -13,3 +13,15 @@
   --accent-soft: #e8f3ee;
   --color-on-accent: #ffffff;
 }
+
+[data-theme="dark"] {
+  --accent: #7cc4dc;
+  --accent-soft: #16323d;
+  --color-on-accent: #14161e;
+}
+
+[data-theme="contrast"] {
+  --accent: #ffff00;
+  --accent-soft: #000000;
+  --color-on-accent: #000000;
+}

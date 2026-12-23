@@ -34,6 +34,20 @@
   --color-acento: #b45309;
   --color-foco: #d6001c;
   --color-peligro: #b91c1c;
+  /* Backgrounds that always carry white text: they do not change in the dark theme. */
+  --color-banda: #0a5c78;
+  --color-banda-oscuro: #073f52;
+  --color-acento-fondo: #b45309;
+  --color-texto-suave: #4a4a4a;
+  --fondo-suave: #eef3f0;
+  --fondo-acierto: #dff3e6;
+  --tinta-acierto: #1d6b39;
+  --fondo-error: #fbe4e4;
+  --tinta-error: #9a2f2f;
+  --fondo-aviso: #fdf6e7;
+  --borde-aviso: #e8d8a8;
+  --fondo-logro: #fff7ed;
+  --tinta-logro: #8a3c00;
   --radio: 14px;
   --fuente: 'Atkinson Hyperlegible', 'Nunito', "Segoe UI", Verdana, Arial, sans-serif;
 }
@@ -51,6 +65,10 @@ body {
 }
 
 h1, h2, h3 { line-height: 1.25; }
+
+/* The browser gives form controls black text on light grey, whatever the theme is. */
+button, input, textarea, select { color: var(--color-texto); background-color: var(--color-tarjeta); }
+::placeholder { color: var(--color-texto-suave); opacity: 1; }
 
 a { color: var(--color-primario-oscuro); }
 
@@ -70,7 +88,7 @@ input:focus-visible {
 /* ---------- Header ---------- */
 
 .header {
-  background: var(--color-primario);
+  background: var(--color-banda);
   color: #fff;
   padding: 1.25rem 1.25rem 1rem;
 }
@@ -135,14 +153,14 @@ input:focus-visible {
 
 .lang-btn.active,
 .lang-btn[aria-pressed="true"] {
-  background: var(--color-acento);
-  border-color: var(--color-acento);
+  background: var(--color-acento-fondo);
+  border-color: var(--color-acento-fondo);
   font-weight: bold;
 }
 
 .a11y-contraste[aria-pressed="true"] {
   background: #fff;
-  color: var(--color-primario-oscuro);
+  color: #073f52;
   font-weight: bold;
 }
 
@@ -172,7 +190,7 @@ main {
 }
 
 .hero-word {
-  background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-primario-oscuro) 100%);
+  background: linear-gradient(135deg, var(--color-banda) 0%, var(--color-banda-oscuro) 100%);
   color: #fff;
   border: none;
 }
@@ -193,7 +211,7 @@ main {
 
 .cta-button {
   display: inline-block;
-  background: var(--color-acento);
+  background: var(--color-acento-fondo);
   color: #fff;
   text-decoration: none;
   font-weight: bold;
@@ -219,7 +237,7 @@ main {
 }
 
 .secondary-button {
-  background: var(--color-primario);
+  background: var(--color-banda);
   white-space: nowrap;
   font-size: 1rem;
 }
@@ -302,7 +320,7 @@ main {
 .help-text {
   margin: 0.4rem 0 0;
   font-size: 0.9rem;
-  color: #4a4a4a;
+  color: var(--color-texto-suave);
 .your-sentence-stars {
   margin: 0.5rem 0 0.8rem;
   color: var(--color-acento);
@@ -337,8 +355,8 @@ main {
 }
 .filter-btn.active,
 .filter-btn[aria-pressed="true"] {
-  background: var(--color-primario);
-  border-color: var(--color-primario);
+  background: var(--color-banda);
+  border-color: var(--color-banda);
   color: #fff;
   font-weight: bold;
 }
@@ -359,8 +377,8 @@ main {
   font-size: 1rem;
 }
 .alphabet button.active {
-  background: var(--color-acento);
-  border-color: var(--color-acento);
+  background: var(--color-acento-fondo);
+  border-color: var(--color-acento-fondo);
   color: #fff;
 }
 .alphabet button:disabled {
@@ -420,7 +438,7 @@ main {
   position: absolute;
   top: 0.6rem;
   right: 0.6rem;
-  background: var(--color-primario);
+  background: var(--color-banda);
   color: #fff;
   width: 1.6rem;
   height: 1.6rem;
@@ -580,7 +598,7 @@ span.detail-navigation-link {
   gap: 0.5rem;
 }
 .synonyms-list li {
-  background: #eef3f0;
+  background: var(--fondo-suave);
   border: 1px solid var(--color-borde);
   border-radius: 999px;
   padding: 0.3rem 0.9rem;
@@ -620,7 +638,7 @@ span.detail-navigation-link {
 }
 .sentences .equivalent {
   font-size: 0.95rem;
-  color: #4a4a4a;
+  color: var(--color-texto-suave);
   margin: 0.3rem 0 0.8rem;
 }
 
@@ -726,7 +744,7 @@ span.detail-navigation-link {
 }
 
 .game-menu-desc {
-  color: #4a4a4a;
+  color: var(--color-texto-suave);
 }
 
 .game-hint {
@@ -814,16 +832,16 @@ span.detail-navigation-link {
   cursor: default;
 }
 .game-option.correct {
-  background: #dff3e6;
+  background: var(--fondo-acierto);
   border-color: #2f9e57;
-  color: #1d6b39;
+  color: var(--tinta-acierto);
   font-weight: bold;
   animation: acierto-pop 0.35s ease both;
 }
 .game-option.incorrect {
-  background: #fbe4e4;
+  background: var(--fondo-error);
   border-color: #c94b4b;
-  color: #9a2f2f;
+  color: var(--tinta-error);
   animation: fallo-shake 0.35s ease both;
 }
 
@@ -843,8 +861,8 @@ span.detail-navigation-link {
   font-weight: bold;
   font-size: 1.15rem;
 }
-.game-message-correct { color: #1d6b39; }
-.game-message-incorrect { color: #9a2f2f; }
+.game-message-correct { color: var(--tinta-acierto); }
+.game-message-incorrect { color: var(--tinta-error); }
 
 /* ---------- Footer ---------- */
 
@@ -853,7 +871,7 @@ span.detail-navigation-link {
 }
 
 .footer-message {
-  background: var(--color-primario);
+  background: var(--color-banda);
   color: #fff;
 }
 
@@ -869,130 +887,199 @@ span.detail-navigation-link {
   max-width: 900px;
   margin: 0 auto;
   padding: 0.75rem 1.25rem 1.5rem;
-  color: #9a9a9a;
+  color: var(--color-texto-suave);
   font-size: 0.65rem;
 }
 
 .footer-credits a {
-  color: #9a9a9a;
+  color: var(--color-texto-suave);
 }
 
 .footer-projects {
   max-width: 900px;
   margin: 0 auto;
   padding: 0 1.25rem 1.5rem;
-  color: #9a9a9a;
+  color: var(--color-texto-suave);
   font-size: 0.65rem;
 }
 
 .footer-projects a {
-  color: #9a9a9a;
+  color: var(--color-texto-suave);
 }
 
-body.high-contrast .footer-message {
+/* The neutrals of the contrast theme: the suite template only has the dark ones. */
+[data-theme="contrast"] {
+  --color-bg: #000000;
+  --color-surface: #000000;
+  --color-surface-2: #000000;
+  --color-border: #ffffff;
+  --color-text: #ffffff;
+  --color-text-soft: #ffffff;
+  --color-text-tenue: #ffffff;
+  --color-success: #ffff00;
+  --color-success-soft: #000000;
+  --color-focus: #00e5ff;
+}
+
+[data-theme="contrast"] body .footer-message {
   background: #000;
   border-top: 3px solid #fff;
 }
-body.high-contrast .footer-credits {
+[data-theme="contrast"] body .footer-credits {
   color: #d0d0d0;
 }
-body.high-contrast .footer-credits a {
+[data-theme="contrast"] body .footer-credits a {
   color: #ffff00;
 }
-body.high-contrast .footer-projects {
+[data-theme="contrast"] body .footer-projects {
   color: #d0d0d0;
 }
-body.high-contrast .footer-projects a {
+[data-theme="contrast"] body .footer-projects a {
   color: #ffff00;
 }
 
-/* ---------- High contrast ---------- */
+/* ---------- Dark theme ----------
+   data-theme="dark" is what the settings drawer sets. The selector names body so that it also wins
+   over the values the information pages set on their own body class. */
 
-body.high-contrast {
+[data-theme="dark"] body {
+  --color-fondo: #14161e;
+  --color-texto: #f2f0ea;
+  --color-primario: #7cc4dc;
+  --color-primario-oscuro: #a5dcee;
+  --color-tarjeta: #1e2230;
+  --color-borde: #39405a;
+  --color-acento: #f5b267;
+  --color-foco: #ffb4be;
+  --color-texto-suave: #b3b0c8;
+  --fondo-suave: #262b3c;
+  --fondo-acierto: #1e3d24;
+  --tinta-acierto: #9be5a8;
+  --fondo-error: #43202a;
+  --tinta-error: #ffb3b3;
+  --fondo-aviso: #2e2818;
+  --borde-aviso: #6b5a2a;
+  --fondo-logro: #33261a;
+  --tinta-logro: #f5b267;
+  --acento-tramites: #7cc4dc;
+  --acento-salud: #f2a0b2;
+  --acento-vida-diaria: #f5b267;
+  --acento-finanzas: #8fd6a8;
+  --acento-vivienda: #c9a9ee;
+  --acento-trabajo: #a3beec;
+  --acento-legal: #d6c49a;
+}
+
+/* ---------- High contrast ----------
+   data-theme="contrast", set by the settings drawer. */
+
+[data-theme="contrast"] body .alphabet button.active { color: #000; }
+
+[data-theme="contrast"] body {
   --color-fondo: #000000;
   --color-texto: #ffffff;
-  --color-primario: #000000;
+  --color-primario: #ffff00;
   --color-primario-oscuro: #ffff00;
   --color-tarjeta: #000000;
   --color-borde: #ffffff;
   --color-acento: #ffff00;
   --color-foco: #00e5ff;
+  --color-banda: #000000;
+  --color-banda-oscuro: #000000;
+  --color-acento-fondo: #ffff00;
+  --color-texto-suave: #ffffff;
+  --fondo-suave: #000000;
+  --fondo-acierto: #000000;
+  --tinta-acierto: #ffff00;
+  --fondo-error: #000000;
+  --tinta-error: #ffffff;
+  --fondo-aviso: #000000;
+  --borde-aviso: #ffffff;
+  --fondo-logro: #000000;
+  --tinta-logro: #ffff00;
+  --acento-tramites: #ffff00;
+  --acento-salud: #ffff00;
+  --acento-vida-diaria: #ffff00;
+  --acento-finanzas: #ffff00;
+  --acento-vivienda: #ffff00;
+  --acento-trabajo: #ffff00;
+  --acento-legal: #ffff00;
 }
-body.high-contrast .header {
+[data-theme="contrast"] body .header {
   border-bottom: 3px solid #ffffff;
 }
-body.high-contrast a { color: #ffff00; }
-body.high-contrast .a11y-barra button {
+[data-theme="contrast"] body a { color: #ffff00; }
+[data-theme="contrast"] body .a11y-barra button {
   background: #000;
   border-color: #fff;
 }
-body.high-contrast .lang-btn.active,
-body.high-contrast .lang-btn[aria-pressed="true"] {
+[data-theme="contrast"] body .lang-btn.active,
+[data-theme="contrast"] body .lang-btn[aria-pressed="true"] {
   background: #ffff00;
   color: #000;
   border-color: #ffff00;
 }
-body.high-contrast .filter-btn.active,
-body.high-contrast .filter-btn[aria-pressed="true"] {
+[data-theme="contrast"] body .filter-btn.active,
+[data-theme="contrast"] body .filter-btn[aria-pressed="true"] {
   background: #ffff00;
   color: #000;
   border-color: #ffff00;
 }
-body.high-contrast .card,
-body.high-contrast .detail {
+[data-theme="contrast"] body .card,
+[data-theme="contrast"] body .detail {
   border-width: 2px;
 }
-body.high-contrast .synonyms-list li {
+[data-theme="contrast"] body .synonyms-list li {
   background: #000;
   color: #fff;
 }
-body.high-contrast .sentences .highlighted {
+[data-theme="contrast"] body .sentences .highlighted {
   color: #ffff00;
 }
-body.high-contrast .hero-word {
+[data-theme="contrast"] body .hero-word {
   background: #000;
   border: 2px solid #ffff00;
 }
-body.high-contrast .hero-progress {
+[data-theme="contrast"] body .hero-progress {
   border-width: 2px;
 }
-body.high-contrast .cta-button {
+[data-theme="contrast"] body .cta-button {
   background: #ffff00;
   color: #000;
   box-shadow: none;
 }
-body.high-contrast .progress-track-fill {
+[data-theme="contrast"] body .progress-track-fill {
   background: #ffff00;
 }
-body.high-contrast .card-learned {
+[data-theme="contrast"] body .card-learned {
   background: #ffff00;
   color: #000;
 }
-body.high-contrast .game-option.correct {
+[data-theme="contrast"] body .game-option.correct {
   background: #000;
   border-color: #ffff00;
   color: #ffff00;
 }
-body.high-contrast .game-option.incorrect {
+[data-theme="contrast"] body .game-option.incorrect {
   background: #000;
   border-color: #fff;
   color: #fff;
 }
-body.high-contrast .game-message-correct,
-body.high-contrast .game-message-incorrect,
-body.high-contrast .game-hits,
-body.high-contrast .your-sentence-notice .tu-frase-texto {
+[data-theme="contrast"] body .game-message-correct,
+[data-theme="contrast"] body .game-message-incorrect,
+[data-theme="contrast"] body .game-hits,
+[data-theme="contrast"] body .your-sentence-notice .tu-frase-texto {
   color: #ffff00;
 }
-body.high-contrast .game-menu-option {
+[data-theme="contrast"] body .game-menu-option {
   border-width: 2px;
 }
-body.high-contrast .game-menu-option:hover,
-body.high-contrast .game-menu-option:focus-visible {
+[data-theme="contrast"] body .game-menu-option:hover,
+[data-theme="contrast"] body .game-menu-option:focus-visible {
   border-color: #ffff00;
 }
-body.high-contrast .game-hint-sentence .gap,
-body.high-contrast .game-hint-sentence .highlighted {
+[data-theme="contrast"] body .game-hint-sentence .gap,
+[data-theme="contrast"] body .game-hint-sentence .highlighted {
   color: #ffff00;
   border-color: #ffff00;
   text-decoration-color: #ffff00;
@@ -1129,7 +1216,7 @@ body.high-contrast .game-hint-sentence .highlighted {
 .page-about header.header,
 .page-legal header.header,
 .page-config header.header {
-  background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-primario-oscuro) 100%);
+  background: linear-gradient(135deg, var(--color-banda) 0%, var(--color-banda-oscuro) 100%);
   color: #fff;
   text-align: center;
 }
@@ -1159,7 +1246,7 @@ body.high-contrast .game-hint-sentence .highlighted {
 .page-legal .lang-btn[aria-pressed="true"],
 .page-config .lang-btn[aria-pressed="true"] {
   background: #fff;
-  color: var(--color-primario-oscuro);
+  color: #073f52;
   border-color: #fff;
 }
 .page-about .lang-btn + .lang-btn,
@@ -1204,9 +1291,9 @@ body.high-contrast .game-hint-sentence .highlighted {
 .page-about nav.index a,
 .page-legal nav.index a,
 .page-config nav.index a {
-  color: #fff;
+  color: var(--color-primario-oscuro);
   text-decoration: none;
-  border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+  border-color: var(--color-borde);
   padding-bottom: 2px;
 }
 .page-about nav.index a:hover,
@@ -1214,7 +1301,7 @@ body.high-contrast .game-hint-sentence .highlighted {
 .page-legal nav.index a:hover,
 .page-legal nav.index a:focus-visible,
 .page-config nav.index a:hover,
-.page-config nav.index a:focus-visible { border-color: #ffd7a8; }
+.page-config nav.index a:focus-visible { border-color: var(--color-primario); }
 
 .page-about main section,
 .page-privacy main section,
@@ -1303,8 +1390,8 @@ body.high-contrast .game-hint-sentence .highlighted {
 .page-about .lista-colaborar li { margin-bottom: 0.75rem; }
 
 .page-legal .summary {
-  background: #fdf6e7;
-  border: 1px solid #e8d8a8;
+  background: var(--fondo-aviso);
+  border: 1px solid var(--borde-aviso);
   border-left: 5px solid var(--color-acento);
   border-radius: 10px;
   padding: 1rem 1.25rem;
@@ -1358,13 +1445,13 @@ body.high-contrast .game-hint-sentence .highlighted {
 .page-legal .btn:hover,
 .page-legal .btn:focus-visible,
 .page-config .btn:hover,
-.page-config .btn:focus-visible { background: var(--color-primario); color: #fff; }
+.page-config .btn:focus-visible { background: var(--color-banda); color: #fff; }
 .page-about .footer-note,
 .page-legal .footer-note,
 .page-config .footer-note {
   text-align: center;
   font-size: 0.85rem;
-  color: #666;
+  color: var(--color-texto-suave);
   padding: 1.5rem 1.25rem 0;
 }
 
@@ -1418,14 +1505,14 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
   display: block;
   margin-top: 0.4rem;
   font-size: 0.85rem;
-  color: #555;
+  color: var(--color-texto-suave);
   word-break: break-all;
 }
 .page-config .note {
   margin-top: 1rem;
   padding: 0.75rem 1rem;
-  background: #fdf6e7;
-  border: 1px solid #e8d8a8;
+  background: var(--fondo-aviso);
+  border: 1px solid var(--borde-aviso);
   border-left: 5px solid var(--color-acento);
   border-radius: 10px;
   font-size: 0.95rem;
@@ -2082,14 +2169,14 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
 }
 .page-about .achievement-badge.unlocked {
   border-color: var(--color-acento);
-  background: #fff7ed;
+  background: var(--fondo-logro);
 }
 .page-about .achievement-badge.locked .achievement-badge-icon { filter: grayscale(1); opacity: 0.5; }
 .page-about .achievement-badge-icon { font-size: 2rem; }
 .page-about .achievement-badge-name { font-weight: 700; color: var(--color-text); }
-.page-about .achievement-badge-desc { font-size: 0.95rem; color: #444; line-height: 1.35; }
-.page-about .achievement-badge-status { font-size: 0.9rem; font-weight: 700; color: #555; }
-.page-about .achievement-badge.unlocked .achievement-badge-status { color: #8a3c00; }
+.page-about .achievement-badge-desc { font-size: 0.95rem; color: var(--color-texto-suave); line-height: 1.35; }
+.page-about .achievement-badge-status { font-size: 0.9rem; font-weight: 700; color: var(--color-texto-suave); }
+.page-about .achievement-badge.unlocked .achievement-badge-status { color: var(--tinta-logro); }
 
 /* The home has the dark teal band: its tagline and subtitle take the band's white ink.
    Scoped to the home (data-suite-kind="home"), because the inner pages have a light header. */
@@ -2202,3 +2289,13 @@ main {
   padding-inline: 1.25rem;
   padding-block: 2.25rem 3rem;
 }
+
+/* The title of the screen sits on the teal band of the home header: it takes the ink of the band. */
+.header .suite-chrome-activity h1 { color: #fff; }
+
+/* The skip link keeps the ink of the shared template: the link colour of these pages would win. */
+.page-about a.suite-chrome-skip,
+.page-legal a.suite-chrome-skip,
+.page-404 a.suite-chrome-skip,
+[data-theme="contrast"] body a.celebration-more,
+[data-theme="contrast"] body a.suite-chrome-skip { color: var(--color-on-accent); }
