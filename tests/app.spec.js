@@ -20,15 +20,15 @@ let _lastCtx = null;
 
 /** Navigate to the app with the hash already set to the list view for the
     default language.  Starting from BASE alone does not work reliably because
-    the app redirects (#/es/) asynchronously via hashchange, and the timing
-    depends on the dictionary load.  By going directly to #/es/ we bootstrap the
+    the app loads its language asynchronously, and the timing
+    depends on the dictionary load.  By going directly to ?lang=es#/ we bootstrap the
     app with the correct hash from the first render. */
 async function openAppAtListView(browser) {
   const ctx = await browser.newContext();
   _lastCtx = ctx;
   const page = await ctx.newPage();
   // Navigate directly to the hashed list view so the app initialises correctly.
-  await page.goto(BASE + '#/es/', { waitUntil: 'domcontentloaded' });
+  await page.goto(BASE + '?lang=es#/', { waitUntil: 'domcontentloaded' });
   return page;
 }
 
@@ -465,14 +465,14 @@ test('11 — word game menu is reachable', async ({ browser }) => {
   const page = await openAppAtListView(browser);
   await expect(page.locator('#game-view')).toBeHidden({ timeout: 3000 });
 
-  await page.goto(BASE + '#/es/game');
+  await page.goto(BASE + '?lang=es#/game');
   await expect(page.locator('#game-view')).toBeVisible({ timeout: NAV_TIMEOUT });
   await expect(page.locator('.game-menu')).toBeVisible();
 });
 
 test('12 — word game shows pictogram, clue and option buttons', async ({ browser }) => {
   const page = await openAppAtListView(browser);
-  await page.goto(BASE + '#/es/game/word');
+  await page.goto(BASE + '?lang=es#/game/word');
   await waitForGameDone(page);
 
   await expect(page.locator('.game-hint-image')).toBeVisible();
@@ -483,7 +483,7 @@ test('12 — word game shows pictogram, clue and option buttons', async ({ brows
 test('13 — selecting the correct word game option shows correct feedback',
   async ({ browser }) => {
     const page = await openAppAtListView(browser);
-    await page.goto(BASE + '#/es/game/word');
+    await page.goto(BASE + '?lang=es#/game/word');
     await waitForGameDone(page);
 
     const buttons = page.locator('.game-option');
@@ -500,7 +500,7 @@ test('13 — selecting the correct word game option shows correct feedback',
         break;
       }
       // Wrong answer: reload game and try the next option.
-      await page.goto(BASE + '#/es/game/word');
+      await page.goto(BASE + '?lang=es#/game/word');
       await waitForGameDone(page);
     }
     expect(foundCorrect).toBeTruthy();
@@ -511,7 +511,7 @@ test('14 — "next" button loads a new round of the word game', async ({ browser
 
   // --- Round 1 ---
   console.log('Navigating to game round 1...');
-  await page.goto(BASE + '#/es/game/word');
+  await page.goto(BASE + '?lang=es#/game/word');
   console.log('After goto round 1, waiting for game...');
   await waitForGameDone(page);
   console.log('Game round 1 ready.');
@@ -524,7 +524,7 @@ test('14 — "next" button loads a new round of the word game', async ({ browser
 
   // --- Round 2 ---
   console.log('Navigating to game round 2...');
-  await page.goto(BASE + '#/es/game/word');
+  await page.goto(BASE + '?lang=es#/game/word');
   console.log('After goto round 2, waiting for game...');
   await waitForGameDone(page);
   console.log('Game round 2 ready.');
@@ -546,7 +546,7 @@ test('14 — "next" button loads a new round of the word game', async ({ browser
 test('15 — sentence game shows a sentence with a blank and option buttons',
   async ({ browser }) => {
     const page = await openAppAtListView(browser);
-    await page.goto(BASE + '#/es/game/frase');
+    await page.goto(BASE + '?lang=es#/game/frase');
     await waitForGameDone(page);
 
     await expect(page.locator('.gap')).toBeVisible();
@@ -555,7 +555,7 @@ test('15 — sentence game shows a sentence with a blank and option buttons',
 
 test('16 — sentence game correct answer shows feedback', async ({ browser }) => {
   const page = await openAppAtListView(browser);
-  await page.goto(BASE + '#/es/game/frase');
+  await page.goto(BASE + '?lang=es#/game/frase');
   await waitForGameDone(page);
 
   const buttons = page.locator('.game-option');
@@ -571,7 +571,7 @@ test('16 — sentence game correct answer shows feedback', async ({ browser }) =
       await expect(page.locator('.game-message-correct')).toBeVisible({ timeout: 3000 });
       break;
     }
-    await page.goto(BASE + '#/es/game/frase');
+    await page.goto(BASE + '?lang=es#/game/frase');
     await waitForGameDone(page);
   }
   expect(foundCorrect).toBeTruthy();
@@ -615,7 +615,7 @@ function rootFontSize(page) {
 /** What the drawer has persisted, under the shared accessibility key. */
 function savedSettings(page) {
   return page.evaluate(() =>
-    JSON.parse(localStorage.getItem('sinonimia:accessibility') || 'null'));
+    JSON.parse(localStorage.getItem('sinonimia:locale:accessibility') || 'null'));
 }
 
 /* The static template pages (about/, legal/) ship their ES/EN text
@@ -895,14 +895,14 @@ test('22 — the language dropdown inside the ⚙️ switches English and Spanis
     // The hash and stored preference change synchronously, while Sinonimia
     // may still be loading the very large English index in the background.
     expect(await page.evaluate(() => localStorage.getItem('sinonimia:locale'))).toBe('en');
-    expect(page.url()).toContain('#/en/');
+    expect(await page.evaluate(() => document.documentElement.lang)).toBe('en');
     await expect(picker.locator('.locale-picker-current')).toHaveText('EN');
 
     await openSettingsDrawer(page);
     await picker.click();
     await options.locator('li[data-locale="es"]').click();
     expect(await page.evaluate(() => localStorage.getItem('sinonimia:locale'))).toBe('es');
-    expect(page.url()).toContain('#/es/');
+    expect(await page.evaluate(() => document.documentElement.lang)).toBe('es');
     await expect(picker.locator('.locale-picker-current')).toHaveText('ES');
   });
 
@@ -937,7 +937,7 @@ test('23 — "surprise me" navigates to a word detail view', async ({ browser })
   // Should land on detail view.
   await expect(page.locator('#detail-view')).toBeVisible({ timeout: NAV_TIMEOUT });
   // The URL should contain a word slug (e.g. /word/aposicional).
-  expect(page.url()).toMatch(/#\/es\/word\//);
+  expect(page.url()).toMatch(/#\/word\//);
 });
 
 // ===========================================================================
@@ -989,7 +989,7 @@ test('26 — play: game menu is reachable and shows game options', async ({ brow
   await expect(page.locator('#game-view')).toBeHidden({ timeout: 3000 });
 
   // Navigate to game menu (same pattern as existing test 11).
-  await page.goto(BASE + '#/es/game');
+  await page.goto(BASE + '?lang=es#/game');
   await expect(page.locator('#game-view')).toBeVisible({ timeout: NAV_TIMEOUT });
   await expect(page.locator('.game-menu')).toBeVisible();
   // The three games should be offered: words, sentences and matching.
@@ -1015,7 +1015,7 @@ test('28 — cross-language: clicking translation link navigates to word in othe
 
   // Verify the link points to a different language.
   const href = await translationLink.getAttribute('href');
-  expect(href).toMatch(/#\/(es|en)\/word\/\w+/);
+  expect(href).toMatch(/\?lang=(es|en)#\/word\/\w+/);
 
   // Use force:true to avoid scroll-into-view issues; then wait for navigation.
   await translationLink.click({ force: true });
@@ -1061,7 +1061,7 @@ test('every word and game screen is named in the header, with its icon', async (
   const { headerProblems } = require('./header-problems.js');
   await page.goto('./');
   const word = await page.locator('#word-list a').first().getAttribute('href');
-  const routes = [word, '#/es/word/no-existe', '#/es/game', '#/es/game/word', '#/es/game/unir', '#/es/game/frase', '#/en/game/unir'];
+  const routes = [word, '?lang=es#/word/no-existe', '?lang=es#/game', '?lang=es#/game/word', '?lang=es#/game/unir', '?lang=es#/game/frase', '?lang=en#/game/unir'];
   const failing = [];
   for (const route of routes) {
     // A fresh load each time: a title left by the previous screen would hide a missing one.

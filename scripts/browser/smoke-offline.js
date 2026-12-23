@@ -75,14 +75,14 @@ async function main() {
 
   try {
     // 1. Cold visit: only the Spanish index.
-    await page.goto(base + '/#/es/', { waitUntil: 'domcontentloaded' });
+    await page.goto(base + '/?lang=es#/', { waitUntil: 'domcontentloaded' });
     await page.waitForSelector('#word-list .card-item', { timeout: 60000 });
     const initial = served.slice();
     assert.ok(initial.length > 0 && initial.every((f) => /^dict\.es\.idx\.\d+\.js$/.test(f)),
       'La primera carga solo debe pedir el índice del idioma activo, pidió: ' + initial.join(', '));
 
     // 2. Open a word: one small detail chunk, with sentences and translation link.
-    await page.goto(base + '/#/es/word/subsanar');
+    await page.goto(base + '/?lang=es#/word/subsanar');
     await page.waitForSelector('#detail-view:not([hidden]) h2', { timeout: 30000 });
     assert.equal((await page.locator('#detail-view h2').first().textContent()).trim(), 'Subsanar');
     assert.ok(await page.locator('#detail-view .sentences').count(), 'El detalle debe mostrar las frases de ejemplo');
@@ -125,18 +125,18 @@ async function main() {
     // 4. Network cut, page reloaded.
     await context.setOffline(true);
     const requestsBeforeCut = everything.length;
-    await page.goto(base + '/#/es/', { waitUntil: 'domcontentloaded' });
+    await page.goto(base + '/?lang=es#/', { waitUntil: 'domcontentloaded' });
     await page.waitForSelector('#word-list .card-item', { timeout: 30000 });
-    await page.goto(base + '/#/es/word/' + encodeURIComponent(offlineSpanishEntry.id));
+    await page.goto(base + '/?lang=es#/word/' + encodeURIComponent(offlineSpanishEntry.id));
     await page.waitForSelector('#detail-view:not([hidden]) h2', { timeout: 30000 });
     assert.equal((await page.locator('#detail-view h2').first().textContent()).trim(), offlineSpanishEntry.word);
     assert.ok(await page.locator('#detail-view .sentences').count(), 'Sin conexión el detalle debe mostrar sus frases');
 
-    await page.goto(base + '/#/es/game/frase');
+    await page.goto(base + '/?lang=es#/game/frase');
     await page.waitForSelector('#game-view .game-option', { timeout: 30000 });
     assert.equal(await page.locator('#game-view .game-option').count(), 3, 'El juego de la frase debe funcionar sin conexión');
 
-    await page.goto(base + '/#/en/');
+    await page.goto(base + '/?lang=en#/');
     await page.waitForFunction(() => document.documentElement.lang === 'en' &&
       document.querySelectorAll('#word-list .card-item').length > 0, null, { timeout: 30000 });
     const offlineEnglishEntry = await page.evaluate(() => {
@@ -145,7 +145,7 @@ async function main() {
       return entry && { id: entry.id, word: entry.word };
     });
     assert.ok(offlineEnglishEntry, 'The English index must contain at least one entry');
-    await page.goto(base + '/#/en/word/' + encodeURIComponent(offlineEnglishEntry.id));
+    await page.goto(base + '/?lang=en#/word/' + encodeURIComponent(offlineEnglishEntry.id));
     await page.waitForSelector('#detail-view:not([hidden]) h2', { timeout: 30000 });
     assert.equal((await page.locator('#detail-view h2').first().textContent()).trim(), offlineEnglishEntry.word);
 
@@ -153,7 +153,7 @@ async function main() {
     // offline, and the pictograms on screen must really be drawn.
     const offlineRequests = everything.slice(requestsBeforeCut);
     assert.deepEqual(offlineRequests, [], 'Sin conexión no debe pedirse nada al servidor: ' + offlineRequests.join(', '));
-    await page.goto(base + '/#/es/word/' + encodeURIComponent(offlineSpanishEntry.id));
+    await page.goto(base + '/?lang=es#/word/' + encodeURIComponent(offlineSpanishEntry.id));
     await page.waitForSelector('#detail-view:not([hidden]) .detail-image', { timeout: 30000 });
     // The pictogram comes from the image cache: wait until the browser has finished with it
     // (loaded or failed), then judge it. A single check right after the element appears races
@@ -168,7 +168,7 @@ async function main() {
     // 5. Back online: nothing is downloaded again.
     await context.setOffline(false);
     const before = served.length;
-    await page.goto(base + '/#/es/', { waitUntil: 'domcontentloaded' });
+    await page.goto(base + '/?lang=es#/', { waitUntil: 'domcontentloaded' });
     await page.waitForSelector('#word-list .card-item', { timeout: 30000 });
     await page.waitForTimeout(6000); // past the 3 s delay of the offline-copy request
     assert.equal(served.length, before, 'Con la copia offline completa no debe volver a descargarse el diccionario');

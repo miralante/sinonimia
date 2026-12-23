@@ -33,11 +33,7 @@ below) across `assets/js/data.es.js`, `assets/js/data.en.js`, `assets/js/app.js`
 tool under `scripts/ingest/pipeline/` that reads or writes those
 fields. `scripts/checks/check.js`, `scripts/content/content-status.js`, and
 `doc/*/SPEC.md` / `CONTRIBUTING.md` / `CONTRIBUTING.es.md` were updated
-to match. **Known consequence**: any previously-shared or indexed link
-using the old `#/<lang>/palabra/<id>` route shape no longer resolves —
-there is no redirect/back-compat shim for it. If that turns out to
-matter (backlinks, search indexing), it needs its own fix; flagged
-here rather than silently accepted.
+to match. **Old links**: a link with the language in the hash (`#/<lang>/…`) opens the same screen once, in the `?lang=` form (`route()`). Shapes that never existed in the code, such as `palabra`, are not mapped.
 
 A few identifiers are still Spanish words and are **staying that way on
 purpose**, because they are shared data contracts, not implementation
@@ -59,7 +55,7 @@ details:
 - **`localStorage` key names** (e.g. `sinonimia:locale`,
   `sinonimia-aprendidas-<lang>`) — a persisted data contract; renaming
   would silently discard anyone's already-saved progress.
-- **The `"game"` URL path segment** in the hash router (`#/<lang>/game`)
+- **The `"game"` URL path segment** in the hash router (`#/game`)
   — deliberately not translated per language, so the route shape stays
   identical for every language. This is a routing token, not user-facing
   text. (The sibling `"palabra"` segment was renamed to `"word"` in the
@@ -314,8 +310,7 @@ itself — so the next person to touch it knows exactly what to do.
   failing silently. `node scripts/browser/smoke-offline.js` proves the whole flow in
   a real browser (cold load fetches only one index, network cut, reload,
   word, game and language switch all work, nothing re-downloaded).
-  The full step-by-step for a new language — including the mirrored
-  strings in `assets/js/bootstrap-i18n.js`, the `about.js` whitelist and the
+  The full step-by-step for a new language — including the `data-locales` and `data-title-<code>` attributes of the `prepaint.js` tag, the `about.js` whitelist and the
   parallel `data-lang-block` blocks on `about/*` and `404.html`, and
   the `languageName_<lang>` key that has to be added in **every**
   existing `I18N` block — is in [`languages.md`](languages.md) (or
@@ -330,10 +325,7 @@ itself — so the next person to touch it knows exactly what to do.
 
 ## Routing and view state
 
-Hash-based, no History API: `#/<lang>/`, `#/<lang>/palabra/<id>`,
-`#/<lang>/game`, `#/<lang>/game/palabra`, `#/<lang>/game/frase`.
-`route()` parses the hash, resolves/validates the language segment first
-(redirecting to `initialLanguage()`'s pick if it's missing or invalid), then
+Hash-based, no History API: `#/`, `#/word/<id>`, `#/game`, `#/game/word`, `#/game/frase` and `#/game/unir`. The language is not in the hash: the engine reads it (`App.i18n.locale()`: `?lang=`, then the saved choice, then the browser). `route()` parses the hash, opens an old `#/<lang>/…` link once in the `?lang=` form, loads the language's index if needed, then
 dispatches to one of the render functions. Exactly one of `#vista-lista` /
 `#vista-detalle` / `#vista-juego` is unhidden at a time via `showView(name)`.
 There's no virtual DOM and no diffing: every render function does
@@ -627,7 +619,7 @@ Text size, theme and high contrast are not implemented in the app: they are
 painted by the shared settings drawer (`assets/js/locale-picker.js`, the ⚙️ in the
 header, same component as the other 7 suite apps), which writes
 `data-a11y-text`, `data-theme` and `<html>`'s `font-size` and persists
-everything under `sinonimia:accessibility`. High contrast is a third
+everything under `sinonimia:locale:accessibility`. High contrast is a third
 theme (`data-theme="contrast"`), not a class of its own — so the app must not
 add its own text-size or contrast buttons next to the gear, because two paths
 to the same setting end up producing two different themes. Dynamic UI regions

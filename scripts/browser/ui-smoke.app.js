@@ -95,7 +95,7 @@ async function exerciseSinonimia(page, route) {
 }
 
   return {
-    hashRoutes: ["#/es/","#/es/game","#/es/game/palabra","#/es/game/frase","#/en/","#/en/game"],
+    hashRoutes: ["?lang=es#/","?lang=es#/game","?lang=es#/game/palabra","?lang=es#/game/frase","?lang=en#/","?lang=en#/game"],
     skipForms: function (route) { return route.includes('/game/'); },
     journeyFor: async function (page, route) { return exerciseSinonimia(page, route); },
     nativeSettings: async function (page, baseUrl) {

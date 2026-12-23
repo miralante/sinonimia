@@ -54,11 +54,7 @@ Lo que esta política **no** es:
   `I18N[language][key]` con fallback español → inglés → clave
   cruda, así que la interfaz nunca se rompe porque falte una clave
   en un idioma.
-- El enrutado por hash (`#/<lang>/palabra/<id>`, `#/<lang>/game`, …)
-  valida el segmento `<lang>` contra `AVAILABLE_LANGUAGES` y redirige
-  idiomas desconocidos al idioma por defecto. La **forma** de las
-  rutas (`palabra`, `game`) no se traduce a propósito, para que
-  todos los idiomas compartan la misma gramática de URL.
+- El enrutado por hash lleva solo la ruta: `#/` (la lista), `#/word/<id>`, `#/game`, `#/game/word`, `#/game/frase` y `#/game/unir`. El idioma nunca va en el hash. Un enlace a otro idioma es `?lang=<código>#/word/<id>`, y un enlace antiguo `#/<lang>/…` se abre una vez en la forma `?lang=`.
 - La búsqueda, el filtro alfabético, el filtro por tema, la palabra
   del día, "Sorpréndeme", los dos juegos, la barra de progreso y
   "Crea tu propia frase" están todos pilotados por
@@ -213,28 +209,13 @@ No muevas las páginas "about" a `I18N` como parte de añadir un
 idioma — mantén la convención como está, y simplemente añade un
 bloque paralelo más la entrada en la whitelist.
 
-### 3.5 `assets/js/bootstrap-i18n.js` — cadenas pre-pintado
+### 3.5 `assets/js/prepaint.js` — idioma antes del primer pintado
 
-Este script pequeño se ejecuta de forma síncrona desde `<head>`
-antes del primer paint, para que una persona que habla inglés no vea
-un flash de contenido en español. Refleja **solo** las tres claves
-relevantes para `<head>` (`htmlLang`, `metaTitle`,
-`metaDescription`) — la copia completa de `I18N` vive en
-`assets/js/i18n.js`. El script hardcodea un object `BOOTSTRAP_I18N`
-indexado por código de idioma, y un array `AVAILABLE` que usa
-`resolveLang()`.
+`prepaint.js` es el script compartido de la suite, copiado byte a byte desde `apptonomia/scripts/suite/prepaint.js`. Se ejecuta de forma síncrona desde `<head>` antes del primer pintado, para que una persona que habla inglés no vea un flash de contenido en español. Fija `<html lang>` y, cuando su etiqueta lo configura, el título del documento y la meta-descripción. Sus ajustes son atributos de datos de su propia etiqueta `<script>`: `data-storage-key`, `data-locales`, `data-default`, `data-hash-locale`, y `data-title-<locale>` y `data-description-<locale>`. El script no guarda copia de las cadenas: el motor (`assets/js/i18n.js`) traduce la página al cargar.
 
 Al añadir un idioma:
 
-1. Añade una entrada
-   `<código>: { htmlLang, metaTitle, metaDescription }` a
-   `BOOTSTRAP_I18N`. Las cadenas deben coincidir con las mismas
-   claves en `I18N.<código>` (se mantienen en dos sitios a
-   propósito — `bootstrap-i18n.js` no puede cargar `assets/js/i18n.js` desde
-   `<head>` sin una dependencia circular, así que se reflejan a
-   mano). `scripts/checks/check.js` no enforza este espejo (las cadenas
-   son dinámicas), pero si divergen, el título y la meta-descripción
-   parpadean entre las versiones pre-pintado y post-`app.js`.
+1. Añade el código a `data-locales` en la etiqueta `prepaint.js` de `index.html` y de cada página que la lleve, en el orden que quieras. En `index.html`, añade también `data-title-<código>` y `data-description-<código>` con el mismo texto que `I18N.<código>`. Si divergen, el título y la meta-descripción parpadean entre la versión de pre-pintado y la de después de `app.js`. `scripts/checks/check.js` no hace esa comparación.
 2. Añade el código nuevo al array `AVAILABLE` — si no,
    `resolveLang()` cae silenciosamente al idioma por defecto para
    los locales del navegador y rutas de hash que coincidan.
@@ -275,9 +256,8 @@ tocar" es donde se ve la decisión de arquitectura:
   sugerirá las nueve categorías por orden de necesidad.
 - **El CSP en `_headers`** — no tiene orígenes específicos por
   idioma.
-- **Enrutado / gramática de URL** — los tokens de ruta (`palabra`,
-  `game`) no se traducen a propósito. Las URL se quedan
-  `#/<lang>/palabra/<id>` para todos los idiomas.
+- **Enrutado / gramática de URL** — los tokens de ruta (`word`, `game`) no se traducen a propósito. Las URL se quedan
+  `#/word/<id>` para todos los idiomas.
 
 ## 5. Enlaces cruzados entre idiomas — `traduccion` y el fallback por pictograma
 
@@ -412,10 +392,7 @@ Para quien acaba de decir "vamos a añadir catalán":
    para incluir `"ca"`.
 7. En `404.html`, añade el texto `ca` para el mensaje y los tres
    botones.
-8. En `assets/js/bootstrap-i18n.js`, añade una entrada `ca` a
-   `BOOTSTRAP_I18N` con `htmlLang`, `metaTitle` y
-   `metaDescription` reflejando las mismas claves en `I18N.ca`, y
-   añade `"ca"` al array `AVAILABLE`.
+8. Añade el código a `data-locales` en las etiquetas `prepaint.js`, como en 3.5.
 9. Busca pictogramas: `node scripts/content/search-pictogram.js "<término>" ca`
    para cada entrada nueva (cae solo a ARASAAC si OpenSymbols no
    tiene resultados en catalán).

@@ -322,8 +322,7 @@ Estas diez categorías se inspiran en las AIVD. No se debe crear una categoría
 para dos o tres palabras sueltas: hace falta un grupo real de palabras y una
 etiqueta `topic_<clave>` en todos los bloques de `I18N`.
 
-La URL conserva el idioma, por ejemplo `#/es/palabra/subsanar` y
-`#/en/palabra/rectify`. Cambiar de idioma vuelve a la lista: no intenta
+El idioma no va en la URL: `?lang=es#/word/subsanar` y `?lang=en#/word/rectify` abren cada palabra en su idioma. Cambiar de idioma vuelve a la lista: no intenta
 traducir automáticamente la palabra abierta. El progreso, los aciertos y las
 frases propias se separan por idioma mediante las claves de `localStorage`.
 
@@ -344,8 +343,7 @@ Esta es la versión resumida; el procedimiento completo está en
    no hay botón que añadir.
 5. Añadir el código a la whitelist de `about.js` y bloques paralelos en
    `about/index.html`, `about/privacidad.html` y `404.html`.
-6. Reflejar `htmlLang`, `metaTitle` y `metaDescription` en
-   `assets/js/bootstrap-i18n.js`.
+6. Añade el código a `data-locales` y `data-title-<código>` en la etiqueta `prepaint.js` de `index.html`.
 7. Revisar RTL, variantes regionales, enlaces `traduccion` y categorías.
 8. Ejecutar `node scripts/checks/check.js`.
 

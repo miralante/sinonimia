@@ -6,15 +6,15 @@
  * allows it. Language changes are applied in place by the hook registered
  * in assets/js/app.js (window.LocalePicker.onChange).
  */
-/* Migración única de las claves antiguas de Sinonimia (estándar §3, Anexo A):
-   'sinonimia-idioma' pasa a 'sinonimia:locale' y 'sinonimia-idioma:accessibility'
-   a 'sinonimia:accessibility'. El valor se copia (si la clave nueva aún no existe)
-   y la clave antigua se borra. Es idempotente. assets/js/i18n.js hace lo mismo al cargar
-   el motor; este fichero cubre las páginas que no cargan el motor. */
+/* One-time migration of the old Sinonimia keys (standard §3, Annex A). A legacy key is
+     copied to the current key only when that key is still empty, then removed. Idempotent.
+     assets/js/i18n.js runs the same list when the engine loads; this file covers the pages
+     that do not load the engine. */
 (function () {
   var LEGACY_KEYS = [
     ['sinonimia-idioma', 'sinonimia:locale'],
-    ['sinonimia-idioma:accessibility', 'sinonimia:accessibility']
+    ['sinonimia:accessibility', 'sinonimia:locale:accessibility'],
+      ['sinonimia-idioma:accessibility', 'sinonimia:locale:accessibility']
   ];
   try {
     LEGACY_KEYS.forEach(function (pair) {
@@ -31,8 +31,6 @@ window.LocalePickerConfig = {
      and the gear stays alone in the header. */
   languageInDrawer: true,
   storageKey: 'sinonimia:locale',
-  /* The drawer's saved reading settings. */
-  settingsStorageKey: 'sinonimia:accessibility',
   /* Every key this app saves starts with 'sinonimia' ('sinonimia:' for the
      language and reading settings, 'sinonimia-' for progress), so the reset
      clears them all and never another app's keys. */

@@ -36,8 +36,25 @@ function ok(message) {
   console.log("✓ " + message);
 }
 
+// A network error or a 5xx answer is retried twice, ten seconds apart, so one
+// transient failure does not fail the run. A 4xx answer fails at once.
+const RETRIES = 2;
+const RETRY_DELAY_MS = 10000;
+
+async function get(url, init) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const res = await fetch(url, init);
+      if (res.status < 500 || attempt === RETRIES) return res;
+    } catch (error) {
+      if (attempt === RETRIES) throw error;
+    }
+    await new Promise((resolve) => setTimeout(resolve, RETRY_DELAY_MS));
+  }
+}
+
 async function fetchText(url) {
-  const res = await fetch(url);
+  const res = await get(url);
   if (!res.ok) throw new Error("HTTP " + res.status + " fetching " + url);
   return res.text();
 }
@@ -53,7 +70,7 @@ function browser(locale) {
   };
   context.window = context;
   context.globalThis = context;
-  context.location = { hash: "#/" + locale + "/", search: "", reload() {} };
+  context.location = { hash: "#/", search: "", reload() {} };
   context.localStorage = { getItem: () => null, setItem() {} };
   context.navigator = { languages: [locale], language: locale };
   context.document = {
@@ -88,7 +105,7 @@ function scriptTags(html, pattern) {
   const html = await fetchText(PROD_URL + "/");
   ok("fetched " + PROD_URL + "/");
 
-  const engineMatch = html.match(/<script src="(js\/i18n\.js[^"]*)">/);
+  const engineMatch = html.match(/<script src="(assets\/js\/i18n\.js[^"]*)">/);
   if (!engineMatch) {
     fail("could not find <script src=\"assets/js/i18n.js...\"> in the live index.html");
     return;
@@ -196,6 +213,11 @@ function scriptTags(html, pattern) {
       ok("live index.html data-i18n keys checked (" + htmlI18nKeys.size + ") against the live translation files across " + languages.join(", "));
     }
   }
+
+  /* An unknown address shows the app's own 404 page. */
+  const missing = await get(PROD_URL + "/__smoke-missing__/", { redirect: "manual" });
+  if (missing.status === 404 && /<html[\s>]/i.test(await missing.text())) ok("an unknown path answers 404 with the page of the app");
+  else fail("an unknown path answered " + missing.status + " or an empty page: check not_found_handling in wrangler.toml");
 
   if (process.exitCode) {
     console.error("\nFAILED: production is serving mismatched index.html / assets/js/i18n.js.");

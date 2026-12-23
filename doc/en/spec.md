@@ -399,8 +399,7 @@ step. Each piece lives in its own file:
   concept in any language, so two words in different languages can point
   to the same `imagen.id` and share the `img/<id>.png` file without
   downloading it twice.
-- The URL remembers the language: `#/es/palabra/subsanar`,
-  `#/en/palabra/rectify`. Switching language doesn't try to translate the
+- The language lives in `?lang=` or the saved choice, not in the path: `?lang=es#/word/subsanar` and `?lang=en#/word/rectify` open each word in its language. Switching language doesn't try to translate the
   word you were viewing: it goes back to the list, in the new language.
 - Progress ("discovered words"), game correct-answer counts, and custom
   sentences are saved per language (`localStorage`, keys
@@ -427,7 +426,7 @@ None of this touches `assets/js/app.js`: search, routing, progress, and word of
 the day already work for any language that appears in `DICCIONARIOS`.
 
 The above is the short version. The full step-by-step — including the
-mirrored strings in `assets/js/bootstrap-i18n.js`, the `about.js` whitelist
+`data-locales` and `data-title-<code>` attributes of the `prepaint.js` tag, the `about.js` whitelist
 and parallel `data-lang-block` blocks on `about/*` and `404.html`,
 the `languageName_<code>` keys to add in **every** `I18N` block, the
 `traduccion` cross-linking conventions, the rules around RTL and

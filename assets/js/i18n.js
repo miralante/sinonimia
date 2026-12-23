@@ -18,10 +18,10 @@
   var DEFAULT_LOCALE = "en";
   var TITLE_SUFFIX = " | Sinonimia";
 
-  /* Migración única de las claves antiguas (estándar §3, Anexo A). El mismo par de
-     claves está en assets/js/locale-picker-config.js, que carga en las páginas sin motor. */
+  /* One-time migration of the old keys (standard §3, Annex A). The same list is in
+       locale-picker-config.js, for the pages that do not load this engine. */
   try {
-    [["sinonimia-idioma", STORAGE_KEY], ["sinonimia-idioma:accessibility", "sinonimia:accessibility"]]
+    [["sinonimia-idioma", STORAGE_KEY], ["sinonimia:accessibility", "sinonimia:locale:accessibility"], ["sinonimia-idioma:accessibility", "sinonimia:locale:accessibility"]]
       .forEach(function (pair) {
         var old = localStorage.getItem(pair[0]);
         if (old === null) return;
@@ -97,17 +97,38 @@
     return detect();
   }
 
+  /* ?lang= wins over the saved choice, so a choice made on a page opened from a ?lang= link
+     must rewrite that parameter first: otherwise the reload, or the repaint, reads the old
+     language again. A URL without ?lang= is left as it is. */
+  function syncUrlLocale(loc) {
+    try {
+      var url = new URL(window.location.href);
+      if (!url.searchParams.has("lang")) return;
+      url.searchParams.set("lang", loc);
+      window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
+    } catch (e) { /* old browser or odd URL: the parameter stays */ }
+  }
+
+  /* A reader who arrives from a ?lang= link and has never chosen a language keeps that
+     language on the next pages, whose links carry no ?lang=. A saved choice is never
+     overwritten: there the link only decides the page it opens. */
+  function keepLinkLocale() {
+    var fromUrl = urlLocale();
+    if (!fromUrl) return;
+    try {
+      if (SUPPORTED.indexOf(localStorage.getItem(STORAGE_KEY)) === -1) localStorage.setItem(STORAGE_KEY, fromUrl);
+    } catch (e) { /* storage may be off */ }
+  }
+
   /* opts.reload: true always reloads, false never does. Without it, the page reloads
      only when no onChange hook is registered (the static-page behaviour). */
   function setLocale(loc, opts) {
     if (SUPPORTED.indexOf(loc) === -1) return;
     try { localStorage.setItem(STORAGE_KEY, loc); } catch (e) { /* ignore */ }
-    /* A page that repaints in place registers window.LocalePicker.onChange
-       (the app's hash router rewrites the URL and repaints). Reloading there
-       would undo the change: the reload reads the URL — the hash — and not
-       the preference that was just saved, so the reader would come back to
-       the previous language. Static pages without a repaint hook fall back
-       to a reload. */
+    syncUrlLocale(loc);
+    /* A page that repaints in place registers window.LocalePicker.repaint(fn), which
+       installs onChange: it keeps its state, so it must not reload. A page without a
+       repaint hook reloads in the new language. */
     var reload = opts && typeof opts.reload === "boolean"
       ? opts.reload
       : !(window.LocalePicker && typeof window.LocalePicker.onChange === 'function');
@@ -268,6 +289,7 @@
   }
 
   function init() {
+    keepLinkLocale();
     document.documentElement.lang = locale();
     apply(document);
   }
@@ -296,9 +318,3 @@
   /* suite:i18n-core:end */
 
 })();
-
-/* Sinonimia keeps the language in the hash: #/es/… and #/en/word/… */
-window.App.i18n.addResolver(function () {
-  var parts = (location.hash || "").replace(/^#\/?/, "").split("/").filter(Boolean);
-  return parts[0];
-});

@@ -167,7 +167,7 @@
   }
 
   function wordLink(id, displayWord) {
-    var href = "#/" + currentLanguage + "/word/" + id;
+    var href = "#/word/" + id;
     return displayWord ? href + "/" + encodeURIComponent(displayWord) : href;
   }
 
@@ -465,7 +465,7 @@
       translations.forEach(function (translation) {
         var translationLink = document.createElement("a");
         translationLink.className = "detail-translation";
-        translationLink.href = "#/" + translation.language + "/word/" + translation.id;
+        translationLink.href = "?lang=" + translation.language + "#/word/" + translation.id;
         translationLink.textContent = t("viewInOtherLanguage", {
           idioma: t("languageName_" + translation.language),
           word: translation.word,
@@ -666,7 +666,7 @@
   window.App = window.App || {};
   window.App.backStep = function () {
     if (!listView.hidden) return false;
-    location.hash = "#/" + currentLanguage + "/";
+    location.hash = "#/";
     return true;
   };
 
@@ -676,10 +676,9 @@
     }
   }
 
-  // --- Routing: #/<lang>/  and  #/<lang>/word/<id> ---
-  // The "word" / "game" path segments are deliberately NOT translated per
-  // language: they're routing tokens, not user-facing text, so the URL shape
-  // stays identical across languages (#/es/word/x, #/en/word/y).
+  // --- Routing: #/, #/word/<id>, #/game, #/game/<kind> ---
+  // The language is not in the hash: it is ?lang= or the saved choice (the engine).
+  // The "word" / "game" segments are routing tokens, not user-facing text.
   var booted = false;
   // Bumped by every navigation and every async render, so a chunk that arrives
   // late for a page the user already left cannot overwrite the current one.
@@ -728,37 +727,39 @@
     if (!booted) return; // start() routes once the first language is loaded
     viewToken++;
     var parts = (location.hash || "").replace(/^#\/?/, "").split("/").filter(Boolean);
-    var hashLanguage = parts[0];
 
-    if (AVAILABLE_LANGUAGES.indexOf(hashLanguage) === -1) {
-      location.hash = "#/" + currentLanguage + "/";
+    /* Links from before the language moved to ?lang= (#/<lang>/...): open the
+       same screen once, in the new address. The hash carries no language now. */
+    if (AVAILABLE_LANGUAGES.indexOf(parts[0]) !== -1) {
+      location.replace(location.pathname + "?lang=" + parts[0] + "#/" + parts.slice(1).join("/"));
       return;
     }
 
+    // The language is the engine's: ?lang=, then the saved choice, then the browser's.
+    var language = window.App.i18n.locale();
     // Never render a language whose data has not arrived yet: fetch it, then
     // route again (the hash is re-read, so a newer navigation wins).
-    if (!SinonimiaDictionary.isIndexLoaded(hashLanguage)) {
-      SinonimiaDictionary.loadIndex(hashLanguage).then(route, showLoadError);
+    if (!SinonimiaDictionary.isIndexLoaded(language)) {
+      SinonimiaDictionary.loadIndex(language).then(route, showLoadError);
       return;
     }
-
-    if (hashLanguage !== currentLanguage) {
-      syncLanguage(hashLanguage);
+    if (language !== currentLanguage) {
+      syncLanguage(language);
     }
 
-    if (parts[1] === "word" && parts[2]) {
+    if (parts[0] === "word" && parts[1]) {
       var displayWord = "";
-      if (parts[3]) {
-        try { displayWord = decodeURIComponent(parts[3]); } catch (e) { displayWord = ""; }
+      if (parts[2]) {
+        try { displayWord = decodeURIComponent(parts[2]); } catch (e) { displayWord = ""; }
       }
-      renderDetail(parts[2], displayWord);
-    } else if (parts[1] === "game" && (parts[2] === "word" || parts[2] === "palabra")) {
+      renderDetail(parts[1], displayWord);
+    } else if (parts[0] === "game" && (parts[1] === "word" || parts[1] === "palabra")) {
       renderWordGame();
-    } else if (parts[1] === "game" && parts[2] === "frase") {
+    } else if (parts[0] === "game" && parts[1] === "frase") {
       renderSentenceGame();
-    } else if (parts[1] === "game" && parts[2] === "unir") {
+    } else if (parts[0] === "game" && parts[1] === "unir") {
       renderMatchGame();
-    } else if (parts[1] === "game") {
+    } else if (parts[0] === "game") {
       renderGameMenu();
     } else {
       document.title = t("metaTitle");
@@ -815,7 +816,7 @@
   var searchTimer = null;
   searchInput.addEventListener("input", function () {
     if (location.hash.indexOf("/word/") !== -1) {
-      location.hash = "#/" + currentLanguage + "/";
+      location.hash = "#/";
     }
     clearTimeout(searchTimer);
     // Before the first language is loaded there is nothing to list: start()
@@ -833,7 +834,7 @@
       btn.setAttribute("aria-pressed", "true");
       state.topic = btn.getAttribute("data-tema");
       if (location.hash.indexOf("/word/") !== -1) {
-        location.hash = "#/" + currentLanguage + "/";
+        location.hash = "#/";
       }
       renderList();
     });
@@ -843,14 +844,15 @@
     btn.addEventListener("click", function () {
       var language = btn.getAttribute("data-lang");
       if (language === currentLanguage) return;
-      location.hash = "#/" + language + "/";
+      window.App.i18n.setLocale(language);
+      window.LocalePicker.onChange(language); // the repaint hook shows the new language
     });
   });
 
   window.addEventListener("hashchange", route);
-  /* The shared picker stores the language, then calls this hook. Re-route in
-     place: rewrite the hash with replaceState (no hashchange, no extra history
-     entry) so deep links keep the language, and let route() repaint. */
+  /* The shared picker stores the language, then calls this hook. Show the list
+     in the new language: replaceState drops the open word or game without a
+     hashchange and without an extra history entry, and route() repaints. */
   document.addEventListener('DOMContentLoaded', function () {
     if (!window.LocalePicker || typeof window.LocalePicker.repaint !== 'function') return;
     window.LocalePicker.repaint(function (locale) {
@@ -859,14 +861,7 @@
       return;
     }
     if (AVAILABLE_LANGUAGES.indexOf(locale) === -1) return;
-    /* The guard compares against the language in the URL, not against
-       currentLanguage: the internal state only catches up when that
-       language's index has finished loading, so a reader who switches to
-       English and straight back to Spanish would find the second switch
-       ignored (currentLanguage was still "es") and would stay in English. */
-    var parts = (location.hash || "").replace(/^#\/?/, "").split("/").filter(Boolean);
-    if (parts[0] === locale) return;
-    history.replaceState(null, "", "#/" + locale + "/");
+    history.replaceState(null, "", location.pathname + location.search + "#/");
     route();
     });
   });
@@ -972,7 +967,7 @@
   }
 
   function initHero() {
-    document.getElementById("juego-cta").href = "#/" + currentLanguage + "/game";
+    document.getElementById("juego-cta").href = "#/game";
     if (activeDictionary.length === 0) return;
     var wordOfDay = activeDictionary[dayIndex()];
     document.getElementById("hero-word-name").textContent = wordOfDay.word;
@@ -1057,7 +1052,7 @@
     ].forEach(function (option) {
       var card = document.createElement("a");
       card.className = "game-menu-option";
-      card.href = "#/" + currentLanguage + "/game/" + option.href;
+      card.href = "#/game/" + option.href;
 
       var icon = document.createElement("span");
       icon.className = "game-menu-icon";
@@ -1121,7 +1116,7 @@
     showView("game");
     gameView.innerHTML = "";
 
-    gameView.appendChild(createBackLink(t("gameBackToMenu"), "#/" + currentLanguage + "/game"));
+    gameView.appendChild(createBackLink(t("gameBackToMenu"), "#/game"));
 
     var h2 = document.createElement("h2");
     h2.tabIndex = -1;
@@ -1242,7 +1237,7 @@
     showView("game");
     gameView.innerHTML = "";
 
-    gameView.appendChild(createBackLink(t("gameBackToMenu"), "#/" + currentLanguage + "/game"));
+    gameView.appendChild(createBackLink(t("gameBackToMenu"), "#/game"));
 
     var h2 = document.createElement("h2");
     h2.tabIndex = -1;
@@ -1363,7 +1358,7 @@
     showView("game");
     gameView.innerHTML = "";
 
-    gameView.appendChild(createBackLink(t("gameBackToMenu"), "#/" + currentLanguage + "/game"));
+    gameView.appendChild(createBackLink(t("gameBackToMenu"), "#/game"));
 
     var h2 = document.createElement("h2");
     h2.tabIndex = -1;

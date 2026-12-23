@@ -24,11 +24,7 @@ deliberadas en español — pasaron a inglés (`word`, `definition`,
 `assets/js/data.en.js`, `assets/js/app.js` y todas las herramientas de
 `scripts/ingest/pipeline/` que leen o escriben esos campos.
 `scripts/checks/check.js`, `scripts/content/content-status.js` y la documentación se
-actualizaron para coincidir. **Consecuencia conocida**: cualquier enlace
-compartido o indexado antes con la ruta antigua `#/<idioma>/palabra/<id>`
-ya no funciona — no hay redirección de compatibilidad. Si esto importa
-(enlaces externos, indexación), necesita su propio arreglo; se deja
-anotado aquí en vez de asumirlo en silencio.
+actualizaron para coincidir. **Enlaces antiguos**: un enlace con el idioma en el hash (`#/<idioma>/…`) abre la misma pantalla una vez, en la forma `?lang=` (`route()`). Las formas que nunca existieron en el código, como `palabra`, no se traducen.
 
 Estos nombres en español se mantienen deliberadamente:
 
@@ -72,7 +68,7 @@ assets/js/dictionary-data.js    manifiesto de ejecución GENERADO con el ?v= de 
 assets/js/dictionary-loader.js  cargador: SinonimiaDictionary.loadIndex / loadDetail
 scripts/build/build-dictionary-data.js  regenera assets/js/dict.* y assets/js/dictionary-data.js
 assets/js/app.js           router, renderizado y estado de la aplicación
-assets/js/bootstrap-i18n.js textos mínimos para evitar flash de idioma
+assets/js/prepaint.js        idioma antes del primer pintado (estándar de la suite)
 img/<id>.png        pictogramas servidos localmente
 scripts/checks/check.js  validación local y de CI
 ```
@@ -204,7 +200,7 @@ El tamaño de letra, el tema y el alto contraste no se implementan en la app: lo
 pinta el cajón de ajustes compartido (`assets/js/locale-picker.js`, el ⚙️ de la header,
 igual que en las otras 7 de la suite), que escribe `data-a11y-text`,
 `data-theme` y el `font-size` de `<html>` y lo guarda todo en
-`sinonimia:accessibility`. El alto contraste es un tercer tema
+`sinonimia:locale:accessibility`. El alto contraste es un tercer tema
 (`data-theme="contrast"`), no una clase propia: la app no debe añadir botones de
 tamaño ni de contraste junto al engranaje, porque dos caminos al mismo ajuste
 terminan dando dos temas distintos. Las regiones dinámicas (`#results-info`, el
@@ -347,11 +343,12 @@ distintos.
 Las rutas son hash-based y no usan History API:
 
 ```text
-#/<idioma>/
-#/<idioma>/palabra/<id>
-#/<idioma>/game
-#/<idioma>/game/palabra
-#/<idioma>/game/frase
+#/
+#/word/<id>
+#/game
+#/game/word
+#/game/frase
+#/game/unir
 ```
 
 `route()` valida primero el idioma y redirige al idioma inicial si falta o no
