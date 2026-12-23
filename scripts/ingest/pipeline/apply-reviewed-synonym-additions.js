@@ -30,6 +30,11 @@ function normalize(value) {
     .toLowerCase().replace(/\s+/g, ' ').trim();
 }
 
+// Some source files are JavaScript with trailing commas, which JSON.parse rejects.
+function readLiteral(text) {
+  return JSON.parse(vm.runInNewContext(`JSON.stringify(${text})`));
+}
+
 const ctx = {};
 ctx.window = ctx;
 ctx.globalThis = ctx;
@@ -64,9 +69,11 @@ for (const relative of shardFiles) {
 }
 
 for (const decision of selectedDecisions) {
-  if (!decision.entry || !Array.isArray(decision.add) || decision.add.length === 0) {
-    throw new Error(`${lang}: invalid synonym addition decision`);
+  if (!decision.entry || !Array.isArray(decision.add)) {
+    throw new Error(`${lang}: invalid synonym addition decision ${JSON.stringify(decision)}`);
   }
+  // Reviewed, and nothing to add: the decision stays as a record.
+  if (!decision.add.length) continue;
   const anchor = `"id":"${decision.entry}"`;
   const matches = matchesByEntry.get(decision.entry) || [];
   if (matches.length !== 1 && skipNoncanonical) {
@@ -86,7 +93,7 @@ for (const decision of selectedDecisions) {
   const objectStart = original.lastIndexOf('{', currentFirst);
   const objectEnd = findObjectEnd(original, objectStart);
   const objectText = original.slice(objectStart, objectEnd);
-  const parsed = JSON.parse(objectText);
+  const parsed = readLiteral(objectText);
   if (parsed.id !== decision.entry || !Array.isArray(parsed.synonyms)) {
     if (skipNoncanonical) {
       console.log(`${lang}/${decision.entry}: registry only (source object is a patch or example)`);
@@ -97,27 +104,23 @@ for (const decision of selectedDecisions) {
   const before = new Set(parsed.synonyms.map(normalize));
   const accepted = decision.add.filter(word => typeof word === 'string' && word.trim() && !before.has(normalize(word)));
   if (!accepted.length) continue;
+  const merged = [...parsed.synonyms];
+  const seen = new Set(before);
+  for (const word of accepted) {
+    if (seen.has(normalize(word))) continue;
+    merged.push(word);
+    seen.add(normalize(word));
+  }
   const editedObject = replaceAnchoredField(
     objectText,
     anchor,
-    ['"synonyms":'],
-    /"synonyms":\[[^\]]*\]/,
-    current => {
-      const currentSynonyms = JSON.parse(current.slice('"synonyms":'.length));
-      const seen = new Set(currentSynonyms.map(normalize));
-      const merged = [...currentSynonyms];
-      for (const word of accepted) {
-        if (!seen.has(normalize(word))) {
-          merged.push(word);
-          seen.add(normalize(word));
-        }
-      }
-      return '"synonyms":' + JSON.stringify(merged);
-    }
+    ['"synonyms":', 'synonyms:'],
+    /(?:"synonyms"|synonyms):\s*\[(?:[^\]"]|"(?:[^"\\]|\\.)*")*\]/,
+    current => current.slice(0, current.indexOf('[')) + JSON.stringify(merged)
   );
   if (!editedObject) throw new Error(`${lang}/${decision.entry}: could not locate synonyms field`);
   const next = original.slice(0, objectStart) + editedObject + original.slice(objectEnd);
-  edits.set(file, { relative, original: fs.readFileSync(file, 'utf8'), text: next });
+  edits.set(file, { relative, original: matches[0].original, text: next });
   additions += accepted.length;
   console.log(`${lang}/${decision.entry}: ${accepted.join(', ')}`);
 }
