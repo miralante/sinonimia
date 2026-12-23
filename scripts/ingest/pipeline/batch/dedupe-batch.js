@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /*
- * Dedupe a batch file against what's already in js/data.<lang>.js.
+ * Dedupe a batch file against what's already in assets/js/data.<lang>.js.
  *
  * Drops entries whose `id` or `palabra` (case-insensitive) already
  * exists in the dictionary, then (in --apply mode) overwrites the
@@ -15,12 +15,12 @@
  * file. The previous, run-as-default behaviour silently truncated
  * `batch_es_corpus_nuevo.js` to `[]` during a smoke-test, losing
  * 34 in-progress entries' snapshot. The entries themselves survived
- * in js/data.es.js, but the work-in-progress artefact was gone.
+ * in assets/js/data.es.js, but the work-in-progress artefact was gone.
  * The flag protects against that.
  *
  * The language always defaults to "es" for backward compatibility, but
  * MUST be passed explicitly for an EN batch (`en`) — until 2026-09-04
- * this script silently deduped every batch against js/data.es.js
+ * this script silently deduped every batch against assets/js/data.es.js
  * regardless of the batch's actual language, which for an EN batch is
  * close to meaningless: it only "catches" a duplicate when an EN
  * candidate happens to be spelled identically to an unrelated ES
@@ -50,7 +50,7 @@ if (args.includes("--help") || args.includes("-h")) {
     "\n" +
     "Default batch file: scripts/ingest/batches/batch_es_corpus_nuevo.js\n" +
     "Default language: es — pass \"en\" explicitly for an EN batch, or\n" +
-    "dedupe will (mostly meaninglessly) check against js/data.es.js.\n" +
+    "dedupe will (mostly meaninglessly) check against assets/js/data.es.js.\n" +
     "Default mode: dry-run (prints what would be removed, does NOT write).\n" +
     "Pass --apply to overwrite the batch file with the filtered list.\n"
   );
@@ -62,9 +62,9 @@ const lang = positional.find((a) => a === "es" || a === "en") || "es";
 
 const batchPath = positional.find((a) => a !== "es" && a !== "en") ||
   path.join(ROOT, "scripts", "ingest", "batches", "batch_es_corpus_nuevo.js");
-const dataPath = path.join(ROOT, "js", "data." + lang + ".js");
+const dataPath = path.join(ROOT, "assets", "js", "data." + lang + ".js");
 
-const batch = require(batchPath);
+const batch = require(path.resolve(batchPath));
 const src = fs.readFileSync(dataPath, "utf8").replace(/window\.DICCIONARIOS/g, "global.DICCIONARIOS");
 // eslint-disable-next-line no-eval
 eval(src);

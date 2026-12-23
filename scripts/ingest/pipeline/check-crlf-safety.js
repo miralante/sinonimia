@@ -4,7 +4,7 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
-const { findObjectEnd, preserveLineEndings, replaceAnchoredField } = require("./shared/data-source-edit.js");
+const { findObjectEnd, preserveLineEndings, replaceAnchoredField, replaceImage } = require("./shared/data-source-edit.js");
 
 const IMAGE_FIELD_RE = /imagen: \{ id: \d+, alt: "(?:[^"\\]|\\.)*" \},/;
 const CRLF = "\r\n";
@@ -60,6 +60,29 @@ const firstObjectEnd = findObjectEnd(jsonLikeObject, 0);
 assert.equal(jsonLikeObject.slice(firstObjectEnd, firstObjectEnd + 3), ",\r\n");
 assert.equal(jsonLikeObject.slice(firstObjectEnd).includes('"id":"en-2"'), true);
 
+// replaceImage: the two ways an entry is written, with CRLF, a brace in a text and an example that names an image.
+const images = [
+  'DICCIONARIOS.es = [{"id":"es-1","word":"Uno","image":{"id":10,"alt":"con } y \\"comillas\\""},"definition":"a"},{"id":"es-12","image":{"id":20,"alt":"b"}}];',
+  "(()=>{DICCIONARIOS.es.push(",
+  '  { id: "es-3", word: "Tres", image: { id: 30, alt: "c" }, definition: "d" },',
+  '  { id: "es-4", word: "Cuatro" }, { id: "es-5", image: { id: 50, alt: "e" } }',
+  ");})();",
+  "",
+].join(CRLF);
+const readImages = (source) => {
+  const DICCIONARIOS = {};
+  new Function("DICCIONARIOS", source)(DICCIONARIOS);
+  return Object.fromEntries(DICCIONARIOS.es.map((entry) => [entry.id, entry.image && entry.image.id + "|" + entry.image.alt]));
+};
+const before = readImages(images);
+for (const id of ["es-1", "es-12", "es-3"]) {
+  const edited = replaceImage(images, id, 99, 'nuevo "alt" $&');
+  assert.deepEqual(readImages(edited), { ...before, [id]: '99|nuevo "alt" $&' }, `changes only the image of ${id}`);
+  assert.equal((edited.match(/\r\n/g) || []).length, (images.match(/\r\n/g) || []).length);
+}
+assert.equal(replaceImage(images, "missing", 99, "x"), null);
+assert.equal(replaceImage(images, "es-4", 99, "x"), null, "an entry without image never edits the next one");
+
 // Guard dictionary writers against the specific unsafe locator from the
 // incident: searching for a literal newline with indexOf/lastIndexOf.
 const ingestRoot = path.join(__dirname, "..", "..");
@@ -100,14 +123,13 @@ assert.deepEqual(offenders, [], "dictionary writers must use the tested anchored
 
 for (const relative of fieldMutators) {
   const source = fs.readFileSync(path.join(__dirname, relative), "utf8");
-  assert.ok(source.includes("replaceAnchoredField"), `${relative} must use the CRLF-tested field editor`);
+  assert.match(source, /replace(?:AnchoredField|Image)\(/, `${relative} must use a CRLF-tested field editor`);
 }
 
 const lineEndingWriters = [
   "batch/insert-batch-en.js",
   "batch/insert-batch-es.js",
   "batch/inject-batch-translations-all-es.js",
-  "batch/inject-batch-translations.js",
 ];
 for (const relative of lineEndingWriters) {
   const source = fs.readFileSync(path.join(__dirname, relative), "utf8");

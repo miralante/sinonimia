@@ -8,7 +8,7 @@
  *
  * Input: a JSON object { "<en-entry-id>": "<es headword to match>", ... }
  * The ES headword is matched case/accent-insensitively against
- * js/data.es.js palabra fields. On a match, the EN entry's imagen field
+ * assets/js/data.es.js palabra fields. On a match, the EN entry's imagen field
  * is set to the ES entry's current { id, alt } (alt translated to
  * English by the caller isn't required — the ES alt is descriptive
  * enough and this repo doesn't require alt text to be per-language
@@ -19,7 +19,7 @@
 const fs = require("fs");
 const path = require("path");
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
-const { replaceAnchoredField } = require("../shared/data-source-edit.js");
+const { replaceImage } = require("../shared/data-source-edit.js");
 
 const pairsPath = process.argv[2];
 if (!pairsPath) {
@@ -32,27 +32,18 @@ function normalize(s) {
   return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
 }
 function loadDictionary(lang) {
-  const src = fs.readFileSync(path.join(ROOT, "js", `data.${lang}.js`), "utf8").replace(/window\.DICCIONARIOS/g, "global.DICCIONARIOS");
+  const src = fs.readFileSync(path.join(ROOT, "assets", "js", `data.${lang}.js`), "utf8").replace(/window\.DICCIONARIOS/g, "global.DICCIONARIOS");
   // eslint-disable-next-line no-eval
   eval(src);
   return DICCIONARIOS[lang];
 }
-function replaceImagenField(src, entryId, newImagenId, newAlt) {
-  return replaceAnchoredField(
-    src,
-    'id: "' + entryId + '",',
-    ["imagen: {"],
-    /imagen: \{ id: \d+, alt: "(?:[^"\\]|\\.)*" \},/,
-    () => "imagen: { id: " + newImagenId + ", alt: " + JSON.stringify(newAlt) + " },",
-  );
-}
 
 const esDict = loadDictionary("es");
 const enDict = loadDictionary("en");
-const esByPalabra = new Map(esDict.map((e) => [normalize(e.palabra), e]));
+const esByPalabra = new Map(esDict.map((e) => [normalize(e.word), e]));
 const enById = new Map(enDict.map((e) => [e.id, e]));
 
-const enPath = path.join(ROOT, "js", "data.en.js");
+const enPath = path.join(ROOT, "assets", "js", "data.en.js");
 let src = fs.readFileSync(enPath, "utf8");
 
 const applied = [];
@@ -68,17 +59,17 @@ for (const [enId, esWord] of Object.entries(pairs)) {
     notFound.push({ enId, esWord, reason: "no es headword match" });
     continue;
   }
-  if (enEntry.imagen.id === esEntry.imagen.id) {
+  if (enEntry.image.id === esEntry.image.id) {
     notFound.push({ enId, esWord, reason: "already matches" });
     continue;
   }
-  const newSrc = replaceImagenField(src, enId, esEntry.imagen.id, esEntry.imagen.alt);
+  const newSrc = replaceImage(src, enId, esEntry.image.id, esEntry.image.alt);
   if (!newSrc) {
     notFound.push({ enId, esWord, reason: "could not anchor in data file" });
     continue;
   }
   src = newSrc;
-  applied.push({ enId, esWord: esEntry.palabra, imgId: esEntry.imagen.id });
+  applied.push({ enId, esWord: esEntry.word, imgId: esEntry.image.id });
 }
 
 fs.writeFileSync(enPath, src, "utf8");

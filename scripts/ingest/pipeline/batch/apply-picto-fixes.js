@@ -3,7 +3,7 @@
 // Usage: node scripts/ingest/pipeline/batch/apply-picto-fixes.js <es|en> <fixesFile.js> [dataFile.js]
 const fs = require("fs");
 const path = require("path");
-const { replaceAnchoredField } = require("../shared/data-source-edit.js");
+const { replaceImage } = require("../shared/data-source-edit.js");
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
 
 const lang = process.argv[2];
@@ -16,7 +16,7 @@ const fixes = require(path.resolve(fixesPath)); // [{ id, imgId, alt }]
 
 const filePath = process.argv[4]
   ? path.resolve(process.argv[4])
-  : path.join(ROOT, "js", "data." + lang + ".js");
+  : path.join(ROOT, "assets", "js", "data." + lang + ".js");
 let src = fs.readFileSync(filePath, "utf8");
 
 async function downloadImage(id) {
@@ -29,28 +29,10 @@ async function downloadImage(id) {
   return true;
 }
 
-// Matches exactly either `image: { id: <n>, alt: "<escaped text>" },` or
-// `imagen: { id: <n>, alt: "<escaped text>" },` shape
-// every entry uses. Anchored with the sticky flag to match starting right
-// at imgLineStart. Deliberately does NOT search for a trailing "\n" to
-// find the end of the field: this repo's data files use CRLF line endings,
-// and an "\n"-only search returns -1 there, which used to turn a targeted
-// field replace into "keep almost the entire rest of the file" on every
-// call — it inflated js/data.*.js from ~1.1MB to ~540MB in one run before
-// this was caught. A failed anchor now surfaces as a skipped entry, never
-// a silent byte-offset guess.
+// A failed anchor surfaces as a skipped entry, never as a guess.
 (async () => {
   for (const fix of fixes) {
-    const newLine = replaceAnchoredField(
-      src,
-      'id: "' + fix.id + '",',
-      ["image: {", "imagen: {"],
-      /(?:image|imagen): \{ id: \d+, alt: "(?:[^"\\]|\\.)*" \},/,
-      (oldField) => {
-        const fieldName = oldField.slice(0, oldField.indexOf(": "));
-        return fieldName + ": { id: " + fix.imgId + ", alt: " + JSON.stringify(fix.alt) + " },";
-      },
-    );
+    const newLine = replaceImage(src, fix.id, fix.imgId, fix.alt);
     if (newLine === null) {
       console.log("! entry id not found: " + fix.id);
       continue;

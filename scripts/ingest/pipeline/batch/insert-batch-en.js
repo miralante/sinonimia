@@ -12,7 +12,7 @@ const batch = require(process.argv[2] || "../batches/batch_en_corpus_nuevo.js");
 const headerComment = process.argv[3] || "AIVD: contratos / servicios / registro de la propiedad (batch corpus-nuevo)";
 
 function shardPaths() {
-  const jsDir = path.join(ROOT, "js");
+  const jsDir = path.join(ROOT, "assets", "js");
   return fs.readdirSync(jsDir)
     .filter((name) => /^data\.en(?:\.\d+)?\.js$/.test(name))
     .sort((a, b) => {
@@ -67,28 +67,13 @@ function formatContinuation(entries, number) {
   }
 
   const paths = shardPaths();
-  if (!paths.length) throw new Error("No existe js/data.en.js");
+  if (!paths.length) throw new Error("No existe assets/js/data.en.js");
   const lastPath = paths[paths.length - 1];
   const src = fs.readFileSync(lastPath, "utf8");
   const formatted = batch.map(formatEntry).join("\n");
-  const isContinuation = /\.concat\(\[/.test(src);
-  const hasConcatArray = /DICCIONARIOS\.en\s*=\s*DICCIONARIOS\.en\.concat\(\s*\[/.test(src);
-  if (!hasConcatArray) {
-    const newSrc = src.trimEnd() +
-      "\nDICCIONARIOS.en = DICCIONARIOS.en.concat([\n" + formatted + "\n]);\n";
-    if (Buffer.byteLength(newSrc, "utf8") > MAX_SHARD_BYTES) {
-      throw new Error(`El batch supera el límite del shard EN ${lastPath}`);
-    }
-    fs.writeFileSync(lastPath, preserveLineEndings(src, newSrc), "utf8");
-    console.log("Insertadas:", batch.length, "nuevas entradas en", lastPath);
-    console.log("Tamaño:", Buffer.byteLength(src, "utf8"), "->", Buffer.byteLength(newSrc, "utf8"));
-    return;
-  }
-  const closingMarker = isContinuation ? "]);" : "];";
-  const closingIdx = src.lastIndexOf(closingMarker);
-  if (closingIdx < 0) throw new Error(`No se encontró el cierre del shard ${lastPath}`);
-  const before = src.slice(0, closingIdx).replace(/,\s*$/, "");
-  const newSrc = before + ",\n\n  // --- " + headerComment + " ---\n" + formatted + (isContinuation ? "\n]);\n" : "\n];\n");
+  // The file ends with corrections, so the entries go in a statement of their own at the end.
+  const newSrc = src.trimEnd() + "\n  // --- " + headerComment + " ---\n" +
+    ";DICCIONARIOS.en = DICCIONARIOS.en.concat([\n" + formatted + "\n]);\n";
   const targetBytes = Buffer.byteLength(newSrc, "utf8");
 
   if (targetBytes <= MAX_SHARD_BYTES) {
@@ -99,7 +84,7 @@ function formatContinuation(entries, number) {
   }
 
   const nextNumber = lastPath.endsWith("data.en.js") ? 2 : Number(lastPath.match(/\.(\d+)\.js$/)[1]) + 1;
-  const nextPath = path.join(ROOT, "js", `data.en.${nextNumber}.js`);
+  const nextPath = path.join(ROOT, "assets", "js", `data.en.${nextNumber}.js`);
   const continuation = formatContinuation(batch, nextNumber);
   if (Buffer.byteLength(continuation, "utf8") > MAX_SHARD_BYTES) throw new Error("El batch completo supera el límite de un shard EN");
   fs.writeFileSync(nextPath, continuation);

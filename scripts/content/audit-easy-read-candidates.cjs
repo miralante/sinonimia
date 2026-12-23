@@ -7,8 +7,8 @@ const progress = read('scripts/content/easy-read-progress.json');
 const candidates = read('scripts/content/easy-read-next-candidates.json');
 const reviewed = new Set(progress.batches.filter(b=>b.language==='es').flatMap(b=>b.ids));
 const active = new Map();
-for (const file of fs.readdirSync(path.join(root,'js')).filter(f=>/^dict\.es\.idx\.\d+\.js$/.test(f))) {
-  vm.runInNewContext(fs.readFileSync(path.join(root,'js',file),'utf8'), {
+for (const file of fs.readdirSync(path.join(root, 'assets', 'js')).filter(f=>/^dict\.es\.idx\.\d+\.js$/.test(f))) {
+  vm.runInNewContext(fs.readFileSync(path.join(root, 'assets', 'js',file),'utf8'), {
     SinonimiaDictionary:{defineIndex:(lang, shard, rows)=>rows.forEach(row=>active.set(row[0],row))}
   });
 }

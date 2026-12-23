@@ -37,7 +37,7 @@ const fs = require("fs");
 const path = require("path");
 
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
-const { replaceAnchoredField } = require("../shared/data-source-edit.js");
+const { replaceImage } = require("../shared/data-source-edit.js");
 const ONE_OFF_DIR = path.join(__dirname, "..", "..", "wip");
 const STATE_PATH = path.join(ONE_OFF_DIR, "resustitucion-state.json");
 const REVIEW_PATH = path.join(ONE_OFF_DIR, "picto-review.md");
@@ -83,7 +83,7 @@ function saveState(state) {
 }
 
 function loadDictionary(lang) {
-  const dataPath = path.join(ROOT, "js", `data.${lang}.js`);
+  const dataPath = path.join(ROOT, "assets", "js", `data.${lang}.js`);
   const src = fs.readFileSync(dataPath, "utf8").replace(/window\.DICCIONARIOS/g, "global.DICCIONARIOS");
   // eslint-disable-next-line no-eval
   eval(src);
@@ -181,7 +181,7 @@ function normalize(s) {
 // hit found (any bank) so the review file has something to point at even on
 // failure.
 async function findCandidate(entry, locale, excludeId) {
-  const terms = [entry.palabra, ...(entry.sinonimos || []).slice(0, 2)];
+  const terms = [entry.word, ...(entry.synonyms || []).slice(0, 2)];
   let openSymbolsHit = null;
   for (const term of terms) {
     try {
@@ -208,33 +208,14 @@ async function findCandidate(entry, locale, excludeId) {
   return { auto: null, term: null, openSymbolsHit };
 }
 
-// Matches exactly the `imagen: { id: <n>, alt: "<escaped text>" },` shape
-// every entry in js/data.<lang>.js uses (verified against both files: 100%
-// single-line, no exceptions). Anchored with the sticky flag so it only
-// matches starting exactly at imgStart — never searches for a trailing
-// "\n" to find the end of the field, because this repo's data files use
-// CRLF line endings and an "\n"-only search silently returns -1 there,
-// which previously turned a targeted field replace into "keep almost the
-// entire rest of the file" on every single call (see incident note in
-// STATUS.md / commit history: it inflated js/data.*.js from ~1.1MB to
-// ~540MB in one run). Returning null on no-match is deliberate: a failed
-// anchor must surface as a per-entry error, never silently fall back to a
-// byte-offset guess.
-function replaceImagenField(src, entryId, newImagenId, newAlt) {
-  return replaceAnchoredField(
-    src,
-    'id: "' + entryId + '",',
-    ["imagen: {"],
-    /imagen: \{ id: \d+, alt: "(?:[^"\\]|\\.)*" \},/,
-    () => "imagen: { id: " + newImagenId + ", alt: " + JSON.stringify(newAlt) + " },",
-  );
-}
+// replaceImage returns null on no match on purpose: a failed anchor must surface as a
+// per-entry error, never fall back to a guess.
 
 async function processLang(lang, state) {
   const dictionary = loadDictionary(lang);
   const byId = {};
   dictionary.forEach((e) => {
-    (byId[e.imagen.id] = byId[e.imagen.id] || []).push(e);
+    (byId[e.image.id] = byId[e.image.id] || []).push(e);
   });
   const targets = [];
   Object.values(byId).forEach((entries) => {
@@ -255,19 +236,19 @@ async function processLang(lang, state) {
     `[${lang}] ${targets.length} entries share a pictogram with >= ${MIN_SHARED} others; ${pending.length} to process this run${dryRun ? " (DRY RUN — no writes)" : ""}.`
   );
 
-  const dataPath = path.join(ROOT, "js", `data.${lang}.js`);
+  const dataPath = path.join(ROOT, "assets", "js", `data.${lang}.js`);
   let src = fs.readFileSync(dataPath, "utf8");
   let applied = 0;
   let processed = 0;
 
   async function handleOne(entry) {
     try {
-      const result = await findCandidate(entry, lang, entry.imagen.id);
+      const result = await findCandidate(entry, lang, entry.image.id);
       if (result.auto) {
-        const alt = buildAlt(result.auto.keywords) || entry.imagen.alt;
+        const alt = buildAlt(result.auto.keywords) || entry.image.alt;
         if (dryRun) {
           applied++;
-          console.log(`[${lang}] DRY: ${entry.id} (${entry.palabra}) ${entry.imagen.id} -> ${result.auto.id} "${alt}" (matched "${result.term}")`);
+          console.log(`[${lang}] DRY: ${entry.id} (${entry.word}) ${entry.image.id} -> ${result.auto.id} "${alt}" (matched "${result.term}")`);
           return; // don't touch state — a real run should still process this entry
         }
         const ok = await downloadImage(result.auto.id);
@@ -275,7 +256,7 @@ async function processLang(lang, state) {
           state[entry.id] = { status: "error", message: "image download failed for " + result.auto.id, at: new Date().toISOString() };
           return;
         }
-        const newSrc = replaceImagenField(src, entry.id, result.auto.id, alt);
+        const newSrc = replaceImage(src, entry.id, result.auto.id, alt);
         if (!newSrc) {
           state[entry.id] = { status: "error", message: "could not locate entry in data file", at: new Date().toISOString() };
           return;
@@ -284,19 +265,19 @@ async function processLang(lang, state) {
         applied++;
         state[entry.id] = {
           status: "applied",
-          oldImagenId: entry.imagen.id,
+          oldImagenId: entry.image.id,
           newImagenId: result.auto.id,
           matchedTerm: result.term,
           at: new Date().toISOString(),
         };
       } else if (dryRun) {
-        console.log(`[${lang}] DRY: ${entry.id} (${entry.palabra}) — no qualifying candidate${result.openSymbolsHit ? " (OpenSymbols has: " + result.openSymbolsHit.name + ")" : ""}`);
+        console.log(`[${lang}] DRY: ${entry.id} (${entry.word}) — no qualifying candidate${result.openSymbolsHit ? " (OpenSymbols has: " + result.openSymbolsHit.name + ")" : ""}`);
       } else {
         state[entry.id] = {
           status: "reviewed",
-          palabra: entry.palabra,
-          imagenId: entry.imagen.id,
-          sharedCount: byId[entry.imagen.id].length,
+          palabra: entry.word,
+          imagenId: entry.image.id,
+          sharedCount: byId[entry.image.id].length,
           openSymbolsHit: result.openSymbolsHit,
           at: new Date().toISOString(),
         };

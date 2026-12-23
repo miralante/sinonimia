@@ -6,7 +6,7 @@
  * scripts/ingest/README.md: "you can delete them freely after a batch
  * lands in the data files"), but nothing enforced that, so it has
  * accumulated hundreds of files and nobody can tell at a glance which
- * ones already landed in js/data.<lang>.js, which are half-landed
+ * ones already landed in assets/js/data.<lang>.js, which are half-landed
  * (dedupe/insert ran partway, or the batch was edited after landing),
  * and which were never run through the pipeline at all.
  *
@@ -26,7 +26,7 @@ const BATCHES_DIR = path.join(__dirname, "..", "..", "batches");
 const detailed = process.argv.includes("--detalle") || process.argv.includes("--detail");
 
 function loadDictionary(lang) {
-  const dataPath = path.join(ROOT, "js", `data.${lang}.js`);
+  const dataPath = path.join(ROOT, "assets", "js", `data.${lang}.js`);
   const src = fs.readFileSync(dataPath, "utf8").replace(/window\.DICCIONARIOS/g, "global.DICCIONARIOS");
   // eslint-disable-next-line no-eval
   eval(src);

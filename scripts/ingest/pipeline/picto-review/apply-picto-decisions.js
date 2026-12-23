@@ -26,7 +26,7 @@
 const fs = require("fs");
 const path = require("path");
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
-const { replaceAnchoredField } = require("../shared/data-source-edit.js");
+const { replaceImage } = require("../shared/data-source-edit.js");
 
 const lang = process.argv[2];
 const decisionsPath = process.argv[3];
@@ -42,7 +42,7 @@ function normalize(s) {
 }
 
 function loadDictionary(l) {
-  const src = fs.readFileSync(path.join(ROOT, "js", `data.${l}.js`), "utf8").replace(/window\.DICCIONARIOS/g, "global.DICCIONARIOS");
+  const src = fs.readFileSync(path.join(ROOT, "assets", "js", `data.${l}.js`), "utf8").replace(/window\.DICCIONARIOS/g, "global.DICCIONARIOS");
   // eslint-disable-next-line no-eval
   eval(src);
   return DICCIONARIOS[l];
@@ -67,15 +67,6 @@ async function downloadImage(id) {
   return true;
 }
 
-function replaceImagenField(src, entryId, newImagenId, newAlt) {
-  return replaceAnchoredField(
-    src,
-    'id: "' + entryId + '",',
-    ["imagen: {"],
-    /imagen: \{ id: \d+, alt: "(?:[^"\\]|\\.)*" \},/,
-    () => "imagen: { id: " + newImagenId + ", alt: " + JSON.stringify(newAlt) + " },",
-  );
-}
 
 function buildAlt(keywords) {
   const text = keywords.slice(0, 3).join(", ");
@@ -86,9 +77,9 @@ function buildAlt(keywords) {
   const dictionary = loadDictionary(lang);
   const byId = new Map(dictionary.map((e) => [e.id, e]));
   const useCount = new Map();
-  dictionary.forEach((e) => useCount.set(e.imagen.id, (useCount.get(e.imagen.id) || 0) + 1));
+  dictionary.forEach((e) => useCount.set(e.image.id, (useCount.get(e.image.id) || 0) + 1));
 
-  const dataPath = path.join(ROOT, "js", `data.${lang}.js`);
+  const dataPath = path.join(ROOT, "assets", "js", `data.${lang}.js`);
   let src = fs.readFileSync(dataPath, "utf8");
 
   const results = { applied: [], notFound: [], skippedOverused: [] };
@@ -111,7 +102,7 @@ function buildAlt(keywords) {
       }
       const normTerm = normalize(term);
       const exactTagMatch = list.filter(
-        (r) => !r.schematic && r.id !== entry.imagen.id && r.keywords.some((kw) => normalize(kw) === normTerm)
+        (r) => !r.schematic && r.id !== entry.image.id && r.keywords.some((kw) => normalize(kw) === normTerm)
       );
       const usable = exactTagMatch.filter((r) => (useCount.get(r.id) || 0) < MIN_SHARED);
       if (usable.length > 0) {
@@ -123,26 +114,26 @@ function buildAlt(keywords) {
     }
     if (!picked) {
       if (overusedCandidates.length > 0) {
-        results.skippedOverused.push({ id: entryId, palabra: entry.palabra, candidates: [...new Set(overusedCandidates)] });
+        results.skippedOverused.push({ id: entryId, palabra: entry.word, candidates: [...new Set(overusedCandidates)] });
       } else {
-        results.notFound.push({ id: entryId, palabra: entry.palabra, triedTerms: terms });
+        results.notFound.push({ id: entryId, palabra: entry.word, triedTerms: terms });
       }
       continue;
     }
     const ok = await downloadImage(picked.id);
     if (!ok) {
-      results.notFound.push({ id: entryId, palabra: entry.palabra, reason: "download failed for " + picked.id });
+      results.notFound.push({ id: entryId, palabra: entry.word, reason: "download failed for " + picked.id });
       continue;
     }
-    const alt = buildAlt(picked.keywords) || entry.imagen.alt;
-    const newSrc = replaceImagenField(src, entryId, picked.id, alt);
+    const alt = buildAlt(picked.keywords) || entry.image.alt;
+    const newSrc = replaceImage(src, entryId, picked.id, alt);
     if (!newSrc) {
-      results.notFound.push({ id: entryId, palabra: entry.palabra, reason: "could not anchor entry in data file" });
+      results.notFound.push({ id: entryId, palabra: entry.word, reason: "could not anchor entry in data file" });
       continue;
     }
     src = newSrc;
     useCount.set(picked.id, (useCount.get(picked.id) || 0) + 1);
-    results.applied.push({ id: entryId, palabra: entry.palabra, oldImagenId: entry.imagen.id, newImagenId: picked.id, term: pickedTerm, alt });
+    results.applied.push({ id: entryId, palabra: entry.word, oldImagenId: entry.image.id, newImagenId: picked.id, term: pickedTerm, alt });
   }
 
   fs.writeFileSync(dataPath, src, "utf8");

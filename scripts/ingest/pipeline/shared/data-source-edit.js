@@ -66,4 +66,21 @@ function findObjectEnd(source, start) {
   throw new Error("Unbalanced entry object");
 }
 
-module.exports = { findObjectEnd, preserveLineEndings, replaceAnchoredField };
+/**
+ * Change the image of one entry, written as compact JSON or as JavaScript.
+ * Returns null when the entry or its image is not found, never a guess.
+ */
+function replaceImage(source, entryId, imageId, alt) {
+  const id = JSON.stringify(entryId).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const anchor = new RegExp("\\{\\s*(?:id|\"id\")\\s*:\\s*" + id + "\\s*,").exec(source);
+  if (!anchor) return null;
+  const end = findObjectEnd(source, anchor.index);
+  const entry = source.slice(anchor.index, end);
+  const field = /([{,]\s*)(image|"image")(\s*:\s*)\{\s*(?:id|"id")\s*:\s*\d+\s*,\s*(?:alt|"alt")\s*:\s*"(?:[^"\\]|\\.)*"\s*,?\s*\}/;
+  if (!field.test(entry)) return null;
+  const image = JSON.stringify({ id: Number(imageId), alt });
+  const edited = entry.replace(field, (match, before, name, colon) => before + name + colon + image);
+  return source.slice(0, anchor.index) + edited + source.slice(end);
+}
+
+module.exports = { findObjectEnd, preserveLineEndings, replaceAnchoredField, replaceImage };

@@ -29,7 +29,7 @@ function normalize(s) {
   return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
 }
 function loadDictionary(l) {
-  const src = fs.readFileSync(path.join(ROOT, "js", `data.${l}.js`), "utf8").replace(/window\.DICCIONARIOS/g, "global.DICCIONARIOS");
+  const src = fs.readFileSync(path.join(ROOT, "assets", "js", `data.${l}.js`), "utf8").replace(/window\.DICCIONARIOS/g, "global.DICCIONARIOS");
   // eslint-disable-next-line no-eval
   eval(src);
   return DICCIONARIOS[l];
@@ -47,7 +47,7 @@ async function searchArasaac(term, locale) {
   const dictionary = loadDictionary(lang);
   const byId = new Map(dictionary.map((e) => [e.id, e]));
   const useCount = new Map();
-  dictionary.forEach((e) => useCount.set(e.imagen.id, (useCount.get(e.imagen.id) || 0) + 1));
+  dictionary.forEach((e) => useCount.set(e.image.id, (useCount.get(e.image.id) || 0) + 1));
 
   for (const [entryId, terms] of Object.entries(decisions)) {
     const entry = byId.get(entryId);
@@ -65,16 +65,16 @@ async function searchArasaac(term, locale) {
       }
       const normTerm = normalize(term);
       const matches = list.filter(
-        (r) => !r.schematic && r.id !== entry.imagen.id && r.keywords.some((kw) => normalize(kw) === normTerm)
+        (r) => !r.schematic && r.id !== entry.image.id && r.keywords.some((kw) => normalize(kw) === normTerm)
       );
       for (const m of matches) {
         foundForEntry.push({ term, id: m.id, keywords: m.keywords, overused: (useCount.get(m.id) || 0) >= MIN_SHARED });
       }
     }
     if (foundForEntry.length === 0) {
-      console.log(`${entryId} | "${entry.palabra}" (${entry.definicion.slice(0, 70)}) | NO EXACT-TAG CANDIDATE`);
+      console.log(`${entryId} | "${entry.word}" (${entry.definition.slice(0, 70)}) | NO EXACT-TAG CANDIDATE`);
     } else {
-      console.log(`${entryId} | "${entry.palabra}" (${entry.definicion.slice(0, 70)})`);
+      console.log(`${entryId} | "${entry.word}" (${entry.definition.slice(0, 70)})`);
       const seen = new Set();
       for (const c of foundForEntry) {
         if (seen.has(c.id)) continue;

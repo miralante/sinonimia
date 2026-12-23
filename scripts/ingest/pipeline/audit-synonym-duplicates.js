@@ -21,8 +21,8 @@ const runtime = { SinonimiaDictionary: { defineIndex(language, number, rows) {
 } } };
 runtime.globalThis = runtime;
 vm.createContext(runtime);
-vm.runInContext(fs.readFileSync(path.resolve('js/dictionary-data.js'), 'utf8'), runtime,
-  { filename: 'js/dictionary-data.js' });
+vm.runInContext(fs.readFileSync(path.resolve('assets/js/dictionary-data.js'), 'utf8'), runtime,
+  { filename: 'assets/js/dictionary-data.js' });
 for (const shard of runtime.SINONIMIA_DICTIONARY_DATA.languages[lang].index) {
   vm.runInContext(fs.readFileSync(path.resolve(shard.file), 'utf8'), runtime, { filename: shard.file });
 }

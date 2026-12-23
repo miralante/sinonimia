@@ -13,10 +13,9 @@ const ROOT = path.join(__dirname, "..", "..", "..", "..");
 const { loadProperNounSet, isProperNoun } = require("../shared/proper-noun-check.js");
 const batch = require(process.argv[2] || "../batches/batch_es_corpus_nuevo.js");
 const headerComment = process.argv[3] || "AIVD: contratos / servicios / registro de la propiedad (batch corpus-nuevo)";
-const mainDataPath = path.join(ROOT, "js", "data.es.js");
-const shardDataPath = path.join(ROOT, "js", "data.es.2.js");
+const mainDataPath = path.join(ROOT, "assets", "js", "data.es.js");
+const shardDataPath = path.join(ROOT, "assets", "js", "data.es.2.js");
 const dataPath = fs.existsSync(shardDataPath) ? shardDataPath : mainDataPath;
-const usingShard = dataPath === shardDataPath;
 
 let src = fs.readFileSync(dataPath, "utf8");
 
@@ -62,26 +61,9 @@ function formatEntry(b) {
 
   const formatted = batch.map(formatEntry).join("\n");
 
-  // Some continuation shards end with correction IIFEs rather than the
-  // original concat array. In that case, append a separate concat statement
-  // instead of treating a `]);` inside a correction as the array's end.
-  const hasConcatArray = /DICCIONARIOS\.es\s*=\s*DICCIONARIOS\.es\.concat\(\s*\[/.test(src);
-  if (usingShard && !hasConcatArray) {
-    const newSrc = src.trimEnd() +
-      "\nDICCIONARIOS.es = DICCIONARIOS.es.concat([\n" + formatted + "\n]);\n";
-    fs.writeFileSync(dataPath, preserveLineEndings(src, newSrc), "utf8");
-    console.log("Insertadas:", batch.length, "nuevas entradas en", dataPath);
-    console.log("Tamaño:", src.length, "->", newSrc.length);
-    return;
-  }
-
-  const closingIdx = usingShard ? src.lastIndexOf("]);") : src.lastIndexOf("];");
-  if (closingIdx < 0) throw new Error("No se encontró el cierre del diccionario activo");
-  const before = src.slice(0, closingIdx).replace(/,\s*$/, "");
-  const newSrc = usingShard
-    ? before + ",\n" + formatted + "\n]);\n"
-    : before + ",\n\n" + "  // --- " + headerComment + " ---\n" + formatted + "\n];\n";
-
+  // The file ends with corrections, so the entries go in a statement of their own at the end.
+  const newSrc = src.trimEnd() + "\n  // --- " + headerComment + " ---\n" +
+    ";DICCIONARIOS.es = DICCIONARIOS.es.concat([\n" + formatted + "\n]);\n";
   fs.writeFileSync(dataPath, preserveLineEndings(src, newSrc), "utf8");
   console.log("Insertadas:", batch.length, "nuevas entradas en", dataPath);
   console.log("Tamaño:", src.length, "->", newSrc.length);

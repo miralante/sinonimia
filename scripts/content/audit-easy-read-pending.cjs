@@ -8,8 +8,8 @@ const reviewed = new Set(progress.batches.filter(b => b.language === 'es').flatM
 const drafts = JSON.parse(read('scripts/content/easy-read-next-candidates.json')).entries;
 const excluded = new Set(JSON.parse(read('scripts/ingest/pipeline/decisions/editorial-exclusions-es.json')).map(e => e.id));
 const active = new Set();
-for (const file of fs.readdirSync(path.join(root, 'js')).filter(f => /^dict\.es\.idx\.\d+\.js$/.test(f))) {
-  vm.runInNewContext(read('js/' + file), {
+for (const file of fs.readdirSync(path.join(root, 'assets', 'js')).filter(f => /^dict\.es\.idx\.\d+\.js$/.test(f))) {
+  vm.runInNewContext(read('assets/js/' + file), {
     SinonimiaDictionary: {defineIndex: (lang, shard, rows) => rows.forEach(row => active.add(row[0]))}
   });
 }

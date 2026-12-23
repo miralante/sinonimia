@@ -90,7 +90,7 @@ const ctx={SinonimiaDictionary:{defineIndex(language,number,rows){
   (this.rows[language] ||= []).push(...rows);
 },rows:{}}};
 ctx.globalThis=ctx; vm.createContext(ctx);
-vm.runInContext(fs.readFileSync('js/dictionary-data.js','utf8'),ctx);
+vm.runInContext(fs.readFileSync('assets/js/dictionary-data.js','utf8'),ctx);
 for(const lang of ['es','en']) for(const shard of ctx.SINONIMIA_DICTIONARY_DATA.languages[lang].index){
   vm.runInContext(fs.readFileSync(path.resolve(shard.file),'utf8'),ctx,{filename:shard.file});
 }

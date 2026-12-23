@@ -18,7 +18,7 @@
  * shot first (exact, non-schematic, non-overused keyword-tag match on
  * palabra or a sinonimo, no hand-guessed extra terms) in case anything
  * changed, then falls back to the entry's `situacion` category default
- * from ../../../category-pictogram-defaults.js — always using the
+ * from scripts/content/category-pictogram-defaults.js — always using the
  * default's OWN alt text, never the old entry's (a second bug caught in
  * the same dry test: carrying over the old alt described an image that
  * was no longer there).
@@ -28,8 +28,8 @@
 const fs = require("fs");
 const path = require("path");
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
-const { replaceAnchoredField } = require("../shared/data-source-edit.js");
-const CATEGORY_DEFAULTS = require(path.join(ROOT, "scripts", "category-pictogram-defaults.js"));
+const { replaceImage } = require("../shared/data-source-edit.js");
+const CATEGORY_DEFAULTS = require(path.join(ROOT, "scripts", "content", "category-pictogram-defaults.js"));
 const STATE_PATH = path.join(__dirname, "..", "..", "wip", "resustitucion-state.json");
 const MIN_SHARED = 3;
 
@@ -45,7 +45,7 @@ function normalize(s) {
   return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
 }
 function loadDictionary(l) {
-  const src = fs.readFileSync(path.join(ROOT, "js", `data.${l}.js`), "utf8").replace(/window\.DICCIONARIOS/g, "global.DICCIONARIOS");
+  const src = fs.readFileSync(path.join(ROOT, "assets", "js", `data.${l}.js`), "utf8").replace(/window\.DICCIONARIOS/g, "global.DICCIONARIOS");
   // eslint-disable-next-line no-eval
   eval(src);
   return DICCIONARIOS[l];
@@ -71,21 +71,12 @@ function buildAlt(keywords) {
   const text = keywords.slice(0, 3).join(", ");
   return text ? text.charAt(0).toUpperCase() + text.slice(1) : null;
 }
-function replaceImagenField(src, entryId, newImagenId, newAlt) {
-  return replaceAnchoredField(
-    src,
-    'id: "' + entryId + '",',
-    ["imagen: {"],
-    /imagen: \{ id: \d+, alt: "(?:[^"\\]|\\.)*" \},/,
-    () => "imagen: { id: " + newImagenId + ", alt: " + JSON.stringify(newAlt) + " },",
-  );
-}
 
 (async () => {
   const dictionary = loadDictionary(lang);
   const byId = new Map(dictionary.map((e) => [e.id, e]));
   const useCount = new Map();
-  dictionary.forEach((e) => useCount.set(e.imagen.id, (useCount.get(e.imagen.id) || 0) + 1));
+  dictionary.forEach((e) => useCount.set(e.image.id, (useCount.get(e.image.id) || 0) + 1));
 
   // Targets: ONLY entries hand-confirmed empty (see file header). Anything
   // merely "shares an id with >= MIN_SHARED others" but never reviewed is
@@ -96,7 +87,7 @@ function replaceImagenField(src, entryId, newImagenId, newAlt) {
   console.log(`[${lang}] ${targets.length} entries hand-confirmed to have no viable specific pictogram.`);
   const work = targets.slice(0, LIMIT);
 
-  const dataPath = path.join(ROOT, "js", `data.${lang}.js`);
+  const dataPath = path.join(ROOT, "assets", "js", `data.${lang}.js`);
   let src = fs.readFileSync(dataPath, "utf8");
   let specific = 0;
   let defaulted = 0;
@@ -105,7 +96,7 @@ function replaceImagenField(src, entryId, newImagenId, newAlt) {
 
   let alreadyCorrect = 0;
   for (const entry of work) {
-    const terms = [entry.palabra, ...(entry.sinonimos || [])];
+    const terms = [entry.word, ...(entry.synonyms || [])];
     let picked = null;
     let selfMatch = false;
     for (const term of terms) {
@@ -122,11 +113,11 @@ function replaceImagenField(src, entryId, newImagenId, newAlt) {
       // silently downgraded several already-correct entries — see
       // fix_*_regression_audit1.js). Only exclude other overused ids.
       const usable = list.filter(
-        (r) => !r.schematic && (r.id === entry.imagen.id || (useCount.get(r.id) || 0) < MIN_SHARED) && r.keywords.some((kw) => normalize(kw) === normTerm)
+        (r) => !r.schematic && (r.id === entry.image.id || (useCount.get(r.id) || 0) < MIN_SHARED) && r.keywords.some((kw) => normalize(kw) === normTerm)
       );
       if (usable.length > 0) {
         picked = usable[0];
-        selfMatch = picked.id === entry.imagen.id;
+        selfMatch = picked.id === entry.image.id;
         break;
       }
     }
@@ -136,8 +127,8 @@ function replaceImagenField(src, entryId, newImagenId, newAlt) {
     } else if (picked) {
       const ok = await downloadImage(picked.id);
       if (ok) {
-        const alt = buildAlt(picked.keywords) || entry.imagen.alt;
-        const newSrc = replaceImagenField(src, entry.id, picked.id, alt);
+        const alt = buildAlt(picked.keywords) || entry.image.alt;
+        const newSrc = replaceImage(src, entry.id, picked.id, alt);
         if (newSrc) {
           src = newSrc;
           useCount.set(picked.id, (useCount.get(picked.id) || 0) + 1);
@@ -148,10 +139,10 @@ function replaceImagenField(src, entryId, newImagenId, newAlt) {
       const fallback = CATEGORY_DEFAULTS[entry.situacion];
       if (!fallback) {
         skippedNoDefault++;
-      } else if (entry.imagen.id !== fallback.id) {
+      } else if (entry.image.id !== fallback.id) {
         const ok = await downloadImage(fallback.id);
         if (ok) {
-          const newSrc = replaceImagenField(src, entry.id, fallback.id, fallback.alt);
+          const newSrc = replaceImage(src, entry.id, fallback.id, fallback.alt);
           if (newSrc) {
             src = newSrc;
             useCount.set(fallback.id, (useCount.get(fallback.id) || 0) + 1);

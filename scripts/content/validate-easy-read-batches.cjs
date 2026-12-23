@@ -4,8 +4,8 @@ const group=Number(process.argv[2]),lang=process.argv[3]||'es';
 if(!Number.isInteger(group)||!['es','en'].includes(lang))throw Error('Usage: group language');
 const log=JSON.parse(fs.readFileSync('scripts/content/easy-read-progress.json','utf8'));
 const seen=new Set(log.batches.filter(b=>b.language===lang).flatMap(b=>b.ids)),index=new Map();
-for(const f of fs.readdirSync('js').filter(x=>x.startsWith('dict.'+lang+'.idx.')&&x.endsWith('.js'))) {
-  vm.runInNewContext(fs.readFileSync('js/'+f,'utf8'),{SinonimiaDictionary:{defineIndex:(l,s,rows)=>rows.forEach(r=>index.set(r[0],r))}});
+for(const f of fs.readdirSync('assets/js').filter(x=>x.startsWith('dict.'+lang+'.idx.')&&x.endsWith('.js'))) {
+  vm.runInNewContext(fs.readFileSync('assets/js/'+f,'utf8'),{SinonimiaDictionary:{defineIndex:(l,s,rows)=>rows.forEach(r=>index.set(r[0],r))}});
 }
 let errors=[];
 for(const n of [group*2-1,group*2]) {

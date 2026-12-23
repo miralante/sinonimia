@@ -35,7 +35,7 @@ const STOPWORDS = new Set([
 ]);
 
 function loadDictionary(lang) {
-  const dataPath = path.join(ROOT, "js", `data.${lang}.js`);
+  const dataPath = path.join(ROOT, "assets", "js", `data.${lang}.js`);
   const src = fs.readFileSync(dataPath, "utf8").replace(/window\.DICCIONARIOS/g, "global.DICCIONARIOS");
   // eslint-disable-next-line no-eval
   eval(src);
@@ -63,7 +63,7 @@ async function searchArasaac(term, locale) {
 }
 
 async function gatherCandidates(entry, locale) {
-  const terms = [entry.palabra, ...(entry.sinonimos || []), ...significantWords(entry.palabra)];
+  const terms = [entry.word, ...(entry.synonyms || []), ...significantWords(entry.word)];
   const seen = new Map(); // id -> {..., matchedVia}
   for (const term of terms) {
     if (seen.size >= MAX_CANDIDATES) break;
@@ -74,7 +74,7 @@ async function gatherCandidates(entry, locale) {
       continue;
     }
     for (const r of results) {
-      if (r.id === entry.imagen.id) continue;
+      if (r.id === entry.image.id) continue;
       if (!seen.has(r.id)) seen.set(r.id, { ...r, matchedVia: term });
       if (seen.size >= MAX_CANDIDATES) break;
     }
@@ -106,11 +106,11 @@ async function gatherCandidates(entry, locale) {
     results.push({
       entryId: t.entryId,
       lang: t.lang,
-      palabra: t.entry.palabra,
-      definicion: t.entry.definicion,
-      sinonimos: t.entry.sinonimos,
+      palabra: t.entry.word,
+      definicion: t.entry.definition,
+      sinonimos: t.entry.synonyms,
       situacion: t.entry.situacion,
-      currentImagenId: t.entry.imagen.id,
+      currentImagenId: t.entry.image.id,
       sharedCount: t.sharedCount,
       candidates,
     });

@@ -7,8 +7,8 @@ const progress = read('scripts/content/easy-read-progress.json');
 const batches = progress.batches.filter(b=>b.language==='es');
 const reviewed = new Set(batches.flatMap(b=>b.ids));
 const active = new Map();
-for (const file of fs.readdirSync(path.join(root,'js')).filter(f=>/^dict\.es\.idx\.\d+\.js$/.test(f))) {
-  vm.runInNewContext(fs.readFileSync(path.join(root,'js',file),'utf8'), {
+for (const file of fs.readdirSync(path.join(root, 'assets', 'js')).filter(f=>/^dict\.es\.idx\.\d+\.js$/.test(f))) {
+  vm.runInNewContext(fs.readFileSync(path.join(root, 'assets', 'js',file),'utf8'), {
     SinonimiaDictionary:{defineIndex:(lang, shard, rows)=>rows.forEach(row=>active.set(row[0],row))}
   });
 }
@@ -39,8 +39,8 @@ if(duplicateCount||invalidSizes.length||reviewedInactive.length||excludedActive.
 const enBatches = progress.batches.filter(b=>b.language==='en');
 const enIds = enBatches.flatMap(b=>b.ids);
 const enActive = new Set();
-for (const file of fs.readdirSync(path.join(root,'js')).filter(f=>/^dict\.en\.idx\.\d+\.js$/.test(f))) {
-  vm.runInNewContext(fs.readFileSync(path.join(root,'js',file),'utf8'), {
+for (const file of fs.readdirSync(path.join(root, 'assets', 'js')).filter(f=>/^dict\.en\.idx\.\d+\.js$/.test(f))) {
+  vm.runInNewContext(fs.readFileSync(path.join(root, 'assets', 'js',file),'utf8'), {
     SinonimiaDictionary:{defineIndex:(lang, shard, rows)=>rows.forEach(row=>enActive.add(row[0]))}
   });
 }

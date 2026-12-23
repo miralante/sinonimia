@@ -25,7 +25,7 @@ tokens for work a script would do for free and more reliably. Exactly
 three steps in the whole pipeline are allowed to spend tokens, because
 they are the actual product-quality work — everything else **must**
 run through a script (existing or newly written under `pipeline/` or
-`explore/`, never done by hand-reasoning or by editing `js/data.<lang>.js`
+`explore/`, never done by hand-reasoning or by editing `assets/js/data.<lang>.js`
 directly):
 
 1. **Editorial word selection** — deciding, for each candidate in a
@@ -44,10 +44,10 @@ directly):
 Everything else is mechanical and must be scripted, including but not
 limited to: scraping a source, running the shared `filters/` (coverage,
 common-words, refine-coverage, proper-noun), deduping against
-`js/data.<lang>.js`, slugifying an `id`, searching/downloading ARASAAC
+`assets/js/data.<lang>.js`, slugifying an `id`, searching/downloading ARASAAC
 pictograms in bulk (`batch-pictogram-search.js` for cheap text-only
 scouting, one call per batch — never one ad hoc lookup per word),
-appending the finished entries to `js/data.<lang>.js`
+appending the finished entries to `assets/js/data.<lang>.js`
 (`ingest-batch.js`/`insert-batch-*.js`), injecting `traduccion` links
 (`inject-batch-translations.js`, or a small one-off script following
 the same anchor-based pattern for cases it doesn't cover), applying
@@ -123,7 +123,7 @@ existing script in `pipeline/` already does it: if yes, run it; if it's
 close but doesn't quite fit (e.g. needs to target one situación
 instead of the whole run), extend it with a minimal flag rather than
 reasoning through the equivalent work manually. Never read
-a multi-MB `js/data.<lang>.js` directly to check coverage or count
+a multi-MB `assets/js/data.<lang>.js` directly to check coverage or count
 entries — use `content-status.js` (or a filter's own loader) instead.
 Two symptoms mean this rule was skipped somewhere: a review session
 that re-litigates candidates already decided in a prior `PROGRESS.md`
@@ -152,7 +152,7 @@ scripts/ingest/
 │   ├── batch/         ← runs on every batch: validate → dedupe → ingest → pictograms
 │   ├── candidates/    ← one script per external source (or per merged pool) — see below
 │   ├── decisions/     ← reviewed editorial synonym merges
-│   ├── picto-review/  ← second workflow: fixes pictograms already in js/data.<lang>.js
+│   ├── picto-review/  ← second workflow: fixes pictograms already in assets/js/data.<lang>.js
 │   ├── filters/       ← shared pre-filters every candidate-sourcing script must consult
 │   │                    (includes rejected-words-es.txt/rejected-words-en.txt, hand-curated
 │   │                    filter state, not a download)
@@ -211,7 +211,7 @@ source) and `freq-es.txt` (also `filters/common-words.js`'s backing
 data).
 
 Everything below eventually funnels into one of two places:
-`js/data.<lang>.js` (content) or `img/*.png` (pictograms).
+`assets/js/data.<lang>.js` (content) or `img/*.png` (pictograms).
 
 ```mermaid
 flowchart TD
@@ -249,7 +249,7 @@ flowchart TD
     EVERYBATCH --> ARASAACS
     ARASAACS --> IMGD[("img/*.png")]
 
-    DATA[("js/data.es.js<br/>js/data.en.js")]
+    DATA[("assets/js/data.es.js<br/>assets/js/data.en.js")]
     EVERYBATCH --> DATA
 
     REVIEW["pipeline/picto-review/<br/>backlog scripts"]
@@ -261,7 +261,7 @@ flowchart TD
 
 Five subdirectories, each a distinct workflow. None of the scripts in
 any of them is required to ship content (you can edit
-`js/data.<lang>.js` by hand) — they exist to make bulk work less
+`assets/js/data.<lang>.js` by hand) — they exist to make bulk work less
 error-prone. Moved out of a single flat `pipeline/` directory
 2026-09-04 once it became clear it was silently holding at least three
 unrelated workflows (every-batch ingestion, candidate sourcing, and
@@ -273,15 +273,15 @@ These are run on every batch, in roughly this order.
 
 | Script | Purpose |
 | --- | --- |
-| `validate-batch-es.js` / `validate-batch-en.js` | Pre-flight check on a batch file (same easy-read rules as `scripts/checks/check.js`, but scoped to the batch). Catches `ejemplo.palabra` not in `ejemplo.texto`, missing required fields, etc., before they land in `js/data.<lang>.js`. |
-| `dedupe-batch.js` | Drops entries from a batch whose `id` or `palabra` already exists in `js/data.es.js`. Outputs the kept entries to stdout. |
+| `validate-batch-es.js` / `validate-batch-en.js` | Pre-flight check on a batch file (same easy-read rules as `scripts/checks/check.js`, but scoped to the batch). Catches `ejemplo.palabra` not in `ejemplo.texto`, missing required fields, etc., before they land in `assets/js/data.<lang>.js`. |
+| `dedupe-batch.js` | Drops entries from a batch whose `id` or `palabra` already exists in `assets/js/data.es.js`. Outputs the kept entries to stdout. |
 | `audit-synonym-duplicates.js` | Lists entries connected because a synonym matches another headword. Ranks mutual links with identical definitions first; output is a review report, never an automatic merge. |
 | `ingest-batch.js` | The main ingest: appends a deduped, validated batch to `assets/js/data.<lang>.js`, searching ARASAAC for each entry's pictogram and downloading it into `img/` if missing. |
-| `insert-batch-es.js` / `insert-batch-en.js` | Format-only variant: writes the batch to `js/data.<lang>.js` without the ARASAAC search (use this when the pictogram is already known or the batch has no pictogram terms). |
+| `insert-batch-es.js` / `insert-batch-en.js` | Format-only variant: writes the batch to `assets/js/data.<lang>.js` without the ARASAAC search (use this when the pictogram is already known or the batch has no pictogram terms). |
 | `inject-batch-translations.js` | After an EN batch is inserted, injects the `traduccion: { en: "<id-en>" }` field into the corresponding ES entries (mirrors what `scripts/content/inject-translations.js` does for the global `scripts/content/.mapping.js`). |
-| `apply-picto-fixes.js` | Apply a `fixes/` file to `js/data.<lang>.js`: rewrites the `imagen.id` and `imagen.alt` for a list of ids, downloading the new pictogram into `img/` if it's not already there. |
+| `apply-picto-fixes.js` | Apply a `fixes/` file to `assets/js/data.<lang>.js`: rewrites the `imagen.id` and `imagen.alt` for a list of ids, downloading the new pictogram into `img/` if it's not already there. |
 | `batch-pictogram-search.js` | One-shot ARASAAC search across a list of terms, returning the first few non-schematic candidates per term. Use this to scout pictograms for an entire batch in one pass before you commit to downloading them. |
-| `batch-status.js` | Batch-status sweep across every file in `batches/`: which ones fully landed in `js/data.<lang>.js` (safe to delete), which are partial, which were never run through the pipeline. See the batch-tracking section of `creating-elements-guide.md` / `guia-crear-elementos.md`. |
+| `batch-status.js` | Batch-status sweep across every file in `batches/`: which ones fully landed in `assets/js/data.<lang>.js` (safe to delete), which are partial, which were never run through the pipeline. See the batch-tracking section of `creating-elements-guide.md` / `guia-crear-elementos.md`. |
 
 Candidate-sourcing (`es-candidates-listapalabras.js`, the sole
 survivor — see `PROGRESS.md`'s Sources table for what closed the
@@ -292,7 +292,7 @@ below.
 ### `pipeline/filters/` — shared pre-filters
 
 **Design rule: every candidate-sourcing script in this tree must consult
-these before doing its own analysis** — never re-scan `js/data.*.js`
+these before doing its own analysis** — never re-scan `assets/js/data.*.js`
 locally. Past duplicates (several now-removed candidates/ scripts and
 half of `explore/`) had each grown a slightly different, sometimes
 buggy copy of the same "already covered" check (one dropped
@@ -301,7 +301,7 @@ was enforced.
 
 | Module | Drops a word if... | Threshold rationale |
 | --- | --- | --- |
-| `sinonimia-coverage.js` | full app-findability view: it's already `palabra`, a `sinonimos[]` entry, or an `ejemplo`/`ejemploSinonimo` word in `js/data.es.js`/`js/data.en.js` | exact match, never a false positive; candidate mining uses its headword-only view so independent lexical forms remain reviewable |
+| `sinonimia-coverage.js` | full app-findability view: it's already `palabra`, a `sinonimos[]` entry, or an `ejemplo`/`ejemploSinonimo` word in `assets/js/data.es.js`/`assets/js/data.en.js` | exact match, never a false positive; candidate mining uses its headword-only view so independent lexical forms remain reviewable |
 | `common-words.js` | it's among the ~400 most frequent words in `scripts/download/freq-es.txt` | see the file's header — the threshold is calibrated against real editorial calls, don't raise it without re-checking |
 | `refine-coverage.js` | its plural/singular form is covered by the above (`loadRefinedCoverage(lang)`, run AFTER the two above, not instead of them) | plural-variant expansion only. Originally also scanned `definicion` text; dropped after real-data testing showed it false-matches ordinary connective words in unrelated entries' prose (e.g. "forma"/"cosa"/"causa") — see the file's header for the audit before ever re-adding that. |
 | `rejected-words.js` | a maintainer already reviewed it and declined it for an editorial reason (redundant with an existing entry under a different wording, archaic, out-of-scope jargon, etc.) | not a threshold — an exact (accent-insensitive) match against `rejected-words-es.txt` / `rejected-words-en.txt`, plain append-only one-word-per-line lists living right in `pipeline/filters/` next to this module (moved out of `wip/` 2026-09-05 — user's call: unlike the other filters' backing data, this has no source it's regenerated from, so it belongs with the code that defines the filter). Simplified the same day from a JSON registry that also carried a reason/category/date per word, since no filter ever queried those back out; explain a notable rejection in PROGRESS.md's prose instead. Closes the gap `sinonimia-coverage.js` (only catches words that LANDED) and `common-words.js` (only frequency-based) both leave open: a DECLINED word has no other structured record, so without this it can resurface — and cost a second editorial review — the next time a source is re-mined or a different source happens to hit the same word. See PROGRESS.md's "listapalabras.com" delta-review section for a case where this happened before this filter existed. Append with `pipeline/shared/record-rejection.js` (`--lang`, then the words; `--reason`/`--category` are accepted but ignored) — never hand-edit the list to add a new entry, only to correct/remove a stale one. |
@@ -332,8 +332,8 @@ constraint, not an oversight.
 A candidate word counts as **processed** — a past editorial decision
 exists, so a future mining pass must not show it to a reviewer again —
 when it's in exactly one of two places: **landed**
-(`sinonimia-coverage.js`, the word is now in `js/data.es.js`/
-`js/data.en.js`) or **rejected** (`rejected-words.js`, a maintainer
+(`sinonimia-coverage.js`, the word is now in `assets/js/data.es.js`/
+`assets/js/data.en.js`) or **rejected** (`rejected-words.js`, a maintainer
 declined it). Together they're the complete "already decided" set for a
 given language; a word matching neither one is still open, whether
 because nobody has looked at it yet or because a source was only
@@ -370,7 +370,7 @@ being (as its own table row said) "not a filter" — moved out 2026-09-04.
 | Module | Used by | Purpose |
 | --- | --- | --- |
 | `normalize-word.js` | `filters/sinonimia-coverage.js`, `filters/common-words.js`, `shared/proper-noun-check.js`, `candidates/es-candidates-listapalabras.js` (+ `filters/refine-coverage.js`, indirectly, via `sinonimia-coverage.js`'s re-export) | Exports `normalizeWord()`: canonicalizes a word for comparison (NFD + strip combining marks + lowercase + trim). Extracted 2026-09-04 — existed as 8 independent copies in three different styles across `filters/`, `shared/`, and `candidates/` before that, the same "each script grows its own slightly different copy" problem `filters/` itself exists to prevent, one level lower (the primitive every higher-level check is built on was never itself shared). Verified all 8 old copies against the new one on a real word battery before removing them — five lacked `.trim()`, everything else matched exactly. |
-| `load-dict.js` | `filters/sinonimia-coverage.js` | Loads `js/data.<lang>.js` into a Node-usable object (rewrites the browser-only `window.DICCIONARIOS` assignment). Not itself a filter — just the loader the coverage filter is built on. |
+| `load-dict.js` | `filters/sinonimia-coverage.js` | Loads `assets/js/data.<lang>.js` into a Node-usable object (rewrites the browser-only `window.DICCIONARIOS` assignment). Not itself a filter — just the loader the coverage filter is built on. |
 | `proper-noun-check.js` | `batch/ingest-batch.js`, `batch/insert-batch-es.js`, `batch/insert-batch-en.js`, `candidates/es-candidates-listapalabras.js` | Kaikki-backed guard: flags a word whose only genuine Wiktionary sense is `pos: "name"`. Per-language Kaikki cache path matters here — see the file's header for a 2026-09-04 fix where the EN path pointed at the wrong cache directory and silently no-opped. Not source-specific: this is the same guard every future batch insertion consults, regardless of which source found the word. |
 | `domain_stems.js` | `candidates/es-candidates-listapalabras.js` | Hand-picked domain-indicative word stems per AIVD category, one set per language. Moved from `explore/` here so consumers reach it the same way `filters/` consumers do. Used purely as a review-order hint — see that script's header for the 2026-09-09 removal of the category-as-filter design this used to support. |
 
@@ -384,7 +384,7 @@ flowchart LR
     D -.->|"pictogram already known"| IB["insert-batch-es.js<br/>insert-batch-en.js"]
     I --> ARASAAC["ARASAAC API"]
     ARASAAC --> IMG[("img/*.png")]
-    I --> DATA[("js/data.lang.js")]
+    I --> DATA[("assets/js/data.lang.js")]
     IB --> DATA
     DATA --> CHECK(["node scripts/checks/check.js"])
     DATA --> INJECT["inject-batch-translations.js<br/>after both languages land"]
@@ -401,7 +401,7 @@ node scripts/ingest/pipeline/batch/validate-batch-es.js \
 node scripts/ingest/pipeline/batch/dedupe-batch.js \
      scripts/ingest/batches/batch_es_finanzas_1.js
 
-# 3. Insert into js/data.es.js (with ARASAAC pictogram search)
+# 3. Insert into assets/js/data.es.js (with ARASAAC pictogram search)
 node scripts/ingest/pipeline/batch/ingest-batch.js \
      scripts/ingest/batches/batch_es_finanzas_1.js es
 
@@ -417,7 +417,7 @@ mapping still covers every entry that needs an explicit link.
 ### `pipeline/picto-review/` — pictogram review & backlog scripts
 
 A second, separate workflow from the "every batch" one above: fixing
-pictograms for entries that are **already in** `js/data.<lang>.js`
+pictograms for entries that are **already in** `assets/js/data.<lang>.js`
 (overused shared images, no exact ARASAAC match at ingest time), not
 for entries about to be inserted. State is tracked across runs in
 `wip/resustitucion-state.json`. See `PROGRESS.md`'s "Pictogram
@@ -426,8 +426,8 @@ stands.
 
 ```mermaid
 flowchart TD
-    START[("js/data.lang.js<br/>published entries")] --> RESOLVE["resolve-shared-pictograms.js<br/>pictogram shared by 3+ entries"]
-    RESOLVE -->|"safe direct-ARASAAC match"| DATA[("js/data.lang.js")]
+    START[("assets/js/data.lang.js<br/>published entries")] --> RESOLVE["resolve-shared-pictograms.js<br/>pictogram shared by 3+ entries"]
+    RESOLVE -->|"safe direct-ARASAAC match"| DATA[("assets/js/data.lang.js")]
     RESOLVE -->|"no safe match"| STATE[("wip/resustitucion-state.json<br/>status: reviewed")]
 
     STATE --> GENREVIEW["generate-review-batches.js"]
@@ -498,7 +498,7 @@ already has one here, that's a sign to extend the existing script's
 ## `batches/` and `fixes/` — data files, not code
 
 A "batch" is a `module.exports = [ {...}, ... ]` array of candidate
-dictionary entries (the same shape as entries in `js/data.<lang>.js`,
+dictionary entries (the same shape as entries in `assets/js/data.<lang>.js`,
 minus the `imagen.id` which the pipeline fills in). A "fix" is a
 `module.exports = [ {id, imgId, alt}, ... ]` array of
 pictogram-id/alt corrections.
@@ -508,10 +508,10 @@ end in `.js` (they have to be `require`-able). Treat them as
 content-area artifacts:
 
 - They are not linted by `scripts/checks/check.js` (it only checks
-  `js/data.<lang>.js`).
+  `assets/js/data.<lang>.js`).
 - They are not run as scripts.
 - You can delete them freely after a batch lands in the data files —
-  the canonical content is in `js/data.<lang>.js`, not here.
+  the canonical content is in `assets/js/data.<lang>.js`, not here.
 
 ## `explore/` — true one-off scripts
 
@@ -602,5 +602,5 @@ all. If it has to be a file for reuse within the session, put it in
 Sinonimia has no test framework (`scripts/checks/check.js` is the only
 "test" CI runs, and it asserts invariants on real content). The
 `pipeline/` scripts are not tests — they are ingestion helpers that
-modify `js/data.<lang>.js` and `img/`. Putting them under `test/`
+modify `assets/js/data.<lang>.js` and `img/`. Putting them under `test/`
 would be misleading.
