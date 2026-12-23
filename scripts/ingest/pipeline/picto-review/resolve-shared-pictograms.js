@@ -4,7 +4,7 @@
  *
  * Before OpenSymbols was wired into scripts/content/search-pictogram.js, batches
  * were pictured with a plain ARASAAC keyword search, and an exact-term
- * miss (very common — see SPEC.md's "Ejemplo real de una pasada completa")
+ * miss (very common — see spec.md's "Ejemplo real de una pasada completa")
  * silently fell back to whatever the picker had on hand, so lots of
  * unrelated entries ended up sharing one generic ARASAAC pictogram. This
  * script finds every entry whose `imagen.id` is shared by more than 2
@@ -21,7 +21,7 @@
  * multi-bank result needs a human before it's trusted.
  *
  * If the entry's own `palabra` finds nothing usable, it retries with up
- * to 2 of the entry's `sinonimos` (the same trick SPEC.md documents for
+ * to 2 of the entry's `sinonimos` (the same trick spec.md documents for
  * manual pictogram search: try a synonym before giving up).
  *
  * Resumable: progress is written to wip/resustitucion-state.json
