@@ -14,8 +14,9 @@
  *                               topic filters, the word of the day and the
  *                               "which word is it?" game need:
  *                               [id, word, definition, synonyms, imageId, topic,
- *                                searchAliases]. The final column is optional
- *                               at runtime for compatibility with old indexes.
+ *                                searchAliases, hiddenAliases]. The last two columns
+ *                               are optional; hiddenAliases is only written for
+ *                               the entries that have it.
  *   assets/js/dict.<lang>.det.<kkk>.js DETAIL chunks — the heavy fields (pictogram
  *                               alt text, both example sentences and the
  *                               already resolved translation links), keyed
@@ -49,6 +50,7 @@ const vm = require("vm");
 const crypto = require("crypto");
 const { applySynonymMerges } = require("../ingest/pipeline/shared/apply-synonym-merges");
 const { applySynonymAdditions } = require("../ingest/pipeline/shared/apply-synonym-additions");
+const { applyHiddenAliases } = require("../ingest/pipeline/shared/apply-hidden-aliases");
 const { applySearchAliasAdditions } = require("../ingest/pipeline/shared/apply-search-alias-additions");
 const { loadEditorialExclusions } = require("../ingest/pipeline/shared/editorial-exclusions");
 
@@ -62,7 +64,7 @@ const DETAIL_CHUNKS = 128;
 // Fields the source entries may have. Anything else is a hard error so a new
 // field can never be silently dropped from the runtime files.
 const KNOWN_FIELDS = new Set([
-  "id", "word", "image", "definition", "synonyms", "searchAliases",
+  "id", "word", "image", "definition", "synonyms", "searchAliases", "hiddenAliases",
   "example", "exampleSynonym", "situacion", "translation",
 ]);
 
@@ -160,6 +162,7 @@ function build(dictionaries) {
       if (typeof entry.id !== "string" || typeof entry.word !== "string" ||
           typeof entry.definition !== "string" || !Array.isArray(entry.synonyms) ||
           (entry.searchAliases !== undefined && !Array.isArray(entry.searchAliases)) ||
+          (entry.hiddenAliases !== undefined && !Array.isArray(entry.hiddenAliases)) ||
           !entry.image || typeof entry.image.id !== "number" || typeof entry.image.alt !== "string" ||
           !entry.example || typeof entry.example.word !== "string" || typeof entry.example.text !== "string" ||
           !entry.exampleSynonym || typeof entry.exampleSynonym.word !== "string" ||
@@ -178,7 +181,9 @@ function build(dictionaries) {
       const shard = Math.floor(position / INDEX_ROWS_PER_SHARD);
       if (!indexShards[shard]) indexShards[shard] = [];
       const row = [entry.id, entry.word, entry.definition, entry.synonyms, entry.image.id, entry.situacion];
-      if (hasSearchAliases) row.push(entry.searchAliases || []);
+      const hiddenAliases = entry.hiddenAliases || [];
+      if (hasSearchAliases || hiddenAliases.length > 0) row.push(entry.searchAliases || []);
+      if (hiddenAliases.length > 0) row.push(hiddenAliases);
       indexShards[shard].push(row);
 
       const record = [
@@ -513,6 +518,9 @@ function loadProductionDictionaries() {
   // own sentence") rejects. Applying the layer here makes the correction the
   // last word, whatever the other layers say.
   applyExampleCorrectionLayer(dictionaries);
+  // That layer also replaces the synonyms with their easy-read version. The other
+  // reviewed ones stay as search routes that the entry does not show.
+  applyHiddenAliases(dictionaries);
   return dictionaries;
 }
 

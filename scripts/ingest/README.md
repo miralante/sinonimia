@@ -91,7 +91,10 @@ enough to accept it. Check the exact sense and everyday usefulness in DLE or
 Collins, and record accepted additions with that confirming source in
 `decisions/synonym-additions-<lang>.json`. `apply-reviewed-synonym-additions.js`
 edits the source entry; the builder and `load-dict.js` apply the same decisions
-after historical corrections and overlays so they remain searchable. No source
+after historical corrections and overlays so they remain searchable. When the
+easy-read layer (`data.<lang>.manual-examples.js`) replaces the synonyms of an entry,
+the reviewed ones it leaves out become `hiddenAliases`: search routes that the
+entry does not show. So a new decision only needs the dictionary build. No source
 definitions or complete synsets are copied into the app. See
 [`doc/es/guia-fuentes.md`](../../doc/es/guia-fuentes.md) /
 [`doc/en/sources-guide.md`](../../doc/en/sources-guide.md) for the editorial

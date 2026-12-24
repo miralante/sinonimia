@@ -269,7 +269,8 @@ itself — so the next person to touch it knows exactly what to do.
   `scripts/content/content-status.js` read it). The browser never loads it.
   **`scripts/build/build-dictionary-data.js`** derives from it, per language:
   *index shards* `assets/js/dict.<lang>.idx.<n>.js` (rows of
-  `[id, word, definition, synonyms, imageId, topic, searchAliases?]`) and *detail chunks*
+  `[id, word, definition, synonyms, imageId, topic, searchAliases?,
+  hiddenAliases?]`) and *detail chunks*
   `assets/js/dict.<lang>.det.<kkk>.js` (`[imageAlt, exampleWord, exampleText,
   synonymWord, synonymText, translationLinks?]` keyed by id; an entry lives
   in chunk `fnv1a(id) % 128`, computed identically by the builder and the
@@ -358,6 +359,12 @@ what `createHighlightedSentence()` and `createSentenceWithBlank()`
 search for, to highlight or blank it out.
 `searchAliases[]` contains redundant derived forms that route to this entry;
 it is separate from synonyms and is not used as a game answer.
+`hiddenAliases[]` is computed by `apply-hidden-aliases.js` when the dictionary
+is built; never write it by hand. It holds the synonyms of
+`synonym-additions-<language>.json` that the easy-read version
+(`data.<language>.manual-examples.js`) leaves out of `synonyms`. The search finds
+the entry by them, but the entry never shows them. Words with an entry of their
+own are left out.
 
 `id` is the only field required to be unique — `word` isn't, on purpose:
 a homograph (two unrelated meanings sharing one word, e.g. "pensión" —

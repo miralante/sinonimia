@@ -968,6 +968,21 @@ test('24 — search: shows matching words for a real letter', async ({ browser }
   await expect(page.locator('#no-results')).toBeHidden({ timeout: 20000 });
 });
 
+test('24b — search: a reviewed synonym finds its entry, and the entry does not list it', async ({ browser }) => {
+  const page = await openAppAtListView(browser);
+  await waitForCards(page);
+  await page.fill('#search', 'llegar a ocurrir');
+  const card = page.locator('#word-list .card-link[href*="#/word/acontecer"]');
+  await expect(card).toHaveCount(1);
+  await page.goto(BASE + '?lang=es#/word/acontecer', { waitUntil: 'domcontentloaded' });
+  const detail = page.locator('#detail-view');
+  await expect(detail.locator('h2')).toHaveText('Acontecer');
+  await expect(detail.locator('.synonyms-list').first()).toContainText('suceder');
+  await expect(detail).not.toContainText('llegar a ocurrir');
+  await page.close();
+  await _lastCtx.close();
+});
+
 test('25 — search: shows no-results message for non-existent word', async ({ browser }) => {
   const page = await openAppAtListView(browser);
   await waitForCards(page);

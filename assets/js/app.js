@@ -118,7 +118,7 @@
         var matches = entryBySynonym.get(synonymKey);
         if (!matches.some(function (match) { return match.id === entry.id; })) matches.push(entry);
       });
-      (entry.searchAliases || []).forEach(function (alias) {
+      searchTools.allAliases(entry).forEach(function (alias) {
         var aliasKey = normalize(alias);
         if (!entryBySearchAlias.has(aliasKey)) entryBySearchAlias.set(aliasKey, []);
         var aliasMatches = entryBySearchAlias.get(aliasKey);

@@ -89,7 +89,8 @@
           synonyms: row[3],
           image: { id: row[4] },
           situacion: row[5],
-          searchAliases: row[6] || []
+          searchAliases: row[6] || [],
+          hiddenAliases: row[7] || []
         });
       });
     });

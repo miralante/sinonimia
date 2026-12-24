@@ -92,6 +92,8 @@ arcaicas, difíciles o válidas para otro sentido. No fusiones fichas por compar
 un sinónimo. Anota las aceptadas en `synonym-additions-<idioma>.json` con la
 fuente que confirma el uso; aplícalas con
 `node scripts/ingest/pipeline/apply-reviewed-synonym-additions.js <idioma>`.
+Si la versión de lectura fácil de la ficha no las muestra, siguen sirviendo para
+encontrarla en el buscador.
 
 El archivo de candidatos y los datos descargados en `scripts/download/` son
 locales. La herramienta usa el componente español MCR 3.0, CC BY 3.0, distribuido

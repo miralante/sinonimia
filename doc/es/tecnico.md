@@ -222,6 +222,7 @@ Cada elemento de `DICCIONARIOS.<idioma>` tiene esta forma:
   definition: "Explicación breve y clara.",
   synonyms: ["palabra sencilla"],
   searchAliases: ["forma derivada redundante"], // opcional; solo búsqueda
+  hiddenAliases: ["sinónimo revisado"], // lo crea el generador; no se escribe a mano
   example: { word: "forma usada", text: "Frase real." },
   exampleSynonym: { word: "forma sencilla", text: "Frase equivalente." },
   situacion: "tramites",
@@ -236,6 +237,11 @@ Reglas del esquema:
 - `image.id` apunta a `img/<id>.png` y `image.alt` es obligatorio.
 - `searchAliases` es opcional. Sus formas llevan a esta ficha, pero no se
   presentan como sinónimos ni se usan como respuestas en los juegos.
+- `hiddenAliases` lo calcula `apply-hidden-aliases.js` al generar el diccionario.
+  Reúne los sinónimos de `synonym-additions-<idioma>.json` que la versión de
+  lectura fácil (`data.<idioma>.manual-examples.js`) deja fuera de `synonyms`.
+  El buscador encuentra la ficha por ellos, pero la ficha no los muestra. Las
+  palabras con ficha propia no se incluyen.
 - `situacion` es una de estas once claves compartidas: `tramites`, `salud`,
   `vida-diaria`, `finanzas`, `vivienda`, `trabajo`, `legal`, `tecnologia`,
   `seguridad`, `educacion`, `conocimiento`.

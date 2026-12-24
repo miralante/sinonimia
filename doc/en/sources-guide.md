@@ -90,6 +90,8 @@ another sense. Do not merge entries because they share one synonym. Record
 accepted forms in `synonym-additions-<language>.json` with a source confirming
 the use, then apply them with
 `node scripts/ingest/pipeline/apply-reviewed-synonym-additions.js <language>`.
+If the easy-read version of the entry does not show them, the search still finds
+the entry by them.
 
 The candidate report and downloads under `scripts/download/` are local. The
 tool uses the Spanish MCR 3.0 component, CC BY 3.0, distributed in OMW 1.4, and

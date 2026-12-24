@@ -4,13 +4,18 @@
   function createSearchTools(options) {
     var sortedCache = { source: null, language: null, list: null };
 
+    // hiddenAliases find the entry like the others, but the entry never lists them.
+    function allAliases(entry) {
+      return (entry.searchAliases || []).concat(entry.hiddenAliases || []);
+    }
+
     function searchKeys(entry) {
       if (!entry._k) {
         entry._k = {
           word: options.normalize(entry.word),
-          aliases: (entry.searchAliases || []).map(options.normalize),
+          aliases: allAliases(entry).map(options.normalize),
           rest: options.normalize(entry.definition + " | " + entry.synonyms.join(" | ") +
-            " | " + (entry.searchAliases || []).join(" | "))
+            " | " + allAliases(entry).join(" | "))
         };
       }
       return entry._k;
@@ -41,7 +46,7 @@
 
     function exactSearchAlias(entry, normalizedQuery) {
       if (!normalizedQuery) return "";
-      var aliases = entry.searchAliases || [];
+      var aliases = allAliases(entry);
       for (var i = 0; i < aliases.length; i += 1) {
         if (options.normalize(aliases[i]) === normalizedQuery) return aliases[i];
       }
@@ -103,6 +108,7 @@
     }
 
     return {
+      allAliases: allAliases,
       alphabeticalEntries: alphabeticalEntries,
       availableLetters: availableLetters,
       displayedSearchForm: displayedSearchForm,
