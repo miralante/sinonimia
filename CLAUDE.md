@@ -5,12 +5,22 @@ This is the working handbook for AI agents in this repository. It holds what eve
 Blocks marked `fixed` have the same text in every app of the suite and are checked against the template. Everything else (the sections marked `slot`) holds this app's own content.
 
 ## 1. Overview
-Sinonimia is an easy-read dictionary of difficult words from public administration, justice and health, plus a smaller `conocimiento` section for everyday abstract or scientific vocabulary. Every entry is written to be understood on the first read. It is a static, dependency-free single-page app and one of the seven siblings of the Apptonomia suite. The product definition, the easy-read writing rules and the gamification rules are in [`doc/en/spec.md`](doc/en/spec.md) (mirror [`doc/es/spec.md`](doc/es/spec.md)), the source of truth, not this file.
+Sinonimia is an easy-read dictionary of difficult words from public administration, justice and health, plus a smaller `conocimiento` section for everyday abstract or scientific vocabulary. Every entry is written to be understood on the first read. It is a static, dependency-free single-page app and one of the seven siblings of the Apptonomia suite. The easy-read writing rules and the gamification rules are in the product definition too.
+
+<!-- fixed: product-source -->
+The product definition is in [`doc/en/spec.md`](doc/en/spec.md) (mirror [`doc/es/spec.md`](doc/es/spec.md)), the source of truth, not this file.
+<!-- /fixed -->
 
 ## 2. Context
 
 ### 2.1 Stack
-Static HTML, CSS and vanilla JavaScript, with no build step and no runtime dependency. The root `package.json` holds development and CI test tooling only. A service worker (`sw.js`) caches the app, and a separate hash-keyed cache holds the generated dictionary for offline use. Languages: Spanish (`es`), the source of the content, and English (`en`). Tests: the `npm run test:*` scripts in §7. Deploy: Cloudflare Workers Builds, see [`CI-CD.md`](CI-CD.md).
+<!-- fixed: stack -->
+- Static HTML, CSS and vanilla JavaScript, with no build step and no runtime dependency. The root `package.json` holds development and test tooling only.
+- Languages: Spanish (`es`), the source of the content, and English (`en`), the default and the fallback.
+- Tests: Node checks and Playwright (§7). Deploy: Cloudflare Workers Builds, see [`CI-CD.md`](CI-CD.md).
+<!-- /fixed -->
+
+A separate hash-keyed cache holds the generated dictionary for offline use.
 
 ### 2.2 Sibling apps
 <!-- fixed: sibling-apps -->
@@ -56,8 +66,6 @@ Content shards (`assets/js/data.<lang>[.<shard>].js`, in the order given by `ass
 ### 4.2 Folder structure
 - `assets/js/`: the client app, the UI copy, the dictionary shards and the generated dictionary files.
 - `scripts/download/`, `scripts/ingest/`: app-specific folders. `scripts/ingest/` is the content pipeline; its README is `scripts/ingest/README.md`.
-- `scripts/`: the standard folders (§4.2.1).
-- `doc/`: canonical documents.
 
 #### 4.2.1 Scripts folder
 <!-- fixed: scripts-folder -->
@@ -75,13 +83,32 @@ Every app organises `scripts/` the same way, so a script that lives in one app c
 The npm script names are the contract (`npm run lint`, `npm run test:ui`, and so on); the folder only says what kind of script it is. The root of `scripts/` holds only entry points that run other scripts; everything else belongs to a folder.
 <!-- /fixed -->
 
+#### 4.2.2 Common folders and files
+<!-- fixed: common-layout -->
+Every app has these, for the same purpose.
+
+| Path | What it holds |
+|---|---|
+| `index.html`, `404.html` | the entry page and the error page |
+| `about/`, `legal/` | the information pages |
+| `celebration/` | the shared celebration page, rendered from the suite's original; never edit it by hand |
+| `assets/js/`, `assets/css/`, `assets/fonts/`, `assets/img/` | scripts, styles, fonts and images: the suite's shared copies and the app's own files |
+| `doc/en/`, `doc/es/` | the canonical documents, in both languages |
+| `tests/` | the Playwright tests |
+| `app.config.json` | the app's identity and SEO data, read by the build scripts |
+| `robots.txt`, `sitemap.xml`, `_headers`, `wrangler.toml` | crawler, server and deploy configuration |
+| `scripts/checks/check.js` | the app's structural gate; read it before changing the file layout |
+| `scripts/checks/suite.lock.json` | the file lock's record; never edit it by hand |
+
+Every app except Apptonomia is also installable and works offline: `manifest.json` describes it, and `sw.js` is its service worker, whose `VERSION` and file list are the cache contract (B.1).
+<!-- /fixed -->
+
 ### 4.3 File structure
 - `index.html`: the single page.
 - `assets/js/app.js`: the client app. `assets/js/i18n.js`: the i18n engine. `assets/js/strings.es.js`, `assets/js/strings.en.js`: UI copy.
 - `assets/js/dictionary-manifest.js` and `assets/js/data.<lang>[.<shard>].js`: the dictionary content.
 - `assets/js/dictionary-data.js` and `assets/js/dict.*`: generated files; never hand-edit them.
 - `assets/js/` also holds the shared engine files (`i18n.js`, `stars-engine.js`, `achievements-engine.js`, `feedback.js`, `prepaint.js`, the picker and the suite chrome), as in the other apps.
-- `sw.js`: the service worker; `FILES` and `VERSION` (`sinonimia-vN`).
 
 ## 5. Rules
 
