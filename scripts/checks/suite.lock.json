@@ -27,7 +27,7 @@
     },
     "404.html": {
       "type": "rendered",
-      "id": "5c52fd4e1ae9e0ec738e874fedb7d51cc31f2c89"
+      "id": "0d037174c3d4b2a9ba357e4ddc39f7714e3618d3"
     },
     "AGENTS.md": {
       "type": "copy",
@@ -89,7 +89,7 @@
     "assets/css/locale-picker.css": {
       "type": "copy",
       "from": "doc/templates/assets/css/locale-picker.css",
-      "id": "977ef4df12b4b467327753703ed43a6441dd9a94"
+      "id": "5e6d1387afd34a58f7a96235a8a92e09fe2688bd"
     },
     "assets/css/styles.css#suite-chrome": {
       "type": "copy",
@@ -124,7 +124,7 @@
     "assets/js/locale-picker.js": {
       "type": "copy",
       "from": "doc/templates/assets/js/locale-picker.js",
-      "id": "f05a9e52023566a32e0dd1a075f1d300d5afe51d"
+      "id": "7f5c4d02daf5db17fe91980b1aa9d40551016612"
     },
     "assets/js/locale-settings.js": {
       "type": "copy",
@@ -301,7 +301,7 @@
     "tests/smoke.spec.js": {
       "type": "copy",
       "from": "scripts/suite/smoke.spec.js",
-      "id": "36c19f77591a149b4b06ab5d1193457b525e2bdf"
+      "id": "4e7c16c48c0937c19f93e6648d0face905c6359f"
     }
   }
 }
