@@ -25,3 +25,65 @@
   --accent-soft: #000000;
   --color-on-accent: #000000;
 }
+
+/* suite-skin: independent
+   This app does not follow the skin of the suite: it sets every --suite-* variable here, so a
+   change in apptonomia/scripts/suite/suite-skin.css does not alter its header, its footer or its
+   other shared modules. To change the look of this app, change the value here. The check
+   fails when a variable is missing; sync-suite-skin.js --apply adds it. */
+:root {
+  --suite-header-bg: transparent;
+  --suite-header-color: currentColor;
+  --suite-header-border: 0 none currentColor;
+  --suite-header-radius: 0;
+  --suite-header-shadow: none;
+  --suite-header-pad-block: 4px;
+  --suite-header-pad-block-phone: 2px;
+  --suite-header-pad-inline: 0;
+  --suite-header-gap: 8px;
+  --suite-header-space: 0;
+  --suite-logo-size: 44px;
+  --suite-name-size: 1.05rem;
+  --suite-name-size-phone: 1rem;
+  --suite-name-weight: 800;
+  --suite-name-color: currentColor;
+  --suite-byline-size: 0.9rem;
+  --suite-byline-color: currentColor;
+  --suite-title-size: var(--text-large, 1.5rem);
+  --suite-title-size-phone: 1.25rem;
+  --suite-title-color: var(--accent, currentColor);
+  --suite-title-align: start;
+  --suite-subtitle-size: 1.1rem;
+  --suite-subtitle-color: var(--color-text-soft, currentColor);
+  --suite-tagline-size: 18px;
+  --suite-tagline-size-phone: 16px;
+  --suite-tagline-color: var(--color-text-soft, currentColor);
+  --suite-nav-current: var(--accent-soft);
+  --suite-nav-radius: 14px;
+  --suite-stars-size: 18px;
+  --suite-stars-bg: var(--accent-2-soft);
+  --suite-stars-color: var(--color-star, currentColor);
+  --suite-stars-radius: 999px;
+  --suite-footer-bg: transparent;
+  --suite-footer-color: currentColor;
+  --suite-footer-border: 1px solid var(--color-border);
+  --suite-footer-radius: 0;
+  --suite-footer-space: 32px;
+  --suite-footer-pad-block: 16px;
+  --suite-footer-pad-inline: 0;
+  --suite-footer-align: flex-start;
+  --suite-footer-gap: 4px 16px;
+  --suite-footer-link-size: 1em;
+  --suite-footer-link-color: currentColor;
+  --suite-main-max: 100%;
+  --suite-main-gutter: clamp(12px, 3vw, 24px);
+  --suite-main-pad-block: 0;
+  --suite-flow-gap: 12px;
+  --suite-button-width: 160px;
+  --suite-progress-height: 6px;
+  --suite-progress-radius: 4px;
+  --suite-progress-gap: 12px;
+  --suite-progress-track: transparent;
+  --suite-progress-fill: var(--accent);
+  --suite-progress-pattern: repeating-linear-gradient(45deg, rgba(0, 0, 0, 0.18) 0 3px, transparent 3px 6px);
+}
