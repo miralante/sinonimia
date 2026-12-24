@@ -2,10 +2,10 @@
  * about.js — shared language switcher for the /about/ pages
  * (about/index.html, about/privacidad.html, …).
  *
- * The /about/ pages are hidden routes with no shared state with index.html
- * (they don't load assets/js/i18n.js or assets/js/app.js). Each one ships its own ES/EN
+ * The /about/ and /legal/ pages do not load assets/js/app.js. Each one ships its own ES/EN
  * content marked with `data-lang-block="es"` / `="en"`. The language is the
  * one the shared picker (gear drawer) stores; `?lang=…` forces one for a deep link.
+ * On a first visit it is the browser's, which assets/js/prepaint.js has already set.
  *
  * The matching styles live in assets/css/styles.css, scoped to `.page-about` /
  * `.page-privacidad` (see the `[data-lang-block]` display rules at the
@@ -34,17 +34,19 @@
     root.setAttribute("data-lang", requested);
   } else if (stored === "es" || stored === "en") {
     root.setAttribute("data-lang", stored);
+  } else if (root.lang === "es" || root.lang === "en") {
+    /* First visit: prepaint.js, in <head>, has set <html lang> from the browser's languages. */
+    root.setAttribute("data-lang", root.lang);
   }
   /* <html data-lang> drives the [data-lang-block] rules; <html lang> is what a screen
      reader announces, so both follow the language. */
   function setLang(lang) {
     root.setAttribute("lang", lang);
     root.setAttribute("data-lang", lang);
-    root.setAttribute("lang", lang);
   }
   setLang(root.getAttribute("data-lang"));
-  /* The shared picker calls this on every change. These pages load no App.i18n, so this
-     is the only place that re-translates them. */
+  /* The shared picker calls this on every change. The text of these pages is in
+     [data-lang-block] pairs, not in data-i18n, so this is what re-translates it. */
   document.addEventListener('DOMContentLoaded', function () {
     if (!window.LocalePicker || typeof window.LocalePicker.repaint !== 'function') return;
     window.LocalePicker.repaint(function (locale) {
