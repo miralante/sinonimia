@@ -153,8 +153,8 @@ for the maintainer's pipeline.
 
 See `doc/en/i18n.md` for the full step-by-step (a new `I18N` block, a
 new `assets/js/data.<lang>.js`, its `<script>` tag, a button). `assets/js/app.js`
-doesn't need to be touched: it already works with any language that
-appears in `DICCIONARIOS`.
+doesn't need to be touched: it already works with any language
+listed in `assets/js/dictionary-data.js`.
 
 ### Accessibility fix
 

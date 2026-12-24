@@ -415,15 +415,17 @@ step. Each piece lives in its own file:
    structure of `assets/js/data.es.js` and write that language's difficult words
    (there's no need to translate the existing words: pick whichever are
    genuinely difficult in that language). Use the shared `situacion` keys.
-3. Add the ordered shards to `assets/js/dictionary-manifest.js`. The loader executes
-   them before `assets/js/app.js`; if a file approaches the host's per-file limit,
+3. Add the ordered shards to `assets/js/dictionary-manifest.js` and run
+   `node scripts/build/build-dictionary-data.js`, which generates the files the
+   app loads. If a file approaches the host's per-file limit,
    split it into another shard instead of exceeding the limit.
 4. The language is mounted by the shared dropdown in
    `<div id="locale-picker"></div>`; there is no button to add.
    `<button class="lang-btn" data-lang="<lang>">XX</button>`.
 
 None of this touches `assets/js/app.js`: search, routing, progress, and word of
-the day already work for any language that appears in `DICCIONARIOS`.
+the day already work for any language listed in
+`assets/js/dictionary-data.js`.
 
 The above is the short version. The full step-by-step — including the
 `data-locales` and `data-title-<code>` attributes of the `prepaint.js` tag, the `about.js` whitelist
@@ -441,8 +443,7 @@ adding the language.
 **Editorial exclusion:** do not add animal or plant entries (fichas of
 animals, plants, fungi or their species names). Sinonimia covers
 public administration, justice, health and everyday vocabulary, not
-natural history. Reject such candidates during ingestion (§A.2.2 of
-`CLAUDE.md`), and remove any that already exist.
+natural history. Reject such candidates during ingestion, and remove any that already exist.
 
 Writing an easy-read definition needs human judgment — it can't be
 templated without it showing (that's why `scripts/checks/check.js` checks the

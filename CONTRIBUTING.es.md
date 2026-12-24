@@ -165,7 +165,7 @@ pipeline del maintainer.
 Consulta el `doc/es/i18n.md` para el paso a paso completo (un nuevo
 bloque `I18N`, un nuevo `assets/js/data.<lang>.js`, su `<script>`,
 un botón). `assets/js/app.js` no necesita tocarse: ya funciona con
-cualquier idioma presente en `DICCIONARIOS`.
+cualquier idioma que figure en `assets/js/dictionary-data.js`.
 
 ### Mejora de accesibilidad
 

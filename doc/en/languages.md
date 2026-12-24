@@ -45,8 +45,9 @@ What this policy is **not**:
 
 `assets/js/app.js` is intentionally **language-agnostic**. Concretely:
 
-- `AVAILABLE_LANGUAGES = Object.keys(DICCIONARIOS)` — every key present
-  on the global `DICCIONARIOS` is automatically a working language.
+- `AVAILABLE_LANGUAGES = SinonimiaDictionary.languages` — every language
+  listed in the generated `assets/js/dictionary-data.js` is automatically a
+  working language.
 - `translate(language, key, variables)` looks up `I18N[language][key]`
   with Spanish → English → raw-key fallback, so the UI never breaks
   because a key is missing in one language.
@@ -54,7 +55,7 @@ What this policy is **not**:
 - Search, the alphabet filter, the topic filter, word-of-the-day,
   "Surprise me", both games, the progress bar, and the
   "write-your-own-sentence" feature are all driven by
-  `activeDictionary = DICCIONARIOS[currentLanguage]`. None of them
+  `activeDictionary = SinonimiaDictionary.entries(currentLanguage)`. None of them
   special-case `es` or `en`.
 - `localStorage` is automatically namespaced per language (`…-aprendidas-<lang>`,
   `…-juego-aciertos-<lang>`, `…-mis-frases-<lang>`), so a new
@@ -141,9 +142,10 @@ Two additions, in this order (the manifest and loader must run before
 1. Add the language's ordered data shard(s) to
    `assets/js/dictionary-manifest.js`. The first shard creates
    `DICCIONARIOS.<code>` and later shards append with `concat`; each `src`
-   must carry the ten-character content hash. The existing
-   `assets/js/dictionary-loader.js` loads every manifest entry before `app.js`, so
-   pages do not gain one hardcoded script tag per shard. If a shard nears the
+   must carry the ten-character content hash. Then run
+   `node scripts/build/build-dictionary-data.js`: it generates the `dict.*` files
+   and `assets/js/dictionary-data.js`, which `assets/js/dictionary-loader.js` reads,
+   so pages do not gain one hardcoded script tag per shard. If a shard nears the
    host's per-file limit, split it and add the new file to the manifest.
 2. The language is no longer added with a button: the page mounts the shared
    dropdown in `<div id="locale-picker"></div>` and declares the languages in

@@ -322,7 +322,7 @@ itself — so the next person to touch it knows exactly what to do.
   games, and application state. The search logic is encapsulated in
   **`assets/js/app-search.js`**, which receives state and indexes through getters.
   Neither module hardcodes a UI string or reads a specific language's data —
-  both use `activeDictionary` (`= DICCIONARIOS[currentLanguage]`) and `t(key)`.
+  both use `activeDictionary` (`= SinonimiaDictionary.entries(currentLanguage)`) and `t(key)`.
 
 ## Routing and view state
 

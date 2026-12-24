@@ -342,7 +342,7 @@ distintos.
   estado. La lógica de búsqueda se encapsula en `assets/js/app-search.js` y recibe el
   estado y los índices mediante funciones. Ninguno de los dos módulos escribe
   textos de interfaz ni lee un idioma concreto: usan
-  `activeDictionary = DICCIONARIOS[currentLanguage]` y `t(key)`.
+  `activeDictionary = SinonimiaDictionary.entries(currentLanguage)` y `t(key)`.
 
 ## 7. Router y estado
 

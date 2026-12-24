@@ -47,7 +47,7 @@ documento a leer primero.
 > **Nota**: Sinonimia trabaja **el caso de uso de lectura en
 > lenguaje claro**. El contenido del diccionario es
 > intencionadamente agnóstico al idioma en `assets/js/app.js` — pasa por
-> `DICCIONARIOS[currentLanguage]` y `t(key)`, así que añadir un
+> `SinonimiaDictionary.entries(currentLanguage)` y `t(key)`, así que añadir un
 > tercer idioma no requiere cambios en `assets/js/app.js`. Ver
 > [`i18n.md`](i18n.md) para la receta paso a paso.
 

@@ -336,8 +336,9 @@ Esta es la versión resumida; el procedimiento completo está en
 2. Crear uno o varios `assets/js/data.<idioma>[.<shard>].js` con palabras difíciles
    de ese idioma, usando las claves compartidas de `situacion`. El primer
    shard crea el array y los siguientes lo amplían con `concat`.
-3. Añadir los shards ordenados a `assets/js/dictionary-manifest.js`; el cargador los
-   ejecuta antes de `assets/js/app.js`. Si un fichero se acerca al límite del host,
+3. Añadir los shards ordenados a `assets/js/dictionary-manifest.js` y ejecutar
+   `node scripts/build/build-dictionary-data.js`, que genera los ficheros que
+   carga la app. Si un fichero se acerca al límite del host,
    dividirlo en otro shard en vez de superar el límite.
 4. El idioma lo monta el desplegable compartido en `<div id="locale-picker"></div>`;
    no hay botón que añadir.
@@ -348,7 +349,8 @@ Esta es la versión resumida; el procedimiento completo está en
 8. Ejecutar `node scripts/checks/check.js`.
 
 No se modifica `assets/js/app.js`: búsqueda, rutas, juegos, progreso y palabra del
-día funcionan con cualquier clave presente en `DICCIONARIOS`.
+día funcionan con cualquier idioma que figure en
+`assets/js/dictionary-data.js`.
 
 ## 7. Proceso para ampliar el contenido
 
@@ -356,7 +358,7 @@ día funcionan con cualquier clave presente en `DICCIONARIOS`.
 (animales, plantas, hongos o sus nombres de especie). Sinonimia cubre la
 administración pública, la justicia, la salud y el vocabulario cotidiano,
 no la historia natural. Se descartan estos candidatos durante la ingesta
-(§A.2.2 de `CLAUDE.md`) y se eliminan los que ya existan.
+y se eliminan los que ya existan.
 
 La calidad de una definición requiere criterio humano. El script de validación
 comprueba la forma de los datos, pero no puede decidir si una definición se

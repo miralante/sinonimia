@@ -45,7 +45,7 @@
     },
     "CLAUDE.md": {
       "type": "reviewed",
-      "id": "ea6dbf6a8506d4a35c033fe1a37c2c75cee864a0"
+      "id": "682685d70020308f1bc587577d6919e853eae116"
     },
     "CODE_OF_CONDUCT.es.md": {
       "type": "copy",
@@ -59,11 +59,11 @@
     },
     "CONTRIBUTING.es.md": {
       "type": "reviewed",
-      "id": "70b08dea9ea6f0e7d8b01aad854055bd6d7c1cdd"
+      "id": "860609444ee6c982d0e28d779c64093749342ae9"
     },
     "CONTRIBUTING.md": {
       "type": "reviewed",
-      "id": "d312516bd5678fce4ea1866543f72b9425a0adbc"
+      "id": "be942f7d70c2f19ae4c76695fe18676f95350163"
     },
     "README.es.md": {
       "type": "reviewed",
@@ -152,7 +152,7 @@
     },
     "doc/en/i18n.md": {
       "type": "reviewed",
-      "id": "4a6d83a710188f8ced13cc995d0bcef26499531c"
+      "id": "3f25f858c00b92b4f202d235c498a8831f212e72"
     },
     "doc/en/roles.md": {
       "type": "copy",
@@ -161,7 +161,7 @@
     },
     "doc/es/i18n.md": {
       "type": "reviewed",
-      "id": "431baae75592e582bbfc535561a98390580e5345"
+      "id": "89f5872e374f899902cd31f1ec78e56f9dba4ce6"
     },
     "doc/es/roles.md": {
       "type": "copy",

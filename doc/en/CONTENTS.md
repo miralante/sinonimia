@@ -43,7 +43,7 @@ first.
 
 > **Note**: Sinonimia targets the **plain-language reading use
 > case**. The dictionary content is intentionally language-agnostic
-> in `assets/js/app.js` — it goes through `DICCIONARIOS[currentLanguage]`
+> in `assets/js/app.js` — it goes through `SinonimiaDictionary.entries(currentLanguage)`
 > and `t(key)`, so adding a third language requires no changes to
 > `assets/js/app.js`. See [`i18n.md`](i18n.md) for the step-by-step.
 
