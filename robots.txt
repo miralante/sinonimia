@@ -1,8 +1,7 @@
 # robots.txt — Sinonimia
 #
-# Cloudflare Pages serves this file directly. Update the sitemap URL when
-# you attach a custom domain. Until then, the canonical site is
-# https://sinonimia.pages.dev/
+# The canonical site is https://sinonimia.apptonomia.uk/ (the same address as the
+# canonical link in index.html). If it changes, change it here and in sitemap.xml.
 
 User-agent: *
 Allow: /
@@ -46,4 +45,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://sinonimia.pages.dev/sitemap.xml
+Sitemap: https://sinonimia.apptonomia.uk/sitemap.xml
