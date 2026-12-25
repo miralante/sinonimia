@@ -148,7 +148,7 @@
     },
     "celebration/index.html": {
       "type": "rendered",
-      "id": "e3dc942e741686f05642b1527e37ce833e1fb7ea"
+      "id": "d927993b651d2b5cd99eebbdbd97b5ac4025562d"
     },
     "doc/en/i18n.md": {
       "type": "reviewed",
@@ -301,7 +301,7 @@
     "tests/smoke.spec.js": {
       "type": "copy",
       "from": "scripts/suite/smoke.spec.js",
-      "id": "4e7c16c48c0937c19f93e6648d0face905c6359f"
+      "id": "c389831dc9ae3cf92da0eb8932b63bc56a86e50d"
     }
   }
 }
