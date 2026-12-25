@@ -100,7 +100,9 @@ async function exerciseSinonimia(page, route) {
     journeyFor: async function (page, route) { return exerciseSinonimia(page, route); },
     nativeSettings: async function (page, baseUrl) {
       await page.goto(baseUrl + '/', { waitUntil: 'domcontentloaded', timeout: NAV_TIMEOUT });
-      // A single settings control in the header, as in the other apps.
+      // A single settings control in the header, as in the other apps. A script adds it, so wait for it
+      // first: count() does not wait.
+      await page.locator('.locale-settings-trigger').first().waitFor({ state: 'visible', timeout: NAV_TIMEOUT });
       assert.strictEqual(await page.locator('.locale-settings-trigger').count(), 1,
         'The Sinonimia header must have a single settings control');
       for (const legacy of ['#letra-mas', '#letra-menos', '#letra-normal', '#contraste-toggle']) {
