@@ -384,6 +384,7 @@
 
     header.appendChild(titleBox);
     detailView.appendChild(header);
+    placeAchievementNotice(detailView);
 
     var def = document.createElement("p");
     def.className = "definition";
@@ -537,7 +538,6 @@
     if (earned.indexOf(id) !== -1) return false;
     earned.push(id);
     localStorage.setItem(sentenceStarsKey(), JSON.stringify(earned));
-    checkAchievements();
     return true;
   }
 
@@ -617,12 +617,15 @@
         stars.classList.remove("hit-pop");
         void stars.offsetWidth;
         stars.classList.add("hit-pop");
-        /* The one reward screen of the suite: congratulation plus the progress line. */
+        /* The one reward screen of the suite: congratulation plus the progress line.
+           It covers the word, so an achievement earned with the star is announced in it. */
         /* A sentence star does not end an activity: "A por más" stays on the page. */
-        window.App.feedback.celebrate("", function () {}, window.ApptonomiaStars.line(count, {
+        window.App.feedback.celebrate(newAchievementsText(), function () {}, window.ApptonomiaStars.line(count, {
           reached: t("core.starsReached"),
           goal: t("core.starsGoal")
         }));
+        /* The form is far down the word: on a phone the screen would open with its message cut. */
+        document.querySelector("main .celebration").scrollIntoView({ block: "center" });
       }
     });
 
@@ -906,7 +909,8 @@
   // --- Achievements (catalog and storage in assets/js/achievements.js) ---
   // Most achievements are derived from progress already saved, so this
   // runs at every progress event and at start-up (credit is retroactive).
-  // Achievements are only ever added, never removed.
+  // Achievements are only ever added, never removed. Each one is announced
+  // once, by the event that earns it; the credit given at start-up is silent.
   var topicsCache = { dictionary: null, topics: null };
 
   function dictionaryTopics() {
@@ -930,12 +934,40 @@
   }
 
   function checkAchievements() {
-    if (typeof SINONIMIA_ACHIEVEMENTS === "undefined") return;
+    if (typeof SINONIMIA_ACHIEVEMENTS === "undefined") return [];
     var done = SINONIMIA_ACHIEVEMENTS.unlocked();
-    SINONIMIA_ACHIEVEMENTS.check({
+    return SINONIMIA_ACHIEVEMENTS.check({
       streak: firstTryStreak,
       allTopics: !!done.allTopics || hasWordInEveryTopic()
     });
+  }
+
+  /* Saves what has just been earned and returns its announcement ("" when nothing is new). */
+  function newAchievementsText() {
+    var fresh = checkAchievements();
+    return fresh.length ? SINONIMIA_ACHIEVEMENTS.noticeText(fresh) : "";
+  }
+
+  // One notice for the whole app. Each view puts it, empty, where the person is
+  // looking. The text comes a moment later, because a screen reader only
+  // announces a change in a live region that was already on the page.
+  var achievementNotice = document.createElement("p");
+  achievementNotice.id = "achievement-notice";
+  achievementNotice.className = "achievement-notice";
+  achievementNotice.setAttribute("role", "status");
+  achievementNotice.setAttribute("aria-live", "polite");
+  var noticeTimer = 0;
+
+  function placeAchievementNotice(view) {
+    window.clearTimeout(noticeTimer);
+    achievementNotice.textContent = "";
+    view.appendChild(achievementNotice);
+  }
+
+  function announceAchievements() {
+    var text = newAchievementsText();
+    if (!text) return;
+    noticeTimer = window.setTimeout(function () { achievementNotice.textContent = text; }, 150);
   }
 
   // Game answers right on the first try, in a row, across rounds of both
@@ -944,7 +976,7 @@
 
   function registerGameAnswer(firstTry) {
     firstTryStreak = firstTry ? firstTryStreak + 1 : 0;
-    checkAchievements();
+    announceAchievements();
   }
 
   function markLearned(id) {
@@ -952,6 +984,7 @@
     if (list.indexOf(id) !== -1) return;
     list.push(id);
     localStorage.setItem(progressKey(), JSON.stringify(list));
+    announceAchievements();
     updateProgressBar();
     statDiscovered.classList.remove("animate-number");
     void statDiscovered.offsetWidth;
@@ -996,7 +1029,6 @@
   function addPoint() {
     var total = savedScore() + 1;
     localStorage.setItem(scoreKey(), String(total));
-    checkAchievements();
     return total;
   }
 
@@ -1212,6 +1244,7 @@
 
     gameView.appendChild(options);
     gameView.appendChild(message);
+    placeAchievementNotice(gameView);
 
     h2.focus();
   }
@@ -1307,6 +1340,7 @@
             message.textContent = t("matchGameDone");
             scoreEl.textContent = t("gameScore", { n: addPoint() });
             markScoreEarned(scoreEl);
+            announceAchievements();
             var nextBtn = App.buttons.create('cta-button');
             nextBtn.textContent = t("gameNext");
             nextBtn.addEventListener("click", renderMatchGame);
@@ -1328,6 +1362,7 @@
     gameView.appendChild(wordsBox);
     gameView.appendChild(meaningsBox);
     gameView.appendChild(message);
+    placeAchievementNotice(gameView);
 
     h2.focus();
   }
@@ -1450,6 +1485,7 @@
 
       gameView.appendChild(options);
       gameView.appendChild(message);
+      placeAchievementNotice(gameView);
 
       h2.focus();
     }, function () {

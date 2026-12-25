@@ -448,15 +448,21 @@ make a game punitive) — read it before adding a third game.
 Achievements: the storage, the unlock date and the rule that an achievement is never taken
 away come from the shared engine `assets/js/achievements-engine.js` (`window.ApptonomiaAchievements`), a
 byte-identical copy of `apptonomia/scripts/suite/achievements-engine.js`. `assets/js/achievements.js`
-keeps only Sinonimia's six rules, the progress they read (`check`) and the badge grid. `assets/js/app.js`
+keeps only Sinonimia's six rules, the progress they read (`check`) and the notice text. `assets/js/app.js`
 calls `checkAchievements` at every progress event, and `registerGameAnswer` passes the answer streak
 on every game answer. Most achievements are derived from progress already saved, so earlier progress
 counts too. The key `sinonimia-logros` keeps the `{ id: timestamp }` shape it had before the
-migration. The grid is shown on `about/` ("About the app"), linked from the footer right before
-"Settings", and "Clear my data" erases the achievements with the rest of the `sinonimia-` prefix.
+migration. "Clear my data" erases the achievements with the rest of the `sinonimia-` prefix.
 
-Two differences from the suite policy (`apptonomia/doc/en/spec.md` §2.6), still open: the achievements grid is shown on
-`about/`, and a new achievement is not announced when it is earned.
+Each achievement is announced once, when it is earned, as the suite policy says
+([`spec.md`](spec.md) §2.6), and no page lists them:
+
+- `placeAchievementNotice` puts the empty notice (`#achievement-notice`, `role="status"`) in the view:
+  under the title of the word or under the result of the game. `announceAchievements` writes the
+  text (`achievementNew`) a moment later, so a screen reader reads it.
+- An achievement earned together with a sentence star shows in the celebration screen, because that
+  screen covers the word.
+- Credit for earlier progress, at start-up or on a language change, is not announced.
 
 ## Validation (`scripts/checks/check.js`)
 

@@ -404,16 +404,21 @@ nuevo están en [`producto.md`](producto.md).
 Logros: el almacenamiento, la fecha de desbloqueo y la regla de que un logro nunca se quita vienen
 del motor compartido `assets/js/achievements-engine.js` (`window.ApptonomiaAchievements`), copia idéntica de
 `apptonomia/scripts/suite/achievements-engine.js`. `assets/js/achievements.js` conserva solo las seis reglas
-de Sinonimia, el progreso que leen (`check`) y la rejilla de insignias. `assets/js/app.js` llama a
+de Sinonimia, el progreso que leen (`check`) y el texto del aviso. `assets/js/app.js` llama a
 `checkAchievements` en cada evento de progreso, y `registerGameAnswer` pasa la racha de aciertos en
 cada respuesta de juego. Casi todos se deducen del progreso ya guardado, así que cuentan también el
 progreso anterior. La clave `sinonimia-logros` mantiene la forma `{ id: marca de tiempo }` que tenía
-antes de la migración. La rejilla se muestra en `about/` ("Sobre la app"), enlazada en el footer
-justo antes de "Configuración", y "Borrar mis datos" borra los logros con el resto del prefijo
-`sinonimia-`.
+antes de la migración. "Borrar mis datos" borra los logros con el resto del prefijo `sinonimia-`.
 
-Dos diferencias con la política de la suite (`apptonomia/doc/es/spec.md` §2.6), por resolver: la rejilla de logros se ve en
-`about/`, y un logro nuevo no se anuncia al conseguirlo.
+Cada logro se anuncia una vez, al conseguirlo, según la política de la suite
+([`spec.md`](spec.md) §2.6), y ninguna página los enumera:
+
+- `placeAchievementNotice` coloca el aviso vacío (`#achievement-notice`, `role="status"`) en la vista:
+  debajo del título de la palabra o debajo del resultado del juego. `announceAchievements` escribe
+  el texto (`achievementNew`) un momento después, para que el lector de pantalla lo lea.
+- El logro que llega con una estrella de frase sale en la pantalla de celebración, porque esa
+  pantalla tapa la palabra.
+- El reconocimiento del progreso anterior, al arrancar o al cambiar de idioma, no se anuncia.
 
 ## 10. Validación
 

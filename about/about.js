@@ -44,13 +44,24 @@
     root.setAttribute("lang", lang);
     root.setAttribute("data-lang", lang);
   }
+  /* A ?lang= deep link follows the language on screen, so a reload keeps the one just
+     picked. An address without ?lang stays without it. */
+  function alignUrl(lang) {
+    var url = new URL(location.href);
+    if (!url.searchParams.has("lang")) return;
+    url.searchParams.set("lang", lang);
+    history.replaceState(null, "", url);
+  }
   setLang(root.getAttribute("data-lang"));
+  alignUrl(root.getAttribute("data-lang"));
   /* The shared picker calls this on every change. The text of these pages is in
      [data-lang-block] pairs, not in data-i18n, so this is what re-translates it. */
   document.addEventListener('DOMContentLoaded', function () {
     if (!window.LocalePicker || typeof window.LocalePicker.repaint !== 'function') return;
     window.LocalePicker.repaint(function (locale) {
-      if (locale === "es" || locale === "en") setLang(locale);
+      if (locale !== "es" && locale !== "en") return;
+      alignUrl(locale);
+      setLang(locale);
     });
   });
 

@@ -1,16 +1,15 @@
 /*
  * achievements.js — Sinonimia achievements ("logros"): the rules, the
- * progress they read and the badge grid.
+ * progress they read and the text that announces a new one.
  *
  * The engine (storage, the date of the first unlock, the rule that an
  * achievement is never taken away) is the suite's shared
  * assets/js/achievements-engine.js (window.ApptonomiaAchievements), a byte-identical
  * copy of apptonomia/scripts/suite/achievements-engine.js. This file keeps only
- * what is Sinonimia's: the six achievements, the progress they read and how
- * they are drawn.
+ * what is Sinonimia's: the six achievements and the progress they read.
  *
- * Used by assets/js/app.js (unlocks them at the natural progress events) and by
- * about/ ("About the app", which shows them).
+ * Used by assets/js/app.js, which checks them at the natural progress events and
+ * announces each new one once. No page lists them (suite policy, spec.md §2.6).
  *
  * Storage: one localStorage key, `sinonimia-logros`, holding
  * { <achievement id>: <unlock timestamp in ms> }. Same key and shape as before
@@ -19,12 +18,11 @@
  * together with the rest of the progress.
  *
  * Most achievements are derived from progress already saved, so people who used
- * Sinonimia before this file existed get credit the first time either page
+ * Sinonimia before this file existed get credit, silently, the next time the app
  * loads. `streak3` needs live game answers and `allTopics` needs the dictionary,
  * so assets/js/app.js passes those two in through check().
  *
- * Texts come from assets/js/i18n.js (`translate`): achievement<Name>,
- * achievement<Name>Desc, achievementLocked, achievementUnlockedAt.
+ * Texts come from assets/js/i18n.js: achievement<Name> and achievementNew.
  */
 var SINONIMIA_ACHIEVEMENTS = (function () {
   var STORAGE_KEY = "sinonimia-logros";
@@ -51,7 +49,7 @@ var SINONIMIA_ACHIEVEMENTS = (function () {
   var board = ApptonomiaAchievements.create({
     storageKey: STORAGE_KEY,
     catalog: LIST.map(function (a) {
-      return { id: a.id, icon: a.icon, nameKey: a.key, descKey: a.key + "Desc", test: RULES[a.id] };
+      return { id: a.id, icon: a.icon, nameKey: a.key, test: RULES[a.id] };
     }),
     t: function (key) { return window.App.i18n.t(key); }
   });
@@ -119,50 +117,16 @@ var SINONIMIA_ACHIEVEMENTS = (function () {
     return board.evaluate(progress(extra));
   }
 
-  /** Draws one badge per achievement inside `container` (a <ul>). */
-  function render(container, language) {
-    if (!container) return;
-    var done = board.unlocked();
-    container.innerHTML = "";
-    LIST.forEach(function (a) {
-      var isUnlocked = !!done[a.id];
-      var item = document.createElement("li");
-      item.className = "achievement-badge " + (isUnlocked ? "unlocked" : "locked");
-
-      var icon = document.createElement("span");
-      icon.className = "achievement-badge-icon";
-      icon.setAttribute("aria-hidden", "true");
-      icon.textContent = a.icon;
-
-      var name = document.createElement("span");
-      name.className = "achievement-badge-name";
-      name.textContent = window.App.i18n.t(a.key);
-
-      var desc = document.createElement("span");
-      desc.className = "achievement-badge-desc";
-      desc.textContent = window.App.i18n.t(a.key + "Desc");
-
-      var status = document.createElement("span");
-      status.className = "achievement-badge-status";
-      status.textContent = isUnlocked
-        ? window.App.i18n.t("achievementUnlockedAt", {
-            date: new Date(done[a.id]).toLocaleDateString(window.App.i18n.t("htmlLang"))
-          })
-        : window.App.i18n.t("achievementLocked");
-
-      item.appendChild(icon);
-      item.appendChild(name);
-      item.appendChild(desc);
-      item.appendChild(status);
-      container.appendChild(item);
-    });
+  /** The announcement of the ids given, one sentence each ("" when there are none). */
+  function noticeText(ids) {
+    var line = { textContent: "" };
+    board.notify(line, ids);
+    return line.textContent;
   }
 
   return {
-    list: LIST,
     unlocked: function () { return board.unlocked(); },
     check: check,
-    syncFromStorage: function () { return check(); },
-    render: render
+    noticeText: noticeText
   };
 })();

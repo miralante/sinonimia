@@ -1043,10 +1043,10 @@ test('28 — cross-language: clicking translation link navigates to word in othe
 });
 
 // ===========================================================================
-// ABOUT THE APP: ACHIEVEMENTS
+// ACHIEVEMENTS
 // ===========================================================================
 
-test('29 — opening a word unlocks an achievement shown on "About the app"', async ({ browser }) => {
+test('29 — a new achievement is announced once, and "About the app" does not list them', async ({ browser }) => {
   const page = await openAppAtListView(browser);
   const errors = [];
   page.on('pageerror', err => errors.push(err.message));
@@ -1062,14 +1062,46 @@ test('29 — opening a word unlocks an achievement shown on "About the app"', as
   await expect(page.locator('#detail-view')).toBeVisible({ timeout: NAV_TIMEOUT });
   const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('sinonimia-logros') || '{}'));
   expect(stored.firstWord).toBeTruthy();
+  const notice = page.locator('#achievement-notice');
+  await expect(notice).toBeVisible();
+  await expect(notice).toHaveText('⭐ Nuevo logro: Primera palabra.');
+
+  // The next word earns nothing new: no notice.
+  await page.locator('.detail-navigation a').last().click();
+  await expect.poll(() => page.evaluate(() =>
+    JSON.parse(localStorage.getItem('sinonimia-aprendidas-es')).length)).toBe(2);
+  await page.waitForTimeout(400);
+  await expect(notice).toHaveText('');
+
+  // An achievement earned with a sentence star is announced in the celebration.
+  await page.locator('.your-sentence textarea').fill('Mi frase.');
+  await page.locator('.your-sentence button[type="submit"]').click();
+  await expect(page.locator('#app-celebration-message')).toContainText('Nuevo logro: Tu primera frase.');
+  await expect(page.locator('#app-celebration-message')).toBeInViewport({ ratio: 1 });
 
   await page.goto(BASE + 'about/?lang=es');
-  await expect(page.locator('.achievement-badge')).toHaveCount(6);
-  await expect(page.locator('.achievement-badge.unlocked')).toContainText('Primera palabra');
-  await expect(page.locator('#achievements-count')).toContainText('de 6 logros');
+  await expect(page.locator('main')).toBeVisible();
+  await expect(page.locator('main')).not.toContainText('Primera palabra');
+  await expect(page.locator('#logros')).toHaveCount(0);
   expect(errors).toHaveLength(0);
   await page.close();
   await _lastCtx.close();
+});
+
+test('29b — the first right answer in a game announces its achievement; saved progress does not', async ({ page }) => {
+  // Two words already discovered: that credit is given at start-up, in silence.
+  await page.addInitScript(() => localStorage.setItem('sinonimia-aprendidas-es', '["subsanar","requerimiento"]'));
+  await page.goto(BASE + '?lang=es#/game/word');
+  const notice = page.locator('#achievement-notice');
+  await expect(notice).toBeAttached({ timeout: NAV_TIMEOUT });
+  await expect.poll(() => page.evaluate(() =>
+    !!JSON.parse(localStorage.getItem('sinonimia-logros') || '{}').firstWord)).toBe(true);
+  await page.waitForTimeout(400);
+  await expect(notice).toHaveText('');
+  for (let i = 0; i < 3 && !(await page.locator('.game-option.correct').count()); i++) {
+    await page.locator('.game-option:not([disabled])').first().click();
+  }
+  await expect(notice).toHaveText('⭐ Nuevo logro: Primera estrella.');
 });
 
 test('every word and game screen is named in the header, with its icon', async ({ page }) => {

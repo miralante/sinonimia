@@ -46,8 +46,6 @@
   --tinta-error: #9a2f2f;
   --fondo-aviso: #fdf6e7;
   --borde-aviso: #e8d8a8;
-  --fondo-logro: #fff7ed;
-  --tinta-logro: #8a3c00;
   --radio: 14px;
   --fuente: 'Atkinson Hyperlegible', 'Nunito', "Segoe UI", Verdana, Arial, sans-serif;
 }
@@ -959,8 +957,6 @@ span.detail-navigation-link {
   --tinta-error: #ffb3b3;
   --fondo-aviso: #2e2818;
   --borde-aviso: #6b5a2a;
-  --fondo-logro: #33261a;
-  --tinta-logro: #f5b267;
   --acento-tramites: #7cc4dc;
   --acento-salud: #f2a0b2;
   --acento-vida-diaria: #f5b267;
@@ -995,8 +991,6 @@ span.detail-navigation-link {
   --tinta-error: #ffffff;
   --fondo-aviso: #000000;
   --borde-aviso: #ffffff;
-  --fondo-logro: #000000;
-  --tinta-logro: #ffff00;
   --acento-tramites: #ffff00;
   --acento-salud: #ffff00;
   --acento-vida-diaria: #ffff00;
@@ -2136,7 +2130,7 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
   border-color: transparent;
 }
 
-/* Ported from the suite stylesheet: the hero counters and the achievements page. */
+/* Ported from the suite stylesheet: the hero counters. */
 
 /* Two independent counters (words discovered, words in the dictionary).
    Deliberately not shown as a fraction or percentage of each other. */
@@ -2161,42 +2155,13 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
   color: var(--color-text-soft, inherit);
 }
 
-/* about/index.html — the achievements of this browser: the grid of badges. */
-.page-about .achievements-count {
-  font-weight: 700;
-  color: var(--color-primario-oscuro);
-  margin: 0.75rem 0 0;
+/* The notice of a new achievement: one line, shown once, next to what earned it. */
+.achievement-notice {
+  margin: 0.75rem 0;
+  font-weight: bold;
+  color: var(--color-text);
 }
-.page-about main ul.achievements-grid {
-  list-style: none;
-  padding: 0;
-  margin: 1rem 0 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr));
-  gap: 0.75rem;
-}
-.page-about main li.achievement-badge {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 0.35rem;
-  margin: 0;
-  padding: 1rem 0.75rem;
-  border-radius: 12px;
-  border: 2px solid var(--color-border);
-  background: var(--color-bg);
-}
-.page-about .achievement-badge.unlocked {
-  border-color: var(--color-acento);
-  background: var(--fondo-logro);
-}
-.page-about .achievement-badge.locked .achievement-badge-icon { filter: grayscale(1); opacity: 0.5; }
-.page-about .achievement-badge-icon { font-size: 2rem; }
-.page-about .achievement-badge-name { font-weight: 700; color: var(--color-text); }
-.page-about .achievement-badge-desc { font-size: 0.95rem; color: var(--color-texto-suave); line-height: 1.35; }
-.page-about .achievement-badge-status { font-size: 0.9rem; font-weight: 700; color: var(--color-texto-suave); }
-.page-about .achievement-badge.unlocked .achievement-badge-status { color: var(--tinta-logro); }
+.achievement-notice:empty { display: none; }
 
 /* The home has the dark teal band: its tagline and subtitle take the band's white ink.
    Scoped to the home (data-suite-kind="home"), because the inner pages have a light header. */

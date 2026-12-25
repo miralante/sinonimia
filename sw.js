@@ -27,7 +27,7 @@
    ============================================================ */
 importScripts('./assets/js/dictionary-data.js');
 
-var VERSION = 'sinonimia-v7339';
+var VERSION = 'sinonimia-v7340';
 
 var FILES = [
   './',
@@ -57,7 +57,6 @@ var FILES = [
   './img/logo.svg',
   './about/',
   './about/about.js',
-  './about/achievements-grid.js',
   './about/styles.css',
   './legal/',
   './legal/index.html',
