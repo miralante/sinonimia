@@ -9,7 +9,7 @@
 >
 > **Other language**: [Español](../es/idiomas.md)
 >
-> See [`SPEC.md`](SPEC.md) for *what* Sinonimia is and the content rules
+> See [`product.md`](product.md) for *what* Sinonimia is and the content rules
 > every entry must follow; see [`technical.md`](technical.md) for the
 > full code architecture. This document is the third pillar: it assumes
 > you've read both, and only documents the cross-cutting rules that
@@ -30,7 +30,7 @@ What this policy is **not**:
 - It is **not** "auto-translate one language from another". Each
   language's dictionary is written from scratch in that language,
   picking the words that are genuinely hard **in that language** (see
-  "Why we don't translate word-for-word" in [`SPEC.md`](SPEC.md)'s
+  "Why we don't translate word-for-word" in [`product.md`](product.md)'s
   "Process for expanding content").
 - It is **not** "translate the UI and call it a day". A new language
   needs a real glossary of words in it; the dictionary is the product,
@@ -112,12 +112,12 @@ example. Two rules specific to multi-language content:
 - **`situacion` is a shared key across every language.** Pick from
   `tramites`, `salud`, `vida-diaria`, `finanzas`, `vivienda`,
   `trabajo`, `legal`, `tecnologia`, `seguridad`, `educacion`. These ten
-  categories are the **IADL areas** (see [`SPEC.md`](SPEC.md)), the framework
+  categories are the **IADL areas** (see [`product.md`](product.md)), the framework
   occupational therapy uses for adult-life autonomy — they are not a
   domain taxonomy, and they don't change with the language. If a
   category is genuinely missing for the new language's culture, do
   **not** invent a new one for a handful of words; see "When to add a
-  new `situacion`" in [`SPEC.md`](SPEC.md) for the threshold (a real
+  new `situacion`" in [`product.md`](product.md) for the threshold (a real
   handful of words that justifies it, and a `topic_<key>` label added
   in **every** `I18N` block in the same commit).
 - **`traduccion` is optional.** When set, it's the authoritative
@@ -215,9 +215,9 @@ When adding a language:
   and EN. Add a third block in the new language.
 - **`README.md`** and **`README.es.md`**: when the dictionary reaches
   the threshold described in
-  [`SPEC.md`](SPEC.md) → "Process for expanding content", add a
+  [`product.md`](product.md) → "Process for expanding content", add a
   short "Try it" sentence in the new language.
-- **`doc/{en,es}/SPEC.md`** and **`doc/en/technical.md`** /
+- **`doc/en/product.md`** / **`doc/es/producto.md`** and **`doc/en/technical.md`** /
   **`doc/es/tecnico.md`**: add a one-line note in the multi-language
   section pointing at this document, if the existing text is updated.
 
@@ -316,7 +316,7 @@ language". Keep the distinction.
 
 Cross-listing because it's a multi-language decision:
 
-- See [`SPEC.md`](SPEC.md) → "Process for expanding content" for the
+- See [`product.md`](product.md) → "Process for expanding content" for the
   threshold (a real handful of words, not two or three stray ones).
 - The new key is added to the same `situacion` field in **every**
   language's data file's entries that justify it, and a
@@ -336,7 +336,7 @@ do it if:
 - You're just translating the UI for marketing reasons: the
   dictionary is the product. A language with 5 entries isn't
   useful, and below the 8-word-per-category threshold that
-  [`SPEC.md`](SPEC.md) sets, the topic filter is full of empty boxes.
+  [`product.md`](product.md) sets, the topic filter is full of empty boxes.
 - The "language" is actually a regional variant of an existing one
   (es-ES vs. es-MX): keep it in the same dictionary. The
   per-language progress storage is per *language*, not per locale,
@@ -354,7 +354,7 @@ For the person who just said "let's add Catalan":
 1. `node scripts/content/content-status.js` — see the current per-language
    per-category counts.
 2. Create `assets/js/data.ca.js` with the first ~20 entries in `ca`,
-   following the easy-read rules of [`SPEC.md`](SPEC.md) →
+   following the easy-read rules of [`product.md`](product.md) →
    "Design principle: easy-read language".
 3. Add a `ca` block to `I18N` in `assets/js/i18n.js` (copy `en`, translate
    every key, set `htmlLang: "ca"`, add `languageName_ca: "català"`).

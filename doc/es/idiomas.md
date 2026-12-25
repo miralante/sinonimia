@@ -9,7 +9,7 @@
 >
 > **Otro idioma**: [English](../en/languages.md)
 >
-> Véase [`SPEC.md`](SPEC.md) para saber *qué* es Sinonimia y las
+> Véase [`producto.md`](producto.md) para saber *qué* es Sinonimia y las
 > reglas de contenido que cumple cada entrada; véase
 > [`tecnico.md`](tecnico.md) para la arquitectura completa del
 > código. Este documento es el tercer pilar: asume que has leído los
@@ -32,7 +32,7 @@ Lo que esta política **no** es:
 - **No** es "auto-traducir un idioma a partir de otro". El
   diccionario de cada idioma se escribe desde cero en ese idioma,
   eligiendo las palabras que son difíciles **en ese idioma** (ver
-  "Por qué no se traduce palabra por palabra" en [`SPEC.md`](SPEC.md)
+  "Por qué no se traduce palabra por palabra" en [`producto.md`](producto.md)
   → "Proceso para ampliar el contenido").
 - **No** es "traducir la interfaz y ya está". Un idioma nuevo
   necesita un glosario real de palabras en él; el diccionario es el
@@ -120,13 +120,13 @@ multi-idioma:
 - **`situacion` es una clave compartida por todos los idiomas.**
   Elige entre `tramites`, `salud`, `vida-diaria`, `finanzas`,
   `vivienda`, `trabajo`, `legal`, `tecnologia`, `seguridad`,
-  `educacion`. Estas diez categorías son las **áreas AIVD** (ver [`SPEC.md`](SPEC.md)),
+  `educacion`. Estas diez categorías son las **áreas AIVD** (ver [`producto.md`](producto.md)),
   el marco que usa la terapia ocupacional para la autonomía de la
   vida adulta — no son una taxonomía de dominio, y no cambian con el
   idioma. Si una categoría falta genuinamente en la cultura del
   idioma nuevo, **no** inventes una nueva para un puñado de
   palabras; ver "Cuándo añadir una `situacion` nueva" en
-  [`SPEC.md`](SPEC.md) para el umbral (un puñado real de palabras
+  [`producto.md`](producto.md) para el umbral (un puñado real de palabras
   que la justifique, y una etiqueta `topic_<clave>` añadida en
   **cada** bloque `I18N` en el mismo commit).
 - **`traduccion` es opcional.** Cuando se rellena, es el enlace
@@ -227,10 +227,10 @@ Al añadir un idioma:
 - **`404.html`**: contiene los mismos bloques `data-lang-block`
   para ES y EN. Añade un tercer bloque en el idioma nuevo.
 - **`README.md`** y **`README.es.md`**: cuando el diccionario
-  alcance el umbral descrito en [`SPEC.md`](SPEC.md) → "Proceso
+  alcance el umbral descrito en [`producto.md`](producto.md) → "Proceso
   para ampliar el contenido", añade una frase breve de "Probarlo"
   en el idioma nuevo.
-- **`doc/{en,es}/SPEC.md`** y **`doc/en/technical.md`** /
+- **`doc/en/product.md`** / **`doc/es/producto.md`** y **`doc/en/technical.md`** /
   **`doc/es/tecnico.md`**: añade una note de una línea en la
   sección multi-idioma apuntando a este documento, si se actualiza
   el texto existente.
@@ -336,7 +336,7 @@ idioma". Mantén la distinción.
 
 Lo listamos aquí también porque es una decisión multi-idioma:
 
-- Ver [`SPEC.md`](SPEC.md) → "Proceso para ampliar el contenido"
+- Ver [`producto.md`](producto.md) → "Proceso para ampliar el contenido"
   para el umbral (un puñado real de palabras, no dos o tres
   sueltas).
 - La clave nueva se añade al campo `situacion` de las entradas
@@ -357,7 +357,7 @@ No lo hagas si:
 - Solo vas a traducir la interfaz por motivos de marketing: el
   diccionario es el producto. Un idioma con 5 entradas no es
   útil, y por debajo del umbral de 8 palabras por categoría que
-  fija [`SPEC.md`](SPEC.md), el filtro de tema se llena de casillas
+  fija [`producto.md`](producto.md), el filtro de tema se llena de casillas
   vacías.
 - El "idioma" es en realidad una variante regional de uno ya
   existente (es-ES vs. es-MX): déjalo en el mismo diccionario. El
@@ -377,7 +377,7 @@ Para quien acaba de decir "vamos a añadir catalán":
 1. `node scripts/content/content-status.js` — mira los conteos actuales
    por idioma y categoría.
 2. Crea `assets/js/data.ca.js` con las primeras ~20 entradas en `ca`,
-   siguiendo las reglas de lectura fácil de [`SPEC.md`](SPEC.md) →
+   siguiendo las reglas de lectura fácil de [`producto.md`](producto.md) →
    "Principio de diseño: lectura fácil".
 3. Añade un bloque `ca` a `I18N` en `assets/js/i18n.js` (copia `en`,
    traduce cada clave, pon `htmlLang: "ca"`, añade

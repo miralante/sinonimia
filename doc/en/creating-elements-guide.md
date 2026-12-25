@@ -50,7 +50,7 @@ Each entry follows the schema in [`technical.md`](technical.md) §"Data
 model". Minimum required fields:
 
 - `palabra` (the word itself, in the dictionary's language).
-- `definicion` (easy-read definition, see [`SPEC.md`](SPEC.md)).
+- `definicion` (easy-read definition, see [`product.md`](product.md)).
 - `ejemplo` (an example sentence in the same language).
 - `categoria` (one of the topics listed in
   [`activities.md`](activities.md) §1).
@@ -68,7 +68,7 @@ Optional fields:
 ### 2.3 The "word must be hard in its own language" rule
 
 This is the single most important editorial rule (see
-[`SPEC.md`](SPEC.md) "Process for expanding content"). Sinonimia
+[`product.md`](product.md) "Process for expanding content"). Sinonimia
 **does not translate word-for-word** between dictionaries: each
 language picks the words that are genuinely hard **in that
 language**. A Spanish technical or bureaucratic term that has no English
@@ -89,7 +89,7 @@ follow:
 - **Everyday vocabulary** (no clinical or technical jargon left
   unexplained).
 - **Short sentences** (see UNE 153101 rules summarised in
-  [`SPEC.md`](SPEC.md)).
+  [`product.md`](product.md)).
 - **No clinical labels** about the reader (the entry never says "for
   people with X").
 
@@ -217,7 +217,7 @@ steps to candidates from every source and to entries already in the dictionary.
 - Review all hard senses of a word. Each independent sense that meets the
   criteria may have its own entry with its own `id`, `situacion`, and
   `definicion`; do not add a parenthetical clarification to the headword
-  (see "Words with double meaning" in `SPEC.md`).
+  (see "Words with double meaning" in `product.md`).
 - Automatic mining rejects a word only when its lemma already appears in an
   entry's `word` field. If it appears as a synonym, do not treat it as missing
   or reject it automatically: check which sense the entry covers and whether
@@ -353,7 +353,7 @@ search.
 
 ## 5. The technical recipe
 
-With the word chosen, write the entry using SPEC.md's easy-read
+With the word chosen, write the entry using product.md's easy-read
 rules and add it by editing `assets/js/data.<lang>.js` (and **only** that
 file). The validator (`scripts/checks/check.js`) runs over every language in
 a single pass and will reject:
@@ -362,7 +362,7 @@ a single pass and will reject:
 - An entry whose topic is not in the catalogue.
 - A duplicate word in the same language.
 - An entry missing the easy-read rule checks described in
-  [`SPEC.md`](SPEC.md).
+  [`product.md`](product.md).
 
 Before opening the PR:
 
@@ -399,7 +399,7 @@ node scripts/checks/check.js
 - Technical recipe:
   [`technical.md`](technical.md).
 - Product non-negotiables:
-  [`SPEC.md`](SPEC.md).
+  [`product.md`](product.md).
 - Candidate word sources:
   [`sources-guide.md`](sources-guide.md).
 - Catalogue of words and games:

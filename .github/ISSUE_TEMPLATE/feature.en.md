@@ -10,7 +10,7 @@
 
 ## Accessibility impact
 
-<!-- How does it fit the non-negotiable principles in the SPEC
+<!-- How does it fit the non-negotiable principles in the spec.md
 (easy reading, WCAG AA contrast, keyboard navigation, adjustable
 font size, high contrast)? -->
 

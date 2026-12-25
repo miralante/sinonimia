@@ -15,7 +15,10 @@ doc/
 ├── es/
 │   ├── indice.md   ← Este archivo (punto de entrada, ES)
 │   ├── roles.md    ← Roles del proyecto
-│   ├── SPEC.md     ← Definición de producto
+│   ├── spec.md                 ← Principios generales y mapa de los cuatro documentos
+│   ├── producto.md             ← Qué es la app: lo propio de este producto
+│   ├── diseno.md               ← Diseño e interfaz
+│   ├── accesibilidad.md        ← Accesibilidad y persona usuaria (común a la suite)
 │   ├── README.md   ← Introducción en lectura fácil (orientada a la audiencia)
 │   ├── tecnico.md  ← Arquitectura técnica
 │   ├── idiomas.md  ← Añadir/extendiendo idiomas (canónico, ES)
@@ -25,7 +28,10 @@ doc/
 └── en/
     ├── index.md    ← Entry point, EN
     ├── roles.md    ← Project roles
-    ├── SPEC.md     ← Product definition
+    ├── spec.md                 ← General principles and map of the four documents
+    ├── product.md              ← What the app is: what belongs to this product
+    ├── design.md               ← Design and interface
+    ├── accessibility.md        ← Accessibility and the user (shared by the suite)
     ├── technical.md ← Technical architecture
     ├── languages.md ← Adding/extending languages (canonical, EN)
     ├── creating-elements-guide.md ← How to create entries: criteria,
@@ -43,8 +49,11 @@ y la licencia viven en la raíz del repositorio junto con el
 
 | Si quieres… | Empieza por… |
 |---|---|
-| Entender qué es Sinonimia y para quién es | [`SPEC.md`](SPEC.md) |
-| 👤 Persona usuaria o familiar | [`README.md`](README.md) |
+| Conocer los principios generales de la suite | [`spec.md`](spec.md) |
+| Entender qué es Sinonimia y para quién es | [`producto.md`](producto.md) |
+| Ver el diseño y la interfaz | [`diseno.md`](diseno.md) |
+| Conocer las reglas de accesibilidad y a la persona usuaria | [`accesibilidad.md`](accesibilidad.md) |
+| 👤 Persona usuaria o familiar | [`readme.md`](readme.md) |
 | Saber quién participa en el proyecto y cómo | [`roles.md`](roles.md) |
 | Añadir una palabra nueva | [`../../CONTRIBUTING.es.md`](../../CONTRIBUTING.es.md) |
 | Añadir o extender un idioma | [`idiomas.md`](idiomas.md) |

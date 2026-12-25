@@ -19,7 +19,7 @@ headword is proposed, when a category is rebalanced, or when the
 easy-read examples are reviewed, this is the document to read
 first.
 
-> **Source of truth for product rules**: [`SPEC.md`](SPEC.md).
+> **Source of truth for product rules**: [`product.md`](product.md).
 > **Editorial criteria, pedagogy, and easy-read writing rules**:
 > [`creating-elements-guide.md`](creating-elements-guide.md).
 > **Sources for discovering candidate words**:
@@ -111,7 +111,7 @@ Both games read the same entry shape and never bypass the
 - Recognising bureaucratic jargon in everyday text.
 - Mapping a hard word to an everyday synonym.
 - Reading a definition written at the "lectura fácil" reading
-  level (UNE 153101; see [`SPEC.md`](SPEC.md) §3.3).
+  level (UNE 153101; see [`accessibility.md`](accessibility.md) §2).
 - Using the example sentence as a contextual cue.
 
 ---
@@ -119,7 +119,7 @@ Both games read the same entry shape and never bypass the
 ## 6. Restrictions and forbidden content
 
 - **No clinical / disability mention in any user-facing surface**
-  (see [`SPEC.md`](SPEC.md) § "Mandatory rule: zero mentions in
+  (see [`product.md`](product.md) § "Mandatory rule: zero mentions in
   the user-facing product"). `scripts/checks/check.js` enforces this on
   `index.html` and `assets/js/i18n.js` with a blocklist scan.
 - **Dictionary entries that name a clinical concept by its

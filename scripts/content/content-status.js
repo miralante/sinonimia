@@ -4,9 +4,9 @@
  *   node scripts/content/content-status.js
  *
  * This is the first step of the content-growth process documented in
- * doc/en/spec.md ("Process for expanding content"). It does NOT write or
+ * doc/en/product.md ("Process for expanding content"). It does NOT write or
  * suggest definitions — writing a lectura-fácil definition needs editorial
- * judgment (see doc/en/spec.md's writing rules) and can't be templated safely.
+ * judgment (see doc/en/product.md's writing rules) and can't be templated safely.
  * What it CAN automate is the bookkeeping a human (or an AI agent) needs
  * before adding words, without ever having to open the raw
  * assets/js/data.<lang>.js files (over a megabyte each, tens of thousands of
@@ -36,7 +36,7 @@ const fs = require("fs");
 const path = require("path");
 
 const ROOT = path.join(__dirname, '..', '..');
-const MIN_WORDS_PER_TOPIC = 8; // matches doc/en/spec.md's "un puñado de palabras reales"
+const MIN_WORDS_PER_TOPIC = 8; // matches doc/en/product.md's "un puñado de palabras reales"
 const detailed = process.argv.includes("--detalle") || process.argv.includes("--detail");
 
 function argValue(flag) {
@@ -159,7 +159,7 @@ if (languages.length > 1) {
 
 console.log(
   "Next step: pick a topic flagged above, research candidate words for it\n" +
-  "(see \"Process for expanding content\" in doc/en/spec.md). Re-run scoped\n" +
+  "(see \"Process for expanding content\" in doc/en/product.md). Re-run scoped\n" +
   "to it — e.g. node scripts/content/content-status.js --detalle --categoria " +
   (categoriaFilter || "<topic>") + " --lang " + (langFilter || "<es|en>") + " —\n" +
   "to see existing headwords, synonyms, definiciones and ejemplos so you\n" +

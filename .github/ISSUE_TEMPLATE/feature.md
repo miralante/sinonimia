@@ -10,7 +10,7 @@
 
 ## Impacto en accesibilidad
 
-<!-- ¿Cómo encaja con los principios no negociables del SPEC
+<!-- ¿Cómo encaja con los principios no negociables del spec.md
 (lectura fácil, contraste AA, navegación por teclado, texto
 ajustable, alto contraste)? -->
 

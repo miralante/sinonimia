@@ -29,7 +29,7 @@ se entiendan a la primera. No tiene build, ni backend, ni dependencias.
 Sinonimia es un **diccionario en lenguaje llano para palabras difíciles**: las que aparecen en
 trámites, justicia y salud, más una sección más pequeña de conocimiento de la vida diaria. Cada
 entrada sigue las reglas de lectura fácil. La definición del producto, con esas reglas, está en
-[`doc/es/SPEC.md`](doc/es/SPEC.md).
+[`doc/es/producto.md`](doc/es/producto.md).
 
 Sinonimia es una de las siete apps de la suite **Miralante**; ver
 [🌐 La suite Miralante](#-la-suite-miralante--proyectos-del-grupo) más abajo.
@@ -42,10 +42,10 @@ Sinonimia es una de las siete apps de la suite **Miralante**; ver
 - 🪶 **Mantenerse sin dependencias**: HTML, CSS y JavaScript puros, sin llamadas a APIs de ningún tipo.
 - 🌐 **Mantenerse bilingüe**: el español es la fuente de verdad; el inglés mantiene paridad.
 - 🔒 **Llevar todas las entradas en el paquete**: las palabras nunca se piden a un servidor remoto.
-- 🖐️ **Cumplir WCAG AA de contraste y el nivel de lectura fácil** ([`doc/es/SPEC.md`](doc/es/SPEC.md) §3.6).
+- 🖐️ **Cumplir WCAG AA de contraste y el nivel de lectura fácil** ([`doc/es/accesibilidad.md`](doc/es/accesibilidad.md) §4).
 - 🚫 **No esconder contenido detrás del juego**: los juegos existen, pero no son una puerta de entrada.
 
-Cada objetivo está respaldado por una sección de [`doc/es/SPEC.md`](doc/es/SPEC.md).
+Cada objetivo está respaldado por una sección de [`doc/es/spec.md`](doc/es/spec.md).
 
 ---
 
@@ -79,7 +79,10 @@ Empieza por este índice y abre el documento que responde a tu pregunta.
 
 | Quiero… | Leer |
 |---|---|
-| Entender qué es Sinonimia y las reglas de lectura fácil | [`doc/es/SPEC.md`](doc/es/SPEC.md) |
+| Conocer los principios generales de la suite | [`doc/es/spec.md`](doc/es/spec.md) |
+| Entender qué es Sinonimia y para quién es | [`doc/es/producto.md`](doc/es/producto.md) |
+| Ver el diseño y la interfaz | [`doc/es/diseno.md`](doc/es/diseno.md) |
+| Conocer las reglas de accesibilidad y a la persona usuaria | [`doc/es/accesibilidad.md`](doc/es/accesibilidad.md) |
 | Saber quién hace qué | [`doc/es/roles.md`](doc/es/roles.md) |
 | Ver cómo está construida la app | [`doc/es/tecnico.md`](doc/es/tecnico.md) |
 | Añadir o cambiar un idioma | [`doc/es/i18n.md`](doc/es/i18n.md) |
@@ -109,7 +112,7 @@ node scripts/content/content-status.js
 node scripts/content/content-status.js --detalle --categoria <categoría> --lang <es|en>
 ```
 
-El proceso para ampliar el diccionario está en [`doc/es/SPEC.md`](doc/es/SPEC.md). Los pictogramas
+El proceso para ampliar el diccionario está en [`doc/es/spec.md`](doc/es/spec.md). Los pictogramas
 nuevos deben mantener su licencia y su atribución (ver la sección Licencia).
 
 ---

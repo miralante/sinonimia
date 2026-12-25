@@ -13,8 +13,8 @@
 ## 1. El diccionario en sí (la "actividad" principal)
 
 El diccionario es el corazón del proyecto. Cada entrada sigue la
-forma definida en [`SPEC.md`](SPEC.md) y las reglas editoriales de la
-sección "Proceso para ampliar el contenido" de [`SPEC.md`](SPEC.md).
+forma definida en [`producto.md`](producto.md) y las reglas editoriales de la
+sección "Proceso para ampliar el contenido" de [`producto.md`](producto.md).
 Cada entrada contiene, como mínimo:
 
 - La **palabra** en sí (en el idioma del diccionario).
@@ -62,7 +62,7 @@ de datos de "actividad" aparte.
 Los juegos son cortos a propósito: una sesión son **5–10
 preguntas**, no un examen. Recompensan el progreso con **mensajes
 de ánimo en lectura fácil**, no con estrellas ni puntuación. No hay
-estado de fallo ni feedback negativo (ver [`SPEC.md`](SPEC.md) §3).
+estado de fallo ni feedback negativo (ver [`producto.md`](producto.md) §4.1).
 
 ## 3. Palabra del día y "Sorpréndeme"
 
@@ -89,12 +89,12 @@ para la nota de privacidad para familias.
 Esta es la tarea del rol de apoyo. La versión corta:
 
 1. Elige un tema y una palabra que sea genuinamente difícil **en el
-   idioma de destino** (ver [`SPEC.md`](SPEC.md) "Proceso para
+   idioma de destino** (ver [`producto.md`](producto.md) "Proceso para
    ampliar el contenido").
 2. Comprueba que la palabra no esté ya cubierta con una definición
    parecida (`node scripts/content/content-status.js --detalle`).
 3. Escribe la entrada siguiendo las reglas de lectura fácil de
-   [`SPEC.md`](SPEC.md).
+   [`producto.md`](producto.md).
 4. Busca e inspecciona un pictograma
    (`node scripts/content/search-pictogram.js`).
 5. Valida antes de abrir el PR: `node scripts/checks/check.js`.
@@ -108,7 +108,7 @@ procedimiento para crear la entrada están en
 
 ## Ver también
 
-- Producto: [`SPEC.md`](SPEC.md).
+- Producto: [`producto.md`](producto.md).
 - Arquitectura: [`tecnico.md`](tecnico.md).
 - Idiomas: [`idiomas.md`](idiomas.md).
 - Fuentes para buscar palabras: [`guia-fuentes.md`](guia-fuentes.md).

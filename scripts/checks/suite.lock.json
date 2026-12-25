@@ -45,7 +45,7 @@
     },
     "CLAUDE.md": {
       "type": "reviewed",
-      "id": "a3f960e361e7066be655f0566787e6e34616a3f5"
+      "id": "d7bcf37b89ccfbb5dee89393f4d97517dd4a726b"
     },
     "CODE_OF_CONDUCT.es.md": {
       "type": "copy",
@@ -59,19 +59,19 @@
     },
     "CONTRIBUTING.es.md": {
       "type": "reviewed",
-      "id": "860609444ee6c982d0e28d779c64093749342ae9"
+      "id": "aade252836f85ffa05979ba7e8818c78c6104d25"
     },
     "CONTRIBUTING.md": {
       "type": "reviewed",
-      "id": "be942f7d70c2f19ae4c76695fe18676f95350163"
+      "id": "4f63d2845b83e98c2310cfc1fd197770a0611fd8"
     },
     "README.es.md": {
       "type": "reviewed",
-      "id": "36bd323f050a35549e2a35fc88f86d13e8b0736d"
+      "id": "cf18e4c2ed05c9d4e767e8cdbf2c2bb4b66ef750"
     },
     "README.md": {
       "type": "reviewed",
-      "id": "8282a99a674c3a4e9034af73b0a00a8d5d1c3202"
+      "id": "a7e78fe96feb9c9cd29e742270e17a4f76abeb92"
     },
     "SECURITY.es.md": {
       "type": "rendered",
@@ -150,23 +150,63 @@
       "type": "rendered",
       "id": "d927993b651d2b5cd99eebbdbd97b5ac4025562d"
     },
+    "doc/en/accessibility.md": {
+      "type": "copy",
+      "from": "doc/en/accessibility.md",
+      "id": "e27251c65742fee2b34a712916d56cf89d06c2bf"
+    },
+    "doc/en/design.md#design": {
+      "type": "copy",
+      "from": "doc/templates/doc/en/design.md",
+      "id": "6e44988d3668afd688f01b357aebb165b21b924b"
+    },
     "doc/en/i18n.md": {
       "type": "reviewed",
-      "id": "4c0ceb4f64bfdf0f9b421bd54d801004c4f12405"
+      "id": "a054db1ddc92c75f4452b95cc385bd5b3a04fd2c"
     },
     "doc/en/roles.md": {
       "type": "copy",
       "from": "doc/en/roles.md",
       "id": "da730f6f86d5b4fa68418e1d43fba3f39be75b87"
     },
+    "doc/en/spec.md#spec": {
+      "type": "copy",
+      "from": "doc/templates/doc/en/spec.md",
+      "id": "b1892704dd7fb7e2c5b6bf339bfcb44e877843ab"
+    },
+    "doc/en/technical.md#technical": {
+      "type": "copy",
+      "from": "doc/templates/doc/en/technical.md",
+      "id": "b87e3172c561de40fc1a2bea242453ea5f3aa9c6"
+    },
+    "doc/es/accesibilidad.md": {
+      "type": "copy",
+      "from": "doc/es/accesibilidad.md",
+      "id": "faccd4e4cba4d0f6104cb2456f2059285473093c"
+    },
+    "doc/es/diseno.md#design": {
+      "type": "copy",
+      "from": "doc/templates/doc/es/diseno.md",
+      "id": "0ce33cb235c7f13538790a59a32d2b3201b62853"
+    },
     "doc/es/i18n.md": {
       "type": "reviewed",
-      "id": "4efebc37fcd54fde5145e9f4696fa32cf8ceb0a2"
+      "id": "0f36379e5888b0789c3c0a876c884ba9b690fcff"
     },
     "doc/es/roles.md": {
       "type": "copy",
       "from": "doc/es/roles.md",
       "id": "d513027aaaab8313a83811329a708e97a2f6a99a"
+    },
+    "doc/es/spec.md#spec": {
+      "type": "copy",
+      "from": "doc/templates/doc/es/spec.md",
+      "id": "2c648ed9be991b6acac480d9cabf31fd3aad75dc"
+    },
+    "doc/es/tecnico.md#technical": {
+      "type": "copy",
+      "from": "doc/templates/doc/es/tecnico.md",
+      "id": "0fb0d5352b02f994422a4a45186ad74e9aa097c7"
     },
     "scripts/browser/contrast/discover-pages.mjs": {
       "type": "copy",
@@ -201,7 +241,7 @@
     "scripts/checks/check-common.js": {
       "type": "copy",
       "from": "scripts/suite/check-common.js",
-      "id": "8b02ce3a2342ac4b3acf1e79354638f6f5cc7b47"
+      "id": "3ade4967137088edd745c1f619d8d090895a4374"
     },
     "scripts/checks/check-config.js": {
       "type": "copy",
@@ -231,7 +271,7 @@
     "scripts/checks/check-suite-docs.js": {
       "type": "copy",
       "from": "scripts/suite/check-suite-docs.js",
-      "id": "3d22ab198e106341dfdbd0b029e288f8ba5d9735"
+      "id": "6c0fe8f725db14d6c400820877aaaf878942f020"
     },
     "scripts/checks/check-suite-i18n-doc.js": {
       "type": "copy",
@@ -261,7 +301,7 @@
     "scripts/checks/suite-lock.js": {
       "type": "copy",
       "from": "scripts/suite/suite-lock.js",
-      "id": "5b15023ef36fa6f13c19d6e48537eb023d516e25"
+      "id": "6226f5104537b46fadf7b1d34a01db15c8a051f0"
     },
     "scripts/checks/suite-markup.js": {
       "type": "copy",

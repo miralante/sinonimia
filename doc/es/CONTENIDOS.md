@@ -21,7 +21,7 @@ o cuando se revisen los ejemplos en lectura fácil, este es el
 documento a leer primero.
 
 > **Fuente de verdad de las reglas de producto**:
-> [`SPEC.md`](SPEC.md).
+> [`producto.md`](producto.md).
 > **Criterios editoriales, pedagogía y reglas de escritura en lectura fácil**:
 > [`guia-crear-elementos.md`](guia-crear-elementos.md).
 > **Fuentes para descubrir palabras candidatas**:
@@ -117,7 +117,7 @@ capa de localización `assets/js/i18n.js`. Ver
 - Reconocer jerga burocrática en textos cotidianos.
 - Mapear una palabra difícil a un sinónimo cotidiano.
 - Leer una definición escrita a nivel de lectura fácil
-  (UNE 153101; ver [`SPEC.md`](SPEC.md) §3.3).
+  (UNE 153101; ver [`accesibilidad.md`](accesibilidad.md) §2).
 - Usar la frase de ejemplo como pista contextual.
 
 ---
@@ -125,7 +125,7 @@ capa de localización `assets/js/i18n.js`. Ver
 ## 6. Restricciones y contenido prohibido
 
 - **Ninguna mención clínica o de discapacidad en ninguna
-  superficie visible para el usuario** (ver [`SPEC.md`](SPEC.md)
+  superficie visible para el usuario** (ver [`producto.md`](producto.md)
   § "Regla obligatoria: cero menciones en el producto visible").
   `scripts/checks/check.js` lo aplica sobre `index.html` y `assets/js/i18n.js`
   con un escaneo de lista negra.

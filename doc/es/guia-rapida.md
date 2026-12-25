@@ -87,7 +87,7 @@ Sinonimia **no tiene estado de fallo** en los juegos. Un emparejamiento
 erróneo o una frase fuera de orden producen un mensaje amable
 del tipo "casi, inténtalo otra vez". **No hay estrellas**, **no
 hay puntuación**, **no hay feedback negativo** — ver
-[`SPEC.md`](SPEC.md) §3.
+[`producto.md`](producto.md) §4.1.
 
 ## 7. Progreso y palabras aprendidas
 
@@ -128,7 +128,7 @@ esos apartados aplican idénticamente a Sinonimia.
 
 ## 12. Más ayuda
 
-- Producto: [`SPEC.md`](SPEC.md).
+- Producto: [`producto.md`](producto.md).
 - Arquitectura: [`tecnico.md`](tecnico.md).
 - Catálogo de palabras y juegos: [`actividades.md`](actividades.md).
 - Idiomas: [`idiomas.md`](idiomas.md).

@@ -82,7 +82,7 @@ state.
 Sinonimia has **no failure state** in the games. A wrong match or
 out-of-order sentence produces a friendly "almost there, try again"
 message. There are **no stars**, **no score**, **no negative
-feedback** — see [`SPEC.md`](SPEC.md) §3.
+feedback** — see [`product.md`](product.md) §4.1.
 
 ## 7. Progress and known words
 
@@ -121,7 +121,7 @@ apply identically to Sinonimia.
 
 ## 12. More help
 
-- Product: [`SPEC.md`](SPEC.md).
+- Product: [`product.md`](product.md).
 - Architecture: [`technical.md`](technical.md).
 - Word and games catalogue: [`activities.md`](activities.md).
 - Languages: [`languages.md`](languages.md).

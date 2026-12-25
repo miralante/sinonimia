@@ -15,7 +15,10 @@ doc/
 ├── es/
 │   ├── indice.md   ← Entry point, ES
 │   ├── roles.md    ← Project roles
-│   ├── SPEC.md     ← Product definition
+│   ├── spec.md                 ← Principios generales y mapa de los cuatro documentos
+│   ├── producto.md             ← Qué es la app: lo propio de este producto
+│   ├── diseno.md               ← Diseño e interfaz
+│   ├── accesibilidad.md        ← Accesibilidad y persona usuaria (común a la suite)
 │   ├── tecnico.md  ← Technical architecture
 │   ├── idiomas.md  ← Adding/extending languages (canonical, ES)
 │   ├── guia-crear-elementos.md ← How to create entries: criteria,
@@ -24,7 +27,10 @@ doc/
 └── en/
     ├── index.md    ← This file (entry point, EN)
     ├── roles.md    ← Project roles
-    ├── SPEC.md     ← Product definition
+    ├── spec.md                 ← General principles and map of the four documents
+    ├── product.md              ← What the app is: what belongs to this product
+    ├── design.md               ← Design and interface
+    ├── accessibility.md        ← Accessibility and the user (shared by the suite)
     ├── README.md   ← Easy-read intro (audience-first)
     ├── technical.md ← Technical architecture
     ├── languages.md ← Adding/extending languages (canonical, EN)
@@ -43,8 +49,11 @@ the license live at the repository root alongside
 
 | If you want to… | Start with |
 |---|---|
-| Understand what Sinonimia is and who it's for | [`SPEC.md`](SPEC.md) |
-| 👤 End user or family member | [`README.md`](README.md) |
+| Learn the general principles of the suite | [`spec.md`](spec.md) |
+| Understand what Sinonimia is and who it is for | [`product.md`](product.md) |
+| See the design and the interface | [`design.md`](design.md) |
+| Learn the accessibility rules and who the user is | [`accessibility.md`](accessibility.md) |
+| 👤 End user or family member | [`readme.md`](readme.md) |
 | Know who participates in the project and how | [`roles.md`](roles.md) |
 | Add a new word | [`../../CONTRIBUTING.md`](../../CONTRIBUTING.md) |
 | Add or extend a language | [`languages.md`](languages.md) |

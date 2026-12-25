@@ -51,7 +51,7 @@ Cada entrada sigue el esquema definido en [`tecnico.md`](tecnico.md)
 §"Modelo de datos". Campos obligatorios:
 
 - `palabra` (la palabra en sí, en el idioma del diccionario).
-- `definicion` (definición en lectura fácil, ver [`SPEC.md`](SPEC.md)).
+- `definicion` (definición en lectura fácil, ver [`producto.md`](producto.md)).
 - `ejemplo` (una frase de ejemplo en el mismo idioma).
 - `categoria` (uno de los temas listados en
   [`actividades.md`](actividades.md) §1).
@@ -68,7 +68,7 @@ Campos opcionales:
 
 ### 2.3 La regla "la palabra debe ser difícil en su propio idioma"
 
-Esta es la regla editorial más importante (ver [`SPEC.md`](SPEC.md)
+Esta es la regla editorial más importante (ver [`producto.md`](producto.md)
 "Proceso para ampliar el contenido"). Sinonimia **no traduce
 palabra por palabra** entre diccionarios: cada idioma elige las
 palabras que son genuinamente difíciles **en ese idioma**. Un
@@ -90,7 +90,7 @@ debe cumplir:
 - **Vocabulario cotidiano** (sin jerga clínica o técnica sin
   explicar).
 - **Frases cortas** (ver las reglas UNE 153101 resumidas en
-  [`SPEC.md`](SPEC.md)).
+  [`producto.md`](producto.md)).
 - **Sin etiquetas clínicas** sobre quien lee (la entrada nunca dice
   "para personas con X").
 
@@ -251,7 +251,7 @@ concreto: una acepción excluida no invalida automáticamente las demás.
 - Revisa todas las acepciones difíciles de una palabra. Cada significado
   independiente que cumpla los criterios puede tener su propia ficha, con
   `id`, `situacion` y `definicion`; no lo añadas entre paréntesis al lema
-  (ver «Palabras con doble significado» en `SPEC.md`).
+  (ver «Palabras con doble significado» en `producto.md`).
 - La minería automática descarta una palabra solo si su lema ya aparece en
   el campo `palabra` de una entrada. Si aparece como sinónimo, no la des por
   ausente ni la descartes automáticamente: revisa qué acepción cubre la ficha
@@ -396,7 +396,7 @@ de línea a pelo.
 ## 5. La receta técnica
 
 Con la palabra ya elegida, redacta la entrada con las reglas de
-lectura fácil de `SPEC.md` y añádela editando `assets/js/data.<lang>.js` (y
+lectura fácil de `producto.md` y añádela editando `assets/js/data.<lang>.js` (y
 **solo** ese fichero). El validador (`scripts/checks/check.js`) recorre
 todos los idiomas en una sola pasada y rechaza:
 
@@ -404,7 +404,7 @@ todos los idiomas en una sola pasada y rechaza:
 - Una entrada cuya categoría no está en el catálogo.
 - Una palabra duplicada en el mismo idioma.
 - Una entrada que incumple las comprobaciones de lectura fácil
-  descritas en [`SPEC.md`](SPEC.md).
+  descritas en [`producto.md`](producto.md).
 
 Antes de abrir el PR:
 
@@ -442,7 +442,7 @@ node scripts/checks/check.js
 - Receta técnica:
   [`tecnico.md`](tecnico.md).
 - Reglas innegociables del producto:
-  [`SPEC.md`](SPEC.md).
+  [`producto.md`](producto.md).
 - Guía de fuentes para buscar candidatas:
   [`guia-fuentes.md`](guia-fuentes.md).
 - Catálogo de palabras y juegos:

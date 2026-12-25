@@ -67,7 +67,7 @@ dedicado):
 | # | Rol | Lee primero |
 |---|---|---|
 | 1 | 👤 **Persona usuaria** | La app — nunca este fichero. |
-| 3 | 💻 **Persona constructora** (contenido o código) | Este fichero, más el `doc/es/SPEC.md`, el `doc/es/tecnico.md` y el `CLAUDE.md`. |
+| 3 | 💻 **Persona constructora** (contenido o código) | Este fichero, más el `doc/es/producto.md`, el `doc/es/tecnico.md` y el `CLAUDE.md`. |
 
 > Las decisiones puramente técnicas viven en el rol de persona
 > constructora, **no porque se ignore a la persona usuaria, sino
@@ -81,7 +81,7 @@ dedicado):
 ## 📝 Qué puedes aportar
 
 - **Añadir una nueva palabra** con definición, sinónimo, dos ejemplos
-  y un pictograma (ver `doc/es/SPEC.md` para las reglas de lectura
+  y un pictograma (ver `doc/es/producto.md` para las reglas de lectura
   fácil).
 - **Añadir un nuevo idioma** (cobertura completa o parcial).
 - **Revisar la redacción** de entradas existentes (estilo de lectura
@@ -103,7 +103,7 @@ pipeline del maintainer.
 
 ### Corrección de copy / palabra nueva
 
-1. Lee `doc/es/SPEC.md` — no es opcional. Contiene las reglas de
+1. Lee `doc/es/producto.md` — no es opcional. Contiene las reglas de
    lectura fácil, la arquitectura multi-idioma y las restricciones
    innegociables de producto.
 2. Busca la palabra en todo el diccionario del idioma con
@@ -169,7 +169,7 @@ cualquier idioma que figure en `assets/js/dictionary-data.js`.
 
 ### Mejora de accesibilidad
 
-Lee primero el `doc/es/SPEC.md` §3 — las restricciones innegociables
+Lee primero el `doc/es/spec.md` §2 — las restricciones innegociables
 viven ahí (botones ≥ 64×64 px, contraste WCAG AA con AAA como
 objetivo de diseño, copy en lectura fácil, feedback sin presión).
 Cualquier cosa que las rompa será rechazada.
@@ -206,7 +206,7 @@ casi nunca lo es — abre un issue antes.
 - **Añadir analítica / telemetría / llamadas a terceros.**
 - **Datos personales** de cualquier tipo.
 - **Bloquear contenido detrás de un juego** — ver
-  `doc/es/SPEC.md`.
+  `doc/es/producto.md`.
 - **Una SPA, un router o un paso de build.**
 
 ---

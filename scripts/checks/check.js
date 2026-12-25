@@ -494,7 +494,7 @@ if (errorCount > 0) {
 
 
 // --- 7. The user-facing product never names disability or minors ---
-// doc/en/spec.md's rule ("Mandatory rule: zero mentions in the user-facing
+// doc/en/accessibility.md §6 ("Mandatory rule: zero mentions in the user-facing
 // product"): every page a visitor can actually reach — index.html,
 // assets/js/i18n.js, and anything under about/ (it's deployed, unauthenticated,
 // and listed in sitemap.xml, so "noindex" and "not linked" don't make it
@@ -565,7 +565,7 @@ const aboutTargets = fs.existsSync(aboutDir)
       hit = normalized.indexOf(normalize(term)) !== -1;
     }
     if (hit) {
-      fail(target.file + ": contains \"" + term + "\" — no page a visitor can reach may mention disability, occupational therapy, or minors (see doc/en/spec.md)");
+      fail(target.file + ": contains \"" + term + "\" — no page a visitor can reach may mention disability, occupational therapy, or minors (see doc/en/accessibility.md §6)");
     }
   });
 });

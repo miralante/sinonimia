@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /*
  * Corpus-based candidate finder — the concrete tool for the "corpus +
- * ontología" technique documented in doc/en/spec.md's "Process for
+ * ontología" technique documented in doc/en/product.md's "Process for
  * expanding content", step 3.
  *
  * Given a domain corpus (a text file YOU curate — paste real excerpts of
@@ -21,7 +21,7 @@
  * covered, that it genuinely belongs in this category (an ontology like
  * UMLS/SNOMED CT for `salud` or EuroVoc for `legal` can help here, but its
  * taxonomy doesn't map 1:1 onto Sinonimia's seven AIVD categories — see
- * doc/en/spec.md), and that it's worth an entry at all.
+ * doc/en/product.md), and that it's worth an entry at all.
  *
  * General-language baseline: hermitdave/FrequencyWords
  * (https://github.com/hermitdave/FrequencyWords), word-frequency lists
@@ -251,7 +251,7 @@ const MIN_DOMAIN_COUNT = 2; // ignore one-off typos/noise in the corpus
     "node scripts/content/content-status.js --detalle --categoria <categoria> --lang " + lang + "\n" +
     "que no está ya cubierto bajo otro sinónimo ni con el mismo escenario\n" +
     "de ejemplo, elige a mano en qué categoría encaja, y sigue el resto del\n" +
-    "proceso de doc/en/spec.md (escribir la entrada, buscar pictograma con\n" +
+    "proceso de doc/en/product.md (escribir la entrada, buscar pictograma con\n" +
     "search-pictogram.js, validar con check.js)."
   );
 })();

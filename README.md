@@ -29,7 +29,7 @@ the first read. It has no build, no backend and no dependencies.
 Sinonimia is a **plain-language dictionary for difficult words**: the words that appear in
 paperwork, justice and health, plus a smaller section of everyday knowledge. Every entry
 follows the easy-read rules. The product definition, including those rules, is in
-[`doc/en/SPEC.md`](doc/en/SPEC.md).
+[`doc/en/spec.md`](doc/en/spec.md).
 
 Sinonimia is part of the **Miralante** suite; see [🌐 The Miralante suite](#-the-miralante-suite--projects-in-the-suite) below.
 
@@ -43,10 +43,10 @@ More: [About this project](https://sinonimia.apptonomia.uk/about/) and [Privacy]
 - 🪶 **Stay dependency-free**: plain HTML, CSS and JavaScript, with no API calls of any kind.
 - 🌐 **Stay bilingual**: Spanish is the source of truth, English keeps parity.
 - 🔒 **Keep every entry in the bundle**: words are never fetched from a remote server.
-- 🖐️ **Meet WCAG AA contrast and the easy-read reading level** ([`doc/en/SPEC.md`](doc/en/SPEC.md) §3.6).
+- 🖐️ **Meet WCAG AA contrast and the easy-read reading level** ([`doc/en/accessibility.md`](doc/en/accessibility.md) §4).
 - 🚫 **Never gate content behind a game**: games exist, but they are not a way in.
 
-Each goal is backed by a section of [`doc/en/SPEC.md`](doc/en/SPEC.md).
+Each goal is backed by a section of [`doc/en/spec.md`](doc/en/spec.md).
 
 ---
 
@@ -80,7 +80,10 @@ Start from this index and open the document that answers your question.
 
 | I want to… | Read |
 |---|---|
-| Understand what Sinonimia is and the easy-read rules | [`doc/en/SPEC.md`](doc/en/SPEC.md) |
+| Learn the general principles of the suite | [`doc/en/spec.md`](doc/en/spec.md) |
+| Understand what Sinonimia is and who it is for | [`doc/en/product.md`](doc/en/product.md) |
+| See the design and the interface | [`doc/en/design.md`](doc/en/design.md) |
+| Learn the accessibility rules and who the user is | [`doc/en/accessibility.md`](doc/en/accessibility.md) |
 | Know who does what | [`doc/en/roles.md`](doc/en/roles.md) |
 | See how the app is built | [`doc/en/technical.md`](doc/en/technical.md) |
 | Add or change a language | [`doc/en/i18n.md`](doc/en/i18n.md) |
@@ -105,7 +108,7 @@ The Spanish version of every document is in `doc/es/` (index: [`doc/es/indice.md
 
 Before adding words, check what the category already contains with `node scripts/content/content-status.js` (and `--detalle --categoria <topic> --lang <es|en>` for one category), so you do not repeat a concept or an example.
 
-The process for expanding the dictionary is in [`doc/en/SPEC.md`](doc/en/SPEC.md). New
+The process for expanding the dictionary is in [`doc/en/spec.md`](doc/en/spec.md). New
 pictograms must keep their licence and attribution (see the Licence section).
 
 ---

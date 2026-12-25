@@ -64,7 +64,7 @@ most siblings that have a dedicated support role):
 | # | Role | Reads what first |
 |---|---|---|
 | 1 | 👤 **End user** | The app — never this file. |
-| 3 | 💻 **Contributor** (content or code) | This file, plus `doc/en/SPEC.md`, `doc/en/technical.md`, and `CLAUDE.md`. |
+| 3 | 💻 **Contributor** (content or code) | This file, plus `doc/en/product.md`, `doc/en/technical.md`, and `CLAUDE.md`. |
 
 > Technical decisions live with the contributor role, **not because
 > the end user is ignored, but because that is each role's domain.**
@@ -77,7 +77,7 @@ most siblings that have a dedicated support role):
 ## 📝 What you can contribute
 
 - **Add a new word** with its definition, synonym, two examples, and
-  a pictogram (see `doc/en/SPEC.md` for the easy-read rules).
+  a pictogram (see `doc/en/product.md` for the easy-read rules).
 - **Add a new language** (full or partial coverage).
 - **Review the wording** of existing entries (easy-read style, tone,
   accuracy).
@@ -96,7 +96,7 @@ for the maintainer's pipeline.
 
 ### Copy fix / new word
 
-1. Read `doc/en/SPEC.md` — it isn't optional. It contains the
+1. Read `doc/en/product.md` — it isn't optional. It contains the
    easy-read rules, the multi-language architecture, and the
    non-negotiable product constraints.
 2. Search the entire dictionary for that language with
@@ -158,7 +158,7 @@ listed in `assets/js/dictionary-data.js`.
 
 ### Accessibility fix
 
-Read `doc/en/SPEC.md` §3 first — non-negotiable product constraints
+Read `doc/en/spec.md` §2 first — non-negotiable product constraints
 live there (buttons ≥ 64×64 px, WCAG AA contrast with AAA as the
 design target, easy-read copy, no-pressure feedback). Anything that
 breaks them will be rejected.
@@ -193,7 +193,7 @@ never is — open an issue first.
 - **New runtime dependencies** — vanilla HTML / CSS / JS only.
 - **Analytics / telemetry / third-party calls of any kind.**
 - **Personal data** of any kind.
-- **Gating content behind a game** — see `doc/en/SPEC.md`.
+- **Gating content behind a game** — see `doc/en/product.md`.
 - **A SPA, a router, or a build step.**
 
 ---

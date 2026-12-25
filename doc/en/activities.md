@@ -12,8 +12,8 @@
 ## 1. The dictionary itself (the main "activity")
 
 The dictionary is the heart of the project. Every entry follows the
-shape defined in [`SPEC.md`](SPEC.md) and the editorial rules in
-[`SPEC.md`'s "Process for expanding content"](SPEC.md). Each
+shape defined in [`product.md`](product.md) and the editorial rules in
+[`product.md`'s "Process for expanding content"](product.md). Each
 entry contains, at minimum:
 
 - The **word** itself (in the dictionary's own language).
@@ -59,7 +59,7 @@ data file.
 The games are deliberately short: a session is **5–10 questions**,
 not an exam. They reward progress with **easy-read encouragement**
 messages, not with stars or score. There is no failure state and no
-negative feedback (see [`SPEC.md`](SPEC.md) §3).
+negative feedback (see [`product.md`](product.md) §4.1).
 
 ## 3. Word-of-the-day and "Surprise me"
 
@@ -84,12 +84,12 @@ written. See [`team.md`](team.md) for the privacy note for families.
 This is the support role's task. The short version:
 
 1. Choose a topic and pick a word that is genuinely hard **in the
-   target language** (see [`SPEC.md`](SPEC.md) "Process for
+   target language** (see [`product.md`](product.md) "Process for
    expanding content").
 2. Verify the word is not already covered with a similar definition
    (`node scripts/content/content-status.js --detalle`).
 3. Write the entry following the easy-read rules in
-   [`SPEC.md`](SPEC.md).
+   [`product.md`](product.md).
 4. Find and inspect a pictogram
    (`node scripts/content/search-pictogram.js`).
 5. Validate before opening the PR:
@@ -104,7 +104,7 @@ entry-creation process are in
 
 ## See also
 
-- Product: [`SPEC.md`](SPEC.md).
+- Product: [`product.md`](product.md).
 - Architecture: [`technical.md`](technical.md).
 - Languages: [`languages.md`](languages.md).
 - Candidate word sources: [`sources-guide.md`](sources-guide.md).
