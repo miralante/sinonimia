@@ -145,7 +145,7 @@ eval(dictionarySource);
 const swPath = path.join(ROOT, "sw.js");
 if (fs.existsSync(swPath)) {
   const swSource = fs.readFileSync(swPath, "utf8");
-  const filesMatch = swSource.match(/(?:FILES|ARCHIVOS)\s*=\s*\[([\s\S]*?)\]/);
+  const filesMatch = swSource.match(/FILES\s*=\s*\[([\s\S]*?)\]/);
   const cachedFiles = filesMatch
     ? Array.from(filesMatch[1].matchAll(/["']\.\/([^"']+)["']/g)).map(function (match) { return match[1]; })
     : [];

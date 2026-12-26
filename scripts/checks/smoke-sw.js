@@ -29,8 +29,8 @@ async function main() {
   const sw = fs.readFileSync(SW_PATH, 'utf8');
   const version = sw.match(/VERSION\s*=\s*['"]([^'"]+)['"]/);
   assert.ok(version, 'sw.js debe declarar VERSION');
-  const filesBlock = sw.match(/(?:FILES|ARCHIVOS)\s*=\s*\[([\s\S]*?)\]/);
-  assert.ok(filesBlock, 'sw.js debe declarar FILES o ARCHIVOS');
+  const filesBlock = sw.match(/FILES\s*=\s*\[([\s\S]*?)\]/);
+  assert.ok(filesBlock, 'sw.js debe declarar FILES');
   /* Los comentarios de la lista no son rutas. El array lleva un
      comentario que explica por qué los scripts de team-page y del 404
      tienen que ser externos, y ese comentario cita la CSP
