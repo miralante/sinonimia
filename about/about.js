@@ -43,6 +43,12 @@
   function setLang(lang) {
     root.setAttribute("lang", lang);
     root.setAttribute("data-lang", lang);
+    /* The title and the names for screen readers cannot come in [data-lang-block] pairs. */
+    var title = root.getAttribute("data-title-" + lang);
+    if (title) document.title = title;
+    document.querySelectorAll("[data-aria-" + lang + "]").forEach(function (el) {
+      el.setAttribute("aria-label", el.getAttribute("data-aria-" + lang));
+    });
   }
   /* A ?lang= deep link follows the language on screen, so a reload keeps the one just
      picked. An address without ?lang stays without it. */

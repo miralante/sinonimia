@@ -778,17 +778,9 @@
     var metaDescriptionEl = document.querySelector('meta[name="description"]');
     if (metaDescriptionEl) metaDescriptionEl.setAttribute("content", t("metaDescription"));
 
-    document.querySelectorAll("[data-i18n]").forEach(function (el) {
-      el.textContent = t(el.getAttribute("data-i18n"));
-    });
+    window.App.i18n.apply();
     document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
       el.innerHTML = t(el.getAttribute("data-i18n-html"));
-    });
-    document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
-      el.setAttribute("placeholder", t(el.getAttribute("data-i18n-placeholder")));
-    });
-    document.querySelectorAll("[data-i18n-aria-label]").forEach(function (el) {
-      el.setAttribute("aria-label", t(el.getAttribute("data-i18n-aria-label")));
     });
 
     languageButtons.forEach(function (btn) {

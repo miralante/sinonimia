@@ -79,15 +79,17 @@ cambia.
 El orden importa — el validador (`scripts/checks/check.js`) es la última
 puerta, y falla si se salta cualquiera de estos steps.
 
-### 3.1 `assets/js/i18n.js` — textos de la interfaz
+### 3.1 `assets/js/strings.<código>.js` — textos de la interfaz
 
-El fichero se publica hoy con dos bloques (`es`, `en`). Para añadir un
-tercero:
+Hay un fichero por idioma: `strings.es.js` y `strings.en.js`. Esta guía llama
+`I18N` a los textos de todos ellos. Para añadir un tercero:
 
-1. Copia el bloque entero de `en` (o el de `es`) al final del
-   object `I18N`.
-2. Renombra la clave del bloque nuevo al código ISO 639-1 del idioma
-   nuevo (p. ej. `ca`, `gl`, `eu`, `fr`, `pt`, `de`).
+1. Copia `strings.en.js` (o `strings.es.js`) como `strings.<código>.js`, con el
+   código ISO 639-1 del idioma nuevo (p. ej. `ca`, `gl`, `eu`, `fr`, `pt`, `de`).
+2. Cambia el código en su `App.i18n.register(…, "<código>")`, carga el fichero
+   junto a los otros dos en cada página que los tenga y añade el código a las
+   constantes de `assets/js/i18n.js`: `SUPPORTED_LOCALES`, `LOCALE_TAGS` y
+   `NATIVE_NAMES`.
 3. Traduce **cada clave** — no dejes ninguna cadena en otro idioma.
    El validador comprueba la paridad de claves, no de valores, pero
    una interfaz traducida a medias es peor que ninguna traducción.
@@ -96,8 +98,8 @@ tercero:
    {idioma}: {palabra}"**. Hoy:
    - `languageName_es: "español"`
    - `languageName_en: "inglés"`
-   Para un nuevo bloque `ca`: `languageName_ca: "català"`. Añádelo
-   también en **cada bloque existente** — así el chip de
+   Para un `strings.ca.js` nuevo: `languageName_ca: "català"`. Añádelo
+   también en **cada fichero existente** — así el chip de
    cross-idioma lee el **propio** name que el idioma destino se da
    a sí mismo, en lugar de un fallback.
 5. Ajusta `htmlLang` al locale del idioma nuevo. Esto alimenta el
@@ -175,7 +177,7 @@ El atributo `<html lang>` lo establece dinámicamente `assets/js/app.js`
 desde `I18N[currentLanguage].htmlLang`, así que no hay que
 hardcodearlo en el HTML.
 
-### 3.4 `about/index.html` y `about/privacidad.html` — bloques por idioma
+### 3.4 `about/index.html` y `legal/index.html` — bloques por idioma
 
 Estas páginas están construidas como bloques paralelos con
 `data-lang-block="<código>"` (uno por idioma), no vía `I18N`.
@@ -203,7 +205,10 @@ Al añadir un idioma:
    se controla por selectores de atributo CSS keyed sobre el
    `data-lang` de la raíz, así que el bloque nuevo aparecerá
    automáticamente al elegir el idioma nuevo.
-3. Lo mismo aplica a `about/privacidad.html`.
+3. **Añade el título y los nombres para lector de pantalla**, que no
+   pueden ir en bloques: `data-title-<código>` en `<html>` y
+   `data-aria-<código>` en cada elemento que tenga `data-aria-es`.
+4. Lo mismo aplica a `legal/index.html`.
 
 Esta es la **única** familia de páginas que usa `data-lang-block`
 en lugar de `I18N`; todo lo demás pasa por el helper central `t()`.
@@ -379,15 +384,15 @@ Para quien acaba de decir "vamos a añadir catalán":
 2. Crea `assets/js/data.ca.js` con las primeras ~20 entradas en `ca`,
    siguiendo las reglas de lectura fácil de [`producto.md`](producto.md) →
    "Principio de diseño: lectura fácil".
-3. Añade un bloque `ca` a `I18N` en `assets/js/i18n.js` (copia `en`,
+3. Crea `assets/js/strings.ca.js` y regístralo, como en 3.1 (copia `en`,
    traduce cada clave, pon `htmlLang: "ca"`, añade
    `languageName_ca: "català"`).
-4. Añade `languageName_ca` también a los bloques `es` y `en`.
+4. Añade `languageName_ca` también a `strings.es.js` y `strings.en.js`.
 5. Añade los shards ordenados del catalán a `assets/js/dictionary-manifest.js`;
    no añadas una etiqueta de datos específica de una página. El cargador
    procesa todos los elementos antes de arrancar la aplicación, y añade un
    botón en el selector de idioma.
-6. En `about/index.html` y `about/privacidad.html`, añade bloques
+6. En `about/index.html` y `legal/index.html`, añade bloques
    paralelos `data-lang-block="ca"` para cada bloque dual
    existente, y amplía la whitelist
    `if (requested === "es" || requested === "en")` de `about.js`

@@ -74,14 +74,16 @@ changes.
 The order matters — the validator (`scripts/checks/check.js`) is the last
 gate, and it fails if any of these steps is missed.
 
-### 3.1 `assets/js/i18n.js` — UI copy
+### 3.1 `assets/js/strings.<code>.js` — UI copy
 
-The file ships two language blocks today (`es`, `en`). To add a third:
+There is one file per language: `strings.es.js` and `strings.en.js`. This guide
+calls the texts of all of them `I18N`. To add a third:
 
-1. Copy the entire `en` (or `es`) block at the end of the `I18N`
-   object.
-2. Rename the new block's key to the ISO 639-1 code of the new
-   language (e.g. `ca`, `gl`, `eu`, `fr`, `pt`, `de`).
+1. Copy `strings.en.js` (or `strings.es.js`) as `strings.<code>.js`, with the
+   ISO 639-1 code of the new language (e.g. `ca`, `gl`, `eu`, `fr`, `pt`, `de`).
+2. Change the code in its `App.i18n.register(…, "<code>")`, load the file next to
+   the other two in every page that has them, and add the code to the constants
+   of `assets/js/i18n.js`: `SUPPORTED_LOCALES`, `LOCALE_TAGS` and `NATIVE_NAMES`.
 3. Translate **every key** — don't leave any string in another
    language. The validator checks key-parity, not value parity, but a
    half-translated UI is worse than no translation at all.
@@ -90,8 +92,8 @@ The file ships two language blocks today (`es`, `en`). To add a third:
    {palabra}"** cross-language link. Today:
    - `languageName_es: "español"`
    - `languageName_en: "inglés"`
-   For a new `ca` block: `languageName_ca: "català"`. Add it to **every
-   existing block** too — that's how the cross-language chip reads the
+   For a new `strings.ca.js`: `languageName_ca: "català"`. Add it to **every
+   existing file** too — that's how the cross-language chip reads the
    target language's *own* name for itself instead of a fallback.
 5. Adjust `htmlLang` to the new language's locale. This drives the
    `<html lang="…">` attribute set by `assets/js/app.js`'s boot path, which
@@ -163,7 +165,7 @@ The `<html lang>` attribute is set dynamically by `assets/js/app.js` from
 `I18N[currentLanguage].htmlLang`, so it doesn't need to be hardcoded
 in the HTML.
 
-### 3.4 `about/index.html` and `about/privacidad.html` — dual-language blocks
+### 3.4 `about/index.html` and `legal/index.html` — dual-language blocks
 
 These pages are built as parallel `data-lang-block="<code>"` blocks
 (one per language), not via `I18N`. They ship their own `about.js`,
@@ -190,7 +192,10 @@ When adding a language:
    controlled by CSS attribute selectors keyed on the root's
    `data-lang`, so the new block will automatically appear when the
    new language is picked.
-3. Same applies to `about/privacidad.html`.
+3. **Add the title and the screen reader names**, which cannot go in
+   blocks: `data-title-<code>` on `<html>` and `data-aria-<code>` on
+   every element that has `data-aria-es`.
+4. Same applies to `legal/index.html`.
 
 This is the **only** page family that uses `data-lang-block` instead
 of `I18N`; everything else goes through the central `t()` helper.
@@ -356,13 +361,13 @@ For the person who just said "let's add Catalan":
 2. Create `assets/js/data.ca.js` with the first ~20 entries in `ca`,
    following the easy-read rules of [`product.md`](product.md) →
    "Design principle: easy-read language".
-3. Add a `ca` block to `I18N` in `assets/js/i18n.js` (copy `en`, translate
+3. Create `assets/js/strings.ca.js` and register it, as in 3.1 (copy `en`, translate
    every key, set `htmlLang: "ca"`, add `languageName_ca: "català"`).
-4. Add `languageName_ca` to `es` and `en` blocks too.
+4. Add `languageName_ca` to `strings.es.js` and `strings.en.js` too.
 5. Add the ordered Catalan shard(s) to `assets/js/dictionary-manifest.js`; do not
    add a page-specific data-script tag. The loader handles every manifest
    entry before the app starts, and add a language selector button.
-6. In `about/index.html` and `about/privacidad.html`, add parallel
+6. In `about/index.html` and `legal/index.html`, add parallel
    `data-lang-block="ca"` blocks for every existing dual block, and
    extend the `if (requested === "es" || requested === "en")`
    whitelist in `about.js` to include `"ca"`.

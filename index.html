@@ -175,7 +175,7 @@
 
   <div data-suite-block="catalogue">
 
-  <section class="hero" aria-label="Palabra del día y progreso">
+  <section class="hero" data-i18n-aria="heroLabel" aria-label="Palabra del día y progreso">
     <div class="hero-word">
       <p class="hero-tag" data-i18n="heroLabel">Palabra del día</p>
       <p class="hero-word-name" id="hero-word-name">—</p>
@@ -193,7 +193,7 @@
     </div>
   </section>
 
-  <section class="search" aria-label="Buscar una palabra">
+  <section class="search" data-i18n-aria="searchLabel" aria-label="Buscar una palabra">
     <label for="search" data-i18n="searchLabel">Escribe una palabra o un tema</label>
     <div class="search-line">
       <input
@@ -212,7 +212,7 @@
     <p id="results-info" class="results-info" role="status" aria-live="polite"></p>
   </section>
 
-  <nav class="filters" aria-label="Filtrar por tema">
+  <nav class="filters" data-i18n-aria="filtersLabel" aria-label="Filtrar por tema">
     <span class="filters-tag" data-i18n="topicLabel">Tema:</span>
     <button type="button" class="filter-btn active" data-tema="todos" data-i18n="topicAll">Todos</button>
     <button type="button" class="filter-btn" data-tema="tramites" data-i18n="topic_tramites">Trámites</button>
@@ -227,16 +227,16 @@
     <button type="button" class="filter-btn" data-tema="educacion" data-i18n="topic_educacion">Educación</button>
   </nav>
 
-  <nav class="alphabet" data-i18n-aria-label="alphabetLabel" aria-label="Buscar por letra inicial" id="alphabet"></nav>
+  <nav class="alphabet" data-i18n-aria="alphabetLabel" aria-label="Buscar por letra inicial" id="alphabet"></nav>
 
-  <section id="list-view" data-suite-screen="home" data-i18n-aria-label="listLabel" aria-label="Lista de palabras">
+  <section id="list-view" data-suite-screen="home" data-i18n-aria="listLabel" aria-label="Lista de palabras">
     <ul class="cards" id="word-list"></ul>
     <p class="show-more-line"><button type="button" id="show-more" class="cta-button secondary-button" data-i18n="showMore" hidden>Mostrar más palabras</button></p>
   </section>
 
-  <section id="detail-view" class="detail" hidden data-suite-screen="detail" data-suite-parent="home" data-i18n-aria-label="detailLabel" aria-label="Detalle de la palabra"></section>
+  <section id="detail-view" class="detail" hidden data-suite-screen="detail" data-suite-parent="home" data-i18n-aria="detailLabel" aria-label="Detalle de la palabra"></section>
 
-  <section id="game-view" class="detail game" hidden data-suite-screen="game" data-suite-parent="home" data-i18n-aria-label="gameLabel" aria-label="Juego para practicar las palabras"></section>
+  <section id="game-view" class="detail game" hidden data-suite-screen="game" data-suite-parent="home" data-i18n-aria="gameLabel" aria-label="Juego para practicar las palabras"></section>
 
   <div id="no-results" class="no-results" hidden>
     <p data-i18n="noResultsFound">

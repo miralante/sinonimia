@@ -339,13 +339,13 @@ ok("DOM ids checked (" + usedIds.size + ")");
 
 // --- 6b. Every data-i18n* key index.html uses exists in every language ---
 // Unlike the literal t("...") calls checked in step 5, these keys are read
-// dynamically at runtime (assets/js/app.js: el.getAttribute("data-i18n[-html|
-// -placeholder|-aria-label]")), so that static scan can't see them. A typo'd
+// dynamically at runtime (App.i18n.apply() in assets/js/i18n.js, and assets/js/app.js for
+// data-i18n-html), so that static scan can't see them. A typo'd
 // or missing key here doesn't throw — translate() falls back to returning
 // the raw key (assets/js/i18n.js#translate) — so the only symptom is literal key
 // names (e.g. "searchLabel") rendered on the page instead of real text.
 const htmlI18nKeys = new Set();
-const htmlI18nRe = /data-i18n(?:-html|-placeholder|-aria-label)?="([^"]+)"/g;
+const htmlI18nRe = /data-i18n(?:-html|-placeholder|-aria)?="([^"]+)"/g;
 while ((m = htmlI18nRe.exec(html))) htmlI18nKeys.add(m[1]);
 
 languages.forEach(function (language) {
