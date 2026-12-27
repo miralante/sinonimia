@@ -620,10 +620,7 @@
         /* The one reward screen of the suite: congratulation plus the progress line.
            It covers the word, so an achievement earned with the star is announced in it. */
         /* A sentence star does not end an activity: "A por más" stays on the page. */
-        window.App.feedback.celebrate(newAchievementsText(), function () {}, window.ApptonomiaStars.line(count, {
-          reached: t("core.starsReached"),
-          goal: t("core.starsGoal")
-        }));
+        window.App.feedback.celebrate(newAchievementsText(), function () {}, window.ApptonomiaStars.line(count, { t: window.App.i18n.t, reached: "core.starsReached", goal: "core.starsGoal" }));
         /* The form is far down the word: on a phone the screen would open with its message cut. */
         document.querySelector("main .celebration").scrollIntoView({ block: "center" });
       }
