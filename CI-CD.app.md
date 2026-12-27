@@ -8,7 +8,7 @@ Rendered from the suite template `apptonomia/doc/templates/CI-CD.app.md` with th
 |---|---|
 | Worker name | `sinonimia` (`wrangler.toml`) |
 | Canonical URL | `https://sinonimia.apptonomia.uk` |
-| Fallback URL | `https://sinonimia.miralante.workers.dev`, the same Worker on `workers.dev` |
+| Fallback URL | None. The Worker does not answer on `workers.dev`. |
 | Custom domain set in | Cloudflare dashboard, Workers & Pages, the Worker, Custom domains; the custom domain `sinonimia.apptonomia.uk` is attached there |
 
 ## Notes

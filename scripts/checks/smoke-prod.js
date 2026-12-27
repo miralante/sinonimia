@@ -25,7 +25,7 @@
 
 const vm = require('node:vm');
 
-const PROD_URL = (process.env.PROD_URL || "https://sinonimia.miralante.workers.dev").replace(/\/$/, "");
+const PROD_URL = (process.env.PROD_URL || "https://sinonimia.apptonomia.uk").replace(/\/$/, "");
 
 function fail(message) {
   console.error("✗ " + message);
