@@ -51,7 +51,7 @@ var SINONIMIA_ACHIEVEMENTS = (function () {
     catalog: LIST.map(function (a) {
       return { id: a.id, icon: a.icon, nameKey: a.key, test: RULES[a.id] };
     }),
-    t: function (key) { return window.App.i18n.t(key); }
+    t: window.App.i18n.t
   });
 
   // --- Progress saved on this device (private-mode browsers throw on localStorage) ---
