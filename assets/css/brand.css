@@ -86,8 +86,8 @@
   --suite-progress-track: transparent;
   --suite-progress-fill: var(--accent);
   --suite-progress-pattern: repeating-linear-gradient(45deg, rgba(0, 0, 0, 0.18) 0 3px, transparent 3px 6px);
-  --suite-instruction-size: 1em;
+  --suite-instruction-size: calc(20px * var(--text-scale, 1));
   --suite-instruction-weight: 400;
   --suite-instruction-color: currentColor;
-  --suite-instruction-gap: 0;
+  --suite-instruction-gap: 16px;
 }
