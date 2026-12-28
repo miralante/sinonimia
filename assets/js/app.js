@@ -372,7 +372,6 @@
 
     if (searchAlias) {
       var canonicalName = document.createElement("p");
-      canonicalName.className = "detail-canonical-name";
       canonicalName.textContent = t("dictionaryEntryName", { word: entry.word });
       titleBox.appendChild(canonicalName);
     }
@@ -569,7 +568,6 @@
     var fieldId = "tu-frase-campo-" + entry.id;
 
     var form = document.createElement("form");
-    form.className = "your-sentence-form";
     form.noValidate = true;
 
     var label = document.createElement("label");

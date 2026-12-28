@@ -24,6 +24,7 @@
 /* ---------- Base and accessibility ---------- */
 
 :root {
+  --font-text: var(--fuente);   /* the name the shared modules read */
   --tam-base: 18px;
   --color-fondo: #fbfaf7;
   --color-texto: #202020;
@@ -91,15 +92,6 @@ input:focus-visible {
   padding: 1.25rem 1.25rem 1rem;
 }
 
-.cabecera-fila {
-  max-width: 900px;
-  margin: 0 auto;
-  display: flex;
-  align-items: baseline;
-  gap: 0.75rem;
-  flex-wrap: wrap;
-}
-
 .header h1 {
   margin: 0;
   font-size: 1.9rem;
@@ -108,7 +100,6 @@ input:focus-visible {
   color: #fff;
   text-decoration: none;
 }
-.cabecera-punto { color: var(--color-acento); }
 
 .tagline {
   margin: 0;
@@ -116,49 +107,10 @@ input:focus-visible {
   font-size: 1.05rem;
 }
 
-.a11y-barra {
-  max-width: 900px;
-  margin: 0.9rem auto 0;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.6rem;
-  font-size: 0.95rem;
-}
-
-.a11y-etiqueta { opacity: 0.9; }
-
-.a11y-grupo { display: inline-flex; gap: 0.3rem; }
-
-.idioma-selector {
-  display: inline-flex;
-  gap: 0.3rem;
-  padding-right: 0.6rem;
-  margin-right: 0.3rem;
-  border-right: 1px solid rgba(255,255,255,0.4);
-}
-
-.a11y-barra button {
-  background: rgba(255,255,255,0.12);
-  border: 1px solid rgba(255,255,255,0.6);
-  color: #fff;
-  border-radius: 8px;
-  padding: 0.35rem 0.7rem;
-  cursor: pointer;
-  font-size: 1rem;
-}
-.a11y-barra button:hover { background: rgba(255,255,255,0.25); }
-
 .lang-btn.active,
 .lang-btn[aria-pressed="true"] {
   background: var(--color-acento-fondo);
   border-color: var(--color-acento-fondo);
-  font-weight: bold;
-}
-
-.a11y-contraste[aria-pressed="true"] {
-  background: #fff;
-  color: #073f52;
   font-weight: bold;
 }
 
@@ -229,10 +181,6 @@ main {
   transform: translateY(1px);
   box-shadow: 0 1px 0 rgba(0,0,0,0.2);
 }
-/* The hidden attribute must win over the button's display ("Show more" is hidden on short lists). */
-.boton-cta[hidden] {
-  display: none;
-}
 
 .secondary-button {
   background: var(--color-banda);
@@ -244,31 +192,6 @@ main {
   display: flex;
   flex-direction: column;
   justify-content: center;
-}
-
-.hero-progress-text {
-  margin: 0 0 0.6rem;
-  font-weight: bold;
-  color: var(--color-primario-oscuro);
-}
-
-.progress-track {
-  background: var(--color-fondo);
-  border: 1px solid var(--color-borde);
-  border-radius: 999px;
-  height: 1rem;
-  overflow: hidden;
-}
-
-.progress-track-fill {
-  height: 100%;
-  width: 0;
-  background: linear-gradient(90deg, var(--color-acento), var(--color-primario));
-  border-radius: 999px;
-  transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.progress-track-fill.animate-fill {
-  animation: destello-progreso 0.6s ease;
 }
 
 @keyframes destello-progreso {
@@ -679,10 +602,6 @@ span.detail-navigation-link {
   font-size: 1.1rem;
 }
 .your-sentence-notice:empty { display: none; }
-.your-sentence-notice .tu-frase-texto {
-  color: var(--color-primario-oscuro);
-  font-style: italic;
-}
 .your-sentence-notice.appear-once {
   animation: aparecer 0.4s ease both;
 }
@@ -893,18 +812,6 @@ span.detail-navigation-link {
   color: var(--color-texto-suave);
 }
 
-.footer-projects {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 0 1.25rem 1.5rem;
-  color: var(--color-texto-suave);
-  font-size: 0.65rem;
-}
-
-.footer-projects a {
-  color: var(--color-texto-suave);
-}
-
 /* The neutrals of the contrast theme: the suite template only has the dark ones. */
 [data-theme="contrast"] {
   --color-bg: #000000;
@@ -927,12 +834,6 @@ span.detail-navigation-link {
   color: #d0d0d0;
 }
 [data-theme="contrast"] body .footer-credits a {
-  color: #ffff00;
-}
-[data-theme="contrast"] body .footer-projects {
-  color: #d0d0d0;
-}
-[data-theme="contrast"] body .footer-projects a {
   color: #ffff00;
 }
 
@@ -1003,10 +904,6 @@ span.detail-navigation-link {
   border-bottom: 3px solid #ffffff;
 }
 [data-theme="contrast"] body a { color: #ffff00; }
-[data-theme="contrast"] body .a11y-barra button {
-  background: #000;
-  border-color: #fff;
-}
 [data-theme="contrast"] body .lang-btn.active,
 [data-theme="contrast"] body .lang-btn[aria-pressed="true"] {
   background: #ffff00;
@@ -1042,9 +939,6 @@ span.detail-navigation-link {
   color: #000;
   box-shadow: none;
 }
-[data-theme="contrast"] body .progress-track-fill {
-  background: #ffff00;
-}
 [data-theme="contrast"] body .card-learned {
   background: #ffff00;
   color: #000;
@@ -1061,8 +955,7 @@ span.detail-navigation-link {
 }
 [data-theme="contrast"] body .game-message-correct,
 [data-theme="contrast"] body .game-message-incorrect,
-[data-theme="contrast"] body .game-hits,
-[data-theme="contrast"] body .your-sentence-notice .tu-frase-texto {
+[data-theme="contrast"] body .game-hits {
   color: #ffff00;
 }
 [data-theme="contrast"] body .game-menu-option {
@@ -1119,10 +1012,7 @@ span.detail-navigation-link {
  * / .footer-about / .footer-note / .footer-note rules cover both.
  * ========================================================================== */
 
-.page-about,
-.page-privacy,
-.page-config,
-.page-404 {
+.page-about {
   --color-fondo: #fbfaf7;
   --color-texto: #202020;
   --color-primario: #0a5c78;
@@ -1144,89 +1034,22 @@ span.detail-navigation-link {
   font-family: var(--fuente);
   line-height: 1.6;
 }
-.page-about a,
-.page-privacy a,
-.page-config a,
-.page-404 a { color: var(--color-primario-oscuro); }
-.page-about :focus-visible,
-.page-privacy :focus-visible,
-.page-config :focus-visible,
-.page-404 :focus-visible { outline: 3px solid var(--color-foco); outline-offset: 2px; }
-.page-about html,
-.page-privacy html,
-.page-config html,
-.page-404 html { scroll-behavior: smooth; }
-
-.page-about .wrapper { max-width: 900px; }
-.page-legal .wrapper { max-width: 760px; }
-.page-config .wrapper { max-width: 760px; }
-.page-about .wrapper,
-.page-legal .wrapper,
-.page-config .wrapper { margin: 0 auto; padding: 0 1.25rem 4rem; }
+.page-about a { color: var(--color-primario-oscuro); }
+.page-about :focus-visible { outline: 3px solid var(--color-foco); outline-offset: 2px; }
+.page-about html { scroll-behavior: smooth; }
 
 /* --- 404.html: the "page not found" landing (see also 404.html). --- */
-.page-404 .error-404 {
-  max-width: 640px;
-  margin: 2.5rem auto;
-  padding: 2rem 1.25rem 3rem;
-  text-align: center;
-}
-.page-404 .error-404-code {
-  font-size: 5rem;
-  font-weight: 700;
-  line-height: 1;
-  margin: 0 0 0.5rem;
-  color: var(--color-primario);
-  letter-spacing: 0.02em;
-}
-.page-404 .error-404-heading {
-  font-size: 1.6rem;
-  margin: 0 0 0.75rem;
-  color: var(--color-texto);
-}
-.page-404 .error-404-descripcion {
-  margin: 0 auto 1.5rem;
-  max-width: 32rem;
-  color: var(--color-texto);
-}
-.page-404 .error-404-suggestion {
-  margin: 0 0 1.25rem;
-  font-weight: 600;
-  color: var(--color-primario-oscuro);
-}
-.page-404 .error-404-acciones {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  justify-content: center;
-}
-.page-404 .error-404-acciones .cta-button { min-width: 12rem; }
-@media (max-width: 480px) {
-  .page-404 .error-404-code { font-size: 3.75rem; }
-  .page-404 .error-404-heading { font-size: 1.35rem; }
-  .page-404 .error-404-acciones .cta-button { width: 100%; }
-}
 
 .page-about header.header,
-.page-legal header.header,
-.page-config header.header {
+.page-legal header.header {
   background: linear-gradient(135deg, var(--color-banda) 0%, var(--color-banda-oscuro) 100%);
   color: #fff;
   text-align: center;
 }
 .page-about header.header { padding: 2.5rem 1.25rem 2rem; }
 .page-legal header.header { padding: 2rem 1.25rem 1.75rem; }
-.page-config header.header { padding: 2rem 1.25rem 1.75rem; }
-.page-about header.header .wrapper,
-.page-legal header.header .wrapper,
-.page-config header.header .wrapper { padding: 0 1.25rem; }
-
-.page-about .idioma-selector { margin-bottom: 1.5rem; }
-.page-privacy .idioma-selector { margin-bottom: 1.25rem; }
-.page-config .idioma-selector { margin-bottom: 1.25rem; }
 .page-about .lang-btn,
-.page-legal .lang-btn,
-.page-config .lang-btn {
+.page-legal .lang-btn {
   font: inherit;
   font-weight: 700;
   padding: 0.4rem 0.9rem;
@@ -1237,42 +1060,21 @@ span.detail-navigation-link {
   cursor: pointer;
 }
 .page-about .lang-btn[aria-pressed="true"],
-.page-legal .lang-btn[aria-pressed="true"],
-.page-config .lang-btn[aria-pressed="true"] {
+.page-legal .lang-btn[aria-pressed="true"] {
   background: #fff;
   color: #073f52;
   border-color: #fff;
 }
 .page-about .lang-btn + .lang-btn,
-.page-legal .lang-btn + .lang-btn,
-.page-config .lang-btn + .lang-btn { margin-left: 0.5rem; }
-.page-about .route-notice {
-  display: inline-block;
-  background: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  border-radius: 10px;
-  padding: 0.6rem 1rem;
-  font-size: 0.9rem;
-  max-width: 32rem;
-  margin: 0 auto 1.5rem;
-}
-.page-about .logo-about { font-size: 3rem; line-height: 1; margin-bottom: 0.25rem; }
-.page-privacy .logo-about { font-size: 2.5rem; line-height: 1; margin-bottom: 0.25rem; }
-.page-config .logo-about { font-size: 2.5rem; line-height: 1; margin-bottom: 0.25rem; }
+.page-legal .lang-btn + .lang-btn { margin-left: 0.5rem; }
 .page-about header.header h1 { margin: 0 0 0.25rem; font-size: 2.2rem; }
 .page-legal header.header h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
-.page-config header.header h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
 .page-about header.header h1 span,
-.page-legal header.header h1 span,
-.page-config header.header h1 span { color: #ffd7a8; }
-.page-about .motto { margin: 0 0 1rem; font-size: 1.1rem; opacity: 0.92; }
-.page-legal .motto { margin: 0; font-size: 1rem; opacity: 0.92; }
-.page-config .motto { margin: 0; font-size: 1rem; opacity: 0.92; }
+.page-legal header.header h1 span { color: #ffd7a8; }
 .page-about .lead { max-width: 40rem; margin: 0 auto 1.75rem; font-size: 1.05rem; }
 
 .page-about nav.index,
-.page-legal nav.index,
-.page-config nav.index {
+.page-legal nav.index {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -1281,10 +1083,8 @@ span.detail-navigation-link {
 }
 .page-about nav.index { margin-top: 0; }
 .page-legal nav.index { margin-top: 1.25rem; }
-.page-config nav.index { margin-top: 1.25rem; }
 .page-about nav.index a,
-.page-legal nav.index a,
-.page-config nav.index a {
+.page-legal nav.index a {
   color: var(--color-primario-oscuro);
   text-decoration: none;
   border-color: var(--color-borde);
@@ -1293,13 +1093,9 @@ span.detail-navigation-link {
 .page-about nav.index a:hover,
 .page-about nav.index a:focus-visible,
 .page-legal nav.index a:hover,
-.page-legal nav.index a:focus-visible,
-.page-config nav.index a:hover,
-.page-config nav.index a:focus-visible { border-color: var(--color-primario); }
+.page-legal nav.index a:focus-visible { border-color: var(--color-primario); }
 
-.page-about main section,
-.page-privacy main section,
-.page-config main section {
+.page-about main section {
   background: var(--color-tarjeta);
   border: 1px solid var(--color-borde);
   border-radius: 12px;
@@ -1307,111 +1103,32 @@ span.detail-navigation-link {
   margin: 2rem 0;
   scroll-margin-top: 1rem;
 }
-.page-privacy main section,
-.page-config main section {
-  background: var(--color-tarjeta);
-  border: 1px solid var(--color-borde);
-  border-radius: 12px;
-  padding: 1.5rem 1.75rem;
-  margin: 1.5rem 0;
-  scroll-margin-top: 1rem;
-}
-.page-about main h2,
-.page-privacy main h2,
-.page-config main h2 {
+.page-about main h2 {
   color: var(--color-primario-oscuro);
   margin-top: 0;
   border-bottom: 2px solid var(--color-borde);
   padding-bottom: 0.5rem;
 }
 .page-about main h2 { font-size: 1.4rem; }
-.page-privacy main h2 { font-size: 1.25rem; }
-.page-config main h2 { font-size: 1.25rem; }
 .page-about main h3 { margin-top: 0; }
-.page-privacy main h3 { margin-top: 0; font-size: 1.05rem; }
-.page-config main h3 { margin-top: 0; font-size: 1.05rem; }
-.page-privacy main p,
-.page-privacy main li { font-size: 1rem; }
-.page-config main p,
-.page-config main li { font-size: 1rem; }
-.page-privacy main ul { padding-left: 1.25rem; }
-.page-config main ul { padding-left: 1.25rem; }
-.page-privacy main li { margin-bottom: 0.5rem; }
-.page-config main li { margin-bottom: 0.5rem; }
-
-.page-about .grid-principios,
-.page-about .grid-areas {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 1rem;
-  margin-top: 1.25rem;
-}
-.page-about .principle,
-.page-about .area {
+.page-about .principle {
   background: var(--color-fondo);
   border: 1px solid var(--color-borde);
   border-left: 5px solid var(--acento, var(--color-primario));
   border-radius: 10px;
   padding: 1rem 1.1rem;
 }
-.page-about .principle h3,
-.page-about .area h3 {
+.page-about .principle h3 {
   font-size: 1.05rem;
   color: var(--color-primario-oscuro);
 }
-.page-about .principle p,
-.page-about .area p { margin-bottom: 0; font-size: 0.95rem; }
-.page-about .area-figure {
-  font-weight: 700;
-  color: var(--acento, var(--color-acento));
-  margin-top: 0.4rem !important;
-}
-.page-about .cifras {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
-  gap: 1rem;
-  margin: 0 0 1.5rem;
-}
-.page-about .cifra {
-  text-align: center;
-  background: var(--color-fondo);
-  border: 1px solid var(--color-borde);
-  border-radius: 10px;
-  padding: 1rem 0.5rem;
-}
-.page-about .cifra strong { display: block; font-size: 1.8rem; color: var(--color-acento); }
-.page-about .cifra span { font-size: 0.9rem; }
-.page-about .lista-colaborar li { margin-bottom: 0.75rem; }
-
-.page-legal .summary {
-  background: var(--fondo-aviso);
-  border: 1px solid var(--borde-aviso);
-  border-left: 5px solid var(--color-acento);
-  border-radius: 10px;
-  padding: 1rem 1.25rem;
-  margin-top: 1rem;
-  font-size: 1.05rem;
-}
-.page-legal .data-list {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.75rem;
-  margin-top: 1rem;
-}
-.page-legal .fact {
-  background: var(--color-fondo);
-  border: 1px solid var(--color-borde);
-  border-radius: 10px;
-  padding: 0.85rem 1rem;
-}
-.page-legal .fact strong { color: var(--color-primario-oscuro); }
+.page-about .principle p { margin-bottom: 0; font-size: 0.95rem; }
 
 /* The wrapper of the shared footer. It is a <div>, not a <footer>: the page's
    only <footer> is the shared mount (assets/js/suite-chrome.js). The rule names the
    class, not the element, so the wrapper can be any tag. */
 .page-about .footer-about,
-.page-legal .footer-about,
-.page-config .footer-about {
+.page-legal .footer-about {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -1420,10 +1137,8 @@ span.detail-navigation-link {
 }
 .page-about .btn,
 .page-legal .btn,
-.page-config .btn,
 .page-about .cta-button,
-.page-legal .cta-button,
-.page-config .cta-button {
+.page-legal .cta-button {
   display: inline-block;
   font: inherit;
   font-weight: 700;
@@ -1437,12 +1152,9 @@ span.detail-navigation-link {
 .page-about .btn:hover,
 .page-about .btn:focus-visible,
 .page-legal .btn:hover,
-.page-legal .btn:focus-visible,
-.page-config .btn:hover,
-.page-config .btn:focus-visible { background: var(--color-banda); color: #fff; }
+.page-legal .btn:focus-visible { background: var(--color-banda); color: #fff; }
 .page-about .footer-note,
-.page-legal .footer-note,
-.page-config .footer-note {
+.page-legal .footer-note {
   text-align: center;
   font-size: 0.85rem;
   color: var(--color-texto-suave);
@@ -1454,155 +1166,31 @@ span.detail-navigation-link {
  * the attribute.
  */
 .page-about [data-lang-block],
-.page-legal [data-lang-block],
-.page-privacy [data-lang-block],
-.page-config [data-lang-block] { display: none; }
+.page-legal [data-lang-block] { display: none; }
 /* <html> is the ancestor of <body class="page-…">, so the language comes first. */
 html[data-lang="es"] .page-about [data-lang-block="es"],
 html[data-lang="es"] .page-legal [data-lang-block="es"],
-html[data-lang="es"] .page-config [data-lang-block="es"],
 html[data-lang="en"] .page-about [data-lang-block="en"],
-html[data-lang="en"] .page-legal [data-lang-block="en"],
-html[data-lang="en"] .page-config [data-lang-block="en"] { display: block; }
+html[data-lang="en"] .page-legal [data-lang-block="en"] { display: block; }
 html[data-lang="es"] .page-about span[data-lang-block="es"],
 html[data-lang="en"] .page-about span[data-lang-block="en"],
 html[data-lang="es"] .page-legal span[data-lang-block="es"],
-html[data-lang="en"] .page-legal span[data-lang-block="en"],
-html[data-lang="es"] .page-config span[data-lang-block="es"],
-html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; }
-
-/* --- config.html: settings / data-reset page (suite-wide §B.6.2
- * contract). The reset is a destructive action, so the button is given
- * the loudest available token (--color-peligro, AAA contrast against
- * white at 7.6:1) and the two-step confirmation lives in config.js,
- * not in CSS.
- */
-.page-config main section { padding: 1.5rem 1.5rem 1.75rem; }
-.page-config .data-list {
-  list-style: none;
-  padding: 0;
-  margin: 1rem 0 0;
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.75rem;
-}
-.page-config .data-list li {
-  background: var(--color-fondo);
-  border: 1px solid var(--color-borde);
-  border-radius: 10px;
-  padding: 0.85rem 1rem;
-  font-size: 1rem;
-  line-height: 1.5;
-}
-.page-config .data-list li strong { color: var(--color-primario-oscuro); display: block; margin-bottom: 0.25rem; }
-.page-config .data-list li code {
-  display: block;
-  margin-top: 0.4rem;
-  font-size: 0.85rem;
-  color: var(--color-texto-suave);
-  word-break: break-all;
-}
-.page-config .note {
-  margin-top: 1rem;
-  padding: 0.75rem 1rem;
-  background: var(--fondo-aviso);
-  border: 1px solid var(--borde-aviso);
-  border-left: 5px solid var(--color-acento);
-  border-radius: 10px;
-  font-size: 0.95rem;
-}
-.page-config .acciones {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 1rem;
-}
-.page-config .danger-button {
-  display: inline-block;
-  font: inherit;
-  font-weight: 700;
-  text-decoration: none;
-  padding: 0.6rem 1.1rem;
-  border-radius: 999px;
-  border: 2px solid var(--color-peligro);
-  color: #fff;
-  background: var(--color-peligro);
-  cursor: pointer;
-}
-.page-config .danger-button:hover,
-.page-config .danger-button:focus-visible {
-  background: #7f1d1d;
-  border-color: #7f1d1d;
-}
-.page-config .secondary-button {
-  display: inline-block;
-  font: inherit;
-  font-weight: 700;
-  text-decoration: none;
-  padding: 0.6rem 1.1rem;
-  border-radius: 999px;
-  border: 2px solid var(--color-borde);
-  color: var(--color-texto);
-  background: var(--color-tarjeta);
-  cursor: pointer;
-}
-.page-config .secondary-button:hover,
-.page-config .secondary-button:focus-visible {
-  border-color: var(--color-primario-oscuro);
-  color: var(--color-primario-oscuro);
-}
-.page-config .notice {
-  margin-top: 1rem;
-  padding: 0.75rem 1rem;
-  background: #fef2f2;
-  border: 1px solid #fecaca;
-  border-left: 5px solid var(--color-peligro);
-  border-radius: 10px;
-  font-size: 0.95rem;
-}
-.page-config .confirmed {
-  margin-top: 1rem;
-  padding: 0.75rem 1rem;
-  background: #ecfdf5;
-  border: 1px solid #a7f3d0;
-  border-left: 5px solid var(--color-acento);
-  border-radius: 10px;
-  font-weight: 600;
-}
-
-/* 404.html — the page is small enough that almost everything lives in
- * the markup. Keep just the layout helpers here.
- */
-.page-404 { text-align: center; }
-.page-404 .error-404 { padding: 4rem 1rem; }
-.page-404 .error-404 h1 { font-size: 5rem; margin: 0; }
-.page-404 .error-404 .cta-button { margin-top: 1rem; }
+html[data-lang="en"] .page-legal span[data-lang-block="en"] { display: inline; }
 
 @media print {
   .page-about header.header,
-  .page-about header.header,
-  .page-legal header.header,
-  .page-config header.header { background: none; color: var(--color-texto); }
+.page-about header.header,
+.page-legal header.header { background: none; color: var(--color-texto); }
   .page-about header.header h1 span,
-  .page-about header.header h1 span,
-  .page-legal header.header h1 span,
-  .page-config header.header h1 span { color: var(--color-acento); }
-  .page-about .idioma-selector,
-  .page-about .idioma-selector,
-  .page-privacy .idioma-selector,
-  .page-config .idioma-selector,
-  .page-about .route-notice,
+.page-about header.header h1 span,
+.page-legal header.header h1 span { color: var(--color-acento); }
   .page-about nav.index,
-  .page-config nav.index,
-  .page-legal nav.index,
-  .page-about .footer-about,
-  .page-about .footer-about,
-  .page-legal .footer-about,
-  .page-config .footer-about { display: none; }
+.page-legal nav.index,
+.page-about .footer-about,
+.page-about .footer-about,
+.page-legal .footer-about { display: none; }
   .page-about main section,
-  .page-about main section,
-  .page-privacy main section,
-  .page-config main section { break-inside: avoid; border: none; padding: 0; }
+.page-about main section { break-inside: avoid; border: none; padding: 0; }
 }
 
 /* ---------- Responsive: tablet (641px–1023px) ----------
@@ -1624,7 +1212,6 @@ html[data-lang="en"] .page-config span[data-lang-block="en"] { display: inline; 
    derecha). En tablets y mobile sigue apilado. */
 @media (min-width: 1024px) {
   .header h1 { font-size: 2.25rem; }
-  .header .slogan { font-size: 1.1rem; }
   .detail { padding: 2rem 2.5rem 2.5rem; }
   .detail h2 { font-size: 2.4rem; }
   .detail .definition { font-size: 1.15rem; }
@@ -1817,6 +1404,5 @@ main {
 /* The skip link keeps the ink of the shared template: the link colour of these pages would win. */
 .page-about a.suite-chrome-skip,
 .page-legal a.suite-chrome-skip,
-.page-404 a.suite-chrome-skip,
 [data-theme="contrast"] body a.celebration-more,
 [data-theme="contrast"] body a.suite-chrome-skip { color: var(--color-on-accent); }
