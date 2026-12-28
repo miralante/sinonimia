@@ -3,8 +3,8 @@
 > 🌐 **Otros idiomas:** [English](CONTRIBUTING.md)
 >
 > **Parte de la suite [Miralante](https://apptonomia.uk)** —
-> Sinonimia es uno de los siete proyectos hermanos (Apptonomia,
-> Calculia, Memofun, Okeymoney, Routime, Sinonimia, Teclatlon) que
+> Sinonimia es uno de los ocho proyectos hermanos (Apptonomia,
+> Calculia, Ludia, Memofun, Okeymoney, Routime, Sinonimia, Teclatlon) que
 > comparten el mismo flujo de trabajo, las mismas reglas de
 > accesibilidad y el mismo código de conducta. Este repo publica
 > **Sinonimia** en sí.
@@ -52,6 +52,7 @@ hermano coherente.
 - Mensaje en **inglés** (convención del repo), resumen en imperativo.
 - Una cosa por commit — commits grandes se pueden pedir trocear.
 - Si cierran un issue, incluir `Closes #123` al final.
+- El asunto tiene 72 caracteres como máximo; el hook `commit-msg` rechaza los más largos.
 
 Antes del primer commit, ejecuta `npm run setup:hooks`. El hook pre-commit
 comprueba la regresión de edición segura con CRLF; CI ejecuta la misma prueba.

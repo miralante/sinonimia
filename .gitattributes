@@ -17,3 +17,4 @@
 # js/data.*.js over rewriting the bytes in place — that keeps the LFS
 # history clean and avoids duplicating 200 × ~50 KB blobs.
 img/*.png filter=lfs diff=lfs merge=lfs -text
+.githooks/* text eol=lf
