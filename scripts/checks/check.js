@@ -2,6 +2,8 @@
 /*
  * Sinonimia's check script. No dependencies (plain Node), so anyone can run
  * it without installing anything: node scripts/checks/check.js
+ * The dictionary is checked again only when its files change; --all always
+ * checks it (dictionary-check.js).
  *
  * Checks what an editor can't: that every example sentence really contains
  * the word it claims to contain, that no pictogram is missing, that
@@ -27,7 +29,6 @@
 
 const fs = require("fs");
 const path = require("path");
-const crypto = require("crypto");
 
 const ROOT = path.join(__dirname, '..', '..');
 const jsDir = path.join(ROOT, "assets", "js");
@@ -126,16 +127,7 @@ function manifestDataFiles() {
 }
 
 const dictionaryFiles = manifestDataFiles();
-const dictionaryBuilder = require("../build/build-dictionary-data.js");
-// Loading thousands of small shards with one eval per file is very slow on
-// Windows. They are generated assignment/IIFE fragments, so evaluate them as
-// one script while keeping a source marker between files for useful errors.
-const dictionarySource = dictionaryFiles.map(function (relativePath) {
-  return "// source: " + relativePath + "\n" + fs.readFileSync(path.join(ROOT, relativePath), "utf8")
-    .split("window.DICCIONARIOS").join("global.DICCIONARIOS");
-}).join("\n;\n");
-// eslint-disable-next-line no-eval
-eval(dictionarySource);
+const languages = Object.keys(global.SINONIMIA_DICTIONARY_SHARDS || {});
 
 // The service worker keeps two caches (see sw.js): the shell (FILES, tied to
 // VERSION) and a data cache for the generated dictionary files, whose list it
@@ -189,117 +181,6 @@ const I18N = (function () {
   }
   return table;
 })();
-
-const languages = Object.keys(DICCIONARIOS);
-const idsByLanguage = Object.fromEntries(languages.map(function (language) {
-  return [language, new Set(DICCIONARIOS[language].map(function (entry) { return entry.id; }))];
-}));
-ok("languages found: " + languages.join(", "));
-
-// --- 4. Every entry: unique id, image present, well-formed example ---
-// The regenerated dictionary introduced seven topics (arte, comida, historia,
-// naturaleza, deportes, juegos, sociedad). This list lagged behind it and
-// reported 41 entries as invalid. app.js renders the topic with
-// t("topic_" + situacion), so a topic missing here is also a topic missing
-// from assets/js/i18n.js — keep the two in sync. Measured over all 116,396 entries.
-const VALID_TOPICS = ["tramites", "salud", "vida-diaria", "finanzas", "vivienda", "trabajo", "legal", "tecnologia", "seguridad", "educacion", "conocimiento",
-  "arte", "comida", "historia", "naturaleza", "deportes", "juegos", "sociedad"];
-const imgDir = path.join(ROOT, "img");
-const imagesOnDisk = new Set(fs.readdirSync(imgDir));
-const editorialExclusionsByLanguage = {};
-languages.forEach(function (language) {
-  const exclusionPath = path.join(ROOT, "scripts/ingest/pipeline/decisions/editorial-exclusions-" + language + ".json");
-  editorialExclusionsByLanguage[language] = new Set(
-    fs.existsSync(exclusionPath)
-      ? JSON.parse(fs.readFileSync(exclusionPath, "utf8")).map(function (entry) { return entry.id; })
-      : []
-  );
-});
-
-languages.forEach(function (language) {
-  const entries = DICCIONARIOS[language];
-  const seenIds = Object.create(null);
-
-  entries.forEach(function (entry) {
-    if (seenIds[entry.id]) {
-      fail(language + ": duplicate id \"" + entry.id + "\"");
-    }
-    seenIds[entry.id] = true;
-
-    if (VALID_TOPICS.indexOf(entry.situacion) === -1) {
-      fail(language + "/" + entry.id + ": situacion \"" + entry.situacion + "\" is not a valid key");
-    }
-
-    if (!entry.image || !entry.image.id || !entry.image.alt) {
-      fail(language + "/" + entry.id + ": missing image.id or image.alt");
-    } else if (!imagesOnDisk.has(entry.image.id + ".png")) {
-      fail(language + "/" + entry.id + ": img/" + entry.image.id + ".png does not exist");
-    }
-
-    // Editorially excluded entries are not shipped. Still validate their IDs,
-    // pictograms, and translations above, but don't block release on examples
-    // that readers will never see.
-    if (!editorialExclusionsByLanguage[language].has(entry.id)) {
-      [
-        ["example", entry.example],
-        ["exampleSynonym", entry.exampleSynonym],
-      ].forEach(function (pair) {
-        var fieldName = pair[0], value = pair[1];
-        if (!value || !value.text || !value.word) {
-          fail(language + "/" + entry.id + ": missing text or word in " + fieldName);
-          return;
-        }
-        var idx = normalize(value.text).indexOf(normalize(value.word));
-        if (idx === -1) {
-          fail(language + "/" + entry.id + ": \"" + value.word + "\" does not appear inside " + fieldName + ".text");
-        }
-      });
-    }
-
-    // `translation` is an OPTIONAL field — entries that resolve to their
-    // counterpart by the shared-pictogram rule don't need it. When it IS
-    // set, validate the shape: object keyed by language code, values are
-    // either a single id string or an array of id strings, every id must
-    // exist in the referenced language's dictionary and must not be the
-    // entry's own id. Self-references would produce an obvious "see this
-    // word in the other language" loop; an unknown id would produce a
-    // broken link.
-    if (entry.translation) {
-      if (typeof entry.translation !== "object" || Array.isArray(entry.translation)) {
-        fail(language + "/" + entry.id + ": translation must be an object keyed by language code, got " + typeof entry.translation);
-      } else {
-        Object.keys(entry.translation).forEach(function (targetLang) {
-          if (targetLang === language) {
-            fail(language + "/" + entry.id + ": translation must not reference the entry's own language \"" + targetLang + "\"");
-            return;
-          }
-          if (!DICCIONARIOS[targetLang]) {
-            fail(language + "/" + entry.id + ": translation references unknown language \"" + targetLang + "\"");
-            return;
-          }
-          var raw = entry.translation[targetLang];
-          var ids = Array.isArray(raw) ? raw : [raw];
-          ids.forEach(function (otherId) {
-            if (typeof otherId !== "string") {
-              fail(language + "/" + entry.id + ": translation." + targetLang + " must be a string id or array of ids");
-              return;
-            }
-            // We allow `otherId === entry.id` — that's a legitimate link
-            // when the same id exists in both languages (e.g. "edema",
-            // "cl@ve", "nif"). assets/js/app.js never renders a link to the
-            // entry itself because language switches route to a different
-            // language, not the same id.
-            if (!idsByLanguage[targetLang].has(otherId)) {
-              fail(language + "/" + entry.id + ": translation." + targetLang + " references unknown id \"" + otherId + "\"");
-            }
-          });
-        });
-      }
-    }
-  });
-
-  ok(language + ": " + entries.length + " words, no duplicate ids and no missing pictograms");
-});
 
 // --- 5. Every t("...") key app.js uses exists in every language ---
 // "topic_" and "languageName_" aren't real keys: app.js builds them as
@@ -362,11 +243,6 @@ ok("index.html data-i18n keys checked (" + htmlI18nKeys.size + ") across " + lan
 // shard therefore carries its own content hash in the manifest. The manifest
 // is the single source of truth for both pages and for the Node-side loaders;
 // adding data.es.3.js (or a named shard) requires no code change elsewhere.
-function contentHash(relativePath) {
-  const content = fs.readFileSync(path.join(ROOT, relativePath));
-  return crypto.createHash("sha256").update(content).digest("hex").slice(0, 10);
-}
-
 const html404Path = path.join(ROOT, "404.html");
 const htmlPages = [{ file: "index.html", content: html }];
 if (fs.existsSync(html404Path)) {
@@ -386,112 +262,13 @@ htmlPages.forEach(function (page) {
   }
 });
 
-Object.keys(global.SINONIMIA_DICTIONARY_SHARDS || {}).forEach(function (language) {
-  (global.SINONIMIA_DICTIONARY_SHARDS[language] || []).forEach(function (shard) {
-    const expected = contentHash(shard.file);
-    const expectedSrc = shard.file + "?v=" + expected;
-    if (shard.src !== expectedSrc) {
-      fail(
-        "assets/js/dictionary-manifest.js: " + shard.file + " uses \"" + shard.src +
-        "\" but the file hash requires \"" + expectedSrc + "\" — run: node scripts/build/build-dictionary-data.js"
-      );
-    }
-  });
+// --- 6d. The dictionary itself: its entries, the hash of each shard and the generated files ---
+// It is by far the slowest part, so it is skipped when it already passed with these same files.
+require("./dictionary-check.js").runIfChanged({
+  ROOT: ROOT, fail: fail, ok: ok, normalize: normalize, files: dictionaryFiles,
+  hasErrors: function () { return errorCount > 0; },
+  always: process.argv.includes("--all") || Boolean(process.env.CI),
 });
-ok("dictionary source manifest and cache-busting checked (" + dictionaryFiles.length + " shard(s))");
-
-// --- 6d. Generated runtime dictionary (index + detail chunks) ---
-// The browser and the service worker only ever load assets/js/dict.* and
-// assets/js/dictionary-data.js. They are derived from the source shards by
-// scripts/build/build-dictionary-data.js, so this check regenerates them in memory
-// and fails on ANY difference: a stale file, a missing file, a leftover file
-// or a hand edit. Fix: node scripts/build/build-dictionary-data.js. Rebuilding the
-// full production dataset uses several GB of memory, so skip this independent
-// derived-file check when earlier source checks already failed; those errors
-// are the actionable cause and are reported below.
-if (errorCount > 0) {
-  console.warn("↷ Skipping generated dictionary rebuild check because earlier checks failed.");
-} else (function () {
-  let built;
-  let productionDictionaries;
-  try {
-    // Share the builder's full production preparation path, including reviewed
-    // synonym and search-alias additions, so this check compares like with like.
-    productionDictionaries = dictionaryBuilder.loadProductionDictionaries();
-    built = dictionaryBuilder.build(productionDictionaries);
-  } catch (e) {
-    fail("scripts/build/build-dictionary-data.js: " + e.message);
-    return;
-  }
-
-  let stale = 0;
-  const expectedFiles = new Set();
-  built.files.forEach(function (file) {
-    expectedFiles.add(file.path);
-    const target = path.join(ROOT, file.path);
-    if (!fs.existsSync(target)) {
-      fail(file.path + ": missing — run: node scripts/build/build-dictionary-data.js");
-      stale++;
-    } else if (fs.readFileSync(target, "utf8") !== file.content) {
-      fail(file.path + ": out of date — run: node scripts/build/build-dictionary-data.js");
-      stale++;
-    }
-  });
-  fs.readdirSync(jsDir).filter(function (f) { return /^dict\..+\.js$/.test(f); }).forEach(function (f) {
-    if (!expectedFiles.has("assets/js/" + f)) {
-      fail("assets/js/" + f + ": not produced by the dictionary build (stale) — run: node scripts/build/build-dictionary-data.js");
-      stale++;
-    }
-  });
-
-  const manifestPath = path.join(ROOT, "assets/js/dictionary-data.js");
-  if (!fs.existsSync(manifestPath) || fs.readFileSync(manifestPath, "utf8") !== built.manifestSource) {
-    fail("assets/js/dictionary-data.js: out of date — run: node scripts/build/build-dictionary-data.js");
-    stale++;
-  }
-
-  // Every src in the manifest carries the hash of the file's real content.
-  const listed = {};
-  Object.keys(built.manifest.languages).forEach(function (lang) {
-    ["index", "detail"].forEach(function (kind) {
-      built.manifest.languages[lang][kind].forEach(function (shard) {
-        if (listed[shard.file]) fail("assets/js/dictionary-data.js: file listed twice: " + shard.file);
-        listed[shard.file] = true;
-        if (fs.existsSync(path.join(ROOT, shard.file)) &&
-            shard.src !== shard.file + "?v=" + contentHash(shard.file)) {
-          fail("assets/js/dictionary-data.js: hash of " + shard.file + " does not match its content");
-        }
-      });
-    });
-  });
-
-  // The loader and the builder must pick the same detail chunk for every id,
-  // or the app would ask for a chunk that does not hold the entry.
-  const vm = require("vm");
-  const loaderCtx = { document: {} };
-  loaderCtx.window = loaderCtx;
-  loaderCtx.globalThis = loaderCtx;
-  vm.createContext(loaderCtx);
-  vm.runInContext(fs.readFileSync(manifestPath, "utf8"), loaderCtx);
-  vm.runInContext(fs.readFileSync(path.join(ROOT, "assets/js/dictionary-loader.js"), "utf8"), loaderCtx);
-  let chunkMismatch = 0;
-  Object.keys(productionDictionaries).forEach(function (lang) {
-    productionDictionaries[lang].forEach(function (entry) {
-      if (loaderCtx.SinonimiaDictionary.chunkOf(entry.id) !== dictionaryBuilder.chunkOf(entry.id, dictionaryBuilder.DETAIL_CHUNKS)) {
-        chunkMismatch++;
-      }
-    });
-  });
-  if (chunkMismatch) {
-    fail("assets/js/dictionary-loader.js chunkOf disagrees with scripts/build/build-dictionary-data.js for " + chunkMismatch + " id(s)");
-  }
-
-  if (stale === 0 && chunkMismatch === 0) {
-    ok("generated dictionary data is up to date (" + built.files.length + " files, " +
-      Object.keys(built.manifest.languages).join("+") + ")");
-  }
-})();
-
 
 // --- 7. The user-facing product never names disability or minors ---
 // doc/en/accessibility.md §6 ("Mandatory rule: zero mentions in the user-facing

@@ -487,6 +487,13 @@ disability/therapy-related terms (the user-facing product's non-negotiable
 rule from `product.md` — `assets/js/data.*.js` is deliberately exempt, since a
 disability-related bureaucratic term could be a legitimate future entry).
 
+The checks of the dictionary (its entries, the hash of each shard and the
+generated files) are in `scripts/checks/dictionary-check.js`. They take
+minutes, so a pass is recorded in the `.git` folder and they are skipped while
+the files they read, the code included, are the same. CI always runs them, and
+so does `node scripts/checks/check.js --all`. A new file that these checks read
+must be added to `INPUTS` in that script.
+
 ## Growing the content (`scripts/content/content-status.js`)
 
 A second zero-dependency script, separate from validation: it reports word

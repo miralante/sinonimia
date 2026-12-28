@@ -437,6 +437,13 @@ Ejecutar `node scripts/checks/check.js` en local y en CI
 8. Ausencia de menciones prohibidas en `index.html`, `assets/js/i18n.js` y
    `about/privacidad.html`.
 
+Las comprobaciones del diccionario (las entradas, el hash de cada shard y los
+ficheros generados) están en `scripts/checks/dictionary-check.js`. Tardan
+minutos, así que un resultado correcto se anota en la carpeta `.git` y no se
+repiten mientras los ficheros que leen, código incluido, sean los mismos. La CI
+las ejecuta siempre, y también `node scripts/checks/check.js --all`. Un fichero
+nuevo que lean estas comprobaciones se añade a `INPUTS` en ese script.
+
 ### Crecer el contenido (`scripts/content/content-status.js`)
 
 Es un segundo script sin dependencias, separado de la validación: informa del número
