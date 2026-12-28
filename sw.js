@@ -27,7 +27,7 @@
    ============================================================ */
 importScripts('./assets/js/dictionary-data.js');
 
-var VERSION = 'sinonimia-v7342';
+var VERSION = 'sinonimia-v7343';
 
 var FILES = [
   './',
@@ -59,8 +59,7 @@ var FILES = [
   './about/about.js',
   './about/styles.css',
   './legal/',
-  './legal/index.html',
-  './legal/styles.css'
+  './legal/index.html'
 ];
 
 var CACHE_NAME = 'sinonimia-' + VERSION;

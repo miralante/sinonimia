@@ -81,6 +81,11 @@
       "type": "rendered",
       "id": "fd4b2a6285690d386471919974dad0a4f4aff013"
     },
+    "about/styles.css": {
+      "type": "copy",
+      "from": "doc/templates/about/styles.css",
+      "id": "a9438306fda12267832a4f813f4302d7aa1400d7"
+    },
     "agent.md": {
       "type": "copy",
       "from": "agent.md",
@@ -91,15 +96,10 @@
       "from": "doc/templates/assets/css/locale-picker.css",
       "id": "5e6d1387afd34a58f7a96235a8a92e09fe2688bd"
     },
-    "assets/css/styles.css#suite-chrome": {
-      "type": "copy",
-      "from": "scripts/suite/suite-chrome.css",
-      "id": "11397a10cc3d6d22d2d8577dcd328d8de2e50b52"
-    },
     "assets/css/suite-base.css": {
       "type": "copy",
       "from": "doc/templates/assets/css/suite-base.css",
-      "id": "afa38008fd537bd7ca9d62cbfc4e8dceb910ba58"
+      "id": "3da4ef534775a935360db5dcbc369a8c03ef44e6"
     },
     "assets/js/achievements-engine.js": {
       "type": "copy",
@@ -144,7 +144,7 @@
     "assets/js/suite-chrome.js": {
       "type": "copy",
       "from": "scripts/suite/suite-chrome.js",
-      "id": "ec154ff9bdc28a006d92cbad9ac52ff21b7070c9"
+      "id": "3a95135440792089802243748c60582fe239b8cf"
     },
     "celebration/index.html": {
       "type": "rendered",
@@ -266,7 +266,7 @@
     "scripts/checks/check-suite-css.js": {
       "type": "copy",
       "from": "scripts/suite/check-suite-css.js",
-      "id": "33f0535d028786a22f95a4cf7af5e9bdfd3a610f"
+      "id": "a38d0f1d9c36c5b6e817289440e018e95b679ebf"
     },
     "scripts/checks/check-suite-docs.js": {
       "type": "copy",
@@ -306,7 +306,7 @@
     "scripts/checks/suite-markup.js": {
       "type": "copy",
       "from": "scripts/suite/suite-markup.js",
-      "id": "c2f4eb24d67f0c15501718a409dc4b136ba085a8"
+      "id": "794da58bcea2a3fbf19eb325cfd1b019fbf073e5"
     },
     "scripts/checks/validate.js": {
       "type": "copy",
@@ -341,7 +341,7 @@
     "tests/smoke.spec.js": {
       "type": "copy",
       "from": "scripts/suite/smoke.spec.js",
-      "id": "7eb66ec243d031108236b0fca2e30821698a7f82"
+      "id": "3df165421f1f8a01caad522b569d90ef2119683b"
     }
   }
 }
