@@ -401,16 +401,16 @@
       }
     },
     "perroquete": {
-      "definition": "Mástil alto que sostiene una vela.",
+      "definition": "Palo pequeño situado sobre otro mástil de un barco de vela.",
       "synonyms": [
-        "mastelero de juanete"
+        "mástil pequeño"
       ],
       "example": "El barco perdió el perroquete durante la tormenta.",
-      "exampleSynonym": "El barco perdió el mastelero de juanete durante la tormenta.",
+      "exampleSynonym": "El barco perdió el mástil pequeño durante la tormenta.",
       "source": "Índice activo y https://dle.rae.es/perroquete y https://dle.rae.es/mastelerillo",
       "review": {
         "state": "contexto_comprobado",
-        "note": "Se conserva la posición alta del mástil y su función de sostener la vela.",
+        "note": "El DLE lo define como un palo pequeño situado sobre otro mástil. Se usa una explicación y un sinónimo sencillos.",
         "runtime": "pendiente de integrar en un lote de 50"
       }
     },
