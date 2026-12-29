@@ -2,7 +2,7 @@
   "name": "sinonimia-ui-tests",
   "private": true,
   "scripts": {
-    "lint": "node scripts/checks/run-checks.js \"i18n --html\" check check-config suite-markup suite-branding check-suite-css check-achievement check-suite-i18n-doc suite-lock check-suite-docs check-secrets",
+    "lint": "node scripts/checks/run-checks.js \"i18n --html\" check check-config suite-markup suite-branding check-suite-css check-emojis check-achievement check-suite-i18n-doc suite-lock check-suite-docs check-secrets",
     "validate": "node scripts/checks/validate.js",
     "check:secrets": "node scripts/checks/check-secrets.js",
     "test:i18n": "node scripts/checks/i18n.js --html",
