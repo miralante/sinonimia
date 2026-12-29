@@ -1,0 +1,1402 @@
+{
+  "aflatoxina": {
+    "definition": "Toxina que producen algunos hongos. Puede causar cáncer.",
+    "synonyms": [
+      "toxina"
+    ],
+    "example": {
+      "word": "aflatoxina",
+      "text": "El análisis detectó aflatoxina en los frutos secos."
+    },
+    "exampleSynonym": {
+      "word": "toxina",
+      "text": "El análisis detectó una toxina en los frutos secos."
+    }
+  },
+  "ametrallador": {
+    "definition": "Persona que maneja una ametralladora. También, que dispara con ella.",
+    "synonyms": [
+      "operador de ametralladora"
+    ],
+    "example": {
+      "word": "ametrallador",
+      "text": "El ametrallador dejó su arma al terminar el combate."
+    },
+    "exampleSynonym": {
+      "word": "operador de ametralladora",
+      "text": "El operador de ametralladora dejó su arma al terminar el combate."
+    }
+  },
+  "arbolete": {
+    "definition": "Rama que se clava en el suelo para sujetar varas con liga.",
+    "synonyms": [
+      "rama para cazar pájaros"
+    ],
+    "example": {
+      "word": "arbolete",
+      "text": "El cazador preparó el arbolete para colocar varas con liga."
+    },
+    "exampleSynonym": {
+      "word": "rama para cazar pájaros",
+      "text": "El cazador preparó una rama para cazar pájaros con liga."
+    }
+  },
+  "arcabuz": {
+    "definition": "Arma de fuego antigua que disparaba pólvora con una mecha encendida.",
+    "synonyms": [
+      "arma de mecha"
+    ],
+    "example": {
+      "word": "arcabuz",
+      "text": "El arcabuz se disparaba acercando una mecha encendida a la pólvora."
+    },
+    "exampleSynonym": {
+      "word": "arma de mecha",
+      "text": "El arma de mecha usaba una mecha encendida."
+    }
+  },
+  "arcabuzazo": {
+    "definition": "Disparo de arcabuz. También, herida causada por ese disparo.",
+    "synonyms": [
+      "tiro de arcabuz"
+    ],
+    "example": {
+      "word": "arcabuzazo",
+      "text": "El cronista relató que el soldado recibió un arcabuzazo durante el asedio."
+    },
+    "exampleSynonym": {
+      "word": "tiro de arcabuz",
+      "text": "El cronista relató que el soldado recibió un tiro de arcabuz."
+    }
+  },
+  "archero": {
+    "definition": "Soldado de una antigua guardia real.",
+    "synonyms": [
+      "soldado de la guardia"
+    ],
+    "example": {
+      "word": "archero",
+      "text": "El archero custodiaba la entrada del palacio."
+    },
+    "exampleSynonym": {
+      "word": "soldado de la guardia",
+      "text": "El soldado de la guardia custodiaba la entrada del palacio."
+    }
+  },
+  "arriaz": {
+    "definition": "Pieza transversal de la espada que protege la mano.",
+    "synonyms": [
+      "gavilán de la espada"
+    ],
+    "example": {
+      "word": "arriaz",
+      "text": "El arriaz de la espada protegía la mano del soldado."
+    },
+    "exampleSynonym": {
+      "word": "gavilán de la espada",
+      "text": "El gavilán de la espada protegía la mano del soldado."
+    }
+  },
+  "barbeta": {
+    "definition": "En marina, trozo de cuerda. En una fortaleza, parte del parapeto desde la que dispara la artillería.",
+    "synonyms": [
+      "parapeto para artillería"
+    ],
+    "example": {
+      "word": "barbeta",
+      "text": "La barbeta protegía la pieza sin cubrir a los artilleros."
+    },
+    "exampleSynonym": {
+      "word": "parapeto para artillería",
+      "text": "El parapeto para artillería protegía la pieza sin cubrir a los artilleros."
+    }
+  },
+  "broncha": {
+    "definition": "Puñal corto. También, adorno antiguo que se prendía en la ropa.",
+    "synonyms": [
+      "puñal"
+    ],
+    "example": {
+      "word": "broncha",
+      "text": "La broncha tenía una empuñadura ornamentada."
+    },
+    "exampleSynonym": {
+      "word": "puñal",
+      "text": "El puñal tenía una empuñadura ornamentada."
+    }
+  },
+  "cartuchera": {
+    "definition": "Funda o cinturón para llevar cartuchos. En plural, grasa acumulada en la parte alta de los muslos.",
+    "synonyms": [
+      "funda"
+    ],
+    "example": {
+      "word": "cartuchera",
+      "text": "El cazador guardó los cartuchos en la cartuchera de cuero."
+    },
+    "exampleSynonym": {
+      "word": "funda",
+      "text": "El cazador guardó los cartuchos en la funda de cuero."
+    }
+  },
+  "casamata": {
+    "definition": "Parte cubierta y resistente de una fortaleza donde se instala la artillería.",
+    "synonyms": [
+      "bóveda fortificada"
+    ],
+    "example": {
+      "word": "casamata",
+      "text": "La guarnición instaló un cañón dentro de la casamata."
+    },
+    "exampleSynonym": {
+      "word": "bóveda fortificada",
+      "text": "La guarnición instaló un cañón dentro de la bóveda fortificada."
+    }
+  },
+  "catapulta": {
+    "definition": "Máquina antigua que lanzaba piedras y otros objetos.",
+    "synonyms": [
+      "máquina"
+    ],
+    "example": {
+      "word": "catapulta",
+      "text": "El museo exhibe una catapulta de la época romana."
+    },
+    "exampleSynonym": {
+      "word": "máquina",
+      "text": "El museo exhibe una máquina que lanzaba piedras."
+    }
+  },
+  "catapultar": {
+    "definition": "Lanzar con una catapulta. En sentido figurado, impulsar a alguien o algo hasta una posición destacada.",
+    "synonyms": [
+      "impulsó"
+    ],
+    "example": {
+      "word": "catapultó",
+      "text": "La victoria catapultó al equipo hasta la final."
+    },
+    "exampleSynonym": {
+      "word": "impulsó",
+      "text": "La victoria impulsó al equipo hasta la final."
+    }
+  },
+  "catasta": {
+    "definition": "Antiguo instrumento de tortura parecido a un potro.",
+    "synonyms": [
+      "potro de tortura"
+    ],
+    "example": {
+      "word": "catasta",
+      "text": "La crónica menciona la catasta como antiguo instrumento de tortura."
+    },
+    "exampleSynonym": {
+      "word": "potro de tortura",
+      "text": "La crónica menciona el potro de tortura como instrumento antiguo."
+    }
+  },
+  "cateya": {
+    "definition": "Arma antigua que se lanzaba y se recuperaba con una correa.",
+    "synonyms": [
+      "jabalina con correa"
+    ],
+    "example": {
+      "word": "cateya",
+      "text": "La cateya golpeó el escudo del soldado."
+    },
+    "exampleSynonym": {
+      "word": "jabalina con correa",
+      "text": "La jabalina con correa golpeó el escudo del soldado."
+    }
+  },
+  "celada": {
+    "definition": "Casco que protegía la cabeza en una armadura antigua. También, emboscada o engaño preparado a escondidas.",
+    "synonyms": [
+      "yelmo"
+    ],
+    "example": {
+      "word": "celada",
+      "text": "La celada protegía la cabeza del jinete."
+    },
+    "exampleSynonym": {
+      "word": "yelmo",
+      "text": "El yelmo protegía la cabeza del jinete."
+    }
+  },
+  "cerbatana": {
+    "definition": "Tubo por el que se lanzan dardos al soplar. También, trompetilla para oír y cañón antiguo.",
+    "synonyms": [
+      "canuto"
+    ],
+    "example": {
+      "word": "cerbatana",
+      "text": "El cazador lanzó un dardo con la cerbatana."
+    },
+    "exampleSynonym": {
+      "word": "canuto",
+      "text": "El cazador lanzó un dardo con el canuto."
+    }
+  },
+  "cetme": {
+    "definition": "Fusil de asalto fabricado en España.",
+    "synonyms": [
+      "fusil de asalto español"
+    ],
+    "example": {
+      "word": "cetme",
+      "text": "La vitrina del museo muestra un cetme de fabricación española."
+    },
+    "exampleSynonym": {
+      "word": "fusil de asalto español",
+      "text": "La vitrina del museo muestra un fusil de asalto español."
+    }
+  },
+  "cetra": {
+    "definition": "Escudo de cuero usado en la Antigüedad en la península ibérica.",
+    "synonyms": [
+      "escudo de cuero"
+    ],
+    "example": {
+      "word": "cetra",
+      "text": "El guerrero hispano protegía el cuerpo con una cetra de cuero."
+    },
+    "exampleSynonym": {
+      "word": "escudo de cuero",
+      "text": "El guerrero hispano protegía el cuerpo con un escudo de cuero."
+    }
+  },
+  "chafarote": {
+    "definition": "Espada corta y ancha, curva en la punta. En el uso informal, también es una espada muy larga.",
+    "synonyms": [
+      "sable"
+    ],
+    "example": {
+      "word": "chafarote",
+      "text": "El chafarote antiguo tenía una hoja corta y curva."
+    },
+    "exampleSynonym": {
+      "word": "sable",
+      "text": "El sable antiguo tenía una hoja corta y curva."
+    }
+  },
+  "chaira": {
+    "definition": "Barra de acero para afilar cuchillos. También, cuchilla de zapatero o cilindro para quitar rebabas.",
+    "synonyms": [
+      "acero"
+    ],
+    "example": {
+      "word": "chaira",
+      "text": "El carnicero afiló el cuchillo con la chaira."
+    },
+    "exampleSynonym": {
+      "word": "acero",
+      "text": "El carnicero afiló el cuchillo con el acero."
+    }
+  },
+  "charpa": {
+    "definition": "Tahalí con ganchos para colgar armas. También, cabestrillo para sujetar el brazo.",
+    "synonyms": [
+      "tahalí"
+    ],
+    "example": {
+      "word": "charpa",
+      "text": "El soldado llevaba la charpa cruzada sobre el pecho."
+    },
+    "exampleSynonym": {
+      "word": "tahalí",
+      "text": "El soldado llevaba el tahalí cruzado sobre el pecho."
+    }
+  },
+  "chischas": {
+    "definition": "Imitación del sonido de dos armas, como espadas, al chocar.",
+    "synonyms": [
+      "choque de espadas"
+    ],
+    "example": {
+      "word": "chischás",
+      "text": "En la obra se oyó el chischás de dos espadas."
+    },
+    "exampleSynonym": {
+      "word": "choque de espadas",
+      "text": "En la obra se oyó el choque de espadas."
+    }
+  },
+  "chuzo": {
+    "definition": "Palo con una punta de hierro o acero, usado como arma.",
+    "synonyms": [
+      "lanza"
+    ],
+    "example": {
+      "word": "chuzo",
+      "text": "El guardia llevaba un chuzo con punta de hierro."
+    },
+    "exampleSynonym": {
+      "word": "lanza",
+      "text": "El guardia llevaba una lanza con punta de hierro."
+    }
+  },
+  "cicutina": {
+    "definition": "Sustancia muy tóxica que contiene la cicuta.",
+    "synonyms": [
+      "toxina"
+    ],
+    "example": {
+      "word": "cicutina",
+      "text": "La cicutina puede ser mortal."
+    },
+    "exampleSynonym": {
+      "word": "toxina",
+      "text": "La toxina puede ser mortal."
+    }
+  },
+  "cimitarra": {
+    "definition": "Sable de hoja curva, usado antiguamente en Oriente Próximo y Asia meridional.",
+    "synonyms": [
+      "sable curvo"
+    ],
+    "example": {
+      "word": "cimitarra",
+      "text": "La vitrina exhibía una cimitarra de hoja curva y empuñadura ornamentada."
+    },
+    "exampleSynonym": {
+      "word": "sable curvo",
+      "text": "La vitrina exhibía un sable curvo de hoja y empuñadura ornamentadas."
+    }
+  },
+  "cintarazo": {
+    "definition": "Golpe dado con el lado plano de una espada. También, golpe dado con una correa.",
+    "synonyms": [
+      "golpe de plano"
+    ],
+    "example": {
+      "word": "cintarazo",
+      "text": "El soldado recibió un cintarazo en la espalda."
+    },
+    "exampleSynonym": {
+      "word": "golpe de plano",
+      "text": "El soldado recibió un golpe de plano en la espalda."
+    }
+  },
+  "clipeo": {
+    "definition": "Escudo redondo y abombado de la Antigüedad. También, parte de la cabeza de algunos insectos.",
+    "synonyms": [
+      "zona de la cabeza"
+    ],
+    "example": {
+      "word": "clípeo",
+      "text": "El clípeo es una zona de la cabeza del insecto."
+    },
+    "exampleSynonym": {
+      "word": "zona de la cabeza",
+      "text": "Esa zona de la cabeza está junto a la boca."
+    }
+  },
+  "coheteria-rocket-activity-sense": {
+    "definition": "Actividad de diseñar, fabricar o lanzar cohetes.",
+    "synonyms": [
+      "lanzamiento de cohetes"
+    ],
+    "example": {
+      "word": "cohetería",
+      "text": "La cohetería permite lanzar cohetes al espacio."
+    },
+    "exampleSynonym": {
+      "word": "lanzamiento de cohetes",
+      "text": "El lanzamiento de cohetes permite llegar al espacio."
+    }
+  },
+  "contraguardia": {
+    "definition": "En una fortaleza, defensa exterior construida delante de un baluarte.",
+    "synonyms": [
+      "defensa exterior"
+    ],
+    "example": {
+      "word": "contraguardia",
+      "text": "La contraguardia protegía una parte saliente de la fortaleza."
+    },
+    "exampleSynonym": {
+      "word": "defensa exterior",
+      "text": "La defensa exterior protegía una parte saliente de la fortaleza."
+    }
+  },
+  "corbachada": {
+    "definition": "Golpe dado con un látigo corto.",
+    "synonyms": [
+      "latigazo"
+    ],
+    "example": {
+      "word": "corbachada",
+      "text": "La novela describe una corbachada como castigo de otra época."
+    },
+    "exampleSynonym": {
+      "word": "latigazo",
+      "text": "La novela describe un latigazo como castigo de otra época."
+    }
+  },
+  "corbacho": {
+    "definition": "Látigo usado antiguamente para castigar a quienes remaban en una galera.",
+    "synonyms": [
+      "látigo"
+    ],
+    "example": {
+      "word": "corbacho",
+      "text": "El museo conserva un corbacho usado en las antiguas galeras."
+    },
+    "exampleSynonym": {
+      "word": "látigo",
+      "text": "El museo conserva un látigo usado en las antiguas galeras."
+    }
+  },
+  "correazo": {
+    "definition": "Golpe dado con una correa.",
+    "synonyms": [
+      "golpe de correa"
+    ],
+    "example": {
+      "word": "correazo",
+      "text": "El relato menciona un correazo como castigo en aquella época."
+    },
+    "exampleSynonym": {
+      "word": "golpe de correa",
+      "text": "El relato menciona un golpe de correa como castigo en aquella época."
+    }
+  },
+  "cortao": {
+    "definition": "Máquina antigua, parecida a un ariete, que abría brechas en murallas.",
+    "synonyms": [
+      "ariete"
+    ],
+    "example": {
+      "word": "cortao",
+      "text": "El ejército acercó el cortao a la muralla para abrir una brecha."
+    },
+    "exampleSynonym": {
+      "word": "ariete",
+      "text": "El ejército acercó el ariete a la muralla para abrir una brecha."
+    }
+  },
+  "cuchillada": {
+    "definition": "Corte o herida causada con un cuchillo u otra arma con filo.",
+    "synonyms": [
+      "cuchillazo"
+    ],
+    "example": {
+      "word": "cuchillada",
+      "text": "La cuchillada le hizo una herida en el brazo."
+    },
+    "exampleSynonym": {
+      "word": "cuchillazo",
+      "text": "El cuchillazo le hizo una herida en el brazo."
+    }
+  },
+  "cuchillazo": {
+    "definition": "Golpe dado con un cuchillo. También, herida causada por ese golpe.",
+    "synonyms": [
+      "cuchillada"
+    ],
+    "example": {
+      "word": "cuchillazo",
+      "text": "El cuchillazo le hizo una herida en el brazo."
+    },
+    "exampleSynonym": {
+      "word": "cuchillada",
+      "text": "La cuchillada le hizo una herida en el brazo."
+    }
+  },
+  "culatazo": {
+    "definition": "Golpe dado con la parte trasera de un arma. También, retroceso del arma al disparar.",
+    "synonyms": [
+      "golpe con la culata"
+    ],
+    "example": {
+      "word": "culatazo",
+      "text": "El guardia golpeó la puerta con un culatazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe con la culata",
+      "text": "El guardia golpeó la puerta con un golpe con la culata."
+    }
+  },
+  "culebrina": {
+    "definition": "Cañón largo y de poco calibre usado antiguamente. También, meteoro luminoso con forma ondulada.",
+    "synonyms": [
+      "cañón largo"
+    ],
+    "example": {
+      "word": "culebrina",
+      "text": "La culebrina del museo se utilizaba en los siglos XVI y XVII."
+    },
+    "exampleSynonym": {
+      "word": "cañón largo",
+      "text": "En el museo se conserva este cañón largo del siglo XVI."
+    }
+  },
+  "daga": {
+    "definition": "Arma blanca corta, parecida a una espada.",
+    "synonyms": [
+      "puñal"
+    ],
+    "example": {
+      "word": "daga",
+      "text": "El objeto tenía forma de daga."
+    },
+    "exampleSynonym": {
+      "word": "puñal",
+      "text": "El objeto tenía forma de puñal."
+    }
+  },
+  "degollador": {
+    "definition": "Persona que mata a alguien cortándole el cuello.",
+    "synonyms": [
+      "asesino"
+    ],
+    "example": {
+      "word": "degollador",
+      "text": "El degollador fue detenido por la policía."
+    },
+    "exampleSynonym": {
+      "word": "asesino",
+      "text": "El asesino fue detenido por la policía."
+    }
+  },
+  "degolladura": {
+    "definition": "Herida causada por un corte en el cuello.",
+    "synonyms": [
+      "lesión en el cuello"
+    ],
+    "example": {
+      "word": "degolladura",
+      "text": "La degolladura necesitó atención médica inmediata."
+    },
+    "exampleSynonym": {
+      "word": "lesión en el cuello",
+      "text": "La lesión en el cuello necesitó atención médica inmediata."
+    }
+  },
+  "deguello": {
+    "definition": "Acción de degollar. También, parte más delgada de un dardo u objeto parecido.",
+    "synonyms": [
+      "degollamiento"
+    ],
+    "example": {
+      "word": "degüello",
+      "text": "El relato cuenta el degüello del animal."
+    },
+    "exampleSynonym": {
+      "word": "degollamiento",
+      "text": "El relato cuenta el degollamiento del animal."
+    }
+  },
+  "desarme": {
+    "definition": "Acción de quitar las armas a una persona o grupo.",
+    "synonyms": [
+      "desartillamiento"
+    ],
+    "example": {
+      "word": "desarme",
+      "text": "“desarme” puede significar quitar las armas a un grupo."
+    },
+    "exampleSynonym": {
+      "word": "desartillamiento",
+      "text": "“desartillamiento” puede significar quitar las armas a un grupo."
+    }
+  },
+  "desatacar": {
+    "definition": "Quitar el taco de un arma de fuego o de un barreno.",
+    "synonyms": [
+      "retirar el taco"
+    ],
+    "example": {
+      "word": "desatacar",
+      "text": "El artillero tuvo que desatacar el arma antes de volver a cargarla."
+    },
+    "exampleSynonym": {
+      "word": "retirar el taco",
+      "text": "El artillero tuvo que retirar el taco del arma."
+    }
+  },
+  "descabellar": {
+    "definition": "En tauromaquia, matar al toro con una espada corta en la nuca.",
+    "synonyms": [
+      "rematar"
+    ],
+    "example": {
+      "word": "descabellar",
+      "text": "El torero intentó descabellar al toro con la puntilla."
+    },
+    "exampleSynonym": {
+      "word": "rematar",
+      "text": "El torero intentó rematar al toro con la puntilla."
+    }
+  },
+  "descebar": {
+    "definition": "Quitar el cebo de un arma de fuego. También, vaciar una bomba centrífuga.",
+    "synonyms": [
+      "vaciar"
+    ],
+    "example": {
+      "word": "descebar",
+      "text": "El técnico tuvo que descebar la bomba centrífuga antes de revisarla."
+    },
+    "exampleSynonym": {
+      "word": "vaciar",
+      "text": "El técnico tuvo que vaciar la bomba centrífuga antes de revisarla."
+    }
+  },
+  "descerrajar": {
+    "definition": "Forzar una cerradura para entrar en un lugar.",
+    "synonyms": [
+      "forzar"
+    ],
+    "example": {
+      "word": "descerrajar",
+      "text": "Los ladrones decidieron descerrajar la puerta."
+    },
+    "exampleSynonym": {
+      "word": "forzar",
+      "text": "Los ladrones decidieron forzar la puerta."
+    }
+  },
+  "descerrajar-fire-gun": {
+    "definition": "Disparar un arma de fuego.",
+    "synonyms": [
+      "disparar"
+    ],
+    "example": {
+      "word": "descerrajar",
+      "text": "El hombre quiso descerrajar un arma contra el muro."
+    },
+    "exampleSynonym": {
+      "word": "disparar",
+      "text": "El hombre quiso disparar un arma contra el muro."
+    }
+  },
+  "descervigar": {
+    "definition": "Torcer el cuello de un animal.",
+    "synonyms": [
+      "torcer el cuello"
+    ],
+    "example": {
+      "word": "descervigar",
+      "text": "El texto antiguo describe cómo descervigar al animal."
+    },
+    "exampleSynonym": {
+      "word": "torcer el cuello",
+      "text": "El texto antiguo describe cómo torcer el cuello al animal."
+    }
+  },
+  "desenastar": {
+    "definition": "Quitar el asta o el mango a un arma o herramienta.",
+    "synonyms": [
+      "quitar el mango"
+    ],
+    "example": {
+      "word": "desenastar",
+      "text": "El armero tuvo que desenastar la herramienta para cambiarle el mango."
+    },
+    "exampleSynonym": {
+      "word": "quitar el mango",
+      "text": "El armero tuvo que quitar el mango de la herramienta para cambiarlo."
+    }
+  },
+  "desencabalgar": {
+    "definition": "Desmontar una pieza de artillería.",
+    "synonyms": [
+      "desmontar"
+    ],
+    "example": {
+      "word": "desencabalgar",
+      "text": "La unidad recibió la orden de desencabalgar la pieza de artillería."
+    },
+    "exampleSynonym": {
+      "word": "desmontar",
+      "text": "La unidad recibió la orden de desmontar la pieza de artillería."
+    }
+  },
+  "desenvainar": {
+    "definition": "Sacar un arma blanca de su funda.",
+    "synonyms": [
+      "extraer la espada"
+    ],
+    "example": {
+      "word": "desenvainar",
+      "text": "El guardia tuvo que desenvainar la espada para defenderse."
+    },
+    "exampleSynonym": {
+      "word": "extraer la espada",
+      "text": "El guardia tuvo que extraer la espada de la vaina para defenderse."
+    }
+  },
+  "desfogonar": {
+    "definition": "Quitar o romper el fogón de un arma de fuego.",
+    "synonyms": [
+      "quitarle el fogón a"
+    ],
+    "example": {
+      "word": "desfogonar",
+      "text": "El artillero logró desfogonar cañones viejos."
+    },
+    "exampleSynonym": {
+      "word": "quitarle el fogón a",
+      "text": "El artillero logró quitarle el fogón a cañones viejos."
+    }
+  },
+  "detonador": {
+    "definition": "Dispositivo que hace estallar una carga explosiva.",
+    "synonyms": [
+      "mecanismo de ignición"
+    ],
+    "example": {
+      "word": "detonador",
+      "text": "El detonador activó la carga explosiva."
+    },
+    "exampleSynonym": {
+      "word": "mecanismo de ignición",
+      "text": "El mecanismo de ignición activó la carga explosiva."
+    }
+  },
+  "detonante": {
+    "definition": "Que provoca una detonación o explosión.",
+    "synonyms": [
+      "explosiva"
+    ],
+    "example": {
+      "word": "detonante",
+      "text": "La mezcla detonante inició la explosión."
+    },
+    "exampleSynonym": {
+      "word": "explosiva",
+      "text": "La mezcla explosiva inició la explosión."
+    }
+  },
+  "detonante-3": {
+    "definition": "Sustancia que provoca una explosión.",
+    "synonyms": [
+      "explosivo"
+    ],
+    "example": {
+      "word": "detonante",
+      "text": "El detonante liberó energía al estallar."
+    },
+    "exampleSynonym": {
+      "word": "explosivo",
+      "text": "El explosivo liberó energía al estallar."
+    }
+  },
+  "detonar": {
+    "definition": "Hacer que algo explote.",
+    "synonyms": [
+      "hizo estallar"
+    ],
+    "example": {
+      "word": "detonó",
+      "text": "La mecha detonó la carga explosiva."
+    },
+    "exampleSynonym": {
+      "word": "hizo estallar",
+      "text": "La mecha hizo estallar la carga explosiva."
+    }
+  },
+  "diamante-2": {
+    "definition": "Cañón antiguo.",
+    "synonyms": [
+      "cañón"
+    ],
+    "example": {
+      "word": "diamante",
+      "text": "El diamante fue llevado al fuerte."
+    },
+    "exampleSynonym": {
+      "word": "cañón",
+      "text": "El cañón fue llevado al fuerte."
+    }
+  },
+  "dinamitar": {
+    "definition": "Destruir algo con dinamita.",
+    "synonyms": [
+      "hacer explotar"
+    ],
+    "example": {
+      "word": "dinamitar",
+      "text": "Tuvieron que dinamitar la roca para abrir paso."
+    },
+    "exampleSynonym": {
+      "word": "hacer explotar",
+      "text": "Tuvieron que hacer explotar la roca para abrir paso."
+    }
+  },
+  "disciplinazo": {
+    "definition": "Golpe dado con un látigo llamado disciplina.",
+    "synonyms": [
+      "azote"
+    ],
+    "example": {
+      "word": "disciplinazo",
+      "text": "En la novela, el maestro castigó al aprendiz con un disciplinazo."
+    },
+    "exampleSynonym": {
+      "word": "azote",
+      "text": "En la novela, el maestro castigó al aprendiz con un azote."
+    }
+  },
+  "disparadero": {
+    "definition": "Pieza de un arma que se aprieta para dispararla.",
+    "synonyms": [
+      "gatillo"
+    ],
+    "example": {
+      "word": "disparadero",
+      "text": "El mecánico revisó el disparadero del arma."
+    },
+    "exampleSynonym": {
+      "word": "gatillo",
+      "text": "El mecánico revisó el gatillo del arma."
+    }
+  },
+  "empalar": {
+    "definition": "Atravesar a una persona con una estaca como tortura o ejecución.",
+    "synonyms": [
+      "atravesar"
+    ],
+    "example": {
+      "word": "empalar",
+      "text": "La novela cuenta que el ejército amenazó con empalar a sus prisioneros."
+    },
+    "exampleSynonym": {
+      "word": "atravesar",
+      "text": "La novela cuenta que el ejército amenazó con atravesar a sus prisioneros."
+    }
+  },
+  "empunar": {
+    "definition": "Agarrar un arma con la mano para usarla.",
+    "synonyms": [
+      "asir"
+    ],
+    "example": {
+      "word": "Empuñó",
+      "text": "Empuñó la espada con firmeza."
+    },
+    "exampleSynonym": {
+      "word": "asir",
+      "text": "El personaje logró asir la espada con firmeza."
+    }
+  },
+  "enastar": {
+    "definition": "Poner un mango o asta a un arma o herramienta.",
+    "synonyms": [
+      "enmangar"
+    ],
+    "example": {
+      "word": "enastar",
+      "text": "Hay que enastar la herramienta antes de usarla."
+    },
+    "exampleSynonym": {
+      "word": "enmangar",
+      "text": "Hay que enmangar la herramienta antes de usarla."
+    }
+  },
+  "encanonar": {
+    "definition": "Apuntar a alguien con un arma de fuego.",
+    "synonyms": [
+      "apuntar"
+    ],
+    "example": {
+      "word": "encañonar",
+      "text": "El guardia intentó encañonar al ladrón."
+    },
+    "exampleSynonym": {
+      "word": "apuntar",
+      "text": "El guardia intentó apuntar al ladrón."
+    }
+  },
+  "encarar-apuntar": {
+    "definition": "Dirigir la mirada, una cámara o un arma hacia algo.",
+    "synonyms": [
+      "orientar"
+    ],
+    "example": {
+      "word": "encarar",
+      "text": "El fotógrafo puede encarar el lente hacia la puerta principal."
+    },
+    "exampleSynonym": {
+      "word": "orientar",
+      "text": "El fotógrafo puede orientar el lente hacia la puerta principal."
+    }
+  },
+  "encordar-arco": {
+    "definition": "Poner una cuerda a un arco.",
+    "synonyms": [
+      "poner cuerda a"
+    ],
+    "example": {
+      "word": "encordar",
+      "text": "El arquero tuvo que encordar su arco."
+    },
+    "exampleSynonym": {
+      "word": "poner cuerda a",
+      "text": "El arquero tuvo que poner cuerda a su arco."
+    }
+  },
+  "encunar-bullfighting": {
+    "definition": "Dicho de un toro: alcanzar al torero y sujetarlo entre las astas.",
+    "synonyms": [
+      "cornear"
+    ],
+    "example": {
+      "word": "encunar",
+      "text": "En tauromaquia, un toro puede encunar al lidiador."
+    },
+    "exampleSynonym": {
+      "word": "cornear",
+      "text": "En tauromaquia, un toro puede cornear al lidiador."
+    }
+  },
+  "enfundar": {
+    "definition": "Guardar un arma en su funda. También, cubrir algo con una funda.",
+    "synonyms": [
+      "envainó"
+    ],
+    "example": {
+      "word": "enfundó",
+      "text": "El soldado enfundó la espada."
+    },
+    "exampleSynonym": {
+      "word": "envainó",
+      "text": "El soldado envainó la espada."
+    }
+  },
+  "enselvar": {
+    "definition": "Ocultar soldados entre ramas para una operación militar.",
+    "synonyms": [
+      "ocultar"
+    ],
+    "example": {
+      "word": "enselvó",
+      "text": "El guía enselvó a los soldados antes del avance."
+    },
+    "exampleSynonym": {
+      "word": "ocultar",
+      "text": "El guía pudo ocultar a los soldados entre ramas."
+    }
+  },
+  "envainar": {
+    "definition": "Meter una espada u otra arma blanca en su vaina.",
+    "synonyms": [
+      "enfundó"
+    ],
+    "example": {
+      "word": "envainó",
+      "text": "Al terminar el duelo, envainó la espada."
+    },
+    "exampleSynonym": {
+      "word": "enfundó",
+      "text": "Al terminar el duelo, enfundó la espada."
+    }
+  },
+  "enviscar": {
+    "definition": "Untar ramas con una sustancia pegajosa para atrapar pájaros.",
+    "synonyms": [
+      "untar"
+    ],
+    "example": {
+      "word": "enviscó",
+      "text": "El cazador enviscó las ramas con liga."
+    },
+    "exampleSynonym": {
+      "word": "untar",
+      "text": "El cazador tuvo que untar las ramas con liga."
+    }
+  },
+  "esgrimir": {
+    "definition": "Manejar una espada para atacar o defenderse.",
+    "synonyms": [
+      "luchó con espada"
+    ],
+    "example": {
+      "word": "esgrimió",
+      "text": "El actor esgrimió la espada en escena."
+    },
+    "exampleSynonym": {
+      "word": "luchó con espada",
+      "text": "El actor luchó con espada en escena."
+    }
+  },
+  "espadin": {
+    "definition": "Espada corta, estrecha y ligera, usada sobre todo en esgrima.",
+    "synonyms": [
+      "espada ligera"
+    ],
+    "example": {
+      "word": "espadín",
+      "text": "El museo expone un espadín usado por los oficiales."
+    },
+    "exampleSynonym": {
+      "word": "espada ligera",
+      "text": "El museo expone una espada ligera usada por los oficiales."
+    }
+  },
+  "espadon": {
+    "definition": "Espada grande y pesada.",
+    "synonyms": [
+      "mandoble"
+    ],
+    "example": {
+      "word": "espadón",
+      "text": "El guerrero levantó el espadón con las dos manos."
+    },
+    "exampleSynonym": {
+      "word": "mandoble",
+      "text": "El guerrero levantó el mandoble con las dos manos."
+    }
+  },
+  "espichon": {
+    "definition": "Herida causada por un objeto puntiagudo.",
+    "synonyms": [
+      "herida punzante"
+    ],
+    "example": {
+      "word": "espichón",
+      "text": "El espichón necesitó atención médica."
+    },
+    "exampleSynonym": {
+      "word": "herida punzante",
+      "text": "La herida punzante necesitó atención médica."
+    }
+  },
+  "espingarda": {
+    "definition": "Fusil antiguo de cañón largo.",
+    "synonyms": [
+      "escopeta de chispa"
+    ],
+    "example": {
+      "word": "espingarda",
+      "text": "El soldado cargó la espingarda antes de salir."
+    },
+    "exampleSynonym": {
+      "word": "escopeta de chispa",
+      "text": "El soldado cargó la escopeta de chispa antes de salir."
+    }
+  },
+  "espolear": {
+    "definition": "Picar a un caballo con la espuela para que avance.",
+    "synonyms": [
+      "azuzar"
+    ],
+    "example": {
+      "word": "espolear",
+      "text": "El jinete tuvo que espolear al caballo para avanzar."
+    },
+    "exampleSynonym": {
+      "word": "azuzar",
+      "text": "El jinete tuvo que azuzar al caballo para avanzar."
+    }
+  },
+  "estacazo": {
+    "definition": "Golpe dado con una estaca.",
+    "synonyms": [
+      "golpe con la estaca"
+    ],
+    "example": {
+      "word": "estacazo",
+      "text": "El guardia dio un estacazo en el suelo."
+    },
+    "exampleSynonym": {
+      "word": "golpe con la estaca",
+      "text": "El guardia dio un golpe con la estaca en el suelo."
+    }
+  },
+  "estilete-punal": {
+    "definition": "Puñal estrecho y puntiagudo.",
+    "synonyms": [
+      "puñal"
+    ],
+    "example": {
+      "word": "estilete",
+      "text": "El estilete estaba oculto bajo la capa."
+    },
+    "exampleSynonym": {
+      "word": "puñal",
+      "text": "El puñal estaba oculto bajo la capa."
+    }
+  },
+  "estimular-administer-drug": {
+    "definition": "Dar una droga a una persona.",
+    "synonyms": [
+      "drogar"
+    ],
+    "example": {
+      "word": "estimular",
+      "text": "El médico se negó a estimular al atleta."
+    },
+    "exampleSynonym": {
+      "word": "drogar",
+      "text": "El médico se negó a drogar al atleta."
+    }
+  },
+  "estocada": {
+    "definition": "Golpe dado con la punta de una espada o un estoque.",
+    "synonyms": [
+      "cuchillada"
+    ],
+    "example": {
+      "word": "estocada",
+      "text": "El duelo terminó con una estocada."
+    },
+    "exampleSynonym": {
+      "word": "cuchillada",
+      "text": "El duelo terminó con una cuchillada."
+    }
+  },
+  "estocada-herida-de-espada": {
+    "definition": "Herida causada por la punta de una espada o un estoque.",
+    "synonyms": [
+      "herida"
+    ],
+    "example": {
+      "word": "estocada",
+      "text": "La estocada le dejó una cicatriz."
+    },
+    "exampleSynonym": {
+      "word": "herida",
+      "text": "La herida le dejó una cicatriz."
+    }
+  },
+  "estocar": {
+    "definition": "Herir o atravesar con la punta de un estoque.",
+    "synonyms": [
+      "atravesar"
+    ],
+    "example": {
+      "word": "estocar",
+      "text": "El torero logró estocar al toro."
+    },
+    "exampleSynonym": {
+      "word": "atravesar",
+      "text": "El torero logró atravesar al toro."
+    }
+  },
+  "estrangular": {
+    "definition": "Apretar el cuello de alguien hasta impedirle respirar.",
+    "synonyms": [
+      "apretar el cuello"
+    ],
+    "example": {
+      "word": "estrangular",
+      "text": "El personaje intentó estrangular a su rival."
+    },
+    "exampleSynonym": {
+      "word": "apretar el cuello",
+      "text": "El personaje intentó apretar el cuello de su rival."
+    }
+  },
+  "estricnina": {
+    "definition": "Veneno presente en las semillas de la nuez vómica.",
+    "synonyms": [
+      "alcaloide tóxico"
+    ],
+    "example": {
+      "word": "estricnina",
+      "text": "La estricnina es muy tóxica para las personas y los animales."
+    },
+    "exampleSynonym": {
+      "word": "alcaloide tóxico",
+      "text": "La estricnina es un alcaloide tóxico presente en algunas semillas."
+    }
+  },
+  "explosimetro": {
+    "definition": "Aparato que mide gases inflamables y avisa si hay riesgo de explosión.",
+    "synonyms": [
+      "medidor"
+    ],
+    "example": {
+      "word": "explosímetro",
+      "text": "El técnico usó un explosímetro antes de entrar en el depósito."
+    },
+    "exampleSynonym": {
+      "word": "medidor",
+      "text": "El técnico usó un medidor antes de entrar al depósito."
+    }
+  },
+  "faca": {
+    "definition": "Cuchillo de hoja curva.",
+    "synonyms": [
+      "cuchillo corvo"
+    ],
+    "example": {
+      "word": "faca",
+      "text": "El campesino llevaba una faca para cortar las ramas."
+    },
+    "exampleSynonym": {
+      "word": "cuchillo corvo",
+      "text": "El campesino llevaba un cuchillo corvo para cortar las ramas."
+    }
+  },
+  "falarica": {
+    "definition": "Arma antigua, parecida a una lanza, que se arrojaba al enemigo.",
+    "synonyms": [
+      "lanza arrojadiza"
+    ],
+    "example": {
+      "word": "falárica",
+      "text": "El museo exhibe una falárica de la época romana."
+    },
+    "exampleSynonym": {
+      "word": "lanza arrojadiza",
+      "text": "El museo exhibe una lanza arrojadiza de la época romana."
+    }
+  },
+  "falcata": {
+    "definition": "Espada curva de un solo filo usada por antiguos pueblos ibéricos.",
+    "synonyms": [
+      "espada ibérica"
+    ],
+    "example": {
+      "word": "falcata",
+      "text": "La falcata tenía una hoja curva y pesada."
+    },
+    "exampleSynonym": {
+      "word": "espada ibérica",
+      "text": "La espada ibérica tenía una hoja curva y pesada."
+    }
+  },
+  "filazo": {
+    "definition": "Golpe o corte hecho con el filo de un arma.",
+    "synonyms": [
+      "tajo"
+    ],
+    "example": {
+      "word": "filazo",
+      "text": "El combate terminó con un filazo en el escudo."
+    },
+    "exampleSynonym": {
+      "word": "tajo",
+      "text": "El combate terminó con un tajo en el escudo."
+    }
+  },
+  "fortificar": {
+    "definition": "Proteger un lugar con muros u otras defensas.",
+    "synonyms": [
+      "amurallar"
+    ],
+    "example": {
+      "word": "Fortificar",
+      "text": "Fortificaron el castillo para protegerlo."
+    },
+    "exampleSynonym": {
+      "word": "amurallar",
+      "text": "Decidieron amurallar el castillo para protegerlo."
+    }
+  },
+  "fosgeno": {
+    "definition": "Gas muy tóxico que se usa para fabricar algunos productos químicos. En el pasado, fue un arma química.",
+    "synonyms": [
+      "gas tóxico"
+    ],
+    "example": {
+      "word": "fosgeno",
+      "text": "El fosgeno se utilizó como arma química durante la Primera Guerra Mundial."
+    },
+    "exampleSynonym": {
+      "word": "gas tóxico",
+      "text": "Este gas tóxico se usó como arma química durante una guerra."
+    }
+  },
+  "fusil": {
+    "definition": "Arma de fuego con cañón largo que se apoya en el hombro.",
+    "synonyms": [
+      "rifle"
+    ],
+    "example": {
+      "word": "fusil",
+      "text": "El museo exhibe un fusil de época."
+    },
+    "exampleSynonym": {
+      "word": "rifle",
+      "text": "El museo exhibe un rifle de época."
+    }
+  },
+  "fusilar": {
+    "definition": "Ejecutar a una persona disparándole con un fusil.",
+    "synonyms": [
+      "ejecutar"
+    ],
+    "example": {
+      "word": "fusilar",
+      "text": "El ejército ordenó fusilar al prisionero."
+    },
+    "exampleSynonym": {
+      "word": "ejecutar",
+      "text": "El ejército ordenó ejecutar al prisionero."
+    }
+  },
+  "fusileria": {
+    "definition": "Conjunto de fusiles guardados o reunidos en un lugar.",
+    "synonyms": [
+      "dotación de fusiles"
+    ],
+    "example": {
+      "word": "fusilería",
+      "text": "La fusilería quedó guardada en el almacén."
+    },
+    "exampleSynonym": {
+      "word": "dotación de fusiles",
+      "text": "La dotación de fusiles quedó guardada en el almacén."
+    }
+  },
+  "fustigar": {
+    "definition": "Golpear repetidamente con un látigo o una vara.",
+    "synonyms": [
+      "golpear"
+    ],
+    "example": {
+      "word": "fustigar",
+      "text": "El capataz decidió fustigar al caballo con una vara."
+    },
+    "exampleSynonym": {
+      "word": "golpear",
+      "text": "El capataz decidió golpear al caballo con una vara."
+    }
+  },
+  "gambeson": {
+    "definition": "Prenda acolchada que se llevaba bajo la armadura para proteger el cuerpo.",
+    "synonyms": [
+      "jubón acolchado"
+    ],
+    "example": {
+      "word": "gambesón",
+      "text": "El soldado llevaba un gambesón bajo la armadura."
+    },
+    "exampleSynonym": {
+      "word": "jubón acolchado",
+      "text": "El soldado llevaba un jubón acolchado bajo la armadura."
+    }
+  },
+  "gatillazo": {
+    "definition": "Fallo de puntería al apretar demasiado el gatillo de un arma.",
+    "synonyms": [
+      "fallo de puntería"
+    ],
+    "example": {
+      "word": "gatillazo",
+      "text": "El tirador tuvo un gatillazo al apretar el gatillo."
+    },
+    "exampleSynonym": {
+      "word": "fallo de puntería",
+      "text": "El tirador tuvo un fallo de puntería al apretar el gatillo."
+    }
+  },
+  "golletazo-3": {
+    "definition": "En tauromaquia, estocada en el cuello del toro.",
+    "synonyms": [
+      "estocada en el cuello"
+    ],
+    "example": {
+      "word": "golletazo",
+      "text": "La crónica describió el golletazo con el que terminó la corrida."
+    },
+    "exampleSynonym": {
+      "word": "estocada en el cuello",
+      "text": "La crónica describió la estocada en el cuello del toro."
+    }
+  }
+}
