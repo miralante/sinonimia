@@ -1,0 +1,1402 @@
+{
+  "charretera": {
+    "definition": "Adorno del hombro de un uniforme militar. A veces tiene flecos.",
+    "synonyms": [
+      "adorno del hombro"
+    ],
+    "example": {
+      "word": "charretera",
+      "text": "La charretera del uniforme tenía flecos."
+    },
+    "exampleSynonym": {
+      "word": "adorno del hombro",
+      "text": "El adorno del hombro tenía flecos."
+    }
+  },
+  "cortafrio": {
+    "definition": "Herramienta fuerte para cortar hierro frío.",
+    "synonyms": [
+      "cortahierro"
+    ],
+    "example": {
+      "word": "cortafrío",
+      "text": "El herrero guarda el cortafrío."
+    },
+    "exampleSynonym": {
+      "word": "cortahierro",
+      "text": "El herrero guarda el cortahierro."
+    }
+  },
+  "fogonazo": {
+    "definition": "Luz fuerte que dura muy poco.",
+    "synonyms": [
+      "destello"
+    ],
+    "example": {
+      "word": "fogonazo",
+      "text": "Un fogonazo iluminó la habitación."
+    },
+    "exampleSynonym": {
+      "word": "destello",
+      "text": "Un destello iluminó la habitación."
+    }
+  },
+  "armamentismo": {
+    "definition": "Aumento del número de armas o del gasto militar.",
+    "synonyms": [
+      "aumento de armas"
+    ],
+    "example": {
+      "word": "armamentismo",
+      "text": "El informe estudia el armamentismo del país."
+    },
+    "exampleSynonym": {
+      "word": "aumento de armas",
+      "text": "El informe estudia el aumento de armas del país."
+    }
+  },
+  "toxina": {
+    "definition": "Veneno producido por un ser vivo.",
+    "synonyms": [
+      "veneno de un ser vivo"
+    ],
+    "example": {
+      "word": "toxina",
+      "text": "El profesor explicó qué es una toxina."
+    },
+    "exampleSynonym": {
+      "word": "veneno de un ser vivo",
+      "text": "El profesor explicó qué es un veneno de un ser vivo."
+    }
+  },
+  "samurai": {
+    "definition": "Miembro de una clase militar del Japón antiguo.",
+    "synonyms": [
+      "guerrero japonés"
+    ],
+    "example": {
+      "word": "samurái",
+      "text": "El libro habla de un samurái."
+    },
+    "exampleSynonym": {
+      "word": "guerrero japonés",
+      "text": "El libro habla de un guerrero japonés."
+    }
+  },
+  "guerrilla": {
+    "definition": "Grupo armado que lucha con ataques por sorpresa. Suele ser pequeño.",
+    "synonyms": [
+      "grupo armado irregular"
+    ],
+    "example": {
+      "word": "guerrilla",
+      "text": "La guerrilla firmó el acuerdo."
+    },
+    "exampleSynonym": {
+      "word": "grupo armado irregular",
+      "text": "El grupo armado irregular firmó el acuerdo."
+    }
+  },
+  "desarme-reduccion-del-armamento-de-un-pais": {
+    "definition": "Reducción o eliminación de las armas de un país o ejército.",
+    "synonyms": [
+      "reducción de armas"
+    ],
+    "example": {
+      "word": "desarme",
+      "text": "Los países acordaron el desarme."
+    },
+    "exampleSynonym": {
+      "word": "reducción de armas",
+      "text": "Los países acordaron la reducción de armas."
+    }
+  },
+  "nebli": {
+    "definition": "Halcón de vuelo rápido usado antiguamente para cazar.",
+    "synonyms": [
+      "halcón de cetrería"
+    ],
+    "example": {
+      "word": "neblí",
+      "text": "El neblí voló sobre el campo."
+    },
+    "exampleSynonym": {
+      "word": "halcón de cetrería",
+      "text": "El halcón de cetrería voló sobre el campo."
+    }
+  },
+  "batida": {
+    "definition": "Caza en grupo. Se hace salir a los animales de su escondite.",
+    "synonyms": [
+      "caza en grupo"
+    ],
+    "example": {
+      "word": "batida",
+      "text": "La batida terminó al anochecer."
+    },
+    "exampleSynonym": {
+      "word": "caza en grupo",
+      "text": "La caza en grupo terminó al anochecer."
+    }
+  },
+  "raid": {
+    "definition": "Ataque breve de fuerzas militares. Puede hacerse desde el aire.",
+    "synonyms": [
+      "ataque militar"
+    ],
+    "example": {
+      "word": "raid",
+      "text": "El informe menciona el raid."
+    },
+    "exampleSynonym": {
+      "word": "ataque militar",
+      "text": "El informe menciona el ataque militar."
+    }
+  },
+  "justador": {
+    "definition": "Persona que participaba en una justa a caballo.",
+    "synonyms": [
+      "participante en una justa"
+    ],
+    "example": {
+      "word": "justador",
+      "text": "El justador llegó al torneo."
+    },
+    "exampleSynonym": {
+      "word": "participante en una justa",
+      "text": "El participante en una justa llegó al torneo."
+    }
+  },
+  "justar": {
+    "definition": "Participar a caballo en una justa.",
+    "synonyms": [
+      "participar en una justa"
+    ],
+    "example": {
+      "word": "justar",
+      "text": "El noble quiso justar."
+    },
+    "exampleSynonym": {
+      "word": "participar en una justa",
+      "text": "El noble quiso participar en una justa."
+    }
+  },
+  "jubete": {
+    "definition": "Prenda acolchada que se llevaba debajo de una malla de hierro.",
+    "synonyms": [
+      "jubón acolchado"
+    ],
+    "example": {
+      "word": "jubete",
+      "text": "El jubete antiguo se conserva en el museo."
+    },
+    "exampleSynonym": {
+      "word": "jubón acolchado",
+      "text": "El jubón acolchado antiguo se conserva en el museo."
+    }
+  },
+  "tocar-la-pampana": {
+    "definition": "Dar una paliza a alguien.",
+    "synonyms": [
+      "dar una paliza"
+    ],
+    "example": {
+      "word": "tocar la pámpana",
+      "text": "El relato menciona tocar la pámpana."
+    },
+    "exampleSynonym": {
+      "word": "dar una paliza",
+      "text": "El relato menciona dar una paliza."
+    }
+  },
+  "cordonazo": {
+    "definition": "Golpe que se da con un cordón.",
+    "synonyms": [
+      "golpe de cordón"
+    ],
+    "example": {
+      "word": "cordonazo",
+      "text": "En la novela recibió un cordonazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de cordón",
+      "text": "En la novela recibió un golpe de cordón."
+    }
+  },
+  "pajarear-hunting": {
+    "definition": "Cazar aves.",
+    "synonyms": [
+      "cazar aves"
+    ],
+    "example": {
+      "word": "pajarear",
+      "text": "Salieron a pajarear al campo."
+    },
+    "exampleSynonym": {
+      "word": "cazar aves",
+      "text": "Salieron a cazar aves al campo."
+    }
+  },
+  "poliorcetica": {
+    "definition": "Estudio antiguo del ataque y la defensa de ciudades fortificadas.",
+    "synonyms": [
+      "estudio de los asedios"
+    ],
+    "example": {
+      "word": "poliorcética",
+      "text": "El libro trata de la poliorcética."
+    },
+    "exampleSynonym": {
+      "word": "estudio de los asedios",
+      "text": "El libro trata del estudio de los asedios."
+    }
+  },
+  "hozada": {
+    "definition": "Golpe dado con una hoz.",
+    "synonyms": [
+      "hozazo"
+    ],
+    "example": {
+      "word": "hozada",
+      "text": "El relato menciona una hozada."
+    },
+    "exampleSynonym": {
+      "word": "hozazo",
+      "text": "El relato menciona un hozazo."
+    }
+  },
+  "pertigo": {
+    "definition": "Vara larga de un carro.",
+    "synonyms": [
+      "vara del carro"
+    ],
+    "example": {
+      "word": "pértigo",
+      "text": "El pértigo del carro rozaba el suelo."
+    },
+    "exampleSynonym": {
+      "word": "vara del carro",
+      "text": "La vara del carro rozaba el suelo."
+    }
+  },
+  "perroquete": {
+    "definition": "Palo pequeño situado sobre otro mástil de un barco de vela.",
+    "synonyms": [
+      "mástil pequeño"
+    ],
+    "example": {
+      "word": "perroquete",
+      "text": "El barco perdió el perroquete durante la tormenta."
+    },
+    "exampleSynonym": {
+      "word": "mástil pequeño",
+      "text": "El barco perdió el mástil pequeño durante la tormenta."
+    }
+  },
+  "jazaran": {
+    "definition": "Armadura de anillos de metal enlazados.",
+    "synonyms": [
+      "cota de malla"
+    ],
+    "example": {
+      "word": "jazarán",
+      "text": "El museo conserva un jazarán."
+    },
+    "exampleSynonym": {
+      "word": "cota de malla",
+      "text": "El museo conserva una cota de malla."
+    }
+  },
+  "camisote": {
+    "definition": "Camisa antigua de malla que cubría también los brazos.",
+    "synonyms": [
+      "camisa de malla"
+    ],
+    "example": {
+      "word": "camisote",
+      "text": "El camisote le cubría los brazos."
+    },
+    "exampleSynonym": {
+      "word": "camisa de malla",
+      "text": "La camisa de malla le cubría los brazos."
+    }
+  },
+  "greba": {
+    "definition": "Pieza de una armadura que cubría la pierna.",
+    "synonyms": [
+      "protector de pierna"
+    ],
+    "example": {
+      "word": "greba",
+      "text": "La greba formaba parte de la armadura."
+    },
+    "exampleSynonym": {
+      "word": "protector de pierna",
+      "text": "El protector de pierna formaba parte de la armadura."
+    }
+  },
+  "guantelete": {
+    "definition": "Guante de metal que formaba parte de una armadura.",
+    "synonyms": [
+      "guante de metal"
+    ],
+    "example": {
+      "word": "guantelete",
+      "text": "El guantelete estaba en la vitrina."
+    },
+    "exampleSynonym": {
+      "word": "guante de metal",
+      "text": "El guante de metal estaba en la vitrina."
+    }
+  },
+  "yelmo": {
+    "definition": "Casco de una armadura antigua.",
+    "synonyms": [
+      "casco"
+    ],
+    "example": {
+      "word": "yelmo",
+      "text": "El yelmo cubría su cabeza."
+    },
+    "exampleSynonym": {
+      "word": "casco",
+      "text": "El casco cubría su cabeza."
+    }
+  },
+  "babera": {
+    "definition": "Pieza de una armadura que cubría la barbilla.",
+    "synonyms": [
+      "barbote"
+    ],
+    "example": {
+      "word": "babera",
+      "text": "La babera cubría su barbilla."
+    },
+    "exampleSynonym": {
+      "word": "barbote",
+      "text": "El barbote cubría su barbilla."
+    }
+  },
+  "baberol": {
+    "definition": "Pieza de una armadura que protegía la parte baja de la cara.",
+    "synonyms": [
+      "babera"
+    ],
+    "example": {
+      "word": "baberol",
+      "text": "El baberol estaba junto al casco."
+    },
+    "exampleSynonym": {
+      "word": "babera",
+      "text": "La babera estaba junto al casco."
+    }
+  },
+  "barbote": {
+    "definition": "Pieza de una armadura que cubría la barbilla.",
+    "synonyms": [
+      "babera"
+    ],
+    "example": {
+      "word": "barbote",
+      "text": "El barbote cubría su barbilla."
+    },
+    "exampleSynonym": {
+      "word": "babera",
+      "text": "La babera cubría su barbilla."
+    }
+  },
+  "brazal": {
+    "definition": "Pieza de una armadura que cubría el brazo.",
+    "synonyms": [
+      "braceral"
+    ],
+    "example": {
+      "word": "brazal",
+      "text": "El brazal formaba parte de la armadura."
+    },
+    "exampleSynonym": {
+      "word": "braceral",
+      "text": "El braceral formaba parte de la armadura."
+    }
+  },
+  "braceral": {
+    "definition": "Pieza de una armadura que cubría el brazo.",
+    "synonyms": [
+      "brazal"
+    ],
+    "example": {
+      "word": "braceral",
+      "text": "El braceral formaba parte de la armadura."
+    },
+    "exampleSynonym": {
+      "word": "brazal",
+      "text": "El brazal formaba parte de la armadura."
+    }
+  },
+  "bracil": {
+    "definition": "Armadura de varias piezas que cubría el brazo.",
+    "synonyms": [
+      "armadura de brazo"
+    ],
+    "example": {
+      "word": "bracil",
+      "text": "El bracil cubría su brazo."
+    },
+    "exampleSynonym": {
+      "word": "armadura de brazo",
+      "text": "La armadura de brazo cubría su brazo."
+    }
+  },
+  "pinula": {
+    "definition": "Pieza de un instrumento para mirar en una dirección.",
+    "synonyms": [
+      "dioptra"
+    ],
+    "example": {
+      "word": "pínula",
+      "text": "El técnico miró por la pínula."
+    },
+    "exampleSynonym": {
+      "word": "dioptra",
+      "text": "El técnico miró por la dioptra."
+    }
+  },
+  "despernar": {
+    "definition": "Herir las piernas de alguien.",
+    "synonyms": [
+      "herir las piernas"
+    ],
+    "example": {
+      "word": "despernar",
+      "text": "La caída pudo despernar al hombre."
+    },
+    "exampleSynonym": {
+      "word": "herir las piernas",
+      "text": "La caída pudo herir las piernas del hombre."
+    }
+  },
+  "destroncar-2": {
+    "definition": "Herir o dislocar una parte del cuerpo.",
+    "synonyms": [
+      "dislocar"
+    ],
+    "example": {
+      "word": "destroncar",
+      "text": "El accidente pudo destroncarle el brazo."
+    },
+    "exampleSynonym": {
+      "word": "dislocar",
+      "text": "El accidente pudo dislocar su brazo."
+    }
+  },
+  "amartillar": {
+    "definition": "Preparar un arma para disparar al echar hacia atrás su martillo.",
+    "synonyms": [
+      "montar"
+    ],
+    "example": {
+      "word": "amartilló",
+      "text": "En la novela, el personaje amartilló el arma."
+    },
+    "exampleSynonym": {
+      "word": "montar",
+      "text": "En la novela, el personaje tuvo que montar el arma."
+    }
+  },
+  "armeria-fabricacion-armas": {
+    "definition": "Arte o actividad de fabricar armas.",
+    "synonyms": [
+      "fabricación de armas"
+    ],
+    "example": {
+      "word": "armería",
+      "text": "El libro explica el arte de la armería."
+    },
+    "exampleSynonym": {
+      "word": "fabricación de armas",
+      "text": "El libro explica la fabricación de armas."
+    }
+  },
+  "armeria-tienda-armas": {
+    "definition": "Tienda donde se venden armas.",
+    "synonyms": [
+      "tienda de armas"
+    ],
+    "example": {
+      "word": "armería",
+      "text": "La armería de la plaza cerró temprano."
+    },
+    "exampleSynonym": {
+      "word": "tienda de armas",
+      "text": "La tienda de armas cerró temprano."
+    }
+  },
+  "armon": {
+    "definition": "Carro que se une delante de un cañón para moverlo.",
+    "synonyms": [
+      "carro de cañón"
+    ],
+    "example": {
+      "word": "armón",
+      "text": "El armón quedó junto al cañón."
+    },
+    "exampleSynonym": {
+      "word": "carro de cañón",
+      "text": "El carro de cañón quedó junto a la pieza de artillería."
+    }
+  },
+  "arponear": {
+    "definition": "Cazar o pescar con un arpón.",
+    "synonyms": [
+      "pescar con arpón"
+    ],
+    "example": {
+      "word": "arponear",
+      "text": "El pescador quiso arponear un pez."
+    },
+    "exampleSynonym": {
+      "word": "pescar con arpón",
+      "text": "El pescador quiso pescar con arpón."
+    }
+  },
+  "arremetedero": {
+    "definition": "Parte de una fortaleza por donde se podía atacar.",
+    "synonyms": [
+      "punto vulnerable"
+    ],
+    "example": {
+      "word": "arremetedero",
+      "text": "El ejército buscó el arremetedero de la fortaleza."
+    },
+    "exampleSynonym": {
+      "word": "punto vulnerable",
+      "text": "El ejército buscó un punto vulnerable de la fortaleza."
+    }
+  },
+  "artificiero": {
+    "definition": "Técnico que desactiva bombas y otros explosivos.",
+    "synonyms": [
+      "especialista en desactivar explosivos"
+    ],
+    "example": {
+      "word": "artificiero",
+      "text": "El artificiero revisó el objeto sospechoso."
+    },
+    "exampleSynonym": {
+      "word": "especialista en desactivar explosivos",
+      "text": "El especialista en desactivar explosivos revisó el objeto sospechoso."
+    }
+  },
+  "astil-arrow-shaft": {
+    "definition": "Parte larga de una flecha, entre la punta y las plumas.",
+    "synonyms": [
+      "varilla de la flecha"
+    ],
+    "example": {
+      "word": "astil",
+      "text": "El astil de la flecha se rompió."
+    },
+    "exampleSynonym": {
+      "word": "varilla de la flecha",
+      "text": "La varilla de la flecha se rompió."
+    }
+  },
+  "avambrazo": {
+    "definition": "Pieza de armadura que protege el antebrazo.",
+    "synonyms": [
+      "protección del antebrazo"
+    ],
+    "example": {
+      "word": "avambrazo",
+      "text": "La armadura incluía un avambrazo."
+    },
+    "exampleSynonym": {
+      "word": "protección del antebrazo",
+      "text": "La armadura incluía protección del antebrazo."
+    }
+  },
+  "azagaya": {
+    "definition": "Lanza corta o dardo que se puede arrojar.",
+    "synonyms": [
+      "lanza corta"
+    ],
+    "example": {
+      "word": "azagaya",
+      "text": "El museo expone una azagaya antigua."
+    },
+    "exampleSynonym": {
+      "word": "lanza corta",
+      "text": "El museo expone una lanza corta antigua."
+    }
+  },
+  "balin": {
+    "definition": "Proyectil pequeño que se dispara con algunas armas de aire comprimido.",
+    "synonyms": [
+      "proyectil pequeño"
+    ],
+    "example": {
+      "word": "balín",
+      "text": "El manual menciona un balín de aire comprimido."
+    },
+    "exampleSynonym": {
+      "word": "proyectil pequeño",
+      "text": "El manual menciona un proyectil pequeño de aire comprimido."
+    }
+  },
+  "balistico": {
+    "definition": "Relacionado con el movimiento de los proyectiles.",
+    "synonyms": [
+      "relacionado con los proyectiles"
+    ],
+    "example": {
+      "word": "balístico",
+      "text": "El informe incluye un análisis balístico."
+    },
+    "exampleSynonym": {
+      "word": "relacionado con los proyectiles",
+      "text": "El informe incluye un análisis relacionado con los proyectiles."
+    }
+  },
+  "balteo": {
+    "definition": "Correa que se lleva cruzada para sujetar una espada.",
+    "synonyms": [
+      "correa para la espada"
+    ],
+    "example": {
+      "word": "balteo",
+      "text": "El soldado llevaba la espada con un balteo."
+    },
+    "exampleSynonym": {
+      "word": "correa para la espada",
+      "text": "El soldado llevaba la espada con una correa para la espada."
+    }
+  },
+  "cachicuerno": {
+    "definition": "Cuchillo con mango de cuerno.",
+    "synonyms": [
+      "cuchillo de mango de cuerno"
+    ],
+    "example": {
+      "word": "cachicuerno",
+      "text": "El cachicuerno estaba en una vitrina."
+    },
+    "exampleSynonym": {
+      "word": "cuchillo de mango de cuerno",
+      "text": "El cuchillo de mango de cuerno estaba en una vitrina."
+    }
+  },
+  "cachiporra": {
+    "definition": "Palo con un extremo grueso y redondeado.",
+    "synonyms": [
+      "porra"
+    ],
+    "example": {
+      "word": "cachiporra",
+      "text": "El guardia llevaba una cachiporra."
+    },
+    "exampleSynonym": {
+      "word": "porra",
+      "text": "El guardia llevaba una porra."
+    }
+  },
+  "ametrallar": {
+    "definition": "Disparar varias veces con una ametralladora contra algo o alguien.",
+    "synonyms": [
+      "disparar repetidamente con una ametralladora"
+    ],
+    "example": {
+      "word": "ametrallar",
+      "text": "El documental explica cómo intentaron ametrallar el convoy."
+    },
+    "exampleSynonym": {
+      "word": "disparar repetidamente con una ametralladora",
+      "text": "El documental explica cómo intentaron disparar repetidamente con una ametralladora."
+    }
+  },
+  "apunear": {
+    "definition": "Golpear a alguien varias veces con los puños.",
+    "synonyms": [
+      "dar puñetazos"
+    ],
+    "example": {
+      "word": "apuñear",
+      "text": "El personaje intentó apuñear al rival."
+    },
+    "exampleSynonym": {
+      "word": "dar puñetazos",
+      "text": "El personaje intentó dar puñetazos al rival."
+    }
+  },
+  "archa": {
+    "definition": "Arma antigua con una hoja larga en el extremo de un palo.",
+    "synonyms": [
+      "arma antigua con hoja larga"
+    ],
+    "example": {
+      "word": "archa",
+      "text": "El museo expone una archa antigua."
+    },
+    "exampleSynonym": {
+      "word": "arma antigua con hoja larga",
+      "text": "El museo expone un arma antigua con hoja larga."
+    }
+  },
+  "artillar": {
+    "definition": "Colocar piezas de artillería en una fortaleza o nave para defenderla.",
+    "synonyms": [
+      "preparar con artillería"
+    ],
+    "example": {
+      "word": "artillar",
+      "text": "El relato cuenta que artillaron la nave."
+    },
+    "exampleSynonym": {
+      "word": "preparar con artillería",
+      "text": "El relato cuenta que debían preparar con artillería la nave."
+    }
+  },
+  "asaetar": {
+    "definition": "Disparar saetas contra alguien o herirlo con ellas.",
+    "synonyms": [
+      "disparar saetas"
+    ],
+    "example": {
+      "word": "asaetar",
+      "text": "El relato cuenta que intentaron asaetar al caballero."
+    },
+    "exampleSynonym": {
+      "word": "disparar saetas",
+      "text": "El relato cuenta que intentaron disparar saetas al caballero."
+    }
+  },
+  "asaeteador": {
+    "definition": "Persona que dispara flechas.",
+    "synonyms": [
+      "persona que dispara flechas"
+    ],
+    "example": {
+      "word": "asaeteador",
+      "text": "El asaeteador aparece en una leyenda antigua."
+    },
+    "exampleSynonym": {
+      "word": "persona que dispara flechas",
+      "text": "La persona que dispara flechas aparece en una leyenda antigua."
+    }
+  },
+  "asaetear": {
+    "definition": "Disparar saetas contra alguien. También, causar molestias repetidas.",
+    "synonyms": [
+      "disparar saetas"
+    ],
+    "example": {
+      "word": "asaetear",
+      "text": "El relato cuenta que intentaron asaetear al viajero."
+    },
+    "exampleSynonym": {
+      "word": "disparar saetas",
+      "text": "El relato cuenta que intentaron disparar saetas al viajero."
+    }
+  },
+  "astero": {
+    "definition": "Persona que entregaba lanzas a quienes participaban en justas. También, fabricante de astas o soldado romano armado con una lanza.",
+    "synonyms": [
+      "persona que entrega lanzas"
+    ],
+    "example": {
+      "word": "astero",
+      "text": "El astero entregó una lanza al caballero."
+    },
+    "exampleSynonym": {
+      "word": "persona que entrega lanzas",
+      "text": "La persona que entrega lanzas entregó una al caballero."
+    }
+  },
+  "atrincherar": {
+    "definition": "Proteger una posición con trincheras. También, resguardarse o mantenerse firme en una posición.",
+    "synonyms": [
+      "proteger con trincheras"
+    ],
+    "example": {
+      "word": "atrincherar",
+      "text": "El grupo decidió atrincherar la posición."
+    },
+    "exampleSynonym": {
+      "word": "proteger con trincheras",
+      "text": "El grupo decidió proteger con trincheras la posición."
+    }
+  },
+  "balazo": {
+    "definition": "Disparo hecho con un arma de fuego.",
+    "synonyms": [
+      "disparo"
+    ],
+    "example": {
+      "word": "balazo",
+      "text": "El informe menciona un balazo durante la noche."
+    },
+    "exampleSynonym": {
+      "word": "disparo",
+      "text": "El informe menciona un disparo durante la noche."
+    }
+  },
+  "baleador": {
+    "definition": "Que dispara balas. También, persona que dispara o hiere con ellas.",
+    "synonyms": [
+      "persona que dispara balas"
+    ],
+    "example": {
+      "word": "baleador",
+      "text": "El relato presenta al baleador como un personaje secundario."
+    },
+    "exampleSynonym": {
+      "word": "persona que dispara balas",
+      "text": "El libro presenta a la persona que dispara balas."
+    }
+  },
+  "ballesta": {
+    "definition": "Arma antigua que lanza flechas o bodoques. Tiene un arco horizontal y un mecanismo para tensar la cuerda.",
+    "synonyms": [
+      "arma antigua que lanza flechas"
+    ],
+    "example": {
+      "word": "ballesta",
+      "text": "El museo conserva una ballesta medieval."
+    },
+    "exampleSynonym": {
+      "word": "arma antigua que lanza flechas",
+      "text": "El museo conserva un arma antigua que lanza flechas."
+    }
+  },
+  "ballestada": {
+    "definition": "Disparo hecho con una ballesta o herida causada por ese disparo.",
+    "synonyms": [
+      "tiro de ballesta"
+    ],
+    "example": {
+      "word": "ballestada",
+      "text": "La crónica menciona una ballestada en la batalla."
+    },
+    "exampleSynonym": {
+      "word": "tiro de ballesta",
+      "text": "La crónica menciona un tiro de ballesta en la batalla."
+    }
+  },
+  "ballestazo": {
+    "definition": "Disparo hecho con una ballesta o golpe causado por el proyectil.",
+    "synonyms": [
+      "disparo de ballesta"
+    ],
+    "example": {
+      "word": "ballestazo",
+      "text": "El texto histórico menciona un ballestazo."
+    },
+    "exampleSynonym": {
+      "word": "disparo de ballesta",
+      "text": "El texto histórico menciona un disparo de ballesta."
+    }
+  },
+  "ballesteria": {
+    "definition": "Arte de cazar con ballesta. También, grupo de ballesteros o soldados armados con ballestas.",
+    "synonyms": [
+      "grupo de ballesteros"
+    ],
+    "example": {
+      "word": "ballestería",
+      "text": "La ballestería aparece en el relato medieval."
+    },
+    "exampleSynonym": {
+      "word": "grupo de ballesteros",
+      "text": "El grupo de ballesteros aparece en el relato medieval."
+    }
+  },
+  "banderilla-palo-toreo": {
+    "definition": "Palo corto que se clava en un toro durante una corrida.",
+    "synonyms": [
+      "palo de la corrida"
+    ],
+    "example": {
+      "word": "banderilla",
+      "text": "El museo muestra una banderilla antigua."
+    },
+    "exampleSynonym": {
+      "word": "palo de la corrida",
+      "text": "El museo muestra un palo de la corrida antiguo."
+    }
+  },
+  "banderillear": {
+    "definition": "Clavar banderillas en un toro durante una corrida.",
+    "synonyms": [
+      "clavar banderillas"
+    ],
+    "example": {
+      "word": "banderillear",
+      "text": "El libro explica qué significa banderillear."
+    },
+    "exampleSynonym": {
+      "word": "clavar banderillas",
+      "text": "El libro explica qué significa clavar banderillas."
+    }
+  },
+  "baqueta": {
+    "definition": "Vara delgada para tocar instrumentos de percusión. También, varilla para limpiar o cargar un arma de fuego.",
+    "synonyms": [
+      "palillo de tambor"
+    ],
+    "example": {
+      "word": "baqueta",
+      "text": "La música empieza cuando golpean el tambor con una baqueta."
+    },
+    "exampleSynonym": {
+      "word": "palillo de tambor",
+      "text": "La música empieza cuando golpean el tambor con un palillo de tambor."
+    }
+  },
+  "barreno": {
+    "definition": "Barrena grande o agujero hecho con ella. También, cavidad con explosivos para romper una roca o cartucho explosivo.",
+    "synonyms": [
+      "barrena grande"
+    ],
+    "example": {
+      "word": "barreno",
+      "text": "El barreno quedó guardado en el almacén."
+    },
+    "exampleSynonym": {
+      "word": "barrena grande",
+      "text": "La barrena grande quedó guardada en el almacén."
+    }
+  },
+  "batallador-1479-2": {
+    "definition": "Persona que participa en combates de esgrima con espada.",
+    "synonyms": [
+      "persona que combate con espada"
+    ],
+    "example": {
+      "word": "batallador",
+      "text": "El batallador entrenó para el torneo de esgrima."
+    },
+    "exampleSynonym": {
+      "word": "persona que combate con espada",
+      "text": "La persona que combate con espada entrenó para el torneo de esgrima."
+    }
+  },
+  "bayoneta": {
+    "definition": "Hoja afilada que se fija al extremo de un fusil.",
+    "synonyms": [
+      "cuchillo de fusil"
+    ],
+    "example": {
+      "word": "bayoneta",
+      "text": "El libro describe una bayoneta antigua."
+    },
+    "exampleSynonym": {
+      "word": "cuchillo de fusil",
+      "text": "El libro describe un cuchillo de fusil antiguo."
+    }
+  },
+  "bazuca": {
+    "definition": "Arma antitanque que dispara un cohete.",
+    "synonyms": [
+      "arma antitanque"
+    ],
+    "example": {
+      "word": "bazuca",
+      "text": "El documental muestra una bazuca de la época."
+    },
+    "exampleSynonym": {
+      "word": "arma antitanque",
+      "text": "El documental muestra un arma antitanque de la época."
+    }
+  },
+  "blandeador": {
+    "definition": "Persona que agita un arma u otro objeto.",
+    "synonyms": [
+      "persona que agita un arma"
+    ],
+    "example": {
+      "word": "blandeador",
+      "text": "El blandeador aparece en una escena de la novela."
+    },
+    "exampleSynonym": {
+      "word": "persona que agita un arma",
+      "text": "La persona que agita un arma aparece en la novela."
+    }
+  },
+  "blandir": {
+    "definition": "Mover un arma u otro objeto en el aire. A veces, se hace como amenaza.",
+    "synonyms": [
+      "agitar en el aire"
+    ],
+    "example": {
+      "word": "blandir",
+      "text": "El personaje empezó a blandir una espada."
+    },
+    "exampleSynonym": {
+      "word": "agitar en el aire",
+      "text": "Decidió agitar en el aire una espada."
+    }
+  },
+  "blindado": {
+    "definition": "Barco de guerra protegido con una coraza.",
+    "synonyms": [
+      "acorazado"
+    ],
+    "example": {
+      "word": "blindado",
+      "text": "El museo conserva un barco blindado."
+    },
+    "exampleSynonym": {
+      "word": "acorazado",
+      "text": "El museo conserva un acorazado."
+    }
+  },
+  "blocao": {
+    "definition": "Fortín transportable que se puede desmontar y colocar en otro lugar.",
+    "synonyms": [
+      "fortín transportable"
+    ],
+    "example": {
+      "word": "blocao",
+      "text": "El libro describe un blocao de madera."
+    },
+    "exampleSynonym": {
+      "word": "fortín transportable",
+      "text": "El libro describe un fortín transportable de madera."
+    }
+  },
+  "bohordar": {
+    "definition": "En juegos y torneos antiguos, arrojar lanzas cortas.",
+    "synonyms": [
+      "arrojar lanzas cortas"
+    ],
+    "example": {
+      "word": "bohordar",
+      "text": "La novela cuenta que los caballeros solían bohordar en los torneos."
+    },
+    "exampleSynonym": {
+      "word": "arrojar lanzas cortas",
+      "text": "Los caballeros solían arrojar lanzas cortas en torneos."
+    }
+  },
+  "bombardeo": {
+    "definition": "Ataque en el que se lanzan bombas contra un lugar.",
+    "synonyms": [
+      "ataque aéreo"
+    ],
+    "example": {
+      "word": "bombardeo",
+      "text": "El documental estudia el bombardeo de la ciudad."
+    },
+    "exampleSynonym": {
+      "word": "ataque aéreo",
+      "text": "El documental estudia el ataque aéreo contra la ciudad."
+    }
+  },
+  "bombardero": {
+    "definition": "Avión militar que lanza bombas sobre un objetivo.",
+    "synonyms": [
+      "avión de bombardeo"
+    ],
+    "example": {
+      "word": "bombardero",
+      "text": "El libro muestra un bombardero de la época."
+    },
+    "exampleSynonym": {
+      "word": "avión de bombardeo",
+      "text": "El libro muestra un avión de bombardeo de la época."
+    }
+  },
+  "botavante": {
+    "definition": "Asta de barco con punta de hierro, usada para defenderse al abordar.",
+    "synonyms": [
+      "asta larga de defensa"
+    ],
+    "example": {
+      "word": "botavante",
+      "text": "El museo expone un botavante de barco."
+    },
+    "exampleSynonym": {
+      "word": "asta larga de defensa",
+      "text": "El museo expone un asta larga de defensa."
+    }
+  },
+  "botonazo": {
+    "definition": "Golpe con la punta roma de una espada. En esgrima, ataque de cinco movimientos que termina en la cara.",
+    "synonyms": [
+      "golpe con la punta roma de la espada"
+    ],
+    "example": {
+      "word": "botonazo",
+      "text": "La novela menciona un botonazo durante el duelo."
+    },
+    "exampleSynonym": {
+      "word": "golpe con la punta roma de la espada",
+      "text": "El relato menciona el golpe con la punta roma de la espada."
+    }
+  },
+  "botonazo-fencing-move": {
+    "definition": "Ataque de esgrima de cinco movimientos que termina en la cara.",
+    "synonyms": [
+      "ataque de esgrima de cinco movimientos"
+    ],
+    "example": {
+      "word": "botonazo",
+      "text": "El maestro explicó el botonazo."
+    },
+    "exampleSynonym": {
+      "word": "ataque de esgrima de cinco movimientos",
+      "text": "El maestro explicó el ataque de esgrima de cinco movimientos."
+    }
+  },
+  "bracamarte": {
+    "definition": "Espada antigua, ancha y de un solo filo, curvada hacia la punta.",
+    "synonyms": [
+      "espada curva de un solo filo"
+    ],
+    "example": {
+      "word": "bracamarte",
+      "text": "El museo expone un bracamarte medieval."
+    },
+    "exampleSynonym": {
+      "word": "espada curva de un solo filo",
+      "text": "El museo expone una espada curva de un solo filo medieval."
+    }
+  },
+  "broquelazo": {
+    "definition": "Golpe dado con un broquel, que es un escudo pequeño.",
+    "synonyms": [
+      "golpe de broquel"
+    ],
+    "example": {
+      "word": "broquelazo",
+      "text": "La crónica cuenta que recibió un broquelazo."
+    },
+    "exampleSynonym": {
+      "word": "golpe de broquel",
+      "text": "La crónica cuenta que recibió un golpe de broquel."
+    }
+  },
+  "broquelero": {
+    "definition": "Hombre que fabricaba o usaba broqueles. Antiguamente, también se llamaba así a un pendenciero.",
+    "synonyms": [
+      "fabricante de broqueles"
+    ],
+    "example": {
+      "word": "broquelero",
+      "text": "El broquelero trabajaba en el taller."
+    },
+    "exampleSynonym": {
+      "word": "fabricante de broqueles",
+      "text": "El fabricante de broqueles trabajaba en el taller."
+    }
+  },
+  "brulote": {
+    "definition": "Barco incendiario que se enviaba contra barcos enemigos.",
+    "synonyms": [
+      "barco incendiario"
+    ],
+    "example": {
+      "word": "brulote",
+      "text": "El libro habla de un brulote usado en una guerra antigua."
+    },
+    "exampleSynonym": {
+      "word": "barco incendiario",
+      "text": "El libro habla de un barco incendiario usado en una guerra antigua."
+    }
+  },
+  "bumeran": {
+    "definition": "Arma curva de madera que, al lanzarla, puede volver.",
+    "synonyms": [
+      "boomerang"
+    ],
+    "example": {
+      "word": "bumerán",
+      "text": "El museo muestra un bumerán australiano."
+    },
+    "exampleSynonym": {
+      "word": "boomerang",
+      "text": "El museo muestra un boomerang australiano."
+    }
+  },
+  "buscapies": {
+    "definition": "Cohete de fuegos artificiales sin varilla que corre cerca del suelo.",
+    "synonyms": [
+      "cohete terrestre"
+    ],
+    "example": {
+      "word": "buscapiés",
+      "text": "El libro describe un buscapiés de una fiesta antigua."
+    },
+    "exampleSynonym": {
+      "word": "cohete terrestre",
+      "text": "El libro describe un cohete terrestre de una fiesta antigua."
+    }
+  },
+  "cachiporrazo": {
+    "definition": "Golpe dado con una cachiporra u otro palo parecido.",
+    "synonyms": [
+      "porrazo"
+    ],
+    "example": {
+      "word": "cachiporrazo",
+      "text": "El cuento menciona un cachiporrazo en la pelea."
+    },
+    "exampleSynonym": {
+      "word": "porrazo",
+      "text": "El cuento menciona un porrazo en la pelea."
+    }
+  },
+  "canaverear": {
+    "definition": "Palabra antigua: herir a alguien con cañas cortadas en punta.",
+    "synonyms": [
+      "herir con cañas afiladas"
+    ],
+    "example": {
+      "word": "canaverear",
+      "text": "El texto antiguo cuenta que iban a canaverear al condenado."
+    },
+    "exampleSynonym": {
+      "word": "herir con cañas afiladas",
+      "text": "El relato dice que iban a herir con cañas afiladas."
+    }
+  },
+  "canonazo": {
+    "definition": "Disparo de cañón o ruido y daño que produce. En fútbol, disparo muy potente a portería.",
+    "synonyms": [
+      "disparo de cañón"
+    ],
+    "example": {
+      "word": "canonazo",
+      "text": "El libro menciona un canonazo durante la batalla."
+    },
+    "exampleSynonym": {
+      "word": "disparo de cañón",
+      "text": "El libro menciona un disparo de cañón durante la batalla."
+    }
+  },
+  "canoneo": {
+    "definition": "Acción de disparar repetidamente con cañones.",
+    "synonyms": [
+      "bombardeo de artillería"
+    ],
+    "example": {
+      "word": "cañoneo",
+      "text": "La crónica describe el cañoneo de la fortaleza."
+    },
+    "exampleSynonym": {
+      "word": "bombardeo de artillería",
+      "text": "La crónica describe el bombardeo de artillería de la fortaleza."
+    }
+  },
+  "canonera": {
+    "definition": "Embarcación armada con uno o más cañones.",
+    "synonyms": [
+      "embarcación artillada"
+    ],
+    "example": {
+      "word": "cañonera",
+      "text": "El museo conserva una cañonera antigua."
+    },
+    "exampleSynonym": {
+      "word": "embarcación artillada",
+      "text": "El museo conserva una embarcación artillada antigua."
+    }
+  },
+  "canonera-artillery-space-sense-1451": {
+    "definition": "Espacio de una batería donde se coloca la artillería.",
+    "synonyms": [
+      "zona para la artillería"
+    ],
+    "example": {
+      "word": "cañonera",
+      "text": "El plano señala la cañonera de la batería."
+    },
+    "exampleSynonym": {
+      "word": "zona para la artillería",
+      "text": "El plano señala la zona para la artillería de la batería."
+    }
+  },
+  "canonera-cannon-opening-sense-1451": {
+    "definition": "Abertura en una pared para disparar cañones.",
+    "synonyms": [
+      "tronera"
+    ],
+    "example": {
+      "word": "cañonera",
+      "text": "La fortaleza tenía una cañonera en el muro."
+    },
+    "exampleSynonym": {
+      "word": "tronera",
+      "text": "La fortaleza tenía una tronera en el muro."
+    }
+  },
+  "carabina": {
+    "definition": "Fusil corto y ligero, fácil de llevar.",
+    "synonyms": [
+      "fusil corto"
+    ],
+    "example": {
+      "word": "carabina",
+      "text": "El museo muestra una carabina antigua."
+    },
+    "exampleSynonym": {
+      "word": "fusil corto",
+      "text": "El museo muestra un fusil corto antiguo."
+    }
+  },
+  "carabinazo": {
+    "definition": "Disparo de una carabina o ruido que produce al disparar.",
+    "synonyms": [
+      "disparo de carabina"
+    ],
+    "example": {
+      "word": "carabinazo",
+      "text": "La novela menciona un carabinazo a lo lejos."
+    },
+    "exampleSynonym": {
+      "word": "disparo de carabina",
+      "text": "La novela menciona un disparo de carabina a lo lejos."
+    }
+  },
+  "carbuncosis": {
+    "definition": "Infección que causa carbunco o ántrax. Puede afectar a animales y personas.",
+    "synonyms": [
+      "carbunco"
+    ],
+    "example": {
+      "word": "carbuncosis",
+      "text": "El veterinario explicó qué es la carbuncosis."
+    },
+    "exampleSynonym": {
+      "word": "carbunco",
+      "text": "El veterinario explicó qué es el carbunco."
+    }
+  },
+  "carcaj": {
+    "definition": "Caja o funda portátil para llevar flechas.",
+    "synonyms": [
+      "aljaba"
+    ],
+    "example": {
+      "word": "carcaj",
+      "text": "El museo muestra un carcaj antiguo."
+    },
+    "exampleSynonym": {
+      "word": "aljaba",
+      "text": "El museo muestra una aljaba antigua."
+    }
+  },
+  "carcax": {
+    "definition": "Forma antigua de carcaj: caja o funda para llevar flechas.",
+    "synonyms": [
+      "carcaj"
+    ],
+    "example": {
+      "word": "carcax",
+      "text": "El texto antiguo menciona un carcax."
+    },
+    "exampleSynonym": {
+      "word": "carcaj",
+      "text": "El texto antiguo menciona un carcaj."
+    }
+  }
+}

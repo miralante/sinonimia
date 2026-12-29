@@ -6,19 +6,7 @@
       "status": "borrador_parcial"
     },
     {
-      "id": "amartillar",
-      "status": "pendiente"
-    },
-    {
       "id": "ametrallador",
-      "status": "pendiente"
-    },
-    {
-      "id": "ametrallar",
-      "status": "pendiente"
-    },
-    {
-      "id": "apunear",
       "status": "pendiente"
     },
     {
@@ -34,35 +22,7 @@
       "status": "pendiente"
     },
     {
-      "id": "archa",
-      "status": "pendiente"
-    },
-    {
       "id": "archero",
-      "status": "pendiente"
-    },
-    {
-      "id": "armamentismo",
-      "status": "contexto_comprobado"
-    },
-    {
-      "id": "armeria-fabricacion-armas",
-      "status": "pendiente"
-    },
-    {
-      "id": "armeria-tienda-armas",
-      "status": "pendiente"
-    },
-    {
-      "id": "armon",
-      "status": "pendiente"
-    },
-    {
-      "id": "arponear",
-      "status": "pendiente"
-    },
-    {
-      "id": "arremetedero",
       "status": "pendiente"
     },
     {
@@ -70,268 +30,12 @@
       "status": "pendiente"
     },
     {
-      "id": "artificiero",
-      "status": "pendiente"
-    },
-    {
-      "id": "artillar",
-      "status": "pendiente"
-    },
-    {
-      "id": "asaetar",
-      "status": "pendiente"
-    },
-    {
-      "id": "asaeteador",
-      "status": "pendiente"
-    },
-    {
-      "id": "asaetear",
-      "status": "pendiente"
-    },
-    {
-      "id": "astero",
-      "status": "pendiente"
-    },
-    {
-      "id": "astil-arrow-shaft",
-      "status": "pendiente"
-    },
-    {
-      "id": "atrincherar",
-      "status": "pendiente"
-    },
-    {
-      "id": "avambrazo",
-      "status": "pendiente"
-    },
-    {
-      "id": "azagaya",
-      "status": "pendiente"
-    },
-    {
-      "id": "babera",
-      "status": "contexto_comprobado"
-    },
-    {
-      "id": "baberol",
-      "status": "contexto_comprobado"
-    },
-    {
-      "id": "balazo",
-      "status": "pendiente"
-    },
-    {
-      "id": "baleador",
-      "status": "pendiente"
-    },
-    {
-      "id": "balin",
-      "status": "pendiente"
-    },
-    {
-      "id": "balistico",
-      "status": "pendiente"
-    },
-    {
-      "id": "ballesta",
-      "status": "pendiente"
-    },
-    {
-      "id": "ballestada",
-      "status": "pendiente"
-    },
-    {
-      "id": "ballestazo",
-      "status": "pendiente"
-    },
-    {
-      "id": "ballesteria",
-      "status": "pendiente"
-    },
-    {
-      "id": "balteo",
-      "status": "pendiente"
-    },
-    {
-      "id": "banderilla-palo-toreo",
-      "status": "pendiente"
-    },
-    {
-      "id": "banderillear",
-      "status": "pendiente"
-    },
-    {
-      "id": "baqueta",
-      "status": "pendiente"
-    },
-    {
       "id": "barbeta",
       "status": "borrador_parcial"
     },
     {
-      "id": "barbote",
-      "status": "contexto_comprobado"
-    },
-    {
-      "id": "barreno",
-      "status": "pendiente"
-    },
-    {
-      "id": "batallador-1479-2",
-      "status": "pendiente"
-    },
-    {
-      "id": "batida",
-      "status": "contexto_comprobado"
-    },
-    {
-      "id": "bayoneta",
-      "status": "pendiente"
-    },
-    {
-      "id": "bazuca",
-      "status": "pendiente"
-    },
-    {
-      "id": "blandeador",
-      "status": "pendiente"
-    },
-    {
-      "id": "blandir",
-      "status": "pendiente"
-    },
-    {
-      "id": "blindado",
-      "status": "pendiente"
-    },
-    {
-      "id": "blocao",
-      "status": "pendiente"
-    },
-    {
-      "id": "bohordar",
-      "status": "pendiente"
-    },
-    {
-      "id": "bombardeo",
-      "status": "pendiente"
-    },
-    {
-      "id": "bombardero",
-      "status": "pendiente"
-    },
-    {
-      "id": "botavante",
-      "status": "pendiente"
-    },
-    {
-      "id": "botonazo",
-      "status": "pendiente"
-    },
-    {
-      "id": "botonazo-fencing-move",
-      "status": "pendiente"
-    },
-    {
-      "id": "bracamarte",
-      "status": "pendiente"
-    },
-    {
-      "id": "braceral",
-      "status": "contexto_comprobado"
-    },
-    {
-      "id": "bracil",
-      "status": "contexto_comprobado"
-    },
-    {
-      "id": "brazal",
-      "status": "contexto_comprobado"
-    },
-    {
       "id": "broncha",
       "status": "borrador_parcial"
-    },
-    {
-      "id": "broquelazo",
-      "status": "pendiente"
-    },
-    {
-      "id": "broquelero",
-      "status": "pendiente"
-    },
-    {
-      "id": "brulote",
-      "status": "pendiente"
-    },
-    {
-      "id": "bumeran",
-      "status": "pendiente"
-    },
-    {
-      "id": "buscapies",
-      "status": "pendiente"
-    },
-    {
-      "id": "cachicuerno",
-      "status": "pendiente"
-    },
-    {
-      "id": "cachiporra",
-      "status": "pendiente"
-    },
-    {
-      "id": "cachiporrazo",
-      "status": "pendiente"
-    },
-    {
-      "id": "camisote",
-      "status": "contexto_comprobado"
-    },
-    {
-      "id": "canaverear",
-      "status": "pendiente"
-    },
-    {
-      "id": "canonazo",
-      "status": "pendiente"
-    },
-    {
-      "id": "canoneo",
-      "status": "pendiente"
-    },
-    {
-      "id": "canonera",
-      "status": "pendiente"
-    },
-    {
-      "id": "canonera-artillery-space-sense-1451",
-      "status": "pendiente"
-    },
-    {
-      "id": "canonera-cannon-opening-sense-1451",
-      "status": "pendiente"
-    },
-    {
-      "id": "carabina",
-      "status": "pendiente"
-    },
-    {
-      "id": "carabinazo",
-      "status": "pendiente"
-    },
-    {
-      "id": "carbuncosis",
-      "status": "pendiente"
-    },
-    {
-      "id": "carcaj",
-      "status": "pendiente"
-    },
-    {
-      "id": "carcax",
-      "status": "pendiente"
     },
     {
       "id": "cartuchera",
@@ -386,10 +90,6 @@
       "status": "borrador_parcial"
     },
     {
-      "id": "charretera",
-      "status": "contexto_comprobado"
-    },
-    {
       "id": "chischas",
       "status": "borrador_parcial"
     },
@@ -430,16 +130,8 @@
       "status": "pendiente"
     },
     {
-      "id": "cordonazo",
-      "status": "contexto_comprobado"
-    },
-    {
       "id": "correazo",
       "status": "pendiente"
-    },
-    {
-      "id": "cortafrio",
-      "status": "contexto_comprobado"
     },
     {
       "id": "cortao",
@@ -482,10 +174,6 @@
       "status": "borrador_parcial"
     },
     {
-      "id": "desarme-reduccion-del-armamento-de-un-pais",
-      "status": "contexto_comprobado"
-    },
-    {
       "id": "desatacar",
       "status": "pendiente"
     },
@@ -524,14 +212,6 @@
     {
       "id": "desfogonar",
       "status": "pendiente"
-    },
-    {
-      "id": "despernar",
-      "status": "contexto_comprobado"
-    },
-    {
-      "id": "destroncar-2",
-      "status": "contexto_comprobado"
     },
     {
       "id": "detonador",
@@ -686,10 +366,6 @@
       "status": "pendiente"
     },
     {
-      "id": "fogonazo",
-      "status": "contexto_comprobado"
-    },
-    {
       "id": "fortificar",
       "status": "borrador_parcial"
     },
@@ -726,24 +402,12 @@
       "status": "pendiente"
     },
     {
-      "id": "greba",
-      "status": "contexto_comprobado"
-    },
-    {
-      "id": "guantelete",
-      "status": "contexto_comprobado"
-    },
-    {
       "id": "guardamano",
       "status": "pendiente"
     },
     {
       "id": "guardamonte",
       "status": "pendiente"
-    },
-    {
-      "id": "guerrilla",
-      "status": "contexto_comprobado"
     },
     {
       "id": "guillotinar",
@@ -754,32 +418,12 @@
       "status": "pendiente"
     },
     {
-      "id": "hozada",
-      "status": "contexto_comprobado"
-    },
-    {
       "id": "interceptor",
       "status": "pendiente"
     },
     {
-      "id": "jazaran",
-      "status": "contexto_comprobado"
-    },
-    {
-      "id": "jubete",
-      "status": "contexto_comprobado"
-    },
-    {
       "id": "justa",
       "status": "borrador_parcial"
-    },
-    {
-      "id": "justador",
-      "status": "contexto_comprobado"
-    },
-    {
-      "id": "justar",
-      "status": "contexto_comprobado"
     },
     {
       "id": "lancear",
@@ -930,10 +574,6 @@
       "status": "pendiente"
     },
     {
-      "id": "nebli",
-      "status": "contexto_comprobado"
-    },
-    {
       "id": "obus",
       "status": "pendiente"
     },
@@ -956,10 +596,6 @@
     {
       "id": "onagro-catapult",
       "status": "pendiente"
-    },
-    {
-      "id": "pajarear-hunting",
-      "status": "contexto_comprobado"
     },
     {
       "id": "pajuela",
@@ -1010,24 +646,12 @@
       "status": "pendiente"
     },
     {
-      "id": "perroquete",
-      "status": "contexto_comprobado"
-    },
-    {
-      "id": "pertigo",
-      "status": "contexto_comprobado"
-    },
-    {
       "id": "pertrechos",
       "status": "pendiente"
     },
     {
       "id": "picador-2",
       "status": "pendiente"
-    },
-    {
-      "id": "pinula",
-      "status": "contexto_comprobado"
     },
     {
       "id": "pistolera",
@@ -1068,10 +692,6 @@
     {
       "id": "plomo-2",
       "status": "pendiente"
-    },
-    {
-      "id": "poliorcetica",
-      "status": "contexto_comprobado"
     },
     {
       "id": "polvora",
@@ -1124,10 +744,6 @@
     {
       "id": "rabera-3",
       "status": "pendiente"
-    },
-    {
-      "id": "raid",
-      "status": "contexto_comprobado"
     },
     {
       "id": "rearmar",
@@ -1366,10 +982,6 @@
       "status": "pendiente"
     },
     {
-      "id": "samurai",
-      "status": "contexto_comprobado"
-    },
-    {
       "id": "silenciador",
       "status": "pendiente"
     },
@@ -1414,10 +1026,6 @@
       "status": "pendiente"
     },
     {
-      "id": "tocar-la-pampana",
-      "status": "contexto_comprobado"
-    },
-    {
       "id": "tocho-regional-round-stick",
       "status": "pendiente"
     },
@@ -1436,10 +1044,6 @@
     {
       "id": "torpedo",
       "status": "pendiente"
-    },
-    {
-      "id": "toxina",
-      "status": "contexto_comprobado"
     },
     {
       "id": "trallazo",
@@ -1464,10 +1068,6 @@
     {
       "id": "voladura",
       "status": "pendiente"
-    },
-    {
-      "id": "yelmo",
-      "status": "contexto_comprobado"
     },
     {
       "id": "yihad-lucha-armada-en-contexto-religioso",

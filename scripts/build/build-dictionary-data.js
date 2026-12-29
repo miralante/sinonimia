@@ -304,6 +304,10 @@ function loadSourceDictionaries() {
     const syntheticTombstones = new Map();
     const changedTombstones = new Set();
     manifest[lang].forEach(function (shard, index) {
+      // The manual easy-read corrections are applied after synonym merges and
+      // rebase overlays below. Loading them here as ordinary source first would
+      // replace merge inputs before those decisions can run.
+      if (shard.file.endsWith(".manual-examples.js")) return;
       vm.runInContext(fs.readFileSync(path.join(ROOT, shard.file), "utf8"), ctx, { filename: shard.file });
       installFastIdLookup(ctx.DICCIONARIOS[lang]);
       if (index === 0) {
