@@ -1,5 +1,5 @@
 {
-  "group": 303,
+  "group": 304,
   "batches": [
     {
       "batch": 1,
@@ -34314,9 +34314,91 @@
         "rejon",
         "rejon-2"
       ]
+    },
+    {
+      "batch": 607,
+      "file": "scripts/content/easy-read-batch-607.txt",
+      "language": "es",
+      "ids": [
+        "rejon-3",
+        "rejonazo",
+        "rejonazo-2",
+        "rejoneador",
+        "rejonear",
+        "rejoneo",
+        "remeson-4",
+        "rifle",
+        "rodela",
+        "round2381-ensartar-pierce",
+        "round2412-envarbascar-fishing",
+        "round2477-escudar-escudo",
+        "round2493-espaldarazo-knighting",
+        "round2508-espetar-pierce",
+        "round2510-espingarda-artillery-cannon",
+        "round2552-estrangulador-person",
+        "round2609-eyector-firearm",
+        "round2611-faca-large",
+        "round2621-falconete-cannon",
+        "round2757-fulminar-projectile",
+        "round2766-fusileria-gunfire",
+        "round3023-horca-gallows",
+        "round3028-hostigar-enemy",
+        "round3052-igualada-tauromaquia",
+        "round3053-igualar-toro",
+        "round3300-lancero-soldier",
+        "round3305-lanzada-wound",
+        "round3305-lanzamisiles-adjective",
+        "round3305-lanzazo-wound",
+        "round3307-lardear-scald",
+        "round3443-malla-chainmail",
+        "round3454-mandoble-blow",
+        "round3525-mecha-fuse",
+        "round3575-metrallazo-wound",
+        "round5098-repullo-dart",
+        "round5111-sanguinoso-bloodthirsty",
+        "sablazo",
+        "sablazo-2",
+        "sable",
+        "sacamantecas",
+        "saeta",
+        "saetero-2",
+        "saetero-4",
+        "salero-4",
+        "salero-5",
+        "silenciador",
+        "tahali",
+        "tajo-fencing-strike-1416",
+        "tajon",
+        "tanque"
+      ]
+    },
+    {
+      "batch": 608,
+      "file": "scripts/content/easy-read-batch-608.txt",
+      "language": "es",
+      "ids": [
+        "tirabala",
+        "tiracantos-regional-slingshot",
+        "tirachinas",
+        "tiracuello",
+        "tirapiedras",
+        "tizona",
+        "tocho-regional-round-stick",
+        "tolueno",
+        "torpedear",
+        "torpedeo",
+        "torpedo",
+        "trallazo",
+        "traspasar-pierce-through-with-object",
+        "tridente",
+        "tronera",
+        "virote",
+        "voladura",
+        "yihad-lucha-armada-en-contexto-religioso"
+      ]
     }
   ],
-  "runtime": "sinonimia-v7347",
+  "runtime": "sinonimia-v7348",
   "status": "verified",
   "editorialRepairs": [
     {
@@ -34340,5 +34422,6 @@
       "reason": "La compilación detectó reglas de eliminación de sinónimos que ya no estaban presentes. Se retiraron esas reglas obsoletas."
     }
   ],
-  "checkedEntries": 100
+  "checkedEntries": 68,
+  "batchNote": "Lotes de 50 entradas; el lote final de 18 cierra el inventario activo."
 }

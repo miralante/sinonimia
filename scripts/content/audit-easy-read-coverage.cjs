@@ -28,9 +28,10 @@ for (const [group, ids] of groupIds) {
 }
 const pending = [...active.keys()].filter(id=>!reviewed.has(id));
 const duplicateCount = batches.reduce((n,b)=>n+b.ids.length,0)-reviewed.size;
-const invalidSizes = batches.filter(b=>b.ids.length!==50).map(b=>b.batch);
 const reviewedInactive = [...reviewed].filter(id=>!active.has(id));
 const excludedActive = [...active.keys()].filter(id=>exclusions.has(id));
+const lastEsBatch = Math.max(...batches.map(b=>b.batch));
+const invalidSizes = batches.filter(b=>b.ids.length!==50 && !(b.batch===lastEsBatch && b.ids.length>0 && b.ids.length<50 && pending.length===0)).map(b=>b.batch);
 const report = {active:active.size,reviewedActive:[...reviewed].filter(id=>active.has(id)).length,pending:pending.length,duplicateCount,invalidSizes,reviewedInactive,excludedActive,orphanGroupEntries};
 if(process.argv.includes('--ids')) report.pendingIds=pending.sort();
 console.log(JSON.stringify(report,null,2));

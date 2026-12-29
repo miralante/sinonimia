@@ -8,10 +8,16 @@ for(const f of fs.readdirSync('assets/js').filter(x=>x.startsWith('dict.'+lang+'
   vm.runInNewContext(fs.readFileSync('assets/js/'+f,'utf8'),{SinonimiaDictionary:{defineIndex:(l,s,rows)=>rows.forEach(r=>index.set(r[0],r))}});
 }
 let errors=[];
-for(const n of [group*2-1,group*2]) {
+const pendingBefore=new Set([...index.keys()].filter(id=>!seen.has(id)));
+const batchInputs=[group*2-1,group*2].map(n=>{
   const file='scripts/content/easy-read-batch-'+String(n).padStart(3,'0')+'.txt';
-  const lines=fs.readFileSync(file,'utf8').trim().split(/\r?\n/);
-  if(lines.length!==50)errors.push(file+': '+lines.length+' entries');
+  return {n,file,lines:fs.readFileSync(file,'utf8').replace(/^\uFEFF/,'').trim().split(/\r?\n/)};
+});
+const groupIds=batchInputs.flatMap(b=>b.lines.map(line=>line.split('|')[0]));
+const partial=batchInputs[1].lines.length>0&&batchInputs[1].lines.length<50;
+if(partial&&(batchInputs[0].lines.length!==50||groupIds.length!==pendingBefore.size||groupIds.some(id=>!pendingBefore.has(id))))errors.push('partial final batch must cover every remaining active entry');
+for(const {n,file,lines} of batchInputs) {
+  if(lines.length!==50&&!(partial&&n===group*2))errors.push(file+': '+lines.length+' entries');
   for(const line of lines) {
     const [id,definition,synonym,example,other,...extra]=line.split('|');
     const r=index.get(id);

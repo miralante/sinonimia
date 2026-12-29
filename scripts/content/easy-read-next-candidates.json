@@ -1,24 +1,5 @@
 {
   "status": "preliminary",
   "note": "Candidatas pendientes de integrar en lotes de 50 y verificar en runtime. No cuentan como lotes publicados.",
-  "entries": {
-    "yihad-lucha-armada-en-contexto-religioso": {
-      "definition": "En ciertos contextos, lucha armada por motivos religiosos.",
-      "synonyms": [
-        "lucha armada"
-      ],
-      "example": "El texto estudia la yihad.",
-      "exampleSynonym": "El texto estudia la lucha armada por motivos religiosos.",
-      "source": "Índice activo: acepción de lucha armada. FundéuRAE distingue otros sentidos religiosos: https://www.fundeu.es/recomendacion/yihad-y-yihadista-no-jihad-ni-jihadista/"
-    },
-    "round5111-sanguinoso-bloodthirsty": {
-      "definition": "Que disfruta causando muertes o derramando sangre.",
-      "synonyms": [
-        "sanguinario"
-      ],
-      "example": "El relato describe a un gobernante sanguinoso.",
-      "exampleSynonym": "El relato describe a un gobernante sanguinario.",
-      "source": "Índice activo: round5111-sanguinoso-bloodthirsty; propuesta parcial pendiente de revisión completa"
-    }
-  }
+  "entries": {}
 }
