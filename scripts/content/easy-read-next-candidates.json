@@ -95,13 +95,18 @@
       "source": "Índice activo: aflatoxina"
     },
     "toxina": {
-      "definition": "Sustancia venenosa que produce un ser vivo.",
+      "definition": "Veneno producido por un ser vivo.",
       "synonyms": [
-        "sustancia venenosa"
+        "veneno de un ser vivo"
       ],
-      "example": "El estudio analiza la toxina.",
-      "exampleSynonym": "El estudio analiza la sustancia venenosa.",
-      "source": "Índice activo: toxina"
+      "example": "El profesor explicó qué es una toxina.",
+      "exampleSynonym": "El profesor explicó qué es un veneno de un ser vivo.",
+      "source": "Índice activo y DLE https://dle.rae.es/toxina",
+      "review": {
+        "state": "contexto_comprobado",
+        "note": "La definición general conserva que la toxina es un veneno producido por un ser vivo. El ejemplo no añade datos de producción o uso.",
+        "runtime": "pendiente de integrar en un lote de 50"
+      }
     },
     "samurai": {
       "definition": "Miembro de una clase militar del Japón antiguo.",
