@@ -5869,8 +5869,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Jefe católico que aconseja al papa y elige a otro papa."
+        "id": 23909,
+        "alt": "Cardenal"
       }
     }
   },
@@ -5897,8 +5897,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Mancha oscura que queda en la piel tras un golpe."
+        "id": 23909,
+        "alt": "Cardenal"
       }
     }
   },
@@ -18474,8 +18474,8 @@
         "margen extra"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "diferencial",
@@ -43872,8 +43872,8 @@
       },
       "situacion": "historia",
       "image": {
-        "id": 34557,
-        "alt": "Persona o cosa cuyo nombre da nombre a otra."
+        "id": 39843,
+        "alt": "Época, periodo"
       },
       "translation": {
         "en": [
@@ -101628,8 +101628,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Olla metálica con tapa ajustada y una o dos asas."
+        "id": 9086,
+        "alt": "Olla"
       }
     }
   },
@@ -144159,8 +144159,8 @@
       "situacion": "finanzas",
       "word": "Paraíso fiscal",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -146055,8 +146055,8 @@
       "situacion": "finanzas",
       "word": "Parquedad",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -146437,8 +146437,8 @@
       "situacion": "finanzas",
       "word": "Parsimonia",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -146461,8 +146461,8 @@
       "situacion": "finanzas",
       "word": "Parsimonioso",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -147081,8 +147081,8 @@
       "situacion": "trabajo",
       "word": "Pasante",
       "image": {
-        "id": 7024,
-        "alt": "A dictionary word"
+        "id": 32666,
+        "alt": "Un estudiante en prácticas con documentos"
       }
     }
   },
@@ -147177,8 +147177,8 @@
       "situacion": "tramites",
       "word": "Pasaporte",
       "image": {
-        "id": 7024,
-        "alt": "A dictionary word"
+        "id": 38292,
+        "alt": "pasaporte"
       }
     }
   },
@@ -147993,8 +147993,8 @@
       "situacion": "salud",
       "word": "Pastilla",
       "image": {
-        "id": 7024,
-        "alt": "A dictionary word"
+        "id": 39792,
+        "alt": "Una pastilla de medicina"
       }
     }
   },
@@ -148099,8 +148099,8 @@
       "situacion": "finanzas",
       "word": "Pastón",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -148316,8 +148316,8 @@
       "situacion": "finanzas",
       "word": "Pataca",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -149169,8 +149169,8 @@
       "situacion": "vivienda",
       "word": "Patio",
       "image": {
-        "id": 7024,
-        "alt": "A dictionary word"
+        "id": 33064,
+        "alt": "Un espacio abierto entre paredes de un edificio"
       }
     }
   },
@@ -149771,8 +149771,8 @@
       "situacion": "finanzas",
       "word": "Patrimonial",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -149820,8 +149820,8 @@
       "situacion": "finanzas",
       "word": "Patrimonio neto",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -150014,8 +150014,8 @@
       "situacion": "finanzas",
       "word": "Patrocinador",
       "image": {
-        "id": 7024,
-        "alt": "A dictionary word"
+        "id": 14674,
+        "alt": "Una camiseta con el nombre de una empresa que apoya un evento"
       }
     }
   },
@@ -150064,8 +150064,8 @@
       "situacion": "sociedad",
       "word": "Patrocinio",
       "image": {
-        "id": 7024,
-        "alt": "A dictionary word"
+        "id": 14674,
+        "alt": "Patrocinador"
       }
     }
   },
@@ -155656,8 +155656,8 @@
         "carencia"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "periodo de carencia",
@@ -155680,8 +155680,8 @@
         "periodo de factura"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "periodo de facturación",
@@ -157977,8 +157977,8 @@
         "cortina de lamas"
       ],
       "image": {
-        "id": 2450,
-        "alt": "An open book."
+        "id": 2518,
+        "alt": "Una persiana bajada en la ventana"
       },
       "example": {
         "word": "Persiana",
@@ -159259,8 +159259,8 @@
         "puesto de pescado"
       ],
       "image": {
-        "id": 2450,
-        "alt": "An open book."
+        "id": 3364,
+        "alt": "Una pescadería con pescado"
       },
       "example": {
         "word": "Pescadería",
@@ -159725,8 +159725,8 @@
         "pelo del párpado"
       ],
       "image": {
-        "id": 2450,
-        "alt": "An open book."
+        "id": 5492,
+        "alt": "Un ordenador conectado a internet"
       },
       "example": {
         "word": "Pestaña",
@@ -159797,8 +159797,8 @@
         "producto contra plagas"
       ],
       "image": {
-        "id": 2450,
-        "alt": "An open book."
+        "id": 8248,
+        "alt": "Una botella de veneno con una calavera"
       },
       "example": {
         "word": "Pesticida",
@@ -161086,8 +161086,8 @@
         "empeño"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 34395,
+        "alt": "Prenda"
       },
       "example": {
         "word": "pignoración",
@@ -161110,8 +161110,8 @@
         "empeñar"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "pignorar",
@@ -165261,8 +165261,8 @@
         "copia no atribuida"
       ],
       "image": {
-        "id": 7024,
-        "alt": "Dictionary illustration"
+        "id": 21559,
+        "alt": "Dos papeles idénticos uno junto al otro con una señal de advertencia"
       },
       "example": {
         "word": "plagio",
@@ -165330,8 +165330,8 @@
         "ahorro para la jubilación"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "plan de pensiones",
@@ -165707,8 +165707,8 @@
         "dibujo a escala"
       ],
       "image": {
-        "id": 5505,
-        "alt": "Mapa de una zona"
+        "id": 24296,
+        "alt": "Un dibujo detallado de un edificio en papel"
       },
       "example": {
         "word": "plano",
@@ -167611,8 +167611,8 @@
         "depósito a plazo fijo"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "plazo fijo",
@@ -168977,8 +168977,8 @@
         "multianual"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "plurianual",
@@ -169235,8 +169235,8 @@
         "incremento de valor"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "plusvalía",
@@ -170095,8 +170095,8 @@
         "programa de audio"
       ],
       "image": {
-        "id": 7024,
-        "alt": "Programa de audio publicado en episodios por internet"
+        "id": 7783,
+        "alt": "Un teléfono reproduciendo un programa de audio con auriculares"
       },
       "example": {
         "word": "podcast",
@@ -171419,8 +171419,8 @@
         "cuerpo policial"
       ],
       "image": {
-        "id": 7024,
-        "alt": "Cuerpo que mantiene el orden y previene delitos"
+        "id": 5547,
+        "alt": "Policía, guardia urbano, policía local"
       },
       "example": {
         "word": "policía",
@@ -173812,8 +173812,8 @@
         "peso relativo"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "ponderador",
@@ -174844,8 +174844,8 @@
         "percentual"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "porcentual",
@@ -176936,8 +176936,8 @@
         "flete"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "porte",
@@ -177248,8 +177248,8 @@
         "cargo de envío"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "porteo",
@@ -177272,8 +177272,8 @@
         "guardián"
       ],
       "image": {
-        "id": 7024,
-        "alt": "Persona que vigila la entrada de un edificio o empresa."
+        "id": 2353,
+        "alt": "Un portero o conserje"
       },
       "example": {
         "word": "portero",
@@ -177824,8 +177824,8 @@
         "precio del alojamiento"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "posada",
@@ -179985,8 +179985,8 @@
         "puja"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "postura",
@@ -180081,8 +180081,8 @@
         "atención posterior a la venta"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "posventa",
@@ -181974,8 +181974,8 @@
         "aprendizaje en el trabajo"
       ],
       "image": {
-        "id": 7024,
-        "alt": "Periodo de formación en el que se aprende haciendo tareas de trabajo."
+        "id": 39847,
+        "alt": "Un inicio"
       },
       "example": {
         "word": "prácticas",
@@ -182959,8 +182959,8 @@
         "abismo"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "precipicio",
@@ -185167,8 +185167,8 @@
         "empeñar"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "prendar",
@@ -187397,8 +187397,8 @@
         "recluso"
       ],
       "image": {
-        "id": 7024,
-        "alt": "Persona privada de libertad por cometer un delito o cumplir condena."
+        "id": 4725,
+        "alt": "Un preso o prisionero"
       },
       "example": {
         "word": "preso",
@@ -187491,8 +187491,8 @@
         "beneficio social"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "prestación",
@@ -187586,8 +187586,8 @@
         "acreedor"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "prestamista",
@@ -187610,8 +187610,8 @@
         "dinero prestado"
       ],
       "image": {
-        "id": 7024,
-        "alt": "Dinero que se recibe con el compromiso de devolverlo."
+        "id": 4751,
+        "alt": "tarjeta de crédito"
       },
       "example": {
         "word": "préstamo",
@@ -187774,8 +187774,8 @@
         "receptor del préstamo"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "prestatario",
@@ -188399,8 +188399,8 @@
         "estimar"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "presupuestar una obra",
@@ -188423,8 +188423,8 @@
         "incluir en el presupuesto"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "presupuestar",
@@ -188447,8 +188447,8 @@
         "presupuestal"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "presupuestario",
@@ -188471,8 +188471,8 @@
         "cálculo previo"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "presupuesto",
@@ -188495,8 +188495,8 @@
         "cantidad asignada"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "presupuesto",
@@ -189675,8 +189675,8 @@
         "anticipable"
       ],
       "image": {
-        "id": 7024,
-        "alt": "Que se puede anticipar razonablemente."
+        "id": 24721,
+        "alt": "Distintos tipos de clima: lluvia, sol y viento"
       },
       "example": {
         "word": "previsible",
@@ -189891,8 +189891,8 @@
         "diferencial de rendimiento"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "prima de riesgo",
@@ -189915,8 +189915,8 @@
         "pago del seguro"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "prima de seguro",
@@ -192201,8 +192201,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -193586,8 +193586,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Persona a quien tratamos con solidaridad y respeto."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -194102,8 +194102,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Relaciones sexuales poco estables con varias personas."
+        "id": 2467,
+        "alt": "Atención médica"
       },
       "translation": {
         "en": "promiscuity"
@@ -194183,8 +194183,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Que tiene relaciones sexuales con varias personas."
+        "id": 2467,
+        "alt": "Atención médica"
       },
       "translation": {
         "en": "promiscuous"
@@ -194477,8 +194477,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Mensajes o materiales que buscan convencer sobre una idea o causa."
+        "id": 8693,
+        "alt": "Sociedad"
       },
       "translation": {
         "en": "propaganda"
@@ -194534,8 +194534,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Hacer que algo llegue a muchos lugares o personas."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -194587,8 +194587,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Aumentar el tamaño o el alcance de algo."
+        "id": 38678,
+        "alt": "Extender"
       }
     }
   },
@@ -194641,8 +194641,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Divulgar información oculta, a menudo perjudicial."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -194668,8 +194668,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Excederse en lo que se hace o se dice."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -194695,8 +194695,8 @@
       },
       "situacion": "seguridad",
       "image": {
-        "id": 34557,
-        "alt": "Faltar al respeto a una mujer con una conducta atrevida o invasiva."
+        "id": 12260,
+        "alt": "Protección, seguridad"
       }
     }
   },
@@ -194749,8 +194749,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Tener tendencia a actuar o pensar de cierta manera."
+        "id": 5593,
+        "alt": "Tender"
       }
     }
   },
@@ -194776,8 +194776,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Ayudar a que algo ocurra o se desarrolle."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -194803,8 +194803,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Que ofrece buenas condiciones para lograr algo."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -194830,8 +194830,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Dispuesto a ayudar o hacer algo bueno."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -194884,8 +194884,8 @@
       },
       "situacion": "seguridad",
       "image": {
-        "id": 34557,
-        "alt": "Dar un golpe a alguien."
+        "id": 12260,
+        "alt": "Protección, seguridad"
       }
     }
   },
@@ -194911,8 +194911,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Dar o aplicar una medicina a alguien."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -195046,8 +195046,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Dar a alguien algo que necesita o le resulta útil."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -195129,8 +195129,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Defender una idea o apoyar que se lleve a cabo."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -195156,8 +195156,8 @@
       },
       "situacion": "transporte",
       "image": {
-        "id": 34557,
-        "alt": "Empujar algo hacia delante para que avance."
+        "id": 39285,
+        "alt": "Promover, impulsar"
       }
     }
   },
@@ -195183,8 +195183,8 @@
       },
       "situacion": "seguridad",
       "image": {
-        "id": 34557,
-        "alt": "Apartar o rechazar a alguien o algo."
+        "id": 29639,
+        "alt": "Una persona hace un gesto de rechazo"
       }
     }
   },
@@ -195399,8 +195399,8 @@
       },
       "situacion": "compras",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -195507,8 +195507,8 @@
       },
       "situacion": "emociones",
       "image": {
-        "id": 34557,
-        "alt": "Empezar de repente a expresar una emoción o hacer un sonido."
+        "id": 11476,
+        "alt": "Sentimientos"
       }
     }
   },
@@ -195534,8 +195534,8 @@
       },
       "situacion": "hogar",
       "image": {
-        "id": 34557,
-        "alt": "Salir de repente y con fuerza."
+        "id": 2317,
+        "alt": "Una vivienda"
       }
     }
   },
@@ -195642,8 +195642,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Práctico y poco guiado por ideales o imaginación."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -195669,8 +195669,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Común y aburrido, sin nada especial."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -195697,8 +195697,8 @@
       },
       "situacion": "familia",
       "image": {
-        "id": 34557,
-        "alt": "Origen familiar y antepasados de una persona."
+        "id": 2392,
+        "alt": "Familia"
       }
     }
   },
@@ -195725,8 +195725,8 @@
       },
       "situacion": "politica",
       "image": {
-        "id": 34557,
-        "alt": "Obligar a alguien a vivir fuera de su país por motivos políticos."
+        "id": 6631,
+        "alt": "Votar"
       }
     }
   },
@@ -195753,8 +195753,8 @@
       },
       "situacion": "leyes",
       "image": {
-        "id": 34557,
-        "alt": "Prohibir una costumbre o impedir el uso de algo."
+        "id": 9022,
+        "alt": "prohibir"
       }
     }
   },
@@ -195781,8 +195781,8 @@
       },
       "situacion": "historia",
       "image": {
-        "id": 34557,
-        "alt": "Obligado a vivir fuera de su país por una condena."
+        "id": 39843,
+        "alt": "Época, periodo"
       }
     }
   },
@@ -195836,8 +195836,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Esfuerzo por atraer seguidores a una idea, causa o religión."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -195917,8 +195917,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Estudio de futuros posibles para prever cambios."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -195944,8 +195944,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con algo que se prevé para el futuro."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -195971,8 +195971,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Folleto con información sobre el uso de un producto."
+        "id": 8349,
+        "alt": "Una hoja de papel en blanco"
       }
     }
   },
@@ -196026,8 +196026,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 34557,
-        "alt": "Mejorar la situación económica de una persona o negocio."
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -196082,8 +196082,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 34557,
-        "alt": "Situación de bienestar y crecimiento económico."
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -196137,8 +196137,8 @@
       },
       "situacion": "agricultura",
       "image": {
-        "id": 34557,
-        "alt": "Favorable o afortunado; que promete buenos resultados."
+        "id": 38079,
+        "alt": "Agricultura, cultivo"
       }
     }
   },
@@ -196192,8 +196192,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Inflamación de la próstata."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -196220,8 +196220,8 @@
       },
       "situacion": "religion",
       "image": {
-        "id": 34557,
-        "alt": "Arrodillarse o inclinarse para mostrar respeto."
+        "id": 3118,
+        "alt": "Iglesia, templo"
       }
     }
   },
@@ -196247,8 +196247,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Local donde se ofrecen servicios sexuales a cambio de dinero."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -196274,8 +196274,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Actividad de ofrecer servicios sexuales a cambio de dinero."
+        "id": 15553,
+        "alt": "Prostitución"
       }
     }
   },
@@ -196301,8 +196301,8 @@
       },
       "situacion": "artes",
       "image": {
-        "id": 34557,
-        "alt": "Uso degradante de algo para obtener un beneficio."
+        "id": 15553,
+        "alt": "Prostitución"
       }
     }
   },
@@ -196328,8 +196328,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Hacer que alguien ofrezca servicios sexuales a cambio de dinero."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -196356,8 +196356,8 @@
       },
       "situacion": "artes",
       "image": {
-        "id": 34557,
-        "alt": "Degradar algo al usarlo para obtener un beneficio."
+        "id": 2360,
+        "alt": "Cuadro"
       }
     }
   },
@@ -196383,8 +196383,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Persona que ofrece servicios sexuales a cambio de dinero."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -196410,8 +196410,8 @@
       },
       "situacion": "entretenimiento",
       "image": {
-        "id": 34557,
-        "alt": "Que tiene el papel principal en una obra o situación."
+        "id": 40023,
+        "alt": "Principal"
       }
     }
   },
@@ -196437,8 +196437,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Papel principal que alguien tiene en una obra o un hecho."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -196464,8 +196464,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Deseo de ser la persona más importante en una actividad."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -196491,8 +196491,8 @@
       },
       "situacion": "entretenimiento",
       "image": {
-        "id": 34557,
-        "alt": "Actuar como personaje principal en una obra."
+        "id": 9813,
+        "alt": "Juguetes"
       }
     }
   },
@@ -196518,8 +196518,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Tener el papel más importante en un hecho o una acción."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -196545,8 +196545,8 @@
       },
       "situacion": "seguridad",
       "image": {
-        "id": 34557,
-        "alt": "Servicio que organiza la prevención y respuesta ante emergencias."
+        "id": 28014,
+        "alt": "Protección Civil"
       }
     }
   },
@@ -196572,8 +196572,8 @@
       },
       "situacion": "leyes",
       "image": {
-        "id": 34557,
-        "alt": "Normas y medidas que protegen la información personal."
+        "id": 39147,
+        "alt": "privacidad"
       }
     }
   },
@@ -196599,8 +196599,8 @@
       },
       "situacion": "economia",
       "image": {
-        "id": 34557,
-        "alt": "Medidas que limitan productos extranjeros para proteger a los nacionales."
+        "id": 6192,
+        "alt": "Personas dentro de un círculo protector"
       }
     }
   },
@@ -196626,8 +196626,8 @@
       },
       "situacion": "politica",
       "image": {
-        "id": 34557,
-        "alt": "Doctrina que defiende proteger la producción nacional frente a la extranjera."
+        "id": 6631,
+        "alt": "Votar"
       }
     }
   },
@@ -196653,8 +196653,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Que evita daños o peligros a alguien o algo."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -196681,8 +196681,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Persona que cuida o defiende a otra."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -196735,8 +196735,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Dispositivo que reduce el ruido que llega a los oídos."
+        "id": 36357,
+        "alt": "Auriculares aislantes, cascos aislantes, protector auditivo"
       }
     }
   },
@@ -196924,8 +196924,8 @@
       },
       "situacion": "religion",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con las iglesias cristianas surgidas de la Reforma."
+        "id": 3118,
+        "alt": "Iglesia, templo"
       }
     }
   },
@@ -196950,8 +196950,8 @@
       },
       "situacion": "religion",
       "image": {
-        "id": 34557,
-        "alt": "Persona que pertenece a una iglesia cristiana surgida de la Reforma."
+        "id": 3118,
+        "alt": "Iglesia, templo"
       }
     }
   },
@@ -196977,8 +196977,8 @@
       },
       "situacion": "religion",
       "image": {
-        "id": 34557,
-        "alt": "Rama cristiana que surgió tras separarse de la Iglesia católica."
+        "id": 3118,
+        "alt": "Iglesia, templo"
       }
     }
   },
@@ -197085,8 +197085,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Planeta joven que todavía se está formando."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -197112,8 +197112,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Material vivo que forma el interior de una célula."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -197139,8 +197139,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Que representa un ejemplo típico de una clase o categoría."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -197166,8 +197166,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Organismo de una sola célula, casi siempre invisible sin microscopio."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -197193,8 +197193,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Dicho de una parte del cuerpo: sobresalir de sus límites normales."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -197220,8 +197220,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Que sobresale y forma un bulto o una elevación."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -197247,8 +197247,8 @@
       },
       "situacion": "leyes",
       "image": {
-        "id": 34557,
-        "alt": "Persona que vigila cómo se ejerce una tutela legal."
+        "id": 11291,
+        "alt": "Un asunto legal"
       }
     }
   },
@@ -197355,8 +197355,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -197382,8 +197382,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Muy conocido o típico de una persona, lugar o situación."
+        "id": 10202,
+        "alt": "Famosa"
       }
     }
   },
@@ -197463,8 +197463,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Que llega en el momento justo y ayuda a resolver algo."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -197490,8 +197490,8 @@
       },
       "situacion": "religion",
       "image": {
-        "id": 34557,
-        "alt": "Creencia de que Dios guía todo lo que sucede."
+        "id": 3118,
+        "alt": "Iglesia, templo"
       }
     }
   },
@@ -197598,8 +197598,8 @@
       },
       "situacion": "religion",
       "image": {
-        "id": 34557,
-        "alt": "Persona que dirige las casas de una orden religiosa en una provincia."
+        "id": 3118,
+        "alt": "Iglesia, templo"
       }
     }
   },
@@ -197625,8 +197625,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Palabra o frase que se usa solo en una provincia."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -197652,8 +197652,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Apego fuerte a la propia provincia y sus costumbres."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -197760,8 +197760,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -197787,8 +197787,8 @@
       },
       "situacion": "tramites",
       "image": {
-        "id": 7024,
-        "alt": "Que sirve por un tiempo, hasta que haya una solución definitiva."
+        "id": 5987,
+        "alt": "Un carnet con un sello de temporal"
       }
     }
   },
@@ -197841,8 +197841,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Que causa una reacción o incita a actuar."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -197895,8 +197895,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Causar una reacción, un sentimiento o un hecho."
+        "id": 11698,
+        "alt": "Producir, crear, elaborar"
       }
     }
   },
@@ -197949,8 +197949,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Que busca desafiar o causar una reacción."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -197977,8 +197977,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Que busca despertar deseo o atraer interés."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -198004,8 +198004,8 @@
       },
       "situacion": "leyes",
       "image": {
-        "id": 34557,
-        "alt": "Persona que gana dinero con la prostitución de otra persona."
+        "id": 11291,
+        "alt": "Un asunto legal"
       }
     }
   },
@@ -198031,8 +198031,8 @@
       },
       "situacion": "leyes",
       "image": {
-        "id": 34557,
-        "alt": "Actividad de obtener dinero con la prostitución de otras personas."
+        "id": 11291,
+        "alt": "Un asunto legal"
       }
     }
   },
@@ -198058,8 +198058,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Situado cerca del tronco o del inicio de una parte del cuerpo."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -198329,8 +198329,8 @@
       },
       "situacion": "tramites",
       "image": {
-        "id": 7024,
-        "alt": "Actividad que sirve para comprobar una habilidad, un hecho o una condición."
+        "id": 30776,
+        "alt": "Una prueba"
       }
     }
   },
@@ -198383,8 +198383,8 @@
       },
       "situacion": "leyes",
       "image": {
-        "id": 34557,
-        "alt": "Testimonio indirecto basado en lo que alguien oyó contar a otra persona."
+        "id": 9037,
+        "alt": "Una persona repitiendo algo que escuchó de otra persona"
       }
     }
   },
@@ -198410,8 +198410,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Capa fina de cera que cubre algunas hojas, tallos y frutos."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -198464,8 +198464,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Que causa picor en la piel."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -198492,8 +198492,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Prolongación temporal de una célula que le permite moverse o capturar alimento."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -198519,8 +198519,8 @@
       },
       "situacion": "educacion",
       "image": {
-        "id": 34557,
-        "alt": "Vigésima tercera letra del alfabeto griego."
+        "id": 8098,
+        "alt": "Educación"
       }
     }
   },
@@ -198546,8 +198546,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Que afecta el cerebro o la forma de pensar y sentir."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -198573,8 +198573,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Método de tratamiento que estudia pensamientos y deseos inconscientes."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -198627,8 +198627,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con el psicoanálisis."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -198654,8 +198654,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Estudiar o tratar a alguien con métodos del psicoanálisis."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -198681,8 +198681,8 @@
       },
       "situacion": "arte",
       "image": {
-        "id": 34557,
-        "alt": "Movimiento artístico y cultural que usa colores y formas intensos."
+        "id": 2360,
+        "alt": "Cuadro"
       }
     }
   },
@@ -198708,8 +198708,8 @@
       },
       "situacion": "arte",
       "image": {
-        "id": 34557,
-        "alt": "Que recuerda experiencias con colores, formas o sonidos muy intensos."
+        "id": 2360,
+        "alt": "Cuadro"
       }
     }
   },
@@ -198735,8 +198735,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con las fuerzas mentales que influyen en la conducta."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -198762,8 +198762,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Terapia de grupo que explora problemas al representar escenas."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -198789,8 +198789,8 @@
       },
       "situacion": "knowledge",
       "image": {
-        "id": 34557,
-        "alt": "Estudio de cómo los estímulos físicos afectan los sentidos."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -198816,8 +198816,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con la relación entre el cuerpo y la mente."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -198843,8 +198843,8 @@
       },
       "situacion": "knowledge",
       "image": {
-        "id": 34557,
-        "alt": "Estudio de la relación entre el cuerpo y la actividad mental."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -198870,8 +198870,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con el cuerpo y los procesos mentales."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -198897,8 +198897,8 @@
       },
       "situacion": "beliefs",
       "image": {
-        "id": 34557,
-        "alt": "Grabación de sonidos que algunas personas atribuyen a voces de espíritus."
+        "id": 3118,
+        "alt": "Iglesia, templo"
       }
     }
   },
@@ -198924,8 +198924,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Que tiene origen en procesos mentales o emocionales."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -198951,8 +198951,8 @@
       },
       "situacion": "knowledge",
       "image": {
-        "id": 34557,
-        "alt": "Estudio de cómo las personas aprenden, comprenden y usan el lenguaje."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -198978,8 +198978,8 @@
       },
       "situacion": "knowledge",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con el estudio de cómo la mente procesa el lenguaje."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -199086,8 +199086,8 @@
       },
       "situacion": "knowledge",
       "image": {
-        "id": 34557,
-        "alt": "Medida de una capacidad o característica psicológica."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -199113,8 +199113,8 @@
       },
       "situacion": "knowledge",
       "image": {
-        "id": 34557,
-        "alt": "Rama de la psicología que crea métodos para medir capacidades y rasgos."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -199140,8 +199140,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con la relación entre la mente y el movimiento del cuerpo."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -199167,8 +199167,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Coordinación entre la actividad mental y los movimientos del cuerpo."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -199194,8 +199194,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Movimiento corporal que surge de la actividad mental."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -199221,8 +199221,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Ejercicios que ayudan a coordinar la mente y los movimientos."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -199248,8 +199248,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con la coordinación entre la mente y el movimiento."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -199275,8 +199275,8 @@
       },
       "situacion": "society",
       "image": {
-        "id": 34557,
-        "alt": "Persona con rasgos persistentes de psicopatía, como falta de empatía."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -199302,8 +199302,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con la psicopatía o con sus rasgos."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -199329,8 +199329,8 @@
       },
       "situacion": "education",
       "image": {
-        "id": 34557,
-        "alt": "Área que estudia cómo ayudar a las personas con su aprendizaje."
+        "id": 8098,
+        "alt": "Educación"
       }
     }
   },
@@ -199356,8 +199356,8 @@
       },
       "situacion": "education",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con el aprendizaje y sus dificultades."
+        "id": 8098,
+        "alt": "Educación"
       }
     }
   },
@@ -199383,8 +199383,8 @@
       },
       "situacion": "education",
       "image": {
-        "id": 34557,
-        "alt": "Especialista que ayuda a mejorar el aprendizaje y superar sus dificultades."
+        "id": 8098,
+        "alt": "Educación"
       }
     }
   },
@@ -199410,8 +199410,8 @@
       },
       "situacion": "beliefs",
       "image": {
-        "id": 34557,
-        "alt": "Supuesto poder para mover objetos con la mente, sin tocarlos."
+        "id": 3118,
+        "alt": "Iglesia, templo"
       }
     }
   },
@@ -199437,8 +199437,8 @@
       },
       "situacion": "beliefs",
       "image": {
-        "id": 34557,
-        "alt": "Coincidencia mental y física que se atribuye al poder de la mente."
+        "id": 3118,
+        "alt": "Iglesia, templo"
       }
     }
   },
@@ -199464,8 +199464,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Enfermedad mental que puede alterar el pensamiento o la percepción."
+        "id": 35575,
+        "alt": "Una persona recibiendo tratamiento de salud mental"
       }
     }
   },
@@ -199491,8 +199491,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Tipo de psicosis que causa delirios o alucinaciones."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -199518,8 +199518,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con la interacción entre la mente y el cuerpo."
+        "id": 28651,
+        "alt": "Dolor de cabeza"
       }
     }
   },
@@ -199545,8 +199545,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Se dice de un síntoma físico influido por factores psicológicos."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -199572,8 +199572,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Rama de la psicología que usa pruebas para medir aptitudes."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -199599,8 +199599,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con pruebas que miden capacidades y aptitudes."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -199626,8 +199626,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Profesional que trata problemas emocionales o mentales mediante psicoterapia."
+        "id": 3377,
+        "alt": "Una persona hablando con un profesional en una consulta"
       }
     }
   },
@@ -199653,8 +199653,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Tratamiento de problemas mentales con métodos psicológicos."
+        "id": 3377,
+        "alt": "Un psicólogo"
       }
     }
   },
@@ -199680,8 +199680,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con tratamientos psicológicos para problemas mentales o emocionales."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -199707,8 +199707,8 @@
       },
       "situacion": "science",
       "image": {
-        "id": 34557,
-        "alt": "Instrumento que mide la humedad del aire usando dos termómetros."
+        "id": 8119,
+        "alt": "Experimento"
       }
     }
   },
@@ -199734,8 +199734,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Conjunto de pensamientos, emociones y procesos mentales de una persona."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -199788,8 +199788,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Médico que trata problemas de salud mental."
+        "id": 37491,
+        "alt": "Psiquiatra"
       }
     }
   },
@@ -199815,8 +199815,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Especialidad médica que estudia y trata trastornos mentales."
+        "id": 38474,
+        "alt": "psiquiatría"
       }
     }
   },
@@ -199842,8 +199842,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con la psiquiatría o el tratamiento de la salud mental."
+        "id": 3116,
+        "alt": "Un edificio de hospital"
       }
     }
   },
@@ -199869,8 +199869,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Hospital que ofrece atención médica especializada en salud mental."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -199923,8 +199923,8 @@
       },
       "situacion": "literature",
       "image": {
-        "id": 34557,
-        "alt": "Mente o vida mental de una persona."
+        "id": 11258,
+        "alt": "Escritor"
       }
     }
   },
@@ -199950,8 +199950,8 @@
       },
       "situacion": "ideas",
       "image": {
-        "id": 34557,
-        "alt": "Alma o parte espiritual de una persona, en algunas ideas filosóficas."
+        "id": 6019,
+        "alt": "Tener una idea, inventar"
       }
     }
   },
@@ -199977,8 +199977,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Conjunto de los rasgos y procesos mentales de una persona."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -200112,8 +200112,8 @@
       },
       "situacion": "education",
       "image": {
-        "id": 34557,
-        "alt": "Método de enseñanza basado solo en repetir y memorizar, sin entender."
+        "id": 8098,
+        "alt": "Educación"
       }
     }
   },
@@ -200139,8 +200139,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Infección que afecta a loros y puede transmitirse a las personas."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -200166,8 +200166,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Enfermedad crónica de la piel que produce zonas rojas cubiertas de escamas."
+        "id": 5578,
+        "alt": "erupción en la piel"
       }
     }
   },
@@ -200301,8 +200301,8 @@
       },
       "situacion": "science",
       "image": {
-        "id": 34557,
-        "alt": "Enzima salival que inicia la digestión del almidón."
+        "id": 8119,
+        "alt": "Experimento"
       }
     }
   },
@@ -200328,8 +200328,8 @@
       },
       "situacion": "science",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con Ptolomeo o con su modelo astronómico."
+        "id": 8119,
+        "alt": "Experimento"
       }
     }
   },
@@ -200355,8 +200355,8 @@
       },
       "situacion": "history",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con la dinastía de reyes macedonios que gobernó Egipto."
+        "id": 39843,
+        "alt": "Época, periodo"
       }
     }
   },
@@ -200382,8 +200382,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Caída anormal de un órgano o de una parte del cuerpo."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -200409,8 +200409,8 @@
       },
       "situacion": "craft",
       "image": {
-        "id": 34557,
-        "alt": "Hacer púas en un peine u otro objeto que las necesita."
+        "id": 7127,
+        "alt": "Herramientas"
       }
     }
   },
@@ -200436,8 +200436,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Dicho de una persona: Que ya ha llegado a la pubertad."
+        "id": 39065,
+        "alt": "Joven, adolescente, chica"
       }
     }
   },
@@ -200463,8 +200463,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Persona que ya ha llegado a la pubertad."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -200490,8 +200490,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Etapa de cambios físicos que conducen a la madurez sexual."
+        "id": 10206,
+        "alt": "Un adolescente creciendo junto a una cinta de medir altura"
       }
     }
   },
@@ -200517,8 +200517,8 @@
       },
       "situacion": "health",
       "image": {
-        "id": 34557,
-        "alt": "Perteneciente o relacionado con el pubis."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -200544,8 +200544,8 @@
       },
       "situacion": "history",
       "image": {
-        "id": 34557,
-        "alt": "En la antigua Roma, persona que cobraba impuestos o arrendaba ingresos públicos."
+        "id": 39843,
+        "alt": "Época, periodo"
       }
     }
   },
@@ -200571,8 +200571,8 @@
       },
       "situacion": "communications",
       "image": {
-        "id": 34557,
-        "alt": "Anuncios y mensajes que promueven productos, servicios o ideas."
+        "id": 8064,
+        "alt": "Anuncio publicitario en pantalla"
       }
     }
   },
@@ -200598,8 +200598,8 @@
       },
       "situacion": "law",
       "image": {
-        "id": 34557,
-        "alt": "Condición de algo que se conoce públicamente o se difunde."
+        "id": 8064,
+        "alt": "Anuncio publicitario en pantalla"
       }
     }
   },
@@ -200625,8 +200625,8 @@
       },
       "situacion": "history",
       "image": {
-        "id": 34557,
-        "alt": "Fortaleza andina de piedra, construida en una altura estratégica."
+        "id": 39843,
+        "alt": "Época, periodo"
       }
     }
   },
@@ -200652,8 +200652,8 @@
       },
       "situacion": "language",
       "image": {
-        "id": 34557,
-        "alt": "Mujer que cobra por mantener relaciones sexuales."
+        "id": 3345,
+        "alt": "Hablar, conversar"
       }
     }
   },
@@ -200678,8 +200678,8 @@
       },
       "situacion": "language",
       "image": {
-        "id": 34557,
-        "alt": "Interjección que expresa sorpresa o disgusto."
+        "id": 3345,
+        "alt": "Hablar, conversar"
       }
     }
   },
@@ -200705,8 +200705,8 @@
       },
       "situacion": "food",
       "image": {
-        "id": 34557,
-        "alt": "Comida hecha con carne, tocino, legumbres y hortalizas."
+        "id": 2405,
+        "alt": "Garbanzos, cocido"
       }
     }
   },
@@ -200732,8 +200732,8 @@
       },
       "situacion": "politics",
       "image": {
-        "id": 34557,
-        "alt": "Fraude electoral que altera el recuento de votos."
+        "id": 6631,
+        "alt": "Votar"
       }
     }
   },
@@ -200759,8 +200759,8 @@
       },
       "situacion": "language",
       "image": {
-        "id": 34557,
-        "alt": "Golpe dado con un puchero."
+        "id": 3345,
+        "alt": "Hablar, conversar"
       }
     }
   },
@@ -200786,8 +200786,8 @@
       },
       "situacion": "emotions",
       "image": {
-        "id": 34557,
-        "alt": "Gesto que precede al llanto, real o fingido."
+        "id": 11476,
+        "alt": "Sentimientos"
       }
     }
   },
@@ -200813,8 +200813,8 @@
       },
       "situacion": "food",
       "image": {
-        "id": 34557,
-        "alt": "Plato de harina cocida en agua, a veces con leche o miel."
+        "id": 4610,
+        "alt": "Comida, alimentos"
       }
     }
   },
@@ -200840,8 +200840,8 @@
       },
       "situacion": "industry",
       "image": {
-        "id": 34557,
-        "alt": "Convertir hierro colado en hierro dulce al reducir su carbono."
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -200867,8 +200867,8 @@
       },
       "situacion": "language",
       "image": {
-        "id": 34557,
-        "alt": "Que es feo, indecente o causa vergüenza."
+        "id": 3345,
+        "alt": "Hablar, conversar"
       }
     }
   },
@@ -200894,8 +200894,8 @@
       },
       "situacion": "behavior",
       "image": {
-        "id": 34557,
-        "alt": "Pudor exagerado o afectado."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -200921,8 +200921,8 @@
       },
       "situacion": "behavior",
       "image": {
-        "id": 34557,
-        "alt": "Que muestra mucho pudor o se avergüenza con facilidad."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -200949,8 +200949,8 @@
       },
       "situacion": "behavior",
       "image": {
-        "id": 34557,
-        "alt": "Honestidad y modestia al hablar y actuar."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -200976,8 +200976,8 @@
       },
       "situacion": "behavior",
       "image": {
-        "id": 34557,
-        "alt": "Que siente o muestra pudor y modestia, especialmente sexual."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -201003,8 +201003,8 @@
       },
       "situacion": "finance",
       "image": {
-        "id": 34557,
-        "alt": "Que tiene mucho dinero, propiedades o poder."
+        "id": 4733,
+        "alt": "Rico, acaudalado, millonario"
       }
     }
   },
@@ -201030,8 +201030,8 @@
       },
       "situacion": "geology",
       "image": {
-        "id": 34557,
-        "alt": "Roca formada por cantos redondeados unidos por un material natural."
+        "id": 20389,
+        "alt": "Naturaleza, medio ambiente"
       }
     }
   },
@@ -201057,8 +201057,8 @@
       },
       "situacion": "emotions",
       "image": {
-        "id": 34557,
-        "alt": "Modestia que lleva a guardar reserva sobre ciertos temas o el cuerpo."
+        "id": 11476,
+        "alt": "Sentimientos"
       }
     }
   },
@@ -201084,8 +201084,8 @@
       },
       "situacion": "behavior",
       "image": {
-        "id": 34557,
-        "alt": "Que siente o muestra pudor y reserva."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -201111,8 +201111,8 @@
       },
       "situacion": "places",
       "image": {
-        "id": 34557,
-        "alt": "Lugar donde se deja algo para que se pudra."
+        "id": 5505,
+        "alt": "Mapa"
       }
     }
   },
@@ -201138,8 +201138,8 @@
       },
       "situacion": "history",
       "image": {
-        "id": 34557,
-        "alt": "Cámara donde se dejan cadáveres antes de colocarlos en un panteón."
+        "id": 39843,
+        "alt": "Época, periodo"
       }
     }
   },
@@ -201165,8 +201165,8 @@
       },
       "situacion": "industry",
       "image": {
-        "id": 34557,
-        "alt": "Pila donde las fábricas de papel remojaban trapos para procesarlos."
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -201192,8 +201192,8 @@
       },
       "situacion": "personas",
       "image": {
-        "id": 34557,
-        "alt": "Persona que nació o vive en un pueblo."
+        "id": 34559,
+        "alt": "Persona"
       }
     }
   },
@@ -201219,8 +201219,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Que pertenece a un pueblo o tiene relación con él."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -201246,8 +201246,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Propio de las costumbres o el modo de vida de un pueblo."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -201300,8 +201300,8 @@
       },
       "situacion": "electricidad",
       "image": {
-        "id": 34557,
-        "alt": "Unir dos partes de un circuito por un camino directo."
+        "id": 2285,
+        "alt": "Bombilla"
       }
     }
   },
@@ -201327,8 +201327,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Saltarse a una persona y acudir directamente a alguien de mayor rango."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -201354,8 +201354,8 @@
       },
       "situacion": "música",
       "image": {
-        "id": 34557,
-        "alt": "Pieza pequeña del instrumento que sostiene las cuerdas."
+        "id": 11311,
+        "alt": "Música"
       }
     }
   },
@@ -201381,8 +201381,8 @@
       },
       "situacion": "agricultura",
       "image": {
-        "id": 34557,
-        "alt": "Montículo de tierra que queda entre dos surcos al arar."
+        "id": 38079,
+        "alt": "Agricultura, cultivo"
       }
     }
   },
@@ -201408,8 +201408,8 @@
       },
       "situacion": "animales",
       "image": {
-        "id": 34557,
-        "alt": "Roedor cuyo cuerpo está cubierto de púas largas."
+        "id": 20389,
+        "alt": "Naturaleza, medio ambiente"
       }
     }
   },
@@ -201435,8 +201435,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Etapa de la vida entre la infancia y la adolescencia."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -201462,8 +201462,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Cuidado de los niños durante sus primeros años."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -201489,8 +201489,8 @@
       },
       "situacion": "lenguaje",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con los niños o con su edad."
+        "id": 3345,
+        "alt": "Hablar, conversar"
       }
     }
   },
@@ -201516,8 +201516,8 @@
       },
       "situacion": "comportamiento",
       "image": {
-        "id": 34557,
-        "alt": "Que parece propio de un niño, a veces por inmaduro."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -201543,8 +201543,8 @@
       },
       "situacion": "comportamiento",
       "image": {
-        "id": 34557,
-        "alt": "Actitud inocente o propia de la niñez."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -201570,8 +201570,8 @@
       },
       "situacion": "comportamiento",
       "image": {
-        "id": 34557,
-        "alt": "Acción o frase que parece propia de un niño."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -201597,8 +201597,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Mujer que ha dado a luz hace poco."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -201624,8 +201624,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con la recuperación de la madre tras el parto."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -201651,8 +201651,8 @@
       },
       "situacion": "seguridad",
       "image": {
-        "id": 34557,
-        "alt": "Puerta de salida con una barra que se abre al empujarla."
+        "id": 8687,
+        "alt": "Un cartel de salida de emergencia"
       }
     }
   },
@@ -201678,8 +201678,8 @@
       },
       "situacion": "seguridad",
       "image": {
-        "id": 34557,
-        "alt": "Puerta que impide que el fuego y el humo pasen entre habitaciones."
+        "id": 12260,
+        "alt": "Protección, seguridad"
       }
     }
   },
@@ -201705,8 +201705,8 @@
       },
       "situacion": "vivienda",
       "image": {
-        "id": 34557,
-        "alt": "Hoja que se cierra sobre una ventana para protegerla y dar privacidad."
+        "id": 2317,
+        "alt": "Una vivienda"
       }
     }
   },
@@ -201732,8 +201732,8 @@
       },
       "situacion": "tecnologia",
       "image": {
-        "id": 34557,
-        "alt": "Entrada del equipo donde conectas cables o aparatos."
+        "id": 15535,
+        "alt": "Puerto"
       }
     }
   },
@@ -201759,8 +201759,8 @@
       },
       "situacion": "tecnologia",
       "image": {
-        "id": 34557,
-        "alt": "Número que indica qué servicio recibe los datos de red."
+        "id": 15535,
+        "alt": "Puerto"
       }
     }
   },
@@ -201786,8 +201786,8 @@
       },
       "situacion": "lenguaje",
       "image": {
-        "id": 34557,
-        "alt": "Palabra o expresión propia del español de Puerto Rico."
+        "id": 3345,
+        "alt": "Hablar, conversar"
       }
     }
   },
@@ -201813,8 +201813,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 34557,
-        "alt": "Condición de ser una persona puertorriqueña."
+        "id": 8693,
+        "alt": "Sociedad"
       }
     }
   },
@@ -201867,8 +201867,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Lugar donde una persona realiza su trabajo."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -201894,8 +201894,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 34557,
-        "alt": "Deuda que alguien no piensa pagar."
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -201921,8 +201921,8 @@
       },
       "situacion": "legal",
       "image": {
-        "id": 34557,
-        "alt": "Engaño hecho para quitar dinero o causar un perjuicio."
+        "id": 11291,
+        "alt": "Un asunto legal"
       }
     }
   },
@@ -201948,8 +201948,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Persona que practica el boxeo."
+        "id": 9188,
+        "alt": "Boxeador"
       }
     }
   },
@@ -201975,8 +201975,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "En la antigua Roma, luchador que peleaba con los puños."
+        "id": 9188,
+        "alt": "Boxeador"
       }
     }
   },
@@ -202002,8 +202002,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con el boxeo."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202029,8 +202029,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Pelea o enfrentamiento entre personas o grupos."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202056,8 +202056,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Competencia entre grupos que quieren alcanzar lo mismo."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -202083,8 +202083,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Tendencia a buscar peleas o enfrentamientos."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202110,8 +202110,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Que lucha o se esfuerza por conseguir algo."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202137,8 +202137,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Opuesto o contrario a otra persona o idea."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -202164,8 +202164,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Luchar contra alguien o competir con otras personas."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202191,8 +202191,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Esforzarse mucho para conseguir algo."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -202218,8 +202218,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Insistir mucho para que algo ocurra o se acepte."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202245,8 +202245,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Que suele buscar peleas o enfrentamientos."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202272,8 +202272,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Esfuerzo para conseguir algo o superar a otros."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202300,8 +202300,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 34557,
-        "alt": "Cantidad de dinero que alguien ofrece en una subasta."
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -202327,8 +202327,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 34557,
-        "alt": "Persona que ofrece dinero en una subasta."
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -202354,8 +202354,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Borde inferior de una vela."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -202381,8 +202381,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Que crece o avanza con mucha fuerza."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -202408,8 +202408,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Hacer fuerza para avanzar o superar un obstáculo."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202435,8 +202435,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Tener dificultad para hablar o seguir con una tarea."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202462,8 +202462,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Hacer gestos antes de llorar o después de haber llorado."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202489,8 +202489,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Emitir un quejido por esfuerzo o dolor."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -202543,8 +202543,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Herramienta que corta los cascos de animales de carga."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -202570,8 +202570,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Ganas frecuentes de orinar o evacuar con dolor y dificultad."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -202597,8 +202597,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Ganas muy fuertes de reír o llorar."
+        "id": 17034,
+        "alt": "Impulso, promoción"
       }
     }
   },
@@ -202624,8 +202624,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Deseo intenso de conseguir algo."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -202651,8 +202651,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Intento o propósito de hacer algo."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202678,8 +202678,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Gallina joven criada para comer antes de poner huevos."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202705,8 +202705,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Cuidado al mantener algo limpio y ordenado."
+        "id": 6912,
+        "alt": "Aseo"
       }
     }
   },
@@ -202732,8 +202732,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Cuidado y atención al hacer algo."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -202759,8 +202759,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Limpio, ordenado y bien cuidado."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202786,8 +202786,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Hecho con cuidado y atención."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -202812,8 +202812,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Medida tradicional equivalente a la doceava parte de un pie."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -202864,8 +202864,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Golpe dado al apretar el dedo pulgar."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -202890,8 +202890,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Cantidad que se puede tomar con dos dedos."
+        "id": 8670,
+        "alt": "Pizca"
       }
     }
   },
@@ -202916,8 +202916,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Antigua medida de longitud equivalente a una pulgada."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -202942,8 +202942,8 @@
       },
       "situacion": "legal",
       "image": {
-        "id": 34557,
-        "alt": "Cárcel donde se retiene a alguien antes del juicio."
+        "id": 11291,
+        "alt": "Un asunto legal"
       }
     }
   },
@@ -202968,8 +202968,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Instrumento curvo que servía para extraer dientes."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -203020,8 +203020,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Infección que inflama uno o ambos pulmones."
+        "id": 35345,
+        "alt": "riesgo de infección"
       }
     }
   },
@@ -203046,8 +203046,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Parte blanda y carnosa que está dentro de una fruta."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -203072,8 +203072,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Fruta sin hueso que se tritura para hacer conservas."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -203098,8 +203098,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Restos de remolacha que quedan al extraer el azúcar."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -203124,8 +203124,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Parte blanda de la carne, sin huesos ni cartílago."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -203150,8 +203150,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Tejido blando dentro de un diente, con nervios y vasos sanguíneos."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -203176,8 +203176,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Parte blanda de la mano, cerca del dedo pulgar."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -203202,8 +203202,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Parte blanda de la zona trasera del casco de un caballo."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -203228,8 +203228,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Plataforma elevada donde se coloca quien da un sermón."
+        "id": 30891,
+        "alt": "Atril, púlpito"
       }
     }
   },
@@ -203254,8 +203254,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Movimiento que se nota al tocar una arteria."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -203280,8 +203280,8 @@
       },
       "situacion": "tecnologia",
       "image": {
-        "id": 34557,
-        "alt": "Botón que se presiona para activar un aparato."
+        "id": 27252,
+        "alt": "Pulsador, conmutador"
       }
     }
   },
@@ -203306,8 +203306,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Competencia para bajar el brazo de otra persona."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -203332,8 +203332,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Aparato que mide cuántas veces late el corazón en un minuto."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -203358,8 +203358,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Impulso interno que lleva a actuar para satisfacer una necesidad."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -203385,8 +203385,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Aparato que convierte un líquido en gotas muy finas."
+        "id": 38612,
+        "alt": "Mochila pulverizadora, pulverizador, fumigador"
       }
     }
   },
@@ -203411,8 +203411,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Convertir algo en polvo o partes muy pequeñas."
+        "id": 36849,
+        "alt": "Pulverizar"
       }
     }
   },
@@ -203437,8 +203437,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Destruir por completo una idea, un plan o un récord."
+        "id": 36849,
+        "alt": "Pulverizar"
       }
     }
   },
@@ -203463,8 +203463,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Extender un líquido en gotas tan finas que parecen polvo."
+        "id": 36849,
+        "alt": "Pulverizar"
       }
     }
   },
@@ -203489,8 +203489,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Cubierto de polvo o formado por partículas de polvo."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -203515,8 +203515,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Piedra volcánica muy ligera y llena de agujeros pequeños."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -203541,8 +203541,8 @@
       },
       "situacion": "seguridad",
       "image": {
-        "id": 34557,
-        "alt": "Golpe que se da al clavar un puñal u otra arma."
+        "id": 12260,
+        "alt": "Protección, seguridad"
       }
     }
   },
@@ -203567,8 +203567,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Herida que causa un golpe dado con un puñal."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -203593,8 +203593,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Pena muy grande que aparece de repente."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -203619,8 +203619,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Procedimiento médico que introduce una aguja en el cuerpo."
+        "id": 30722,
+        "alt": "Punción, punción lumbar"
       }
     }
   },
@@ -203645,8 +203645,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Deseo de cuidar el buen nombre y hacer bien las cosas."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -203671,8 +203671,8 @@
       },
       "situacion": "legal",
       "image": {
-        "id": 34557,
-        "alt": "Posibilidad legal de castigar una conducta."
+        "id": 11291,
+        "alt": "Un asunto legal"
       }
     }
   },
@@ -203697,8 +203697,8 @@
       },
       "situacion": "legal",
       "image": {
-        "id": 34557,
-        "alt": "Que merece un castigo según la ley."
+        "id": 11291,
+        "alt": "Un asunto legal"
       }
     }
   },
@@ -203723,8 +203723,8 @@
       },
       "situacion": "legal",
       "image": {
-        "id": 34557,
-        "alt": "Castigar a alguien por una falta o delito."
+        "id": 11291,
+        "alt": "Un asunto legal"
       }
     }
   },
@@ -203749,8 +203749,8 @@
       },
       "situacion": "legal",
       "image": {
-        "id": 34557,
-        "alt": "Que busca castigar una conducta."
+        "id": 11291,
+        "alt": "Un asunto legal"
       }
     }
   },
@@ -203775,8 +203775,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Movimiento cultural y estilo musical rebelde."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -203801,8 +203801,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con el movimiento punk."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -203827,8 +203827,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Persona que sigue el movimiento punk."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -203853,8 +203853,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Herida causada por un objeto con punta."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -203879,8 +203879,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Herida causada por el cuerno de un toro."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -203905,8 +203905,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Comentario indirecto que busca ofender a alguien."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -203931,8 +203931,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Golpe dado con la punta del pie."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -203957,8 +203957,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Forma de tocar notas de guitarra una por una."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -203983,8 +203983,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Estilo de pintura que forma imágenes con puntos de color."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -204009,8 +204009,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Amor propio exagerado por asuntos de poca importancia."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -204035,8 +204035,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Signo musical que alarga una nota la mitad de su duración."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -204061,8 +204061,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Cuidado excesivo por los detalles o las formalidades."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -204087,8 +204087,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Hecho o comentario que muestra cuidado excesivo por los detalles."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -204113,8 +204113,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Que cuida mucho los detalles, a veces demasiado."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -204139,8 +204139,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Que se ofende o molesta con facilidad."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -204165,8 +204165,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Que se preocupa demasiado por su honor o reputación."
+        "id": 7024,
+        "alt": "Una palabra del diccionario"
       }
     }
   },
@@ -204191,8 +204191,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Zona de la vista que una persona no alcanza a ver."
+        "id": 2385,
+        "alt": "Un espejo"
       }
     }
   },
@@ -204217,8 +204217,8 @@
       },
       "situacion": "seguridad",
       "image": {
-        "id": 34557,
-        "alt": "Zona alrededor de un vehículo que el conductor no ve."
+        "id": 12260,
+        "alt": "Protección, seguridad"
       }
     }
   },
@@ -204269,8 +204269,8 @@
       },
       "situacion": "vivienda",
       "image": {
-        "id": 34557,
-        "alt": "Lugar donde se puede obtener agua, como un grifo público."
+        "id": 37034,
+        "alt": "Una fuente de agua en un parque"
       }
     }
   },
@@ -204295,8 +204295,8 @@
       },
       "situacion": "seguridad",
       "image": {
-        "id": 34557,
-        "alt": "Lugar donde revisan personas y objetos antes de entrar."
+        "id": 31088,
+        "alt": "Un escáner de seguridad"
       }
     }
   },
@@ -204321,8 +204321,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Lugar donde atienden lesiones y malestares urgentes."
+        "id": 5930,
+        "alt": "botiquín"
       }
     }
   },
@@ -204347,8 +204347,8 @@
       },
       "situacion": "tramites",
       "image": {
-        "id": 34557,
-        "alt": "Lugar donde se retira un pedido o paquete."
+        "id": 3086,
+        "alt": "Una oficina de correos"
       }
     }
   },
@@ -204373,8 +204373,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Lugar u objeto que ayuda a orientarse o encontrar otro sitio."
+        "id": 31388,
+        "alt": "Una torre de reloj destacando sobre un pueblo"
       }
     }
   },
@@ -204399,8 +204399,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 34557,
-        "alt": "Dato o regla que permite comparar un resultado."
+        "id": 11457,
+        "alt": "Trabajo y empleo"
       }
     }
   },
@@ -204425,8 +204425,8 @@
       },
       "situacion": "seguridad",
       "image": {
-        "id": 34557,
-        "alt": "Lugar desde donde se observa y vigila una zona."
+        "id": 6232,
+        "alt": "Una torre alta"
       }
     }
   },
@@ -204451,8 +204451,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Lugar acordado para reunirse con otras personas."
+        "id": 34000,
+        "alt": "Cuatro personas señalan con flechas hacia un punto rojo central"
       }
     }
   },
@@ -204477,8 +204477,8 @@
       },
       "situacion": "seguridad",
       "image": {
-        "id": 34557,
-        "alt": "Lugar donde las personas se reúnen tras una evacuación."
+        "id": 12260,
+        "alt": "Protección, seguridad"
       }
     }
   },
@@ -204503,8 +204503,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Herida causada por algo que pincha la piel."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -204529,8 +204529,8 @@
       },
       "situacion": "seguridad",
       "image": {
-        "id": 34557,
-        "alt": "Que termina en punta y puede pinchar o herir."
+        "id": 38746,
+        "alt": "Punzante, pinchazo"
       }
     }
   },
@@ -204555,8 +204555,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Que causa un dolor agudo y breve."
+        "id": 38746,
+        "alt": "Punzante, pinchazo"
       }
     }
   },
@@ -204607,8 +204607,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Herir la piel con un objeto puntiagudo."
+        "id": 39069,
+        "alt": "Pinchar"
       }
     }
   },
@@ -204633,8 +204633,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Ofender a alguien con palabras para hacerle daño."
+        "id": 39428,
+        "alt": "Cortar, herir"
       }
     }
   },
@@ -204659,8 +204659,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Dicho del dolor: volver de forma aguda por momentos."
+        "id": 4949,
+        "alt": "Picar con punzón, picar"
       }
     }
   },
@@ -204685,8 +204685,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Hacer sentir dolor o tristeza por dentro."
+        "id": 4949,
+        "alt": "Picar con punzón, picar"
       }
     }
   },
@@ -204711,8 +204711,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con la pupila del ojo."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -204737,8 +204737,8 @@
       },
       "situacion": "legal",
       "image": {
-        "id": 34557,
-        "alt": "Relacionado con un pupilo o menor bajo tutela."
+        "id": 11291,
+        "alt": "Un asunto legal"
       }
     }
   },
@@ -204763,8 +204763,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Que tiene pupas o lesiones en la piel."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -204789,8 +204789,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Falta de mezcla con otras sustancias."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -204841,8 +204841,8 @@
       },
       "situacion": "vivienda",
       "image": {
-        "id": 34557,
-        "alt": "Válvula o pieza que deja salir aire de un aparato."
+        "id": 2317,
+        "alt": "Una vivienda"
       }
     }
   },
@@ -204867,8 +204867,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Medicamento que ayuda a evacuar el intestino."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -204894,8 +204894,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Dicho de un medicamento: ayuda a evacuar el intestino."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -204920,8 +204920,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Que se relaciona con la purina o sus derivados."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -204946,8 +204946,8 @@
       },
       "situacion": "vivienda",
       "image": {
-        "id": 34557,
-        "alt": "Aparato que quita impurezas del agua o del aire."
+        "id": 2317,
+        "alt": "Una vivienda"
       }
     }
   },
@@ -204972,8 +204972,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Que elimina impurezas de una sustancia."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -204998,8 +204998,8 @@
       },
       "situacion": "tecnologia",
       "image": {
-        "id": 34557,
-        "alt": "Limpiar algo para quitar sus impurezas."
+        "id": 3351,
+        "alt": "Limpiar"
       }
     }
   },
@@ -205024,8 +205024,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Quitar lo que se considera malo de una persona o idea."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -205050,8 +205050,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Líquido con orina, agua y estiércol que puede usarse como abono."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -205076,8 +205076,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Sustancia química que forma parte del ADN y el ARN."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -205102,8 +205102,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Rechazo de palabras nuevas para conservar un idioma."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -205128,8 +205128,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Estilo artístico que usa formas simples y claras."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -205154,8 +205154,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Forma estricta del protestantismo surgida en Inglaterra."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -205180,8 +205180,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Perteneciente al puritanismo o a sus seguidores."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -205206,8 +205206,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Seguidor del puritanismo inglés de los siglos XVI y XVII."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -205235,8 +205235,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Color oscuro entre el rojo y el violeta."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -205261,8 +205261,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Tinte antiguo extraído de ciertos caracoles marinos."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -205287,8 +205287,8 @@
       },
       "situacion": "conocimiento",
       "image": {
-        "id": 34557,
-        "alt": "Dignidad o cargo de cardenal en la Iglesia católica."
+        "id": 2450,
+        "alt": "Información y conocimiento"
       }
     }
   },
@@ -205313,8 +205313,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Trastorno que causa manchas bajo la piel por sangrado."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -205365,8 +205365,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 34557,
-        "alt": "Polvo metálico brillante que se usa para decorar pinturas."
+        "id": 36437,
+        "alt": "Purpurina"
       }
     }
   },
@@ -205417,8 +205417,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 34557,
-        "alt": "Que contiene pus."
+        "id": 2467,
+        "alt": "Atención médica"
       }
     }
   },
@@ -205654,8 +205654,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -206646,8 +206646,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 7024,
-        "alt": "Lesión causada por calor, electricidad, químicos o radiación."
+        "id": 10266,
+        "alt": "Una quemadura en la piel"
       }
     }
   },
@@ -207096,8 +207096,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -207311,8 +207311,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -207337,8 +207337,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -207441,8 +207441,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -207467,8 +207467,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -208700,8 +208700,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -214034,8 +214034,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "translation": {
         "en": "rand"
@@ -216529,8 +216529,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -216575,8 +216575,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -216621,8 +216621,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -217404,8 +217404,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -217565,8 +217565,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -217588,8 +217588,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -218531,8 +218531,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -218853,8 +218853,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -219060,8 +219060,8 @@
       },
       "situacion": "salud",
       "image": {
-        "id": 2450,
-        "alt": "Recaída"
+        "id": 15990,
+        "alt": "Crisis, crisis económica"
       }
     }
   },
@@ -220256,8 +220256,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -220857,8 +220857,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 2450,
-        "alt": "Recibo"
+        "id": 9184,
+        "alt": "recibo"
       }
     }
   },
@@ -220880,8 +220880,8 @@
       },
       "situacion": "trabajo",
       "image": {
-        "id": 2450,
-        "alt": "Reciclaje"
+        "id": 8205,
+        "alt": "Contenedores de distintos colores para papel, vidrio y plástico"
       }
     }
   },
@@ -221455,8 +221455,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -221754,8 +221754,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -223097,8 +223097,8 @@
       },
       "situacion": "vida-diaria",
       "image": {
-        "id": 7024,
-        "alt": "Recurrir"
+        "id": 19553,
+        "alt": "revisar una decisión"
       }
     }
   },
@@ -223743,8 +223743,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -223858,8 +223858,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -223881,8 +223881,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -223904,8 +223904,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -223927,8 +223927,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -223996,8 +223996,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -224902,8 +224902,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -224926,8 +224926,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -224950,8 +224950,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -225351,8 +225351,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -225443,8 +225443,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -225750,8 +225750,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "translation": {
         "en": "refinancing"
@@ -228259,8 +228259,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -230547,8 +230547,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -233104,8 +233104,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -233288,8 +233288,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -233702,8 +233702,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -233886,8 +233886,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -233955,8 +233955,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -236371,8 +236371,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -236394,8 +236394,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -236417,8 +236417,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -236440,8 +236440,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -236716,8 +236716,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -237315,8 +237315,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -237384,8 +237384,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -238421,8 +238421,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -239029,8 +239029,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -239052,8 +239052,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -239078,8 +239078,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -239101,8 +239101,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -239170,8 +239170,8 @@
       },
       "situacion": "finanzas",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       }
     }
   },
@@ -241550,8 +241550,8 @@
         "glorieta"
       ],
       "image": {
-        "id": 7024,
-        "alt": "Un coche recorre un cruce circular."
+        "id": 7234,
+        "alt": "Un cruce circular con coches dando la vuelta"
       },
       "example": {
         "word": "rotonda",
@@ -242458,8 +242458,8 @@
       },
       "situacion": "sociedad",
       "image": {
-        "id": 7024,
-        "alt": "Una palabra del diccionario"
+        "id": 19553,
+        "alt": "Una persona revisa una lista de productos."
       }
     }
   },
@@ -244433,8 +244433,8 @@
         "unidad monetaria rusa"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "rublo",
@@ -245447,8 +245447,8 @@
         "moneda india"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "rupia",
@@ -245689,8 +245689,8 @@
       },
       "word": "S.A.",
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "situacion": "finanzas"
     }
@@ -246480,8 +246480,8 @@
         "Sacaperras"
       ],
       "image": {
-        "id": 4630,
-        "alt": "Dinero y cuentas"
+        "id": 8506,
+        "alt": "Billetes de dinero"
       },
       "example": {
         "word": "sacacuartos",

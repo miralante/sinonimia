@@ -395,15 +395,24 @@ mal:
 - **Un id genérico del proyecto nunca es una coincidencia de biblioteca.** Los
   genéricos por categoría son pictogramas reales de ARASAAC, y algunos son
   además la coincidencia exacta de una palabra del diccionario: 12260 es el
-  genérico de `seguridad` y ARASAAC también lo devuelve para "protección";
-  4630 es el de `finanzas` y también el de "dinero". Aceptar ese id como
-  biblioteca no da el pictograma de la palabra, da el genérico de otra
-  categoría. `fix-generic-images.js` descarta esos ids antes de decidir.
+  genérico de `seguridad` y ARASAAC también lo devuelve para "protección".
+  Aceptar ese id como biblioteca no da el pictograma de la palabra, da el
+  genérico de otra categoría. `fix-generic-images.js` descarta esos ids antes de
+  decidir.
 - **Un genérico nunca sustituye a un pictograma real.** La pasada solo
   mejora: una entrada que ya tiene una imagen que no es genérica se queda
   con ella. El índice generado va un paso por detrás de los shards, así que
   la fase de escritura comprueba lo que el shard tiene de verdad antes de
   escribir.
+- **Una imagen de relleno no es una imagen.** 34557 (la figura de persona de
+  ARASAAC) se escribió como relleno en las correcciones editoriales, así que
+  cientos de entradas sobre incendios, contratos o medicinas mostraban una
+  persona, con un texto alternativo que describía la palabra y no el dibujo.
+  Esos ids están en `PLACEHOLDER_IDS`
+  (`scripts/content/pictogram-fallbacks.js`) y la entrada se vuelve a decidir
+  como si no tuviera imagen: biblioteca, luego categoría, luego genérico por
+  defecto. Un id de relleno tampoco se acepta nunca como coincidencia de
+  biblioteca.
 
 No dejar una palabra abstracta con una imagen elegida por casualidad.
 
@@ -414,7 +423,7 @@ Los genéricos por categoría son estos:
 | `tramites` | 21802 | documentos para hacer un trámite | documents for a procedure |
 | `salud` | 2467 | atención médica | medical care |
 | `vida-diaria` | 7024 | una palabra del diccionario | a dictionary word |
-| `finanzas` | 4630 | dinero y cuentas | money and accounts |
+| `finanzas` | 8506 | billetes de dinero | banknotes |
 | `vivienda` | 2317 | una vivienda | a home |
 | `trabajo` | 11457 | trabajo y empleo | work and employment |
 | `legal` | 11291 | un asunto legal | a legal matter |

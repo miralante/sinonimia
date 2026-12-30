@@ -40,6 +40,32 @@ function genericFallback(lang) {
   return withLang(GENERIC_DEFAULT, lang);
 }
 
+// The ids that are NOT a picture of their own: they stand for "this entry
+// has no picture yet".
+//
+//   - fillers: 34557 is ARASAAC's "persona". The editorial corrections
+//     wrote it as a placeholder, so hundreds of entries about fires,
+//     contracts or medicines showed a human figure whose alt text
+//     described the word instead of the picture.
+//   - superseded: 4630 was the generic of "finanzas" until that category
+//     changed its pictogram. The entries still showing it have to be
+//     decided again against the new one.
+//
+// An entry showing one of them is decided as if it had no picture at all:
+// the rule above applies to it, and the picture it shows today is never a
+// reason to keep it.
+const PLACEHOLDER_IDS = new Map([
+  [34557, "filler: la figura de persona usada de relleno"],
+  [4630, "superseded: el generico antiguo de finanzas"],
+]);
+
+// The same test for a placeholder: the id can arrive as a number or as the
+// string the shards write it as.
+function isPlaceholderImage(imageId) {
+  if (imageId === null || imageId === undefined) return false;
+  return PLACEHOLDER_IDS.has(Number(imageId));
+}
+
 function withLang(def, lang) {
   if (!def) return null;
   const alt = lang === "en" ? def.altEn || def.alt : def.alt;
@@ -69,9 +95,11 @@ module.exports = {
   CATEGORY_DEFAULTS,
   ALIASES,
   GENERIC_DEFAULT,
+  PLACEHOLDER_IDS,
   canonicalCategory,
   categoryFallback,
   genericFallback,
   genericIds,
   isGenericImage,
+  isPlaceholderImage,
 };

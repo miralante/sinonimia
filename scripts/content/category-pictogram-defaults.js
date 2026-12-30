@@ -22,7 +22,7 @@ module.exports = {
   tramites: { id: 21802, alt: "Documentos para hacer un trámite", altEn: "Documents for a procedure" },
   salud: { id: 2467, alt: "Atención médica", altEn: "Medical care" },
   "vida-diaria": { id: 7024, alt: "Una palabra del diccionario", altEn: "A dictionary word" },
-  finanzas: { id: 4630, alt: "Dinero y cuentas", altEn: "Money and accounts" },
+  finanzas: { id: 8506, alt: "Billetes de dinero", altEn: "Banknotes" },
   vivienda: { id: 2317, alt: "Una vivienda", altEn: "A home" },
   trabajo: { id: 11457, alt: "Trabajo y empleo", altEn: "Work and employment" },
   legal: { id: 11291, alt: "Un asunto legal", altEn: "A legal matter" },

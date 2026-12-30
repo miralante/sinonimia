@@ -2293,8 +2293,8 @@
             "activo amortizable"
           ],
           "image": {
-            "id": 4630,
-            "alt": "Dinero y cuentas"
+            "id": 8506,
+            "alt": "Billetes de dinero"
           },
           "example": {
             "word": "amortizable",
@@ -2490,8 +2490,8 @@
             "renta periódica"
           ],
           "image": {
-            "id": 4630,
-            "alt": "Dinero y cuentas"
+            "id": 8506,
+            "alt": "Billetes de dinero"
           },
           "example": {
             "word": "anualidad",
@@ -3995,8 +3995,8 @@
             "secadero"
           ],
           "image": {
-            "id": 4630,
-            "alt": "Dinero y cuentas"
+            "id": 8506,
+            "alt": "Billetes de dinero"
           },
           "example": {
             "word": "sequero",
@@ -39646,8 +39646,8 @@
             "despilfarrar"
           ],
           "image": {
-            "id": 4630,
-            "alt": "Dinero y cuentas"
+            "id": 8506,
+            "alt": "Billetes de dinero"
           },
           "example": {
             "word": "malbaratar",
@@ -159617,8 +159617,8 @@
             "market cap"
           ],
           "image": {
-            "id": 4630,
-            "alt": "Money and accounts"
+            "id": 8506,
+            "alt": "Banknotes"
           },
           "example": {
             "word": "capitalization",
@@ -159751,8 +159751,8 @@
             "interest-free period"
           ],
           "image": {
-            "id": 4630,
-            "alt": "Money and accounts"
+            "id": 8506,
+            "alt": "Banknotes"
           },
           "example": {
             "word": "grace period",
@@ -159838,8 +159838,8 @@
             "debt recovery agent"
           ],
           "image": {
-            "id": 4630,
-            "alt": "Money and accounts"
+            "id": 8506,
+            "alt": "Banknotes"
           },
           "example": {
             "word": "collector",
@@ -160143,8 +160143,8 @@
             "tradable asset"
           ],
           "image": {
-            "id": 4630,
-            "alt": "Money and accounts"
+            "id": 8506,
+            "alt": "Banknotes"
           },
           "example": {
             "word": "security",
@@ -165994,8 +165994,8 @@
             "lasting impact"
           ],
           "image": {
-            "id": 4630,
-            "alt": "Money and accounts"
+            "id": 8506,
+            "alt": "Banknotes"
           },
           "example": {
             "word": "Legacy",
@@ -166562,8 +166562,8 @@
             "shoddiness"
           ],
           "image": {
-            "id": 4630,
-            "alt": "Money and accounts"
+            "id": 8506,
+            "alt": "Banknotes"
           },
           "example": {
             "word": "Cheapness",
@@ -168537,8 +168537,8 @@
             "more furry"
           ],
           "image": {
-            "id": 4630,
-            "alt": "Money and accounts"
+            "id": 8506,
+            "alt": "Banknotes"
           },
           "example": {
             "word": "furrier",
@@ -171878,8 +171878,8 @@
             "tax rules"
           ],
           "image": {
-            "id": 4630,
-            "alt": "Money and accounts"
+            "id": 8506,
+            "alt": "Banknotes"
           },
           "example": {
             "word": "Taxation",
@@ -187536,8 +187536,8 @@
             ],
             "word": "grace period",
             "image": {
-              "id": 4630,
-              "alt": "Money and accounts"
+              "id": 8506,
+              "alt": "Banknotes"
             },
             "example": {
               "word": "grace period",
@@ -191705,8 +191705,8 @@
             },
             "situacion": "vida-diaria",
             "image": {
-              "id": 34557,
-              "alt": "To forgive someone for a mistake or offence."
+              "id": 38361,
+              "alt": "Sorry, forgive, I'm sorry!"
             }
           },
           "unset": []
@@ -244440,8 +244440,8 @@
             },
             "situacion": "finanzas",
             "image": {
-              "id": 4630,
-              "alt": "Money and accounts"
+              "id": 8506,
+              "alt": "Banknotes"
             }
           },
           "unset": []
@@ -245827,8 +245827,8 @@
             ],
             "situacion": "vida-diaria",
             "image": {
-              "id": 34557,
-              "alt": "Worthy of respect or admiration."
+              "id": 7024,
+              "alt": "A dictionary word"
             }
           },
           "unset": []
@@ -246199,8 +246199,8 @@
             ],
             "situacion": "vida-diaria",
             "image": {
-              "id": 34557,
-              "alt": "To annoy someone so much that they feel very frustrated."
+              "id": 28459,
+              "alt": "Bug, bother, annoy"
             }
           },
           "unset": []
@@ -247051,8 +247051,8 @@
           "set": {
             "definition": "Behaviour meant to attract attention or show off.",
             "image": {
-              "alt": "Behaviour meant to attract attention or show off.",
-              "id": 34557
+              "id": 7024,
+              "alt": "A dictionary word"
             },
             "word": "exhibitionism",
             "synonyms": [
@@ -248469,8 +248469,8 @@
           "set": {
             "definition": "Belief or behaviour that keeps outsiders from joining a group.",
             "image": {
-              "alt": "Belief or behaviour that keeps outsiders from joining a group.",
-              "id": 34557
+              "id": 7024,
+              "alt": "A dictionary word"
             },
             "word": "Exclusivism",
             "synonyms": [
@@ -249300,8 +249300,8 @@
               "text": "Nothing can justify someone’s behaviour."
             },
             "image": {
-              "alt": "To give reasons that defend someone’s behaviour.",
-              "id": 34557
+              "id": 7024,
+              "alt": "A dictionary word"
             },
             "word": "Excuse",
             "situacion": "vida-diaria"
@@ -250618,8 +250618,8 @@
           "set": {
             "definition": "Sexual behaviour where someone shows private body parts to strangers.",
             "image": {
-              "alt": "Sexual behaviour where someone shows private body parts to strangers.",
-              "id": 34557
+              "id": 2467,
+              "alt": "Medical care"
             },
             "word": "Exhibitionism",
             "synonyms": [
@@ -251830,8 +251830,8 @@
             ],
             "situacion": "knowledge",
             "image": {
-              "id": 34557,
-              "alt": "Intended for a small group with special knowledge."
+              "id": 22637,
+              "alt": "A lock over a screen"
             }
           },
           "unset": []

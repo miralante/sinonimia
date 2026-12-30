@@ -159,6 +159,23 @@ function buildAltMap(lang, entries) {
   return map;
 }
 
+// The alt map of a language, read once. The English pass needs the Spanish
+// one too: when the alt of a picture is the same string in both languages,
+// the English alt is the Spanish one carried over, and the English keywords
+// of the picture are the honest alt.
+const altMaps = new Map();
+function altMapOf(lang) {
+  if (!altMaps.has(lang)) {
+    const entries = readIndex(lang);
+    const alts = readAlts(lang);
+    entries.forEach((entry) => {
+      entry.alt = alts.get(entry.id);
+    });
+    altMaps.set(lang, buildAltMap(lang, entries));
+  }
+  return altMaps.get(lang);
+}
+
 // --- the pictogram banks ----------------------------------------------------
 
 let openSymbolsToken = null;
@@ -413,12 +430,16 @@ function applyImagesToDecisions(rows) {
       const image = effective.get(entry.id);
       if (image !== undefined && image !== null) entry.imageId = image;
     });
-    const altByImage = buildAltMap(lang, entries);
+    const altByImage = altMapOf(lang);
+    const spanishAlts = lang === "en" ? altMapOf("es") : null;
     const useCount = new Map();
     entries.forEach((entry) => useCount.set(entry.imageId, (useCount.get(entry.imageId) || 0) + 1));
 
     const genericIds = fallbacks.genericIds();
-    const targets = entries.filter((entry) => genericIds.has(entry.imageId));
+    // A target is an entry that shows a generic picture or a placeholder:
+    // the filler the corrections wrote when they had nothing, or a generic
+    // the category has already replaced. Both have to be decided again.
+    const targets = entries.filter((entry) => genericIds.has(entry.imageId) || fallbacks.isPlaceholderImage(entry.imageId));
     const pending = targets.filter((entry) => {
       if (retry) return true;
       const row = done.get(lang + "|" + entry.id);
@@ -449,7 +470,7 @@ function applyImagesToDecisions(rows) {
         const decisions = [];
         for (let j = 0; j < batch.length; j += CONCURRENCY) {
           const chunk = batch.slice(j, j + CONCURRENCY);
-          const results = await Promise.all(chunk.map((entry) => decide(entry, lang, altByImage, useCount, cache)));
+          const results = await Promise.all(chunk.map((entry) => decide(entry, lang, altByImage, useCount, cache, spanishAlts)));
           results.forEach((result, k) => decisions.push({ entry: chunk[k], result }));
         }
         decisions.forEach(({ entry, result }) => {
@@ -578,13 +599,17 @@ function applyImagesToDecisions(rows) {
 // A generic never replaces a real pictogram: the pass improves a picture, it
 // never takes one away. `previousIds` are the pictograms the entry shows
 // today and `newImageId` the one the pass decided.
+//
+// A placeholder is not a real pictogram: it is the filler the editorial
+// corrections wrote when they had nothing, so the generic may replace it.
 function wouldLosePicture(previousIds, newImageId) {
   if (!fallbacks.isGenericImage(newImageId)) return false;
-  return (previousIds || []).some((id) => id !== null && id !== undefined && !fallbacks.isGenericImage(id));
+  return (previousIds || []).some((id) => id !== null && id !== undefined &&
+    !fallbacks.isGenericImage(id) && !fallbacks.isPlaceholderImage(id));
 }
 
 // The three steps of the order, for one entry.
-async function decide(entry, lang, altByImage, useCount, cache) {
+async function decide(entry, lang, altByImage, useCount, cache, spanishAlts) {
   const terms = [entry.word, ...(entry.synonyms || []).slice(0, 2)].filter(Boolean);
   let openSymbolsHit = null;
 
@@ -613,8 +638,13 @@ async function decide(entry, lang, altByImage, useCount, cache) {
     // one of them is not a picture of the word, it is a generic wearing the
     // clothes of one, and the entry ends up showing the generic of another
     // category.
+    //
+    // A placeholder id is not a picture either: it is the filler the
+    // corrections wrote when they had nothing, or a generic the category
+    // has already replaced. It is never assigned to an entry.
     const usable = candidates.filter(
-      (c) => !fallbacks.isGenericImage(c.id) && c.keywords.some((kw) => normalize(kw) === normTerm)
+      (c) => !fallbacks.isGenericImage(c.id) && !fallbacks.isPlaceholderImage(c.id) &&
+        c.keywords.some((kw) => normalize(kw) === normTerm)
     );
     if (usable.length) {
       // The least-used picture wins, so the dictionary does not pile every
@@ -624,7 +654,12 @@ async function decide(entry, lang, altByImage, useCount, cache) {
       if (!downloaded) {
         return { status: "error", error: "could not download pictogram " + best.id, imageId: entry.imageId, alt: entry.alt };
       }
-      const alt = altByImage.get(best.id) || buildAlt(best.keywords) || entry.alt;
+      // The alt of the picture in this language, unless it is the Spanish
+      // one carried over: then the keywords of the picture in this language
+      // are the honest alt.
+      let alt = altByImage.get(best.id) || null;
+      if (alt && spanishAlts && spanishAlts.get(best.id) === alt) alt = null;
+      alt = alt || buildAlt(best.keywords) || entry.alt;
       return { status: "library", imageId: best.id, alt: alt, term: term };
     }
     // OpenSymbols is the cross-check for the other banks: its candidates go

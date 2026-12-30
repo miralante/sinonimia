@@ -433,14 +433,22 @@ out wrong:
 - **A generic id is never a library hit.** The category generics are real
   ARASAAC pictograms, and some of them are also the exact match for a word of
   the dictionary: 12260 is the `seguridad` generic and ARASAAC also returns
-  it for "protection"; 4630 is the `finanzas` one and also the match for
-  "money". Accepting that id as a library hit does not give the word's own
-  picture, it gives the generic of another category, so
+  it for "protection". Accepting that id as a library hit does not give the
+  word's own picture, it gives the generic of another category, so
   `fix-generic-images.js` drops those ids before it decides.
 - **A generic never replaces a real pictogram.** The pass only improves: an
   entry that already has a picture that is not a generic keeps it. The
   generated index is one step behind the shards, so the write phase checks
   what the shard really holds before it writes.
+- **A filler picture is not a picture.** 34557 (ARASAAC's "person" figure) was
+  written as a filler in the editorial corrections, so hundreds of entries
+  about fires, contracts or medicines showed a person, with an alt text that
+  described the word instead of the drawing. Those ids live in
+  `PLACEHOLDER_IDS`
+  ([`scripts/content/pictogram-fallbacks.js`](../../scripts/content/pictogram-fallbacks.js)),
+  and the entry is decided again as if it had no picture at all: library,
+  then category, then the default generic. A filler id is never accepted as a
+  library hit either.
 
 The category generics are these:
 
@@ -449,7 +457,7 @@ The category generics are these:
 | `tramites` | 21802 | documentos para hacer un trámite | documents for a procedure |
 | `salud` | 2467 | atención médica | medical care |
 | `vida-diaria` | 7024 | una palabra del diccionario | a dictionary word |
-| `finanzas` | 4630 | dinero y cuentas | money and accounts |
+| `finanzas` | 8506 | billetes de dinero | banknotes |
 | `vivienda` | 2317 | una vivienda | a home |
 | `trabajo` | 11457 | trabajo y empleo | work and employment |
 | `legal` | 11291 | un asunto legal | a legal matter |

@@ -234,7 +234,9 @@ function writeOverrides(options) {
     decided.forEach((row, id) => {
       const shown = images.get(id);
       if (shown === undefined || shown === null) return;
-      if (!genericIds.has(Number(shown)) && genericIds.has(Number(row.imageId))) keepReal.add(id);
+      // A placeholder is not a real picture: the entry may lose it.
+      const shownIsReal = !genericIds.has(Number(shown)) && !fallbacks.isPlaceholderImage(shown);
+      if (shownIsReal && genericIds.has(Number(row.imageId))) keepReal.add(id);
     });
     keepRealByLang.set(lang, keepReal);
 
