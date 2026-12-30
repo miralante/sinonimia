@@ -938,11 +938,7 @@
   // One notice for the whole app. Each view puts it, empty, where the person is
   // looking. The text comes a moment later, because a screen reader only
   // announces a change in a live region that was already on the page.
-  var achievementNotice = document.createElement("p");
-  achievementNotice.id = "achievement-notice";
-  achievementNotice.className = "achievement-notice";
-  achievementNotice.setAttribute("role", "status");
-  achievementNotice.setAttribute("aria-live", "polite");
+  var achievementNotice = document.getElementById("achievement-notice");
   var noticeTimer = 0;
 
   function placeAchievementNotice(view) {
