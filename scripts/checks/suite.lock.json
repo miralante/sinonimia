@@ -23,7 +23,7 @@
     ".github/workflows/validate.yml": {
       "type": "copy",
       "from": "doc/templates/.github/workflows/validate.yml",
-      "id": "7e4fba90383acc92b58f5627870814b24185624b"
+      "id": "6cbdac1834c262b55230e93ab558a7afa028e077"
     },
     ".node-version": {
       "type": "copy",
@@ -46,11 +46,11 @@
     "CI-CD.md": {
       "type": "copy",
       "from": "CI-CD.md",
-      "id": "01c271cc047df4562079fd3720ee36c4052d7aa5"
+      "id": "93ba7c9d875cb8357343602e2f093c931a2a58d6"
     },
     "CLAUDE.md": {
       "type": "reviewed",
-      "id": "658efad0f98d2ba0d9c59b37f434b6cde3ec69f5"
+      "id": "c3e89522456df0e035b9eb518d9c0b41833b22aa"
     },
     "CODE_OF_CONDUCT.es.md": {
       "type": "copy",
@@ -104,12 +104,12 @@
     "assets/css/suite-base.css": {
       "type": "copy",
       "from": "doc/templates/assets/css/suite-base.css",
-      "id": "1faf7e1ca2925cd52338b49f79410a0ee8e76a76"
+      "id": "7ddce67b8ea955e858b3f67f66a3262cb1c97ff1"
     },
     "assets/js/achievements-engine.js": {
       "type": "copy",
       "from": "scripts/suite/achievements-engine.js",
-      "id": "f0f204475f25cc7683a153b0f7fdc82dfda9821d"
+      "id": "e5605f52b66b8edb35a0d293cf423676d70478e5"
     },
     "assets/js/feedback.js#buttons": {
       "type": "copy",
@@ -158,7 +158,7 @@
     "doc/en/accessibility.md": {
       "type": "copy",
       "from": "doc/en/accessibility.md",
-      "id": "e27251c65742fee2b34a712916d56cf89d06c2bf"
+      "id": "4f421738091f106115c48ea486fef0320c412495"
     },
     "doc/en/design.md#design": {
       "type": "copy",
@@ -187,7 +187,7 @@
     "doc/es/accesibilidad.md": {
       "type": "copy",
       "from": "doc/es/accesibilidad.md",
-      "id": "faccd4e4cba4d0f6104cb2456f2059285473093c"
+      "id": "6c00dbffe7181d848f58f328c7b5b7db509d95a5"
     },
     "doc/es/diseno.md#design": {
       "type": "copy",
@@ -298,6 +298,11 @@
       "from": "scripts/suite/check-i18n.js",
       "id": "1e25df574f090ec8418bcc43cd16f8838f3999e4"
     },
+    "scripts/checks/publish-turn.js": {
+      "type": "copy",
+      "from": "scripts/suite/publish-turn.js",
+      "id": "835d6be2352e9a4946b08c61044dfd424f0dad95"
+    },
     "scripts/checks/run-checks.js": {
       "type": "copy",
       "from": "scripts/suite/run-checks.js",
@@ -321,7 +326,12 @@
     "scripts/checks/validate.js": {
       "type": "copy",
       "from": "scripts/suite/validate.js",
-      "id": "97002f4e83e8cef063c1d25520b6ac3a0a4421c9"
+      "id": "aa5f4482ed6eb50269d5751eb2688864d97d3353"
+    },
+    "scripts/checks/worktree-guard.js": {
+      "type": "copy",
+      "from": "scripts/suite/worktree-guard.js",
+      "id": "a91e881bcf03d058ae1efddbf779c030b60ab77e"
     },
     "scripts/dev/serve.js": {
       "type": "copy",
