@@ -30,10 +30,13 @@
   {
     "entry": "adulterar",
     "add": [
-      "falsear"
+      "falsear",
+      "Trucar",
+      "Aguar",
+      "Bastardear"
     ],
     "source": "https://dle.rae.es/adulterar",
-    "note": "The DLE lists falsear for the sense of fraudulently altering a substance or the nature of something."
+    "note": "The DLE lists falsear for the sense of fraudulently altering a substance or the nature of something. En la acepción de alterar la composición o calidad de algo."
   },
   {
     "entry": "insertar",
@@ -172,7 +175,10 @@
       "increpar",
       "reprochar",
       "enjabonar",
-      "Apercibir"
+      "Apercibir",
+      "Advertir",
+      "Recriminar",
+      "Reñir"
     ],
     "source": "https://dle.rae.es/amonestar",
     "note": "The DLE lists regañar for the sense of warning or reprimanding someone. Llamar la atención expresa el sentido de advertir o reprender que recoge la ficha. These are verbal acts of admonishing or reprimanding, matching the conduct-correction sense. MCR synset 00824767-v."
@@ -212,7 +218,8 @@
   {
     "entry": "aglomerar",
     "add": [
-      "reunir"
+      "reunir",
+      "Amontonar"
     ],
     "source": "https://dle.rae.es/aglomerar",
     "note": "El DLE incluye reunir entre los sinónimos de aglomerar en el sentido de juntar o amontonar cosas o personas."
@@ -238,7 +245,8 @@
     "entry": "adherir",
     "add": [
       "unirse",
-      "pegarse"
+      "pegarse",
+      "Acoplar"
     ],
     "source": "https://dle.rae.es/adherir",
     "note": "El DLE da unirse como sinónimo de adherirse en el sentido de sumarse o manifestar apoyo, que la ficha incluye al hablar de apoyar una idea. En el sentido pronominal de una cosa que se pega a otra, adherirse equivale a pegarse."
@@ -485,10 +493,11 @@
       "rehusar",
       "vetar",
       "vedar",
-      "descartar"
+      "descartar",
+      "Desestimar"
     ],
     "source": "https://dle.rae.es/denegar",
-    "note": "El DLE enumera estas voces entre los sinónimos y afines de denegar en la acepción de no conceder lo solicitado, que coincide con la ficha."
+    "note": "El DLE enumera estas voces entre los sinónimos y afines de denegar en la acepción de no conceder lo solicitado, que coincide con la ficha. En la acepción de rechazar una solicitud o petición."
   },
   {
     "entry": "compensacion",
@@ -678,10 +687,12 @@
     "add": [
       "badulaque",
       "Memo",
-      "majadero"
+      "majadero",
+      "Babieca",
+      "Pazguato"
     ],
     "source": "https://dle.rae.es/bobalic%C3%B3n",
-    "note": "Badulaque nombra a una persona necia o ingenua, sin el matiz más fuerte de idiota."
+    "note": "Badulaque nombra a una persona necia o ingenua, sin el matiz más fuerte de idiota. En la acepción informal de persona boba o ingenua."
   },
   {
     "entry": "bocata",
@@ -737,20 +748,23 @@
       "Algarabía",
       "Tumulto",
       "Zapatiesta",
-      "Pelotera"
+      "Pelotera",
+      "Escandalera",
+      "Escándalo"
     ],
     "source": "https://dle.rae.es/bulla",
-    "note": "El DLE enumera jaleo, revuelo y ruido para el sentido de gritería o tumulto."
+    "note": "El DLE enumera jaleo, revuelo y ruido para el sentido de gritería o tumulto. En la acepción de ruido o alboroto de muchas voces; Escándalo se refiere a su sentido de alboroto."
   },
   {
     "entry": "cabezoneria",
     "add": [
       "empecinamiento",
       "Porfía",
-      "Tesonería"
+      "Tesonería",
+      "Pertinacia"
     ],
     "source": "https://dle.rae.es/cabezoner%C3%ADa",
-    "note": "Empecinamiento expresa la conducta terca que define cabezonería."
+    "note": "Empecinamiento expresa la conducta terca que define cabezonería. En la acepción de terquedad al insistir o mantener una decisión; Pertinacia ya recoge Cabezonería."
   },
   {
     "entry": "camelo",
@@ -758,10 +772,12 @@
       "fraude",
       "Pitorreo",
       "Trola",
-      "Mofa"
+      "Mofa",
+      "Embuste",
+      "Paparrucha"
     ],
     "source": "https://dle.rae.es/camelo",
-    "note": "Fraude coincide con el sentido de engaño o noticia falsa."
+    "note": "Fraude coincide con el sentido de engaño o noticia falsa. En la acepción de noticia falsa o engaño."
   },
   {
     "entry": "camorrero",
@@ -1050,10 +1066,12 @@
     "add": [
       "ejemplar",
       "muestra",
-      "Arquetipo"
+      "Arquetipo",
+      "Molde",
+      "Pauta"
     ],
     "source": "https://dle.rae.es/dechado",
-    "note": "Ejemplar y muestra pueden nombrar un modelo o caso que sirve de ejemplo."
+    "note": "Ejemplar y muestra pueden nombrar un modelo o caso que sirve de ejemplo. En la acepción de ejemplo o modelo que sirve de referencia."
   },
   {
     "entry": "delator",
@@ -1073,10 +1091,11 @@
       "enloquecer",
       "hechizar",
       "Arrobar",
-      "Embelesar"
+      "Embelesar",
+      "Embebecer"
     ],
     "source": "https://dle.rae.es/deleitar",
-    "note": "El DLE lista cautivar y fascinar como sinónimos de producir deleite."
+    "note": "El DLE lista cautivar y fascinar como sinónimos de producir deleite. En la acepción de dar mucho placer o deleite."
   },
   {
     "entry": "denso",
@@ -1112,10 +1131,11 @@
       "desarreglado",
       "Desaliñado",
       "Astroso",
-      "Desastrado"
+      "Desastrado",
+      "Roñoso"
     ],
     "source": "https://dle.rae.es/desaseado",
-    "note": "Desarreglado coincide con la falta de arreglo o aseo personal."
+    "note": "Desarreglado coincide con la falta de arreglo o aseo personal. En la acepción de estar muy sucio o cubierto de mugre."
   },
   {
     "entry": "desasosiego",
@@ -1131,10 +1151,11 @@
     "entry": "descartar",
     "add": [
       "eliminar",
-      "Prescindir"
+      "Prescindir",
+      "Desechar"
     ],
     "source": "https://dle.rae.es/descartar",
-    "note": "Eliminar coincide con apartar o quitar algo que no se considera útil o adecuado."
+    "note": "Eliminar coincide con apartar o quitar algo que no se considera útil o adecuado. En la acepción de apartar algo por considerarlo inútil o no aceptar una opción."
   },
   {
     "entry": "descollar",
@@ -1435,10 +1456,11 @@
     "entry": "embrollo",
     "add": [
       "maraña",
-      "revoltijo"
+      "revoltijo",
+      "Berenjenal"
     ],
     "source": "https://dle.rae.es/embrollo",
-    "note": "Maraña y revoltijo describen algo confuso, mezclado o enredado."
+    "note": "Maraña y revoltijo describen algo confuso, mezclado o enredado. En la acepción de situación confusa o complicada."
   },
   {
     "entry": "embrujar-fascinar",
@@ -2161,10 +2183,11 @@
     "entry": "round2694-flema-temple",
     "add": [
       "impavidez",
-      "imperturbabilidad"
+      "imperturbabilidad",
+      "Aplomo"
     ],
     "source": "https://dle.rae.es/flema",
-    "note": "Impavidez e imperturbabilidad describen serenidad ante situaciones difíciles."
+    "note": "Impavidez e imperturbabilidad describen serenidad ante situaciones difíciles. En la acepción de calma o temple ante una situación."
   },
   {
     "entry": "follon",
@@ -2332,7 +2355,8 @@
   {
     "entry": "gozo",
     "add": [
-      "placer"
+      "placer",
+      "Alborozo"
     ],
     "source": "https://dle.rae.es/gozo",
     "note": "Placer y gozo describen una sensación de satisfacción o alegría."
@@ -2407,10 +2431,11 @@
       "escandalizar",
       "horrorizar",
       "ofender",
-      "Sorprender"
+      "Sorprender",
+      "Asombrar"
     ],
     "source": "https://dle.rae.es/impactar",
-    "note": "Estas voces pueden causar una impresión fuerte o desagradable."
+    "note": "Estas voces pueden causar una impresión fuerte o desagradable. En la acepción de causar una gran sorpresa."
   },
   {
     "entry": "impacto",
@@ -2549,10 +2574,11 @@
     "entry": "ataner",
     "add": [
       "referirse",
-      "tratarse"
+      "tratarse",
+      "Pertenecer"
     ],
     "source": "https://dle.rae.es/ata%C3%B1er",
-    "note": "Referirse a algo y tratarse de algo expresan el asunto al que algo incumbe; se añaden para este sentido de atañer. MCR synset 02676054-v."
+    "note": "Referirse a algo y tratarse de algo expresan el asunto al que algo incumbe; se añaden para este sentido de atañer. MCR synset 02676054-v. En la acepción de ser asunto o responsabilidad de alguien."
   },
   {
     "entry": "atascar",
@@ -2586,10 +2612,11 @@
     "add": [
       "menguar",
       "atemperar",
-      "Dulcificar"
+      "Dulcificar",
+      "Paliar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Ambas voces significan hacer algo menos intenso."
+    "note": "Ambas voces significan hacer algo menos intenso. En la acepción de reducir la intensidad de un malestar o problema."
   },
   {
     "entry": "atosigar",
@@ -2598,7 +2625,8 @@
       "fastidiar",
       "molestar repetidamente",
       "Angustiar",
-      "Importunar"
+      "Importunar",
+      "Agobiar"
     ],
     "source": "https://dle.rae.es/atosigar",
     "note": "Asediar comparte el sentido de apremiar o molestar insistentemente; MCR synset 01789514-v. Ambas formas expresan molestar o causar disgusto de manera insistente, sentido incluido en la ficha. MCR synset 01789514-v."
@@ -2861,10 +2889,11 @@
   {
     "entry": "merma",
     "add": [
-      "reducción"
+      "reducción",
+      "Bajón"
     ],
     "source": "https://dle.rae.es/merma",
-    "note": "Reducción expresa el mismo descenso de cantidad, tamaño o valor y el DLE la recoge entre los sinónimos de merma."
+    "note": "Reducción expresa el mismo descenso de cantidad, tamaño o valor y el DLE la recoge entre los sinónimos de merma. En la acepción de disminución de cantidad, tamaño o valor."
   },
   {
     "entry": "mojigateria",
@@ -3262,7 +3291,8 @@
   {
     "entry": "aranar",
     "add": [
-      "rascar"
+      "rascar",
+      "Rayar"
     ],
     "source": "https://dle.rae.es/ara%C3%B1ar",
     "note": "Rascar con las uñas coincide con raspar o rasgar utilizando las uñas."
@@ -3432,10 +3462,13 @@
       "Ceporro",
       "Lelo",
       "Mentecato",
-      "Necio"
+      "Necio",
+      "Babieca",
+      "Lerdo",
+      "Simplón"
     ],
-    "source": "https://dle.rae.es/memo",
-    "note": "Alcornoque es un insulto coloquial para una persona tonta, como memo."
+    "source": "MyThes + fichas del diccionario",
+    "note": "Alcornoque es un insulto coloquial para una persona tonta, como memo. Insultos para una persona de pocas luces o poco juicio; lerdo en la acepción de tardar en entender."
   },
   {
     "entry": "modernidad",
@@ -3485,10 +3518,12 @@
     "entry": "pauta",
     "add": [
       "convención",
-      "modelo"
+      "modelo",
+      "Arquetipo",
+      "Dechado"
     ],
     "source": "https://dle.rae.es/pauta",
-    "note": "Convención puede ser una norma acordada y modelo es una guía que se toma como referencia."
+    "note": "Convención puede ser una norma acordada y modelo es una guía que se toma como referencia. En la acepción de regla o modelo que sirve de guía."
   },
   {
     "entry": "perpetuo",
@@ -3760,7 +3795,8 @@
     "add": [
       "cabezonería",
       "persistencia",
-      "pertinacia"
+      "pertinacia",
+      "Ahínco"
     ],
     "source": "https://dle.rae.es/tenacidad",
     "note": "Las tres voces pueden expresar persistencia firme pese a las dificultades; cabezonería y pertinacia añaden un matiz de obstinación."
@@ -4767,7 +4803,8 @@
       "exacerbar",
       "enconarse",
       "Recrudecer",
-      "Agudizar"
+      "Agudizar",
+      "Arreciar"
     ],
     "source": "candidate-review",
     "note": "MCR Spanish WordNet 3.0 shared synset 00208210-v supports these equivalents for the exact target sense."
@@ -4785,10 +4822,13 @@
     "add": [
       "pinchar",
       "Aguijar",
-      "espolear"
+      "espolear",
+      "Azuzar",
+      "Instigar",
+      "Estimular"
     ],
     "source": "candidate-review",
-    "note": "MCR Spanish WordNet 3.0 shared synset 01229976-v supports these equivalents for the exact target sense."
+    "note": "MCR Spanish WordNet 3.0 shared synset 01229976-v supports these equivalents for the exact target sense. En la acepción figurada de insistir o animar a alguien para que actúe."
   },
   {
     "entry": "trola",
@@ -5179,7 +5219,8 @@
     "entry": "adepto",
     "add": [
       "defensor",
-      "Leal"
+      "Leal",
+      "Devoto"
     ],
     "source": "https://en-word.net/",
     "note": "Open English WordNet 2025 synset 09913593-n proposes this form; the specific entry definition was checked manually and supports this synonym."
@@ -5196,7 +5237,8 @@
     "entry": "adherente",
     "add": [
       "discípulo",
-      "Glutinoso"
+      "Glutinoso",
+      "Aglutinante"
     ],
     "source": "https://en-word.net/",
     "note": "Open English WordNet 2025 synset 10016103-n proposes this form; the specific entry definition was checked manually and supports this synonym."
@@ -5276,10 +5318,11 @@
   {
     "entry": "amago",
     "add": [
-      "simulacro"
+      "simulacro",
+      "Asomo"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 synset 00172217-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+    "note": "Open English WordNet 2025 synset 00172217-n proposes this form; the specific entry definition was checked manually and supports this synonym. En la acepción de señal o indicio de que algo existe o empieza; se refiere al sentido de Asomo (señal pequeña)."
   },
   {
     "entry": "amenidad",
@@ -5318,7 +5361,9 @@
     "add": [
       "asombrar",
       "Aturdir",
-      "Apabullar"
+      "Apabullar",
+      "Impresionar",
+      "Pasmar"
     ],
     "source": "https://en-word.net/",
     "note": "Open English WordNet 2025 synset 01810126-v proposes this form; the specific entry definition was checked manually and supports this synonym."
@@ -5403,7 +5448,8 @@
       "animar",
       "Aguijar",
       "Instigar",
-      "Apresurar"
+      "Apresurar",
+      "Aguijonear"
     ],
     "source": "https://en-word.net/",
     "note": "Open English WordNet 2025 synset 00227805-v proposes this form; the specific entry definition was checked manually and supports this synonym."
@@ -5520,10 +5566,11 @@
   {
     "entry": "candor",
     "add": [
-      "franqueza"
+      "franqueza",
+      "Blancor"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 synset 04871720-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+    "note": "Open English WordNet 2025 synset 04871720-n proposes this form; the specific entry definition was checked manually and supports this synonym. En la acepción de blancura intensa, no en la de sinceridad."
   },
   {
     "entry": "cartografia",
@@ -5652,10 +5699,11 @@
     "entry": "confin",
     "add": [
       "confines",
-      "Frontera"
+      "Frontera",
+      "Linde"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 synset 05126228-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+    "note": "Open English WordNet 2025 synset 05126228-n proposes this form; the specific entry definition was checked manually and supports this synonym. En la acepción de límite entre territorios."
   },
   {
     "entry": "confiteria",
@@ -5912,10 +5960,12 @@
       "Dislate",
       "Necedad",
       "Barrabasada",
-      "Desatinado"
+      "Desatinado",
+      "Animalada",
+      "Burrada"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 synset 04891683-n proposes this form; the specific entry definition was checked manually and supports this synonym."
+    "note": "Open English WordNet 2025 synset 04891683-n proposes this form; the specific entry definition was checked manually and supports this synonym. En la acepción de acción sin sentido."
   },
   {
     "entry": "desatino",
@@ -6111,7 +6161,9 @@
   {
     "entry": "disgustar",
     "add": [
-      "desagradar"
+      "desagradar",
+      "Afligir",
+      "Apenar"
     ],
     "source": "https://en-word.net/",
     "note": "Open English WordNet 2025 synset 01817130-v proposes this form; the specific entry definition was checked manually and supports this synonym."
@@ -6205,7 +6257,8 @@
     "add": [
       "ensalzar",
       "encarecer",
-      "Enaltecer"
+      "Enaltecer",
+      "Adular"
     ],
     "source": "https://en-word.net/",
     "note": "Open English WordNet 2025 synset 00011982-v proposes this form; the specific entry definition was checked manually and supports this synonym."
@@ -6975,10 +7028,11 @@
     "entry": "lodazal",
     "add": [
       "barrial",
-      "Cenagal"
+      "Cenagal",
+      "Fangal"
     ],
-    "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 synset 09438212-n proposes this form; the specific entry definition was checked manually and supports this Spanish synonym."
+    "source": "MyThes + fichas del diccionario",
+    "note": "Open English WordNet 2025 synset 09438212-n proposes this form; the specific entry definition was checked manually and supports this Spanish synonym. Lugar cubierto de lodo o barro."
   },
   {
     "entry": "lodazal",
@@ -7031,10 +7085,11 @@
   {
     "entry": "matusalen",
     "add": [
-      "anciano"
+      "anciano",
+      "Longevo"
     ],
-    "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 synset 10376890-n proposes this form; the specific entry definition was checked manually and supports this Spanish synonym."
+    "source": "MyThes + fichas del diccionario",
+    "note": "Open English WordNet 2025 synset 10376890-n proposes this form; the specific entry definition was checked manually and supports this Spanish synonym. Aplicado a una persona de edad muy avanzada."
   },
   {
     "entry": "matusalen",
@@ -7512,10 +7567,11 @@
   {
     "entry": "paliar",
     "add": [
-      "amortiguar"
+      "amortiguar",
+      "Atenuar"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 synset 01576917-v proposes this form; the specific entry definition was checked manually and supports this Spanish synonym."
+    "note": "Open English WordNet 2025 synset 01576917-v proposes this form; the specific entry definition was checked manually and supports this Spanish synonym. En la acepción de reducir la intensidad de un mal o sus síntomas."
   },
   {
     "entry": "paliar",
@@ -7600,7 +7656,8 @@
   {
     "entry": "pasmar",
     "add": [
-      "aturdir"
+      "aturdir",
+      "Anonadar"
     ],
     "source": "https://en-word.net/",
     "note": "Open English WordNet 2025 synset 01410079-v proposes this form; the specific entry definition was checked manually and supports this Spanish synonym."
@@ -8590,7 +8647,8 @@
   {
     "entry": "anormalidad",
     "add": [
-      "anomalía"
+      "anomalía",
+      "Rareza"
     ],
     "source": "https://en-word.net/",
     "note": "Open English WordNet 2025 synset 14501726-n proposes this form; the specific entry definition was checked manually and supports this Spanish synonym."
@@ -8728,10 +8786,12 @@
       "Follón",
       "Guirigay",
       "Vocerío",
-      "Algarada"
+      "Algarada",
+      "Escandalera",
+      "Escándalo"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 synset 00555138-n proposes this form; the specific entry definition was checked manually and supports this Spanish synonym."
+    "note": "Open English WordNet 2025 synset 00555138-n proposes this form; the specific entry definition was checked manually and supports this Spanish synonym. En la acepción de ruido y animación de un grupo; Escándalo se refiere al alboroto ruidoso."
   },
   {
     "entry": "bullicio",
@@ -8865,10 +8925,11 @@
     "entry": "cometido",
     "add": [
       "faena",
-      "Empresa"
+      "Empresa",
+      "Encomienda"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 synset 00719705-n proposes this form; the specific entry definition was checked manually and supports this Spanish synonym."
+    "note": "Open English WordNet 2025 synset 00719705-n proposes this form; the specific entry definition was checked manually and supports this Spanish synonym. En la acepción de tarea que una persona debe realizar."
   },
   {
     "entry": "cometido",
@@ -9026,7 +9087,8 @@
   {
     "entry": "devoto",
     "add": [
-      "creyente"
+      "creyente",
+      "Adepto"
     ],
     "source": "https://en-word.net/",
     "note": "Open English WordNet 2025 synset 09848489-n proposes this form; the specific entry definition was checked manually and supports this Spanish synonym."
@@ -10197,10 +10259,11 @@
   {
     "entry": "regano",
     "add": [
-      "bronca"
+      "bronca",
+      "Amonestación"
     ],
     "source": "https://en-word.net/",
-    "note": "Open English WordNet 2025 synset 06713187-n proposes this form; the specific entry definition was checked manually and supports this Spanish synonym."
+    "note": "Open English WordNet 2025 synset 06713187-n proposes this form; the specific entry definition was checked manually and supports this Spanish synonym. En la acepción de llamada de atención hecha con enfado; corresponde a la reprimenda de Amonestación."
   },
   {
     "entry": "regano",
@@ -13815,7 +13878,8 @@
     "add": [
       "apaciguar",
       "amansar",
-      "Enmudecer"
+      "Enmudecer",
+      "Sosegar"
     ],
     "source": "https://dle.rae.es/aquietar",
     "note": "El DLE incluye amansar entre los sinónimos de aquietar; ambas fichas locales significan calmar o reducir el movimiento."
@@ -14044,10 +14108,11 @@
       "envilecer",
       "malear",
       "Encanallar",
-      "desnaturalizar"
+      "desnaturalizar",
+      "Enviciar"
     ],
     "source": "Multilingual Central Repository / Open Multilingual Wordnet",
-    "note": "Candidate shares source synset 02579447-v with the headword and existing synonym corromper; retained as a synonym for this sense."
+    "note": "Candidate shares source synset 02579447-v with the headword and existing synonym corromper; retained as a synonym for this sense. En la acepción de corromper las costumbres o inducir hábitos dañinos."
   },
   {
     "entry": "depravar",
@@ -14282,7 +14347,8 @@
   {
     "entry": "ensalzar",
     "add": [
-      "exaltar"
+      "exaltar",
+      "Adular"
     ],
     "source": "Multilingual Central Repository / Open Multilingual Wordnet",
     "note": "Candidate shares source synset 00880780-v with the headword and existing synonym elogiar; retained as a synonym for this sense."
@@ -14314,7 +14380,8 @@
   {
     "entry": "exasperar",
     "add": [
-      "alterar"
+      "alterar",
+      "Agriar"
     ],
     "source": "Multilingual Central Repository / Open Multilingual Wordnet",
     "note": "Candidate shares source synset 01786760-v with the headword and existing synonym irritar; retained as a synonym for this sense."
@@ -14841,10 +14908,11 @@
   {
     "entry": "impedimento",
     "add": [
-      "dificultad"
+      "dificultad",
+      "Contrariedad"
     ],
     "source": "Multilingual Central Repository / Open Multilingual Wordnet",
-    "note": "Candidate shares source synset 05691144-n with the headword and existing synonym obstaculo; retained as a synonym for this sense."
+    "note": "Candidate shares source synset 05691144-n with the headword and existing synonym obstaculo; retained as a synonym for this sense. En la acepción de dificultad que impide o retrasa algo."
   },
   {
     "entry": "impedimento",
@@ -17018,10 +17086,11 @@
       "bronca",
       "Rapapolvo",
       "Reconvención",
-      "Regañina"
+      "Regañina",
+      "Regaño"
     ],
     "source": "Multilingual Central Repository / Open Multilingual Wordnet",
-    "note": "Candidate is in the 01161017-n source synset selected for this dictionary sense; added as a sense-scoped synonym."
+    "note": "Candidate is in the 01161017-n source synset selected for this dictionary sense; added as a sense-scoped synonym. En la acepción de advertencia o reprimenda por una conducta; corresponde a Regaño como llamada de atención."
   },
   {
     "entry": "contrademanda",
@@ -17084,10 +17153,12 @@
     "entry": "aplomo",
     "add": [
       "seguridad",
-      "Desenvoltura"
+      "Desenvoltura",
+      "Compostura",
+      "Flema"
     ],
     "source": "Multilingual Central Repository / Open Multilingual Wordnet",
-    "note": "Candidate is in the 05697363-n source synset selected for this dictionary sense; added as a sense-scoped synonym."
+    "note": "Candidate is in the 05697363-n source synset selected for this dictionary sense; added as a sense-scoped synonym. En la acepción de calma o serenidad al actuar; Flema tiene una ficha específica de temple."
   },
   {
     "entry": "asear",
@@ -17345,7 +17416,8 @@
   {
     "entry": "incitante",
     "add": [
-      "incitador"
+      "incitador",
+      "Apetitoso"
     ],
     "source": "Multilingual Central Repository / Open Multilingual Wordnet",
     "note": "Candidate is in the 01358363-a source synset selected for this dictionary sense; added as a sense-scoped synonym."
@@ -17592,7 +17664,8 @@
     "entry": "aprovisionar",
     "add": [
       "avituallar",
-      "surtir"
+      "surtir",
+      "Dotar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Ambas voces significan dar a alguien o algo lo que necesita."
@@ -17688,10 +17761,11 @@
   {
     "entry": "embuste",
     "add": [
-      "patraña"
+      "patraña",
+      "Camelo"
     ],
     "source": "WordNet synset audit",
-    "note": "Validated synonym candidates from the matching lexical synset. Additional same-sense synonym confirmed by WordNet synset 06758135-n."
+    "note": "Validated synonym candidates from the matching lexical synset. Additional same-sense synonym confirmed by WordNet synset 06758135-n. En la acepción de mentira inventada para engañar."
   },
   {
     "entry": "empollar",
@@ -17871,10 +17945,12 @@
       "Triquiñuela",
       "Bribonería",
       "Chasco",
-      "Trola"
+      "Trola",
+      "Argucia",
+      "Añagaza"
     ],
     "source": "https://dle.rae.es/falacia",
-    "note": "El DLE define falacia como engaño, fraude o mentira; encaja con la acepción de engaño como idea falsa que hace creer algo no cierto (2026-12-29)."
+    "note": "El DLE define falacia como engaño, fraude o mentira; encaja con la acepción de engaño como idea falsa que hace creer algo no cierto (2026-12-29). En la acepción de truco para engañar; no se refiere a engaño como idea falsa."
   },
   {
     "entry": "round3272-juzgar-assess",
@@ -18039,10 +18115,11 @@
   {
     "entry": "celeridad",
     "add": [
-      "presteza"
+      "presteza",
+      "Ligereza"
     ],
     "source": "https://dle.rae.es/celeridad",
-    "note": "El DLE incluye presteza entre los sinónimos y afines de celeridad; ambas designan rapidez o prontitud."
+    "note": "El DLE incluye presteza entre los sinónimos y afines de celeridad; ambas designan rapidez o prontitud. En la acepción de rapidez al moverse o actuar."
   },
   {
     "entry": "presteza",
@@ -18097,10 +18174,11 @@
       "Nutrido",
       "Incontable",
       "Exuberante",
-      "Pantagruélico"
+      "Pantagruélico",
+      "Considerable"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Ambas voces describen algo que aparece o se produce en gran cantidad."
+    "note": "Ambas voces describen algo que aparece o se produce en gran cantidad. En la acepción de cantidad grande o abundante."
   },
   {
     "entry": "tesoneria",
@@ -18125,10 +18203,11 @@
     "entry": "cogorza",
     "add": [
       "jumera",
-      "Curda"
+      "Curda",
+      "Embriaguez"
     ],
     "source": "https://dle.rae.es/cogorza",
-    "note": "El DLE define cogorza y jumera como borrachera coloquial y las incluye en la misma lista de sinónimos y afines."
+    "note": "El DLE define cogorza y jumera como borrachera coloquial y las incluye en la misma lista de sinónimos y afines. En la acepción informal de borrachera."
   },
   {
     "entry": "extenuante",
@@ -18220,7 +18299,9 @@
   {
     "entry": "acaudalado",
     "add": [
-      "pudiente"
+      "pudiente",
+      "Creso",
+      "Opulento"
     ],
     "source": "https://dle.rae.es/acaudalado",
     "note": "El DLE incluye pudiente entre los sinónimos de acaudalado para quien tiene mucho caudal."
@@ -18316,7 +18397,8 @@
       "aglomerar",
       "Apretujar",
       "hacinar",
-      "Amontonar"
+      "Amontonar",
+      "Juntar"
     ],
     "source": "https://dle.rae.es/agolpar",
     "note": "La acepción local es juntar personas o cosas en un lugar; coincide con aglomerar, que el DLE define como amontonar o juntar cosas o personas."
@@ -18437,10 +18519,12 @@
     "entry": "malquistar",
     "add": [
       "indisponer",
-      "malmeter"
+      "malmeter",
+      "Encizañar",
+      "Enzarzar"
     ],
-    "source": "https://dle.rae.es/malquistar",
-    "note": "El DLE define malquistar como indisponer o enemistar; la ficha local coincide con el sentido de indisponer a dos personas."
+    "source": "MyThes + fichas del diccionario",
+    "note": "El DLE define malquistar como indisponer o enemistar; la ficha local coincide con el sentido de indisponer a dos personas. En la acepción de provocar enemistad o discusiones entre personas."
   },
   {
     "entry": "exteriorizar",
@@ -18455,10 +18539,14 @@
     "add": [
       "exteriorizar",
       "Proclamar",
-      "Formular"
+      "Formular",
+      "Declarar",
+      "Evidenciar",
+      "Explicitar",
+      "Exponer"
     ],
-    "source": "https://dle.rae.es/manifestar",
-    "note": "El DLE incluye exteriorizar entre los sinónimos de manifestar en la acepción de descubrir o poner a la vista; las fichas locales comparten mostrar pensamientos o sentimientos."
+    "source": "MyThes + fichas del diccionario",
+    "note": "El DLE incluye exteriorizar entre los sinónimos de manifestar en la acepción de descubrir o poner a la vista; las fichas locales comparten mostrar pensamientos o sentimientos. Declarar y explicitar al comunicar algo; evidenciar al mostrarlo; exponer en la acepción de explicar una idea."
   },
   {
     "entry": "memez",
@@ -18533,10 +18621,11 @@
     "add": [
       "limítrofe",
       "Colindante",
-      "Aledaño"
+      "Aledaño",
+      "Lindero"
     ],
     "source": "https://dle.rae.es/confinante",
-    "note": "El DLE incluye limítrofe entre los sinónimos de confinante; ambas fichas locales describen lugares que comparten un límite."
+    "note": "El DLE incluye limítrofe entre los sinónimos de confinante; ambas fichas locales describen lugares que comparten un límite. En la acepción de lugar o terreno que comparte un límite con otro."
   },
   {
     "entry": "limitrofe",
@@ -18599,10 +18688,14 @@
     "entry": "mentecato",
     "add": [
       "necio",
-      "Memo"
+      "Memo",
+      "Babieca",
+      "Lelo",
+      "Pazguato",
+      "Simplón"
     ],
-    "source": "https://dle.rae.es/mentecato",
-    "note": "El DLE incluye necio entre los sinónimos de mentecato; ambas fichas locales describen falta de juicio."
+    "source": "MyThes + fichas del diccionario",
+    "note": "El DLE incluye necio entre los sinónimos de mentecato; ambas fichas locales describen falta de juicio. En la acepción despectiva de persona de poco juicio o ingenua."
   },
   {
     "entry": "soba",
@@ -18633,7 +18726,9 @@
       "Dislate",
       "Barbarie",
       "Memez",
-      "Necedad"
+      "Necedad",
+      "Brutalidad",
+      "Desatino"
     ],
     "source": "https://dle.rae.es/animalada",
     "note": "El DLE incluye salvajada entre los sinónimos de animalada; ambas fichas locales describen una acción o dicho brutal."
@@ -18841,7 +18936,8 @@
   {
     "entry": "amansar",
     "add": [
-      "aquietar"
+      "aquietar",
+      "Sosegar"
     ],
     "source": "https://dle.rae.es/amansar",
     "note": "El DLE incluye aquietar entre los sinónimos de amansar en la acepción de sosegar o apaciguar; ambas fichas locales coinciden."
@@ -19014,20 +19110,23 @@
   {
     "entry": "congenito",
     "add": [
-      "nato"
+      "nato",
+      "Connatural",
+      "Ingénito"
     ],
     "source": "https://dle.rae.es/cong%C3%A9nito",
-    "note": "El sentido local de nato es el de cualidad presente desde el nacimiento, equivalente a la acepción local de congénito."
+    "note": "El sentido local de nato es el de cualidad presente desde el nacimiento, equivalente a la acepción local de congénito. En la acepción de cualidad presente desde el nacimiento."
   },
   {
     "entry": "lindante",
     "add": [
       "limítrofe",
       "Colindante",
-      "Aledaño"
+      "Aledaño",
+      "Rayano"
     ],
-    "source": "https://dle.rae.es/lindante",
-    "note": "El DLE incluye limítrofe entre los sinónimos de lindante; ambas fichas describen algo que comparte un límite."
+    "source": "MyThes + fichas del diccionario",
+    "note": "El DLE incluye limítrofe entre los sinónimos de lindante; ambas fichas describen algo que comparte un límite. En la acepción de que comparte límite con otro terreno."
   },
   {
     "entry": "limitrofe",
@@ -19062,10 +19161,12 @@
       "Acongojar",
       "Apesadumbrar",
       "Angustiar",
-      "Contristar"
+      "Contristar",
+      "Disgustar",
+      "Consternar"
     ],
     "source": "https://dle.rae.es/apenar",
-    "note": "El DLE incluye atribular entre los sinónimos de apenar en el sentido de causar pena; las fichas locales también recogen el uso pronominal."
+    "note": "El DLE incluye atribular entre los sinónimos de apenar en el sentido de causar pena; las fichas locales también recogen el uso pronominal. En la acepción de causar tristeza."
   },
   {
     "entry": "atribular",
@@ -19210,7 +19311,9 @@
   {
     "entry": "adular",
     "add": [
-      "lisonjear"
+      "lisonjear",
+      "Encomiar",
+      "Ensalzar"
     ],
     "source": "https://dle.rae.es/adular",
     "note": "El DLE incluye lisonjear entre los sinónimos de adular en el sentido de alabar para agradar; ambas fichas locales coinciden."
@@ -19314,7 +19417,8 @@
       "Acobardar",
       "Amilanar",
       "Acoquinar",
-      "Atemorizar"
+      "Atemorizar",
+      "Acojonar"
     ],
     "source": "https://dle.rae.es/amedrentar",
     "note": "El DLE incluye arredrar entre los sinónimos de amedrentar; ambas fichas describen infundir miedo."
@@ -19331,10 +19435,12 @@
       "Barbulla",
       "maremágnum",
       "vorágine",
-      "Algarabía"
+      "Algarabía",
+      "Algarada",
+      "Escándalo"
     ],
     "source": "https://dle.rae.es/barah%C3%BAnda",
-    "note": "El DLE incluye batahola entre los sinónimos de barahúnda; ambas fichas locales describen ruido o desorden grande."
+    "note": "El DLE incluye batahola entre los sinónimos de barahúnda; ambas fichas locales describen ruido o desorden grande. En la acepción de alboroto ruidoso de una multitud."
   },
   {
     "entry": "batahola",
@@ -19388,7 +19494,8 @@
       "aglomerar",
       "Apretujar",
       "Amontonar",
-      "Embanastar"
+      "Embanastar",
+      "Hacinar"
     ],
     "source": "https://dle.rae.es/api%C3%B1ar",
     "note": "El DLE incluye apelotonar, agolpar y aglomerar entre los sinónimos de apiñar; la ficha local de apinar corresponde a apiñar y describe juntar estrechamente."
@@ -19758,7 +19865,8 @@
       "aleccionar",
       "Domar",
       "Avezar",
-      "Instruir"
+      "Instruir",
+      "Educar"
     ],
     "source": "https://dle.rae.es/adiestrar",
     "note": "La ficha local de adiestrar comparte con aleccionar el sentido de enseñar e instruir, que el DLE relaciona expresamente."
@@ -19811,7 +19919,8 @@
     "add": [
       "consolidar",
       "Asegurar",
-      "Apuntalar"
+      "Apuntalar",
+      "Afianzar"
     ],
     "source": "https://dle.rae.es/estabilizar",
     "note": "El DLE relaciona estabilizar con consolidar en el sentido de hacer que algo se mantenga firme o estable."
@@ -19824,7 +19933,8 @@
       "Zaherir",
       "Agraviar",
       "Vilipendiar",
-      "Escarnecer"
+      "Escarnecer",
+      "Vejar"
     ],
     "source": "https://dle.rae.es/afrentar",
     "note": "El DLE incluye ultrajar entre los sinónimos de afrentar en el sentido de ofender o humillar."
@@ -19994,7 +20104,8 @@
       "Acongojar",
       "Desolar",
       "Desconsolar",
-      "Contristar"
+      "Contristar",
+      "Disgustar"
     ],
     "source": "https://dle.rae.es/afligir",
     "note": "El DLE incluye apenar entre los sinónimos de afligir en el sentido de causar tristeza o angustia moral."
@@ -20127,10 +20238,11 @@
     "entry": "compendiar",
     "add": [
       "esquematizar",
-      "Recapitular"
+      "Recapitular",
+      "Condensar"
     ],
     "source": "https://dle.rae.es/compendiar",
-    "note": "El DLE incluye esquematizar entre los sinónimos de compendiar en el sentido de reducir o resumir un contenido."
+    "note": "El DLE incluye esquematizar entre los sinónimos de compendiar en el sentido de reducir o resumir un contenido. En la acepción de resumir un tema o texto en sus ideas principales."
   },
   {
     "entry": "esquematizar",
@@ -20431,7 +20543,8 @@
     "entry": "arcaico",
     "add": [
       "vetusto",
-      "Anticuado"
+      "Anticuado",
+      "Añoso"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "En el sentido de muy antiguo o pasado de moda, ambas voces coinciden."
@@ -20696,10 +20809,12 @@
       "Salvajada",
       "Dislate",
       "Memez",
-      "Necedad"
+      "Necedad",
+      "Brutalidad",
+      "Desatino"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Se añade únicamente para el sentido de grupo de burros; ambas fichas comparten esa acepción."
+    "note": "Se añade únicamente para el sentido de grupo de burros; ambas fichas comparten esa acepción. En la acepción de acción tonta o brutal; corresponde a Brutalidad (acción grosera o cruel). En la acepción de acción tonta o sin sentido."
   },
   {
     "entry": "diluvio-3",
@@ -20771,10 +20886,13 @@
       "Embobar",
       "Embelesar",
       "Extasiar",
-      "impresionar"
+      "impresionar",
+      "Epatar",
+      "Pasmar",
+      "Impactar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Se limita a anonadar en el sentido de dejar a alguien muy sorprendido."
+    "note": "Se limita a anonadar en el sentido de dejar a alguien muy sorprendido. Epatar y pasmar comparten la acepción de causar gran asombro; impactar, la de causar gran sorpresa."
   },
   {
     "entry": "profano-3",
@@ -20810,7 +20928,10 @@
       "Asilar",
       "Custodiar",
       "Secundar",
-      "Escudar"
+      "Escudar",
+      "Apadrinar",
+      "Avalar",
+      "Respaldar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Ambas voces significan proteger a alguien o algo frente a un daño."
@@ -21113,10 +21234,11 @@
     "add": [
       "tosco",
       "Zafio",
-      "Rudo"
+      "Rudo",
+      "Cateto"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Ambas voces describen algo hecho sin cuidado ni refinamiento."
+    "note": "Ambas voces describen algo hecho sin cuidado ni refinamiento. En la acepción de modales rústicos, groseros o poco refinados."
   },
   {
     "entry": "fastidiar",
@@ -21469,7 +21591,8 @@
   {
     "entry": "abrogar",
     "add": [
-      "derogar"
+      "derogar",
+      "Revocar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Ambos verbos significan dejar sin vigencia una ley o norma."
@@ -21499,10 +21622,11 @@
       "Apabullar",
       "Obcecar",
       "ofuscar",
-      "Desconcertar"
+      "Desconcertar",
+      "Aturullar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Ambos verbos pueden significar dejar confusa o aturdida a una persona."
+    "note": "Ambos verbos pueden significar dejar confusa o aturdida a una persona. En la acepción de dejar a alguien confuso o desconcertado."
   },
   {
     "entry": "beneficio",
@@ -21815,7 +21939,8 @@
   {
     "entry": "dotar",
     "add": [
-      "Conferir"
+      "Conferir",
+      "Aprovisionar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se refleja la relación validada con Conferir en la ficha de este lema."
@@ -21981,10 +22106,11 @@
   {
     "entry": "round3505-masticar-reflect",
     "add": [
-      "Meditar"
+      "Meditar",
+      "Rumiar"
     ],
-    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Se añade Meditar para la acepción descrita en esta ficha, coincidente con masticar."
+    "source": "MyThes + fichas del diccionario",
+    "note": "Se añade Meditar para la acepción descrita en esta ficha, coincidente con masticar. En la acepción figurada de pensar despacio y mucho sobre algo."
   },
   {
     "entry": "round2475-escrupulosidad",
@@ -22024,7 +22150,8 @@
     "entry": "apostura",
     "add": [
       "donaire",
-      "Gentileza"
+      "Gentileza",
+      "Empaque"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade donaire para la acepción descrita en esta ficha, coincidente con Apostura."
@@ -22072,10 +22199,11 @@
   {
     "entry": "brillantez",
     "add": [
-      "Fulgor"
+      "Fulgor",
+      "Esplendor"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Se añade Fulgor para la acepción descrita en esta ficha, coincidente con Brillantez."
+    "note": "Se añade Fulgor para la acepción descrita en esta ficha, coincidente con Brillantez. En la acepción de brillo intenso."
   },
   {
     "entry": "fulgor",
@@ -22132,10 +22260,11 @@
     "entry": "contener-controlar",
     "add": [
       "Dominar",
-      "Reprimir"
+      "Reprimir",
+      "Refrenar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Se añade Dominar para la acepción descrita en esta ficha, coincidente con contener."
+    "note": "Se añade Dominar para la acepción descrita en esta ficha, coincidente con contener. En la acepción de controlar una emoción o reacción."
   },
   {
     "entry": "dominar",
@@ -22351,10 +22480,11 @@
     "entry": "inconveniente",
     "add": [
       "improcedente",
-      "Embarazo"
+      "Embarazo",
+      "Contrariedad"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Se añade improcedente para la acepción descrita en esta ficha, coincidente con Inconveniente."
+    "note": "Se añade improcedente para la acepción descrita en esta ficha, coincidente con Inconveniente. En la acepción sustantiva de dificultad o problema."
   },
   {
     "entry": "round3074-improcedente-inadecuado",
@@ -22515,10 +22645,11 @@
   {
     "entry": "epatar",
     "add": [
-      "Sorprender"
+      "Sorprender",
+      "Asombrar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Se añade Sorprender para la acepción descrita en esta ficha, coincidente con Epatar."
+    "note": "Se añade Sorprender para la acepción descrita en esta ficha, coincidente con Epatar. En la acepción de causar gran asombro, a menudo a propósito."
   },
   {
     "entry": "taimado",
@@ -22638,7 +22769,8 @@
   {
     "entry": "achacar",
     "add": [
-      "Atribuir"
+      "Atribuir",
+      "Imputar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade Atribuir para la acepción descrita en esta ficha, coincidente con Achacar."
@@ -22911,10 +23043,11 @@
   {
     "entry": "lindura",
     "add": [
-      "Preciosidad"
+      "Preciosidad",
+      "Lindeza"
     ],
-    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Se añade Preciosidad para la acepción descrita en esta ficha, coincidente con Lindura."
+    "source": "MyThes + fichas del diccionario",
+    "note": "Se añade Preciosidad para la acepción descrita en esta ficha, coincidente con Lindura. En la acepción de belleza o atractivo, no en la de comentario ingenioso."
   },
   {
     "entry": "preciosidad",
@@ -23069,10 +23202,12 @@
   {
     "entry": "anagaza",
     "add": [
-      "Artimaña"
+      "Artimaña",
+      "Engaño",
+      "Artificio"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "La acepción de Añagaza coincide con Artimaña según las definiciones locales."
+    "note": "La acepción de Añagaza coincide con Artimaña según las definiciones locales. En la acepción de truco o recurso para atraer o engañar. En la acepción de engaño o truco para atraer a alguien."
   },
   {
     "entry": "embalsamar-perfumar",
@@ -23299,10 +23434,12 @@
   {
     "entry": "aspereza",
     "add": [
-      "Descortesía"
+      "Descortesía",
+      "Acritud",
+      "Acrimonia"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "La acepción de Aspereza coincide con Descortesía según las definiciones locales."
+    "note": "La acepción de Aspereza coincide con Descortesía según las definiciones locales. En la acepción de dureza al hablar o en el trato; ambas voces también se aplican a sabores ásperos."
   },
   {
     "entry": "bullanguero",
@@ -23360,7 +23497,8 @@
     "entry": "abochornar",
     "add": [
       "sonrojar",
-      "Ruborizar"
+      "Ruborizar",
+      "Azorar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade sonrojar para la acepción descrita en esta ficha, coincidente con Abochornar."
@@ -23407,7 +23545,8 @@
   {
     "entry": "acrecentar",
     "add": [
-      "Agigantar"
+      "Agigantar",
+      "Engrosar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade Agigantar para la acepción descrita en esta ficha, coincidente con Acrecentar."
@@ -23423,7 +23562,10 @@
   {
     "entry": "acreditar",
     "add": [
-      "Evidenciar"
+      "Evidenciar",
+      "Justificar",
+      "Documentar",
+      "Aducir"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade Evidenciar para la acepción descrita en esta ficha, coincidente con Acreditar."
@@ -23441,16 +23583,20 @@
   {
     "entry": "acrimonia",
     "add": [
-      "Acritud"
+      "Acritud",
+      "Agrura",
+      "Aspereza",
+      "Brusquedad"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Se añade Acritud para la acepción descrita en esta ficha, coincidente con Acrimonia."
+    "note": "Se añade Acritud para la acepción descrita en esta ficha, coincidente con Acrimonia. En la acepción de dureza en las palabras o el trato. En la acepción de dureza en las palabras o el trato."
   },
   {
     "entry": "acunar",
     "add": [
       "Brizar",
-      "Cunear"
+      "Cunear",
+      "Columpiar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade Brizar para la acepción descrita en esta ficha, coincidente con Acunar."
@@ -23459,10 +23605,11 @@
     "entry": "brizar",
     "add": [
       "Acunar",
-      "Cunear"
+      "Cunear",
+      "Mecer"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Se añade Acunar para la acepción descrita en esta ficha, coincidente con Brizar."
+    "note": "Se añade Acunar para la acepción descrita en esta ficha, coincidente con Brizar. En la acepción de mover suavemente, sobre todo a un niño."
   },
   {
     "entry": "adecuar",
@@ -23484,7 +23631,8 @@
     "entry": "afabilidad",
     "add": [
       "Cordialidad",
-      "Benignidad"
+      "Benignidad",
+      "Gentileza"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade Cordialidad para la acepción descrita en esta ficha, coincidente con Afabilidad."
@@ -23581,7 +23729,8 @@
       "Azuzar",
       "Aguijonear",
       "Instigar",
-      "Empujar"
+      "Empujar",
+      "Estimular"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade espolear para la acepción descrita en esta ficha, coincidente con Aguijar."
@@ -23609,7 +23758,8 @@
     "entry": "pirrarse",
     "add": [
       "Ambicionar",
-      "Anhelar"
+      "Anhelar",
+      "Apetecer"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade Ambicionar para la acepción descrita en esta ficha, coincidente con Pirrarse."
@@ -23617,7 +23767,8 @@
   {
     "entry": "amoratado",
     "add": [
-      "cárdeno"
+      "cárdeno",
+      "Lívido"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade cárdeno para la acepción descrita en esta ficha, coincidente con Amoratado."
@@ -23642,7 +23793,8 @@
   {
     "entry": "anecdotico",
     "add": [
-      "Incidental"
+      "Incidental",
+      "Marginal"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade Incidental para la acepción descrita en esta ficha, coincidente con Anecdótico."
@@ -23658,7 +23810,9 @@
   {
     "entry": "animosidad",
     "add": [
-      "Ojeriza"
+      "Ojeriza",
+      "Manía",
+      "Repulsa"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade Ojeriza para la acepción descrita en esta ficha, coincidente con Animosidad."
@@ -23693,7 +23847,8 @@
       "Apesadumbrar",
       "Atribular",
       "Angustiar",
-      "Oprimir"
+      "Oprimir",
+      "Atosigar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade Apesadumbrar para la acepción descrita en esta ficha, coincidente con Agobiar."
@@ -23731,7 +23886,8 @@
   {
     "entry": "argolla",
     "add": [
-      "Armella"
+      "Armella",
+      "Anilla"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade Armella para la acepción descrita en esta ficha, coincidente con Argolla."
@@ -23739,7 +23895,8 @@
   {
     "entry": "armella",
     "add": [
-      "Argolla"
+      "Argolla",
+      "Anilla"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade Argolla para la acepción descrita en esta ficha, coincidente con Armella."
@@ -23956,7 +24113,9 @@
     "entry": "amasijo",
     "add": [
       "Batiburrillo",
-      "Revoltijo"
+      "Revoltijo",
+      "Amalgama",
+      "Mazacote"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade Batiburrillo para la acepción descrita en esta ficha, coincidente con Amasijo."
@@ -24082,10 +24241,11 @@
       "Amonestación",
       "Rociada",
       "Filípica",
-      "Reconvención"
+      "Reconvención",
+      "Regañina"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Se añade Rapapolvo para la acepción descrita en esta ficha, coincidente con bronca."
+    "note": "Se añade Rapapolvo para la acepción descrita en esta ficha, coincidente con bronca. En la acepción de reprimenda fuerte."
   },
   {
     "entry": "rapapolvo",
@@ -24202,10 +24362,11 @@
     "entry": "callejear",
     "add": [
       "Brujulear",
-      "Pendonear"
+      "Pendonear",
+      "Errar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Se añade Brujulear para la acepción descrita en esta ficha, coincidente con Callejear."
+    "note": "Se añade Brujulear para la acepción descrita en esta ficha, coincidente con Callejear. En la acepción de ir por las calles sin rumbo fijo; corresponde a Errar (vagar sin rumbo)."
   },
   {
     "entry": "brujulear",
@@ -24273,7 +24434,8 @@
   {
     "entry": "circunscribir",
     "add": [
-      "Restringir"
+      "Restringir",
+      "Acotar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Se añade Restringir para la acepción descrita en esta ficha, coincidente con Circunscribir."
@@ -24307,10 +24469,12 @@
     "entry": "contrariedad",
     "add": [
       "Estorbo",
-      "Embarazo"
+      "Embarazo",
+      "Impedimento",
+      "Inconveniente"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Se añade Estorbo para la acepción descrita en esta ficha, coincidente con Contrariedad."
+    "note": "Se añade Estorbo para la acepción descrita en esta ficha, coincidente con Contrariedad. En la acepción de problema o dificultad que obstaculiza algo."
   },
   {
     "entry": "estorbo",
@@ -24817,7 +24981,8 @@
   {
     "entry": "veleidoso",
     "add": [
-      "Inconstante"
+      "Inconstante",
+      "Antojadizo"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Veleidoso y Inconstante."
@@ -24966,10 +25131,11 @@
     "entry": "limoso",
     "add": [
       "Lodoso",
-      "Fangoso"
+      "Fangoso",
+      "Cenagoso"
     ],
-    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Limoso y Lodoso."
+    "source": "MyThes + fichas del diccionario",
+    "note": "Las definiciones locales coinciden en la acepción de Limoso y Lodoso. En la acepción de terreno o sustancia con barro o limo."
   },
   {
     "entry": "maleducado",
@@ -25022,10 +25188,11 @@
       "Trapatiesta",
       "Baraúnda",
       "Follón",
-      "Tumulto"
+      "Tumulto",
+      "Escándalo"
     ],
-    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Marimorena y Trapatiesta."
+    "source": "MyThes + fichas del diccionario",
+    "note": "Las definiciones locales coinciden en la acepción de Marimorena y Trapatiesta. En la acepción de alboroto ruidoso o riña."
   },
   {
     "entry": "trapatiesta",
@@ -25388,10 +25555,11 @@
     "add": [
       "Resumen",
       "epítome",
-      "Sumario"
+      "Sumario",
+      "Esquema"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Compendio y Resumen."
+    "note": "Las definiciones locales coinciden en la acepción de Compendio y Resumen. En la acepción de resumen de las ideas principales de un tema."
   },
   {
     "entry": "retumbar",
@@ -25613,10 +25781,11 @@
   {
     "entry": "cariz",
     "add": [
-      "viso"
+      "viso",
+      "Traza"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de cariz y viso."
+    "note": "Las definiciones locales coinciden en la acepción de cariz y viso. En la acepción de aspecto que presenta una situación."
   },
   {
     "entry": "reprobar",
@@ -25711,7 +25880,8 @@
       "Desinterés",
       "Pasividad",
       "Abulia",
-      "Desgana"
+      "Desgana",
+      "Marasmo"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Apatía y Desinterés."
@@ -25787,7 +25957,9 @@
     "add": [
       "Execrable",
       "infame",
-      "Innoble"
+      "Innoble",
+      "Ignominioso",
+      "Reprobable"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Abyecto y Execrable."
@@ -25936,10 +26108,11 @@
       "detrimento",
       "Baldón",
       "injuria",
-      "Oprobio"
+      "Oprobio",
+      "Entuerto"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Agravio y Perjuicio."
+    "note": "Las definiciones locales coinciden en la acepción de Agravio y Perjuicio. Entuerto y agravio comparten la acepción de ofensa o daño causado a una persona; la relación inversa ya consta en Entuerto."
   },
   {
     "entry": "airear",
@@ -26010,7 +26183,9 @@
       "Apelotonar",
       "Agolpar",
       "Apiñar",
-      "Hacinar"
+      "Hacinar",
+      "Aglomerar",
+      "Juntar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Amontonar y Apretujar."
@@ -26018,7 +26193,8 @@
   {
     "entry": "antitesis",
     "add": [
-      "Antagonismo"
+      "Antagonismo",
+      "Oposición"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Antítesis y Antagonismo."
@@ -26209,10 +26385,11 @@
     "entry": "bosquejo",
     "add": [
       "Croquis",
-      "diseño"
+      "diseño",
+      "Esquema"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Bosquejo y Croquis."
+    "note": "Las definiciones locales coinciden en la acepción de Bosquejo y Croquis. En la acepción de dibujo sencillo que sirve como primera versión."
   },
   {
     "entry": "croquis",
@@ -26289,10 +26466,11 @@
       "Patán",
       "Palurdo",
       "Rudo",
-      "Zafio"
+      "Zafio",
+      "Burdo"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Cateto y tosco."
+    "note": "Las definiciones locales coinciden en la acepción de Cateto y tosco. En la acepción despectiva de modales rústicos o poco refinados."
   },
   {
     "entry": "cercenar",
@@ -26386,10 +26564,11 @@
   {
     "entry": "round3543-meloso-sentimental",
     "add": [
-      "Empalagoso"
+      "Empalagoso",
+      "Estomagante"
     ],
-    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de meloso y Empalagoso."
+    "source": "MyThes + fichas del diccionario",
+    "note": "Las definiciones locales coinciden en la acepción de meloso y Empalagoso. En la acepción de afecto empalagoso que causa rechazo."
   },
   {
     "entry": "enaltecer-praise",
@@ -26718,10 +26897,11 @@
       "Intuir",
       "Recelar",
       "vislumbrar",
-      "Conjeturar"
+      "Conjeturar",
+      "Presumir"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Barruntar y Presentir."
+    "note": "Las definiciones locales coinciden en la acepción de Barruntar y Presentir. En la acepción de suponer que algo ocurrirá a partir de señales."
   },
   {
     "entry": "pusilanime",
@@ -26735,7 +26915,8 @@
     "entry": "apocado",
     "add": [
       "Pusilánime",
-      "Acomplejado"
+      "Acomplejado",
+      "Inseguro"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Apocado y Pusilánime."
@@ -27043,7 +27224,8 @@
     "add": [
       "Presionar",
       "Apretujar",
-      "Chafar"
+      "Chafar",
+      "Adensar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Comprimir y Presionar."
@@ -27087,10 +27269,12 @@
     "add": [
       "Aguzar",
       "Empeorar",
-      "Agravar"
+      "Agravar",
+      "Recrudecer",
+      "Arreciar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "La acepción de Agudizar coincide con Aguzar según las definiciones locales."
+    "note": "La acepción de Agudizar coincide con Aguzar según las definiciones locales. En la acepción de aumentar la intensidad de un problema o dolor; Arreciar se define como ganar fuerza o intensidad."
   },
   {
     "entry": "desarrapado",
@@ -27103,7 +27287,8 @@
   {
     "entry": "acometida-attack-sense",
     "add": [
-      "Agresión"
+      "Agresión",
+      "Embestida"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de acometida y Agresión."
@@ -27111,10 +27296,11 @@
   {
     "entry": "agresion",
     "add": [
-      "acometida"
+      "acometida",
+      "Embestida"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Agresión y acometida."
+    "note": "Las definiciones locales coinciden en la acepción de Agresión y acometida. En la acepción de ataque brusco que busca hacer daño; la ficha de Embestida ya incluye Agresión."
   },
   {
     "entry": "obesidad",
@@ -27161,7 +27347,8 @@
   {
     "entry": "agriar",
     "add": [
-      "irritar"
+      "irritar",
+      "Exasperar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Agriar y irritar."
@@ -27170,7 +27357,8 @@
     "entry": "instigar",
     "add": [
       "Aguijar",
-      "Azuzar"
+      "Azuzar",
+      "Aguijonear"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Instigar y Aguijar."
@@ -27194,7 +27382,8 @@
   {
     "entry": "aliviadero",
     "add": [
-      "escorrentía"
+      "escorrentía",
+      "Rebosadero"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Aliviadero y escorrentía."
@@ -27227,10 +27416,11 @@
   {
     "entry": "amiguismo",
     "add": [
-      "Enchufismo"
+      "Enchufismo",
+      "Enchufe"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Amiguismo y Enchufismo."
+    "note": "Las definiciones locales coinciden en la acepción de Amiguismo y Enchufismo. En el uso informal de favoritismo mediante contactos para conseguir ventajas."
   },
   {
     "entry": "enchufismo",
@@ -27345,7 +27535,8 @@
   {
     "entry": "aplanar",
     "add": [
-      "Alisar"
+      "Alisar",
+      "Apisonar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Aplanar y Alisar."
@@ -27354,7 +27545,9 @@
     "entry": "alisar",
     "add": [
       "Aplanar",
-      "Atusar"
+      "Atusar",
+      "Esmerilar",
+      "Lijar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Alisar y Aplanar."
@@ -27374,10 +27567,11 @@
     "add": [
       "Apresar",
       "Lazar",
-      "Pescar"
+      "Pescar",
+      "Agarrar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Atrapar y Apresar."
+    "note": "Las definiciones locales coinciden en la acepción de Atrapar y Apresar. En la acepción de alcanzar o coger algo que se mueve."
   },
   {
     "entry": "impulsar",
@@ -27434,7 +27628,8 @@
     "add": [
       "Asegurar",
       "Garantizar",
-      "Abonar"
+      "Abonar",
+      "Amparar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Avalar y Asegurar."
@@ -27493,10 +27688,12 @@
   {
     "entry": "aturullar",
     "add": [
-      "Atolondrar"
+      "Atolondrar",
+      "Atontar",
+      "Aturdir"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Aturullar y Atolondrar."
+    "note": "Las definiciones locales coinciden en la acepción de Aturullar y Atolondrar. En la acepción de confundir a alguien hasta que no sabe qué hacer."
   },
   {
     "entry": "confundir",
@@ -27514,7 +27711,8 @@
       "Atemorizar",
       "Amilanar",
       "Acobardar",
-      "Arredrar"
+      "Arredrar",
+      "Amedrentar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Acojonar y Atemorizar."
@@ -27623,7 +27821,8 @@
     "add": [
       "Bambolear",
       "Cunear",
-      "Titubear"
+      "Titubear",
+      "Acunar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Columpiar y Bambolear."
@@ -27728,10 +27927,11 @@
     "entry": "atontar",
     "add": [
       "Atolondrar",
-      "Pasmar"
+      "Pasmar",
+      "Aturullar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Atontar y Atolondrar."
+    "note": "Las definiciones locales coinciden en la acepción de Atontar y Atolondrar. En la acepción de dejar a alguien confuso o sin saber qué hacer."
   },
   {
     "entry": "round2450-escandalo-amazement",
@@ -27762,10 +27962,11 @@
     "entry": "escandalera",
     "add": [
       "Bullanga",
-      "Follón"
+      "Follón",
+      "Bulla"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Escandalera y Bullanga."
+    "note": "Las definiciones locales coinciden en la acepción de Escandalera y Bullanga. En la acepción de alboroto grande y ruidoso."
   },
   {
     "entry": "bullir",
@@ -27809,10 +28010,11 @@
       "Pachorrudo",
       "Parsimonioso",
       "Calmoso",
-      "Flemático"
+      "Flemático",
+      "Sosegado"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Cachazudo y Pachorrudo."
+    "note": "Las definiciones locales coinciden en la acepción de Cachazudo y Pachorrudo. En la acepción de persona tranquila y sin prisa."
   },
   {
     "entry": "pachorrudo",
@@ -27827,7 +28029,8 @@
   {
     "entry": "pandear",
     "add": [
-      "Combar"
+      "Combar",
+      "Abarquillar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Pandear y Combar."
@@ -27845,10 +28048,11 @@
     "add": [
       "Desasosiego",
       "Angustia",
-      "Desagrado"
+      "Desagrado",
+      "Basca"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Desazón y Desasosiego."
+    "note": "Las definiciones locales coinciden en la acepción de Desazón y Desasosiego. En la acepción de disgusto o inquietud."
   },
   {
     "entry": "desencanto",
@@ -28055,10 +28259,11 @@
     "add": [
       "Ingente",
       "mayúsculo",
-      "Tremendo"
+      "Tremendo",
+      "Copioso"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de considerable y Ingente."
+    "note": "Las definiciones locales coinciden en la acepción de considerable y Ingente. En la acepción de cantidad bastante grande."
   },
   {
     "entry": "ininteligible",
@@ -28210,10 +28415,12 @@
   {
     "entry": "round3536-melancolico-related",
     "add": [
-      "Pesaroso"
+      "Pesaroso",
+      "Abatido",
+      "Mustio"
     ],
-    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de melancólico y Pesaroso."
+    "source": "MyThes + fichas del diccionario",
+    "note": "Las definiciones locales coinciden en la acepción de melancólico y Pesaroso. En la acepción de triste o sin ánimo."
   },
   {
     "entry": "pesaroso-2",
@@ -28552,7 +28759,8 @@
   {
     "entry": "agrura",
     "add": [
-      "Acritud"
+      "Acritud",
+      "Acrimonia"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Agrura y Acritud."
@@ -28594,10 +28802,11 @@
     "entry": "boquete",
     "add": [
       "Boquera",
-      "Oquedad"
+      "Oquedad",
+      "Brecha"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Boquete y Boquera."
+    "note": "Las definiciones locales coinciden en la acepción de Boquete y Boquera. En la acepción de abertura grande e irregular en una pared o superficie."
   },
   {
     "entry": "burlar-evitar",
@@ -28623,7 +28832,8 @@
       "Codiciar",
       "Anhelar",
       "Ansiar",
-      "Ambicionar"
+      "Ambicionar",
+      "Pirrarse"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Apetecer y Codiciar."
@@ -28725,7 +28935,8 @@
   {
     "entry": "reprobable",
     "add": [
-      "Execrable"
+      "Execrable",
+      "Abyecto"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Reprobable y Execrable."
@@ -28750,7 +28961,8 @@
   {
     "entry": "ignominioso",
     "add": [
-      "infame"
+      "infame",
+      "Abyecto"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Ignominioso y infame."
@@ -28829,7 +29041,8 @@
   {
     "entry": "creso",
     "add": [
-      "Potentado"
+      "Potentado",
+      "Acaudalado"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Creso y Potentado."
@@ -28918,7 +29131,8 @@
   {
     "entry": "ahondar",
     "add": [
-      "Adentrarse"
+      "Adentrarse",
+      "Sondar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Ahondar y Adentrarse."
@@ -28927,7 +29141,8 @@
     "entry": "afianzar",
     "add": [
       "Asegurar",
-      "Apuntalar"
+      "Apuntalar",
+      "Estabilizar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Afianzar y Asegurar."
@@ -28947,7 +29162,8 @@
     "entry": "apalear",
     "add": [
       "Aporrear",
-      "Zurrar"
+      "Zurrar",
+      "Varear"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Apalear y Aporrear."
@@ -29000,10 +29216,11 @@
     "entry": "baculo",
     "add": [
       "Cayado",
-      "Cachava"
+      "Cachava",
+      "Cayada"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Báculo y Cayado."
+    "note": "Las definiciones locales coinciden en la acepción de Báculo y Cayado. En la acepción de bastón de apoyo, en particular el bastón curvo de pastor."
   },
   {
     "entry": "cayado",
@@ -29032,7 +29249,8 @@
       "Algarada",
       "Barahúnda",
       "Bulla",
-      "Follón"
+      "Follón",
+      "Escándalo"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Algarabía y Baraúnda."
@@ -29074,10 +29292,11 @@
   {
     "entry": "desnaturalizar-1576-2",
     "add": [
-      "Depravar"
+      "Depravar",
+      "Bastardear"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de desnaturalizar y Depravar."
+    "note": "Las definiciones locales coinciden en la acepción de desnaturalizar y Depravar. En la acepción de alterar algo hasta que pierde su forma o cualidades originales."
   },
   {
     "entry": "intuir",
@@ -29144,10 +29363,12 @@
       "infortunado",
       "Luctuoso",
       "Funesto",
-      "Adverso"
+      "Adverso",
+      "Fatídico",
+      "Desfavorable"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Aciago y infortunado."
+    "note": "Las definiciones locales coinciden en la acepción de Aciago y infortunado. En la acepción de algo adverso que trae desgracia."
   },
   {
     "entry": "round3131-infortunado-bringer",
@@ -29160,7 +29381,8 @@
   {
     "entry": "acicalado",
     "add": [
-      "Aseado"
+      "Aseado",
+      "Pulcro"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Acicalado y Aseado."
@@ -29176,7 +29398,8 @@
   {
     "entry": "anexar",
     "add": [
-      "Adicionar"
+      "Adicionar",
+      "Adjuntar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Anexar y Adicionar."
@@ -29184,7 +29407,8 @@
   {
     "entry": "advertir",
     "add": [
-      "Reparar"
+      "Reparar",
+      "Amonestar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Advertir y Reparar."
@@ -29200,7 +29424,8 @@
   {
     "entry": "afiliar",
     "add": [
-      "Adscribir"
+      "Adscribir",
+      "Incorporar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Afiliar y Adscribir."
@@ -29210,10 +29435,12 @@
     "add": [
       "Asomar",
       "Manar",
-      "Germinar"
+      "Germinar",
+      "Despuntar",
+      "Nacer"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Aflorar y Asomar."
+    "note": "Las definiciones locales coinciden en la acepción de Aflorar y Asomar. En la acepción de un río que comienza su curso en un lugar; corresponde a Nacer (río)."
   },
   {
     "entry": "asomar",
@@ -29280,7 +29507,8 @@
     "entry": "anegar",
     "add": [
       "encharcar",
-      "Sumergir"
+      "Sumergir",
+      "Empapar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Anegar y encharcar."
@@ -29314,7 +29542,8 @@
   {
     "entry": "anomalia",
     "add": [
-      "Rareza"
+      "Rareza",
+      "Anormalidad"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Anomalía y Rareza."
@@ -29322,7 +29551,8 @@
   {
     "entry": "rareza",
     "add": [
-      "Anomalía"
+      "Anomalía",
+      "Anormalidad"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Rareza y Anomalía."
@@ -29363,10 +29593,11 @@
       "Apesadumbrar",
       "Acongojar",
       "Atribular",
-      "Angustiar"
+      "Angustiar",
+      "Apenar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Consternar y Apesadumbrar."
+    "note": "Las definiciones locales coinciden en la acepción de Consternar y Apesadumbrar. En la acepción de causar tristeza o dejar a alguien afectado."
   },
   {
     "entry": "desenvoltura",
@@ -29391,7 +29622,9 @@
     "add": [
       "insondable",
       "Enigmático",
-      "Misterioso"
+      "Misterioso",
+      "Esotérico",
+      "Hermético"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Arcano y insondable."
@@ -29408,7 +29641,8 @@
   {
     "entry": "arisco",
     "add": [
-      "Rudo"
+      "Rudo",
+      "Insociable"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Arisco y Rudo."
@@ -29416,7 +29650,9 @@
   {
     "entry": "arquetipo",
     "add": [
-      "Dechado"
+      "Dechado",
+      "Molde",
+      "Pauta"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Arquetipo y Dechado."
@@ -29454,10 +29690,11 @@
     "add": [
       "tinglado",
       "Magaña",
-      "Artimaña"
+      "Artimaña",
+      "Añagaza"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de artificio y tinglado."
+    "note": "Las definiciones locales coinciden en la acepción de artificio y tinglado. En la acepción de engaño usado para ocultar la verdad."
   },
   {
     "entry": "tinglado-artificio",
@@ -29671,10 +29908,11 @@
     "entry": "basca",
     "add": [
       "Arcada",
-      "Angustia"
+      "Angustia",
+      "Desazón"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Basca y Arcada."
+    "note": "Las definiciones locales coinciden en la acepción de Basca y Arcada. En la acepción de inquietud o malestar, no la de ganas de vomitar."
   },
   {
     "entry": "arcada",
@@ -29724,23 +29962,26 @@
       "Fruslería",
       "Chuchería",
       "Chollo",
-      "Nadería"
+      "Nadería",
+      "Momio"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Bicoca y Fruslería."
+    "note": "Las definiciones locales coinciden en la acepción de Bicoca y Fruslería. En la acepción de algo valioso que se consigue por poco dinero o esfuerzo."
   },
   {
     "entry": "blancor",
     "add": [
-      "Albor"
+      "Albor",
+      "Candor"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Blancor y Albor."
+    "note": "Las definiciones locales coinciden en la acepción de Blancor y Albor. En la acepción de blancura intensa."
   },
   {
     "entry": "albor",
     "add": [
-      "Blancor"
+      "Blancor",
+      "Alborada"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Albor y Blancor."
@@ -29987,7 +30228,8 @@
     "entry": "repulsa",
     "add": [
       "Denegación",
-      "hostilidad"
+      "hostilidad",
+      "Animosidad"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Repulsa y Denegación."
@@ -30012,10 +30254,11 @@
   {
     "entry": "desconsuelo",
     "add": [
-      "Congoja"
+      "Congoja",
+      "Pesadumbre"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Desconsuelo y Congoja."
+    "note": "Las definiciones locales coinciden en la acepción de Desconsuelo y Congoja. En la acepción de tristeza profunda o disgusto."
   },
   {
     "entry": "desembocar",
@@ -30104,7 +30347,8 @@
     "entry": "apologia",
     "add": [
       "Loor",
-      "Encomio"
+      "Encomio",
+      "Panegírico"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Apología y Loor."
@@ -30283,10 +30527,12 @@
     "add": [
       "Aciago",
       "Lúgubre",
-      "Tétrico"
+      "Tétrico",
+      "Fúnebre",
+      "Funesto"
     ],
-    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Luctuoso y Aciago."
+    "source": "MyThes + fichas del diccionario",
+    "note": "Las definiciones locales coinciden en la acepción de Luctuoso y Aciago. En el sentido de triste o relacionado con un duelo; funesto solo en su acepción de muy triste."
   },
   {
     "entry": "sombrio-triste",
@@ -30749,7 +30995,8 @@
   {
     "entry": "anfibologico",
     "add": [
-      "Equívoco"
+      "Equívoco",
+      "Confuso"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Anfibológico y Equívoco."
@@ -30948,10 +31195,11 @@
   {
     "entry": "mangar",
     "add": [
-      "Birlar"
+      "Birlar",
+      "Escamotear"
     ],
-    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Mangar y Birlar."
+    "source": "MyThes + fichas del diccionario",
+    "note": "Las definiciones locales coinciden en la acepción de Mangar y Birlar. En la acepción informal de quitar algo a escondidas."
   },
   {
     "entry": "discretear-2",
@@ -31000,10 +31248,11 @@
     "entry": "brusquedad",
     "add": [
       "Descortesía",
-      "Acritud"
+      "Acritud",
+      "Acrimonia"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Brusquedad y Descortesía."
+    "note": "Las definiciones locales coinciden en la acepción de Brusquedad y Descortesía. En la acepción de dureza al hablar o en el trato."
   },
   {
     "entry": "novatada",
@@ -31215,10 +31464,11 @@
   {
     "entry": "desagrado",
     "add": [
-      "Desazón"
+      "Desazón",
+      "Grima"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Desagrado y Desazón."
+    "note": "Las definiciones locales coinciden en la acepción de Desagrado y Desazón. En la acepción de sensación de disgusto o rechazo."
   },
   {
     "entry": "desconcertar",
@@ -31344,10 +31594,12 @@
       "Follón",
       "Algarabía",
       "Bullicio",
-      "Tumulto"
+      "Tumulto",
+      "Escándalo",
+      "Barahúnda"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Algarada y Follón."
+    "note": "Las definiciones locales coinciden en la acepción de Algarada y Follón. En la acepción de alboroto ruidoso de una multitud; el ID destino corresponde a la acepción de ruido. En la acepción de alboroto y gritos de una multitud."
   },
   {
     "entry": "fraude",
@@ -31484,10 +31736,11 @@
   {
     "entry": "babieca",
     "add": [
-      "Necio"
+      "Necio",
+      "Bobalicón"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Babieca y Necio."
+    "note": "Las definiciones locales coinciden en la acepción de Babieca y Necio. En la acepción de persona poco prudente o de pocas luces."
   },
   {
     "entry": "cenutrio",
@@ -31760,7 +32013,10 @@
   {
     "entry": "acotar",
     "add": [
-      "Demarcar"
+      "Demarcar",
+      "Circunscribir",
+      "Deslindar",
+      "Determinar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Acotar y Demarcar."
@@ -31776,7 +32032,8 @@
   {
     "entry": "abarquillar",
     "add": [
-      "Combar"
+      "Combar",
+      "Pandear"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Abarquillar y Combar."
@@ -31784,10 +32041,12 @@
   {
     "entry": "alicaido",
     "add": [
-      "Abatido"
+      "Abatido",
+      "Apesadumbrado",
+      "Mustio"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Alicaído y Abatido."
+    "note": "Las definiciones locales coinciden en la acepción de Alicaído y Abatido. En la acepción de estar triste o sin ánimo; Mustio también describe falta de frescura en plantas, que no se incorpora aquí."
   },
   {
     "entry": "abocetar",
@@ -31801,7 +32060,11 @@
   {
     "entry": "acoplar",
     "add": [
-      "Conectar"
+      "Conectar",
+      "Ajustar",
+      "Encajar",
+      "Engranar",
+      "Adherir"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Acoplar y Conectar."
@@ -31809,7 +32072,8 @@
   {
     "entry": "aducir",
     "add": [
-      "Invocar"
+      "Invocar",
+      "Acreditar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Aducir y Invocar."
@@ -31833,7 +32097,8 @@
   {
     "entry": "aglutinante",
     "add": [
-      "Cohesivo"
+      "Cohesivo",
+      "Adherente"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Aglutinante y Cohesivo."
@@ -31849,7 +32114,8 @@
   {
     "entry": "recrudecer",
     "add": [
-      "Agravar"
+      "Agravar",
+      "Agudizar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Recrudecer y Agravar."
@@ -31924,7 +32190,9 @@
   {
     "entry": "abonar",
     "add": [
-      "Avalar"
+      "Avalar",
+      "Enriquecer",
+      "Sufragar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Abonar y Avalar."
@@ -31960,7 +32228,8 @@
   {
     "entry": "ahinco",
     "add": [
-      "Tesón"
+      "Tesón",
+      "Tenacidad"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Ahínco y Tesón."
@@ -31968,7 +32237,8 @@
   {
     "entry": "alborozado",
     "add": [
-      "Jubiloso"
+      "Jubiloso",
+      "Radiante"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Alborozado y Jubiloso."
@@ -31977,10 +32247,12 @@
     "entry": "altivez",
     "add": [
       "Altanería",
-      "Orgullo"
+      "Orgullo",
+      "Desdén",
+      "Soberbia"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Altivez y Altanería."
+    "note": "Las definiciones locales coinciden en la acepción de Altivez y Altanería. En la acepción de orgullo y actitud de superioridad o distancia."
   },
   {
     "entry": "rimbombante",
@@ -31998,7 +32270,8 @@
       "Fatuo",
       "Jactancioso",
       "Petulante",
-      "Presumido"
+      "Presumido",
+      "Soberbio"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Altivo y Engreído."
@@ -32100,15 +32373,17 @@
     "add": [
       "Animalada",
       "Salvajada",
-      "Bestialidad"
+      "Bestialidad",
+      "Brutalidad"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de barbarie y Animalada."
+    "note": "Las definiciones locales coinciden en la acepción de barbarie y Animalada. En la acepción de crueldad o violencia extrema."
   },
   {
     "entry": "apacentar",
     "add": [
-      "Pacer"
+      "Pacer",
+      "Pastar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Apacentar y Pacer."
@@ -33074,7 +33349,8 @@
   {
     "entry": "accidentado",
     "add": [
-      "Fragoso"
+      "Fragoso",
+      "Escabroso"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Accidentado y Fragoso."
@@ -33170,10 +33446,11 @@
   {
     "entry": "cubil",
     "add": [
-      "Cado"
+      "Cado",
+      "Madriguera"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Cubil y Cado."
+    "note": "Las definiciones locales coinciden en la acepción de Cubil y Cado. En la acepción de lugar donde un animal se refugia."
   },
   {
     "entry": "disonante-2",
@@ -33187,10 +33464,11 @@
     "entry": "mazmorra",
     "add": [
       "Chirona",
-      "Gayola"
+      "Gayola",
+      "Trena"
     ],
-    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Mazmorra y Chirona."
+    "source": "MyThes + fichas del diccionario",
+    "note": "Las definiciones locales coinciden en la acepción de Mazmorra y Chirona. En la acepción informal de prisión."
   },
   {
     "entry": "insensatez",
@@ -33212,10 +33490,13 @@
   {
     "entry": "manchar",
     "add": [
-      "Deslucir"
+      "Deslucir",
+      "Enlodar",
+      "Mancillar",
+      "Pringar"
     ],
-    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Manchar y Deslucir."
+    "source": "MyThes + fichas del diccionario",
+    "note": "Las definiciones locales coinciden en la acepción de Manchar y Deslucir. Enlodar y pringar en la acepción de ensuciar; mancillar en la de manchar o dañar la honra."
   },
   {
     "entry": "dobladura",
@@ -33478,7 +33759,9 @@
   {
     "entry": "altercar",
     "add": [
-      "Litigar"
+      "Litigar",
+      "Porfiar",
+      "Reñir"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de Altercar y Litigar."
@@ -33527,10 +33810,11 @@
   {
     "entry": "mecenas",
     "add": [
-      "Bienhechor"
+      "Bienhechor",
+      "Protector"
     ],
-    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Las definiciones locales coinciden en la acepción de Mecenas y Bienhechor."
+    "source": "MyThes + fichas del diccionario",
+    "note": "Las definiciones locales coinciden en la acepción de Mecenas y Bienhechor. En la acepción de persona que protege o apoya a otra."
   },
   {
     "entry": "ternura",
@@ -33655,7 +33939,8 @@
   {
     "entry": "adverso",
     "add": [
-      "Aciago"
+      "Aciago",
+      "Desafortunado"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "La definición local coincide en la acepción indicada."
@@ -33663,7 +33948,8 @@
   {
     "entry": "hacinar",
     "add": [
-      "Amontonar"
+      "Amontonar",
+      "Apiñar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Las definiciones locales coinciden en la acepción de amontonar objetos / proteger frente a un peligro."
@@ -33729,10 +34015,11 @@
   {
     "entry": "cacho",
     "add": [
-      "Porción"
+      "Porción",
+      "Fragmento"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Ambos nombran una parte separada de un todo."
+    "note": "Ambos nombran una parte separada de un todo. En la acepción de parte o pedazo de algo."
   },
   {
     "entry": "porcion",
@@ -33769,10 +34056,11 @@
   {
     "entry": "degustar",
     "add": [
-      "Paladear"
+      "Paladear",
+      "Catar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
-    "note": "Probar una comida o bebida para apreciar su sabor."
+    "note": "Probar una comida o bebida para apreciar su sabor. En la acepción de probar una comida o bebida para apreciar su sabor; Catar ya incluye Degustar."
   },
   {
     "entry": "difundir",
@@ -33794,7 +34082,8 @@
     "entry": "enmudecer",
     "add": [
       "Silenciar",
-      "Aquietar"
+      "Aquietar",
+      "Amordazar"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Ambos significan hacer que alguien deje de hablar o que algo deje de sonar."
@@ -33938,7 +34227,8 @@
   {
     "entry": "apesadumbrado",
     "add": [
-      "Abatido"
+      "Abatido",
+      "Alicaído"
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Ambos describen a alguien triste o con pena."
@@ -33982,5 +34272,3439 @@
     ],
     "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
     "note": "Ambos significan hacer un primer dibujo o descripción sin detalles."
+  },
+  {
+    "entry": "revocar",
+    "add": [
+      "Abrogar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de dejar sin efecto una norma o decisión."
+  },
+  {
+    "entry": "acarreo",
+    "add": [
+      "Porte"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de transporte de mercancías o cosas."
+  },
+  {
+    "entry": "porte",
+    "add": [
+      "Acarreo"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de transporte de mercancías o cosas."
+  },
+  {
+    "entry": "abanderar",
+    "add": [
+      "Encabezar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de liderar o defender públicamente una causa."
+  },
+  {
+    "entry": "encabezar",
+    "add": [
+      "Abanderar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de liderar o defender públicamente una causa."
+  },
+  {
+    "entry": "azorar",
+    "add": [
+      "Abochornar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de causar vergüenza o turbación."
+  },
+  {
+    "entry": "enriquecer",
+    "add": [
+      "Abonar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de mejorar la tierra o una mezcla al añadir nutrientes o componentes."
+  },
+  {
+    "entry": "sufragar",
+    "add": [
+      "Abonar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de pagar una cuenta o gastos."
+  },
+  {
+    "entry": "opulento",
+    "add": [
+      "Acaudalado"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos describen a alguien que tiene muchos bienes o riqueza."
+  },
+  {
+    "entry": "escabroso",
+    "add": [
+      "Accidentado"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de terreno con muchas irregularidades o pendientes."
+  },
+  {
+    "entry": "accionar",
+    "add": [
+      "Manipular"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de poner en funcionamiento o manejar un mecanismo."
+  },
+  {
+    "entry": "manipular",
+    "add": [
+      "Accionar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de poner en funcionamiento o manejar un mecanismo."
+  },
+  {
+    "entry": "acervo",
+    "add": [
+      "Herencia"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de bienes o conocimientos transmitidos de una generación a otra."
+  },
+  {
+    "entry": "herencia",
+    "add": [
+      "Acervo"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de bienes o conocimientos transmitidos de una generación a otra."
+  },
+  {
+    "entry": "imputar",
+    "add": [
+      "Achacar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos atribuyen a alguien la responsabilidad de un hecho."
+  },
+  {
+    "entry": "fatidico",
+    "add": [
+      "Aciago"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos describen algo que anuncia o trae una desgracia."
+  },
+  {
+    "entry": "pulcro",
+    "add": [
+      "Acicalado"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos describen algo o alguien limpio y bien cuidado."
+  },
+  {
+    "entry": "embestida",
+    "add": [
+      "Acometida",
+      "Agresión"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de ataque repentino y violento. En la acepción de ataque brusco contra alguien o algo; la ficha de Agresión ya incluye Embestida."
+  },
+  {
+    "entry": "acompasado",
+    "add": [
+      "Regular"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de seguir un ritmo uniforme."
+  },
+  {
+    "entry": "regular",
+    "add": [
+      "Acompasado"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de seguir un ritmo uniforme."
+  },
+  {
+    "entry": "ajustar",
+    "add": [
+      "Acoplar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de hacer que piezas encajen."
+  },
+  {
+    "entry": "encajar",
+    "add": [
+      "Acoplar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de unir o meter piezas para que queden firmes."
+  },
+  {
+    "entry": "engranar",
+    "add": [
+      "Acoplar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de hacer encajar piezas de un mecanismo."
+  },
+  {
+    "entry": "deslindar",
+    "add": [
+      "Acotar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de marcar o precisar límites."
+  },
+  {
+    "entry": "justificar",
+    "add": [
+      "Acreditar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de probar con razones o pruebas que algo es válido o cierto."
+  },
+  {
+    "entry": "documentar",
+    "add": [
+      "Acreditar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de demostrar algo mediante documentos."
+  },
+  {
+    "entry": "adensar",
+    "add": [
+      "Comprimir",
+      "Condensar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de hacer que algo ocupe menos espacio o quede más compacto."
+  },
+  {
+    "entry": "educar",
+    "add": [
+      "Adiestrar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de enseñar y preparar a alguien para una actividad."
+  },
+  {
+    "entry": "adjudicacion",
+    "add": [
+      "Otorgamiento"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos nombran la concesión formal de algo a una persona o empresa."
+  },
+  {
+    "entry": "otorgamiento",
+    "add": [
+      "Adjudicación"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos nombran la concesión formal de algo a una persona o empresa."
+  },
+  {
+    "entry": "determinar",
+    "add": [
+      "Acotar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de fijar un límite o alcance."
+  },
+  {
+    "entry": "condensar",
+    "add": [
+      "Adensar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de hacer una sustancia más densa o compacta."
+  },
+  {
+    "entry": "engrosar",
+    "add": [
+      "Acrecentar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de aumentar el tamaño o número de algo."
+  },
+  {
+    "entry": "trucar",
+    "add": [
+      "Adulterar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de alterar algo para que parezca distinto o engañe."
+  },
+  {
+    "entry": "desafortunado",
+    "add": [
+      "Adverso"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de una circunstancia o resultado desfavorable."
+  },
+  {
+    "entry": "aguar",
+    "add": [
+      "Adulterar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de diluir un líquido o alterar su composición añadiendo agua."
+  },
+  {
+    "entry": "gentileza",
+    "add": [
+      "Afabilidad"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos describen amabilidad en el trato."
+  },
+  {
+    "entry": "incorporar",
+    "add": [
+      "Afiliar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de hacer que alguien pase a formar parte de un grupo u organización."
+  },
+  {
+    "entry": "despuntar",
+    "add": [
+      "Aflorar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de comenzar a aparecer."
+  },
+  {
+    "entry": "vejar",
+    "add": [
+      "Afrentar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos significan ofender o humillar a alguien."
+  },
+  {
+    "entry": "juntar",
+    "add": [
+      "Agolpar",
+      "Amontonar",
+      "Congregar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de reunir muchas cosas o personas en un lugar. En la acepción de unir o reunir personas."
+  },
+  {
+    "entry": "agonico",
+    "add": [
+      "Mortecino"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos describen algo casi muerto o sin fuerza."
+  },
+  {
+    "entry": "mortecino",
+    "add": [
+      "Agónico"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos describen algo casi muerto o sin fuerza."
+  },
+  {
+    "entry": "arreciar",
+    "add": [
+      "Agravar",
+      "Agudizar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de empeorar o aumentar de intensidad. En la acepción de aumentar la intensidad; Agudizar se aplica a un problema o dolor."
+  },
+  {
+    "entry": "estimular",
+    "add": [
+      "Aguijar",
+      "Aguijonear"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de animar a alguien para que actúe. En la acepción de animar a alguien a hacer algo."
+  },
+  {
+    "entry": "sondar",
+    "add": [
+      "Ahondar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de examinar o estudiar algo a fondo."
+  },
+  {
+    "entry": "aislamiento",
+    "add": [
+      "Incomunicación",
+      "Soledad"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de separación que impide o reduce la comunicación. En la acepción de separación social o falta de compañía."
+  },
+  {
+    "entry": "incomunicacion",
+    "add": [
+      "Aislamiento"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de separación que impide o reduce la comunicación."
+  },
+  {
+    "entry": "ajustar-liquidar-cuenta",
+    "add": [
+      "Saldar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de calcular y pagar una cuenta o resolver un asunto pendiente."
+  },
+  {
+    "entry": "albanal",
+    "add": [
+      "Cloaca"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos nombran un conducto por donde salen o circulan aguas sucias."
+  },
+  {
+    "entry": "cloaca",
+    "add": [
+      "Albañal"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos nombran un conducto por donde salen o circulan aguas sucias."
+  },
+  {
+    "entry": "alborada",
+    "add": [
+      "Albor"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de luz o comienzo del amanecer."
+  },
+  {
+    "entry": "radiante",
+    "add": [
+      "Alborozado"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de mostrar mucha alegría."
+  },
+  {
+    "entry": "alborozo",
+    "add": [
+      "Gozo"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos nombran una alegría o placer muy intenso."
+  },
+  {
+    "entry": "escandalo",
+    "add": [
+      "Algarabía"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de alboroto ruidoso."
+  },
+  {
+    "entry": "esmerilar",
+    "add": [
+      "Alisar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de alisar una superficie con un material abrasivo."
+  },
+  {
+    "entry": "lijar",
+    "add": [
+      "Alisar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de dejar una superficie lisa por frotación."
+  },
+  {
+    "entry": "rebosadero",
+    "add": [
+      "Aliviadero"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos son conductos o aberturas por donde sale el agua o líquido sobrante."
+  },
+  {
+    "entry": "allegado",
+    "add": [
+      "Deudo"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de persona que tiene parentesco con otra."
+  },
+  {
+    "entry": "deudo",
+    "add": [
+      "Allegado"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de persona que tiene parentesco con otra."
+  },
+  {
+    "entry": "desden",
+    "add": [
+      "Altivez"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de orgullo que se muestra con frialdad o falta de estima."
+  },
+  {
+    "entry": "porfiar",
+    "add": [
+      "Altercar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de discutir o defender una postura con insistencia."
+  },
+  {
+    "entry": "renir",
+    "add": [
+      "Altercar",
+      "Amonestar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de discutir con otra persona."
+  },
+  {
+    "entry": "soberbio",
+    "add": [
+      "Altivo"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos describen a quien se cree superior a los demás."
+  },
+  {
+    "entry": "sosegar",
+    "add": [
+      "Amansar",
+      "Aquietar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos significan calmar o reducir la inquietud."
+  },
+  {
+    "entry": "amalgama",
+    "add": [
+      "Amasijo"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de mezcla de elementos distintos."
+  },
+  {
+    "entry": "mazacote",
+    "add": [
+      "Amasijo"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de masa espesa y poco suelta."
+  },
+  {
+    "entry": "livido",
+    "add": [
+      "Amoratado"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de color morado o azulado por un golpe."
+  },
+  {
+    "entry": "amordazar",
+    "add": [
+      "Enmudecer"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción figurada de impedir que alguien hable."
+  },
+  {
+    "entry": "apadrinar",
+    "add": [
+      "Amparar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de apoyar o proteger a alguien o un proyecto."
+  },
+  {
+    "entry": "respaldar",
+    "add": [
+      "Amparar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de proteger o apoyar a alguien."
+  },
+  {
+    "entry": "recriminar",
+    "add": [
+      "Amonestar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de reprender a alguien por su conducta."
+  },
+  {
+    "entry": "amigote",
+    "add": [
+      "Compadre"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En el uso informal de amigo de confianza."
+  },
+  {
+    "entry": "compadre",
+    "add": [
+      "Amigote"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En el uso informal de amigo de confianza."
+  },
+  {
+    "entry": "marginal",
+    "add": [
+      "Anecdótico"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de algo secundario o de poca importancia."
+  },
+  {
+    "entry": "empapar",
+    "add": [
+      "Anegar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos significan cubrir o mojar algo por completo con líquido."
+  },
+  {
+    "entry": "adjuntar",
+    "add": [
+      "Anexar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos significan añadir algo a un documento principal."
+  },
+  {
+    "entry": "confuso",
+    "add": [
+      "Anfibológico"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de algo difícil de entender por admitir más de una interpretación."
+  },
+  {
+    "entry": "anilla",
+    "add": [
+      "Argolla",
+      "Armella"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de aro usado para sujetar algo."
+  },
+  {
+    "entry": "brutalidad",
+    "add": [
+      "Animalada",
+      "Barbarie"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de acción cruel o grosera. En la acepción de violencia o crueldad excesiva."
+  },
+  {
+    "entry": "mania",
+    "add": [
+      "Animosidad"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de rechazo u hostilidad hacia alguien o algo."
+  },
+  {
+    "entry": "anochecer-hecho-llegada-noche",
+    "add": [
+      "Crepúsculo"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de luz tenue al caer la tarde."
+  },
+  {
+    "entry": "crepusculo",
+    "add": [
+      "Anochecer"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de luz tenue al caer la tarde."
+  },
+  {
+    "entry": "impresionar",
+    "add": [
+      "Anonadar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de dejar a alguien muy sorprendido."
+  },
+  {
+    "entry": "antojadizo",
+    "add": [
+      "Tornadizo",
+      "Veleidoso"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos describen a alguien que cambia de deseo u opinión con facilidad."
+  },
+  {
+    "entry": "tornadizo",
+    "add": [
+      "Antojadizo"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos describen a alguien que cambia de deseo u opinión con facilidad."
+  },
+  {
+    "entry": "oposicion",
+    "add": [
+      "Antítesis"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos nombran una contradicción o contraste entre ideas o cosas."
+  },
+  {
+    "entry": "varear",
+    "add": [
+      "Apalear"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de golpear con un palo o vara."
+  },
+  {
+    "entry": "aparente",
+    "add": [
+      "Manifiesto"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de algo visible o que se nota claramente."
+  },
+  {
+    "entry": "manifiesto",
+    "add": [
+      "Aparente"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de algo visible o que se nota claramente."
+  },
+  {
+    "entry": "marasmo",
+    "add": [
+      "Apatía"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de falta de actividad, ánimo o energía."
+  },
+  {
+    "entry": "apatico",
+    "add": [
+      "Abúlico"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos describen falta de interés, ganas o energía para actuar."
+  },
+  {
+    "entry": "abulico",
+    "add": [
+      "Apático"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos describen falta de interés, ganas o energía para actuar."
+  },
+  {
+    "entry": "apetitoso",
+    "add": [
+      "Exquisito",
+      "Incitante"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de comida que tiene muy buen sabor y da ganas de comer."
+  },
+  {
+    "entry": "exquisito",
+    "add": [
+      "Apetitoso"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de comida que tiene muy buen sabor y da ganas de comer."
+  },
+  {
+    "entry": "apisonar",
+    "add": [
+      "Aplanar"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de compactar y dejar llano el suelo."
+  },
+  {
+    "entry": "aplicado",
+    "add": [
+      "Laborioso"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos describen a alguien que trabaja con esfuerzo y atención."
+  },
+  {
+    "entry": "laborioso",
+    "add": [
+      "Aplicado"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos describen a alguien que trabaja con esfuerzo y atención."
+  },
+  {
+    "entry": "compostura",
+    "add": [
+      "Aplomo"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de calma y control de las propias emociones."
+  },
+  {
+    "entry": "inseguro",
+    "add": [
+      "Apocado"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de falta de confianza o ánimo."
+  },
+  {
+    "entry": "empaque",
+    "add": [
+      "Apostura"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de aspecto elegante, seguro o distinguido."
+  },
+  {
+    "entry": "anoso",
+    "add": [
+      "Arcaico"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de algo muy antiguo o de muchos años."
+  },
+  {
+    "entry": "esoterico",
+    "add": [
+      "Arcano"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "Ambos describen algo oculto, misterioso o difícil de entender."
+  },
+  {
+    "entry": "hermetico",
+    "add": [
+      "Arcano"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de algo oscuro, secreto o difícil de entender."
+  },
+  {
+    "entry": "arido",
+    "add": [
+      "Mustio"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de planta o vegetación seca y sin frescura."
+  },
+  {
+    "entry": "mustio",
+    "add": [
+      "Árido",
+      "Alicaído"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de planta o vegetación seca y sin frescura. En la acepción de estar triste o sin ánimo."
+  },
+  {
+    "entry": "molde",
+    "add": [
+      "Arquetipo",
+      "Dechado"
+    ],
+    "source": "MyThes (scripts/ingest/wip/mythes-es-candidates.json)",
+    "note": "En la acepción de modelo original o ejemplo que sirve de referencia. En la acepción figurada de persona que sirve de ejemplo para otras."
+  },
+  {
+    "entry": "nacer-river",
+    "add": [
+      "Aflorar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de un río que comienza su curso en un lugar; corresponde a Aflorar."
+  },
+  {
+    "entry": "soledad-sentimiento-aislamiento",
+    "add": [
+      "Aislamiento"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de sentirse aislado o sin compañía."
+  },
+  {
+    "entry": "soberbia",
+    "add": [
+      "Altivez"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de actitud de quien se cree mejor que los demás."
+  },
+  {
+    "entry": "round2450-escandalo-uproar",
+    "add": [
+      "Algarada",
+      "Barahúnda",
+      "Bulla"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de alboroto con mucho ruido. En la acepción de alboroto con mucho ruido. En la acepción de alboroto con mucho ruido."
+  },
+  {
+    "entry": "asomo",
+    "add": [
+      "Amago"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de señal o indicio de que algo existe o empieza."
+  },
+  {
+    "entry": "enchufe-influencia",
+    "add": [
+      "Amiguismo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción informal de ventaja obtenida por contactos; comparte con Amiguismo el favoritismo hacia conocidos."
+  },
+  {
+    "entry": "andrajo",
+    "add": [
+      "Jirón"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de pedazo desgarrado de tela o prenda."
+  },
+  {
+    "entry": "jiron",
+    "add": [
+      "Andrajo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de pedazo desgarrado de tela o prenda."
+  },
+  {
+    "entry": "apolillado",
+    "add": [
+      "Vetusto"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción figurada de algo muy antiguo o pasado de moda."
+  },
+  {
+    "entry": "vetusto",
+    "add": [
+      "Apolillado"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo muy antiguo; también se usa figuradamente para algo pasado de moda."
+  },
+  {
+    "entry": "avispado",
+    "add": [
+      "Sagaz"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de entender pronto las cosas y actuar con rapidez."
+  },
+  {
+    "entry": "sagaz",
+    "add": [
+      "Avispado"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de entender pronto una situación; Avispado destaca además la rapidez de acción."
+  },
+  {
+    "entry": "babador",
+    "add": [
+      "Pechero"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de prenda que protege la ropa de un niño al comer."
+  },
+  {
+    "entry": "pechero",
+    "add": [
+      "Babador"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de babero infantil, no en la acepción histórica de contribuyente."
+  },
+  {
+    "entry": "cayada",
+    "add": [
+      "Báculo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de bastón curvo usado por pastores."
+  },
+  {
+    "entry": "pertenecer-2",
+    "add": [
+      "Atañer"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de ser responsabilidad u obligación de alguien."
+  },
+  {
+    "entry": "agarrar-tomar-coger",
+    "add": [
+      "Atrapar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de coger algo con la mano."
+  },
+  {
+    "entry": "bastardear",
+    "add": [
+      "Adulterar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hacer que algo pierda sus cualidades originales."
+  },
+  {
+    "entry": "presumir",
+    "add": [
+      "Barruntar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de suponer algo a partir de señales."
+  },
+  {
+    "entry": "bajon",
+    "add": [
+      "Merma"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de descenso notable de una cantidad o nivel."
+  },
+  {
+    "entry": "berenjenal",
+    "add": [
+      "Embrollo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción figurada de situación complicada."
+  },
+  {
+    "entry": "momio-2",
+    "add": [
+      "Bicoca"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción informal de ganga que se consigue por poco dinero o esfuerzo."
+  },
+  {
+    "entry": "pazguato",
+    "add": [
+      "Bobalicón"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de persona ingenua y fácil de engañar."
+  },
+  {
+    "entry": "bombeo",
+    "add": [
+      "Pandeo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de curvatura producida por la deformación de una superficie."
+  },
+  {
+    "entry": "pandeo",
+    "add": [
+      "Bombeo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de curvatura que aparece cuando algo se deforma."
+  },
+  {
+    "entry": "brecha",
+    "add": [
+      "Boquete"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de abertura en una pared u otra superficie."
+  },
+  {
+    "entry": "esquema",
+    "add": [
+      "Bosquejo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de dibujo sencillo que muestra las partes principales de algo."
+  },
+  {
+    "entry": "esplendor",
+    "add": [
+      "Brillantez"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de brillo muy intenso."
+  },
+  {
+    "entry": "mecer",
+    "add": [
+      "Brizar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de mover suavemente de un lado a otro."
+  },
+  {
+    "entry": "bufar",
+    "add": [
+      "Resollar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de expulsar el aire con ruido."
+  },
+  {
+    "entry": "resollar",
+    "add": [
+      "Bufar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de respirar con fuerza y hacer ruido al expulsar el aire."
+  },
+  {
+    "entry": "bujia",
+    "add": [
+      "Candela"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción antigua de unidad para medir la intensidad luminosa."
+  },
+  {
+    "entry": "candela",
+    "add": [
+      "Bujía"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de unidad de intensidad luminosa."
+  },
+  {
+    "entry": "sosegado",
+    "add": [
+      "Cachazudo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de persona tranquila y sin agitación."
+  },
+  {
+    "entry": "cachetear",
+    "add": [
+      "Sopapear"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de dar una bofetada."
+  },
+  {
+    "entry": "sopapear",
+    "add": [
+      "Cachetear"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de dar una o varias bofetadas."
+  },
+  {
+    "entry": "cachiporra",
+    "add": [
+      "Maza"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de palo o arma pesada con cabeza gruesa."
+  },
+  {
+    "entry": "maza",
+    "add": [
+      "Cachiporra"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de arma o herramienta pesada para golpear."
+  },
+  {
+    "entry": "fragmento",
+    "add": [
+      "Cacho"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de parte separada de algo."
+  },
+  {
+    "entry": "round2438-errar-wander",
+    "add": [
+      "Callejear"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de ir de un lugar a otro sin rumbo fijo."
+  },
+  {
+    "entry": "paparrucha",
+    "add": [
+      "Camelo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de noticia falsa y absurda."
+  },
+  {
+    "entry": "traza",
+    "add": [
+      "Cariz"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de aspecto o apariencia de algo."
+  },
+  {
+    "entry": "categorico",
+    "add": [
+      "Rotundo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de afirmar algo con firmeza y sin dudas."
+  },
+  {
+    "entry": "rotundo",
+    "add": [
+      "Categórico"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de expresar algo con firmeza y sin dudas."
+  },
+  {
+    "entry": "brutalidad-accion-torpe-o-cruel",
+    "add": [
+      "Burrada"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de acción grosera o cruel."
+  },
+  {
+    "entry": "round3354-ligereza-agility",
+    "add": [
+      "Celeridad"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de rapidez y facilidad al moverse."
+  },
+  {
+    "entry": "embriaguez",
+    "add": [
+      "Cogorza"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de estado producido por beber demasiado alcohol."
+  },
+  {
+    "entry": "comadre",
+    "add": [
+      "Matrona"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de mujer que ayuda en un parto."
+  },
+  {
+    "entry": "matrona",
+    "add": [
+      "Comadre"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de profesional que atiende durante el embarazo y el parto."
+  },
+  {
+    "entry": "encomienda",
+    "add": [
+      "Cometido"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de tarea que se pide a alguien que haga."
+  },
+  {
+    "entry": "comezon",
+    "add": [
+      "Escozor"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de picor molesto en la piel."
+  },
+  {
+    "entry": "round2472-escozor-body",
+    "add": [
+      "Comezón"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción corporal de dolor o picor parecido a una quemadura."
+  },
+  {
+    "entry": "condensar-summarize",
+    "add": [
+      "Compendiar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de reducir un texto a sus ideas principales."
+  },
+  {
+    "entry": "round2521-esquema-summary",
+    "add": [
+      "Compendio"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de resumen de las ideas principales de un texto."
+  },
+  {
+    "entry": "conllevar",
+    "add": [
+      "Entrañar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de implicar algo o traer una consecuencia."
+  },
+  {
+    "entry": "entranar",
+    "add": [
+      "Conllevar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de contener o implicar algo."
+  },
+  {
+    "entry": "congregar",
+    "add": [
+      "Juntar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de reunir personas en un lugar."
+  },
+  {
+    "entry": "madriguera",
+    "add": [
+      "Cubil"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de cueva o túnel donde viven o se refugian animales."
+  },
+  {
+    "entry": "linde",
+    "add": [
+      "Confín"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de límite que separa terrenos o territorios."
+  },
+  {
+    "entry": "connatural",
+    "add": [
+      "Congénito"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de cualidad propia de alguien por naturaleza desde su nacimiento."
+  },
+  {
+    "entry": "ingenito",
+    "add": [
+      "Congénito"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de cualidad que forma parte de alguien desde que nace."
+  },
+  {
+    "entry": "contrito",
+    "add": [
+      "Compungido"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de sentir arrepentimiento sincero."
+  },
+  {
+    "entry": "compungido",
+    "add": [
+      "Contrito"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de estar arrepentido por algo."
+  },
+  {
+    "entry": "cristalino",
+    "add": [
+      "Diáfano"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de transparente o claro."
+  },
+  {
+    "entry": "diafano",
+    "add": [
+      "Cristalino"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de dejar pasar casi toda la luz."
+  },
+  {
+    "entry": "deglutir",
+    "add": [
+      "Engullir"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de tragar alimentos."
+  },
+  {
+    "entry": "engullir",
+    "add": [
+      "Deglutir"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de tragar la comida."
+  },
+  {
+    "entry": "embebecer",
+    "add": [
+      "Deleitar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de entretener o deleitar mucho a alguien."
+  },
+  {
+    "entry": "deleznable",
+    "add": [
+      "Quebradizo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de que se rompe o deshace con facilidad."
+  },
+  {
+    "entry": "quebradizo",
+    "add": [
+      "Deleznable"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de que se rompe con facilidad."
+  },
+  {
+    "entry": "desestimar",
+    "add": [
+      "Denegar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de rechazar una petición o propuesta."
+  },
+  {
+    "entry": "enviciar",
+    "add": [
+      "Depravar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hacer que alguien adquiera un hábito dañino."
+  },
+  {
+    "entry": "descaro",
+    "add": [
+      "Frescura"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de atrevimiento o falta de vergüenza; destino a la acepción específica de Frescura."
+  },
+  {
+    "entry": "pesadumbre",
+    "add": [
+      "Desconsuelo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de pena o disgusto profundo."
+  },
+  {
+    "entry": "desecar",
+    "add": [
+      "Deshidratar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hacer que algo pierda agua o humedad; Deshidratar ya incluye Desecar."
+  },
+  {
+    "entry": "ronoso",
+    "add": [
+      "Desaseado"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de estar muy sucio o cubierto de mugre."
+  },
+  {
+    "entry": "grima",
+    "add": [
+      "Desagrado"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de sensación de desagrado que provoca algo."
+  },
+  {
+    "entry": "desfavorable",
+    "add": [
+      "Aciago"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de una circunstancia adversa o que trae desgracia."
+  },
+  {
+    "entry": "docto",
+    "add": [
+      "Culto"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de una persona con muchos conocimientos adquiridos por estudio."
+  },
+  {
+    "entry": "culto",
+    "add": [
+      "Docto"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de persona con conocimientos adquiridos al estudiar o leer."
+  },
+  {
+    "entry": "distrito",
+    "add": [
+      "Circunscripción"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de división territorial para fines administrativos, electorales o judiciales."
+  },
+  {
+    "entry": "circunscripcion",
+    "add": [
+      "Distrito"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de territorio organizado para una función pública."
+  },
+  {
+    "entry": "dobladura",
+    "add": [
+      "Doblez"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de pliegue que se forma al doblar algo."
+  },
+  {
+    "entry": "doblez",
+    "add": [
+      "Dobladura"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de pliegue que queda al doblar un material."
+  },
+  {
+    "entry": "efimero",
+    "add": [
+      "Temporal"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo que dura un tiempo limitado."
+  },
+  {
+    "entry": "temporal",
+    "add": [
+      "Efímero"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo que dura poco o un tiempo limitado."
+  },
+  {
+    "entry": "efusivo",
+    "add": [
+      "Expansivo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de mostrar los sentimientos con facilidad e intensidad; destino a la ficha específica de Expansivo."
+  },
+  {
+    "entry": "egolatria",
+    "add": [
+      "Egocentrismo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de admiración o atención excesiva por uno mismo."
+  },
+  {
+    "entry": "egocentrismo",
+    "add": [
+      "Egolatría"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de valorar excesivamente la propia persona o perspectiva."
+  },
+  {
+    "entry": "emancipacion",
+    "add": [
+      "Independencia"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de adquirir independencia frente a una autoridad o dependencia."
+  },
+  {
+    "entry": "independencia",
+    "add": [
+      "Emancipación"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción general de dejar de depender de una autoridad o persona."
+  },
+  {
+    "entry": "emparentar-marriage",
+    "add": [
+      "Entroncar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de establecer parentesco con una familia o persona."
+  },
+  {
+    "entry": "round2409-entroncar-parentage",
+    "add": [
+      "Emparentar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de tener parentesco con una familia o persona."
+  },
+  {
+    "entry": "empecinado",
+    "add": [
+      "Pertinaz"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de mantener una opinión o decisión con terquedad."
+  },
+  {
+    "entry": "pertinaz",
+    "add": [
+      "Empecinado"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de mantener una opinión o decisión con terquedad."
+  },
+  {
+    "entry": "empotrar",
+    "add": [
+      "Incrustar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de fijar algo dentro o sobre una superficie."
+  },
+  {
+    "entry": "emular-compete",
+    "add": [
+      "Pugnar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de competir para igualar los logros de alguien."
+  },
+  {
+    "entry": "pugnar",
+    "add": [
+      "Emular"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de competir contra alguien."
+  },
+  {
+    "entry": "empunar-grasp",
+    "add": [
+      "Agarrar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de sujetar algo con el puño."
+  },
+  {
+    "entry": "agarrar",
+    "add": [
+      "Empuñar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de sujetar algo con fuerza con la mano."
+  },
+  {
+    "entry": "dislate",
+    "add": [
+      "Irracionalidad"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de acción o palabra absurda, carente de razón."
+  },
+  {
+    "entry": "irracionalidad",
+    "add": [
+      "Dislate"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de falta de razón o lógica."
+  },
+  {
+    "entry": "dictamen",
+    "add": [
+      "Informe"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de opinión formal o evaluación de un asunto."
+  },
+  {
+    "entry": "informe",
+    "add": [
+      "Dictamen"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de opinión sobre un asunto tras estudiarlo."
+  },
+  {
+    "entry": "encrespar-anger",
+    "add": [
+      "Enfurecer"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de irritar o enfadar mucho a alguien."
+  },
+  {
+    "entry": "enfurecer",
+    "add": [
+      "Encrespar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hacer que alguien se enfade muchísimo."
+  },
+  {
+    "entry": "enemistar",
+    "add": [
+      "Malquistar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hacer que dos personas se vuelvan enemigas."
+  },
+  {
+    "entry": "round2357-enigma-mystery",
+    "add": [
+      "Quisicosa"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción informal de misterio o pregunta difícil de resolver."
+  },
+  {
+    "entry": "enigmatico",
+    "add": [
+      "Hermético"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo difícil de entender o explicar; destino a la acepción figurada de Hermético."
+  },
+  {
+    "entry": "round2364-enlazar-relacion",
+    "add": [
+      "Emparentar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de establecer una relación entre personas, ideas o cosas."
+  },
+  {
+    "entry": "enojo",
+    "add": [
+      "Disgusto"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de fastidio o enfado causado por algo."
+  },
+  {
+    "entry": "disgusto-2",
+    "add": [
+      "Enojo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de fastidio o enfado causado por algo."
+  },
+  {
+    "entry": "enojo",
+    "add": [
+      "Malhumor"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción general de malestar o enfado."
+  },
+  {
+    "entry": "malhumor",
+    "add": [
+      "Enojo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de estado de irritación o enfado."
+  },
+  {
+    "entry": "enrabiar",
+    "add": [
+      "Irritar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de causar molestia o enfado; destino a la acepción emocional de Irritar."
+  },
+  {
+    "entry": "round3205-irritar-emocional",
+    "add": [
+      "Enrabiar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de causar enfado."
+  },
+  {
+    "entry": "enrabietar",
+    "add": [
+      "Enfurecer"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hacer que alguien se enfade mucho."
+  },
+  {
+    "entry": "enfurecer",
+    "add": [
+      "Enrabietar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hacer que alguien se enfade muchísimo."
+  },
+  {
+    "entry": "round2394-entorpecer-hinder",
+    "add": [
+      "Estorbar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hacer más difícil o lenta una actividad."
+  },
+  {
+    "entry": "estorbar",
+    "add": [
+      "Entorpecer"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de dificultar una actividad."
+  },
+  {
+    "entry": "round2427-epitome-rhetorical",
+    "add": [
+      "Sinopsis"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de resumen breve al final de un discurso."
+  },
+  {
+    "entry": "erudito",
+    "add": [
+      "Culto",
+      "Letrado"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de persona con muchos estudios o conocimientos."
+  },
+  {
+    "entry": "culto",
+    "add": [
+      "Erudito"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de persona con conocimientos adquiridos mediante el estudio o la lectura."
+  },
+  {
+    "entry": "letrado",
+    "add": [
+      "Erudito"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de persona con muchos estudios o conocimientos."
+  },
+  {
+    "entry": "escalofrio",
+    "add": [
+      "Repeluzno"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de sensación repentina de frío que puede hacer temblar."
+  },
+  {
+    "entry": "round2447-escamar-suspicion",
+    "add": [
+      "Sospechar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de empezar a desconfiar de alguien o algo."
+  },
+  {
+    "entry": "round2478-escudrinador",
+    "add": [
+      "Indagador"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de persona que busca averiguar asuntos ocultos."
+  },
+  {
+    "entry": "round2472-escozor-emotional",
+    "add": [
+      "Resquemor"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de dolor emocional causado por una pena u ofensa."
+  },
+  {
+    "entry": "round2476-escualidez",
+    "add": [
+      "Flaqueza"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de delgadez extrema del cuerpo; destino a la acepción física de Flaqueza."
+  },
+  {
+    "entry": "round2692-flaqueza-fisica",
+    "add": [
+      "Escualidez"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de delgadez extrema del cuerpo."
+  },
+  {
+    "entry": "round2477-escudar-escudo",
+    "add": [
+      "Resguardar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de proteger a alguien de un golpe o daño."
+  },
+  {
+    "entry": "round2478-escudrinar",
+    "add": [
+      "Registrar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de examinar algo con mucho cuidado para conocer sus detalles."
+  },
+  {
+    "entry": "round2494-espantada-human-withdrawal",
+    "add": [
+      "Escape"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de retirada repentina de alguien por miedo."
+  },
+  {
+    "entry": "round2507-espesura-woodland",
+    "add": [
+      "Matorral"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de lugar con árboles y arbustos muy juntos; destino a la acepción de conjunto espeso de arbustos."
+  },
+  {
+    "entry": "espumarajo",
+    "add": [
+      "Salivazo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de porción espesa y espumosa de saliva que sale de la boca."
+  },
+  {
+    "entry": "esquematizar",
+    "add": [
+      "Condensar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de resumir las ideas principales de un texto."
+  },
+  {
+    "entry": "establecer",
+    "add": [
+      "Instituir"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de crear o establecer oficialmente una institución o norma."
+  },
+  {
+    "entry": "entumecimiento",
+    "add": [
+      "Insensibilización"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de reducción o pérdida de sensibilidad en una parte del cuerpo."
+  },
+  {
+    "entry": "insensibilizacion",
+    "add": [
+      "Entumecimiento"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción física de reducción o pérdida de sensibilidad."
+  },
+  {
+    "entry": "enviscar",
+    "add": [
+      "Provocar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de avivar el enojo de varias personas."
+  },
+  {
+    "entry": "enhiesto",
+    "add": [
+      "Tieso"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo levantado y derecho, con rigidez."
+  },
+  {
+    "entry": "estofa-quality-or-condition-of-person-or-thing",
+    "add": [
+      "Calaña"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de calidad o carácter de una persona o cosa, a menudo con desprecio."
+  },
+  {
+    "entry": "estorbo",
+    "add": [
+      "Impedimento"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo que dificulta el paso o una actividad."
+  },
+  {
+    "entry": "impedimento",
+    "add": [
+      "Estorbo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de dificultad que impide o retrasa algo."
+  },
+  {
+    "entry": "estrambotico",
+    "add": [
+      "Atípico"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo muy raro o fuera de lo común."
+  },
+  {
+    "entry": "atipico",
+    "add": [
+      "Estrambótico"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo que se aparta de lo habitual."
+  },
+  {
+    "entry": "estructurar",
+    "add": [
+      "Disponer"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de organizar las partes de algo dándoles un orden claro."
+  },
+  {
+    "entry": "disponer",
+    "add": [
+      "Estructurar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de poner las cosas en un orden determinado."
+  },
+  {
+    "entry": "etereo",
+    "add": [
+      "Ingrávido"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo muy ligero o que parece no tener peso."
+  },
+  {
+    "entry": "exceso",
+    "add": [
+      "Desmán"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de cantidad mayor de la necesaria o habitual."
+  },
+  {
+    "entry": "excitante",
+    "add": [
+      "Arrebatador"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo que despierta mucho interés o entusiasmo."
+  },
+  {
+    "entry": "arrebatador",
+    "add": [
+      "Excitante"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo que cautiva o despierta una emoción fuerte."
+  },
+  {
+    "entry": "excoriar",
+    "add": [
+      "Escoriar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de lastimar o desgastar la piel."
+  },
+  {
+    "entry": "round2471-escoriar",
+    "add": [
+      "Excoriar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de raspar o arrancar parte de la piel."
+  },
+  {
+    "entry": "exegesis",
+    "add": [
+      "Glosa"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de explicación detallada del sentido de un texto."
+  },
+  {
+    "entry": "expandir",
+    "add": [
+      "Dilatar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hacer que algo ocupe más espacio."
+  },
+  {
+    "entry": "dilatar",
+    "add": [
+      "Expandir"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de extender algo en el espacio."
+  },
+  {
+    "entry": "expoliar",
+    "add": [
+      "Desposeer"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de quitar injustamente a alguien sus bienes o derechos."
+  },
+  {
+    "entry": "desposeer",
+    "add": [
+      "Expoliar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de quitar a alguien lo que posee."
+  },
+  {
+    "entry": "exquisito",
+    "add": [
+      "Sabroso"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo de calidad o sabor muy buenos."
+  },
+  {
+    "entry": "extrarradio",
+    "add": [
+      "Periferia"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de zona situada en las afueras de una ciudad."
+  },
+  {
+    "entry": "round2608-exudar-intransitive",
+    "add": [
+      "Segregar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de salir poco a poco un líquido por poros o grietas; destino a la ficha de producir y liberar una sustancia."
+  },
+  {
+    "entry": "segregar-produce-and-release-substance",
+    "add": [
+      "Exudar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de producir y liberar una sustancia en el cuerpo."
+  },
+  {
+    "entry": "round2620-falaz-person",
+    "add": [
+      "Artero",
+      "Capcioso"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de una persona que miente o engaña."
+  },
+  {
+    "entry": "familiaridad",
+    "add": [
+      "Llaneza"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de trato cercano y familiar entre personas."
+  },
+  {
+    "entry": "evangelizador",
+    "add": [
+      "Misionero"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de persona que da a conocer la fe cristiana."
+  },
+  {
+    "entry": "misionero",
+    "add": [
+      "Evangelizador"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de persona que viaja para difundir una religión."
+  },
+  {
+    "entry": "round2495-espanto-ghost",
+    "add": [
+      "Espectro"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de fantasma o imagen de una persona muerta."
+  },
+  {
+    "entry": "fastidiar",
+    "add": [
+      "Incordiar",
+      "Jorobar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de causar molestia o aburrimiento a alguien."
+  },
+  {
+    "entry": "fastidio",
+    "add": [
+      "Disgusto"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de molestia o malestar causado por algo."
+  },
+  {
+    "entry": "filfa",
+    "add": [
+      "Bulo",
+      "Fábula"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de mentira o afirmación sin fundamento."
+  },
+  {
+    "entry": "bulo",
+    "add": [
+      "Filfa"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de noticia o mensaje falso que se difunde como verdadero."
+  },
+  {
+    "entry": "filipica",
+    "add": [
+      "Rapapolvo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de reprimenda larga y muy dura."
+  },
+  {
+    "entry": "rapapolvo",
+    "add": [
+      "Filípica"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de regaño fuerte."
+  },
+  {
+    "entry": "follar",
+    "add": [
+      "Copular"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción vulgar de tener relaciones sexuales."
+  },
+  {
+    "entry": "copular",
+    "add": [
+      "Follar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de unirse sexualmente."
+  },
+  {
+    "entry": "follon",
+    "add": [
+      "Bronca",
+      "Vocerío",
+      "Trapatiesta"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de alboroto o discusión con mucho ruido y desorden."
+  },
+  {
+    "entry": "bronca",
+    "add": [
+      "Follón"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de pelea o discusión fuerte y ruidosa."
+  },
+  {
+    "entry": "follonero",
+    "add": [
+      "Bullicioso"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de quien suele causar alborotos."
+  },
+  {
+    "entry": "bullicioso",
+    "add": [
+      "Follonero"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de quien hace ruido o se mueve mucho."
+  },
+  {
+    "entry": "formular",
+    "add": [
+      "Exponer"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de expresar una idea o pregunta con palabras; destino a la acepción de explicar una idea de forma ordenada."
+  },
+  {
+    "entry": "forrar",
+    "add": [
+      "Tapizar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de cubrir una superficie con un material protector."
+  },
+  {
+    "entry": "tapizar",
+    "add": [
+      "Forrar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de cubrir un mueble o superficie con tela."
+  },
+  {
+    "entry": "fortuito",
+    "add": [
+      "Azaroso"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo que ocurre por casualidad y sin estar previsto."
+  },
+  {
+    "entry": "azaroso",
+    "add": [
+      "Fortuito"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo que depende del azar."
+  },
+  {
+    "entry": "fragoso",
+    "add": [
+      "Escabroso"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de terreno difícil de recorrer por sus irregularidades."
+  },
+  {
+    "entry": "escabroso",
+    "add": [
+      "Fragoso"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de terreno con muchas irregularidades que dificultan el paso."
+  },
+  {
+    "entry": "francachela",
+    "add": [
+      "Juerga"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de reunión alegre para comer, beber y divertirse."
+  },
+  {
+    "entry": "juerga",
+    "add": [
+      "Francachela"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de fiesta muy animada en la que la gente se divierte."
+  },
+  {
+    "entry": "frustrar-spoil",
+    "add": [
+      "Malograr",
+      "Chafar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hacer que un plan o intento salga mal."
+  },
+  {
+    "entry": "round3444-malograr-fail",
+    "add": [
+      "Frustrar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de no conseguir lo que se esperaba."
+  },
+  {
+    "entry": "chafar",
+    "add": [
+      "Frustrar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de estropear un plan o quitar una ilusión."
+  },
+  {
+    "entry": "fulgor",
+    "add": [
+      "Esplendor"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de luz intensa y brillante."
+  },
+  {
+    "entry": "esplendor",
+    "add": [
+      "Fulgor"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de brillo muy intenso."
+  },
+  {
+    "entry": "fundamental",
+    "add": [
+      "Imprescindible"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo esencial o básico."
+  },
+  {
+    "entry": "imprescindible",
+    "add": [
+      "Fundamental"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo tan necesario que no se puede prescindir de ello."
+  },
+  {
+    "entry": "futil",
+    "add": [
+      "Insulso"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo aburrido o de poca importancia."
+  },
+  {
+    "entry": "round3164-insulso-sin-interes",
+    "add": [
+      "Fútil"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo con poca gracia o que resulta aburrido."
+  },
+  {
+    "entry": "galeno",
+    "add": [
+      "Facultativo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de médico."
+  },
+  {
+    "entry": "facultativo",
+    "add": [
+      "Galeno"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de médico que atiende a una persona."
+  },
+  {
+    "entry": "germinar",
+    "add": [
+      "Principiar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción figurada de una idea que empieza a surgir."
+  },
+  {
+    "entry": "giboso",
+    "add": [
+      "Contrahecho"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de tener joroba o el cuerpo encorvado."
+  },
+  {
+    "entry": "gordinflas",
+    "add": [
+      "Obeso"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de persona muy gorda."
+  },
+  {
+    "entry": "garguero",
+    "add": [
+      "Tragadero"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de conducto de la garganta por donde pasan el aire y los alimentos."
+  },
+  {
+    "entry": "tragadero",
+    "add": [
+      "Garguero"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de conducto de la garganta por donde pasan los alimentos."
+  },
+  {
+    "entry": "generosidad",
+    "add": [
+      "Liberalidad"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de compartir o dar sin esperar recompensa."
+  },
+  {
+    "entry": "grandilocuente",
+    "add": [
+      "Altisonante",
+      "Rimbombante"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hablar o escribir con solemnidad exagerada."
+  },
+  {
+    "entry": "gregueria",
+    "add": [
+      "Algarabía"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de gritería o ruido de muchas voces."
+  },
+  {
+    "entry": "algarabia",
+    "add": [
+      "Greguería"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de griterío de varias personas que hablan a la vez."
+  },
+  {
+    "entry": "round2879-gresca-fight",
+    "add": [
+      "Escándalo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de pelea o discusión fuerte entre varias personas; destino a la acepción de alboroto con mucho ruido."
+  },
+  {
+    "entry": "round2450-escandalo-uproar",
+    "add": [
+      "Gresca"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de alboroto con mucho ruido."
+  },
+  {
+    "entry": "gazuza",
+    "add": [
+      "Voracidad"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hambre intensa."
+  },
+  {
+    "entry": "gozne",
+    "add": [
+      "Coyuntura"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de pieza móvil que une una puerta con su marco, comparable a una articulación."
+  },
+  {
+    "entry": "gracejo",
+    "add": [
+      "Salero"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de habilidad para hacer reír al hablar o escribir."
+  },
+  {
+    "entry": "salero",
+    "add": [
+      "Gracejo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de gracia y soltura al hablar o actuar."
+  },
+  {
+    "entry": "hecatombe",
+    "add": [
+      "Tragedia"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de desgracia muy grande con muertes y daños; destino al sentido de suceso muy desgraciado."
+  },
+  {
+    "entry": "tragedia-disastrous-event",
+    "add": [
+      "Hecatombe"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de suceso muy desgraciado que causa gran sufrimiento."
+  },
+  {
+    "entry": "hender",
+    "add": [
+      "Resquebrajar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de abrir una grieta en una superficie."
+  },
+  {
+    "entry": "heterogeneo",
+    "add": [
+      "Dispar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de conjunto formado por partes diferentes entre sí."
+  },
+  {
+    "entry": "dispar",
+    "add": [
+      "Heterogéneo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de cosas distintas o desiguales."
+  },
+  {
+    "entry": "round2983-hidalguia-generosity",
+    "add": [
+      "Liberalidad"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de generosidad y bondad al tratar a otros."
+  },
+  {
+    "entry": "hipnotico-medicamento",
+    "add": [
+      "Narcótico"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de medicamento que ayuda a dormir."
+  },
+  {
+    "entry": "hito",
+    "add": [
+      "Jalón"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de señal fija que marca una distancia o punto de medición."
+  },
+  {
+    "entry": "jalon",
+    "add": [
+      "Hito"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de vara que marca un punto al medir un terreno."
+  },
+  {
+    "entry": "homogeneizar",
+    "add": [
+      "Igualar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hacer que varias cosas sigan un mismo criterio."
+  },
+  {
+    "entry": "idear",
+    "add": [
+      "Trazar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de pensar y planear una idea; destino a la ficha de planear los detalles de un proyecto."
+  },
+  {
+    "entry": "trazar-plan-project-or-route",
+    "add": [
+      "Idear"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de planear los detalles de un proyecto o recorrido."
+  },
+  {
+    "entry": "round3057-ilustrar-understanding",
+    "add": [
+      "Esclarecer"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de ayudar a alguien a entender mejor algo."
+  },
+  {
+    "entry": "esclarecer",
+    "add": [
+      "Ilustrar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hacer que algo resulte más claro."
+  },
+  {
+    "entry": "round3059-imberbe-inexperienced",
+    "add": [
+      "Pipiolo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de joven que aún tiene poca experiencia."
+  },
+  {
+    "entry": "pipiolo",
+    "add": [
+      "Imberbe"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción informal de persona nueva y sin experiencia."
+  },
+  {
+    "entry": "round3063-impenetrable-incomprensible",
+    "add": [
+      "Inaccesible"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo tan difícil de entender que parece imposible comprenderlo."
+  },
+  {
+    "entry": "round3079-inaccesible-incomprensible",
+    "add": [
+      "Impenetrable"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo difícil de comprender por su forma de explicación."
+  },
+  {
+    "entry": "impertinencia-inoportunidad",
+    "add": [
+      "Zanganada"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de palabra o acción molesta por llegar en mal momento."
+  },
+  {
+    "entry": "zanganada",
+    "add": [
+      "Impertinencia"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción informal de acción o comentario torpe y fuera de lugar."
+  },
+  {
+    "entry": "round3067-impio-hostil",
+    "add": [
+      "Blasfemo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de tratar una religión o lo sagrado con desprecio."
+  },
+  {
+    "entry": "blasfemo",
+    "add": [
+      "Impío"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de decir palabras ofensivas sobre lo sagrado."
+  },
+  {
+    "entry": "importunar",
+    "add": [
+      "Hostigar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de molestar repetidamente a una persona."
+  },
+  {
+    "entry": "round3028-hostigar-harass",
+    "add": [
+      "Importunar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de molestar repetidamente a una persona."
+  },
+  {
+    "entry": "round3074-improcedente-inadecuado",
+    "add": [
+      "Intempestivo",
+      "Extemporáneo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo que no resulta adecuado para la situación, especialmente por ocurrir en mal momento."
+  },
+  {
+    "entry": "round3077-impulso-deseo-repentino",
+    "add": [
+      "Rapto"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de deseo repentino de hacer algo sin pensarlo."
+  },
+  {
+    "entry": "rapto-2",
+    "add": [
+      "Impulso"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de impulso fuerte que aparece de repente."
+  },
+  {
+    "entry": "inepto",
+    "add": [
+      "Inhábil"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de carecer de habilidad para hacer algo."
+  },
+  {
+    "entry": "inhabil",
+    "add": [
+      "Inepto"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de tener poca habilidad para hacer algo."
+  },
+  {
+    "entry": "infecundo",
+    "add": [
+      "Baldío"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de terreno que no produce frutos o no se cultiva."
+  },
+  {
+    "entry": "round3128-inflacion-abundance",
+    "add": [
+      "Demasía"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de abundancia excesiva de personas o cosas."
+  },
+  {
+    "entry": "round3131-infortunado-bringer",
+    "add": [
+      "Funesto"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo que trae mala suerte o causa una desgracia."
+  },
+  {
+    "entry": "round3131-infortunio-state",
+    "add": [
+      "Fatalidad"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de situación desgraciada que causa daño o sufrimiento."
+  },
+  {
+    "entry": "ingeniar",
+    "add": [
+      "Trazar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de idear algo con habilidad; destino a la ficha de planear los detalles de un proyecto."
+  },
+  {
+    "entry": "ingente",
+    "add": [
+      "Exorbitante"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo muy grande o numeroso."
+  },
+  {
+    "entry": "ininteligible",
+    "add": [
+      "Inaccesible"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo difícil de entender; destino a la acepción figurada de Inaccesible."
+  },
+  {
+    "entry": "injuriar",
+    "add": [
+      "Denostar",
+      "Vilipendiar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de ofender a alguien con palabras y dañar su reputación."
+  },
+  {
+    "entry": "inmodestia",
+    "add": [
+      "Soberbia"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de falta de humildad al hablar de uno mismo."
+  },
+  {
+    "entry": "innoble",
+    "add": [
+      "Ignominioso",
+      "Infame"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de conducta deshonrosa o falta de honra."
+  },
+  {
+    "entry": "innovador",
+    "add": [
+      "Original"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de introducir ideas, métodos o productos nuevos."
+  },
+  {
+    "entry": "insensatez",
+    "add": [
+      "Desatino"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de acto poco razonable o falta de prudencia."
+  },
+  {
+    "entry": "insertar",
+    "add": [
+      "Entreverar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de poner algo dentro o mezclarlo con otras cosas."
+  },
+  {
+    "entry": "entreverar",
+    "add": [
+      "Insertar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de mezclar algo con otras cosas."
+  },
+  {
+    "entry": "insigne",
+    "add": [
+      "Ilustre"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de alguien que destaca por su fama o méritos."
+  },
+  {
+    "entry": "ilustre",
+    "add": [
+      "Insigne"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de alguien famoso por sus méritos o acciones."
+  },
+  {
+    "entry": "instigar",
+    "add": [
+      "Acuciar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de animar a alguien a actuar, a menudo con insistencia."
+  },
+  {
+    "entry": "insumiso",
+    "add": [
+      "Indómito"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de resistirse a obedecer o dejarse controlar."
+  },
+  {
+    "entry": "round3115-indomito-figurative",
+    "add": [
+      "Insumiso"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de no dejarse vencer ni controlar."
+  },
+  {
+    "entry": "insurgente",
+    "add": [
+      "Indócil"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de rebelarse contra una autoridad o resistirse a obedecer."
+  },
+  {
+    "entry": "instruir",
+    "add": [
+      "Ilustrar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de enseñar una materia o habilidad; destino a la acepción de ayudar a entender."
+  },
+  {
+    "entry": "interpretar",
+    "add": [
+      "Glosar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de explicar o entender el sentido de un texto."
+  },
+  {
+    "entry": "intriga",
+    "add": [
+      "Añagaza",
+      "Artificio"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de plan secreto o engaño para perjudicar a alguien."
+  },
+  {
+    "entry": "intrincado",
+    "add": [
+      "Enredoso",
+      "Laberíntico"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo complicado de entender o resolver."
+  },
+  {
+    "entry": "introducir",
+    "add": [
+      "Encajar",
+      "Empotrar",
+      "Engastar",
+      "Incrustar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción general de poner algo dentro de un espacio; las fichas de destino conservan sus sentidos más específicos."
+  },
+  {
+    "entry": "irreconciliable",
+    "add": [
+      "Antagónico"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de no poder llegar a un acuerdo con otra persona o idea."
+  },
+  {
+    "entry": "antagonico",
+    "add": [
+      "Irreconciliable"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de oponerse a otra idea, persona o fuerza."
+  },
+  {
+    "entry": "round3205-irritar-emocional",
+    "add": [
+      "Disgustar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de causar molestia o enfado."
+  },
+  {
+    "entry": "disgustar",
+    "add": [
+      "Irritar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de causar enfado o molestia."
+  },
+  {
+    "entry": "jactancioso",
+    "add": [
+      "Soberbio"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de presumir de los propios logros o cualidades con arrogancia."
+  },
+  {
+    "entry": "jactarse",
+    "add": [
+      "Presumir"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hablar con orgullo de los propios logros o cualidades."
+  },
+  {
+    "entry": "presumir",
+    "add": [
+      "Jactarse"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hablar con orgullo de uno mismo o de los propios logros."
+  },
+  {
+    "entry": "jerga",
+    "add": [
+      "Jerigonza"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de lenguaje de un grupo que puede resultar difícil de entender."
+  },
+  {
+    "entry": "jerigonza",
+    "add": [
+      "Jerga"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de lenguaje difícil de entender o propio de un grupo."
+  },
+  {
+    "entry": "jugarreta",
+    "add": [
+      "Engaño"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de mala pasada que sorprende o perjudica a alguien."
+  },
+  {
+    "entry": "jumera",
+    "add": [
+      "Embriaguez"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción informal de borrachera causada por beber demasiado alcohol."
+  },
+  {
+    "entry": "rucio",
+    "add": [
+      "Jumento"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de asno de pelo gris o blanquecino."
+  },
+  {
+    "entry": "jungla",
+    "add": [
+      "Floresta"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de terreno con vegetación muy espesa."
+  },
+  {
+    "entry": "laboriosidad",
+    "add": [
+      "Tenacidad",
+      "Tesón"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de trabajar con esfuerzo y constancia."
+  },
+  {
+    "entry": "laborioso",
+    "add": [
+      "Dificultoso"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de una tarea que requiere mucho trabajo o esfuerzo."
+  },
+  {
+    "entry": "round3283-lacrimoso-complaining",
+    "add": [
+      "Quejoso"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de lamentarse con mucha frecuencia."
+  },
+  {
+    "entry": "round3268-jurisdiccion-control",
+    "add": [
+      "Mando"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de poder que se ejerce sobre otras personas."
+  },
+  {
+    "entry": "mando",
+    "add": [
+      "Jurisdicción"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de autoridad para dirigir y dar órdenes."
+  },
+  {
+    "entry": "round3282-lacio-weak",
+    "add": [
+      "Mustio"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de flojo o falto de energía."
+  },
+  {
+    "entry": "lasitud",
+    "add": [
+      "Desaliento"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de falta de fuerza o energía."
+  },
+  {
+    "entry": "desaliento",
+    "add": [
+      "Lasitud"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de pérdida de ánimo o fuerzas."
+  },
+  {
+    "entry": "round3310-lastima-regret",
+    "add": [
+      "Disgusto"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo que causa pesar o malestar."
+  },
+  {
+    "entry": "lastimar",
+    "add": [
+      "Lacerar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de herir o causar daño físico."
+  },
+  {
+    "entry": "lacerar",
+    "add": [
+      "Lastimar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de causar una herida o lesión física."
+  },
+  {
+    "entry": "latazo",
+    "add": [
+      "Monserga"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de molestia causada por algo repetitivo, especialmente un discurso o queja."
+  },
+  {
+    "entry": "latoso",
+    "add": [
+      "Rollo"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción informal de persona o cosa aburrida."
+  },
+  {
+    "entry": "leal",
+    "add": [
+      "Incondicional"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de mantener apoyo a una persona o causa."
+  },
+  {
+    "entry": "round3323-lecho-riverbed",
+    "add": [
+      "Vaguada"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción geográfica de fondo por donde corre un río o arroyo."
+  },
+  {
+    "entry": "legajo",
+    "add": [
+      "Documentación"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de conjunto de papeles sobre un mismo asunto."
+  },
+  {
+    "entry": "round3284-lactar-raise",
+    "add": [
+      "Nutrir"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de alimentar a una cría con leche."
+  },
+  {
+    "entry": "languidecer",
+    "add": [
+      "Menguar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de perder fuerza o energía poco a poco."
+  },
+  {
+    "entry": "languido",
+    "add": [
+      "Abatido"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de tener poca fuerza o energía."
+  },
+  {
+    "entry": "round3291-laico-secular",
+    "add": [
+      "Seglar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de algo que no depende de una religión ni de su organización."
+  },
+  {
+    "entry": "seglar",
+    "add": [
+      "Laico"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de pertenecer a la vida civil y quedar fuera de la religión."
+  },
+  {
+    "entry": "lascivia",
+    "add": [
+      "Lujuria"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de deseo sexual intenso e indecoroso."
+  },
+  {
+    "entry": "round3310-lascivo-provoking",
+    "add": [
+      "Libertino"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de despertar o mostrar un deseo sexual intenso."
+  },
+  {
+    "entry": "lentitud",
+    "add": [
+      "Morosidad"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de tardar o actuar con lentitud."
+  },
+  {
+    "entry": "round3338-lesionar-rights",
+    "add": [
+      "Menoscabar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de perjudicar un derecho o interés."
+  },
+  {
+    "entry": "libelo",
+    "add": [
+      "Pasquín"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de escrito crítico o difamatorio."
+  },
+  {
+    "entry": "locuaz",
+    "add": [
+      "Parlanchín"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de hablar mucho y con facilidad. En la acepción de hablar mucho y con facilidad."
+  },
+  {
+    "entry": "macilento",
+    "add": [
+      "Pálido"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de tener poca coloración en la piel. En la acepción de tener poca coloración en la piel."
+  },
+  {
+    "entry": "manufacturar",
+    "add": [
+      "Elaborar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de producir algo a partir de materiales."
+  },
+  {
+    "entry": "maquinador",
+    "add": [
+      "Urdidor"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de quien prepara un plan oculto o engañoso."
+  },
+  {
+    "entry": "round3481-marchitar-metaphorical",
+    "add": [
+      "Fatigar"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción figurada de debilitar o quitar las fuerzas."
+  },
+  {
+    "entry": "mareo",
+    "add": [
+      "Vahído"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "Sensación repentina de mareo, a veces con desmayo."
+  },
+  {
+    "entry": "meadero",
+    "add": [
+      "Excusado"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de lugar o aparato destinado a hacer las necesidades."
+  },
+  {
+    "entry": "medra",
+    "add": [
+      "Mejora"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "Aumento o cambio favorable de una situación."
+  },
+  {
+    "entry": "round3545-memez-acto",
+    "add": [
+      "Desatino"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de acción o dicho poco sensato."
+  },
+  {
+    "entry": "metijon",
+    "add": [
+      "Indiscreto"
+    ],
+    "source": "MyThes + fichas del diccionario",
+    "note": "En la acepción de quien se mete en asuntos ajenos."
   }
 ]
