@@ -371,27 +371,175 @@ OpenSymbols agrega bancos con licencias distintas, como Sclera o Mulberry.
 Si se incorpora una imagen de otro banco, hay que revisar autoría y licencia y
 añadir sus créditos en `footerCreditsHtml` en el mismo cambio.
 
-### 8.2 Sin pictograma adecuado
+### 8.2 Sin pictograma adecuado: biblioteca, categoría y genérico
 
 Antes de usar un respaldo, probar el término, sus sinónimos y sinónimos de la
-definición. Para palabras abstractas sin pictograma adecuado se usa el
-respaldo deliberado de `scripts/content/category-pictogram-defaults.js`:
+definición. El orden de asignación de la imagen es siempre el mismo, y
+`scripts/content/pictogram-fallbacks.js` es el único sitio donde se resuelve:
 
-| `situacion` | id | concepto |
-|---|---:|---|
-| `tramites` | 21802 | documento |
-| `salud` | 2467 | médico |
-| `vida-diaria` | 7024 | diccionario |
-| `finanzas` | 4630 | dinero |
-| `vivienda` | 2317 | casa |
-| `trabajo` | 11457 | empleo |
-| `legal` | 11291 | juez |
-| `tecnologia` | 11459 | tecnología |
-| `seguridad` | 12260 | protección |
-| `educacion` | 8098 | educación |
-| `conocimiento` | 2450 | libro |
+1. **Biblioteca**: un pictograma real de ARASAAC (búsqueda directa en
+   `api.arasaac.org`, con OpenSymbols como comprobación cruzada). Solo se
+   acepta cuando el término coincide exactamente con una etiqueta del
+   pictograma; una coincidencia por fragmento produce imágenes-osuras y
+   equivocadas, y es la regla que ya aplican `search-pictogram.js` y
+   `fix-generic-images.js`.
+2. **Categoría**: el pictograma genérico de la categoría de la entrada
+   (`scripts/content/category-pictogram-defaults.js`).
+3. **Genérico por defecto**: la imagen genérica de
+   `scripts/content/generic-pictogram-default.js`, para las categorías que no
+   tienen una propia.
+
+Dos reglas acompañan ese orden, y las dos nacieron de entradas que salieron
+mal:
+
+- **Un id genérico del proyecto nunca es una coincidencia de biblioteca.** Los
+  genéricos por categoría son pictogramas reales de ARASAAC, y algunos son
+  además la coincidencia exacta de una palabra del diccionario: 12260 es el
+  genérico de `seguridad` y ARASAAC también lo devuelve para "protección";
+  4630 es el de `finanzas` y también el de "dinero". Aceptar ese id como
+  biblioteca no da el pictograma de la palabra, da el genérico de otra
+  categoría. `fix-generic-images.js` descarta esos ids antes de decidir.
+- **Un genérico nunca sustituye a un pictograma real.** La pasada solo
+  mejora: una entrada que ya tiene una imagen que no es genérica se queda
+  con ella. El índice generado va un paso por detrás de los shards, así que
+  la fase de escritura comprueba lo que el shard tiene de verdad antes de
+  escribir.
 
 No dejar una palabra abstracta con una imagen elegida por casualidad.
+
+Los genéricos por categoría son estos:
+
+| categoría | id | concepto (es) | concept (en) |
+|---|---:|---|---|
+| `tramites` | 21802 | documentos para hacer un trámite | documents for a procedure |
+| `salud` | 2467 | atención médica | medical care |
+| `vida-diaria` | 7024 | una palabra del diccionario | a dictionary word |
+| `finanzas` | 4630 | dinero y cuentas | money and accounts |
+| `vivienda` | 2317 | una vivienda | a home |
+| `trabajo` | 11457 | trabajo y empleo | work and employment |
+| `legal` | 11291 | un asunto legal | a legal matter |
+| `tecnologia` | 11459 | tecnología | technology |
+| `seguridad` | 12260 | protección, seguridad | protection and safety |
+| `educacion` | 8098 | educación | education |
+| `conocimiento` | 2450 | información y conocimiento | information and knowledge |
+| `sociedad` | 8693 | sociedad | society |
+| `personas` | 34559 | persona | person |
+| `naturaleza` | 20389 | naturaleza, medio ambiente | environment, nature |
+| `historia` | 39843 | época, periodo | era, period |
+| `arte` | 2360 | cuadro | painting, picture |
+| `comida` | 4610 | comida, alimentos | food |
+| `deportes` | 7010 | deporte, deportes | sport, sports |
+| `comunicacion` | 2586 | teléfono, móvil | mobile phone, cellphone |
+| `religion` | 3118 | iglesia, templo | church, temple |
+| `juegos` | 9813 | juguetes | toys |
+| `ciencia` | 8119 | experimento | experiment |
+| `transporte` | 2339 | coche, automóvil | car, auto |
+| `convivencia` | 6241 | vecinos, vecindario | neighbours, neighbourhood |
+| `ideas` | 6019 | tener una idea, inventar | have an idea, invent |
+| `literatura` | 11258 | escritor | writer |
+| `musica` | 11311 | música | musician, instrumentalist |
+| `idioma` | 3345 | hablar, conversar | speak, talk |
+| `emociones` | 11476 | sentimientos | feelings |
+| `tiempo` | 22631 | tiempo | time |
+| `relaciones` | 8488 | amistad | friendship |
+| `familia` | 2392 | familia | family |
+| `cuerpo` | 2728 | cuerpo | body |
+| `materiales` | 7127 | herramientas | tools |
+| `regional` | 5505 | mapa | map |
+| `agricultura` | 38079 | agricultura, cultivo | agriculture, farming |
+| `construccion` | 35859 | construcción | building, construction |
+| `ropa` | 7233 | ropa | clothes |
+| `guerra` | 12256 | guerra | war |
+| `energia` | 23823 | batería | battery |
+| `electricidad` | 2285 | bombilla | light bulb |
+| `matematicas` | 10260 | clase de matemáticas | maths class, mathematics |
+| `tauromaquia` | 2595 | toro | bull |
+| `accion` | 32067 | acción | action, actions |
+| `celebrations` | 7099 | fiesta, celebración | party, celebration |
+| `politica` | 6631 | votar | vote |
+
+El genérico por defecto es el 7107 (una imagen, sin decir nada de la
+palabra), para las categorías que no tienen uno propio.
+
+El diccionario escribió su vocabulario de categorías a mano durante cientos
+de rondas de ingesta, así que la misma categoría aparece con varias
+grafías: nombre español e inglés (`salud` / `health`), con y sin tilde
+(`música` / `musica`), con guion y con espacio (`vida-diaria` / `vida
+diaria`). `scripts/content/category-pictogram-aliases.js` las mapea a las
+categorías canónicas de la tabla, para que una entrada en `music` y otra en
+`música` muestren la misma imagen.
+
+### 8.3 La pasada que reparte las imágenes
+
+`node scripts/ingest/pipeline/picto-review/audit-generic-images.js` cuenta
+las entradas que siguen en una imagen genérica (la de su categoría, la de
+otra categoría o la genérica por defecto) y avisa de las categorías sin
+genérico propio.
+
+`node scripts/ingest/pipeline/picto-review/fix-generic-images.js [es|en|all]`
+recorre esas entradas y les aplica el orden de la §8.2: busca en la
+biblioteca, y si no encuentra nada pasa a la categoría y luego al genérico
+por defecto. Va en dos fases, porque cuestan muy distinto:
+`--phase=decide` busca en los bancos y anota una decisión por entrada (la
+parte lenta), `--phase=apply` pasa esas decisiones a los shards de origen.
+Es reanudable: apunta lo que hizo cada entrada en
+`scripts/ingest/wip/generic-images-state.jsonl`, así que una segunda
+ejecución sigue donde se quedó, y una búsqueda fallida se vuelve a decidir
+en la siguiente pasada. Antes de escribir, comprueba que el shard
+sigue siendo un script válido y con las mismas entradas; si la reescritura
+rompe algo, deja el fichero intacto y lo avisa.
+
+Un resultado de OpenSymbols de otro banco (Mulberry, Sclera, Tawasol) no se
+aplica nunca por su cuenta: su id pertenece al espacio de ids de ese banco
+y chocaría con el de ARASAAC, que es el que la aplicación guarda como
+`img/<id>.png`. Esos candidatos van a
+`scripts/ingest/wip/generic-images-review.md`, para que los aplique a mano
+quien pueda revisarlos, con sus créditos. Como esa comprobación cruzada no
+puede cambiar ninguna asignación y su búsqueda es mucho más lenta que la de
+ARASAAC (medido: ~6,7 s por búsqueda frente a ~0,12 s), es optativa:
+`--opensymbols` la añade a una pasada de decisión, y está pensada para
+pasarse después sobre las entradas que han caído en el genérico de su
+categoría.
+
+**Las entradas cuya imagen está escrita en otro sitio.**
+La fase de aplicación reescribe la imagen donde está escrita, y eso funciona
+cuando la entrada escribe su id dentro de su propio objeto
+(`{id:"x",…,image:{id:…,alt:…}}`). Hay entradas que no lo hacen: la imagen vive
+en un ayudante compartido (`add("x",…)`), se hereda de otra entrada
+(`image:{...other.image}`), se pone en un mapa de actualizaciones con la id
+como clave (`{"x":{…,image:{…}}}`), o la actualización ni siquiera menciona la
+imagen y la entrada se queda con la que nació. En esos casos el reescritor no
+llega al campo y la entrada conserva su imagen genérica.
+`node scripts/ingest/pipeline/picto-review/apply-image-overrides.js` los
+cierra: escribe la imagen decidida en un bloque explícito, añadido al último
+shard que menciona la entrada, de modo que el bloque se ejecuta después de
+todas las escrituras de esa entrada. El bloque va marcado con un comentario
+sentinel, así que la pasada se puede repetir y reescribe su propio bloque en
+vez de ir apilando bloques, y conserva las entradas que ya tenía. Las entradas
+que el diccionario añade por encima de los shards —las correcciones
+editoriales y la capa de rebase— las escribe la propia fase de aplicación, en
+los mismos ficheros.
+
+**La pasada no deja una entrada peor de lo que la encontró.**
+Dos reglas lo garantizan, y las dos nacieron de entradas que salieron mal: un
+id genérico del proyecto nunca cuenta como coincidencia de biblioteca (§8.2) y
+un genérico nunca sustituye a un pictograma real. El censo de la pasada —la
+lista de entradas que están en una imagen genérica— se hace sobre las fuentes
+cargadas en orden (`loadProductionDictionaries`), no sobre el índice generado:
+el índice va un paso por detrás de los shards, y un censo tomado del índice
+confunde las entradas que ya tienen un pictograma real con las que no lo
+tienen, y la pasada les escribe encima un genérico. Antes de escribir, la fase
+de aplicación comprueba qué imagen tiene de verdad la entrada en el shard, y
+si esa imagen no es genérica, la deja como está.
+
+`node scripts/ingest/pipeline/picto-review/repair-generic-images.js [es|en|all]`
+repara las entradas que ya quedaron así: las vuelve a decidir con la regla
+corregida (`--step=decide`), escribe el resultado en los shards, en las
+correcciones editoriales y en la capa de rebase (`--step=apply`), y cierra el
+bloque de overrides (`--step=override`). Compara la imagen que muestra cada
+entrada ahora con la que mostraba en HEAD, y las dos se leen de las mismas
+fuentes (`scripts/ingest/explore/effective-images.js`), no del índice
+generado.
 
 ## 9. Gamificación en el código
 

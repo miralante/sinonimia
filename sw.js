@@ -17,7 +17,7 @@
       browser install a new service worker).
 
    3. Image cache (IMG_CACHE, NOT tied to VERSION): the ARASAAC pictograms
-      (img/<id>.png). Stored as they are viewed; the whole set (~40 MB) is
+      (img/<id>.png). Stored as they are viewed; the whole set (~100 MB) is
       downloaded only when the person asks for it (message 'warm-images').
 
    The dictionary is NOT downloaded at install time: the page asks for it
@@ -27,7 +27,7 @@
    ============================================================ */
 importScripts('./assets/js/dictionary-data.js');
 
-var VERSION = 'sinonimia-v7349';
+var VERSION = 'sinonimia-v7474';
 
 var FILES = [
   './',
@@ -281,7 +281,7 @@ function warmDictionary(language) {
 }
 
 // --- Pictograms (optional offline copy) --------------------------------------
-// Only when the person asks (the page sends 'warm-images'): ~40 MB, far more
+// Only when the person asks (the page sends 'warm-images'): ~100 MB, far more
 // than the dictionary. Files already stored are skipped, so this also just
 // completes the set after new words with new pictograms are added.
 
@@ -344,6 +344,22 @@ self.addEventListener('message', function (event) {
     event.waitUntil(warmImages());
   }
 });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

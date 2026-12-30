@@ -5,6 +5,9 @@ Thumbs.db
 .vscode/
 .idea/
 .claude/
+# Cache de bytecode de Python (se regenera al ejecutar el script)
+__pycache__/
+*.pyc
 # Ficheros scratch de sesiones del editor/agente (no forman parte del repo)
 .tmp*
 # La herramienta de ingesta, su documentación, filtros y listas de rechazos

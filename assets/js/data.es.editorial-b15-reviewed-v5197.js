@@ -8363,7 +8363,7 @@
 (()=>{
   const d=globalThis.DICCIONARIOS?.es; if(!d)return;
   const add=(entry)=>{const i=d.findIndex(x=>x.id===entry.id);if(i<0)d.push(entry);else d[i]=entry;};
-  add({"id":"calorifugo-aislante-termico","word":"calorífugo","image":{"id":7024,"alt":"Material que reduce la transmisión del calor"},"definition":"Que dificulta la transmisión del calor.","synonyms":["aislante térmico"],"example":{"word":"calorífugo","text":"El material calorífugo reduce el paso del calor."},"exampleSynonym":{"word":"aislante térmico","text":"El material aislante térmico reduce el paso del calor."},"situacion":"conocimiento"});
+  add({"id":"calorifugo-aislante-termico","word":"calorífugo","image":{"id":7024,"alt":"A dictionary word"},"definition":"Que dificulta la transmisión del calor.","synonyms":["aislante térmico"],"example":{"word":"calorífugo","text":"El material calorífugo reduce el paso del calor."},"exampleSynonym":{"word":"aislante térmico","text":"El material aislante térmico reduce el paso del calor."},"situacion":"conocimiento"});
   add({"id":"irremisible-irreparable","word":"irremisible","image":{"id":7024,"alt":"Una palabra del diccionario"},"definition":"Que no se puede remediar.","synonyms":["irremediable"],"example":{"word":"irremisible","text":"El daño irremisible cambió el curso de la historia."},"exampleSynonym":{"word":"irremediable","text":"El daño irremediable cambió el curso de la historia."},"situacion":"vida-diaria"});
 })();
 

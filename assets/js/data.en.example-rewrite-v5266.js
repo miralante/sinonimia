@@ -51,3 +51,10 @@
     }
   }
 })();
+
+/* Imágenes genéricas sustituidas por la pasada de pictogramas (en). No editar a mano: lo escribe scripts/ingest/pipeline/picto-review/apply-image-overrides.js. */
+(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const rows={
+    "poach-2":{"id":11457,"alt":"Work and employment"},
+    "poach-3":{"id":11457,"alt":"Work and employment"},
+    "poach-4":{"id":7010,"alt":"Sport, sports"}
+};for(const [id,image] of Object.entries(rows)){const row=d.find(q=>q.id===id);if(row)row.image={id:image.id,alt:image.alt};}})();

@@ -152,7 +152,7 @@
     exampleSynonym:{word:"impresión con malla",text:"El taller eligió impresión con malla para imprimir el logo en camisetas."}
   });
   add({
-    id:"b15-serigrafia-estampa",word:"serigrafía",image:{id:7024,alt:"Una palabra del diccionario"},
+    id:"b15-serigrafia-estampa",word:"serigrafía",image:{id:2450,alt:"Información y conocimiento"},
     definition:"Imagen impresa mediante serigrafía.",synonyms:["estampa"],
     example:{word:"serigrafía",text:"Compré una serigrafía en la feria de arte."},
     exampleSynonym:{word:"estampa",text:"Compré una estampa en la feria de arte."},situacion:"conocimiento"
@@ -188,7 +188,7 @@
     exampleSynonym:{word:"forma republicana de gobierno",text:"La forma republicana de gobierno permite elegir a las autoridades."}
   });
   add({
-    id:"republica-estado",word:"república",image:{id:7024,alt:"Una palabra del diccionario"},
+    id:"republica-estado",word:"república",image:{id:2450,alt:"Información y conocimiento"},
     definition:"País cuya autoridad principal se elige por un tiempo limitado.",synonyms:["nación republicana"],
     example:{word:"república",text:"Argentina es una república de Sudamérica."},
     exampleSynonym:{word:"nación republicana",text:"Argentina es una nación republicana de Sudamérica."},situacion:"conocimiento"
@@ -422,3 +422,8 @@
 (()=>{const d=globalThis.DICCIONARIOS?.es;if(!d)throw Error("missing es");const i=d.findIndex(e=>e.id==="zeugma");if(i>=0){d[i].example={word:"zeugma",text:"El zeugma aparece en «perdió las llaves y la paciencia», donde «perdió» une un sentido literal y otro figurado."};d[i].exampleSynonym={word:"silepsis",text:"La silepsis aparece en «perdió las llaves y la paciencia», donde «perdió» tiene dos sentidos."};}})();
 (()=>{const d=globalThis.DICCIONARIOS?.es;if(!d)throw Error("missing es");const i=d.findIndex(e=>e.id==="idolatrous-literal-es");if(i>=0&&d[i].exampleSynonym){d[i].exampleSynonym.word="relativo a la idolatría";d[i].exampleSynonym.text="El manual describe el símbolo como relativo a la idolatría.";}})();
 })();
+
+/* Imágenes genéricas sustituidas por la pasada de pictogramas (es). No editar a mano: lo escribe scripts/ingest/pipeline/picto-review/apply-image-overrides.js. */
+(()=>{const d=globalThis.DICCIONARIOS?.es;if(!d)return;const rows={
+    "round2798-garantizar-obligation":{"id":4630,"alt":"Dinero y cuentas"}
+};for(const [id,image] of Object.entries(rows)){const row=d.find(q=>q.id===id);if(row)row.image={id:image.id,alt:image.alt};}})();

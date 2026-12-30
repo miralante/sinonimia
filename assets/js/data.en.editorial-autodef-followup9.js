@@ -563,7 +563,7 @@
     situacion:"conocimiento"
   });
   set("chanterelle",{
-    image:{id:8328,alt:"Chanterelle mushroom"},
+    image:{id:2450,alt:"Information and knowledge"},
     definition:"A golden edible mushroom.",
     synonyms:["golden chanterelle"],
     example:{word:"chanterelle",text:"A chanterelle grew beside the trail after the rain."},

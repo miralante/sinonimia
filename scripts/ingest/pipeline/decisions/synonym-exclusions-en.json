@@ -9353,5 +9353,1000 @@
     "entry": "bond",
     "candidate": "bind",
     "reason": "La propuesta procede de un sentido verbal («crear vínculos»), mientras que esta ficha es el sustantivo «conexión estrecha»; difieren categoría y acepción."
+  },
+  {
+    "entry": "round3296-yawn-act",
+    "candidate": "oscitance",
+    "reason": "No se añade: forma técnica u obsoleta de uso muy restringido."
+  },
+  {
+    "entry": "round3296-yawn-act",
+    "candidate": "oscitancy",
+    "reason": "No se añade: forma técnica u obsoleta de uso muy restringido."
+  },
+  {
+    "entry": "destroyer",
+    "candidate": "guided missile destroyer",
+    "reason": "A guided-missile destroyer is a specific subtype of destroyer, not an interchangeable synonym."
+  },
+  {
+    "entry": "littoral",
+    "candidate": "sands",
+    "reason": "Sands names a beach area and does not denote the full littoral zone."
+  },
+  {
+    "entry": "hunger",
+    "candidate": "thirst",
+    "reason": "Hunger and thirst are different bodily needs; the figurative overlap is not interchangeable."
+  },
+  {
+    "entry": "hunger",
+    "candidate": "thirstiness",
+    "reason": "Thirstiness names thirst, not hunger."
+  },
+  {
+    "entry": "cubic",
+    "candidate": "three-dimensional",
+    "reason": "A cube is three-dimensional, but many three-dimensional shapes are not cubic."
+  },
+  {
+    "entry": "lilliputian",
+    "candidate": "midget",
+    "reason": "Not added because midget is a dated and potentially offensive label."
+  },
+  {
+    "entry": "bestiality-2",
+    "candidate": "sodomy",
+    "reason": "Sodomy denotes a different sexual act and is not equivalent to bestiality."
+  },
+  {
+    "entry": "project-4",
+    "candidate": "send off",
+    "reason": "Send off can mean dispatch; it does not match the defined throwing action reliably."
+  },
+  {
+    "entry": "chaos-3",
+    "candidate": "topsy-turvydom",
+    "reason": "Obsolete or rare form with insufficient current-use support."
+  },
+  {
+    "entry": "chaos-3",
+    "candidate": "topsy-turvyness",
+    "reason": "Obsolete or rare form with insufficient current-use support."
+  },
+  {
+    "entry": "round2434-littoral-region",
+    "candidate": "sands",
+    "reason": "Sands names a beach area and does not denote the full littoral zone."
+  },
+  {
+    "entry": "round2840-pitcher-player",
+    "candidate": "mound",
+    "reason": "Mound is the pitcher’s position or place, not a person who pitches."
+  },
+  {
+    "entry": "round3058-trench-ocean",
+    "candidate": "deep",
+    "reason": "Deep is a broader adjective and does not name an ocean trench."
+  },
+  {
+    "entry": "fun-enjoyable",
+    "candidate": "merriment",
+    "reason": "Merriment is a noun for joyful activity, not an interchangeable adjective."
+  },
+  {
+    "entry": "fun-enjoyable",
+    "candidate": "playfulness",
+    "reason": "Playfulness is a trait or manner, not an interchangeable adjective."
+  },
+  {
+    "entry": "Sanction-official-approval",
+    "candidate": "authority",
+    "reason": "Authority can mean power or jurisdiction; it is not consistently equivalent to official approval."
+  },
+  {
+    "entry": "round3368-aesthetic-appearance",
+    "candidate": "esthetic",
+    "reason": "Es una variante ortográfica ya conservada como ruta de búsqueda de la ficha canónica aesthetic; se evita duplicar la ruta en otro sentido."
+  },
+  {
+    "entry": "round2783-peak-verb",
+    "candidate": "apex",
+    "reason": "Apex es un sustantivo, pero esta ficha define peak como verbo; no son intercambiables en esta acepción."
+  },
+  {
+    "entry": "worsen",
+    "candidate": "exasperate",
+    "reason": "Although a WordNet synset overlaps with “make worse”, exasperate commonly means to irritate or provoke; it is not a dependable synonym for the entry’s general worsen sense."
+  },
+  {
+    "entry": "give-up",
+    "candidate": "kick",
+    "reason": "La definición del lema («To stop trying to do something.») y la glosa de la candidata («stop consuming») se solapan, pero no hacen que «kick» sea intercambiable con «give up» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "switch",
+    "candidate": "shift",
+    "reason": "La definición del lema («A device for opening, closing, or changing an electrical circuit; also, to change from one thing or activity to another.») y la glosa de la candidata («the act of changing one thing or position for another») se solapan, pero no hacen que «shift» sea intercambiable con «switch» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "redeem",
+    "candidate": "ransom",
+    "reason": "La definición del lema («To exchange a coupon or points for money or goods.») y la glosa de la candidata («exchange or buy back for money; under threat») se solapan, pero no hacen que «ransom» sea intercambiable con «redeem» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "exchange",
+    "candidate": "change",
+    "reason": "La definición del lema («An act in which people give and receive things.») y la glosa de la candidata («give to, and receive from, one another») se solapan, pero no hacen que «change» sea intercambiable con «exchange» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "task",
+    "candidate": "labour",
+    "reason": "La definición del lema («A piece of work someone needs to do.») y la glosa de la candidata («any piece of work that is undertaken or attempted») se solapan, pero no hacen que «labour» sea intercambiable con «task» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "velvety",
+    "candidate": "velvet",
+    "reason": "La definición del lema («Having a soft, smooth texture like velvet; also, pleasantly smooth in sound or flavour.») y la glosa de la candidata («resembling velvet in having a smooth soft surface») se solapan, pero no hacen que «velvet» sea intercambiable con «velvety» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "blemish",
+    "candidate": "mar",
+    "reason": "La definición del lema («A small flaw or mark that spoils the appearance.») y la glosa de la candidata («a mark or flaw that spoils the appearance of something (especially on a person's body)») se solapan, pero no hacen que «mar» sea intercambiable con «blemish» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "bovine",
+    "candidate": "bovid",
+    "reason": "La definición del lema («Relating to cattle or animals closely related to them.») y la glosa de la candidata («of or relating to or belonging to the genus Bos (cattle)») se solapan, pero no hacen que «bovid» sea intercambiable con «bovine» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "distort",
+    "candidate": "wring",
+    "reason": "La definición del lema («To twist something so its shape or sound changes.») y la glosa de la candidata («twist and press out of shape») se solapan, pero no hacen que «wring» sea intercambiable con «distort» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "episcopal",
+    "candidate": "pontifical",
+    "reason": "La definición del lema («Related to a bishop or a church led by bishops.») y la glosa de la candidata («denoting or governed by or relating to a bishop or bishops») se solapan, pero no hacen que «pontifical» sea intercambiable con «episcopal» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "constipate",
+    "candidate": "bind",
+    "reason": "La definición del lema («Verb: to cause constipation or make a person or animal constipated.») y la glosa de la candidata («cause to be constipated») se solapan, pero no hacen que «bind» sea intercambiable con «constipate» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "undulate",
+    "candidate": "flap",
+    "reason": "La definición del lema («To move in a smooth, rising and falling wave.») y la glosa de la candidata («move in a wavy pattern or with a rising and falling motion») se solapan, pero no hacen que «flap» sea intercambiable con «undulate» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "subscript",
+    "candidate": "inferior",
+    "reason": "La definición del lema («A letter, numeral, or other distinguishing symbol written immediately below, or below and to one side of, another character; also used as an adjective for such a symbol.») y la glosa de la candidata («a character or symbol set or printed or written beneath or slightly below and to the side of another character») se solapan, pero no hacen que «inferior» sea intercambiable con «subscript» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "atheistic",
+    "candidate": "atheist",
+    "reason": "La definición del lema («Related to atheism or the belief that no god exists.») y la glosa de la candidata («related to or characterized by or given to atheism») se solapan, pero no hacen que «atheist» sea intercambiable con «atheistic» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "carriage",
+    "candidate": "rig",
+    "reason": "La definición del lema («A wheeled vehicle, usually drawn by horses, used to carry passengers.») y la glosa de la candidata («a vehicle with wheels drawn by one or more horses») se solapan, pero no hacen que «rig» sea intercambiable con «carriage» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "hardness",
+    "candidate": "ruggedness",
+    "reason": "La definición del lema («Being firm and difficult to scratch or break.») y la glosa de la candidata («the quality of being difficult to do») se solapan, pero no hacen que «ruggedness» sea intercambiable con «hardness» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "hammock",
+    "candidate": "sack",
+    "reason": "La definición del lema («A suspended bed or couch, usually made of canvas or netting and hung from supports at each end.») y la glosa de la candidata («a hanging bed of canvas or rope netting (usually suspended between two trees); swings easily») se solapan, pero no hacen que «sack» sea intercambiable con «hammock» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "miserable",
+    "candidate": "deplorable",
+    "reason": "La definición del lema («Very unhappy, uncomfortable, or ill; extremely poor or inadequate in quality or amount; deserving pity or contempt.») y la glosa de la candidata («of very poor quality or condition») se solapan, pero no hacen que «deplorable» sea intercambiable con «miserable» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "miserable",
+    "candidate": "woeful",
+    "reason": "La definición del lema («Very unhappy, uncomfortable, or ill; extremely poor or inadequate in quality or amount; deserving pity or contempt.») y la glosa de la candidata («of very poor quality or condition») se solapan, pero no hacen que «woeful» sea intercambiable con «miserable» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "subtlety",
+    "candidate": "niceness",
+    "reason": "La definición del lema («The quality of being delicate, understated, or difficult to notice or understand; a fine distinction.») y la glosa de la candidata («the quality of being difficult to detect or analyze») se solapan, pero no hacen que «niceness» sea intercambiable con «subtlety» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "twist",
+    "candidate": "distort",
+    "reason": "La definición del lema («To make a spiral shape by turning two ends in opposite directions.») y la glosa de la candidata («form into a spiral shape») se solapan, pero no hacen que «distort» sea intercambiable con «twist» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "assistant",
+    "candidate": "adjunct",
+    "reason": "La definición del lema («Someone who helps another person with work.») y la glosa de la candidata («of or relating to a person who is subordinate to another») se solapan, pero no hacen que «adjunct» sea intercambiable con «Assistant» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "subscriber",
+    "candidate": "reader",
+    "reason": "La definición del lema («Someone who pays or signs up to receive a publication or service.») y la glosa de la candidata («someone who contracts to receive and pay for a service or a certain number of issues of a publication») se solapan, pero no hacen que «reader» sea intercambiable con «Subscriber» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "broadcast",
+    "candidate": "program",
+    "reason": "La definición del lema («To send a programme by radio, television, or the internet.») y la glosa de la candidata («a radio or television show») se solapan, pero no hacen que «program» sea intercambiable con «Broadcast» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "broadcast",
+    "candidate": "programme",
+    "reason": "La definición del lema («To send a programme by radio, television, or the internet.») y la glosa de la candidata («a radio or television show») se solapan, pero no hacen que «programme» sea intercambiable con «Broadcast» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "warp",
+    "candidate": "heave",
+    "reason": "La definición del lema («To bend something so it loses its usual shape.») y la glosa de la candidata («bend out of shape, as under pressure or from heat») se solapan, pero no hacen que «heave» sea intercambiable con «Warp» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "fancy",
+    "candidate": "fondness",
+    "reason": "La definición del lema («Want or feel like having something.») y la glosa de la candidata («a predisposition to like something») se solapan, pero no hacen que «fondness» sea intercambiable con «fancy» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "fancy",
+    "candidate": "partiality",
+    "reason": "La definición del lema («Want or feel like having something.») y la glosa de la candidata («a predisposition to like something») se solapan, pero no hacen que «partiality» sea intercambiable con «fancy» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "palette",
+    "candidate": "pallet",
+    "reason": "La definición del lema («A board or other surface on which an artist holds and mixes paint; also, the range of colours used by an artist or in a visual work.») y la glosa de la candidata («board that provides a flat surface on which artists mix paints and the range of colors used») se solapan, pero no hacen que «pallet» sea intercambiable con «Palette» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "debase",
+    "candidate": "alloy",
+    "reason": "La definición del lema («To lower the value or quality of something.») y la glosa de la candidata («lower in value by increasing the base-metal content») se solapan, pero no hacen que «alloy» sea intercambiable con «debase» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "hieroglyphic",
+    "candidate": "hieroglyph",
+    "reason": "La definición del lema («Related to the ancient Egyptian writing system that uses picture symbols.») y la glosa de la candidata («a writing system using picture symbols; used in ancient Egypt») se solapan, pero no hacen que «hieroglyph» sea intercambiable con «Hieroglyphic» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "primitive",
+    "candidate": "crude",
+    "reason": "La definición del lema («From an early stage of history or development.») y la glosa de la candidata («belonging to an early stage of technical development; characterized by simplicity and (often) crudeness») se solapan, pero no hacen que «crude» sea intercambiable con «Primitive» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "primitive",
+    "candidate": "rude",
+    "reason": "La definición del lema («From an early stage of history or development.») y la glosa de la candidata («belonging to an early stage of technical development; characterized by simplicity and (often) crudeness») se solapan, pero no hacen que «rude» sea intercambiable con «Primitive» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "rigorous",
+    "candidate": "tight",
+    "reason": "La definición del lema («Thorough, accurate, and careful; or strict and demanding.») y la glosa de la candidata («demanding strict attention to rules and procedures») se solapan, pero no hacen que «tight» sea intercambiable con «Rigorous» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "superscript",
+    "candidate": "superior",
+    "reason": "La definición del lema («A letter, number, or symbol printed or written above the normal line of type.») y la glosa de la candidata («a character or symbol set or printed or written above and immediately to one side of another character») se solapan, pero no hacen que «superior» sea intercambiable con «Superscript» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "gape",
+    "candidate": "yaw",
+    "reason": "La definición del lema («To open your mouth wide, often in surprise.») y la glosa de la candidata («be wide open») se solapan, pero no hacen que «yaw» sea intercambiable con «Gape» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "gape",
+    "candidate": "yawn",
+    "reason": "La definición del lema («To open your mouth wide, often in surprise.») y la glosa de la candidata («be wide open») se solapan, pero no hacen que «yawn» sea intercambiable con «Gape» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "quilt",
+    "candidate": "comfort",
+    "reason": "La definición del lema («Bed cover made from fabric layers stitched together, often with padding.») y la glosa de la candidata («bedding made of two layers of cloth filled with stuffing and stitched together») se solapan, pero no hacen que «comfort» sea intercambiable con «Quilt» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "quilt",
+    "candidate": "puff",
+    "reason": "La definición del lema («Bed cover made from fabric layers stitched together, often with padding.») y la glosa de la candidata («bedding made of two layers of cloth filled with stuffing and stitched together») se solapan, pero no hacen que «puff» sea intercambiable con «Quilt» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "policy-2",
+    "candidate": "insurance",
+    "reason": "La definición del lema («A written document that sets out the terms and conditions of an insurance contract.») y la glosa de la candidata («written contract or certificate of insurance») se solapan, pero no hacen que «insurance» sea intercambiable con «Policy» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "blur-3",
+    "candidate": "obnubilate",
+    "reason": "La definición del lema («To make or become unclear in appearance or outline.») y la glosa de la candidata («make unclear, indistinct, or blurred») se solapan, pero no hacen que «obnubilate» sea intercambiable con «blur» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "stuff-2",
+    "candidate": "farce",
+    "reason": "La definición del lema («To fill food with a mixture before cooking it.») y la glosa de la candidata («fill with a stuffing while cooking») se solapan, pero no hacen que «farce» sea intercambiable con «stuff» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "fracture-4",
+    "candidate": "crack",
+    "reason": "La definición del lema («Break something by cracking or damaging it.») y la glosa de la candidata («the act of cracking something») se solapan, pero no hacen que «crack» sea intercambiable con «Fracture» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "indemnity-2",
+    "candidate": "insurance",
+    "reason": "La definición del lema («Protection against loss, or money paid for damage or loss.») y la glosa de la candidata («protection against future loss») se solapan, pero no hacen que «insurance» sea intercambiable con «Indemnity» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "hurt-2",
+    "candidate": "ache",
+    "reason": "La definición del lema («Cause pain or injury to someone.») y la glosa de la candidata («be in pain») se solapan, pero no hacen que «ache» sea intercambiable con «hurt» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "hurt-2",
+    "candidate": "suffer",
+    "reason": "La definición del lema («Cause pain or injury to someone.») y la glosa de la candidata («be in pain») se solapan, pero no hacen que «suffer» sea intercambiable con «hurt» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "coat-2",
+    "candidate": "coating",
+    "reason": "La definición del lema («To cover something with a thin layer of another substance.») y la glosa de la candidata («a thin layer covering something») se solapan, pero no hacen que «coating» sea intercambiable con «Coat» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "upset-2",
+    "candidate": "disturbance",
+    "reason": "La definición del lema («To make someone unhappy, worried, or angry.») y la glosa de la candidata («an unhappy and worried mental state») se solapan, pero no hacen que «disturbance» sea intercambiable con «Upset» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "coat-3",
+    "candidate": "coating",
+    "reason": "La definición del lema («To cover something with a thin layer.») y la glosa de la candidata («a thin layer covering something») se solapan, pero no hacen que «coating» sea intercambiable con «Coat» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "substitute-3",
+    "candidate": "replacement",
+    "reason": "La definición del lema («To use one person or thing in place of another.») y la glosa de la candidata («a person or thing that takes or can take the place of another») se solapan, pero no hacen que «replacement» sea intercambiable con «Substitute» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "exchange-3",
+    "candidate": "change",
+    "reason": "La definición del lema («To give something and receive something else in return.») y la glosa de la candidata («give to, and receive from, one another») se solapan, pero no hacen que «change» sea intercambiable con «exchange» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "hex-2",
+    "candidate": "bewitch",
+    "reason": "La definición del lema («To cast a spell believed to cause harm or bad luck to someone.») y la glosa de la candidata («cast a spell over someone or something; put a hex on someone or something») se solapan, pero no hacen que «bewitch» sea intercambiable con «Hex» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "hex-2",
+    "candidate": "enchant",
+    "reason": "La definición del lema («To cast a spell believed to cause harm or bad luck to someone.») y la glosa de la candidata («cast a spell over someone or something; put a hex on someone or something») se solapan, pero no hacen que «enchant» sea intercambiable con «Hex» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "hex-2",
+    "candidate": "witch",
+    "reason": "La definición del lema («To cast a spell believed to cause harm or bad luck to someone.») y la glosa de la candidata («cast a spell over someone or something; put a hex on someone or something») se solapan, pero no hacen que «witch» sea intercambiable con «Hex» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "bid-2",
+    "candidate": "play",
+    "reason": "La definición del lema («To try to get something or reach a goal.») y la glosa de la candidata («an attempt to get something») se solapan, pero no hacen que «play» sea intercambiable con «Bid» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "erect-4",
+    "candidate": "upright",
+    "reason": "La definición del lema («Raise something into an upright position.») y la glosa de la candidata («upright in position or posture») se solapan, pero no hacen que «upright» sea intercambiable con «erect» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "mention-2",
+    "candidate": "reference",
+    "reason": "La definición del lema («Say the name or mention someone or something.») y la glosa de la candidata («a remark that calls attention to something or someone») se solapan, pero no hacen que «reference» sea intercambiable con «mention» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "hypnotic-medication",
+    "candidate": "soporific",
+    "reason": "La definición del lema («A drug or medicine that helps a person sleep.») y la glosa de la candidata («a drug that induces sleep») se solapan, pero no hacen que «soporific» sea intercambiable con «Hypnotic» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "round2377-language-country",
+    "candidate": "nomenclature",
+    "reason": "La definición del lema («A system of communication used by people in a particular country or community.») y la glosa de la candidata («a system of words used to name things in a particular discipline») se solapan, pero no hacen que «nomenclature» sea intercambiable con «language» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "round2377-language-country",
+    "candidate": "terminology",
+    "reason": "La definición del lema («A system of communication used by people in a particular country or community.») y la glosa de la candidata («a system of words used to name things in a particular discipline») se solapan, pero no hacen que «terminology» sea intercambiable con «language» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "round2718-ornament-verb",
+    "candidate": "decoration",
+    "reason": "La definición del lema («To decorate something.») y la glosa de la candidata («something used to beautify») se solapan, pero no hacen que «decoration» sea intercambiable con «ornament» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "round2746-pale-faint",
+    "candidate": "sick",
+    "reason": "La definición del lema («Low in brightness or intensity.») y la glosa de la candidata («(of light) lacking in intensity or brightness; dim or feeble») se solapan, pero no hacen que «sick» sea intercambiable con «pale» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "round2779-patronize-customer",
+    "candidate": "support",
+    "reason": "La definición del lema («To be a regular customer of a shop, restaurant, or service.») y la glosa de la candidata («be a regular customer or client of») se solapan, pero no hacen que «support» sea intercambiable con «patronize» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "round2905-prey-hunt",
+    "candidate": "quarry",
+    "reason": "La definición del lema («To hunt another animal for food.») y la glosa de la candidata («animal hunted or caught for food») se solapan, pero no hacen que «quarry» sea intercambiable con «prey» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "excommunication-2",
+    "candidate": "censure",
+    "reason": "La definición del lema («The state of being removed from a church community.») y la glosa de la candidata («the state of being excommunicated») se solapan, pero no hacen que «censure» sea intercambiable con «Excommunication» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "excommunication-2",
+    "candidate": "exclusion",
+    "reason": "La definición del lema («The state of being removed from a church community.») y la glosa de la candidata («the state of being excommunicated») se solapan, pero no hacen que «exclusion» sea intercambiable con «Excommunication» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "round3047-transcribe-music",
+    "candidate": "transliterate",
+    "reason": "La definición del lema («To rewrite music for a different instrument.») y la glosa de la candidata («rewrite in a different script») se solapan, pero no hacen que «transliterate» sea intercambiable con «transcribe» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "round3231-watchword-password",
+    "candidate": "word",
+    "reason": "La definición del lema («A secret word used to prove someone belongs to a group.») y la glosa de la candidata («a secret word or phrase known only to a restricted group») se solapan, pero no hacen que «word» sea intercambiable con «watchword» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "round3274-wish-verb",
+    "candidate": "care",
+    "reason": "La definición del lema («To want or hope to do something or have it happen.») y la glosa de la candidata («to hope, to desire or to prefer to have something, or to do something») se solapan, pero no hacen que «care» sea intercambiable con «wish» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "round3300-youth-group",
+    "candidate": "young",
+    "reason": "La definición del lema («Young people considered as a group.») y la glosa de la candidata («young people collectively») se solapan, pero no hacen que «young» sea intercambiable con «youth» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "round3410-alternative-substitute",
+    "candidate": "alternate",
+    "reason": "La definición del lema («A plan or method used instead of another one.») y la glosa de la candidata («serving or used in place of another») se solapan, pero no hacen que «alternate» sea intercambiable con «alternative» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "round3441-angle-viewpoint",
+    "candidate": "slant",
+    "reason": "La definición del lema («A way of looking at or thinking about something.») y la glosa de la candidata («a biased way of looking at or presenting something») se solapan, pero no hacen que «slant» sea intercambiable con «angle» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "cycle-bicycle",
+    "candidate": "pedal",
+    "reason": "La definición del lema («A bicycle.») y la glosa de la candidata («ride a bicycle») se solapan, pero no hacen que «pedal» sea intercambiable con «cycle» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "polish-shine",
+    "candidate": "smooth",
+    "reason": "La definición del lema («Make a surface bright and shiny by rubbing it.») y la glosa de la candidata («make (a surface) shine») se solapan, pero no hacen que «smooth» sea intercambiable con «Polish» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "sake-reason-or-purpose",
+    "candidate": "interest",
+    "reason": "La definición del lema («A reason or purpose for doing something.») y la glosa de la candidata («a reason for wanting something done») se solapan, pero no hacen que «interest» sea intercambiable con «Sake» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "serve-give-food-or-drink-to-someone",
+    "candidate": "help",
+    "reason": "La definición del lema («To give food or drink to someone.») y la glosa de la candidata («help to some food; help with food or drink») se solapan, pero no hacen que «help» sea intercambiable con «Serve» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "seize-take-property-or-control-by-force",
+    "candidate": "assume",
+    "reason": "La definición del lema («To take property or control by force or legal authority.») y la glosa de la candidata («seize and take control without authority and possibly with force; take as one's right or possession») se solapan, pero no hacen que «assume» sea intercambiable con «seize» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "respite-give-temporary-relief",
+    "candidate": "reprieve",
+    "reason": "La definición del lema («To give someone temporary relief from work or difficulty.») y la glosa de la candidata («a (temporary) relief from harm or discomfort») se solapan, pero no hacen que «reprieve» sea intercambiable con «Respite» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "language-specific-tongue-1258",
+    "candidate": "nomenclature",
+    "reason": "La definición del lema («A particular system of speech used by a country or group.») y la glosa de la candidata («a system of words used to name things in a particular discipline») se solapan, pero no hacen que «nomenclature» sea intercambiable con «Language» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "language-specific-tongue-1258",
+    "candidate": "terminology",
+    "reason": "La definición del lema («A particular system of speech used by a country or group.») y la glosa de la candidata («a system of words used to name things in a particular discipline») se solapan, pero no hacen que «terminology» sea intercambiable con «Language» en esta acepción. Se descarta la propuesta automática."
+  },
+  {
+    "entry": "injure-2",
+    "candidate": "bruise",
+    "reason": "En este synset la glosa se limita a herir sentimientos; “bruise” no sustituye al sentido general físico o emocional de “injure” de esta ficha."
+  },
+  {
+    "entry": "injure-2",
+    "candidate": "spite",
+    "reason": "“Spite” expresa actuar con malicia o molestar; no equivale de forma general a causar daño físico o emocional."
+  },
+  {
+    "entry": "injure-physical",
+    "candidate": "bruise",
+    "reason": "La glosa fuente se refiere a herir sentimientos, mientras esta ficha especifica daño físico."
+  },
+  {
+    "entry": "injure-physical",
+    "candidate": "offend",
+    "reason": "“Offend” causa agravio emocional; la ficha aquí especifica daño físico."
+  },
+  {
+    "entry": "injure-physical",
+    "candidate": "spite",
+    "reason": "“Spite” expresa actuar con malicia o molestar; no equivale a causar daño físico."
+  },
+  {
+    "entry": "round3296-yawn-gap",
+    "candidate": "yaw",
+    "reason": "“Yaw” describe desviarse o girar sobre un eje; la ficha usa “yawn” como sustantivo para una abertura amplia."
+  },
+  {
+    "entry": "bend-4",
+    "candidate": "deform",
+    "reason": "“Deform” es causar una forma torcida o irregular; esta acepción de “bend” es curvarse o quedar curvado."
+  },
+  {
+    "entry": "bend-4",
+    "candidate": "twist",
+    "reason": "“Twist” implica torsión o giro; la definición de “bend” solo requiere curvarse."
+  },
+  {
+    "entry": "mollify-2",
+    "candidate": "moderate",
+    "reason": "OEWN connects this proposal through temper in the sense of making something more acceptable by adding material; that sense does not match mollify’s “make less harsh or severe” entry."
+  },
+  {
+    "entry": "mollify-2",
+    "candidate": "season",
+    "reason": "OEWN connects this proposal through temper in the culinary sense of adding seasoning; that sense does not match mollify’s “make less harsh or severe” entry."
+  },
+  {
+    "entry": "consensus-2",
+    "candidate": "unanimity",
+    "reason": "The entry describes general agreement; unanimity requires complete agreement by all members, which is narrower and stronger than this sense."
+  },
+  {
+    "entry": "clear-easy-to-understand",
+    "candidate": "manifest",
+    "reason": "Collins lists manifest in the obvious/evident sense of clear, while this entry is specifically about being easy to understand or follow."
+  },
+  {
+    "entry": "encourage",
+    "candidate": "stimulate",
+    "reason": "Collins supports stimulate in the sense of increasing activity, interest, or growth; it does not match this entry’s sense of giving someone confidence, hope, or support."
+  },
+  {
+    "entry": "lethal",
+    "candidate": "killing",
+    "reason": "The ABC candidate’s gloss includes “great harm”, but Collins does not confirm killing as a synonym for lethal in the entry’s “able to cause death” sense."
+  },
+  {
+    "entry": "immature",
+    "candidate": "childish",
+    "reason": "Childish describes behavior typical of a child, often disapprovingly; it does not match this entry’s “not fully grown or developed” sense."
+  },
+  {
+    "entry": "constitute",
+    "candidate": "be",
+    "reason": "Too broad to serve as a synonym for the specific sense “form or make up.”"
+  },
+  {
+    "entry": "constitute",
+    "candidate": "represent",
+    "reason": "Different sense: to stand for or depict, not to form or make up."
+  },
+  {
+    "entry": "ooze",
+    "candidate": "exudate",
+    "reason": "Part of speech mismatch: exudate is a noun in this candidate sense."
+  },
+  {
+    "entry": "ooze",
+    "candidate": "ooze out",
+    "reason": "Transparent particle phrase; not an independent synonym entry for the verb sense."
+  },
+  {
+    "entry": "ooze",
+    "candidate": "transude",
+    "reason": "Rare technical term not established as an appropriate general synonym for this dictionary sense."
+  },
+  {
+    "entry": "round2843-plain-clear",
+    "candidate": "manifest",
+    "reason": "Not supported in Collins for plain in the sense readily seen or understood; more specifically immediate clarity to the understanding."
+  },
+  {
+    "entry": "round2843-plain-clear",
+    "candidate": "palpable",
+    "reason": "Collins reserves palpable especially for perception through a sense other than sight; too specific for this entry."
+  },
+  {
+    "entry": "round2843-plain-clear",
+    "candidate": "unmistakable",
+    "reason": "Collins associates unmistakable with apparent/evident in a strongly perceptible sense, not the current plain entry definition."
+  },
+  {
+    "entry": "round2965-quarrel-verb",
+    "candidate": "dustup",
+    "reason": "Noun candidate; the target entry is a verb."
+  },
+  {
+    "entry": "round2965-quarrel-verb",
+    "candidate": "row",
+    "reason": "Noun candidate; the target entry is a verb."
+  },
+  {
+    "entry": "round2965-quarrel-verb",
+    "candidate": "run-in",
+    "reason": "Noun candidate; the target entry is a verb."
+  },
+  {
+    "entry": "round2965-quarrel-verb",
+    "candidate": "words",
+    "reason": "Noun/phrase candidate; not a verb synonym for quarrel."
+  },
+  {
+    "entry": "substitute-4",
+    "candidate": "Replace",
+    "reason": "Part-of-speech mismatch: this entry names a person or thing, while replace is a verb."
+  },
+  {
+    "entry": "substitute-3",
+    "candidate": "Surrogate",
+    "reason": "Part-of-speech mismatch: this entry is the verb use in place of; surrogate is a noun."
+  },
+  {
+    "entry": "purchaser",
+    "candidate": "Acquirer",
+    "reason": "Acquirer also means obtaining without purchase and is broader than a person or group that buys something."
+  },
+  {
+    "entry": "furry-4",
+    "candidate": "Hairy",
+    "reason": "The candidate refers to hair generally; the entry specifically means covered with soft fur."
+  },
+  {
+    "entry": "consensus-3",
+    "candidate": "Unanimity",
+    "reason": "Unanimity requires complete agreement; consensus only requires general agreement."
+  },
+  {
+    "entry": "envoy",
+    "candidate": "delegate",
+    "reason": "The roles are related but differ: an envoy is sent to represent a government or group; a delegate is chosen for a meeting."
+  },
+  {
+    "entry": "bequest",
+    "candidate": "Inheritance",
+    "reason": "A bequest is property left by will; inheritance describes property received and can include transfers outside a will."
+  },
+  {
+    "entry": "shell-remove-outer-cover",
+    "candidate": "husk",
+    "reason": "Part-of-speech mismatch: the entry is a verb and husk is a noun in this sense."
+  },
+  {
+    "entry": "round2841-pivot-verb-turn",
+    "candidate": "hinge",
+    "reason": "The entry means turn around a fixed point; hinge refers to a joint or turning around a hinge."
+  },
+  {
+    "entry": "unfold",
+    "candidate": "unroll",
+    "reason": "Unfolding opens something folded; unrolling opens something rolled, so the actions are distinct."
+  },
+  {
+    "entry": "round2772-passage-process",
+    "candidate": "Transit",
+    "reason": "Transit is limited to movement of people or goods; the entry also covers changes of stage or condition."
+  },
+  {
+    "entry": "round2363-knot-verb-tie",
+    "candidate": "hitch",
+    "reason": "Part-of-speech mismatch: hitch is a noun in this candidate sense."
+  },
+  {
+    "entry": "pour-out",
+    "candidate": "decant",
+    "reason": "Decant means carefully transfer liquid into another container, a narrower action than emptying a liquid."
+  },
+  {
+    "entry": "torment",
+    "candidate": "agonize",
+    "reason": "Part-of-speech mismatch: the entry is a noun for suffering; agonize is a verb."
+  },
+  {
+    "entry": "unpaid",
+    "candidate": "Overdue",
+    "reason": "Overdue means payment has passed its due date; unpaid does not necessarily mean late."
+  },
+  {
+    "entry": "murderer-2",
+    "candidate": "Cutthroat",
+    "reason": "Cutthroat specifies a person who kills by cutting the throat, a narrower kind of murderer."
+  },
+  {
+    "entry": "crouch-8",
+    "candidate": "bend",
+    "reason": "Bend is a broader body movement and does not entail lowering the body by bending the knees."
+  },
+  {
+    "entry": "friction-2",
+    "candidate": "Chafing",
+    "reason": "Chafing is rubbing that irritates or wears a surface; friction is the broader contact/rubbing phenomenon."
+  },
+  {
+    "entry": "anonymity",
+    "candidate": "obscurity",
+    "reason": "Anonymity means identity is unknown; obscurity means little-known or receiving little attention."
+  },
+  {
+    "entry": "ringing",
+    "candidate": "Resonant",
+    "reason": "Candidate is an adjective describing a sound; this entry is a noun for the sound or its quality."
+  },
+  {
+    "entry": "scoundrel-6",
+    "candidate": "villain",
+    "reason": "Villain means a wicked or criminal person; scoundrel specifically means dishonest or unscrupulous and the scopes do not fully match."
+  },
+  {
+    "entry": "surprise",
+    "candidate": "wonder",
+    "reason": "A wonder is an astonishing or unlikely event; surprise also includes unexpected events that are not wonders."
+  },
+  {
+    "entry": "regret-2",
+    "candidate": "bemoan",
+    "reason": "Bemoan means express sadness or regret; the entry means feel sorry or disappointed, so the actions differ."
+  },
+  {
+    "entry": "glance",
+    "candidate": "peep",
+    "reason": "Part-of-speech mismatch: the entry is the verb to look quickly; peep is a noun in this candidate sense."
+  },
+  {
+    "entry": "interrogation",
+    "candidate": "Inquiry",
+    "reason": "Inquiry can be any question or request for information; interrogation is close or formal questioning."
+  },
+  {
+    "entry": "substitute-3",
+    "candidate": "Deputy",
+    "reason": "The entry is a verb (“use in place of”); deputy is a noun."
+  },
+  {
+    "entry": "substitute-4",
+    "candidate": "Deputy",
+    "reason": "A deputy replaces or assists someone in authority; the candidate is narrower than any person or thing used in place of another."
+  },
+  {
+    "entry": "hurt-5",
+    "candidate": "pain",
+    "reason": "The entry describes causing physical pain or injury; the candidate definition describes upsetting or disappointing someone."
+  },
+  {
+    "entry": "advocate",
+    "candidate": "champion",
+    "reason": "The entry is a noun for a supporter; the candidate is a verb meaning support or defend."
+  },
+  {
+    "entry": "entrance-4",
+    "candidate": "bewitch",
+    "reason": "The entry means put someone into a trance; bewitch in this candidate sense means attract strongly."
+  },
+  {
+    "entry": "venerate",
+    "candidate": "worship",
+    "reason": "Worship is specifically religious devotion; venerate applies to deep respect for people or things more broadly."
+  },
+  {
+    "entry": "late-2",
+    "candidate": "Overdue",
+    "reason": "The candidate is specifically late because a payment, return, or delivery missed its deadline; the entry also covers late arrival or events."
+  },
+  {
+    "entry": "regret-2",
+    "candidate": "deplore",
+    "reason": "Deplore means strongly disapprove; regret means feel sorry or disappointed."
+  },
+  {
+    "entry": "lunge",
+    "candidate": "thrust",
+    "reason": "The entry is a verb; the candidate is a noun in this source sense."
+  },
+  {
+    "entry": "imply",
+    "candidate": "connote",
+    "reason": "Imply suggests something without stating it; connote is an association conveyed by a word, a related but distinct semantic relation."
+  },
+  {
+    "entry": "rattle",
+    "candidate": "clank",
+    "reason": "Rattle is a series of short knocks; clank is a sharp metallic noise, so they describe different sound patterns."
+  },
+  {
+    "entry": "disavow",
+    "candidate": "renounce",
+    "reason": "Disavow denies a connection or responsibility; renounce publicly gives up a claim, right, belief, or connection."
+  },
+  {
+    "entry": "fog-noun",
+    "candidate": "haze",
+    "reason": "The target is a weather cloud of droplets; the candidate definition is a confused state of thought."
+  },
+  {
+    "entry": "fold",
+    "candidate": "Pleat",
+    "reason": "A pleat is a narrow ridge in cloth; folding is the broader action of bending one part over another."
+  },
+  {
+    "entry": "reverent-3",
+    "candidate": "pious",
+    "reason": "Pious is specifically religious devotion; the target covers deep respect for people or things more generally."
+  },
+  {
+    "entry": "rise-3",
+    "candidate": "Climb",
+    "reason": "The target is any upward movement; the candidate specifically involves moving upward with hands and feet."
+  },
+  {
+    "entry": "exclusion",
+    "candidate": "debarment",
+    "reason": "Debarment is an official bar on entry or a right, narrower than the entry’s general act of keeping someone or something out of a group."
+  },
+  {
+    "entry": "immature",
+    "candidate": "callow",
+    "reason": "Callow means young and inexperienced; the target is not fully grown or developed and does not entail inexperience."
+  },
+  {
+    "entry": "immature",
+    "candidate": "juvenile",
+    "reason": "Juvenile in this candidate sense describes childish behavior; the target is a developmental state."
+  },
+  {
+    "entry": "discount",
+    "candidate": "Rebate",
+    "reason": "A rebate is money returned after a purchase or overpayment; a discount is a reduction in the usual price."
+  },
+  {
+    "entry": "fence-6",
+    "candidate": "hedge",
+    "reason": "The target is a verb meaning avoid answering directly; hedge is a noun for a barrier in this candidate sense."
+  },
+  {
+    "entry": "hull",
+    "candidate": "shell",
+    "reason": "The entry is the body of a ship; shell is the hard outer covering of a nut or seed."
+  },
+  {
+    "entry": "joy-source-2340",
+    "candidate": "Bliss",
+    "reason": "The entry is something that causes happiness; bliss is a state of happiness, not its cause."
+  },
+  {
+    "entry": "round2785-peck-stroke",
+    "candidate": "Pick",
+    "reason": "Part-of-speech mismatch: the target entry is a noun for a light strike; pick is a verb in the candidate sense."
+  },
+  {
+    "entry": "reverent",
+    "candidate": "pious",
+    "reason": "Pious is specifically religious devotion; reverent means deep respect or awe more broadly."
+  },
+  {
+    "entry": "round2453-lower-position",
+    "candidate": "Depress",
+    "reason": "The candidate definition is lowering prices or amounts; this entry is the physical action of moving an object downward."
+  },
+  {
+    "entry": "fog",
+    "candidate": "haze",
+    "reason": "The entry is a weather cloud near the ground; the candidate definition is mental confusion."
+  },
+  {
+    "entry": "premature",
+    "candidate": "unripe",
+    "reason": "Unripe means not fully developed in fruit; premature here means happening before the expected time."
+  },
+  {
+    "entry": "round3030-toil-noun",
+    "candidate": "work",
+    "reason": "Part-of-speech mismatch: the candidate definition is a verb (“spend time and effort”); the entry is a noun for hard tiring physical work."
+  },
+  {
+    "entry": "round3038-totality-complete",
+    "candidate": "aggregate",
+    "reason": "Totality is a state of being complete; an aggregate is a collection or whole formed from parts."
+  },
+  {
+    "entry": "hollow-5",
+    "candidate": "concave",
+    "reason": "Hollow means containing an empty space; concave describes a surface curved inward."
+  },
+  {
+    "entry": "clear-easy-to-understand",
+    "candidate": "Unequivocal",
+    "reason": "Unequivocal means leaving no room for doubt or another meaning; the target means easy to understand or follow."
+  },
+  {
+    "entry": "disavow",
+    "candidate": "abjure",
+    "reason": "Disavow denies a connection or responsibility; abjure formally gives up a belief."
+  },
+  {
+    "entry": "glacial-4",
+    "candidate": "icy",
+    "reason": "The entry is figuratively unfriendly; icy in this candidate sense means extremely cold."
+  },
+  {
+    "entry": "hurt-4",
+    "candidate": "damage",
+    "reason": "Part-of-speech mismatch: the target is a noun for physical or emotional pain; damage is a verb."
+  },
+  {
+    "entry": "hurt-4",
+    "candidate": "wound",
+    "reason": "Part-of-speech mismatch: the target is a noun for pain; wound is a verb in both candidate senses."
+  },
+  {
+    "entry": "rush-4",
+    "candidate": "bolt",
+    "reason": "The target is a verb for urgent movement; bolt is a noun in this candidate sense."
+  },
+  {
+    "entry": "torment",
+    "candidate": "afflict",
+    "reason": "Part-of-speech mismatch: the target is a noun for suffering; afflict is a verb."
+  },
+  {
+    "entry": "conscript",
+    "candidate": "inductee",
+    "reason": "Inductee puede ser cualquier persona admitida o incorporada; no implica el servicio militar obligatorio de conscript."
+  },
+  {
+    "entry": "frolic",
+    "candidate": "run around",
+    "reason": "La glosa fuente se refiere a jugar bulliciosamente; run around describe movimiento general y además tiene sentidos idiomáticos distintos."
+  },
+  {
+    "entry": "hurt-2",
+    "candidate": "offend",
+    "reason": "La glosa fuente es herir los sentimientos; esta ficha está restringida a causar dolor o lesión física."
+  },
+  {
+    "entry": "hurt-2",
+    "candidate": "spite",
+    "reason": "La glosa fuente es herir los sentimientos; spite implica actuar por malicia y no equivale al sentido físico de esta ficha."
+  },
+  {
+    "entry": "fence-3",
+    "candidate": "fencing",
+    "reason": "Fencing es un sustantivo que puede nombrar la barrera; la ficha define el verbo to fence, rodear con ella."
+  },
+  {
+    "entry": "round3035-torment-cause",
+    "candidate": "agony",
+    "reason": "Agony es un estado o sentimiento de dolor; torment aquí es el verbo que causa ese dolor."
+  },
+  {
+    "entry": "round3035-torment-cause",
+    "candidate": "torture",
+    "reason": "Torture como sustantivo nombra el sufrimiento o método; esta ficha define el verbo causar dolor."
+  },
+  {
+    "entry": "round3052-transport-system",
+    "candidate": "transfer",
+    "reason": "Transfer es trasladar algo; transport en esta ficha es el sistema organizado para mover personas o mercancías."
   }
 ]

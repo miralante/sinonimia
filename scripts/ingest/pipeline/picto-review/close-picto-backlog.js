@@ -29,7 +29,10 @@ const fs = require("fs");
 const path = require("path");
 const ROOT = path.join(__dirname, "..", "..", "..", "..");
 const { replaceImage } = require("../shared/data-source-edit.js");
-const CATEGORY_DEFAULTS = require(path.join(ROOT, "scripts", "content", "category-pictogram-defaults.js"));
+// The fallback chain lives in scripts/content/pictogram-fallbacks.js: the
+// category's own generic, with the alias table that maps the several
+// spellings of a category to the canonical one.
+const fallbacks = require(path.join(ROOT, "scripts", "content", "pictogram-fallbacks.js"));
 const STATE_PATH = path.join(__dirname, "..", "..", "wip", "resustitucion-state.json");
 const MIN_SHARED = 3;
 
@@ -136,7 +139,7 @@ function buildAlt(keywords) {
         }
       }
     } else {
-      const fallback = CATEGORY_DEFAULTS[entry.situacion];
+      const fallback = fallbacks.categoryFallback(entry.situacion, lang);
       if (!fallback) {
         skippedNoDefault++;
       } else if (entry.image.id !== fallback.id) {

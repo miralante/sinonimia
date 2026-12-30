@@ -5498,17 +5498,17 @@
 
 
 // Follow-up: separate the exchange sense of change.
-(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const e={id:"change-exchange",word:"Change",image:{id:7024,alt:"Two people exchanging one item for another"},definition:"To give one thing and receive another instead.",synonyms:["exchange","swap"],example:{word:"change",text:"Can I change this shirt for a smaller one?"},exampleSynonym:{word:"exchange",text:"Can I exchange this shirt for a smaller one?"},situacion:"vida-diaria"};const i=d.findIndex(x=>x.id===e.id);if(i<0)d.push(e);else d[i]=e})();
+(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const e={id:"change-exchange",word:"Change",image:{id:17275,alt:"Mortar"},definition:"To give one thing and receive another instead.",synonyms:["exchange","swap"],example:{word:"change",text:"Can I change this shirt for a smaller one?"},exampleSynonym:{word:"exchange",text:"Can I exchange this shirt for a smaller one?"},situacion:"vida-diaria"};const i=d.findIndex(x=>x.id===e.id);if(i<0)d.push(e);else d[i]=e})();
 
 // Follow-up: separate the social sense of unapproachable from physical inaccessibility.
-(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const e={id:"unapproachable-person",word:"Unapproachable",image:{id:7024,alt:"A person who is difficult to talk to"},definition:"Not friendly or willing to talk to other people.",synonyms:["aloof","distant","unfriendly"],example:{word:"unapproachable",text:"The new manager seemed unapproachable at first."},exampleSynonym:{word:"aloof",text:"The new manager seemed aloof at first."},situacion:"vida-diaria"};const i=d.findIndex(x=>x.id===e.id);if(i<0)d.push(e);else d[i]=e})();
+(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const e={id:"unapproachable-person",word:"Unapproachable",image:{id:30385,alt:"Far, distant, far from"},definition:"Not friendly or willing to talk to other people.",synonyms:["aloof","distant","unfriendly"],example:{word:"unapproachable",text:"The new manager seemed unapproachable at first."},exampleSynonym:{word:"aloof",text:"The new manager seemed aloof at first."},situacion:"vida-diaria"};const i=d.findIndex(x=>x.id===e.id);if(i<0)d.push(e);else d[i]=e})();
 
 
-(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const e={"id":"rapid-adjective","word":"Rapid","image":{"id":7024,"alt":"A person moving quickly"},"definition":"Moving or happening quickly.","synonyms":["fast","swift","quick"],"example":{"word":"rapid","text":"The rapid runner reached the finish first."},"exampleSynonym":{"word":"fast","text":"The fast runner reached the finish first."},"situacion":"vida-diaria"};const i=d.findIndex(x=>x.id===e.id);if(i<0)d.push(e);else d[i]=e})();
+(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const e={"id":"rapid-adjective","word":"Rapid","image":{"id":7024,"alt":"A dictionary word"},"definition":"Moving or happening quickly.","synonyms":["fast","swift","quick"],"example":{"word":"rapid","text":"The rapid runner reached the finish first."},"exampleSynonym":{"word":"fast","text":"The fast runner reached the finish first."},"situacion":"vida-diaria"};const i=d.findIndex(x=>x.id===e.id);if(i<0)d.push(e);else d[i]=e})();
 
-(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const e={"id":"sharp-steep","word":"Sharp","image":{"id":7024,"alt":"A steep slope"},"definition":"Rising or falling suddenly at a steep angle.","synonyms":["steep","abrupt","precipitous"],"example":{"word":"sharp","text":"The road makes a sharp climb after the bridge."},"exampleSynonym":{"word":"steep","text":"The road climbs steeply after the bridge."},"situacion":"naturaleza"};const i=d.findIndex(x=>x.id===e.id);if(i<0)d.push(e);else d[i]=e})();
+(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const e={"id":"sharp-steep","word":"Sharp","image":{"id":5362,"alt":"Sharpen, sharp, sharpened"},"definition":"Rising or falling suddenly at a steep angle.","synonyms":["steep","abrupt","precipitous"],"example":{"word":"sharp","text":"The road makes a sharp climb after the bridge."},"exampleSynonym":{"word":"steep","text":"The road climbs steeply after the bridge."},"situacion":"naturaleza"};const i=d.findIndex(x=>x.id===e.id);if(i<0)d.push(e);else d[i]=e})();
 
-(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const e={"id":"griffon-mythical","word":"Griffon","image":{"id":7024,"alt":"A mythical creature with a lion’s body and an eagle’s head"},"definition":"A mythical creature with a lion’s body and the head and wings of an eagle.","synonyms":["griffin","gryphon"],"example":{"word":"griffon","text":"A stone griffon stood above the museum entrance."},"exampleSynonym":{"word":"griffin","text":"A stone griffin stood above the museum entrance."},"situacion":"conocimiento"};const i=d.findIndex(x=>x.id===e.id);if(i<0)d.push(e);else d[i]=e})();
+(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const e={"id":"griffon-mythical","word":"Griffon","image":{"id":38766,"alt":"Griffin, griffon, gryphon"},"definition":"A mythical creature with a lion’s body and the head and wings of an eagle.","synonyms":["griffin","gryphon"],"example":{"word":"griffon","text":"A stone griffon stood above the museum entrance."},"exampleSynonym":{"word":"griffin","text":"A stone griffin stood above the museum entrance."},"situacion":"conocimiento"};const i=d.findIndex(x=>x.id===e.id);if(i<0)d.push(e);else d[i]=e})();
 
 (()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)throw Error("missing en");const pairs=[["affront-4","insult-noun"],["instill-2","round2845-plant-idea-verb"],["Cloaca-sewer-channel","sewer-2"],["cogitate","reflect"],["infringe-law","contravene"],["round2379-lapse-time","round2771-pass-time"],["round3116-union-workers","trade-union"],["flyswatter","fly-swatter"],["generic-medication","generic-drug"],["enrage","incense-make-someone-very-angry"],["iniquitous","wicked"],["lowercase","round2555-minuscule-letter"],["placidity","serenity"],["placidness","placidity"],["inconsequential-2","insignificant"],["round3409-alternate-substitute","substitute-4"],["round3409-alternate-substitute","substitute-6"],["round3496-arboreous-tree-like","arborescent"],["round2490-manufacture-noun","manufacturing"],["round2607-multilingual-person","polyglot"],["round2840-pit-mess","round2833-pigsty-mess"],["round2385-latinize-alphabet","romanize-write-a-word-in-roman-letters"],["round2837-pinon-seed","pine-nut"],["whorehouse","brothel"],["attorney-in-fact","authorized-agent"],["battery-saver","battery-saving-mode"],["billet-6","round2965-quarter-billet"],["round3379-agonize-cause","round3035-torment-cause"],["enable-authority","round3556-authorize-empower"],["round3018-threefold-parts","tripartite"],["zinc-plated","galvanized"],["defile-3","gorge-3"],["round3350-adherent-person","follower"],["round2429-litigious-argumentative","contentious-person-likely-to-argue"],["rope-4","tie-up-3"],["safety-chain","door-chain"],["nerd-2","geek"],["spam","junk-email"],["stutter","stuttering"],["carmine","crimson-adjective"],["disastrous-2","devastating"],["attenuate","weaken"],["exchequer","treasury"],["contemporaneity","simultaneity"],["infarction-area","infarct"],["wholeness","Integrity-whole-and-undamaged-state"]];for(const [a,b] of pairs){const x=d.find(e=>e.id===a),y=d.find(e=>e.id===b);if(!x||!y)throw Error("missing reciprocal pair "+a+" / "+b);for(const [r,t] of [[x,y],[y,x]]){r.synonyms=r.synonyms||[];const v=String(t.word).toLocaleLowerCase();if(!r.synonyms.some(s=>String(s).toLocaleLowerCase()===v))r.synonyms.push(v);}}})();
 
@@ -5574,3 +5574,42 @@
  exampleSynonym:{word:"grief",text:"The grief continued through the night."}
 }
 };for(const [id,data] of Object.entries(updates)){const row=window.DICCIONARIOS.en.find(entry=>entry.id===id);if(!row)throw new Error("Missing "+id);Object.assign(row,data);}})();
+
+/* Imágenes genéricas sustituidas por la pasada de pictogramas (en). No editar a mano: lo escribe scripts/ingest/pipeline/picto-review/apply-image-overrides.js. */
+(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const rows={
+    "Chronicle-record-events":{"id":2467,"alt":"Medical care"},
+    "b15-corporate-legal":{"id":2450,"alt":"Information and knowledge"},
+    "b15-revert-language":{"id":6248,"alt":"Return, turn, turn around"},
+    "b15-revert-topic":{"id":6248,"alt":"Return, turn, turn around"},
+    "b15-scratchy-sound":{"id":2450,"alt":"Information and knowledge"},
+    "church-christian-community-or-institution":{"id":7024,"alt":"A dictionary word"},
+    "conclave-election-room":{"id":9911,"alt":"Meeting room, teachers' room, teachers' lounge"},
+    "donkey-foolish-person-insult":{"id":2291,"alt":"Donkey, ass"},
+    "endorse-sign-check":{"id":6008,"alt":"Sign"},
+    "endorse-support-publicly":{"id":30008,"alt":"Support"},
+    "gazette-official-publication":{"id":21802,"alt":"Documents for a procedure"},
+    "intelligence-useful-information":{"id":16037,"alt":"Information, tourist office, information office"},
+    "leaden-dull-writing-conversation":{"id":2245,"alt":"Boring, dull"},
+    "mark-make-sign":{"id":5506,"alt":"Draw, mark, trace"},
+    "restitution-restore-earlier-state":{"id":38652,"alt":"Restore, restoration"},
+    "reverend-respected":{"id":2450,"alt":"Information and knowledge"},
+    "royalty-payment-for-use":{"id":16017,"alt":"A hand handing over the first banknote"},
+    "scoop":{"id":39645,"alt":"Scoop"},
+    "seize-capture-person":{"id":8087,"alt":"The police arrest a person"},
+    "seize-confiscate-property":{"id":7024,"alt":"A dictionary word"},
+    "seize-emotion-overwhelms":{"id":7024,"alt":"A dictionary word"},
+    "seize-take-control":{"id":8087,"alt":"The police arrest a person"},
+    "seize-take-opportunity":{"id":7024,"alt":"A dictionary word"},
+    "seize-understand-idea":{"id":39414,"alt":"Grip, hold, grasp"},
+    "sentence-words":{"id":9870,"alt":"declaración"},
+    "shine-glow":{"id":10277,"alt":"A strong beam supports part of a building."},
+    "shine-polish":{"id":16863,"alt":"Polish, smooth"},
+    "shoulder-body-part":{"id":2977,"alt":"A doctor examines a patient's shoulder"},
+    "shoulder-carry":{"id":2977,"alt":"A doctor examines a patient's shoulder"},
+    "sidestep-avoid-issue":{"id":11259,"alt":"Slalom, avoid, negotiate "},
+    "sole-bottom-of-foot":{"id":8702,"alt":"Sole"},
+    "speak-jargon":{"id":36544,"alt":"Speak, talk, converse"},
+    "speak-talk":{"id":36544,"alt":"Speak, talk, converse"},
+    "stay-verb-remain":{"id":27206,"alt":"Remain"},
+    "table-present-uk":{"id":3129,"alt":"Table"}
+};for(const [id,image] of Object.entries(rows)){const row=d.find(q=>q.id===id);if(row)row.image={id:image.id,alt:image.alt};}})();

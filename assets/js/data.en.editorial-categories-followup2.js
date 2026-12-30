@@ -252,3 +252,8 @@
 {const i=d.findIndex(q=>q.id==="damper-discouragement");if(i>=0)d[i].situacion="sociedad";}
 {const i=d.findIndex(q=>q.id==="dater-romantic-partner");if(i>=0)d[i].situacion="sociedad";}
 })();
+
+/* Imágenes genéricas sustituidas por la pasada de pictogramas (en). No editar a mano: lo escribe scripts/ingest/pipeline/picto-review/apply-image-overrides.js. */
+(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const rows={
+    "round2868-pomposity-language":{"id":2450,"alt":"Information and knowledge"}
+};for(const [id,image] of Object.entries(rows)){const row=d.find(q=>q.id===id);if(row)row.image={id:image.id,alt:image.alt};}})();

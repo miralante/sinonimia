@@ -153,7 +153,7 @@ split("en","flake-4",[{"id":"flake-noun-piece","word":"flake","definition":"A sm
   });
   delete es.find(item=>item.id==="cateto").translation;
   add(es,{
-    id:"cateto-2",word:"Cateto",image:{id:7024,alt:"Una palabra del diccionario"},
+    id:"cateto-2",word:"Cateto",image:{id:10231,alt:"Bread roll, bun, roll"},
     definition:"Dicho de una persona: de pueblo o de modales rústicos, en sentido despectivo.",
     synonyms:["palurdo","rústico"],
     example:{word:"cateto",text:"En la novela, llaman cateto al protagonista por su origen rural."},
@@ -349,14 +349,14 @@ split("en","flake-4",[{"id":"flake-noun-piece","word":"flake","definition":"A sm
     translation:{es:"corrosivo"}
   });
   add(en,{
-    id:"caustic-2",word:"caustic",image:{id:7024,alt:"A dictionary word"},
+    id:"caustic-2",word:"caustic",image:{id:30928,alt:"Bitter"},
     definition:"Very critical or sarcastic in a hurtful way.",synonyms:["cutting","bitter"],
     example:{word:"caustic",text:"The reviewer made a caustic remark about the design."},
     exampleSynonym:{word:"cutting",text:"The reviewer made a cutting remark about the design."},
     situacion:"conocimiento",translation:{es:"mordaz-3"}
   });
   add(en,{
-    id:"caustic-3",word:"caustic",image:{id:7024,alt:"A dictionary word"},
+    id:"caustic-3",word:"caustic",image:{id:2450,alt:"Information and knowledge"},
     definition:"A bright curve formed when a curved surface reflects or bends light.",synonyms:["bright curve","light curve"],
     example:{word:"caustic",text:"A caustic appeared on the wall when the curved mirror focused the light."},
     exampleSynonym:{word:"bright curve",text:"A bright curve appeared on the wall when the curved mirror focused the light."},
@@ -1297,3 +1297,14 @@ for (const [oldId, newId] of [['hodgepodge', 'hotch-potch'], ['hodgepodge-2', 'h
 // Replace the US automotive sense of hood with the British bonnet.
 { const i=d.findIndex(q=>q.id==='hood-15'); if(i>=0){ d[i].id='bonnet-hood'; d[i].word='bonnet'; d[i].definition='The movable cover at the front of a car that protects the engine.'; d[i].synonyms=['engine cover']; d[i].example={word:'bonnet',text:'She lifted the bonnet to check the engine.'}; d[i].exampleSynonym={word:'engine cover',text:'She lifted the engine cover to check the engine.'}; delete d[i].translation; d[i].situacion='vida-diaria'; } }
 })();
+
+/* Imágenes genéricas sustituidas por la pasada de pictogramas (es). No editar a mano: lo escribe scripts/ingest/pipeline/picto-review/apply-image-overrides.js. */
+(()=>{const d=globalThis.DICCIONARIOS?.es;if(!d)return;const rows={
+    "cateto-2":{"id":2450,"alt":"Información y conocimiento"}
+};for(const [id,image] of Object.entries(rows)){const row=d.find(q=>q.id===id);if(row)row.image={id:image.id,alt:image.alt};}})();
+
+/* Imágenes genéricas sustituidas por la pasada de pictogramas (en). No editar a mano: lo escribe scripts/ingest/pipeline/picto-review/apply-image-overrides.js. */
+(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const rows={
+    "hotch-potch":{"id":11457,"alt":"Work and employment"},
+    "snowfall-amount-over-time":{"id":3135,"alt":"A cold, snowy landscape"}
+};for(const [id,image] of Object.entries(rows)){const row=d.find(q=>q.id===id);if(row)row.image={id:image.id,alt:image.alt};}})();

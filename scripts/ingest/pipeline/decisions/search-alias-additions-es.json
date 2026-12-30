@@ -242,24 +242,6 @@
     }
   },
   {
-    "entry": "round3442-malicia-astuteness",
-    "add": [
-      "capricho"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Multilingual Central Repository (OMW 1.4)",
-      "synsets": [
-        "04650010-n"
-      ],
-      "matchedExistingSynonyms": [
-        "astucia",
-        "sagacidad"
-      ],
-      "glosses": []
-    }
-  },
-  {
     "entry": "guijarro",
     "add": [
       "china"
@@ -1293,23 +1275,6 @@
       ],
       "matchedExistingSynonyms": [
         "extra"
-      ],
-      "glosses": []
-    }
-  },
-  {
-    "entry": "podre",
-    "add": [
-      "supuración"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Multilingual Central Repository (OMW 1.4)",
-      "synsets": [
-        "05417472-n"
-      ],
-      "matchedExistingSynonyms": [
-        "pus"
       ],
       "glosses": []
     }

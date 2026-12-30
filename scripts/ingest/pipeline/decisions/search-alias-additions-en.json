@@ -133,44 +133,6 @@
     }
   },
   {
-    "entry": "sore",
-    "add": [
-      "Afflictive"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Open English WordNet 2025",
-      "synsets": [
-        "oewn-01809309-s"
-      ],
-      "matchedExistingSynonyms": [
-        "painful"
-      ],
-      "glosses": [
-        "causing misery or pain or distress"
-      ]
-    }
-  },
-  {
-    "entry": "allocation",
-    "add": [
-      "Apportionment"
-    ],
-    "reason": "Apportionment comparte un synset con allocation; al excluir la ficha redundante de assignation, se conserva como alias de búsqueda de Allocation.",
-    "evidence": {
-      "source": "Open English WordNet 2025",
-      "synsets": [
-        "oewn-01085569-n"
-      ],
-      "matchedExistingSynonyms": [
-        "allocation"
-      ],
-      "glosses": [
-        "the act of distributing by allotting or apportioning; distribution according to a plan"
-      ]
-    }
-  },
-  {
     "entry": "shame",
     "add": [
       "attaint"
@@ -592,25 +554,6 @@
       ],
       "glosses": [
         "a farm building for housing poultry"
-      ]
-    }
-  },
-  {
-    "entry": "apprehend",
-    "add": [
-      "COP"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Open English WordNet 2025",
-      "synsets": [
-        "oewn-01217701-v"
-      ],
-      "matchedExistingSynonyms": [
-        "arrest"
-      ],
-      "glosses": [
-        "take into custody"
       ]
     }
   },
@@ -1558,25 +1501,6 @@
     }
   },
   {
-    "entry": "hotspot-trouble",
-    "add": [
-      "hot spot"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Open English WordNet 2025",
-      "synsets": [
-        "oewn-08603857-n"
-      ],
-      "matchedExistingSynonyms": [
-        "trouble spot"
-      ],
-      "glosses": [
-        "a place of political unrest and potential violence"
-      ]
-    }
-  },
-  {
     "entry": "echinococcosis",
     "add": [
       "hydatidosis"
@@ -2058,25 +1982,6 @@
     }
   },
   {
-    "entry": "deliberate-2",
-    "add": [
-      "moot"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Open English WordNet 2025",
-      "synsets": [
-        "oewn-00814706-v"
-      ],
-      "matchedExistingSynonyms": [
-        "consider"
-      ],
-      "glosses": [
-        "think about carefully; weigh"
-      ]
-    }
-  },
-  {
     "entry": "bewilderment",
     "add": [
       "obfuscation"
@@ -2149,25 +2054,6 @@
       ],
       "glosses": [
         "an electronic amplification system used as a communication system in public areas"
-      ]
-    }
-  },
-  {
-    "entry": "cursory",
-    "add": [
-      "passing"
-    ],
-    "reason": "Forma rechazada que comparte un synset con la entrada y al menos un sinónimo existente; se conserva como ruta de búsqueda hacia el concepto canónico.",
-    "evidence": {
-      "source": "Open English WordNet 2025",
-      "synsets": [
-        "oewn-00313032-s"
-      ],
-      "matchedExistingSynonyms": [
-        "superficial"
-      ],
-      "glosses": [
-        "hasty and without attention to detail; not thorough"
       ]
     }
   },

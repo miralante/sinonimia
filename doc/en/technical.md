@@ -396,7 +396,7 @@ license in the same change.
 Whichever path finds it, check `img/` first — the concept you need might
 already be there.
 
-**Category fallback when no pictogram exists at all**: some words —
+**The order of assignment: library, category, default generic**. Some words —
 mostly abstract legal/financial/administrative terms (*tributario*,
 *vencimiento*, *hipotecar*) — have no non-schematic pictogram in ARASAAC,
 full stop. Confirm this before falling back, don't assume it: try the
@@ -411,29 +411,163 @@ When that's confirmed, don't leave the entry on whatever image the
 ingest pipeline happened to have on hand — that's how earlier batches
 ended up with entries pointing at a specific cathedral or a Christmas
 Yule log for a finance term, which is worse than an honestly generic
-icon. Assign the deliberate per-`situacion` default from
-[`scripts/content/category-pictogram-defaults.js`](../../scripts/content/category-pictogram-defaults.js)
-instead:
+icon. The image is always assigned in the same order, and
+[`scripts/content/pictogram-fallbacks.js`](../../scripts/content/pictogram-fallbacks.js)
+is the only place where that order is resolved:
 
-| `situacion` | pictogram id | keyword(s) |
-| --- | --- | --- |
-| `tramites` | 21802 | documento |
-| `salud` | 2467 | médico, doctor |
-| `vida-diaria` | 7024 | diccionario |
-| `finanzas` | 4630 | dinero |
-| `vivienda` | 2317 | casa |
-| `trabajo` | 11457 | mercado laboral, empleo |
-| `legal` | 11291 | juez, magistrado |
-| `tecnologia` | 11459 | tecnología |
-| `seguridad` | 12260 | protección, seguridad |
-| `educacion` | 8098 | educación, formación |
-| `conocimiento` | 2450 | libro |
+1. **Library**: a real pictogram from ARASAAC (searched directly on
+   `api.arasaac.org`, with OpenSymbols as the cross-check). It is only
+   accepted when the term matches one of the pictogram's own keyword tags
+   exactly: a match on a fragment of the term produces confidently wrong
+   pictures, and that is the rule `search-pictogram.js` and
+   `fix-generic-images.js` both apply.
+2. **Category**: the deliberate generic of the entry's own category, from
+   [`scripts/content/category-pictogram-defaults.js`](../../scripts/content/category-pictogram-defaults.js).
+3. **Default generic**: the generic image of
+   [`scripts/content/generic-pictogram-default.js`](../../scripts/content/generic-pictogram-default.js),
+   for the categories that have no generic of their own.
 
-These are the same generic pictograms that most entries in each
-category already ended up sharing organically during earlier ingest
-runs — this table makes that existing pattern deliberate and documented
-instead of accidental, and gives every future batch a defined fallback
-instead of an ingest error to fix by hand later.
+Two rules come with that order, and both of them come from entries that came
+out wrong:
+
+- **A generic id is never a library hit.** The category generics are real
+  ARASAAC pictograms, and some of them are also the exact match for a word of
+  the dictionary: 12260 is the `seguridad` generic and ARASAAC also returns
+  it for "protection"; 4630 is the `finanzas` one and also the match for
+  "money". Accepting that id as a library hit does not give the word's own
+  picture, it gives the generic of another category, so
+  `fix-generic-images.js` drops those ids before it decides.
+- **A generic never replaces a real pictogram.** The pass only improves: an
+  entry that already has a picture that is not a generic keeps it. The
+  generated index is one step behind the shards, so the write phase checks
+  what the shard really holds before it writes.
+
+The category generics are these:
+
+| category | pictogram id | concept (es) | concept (en) |
+| --- | --- | --- | --- |
+| `tramites` | 21802 | documentos para hacer un trámite | documents for a procedure |
+| `salud` | 2467 | atención médica | medical care |
+| `vida-diaria` | 7024 | una palabra del diccionario | a dictionary word |
+| `finanzas` | 4630 | dinero y cuentas | money and accounts |
+| `vivienda` | 2317 | una vivienda | a home |
+| `trabajo` | 11457 | trabajo y empleo | work and employment |
+| `legal` | 11291 | un asunto legal | a legal matter |
+| `tecnologia` | 11459 | tecnología | technology |
+| `seguridad` | 12260 | protección, seguridad | protection and safety |
+| `educacion` | 8098 | educación | education |
+| `conocimiento` | 2450 | información y conocimiento | information and knowledge |
+| `sociedad` | 8693 | sociedad | society |
+| `personas` | 34559 | persona | person |
+| `naturaleza` | 20389 | naturaleza, medio ambiente | environment, nature |
+| `historia` | 39843 | época, periodo | era, period |
+| `arte` | 2360 | cuadro | painting, picture |
+| `comida` | 4610 | comida, alimentos | food |
+| `deportes` | 7010 | deporte, deportes | sport, sports |
+| `comunicacion` | 2586 | teléfono, móvil | mobile phone, cellphone |
+| `religion` | 3118 | iglesia, templo | church, temple |
+| `juegos` | 9813 | juguetes | toys |
+| `ciencia` | 8119 | experimento | experiment |
+| `transporte` | 2339 | coche, automóvil | car, auto |
+| `convivencia` | 6241 | vecinos, vecindario | neighbours, neighbourhood |
+| `ideas` | 6019 | tener una idea, inventar | have an idea, invent |
+| `literatura` | 11258 | escritor | writer |
+| `musica` | 11311 | música | musician, instrumentalist |
+| `idioma` | 3345 | hablar, conversar | speak, talk |
+| `emociones` | 11476 | sentimientos | feelings |
+| `tiempo` | 22631 | tiempo | time |
+| `relaciones` | 8488 | amistad | friendship |
+| `familia` | 2392 | familia | family |
+| `cuerpo` | 2728 | cuerpo | body |
+| `materiales` | 7127 | herramientas | tools |
+| `regional` | 5505 | mapa | map |
+| `agricultura` | 38079 | agricultura, cultivo | agriculture, farming |
+| `construccion` | 35859 | construcción | building, construction |
+| `ropa` | 7233 | ropa | clothes |
+| `guerra` | 12256 | guerra | war |
+| `energia` | 23823 | batería | battery |
+| `electricidad` | 2285 | bombilla | light bulb |
+| `matematicas` | 10260 | clase de matemáticas | maths class, mathematics |
+| `tauromaquia` | 2595 | toro | bull |
+| `accion` | 32067 | acción | action, actions |
+| `celebrations` | 7099 | fiesta, celebración | party, celebration |
+| `politica` | 6631 | votar | vote |
+
+The default generic is 7107 (a picture, claiming nothing about the word), for
+the categories that have no generic of their own.
+
+The dictionary grew its category vocabulary by hand over hundreds of ingest
+rounds, so the same category shows up in several spellings: the Spanish and
+the English name (`salud` / `health`), with and without the accent (`música` /
+`musica`), hyphenated and spaced (`vida-diaria` / `vida diaria`).
+[`scripts/content/category-pictogram-aliases.js`](../../scripts/content/category-pictogram-aliases.js)
+maps them to the canonical categories of the table, so an entry in `music` and
+an entry in `música` show the same picture.
+
+**The pass that hands the pictures out**.
+`node scripts/ingest/pipeline/picto-review/audit-generic-images.js` counts the
+entries still on a generic image (their own category's, another category's, or
+the default one) and reports the categories with no generic of their own.
+
+`node scripts/ingest/pipeline/picto-review/fix-generic-images.js [es|en|all]`
+walks those entries and applies the order above: it searches the library and,
+when there is nothing, falls back to the category and then to the default
+generic. It runs in two phases, because they cost very different amounts:
+`--phase=decide` searches the banks and records a decision for every entry
+(the slow part), `--phase=apply` writes those decisions into the source
+shards. It is resumable — it records what it did with every entry in
+`scripts/ingest/wip/generic-images-state.jsonl`, so a second run picks up
+exactly where the first stopped, and a search that failed is decided again
+on the next run. Before writing, it checks that the shard is
+still a valid script with the same entries; a rewrite that breaks something
+leaves the file untouched and says so.
+
+An OpenSymbols result from another bank (Mulberry, Sclera, Tawasol) is never
+applied on its own: its id belongs to that bank's own id space and would
+collide with ARASAAC's, which is the one the app stores as `img/<id>.png`.
+Those candidates go to `scripts/ingest/wip/generic-images-review.md`, for
+whoever can review them to apply them by hand, with their credits. Because
+that cross-check cannot change an assignment and its search endpoint is far
+slower than ARASAAC's (measured: ~6.7 s per search against ~0.12 s), it is
+opt-in: `--opensymbols` adds it to a decide pass, and it is meant to be run
+over the entries that fell back to a category pictogram, as a second pass.
+
+**The entries whose picture is written somewhere else.**
+The apply phase rewrites the picture where it is written, which works when the
+entry writes its id inside its own object (`{id:"x",…,image:{id:…,alt:…}}`).
+Some entries do not: the picture lives in a shared helper (`add("x",…)`), it is
+inherited from another entry (`image:{...other.image}`), it is set in an update
+map keyed by the id (`{"x":{…,image:{…}}}`), or the update does not mention the
+picture at all and the entry keeps the one it was born with. In those cases
+the rewriter cannot reach the field, and the entry keeps its generic picture.
+`node scripts/ingest/pipeline/picto-review/apply-image-overrides.js` closes
+them: it writes the decided picture in an explicit block, appended to the last
+shard that mentions the entry, so the block runs after every write of that
+entry. The block is marked with a sentinel comment, so the pass can be run
+again and it rewrites its own block instead of piling blocks up, keeping the
+entries it already held. The entries the dictionary adds on top of the shards
+— the editorial corrections and the rebase overlay — are written by the apply
+phase itself, in the same files.
+
+**The pass never leaves an entry worse than it found it.**
+Two rules make that true, and both of them come from entries that came out
+wrong: a generic id of the project is never a library hit, and a generic never
+replaces a real pictogram (see the order of assignment above). The census of
+the pass — the list of entries that are on a generic image — is taken from the
+sources loaded in order (`loadProductionDictionaries`), not from the generated
+index: the index is one step behind the shards, and a census taken from the
+index mistakes the entries that already have a real pictogram for the ones
+that have none, and the pass writes a generic over them. Before writing, the
+apply phase checks which picture the entry really has in the shard, and when
+that picture is not a generic, it leaves it alone.
+
+`node scripts/ingest/pipeline/picto-review/repair-generic-images.js [es|en|all]`
+repairs the entries that already ended up that way: it decides them again with
+the fixed rule (`--step=decide`), writes the result into the shards, the
+editorial corrections and the rebase overlay (`--step=apply`), and closes the
+override block (`--step=override`). It compares the picture every entry shows
+now with the one it showed in HEAD, both read from the same sources
+(`scripts/ingest/explore/effective-images.js`), not from the generated index.
 
 ## Gamification
 

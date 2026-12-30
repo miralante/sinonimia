@@ -16,7 +16,7 @@ DICCIONARIOS.es = DICCIONARIOS.es.concat([
   {
     id: "fenotipo",
     word: "Fenotipo",
-    image: { id: 2450, alt: "Información y conocimiento" },
+    image:{id:2450,alt:"Información y conocimiento"},
     definition: "El fenotipo son las características que vemos en un ser vivo. Sus genes y el ambiente influyen en ellas.",
     synonyms: ["rasgos observables", "características visibles"],
     example: { word: "fenotipo", text: "El estudio compara el fenotipo de dos plantas." },
@@ -27,7 +27,7 @@ DICCIONARIOS.es = DICCIONARIOS.es.concat([
   {
     id: "trauma",
     word: "Trauma",
-    image: { id: 2467, alt: "Atención médica" },
+    image:{id:2467,alt:"Atención médica"},
     definition: "Daño emocional que puede quedar después de vivir una situación muy difícil.",
     synonyms: ["daño emocional", "herida emocional", "trauma psicológico"],
     example: { word: "trauma", text: "Después de lo ocurrido, pidió ayuda para superar el trauma." },
@@ -38,7 +38,7 @@ DICCIONARIOS.es = DICCIONARIOS.es.concat([
   {
     id: "trauma-fisico",
     word: "Trauma",
-    image: { id: 2467, alt: "Atención médica" },
+    image:{id:2467,alt:"Atención médica"},
     definition: "Lesión del cuerpo causada por un golpe o un accidente.",
     synonyms: ["lesión", "daño físico", "traumatismo", "trauma físico"],
     example: { word: "trauma", text: "El médico revisó el trauma después de la caída." },
@@ -52,7 +52,7 @@ DICCIONARIOS.es = DICCIONARIOS.es.concat([
 DICCIONARIOS.es.push({
   id: "derruido",
   word: "Derruido",
-  image: { id: 7024, alt: "Un edificio en ruinas" },
+  image:{id:7024,alt:"Una palabra del diccionario"},
   definition: "Que está en ruinas o muy deteriorado.",
   synonyms: ["en ruinas", "muy deteriorado"],
   example: { word: "derruido", text: "El edificio derruido será reparado por el ayuntamiento." },

@@ -90,3 +90,8 @@
     }
   });
 })();
+
+/* Imágenes genéricas sustituidas por la pasada de pictogramas (en). No editar a mano: lo escribe scripts/ingest/pipeline/picto-review/apply-image-overrides.js. */
+(()=>{const d=globalThis.DICCIONARIOS?.en;if(!d)return;const rows={
+    "snowfall-one-fall-of-snow":{"id":3135,"alt":"A cold, snowy landscape"}
+};for(const [id,image] of Object.entries(rows)){const row=d.find(q=>q.id===id);if(row)row.image={id:image.id,alt:image.alt};}})();

@@ -10,12 +10,12 @@ function normalize(value) {
 }
 
 /**
- * Keep the reviewed synonyms searchable when the easy-read layer leaves them out.
+ * Restore reviewed synonyms after the easy-read layer replaces their list.
  *
  * data.<lang>.manual-examples.js replaces the whole synonym list of an entry with
  * its easy-read version, usually one simple word. The other reviewed synonyms go to
- * `hiddenAliases`: the search finds the entry by them, and the entry never shows them.
- * A word with an entry of its own is left out, so its search keeps leading to that entry.
+ * Synonyms remain on the sense-specific entry even when the synonym has an entry of
+ * its own; search can still route that word to its own entry.
  * Run it after every layer that can change `synonyms`.
  */
 function applyHiddenAliases(dictionaries) {
@@ -25,18 +25,17 @@ function applyHiddenAliases(dictionaries) {
     if (!fs.existsSync(file)) continue;
     const entries = dictionaries[lang] || [];
     const byId = new Map(entries.map(entry => [entry.id, entry]));
-    const headwords = new Set(entries.map(entry => normalize(entry.word)));
     added[lang] = 0;
     for (const decision of JSON.parse(fs.readFileSync(file, 'utf8'))) {
       const entry = byId.get(decision.entry);
       // applySynonymAdditions already reports the decisions without an entry.
       if (!entry) continue;
-      const known = new Set([...(entry.synonyms || []), ...(entry.searchAliases || []), ...(entry.hiddenAliases || [])].map(normalize));
+      const known = new Set([...(entry.synonyms || [])].map(normalize));
       for (const word of decision.add) {
         const key = normalize(word);
-        if (known.has(key) || headwords.has(key)) continue;
-        entry.hiddenAliases = entry.hiddenAliases || [];
-        entry.hiddenAliases.push(word);
+        if (known.has(key)) continue;
+        entry.synonyms = entry.synonyms || [];
+        entry.synonyms.push(word);
         known.add(key);
         added[lang] += 1;
       }

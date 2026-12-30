@@ -95,9 +95,18 @@ for(const lang of ['es','en']) for(const shard of ctx.SINONIMIA_DICTIONARY_DATA.
   vm.runInContext(fs.readFileSync(path.resolve(shard.file),'utf8'),ctx,{filename:shard.file});
 }
 const out={};
-for (const lang of ['es','en']) out[lang]=(ctx.SinonimiaDictionary.rows[lang]||[]).map(row=>({
-  id:row[0], word:row[1], definition:row[2], synonyms:row[3]||[], exampleSynonym:''
-}));
+for (const lang of ['es','en']) {
+  const decisions=JSON.parse(fs.readFileSync(`scripts/ingest/pipeline/decisions/synonym-additions-${lang}.json`,'utf8'));
+  const additions=new Map();
+  for(const d of decisions) additions.set(d.entry,[...(additions.get(d.entry)||[]),...(d.add||[])]);
+  out[lang]=(ctx.SinonimiaDictionary.rows[lang]||[]).map(row=>({
+  // Hidden aliases are accepted synonym routes. Count them as existing seeds
+  // and do not propose them again just because they are not displayed.
+  id:row[0], word:row[1], definition:row[2],
+  synonyms:[...(row[3]||[]), ...(row[7]||[]), ...(additions.get(row[0])||[])],
+  exampleSynonym:''
+  }));
+}
 process.stdout.write(JSON.stringify(out));
 """
     result = subprocess.run(["node", "-e", js], cwd=ROOT, check=True, capture_output=True,
