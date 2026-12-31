@@ -14,7 +14,7 @@
 const path = require('path');
 const { chromium } = require(path.join(__dirname, '..', '..', '..', 'node_modules', 'playwright'));
 
-const ORIGIN = process.env.SMOKE_BASE || 'http://127.0.0.1:4173';
+const ORIGIN = process.env.SMOKE_BASE || 'http://127.0.0.1:4174';
 const PAGES = [
   ['index.html', 'la portada (referencia: esta SÍ funciona)'],
   ['about/index.html', 'about/'],

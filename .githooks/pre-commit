@@ -1,4 +1,6 @@
 #!/bin/sh
 set -eu
+# First: no commit in the main checkout, every session works in its own worktree.
+node scripts/checks/worktree-guard.js commit
 npm run test:ingest-eol
 node scripts/checks/check-version-bump.js --align --stage || exit 1
