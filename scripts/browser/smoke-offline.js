@@ -13,10 +13,12 @@
  *   2. Opening a word fetches just its small detail chunk and shows the
  *      example sentences and the translation link.
  *   3. The service worker stores the whole dictionary (both languages) in the
- *      background and the page says so.
- *   4. With the network CUT and the page reloaded: the home renders, a word
+ *      background without adding a status message to the footer.
+ *   4. Pictograms are cached as they are viewed; the app does not offer a bulk
+ *      download of the full image set.
+ *   5. With the network CUT and the page reloaded: the home renders, a word
  *      opens, the sentence game plays, and the other language works.
- *   5. Serving the same data again causes no re-download (data cache is keyed
+ *   6. Serving the same data again causes no re-download (data cache is keyed
  *      by content hash and survives).
  *
  * Needs Playwright (same PLAYWRIGHT_MODULE_PATH convention as ui-smoke.js).
@@ -52,6 +54,33 @@ function startServer(counter, everything) {
     server.once('error', reject);
     server.listen(0, '127.0.0.1', () => resolve(server));
   });
+}
+
+async function waitForCacheCount(page, name, expected, timeout) {
+  const deadline = Date.now() + timeout;
+  let count = -1;
+  while (Date.now() < deadline) {
+    count = await page.evaluate(async (cacheName) => {
+      if (!(await caches.keys()).includes(cacheName)) return -1;
+      return (await (await caches.open(cacheName)).keys()).length;
+    }, name);
+    if (count >= expected) return count;
+    await page.waitForTimeout(250);
+  }
+  throw new Error('Timed out waiting for ' + name + ' to reach ' + expected + ' entries; found ' + count);
+}
+
+async function waitForCachedPictogram(page, imageId, timeout) {
+  const deadline = Date.now() + timeout;
+  while (Date.now() < deadline) {
+    const stored = await page.evaluate(async (id) => {
+      const cache = await caches.open('sinonimia-img');
+      return !!(await cache.match(new URL('/img/' + id + '.png', location.origin).href));
+    }, imageId);
+    if (stored) return;
+    await page.waitForTimeout(250);
+  }
+  throw new Error('Timed out waiting for the viewed pictogram ' + imageId + ' to enter the image cache');
 }
 
 const manifest = (() => {
@@ -91,36 +120,37 @@ async function main() {
     assert.ok(detailChunks.length <= 2, 'Abrir una palabra no debe pedir más de un fragmento de detalle: ' + detailChunks.join(', '));
 
     // 3. The whole dictionary is stored in the background.
-    await page.waitForFunction(() => {
-      const el = document.getElementById('offline-status');
-      return el && !el.hidden && /guardadas/.test(el.textContent);
-    }, null, { timeout: 120000 });
+    await waitForCacheCount(page, 'sinonimia-data', totalFiles, 120000);
     const stored = await page.evaluate(async () => (await (await caches.open('sinonimia-data')).keys()).length);
     assert.equal(stored, totalFiles, 'La caché de datos debe contener los ' + totalFiles + ' ficheros del diccionario');
+    assert.equal(await page.locator('#offline-status').count(), 0, 'El pie no debe mostrar el estado de guardado offline');
 
-    // Keep offline detail checks tied to entries that actually exist in the
-    // generated indexes. The dictionary changes over time, so fixed IDs can
-    // disappear and make this smoke test fail before it reaches offline code.
+    // Reopen a known word after the service worker controls the page so its
+    // pictogram goes through the on-demand image cache before the network cut.
     const offlineSpanishEntry = await page.evaluate(() => {
       const entry = window.SinonimiaDictionary.entries('es').find((item) =>
-        item.id && item.word && item.image && item.image.id);
-      return entry && { id: entry.id, word: entry.word };
+        item.word && item.word.toLowerCase() === 'subsanar' && item.image && item.image.id);
+      return entry && { id: entry.id, word: entry.word, imageId: entry.image.id };
     });
-    assert.ok(offlineSpanishEntry, 'El índice español debe tener al menos una entrada');
+    assert.ok(offlineSpanishEntry, 'El índice español debe contener la palabra subsanar');
+    await page.goto(base + '/?lang=es#/');
+    await page.waitForSelector('#word-list .card-item', { timeout: 30000 });
+    await page.goto(base + '/?lang=es#/word/' + encodeURIComponent(offlineSpanishEntry.id));
+    await page.waitForSelector('#detail-view:not([hidden]) h2', { timeout: 30000 });
+    await page.waitForFunction(() => {
+      const img = document.querySelector('#detail-view .detail-image');
+      return !!img && img.complete && img.naturalWidth > 0;
+    }, null, { timeout: 30000 });
+    await waitForCachedPictogram(page, offlineSpanishEntry.imageId, 30000);
 
-    // 3b. Pictograms are NOT downloaded on their own: only an offer is shown.
+    // Pictograms are cached as viewed, not through a bulk-download offer.
     const pictogramRequests = () => everything.filter((p) => /^\/img\/\d+\.png$/.test(p)).length;
     assert.ok(pictogramRequests() < manifest.images.length / 2,
-      'Los pictogramas no deben descargarse todos sin que la persona lo pida (' + pictogramRequests() + ')');
-    const offer = page.locator('#offline-images');
-    await offer.waitFor({ state: 'visible', timeout: 30000 });
-    assert.match(await offer.textContent(), /\d+ MB/, 'El ofrecimiento debe indicar el tamaño');
-    await offer.click();
-    await page.waitForFunction(() => /dibujos están guardados/.test(document.getElementById('offline-status').textContent),
-      null, { timeout: 180000 });
+      'No se debe descargar el conjunto completo de pictogramas (' + pictogramRequests() + ')');
+    assert.equal(await page.locator('#offline-images').count(), 0, 'No debe ofrecerse la descarga masiva de pictogramas');
     const storedImages = await page.evaluate(async () => (await (await caches.open('sinonimia-img')).keys()).length);
-    assert.equal(storedImages, manifest.images.length,
-      'La caché de imágenes debe contener los ' + manifest.images.length + ' pictogramas');
+    assert.ok(storedImages > 0 && storedImages < manifest.images.length / 2,
+      'La caché de imágenes debe contener pictogramas vistos, no el conjunto completo');
 
     // 4. Network cut, page reloaded.
     await context.setOffline(true);
@@ -172,15 +202,15 @@ async function main() {
     await page.waitForSelector('#word-list .card-item', { timeout: 30000 });
     await page.waitForTimeout(6000); // past the 3 s delay of the offline-copy request
     assert.equal(served.length, before, 'Con la copia offline completa no debe volver a descargarse el diccionario');
-    // The choice is remembered, and nothing is left to download.
-    assert.equal(await page.locator('#offline-images').isVisible(), false, 'Con los dibujos guardados no debe ofrecerse de nuevo');
+    // The full image set is never offered or downloaded.
+    assert.equal(await page.locator('#offline-images').count(), 0, 'No debe aparecer una oferta de descarga masiva');
     const pictogramsAfter = pictogramRequests();
     await page.waitForTimeout(1500);
     assert.equal(pictogramRequests(), pictogramsAfter, 'No deben volver a descargarse pictogramas ya guardados');
 
     assert.deepEqual(errors, [], 'Errores de JavaScript en la página: ' + errors.join(' | '));
-    console.log('Offline smoke PASS (' + totalFiles + ' dictionary files and ' + manifest.images.length +
-      ' pictograms stored, ' + initial.length + ' index shard(s) on cold load)');
+    console.log('Offline smoke PASS (' + totalFiles + ' dictionary files, ' + storedImages +
+      ' viewed pictograms stored, ' + initial.length + ' index shard(s) on cold load)');
   } finally {
     await browser.close().catch(() => {});
     await new Promise((resolve) => server.close(resolve));

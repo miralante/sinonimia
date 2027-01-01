@@ -1052,11 +1052,10 @@ test('29 — a new achievement is announced once, and "About the app" does not l
   page.on('pageerror', err => errors.push(err.message));
   await waitForCards(page);
 
-  // The footer links to About the app immediately before legal information.
-  const footerLinks = await page.locator('.footer-links > a').evaluateAll(
+  // The standard footer lists About the app, legal information and contact.
+  const footerLinks = await page.locator('.suite-chrome-footer .suite-chrome-links > li > a').evaluateAll(
     links => links.map(a => a.getAttribute('href')));
-  expect(footerLinks.indexOf('about/')).toBeGreaterThanOrEqual(0);
-  expect(footerLinks.indexOf('legal/')).toBe(footerLinks.indexOf('about/') + 1);
+  expect(footerLinks).toEqual(['./about/', './legal/', 'mailto:hello@apptonomia.uk']);
 
   await page.locator('#word-list .card-item a').first().click();
   await expect(page.locator('#detail-view')).toBeVisible({ timeout: NAV_TIMEOUT });
