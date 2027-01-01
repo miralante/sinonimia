@@ -88,7 +88,7 @@ window.App.i18n.register({
   "previousWordAria": "Previous word: {word}",
   "nextWordAria": "Next word: {word}",
   "footerMessage": "Sinonimia explains hard words. Short sentences. Everyday examples.",
-  "footerCreditsHtml": "External sources: <a href=\"https://arasaac.org\" target=\"_blank\" rel=\"noopener\">ARASAAC</a> (CC BY-NC-SA), <a href=\"https://thenounproject.com/\" target=\"_blank\" rel=\"noopener\">The Noun Project</a> (Symbolon, CC BY), <a href=\"https://twemoji.twitter.com/\" target=\"_blank\" rel=\"noopener\">Twemoji</a> (Twitter, CC BY), and <a href=\"https://opensymbols.org/\" target=\"_blank\" rel=\"noopener\">OpenSymbols</a>.",
+  "footerCreditsHtml": "External sources: <a href=\"https://arasaac.org\" target=\"_blank\" rel=\"noopener\">ARASAAC</a> (CC BY-NC-SA) and <a href=\"https://opensymbols.org/\" target=\"_blank\" rel=\"noopener\">OpenSymbols</a>.",
   "detailTitleSuffix": " — Sinonimia",
   "yourTurn": "Now it's your turn",
   "sentenceInstruction": "Write your own sentence with this word.",
