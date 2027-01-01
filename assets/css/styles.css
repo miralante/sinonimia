@@ -315,47 +315,50 @@ main {
   padding: 0;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-  gap: 1rem;
+  gap: 1.1rem;
 }
 
-.card {
+.card-item {
   position: relative;
   background: var(--color-tarjeta);
   border: 1px solid var(--color-borde);
-  border-radius: var(--radio);
-  padding: 1rem 1.1rem;
-  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  border-radius: 16px;
+  padding: 1rem;
+  transition: box-shadow 0.18s ease, border-color 0.18s ease;
 }
 
-.card:hover,
-.card:focus-within {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 18px rgba(10, 92, 120, 0.15);
+.card-item:hover,
+.card-item:focus-within {
+  box-shadow: 0 5px 16px rgba(10, 92, 120, 0.12);
   border-color: var(--color-primario);
 }
 
-.card a.card-link {
+.card-item a.card-link {
   text-decoration: none;
   color: inherit;
   display: block;
+  height: 100%;
+}
+
+/* In high contrast, links are underlined globally. A card already has a clear
+   boundary and focus outline, so keep its definition readable as ordinary text. */
+html[data-a11y-contrast="high"] .card-item a.card-link,
+html[data-a11y-contrast="high"] .card-item a.card-link:hover,
+html[data-a11y-contrast="high"] .card-item a.card-link:focus-visible {
+  text-decoration: none;
 }
 
 .card-image {
   display: block;
   width: 100%;
-  height: 110px;
+  height: 116px;
   object-fit: contain;
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.75rem;
   background: var(--color-fondo);
-  border-radius: 10px;
-  transition: transform 0.18s ease;
+  border-radius: 12px;
 }
 
-.card:hover .card-image {
-  transform: scale(1.06);
-}
-
-.card-learned {
+.card-item .card-learned {
   position: absolute;
   top: 0.6rem;
   right: 0.6rem;
@@ -371,14 +374,15 @@ main {
   font-weight: bold;
 }
 
-.card h3 {
-  margin: 0 0 0.25rem;
+.card-item h3 {
+  margin: 0 0 0.35rem;
   color: var(--color-primario-oscuro);
   font-size: 1.3rem;
 }
 
-.card .short-definition {
-  margin: 0.5rem 0 0;
+.card-item .short-definition {
+  margin: 0;
+  line-height: 1.45;
 }
 
 .no-results {
@@ -916,7 +920,7 @@ span.detail-navigation-link {
   color: #000;
   border-color: #ffff00;
 }
-[data-theme="contrast"] body .card,
+[data-theme="contrast"] body .card-item,
 [data-theme="contrast"] body .detail {
   border-width: 2px;
 }
@@ -1319,55 +1323,62 @@ body[data-suite-kind="home"] .suite-chrome-header {
   outline-offset: 2px;
 }
 
-/* ---------- Home header and hero: this app's spacing on top of the shared header ----------
-   The shared block (suite-chrome) sets the brand, the byline and the tagline; these rules size
-   the brand as the band's title and give the hero room. The block itself is not touched. */
+/* ---------- Compact home header ----------
+   Keep the app's teal identity while fitting its tagline beside the brand and controls. */
 .header {
-  padding: 2.25rem 1.75rem 2rem;
-  --suite-tagline-size: clamp(1.25rem, 1rem + 0.8vw, 1.6rem);
-  --suite-tagline-size-phone: 1.15rem;
+  padding: 0.8rem 1.5rem 0.75rem;
+  --suite-tagline-size: clamp(1rem, 0.9rem + 0.35vw, 1.2rem);
+  --suite-tagline-size-phone: 1rem;
 }
 .header .suite-chrome-brand {
-  row-gap: 0.2rem;
-  column-gap: 14px;
+  flex: 0 0 auto;
+  column-gap: 12px;
 }
 .header .suite-chrome-logo {
-  flex: 0 0 72px;
-  width: 72px;
-  height: 72px;
+  flex: 0 0 50px;
+  width: 50px;
+  height: 50px;
 }
 .header .suite-chrome-appname {
-  font-size: clamp(2rem, 1.2rem + 2.4vw, 3.25rem);
+  font-size: clamp(1.65rem, 1.3rem + 1vw, 2rem);
   font-weight: 800;
-  line-height: 1.05;
+  line-height: 1.1;
   letter-spacing: -0.01em;
 }
 .header .suite-chrome-byline {
-  font-size: 1.15rem;
+  font-size: 0.85rem;
 }
-/* The tagline starts under the name, not under the logo: its inset is the logo plus the gap. */
 .header .suite-chrome-tagline {
-  margin-top: 0.75rem;
-  padding-inline-start: 86px;
+  order: 0;
+  flex: 1 1 12rem;
+  justify-content: center;
+  margin: 0;
+  padding: 0 0.75rem;
 }
 .header .suite-chrome-tagline > p {
   font-weight: 600;
+  text-align: center;
 }
 
-@media (max-width: 480px) {
-  .header { padding: 1.5rem 1rem 1.35rem; }
-  .header .suite-chrome-logo { flex: 0 0 56px; width: 56px; height: 56px; }
-  .header .suite-chrome-appname { font-size: 1.85rem; }
-  .header .suite-chrome-byline { font-size: 1rem; }
-  .header .suite-chrome-tagline { margin-top: 0.8rem; padding-inline-start: 70px; }
+@media (max-width: 650px) {
+  .header { padding: 0.65rem 1rem; }
+  .header .suite-chrome-logo { flex: 0 0 46px; width: 46px; height: 46px; }
+  .header .suite-chrome-appname { font-size: 1.6rem; }
+  .header .suite-chrome-byline { font-size: 0.8rem; }
+  .header .suite-chrome-tagline {
+    order: 2;
+    flex: 1 0 100%;
+    justify-content: flex-start;
+    padding: 0;
+  }
+  .header .suite-chrome-tagline > p { text-align: start; }
 }
 
-/* 320px and similar: the name gives way so it does not run into the stars and the gear. */
 @media (max-width: 360px) {
   .header { padding-inline: 0.75rem; }
-  .header .suite-chrome-logo { flex: 0 0 44px; width: 44px; height: 44px; }
-  .header .suite-chrome-appname { font-size: 1.6rem; }
-  .header .suite-chrome-tagline { padding-inline-start: 58px; }
+  .header .suite-chrome-brand { column-gap: 8px; }
+  .header .suite-chrome-logo { flex: 0 0 42px; width: 42px; height: 42px; }
+  .header .suite-chrome-appname { font-size: 1.45rem; }
 }
 
 main {
@@ -1390,7 +1401,7 @@ main {
   max-width: 900px;
   margin-inline: auto;
   padding-inline: 1.25rem;
-  padding-block: 2.25rem 3rem;
+  padding-block: 1.25rem 3rem;
 }
 /* The row of buttons takes the column of the body: .container has no padding in this app. */
 .container > .suite-chrome-actions {

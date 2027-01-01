@@ -124,14 +124,15 @@ Unos segundos después del primer pintado (y nunca si el navegador pide
 ahorrar datos o la conexión es 2G) la página envía
 `{type: 'warm-dictionary'}` y el SW descarga, de cuatro en cuatro, todos los
 fragmentos de los dos idiomas (primero el active y los índices), informa del
-progreso en el footer (`#offline-status`) y al terminar elimina los ficheros de
-versiones antiguas. Los pictogramas (`img/<id>.png`, unos 40 MB en total, ids
+progreso por mensajes internos y al terminar elimina los ficheros de versiones
+antiguas. Ese progreso no se muestra en el pie. Los pictogramas
+(`img/<id>.png`, unos 40 MB en total, ids
 listados en `assets/js/dictionary-data.js`) tienen su propia caché `sinonimia-img`,
-que tampoco borra un bump de `VERSION`. Se guardan al verse, y el conjunto
-completo solo se descarga **si la persona acepta** el ofrecimiento del footer
-(`#offline-images`, que indica el tamaño). La elección se recuerda en
-`localStorage` (`sinonimia-offline-images`) y las visitas siguientes solo
-completan lo que falte; con ahorro de datos no se ofrece. Sin
+que tampoco borra un bump de `VERSION`. Se guardan al verse. Las personas que
+aceptaron la descarga completa en una versión anterior siguen completando lo
+que falte en sus visitas siguientes, según la elección guardada en
+`localStorage` (`sinonimia-offline-images`). Las instalaciones nuevas no
+descargan el conjunto completo. Sin
 conexión, lo que aún no está guardado muestra el mensaje `offlineMissing`.
 `node scripts/browser/smoke-offline.js` prueba el flujo completo en un navegador real.
 

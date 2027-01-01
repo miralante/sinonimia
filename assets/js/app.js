@@ -1496,23 +1496,13 @@
 
   // --- Offline copy ---
   // sw.js downloads every dictionary file (both languages) into its own cache
-  // when asked and reports progress back. We ask a few seconds after the first
+  // when asked. We ask a few seconds after the first
   // render so it never competes with the first pictograms or the user's first
   // interaction, and not at all when the browser asks to save data.
-  var offlineStatusEl = document.getElementById("offline-status");
-
-  function showOfflineStatus(message) {
-    offlineStatusEl.textContent = message;
-    offlineStatusEl.hidden = !message;
-  }
-
   function requestOfflineCopy() {
     if (!("serviceWorker" in navigator)) return;
     var connection = navigator.connection;
     if (connection && (connection.saveData || /(^|-)2g$/.test(connection.effectiveType || ""))) return;
-
-    var imagesButton = document.getElementById("offline-images");
-    var imagesMb = Math.round(SINONIMIA_DICTIONARY_DATA.imagesBytes / 1e6);
 
     function tellWorker(message) {
       navigator.serviceWorker.ready.then(function (registration) {
@@ -1524,41 +1514,12 @@
       try { return localStorage.getItem("sinonimia-offline-images") === "1"; } catch (e) { return false; }
     }
 
-    function offerImages() {
-      imagesButton.textContent = t("offlineImagesButton", { mb: imagesMb });
-      imagesButton.parentNode.hidden = false;
-    }
-
-    // The ~40 MB of pictograms are never downloaded without asking. Once the
-    // person says yes, the choice is remembered and later visits only complete
-    // what is missing (new words with new pictograms).
-    imagesButton.addEventListener("click", function () {
-      try { localStorage.setItem("sinonimia-offline-images", "1"); } catch (e) { /* asked again next time */ }
-      imagesButton.parentNode.hidden = true;
-      showOfflineStatus(t("offlineImagesPreparing", { n: 0 }));
-      tellWorker({ type: "warm-images" });
-    });
-
+    // Keep completing the pictogram cache for people who accepted the old
+    // bulk-download offer. New installations only cache pictograms as viewed.
     navigator.serviceWorker.addEventListener("message", function (event) {
       var msg = event.data;
-      if (!msg) return;
-      if (msg.type === "dictionary-offline") {
-        if (msg.state === "done") {
-          showOfflineStatus(t("offlineReady"));
-          if (readImagesChoice()) tellWorker({ type: "warm-images" });
-          else offerImages();
-        } else if (msg.state === "progress") {
-          showOfflineStatus(t("offlinePreparing", { n: Math.floor((msg.done / msg.total) * 100) }));
-        }
-      } else if (msg.type === "images-offline") {
-        if (msg.state === "done") {
-          showOfflineStatus(t("offlineImagesReady"));
-        } else if (msg.state === "progress") {
-          showOfflineStatus(t("offlineImagesPreparing", { n: Math.floor((msg.done / msg.total) * 100) }));
-        } else if (msg.state === "failed") {
-          showOfflineStatus(t("offlineImagesFailed"));
-          offerImages();
-        }
+      if (msg && msg.type === "dictionary-offline" && msg.state === "done" && readImagesChoice()) {
+        tellWorker({ type: "warm-images" });
       }
     });
 

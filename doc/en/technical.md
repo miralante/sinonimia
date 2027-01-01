@@ -177,15 +177,15 @@ support is therefore not optional, it's part of the definition of
   the browser asks to save data or the connection is 2G) the page sends
   `{type: 'warm-dictionary'}`; the worker then downloads every index shard
   and detail chunk of both languages, four at a time, active language and
-  indexes first, reports progress (`dictionary-offline` messages, shown in
-  the footer `#offline-status`) and finally drops files of older dictionary
-  versions. Pictograms (`img/<id>.png`, ~40 MB in total, ids listed in
+  indexes first, reports progress through internal messages and finally drops
+  files of older dictionary versions. That progress is not shown in the footer.
+  Pictograms (`img/<id>.png`, ~40 MB in total, ids listed in
   `assets/js/dictionary-data.js`) live in their own `sinonimia-img` cache, also
-  untouched by `VERSION` bumps. They are stored as they are viewed; the
-  whole set is downloaded **only when the person accepts** the footer offer
-  (`#offline-images`, which states the size). The choice is kept in
-  `localStorage` (`sinonimia-offline-images`) and later visits only complete
-  what is missing; the offer never appears under data-saver. Offline,
+  untouched by `VERSION` bumps. They are stored as they are viewed. People
+  who accepted the full download in an earlier version keep completing the
+  missing pictograms on later visits, based on the saved choice in
+  `localStorage` (`sinonimia-offline-images`). New installations do not
+  download the full set. Offline,
   anything not stored yet shows the `offlineMissing` message instead of
   failing silently. `node scripts/browser/smoke-offline.js` proves the whole flow in
   a real browser (cold load fetches only one index, network cut, reload,
