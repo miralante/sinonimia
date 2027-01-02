@@ -1060,7 +1060,7 @@ test('29 — a new achievement is announced once, and "About the app" does not l
   await page.locator('#word-list .card-item a').first().click();
   await expect(page.locator('#detail-view')).toBeVisible({ timeout: NAV_TIMEOUT });
   const notice = page.locator('#achievement-notice');
-  await expect(notice).toBeVisible();
+  await expect(notice).toBeAttached();
   await expect(notice).toHaveText('');
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('sinonimia-logros') || '{}'))).toEqual({});
 

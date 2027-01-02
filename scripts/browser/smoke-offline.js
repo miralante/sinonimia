@@ -152,6 +152,25 @@ async function main() {
     assert.ok(storedImages > 0 && storedImages < manifest.images.length / 2,
       'La caché de imágenes debe contener pictogramas vistos, no el conjunto completo');
 
+    // The offline journey also opens an English detail, so view and cache its
+    // pictogram while online instead of relying on an uncached fallback.
+    await page.goto(base + '/?lang=en#/');
+    await page.waitForFunction(() => document.documentElement.lang === 'en' &&
+      document.querySelectorAll('#word-list .card-item').length > 0, null, { timeout: 30000 });
+    const offlineEnglishEntry = await page.evaluate(() => {
+      const entry = window.SinonimiaDictionary.entries('en').find((item) =>
+        item.id && item.word && item.image && item.image.id);
+      return entry && { id: entry.id, word: entry.word, imageId: entry.image.id };
+    });
+    assert.ok(offlineEnglishEntry, 'The English index must contain at least one entry');
+    await page.goto(base + '/?lang=en#/word/' + encodeURIComponent(offlineEnglishEntry.id));
+    await page.waitForSelector('#detail-view:not([hidden]) h2', { timeout: 30000 });
+    await page.waitForFunction(() => {
+      const img = document.querySelector('#detail-view .detail-image');
+      return !!img && img.complete && img.naturalWidth > 0;
+    }, null, { timeout: 30000 });
+    await waitForCachedPictogram(page, offlineEnglishEntry.imageId, 30000);
+
     // 4. Network cut, page reloaded.
     await context.setOffline(true);
     const requestsBeforeCut = everything.length;
@@ -169,12 +188,6 @@ async function main() {
     await page.goto(base + '/?lang=en#/');
     await page.waitForFunction(() => document.documentElement.lang === 'en' &&
       document.querySelectorAll('#word-list .card-item').length > 0, null, { timeout: 30000 });
-    const offlineEnglishEntry = await page.evaluate(() => {
-      const entry = window.SinonimiaDictionary.entries('en').find((item) =>
-        item.id && item.word && item.image && item.image.id);
-      return entry && { id: entry.id, word: entry.word };
-    });
-    assert.ok(offlineEnglishEntry, 'The English index must contain at least one entry');
     await page.goto(base + '/?lang=en#/word/' + encodeURIComponent(offlineEnglishEntry.id));
     await page.waitForSelector('#detail-view:not([hidden]) h2', { timeout: 30000 });
     assert.equal((await page.locator('#detail-view h2').first().textContent()).trim(), offlineEnglishEntry.word);
