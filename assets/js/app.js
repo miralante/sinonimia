@@ -894,38 +894,14 @@
   }
 
   // --- Achievements (catalog and storage in assets/js/achievements.js) ---
-  // Most achievements are derived from progress already saved, so this
-  // runs at every progress event and at start-up (credit is retroactive).
+  // Achievements use only sentence stars and game answers. Check at progress
+  // events and start-up so saved sentence/game progress earns credit silently.
   // Achievements are only ever added, never removed. Each one is announced
   // once, by the event that earns it; the credit given at start-up is silent.
-  var topicsCache = { dictionary: null, topics: null };
-
-  function dictionaryTopics() {
-    if (topicsCache.dictionary !== activeDictionary) {
-      var topics = {};
-      activeDictionary.forEach(function (entry) { topics[entry.situacion] = true; });
-      topicsCache = { dictionary: activeDictionary, topics: Object.keys(topics) };
-    }
-    return topicsCache.topics;
-  }
-
-  function hasWordInEveryTopic() {
-    var topics = dictionaryTopics();
-    if (topics.length === 0) return false;
-    var seen = {};
-    learnedWords().forEach(function (id) {
-      var entry = entryById.get(id);
-      if (entry) seen[entry.situacion] = true;
-    });
-    return topics.every(function (topic) { return seen[topic]; });
-  }
-
   function checkAchievements() {
     if (typeof SINONIMIA_ACHIEVEMENTS === "undefined") return [];
-    var done = SINONIMIA_ACHIEVEMENTS.unlocked();
     return SINONIMIA_ACHIEVEMENTS.check({
-      streak: firstTryStreak,
-      allTopics: !!done.allTopics || hasWordInEveryTopic()
+      streak: firstTryStreak
     });
   }
 

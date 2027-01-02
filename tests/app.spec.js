@@ -1059,13 +1059,12 @@ test('29 — a new achievement is announced once, and "About the app" does not l
 
   await page.locator('#word-list .card-item a').first().click();
   await expect(page.locator('#detail-view')).toBeVisible({ timeout: NAV_TIMEOUT });
-  const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('sinonimia-logros') || '{}'));
-  expect(stored.firstWord).toBeTruthy();
   const notice = page.locator('#achievement-notice');
   await expect(notice).toBeVisible();
-  await expect(notice).toHaveText('⭐ Nuevo logro: Primera palabra.');
+  await expect(notice).toHaveText('');
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('sinonimia-logros') || '{}'))).toEqual({});
 
-  // The next word earns nothing new: no notice.
+  // Discovering more words still earns no achievement.
   await page.locator('.detail-navigation a').last().click();
   await expect.poll(() => page.evaluate(() =>
     JSON.parse(localStorage.getItem('sinonimia-aprendidas-es')).length)).toBe(2);
@@ -1080,21 +1079,21 @@ test('29 — a new achievement is announced once, and "About the app" does not l
 
   await page.goto(BASE + 'about/?lang=es');
   await expect(page.locator('main')).toBeVisible();
-  await expect(page.locator('main')).not.toContainText('Primera palabra');
+  await expect(page.locator('main')).not.toContainText('Primera estrella');
   await expect(page.locator('#logros')).toHaveCount(0);
   expect(errors).toHaveLength(0);
   await page.close();
   await _lastCtx.close();
 });
 
-test('29b — the first right answer in a game announces its achievement; saved progress does not', async ({ page }) => {
-  // Two words already discovered: that credit is given at start-up, in silence.
+test('29b — discovered words earn nothing; the first right game answer does', async ({ page }) => {
+  // Existing discovered words do not earn achievements at start-up.
   await page.addInitScript(() => localStorage.setItem('sinonimia-aprendidas-es', '["subsanar","requerimiento"]'));
   await page.goto(BASE + '?lang=es#/game/word');
   const notice = page.locator('#achievement-notice');
   await expect(notice).toBeAttached({ timeout: NAV_TIMEOUT });
   await expect.poll(() => page.evaluate(() =>
-    !!JSON.parse(localStorage.getItem('sinonimia-logros') || '{}').firstWord)).toBe(true);
+    JSON.parse(localStorage.getItem('sinonimia-logros') || '{}'))).toEqual({});
   await page.waitForTimeout(400);
   await expect(notice).toHaveText('');
   for (let i = 0; i < 3 && !(await page.locator('.game-option.correct').count()); i++) {

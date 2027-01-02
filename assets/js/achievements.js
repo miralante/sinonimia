@@ -6,7 +6,7 @@
  * achievement is never taken away) is the suite's shared
  * assets/js/achievements-engine.js (window.ApptonomiaAchievements), a byte-identical
  * copy of apptonomia/scripts/suite/achievements-engine.js. This file keeps only
- * what is Sinonimia's: the six achievements and the progress they read.
+ * what is Sinonimia's: achievements for written sentences and games.
  *
  * Used by assets/js/app.js, which checks them at the natural progress events and
  * announces each new one once. No page lists them (suite policy, spec.md §2.6).
@@ -17,10 +17,9 @@
  * `sinonimia-` prefix, so the settings page's "Clear my data" button wipes it
  * together with the rest of the progress.
  *
- * Most achievements are derived from progress already saved, so people who used
- * Sinonimia before this file existed get credit, silently, the next time the app
- * loads. `streak3` needs live game answers and `allTopics` needs the dictionary,
- * so assets/js/app.js passes those two in through check().
+ * Achievements are derived only from saved sentence stars and correct game
+ * answers. `streak3` also uses the current run of first-try game answers, which
+ * assets/js/app.js passes through check().
  *
  * Texts come from assets/js/i18n.js: achievement<Name> and achievementNew.
  */
@@ -28,21 +27,15 @@ var SINONIMIA_ACHIEVEMENTS = (function () {
   var STORAGE_KEY = "sinonimia-logros";
 
   var LIST = [
-    { id: "firstWord",  icon: "📖", key: "achievementFirstWord" },
-    { id: "tenWords",   icon: "🌟", key: "achievementTenWords" },
     { id: "firstStar",  icon: "⭐", key: "achievementFirstStar" },
     { id: "streak3",    icon: "🔥", key: "achievementStreak3" },
-    { id: "allTopics",  icon: "🎓", key: "achievementAllTopics" },
     { id: "mySentence", icon: "✍️", key: "achievementMySentence" }
   ];
 
   // Each rule reads one progress object (see progress()).
   var RULES = {
-    firstWord: function (p) { return p.words >= 1; },
-    tenWords: function (p) { return p.words >= 10; },
     firstStar: function (p) { return p.games >= 1; },
     streak3: function (p) { return p.streak >= 3; },
-    allTopics: function (p) { return p.allTopics === true; },
     mySentence: function (p) { return p.sentences >= 1; }
   };
 
@@ -97,11 +90,9 @@ var SINONIMIA_ACHIEVEMENTS = (function () {
   /** The progress the rules read: saved on this device, plus what `extra` adds. */
   function progress(extra) {
     var p = {
-      words: countListItems("sinonimia-aprendidas-"),
       games: countNumbers("sinonimia-juego-aciertos-"),
       sentences: countListItems("sinonimia-sentences-estrellas-"),
-      streak: 0,
-      allTopics: false
+      streak: 0
     };
     for (var key in extra || {}) {
       if (Object.prototype.hasOwnProperty.call(extra, key)) p[key] = extra[key];
@@ -110,7 +101,7 @@ var SINONIMIA_ACHIEVEMENTS = (function () {
   }
 
   /**
-   * Checks every rule against saved progress plus `extra` (streak, allTopics),
+   * Checks every rule against saved progress plus `extra` (streak),
    * saves the new unlocks and returns their ids (may be []).
    */
   function check(extra) {
