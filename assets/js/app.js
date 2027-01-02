@@ -540,11 +540,10 @@
     return true;
   }
 
-  /* The header's star counter: the number of sentence stars in this language, the same count
-     the sentence block shows. The suite's chrome draws it (App.chrome.paintStars). */
+  /* The header combines sentence stars and game points in the suite's one star counter. */
   function paintHeaderStars() {
     if (window.App.chrome && window.App.chrome.paintStars) {
-      window.App.chrome.paintStars(sentenceStars().length);
+      window.App.chrome.paintStars(sentenceStars().length + savedScore());
     }
   }
 
@@ -988,6 +987,7 @@
   function addPoint() {
     var total = savedScore() + 1;
     localStorage.setItem(scoreKey(), String(total));
+    paintHeaderStars();
     return total;
   }
 

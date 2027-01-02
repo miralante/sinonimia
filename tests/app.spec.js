@@ -1076,6 +1076,7 @@ test('29 — a new achievement is announced once, and "About the app" does not l
   await page.locator('.your-sentence button[type="submit"]').click();
   await expect(page.locator('#app-celebration-message')).toContainText('Nuevo logro: Tu primera frase.');
   await expect(page.locator('#app-celebration-message')).toBeInViewport({ ratio: 1 });
+  await expect(page.locator('[data-suite-stars]')).toHaveText('1 ⭐');
 
   await page.goto(BASE + 'about/?lang=es');
   await expect(page.locator('main')).toBeVisible();
@@ -1089,17 +1090,20 @@ test('29 — a new achievement is announced once, and "About the app" does not l
 test('29b — discovered words earn nothing; the first right game answer does', async ({ page }) => {
   // Existing discovered words do not earn achievements at start-up.
   await page.addInitScript(() => localStorage.setItem('sinonimia-aprendidas-es', '["subsanar","requerimiento"]'));
+  await page.addInitScript(() => localStorage.setItem('sinonimia-sentences-estrellas-es', '["subsanar"]'));
   await page.goto(BASE + '?lang=es#/game/word');
   const notice = page.locator('#achievement-notice');
   await expect(notice).toBeAttached({ timeout: NAV_TIMEOUT });
   await expect.poll(() => page.evaluate(() =>
-    JSON.parse(localStorage.getItem('sinonimia-logros') || '{}'))).toEqual({});
+    !!JSON.parse(localStorage.getItem('sinonimia-logros') || '{}').mySentence)).toBe(true);
+  await expect(page.locator('[data-suite-stars]')).toHaveText('1 ⭐');
   await page.waitForTimeout(400);
   await expect(notice).toHaveText('');
   for (let i = 0; i < 3 && !(await page.locator('.game-option.correct').count()); i++) {
     await page.locator('.game-option:not([disabled])').first().click();
   }
   await expect(notice).toHaveText('⭐ Nuevo logro: Primera estrella.');
+  await expect(page.locator('[data-suite-stars]')).toHaveText('2 ⭐');
 });
 
 test('every word and game screen is named in the header, with its icon', async ({ page }) => {

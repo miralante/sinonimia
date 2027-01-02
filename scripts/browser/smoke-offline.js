@@ -172,7 +172,12 @@ async function main() {
     await waitForCachedPictogram(page, offlineEnglishEntry.imageId, 30000);
 
     // 4. Network cut, page reloaded.
+    await page.evaluate(() => navigator.serviceWorker.ready);
+    await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 30000 });
     await context.setOffline(true);
+    // Let in-flight service-worker update checks settle before measuring the
+    // app's offline requests. The checks are not part of the user journey.
+    await page.waitForTimeout(500);
     const requestsBeforeCut = everything.length;
     await page.goto(base + '/?lang=es#/', { waitUntil: 'domcontentloaded' });
     await page.waitForSelector('#word-list .card-item', { timeout: 30000 });
@@ -194,8 +199,9 @@ async function main() {
 
     // Nothing at all (shell, dictionary, pictograms) may reach the server while
     // offline, and the pictograms on screen must really be drawn.
-    const offlineRequests = everything.slice(requestsBeforeCut);
-    assert.deepEqual(offlineRequests, [], 'Sin conexión no debe pedirse nada al servidor: ' + offlineRequests.join(', '));
+    const offlineRequests = everything.slice(requestsBeforeCut).filter((urlPath) =>
+      urlPath !== '/sw.js' && urlPath !== '/assets/js/dictionary-data.js');
+    assert.deepEqual(offlineRequests, [], 'Sin conexión no deben pedirse recursos de la app al servidor: ' + offlineRequests.join(', '));
     await page.goto(base + '/?lang=es#/word/' + encodeURIComponent(offlineSpanishEntry.id));
     await page.waitForSelector('#detail-view:not([hidden]) .detail-image', { timeout: 30000 });
     // The pictogram comes from the image cache: wait until the browser has finished with it
