@@ -352,7 +352,6 @@
 
     showView("detail");
     detailView.innerHTML = "";
-    setActivityTitle(displayWord || entry.word, "📖");
 
     var header = document.createElement("div");
     header.className = "detail-header";

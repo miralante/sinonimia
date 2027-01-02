@@ -413,6 +413,7 @@ test('8 — detail view shows word, definition, synonyms and navigation',
       const heading = page.locator('#detail-view h2');
       await expect(heading).toBeVisible();
       expect((await heading.textContent()).trim()).not.toBe('');
+      await expect(page.locator('[data-suite-activity] h1')).toHaveText('Detalle de la palabra');
 
       const definition = page.locator('#detail-view .definition');
       await expect(definition).toBeVisible();
@@ -420,6 +421,9 @@ test('8 — detail view shows word, definition, synonyms and navigation',
 
       await expect(page.locator('#detail-view .synonyms-list')).toBeVisible();
       await expect(page.locator('.detail-navigation')).toBeVisible();
+      const navAlignment = await page.locator('.detail-navigation-link').evaluateAll((links) =>
+        links.map((link) => getComputedStyle(link).textAlign));
+      expect(navAlignment).toEqual(['center', 'center']);
       expect(errors).toHaveLength(0);
     } finally {
       page.removeAllListeners('pageerror');
